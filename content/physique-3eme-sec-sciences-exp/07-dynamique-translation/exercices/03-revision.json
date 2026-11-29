@@ -1,0 +1,185 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Les lois de Newton en huit questions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Le référentiel terrestre peut être considéré comme galiléen pour une expérience dont la durée est…",
+      "options": [
+        {
+          "id": "a",
+          "text": "quelconque, sans condition"
+        },
+        {
+          "id": "b",
+          "text": "de l'ordre d'une année"
+        },
+        {
+          "id": "c",
+          "text": "très petite devant un jour"
+        },
+        {
+          "id": "d",
+          "text": "de l'ordre d'une semaine"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le référentiel terrestre n'est galiléen qu'avec une approximation suffisante : pour des expériences dont la durée est très petite devant un jour ✓. Sur une semaine ou une année, la rotation de la Terre n'est plus négligeable ; et le référentiel géocentrique, lui, est galiléen pour des durées petites devant une année.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un palet glisse vers la droite et ralentit sous l'effet du seul frottement horizontal. Quel est le sens du vecteur accélération a⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la droite, comme le vecteur vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Vers la gauche, comme la somme des forces"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut, perpendiculairement au mouvement"
+        },
+        {
+          "id": "d",
+          "text": "Nul, car le palet se déplace en ligne droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D'après la deuxième loi, a⃗ a le même sens que ΣF⃗. Ici la seule force horizontale est le frottement, dirigé vers la gauche : a⃗ est donc vers la gauche ✓. Le palet ralentit parce que a⃗ est opposé à v⃗. Un mouvement rectiligne peut très bien avoir un vecteur accélération non nul.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un axe, une masse ponctuelle m1 = 1,0 kg est en x = 0 et une masse ponctuelle m2 = 3,0 kg est en x = 2,0 m. Quelle est la position x_G du centre d'inertie de l'ensemble, en m ?",
+      "answerKey": {
+        "value": 1.5,
+        "unit": "m",
+        "tolerance": 0.01
+      },
+      "explanation": "Le centre d'inertie est le barycentre : (m1 + m2) x_G = m1 x1 + m2 x2, donc x_G = (1,0 × 0 + 3,0 × 2,0)/(1,0 + 3,0) = 6,0/4,0 = 1,5 m ✓. Il est plus proche de la masse la plus grande ; le milieu (1,0 m) serait faux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide est tiré sur un sol horizontal par une force T⃗ inclinée de 60° au-dessus de l'horizontale ; le frottement f⃗ est horizontal. L'axe horizontal est orienté dans le sens du mouvement. Quelle est la projection correcte de ΣF⃗ = m a⃗ sur cet axe ?\n<svg viewBox=\"0 0 340 150\"><title>Solide tiré sur le sol horizontal par une force T inclinée de 60 degrés avec la force de frottement f</title><rect x=\"110\" y=\"76\" width=\"80\" height=\"48\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"50\" y1=\"124\" x2=\"290\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"100\" x2=\"183\" y2=\"42.8\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"187,35.9 185.9,44.5 180.1,41.2\" fill=\"#1d4ed8\"/><line x1=\"150\" y1=\"100\" x2=\"108\" y2=\"100\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"100,100 108,96.6 108,103.4\" fill=\"#c2410c\"/><text x=\"94\" y=\"94\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">f</text><circle cx=\"150\" cy=\"100\" r=\"4.5\" fill=\"#0f172a\"/><path d=\"M184 100 A34 34 0 0 0 167 70.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"202\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60°</text><text x=\"195\" y=\"35.9\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "T cos 60° − f = m a"
+        },
+        {
+          "id": "b",
+          "text": "T − f = m a",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
+        },
+        {
+          "id": "c",
+          "text": "T sin 60° − f = m a",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "d",
+          "text": "T cos 60° + f = m a"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'axe est horizontal et T⃗ fait 60° avec lui : sa projection est T cos 60° ; le frottement, de sens contraire à l'axe, compte négativement : T cos 60° − f = m a ✓. Écrire T tout entier oublie la projection ; T sin 60° est la composante verticale ; et +f ignore que le frottement s'oppose au mouvement.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille de masse 2,0 kg est lâchée sans vitesse initiale en haut d'une rampe sans frottement inclinée de 30° ; elle parcourt 2,0 m le long de la rampe. Quelle est la durée de ce trajet, en s, arrondie au dixième (g = 9,8 m/s²) ?",
+      "answerKey": {
+        "value": 0.9,
+        "unit": "s",
+        "tolerance": 0.05
+      },
+      "explanation": "L'accélération sur la rampe est a = g sin 30° = 4,9 m/s² (la masse se simplifie). Départ du repos : x = ½ a t², donc t = √(2x/a) = √(2 × 2,0/4,9) = √0,816 ≈ 0,9 s ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un ascenseur de masse 500 kg monte en ligne droite à la vitesse constante de 2,0 m/s (g = 9,8 m/s²). Quelle est la valeur de la tension du câble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1000 N",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "4900 N"
+        },
+        {
+          "id": "c",
+          "text": "5900 N",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        },
+        {
+          "id": "d",
+          "text": "9800 N",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La vitesse est constante en ligne droite : ΣF⃗ = 0⃗, donc la tension du câble compense le poids : T = m g = 500 × 9,8 = 4900 N ✓. La valeur de la vitesse n'intervient pas : multiplier ou additionner m avec v (1000 N, 5900 N, 9800 N) revient à croire qu'une force est nécessaire pour entretenir la vitesse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe v² = f(x) d'un chariot lâché sans vitesse initiale est une droite passant par l'origine et par le point (x = 2,0 m ; v² = 5,0 m²/s²). Quelle est la valeur de son accélération ?\n<svg viewBox=\"0 0 340 200\"><title>Graphe v² en fonction de x : droite passant par l'origine et par le point (2,0 ; 5,0)</title><line x1=\"62\" y1=\"170\" x2=\"62\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"62\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"111.6\" y1=\"170\" x2=\"111.6\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"111.6\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,5</text><line x1=\"161.2\" y1=\"170\" x2=\"161.2\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"161.2\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,0</text><line x1=\"210.8\" y1=\"170\" x2=\"210.8\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"210.8\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,5</text><line x1=\"260.3\" y1=\"170\" x2=\"260.3\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"260.3\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,0</text><line x1=\"57\" y1=\"170\" x2=\"62\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"174\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"57\" y1=\"146.3\" x2=\"62\" y2=\"146.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"150.3\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"57\" y1=\"122.7\" x2=\"62\" y2=\"122.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"126.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"57\" y1=\"99\" x2=\"62\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"103\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"57\" y1=\"75.3\" x2=\"62\" y2=\"75.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"79.3\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"57\" y1=\"51.7\" x2=\"62\" y2=\"51.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"55.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"62\" y1=\"170\" x2=\"311\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"318,170 311,172.9 311,167.1\" fill=\"#0f172a\"/><line x1=\"62\" y1=\"170\" x2=\"62\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"62,18 64.9,25 59.1,25\" fill=\"#0f172a\"/><text x=\"316\" y=\"188\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><text x=\"68\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v² (m²/s²)</text><line x1=\"62\" y1=\"170\" x2=\"300\" y2=\"28\" stroke=\"#0f6e56\" stroke-width=\"2.2\"/><circle cx=\"161.2\" cy=\"110.8\" r=\"3.8\" fill=\"#1d4ed8\"/><circle cx=\"260.3\" cy=\"51.7\" r=\"3.8\" fill=\"#1d4ed8\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,63 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "1,25 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "2,5 m/s²",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        },
+        {
+          "id": "d",
+          "text": "5,0 m/s²",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pente de la droite vaut k = 5,0/2,0 = 2,5 m/s², et v² = 2 a x donne k = 2a, donc a = k/2 = 1,25 m/s² ✓. Lire la pente comme l'accélération donne 2,5 m/s² ; 5,0 m/s² double encore la pente au lieu de la diviser par deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide part du repos ; le graphe x = f(t²) est une droite passant par l'origine et par le point (t² = 4,0 s² ; x = 6,0 m). Quelle est la valeur de son accélération ?\n<svg viewBox=\"0 0 340 200\"><title>Graphe x en fonction de t² : droite passant par l'origine et par le point (4,0 ; 6,0)</title><line x1=\"62\" y1=\"170\" x2=\"62\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"62\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"109.6\" y1=\"170\" x2=\"109.6\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"109.6\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"157.2\" y1=\"170\" x2=\"157.2\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"157.2\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"204.8\" y1=\"170\" x2=\"204.8\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"204.8\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"252.4\" y1=\"170\" x2=\"252.4\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"252.4\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"300\" y1=\"170\" x2=\"300\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"300\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"57\" y1=\"170\" x2=\"62\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"174\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"57\" y1=\"134.5\" x2=\"62\" y2=\"134.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"138.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"57\" y1=\"99\" x2=\"62\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"103\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"57\" y1=\"63.5\" x2=\"62\" y2=\"63.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"67.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"57\" y1=\"28\" x2=\"62\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"32\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"62\" y1=\"170\" x2=\"311\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"318,170 311,172.9 311,167.1\" fill=\"#0f172a\"/><line x1=\"62\" y1=\"170\" x2=\"62\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"62,18 64.9,25 59.1,25\" fill=\"#0f172a\"/><text x=\"316\" y=\"188\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t² (s²)</text><text x=\"68\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><line x1=\"62\" y1=\"170\" x2=\"300\" y2=\"36.9\" stroke=\"#0f6e56\" stroke-width=\"2.2\"/><circle cx=\"157.2\" cy=\"116.8\" r=\"3.8\" fill=\"#1d4ed8\"/><circle cx=\"252.4\" cy=\"63.5\" r=\"3.8\" fill=\"#1d4ed8\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,75 m/s²",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        },
+        {
+          "id": "b",
+          "text": "1,5 m/s²",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        },
+        {
+          "id": "c",
+          "text": "3,0 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "6,0 m/s²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec x = ½ a t², la pente de x = f(t²) vaut a/2 : ici 6,0/4,0 = 1,5 m/s², donc a = 2 × 1,5 = 3,0 m/s² ✓. Prendre la pente pour l'accélération donne 1,5 m/s² ; la diviser encore par deux donne 0,75 m/s² ; 6,0 est simplement la valeur lue de x.",
+      "difficulty": 2
+    }
+  ]
+}

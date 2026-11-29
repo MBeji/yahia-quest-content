@@ -1,0 +1,137 @@
+{
+  "title": "Test de compréhension ⭐ : Énergie cinétique",
+  "questions": [
+    {
+      "prompt": "Une moto de masse totale 200 kg roule à 54 km/h dans le référentiel terrestre. Quelle est son énergie cinétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 500 J",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        },
+        {
+          "id": "b",
+          "text": "22 500 J"
+        },
+        {
+          "id": "c",
+          "text": "45 000 J",
+          "misconceptionTag": "phys.ec.facteur-demi-oublie"
+        },
+        {
+          "id": "d",
+          "text": "291 600 J",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On convertit d'abord la vitesse : 54 / 3,6 = 15 m/s. Puis Ec = ½ × 200 × 15² = 22 500 J ✓. Sans le facteur ½, on trouverait 45 000 J ; sans élever la vitesse au carré, 1 500 J ; et en prenant 54 au lieu de 15, 291 600 J, plus de treize fois trop.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La vitesse d'un solide en translation devient trois fois plus grande, sa masse restant la même. Que devient son énergie cinétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est multipliée par 3",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        },
+        {
+          "id": "b",
+          "text": "Elle est multipliée par 6"
+        },
+        {
+          "id": "c",
+          "text": "Elle est multipliée par 9"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par 27"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ec = ½ m v² contient v au carré : avec 3 v, on obtient ½ m (3 v)² = 9 × (½ m v²), donc Ec est multipliée par 9 ✓. Multiplier par 3 reviendrait à croire Ec proportionnelle à v. Les autres facteurs ne correspondent pas à la mise au carré de 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide glisse sans frottement sur un plan incliné. Quel est le travail de la réaction du plan sur le solide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moteur, car la réaction soutient le solide tout au long de la descente",
+          "misconceptionTag": "phys.ec.travail-normale-non-nul"
+        },
+        {
+          "id": "b",
+          "text": "Résistant, car la réaction s'oppose au poids du solide",
+          "misconceptionTag": "phys.ec.travail-normale-non-nul"
+        },
+        {
+          "id": "c",
+          "text": "Opposé à celui du poids, car la réaction équilibre le poids",
+          "misconceptionTag": "phys.ec.travail-normale-non-nul"
+        },
+        {
+          "id": "d",
+          "text": "Nul, car la réaction est perpendiculaire au déplacement du solide"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans frottement, la réaction est perpendiculaire au plan, donc à chaque déplacement du solide : cos90° = 0 et W(R) = 0 ✓. Sur un plan incliné, elle n'équilibre pas le poids, dont le travail n'est pas nul : elle ne peut donc pas avoir un travail opposé. Une force n'aide ni ne freine un déplacement qui lui est perpendiculaire.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux billes, de masses m et 2m, sont lâchées sans vitesse initiale de la même hauteur h. On néglige l'air. Que peut-on dire de leurs vitesses à l'arrivée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux arrivent avec la même vitesse, car la masse se simplifie dans ½ m v² = m g h"
+        },
+        {
+          "id": "b",
+          "text": "La bille de masse 2m arrive deux fois plus vite, car son poids est deux fois plus grand",
+          "misconceptionTag": "phys.ec.chute-vitesse-depend-masse"
+        },
+        {
+          "id": "c",
+          "text": "La bille de masse m arrive plus vite, car elle a moins de masse à mettre en mouvement",
+          "misconceptionTag": "phys.ec.chute-vitesse-depend-masse"
+        },
+        {
+          "id": "d",
+          "text": "La bille de masse 2m arrive √2 fois plus vite, car son énergie cinétique est doublée",
+          "misconceptionTag": "phys.ec.chute-vitesse-depend-masse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour chaque bille, ΔEc = W(P) donne ½ m v² = m g h. La masse m figure des deux côtés et se simplifie : v = √(2 g h), identique pour les deux billes ✓. Le poids double bien pour la bille de masse 2m, mais l'énergie qu'il faut fournir double aussi : le gain de vitesse ne change pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide en translation passe en A avec une vitesse non nulle, puis en B, en montant sur un plan incliné rugueux. Il subit son poids P, la réaction normale Rn et le frottement f. Quelle relation traduit le théorème de l'énergie cinétique entre A et B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ec(B) − Ec(A) = W(f)",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+        },
+        {
+          "id": "b",
+          "text": "Ec(B) − Ec(A) = W(P) + W(Rn)",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+        },
+        {
+          "id": "c",
+          "text": "Ec(B) = W(P) + W(f)"
+        },
+        {
+          "id": "d",
+          "text": "Ec(B) − Ec(A) = W(P) + W(f)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le théorème écrit que la variation d'énergie cinétique est la somme des travaux de toutes les forces : Ec(B) − Ec(A) = W(P) + W(Rn) + W(f), avec W(Rn) = 0 car Rn est perpendiculaire au déplacement ✓. Il faut garder le poids et le frottement, et conserver Ec(A), non nulle ici : écrire Ec(B) seule reviendrait à supposer un départ au repos.",
+      "difficulty": 2
+    }
+  ]
+}
