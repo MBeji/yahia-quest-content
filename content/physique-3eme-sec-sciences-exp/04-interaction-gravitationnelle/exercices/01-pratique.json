@@ -1,0 +1,151 @@
+{
+  "title": "⭐ Exercice : Premiers pas dans la gravitation",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Quelle expression donne la valeur commune des deux forces de gravitation entre deux corps ponctuels (A) et (B) distants de r ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F = G·m(A)·m(B) / r²"
+        },
+        {
+          "id": "b",
+          "text": "F = G·m(A)·m(B) / r",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "F = G·(m(A) + m(B)) / r²"
+        },
+        {
+          "id": "d",
+          "text": "F = m(A)·m(B) / (G·r²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La loi de Newton donne F = G·m(A)·m(B) / r² : la valeur est proportionnelle au produit des masses et inversement proportionnelle au carré de la distance ✓. Diviser par r seulement ferait varier la force en 1/r, ce qui n'est pas la loi. Additionner les masses remplace le produit par une somme, et mettre G au dénominateur inverse son rôle : G multiplie le produit des masses.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux corps ponctuels de masses 5,0 kg et 8,0 kg sont distants de 2,0 m. Quelle est la valeur commune des forces de gravitation, en unités de 10⁻¹⁰ N ? (G = 6,67·10⁻¹¹ N·m²·kg⁻², résultat arrondi au centième)",
+      "answerKey": {
+        "value": 6.67,
+        "tolerance": 0.05,
+        "unit": "× 10⁻¹⁰ N"
+      },
+      "explanation": "Les données sont en unités du système international. F = G·m(A)·m(B) / r² = 6,67·10⁻¹¹ × 5,0 × 8,0 / (2,0)² = 6,67·10⁻¹¹ × 40 / 4,0 = 6,67·10⁻¹⁰ N, soit 6,67 en unités de 10⁻¹⁰ N ✓. Vérification : 40 / 4 = 10, donc F = 10·G.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux sphères homogènes de rayon 10 cm sont posées l'une contre l'autre. Quelle distance r met-on dans la loi de gravitation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 cm",
+          "misconceptionTag": "phys.grav.distance-surface-au-lieu-des-centres"
+        },
+        {
+          "id": "b",
+          "text": "10 cm"
+        },
+        {
+          "id": "c",
+          "text": "20 cm"
+        },
+        {
+          "id": "d",
+          "text": "40 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une sphère homogène est remplacée par un point placé en son centre, et r est la distance entre les centres : au contact, r = 10 cm + 10 cm = 20 cm ✓. La valeur 0 cm est la distance entre les surfaces, qui donnerait une force infinie. La valeur 10 cm ne compte qu'un rayon, alors que chaque centre est à 10 cm de la surface de sa sphère, soit 20 cm entre les deux. La valeur 40 cm additionne des diamètres au lieu de rayons.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le Soleil est mille fois plus massif que Jupiter. Quel est le rapport ‖F⃗(S/J)‖ / ‖F⃗(J/S)‖ des valeurs des deux forces d'interaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il vaut 0, car le Soleil reste pratiquement immobile"
+        },
+        {
+          "id": "b",
+          "text": "Il vaut 1/1000, car Jupiter est mille fois moins massif",
+          "misconceptionTag": "phys.grav.grande-masse-grande-force"
+        },
+        {
+          "id": "c",
+          "text": "Il vaut 1, car les deux forces ont la même valeur"
+        },
+        {
+          "id": "d",
+          "text": "Il vaut 1000, car le Soleil est mille fois plus massif",
+          "misconceptionTag": "phys.grav.grande-masse-grande-force"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux forces de l'interaction gravitationnelle sont opposées et de même valeur G·m(S)·m(J) / r² : le rapport de leurs valeurs vaut donc 1 ✓. La masse plus grande ou plus petite d'un astre ne change pas la valeur de la force qu'il exerce : la formule est symétrique en m(S) et m(J). La valeur 0 est fausse aussi : le Soleil subit bien une force, mais son effet sur lui est faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un même point B, un corps de masse 1 kg subit une force gravitationnelle de 5 N, et un corps de masse 3 kg y subit une force de 15 N. Que vaut le champ de gravitation en B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 N·kg⁻¹, moyenne des forces 5 N et 15 N subies par les deux corps",
+          "misconceptionTag": "phys.grav.champ-depend-de-la-masse-temoin"
+        },
+        {
+          "id": "b",
+          "text": "15 N·kg⁻¹, valeur obtenue avec le corps le plus lourd placé en B",
+          "misconceptionTag": "phys.grav.champ-depend-de-la-masse-temoin"
+        },
+        {
+          "id": "c",
+          "text": "5 N·kg⁻¹ pour le premier corps et 15 N·kg⁻¹ pour le second, selon la masse",
+          "misconceptionTag": "phys.grav.champ-depend-de-la-masse-temoin"
+        },
+        {
+          "id": "d",
+          "text": "5 N·kg⁻¹ : le rapport force sur masse est le même pour les deux corps"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le champ est le rapport de la force à la masse du corps placé en B : 5 N / 1 kg = 5 N·kg⁻¹ et 15 N / 3 kg = 5 N·kg⁻¹ ✓. Les deux corps donnent la même valeur, car la force est proportionnelle à la masse : le champ est une propriété du point B, pas du corps qu'on y place. La valeur 15 N·kg⁻¹ confond la force du second corps avec le champ, la moyenne 10 N·kg⁻¹ est celle des deux forces, 5 N et 15 N, et non un champ, et la réponse à deux valeurs fait dépendre le champ de la masse du corps.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un caillou de masse 2,5 kg est transporté sur la Lune, où le champ de pesanteur vaut ‖g⃗‖ = 1,6 N·kg⁻¹ (sur Terre : 9,8 N·kg⁻¹). Quelle est sa masse sur la Lune ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,41 kg",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2,5 kg"
+        },
+        {
+          "id": "c",
+          "text": "4,0 kg",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        },
+        {
+          "id": "d",
+          "text": "15 kg",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse mesure la quantité de matière du caillou : elle ne dépend pas du lieu et reste 2,5 kg ✓. C'est son poids P = m·‖g⃗‖ qui change : 2,5 × 1,6 = 4,0 N sur la Lune, au lieu de 2,5 × 9,8 = 24,5 N sur Terre. Les valeurs 0,41 kg, 4,0 kg et 15 kg viennent de produits ou de quotients qui mélangent la masse (en kg) et le poids (en N).",
+      "difficulty": 2
+    }
+  ]
+}

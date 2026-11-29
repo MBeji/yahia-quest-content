@@ -81,54 +81,57 @@
       "difficulty": 2
     },
     {
-      "prompt": "En un point M règne un champ E⃗ dirigé vers la droite. Une charge négative q est placée en M (figure). Dans quel sens la force électrique F⃗ s'exerce-t-elle sur elle ?\n<svg viewBox=\"0 0 260 82\"><title>Un champ E en un point M et une charge négative q placée en M</title><circle cx=\"60\" cy=\"45\" r=\"3.2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"60\" y1=\"45\" x2=\"112\" y2=\"45\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"120,45 111,49 111,41\" fill=\"#0f6e56\"/><text x=\"90\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><circle cx=\"190\" cy=\"45\" r=\"10\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"190\" y=\"49.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"190\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">q</text></svg>",
+      "prompt": "En un point M règne un champ E⃗ dirigé vers la droite. Une charge négative q est placée en M (figure). Quel est le sens de la force électrique F⃗ sur q, et comment s'écrit sa valeur ?\n<svg viewBox=\"0 0 260 82\"><title>Une charge négative q placée au point M, où règne un champ E dirigé vers la droite</title><line x1=\"60\" y1=\"45\" x2=\"112\" y2=\"45\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"120,45 111,49 111,41\" fill=\"#0f6e56\"/><text x=\"96\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><circle cx=\"60\" cy=\"45\" r=\"10\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"60\" y=\"49.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"60\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">q en M</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "Vers le bas"
+          "text": "Vers la gauche, avec F = |q|·E"
         },
         {
           "id": "b",
-          "text": "Vers la gauche"
-        },
-        {
-          "id": "c",
-          "text": "Vers la droite",
+          "text": "Vers la droite, avec F = |q|·E",
           "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
         },
         {
-          "id": "d",
-          "text": "Vers le haut"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "La force est F⃗ = q·E⃗ avec q < 0 : F⃗ a le sens contraire de E⃗, donc elle est dirigée vers la gauche ✓. Une force dans le sens de E⃗ conviendrait à une charge positive. La force électrique est portée par la direction du champ : elle ne peut être ni verticale ici ni perpendiculaire à E⃗.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Une ligne de champ est un demi-cercle orienté de la gauche vers la droite en passant par le haut. En un point P de la partie gauche de la ligne (figure), comment est le vecteur champ E⃗ ?\n<svg viewBox=\"0 0 220 150\"><title>Une ligne de champ en demi-cercle, orientée de la gauche vers la droite, et un point P sur cette ligne</title><path d=\"M25 130 L25.1 125.6 L25.5 121.1 L26 116.7 L26.9 112.3 L27.9 108 L29.2 103.7 L30.6 99.5 L32.3 95.4 L34.3 91.4 L36.4 87.5 L38.7 83.7 L41.2 80 L43.9 76.5 L46.8 73.1 L49.9 69.9 L53.1 66.8 L56.5 63.9 L60 61.2 L63.7 58.7 L67.5 56.4 L71.4 54.3 L75.4 52.3 L79.5 50.6 L83.7 49.2 L88 47.9 L92.3 46.9 L96.7 46 L101.1 45.5 L105.6 45.1 L110 45 L114.4 45.1 L118.9 45.5 L123.3 46 L127.7 46.9 L132 47.9 L136.3 49.2 L140.5 50.6 L144.6 52.3 L148.6 54.3 L152.5 56.4 L156.3 58.7 L160 61.2 L163.5 63.9 L166.9 66.8 L170.1 69.9 L173.2 73.1 L176.1 76.5 L178.8 80 L181.3 83.7 L183.6 87.5 L185.7 91.4 L187.7 95.4 L189.4 99.5 L190.8 103.7 L192.1 108 L193.1 112.3 L194 116.7 L194.5 121.1 L194.9 125.6 L195 130\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"195,130 190.5,120 199.5,120\" fill=\"#0f172a\"/><circle cx=\"49.9\" cy=\"69.9\" r=\"3.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"37.9\" y=\"63.9\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text></svg>",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tangent à la ligne, dans le sens de la flèche"
-        },
-        {
-          "id": "b",
-          "text": "Tangent à la ligne, dans le sens contraire de la flèche"
-        },
-        {
           "id": "c",
-          "text": "Perpendiculaire à la ligne, dirigé vers l'intérieur du demi-cercle",
-          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+          "text": "Vers la gauche, avec F = q·E, valeur négative",
+          "misconceptionTag": "phys.elec.signe-dans-la-valeur"
         },
         {
           "id": "d",
-          "text": "Perpendiculaire à la ligne, dirigé vers l'extérieur du demi-cercle",
-          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+          "text": "Vers la droite, avec F = q·E",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une ligne de champ est tangente à E⃗ en chacun de ses points et orientée dans le sens de E⃗ : en P, E⃗ est donc tangent au demi-cercle et dirigé dans le sens de la flèche, ici vers le haut et la droite ✓. Un vecteur perpendiculaire à la ligne ne serait pas porté par la direction du champ ; un vecteur tangent mais de sens contraire contredirait l'orientation de la ligne.",
+      "explanation": "La force est F⃗ = q·E⃗ avec q < 0 : F⃗ a le sens contraire de E⃗, donc elle est dirigée vers la gauche ✓. Sa valeur est F = |q|·E, toujours positive : le signe de q donne le sens du vecteur, pas celui de la valeur. Une force dans le sens de E⃗ conviendrait à une charge positive ; écrire une valeur négative confond le vecteur et sa valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ligne de champ est un demi-cercle orienté de la gauche vers la droite en passant par le haut. Une charge négative q est placée en un point P de la partie gauche de la ligne (figure). Comment est la force électrique F⃗ exercée sur q ?\n<svg viewBox=\"0 0 220 150\"><title>Une ligne de champ en demi-cercle, orientée de la gauche vers la droite, et un point P sur cette ligne</title><path d=\"M25 130 L25.1 125.6 L25.5 121.1 L26 116.7 L26.9 112.3 L27.9 108 L29.2 103.7 L30.6 99.5 L32.3 95.4 L34.3 91.4 L36.4 87.5 L38.7 83.7 L41.2 80 L43.9 76.5 L46.8 73.1 L49.9 69.9 L53.1 66.8 L56.5 63.9 L60 61.2 L63.7 58.7 L67.5 56.4 L71.4 54.3 L75.4 52.3 L79.5 50.6 L83.7 49.2 L88 47.9 L92.3 46.9 L96.7 46 L101.1 45.5 L105.6 45.1 L110 45 L114.4 45.1 L118.9 45.5 L123.3 46 L127.7 46.9 L132 47.9 L136.3 49.2 L140.5 50.6 L144.6 52.3 L148.6 54.3 L152.5 56.4 L156.3 58.7 L160 61.2 L163.5 63.9 L166.9 66.8 L170.1 69.9 L173.2 73.1 L176.1 76.5 L178.8 80 L181.3 83.7 L183.6 87.5 L185.7 91.4 L187.7 95.4 L189.4 99.5 L190.8 103.7 L192.1 108 L193.1 112.3 L194 116.7 L194.5 121.1 L194.9 125.6 L195 130\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"195,130 190.5,120 199.5,120\" fill=\"#0f172a\"/><circle cx=\"49.9\" cy=\"69.9\" r=\"3.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"37.9\" y=\"63.9\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Portée par la tangente en P, dans le sens de la flèche",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "b",
+          "text": "Portée par la tangente en P, dans le sens contraire de la flèche"
+        },
+        {
+          "id": "c",
+          "text": "Perpendiculaire à la ligne, dirigée vers l'intérieur du demi-cercle",
+          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+        },
+        {
+          "id": "d",
+          "text": "Perpendiculaire à la ligne, dirigée vers l'extérieur du demi-cercle",
+          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En P, E⃗ est tangent à la ligne et orienté comme elle. Pour q < 0, F⃗ = q·E⃗ a le sens contraire de E⃗ : elle est portée par la tangente, dans le sens contraire de la flèche, ici vers le bas et la gauche ✓. Dans le sens de la flèche, ce serait la force sur une charge positive ; une force perpendiculaire à la ligne ne serait pas portée par la direction du champ.",
       "difficulty": 2
     }
   ]

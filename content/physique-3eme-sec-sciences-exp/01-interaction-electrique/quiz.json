@@ -72,11 +72,12 @@
         },
         {
           "id": "d",
-          "text": "Il s'annule, car deux charges témoins se gênent"
+          "text": "Il est multiplié par 4",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le champ E⃗(M) = F⃗/q ne dépend pas de la charge placée en M : avec 2q, la force est doublée, mais le rapport F⃗/(2q) reste égal à F⃗/q ✓. Dire que le champ est multiplié par 2 confond le champ et la force ; dire qu'il est divisé par 2 lit le rapport à l'envers. Il n'y a d'ailleurs qu'une seule charge témoin à la fois en M.",
+      "explanation": "Le champ E⃗(M) = F⃗/q ne dépend pas de la charge placée en M : avec 2q, la force est doublée, mais le rapport F⃗/(2q) reste égal à F⃗/q ✓. Dire que le champ est multiplié par 2 confond le champ et la force ; dire qu'il est divisé par 2 lit le rapport à l'envers. Multiplier par 4 confondrait la dépendance du champ avec celle, en carré, de la distance : le champ n'est multiplié par aucun facteur, puisque q n'intervient pas.",
       "difficulty": 1
     },
     {
@@ -84,8 +85,8 @@
       "options": [
         {
           "id": "a",
-          "text": "−1,8·10³ N·C⁻¹, centripète",
-          "misconceptionTag": "phys.elec.signe-dans-la-valeur"
+          "text": "1,8·10² N·C⁻¹, centrifuge",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
         },
         {
           "id": "b",
@@ -103,15 +104,15 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "E = K·|Q| / AM² = 9·10⁹ × 2,0·10⁻⁹ / (0,10)² = 18 / 1,0·10⁻² = 1,8·10³ N·C⁻¹ ✓. Q est négative : le champ est centripète, dirigé de M vers A. Une valeur de champ est toujours positive, donc un signe moins n'a pas de sens ; 1,8·10² N·C⁻¹ divise par AM au lieu de AM² ; un champ centrifuge est celui d'une charge positive.",
+      "explanation": "E = K·|Q| / AM² = 9·10⁹ × 2,0·10⁻⁹ / (0,10)² = 18 / 1,0·10⁻² = 1,8·10³ N·C⁻¹ ✓. Q est négative : le champ est centripète, dirigé de M vers A. 1,8·10² N·C⁻¹ divise par AM au lieu de AM² ; un champ centrifuge est celui d'une charge positive, et la valeur d'un champ est toujours positive : le signe de Q ne se met pas dans la valeur, il donne le sens.",
       "difficulty": 2
     },
     {
-      "prompt": "Un spectre électrique est relevé entre deux plaques conductrices parallèles (figure). À quel champ correspond-il ?\n<svg viewBox=\"0 0 260 150\"><title>Lignes de champ relevées entre deux plaques</title><rect x=\"30\" y=\"20\" width=\"200\" height=\"8\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"122\" width=\"200\" height=\"8\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"60,122 56,113 64,113\" fill=\"#0f172a\"/><line x1=\"95\" y1=\"28\" x2=\"95\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"95,122 91,113 99,113\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"28\" x2=\"130\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"130,122 126,113 134,113\" fill=\"#0f172a\"/><line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"165,122 161,113 169,113\" fill=\"#0f172a\"/><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"200,122 196,113 204,113\" fill=\"#0f172a\"/></svg>",
+      "prompt": "Un spectre électrique est relevé dans une région de l'espace (figure). Quel champ représente-t-il ?\n<svg viewBox=\"0 0 260 150\"><title>Lignes de champ droites, parallèles et orientées vers le bas</title><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"60,122 56,113 64,113\" fill=\"#0f172a\"/><line x1=\"95\" y1=\"28\" x2=\"95\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"95,122 91,113 99,113\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"28\" x2=\"130\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"130,122 126,113 134,113\" fill=\"#0f172a\"/><line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"165,122 161,113 169,113\" fill=\"#0f172a\"/><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"200,122 196,113 204,113\" fill=\"#0f172a\"/></svg>",
       "options": [
         {
           "id": "a",
-          "text": "Champ d'une charge ponctuelle"
+          "text": "Champ d'une charge ponctuelle isolée"
         },
         {
           "id": "b",
@@ -119,7 +120,7 @@
         },
         {
           "id": "c",
-          "text": "Champ uniforme entre deux plaques"
+          "text": "Champ uniforme, identique en tout point"
         },
         {
           "id": "d",
@@ -127,7 +128,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Les lignes de champ sont des droites parallèles, perpendiculaires aux plaques : c'est la forme du spectre d'un champ uniforme, où E⃗ est le même en tout point ✓. Le champ d'une charge ponctuelle est fait de droites issues d'un point ; celui de deux charges est fait de lignes courbes qui vont de l'une à l'autre ou qui s'écartent.",
+      "explanation": "Les lignes de champ sont des droites parallèles, de même sens et également espacées : c'est la forme du spectre d'un champ uniforme, où E⃗ est le même en tout point ✓ ; c'est le champ que l'on obtient entre deux plaques planes parallèles chargées. Le champ d'une charge ponctuelle est fait de droites issues d'un point ; celui de deux charges est fait de lignes courbes qui vont de l'une à l'autre ou qui s'écartent.",
       "difficulty": 1
     }
   ]

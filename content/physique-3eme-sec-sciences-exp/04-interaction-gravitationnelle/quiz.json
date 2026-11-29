@@ -1,0 +1,119 @@
+{
+  "title": "Test de compréhension ⭐ : L'interaction gravitationnelle",
+  "questions": [
+    {
+      "prompt": "La Terre attire une pomme avec une force de valeur 0,98 N. Quelle affirmation est correcte pour la force exercée par la pomme sur la Terre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est bien plus petite, car la pomme a une masse très faible",
+          "misconceptionTag": "phys.grav.grande-masse-grande-force"
+        },
+        {
+          "id": "b",
+          "text": "Elle a la même valeur, 0,98 N, mais le sens contraire"
+        },
+        {
+          "id": "c",
+          "text": "Elle a la même valeur, 0,98 N, et le même sens"
+        },
+        {
+          "id": "d",
+          "text": "Elle est bien plus grande, car la Terre a une masse très grande",
+          "misconceptionTag": "phys.grav.grande-masse-grande-force"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux forces de l'interaction gravitationnelle sont opposées et de même valeur : la force de la pomme sur la Terre vaut donc aussi 0,98 N, avec le sens contraire de celle de la Terre sur la pomme ✓. La formule F = G·m(A)·m(B) / r² est symétrique en m(A) et m(B), donc la masse plus grande ou plus faible d'un des corps ne change pas la valeur. Deux forces d'interaction ne peuvent pas avoir le même sens : elles sont opposées.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La distance entre deux corps ponctuels est doublée. Que devient la valeur de la force de gravitation entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est divisée par 2",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "Elle est divisée par 4"
+        },
+        {
+          "id": "c",
+          "text": "Elle est multipliée par 4"
+        },
+        {
+          "id": "d",
+          "text": "Elle est divisée par 8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur est F = G·m(A)·m(B) / r², inversement proportionnelle au carré de la distance : si r est multiplié par 2, r² est multiplié par 4, donc F est divisée par 4 ✓. Une division par 2 correspondrait à une variation en 1/r, qui n'est pas celle de la loi de Newton. Une multiplication par 4 inverserait le sens de la variation : la force diminue quand les corps s'éloignent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la surface de Mars, de masse 6,4·10²³ kg et de rayon 3,4·10³ km, quelle est la valeur du champ de gravitation, en N·kg⁻¹, arrondie au dixième ? (G = 6,67·10⁻¹¹ N·m²·kg⁻²)",
+      "answerKey": {
+        "value": 3.7,
+        "tolerance": 0.05,
+        "unit": "N·kg⁻¹"
+      },
+      "explanation": "On convertit R = 3,4·10³ km = 3,4·10⁶ m. La valeur du champ à la surface est ‖𝒢⃗‖ = G·M / R² = 6,67·10⁻¹¹ × 6,4·10²³ / (3,4·10⁶)² = 4,27·10¹³ / 1,156·10¹³ = 3,7 N·kg⁻¹ ✓. Vérification d'ordre de grandeur : Mars est moins massive que la Terre mais plus petite, et son champ vaut un peu plus du tiers de celui de la Terre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La Terre exerce une force attractive sur la Lune, et pourtant la Lune ne tombe pas sur la Terre. Comment l'expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Lune est trop légère pour que la force de la Terre puisse la faire tomber vers elle"
+        },
+        {
+          "id": "b",
+          "text": "La force exercée par la Lune sur la Terre annule celle que la Terre exerce sur la Lune",
+          "misconceptionTag": "phys.grav.orbite-attraction-compensee"
+        },
+        {
+          "id": "c",
+          "text": "La Lune est aussi attirée par le Soleil, dont la force compense exactement celle de la Terre",
+          "misconceptionTag": "phys.grav.orbite-attraction-compensee"
+        },
+        {
+          "id": "d",
+          "text": "Sa vitesse, qui l'emporterait en ligne droite, est déviée à chaque instant par la Terre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "D'après le principe d'inertie, la Lune tendrait à aller en ligne droite à vitesse constante ; la force attractive de la Terre dévie sans cesse sa trajectoire, et le bilan est un mouvement circulaire autour de la Terre ✓. Les deux forces de l'interaction Terre-Lune s'appliquent à deux corps différents : elles ne peuvent pas s'annuler. Une force compensatrice du Soleil laisserait la Lune sans accélération, donc en ligne droite, pas en orbite. Une masse faible ne protège pas de l'attraction : tous les corps sont attirés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quels astres provoquent les marées des océans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La Lune seule, car c'est l'astre le plus proche de la Terre",
+          "misconceptionTag": "phys.grav.marees-un-seul-astre"
+        },
+        {
+          "id": "b",
+          "text": "Le Soleil seul, car c'est l'astre le plus massif du système solaire",
+          "misconceptionTag": "phys.grav.marees-un-seul-astre"
+        },
+        {
+          "id": "c",
+          "text": "La Lune et le Soleil, qui attirent tous deux les eaux des océans"
+        },
+        {
+          "id": "d",
+          "text": "La seule rotation de la Terre sur elle-même, sans attraction d'un astre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les marées résultent des attractions exercées par la Lune et par le Soleil sur la Terre, et surtout sur les eaux des océans ✓. Attribuer le phénomène à la Lune seule oublie le Soleil, et inversement : c'est leur position relative qui distingue marées de vives eaux et de mortes eaux. Une rotation sans attraction ne peut pas expliquer l'oscillation du niveau de la mer.",
+      "difficulty": 2
+    }
+  ]
+}

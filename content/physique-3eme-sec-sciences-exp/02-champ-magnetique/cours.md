@@ -127,7 +127,7 @@ Dans la figure, la flèche verte dans l'aimant montre la ligne qui va du pôle s
 Entre les deux branches de l'aimant en U, les lignes de la figure sont parallèles, de même sens, et le vecteur B⃗ garde la même valeur : c'est ce qu'on appelle un champ uniforme.
 
 ::: propriete
-**Champ uniforme** — Un champ magnétique est uniforme dans une région si, en tout point de cette région, B⃗ garde la même direction, le même sens et la même valeur : ses lignes y sont des droites parallèles, de même sens. Exemples : entre les branches d'un aimant en U, le champ terrestre dans une petite région, l'intérieur d'un solénoïde parcouru par un courant continu. Cas limite : autour d'un aimant droit, le champ n'est uniforme nulle part, car la direction de B⃗ change d'un point à l'autre.
+**Champ uniforme** — Un champ magnétique est uniforme dans une région si, en tout point de cette région, B⃗ garde la même direction, le même sens et la même valeur : ses lignes y sont des droites parallèles, de même sens. Exemples : entre les branches d'un aimant en U, le champ terrestre dans une petite région, l'intérieur d'un solénoïde long parcouru par un courant continu. Cas limite : autour d'un aimant droit, le champ n'est uniforme nulle part, car la direction de B⃗ change d'un point à l'autre.
 :::
 
 ::: verifie À toi : sous l'aimant
@@ -152,10 +152,10 @@ Le champ a-t-il changé, et quelle valeur faut-il retenir pour ‖B⃗‖ ?
 :::
 
 ::: figure La pastille ne lit que la projection Bm de B⃗ sur son axe : Bm = B cos α
-<svg viewBox="0 0 340 210"><title>Sonde de teslamètre : la pastille, d'axe incliné de l'angle α sur le champ B, mesure la composante Bm de B suivant son axe</title><line x1="70" y1="170" x2="145" y2="40.1" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/><line x1="110" y1="100.7" x2="230" y2="170" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="132.9" y1="33.1" x2="157.1" y2="47.1" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/><line x1="70" y1="170" x2="221.9" y2="170" stroke="#0f6e56" stroke-width="2.8" stroke-linecap="round"/><polygon points="230,170 221,174.5 221,165.5" fill="#0f6e56"/><line x1="70" y1="170" x2="110" y2="100.7" stroke="#b45309" stroke-width="4.2" stroke-linecap="round"/><path d="M 110 170 A 40 40 0 0 0 90 135.4" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="170" r="3.5" fill="#0f172a"/><text x="150" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="122" y="152" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">α</text><text x="82" y="126" text-anchor="end" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Bm</text><text x="157" y="44.1" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">axe de la pastille</text></svg>
+<svg viewBox="0 0 340 210"><title>Sonde de teslamètre : la pastille, d'axe incliné de l'angle α sur le champ B, mesure la composante Bm de B suivant son axe</title><line x1="70" y1="170" x2="145" y2="40.1" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/><line x1="110" y1="100.7" x2="230" y2="170" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/><line x1="132.9" y1="33.1" x2="157.1" y2="47.1" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/><line x1="70" y1="170" x2="221.9" y2="170" stroke="#0f6e56" stroke-width="2.8" stroke-linecap="round"/><polygon points="230,170 221,174.5 221,165.5" fill="#0f6e56"/><line x1="70" y1="170" x2="110" y2="100.7" stroke="#b45309" stroke-width="4.2" stroke-linecap="round"/><path d="M 110 170 A 40 40 0 0 0 90 135.4" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="170" r="3.5" fill="#0f172a"/><text x="150" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="122" y="152" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">α</text><text x="82" y="126" text-anchor="end" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Bm</text><text x="116" y="74" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">axe = tige</text></svg>
 :::
 
-Dans la figure, l'axe de la pastille fait l'angle α avec B⃗ ; le segment orange Bm est la projection de B⃗ sur cet axe, c'est-à-dire ce que lit l'appareil. Les 60° du tracé sont une valeur d'illustration.
+Dans la figure, la sonde est axiale : l'axe de la pastille est la direction de la tige (trait noir épais), le petit trait en haut n'étant que la pastille vue de côté. Pour simplifier, B⃗ et Bm sont tracés à partir du pied de la tige, mais seule leur direction compte. L'axe de la pastille fait l'angle α avec B⃗ ; le segment orange Bm est la projection de B⃗ sur cet axe, c'est-à-dire ce que lit l'appareil. Les 60° du tracé sont une valeur d'illustration.
 
 ::: exemple Tourner la sonde dans le champ de l'aimant en U (la valeur 65 mT est une donnée d'illustration)
 
@@ -334,7 +334,7 @@ Un solénoïde parcouru par un courant continu a une face nord (par où sortent 
 
 ## 🧮 La valeur du champ d'un solénoïde et sa composition avec le champ terrestre
 
-Un solénoïde de 2000 spires par mètre contient en son centre une aiguille sur pivot vertical. Son axe est perpendiculaire au méridien magnétique. Interrupteur ouvert, l'aiguille pointe vers le nord magnétique. On ferme le circuit : I = 5 mA, et l'aiguille tourne d'un angle α.
+Un solénoïde (considéré comme long) de 2000 spires par mètre contient en son centre une aiguille sur pivot vertical. Son axe est perpendiculaire au méridien magnétique. Interrupteur ouvert, l'aiguille pointe vers le nord magnétique. On ferme le circuit : I = 5 mA, et l'aiguille tourne d'un angle α.
 Quelle est la valeur du champ du solénoïde, et de combien l'aiguille tourne-t-elle ?
 
 ::: definition
@@ -361,11 +361,11 @@ Dans la figure, les flèches sont tracées avec les valeurs du texte : B⃗h ver
 :::
 
 ::: propriete
-**Valeur et cas limite** — ‖B⃗s‖ = μ₀ n I est proportionnelle à I et à n : doubler le nombre de spires en gardant L double B⃗s, tandis que doubler L en gardant N divise B⃗s par 2. Le sens du courant fixe le sens de B⃗s, jamais sa valeur. Cas limite : si B⃗s est opposé à B⃗h et de même valeur (I = I₀ = ‖B⃗h‖ / (μ₀ n)), le champ total est nul et l'aiguille reste dans n'importe quelle orientation ; pour I = 2I₀, B⃗t a la valeur de B⃗h mais est dirigé vers le sud magnétique.
+**Valeur et cas limite** — ‖B⃗s‖ = μ₀ n I est proportionnelle à I et à n : doubler le nombre de spires en gardant L double B⃗s, tandis que doubler L en gardant N divise B⃗s par 2. Le sens du courant fixe le sens de B⃗s, jamais sa valeur. Si l'axe est oblique, B⃗s annule la composante de B⃗h suivant l'axe : pour un axe à 60° de B⃗h, il faut ‖B⃗s‖ = ‖B⃗h‖ cos 60° (le champ total est alors perpendiculaire à l'axe). Cas limite : si B⃗s est opposé à B⃗h et de même valeur (I = I₀ = ‖B⃗h‖ / (μ₀ n)), le champ horizontal total B⃗s + B⃗h est nul, et l'aiguille, sur pivot vertical, reste dans n'importe quelle orientation (B⃗v existe toujours, mais il est vertical) ; pour I = 2I₀, B⃗t a la valeur de B⃗h mais est dirigé vers le sud magnétique.
 :::
 
 ::: verifie À toi : un autre solénoïde
-Un solénoïde long compte N = 300 spires sur L = 0,60 m, avec I = 40 mA, son axe perpendiculaire au méridien magnétique (‖B⃗h‖ = 2·10⁻⁵ T). Calculer ‖B⃗s‖ puis α.
+Un solénoïde (considéré comme long) compte N = 300 spires sur L = 0,60 m, avec I = 40 mA, son axe perpendiculaire au méridien magnétique (‖B⃗h‖ = 2·10⁻⁵ T). Calculer ‖B⃗s‖ puis α.
 
 ---
 

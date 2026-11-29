@@ -1,0 +1,10 @@
+# 📜 Résumé : La force de Laplace et le moteur électrique
+
+- **Force de Laplace** : un conducteur parcouru par un courant et placé dans un champ magnétique subit une force magnétique F⃗ ; il faut le courant ET le champ (courant nul ou champ nul : pas de force), et inverser l'un des deux inverse le sens de F⃗. Notation : ⊙ vecteur sortant, ⊗ vecteur entrant.
+- **Point d'application et direction** : la force est une action répartie, remplacée en champ uniforme par une force unique F⃗ appliquée au milieu de la portion de longueur l qui baigne dans le champ ; F⃗ est perpendiculaire au plan formé par cette portion et B⃗, donc au conducteur et à B⃗.
+- **Sens (règle des trois doigts de la main droite)** : pouce → courant I, index → B⃗, majeur → F⃗ ; permuter index et majeur donne le sens opposé ; inverser I seul ou B⃗ seul inverse F⃗, inverser les deux la laisse inchangée.
+- **Intensité** : ‖F⃗‖ = I·l·‖B⃗‖·sin α, avec α l'angle entre le conducteur et B⃗, F en N, I en A, l en m (portion dans le champ), ‖B⃗‖ en T ; nulle pour α = 0, égale à I·l·‖B⃗‖ pour α = 90°.
+- **Barre sur rails** : à l'équilibre sur des rails lisses, F⃗ s'oppose à la traction du fil et I·l·‖B⃗‖ = M·g ; le sens du courant se déduit de la règle des trois doigts.
+- **Fil suspendu** : un solide mobile autour d'un axe est en équilibre quand la somme des moments est nulle (moment = force × bras de levier, nul si la droite d'action coupe l'axe) ; sin θ = I·l·‖B⃗‖·OA / (m·g·OG), et non tan θ = F/P comme pour un point matériel.
+- **Roue de Barlow** : seul le rayon immergé, parcouru par le courant, subit la force de Laplace ; son moment fait tourner la roue, dont le sens s'inverse avec le courant ou avec le champ ; l'énergie électrique devient énergie cinétique de rotation.
+- **Moteur à courant continu** : rotor (boucle et lames du collecteur), stator (aimant ou électroaimant), balais ; les forces sur les deux côtés forment un couple, de résultante nulle et de moment non nul ; le collecteur inverse le courant à chaque demi-tour, donc le rotor tourne toujours dans le même sens ; énergie électrique en énergie cinétique de rotation.

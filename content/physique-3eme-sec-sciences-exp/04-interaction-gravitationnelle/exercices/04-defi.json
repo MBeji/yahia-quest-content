@@ -1,0 +1,123 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Des balances de torsion aux astéroïdes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un instrument de masse 50 kg est pesé à Tunis au niveau de la mer (‖g⃗₀‖ = 9,80 N·kg⁻¹), puis emporté par une fusée-sonde jusqu'à l'altitude h = 640 km au-dessus de Tunis. On néglige la rotation de la Terre et on prend R(T) = 6390 km. Quel est son poids à cette altitude, en newtons ? (arrondi à l'unité)",
+      "answerKey": {
+        "value": 405,
+        "tolerance": 1,
+        "unit": "N"
+      },
+      "explanation": "On calcule d'abord le champ à l'altitude h : ‖g⃗‖ = ‖g⃗₀‖·R² / (R + h)² = 9,80 × (6390 / 7030)² = 9,80 × 0,826 = 8,10 N·kg⁻¹. La masse reste 50 kg, donc P = m·‖g⃗‖ = 50 × 8,10 = 405 N ✓. Vérification : le poids à Tunis valait 50 × 9,80 = 490 N ; il a baissé d'environ 17 %, ce qui est cohérent avec une altitude de 10 % du rayon. Le piège est de prendre R + h = 640 km, ou de diviser seulement par (R + h)/R au lieu de son carré (on trouverait 445 N).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi les dispositions suivantes de la Terre T, de la Lune L et du Soleil S, lesquelles donnent des marées de vives eaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L est entre T et S, les trois astres étant alignés"
+        },
+        {
+          "id": "b",
+          "text": "T est entre L et S, les trois astres étant alignés"
+        },
+        {
+          "id": "c",
+          "text": "L, T et S forment un triangle rectangle en T"
+        },
+        {
+          "id": "d",
+          "text": "L est plus proche de T que S, quelle que soit la disposition"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Les vives eaux demandent que les attractions de la Lune et du Soleil s'exercent sur une même droite : cela arrive quand les trois astres sont alignés, que la Lune soit entre la Terre et le Soleil ✓ ou que la Terre soit entre la Lune et le Soleil ✓. Un triangle rectangle en T donne des attractions à angle droit, donc des mortes eaux. La Lune est toujours plus proche de la Terre que le Soleil : cette seule distance ne fixe pas le type de marée, qui dépend de la position relative des deux astres.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une pomme de masse 0,20 kg est à la surface de la Terre (M = 6,0·10²⁴ kg). Quel est le rapport de la valeur du champ de gravitation créé par la Terre au niveau de la pomme à celle du champ créé par la pomme au centre de la Terre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il vaut 3·10⁻²⁵, soit le rapport des masses m / M"
+        },
+        {
+          "id": "b",
+          "text": "Il vaut 1, car les deux forces ont la même valeur",
+          "misconceptionTag": "phys.grav.force-egale-mouvement-egal"
+        },
+        {
+          "id": "c",
+          "text": "Il vaut 3·10²⁵, soit le rapport des masses M / m"
+        },
+        {
+          "id": "d",
+          "text": "Il vaut 6·10²⁴, soit la masse de la Terre en kilogrammes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au niveau de la pomme, ‖𝒢⃗_T‖ = G·M / R² ; au centre de la Terre, ‖𝒢⃗_p‖ = G·m / R², avec la même distance R. Le quotient vaut M / m = 6,0·10²⁴ / 0,20 = 3,0·10²⁵ ✓ : G et R² se simplifient. L'erreur classique est de conclure que le rapport vaut 1 parce que les forces sont égales : ce sont les champs, rapport de la force à la masse du corps subissant l'effet, qui diffèrent. Les rapports m / M et M en kilogrammes ne correspondent pas au quotient des deux champs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une expérience de Cavendish, chacune des deux forces gravitationnelles sur les sphères de platine vaut 4,0·10⁻¹⁰ N. La tige a une longueur 2ℓ = 0,20 m et se stabilise avec une torsion α = 2,0·10⁻³ rad. Quelle est la constante de torsion C du fil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻⁸ N·m·rad⁻¹",
+          "misconceptionTag": "phys.grav.cavendish-l-au-lieu-de-2l"
+        },
+        {
+          "id": "b",
+          "text": "4,0·10⁻⁸ N·m·rad⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2,0·10⁻⁷ N·m·rad⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,6·10⁻¹³ N·m·rad⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux forces forment un couple de moment ℳ₂ = F·2ℓ = 4,0·10⁻¹⁰ × 0,20 = 8,0·10⁻¹¹ N·m. À l'équilibre, ℳ₂ = C·α, donc C = 8,0·10⁻¹¹ / 2,0·10⁻³ = 4,0·10⁻⁸ N·m·rad⁻¹ ✓. L'erreur classique est de prendre le bras de levier ℓ au lieu de 2ℓ : on trouve alors 2,0·10⁻⁸ N·m·rad⁻¹. La valeur 2,0·10⁻⁷ divise F par α sans bras de levier, et 1,6·10⁻¹³ multiplie par α au lieu de diviser.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La Terre et la Lune sont à symétrie sphérique, avec m(T) = 81·m(L) et un rayon de la Terre égal aux 11/3 de celui de la Lune. Le champ de gravitation à la surface de la Terre vaut 9,80 N·kg⁻¹. Quelle est la valeur du champ à la surface de la Lune, en N·kg⁻¹ ? (arrondie au centième)",
+      "answerKey": {
+        "value": 1.63,
+        "tolerance": 0.01,
+        "unit": "N·kg⁻¹"
+      },
+      "explanation": "Pour un astre sphérique, ‖𝒢⃗(0)‖ = G·M / R². Le quotient des champs de surface est donc ‖𝒢⃗_L‖ / ‖𝒢⃗_T‖ = (m(L) / m(T))·(R(T) / R(L))² = (1/81) × (11/3)² = 121 / 729. On en déduit ‖𝒢⃗_L‖ = 9,80 × 121 / 729 = 1,63 N·kg⁻¹ ✓, soit à peu près le sixième du champ terrestre. G et les valeurs absolues des masses et des rayons n'interviennent pas : seuls les rapports comptent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un astéroïde de la ceinture principale, de masse 1,0·10¹⁵ kg, est à 3,0 UA du Soleil (masse 2,0·10³⁰ kg ; 1 UA = 1,496·10⁸ km). Quelle est la valeur de la force exercée par le Soleil sur l'astéroïde, en unités de 10¹¹ N ? (G = 6,67·10⁻¹¹ N·m²·kg⁻², arrondie au centième)",
+      "answerKey": {
+        "value": 6.62,
+        "tolerance": 0.05,
+        "unit": "× 10¹¹ N"
+      },
+      "explanation": "On convertit d'abord la distance : r = 3,0 UA = 3,0 × 1,496·10⁸ km = 4,49·10⁸ km = 4,49·10¹¹ m. Puis F = G·m(S)·m(A) / r² = 6,67·10⁻¹¹ × 2,0·10³⁰ × 1,0·10¹⁵ / (4,49·10¹¹)² = 1,334·10³⁵ / 2,01·10²³ = 6,62·10¹¹ N, soit 6,62 en unités de 10¹¹ N ✓. Le piège est d'oublier de convertir les UA en mètres avant d'élever au carré.",
+      "difficulty": 3
+    }
+  ]
+}
