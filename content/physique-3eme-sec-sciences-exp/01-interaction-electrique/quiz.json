@@ -1,0 +1,134 @@
+{
+  "title": "Test de compréhension ⭐ : L'interaction électrique",
+  "questions": [
+    {
+      "prompt": "Une sphère (A) de charge q(A) > 0 et une sphère (B) de charge q(B) < 0 sont placées l'une près de l'autre. Quelle affirmation est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(A) attire (B) et (B) attire (A), avec deux forces de même valeur"
+        },
+        {
+          "id": "b",
+          "text": "(A) attire (B) avec une force plus grande si |q(A)| est supérieur à |q(B)|",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "c",
+          "text": "(A) et (B) se repoussent, car leurs charges sont de signes contraires",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "d",
+          "text": "(A) et (B) n'exercent aucune force l'une sur l'autre, car leurs charges se compensent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les charges sont de signes contraires : l'interaction est attractive, et (A) sur (B), comme (B) sur (A), exercent deux forces opposées de même valeur, portées par la droite (AB) ✓. La valeur commune ne dépend pas de laquelle des deux charges est la plus grande : la formule de Coulomb utilise le produit |q(A)|·|q(B)|, symétrique. Des charges de même signe se repoussent, mais ici les signes sont contraires. Des charges de signes opposés ne s'annulent pas à distance : chacune agit sur l'autre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans l'air, deux objets ponctuels portent q(A) = +3,0 µC et q(B) = +2,0 µC et sont distants de 20 cm. Quelle est la valeur de la force exercée par (A) sur (B) ? (K = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,4·10⁻² N"
+        },
+        {
+          "id": "b",
+          "text": "0,27 N",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "1,35 N"
+        },
+        {
+          "id": "d",
+          "text": "1,35·10¹² N",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On convertit en unités SI : q(A) = 3,0·10⁻⁶ C, q(B) = 2,0·10⁻⁶ C, AB = 0,20 m. F = K·|q(A)|·|q(B)| / AB² = 9·10⁹ × 3,0·10⁻⁶ × 2,0·10⁻⁶ / (0,20)² = 5,4·10⁻² / 4,0·10⁻² = 1,35 N ✓. La valeur 0,27 N vient d'une division par AB au lieu de AB² ; 1,35·10¹² N oublie de convertir les microcoulombs en coulombs ; 5,4·10⁻² N est le numérateur, resté sans division par le carré de la distance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un point M, une charge témoin q subit une force F⃗. On remplace q par une charge 2q au même point M. Que devient le vecteur champ électrique E⃗(M) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne change pas : il ne dépend pas de q"
+        },
+        {
+          "id": "b",
+          "text": "Il est multiplié par 2, comme la force",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
+        },
+        {
+          "id": "c",
+          "text": "Il est divisé par 2, car la charge est plus grande",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
+        },
+        {
+          "id": "d",
+          "text": "Il s'annule, car deux charges témoins se gênent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le champ E⃗(M) = F⃗/q ne dépend pas de la charge placée en M : avec 2q, la force est doublée, mais le rapport F⃗/(2q) reste égal à F⃗/q ✓. Dire que le champ est multiplié par 2 confond le champ et la force ; dire qu'il est divisé par 2 lit le rapport à l'envers. Il n'y a d'ailleurs qu'une seule charge témoin à la fois en M.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une charge Q = −2,0 nC est placée en A. Quelle est la valeur du champ électrique en M, à 10 cm de A, et quel est son sens ? (K = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1,8·10³ N·C⁻¹, centripète",
+          "misconceptionTag": "phys.elec.signe-dans-la-valeur"
+        },
+        {
+          "id": "b",
+          "text": "1,8·10² N·C⁻¹, centripète",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "1,8·10³ N·C⁻¹, centrifuge",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "d",
+          "text": "1,8·10³ N·C⁻¹, centripète"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = K·|Q| / AM² = 9·10⁹ × 2,0·10⁻⁹ / (0,10)² = 18 / 1,0·10⁻² = 1,8·10³ N·C⁻¹ ✓. Q est négative : le champ est centripète, dirigé de M vers A. Une valeur de champ est toujours positive, donc un signe moins n'a pas de sens ; 1,8·10² N·C⁻¹ divise par AM au lieu de AM² ; un champ centrifuge est celui d'une charge positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un spectre électrique est relevé entre deux plaques conductrices parallèles (figure). À quel champ correspond-il ?\n<svg viewBox=\"0 0 260 150\"><title>Lignes de champ relevées entre deux plaques</title><rect x=\"30\" y=\"20\" width=\"200\" height=\"8\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"30\" y=\"122\" width=\"200\" height=\"8\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"60\" y1=\"28\" x2=\"60\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"60,122 56,113 64,113\" fill=\"#0f172a\"/><line x1=\"95\" y1=\"28\" x2=\"95\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"95,122 91,113 99,113\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"28\" x2=\"130\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"130,122 126,113 134,113\" fill=\"#0f172a\"/><line x1=\"165\" y1=\"28\" x2=\"165\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"165,122 161,113 169,113\" fill=\"#0f172a\"/><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"200,122 196,113 204,113\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Champ d'une charge ponctuelle"
+        },
+        {
+          "id": "b",
+          "text": "Champ de deux charges de même signe"
+        },
+        {
+          "id": "c",
+          "text": "Champ uniforme entre deux plaques"
+        },
+        {
+          "id": "d",
+          "text": "Champ de deux charges de signes contraires"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les lignes de champ sont des droites parallèles, perpendiculaires aux plaques : c'est la forme du spectre d'un champ uniforme, où E⃗ est le même en tout point ✓. Le champ d'une charge ponctuelle est fait de droites issues d'un point ; celui de deux charges est fait de lignes courbes qui vont de l'une à l'autre ou qui s'écartent.",
+      "difficulty": 1
+    }
+  ]
+}

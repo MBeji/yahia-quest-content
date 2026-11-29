@@ -1,0 +1,135 @@
+{
+  "title": "⭐ Exercice : Premiers pas dans l'interaction électrique",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un bâton de verre frotté est chargé positivement. Comment l'expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a perdu des électrons"
+        },
+        {
+          "id": "b",
+          "text": "Il a gagné des électrons",
+          "misconceptionTag": "phys.elec.exces-defaut-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Il a gagné des charges positives",
+          "misconceptionTag": "phys.elec.charges-positives-transferees"
+        },
+        {
+          "id": "d",
+          "text": "Il a perdu des charges positives"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un corps est électrisé positivement quand il présente un défaut d'électrons : le verre frotté a perdu des électrons, et eux seuls se déplacent d'un corps à l'autre ✓. Gagner des électrons rendrait le verre négatif. Les charges positives ne se déplacent pas dans un solide : ni en gagner ni en perdre ne décrit l'électrisation par frottement.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une sphère porte la charge q = −2,4·10⁻⁸ C. Quel est le nombre n d'électrons en excès, exprimé en unités de 10¹¹ ? (e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.05,
+        "unit": "× 10¹¹ électrons"
+      },
+      "explanation": "n = |q| / e = 2,4·10⁻⁸ / 1,6·10⁻¹⁹ = 1,5·10¹¹ électrons : on écrit 1,5 en unités de 10¹¹ ✓. La charge est négative, donc ce sont bien des électrons en excès. Vérification : 1,5·10¹¹ × 1,6·10⁻¹⁹ = 2,4·10⁻⁸ C.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans quelle unité peut-on exprimer la valeur d'un champ électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N·C",
+          "misconceptionTag": "phys.elec.unite-champ-confondue"
+        },
+        {
+          "id": "b",
+          "text": "N·kg⁻¹",
+          "misconceptionTag": "phys.elec.unite-champ-confondue"
+        },
+        {
+          "id": "c",
+          "text": "C·N⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "V·m⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le champ est une force par unité de charge : E = F/q s'exprime en N·C⁻¹, unité égale au V·m⁻¹ ✓. N·C multiplie la force par la charge au lieu de la diviser ; N·kg⁻¹ est une force par unité de masse, comme l'intensité de la pesanteur ; C·N⁻¹ est l'inverse de l'unité du champ.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux gouttes d'huile chargées, assimilées à des points, portent −5,0 nC et −4,0 nC. Elles sont à 6,0 cm l'une de l'autre dans l'air. Calculer, en micronewtons (µN), la valeur de la force que l'une exerce sur l'autre. (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 50,
+        "tolerance": 1,
+        "unit": "µN"
+      },
+      "explanation": "On convertit : q(A) = 5,0·10⁻⁹ C en valeur absolue, q(B) = 4,0·10⁻⁹ C, AB = 0,060 m. F = 9·10⁹ × 5,0·10⁻⁹ × 4,0·10⁻⁹ / (0,060)² = 1,8·10⁻⁷ / 3,6·10⁻³ = 5,0·10⁻⁵ N, soit 50 µN ✓. Les deux charges sont négatives : l'interaction est répulsive, et la valeur n'utilise que |q(A)| et |q(B)|.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un point M règne un champ E⃗ dirigé vers la droite. Une charge négative q est placée en M (figure). Dans quel sens la force électrique F⃗ s'exerce-t-elle sur elle ?\n<svg viewBox=\"0 0 260 82\"><title>Un champ E en un point M et une charge négative q placée en M</title><circle cx=\"60\" cy=\"45\" r=\"3.2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"60\" y1=\"45\" x2=\"112\" y2=\"45\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"120,45 111,49 111,41\" fill=\"#0f6e56\"/><text x=\"90\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><circle cx=\"190\" cy=\"45\" r=\"10\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"190\" y=\"49.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"190\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le bas"
+        },
+        {
+          "id": "b",
+          "text": "Vers la gauche"
+        },
+        {
+          "id": "c",
+          "text": "Vers la droite",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "d",
+          "text": "Vers le haut"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force est F⃗ = q·E⃗ avec q < 0 : F⃗ a le sens contraire de E⃗, donc elle est dirigée vers la gauche ✓. Une force dans le sens de E⃗ conviendrait à une charge positive. La force électrique est portée par la direction du champ : elle ne peut être ni verticale ici ni perpendiculaire à E⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ligne de champ est un demi-cercle orienté de la gauche vers la droite en passant par le haut. En un point P de la partie gauche de la ligne (figure), comment est le vecteur champ E⃗ ?\n<svg viewBox=\"0 0 220 150\"><title>Une ligne de champ en demi-cercle, orientée de la gauche vers la droite, et un point P sur cette ligne</title><path d=\"M25 130 L25.1 125.6 L25.5 121.1 L26 116.7 L26.9 112.3 L27.9 108 L29.2 103.7 L30.6 99.5 L32.3 95.4 L34.3 91.4 L36.4 87.5 L38.7 83.7 L41.2 80 L43.9 76.5 L46.8 73.1 L49.9 69.9 L53.1 66.8 L56.5 63.9 L60 61.2 L63.7 58.7 L67.5 56.4 L71.4 54.3 L75.4 52.3 L79.5 50.6 L83.7 49.2 L88 47.9 L92.3 46.9 L96.7 46 L101.1 45.5 L105.6 45.1 L110 45 L114.4 45.1 L118.9 45.5 L123.3 46 L127.7 46.9 L132 47.9 L136.3 49.2 L140.5 50.6 L144.6 52.3 L148.6 54.3 L152.5 56.4 L156.3 58.7 L160 61.2 L163.5 63.9 L166.9 66.8 L170.1 69.9 L173.2 73.1 L176.1 76.5 L178.8 80 L181.3 83.7 L183.6 87.5 L185.7 91.4 L187.7 95.4 L189.4 99.5 L190.8 103.7 L192.1 108 L193.1 112.3 L194 116.7 L194.5 121.1 L194.9 125.6 L195 130\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"195,130 190.5,120 199.5,120\" fill=\"#0f172a\"/><circle cx=\"49.9\" cy=\"69.9\" r=\"3.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"37.9\" y=\"63.9\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tangent à la ligne, dans le sens de la flèche"
+        },
+        {
+          "id": "b",
+          "text": "Tangent à la ligne, dans le sens contraire de la flèche"
+        },
+        {
+          "id": "c",
+          "text": "Perpendiculaire à la ligne, dirigé vers l'intérieur du demi-cercle",
+          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+        },
+        {
+          "id": "d",
+          "text": "Perpendiculaire à la ligne, dirigé vers l'extérieur du demi-cercle",
+          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une ligne de champ est tangente à E⃗ en chacun de ses points et orientée dans le sens de E⃗ : en P, E⃗ est donc tangent au demi-cercle et dirigé dans le sens de la flèche, ici vers le haut et la droite ✓. Un vecteur perpendiculaire à la ligne ne serait pas porté par la direction du champ ; un vecteur tangent mais de sens contraire contredirait l'orientation de la ligne.",
+      "difficulty": 2
+    }
+  ]
+}

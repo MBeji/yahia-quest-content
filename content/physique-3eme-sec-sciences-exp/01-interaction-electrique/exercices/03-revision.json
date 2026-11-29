@@ -1,0 +1,195 @@
+{
+  "title": "⭐⭐ Révision (type examen) : L'interaction électrique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque champ électrique à la forme de son spectre.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Champ d'une charge ponctuelle positive"
+        },
+        {
+          "id": "l2",
+          "text": "Champ d'une charge ponctuelle négative"
+        },
+        {
+          "id": "l3",
+          "text": "Champ uniforme entre deux plaques"
+        },
+        {
+          "id": "l4",
+          "text": "Champ de deux charges positives égales"
+        },
+        {
+          "id": "r1",
+          "text": "Droites issues de la charge, orientées vers l'extérieur"
+        },
+        {
+          "id": "r2",
+          "text": "Droites issues de la charge, orientées vers l'intérieur"
+        },
+        {
+          "id": "r3",
+          "text": "Droites parallèles, perpendiculaires aux plaques"
+        },
+        {
+          "id": "r4",
+          "text": "Lignes qui partent des deux charges en s'écartant"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Une charge positive crée un champ centrifuge : ses lignes sont des droites qui s'éloignent d'elle. Une charge négative crée un champ centripète : les mêmes droites sont orientées vers elle. Entre deux plaques, le champ uniforme a des lignes parallèles, perpendiculaires aux plaques. Entre deux charges positives égales, les lignes partent des deux charges et s'écartent l'une de l'autre, car des charges de même signe créent des lignes qui s'évitent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une charge ponctuelle de +3,0 nC est fixée en A. On amène en M, à 15 cm de A, une charge de −2,0 nC. Quelle force cette dernière subit-elle, en micronewtons (µN) ? (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.1,
+        "unit": "µN"
+      },
+      "explanation": "Le champ créé en M par Q a pour valeur E = K·|Q| / AM² = 9·10⁹ × 3,0·10⁻⁹ / (0,15)² = 27 / 2,25·10⁻² = 1,2·10³ N·C⁻¹. La force sur q vaut F = |q|·E = 2,0·10⁻⁹ × 1,2·10³ = 2,4·10⁻⁶ N, soit 2,4 µN ✓. Sens : q < 0, donc F⃗ est de sens contraire à E⃗ (centrifuge), donc dirigée de M vers A, ce qui est cohérent avec l'attraction entre charges de signes contraires. Par la loi de Coulomb directe : 9·10⁹ × 3,0·10⁻⁹ × 2,0·10⁻⁹ / (0,15)² = 2,4·10⁻⁶ N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Entre deux plaques planes parallèles reliées à un générateur, on saupoudre de la semoule dans un liquide isolant. Que observe-t-on, et que montre-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les grains se rangent perpendiculairement aux plaques : le champ est uniforme"
+        },
+        {
+          "id": "b",
+          "text": "Les grains se rangent parallèlement aux plaques : le champ est uniforme",
+          "misconceptionTag": "phys.elec.uniforme-lignes-paralleles-aux-plaques"
+        },
+        {
+          "id": "c",
+          "text": "Les grains se rangent perpendiculairement aux plaques : le champ est celui d'une charge ponctuelle"
+        },
+        {
+          "id": "d",
+          "text": "Les grains se rangent parallèlement aux plaques : le champ est celui d'une charge ponctuelle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les grains s'alignent sur la direction de E⃗ : ils dessinent des droites parallèles entre elles et perpendiculaires aux plaques, ce qui montre un champ uniforme, où E⃗ est le même en tout point ✓. Des grains parallèles aux plaques indiqueraient un champ dirigé le long des plaques, ce que l'expérience ne montre pas. Le champ d'une charge ponctuelle est fait de droites issues d'un point, pas de droites parallèles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux charges ponctuelles Q_A = +8,0 nC et Q_B = +2,0 nC sont placées en A et B, distants de 60 cm. Quel est le champ résultant au milieu O de [AB] ? (K = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0·10² N·C⁻¹, de B vers A"
+        },
+        {
+          "id": "b",
+          "text": "6,0·10² N·C⁻¹, de A vers B"
+        },
+        {
+          "id": "c",
+          "text": "1,0·10³ N·C⁻¹, de A vers B",
+          "misconceptionTag": "phys.elec.milieu-meme-signe-champs-ajoutes"
+        },
+        {
+          "id": "d",
+          "text": "1,0·10³ N·C⁻¹, de B vers A",
+          "misconceptionTag": "phys.elec.milieu-meme-signe-champs-ajoutes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque charge est à 0,30 m de O : E_A = 9·10⁹ × 8,0·10⁻⁹ / (0,30)² = 800 N·C⁻¹ et E_B = 9·10⁹ × 2,0·10⁻⁹ / (0,30)² = 200 N·C⁻¹. Les deux charges sont positives : E⃗_A s'éloigne de A (donc va de A vers B) et E⃗_B s'éloigne de B (donc va de B vers A). Les champs ont des sens contraires, donc E = 800 − 200 = 600 N·C⁻¹, soit 6,0·10² N·C⁻¹, dans le sens du plus grand champ, de A vers B ✓. Les valeurs 1,0·10³ N·C⁻¹ supposent à tort que les champs de deux charges de même signe s'ajoutent au milieu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une sphère de masse 2,0 g est suspendue à un fil. Dans un champ électrique uniforme horizontal, le fil fait un angle α = 60° avec la verticale. Quelle est la valeur de la tension du fil ? (g = 9,8 N·kg⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,8·10⁻³ N",
+          "misconceptionTag": "phys.elec.pendule-tan-remplace-par-sin-cos"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻² N",
+          "misconceptionTag": "phys.elec.pendule-tension-egale-poids"
+        },
+        {
+          "id": "c",
+          "text": "3,4·10⁻² N"
+        },
+        {
+          "id": "d",
+          "text": "3,9·10⁻² N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À l'équilibre, la projection verticale donne T·cos α = m·g, donc T = m·g / cos α = 2,0·10⁻³ × 9,8 / cos 60° = 1,96·10⁻² / 0,50 = 3,9·10⁻² N ✓. La valeur 2,0·10⁻² N prend T = m·g (la tension équilibrerait seulement le poids) ; 9,8·10⁻³ N multiplie par cos α au lieu de diviser ; 3,4·10⁻² N est la valeur m·g·tan α de la force électrique F, pas celle de la tension.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes de la résolution d'un pendule électrique à l'équilibre, de la première à la dernière.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire le bilan des forces : le poids P⃗, la tension T⃗ et la force électrique F⃗ = q·E⃗"
+        },
+        {
+          "id": "b",
+          "text": "Écrire la condition d'équilibre P⃗ + T⃗ + F⃗ = 0⃗"
+        },
+        {
+          "id": "c",
+          "text": "Projeter cette relation sur un axe horizontal et sur un axe vertical"
+        },
+        {
+          "id": "d",
+          "text": "Diviser les deux projections pour obtenir tan α = F / (m·g)"
+        },
+        {
+          "id": "e",
+          "text": "En déduire E = m·g·tan α / |q| et calculer sa valeur"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On identifie d'abord les forces, car on ne peut pas écrire une condition d'équilibre sans les connaître. On écrit ensuite la relation vectorielle P⃗ + T⃗ + F⃗ = 0⃗, qu'on projette sur deux axes pour obtenir deux égalités scalaires. La division de ces égalités élimine la tension T et donne tan α = F / (m·g), et c'est seulement alors qu'on peut isoler E à partir de F = |q|·E.",
+      "difficulty": 2
+    }
+  ]
+}

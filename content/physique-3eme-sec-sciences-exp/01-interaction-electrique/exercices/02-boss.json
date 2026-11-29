@@ -1,0 +1,145 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du champ",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La distance entre deux objets ponctuels chargés est divisée par 2, et l'une des deux charges est multipliée par 3. Par quel facteur la valeur de la force électrique est-elle multipliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/4"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F est proportionnelle au produit des charges et à 1/AB² : diviser AB par 2 multiplie F par 2² = 4, tripler une charge la multiplie par 3, donc F est multipliée par 4 × 3 = 12 ✓. Le facteur 6 traite la force comme proportionnelle à 1/AB (2 × 3) ; le facteur 4 oublie la charge ; le facteur 3/4 divise par 4 au lieu de multiplier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une sphère (A) de charge +2,0 µC repousse une sphère (B) de charge +6,0 µC avec une force de 0,30 N. Avec quelle force (B) repousse-t-elle (A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 N",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "b",
+          "text": "0,30 N"
+        },
+        {
+          "id": "c",
+          "text": "0,60 N"
+        },
+        {
+          "id": "d",
+          "text": "0,90 N",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux forces de l'interaction ont la même valeur, 0,30 N, et des sens opposés : F⃗(B/A) = −F⃗(A/B) ✓. Ce n'est pas la charge la plus grande qui subit la force la plus grande : 0,90 N serait la valeur si la force suivait q(B) (×3), et 0,10 N si elle suivait q(A) (÷3). La valeur 0,60 N, qui est le double de 0,30 N, ne correspond à aucune lecture de la loi.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux charges ponctuelles Q_A = +4,0 nC et Q_B = +9,0 nC sont placées en A et B, distants de 50 cm. Sur le segment [AB], un point M est tel que le champ électrique résultant y est nul. À quelle distance de A, en cm, se trouve-t-il ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "Entre deux charges de même signe, les deux champs ont des sens contraires : ils se compensent si leurs valeurs sont égales. Avec AM = x et BM = 0,50 − x : K·4,0 / x² = K·9,0 / (0,50 − x)², donc (0,50 − x) / x = √(9,0 / 4,0) = 1,5, soit 0,50 = 2,5·x et x = 0,20 m = 20 cm ✓. Vérification : E_A = 9·10⁹ × 4,0·10⁻⁹ / (0,20)² = 900 N·C⁻¹ et E_B = 9·10⁹ × 9,0·10⁻⁹ / (0,30)² = 900 N·C⁻¹. Le point neutre est plus proche de la plus petite charge.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux charges de valeurs absolues égales, q = +2,0 nC en A et −2,0 nC en B, sont distantes de 60 cm. Le point M est sur la médiatrice de [AB], à 40 cm du milieu I (figure). Quelle est la valeur du champ résultant en M, et quelle est sa direction ? (K = 9·10⁹ N·m²·C⁻²)\n<svg viewBox=\"0 0 320 200\"><title>Charge positive en A, charge négative en B, point M sur la médiatrice de AB à 40 cm du milieu I</title><line x1=\"60\" y1=\"150\" x2=\"260\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"150\" x2=\"160\" y2=\"17\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"150\" x2=\"160\" y2=\"17\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"150\" x2=\"160\" y2=\"17\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M151 150 L151 141 L160 141\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"60\" cy=\"150\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"60\" y=\"154.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"260\" cy=\"150\" r=\"9\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"260\" y=\"154.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><circle cx=\"160\" cy=\"17\" r=\"3.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"160\" cy=\"150\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"60\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"260\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"172\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text><text x=\"172\" y=\"21\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"160\" y=\"194\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">AB = 60 cm</text><text x=\"154\" y=\"87.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">MI = 40 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 N·C⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "86 N·C⁻¹, de B vers A"
+        },
+        {
+          "id": "c",
+          "text": "86 N·C⁻¹, de A vers B"
+        },
+        {
+          "id": "d",
+          "text": "1,4·10² N·C⁻¹, de A vers B",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le triangle AMB a pour côtés AM = BM = √(0,30² + 0,40²) = 0,50 m. Chaque champ vaut E₁ = E₂ = 9·10⁹ × 2,0·10⁻⁹ / (0,50)² = 72 N·C⁻¹ : E⃗₁ s'éloigne de A (charge positive), E⃗₂ va vers B (charge négative). Leurs composantes perpendiculaires à (AB) s'opposent et se compensent ; leurs composantes parallèles à (AB) valent chacune 72 × 0,30 / 0,50 = 43,2 N·C⁻¹ et s'ajoutent : E = 2 × 43,2 = 86,4 N·C⁻¹, soit 86 N·C⁻¹ de A vers B ✓. Le résultat 1,4·10² N·C⁻¹ additionne les valeurs 72 + 72 comme si les vecteurs étaient colinéaires ; 0 N·C⁻¹ supposerait que les champs de deux charges opposées se compensent partout.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un pendule électrique à l'équilibre (poids P⃗, tension T⃗, force électrique F⃗ horizontale, fil incliné de α), un élève écrit quatre lignes de calcul, dont une seule est fausse. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T·sin α = F, car la composante horizontale de la tension équilibre F⃗"
+        },
+        {
+          "id": "b",
+          "text": "T·cos α = m·g, car la composante verticale de la tension équilibre le poids"
+        },
+        {
+          "id": "c",
+          "text": "T = m·g, car la tension équilibre le poids du pendule"
+        },
+        {
+          "id": "d",
+          "text": "E = m·g·tan α / |q|, obtenu en divisant les deux égalités précédentes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne fausse est T = m·g : à l'équilibre, la tension équilibre le poids et la force électrique, donc T = m·g / cos α, légèrement plus grande que m·g dès que α n'est pas nul ✓. Les trois autres lignes sont justes : les projections horizontale et verticale donnent T·sin α = F et T·cos α = m·g, et leur quotient donne tan α = F / (m·g), d'où E. (Cette question demande la ligne fausse : la clé est l'affirmation erronée.)",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois charges ponctuelles sont alignées dans l'air, dans cet ordre : q(A) = +2,0 µC, q(B) = −1,0 µC et q(C) = +8,0 µC, avec AB = BC = 10 cm (figure). Quelle est la force électrique résultante exercée sur la charge placée en A ?\n<svg viewBox=\"0 0 300 96\"><title>Trois charges alignées : positive en A, négative en B, positive en C, avec AB = BC = 10 cm</title><line x1=\"30\" y1=\"50\" x2=\"270\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"50\" cy=\"50\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"50\" y=\"54.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><text x=\"50\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"150\" cy=\"50\" r=\"10\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"150\" y=\"54.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"150\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><circle cx=\"250\" cy=\"50\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"250\" y=\"54.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><text x=\"250\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"100\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10 cm</text><text x=\"200\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,8 N, vers la droite"
+        },
+        {
+          "id": "b",
+          "text": "1,8 N, vers la gauche"
+        },
+        {
+          "id": "c",
+          "text": "5,4 N, vers la droite"
+        },
+        {
+          "id": "d",
+          "text": "5,4 N, vers la gauche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La charge en B attire celle en A : F_B/A = 9·10⁹ × 2,0·10⁻⁶ × 1,0·10⁻⁶ / (0,10)² = 1,8 N, vers la droite (vers B). La charge en C repousse celle en A, car q(A)·q(C) > 0 : F_C/A = 9·10⁹ × 2,0·10⁻⁶ × 8,0·10⁻⁶ / (0,20)² = 3,6 N, vers la gauche (en s'éloignant de C), avec AC = 0,20 m. Les deux forces ont des sens contraires : la résultante vaut 3,6 − 1,8 = 1,8 N, vers la gauche ✓. Le résultat 5,4 N additionne les valeurs comme si les forces avaient le même sens ; 1,8 N vers la droite suivrait la plus petite force au lieu de la plus grande.",
+      "difficulty": 3
+    }
+  ]
+}
