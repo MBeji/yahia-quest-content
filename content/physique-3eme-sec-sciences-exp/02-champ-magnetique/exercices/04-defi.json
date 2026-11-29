@@ -1,0 +1,141 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les sorciers de l'aiguille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "En un lieu, ‖B⃗‖ = 4,0·10⁻⁵ T et l'inclinaison vaut Î = 60°. Quelle est la valeur de la composante verticale ‖B⃗v‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻⁵ T"
+        },
+        {
+          "id": "b",
+          "text": "2,3·10⁻⁵ T"
+        },
+        {
+          "id": "c",
+          "text": "3,5·10⁻⁵ T"
+        },
+        {
+          "id": "d",
+          "text": "6,9·10⁻⁵ T"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Î est l'angle entre B⃗ et B⃗h : ‖B⃗v‖ = ‖B⃗‖ sin Î = 4,0·10⁻⁵ × sin 60° = 3,5·10⁻⁵ T ✓. Le résultat 2,0·10⁻⁵ T est ‖B⃗h‖ = ‖B⃗‖ cos Î, soit cos et sin échangés ; 6,9·10⁻⁵ T multiplie par tan Î ; 2,3·10⁻⁵ T divise par tan Î. On vérifie que ‖B⃗v‖ < ‖B⃗‖ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève fait tourner la pastille d'une sonde dans un champ uniforme et relève : α = 0° donne 52 mT ; α = 30° donne 45 mT ; α = 60° donne 26 mT. Quelle valeur la sonde indiquera-t-elle pour α = 150° ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+26 mT"
+        },
+        {
+          "id": "b",
+          "text": "−45 mT"
+        },
+        {
+          "id": "c",
+          "text": "−26 mT"
+        },
+        {
+          "id": "d",
+          "text": "+45 mT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur à 0° est le maximum : ‖B⃗‖ = 52 mT (et 52 × cos 30° = 45 mT, 52 × cos 60° = 26 mT confirment la loi). À 150°, cos 150° = −0,866, donc Bm = 52 × (−0,866) = −45 mT ✓, signe moins car α dépasse 90°. Le piège courant est la valeur +45 mT, qui oublie le signe ; −26 mT et +26 mT utilisent l'angle de 60° au lieu de 30° dans le cosinus, avec ou sans le signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève calcule la déviation d'une aiguille au centre d'un solénoïde (solénoïde considéré comme long, N = 400 spires, L = 0,50 m, I = 20 mA, axe perpendiculaire au méridien magnétique, ‖B⃗h‖ = 2·10⁻⁵ T) :\nÉtape 1 : n = N / L = 400 / 0,50 = 800 spires par mètre.\nÉtape 2 : ‖B⃗s‖ = 4π·10⁻⁷ × 800 × 20 = 2,0·10⁻² T.\nÉtape 3 : tan α = ‖B⃗s‖ / ‖B⃗h‖ = 1000, donc α ≈ 90°.\nQuelle étape contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1 : le nombre de spires par mètre se calcule par L / N"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 3 : la tangente de α est le rapport ‖B⃗h‖ / ‖B⃗s‖"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : un courant de 20 mA suffit à dévier l'aiguille de presque 90°"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 2 : l'intensité est utilisée en mA au lieu d'ampères"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Cette question demande de repérer l'erreur : elle est à l'étape 2, où I = 20 mA est utilisée sans conversion en ampères ✓. Avec I = 0,020 A, ‖B⃗s‖ = 4π·10⁻⁷ × 800 × 0,020 = 2,0·10⁻⁵ T, donc tan α = 1,0 et α ≈ 45°. L'étape 1 est juste (n = N / L = 800) ; l'étape 3 est juste (tan α = ‖B⃗s‖ / ‖B⃗h‖) ; une déviation de 90° exigerait un champ du solénoïde bien supérieur à celui de la Terre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solénoïde (considéré comme long) de longueur 0,50 m compte 200 spires. Son axe, horizontal, est perpendiculaire au méridien magnétique. Une petite aiguille aimantée sur pivot vertical, placée en son centre, doit dévier de 30° par rapport à sa position initiale. Quelle intensité de courant faut-il, en mA, arrondie à l'unité ? On donne ‖B⃗h‖ = 2·10⁻⁵ T et μ₀ = 4π·10⁻⁷ S.I.",
+      "answerKey": {
+        "value": 23,
+        "tolerance": 0.5,
+        "unit": "mA"
+      },
+      "explanation": "Les champs étant perpendiculaires, tan α = ‖B⃗s‖ / ‖B⃗h‖ donne ‖B⃗s‖ = 2·10⁻⁵ × tan 30° = 1,15·10⁻⁵ T. Avec n = 200 / 0,50 = 400 spires par mètre, I = ‖B⃗s‖ / (μ₀ n) = 1,15·10⁻⁵ / (4π·10⁻⁷ × 400) = 23,0·10⁻³ A, soit 23 mA (arrondi à l'unité).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vue de dessus, l'axe d'un solénoïde (considéré comme long) de 300 spires sur 0,50 m fait un angle de 60° avec la direction de B⃗h : B⃗s est donc oblique par rapport à B⃗h. Une aiguille aimantée sur pivot vertical, placée en son centre, s'oriente perpendiculairement à l'axe. On donne ‖B⃗h‖ = 2·10⁻⁵ T. Quelle est l'intensité I du courant ?\n<svg viewBox=\"0 0 340 220\"><title>Vue de dessus : solénoïde dont l'axe fait 60° avec la direction de Bh et aiguille aimantée au centre, perpendiculaire à l'axe</title><polygon points=\"103.4,139.6 224.6,69.6 236.6,90.4 115.4,160.4\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"112\" y1=\"134.6\" x2=\"129.2\" y2=\"152.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"122.4\" y1=\"128.6\" x2=\"139.6\" y2=\"146.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"132.8\" y1=\"122.6\" x2=\"150\" y2=\"140.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"143.2\" y1=\"116.6\" x2=\"160.4\" y2=\"134.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"153.6\" y1=\"110.6\" x2=\"170.8\" y2=\"128.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"104.6\" x2=\"181.2\" y2=\"122.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"174.4\" y1=\"98.6\" x2=\"191.6\" y2=\"116.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"184.8\" y1=\"92.6\" x2=\"202\" y2=\"110.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"195.2\" y1=\"86.6\" x2=\"212.4\" y2=\"104.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"205.6\" y1=\"80.6\" x2=\"222.8\" y2=\"98.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"74.6\" x2=\"233.2\" y2=\"92.4\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"155\" y1=\"89\" x2=\"185\" y2=\"141\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"115\" x2=\"170\" y2=\"48.1\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"170,40 174.5,49 165.5,49\" fill=\"#0f172a\"/><text x=\"162\" y=\"55\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Bh</text><path d=\"M 170 80 A 35 35 0 0 1 200.3 97.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"190\" y=\"78\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60°</text><circle cx=\"170\" cy=\"115\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"193\" y=\"155\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">aiguille</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "13,3 mA"
+        },
+        {
+          "id": "b",
+          "text": "23,0 mA"
+        },
+        {
+          "id": "c",
+          "text": "26,5 mA"
+        },
+        {
+          "id": "d",
+          "text": "45,9 mA"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'aiguille est perpendiculaire à l'axe : le champ horizontal total l'est aussi, donc B⃗s annule la composante de B⃗h le long de l'axe, de valeur ‖B⃗h‖ cos 60° = 1,0·10⁻⁵ T. Avec n = 300 / 0,50 = 600 spires par mètre, I = 1,0·10⁻⁵ / (4π·10⁻⁷ × 600) = 13,3 mA ✓. Le résultat 23,0 mA prend sin 60° ; 26,5 mA prend ‖B⃗s‖ = ‖B⃗h‖ ; 45,9 mA prend tan 60°.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans l'expérience d'Oersted, un fil rectiligne parallèle à l'aiguille aimantée est placé au-dessus d'elle, avec un courant dirigé vers le nord magnétique. L'aiguille dévie de 30° par rapport à la direction nord-sud. On donne ‖B⃗h‖ = 2,0·10⁻⁵ T. Vers où le pôle nord de l'aiguille dévie-t-il, et quelle est la valeur ‖B⃗f‖ du champ du fil au niveau de l'aiguille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers l'est ; ‖B⃗f‖ = 3,5·10⁻⁵ T"
+        },
+        {
+          "id": "b",
+          "text": "Vers l'ouest ; ‖B⃗f‖ = 3,5·10⁻⁵ T"
+        },
+        {
+          "id": "c",
+          "text": "Vers l'ouest ; ‖B⃗f‖ = 1,2·10⁻⁵ T"
+        },
+        {
+          "id": "d",
+          "text": "Vers l'est ; ‖B⃗f‖ = 1,2·10⁻⁵ T"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'observateur d'Ampère, couché sur le fil la tête vers le nord et regardant l'aiguille placée dessous, a son bras gauche tendu vers l'ouest : B⃗f est dirigé vers l'ouest, donc le pôle nord dévie vers l'ouest. B⃗f est perpendiculaire à B⃗h : ‖B⃗f‖ = ‖B⃗h‖ tan 30° = 2,0·10⁻⁵ × 0,577 = 1,2·10⁻⁵ T ✓. La valeur 3,5·10⁻⁵ T divise par tan 30° au lieu de multiplier ; une déviation vers l'est correspondrait à un courant dirigé vers le sud, et non vers le nord.",
+      "difficulty": 3
+    }
+  ]
+}
