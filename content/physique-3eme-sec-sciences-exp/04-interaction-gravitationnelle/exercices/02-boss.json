@@ -1,0 +1,151 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Force et champ de gravitation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La distance entre deux corps ponctuels est multipliée par 3 et la masse de l'un d'eux est doublée, l'autre masse restant la même. Par quel facteur la valeur de la force de gravitation est-elle multipliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/9"
+        },
+        {
+          "id": "b",
+          "text": "2/3",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La nouvelle valeur est F′ = G·(2·m(A))·m(B) / (3r)² = (2/9)·G·m(A)·m(B) / r² : F est multipliée par 2/9 ✓ (2 pour la masse, 1/9 pour le carré de la distance). Le facteur 2/3 vient d'une variation en 1/r au lieu de 1/r². Le facteur 6 multiplie par 3 au lieu de diviser, et 18 multiplie par 9 au lieu de diviser par 9 : la force diminue quand la distance augmente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le Soleil (masse 2,0·10³⁰ kg) et la Terre (masse 6,0·10²⁴ kg) sont distants de 1,5·10⁸ km. Quelle est la valeur de la force exercée par le Soleil sur la Terre ? (G = 6,67·10⁻¹¹ N·m²·kg⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,6·10¹⁶ N",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "3,6·10²² N"
+        },
+        {
+          "id": "c",
+          "text": "3,6·10²⁸ N",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "5,3·10³³ N",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On convertit r = 1,5·10⁸ km = 1,5·10¹¹ m. F = G·m(S)·m(T) / r² = 6,67·10⁻¹¹ × 2,0·10³⁰ × 6,0·10²⁴ / (1,5·10¹¹)² = 8,0·10⁴⁴ / 2,25·10²² = 3,6·10²² N ✓. L'erreur classique est d'oublier la conversion : avec r en kilomètres, on trouve 3,6·10²⁸ N, et avec un facteur 10⁶ au lieu de 10³ on trouve 3,6·10¹⁶ N. Diviser par r au lieu de r² donnerait 5,3·10³³ N, valeur absurde pour deux astres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vénus a une masse de 4,9·10²⁴ kg et un rayon de 6,05·10³ km. Un objet se trouve à l'altitude h = 3,03·10³ km, soit la moitié du rayon de Vénus. À quel champ de gravitation de Vénus est-il soumis ? (G = 6,67·10⁻¹¹ N·m²·kg⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0 N·kg⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "2,2 N·kg⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "5,9 N·kg⁻¹",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "36 N·kg⁻¹",
+          "misconceptionTag": "phys.grav.altitude-sans-rayon"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'altitude h = R/2, la distance au centre est R + h = 1,5·R = 9,08·10⁶ m. ‖𝒢⃗‖ = G·M / (R + h)² = 6,67·10⁻¹¹ × 4,9·10²⁴ / (9,08·10⁶)² = 3,27·10¹⁴ / 8,24·10¹³ = 4,0 N·kg⁻¹ ✓, soit (1/1,5)² = 4/9 de la valeur à la surface (8,9 N·kg⁻¹). L'erreur classique est de prendre h au lieu de R + h : G·M / h² = 3,27·10¹⁴ / (3,03·10⁶)² ≈ 36 N·kg⁻¹, plus que la valeur de surface, ce qui est absurde pour un objet plus éloigné du centre. Appliquer le facteur 1/4 d'une altitude égale au rayon donnerait 2,2 N·kg⁻¹, et diviser la valeur de surface par 1,5 au lieu de 1,5² donnerait 5,9 N·kg⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une expérience de Cavendish, le fil de torsion a pour constante C = 2,5·10⁻⁷ N·m·rad⁻¹ et la tige, de longueur 2ℓ = 0,30 m, porte deux sphères de platine de masse m = 25 g. À l'équilibre, la torsion vaut α = 2,5·10⁻³ rad ; la distance d entre une sphère de plomb et la tige est 4,0 cm et chaque sphère de plomb a une masse M = 2,0 kg. Quelle valeur de G en déduit-on, en unités de 10⁻¹¹ N·m²·kg⁻² ? (arrondie au centième)",
+      "answerKey": {
+        "value": 6.67,
+        "tolerance": 0.05,
+        "unit": "× 10⁻¹¹ N·m²·kg⁻²"
+      },
+      "explanation": "On convertit m = 0,025 kg et d = 0,040 m. G = C·α·d² / (2ℓ·m·M) = 2,5·10⁻⁷ × 2,5·10⁻³ × (0,040)² / (0,30 × 0,025 × 2,0) = 1,0·10⁻¹² / 1,5·10⁻² = 6,67·10⁻¹¹ N·m²·kg⁻², soit 6,67 en unités de 10⁻¹¹ ✓. Vérification d'unité : N·m·rad⁻¹ × rad × m² / (m·kg²) = N·m²·kg⁻². Le piège est de garder d en centimètres ou m en grammes.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont correctes pour la force de gravitation F entre deux corps ponctuels distants de r ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si r est divisé par 2 et que les masses sont inchangées, F est multipliée par 4"
+        },
+        {
+          "id": "b",
+          "text": "Si les deux masses sont doublées et que r est inchangée, F est multipliée par 4"
+        },
+        {
+          "id": "c",
+          "text": "Si r est doublée et qu'une des masses est doublée, F est inchangée"
+        },
+        {
+          "id": "d",
+          "text": "Si une masse est triplée et que r est triplée, F est inchangée"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Diviser r par 2 divise r² par 4, donc F est multipliée par 4 ✓. Doubler les deux masses multiplie le produit m(A)·m(B) par 2 × 2 = 4, donc F est multipliée par 4 ✓. Doubler r divise F par 4 et doubler une masse la multiplie par 2 : au total F est divisée par 2, elle n'est pas inchangée. Tripler une masse multiplie F par 3 et tripler r la divise par 9 : F est divisée par 3, elle n'est pas inchangée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux astres sphériques, de masses M et 4M, ont leurs centres distants de D. À quelle distance x du centre de l'astre de masse M, sur le segment joignant les centres, le champ de gravitation total est-il nul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D/5",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "D/3"
+        },
+        {
+          "id": "c",
+          "text": "D/2"
+        },
+        {
+          "id": "d",
+          "text": "2D/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les champs créés par les deux astres ont des sens contraires sur le segment, et se compensent quand G·M / x² = G·4M / (D − x)². On en déduit (D − x)² = 4x², donc D − x = 2x et x = D/3 ✓. La valeur D/5 vient de l'égalité M / x = 4M / (D − x), c'est-à-dire d'une variation en 1/x au lieu de 1/x². Le milieu D/2 ne convient que pour deux masses égales, et 2D/3 est la distance mesurée depuis l'astre le plus massif.",
+      "difficulty": 3
+    }
+  ]
+}

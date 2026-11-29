@@ -1,0 +1,141 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des champs croisés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux aimants droits identiques sont alignés, pôles sud face à face, comme ci-dessous. Le point M est à égale distance des deux aimants. Que peut-on dire du champ magnétique total en M ?\n<svg viewBox=\"0 0 340 110\"><title>Deux aimants droits identiques alignés, pôles sud face à face, point M au milieu de l'intervalle</title><rect x=\"30\" y=\"40\" width=\"50\" height=\"34\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"55\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><rect x=\"80\" y=\"40\" width=\"50\" height=\"34\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"105\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><rect x=\"210\" y=\"40\" width=\"50\" height=\"34\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"235\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><rect x=\"260\" y=\"40\" width=\"50\" height=\"34\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"285\" y=\"62\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><circle cx=\"170\" cy=\"57\" r=\"4\" fill=\"#b45309\"/><text x=\"170\" y=\"90\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est nul : les deux champs se compensent exactement"
+        },
+        {
+          "id": "b",
+          "text": "Il est dirigé vers l'aimant de gauche : seul le champ de cet aimant compte"
+        },
+        {
+          "id": "c",
+          "text": "Il vaut le double du champ créé par un seul aimant"
+        },
+        {
+          "id": "d",
+          "text": "Il est perpendiculaire à l'axe commun des deux aimants"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque aimant crée en M un champ dirigé vers son pôle sud, donc vers lui-même : les deux champs sont opposés. Les aimants étant identiques et M équidistant, ils ont même valeur : leur somme vectorielle B⃗t = B⃗1 + B⃗2 est nulle ✓. Un champ dirigé vers l'aimant de gauche oublie l'autre aimant ; le double serait obtenu si les champs avaient le même sens ; une direction perpendiculaire à l'axe n'a aucune raison d'apparaître sur l'axe de symétrie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un champ magnétique uniforme, la pastille d'un teslamètre fait un angle α = 120° avec la direction de B⃗ et l'appareil indique −20 mT. Quelle est la valeur ‖B⃗‖ du champ, en mT ?",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "mT"
+      },
+      "explanation": "La lecture suit Bm = ‖B⃗‖ cos α avec cos 120° = −0,5 : le signe moins de la lecture est celui de cos α, car α dépasse 90°. Donc ‖B⃗‖ = Bm / cos α = (−20) / (−0,5) = 40 mT. Prendre cos 120° = +0,5 donnerait −40 mT, une valeur négative impossible pour une norme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un lieu, la composante horizontale du champ terrestre vaut ‖B⃗h‖ = 2,0·10⁻⁵ T et la composante verticale ‖B⃗v‖ = 3,0·10⁻⁵ T. Quelle est la valeur ‖B⃗‖ du champ terrestre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻⁵ T"
+        },
+        {
+          "id": "b",
+          "text": "3,6·10⁻⁵ T"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10⁻⁵ T"
+        },
+        {
+          "id": "d",
+          "text": "13·10⁻⁵ T"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B⃗h et B⃗v sont perpendiculaires : ‖B⃗‖ = √(2,0² + 3,0²)·10⁻⁵ = √13·10⁻⁵ = 3,6·10⁻⁵ T ✓. La valeur 5,0·10⁻⁵ T additionne les valeurs, ce qui n'est valable que pour des vecteurs de même direction ; 1,0·10⁻⁵ T les soustrait ; 13·10⁻⁵ T oublie la racine carrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solénoïde (considéré comme long) de longueur 80 cm comporte 800 spires. Son axe, horizontal, est perpendiculaire au méridien magnétique, et une aiguille aimantée sur pivot vertical est placée en son centre. On donne ‖B⃗h‖ = 2·10⁻⁵ T. Le courant vaut 32 mA : de quel angle l'aiguille tourne-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "26,4°"
+        },
+        {
+          "id": "b",
+          "text": "58,1°"
+        },
+        {
+          "id": "c",
+          "text": "63,6°"
+        },
+        {
+          "id": "d",
+          "text": "90°"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici n = 800 / 0,80 = 1000 spires par mètre et I = 0,032 A : ‖B⃗s‖ = 4π·10⁻⁷ × 1000 × 0,032 = 4,02·10⁻⁵ T. B⃗s ⟂ B⃗h donc tan α = ‖B⃗s‖ / ‖B⃗h‖ = 2,01, d'où α = 63,6° ✓. Le piège classique inverse la tangente (26,4°) ; 58,1° prend N = 800 au lieu de n ; 90° garde l'intensité en mA sans la convertir en ampères.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solénoïde (considéré comme long) de longueur 0,40 m compte 500 spires. On veut annuler, en son centre, le champ magnétique horizontal total, avec ‖B⃗h‖ = 2,0·10⁻⁵ T. Quelle intensité de courant faut-il, et comment placer l'axe du solénoïde (le sens du courant étant bien choisi) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,7 mA, l'axe du solénoïde perpendiculaire à B⃗h"
+        },
+        {
+          "id": "b",
+          "text": "31,8 mA, l'axe du solénoïde perpendiculaire à B⃗h"
+        },
+        {
+          "id": "c",
+          "text": "31,8 mA, l'axe du solénoïde parallèle à B⃗h"
+        },
+        {
+          "id": "d",
+          "text": "12,7 mA, l'axe du solénoïde parallèle à B⃗h"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour que B⃗s + B⃗h = 0⃗, B⃗s doit avoir la direction de B⃗h, avec la même valeur et le sens opposé : l'axe est donc parallèle à B⃗h. Avec n = 500 / 0,40 = 1250 spires par mètre, I₀ = ‖B⃗h‖ / (μ₀ n) = 2,0·10⁻⁵ / (4π·10⁻⁷ × 1250) = 12,7 mA ✓. Un axe perpendiculaire donnerait deux champs perpendiculaires, jamais opposés, quelle que soit l'intensité ; 31,8 mA utilise N à la place de n, ce qui change la valeur du courant mais pas la condition sur l'axe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au centre d'un solénoïde dont l'axe est parallèle à B⃗h, le champ B⃗s est opposé à B⃗h et le champ horizontal total est nul pour I = I₀. On porte l'intensité à 2I₀ sans rien changer d'autre. Vers où pointe le pôle nord de l'aiguille placée au centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le sud magnétique : le champ total B⃗t = B⃗s + B⃗h vaut −B⃗h"
+        },
+        {
+          "id": "b",
+          "text": "Vers le nord magnétique : l'aiguille retrouve sa position de I = 0"
+        },
+        {
+          "id": "c",
+          "text": "Dans n'importe quelle direction : le champ total reste nul"
+        },
+        {
+          "id": "d",
+          "text": "Vers le sud magnétique, à condition d'inverser aussi le courant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À 2I₀, ‖B⃗s‖ = 2‖B⃗h‖ et B⃗s reste opposé à B⃗h : B⃗t = B⃗s + B⃗h = −B⃗h, de valeur ‖B⃗h‖ et dirigé vers le sud magnétique ; le pôle nord de l'aiguille pointe donc vers le sud magnétique ✓. Retrouver la position de départ ignore que B⃗s dépasse B⃗h ; un champ total nul n'existe qu'à I₀ ; inverser le courant n'est pas nécessaire, puisque B⃗s a déjà le sens voulu.",
+      "difficulty": 3
+    }
+  ]
+}

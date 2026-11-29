@@ -1,0 +1,135 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les sorciers du couple",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève cherche le sens de F⃗ pour un fil horizontal parcouru par un courant vers la droite, dans un champ B⃗ dirigé vers le haut de la page. Il écrit : « main droite ; pouce vers la droite pour I ; majeur vers le haut pour B⃗ ; index pour F⃗, qui pointe vers l'arrière de la page, donc F⃗ est entrante ». Quelle est l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il n'y a aucune erreur : F⃗ est bien entrante",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "b",
+          "text": "Le pouce doit indiquer F⃗, non le courant"
+        },
+        {
+          "id": "c",
+          "text": "Il a permuté l'index et le majeur : F⃗ est sortante"
+        },
+        {
+          "id": "d",
+          "text": "F⃗ doit être dans le plan de la page, comme I et B⃗",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'erreur est la permutation de l'index et du majeur : l'index doit indiquer B⃗ et le majeur F⃗. Avec la bonne attribution, pouce vers la droite (I), index vers le haut (B⃗), le majeur pointe vers le lecteur : F⃗ est sortante ✓. La permutation donne toujours le sens opposé, ici vers l'arrière de la page. Le pouce indique bien le courant ; F⃗ est perpendiculaire au plan formé par I et B⃗, donc hors du plan de la page.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève mesure la force de Laplace sur un fil, courant et champ restant fixes, pour plusieurs angles α entre le fil et le champ : 0° → 0 mN ; 30° → 12 mN ; 60° → 21 mN ; 90° → 24 mN (valeurs d'illustration, mesures arrondies). Quelle valeur de la force prévoit-on pour α = 50° ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13 mN"
+        },
+        {
+          "id": "b",
+          "text": "15 mN",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+        },
+        {
+          "id": "c",
+          "text": "18 mN"
+        },
+        {
+          "id": "d",
+          "text": "24 mN"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les mesures vérifient F = 24·sin α (en mN) : 24 × 0,5 = 12 et 24 × 0,87 = 21 ✓. Pour α = 50°, F = 24 × sin 50° = 24 × 0,77 ≈ 18 mN. Une loi proportionnelle à l'angle donnerait 13 mN, mais elle ne redonne pas 12 mN à 30° ; une loi en cos α donnerait 15 mN, mais elle ne redonne pas 0 à 0° ; 24 mN est la valeur maximale, atteinte seulement à 90°.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fil homogène de 40 cm et de masse 15 g est suspendu en O et pivote librement. Un champ uniforme de 0,30 T, perpendiculaire au fil, règne sur 2,0 cm de fil entre les points situés à 34 cm et à 36 cm de O. Quelle intensité I faut-il pour que le fil fasse un angle θ = 30° avec la verticale à l'équilibre (‖g⃗‖ = 9,8 N·kg⁻¹) ? Réponds en ampères. (Schéma sans échelle.)\n<svg viewBox=\"0 0 340 240\"><title>Fil suspendu en O et dévié de l'angle θ, avec son centre d'inertie G et le point A de la portion dans le champ</title><rect x=\"130\" y=\"160\" width=\"120\" height=\"46\" fill=\"#ecfdf5\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"146\" cy=\"172\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"172\" r=\"1.76\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"146\" cy=\"196\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"196\" r=\"1.76\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"232\" cy=\"172\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"232\" cy=\"172\" r=\"1.76\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"232\" cy=\"196\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"232\" cy=\"196\" r=\"1.76\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"232\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"30\" x2=\"178.4\" y2=\"217.94\" stroke=\"#0f172a\" stroke-width=\"4\"/><path d=\"M 131.21 88.26 A 62 62 0 0 1 110 92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"124\" y=\"108\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ</text><circle cx=\"110\" cy=\"30\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"122\" y=\"22\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><circle cx=\"144.2\" cy=\"123.97\" r=\"4.5\" fill=\"#7c3aed\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><circle cx=\"164.72\" cy=\"180.35\" r=\"4.5\" fill=\"#b91c1c\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"132.2\" y=\"137.97\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><text x=\"152.72\" y=\"196.35\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text></svg>",
+      "answerKey": {
+        "value": 7.0,
+        "tolerance": 0.1,
+        "unit": "A"
+      },
+      "explanation": "À l'équilibre, F·OA = m·g·OG·sin θ avec OA = 0,35 m, OG = 0,20 m et sin 30° = 0,5. Donc F = 0,015 × 9,8 × 0,20 × 0,5 / 0,35 = 0,0147 / 0,35 = 4,2·10⁻² N. Comme F = I·l·‖B⃗‖, I = 4,2·10⁻² / (2,0·10⁻² × 0,30) = 7 A, soit 7,0 A avec deux chiffres significatifs ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un moteur à courant continu, la boucle du rotor subit deux forces de Laplace opposées, une sur chacun de ses côtés. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux forces ont la même droite d'action, donc leur moment est nul"
+        },
+        {
+          "id": "b",
+          "text": "Le moteur reçoit de l'énergie cinétique de rotation et fournit de l'énergie électrique",
+          "misconceptionTag": "phys.mag.moteur-conversion-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Leur résultante est nulle, mais leur moment ne l'est pas : le rotor tourne"
+        },
+        {
+          "id": "d",
+          "text": "Le collecteur laisse le courant dans le même sens, ce qui entretient la rotation",
+          "misconceptionTag": "phys.mag.moteur-courant-garde-son-sens"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les forces sur les deux côtés de la boucle sont opposées : leur résultante est nulle, mais elles s'exercent sur deux côtés distincts, donc leurs droites d'action sont différentes et leur moment par rapport à l'axe est non nul : c'est un couple, qui fait tourner le rotor ✓. Le moteur reçoit de l'énergie électrique et fournit de l'énergie cinétique de rotation ; le collecteur inverse le courant à chaque demi-tour.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans la figure, la barre posée sur des rails lisses est retenue par un fil horizontal tendu vers la gauche, le champ est sortant ; la distance entre rails vaut 8,0 cm, ‖B⃗‖ = 0,49 T, I = 5,0 A et ‖g⃗‖ = 9,8 N·kg⁻¹. Quel est le sens du courant dans la barre, et quelle masse M suspendue retient la barre ?\n<svg viewBox=\"0 0 340 200\"><title>Barre sur rails vue de dessus : champ sortant, fil tendu vers la gauche, courant dans la barre à déterminer</title><line x1=\"20\" y1=\"55\" x2=\"320\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"20\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"90\" y=\"38\" width=\"150\" height=\"124\" fill=\"#ecfdf5\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"108\" cy=\"70\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"108\" cy=\"70\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"108\" cy=\"130\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"108\" cy=\"130\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"132\" cy=\"70\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"132\" cy=\"70\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"132\" cy=\"130\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"132\" cy=\"130\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"208\" cy=\"70\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"208\" cy=\"70\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"208\" cy=\"130\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"208\" cy=\"130\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"224\" cy=\"70\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"70\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"224\" cy=\"130\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"130\" r=\"1.92\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><rect x=\"156\" y=\"46\" width=\"9\" height=\"108\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"100\" x2=\"5\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><line x1=\"156\" y1=\"100\" x2=\"95\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"2.8\"/><polygon points=\"95,100 104,104.5 104,95.5\" fill=\"#b45309\"/><text x=\"125\" y=\"92\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le bas de la figure, M = 20 g",
+          "misconceptionTag": "phys.mag.laplace-dans-le-sens-de-la-traction"
+        },
+        {
+          "id": "b",
+          "text": "Vers le haut de la figure, M = 20 g"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut de la figure, M = 196 g",
+          "misconceptionTag": "phys.mag.force-egale-masse"
+        },
+        {
+          "id": "d",
+          "text": "Vers le bas de la figure, M = 196 g"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F⃗ doit s'opposer à la traction, donc être dirigée vers la droite ; avec B⃗ sortant, l'index pointe vers le lecteur et le majeur vers la droite : le pouce monte, le courant va vers le haut ✓. F = I·l·‖B⃗‖ = 5,0 × 0,080 × 0,49 = 0,196 N, donc M = F/g = 0,196 / 9,8 = 0,020 kg = 20 g ✓. Un courant vers le bas donnerait une force dans le sens de la traction ; 196 g égale la valeur de F à une masse en kilogrammes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans la figure, un cadre AMNC est formé de trois côtés rigides de même longueur l = 12 cm et de même masse m = 6,0 g ; il pivote sans frottement autour de l'axe horizontal (AC). Un champ uniforme vertical, de valeur 0,20 T, règne sur tout le cadre, traversé par I = 1,0 A. Les forces de Laplace sur AM et NC, parallèles à l'axe (AC), ont un moment nul par rapport à cet axe ; seule la force sur MN, horizontale, a un moment. À l'équilibre, le cadre fait l'angle θ avec la verticale. Calcule θ, en degrés (‖g⃗‖ = 9,8 N·kg⁻¹). Schéma sans échelle ; seul le poids P⃗ du côté MN y est représenté.\n<svg viewBox=\"0 0 340 230\"><title>Cadre AMNC vu selon l'axe horizontal (AC) : les côtés AM et NC se superposent, le côté MN est vu en bout et subit une force horizontale ; le champ B⃗ est vertical</title><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"28\" x2=\"171.01\" y2=\"165.03\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"171.01\" cy=\"165.03\" r=\"7\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"28\" r=\"6\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"98\" y=\"24\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A, C</text><text x=\"183.01\" y=\"181.03\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M, N</text><path d=\"M 130.34 73.68 A 50 50 0 0 1 110 78\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"124\" y=\"94\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ</text><line x1=\"171.01\" y1=\"173.03\" x2=\"171.01\" y2=\"227.03\" stroke=\"#7c3aed\" stroke-width=\"3\"/><polygon points=\"171.01,227.03 166.51,218.03 175.51,218.03\" fill=\"#7c3aed\"/><text x=\"183.01\" y=\"221.03\" text-anchor=\"start\" fill=\"#7c3aed\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><line x1=\"179.01\" y1=\"165.03\" x2=\"241.01\" y2=\"165.03\" stroke=\"#b91c1c\" stroke-width=\"3\"/><polygon points=\"241.01,165.03 232.01,169.53 232.01,160.53\" fill=\"#b91c1c\"/><text x=\"235.01\" y=\"157.03\" text-anchor=\"middle\" fill=\"#b91c1c\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><line x1=\"300\" y1=\"190\" x2=\"300\" y2=\"75\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><polygon points=\"300,70 295.5,79 304.5,79\" fill=\"#0f6e56\"/><text x=\"290\" y=\"135\" text-anchor=\"end\" fill=\"#0f6e56\" font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "answerKey": {
+        "value": 11.5,
+        "tolerance": 0.3,
+        "unit": "°"
+      },
+      "explanation": "Les forces de Laplace sur AM et NC, de sens opposés, sont parallèles à l'axe (AC) : elles n'ont pas de moment par rapport à lui ; seule F sur MN compte. Moments par rapport à l'axe (AC) : les trois poids valent 2·m·g·l·sin θ (deux côtés à l/2·sin θ et MN à l·sin θ) ; la force F = I·l·‖B⃗‖ sur MN, horizontale, a pour bras l·cos θ. Donc I·l·‖B⃗‖·l·cos θ = 2·m·g·l·sin θ, soit tan θ = I·l·‖B⃗‖ / (2·m·g) = 1,0 × 0,12 × 0,20 / (2 × 6,0·10⁻³ × 9,8) = 0,204. Donc θ ≈ 11,5° ✓.",
+      "difficulty": 3
+    }
+  ]
+}
