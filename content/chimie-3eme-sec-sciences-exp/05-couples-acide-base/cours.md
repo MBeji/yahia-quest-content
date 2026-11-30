@@ -65,7 +65,7 @@ Un couple acide base est formé d'un acide et de sa base conjuguée, entre lesqu
 
 ## 🏷️ Le symbole et l'équation formelle d'un couple
 
-Un fabricant de détartrants dresse la liste de ses couples : NH₄⁺/NH₃, CH₃CO₂H/CH₃CO₂⁻, HNO₂/NO₂⁻. Chaque ligne suit la même convention et se résume en une équation.
+Le vinaigre contient de l'acide éthanoïque CH₃CO₂H et l'ammoniaque ménagère de l'ammoniac NH₃ ; le tableau du manuel range de même d'autres couples, comme NH₄⁺/NH₃, CH₃CO₂H/CH₃CO₂⁻ ou HNO₂/NO₂⁻. Chaque ligne suit la même convention et se résume en une équation.
 Quelle est cette convention, et comment la retrouver quand on ne connaît qu'une des deux entités ?
 
 ::: definition
@@ -399,7 +399,7 @@ Observation : le tartre contient des ions carbonate CO₃²⁻ ; l'hydrogénocar
 :::
 
 ::: piege
-**Erreur : annoncer un dégagement gazeux dès que l'acide touche le tartre.** On le prévoit parce que le tartre est un carbonate et que les carbonates dégagent du CO₂ avec un acide. Mais les ions CO₃²⁻ ne donnent d'abord que des ions HCO₃⁻, sans gaz : le CO₂ n'apparaît que si le détartrant est en excès, car il faut à la fois HCO₃⁻, formé par la première réaction, et H₃O⁺, resté en solution.
+**Erreur : croire que tout le tartre dégage du CO₂, quelle que soit la quantité de détartrant.** On le prévoit parce que le tartre est un carbonate et que les carbonates dégagent du CO₂ avec un acide. Mais si tous les ions H₃O⁺ sont consommés par les ions CO₃²⁻, on n'obtient que des ions HCO₃⁻, sans gaz. Dans certains cas seulement, si le détartrant est introduit en excès, il reste des ions H₃O⁺ qui réagissent avec HCO₃⁻ et le CO₂ se forme : le bilan global décide.
 :::
 
 ::: propriete
@@ -408,11 +408,11 @@ Cas limite : la décomposition H₂CO₃ → CO₂ + H₂O n'est pas un transfer
 :::
 
 ::: verifie À toi : d'où vient le gaz ?
-Quelles entités doivent être présentes en même temps pour que CO₂ se dégage, et d'où viennent-elles ?
+À la fin d'un détartrage, quelles entités ont dû être présentes en même temps pour que du CO₂ se soit formé, et d'où viennent-elles ?
 
 ---
 
-Il faut HCO₃⁻ et H₃O⁺ : HCO₃⁻ vient de la réaction des ions CO₃²⁻ du tartre avec H₃O⁺, et H₃O⁺ est encore là si le détartrant a été introduit en excès. Sans excès, tous les ions H₃O⁺ ont réagi et la seconde réaction ne peut pas avoir lieu.
+Il faut HCO₃⁻ et H₃O⁺ : HCO₃⁻ vient de la réaction des ions CO₃²⁻ du tartre avec H₃O⁺, et H₃O⁺ est encore là si le détartrant a été introduit en excès. Si tous les ions H₃O⁺ ont été consommés par CO₃²⁻, le bilan ne contient que HCO₃⁻ et la seconde réaction n'a pas lieu.
 :::
 
 ::: retenir
@@ -482,6 +482,7 @@ Observation : on mélange 20 mL de la solution de sulfite de sodium à 1,0 × 10
 5. Diviser par le volume total du mélange pour obtenir les concentrations finales.
 
 Cas limite : une entité qui ne réagit pas, comme Na⁺, K⁺ ou NO₃⁻, garde sa quantité ; sa concentration finale ne change que par le volume total.
+Exemple pour un gaz : 240 mL de chlorure d'hydrogène, avec V_M = 24 L·mol⁻¹, donnent n = 0,240 / 24 = 1,0 × 10⁻² mol.
 :::
 
 ::: verifie À toi : potasse et acide nitrique

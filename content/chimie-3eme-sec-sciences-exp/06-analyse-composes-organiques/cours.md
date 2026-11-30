@@ -145,7 +145,7 @@ Observation : on chauffe un mélange d'amidon et de CuO en poudre fine ; le gaz 
 :::
 
 ::: piege
-**Erreur : conclure qu'une substance contient de l'oxygène parce que les gaz formés (CO₂, H₂O) en contiennent.** On le pense parce que l'oxygène est bien dans CO₂ et dans H₂O. Mais cet oxygène vient du dioxygène de l'air qui entretient la combustion, ou du CuO : les tests révèlent le carbone et l'hydrogène, pas l'oxygène, qu'on déterminera plus tard par différence.
+**Erreur : conclure qu'une substance contient de l'oxygène parce que les gaz formés (CO₂, H₂O) en contiennent.** On le pense parce que l'oxygène est bien dans CO₂ et dans H₂O. Mais cet oxygène peut venir du dioxygène de l'air qui entretient la combustion, ou du CuO : rien ne permet de savoir s'il en vient aussi de la substance. Les tests ne prouvent donc pas l'oxygène, qu'on déterminera plus tard par différence.
 :::
 
 ::: methode
@@ -181,9 +181,12 @@ Ces masses sont celles de CO₂ et de H₂O : comment en tirer les masses de car
 L'oxygène n'a pas de dosage simple : sa masse est ce qui reste de la masse de l'échantillon.
 :::
 
-::: figure L'échantillon brûle ; les gaz traversent le flacon d'acide sulfurique concentré, qui retient l'eau, puis le flacon d'eau de chaux, qui retient le dioxyde de carbone
+::: figure L'échantillon brûle dans un courant de dioxygène ; les gaz traversent le flacon d'acide sulfurique concentré, qui retient l'eau, puis le flacon d'eau de chaux, qui retient le dioxyde de carbone
 <svg viewBox="0 0 340 225"><title>Échantillon brûlé, puis deux flacons laveurs en série</title>
 <path d="M100 85 H46 Q28 85 28 103 Q28 121 46 121 H100" stroke="#0f172a" stroke-width="2" fill="none"/>
+<rect x="98" y="86" width="9" height="34" rx="1" fill="#a16207" stroke="#0f172a" stroke-width="1.2"/>
+<path d="M4 103 H27 M21 98 L27 103 L21 108" stroke="#0f172a" stroke-width="2" fill="none"/>
+<text x="14" y="94" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">O₂</text>
 <rect x="36" y="106" width="34" height="12" rx="2" fill="#94a3b8"/>
 <path d="M52 126 Q42 142 52 154 Q62 142 52 126 Z" fill="#fb923c" stroke="#c2410c" stroke-width="1.4"/>
 <path d="M100 103 H128 V72 H168 V150" stroke="#0f172a" stroke-width="2.5" fill="none"/>
@@ -392,17 +395,17 @@ Observation : %C = 20,0 ; %H = 6,7 ; %N = 46,7 ; %O = 26,6 ; M = 60 g·mol⁻¹.
 
 :::
 
-::: exemple Un hydrocarbure de masse molaire 56 g·mol⁻¹
-Observation : un hydrocarbure aliphatique a pour masse molaire M = 56 g·mol⁻¹ et %C = 85,71.
+::: exemple Un hydrocarbure de masse molaire 30 g·mol⁻¹
+Observation : un hydrocarbure a pour masse molaire M = 30 g·mol⁻¹ et %C = 80,0.
 
-1. x = 56 × 85,71 / 1200 = 4,00, car le carbone s'obtient avec 1200.
-2. Le composé ne contient que C et H : M = 12 x + y donne y = 56 − 48 = 8, sans passer par %H.
-3. La formule brute est C₄H₈. Vérification : %C = 48 / 56 = 85,71 ✓.
+1. x = 30 × 80,0 / 1200 = 2,00, car le carbone s'obtient avec 1200.
+2. Le composé ne contient que C et H : M = 12 x + y donne y = 30 − 24 = 6, sans passer par %H.
+3. La formule brute est C₂H₆. Vérification : %C = 24 / 30 = 80,0 ✓.
 
 :::
 
 ::: piege
-**Erreur : donner la plus petite formule, CH₂, parce que x et y sont dans le rapport 1 pour 2.** On le fait en se fiant aux seuls pourcentages. Mais 85,71 % de carbone convient à CH₂, C₂H₄, C₃H₆ et C₄H₈ : les pourcentages fixent les proportions entre atomes, pas leur nombre. C'est la masse molaire, 56 g·mol⁻¹, qui choisit C₄H₈.
+**Erreur : donner la plus petite formule, CH₃, parce que x et y sont dans le rapport 1 pour 3.** On le fait en se fiant aux seuls pourcentages. Mais 80,0 % de carbone convient à CH₃ (M = 15) comme à C₂H₆ (M = 30) : les pourcentages fixent les proportions entre atomes, pas leur nombre. C'est la masse molaire, 30 g·mol⁻¹, qui choisit C₂H₆.
 :::
 
 ::: piege
@@ -464,6 +467,8 @@ L'**isomérie de chaîne** change le squelette carboné ; l'**isomérie de posit
 | fonction | la nature du groupement | CH₃–CH₂–CH₂–OH et CH₃–O–CH₂–CH₃ |
 
 Sur la figure, les deux squelettes ont quatre carbones chacun, mais ne sont pas enchaînés de la même façon : c'est la différence que le tableau nomme isomérie de chaîne.
+
+Au modèle moléculaire, un carbone à quatre liaisons simples est tétraédrique, un carbone doublement lié est plan, un carbone triplement lié est linéaire ; l'oxygène y forme deux liaisons et l'azote trois. Les sphères et les bâtonnets du modèle servent à construire tous les isomères d'une formule brute.
 
 ::: exemple Tous les isomères de formule brute C₃H₈O
 Observation : l'analyse d'un composé donne C₃H₈O. Chaque carbone forme 4 liaisons, l'oxygène 2, l'hydrogène 1.

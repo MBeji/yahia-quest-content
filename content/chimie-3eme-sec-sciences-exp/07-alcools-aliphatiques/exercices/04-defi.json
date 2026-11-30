@@ -1,0 +1,161 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des alcools",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Parmi ces alcools, lesquels ne subissent pas d'oxydation ménagée par le permanganate acidifié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2-méthylpropan-2-ol"
+        },
+        {
+          "id": "b",
+          "text": "3-méthylbutan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "2-méthylbutan-2-ol"
+        },
+        {
+          "id": "d",
+          "text": "2-méthylpropan-1-ol"
+        },
+        {
+          "id": "e",
+          "text": "3-méthylpentan-3-ol"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Seuls les alcools tertiaires, dont le carbone fonctionnel ne porte aucun H, résistent : (CH₃)₃C–OH, CH₃–CH₂–C(CH₃)₂–OH et CH₃–CH₂–C(CH₃)(OH)–CH₂–CH₃. Le 3-méthylbutan-2-ol (1 H sur le carbone fonctionnel) est secondaire et le 2-méthylpropan-1-ol (2 H) est primaire : tous deux s'oxydent, malgré leur ramification.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève écrit l'oxydation du propan-2-ol en propanone par MnO₄⁻ : « MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O et C₃H₇OH + 2 H₂O → C₃H₆O + 2 H₃O⁺ + 2 e⁻ ; en additionnant : C₃H₇OH + MnO₄⁻ + 6 H₃O⁺ + 3 e⁻ → Mn²⁺ + C₃H₆O + 10 H₂O ». Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a placé les électrons du mauvais côté dans la demi-équation de l'alcool",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        },
+        {
+          "id": "b",
+          "text": "Il n'a pas égalisé les électrons avant d'additionner : 5 captés, 2 cédés"
+        },
+        {
+          "id": "c",
+          "text": "Il a oublié que l'oxydant est en excès",
+          "misconceptionTag": "phys.alc.defaut-exces-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Il a oublié qu'un alcool secondaire donne un aldéhyde",
+          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chasse à l'erreur : l'étape fausse est l'addition. MnO₄⁻ capte 5 électrons et l'alcool n'en cède que 2 ; il fallait multiplier par 2 la première demi-équation et par 5 la seconde, pour 10 électrons de chaque côté, d'où 5 C₃H₇OH + 2 MnO₄⁻ + 6 H₃O⁺ → 2 Mn²⁺ + 5 C₃H₆O + 14 H₂O ✓. Les électrons sont bien du côté des produits dans la demi-équation de l'alcool, qui perd des électrons. Un alcool secondaire donne une cétone, pas un aldéhyde, et l'excès d'oxydant ne change pas le produit d'un secondaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion complète de 7,4 g d'un alcool saturé (A) donne 17,6 g de dioxyde de carbone. Le produit de l'oxydation ménagée de (A) précipite avec la D.N.P.H. mais ne fait pas rosir le réactif de Schiff. Quel est le nom de (A) ? (M(C) = 12, M(H) = 1, M(O) = 16 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2-méthylpropan-1-ol",
+          "misconceptionTag": "phys.alc.test-dnph-aldehyde-seul"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylpropan-2-ol",
+          "misconceptionTag": "phys.alc.tertiaire-oxydable"
+        },
+        {
+          "id": "c",
+          "text": "pentan-2-ol"
+        },
+        {
+          "id": "d",
+          "text": "butan-2-ol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(CO₂) = 17,6 / 44 = 0,40 mol. Pour CₙH₂ₙ₊₂O, M = 14n + 18 et n(A) = 7,4 / (14n + 18) ; le carbone donne n × n(A) = 0,40, soit 7,4 n = 5,6 n + 7,2, donc n = 4 : C₄H₁₀O, M = 74 g·mol⁻¹ ✓. Le produit donne la D.N.P.H. positive (groupe C=O) et Schiff négatif : c'est une cétone, donc (A) est secondaire, et seul le butan-2-ol convient. Les alcools primaires donneraient un aldéhyde, et le 2-méthylpropan-2-ol, tertiaire, ne serait pas oxydé. Le pentan-2-ol, secondaire lui aussi, passe les tests mais est C₅H₁₂O (n = 5) : 7,4 g donneraient 7,4 / 88 × 5 × 44 ≈ 18,5 g de CO₂, et non 17,6 g ; le calcul de n l'écarte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 10,0 mL de sérum contenant de l'éthanol, on ajoute 10,0 mL de permanganate de potassium acidifié à 0,0500 mol·L⁻¹, en excès : l'éthanol est entièrement oxydé en acide éthanoïque. Il reste 3,0 × 10⁻⁴ mol d'ions MnO₄⁻. Quelle est la masse d'éthanol par litre de sérum, en g·L⁻¹ ? (M(éthanol) = 46 g·mol⁻¹, résultat au centième)",
+      "answerKey": {
+        "value": 1.15,
+        "tolerance": 0.01,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "Avec l'oxydant en excès : 5 C₂H₅OH + 4 MnO₄⁻ + 12 H₃O⁺ → 5 CH₃COOH + 4 Mn²⁺ + 23 H₂O. n(MnO₄⁻) initial = 0,0100 × 0,0500 = 5,0 × 10⁻⁴ mol ; consommé = 5,0 × 10⁻⁴ − 3,0 × 10⁻⁴ = 2,0 × 10⁻⁴ mol. n(éthanol) = 5/4 × 2,0 × 10⁻⁴ = 2,5 × 10⁻⁴ mol dans 10,0 mL, soit m = 2,5 × 10⁻⁴ × 46 = 0,0115 g. Pour 1 L, on multiplie par 100 : 1,15 g·L⁻¹ ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois tubes contiennent chacun un alcool de formule C₄H₁₀O : le butan-1-ol, le butan-2-ol ou le 2-méthylpropan-2-ol, dans un ordre inconnu. On ajoute à chacun du permanganate acidifié goutte à goutte : le violet persiste dans le tube 1 et disparaît dans les tubes 2 et 3. Les produits des tubes 2 et 3 précipitent en jaune orangé avec la D.N.P.H. ; seul celui du tube 3 fait rosir le réactif de Schiff. Quelle association est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tube 1 : 2-méthylpropan-2-ol ; tube 2 : butan-2-ol ; tube 3 : butan-1-ol"
+        },
+        {
+          "id": "b",
+          "text": "Tube 1 : 2-méthylpropan-2-ol ; tube 2 : butan-1-ol ; tube 3 : butan-2-ol",
+          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+        },
+        {
+          "id": "c",
+          "text": "Tube 1 : butan-1-ol ; tube 2 : butan-2-ol ; tube 3 : 2-méthylpropan-2-ol",
+          "misconceptionTag": "phys.alc.tertiaire-oxydable"
+        },
+        {
+          "id": "d",
+          "text": "Tube 1 : butan-2-ol ; tube 2 : 2-méthylpropan-2-ol ; tube 3 : butan-1-ol",
+          "misconceptionTag": "phys.alc.tertiaire-oxydable"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le violet qui persiste dès les premières gouttes désigne l'alcool tertiaire : tube 1, le 2-méthylpropan-2-ol. Dans les tubes 2 et 3, le produit donne la D.N.P.H. positive (groupe C=O). Schiff positif dans le tube 3 : un aldéhyde, donc le butan-1-ol, primaire. Schiff négatif dans le tube 2 : une cétone, donc le butan-2-ol, secondaire ✓. Placer un alcool tertiaire dans un tube où le violet disparaît supposerait qu'il soit oxydé, ce qui est impossible, et un alcool secondaire ne donne jamais d'aldéhyde.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève affirme : « Le pentan-1-ol, chauffé vers 140 °C avec de l'acide sulfurique concentré, donne du pent-1-ène, car toute déshydratation d'un alcool donne un alcène. » Quelle est la correction exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'alcène ne se forme qu'avec un alcool secondaire, pas avec un primaire",
+          "misconceptionTag": "phys.alc.deshydratation-inter-intra-confondues"
+        },
+        {
+          "id": "b",
+          "text": "La réaction est une oxydation ménagée : le produit est un aldéhyde"
+        },
+        {
+          "id": "c",
+          "text": "Le produit est un éther : deux molécules d'alcool perdent H₂O ensemble"
+        },
+        {
+          "id": "d",
+          "text": "Le pentan-1-ol, alcool primaire, ne peut pas se déshydrater du tout"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chasse à l'erreur : l'erreur est de croire que toute déshydratation donne un alcène. Vers 140 °C avec l'acide sulfurique concentré, deux molécules d'un alcool primaire perdent ensemble une molécule d'eau et forment un éther, ici C₅H₁₁–O–C₅H₁₁ ✓ ; l'alcène vient de la déshydratation d'une seule molécule. Un alcool primaire se déshydrate bien, plus facilement même en éther que les autres classes, et un alcène serait détecté par l'eau de brome.",
+      "difficulty": 3
+    }
+  ]
+}

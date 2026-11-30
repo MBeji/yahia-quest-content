@@ -88,28 +88,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Pour un composé de masse molaire 60 g·mol⁻¹ qui contient 6,7 % d'hydrogène, le calcul de y donne 4,02. Quel indice d'hydrogène écrit-on dans la formule brute ?",
+      "prompt": "L'analyse d'un liquide organique donne : M = 46 g·mol⁻¹ et 13,1 % d'hydrogène en masse. Quel est l'indice y de l'hydrogène dans sa formule brute ?",
       "options": [
         {
           "id": "a",
-          "text": "4, l'entier le plus proche du résultat"
+          "text": "3 atomes",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
         },
         {
           "id": "b",
-          "text": "4,02, car c'est la valeur exacte du calcul",
-          "misconceptionTag": "phys.anorg.indice-non-entier"
+          "text": "6 atomes"
         },
         {
           "id": "c",
-          "text": "5, l'entier supérieur pour être prudent"
+          "text": "6,03 atomes",
+          "misconceptionTag": "phys.anorg.indice-non-entier"
         },
         {
           "id": "d",
-          "text": "6,7, la valeur du pourcentage"
+          "text": "13 atomes"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Le calcul donne 4,02 parce que les pourcentages sont arrondis et que les mesures ont des erreurs ; un nombre d'atomes est entier, on prend donc l'entier le plus proche, 4 ✓. Garder 4,02 donnerait une formule impossible ; arrondir à 5 au jugé s'éloigne du résultat ; 6,7 est le pourcentage lui-même, non l'indice.",
+      "correctOption": "b",
+      "explanation": "y = M × %H / 100 = 46 × 13,1 / 100 = 6,03. Les pourcentages sont arrondis et les mesures ont des erreurs : 6,03 est très proche de 6, et un nombre d'atomes est entier, donc y = 6 ✓ (contrôle : C₂H₆O, 24 + 6 + 16 = 46 g·mol⁻¹). Garder 6,03 donnerait une formule impossible. 3 vient de y = M × %H / 200, un facteur 2 de trop dans le calcul. 13 est le pourcentage lui-même, non l'indice.",
       "difficulty": 1
     },
     {
