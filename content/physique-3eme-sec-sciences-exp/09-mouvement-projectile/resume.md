@@ -1,0 +1,10 @@
+# 📜 Résumé : Mouvement d'un projectile
+
+- **Projectile et accélération** : un projectile en chute libre n'est soumis qu'à son poids (l'air est négligé) ; la deuxième loi de Newton donne a⃗ = g⃗, vecteur constant, vertical vers le bas, de valeur g = 9,8 m/s², indépendant de la masse, même au sommet de la trajectoire.
+- **Équations horaires d'un lancer oblique** : repère (O, x, z) avec z vertical vers le haut ; v_x = v₀ cos α (constante), v_z = −g t + v₀ sin α, x = (v₀ cos α) t, z = −½ g t² + (v₀ sin α) t, y = 0 : le mouvement reste dans le plan vertical qui contient v⃗₀. Sinus et cosinus se lisent à partir de l'horizontale.
+- **Équation de la trajectoire** : en éliminant t, z = −(g / (2 v₀² cos² α)) x² + (tan α) x ; c'est un arc de parabole, indépendant de la masse. Cette équation ne contient pas le temps : elle donne par où passe le projectile, pas quand ; pour α = 0°, z = −g x² / (2 v₀²).
+- **Sommet et flèche** : en S, v_z = 0 ; t_S = v₀ sin α / g et z_S = v₀² sin² α / (2 g) (flèche, hauteur maximale par rapport au sol) ; la vitesse en S est horizontale, de valeur minimale v₀ cos α, et l'accélération reste g ; la flèche est maximale pour α = 90°.
+- **Portée et durée du vol** : pour une retombée au niveau du lancement, x_P = v₀² sin 2α / g et t_P = 2 v₀ sin α / g = 2 t_S ; la portée est maximale pour α = 45° (v₀² / g), et deux angles complémentaires α et 90° − α donnent la même portée ; elle est nulle pour 0° ou 90°.
+- **Tir horizontal et hauteur initiale** : pour un lancer depuis la hauteur h, z(0) = h et z = −(g / (2 v₀² cos² α)) x² + (tan α) x + h ; en tir horizontal, z = h − g x² / (2 v₀²), la durée de chute t = √(2 h / g) ne dépend pas de v₀, et x = v₀ t.
+- **Chute libre verticale** : a_z = −g à toute date, y compris au sommet ; vers le haut, v_z = −g t + v₀, z = −½ g t² + v₀ t, t_S = v₀ / g et z_S = v₀² / (2 g), mouvement uniformément retardé à la montée puis accéléré à la descente ; vers le bas, v_z = −g t − v₀ et z = −½ g t² − v₀ t.
+- **Graphes de vitesse** : v_x est une droite horizontale (a_x = 0), v_z une droite de pente −g qui s'annule à t_S ; on obtient v₀ = √(v_x² + v_z(0)²) (jamais la somme) et tan α = v_z(0) / v_x.
