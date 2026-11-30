@@ -1,0 +1,9 @@
+# 📜 Résumé : Classification électrochimique des métaux
+
+- **Pouvoir réducteur** : un métal est plus réducteur qu'un autre quand il cède plus facilement ses électrons. Si une lame du métal M₁ plongée dans une solution des ions de M₂ se couvre de M₂, M₁ est plus réducteur que M₂ ; le réducteur est le métal, pas son ion, et la réaction inverse ne se produit pas.
+- **Classification des métaux** : on range les métaux sur un axe par pouvoir réducteur décroissant, le plus réducteur à gauche (Al, Zn, Fe, Cu, Ag). On l'obtient en enchaînant des comparaisons deux à deux ; deux comparaisons sans métal commun ne suffisent pas.
+- **Dihydrogène** : H₂ est le réducteur du couple H₃O⁺/H₂ et se range sur l'axe. Un métal qui réduit H₃O⁺ d'un acide dilué à anion non oxydant (HCl, H₂SO₄) est plus réducteur que H₂ ; un métal qui ne réagit pas est moins réducteur. Fe, H₂, Cu : H₂ s'intercale.
+- **Métaux usuels** : Ca, Na, Mg, Al, Mn, Zn, Fe, Ni, H₂, Cu, Ag, Hg. À gauche de H₂, un métal est attaqué par les acides dilués à anion non oxydant, avec dégagement de dihydrogène ; à droite, il ne l'est pas. La passivation (couche d'oxyde protectrice) peut bloquer une réaction possible.
+- **Métal et cation métallique** : un métal réduit les ions d'un métal situé après lui sur la classification, et pas ceux d'un métal situé avant lui. On équilibre en égalisant les électrons : 2 Al + 3 Fe²⁺ → 2 Al³⁺ + 3 Fe, Zn + 2 Ag⁺ → Zn²⁺ + 2 Ag.
+- **Métal et acide** : métal à gauche de H₂ ⇒ M → Mⁿ⁺ + n e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O, puis égalisation des électrons. Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O (1 H₂ par Zn) ; 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O (n(H₂) = 3 n(Al) / 2). À droite de H₂ : aucune équation.
+- **Mélange de métaux** : avec un acide en excès, le résidu est le métal à droite de H₂ ; les masses se déduisent d'un système (masse totale et n(H₂) = V / V_M), puis % i = (m_i / m) × 100, de somme 100. Si l'acide manque, il fixe le dihydrogène formé.

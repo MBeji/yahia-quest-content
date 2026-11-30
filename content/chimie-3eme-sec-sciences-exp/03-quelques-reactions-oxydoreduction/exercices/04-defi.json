@@ -1,0 +1,126 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : les problèmes à plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Range ces entités du chlore par nombre d'oxydation du chlore croissant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ClO₄⁻"
+        },
+        {
+          "id": "b",
+          "text": "HCl"
+        },
+        {
+          "id": "c",
+          "text": "ClO₃⁻"
+        },
+        {
+          "id": "d",
+          "text": "Cl₂"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "HCl : (+I) + x = 0, donc −I. Cl₂ est un corps simple : 0. ClO₃⁻ : x + 3 (−II) = −1, donc +V. ClO₄⁻ : x + 4 (−II) = −1, donc +VII. L'ordre croissant est −I, 0, +V, +VII : HCl, Cl₂, ClO₃⁻, ClO₄⁻ ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En milieu acide, le dioxyde de soufre réduit les ions permanganate : 5 SO₂ (g) + 2 MnO₄⁻ + 6 H₂O → 5 SO₄²⁻ + 2 Mn²⁺ + 4 H₃O⁺. Combien d'électrons sont échangés au total pour cette équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "misconceptionTag": "phys.no.atomes-non-multiplies-electrons"
+        },
+        {
+          "id": "b",
+          "text": "5",
+          "misconceptionTag": "phys.no.atomes-non-multiplies-electrons"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans SO₂, n.o.(S) = +IV ; dans SO₄²⁻, x + 4 (−II) = −2, donc +VI : 2 électrons cédés par atome, 5 atomes de soufre, soit 10. Dans MnO₄⁻, x + 4 (−II) = −1, donc n.o.(Mn) = +VII ; dans Mn²⁺, +II : 5 électrons captés par atome, 2 atomes de manganèse, soit 10 ✓. Ce sont les mêmes électrons, cédés par le soufre et captés par le manganèse : leur nombre vaut 10, non 20. Les valeurs 2 et 5 ne comptent les électrons que pour un seul atome.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le cuivre est attaqué par l'acide nitrique dilué selon l'équation 2 NO₃⁻ + 3 Cu (sd) + 8 H₃O⁺ → 2 NO (g) + 3 Cu²⁺ + 12 H₂O. Quel volume de NO (g), en L, est dégagé quand 0,30 mol de cuivre réagit entièrement ? Donnée : V_m = 22,4 L·mol⁻¹.",
+      "answerKey": {
+        "value": 4.48,
+        "tolerance": 0.02,
+        "unit": "L"
+      },
+      "explanation": "Les coefficients donnent 3 Cu pour 2 NO : n(NO) = 2 × 0,30 / 3 = 0,20 mol. Le volume vaut V = n × V_m = 0,20 × 22,4 = 4,48 L ✓. Le piège courant est de prendre n(NO) = n(Cu) = 0,30 mol, qui donnerait 6,72 L.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le titane s'obtient par réduction de TiCl₄ par le magnésium, avec formation de Ti et de MgCl₂ (équation à établir). On prend n.o.(Cl) = −I dans tous les composés chlorés. Quelle masse de magnésium, en kg, faut-il pour obtenir 4,79 kg de titane ? Données : M(Ti) = 47,9 g·mol⁻¹ ; M(Mg) = 24,3 g·mol⁻¹.",
+      "answerKey": {
+        "value": 4.86,
+        "tolerance": 0.01,
+        "unit": "kg"
+      },
+      "explanation": "Dans TiCl₄, x + 4 (−I) = 0, donc n.o.(Ti) = +IV : le titane gagne 4 électrons, alors que chaque Mg, de 0 à +II, en cède 2. D'où 2 Mg pour 1 Ti : TiCl₄ + 2 Mg → Ti + 2 MgCl₂. n(Ti) = 4790 / 47,9 = 100 mol, donc n(Mg) = 200 mol et m(Mg) = 200 × 24,3 = 4860 g = 4,86 kg ✓. Le piège courant est d'écrire 1 Mg pour 1 Ti, qui donnerait 2,43 kg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un flacon d'eau oxygénée porte l'indication « 3 g de H₂O₂ pour 100 mL de solution ». Quel volume de dioxygène, en L, libère la décomposition complète de H₂O₂ contenu dans 1 L de solution ? Données : M(H₂O₂) = 34 g·mol⁻¹ ; V_m = 22,4 L·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 9.88,
+        "tolerance": 0.02,
+        "unit": "L"
+      },
+      "explanation": "Dans 1 L, il y a 10 × 3 = 30 g de H₂O₂, soit n(H₂O₂) = 30 / 34 = 0,882 mol. Dans 2 H₂O₂ → 2 H₂O + O₂, n(O₂) = 0,882 / 2 = 0,441 mol. Alors V = 0,441 × 22,4 = 9,88 L ✓, soit environ 10 volumes, ce qui confirme l'étiquette. Le piège courant est de prendre n(O₂) = n(H₂O₂), qui donnerait 19,8 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En milieu acide, les ions iodate IO₃⁻ réagissent sur les ions iodure I⁻ pour former du diiode I₂ : IO₃⁻ + 5 I⁻ + 6 H₃O⁺ → 3 I₂ + 9 H₂O. On mélange 0,020 mol de IO₃⁻ et 0,20 mol de I⁻, avec un excès d'acide. Quelle quantité de I₂ se forme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,020 mol"
+        },
+        {
+          "id": "b",
+          "text": "0,060 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,10 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,12 mol",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compare n / coefficient : 0,020 / 1 pour IO₃⁻ et 0,20 / 5 = 0,040 pour I⁻. Le plus petit désigne IO₃⁻ : il est limitant. Alors n(I₂) = 3 × 0,020 = 0,060 mol ✓. Le piège courant est de partir de I⁻, plus abondant : 3 × 0,20 / 5 = 0,12 mol de I₂ exigerait 0,040 mol de IO₃⁻, qu'on n'a pas. La valeur 0,020 mol oublie le coefficient 3. La valeur 0,10 mol est la quantité de I⁻ consommée, non celle de I₂ formée.",
+      "difficulty": 3
+    }
+  ]
+}

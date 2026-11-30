@@ -1,0 +1,155 @@
+{
+  "title": "⭐ Exercice : premiers tests de la classification",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Dans la réaction Fe + Cu²⁺ → Fe²⁺ + Cu, quelle entité est le réducteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu"
+        },
+        {
+          "id": "b",
+          "text": "Cu²⁺",
+          "misconceptionTag": "phys.clas.reducteur-confondu-avec-ion"
+        },
+        {
+          "id": "c",
+          "text": "Fe"
+        },
+        {
+          "id": "d",
+          "text": "Fe²⁺"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le réducteur est l'entité qui cède des électrons : Fe → Fe²⁺ + 2 e⁻ ✓. L'ion Cu²⁺ les capte : c'est l'oxydant, même si c'est lui qui se dépose en cuivre. Fe²⁺ et Cu sont les produits de la réaction, formés par l'oxydation du fer et par la réduction de Cu²⁺ : ils ne réagissent pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'aluminium réduit les ions Fe²⁺, et le fer réduit les ions Ag⁺. Quel est le classement de ces trois métaux par pouvoir réducteur décroissant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ag > Fe > Al",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "Fe > Al > Ag"
+        },
+        {
+          "id": "c",
+          "text": "Al > Ag > Fe"
+        },
+        {
+          "id": "d",
+          "text": "Al > Fe > Ag"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Al réduit Fe²⁺ : Al est avant Fe. Fe réduit Ag⁺ : Fe est avant Ag. En chaînant les deux comparaisons, on obtient Al > Fe > Ag ✓. Le classement Ag > Fe > Al lit l'axe à rebours ; les deux autres contredisent l'une des deux comparaisons.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux métaux inconnus X et Y sont plongés dans de l'acide chlorhydrique dilué : X dégage du dihydrogène, Y ne réagit pas. Quel est l'ordre par pouvoir réducteur décroissant de X, H₂ et Y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y > H₂ > X"
+        },
+        {
+          "id": "b",
+          "text": "X > H₂ > Y"
+        },
+        {
+          "id": "c",
+          "text": "H₂ > X > Y"
+        },
+        {
+          "id": "d",
+          "text": "X > Y > H₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X réduit H₃O⁺ : il est plus réducteur que H₂, donc H₂ est à sa droite. Y ne réagit pas : il est moins réducteur que H₂, donc H₂ est à sa gauche. L'ordre est X > H₂ > Y ✓. Y > H₂ > X inverse la conclusion : le métal qui réagit avec H₃O⁺ est le plus réducteur, pas le moins réducteur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On plonge du zinc, du cuivre et de l'argent, chacun dans de l'acide chlorhydrique dilué. Lesquels dégagent du dihydrogène ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le zinc et le cuivre"
+        },
+        {
+          "id": "b",
+          "text": "Le cuivre et l'argent"
+        },
+        {
+          "id": "c",
+          "text": "Le zinc seulement"
+        },
+        {
+          "id": "d",
+          "text": "Les trois métaux",
+          "misconceptionTag": "phys.clas.tout-metal-attaque-par-acide"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seul le zinc est plus réducteur que H₂ : il réduit H₃O⁺ et dégage du dihydrogène, Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O ✓. Le cuivre et l'argent, placés à droite de H₂, ne réagissent pas. Un acide dilué n'attaque pas tous les métaux : il n'attaque que ceux qui sont plus réducteurs que le dihydrogène.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "D'après la classification Ca, Na, Mg, Al, Mn, Zn, Fe, Ni, H₂, Cu, Ag, Hg, cocher tous les métaux plus réducteurs que le fer parmi ceux-ci.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le manganèse"
+        },
+        {
+          "id": "b",
+          "text": "Le nickel"
+        },
+        {
+          "id": "c",
+          "text": "Le zinc"
+        },
+        {
+          "id": "d",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "e",
+          "text": "Le magnésium"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Plus un métal est réducteur, plus il est placé à gauche. Mn, Zn et Mg sont à gauche du fer : ils sont plus réducteurs que lui ✓. Ni et Cu sont à droite du fer : ils le sont moins.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut recueillir 4,48 L de dihydrogène en attaquant du magnésium par un excès d'acide chlorhydrique dilué :\nMg + 2 H₃O⁺ → Mg²⁺ + H₂ + 2 H₂O\nQuelle masse de magnésium, en g, faut-il prélever ? Données : M(Mg) = 24 g·mol⁻¹ ; V_M = 22,4 L·mol⁻¹.",
+      "answerKey": {
+        "value": 4.8,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(H₂) = V / V_M = 4,48 / 22,4 = 0,200 mol. L'équation donne un H₂ pour un Mg : n(Mg) = 0,200 mol. La masse vaut m = n × M = 0,200 × 24 = 4,8 g ✓. Le volume ne se convertit pas directement en masse : il faut passer par la quantité de matière.",
+      "difficulty": 2
+    }
+  ]
+}

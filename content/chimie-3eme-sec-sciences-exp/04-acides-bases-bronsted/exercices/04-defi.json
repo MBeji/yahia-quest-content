@@ -1,0 +1,121 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître du transfert",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un solide blanc X est dissous dans l'eau. Une partie de la solution donne, avec le nitrate d'argent, un précipité blanc qui noircit à la lumière. Une autre partie, chauffée avec de la soude sous la hotte, dégage un gaz d'odeur suffocante qui bleuit un papier pH humide. Quelle est la formule de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "KNO₃"
+        },
+        {
+          "id": "b",
+          "text": "NaCl"
+        },
+        {
+          "id": "c",
+          "text": "NH₄Cl"
+        },
+        {
+          "id": "d",
+          "text": "NH₄NO₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le précipité blanc qui noircit à la lumière est AgCl : X libère des ions Cl⁻. Le gaz qui bleuit le papier pH humide est NH₃, formé par NH₄⁺ + OH⁻ → NH₃ + H₂O : X contient des ions NH₄⁺. Seul NH₄Cl ✓ réunit les deux. NaCl donne le précipité mais pas le gaz, NH₄NO₃ donne le gaz mais pas le précipité, KNO₃ ne donne ni l'un ni l'autre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève écrit : « Dans HCl + H₂O → H₃O⁺ + Cl⁻, l'eau est une base. Dans NH₃ + H₂O ⇆ NH₄⁺ + OH⁻, NH₃ est une base, donc l'eau est de nouveau une base. » Quelle est l'erreur de son raisonnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau cède H⁺ à NH₃ : elle est un acide, son rôle dépend du partenaire"
+        },
+        {
+          "id": "b",
+          "text": "HCl capte H⁺ de l'eau dans la première réaction : l'eau y est un acide",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "c",
+          "text": "NH₃ n'est pas une base, puisque sa formule ne contient pas de groupement OH",
+          "misconceptionTag": "phys.acba.base-definie-par-hydroxyde"
+        },
+        {
+          "id": "d",
+          "text": "L'eau est un simple solvant dans la seconde réaction : elle n'y joue aucun rôle",
+          "misconceptionTag": "phys.acba.eau-role-fige"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans la seconde réaction, NH₃ capte un ion H⁺ : il faut une entité qui le cède, c'est l'eau (H₂O → H⁺ + OH⁻), donc un acide ✓. L'élève a figé l'eau dans un rôle de base alors que son rôle dépend du partenaire. Le raisonnement sur HCl est juste, et NH₃ est bien une base, sans groupement OH. Cette question demande l'erreur de l'élève : l'affirmation qui la corrige est la bonne réponse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution commerciale d'acide chlorhydrique a une densité d = 1,18 et contient 36 % de HCl en masse ; M(HCl) = 36,5 g·mol⁻¹. On la fabrique en dissolvant du chlorure d'hydrogène gazeux dans l'eau. Quel volume de gaz, en L, faut-il dissoudre pour fabriquer 250 mL de cette solution ? Donnée : V_M = 24 L·mol⁻¹. Arrondir à l'unité.",
+      "answerKey": {
+        "value": 70,
+        "tolerance": 1,
+        "unit": "L"
+      },
+      "explanation": "250 mL pèsent 1,18 × 250 = 295 g ; la masse de HCl vaut 295 × 36 / 100 = 106,2 g ; n = 106,2 / 36,5 = 2,91 mol ; V = 2,91 × 24 = 69,8 L, soit 70 L ✓. Le piège : prendre 295 g pour la masse de HCl donnerait n = 8,08 mol et V = 194 L, presque trois fois trop.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La méthylamine CH₃NH₂ réagit avec l'acide éthanoïque CH₃CO₂H. Quelle est l'équation de la réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃CO₂H + CH₃NH₂ → CH₃CO₂H₂⁺ + CH₃NH⁻",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "b",
+          "text": "CH₃CO₂H + CH₃NH₂ → CH₃CO₂⁻ + CH₃NH₃⁺"
+        },
+        {
+          "id": "c",
+          "text": "CH₃CO₂H + CH₃NH₂ → CH₃CO₂⁻ + CH₃NH₃",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
+        },
+        {
+          "id": "d",
+          "text": "CH₃CO₂H + CH₃NH₂ → CH₃CO₂⁻ + CH₃NH₂ + H⁺",
+          "misconceptionTag": "phys.acba.proton-libre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'acide CH₃CO₂H cède H⁺ : CH₃CO₂H → H⁺ + CH₃CO₂⁻. La base CH₃NH₂ le capte : CH₃NH₂ + H⁺ → CH₃NH₃⁺. En additionnant, H⁺ disparaît : CH₃CO₂H + CH₃NH₂ → CH₃CO₂⁻ + CH₃NH₃⁺ ✓, avec 3 C, 9 H, 1 N, 2 O et une charge nulle de chaque côté. Faire céder H⁺ à la méthylamine et le faire capter par l'acide inverse les rôles ; écrire CH₃CO₂⁻ à côté de CH₃NH₃ sans charge donne une charge totale −1 à droite contre 0 à gauche : les charges ne sont pas conservées ; laisser H⁺ libre avec CH₃NH₂ inchangé, c'est écrire que la base n'a rien capté.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution commerciale d'acide chlorhydrique a pour concentration C₀ = 12,0 mol·L⁻¹. On en prélève 10,0 mL que l'on complète à 1,00 L avec de l'eau distillée. Quelle quantité d'ions H₃O⁺ issus de HCl, en mmol, contiennent 50,0 mL de la solution diluée ?",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "mmol"
+      },
+      "explanation": "La dilution conserve la quantité de HCl : C = 12,0 × 10,0 / 1000 = 0,120 mol·L⁻¹. HCl est un électrolyte fort, totalement ionisé : n(H₃O⁺) = n(HCl). Dans 50,0 mL : 0,120 × 0,0500 = 6,00 × 10⁻³ mol, soit 6 mmol ✓. Oublier la dilution donnerait 12,0 × 0,0500 = 0,600 mol, soit 600 mmol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un vinaigre porte l'indication 8,0° ; sa masse volumique est 1,0 g·mL⁻¹ et M(CH₃CO₂H) = 60 g·mol⁻¹. On veut préparer 100 mL d'une solution d'acide éthanoïque à 0,10 mol·L⁻¹ en diluant ce vinaigre. Quel volume de vinaigre faut-il prélever, en mL, arrondi au dixième ?",
+      "answerKey": {
+        "value": 7.5,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "8,0 g d'acide pour 100 g de vinaigre, soit 100 mL : 80 g·L⁻¹, donc C₀ = 80 / 60 = 1,33 mol·L⁻¹. La quantité se conserve : C₀ × V₀ = C × V, donc V₀ = 0,10 × 100 / 1,33 = 7,5 mL ✓. Prendre 100 mL pour V₀ ignorerait la dilution, et 8,0 mol·L⁻¹ confondrait le degré avec une concentration.",
+      "difficulty": 3
+    }
+  ]
+}
