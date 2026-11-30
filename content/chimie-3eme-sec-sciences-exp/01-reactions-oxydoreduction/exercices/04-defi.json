@@ -1,0 +1,127 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les maîtres de l'oxydoréduction",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève cherche l'équation formelle du couple NO₃⁻/NO en milieu acide et note :\nÉtape 2 : NO₃⁻ + … ⇆ NO + …\nÉtape 3 : NO₃⁻ + … ⇆ NO + 2 H₂O\nÉtape 4 : NO₃⁻ + 2 H⁺ + … ⇆ NO + 2 H₂O\nÉtape 5 : NO₃⁻ + 2 H⁺ + e⁻ ⇆ NO + 2 H₂O\nÀ quelle étape se trompe-t-il pour la première fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étape 2, conservation de l'élément azote"
+        },
+        {
+          "id": "b",
+          "text": "Étape 3, conservation de l'oxygène"
+        },
+        {
+          "id": "c",
+          "text": "Étape 4, conservation de l'hydrogène"
+        },
+        {
+          "id": "d",
+          "text": "Étape 5, conservation des charges"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C'est une chasse à l'erreur. L'étape 2 est juste : un atome d'azote de chaque côté. L'étape 3 aussi : trois atomes O à gauche, un dans NO et deux dans 2 H₂O. À l'étape 4, deux molécules d'eau contiennent 4 atomes H : il faut 4 H⁺, non 2. L'étape 5 est cohérente avec la ligne précédente (−1 + 2 = +1, donc 1 électron), mais elle part d'une ligne fausse : l'erreur est née avant elle. La ligne juste est NO₃⁻ + 4 H⁺ + 3 e⁻ ⇆ NO + 2 H₂O (charge −1 + 4 − 3 = 0).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un morceau de fer de 5,6 g est attaqué par de l'acide chlorhydrique dans lequel [H₃O⁺] = 2,0 mol·L⁻¹ ; le fer est oxydé en ions Fe²⁺ et il se dégage du dihydrogène. Quel volume minimal d'acide, en mL, faut-il pour oxyder tout le fer ? On donne M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O. n(Fe) = 5,6 / 56 = 0,10 mol. Il faut 2 ions H₃O⁺ par atome de fer : n(H₃O⁺) = 2 × 0,10 = 0,20 mol. Le volume minimal est V = n / C = 0,20 / 2,0 = 0,10 L = 100 mL ✓. Oublier le coefficient 2 donnerait 50 mL, un volume insuffisant pour attaquer tout le fer.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On attaque 0,20 mol d'un métal M par un excès d'acide dilué. Il se dégage 7,2 L de dihydrogène, avec V_M = 24 L·mol⁻¹. L'équation est 2 M (sd) + 2n H₃O⁺ → 2 Mⁿ⁺ + n H₂ (g) + 2n H₂O, où Mⁿ⁺ est le cation formé. Quelle est la valeur de n ? Donner un nombre entier.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "n(H₂) = 7,2 / 24 = 0,30 mol. D'après l'équation, n(H₂) = (n/2) × n(M), donc n = 2 × n(H₂) / n(M) = 2 × 0,30 / 0,20 = 3 ✓. Chaque atome du métal cède donc 3 électrons et forme M³⁺, comme l'aluminium. Prendre n(H₂) = n(M) conduirait à n = 2, ce qui oublie que les coefficients de M et de H₂ dépendent de n.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On considère la réaction d'équation 2 MnO₄⁻ + 10 Cl⁻ + 16 H₃O⁺ → 2 Mn²⁺ + 5 Cl₂ (g) + 24 H₂O. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque ion MnO₄⁻ capte 5 électrons"
+        },
+        {
+          "id": "b",
+          "text": "Au total, 10 électrons sont transférés"
+        },
+        {
+          "id": "c",
+          "text": "Cl⁻ est l'oxydant, car il est consommé"
+        },
+        {
+          "id": "d",
+          "text": "Le couple de Cl⁻ s'écrit Cl⁻/Cl₂"
+        },
+        {
+          "id": "e",
+          "text": "MnO₄⁻ subit une réduction"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ ⇆ Mn²⁺ + 12 H₂O : chaque ion capte 5 électrons et subit une réduction ✓. Deux ions MnO₄⁻ captent 2 × 5 = 10 électrons, cédés par 10 ions Cl⁻ à raison d'un chacun : 10 électrons au total ✓. Cl⁻ cède des électrons : c'est le réducteur, et être consommé ne fait pas un oxydant. Le couple s'écrit Cl₂/Cl⁻, la forme oxydée en premier.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les réactions d'oxydoréduction, c'est-à-dire celles où des électrons passent d'un réactif à un autre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu²⁺ + 2 OH⁻ → Cu(OH)₂ (sd)"
+        },
+        {
+          "id": "b",
+          "text": "2 Hg + 2 Ag⁺ → Hg₂²⁺ + 2 Ag (sd)"
+        },
+        {
+          "id": "c",
+          "text": "S₂O₈²⁻ + Hg → Hg²⁺ + 2 SO₄²⁻"
+        },
+        {
+          "id": "d",
+          "text": "Fe²⁺ + 2 OH⁻ → Fe(OH)₂ (sd)"
+        },
+        {
+          "id": "e",
+          "text": "Cu²⁺ + Pb (sd) → Cu (sd) + Pb²⁺"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c", "e"]
+      },
+      "explanation": "Dans 2 Hg + 2 Ag⁺ → Hg₂²⁺ + 2 Ag, Ag⁺ devient un atome Ag (gain d'électrons) et le mercure devient un ion (perte) ✓. Dans S₂O₈²⁻ + Hg → Hg²⁺ + 2 SO₄²⁻, le mercure perd deux électrons et S₂O₈²⁻ les capte ✓. Dans Cu²⁺ + Pb → Cu + Pb²⁺, Cu²⁺ se dépose et Pb passe en solution ✓. Les deux précipitations par la soude ne sont pas des réactions redox : les ions Cu²⁺ et Fe²⁺ gardent leur charge et aucun métal ni aucun ion ne change de forme.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un clou de fer en excès est plongé dans 100 mL d'une solution de sulfate de cuivre (II) qui se décolore complètement. Le dépôt de cuivre recueilli pèse 0,128 g. Quelle était la concentration initiale de la solution en ions Cu²⁺, en mol·L⁻¹ ? On donne M(Cu) = 64 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.02,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Fe (sd) + Cu²⁺ → Fe²⁺ + Cu (sd) : les coefficients de Cu²⁺ et de Cu valent 1. n(Cu) = 0,128 / 64 = 2,0×10⁻³ mol. La solution est décolorée : tous les ions Cu²⁺ ont été consommés, donc n(Cu²⁺) initial = 2,0×10⁻³ mol. La concentration est C = n / V = 2,0×10⁻³ / 0,100 = 2,0×10⁻² mol·L⁻¹, soit 0,02 mol·L⁻¹ ✓. Oublier de convertir 100 mL en 0,100 L donnerait 2,0×10⁻⁵.",
+      "difficulty": 3
+    }
+  ]
+}
