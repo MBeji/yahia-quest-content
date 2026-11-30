@@ -1,0 +1,10 @@
+# 📜 Résumé : les réactions d'oxydoréduction
+
+- **Métaux et cations** : un métal cède des électrons et donne un cation Mⁿ⁺, M (sd) → Mⁿ⁺ + n e⁻ ; la charge n+ de l'ion est le nombre d'électrons cédés (Cu → Cu²⁺ + 2 e⁻ ; Al → Al³⁺ + 3 e⁻). Cu et Fe donnent chacun deux cations.
+- **Acide et métal** : le métal cède ses électrons aux ions H₃O⁺, qui les captent pour former H₂ (test : légère détonation). Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O ; les ions spectateurs (Cl⁻, SO₄²⁻) n'apparaissent pas dans le bilan.
+- **Cation métallique et métal** : le cation capte les électrons du métal et se dépose, le métal passe en solution. On égalise les électrons avant d'additionner : Fe (sd) + Cu²⁺ → Fe²⁺ + Cu (sd) ; Cu (sd) + 2 Ag⁺ → Cu²⁺ + 2 Ag (sd).
+- **Vocabulaire** : le réducteur cède des électrons et subit l'oxydation (perte) ; l'oxydant en capte et subit la réduction (gain). Le réducteur n'est pas réduit : il est oxydé. Une réaction avec transfert d'électrons est une réaction redox.
+- **Couple redox** : deux entités d'un même élément, la forme oxydée en premier (Cu²⁺/Cu, Fe³⁺/Fe²⁺, Al³⁺/Al). Équation formelle : a Ox + n e⁻ ⇆ b Red, avec les électrons du côté de l'oxydant.
+- **Couples complexes** : H₃O⁺ et H₂O figurent dans l'équation (a Ox + c H₃O⁺ + n e⁻ ⇆ b Red + d H₂O). Six étapes dans l'ordre : Ox à gauche et Red à droite ; élément commun ; O par H₂O ; H par H⁺ ; charges par e⁻ ; H⁺ devient H₃O⁺ avec autant d'eau de l'autre côté. Exemple : Cr₂O₇²⁻ + 14 H₃O⁺ + 6 e⁻ ⇆ 2 Cr³⁺ + 21 H₂O.
+- **Équation d'une réaction redox** : somme des équations formelles de deux couples, écrites dans le sens de la réaction et multipliées pour égaliser les électrons, qui disparaissent. Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H₃O⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 21 H₂O.
+- **Quantités de matière** : les quantités réagissantes sont dans le rapport des coefficients ; n = m/M, n = V/V_M, n = C × V (espèce dissoute, V en litres), p = (m'/m) × 100. On convertit d'abord les cm³ en litres (381,6 cm³ = 0,3816 L). Cupronickel : n(Ni) = n(H₂), d'où p = 20 %.

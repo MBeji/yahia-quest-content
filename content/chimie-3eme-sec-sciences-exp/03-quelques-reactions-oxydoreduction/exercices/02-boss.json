@@ -1,0 +1,156 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître des nombres d'oxydation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les quatre étapes de la méthode des n.o. pour écrire l'équation formelle d'un couple en milieu acide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le nombre d'électrons à partir de la variation du n.o. et du nombre d'atomes de l'élément"
+        },
+        {
+          "id": "b",
+          "text": "Conserver l'oxygène en ajoutant des molécules d'eau"
+        },
+        {
+          "id": "c",
+          "text": "Conserver l'hydrogène en ajoutant des ions H⁺"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer les ions H⁺ par des ions H₃O⁺ en ajoutant autant d'eau de l'autre côté"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Les électrons viennent d'abord, car ils se lisent sur les n.o. et fixent le reste. L'oxygène se conserve ensuite avec H₂O : cela ajoute de l'hydrogène à compter. L'hydrogène se conserve alors avec H⁺, une fois tout l'oxygène placé. Le passage de H⁺ à H₃O⁺ vient en dernier, car il convertit les ions H⁺ déjà ajoutés ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le nombre d'oxydation du phosphore dans l'ion dihydrogénophosphate H₂PO₄⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+III"
+        },
+        {
+          "id": "b",
+          "text": "+V"
+        },
+        {
+          "id": "c",
+          "text": "+VI",
+          "misconceptionTag": "phys.no.somme-nulle-pour-un-ion"
+        },
+        {
+          "id": "d",
+          "text": "+VII",
+          "misconceptionTag": "phys.no.atome-oublie-dans-la-somme"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La somme vaut la charge de l'ion : 2 (+I) + x + 4 (−II) = −1, donc x = +V ✓. La valeur +VI vient d'une somme prise égale à 0, qui oublie la charge −1. La valeur +VII vient d'une somme qui oublie les deux atomes d'hydrogène : x − 8 = −1. La valeur +III ne vérifie pas la somme : 2 + 3 − 8 = −3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle équation décrit la réduction de l'ion sulfate SO₄²⁻ en dioxyde de soufre SO₂, en solution acide contenant des ions H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "SO₄²⁻ + 2 e⁻ + 4 H₃O⁺ ⇆ SO₂ + 6 H₂O"
+        },
+        {
+          "id": "b",
+          "text": "SO₄²⁻ + 4 e⁻ + 4 H₃O⁺ ⇆ SO₂ + 6 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "SO₄²⁻ + 2 e⁻ + 4 H⁺ ⇆ SO₂ + 2 H₂O",
+          "misconceptionTag": "phys.no.h-plus-non-converti"
+        },
+        {
+          "id": "d",
+          "text": "SO₄²⁻ + 4 H₃O⁺ ⇆ SO₂ + 6 H₂O + 2 e⁻"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans SO₄²⁻, x + 4 (−II) = −2, donc n.o.(S) = +VI ; dans SO₂, +IV. Le n.o. diminue de 2 pour un seul atome de soufre : 2 e⁻ du côté de la forme oxydée. Puis l'oxygène : SO₄²⁻ en apporte 4 et SO₂ en garde 2, donc 2 H₂O en plus à droite ; l'hydrogène : 4 H⁺ à gauche, qui deviennent 4 H₃O⁺ avec 4 H₂O de plus à droite, soit 6 H₂O en tout : SO₄²⁻ + 2 e⁻ + 4 H₃O⁺ ⇆ SO₂ + 6 H₂O ✓ (O : 8 ; H : 12 ; charge : −4 + 4 = 0 des deux côtés). Avec 4 électrons, la charge n'est pas conservée (−2 à gauche contre 0). Les ions H⁺ doivent s'écrire H₃O⁺ en solution. Les électrons sont du côté de l'oxydant, non du réducteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans 2 Al (sd) + Cr₂O₃ (sd) → Al₂O₃ (sd) + 2 Cr (sd), quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Al est oxydé (0 → +III), Cr₂O₃ est l'oxydant et O garde le n.o. −II"
+        },
+        {
+          "id": "b",
+          "text": "Al est oxydé (0 → +III) et O est réduit, car Cr₂O₃ perd de l'oxygène",
+          "misconceptionTag": "phys.no.oxygene-spectateur-pris-pour-oxydant"
+        },
+        {
+          "id": "c",
+          "text": "Cr est oxydé (+III → 0), Al est le réducteur et O garde le n.o. −II",
+          "misconceptionTag": "phys.no.oxydation-reduction-inversees"
+        },
+        {
+          "id": "d",
+          "text": "Al est réduit (0 → +III), Cr₂O₃ est le réducteur et O garde le n.o. −II",
+          "misconceptionTag": "phys.no.oxydation-reduction-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans Cr₂O₃, 2x + 3 (−II) = 0, donc n.o.(Cr) = +III. L'aluminium passe de 0 à +III : il augmente, c'est une oxydation. Le chrome passe de +III à 0 : il diminue, c'est une réduction, donc Cr₂O₃ est l'oxydant ✓. L'oxygène vaut −II dans Cr₂O₃ comme dans Al₂O₃ : il ne subit rien. Le piège courant est de dire que l'oxygène est réduit parce qu'il quitte Cr₂O₃ : seul le n.o. compte, et il ne varie pas. Dire que le chrome est oxydé, ou l'aluminium réduit, inverse le sens de la variation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On fait réagir 8,0 g d'oxyde de fer (III) Fe₂O₃ et 5,4 g d'aluminium selon 2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe. Quelle masse de fer obtient-on ? Données : M(Fe) = 56 g·mol⁻¹, M(O) = 16 g·mol⁻¹, M(Al) = 27 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,8 g"
+        },
+        {
+          "id": "b",
+          "text": "5,6 g"
+        },
+        {
+          "id": "c",
+          "text": "8,0 g"
+        },
+        {
+          "id": "d",
+          "text": "11,2 g",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "M(Fe₂O₃) = 2 × 56 + 3 × 16 = 160 g·mol⁻¹, donc n(Fe₂O₃) = 8,0 / 160 = 0,050 mol et n(Al) = 5,4 / 27 = 0,20 mol. On compare n / coefficient : 0,050 / 1 pour Fe₂O₃ et 0,20 / 2 = 0,10 pour Al : Fe₂O₃ est limitant. Alors n(Fe) = 2 × 0,050 = 0,10 mol et m = 0,10 × 56 = 5,6 g ✓. Le piège courant est de partir de l'aluminium, plus abondant : n(Fe) = 0,20 mol donnerait 11,2 g, plus que les 8,0 g de Fe₂O₃ de départ ne peuvent fournir. La valeur 2,8 g oublie le coefficient 2 devant Fe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une eau oxygénée est dite à 12 volumes (valeur d'illustration). Quelle masse de H₂O₂, en g, contient 1 L de cette solution ? Données : V_m = 22,4 L·mol⁻¹ ; M(H₂O₂) = 34 g·mol⁻¹. Arrondir au dixième.",
+      "answerKey": {
+        "value": 36.4,
+        "tolerance": 0.1,
+        "unit": "g"
+      },
+      "explanation": "Pour 1 L, n(O₂) = 12 / 22,4 = 0,536 mol. Dans 2 H₂O₂ → 2 H₂O + O₂, n(H₂O₂) = 2 × 0,536 = 1,071 mol. Alors m(H₂O₂) = 1,071 × 34 = 36,4 g ✓. Le piège courant est d'oublier le facteur 2 : on trouverait 18,2 g, la moitié.",
+      "difficulty": 3
+    }
+  ]
+}
