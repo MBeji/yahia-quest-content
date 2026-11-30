@@ -185,6 +185,20 @@ jobs:
               LINE="$(grep -m1 "^${SLUG}|" releases.txt || true)"
 
               if [ -z "${LINE}" ]; then
+                # Jamais publié ET aucun chapitre : c'est une RÉSERVATION (le
+                # `subject.json` posé par la PR de pilotage qui ouvre un couple),
+                # pas du contenu en retard. La publier ferait apparaître en prod
+                # une matière ouverte, cliquable et vide, à la place de sa carte
+                # « bientôt » — l'issue réclamerait donc un geste nuisible, et ne
+                # se refermerait qu'avec lui. Vécu le 2026-11-28 (#936) :
+                # `chimie-3eme-sec-sciences-exp`, réservé par #935, campagne en
+                # pause (#940). Le premier chapitre mergé fait réapparaître le
+                # sujet ici. Un sujet DÉJÀ publié reste comparé quoi qu'il
+                # contienne : ce saut ne vaut que pour « jamais publié ».
+                if ! compgen -G "${dir}*/chapter.json" > /dev/null; then
+                  echo "réservation sans chapitre, ignorée : ${SLUG}"
+                  continue
+                fi
                 NB=$((NB + 1))
                 printf '| %s | **jamais publié** | tout le sujet |\n' "${NOM}" >> stale.md
                 continue
