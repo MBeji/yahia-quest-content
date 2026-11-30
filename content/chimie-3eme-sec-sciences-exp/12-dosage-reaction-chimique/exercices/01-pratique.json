@@ -1,0 +1,162 @@
+{
+  "title": "⭐ Exercice : l'apprenti lit la burette",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Que cherche-t-on à déterminer en dosant une solution d'acide chlorhydrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sa concentration, grâce à une réaction chimique"
+        },
+        {
+          "id": "b",
+          "text": "sa nature, en comparant les teintes de plusieurs solutions"
+        },
+        {
+          "id": "c",
+          "text": "sa solubilité, en la dissolvant dans de l'eau pure"
+        },
+        {
+          "id": "d",
+          "text": "sa masse volumique, en pesant un volume connu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Doser, c'est déterminer une quantité de matière ou une concentration au moyen d'une réaction chimique avec un réactif titrant de concentration connue ✓. La nature de l'acide est déjà connue ici, et la solubilité ou la masse volumique ne se mesurent pas par une réaction de dosage.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le BBT vire après 15,0 mL de soude à 0,100 mol·L⁻¹ versés dans une prise d'essai de 10,0 mL d'acide nitrique. En déduire la concentration de cet acide, en mol·L⁻¹.",
+      "answerKey": {
+        "value": 0.15,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "À l'équivalence C_A × V_A = C_B × V_BE, donc C_A = 0,100 × 15,0 / 10,0 = 0,15 mol·L⁻¹ ✓. Le volume de soude est plus grand que la prise d'essai, donc l'acide est plus concentré que la soude.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans le dosage d'un acide fort par une base forte avec du BBT, associer chaque situation à la teinte observée.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "V_B < V_BE"
+        },
+        {
+          "id": "l2",
+          "text": "V_B = V_BE"
+        },
+        {
+          "id": "l3",
+          "text": "V_B > V_BE"
+        },
+        {
+          "id": "r1",
+          "text": "jaune"
+        },
+        {
+          "id": "r2",
+          "text": "vert"
+        },
+        {
+          "id": "r3",
+          "text": "bleu"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Avant l'équivalence, il reste des H₃O⁺ : milieu acide, BBT jaune. À l'équivalence, aucun ion n'est en excès : milieu neutre, BBT vert. Après l'équivalence, il reste des OH⁻ : milieu basique, BBT bleu.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Lesquelles de ces réactions peuvent servir de réaction de dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃O⁺ + OH⁻ → 2 H₂O, immédiate et totale"
+        },
+        {
+          "id": "b",
+          "text": "MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O, décoloration instantanée"
+        },
+        {
+          "id": "c",
+          "text": "l'estérification d'un alcool par un acide carboxylique, lente et limitée"
+        },
+        {
+          "id": "d",
+          "text": "une réaction totale qui demande plusieurs heures pour s'achever"
+        },
+        {
+          "id": "e",
+          "text": "2 S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2 I⁻, pratiquement totale et rapide"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La neutralisation de H₃O⁺ par OH⁻, la réaction des ions permanganate sur les ions fer (II) et celle du thiosulfate sur le diiode sont rapides et totales ✓. L'estérification est lente et limitée, et une réaction qui demande des heures est trop lente : la teinte ne changerait pas à l'instant de la dernière goutte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour doser une solution d'acide chlorhydrique de concentration inconnue par de la soude de concentration connue, que fait-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "on mesure la prise d'essai d'acide à la pipette et l'on verse la soude avec la burette"
+        },
+        {
+          "id": "b",
+          "text": "on met l'acide dans la burette et l'on mesure la soude à la pipette",
+          "misconceptionTag": "phys.dos.verrerie-inversee"
+        },
+        {
+          "id": "c",
+          "text": "on mesure la prise d'essai d'acide à l'éprouvette graduée et l'on verse la soude avec la burette"
+        },
+        {
+          "id": "d",
+          "text": "on mesure la prise d'essai d'acide à la pipette et l'on verse la soude avec l'éprouvette graduée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La pipette mesure avec précision la prise d'essai, et la burette contient le réactif titrant de concentration connue, la soude, dont on lit le volume versé ✓. Inverser les rôles met dans la burette la solution à doser ; l'éprouvette graduée, moins précise, ne convient ni pour la prise d'essai ni pour verser goutte à goutte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle quantité de matière d'ions H₃O⁺, en mmol, contiennent 25,0 mL d'acide chlorhydrique à 0,0200 mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.5,
+        "unit": "mmol"
+      },
+      "explanation": "n(H₃O⁺) = C × V = 0,0200 × 25,0 = 0,500 mmol (réponse attendue : 0,5 mmol), car des mol·L⁻¹ multipliés par des mL donnent des mmol ✓. On retrouve 5,00 × 10⁻⁴ mol.",
+      "difficulty": 2
+    }
+  ]
+}

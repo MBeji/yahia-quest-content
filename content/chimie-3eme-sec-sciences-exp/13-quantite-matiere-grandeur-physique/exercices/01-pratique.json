@@ -1,0 +1,159 @@
+{
+  "title": "⭐ Exercice : l'apprenti pèse, mesure et dilue",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un échantillon de 11,7 g de chlorure de sodium NaCl est pesé. Quelle quantité de matière contient-il ? Données : M(Na) = 23 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "684 mol"
+        },
+        {
+          "id": "b",
+          "text": "200 mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "5 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,2 mol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(NaCl) = 23 + 35,5 = 58,5 g·mol⁻¹, donc n = m / M = 11,7 / 58,5 = 0,2 mol ✓. Inverser le quotient donne 5 mol ; multiplier la masse par M donne 684 mol, et 200 mol vient d'une masse molaire prise en kg·mol⁻¹ avec une masse en grammes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le volume molaire d'un gaz à 25 °C sous 1,013·10⁵ Pa est 24 L·mol⁻¹. Quel volume occupent 0,50 mol de dihydrogène dans ces conditions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,021 L"
+        },
+        {
+          "id": "b",
+          "text": "11,2 L",
+          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+        },
+        {
+          "id": "c",
+          "text": "12 L"
+        },
+        {
+          "id": "d",
+          "text": "48 L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V = n · V_M = 0,50 × 24 = 12 L ✓. Avec 22,4 L·mol⁻¹, valeur des conditions normales à 0 °C, on obtiendrait 11,2 L, alors que l'énoncé donne V_M = 24 L·mol⁻¹ à 25 °C. Diviser n par V_M donne 0,021 L, et diviser V_M par n donne 48 L.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une portion de solution a une conductance G = 4,0 mS. Elle est soumise à une tension de 3,0 V. Quelle intensité la traverse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,3 mA"
+        },
+        {
+          "id": "b",
+          "text": "12 mA"
+        },
+        {
+          "id": "c",
+          "text": "0,75 A"
+        },
+        {
+          "id": "d",
+          "text": "12 A",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "G = I / U donne I = G · U = 4,0·10⁻³ × 3,0 = 1,2·10⁻² A = 12 mA ✓. Diviser G par U donne 1,3 mA ; U / G, avec G laissée en mS, donne 0,75 ; et oublier que 4,0 mS valent 4,0·10⁻³ S donne 12 A, une intensité absurde pour une simple portion de solution.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le glycérol, liquide visqueux, a pour densité 1,26 par rapport à l'eau. Quelle est sa masse volumique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,26 g·L⁻¹",
+          "misconceptionTag": "phys.qm.masse-volumique-eau-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1,26·10² g·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "7,94·10² g·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,26·10³ g·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La densité est sans unité : ρ = ρ_eau · d = 1 000 × 1,26 = 1,26·10³ g·L⁻¹ ✓, soit 1,26 g·cm⁻³. Lire 1,26 comme une masse volumique en g·L⁻¹ oublie ρ_eau ; 1,26·10² g·L⁻¹ vient d'une ρ_eau prise à 100 g·L⁻¹, une puissance de dix en moins ; diviser ρ_eau par d donne 7,94·10² g·L⁻¹, valeur d'un liquide moins dense que l'eau, alors que d est supérieure à 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On prélève 20 mL d'une solution de chlorure de potassium à 0,50 mol·L⁻¹. Quelle quantité de KCl ce prélèvement contient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻² mol"
+        },
+        {
+          "id": "b",
+          "text": "2,5·10⁻² mol"
+        },
+        {
+          "id": "c",
+          "text": "10 mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "40 mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On convertit V = 20 mL = 0,020 L, puis n = C · V = 0,50 × 0,020 = 1,0·10⁻² mol ✓. Multiplier C par 20 sans convertir donne 10 mol ; diviser C par V donne 2,5·10⁻², et diviser V par C donne 40.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut préparer 100,0 mL d'une solution à 0,020 mol·L⁻¹ en diluant une solution mère à 0,10 mol·L⁻¹. Quel volume de solution mère faut-il prélever ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 mL"
+        },
+        {
+          "id": "b",
+          "text": "5,0 mL"
+        },
+        {
+          "id": "c",
+          "text": "20 mL"
+        },
+        {
+          "id": "d",
+          "text": "80 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La quantité de soluté se conserve : C₀ · V₀ = C · V, donc V₀ = C · V / C₀ = 0,020 × 100,0 / 0,10 = 20 mL ✓, soit un facteur de dilution de 5 pour une fiole de 100,0 mL. Oublier de diviser par C₀ donne 2,0 mL, 80 mL est le volume d'eau à ajouter, non celui de la solution mère, et 5,0 mL est le facteur de dilution F = 5 lu comme un volume en mL.",
+      "difficulty": 2
+    }
+  ]
+}
