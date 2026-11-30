@@ -324,7 +324,7 @@ Une bille quitte horizontalement le bord d'une table de hauteur 0,80 m avec v₀
 
 ---
 
-La durée vient de la verticale : t = √(2 h / g) = √(2 × 0,80 / 9,8) = 0,40 s, indépendante de v₀. La distance vient de la composante horizontale uniforme : x = v₀ t = 2,0 × 0,40 = 0,81 m.
+La durée vient de la verticale : t = √(2 h / g) = √(2 × 0,80 / 9,8) = 0,404 s ≈ 0,40 s, indépendante de v₀. La distance vient de la composante horizontale uniforme : x = v₀ t = 2,0 × 0,404 = 0,81 m (0,404 s avant arrondi).
 :::
 
 ::: retenir

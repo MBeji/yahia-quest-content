@@ -1,0 +1,132 @@
+{
+  "title": "Test de compréhension ⭐ : Instruments d'optique",
+  "questions": [
+    {
+      "prompt": "Quel est le rôle de l'iris dans l'œil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Régler la quantité de lumière qui pénètre dans l'œil"
+        },
+        {
+          "id": "b",
+          "text": "Faire converger les rayons lumineux sur la rétine de l'œil",
+          "misconceptionTag": "phys.oeil.iris-prise-pour-lentille"
+        },
+        {
+          "id": "c",
+          "text": "Modifier la courbure du cristallin pour pouvoir accommoder"
+        },
+        {
+          "id": "d",
+          "text": "Transformer la lumière en signaux électriques nerveux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'iris est un diaphragme : il règle la quantité de lumière reçue, et son orifice central est la pupille. La convergence vient des milieux transparents (cristallin compris), la courbure du cristallin est modifiée par le corps ciliaire, et la rétine transforme la lumière en signaux électriques.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un œil normal passe de la vision d'un objet très éloigné à celle d'un objet proche. Que fait-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son cristallin se bombe : sa vergence augmente, la rétine reste fixe"
+        },
+        {
+          "id": "b",
+          "text": "Sa rétine s'éloigne du cristallin : la distance lentille-rétine augmente",
+          "misconceptionTag": "phys.oeil.distance-retine-variable"
+        },
+        {
+          "id": "c",
+          "text": "Son cristallin s'aplatit : sa distance focale augmente pour voir de près"
+        },
+        {
+          "id": "d",
+          "text": "Son cristallin ne change pas : la pupille se rétrécit pour voir de près"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C'est l'accommodation : le corps ciliaire augmente la courbure du cristallin, donc la vergence de l'œil, et la distance focale diminue, alors que la distance lentille-rétine, fixe, ne change pas. Allonger le globe ou aplatir le cristallin ne ferait pas converger l'image sur la rétine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un œil myope voit flou les objets éloignés. Quel verre corrige ce défaut ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un verre divergent : il diminue la vergence de l'œil"
+        },
+        {
+          "id": "b",
+          "text": "Un verre convergent : il augmente la vergence de l'œil",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Aucun verre : l'œil accommode pour voir de loin"
+        },
+        {
+          "id": "d",
+          "text": "Un verre convergent : il rapproche l'image d'un objet lointain de la rétine",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'œil myope est trop convergent : l'image d'un objet éloigné se forme avant la rétine. Il faut diminuer sa vergence, donc placer un verre divergent, de vergence négative, qui rejette le P.R à l'infini. Accommoder augmente au contraire la vergence de l'œil, et un verre convergent l'augmenterait encore : l'image resterait avant la rétine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un œil normal observe sans accommoder à travers un microscope. Quelle est la nature de l'image définitive A₂B₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Virtuelle, renversée par rapport à l'objet, rejetée à l'infini"
+        },
+        {
+          "id": "b",
+          "text": "Réelle, renversée par rapport à l'objet, rejetée à l'infini",
+          "misconceptionTag": "phys.micro.image-finale-reelle"
+        },
+        {
+          "id": "c",
+          "text": "Virtuelle, droite par rapport à l'objet, rejetée à l'infini"
+        },
+        {
+          "id": "d",
+          "text": "Réelle, droite par rapport à l'objet, située dans le plan focal de l'objectif",
+          "misconceptionTag": "phys.micro.image-finale-reelle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'objectif donne une image intermédiaire réelle et renversée, qui sert d'objet à l'oculaire. L'oculaire, utilisé en loupe, en donne une image définitive virtuelle, toujours renversée par rapport à l'objet, rejetée à l'infini quand l'œil n'accommode pas. Une image réelle serait recueillie sur un écran, ce qui n'est pas le cas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un objectif de microscope porte l'indication ×5 et l'oculaire a un grossissement commercial de ×10. Quel est le grossissement G de l'instrument ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G = 5",
+          "misconceptionTag": "phys.micro.grandissement-grossissement"
+        },
+        {
+          "id": "b",
+          "text": "G = 10"
+        },
+        {
+          "id": "c",
+          "text": "G = 15"
+        },
+        {
+          "id": "d",
+          "text": "G = 50"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le grossissement est le produit du grandissement de l'objectif par le grossissement commercial de l'oculaire : G = |γ₁| × G₂ = 5 × 10 = 50 ✓. Additionner donnerait 15, et 5 est le seul grandissement de l'objectif.",
+      "difficulty": 2
+    }
+  ]
+}

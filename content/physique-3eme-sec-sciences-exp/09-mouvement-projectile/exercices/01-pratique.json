@@ -68,29 +68,14 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une balle lancée du sol décrit la trajectoire dessinée, où S est le sommet. Quel est le vecteur accélération de la balle en S ? L'air est négligé et g = 9,8 m/s².\n<svg viewBox=\"0 0 340 146\"><title>Trajectoire d'une balle lancée du sol en O, avec son sommet S et son point d'impact P sur le sol</title><line x1=\"20\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><polyline points=\"40,120 44.4,116.7 48.8,113.6 53.2,110.6 57.6,107.7 62,104.8 66.4,102.1 70.9,99.6 75.3,97.1 79.7,94.7 84.1,92.4 88.5,90.3 92.9,88.3 97.3,86.3 101.7,84.5 106.1,82.8 110.5,81.2 114.9,79.7 119.3,78.3 123.8,77.1 128.2,75.9 132.6,74.9 137,73.9 141.4,73.1 145.8,72.4 150.2,71.8 154.6,71.3 159,70.9 163.4,70.6 167.8,70.5 172.2,70.4 176.7,70.5 181.1,70.6 185.5,70.9 189.9,71.3 194.3,71.8 198.7,72.4 203.1,73.1 207.5,73.9 211.9,74.9 216.3,75.9 220.7,77.1 225.1,78.3 229.6,79.7 234,81.2 238.4,82.8 242.8,84.5 247.2,86.3 251.6,88.3 256,90.3 260.4,92.4 264.8,94.7 269.2,97.1 273.6,99.6 278,102.1 282.4,104.8 286.9,107.7 291.3,110.6 295.7,113.6 300.1,116.7 304.5,120\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"120\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"304.5\" cy=\"120\" r=\"4.4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"172.2\" cy=\"70.4\" r=\"4.8\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"40\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"304.5\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><text x=\"172.2\" y=\"61.4\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text></svg>",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nul, car la balle cesse de monter en S",
-          "misconceptionTag": "phys.proj.sommet-acceleration-nulle"
-        },
-        {
-          "id": "b",
-          "text": "Horizontal, dirigé vers la droite comme le mouvement",
-          "misconceptionTag": "phys.proj.force-de-lancer-persistante"
-        },
-        {
-          "id": "c",
-          "text": "Vertical, dirigé vers le bas, de valeur 9,8 m/s²"
-        },
-        {
-          "id": "d",
-          "text": "Vertical, dirigé vers le haut, de valeur 9,8 m/s²"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "L'accélération d'un projectile est a⃗ = g⃗ à chaque point de la trajectoire, sommet compris : verticale, vers le bas, de valeur 9,8 m/s² ✓. Elle n'est pas nulle (le poids agit toujours), ni horizontale (aucune force horizontale n'agit), ni dirigée vers le haut.",
+      "type": "numeric",
+      "prompt": "Un footballeur tire un ballon du sol : sa vitesse initiale a pour composante horizontale 7,5 m/s. L'air est négligé, et le ballon est encore en l'air à l'instant considéré. À quelle date, comptée depuis le tir, le ballon a-t-il parcouru 4,5 m horizontalement depuis O ? Réponds en secondes.",
+      "answerKey": {
+        "value": 0.6,
+        "unit": "s",
+        "tolerance": 0.01
+      },
+      "explanation": "Horizontalement, a_x = 0 : le mouvement est uniforme à v_x = 7,5 m/s, donc x = v_x t, d'où t = x / v_x = 4,5 / 7,5 = 0,60 s ✓. La composante verticale n'intervient pas dans l'abscisse.",
       "difficulty": 2
     },
     {
@@ -98,16 +83,16 @@
       "options": [
         {
           "id": "a",
-          "text": "Flèche 4,0 m ; portée 6,0 m"
+          "text": "Flèche 6,0 m ; portée 4,0 m"
         },
         {
           "id": "b",
-          "text": "Flèche 6,0 m ; portée 12 m"
+          "text": "Flèche 12 m ; portée 4,0 m",
+          "misconceptionTag": "phys.proj.fleche-portee-confondues"
         },
         {
           "id": "c",
-          "text": "Flèche 12 m ; portée 4,0 m",
-          "misconceptionTag": "phys.proj.fleche-portee-confondues"
+          "text": "Flèche 2,0 m ; portée 6,0 m"
         },
         {
           "id": "d",
@@ -115,18 +100,18 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La flèche est la hauteur maximale par rapport au sol : z_S = 4,0 m. La portée est la distance horizontale de O au point d'impact P : x_P = 12 m ✓. L'abscisse de S (6,0 m) est la moitié de la portée par symétrie de la parabole ; inverser flèche et portée confond hauteur et distance.",
+      "explanation": "La flèche est la hauteur maximale par rapport au sol : z_S = 4,0 m. La portée est la distance horizontale de O au point d'impact P : x_P = 12 m ✓. L'abscisse de S (6,0 m) n'est pas la flèche, c'est la moitié de la portée par symétrie de la parabole ; inverser flèche et portée confond hauteur et distance ; 2,0 m et 6,0 m sont les moitiés des vraies valeurs.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un jongleur envoie une balle droit vers le haut à 7,0 m/s (g = 9,8 m/s²). Jusqu'à quelle hauteur au-dessus de sa main monte-t-elle, en mètres ?",
+      "prompt": "Un jongleur envoie une balle droit vers le haut à 7,0 m/s (g = 9,8 m/s²). Combien de temps la balle reste-t-elle en l'air avant de retomber à la hauteur de sa main, en secondes ? Arrondir au centième.",
       "answerKey": {
-        "value": 2.5,
-        "unit": "m",
-        "tolerance": 0.05
+        "value": 1.43,
+        "unit": "s",
+        "tolerance": 0.02
       },
-      "explanation": "La flèche d'un tir vertical vaut z_S = v₀² / (2 g) = 7,0² / (2 × 9,8) = 49 / 19,6 = 2,5 m ✓.",
+      "explanation": "Le vol dure t_P = 2 v₀ / g = 2 × 7,0 / 9,8 = 1,43 s ✓, soit le double de la date du sommet t_S = v₀ / g = 0,71 s.",
       "difficulty": 2
     }
   ]

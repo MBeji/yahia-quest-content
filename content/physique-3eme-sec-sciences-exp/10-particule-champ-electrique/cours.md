@@ -196,7 +196,7 @@ Valeurs d'illustration : d = 5,0 cm, tension de valeur absolue U = 1,0 kV, élec
 :::
 
 ::: propriete
-**Ce qu'il faut savoir** — La même démarche vaut pour un ion ou un proton : seuls le signe et la valeur de q/m changent, et a⃗ est de même sens que E⃗ si q > 0, de sens contraire si q < 0. Cas limite : si q et U_AB sont de signes contraires, le travail de F⃗e est résistant : le champ ne l'accélère pas vers O₂.
+**Ce qu'il faut savoir** — La même démarche vaut pour un ion ou un proton : seuls le signe et la valeur de q/m changent, et a⃗ est de même sens que E⃗ si q > 0, de sens contraire si q < 0. Cas limite : si q et U_AB sont de signes contraires, le travail de F⃗e est résistant : le champ ne l'accélère pas vers O₂. Pour un objet macroscopique (une boule électrisée de quelques centigrammes), le poids n'est plus négligeable : s'il est équilibré par la force électrique, Fe = P avec Fe = |q| |U| / d. Exemple : une boule de 0,020 g immobile entre des plaques distantes de 5,0 cm sous 2,0 kV (valeurs d'illustration) a P = 2,0·10⁻⁵ × 9,8 = 1,96·10⁻⁴ N, donc |q| = P d / U = 1,96·10⁻⁴ × 5,0·10⁻² / 2,0·10³ = 4,9·10⁻⁹ C.
 :::
 
 ::: verifie

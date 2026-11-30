@@ -41,8 +41,7 @@
         },
         {
           "id": "b",
-          "text": "z = −(g / (2 v₀² sin² α)) x² + (tan α) x",
-          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+          "text": "z = −(g / (2 v₀ cos α)) x² + (tan α) x"
         },
         {
           "id": "c",
@@ -54,12 +53,12 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "En éliminant t = x / (v₀ cos α) dans z = −½ g t² + (v₀ sin α) t, on obtient z = −(g / (2 v₀² cos² α)) x² + (tan α) x ✓. La relation avec t est l'équation horaire z(t), non la trajectoire ; la relation avec sin² α inverse sinus et cosinus ; remplacer tan α par sin α oublie la division par cos α.",
+      "explanation": "En éliminant t = x / (v₀ cos α) dans z = −½ g t² + (v₀ sin α) t, on obtient z = −(g / (2 v₀² cos² α)) x² + (tan α) x ✓. La relation avec t est l'équation horaire z(t), non la trajectoire ; celle où v₀ n'est pas au carré oublie que t = x / (v₀ cos α) est élevé au carré ; remplacer tan α par sin α oublie la division par cos α.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Un projectile est lancé du sol avec v₀ = 20 m/s sous α = 30° (g = 9,8 m/s²). Quelle est la durée de son vol, en secondes, jusqu'au retour au niveau du sol ?",
+      "prompt": "Un projectile est lancé du sol avec v₀ = 20 m/s sous α = 30° (g = 9,8 m/s²). Quelle est la durée de son vol, en secondes, jusqu'au retour au niveau du sol ? Arrondir au centième.",
       "answerKey": {
         "value": 2.04,
         "unit": "s",
