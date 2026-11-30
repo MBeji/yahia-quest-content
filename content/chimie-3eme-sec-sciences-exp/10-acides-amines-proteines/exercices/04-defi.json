@@ -1,0 +1,154 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme du dipeptide",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le dipeptide D, de masse molaire 174 g·mol⁻¹, résulte de la liaison de la glycine (M = 75 g·mol⁻¹) avec un acide α-aminé aliphatique saturé X, avec élimination d'une molécule d'eau (M = 18 g·mol⁻¹). Quelle est la formule brute de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₄H₉NO₂"
+        },
+        {
+          "id": "b",
+          "text": "C₃H₇NO₂"
+        },
+        {
+          "id": "c",
+          "text": "C₅H₁₁NO₂"
+        },
+        {
+          "id": "d",
+          "text": "C₆H₁₃NO₂"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M(X) = 174 + 18 − 75 = 117 g·mol⁻¹ ; oublier l'eau éliminée donnerait 99 g·mol⁻¹. Avec M = 14n + 75, n = 3 : le radical compte 3 carbones, et la formule brute Cₙ₊₂H₂ₙ₊₅NO₂ devient C₅H₁₁NO₂ ✓ (60 + 11 + 14 + 32 = 117). C₃H₇NO₂ (89 g·mol⁻¹) vient de la confusion entre n, nombre de carbones du radical, et nombre total de carbones ; C₄H₉NO₂ (103 g·mol⁻¹) correspond à n = 2 ; C₆H₁₃NO₂ (131 g·mol⁻¹) à n = 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'acide α-aminé X est aliphatique et saturé, de masse molaire 117 g·mol⁻¹, et son radical R est ramifié. Quelle est sa formule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH(CH₃)–CH₂–CH₂–CH(NH₂)–COOH"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CH(CH₃)–CH₂–CH(NH₂)–COOH"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–CH(CH₃)–CH(NH₂)–COOH"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH₂–CH(CH₃)–CH(NH₂)–COOH"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M = 14n + 75 = 117 donne n = 3 : R compte 3 carbones. Un radical C₃H₇ ramifié est CH(CH₃)₂ : la formule est CH₃–CH(CH₃)–CH(NH₂)–COOH, la valine ✓. Les trois autres formules sont ramifiées aussi, mais leur radical compte 5 carbones (145 g·mol⁻¹), 4 carbones (leucine, 131 g·mol⁻¹) et 4 carbones (isoleucine, 131 g·mol⁻¹) : leur masse molaire n'est pas 117 g·mol⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "À propos de la valine, CH₃–CH(CH₃)–CH(NH₂)–COOH, quelles propositions sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "son carbone α est un carbone asymétrique"
+        },
+        {
+          "id": "b",
+          "text": "le carbone du groupe CH(CH₃)₂ est un carbone asymétrique"
+        },
+        {
+          "id": "c",
+          "text": "elle existe sous deux énantiomères, L et D"
+        },
+        {
+          "id": "d",
+          "text": "en projection de Fischer, la L-valine a le groupe –NH₂ à gauche"
+        },
+        {
+          "id": "e",
+          "text": "les formes L et D ont des formules semi-développées différentes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le carbone α est lié à H, –NH₂, –COOH et –CH(CH₃)₂ : quatre groupes différents ✓, donc la molécule est chirale et existe sous deux énantiomères L et D ✓. Dans la convention de Fischer, –NH₂ à gauche désigne L ✓. Le carbone du CH(CH₃)₂ porte deux –CH₃ identiques : il n'est pas asymétrique. Les deux énantiomères ont la même formule semi-développée, ils ne diffèrent que par leur disposition dans l'espace.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec la glycine, la valine donne deux dipeptides : D, Gly–Val, et D', Val–Gly, dont le –NH₂ libre est celui de la valine. On fixe ensuite une alanine sur le –COOH libre de D'. Quelle est la formule du tripeptide obtenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂N–CH(CH(CH₃)₂)–CO–NH–CH(CH₃)–CO–NH–CH₂–COOH"
+        },
+        {
+          "id": "b",
+          "text": "H₂N–CH(CH(CH₃)₂)–CO–NH–CH₂–CO–NH–CH(CH₃)–COOH"
+        },
+        {
+          "id": "c",
+          "text": "H₂N–CH(CH(CH₃)₂)–CO–NH–CH₂–CO–O–CO–CH(CH₃)–NH₂",
+          "misconceptionTag": "phys.aa.liaison-peptidique-groupes-identiques"
+        },
+        {
+          "id": "d",
+          "text": "H₂N–CH(CH(CH₃)₂)–CO–NH–CH(CH₃)–CO–NH–CH(CH₃)–COOH",
+          "misconceptionTag": "phys.aa.chaine-laterale-confondue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans D', Val–Gly, la valine garde son –NH₂ libre : le –COOH libre est donc celui de la glycine. Une liaison peptidique unit un –COOH à un –NH₂ : c'est le –NH₂ de l'alanine qui réagit avec ce –COOH, avec élimination d'une molécule d'eau. On obtient Val–Gly–Ala : H₂N–CH(CH(CH₃)₂)–CO–NH–CH₂–CO–NH–CH(CH₃)–COOH ✓. Accrocher l'alanine sur le –COOH de la valine suppose de rompre la liaison peptidique de D' et donne Val–Ala–Gly, un autre tripeptide. Écrire –CH(CH₃)– au milieu remplace la glycine (R = H, donc –CH₂–) par une seconde alanine. Une formule en –CO–O–CO– unit deux groupes –COOH : ce n'est pas une liaison peptidique, et le –NH₂ de l'alanine y resterait libre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On prépare une solution saturée de valine, avec du solide en excès au fond du récipient, à son point isoélectrique. On y ajoute de la soude, sans rien changer d'autre. Comment évolue la quantité de valine dissoute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle augmente : une partie de l'amphion devient un anion"
+        },
+        {
+          "id": "b",
+          "text": "elle ne change pas : la soude ne réagit pas avec l'amphion dissous"
+        },
+        {
+          "id": "c",
+          "text": "elle diminue : les ions de la soude chassent la valine du solvant"
+        },
+        {
+          "id": "d",
+          "text": "elle augmente : l'amphion devient un cation, plus soluble",
+          "misconceptionTag": "phys.aa.forme-selon-ph-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La soude apporte des ions HO⁻ : le pH augmente et s'éloigne du point isoélectrique. Le groupe –NH₃⁺ de l'amphion cède un proton, et une partie de la valine devient l'anion H₂N–CH(R)–COO⁻ ✓. La solubilité est minimale au point isoélectrique, et l'ion chargé est plus soluble que l'amphion : le solide en excès se dissout davantage. Le cation n'apparaît qu'en milieu acide, et non en ajoutant une base. La soude réagit bien avec l'amphion, et rien ne vient chasser la valine de la solution.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On prépare le tripeptide Val–Gly–Gly à partir de valine (M = 117 g·mol⁻¹) et de glycine (M = 75 g·mol⁻¹). Deux molécules d'eau (M = 18 g·mol⁻¹) sont éliminées. Quelle est sa masse molaire, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 231,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Le tripeptide contient une valine et deux glycines reliées par deux liaisons peptidiques : M = 117 + 75 + 75 − 2 × 18 = 267 − 36 = 231 g·mol⁻¹. Ne retrancher qu'une molécule d'eau donnerait 249 g·mol⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

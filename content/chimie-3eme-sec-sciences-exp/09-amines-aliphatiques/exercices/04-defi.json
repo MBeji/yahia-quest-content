@@ -1,0 +1,143 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des amines",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les amines primaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH₂–CH₂–NH₂"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CH(NH₂)–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–NH–CH₂–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "(CH₃)₃C–NH₂"
+        },
+        {
+          "id": "e",
+          "text": "(CH₃)₃N"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Une amine est primaire quand son azote porte un seul groupe alkyle et deux H. C'est le cas de CH₃–CH₂–CH₂–NH₂ (groupe propyle), de CH₃–CH(NH₂)–CH₃ (groupe isopropyle) et de (CH₃)₃C–NH₂ (groupe tert-butyle), même si les carbones liés à N sont secondaire ou tertiaire. CH₃–NH–CH₂–CH₃ porte deux groupes sur N (secondaire) et (CH₃)₃N en porte trois (tertiaire).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un échantillon de 2,61 g d'une amine aliphatique saturée renferme 0,42 g d'azote. Traitée par l'acide nitreux dans l'acide chlorhydrique glacé, elle donne un mélange limpide sans aucun dégagement gazeux. De laquelle de ces amines peut-il s'agir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH₂–NH–CH₂–CH₂–CH₃"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–N(CH₃)–CH₂–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–NH₂"
+        },
+        {
+          "id": "d",
+          "text": "(CH₃–CH₂)₃N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le pourcentage d'azote vaut 0,42 / 2,61 = 16,1 %, donc M = 14 / 0,161 = 87 g·mol⁻¹ et 14 n + 17 = 87 donne n = 5 : C₅H₁₃N. Un mélange limpide sans gaz désigne une amine tertiaire ; parmi ces propositions, seule CH₃–N(CH₃)–CH₂–CH₂–CH₃ est à la fois tertiaire et de formule C₅H₁₃N ✓. CH₃–CH₂–NH–CH₂–CH₂–CH₃ est secondaire (huile jaune), CH₃–CH₂–CH₂–CH₂–CH₂–NH₂ est primaire (dégagement de N₂), et (CH₃–CH₂)₃N, tertiaire, a pour formule C₆H₁₅N, donc pour masse molaire 101 g·mol⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On neutralise totalement 1,18 g de propan-1-amine C₃H₇–NH₂ (M = 59 g·mol⁻¹) par un excès d'acide chlorhydrique, puis on évapore l'eau. Quelle masse de chlorure de propylammonium solide obtient-on, en g ? (M(Cl) = 35,5 g·mol⁻¹)",
+      "answerKey": {
+        "value": 1.91,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "L'équation C₃H₇–NH₂ + HCl → C₃H₇–NH₃Cl est mole à mole. n(amine) = 1,18 / 59 = 2,00 × 10⁻² mol, donc n(sel) = 2,00 × 10⁻² mol. M(sel) = 59 + 1 + 35,5 = 95,5 g·mol⁻¹, d'où m = 2,00 × 10⁻² × 95,5 = 1,91 g ✓. Vérification : 1,18 g d'amine plus 0,0200 × 36,5 = 0,73 g d'acide redonnent 1,91 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À C = 10⁻² mol·L⁻¹, trois solutions ont pour pH : X 12,0 (soude) ; Y 11,3 (méthylamine) ; Z 10,6 (ammoniaque). Quelle conclusion est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y est totalement ionisée comme X, mais en moindre quantité",
+          "misconceptionTag": "phys.amin.amine-base-forte"
+        },
+        {
+          "id": "b",
+          "text": "Y et Z sont des bases faibles de même force, car aucune n'atteint pH 12",
+          "misconceptionTag": "phys.amin.bases-faibles-meme-force"
+        },
+        {
+          "id": "c",
+          "text": "X, Y et Z sont des bases fortes qui ont des pH différents",
+          "misconceptionTag": "phys.amin.amine-base-forte"
+        },
+        {
+          "id": "d",
+          "text": "Y est une base faible, plus basique que Z mais moins que X"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À concentration égale, un pH plus élevé signifie plus d'ions OH⁻ : X (12,0) > Y (11,3) > Z (10,6). Y reste en dessous de la soude de même concentration : sa réaction avec l'eau est limitée, c'est une base faible, mais plus basique que l'ammoniaque ✓. Y n'est donc pas totalement ionisée ; Y et Z, de pH différents, n'ont pas la même force, Z étant la moins basique ; et seule la soude est une base forte parmi les trois.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une amine de formule C₄H₁₁N donne, avec l'acide nitreux, du diazote et un alcool tertiaire. Quelle est cette amine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH₂–CH₂–CH₂–NH₂"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–N(CH₃)–CH₂–CH₃",
+          "misconceptionTag": "phys.amin.classe-amine-et-alcool-confondues"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–C(CH₃)₂–NH₂"
+        },
+        {
+          "id": "d",
+          "text": "C₂H₅–NH–C₂H₅"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un alcool ne se forme qu'avec une amine primaire, et il garde le groupe alkyle de l'amine : pour un alcool tertiaire, ce groupe est (CH₃)₃C–, donc l'amine est CH₃–C(CH₃)₂–NH₂, c'est-à-dire (CH₃)₃C–NH₂ ✓, selon (CH₃)₃C–NH₂ + HNO₂ → N₂ + H₂O + (CH₃)₃C–OH. La butan-1-amine, primaire elle aussi, donne un alcool primaire ; l'amine tertiaire CH₃–N(CH₃)–CH₂–CH₃ donne un sel d'alkylammonium, et l'amine secondaire C₂H₅–NH–C₂H₅ une nitrosamine, sans alcool dans les deux cas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 7,5 g d'une amine A dans l'eau pour obtenir 1,0 L de solution. On en prélève 40,0 mL, qu'on neutralise totalement par 20,5 mL d'acide chlorhydrique à 0,200 mol·L⁻¹. Quelle est la masse molaire de A, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 73.2,
+        "tolerance": 0.5,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "n(A) dans 40,0 mL = n(HCl) = 0,200 × 0,0205 = 4,10 × 10⁻³ mol, donc C = 4,10 × 10⁻³ / 0,0400 = 0,1025 mol·L⁻¹. La solution contient 7,5 g par litre : M = 7,5 / 0,1025 = 73,2 g·mol⁻¹ ✓, valeur proche de 73 g·mol⁻¹, c'est-à-dire de 14 n + 17 pour n = 4 (C₄H₁₁N).",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la chaîne",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Comment nomme-t-on, en nomenclature systématique, l'isoleucine de formule CH₃–CH₂–CH(CH₃)–CH(NH₂)–COOH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "acide 2-amino-4-méthylpentanoïque"
+        },
+        {
+          "id": "b",
+          "text": "acide 2-amino-3-méthylpentanoïque"
+        },
+        {
+          "id": "c",
+          "text": "acide 4-amino-3-méthylpentanoïque",
+          "misconceptionTag": "phys.aa.numerotation-amino-depuis-lautre-bout"
+        },
+        {
+          "id": "d",
+          "text": "acide 2-amino-3-éthylbutanoïque"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La plus longue chaîne contenant le carboxyle compte 5 carbones : pentanoïque. On la numérote depuis le carboxyle : –NH₂ est sur le carbone 2 et le groupe méthyle sur le carbone 3 : acide 2-amino-3-méthylpentanoïque ✓. Partir de l'autre bout donnerait « 4-amino », ce qui est faux. Le nom en 4-méthyle est celui de la leucine, et le nom en « éthylbutanoïque » prend une chaîne principale trop courte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide α-aminé aliphatique saturé, R–CH(NH₂)–COOH avec R = CₙH₂ₙ₊₁, a pour masse molaire 131 g·mol⁻¹. Quelle est la valeur de n ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Pour R = CₙH₂ₙ₊₁, M = 14n + 75. Donc 14n + 75 = 131, soit n = 56 / 14 = 4. R compte 4 carbones : C₄H₉, comme dans la leucine et l'isoleucine, de même masse molaire.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Lesquelles de ces molécules sont chirales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH₂–CH(CH₃)–NH₂"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CH(COOH)–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–CH(NH₂)–COOH"
+        },
+        {
+          "id": "d",
+          "text": "NH₂–CH₂–COOH"
+        },
+        {
+          "id": "e",
+          "text": "CH₃–CH(OH)–CH₂–CH₂–CH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Une molécule à un seul carbone asymétrique est chirale. CH₃–CH₂–CH(CH₃)–NH₂ : le carbone lié à –NH₂ porte H, –NH₂, –CH₃ et –CH₂–CH₃, tous différents ✓. L'alanine : H, –NH₂, –COOH, –CH₃ ✓. Le pentan-2-ol : H, –OH, –CH₃ et –CH₂–CH₂–CH₃ ✓. CH₃–CH(COOH)–CH₃ porte deux groupes –CH₃ identiques et la glycine deux H : leur carbone n'est pas asymétrique.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles propositions sont justes à propos de l'amphion ⁺H₃N–CH(R)–COO⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est l'acide du couple ⁺H₃N–CH(R)–COO⁻ / H₂N–CH(R)–COO⁻"
+        },
+        {
+          "id": "b",
+          "text": "Il est la base du couple ⁺H₃N–CH(R)–COOH / ⁺H₃N–CH(R)–COO⁻"
+        },
+        {
+          "id": "c",
+          "text": "Il porte globalement une charge positive"
+        },
+        {
+          "id": "d",
+          "text": "Il se dissocie dans l'eau en un cation et un anion distincts"
+        },
+        {
+          "id": "e",
+          "text": "Il est la forme prépondérante au point isoélectrique"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "L'amphion cède un proton par son groupe –NH₃⁺ : il est l'acide du couple avec l'anion ✓ ; il en capte un par son groupe –COO⁻ : il est la base du couple avec le cation ✓ ; c'est ce double comportement qui en fait un ampholyte. Au point isoélectrique, c'est lui qui domine ✓. Sa charge globale est nulle, + sur l'azote et − sur le carboxylate se compensant, et il ne se dissocie pas : les deux charges sont sur la même molécule.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le tripeptide H₂N–CH₂–CO–NH–CH(CH₃)–CO–NH–CH₂–COOH est entièrement hydrolysé. Qu'obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une molécule de glycine et une d'alanine",
+          "misconceptionTag": "phys.aa.residu-repete-compte-une-fois"
+        },
+        {
+          "id": "b",
+          "text": "deux molécules de glycine et une d'alanine"
+        },
+        {
+          "id": "c",
+          "text": "le dipeptide Gly–Ala et une molécule de glycine"
+        },
+        {
+          "id": "d",
+          "text": "deux molécules d'alanine et une de glycine"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On coupe chaque liaison –CO–NH– en ajoutant une molécule d'eau : le tripeptide compte deux liaisons peptidiques et trois acides. Les acides sont H₂N–CH₂–COOH (glycine) deux fois, aux deux extrémités, et CH₃–CH(NH₂)–COOH (alanine) au milieu ✓. Le dipeptide Gly–Ala et la glycine sont les produits d'une hydrolyse partielle, qui ne coupe qu'une liaison.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon de 1,00 g du dipeptide Val–Ala (M = 188 g·mol⁻¹) est entièrement hydrolysé en valine et en alanine (M(Ala) = 89 g·mol⁻¹). Quelle masse d'alanine obtient-on, en g, avec trois chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.473,
+        "tolerance": 0.002,
+        "unit": "g"
+      },
+      "explanation": "n(Val–Ala) = 1,00 / 188 = 5,32·10⁻³ mol. L'hydrolyse coupe l'unique liaison peptidique de chaque molécule et donne une molécule d'alanine par molécule de dipeptide : n(Ala) = 5,32·10⁻³ mol, soit m(Ala) = 5,32·10⁻³ × 89 = 0,473 g. Vérification : la valine formée pèse 5,32·10⁻³ × 117 = 0,622 g, et 0,473 + 0,622 = 1,095 g, c'est-à-dire 1,00 g de dipeptide plus 0,095 g d'eau consommée ✓.",
+      "difficulty": 3
+    }
+  ]
+}
