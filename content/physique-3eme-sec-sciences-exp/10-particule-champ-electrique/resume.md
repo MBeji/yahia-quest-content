@@ -1,0 +1,10 @@
+# 📜 Résumé : Mouvement dans un champ électrique uniforme
+
+- **Travail de la force électrique** : dans un champ uniforme, F⃗e = qE⃗ est constante et W_A→B(F⃗e) = qE⃗ · AB⃗, en joule. Il ne dépend que de A et de B, jamais de la forme ou de la longueur du chemin : seule la projection de AB⃗ sur le champ compte. Nul pour un déplacement perpendiculaire au champ.
+- **Différence de potentiel et électron-volt** : U_AB = V_A − V_B = E⃗ · AB⃗ (en volt) et W_A→B(F⃗e) = q (V_A − V_B), départ moins arrivée. Le travail est moteur si q et U_AB ont le même signe. 1 eV = 1,6·10⁻¹⁹ J : on divise les joules par cette valeur.
+- **Valeur et sens du champ** : ‖E⃗‖ = |U| / d, en V/m, avec d en mètres ; E⃗ est dirigé dans le sens des potentiels décroissants. Deux points d'un même plan parallèle aux plaques ont la même valeur de potentiel.
+- **Accélération d'une particule** : on justifie par le rapport P / Fe que le poids est négligeable ; a⃗ = qE⃗ / m est constante. Partie du repos, la particule a un mouvement rectiligne uniformément accéléré, à condition que q et la tension U_AB aient le même signe. Pour un électron, F⃗e est de sens contraire à E⃗.
+- **Vitesse de sortie et canon à électrons** : ½ m v² = |q| |U|, donc ‖v⃗‖ = √(2|q||U| / m), proportionnelle à √|U| et dépendant de la masse. Le canon (cathode, grille, électrode de focalisation, anode) donne un faisceau homocinétique.
+- **Mouvement entre les plaques de déviation** : aₓ = 0 et a_y = eU / (m d) ; vₓ = v₀, v_y = (eU / (m d)) t, x = v₀ t, y = (eU / (2 m d)) t². La trajectoire est un arc de parabole, y = (eU / (2 m d v₀²)) x² ; la durée de traversée est ℓ / v₀.
+- **Sortie des plaques et déviation** : v_Ax = v₀, v_Ay = eUℓ / (m d v₀), tanα = v_Ay / v₀ = eUℓ / (m d v₀²). Hors du champ, le mouvement est rectiligne uniforme, sur la droite portant v⃗_A ; la déviation augmente avec U et diminue quand v₀ augmente.
+- **Déflexion et oscilloscope** : la tangente en A coupe l'axe au milieu des plaques, donc Y = D tanα = K U, avec D mesurée depuis le centre des plaques, proportionnelle à la tension. Une tension en dents de scie fait balayer l'écran à vitesse constante, et le spot trace la courbe u(t).

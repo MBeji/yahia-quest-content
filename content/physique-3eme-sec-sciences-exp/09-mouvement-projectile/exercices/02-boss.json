@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Du poids à la trajectoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux projectiles sont lancés du sol avec la même valeur v₀ : l'un verticalement, l'autre sous 60° avec l'horizontale. L'air est négligé. Que valent leurs vitesses au sommet de chaque trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nulle pour les deux",
+          "misconceptionTag": "phys.proj.vitesse-nulle-au-sommet"
+        },
+        {
+          "id": "b",
+          "text": "Nulle pour le tir sous 60°, v₀ pour le tir vertical"
+        },
+        {
+          "id": "c",
+          "text": "Non nulle pour les deux, car la vitesse horizontale subsiste"
+        },
+        {
+          "id": "d",
+          "text": "Nulle pour le tir vertical, v₀ / 2 pour le tir sous 60°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au sommet, seule la composante verticale s'annule. Le tir vertical n'a pas de composante horizontale : v = 0. Le tir sous 60° garde v_x = v₀ cos 60° = v₀ / 2 ✓. Dire nulle pour les deux oublie v_x ; le tir vertical ne peut pas garder de vitesse horizontale qu'il n'a jamais eue.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un projectile est lancé du sol avec une vitesse v⃗₀ qui fait un angle α compris entre 0° et 90° avec l'horizontale. L'air est négligé. Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La trajectoire est la même pour une bille de 20 g et pour un boulet de 5 kg lancés avec les mêmes v₀ et α"
+        },
+        {
+          "id": "b",
+          "text": "Le mouvement a lieu dans le plan vertical qui contient v⃗₀"
+        },
+        {
+          "id": "c",
+          "text": "La composante horizontale de la vitesse diminue pendant la montée"
+        },
+        {
+          "id": "d",
+          "text": "L'accélération a la même valeur au sommet qu'au départ"
+        },
+        {
+          "id": "e",
+          "text": "La flèche est maximale pour un angle de tir de 45°"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La masse se simplifie dans m g⃗ = m a⃗ : la trajectoire ne dépend pas d'elle. Aucune force ni vitesse initiale n'a de composante sur y : le mouvement reste dans le plan vertical contenant v⃗₀. L'accélération vaut g à chaque instant. En revanche, v_x = v₀ cos α est constante (a_x = 0), et c'est la portée, non la flèche, qui est maximale à 45° : la flèche l'est pour α = 90°.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un projectile lancé du sol avec v₀ = 14 m/s retombe à 10 m de son point de départ, sur le sol horizontal (g = 9,8 m/s²). Quelle est la plus petite valeur possible de l'angle de tir α, en degrés ?",
+      "answerKey": {
+        "value": 15,
+        "unit": "°",
+        "tolerance": 0.5
+      },
+      "explanation": "x_P = v₀² sin 2α / g donne sin 2α = g x_P / v₀² = 9,8 × 10 / 196 = 0,50, donc 2α = 30° ou 150°, soit α = 15° ou α = 75°. Ces deux angles sont complémentaires et donnent la même portée ; le plus petit est 15° ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les graphes donnent les composantes de la vitesse d'un projectile lancé du sol, de t = 0 jusqu'à son retour au niveau du sol, l'air étant négligé. Quelle est la portée du tir ?\n<svg viewBox=\"0 0 340 250\"><title>Graphes de v_x(t) et de v_z(t) d'un projectile lancé du sol, de t = 0 jusqu'à son retour au niveau du sol à t = 1,0 s : v_x constante à 4,9 m/s, v_z de 4,9 à −4,9 m/s</title><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"230\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"230\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"228\" x2=\"270\" y2=\"228\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"32\" x2=\"270\" y2=\"32\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"64\" y1=\"130\" x2=\"302\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"310,130 302,133.2 302,126.8\" fill=\"#0f172a\"/><line x1=\"70\" y1=\"242\" x2=\"70\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"70,16 73.2,24 66.8,24\" fill=\"#0f172a\"/><line x1=\"170\" y1=\"127\" x2=\"170\" y2=\"133\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,5</text><line x1=\"270\" y1=\"127\" x2=\"270\" y2=\"133\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"270\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,0</text><line x1=\"67\" y1=\"32\" x2=\"73\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"63\" y=\"36\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,9</text><line x1=\"67\" y1=\"228\" x2=\"73\" y2=\"228\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"63\" y=\"232\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4,9</text><text x=\"314\" y=\"146\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"76\" y=\"24\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v (m/s)</text><line x1=\"70\" y1=\"32\" x2=\"270\" y2=\"32\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><line x1=\"70\" y1=\"32\" x2=\"270\" y2=\"228\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><circle cx=\"170\" cy=\"130\" r=\"4.2\" fill=\"#1d4ed8\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"278\" y=\"36\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v_x</text><text x=\"278\" y=\"232\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v_z</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5 m"
+        },
+        {
+          "id": "b",
+          "text": "4,9 m"
+        },
+        {
+          "id": "c",
+          "text": "6,9 m"
+        },
+        {
+          "id": "d",
+          "text": "9,8 m",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le graphe de v_x est une droite horizontale à 4,9 m/s, et le vol se termine à t_P = 1,0 s, quand v_z vaut −4,9 m/s : x_P = v_x × t_P = 4,9 × 1,0 = 4,9 m ✓. La valeur 2,5 m est l'abscisse du sommet (t = 0,5 s) ; 6,9 m multiplie la valeur √(4,9² + 4,9²) de la vitesse initiale par la durée ; 9,8 m additionne les composantes (4,9 + 4,9) avant de multiplier.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Du bord d'un toit situé à 19,6 m au-dessus du sol horizontal, on lance horizontalement une bille. Elle touche le sol à 12,0 m du pied de l'immeuble (g = 9,8 m/s²). Quelle est la valeur de v₀, en m/s ?\n<svg viewBox=\"0 0 340 206\"><title>Un immeuble de 19,6 m de haut : une bille lancée horizontalement du toit touche le sol horizontal à 12,0 m du pied de l'immeuble</title><line x1=\"20\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><g transform=\"translate(60 0)\"><rect x=\"6\" y=\"13.2\" width=\"34\" height=\"156.8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"40,13.2 41.6,13.2 43.2,13.4 44.8,13.6 46.4,13.9 48,14.3 49.6,14.8 51.2,15.3 52.8,16 54.4,16.7 56,17.6 57.6,18.5 59.2,19.5 60.8,20.6 62.4,21.7 64,23 65.6,24.4 67.2,25.8 68.8,27.3 70.4,28.9 72,30.6 73.6,32.4 75.2,34.3 76.8,36.2 78.4,38.3 80,40.4 81.6,42.6 83.2,45 84.8,47.3 86.4,49.8 88,52.4 89.6,55.1 91.2,57.8 92.8,60.6 94.4,63.6 96,66.6 97.6,69.6 99.2,72.8 100.8,76.1 102.4,79.4 104,82.9 105.6,86.4 107.2,90 108.8,93.7 110.4,97.5 112,101.4 113.6,105.4 115.2,109.4 116.8,113.6 118.4,117.8 120,122.1 121.6,126.5 123.2,131 124.8,135.5 126.4,140.2 128,145 129.6,149.8 131.2,154.7 132.8,159.7 134.4,164.8 136,170\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"13.2\" r=\"4.4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"136\" cy=\"170\" r=\"4.4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"-6\" y1=\"13.2\" x2=\"-6\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"-10\" y1=\"13.2\" x2=\"-2\" y2=\"13.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"-10\" y1=\"170\" x2=\"-2\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"-12\" y=\"95.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">19,6 m</text><line x1=\"40\" y1=\"184\" x2=\"136\" y2=\"184\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"136\" y1=\"180\" x2=\"136\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"88\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12,0 m</text></g></svg>",
+      "answerKey": {
+        "value": 6.0,
+        "unit": "m/s",
+        "tolerance": 0.05
+      },
+      "explanation": "La durée de chute ne dépend que de la hauteur : 19,6 = ½ × 9,8 × t², donc t = √(2 × 19,6 / 9,8) = 2,0 s. La composante horizontale est constante : v₀ = x / t = 12,0 / 2,0 = 6 m/s ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux projectiles sont lancés du sol avec la même vitesse initiale, l'un sous 20°, l'autre sous 70° avec l'horizontale ; l'air est négligé. Quelle comparaison est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tir sous 70° va plus loin, car il monte plus haut",
+          "misconceptionTag": "phys.proj.portee-maximale-angle-90"
+        },
+        {
+          "id": "b",
+          "text": "Le tir sous 20° va plus loin, car sa vitesse horizontale est plus grande"
+        },
+        {
+          "id": "c",
+          "text": "Même portée ; le tir sous 70° monte plus haut et vole plus longtemps"
+        },
+        {
+          "id": "d",
+          "text": "Même portée et même durée de vol, car v₀ est la même"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les angles 20° et 70° sont complémentaires : sin 140° = sin 40°, donc la portée est la même. La flèche v₀² sin² α / (2 g) et la durée 2 v₀ sin α / g sont plus grandes sous 70° (sin 70° > sin 20°) ✓. Monter plus haut ne donne pas plus de portée, et la plus grande vitesse horizontale du tir sous 20° est compensée par un vol plus court.",
+      "difficulty": 3
+    }
+  ]
+}

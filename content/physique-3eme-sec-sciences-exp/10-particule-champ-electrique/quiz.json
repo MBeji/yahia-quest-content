@@ -1,0 +1,183 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvement dans un champ électrique uniforme",
+  "questions": [
+    {
+      "prompt": "Dans un champ électrique uniforme, une charge ponctuelle va d'un point A à un point B, une fois en ligne droite, une fois par un chemin courbe plus long. Que peut-on dire des deux travaux de la force électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plus grand est celui du chemin le plus long",
+          "misconceptionTag": "phys.chel.travail-depend-du-chemin"
+        },
+        {
+          "id": "b",
+          "text": "Ils sont égaux, car le travail ne dépend que de A et de B"
+        },
+        {
+          "id": "c",
+          "text": "Le plus grand est celui du chemin le plus court",
+          "misconceptionTag": "phys.chel.travail-depend-du-chemin"
+        },
+        {
+          "id": "d",
+          "text": "Ils sont égaux seulement si les deux chemins ont la même longueur",
+          "misconceptionTag": "phys.chel.travail-depend-du-chemin"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force F = qE est constante dans un champ uniforme, donc W = qE · AB ne dépend que des positions de A et de B ✓. La forme du chemin et sa longueur n'interviennent pas : les deux travaux sont égaux, sans condition sur les longueurs des chemins.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une charge de +2e va d'un point A à un point B tels que V_A − V_B = 12 V. Quel est le travail de la force électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−12 eV",
+          "misconceptionTag": "phys.chel.ddp-signe-inverse"
+        },
+        {
+          "id": "b",
+          "text": "6 eV"
+        },
+        {
+          "id": "c",
+          "text": "12 eV"
+        },
+        {
+          "id": "d",
+          "text": "24 eV"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "W = q (V_A − V_B) = 2e × 12 V = 24 eV ✓, positif car q et V_A − V_B ont le même signe. Le signe moins viendrait de V_B − V_A (arrivée moins départ), avec en plus la charge oubliée : −12 eV ; 12 eV oublierait que la charge vaut 2e, et 6 eV diviserait la tension par la charge au lieu de la multiplier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux plaques distantes de 4,0 cm sont soumises à une tension de 200 V. Quelle est la valeur du champ électrique entre elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,0 V/m"
+        },
+        {
+          "id": "b",
+          "text": "50 V/m",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10³ V/m"
+        },
+        {
+          "id": "d",
+          "text": "5,0·10⁴ V/m"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E = |U| / d avec d converti en mètres : 200 / 4,0·10⁻² = 5,0·10³ V/m ✓. Garder d en centimètres donne 50, une valeur en V/cm lue à tort comme des V/m ; multiplier la tension par la distance donne 8,0, et 5,0·10⁴ est une erreur de puissance de dix.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Entre deux plaques, V(P₁) = 80 V et V(P₂) = 30 V. Quel est le sens du champ électrique, et celui de la force sur un électron placé entre elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Champ de (P₂) vers (P₁), force vers (P₂)",
+          "misconceptionTag": "phys.chel.sens-champ-potentiels-croissants"
+        },
+        {
+          "id": "b",
+          "text": "Champ de (P₁) vers (P₂), force vers (P₁)"
+        },
+        {
+          "id": "c",
+          "text": "Champ de (P₁) vers (P₂), force vers (P₂)",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "d",
+          "text": "Champ de (P₂) vers (P₁), force vers (P₁)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le champ est dirigé vers les potentiels décroissants : de (P₁), à 80 V, vers (P₂), à 30 V ✓. La charge d'un électron est négative, donc la force qE est de sens contraire au champ : vers (P₁). Orienter le champ de (P₂) vers (P₁) reviendrait à le diriger vers les potentiels croissants, et suivre le champ pour la force oublierait le signe de la charge.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électron est accéléré entre deux plaques sous une tension de 500 V. Pourquoi peut-on négliger son poids dans l'étude du mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un électron est trop petit pour avoir un poids",
+          "misconceptionTag": "phys.chel.poids-neglige-sans-calcul"
+        },
+        {
+          "id": "b",
+          "text": "La pesanteur n'existe pas dans une ampoule vide d'air"
+        },
+        {
+          "id": "c",
+          "text": "Le poids est vertical et le mouvement est horizontal"
+        },
+        {
+          "id": "d",
+          "text": "Le rapport P / Fe, calculé, est très inférieur à 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare le poids à la force électrique : P / Fe = m g d / (e U) est de l'ordre de 10⁻¹⁵ pour des plaques distantes de quelques centimètres, très inférieur à 1 ✓, donc seule la force électrique compte. Un poids existe toujours, même minuscule ; la pesanteur agit aussi dans le vide ; et un poids vertical modifierait quand même la trajectoire s'il n'était pas négligeable.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On triple la tension accélératrice d'un électron parti du repos, tout le reste étant inchangé. Que devient la valeur de sa vitesse de sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est multipliée par √3, racine de 3"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste la même, car la masse est la même"
+        },
+        {
+          "id": "c",
+          "text": "Elle est triplée, comme la tension",
+          "misconceptionTag": "phys.chel.vitesse-proportionnelle-a-u"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par 9, carré de 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "v = √(2|q||U| / m) est proportionnelle à √|U| : avec 3U, v est multipliée par √3 ≈ 1,7 ✓. Les facteurs 3 et 9 viendraient d'une proportionnalité à U ou à U², que la formule ne contient pas, et « inchangée » ignorerait la tension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électron pénètre avec la vitesse v₀ parallèle aux plaques horizontales, entre lesquelles règne un champ uniforme vertical. Quelle affirmation sur ses composantes de vitesse pendant la traversée est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₓ et v_y augmentent toutes les deux avec le temps",
+          "misconceptionTag": "phys.chel.vx-varie-sous-champ"
+        },
+        {
+          "id": "b",
+          "text": "vₓ diminue et v_y augmente avec le temps"
+        },
+        {
+          "id": "c",
+          "text": "vₓ reste égale à v₀ et v_y augmente avec le temps"
+        },
+        {
+          "id": "d",
+          "text": "vₓ et v_y restent constantes pendant la traversée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le poids étant négligeable, la seule force est F = qE, verticale, donc perpendiculaire à v₀ : aₓ = 0 et vₓ = v₀ reste constante, tandis que a_y = eU / (m d) fait croître v_y proportionnellement au temps ✓. Une composante horizontale qui varie supposerait une force horizontale, et deux composantes constantes supposeraient une force nulle.",
+      "difficulty": 2
+    }
+  ]
+}

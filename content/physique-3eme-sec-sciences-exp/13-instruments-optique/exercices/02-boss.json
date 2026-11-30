@@ -1,0 +1,119 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Corriger un œil par le calcul de vergence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Le P.R d'un œil hypermétrope est dit « virtuel ». Que cela signifie-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point est situé derrière l'œil, sur l'axe de l'œil : OA > 0"
+        },
+        {
+          "id": "b",
+          "text": "Le point est situé devant l'œil, à distance finie : OA < 0 (objet réel)"
+        },
+        {
+          "id": "c",
+          "text": "Le point est le plus proche que l'œil voit nettement, vers 10 cm",
+          "misconceptionTag": "phys.oeil.pp-pr-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le point est rejeté à l'infini devant l'œil, comme pour un œil normal"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un P.R virtuel est un point situé derrière l'œil, vers lequel convergent des rayons qui arrivent sur l'œil : c'est un objet virtuel, donc OA > 0. C'est le cas de l'œil hypermétrope, trop peu convergent. Un P.R à distance finie devant l'œil caractérise un œil myope.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un œil myope a son P.R à 40 cm et sa rétine à 17 mm de la lentille. Quelle est la vergence minimale de l'œil nu, en δ (arrondie au dixième) ?",
+      "answerKey": {
+        "value": 61.3,
+        "unit": "δ",
+        "tolerance": 0.1
+      },
+      "explanation": "Au P.R, OA = −0,40 m et OA' = 0,017 m : C = 1 / OA' − 1 / OA = 1 / 0,017 + 1 / 0,40 = 58,8 + 2,5 = 61,3 δ ✓. C'est la vergence minimale, car au P.R l'œil n'accommode pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le même œil myope (P.R à 40 cm) porte une lentille de contact qui rejette son P.R à l'infini. Quelle est la vergence de cette lentille, en δ ?",
+      "answerKey": {
+        "value": -2.5,
+        "unit": "δ",
+        "tolerance": 0.1
+      },
+      "explanation": "La vergence de l'ensemble doit valoir 1 / OA' = 58,8 δ, alors que l'œil nu a 61,3 δ au P.R : C₀ = 58,8 − 61,3 = −2,5 δ ✓, soit 1 / (−0,40). Le signe négatif correspond à une lentille divergente.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec une lentille de contact de −2,5 δ, un œil myope (P.R à 40 cm, P.P à 9,0 cm sans lentille, rétine à 17 mm) voit net jusqu'à quelle distance minimale, en cm (arrondie au dixième) ?",
+      "answerKey": {
+        "value": 11.6,
+        "unit": "cm",
+        "tolerance": 0.1
+      },
+      "explanation": "Au P.P de l'œil nu : C = 58,8 + 1 / 0,090 = 58,8 + 11,1 = 69,9 δ. Avec la lentille, la vergence maximale est 69,9 − 2,5 = 67,4 δ. Alors 1 / OA = 1 / OA' − C = 58,8 − 67,4 = −8,6 m⁻¹, donc OA = −0,116 m : le P.P est à 11,6 cm ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un œil hypermétrope a son P.R virtuel à 50 cm derrière la pupille. Quelle lentille de contact lui permet de voir à l'infini sans accommoder ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+2,0 δ, lentille convergente"
+        },
+        {
+          "id": "b",
+          "text": "−2,0 δ, lentille divergente",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "c",
+          "text": "+0,5 δ, lentille convergente"
+        },
+        {
+          "id": "d",
+          "text": "+20 δ, lentille convergente",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le P.R virtuel est derrière l'œil : OA(P.R) = +0,50 m. La lentille doit avoir pour vergence C₀ = 1 / OA(P.R) = 1 / 0,50 = +2,0 δ ✓, une lentille convergente. Lire 50 cm comme 50 mm (0,050 m) donne 1 / 0,050 = 20 δ, dix fois trop ; oublier d'inverser 0,50 m donne 0,5 δ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un presbyte a son P.P à 80 cm. Quelle lentille de contact lui permet de lire à 25 cm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+2,75 δ"
+        },
+        {
+          "id": "b",
+          "text": "+1,25 δ"
+        },
+        {
+          "id": "c",
+          "text": "+4,0 δ"
+        },
+        {
+          "id": "d",
+          "text": "−2,75 δ",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au P.P (80 cm), l'œil fournit au plus 1 / OA' + 1,25 δ ; pour lire à 25 cm, il faut 1 / OA' + 4,0 δ ; le verre apporte la différence, 4,0 − 1,25 = +2,75 δ ✓, convergente. Prendre 1,25 δ ou 4,0 δ revient à oublier de retrancher ce que le cristallin fournit encore.",
+      "difficulty": 3
+    }
+  ]
+}
