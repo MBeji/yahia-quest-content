@@ -1,0 +1,178 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Images, lentilles accolées et focométrie",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Des rayons qui arrivent sur une lentille convergent déjà vers un point situé derrière elle. Comment nomme-t-on ce point pour la lentille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une image virtuelle"
+        },
+        {
+          "id": "b",
+          "text": "Un objet virtuel"
+        },
+        {
+          "id": "c",
+          "text": "Un foyer image"
+        },
+        {
+          "id": "d",
+          "text": "Un objet réel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un point de concours des prolongements des rayons incidents est un objet virtuel : les rayons n'en partent pas, ils se dirigent vers lui. Une image est définie par les rayons qui sortent, un objet réel par les rayons qui en partent, et un foyer image par un faisceau parallèle.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque situation à l'image obtenue.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Objet réel à d > 2f d'une lentille convergente"
+        },
+        {
+          "id": "l2",
+          "text": "Objet réel à d < f d'une lentille convergente"
+        },
+        {
+          "id": "l3",
+          "text": "Objet réel devant une lentille divergente"
+        },
+        {
+          "id": "l4",
+          "text": "Objet réel à d = f d'une lentille convergente"
+        },
+        {
+          "id": "r1",
+          "text": "Image réelle, renversée, plus petite"
+        },
+        {
+          "id": "r2",
+          "text": "Image virtuelle, droite, plus grande"
+        },
+        {
+          "id": "r3",
+          "text": "Image virtuelle, droite, plus petite"
+        },
+        {
+          "id": "r4",
+          "text": "Image rejetée à l'infini"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Au-delà de 2f, une lentille convergente donne une image réelle renversée plus petite. Entre le centre et le foyer, l'image est virtuelle, droite et plus grande (effet de loupe). Une lentille divergente donne d'un objet réel une image virtuelle droite plus petite. À d = f, le faisceau émergent est parallèle : l'image est rejetée à l'infini.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux lentilles accolées ont pour distances focales +20 cm et −50 cm. Quelle est la distance focale de l'ensemble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−30 cm",
+          "misconceptionTag": "phys.lent.accolees-focales-additionnees"
+        },
+        {
+          "id": "b",
+          "text": "14 cm"
+        },
+        {
+          "id": "c",
+          "text": "33 cm"
+        },
+        {
+          "id": "d",
+          "text": "70 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ce sont les vergences qui s'ajoutent : C₁ = 1 / 0,20 = 5,0 δ et C₂ = 1 / (−0,50) = −2,0 δ, donc C = 3,0 δ et f = 1 / 3,0 ≈ 0,33 m = 33 cm ✓, lentille convergente. Additionner les distances focales (20 − 50 = −30 cm) annoncerait à tort une lentille divergente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans la méthode de Bessel, l'objet et l'écran sont à D = 1,20 m l'un de l'autre, et les deux positions de la lentille donnant une image nette sont distantes de d = 0,60 m. Quelle est la distance focale, en cm ?",
+      "answerKey": {
+        "value": 22.5,
+        "tolerance": 0.2,
+        "unit": "cm"
+      },
+      "explanation": "La formule de Bessel donne f = (D² − d²) / (4D) = (1,44 − 0,36) / (4 × 1,20) = 1,08 / 4,80 = 0,225 m = 22,5 cm ✓. Condition vérifiée : 4f = 0,90 m est inférieur à D = 1,20 m, donc deux positions existent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec un objet et un écran distants de D = 80 cm, un élève trouve deux positions nettes de la lentille, distantes de d = 40 cm. Il écrit f = D / 4 = 20 cm. Quelle est la bonne distance focale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 cm"
+        },
+        {
+          "id": "b",
+          "text": "15 cm"
+        },
+        {
+          "id": "c",
+          "text": "20 cm",
+          "misconceptionTag": "phys.lent.silbermann-hors-cas-limite"
+        },
+        {
+          "id": "d",
+          "text": "40 cm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec deux positions distinctes, on applique la formule de Bessel : f = (D² − d²) / (4D) = (6 400 − 1 600) / 320 = 15 cm ✓. La formule f = D / 4 ne s'applique que dans le cas limite d'une seule position (méthode de Silbermann), qui donnerait ici 20 cm à tort.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour que l'image donnée par une lentille soit nette, dans quelles conditions doit-on se placer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le faisceau doit couvrir toute la surface de la lentille, pour une image plus lumineuse et plus nette"
+        },
+        {
+          "id": "b",
+          "text": "Les rayons doivent être fortement inclinés sur l'axe principal, pour que l'image soit étalée"
+        },
+        {
+          "id": "c",
+          "text": "Le faisceau traverse la lentille près du centre optique, avec des rayons peu inclinés sur l'axe"
+        },
+        {
+          "id": "d",
+          "text": "L'objet doit être placé exclusivement sur un axe secondaire de la lentille, loin de l'axe principal"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ce sont les conditions de Gauss : le faisceau traverse la lentille près de son centre optique et les rayons sont peu inclinés sur l'axe principal ✓. Un faisceau large ou des rayons très inclinés donnent une image déformée, entourée de lumière parasite, que l'on corrige avec un diaphragme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lentille convergente donne d'un objet très éloigné une image nette sur un écran placé à 16 cm d'elle. Quelle est sa vergence, en δ ?",
+      "answerKey": {
+        "value": 6.25,
+        "tolerance": 0.05,
+        "unit": "δ"
+      },
+      "explanation": "L'image d'un objet très éloigné se forme dans le plan focal image, donc OF' = 16 cm = 0,16 m. La vergence vaut C = 1 / OF' = 1 / 0,16 = 6,25 δ ✓, positive : la lentille est convergente.",
+      "difficulty": 2
+    }
+  ]
+}

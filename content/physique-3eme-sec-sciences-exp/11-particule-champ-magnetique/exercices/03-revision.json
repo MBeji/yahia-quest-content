@@ -1,0 +1,139 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Trajectoires, période, déflexion et masse",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Quelle est la forme de la trajectoire d'une particule chargée dont la vitesse fait un angle aigu avec un champ magnétique uniforme ? Répondre par un seul mot.",
+      "answerKey": {
+        "text": "hélice"
+      },
+      "explanation": "Un faisceau incliné d'un angle aigu sur le champ n'est ni rectiligne, ni circulaire : il avance le long des lignes de champ tout en tournant autour d'elles, ce que l'ampoule à vapeur de mercure rend visible. Seul le cas perpendiculaire est étudié quantitativement.",
+      "difficulty": 1,
+      "acceptedAnswers": ["hélice circulaire", "une hélice"]
+    },
+    {
+      "prompt": "Une particule chargée décrit un cercle dans un champ uniforme. On double sa vitesse, les autres grandeurs restant inchangées et la vitesse restant perpendiculaire au champ. Que deviennent le rayon R et la période T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R double et T double",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "R double et T inchangée"
+        },
+        {
+          "id": "c",
+          "text": "R double et T divisée par 2",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "d",
+          "text": "R inchangé et T divisée par 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "R = m v₀ / (|q| B) est proportionnel à v₀, donc R double ✓. T = 2π m / (|q| B) ne contient pas v₀ : elle reste la même, la particule va deux fois plus vite sur un cercle deux fois plus grand ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électron décrit un cercle dans le sens inverse des aiguilles d'une montre, dans un champ perpendiculaire à la page, comme sur la figure. Quelle affirmation est correcte ?\n<svg viewBox=\"0 0 300 160\"><title>Trajectoire circulaire d'un électron parcourue dans le sens inverse des aiguilles d'une montre, avec la vitesse au point le plus à droite dirigée vers le haut</title><circle cx=\"150\" cy=\"80\" r=\"55\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.8\"/><line x1=\"205\" y1=\"76\" x2=\"205\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><polygon points=\"205,40 210,50 200,50\" fill=\"#2563eb\"/><circle cx=\"205\" cy=\"80\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"219\" y=\"58\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text><circle cx=\"150\" cy=\"80\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"150\" y=\"98\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">centre</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le champ est sortant ; inversé, il fait tourner l'électron dans le sens horaire"
+        },
+        {
+          "id": "b",
+          "text": "Le champ est sortant ; inversé, il fait tourner l'électron toujours dans le même sens"
+        },
+        {
+          "id": "c",
+          "text": "Le champ est entrant ; inversé, il fait tourner l'électron dans le sens horaire",
+          "misconceptionTag": "phys.lor.pouce-sur-v-charge-negative"
+        },
+        {
+          "id": "d",
+          "text": "Le champ est entrant ; inversé, il fait tourner l'électron toujours dans le même sens",
+          "misconceptionTag": "phys.lor.pouce-sur-v-charge-negative"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au point le plus à droite, la vitesse est vers le haut et la force doit pointer vers le centre, donc vers la gauche. Charge négative : le pouce suit q v⃗, vers le bas ; le majeur vers la gauche impose alors à l'index, donc au champ, de sortir de la page ✓. En inversant le champ, on inverse la force : le centre passe de l'autre côté et le sens de rotation s'inverse ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes qui établissent le rayon de la trajectoire d'une particule chargée dans un champ uniforme, v⃗₀ étant perpendiculaire à B⃗.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On montre que la composante tangentielle de a⃗ est nulle : la vitesse garde la valeur v₀"
+        },
+        {
+          "id": "b",
+          "text": "On néglige le poids devant la force de Lorentz"
+        },
+        {
+          "id": "c",
+          "text": "On isole R = m v₀ / (|q| B), constant : la trajectoire est un cercle"
+        },
+        {
+          "id": "d",
+          "text": "On écrit la deuxième loi de Newton : m a⃗ = F⃗m"
+        },
+        {
+          "id": "e",
+          "text": "On écrit |q| v₀ B = m v₀² / R, avec l'accélération normale a = v₀² / R"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "Le poids est négligé en premier pour que F⃗m soit la seule force de la deuxième loi de Newton. On en déduit a⃗, parallèle à F⃗m, donc sans composante tangentielle : le mouvement est uniforme. Cette uniformité permet d'écrire l'accélération sous sa forme purement normale v₀² / R, ce qui donne enfin R, constant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau d'électrons de vitesse 2,0·10⁷ m/s traverse sur ℓ = 4,0 cm une région de champ magnétique uniforme de 1,0·10⁻⁴ T, perpendiculaire à sa vitesse, puis arrive sur un écran situé à D = 25 cm. Quelle est la déflexion Y, en mm ? On utilise les approximations des petits angles. Données : e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg.",
+      "answerKey": {
+        "value": 8.8,
+        "tolerance": 0.2,
+        "unit": "mm"
+      },
+      "explanation": "Y = e ℓ D B / (m v₀) = 1,6·10⁻¹⁹ × 4,0·10⁻² × 0,25 × 1,0·10⁻⁴ / (9,1·10⁻³¹ × 2,0·10⁷) = 8,8·10⁻³ m, soit 8,8 mm ✓. On vérifie α = ℓ / R = 3,5·10⁻² rad, soit 2,0°, bien inférieur à 10°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un spectrographe de masse, des ions de charge e sont accélérés sous 500 V, puis décrivent un demi-cercle dans un champ de 0,10 T ; leur tache est à 16 cm de la fenêtre d'entrée. Quelle est leur masse ? Donnée : e = 1,6·10⁻¹⁹ C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,1·10⁻²⁷ kg"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻²⁶ kg"
+        },
+        {
+          "id": "c",
+          "text": "2,0·10⁻²⁶ kg"
+        },
+        {
+          "id": "d",
+          "text": "4,1·10⁻²⁶ kg",
+          "misconceptionTag": "phys.lor.distance-tache-prise-pour-rayon"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La tache est à un diamètre de l'entrée : R = 8,0 cm. Alors m = e B² R² / (2 U) = 1,6·10⁻¹⁹ × 0,10² × 0,080² / (2 × 500) = 1,0·10⁻²⁶ kg ✓. Prendre 16 cm pour le rayon multiplie la masse par quatre, soit 4,1·10⁻²⁶ kg.",
+      "difficulty": 2
+    }
+  ]
+}

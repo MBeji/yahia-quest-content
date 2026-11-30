@@ -1,0 +1,104 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Problèmes à plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Trois particules de même vitesse et de même valeur absolue de charge entrent en O dans un champ perpendiculaire à la page, comme sur la figure. La particule 1 est positive. Quelle proposition est correcte ?\n<svg viewBox=\"0 0 340 216\"><title>Trois traces circulaires partant du même point O avec la même vitesse vers le haut : les traces 1 et 2 s'incurvent vers la droite, la trace 3 vers la gauche, avec des rayons croissants 1, 2, 3</title><circle cx=\"170\" cy=\"196\" r=\"4.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"170\" y=\"214\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><path d=\"M170 196 A30 30 0 0 1 210.3 167.8\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.8\"/><text x=\"224.3\" y=\"163.8\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><path d=\"M170 196 A52 52 0 0 1 239.8 147.1\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.8\"/><text x=\"253.8\" y=\"143.1\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><path d=\"M170 196 A80 80 0 0 0 62.6 120.8\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.8\"/><text x=\"48.6\" y=\"116.8\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"170\" y1=\"196\" x2=\"170\" y2=\"179\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"170,170 174.5,179 165.5,179\" fill=\"#2563eb\"/><text x=\"182\" y=\"182\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 est positive, 3 est négative, et m₁ < m₂ < m₃"
+        },
+        {
+          "id": "b",
+          "text": "2 est négative, 3 est positive, et m₁ < m₂ < m₃"
+        },
+        {
+          "id": "c",
+          "text": "2 est positive, 3 est négative, et m₁ > m₂ > m₃"
+        },
+        {
+          "id": "d",
+          "text": "2 et 3 sont positives, et m₁ < m₂ < m₃"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les traces 1 et 2 s'incurvent du même côté : même signe, donc 2 est positive ; la trace 3 s'incurve de l'autre côté : 3 est négative. À v, |q| et B fixés, R = m v / (|q| B) est proportionnel à m : la trace de plus grand rayon est celle de la plus grande masse, donc m₁ < m₂ < m₃ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des ions ⁶⁸Zn²⁺ (masse 113,56·10⁻²⁷ kg) et ⁷⁰Zn²⁺ (masse 116,90·10⁻²⁷ kg), accélérés sous la même tension, décrivent des demi-cercles dans le même champ magnétique. Les premiers frappent la plaque à 20,0 cm de la fenêtre d'entrée. À quelle distance de la fenêtre frappent les seconds, en cm ?",
+      "answerKey": {
+        "value": 20.3,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "À q, U et B fixés, R est proportionnel à √m, et la distance à la fenêtre (un diamètre) l'est aussi : d₂ = d₁ √(m₂ / m₁) = 20,0 × √(116,90 / 113,56) = 20,0 × 1,0146 = 20,3 cm ✓. Les deux taches sont proches, car les masses diffèrent de moins de 3 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des ions ⁶⁸Zn²⁺ (masse 113,56·10⁻²⁷ kg) décrivent un cercle de rayon 10,0 cm dans un champ uniforme, avec une vitesse v₀. Un ion X de charge de valeur absolue e, lancé avec la même vitesse dans le même champ, décrit un cercle de rayon 5,59 cm. Quel est son nombre de masse ? Donnée : masse d'un nucléon 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 19,
+        "tolerance": 0.5,
+        "unit": "nucléons"
+      },
+      "explanation": "R = m v₀ / (|q| B) : à v₀ et B fixés, R est proportionnel à m / |q|. Donc m_X / e = (5,59 / 10,0) × m_Zn / 2e, soit m_X = 0,559 × 0,5 × 113,56·10⁻²⁷ = 3,17·10⁻²⁶ kg. Alors A = 3,17·10⁻²⁶ / 1,67·10⁻²⁷ = 19,0 ✓ : c'est le fluor 19. Oublier que le zinc porte la charge 2e doublerait la masse trouvée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une particule chargée, de vitesse 2,0·10⁷ m/s, décrit un cercle de rayon 42 cm dans un champ magnétique uniforme. Elle traverse une plaque qui la ralentit, sans changer sa charge ni sa masse ; dans le même champ, elle décrit ensuite un cercle de rayon 14 cm. Quelle est sa vitesse après la plaque, en 10⁶ m/s ?",
+      "answerKey": {
+        "value": 6.7,
+        "tolerance": 0.1,
+        "unit": "10⁶ m/s"
+      },
+      "explanation": "R = m v / (|q| B) : avec m, |q| et B inchangés, R est proportionnel à v. Donc v₂ = v₁ × R₂ / R₁ = 2,0·10⁷ × 14 / 42 = 6,7·10⁶ m/s ✓. Les deux rayons peuvent rester en centimètres, puisqu'on ne garde que leur rapport.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un tube, la déflexion magnétique d'un faisceau d'électrons vaut Y₀ = 2,0 cm. On double l'intensité du courant dans les bobines de déflexion et on quadruple la tension accélératrice du canon, les électrons partant du repos. Les angles restent petits. Que devient la déflexion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0 cm",
+          "misconceptionTag": "phys.chel.vitesse-proportionnelle-a-u"
+        },
+        {
+          "id": "b",
+          "text": "2,0 cm"
+        },
+        {
+          "id": "c",
+          "text": "4,0 cm"
+        },
+        {
+          "id": "d",
+          "text": "8,0 cm",
+          "misconceptionTag": "phys.lor.deflexion-augmente-avec-vitesse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Y = e ℓ D B / (m v₀) : B double avec l'intensité. La vitesse de sortie du canon est proportionnelle à √U, donc quadrupler U double v₀. Alors Y est multipliée par 2 / 2 = 1 et reste égale à 2,0 cm ✓. Supposer v₀ multipliée par 4 donne 1,0 cm ; faire croître Y avec la vitesse donne 8,0 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des ions ²⁴Mg⁺ et ²⁶Mg⁺ (masses 4,01·10⁻²⁶ kg et 4,34·10⁻²⁶ kg, charge e), partis du repos, sont accélérés sous 2,0 kV, puis décrivent un demi-cercle dans un champ uniforme de 0,25 T. Quel est l'écart entre les deux taches sur la plaque, en mm ? Donnée : e = 1,6·10⁻¹⁹ C.",
+      "answerKey": {
+        "value": 10.2,
+        "tolerance": 0.2,
+        "unit": "mm"
+      },
+      "explanation": "Pour chaque ion, R = (1 / B) √(2 U m / e). Pour le premier : R₁ = 4 × √(2 × 2,0·10³ × 4,01·10⁻²⁶ / 1,6·10⁻¹⁹) = 12,67 cm ; pour le second : R₂ = 4 × √(2 × 2,0·10³ × 4,34·10⁻²⁶ / 1,6·10⁻¹⁹) = 13,18 cm. Chaque tache est à un diamètre de la fenêtre : l'écart vaut 2 (R₂ − R₁) = 2 × 0,51 = 1,02 cm, soit 10,2 mm ✓. Prendre R₂ − R₁ au lieu de 2 (R₂ − R₁) donnerait la moitié.",
+      "difficulty": 3
+    }
+  ]
+}

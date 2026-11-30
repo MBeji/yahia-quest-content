@@ -100,7 +100,8 @@ F⃗m est perpendiculaire à v⃗ et à B⃗ ; la main droite donne son sens ave
 
 ## 📏 La valeur de la force de Lorentz
 
-La direction et le sens sont connus. Reste à savoir si la force est grande : un électron de vitesse 2,0·10⁵ m/s traverse un champ de 0,10 T perpendiculaire à sa vitesse (valeurs d'illustration). Cette force est-elle assez grande pour faire dévier la particule, et le poids de l'électron peut-il être négligé devant elle ?
+La direction et le sens sont connus. Reste à savoir si la force est grande : un électron de vitesse 2,0·10⁵ m/s traverse un champ de 0,10 T perpendiculaire à sa vitesse (valeurs d'illustration).
+Cette force est-elle assez grande pour faire dévier la particule, et le poids de l'électron peut-il être négligé devant elle ?
 
 ::: definition
 **Valeur de la force de Lorentz** — Pour une particule de charge q animée de la vitesse v⃗ dans un champ B⃗, avec θ l'angle non orienté entre v⃗ et B⃗ :
@@ -267,10 +268,10 @@ La période se mesure en secondes (s).
 :::
 
 | v₀ (m/s) | R = m v₀ / (e B) (m) | T = 2π R / v₀ (s) |
-| --- | --- | --- |
-| 7,5·10³ | 1,96 | 1,64·10⁻³ |
-| 1,5·10⁴ | 3,91 | 1,64·10⁻³ |
-| 3,0·10⁴ | 7,83 | 1,64·10⁻³ |
+| -------- | -------------------- | ----------------- |
+| 7,5·10³  | 1,96                 | 1,64·10⁻³         |
+| 1,5·10⁴  | 3,91                 | 1,64·10⁻³         |
+| 3,0·10⁴  | 7,83                 | 1,64·10⁻³         |
 
 Valeurs d'illustration : proton de masse 1,67·10⁻²⁷ kg dans un champ de 4,0·10⁻⁵ T. Dans le tableau, quand v₀ double, R double, et T ne change pas.
 

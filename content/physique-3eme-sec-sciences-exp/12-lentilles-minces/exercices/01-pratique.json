@@ -1,0 +1,130 @@
+{
+  "title": "⭐ Exercice : Nature des lentilles, foyers, images et conjugaison",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quels profils représentent des lentilles convergentes ?\n<svg viewBox=\"0 0 340 150\"><title>Trois profils de lentilles numérotés 1, 2 et 3</title><path d=\"M60,20 C84,44.0 84,76.0 60,100 C36,76.0 36,44.0 60,20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.14\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M150,20 L190,20 C173,44 173,76 190,100 L150,100 Z\" fill=\"#b91c1c\" fill-opacity=\"0.10\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M287,20 C253,42 253,78 287,100 C279,76 279,44 287,20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.14\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"130\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"275\" y=\"130\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le profil 1"
+        },
+        {
+          "id": "b",
+          "text": "Le profil 2"
+        },
+        {
+          "id": "c",
+          "text": "Le profil 3"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Les profils 1 (biconvexe) et 3 (ménisque convergent) sont plus épais au centre que sur le bord : ce sont des lentilles à bords minces, donc convergentes ✓. Le profil 2 (plan concave) est plus mince au centre que sur le bord : à bords épais, il représente une lentille divergente.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un opticien annonce une lentille de +8,0 dioptries. À quelle distance de la lentille un faisceau parallèle à l'axe est-il focalisé, en cm ?",
+      "answerKey": {
+        "value": 12.5,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "La vergence vaut C = 1 / OF', donc OF' = 1 / C = 1 / 8,0 = 0,125 m = 12,5 cm ✓. La vergence est positive : la lentille est convergente, et la distance focale est la valeur absolue de OF'.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un faisceau de lumière parallèle à l'axe principal traverse une lentille convergente et se resserre en un point de l'axe. Comment appelle-t-on ce point ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le foyer principal objet F"
+        },
+        {
+          "id": "b",
+          "text": "Le centre optique O"
+        },
+        {
+          "id": "c",
+          "text": "Le foyer principal image F'"
+        },
+        {
+          "id": "d",
+          "text": "Un foyer secondaire du plan focal objet"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le point où converge un faisceau parallèle à l'axe principal est le foyer principal image F' ✓. Le foyer principal objet F est son symétrique par rapport à la lentille : un faisceau issu de F ressort parallèle à l'axe. Le centre optique O est le point où les rayons ne sont pas déviés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On observe un petit objet avec une loupe, lentille convergente de distance focale 8 cm, en le plaçant à 5 cm d'elle. L'image est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "une image réelle, renversée, agrandie",
+          "misconceptionTag": "phys.lent.convergente-image-toujours-reelle"
+        },
+        {
+          "id": "b",
+          "text": "une image virtuelle, droite, agrandie"
+        },
+        {
+          "id": "c",
+          "text": "une image réelle, renversée, réduite",
+          "misconceptionTag": "phys.lent.convergente-image-toujours-reelle"
+        },
+        {
+          "id": "d",
+          "text": "une image virtuelle, renversée, réduite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'objet est entre le centre optique et le foyer objet (5 cm < f = 8 cm). Les rayons émergents divergent : leurs prolongements se coupent, et l'image est virtuelle, droite et plus grande que l'objet ✓ (effet de loupe). Les images réelles renversées correspondent à un objet situé au-delà du foyer.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lentille convergente de distance focale 12 cm forme une image réelle à 30 cm de son centre. À quelle distance devant la lentille, en cm, est placé l'objet ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "On pose OA' = +30 cm (image réelle) et OF' = +12 cm : 1 / OA = 1 / OA' − 1 / OF' = 1 / 30 − 1 / 12 = (2 − 5) / 60 = −3 / 60, donc OA = −20 cm ✓. Le signe négatif indique un objet réel avant la lentille, à 20 cm d'elle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lentille forme une image réelle à 60 cm de son centre d'un objet réel situé à 15 cm devant elle. Quel est le grandissement γ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4"
+        },
+        {
+          "id": "b",
+          "text": "−0,25",
+          "misconceptionTag": "phys.lent.grandissement-inverse"
+        },
+        {
+          "id": "c",
+          "text": "0,25"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec OA' = +60 cm (image réelle) et OA = −15 cm (objet réel), γ = OA' / OA = 60 / (−15) = −4 ✓ : l'image est renversée et quatre fois plus grande. Écrire OA / OA' donnerait −0,25, l'inverse du grandissement.",
+      "difficulty": 2
+    }
+  ]
+}

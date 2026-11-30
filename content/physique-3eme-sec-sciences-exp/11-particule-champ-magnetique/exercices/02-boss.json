@@ -1,0 +1,126 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Sens, valeur, rayon et masse",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un électron arrive vers la droite de la page dans un champ magnétique dirigé vers le haut de la page, comme sur la figure. Quelle est la direction de la force de Lorentz ?\n<svg viewBox=\"0 0 300 150\"><title>Électron avec vitesse vers la droite dans un champ magnétique dirigé vers le haut</title><rect x=\"10\" y=\"10\" width=\"280\" height=\"130\" fill=\"#ecfdf5\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"40\" y1=\"125\" x2=\"40\" y2=\"35\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"40,28 43.5,35 36.5,35\" fill=\"#0f6e56\"/><line x1=\"90\" y1=\"125\" x2=\"90\" y2=\"35\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"90,28 93.5,35 86.5,35\" fill=\"#0f6e56\"/><line x1=\"210\" y1=\"125\" x2=\"210\" y2=\"35\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"210,28 213.5,35 206.5,35\" fill=\"#0f6e56\"/><line x1=\"260\" y1=\"125\" x2=\"260\" y2=\"35\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"260,28 263.5,35 256.5,35\" fill=\"#0f6e56\"/><text x=\"24\" y=\"30\" text-anchor=\"start\" fill=\"#0f6e56\" font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><line x1=\"150\" y1=\"75\" x2=\"202\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><polygon points=\"212,75 202,80 202,70\" fill=\"#2563eb\"/><text x=\"194\" y=\"65\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text><circle cx=\"150\" cy=\"75\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perpendiculaire à la page, vers le lecteur",
+          "misconceptionTag": "phys.lor.pouce-sur-v-charge-negative"
+        },
+        {
+          "id": "b",
+          "text": "Perpendiculaire à la page, vers l'intérieur"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut de la page, comme le champ",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        },
+        {
+          "id": "d",
+          "text": "Vers la droite de la page, comme la vitesse",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force est perpendiculaire au plan de la page, qui contient v⃗ et B⃗. Charge négative : le pouce suit q v⃗, vers la gauche ; l'index suit B⃗, vers le haut ; le majeur pointe vers l'intérieur de la page ✓. Un proton, lui, serait poussé vers le lecteur : le piège est d'oublier le signe de la charge.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un proton se déplace à 4,0·10⁶ m/s dans un champ magnétique de 0,50 T ; sa vitesse fait un angle de 30° avec le champ. Quelle est la valeur de la force de Lorentz, en 10⁻¹³ N ? Donnée : e = 1,6·10⁻¹⁹ C.",
+      "answerKey": {
+        "value": 1.6,
+        "tolerance": 0.05,
+        "unit": "10⁻¹³ N"
+      },
+      "explanation": "F = |q| v B sin θ = 1,6·10⁻¹⁹ × 4,0·10⁶ × 0,50 × sin 30° = 1,6·10⁻¹⁹ × 4,0·10⁶ × 0,50 × 0,5 = 1,6·10⁻¹³ N ✓. Oublier sin 30° donne le double, valeur valable seulement pour une vitesse perpendiculaire au champ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ion, de vitesse 7,2·10⁵ m/s perpendiculaire à un champ uniforme de 0,10 T, décrit un cercle de rayon 8,0 cm. Quel est le rapport |q| / m de sa charge à sa masse, en 10⁷ C/kg ?",
+      "answerKey": {
+        "value": 9.0,
+        "tolerance": 0.1,
+        "unit": "10⁷ C/kg"
+      },
+      "explanation": "On isole |q| / m dans R = m v₀ / (|q| B) : |q| / m = v₀ / (R B) = 7,2·10⁵ / (8,0·10⁻² × 0,10) = 9,0·10⁷ C/kg ✓. Il faut convertir 8,0 cm en 8,0·10⁻² m avant de calculer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un proton et un noyau d'hélium ⁴₂He²⁺ (charge 2e, masse quatre fois celle du proton) entrent avec la même vitesse, perpendiculairement à un même champ uniforme. Quel est le rapport R_α / R_p de leurs rayons ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4",
+          "misconceptionTag": "phys.lor.rayon-charge-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "R = m v₀ / (|q| B) : à v₀ et B fixés, R est proportionnel à m / |q|. Pour le noyau d'hélium, m / |q| = 4m_p / 2e, soit deux fois celui du proton : R_α / R_p = 2 ✓. Le rapport 4 oublie que la charge est doublée.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une particule chargée entre avec une vitesse v⃗₀ perpendiculaire à un champ magnétique uniforme, son poids étant négligeable. Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa trajectoire reste dans un plan perpendiculaire au champ"
+        },
+        {
+          "id": "b",
+          "text": "La valeur de sa vitesse reste égale à v₀"
+        },
+        {
+          "id": "c",
+          "text": "La force de Lorentz est perpendiculaire à la vitesse à chaque instant"
+        },
+        {
+          "id": "d",
+          "text": "L'accélération de la particule est dirigée selon sa vitesse"
+        },
+        {
+          "id": "e",
+          "text": "Le rayon de courbure augmente au cours du mouvement"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Pour v⃗₀ ⟂ B⃗, le mouvement est plan, dans le plan perpendiculaire à B⃗ ✓, uniforme, donc v = v₀ ✓, et la force de Lorentz est perpendiculaire à v⃗ à chaque instant ✓. L'accélération n'a qu'une composante normale, donc elle n'est pas portée par la vitesse ; et le rayon R = m v₀ / (|q| B) est constant.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un proton part du repos et traverse une zone où une tension de 2,0 kV l'accélère. Il pénètre ensuite, perpendiculairement aux lignes de champ, dans un champ de 0,10 T. Calculer le rayon de son cercle, en cm. Données : e = 1,6·10⁻¹⁹ C ; m = 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 6.5,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "Le théorème de l'énergie cinétique donne ½ m v² = e U, donc v = √(2 e U / m) = √(2 × 1,6·10⁻¹⁹ × 2,0·10³ / 1,67·10⁻²⁷) = 6,2·10⁵ m/s. Puis R = m v / (e B) = 1,67·10⁻²⁷ × 6,2·10⁵ / (1,6·10⁻¹⁹ × 0,10) = 6,5·10⁻² m, soit 6,5 cm ✓.",
+      "difficulty": 3
+    }
+  ]
+}
