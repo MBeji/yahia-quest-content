@@ -1,0 +1,150 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien du réactif limitant",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Pour 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O, on part de nᵢ(Al) = 2,2·10⁻² mol et nᵢ(H₃O⁺) = 6,0·10⁻³ mol. Quelle est la quantité de H₃O⁺ quand l'avancement vaut x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0·10⁻³ − 6x"
+        },
+        {
+          "id": "b",
+          "text": "6,0·10⁻³ − 3x"
+        },
+        {
+          "id": "c",
+          "text": "6,0·10⁻³ − x",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁻³ + 6x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient de H₃O⁺ est 6 : chaque fois que la réaction marche, 6 ions H₃O⁺ disparaissent, donc n(H₃O⁺) = 6,0·10⁻³ − 6x ✓. Écrire − x oublie le coefficient ; − 3x emprunte celui du dihydrogène, et + 6x donnerait au réactif le signe d'un produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une réaction a pour équation 2 A + B → 3 C. Au départ nᵢ(A) = 0,50 mol ; à la date t, il reste n(A) = 0,30 mol. Quelle quantité de C s'est formée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 mol",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "0,20 mol",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "0,30 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,60 mol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x = (nᵢ(A) − n(A)) / 2 = (0,50 − 0,30) / 2 = 0,10 mol, puis n(C) = 3x = 0,30 mol ✓. La valeur 0,10 mol confond n(C) avec x, 0,20 mol reprend la quantité de A disparue, et 0,60 mol multiplie par 3 cette quantité de A sans diviser d'abord par 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On met en présence 2,7 g d'aluminium et 2,88 L de dichlore (V_M = 24 L·mol⁻¹) selon 2 Al + 3 Cl₂ → 2 AlCl₃, la transformation étant supposée totale. Quelle masse de chlorure d'aluminium se forme, en g ? M(Al) = 27 g·mol⁻¹ ; M(AlCl₃) = 133,5 g·mol⁻¹. Arrondir au dixième.",
+      "answerKey": {
+        "value": 10.7,
+        "tolerance": 0.1,
+        "unit": "g"
+      },
+      "explanation": "nᵢ(Al) = 2,7 / 27 = 0,100 mol et nᵢ(Cl₂) = 2,88 / 24 = 0,120 mol. Al donne x ≤ 0,100 / 2 = 0,050 mol et Cl₂ donne x ≤ 0,120 / 3 = 0,040 mol : x_M = 0,040 mol et le dichlore est limitant, bien qu'il y en ait plus que d'aluminium en mol. Alors n(AlCl₃) = 2x_M = 0,080 mol et m = 0,080 × 133,5 = 10,68 g, soit 10,7 g ✓. Le piège courant part de l'aluminium : 0,100 mol de AlCl₃ donneraient 13,4 g, plus que ce que le dichlore permet.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour 2 Mg + O₂ → 2 MgO, on part de nᵢ(Mg) = 0,30 mol et nᵢ(O₂) = 0,20 mol ; la transformation est totale. Quelle quantité de dioxygène reste à l'état final ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,200 mol"
+        },
+        {
+          "id": "b",
+          "text": "0,150 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,050 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,000 mol",
+          "misconceptionTag": "phys.av.exces-disparu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Mg donne x ≤ 0,30 / 2 = 0,15 mol et O₂ donne x ≤ 0,20 mol : x_M = 0,15 mol, le magnésium est limitant et le dioxygène en excès. Il reste n(O₂) = 0,20 − 0,15 = 0,050 mol ✓. Répondre 0,000 mol suppose que l'excès disparaît aussi ; 0,150 mol est la valeur de x_M, prise pour la quantité de dioxygène restante, et 0,200 mol ignore toute consommation de dioxygène.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout de l'acide méthanoïque HCO₂H dans de l'eau pour obtenir V = 100 mL de solution de concentration C = 1,0·10⁻² mol·L⁻¹ ; son pH est 2,9 (10⁻²·⁹ ≈ 1,26·10⁻³). Quel est le taux d'avancement final de sa réaction avec l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,3·10⁻²",
+          "misconceptionTag": "phys.av.concentration-prise-pour-quantite"
+        },
+        {
+          "id": "b",
+          "text": "0,13"
+        },
+        {
+          "id": "c",
+          "text": "1,3",
+          "misconceptionTag": "phys.av.concentration-prise-pour-quantite"
+        },
+        {
+          "id": "d",
+          "text": "7,9",
+          "misconceptionTag": "phys.av.taux-rapport-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x_f = [H₃O⁺]_f · V = 1,26·10⁻³ × 0,100 = 1,26·10⁻⁴ mol et x_M = C · V = 1,0·10⁻² × 0,100 = 1,0·10⁻³ mol, donc τ_f = 1,26·10⁻⁴ / 1,0·10⁻³ ≈ 0,13 ✓ : la transformation est limitée. Oublier le volume dans x_M ou dans x_f donne 1,3·10⁻² ou 1,3, et 7,9 inverse le rapport ; 1,3 et 7,9 dépassent 1 et sont donc impossibles.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour suivre la formation du diiode dans 2 I⁻ + S₂O₈²⁻ → 2 SO₄²⁻ + I₂, on dose avec V₀ = 0,80 mL de thiosulfate à C₀ = 0,10 mol·L⁻¹, renouvelé à chaque coloration bleue (I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻). La sixième coloration vient d'apparaître. Quel est l'avancement de la réaction à cet instant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻⁵ mol"
+        },
+        {
+          "id": "b",
+          "text": "2,4·10⁻⁴ mol"
+        },
+        {
+          "id": "c",
+          "text": "4,8·10⁻⁴ mol",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2,4·10⁻¹ mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque volume V₀ apporte C₀V₀ = 0,10 × 0,80·10⁻³ = 8,0·10⁻⁵ mol de S₂O₃²⁻, qui consomme la moitié en diiode, soit 4,0·10⁻⁵ mol. Après 6 volumes, n(I₂) = 6 × 4,0·10⁻⁵ = 2,4·10⁻⁴ mol, et x = n(I₂) puisque I₂ a le coefficient 1 ✓. Oublier le facteur ½ donne 4,8·10⁻⁴ mol, ne compter qu'un volume donne 4,0·10⁻⁵ mol, et garder les mL donne 2,4·10⁻¹ mol.",
+      "difficulty": 3
+    }
+  ]
+}

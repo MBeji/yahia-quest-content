@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la mole",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On dispose de 4,2 g de diazote N₂ à 25 °C sous 1,013·10⁵ Pa, où V_M = 24 L·mol⁻¹. Quel volume ce gaz occupe-t-il ? Donnée : M(N) = 14 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10² L"
+        },
+        {
+          "id": "b",
+          "text": "7,2 L"
+        },
+        {
+          "id": "c",
+          "text": "3,6 L"
+        },
+        {
+          "id": "d",
+          "text": "0,15 L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La molécule est N₂ : M(N₂) = 2 × 14 = 28 g·mol⁻¹, donc n = 4,2 / 28 = 0,15 mol, puis V = n · V_M = 0,15 × 24 = 3,6 L ✓. Utiliser 14 g·mol⁻¹, celle de l'atome, donne 7,2 L ; s'arrêter à la quantité de matière donne 0,15, et multiplier la masse par V_M donne 1,0·10² L.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une étiquette de sérum physiologique indique 9,0 g de chlorure de sodium par litre. Quelle est la concentration molaire correspondante ? Donnée : M(NaCl) = 58,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,3·10² mol·L⁻¹",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        },
+        {
+          "id": "b",
+          "text": "6,5 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,15 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,5·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La concentration massique vaut 9,0 g·L⁻¹, donc C = C_m / M = 9,0 / 58,5 ≈ 0,15 mol·L⁻¹ ✓ : 9,0 g de NaCl représentent 0,15 mol. Multiplier par M donne 5,3·10², inverser le quotient donne 6,5, et 1,5·10⁻² vient d'une puissance de dix perdue (9,0 / 585 au lieu de 9,0 / 58,5) ; ces valeurs seraient impossibles pour 9 g dissous dans un litre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel volume d'acétone liquide, de densité 0,79 et de masse molaire 58 g·mol⁻¹, contient 0,50 mol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "46 mL"
+        },
+        {
+          "id": "b",
+          "text": "37 mL"
+        },
+        {
+          "id": "c",
+          "text": "29 mL"
+        },
+        {
+          "id": "d",
+          "text": "23 mL"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "m = n · M = 0,50 × 58 = 29 g, puis V = m / ρ = 29 / 790 ≈ 3,7·10⁻² L, soit 37 mL ✓. Prendre 1 g par mL, comme pour l'eau, donne 29 mL ; multiplier par d au lieu de diviser donne 23 mL, et diviser une seconde fois par d donne 46 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une ampoule contient 20,0 mL d'une solution de chlorure de potassium. Son contenu est dilué 200 fois, et la solution diluée donne G = 1,86 mS, dans le domaine d'une gamme étalon mesurée dans les mêmes conditions (de 0,60 mS à 3,00 mS). Cette gamme suit la droite G = 1,20·10³ × C, avec G en mS et C en mol·L⁻¹. Quelle masse de chlorure de potassium, en g, l'ampoule contient-elle ? Donnée : M(KCl) = 74,6 g·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 0.46,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "C_d = G / 1,20·10³ = 1,86 / 1 200 = 1,55·10⁻³ mol·L⁻¹ pour la solution diluée. Dilution 200 fois : C = 200 × 1,55·10⁻³ = 0,310 mol·L⁻¹ pour le contenu de l'ampoule. Ensuite n = C · V = 0,310 × 0,0200 = 6,20·10⁻³ mol et m = n · M = 6,20·10⁻³ × 74,6 ≈ 0,46 g ✓. Oublier de multiplier par 200 donnerait 2,3·10⁻³ g, bien trop peu pour une ampoule destinée à compenser une carence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève dose une solution de chlorure de sodium. Il la dilue 20 fois et mesure G = 0,80 mS. La gamme étalon est la droite G = 100 × C (G en mS, C en mol·L⁻¹), mesurée de 0,10 mS à 1,0 mS. Il écrit : « G est dans la gamme. C_d = 0,80 / 100 = 8,0·10⁻³ mol·L⁻¹. Donc C = 8,0·10⁻³ / 20 = 4,0·10⁻⁴ mol·L⁻¹. » Où est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il divise par 20 alors qu'il faut multiplier par 20 pour revenir à l'origine"
+        },
+        {
+          "id": "b",
+          "text": "Il lit la droite d'étalonnage en dehors du domaine couvert par sa gamme étalon"
+        },
+        {
+          "id": "c",
+          "text": "Il calcule G / 100 alors qu'il faut multiplier G par 100 pour obtenir C_d"
+        },
+        {
+          "id": "d",
+          "text": "Il aurait dû mesurer la conductance de la solution inconnue avant de la diluer"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La solution diluée est vingt fois moins concentrée que la solution d'origine : C = 20 × C_d = 20 × 8,0·10⁻³ = 0,16 mol·L⁻¹, non 4,0·10⁻⁴ ✓. Les autres étapes sont justes : G = 0,80 mS est dans la gamme de 0,10 à 1,0 mS, et C_d = G / 100 = 8,0·10⁻³ mol·L⁻¹ puisque G = 100 × C. Ici la réponse attendue est l'étape fausse du raisonnement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un comprimé effervescent est jeté dans un bécher d'eau posé sur une balance, qui indique 164,87 g. À la fin de l'effervescence, elle indique 164,17 g : tout le dioxyde de carbone formé s'est échappé. À 25 °C, V_M = 24 L·mol⁻¹ ; on donne M(CO₂) = 44 g·mol⁻¹. Quel volume de dioxyde de carbone s'est dégagé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,9·10⁻² L"
+        },
+        {
+          "id": "b",
+          "text": "0,38 L"
+        },
+        {
+          "id": "c",
+          "text": "1,4 L"
+        },
+        {
+          "id": "d",
+          "text": "17 L"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La perte de masse est celle du gaz dégagé : m = 164,87 − 164,17 = 0,70 g. Alors n = m / M = 0,70 / 44 ≈ 1,6·10⁻² mol et V = n · V_M = 1,6·10⁻² × 24 ≈ 0,38 L ✓. Utiliser 12 g·mol⁻¹, celle du carbone seul, donne 1,4 L ; multiplier la masse par V_M donne 17 L, et diviser m par V_M donne 2,9·10⁻² L.",
+      "difficulty": 3
+    }
+  ]
+}

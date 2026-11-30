@@ -1,0 +1,127 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'alchimiste du taux d'avancement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans une transformation limitée, l'avancement final dépasse l'avancement maximal",
+          "misconceptionTag": "phys.av.taux-rapport-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Si le réactif limitant disparaît entièrement, l'avancement final est égal à x_M"
+        },
+        {
+          "id": "c",
+          "text": "À la fin d'une transformation totale, le réactif en excès a lui aussi disparu",
+          "misconceptionTag": "phys.av.exces-disparu"
+        },
+        {
+          "id": "d",
+          "text": "Le taux d'avancement final d'une transformation limitée s'exprime en mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si le réactif limitant disparaît entièrement, le système a atteint x_M : x_f = x_M et τ_f = 1 ✓. Dans une transformation limitée, x_f reste inférieur à x_M, jamais supérieur. Le réactif en excès subsiste en quantité nᵢ − a · x_M, même pour une transformation totale, et τ_f, quotient de deux avancements, n'a pas d'unité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour HF + C₂O₄²⁻ ⇄ F⁻ + HC₂O₄⁻, on mélange 2,0·10⁻² mol de HF et 2,0·10⁻² mol de C₂O₄²⁻ ; le taux d'avancement final est 0,76. Quelle quantité de HF reste à l'état final, en mmol ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 4.8,
+        "tolerance": 0.1,
+        "unit": "mmol"
+      },
+      "explanation": "Les deux réactifs ont le coefficient 1 et la même quantité : x_M = 2,0·10⁻² mol. Alors x_f = τ_f · x_M = 0,76 × 2,0·10⁻² = 1,52·10⁻² mol et n(HF) = 2,0·10⁻² − 1,52·10⁻² = 4,8·10⁻³ mol, soit 4,8 mmol ✓. Le piège courant donne 15,2 mmol, la quantité de produit formée, et non celle de réactif restant.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un milieu acide où les ions H₃O⁺ sont en excès, H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O. On part de 18,0 mmol de H₂O₂ et de 24,0 mmol de I⁻ ; à l'état final, quand le système n'évolue plus, il reste 6,0 mmol de H₂O₂. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion iodure est le réactif limitant"
+        },
+        {
+          "id": "b",
+          "text": "L'avancement maximal est x_M = 12,0 mmol"
+        },
+        {
+          "id": "c",
+          "text": "L'avancement final est x_f = 6,0 mmol"
+        },
+        {
+          "id": "d",
+          "text": "La transformation est totale"
+        },
+        {
+          "id": "e",
+          "text": "Il reste du peroxyde d'hydrogène, donc la transformation est limitée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "I⁻ donne x ≤ 24,0 / 2 = 12,0 mmol et H₂O₂ donne x ≤ 18,0 mmol : I⁻ est limitant et x_M = 12,0 mmol ✓. L'avancement final se déduit de la perte de H₂O₂ : x_f = 18,0 − 6,0 = 12,0 mmol, et non 6,0 mmol. Comme x_f = x_M, τ_f = 1 et la transformation est totale ✓ : le peroxyde d'hydrogène restant est l'excès, qui subsiste même dans une transformation totale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O, avec nᵢ(Al) = 2,2·10⁻² mol et nᵢ(H₃O⁺) = 6,0·10⁻³ mol, un élève écrit : « Al : 2,2·10⁻² − 2x ≥ 0, donc x ≤ 1,1·10⁻². H₃O⁺ : 6,0·10⁻³ − 6x ≥ 0, donc x ≤ 1,0·10⁻³. Les deux inégalités doivent être vérifiées, donc x_M = 1,1·10⁻² mol. » Où est l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne divise pas les quantités initiales par le coefficient de H₂, qui vaut 3"
+        },
+        {
+          "id": "b",
+          "text": "Il oublie que l'eau, solvant, doit figurer comme réactif dans le tableau"
+        },
+        {
+          "id": "c",
+          "text": "Il aurait dû retenir le réactif dont la quantité initiale est la plus grande"
+        },
+        {
+          "id": "d",
+          "text": "Il retient la plus grande des deux valeurs de x, au lieu de la plus petite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux inégalités doivent être vérifiées ensemble, donc x_M est la plus petite valeur, 1,0·10⁻³ mol ✓ : avec x = 1,1·10⁻², la quantité de H₃O⁺ vaudrait 6,0·10⁻³ − 6 × 1,1·10⁻² < 0, impossible. Ses inégalités sont justes, avec les bons coefficients ; l'eau, solvant, ne figure pas dans le tableau. Le réactif limitant, H₃O⁺, est ici celui qui donne la plus petite valeur, non la plus grande quantité.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une solution d'ammoniac de concentration C = 1,0·10⁻² mol·L⁻¹ a un pH égal à 10,6. L'ammoniac réagit avec l'eau selon NH₃ + H₂O ⇄ NH₄⁺ + OH⁻. Sachant qu'à 25 °C [H₃O⁺] · [OH⁻] = 1,0·10⁻¹⁴ et que 10⁻³·⁴ ≈ 3,98·10⁻⁴, calculer le taux d'avancement final, arrondi au millième.",
+      "answerKey": {
+        "value": 0.04,
+        "tolerance": 0.001
+      },
+      "explanation": "[H₃O⁺] = 10⁻¹⁰·⁶ mol·L⁻¹, donc [OH⁻] = 10⁻¹⁴ / 10⁻¹⁰·⁶ = 10⁻³·⁴ ≈ 3,98·10⁻⁴ mol·L⁻¹. Pour un volume V de solution, x_f = [OH⁻] · V et x_M = C · V, car l'ammoniac est le réactif limitant et l'eau, solvant, est en excès. Alors τ_f = [OH⁻] / C = 3,98·10⁻⁴ / 1,0·10⁻² ≈ 0,04, soit 0,040 au millième ✓ : le volume se simplifie, la transformation est limitée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On fait réagir 3,3 g d'acide salicylique C₇H₆O₃ (M = 138 g·mol⁻¹) et 7,0 mL d'anhydride éthanoïque C₄H₆O₃ (M = 102 g·mol⁻¹ ; masse volumique 1,08 g·mL⁻¹) selon C₇H₆O₃ + C₄H₆O₃ → C₉H₈O₄ + C₂H₄O₂, la transformation étant supposée totale. Quelle masse maximale d'aspirine C₉H₈O₄ (M = 180 g·mol⁻¹) obtient-on, en g ? Arrondir au centième.",
+      "answerKey": {
+        "value": 4.3,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "nᵢ(acide salicylique) = 3,3 / 138 = 2,39·10⁻² mol et nᵢ(anhydride) = 1,08 × 7,0 / 102 = 7,41·10⁻² mol. Les coefficients valent tous 1 : l'acide salicylique, limitant, donne x_M = 2,39·10⁻² mol, soit n(aspirine) = 2,39·10⁻² mol et m = 2,39·10⁻² × 180 ≈ 4,3 g, soit 4,30 g au centième ✓. Partir de l'anhydride, en excès, donnerait 13,3 g, une masse supérieure à ce que l'acide salicylique permet.",
+      "difficulty": 3
+    }
+  ]
+}

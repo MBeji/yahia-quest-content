@@ -1,0 +1,173 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la burette",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Ranger dans l'ordre les quatre étapes de la détermination précise du volume de soude à l'équivalence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter la soude goutte à goutte jusqu'au virage et noter le volume à l'équivalence"
+        },
+        {
+          "id": "b",
+          "text": "Faire un essai rapide : verser la soude par petites fractions, en agitant, jusqu'au virage"
+        },
+        {
+          "id": "c",
+          "text": "Calculer la moyenne des volumes à l'équivalence des essais précis"
+        },
+        {
+          "id": "d",
+          "text": "Verser d'un coup un volume de soude légèrement inférieur à celui de l'essai rapide"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "L'essai rapide vient d'abord : il situe le virage. On verse ensuite d'un coup un volume légèrement inférieur, car on sait que l'équivalence est au-delà. On termine goutte à goutte jusqu'au virage pour lire le volume à l'équivalence, et ce n'est qu'après plusieurs essais précis que l'on fait leur moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un détergent à la soude est dilué : 10,0 mL sont complétés à 100 mL. On dose 20,0 mL de la solution diluée par de l'acide chlorhydrique à 0,100 mol·L⁻¹ ; l'équivalence est atteinte pour 12,0 mL. Quelle est la concentration en soude du détergent, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,00600",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "b",
+          "text": "0,0600",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "0,600"
+        },
+        {
+          "id": "d",
+          "text": "1,67"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour la solution diluée, C × 20,0 = 0,100 × 12,0, donc C = 0,0600 mol·L⁻¹. Le facteur de dilution est F = 100 / 10,0 = 10, donc le détergent a pour concentration 10 × 0,0600 = 0,600 mol·L⁻¹ ✓. Le piège courant est de s'arrêter à 0,0600, qui décrit la solution diluée ; diviser par 10 donne 0,00600 ; inverser la relation d'équivalence puis multiplier donne 1,67.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'eau oxygénée H₂O₂ est dosée par les ions permanganate en milieu acide (couples O₂/H₂O₂ et MnO₄⁻/Mn²⁺). Quelle est l'équation de dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 MnO₄⁻ + 2 H₂O₂ + 6 H₃O⁺ → 5 Mn²⁺ + 2 O₂ + 14 H₂O",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "MnO₄⁻ + H₂O₂ + 6 H₃O⁺ → Mn²⁺ + O₂ + 14 H₂O",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2 MnO₄⁻ + 5 H₂O₂ + 16 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 24 H₂O"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les demi-équations sont MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O et H₂O₂ + 2 H₂O → O₂ + 2 H₃O⁺ + 2 e⁻. Pour égaliser les électrons on prend 2 de la première et 5 de la seconde : 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O ✓, avec 24 O, 28 H et une charge de +4 de chaque côté. Les autres écritures ne sont pas équilibrées : coefficients 5 et 2 échangés, rapport 1 pour 1 sans égaliser les électrons, ou 16 H₃O⁺ qui ne conservent pas l'hydrogène.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les gaz de combustion de 100 g de fioul, formés uniquement de CO₂, de SO₂ et de vapeur d'eau, sont barbotés dans 500,0 mL d'eau : tout le SO₂ s'y dissout. On dose 10,0 mL de la solution par du permanganate de potassium à 5,00 × 10⁻³ mol·L⁻¹, selon 2 MnO₄⁻ + 5 SO₂ + 6 H₂O → 2 Mn²⁺ + 5 SO₄²⁻ + 4 H₃O⁺ ; l'équivalence est atteinte pour 12,5 mL. Quelle est la teneur massique en soufre du fioul, en % ? Donnée : M(S) = 32 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0050"
+        },
+        {
+          "id": "b",
+          "text": "0,040",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "c",
+          "text": "0,10",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "0,25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(MnO₄⁻) = 5,00 × 10⁻³ × 12,5 × 10⁻³ = 6,25 × 10⁻⁵ mol, donc n(SO₂) = 5/2 × 6,25 × 10⁻⁵ = 1,56 × 10⁻⁴ mol dans 10,0 mL. Les 500,0 mL en contiennent 50 fois plus : 7,81 × 10⁻³ mol, soit m(S) = 7,81 × 10⁻³ × 32 = 0,25 g pour 100 g de fioul : 0,25 % ✓. Sans le coefficient 5/2 on trouve 0,10 ; avec 2/5 on trouve 0,040 ; en oubliant les 500,0 mL on trouve 0,0050.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout une masse m de sel de Mohr dans de l'eau pour obtenir 500 mL de solution (S) d'ions Fe²⁺. On dose 10,0 mL de (S) acidifiés par du permanganate de potassium à 0,0120 mol·L⁻¹ ; l'équivalence est atteinte pour 12,5 mL. Quelle masse de sel de Mohr a été dissoute, en g ? Donnée : M(sel de Mohr) = 392 g·mol⁻¹, une unité de sel donnant un ion Fe²⁺.",
+      "options": [
+        {
+          "id": "a",
+          "text": "14,7"
+        },
+        {
+          "id": "b",
+          "text": "2,94",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,588",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "0,294"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(MnO₄⁻) = 0,0120 × 12,5 × 10⁻³ = 1,50 × 10⁻⁴ mol, donc n(Fe²⁺) = 5 × 1,50 × 10⁻⁴ = 7,50 × 10⁻⁴ mol dans 10,0 mL, soit C = 7,50 × 10⁻² mol·L⁻¹. Les 500 mL contiennent 7,50 × 10⁻² × 0,500 = 3,75 × 10⁻² mol, soit m = 3,75 × 10⁻² × 392 = 14,7 g ✓. Sans le coefficient 5 on trouve 2,94 g ; avec 1/5 on trouve 0,588 g ; en ne comptant que les 10,0 mL on trouve 0,294 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On fait réagir 2,00 g d'huile avec 8,00 × 10⁻³ mol de diiode, introduit en excès. Le diiode restant est dosé par du thiosulfate de sodium à 0,200 mol·L⁻¹ ; l'équivalence est atteinte pour 36,0 mL. Quel est l'indice d'iode de l'huile, en g de diiode fixés pour 100 g d'huile ? Donnée : M(I₂) = 254 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,559",
+          "misconceptionTag": "phys.dos.indice-iode-par-gramme"
+        },
+        {
+          "id": "b",
+          "text": "10,2",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "45,7",
+          "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
+        },
+        {
+          "id": "d",
+          "text": "55,9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(S₂O₃²⁻) = 0,200 × 36,0 × 10⁻³ = 7,20 × 10⁻³ mol, donc n(I₂) en excès = 3,60 × 10⁻³ mol. n(I₂) fixé = 8,00 × 10⁻³ − 3,60 × 10⁻³ = 4,40 × 10⁻³ mol, soit m = 4,40 × 10⁻³ × 254 = 1,118 g pour 2,00 g d'huile, d'où I_i = 1,118 / 2,00 × 100 = 55,9 ✓. Sans diviser par 2 on trouve 10,2 ; en prenant l'excès pour le diiode fixé on trouve 45,7 ; en rapportant à 1 g d'huile on trouve 0,559.",
+      "difficulty": 3
+    }
+  ]
+}
