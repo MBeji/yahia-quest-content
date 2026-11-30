@@ -1,0 +1,136 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître de l'analyse",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur l'analyse élémentaire d'un composé de carbone, d'hydrogène et d'oxygène.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'analyse qualitative indique quels éléments il faut ensuite doser"
+        },
+        {
+          "id": "b",
+          "text": "Pour trouver m(O), on mesure directement la masse d'oxygène avec un flacon laveur adapté"
+        },
+        {
+          "id": "c",
+          "text": "Le flacon d'eau de chaux retient le dioxyde de carbone formé par la combustion"
+        },
+        {
+          "id": "d",
+          "text": "Le flacon d'acide sulfurique concentré retient le dioxyde de carbone"
+        },
+        {
+          "id": "e",
+          "text": "Les masses des éléments, additionnées, redonnent la masse de l'échantillon aux erreurs d'expérience près"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "L'analyse qualitative nomme les éléments, donc ceux qu'il faut doser ✓. L'eau de chaux retient CO₂ ✓, et la somme des masses d'éléments redonne la masse de l'échantillon aux erreurs d'expérience près ✓. L'oxygène n'a pas de dosage simple : sa masse s'obtient par différence. Le flacon d'acide sulfurique concentré retient la vapeur d'eau, non le dioxyde de carbone.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On brûle complètement 0,0100 mol d'un composé de carbone, d'hydrogène et d'oxygène : la combustion consomme 1,08 L de dioxygène et forme 1,32 g de CO₂ et 0,72 g de H₂O. Données : V_M = 24 L·mol⁻¹ ; M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹. Quelle est la formule brute du composé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₃H₈O"
+        },
+        {
+          "id": "b",
+          "text": "C₃H₄O",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "c",
+          "text": "C₃H₈"
+        },
+        {
+          "id": "d",
+          "text": "C₃H₈O₂"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(CO₂) = 1,32 / 44 = 0,030 mol : 3 atomes de carbone par molécule. n(H₂O) = 0,72 / 18 = 0,040 mol : 2 × 0,040 / 0,0100 = 8 atomes d'hydrogène. n(O₂) = 1,08 / 24 = 0,045 mol. Les produits renferment 2 × 0,030 + 0,040 = 0,100 mol d'atomes d'oxygène, dont 2 × 0,045 = 0,090 mol viennent du dioxygène : il reste 0,010 mol, soit 1 atome par molécule. La formule est C₃H₈O ✓ (2 C₃H₈O + 9 O₂ → 6 CO₂ + 8 H₂O). Le piège : oublier le facteur 2 de l'eau donne 4 atomes d'hydrogène (C₃H₄O) ; croire que tout l'oxygène des produits vient du dioxygène supprime l'oxygène du composé (C₃H₈).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion complète de 20 mL d'un hydrocarbure gazeux consomme 130 mL de dioxygène et forme 80 mL de dioxyde de carbone, tous les volumes étant mesurés dans les mêmes conditions de température et de pression. Quelle est sa formule brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₄H₈"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₁₀"
+        },
+        {
+          "id": "c",
+          "text": "C₅H₁₂"
+        },
+        {
+          "id": "d",
+          "text": "C₆H₁₄"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À mêmes T et P, les volumes sont dans le rapport des coefficients : 80 mL de CO₂ pour 20 mL d'hydrocarbure donnent x = 80 / 20 = 4. Le dioxygène, 130 / 20 = 6,5 mol par mole d'hydrocarbure, vérifie x + y/4 = 6,5, donc y/4 = 2,5 et y = 10 : C₄H₁₀ ✓ (2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O). Le piège : lire 6,5 comme x + y/2 donne y = 5, qui n'est pas entier ; un indice non entier signale une erreur de bilan d'oxygène.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On brûle complètement 0,370 g d'un composé gazeux de carbone, d'hydrogène et d'oxygène : le flacon d'acide sulfurique concentré gagne 0,270 g. La densité du composé par rapport à l'air est 2,55. Données : M(H₂O) = 18 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(air) ≈ 29 g·mol⁻¹. Combien d'atomes d'hydrogène une molécule du composé contient-elle ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "m(H) = 2 × 0,270 / 18 = 0,030 g, donc %H = 100 × 0,030 / 0,370 = 8,11. M = 29 × 2,55 = 74 g·mol⁻¹. Alors y = M × %H / 100 = 74 × 8,11 / 100 = 6,0 : 6 atomes d'hydrogène ✓. L'erreur classique : oublier le facteur 2 de l'eau donne m(H) = 0,015 g et y = 3 ; prendre la densité pour la masse molaire donne y ≈ 0,2, très loin d'un entier.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On cherche tous les composés de formule brute C₄H₁₀O dont la chaîne est ouverte et dont toutes les liaisons sont simples. Combien y en a-t-il ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Sur la chaîne droite de quatre carbones : OH sur le carbone 1 ou sur le carbone 2 (2 isomères de position), ou l'oxygène entre deux carbones, soit CH₃–O–CH₂–CH₂–CH₃ ou CH₃–CH₂–O–CH₂–CH₃ (2 isomères de fonction). Sur la chaîne ramifiée CH₃–CH(CH₃)–CH₃ : OH sur un carbone CH₃ ou sur le carbone central (2 isomères), ou l'oxygène entre deux carbones, CH₃–O–CH(CH₃)–CH₃ (1 isomère). Au total 4 + 3 = 7 ✓. L'erreur classique : compter comme différentes deux écritures d'un même composé, comme CH₃–CH₂–CH₂–CH₂–OH et HO–CH₂–CH₂–CH₂–CH₃.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On brûle complètement 9,2 g d'un composé de formule C₂H₆O, de masse molaire 46 g·mol⁻¹. Quel volume de dioxygène la combustion consomme-t-elle, dans des conditions où V_M = 24 L·mol⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,8 L"
+        },
+        {
+          "id": "b",
+          "text": "9,6 L"
+        },
+        {
+          "id": "c",
+          "text": "14,4 L"
+        },
+        {
+          "id": "d",
+          "text": "16,8 L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Équation : C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O (oxygène : 1 + 6 = 4 + 3 = 7). n(C₂H₆O) = 9,2 / 46 = 0,20 mol ; n(O₂) = 3 × 0,20 = 0,60 mol ; V = 0,60 × 24 = 14,4 L ✓. L'erreur classique : oublier l'oxygène du composé, ce qui compte 7/2 O₂ au lieu de 3 et donne 16,8 L ; 4,8 L et 9,6 L correspondent à un coefficient 1 et à un coefficient 2 pris sans équilibrer l'équation.",
+      "difficulty": 3
+    }
+  ]
+}

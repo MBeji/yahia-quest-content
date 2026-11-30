@@ -1,0 +1,10 @@
+# 📜 Résumé : analyse des composés organiques
+
+- **Composé organique et analyses** : un composé organique contient toujours du carbone (CO₂ et les carbonates n'en sont pas). L'analyse élémentaire qualitative identifie les éléments présents ; la quantitative détermine leurs proportions en masse sur un échantillon de masse connue. Ensemble, avec la masse molaire, elles donnent CₓHᵧO_zN_t.
+- **Pyrolyse et combustion** : la pyrolyse est la décomposition d'une substance par la chaleur ; la combustion est son oxydation par le dioxygène, complète (CO₂ et H₂O) ou incomplète (C et H₂O). Butane : 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O ; 2 C₄H₁₀ + 5 O₂ → 8 C + 10 H₂O.
+- **Tests qualitatifs** : l'eau de chaux troublée prouve CO₂, donc le carbone ; les gouttelettes d'eau prouvent l'hydrogène ; un gaz qui bleuit le papier pH humide (urée et chaux sodée) est NH₃, donc l'azote. Ces tests ne prouvent pas l'oxygène.
+- **Masses des éléments** : m(C) = 12 × m(CO₂) / 44 ; m(H) = 2 × m(H₂O) / 18 (deux atomes H par molécule d'eau) ; m(N) = 28 × V(N₂) / V_M ; m(O) = m − [m(C) + m(H) + m(N)], l'oxygène se trouvant par différence.
+- **Pourcentages massiques** : %X = 100 × m(X) / m, rapporté à la masse de l'échantillon. %C = 1200 × m(CO₂) / (m × 44) ; %H = 200 × m(H₂O) / (m × 18) ; %N = 2800 × V(N₂) / (m × V_M) ; %O = 100 − (%C + %H + %N). La somme vaut 100.
+- **Masse molaire d'un gaz ou d'une vapeur** : n = V / V_M puis M = m / n ; avec la densité d par rapport à l'air, M = 29 × d (d n'a pas d'unité). Aux mêmes T et P, les volumes sont proportionnels aux quantités de matière.
+- **Formule brute** : x = M × %C / 1200 ; y = M × %H / 100 ; z = M × %O / 1600 ; t = M × %N / 1400, chaque résultat arrondi à l'entier le plus proche. Les pourcentages seuls ne suffisent pas : la masse molaire est indispensable. Exemples : CH₄N₂O (M = 60) et C₄H₈ (M = 56).
+- **Isomères** : même formule brute, formules semi-développées différentes. Isomérie de chaîne (squelette), de position (place d'un groupe ou d'une double liaison), de fonction (groupement différent). Même nombre de carbones ne suffit pas : but-1-ène (C₄H₈) et but-1-yne (C₄H₆) ne sont pas isomères.
