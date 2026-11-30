@@ -1,0 +1,217 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet de laboratoire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque grandeur à sa définition.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Avancement x"
+        },
+        {
+          "id": "l2",
+          "text": "Avancement maximal x_M"
+        },
+        {
+          "id": "l3",
+          "text": "Avancement final x_f"
+        },
+        {
+          "id": "l4",
+          "text": "Taux d'avancement final τ_f"
+        },
+        {
+          "id": "r1",
+          "text": "Nombre de fois que la réaction a marché depuis l'état initial"
+        },
+        {
+          "id": "r2",
+          "text": "Valeur de l'avancement si le réactif limitant disparaît entièrement"
+        },
+        {
+          "id": "r3",
+          "text": "Valeur de l'avancement quand le système n'évolue plus"
+        },
+        {
+          "id": "r4",
+          "text": "Quotient de l'avancement final par l'avancement maximal"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "x est le nombre de fois que la réaction a marché ; x_M est l'avancement que l'on atteindrait si le réactif limitant disparaissait entièrement ; x_f est la valeur réellement atteinte quand le système n'évolue plus ; τ_f est le quotient x_f / x_M, sans unité. Le piège est d'échanger x_M et x_f : l'un est calculé, l'autre mesuré.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Dans le suivi de l'oxydation des ions iodure par les ions peroxodisulfate, remets les opérations dans l'ordre chronologique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Noter la date t₂ d'apparition de la nouvelle coloration bleue noire"
+        },
+        {
+          "id": "b",
+          "text": "Verser dans le bécher la solution de KI, l'empois d'amidon et un volume V₀ de thiosulfate"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter aussitôt un second volume V₀ de thiosulfate"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter la solution de K₂S₂O₈ et déclencher le chronomètre"
+        },
+        {
+          "id": "e",
+          "text": "Noter la date t₁ d'apparition de la coloration bleue noire"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "e",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "On prépare d'abord le bécher avec les ions iodure, l'empois d'amidon et le thiosulfate, car la réaction ne démarre qu'à l'ajout des ions peroxodisulfate, qui déclenche le chronomètre. La première coloration bleue noire signale la fin du premier volume de thiosulfate et donne t₁ ; on ajoute aussitôt un nouveau volume, et l'apparition de la coloration suivante donne t₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O, on recueille à l'état final 75 mL de dihydrogène (V_M = 25 L·mol⁻¹ dans les conditions de l'expérience). Quel est l'avancement final ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁻³ mol",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "9,0·10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "1,0 mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "V = 75 mL = 0,075 L, donc n(H₂) = 0,075 / 25 = 3,0·10⁻³ mol. Comme n(H₂) = 3x, x_f = 3,0·10⁻³ / 3 = 1,0·10⁻³ mol ✓. La valeur 3,0·10⁻³ mol prend la quantité de H₂ pour x, 9,0·10⁻³ mol multiplie par 3 au lieu de diviser, et 1,0 mol garde les 75 mL sans les convertir.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour une réaction a A + b B → c C + d D, quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'état initial, l'avancement est nul"
+        },
+        {
+          "id": "b",
+          "text": "L'avancement x s'exprime en mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "La quantité de chaque produit formé est égale à x"
+        },
+        {
+          "id": "d",
+          "text": "L'avancement volumique y = x / V s'exprime en mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "La quantité de réactif A disparue vaut a · x"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "À l'état initial, la réaction n'a pas encore marché : x = 0 ✓. L'avancement volumique y = x / V s'exprime en mol·L⁻¹ ✓ et la quantité de A disparue vaut a · x ✓. En revanche x s'exprime en mol, et la quantité de produit vaut c · x ou d · x, pas x : cela ne tient que pour un coefficient égal à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À l'état final d'une transformation limitée, que peut-on dire des constituants du système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le réactif limitant a disparu, seul le réactif en excès subsiste",
+          "misconceptionTag": "phys.av.xm-pris-pour-xf"
+        },
+        {
+          "id": "b",
+          "text": "Tous les réactifs ont disparu, car la transformation s'est arrêtée"
+        },
+        {
+          "id": "c",
+          "text": "Les produits sont seuls présents, en quantité inférieure à celle prévue"
+        },
+        {
+          "id": "d",
+          "text": "Réactifs et produits coexistent, aucun réactif n'a entièrement disparu"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans une transformation limitée, le système cesse d'évoluer alors qu'aucun réactif n'a entièrement disparu : réactifs et produits coexistent ✓, et x_f est inférieur à x_M. La disparition du réactif limitant est la signature d'une transformation totale, et un système où tous les réactifs ont disparu ne contiendrait que des produits.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un acide HA est étudié à deux concentrations : C₀ = 1,0·10⁻² mol·L⁻¹ donne pH = 2,9 ; C₁ = 1,0·10⁻³ mol·L⁻¹ donne pH = 3,5 (10⁻²·⁹ = 1,3·10⁻³ ; 10⁻³·⁵ = 3,2·10⁻⁴). Comment évolue τ_f quand on dilue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il diminue, car le pH augmente : l'acide réagit moins quand on le dilue"
+        },
+        {
+          "id": "b",
+          "text": "Il diminue, car [H₃O⁺] passe de 1,3·10⁻³ à 3,2·10⁻⁴ mol·L⁻¹ avec la dilution"
+        },
+        {
+          "id": "c",
+          "text": "Il augmente, de 0,13 à 0,32 environ, donc la transformation devient totale"
+        },
+        {
+          "id": "d",
+          "text": "Il augmente (0,13 à 0,32) mais reste inférieur à 1 : transformation limitée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "τ_f = [H₃O⁺]_f / C, car chaque HA qui réagit donne un H₃O⁺ et la solution a un volume V quelconque. Pour C₀ : 1,3·10⁻³ / 1,0·10⁻² = 0,13 ; pour C₁ : 3,2·10⁻⁴ / 1,0·10⁻³ = 0,32 ✓. Le taux augmente avec la dilution, mais reste inférieur à 1 : la transformation reste limitée. Le pH monte sans que τ_f diminue, car x_M diminue aussi ; comparer [H₃O⁺] sans diviser par C oublie ce second effet ; et seule la valeur τ_f = 1 caractérise une transformation totale.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet du laboratoire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque grandeur à son unité.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Masse molaire M"
+        },
+        {
+          "id": "l2",
+          "text": "Volume molaire V_M d'un gaz"
+        },
+        {
+          "id": "l3",
+          "text": "Concentration molaire C"
+        },
+        {
+          "id": "l4",
+          "text": "Conductance G"
+        },
+        {
+          "id": "r1",
+          "text": "mol·L⁻¹"
+        },
+        {
+          "id": "r2",
+          "text": "S"
+        },
+        {
+          "id": "r3",
+          "text": "g·mol⁻¹"
+        },
+        {
+          "id": "r4",
+          "text": "L·mol⁻¹"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "La masse molaire est une masse par mole, en g·mol⁻¹ ; le volume molaire est un volume par mole, en L·mol⁻¹ ; la concentration molaire est une quantité de matière par litre, en mol·L⁻¹ ; la conductance, inverse d'une résistance, est en siemens, S.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes de préparation d'une solution fille par dilution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compléter avec de l'eau distillée jusqu'au trait de jauge"
+        },
+        {
+          "id": "b",
+          "text": "Prélever le volume voulu de solution mère avec une pipette jaugée"
+        },
+        {
+          "id": "c",
+          "text": "Boucher la fiole et agiter pour homogénéiser la solution"
+        },
+        {
+          "id": "d",
+          "text": "Verser ce prélèvement dans une fiole jaugée"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "On prélève d'abord le volume de solution mère, car c'est lui qui apporte tout le soluté. On le verse dans la fiole jaugée, puis on complète à l'eau distillée jusqu'au trait pour fixer le volume de la solution fille. On bouche et on agite à la fin seulement, pour que la concentration soit la même partout.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec la même cellule, à 25 °C, on mesure G = 12,9 mS pour du chlorure de potassium à 0,10 mol·L⁻¹, G = 10,7 mS pour du chlorure de sodium à 0,10 mol·L⁻¹ et G = 20,3 mS pour du chlorure de sodium à 0,20 mol·L⁻¹. Quelle conclusion ces mesures justifient-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux électrolytes de même concentration n'ont pas forcément la même conductance"
+        },
+        {
+          "id": "b",
+          "text": "La conductance ne dépend que de la concentration de l'électrolyte",
+          "misconceptionTag": "phys.qm.conductance-ne-depend-que-concentration"
+        },
+        {
+          "id": "c",
+          "text": "La conductance diminue quand la concentration de l'électrolyte augmente"
+        },
+        {
+          "id": "d",
+          "text": "Le chlorure de sodium conduit mieux que le chlorure de potassium à 0,10 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À concentration égale (0,10 mol·L⁻¹), cellule et température identiques, les deux électrolytes donnent 12,9 mS et 10,7 mS : la nature de l'électrolyte compte ✓. Une conductance qui ne dépendrait que de la concentration donnerait deux valeurs égales. Le chlorure de sodium passe de 10,7 à 20,3 mS quand sa concentration double : G augmente avec la concentration dans ce domaine. À 0,10 mol·L⁻¹, le chlorure de sodium conduit moins bien (10,7 mS) que le chlorure de potassium (12,9 mS).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles relations donnent correctement la quantité de matière n d'un échantillon ? (m : masse ; M : masse molaire ; V : volume ; V_M : volume molaire d'un gaz ; ρ : masse volumique ; C : concentration molaire)",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = ρ · V / M pour un échantillon de liquide"
+        },
+        {
+          "id": "b",
+          "text": "n = C · V pour le soluté contenu dans V de solution"
+        },
+        {
+          "id": "c",
+          "text": "n = V / V_M pour un échantillon de gaz"
+        },
+        {
+          "id": "d",
+          "text": "n = m · M pour un échantillon de solide"
+        },
+        {
+          "id": "e",
+          "text": "n = V / V_M pour un échantillon de liquide"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Pour un liquide, la masse est m = ρ · V, donc n = ρ · V / M ✓. Pour un soluté, n = C · V ✓. Pour un gaz, n = V / V_M ✓. Pour un solide, n = m / M et non m · M : le produit donnerait une unité en g²·mol⁻¹. Le volume molaire des gaz ne s'applique pas à un liquide, dont une mole occupe un volume bien plus petit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre cellules conductimétriques plongent successivement dans la même solution, à la même température. Laquelle donne la plus grande conductance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "distance l = 1,0 cm et aire S = 1,0 cm²"
+        },
+        {
+          "id": "b",
+          "text": "distance l = 1,0 cm et aire S = 2,0 cm²"
+        },
+        {
+          "id": "c",
+          "text": "distance l = 2,0 cm et aire S = 1,0 cm²",
+          "misconceptionTag": "phys.qm.conductance-augmente-avec-l-sur-s"
+        },
+        {
+          "id": "d",
+          "text": "distance l = 2,0 cm et aire S = 2,0 cm²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "G augmente quand K = l / S diminue. Les constantes valent 1,0 ; 0,50 ; 2,0 et 1,0 cm⁻¹ : la plus petite, 0,50 cm⁻¹, est celle de la cellule à électrodes proches et à grande aire ✓. Croire que G croît avec l / S ferait choisir la cellule de constante 2,0 cm⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux flacons contiennent chacun 100 mL de liquide pur : de l'éthanol (d = 0,79 ; M = 46 g·mol⁻¹) et de l'eau (d = 1,00 ; M = 18 g·mol⁻¹). Combien de fois l'eau contient-elle plus de moles que l'éthanol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,2 fois plus"
+        },
+        {
+          "id": "b",
+          "text": "2,6 fois plus"
+        },
+        {
+          "id": "c",
+          "text": "2,0 fois plus"
+        },
+        {
+          "id": "d",
+          "text": "Autant : le volume est le même",
+          "misconceptionTag": "phys.qm.volume-molaire-tout-corps-pur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour un liquide, n = ρ · V / M avec V = 0,100 L : n(eau) = 1 000 × 0,100 / 18 ≈ 5,56 mol et n(éthanol) = 790 × 0,100 / 46 ≈ 1,72 mol, soit un rapport 5,56 / 1,72 ≈ 3,2 ✓. Ne comparer que les masses molaires, 46 / 18, donne 2,6 et oublie les densités ; diviser par d au lieu de multiplier donne 2,0. Même volume ne veut pas dire même quantité de matière : le volume molaire identique n'existe que pour les gaz, dans les mêmes conditions.",
+      "difficulty": 2
+    }
+  ]
+}

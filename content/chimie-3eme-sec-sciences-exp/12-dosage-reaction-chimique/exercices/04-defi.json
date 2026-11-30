@@ -1,0 +1,133 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme du laboratoire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un volume V_Red = 20,0 mL d'eau oxygénée est dosé par du permanganate de potassium acidifié à 0,104 mol·L⁻¹, selon 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O ; l'équivalence est atteinte pour 18,4 mL. Quelle est la concentration de l'eau oxygénée, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0383",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "0,0957",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,239"
+        },
+        {
+          "id": "d",
+          "text": "0,478"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'équivalence n(MnO₄⁻) / 2 = n(H₂O₂) / 5, donc n(H₂O₂) = 5/2 × 0,104 × 18,4 × 10⁻³ = 4,78 × 10⁻³ mol dans 20,0 mL, soit C = 4,78 × 10⁻³ / 20,0 × 10⁻³ = 0,239 mol·L⁻¹ ✓. Sans le coefficient 5/2 on trouve 0,0957 ; avec 2/5 on trouve 0,0383 ; avec 5 seul on trouve 0,478.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un volume V₀ de chlorure d'hydrogène gazeux est dissous dans l'eau pour obtenir 400 mL d'une solution (S) d'acide chlorhydrique. On dose 10,0 mL de (S) par de la soude à 0,100 mol·L⁻¹ avec du BBT : le virage a lieu pour 20,0 mL. Quel est le volume V₀ dissous, en L ? Donnée : volume molaire des gaz V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 1.92,
+        "unit": "L"
+      },
+      "explanation": "À l'équivalence C_A × 10,0 = 0,100 × 20,0, donc C_A = 0,200 mol·L⁻¹. Les 400 mL de (S) contiennent n = 0,200 × 0,400 = 0,0800 mol de HCl, dissous sous forme de gaz : V₀ = n × V_M = 0,0800 × 24 = 1,92 L ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La vitamine C (acide ascorbique C₆H₈O₆) d'un jus de citron réagit avec le diiode selon C₆H₈O₆ + I₂ + 2 H₂O → C₆H₆O₆ + 2 I⁻ + 2 H₃O⁺. On mélange 10,0 mL de jus et 10,0 mL de solution de diiode à 5,00 × 10⁻³ mol·L⁻¹, introduite en excès ; le diiode restant est dosé par du thiosulfate de sodium à 5,00 × 10⁻³ mol·L⁻¹, l'équivalence étant atteinte pour 5,0 mL. Quelle est la concentration en vitamine C du jus, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,25 × 10⁻³",
+          "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
+        },
+        {
+          "id": "b",
+          "text": "1,88 × 10⁻³"
+        },
+        {
+          "id": "c",
+          "text": "2,50 × 10⁻³",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "3,75 × 10⁻³"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(I₂) introduit = 5,00 × 10⁻³ × 10,0 × 10⁻³ = 5,00 × 10⁻⁵ mol. n(S₂O₃²⁻) = 5,00 × 10⁻³ × 5,0 × 10⁻³ = 2,5 × 10⁻⁵ mol, donc n(I₂) en excès = 1,25 × 10⁻⁵ mol. n(I₂) ayant réagi = 5,00 × 10⁻⁵ − 1,25 × 10⁻⁵ = 3,75 × 10⁻⁵ mol = n(vitamine C), d'où C = 3,75 × 10⁻⁵ / 10,0 × 10⁻³ = 3,75 × 10⁻³ mol·L⁻¹ ✓. Le piège courant est de prendre l'excès pour le diiode ayant réagi (1,25 × 10⁻³) ; oublier le facteur 2 donne 2,50 × 10⁻³ ; diviser par le volume total, 20,0 mL, donne 1,88 × 10⁻³.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève détermine la concentration en ions hypochlorite ClO⁻ d'une eau de Javel. Il dilue la solution commerciale 10 fois, puis mélange 10,0 mL de la solution diluée avec un excès d'iodure de potassium en milieu acide : du diiode se forme. Il dose ce diiode par du thiosulfate de sodium à 0,200 mol·L⁻¹ ; l'équivalence est atteinte pour 5,0 mL. Sa résolution est la suivante :\n1. ClO⁻ + 2 I⁻ + 2 H₃O⁺ → Cl⁻ + I₂ + 3 H₂O\n2. n(S₂O₃²⁻) = 0,200 × 5,0 × 10⁻³ = 1,0 × 10⁻³ mol\n3. n(I₂) = n(S₂O₃²⁻) = 1,0 × 10⁻³ mol, donc n(ClO⁻) = 1,0 × 10⁻³ mol\n4. [ClO⁻] dans la solution diluée = 1,0 × 10⁻³ / 10,0 × 10⁻³ = 0,10 mol·L⁻¹, donc 1,0 mol·L⁻¹ pour la solution commerciale\nUne seule étape est fausse : laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "l'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "l'étape 3"
+        },
+        {
+          "id": "d",
+          "text": "l'étape 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'étape 3 est fausse : le dosage 2 S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2 I⁻ compte deux thiosulfate pour un diiode, donc n(I₂) = n(S₂O₃²⁻) / 2 = 5,0 × 10⁻⁴ mol et n(ClO⁻) = 5,0 × 10⁻⁴ mol ✓. Il vient [ClO⁻] = 5,0 × 10⁻⁴ / 10,0 × 10⁻³ = 0,050 mol·L⁻¹ dans la solution diluée, soit 0,50 mol·L⁻¹ pour la solution commerciale. L'équation de l'étape 1 est équilibrée, le calcul de l'étape 2 est juste et l'étape 4 est correcte à partir de la valeur fausse de l'étape 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On attaque du fer en poudre en excès par 40 mL d'acide sulfurique : le fer est oxydé en ions Fe²⁺. Après filtration, la solution (S) a un volume de 40 mL. On en dose 20,0 mL, acidifiés, par du permanganate de potassium à 0,0150 mol·L⁻¹ ; l'équivalence est atteinte pour 17,6 mL. Quelle masse de fer a été attaquée, en g, arrondie au millième ? Donnée : M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.148,
+        "tolerance": 0.0005,
+        "unit": "g"
+      },
+      "explanation": "n(MnO₄⁻) = 0,0150 × 17,6 × 10⁻³ = 2,64 × 10⁻⁴ mol, donc n(Fe²⁺) = 5 × 2,64 × 10⁻⁴ = 1,32 × 10⁻³ mol dans 20,0 mL, soit C = 6,6 × 10⁻² mol·L⁻¹. Les 40 mL de (S) contiennent 6,6 × 10⁻² × 0,040 = 2,64 × 10⁻³ mol de Fe²⁺, formés à raison d'un par atome de fer : m = 2,64 × 10⁻³ × 56 = 0,148 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'indice d'iode d'une huile est déterminé avec un essai à blanc. Essai à blanc : les réactifs, sans huile, contiennent du diiode que le thiosulfate de sodium à 0,100 mol·L⁻¹ dose pour un volume V₀ = 50,0 mL. Essai avec m = 0,500 g d'huile : le même mélange, dosé de la même façon, demande V₁ = 22,0 mL. Quelle quantité de diiode se fixe sur 100 g d'huile (taux d'insaturation), en mol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,220",
+          "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
+        },
+        {
+          "id": "b",
+          "text": "0,280"
+        },
+        {
+          "id": "c",
+          "text": "0,500"
+        },
+        {
+          "id": "d",
+          "text": "0,560",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Essai à blanc : n(I₂) introduit = 0,100 × 50,0 × 10⁻³ / 2 = 2,50 × 10⁻³ mol. Essai avec huile : n(I₂) en excès = 0,100 × 22,0 × 10⁻³ / 2 = 1,10 × 10⁻³ mol. n(I₂) fixé = 2,50 × 10⁻³ − 1,10 × 10⁻³ = 1,40 × 10⁻³ mol pour 0,500 g, soit 1,40 × 10⁻³ / 0,500 × 100 = 0,280 mol pour 100 g ✓. Le piège courant est de ne retenir que l'excès (0,220) ; oublier le facteur 2 donne 0,560 ; prendre la quantité introduite donne 0,500.",
+      "difficulty": 3
+    }
+  ]
+}

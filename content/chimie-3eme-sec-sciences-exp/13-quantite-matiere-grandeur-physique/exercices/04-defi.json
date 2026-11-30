@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le laboratoire de l'étalonnage",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un bloc de fonte de 10 kg contient, en masse, 2,0 % de carbone et 98 % de fer. Quel est le rapport n(Fe) / n(C) des quantités de matière de fer et de carbone ? Données : M(C) = 12 g·mol⁻¹ ; M(Fe) = 56 g·mol⁻¹. Arrondir au dixième.",
+      "answerKey": {
+        "value": 10.5,
+        "tolerance": 0.1
+      },
+      "explanation": "Les masses valent m(C) = 0,020 × 10 000 g = 200 g et m(Fe) = 0,98 × 10 000 g = 9 800 g. Alors n(C) = 200 / 12 ≈ 16,7 mol et n(Fe) = 9 800 / 56 = 175 mol, d'où n(Fe) / n(C) = 175 / 16,67 ≈ 10,5 ✓. Un rapport des masses, 9 800 / 200 = 49, oublierait les masses molaires.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 500 mL d'une solution d'éthanol à 0,20 mol·L⁻¹ à partir d'éthanol pur, de densité 0,79 et de masse molaire 46 g·mol⁻¹. Quel volume d'éthanol pur faut-il prélever, en mL ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 5.8,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "n = C · V = 0,20 × 0,500 = 0,100 mol d'éthanol, soit m = n · M = 0,100 × 46 = 4,6 g. Avec ρ = 1 000 × 0,79 = 790 g·L⁻¹, V = m / ρ = 4,6 / 790 ≈ 5,8·10⁻³ L, soit 5,8 mL ✓. C'est le volume d'éthanol pur, complété ensuite à 500 mL avec de l'eau.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mesure, dans les mêmes conditions, la conductance de solutions de chlorure d'ammonium de concentrations connues :\nC (mmol·L⁻¹) : 1,00 ; 2,00 ; 4,00 ; 6,00 ; 8,00 ; 10,00\nG (mS) : 0,31 ; 0,62 ; 1,23 ; 1,87 ; 2,50 ; 3,09\nQuelles affirmations sont justifiées par ces mesures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rapport G / C reste voisin de 0,31 mS·L·mmol⁻¹ sur toute la gamme"
+        },
+        {
+          "id": "b",
+          "text": "Une solution de conductance 1,48 mS a une concentration comprise entre 4,00 et 6,00 mmol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Une solution de conductance 4,5 mS peut se lire directement sur la droite d'étalonnage"
+        },
+        {
+          "id": "d",
+          "text": "Passer de 2,00 à 4,00 mmol·L⁻¹ multiplie la conductance par 4"
+        },
+        {
+          "id": "e",
+          "text": "La conductance diminue quand la concentration augmente"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Les rapports G / C valent 0,31 ; 0,31 ; 0,31 ; 0,31 ; 0,31 et 0,31 mS·L·mmol⁻¹ à l'arrondi près : la proportionnalité est vérifiée ✓. G = 1,48 mS est entre 1,23 mS (4,00 mmol·L⁻¹) et 1,87 mS (6,00 mmol·L⁻¹), donc la concentration est entre 4,00 et 6,00 mmol·L⁻¹ ✓. 4,5 mS dépasse le dernier point (3,09 mS) : il faut diluer, non lire. Doubler C double G (0,62 à 1,23 mS), il ne la quadruple pas, et G augmente avec C dans cette gamme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La figure montre une gamme étalon (points alignés) et, en pointillé, la conductance Gx mesurée dans les mêmes conditions pour une solution de concentration inconnue.\n<svg viewBox=\"0 0 350 265\"><title>Gamme étalon : cinq points alignés de G = 0,2 mS à 1,0 mS, et un trait pointillé à la conductance mesurée Gx de la solution inconnue</title><path d=\"M55 169.3 L315 169.3\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"47\" y=\"174.3\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><path d=\"M55 123.6 L315 123.6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"47\" y=\"128.6\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M55 77.9 L315 77.9\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"47\" y=\"82.9\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><path d=\"M98.3 215 L98.3 55\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"98.3\" y=\"233\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M141.7 215 L141.7 55\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"141.7\" y=\"233\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><path d=\"M185.0 215 L185.0 55\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"185.0\" y=\"233\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><path d=\"M228.3 215 L228.3 55\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"228.3\" y=\"233\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><path d=\"M271.7 215 L271.7 55\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"271.7\" y=\"233\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><text x=\"47\" y=\"220\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><path d=\"M55 215 L327 215\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 215 L55 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M328 210 L338 215 L328 220 Z M50 42 L55 32 L60 42 Z\" fill=\"#0f172a\"/><text x=\"323\" y=\"253\" text-anchor=\"end\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C (10⁻³ mol·L⁻¹)</text><text x=\"65\" y=\"27\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">G (mS)</text><path d=\"M55 215 L271.7 169.3\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"98.3\" cy=\"205.9\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"141.7\" cy=\"196.7\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"185.0\" cy=\"187.6\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"228.3\" cy=\"178.4\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"271.7\" cy=\"169.3\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M55 77.9 L315 77.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\"/><text x=\"307\" y=\"70.9\" text-anchor=\"end\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">G<tspan dy=\"4\" font-size=\"11\">x</tspan></text></svg>\nQuelle démarche permet d'en déduire la concentration de cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diluer l'inconnue, lire la solution diluée sur la droite, puis multiplier par le facteur"
+        },
+        {
+          "id": "b",
+          "text": "Prolonger la droite d'étalonnage jusqu'au pointillé, puis lire la concentration sur l'axe des abscisses",
+          "misconceptionTag": "phys.qm.etalonnage-hors-gamme-extrapole"
+        },
+        {
+          "id": "c",
+          "text": "Écarter les électrodes de la cellule pour que la conductance de l'inconnue entre dans la gamme",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter à la gamme des solutions plus diluées que les précédentes, puis relire la droite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le pointillé est bien au-dessus du dernier point de la gamme : la proportionnalité n'est vérifiée que jusqu'à ce point. On dilue donc la solution inconnue pour que sa conductance rentre dans la gamme, on lit la concentration de la solution diluée, puis on la multiplie par le facteur de dilution ✓. Prolonger la droite sort du domaine mesuré ; changer de cellule rend la comparaison impossible ; des solutions plus diluées n'élargissent pas la gamme vers le haut.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une gamme étalon d'un électrolyte couvre les concentrations de 1,0·10⁻³ à 1,0·10⁻² mol·L⁻¹. La concentration d'une solution inconnue est estimée à 0,40 mol·L⁻¹. Quel facteur de dilution place la solution diluée dans le domaine de la gamme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "1 000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La solution diluée a pour concentration 0,40 / F, qui doit être comprise entre 1,0·10⁻³ et 1,0·10⁻² mol·L⁻¹, soit F entre 40 et 400. Seul F = 100 convient : 0,40 / 100 = 4,0·10⁻³ mol·L⁻¹ ✓. Avec 10 ou 20, on obtient 4,0·10⁻² et 2,0·10⁻² mol·L⁻¹, encore au-dessus de la gamme ; avec 1 000, 4,0·10⁻⁴ mol·L⁻¹ passe en dessous.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un flacon contient une solution de chlorure de potassium d'origine inconnue. On en prélève 5,0 mL à la pipette jaugée, que l'on complète à 250,0 mL dans une fiole jaugée. La solution diluée donne G = 0,645 mS, dans les mêmes conditions que la gamme étalon, qui suit la droite G = 0,129 × C (G en mS, C en mmol·L⁻¹). Quelle est la concentration de la solution du flacon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0·10⁻³ mol·L⁻¹",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "b",
+          "text": "0,250 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "1,0·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "2,5·10⁻⁴ mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F = V / V₀ = 250,0 / 5,0 = 50. La droite donne C_d = G / 0,129 = 0,645 / 0,129 = 5,00 mmol·L⁻¹ pour la solution diluée. Le flacon est cinquante fois plus concentré : C = 50 × 5,00 = 250 mmol·L⁻¹ = 0,250 mol·L⁻¹ ✓. S'arrêter à C_d donne 5,0·10⁻³ mol·L⁻¹ ; calculer F = V₀ / V = 0,020 donne 1,0·10⁻⁴ mol·L⁻¹ ; convertir deux fois les mmol·L⁻¹ en mol·L⁻¹ donne 2,5·10⁻⁴ mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

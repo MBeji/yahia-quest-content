@@ -1,0 +1,159 @@
+{
+  "title": "Test de compréhension ⭐ : Quantité de matière et grandeur physique",
+  "questions": [
+    {
+      "prompt": "La masse molaire M d'une espèce chimique est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "la quantité de matière contenue dans 1 g de cette espèce, en mol·g⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "la masse d'une mole de cette espèce, exprimée en g·mol⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "le volume occupé par une mole de cette espèce, en L·mol⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "la masse d'une seule molécule de cette espèce, en g",
+          "misconceptionTag": "phys.qm.masse-molaire-masse-molecule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse molaire est la masse d'une mole d'espèce, en g·mol⁻¹ ✓ : pour l'eau, 18 g·mol⁻¹ est la masse de 6,02·10²³ molécules. La masse d'une seule molécule est bien plus petite, le volume d'une mole est le volume molaire, et un quotient en mol·g⁻¹ serait l'inverse de M.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une portion de solution électrolytique a une résistance R = 500 Ω. Quelle est sa conductance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻³ Ω",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻³ S"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10² Ω",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "d",
+          "text": "5,0·10² S",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "G = 1 / R = 1 / 500 = 2,0·10⁻³ S ✓ : la conductance est l'inverse de la résistance et se donne en siemens. Le nombre 5,0·10² reprend la valeur de R sans l'inverser, et l'ohm est l'unité de la résistance, pas celle de la conductance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On recueille 720 mL de dioxygène à 25 °C sous 1,013·10⁵ Pa, conditions où V_M = 24 L·mol⁻¹. Quelle quantité de matière de gaz a-t-on recueillie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "17,3 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,032 mol",
+          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+        },
+        {
+          "id": "d",
+          "text": "0,030 mol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le volume vaut V = 720 mL = 0,720 L, donc n = V / V_M = 0,720 / 24 = 0,030 mol ✓. Garder 720 sans le convertir en litres donne 30 mol ; multiplier V par V_M donne 17,3 mol, et utiliser 22,4 L·mol⁻¹, valeur des conditions normales, donne 0,032 mol, alors que l'énoncé fixe V_M = 24 L·mol⁻¹ à 25 °C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout 0,010 mol de soluté dans de l'eau pour obtenir 250 mL de solution. Quelle est la concentration molaire de la solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻⁵ mol·L⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "2,5·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "4,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "25 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On convertit V = 250 mL = 0,250 L, puis C = n / V = 0,010 / 0,250 = 4,0·10⁻² mol·L⁻¹ ✓. Diviser par 250 sans convertir donne 4,0·10⁻⁵ ; multiplier n par V donne 2,5·10⁻³, et calculer V / n donne 25.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On prélève 25,0 mL d'une solution à 0,80 mol·L⁻¹ et on complète à 100,0 mL avec de l'eau distillée dans une fiole jaugée. Quelle est la concentration de la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,2 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.dilution-concentration-multipliee"
+        },
+        {
+          "id": "b",
+          "text": "0,80 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,27 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "d",
+          "text": "0,20 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le facteur de dilution est F = V / V₀ = 100,0 / 25,0 = 4, donc C = 0,80 / 4 = 0,20 mol·L⁻¹ ✓. Compter l'eau ajoutée (75,0 mL) comme volume final donne F = 3 et 0,27 mol·L⁻¹ ; multiplier par F donne 3,2 mol·L⁻¹, et la conservation du soluté ne conserve pas la concentration, puisque le volume augmente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tracer la courbe d'étalonnage G = f(C) d'une solution de chlorure de sodium, on mesure la conductance de plusieurs solutions :",
+      "options": [
+        {
+          "id": "a",
+          "text": "de chlorure de sodium, de concentrations connues et différentes, avec la même cellule"
+        },
+        {
+          "id": "b",
+          "text": "de chlorure de sodium, de concentrations connues et différentes, avec une cellule différente chaque fois",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "c",
+          "text": "de plusieurs électrolytes, de même concentration connue, avec la même cellule"
+        },
+        {
+          "id": "d",
+          "text": "de chlorure de sodium, de même concentration connue, avec la même cellule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une gamme étalon réunit un même électrolyte à plusieurs concentrations connues, mesurées avec la même cellule et à la même température ✓. Changer de cellule ferait varier G pour une autre raison que la concentration, garder la même concentration ne donne qu'un seul point, et changer d'électrolyte mêlerait deux facteurs.",
+      "difficulty": 2
+    }
+  ]
+}
