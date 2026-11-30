@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Dans un champ électrique uniforme de valeur 2,0·10³ V/m, une charge de +4,0·10⁻¹⁹ C se déplace d'un point A à un point B. Le déplacement AB mesure 3,0 cm le long du champ, dans son sens, et 8,0 cm perpendiculairement au champ. Quel est le travail de la force électrique, en 10⁻¹⁷ J ?",
+      "prompt": "Dans un champ uniforme de valeur 600 V/m, le point B est situé à 2,5 cm du point A, en sens contraire du champ. Quelle est la tension U_AB = V_A − V_B, en volts ?",
       "answerKey": {
-        "value": 2.4,
-        "tolerance": 0.05,
-        "unit": "10⁻¹⁷ J"
+        "value": -15,
+        "tolerance": 0.2,
+        "unit": "V"
       },
-      "explanation": "Seule la projection de AB sur le champ compte : W = q E (xB − xA) = 4,0·10⁻¹⁹ × 2,0·10³ × 3,0·10⁻² = 2,4·10⁻¹⁷ J, soit 2,4 en 10⁻¹⁷ J ✓. Le déplacement de 8,0 cm perpendiculaire au champ ne contribue pas au travail.",
+      "explanation": "Le long de l'axe orienté dans le sens du champ, xB − xA = −2,5·10⁻² m. Donc U_AB = E (xB − xA) = 600 × (−2,5·10⁻²) = −15 V ✓. Le résultat est négatif : en remontant le champ, on va vers les potentiels croissants, donc V_B est supérieur à V_A.",
       "difficulty": 1
     },
     {
@@ -70,13 +70,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Deux plaques distantes de 6,0 mm sont soumises à une tension de 1,2 kV. Quelle est la valeur du champ entre elles, en 10⁵ V/m ?",
+      "prompt": "Un champ uniforme de valeur 4,0·10⁴ V/m règne entre deux plaques distantes de 5,0 mm. Quelle tension, en volts, est appliquée entre ces plaques ?",
       "answerKey": {
-        "value": 2.0,
-        "tolerance": 0.05,
-        "unit": "10⁵ V/m"
+        "value": 200,
+        "tolerance": 2,
+        "unit": "V"
       },
-      "explanation": "On convertit : 1,2 kV = 1,2·10³ V et 6,0 mm = 6,0·10⁻³ m. Alors E = |U| / d = 1,2·10³ / 6,0·10⁻³ = 2,0·10⁵ V/m, soit 2,0 en 10⁵ V/m ✓.",
+      "explanation": "De E = |U| / d on tire |U| = E d, avec d converti en mètres : 5,0 mm = 5,0·10⁻³ m. Alors |U| = 4,0·10⁴ × 5,0·10⁻³ = 200 V ✓.",
       "difficulty": 1
     },
     {
@@ -87,7 +87,7 @@
         "tolerance": 0.06,
         "unit": "10⁻¹²"
       },
-      "explanation": "P / Fe = m g / (e E) = m g d / (e U) = 1,67·10⁻²⁷ × 9,8 × 1,0·10⁻² / (1,6·10⁻¹⁹ × 500) = 2,0·10⁻¹², soit 2,0 en 10⁻¹² ✓. Le rapport est très inférieur à 1 : le poids du proton est négligeable.",
+      "explanation": "P / Fe = m g / (e E) = m g d / (e U) = 1,67·10⁻²⁷ × 9,8 × 1,0·10⁻² / (1,6·10⁻¹⁹ × 500) = 2,0·10⁻¹², soit la valeur 2 en 10⁻¹² ✓. Le rapport est très inférieur à 1 : le poids du proton est négligeable.",
       "difficulty": 2
     },
     {

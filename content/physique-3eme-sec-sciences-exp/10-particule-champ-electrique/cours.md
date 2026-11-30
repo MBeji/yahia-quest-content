@@ -278,7 +278,7 @@ Sur la figure, le champ E est vertical vers le bas, la force Fe vers le haut, pe
 
 ::: exemple Établir la trajectoire de l'électron et la position de sortie
 
-Données : v₀ = 1,875·10⁷ m/s, U = 100 V, d = 2,0 cm, ℓ = 5,0 cm. Repère (O, i⃗, j⃗) avec i⃗ parallèle aux plaques et de même sens que v⃗₀, et j⃗ vers (P₁).
+Valeurs d'illustration : v₀ = 1,875·10⁷ m/s, U = 100 V, d = 2,0 cm, ℓ = 5,0 cm. Repère (O, i⃗, j⃗) avec i⃗ parallèle aux plaques et de même sens que v⃗₀, et j⃗ vers (P₁).
 
 1. Calculer le champ et la force : E = U / d = 100 / 2,0·10⁻² = 5,0·10³ V/m, orienté vers (P₂), donc vers −j⃗. La force F⃗e = −eE⃗ est vers +j⃗. Le poids est négligeable (rapport de l'ordre de 10⁻¹⁵).
 2. Appliquer la deuxième loi de Newton, a⃗ = F⃗e / m, et projeter : aₓ = 0 et a_y = eU / (m d) = 1,6·10⁻¹⁹ × 100 / (9,1·10⁻³¹ × 2,0·10⁻²) = 8,8·10¹⁴ m/s².
@@ -328,7 +328,7 @@ Sur la figure, vAy et v0 sont les côtés d'un triangle rectangle dont vA est l'
 
 ::: exemple Calculer la vitesse de sortie et la déviation
 
-Mêmes données que dans la section précédente : a_y = 8,8·10¹⁴ m/s², t_A = 2,7·10⁻⁹ s, v₀ = 1,875·10⁷ m/s.
+Mêmes valeurs d'illustration que dans la section précédente : a_y = 8,8·10¹⁴ m/s², t_A = 2,7·10⁻⁹ s, v₀ = 1,875·10⁷ m/s.
 
 1. Calculer la composante verticale : v_Ay = a_y t_A = 8,8·10¹⁴ × 2,7·10⁻⁹ = 2,3·10⁶ m/s.
 2. Calculer la valeur de la vitesse, avec l'hypoténuse : ‖v⃗_A‖ = √(v₀² + v_Ay²) = √((1,875·10⁷)² + (2,3·10⁶)²) = 1,9·10⁷ m/s.
@@ -380,7 +380,7 @@ où K = D e ℓ / (m d v₀²) est une constante pour un montage donné. La déf
 
 ::: exemple Calculer la déflexion et la sensibilité
 
-Mêmes données que dans la section précédente : tanα = 0,125 pour U = 100 V, avec D = 30 cm.
+Mêmes valeurs d'illustration que dans la section précédente : tanα = 0,125 pour U = 100 V, avec D = 30 cm.
 
 1. Convertir D en mètres : D = 0,30 m.
 2. Appliquer Y = D tanα : Y = 0,30 × 0,125 = 3,75·10⁻² m, soit environ 3,8 cm au-dessus du centre O' de l'écran.

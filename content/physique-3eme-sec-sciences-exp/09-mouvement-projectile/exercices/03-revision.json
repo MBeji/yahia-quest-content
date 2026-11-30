@@ -24,7 +24,7 @@
         },
         {
           "id": "d",
-          "text": "La distance horizontale de O au point d'impact au sol"
+          "text": "La distance horizontale de O au point d'impact"
         }
       ],
       "correctOption": "d",
@@ -41,19 +41,19 @@
         },
         {
           "id": "b",
-          "text": "z = −(g / (2 v₀² cos² α)) x² + (tan α) x"
+          "text": "z = −(g / (2 v₀² sin² α)) x² + (tan α) x",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
         },
         {
           "id": "c",
-          "text": "z = −(g / (2 v₀² sin² α)) x² + (tan α) x",
-          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+          "text": "z = −(g / (2 v₀² cos² α)) x² + (tan α) x"
         },
         {
           "id": "d",
           "text": "z = −(g / (2 v₀² cos² α)) x² + (sin α) x"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "En éliminant t = x / (v₀ cos α) dans z = −½ g t² + (v₀ sin α) t, on obtient z = −(g / (2 v₀² cos² α)) x² + (tan α) x ✓. La relation avec t est l'équation horaire z(t), non la trajectoire ; la relation avec sin² α inverse sinus et cosinus ; remplacer tan α par sin α oublie la division par cos α.",
       "difficulty": 1
     },
@@ -78,18 +78,18 @@
         },
         {
           "id": "b",
-          "text": "La flèche augmente et la portée diminue"
+          "text": "La flèche diminue et la portée augmente"
         },
         {
           "id": "c",
-          "text": "La flèche diminue et la portée augmente"
+          "text": "La flèche augmente et la portée diminue"
         },
         {
           "id": "d",
           "text": "La flèche et la portée diminuent toutes les deux"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "La flèche v₀² sin² α / (2 g) croît avec α : sin² 45° = 0,50 puis sin² 60° = 0,75. La portée v₀² sin 2α / g passe de sin 90° = 1 à sin 120° = 0,87 : elle diminue, car 45° est l'angle de portée maximale ✓.",
       "difficulty": 2
     },
@@ -98,24 +98,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Il est le même, vertical vers le bas, à la montée, au sommet et à la descente"
-        },
-        {
-          "id": "b",
           "text": "Il s'annule au sommet, puisque la vitesse s'y annule",
           "misconceptionTag": "phys.proj.sommet-acceleration-nulle"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Il est dirigé vers le haut à la montée et vers le bas à la descente",
           "misconceptionTag": "phys.proj.force-de-lancer-persistante"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Il est plus petit à la montée qu'à la descente"
+        },
+        {
+          "id": "d",
+          "text": "Il est constant : vertical, vers le bas, à tout instant"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "Le poids est la seule force à tout instant : a⃗ = g⃗, constant, vertical vers le bas ✓. Il ne s'annule donc pas au sommet. À la montée, a⃗ est opposé à v⃗ (mouvement retardé) ; à la descente, il a le même sens que v⃗ (mouvement accéléré) : c'est la vitesse qui change de sens, pas l'accélération.",
       "difficulty": 2
     },
@@ -124,28 +124,29 @@
       "options": [
         {
           "id": "a",
+          "text": "t = √(2 h / g)"
+        },
+        {
+          "id": "b",
           "text": "t = h / v₀",
           "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
         },
         {
-          "id": "b",
-          "text": "t = 2 h / g"
-        },
-        {
           "id": "c",
-          "text": "t = √(2 h / g)"
+          "text": "t = √(h / g)"
         },
         {
           "id": "d",
-          "text": "t = v₀ / g"
+          "text": "t = √(2 h v₀ / g)",
+          "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Verticalement, z = h − ½ g t² : le sol est atteint quand ½ g t² = h, soit t = √(2 h / g) ✓, indépendante de v₀. L'expression h / v₀ mélange une hauteur et une vitesse horizontale ; 2 h / g n'a pas la dimension d'un temps ; v₀ / g est la date du sommet d'un tir vertical.",
+      "correctOption": "a",
+      "explanation": "Verticalement, z = h − ½ g t² : le sol est atteint quand ½ g t² = h, soit t = √(2 h / g) ✓, indépendante de v₀. Les expressions avec v₀ mélangent une vitesse horizontale à une hauteur, alors que la verticale n'en dépend pas ; √(h / g) oublie le facteur 2 de ½ g t² = h.",
       "difficulty": 2
     },
     {
-      "prompt": "Une balle est lancée du sol à v₀ = 18 m/s sous α = 60° (sin 60° = 0,87 ; cos 60° = 0,50). Quelle est la valeur de sa vitesse au sommet de la trajectoire ?",
+      "prompt": "Une fléchette est tirée du sol à 18 m/s, à 60° de l'horizontale (sin 60° = 0,87 ; cos 60° = 0,50). Combien vaut sa vitesse quand elle passe en son point le plus haut ?",
       "options": [
         {
           "id": "a",
@@ -158,7 +159,7 @@
         },
         {
           "id": "c",
-          "text": "16 m/s",
+          "text": "15,7 m/s",
           "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
         },
         {
@@ -167,7 +168,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Au sommet, v_z = 0 et il reste v_x = v₀ cos α = 18 × 0,50 = 9,0 m/s ✓. La valeur 0 oublie la composante horizontale ; 16 m/s est v₀ sin α = 18 × 0,87, la composante verticale initiale ; 18 m/s est la valeur au départ, non au sommet.",
+      "explanation": "Au sommet, v_z = 0 et il reste v_x = v₀ cos α = 18 × 0,50 = 9,0 m/s ✓. La valeur 0 oublie la composante horizontale ; 15,7 m/s est v₀ sin α = 18 × 0,87, la composante verticale initiale ; 18 m/s est la valeur au départ, non au sommet.",
       "difficulty": 2
     },
     {
@@ -175,24 +176,24 @@
       "options": [
         {
           "id": "a",
-          "text": "1 / 2",
-          "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
+          "text": "4"
         },
         {
           "id": "b",
-          "text": "1"
-        },
-        {
-          "id": "c",
           "text": "2",
           "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
         },
         {
+          "id": "c",
+          "text": "1"
+        },
+        {
           "id": "d",
-          "text": "4"
+          "text": "1 / 2",
+          "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "La durée de chute vient de la verticale, où chaque bille part sans vitesse verticale depuis la même hauteur : t = √(2 h / g) est identique, donc t₂ / t₁ = 1 ✓. La vitesse horizontale double la distance parcourue (x = v₀ t), pas la durée.",
       "difficulty": 2
     }

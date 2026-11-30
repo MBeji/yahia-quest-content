@@ -305,7 +305,7 @@ Valeurs d'illustration : h = 4,9 m, v₀ = 6,0 m/s pour la bille B (horizontale)
 **Erreur : croire que la durée de chute dépend de la vitesse horizontale.** L'erreur tente parce que la bille lancée « fait un grand chemin » et semble en l'air plus longtemps. Mais la verticale ne dépend que de g et de h : t = √(2 h / g), égale pour les deux billes, quelle que soit v₀. Une vitesse plus grande allonge seulement la distance x = v₀ t.
 :::
 
-> ⚠️ Avec une hauteur initiale non nulle, ne pas oublier z(0) = h : écrire z = −½ g t² + (v₀ sin α) t comme si le lancer partait du sol placerait le départ au sol. Et les formules de portée et de flèche du sol ne s'appliquent plus à l'identique : on résout z = 0.
+> ⚠️ Avec une hauteur initiale non nulle, ne pas oublier z(0) = h : écrire z = −½ g t² + (v₀ sin α) t comme si le lancer partait du sol décale toutes les hauteurs de h. Les formules de portée et de flèche établies pour un départ au sol ne s'appliquent plus à l'identique : on résout z = 0.
 
 ::: propriete
 **Tir horizontal et hauteur initiale** — Pour un lancer depuis la hauteur h :
@@ -313,6 +313,8 @@ Valeurs d'illustration : h = 4,9 m, v₀ = 6,0 m/s pour la bille B (horizontale)
 $$ z = −(g / (2 v₀² cos² α)) x² + (tan α) x + h $$
 
 Pour un tir horizontal, z = h − g x² / (2 v₀²), et la durée de chute t = √(2 h / g) ne dépend pas de v₀.
+
+Si la hauteur de chute z est comptée vers le bas depuis le point de départ, z = g x² / (2 v₀²) : la courbe z = f(x²) est une droite de pente g / (2 v₀²), ce qui permet de mesurer v₀.
 
 Cas limite : si h = 0, on retrouve la trajectoire d'un lancer depuis le sol.
 :::
