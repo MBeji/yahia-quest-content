@@ -114,30 +114,15 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un mobile est en mouvement rectiligne sinusoïdal entre A et B, de milieu O. Que peut-on dire de sa vitesse et de son accélération quand il passe en B ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La vitesse est maximale et l'accélération est nulle",
-          "misconceptionTag": "phys.cin.sinusoidal-vitesse-max-aux-extremites"
-        },
-        {
-          "id": "b",
-          "text": "La vitesse est maximale et l'accélération est dirigée vers O",
-          "misconceptionTag": "phys.cin.sinusoidal-vitesse-max-aux-extremites"
-        },
-        {
-          "id": "c",
-          "text": "La vitesse est nulle et l'accélération est nulle"
-        },
-        {
-          "id": "d",
-          "text": "La vitesse est nulle et l'accélération est dirigée vers O"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "En B, l'élongation est x = X_m : v² = ω²(X_m² − x²) = 0, donc la vitesse est nulle, le mobile rebrousse chemin ✓. L'accélération est a = −ω² X_m, de signe opposé à x : elle est dirigée vers O et maximale en valeur absolue. C'est en O que la vitesse est maximale et l'accélération nulle, pas en B.",
-      "difficulty": 2
+      "prompt": "Une masse de ressort oscille sur un axe horizontal avec la pulsation ω = 5,0 rad/s. À l'instant où elle se trouve en x = +0,06 m, quelle est la valeur algébrique de a, en m/s² ?",
+      "explanation": "L'accélération vérifie a = −ω² x : a = −(5,0)² × 0,06 = −25 × 0,06 = −1,5 m/s² ✓. Le signe négatif traduit que a⃗ est dirigé vers O, de sens opposé à l'abscisse positive. Vérification : |a| = 1,5 m/s² reste inférieure à la valeur maximale ω² X_m dès que x ne dépasse pas X_m.",
+      "difficulty": 2,
+      "type": "numeric",
+      "answerKey": {
+        "value": -1.5,
+        "tolerance": 0.05,
+        "unit": "m/s²"
+      }
     },
     {
       "prompt": "Un mobile en mouvement rectiligne a pour équation horaire x = 3t² − 4t (SI). Quelle est sa vitesse à t = 2 s ?",
@@ -161,7 +146,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La vitesse est la dérivée de x : v = dx/dt = 6t − 4, donc v(2) = 12 − 4 = 8 m/s ✓. Le nombre 2 m/s est la vitesse moyenne entre t = 0 et t = 2 s (x(2) = 4 m parcourus en 2 s), pas la vitesse instantanée. Le nombre 4 est la position x(2), et 12 oublie le terme −4 de la dérivée.",
+      "explanation": "La vitesse est la dérivée de x : v = dx/dt = 6t − 4, donc v(2) = 12 − 4 = 8 m/s ✓. Le nombre 2 m/s est la vitesse moyenne entre t = 0 et t = 2 s (déplacement x(2) − x(0) = 4 m en 2 s, soit une vitesse moyenne de 2 m/s), pas la vitesse instantanée. Le nombre 4 est la position x(2), et 12 oublie le terme −4 de la dérivée.",
       "difficulty": 2
     }
   ]

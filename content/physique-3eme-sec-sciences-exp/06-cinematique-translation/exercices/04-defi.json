@@ -36,10 +36,10 @@
       "prompt": "Un point a pour coordonnées de vitesse v_x = 4,0 m/s et v_y = −2,0 t + 6,0 (SI), sur une trajectoire plane. Quel est le rayon de courbure de sa trajectoire à t = 1,0 s, en m (arrondi au dixième) ?",
       "answerKey": {
         "value": 22.6,
-        "tolerance": 0.05,
+        "tolerance": 0.15,
         "unit": "m"
       },
-      "explanation": "À t = 1,0 s, v⃗ = (4,0 ; 4,0) m/s, donc v² = 32 m²/s² et T⃗ = (1/√2 ; 1/√2). L'accélération est a_x = 0 et a_y = −2,0 m/s², donc a⃗ = −2,0 j⃗. Sa composante tangentielle est a_T = a⃗·T⃗ = −2,0/√2 = −1,41 m/s², d'où a_N = √(‖a⃗‖² − a_T²) = √(4,0 − 2,0) = 1,41 m/s². Le rayon est r = v²/a_N = 32 / 1,41 = 22,6 m ✓.",
+      "explanation": "À t = 1,0 s, v⃗ = (4,0 ; 4,0) m/s, donc v² = 32 m²/s² et T⃗ = (1/√2 ; 1/√2). L'accélération est a_x = 0 et a_y = −2,0 m/s², donc a⃗ = −2,0 j⃗. Sa composante tangentielle est a_T = a⃗·T⃗ = −2,0/√2 = −√2 m/s², d'où a_N = √(‖a⃗‖² − a_T²) = √(4,0 − 2,0) = √2 = 1,414 m/s². Le rayon est r = v²/a_N = 32/√2 = 16√2 = 22,6 m ✓. Garde √2 sans l'arrondir, comme le cours garde 2,785 : avec a_N arrondi à 1,41, on trouverait 22,7 m, d'où la tolérance de 0,15 m.",
       "difficulty": 3
     },
     {
@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "La valeur de la vitesse est constante, car la bille garde la même direction"
+          "text": "La vitesse à t = 0,2 s vaut 0,98 m/s, car 0,196 m sont parcourus en 0,2 s"
         },
         {
           "id": "c",
@@ -80,7 +80,7 @@
           "c"
         ]
       },
-      "explanation": "Aux dates 0,1 ; 0,2 ; 0,3 s, x/t² vaut 0,049/0,01 = 4,9, 0,196/0,04 = 4,9 et 0,441/0,09 = 4,9 m/s² : x est proportionnel à t² ✓. Pour un départ du repos, x = ½ a t², donc la pente de x en fonction de t² est a/2 = 4,9 m/s² et a = 9,8 m/s² ✓. La vitesse n'est pas constante : les écarts entre positions successives (0,049 ; 0,147 ; 0,245 m…) augmentent. Le mouvement est donc accéléré, pas retardé, et la direction ne suffit pas à imposer une valeur constante.",
+      "explanation": "Aux dates 0,1 ; 0,2 ; 0,3 s, x/t² vaut 0,049/0,01 = 4,9, 0,196/0,04 = 4,9 et 0,441/0,09 = 4,9 m/s² : x est proportionnel à t² ✓. Pour un départ du repos, x = ½ a t², donc la pente de x en fonction de t² est a/2 = 4,9 m/s² et a = 9,8 m/s² ✓. Les écarts entre positions successives (0,049 ; 0,147 ; 0,245 m…) augmentent : le mouvement est accéléré, pas retardé. Le nombre 0,98 m/s est la vitesse moyenne entre t = 0 et t = 0,2 s (0,196/0,2), pas la vitesse instantanée à t = 0,2 s, qui vaut a t = 1,96 m/s.",
       "difficulty": 3
     },
     {

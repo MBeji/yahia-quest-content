@@ -213,7 +213,7 @@ Même mobile, v⃗ = 5 i⃗ + 2 j⃗ à t = 1 s.
 :::
 
 ::: propriete
-**Cas particuliers** — Sur une trajectoire rectiligne, r est infini donc a_N = 0 : a⃗ = (dv/dt) T⃗ est porté par la trajectoire. Sur un cercle parcouru à valeur de vitesse constante, a_T = 0 donc a⃗ = (v²/r) N⃗ : il est radial et centripète, dirigé vers le centre. Dans tous les cas a_N = v²/r est positif : a⃗ est dirigé vers l'intérieur de la concavité. Pour un solide en translation, on étudie l'accélération de G ; en trajectoire rectiligne, a⃗ = (d²x/dt²) i⃗.
+**Cas particuliers** — Sur une trajectoire rectiligne, r est infini donc a_N = 0 : a⃗ = (dv/dt) T⃗ est porté par la trajectoire. Sur un cercle parcouru à valeur de vitesse constante, a_T = 0 donc a⃗ = (v²/r) N⃗ : il est radial et centripète, dirigé vers le centre. Dans tous les cas a_N = v²/r est positif ou nul (nul en trajectoire rectiligne) : quand il n'est pas nul, a⃗ est dirigé vers l'intérieur de la concavité. Pour un solide en translation, on étudie l'accélération de G ; en trajectoire rectiligne, a⃗ = (d²x/dt²) i⃗.
 :::
 
 ::: verifie À toi : un manège
@@ -264,7 +264,7 @@ Valeurs d'illustration : v = 72 km/h, x₀ = 500 m.
 :::
 
 ::: propriete
-**Signe de la vitesse et rencontre de deux mobiles** — Si v₀ > 0, x croît ; si v₀ < 0, le mobile va dans le sens contraire de i⃗ et x décroît ; si v₀ = 0, il reste au repos en x₀. Deux mobiles étudiés dans le même repère et avec la même origine des temps se croisent à la date où leurs abscisses sont égales : x_A(t) = x_B(t).
+**Signe de la vitesse et rencontre de deux mobiles** — Si v₀ > 0, x croît ; si v₀ < 0, le mobile va dans le sens contraire de i⃗ et x décroît ; si v₀ = 0, il reste au repos en x₀. Deux mobiles étudiés dans le même repère et avec la même origine des temps se croisent à la date où leurs abscisses sont égales : x_A(t) = x_B(t). Si ces abscisses ne deviennent jamais égales, l'écart est minimal à la date où les deux vitesses sont égales.
 :::
 
 ::: verifie À toi : une moto en sens inverse
@@ -375,13 +375,13 @@ Dans le tableau, la période est lue sur le graphe, la pulsation se déduit de T
 
 ::: exemple Lire les grandeurs d'une équation horaire
 
-Valeurs du manuel : x(t) = 3·10⁻² sin(10 t) (SI), mouvement dessiné par le stylet.
+Valeurs du manuel : x(t) = 3·10⁻² sin(10 t) (SI), mouvement dessiné par le stylet. Ici on prend t = 0 à un passage de G par O dans le sens de i⃗, et non à l'instant du lâcher.
 
 1. On compare avec X_m sin(ωt + φ_x) : X_m = 3·10⁻² m, ω = 10 rad/s et φ_x = 0.
 2. La période vient de ω = 2π/T : T = 2π / 10 = 0,2π = 0,63 s.
 3. La fréquence est N = 1/T = 1 / 0,63 = 1,59 Hz : le mobile effectue environ 1,6 oscillations par seconde.
 4. À t = 0,1 s, la phase vaut 10 × 0,1 = 1 rad (calculatrice en radians) : x = 3·10⁻² × sin(1) = 2,5·10⁻² m.
-5. Vérification : |x| = 2,5 cm ne dépasse pas X_m = 3 cm, et à t = T/4 = 0,157 s la phase vaut π/2, donc x = X_m.
+5. Vérification : |x| = 2,5 cm ne dépasse pas X_m = 3 cm, et à t = T/4 = 0,157 s la phase vaut π/2, donc x = X_m. Avec t = 0 au lâcher en +X_m, l'équation serait x = 3·10⁻² sin(10 t + π/2).
 
 :::
 

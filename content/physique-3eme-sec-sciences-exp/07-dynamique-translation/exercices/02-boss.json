@@ -7,7 +7,7 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Dans un train, une voyageuse remarque qu'une bille posée sur une table très lisse roule vers l'arrière du train, alors que personne ne la pousse. Qu'en conclut-on ?",
+      "prompt": "Dans un train, une voyageuse remarque qu'une bille posée sur une table très lisse glisse vers l'arrière du train, alors que personne ne la pousse. Qu'en conclut-on ?",
       "options": [
         {
           "id": "a",
@@ -57,20 +57,24 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "e"]
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
       },
       "explanation": "La deuxième loi ΣF⃗ = m a⃗ impose à a⃗ la direction et le sens de ΣF⃗ ; à masse constante, a = ΣF/m est proportionnelle à ΣF, donc doubler ΣF double a ; et 1 N = 1 kg·m/s². En revanche, a⃗ n'est pas toujours de même sens que v⃗ (un solide qui ralentit a une accélération opposée à sa vitesse), et à même ΣF une masse double divise l'accélération par deux.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un traîneau de masse 50 kg, initialement au repos, est tiré sur un sol horizontal par une corde inclinée de 30° sur l'horizontale. Il atteint la vitesse de 3,0 m/s au bout de 6,0 s. Les frottements équivalent à une force horizontale de valeur 40 N (cos 30° = 0,866 ; g = 9,8 m/s²). Quelle est la valeur de la tension de la corde, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 150\"><title>Solide tiré sur le sol horizontal par une force T inclinée de 30 degrés avec la force de frottement f</title><rect x=\"110\" y=\"76\" width=\"80\" height=\"48\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"50\" y1=\"124\" x2=\"290\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"100\" x2=\"207.2\" y2=\"67\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"214.1,63 208.8,69.9 205.5,64.1\" fill=\"#1d4ed8\"/><line x1=\"150\" y1=\"100\" x2=\"108\" y2=\"100\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"100,100 108,96.6 108,103.4\" fill=\"#c2410c\"/><text x=\"94\" y=\"94\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">f</text><circle cx=\"150\" cy=\"100\" r=\"4.5\" fill=\"#0f172a\"/><path d=\"M184 100 A34 34 0 0 0 179.4 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"202\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text><text x=\"222.1\" y=\"63\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
+      "prompt": "Un traîneau de masse 50 kg, initialement au repos, est tiré sur un sol horizontal par une corde inclinée de 30° sur l'horizontale. Il parcourt 9,0 m en 6,0 s. Les frottements équivalent à une force horizontale de valeur 40 N (cos 30° = 0,866 ; g = 9,8 m/s²). Quelle est la valeur de la tension de la corde, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 150\"><title>Solide tiré sur le sol horizontal par une force T inclinée de 30 degrés avec la force de frottement f</title><rect x=\"110\" y=\"76\" width=\"80\" height=\"48\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"50\" y1=\"124\" x2=\"290\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"100\" x2=\"207.2\" y2=\"67\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"214.1,63 208.8,69.9 205.5,64.1\" fill=\"#1d4ed8\"/><line x1=\"150\" y1=\"100\" x2=\"108\" y2=\"100\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"100,100 108,96.6 108,103.4\" fill=\"#c2410c\"/><text x=\"94\" y=\"94\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">f</text><circle cx=\"150\" cy=\"100\" r=\"4.5\" fill=\"#0f172a\"/><path d=\"M184 100 A34 34 0 0 0 179.4 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"202\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text><text x=\"222.1\" y=\"63\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
       "answerKey": {
         "value": 75,
         "unit": "N",
         "tolerance": 0.5
       },
-      "explanation": "L'accélération est a = v/t = 3,0/6,0 = 0,50 m/s². Projection sur l'axe du mouvement : T cos 30° − f = m a, donc T = (m a + f)/cos 30° = (50 × 0,50 + 40)/0,866 = 65/0,866 ≈ 75 N ✓. Le piège : écrire T − f = m a donnerait 65 N, en oubliant que seule la composante T cos 30° agit dans la direction du mouvement.",
+      "explanation": "Départ du repos : x = ½ a t², donc a = 2x/t² = 2 × 9,0/6,0² = 0,50 m/s². Projection sur l'axe du mouvement : T cos 30° − f = m a, donc T = (m a + f)/cos 30° = (50 × 0,50 + 40)/0,866 = 65/0,866 ≈ 75 N ✓. Le piège : écrire T − f = m a donnerait 65 N, en oubliant que seule la composante T cos 30° agit dans la direction du mouvement.",
       "difficulty": 3
     },
     {

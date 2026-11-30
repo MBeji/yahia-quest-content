@@ -38,7 +38,7 @@ Valeurs d'illustration : masse de la voiture 1 000 kg, mouvement étudié dans 
 **Erreur : croire que Ec est proportionnelle à v, donc que « deux fois plus vite » donne « deux fois plus d'énergie ».** L'erreur tente, parce que la distance parcourue à vitesse constante double quand la vitesse double. Mais Ec contient v² : si v double, Ec est multipliée par 4 ; si v triple, par 9.
 :::
 
-> ⚠️ Pour une vitesse donnée en km/h, on convertit avant de calculer : en prenant 72 au lieu de 20 dans Ec = ½ m v², on obtient 2,6·10⁶ J, soit plus de treize fois la bonne valeur.
+> ⚠️ Pour une vitesse donnée en km/h, on convertit avant de calculer : en prenant 72 au lieu de 20 dans Ec = ½ m v², on obtient 2,6·10⁶ J, soit près de treize fois (3,6² ≈ 13) la bonne valeur.
 
 ::: propriete
 **Ce qu'il faut savoir sur Ec** — Ec = ½ m v² est proportionnelle à m : à vitesse égale, une masse double donne une énergie double. Elle est toujours positive ou nulle, puisque v² ≥ 0. Cas limite : un corps au repos dans un référentiel a, dans ce référentiel, une énergie cinétique nulle.
@@ -248,7 +248,7 @@ Valeurs d'illustration : bille de masse 0,20 kg, fil de longueur ℓ = 0,80 m, l
 :::
 
 ::: propriete
-**Système indéformable ou déformable** — Dans un système indéformable, les forces intérieures s'annulent deux à deux et la somme de leurs travaux est nulle : seules les forces extérieures font varier Ec. Dans un système déformable, la somme des travaux des forces intérieures n'est pas nécessairement nulle. Exemple (valeurs d'illustration) : deux chariots de 0,50 kg et 1,0 kg sont écartés par un ressort sur une table horizontale sans frottement ; ils partent à 2,0 m/s et 1,0 m/s. Seules les forces intérieures du ressort travaillent, donc leur somme vaut ΔEc = ½ × 0,50 × 2,0² + ½ × 1,0 × 1,0² = 1,5 J. Le théorème n'est valable que dans un référentiel galiléen, car sa démonstration utilise la deuxième loi de Newton.
+**Système indéformable ou déformable** — Dans un système indéformable, les forces intérieures s'annulent deux à deux et la somme de leurs travaux est nulle : seules les forces extérieures font varier Ec. Dans un système déformable, la somme des travaux des forces intérieures n'est pas nécessairement nulle. Exemple (valeurs d'illustration) : deux chariots de 0,50 kg et 1,0 kg sont écartés par un ressort sur une table horizontale sans frottement ; ils partent à 2,0 m/s et 1,0 m/s. Seules les forces intérieures du ressort travaillent, donc leur somme vaut ΔEc = ½ × 0,50 × 2,0² + ½ × 1,0 × 1,0² = 1,5 J. Le théorème n'est valable que dans un référentiel galiléen, car sa démonstration utilise la deuxième loi de Newton : de m a = F, on tire dEc/dt = F·v, la puissance de la somme des forces.
 :::
 
 ::: verifie

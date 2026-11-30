@@ -7,28 +7,15 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "On triple la masse d'un corps ponctuel et la valeur de son accélération est multipliée par 2. Par quel facteur la valeur de la somme des forces a-t-elle été multipliée ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Par 1,5"
-        },
-        {
-          "id": "b",
-          "text": "Par 3"
-        },
-        {
-          "id": "c",
-          "text": "Par 5"
-        },
-        {
-          "id": "d",
-          "text": "Par 6"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "ΣF = m a : si m est multipliée par 3 et a par 2, ΣF est multipliée par 3 × 2 = 6 ✓. Additionner les facteurs (5), ne retenir que celui de la masse (3) ou faire leur quotient (1,5) ne respecte pas le produit m a.",
-      "difficulty": 2
+      "type": "numeric",
+      "prompt": "Un chariot de masse 10 kg, initialement au repos, est poussé sur un sol horizontal par une force horizontale constante de valeur 50 N pendant 4,0 s. On cesse alors de le pousser. Les frottements équivalent à une force horizontale de valeur constante 20 N pendant tout le mouvement. Quelle distance parcourt le chariot après avoir cessé d'être poussé, avant de s'arrêter, en m ?",
+      "answerKey": {
+        "value": 36,
+        "unit": "m",
+        "tolerance": 0.5
+      },
+      "explanation": "Phase poussée : ΣF = 50 − 20 = 30 N, donc a₁ = 30/10 = 3,0 m/s² et, après 4,0 s depuis le repos, v = 3,0 × 4,0 = 12 m/s. Phase freinée : seule f agit horizontalement, −f = m a₂, donc a₂ = −20/10 = −2,0 m/s². Le chariot s'arrête quand 0 = v² + 2 a₂ d, soit d = 12²/(2 × 2,0) = 144/4,0 = 36 m ✓. Garder a₁ pour la phase freinée serait une erreur : la force motrice a disparu, l'accélération change.",
+      "difficulty": 3
     },
     {
       "type": "numeric",

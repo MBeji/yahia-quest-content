@@ -19,7 +19,7 @@ Peut-on tous les expliquer avec un petit nombre d'interactions, et lesquelles ?
 | électromagnétique | les corps qui ont une charge électrique | attractive ou répulsive, selon les signes des charges | l'électricité, le magnétisme, la lumière                |
 | forte             | les nucléons du noyau                   | attractive                                            | la cohésion du noyau (notions suivantes)                |
 
-Dans le tableau, la colonne « agit sur » dit à quoi s'applique chaque interaction : il suffit de regarder la propriété du corps (masse, charge, ou appartenance au noyau) pour savoir quelle interaction est en jeu. L'électromagnétique réunit l'interaction électrique et l'interaction magnétique, unifiées par Maxwell en 1860.
+Dans le tableau, la colonne « agit sur » dit à quoi s'applique chaque interaction : chaque propriété du corps (masse, charge, appartenance au noyau) ouvre une interaction ; un même corps peut en subir plusieurs, comme le proton. L'électromagnétique réunit l'interaction électrique et l'interaction magnétique, unifiées par Maxwell en 1860.
 
 ::: exemple Associer un phénomène à son interaction
 
@@ -161,7 +161,7 @@ Reprendre les valeurs des notions précédentes pour le proton A.
 2. La répulsion électrique de l'autre proton vaut environ 10 N, dirigée à l'opposé de lui.
 3. Sans autre interaction, la résultante serait une répulsion d'environ 10 N : le proton partirait, et le noyau se disloquerait.
 4. Or le noyau est stable : il existe donc une attraction supplémentaire, plus intense que cette répulsion, qui s'exerce sur A. C'est l'interaction forte.
-5. Le neutron n'a pas de charge, donc il ne subit pas la répulsion électrique ; pourtant il reste dans le noyau. L'interaction forte agit donc aussi sur les neutrons, pas seulement sur les protons.
+5. Le neutron, sans charge, n'est retenu ni par l'interaction électrique ni, en pratique, par la gravitation (de l'ordre de 10⁻³⁵ N) ; il se déplace pourtant à plus de 30 000 km·s⁻¹ sans quitter le noyau : l'interaction forte agit donc aussi sur lui, pas seulement sur les protons.
 
 :::
 
@@ -215,7 +215,7 @@ Trois situations : a) deux nucléons d'un même noyau, à 2,4·10⁻¹⁵ m ; b)
 **Caractères de l'interaction forte** — Elle est attractive, elle s'exerce entre les nucléons (protons et neutrons), sa portée est de l'ordre de 10⁻¹⁵ m et, dans le noyau, elle est beaucoup plus intense que l'interaction électrique (de l'ordre de 100 fois). Cas limite : à une distance bien supérieure à la taille du noyau, elle est négligeable.
 :::
 
-::: verifie À toi : une distance mille fois trop grande
+::: verifie À toi : deux nucléons éloignés
 Deux nucléons sont distants de 10⁻¹² m. De combien de fois cette distance dépasse-t-elle la portée de l'interaction forte, et que conclure ?
 
 ---
@@ -257,7 +257,7 @@ On compare l'hélium et l'uranium (on compte les partenaires, pas les valeurs de
 :::
 
 ::: propriete
-**Limite de l'interaction forte** — Quand le nombre de protons est élevé, l'interaction électrique prend le pas sur l'interaction forte : les noyaux lourds, comme l'uranium, sont instables. Cas contraire : les noyaux légers, comme l'hélium, sont stables.
+**Limite de l'interaction forte** — Quand le nombre de protons est élevé, l'interaction électrique prend le pas sur l'interaction forte : les noyaux lourds, comme l'uranium, sont instables. Cas contraire : dans les noyaux à peu de protons, comme l'hélium ⁴₂He, la répulsion électrique reste dominée par l'interaction forte. L'instabilité ne dépend pas que du nombre de protons : ne retiens pas « léger ⇒ stable ».
 :::
 
 ::: verifie À toi : un noyau de 20 protons

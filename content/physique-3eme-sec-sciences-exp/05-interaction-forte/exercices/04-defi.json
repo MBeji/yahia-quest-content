@@ -8,24 +8,24 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La répulsion électrique entre deux protons vaut 10 N quand ils sont distants de 4,8·10⁻¹⁵ m. Quelle valeur prend-elle à la distance d = 1,0·10⁻¹⁵ m, en N ? Arrondis à l'unité.",
+      "prompt": "On veut que deux protons se repoussent avec une force égale au poids d'un objet de 0,50 kg (g = 9,8 N·kg⁻¹). Quelle distance doit séparer leurs centres, en 10⁻¹⁵ m ? Données : charge élémentaire 1,6·10⁻¹⁹ C, constante de Coulomb 9·10⁹ SI. Arrondis au dixième.",
       "answerKey": {
-        "value": 230,
-        "tolerance": 2,
-        "unit": "N"
+        "value": 6.9,
+        "tolerance": 0.1,
+        "unit": "× 10⁻¹⁵ m"
       },
-      "explanation": "La force varie en 1/d² : d est divisée par 4,8, donc F est multipliée par 4,8² = 23,04 et vaut 10 × 23,04 = 230 N ✓. Contrôle direct : F = k·e² / d² = 9·10⁹ × (1,6·10⁻¹⁹)² / (1,0·10⁻¹⁵)² = 2,304·10⁻²⁸ / 1,0·10⁻³⁰ = 230 N.",
-      "difficulty": 2
+      "explanation": "Le poids vaut P = m·g = 0,50 × 9,8 = 4,9 N. De F = k·e² / d², on tire d² = k·e² / P = 2,304·10⁻²⁸ / 4,9 = 4,70·10⁻²⁹ m², donc d = 6,86·10⁻¹⁵ m, soit 6,9 en unités de 10⁻¹⁵ m ✓. Contrôle : la force varie en 1/d² ; une force deux fois plus faible demande une distance √2 ≈ 1,41 fois plus grande.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une force de 40 N repousse deux protons l'un de l'autre. Quelle distance, en 10⁻¹⁵ m, sépare leurs centres ? (e = 1,6·10⁻¹⁹ C ; k = 9·10⁹ N·m²·C⁻²). Arrondis au dixième.",
+      "prompt": "Une force de 16 N repousse deux protons l'un de l'autre. Quelle distance, en 10⁻¹⁵ m, sépare leurs centres ? (e = 1,6·10⁻¹⁹ C ; k = 9·10⁹ N·m²·C⁻²). Arrondis au dixième.",
       "answerKey": {
-        "value": 2.4,
+        "value": 3.8,
         "tolerance": 0.05,
         "unit": "× 10⁻¹⁵ m"
       },
-      "explanation": "De F = k·e² / d², on tire d² = k·e² / F = 2,304·10⁻²⁸ / 40 = 5,76·10⁻³⁰ m², donc d = 2,4·10⁻¹⁵ m, soit 2,4 en unités de 10⁻¹⁵ m ✓. C'est la distance entre les centres de deux protons jointifs de rayon 1,2·10⁻¹⁵ m.",
+      "explanation": "De F = k·e² / d², on tire d² = k·e² / F = 2,304·10⁻²⁸ / 16 = 1,44·10⁻²⁹ m², donc d = 3,8·10⁻¹⁵ m, soit 3,8 en unités de 10⁻¹⁵ m ✓. Cette distance est comprise entre 2,4·10⁻¹⁵ m (protons jointifs) et 4,8·10⁻¹⁵ m (un neutron entre les deux) : l'ordre de grandeur est cohérent avec le modèle du noyau.",
       "difficulty": 3
     },
     {
@@ -50,7 +50,10 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "c"]
+        "correct": [
+          "a",
+          "c"
+        ]
       },
       "explanation": "Les deux forces varient en 1/d² : doubler d multiplie d² par 4 et divise chacune des forces par 4 ✓. Leur rapport ne change donc pas et reste de l'ordre de 10³⁶ ✓. La gravitation n'est pas divisée par 2 (variation en 1/d, et non en 1/d²), et le rapport n'est pas divisé par 4 puisque les deux forces le sont.",
       "difficulty": 3
@@ -106,8 +109,7 @@
         },
         {
           "id": "c",
-          "text": "Il suffit qu'elle soit de l'ordre de 10⁻³⁶ N, car elle s'ajoute à la gravitation",
-          "misconceptionTag": "phys.forte.gravitation-explique-cohesion"
+          "text": "Elle doit valoir exactement 10 N + 8·10⁻³⁶ N, ni plus ni moins"
         },
         {
           "id": "d",
@@ -115,7 +117,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour que A reste lié, l'attraction totale doit l'emporter sur la répulsion de 10 N ; la gravitation (8·10⁻³⁶ N) apporte une contribution négligeable, donc l'attraction forte doit dépasser environ 10 N ✓. Une attraction de l'ordre de 10⁻³⁶ N serait écrasée par la répulsion ; et une attraction inférieure à 10 N laisserait la répulsion l'emporter.",
+      "explanation": "Pour que A reste lié, l'attraction totale doit l'emporter sur la répulsion de 10 N ; la gravitation (8·10⁻³⁶ N) apporte une contribution négligeable, donc l'attraction forte doit dépasser environ 10 N ✓. Elle n'a pas à égaler exactement la répulsion : il suffit qu'elle la dépasse, et la gravitation n'y change rien en pratique ; une attraction inférieure à 10 N laisserait la répulsion l'emporter.",
       "difficulty": 3
     }
   ]
