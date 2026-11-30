@@ -1,0 +1,133 @@
+{
+  "title": "Test de compréhension ⭐ : Cinématique d'un solide en translation",
+  "questions": [
+    {
+      "prompt": "Une valise est posée sur le porte-bagages d'un train qui roule à vitesse constante sur une voie rectiligne. Quelle affirmation est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est au repos dans le référentiel du train et dans le référentiel terrestre",
+          "misconceptionTag": "phys.cin.mouvement-independant-du-referentiel"
+        },
+        {
+          "id": "b",
+          "text": "Elle est en mouvement dans le référentiel du train et au repos dans le référentiel terrestre"
+        },
+        {
+          "id": "c",
+          "text": "Elle est en mouvement dans le référentiel du train et dans le référentiel terrestre",
+          "misconceptionTag": "phys.cin.mouvement-independant-du-referentiel"
+        },
+        {
+          "id": "d",
+          "text": "Elle est au repos dans le référentiel du train et en mouvement dans le référentiel terrestre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans le référentiel du train, la valise garde une position fixe par rapport au porte-bagages : elle y est au repos. Dans le référentiel terrestre, sa position change au cours du temps : elle y est en mouvement rectiligne ✓. Le repos et le mouvement dépendent du référentiel : une même valise peut être au repos dans l'un et en mouvement dans l'autre, mais pas au repos dans les deux, ni en mouvement dans les deux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un point a pour équations horaires x = 3t et y = 2t + 1 (en m, avec t en s). Quelle est l'équation cartésienne de sa trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2x/3 + 1"
+        },
+        {
+          "id": "b",
+          "text": "y = 2t + 1",
+          "misconceptionTag": "phys.cin.equation-trajectoire-prise-pour-horaire"
+        },
+        {
+          "id": "c",
+          "text": "y = 3x/2 + 1"
+        },
+        {
+          "id": "d",
+          "text": "y = 6x + 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour obtenir l'équation de la trajectoire, on élimine t : x = 3t donne t = x/3, puis y = 2 × (x/3) + 1 = 2x/3 + 1 ✓. Une relation qui contient encore la date, comme y = 2t + 1, est une équation horaire : elle donne y à chaque date mais ne relie pas y à x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À un instant donné, un mobile a pour coordonnées de vitesse v_x = 2,0 m/s et v_y = −1,5 m/s. Quelle est la valeur de sa vitesse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5 m/s",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "b",
+          "text": "2,5 m/s"
+        },
+        {
+          "id": "c",
+          "text": "3,5 m/s",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "6,3 m/s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur est ‖v⃗‖ = √(v_x² + v_y²) = √(2,0² + 1,5²) = √6,25 = 2,5 m/s ✓. On n'additionne pas les composantes : 2,0 + 1,5 = 3,5 et 2,0 − 1,5 = 0,5 ne sont pas la valeur de la vitesse, qui est l'hypoténuse du triangle des composantes. Quant à 6,3 (soit 6,25), c'est le carré de la valeur : il manque la racine carrée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un mobile en mouvement rectiligne a un vecteur vitesse v⃗ = −4 i⃗ et un vecteur accélération constant a⃗ = −2 i⃗ (unités SI). Quelle est la nature de son mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rectiligne uniformément retardé, car la vitesse est négative",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "b",
+          "text": "Rectiligne uniforme, car l'accélération est constante"
+        },
+        {
+          "id": "c",
+          "text": "Rectiligne uniformément accéléré, car a⃗ et v⃗ ont le même sens"
+        },
+        {
+          "id": "d",
+          "text": "Rectiligne uniformément retardé, car l'accélération est négative",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les vecteurs a⃗ = −2 i⃗ et v⃗ = −4 i⃗ ont le même sens : a⃗·v⃗ = (−2) × (−4) = 8 > 0, donc le mouvement est uniformément accéléré ✓ (la valeur de la vitesse passe de 4 m/s à des valeurs de plus en plus grandes). Le signe de a seul ne décide pas : un mouvement n'est retardé que si a⃗·v⃗ < 0. Une accélération constante non nulle ne donne pas non plus un mouvement uniforme, puisque la vitesse varie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un point est animé d'un mouvement rectiligne sinusoïdal. Au moment où il passe par le milieu O de sa trajectoire, que valent sa vitesse et son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse est nulle et l'accélération est maximale en valeur absolue",
+          "misconceptionTag": "phys.cin.sinusoidal-vitesse-max-aux-extremites"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse et l'accélération sont toutes deux nulles"
+        },
+        {
+          "id": "c",
+          "text": "La vitesse et l'accélération sont toutes deux maximales en valeur absolue"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse est maximale en valeur absolue et l'accélération est nulle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En O, l'élongation est x = 0, donc a = −ω² x = 0 ; et v² = ω²(X_m² − x²) est maximale : |v| = V_m = ω X_m ✓. C'est l'inverse aux extrémités du segment, où le mobile rebrousse chemin : v = 0 et |a| = ω² X_m. La vitesse et l'accélération ne sont jamais maximales en même temps, car elles dépendent de x en sens opposés.",
+      "difficulty": 2
+    }
+  ]
+}

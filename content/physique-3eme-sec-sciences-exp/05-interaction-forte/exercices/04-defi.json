@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Des protons aux échelles de la matière",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On veut que deux protons se repoussent avec une force égale au poids d'un objet de 0,50 kg (g = 9,8 N·kg⁻¹). Quelle distance doit séparer leurs centres, en 10⁻¹⁵ m ? Données : charge élémentaire 1,6·10⁻¹⁹ C, constante de Coulomb 9·10⁹ SI. Arrondis au dixième.",
+      "answerKey": {
+        "value": 6.9,
+        "tolerance": 0.1,
+        "unit": "× 10⁻¹⁵ m"
+      },
+      "explanation": "Le poids vaut P = m·g = 0,50 × 9,8 = 4,9 N. De F = k·e² / d², on tire d² = k·e² / P = 2,304·10⁻²⁸ / 4,9 = 4,70·10⁻²⁹ m², donc d = 6,86·10⁻¹⁵ m, soit 6,9 en unités de 10⁻¹⁵ m ✓. Contrôle : la force varie en 1/d² ; une force deux fois plus faible demande une distance √2 ≈ 1,41 fois plus grande.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une force de 16 N repousse deux protons l'un de l'autre. Quelle distance, en 10⁻¹⁵ m, sépare leurs centres ? (e = 1,6·10⁻¹⁹ C ; k = 9·10⁹ N·m²·C⁻²). Arrondis au dixième.",
+      "answerKey": {
+        "value": 3.8,
+        "tolerance": 0.05,
+        "unit": "× 10⁻¹⁵ m"
+      },
+      "explanation": "De F = k·e² / d², on tire d² = k·e² / F = 2,304·10⁻²⁸ / 16 = 1,44·10⁻²⁹ m², donc d = 3,8·10⁻¹⁵ m, soit 3,8 en unités de 10⁻¹⁵ m ✓. Cette distance est comprise entre 2,4·10⁻¹⁵ m (protons jointifs) et 4,8·10⁻¹⁵ m (un neutron entre les deux) : l'ordre de grandeur est cohérent avec le modèle du noyau.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On double la distance entre deux protons du noyau. Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La répulsion électrique est divisée par 4"
+        },
+        {
+          "id": "b",
+          "text": "La force gravitationnelle est divisée par 2"
+        },
+        {
+          "id": "c",
+          "text": "Le rapport F(électrique) / F(gravitationnelle) reste de l'ordre de 10³⁶"
+        },
+        {
+          "id": "d",
+          "text": "Le rapport F(électrique) / F(gravitationnelle) est divisé par 4"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Les deux forces varient en 1/d² : doubler d multiplie d² par 4 et divise chacune des forces par 4 ✓. Leur rapport ne change donc pas et reste de l'ordre de 10³⁶ ✓. La gravitation n'est pas divisée par 2 (variation en 1/d, et non en 1/d²), et le rapport n'est pas divisé par 4 puisque les deux forces le sont.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un texte décrit une interaction « universelle : chaque particule la ressent en fonction de sa masse, elle agit à très grande distance et elle est attractive ». À quelle échelle prédomine-t-elle, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'échelle atomique, car elle agit entre les électrons et le noyau"
+        },
+        {
+          "id": "b",
+          "text": "À l'échelle astronomique, car les astres sont globalement neutres"
+        },
+        {
+          "id": "c",
+          "text": "À l'échelle du noyau, car elle est universelle",
+          "misconceptionTag": "phys.forte.gravitation-explique-cohesion"
+        },
+        {
+          "id": "d",
+          "text": "À l'échelle humaine, car tout corps a une masse",
+          "misconceptionTag": "phys.forte.echelle-interaction-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une interaction qui dépend de la masse, de grande portée et attractive est la gravitation. Elle prédomine à l'échelle astronomique, car les astres sont globalement neutres et l'interaction électromagnétique y est négligeable ✓. À l'échelle du noyau sa valeur (environ 10⁻³⁵ N) est négligeable, et à l'échelle humaine ou atomique l'électromagnétique l'emporte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quatre nucléons jointifs sont alignés : un proton, deux neutrons, un proton, chacun de rayon 1,2·10⁻¹⁵ m. La répulsion entre deux protons séparés par un seul neutron (d = 4,8·10⁻¹⁵ m) vaut 10 N. Quelle est la valeur de la répulsion entre les deux protons de cet alignement, en N ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 4.4,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "Entre les centres des deux protons, il y a 3 diamètres de nucléon : d = 6r = 6 × 1,2·10⁻¹⁵ = 7,2·10⁻¹⁵ m, soit 1,5 fois 4,8·10⁻¹⁵ m. La force varie en 1/d², donc elle est divisée par 1,5² = 2,25 : F = 10 / 2,25 = 4,4 N ✓. Contrôle direct : k·e² / d² = 2,304·10⁻²⁸ / (7,2·10⁻¹⁵)² = 2,304·10⁻²⁸ / 5,18·10⁻²⁹ = 4,4 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le modèle du manuel, la répulsion électrique entre deux protons séparés par un neutron vaut 10 N et leur attraction gravitationnelle 8·10⁻³⁶ N. Pour que le proton A reste lié au noyau, que doit être l'attraction forte qui s'exerce sur lui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il suffit qu'elle dépasse 8·10⁻³⁶ N, la valeur de la gravitation",
+          "misconceptionTag": "phys.forte.gravitation-explique-cohesion"
+        },
+        {
+          "id": "b",
+          "text": "Elle doit dépasser environ 10 N, la gravitation étant négligeable"
+        },
+        {
+          "id": "c",
+          "text": "Elle doit valoir exactement 10 N + 8·10⁻³⁶ N, ni plus ni moins"
+        },
+        {
+          "id": "d",
+          "text": "Elle doit être inférieure à 10 N, sinon les protons se rapprocheraient trop"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour que A reste lié, l'attraction totale doit l'emporter sur la répulsion de 10 N ; la gravitation (8·10⁻³⁶ N) apporte une contribution négligeable, donc l'attraction forte doit dépasser environ 10 N ✓. Elle n'a pas à égaler exactement la répulsion : il suffit qu'elle la dépasse, et la gravitation n'y change rien en pratique ; une attraction inférieure à 10 N laisserait la répulsion l'emporter.",
+      "difficulty": 3
+    }
+  ]
+}

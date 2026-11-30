@@ -1,0 +1,162 @@
+{
+  "title": "⭐ Exercice : Premiers pas en dynamique",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Qu'est-ce qu'un référentiel galiléen ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un référentiel où tout corps reste toujours immobile"
+        },
+        {
+          "id": "b",
+          "text": "Un référentiel lié à un véhicule en mouvement quelconque",
+          "misconceptionTag": "phys.dyn.referentiel-vehicule-galileen"
+        },
+        {
+          "id": "c",
+          "text": "Un référentiel où un corps sans force finit par s'arrêter"
+        },
+        {
+          "id": "d",
+          "text": "Un référentiel où le principe d'inertie est bien vérifié"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un référentiel galiléen est un référentiel où la première loi de Newton (principe d'inertie) est vérifiée : un corps soumis à des forces qui se compensent y reste au repos ou garde un mouvement rectiligne uniforme. Le référentiel d'un véhicule qui freine, accélère ou tourne n'en est pas un.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un chariot de masse 5,0 kg est soumis à deux forces horizontales : 30 N vers la droite et 10 N vers la gauche. Quelle est la valeur de son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 m/s²",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "b",
+          "text": "4,0 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "6,0 m/s²",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "8,0 m/s²",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux forces sont opposées : ΣF = 30 − 10 = 20 N vers la droite, puis a = ΣF/m = 20/5,0 = 4,0 m/s² ✓. Additionner les valeurs (40 N) donne 8,0 m/s², et oublier l'une des deux forces donne 6,0 ou 2,0 m/s².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que signifie « une force de valeur 1 newton » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle communique une accélération de 1 m/s² à un corps de masse 1 kg"
+        },
+        {
+          "id": "b",
+          "text": "Elle communique une accélération de 1 m/s² à un corps de masse 1 g"
+        },
+        {
+          "id": "c",
+          "text": "Elle maintient une vitesse de 1 m/s pour un corps de masse 1 kg",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        },
+        {
+          "id": "d",
+          "text": "Elle communique une accélération de 9,8 m/s² à un corps de masse 1 kg",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "D'après ΣF = m a, 1 N = 1 kg × 1 m/s² : c'est la valeur de la force qui communique 1 m/s² à 1 kg ✓. Une force ne maintient pas une vitesse, elle la change. Avec 1 g il suffirait de 0,001 N ; et 9,8 m/s² correspond à la chute libre, donc au poids d'un corps de 1 kg (9,8 N), pas à 1 N.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux wagons de masses 4,0 kg et 6,0 kg, reliés par un fil, sont tirés sans frottement sur un rail horizontal par une force horizontale de 20 N. Quelle est la valeur de l'accélération de leur centre d'inertie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "2,0 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "3,3 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "5,0 m/s²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour le système des deux wagons et du fil, seule la force de 20 N est extérieure : la tension du fil est intérieure. Le théorème du centre d'inertie donne F = (m1 + m2) a_G, donc a_G = 20/(4,0 + 6,0) = 2,0 m/s² ✓. Utiliser une seule masse donne 5,0 m/s² (4,0 kg) ou 3,3 m/s² (6,0 kg) : c'est la masse totale du système qui intervient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux solides de masses 2 kg et 4 kg, partis du repos, glissent sans frottement sur la même pente. Que peut-on dire de leurs accélérations ?\n<svg viewBox=\"0 0 340 219\"><title>Deux solides de masses différentes posés sur la même pente lisse</title><polygon points=\"50,40 275.2,170 50,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M64 170 L64 156 L50 156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M235.2 170 A40 40 0 0 1 240.5 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"219.2\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><polygon points=\"97.6,67.5 137.5,90.5 151.5,66.3 111.6,43.3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"143.5\" y=\"40.9\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2 kg</text><polygon points=\"183.2,116.9 223,139.9 237,115.7 197.2,92.7\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"229.1\" y=\"90.3\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4 kg</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle du solide de 4 kg est le double de celle du solide de 2 kg",
+          "misconceptionTag": "phys.dyn.acceleration-depend-masse"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont égales à g, comme en chute libre"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont égales, car la masse se simplifie dans a = g sin α"
+        },
+        {
+          "id": "d",
+          "text": "Celle du solide de 2 kg est le double de celle du solide de 4 kg",
+          "misconceptionTag": "phys.dyn.acceleration-depend-masse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour chaque solide, la projection sur la ligne de plus grande pente donne m g sin α = m a : la masse se simplifie et a = g sin α est la même pour les deux ✓. Une accélération qui doublerait avec la masse (ou en sens inverse) n'apparaît dans aucune formule ; et a = g n'est vraie qu'en chute libre, pour une pente de 90°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une caisse de 30 kg est tirée à vitesse constante sur un sol horizontal par une force horizontale de 120 N. Quelle est la valeur de la force de frottement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 N"
+        },
+        {
+          "id": "b",
+          "text": "90 N"
+        },
+        {
+          "id": "c",
+          "text": "120 N"
+        },
+        {
+          "id": "d",
+          "text": "294 N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La vitesse est constante en ligne droite : a⃗ = 0⃗, donc ΣF⃗ = 0⃗ ; sur l'horizontale, F − f = 0 et f = F = 120 N ✓. La masse n'intervient pas (294 N serait la valeur du poids) ; un frottement nul ferait accélérer la caisse sous la force de 120 N.",
+      "difficulty": 2
+    }
+  ]
+}
