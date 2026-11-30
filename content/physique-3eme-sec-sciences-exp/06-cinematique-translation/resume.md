@@ -1,0 +1,10 @@
+# 📜 Résumé : Cinématique d'un solide en translation
+
+- **Référentiel** : objet de référence + repère d'espace R(O, i⃗, j⃗, k⃗) + repère de temps (origine t = 0, horloge). Repos, mouvement, trajectoire, vitesse et accélération dépendent du référentiel ; terrestre (laboratoire) pour la surface de la Terre, géocentrique pour la Lune et les satellites, héliocentrique et de Copernic pour les planètes et les étoiles.
+- **Vecteur position et équations horaires** : OM⃗ = x i⃗ + y j⃗ + z k⃗ ; x(t), y(t), z(t) sont les équations horaires ; éliminer t donne l'équation cartésienne de la trajectoire, qui ne contient pas la date. Pour un mouvement rectiligne, OM⃗ = x i⃗.
+- **Vecteur vitesse** : v⃗ = dOM⃗/dt = v_x i⃗ + v_y j⃗ + v_z k⃗ ; ‖v⃗‖ = √(v_x² + v_y² + v_z²) (jamais la somme des composantes) ; v⃗ est tangent à la trajectoire, dans le sens du mouvement. Pour un solide en translation, on étudie son centre d'inertie G ; v ≈ e/Δt avec un carton de largeur e si Δt est faible.
+- **Vecteur accélération** : a⃗ = dv⃗/dt = d²OM⃗/dt² ; dans le repère de Frenet, a⃗ = (dv/dt) T⃗ + (v²/r) N⃗. Trajectoire rectiligne : a_N = 0. Cercle à valeur de vitesse constante : a⃗ = (v²/r) N⃗, radial et centripète, non nul.
+- **Mouvement rectiligne uniforme** : a⃗ = 0⃗, v constante, x = v₀ t + x₀ (x₀ : abscisse initiale, à ne pas oublier). Deux mobiles se croisent quand leurs abscisses sont égales.
+- **Mouvement rectiligne uniformément varié** : a constante, v = a t + v₀, x = ½ a t² + v₀ t + x₀ ; accéléré si a⃗·v⃗ ⩾ 0, retardé si a⃗·v⃗ < 0 (le signe de a seul ne suffit pas) ; v₂² − v₁² = 2a(x₂ − x₁) ; départ du repos : x = ½ a t² et v² = 2a x.
+- **Mouvement rectiligne sinusoïdal : élongation** : x(t) = X_m sin(ωt + φ_x), ω = 2π/T = 2πN, N = 1/T ; X_m en m, T en s, N en Hz, ω en rad/s. La phase initiale se détermine avec x(0) et le signe de v(0) (cos φ_x du signe de v(0)).
+- **Mouvement rectiligne sinusoïdal : vitesse et accélération** : v = V_m sin(ωt + φ_v), V_m = ωX_m, φ_v = φ_x + π/2 ; a = −ω² x, A_m = ω²X_m, φ_a = φ_x + π ; v²/ω² + x² = X_m² et d²x/dt² + ω²x = 0. En O : |v| = V_m et a = 0 ; en A et B : v = 0 et |a| = A_m.

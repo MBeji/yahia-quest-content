@@ -1,0 +1,139 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : De la somme des forces au mouvement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans un train, une voyageuse remarque qu'une bille posée sur une table très lisse roule vers l'arrière du train, alors que personne ne la pousse. Qu'en conclut-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le train accélère, mais son référentiel reste galiléen, puisque aucune force n'agit sur la bille",
+          "misconceptionTag": "phys.dyn.referentiel-vehicule-galileen"
+        },
+        {
+          "id": "b",
+          "text": "Le train roule à vitesse constante, et une force de la table pousse la bille vers l'arrière"
+        },
+        {
+          "id": "c",
+          "text": "Le référentiel terrestre n'est pas galiléen, car la bille s'y déplace sans être poussée"
+        },
+        {
+          "id": "d",
+          "text": "Le train accélère : son référentiel n'est pas galiléen, et la bille garde sa vitesse vue du sol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par rapport au sol, la bille, sans force horizontale, garde sa vitesse ; le train accélère et la dépasse vers l'avant : dans le train, la bille semble reculer. Dans ce référentiel le principe d'inertie n'est plus vérifié : il n'est pas galiléen. Le référentiel terrestre, lui, reste galiléen pour cette expérience courte.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un solide de masse m, étudié dans un référentiel galiléen, est soumis à une somme de forces ΣF⃗ non nulle. Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vecteur accélération a⃗ a la même direction et le même sens que ΣF⃗"
+        },
+        {
+          "id": "b",
+          "text": "Si la valeur de ΣF double à masse constante, la valeur de l'accélération double"
+        },
+        {
+          "id": "c",
+          "text": "Le vecteur accélération a⃗ est toujours de même sens que le vecteur vitesse v⃗"
+        },
+        {
+          "id": "d",
+          "text": "Pour une même somme de forces, un solide de masse double a une accélération de valeur double"
+        },
+        {
+          "id": "e",
+          "text": "Le newton est égal à un kilogramme-mètre par seconde au carré"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "La deuxième loi ΣF⃗ = m a⃗ impose à a⃗ la direction et le sens de ΣF⃗ ; à masse constante, a = ΣF/m est proportionnelle à ΣF, donc doubler ΣF double a ; et 1 N = 1 kg·m/s². En revanche, a⃗ n'est pas toujours de même sens que v⃗ (un solide qui ralentit a une accélération opposée à sa vitesse), et à même ΣF une masse double divise l'accélération par deux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un traîneau de masse 50 kg, initialement au repos, est tiré sur un sol horizontal par une corde inclinée de 30° sur l'horizontale. Il atteint la vitesse de 3,0 m/s au bout de 6,0 s. Les frottements équivalent à une force horizontale de valeur 40 N (cos 30° = 0,866 ; g = 9,8 m/s²). Quelle est la valeur de la tension de la corde, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 150\"><title>Solide tiré sur le sol horizontal par une force T inclinée de 30 degrés avec la force de frottement f</title><rect x=\"110\" y=\"76\" width=\"80\" height=\"48\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"50\" y1=\"124\" x2=\"290\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"100\" x2=\"207.2\" y2=\"67\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"214.1,63 208.8,69.9 205.5,64.1\" fill=\"#1d4ed8\"/><line x1=\"150\" y1=\"100\" x2=\"108\" y2=\"100\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"100,100 108,96.6 108,103.4\" fill=\"#c2410c\"/><text x=\"94\" y=\"94\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">f</text><circle cx=\"150\" cy=\"100\" r=\"4.5\" fill=\"#0f172a\"/><path d=\"M184 100 A34 34 0 0 0 179.4 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"202\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text><text x=\"222.1\" y=\"63\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
+      "answerKey": {
+        "value": 75,
+        "unit": "N",
+        "tolerance": 0.5
+      },
+      "explanation": "L'accélération est a = v/t = 3,0/6,0 = 0,50 m/s². Projection sur l'axe du mouvement : T cos 30° − f = m a, donc T = (m a + f)/cos 30° = (50 × 0,50 + 40)/0,866 = 65/0,866 ≈ 75 N ✓. Le piège : écrire T − f = m a donnerait 65 N, en oubliant que seule la composante T cos 30° agit dans la direction du mouvement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide de masse 0,50 kg glisse vers le bas d'un plan incliné de 30° ; les frottements équivalent à une force de valeur constante f = 2,0 N, parallèle à la pente. Quelle est la valeur de son accélération (g = 9,8 m/s²) ?\n<svg viewBox=\"0 0 340 219\"><title>Plan incliné d'angle 30 degrés sur l'horizontale avec un solide posé sur la pente</title><polygon points=\"50,40 275.2,170 50,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M64 170 L64 156 L50 156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M235.2 170 A40 40 0 0 1 240.5 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"219.2\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text><polygon points=\"131.4,87 171.2,110 185.2,85.8 145.4,62.8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,9 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "2,9 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "4,9 m/s²",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "8,9 m/s²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Projection sur la ligne de plus grande pente, dans le sens du mouvement : m g sin α − f = m a, donc a = g sin α − f/m = 4,9 − 2,0/0,50 = 4,9 − 4,0 = 0,9 m/s² ✓. Ignorer le frottement donne 4,9 m/s² ; oublier de diviser f par m donne 2,9 m/s² ; compter f dans le sens du mouvement donne 8,9 m/s².",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chariot de masse 0,80 kg est lâché sans vitesse initiale sur un rail incliné de 30°. Le graphe v² = f(x) obtenu est une droite qui passe par l'origine et par les points (x = 1,0 m ; v² = 3,0 m²/s²) et (x = 2,0 m ; v² = 6,0 m²/s²). Quelle est la valeur de la force de frottement, en N, arrondie au centième (g = 9,8 m/s²) ?\n<svg viewBox=\"0 0 340 200\"><title>Graphe v² en fonction de x : droite passant par l'origine et par les points (1,0 ; 3,0) et (2,0 ; 6,0)</title><line x1=\"62\" y1=\"170\" x2=\"62\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"62\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"111.6\" y1=\"170\" x2=\"111.6\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"111.6\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,5</text><line x1=\"161.2\" y1=\"170\" x2=\"161.2\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"161.2\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,0</text><line x1=\"210.8\" y1=\"170\" x2=\"210.8\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"210.8\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,5</text><line x1=\"260.3\" y1=\"170\" x2=\"260.3\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"260.3\" y=\"188\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,0</text><line x1=\"57\" y1=\"170\" x2=\"62\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"174\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"57\" y1=\"130.6\" x2=\"62\" y2=\"130.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"134.6\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"57\" y1=\"91.1\" x2=\"62\" y2=\"91.1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"95.1\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"57\" y1=\"51.7\" x2=\"62\" y2=\"51.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"54\" y=\"55.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"62\" y1=\"170\" x2=\"311\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"318,170 311,172.9 311,167.1\" fill=\"#0f172a\"/><line x1=\"62\" y1=\"170\" x2=\"62\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"62,18 64.9,25 59.1,25\" fill=\"#0f172a\"/><text x=\"316\" y=\"188\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><text x=\"68\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v² (m²/s²)</text><line x1=\"62\" y1=\"170\" x2=\"300\" y2=\"28\" stroke=\"#0f6e56\" stroke-width=\"2.2\"/><circle cx=\"161.2\" cy=\"110.8\" r=\"3.8\" fill=\"#1d4ed8\"/><circle cx=\"260.3\" cy=\"51.7\" r=\"3.8\" fill=\"#1d4ed8\"/></svg>",
+      "answerKey": {
+        "value": 2.72,
+        "unit": "N",
+        "tolerance": 0.01
+      },
+      "explanation": "La pente de la droite vaut k = 6,0/2,0 = 3,0 m/s², et k = 2a, donc a = 1,5 m/s². Le théorème sur la ligne de plus grande pente donne m g sin α − f = m a, donc f = m (g sin α − a) = 0,80 × (4,9 − 1,5) = 0,80 × 3,4 = 2,72 N ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une voiture de masse 900 kg, partie du repos, est soumise à une force motrice horizontale constante de valeur 1500 N. On relève ses positions aux dates t = 1 ; 2 ; 3 ; 4 s : x = 0,6 ; 2,4 ; 5,4 ; 9,6 m. Quelle est la valeur des frottements ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "420 N"
+        },
+        {
+          "id": "b",
+          "text": "960 N",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        },
+        {
+          "id": "c",
+          "text": "1080 N",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "1500 N"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rapport x/t² vaut 0,6 m/s² à chaque date : x = ½ a t² donne a = 1,2 m/s². Le théorème donne F − f = m a, donc f = 1500 − 900 × 1,2 = 1500 − 1080 = 420 N ✓. Lire la pente 0,6 comme l'accélération donnerait 960 N ; confondre f et m a (en oubliant F) donnerait 1080 N.",
+      "difficulty": 3
+    }
+  ]
+}
