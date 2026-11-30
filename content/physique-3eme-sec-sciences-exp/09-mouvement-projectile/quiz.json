@@ -1,0 +1,133 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvement d'un projectile",
+  "questions": [
+    {
+      "prompt": "Une balle est lancée obliquement dans l'air, que l'on néglige. Quel est son vecteur accélération pendant la montée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tangent à la trajectoire, dans le sens du mouvement",
+          "misconceptionTag": "phys.proj.force-de-lancer-persistante"
+        },
+        {
+          "id": "b",
+          "text": "Vertical et dirigé vers le haut, puisque la balle monte",
+          "misconceptionTag": "phys.proj.force-de-lancer-persistante"
+        },
+        {
+          "id": "c",
+          "text": "Vertical et dirigé vers le bas, comme le champ de pesanteur"
+        },
+        {
+          "id": "d",
+          "text": "Horizontal, dans le sens de l'avancée de la balle",
+          "misconceptionTag": "phys.proj.force-de-lancer-persistante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seul le poids agit en vol, l'air étant négligé : m g⃗ = m a⃗, donc a⃗ = g⃗, vertical vers le bas, de valeur 9,8 m/s² ✓. La poussée du lancer cesse au lâcher : une accélération dans le sens du mouvement, vers le haut ou horizontale supposerait une force qui n'existe plus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une balle est lancée du sol avec v₀ = 20 m/s sous un angle α = 30° avec l'horizontale (sin 30° = 0,50 ; cos 30° = 0,87). Quelle est la valeur de la composante horizontale v_x de sa vitesse initiale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m/s",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "b",
+          "text": "17 m/s"
+        },
+        {
+          "id": "c",
+          "text": "20 m/s"
+        },
+        {
+          "id": "d",
+          "text": "23 m/s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'angle est mesuré depuis l'horizontale : v_x = v₀ cos α = 20 × 0,87 = 17 m/s ✓. La valeur 10 m/s est la composante verticale v₀ sin α, obtenue en inversant sinus et cosinus ; 20 m/s ignore l'angle ; 23 m/s divise par le cosinus au lieu de multiplier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un projectile est lancé du sol sous un angle de 40° avec l'horizontale ; l'air est négligé. Que peut-on dire de son vecteur vitesse au sommet de la trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est nul, car le projectile cesse de monter",
+          "misconceptionTag": "phys.proj.vitesse-nulle-au-sommet"
+        },
+        {
+          "id": "b",
+          "text": "Il est horizontal, de valeur v₀ cos α"
+        },
+        {
+          "id": "c",
+          "text": "Il est vertical, dirigé vers le bas"
+        },
+        {
+          "id": "d",
+          "text": "Il est horizontal, de valeur v₀ comme au départ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En S, seule la composante verticale s'annule ; v_x = v₀ cos α reste constante. La vitesse y est donc horizontale, de valeur v₀ cos α, valeur minimale du vol ✓. Elle n'est pas nulle (v_x ≠ 0), pas verticale, et inférieure à v₀ puisque v₀ contient aussi la composante verticale du départ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une balle est lancée du sol avec v₀ = 16 m/s sous α = 30° (g = 9,8 m/s²). Quelle est la flèche de sa trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,3 m"
+        },
+        {
+          "id": "b",
+          "text": "6,5 m"
+        },
+        {
+          "id": "c",
+          "text": "9,8 m",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "d",
+          "text": "13 m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La flèche vaut z_S = v₀² sin² α / (2 g) = 256 × 0,25 / 19,6 = 3,3 m ✓. La valeur 9,8 m s'obtient avec cos² α au lieu de sin² α ; 6,5 m oublie le facteur 2 du dénominateur ; 13 m prend sin α au lieu de sin² α.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux billes quittent en même temps le bord d'une table. La bille A est lâchée sans vitesse ; la bille B est lancée horizontalement à 2,0 m/s. L'air est négligé. Laquelle touche le sol la première ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bille A, car elle ne perd pas de temps à avancer",
+          "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
+        },
+        {
+          "id": "b",
+          "text": "La bille B, car sa vitesse la fait arriver plus tôt",
+          "misconceptionTag": "phys.proj.duree-chute-depend-vitesse-horizontale"
+        },
+        {
+          "id": "c",
+          "text": "Les deux en même temps, car elles tombent de la même hauteur"
+        },
+        {
+          "id": "d",
+          "text": "Cela dépend de la masse de chacune des billes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Verticalement, chaque bille n'a que son poids et part sans vitesse verticale : z = h − ½ g t², donc la durée de chute t = √(2 h / g) est la même pour les deux ✓. La vitesse horizontale de B ne modifie que la distance parcourue ; la masse se simplifie dans m g⃗ = m a⃗.",
+      "difficulty": 2
+    }
+  ]
+}

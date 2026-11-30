@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Travail, accélération, déviation et déflexion",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Entre deux plaques distantes de 2,0 cm règne une tension de 10 V. Une charge de +3,2·10⁻¹⁹ C va d'un point A à un point B situés à 1,5 cm l'un de l'autre le long du champ. Quel est le travail de la force électrique, en électron-volts ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0.2,
+        "unit": "eV"
+      },
+      "explanation": "Le champ vaut E = 10 / 2,0·10⁻² = 500 V/m, donc U_AB = E (xB − xA) = 500 × 1,5·10⁻² = 7,5 V. La charge vaut 3,2·10⁻¹⁹ C = 2e, d'où W = q U_AB = 2e × 7,5 V = 15 eV ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève traite l'énoncé suivant : « Un électron va d'un point A au potentiel 30 V à un point B au potentiel 80 V. W = q (V_B − V_A) = (−e) × 50 V = −50 eV. » Quelle est l'erreur de cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il devait convertir les volts en joules avant d'écrire le travail"
+        },
+        {
+          "id": "b",
+          "text": "Il a calculé V_B − V_A ; il faut q (V_A − V_B) = (−e)(−50 V) = +50 eV"
+        },
+        {
+          "id": "c",
+          "text": "Il devait diviser les 50 V par la charge e au lieu de les multiplier"
+        },
+        {
+          "id": "d",
+          "text": "Il a oublié que la force sur un électron est de sens contraire au champ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La formule est q (V_A − V_B), départ moins arrivée : ici V_A − V_B = 30 − 80 = −50 V, donc W = (−e)(−50 V) = +50 eV ✓. Le travail est positif : l'électron va d'un potentiel bas à un potentiel élevé, c'est-à-dire dans le sens où le champ l'aide. Le signe de la charge est déjà pris en compte, et le produit q U s'exprime directement en eV sans conversion en joules.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron, parti du repos au niveau d'un orifice de la plaque (A), traverse successivement les plaques (B) puis (C), elles aussi percées, avec U_BA = 100 V et U_CB = 900 V. Quelle est sa vitesse à la traversée de (C), en 10⁷ m/s ? (e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg)",
+      "answerKey": {
+        "value": 1.88,
+        "tolerance": 0.02,
+        "unit": "10⁷ m/s"
+      },
+      "explanation": "Le travail total est la somme des deux travaux : W = e (U_BA + U_CB) = 1,6·10⁻¹⁹ × 1000 = 1,6·10⁻¹⁶ J. Le théorème de l'énergie cinétique donne ½ m v² = W, donc v = √(2 × 1,6·10⁻¹⁶ / 9,1·10⁻³¹) = 1,88·10⁷ m/s ✓. Les deux étages équivalent à une seule tension de 1000 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un faisceau d'électrons de vitesse v₀ traverse des plaques de déviation sous la tension U. On double U et on double aussi v₀. Que devient tanα, la tangente de la déviation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est multipliée par 4",
+          "misconceptionTag": "phys.chel.deviation-augmente-avec-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Elle est doublée"
+        },
+        {
+          "id": "c",
+          "text": "Elle est inchangée"
+        },
+        {
+          "id": "d",
+          "text": "Elle est divisée par 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tanα = e U ℓ / (m d v₀²) est proportionnelle à U et à 1/v₀². En doublant U, elle double ; en doublant v₀, elle est divisée par 2² = 4 : au total 2 / 4 = 1/2, elle est divisée par 2 ✓. Un faisceau plus rapide reste moins dévié ; multiplier par 4 supposerait que la déviation croisse avec la vitesse d'entrée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un faisceau d'électrons sort de plaques de longueur ℓ = 6,0 cm avec tanα = 0,20. L'écran, perpendiculaire à l'axe, est à 30 cm de la sortie des plaques. Quelle est la déflexion Y = O'I sur l'écran ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,60 cm",
+          "misconceptionTag": "phys.chel.deflexion-confondue-ordonnee-sortie"
+        },
+        {
+          "id": "b",
+          "text": "6,0 cm",
+          "misconceptionTag": "phys.chel.distance-ecran-depuis-la-sortie"
+        },
+        {
+          "id": "c",
+          "text": "6,6 cm"
+        },
+        {
+          "id": "d",
+          "text": "7,2 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le prolongement de la droite portant v_A coupe l'axe au centre C des plaques, donc D = 30 + ℓ/2 = 33 cm et Y = D tanα = 33 × 0,20 = 6,6 cm ✓. Prendre 30 cm donne 6,0 cm ; 0,60 cm est l'ordonnée de sortie y_A = (ℓ/2) tanα, pas la déflexion ; et 7,2 cm correspond à D = 36 cm, mesurée depuis l'entrée des plaques.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un électron entre avec une vitesse v₀ parallèle aux plaques de déviation, sous une tension non nulle. Quelles affirmations sont justes ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pendant la traversée, la composante de la vitesse parallèle aux plaques reste égale à v₀"
+        },
+        {
+          "id": "b",
+          "text": "La durée de la traversée vaut ℓ / v₀, quelle que soit la tension appliquée"
+        },
+        {
+          "id": "c",
+          "text": "Après la sortie des plaques, le mouvement est rectiligne uniforme"
+        },
+        {
+          "id": "d",
+          "text": "La déviation α ne dépend pas de la vitesse d'entrée v₀"
+        },
+        {
+          "id": "e",
+          "text": "La force électrique sur l'électron a le sens du champ"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Les trois premières sont justes : aucune force ne s'exerce parallèlement aux plaques, donc vₓ = v₀ et x = v₀ t, ce qui donne la durée ℓ / v₀ indépendamment de U ; hors du champ, la somme des forces est nulle et le mouvement est rectiligne uniforme. Les deux autres sont fausses : tanα = e U ℓ / (m d v₀²) dépend de v₀, et pour un électron, de charge négative, la force est de sens contraire au champ.",
+      "difficulty": 3
+    }
+  ]
+}

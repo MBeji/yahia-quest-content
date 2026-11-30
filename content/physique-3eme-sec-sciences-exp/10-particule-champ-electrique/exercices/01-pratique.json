@@ -1,0 +1,119 @@
+{
+  "title": "⭐ Exercice : Travail, tension et champ entre deux plaques",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un champ électrique uniforme de valeur 2,0·10³ V/m, une charge de +4,0·10⁻¹⁹ C se déplace d'un point A à un point B. Le déplacement AB mesure 3,0 cm le long du champ, dans son sens, et 8,0 cm perpendiculairement au champ. Quel est le travail de la force électrique, en 10⁻¹⁷ J ?",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05,
+        "unit": "10⁻¹⁷ J"
+      },
+      "explanation": "Seule la projection de AB sur le champ compte : W = q E (xB − xA) = 4,0·10⁻¹⁹ × 2,0·10³ × 3,0·10⁻² = 2,4·10⁻¹⁷ J, soit 2,4 en 10⁻¹⁷ J ✓. Le déplacement de 8,0 cm perpendiculaire au champ ne contribue pas au travail.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un champ uniforme de valeur 800 V/m, une charge de +1,6·10⁻¹⁹ C va de A à B, avec un déplacement de 2,0 cm le long du champ et de 5,0 cm perpendiculairement à lui. Quel est le travail de la force électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,96·10⁻¹⁸ J"
+        },
+        {
+          "id": "b",
+          "text": "6,89·10⁻¹⁸ J",
+          "misconceptionTag": "phys.chel.deplacement-non-projete"
+        },
+        {
+          "id": "c",
+          "text": "6,40·10⁻¹⁸ J",
+          "misconceptionTag": "phys.chel.deplacement-non-projete"
+        },
+        {
+          "id": "d",
+          "text": "2,56·10⁻¹⁸ J"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le travail vaut W = q E (xB − xA) = 1,6·10⁻¹⁹ × 800 × 2,0·10⁻² = 2,56·10⁻¹⁸ J ✓, car seule la composante de AB le long du champ intervient. Utiliser les 5,0 cm perpendiculaires, ou la norme AB = 5,4 cm, ou la somme des deux composantes, donne des valeurs trop grandes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une particule gagne une énergie de 2,4·10⁻¹⁷ J. Quelle est cette énergie en électron-volts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "150 eV"
+        },
+        {
+          "id": "b",
+          "text": "15 eV"
+        },
+        {
+          "id": "c",
+          "text": "2,4·10⁻¹⁷ eV"
+        },
+        {
+          "id": "d",
+          "text": "3,8·10⁻³⁶ eV",
+          "misconceptionTag": "phys.chel.ev-conversion-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On divise les joules par la valeur de 1 eV : 2,4·10⁻¹⁷ / 1,6·10⁻¹⁹ = 150 eV ✓. Multiplier par 1,6·10⁻¹⁹ donnerait 3,8·10⁻³⁶, laisser la valeur telle quelle confondrait joule et électron-volt, et 15 eV est une erreur de puissance de dix.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux plaques distantes de 6,0 mm sont soumises à une tension de 1,2 kV. Quelle est la valeur du champ entre elles, en 10⁵ V/m ?",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05,
+        "unit": "10⁵ V/m"
+      },
+      "explanation": "On convertit : 1,2 kV = 1,2·10³ V et 6,0 mm = 6,0·10⁻³ m. Alors E = |U| / d = 1,2·10³ / 6,0·10⁻³ = 2,0·10⁵ V/m, soit 2,0 en 10⁵ V/m ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un proton (m = 1,67·10⁻²⁷ kg) est accéléré entre deux plaques distantes de 1,0 cm, sous une tension de 500 V. Quel est le rapport P / Fe du poids à la force électrique, en 10⁻¹², arrondi au dixième ? (g = 9,8 m/s²)",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.06,
+        "unit": "10⁻¹²"
+      },
+      "explanation": "P / Fe = m g / (e E) = m g d / (e U) = 1,67·10⁻²⁷ × 9,8 × 1,0·10⁻² / (1,6·10⁻¹⁹ × 500) = 2,0·10⁻¹², soit 2,0 en 10⁻¹² ✓. Le rapport est très inférieur à 1 : le poids du proton est négligeable.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une particule de charge négative, libérée sans vitesse près de la plaque (P₁), est placée dans le champ uniforme entre (P₁) et (P₂), avec V(P₁) > V(P₂). Ce champ l'accélère-t-il vers (P₂) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : le champ est dirigé de (P₁) vers (P₂), donc il pousse toute particule vers (P₂)",
+          "misconceptionTag": "phys.chel.accelere-sans-condition-de-signe"
+        },
+        {
+          "id": "b",
+          "text": "Oui : une charge négative est toujours attirée vers la plaque au potentiel le plus faible"
+        },
+        {
+          "id": "c",
+          "text": "Non : q et U_P₁P₂ sont de signes contraires, donc le travail du champ vers (P₂) est résistant"
+        },
+        {
+          "id": "d",
+          "text": "Oui : la particule part sans vitesse, donc n'importe quelle force la mettra en route vers (P₂)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le champ va de (P₁) vers (P₂), donc la force qE sur une charge négative va de (P₂) vers (P₁) : q < 0 et U_P₁P₂ > 0 sont de signes contraires, le travail de la force électrique vers (P₂) est résistant et le champ n'accélère pas la particule dans ce sens ✓. Le champ ne pousse pas toute particule vers (P₂) : le sens de la force dépend du signe de la charge.",
+      "difficulty": 2
+    }
+  ]
+}

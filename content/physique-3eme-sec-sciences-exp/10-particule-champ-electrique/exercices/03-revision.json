@@ -1,0 +1,142 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Champ uniforme, accélération et déviation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Quelle unité convient pour la valeur du champ électrique uniforme entre deux plaques, calculée par le quotient |U| / d ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J/C"
+        },
+        {
+          "id": "b",
+          "text": "N/kg",
+          "misconceptionTag": "phys.elec.unite-champ-confondue"
+        },
+        {
+          "id": "c",
+          "text": "V·m"
+        },
+        {
+          "id": "d",
+          "text": "V/m"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le champ est le quotient d'une tension en volts par une distance en mètres : il s'exprime en V/m ✓. Le N/kg est l'unité du champ de pesanteur, le J/C est celle d'un potentiel, c'est-à-dire un volt, et le produit V·m ne correspond pas au quotient |U| / d.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un proton et une particule α (charge 2e, masse environ quatre fois celle du proton) partent du repos et sont accélérés sous la même tension. Que peut-on dire de leurs vitesses de sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux vitesses sont égales, car elles ne dépendent pas de la masse",
+          "misconceptionTag": "phys.chel.vitesse-independante-masse"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse de la particule α est le double de celle du proton"
+        },
+        {
+          "id": "c",
+          "text": "La vitesse de la particule α est celle du proton divisée par √2"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse de la particule α est le quart de celle du proton"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "v = √(2|q||U| / m) dépend de q / m : pour la particule α, q est doublée et m quadruplée, donc q / m est divisé par 2 et v par √2 ✓. Les vitesses ne sont pas égales, car la masse intervient ; doubler la vitesse ne tiendrait compte que de la charge, et la diviser par 4 que de la masse.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes pour calculer la vitesse de sortie d'un électron accéléré entre deux plaques percées d'un orifice.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer P / Fe pour justifier que le poids est négligeable"
+        },
+        {
+          "id": "b",
+          "text": "Écrire le théorème de l'énergie cinétique entre les deux orifices, avec la charge et la tension"
+        },
+        {
+          "id": "c",
+          "text": "Choisir l'électron comme système et le référentiel du laboratoire, supposé galiléen"
+        },
+        {
+          "id": "d",
+          "text": "Faire l'application numérique, en convertissant les unités dans le système international"
+        },
+        {
+          "id": "e",
+          "text": "En déduire l'expression de v en isolant la vitesse"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "b",
+          "e",
+          "d"
+        ]
+      },
+      "explanation": "On fixe d'abord le système et le référentiel, car le théorème n'est valable que dans un référentiel galiléen. On vérifie ensuite que le poids est négligeable, ce qui justifie de ne compter que la force électrique dans le bilan. On écrit alors le théorème, on isole v dans l'expression littérale, et on ne fait l'application numérique qu'à la fin.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron entre avec la vitesse v₀ = 2,0·10⁷ m/s entre deux plaques de longueur ℓ = 8,0 cm, la vitesse v₀ étant parallèle aux plaques. Combien de temps y reste-t-il, en nanosecondes ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "ns"
+      },
+      "explanation": "Selon l'axe parallèle aux plaques, aucune force ne s'exerce : le mouvement est uniforme, x = v₀ t. L'électron sort pour x = ℓ, donc t = ℓ / v₀ = 8,0·10⁻² / 2,0·10⁷ = 4,0·10⁻⁹ s, soit 4,0 ns ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électron sort des plaques de déviation en A, avec la vitesse v_A. Quelle est sa trajectoire après le point A, hors du champ, le poids étant négligé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prolongement de l'arc de parabole, car la force électrique persiste",
+          "misconceptionTag": "phys.chel.parabole-hors-champ"
+        },
+        {
+          "id": "b",
+          "text": "Une droite portant v_A, parcourue à vitesse constante en l'absence de champ"
+        },
+        {
+          "id": "c",
+          "text": "Une droite parcourue avec la même accélération qu'entre les plaques"
+        },
+        {
+          "id": "d",
+          "text": "Une droite parallèle à l'axe initial, car la tension s'annule hors des plaques"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Hors des plaques il n'y a plus de champ : la somme des forces est nulle et, d'après le principe d'inertie, le mouvement est rectiligne uniforme sur la droite qui porte v_A ✓. L'arc de parabole n'existe que là où règne le champ ; l'accélération est nulle hors des plaques, et la direction de la vitesse ne revient pas à l'axe initial.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment qualifie-t-on un faisceau de particules qui ont toutes exactement la même vitesse en sortie du canon à électrons ?",
+      "answerKey": {
+        "text": "homocinétique"
+      },
+      "explanation": "Un canon à électrons accélère toutes les particules sous la même tension, et la vitesse de sortie ne dépend que de la tension, de la charge et de la masse : elles ont donc la même vitesse. Le mot cherché associe un préfixe grec qui signifie « même » à l'adjectif tiré de « mouvement ».",
+      "difficulty": 2
+    }
+  ]
+}
