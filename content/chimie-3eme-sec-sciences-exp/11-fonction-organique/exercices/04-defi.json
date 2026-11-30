@@ -1,0 +1,131 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme des fonctions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "La combustion complète de 0,500 g d'un composé CₓHᵧO, de masse molaire 100 g·mol⁻¹, donne 1,320 g de dioxyde de carbone et 0,540 g d'eau. Ce composé, à chaîne linéaire, possède un groupe carbonyle mais ne rosit pas le réactif de Schiff. Lequel de ces noms peut être le sien ? Données : M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'hexan-2-one"
+        },
+        {
+          "id": "b",
+          "text": "la pentan-2-one"
+        },
+        {
+          "id": "c",
+          "text": "l'hexanal",
+          "misconceptionTag": "phys.fonc.aldehyde-cetone-confondus"
+        },
+        {
+          "id": "d",
+          "text": "l'heptan-2-one"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(composé) = 0,500 / 100 = 5,00·10⁻³ mol. n(CO₂) = 1,320 / 44 = 3,00·10⁻² mol, donc x = 3,00·10⁻² / 5,00·10⁻³ = 6. n(H₂O) = 0,540 / 18 = 3,00·10⁻² mol, et chaque molécule d'eau apporte 2 hydrogènes : y = 2 × 3,00·10⁻² / 5,00·10⁻³ = 12. Le composé est C₆H₁₂O, de masse 72 + 12 + 16 = 100 g·mol⁻¹ ✓. Un composé carbonylé qui ne rosit pas le réactif de Schiff n'est pas un aldéhyde : c'est une cétone. À chaîne linéaire et à six carbones, c'est l'hexan-2-one CH₃–CO–CH₂–CH₂–CH₂–CH₃ ✓ (ou l'hexan-3-one). L'hexanal a la même formule brute, mais c'est un aldéhyde : il aurait rosi le réactif de Schiff. La pentan-2-one (C₅H₁₀O, 86 g·mol⁻¹) et l'heptan-2-one (C₇H₁₄O, 114 g·mol⁻¹) n'ont pas la bonne masse molaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un ester saturé E, de masse molaire 102 g·mol⁻¹, est préparé par action du chlorure d'éthanoyle CH₃–COCl sur un alcool saturé B. Quelle est la formule brute de B ? Données : M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₄H₁₀O"
+        },
+        {
+          "id": "b",
+          "text": "C₃H₈O"
+        },
+        {
+          "id": "c",
+          "text": "C₅H₁₂O"
+        },
+        {
+          "id": "d",
+          "text": "C₂H₆O"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un ester saturé est CₙH₂ₙO₂, de masse 14n + 32 : 14n + 32 = 102 donne n = 5, soit C₅H₁₀O₂. Le groupe CH₃–CO– du chlorure d'éthanoyle apporte 2 carbones, il en reste 3 pour l'alcool, dont la formule saturée est C₃H₈O ✓. L'ester est alors CH₃–COO–C₃H₇, soit C₅H₁₀O₂. Un alcool en C₂H₆O donnerait un ester de masse 88 g·mol⁻¹, et C₄H₁₀O un ester de masse 116 g·mol⁻¹. C₅H₁₂O attribue à l'alcool les 5 carbones de l'ester entier, en oubliant les 2 carbones apportés par le chlorure d'éthanoyle.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Lesquelles de ces transformations sont possibles avec les réactions du chapitre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le propan-2-ol donne le propanal par oxydation ménagée."
+        },
+        {
+          "id": "b",
+          "text": "Le butan-1-ol donne l'acide butanoïque par oxydation ménagée, avec un oxydant en excès."
+        },
+        {
+          "id": "c",
+          "text": "L'hex-1-yne donne une cétone par hydratation."
+        },
+        {
+          "id": "d",
+          "text": "Le 2-méthylpropan-2-ol donne une cétone par oxydation ménagée."
+        },
+        {
+          "id": "e",
+          "text": "L'éthanamine CH₃–CH₂–NH₂ donne l'éthanol avec l'acide nitreux."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le butan-1-ol, alcool primaire, s'oxyde en butanal puis, l'oxydant étant en excès, en acide butanoïque ✓. L'hex-1-yne, un éthyne autre que l'éthyne lui-même, donne une cétone par hydratation ✓. L'amine primaire CH₃–CH₂–NH₂ donne l'éthanol avec l'acide nitreux ✓. Le propan-2-ol est secondaire : il donne la propanone, pas un aldéhyde. Le 2-méthylpropan-2-ol est tertiaire : son carbone fonctionnel n'a aucun hydrogène, il ne subit pas d'oxydation ménagée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On prépare l'éthanoate de méthyle en deux étapes totales à partir de 12,0 g d'acide éthanoïque : action de PCl₅ en excès, puis action du méthanol en excès. Quelle masse d'éthanoate de méthyle obtient-on, en g ? Données : M(acide éthanoïque) = 60 g·mol⁻¹ ; M(éthanoate de méthyle) = 74 g·mol⁻¹.",
+      "answerKey": {
+        "value": 14.8,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(acide) = 12,0 / 60 = 0,200 mol. Chaque étape est totale et une mole d'acide donne une mole de chlorure d'acyle, puis une mole d'ester : n(ester) = 0,200 mol. m = 0,200 × 74 = 14,8 g ✓ d'éthanoate de méthyle CH₃–COO–CH₃, de formule C₃H₆O₂ (36 + 6 + 32 = 74).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut préparer le butanoate de propyle, CH₃–CH₂–CH₂–COO–CH₂–CH₂–CH₃, par une réaction rapide et totale. Quels réactifs conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'acide butanoïque et le propan-1-ol",
+          "misconceptionTag": "phys.alc.esterification-totale-rapide"
+        },
+        {
+          "id": "b",
+          "text": "le chlorure de propanoyle et le butan-1-ol",
+          "misconceptionTag": "phys.acar.ester-nom-parties-inversees"
+        },
+        {
+          "id": "c",
+          "text": "le chlorure de butanoyle et le propan-2-ol"
+        },
+        {
+          "id": "d",
+          "text": "le chlorure de butanoyle et le propan-1-ol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le groupe CH₃–CH₂–CH₂–CO– vient de l'acide butanoïque, donc d'un chlorure de butanoyle, et le groupe –O–CH₂–CH₂–CH₃ vient du propan-1-ol : CH₃–CH₂–CH₂–COCl + CH₃–CH₂–CH₂–OH → CH₃–CH₂–CH₂–COO–CH₂–CH₂–CH₃ + HCl, une réaction rapide et totale ✓. L'acide avec l'alcool donne le même ester mais lentement et de façon limitée. Le chlorure de propanoyle avec le butan-1-ol donne le propanoate de butyle, parties inversées, et le propan-2-ol donne un autre ester.",
+      "difficulty": 3
+    }
+  ]
+}
