@@ -1,0 +1,162 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien du carboxyle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quel est le nom de l'acide de formule :\nCH₃–CH(CH₂–CH₃)–CH₂–CH(CH₃)–COOH",
+      "options": [
+        {
+          "id": "a",
+          "text": "acide 4-éthyl-2-méthylpentanoïque",
+          "misconceptionTag": "phys.acar.chaine-principale-trop-courte"
+        },
+        {
+          "id": "b",
+          "text": "acide 3,5-diméthylhexanoïque",
+          "misconceptionTag": "phys.acar.numerotation-depuis-lautre-bout"
+        },
+        {
+          "id": "c",
+          "text": "acide 2,4-diméthylpentanoïque"
+        },
+        {
+          "id": "d",
+          "text": "acide 2,4-diméthylhexanoïque"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La plus longue chaîne contenant le carboxyle est COOH, CH(CH₃), CH₂, CH, CH₂, CH₃ : 6 carbones, donc hexanoïque ; elle passe par le groupe éthyle, qui n'est donc pas une ramification. On numérote depuis le carboxyle : un groupe CH₃ est sur le carbone 2, l'autre sur le carbone 4 : acide 2,4-diméthylhexanoïque ✓. Numéroter depuis l'autre bout donnerait 3,5 ; prendre la chaîne de 5 carbones laisse un éthyle, mais ce n'est pas la plus longue chaîne ; l'acide 2,4-diméthylpentanoïque compte un carbone de moins que la formule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le nom de l'ester de formule :\nCH₃–CH₂–CH₂–COO–CH(CH₃)–CH₃",
+      "options": [
+        {
+          "id": "a",
+          "text": "butanoate de propyle"
+        },
+        {
+          "id": "b",
+          "text": "propanoate de butyle",
+          "misconceptionTag": "phys.acar.ester-nom-parties-inversees"
+        },
+        {
+          "id": "c",
+          "text": "butanoate de 1-méthyléthyle"
+        },
+        {
+          "id": "d",
+          "text": "butanoate de 1-méthylpropyle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le groupe –COO– sépare deux chaînes. À gauche, CH₃–CH₂–CH₂–CO– vient de l'acide butanoïque : butanoate ✓. À droite, le radical –CH(CH₃)–CH₃ se numérote à partir du carbone lié à l'oxygène : ce carbone 1 porte un groupe CH₃, d'où 1-méthyléthyle. Inverser les deux parties donnerait le propanoate de butyle ; oublier la ramification donnerait le butanoate de propyle, ester d'un autre alcool ; un radical 1-méthylpropyle compterait un carbone de plus que la formule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un morceau d'aluminium de masse 1,35 g est plongé dans un excès d'une solution d'acide méthanoïque. Quel volume de dihydrogène se dégage ? Données : M(Al) = 27 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80 L"
+        },
+        {
+          "id": "b",
+          "text": "1,2 L",
+          "misconceptionTag": "phys.acar.stoechiometrie-h2-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "1,8 L"
+        },
+        {
+          "id": "d",
+          "text": "3,6 L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Équation : 2 Al + 6 HCOOH → 2 Al³⁺ + 6 HCOO⁻ + 3 H₂. n(Al) = 1,35 / 27 = 0,0500 mol ; l'équation donne 3 mol de H₂ pour 2 mol d'aluminium, donc n(H₂) = 3/2 × 0,0500 = 0,0750 mol et V = 0,0750 × 24 = 1,8 L ✓. Le piège courant : poser n(H₂) = n(Al), ce qui donne 0,0500 × 24 = 1,2 L ; renverser le rapport (2/3) donne 0,80 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On fait réagir 10,2 g d'anhydride éthanoïque avec un excès d'éthanol ; la réaction est totale. Quelle masse d'éthanoate d'éthyle se forme ? Données : M(anhydride éthanoïque) = 102 g·mol⁻¹ ; M(éthanoate d'éthyle) = 88 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,4 g"
+        },
+        {
+          "id": "b",
+          "text": "8,8 g"
+        },
+        {
+          "id": "c",
+          "text": "10,2 g"
+        },
+        {
+          "id": "d",
+          "text": "17,6 g",
+          "misconceptionTag": "phys.acar.anhydride-deux-esters"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(anhydride) = 10,2 / 102 = 0,100 mol. L'équation CH₃–CO–O–CO–CH₃ + C₂H₅–OH → CH₃–COO–C₂H₅ + CH₃–COOH montre une seule molécule d'ester par molécule d'anhydride : l'autre groupe acyle part sous forme d'acide. Donc n(ester) = 0,100 mol et m = 0,100 × 88 = 8,8 g ✓. Le piège : compter un ester par groupe acyle, soit deux par anhydride, donne 17,6 g ; n'en former que la moitié donne 4,4 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève écrit l'équation de préparation du chlorure d'éthanoyle :\nCH₃–COOH + SOCl₂ → CH₃–COCl + SO₂ + H₂O\nQuelle erreur contient-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'équation n'est pas équilibrée : le second gaz formé est HCl, non H₂O"
+        },
+        {
+          "id": "b",
+          "text": "SOCl₂ est un catalyseur : il ne doit pas figurer parmi les réactifs"
+        },
+        {
+          "id": "c",
+          "text": "Le produit organique est un anhydride d'acide, car SOCl₂ déshydrate l'acide"
+        },
+        {
+          "id": "d",
+          "text": "Elle est exacte : le groupe –OH d'un acide part toujours sous forme d'eau",
+          "misconceptionTag": "phys.acar.sous-produit-confondu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'équation n'est pas équilibrée : à gauche 2 atomes Cl et 4 H, à droite 1 Cl et 5 H. Le second produit gazeux est HCl, non l'eau : CH₃–COOH + SOCl₂ → CH₃–COCl + SO₂ + HCl ✓. Dans cette substitution, le groupe –OH part avec un atome de chlore, sous forme de HCl. SOCl₂ est un réactif, l'agent chlorurant, et son action donne un chlorure d'acyle et non un anhydride.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut obtenir de l'éthanoate d'éthyle en totalité. Quel mélange de départ convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acide éthanoïque et éthanol, chauffés à 100 °C avec de l'acide sulfurique concentré",
+          "misconceptionTag": "phys.acar.catalyseur-augmente-rendement"
+        },
+        {
+          "id": "b",
+          "text": "Acide éthanoïque et éthanol, laissés réagir très longtemps à température ordinaire",
+          "misconceptionTag": "phys.acar.esterification-totale-ou-instantanee"
+        },
+        {
+          "id": "c",
+          "text": "Acide éthanoïque traité par le chlorure de thionyle SOCl₂, en l'absence de tout alcool"
+        },
+        {
+          "id": "d",
+          "text": "Chlorure d'éthanoyle versé goutte à goutte sur de l'éthanol refroidi dans la glace"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le chlorure d'acyle donne l'ester par une réaction rapide et totale : CH₃–COCl + C₂H₅–OH → CH₃–COO–C₂H₅ + HCl ✓. Chauffer l'acide et l'alcool avec l'acide sulfurique concentré accélère l'estérification sans changer son état final ; attendre plus longtemps y conduit aussi, sans le modifier. L'acide éthanoïque traité par SOCl₂ ne donne que le chlorure d'éthanoyle, pas l'ester.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des deux couples",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Dans la réaction d'équation HS⁻ + H₂O → H₂S + OH⁻, les deux réactifs sont des ampholytes. Quel rôle joue chacun ici ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HS⁻ joue le rôle de base et H₂O celui d'acide"
+        },
+        {
+          "id": "b",
+          "text": "HS⁻ joue le rôle d'acide et H₂O celui de base",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "c",
+          "text": "HS⁻ joue le rôle de base et H₂O celui de solvant, sans rôle",
+          "misconceptionTag": "phys.acba.eau-role-fige"
+        },
+        {
+          "id": "d",
+          "text": "HS⁻ et H₂O jouent tous deux le rôle d'acide, car chacun porte un atome H",
+          "misconceptionTag": "phys.acba.ampholyte-role-fige"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "HS⁻ devient H₂S en captant H⁺ : il est la forme basique du couple H₂S/HS⁻. H₂O devient OH⁻ en cédant H⁺ : elle est la forme acide du couple H₂O/OH⁻ ✓. Un ampholyte n'a pas de rôle fixé : son partenaire décide. L'eau participe ici au transfert de H⁺ : elle n'est pas un simple solvant. Et deux acides ne peuvent pas réagir ensemble, puisqu'il faut un donneur et un receveur de H⁺.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'acide conjugué d'une base B est l'ion méthylammonium CH₃NH₃⁺. La base B réagit avec l'acide nitrique HNO₃, acide du couple HNO₃/NO₃⁻. Quelle est l'équation de la réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃NH₂⁺ + HNO₃ → CH₃NH₃⁺ + NO₃⁻",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        },
+        {
+          "id": "b",
+          "text": "CH₃NH₂ + HNO₃ → CH₃NH₃⁺ + NO₃⁻"
+        },
+        {
+          "id": "c",
+          "text": "CH₃NH₂ + HNO₃ → CH₃NH⁻ + H₂NO₃⁺",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "d",
+          "text": "CH₃NH₂ + HNO₃ → CH₃NH₃⁺ + NO₃",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La base conjuguée de CH₃NH₃⁺ s'obtient en retirant H⁺ : CH₃NH₃⁺ → H⁺ + CH₃NH₂, donc B est CH₃NH₂ et non CH₃NH₂⁺, qui garderait la charge. HNO₃ cède H⁺ (HNO₃ → H⁺ + NO₃⁻) et CH₃NH₂ le capte (CH₃NH₂ + H⁺ → CH₃NH₃⁺). En additionnant, H⁺ disparaît : CH₃NH₂ + HNO₃ → CH₃NH₃⁺ + NO₃⁻ ✓. Faire céder H⁺ par la méthylamine inverse les rôles, et écrire NO₃ sans charge ne conserve pas la charge : le piège courant est d'oublier que H⁺ porte une charge +1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 250,0 mL de solution de carbonate de sodium à 2,0 × 10⁻² mol·L⁻¹ à partir du solide hydraté Na₂CO₃,10 H₂O. Quelle masse de ce solide faut-il dissoudre, en g ? Arrondir au centième. Données : H = 1 ; C = 12 ; O = 16 ; Na = 23 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.43,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "M(Na₂CO₃,10 H₂O) = 2 × 23 + 12 + 3 × 16 + 10 × 18 = 286 g·mol⁻¹, car l'eau d'hydratation est pesée avec le solide. n = 2,0 × 10⁻² × 0,2500 = 5,0 × 10⁻³ mol, donc m = 5,0 × 10⁻³ × 286 = 1,43 g ✓. Le piège courant est d'oublier l'eau : avec M = 106 g·mol⁻¹, on trouverait 0,53 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un technicien prépare 30,0 mL de solution d'ions carbonate CO₃²⁻ à 2,0 × 10⁻² mol·L⁻¹ et y ajoute 10,0 mL d'acide chlorhydrique à 3,0 × 10⁻² mol·L⁻¹, le tout en une seule fois. Équation de la réaction, supposée totale : CO₃²⁻ + H₃O⁺ → HCO₃⁻ + H₂O. Quelle est la concentration finale en ions HCO₃⁻, en mol·L⁻¹ ? Les volumes s'additionnent.",
+      "answerKey": {
+        "value": 0.0075,
+        "tolerance": 0.0001,
+        "unit": "mol/L"
+      },
+      "explanation": "n(CO₃²⁻) = 0,60 mmol et n(H₃O⁺) = 0,30 mmol : l'acide est le réactif limitant, donc 0,30 mmol de HCO₃⁻ se forment et 0,30 mmol de CO₃²⁻ subsistent. Aucun H₃O⁺ ne reste pour attaquer HCO₃⁻, qui ne réagit pas. Le mélange occupe 40,0 mL : [HCO₃⁻] = 0,30 mmol / 40,0 mL = 0,0075 mol·L⁻¹, soit 7,5 × 10⁻³ mol·L⁻¹ ✓. Un volume de 10,0 mL au dénominateur donnerait 0,030 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'ion hydrogénosulfure HS⁻ réagit avec les ions OH⁻ puis, dans une autre expérience, avec les ions H₃O⁺. Quelle est l'entité issue de HS⁻ dans chaque cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S²⁻ avec OH⁻, puis H₂S avec H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "H₂S avec OH⁻, puis S²⁻ avec H₃O⁺",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "c",
+          "text": "S²⁻ avec OH⁻, puis S²⁻ avec H₃O⁺",
+          "misconceptionTag": "phys.acba.ampholyte-role-fige"
+        },
+        {
+          "id": "d",
+          "text": "S⁻ avec OH⁻, puis H₂S⁻ avec H₃O⁺",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "OH⁻ est une base : il capte H⁺, donc HS⁻ le cède, HS⁻ + OH⁻ → S²⁻ + H₂O. H₃O⁺ est un acide : il cède H⁺, donc HS⁻ le capte, HS⁻ + H₃O⁺ → H₂S + H₂O ✓. HS⁻ est un ampholyte : son partenaire décide de son rôle. Inverser les deux entités revient à faire capter H⁺ à HS⁻ par une base ; garder S²⁻ dans les deux cas ignore que H₃O⁺ est un acide ; S⁻ et H₂S⁻ oublient la charge de H⁺ : la perte de H⁺ ajoute une charge négative et son gain en retire une.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 0,80 g d'hydroxyde de sodium NaOH (M = 40 g·mol⁻¹) dans de l'eau pour obtenir 200 mL de solution A. On mélange 40,0 mL de A avec 60,0 mL d'acide nitrique à 0,15 mol·L⁻¹ ; la réaction est totale et les volumes sont additifs. Quelle est la concentration finale en ions H₃O⁺, en mol·L⁻¹ ? On néglige les ions H₃O⁺ provenant de l'ionisation de l'eau.",
+      "answerKey": {
+        "value": 0.05,
+        "tolerance": 0.0005,
+        "unit": "mol/L"
+      },
+      "explanation": "n(NaOH) = 0,80 / 40 = 0,020 mol dans 200 mL : C(A) = 0,10 mol·L⁻¹, donc 40,0 mL de A contiennent 0,10 × 0,0400 = 4,0 mmol de OH⁻. n(H₃O⁺) = 0,15 × 0,0600 = 9,0 mmol. H₃O⁺ + OH⁻ → 2 H₂O : OH⁻ est limitant et il reste 9,0 − 4,0 = 5,0 mmol de H₃O⁺ dans 100,0 mL, soit 0,05 mol·L⁻¹ ✓. Diviser par 60,0 mL, volume de l'acide seul, donnerait 0,083 mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

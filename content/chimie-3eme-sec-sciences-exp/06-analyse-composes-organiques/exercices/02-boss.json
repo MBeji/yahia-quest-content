@@ -1,0 +1,133 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de la formule",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Laquelle de ces équations traduit la combustion incomplète du butane, qui forme du carbone et de la vapeur d'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 C₄H₁₀ (g) + 5 O₂ (g) → 8 C (sd) + 10 H₂O (g)"
+        },
+        {
+          "id": "b",
+          "text": "2 C₄H₁₀ (g) + 13 O₂ (g) → 8 CO₂ (g) + 10 H₂O (g)",
+          "misconceptionTag": "phys.anorg.combustion-incomplete-produits"
+        },
+        {
+          "id": "c",
+          "text": "2 C₄H₁₀ (g) + 13 O₂ (g) → 8 C (sd) + 10 H₂O (g)",
+          "misconceptionTag": "phys.chim.equilibrage-incomplet"
+        },
+        {
+          "id": "d",
+          "text": "C₄H₁₀ (g) + 5 O₂ (g) → 4 C (sd) + 5 H₂O (g)",
+          "misconceptionTag": "phys.chim.equilibrage-incomplet"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans la combustion incomplète, les produits sont C et H₂O : 8 C et 10 H₂O pour 2 C₄H₁₀, ce qui demande 10 atomes d'oxygène, soit 5 O₂ ✓. L'équation qui forme CO₂ est celle de la combustion complète. Celles qui forment C et H₂O avec 13 O₂ (26 atomes d'oxygène à gauche contre 10 à droite) ou avec 5 O₂ pour un seul C₄H₁₀ (10 contre 5) ont les bons produits mais un oxygène non équilibré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On chauffe un solide X dans un tube fermé : il noircit, un dépôt noir se forme et des gouttelettes d'eau apparaissent sur la paroi froide du tube. Quels éléments ces observations mettent-elles en évidence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le carbone seulement"
+        },
+        {
+          "id": "b",
+          "text": "Le carbone, l'hydrogène et l'oxygène",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
+        },
+        {
+          "id": "c",
+          "text": "Le carbone, l'hydrogène et l'azote"
+        },
+        {
+          "id": "d",
+          "text": "Le carbone et l'hydrogène"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le dépôt noir est du charbon : il prouve le carbone. Les gouttelettes d'eau sont de la vapeur d'eau condensée : elles prouvent l'hydrogène ✓. L'oxygène n'est pas prouvé : celui de l'eau peut venir du dioxygène de l'air, et l'oxygène ne se détermine que par différence, après l'analyse quantitative. L'azote n'a fait l'objet d'aucun test (chaux sodée et papier pH).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On brûle complètement 0,230 g d'un composé de carbone, d'hydrogène et d'oxygène. Le flacon d'acide sulfurique concentré gagne 0,270 g et le flacon d'eau de chaux 0,440 g. Données : M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹ ; M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹. Quelle masse d'oxygène, en g, l'échantillon contenait-il ?",
+      "answerKey": {
+        "value": 0.08,
+        "tolerance": 0.002,
+        "unit": "g"
+      },
+      "explanation": "m(C) = 12 × 0,440 / 44 = 0,120 g ; m(H) = 2 × 0,270 / 18 = 0,030 g. L'oxygène se trouve par différence : m(O) = 0,230 − 0,120 − 0,030 = 0,080 g, soit 0,08 g ✓. Le piège : chercher l'oxygène dans l'eau ou dans le dioxyde de carbone, qui en contiennent, alors que leur oxygène vient en grande partie du dioxygène de la combustion.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On brûle complètement 0,450 g d'un composé de carbone, d'hydrogène et d'azote : on recueille 0,880 g de CO₂, 0,630 g de H₂O et 0,120 L de diazote. Données : V_M = 24 L·mol⁻¹ ; M(N) = 14 g·mol⁻¹. Quel est le pourcentage massique d'azote du composé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15,6 %",
+          "misconceptionTag": "phys.anorg.azote-facteur-deux"
+        },
+        {
+          "id": "b",
+          "text": "31,1 %"
+        },
+        {
+          "id": "c",
+          "text": "53,3 %"
+        },
+        {
+          "id": "d",
+          "text": "62,2 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(N₂) = 0,120 / 24 = 5,0 × 10⁻³ mol ; chaque molécule N₂ contient deux atomes d'azote : n(N) = 1,0 × 10⁻² mol et m(N) = 14 × 1,0 × 10⁻² = 0,14 g. Alors %N = 100 × 0,14 / 0,450 = 31,1 ✓. Oublier le facteur 2 donne 15,6 % ; compter M(N₂) = 28 puis le facteur 2 donne 62,2 % ; 53,3 % est le pourcentage de carbone.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un composé gazeux (A) a pour densité d = 1,93 par rapport à l'air ; il contient 85,7 % de carbone, le reste étant de l'hydrogène. Quelle est sa formule brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₂",
+          "misconceptionTag": "phys.anorg.pourcentages-suffisent"
+        },
+        {
+          "id": "b",
+          "text": "C₃H₆",
+          "misconceptionTag": "phys.anorg.pourcentages-suffisent"
+        },
+        {
+          "id": "c",
+          "text": "C₄H₁₀"
+        },
+        {
+          "id": "d",
+          "text": "C₄H₈"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M = 29 × 1,93 = 56 g·mol⁻¹. Alors x = 56 × 85,7 / 1200 = 4,0 et y = 56 − 12 × 4 = 8, soit C₄H₈ ✓ (contrôle : 48 / 56 = 85,7 %). CH₂ (M = 14) et C₃H₆ (M = 42) ont le même pourcentage de carbone mais pas la bonne masse molaire : les pourcentages seuls ne suffisent pas. C₄H₁₀ (M = 58) ne contient que 82,8 % de carbone.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La formule brute C₅H₁₂ correspond à plusieurs hydrocarbures à chaîne ouverte, qui ne diffèrent que par leur squelette. Combien d'isomères distincts faut-il compter ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Trois squelettes de cinq carbones sont possibles : la chaîne droite CH₃–CH₂–CH₂–CH₂–CH₃ ; la chaîne de quatre carbones portant un groupe CH₃ sur le deuxième, CH₃–CH(CH₃)–CH₂–CH₃ ; la chaîne de trois carbones portant deux groupes CH₃ sur le carbone central, CH₃–C(CH₃)₂–CH₃. Chacune compte 5 C et 12 H : il y a 3 isomères de chaîne ✓. Le piège : compter comme différentes des formules qui ne diffèrent que par le sens d'écriture de la même chaîne.",
+      "difficulty": 3
+    }
+  ]
+}

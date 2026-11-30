@@ -1,0 +1,167 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'alchimiste des dérivés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quelles sont les propositions justes à propos des dérivés des acides carboxyliques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un chlorure d'acyle R–CO–Cl se déduit de l'acide R–COOH en remplaçant le groupe –OH par un atome de chlore"
+        },
+        {
+          "id": "b",
+          "text": "Un anhydride d'acide se forme à partir de deux molécules d'acide, avec perte d'une molécule d'eau"
+        },
+        {
+          "id": "c",
+          "text": "L'hydrolyse d'un chlorure d'acyle redonne l'acide et libère du chlorure d'hydrogène"
+        },
+        {
+          "id": "d",
+          "text": "Un anhydride d'acide ne renferme qu'un seul groupe acyle, lié à un radical alkyle"
+        },
+        {
+          "id": "e",
+          "text": "La réaction d'un chlorure d'acyle avec un alcool est lente et limitée, comme l'estérification"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Dans R–COCl, le chlore remplace le groupe –OH de l'acide ✓. Un anhydride contient deux groupes acyle liés au même oxygène, donc il se forme à partir de deux molécules d'acide moins une molécule d'eau ✓. L'hydrolyse d'un chlorure d'acyle, R–COCl + H₂O → R–COOH + HCl, redonne l'acide et libère HCl ✓. En revanche un seul groupe acyle lié à un radical alkyle décrit un ester, et un chlorure d'acyle réagit avec un alcool de façon rapide et totale.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes de la préparation du propanoate d'éthyle à partir de l'acide propanoïque et de l'éthanol, par la voie du chlorure d'acyle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Préparer le chlorure de propanoyle à partir de l'acide propanoïque et de PCl₅ (ou de SOCl₂)"
+        },
+        {
+          "id": "b",
+          "text": "Verser goutte à goutte le chlorure de propanoyle sur l'éthanol refroidi dans la glace"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter de l'eau froide au contenu de l'erlenmeyer"
+        },
+        {
+          "id": "d",
+          "text": "Décanter pour séparer les deux phases"
+        },
+        {
+          "id": "e",
+          "text": "Recueillir la phase organique supérieure, qui contient l'ester"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le chlorure de propanoyle doit exister avant de réagir : on le prépare d'abord, au choix avec PCl₅ ou SOCl₂. La réaction avec l'éthanol est vive et exothermique, d'où le goutte-à-goutte sur l'alcool refroidi, sans chauffage ni acide sulfurique, inutiles ici puisque la réaction est totale. L'eau froide sépare ensuite deux phases, que l'on décante, et l'ester se trouve dans la phase organique supérieure ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide carboxylique aliphatique saturé à 3 atomes de carbone réagit avec un alcool saturé de formule CₙH₂ₙ₊₁OH. L'ester obtenu renferme 27,6 % d'oxygène en masse. Combien d'atomes de carbone n l'alcool compte-t-il ? Données : M(C) = 12, M(H) = 1, M(O) = 16 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "L'acide est C₃H₆O₂ et l'alcool CₙH₂ₙ₊₂O. L'ester, égal à l'acide plus l'alcool moins l'eau, a pour formule Cₙ₊₃H₂ₙ₊₆O₂, donc M = 12(n + 3) + (2n + 6) + 32 = 14n + 74. La molécule renferme 2 × 16 = 32 g d'oxygène par mole : 32 / M = 0,276 donne M ≈ 116 g·mol⁻¹, d'où n = (116 − 74) / 14 = 3 ✓. L'alcool a 3 atomes de carbone (C₃H₈O). Le piège : compter un seul atome d'oxygène dans l'ester conduit à M = 58 g·mol⁻¹, plus petite que celle de l'acide.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On verse 50 cm³ d'une solution d'acide méthanoïque à 0,020 mol·L⁻¹ sur un excès de zinc, et l'on suppose tout l'acide consommé. Quel volume de dihydrogène se dégage ? Donnée : V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 mL"
+        },
+        {
+          "id": "b",
+          "text": "24 mL",
+          "misconceptionTag": "phys.acar.stoechiometrie-h2-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "48 mL"
+        },
+        {
+          "id": "d",
+          "text": "12 000 mL",
+          "misconceptionTag": "phys.redox.volume-non-converti"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(acide) = 0,020 × 0,050 = 1,0·10⁻³ mol (50 cm³ = 0,050 L). L'équation Zn + 2 HCOOH → Zn²⁺ + 2 HCOO⁻ + H₂ donne 1 mol de H₂ pour 2 mol d'acide : n(H₂) = 5,0·10⁻⁴ mol et V = 5,0·10⁻⁴ × 24 = 1,2·10⁻² L, soit 12 mL ✓. Le piège : poser n(H₂) = n(acide) donne 24 mL ; oublier de convertir 50 cm³ en litres donne n = 1,0 mol, donc 12 L ou 12 000 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'hydrolyse d'un ester E, de formule brute C₅H₁₀O₂, donne de l'acide propanoïque et un alcool B. Quel est le nom de E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "butanoate de méthyle"
+        },
+        {
+          "id": "b",
+          "text": "éthanoate de propyle",
+          "misconceptionTag": "phys.acar.ester-nom-parties-inversees"
+        },
+        {
+          "id": "c",
+          "text": "éthanoate d'éthyle"
+        },
+        {
+          "id": "d",
+          "text": "propanoate d'éthyle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'hydrolyse s'écrit ester + H₂O → acide + alcool : C₅H₁₀O₂ + H₂O − C₃H₆O₂ = C₂H₆O, donc B est l'éthanol ✓. L'ester vient de l'acide propanoïque (propanoate) et de l'éthanol (éthyle) : propanoate d'éthyle. L'éthanoate de propyle a aussi pour formule C₅H₁₀O₂, mais son hydrolyse donne l'acide éthanoïque ; le butanoate de méthyle donne l'acide butanoïque ; l'éthanoate d'éthyle n'en compte que 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion complète de 1,35 g d'un monoacide carboxylique A donne 2,70 g de dioxyde de carbone et 1,10 g d'eau. Données : M(C) = 12, M(H) = 1, M(O) = 16 g·mol⁻¹. Quelle est la formule brute de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₃H₆O₂"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₄O₂",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "c",
+          "text": "C₄H₈O₂"
+        },
+        {
+          "id": "d",
+          "text": "C₅H₁₀O₂"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(C) = n(CO₂) = 2,70 / 44 = 0,0614 mol et n(H) = 2 × n(H₂O) = 2 × 1,10 / 18 = 0,122 mol. Donc m(C) = 0,736 g et m(H) = 0,122 g ; l'oxygène s'obtient par différence : m(O) = 1,35 − 0,736 − 0,122 = 0,491 g, soit n(O) = 0,0307 mol. Les rapports C : H : O valent 2 : 4 : 1 ; un monoacide a 2 atomes d'oxygène, on double : C₄H₈O₂ ✓ (M = 88 g·mol⁻¹). Le piège : oublier le facteur 2 de l'eau donne n(H) = 0,061 mol et la formule C₄H₄O₂.",
+      "difficulty": 3
+    }
+  ]
+}
