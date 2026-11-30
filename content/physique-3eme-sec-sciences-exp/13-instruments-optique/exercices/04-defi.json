@@ -1,0 +1,121 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Problèmes à plusieurs étapes, de l'œil au microscope",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Laquelle de ces affirmations est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour lire à 25 cm, un myope accommode davantage avec son verre divergent qu'à l'œil nu"
+        },
+        {
+          "id": "b",
+          "text": "Un œil normal qui accommode pour voir de près allonge son globe : la distance lentille-rétine augmente",
+          "misconceptionTag": "phys.oeil.distance-retine-variable"
+        },
+        {
+          "id": "c",
+          "text": "Un œil hypermétrope a un P.R situé en avant de l'œil, à une distance finie devant lui",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "d",
+          "text": "L'iris est la lentille convergente de l'œil : il fait converger les rayons lumineux sur la rétine",
+          "misconceptionTag": "phys.oeil.iris-prise-pour-lentille"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour lire à 25 cm, un myope de P.R à 80 cm voit sa vergence passer, sans verre, de 58,8 + 1,25 = 60,05 δ au repos à 58,8 + 4,0 = 62,8 δ : il accommode de 2,75 δ. Avec un verre de −1,25 δ, son repos est à 58,8 δ et il accommode de 4,0 δ : l'affirmation est exacte. Le globe garde la même longueur et la distance focale diminue quand l'œil accommode, le P.R de l'hypermétrope est virtuel (derrière l'œil), et l'iris n'est qu'un diaphragme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un œil a sa rétine à 14,5 mm de la lentille et son P.P à 36 cm. Son accommodation maximale est de 6,0 δ. Quelle est sa distance focale au repos, en mm (arrondie au dixième) ?",
+      "answerKey": {
+        "value": 15.2,
+        "unit": "mm",
+        "tolerance": 0.1
+      },
+      "explanation": "Au P.P : Cmax = 1 / 0,0145 + 1 / 0,36 = 68,97 + 2,78 = 71,74 δ. Au repos : C = 71,74 − 6,0 = 65,74 δ, donc f' = 1 / 65,74 = 0,0152 m = 15,2 mm ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un œil a sa rétine à 16 mm de la lentille, un P.P à 30 cm et une accommodation maximale de 5,0 δ. Quel est son défaut, et quelle lentille de contact lui permet de voir à l'infini ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hypermétropie ; lentille convergente d'environ +1,7 δ"
+        },
+        {
+          "id": "b",
+          "text": "Hypermétropie ; lentille divergente d'environ −1,7 δ",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Myopie ; lentille divergente d'environ −1,7 δ",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "d",
+          "text": "Hypermétropie ; lentille convergente d'environ +5,0 δ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au P.P : Cmax = 1 / 0,016 + 1 / 0,30 = 62,5 + 3,33 = 65,83 δ. Au repos : 65,83 − 5,0 = 60,83 δ, inférieure aux 1 / 0,016 = 62,5 δ qu'il faudrait pour former l'image d'un objet à l'infini sur la rétine : l'œil est trop peu convergent, hypermétrope. La lentille apporte la différence C₀ = 62,5 − 60,83 ≈ +1,7 δ ✓. Les 5,0 δ sont l'amplitude d'accommodation, pas la vergence à ajouter.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un microscope a un objectif de distance focale f'₁ = 8,0 mm. L'objet est placé à 8,4 mm devant l'objectif. À quelle distance O₁A₁ de l'objectif se forme l'image intermédiaire, en mm ?",
+      "answerKey": {
+        "value": 168,
+        "unit": "mm",
+        "tolerance": 1
+      },
+      "explanation": "OA = −8,4 mm et OF' = +8,0 mm : 1 / OA' = 1 / OF' + 1 / OA = 1 / 8,0 − 1 / 8,4 = 0,00595 mm⁻¹, donc O₁A₁ = +168 mm ✓, positive : l'image est réelle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève calcule le grossissement d'un microscope (Δ = 18 cm, f'₁ = 6,0 mm, f'₂ = 2,0 cm, dm = 25 cm). Étape 1 : |γ₁| = Δ / f'₁ = 180 / 6,0 = 30. Étape 2 : G₂ = dm / f'₁ = 250 / 6,0 ≈ 41,7. Étape 3 : G = |γ₁| × G₂ ≈ 1250. Étape 4 : le résultat est un nombre sans unité. Quelle étape est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 2 : G₂ se calcule avec la distance focale de l'oculaire, f'₂"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 1 : Δ doit être remplacé par la distance O₁O₂ entre les lentilles",
+          "misconceptionTag": "phys.micro.intervalle-optique-entre-lentilles"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 3 : |γ₁| est déjà le grossissement du microscope, il ne faut pas le multiplier par G₂",
+          "misconceptionTag": "phys.micro.grandissement-grossissement"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 4 : un grossissement s'exprime en radians, comme les angles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'erreur est à l'étape 2 : G₂ = dm / f'₂ = 25 / 2,0 = 12,5, car c'est l'oculaire qui regarde l'image intermédiaire ; G = 30 × 12,5 = 375. |γ₁| = Δ / f'₁ = 18 / 0,60 = 30 est juste, le produit est juste, et G, rapport de deux angles, n'a pas d'unité. (Question de chasse à l'erreur : la réponse est l'étape fausse.)",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un microscope a un objectif de f'₁ = 8,0 mm et un oculaire de f'₂ = 25 mm, séparés par O₁O₂ = 193 mm. Un objet AB de 0,050 mm est placé à 8,4 mm devant l'objectif. Quel est le grossissement G (dm = 25 cm) ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 2
+      },
+      "explanation": "Étape 1 : O₁A₁ = 168 mm, donc γ₁ = 168 / (−8,4) = −20 et A₁B₁ = 1,0 mm. Étape 2 : O₂A₁ = 168 − 193 = −25 mm = −f'₂ : A₁ est en F₂, l'image définitive est à l'infini. Étape 3 : α' = A₁B₁ / f'₂ = 1,0 / 25 = 0,040 rad et α = AB / dm = 0,050 / 250 = 2,0·10⁻⁴ rad. Donc G = 0,040 / 2,0·10⁻⁴ = 200 ✓, qui est aussi |γ₁| × dm / f'₂ = 20 × 10.",
+      "difficulty": 3
+    }
+  ]
+}

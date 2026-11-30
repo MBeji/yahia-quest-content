@@ -1,0 +1,105 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Problèmes de projectile en plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un ballon est frappé du sol avec v₀ = 20 m/s sous α = 37° (cos 37° = 0,80 ; sin 37° = 0,60 ; g = 9,8 m/s²). Il se dirige vers un mur vertical situé à 12 m du point de frappe (figure). À quelle hauteur frappe-t-il le mur, en mètres ? Arrondir au dixième.\n<svg viewBox=\"0 0 340 214\"><title>Un ballon frappé du sol en O sous un angle de 37° se dirige vers un mur vertical situé à 12 m de O et le heurte</title><line x1=\"15\" y1=\"170\" x2=\"325\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><polyline points=\"30,170 34,167 38,164.1 42,161.1 46,158.2 50,155.4 54,152.6 58,149.8 62,147 66,144.2 70,141.5 74,138.9 78,136.2 82,133.6 86,131 90,128.4 94,125.9 98,123.4 102,121 106,118.5 110,116.1 114,113.8 118,111.4 122,109.1 126,106.8 130,104.6 134,102.4 138,100.2 142,98 146,95.9 150,93.8 154,91.7 158,89.7 162,87.7 166,85.7 170,83.8 174,81.8 178,80 182,78.1 186,76.3 190,74.5 194,72.7 198,71 202,69.3 206,67.6 210,66 214,64.4 218,62.8 222,61.3 226,59.8 230,58.3 234,56.8 238,55.4 242,54 246,52.7 250,51.3 254,50 258,48.8 262,47.5 266,46.3 270,45.1\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"270\" y=\"10\" width=\"8\" height=\"160\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"170\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"270\" cy=\"45.1\" r=\"4.6\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><path d=\"M64 170 A34 34 0 0 0 57.2 149.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"80\" y=\"163\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">37°</text><text x=\"30\" y=\"186\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><line x1=\"30\" y1=\"194\" x2=\"270\" y2=\"194\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"30\" y1=\"190\" x2=\"30\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"270\" y1=\"190\" x2=\"270\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"150\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12 m</text></svg>",
+      "answerKey": {
+        "value": 6.2,
+        "unit": "m",
+        "tolerance": 0.1
+      },
+      "explanation": "Horizontalement, x = (v₀ cos α) t = 16 t, donc le mur (x = 12 m) est atteint à t = 12 / 16 = 0,75 s. Verticalement, z = −½ g t² + (v₀ sin α) t = −4,9 × 0,5625 + 12 × 0,75 = −2,76 + 9,0 = 6,2 m ✓. Contrôle : t < t_S = 12 / 9,8 = 1,22 s, le ballon monte encore.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une balle est lancée depuis un balcon situé à 3,0 m au-dessus du sol, avec une vitesse v₀ faisant l'angle α avec l'horizontale ; l'air est négligé. On prend O au sol, à la verticale du lancer. Un élève écrit : (1) seul le poids agit, donc a⃗ = g⃗ ; (2) v_z = −g t + v₀ sin α ; (3) z = −½ g t² + (v₀ sin α) t ; (4) l'impact a lieu quand z = 0. Quelle étape contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape (1) : en plus du poids, la force du lancer agit encore",
+          "misconceptionTag": "phys.proj.force-de-lancer-persistante"
+        },
+        {
+          "id": "b",
+          "text": "L'étape (2) : la composante verticale initiale vaut v₀ cos α",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "c",
+          "text": "L'étape (3) : il manque z(0) = 3,0 m, soit la hauteur initiale"
+        },
+        {
+          "id": "d",
+          "text": "L'étape (4) : l'impact a lieu quand la composante v_z s'annule"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'erreur est à l'étape (3) : la condition initiale est z(0) = 3,0 m, donc z = −½ g t² + (v₀ sin α) t + 3,0 ✓. Les autres étapes sont justes : le poids est seul en vol, la composante verticale initiale est v₀ sin α, et l'impact se produit en z = 0, non quand v_z = 0, ce qui est la condition du sommet.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une balle est lancée d'un point A situé à la hauteur h au-dessus du sol, avec v₀ = 10 m/s sous α = 37° au-dessus de l'horizontale (cos 37° = 0,80 ; tan 37° = 0,75 ; g = 9,8 m/s²). Elle touche le sol à 11,0 m de la verticale de A (figure). Quelle est la hauteur h, en mètres ? Arrondir au centième, en gardant au moins 3 chiffres significatifs dans les calculs intermédiaires.\n<svg viewBox=\"0 0 340 190\"><title>Une balle lancée du point A, à la hauteur h au-dessus du point O du sol, avec la vitesse v₀ vers le haut, retombe au point B situé à 11,0 m de O</title><line x1=\"20\" y1=\"140\" x2=\"320\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><polyline points=\"40,117.7 44,114.7 48.1,111.9 52.1,109.1 56.1,106.5 60.2,104 64.2,101.6 68.2,99.3 72.3,97.1 76.3,95.1 80.3,93.1 84.4,91.3 88.4,89.5 92.4,87.9 96.5,86.4 100.5,85.1 104.5,83.8 108.6,82.6 112.6,81.6 116.6,80.7 120.7,79.8 124.7,79.1 128.7,78.5 132.8,78.1 136.8,77.7 140.8,77.4 144.9,77.3 148.9,77.3 152.9,77.4 157,77.6 161,77.9 165,78.3 169.1,78.9 173.1,79.5 177.1,80.3 181.2,81.2 185.2,82.2 189.2,83.3 193.3,84.5 197.3,85.8 201.3,87.3 205.4,88.8 209.4,90.5 213.4,92.3 217.5,94.2 221.5,96.2 225.5,98.3 229.6,100.6 233.6,102.9 237.6,105.4 241.7,108 245.7,110.7 249.7,113.5 253.8,116.4 257.8,119.4 261.8,122.6 265.9,125.8 269.9,129.2 273.9,132.7 278,136.3 282,140\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"117.7\" r=\"4.4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"282\" cy=\"140\" r=\"4.4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"40\" y1=\"117.7\" x2=\"40\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"121.7\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"32\" y=\"156\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"282\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><line x1=\"43\" y1=\"116.7\" x2=\"63.4\" y2=\"101.4\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"69,97.2 65.2,103.8 61.6,99\" fill=\"#1d4ed8\"/><text x=\"76\" y=\"91.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><text x=\"50\" y=\"132.8\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">h</text><line x1=\"40\" y1=\"166\" x2=\"282\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"162\" x2=\"40\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"282\" y1=\"162\" x2=\"282\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"161\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">11,0 m</text></svg>",
+      "answerKey": {
+        "value": 1.01,
+        "unit": "m",
+        "tolerance": 0.05
+      },
+      "explanation": "L'équation de la trajectoire est z = −(g / (2 v₀² cos² α)) x² + (tan α) x + h, avec g / (2 v₀² cos² α) = 9,8 / 128 = 0,0766. À l'impact, z = 0 pour x = 11,0 m : h = 0,0766 × 121 − 0,75 × 11,0 = 9,26 − 8,25 = 1,01 m ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un caillou quitte le sol à 14 m/s, lancé droit vers le haut (g = 9,8 m/s²). Il traverse le niveau 8,4 m une première fois à la montée, puis une seconde fois à la descente. À quelle date, en secondes après le lancer, le traverse-t-il à la descente ?",
+      "answerKey": {
+        "value": 2.0,
+        "unit": "s",
+        "tolerance": 0.02
+      },
+      "explanation": "z = −4,9 t² + 14 t = 8,4 conduit à 4,9 t² − 14 t + 8,4 = 0, soit 7 t² − 20 t + 12 = 0, de solutions t = 6/7 = 0,86 s (montée) et t = 2 s (descente) ✓. Contrôle : z(2) = −19,6 + 28 = 8,4 m, et les deux dates encadrent la date du sommet t_S = 14 / 9,8 = 1,43 s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une expérience, une bille quitte horizontalement une gouttière en O avec la vitesse v₀. On mesure l'abscisse x d'impact pour plusieurs hauteurs de chute z, comptées vers le bas depuis O, et on trace z en fonction de x² : on obtient une droite passant par l'origine, de pente 0,196 m⁻¹ (g = 9,8 m/s²). Quelle est la valeur de v₀, en m/s ?",
+      "answerKey": {
+        "value": 5.0,
+        "unit": "m/s",
+        "tolerance": 0.05
+      },
+      "explanation": "Pour un tir horizontal, x = v₀ t et z = ½ g t², donc z = g x² / (2 v₀²) : la pente de z = f(x²) vaut g / (2 v₀²). D'où v₀² = g / (2 × 0,196) = 9,8 / 0,392 = 25, soit v₀ = 5 m/s ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un projectile lancé du sol sous un angle de 45° retombe à 40 m de son point de départ, sur le sol horizontal ; l'air est négligé. Quelle est la flèche de sa trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0 m"
+        },
+        {
+          "id": "b",
+          "text": "10 m"
+        },
+        {
+          "id": "c",
+          "text": "20 m"
+        },
+        {
+          "id": "d",
+          "text": "40 m",
+          "misconceptionTag": "phys.proj.fleche-portee-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour 45°, sin 2α = 1 et x_P = v₀² / g, donc v₀² = g x_P. La flèche est z_S = v₀² sin² 45° / (2 g) = g x_P × 0,50 / (2 g) = x_P / 4 = 10 m ✓. La valeur 40 m confond flèche et portée ; 20 m est l'abscisse du sommet, moitié de la portée.",
+      "difficulty": 3
+    }
+  ]
+}

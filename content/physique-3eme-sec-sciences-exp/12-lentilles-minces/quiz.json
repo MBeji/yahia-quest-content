@@ -1,0 +1,131 @@
+{
+  "title": "Test de compréhension ⭐ : Lentilles minces",
+  "questions": [
+    {
+      "prompt": "Une lentille est plus épaisse au centre que sur ses bords. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Divergente, car plus de verre au centre éloigne les rayons de l'axe",
+          "misconceptionTag": "phys.lent.classement-bords-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Convergente, car son épaisseur diminue vers les bords"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut pas le savoir sans mesurer sa distance focale"
+        },
+        {
+          "id": "d",
+          "text": "Convergente seulement si ses deux faces sont bombées"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une lentille plus épaisse au centre que sur les bords est une lentille à bords minces : elle est convergente, quel que soit son profil (biconvexe, plan convexe ou ménisque convergent). La forme suffit à la classer, sans mesure de distance focale, et une face plane n'empêche pas d'être convergente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une lentille divergente a pour distance focale 10 cm. Quelle est sa vergence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 δ",
+          "misconceptionTag": "phys.lent.vergence-signe-divergente"
+        },
+        {
+          "id": "b",
+          "text": "0,10 δ"
+        },
+        {
+          "id": "c",
+          "text": "−0,10 δ",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "−10 δ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La lentille est divergente, donc OF' = −f = −0,10 m (la distance focale en mètres), et C = 1 / OF' = 1 / (−0,10) = −10 δ ✓. Garder 10 cm dans la formule donnerait −0,10, faux d'un facteur 100, et oublier le signe négatif donnerait 10 δ, valeur d'une lentille convergente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On obtient une image nette de l'objet sur un écran placé derrière une lentille. Que peut-on affirmer sur cette image ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est réelle : les rayons émergents s'y croisent"
+        },
+        {
+          "id": "b",
+          "text": "Elle est virtuelle : l'œil la voit, donc l'écran la reçoit aussi",
+          "misconceptionTag": "phys.lent.image-virtuelle-sur-ecran"
+        },
+        {
+          "id": "c",
+          "text": "Elle est virtuelle : seuls les prolongements des rayons s'y croisent"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut rien affirmer sans connaître la distance focale"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une image recueillie sur un écran est une image réelle : les rayons qui sortent de la lentille s'y croisent réellement, et c'est cette lumière concentrée qui forme l'image sur l'écran. Une image virtuelle se voit à l'œil, mais aucun écran ne peut la recueillir, puisque seuls les prolongements des rayons s'y coupent.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un point B de l'objet envoie des rayons sur une lentille convergente. Lequel de ces rayons ressort en passant par le foyer image F' ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rayon qui passe par le centre optique O",
+          "misconceptionTag": "phys.lent.rayon-central-devie"
+        },
+        {
+          "id": "b",
+          "text": "Le rayon parallèle à l'axe principal"
+        },
+        {
+          "id": "c",
+          "text": "Le rayon qui passe par le foyer objet F"
+        },
+        {
+          "id": "d",
+          "text": "Le rayon parallèle à un axe secondaire"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le rayon issu de B parallèle à l'axe principal est dévié par la lentille et ressort en passant par F' ✓. Le rayon qui passe par O n'est pas dévié, celui qui passe par F ressort parallèle à l'axe principal, et un rayon parallèle à un axe secondaire converge vers un foyer image secondaire, pas vers F'.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lentille convergente de distance focale 20 cm donne d'un objet réel situé à 60 cm devant elle une image. Quelle est la valeur de OA' ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−15 cm"
+        },
+        {
+          "id": "b",
+          "text": "15 cm",
+          "misconceptionTag": "phys.lent.oa-objet-reel-positif"
+        },
+        {
+          "id": "c",
+          "text": "30 cm"
+        },
+        {
+          "id": "d",
+          "text": "80 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On pose OA = −60 cm (objet réel avant la lentille) et OF' = +20 cm : 1 / OA' = −1 / 60 + 1 / 20 = 2 / 60, donc OA' = +30 cm ✓, positif : l'image est réelle. Prendre OA = +60 cm donnerait 1 / 60 + 1 / 20 = 4 / 60, soit 15 cm, et additionner les distances 60 et 20 ne correspond à aucune relation.",
+      "difficulty": 2
+    }
+  ]
+}

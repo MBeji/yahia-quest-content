@@ -1,0 +1,91 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Problèmes de mouvement d'une particule chargée en plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "À la sortie de plaques de déviation, un électron a pour composantes v₀ = 2,0·10⁷ m/s et v_Ay = 4,0·10⁶ m/s. Un élève écrit « tanα = v₀ / v_Ay = 5, donc α = 79° ». Que lui reprocher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il devait utiliser cosα = v_Ay / v₀, car la déviation se lit avec un cosinus"
+        },
+        {
+          "id": "b",
+          "text": "Il devait additionner v₀ et v_Ay avant de diviser, pour obtenir la vitesse totale",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "c",
+          "text": "Il a oublié que la vitesse horizontale augmente : vₓ = v₀ + v_Ay",
+          "misconceptionTag": "phys.chel.vx-varie-sous-champ"
+        },
+        {
+          "id": "d",
+          "text": "Il a inversé le rapport : tanα = v_Ay / v₀ = 0,20, donc α = 11° et non 79°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La déviation est l'angle entre v₀ et v_A : tanα = v_Ay / vₓ avec vₓ = v₀, donc tanα = 4,0·10⁶ / 2,0·10⁷ = 0,20 et α = 11° ✓. Un électron presque perpendiculaire à sa direction d'entrée (79°) n'a pas de sens ici. La vitesse horizontale reste v₀, et la valeur de la vitesse totale se calcule avec l'hypoténuse, jamais avec une somme de composantes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des électrons partis du repos sont accélérés entre la cathode et l'anode d'un tube cathodique, puis traversent l'anode avec la vitesse 1,6·10⁷ m/s. Quelle tension accélératrice U₀ a-t-il fallu, en volts ? (e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg)",
+      "answerKey": {
+        "value": 728,
+        "tolerance": 5,
+        "unit": "V"
+      },
+      "explanation": "Le théorème de l'énergie cinétique donne ½ m v² = e U₀, donc U₀ = m v² / (2e) = 9,1·10⁻³¹ × (1,6·10⁷)² / (2 × 1,6·10⁻¹⁹) = 2,33·10⁻¹⁶ / 3,2·10⁻¹⁹ = 728 V ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un tube cathodique, des électrons de vitesse v₀ = 1,6·10⁷ m/s entrent entre deux plaques de longueur ℓ = 4,0 cm, distantes de d = 2,0 cm. On veut une sensibilité de 20 V/cm : une tension de 20 V déplace le spot de 1,0 cm. À quelle distance D du centre des plaques faut-il placer l'écran, en cm ? (e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg)",
+      "answerKey": {
+        "value": 36.4,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "La déflexion s'écrit Y = K U avec K = D e ℓ / (m d v₀²). Une sensibilité de 20 V/cm signifie K = 1 / (20 V/cm) = 0,050 cm/V = 5,0·10⁻⁴ m/V. Donc D = K m d v₀² / (e ℓ) = 5,0·10⁻⁴ × 9,1·10⁻³¹ × 2,0·10⁻² × (1,6·10⁷)² / (1,6·10⁻¹⁹ × 4,0·10⁻²) = 0,364 m = 36,4 cm ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un oscilloscope, la sensibilité de la déviation horizontale est de 20 V/cm. On applique aux plaques de balayage une tension en dents de scie, de période 0,020 s, qui croît linéairement de −80 V à +80 V, le retour étant supposé instantané. Quelle est la vitesse du spot sur l'écran pendant le balayage, en m/s ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.1,
+        "unit": "m/s"
+      },
+      "explanation": "La tension varie de 160 V, donc le spot se déplace de 160 V / (20 V/cm) = 8,0 cm = 8,0·10⁻² m. Cette distance est parcourue en une période, 0,020 s, à vitesse constante car la tension croît proportionnellement au temps : v = 8,0·10⁻² / 0,020 = 4 m/s ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des ions Kr⁸⁺ (charge +8e, masse 1,4·10⁻²⁵ kg) partent presque au repos de la plaque (P₁) et sont accélérés jusqu'à la plaque (P₂), distante de 1,0 cm, sous une tension de 9,8·10⁴ V. Le poids est négligeable. Quelle est la durée du trajet, en nanosecondes ?",
+      "answerKey": {
+        "value": 14.9,
+        "tolerance": 0.3,
+        "unit": "ns"
+      },
+      "explanation": "L'accélération est constante : a = q U / (m d) = 8 × 1,6·10⁻¹⁹ × 9,8·10⁴ / (1,4·10⁻²⁵ × 1,0·10⁻²) = 8,96·10¹³ m/s² (≈ 9,0·10¹³). Partant du repos, d = ½ a t², donc t = √(2d / a) = √(2 × 1,0·10⁻² / 8,96·10¹³) = 1,49·10⁻⁸ s, soit 14,9 ns ✓. On retrouve ce résultat par t = v / a avec v = 1,34·10⁶ m/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une petite boule de masse 0,050 g, chargée négativement, est immobile entre deux plaques horizontales distantes de 4,0 cm, sous une tension de 4,0 kV. On porte la tension à 4,5 kV. Quelle est l'accélération initiale de la boule, en m/s² ? (g = 9,8 m/s²)",
+      "answerKey": {
+        "value": 1.2,
+        "tolerance": 0.05,
+        "unit": "m/s²"
+      },
+      "explanation": "À l'équilibre, la force électrique équilibre le poids : Fe = P. Comme Fe = |q| U / d est proportionnelle à U, elle devient 4,5 / 4,0 = 1,125 fois plus grande. La somme des forces vaut alors Fe − P = 0,125 P, et la deuxième loi de Newton donne a = 0,125 g = 0,125 × 9,8 = 1,2 m/s² ✓, dirigée vers le haut.",
+      "difficulty": 3
+    }
+  ]
+}
