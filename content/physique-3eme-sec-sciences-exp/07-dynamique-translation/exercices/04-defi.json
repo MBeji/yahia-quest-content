@@ -1,0 +1,104 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Problèmes de dynamique en plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un chariot de masse 10 kg, initialement au repos, est poussé sur un sol horizontal par une force horizontale constante de valeur 50 N pendant 4,0 s. On cesse alors de le pousser. Les frottements équivalent à une force horizontale de valeur constante 20 N pendant tout le mouvement. Quelle distance parcourt le chariot après avoir cessé d'être poussé, avant de s'arrêter, en m ?",
+      "answerKey": {
+        "value": 36,
+        "unit": "m",
+        "tolerance": 0.5
+      },
+      "explanation": "Phase poussée : ΣF = 50 − 20 = 30 N, donc a₁ = 30/10 = 3,0 m/s² et, après 4,0 s depuis le repos, v = 3,0 × 4,0 = 12 m/s. Phase freinée : seule f agit horizontalement, −f = m a₂, donc a₂ = −20/10 = −2,0 m/s². Le chariot s'arrête quand 0 = v² + 2 a₂ d, soit d = 12²/(2 × 2,0) = 144/4,0 = 36 m ✓. Garder a₁ pour la phase freinée serait une erreur : la force motrice a disparu, l'accélération change.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un skieur de masse 60 kg est remorqué à vitesse constante vers le haut d'une piste inclinée de β = 30° sur l'horizontale. La perche exerce une force T de valeur constante, inclinée de δ = 30° sur la piste ; les frottements équivalent à une force de valeur 50 N parallèle à la piste (cos 30° = 0,866 ; sin 30° = 0,5 ; g = 9,8 m/s²). Quelle est la valeur de T, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 219\"><title>Skieur remorqué vers le haut d'une pente d'angle β par une perche inclinée de l'angle δ sur la piste</title><polygon points=\"50,40 275.2,170 50,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M64 170 L64 156 L50 156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M235.2 170 A40 40 0 0 1 240.5 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"219.2\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">β</text><polygon points=\"153.9,100 193.8,123 207.8,98.8 167.9,75.8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"180.8\" y1=\"99.4\" x2=\"180.8\" y2=\"155.4\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"180.8,163.4 177.5,155.4 184.2,155.4\" fill=\"#0f172a\"/><text x=\"190.8\" y=\"165.4\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><line x1=\"180.8\" y1=\"99.4\" x2=\"204.8\" y2=\"57.8\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><polygon points=\"208.8,50.9 207.8,59.5 201.9,56.1\" fill=\"#0f6e56\"/><text x=\"216.8\" y=\"50.9\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R<tspan font-size=\"9\" dy=\"3\">N</tspan></text><line x1=\"180.8\" y1=\"99.4\" x2=\"208.6\" y2=\"115.4\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"215.5,119.4 206.9,118.3 210.2,112.5\" fill=\"#c2410c\"/><text x=\"223.5\" y=\"131.4\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">f</text><line x1=\"180.8\" y1=\"99.4\" x2=\"145.8\" y2=\"38.8\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"141.8,31.8 148.8,37.1 142.9,40.4\" fill=\"#1d4ed8\"/><text x=\"135.8\" y=\"27.8\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><path d=\"M154.9 84.4 A30 30 0 0 0 165.8 73.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"138.3\" y=\"74.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">δ</text><circle cx=\"180.8\" cy=\"99.4\" r=\"4\" fill=\"#0f172a\"/></svg>",
+      "answerKey": {
+        "value": 397,
+        "unit": "N",
+        "tolerance": 1
+      },
+      "explanation": "La vitesse est constante en ligne droite : ΣF = 0. Sur l'axe de la piste orienté vers le haut : T cos δ − f − m g sin β = 0, donc T = (f + m g sin β)/cos δ = (50 + 60 × 9,8 × 0,5)/0,866 = (50 + 294)/0,866 = 344/0,866 ≈ 397 N ✓. Le piège : oublier la composante du poids m g sin β (294 N) donnerait environ 58 N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un palet de curling de masse 20 kg, lancé à la vitesse de 2,1 m/s, parcourt 40 m sur la glace horizontale et s'arrête (sa vitesse finale est supposée nulle). Les frottements équivalent à une force f de valeur constante. Quelle est la valeur de f, en N, arrondie au dixième ?",
+      "answerKey": {
+        "value": 1.1,
+        "unit": "N",
+        "tolerance": 0.05
+      },
+      "explanation": "Seul le frottement agit horizontalement (le poids et la réaction se compensent) : −f = m a. Le mouvement est uniformément retardé : v² = v_L² + 2 a d avec v = 0, donc a = −v_L²/(2d) = −2,1²/(2 × 40) = −4,41/80 ≈ −0,0551 m/s². Alors f = m |a| = 20 × 0,0551 ≈ 1,1 N ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève cherche l'accélération d'un solide de 2 kg qui glisse sans frottement sur un plan incliné de 30°. Sa rédaction : (1) référentiel terrestre supposé galiléen ; (2) système : le solide, soumis à son poids P⃗ et à la réaction normale R⃗_N ; (3) théorème : P⃗ + R⃗_N = m a⃗ ; (4) projection sur la ligne de plus grande pente : P cos 30° = m a ; (5) a = g cos 30° ≈ 8,5 m/s². Quelle affirmation désigne correctement l'erreur ?\n<svg viewBox=\"0 0 340 219\"><title>Plan incliné d'angle 30 degrés sur l'horizontale avec un solide posé sur la pente</title><polygon points=\"50,40 275.2,170 50,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M64 170 L64 156 L50 156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M235.2 170 A40 40 0 0 1 240.5 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"219.2\" y=\"164\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text><polygon points=\"131.4,87 171.2,110 185.2,85.8 145.4,62.8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La conclusion : la masse de 2 kg doit rester dans le résultat, soit a = 2 × g cos 30°",
+          "misconceptionTag": "phys.dyn.acceleration-depend-masse"
+        },
+        {
+          "id": "b",
+          "text": "Le bilan des forces : la réaction normale R⃗_N n'est pas une force extérieure au solide"
+        },
+        {
+          "id": "c",
+          "text": "La projection : sur la ligne de plus grande pente, la composante du poids est P sin 30°"
+        },
+        {
+          "id": "d",
+          "text": "Le référentiel : le plan est incliné, donc le référentiel lié au plan n'est pas galiléen"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une seule étape est fausse : la projection. Sur la ligne de plus grande pente, la composante du poids vaut P sin 30° = m g sin 30°, d'où a = g sin 30° = 4,9 m/s² et non 8,5. Le test α = 0° le confirme : plan horizontal, aucune accélération, et sin 0° = 0. Le référentiel lié au plan est galiléen, R⃗_N est exercée par le plan donc extérieure au solide, et la masse se simplifie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une caisse de masse 40 kg est tirée sur un sol horizontal par un câble incliné de 30° vers le haut ; la tension vaut 120 N et la caisse reste au contact du sol (g = 9,8 m/s² ; sin 30° = 0,5). Quelle est la valeur de la réaction normale du sol ?\n<svg viewBox=\"0 0 340 150\"><title>Solide tiré sur le sol horizontal par une force T inclinée de 30 degrés</title><rect x=\"110\" y=\"76\" width=\"80\" height=\"48\" rx=\"5\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"50\" y1=\"124\" x2=\"290\" y2=\"124\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"100\" x2=\"207.2\" y2=\"67\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"214.1,63 208.8,69.9 205.5,64.1\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"100\" r=\"4.5\" fill=\"#0f172a\"/><path d=\"M184 100 A34 34 0 0 0 179.4 83\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"202\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text><text x=\"222.1\" y=\"63\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "272 N",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
+        },
+        {
+          "id": "b",
+          "text": "332 N"
+        },
+        {
+          "id": "c",
+          "text": "392 N"
+        },
+        {
+          "id": "d",
+          "text": "452 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La caisse ne bouge pas verticalement : a_y = 0. Projection sur la verticale : R_N + T sin 30° − m g = 0, donc R_N = m g − T sin 30° = 392 − 120 × 0,5 = 392 − 60 = 332 N ✓. Prendre R_N = m g (392 N) oublie que le câble soulève la caisse ; soustraire T tout entier (272 N) oublie la projection ; additionner T sin 30° (452 N) se trompe de sens.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide, lâché sans vitesse initiale sur un plan incliné sans frottement, atteint la vitesse de 3,5 m/s après avoir parcouru 1,25 m le long de la ligne de plus grande pente (g = 9,8 m/s²). Quel est l'angle d'inclinaison du plan, en degrés ?",
+      "answerKey": {
+        "value": 30,
+        "unit": "°",
+        "tolerance": 0.5
+      },
+      "explanation": "Départ du repos : v² = 2 a x, donc a = 3,5²/(2 × 1,25) = 12,25/2,5 = 4,9 m/s². Sans frottement, a = g sin α, donc sin α = 4,9/9,8 = 0,5 et α = 30° ✓. La masse n'est pas donnée : elle n'est pas nécessaire, car elle se simplifie.",
+      "difficulty": 3
+    }
+  ]
+}

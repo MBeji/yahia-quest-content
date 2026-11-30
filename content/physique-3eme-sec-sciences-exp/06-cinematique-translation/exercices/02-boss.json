@@ -1,0 +1,145 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Vitesse, accélération et mouvements rectilignes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Les coordonnées d'un point mobile varient selon x(t) = 2t et y(t) = −t² + 4t (en m, avec t en s). Quelle est la valeur de sa vitesse à t = 1 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 m/s"
+        },
+        {
+          "id": "b",
+          "text": "2,8 m/s"
+        },
+        {
+          "id": "c",
+          "text": "4,0 m/s",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "8,0 m/s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive : v_x = dx/dt = 2 m/s et v_y = dy/dt = −2t + 4, soit 2 m/s à t = 1 s. La valeur est ‖v⃗‖ = √(2² + 2²) = √8 = 2,8 m/s ✓. Le nombre 4,0 est la somme 2 + 2 des composantes, qui n'est pas la valeur de la vitesse. Le nombre 8,0 est la somme des carrés sans la racine, et 2,0 ne retient qu'une composante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La trajectoire d'un point est une courbe plane et la valeur de sa vitesse est constante. À tout instant, quel est son vecteur accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perpendiculaire au vecteur vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Nul",
+          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
+        },
+        {
+          "id": "c",
+          "text": "Tangent à la trajectoire, dans le sens du mouvement"
+        },
+        {
+          "id": "d",
+          "text": "Tangent à la trajectoire, dans le sens contraire du mouvement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La valeur de la vitesse est constante, donc a_T = dv/dt = 0 : il reste a⃗ = (v²/r) N⃗, perpendiculaire à T⃗ donc au vecteur vitesse ✓. Il n'est pas nul, car la direction de v⃗ change à chaque instant. Il n'a pas de composante tangentielle, donc il n'est tangent à la trajectoire dans aucun des deux sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un automobiliste A quitte Tunis à 10 h 30 et roule vers Sousse à 100 km/h. Un automobiliste B quitte Sousse à 10 h 45 et roule vers Tunis à 130 km/h. La distance Tunis-Sousse est de 120 km et les vitesses sont constantes. À quelle distance de Tunis se croisent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "38,0 km"
+        },
+        {
+          "id": "b",
+          "text": "52,2 km",
+          "misconceptionTag": "phys.cin.depart-decale-ignore"
+        },
+        {
+          "id": "c",
+          "text": "60,0 km"
+        },
+        {
+          "id": "d",
+          "text": "66,3 km"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On prend O à Tunis, i⃗ vers Sousse, et t = 0 à 10 h 30 (t en h). Alors x_A = 100 t et, B partant 0,25 h plus tard, x_B = 120 − 130 (t − 0,25) = 152,5 − 130 t. Ils se croisent quand 100 t = 152,5 − 130 t, donc t = 0,663 h et x = 66,3 km ✓. Le nombre 52,2 km ignore le départ retardé de B (120 − 130 t). Le nombre 38,0 km décale ce départ dans le mauvais sens, et 60,0 km est le milieu de la route, qui supposerait des vitesses égales.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un train roule à 54 km/h, freine de façon uniforme et s'arrête sur 75 m. Quelle est la valeur algébrique de son accélération, en m/s², l'axe étant orienté dans le sens du mouvement ?",
+      "answerKey": {
+        "value": -1.5,
+        "tolerance": 0.05,
+        "unit": "m/s²"
+      },
+      "explanation": "On convertit : 54 km/h = 54 / 3,6 = 15 m/s. Avec v₁ = 15 m/s, v₂ = 0 et x₂ − x₁ = 75 m, la relation v₂² − v₁² = 2a(x₂ − x₁) donne 0 − 225 = 2a × 75, donc a = −225 / 150 = −1,5 m/s² ✓. Le signe négatif est cohérent : a⃗ est de sens contraire à v⃗, le mouvement est retardé.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mobile est animé d'un mouvement rectiligne sinusoïdal d'élongation x = X_m sin(ωt + φ_x). Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si ω est multipliée par 2 avec X_m inchangée, l'amplitude V_m de la vitesse est multipliée par 2"
+        },
+        {
+          "id": "b",
+          "text": "Si ω est multipliée par 2 avec X_m inchangée, l'amplitude A_m de l'accélération est multipliée par 2"
+        },
+        {
+          "id": "c",
+          "text": "Si la période est doublée, la fréquence est divisée par 2"
+        },
+        {
+          "id": "d",
+          "text": "Quand x = X_m/2, la valeur de la vitesse est la moitié de V_m"
+        },
+        {
+          "id": "e",
+          "text": "L'accélération a toujours le même signe que l'élongation"
+        },
+        {
+          "id": "f",
+          "text": "Quand x = −X_m, l'accélération est positive"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "Les relations sont V_m = ω X_m, A_m = ω² X_m, N = 1/T et a = −ω² x. Doubler ω double V_m ✓ mais multiplie A_m par 4, pas par 2. Doubler T divise N = 1/T par 2 ✓. Pour x = X_m/2, la relation v² = ω²(X_m² − x²) donne |v| = ω X_m √(3)/2 = 0,87 V_m, pas la moitié. L'accélération a le signe opposé à celui de x, puisque a = −ω² x ; en x = −X_m, a = +ω² X_m est donc positive ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille est lancée dans une gouttière rectiligne : à t = 0, son abscisse est x₀ = 5 m et sa vitesse v₀ = −6 m/s ; son accélération est constante, a = 2 m/s². Quel intervalle de temps, en s, sépare ses deux passages par l'origine O ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "s"
+      },
+      "explanation": "Avec a = 2, v₀ = −6 et x₀ = 5, l'équation horaire est x = ½ × 2 × t² − 6t + 5 = t² − 6t + 5 = (t − 1)(t − 5). La bille passe en O (x = 0) aux dates t = 1 s et t = 5 s : l'intervalle est 5 − 1 = 4 s ✓. Vérification : v = 2t − 6 vaut −4 m/s à t = 1 s et +4 m/s à t = 5 s, la même valeur en sens contraires, comme il se doit pour un mouvement à accélération constante.",
+      "difficulty": 3
+    }
+  ]
+}

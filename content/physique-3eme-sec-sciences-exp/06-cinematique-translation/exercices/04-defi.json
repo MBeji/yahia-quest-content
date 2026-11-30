@@ -1,0 +1,109 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Problèmes de cinématique en plusieurs étapes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève écrit : « x = t² − 6t + 5 (SI), donc v = 2t − 6 et a = 2 m/s², positive ; à t = 1 s, le mouvement est donc accéléré. » Quelle est l'erreur de ce raisonnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À t = 1 s, v = −4 m/s est négative alors que a est positive : a⃗ et v⃗ ont des sens contraires, le mouvement y est retardé"
+        },
+        {
+          "id": "b",
+          "text": "Il n'y a pas d'erreur : a = 2 m/s² est positive et ne change pas de signe, donc le mouvement est accéléré à toutes les dates",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "c",
+          "text": "À t = 1 s, v = −4 m/s est négative, donc le mobile recule à cette date et son mouvement n'est alors ni accéléré ni retardé"
+        },
+        {
+          "id": "d",
+          "text": "x n'est pas une fonction affine de t : le mouvement n'est pas uniformément varié, donc le sens de a⃗ et de v⃗ n'a pas de sens"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On vérifie : v = dx/dt = 2t − 6 et a = dv/dt = 2 m/s² sont corrects. L'erreur est la conclusion : à t = 1 s, v = −4 m/s, donc a⃗·v⃗ = 2 × (−4) = −8 < 0 et le mouvement est retardé ✓. Le signe de a seul ne décide pas. Le mouvement n'est accéléré qu'à partir de t = 3 s, quand v devient positive. Reculer ne rend pas un mouvement « ni accéléré ni retardé ». Enfin, l'accélération est constante, donc le mouvement est bien uniformément varié, même si x n'est pas une fonction affine de t (c'est le cas du seul mouvement uniforme).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un point a pour coordonnées de vitesse v_x = 4,0 m/s et v_y = −2,0 t + 6,0 (SI), sur une trajectoire plane. Quel est le rayon de courbure de sa trajectoire à t = 1,0 s, en m (arrondi au dixième) ?",
+      "answerKey": {
+        "value": 22.6,
+        "tolerance": 0.15,
+        "unit": "m"
+      },
+      "explanation": "À t = 1,0 s, v⃗ = (4,0 ; 4,0) m/s, donc v² = 32 m²/s² et T⃗ = (1/√2 ; 1/√2). L'accélération est a_x = 0 et a_y = −2,0 m/s², donc a⃗ = −2,0 j⃗. Sa composante tangentielle est a_T = a⃗·T⃗ = −2,0/√2 = −√2 m/s², d'où a_N = √(‖a⃗‖² − a_T²) = √(4,0 − 2,0) = √2 = 1,414 m/s². Le rayon est r = v²/a_N = 32/√2 = 16√2 = 22,6 m ✓. Garde √2 sans l'arrondir, comme le cours garde 2,785 : avec a_N arrondi à 1,41, on trouverait 22,7 m, d'où la tolérance de 0,15 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile en mouvement rectiligne sinusoïdal a une pulsation ω = 8,0 rad/s. Quand son élongation est x = 3,0 cm, la valeur de sa vitesse est 0,32 m/s. Quelle est l'amplitude X_m du mouvement, en cm ?",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "cm"
+      },
+      "explanation": "On utilise v²/ω² + x² = X_m². Avec x = 3,0 cm = 0,030 m : v²/ω² = (0,32 / 8,0)² = 0,040² = 1,6·10⁻³ m² et x² = 9,0·10⁻⁴ m². Donc X_m² = 1,6·10⁻³ + 0,9·10⁻³ = 2,5·10⁻³ m², soit X_m = 0,050 m = 5 cm ✓. Vérification : V_m = ω X_m = 0,40 m/s est supérieure à 0,32 m/s, comme il se doit.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On enregistre la chute d'une bille lâchée sans vitesse initiale, sur un axe vertical orienté vers le bas. Les positions M0 à M5 sont repérées à intervalles de 0,10 s (valeur d'illustration), M0 étant à la date t = 0. Quelles affirmations sont correctes ?\n<svg viewBox=\"0 0 240 240\"><title>Positions successives M0 à M5 d'une bille lâchée, sur un axe vertical orienté vers le bas</title><line x1=\"96\" y1=\"8\" x2=\"96\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"96,228 92.6,220 99.4,220\" fill=\"#0f172a\"/><text x=\"110\" y=\"232\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><circle cx=\"96\" cy=\"22\" r=\"4.6\" fill=\"#0f6e56\"/><text x=\"84\" y=\"18\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M0</text><text x=\"110\" y=\"18\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0 m</text><circle cx=\"96\" cy=\"29.4\" r=\"4.6\" fill=\"#0f6e56\"/><text x=\"84\" y=\"41.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M1</text><text x=\"110\" y=\"41.4\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,049 m</text><circle cx=\"96\" cy=\"51.4\" r=\"4.6\" fill=\"#0f6e56\"/><text x=\"84\" y=\"55.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M2</text><text x=\"110\" y=\"55.4\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,196 m</text><circle cx=\"96\" cy=\"88.2\" r=\"4.6\" fill=\"#0f6e56\"/><text x=\"84\" y=\"92.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M3</text><text x=\"110\" y=\"92.2\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,441 m</text><circle cx=\"96\" cy=\"139.6\" r=\"4.6\" fill=\"#0f6e56\"/><text x=\"84\" y=\"143.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M4</text><text x=\"110\" y=\"143.6\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,784 m</text><circle cx=\"96\" cy=\"205.8\" r=\"4.6\" fill=\"#0f6e56\"/><text x=\"84\" y=\"209.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M5</text><text x=\"110\" y=\"209.8\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,225 m</text></svg>",
+      "type": "multi",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'abscisse x est proportionnelle à t², avec x/t² égal à 4,9 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse à t = 0,2 s vaut 0,98 m/s, car 0,196 m sont parcourus en 0,2 s"
+        },
+        {
+          "id": "c",
+          "text": "L'accélération de la bille vaut 9,8 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "Le mouvement est uniformément retardé, car l'abscisse augmente de moins en moins vite"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Aux dates 0,1 ; 0,2 ; 0,3 s, x/t² vaut 0,049/0,01 = 4,9, 0,196/0,04 = 4,9 et 0,441/0,09 = 4,9 m/s² : x est proportionnel à t² ✓. Pour un départ du repos, x = ½ a t², donc la pente de x en fonction de t² est a/2 = 4,9 m/s² et a = 9,8 m/s² ✓. Les écarts entre positions successives (0,049 ; 0,147 ; 0,245 m…) augmentent : le mouvement est accéléré, pas retardé. Le nombre 0,98 m/s est la vitesse moyenne entre t = 0 et t = 0,2 s (0,196/0,2), pas la vitesse instantanée à t = 0,2 s, qui vaut a t = 1,96 m/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un point matériel est en mouvement rectiligne sinusoïdal sur un segment AB de longueur 20 cm, avec une période de 2,0 s. À t = 0, son abscisse (O milieu de AB) est x = +5,0 cm et sa vitesse est négative. À quelle date passe-t-il pour la première fois par O ? (en s, arrondie au centième)",
+      "answerKey": {
+        "value": 0.17,
+        "tolerance": 0.005,
+        "unit": "s"
+      },
+      "explanation": "L'amplitude est X_m = 10 cm = 0,10 m et ω = 2π/T = π rad/s. À t = 0, sin φ_x = x(0)/X_m = 0,5, donc φ_x = π/6 ou 5π/6 ; la vitesse est négative, donc cos φ_x < 0 et φ_x = 5π/6. L'équation est x = 0,10 sin(π t + 5π/6). Le mobile passe en O quand la phase vaut π : π t + 5π/6 = π, donc t = 1/6 s = 0,17 s ✓. Vérification : de x = X_m/2 à O, il parcourt une phase de π/6, soit T/12 = 0,17 s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un voyageur court à la vitesse constante de 8,0 m/s, en ligne droite, derrière un train à l'arrêt. À t = 0, le train démarre avec une accélération constante de 0,50 m/s², alors que le voyageur est à 100 m du dernier wagon. Quelle est la distance minimale entre le voyageur et le dernier wagon au cours du mouvement, en m ?",
+      "answerKey": {
+        "value": 36,
+        "tolerance": 0.5,
+        "unit": "m"
+      },
+      "explanation": "On prend O au voyageur à t = 0 et i⃗ dans le sens du mouvement. Alors x_V = 8,0 t et x_W = 100 + 0,25 t². L'écart d = x_W − x_V = 100 + 0,25 t² − 8,0 t est minimal quand sa dérivée s'annule, c'est-à-dire quand les vitesses sont égales : 0,50 t = 8,0, donc t = 16 s. Alors d = 100 + 0,25 × 256 − 8,0 × 16 = 100 + 64 − 128 = 36 m ✓. Cet écart ne s'annule jamais : le voyageur ne rattrape pas le train.",
+      "difficulty": 3
+    }
+  ]
+}

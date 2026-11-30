@@ -1,5 +1,7 @@
 # Campagne physique et chimie 3ème sec Sciences expérimentales — dossier de reprise (pause du 2026-11-29)
 
+> **Reprise le 2026-11-30** : physique ch.05–08 audités et livrés ; l'état à jour vit dans `FableEtudes/PILOTAGE.md`. Ce qui suit décrit l'état à la pause.
+
 État à la pause :
 
 - Fiches `content/programmes-officiels/programme/3eme-sec-sciences-exp/physique.md` et `chimie.md` : **validées R-7** (manuels `223333` et `224333` lus en entier ; 13 et 14 chapitres codifiés au manifeste).

@@ -1,0 +1,104 @@
+{
+  "title": "⭐ Exercice : Premiers calculs d'énergie cinétique et de travail",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un ballon de masse 0,45 kg est lancé à 20 m/s. Calculer son énergie cinétique, en J.",
+      "answerKey": {
+        "value": 90,
+        "tolerance": 0.5,
+        "unit": "J"
+      },
+      "explanation": "Les données sont déjà en kg et en m/s. Ec = ½ m v² = ½ × 0,45 × 20² = ½ × 0,45 × 400 = 90 J ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide de 2,0 kg se déplace avec 25 J d'énergie cinétique. À quelle vitesse va-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,5 m/s",
+          "misconceptionTag": "phys.ec.facteur-demi-oublie"
+        },
+        {
+          "id": "b",
+          "text": "5,0 m/s"
+        },
+        {
+          "id": "c",
+          "text": "12,5 m/s"
+        },
+        {
+          "id": "d",
+          "text": "25 m/s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ec = ½ m v² donne v² = 2 Ec / m = 2 × 25 / 2,0 = 25 m²/s², donc v = 5,0 m/s ✓. Oublier le ½ donnerait v = √(25 / 2,0) = 3,5 m/s ; diviser seulement Ec par m donne 12,5, et oublier la racine carrée donne 25.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pomme de masse 0,20 kg tombe d'une branche située à 3,0 m au-dessus du sol. Quel est le travail de son poids pendant la chute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5,9 J",
+          "misconceptionTag": "phys.ec.travail-poids-signe-inverse"
+        },
+        {
+          "id": "b",
+          "text": "+0,6 J"
+        },
+        {
+          "id": "c",
+          "text": "+2,0 J"
+        },
+        {
+          "id": "d",
+          "text": "+5,9 J"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La pomme descend de h = 3,0 m : le poids est moteur et W(P) = + m g h = 0,20 × 9,8 × 3,0 = +5,9 J ✓. Le signe négatif serait celui d'une montée. Les valeurs 0,6 J et 2,0 J oublient respectivement g et la hauteur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une caisse glisse en ligne droite sur 4,0 m, freinée par une force de frottement constante de valeur 25 N. Quel est le travail du frottement, en J ?",
+      "answerKey": {
+        "value": -100,
+        "tolerance": 0.5,
+        "unit": "J"
+      },
+      "explanation": "Le frottement est opposé au déplacement : l'angle vaut 180° et cos180° = −1. Donc W(f) = −25 × 4,0 = −100 J ✓. Le travail est résistant : il fait diminuer l'énergie cinétique de la caisse.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un camion de masse 12 t roule à 36 km/h. Quelle est son énergie cinétique, en kJ ?",
+      "answerKey": {
+        "value": 600,
+        "tolerance": 1,
+        "unit": "kJ"
+      },
+      "explanation": "On convertit : 12 t = 12 000 kg et 36 km/h = 36 / 3,6 = 10 m/s. Alors Ec = ½ × 12 000 × 10² = 6,0·10⁵ J, soit 600 kJ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille est lâchée sans vitesse initiale d'une hauteur de 20 m, l'air étant négligé. Avec quelle vitesse touche-t-elle le sol, en m/s (arrondie au dixième) ?",
+      "answerKey": {
+        "value": 19.8,
+        "tolerance": 0.1,
+        "unit": "m/s"
+      },
+      "explanation": "Le poids est la seule force : ½ m v² − 0 = m g h, donc v = √(2 g h) = √(2 × 9,8 × 20) = √392 = 19,8 m/s ✓. La masse de la bille se simplifie et n'est pas nécessaire.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Forces et interactions dans le noyau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur l'interaction forte sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est attractive"
+        },
+        {
+          "id": "b",
+          "text": "Elle s'exerce entre les protons et les neutrons du noyau"
+        },
+        {
+          "id": "c",
+          "text": "Sa portée est de l'ordre de la taille d'un noyau"
+        },
+        {
+          "id": "d",
+          "text": "Elle assure la cohésion des atomes et des molécules"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "L'interaction forte est attractive ✓, elle s'exerce entre les nucléons, protons comme neutrons ✓, et sa portée, de l'ordre de 10⁻¹⁵ m, est la taille d'un noyau ✓. Elle n'assure pas la cohésion des atomes et des molécules, qui relève de l'interaction électromagnétique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle conclusion est correcte pour un noyau très lourd, comme l'uranium ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus il compte de nucléons, plus l'interaction forte s'additionne et le rend stable",
+          "misconceptionTag": "phys.forte.plus-de-nucleons-plus-stable"
+        },
+        {
+          "id": "b",
+          "text": "La gravitation, qui croît avec la masse, compense la répulsion de ses protons",
+          "misconceptionTag": "phys.forte.gravitation-explique-cohesion"
+        },
+        {
+          "id": "c",
+          "text": "Ses neutrons, plus nombreux, se repoussent entre eux et le font éclater"
+        },
+        {
+          "id": "d",
+          "text": "La répulsion entre ses nombreux protons finit par l'emporter : il est instable"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La répulsion électrique est de portée infinie : chaque proton est repoussé par tous les autres, alors que l'interaction forte, de courte portée, n'attire qu'un nucléon vers ses voisins ; quand les protons sont nombreux, la répulsion l'emporte et le noyau est instable ✓. La gravitation reste négligeable, et les neutrons, sans charge, ne se repoussent pas électriquement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux protons jointifs, de rayon 1,2·10⁻¹⁵ m chacun, se repoussent. Quelle est la valeur de la force électrique entre eux ? (e = 1,6·10⁻¹⁹ C ; k = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,6·10⁻¹⁴ N",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "10 N"
+        },
+        {
+          "id": "c",
+          "text": "40 N"
+        },
+        {
+          "id": "d",
+          "text": "160 N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les centres sont à d = 2r = 2,4·10⁻¹⁵ m, donc F = k·e² / d² = 9·10⁹ × (1,6·10⁻¹⁹)² / (2,4·10⁻¹⁵)² = 2,30·10⁻²⁸ / 5,76·10⁻³⁰ = 40 N ✓. Le piège courant est de prendre le rayon 1,2·10⁻¹⁵ m pour d (160 N), ou d'oublier le carré de la distance (9,6·10⁻¹⁴ N) ; 10 N correspond à une distance de 4,8·10⁻¹⁵ m, avec un neutron entre les protons.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À une certaine distance, la force gravitationnelle entre deux protons vaut 2,0·10⁻³⁵ N. Quelle est, à la même distance, la valeur de leur répulsion électrique, en N ? (m(p) = 1,67·10⁻²⁷ kg ; e = 1,6·10⁻¹⁹ C ; G = 6,67·10⁻¹¹ N·m²·kg⁻² ; k = 9·10⁹ N·m²·C⁻²). Arrondis au dixième.",
+      "answerKey": {
+        "value": 24.8,
+        "tolerance": 1,
+        "unit": "N"
+      },
+      "explanation": "Les deux forces varient en 1/d², donc leur rapport ne dépend pas de d : F(électrique) / F(gravitationnelle) = k·e² / (G·m(p)²) = 2,30·10⁻²⁸ / 1,86·10⁻⁶⁴ = 1,24·10³⁶. La répulsion vaut alors 1,24·10³⁶ × 2,0·10⁻³⁵ = 24,8 N ✓. Contrôle par la distance : d² = G·m(p)² / F = 9,3·10⁻³⁰ m², d = 3,05·10⁻¹⁵ m, puis F = 2,30·10⁻²⁸ / 9,3·10⁻³⁰ = 24,8 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelles forces subit un neutron du noyau d'hélium, parmi les trois interactions étudiées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune : un neutron, étant neutre, n'interagit avec rien",
+          "misconceptionTag": "phys.forte.forte-seulement-protons"
+        },
+        {
+          "id": "b",
+          "text": "Principalement l'attraction forte : sans charge, il ne subit pas de force électrique"
+        },
+        {
+          "id": "c",
+          "text": "La répulsion électrique de chaque proton, comme un proton, et l'attraction forte"
+        },
+        {
+          "id": "d",
+          "text": "La répulsion électrique des protons, plus faible que sur un proton, et l'attraction forte"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le neutron n'a pas de charge : il ne subit aucune force électrique, et sa gravitation est négligeable ; il reste pourtant lié au noyau, donc il subit l'interaction forte ✓. Dire qu'il n'interagit avec rien oublie que l'interaction forte s'exerce entre tous les nucléons ; une répulsion électrique, même faible, suppose une charge.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'échelle astronomique, l'interaction électromagnétique est négligeable car les astres sont globalement neutres"
+        },
+        {
+          "id": "b",
+          "text": "À l'échelle humaine, la gravitation entre deux personnes est négligeable devant l'interaction électromagnétique"
+        },
+        {
+          "id": "c",
+          "text": "L'interaction forte est la plus intense, donc elle prédomine à toutes les échelles"
+        },
+        {
+          "id": "d",
+          "text": "Entre un électron et le noyau d'un atome, l'interaction qui prédomine est l'interaction forte"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Les astres sont globalement neutres, donc l'électromagnétique est négligeable entre eux ✓. Entre deux personnes, la gravitation vaut environ 3·10⁻⁷ N : négligeable devant l'électromagnétique qui assure la cohésion et les contacts ✓. L'interaction forte, malgré son intensité, ne s'exerce que sur 10⁻¹⁵ m, dans le noyau : elle ne prédomine ni à l'échelle atomique ni aux grandes échelles, et l'électron n'est pas un nucléon.",
+      "difficulty": 3
+    }
+  ]
+}
