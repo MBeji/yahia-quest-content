@@ -138,3 +138,26 @@ l'ex. 12 (τ = 22 ms) issues du corrigé de 223433 rappelé par la fiche § 2.2 
   chez les frères sur d'autres grandeurs ou d'autres données (par exemple i(9 ms) à partir de i(0) = 15 mA,
   contre i_max ici). Aucune question identique ou seulement re-chiffrée. Avec les ch. 01 et 03 de la tranche,
   aucune paire au-dessus de 0,45.
+
+## Revérification (après les corrections de l'auteur)
+
+Seules les questions réécrites ont été relues.
+
+- **Quiz #8 (M1)**, re-résolu à l'aveugle : I₀ = 6,0/40 = 0,15 A, d'où E_L = ½ × 0,25 × 0,15² = 2,81 mJ.
+  **La clé a (2,8 mJ) est juste.** Les distracteurs donnent 6,33 mJ (I = 9,0/40), 5,63 mJ (sans le ½) et
+  18,75 mJ (sans le carré). Ils sont conformes, et l'explication les décrit correctement. Le quiz ne donne plus
+  la valeur de L de la révision #5. ✓
+- **Défi #4 (m5)**, re-résolu à l'aveugle : e(0⁺) = R I₀ = 50 × 0,050 = +2,5 V. **La clé d est juste.** Le
+  nouveau distracteur vaut +0,92 V, soit 50 × 0,050 × e⁻¹ = 0,92 V : c'est bien la valeur à t = τ. L'explication
+  ne cite plus aucune valeur de L. La paire #3/#4 reste à 0,62 au tranche : elle est justifiée au point 2. ✓
+- **Quiz #6 (m2)** : la bobine est notée r = 8,0 Ω. ✓
+- **Pratique #4 (m1)** : le résistor est noté R₀ dans le prompt et dans l'explication, qui écrit
+  I₀ = E/(R₀ + r) et la tension du résistor R₀ I₀. ✓
+- **Pratique #6 (m3)** : le prompt reprend la proposition du rapport. ✓
+- **Défi #6 (m4)** : le prompt rappelle W = m g h. La clé (37 %) ne change pas. ✓
+- **Gates** : `content:qa --strict` donne 0 erreur. Les avertissements viennent du corpus entier et ne
+  concernent pas ce chapitre. `content:tranche --chapters 02` : 0 clé strictement la plus longue, positions
+  24/28/24/24 %.
+
+**Verdict : les corrections sont conformes, le chapitre peut partir.** Seul m6 reste ouvert : citer la source de
+τ = 22 ms dans la PR, sans modifier le chapitre.
