@@ -518,3 +518,508 @@ web.ac-reims. » (l'URL complète a disparu).
      sur le manuel seul.
 
 <!-- fin chapitre 1 -->
+
+## 2.2 Chapitre 2 — La bobine ; le dipôle RL (manuel 223451, p.42–75)
+
+> **Constat d'ensemble** : même chapitre que 223433 p.42–77 (mêmes deux parties, mêmes manipulations, mêmes
+> données numériques, mêmes Fig.1–33, même exercice résolu, mêmes 14 exercices aux mêmes numéros, même « En
+> savoir plus »), **recomposé sur 34 pages au lieu de 36**. **Les 2 pages « en moins » ne sont pas du contenu
+> retiré** : (i) dans la partie A, le §6 « Applications » (seul sur la p.56 de 223433) remonte en bas de la
+> **p.55** ; (ii) dans la partie B, le texte est resserré (p.57–60) et les méthodes graphiques de τ (p.65–66
+> de 223433, dont la p.66 n'a pas de couche texte) tiennent sur la **seule p.64**. Toutes les pages de
+> 223433 ont leur correspondant (couverture de chaque page de référence par trigrammes 0,56–1,00 ; p.66 et p.73
+> de 223433 sont sans couche texte et ont été retrouvées sur l'image de 223451 p.64 et p.71). **Écarts de
+> contenu réels** (détail en « Écart avec la référence ») : objectif τ reformulé, un prérequis retiré, les
+> mentions de l'**ordinateur** effacées du cours (p.58, p.60–61), renvoi « page 54 » supprimé, notation u_AB
+> unifiée au §5, **ex. 12 modifié** (R₀ = 50 Ω au lieu de R = r + R₀ = 50 Ω), **questions de l'ex. 14
+> réécrites**, et **réponses des ex. 5, 7 et 12 absentes** de la p.261.
+> Section de référence : `bac-sciences-exp/physique.md` § 2.2 (l.585–1102) ; modèle : `bac-math` § 2.2.
+
+Bandeau « Evolution de systèmes ◆ La bobine ; le dipôle RL » (sur toutes les pages, y compris p.55 où
+223433 imprimait « …systèmes électriques »). Deux parties titrées : « L'INDUCTION ÉLECTROMAGNÉTIQUE »
+(p.44–55, §1 à 6) et « LE DIPÔLE RL » (p.56–64, §1 à 3) ; L'essentiel (p.65) ; Exercices (exercice résolu
+p.66–68 ; tests p.69 ; application p.70–71 ; synthèse p.72–74) ; En savoir plus (p.75). Pas de fiche
+technique.
+
+**Page d'ouverture (p.43)** — « LA BOBINE / LE DIPÔLE RL », n° 2 ; photo d'un transformateur, légende « Même
+les gros transformateurs utilisent des bobines » ; « ◆ Pourquoi, les transformateurs ne peuvent pas être
+utilisés en courant continu ? ◆ Comment fonctionnent les ralentisseurs électromagnétiques des véhicules
+“poids lourds” ? » (identique).
+
+**Objectifs (p.42, VERBATIM, vu)** — « ◆ Mettre en évidence expérimentalement le phénomène d'induction
+électromagnétique. ◆ Appliquer la loi de Lenz. ◆ Reconnaître les facteurs dont dépend la f.e.m.
+d'auto-induction. ◆ Calculer l'énergie emmagasinée dans un solénoïde. ◆ Établir, pour un dipôle RL soumis à
+un échelon de tension, l'équation différentielle qui régit les variations de l'intensité i du courant
+parcourant la bobine en fonction du temps. ◆ Déterminer graphiquement la constante de temps τ = L/R à partir
+de la courbe u_L(t) ou i(t) d'un dipôle RL. » [223433 : « à partir des courbes de réponse u_L(t) ou i(t) ».]
+
+**Prérequis (p.42, vu)** — SAVOIR : « Définir un champ magnétique. Définir le vecteur champ magnétique.
+Définir un champ magnétique uniforme. Enumérer les caractéristiques d'un champ magnétique créé par un courant
+continu circulaire (solénoïde). » ⚠️ [223433 ajoute « Définir une ligne de champ magnétique » : **retiré** ;
+la coquille « hamp » de 223433 est corrigée.] SAVOIR FAIRE (identique) : « Identifier les pôles d'un aimant
+et les faces d'une bobine. Mettre en évidence expérimentalement l'existence d'un champ magnétique. Déterminer
+les caractéristiques d'un vecteur champ magnétique. Reconnaître un champ magnétique uniforme à partir de la
+forme de son spectre. »
+
+**Plan** (titres lus dans le corps, identiques à 223433) — *L'induction électromagnétique* : 1 Le phénomène
+d'induction (1.1 aimant-bobine, p.44–45 ; 1.2 autre mode, p.45–46) · 2 Loi de Lenz (p.46–48) · 3 La f.e.m.
+d'induction (p.48) · 4 L'auto-induction (4.1 mise en évidence, p.48–49 ; 4.2 f.e.m. d'auto-induction
+[imprimé « ÉLOCTROMOTRICE », p.49–51] ; 4.3 facteurs de l'inductance, p.51–52 ; 4.4 relation tension-intensité,
+p.52) · 5 Énergie magnétique (p.53–55) · 6 Applications (6.1 alternateurs ; 6.2 transformateurs, p.55).
+*Le dipôle RL* : 1 Réponse à un échelon (1.1 p.56–57 ; 1.2 p.57–59) · 2 Rupture du courant (2.1 p.59–60 ;
+2.2 p.60–61) · 3 Influence des grandeurs caractéristiques (3.1 R, p.61–62 ; 3.2 L, p.62–63 ; 3.3 constante
+de temps, p.63–64).
+
+Texte d'introduction (p.44, identique) : « Une bobine est un dipôle électrocinétique constitué d'un
+enroulement dans le même sens, de fil conducteur recouvert d'un vernis isolant. De ce fait, elle a une
+résistance électrique interne. Un tel dipôle placé dans un circuit électrique, se comporte-t-il alors comme
+un résistor vis à vis du courant électrique ? La bobine est-elle, comme le condensateur, un réservoir
+d'énergie ? »
+
+### Partie A — L'induction électromagnétique : manipulations (texte identique à 223433 p.44–56 sauf ⚠️)
+
+- **1.1 Expérience 1** (p.44) — bobine fermée sur un milliampèremètre à zéro central « sensible aux courants
+  très brefs » (Fig.1) ; approcher un pôle d'un barreau aimanté : déviation dans un sens (Fig.2a), retour à
+  zéro dès que cesse le déplacement ; éloigner : sens contraire (Fig.2b) ; mêmes observations en déplaçant la
+  bobine. Remarque : mieux avec un « galvanomètre balistique ».
+- **1.1 Expérience 2** (p.44–45) — bobine (B1) fermée sur un résistor R (Fig.3, A, M) ; voie Y1 d'un
+  oscilloscope à mémoire → u_R(t) ; approche du pôle nord : oscillogramme 1 (Fig.4a, impulsion négative) ;
+  éloignement : oscillogramme 2 (Fig.4b, impulsion positive) ; approche plus rapide : « pic plus prononcé ».
+  Questions : 1°) que se passe-t-il dans la bobine ? 2°) recours à u_R(t) pour suivre i ; 3°) facteurs dont
+  dépendent les propriétés du phénomène. Conclusion (p.45) : « Avec un déplacement relatif bobine-aimant, on
+  peut produire un courant électrique dans la bobine en circuit fermé. Un tel courant électrique est appelé
+  courant induit, alors que l'aimant est appelé inducteur. L'intensité du courant induit est d'autant plus
+  grande que le déplacement relatif bobine-aimant est plus rapide. »
+- **1.2 Autre mode** (p.45–46) — solénoïde (B2) de plus grand diamètre alimenté par un GBF, (B1) à l'intérieur
+  (Fig.5) ; Y1 → u_R, Y2 → u du générateur ; tension sinusoïdale sur (B2) → tension « de forme semblable » sur
+  (B1) (Fig.6) ; avec une tension continue, « il ne se passe plus rien dans la bobine (B1), une fois le courant
+  y est établi ». Constatation (courant inducteur, circuit inducteur) et interprétation (« champ magnétique
+  inducteur »), identiques.
+- **2 Loi de Lenz** (p.46–48) — expérience 2 avec le **pôle sud** : approche (Fig.7a) → Fig.7c impulsion
+  positive ; éloignement (Fig.7b) → Fig.7d négative. Questions p.47 : 1°) signe de u_R, sens du courant induit ;
+  2°) vecteur champ b⃗ du courant induit, nom de la face ; 3°) parmi 4a, 4b, même sens que 7c, 7d ; 4°) le
+  courant induit s'oppose au déplacement et à la variation de ‖B⃗‖. Tableau p.47 (approche pôle N / pôle S :
+  sens de B⃗, ‖B⃗‖ augmente, face nord / face sud présentée, répulsion, b⃗ opposé à B⃗) et question p.48
+  (éloignement : attraction, b⃗ de même sens que B⃗) identiques. Remarque : « Le champ magnétique créé par le
+  courant induit est appelé champ induit. »
+- **3 f.e.m. d'induction** (p.48) — « une f.e.m. délocalisée ; elle est là, partout dans le circuit induit.
+  Elle prend naissance dans le circuit avec la cause et cesse avec la cause. Si le circuit induit est ouvert,
+  la f.e.m. se manifeste par l'apparition d'une tension à ses bornes. Cette force électromotrice est appelée
+  force électromotrice d'induction ou force électromotrice induite. »
+- **4.1 Auto-induction** (p.48–49, p.49 vue) — Fig.8 : E, K, (R ajustable + lampe L1) ∥ (bobine à noyau de fer
+  doux + lampe L2) ; L2 n'atteint son éclat maximal « qu'avec un retard de quelques millièmes de secondes ».
+  Questions : « 1°) A la fermeture de l'interrupteur K, les deux lampes sont-elles parcourues par des courants
+  électriques de même intensité ? 2°) Préciser l'influence de la bobine sur l'intensité du courant dans la
+  lampe L2, lors de la fermeture du circuit ? » [223433 : « Quelle est l'influence… »]. Interprétation :
+  auto-induction (« le circuit induit est lui même le circuit inducteur »), f.e.m. auto-induite.
+- **4.2 f.e.m. d'auto-induction** (p.49–50, vues) — Fig.9–10 : R₀ + bobine longue (B1) (r ≪ R₀) + GBF à masse
+  flottante ; A → Y1, C → Y2, masse en B ; u_AB (Y1) et u_BC (Y2, bouton INV au lieu de u_CB) ; Fig.11
+  (« tesions » [sic]) : u_AB triangulaire, u_BC carrée. Questions : « 1°) Donner les expressions des tensions
+  u_AB et u_BC. 2°) Par exploitation des oscillogrammes de la figure 11 : a- exprimer les tensions u_AB et u_BC,
+  entre les instants t1 = 0 et t2 = T/2, en fonction du temps. b- En déduire l'expression de la f.e.m.
+  d'auto-induction en fonction de l'intensité i du courant parcourant la bobine. » Raisonnement (p.50, vu,
+  identique) : u_AB = R₀ i ; u_BC = − e + r i ≃ − e ; t ∈ [nT, nT + T/2] : u_BC = + U₀, e = − U₀ ;
+  t ∈ [nT + T/2, (n+1)T] : u_BC = − U₀, e = + U₀ ; « e = ± U₀ (1) » ; u_AB = a₁t + b₁, i = (a₁/R₀)t + b₁/R₀ ;
+  u_AB = a₂t + b₂ ; « Or a₂ = − a₁ … Donc, di/dt = ± a₁/R₀ (2) » ; « e/(di/dt) = − U₀R₀/a₁ » ; « e = − L di/dt,
+  où L = U₀R₀/a₁ est une constante positive appelée inductance. »
+- **4.3 Facteurs de l'inductance** (p.51, vue) — tableau identique : (B1) N = 500, ℓ = 20 cm, D = 10 cm ;
+  (B2) 500, 30, 10 ; (B3) 500, 20, 15 ; (B4) 250, 20, 10 ; Fig.12a–d (créneau u_BC : (B3) le plus ample, (B4)
+  le plus petit, (B2) < (B1)). Questions : « 1°) a- montrer que l'inductance L de la bobine augmente avec N
+  tandis qu'elle diminue lorque [sic] ℓ augmente. b- déterminer l'influence de la section de la bobine sur son
+  inductance. 2°) Préciser parmi les oscillogrammes de la figure 12 ceux qu'il faut comparer avec les
+  oscillogrammes de la figure 11 pour montrer si l'inductance de la bobine dépend de la fréquence du GBF. »
+- **4.4 Relation tension-intensité** (p.52, vue) — symbole (Fig.13a « (L,r) »), modèle équivalent (Fig.13b, 14a,
+  14b) ; « u_AB = u_AC + u_CB. Par application de la loi d'Ohm : u_AB = − e + r i. Or, e = − L di/dt. Ainsi :
+  **u_AB = L di/dt + r i** » (encadré rouge). Remarque : variation très brusque ⇒ L di/dt l'emporte ; tension
+  « pratiquement égale à L di/dt ».
+- **5 Énergie magnétique** (p.53–55, vues) — Fig.15 : bobine (B) L = 10 mH (« bobine de 500 spires par
+  exemple »), r ; E = 6 V ; diode D ; C = 5 μF ; voltmètre numérique ; milliampèremètre (« milliampèremère »
+  [sic]). K fermé : I = 240 mA, tension nulle aux bornes du condensateur ; après ouverture : « tension u_AB
+  négative ». Questions (p.53) : « 1°) Lorsque le circuit est fermé, la diode est-elle passante? justifier la
+  réponse. 2°) Déterminer la résistance interne r de la bobine. 3°) Interpréter l'apparition de la tension
+  négative u_AB aux bornes du condensateur après l'ouverture de l'interrupteur K et justifier l'utilisation du
+  voltmètre numérique. 4°) Montrer que la bobine emmagasine de l'énergie quand on ferme K. 5°) Préciser
+  l'importance de la diode dans un circuit renfermant une bobine. » ⚠️ [223433 nommait cette tension u_AM dans
+  la manipulation et la question 3°, u_AB dans l'interprétation : **223451 écrit u_AB partout** (doute n°1 de
+  la référence levé).] Interprétation : u_NM = L di/dt + ri (encadré) ; en régime permanent u_NM = ri,
+  « l'énergie mise en jeu par la bobine est une énergie consommée par effet Joule » ; courant induit bref
+  « dans le même sens que le courant permanent » ; « p = + u_NM.i, ce qui donne : p = r.i² + Li di/dt » ;
+  encart (p.54) « p = ri² + Li di/dt = ri² + d/dt(½Li²) ; ri² : puissance dissipée par effet Joule ;
+  d/dt(½Li²) : puissance magnétique p_L ; Or p_L = dE_L/dt. Donc, E_L = ½L.i² » ; la bobine « joue ainsi le rôle
+  de générateur » ; à l'ouverture, elle restitue toute son énergie au condensateur (la diode l'empêche de se
+  décharger dans la bobine). Étincelle de rupture (p.54–55) : « de l'ordre de 1ms » ; condensateurs pour
+  récupérer l'énergie ; exemples : « Allumeur électrique de cuisinières à gaz, dispositif de soudage par arc
+  électrique, dispositif d'amorçage de tube néon... ». (r non chiffré par le manuel : I = 240 mA, E = 6 V.)
+- **6 Applications** (p.55, vue) — introduction : « Les applications de l'induction électromagnétique sont très
+  nombreuses. Ici, on cite essentiellement les alternateurs […] et les transformateurs pour élever ou abaisser
+  une tension alternative. » 6.1 alternateur (énergie mécanique → électrique ; induit mobile / fixe ;
+  alternateur de voiture Fig.16 : stator induit, rotor aimant multipolaire ; fréquence liée à la rotation).
+  6.2 transformateur (Fig.17) : « Comme on a vu en deuxième année secondaire, le transformateur […] est un
+  quadripôle qui permet d'abaisser ou d'augmenter une tension alternative » ; ne fonctionne qu'en alternatif
+  car « en courant continu, le primaire créerait un champ magnétique constant au cours du temps. Par
+  conséquent, il ne pourrait rien induire dans le secondaire. »
+
+### Partie B — Le dipôle RL : manipulations (texte identique à 223433 p.57–66 sauf ⚠️)
+
+Définition (p.56) : « On appelle dipôle RL l'association en série d'une bobine d'inductance L, de résistance r
+et d'un résistor de résistance R₀, R étant la résistance totale R₀ + r du dipôle. »
+
+- **1.1 Établissement — expérience** (p.56–57, p.57 vue) — générateur idéal **E = 6 V**, bobine **L = 0,1 H,
+  r = 10 Ω**, résistor **R₀ = 40 Ω**, diode D, K (Fig.18) ; A → Y1, B → Y2 d'un oscilloscope à mémoire « (ou à
+  une interface d'acquisition informatique de données) » ; Fig.19 : chronogrammes (1) u_AM et (2) u_BM.
+  Questions : « 1°) La réponse visualisée du dipôle RL à un échelon de tension représente une intensité d'un
+  courant qu'on demande d'identifier. 2°) Identifier parmi les chronogrammes (1) et (2) celui qui représente
+  l'intensité i(t) […]. 3°) Déterminer graphiquement la valeur maximale I_o […] et la comparer à la valeur E/R.
+  4°) Quelle est la raison pour laquelle le courant continu s'établit dans la bobine avec un certain retard […] ?
+  5°) Quelle serait l'allure de u_BM(t) ainsi que sa valeur maximale si la résistance interne de la bobine était
+  nulle ? 6°) Quel est le rôle de la diode D […] ? » Interprétation : u_AM = E instantanément ; u_R₀ croît
+  jusqu'à U₀ < E (régime transitoire) puis constante (régime permanent, Fig.20) ; i = u_R₀/R₀ ; I₀ = U₀/R₀ ;
+  « on peut constater que I₀ = E/R » ; u_AB = rI : « la bobine n'est plus le siège d'une f.e.m.
+  d'auto-induction ; elle se comporte alors comme un résistor de résistance égale à sa résistance interne r. Si
+  r = 0, u_AB = 0. Or u_AB + u_BM = E, d'où u_R₀ = u_BM = E. »
+- **1.2 Étude théorique** (p.57–59, vues) — Fig.21 ; loi des mailles u_AB + u_BM − E = 0 ⇒ u_AB + u_BM = E (1) ;
+  u_AB = L di/dt + ri ; u_BM = R₀.i ; « L di/dt + Ri = E (2), avec R = R₀ + r » ; « di/dt + (R/L)i = E/L » ;
+  « di/dt + (1/τ)i = E/L (3), avec τ = L/R ». Analogie avec « du_C/dt + (1/τ)u_C = E/τ (équation (1) de la page
+  22) » [⚠️ renvoi conservé tel quel, mais dans 223451 cette équation est en p.21 et numérotée (1)' — renvoi
+  périmé]. Solution i(t) = Ae^{−αt} + B ; i(0) = 0 ⇒ i(t) = A(e^{−αt} − 1) ; di/dt = −αA.e^{−αt} ;
+  « −A/τ = E/L, d'où A = −E/R » ; « Ae^{−αt}(1/τ − α) − A/τ = E/L (4) » ; « Ae^{−αt}(1/τ − α) = 0 quel que soit
+  t » ⇒ α = 1/τ ; **i(t) = (E/R)(1 − e^{−t/τ}), avec τ = L/R** (Fig.22) — « (courbe pouvant être tracée à
+  l'ordinateur avec un logiciel approprié) ». Tension aux bornes de la bobine (p.58–59) : u_AB =
+  L(E/(Rτ)).e^{−t/τ} + r(E/R)(1 − e^{−t/τ}) = E.e^{−t/τ} + r(E/R)(1 − e^{−t/τ}) ; « L'évolution de la tension
+  u_AB, aux bornes de la bobine, au cours du temps est donnée par la figure 23. » ⚠️ [223433 : « Avec un
+  logiciel approprié, le tracé de u_AB(t) à l'ordinateur donne la courbe de la figure 23 ».] « u_AB(0) = E » ;
+  « lim_{t→∞} u_AB = (r/R)E » ; Remarque : « Si r = 0, on aura : u_AB = Ee^{−t/τ}. Dans ces conditions
+  lim u_AB = 0. » Questions (p.59) : « 1°) Reprendre le schéma du montage de la figure 18 et y introduire les
+  modifications de branchement indispensables à la visualisation de la tension u_AB aux bornes de la bobine au
+  lieu de celle aux bornes du résistor. 2°) Refaire l'expérience et vérifier que la courbe u_AB(t) enregistrée
+  à l'écran de l'oscilloscope est la même que la courbe théorique de la figure 23. »
+- **2.1 Rupture — expérience** (p.59–60, vues) — montage Fig.18, régime permanent, on ouvre K : Fig.24 (u_R₀
+  décroissante). Questions : « 1°) Expliquer l'allure de la courbe de la tension u_R₀. 2°) La rupture du courant
+  dans le circuit est-elle instantanée ? Pourquoi ? 3°) Que se passerait-il au niveau de l'interrupteur K s'il
+  n'y avait pas de diode ? » Interprétation : u_AM = E = RI, u_BM = R₀I, diode non passante ; courant
+  transitoire « dans le même sens que celui établi avant la rupture ». Sans diode (p.60) : étincelle de
+  rupture ; « Par conséquent, comme il a été signalé précédemment, il faut absolument éviter de réaliser de
+  telles expériences sans la diode (surtout avec une bobine de grande inductance). Exemple : Avec L = 1 H,
+  I = 500 mA, e = − L di/dt ≃ − L Δi/Δt. Δt ≃ 1 ms, ce qui donne e ≃ 500 V ! » ⚠️ [223433 renvoyait au
+  « paragraphe 5 de la première partie du présent chapitre page 54 » : renvoi remplacé par « comme il a été
+  signalé précédemment ».]
+- **2.2 Rupture — théorie** (p.60–61, vues) — Fig.25 (bobine A–B, R₀ B–M, diode D) ; « u_AB + u_BM = 0 (1) » ;
+  « u_AB = L di/dt + r.i et u_BM = R₀.i » ; « L di/dt + R.i = 0 avec R = R₀ + r » ; « di/dt + (1/τ).i = 0 (2),
+  avec τ = L/R : équation différentielle en i à coefficient constant [sic] et à second membre nul » ;
+  i(t) = A.e^{−αt} ; i(0) = A = I₀ = E/R ; « −αAe^{−αt} + (1/τ)Ae^{−αt} = 0, d'où Ae^{−αt}(−α + 1/τ) = 0 ∀t » ;
+  α = 1/τ ; **i(t) = (E/R)e^{−t/τ} avec R = R₀ + r et τ = L/R** ; « Le tracé de la courbe avec un logiciel
+  approprié donne le graphique de la figure 26. » Questions (p.61) : « 1°) Montrer par deux méthodes différentes
+  que, lors de la rupture du courant dans le dipôle RL du circuit schématisé dans la figure 25, la tension aux
+  bornes de la bobine évolue selon la loi : u_AB = (r/R − 1) E.e^{−t/τ}. 2°) Vérifier que la courbe d'évolution
+  de u_AB est celle de la figure 27. 3°) Comparer la valeur de u_AB à t = 0 avec la valeur qu'elle avait juste
+  avant l'ouverture du circuit et en déduire que si r = 0, u_AB passe de zéro à la valeur (−E). » ⚠️ [223433 :
+  « 2°) Vérifier à l'ordinateur que… » — « à l'ordinateur » supprimé.] (Fig.27 : u_AB part de −R₀E/R, tend
+  vers 0.)
+- **3.1 Influence de R** (p.61–62, vues) — L = 0,2 H ; **R₁ = 210 Ω ; R₂ = 230 Ω ; R₃ = 270 Ω ; R₄ = 350 Ω** ;
+  1 ms/div, 1 V/div (Fig.28a–d). Questions : « 1°) Dresser un tableau consignant les durées t au bout
+  desquelles u_R₀ atteint une valeur arbitraire 4V par exemple. » (R (W [sic, Ω]) 210 / 230 / 270 / 350 ; t vide) ;
+  « 2°) […] préciser, qualitativement, l'influence de la valeur de la résistance totale R sur la durée t écoulée
+  pour que u_R₀ atteingne [sic] la valeur 4V ; montrer que la durée t est inversement proportionnelle à R. »
+- **3.2 Influence de L** (p.62–63, vues) — bobine d'inductance L réglable (note : « Bobine dépourvue de tout
+  noyau de fer doux ») ; R = R₀ + r maintenue constante = 210 Ω ; **L₁ = 0,10 H ; L₂ = 0,13 H ; L₃ = 0,15 H ;
+  L₄ = 0,20 H** ; 0,5 ms/div, 1 V/div (Fig.29a–d). Questions : tableau L (H) 0,10 / 0,13 / 0,15 / 0,20 — t (ms)
+  vide (u_R₀ = 4 V) ; influence qualitative ; « montrer que la durée t est proportionnelle à L ».
+- **3.3 Constante de temps** (p.63–64, vues) — notion (t ∝ L « lorsque la résistance totale R n'est pas
+  modifiée » ; ∝ 1/R « lorsque l'inductance L n'est pas modifiée » [223433 : « changée »]), dimension,
+  définition, méthodes : voir Encadrés.
+
+### Encadrés (VERBATIM ; vus sur l'image de 223451 aux pages indiquées)
+
+> **Conclusion** (p.46) — « Toute variation de champ magnétique crée dans un circuit électrique fermé situé à
+> proximité du champ, un courant électrique appelé courant induit : c'est le phénomène d'induction
+> électromagnétique. Le courant induit est d'autant plus intense que la variation locale des caractéristiques
+> du champ inducteur est plus rapide. Le sens du vecteur champ magnétique inducteur est un facteur dont dépend
+> le sens du courant induit. » (couche texte = 223433)
+
+> **Conclusion : la loi de Lenz** (p.48) — « Le courant induit a un sens tel qu'il s'oppose par ses effets à la
+> cause qui lui donne naissance. » (couche texte = 223433)
+
+> **Conclusion** (p.49, vue) — « Une bobine ne se comporte pas comme un conducteur ohmique. Placée dans un
+> circuit fermé, elle s'oppose aux variations de l'intensité du courant électrique qui y circule. »
+
+> **Définition** (p.50, vue) — « L'inductance est une grandeur caratérisant [sic] l'aptitude d'une bobine à
+> modérer les variations de tout courant électrique qui y circule. Dans le système international d'unités,
+> l'inductance s'exprime en henry ⊙ (H). » Note ⊙ : « Nom dédié au physicien américain Joseph Henry
+> (1797-1878) ».
+
+> **Signe de −L di/dt** (p.50, vue, hors encadré) — « Dans l'expression (− L di/dt), le signe (−) traduit la loi
+> de Lenz : - Quand i croît, L.di/dt > 0. Donc, e < 0 : la f.e.m. d'auto-induction s'oppose à l'augmentation de
+> l'intensité du courant. - Quand i décroît, L.di/dt < 0. Donc, e > 0 : la f.e.m. d'auto-induction s'oppose à
+> la diminution de l'intensité du courant. »
+
+> **Conclusion : Expression de la f.e.m. d'auto-induction** (p.51, vue) — « Toute bobine d'inductance L
+> parcourue par un courant électrique d'intensité i variable est le siège d'une force électromotrice e appelée
+> force électromotrice auto-induite (ou d'auto-induction) **e = − L di/dt**. »
+
+> **Conclusion** (p.52, vue) — « L'inductance L d'une bobine ne dépend que de ses caractéristiques
+> géométriques, à savoir le nombre total de spires, la longueur et la section moyenne, d'où sa qualification
+> d'inductance propre. »
+> **Remarques** (p.52, vue) — « Les bobines usuelles ont une inductance nettement inférieure à 1 H. Exemple : un
+> solénoïde de 150 spires, de 15 cm de longueur et de 3 cm de diamètre a une inductance L = 140 μH, ·
+> L'introduction d'un barreau de fer doux dans un solénoïde fait augmenter la valeur de son inductance L. Mais,
+> dans ces conditions, l'expression e = − L di/dt n'est plus valable. · Du fait que la f.e.m. auto-induite est
+> due à l'inductance L de la bobine, toute bobine d'inductance L non nulle est qualifiée de bobine inductive.
+> Si en plus, sa résistance est nulle, elle est dite purement inductive. »
+
+> **Tension aux bornes d'une bobine** (p.52, vue, encadré rouge) — **u_AB = L di/dt + r i** (sens positif de A
+> vers B).
+
+> **Énergie magnétique** (p.54, vue, encadré) — « On montre ⊙ que l'énergie magnétique emmagasinée dans une
+> bobine d'inductance L s'écrit : **E_L = ½ L.i²** ». Suite : « Si | i | diminue, p_L = L.di/dt diminue, ce qui
+> signifie que l'énergie magnétique diminue : la bobine restitue à l'extérieur un peu de l'énergie qu'elle a
+> emmagasinée avec l'augmentation de | i |, elle joue ainsi le rôle de générateur. » [« p_L = L.di/dt » sans le
+> facteur i : même coquille que 223433.]
+> **Conclusion** (p.54, vue) — « Tant qu'elle est parcourue par un courant électrique, la bobine inductive est
+> un réservoir d'énergie dite magnétique. »
+> **Remarque** (p.54, vue) — « L'énergie magnétique ne peut rester stockée dans une bobine en l'absence de
+> courant. Par contre, l'énergie potentielle électrique reste stockée dans le condensateur même hors circuit.
+> Donc, le condensateur est un réservoir permanent d'énergie, tandis que la bobine en est un réservoir
+> temporaire. »
+
+> **Conclusion** (p.57, vue) — « La réponse d'un dipôle RL à un échelon de tension E est un courant continu
+> d'intensité I₀ = E/R. Celui-ci ne s'établit pas instantanément à cause de l'inductance L de la bobine.
+> Autrement dit, la bobine s'oppose à l'établissement du courant électrique dans la portion de circuit où elle
+> se trouve insérée. »
+
+> **Équation différentielle (établissement)** (p.57, vue) — **di/dt + (1/τ) i = E/L (3), avec τ = L/R** ;
+> « Cette équation différentielle régit l'évolution dans le temps de l'intensité i du courant circulant dans le
+> dipôle RL soumis à un échelon de tension E. »
+> **Solution** (p.58, vue) — **i(t) = (E/R)(1 − e^{−t/τ}), avec τ = L/R**.
+
+> **Conclusion** (p.58, vue) — « La réponse d'un dipôle RL en courant est constituée de deux régimes : un régime
+> transitoire au cours duquel l'intensité augmente en exponentielle à partir de la valeur zéro en tendant vers
+> la valeur I₀ = E/R et un régime permanent caractérisé par un courant continu d'intensité I₀. »
+> **Conclusion** (p.59, vue) — « Quand on soumet un dipôle RL à un échelon de tension E, il apparaît
+> instantanément aux bornes de la bobine une tension égale à E mais qui décroît selon un régime transitoire pour
+> s'annuler si la résistance de la bobine est nulle. »
+
+> **Conclusion** (p.60, vue) — « Lors de la rupture du courant dans un circuit comportant une bobine, celle-ci a
+> pour effet d'assurer la continuité du courant électrique par une annulation progressive de son intensité. »
+
+> **Rupture** (p.60, vue) — **di/dt + (1/τ).i = 0 (2), avec τ = L/R** ; **i(t) = (E/R)e^{−t/τ} avec R = R₀ + r
+> et τ = L/R**.
+
+> **Constante de temps** (p.63, vue) — « Donc, la durée d'établissement du courant dans le circuit est
+> proportionnelle au quotient L/R. De ce fait, le quotient L/R est appelé constante de temps du dipôle RL ; on
+> la note τ. » Remarque : « On sait que la résistance R a la dimension du quotient d'une tension par une
+> intensité de courant et que L a celle de U.t/I. Donc le quotient L/R a la dimension d'un temps, ce qui
+> justifie encore son appéllation de constante de temps. » Encadré : **τ = L/R : constante de temps**.
+> **Définition** (p.63, vue) — « La constante de temps τ est une grandeur caractéristique du dipôle RL, elle
+> renseigne sur le retard avec lequel s'établit le régime permanent ou la rupture du courant dans le dipôle.
+> τ ayant la dimension d'un temps, elle s'exprime en seconde. »
+
+> **Détermination de τ** (p.64, vue ; = 223433 p.65–66) — « Les méthodes possibles pour déterminer la constante
+> de temps sont les mêmes que celles utilisées dans le cas du dipôle RC. » ▸ Par calcul direct : « Connaissant
+> les valeurs de L et de R, on peut calculer directement la valeur de la constante de temps τ = L/R. » ▸
+> Détermination graphique (1ère méthode) : « Sur la courbe de i(t) représentant l'établissement du régime
+> permanent, on trace la tangente au point d'abscisse t = 0s. L'abscisse du point d'intersection de la tangente
+> avec l'asymptote I_o = E/R est τ. (Fig.30) » Justification : « L'équation de la tangente à la courbe i = f(t)
+> à t = 0 est i = k t, k étant son coefficient directeur dont la valeur est donnée par k = di/dt (t = 0) = I_o/τ.
+> Ainsi, l'équation de la tangente […] a pour équation : i(t) = (I_o/τ) t. L'intersection de la tangente avec
+> l'asymptote correspond donc à i(t) = (I_o/τ) t = I_o, d'où t = τ. » Remarque : « La même méthode de
+> détermination graphique de τ s'applique à la courbe i(t) relative à la rupture du courant. En effet, la
+> tangente à l'origine des temps coupe l'axe des abscisses au point d'abscisse τ (Fig.31). » ▸ Détermination
+> graphique (2ème méthode) : « i(τ) = (E/R)(1 − e⁻¹) = 0,63 E/R » ; abscisse du point d'ordonnée 0,63 E/R
+> (Fig.32) ; rupture : « i(τ) = (E/R)e⁻¹ = 0,37 E/R » ; τ = abscisse du point d'ordonnée 0,37 E/R (Fig.33).
+
+### L'essentiel (p.65, VERBATIM, vu)
+
+« ■ Une bobine est un dipôle électrocinétique constitué généralement par un enroulement cylindrique dans le
+même sens, de fil conducteur recouvert d'une gaine isolante. ■ Toute variation de champ magnétique à proximité
+d'une bobine en circuit fermé produit un courant électrique appelé courant induit. ■ Loi de Lenz : Le courant
+induit a un sens tel qu'il s'oppose par ses effets à la cause qui lui donne naissance. ■ Tout courant induit est
+dû à une f.e.m. délocalisée appelée f.e.m. d'induction. ■ Toute bobine parcourue par un courant variable
+d'intensité i est le siège d'une f.e.m. d'auto-induction : **e = − L di/dt**, où L est l'inductance de la
+bobine. ■ L'auto-induction traduit l'opposition d'une bobine à toute variation du courant électrique. ■ Pour
+une bobine d'inductance L, de résistance interne r, parcourue de sa borne A à sa borne B par un courant
+variable d'intensité i, la tension à ses bornes s'écrit : **u_AB = L di/dt + ri** ■ L'énergie magnétique
+emmagasinée dans une bobine parcourue par un courant d'intensité i est : **E_L = ½ Li²** ■ L'inductance d'une
+bobine est une grandeur caractérisant sa faculté d'emmagasiner de l'énergie magnétique. ■ Etant liée à
+l'intensité du courant, l'énergie magnétique stockée par une bobine est transférée à l'extérieur du circuit
+avec la rupture du courant. ■ Un dipôle RL soumis à un échelon de tension de valeur E est parcouru par un
+courant continu qui ne s'établit pas brusquement, mais à la suite d'un régime transitoire, selon la loi :
+**i(t) = (E/R)(1 − e^{−t/τ})** où τ = L/R est la constante de temps du dipôle RL. ■ Lors de la rupture du
+courant dans un circuit comportant une bobine, l'intensité i du courant ne s'annule pas brusquement, mais ele
+[sic] diminue de manière continue selon la loi : **i(t) = (E/R)e^{−t/τ}** » [Retouches de forme vs 223433 :
+« toute variation du courant électrique », « s'exprime » → « est », « en diminuant » → « mais ele diminue ».]
+
+### Exercice résolu (p.66–68 ; identique à 223433 p.68–70 ; p.67–68 vues)
+
+**Énoncé (p.66)** — générateur E = 6 V, K, bobine (L, r), résistor R₀ = 140 Ω ; oscilloscope à mémoire ;
+Fig.1 : montée exponentielle, 2 ms/div, 1 V/div. « 1°) - Préciser parmi les schémas (1) et (2) de la figure 2,
+celui du montage qui a servi à l'enregistrement de l'oscillogramme de la figure 1. - Y ajouter les connexions
+faites avec l'oscilloscope. 2°) Expliquer qualitativement l'allure de l'oscillogramme de la figure 1. 3°) a-
+Montrer que la tension u aux bornes du résistor est régie par l'équation différentielle du/dt + (1/τ)u =
+(R₀/L)E, où τ = L/R avec R = R₀ + r. b- Sachant que cette équation admet une solution de la forme :
+u = Ae^{−αt} + B, déterminer les constantes A, B et α. 4°) Déterminer graphiquement les valeurs de τ, r et L.
+5°) Déduire de l'expression de u, celle de l'intensité i du courant parcourant le dipôle RL. »
+**Solution (p.67–68, vues)** — 1°) schéma 2, B relié à une entrée (Fig.3 « Entrée Y ») ; 2°) i ne peut augmenter
+que progressivement ; 3°a) u_AB + u_BM + u_MA = 0 ⇒ u + ri + L di/dt = E (u = u_BM) ; i = u/R₀ ⇒
+**du/dt + (1/τ)u = (R₀/L)E avec τ = L/R** ; b) u = B(1 − e^{−αt}) ; « αBe^{−αt} + (B/α)(1 − e^{−αt}) = (R₀/L)E »
+[sic, B/α pour B/τ, comme 223433] ; B = (R₀/R)E ; α = 1/τ ; **u = (R₀/R)E(1 − e^{−t/τ})** ; 4°) r = (E/U₀ − 1)R₀,
+U₀ = 5,6 V ⇒ **r = 10 Ω** ; « u(τ) = U₀(1 − 1/e) = 0,632 U₀ = 3,45 V » [sic] puis « En portant u = 3.54 V »
+⇒ **τ = 2 ms** ; **L = 300 mH** ; 5°) **i = I₀(1 − e^{−t/τ}) avec I₀ = E/R = 0,04 A**. [p.68 : « graphiquement »
+remplace « le tracé donne » ; p.67 la phrase « il faut une tension proportionnelle à i » est reformulée « il
+faut brancher l'oscilloscope aux bornes du résistor de résistance R₀ où u = R₀.i ».]
+
+### Tests rapides des acquis (p.69 ; identiques à 223433 p.71, couche texte 0 écart hors « ° »)
+
+- **Ex.1 Vrai ou faux** (8 items, pas de réponse) : bobine dans un champ variable siège d'une f.e.m. induite ;
+  toute variation du courant dans un circuit donne naissance à une f.e.m. induite ; noyau de fer doux fait
+  diminuer L ; abaisser une tension continue avec un transformateur ; τ caractérise la durée du transitoire ;
+  augmenter la durée du transitoire en augmentant la résistance totale ; à l'établissement, la tension aux
+  bornes de la bobine diminue et tend vers une limite ; à l'ouverture, i ne subit pas une discontinuité.
+- **Ex.2 QCM** (5 items, pas de réponse) : I- bobine inductive (s'oppose aux variations de la tension / de
+  l'intensité / équivalente en continu à r) ; II- u_AB pour un courant de B vers A (L.i + r.i / L.di/dt + r.i /
+  − L.di/dt − r.i / − (dL/dt).i − r.i) ; III- L dépend de (tension / géométrie / intensité) ; IV- bobine purement
+  inductive à l'établissement (augmente sans cesse / tend vers zéro / prend E / tend vers une constante < E) ;
+  V- courant i (augmente continûment vers E/R / diminue vers zéro / prend directement E/R).
+
+### Exercices d'application (p.70–71, vues) — réponses p.261, colonne « Chapitre 2 » (vue)
+
+- **Ex.3** — 4 schémas : Fig.1 pôle nord en avant s'approche ; Fig.2 nord s'éloigne ; Fig.3 sud s'éloigne ;
+  Fig.4 sud s'approche ; sens du courant induit et face en regard. Rép. : « a- Nord, b- Sud, c- Sud ; d- Nord. »
+- **Ex.4** — bobine fermée sur R ; 1°) approche par le pôle nord : a- champ induit ; b- sens du courant ;
+  2°) pôle sud en regard, on l'éloigne : a- champs inducteur et induit au centre ; b- sens. Rép. : « 1°) a- Bp
+  et Ba sont opposés, b- La règle du bonhomme d'Ampère. 2°) a- Bp et Ba ont le même sens, b- La règle du
+  bonhomme d'Ampère. »
+- **Ex.5** — L = 40 mH ; e(t) créneau : 240 mV sur [0, 5 ms], − 400 mV sur [5, 8 ms], périodique (13, 16 ms) ;
+  1°) di/dt en fonction de e et L ; 2°) di/dt sur [0, 5 ms] et [5, 8 ms] ; 3°) tracer i(t) avec i(5 ms) = 0.
+  ⚠️ **Pas de réponse p.261** (223433 donnait di/dt = −e/L ; −6 A.s⁻¹ ; 10 A.s⁻¹).
+- **Ex.6** — L = 470 mH, r = 10 Ω, i(t) = 0,006 t² de A vers B ; 1°) u_AB(L, r, t) ; 2°) u_AB 10 s après la
+  fermeture. Rép. : « u_AB = (12.L.t + 6.r.t²).10⁻³ V » ; « u_AB ≃ 6,06 V ».
+- **Ex.7** — L = 0,1 H, résistance négligeable, générateur de courant variable (GBF), K (Fig.1) ; Fig.2 : i en
+  dents de scie, 0 → 120 mA de 0 à 40 ms, retour à 0 à 50 ms, période 50 ms (graduations 30/60/90/120 mA ;
+  0/50/100 ms) ; 1°) u_AB(t) sur les deux phases, t de 0 à 50 ms ; 2°) tracer u_AB (10 ms/div, 0,5 V/div).
+  ⚠️ **Pas de réponse p.261** (223433 : 0,3 V puis −1,2 V).
+- **Ex.8** — montage (K, A → Y1, bobine (L,r), B → Y2, R₀, M, diode D) ; 1°) phénomène à la fermeture
+  (R = R₀ + r) ; 2°) I₀ ; 3°) équation différentielle en i ; 4°) vérifier i(t) = A(1 − e^{−αt}) ; 5°) A et α
+  (origine = fermeture) ; 6°) « Définir la constante de temps pour le régime transitoire et l'exprimer en
+  fonction de α. » Rép. : « 1°) i(t) tend vers une limite I₀ ; 2°) I₀ = E/(r + R₀) ; 3°) di/dt + (R/L)i = E/L ;
+  4°) On remplace i par son expression ; 5°) A = E/R ; α = R/L ; 6°) τ = L/R ; pour t = 5.τ le régime permanent
+  s'établit. »
+- **Ex.9** — bobine L, r nulle, résistor R, générateur U = 12 V ; 1°) schéma ; 2°) branchement de
+  l'oscilloscope ; 3°) allure de i(t) ; 4°) a- I en régime permanent ; b- τ avec L = 100 mH, R = 120 Ω. Rép. :
+  « a- I₀ = E/R = 0,1 A. b- τ = L/R = 0,83 ms. »
+
+### Exercices de synthèse (p.72–74, vues)
+
+- **Ex.10** — E = 6 V, K, bobine (L, r = 10 Ω), R = 200 Ω ; acquisition informatisée de u_AB et u_BC (Fig.1 :
+  C–R–B–(L,r)–A) ; Fig.2 : courbe 1 croissante → ≈ 5,7 V, courbe 2 décroissante depuis 6 V (t 0–20 ms).
+  Questions 1°–9° (u_AB(i, di/dt) ; u_BC(i) ; associer les courbes ; I₀ par la loi des mailles ; retrouver I₀ ;
+  τ graphiquement, méthode ; τ en fonction des grandeurs, homogénéité ; L ; « 9°) A défaut de dispositif
+  informatisé d'acquisition de données, quel type d'appareil peut-on utiliser ? »). Rép. : « 1°) u_AB = L.di/dt
+  + r.i ; 2°) u_BC = Ri ; 3°) courbe 1 : u_BC, courbe 2 : u_AB ; 4°) I₀ = E/(r + R) = 28,6 mA ; 5°) I₀ = u_BC/R
+  ≃ 28,5 mA ; 6°) Méthode de tangente ; 7°) τ = 2,5.10⁻³ s ; 8°) τ = L/(r + R) ; Donc L = τ.(r + R) = 0,53 H. »
+- **Ex.11** — bobine (L, r) + r′ = 50 Ω, générateur idéal E = 6 V ; oscillogrammes (p.73, vu) : u(V) palier 6 V
+  et courbe u_r′ → ≈ 5 V (t 0–10 ms, graduations 2/4/6 V et 0–10 ms) ; 1°) schéma, branchement ; 2°) tension
+  aux bornes de la bobine en fonction de L, r et i ; 3°) a- I₀ ; b- r ; 4°) τ ; 5°) L ; 6°) énergie en régime
+  permanent. Rép. : « 2°) u_AB = L.di/dt + r.i ; 3°) a- I₀ = u_r′/r′ = 0,1 A ; b- r′ = 10 Ω » [sic, lire
+  r = 10 Ω] ; « 4°) τ ≃ 10⁻³ s ; 5°) L = (r + r′).τ = 60 mH ; 6°) W = 0,3 mJ. »
+- ⚠️ **Ex.12 (MODIFIÉ)** (p.73, vu) — « Une bobine de résistance r très faible et d'inductance L est branchée en
+  série avec un résistor de résistance R₀. Lors de la rupture du courant dans le circuit, on visualise la
+  courbe de décroissance de l'intensité du courant électrique, donné[e] par la figure ci-dessous. 1°)
+  Déterminer la valeur de l'intensité i du courant électrique à l'instant initial. 2°) Déterminer de deux
+  façons différentes la constante de temps τ du dipôle RL. 3°) En déduire la valeur de l'inductance L de la
+  bobine sachant que R₀ = 50 Ω. 4°) Calculer la valeur de la f.e.m. d'auto-induction e à t = 0. » Courbe
+  i (mA) décroissante depuis 50 mA (graduations 20/40/60 mA ; t 0–50 ms par 10). [223433 : bobine de
+  résistance r (non « très faible ») ; « sachant que R = r + R₀ = 50 Ω ».] **Pas de réponse p.261** (223433 :
+  I₀ = 50 mA ; τ = 22 ms ; L = 1,1 H ; « e ≃ 3,3 V » [?]). Recalcul NON imprimé : r ≪ R₀ ⇒ R ≈ 50 Ω ;
+  L = Rτ ≈ 1,1 H ; e(0) = − L di/dt(0) = L I₀/τ = R I₀ ≈ 2,5 V.
+- **Ex.13** — générateur E = 6 V, r = 2 Ω ; bobine AB L = 1,8 H, R = 8 Ω ; en dérivation : moteur + diode au
+  silicium D (Fig.1) ; 1°) sens du courant, I = 0,6 A, pourquoi le moteur ne tourne pas ; 2°) à l'ouverture,
+  le moteur tourne quelques secondes : sens du courant, origine de l'énergie, phénomène ; 3°) il soulève
+  m = 20 g de h = 18,5 cm (poulie, Fig.2), g = 9,8 N.kg⁻¹ : travail, comparaison avec l'énergie magnétique,
+  rendement. Rép. : « 1°) Le courant i circule de A vers B à travers la bobine. I = E/(R + r) = 0,6 A. 2°) Le
+  courant i circule de A vers B à travers la bobine, la diode est passante. 3°) W = m.‖g⃗‖.h = 36,3.10⁻³ J ;
+  W_m = ½.L.I² = 324.10⁻³ J ; Le rendement τ [sic] = 11,2 %. »
+- ⚠️ **Ex.14 Étude de texte « La cuisson par induction »** (p.74, vu) — texte identique (plaques froides ou très
+  peu chaudes, c'est la casserole qui chauffe ; champ magnétique variable du générateur sous la plaque →
+  courant induit dans la paroi de la casserole, qui « joue le rôle de noyau pour la bobine source de champ
+  magnétique variable, ce qui fait augmenter, l'intensité du courant induit » ; effet Joule ; énergie
+  transférée au contenu) ; **QUESTIONS RÉÉCRITES** (VERBATIM) : « 1°) Préciser l'inducteur et l'induit dans le
+  dispositif de la plaque de cuisson par induction. 2°) Décrire, brièvement, le principe de fonctionnement
+  d'une plaque de cuisson par induction. 3°) Quelle est la source d'énergie d'une plaque à induction ?
+  4°) Justifier, l'augmentation de la température des aliments placés dans une casserole et sur une plaque
+  cuisson par induction. » [223433 : 1°) « Qu'est-ce qui constitue le circuit où circule le courant induit… » ;
+  2°) inducteur/induit ; 3°) source d'énergie ; 4°) « Expliquer comment la présence de la casserole elle-même
+  au-dessus de la plaque en fonctionnement fait augmenter l'intensité du courant électrique qui y circule ».]
+  Pas de réponse.
+
+**En savoir plus (p.75)** — « Les pouvoirs de l'induction électromagnétique » (couche texte = 223433 p.77,
+trigrammes 1,00) : plaque à induction, courants de Foucault, ralentisseurs électromagnétiques des poids lourds.
+
+### Écart avec la référence (223433)
+
+- **Retiré** : (1) prérequis « Définir une ligne de champ magnétique » ; (2) les trois mentions de l'ordinateur
+  dans le cours (tracé de u_AB(t) p.58, « vérifier à l'ordinateur » p.61 ; seule subsiste « courbe pouvant
+  être tracée à l'ordinateur avec un logiciel approprié » p.58 et « le tracé de la courbe avec un logiciel
+  approprié » p.60) — l'acquisition informatisée reste mentionnée (p.56, ex. 10) ; (3) le renvoi « paragraphe 5
+  … page 54 » ; (4) les **réponses des ex. 5, 7 et 12** (p.261) ; (5) dans l'ex. 14, la question sur le circuit
+  du courant induit et celle sur le rôle de la casserole dans l'augmentation de l'intensité.
+- **Modifié** : objectif τ (« la courbe u_L(t) ou i(t) ») ; **ex. 12** (r très faible, R₀ = 50 Ω) ; **ex. 14**
+  (questions « principe de fonctionnement » et « augmentation de la température ») ; notation u_AB unifiée au §5.
+- **Ajouté** : rien en notions.
+- **Pagination** : 34 pages au lieu de 36 par resserrement (aucune activité, figure, encadré ni exercice
+  retiré) ; L'essentiel p.65 (au lieu de 67), exercices p.66–74 (au lieu de 68–76), En savoir plus p.75 (77).
+- **Coquilles conservées** : « ÉLOCTROMOTRICE », « caratérisant », « p_L = L.di/dt », B/α et 3,45 V de l'exercice
+  résolu, « r′ = 10 Ω » et « rendement τ » au corrigé ; **nouvelles** : « tesions » (Fig.11), « lorque », « R (W) »,
+  « atteingne », « ele diminue », renvoi « équation (1) de la page 22 » périmé.
+
+### Bornes de scope (chapitre 2, section Sciences techniques)
+
+✅ **Inclus** (mêmes bornes que Sciences exp.)
+- Induction qualitative (aimant-bobine, bobine voisine parcourue par un courant variable) ; inducteur / induit,
+  courant, circuit et champ inducteurs, champ induit ; rapidité de variation et sens du champ inducteur.
+- **Loi de Lenz** : sens du courant induit, face nord/sud, répulsion/attraction, b⃗ opposé ou de même sens que
+  B⃗ ; règle du bonhomme d'Ampère (corrigé ex.4) ; signe de u_R sur un oscillogramme.
+- f.e.m. d'induction (délocalisée) ; **auto-induction** ; **e = − L di/dt** ; signe de e ; inductance (henry),
+  dépend de N, ℓ, section ; fer doux augmente L ; bobine inductive / purement inductive ; ordres de grandeur.
+- Symbole, modèle équivalent ; **u_AB = L di/dt + r i** ; u_AB à partir d'un i(t) donné (polynôme, dents de
+  scie) ; di/dt à partir de e(t) en créneaux ; tracés par morceaux.
+- p = ri² + d/dt(½Li²) ; **E_L = ½ L i²** ; réservoir temporaire vs permanent ; rôle de la diode ; étincelle de
+  rupture, e ≈ L Δi/Δt.
+- Alternateur, transformateur (alternatif seulement), qualitatifs.
+- Dipôle RL (R = R₀ + r), échelon : régimes transitoire / permanent ; I₀ = E/R ; bobine ≡ r en régime
+  permanent ; **di/dt + (1/τ)i = E/L** ; forme Ae^{−αt} + B et identification ; **i(t) = (E/R)(1 − e^{−t/τ})** ;
+  u_bobine(t), u(0) = E, limite rE/R ; équation en u_R₀ (exercice résolu).
+- **Rupture** : di/dt + (1/τ)i = 0 ; **i(t) = (E/R)e^{−t/τ}** ; u_AB = (r/R − 1)Ee^{−t/τ} ; saut (−E si r = 0).
+- **τ = L/R** : influence de R (t ∝ 1/R) et L (t ∝ L) ; homogénéité ; calcul direct, **tangente à l'origine**,
+  **0,63 E/R**, **0,37 E/R** ; « pour t = 5τ » (corrigé ex.8).
+- Exploitation d'oscillogrammes / acquisitions : U₀, I₀, τ, r, L, énergie ; branchements (masse, INV, masse
+  flottante).
+
+⛔ **Exclu**
+- Flux Φ, loi de Faraday, L = μ₀N²S/ℓ, μ₀ ; force de Laplace, induction de mouvement.
+- Calculs sur alternateurs/transformateurs ; courants de Foucault (lecture seulement) ; mutuelle, associations
+  d'inductances, bobine à noyau (e = −L di/dt « n'est plus valable »).
+- Régime sinusoïdal, oscillations RLC (chap. 3) ; résolution générale des équations différentielles ; t½.
+- Énergie dissipée par effet Joule pendant le transitoire (intégrale).
+- Notion de « ligne de champ » en prérequis (retirée ici ; elle reste une notion de 3e année).
+
+### Lecture
+
+- **Couche texte lue** : p.42–75 (34 pages) et p.261 ; comparaison mot à mot scriptée avec 223433 p.42–77
+  (n-grammes + difflib), carte de correspondance page à page par trigrammes (ci-dessus).
+- **Pages vues sur l'image (110 dpi)** : **25** — 42, 49, 50, 51, 52, 53, 54, 55, 57, 58, 59, 60, 61, 62, 63, 64,
+  65, 67, 68, 70, 71, 72, 73, 74, 261. Non revues sur l'image (couche texte identique mot à mot à 223433, prose
+  ou figures déjà décrites par la référence) : 43–48, 56, 66, 69, 75.
+- **Écarts couche texte ↔ image** : toutes les fractions, exposants, indices (p.50, 52, 54, 57–61, 64, 67–68) ;
+  le tableau des bobines p.51 éclaté ; « R (W) » p.62 est bien imprimé W (police symbole) ; graphes des ex. 5, 7,
+  10, 11, 12 et Fig.12, 19, 23, 27 seulement sur l'image ; p.261 colonnes mêlées (ch.1/ch.2).
+- **Doutes [?]** :
+  1. Réponses ex. 5, 7, 12 absentes de p.261 : missions à re-résoudre (valeurs 223433 rappelées ci-dessus,
+     calculs indépendants à refaire).
+  2. Ex. 12 : avec r « très faible », R ≈ R₀ = 50 Ω ; e(0) = R I₀ ≈ 2,5 V (le « 3,3 V » de 223433 reste
+     inexpliqué).
+  3. p.57 : renvoi à « l'équation (1) de la page 22 » — dans 223451 c'est l'équation (1)' de la p.21.
+  4. p.54 « p_L = L.di/dt » (facteur i manquant) ; p.67 « B/α » ; p.68 « 3,45 V » / « 3.54 V ».
+  5. Corrigé ex. 11 « r′ = 10 Ω » (lire r) ; ex. 13 « rendement τ » (lire η ou ρ).
+  6. Ex. 1, 2, 14 et 10 9°) sans réponse ; tableaux §3.1/3.2 vides.
+
+<!-- fin chapitre 2 -->
