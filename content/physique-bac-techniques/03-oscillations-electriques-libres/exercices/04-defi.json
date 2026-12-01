@@ -42,27 +42,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans un circuit LC non amorti, l'intensité s'écrit i(t) = 25·10⁻³·sin(2000·t − π/3) (en A). Quelle expression de la charge q(t) du condensateur, avec i = dq/dt, convient ?",
+      "prompt": "Dans un circuit LC non amorti, l'intensité s'écrit i(t) = 25·10⁻³·sin(2000·t + π/4) (en A). Quelle expression de la charge q(t) du condensateur, avec i = dq/dt, convient ?",
       "options": [
         {
           "id": "a",
-          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t − 5π/6)"
+          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t − π/4)"
         },
         {
           "id": "b",
-          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t + π/6)"
+          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t + 3π/4)"
         },
         {
           "id": "c",
-          "text": "q(t) = 25·10⁻³·sin(2000·t − 5π/6)"
+          "text": "q(t) = 25·10⁻³·sin(2000·t − π/4)"
         },
         {
           "id": "d",
-          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t − π/3)"
+          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t + π/4)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Si q = Q_m·sin(ω₀t + φ), alors i = ω₀Q_m·sin(ω₀t + φ + π/2) : l'amplitude de q est I_m/ω₀ = 25·10⁻³/2000 = 12,5 µC, et sa phase est celle de i diminuée de π/2 : −π/3 − π/2 = −5π/6 ✓. Ajouter π/2 au lieu de le retrancher donnerait la phase +π/6. Garder 25·10⁻³ oublie de diviser par ω₀ : c'est l'amplitude de i, pas celle de q. Garder la phase −π/3 supposerait q et i en phase, alors qu'ils sont en quadrature.",
+      "explanation": "Si q = Q_m·sin(ω₀t + φ), alors i = ω₀Q_m·sin(ω₀t + φ + π/2) : l'amplitude de q est I_m/ω₀ = 25·10⁻³/2000 = 12,5 µC, et sa phase est celle de i diminuée de π/2 : π/4 − π/2 = −π/4 ✓. Ajouter π/2 au lieu de le retrancher donnerait la phase 3π/4. Garder 25·10⁻³ oublie de diviser par ω₀ : c'est l'amplitude de i, pas celle de q. Garder la phase π/4 supposerait q et i en phase, alors qu'ils sont en quadrature.",
       "difficulty": 3
     },
     {
