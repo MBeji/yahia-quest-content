@@ -116,20 +116,20 @@ Quelle équation obtient-on, et pourquoi ses solutions ne s'éteignent-elles plu
 
 La loi des mailles u_AM = u_AD + u_DB + u_BM additionne les trois dernières lignes du tableau ; r·i et R₀·i se regroupent en R·i.
 
-::: exemple Calculer u à un instant (L = 0,40 H, R₀ = 70 Ω, r = 10 Ω, C = 5,0 µF)
+::: exemple Calculer u à un instant (L = 0,40 H, R₀ = 70 Ω, r = 10 Ω)
 
-À un instant, on lit q = 15 µC, i = 0,10 A et di/dt = −50 A/s.
+À un instant, on lit u_C = 3,0 V, i = 0,10 A et di/dt = −50 A/s.
 
 1. R = R₀ + r = 80 Ω : les deux résistances sont en série dans la même maille.
 2. R·i = 80 × 0,10 = 8,0 V : loi d'Ohm sur la résistance totale.
 3. L·di/dt = 0,40 × (−50) = −20 V : le signe de di/dt est conservé, car l'intensité décroît.
-4. q/C = 15 × 10⁻⁶ / (5,0 × 10⁻⁶) = 3,0 V : tension du condensateur.
+4. u_C = (1/C)·∫ i·dt = 3,0 V : c'est la tension du condensateur, lue directement.
 5. u = 8,0 − 20 + 3,0 = −9,0 V : la loi des mailles somme les trois tensions.
 
 :::
 
 ::: piege
-**Erreur : écrire un second membre nul, comme en régime libre.** Dans l'exemple, la somme R·i + L·di/dt + q/C vaut −9,0 V (étape 5), et non 0 : cette tension est celle que le GBF impose à l'instant considéré. L'erreur tente parce que la partie gauche de l'équation est identique à celle du régime libre. Mais ce second membre est ce qui apporte à chaque instant l'énergie perdue par effet Joule, et qui empêche les oscillations de s'éteindre.
+**Erreur : écrire un second membre nul, comme en régime libre.** Dans l'exemple, la somme R·i + L·di/dt + u_C vaut −9,0 V (étape 5), et non 0 : cette tension est celle que le GBF impose à l'instant considéré. L'erreur tente parce que la partie gauche de l'équation est identique à celle du régime libre. Mais ce second membre est ce qui apporte à chaque instant l'énergie perdue par effet Joule, et qui empêche les oscillations de s'éteindre.
 :::
 
 ::: propriete
@@ -137,11 +137,11 @@ La loi des mailles u_AM = u_AD + u_DB + u_BM additionne les trois dernières lig
 :::
 
 ::: verifie À toi : un autre instant
-Même circuit. À un instant, q = −25 µC, i = 0 et di/dt = +60 A/s. Calculer u.
+Même circuit. À un instant, u_C = −5,0 V, i = 0 et di/dt = +60 A/s. Calculer u.
 
 ---
 
-Avec i = 0, le terme R·i est nul. L·di/dt = 0,40 × 60 = 24 V et q/C = −25 × 10⁻⁶ / (5,0 × 10⁻⁶) = −5,0 V, donc u = 0 + 24 − 5,0 = 19 V.
+Avec i = 0, le terme R·i est nul. L·di/dt = 0,40 × 60 = 24 V et u_C = −5,0 V, donc u = 0 + 24 − 5,0 = 19 V.
 :::
 
 ::: retenir
@@ -227,7 +227,7 @@ Sur la figure, la droite en pointillés repère N₀ : les deux maxima s'y align
 :::
 
 ::: propriete
-**Ce qui reste vrai** — À N = N₀ : Z = R est minimale, I_m0 = U_m / R est maximale et φ = 0. N₀ ne dépend pas de R : une résistance plus petite donne une résonance **aiguë** (pic haut et étroit), une résistance plus grande une résonance **floue** (pic bas et large). Applications : les oscillateurs à quartz (montres, horloges) et le haut-parleur ou le microphone électrodynamique exploitent la résonance ; un poste radio cherche une résonance aiguë pour isoler une station, une chaîne haute fidélité une résonance floue, la plus aplatie possible, pour restituer tous les sons. Pour une même intensité maximale, on trouve deux fréquences N₁ < N₀ < N₂ : elles ont la même impédance, donc des écarts Lω − 1/(Cω) opposés, ce qui donne L(ω₁ + ω₂) = (ω₁ + ω₂)/(Cω₁ω₂), soit **N₁·N₂ = N₀²**. Cas limite : pour R très grande, la courbe est presque plate.
+**Ce qui reste vrai** — À N = N₀ : Z = R est minimale, I_m0 = U_m / R est maximale et φ = 0. N₀ ne dépend pas de R : une résistance plus petite donne une résonance **aiguë** (pic haut et étroit), une résistance plus grande une résonance **floue** (pic bas et large). Applications : les oscillateurs à quartz (montres, horloges) et le haut-parleur ou le microphone électrodynamique exploitent la résonance ; un poste radio cherche une résonance aiguë pour isoler une station, une chaîne haute fidélité une résonance floue, la plus aplatie possible, pour restituer tous les sons. Pour une même amplitude I_m, inférieure à I_m0, on trouve deux fréquences N₁ < N₀ < N₂ : elles ont la même impédance, donc des écarts Lω − 1/(Cω) de même valeur absolue mais de signes opposés (négatif sous N₀, positif au-dessus), ce qui donne L(ω₁ + ω₂) = (ω₁ + ω₂)/(Cω₁ω₂), soit **N₁·N₂ = N₀²**. Cas limite : pour R très grande, la courbe est presque plate.
 :::
 
 ::: verifie À toi : un autre circuit

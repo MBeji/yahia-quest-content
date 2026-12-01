@@ -223,3 +223,45 @@ triées et la clé c est inchangée. Dans l'explication, remplacer « La valeur 
 - **Indices de forme** : la clé n'est jamais strictement la plus longue (0/26). Pas d'option consensus, pas de
   distracteur absurde ni contredit par l'énoncé (hors m4 et m7). Les distracteurs numériques sont tous des
   erreurs diagnostiquées.
+
+## Revérification (après les corrections de l'auteur, 2026-12-01)
+
+J'ai revérifié seulement les points corrigés. J'ai résolu les questions réécrites à l'aveugle avant de lire
+leur clé, et contrôlé chaque clé déplacée option par option. `content:qa` donne 0 erreur.
+`content:tranche --chapters 05` : 0/26 clé la plus longue, positions **a 6 · b 6 · c 8 · d 6** ✓, 0 paire proche.
+
+- **M2 — révision #6** : ω₀ = √(45/0,20) = 15 rad·s⁻¹. Je trouve a vrai (2,5 cm), b vrai (0,45/15 = 3,0 cm),
+  c faux (X_m = √(2E/k) = 2,83 cm), d faux (ω₀ ne dépend pas du lancer) et e vrai (9,0 + 9,0 = 18 mJ). Ma
+  résolution donne {a, b, e}, c'est la clé. L'explication est juste. **Levé.**
+- **m8 — défi #4** : v² = 2 × 0,010/0,25 = 0,080, d'où dE/dt = −0,40 × 0,080 = −0,032 W, c'est la clé (tolérance
+  0,001). Le prompt précise maintenant « valeur algébrique (négative si E diminue) ». **Levé.**
+- **m7 — défi #5** : pente −0,16/4·10⁻⁴ = −400 s⁻², d'où k = 80 N·m⁻¹, c'est la clé c. Le nouveau distracteur
+  8,0·10⁻³ = 0,20 × 0,16/4 (10⁻⁴ oublié) est juste et bien diagnostiqué. Les options restent triées. **Levé.**
+- **m6 — défi #6 (k × 9)** : T₀ ÷ 3 (vrai), E × 9 (vrai), X_m inchangée (c faux), V_m × 3 (vrai), ω₀ × 3 (e faux).
+  Ma résolution donne {a, b, d}, c'est la clé. L'explication est juste. **Levé.**
+- **m1 — clés déplacées** : chacune pointe sur la bonne option, avec un texte inchangé.
+  - Quiz #2 → d « Des conditions initiales… » ✓.
+  - Quiz #4 → a « apériodique critique » ✓.
+  - Pratique #2 → a « vitesse nulle ; entièrement potentielle » ✓.
+  - Pratique #3 → c « vers la position d'équilibre O » ✓.
+  - Révision #1 → c « −k/m » ✓.
+  - Révision #3 → a « fluide plus visqueux (l'huile) » ✓.
+  
+  **Levé.**
+- **m2** : la l. 232 du cours présente maintenant v² = ω₀²(X_m² − x²) comme une conséquence, « le manuel ne
+  trace pas ce graphe ». ✓
+- **m4** : le mot « fluide » est dans les options a et b et dans l'explication. ✓
+- **m5** : il y a maintenant une ligne vide entre le tableau d'analogie et `:::`. ✓
+- **M1 — figure « Trois régimes » : NON levé, la correction est appliquée deux fois.** Le SVG contient **deux
+  `<g transform="translate(0,-3.4)">` imbriqués** autour des trois polylignes, soit un décalage total de
+  −6,8 px.
+  - Le zéro des courbes passe à y = 123,6, au-dessus de l'axe (127).
+  - Le départ est à 4,16 cm au lieu de 4,0.
+  - Les courbes 2 et 3 tendent vers +0,16 cm sans atteindre l'axe.
+  - La courbe 1 oscille autour d'un zéro décalé.
+  
+  **Correction** : supprimer l'un des deux `<g transform="translate(0,-3.4)">` et l'un des deux `</g>`, pour
+  qu'il n'en reste qu'un. Après ce retrait, M1 est levé (départ y = 42,6 = 4,0 cm ; asymptote = axe).
+
+**Verdict** : tout est levé sauf M1, dont la correction est doublée. Le chapitre pourra partir dès qu'un des
+deux `<g>` aura été retiré. C'est une correction mécanique, qui ne demande pas de nouvel audit complet.
