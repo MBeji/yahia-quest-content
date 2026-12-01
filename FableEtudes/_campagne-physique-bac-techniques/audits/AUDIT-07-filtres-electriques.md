@@ -235,3 +235,47 @@ refaite (M6). Le dernier est la question de pente (M7). Les corrections sont loc
 réécrites (quiz n°1, pratique n°4, révision n°5, défi n°5) et trois sont retouchées (boss n°1, défi n°1,
 défi n°2). Les clés restent les mêmes, sauf pour les questions réécrites, qui reçoivent la leur ci-dessus. Les
 MINOR sont recommandés, en particulier m4, m5 et m8.
+
+## Revérification (après les corrections de l'auteur)
+
+Ce passage ne couvre que les points changés. Le chapitre n'a pas été modifié par l'auditeur.
+
+- **Re-résolution à l'aveugle** : les 12 questions changées ou reformulées ont été refaites avant lecture de
+  la clé, et toutes les clés concordent.
+  - quiz n°1 → c (400 Hz) ;
+  - quiz n°2 → a (tension du résistor, u_E − u_S) ;
+  - quiz n°3 → d. Le consensus est cassé : b dit « amplifié de 0,40 V » ;
+  - pratique n°4 → 20 log(1,80/3,56) = −5,92 dB, soit une diminution de 5,9 dB (tolérance ±0,2) ;
+  - boss n°1 → c. Les options forment une grille 2 × 2 où chaque moitié apparaît deux fois ;
+  - boss n°4 → U_Em = 5,0 V, U_Sm = 0,80 V, T = 0,16, G = −15,9 dB. Les distracteurs −3,9 / +15,9 / −8,0
+    sont justes ;
+  - boss n°5 → 2,0/√2/√2 = 1,0 V efficace (tolérance ±0,03) ;
+  - révision n°5 → a ;
+  - défi n°1 → −18,7 dB/décade, ±0,5. La valeur −20 est désormais refusée, et l'explication est cohérente
+    avec l'énoncé ;
+  - défi n°2 → a, b, d (3,2/10^0,5 = 1,01 kHz) ;
+  - défi n°5 → a (G = −6,0 dB à 1 kHz, au-dessus de −8 dB) ;
+  - défi n°6 → 1 000 Hz.
+- **Doublons** : aucun nouveau, ni avec `physique-bac-info/06` ni avec le cours.
+  - La tension entre E et S n'est demandée ni dans info ni dans le cours. Seule la pratique n°3 d'info dit
+    au passage que « lire entre E et S ne donne pas u_S », ce qui ne fait pas une question.
+  - Rien dans info n'utilise « RC et composante continue ».
+  - L'idée « ΔG = 20 log(U_Sm2/U_Sm1) » est absente d'info.
+  - Boss n°5 (de l'amplitude vers la valeur efficace) et défi n°4 (de la valeur efficace vers l'amplitude)
+    vont en sens inverse, sur d'autres données.
+  - L'étape 5 ajoutée au cours est juste : −29,5 dB à 7 710 Hz, et −9,5/0,477 ≈ −19,9 ≈ −20 dB/décade. Elle
+    prend d'autres nombres que défi n°1 et enseigne bien le calcul de pente qu'il exige (m8 levé).
+- **Cours** : m4, m6 et m7 sont appliqués comme proposé.
+- **Figures, rendues en image** :
+  - **Boss n°4** : u_E fait 65 px pour 26 px/div, soit 2,5 div ; u_S fait 41,6 px, soit 1,6 div. La figure
+    est vraie.
+  - **Figure de la charge (cours § 7)** : le point N'_h est à 513 Hz, la courbe (2) y est à −9,02 dB, le
+    palier en tirets est à −6,02 dB et l'asymptote est la même. La figure est vraie et m5 est levé.
+  - **Reste un MINOR cosmétique (m5bis)** : l'étiquette « G₀' − 3 dB » (x = 213,9, y = 93,5) est écrite
+    avant les courbes, qui la recouvrent en partie (« G₀' » est mangé par la courbe (2) et l'asymptote).
+    Correction : la déplacer sous la courbe (2), vers x = 150, y = 100 et text-anchor="end", ou bien
+    l'émettre après les tracés.
+  - Défi n°5 et quiz n°2 ont toujours leurs figures inchangées (vérifié), qui restent justes.
+- **Verdict** : les 7 MAJOR sont levés, ainsi que les MINOR m1, m2, m3, m4, m5, m6, m7, m8 et m9. Il ne reste
+  qu'un MINOR, m5bis, l'étiquette recouverte, qui ne bloque pas. **Le chapitre peut partir avec la
+  tranche.**
