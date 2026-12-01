@@ -548,7 +548,7 @@ pour se charger. Pour cela on suppose que le condensateur est complètement char
 de résistance R2 = 1 kΩ au bout d'une durée t = 250 ms. La courbe de décharge u_C(t) est représentée sur la
 figure 3. a- Interpréter […]. b- Déterminer graphiquement la constante de temps τ2 et en déduire la valeur de
 la capacité C du condensateur. 3°) Déterminer la valeur de la résistance R1. » (Fig.2 vue : u_C de 0 à 6 V,
-t 0–0,8 s, tangente et point P ; Fig.3 : part de 6 V, t 50 … 200 ms ; E = 6 V se lit sur les figures.)
+t 0–0,8 s, courbe seule — la tangente et le point P ne figurent que sur la figure de la solution p.33 ; Fig.3 : part de 6 V, t 50 … 200 ms ; E = 6 V se lit sur les figures.)
 **Solution (p.33, vue)** — 1°a) u_C + u_R1 − E = 0 ; u_R1 = R1 i, u_C = q/C, i = dq/dt ⇒
 τ1 du_C/dt + u_C = E, τ1 = R1C ; solution u_C(t) = E(1 − e^{−t/τ1}). 1°b) u_C(θ) = 0,99E ⇒ θ/τ1 = 2 log10,
 θ = 4,6 τ1 ≃ 5 τ1 ; tangente à l'origine, intersection P avec u = E ⇒ **τ1 = 0,1 s, θ = 0,5 s**. 2°a)
@@ -1210,7 +1210,7 @@ trigrammes 1,00) : plaque à induction, courants de Foucault, ralentisseurs éle
      calculs indépendants à refaire).
   2. Ex. 12 : avec r « très faible », R ≈ R₀ = 50 Ω ; e(0) = R I₀ ≈ 2,5 V (le « 3,3 V » de 223433 reste
      inexpliqué).
-  3. p.57 : renvoi à « l'équation (1) de la page 22 » — dans 223451 c'est l'équation (1)' de la p.21.
+  3. p.58 : renvoi à « l'équation (1) de la page 22 » — dans 223451 c'est l'équation (1)' de la p.21.
   4. p.54 « p_L = L.di/dt » (facteur i manquant) ; p.67 « B/α » ; p.68 « 3,45 V » / « 3.54 V ».
   5. Corrigé ex. 11 « r′ = 10 Ω » (lire r) ; ex. 13 « rendement τ » (lire η ou ρ).
   6. Ex. 1, 2, 14 et 10 9°) sans réponse ; tableaux §3.1/3.2 vides.
@@ -1533,7 +1533,9 @@ demi-période T_e/2 < persistance rétinienne θ_p = 0,1 s et ≫ T ⇒ « LC <<
 d'oscilloscope ≡ R_osc = 1 MΩ ∥ C_osc ; conditions R/R_osc ≪ 1 et L/((R₀ + r)C) ≪ R_osc = 10⁶ Ω ; exemples
 L = 10 mH, C = 100 μF (« très bon choix ») vs L = 1 H, C = 1 μF (« mauvais choix »). Introduction (p.101) :
 « …on a eu besoin d'un oscilloscope à mémoire qui ne peut être que numérique. Mais, dans le cas échéant,
-c'est-à-dire à défaut d'un oscilloscope de ce type, peut-on se [servir d'un oscilloscope analogique] ? »
+c'est-à-dire à défaut d'un oscilloscope de ce type, peut-on se débrouiller avec un oscilloscope analogique ? »
+[R-7, vu sur l'image p.101 : renvoi périmé « montage de la figure 1 de la page 80 » (dans 223451 la Fig.1 est
+p.78) ; le chronogramme des créneaux ±U₀ est légendé « Fig.2 » comme le schéma du montage (lire Fig.1).]
 
 ### Écart avec la référence (223433)
 
@@ -1623,7 +1625,7 @@ c'est-à-dire à défaut d'un oscilloscope de ce type, peut-on se [servir d'un o
 > Rapport à 223433 (référence nominale du brief) : voir la même rubrique.
 
 **Rubrique** (bandeau) : « Evolution de systèmes ◆ Oscillations électriques forcées en régime sinusoïdal »
-(p.113 : « sinusoïdall » [sic]). Le chapitre suit ici les **oscillations électriques libres** (ch.3) :
+(p.114 : « sinusoïdall » [sic]). Le chapitre suit ici les **oscillations électriques libres** (ch.3) :
 la phrase d'introduction « On a vu dans le chapitre précédent… » est donc juste dans ce manuel.
 
 **Objectifs (p.104, VERBATIM, vu sur l'image)** — « Distinguer, en régime forcé, le résonateur de
@@ -1965,10 +1967,10 @@ par effet Joule, sont d'autant plus faibles que le facteur de puissance est plus
 [≠ 223471 : « déphasage Δφ » (au lieu de φ), « fréquence N_e des excitations égale à la fréquence propre
 N₀ » (indices ajoutés).]
 
-### Exercice résolu (p.119–121, vues ; = 223471 p.147–149)
+### Exercice résolu (p.119–121, vues par R7-B ; = 223471 p.147–149)
 
 **Énoncé** : condensateur C, bobine B (L), résistor R₀ = 81,5 Ω en série ; GBF, u(t) alternative
-sinusoïdale, U_m = 6 V, N réglable (Fig.1, sans lettres [?]). 1°) a- point (A ou B) où relier la masse du
+sinusoïdale, U_m = 6 V, N réglable (Fig.1 : K et R₀ entre B et D, bobine (L, r) entre D et E, C entre E et A, GBF entre A et B — lettres petites mais imprimées, vues à 250 dpi par R7-B). 1°) a- point (A ou B) où relier la masse du
 GBF pour visualiser simultanément u(t) et u_R0 ; b- reproduire le schéma avec les branchements.
 2°) fréquence N₁ ; oscillogrammes (1) et (2) Fig.2 : base de temps 0,5 ms/div ; voie de u(t) 2 V/div ;
 voie de u_R0(t) 1 V/div. a- identifier u(t) ; b- N₁ et I_m ; c- Z ; d- déphasage entre i(t) et u(t) ;
@@ -1977,14 +1979,14 @@ N₂, u(t) et u_C(t) : a- point de masse ; b- schéma, « branchechements » [si
 2 V/div sur Y₁ et Y₂ : identifier u_C(t) ; d- fréquence de u_C(t) et déphasage par rapport à u(t) ;
 e- montrer que l'oscillateur est en résonance d'intensité ; f- facteur de surtension, danger ?
 (justifier) ; g- calculer C et L.
-**Solution** : 1°a) masse en B ; b) A → Y₁ (ou Y₂), D → Y₂ (ou Y₁) (Fig.4). 2°a) (1) = u(t) (« crrêtes »
-[sic] distantes de 6 div) ; b) T₁ = 6 div × 0,5 ms = 3 ms, **N₁ ≈ 333 Hz** ; U_R0m = 2 div × 1 V =
+**Solution** : 1°a) masse en B ; b) A → Y₁ (ou Y₂), D → Y₂ (ou Y₁) (Fig.4). 2°a) (1) = u(t) (« crêtes »
+distantes de 6 div ; « crrêtes » n'est qu'un artefact de la couche texte) ; b) T₁ = 6 div × 0,5 ms = 3 ms, **N₁ ≈ 333 Hz** ; U_R0m = 2 div × 1 V =
 2 V, **I_m = U_R0m/R₀ = 24,5 mA** ; c) **Z = U_m/I_m = 244,9 Ω ≈ 245 Ω** ; d) Δφ = φ_i − φ_u ; Δt = T/6 ⇒
 |Δφ| = π/3 rad ; u_R0 en retard ⇒ **Δφ = −π/3 rad** ; R = Z.cosφ = 122,5 Ω > R₀ ⇒ **r = R − R₀ = 41 Ω**.
 3°a) masse en A (Fig.5) ; b) B → Y₁ (ou Y₂), E → Y₂ (ou Y₁) ; c) (1) seul d'amplitude 6 V = u(t) ⇒ (2) =
 u_C ; d) **N₂ = 167 Hz** ; maxima de u atteints T/4 avant ceux de u_C ⇒ **φ_uC − φ_u = −π/2 rad** ;
 e) i = dq/dt ⇒ φ_i = φ_q + π/2 ; u_C = q/C ⇒ φ_uC = φ_q ⇒ φ_i = φ_uC + π/2 ⇒ **φ_u − φ_i = 0** :
-résonance d'intensité ; f) U_Cm = 7 V, **Q = U_Cm/U_m ≈ 1,17**, « on ne court aucun danger » ;
+résonance d'intensité ; f) U_Cm = 7 V, **Q = U_Cm/U_m ≈ 1,17** (imprimé « 1,17C » [sic]), « on ne court aucun danger » ;
 g) Q = 1/(RCω₂) ⇒ C = 1/(RQω₂), ω₂ = 2πN₂ : **C = 6,68 μF** (imprimé « 6,68 ∝F » [sic]) ; N₂ = 1/(2π√LC)
 ⇒ L = 1/(4π²N₂²C) : **L = 137 mH**. (La relation φ_i = φ_q + π/2 n'est utilisée qu'ici : le cours de ce
 manuel ne l'établit pas.)
@@ -2105,8 +2107,13 @@ Aucune réponse pour 1, 2, 4, 8, 11–16.
   sans « en fonction de l'intensité maximale I_m » ; §1.2 Q1 « les appellations : » ; p.110 « A chaque
   terme … vecteur tournant » ; |tgφ| intermédiaire non imprimé ; conclusion p.112 « I_m la plus élevée » ;
   §3 Q1 sans comparaison à la Fig.6a ; §4 Q4 sans « à la résonance » ; §6.1 sans « convention
-  récepteur » ; T_p imprimé 2π/ω (223471 : 2/ω) ; L'essentiel « Δφ », « N_e », « N₀ ». Exercices 1–16,
-  exercice résolu, fiche technique, En savoir plus, réponses : identiques à 223471.
+  récepteur » ; T_p imprimé 2π/ω (223471 : 2/ω) ; L'essentiel « Δφ », « N_e », « N₀ ». Exercice résolu, fiche technique, En savoir plus, réponses : identiques à 223471. Exercices 1–16 : mêmes
+  numéros et mêmes données SAUF (relevé R7-B, image p.122, 125, 127) : QCM I a- « son impédance est
+  maximale » (223471 : « minimale ») ; ex.11 « de fréquence N réglable et de valeur efficace U » (223471 :
+  « N = 50 Hz et de valeur efficace U = 6 V ») et « sensibilité horizontale » (223471 : « balayage
+  horizontal ») ; ex.16 question 1°) « Préciser les effets d'un mauvais facteur de puissance ? » (223471 :
+  « Qu'est-ce qu'un mauvais facteur de puissance et qu'est-ce qui le fait augmenter les pertes en
+  ligne ? »), texte « puissance maximale » (223471 : « puissance maximale appelée »).
 - **Par rapport à 223433 ch.4 (bac-sciences-exp § 2.4)** — ⛔ absents de ce manuel : montage u_C du §1.1
   (Fig.4–5 de 223433) et questions sur q(t), Q_m ; §1.2.2 « Déphasage entre i(t) et q(t) » ; équation
   différentielle en q ; Q_m = I_m/2πN, Q_m(ω), φ_q, −π < φ_q < 0 ; résonance de charge (g(ω), N_r =
@@ -2153,16 +2160,17 @@ Aucune réponse pour 1, 2, 4, 8, 11–16.
   p.118 encadrés éclatés ; p.122–127 colonnes entremêlées (inexploitables en L1, lues sur l'image).
 - **Coquilles [sic]** : p.105 « trés » ; p.106 « ÉLECTIRQUES », « plus au moins » ; p.108 « est égale »,
   « précisement », « précedemment », « péride » ; p.111 « élèvées », puces « ∞ » ; p.112 « paragrahe »,
-  « déphase φ » ; p.113 bandeau « sinusoïdall » ; p.114 « on cite » ; p.116 T_p = 2π/ω ; p.118 « étre » ;
-  p.119 « branchechements » ; p.120 « crrêtes » ; p.121 « 6,68 ∝F » ; p.122 QCM sans IV,
+  « déphase φ » ; p.114 bandeau « sinusoïdall » ; p.114 « on cite » ; p.116 T_p = 2π/ω ; p.118 « étre » ;
+  p.119 « branchechements » ; p.121 « 1,17C », « 6,68 ∝F » ; p.122 QCM sans IV,
   « augmentantion » ; p.123 « fontion » ; p.124 « 2°) » répété (ex.9), « surtention » ; p.125
   « Tolérence » ; p.126 « de 5 à 5 kHz ».
 - **Doutes [?]** (repris de la fiche bac-info, recalculés, toujours valables ici) : (1) ex.9 réponse
   L₀ = 1 H incohérente avec C = 1 μF et ω = 100π (L₀ = 1/Cω² ≈ 10,1 H ; Q = 6,28 correspond à L = 1 H) ;
   (2) ex.7 réponse Q = 10,445 = Q théorique du cours pour R₀ = 50 Ω, alors que Lω₀/r ≈ 8,9 ; (3) Fig.11
   pic ≈ 60 mW alors que U²/R = 32 mW (confusion U_m/U probable) ; (4) Fig.8a courbe (1) (R₀ = 20 Ω)
-  culminant à ≈ 30 mA au lieu de ≈ 61 mA ; (5) Fig.1 de l'exercice résolu sans lettres A, B ; (6) indices
-  R₀₂/R₀₃ au §3 et R₀₁/R₀₂/R₀₃ au §4 incohérents ; (7) ex.11 « U = 6 V » efficace vs 6 V crête lus sur Y₁.
+  culminant à ≈ 30 mA au lieu de ≈ 61 mA ; (5) [levé par R7-B : la Fig.1 de l'exercice résolu porte bien A, B, D, E] ; (6) indices
+  R₀₂/R₀₃ au §3 et R₀₁/R₀₂/R₀₃ au §4 incohérents ; (7) [sans objet ici, R7-B : le doute « U = 6 V » efficace vs
+  6 V crête vient de 223471 ; ce manuel a supprimé « N = 50 Hz » et « U = 6 V » de l'énoncé de l'ex.11].
 - **Contrôles** : Q théoriques §4 = 20,1 ; 10,44 ; 3,07 → U_Cm 40 ; 20,9 ; 6,1 V (cohérent avec
   40 / 21 / 6,5 V) ; Fig.6a I_m0 = 2/62,5 = 32 mA (cohérent).
 
@@ -3354,7 +3362,7 @@ technique dans ce chapitre (la fiche « Détermination des fréquences de coupur
 
 - **Énoncé** : GBF de fréquence N réglable alimentant un filtre RC ; u_E(t) = U_Em sin(2πNt), u_S(t) = U_Sm sin(2πNt + φ).
   1°) Donner le schéma d'un filtre RC en précisant l'entrée et la sortie. 2°) Oscilloscope bicourbe, fréquence N₁, mêmes
-  sensibilités → Fig.1 (courbe (1) magenta d'amplitude ≈ 3 div, courbe (2) bleue d'amplitude ≈ 2,6 div, en retard) :
+  sensibilités → Fig.1 (courbe (1) magenta d'amplitude ≈ 2 div, courbe (2) bleue d'amplitude ≈ 1,7 div, en retard — relu R7 au zoom 220 dpi) :
   a- identifier les tensions d'entrée et de sortie ; b- justifier qu'il s'agit d'un filtre linéaire passif. 3°) U_Em
   donnée, « on fait varier la tension [sic] N du générateur », mesure de U_Sm → Fig.2 (courbe de réponse en gain,
   semi-log, repères 10², 10³, 10⁴, 10⁵ Hz ; G de 0 à −16 dB ; G = 0 jusque vers 300 Hz, −3 dB vers 1 kHz) : a- condition
@@ -3556,7 +3564,7 @@ fréquences de coupure d'un filtre électrique » (p.227).
   φ_E), **U_Em = 5 V** ; on relève U_Sm pour chaque N. Oscillogrammes, mêmes sensibilités : Fig.2a N₁ = 50 Hz (courbes
   confondues), Fig.2b N₂ = 500 Hz ((2) légèrement plus petite, en retard), Fig.2c N₃ = 5 kHz ((2) ≈ 1/5 de (1), en retard
   ≈ quart de période). Fig.3 « Courbe de réponse en gain du quadripôle RC » (semi-log, 1 Hz → ≈ 2.10⁴ Hz ; G = 0 jusqu'à
-  ≈ 300 Hz, −3 dB vers 10³ Hz, −12 dB vers 4 kHz). Questions (VERBATIM) : « 1°) A l'aide des oscillogrammes des figures 2b
+  ≈ 300 Hz, −3 dB vers 10³ Hz, −12 dB vers ≈ 6 kHz sur le tracé — relu R7 au zoom 250 dpi). Questions (VERBATIM) : « 1°) A l'aide des oscillogrammes des figures 2b
   et 2c : - vérifier que u_S(t) est en retard de phase par rapport à u_E(t), - comparer la valeur de U_Sm à celle de U_Em.
   2°) Par exploitation de la courbe de réponse G(N) de la figure 3 : a- déterminer graphiquement, la fréquence de coupure
   N_C du filtre. En déduire la largeur de sa bande passante. b- Justifier le comportement du filtre pour les hautes
@@ -3958,7 +3966,7 @@ fréquences de coupure d'un filtre électrique » (p.227).
   que le filtre soit passant ; c- calculer N_h pour **R₂ = 318 Ω et C = 0,47 µF**. **Pas de réponse imprimée.** (Calcul :
   G₀ = 20 log ½ = −6 dB ; R₁ = 159 Ω → N_h = 1/(2πR₁C) ≈ 2,13 kHz.)
 - **Ex. 6** — circuit RLC (C, bobine L de résistance négligeable, R, générateur U = 2 V efficace, N réglable) ; graphique
-  I (mA) = f(N) (N de 125 à 175 Hz ; pic **I₀ = 100 mA à 140 Hz** ; 20 mA vers 125 et 175 Hz). 1°) phénomène à
+  I (mA) = f(N) (N de 125 à 175 Hz ; pic **I₀ = 100 mA à 140 Hz** ; 20 mA vers 125 Hz, ≈ 10 mA à 175 Hz). 1°) phénomène à
   N = 140 Hz, justifier ; 2°) R et L pour **C = 4 µF**, sans démonstration ; 3°) a- bande passante graphiquement ; b- Q.
   **Réponses (p.262)** : « 1°) I_m est maximale, 2°) R = 20 Ω, L= 0,32 H, 3°) a- N_b = 136 Hz, N_h = 146 Hz, b- Q = 14. »
 
