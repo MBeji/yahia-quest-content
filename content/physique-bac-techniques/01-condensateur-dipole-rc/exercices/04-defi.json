@@ -8,27 +8,27 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "Pour un dipôle RC de constante de temps τ, quelles affirmations sont vraies ?",
+      "prompt": "Un dipôle RC a pour constante de temps τ = 20 ms ; on le charge sous E = 10 V (condensateur neutre), puis on le décharge depuis 10 V. Quelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "Pour une charge, la tangente à l'origine de la courbe i(t) coupe l'axe des temps en t = τ"
+          "text": "En charge, u_C vaut environ 6,3 V à t = 20 ms"
         },
         {
           "id": "b",
-          "text": "Pour une décharge, u_C vaut 0,63 E à l'instant t = τ"
+          "text": "En décharge, u_C vaut environ 6,3 V à t = 20 ms"
         },
         {
           "id": "c",
-          "text": "Pour une décharge, la tangente à l'origine de la courbe u_C(t) coupe l'axe des temps en t = τ"
+          "text": "En décharge, la tangente à l'origine de u_C(t) coupe l'axe des temps à t = 20 ms"
         },
         {
           "id": "d",
-          "text": "Pour une charge, u_C est égale à E/2 à l'instant t = τ"
+          "text": "En charge, l'intensité i a été divisée par 2 à t = 20 ms"
         },
         {
           "id": "e",
-          "text": "Pour une charge, u_C atteint 0,999 E au bout d'une durée voisine de 7 τ"
+          "text": "En charge, u_C dépasse 9,99 V à partir de t ≈ 0,14 s"
         }
       ],
       "answerKey": {
@@ -38,7 +38,7 @@
           "e"
         ]
       },
-      "explanation": "Vraies : i = I₀·e^(−t/τ) a pour tangente à l'origine la droite i = I₀(1 − t/τ), qui s'annule en t = τ ; de même u_C = E·e^(−t/τ) en décharge, de pente −E/τ à l'origine ; enfin e^(−t/τ) = 10⁻³ donne t = τ·Log 1000 ≈ 6,9 τ. Fausses : en décharge u_C(τ) = 0,37 E (0,63 E est la valeur de la charge) ; en charge u_C(τ) = 0,63 E et non E/2, qui est atteinte plus tôt, vers 0,69 τ.",
+      "explanation": "Vraies : u_C(τ) = E(1 − e⁻¹) ≈ 0,63 × 10 = 6,3 V en charge ; en décharge, la tangente à l'origine u_C = E(1 − t/τ) s'annule en t = τ = 20 ms ; 9,99 V = 0,999 E est atteint pour e^(−t/τ) = 10⁻³, soit t = τ·Log 1000 ≈ 6,9 × 20 ms ≈ 0,14 s. Fausses : en décharge u_C(τ) = E·e⁻¹ ≈ 3,7 V (6,3 V est la valeur de la charge) ; à t = τ, i = I₀·e⁻¹ ≈ 0,37 I₀ : elle est divisée par e ≈ 2,7, et non par 2.",
       "difficulty": 3
     },
     {
@@ -125,27 +125,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un condensateur plan à air (ε_r = 1) est chargé sous la tension E à travers un résistor de résistance R. On remplace l'air par du verre (ε_r = 5), sans modifier S, e, E ni R. Par quel facteur la durée de charge à 1 % près est-elle multipliée ?",
+      "prompt": "Un condensateur plan à air (ε_r = 1) est chargé sous la tension E à travers un résistor de résistance R. On remplace l'air par du verre (ε_r = 5) et on divise par 2 l'écartement e des armatures, sans modifier S, E ni R. Par quel facteur la durée de charge à 1 % près est-elle multipliée ?",
       "options": [
         {
           "id": "a",
-          "text": "Divisée par 5"
+          "text": "Divisée par 10"
         },
         {
           "id": "b",
-          "text": "Inchangée"
+          "text": "Multipliée par 2,5"
         },
         {
           "id": "c",
-          "text": "Multipliée par 5"
+          "text": "Multipliée par 10"
         },
         {
           "id": "d",
-          "text": "Multipliée par 25"
+          "text": "Multipliée par 5"
         }
       ],
       "correctOption": "c",
-      "explanation": "La capacité C = ε_r·ε₀·S/e est multipliée par 5 ; la constante de temps τ = R·C l'est aussi, et la durée de charge à 1 % près, 4,6·τ, est donc multipliée par 5 ✓. Elle n'est pas inchangée, puisque τ dépend de C ; elle n'est pas divisée par 5, car τ est proportionnelle à C ; et le facteur 25 élèverait ε_r au carré, ce que ni C = ε·S/e ni τ = R·C ne font.",
+      "explanation": "C = ε_r·ε₀·S/e est multipliée par 5 (ε_r) et par 2 (e divisé par 2), soit par 10 ; τ = R·C et la durée 4,6·τ sont donc multipliées par 10 ✓. « Divisée par 10 » inverse le rôle de C dans τ ; 2,5 divise par 2 au lieu de multiplier (e est au dénominateur) ; 5 oublie l'effet de l'écartement.",
       "difficulty": 3
     }
   ]

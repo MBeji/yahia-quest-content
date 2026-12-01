@@ -3,6 +3,7 @@
 > 💡 «Un condensateur se remplit comme un réservoir, mais le robinet s'appelle une résistance : plus il est étroit, plus le plein est lent.»
 
 Un flash d'appareil photo se recharge en quelques secondes sur une pile, puis se vide en un éclair : derrière ce petit miracle, il y a un **condensateur**. Huit notions te mènent de sa définition jusqu'à la loi exponentielle qui règle sa charge et sa décharge : le condensateur et son fonctionnement, l'intensité algébrique et i = dq/dt, la capacité q = C·u, le condensateur plan, l'énergie emmagasinée, la charge puis la décharge d'un dipôle RC, et la constante de temps τ. On suppose acquises la loi d'Ohm, la loi des mailles et la relation Q = I·Δt.
+
 ## 🏰 Le condensateur : deux armatures qui stockent des charges
 
 Au laboratoire, on reproduit le flash avec un générateur, un résistor, un condensateur et un galvanomètre balistique G placé en série, qui accuse le passage de charges. Quand on bascule K sur 1, l'aiguille dévie puis revient à zéro.
@@ -44,6 +45,7 @@ Oui : on remet K en 1. Il n'a plus de charge, il peut donc en reprendre : l'aigu
 ::: retenir
 Un condensateur, c'est deux armatures conductrices séparées par un isolant : il stocke +q et −q sans que rien ne traverse le diélectrique, et on peut le charger puis le décharger à volonté.
 :::
+
 ## 🧭 L'intensité algébrique et la relation i = dq/dt
 
 On place en série avec le condensateur deux diodes électroluminescentes montées tête-bêche : K en 1, seule D1 s'allume ; K en 2, seule D2 s'allume. Le courant a donc changé de sens.
@@ -81,6 +83,7 @@ i = u_R / R = −3,0 V / 1,5·10³ Ω = −2,0·10⁻³ A = −2,0 mA. Le signe 
 ::: retenir
 i est une grandeur algébrique liée à la charge par i = dq/dt : positif si le courant va dans le sens choisi, négatif sinon.
 :::
+
 ## 📐 La capacité : q = C·u_C
 
 On charge un condensateur avec un **générateur de courant** idéal qui débite un courant constant I = 0,144 mA. Un voltmètre numérique donne la tension u_C toutes les 5 s.
@@ -102,7 +105,7 @@ La droite passe par l'origine : u_C est proportionnelle à t. Comme le courant e
 
 ::: exemple Calculer k puis C à partir du tableau
 
-1. On calcule k = u_C/t sur plusieurs mesures pour vérifier la droite : 9,2 V / 30 s ≈ 0,307 V·s⁻¹ et 4,6 V / 15 s ≈ 0,307 V·s⁻¹. On retient k ≈ 0,31 V·s⁻¹ (le manuel ne donne pas cette valeur : on la tire du tableau).
+1. On calcule k = u_C/t sur plusieurs mesures pour vérifier la droite : 9,2 V / 30 s ≈ 0,307 V·s⁻¹ et 4,6 V / 15 s ≈ 0,307 V·s⁻¹. On retient k ≈ 0,307 V·s⁻¹ (le manuel ne donne pas cette valeur : on la tire du tableau).
 2. Comme q = I·t et q = C·u_C, on a u_C = (I/C)·t, donc k = I/C et **C = I/k**.
 3. C = 0,144·10⁻³ A / 0,307 V·s⁻¹ ≈ 4,7·10⁻⁴ F = 470 µF.
 4. Vérification en t = 20 s : q = I·t = 0,144 mA × 20 s = 2,88 mC et q/u_C = 2,88 mC / 6,1 V ≈ 0,47 mF ✓.
@@ -126,6 +129,7 @@ q = I·t = 0,10·10⁻³ A × 22 s = 2,2·10⁻³ C, puis u_C = q/C = 2,2·10⁻
 ::: retenir
 q = C·u_C : à C fixée, la charge est proportionnelle à la tension ; à courant constant, u_C = (I/C)·t et la pente k de la droite donne C = I/k.
 :::
+
 ## 🧱 Le condensateur plan et ses limites de tension
 
 Pourquoi un condensateur au mica est-il minuscule tandis qu'un électrochimique est plus gros qu'une pile ? Qu'est-ce qui, dans la construction d'un condensateur, fixe sa capacité ?
@@ -170,6 +174,7 @@ C = ε·S/e est inversement proportionnelle à e : si e est divisé par 4, C est
 ::: retenir
 C = ε·S/e = ε_r·ε₀·S/e pour un condensateur plan (ε en F·m⁻¹) ; la tension de service reste nettement sous la tension de claquage.
 :::
+
 ## 🔋 L'énergie emmagasinée par un condensateur
 
 Dans un flash, une pile charge lentement le condensateur sous quelques centaines de volts ; l'éclair le vide en une fraction de seconde. Relié à un petit moteur, un condensateur chargé le fait tourner, puis le moteur s'arrête tout seul.
@@ -216,6 +221,7 @@ E_C = ½·C·u² = ½ × 22·10⁻⁶ × 15² = ½ × 22·10⁻⁶ × 225 = 2,47
 ::: retenir
 E_C = ½·C·u² = q²/(2C) = ½·q·u : proportionnelle à C et à u², restituée à la décharge sous forme de chaleur, de mouvement ou de lumière.
 :::
+
 ## ⏱️ La charge d'un dipôle RC
 
 Avec un oscilloscope à mémoire, on observe la tension u_C aux bornes du condensateur quand on bascule K en 1 sur un condensateur neutre associé à un résistor : la courbe ne saute pas à E, elle monte progressivement.
@@ -276,6 +282,7 @@ E = 15 V, R = 5,0 kΩ, C = 12 µF. Donne τ, I₀ et la tension à t = τ.
 ::: retenir
 Charge : u_C = E(1 − e^(−t/τ)), q = Q₀(1 − e^(−t/τ)), i = I₀·e^(−t/τ) avec τ = RC, Q₀ = CE, I₀ = E/R.
 :::
+
 ## 🔻 La décharge d'un condensateur dans un résistor
 
 Le condensateur est chargé sous E et on bascule K en position 2 : il se ferme sur R, sans générateur. Sa tension descend progressivement, et le courant change de sens.
@@ -339,14 +346,14 @@ E = 10 V, R = 5,0 kΩ, C = 4,0 µF. Quelles valeurs de u_C et de i à t = 40 ms 
 ::: retenir
 Décharge : u_C = E·e^(−t/τ), q = Q₀·e^(−t/τ), i = −I₀·e^(−t/τ) : le courant est négatif et toute l'énergie finit en chaleur dans R.
 :::
+
 ## 🎯 La constante de temps τ = RC
 
-On charge un condensateur de 1,0 µF sous E = 6,0 V à travers quatre résistors successifs, et on relève sur l'oscillogramme la durée t au bout de laquelle u_C atteint 4,0 V.
+On charge un condensateur de 1,0 µF sous E = 6,0 V à travers quatre résistors successifs, et on relève sur l'oscillogramme la durée t au bout de laquelle u_C atteint 4,0 V (le manuel laisse le tableau à remplir ; les durées ci-dessous sont des valeurs d'illustration calculées).
 Comment résumer en un seul nombre la rapidité d'un dipôle RC, et comment le lire sur une courbe ?
 
 | R | 5 kΩ | 10 kΩ | 15 kΩ | 20 kΩ |
 | --- | --- | --- | --- | --- |
-| τ = RC | 5 ms | 10 ms | 15 ms | 20 ms |
 | durée pour u_C = 4,0 V | 5,5 ms | 11 ms | 16,5 ms | 22 ms |
 
 La durée est proportionnelle à R ; avec R fixé, on trouverait de même qu'elle est proportionnelle à C. Elle suit donc le produit R·C.

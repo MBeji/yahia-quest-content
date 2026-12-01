@@ -1,7 +1,7 @@
 # 📜 Résumé : Le condensateur et le dipôle RC
 
 - **Condensateur** : deux armatures conductrices séparées par un isolant (le diélectrique). Il se charge sous une tension continue (+q sur une armature, −q sur l'autre), se décharge quand on le ferme sur un récepteur et peut ensuite être rechargé ; aucune charge ne traverse le diélectrique.
-- **Intensité algébrique** : on choisit un sens positif ; i > 0 si le courant va dans ce sens, i < 0 sinon. La charge q du condensateur est celle de l'armature vers laquelle ce sens est orienté, et **i = dq/dt** : avec le sens positif vers l'armature qui reçoit la charge, i > 0 en charge et i < 0 en décharge.
+- **Intensité algébrique** : on choisit un sens positif ; i > 0 si le courant va dans ce sens, i < 0 sinon. La charge q du condensateur est celle de l'armature vers laquelle ce sens est orienté, et **i = dq/dt** : avec le sens positif vers l'armature reliée au pôle + du générateur pendant la charge, i > 0 en charge et i < 0 en décharge.
 - **Capacité** : **q = C·u_C**, C en farads (1 mF = 10⁻³ F, 1 µF = 10⁻⁶ F, 1 nF = 10⁻⁹ F, 1 pF = 10⁻¹² F). À courant constant I, u_C = (I/C)·t : la pente k de la droite donne C = I/k.
 - **Condensateur plan** : C = ε·S/e = ε_r·ε₀·S/e, ε en F·m⁻¹, ε₀ ≈ 8,8·10⁻¹² F·m⁻¹ ; S et e en m² et en m. La tension de service est nettement inférieure à la tension de claquage (étincelle dans le diélectrique).
 - **Énergie** : E_C = ½·C·u² = q²/(2C) = ½·q·u, en joules ; doubler u (ou q) la multiplie par 4, doubler C la double ; elle est restituée à la décharge (chaleur, mouvement, lumière).
