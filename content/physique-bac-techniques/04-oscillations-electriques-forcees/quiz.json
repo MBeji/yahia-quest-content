@@ -50,27 +50,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Deux tensions sinusoïdales u₁ et u₂ de même période T = 8,0 ms sont en opposition de phase. Quel décalage horaire Δt (inférieur à T) les sépare ?",
+      "prompt": "Deux tensions sinusoïdales u₁ et u₂, de même période, sont en opposition de phase. À l'instant où u₁ passe par son maximum +U₁m, que vaut u₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "0 ms"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "2,0 ms"
+          "text": "−U₂m/2"
         },
         {
           "id": "c",
-          "text": "4,0 ms"
+          "text": "+U₂m"
         },
         {
           "id": "d",
-          "text": "8,0 ms"
+          "text": "−U₂m"
         }
       ],
-      "correctOption": "c",
-      "explanation": "L'opposition de phase correspond à |Δφ| = π rad. Comme |Δφ| = 2π·Δt / T, on a Δt = T/2 = 4,0 ms ✓. Un décalage nul (ou d'une période entière, 8,0 ms) donne la concordance de phase, et 2,0 ms = T/4 donne la quadrature.",
+      "correctOption": "d",
+      "explanation": "En opposition de phase, |Δφ| = π : les deux courbes sont décalées d'une demi-période, et quand l'une passe par son maximum, l'autre passe par son minimum, donc u₂ = −U₂m ✓. u₂ = 0 décrirait une quadrature (décalage T/4). u₂ = +U₂m décrirait une concordance de phase. −U₂m/2 ne correspond à aucun des cas particuliers du cours.",
       "difficulty": 1
     },
     {
@@ -122,27 +122,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un circuit RLC série comporte une bobine d'inductance L = 0,20 H et un condensateur de capacité C = 0,50 µF. Quelle est sa fréquence de résonance d'intensité N₀ ?",
+      "prompt": "Un circuit RLC série est alimenté à N = 400 Hz. À cette fréquence, Lω = 500 Ω et 1/(Cω) = 800 Ω. Quelle est sa fréquence de résonance d'intensité N₀ ?",
       "options": [
         {
           "id": "a",
-          "text": "80 Hz"
+          "text": "250 Hz"
         },
         {
           "id": "b",
-          "text": "503 Hz"
+          "text": "316 Hz"
         },
         {
           "id": "c",
-          "text": "3,2 kHz"
+          "text": "506 Hz"
         },
         {
           "id": "d",
-          "text": "20 kHz"
+          "text": "640 Hz"
         }
       ],
-      "correctOption": "b",
-      "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π√(0,20 × 0,50 × 10⁻⁶)) = 1/(2π × 3,16 × 10⁻⁴) ≈ 503 Hz ✓. 3,2 kHz est la pulsation ω₀ = 1/√(LC) ≈ 3,16 × 10³ rad/s prise pour une fréquence ; 20 kHz multiplie par 2π au lieu de diviser ; 80 Hz divise deux fois par 2π.",
+      "correctOption": "c",
+      "explanation": "Lω × Cω = LCω² = ω²/ω₀² = (N/N₀)², donc (N/N₀)² = 500/800 = 0,625. Alors N₀ = 400/√0,625 = 506 Hz ✓, plus grande que N puisque le circuit est capacitif (Lω < 1/(Cω)). 316 Hz multiplie par √0,625 au lieu de diviser. 640 Hz oublie la racine. 250 Hz fait les deux erreurs.",
       "difficulty": 2
     },
     {
@@ -198,23 +198,23 @@
       "options": [
         {
           "id": "a",
-          "text": "1,8 W"
+          "text": "0,90 W"
         },
         {
           "id": "b",
-          "text": "3,6 W"
+          "text": "1,8 W"
         },
         {
           "id": "c",
-          "text": "4,5 W"
+          "text": "3,6 W"
         },
         {
           "id": "d",
-          "text": "6,0 W"
+          "text": "4,5 W"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Toute la puissance moyenne est dissipée par effet Joule dans la résistance totale : P = R·I² = 20 × 0,30² = 1,8 W ✓. 4,5 W est Z·I² = U·I, la puissance apparente en V·A ; 3,6 W utilise les valeurs maximales de U et de I ; 6,0 W est R·I, qui n'est pas une puissance.",
+      "correctOption": "b",
+      "explanation": "Toute la puissance moyenne est dissipée par effet Joule dans la résistance totale : P = R·I² = 20 × 0,30² = 1,8 W ✓. 4,5 W est Z·I² = U·I, la puissance apparente en V·A ; 3,6 W utilise les valeurs maximales de U et de I ; 0,90 W divise encore par 2 alors que I est déjà efficace.",
       "difficulty": 2
     },
     {

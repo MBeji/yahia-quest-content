@@ -19,13 +19,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un circuit RLC série, de fréquence de résonance d'intensité N₀ = 500 Hz, est alimenté sous une tension efficace constante. L'intensité efficace a la même valeur à la fréquence N₁ = 320 Hz et à une seconde fréquence N₂ supérieure à N₀. Calculer N₂, en Hz.",
+      "prompt": "Un circuit RLC série, de bobine d'inductance L = 0,10 H, est alimenté sous une tension efficace constante. L'intensité efficace a la même valeur à N₁ = 320 Hz et à N₂ = 781 Hz, de part et d'autre de la résonance. Calculer la capacité C du condensateur, en µF.",
       "answerKey": {
-        "value": 781,
-        "tolerance": 2,
-        "unit": "Hz"
+        "value": 1.01,
+        "tolerance": 0.02,
+        "unit": "µF"
       },
-      "explanation": "Même tension et même intensité : même impédance, donc Lω − 1/(Cω) prend deux valeurs opposées aux deux fréquences. Cela donne L(ω₁ + ω₂) = (ω₁ + ω₂) / (Cω₁ω₂), soit N₁·N₂ = N₀². Donc N₂ = N₀² / N₁ = 500² / 320 = 781 Hz ✓, bien supérieure à N₀. Le piège est la symétrie arithmétique : 500 + (500 − 320) = 680 Hz ne convient pas, la courbe de résonance n'étant pas symétrique en fréquence.",
+      "explanation": "Même intensité, donc même impédance : Lω − 1/(Cω) prend deux valeurs opposées aux deux fréquences, ce qui donne N₁·N₂ = N₀². Donc N₀² = 320 × 781 = 2,50 × 10⁵ Hz², soit N₀ ≈ 500 Hz, et C = 1/(4π²·N₀²·L) = 1/(39,48 × 2,50 × 10⁵ × 0,10) = 1,01 µF ✓. Le piège est la moyenne arithmétique (N₀ = 550 Hz), qui donnerait 0,84 µF : la courbe de résonance n'est pas symétrique en fréquence.",
       "difficulty": 3
     },
     {
@@ -41,12 +41,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un circuit RLC série comprend un condensateur de capacité C = 1,0 µF, une bobine d'inductance L réglable de résistance négligeable et un résistor : la résistance totale vaut R = 50 Ω. Le GBF délivre u(t) = 10√2·sin(100π·t), avec u en V et t en s. On règle L pour obtenir la résonance d'intensité. Calculer le facteur de surtension Q.",
+      "prompt": "Un circuit RLC série comprend un condensateur de capacité C = 1,0 µF, une bobine d'inductance L réglable de résistance négligeable et un résistor : la résistance totale vaut R = 50 Ω. Le GBF délivre u(t) = 10√2·sin(100π·t), avec u en V et t en s. On règle L pour obtenir la résonance d'intensité. Calculer la tension efficace U_C aux bornes du condensateur, en V.",
       "answerKey": {
-        "value": 63.7,
-        "tolerance": 0.5
+        "value": 637,
+        "tolerance": 6,
+        "unit": "V"
       },
-      "explanation": "À la résonance, ω₀ = ω = 100π = 314 rad/s. Donc Q = 1/(R·C·ω₀) = 1/(50 × 1,0 × 10⁻⁶ × 314,2) = 63,7 ✓. L'inductance réglée vaut alors L = 1/(Cω₀²) ≈ 10,1 H, et Lω₀ / R = 10,1 × 314 / 50 = 63,7 donne le même résultat. La tension efficace du condensateur atteindrait Q·U = 637 V pour U = 10 V : le condensateur claquerait, ce qui illustre le danger d'une surtension élevée.",
+      "explanation": "La tension efficace du GBF est U = 10 V (10√2 est l'amplitude). À la résonance, ω₀ = ω = 100π = 314 rad/s et Q = 1/(R·C·ω₀) = 1/(50 × 1,0 × 10⁻⁶ × 314,2) = 63,7. Donc U_C = Q·U = 63,7 × 10 = 637 V ✓. L'inductance réglée vaut L = 1/(Cω₀²) ≈ 10,1 H, et Lω₀ / R = 63,7 donne le même Q. Partir de U_m = 14,1 V donnerait 900 V, valeur de la tension maximale ; une telle surtension ferait claquer le condensateur.",
       "difficulty": 3
     },
     {
@@ -71,7 +72,7 @@
         },
         {
           "id": "e",
-          "text": "La tension efficace du résistor R₀ est supérieure à celle du GBF"
+          "text": "À la résonance, la tension efficace aux bornes de la résistance totale R est supérieure à celle du GBF"
         }
       ],
       "answerKey": {
@@ -81,7 +82,7 @@
           "c"
         ]
       },
-      "explanation": "Q = (1/R)·√(L/C) avec √(L/C) = √(0,20 / 0,50 × 10⁻⁶) = 632 Ω. Pour R = 60 Ω, Q = 632 / 60 = 10,5 ✓ ; Q < 1 dès que R > 632 Ω ✓ ; si L et C sont doublés, L/C est inchangé et Q aussi ✓. Si R est doublée, Q est divisé par 2 et non doublé. Enfin la tension de R₀ vaut R₀·I = (R₀/R)·U, inférieure à U puisque R₀ < R.",
+      "explanation": "Q = (1/R)·√(L/C) avec √(L/C) = √(0,20 / 0,50 × 10⁻⁶) = 632 Ω. Pour R = 60 Ω, Q = 632 / 60 = 10,5 ✓ ; Q < 1 dès que R > 632 Ω ✓ ; si L et C sont doublés, L/C est inchangé et Q aussi ✓. Si R est doublée, Q est divisé par 2 et non doublé. Enfin, à la résonance, la tension aux bornes de R vaut R·I = U : elle n'est jamais supérieure à U.",
       "difficulty": 3
     },
     {
