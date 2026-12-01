@@ -1,0 +1,181 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Ondes mécaniques progressives",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un haut-parleur, alimenté par un GBF, émet un son pur ; sa tension est visualisée sur la voie Y₁ d'un oscilloscope (courbe C₁), celle d'un microphone placé sur son axe sur la voie Y₂ (courbe C₂). On éloigne lentement le microphone le long de l'axe. Comment évolue la courbe C₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amplitude en baisse ; décalage constant par rapport à C₁"
+        },
+        {
+          "id": "b",
+          "text": "Amplitude constante ; décalage variable, plusieurs fois de 0 à T/2"
+        },
+        {
+          "id": "c",
+          "text": "Amplitude en baisse ; décalage variable, plusieurs fois de 0 à T/2"
+        },
+        {
+          "id": "d",
+          "text": "Amplitude constante ; période de plus en plus grande"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le son est une onde sphérique : l'énergie se répartit sur une sphère de plus en plus grande, et l'amplitude de C₂ baisse (dilution de l'énergie). Le retard θ = d/v augmente avec la distance, et l'écran n'en montre que le reste modulo T : le décalage passe de 0 à T/2 chaque fois que le microphone recule d'une demi-longueur d'onde ✓. La période est celle de la source : elle ne change pas avec la distance.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une pointe vibrante, en un seul point S, crée des rides circulaires à la surface de l'eau d'une cuve à ondes. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les points situés à la même distance r de S vibrent en phase, avec la même amplitude"
+        },
+        {
+          "id": "b",
+          "text": "La célérité est la même dans toutes les directions de la surface"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude reste égale à celle de S tant qu'on néglige les frottements"
+        },
+        {
+          "id": "d",
+          "text": "Les cercles de points en phase avec S sont séparés d'une demi-longueur d'onde"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Les points d'un même cercle de centre S sont atteints en même temps : ils vibrent en phase et avec la même amplitude ✓, et le milieu étant homogène la célérité est la même dans toutes les directions ✓. Même sans frottement, l'amplitude décroît quand la ride s'éloigne, par dilution de l'énergie. Et les cercles de points en phase sont séparés d'une longueur d'onde entière, et non d'une demi-longueur d'onde.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une longue corde OA, tendue, est reliée en O à une lame vibrante de fréquence N = 100 Hz ; en A, un dispositif absorbe l'onde. Pour lesquels de ces réglages du stroboscope voit-on une sinusoïde qui se déplace lentement de A vers O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ne = 49 Hz"
+        },
+        {
+          "id": "b",
+          "text": "Ne = 51 Hz"
+        },
+        {
+          "id": "c",
+          "text": "Ne = 34 Hz"
+        },
+        {
+          "id": "d",
+          "text": "Ne = 33 Hz"
+        },
+        {
+          "id": "e",
+          "text": "Ne = 50 Hz"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "T = 10 ms. Le sens apparent se décide en comparant Te au multiple kT le plus proche. 51 Hz : Te = 19,6 ms, un peu moins que 2T = 20 ms, ralenti en sens inverse, de A vers O ✓. 34 Hz : Te = 29,4 ms, un peu moins que 3T = 30 ms, sens inverse ✓. 49 Hz (20,4 ms > 2T) et 33 Hz (30,3 ms > 3T) donnent un ralenti dans le sens réel, de O vers A. 50 Hz : Te = 2T exactement, la corde paraît immobile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électroaimant fait vibrer une lame de fréquence N = 100 Hz, qui impose à l'extrémité d'une corde très longue l'élongation yS(t) = a sin ωt avec a = 5,0 mm. L'onde n'est pas amortie. Le point M, situé à 32,5 cm de la source, commence à vibrer à t = 6,5 × 10⁻² s. Quelle est l'équation horaire de M, pour t ≥ 6,5 × 10⁻² s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 × 10⁻³ sin(200πt − π)"
+        },
+        {
+          "id": "b",
+          "text": "5,0 × 10⁻³ sin(200πt − π)"
+        },
+        {
+          "id": "c",
+          "text": "5,0 × 10⁻³ sin(200πt)"
+        },
+        {
+          "id": "d",
+          "text": "5,0 × 10⁻³ sin(200πt − π/2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La célérité est v = x/θ = 0,325/0,065 = 5,0 m/s, donc λ = v/N = 5,0 cm et θ = 6,5 T. La phase de M est −2πx/λ = −13π, soit −π modulo 2π : yM = 5,0 × 10⁻³ sin(200πt − π) ✓. L'onde n'étant pas amortie, M a l'amplitude de la source, 5,0 mm, et non 2,0 mm. L'équation sans déphasage oublie le retard de 6,5 T, et −π/2 correspondrait à un retard de T/4 modulo T.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un haut-parleur émet un son pur de fréquence 1000 Hz ; la célérité du son vaut 340 m/s. Un microphone est placé sur l'axe à 17 cm du haut-parleur, et les tensions des deux appareils sont envoyées sur un oscilloscope bicourbe. Comment les deux courbes se situent-elles l'une par rapport à l'autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En opposition de phase"
+        },
+        {
+          "id": "b",
+          "text": "En phase"
+        },
+        {
+          "id": "c",
+          "text": "En quadrature avance de phase"
+        },
+        {
+          "id": "d",
+          "text": "En quadrature retard de phase"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La longueur d'onde est λ = v/N = 340/1000 = 0,34 m = 34 cm. Le microphone est à d = 17 cm = λ/2, donc Δφ = −2π × 0,5 = −π : les deux courbes sont en opposition de phase, en miroir l'une de l'autre ✓. Elles seraient en phase à 34 cm, en quadrature retard à 8,5 cm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une corde très longue non amortie, la source S démarre à t = 0 en montant ; sa fréquence est 50 Hz, son amplitude 5,0 mm, et la célérité de l'onde 1,0 m/s. À t = 0,035 s, quelle est, en mm, l'élongation du point situé à 1,0 cm de S ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0.1,
+        "unit": "mm"
+      },
+      "explanation": "On a λ = v/N = 2,0 cm, ω = 100π rad/s et xf = v·t = 3,5 cm : le point à 1,0 cm est déjà atteint. Son élongation est y = a sin(ωt − 2πx/λ) = 5,0 × sin(3,5π − π) = 5,0 × sin(2,5π) = 5,0 × 1 = 5 mm ✓ : le point est à son maximum. Contrôle par le retard : θ = 1,0 cm/1,0 m/s = 10 ms, donc y = a sin[100π(0,035 − 0,010)] = a sin(2,5π).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le point M d'une corde est atteint par l'onde d'une source S qui a démarré à t = 0. Le diagramme ci-dessous donne le mouvement de M, sans amortissement (y en mm, t en ms). Quelle est l'équation horaire de la source S, avec t en secondes ?\n<svg viewBox=\"0 0 340 170\"><title>Diagramme du mouvement du point M : au repos jusqu'à 50 ms, puis sinusoïde d'amplitude 2 mm et de période 20 ms qui démarre vers le bas</title><line x1=\"34\" y1=\"86\" x2=\"328\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"336,86 328,90 328,82\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"40,10 44,18 36,18\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"86\" x2=\"150\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><polyline points=\"150,86 150.59,90.18 151.17,94.34 151.76,98.43 152.35,102.44 152.93,106.34 153.52,110.09 154.11,113.67 154.69,117.06 155.28,120.23 155.87,123.16 156.45,125.83 157.04,128.22 157.63,130.31 158.21,132.09 158.8,133.55 159.39,134.68 159.97,135.46 160.56,135.9 161.15,135.99 161.73,135.73 162.32,135.11 162.91,134.16 163.49,132.86 164.08,131.24 164.67,129.3 165.25,127.06 165.84,124.53 166.43,121.72 167.01,118.67 167.6,115.39 168.19,111.9 168.77,108.23 169.36,104.41 169.95,100.45 170.53,96.4 171.12,92.27 171.71,88.09 172.29,83.91 172.88,79.73 173.47,75.6 174.05,71.55 174.64,67.59 175.23,63.77 175.81,60.1 176.4,56.61 176.99,53.33 177.57,50.28 178.16,47.47 178.75,44.94 179.33,42.7 179.92,40.76 180.51,39.14 181.09,37.84 181.68,36.89 182.27,36.27 182.85,36.01 183.44,36.1 184.03,36.54 184.61,37.32 185.2,38.45 185.79,39.91 186.37,41.69 186.96,43.78 187.55,46.17 188.13,48.84 188.72,51.77 189.31,54.94 189.89,58.33 190.48,61.91 191.07,65.66 191.65,69.56 192.24,73.57 192.83,77.66 193.41,81.82 194,86 194.59,90.18 195.17,94.34 195.76,98.43 196.35,102.44 196.93,106.34 197.52,110.09 198.11,113.67 198.69,117.06 199.28,120.23 199.87,123.16 200.45,125.83 201.04,128.22 201.63,130.31 202.21,132.09 202.8,133.55 203.39,134.68 203.97,135.46 204.56,135.9 205.15,135.99 205.73,135.73 206.32,135.11 206.91,134.16 207.49,132.86 208.08,131.24 208.67,129.3 209.25,127.06 209.84,124.53 210.43,121.72 211.01,118.67 211.6,115.39 212.19,111.9 212.77,108.23 213.36,104.41 213.95,100.45 214.53,96.4 215.12,92.27 215.71,88.09 216.29,83.91 216.88,79.73 217.47,75.6 218.05,71.55 218.64,67.59 219.23,63.77 219.81,60.1 220.4,56.61 220.99,53.33 221.57,50.28 222.16,47.47 222.75,44.94 223.33,42.7 223.92,40.76 224.51,39.14 225.09,37.84 225.68,36.89 226.27,36.27 226.85,36.01 227.44,36.1 228.03,36.54 228.61,37.32 229.2,38.45 229.79,39.91 230.37,41.69 230.96,43.78 231.55,46.17 232.13,48.84 232.72,51.77 233.31,54.94 233.89,58.33 234.48,61.91 235.07,65.66 235.65,69.56 236.24,73.57 236.83,77.66 237.41,81.82 238,86 238.59,90.18 239.17,94.34 239.76,98.43 240.35,102.44 240.93,106.34 241.52,110.09 242.11,113.67 242.69,117.06 243.28,120.23 243.87,123.16 244.45,125.83 245.04,128.22 245.63,130.31 246.21,132.09 246.8,133.55 247.39,134.68 247.97,135.46 248.56,135.9 249.15,135.99 249.73,135.73 250.32,135.11 250.91,134.16 251.49,132.86 252.08,131.24 252.67,129.3 253.25,127.06 253.84,124.53 254.43,121.72 255.01,118.67 255.6,115.39 256.19,111.9 256.77,108.23 257.36,104.41 257.95,100.45 258.53,96.4 259.12,92.27 259.71,88.09 260.29,83.91 260.88,79.73 261.47,75.6 262.05,71.55 262.64,67.59 263.23,63.77 263.81,60.1 264.4,56.61 264.99,53.33 265.57,50.28 266.16,47.47 266.75,44.94 267.33,42.7 267.92,40.76 268.51,39.14 269.09,37.84 269.68,36.89 270.27,36.27 270.85,36.01 271.44,36.1 272.03,36.54 272.61,37.32 273.2,38.45 273.79,39.91 274.37,41.69 274.96,43.78 275.55,46.17 276.13,48.84 276.72,51.77 277.31,54.94 277.89,58.33 278.48,61.91 279.07,65.66 279.65,69.56 280.24,73.57 280.83,77.66 281.41,81.82 282,86 282.59,90.18 283.17,94.34 283.76,98.43 284.35,102.44 284.93,106.34 285.52,110.09 286.11,113.67 286.69,117.06 287.28,120.23 287.87,123.16 288.45,125.83 289.04,128.22 289.63,130.31 290.21,132.09 290.8,133.55 291.39,134.68 291.97,135.46 292.56,135.9 293.15,135.99 293.73,135.73 294.32,135.11 294.91,134.16 295.49,132.86 296.08,131.24 296.67,129.3 297.25,127.06 297.84,124.53 298.43,121.72 299.01,118.67 299.6,115.39 300.19,111.9 300.77,108.23 301.36,104.41 301.95,100.45 302.53,96.4 303.12,92.27 303.71,88.09 304.29,83.91 304.88,79.73 305.47,75.6 306.05,71.55 306.64,67.59 307.23,63.77 307.81,60.1 308.4,56.61 308.99,53.33 309.57,50.28 310.16,47.47 310.75,44.94 311.33,42.7 311.92,40.76 312.51,39.14 313.09,37.84 313.68,36.89 314.27,36.27 314.85,36.01 315.44,36.1 316.03,36.54 316.61,37.32 317.2,38.45 317.79,39.91 318.37,41.69 318.96,43.78 319.55,46.17 320.13,48.84 320.72,51.77 321.31,54.94 321.89,58.33 322.48,61.91 323.07,65.66 323.65,69.56 324.24,73.57 324.83,77.66 325.41,81.82 326,86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"51\" y1=\"83\" x2=\"51\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"62\" y1=\"82\" x2=\"62\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"73\" y1=\"83\" x2=\"73\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"84\" y1=\"80\" x2=\"84\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"95\" y1=\"83\" x2=\"95\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"106\" y1=\"82\" x2=\"106\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"117\" y1=\"83\" x2=\"117\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"128\" y1=\"80\" x2=\"128\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"83\" x2=\"139\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"150\" y1=\"82\" x2=\"150\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"161\" y1=\"83\" x2=\"161\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"172\" y1=\"80\" x2=\"172\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"183\" y1=\"83\" x2=\"183\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"194\" y1=\"82\" x2=\"194\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"205\" y1=\"83\" x2=\"205\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"216\" y1=\"80\" x2=\"216\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"227\" y1=\"83\" x2=\"227\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"238\" y1=\"82\" x2=\"238\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"83\" x2=\"249\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"260\" y1=\"80\" x2=\"260\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"271\" y1=\"83\" x2=\"271\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"282\" y1=\"82\" x2=\"282\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"293\" y1=\"83\" x2=\"293\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"304\" y1=\"80\" x2=\"304\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"315\" y1=\"83\" x2=\"315\" y2=\"89\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"326\" y1=\"82\" x2=\"326\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"36\" y1=\"36\" x2=\"44\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"36\" y1=\"136\" x2=\"44\" y2=\"136\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"84\" y=\"106\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">20</text><text x=\"128\" y=\"106\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">40</text><text x=\"172\" y=\"106\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">60</text><text x=\"216\" y=\"106\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">80</text><text x=\"260\" y=\"106\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">100</text><text x=\"304\" y=\"106\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">120</text><text x=\"32\" y=\"40\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">+2</text><text x=\"32\" y=\"140\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−2</text><text x=\"334\" y=\"124\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">t (ms)</text><text x=\"4\" y=\"10\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y (mm)</text><text x=\"36\" y=\"106\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">0</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 × 10⁻³ sin(100πt)"
+        },
+        {
+          "id": "b",
+          "text": "2,0 × 10⁻³ sin(100πt + π/2)"
+        },
+        {
+          "id": "c",
+          "text": "2,0 × 10⁻³ sin(100πt − π/2)"
+        },
+        {
+          "id": "d",
+          "text": "2,0 × 10⁻³ sin(100πt + π)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur le diagramme, M reste au repos jusqu'à θ = 50 ms puis part vers le bas ; deux creux consécutifs (à 55 et 75 ms) donnent T = 20 ms, donc ω = 100π rad/s, et a = 2,0 mm. M reproduit S avec le retard θ : yM(t) = yS(t − θ), donc yS(t) = yM(t + θ). Or yM(t) = a sin(100πt) pour t ≥ θ (il part vers le bas, puisque 100π × 0,050 = 5π) : yS(t) = a sin(100πt + 5π) = 2,0 × 10⁻³ sin(100πt + π) ✓, une source qui part vers le bas. L'équation sin(100πt) est celle de M, non celle de S.",
+      "difficulty": 2
+    }
+  ]
+}
