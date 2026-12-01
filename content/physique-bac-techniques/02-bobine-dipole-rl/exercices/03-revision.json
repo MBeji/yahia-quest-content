@@ -1,0 +1,128 @@
+{
+  "title": "⭐⭐ Révision (type examen) : La bobine et le dipôle RL",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "On introduit un barreau de fer doux dans un solénoïde. Que devient son inductance, et la relation e = −L di/dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L diminue, et e = −L di/dt reste valable"
+        },
+        {
+          "id": "b",
+          "text": "L augmente, et e = −L di/dt reste valable"
+        },
+        {
+          "id": "c",
+          "text": "L augmente, mais e = −L di/dt cesse d'être valable"
+        },
+        {
+          "id": "d",
+          "text": "L ne change pas, car elle ne dépend que de la géométrie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un noyau de fer doux fait augmenter l'inductance ; en revanche, la relation e = −L di/dt n'est plus valable dans ces conditions ✓. L'inductance qui ne dépend que de la géométrie est celle du solénoïde sans noyau. Une inductance qui diminue est contraire à l'effet du fer doux. Dire que e = −L di/dt reste valable ignore la réserve du cours.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À t = 0, on ferme K dans un circuit série : générateur idéal E, bobine (L, r), résistor R₀. Quelle équation différentielle l'intensité i vérifie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L di/dt + R₀ i = E"
+        },
+        {
+          "id": "b",
+          "text": "L di/dt + (R₀ + r) i = 0"
+        },
+        {
+          "id": "c",
+          "text": "L di/dt − (R₀ + r) i = E"
+        },
+        {
+          "id": "d",
+          "text": "L di/dt + (R₀ + r) i = E"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Loi des mailles : u_AB + u_BM = E avec u_AB = L di/dt + r i et u_BM = R₀ i, d'où L di/dt + (R₀ + r) i = E ✓, c'est-à-dire di/dt + i/τ = E/L. L di/dt + R₀ i = E oublie la résistance r de la bobine. L'équation à second membre nul est celle de la rupture. Le signe − devant (R₀ + r) i ne correspond à aucune loi d'Ohm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un dipôle RL d'inductance L = 0,20 H a une résistance totale R inconnue. On mesure une constante de temps τ = 0,74 ms. Calculer R, en ohms.",
+      "answerKey": {
+        "value": 270,
+        "tolerance": 6,
+        "unit": "Ω"
+      },
+      "explanation": "On a τ = L/R, donc R = L/τ = 0,20 / (0,74 × 10⁻³) ≈ 270 Ω ✓ (attention à convertir 0,74 ms en 0,74 × 10⁻³ s).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une bobine (L, r) est montée en série avec un résistor R₀ = 40 Ω aux bornes d'un générateur idéal de 6,0 V. Un voltmètre lit 1,0 V aux bornes de la bobine une fois le régime permanent atteint. Quelle est la résistance r de la bobine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,7 Ω"
+        },
+        {
+          "id": "b",
+          "text": "8,0 Ω"
+        },
+        {
+          "id": "c",
+          "text": "48 Ω"
+        },
+        {
+          "id": "d",
+          "text": "200 Ω"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le résistor reçoit E − u_AB = 6,0 − 1,0 = 5,0 V, donc I₀ = 5,0 / 40 = 0,125 A. La bobine se comporte comme son résistor r : r = u_AB / I₀ = 1,0 / 0,125 = 8,0 Ω ✓. 6,7 Ω vient de I₀ = E/R₀, qui oublie r dans la résistance totale. 48 Ω est la résistance totale E/I₀, pas celle de la bobine. 200 Ω inverse le rapport des tensions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6,0 V alimente en série une bobine (L, r) et un résistor de 50 Ω ; la figure donne la tension u enregistrée aux bornes du résistor. Quelle est l'inductance L de la bobine ?\n<svg viewBox=\"0 0 340 208\"><title>Tension u aux bornes du résistor après la fermeture de K</title><line x1=\"50\" y1=\"146\" x2=\"320\" y2=\"146\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"122\" x2=\"320\" y2=\"122\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"98\" x2=\"320\" y2=\"98\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"74\" x2=\"320\" y2=\"74\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"320\" y2=\"50\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"95\" y1=\"170\" x2=\"95\" y2=\"35.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"170\" x2=\"140\" y2=\"35.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"185\" y1=\"170\" x2=\"185\" y2=\"35.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"35.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"275\" y1=\"170\" x2=\"275\" y2=\"35.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"320\" y1=\"170\" x2=\"320\" y2=\"35.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"170\" x2=\"326\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"33.6\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330,170 322,166 322,174\" fill=\"#0f172a\"/><polygon points=\"50,29.6 46,37.6 54,37.6\" fill=\"#0f172a\"/><polyline points=\"50,170 53,162.3 56,155 59,148.2 62,141.9 65,136 68,130.4 71,125.3 74,120.4 77,115.9 80,111.6 83,107.6 86,103.9 89,100.4 92,97.2 95,94.1 98,91.3 101,88.6 104,86.1 107,83.8 110,81.6 113,79.6 116,77.7 119,75.9 122,74.2 125,72.7 128,71.2 131,69.8 134,68.6 137,67.4 140,66.2 143,65.2 146,64.2 149,63.3 152,62.4 155,61.6 158,60.9 161,60.2 164,59.5 167,58.9 170,58.3 173,57.8 176,57.3 179,56.8 182,56.4 185,56 188,55.6 191,55.2 194,54.9 197,54.6 200,54.3 203,54 206,53.7 209,53.5 212,53.3 215,53.1 218,52.9 221,52.7 224,52.5 227,52.3 230,52.2 233,52.1 236,51.9 239,51.8 242,51.7 245,51.6 248,51.5 251,51.4 254,51.3 257,51.2 260,51.1 263,51.1 266,51 269,50.9 272,50.9 275,50.8 278,50.8 281,50.7 284,50.7 287,50.6 290,50.6 293,50.5 296,50.5 299,50.5 302,50.4 305,50.4 308,50.4 311,50.4 314,50.3 317,50.3 320,50.3\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"95\" y1=\"170\" x2=\"95\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"95\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"140\" y1=\"170\" x2=\"140\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"185\" y1=\"170\" x2=\"185\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"185\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"230\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"275\" y1=\"170\" x2=\"275\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"275\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"320\" y1=\"170\" x2=\"320\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"320\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"46\" y1=\"146\" x2=\"50\" y2=\"146\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"150\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"46\" y1=\"122\" x2=\"50\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"126\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"46\" y1=\"98\" x2=\"50\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"102\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"46\" y1=\"74\" x2=\"50\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"78\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"46\" y1=\"50\" x2=\"50\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"54\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"58\" y=\"29.6\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u (V)</text><text x=\"326\" y=\"204\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (ms)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 mH"
+        },
+        {
+          "id": "b",
+          "text": "60 mH"
+        },
+        {
+          "id": "c",
+          "text": "0,12 H"
+        },
+        {
+          "id": "d",
+          "text": "0,30 H"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En régime permanent, u = 5,0 V, donc I₀ = 5,0 / 50 = 0,10 A et la résistance totale vaut R = E/I₀ = 6,0 / 0,10 = 60 Ω. Sur la courbe, u(τ) = 0,63 × 5,0 ≈ 3,2 V est atteinte à t = 1,0 ms, donc τ = 1,0 ms et L = R τ = 60 × 1,0 × 10⁻³ = 60 mH ✓. 50 mH oublie r dans R. 0,12 H lit 2τ. 0,30 H lit la fin du transitoire, 5τ, comme si c'était τ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bobine d'inductance L = 10 mH, parcourue par un courant I = 240 mA, est coupée du générateur : elle restitue toute son énergie à un condensateur de capacité C = 5,0 µF que la diode empêche de se décharger. Calculer, en volts, la valeur absolue de la tension finale aux bornes du condensateur.",
+      "answerKey": {
+        "value": 10.7,
+        "tolerance": 0.3,
+        "unit": "V"
+      },
+      "explanation": "L'énergie magnétique vaut ½ L I² = 0,5 × 0,010 × (0,24)² = 2,88 × 10⁻⁴ J. Elle est transférée au condensateur : ½ C u² = 2,88 × 10⁻⁴, donc u = √(2 × 2,88 × 10⁻⁴ / 5,0 × 10⁻⁶) = √115 ≈ 10,7 V ✓. La tension finale du condensateur est négative dans le montage, mais le calcul ne demande que sa valeur absolue.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les pièges du circuit LC",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On remplace la bobine d'un circuit LC non amorti par une bobine d'inductance 4 fois plus grande. Par quel facteur faut-il multiplier la capacité du condensateur pour que la fréquence propre N₀ ne change pas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par 4"
+        },
+        {
+          "id": "b",
+          "text": "Par 1/2"
+        },
+        {
+          "id": "c",
+          "text": "Par 1/4"
+        },
+        {
+          "id": "d",
+          "text": "Par 16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N₀ = 1/(2π√(LC)) reste constante si le produit LC reste constant : L devient 4L, donc C doit être divisée par 4 ✓. Multiplier C par 4 ferait passer LC à 16 LC et N₀ serait divisée par 4. Le facteur 1/2 ne compense qu'une partie : avec L → 4L et C → C/2, le produit LC doublerait et N₀ serait divisée par √2. Le facteur 16 augmenterait encore le produit LC.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur de 0,22 µF, chargé sous 8,0 V, est fermé à t = 0 sur une bobine purement inductive : le circuit LC n'est pas amorti. Quelle est la valeur moyenne, sur une période, de l'énergie E_C emmagasinée dans le condensateur, en µJ ?",
+      "answerKey": {
+        "value": 3.52,
+        "tolerance": 0.02,
+        "unit": "µJ"
+      },
+      "explanation": "L'énergie totale vaut E = ½·C·U₀² = ½ × 0,22·10⁻⁶ × 8,0² = 7,04 µJ. Comme E_C = (Q_m²/4C)·(1 + cos 2ω₀t) = (E/2)·(1 + cos 2ω₀t) et que cos 2ω₀t a une valeur moyenne nulle sur une période, la valeur moyenne de E_C est E/2 = 3,52 µJ ✓ (la valeur 7,04 µJ est le maximum de E_C, pas sa moyenne).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un circuit LC non amorti, l'intensité s'écrit i(t) = 25·10⁻³·sin(2000·t + π/4) (en A). Quelle expression de la charge q(t) du condensateur, avec i = dq/dt, convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t − π/4)"
+        },
+        {
+          "id": "b",
+          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t + 3π/4)"
+        },
+        {
+          "id": "c",
+          "text": "q(t) = 25·10⁻³·sin(2000·t − π/4)"
+        },
+        {
+          "id": "d",
+          "text": "q(t) = 12,5·10⁻⁶·sin(2000·t + π/4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si q = Q_m·sin(ω₀t + φ), alors i = ω₀Q_m·sin(ω₀t + φ + π/2) : l'amplitude de q est I_m/ω₀ = 25·10⁻³/2000 = 12,5 µC, et sa phase est celle de i diminuée de π/2 : π/4 − π/2 = −π/4 ✓. Ajouter π/2 au lieu de le retrancher donnerait la phase 3π/4. Garder 25·10⁻³ oublie de diviser par ω₀ : c'est l'amplitude de i, pas celle de q. Garder la phase π/4 supposerait q et i en phase, alors qu'ils sont en quadrature.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un circuit LC non amorti, la tension u_C aux bornes du condensateur a pour amplitude U_m = 12 V. À un instant où l'énergie magnétique de la bobine vaut 8 fois l'énergie électrique du condensateur, quelle est la valeur absolue de u_C, en V ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "E_C + E_L = E et E_L = 8·E_C donnent E_C = E/9 : ½·C·u_C² = (1/9) × ½·C·U_m², donc |u_C| = U_m/3 = 12/3 = 4 V ✓ (U_m/√8 ≈ 4,24 V prendrait E_C = E/8 en oubliant que E = E_C + E_L ; U_m/√2 ≈ 8,49 V est la valeur où E_C = E_L).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capteur d'humidité capacitif, branché avec une bobine fixe, forme un circuit LC. Quand l'humidité augmente, sa capacité passe de 120 pF à 150 pF. De quel pourcentage la fréquence propre N₀ varie-t-elle ? Donne une valeur négative si elle diminue.",
+      "answerKey": {
+        "value": -10.6,
+        "tolerance": 0.1,
+        "unit": "%"
+      },
+      "explanation": "N₀ = 1/(2π√(LC)) est proportionnelle à 1/√C : N₀'/N₀ = √(C/C') = √(120/150) = √0,80 ≈ 0,894. La fréquence propre diminue donc de 10,6 % environ ✓ (le rapport 120/150 = 0,80 sans racine carrée donnerait −20 %).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont justes pour un circuit RLC série libre, amorti (pseudopériodique) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À chaque extremum de u_C, dE/dt = 0 même si R ≠ 0"
+        },
+        {
+          "id": "b",
+          "text": "La pseudo-période T est inférieure à la période propre T₀"
+        },
+        {
+          "id": "c",
+          "text": "À chaque instant où q = 0, toute l'énergie est magnétique"
+        },
+        {
+          "id": "d",
+          "text": "dE/dt change de signe à chaque demi-pseudo-période"
+        },
+        {
+          "id": "e",
+          "text": "E_C et E_L ne sont jamais nulles en même temps"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Aux extrema de u_C, i = 0 : dE/dt = −R·i² = 0, la courbe de E a une tangente horizontale ✓. Quand q = 0, E_C = 0 et E = E_L, toute l'énergie est magnétique ✓. Comme E est strictement positive tant que les oscillations durent, elle ne peut pas être nulle avec E_C et E_L simultanément : E_C et E_L ne sont jamais nulles en même temps ✓. La pseudo-période T est légèrement supérieure à T₀, non inférieure. dE/dt = −R·i² est négative ou nulle, elle ne change jamais de signe : l'énergie ne remonte jamais.",
+      "difficulty": 3
+    }
+  ]
+}
