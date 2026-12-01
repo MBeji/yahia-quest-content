@@ -42,11 +42,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une source démarre à t = 0 sur une corde très longue, sans amortissement, avec yS(t) = a sin(ωt + π) : elle part vers le bas. La période est T et la longueur d'onde λ. À l'instant t₁ = 2,25 T, quelle est l'équation de l'aspect de la corde, pour x ≤ xf ?",
+      "prompt": "Une source démarre à t = 0 sur une corde très longue, sans amortissement, avec yS(t) = a sin(ωt + π) : elle part vers le bas. La période est T et la longueur d'onde λ. À l'instant t₁ = 2,5 T, quelle est l'équation de l'aspect de la corde, pour x ≤ xf ?",
       "options": [
         {
           "id": "a",
-          "text": "y = −a cos(2πx/λ)"
+          "text": "y = −a sin(2πx/λ)"
         },
         {
           "id": "b",
@@ -54,7 +54,7 @@
         },
         {
           "id": "c",
-          "text": "y = −a sin(2πx/λ)"
+          "text": "y = −a cos(2πx/λ)"
         },
         {
           "id": "d",
@@ -62,7 +62,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "À l'instant t₁, y(x) = a sin(ωt₁ + φS − 2πx/λ) avec ωt₁ = 4,5π et φS = π : y = a sin(5,5π − 2πx/λ) = a sin(1,5π − 2πx/λ) (on retranche 4π) = −a cos(2πx/λ) ✓. Contrôle : en x = 0, y = −a, et la source est bien à son minimum, yS(t₁) = a sin(5,5π) = −a ; en x = xf = 2,25 λ, −cos(4,5π) = 0, le front est au repos. L'expression a cos(2πx/λ) serait celle d'une source partie vers le haut.",
+      "explanation": "À l'instant t₁, y(x) = a sin(ωt₁ + φS − 2πx/λ) avec ωt₁ = 5π et φS = π : y = a sin(6π − 2πx/λ) = −a sin(2πx/λ) ✓. Contrôle : en x = 0, y = 0, et la source est bien à l'équilibre, yS(t₁) = a sin 6π = 0 ; en x = xf = 2,5 λ, sin 5π = 0. L'expression a sin(2πx/λ) serait celle d'une source partie vers le haut.",
       "difficulty": 3
     },
     {

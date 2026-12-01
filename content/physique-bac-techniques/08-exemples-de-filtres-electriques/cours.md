@@ -365,7 +365,7 @@ Sur la figure, la largeur de chaque courbe au niveau T₀/√2 est la largeur de
 
 ::: propriete
 **Sélectivité** — Un filtre passe-bande est sélectif si ΔN ≪ N₀, ce qui équivaut à Q ≫ 1 ; pour Q ≲ 1, il est non sélectif et ne privilégie aucune fréquence. On a ΔN = N₀/Q = R_t/(2πL) et N₀ = √(N_b N_h) : à L donnée, ΔN ne dépend que de la résistance totale.
-Cas limite : si l'on double L en divisant C par 2, N₀ ne change pas mais ΔN = R_t/(2πL) est divisée par 2 : le filtre devient plus sélectif.
+Cas limite : pour Q ≲ 1, ΔN est du même ordre que N₀ : le filtre ne privilégie aucune fréquence.
 :::
 
 ::: verifie À toi : retrouver Q

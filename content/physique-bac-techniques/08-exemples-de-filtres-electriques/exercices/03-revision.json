@@ -56,13 +56,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "On veut un passe-bas actif inverseur de résistance d'entrée R₂ = 600 Ω, de gain maximal G₀ = −6 dB et de fréquence de coupure haute N_h = 2,4 kHz. Calculer la capacité C, en nanofarads.",
+      "prompt": "Un passe-bas actif inverseur a R₂ = 600 Ω, R₁ = 300 Ω et C = 0,22 µF. Calculer le déphasage Δφ = φ_S − φ_E de sa tension de sortie par rapport à sa tension d'entrée pour N = 4,8 kHz, en degrés.",
       "answerKey": {
-        "value": 221,
-        "tolerance": 5,
-        "unit": "nF"
+        "value": 117,
+        "tolerance": 1,
+        "unit": "°"
       },
-      "explanation": "G₀ = 20 log(R₁/R₂) = −6 dB donne R₁/R₂ = 10^(−6/20) ≈ 0,50, donc R₁ ≈ 300 Ω. Puis N_h = 1/(2πR₁C) donne C = 1/(2π × 300 × 2400) ≈ 2,2·10⁻⁷ F ≈ 221 nF ✓. Utiliser R₂ = 600 Ω dans N_h donnerait 110 nF : la coupure dépend de la résistance de la boucle de retour.",
+      "explanation": "N_h = 1/(2πR₁C) = 1/(2π × 300 × 0,22·10⁻⁶) ≈ 2410 Hz, donc N/N_h = 4800/2410 ≈ 1,99. Pour le passe-bas actif, Δφ = 180° − arctan(N/N_h) = 180° − 63,3° ≈ 117° ✓. La valeur 63° oublie le signe moins de l'entrée inverseuse, et la valeur −63° suppose un retard comme pour le RC : ici la sortie est en avance, avec 90° < Δφ < 180°.",
       "difficulty": 2
     },
     {

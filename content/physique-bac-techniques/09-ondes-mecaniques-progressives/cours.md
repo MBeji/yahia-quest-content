@@ -161,7 +161,7 @@ Le déplacement d'un mobile et la propagation d'un ébranlement se distinguent a
 | ébranlement sismique | 8000 |
 
 ::: propriete
-**Ce qui reste vrai** — La célérité dépend de la nature du milieu et de ses propriétés : le long d'une corde, elle augmente avec la tension et diminue quand l'inertie augmente ; pour le son, elle augmente quand le milieu est plus difficile à comprimer, donc plus grande dans les solides que dans les liquides, plus grande dans les liquides que dans les gaz. Elle ne dépend ni de l'amplitude, ni de l'énergie fournie par la source. Cas limite : l'amortissement diminue l'amplitude de l'ébranlement plus que sa célérité.
+**Ce qui reste vrai** — La célérité dépend de la nature du milieu et de ses propriétés : le long d'une corde, elle augmente avec la tension et diminue quand l'inertie augmente ; pour le son, elle augmente quand le milieu est plus difficile à comprimer, donc plus grande dans les liquides que dans les gaz, et le plus souvent plus grande encore dans les solides. Elle ne dépend ni de l'amplitude, ni de l'énergie fournie par la source. Cas limite : l'amortissement diminue l'amplitude de l'ébranlement plus que sa célérité.
 :::
 
 ::: verifie À toi : une corde plus tendue

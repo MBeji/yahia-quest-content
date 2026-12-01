@@ -7,28 +7,28 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Un haut-parleur alimenté par un GBF émet un son pur ; la tension du haut-parleur est visualisée sur la voie Y₁ d'un oscilloscope, celle d'un microphone placé en face sur la voie Y₂, les deux voies ayant la même sensibilité. Même si l'air n'absorbe pas l'onde, la courbe de Y₂ a une amplitude plus petite que celle de Y₁. Pourquoi ?",
+      "prompt": "Un haut-parleur, alimenté par un GBF, émet un son pur ; sa tension est visualisée sur la voie Y₁ d'un oscilloscope (courbe C₁), celle d'un microphone placé sur son axe sur la voie Y₂ (courbe C₂). On éloigne lentement le microphone le long de l'axe. Comment évolue la courbe C₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "La célérité du son diminue quand on s'éloigne de la source"
+          "text": "Amplitude en baisse ; décalage constant par rapport à C₁"
         },
         {
           "id": "b",
-          "text": "L'énergie se répartit sur une sphère de plus en plus grande"
+          "text": "Amplitude constante ; décalage variable, plusieurs fois de 0 à T/2"
         },
         {
           "id": "c",
-          "text": "La fréquence de l'onde diminue avec la distance parcourue"
+          "text": "Amplitude en baisse ; décalage variable, plusieurs fois de 0 à T/2"
         },
         {
           "id": "d",
-          "text": "Les molécules d'air emportent l'énergie loin du haut-parleur"
+          "text": "Amplitude constante ; période de plus en plus grande"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le son d'un haut-parleur est une onde sphérique : l'énergie émise se répartit sur une sphère de plus en plus grande, et la part reçue par le microphone, donc son amplitude, diminue avec la distance ✓. C'est la dilution de l'énergie. La célérité est fixée par l'air et la fréquence par la source : ni l'une ni l'autre ne varie. Et les molécules d'air oscillent sur place : elles n'emportent pas l'énergie.",
-      "difficulty": 1
+      "correctOption": "c",
+      "explanation": "Le son est une onde sphérique : l'énergie se répartit sur une sphère de plus en plus grande, et l'amplitude de C₂ baisse (dilution de l'énergie). Le retard θ = d/v augmente avec la distance, et l'écran n'en montre que le reste modulo T : le décalage passe de 0 à T/2 chaque fois que le microphone recule d'une demi-longueur d'onde ✓. La période est celle de la source : elle ne change pas avec la distance.",
+      "difficulty": 2
     },
     {
       "type": "multi",
@@ -61,27 +61,37 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une longue corde OA, tendue, est reliée en O à une lame vibrante de fréquence N = 100 Hz ; en A, un dispositif absorbe l'onde. On éclaire la corde avec un stroboscope de fréquence Ne = 49 Hz. Que voit-on ?",
+      "type": "multi",
+      "prompt": "Une longue corde OA, tendue, est reliée en O à une lame vibrante de fréquence N = 100 Hz ; en A, un dispositif absorbe l'onde. Pour lesquels de ces réglages du stroboscope voit-on une sinusoïde qui se déplace lentement de A vers O ?",
       "options": [
         {
           "id": "a",
-          "text": "Une sinusoïde immobile"
+          "text": "Ne = 49 Hz"
         },
         {
           "id": "b",
-          "text": "Une sinusoïde qui se déplace lentement de A vers O"
+          "text": "Ne = 51 Hz"
         },
         {
           "id": "c",
-          "text": "Une bande floue, comme en lumière ordinaire"
+          "text": "Ne = 34 Hz"
         },
         {
           "id": "d",
-          "text": "Une sinusoïde qui se déplace lentement de O vers A"
+          "text": "Ne = 33 Hz"
+        },
+        {
+          "id": "e",
+          "text": "Ne = 50 Hz"
         }
       ],
-      "correctOption": "d",
-      "explanation": "On a T = 1/100 = 10 ms, donc 2T = 20 ms, et Te = 1/49 = 20,4 ms. Te est légèrement supérieure à 2T (k = 2) : la sinusoïde paraît avancer lentement dans le sens réel de propagation, de O vers A ✓. Elle ne serait immobile que pour Ne = 50 Hz exactement, et se déplacerait de A vers O si Ne dépassait 50 Hz. Une bande floue n'apparaît pas à cette fréquence d'éclairs, bien supérieure à 10 Hz.",
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "T = 10 ms. Le sens apparent se décide en comparant Te au multiple kT le plus proche. 51 Hz : Te = 19,6 ms, un peu moins que 2T = 20 ms, ralenti en sens inverse, de A vers O ✓. 34 Hz : Te = 29,4 ms, un peu moins que 3T = 30 ms, sens inverse ✓. 49 Hz (20,4 ms > 2T) et 33 Hz (30,3 ms > 3T) donnent un ralenti dans le sens réel, de O vers A. 50 Hz : Te = 2T exactement, la corde paraît immobile.",
       "difficulty": 2
     },
     {

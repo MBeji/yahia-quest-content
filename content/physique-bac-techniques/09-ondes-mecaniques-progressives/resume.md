@@ -6,5 +6,5 @@
 - **Double périodicité** : la période T (ou N = 1/T) est celle de la source, la longueur d'onde λ = v·T = v/N est la distance parcourue pendant une période ; en changeant de milieu, T reste et λ varie comme v.
 - **Équation horaire** : yM(t) = yS(t − θ), avec θ = x/v ; yM(t) = a sin(ωt − 2πx/λ) pour t ≥ θ seulement, et yM = 0 avant ; le signe est moins, car M copie S avec du retard ; si la phase de S est φS, celle de M est φS − 2πx/λ.
 - **Déphasage** : Δφ = −2πx/λ = −2πθ/T ; en phase pour x = kλ, en opposition pour x = (2k + 1)λ/2, en quadrature retard pour x = (4k + 1)λ/4 et avance pour x = (4k + 3)λ/4 ; l'oscilloscope ne montre que θ modulo T, et Δt = n·T + θ′.
-- **Aspect de la corde** : à l'instant t, y(x) = a sin(ωt − 2πx/λ) jusqu'au front xf = v·t = n·λ, corde au repos au-delà ; la période de cette courbe est λ, et un point monte si son voisin de gauche est plus haut.
+- **Aspect de la corde** : à l'instant t, y(x) = a sin(ωt − 2πx/λ) jusqu'au front xf = v·t = n·λ, corde au repos au-delà ; la période de cette courbe est λ, et un point monte si son voisin côté source est plus haut.
 - **Stroboscope** : immobilité apparente si Te = kT, soit Ne = N/k ; ralenti dans le sens réel si Te est un peu plus grande que kT, en sens inverse si elle est un peu plus petite ; au-dessous de 10 éclairs par seconde, l'œil sépare les images.
