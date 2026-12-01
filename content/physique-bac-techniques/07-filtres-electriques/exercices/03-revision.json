@@ -75,7 +75,7 @@
         },
         {
           "id": "b",
-          "text": "Parce qu'il est constitué uniquement de dipôles passifs linéaires"
+          "text": "Parce qu'il n'est constitué que de dipôles passifs linéaires"
         },
         {
           "id": "c",
@@ -83,7 +83,7 @@
         },
         {
           "id": "d",
-          "text": "Parce qu'il ne modifie ni l'amplitude ni la phase du signal"
+          "text": "Parce qu'il ne modifie ni l'amplitude ni la phase du signal d'entrée"
         }
       ],
       "correctOption": "b",
@@ -104,7 +104,7 @@
       "options": [
         {
           "id": "a",
-          "text": "5 kHz"
+          "text": "5 000 Hz"
         },
         {
           "id": "b",
@@ -112,7 +112,7 @@
         },
         {
           "id": "c",
-          "text": "1 kHz"
+          "text": "1 000 Hz"
         },
         {
           "id": "d",
@@ -120,31 +120,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Sur l'asymptote, le gain vaut −20 dB à 5 kHz. Comme l'asymptote part de 0 dB en N_h et perd 20 dB par décade, N_h est une décade plus bas : 5 kHz/10 = 500 Hz ✓. 5 kHz est la fréquence où l'on lit −20 dB, pas N_h ; 50 Hz divise par 100 au lieu de 10 ; 1 kHz est la fréquence où le gain est à environ −7 dB.",
+      "explanation": "Sur l'asymptote, le gain vaut −20 dB à 5 kHz. Comme l'asymptote part de 0 dB en N_h et perd 20 dB par décade, N_h est une décade plus bas : 5 kHz/10 = 500 Hz ✓. 5 000 Hz est la fréquence où l'on lit −20 dB, pas N_h ; 50 Hz divise par 100 au lieu de 10 ; 1 000 Hz est la fréquence où le gain est à environ −7 dB.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour une fréquence N, la transmittance d'un filtre vaut la moitié de sa valeur maximale : T = T₀/2. Quel est son gain, en fonction du gain maximal G₀ ?",
+      "prompt": "Un signal est la somme d'une composante continue et d'une tension sinusoïdale de fréquence 1 kHz. On veut supprimer la composante continue et conserver la tension sinusoïdale. Quelle bande passante convient ?",
       "options": [
         {
           "id": "a",
-          "text": "G₀ − 6 dB"
+          "text": "[500 Hz ; 5 kHz] : elle exclut N = 0 et contient 1 kHz"
         },
         {
           "id": "b",
-          "text": "G₀ − 3 dB"
+          "text": "[0 ; 5 kHz] : elle contient N = 0 et 1 kHz"
         },
         {
           "id": "c",
-          "text": "G₀/2"
+          "text": "[0 ; 500 Hz] : elle contient N = 0 mais pas 1 kHz"
         },
         {
           "id": "d",
-          "text": "G₀ − 10 dB"
+          "text": "[2 kHz ; 20 kHz] : elle exclut N = 0 mais exclut aussi 1 kHz"
         }
       ],
       "correctOption": "a",
-      "explanation": "G − G₀ = 20 log(T/T₀) = 20 log(1/2) = −20 × 0,301 ≈ −6 dB, donc G = G₀ − 6 dB ✓. G₀ − 3 dB correspond à T = T₀/√2 ≈ 0,71 T₀, la coupure ; diviser T par 2 ne divise pas G par 2 ; et G₀ − 10 dB correspond à T ≈ 0,32 T₀.",
+      "explanation": "La composante continue correspond à la fréquence N = 0 : pour la supprimer, la bande passante ne doit pas contenir 0 ; pour conserver la tension sinusoïdale, elle doit contenir 1 kHz. Seule la bande [500 Hz ; 5 kHz] remplit les deux conditions ✓. Les bandes qui commencent à 0 laissent passer la composante continue, et celle qui commence à 2 kHz coupe aussi le signal utile.",
       "difficulty": 2
     },
     {
@@ -152,7 +152,7 @@
       "options": [
         {
           "id": "a",
-          "text": "200 Hz de 380 Hz"
+          "text": "2 000 Hz de 2 180 Hz"
         },
         {
           "id": "b",
@@ -168,7 +168,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La distance entre deux fréquences est proportionnelle à log(N₂/N₁). De 20 Hz à 200 Hz, le rapport est 10, soit une décade ; de 300 Hz à 3 000 Hz aussi ✓. De 200 à 380 Hz, l'écart est le même en hertz (180 Hz) mais le rapport n'est que de 1,9 ; de 20 à 400 Hz, le rapport est 20, plus d'une décade ; de 20 à 40 Hz, c'est une octave.",
+      "explanation": "La distance entre deux fréquences est proportionnelle à log(N₂/N₁). De 20 Hz à 200 Hz, le rapport est 10, soit une décade ; de 300 Hz à 3 000 Hz aussi ✓. De 2 000 à 2 180 Hz, l'écart est le même en hertz (180 Hz) mais le rapport n'est que de 1,09 ; de 20 à 400 Hz, le rapport est 20, plus d'une décade ; de 20 à 40 Hz, c'est une octave.",
       "difficulty": 2
     }
   ]

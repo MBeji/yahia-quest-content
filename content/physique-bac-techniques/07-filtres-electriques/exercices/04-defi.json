@@ -19,37 +19,37 @@
     },
     {
       "type": "multi",
-      "prompt": "Quelles affirmations sont vraies pour la fréquence de coupure haute d'un filtre RC ?",
+      "prompt": "Un filtre passif chargé a un gain maximal G₀ = −10 dB. Quelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "Pour le filtre à vide, elle correspond à G = −3 dB"
+          "text": "Sa transmittance maximale vaut environ 0,32"
         },
         {
           "id": "b",
-          "text": "Pour un filtre chargé dont le palier est à −6 dB, elle correspond à G = −3 dB"
+          "text": "Sa fréquence de coupure correspond à G = −13 dB"
         },
         {
           "id": "c",
-          "text": "À cette fréquence, T = T₀/√2, soit environ 0,71 T₀"
+          "text": "Sa fréquence de coupure correspond à G = −3 dB"
         },
         {
           "id": "d",
-          "text": "À cette fréquence, T = T₀/2"
+          "text": "À sa fréquence de coupure, sa transmittance vaut environ 0,22"
         },
         {
           "id": "e",
-          "text": "À cette fréquence, le gain est inférieur d'environ 3 dB à son maximum G₀"
+          "text": "Sa fréquence de coupure correspond à G = −7 dB"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "c",
-          "e"
+          "b",
+          "d"
         ]
       },
-      "explanation": "À la coupure, T = T₀/√2 ≈ 0,71 T₀ ✓, ce qui revient à un gain inférieur d'environ 3 dB à G₀ ✓ ; pour le filtre à vide, G₀ = 0 dB, donc la coupure est à G = −3 dB ✓. Pour le filtre chargé dont le palier est à −6 dB, elle est à −9 dB, et non à −3 dB, niveau que la courbe n'atteint même pas. Enfin T = T₀/2 donnerait G = G₀ − 6 dB : ce n'est pas la coupure.",
+      "explanation": "G₀ = −10 dB donne T₀ = 10^(−10/20) = 10^(−0,5) ≈ 0,32 ✓. Le niveau de coupure est G₀ − 3 = −13 dB ✓, et à la coupure T = T₀/√2 ≈ 0,32/1,41 ≈ 0,22 ✓. Le niveau −3 dB est au-dessus du palier : la courbe ne l'atteint jamais, ce n'est pas la coupure. Quant à −7 dB, il vient d'un ajout de 3 dB à G₀ au lieu d'un retrait, ce qui placerait le seuil au-dessus du palier.",
       "difficulty": 3
     },
     {
@@ -126,7 +126,7 @@
         "tolerance": 30,
         "unit": "Hz"
       },
-      "explanation": "À 20 kHz, T = 0,20/4,0 = 0,05, soit G = 20 log 0,05 ≈ −26 dB. Cette valeur est sur l'asymptote commune, qui part de 0 dB en N_h et perd 20 dB par décade : −26 dB correspond à log(N/N_h) = 26/20 = 1,3, soit N = 20 N_h. Donc N_h = 20 000/20 = 1 000 Hz ✓. Utiliser le palier de la charge comme point de départ de l'asymptote donnerait un résultat faux.",
+      "explanation": "À 20 kHz, T = 0,20/4,0 = 0,05, soit G = 20 log 0,05 ≈ −26 dB. Cette valeur est sur l'asymptote commune, qui part de 0 dB en N_h et perd 20 dB par décade : −26 dB correspond à log(N/N_h) = 26/20 = 1,3, soit N = 20 N_h. Donc N_h = 20000/20 = 1000 Hz ✓. Utiliser le palier de la charge comme point de départ de l'asymptote donnerait un résultat faux.",
       "difficulty": 3
     }
   ]
