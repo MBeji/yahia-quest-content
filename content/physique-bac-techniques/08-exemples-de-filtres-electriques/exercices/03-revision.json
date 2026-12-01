@@ -1,0 +1,137 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Exemples de filtres électriques",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Sur une ligne ADSL, la voix occupe les basses fréquences et les données du modem les hautes fréquences. Quel filtre place-t-on devant chaque appareil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passe-haut devant le téléphone, passe-bas devant le modem"
+        },
+        {
+          "id": "b",
+          "text": "Passe-bas devant le téléphone et devant le modem"
+        },
+        {
+          "id": "c",
+          "text": "Passe-haut devant le téléphone et devant le modem"
+        },
+        {
+          "id": "d",
+          "text": "Passe-bas devant le téléphone, passe-haut devant le modem"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le téléphone ne doit recevoir que les basses fréquences : on place devant lui un passe-bas. Le modem ne doit recevoir que les hautes fréquences : on place devant lui un passe-haut ✓. Inverser les deux enverrait les données au téléphone et la voix au modem, et utiliser le même type de filtre aux deux endroits laisserait passer la mauvaise bande dans l'un des appareils.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À la fréquence de coupure, quels sont les déphasages Δφ = φ_S − φ_E d'un passe-bas RC, d'un passe-haut CR et d'un passe-bas actif inverseur (R₂ en entrée, R₁ en rétroaction) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "RC : −45° ; CR : −45° ; actif : +135°"
+        },
+        {
+          "id": "b",
+          "text": "RC : −45° ; CR : +45° ; actif : +45°"
+        },
+        {
+          "id": "c",
+          "text": "RC : −45° ; CR : +45° ; actif : +135°"
+        },
+        {
+          "id": "d",
+          "text": "RC : +45° ; CR : −45° ; actif : +135°"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour le RC, tg Δφ = −N/N_h = −1 donne −45° ; pour le CR, tg Δφ = N_b/N = +1 donne +45° ; pour le passe-bas actif, Δφ = 180° − arctan(N/N_h) = 180° − 45° = +135° ✓. Les trois autres réponses inversent le signe du RC ou du CR, ou prennent l'angle θ = 45° au lieu de 135° pour le montage actif, dont la sortie est en opposition de phase aux basses fréquences.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un passe-bas actif inverseur a R₂ = 600 Ω, R₁ = 300 Ω et C = 0,22 µF. Calculer le déphasage Δφ = φ_S − φ_E de sa tension de sortie par rapport à sa tension d'entrée pour N = 4,8 kHz, en degrés.",
+      "answerKey": {
+        "value": 117,
+        "tolerance": 1,
+        "unit": "°"
+      },
+      "explanation": "N_h = 1/(2πR₁C) = 1/(2π × 300 × 0,22·10⁻⁶) ≈ 2410 Hz, donc N/N_h = 4800/2410 ≈ 1,99. Pour le passe-bas actif, Δφ = 180° − arctan(N/N_h) = 180° − 63,3° ≈ 117° ✓. La valeur 63° oublie le signe moins de l'entrée inverseuse, et la valeur −63° suppose un retard comme pour le RC : ici la sortie est en avance, avec 90° < Δφ < 180°.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un filtre passif ne contient que des composants passifs : sa transmittance reste inférieure ou égale à 1"
+        },
+        {
+          "id": "b",
+          "text": "Un filtre actif amplifie toujours le signal d'entrée"
+        },
+        {
+          "id": "c",
+          "text": "Un passe-bas actif de T₀ = 10 alimenté sous ± 15 V transmet sans écrêtage un signal d'amplitude 2,0 V aux très basses fréquences"
+        },
+        {
+          "id": "d",
+          "text": "Pour R₁ = 1,0 kΩ et R₂ = 4,0 kΩ, un passe-bas actif a un gain maximal G₀ ≈ −12 dB"
+        },
+        {
+          "id": "e",
+          "text": "Un passe-bande RLC série est un filtre actif car il contient une bobine"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Un filtre passif n'a que des composants passifs, donc T ≤ 1 et G ≤ 0 ✓. Avec T₀ = 10, un signal de 2,0 V demanderait 20 V en sortie, plus que l'alimentation de ± 15 V : l'A.O. sature et écrête, donc l'affirmation est fausse. Pour le passe-bas actif, G₀ = 20 log(R₁/R₂) = 20 log 0,25 ≈ −12 dB ✓ : actif ne veut pas dire amplificateur, car le gain dépend de R₁/R₂. Le passe-bande RLC est passif : il ne contient ni A.O. ni source d'énergie, et la bobine n'est pas un composant actif.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre passe-bande RLC série a pour fréquence propre N₀ = 800 Hz, pour facteur de qualité Q = 8,0 et pour transmittance maximale T₀ = 0,60. Calculer sa transmittance T pour N = 900 Hz.",
+      "answerKey": {
+        "value": 0.28,
+        "tolerance": 0.01
+      },
+      "explanation": "On applique T = T₀/√(1 + Q²(N/N₀ − N₀/N)²). Ici N/N₀ − N₀/N = 1,125 − 0,889 = 0,236, donc Q²(…)² = 64 × 0,0557 = 3,57 et T = 0,60/√(1 + 3,57) = 0,60/2,14 ≈ 0,28 ✓. Oublier T₀ donnerait 0,47 ; remplacer N/N₀ − N₀/N par N/N₀ − 1 donnerait 0,42, valeur qui ne tient pas compte du terme N₀/N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un filtre CR a un résistor R = 10 kΩ et un condensateur de capacité C réglable. On veut qu'il transmette à la fois un signal de fréquence 1 kHz et un signal de fréquence 2 kHz. Quelles valeurs de C conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C ≥ 15,9 nF"
+        },
+        {
+          "id": "b",
+          "text": "C ≥ 7,96 nF"
+        },
+        {
+          "id": "c",
+          "text": "C ≤ 15,9 nF"
+        },
+        {
+          "id": "d",
+          "text": "C ≤ 7,96 nF"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le CR transmet un signal de fréquence N si N ≥ N_b = 1/(2πRC). Pour transmettre le signal de 1 kHz, le plus lent, il faut N_b ≤ 1 kHz, soit C ≥ 1/(2πR × 1000) = 1/(2π × 10⁴ × 10³) = 15,9 nF ✓ ; le signal de 2 kHz passe alors aussi. La condition C ≥ 7,96 nF ne garantit que le passage du signal de 2 kHz, et les inégalités avec ≤ inversent le sens : une capacité plus petite augmente N_b et ferme le filtre aux basses fréquences.",
+      "difficulty": 3
+    }
+  ]
+}

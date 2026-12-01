@@ -1,0 +1,99 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du front d'onde",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une corde très longue est excitée en S par un vibreur de pulsation 120π rad/s ; l'onde, non amortie, se propage à 18 m/s. Une fois l'onde arrivée, le point M situé à x = 0,525 m de S vibre selon yM(t) = 5,0 × 10⁻³ sin(120πt + 3π/4), avec t en secondes. Quelle est l'équation horaire de la source S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0 × 10⁻³ sin(120πt − 3π/4)"
+        },
+        {
+          "id": "b",
+          "text": "5,0 × 10⁻³ sin(120πt + π/2)"
+        },
+        {
+          "id": "c",
+          "text": "5,0 × 10⁻³ sin(120πt + π/4)"
+        },
+        {
+          "id": "d",
+          "text": "5,0 × 10⁻³ sin(120πt + 3π/4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N = 60 Hz, donc λ = v/N = 18/60 = 0,30 m et x/λ = 1,75. Comme φM = φS − 2πx/λ, la source a la phase φS = φM + 2πx/λ = 3π/4 + 3,5π = 4,25π, soit π/4 modulo 2π : yS = 5,0 × 10⁻³ sin(120πt + π/4) ✓. Retrancher 3,5π au lieu de l'ajouter donne −3π/4 : c'est la phase d'un point plus loin encore, pas celle de la source. Oublier le facteur 2 (ajouter πx/λ) donne π/2. Recopier 3π/4, c'est oublier que M est en retard sur S.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur la surface de l'eau d'une cuve à ondes, une pointe impose à un point O l'élongation yO(t) = 2,0 × 10⁻³ sin(100πt), avec t en secondes. La plus petite distance entre deux points de la surface, sur un même rayon, qui vibrent en quadrature est 1,5 mm. Calculer la célérité de l'onde, en m/s.",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.005,
+        "unit": "m/s"
+      },
+      "explanation": "La pulsation 100π rad/s donne N = 50 Hz. Deux points en quadrature sont distants d'un multiple impair de λ/4, la plus petite distance étant λ/4 : λ = 4 × 1,5 = 6,0 mm. Alors v = λ·N = 6,0 × 10⁻³ × 50 = 0,3 m/s ✓. Prendre 1,5 mm pour λ donnerait 0,075 m/s, et pour λ/2 donnerait 0,15 m/s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une cuve à ondes, un vibreur de fréquence 40 Hz crée des rides circulaires de célérité 0,32 m/s, sans amortissement. Les points A et B de la surface sont sur un même diamètre, de part et d'autre de la source S : SA = 10 mm et SB = 14 mm ; l'onde les a atteints tous les deux. Comment B vibre-t-il par rapport à A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En phase avec A, à un cycle près"
+        },
+        {
+          "id": "b",
+          "text": "En quadrature retard de phase"
+        },
+        {
+          "id": "c",
+          "text": "En quadrature avance de phase"
+        },
+        {
+          "id": "d",
+          "text": "En opposition de phase avec A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a λ = v/N = 0,32/40 = 8 mm. Seules comptent les distances à la source : SB − SA = 4 mm = λ/2, donc Δφ = −2π × 0,5 = −π et B vibre en opposition de phase avec A ✓. Prendre la distance AB = 24 mm = 3λ donnerait à tort « en phase », car A et B ne sont pas sur un même rayon : les rides sont circulaires autour de S.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fréquence N d'un vibreur est comprise entre 55 Hz et 65 Hz. Éclairée par un stroboscope de fréquence Ne = 20 Hz, la corde qu'il excite paraît immobile. La célérité de l'onde est 9,0 m/s. Calculer la longueur d'onde, en cm.",
+      "answerKey": {
+        "value": 15,
+        "unit": "cm"
+      },
+      "explanation": "L'immobilité apparente se produit pour Ne = N/k, donc N = k × 20 Hz : 20, 40, 60, 80 Hz… Seule la valeur 60 Hz (k = 3) est comprise entre 55 Hz et 65 Hz. Alors λ = v/N = 9,0/60 = 0,15 m = 15 cm ✓. Prendre N = Ne = 20 Hz donnerait λ = 45 cm, ce qui oublie que Te peut valoir plusieurs périodes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une corde de longueur ℓ = 1,00 m est excitée en S par un vibreur ; la longueur d'onde est 24 cm et l'extrémité opposée absorbe l'onde. Quand l'onde a parcouru toute la corde, combien de points de la corde vibrent en quadrature de phase avec la source, que ce soit en avance ou en retard ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "points"
+      },
+      "explanation": "Quadrature retard : x = (4k + 1)λ/4 = 6 ; 30 ; 54 ; 78 cm. Quadrature avance : x = (4k + 3)λ/4 = 18 ; 42 ; 66 ; 90 cm. Les deux familles réunies forment x = (2k + 1)λ/4, multiples impairs de 6 cm, et 102 cm dépasse ℓ : 8 points ✓. Ne compter qu'une famille donne 4 ; garder 102 cm donne 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une source démarre à t = 0 en montant sur une corde très longue : yS(t) = a sin ωt, avec N = 30 Hz. La célérité de l'onde non amortie est 4,5 m/s. À l'instant t = 0,21 s, combien d'oscillations complètes le point M, situé à 0,60 m de S, a-t-il effectuées ?",
+      "answerKey": {
+        "value": 2,
+        "unit": "oscillations"
+      },
+      "explanation": "L'onde atteint M à θ = x/v = 0,60/4,5 ≈ 0,133 s ; avant, M est au repos. À t = 0,21 s, M vibre depuis t − θ ≈ 0,077 s, soit (t − θ)·N = 0,077 × 30 = 2,3 périodes : 2 oscillations complètes ✓. Compter t·N = 6,3 donne les oscillations de la source, pas celles de M ; arrondir 2,3 à 3 compte une oscillation inachevée.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -77,3 +77,12 @@ chapitre frère, doutes.
   calculées »), et une notion n'y apparaît pas avant d'être définie.
 - Distracteurs : jamais absurdes ni hors de ce qu'on peut lire sur la figure ; l'explication ne cite jamais
   une option par sa lettre.
+
+## Leçons des audits de la tranche 2 (ch.04-06)
+
+- Le défaut le plus fréquent (6 MAJOR au ch.04) : une question qui **refait la tâche d'une question d'un chapitre
+  frère avec d'autres nombres** (même grandeur demandée à partir des mêmes données). Avant de rendre, compare
+  chaque question à TOUTES celles des chapitres frères (quiz + 4 exercices), pas seulement à leur cours.
+- Un chapitre repris d'un frère reprend aussi ses **erreurs de figure** : recalcule chaque SVG que tu copies
+  (le zéro des courbes de « Trois régimes » était décalé dans les frères publiés).
+- Le cours ne calcule jamais avec une grandeur que le chapitre déclare ⛔ (ch.04 : calculs avec q).
