@@ -67,13 +67,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans un circuit LC non amorti, la tension u_C aux bornes du condensateur a pour amplitude U_m = 12 V. À un instant où l'énergie électrique du condensateur est égale à l'énergie magnétique de la bobine, quelle est la valeur absolue de u_C, en V ?",
+      "prompt": "Dans un circuit LC non amorti, la tension u_C aux bornes du condensateur a pour amplitude U_m = 12 V. À un instant où l'énergie magnétique de la bobine vaut 8 fois l'énergie électrique du condensateur, quelle est la valeur absolue de u_C, en V ?",
       "answerKey": {
-        "value": 8.49,
+        "value": 4.0,
         "tolerance": 0.05,
         "unit": "V"
       },
-      "explanation": "Si E_C = E_L, chacune vaut la moitié de l'énergie totale : ½·C·u_C² = ½ × ½·C·U_m², donc u_C² = U_m²/2 et |u_C| = U_m/√2 = 12/1,414 ≈ 8,49 V ✓ (la valeur U_m/2 = 6,0 V correspondrait à E_C = E/4, c'est-à-dire à E_L = 3E/4).",
+      "explanation": "E_C + E_L = E et E_L = 8·E_C donnent E_C = E/9 : ½·C·u_C² = (1/9) × ½·C·U_m², donc |u_C| = U_m/3 = 12/3 = 4 V ✓ (U_m/√8 ≈ 4,24 V prendrait E_C = E/8 en oubliant que E = E_C + E_L ; U_m/√2 ≈ 8,49 V est la valeur où E_C = E_L).",
       "difficulty": 3
     },
     {
@@ -119,7 +119,7 @@
           "e"
         ]
       },
-      "explanation": "Aux extrema de u_C, i = 0 : dE/dt = −R·i² = 0, la courbe de E a une tangente horizontale (a) ✓. Quand q = 0, E_C = 0 et E = E_L, toute l'énergie est magnétique (c) ✓. Comme E est strictement positive tant que les oscillations durent, elle ne peut pas être nulle avec E_C et E_L simultanément : (e) est juste ✓. La pseudo-période T est légèrement supérieure à T₀, non inférieure. dE/dt = −R·i² est négative ou nulle, elle ne change jamais de signe : l'énergie ne remonte jamais.",
+      "explanation": "Aux extrema de u_C, i = 0 : dE/dt = −R·i² = 0, la courbe de E a une tangente horizontale ✓. Quand q = 0, E_C = 0 et E = E_L, toute l'énergie est magnétique ✓. Comme E est strictement positive tant que les oscillations durent, elle ne peut pas être nulle avec E_C et E_L simultanément : E_C et E_L ne sont jamais nulles en même temps ✓. La pseudo-période T est légèrement supérieure à T₀, non inférieure. dE/dt = −R·i² est négative ou nulle, elle ne change jamais de signe : l'énergie ne remonte jamais.",
       "difficulty": 3
     }
   ]

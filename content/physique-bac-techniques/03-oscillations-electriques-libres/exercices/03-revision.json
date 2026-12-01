@@ -68,13 +68,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Sur l'enregistrement de u_C d'un circuit RLC libre, les maxima successifs sont numérotés 1, 2, 3… à partir du 1ᵉʳ maximum, situé à t = 0. La pseudo-période est T = 4,4 ms. À quelle date, en ms, a lieu le 7ᵉ maximum ?",
+      "prompt": "Sur l'enregistrement de u_C d'un circuit RLC libre, le 1ᵉʳ maximum est situé à t = 0 et la pseudo-période est T = 4,4 ms. À quelle date, en ms, a lieu le 5ᵉ minimum ?",
       "answerKey": {
-        "value": 26.4,
+        "value": 19.8,
         "tolerance": 0.1,
         "unit": "ms"
       },
-      "explanation": "Le 1ᵉʳ maximum est à t = 0 ; chaque maximum suivant arrive une pseudo-période plus tard, donc le 7ᵉ maximum est à t = 6 × T = 6 × 4,4 = 26,4 ms ✓ (le compter à 7T = 30,8 ms revient à oublier que le 1ᵉʳ est à l'origine).",
+      "explanation": "Le 1ᵉʳ minimum suit le 1ᵉʳ maximum de T/2 ; chaque minimum suivant arrive une pseudo-période plus tard : t = T/2 + 4T = 4,5 × 4,4 = 19,8 ms ✓ (5T = 22 ms oublierait le décalage d'une demi-période).",
       "difficulty": 2
     },
     {
@@ -119,7 +119,7 @@
         },
         {
           "id": "d",
-          "text": "Diviser par L : d²q/dt² + (R/L)·dq/dt + q/(LC) = 0"
+          "text": "Remplacer q par C·u_C : L·C·d²u_C/dt² + R·C·du_C/dt + u_C = 0"
         },
         {
           "id": "e",
@@ -135,7 +135,7 @@
           "d"
         ]
       },
-      "explanation": "On part de la loi des mailles, sans générateur. On remplace ensuite chaque tension par son expression, ce qui fait apparaître q/C, r·i + L·di/dt et R₀·i. On regroupe les résistances en R = R₀ + r, puis on remplace i par dq/dt (di/dt devient d²q/dt²) : l'équation est alors écrite en q. Il reste à diviser par L pour obtenir la forme normalisée, où R/L et 1/(LC) apparaissent.",
+      "explanation": "On part de la loi des mailles, sans générateur. On remplace ensuite chaque tension par son expression, ce qui fait apparaître q/C, r·i + L·di/dt et R₀·i. On regroupe les résistances en R = R₀ + r, puis on remplace i par dq/dt (di/dt devient d²q/dt²) : l'équation est alors écrite en q. Il reste à remplacer q par C·u_C pour obtenir l'équation en u_C, qui a la même forme que celle de q.",
       "difficulty": 2
     },
     {
