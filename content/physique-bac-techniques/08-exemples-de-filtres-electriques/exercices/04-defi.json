@@ -1,0 +1,165 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'architecte des filtres",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un passe-bande RLC série a L = 0,50 H, C = 10 µF et une résistance totale R_t = 50 Ω (la bobine est supposée idéale). On veut doubler la largeur ΔN de sa bande passante sans modifier sa fréquence propre N₀, en changeant un seul composant. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer R par 100 Ω"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer L par 0,25 H"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer C par 20 µF"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer C par 5,0 µF"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a ΔN = R_t/(2πL) et N₀ = 1/(2π√(LC)). Remplacer R par 100 Ω double R_t, donc ΔN, sans toucher à N₀ ✓ : ici N₀ ≈ 71 Hz et ΔN passe de 16 Hz à 32 Hz. Remplacer L par 0,25 H double aussi ΔN, mais N₀ est alors multipliée par √2 ; changer C ne modifie pas ΔN et déplace N₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit RLC série comprend une bobine de résistance négligeable, un condensateur de capacité C inconnue et un résistor ; il est alimenté par une tension sinusoïdale de valeur efficace U = 5,0 V et de fréquence réglable, et la tension de sortie est prise aux bornes du résistor. L'intensité efficace passe par un maximum I₀ = 20 mA ; elle vaut 14 mA, soit I₀/√2, pour deux fréquences : 900 Hz et 2500 Hz. Quelle est la capacité C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "163 nF"
+        },
+        {
+          "id": "b",
+          "text": "352 nF"
+        },
+        {
+          "id": "c",
+          "text": "453 nF"
+        },
+        {
+          "id": "d",
+          "text": "1,26 µF"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À la résonance, R = U/I₀ = 5,0/0,020 = 250 Ω. Les fréquences 900 Hz et 2500 Hz sont les coupures N_b et N_h, donc ΔN = 1600 Hz et L = R/(2πΔN) = 250/(2π × 1600) ≈ 24,9 mH. La fréquence propre vérifie N₀ = √(N_b N_h) = √(900 × 2500) = 1500 Hz, d'où C = 1/(4π²N₀²L) = 1/(4π² × 1500² × 0,0249) ≈ 453 nF ✓. Prendre pour N₀ la moyenne (1700 Hz) donnerait 352 nF, et N₀ = 2500 Hz ou 900 Hz donnerait 163 nF ou 1,26 µF : ces valeurs placeraient la résonance sur une coupure.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un passe-bande RLC série a une bobine d'inductance L = 0,10 H et de résistance r = 15 Ω, et un condensateur de capacité C = 0,10 µF ; sa sortie est prise aux bornes d'un résistor R inconnu. La courbe T = f(N) est donnée ci-dessous. Quelle est la largeur ΔN de sa bande passante ?\n<svg viewBox=\"0 0 350 235\"><title>Transmittance T = f(N) d'un passe-bande RLC série dont on lit le maximum : T₀ = 0,80 pour N voisine de 1590 Hz</title><line x1=\"46\" y1=\"18\" x2=\"46\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1400</text><line x1=\"81.5\" y1=\"18\" x2=\"81.5\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"81.5\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1450</text><line x1=\"117\" y1=\"18\" x2=\"117\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"117\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1500</text><line x1=\"152.5\" y1=\"18\" x2=\"152.5\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"152.5\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1550</text><line x1=\"188\" y1=\"18\" x2=\"188\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"188\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1600</text><line x1=\"223.5\" y1=\"18\" x2=\"223.5\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"223.5\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1650</text><line x1=\"259\" y1=\"18\" x2=\"259\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"259\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1700</text><line x1=\"294.5\" y1=\"18\" x2=\"294.5\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"294.5\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1750</text><line x1=\"330\" y1=\"18\" x2=\"330\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"330\" y=\"204\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1800</text><line x1=\"46\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"41\" y=\"193.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,0</text><line x1=\"46\" y1=\"155.6\" x2=\"330\" y2=\"155.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"41\" y=\"159.1\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,2</text><line x1=\"46\" y1=\"121.2\" x2=\"330\" y2=\"121.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"41\" y=\"124.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,4</text><line x1=\"46\" y1=\"86.8\" x2=\"330\" y2=\"86.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"41\" y=\"90.3\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,6</text><line x1=\"46\" y1=\"52.4\" x2=\"330\" y2=\"52.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"41\" y=\"55.9\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,8</text><line x1=\"46\" y1=\"18\" x2=\"330\" y2=\"18\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"41\" y=\"21.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,0</text><line x1=\"46\" y1=\"190\" x2=\"334\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"192\" x2=\"46\" y2=\"14\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"332\" y=\"217\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N (Hz)</text><text x=\"48\" y=\"11\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><polyline points=\"46,151.5 47.4,151.1 48.8,150.7 50.3,150.3 51.7,149.8 53.1,149.4 54.5,149 55.9,148.5 57.4,148 58.8,147.6 60.2,147.1 61.6,146.6 63,146.1 64.5,145.6 65.9,145.1 67.3,144.6 68.7,144 70.1,143.5 71.6,142.9 73,142.4 74.4,141.8 75.8,141.2 77.2,140.6 78.7,140 80.1,139.3 81.5,138.7 82.9,138 84.3,137.3 85.8,136.6 87.2,135.9 88.6,135.2 90,134.5 91.4,133.7 92.9,132.9 94.3,132.1 95.7,131.3 97.1,130.5 98.5,129.6 100,128.8 101.4,127.9 102.8,126.9 104.2,126 105.6,125 107.1,124.1 108.5,123 109.9,122 111.3,120.9 112.7,119.9 114.2,118.7 115.6,117.6 117,116.4 118.4,115.2 119.8,114 121.3,112.8 122.7,111.5 124.1,110.1 125.5,108.8 126.9,107.4 128.4,106 129.8,104.6 131.2,103.1 132.6,101.6 134,100 135.5,98.4 136.9,96.8 138.3,95.2 139.7,93.5 141.1,91.8 142.6,90.1 144,88.4 145.4,86.6 146.8,84.8 148.2,83 149.7,81.2 151.1,79.4 152.5,77.6 153.9,75.7 155.3,73.9 156.8,72.1 158.2,70.4 159.6,68.6 161,66.9 162.4,65.3 163.9,63.7 165.3,62.1 166.7,60.7 168.1,59.3 169.5,58 171,56.9 172.4,55.8 173.8,54.9 175.2,54.1 176.6,53.5 178.1,53 179.5,52.6 180.9,52.4 182.3,52.4 183.7,52.5 185.2,52.8 186.6,53.2 188,53.8 189.4,54.4 190.8,55.3 192.3,56.2 193.7,57.3 195.1,58.5 196.5,59.7 197.9,61.1 199.4,62.5 200.8,64 202.2,65.6 203.6,67.2 205,68.8 206.5,70.5 207.9,72.2 209.3,73.9 210.7,75.7 212.1,77.4 213.6,79.1 215,80.8 216.4,82.5 217.8,84.2 219.2,85.9 220.7,87.6 222.1,89.2 223.5,90.8 224.9,92.4 226.3,94 227.8,95.5 229.2,97 230.6,98.5 232,100 233.4,101.4 234.9,102.8 236.3,104.1 237.7,105.4 239.1,106.7 240.5,108 242,109.2 243.4,110.4 244.8,111.6 246.2,112.8 247.6,113.9 249.1,115 250.5,116.1 251.9,117.1 253.3,118.1 254.7,119.1 256.2,120.1 257.6,121.1 259,122 260.4,122.9 261.8,123.8 263.3,124.7 264.7,125.5 266.1,126.3 267.5,127.1 268.9,127.9 270.4,128.7 271.8,129.5 273.2,130.2 274.6,130.9 276,131.6 277.5,132.3 278.9,133 280.3,133.6 281.7,134.3 283.1,134.9 284.6,135.5 286,136.1 287.4,136.7 288.8,137.3 290.2,137.9 291.7,138.4 293.1,139 294.5,139.5 295.9,140 297.3,140.5 298.8,141 300.2,141.5 301.6,142 303,142.5 304.4,142.9 305.9,143.4 307.3,143.9 308.7,144.3 310.1,144.7 311.5,145.1 313,145.6 314.4,146 315.8,146.4 317.2,146.8 318.6,147.1 320.1,147.5 321.5,147.9 322.9,148.3 324.3,148.6 325.7,149 327.2,149.3 328.6,149.7 330,150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "13 Hz"
+        },
+        {
+          "id": "b",
+          "text": "95 Hz"
+        },
+        {
+          "id": "c",
+          "text": "119 Hz"
+        },
+        {
+          "id": "d",
+          "text": "239 Hz"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La courbe donne T₀ = 0,80 = R/(R + r), donc R = 4r = 60 Ω et R_t = R + r = 75 Ω. Alors ΔN = R_t/(2πL) = 75/(2π × 0,10) ≈ 119 Hz ✓ (soit N₀/Q avec N₀ ≈ 1590 Hz et Q ≈ 13,3). La valeur 95 Hz oublie la résistance r de la bobine (60/(2πL)), 239 Hz double le résultat, et 13 Hz confond ΔN avec Q.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La figure est la construction de Fresnel d'un passe-bas actif : OA représente −u_E (de phase φ_E + π), OA₁ représente (R₂/R₁)·u_S (de phase φ_S) et A₁A représente R₂C·du_S/dt. Quel est le déphasage Δφ = φ_S − φ_E à la fréquence correspondante ?\n<svg viewBox=\"0 0 380 150\"><title>Construction de Fresnel d'un passe-bas actif : OA = 5,0 cm représente −u_E, OA₁ = 4,0 cm représente (R₂/R₁)·u_S et A₁A = 3,0 cm représente R₂C·du_S/dt</title><line x1=\"100\" y1=\"34\" x2=\"229\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"229,34 220,38 220,29.9\" fill=\"#dc2626\"/><line x1=\"100\" y1=\"34\" x2=\"183.2\" y2=\"96.4\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"183.2,96.4 173.6,94.2 178.4,87.8\" fill=\"#2563eb\"/><line x1=\"183.2\" y1=\"96.4\" x2=\"230\" y2=\"34\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><polygon points=\"230,34 227.8,43.6 221.4,38.8\" fill=\"#0f6e56\"/><polyline points=\"176,91 181.4,83.8 188.6,89.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"M 138 34 A 38 38 0 0 1 130.4 56.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><text x=\"144\" y=\"52\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ</text><text x=\"92\" y=\"38\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"238\" y=\"38\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"179.2\" y=\"111.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₁</text><text x=\"165\" y=\"26\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">OA = 5,0 cm</text><text x=\"135.6\" y=\"77.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">OA₁ = 4,0 cm</text><text x=\"215.6\" y=\"73.2\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₁A = 3,0 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "37°"
+        },
+        {
+          "id": "b",
+          "text": "53°"
+        },
+        {
+          "id": "c",
+          "text": "127°"
+        },
+        {
+          "id": "d",
+          "text": "143°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'angle θ entre OA₁ (phase φ_S) et OA (phase φ_E + π) vérifie tg θ = A₁A/OA₁ = 3,0/4,0, donc θ ≈ 36,9°. Comme φ_E + π = φ_S + θ, Δφ = π − θ = 180° − 36,9° ≈ 143° ✓ : la sortie est en avance, avec 90° < Δφ < 180°. La valeur 37° est l'angle θ lui-même, 53° est arctan(4/3) avec les côtés échangés, et 127° vaut 180° − 53°.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un filtre passe-bande RLC série a L = 0,10 H, C = 0,40 µF et une résistance totale R_t = 50 Ω, sa sortie étant prise aux bornes du résistor. Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa fréquence propre vaut N₀ ≈ 796 Hz"
+        },
+        {
+          "id": "b",
+          "text": "Son facteur de qualité vaut Q = 10"
+        },
+        {
+          "id": "c",
+          "text": "Si l'on double C sans toucher à L ni à R_t, ΔN est divisée par 2"
+        },
+        {
+          "id": "d",
+          "text": "Si l'on double R_t, ΔN est doublée et N₀ ne change pas"
+        },
+        {
+          "id": "e",
+          "text": "Le filtre n'est pas sélectif"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π√(0,10 × 0,40·10⁻⁶)) ≈ 796 Hz ✓ ; Q = 2πN₀L/R_t = 2π × 796 × 0,10/50 ≈ 10 ✓ ; ΔN = N₀/Q ≈ 80 Hz = R_t/(2πL) : doubler R_t double ΔN et ne touche pas N₀ ✓. Doubler C ne change pas ΔN = R_t/(2πL) (il déplace seulement N₀) et, avec Q ≈ 10 ≫ 1, le filtre est sélectif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un filtre passe-bande RLC série a pour fréquence propre N₀ = 1,00 kHz et pour facteur de qualité Q = 1,0. Quelle est sa bande passante [N_b ; N_h] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1000 ; 2000] Hz"
+        },
+        {
+          "id": "b",
+          "text": "[618 ; 1618] Hz"
+        },
+        {
+          "id": "c",
+          "text": "[500 ; 1500] Hz"
+        },
+        {
+          "id": "d",
+          "text": "[382 ; 1382] Hz"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec Q = 1, N_b = (N₀/2Q)(−1 + √5) = 500 × 1,236 ≈ 618 Hz et N_h = 500 × (1 + √5) ≈ 1618 Hz ✓. On vérifie N_b × N_h = N₀² (618 × 1618 ≈ 10⁶) et ΔN = N₀/Q = 1000 Hz. L'intervalle [500 ; 1500] Hz est centré sur N₀, ce qui n'est vrai que pour Q ≫ 1 ; [382 ; 1382] Hz et [1000 ; 2000] Hz ont bien la largeur ΔN = 1000 Hz, mais leur moyenne géométrique n'est pas N₀.",
+      "difficulty": 3
+    }
+  ]
+}

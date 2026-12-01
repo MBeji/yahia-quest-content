@@ -162,7 +162,7 @@ Dans le dernier montage (R₂ = 180 Ω), on double R₁ (636 Ω) et on double au
 
 ---
 
-G₀ ne dépend pas de C : elle reste celle de R₁ = 636 Ω, soit 11 dB. N_h dépend de R₁C : ce produit est multiplié par 4, donc N_h est divisée par 4, soit environ 266 Hz (1060 Hz divisés par 4).
+G₀ ne dépend pas de C : elle reste celle de R₁ = 636 Ω, soit 11 dB. N_h dépend de R₁C : ce produit est multiplié par 4, donc N_h est divisée par 4, soit environ 265 Hz (1060 Hz divisés par 4).
 :::
 
 ::: retenir
