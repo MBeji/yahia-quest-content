@@ -1,0 +1,154 @@
+{
+  "title": "⭐ Exercice : Les premiers réflexes de la bobine",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "On éloigne le pôle sud d'un aimant d'une face d'une bobine fermée. Comment se comparent le champ induit b⃗ et le champ inducteur B⃗ dans la bobine, et que ressentent la bobine et l'aimant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b⃗ a le même sens que B⃗ : la bobine et l'aimant s'attirent"
+        },
+        {
+          "id": "b",
+          "text": "b⃗ est opposé à B⃗ : la bobine et l'aimant se repoussent"
+        },
+        {
+          "id": "c",
+          "text": "b⃗ est opposé à B⃗ : la bobine et l'aimant s'attirent"
+        },
+        {
+          "id": "d",
+          "text": "b⃗ a le même sens que B⃗ : la bobine et l'aimant se repoussent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Éloigner l'aimant fait diminuer ‖B⃗‖. La bobine s'oppose à cette diminution : b⃗ a le même sens que B⃗ ✓. Le champ induit sort alors par la face en regard de l'aimant, qui est une face nord ; face nord contre pôle sud : attraction, qui retient l'aimant. Un champ b⃗ opposé à B⃗ correspond à une augmentation de ‖B⃗‖, donc à une approche, avec répulsion.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À quelle unité équivaut le quotient H/Ω de l'inductance par une résistance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le hertz (Hz)"
+        },
+        {
+          "id": "b",
+          "text": "L'ohm-seconde (Ω·s)"
+        },
+        {
+          "id": "c",
+          "text": "La seconde (s)"
+        },
+        {
+          "id": "d",
+          "text": "L'ampère par volt (A/V)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le henry s'exprime en ohm-seconde : H = Ω·s (des ohms par des secondes donnent des henrys). Donc H/Ω = s ✓, ce qui justifie que τ = L/R soit une durée. Le hertz est l'inverse d'une seconde, soit le quotient R/L. L'ohm-seconde est l'unité du henry lui-même. L'ampère par volt est l'inverse d'un ohm.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le courant qui traverse une bobine (L, r) circule de B vers A ; son intensité i, comptée positivement, croît au cours du temps. Quelle expression donne la tension u_AB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u_AB = L di/dt + r i"
+        },
+        {
+          "id": "b",
+          "text": "u_AB = −L di/dt + r i"
+        },
+        {
+          "id": "c",
+          "text": "u_AB = L di/dt − r i"
+        },
+        {
+          "id": "d",
+          "text": "u_AB = −L di/dt − r i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La formule u = L di/dt + r i vaut pour la tension prise dans le sens du courant : ici c'est u_BA = L di/dt + r i, donc u_AB = −u_BA = −L di/dt − r i ✓ (négative, puisque i croît). Garder L di/dt + r i ignore le sens du courant. Les deux autres expressions ne changent le signe que d'un seul terme, alors que l'inversion d'orientation change le signe des deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur l'enregistrement d'un dipôle RL (E = 6,0 V, bobine L et r = 10 Ω, résistor R₀ = 200 Ω), vers quelle valeur tend la tension u_AB de la bobine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 V"
+        },
+        {
+          "id": "b",
+          "text": "0,29 V"
+        },
+        {
+          "id": "c",
+          "text": "5,71 V"
+        },
+        {
+          "id": "d",
+          "text": "6,00 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En régime permanent, di/dt = 0 : la bobine se comporte comme son résistor r. Le courant vaut I₀ = E/(R₀ + r) = 6,0 / 210 ≈ 0,0286 A, donc u_AB = r I₀ ≈ 10 × 0,0286 ≈ 0,29 V ✓. 0 V suppose r = 0, ce qui n'est pas le cas. 5,71 V est la tension du résistor R₀ I₀. 6,00 V est la tension de la bobine à t = 0, pas en régime permanent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est l'origine de l'échauffement des aliments posés dans une casserole sur une plaque de cuisson à induction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La plaque devient très chaude et transmet sa chaleur à la casserole par contact"
+        },
+        {
+          "id": "b",
+          "text": "Le champ magnétique chauffe directement les aliments, sans passer par la casserole"
+        },
+        {
+          "id": "c",
+          "text": "La bobine de la plaque, parcourue par un courant continu, chauffe la casserole"
+        },
+        {
+          "id": "d",
+          "text": "Des courants induits dans le fond de la casserole la chauffent par effet Joule"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La bobine placée sous la plaque, parcourue par un courant variable, crée un champ magnétique variable. Dans le fond métallique de la casserole, ce champ variable induit des courants qui dissipent de la chaleur par effet Joule ✓, transmise ensuite aux aliments. La plaque reste froide ou à peine tiède. Un courant continu créerait un champ constant, donc aucun courant induit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un dipôle RL dont la résistance totale R = 210 Ω reste constante, on remplace une bobine d'inductance L₂ = 0,13 H par une bobine L₄ = 0,20 H. Par quel facteur est multipliée la durée nécessaire pour que le courant atteigne une même fraction de I₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 0,42"
+        },
+        {
+          "id": "b",
+          "text": "Environ 0,65"
+        },
+        {
+          "id": "c",
+          "text": "Environ 1,5"
+        },
+        {
+          "id": "d",
+          "text": "Environ 2,4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La durée est proportionnelle à τ = L/R, donc proportionnelle à L quand R est fixe : le facteur vaut 0,20 / 0,13 ≈ 1,5 ✓. 0,65 est le rapport inverse 0,13 / 0,20. 2,4 est le carré du bon rapport (1,54² ≈ 2,4). 0,42 est l'inverse de ce carré.",
+      "difficulty": 2
+    }
+  ]
+}

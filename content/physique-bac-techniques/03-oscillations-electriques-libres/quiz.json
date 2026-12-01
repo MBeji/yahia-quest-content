@@ -1,0 +1,294 @@
+{
+  "title": "Test de compréhension ⭐ : Oscillations électriques libres",
+  "questions": [
+    {
+      "prompt": "Un condensateur chargé est fermé, à t = 0, sur une bobine en série avec un résistor ; aucun générateur ne figure dans le circuit. Pourquoi dit-on que les oscillations obtenues sont libres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur amplitude reste constante tant que le circuit reste fermé sur la bobine"
+        },
+        {
+          "id": "b",
+          "text": "Elles naissent d'elles-mêmes, sans apport extérieur d'énergie après la fermeture"
+        },
+        {
+          "id": "c",
+          "text": "Leur période est imposée par un générateur de fréquence réglable placé dans le circuit"
+        },
+        {
+          "id": "d",
+          "text": "Elles s'arrêtent dès que la tension du condensateur s'annule pour la première fois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après la fermeture, le circuit n'a aucun générateur : les oscillations naissent d'elles-mêmes, avec l'énergie emmagasinée au départ dans le condensateur ✓. Une amplitude constante exige R = 0, un cas idéal : des oscillations libres peuvent très bien être amorties. Une période imposée par un générateur caractérise des oscillations forcées, pas libres. La tension du condensateur s'annule sans que les oscillations cessent, car la bobine maintient le courant.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La voie Y₁ d'un oscilloscope à mémoire est branchée entre le point B, relié à l'armature du condensateur qui porte la charge q, et la masse M. À un instant, elle affiche u_BM = −3,0 V. Que peut-on affirmer à cet instant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La charge q de l'armature reliée à B est négative, puisque q = C·u_BM avec C > 0"
+        },
+        {
+          "id": "b",
+          "text": "La charge q de l'armature reliée à B est positive : une charge est toujours positive"
+        },
+        {
+          "id": "c",
+          "text": "La charge q est nulle : une tension négative indique un condensateur déchargé"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut rien dire de q sans connaître aussi l'intensité i à cet instant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La voie Y₁ visualise u_C = u_BM = q/C, image de la charge de l'armature reliée à B : une tension négative avec C > 0 donne q = C·u_BM < 0 ✓. Une charge peut être négative, son signe indique la polarité de l'armature. Un condensateur déchargé correspond à u_C = 0 et non à une tension négative. Le signe de q se lit directement sur u_C, sans connaître i.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque situation d'un circuit RLC libre au régime correspondant.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Résistance totale très faible mais non nulle"
+        },
+        {
+          "id": "l2",
+          "text": "Résistance totale très élevée"
+        },
+        {
+          "id": "l3",
+          "text": "Résistance totale nulle (cas idéal)"
+        },
+        {
+          "id": "l4",
+          "text": "Plus petite résistance totale qui supprime les oscillations"
+        },
+        {
+          "id": "r1",
+          "text": "Régime pseudopériodique : u_C change de signe en s'amortissant"
+        },
+        {
+          "id": "r2",
+          "text": "Régime apériodique : u_C revient à 0 sans osciller"
+        },
+        {
+          "id": "r3",
+          "text": "Régime périodique : u_C oscille sans s'amortir"
+        },
+        {
+          "id": "r4",
+          "text": "Régime critique : limite entre les deux premiers régimes"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Une résistance faible laisse plusieurs oscillations qui s'amortissent : régime pseudopériodique. Une résistance très élevée supprime les oscillations, u_C revient à 0 sans changer de signe : régime apériodique. Sans résistance, l'amplitude ne décroît plus : régime périodique, idéal. La plus petite résistance qui supprime les oscillations marque la limite entre les deux premiers régimes : c'est le régime critique, que l'on nomme sans le chiffrer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans l'équation d²q/dt² + (R/L)·dq/dt + (1/LC)·q = 0 d'un circuit RLC série libre, quel terme est responsable de l'amortissement des oscillations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le terme (1/LC)·q, lié au condensateur et à la bobine"
+        },
+        {
+          "id": "b",
+          "text": "Le terme d²q/dt², lié à la bobine seule"
+        },
+        {
+          "id": "c",
+          "text": "Le second membre, nul puisqu'il n'y a pas de générateur"
+        },
+        {
+          "id": "d",
+          "text": "Le terme (R/L)·dq/dt, qui contient la résistance totale"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seul le terme (R/L)·dq/dt contient la résistance totale R, et c'est elle qui dissipe l'énergie : sans lui (R = 0), l'équation devient d²q/dt² + ω₀²·q = 0, celle d'oscillations non amorties ✓. Le terme (1/LC)·q fixe la pulsation propre ω₀ et non l'amortissement. Le terme d²q/dt² traduit l'inertie due à l'auto-induction. Le second membre est nul parce qu'il n'y a pas de générateur : il ne dit rien de l'amortissement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour qu'un circuit RLC en régime libre conserve son énergie totale au cours du temps, quelle condition faut-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La capacité du condensateur doit être très grande"
+        },
+        {
+          "id": "b",
+          "text": "La résistance totale R du circuit doit être nulle"
+        },
+        {
+          "id": "c",
+          "text": "Le condensateur doit être initialement déchargé"
+        },
+        {
+          "id": "d",
+          "text": "L'inductance de la bobine doit être très petite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'énergie totale vérifie dE/dt = −R·i² : elle ne se conserve que si R = 0 ✓. Une grande capacité ou une petite inductance modifient la période propre, pas la dissipation. Un condensateur initialement déchargé, sans courant dans la bobine, ne stocke aucune énergie : il n'y a alors rien à conserver et aucune oscillation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pourquoi utilise-t-on un oscilloscope à mémoire (ou une interface d'acquisition) pour visualiser la décharge d'un condensateur dans un dipôle RL ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le phénomène est bref et ne se produit qu'une fois, à la fermeture du circuit"
+        },
+        {
+          "id": "b",
+          "text": "Un oscilloscope ordinaire ne peut afficher qu'une tension sinusoïdale, or u_C est amortie"
+        },
+        {
+          "id": "c",
+          "text": "Seul un oscilloscope à mémoire peut afficher deux voies, u_C et u_R₀, en même temps"
+        },
+        {
+          "id": "d",
+          "text": "La mémoire permet de mesurer directement l'énergie perdue par effet Joule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La décharge dure quelques millisecondes et n'est pas répétée : sans mémoire, l'image disparaîtrait avant d'être lue ; avec une mémoire, on conserve l'enregistrement pour mesurer T, les amplitudes et les énergies ✓. Un oscilloscope ordinaire affiche toute tension répétée, sinusoïdale ou non : c'est le caractère unique du phénomène qui pose problème, pas sa forme. L'affichage de deux voies existe aussi sur un oscilloscope ordinaire bicourbe. L'énergie perdue se calcule à partir des amplitudes lues, l'oscilloscope ne la mesure pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un capteur d'humidité capacitif est monté avec une bobine pour former un circuit LC. Quand l'humidité de l'air augmente, la capacité C du capteur augmente. Que devient la fréquence propre N₀ du circuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente, car une capacité plus grande stocke plus d'énergie"
+        },
+        {
+          "id": "b",
+          "text": "Elle ne change pas, car N₀ ne dépend que de l'inductance"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue, car N₀ = 1/(2π√(LC)) décroît quand C croît"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par le même facteur que la capacité"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N₀ = 1/(2π√(LC)) : quand C augmente, le produit LC augmente et N₀ diminue ✓ ; la mesure de N₀ permet donc de remonter à C. Stocker plus d'énergie ne rend pas l'oscillation plus rapide : la fréquence ne dépend pas de l'énergie initiale. N₀ dépend de L et de C, pas de L seule. La relation n'est pas proportionnelle : C intervient par sa racine carrée, au dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre chronologique les étapes de la première demi-période d'un circuit LC non amorti, dont le condensateur, chargé au maximum, est fermé sur la bobine à t = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "|q| diminue et |i| augmente : l'énergie passe du condensateur à la bobine"
+        },
+        {
+          "id": "b",
+          "text": "|q| augmente en sens inverse et |i| diminue : la bobine recharge le condensateur"
+        },
+        {
+          "id": "c",
+          "text": "La charge q vaut Q_m et i = 0 : toute l'énergie est électrique"
+        },
+        {
+          "id": "d",
+          "text": "La charge vaut −Q_m et i = 0 : toute l'énergie est de nouveau électrique"
+        },
+        {
+          "id": "e",
+          "text": "La charge q est nulle et |i| est maximale : toute l'énergie est magnétique"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "e",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Au départ q = Q_m et i = 0 : toute l'énergie est électrique. Le condensateur se décharge dans la bobine : |q| diminue, |i| augmente, jusqu'à q = 0 où |i| est maximale et toute l'énergie est magnétique. La bobine continue de faire circuler le courant et recharge le condensateur avec la polarité opposée : |q| augmente et |i| diminue. À la fin de la demi-période, q = −Q_m et i = 0 : toute l'énergie est de nouveau électrique, sans perte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un même circuit LC non amorti est chargé d'abord sous 6,0 V, puis, dans une seconde expérience, sous 9,0 V. Par quel facteur l'énergie totale du circuit est-elle multipliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,44"
+        },
+        {
+          "id": "b",
+          "text": "1,5"
+        },
+        {
+          "id": "c",
+          "text": "3,0"
+        },
+        {
+          "id": "d",
+          "text": "2,25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = ½·C·U₀², donc E est proportionnelle au carré de la tension : (9,0/6,0)² = 1,5² = 2,25 ✓ (ω₀ et T₀ ne changent pas). Le facteur 1,5 est celui de la tension et oublie le carré. Le facteur 3,0 double le rapport des tensions au lieu de l'élever au carré. Le facteur 0,44 est (6,0/9,0)², rapport inversé : l'énergie augmente avec la tension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À un instant donné, la puissance instantanée p = dE/dt d'un circuit RLC libre vaut −1,2 mW. Que signifie ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un générateur extérieur cède 1,2 mW d'énergie au circuit"
+        },
+        {
+          "id": "b",
+          "text": "La bobine cède 1,2 mW au condensateur sans que E varie"
+        },
+        {
+          "id": "c",
+          "text": "Le circuit perd 1,2 mJ chaque seconde, par effet Joule"
+        },
+        {
+          "id": "d",
+          "text": "Le courant i est négatif à cet instant, dans le sens choisi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p = dE/dt = −R·i² est la vitesse de variation de l'énergie totale : une valeur négative signifie que E diminue, de 1,2 mJ chaque seconde, énergie transformée en chaleur dans la résistance ✓. Il n'y a pas de générateur dans le circuit. Un échange entre bobine et condensateur laisse E inchangée : il n'apparaît pas dans dE/dt. Le signe de p ne dépend pas du sens de i, puisque i² est positif.",
+      "difficulty": 2
+    }
+  ]
+}
