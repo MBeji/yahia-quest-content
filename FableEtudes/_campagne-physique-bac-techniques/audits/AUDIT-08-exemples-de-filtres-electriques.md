@@ -201,3 +201,51 @@ Les clés sont justes. Les recalculs du manuel (ex. 7 : N₀ = 1500 Hz, L = 24,9
 de ⛔) et la notation R₂/R₁. **Le chapitre peut partir après correction des 4 MAJOR** (M1 et M2 : questions
 qui rejouent un vérifie ; M3 : boss lisible sur la courbe et proche de bac-info ; M4 : clé écrite dans une
 propriété). Les MINOR sont recommandés mais non bloquants.
+
+## Revérification (après corrections de l'auteur)
+
+J'ai re-résolu à l'aveugle les 12 questions modifiées, avant de lire les clés.
+
+**Clés concordantes (12 / 12)**
+
+| Question | Résolution | Valeurs des distracteurs |
+|---|---|---|
+| quiz #6 | c | — |
+| quiz #8 | c | — |
+| boss #1 | c (60 Ω) | 27, 40 et 100 Ω justes |
+| boss #6 | b (680 Ω) | — |
+| révision #3 | 221 nF | 110 nF juste |
+| révision #4 | a, d | — |
+| révision #5 | 0,281 → 0,28 | 0,47 et 0,42 justes |
+| défi #1 | b | — |
+| défi #2 | c | — |
+| défi #3 | c | — |
+| défi #5 | a, b, d | — |
+| défi #6 | 618 Hz | — |
+
+**Figure du défi #3** : la fenêtre va de 1560 à 1620 Hz. Le maximum T₀ = 0,80 est à 1590 Hz. Aux bords, T ≈ 0,70, ce qui reste au-dessus de 0,57 : les coupures sont bien hors cadre, et m1 est résolu.
+
+**Cours** : les corrections m7, m8 et m9 sont faites, et m10 l'est dans `sources[]`.
+- m7 : l'identité T_RC² + T_CR² = 1 est maintenant dans la propriété, et le cas limite devient « à N_b ».
+- m8 : la mention « 50 Hz (mesure non représentée) » est ajoutée.
+- m9 : l'accord « il reste celui » est corrigé.
+
+**R1 — MAJOR, régression causée par ma propre correction M4.** Le nouveau cas limite de la propriété « Sélectivité » (cours l. 368) dit : « si l'on double L en divisant C par 2, N₀ ne change pas mais ΔN est divisée par 2 ». C'est exactement la clé du nouveau défi #1, donc le défaut M4 est simplement déplacé.
+
+Correction : remplacer la l. 368 par
+> « Cas limite : pour Q ≲ 1, la largeur ΔN est du même ordre que N₀ ou plus grande : le filtre ne privilégie aucune fréquence. »
+
+Le défi #1 reste inchangé.
+
+**R2 — MAJOR, ma correction M2 était mal choisie.** La nouvelle révision #3 (R₂ et G₀ imposés, N_h donnée, on calcule C) re-chiffre `physique-bac-info/07` révision #4. Cette question impose elle aussi R₀ et G₀, donne N_h et demande R₁ et C. Mon rapport affirmait à tort que les deux tâches différaient.
+
+Correction : remplacer la révision #3 par la question suivante, en réponse numérique.
+> « Un passe-bas actif inverseur a R₂ = 600 Ω, R₁ = 300 Ω et C = 0,22 µF. Calculer le déphasage Δφ = φ_S − φ_E, en degrés, pour N = 4,8 kHz. »
+
+- `answerKey` : 117, tolérance 1.
+- Calcul : N_h = 2411 Hz, donc N/N_h = 1,99 et Δφ = 180° − arctan 1,99 = 116,7°.
+- Explication : 63° correspond à θ seul ; 153° vient de 180° − arctan(N_h/N).
+
+**Autres questions revues** : sans constat, et sans doublon nouveau avec les chapitres frères. Le boss #6 (calculer R₂ à partir de la courbe et de C) diffère de bac-info révision #4, puisqu'il demande de lire le graphe et de trouver une autre inconnue.
+
+**Verdict** : 2 MAJOR restent, R1 et R2, tous deux issus de mes corrections proposées. Une fois ces deux remplacements faits, le chapitre peut partir.
