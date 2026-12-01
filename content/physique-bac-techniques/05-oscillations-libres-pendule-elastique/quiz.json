@@ -1,0 +1,197 @@
+{
+  "title": "Test de compréhension ⭐ : Oscillations libres d'un pendule élastique",
+  "questions": [
+    {
+      "prompt": "On lâche le même pendule élastique, avec une palette d'abord dans l'air, puis dans l'eau, depuis l'élongation 4,0 cm. Les maxima successifs de x valent 4,0 cm ; 3,6 cm ; 3,2 cm dans l'air, et 4,0 cm ; 2,0 cm ; 1,0 cm dans l'eau. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau amortit davantage les oscillations, car l'amplitude y décroît plus vite"
+        },
+        {
+          "id": "b",
+          "text": "L'air amortit davantage les oscillations, car l'amplitude y reste plus grande"
+        },
+        {
+          "id": "c",
+          "text": "L'air et l'eau amortissent autant, car le départ est le même dans les deux cas"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut rien conclure : l'amortissement se juge sur la période, non sur l'amplitude"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Plus l'amortissement est grand, plus l'amplitude décroît vite : dans l'eau le maximum tombe de 4,0 à 1,0 cm en deux oscillations, contre 4,0 à 3,2 cm dans l'air ✓. L'amplitude restée plus grande dans l'air prouve au contraire un amortissement plus faible. Un même départ ne dit rien de l'amortissement, qui se lit dans la décroissance qui suit. Enfin l'amortissement se juge justement sur la décroissance de l'amplitude, et non sur la période.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sans frottement, de quoi dépend l'amplitude X_m d'un pendule élastique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uniquement de la masse m du solide et de la raideur k du ressort"
+        },
+        {
+          "id": "b",
+          "text": "Des conditions initiales : élongation x₀ et vitesse v₀ à t = 0"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement de l'écart x₀ dont on a écarté le solide, même lancé"
+        },
+        {
+          "id": "d",
+          "text": "De la période propre T₀, qui fixe la hauteur des maxima"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t = 0, x₀ = X_m·sin φ et v₀ = X_m·ω₀·cos φ : X_m et φ sont imposées par x₀ et par v₀ ✓. La masse et la raideur fixent ω₀ et la période propre, pas l'amplitude. L'écart x₀ seul ne suffit que si v₀ = 0 : un solide lancé depuis x₀ monte plus haut. Enfin la période propre ne fixe pas la hauteur des maxima : deux pendules de même T₀ peuvent avoir des amplitudes différentes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La pulsation propre d'un pendule élastique vaut ω₀ = 20 rad·s⁻¹. Quelle est sa fréquence propre N₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,31 Hz"
+        },
+        {
+          "id": "b",
+          "text": "3,2 Hz"
+        },
+        {
+          "id": "c",
+          "text": "20 Hz"
+        },
+        {
+          "id": "d",
+          "text": "126 Hz"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fréquence propre est N₀ = ω₀/2π = 20/6,283 ≈ 3,2 Hz ✓. La valeur 0,31 est 2π/ω₀, c'est-à-dire la période propre T₀ en secondes. La valeur 20 recopie ω₀ sans le diviser par 2π. La valeur 126 multiplie ω₀ par 2π au lieu de le diviser.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi les régimes d'oscillations libres amorties, lequel ramène le solide à sa position d'équilibre, sans osciller, en un temps minimal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le régime pseudopériodique"
+        },
+        {
+          "id": "b",
+          "text": "Le régime apériodique critique"
+        },
+        {
+          "id": "c",
+          "text": "Le régime apériodique, avec un amortissement très supérieur au critique"
+        },
+        {
+          "id": "d",
+          "text": "Le régime périodique, sans aucun frottement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le régime apériodique critique est, par définition, celui où l'oscillateur retourne à O sans osciller en un minimum de temps ✓. Le régime pseudopériodique oscille avant de s'arrêter. Avec un amortissement très supérieur au critique, le solide ne dépasse pas O mais y revient plus lentement : plus amorti n'est pas plus rapide. Sans frottement, le solide ne s'arrête jamais en O.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un pendule élastique non amorti passe par la position d'équilibre O, dans un sens puis dans l'autre, toutes les 0,15 s. Quelle est sa période propre T₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,075 s"
+        },
+        {
+          "id": "b",
+          "text": "0,15 s"
+        },
+        {
+          "id": "c",
+          "text": "0,30 s"
+        },
+        {
+          "id": "d",
+          "text": "0,60 s"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En une période, le solide passe deux fois par O (une fois dans chaque sens) : deux passages successifs sont séparés de T₀/2 = 0,15 s, donc T₀ = 0,30 s ✓. La valeur 0,15 s prend l'intervalle entre deux passages pour la période. La valeur 0,075 s est T₀/4, durée entre O et une extrémité. La valeur 0,60 s compte quatre passages au lieu de deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x = −3,0 cm et k = 20 N·m⁻¹, que vaut la composante T_x = −k·x de la tension du ressort sur l'axe x′x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−60 N"
+        },
+        {
+          "id": "b",
+          "text": "−0,60 N"
+        },
+        {
+          "id": "c",
+          "text": "+0,60 N"
+        },
+        {
+          "id": "d",
+          "text": "+60 N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut convertir x en mètres : x = −0,030 m, donc T_x = −20 × (−0,030) = +0,60 N ✓ : la force est dirigée vers les x positifs, donc vers O. Le signe négatif oublie que x est lui-même négatif. Les valeurs 60 N viennent de x gardé en cm au lieu de m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide de masse 0,20 kg, fixé à un ressort horizontal, vérifie sans frottement l'équation d²x/dt² + 100·x = 0 (unités SI). Quelle est la raideur k du ressort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻³ N·m⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "10 N·m⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "20 N·m⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "5,0·10² N·m⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par identification, ω₀² = k/m = 100 s⁻², donc k = m·ω₀² = 0,20 × 100 = 20 N·m⁻¹ ✓. La valeur 10 est ω₀ = √100, non k. La valeur 2,0·10⁻³ est m/ω₀², rapport inversé. La valeur 5,0·10² est ω₀²/m, la masse mise au mauvais endroit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule élastique non amorti a pour période propre T₀ = 2,0 s. Quelle est la période de variation de son énergie cinétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,50 s"
+        },
+        {
+          "id": "b",
+          "text": "1,0 s"
+        },
+        {
+          "id": "c",
+          "text": "2,0 s"
+        },
+        {
+          "id": "d",
+          "text": "4,0 s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E_c = ¼·k·X_m²·[1 + cos 2(ω₀·t + φ)] varie avec la période T₀/2 = 1,0 s ✓ : le solide passe deux fois par O par période, avec une vitesse maximale chaque fois. La valeur 2,0 s est la période de x, pas celle de E_c. La valeur 0,50 s est T₀/4. La valeur 4,0 s est 2·T₀.",
+      "difficulty": 2
+    }
+  ]
+}

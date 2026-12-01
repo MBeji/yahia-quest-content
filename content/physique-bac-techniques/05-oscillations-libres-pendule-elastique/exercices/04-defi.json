@@ -1,0 +1,152 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le secret du rythme propre",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Avec le même ressort, un solide de masse m₁ = 0,10 kg a pour période propre T₁ ; un second solide a pour période propre T₂ = 3·T₁. Quelle est la masse m₂ du second solide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,033 kg"
+        },
+        {
+          "id": "b",
+          "text": "0,17 kg"
+        },
+        {
+          "id": "c",
+          "text": "0,30 kg"
+        },
+        {
+          "id": "d",
+          "text": "0,90 kg"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T₀ = 2π·√(m/k) est proportionnelle à √m : T₂/T₁ = √(m₂/m₁) = 3, donc m₂ = 9·m₁ = 0,90 kg ✓. La valeur 0,30 kg suppose T₀ proportionnelle à m. La valeur 0,17 kg multiplie m₁ par √3, la racine du côté du mauvais rapport. La valeur 0,033 kg divise m₁ par 3 : une masse plus petite donnerait une période plus courte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule élastique de période propre T₀ = 0,80 s est abandonné sans vitesse à t = 0, en x₀ = +X_m. À quel instant son énergie cinétique devient-elle égale à son énergie potentielle pour la première fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,050 s"
+        },
+        {
+          "id": "b",
+          "text": "0,10 s"
+        },
+        {
+          "id": "c",
+          "text": "0,20 s"
+        },
+        {
+          "id": "d",
+          "text": "0,40 s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ici x = X_m·cos(ω₀·t), donc E_p = E·cos²(ω₀·t) et E_c = E·sin²(ω₀·t). Elles sont égales quand cos² = sin² = ½, soit ω₀·t = π/4, donc t = T₀/8 = 0,10 s ✓. L'instant 0,20 s est T₀/4 : le solide passe alors par O et E_c est maximale. L'instant 0,40 s est T₀/2, le solide est à l'autre extrémité. L'instant 0,050 s est T₀/16 : à cette date E_c ne représente encore qu'environ 17 % de E_p.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux pendules élastiques A et B ont le même ressort, mais le solide de B est 4 fois plus massif que celui de A. On écarte A de 2,0 cm et B de 4,0 cm, puis on les abandonne sans vitesse. Par rapport à A, comment B se distingue-t-il pour la période propre T₀, l'énergie mécanique E et la vitesse maximale V_m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T₀ × 2 ; E × 4 ; V_m inchangée"
+        },
+        {
+          "id": "b",
+          "text": "T₀ × 2 ; E × 4 ; V_m × 2"
+        },
+        {
+          "id": "c",
+          "text": "T₀ × 2 ; E × 16 ; V_m inchangée"
+        },
+        {
+          "id": "d",
+          "text": "T₀ × 4 ; E × 4 ; V_m × ½"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T₀ ∝ √m : × 2. E = ½·k·X_m² ne dépend que de k et de X_m, et X_m double : E × 4 ✓. Enfin V_m = X_m·ω₀, avec X_m × 2 et ω₀ ÷ 2 : V_m est inchangée. Écrire V_m × 2 oublie que ω₀ diminue. Écrire E × 16 fait dépendre E de la masse. Écrire T₀ × 4 suppose T₀ proportionnelle à m, d'où V_m × ½.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule élastique de masse 0,25 kg oscille dans un liquide de coefficient de frottement h = 0,40 N·s·m⁻¹. Quand le solide passe par la position d'équilibre, son énergie mécanique vaut 10 mJ. Quelle est la valeur de dE/dt à cet instant, en W ?",
+      "answerKey": {
+        "value": -0.032,
+        "tolerance": 0.001,
+        "unit": "W"
+      },
+      "explanation": "En O, x = 0 : l'énergie est entièrement cinétique, E = ½·m·v² = 10·10⁻³ J, donc v² = 2E/m = 0,080 m²·s⁻². Alors dE/dt = −h·v² = −0,40 × 0,080 = −0,032 W (soit −3,2·10⁻² W) ✓ : l'énergie diminue de 32 mJ par seconde à cet instant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un pendule élastique horizontal sans frottement, de masse 0,20 kg, on a mesuré le carré de la vitesse v² en fonction du carré de l'élongation x². On obtient la droite ci-dessous. Quelle est la raideur k du ressort ?\n<svg viewBox=\"0 0 340 230\"><title>Carré de la vitesse v² en fonction du carré de l'élongation x² pour un pendule élastique sans frottement</title><line x1=\"101.3\" y1=\"34\" x2=\"101.3\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"152.6\" y1=\"34\" x2=\"152.6\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"203.9\" y1=\"34\" x2=\"203.9\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"255.2\" y1=\"34\" x2=\"255.2\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"157.2\" x2=\"286\" y2=\"157.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"124.3\" x2=\"286\" y2=\"124.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"91.5\" x2=\"286\" y2=\"91.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"58.6\" x2=\"286\" y2=\"58.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"190\" x2=\"288\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"296,190 288,194 288,186\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"194\" x2=\"50\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"50,24 54,32 46,32\" fill=\"#0f172a\"/><text x=\"338\" y=\"224\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x² (10⁻⁴ m²)</text><text x=\"56\" y=\"20\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v² (m²·s⁻²)</text><line x1=\"50.0\" y1=\"58.6\" x2=\"255.2\" y2=\"190.0\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><circle cx=\"50.0\" cy=\"58.6\" r=\"3.6\" fill=\"#c2410c\" stroke=\"#ffffff\" stroke-width=\"1\"/><circle cx=\"255.2\" cy=\"190.0\" r=\"3.6\" fill=\"#c2410c\" stroke=\"#ffffff\" stroke-width=\"1\"/><line x1=\"101.3\" y1=\"187\" x2=\"101.3\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"101.3\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"152.6\" y1=\"187\" x2=\"152.6\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"152.6\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"203.9\" y1=\"187\" x2=\"203.9\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"203.9\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"255.2\" y1=\"187\" x2=\"255.2\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"255.2\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"47\" y1=\"157.2\" x2=\"53\" y2=\"157.2\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"160.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,04</text><line x1=\"47\" y1=\"124.3\" x2=\"53\" y2=\"124.3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"127.8\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,08</text><line x1=\"47\" y1=\"91.5\" x2=\"53\" y2=\"91.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"95.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,12</text><line x1=\"47\" y1=\"58.6\" x2=\"53\" y2=\"58.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"62.1\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,16</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0 N·m⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "20 N·m⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "80 N·m⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "2,0·10³ N·m⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La conservation de l'énergie, ½·m·v² + ½·k·x² = ½·k·X_m², donne v² = (k/m)·(X_m² − x²) : la pente de la droite est −k/m. Elle passe par (0 ; 0,16 m²·s⁻²) et par (4,0·10⁻⁴ m² ; 0), donc k/m = 0,16/(4,0·10⁻⁴) = 400 s⁻² et k = 0,20 × 400 = 80 N·m⁻¹ ✓. La valeur 20 est ω₀ = √400, non k. La valeur 4,0 est m·ω₀. La valeur 2,0·10³ est ω₀²/m, la masse mal placée.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un pendule élastique est abandonné sans vitesse à 3,0 cm de O. Avec le même solide et le même écart initial, on utilise un ressort 4 fois plus raide. Lesquelles de ces affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La période propre T₀ est divisée par 2"
+        },
+        {
+          "id": "b",
+          "text": "L'énergie mécanique E est multipliée par 4"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude X_m est multipliée par 2"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse maximale V_m est multipliée par 2"
+        },
+        {
+          "id": "e",
+          "text": "La pulsation propre ω₀ est multipliée par 4"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "T₀ ∝ 1/√k : divisée par 2 ✓. E = ½·k·X_m² avec X_m inchangée (même écart, sans vitesse) : multipliée par 4 ✓. V_m = X_m·ω₀ avec ω₀ = √(k/m) multipliée par 2 : V_m est multipliée par 2 ✓. L'amplitude reste égale à l'écart initial. La pulsation n'est multipliée que par √4 = 2, non par 4.",
+      "difficulty": 3
+    }
+  ]
+}

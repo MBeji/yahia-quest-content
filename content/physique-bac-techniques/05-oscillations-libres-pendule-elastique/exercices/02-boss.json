@@ -1,0 +1,152 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du ressort",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "L'analogie entre le pendule élastique et le circuit RLC série associe terme à terme les grandeurs des deux oscillateurs. Parmi ces correspondances, lesquelles sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masse m du solide correspond à l'inductance L de la bobine"
+        },
+        {
+          "id": "b",
+          "text": "La raideur k du ressort correspond à la capacité C du condensateur"
+        },
+        {
+          "id": "c",
+          "text": "Le coefficient de frottement h correspond à la résistance R"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse v = dx/dt correspond à l'intensité i = dq/dt"
+        },
+        {
+          "id": "e",
+          "text": "L'énergie ½·k·x² correspond à l'énergie ½·L·i²"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "L'équation m·d²x/dt² + h·dx/dt + k·x = 0 devient L·d²q/dt² + R·dq/dt + q/C = 0 : m ↔ L, h ↔ R, x ↔ q, donc v = dx/dt ↔ i = dq/dt ✓. La raideur ne correspond pas à C mais à son inverse 1/C. L'énergie potentielle ½·k·x² correspond à l'énergie électrostatique ½·q²/C du condensateur, et c'est ½·m·v² qui correspond à l'énergie magnétique ½·L·i².",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide de masse 0,30 kg est fixé à un ressort horizontal de raideur 10 N·m⁻¹. À t = 0, il passe par la position d'équilibre avec la vitesse v₀ = 0,20 m·s⁻¹. Quelle est son amplitude X_m, en cm, arrondie au centième ?",
+      "answerKey": {
+        "value": 3.46,
+        "tolerance": 0.02,
+        "unit": "cm"
+      },
+      "explanation": "En O, toute l'énergie est cinétique : E = ½·m·v₀² = ½ × 0,30 × (0,20)² = 6,0·10⁻³ J. À l'extrémité, E = ½·k·X_m², donc X_m = √(2E/k) = √(1,2·10⁻³) ≈ 3,46·10⁻² m, soit 3,46 cm. On retrouve X_m = v₀/ω₀ = 0,20/5,77 ≈ 3,46 cm ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un ressort de longueur à vide 10 cm, auquel on suspend un solide de masse 0,10 kg, atteint à l'équilibre la longueur 15 cm. On prend g = 9,8 N·kg⁻¹. Quelle est la fréquence propre N₀ du pendule vertical ainsi formé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,45 Hz"
+        },
+        {
+          "id": "b",
+          "text": "1,29 Hz"
+        },
+        {
+          "id": "c",
+          "text": "2,23 Hz"
+        },
+        {
+          "id": "d",
+          "text": "14 Hz"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'allongement statique est Δl = 15 − 10 = 5,0 cm, et k·Δl = m·g donne k = 0,10 × 9,8/0,050 = 19,6 N·m⁻¹. Alors ω₀ = √(k/m) = √196 = 14 rad·s⁻¹ et N₀ = ω₀/2π ≈ 2,23 Hz ✓. La valeur 1,29 Hz prend la longueur totale 15 cm comme allongement. La valeur 14 est ω₀ non divisée par 2π. La valeur 0,45 est la période T₀ en secondes écrite comme une fréquence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule élastique d'amplitude X_m = 8,5 cm est, à t = 0, en x₀ = +5,5 cm et lancé vers les élongations croissantes. Avec x = X_m·sin(ω₀·t + φ), quelle est la phase initiale φ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,70 rad"
+        },
+        {
+          "id": "b",
+          "text": "0,70 rad"
+        },
+        {
+          "id": "c",
+          "text": "0,87 rad"
+        },
+        {
+          "id": "d",
+          "text": "2,44 rad"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t = 0, x₀ = X_m·sin φ donne sin φ = 5,5/8,5 = 0,647, soit φ = 0,70 rad ou π − 0,70 = 2,44 rad. La vitesse est positive : v₀ = X_m·ω₀·cos φ > 0, donc cos φ > 0 et φ = 0,70 rad ✓. La valeur 2,44 rad convient à une vitesse négative. La valeur 0,87 rad vient de cos φ = 5,5/8,5, sinus et cosinus confondus. La valeur −0,70 rad a le mauvais signe de sin φ, alors que x₀ est positive.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le graphe ci-dessous donne, pour un pendule élastique de masse 50 g, l'énergie mécanique E (droite) et l'énergie potentielle E_p (parabole) en fonction de x. Quelle est la vitesse du solide quand il passe par x = 1,0 cm ?\n<svg viewBox=\"0 0 340 230\"><title>Énergie mécanique E et énergie potentielle E_p d'un pendule élastique en fonction de l'élongation x</title><line x1=\"77.2\" y1=\"34\" x2=\"77.2\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"122.6\" y1=\"34\" x2=\"122.6\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"213.4\" y1=\"34\" x2=\"213.4\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"258.8\" y1=\"34\" x2=\"258.8\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"158.8\" x2=\"286\" y2=\"158.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"127.6\" x2=\"286\" y2=\"127.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"96.4\" x2=\"286\" y2=\"96.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"65.2\" x2=\"286\" y2=\"65.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"190\" x2=\"288\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"296,190 288,194 288,186\" fill=\"#0f172a\"/><line x1=\"168.0\" y1=\"194\" x2=\"168.0\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"168.0,24 172.0,32 164.0,32\" fill=\"#0f172a\"/><text x=\"338\" y=\"224\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><text x=\"174.0\" y=\"20\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E (10⁻⁴ J)</text><line x1=\"59.1\" y1=\"65.2\" x2=\"276.9\" y2=\"65.2\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><polyline points=\"77.2,65.2 78.7,69.3 80.3,73.4 81.8,77.4 83.3,81.3 84.8,85.1 86.3,88.9 87.8,92.6 89.3,96.3 90.8,99.8 92.4,103.3 93.9,106.8 95.4,110.1 96.9,113.4 98.4,116.6 99.9,119.8 101.4,122.9 102.9,125.9 104.5,128.8 106.0,131.7 107.5,134.5 109.0,137.3 110.5,139.9 112.0,142.5 113.5,145.1 115.1,147.5 116.6,149.9 118.1,152.2 119.6,154.5 121.1,156.7 122.6,158.8 124.1,160.8 125.6,162.8 127.2,164.7 128.7,166.6 130.2,168.3 131.7,170.0 133.2,171.7 134.7,173.2 136.2,174.7 137.7,176.1 139.3,177.5 140.8,178.8 142.3,180.0 143.8,181.1 145.3,182.2 146.8,183.2 148.3,184.1 149.8,185.0 151.4,185.8 152.9,186.5 154.4,187.2 155.9,187.8 157.4,188.3 158.9,188.8 160.4,189.1 161.9,189.4 163.5,189.7 165.0,189.9 166.5,190.0 168.0,190.0 169.5,190.0 171.0,189.9 172.5,189.7 174.1,189.4 175.6,189.1 177.1,188.8 178.6,188.3 180.1,187.8 181.6,187.2 183.1,186.5 184.6,185.8 186.2,185.0 187.7,184.1 189.2,183.2 190.7,182.2 192.2,181.1 193.7,180.0 195.2,178.8 196.7,177.5 198.3,176.1 199.8,174.7 201.3,173.2 202.8,171.7 204.3,170.0 205.8,168.3 207.3,166.6 208.8,164.7 210.4,162.8 211.9,160.8 213.4,158.8 214.9,156.7 216.4,154.5 217.9,152.2 219.4,149.9 220.9,147.5 222.5,145.1 224.0,142.5 225.5,139.9 227.0,137.3 228.5,134.5 230.0,131.7 231.5,128.8 233.1,125.9 234.6,122.9 236.1,119.8 237.6,116.6 239.1,113.4 240.6,110.1 242.1,106.8 243.6,103.3 245.2,99.8 246.7,96.3 248.2,92.6 249.7,88.9 251.2,85.1 252.7,81.3 254.2,77.4 255.7,73.4 257.3,69.3 258.8,65.2\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"77.2\" cy=\"65.2\" r=\"3.6\" fill=\"#c2410c\" stroke=\"#ffffff\" stroke-width=\"1\"/><circle cx=\"258.8\" cy=\"65.2\" r=\"3.6\" fill=\"#c2410c\" stroke=\"#ffffff\" stroke-width=\"1\"/><text x=\"222.5\" y=\"59.2\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"255.4\" y=\"127.6\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E_p</text><line x1=\"77.2\" y1=\"187\" x2=\"77.2\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"77.2\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"122.6\" y1=\"187\" x2=\"122.6\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"122.6\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"213.4\" y1=\"187\" x2=\"213.4\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"213.4\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"258.8\" y1=\"187\" x2=\"258.8\" y2=\"193\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"258.8\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"165.0\" y1=\"158.8\" x2=\"171.0\" y2=\"158.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"161.0\" y=\"162.3\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,5</text><line x1=\"165.0\" y1=\"127.6\" x2=\"171.0\" y2=\"127.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"161.0\" y=\"131.1\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"96.4\" x2=\"171.0\" y2=\"96.4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"161.0\" y=\"99.9\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,5</text><line x1=\"165.0\" y1=\"65.2\" x2=\"171.0\" y2=\"65.2\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"161.0\" y=\"68.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,045 m·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,063 m·s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,077 m·s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,089 m·s⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On lit E = 2,0·10⁻⁴ J, atteinte en x = ±2,0 cm. La parabole E_p = ½·k·x² est proportionnelle à x² : en x = 1,0 cm, moitié de 2,0 cm, E_p = E/4 = 0,50·10⁻⁴ J. Donc E_c = E − E_p = 1,5·10⁻⁴ J et v = √(2·E_c/m) = √(2 × 1,5·10⁻⁴/0,050) ≈ 0,077 m·s⁻¹ ✓. La valeur 0,089 est la vitesse maximale V_m, atteinte seulement en O. La valeur 0,045 utilise E_p à la place de E_c. La valeur 0,063 prend E_p proportionnelle à x, soit E/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide de masse 0,304 kg est fixé à un ressort horizontal de raideur 12 N·m⁻¹ et plongé dans un liquide visqueux. Écarté de 4,0 cm, il est abandonné sans vitesse. Entre le départ et son premier passage par O, 2,4 mJ d'énergie mécanique ont été dissipés. Quelle est sa vitesse en O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,13 m·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,22 m·s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,25 m·s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,28 m·s⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t = 0, E₀ = ½·k·x₀² = ½ × 12 × (0,040)² = 9,6·10⁻³ J. En O, il reste E = 9,6 − 2,4 = 7,2 mJ, entièrement cinétique : v = √(2E/m) = √(2 × 7,2·10⁻³/0,304) ≈ 0,22 m·s⁻¹ ✓. La valeur 0,25 serait celle d'un pendule sans frottement. La valeur 0,13 prend l'énergie dissipée pour l'énergie restante. La valeur 0,28 ajoute l'énergie dissipée au lieu de la retrancher.",
+      "difficulty": 3
+    }
+  ]
+}
