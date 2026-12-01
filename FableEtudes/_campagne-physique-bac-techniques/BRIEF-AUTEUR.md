@@ -63,3 +63,17 @@ npm run content:tranche -- --changed --fresh --strict-lessons
 Calcule chaque clé deux fois (à la main puis par un script Python jetable hors du dépôt).
 Réponse finale : ≤ 12 lignes — fichiers écrits, nombre de questions par fichier, ce qui change par rapport au
 chapitre frère, doutes.
+
+## Leçons des audits de la tranche 1 (ch.01-03, 2026-12-01) — à éviter dès l'écriture
+
+- Un exercice ne refait pas un **exemple résolu du cours avec les mêmes nombres** (MAJOR ch.03).
+- Une question ⭐⭐⭐/⭐⭐⭐⭐ ne demande pas un résultat **écrit tel quel** dans une propriété ou un récapitulatif du
+  cours (MAJOR ch.01 et ch.03) : faire calculer un autre cas.
+- Une question ne **donne pas comme donnée** la valeur qu'une autre question du chapitre demande (MAJOR ch.02),
+  et un distracteur ne permet pas de **retrouver la clé d'une autre question** (MINOR ch.02).
+- **Oscilloscope** : écrire la tension réellement affichée par la voie, avec la masse commune (u_AM = −R₀·i
+  si la flèche de u_R₀ va de A vers M) ; ne pas dire qu'une voie « visualise R₀·i » sans le vérifier (MAJOR ch.03).
+- Tableau d'ancrage : des valeurs **calculées** ne se présentent pas comme des mesures (« valeurs d'illustration
+  calculées »), et une notion n'y apparaît pas avant d'être définie.
+- Distracteurs : jamais absurdes ni hors de ce qu'on peut lire sur la figure ; l'explication ne cite jamais
+  une option par sa lettre.
