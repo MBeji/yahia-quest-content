@@ -153,7 +153,7 @@ $$ C = ε·S/e $$
 
 :::
 
-> ⚠️ Piège classique : laisser e en millimètres (ou S en cm²) dans la formule. Le résultat est alors faux d'un facteur 1000 (ou 10 000). Convertis toujours en mètres et en mètres carrés avant de calculer.
+> ⚠️ Piège classique : laisser e en millimètres (ou S en cm²) dans la formule. Le résultat est alors faux d'un facteur 1000 (ou 10⁴). Convertis toujours en mètres et en mètres carrés avant de calculer.
 
 ::: propriete
 **Tensions caractéristiques** — Une tension trop élevée fait jaillir une étincelle dans le diélectrique, qui est alors troué s'il est solide : c'est le **claquage**. La **tension de claquage** est la plus petite tension (en valeur absolue) qui fait jaillir cette étincelle. La **tension de service**, indiquée sur le boîtier, est la tension nominale : elle est nettement inférieure à la tension de claquage.
