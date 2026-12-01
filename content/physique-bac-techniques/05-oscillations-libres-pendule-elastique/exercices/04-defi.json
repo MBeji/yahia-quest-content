@@ -80,7 +80,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un pendule élastique de masse 0,25 kg oscille dans un liquide de coefficient de frottement h = 0,40 N·s·m⁻¹. Quand le solide passe par la position d'équilibre, son énergie mécanique vaut 10 mJ. Quelle est la valeur de dE/dt à cet instant, en W ?",
+      "prompt": "Un pendule élastique de masse 0,25 kg oscille dans un liquide de coefficient de frottement h = 0,40 N·s·m⁻¹. Quand le solide passe par la position d'équilibre, son énergie mécanique vaut 10 mJ. Quelle est la valeur algébrique de dE/dt à cet instant (négative si E diminue), en W ?",
       "answerKey": {
         "value": -0.032,
         "tolerance": 0.001,
@@ -94,7 +94,7 @@
       "options": [
         {
           "id": "a",
-          "text": "4,0 N·m⁻¹"
+          "text": "8,0·10⁻³ N·m⁻¹"
         },
         {
           "id": "b",
@@ -110,32 +110,32 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La conservation de l'énergie, ½·m·v² + ½·k·x² = ½·k·X_m², donne v² = (k/m)·(X_m² − x²) : la pente de la droite est −k/m. Elle passe par (0 ; 0,16 m²·s⁻²) et par (4,0·10⁻⁴ m² ; 0), donc k/m = 0,16/(4,0·10⁻⁴) = 400 s⁻² et k = 0,20 × 400 = 80 N·m⁻¹ ✓. La valeur 20 est ω₀ = √400, non k. La valeur 4,0 est m·ω₀. La valeur 2,0·10³ est ω₀²/m, la masse mal placée.",
+      "explanation": "La conservation de l'énergie, ½·m·v² + ½·k·x² = ½·k·X_m², donne v² = (k/m)·(X_m² − x²) : la pente de la droite est −k/m. Elle passe par (0 ; 0,16 m²·s⁻²) et par (4,0·10⁻⁴ m² ; 0), donc k/m = 0,16/(4,0·10⁻⁴) = 400 s⁻² et k = 0,20 × 400 = 80 N·m⁻¹ ✓. La valeur 20 est ω₀ = √400, non k. La valeur 8,0·10⁻³ oublie que x² est gradué en 10⁻⁴ m². La valeur 2,0·10³ est ω₀²/m, la masse mal placée.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Un pendule élastique est abandonné sans vitesse à 3,0 cm de O. Avec le même solide et le même écart initial, on utilise un ressort 4 fois plus raide. Lesquelles de ces affirmations sont exactes ?",
+      "prompt": "Un pendule élastique est abandonné sans vitesse à 3,0 cm de O. Avec le même solide et le même écart initial, on utilise un ressort 9 fois plus raide. Lesquelles de ces affirmations sont exactes ?",
       "options": [
         {
           "id": "a",
-          "text": "La période propre T₀ est divisée par 2"
+          "text": "La période propre T₀ est divisée par 3"
         },
         {
           "id": "b",
-          "text": "L'énergie mécanique E est multipliée par 4"
+          "text": "L'énergie mécanique E est multipliée par 9"
         },
         {
           "id": "c",
-          "text": "L'amplitude X_m est multipliée par 2"
+          "text": "L'amplitude X_m est multipliée par 3"
         },
         {
           "id": "d",
-          "text": "La vitesse maximale V_m est multipliée par 2"
+          "text": "La vitesse maximale V_m est multipliée par 3"
         },
         {
           "id": "e",
-          "text": "La pulsation propre ω₀ est multipliée par 4"
+          "text": "La pulsation propre ω₀ est multipliée par 9"
         }
       ],
       "answerKey": {
@@ -145,7 +145,7 @@
           "d"
         ]
       },
-      "explanation": "T₀ ∝ 1/√k : divisée par 2 ✓. E = ½·k·X_m² avec X_m inchangée (même écart, sans vitesse) : multipliée par 4 ✓. V_m = X_m·ω₀ avec ω₀ = √(k/m) multipliée par 2 : V_m est multipliée par 2 ✓. L'amplitude reste égale à l'écart initial. La pulsation n'est multipliée que par √4 = 2, non par 4.",
+      "explanation": "T₀ ∝ 1/√k : divisée par √9 = 3 ✓. E = ½·k·X_m² avec X_m inchangée (même écart, sans vitesse) : multipliée par 9 ✓. V_m = X_m·ω₀ avec ω₀ = √(k/m) multipliée par 3 : V_m est multipliée par 3 ✓. L'amplitude reste égale à l'écart initial. La pulsation n'est multipliée que par √9 = 3, non par 9.",
       "difficulty": 3
     }
   ]

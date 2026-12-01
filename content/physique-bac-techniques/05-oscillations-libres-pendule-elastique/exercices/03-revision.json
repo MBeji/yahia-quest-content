@@ -15,18 +15,18 @@
         },
         {
           "id": "b",
-          "text": "−k/m"
+          "text": "+k/m"
         },
         {
           "id": "c",
-          "text": "+k/m"
+          "text": "−k/m"
         },
         {
           "id": "d",
           "text": "−√(k/m)"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "La relation fondamentale donne m·a = −k·x, donc a = −(k/m)·x = −ω₀²·x : la droite passe par l'origine, de pente −k/m ✓. Le signe positif oublierait le « − » de la force de rappel. Le rapport m/k est inversé. La racine √(k/m) est ω₀ et non son carré.",
       "difficulty": 1
     },
@@ -59,11 +59,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Mettre la palette dans un liquide bien moins visqueux (l'air)"
+          "text": "Mettre la palette dans un fluide plus visqueux (l'huile)"
         },
         {
           "id": "b",
-          "text": "Mettre la palette dans un liquide plus visqueux (l'huile)"
+          "text": "Mettre la palette dans un fluide bien moins visqueux (l'air)"
         },
         {
           "id": "c",
@@ -74,8 +74,8 @@
           "text": "Lancer le solide avec une vitesse initiale plus grande"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le régime dépend de l'importance de l'amortissement, donc du coefficient de frottement h de l'équation m·d²x/dt² + h·dx/dt + k·x = 0. En augmentant h avec un liquide plus visqueux, le mouvement cesse d'être oscillatoire à partir d'une certaine valeur ✓. Un liquide moins visqueux diminue h et garde le régime oscillant. L'écart initial et la vitesse initiale fixent X_m et φ, mais ne changent pas h.",
+      "correctOption": "a",
+      "explanation": "Le régime dépend de l'importance de l'amortissement, donc du coefficient de frottement h de l'équation m·d²x/dt² + h·dx/dt + k·x = 0. En augmentant h avec un liquide plus visqueux, le mouvement cesse d'être oscillatoire à partir d'une certaine valeur ✓. Un fluide moins visqueux diminue h et garde le régime oscillant. L'écart initial et la vitesse initiale fixent X_m et φ, mais ne changent pas h.",
       "difficulty": 2
     },
     {
@@ -128,27 +128,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Parmi ces affirmations sur les conditions initiales d'un pendule élastique sans frottement, lesquelles sont exactes ?",
+      "prompt": "Un solide de masse 0,20 kg est fixé à un ressort de raideur 45 N·m⁻¹ (ω₀ = 15 rad·s⁻¹), sans frottement. Parmi ces affirmations sur différents lancers, lesquelles sont exactes ?",
       "options": [
         {
           "id": "a",
-          "text": "Abandonné sans vitesse en x₀, le solide a pour amplitude X_m = |x₀|"
+          "text": "Abandonné sans vitesse en x₀ = −2,5 cm, il oscille avec l'amplitude X_m = 2,5 cm"
         },
         {
           "id": "b",
-          "text": "Lancé depuis O avec la vitesse v₀, il a pour amplitude X_m = |v₀|/ω₀"
+          "text": "Lancé depuis O avec v₀ = 0,45 m·s⁻¹, il oscille avec l'amplitude X_m = 3,0 cm"
         },
         {
           "id": "c",
-          "text": "Lancé depuis x₀ avec une vitesse v₀ non nulle, il a pour amplitude X_m = |x₀|"
+          "text": "Lancé depuis x₀ = 2,0 cm avec v₀ = 0,30 m·s⁻¹, il oscille avec l'amplitude X_m = 2,0 cm"
         },
         {
           "id": "d",
-          "text": "La pulsation propre ω₀ augmente quand la vitesse initiale v₀ augmente"
+          "text": "Lancé depuis O avec une vitesse double, il oscille avec une pulsation propre double"
         },
         {
           "id": "e",
-          "text": "L'énergie mécanique vaut E = ½·m·v₀² + ½·k·x₀²"
+          "text": "Lancé depuis x₀ = 2,0 cm avec v₀ = 0,30 m·s⁻¹, son énergie mécanique vaut 18 mJ"
         }
       ],
       "answerKey": {
@@ -158,7 +158,7 @@
           "e"
         ]
       },
-      "explanation": "Sans vitesse initiale, x₀ = X_m·sin φ avec sin φ = ±1 : X_m = |x₀| ✓. Lancé depuis O, x₀ = 0 et v₀ = X_m·ω₀ : X_m = |v₀|/ω₀ ✓. À t = 0, E = E_c + E_p = ½·m·v₀² + ½·k·x₀² ✓. Avec une vitesse initiale non nulle, X_m dépasse |x₀|. Quant à ω₀ = √(k/m), elle ne dépend que de k et de m, jamais des conditions initiales.",
+      "explanation": "Sans vitesse initiale, X_m = |x₀| = 2,5 cm ✓. Depuis O, X_m = |v₀|/ω₀ = 0,45/15 = 3,0·10⁻² m ✓. Depuis x₀ = 2,0 cm avec v₀ = 0,30 m·s⁻¹, E = ½·m·v₀² + ½·k·x₀² = 9,0 + 9,0 = 18 mJ ✓ ; l'amplitude vient de ½·k·X_m² = E : X_m = √(2E/k) ≈ 2,8 cm, plus grande que x₀ puisque le solide est lancé. Enfin ω₀ = √(k/m) ne dépend que de k et de m, jamais de la vitesse de lancement.",
       "difficulty": 3
     }
   ]
