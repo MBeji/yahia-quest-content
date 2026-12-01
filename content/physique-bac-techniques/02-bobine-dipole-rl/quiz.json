@@ -1,0 +1,197 @@
+{
+  "title": "Test de compréhension ⭐ : La bobine et le dipôle RL",
+  "questions": [
+    {
+      "prompt": "On éloigne le pôle nord d'un aimant de la face de gauche d'une bobine fermée, face en regard de l'aimant. Vu de l'aimant, dans quel sens tourne le courant induit, et que ressent l'aimant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens horaire ; l'aimant est repoussé par la bobine"
+        },
+        {
+          "id": "b",
+          "text": "Sens antihoraire ; l'aimant est attiré par la bobine"
+        },
+        {
+          "id": "c",
+          "text": "Sens antihoraire ; l'aimant est repoussé par la bobine"
+        },
+        {
+          "id": "d",
+          "text": "Sens horaire ; l'aimant est attiré par la bobine"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En éloignant le pôle nord, ‖B⃗‖ diminue dans la bobine : le champ induit b⃗ a le même sens que B⃗ et sort par la face éloignée de l'aimant, qui est donc la face nord. La face en regard de l'aimant est une face sud : vue de cette face, le courant tourne dans le sens horaire ✓, et une face sud attire un pôle nord, ce qui retient l'aimant. Sens antihoraire avec répulsion est le cas de l'approche du même pôle, qui confond une diminution de ‖B⃗‖ avec une augmentation. Les deux autres couples associent un sens exact à une force inexacte, ou l'inverse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une bobine d'inductance 0,10 H, de résistance négligeable, est parcourue de A vers B par un courant qui croît régulièrement de 0 à 120 mA en 40 ms. Quelle est la tension u_AB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,30 V"
+        },
+        {
+          "id": "b",
+          "text": "0,012 V"
+        },
+        {
+          "id": "c",
+          "text": "0,30 V"
+        },
+        {
+          "id": "d",
+          "text": "30 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La résistance est négligeable, donc u_AB = L di/dt, avec di/dt = 0,120 / 0,040 = 3,0 A/s. Ainsi u_AB = 0,10 × 3,0 = 0,30 V ✓, positive puisque le courant croît. −0,30 V reprend le signe de la f.e.m. e et non celui de la tension. 0,012 V est le produit L × Δi, sans division par la durée. 30 V place L au dénominateur : Δi / (L Δt).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un dipôle RL, dont la bobine est purement inductive, est soumis à un échelon de tension E à t = 0. Comment évolue la tension u_AB aux bornes de la bobine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle vaut E à t = 0, puis décroît jusqu'à zéro"
+        },
+        {
+          "id": "b",
+          "text": "Elle vaut zéro à t = 0, puis croît jusqu'à E"
+        },
+        {
+          "id": "c",
+          "text": "Elle reste nulle, car la bobine se comporte comme un fil"
+        },
+        {
+          "id": "d",
+          "text": "Elle vaut E à t = 0, puis reste égale à E"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À t = 0, i = 0 et toute la tension E est aux bornes de la bobine. Puis i croît, di/dt diminue, et u_AB = L di/dt (r = 0) décroît vers zéro en régime permanent ✓ : u_AB = E e^(−t/τ). Une tension qui part de zéro et croît vers E est celle du résistor, pas celle de la bobine. « Reste nulle » applique au début l'équivalent du régime permanent. « Reste égale à E » oublie que di/dt tend vers zéro.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la seule affirmation exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une bobine placée dans un champ magnétique constant est le siège d'une f.e.m. induite"
+        },
+        {
+          "id": "b",
+          "text": "Un transformateur peut abaisser une tension continue"
+        },
+        {
+          "id": "c",
+          "text": "La constante de temps τ renseigne sur la durée du régime transitoire"
+        },
+        {
+          "id": "d",
+          "text": "À l'établissement, la tension aux bornes d'une bobine de résistance non nulle croît jusqu'à E"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La constante de temps τ = L/R chiffre le retard avec lequel s'établit le régime permanent : elle renseigne sur la durée du transitoire ✓. Un champ constant n'induit rien. Un transformateur ne fonctionne qu'en alternatif, car un courant continu crée un champ constant. À l'établissement, la tension de la bobine part de E et décroît vers rE/R : elle ne croît pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une bobine d'inductance L = 470 mH et de résistance r = 10 Ω est parcourue de A vers B par un courant i(t) = 0,006 t² (i en A, t en s). Quelle est l'expression de u_AB, en volts (coefficients arrondis) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u_AB = 0,0028 t + 0,060 t²"
+        },
+        {
+          "id": "b",
+          "text": "u_AB = 0,0056 t + 0,060 t²"
+        },
+        {
+          "id": "c",
+          "text": "u_AB = 0,0028 t² + 0,12 t"
+        },
+        {
+          "id": "d",
+          "text": "u_AB = −0,0056 t + 0,060 t²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive : di/dt = 0,012 t. Donc u_AB = L di/dt + r i = 0,47 × 0,012 t + 10 × 0,006 t² = 0,0056 t + 0,060 t² ✓ (0,00564 arrondi). Le coefficient 0,0028 vient d'une dérivée de t² prise égale à t. L'expression 0,0028 t² + 0,12 t intervertit les rôles : L i + r di/dt. Le signe − devant le terme inductif confond la tension avec la f.e.m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une bobine (L = 1,8 H, R = 8 Ω) est alimentée par un générateur, K étant fermé depuis longtemps. En dérivation sur la bobine, un moteur est monté en série avec une diode branchée en sens inverse du courant du générateur. Pourquoi le moteur ne tourne-t-il pas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bobine se comporte comme un fil et court-circuite le moteur"
+        },
+        {
+          "id": "b",
+          "text": "L'auto-induction de la bobine empêche tout courant de s'établir"
+        },
+        {
+          "id": "c",
+          "text": "La diode est bloquée : aucun courant ne traverse la branche du moteur"
+        },
+        {
+          "id": "d",
+          "text": "La tension aux bornes de la bobine est trop faible pour lancer le moteur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant du générateur traverse la bobine dans le sens qui polarise la diode en inverse : la diode est bloquée et la branche du moteur ne reçoit aucun courant ✓. La bobine n'est pas un fil : en régime permanent, sa tension vaut r I et n'est pas nulle, mais le moteur n'en profite pas pour la même raison. L'auto-induction ne retarde que le régime transitoire, le courant est établi depuis longtemps. Même une tension plus élevée ne ferait pas tourner le moteur : la diode resterait bloquée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi l'intensité du courant dans une bobine ne peut-elle pas sauter brusquement d'une valeur à une autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'énergie ½ L i² ne peut pas varier d'un coup : il faudrait pour cela une puissance infinie"
+        },
+        {
+          "id": "b",
+          "text": "La résistance r de la bobine ralentit toute variation du courant qui la traverse, quelle que soit sa valeur"
+        },
+        {
+          "id": "c",
+          "text": "Le générateur ne peut pas fournir un courant qui varie d'un coup, quel que soit le circuit"
+        },
+        {
+          "id": "d",
+          "text": "La diode impose une évolution progressive du courant, quel que soit le circuit alimenté"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'énergie magnétique ½ L i² dépend de i : un saut de i la ferait varier instantanément, ce qui demanderait une puissance infinie ✓. La résistance r limite la valeur finale du courant, pas sa rapidité de variation. Un générateur idéal impose sa tension, et c'est la bobine qui limite di/dt. Une diode n'existe pas dans tous les circuits à bobine, et elle ne crée pas la continuité du courant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un circuit série en régime permanent, une pile de f.e.m. 6,0 V débite dans une bobine (L = 60 mH, r inconnue) et un résistor de 50 Ω, dont la tension est de 5,0 V. Quelle énergie magnétique la bobine emmagasine-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,30 mJ"
+        },
+        {
+          "id": "b",
+          "text": "0,43 mJ"
+        },
+        {
+          "id": "c",
+          "text": "0,60 mJ"
+        },
+        {
+          "id": "d",
+          "text": "3,0 mJ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le courant vaut I₀ = 5,0 / 50 = 0,10 A. L'énergie est E_L = ½ L I₀² = 0,5 × 0,060 × (0,10)² = 3,0 × 10⁻⁴ J = 0,30 mJ ✓. 0,43 mJ vient de I = E/50 = 0,12 A, qui oublie la résistance de la bobine. 0,60 mJ oublie le facteur ½. 3,0 mJ oublie le carré de I₀.",
+      "difficulty": 2
+    }
+  ]
+}
