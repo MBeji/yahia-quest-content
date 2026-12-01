@@ -166,3 +166,39 @@ bascule : `x1="257.5" y1="22.4" x2="257.5" y2="190"`.
 - **Résumé** : une puce par section et rien d'inventé, sauf la formulation relevée en m7.
 - **Notation** : pas de LaTeX, pas de `$…$` en ligne (les 5 blocs `$$` sont en Unicode), le logarithme est noté
   « Log » comme dans le manuel, et toutes les unités sont SI.
+
+## Revérification (après corrections de l'auteur)
+
+Je n'ai revérifié que les points signalés par le coordinateur. Les questions réécrites ont été re-résolues à
+l'aveugle, puis comparées à leur clé (script `scratchpad/audit-01`).
+
+- **Défi #1** (τ = 20 ms, E = 10 V) :
+  - en charge, u_C(τ) = 6,32 V : a est vraie ;
+  - en décharge, u_C(τ) = 3,68 V : b est fausse ;
+  - la tangente de décharge coupe l'axe à τ = 20 ms : c est vraie ;
+  - à τ, i = 0,37·I₀ : d est fausse ;
+  - 6,9·τ = 138 ms ≈ 0,14 s : e est vraie.
+  Ma résolution donne {a, c, e}, ce qui correspond à la clé. Le rappel est remplacé par une application : **M1 levé**.
+- **Défi #6** : C est multiplié par 5 × 2 = 10, donc la durée aussi. Ma résolution donne « Multipliée par 10 »,
+  qui est la clé c. Les distracteurs (÷10, ×2,5, ×5) sont justes : **m6 levé**.
+- **Boss #3** : le diagnostic de 40 kΩ (E/Q₀ = 6,0/1,5·10⁻⁴) est juste : **m5 levé**.
+- **Boss #4** : t = 20·Log 9 = 43,9 ms ≈ 44 ms, ce qui correspond à la clé c. Les distracteurs se vérifient :
+  20·Log(9/8) = 2,4 ms, τ = 20 ms et 4,6τ = 92 ms. La réponse ne figure plus dans le tableau du cours :
+  **m3 levé**.
+- **Boss #6** : la lecture de la courbe (1) donne R = 15 kΩ, ce qui correspond à la clé d. Le distracteur
+  6,9 kΩ se vérifie : sur la courbe (2), u_R = 7,6 V vers 68,8 ms. Les options sont triées : **m4 levé**.
+- **Quiz #9** : U₁ = √72 = 8,49 V ≈ 8,5 V, ce qui correspond à la clé d. Les options sont triées. La tâche n'est
+  plus un re-chiffrage de l'exemple : **m8 levé**.
+- **Révision #6** : la ligne SVG de longueur nulle a été supprimée (m9b).
+- **cours.md** :
+  - le texte retient k ≈ 0,307 V·s⁻¹ (m1) ;
+  - le tableau d'ancrage est annoncé comme « valeurs d'illustration calculées » et la ligne « τ = RC » est
+    retirée (m2) ;
+  - chaque `##` est précédé d'une ligne vide (m9a).
+- **resume.md** : la puce « Intensité algébrique » est reformulée en « armature reliée au pôle + » (m7).
+- **Gates** :
+  - `content:tranche --chapters 01` : 0/29 clé la plus longue ; positions de clé a 24 % · b 31 % · c 24 % ·
+    d 21 % ; aucune paire proche.
+  - `content:qa:strict` : rien sur ce chapitre.
+
+**Verdict : 0 BLOCKER, 0 MAJOR, 0 MINOR ouvert. Le chapitre peut partir.**
