@@ -1,0 +1,183 @@
+{
+  "title": "⭐ Exercice : Premiers réflexes de filtrage",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont vraies pour le filtre RC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le filtre RC est un exemple de quadripôle"
+        },
+        {
+          "id": "b",
+          "text": "Il transmet sans atténuation les signaux de fréquences élevées"
+        },
+        {
+          "id": "c",
+          "text": "Sa bande passante à −3 dB est l'intervalle [0 ; N_h]"
+        },
+        {
+          "id": "d",
+          "text": "Sa transmittance maximale, à vide, est T₀ = 1"
+        },
+        {
+          "id": "e",
+          "text": "Il amplifie les signaux de faible fréquence"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le filtre RC est un quadripôle ✓ ; sa bande passante à −3 dB est [0 ; N_h] ✓ ; à vide, sa transmittance maximale vaut T₀ = 1 ✓. Il atténue les signaux de fréquences élevées au lieu de les transmettre, et il n'amplifie jamais : même aux basses fréquences, la sortie ne dépasse pas l'entrée.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque valeur de T ou de G à ce qu'elle indique sur le signal d'entrée d'un filtre.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "T = 0,9"
+        },
+        {
+          "id": "l2",
+          "text": "T = 1"
+        },
+        {
+          "id": "l3",
+          "text": "T = 5"
+        },
+        {
+          "id": "l4",
+          "text": "G = −20 dB"
+        },
+        {
+          "id": "r1",
+          "text": "La sortie est un peu plus petite que l'entrée"
+        },
+        {
+          "id": "r2",
+          "text": "La sortie a la même amplitude que l'entrée"
+        },
+        {
+          "id": "r3",
+          "text": "La sortie est cinq fois plus grande que l'entrée"
+        },
+        {
+          "id": "r4",
+          "text": "La sortie est dix fois plus petite que l'entrée"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "T = 0,9 < 1 : atténuation légère ; T = 1 : même amplitude ; T = 5 > 1 : amplification d'un facteur 5 ; G = −20 dB donne T = 10^(−1) = 0,1 : sortie dix fois plus petite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur ce schéma de filtre en convention récepteur, une des quatre grandeurs est mal orientée. Laquelle ?\n<svg viewBox=\"0 0 340 150\"><title>Schéma d'un filtre avec ses quatre grandeurs fléchées : i_E et i_S entrant dans le quadripôle, u_S fléchée vers S et u_E fléchée vers M</title><rect x=\"130.0\" y=\"32.0\" width=\"80.0\" height=\"96.0\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"56.0\" x2=\"130.0\" y2=\"56.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"56.0\" x2=\"280.0\" y2=\"56.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"108.0\" x2=\"280.0\" y2=\"108.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"60.0\" cy=\"56.0\" r=\"3.6\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"60.0\" cy=\"108.0\" r=\"3.6\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"280.0\" cy=\"56.0\" r=\"3.6\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"280.0\" cy=\"108.0\" r=\"3.6\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"170.0\" y=\"80.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Filtre</text><text x=\"60.0\" y=\"48.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"280.0\" y=\"48.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"60.0\" y=\"124.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"280.0\" y=\"124.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><line x1=\"80.0\" y1=\"42.0\" x2=\"108.0\" y2=\"42.0\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><polygon points=\"116.0,42.0 108.0,45.6 108.0,38.4\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1\"/><text x=\"98.0\" y=\"36.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i_E</text><line x1=\"260.0\" y1=\"42.0\" x2=\"232.0\" y2=\"42.0\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><polygon points=\"224.0,42.0 232.0,38.4 232.0,45.6\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1\"/><text x=\"242.0\" y=\"36.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i_S</text><line x1=\"86.0\" y1=\"59.0\" x2=\"86.0\" y2=\"97.0\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"86.0,105.0 82.4,97.0 89.6,97.0\" fill=\"#b45309\" stroke=\"none\" stroke-width=\"1\"/><text x=\"76.0\" y=\"84.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_E</text><line x1=\"254.0\" y1=\"105.0\" x2=\"254.0\" y2=\"67.0\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"254.0,59.0 257.6,67.0 250.4,67.0\" fill=\"#b45309\" stroke=\"none\" stroke-width=\"1\"/><text x=\"264.0\" y=\"84.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_S</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'intensité i_E"
+        },
+        {
+          "id": "b",
+          "text": "L'intensité i_S"
+        },
+        {
+          "id": "c",
+          "text": "La tension u_E"
+        },
+        {
+          "id": "d",
+          "text": "La tension u_S"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En convention récepteur, i_E et i_S entrent dans le quadripôle, et chaque tension est fléchée vers la borne par laquelle le courant correspondant entre : de M vers E pour u_E, de M vers S pour u_S. Ici u_E est fléchée de E vers M : c'est elle qui est à l'envers ✓. Les deux courants entrent bien dans la boîte, et u_S est correctement fléchée.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre est alimenté par une tension sinusoïdale d'amplitude U_Em = 4,00 V. À la fréquence N = 2·10³ Hz, on mesure à sa sortie U_Sm = 0,80 V. Calculer le gain du filtre à cette fréquence, en dB (arrondi au dixième).",
+      "answerKey": {
+        "value": -14.0,
+        "tolerance": 0.2,
+        "unit": "dB"
+      },
+      "explanation": "T = U_Sm/U_Em = 0,80/4,00 = 0,20, puis G = 20 log 0,20 = 20 × (−0,699) ≈ −14 dB ✓ : négatif car T < 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre RC, utilisé à vide, est excité à sa fréquence de coupure haute N_h par une tension de valeur maximale U_Em = 4√2 V. Calculer l'amplitude de la tension de sortie, en V.",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "Le filtre RC à vide a T₀ = 1 ; à la fréquence de coupure, T = T₀/√2 = 1/√2. Donc U_Sm = T × U_Em = 4√2/√2 = 4,0 V ✓ (à l'entrée, 4√2 ≈ 5,66 V).",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger dans l'ordre les étapes qui permettent de lire la fréquence de coupure haute N_h sur la courbe de réponse en gain d'un filtre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tracer la droite horizontale à ce niveau"
+        },
+        {
+          "id": "b",
+          "text": "Lire le gain maximal G₀ sur le palier de la courbe"
+        },
+        {
+          "id": "c",
+          "text": "Lire l'abscisse du point où la droite coupe la courbe"
+        },
+        {
+          "id": "d",
+          "text": "Calculer le niveau de coupure G₀ − 3 dB"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On lit d'abord G₀ sur le palier, on en déduit le niveau de coupure G₀ − 3 dB, on trace la droite horizontale à ce niveau, puis on lit l'abscisse de son intersection avec la courbe : c'est N_h. Chaque étape a besoin du résultat de la précédente.",
+      "difficulty": 2
+    }
+  ]
+}
