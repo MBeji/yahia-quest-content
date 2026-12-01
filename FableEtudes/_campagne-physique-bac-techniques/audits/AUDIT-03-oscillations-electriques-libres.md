@@ -196,3 +196,19 @@ et remplacer « : (e) est juste ✓ » par « : E_C et E_L ne sont jamais nulles
   pas de `> - `, pas de `>` seul, pas de chiffres arabes-indiens. Tous les SVG ont un viewBox et une encre
   foncée.
 - **Résumé** : il reprend les 8 sections, sans rien inventer. Le défaut de signe de M1 y est repris (puce 1).
+
+## Revérification (après les corrections de l'auteur)
+
+Je n'ai revérifié que les points corrigés. Les questions ont été re-résolues à l'aveugle, avant de lire la clé.
+
+- **M1** : corrigé. Le cours (l. 16) dit maintenant que Y₂ est branchée en A, que u_AM = −R₀·i et qu'on trace u_R₀ = −u_AM = R₀·i. C'est cohérent avec le schéma (u_R₀ = u_MA). La puce 1 du résumé est corrigée. L'étape 3 de l'exemple du bilan d'énergie dit « courbe de u_R₀ = R₀·i (tracée à partir de la voie Y₂) ».
+- **M2** : corrigé. Nouvel exemple recalculé : I₀ = 6,0/120 = 50 mA ; ω₀ = 1/√(2,0·10⁻² × 5,0·10⁻⁷) = 1,0·10⁴ rad·s⁻¹ ; Q_m = I₀/ω₀ = 5,0 µC ; U_m = 10 V ; ½·L·I₀² = ½·C·U_m² = 25 µJ ; I₀ = 5,4/120 = 45 mA ; r = 0,60/0,045 = 13,3 Ω, donc « ≈ 13 Ω ». Tout est juste. Les boss #3 et #5 ne rejouent plus le cours.
+- **M3** : corrigé. Pour le défi #4, avec E_L = 8·E_C, on a E_C = E/9, donc |u_C| = 12/3 = **4,0 V**, et la clé vaut 4.0. Les valeurs des distracteurs dans l'explication (4,24 V et 8,49 V) sont justes. Détail sans effet : l'explication écrit « 4 V », alors que « 4,0 V » serait plus cohérent avec le reste.
+- **M4** : corrigé. Pour le quiz #6, la clé reste a. Les distracteurs b et c sont plausibles et réfutés dans l'explication. La clé n'est pas l'option la plus longue (79 caractères, contre 86 et 82).
+- **m2** : corrigé. Pour la révision #2, le 5ᵉ minimum tombe à T/2 + 4T = 4,5 × 4,4 = **19,8 ms**, et la clé vaut 19.8. La question ne recoupe plus le boss #6.
+- **m3** : corrigé. Pour la révision #4, l'option d (remplacer q par C·u_C, d'où L·C·d²u_C/dt² + R·C·du_C/dt + u_C = 0) est juste. Elle ne peut venir qu'après b, car elle part de l'équation en q avec R. L'ordre c, a, e, b, d est donc unique.
+- **m4–m6** : corrigés. Le cours dit maintenant 10,05 mH et 0,5 %, porte la mention « (valeurs d'illustration, proches de l'exercice résolu du manuel) » et ajoute « (définie plus bas) » après T₀ à la l. 86.
+- **m7** : corrigé. L'explication du défi #6 ne cite plus aucune lettre.
+- **Gates** : `content:qa` donne 0 erreur (seulement l'avertissement de matière « un seul domaine »). `content:tranche --chapters 03` : aucune fuite par la longueur.
+
+**Verdict de revérification : les 4 MAJOR et les MINOR m2 à m7 sont corrigés, sans nouveau défaut. Le chapitre peut partir.** m1 (recoupement avec le boss #5 de bac-info) reste en l'état, comme le rapport le recommandait.
