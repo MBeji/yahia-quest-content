@@ -1,0 +1,245 @@
+{
+  "title": "Test de compréhension ⭐ : Le condensateur et le dipôle RC",
+  "questions": [
+    {
+      "prompt": "Dans le montage de charge et de décharge, K est en position 1 : l'aiguille du galvanomètre dévie puis revient à zéro. On ouvre K, puis on le referme en position 1. Que fait l'aiguille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle dévie à nouveau dans le même sens, puisque le générateur est reconnecté"
+        },
+        {
+          "id": "b",
+          "text": "Elle dévie dans le sens contraire, comme lors d'une décharge"
+        },
+        {
+          "id": "c",
+          "text": "Elle reste à zéro : le condensateur est déjà chargé sous cette tension"
+        },
+        {
+          "id": "d",
+          "text": "Elle oscille autour de zéro tant que K reste fermé en position 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après la charge, la tension entre les armatures égale celle du générateur : en refermant K en position 1, il n'y a plus de charge à déplacer, donc aucun courant et l'aiguille reste à zéro ✓. Une nouvelle déviation dans le même sens supposerait que le condensateur puisse encore absorber des charges sous la même tension ; une déviation en sens contraire n'apparaît qu'à la décharge, en position 2 ; il n'y a pas d'oscillation dans ce circuit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux DEL D1 et D2, montées tête-bêche, sont en série avec un résistor et un condensateur. K en position 1 (charge) : seule D1 s'allume. Que se passe-t-il quand K passe en position 2, le condensateur étant chargé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seule D2 s'allume, car le courant de décharge a changé de sens"
+        },
+        {
+          "id": "b",
+          "text": "Seule D1 reste allumée : le courant garde le sens de la charge"
+        },
+        {
+          "id": "c",
+          "text": "D1 et D2 s'allument ensemble : le courant peut aller dans les deux sens"
+        },
+        {
+          "id": "d",
+          "text": "Aucune ne s'allume : un condensateur chargé ne débite aucun courant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pendant la décharge, des électrons reviennent par le résistor : le courant circule en sens contraire de celui de la charge. Une DEL ne conduit que dans un sens, donc c'est D2, montée en sens inverse, qui s'allume ✓. D1 reste éteinte puisque le courant ne passe plus dans son sens ; les deux DEL ne peuvent pas conduire en même temps ; et un condensateur chargé se décharge bel et bien dès qu'on le ferme sur le résistor.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans la formule C = ε·S/e d'un condensateur plan, dans quelle unité la permittivité absolue ε du diélectrique s'exprime-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En farads mètre (F·m)"
+        },
+        {
+          "id": "b",
+          "text": "En farads par mètre carré (F·m⁻²)"
+        },
+        {
+          "id": "c",
+          "text": "En farads (F), comme la capacité"
+        },
+        {
+          "id": "d",
+          "text": "En farads par mètre (F·m⁻¹)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De C = ε·S/e on tire ε = C·e/S : farad × mètre / mètre carré = F·m⁻¹ ✓. L'unité F·m oublie que S est au dénominateur de ε ; F·m⁻² oublie de multiplier par e ; et ε n'est pas une capacité, c'est une propriété du diélectrique (ε₀ ≈ 8,8·10⁻¹² F·m⁻¹).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut ralentir la décharge d'un condensateur dans un résistor de résistance R réglable. Que faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diminuer R, pour que τ augmente"
+        },
+        {
+          "id": "b",
+          "text": "Augmenter la tension E, pour que τ augmente"
+        },
+        {
+          "id": "c",
+          "text": "Diminuer C, pour que τ augmente"
+        },
+        {
+          "id": "d",
+          "text": "Augmenter R, pour que τ augmente"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La décharge est d'autant plus lente que la constante de temps τ = R·C est grande : à C fixée, il faut augmenter R ✓. Diminuer R ou diminuer C fait baisser le produit R·C et accélère la décharge ; et τ ne dépend pas de la tension E.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur de courant idéal débite un courant constant I dans un condensateur neutre : la tension à ses bornes vérifie u_C = k·t (droite passant par l'origine). Que représente le quotient I/k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La capacité C du condensateur"
+        },
+        {
+          "id": "b",
+          "text": "La charge q portée par le condensateur à l'instant t"
+        },
+        {
+          "id": "c",
+          "text": "La constante de temps τ du circuit"
+        },
+        {
+          "id": "d",
+          "text": "L'inverse 1/C de la capacité"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À courant constant q = I·t, et q = C·u_C = C·k·t : en comparant, I = C·k, donc C = I/k ✓ (k = I/C est la pente de la droite). Le quotient k/I serait l'inverse 1/C ; la charge q = I·t dépend du temps, alors que I/k n'en dépend pas ; et τ = R·C n'apparaît pas dans un montage sans résistor.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la dimension du produit R·C, avec R en ohms et C en farads ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une durée (en secondes)"
+        },
+        {
+          "id": "b",
+          "text": "Une fréquence (en hertz)"
+        },
+        {
+          "id": "c",
+          "text": "Une charge (en coulombs)"
+        },
+        {
+          "id": "d",
+          "text": "Une tension (en volts)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R = u/i et C = q/u, donc R·C = (u/i)·(q/u) = q/i : une charge divisée par une intensité, c'est-à-dire une durée, en secondes (Ω·F = s) ✓. C'est pourquoi τ = R·C se compare à des instants. Une fréquence serait l'inverse 1/(R·C) ; une charge ou une tension ne s'obtiennent pas en divisant q par i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pendant la charge d'un condensateur initialement neutre sous un échelon E, on cherche la solution u_C(t) = A·e^(−αt) + B de l'équation différentielle. Quelles valeurs obtient-on pour A et B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A = E et B = −E"
+        },
+        {
+          "id": "b",
+          "text": "A = E et B = 0"
+        },
+        {
+          "id": "c",
+          "text": "A = E et B = E"
+        },
+        {
+          "id": "d",
+          "text": "A = −E et B = E"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À t = 0, u_C = 0 donne A + B = 0, donc B = −A ; en reportant dans l'équation, on trouve A = −E, d'où B = E et α = 1/τ ✓ : u_C = E(1 − e^(−t/τ)) tend bien vers E. A = E et B = 0 est la solution de la décharge ; A = E et B = −E donne u_C(0) = 0 mais une tension finale −E ; A = E et B = E donne u_C(0) = 2E.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle équation vérifie l'intensité i(t) pendant la décharge d'un dipôle RC de constante de temps τ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i + (1/τ)·∫ i dt = E/R"
+        },
+        {
+          "id": "b",
+          "text": "i + (1/τ)·∫ i dt = 0"
+        },
+        {
+          "id": "c",
+          "text": "i − (1/τ)·∫ i dt = 0"
+        },
+        {
+          "id": "d",
+          "text": "i + τ·∫ i dt = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La loi des mailles u_C + R·i = 0, avec u_C = (1/C)·∫ i dt, donne en divisant par R : i + (1/(R·C))·∫ i dt = 0, soit i + (1/τ)·∫ i dt = 0 ✓. Le second membre E/R est celui de la charge ; le signe − et le facteur τ à la place de 1/τ ne découlent d'aucune étape de la mise en équation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On charge un condensateur de 0 à 4,0 V, puis de 4,0 V à 12 V. L'énergie ajoutée pendant la seconde étape vaut combien de fois l'énergie emmagasinée à la fin de la première ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 fois"
+        },
+        {
+          "id": "b",
+          "text": "3 fois"
+        },
+        {
+          "id": "c",
+          "text": "8 fois"
+        },
+        {
+          "id": "d",
+          "text": "9 fois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E_C = ½·C·u² : à 4,0 V elle vaut ½·C·16 = 8·C ; à 12 V, ½·C·144 = 72·C. L'énergie ajoutée est 72·C − 8·C = 64·C, soit 8 fois la première ✓. Le facteur 2 suppose l'énergie proportionnelle à u ((12 − 4)/4) ; le facteur 3 est le rapport des tensions ; le facteur 9 est le rapport des énergies totales, ce qui ne retire pas l'énergie déjà stockée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La charge q(t) d'un condensateur en charge vérifie 0,12·dq/dt + q = 12·10⁻⁵ (unités SI). Quelle est la charge finale Q₀ du condensateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14 µC"
+        },
+        {
+          "id": "b",
+          "text": "120 µC"
+        },
+        {
+          "id": "c",
+          "text": "1,0 mC"
+        },
+        {
+          "id": "d",
+          "text": "0,12 C"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand t tend vers l'infini, dq/dt tend vers 0 et il reste q = 12·10⁻⁵ C = 120 µC ✓ : le second membre de τ·dq/dt + q = C·E est la charge finale Q₀. La valeur 14 µC multiplie ce second membre par τ ; 1,0 mC le divise par τ ; 0,12 C prend le coefficient τ pour la charge.",
+      "difficulty": 2
+    }
+  ]
+}

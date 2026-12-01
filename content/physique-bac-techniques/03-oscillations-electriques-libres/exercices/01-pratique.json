@@ -1,0 +1,128 @@
+{
+  "title": "⭐ Exercice : Premiers pas dans le circuit oscillant",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "L'équation de la charge d'un circuit RLC série libre, de résistance totale R, peut s'écrire d²q/dt² + (1/τ)·dq/dt + ω₀²·q = 0. Quelle est l'expression de τ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ = R·C"
+        },
+        {
+          "id": "b",
+          "text": "τ = R/L"
+        },
+        {
+          "id": "c",
+          "text": "τ = L/R"
+        },
+        {
+          "id": "d",
+          "text": "τ = √(L·C)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En identifiant (1/τ) avec R/L, on obtient τ = L/R, qui s'exprime en H/Ω = s : c'est bien une durée ✓. L'expression R·C est la constante de temps du dipôle RC du premier chapitre. Le rapport R/L est 1/τ, qui s'exprime en s⁻¹. Le produit √(LC) vaut 1/ω₀, c'est-à-dire T₀/2π, et ne contient pas la résistance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un condensateur initialement déchargé est relié à un dipôle RL qui n'est parcouru par aucun courant ; le circuit ne contient aucun générateur. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne se passe rien : le circuit ne contient aucune énergie"
+        },
+        {
+          "id": "b",
+          "text": "Des oscillations amorties apparaissent, car la bobine fournit de l'énergie"
+        },
+        {
+          "id": "c",
+          "text": "Des oscillations non amorties apparaissent, car la résistance est faible"
+        },
+        {
+          "id": "d",
+          "text": "Le condensateur se charge lentement, sans osciller"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une charge nulle et un courant nul signifient E_C = E_L = 0 : sans générateur, il n'y a aucune énergie à échanger, donc aucune oscillation ✓. Une bobine ne crée pas d'énergie, elle ne fait que la stocker sous forme magnétique. Des oscillations non amorties demanderaient de l'énergie initiale et R = 0. Un condensateur ne se charge pas spontanément en l'absence de générateur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un circuit RLC en régime libre, la résistance du résistor est R₀ = 100 Ω. À un instant où l'intensité vaut 20 mA, on mesure p = dE/dt = −45 mW. Quelle est la résistance r de la bobine, en Ω ?",
+      "answerKey": {
+        "value": 12.5,
+        "tolerance": 0.2,
+        "unit": "Ω"
+      },
+      "explanation": "Comme dE/dt = −R·i², la résistance totale vaut R = −p/i² = 45·10⁻³ / (20·10⁻³)² = 45·10⁻³ / 4,0·10⁻⁴ = 112,5 Ω. Elle est la somme R = R₀ + r, donc r = 112,5 − 100 = 12,5 Ω ✓ (oublier de soustraire R₀ donnerait 112,5 Ω ; oublier le carré de i donnerait 2,25 Ω).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capteur d'humidité capacitif est branché avec une bobine d'inductance L = 200 mH. Le circuit LC oscille à la fréquence propre N₀ = 31 850 Hz. Quelle est la capacité C du capteur, en pF ?",
+      "answerKey": {
+        "value": 125,
+        "tolerance": 1,
+        "unit": "pF"
+      },
+      "explanation": "De N₀ = 1/(2π√(LC)) on tire C = 1/(4π²·N₀²·L) = 1 / (4π² × (31 850)² × 0,200) ≈ 1,25·10⁻¹⁰ F = 125 pF ✓ (laisser L en mH sans la convertir en henry donnerait un résultat 1000 fois trop grand).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur l'enregistrement de l'énergie électrique E_C = ½·C·u_C² d'un circuit RLC libre (L = 1,0 H ; C = 1,0 µF), deux maxima successifs de E_C sont séparés de 3,3 ms. Comment la pseudo-période T se compare-t-elle à la période propre T₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T = 3,3 ms : T est inférieure à T₀ = 6,28 ms"
+        },
+        {
+          "id": "b",
+          "text": "T ≈ 6,6 ms : T est légèrement supérieure à T₀ = 6,28 ms"
+        },
+        {
+          "id": "c",
+          "text": "T ≈ 13 ms : T est environ le double de T₀ = 6,28 ms"
+        },
+        {
+          "id": "d",
+          "text": "T ≈ 1,65 ms : T est très inférieure à T₀ = 6,28 ms"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E_C est maximale à chaque extremum de u_C, donc deux fois par pseudo-période : T = 2 × 3,3 = 6,6 ms. Or T₀ = 2π√(LC) = 2π√(1,0 × 1,0·10⁻⁶) = 6,28 ms, donc T est légèrement supérieure à T₀ ✓. Prendre 3,3 ms pour T oublie que E_C a deux fois plus de maxima que u_C n'en a de même signe. Le double ou le quart de cette durée confondent la période de E_C avec celle de la tension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la voie Y₂, branchée aux bornes du résistor R₀ d'un circuit RLC libre, on mesure la tension u_R₀. Quelle expression donne l'énergie magnétique E_L de la bobine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E_L = ½·L·u_R₀²"
+        },
+        {
+          "id": "b",
+          "text": "E_L = ½·(L/R₀)·u_R₀²"
+        },
+        {
+          "id": "c",
+          "text": "E_L = ½·C·u_R₀²"
+        },
+        {
+          "id": "d",
+          "text": "E_L = ½·(L/R₀²)·u_R₀²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'intensité se lit sur la voie Y₂ par i = u_R₀/R₀ ; en reportant dans E_L = ½·L·i², on obtient E_L = ½·(L/R₀²)·u_R₀² ✓. L'expression ½·L·u_R₀² oublie de diviser par R₀ : elle traiterait u_R₀ comme une intensité. Avec L/R₀ seul, le carré de R₀ est perdu. L'expression ½·C·u_R₀² est celle d'un condensateur sous la tension u_R₀, ce que la bobine n'est pas.",
+      "difficulty": 2
+    }
+  ]
+}
