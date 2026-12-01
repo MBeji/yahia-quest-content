@@ -56,13 +56,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un passe-bas actif inverseur a une résistance d'entrée R₂ = 600 Ω et une capacité C = 0,22 µF ; sa résistance de rétroaction R₁ vaut la moitié de R₂. Calculer sa fréquence de coupure haute N_h, en hertz.",
+      "prompt": "On veut un passe-bas actif inverseur de résistance d'entrée R₂ = 600 Ω, de gain maximal G₀ = −6 dB et de fréquence de coupure haute N_h = 2,4 kHz. Calculer la capacité C, en nanofarads.",
       "answerKey": {
-        "value": 2410,
-        "tolerance": 30,
-        "unit": "Hz"
+        "value": 221,
+        "tolerance": 5,
+        "unit": "nF"
       },
-      "explanation": "N_h = 1/(2πR₁C) avec R₁ = R₂/2 = 300 Ω : N_h = 1/(2π × 300 × 0,22·10⁻⁶) = 1/(4,15·10⁻⁴) ≈ 2410 Hz ✓. Utiliser R₂ = 600 Ω dans la formule donnerait 1205 Hz : la coupure dépend de la résistance de la boucle de retour, pas de celle d'entrée.",
+      "explanation": "G₀ = 20 log(R₁/R₂) = −6 dB donne R₁/R₂ = 10^(−6/20) ≈ 0,50, donc R₁ ≈ 300 Ω. Puis N_h = 1/(2πR₁C) donne C = 1/(2π × 300 × 2400) ≈ 2,2·10⁻⁷ F ≈ 221 nF ✓. Utiliser R₂ = 600 Ω dans N_h donnerait 110 nF : la coupure dépend de la résistance de la boucle de retour.",
       "difficulty": 2
     },
     {
@@ -79,7 +79,7 @@
         },
         {
           "id": "c",
-          "text": "L'A.O. d'un filtre actif alimenté sous ± 15 V ne peut pas fournir une tension de sortie d'amplitude supérieure à environ 15 V"
+          "text": "Un passe-bas actif de T₀ = 10 alimenté sous ± 15 V transmet sans écrêtage un signal d'amplitude 2,0 V aux très basses fréquences"
         },
         {
           "id": "d",
@@ -93,21 +93,20 @@
       "answerKey": {
         "correct": [
           "a",
-          "c",
           "d"
         ]
       },
-      "explanation": "Un filtre passif n'a que des composants passifs, donc T ≤ 1 et G ≤ 0 ✓. La sortie d'un A.O. est limitée par son alimentation (± 15 V) : au-delà, il y a saturation ✓. Pour le passe-bas actif, G₀ = 20 log(R₁/R₂) = 20 log 0,25 ≈ −12 dB ✓ : actif ne veut pas dire amplificateur, car le gain dépend de R₁/R₂. Le passe-bande RLC est passif : il ne contient ni A.O. ni source d'énergie, et la bobine n'est pas un composant actif.",
+      "explanation": "Un filtre passif n'a que des composants passifs, donc T ≤ 1 et G ≤ 0 ✓. Avec T₀ = 10, un signal de 2,0 V demanderait 20 V en sortie, plus que l'alimentation de ± 15 V : l'A.O. sature et écrête, donc l'affirmation est fausse. Pour le passe-bas actif, G₀ = 20 log(R₁/R₂) = 20 log 0,25 ≈ −12 dB ✓ : actif ne veut pas dire amplificateur, car le gain dépend de R₁/R₂. Le passe-bande RLC est passif : il ne contient ni A.O. ni source d'énergie, et la bobine n'est pas un composant actif.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un filtre passe-bande RLC série a pour fréquence propre N₀ = 1,00 kHz, pour facteur de qualité Q = 5,0 et pour transmittance maximale T₀ = 0,80. Calculer sa transmittance T pour N = 1,20 kHz.",
+      "prompt": "Un filtre passe-bande RLC série a pour fréquence propre N₀ = 800 Hz, pour facteur de qualité Q = 8,0 et pour transmittance maximale T₀ = 0,60. Calculer sa transmittance T pour N = 900 Hz.",
       "answerKey": {
-        "value": 0.38,
+        "value": 0.28,
         "tolerance": 0.01
       },
-      "explanation": "On applique T = T₀/√(1 + Q²(N/N₀ − N₀/N)²). Ici N/N₀ − N₀/N = 1,20 − 0,833 = 0,367, donc Q²(…)² = 25 × 0,134 = 3,36 et T = 0,80/√(1 + 3,36) = 0,80/2,09 ≈ 0,38 ✓. Oublier T₀ donnerait 0,48 ; remplacer N/N₀ − N₀/N par N/N₀ − 1 donnerait 0,57, valeur qui ne tient pas compte du terme N₀/N.",
+      "explanation": "On applique T = T₀/√(1 + Q²(N/N₀ − N₀/N)²). Ici N/N₀ − N₀/N = 1,125 − 0,889 = 0,236, donc Q²(…)² = 64 × 0,0557 = 3,57 et T = 0,60/√(1 + 3,57) = 0,60/2,14 ≈ 0,28 ✓. Oublier T₀ donnerait 0,47 ; remplacer N/N₀ − N₀/N par N/N₀ − 1 donnerait 0,42, valeur qui ne tient pas compte du terme N₀/N.",
       "difficulty": 2
     },
     {

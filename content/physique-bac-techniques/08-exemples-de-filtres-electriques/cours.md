@@ -31,7 +31,7 @@ Sur l'écran, la courbe rouge est u_S et la courbe bleue u_E. Pour trouver la co
 
 ::: exemple Exploiter les mesures du passe-bas RC
 
-1. À 50 Hz les deux courbes sont confondues : U_Sm ≈ U_Em, donc T ≈ 1 et G₀ = 0 dB. À 5 kHz, U_Sm ≈ 1,0 V pour U_Em = 5,0 V : le signal est atténué, et u_S est en retard de phase sur u_E.
+1. À 50 Hz (mesure non représentée), on relève U_Sm ≈ U_Em : T ≈ 1 et G₀ = 0 dB. À 5 kHz, U_Sm ≈ 1,0 V pour U_Em = 5,0 V : le signal est atténué, et u_S est en retard de phase sur u_E.
 2. La coupure est la fréquence où G = G₀ − 3 dB = −3 dB. On lit N_h ≈ 1060 Hz pour C = 0,47 µF et N_h ≈ 552 Hz pour C = 0,90 µF.
 3. Le produit N_h × C vaut 1060 × 0,47·10⁻⁶ = 4,98·10⁻⁴ puis 552 × 0,90·10⁻⁶ = 4,97·10⁻⁴ : il est constant, donc N_h est inversement proportionnelle à C.
 4. Avec C = 0,47 µF, on lit N_h ≈ 670 Hz pour R = 500 Ω et N_h ≈ 340 Hz pour R = 1 kΩ : N_h × R vaut 3,35·10⁵ puis 3,4·10⁵, donc N_h est aussi inversement proportionnelle à R.
@@ -162,7 +162,7 @@ Dans le dernier montage (R₂ = 180 Ω), on double R₁ (636 Ω) et on double au
 
 ---
 
-G₀ ne dépend pas de C : elle reste celle de R₁ = 636 Ω, soit 11 dB. N_h dépend de R₁C : ce produit est multiplié par 4, donc N_h est divisée par 4, soit environ 265 Hz (1060 Hz divisés par 4).
+G₀ ne dépend pas de C : il reste celui obtenu avec R₁ = 636 Ω, soit 11 dB. N_h dépend de R₁C : ce produit est multiplié par 4, donc N_h est divisée par 4, soit environ 265 Hz (1060 Hz divisés par 4).
 :::
 
 ::: retenir
@@ -265,8 +265,8 @@ Sur la figure, la courbe du CR est faible aux basses fréquences et tend vers 0 
 > ⚠️ Piège classique : croire qu'à la fréquence de coupure le déphasage du passe-haut vaut +π/2. À N = N_b, Δφ = +π/4 ; la valeur +π/2 n'est qu'une limite pour N très petite, et Δφ diminue quand N augmente.
 
 ::: propriete
-**Passe-haut CR passif** — N_b = 1/(2πRC), T = 1/√(1 + 1/(2πNRC)²) ≤ 1, G ≤ 0, tg Δφ = N_b/N : la sortie est toujours en avance sur l'entrée. Avec les mêmes R et C, la coupure basse du CR est égale à la coupure haute du RC.
-Cas limite : pour une même tension d'entrée, les sorties du RC (tension u_C) et du CR (tension u_R) sont en quadrature et leurs vecteurs de Fresnel ont pour somme celui de u_E, donc T_RC² + T_CR² = 1 pour toute fréquence ; à la coupure, chaque transmittance vaut 1/√2.
+**Passe-haut CR passif** — N_b = 1/(2πRC), T = 1/√(1 + 1/(2πNRC)²) ≤ 1, G ≤ 0, tg Δφ = N_b/N : la sortie est toujours en avance sur l'entrée. Avec les mêmes R et C, la coupure basse du CR est égale à la coupure haute du RC, et, pour une même entrée, T_RC² + T_CR² = 1 à toute fréquence (les vecteurs de Fresnel de u_C et de u_R sont en quadrature et ont pour somme celui de u_E).
+Cas limite : à N = N_b, T = 1/√2 et Δφ = +45°.
 :::
 
 ::: verifie À toi : bien en dessous de la coupure
@@ -365,7 +365,7 @@ Sur la figure, la largeur de chaque courbe au niveau T₀/√2 est la largeur de
 
 ::: propriete
 **Sélectivité** — Un filtre passe-bande est sélectif si ΔN ≪ N₀, ce qui équivaut à Q ≫ 1 ; pour Q ≲ 1, il est non sélectif et ne privilégie aucune fréquence. On a ΔN = N₀/Q = R_t/(2πL) et N₀ = √(N_b N_h) : à L donnée, ΔN ne dépend que de la résistance totale.
-Cas limite : si R_t double, ΔN double et N₀ ne change pas.
+Cas limite : si l'on double L en divisant C par 2, N₀ ne change pas mais ΔN = R_t/(2πL) est divisée par 2 : le filtre devient plus sélectif.
 :::
 
 ::: verifie À toi : retrouver Q

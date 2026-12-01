@@ -138,11 +138,11 @@
         },
         {
           "id": "d",
-          "text": "(R₂/R₁)·u_S + R₂C·du_S/dt = −u_E"
+          "text": "u_S + RC·∫u_S dt = u_E"
         }
       ],
       "correctOption": "c",
-      "explanation": "Dans le CR, u_E = u_C + u_S avec u_S = R·i et u_C = (1/RC)∫u_S dt, ce qui donne u_S + (1/RC)∫u_S dt = u_E ✓. L'équation avec RC·du_S/dt est celle du passe-bas RC, où la sortie est prise aux bornes de C ; celle avec R₂ et R₁ est celle du passe-bas actif. Un signe moins devant l'intégrale contredirait la loi des mailles, car u_C s'ajoute à u_S.",
+      "explanation": "Dans le CR, u_E = u_C + u_S avec u_S = R·i et u_C = (1/RC)∫u_S dt, ce qui donne u_S + (1/RC)∫u_S dt = u_E ✓. L'équation avec RC·du_S/dt est celle du passe-bas RC, où la sortie est prise aux bornes de C ; celle avec RC·∫u_S dt confond 1/RC et RC. Un signe moins devant l'intégrale contredirait la loi des mailles, car u_C s'ajoute à u_S.",
       "difficulty": 2
     },
     {
@@ -170,7 +170,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans le passe-bas actif (R₂ en entrée, R₁ ∥ C en rétroaction), on remplace R₂ par une résistance plus grande en gardant R₁ et C. Que deviennent le gain maximal G₀ et la fréquence de coupure N_h ?",
+      "prompt": "Dans le passe-bas actif (R₂ en entrée, R₁ ∥ C en rétroaction), on remplace R₁ par une résistance plus grande en gardant R₂ et C. Que deviennent le gain maximal G₀ et la fréquence de coupure N_h ?",
       "options": [
         {
           "id": "a",
@@ -189,8 +189,8 @@
           "text": "G₀ ne change pas et N_h diminue"
         }
       ],
-      "correctOption": "a",
-      "explanation": "N_h = 1/(2πR₁C) ne contient pas R₂, et G₀ = 20 log(R₁/R₂) diminue quand R₂ augmente ✓ (dans l'expérience du cours, R₂ passe de 180 Ω à 318 Ω : G₀ de 5 dB à 0 dB, N_h reste à 1060 Hz). Le couple « G₀ augmente, N_h diminue » décrit une hausse de R₁, et « G₀ inchangé, N_h diminue » une hausse de C.",
+      "correctOption": "c",
+      "explanation": "R₁ figure dans G₀ = 20 log(R₁/R₂) et dans N_h = 1/(2πR₁C) : si R₁ augmente, G₀ augmente et N_h diminue ✓. Le couple « G₀ diminue, N_h inchangée » décrit une hausse de R₂, et « G₀ inchangé, N_h diminue » une hausse de C.",
       "difficulty": 2
     }
   ]
