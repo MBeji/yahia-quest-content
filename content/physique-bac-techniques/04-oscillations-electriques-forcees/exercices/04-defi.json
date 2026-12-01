@@ -1,0 +1,123 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les secrets du circuit forcé",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une portion de circuit, parcourue par un courant d'intensité efficace I = 0,20 A, est formée d'un condensateur en série avec une bobine (L ; r). Un voltmètre indique 10 V aux bornes de la bobine, 20 V aux bornes du condensateur et 13,4 V aux bornes de l'ensemble. Calculer la résistance r de la bobine, en Ω.",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 1,
+        "unit": "Ω"
+      },
+      "explanation": "Les impédances valent : bobine √(r² + (Lω)²) = 10 / 0,20 = 50 Ω ; condensateur 1/(Cω) = 20 / 0,20 = 100 Ω ; ensemble Z = 13,4 / 0,20 = 67 Ω, avec Z² = r² + (Lω − 1/(Cω))². En soustrayant la première relation de la troisième, (Lω − 100)² − (Lω)² = 67² − 50², soit −200·Lω + 10 000 = 1 989, d'où Lω ≈ 40 Ω. Alors r² = 50² − 40² = 900 et r = 30 Ω ✓. Écrire Z = 50 + 100 ou 100 − 50 additionne ou retranche des tensions qui ne sont pas en phase.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un circuit RLC série, de fréquence de résonance d'intensité N₀ = 500 Hz, est alimenté sous une tension efficace constante. L'intensité efficace a la même valeur à la fréquence N₁ = 320 Hz et à une seconde fréquence N₂ supérieure à N₀. Calculer N₂, en Hz.",
+      "answerKey": {
+        "value": 781,
+        "tolerance": 2,
+        "unit": "Hz"
+      },
+      "explanation": "Même tension et même intensité : même impédance, donc Lω − 1/(Cω) prend deux valeurs opposées aux deux fréquences. Cela donne L(ω₁ + ω₂) = (ω₁ + ω₂) / (Cω₁ω₂), soit N₁·N₂ = N₀². Donc N₂ = N₀² / N₁ = 500² / 320 = 781 Hz ✓, bien supérieure à N₀. Le piège est la symétrie arithmétique : 500 + (500 − 320) = 680 Hz ne convient pas, la courbe de résonance n'étant pas symétrique en fréquence.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la résonance d'intensité d'un circuit RLC série, la tension du GBF a pour amplitude U_m = 6,0 V et celle du condensateur U_Cm = 15 V. À un instant donné, la tension du GBF vaut u = +3,0 V. Calculer la valeur absolue de la tension u_C du condensateur à cet instant, en V.",
+      "answerKey": {
+        "value": 13,
+        "tolerance": 0.2,
+        "unit": "V"
+      },
+      "explanation": "À la résonance, i est en phase avec u et u_C est en quadrature retard sur u : u = U_m·sin ωt et u_C = −U_Cm·cos ωt. Donc (u / U_m)² + (u_C / U_Cm)² = 1. Avec u / U_m = 3,0 / 6,0 = 0,50, on obtient |u_C| = U_Cm·√(1 − 0,50²) = 15 × 0,866 = 13 V ✓. Multiplier u par Q = 2,5 donnerait 7,5 V, ce qui supposerait u_C en phase avec u.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un circuit RLC série comprend un condensateur de capacité C = 1,0 µF, une bobine d'inductance L réglable de résistance négligeable et un résistor : la résistance totale vaut R = 50 Ω. Le GBF délivre u(t) = 10√2·sin(100π·t), avec u en V et t en s. On règle L pour obtenir la résonance d'intensité. Calculer le facteur de surtension Q.",
+      "answerKey": {
+        "value": 63.7,
+        "tolerance": 0.5
+      },
+      "explanation": "À la résonance, ω₀ = ω = 100π = 314 rad/s. Donc Q = 1/(R·C·ω₀) = 1/(50 × 1,0 × 10⁻⁶ × 314,2) = 63,7 ✓. L'inductance réglée vaut alors L = 1/(Cω₀²) ≈ 10,1 H, et Lω₀ / R = 10,1 × 314 / 50 = 63,7 donne le même résultat. La tension efficace du condensateur atteindrait Q·U = 637 V pour U = 10 V : le condensateur claquerait, ce qui illustre le danger d'une surtension élevée.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un circuit RLC série est formé d'une bobine d'inductance L = 0,20 H et d'un condensateur de capacité C = 0,50 µF ; sa résistance totale R est réglable. On l'alimente à la résonance d'intensité. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour R = 60 Ω, le facteur de surtension vaut environ 10,5"
+        },
+        {
+          "id": "b",
+          "text": "Dès que R dépasse environ 630 Ω, il n'y a plus de surtension"
+        },
+        {
+          "id": "c",
+          "text": "Si L et C sont tous deux doublés, Q est inchangé"
+        },
+        {
+          "id": "d",
+          "text": "Si R est doublée, Q est lui aussi doublé"
+        },
+        {
+          "id": "e",
+          "text": "La tension efficace du résistor R₀ est supérieure à celle du GBF"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Q = (1/R)·√(L/C) avec √(L/C) = √(0,20 / 0,50 × 10⁻⁶) = 632 Ω. Pour R = 60 Ω, Q = 632 / 60 = 10,5 ✓ ; Q < 1 dès que R > 632 Ω ✓ ; si L et C sont doublés, L/C est inchangé et Q aussi ✓. Si R est doublée, Q est divisé par 2 et non doublé. Enfin la tension de R₀ vaut R₀·I = (R₀/R)·U, inférieure à U puisque R₀ < R.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un condensateur porte l'indication « 1,2 µF ± 10 % ; 160 V maximum ». On l'associe à un résistor R₀ = 10 Ω et à une bobine (L = 58 mH ; r inconnue), sous une tension efficace U = 2,0 V. Un ampèremètre indique son maximum, 96,7 mA, pour la fréquence N = 610 Hz. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fréquence propre du circuit vaut N₀ = 610 Hz"
+        },
+        {
+          "id": "b",
+          "text": "La capacité réelle, environ 1,17 µF, est dans la tolérance annoncée"
+        },
+        {
+          "id": "c",
+          "text": "La résistance de la bobine vaut environ 10,7 Ω"
+        },
+        {
+          "id": "d",
+          "text": "À 610 Hz, l'intensité i est en quadrature avance sur la tension u"
+        },
+        {
+          "id": "e",
+          "text": "La tension maximale du condensateur dépasse 160 V"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "L'intensité est maximale : c'est la résonance d'intensité, donc N₀ = 610 Hz ✓ et i est en phase avec u (pas de quadrature). C = 1/(L·ω₀²) = 1/(0,058 × (2π × 610)²) = 1,17 µF, compris entre 1,08 et 1,32 µF ✓. À la résonance, Z = R = U / I = 2,0 / 0,0967 = 20,7 Ω, donc r = R − R₀ = 10,7 Ω ✓. Enfin Q = Lω₀ / R = 10,7 et U_Cm = Q·U_m = 10,7 × 2,0 × √2 ≈ 30 V, très loin de 160 V.",
+      "difficulty": 3
+    }
+  ]
+}
