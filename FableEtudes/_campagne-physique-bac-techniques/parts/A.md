@@ -1023,3 +1023,411 @@ trigrammes 1,00) : plaque à induction, courants de Foucault, ralentisseurs éle
   6. Ex. 1, 2, 14 et 10 9°) sans réponse ; tableaux §3.1/3.2 vides.
 
 <!-- fin chapitre 2 -->
+
+## 2.3 Chapitre 3 — Oscillations électriques libres (manuel 223451, p.76–103)
+
+> **Constat d'ensemble** : même chapitre que 223433 p.78–109 (mêmes deux parties, mêmes manipulations et
+> données, mêmes simulations Fig.13–14, mêmes Fig.1–16, mêmes 12 exercices aux mêmes numéros, **même fiche
+> technique** « Visualisation d'un régime transitoire avec un oscilloscope analogique », p.101–103), sur
+> **28 pages au lieu de 32** (le décalage cumulé avec 223433 passe de 2 pages au début du chapitre à 6 à la fin :
+> le chapitre lui-même est plus court de **4** pages, pas de 6). **Rien n'est retiré par page entière** : une page
+> est gagnée dans chacun des quatre blocs par resserrement (partie A ref p.80–87 → p.78–84 ; partie B ref
+> p.88–94 → p.85–90 ; exercice résolu ref p.96–99 → p.92–94 ; exercices ref p.100–106 → p.95–100), et le mode
+> d'emploi du tableur (ref p.85–86 : « logiciel tableur-grapheur, il doit être installé au préalable… passe en
+> mode graphique… ») est réduit à « A l'aide d'un logiciel, on calcule ». La fiche technique est **présente**
+> (p.101–103, couche texte = 223433 p.107–109 à 0,93–1,00). **Écarts de contenu réels** : notation u_C = u_BM
+> (au lieu de u_NM) au §1 ; **exercice résolu 2°c–d avec d'autres valeurs lues** (T = 0,63 ms ; U_m1 = 5,5 V,
+> U_m2 = 5 V ; E₂ − E₁ = − 2,625.10⁻⁶ J) ; **QCM (ex. 2) amputé** de deux propositions. Réponses p.262
+> (colonne « Chapitre 3 ») = celles de 223433 p.316.
+> Section de référence : `bac-sciences-exp/physique.md` § 2.3 (l.1103–1515) ; modèle : `bac-math` § 2.3.
+
+Bandeau « Evolution de systèmes ◆ Oscillations électriques libres ». Deux parties : « OSCILLATIONS
+ÉLECTRIQUES LIBRES AMORTIES » (p.78–84) et « LES OSCILLATIONS ÉLECTRIQUES LIBRES NON AMORTIES » (p.85–90) ;
+L'essentiel (p.91) ; Exercices : exercice résolu (p.92–94), exercices à résoudre (p.95–100) ; Fiche technique
+(p.101–103). Pas d'« En savoir plus ».
+
+**Page d'ouverture (p.77, couche texte = 223433 p.79)** — « OSCILLATIONS ÉLECTRIQUES LIBRES », n° 3 ; montre à
+quartz, « Le quartz impose sa fréquence propre aux oscillations ; une montre électronique y gagne en
+précision. » ; « Que désigne-t-on par les expressions “oscillations électriques”, “oscillateur électrique”,
+“circuit oscillant”...? » ; « Est-ce que le courant alternatif est un phénomène oscillatoire ? »
+
+**Objectifs (p.76, VERBATIM, vu ; identiques à 223433)** — « Réaliser un montage permettant de suivre les
+oscillations électriques libres d'un circuit RLC série. · Reconnaître le régime pseudopériodique et le régime
+apèriodique. · Reconnaître le facteur responsable de l'amortissement. · Reconnaître les grandeurs oscillantes
+d'un circuit RLC série. · Etablir l'équation différentielle des oscillations libres d'un circuit RLC série. ·
+Interpréter la diminution de l'amplitude des oscillations libres d'un circuit RLC série par le transfert
+d'énergie de l'oscillateur vers le milieu extérieur. · Ecrire l'expression d'une grandeur oscillante en régime
+libre non amorti. · Définir la pulsation propre ω₀ et la période propre T₀ d'un oscillateur RLC non amorti. ·
+Exprimer T₀ en fonction de L et de C. · Déterminer la période, l'amplitude et la phase initiale d'une grandeur
+oscillante sinusoïdale d'un circuit RLC série non amorti. · Démontrer la conservation de l'énergie totale d'un
+oscillateur LC. · Interpréter le cas particulier des oscillations libres non amorties. » (« électriques »
+ajouté dans le premier objectif.)
+
+**Prérequis (p.76, vu ; identiques)** — SAVOIR : phénomène périodique ; période T et fréquence N ; N = 1/T ;
+i = dq/dt ; tension aux bornes d'un condensateur u = q/c, d'une bobine u = L di/dt + ri ; E_C ; E_L. SAVOIR
+FAIRE : reconnaître un phénomène périodique ; distinguer période et fréquence ; utiliser i = dq/dt ; expliquer
+charge et décharge ; « Expliquer le phènomène d'auto-indution » [sic] ; distinguer transfert et
+transformation d'énergie ; appliquer la loi des mailles.
+
+**Plan** — *Amorties* : intro (« Que se passera-t-il si l'on décharge le condensateur dans une bobine sachant
+que celle-ci emmagasine aussi de l'énergie? ») · 1 Production d'oscillations libres amorties (p.78–80) ·
+2 Influence de l'amortissement (p.81–82) · 3 Équation différentielle « régissant la charge q du condensateur
+dans un circuit RLC série » (p.82) · 4 Énergie totale d'un oscillateur RLC série (p.83–84). *Non amorties*
+(p.85, intro : « …l'oscillateur LC non amorti est un cas idéal parce qu'il est impossible de le réaliser dans
+la pratique ») : 1 Nature (1.1 évolution de la charge, p.85 ; simulation, p.86 ; 1.2 période et fréquence,
+p.86–87 ; 1.3 amplitude et phase initiale, p.87–88) · 2 Énergie totale d'un oscillateur LC (2.1 conservation,
+p.88–89 ; 2.2 évolution des énergies, p.89–90).
+
+### Cours — manipulations, questions, interprétations (identiques à 223433 p.80–94 sauf ⚠️)
+
+- **A.1 Production (p.78–80, vues)** — Manipulation : générateur idéal **E = 5 V** ; **C = 0,5 μF** ; R₀ réglable
+  fixé à **100 Ω** ; bobine **L = 1 H, r = 12,5 Ω** ; commutateur K ; voie Y₁ : ⚠️ **u_C = u_BM** (223433 :
+  u_NM ; Fig.1 de 223451 nomme B le point du condensateur) ; voie Y₂ : u_R₀ = u_AM ; masse en M ; oscilloscope
+  à mémoire ; Fig.2 : chronogrammes ① et ②. Questions (p.78) : « 1°) Décrire la forme du chronogramme visualisé
+  lorsque le commutateur K est en position 1. 2°) Montrer que le chronogramme ① de la figure 2 correspond à la
+  variation de la tension u_C et qu'il traduit l'évolution, au cours du temps, de la charge q du condensateur.
+  3°) Montrer que le chronogramme ② de la figure 2 traduit l'évolution au cours du temps de l'intensité i du
+  courant électrique qui s'établit dans le circuit RLC série. [223433 : « dans le circuit MNKA »] 4°) ● Tels
+  quels, les chronogrammes ① et ② traduisent des oscillations de la charge q et de l'intensité du courant i au
+  cours du temps. Préciser la signification de cette affirmation. ● De telles oscillations électriques sont
+  dites amorties, pourquoi ? 5°) Comparer les intervalles de temps T séparant les maximums ou les minimums
+  successifs de u_C et de u_R₀. 6°) ● En comparant les maximums de u_C(t) ou de u_R₀(t), montrer que les
+  oscillations sont amorties. ● De telles oscillations, ne pouvant pas être qualifiées comme étant
+  périodiques, sont dites pseudopériodiques, pourquoi ? 7°) Interpréter les oscillations de q(t) et de i(t)
+  dans le circuit RLC série. » Interprétation (p.79–80) : récit identique (t₀ = 0 : Q₀ = CE, électrons de B
+  vers A, courant dans le sens négatif ; [0, T/4] ; T/4 : « fem auto-induite e = − L di/dt » ; T/2 : Q₁ < 0 ;
+  T : Q₂ > 0 ; 3T/2, 2T ; Fig.5 Q₀ > |Q₁| > Q₂ > |Q₃| ; résistance totale R = r + R₀ ; amorties, libres,
+  pseudopériodiques — « exrêmums » [sic]).
+- **A.2 Influence de l'amortissement (p.81–82, vues)** — montage Fig.1, R₀ variable « allant de 100 Ω et 5 kΩ » ;
+  Fig.6a–f : **R₀ = 100 Ω, 500 Ω, 1000 Ω, 3 kΩ, 4 kΩ, 5 kΩ**. Questions : « À l'aide des oscillogrammes de la
+  figure 6 : 1°) Dégager l'influence de la valeur de la résistance sur l'amortissement des oscillations et sur
+  la pseudopériode. 2°) Montrer que le circuit RLC série ne peut osciller librement que dans des conditions bien
+  déterminées que l'on précisera. 3°) Comparer les oscillogrammes des figures 6.d, 6.e et 6.f entre eux. En
+  déduire l'influence de R₀ sur la durée de retour du circuit RLC à son état d'équilibre stable. » Analyse
+  (p.81) : R₀ augmente ⇒ plus amorties (« le nombre totale [sic] des oscillations diminue »), pseudopériode
+  « augmente légèrement » ; R₀ élevée ⇒ simple décharge, « celle-ci demande une durée aussi longue que la
+  résistance R₀ est plus grande : un tel régime non oscillatoire est dit apériodique ». Remarques (p.82) :
+  1- régime critique (« difficile de le mettre en évidence ») ; 2- amortissement nul ⇒ régime périodique (Fig.7).
+- **A.3 Équation différentielle (p.82, vue)** — Fig.8 ; voir Encadrés.
+- **A.4 Énergie totale (p.83–84, vues)** — montage Fig.1 avec « une interface d'acquisition numérique de données
+  (console VTT par exemple) » ; R₀ = 100 Ω (Fig.9 : u_C(V) de −5 à 5, t 0–12 ms) puis 500 Ω (Fig.10) ;
+  ⚠️ « A l'aide d'un logiciel, on calcule : - l'énergie électrique E_C = ½C.u_C² - l'énergie magnétique
+  E_L = ½(L/R₀²).u_R₀² - l'énergie totale du circuit E = E_C + E_L » (le mode d'emploi du tableur-grapheur de
+  223433 est supprimé) ; Fig.11a (R₀ = 100 Ω) et 11b (500 Ω) : En (μJ) 0 à 0,6, t 0–10 ms. Questions (p.83) :
+  « A l'aide des chronogrammes des figures 11a et 11b : 1°) Montrer que les zéros et les maxima de l'énergie
+  électrostatique E_C […] ou de l'énergie magnétique E_L […] sont atteints à des intervalles de temps
+  successifs égaux à la moitié de la pseudopériode T. 2°) Vérifier qu'au cours des oscillations, l'énergie
+  totale E du circuit est égale à la somme de l'énergie E_C […] et de l'énergie E_L […]. 3°) Montrer les
+  transformations mutuelles de E_C et E_L au cours des oscillations. 4°) Préciser l'influence sur la vitesse de
+  diminution de l'énergie totale du circuit RLC série. » [complément « de R₀ » toujours absent.] Interprétation
+  (p.84, vue) : non-conservation (voir Encadrés) ; système non conservatif ; transformations mutuelles entre
+  « t₀ = nT et t₁ = nT + T/4 » puis « t₂ = nT + T/4 et t₂ = nT + T/2 » [sic, deux t₂] ; « énergie
+  mégnétique » [sic] ; transformations « pas intégrales » ; chaleur transférée au milieu extérieur.
+- **B.1.1 Évolution de la charge (p.85, vue)** — Fig.12 (C chargé sur bobine « supposée purement inductive ») ;
+  voir Encadrés. **Simulation (p.86, vue)** : « Avec un logiciel approprié, on obtient la solution de l'équation
+  différentielle d²q/dt² + (1/LC)q = 0, avec L = 10 mH, C = 100 μF et Q_m = 6.10⁻⁴ C comme charge initiale du
+  condensateur par exemple. L'oscillogramme de la figure 13 représente les oscillations de la charge q(t). »
+  (Fig.13 : « Valeurs à fournir U = 6 V, C = 100 μF, L = 10 mH, Q₀ = 0,6 mC ; Echelle 1V/div ; 1ms/div ».)
+- **B.1.2 Période et fréquence (p.86–87, vues)** — Questions : « 1°) A l'aide du chronogramme de la figure 13,
+  calculer la période T₀ des oscillations libres non amorties de la charge q. En déduire la valeur de la
+  fréquence propre N₀ de l'oscillateur. 2°) Vérifier avec les valeurs de L et de C utilisées pour simuler les
+  oscillations de q(t) que la période propre de l'oscillateur RLC série non amortie s'exprime : T₀ = 2π√LC. »
+  Remarque (p.87) : « (réponse à la question n°1 ci-dessus : T₀ = 6,28 ms) […] période propre très inférieure
+  à la seconde. »
+- **B.1.3 Amplitude et phase (p.87–88, vues)** — deuxième simulation, Q′_m = 9.10⁻⁴ C (Fig.14 : U = 9 V,
+  Q′₀ = 0,9 mC) ; amplitudes = charges initiales ; q(0) = Q₀ ⇒ Q_m sinφ = Q₀ ⇒ sinφ = 1 ⇒ φ = π/2 rad ; autre
+  origine ⇒ autre φ. Questions (p.88) : « 1°) Sachant que q(t) = Q_m sin(ω₀t + π/2), montrer que l'intensité i du
+  courant électrique circulant dans le circuit RLC non amorti peut s'écrire sous la forme : i(t) = ω₀Q_m
+  cos(ω₀t + π/2). 2°) En déduire que i est une autre grandeur oscillante non amortie du circuit RLC série qui
+  s'écrit sous la forme : i(t) = I_m sin(ω₀t + φ_i) tout en précisant l'expression de l'amplitude I_m et la
+  valeur de la phase initiale φ_i. » [notation φ_i ici, φ dans 223433.]
+- **B.2.1 Conservation (p.88, vue)** — démonstration (Encadrés). Questions : « 1°) Comparer l'énergie totale E du
+  circuit RLC série en oscillations libres non amorti avec l'énergie qui lui est transférée initialement ; ce
+  résultat est-il prévisible? Pourquoi? 2°) Montrer que l'énergie totale de l'oscillateur peut s'écrire sous la
+  forme : E = ½L.I_m² sachant que I_m = ω₀Q_m et LCω₀² = 1. 3°) Montrer autrement, par l'étude de l'évolution de
+  dE/dt, que E est constante et vérifier que le résultat trouvé est un cas particulier du résultat dE/dt = − Ri²
+  établi lors de l'étude des oscillations libres amorties du même oscillateur. »
+- **B.2.2 Évolution des énergies (p.89–90, vues)** — Fig.15 (q courbe 1, i courbe 2, q = Q_m à t = 0) ; récit
+  identique (E = E_Cmax = Q_m²/2C ; ]0, T₀/4[ ; T₀/4 : E = E_Lmax = ½LI_m² ; ]T₀/4, T₀/2[ « la bobine joue le rôle de
+  générateur » ; T₀/2 ; deuxième demi-période ; « sans aucune perte ») ; enregistrement « avec un logiciel
+  approprié » pour **C = 0,47 μF, L = 0,1 H, U₀ = 5 V** (Fig.16 : palier 5,875 μJ ; graduations 0,34 ; 0,68 ;
+  1,02 ; 1,36 ms). Questions (p.90) : « 1°) Interpréter énergétiquement les oscillations libres non amorties d'un
+  circuit RLC série de résistance R nulle. 2°) A l'aide des graphiques de la figure 16 : a- Montrer que les
+  énergies électrostatique E_C et magnétique E_L varient périodiquement au cours du temps. b- Calculer les
+  périodes de E_C et de E_L, les comparer entre elles et avec la période propre T₀ de l'oscillateur LC.
+  c- Relever la valeur de l'énergie totale E de l'oscillateur et la comparer à l'énergie E₀ qui y est
+  emmagasinée initialement. 3°) Montrer théoriquement que : E_C = (Q_m²/4C)(1 + cos2ω₀t) et que
+  E_L = ¼ L I_m²(1 − cos2ω₀t) sachant que dans les conditions d'enregistrement, q = Q_m cosω₀t et vérifier que
+  l'énergie totale de l'oscillateur est constante et égale à l'énergie qui lui est transférée initialement. »
+
+### Encadrés, lois, relations (VERBATIM, vus sur l'image de 223451)
+
+> **Conclusion** (p.80) — « Un circuit constitué d'un dipôle RL série fermé sur un condensateur initialement
+> chargé peut être le siège d'oscillations électriques amorties. De telles oscillations qui s'effectuent d'elles
+> mêmes sans intervention de l'extérieur sont dites libres. Les oscillations libres amorties sont des
+> oscillations pseudopériodiques de pseudo-période T. »
+
+> **Conclusion** (p.82) — « Un circuit RLC série fermé, avec le condensateur initialement chargé, ne peut
+> osciller librement que lorsque l'amortissement est faible. Plus la résistance du circuit est grande, plus la
+> pseudopériode est grande et plus le retour de l'oscillateur à son état d'équilibre est rapide. Avec des
+> valeurs élevées de R, le régime n'est plus oscillatoire, il est apériodique. » [?] (même contradiction avec
+> l'analyse p.81 que dans 223433 — ne pas enseigner « plus rapide » tel quel.)
+
+> **Équation différentielle RLC série** (p.82) — « L'application de la loi des mailles au circuit de la figure 8
+> permet d'écrire : u_C + u_b + u_R₀ = 0, ce qui signifie q/C + (ri + L di/dt) + R₀i = 0. D'où :
+> L di/dt + (r + R₀)i + q/C = 0. (1) Or, i = dq/dt. Donc, (1) s'écrit : **L d²q/dt² + (r + R₀) dq/dt + q/C = 0**
+> ou bien **d²q/dt² + ((r + R₀)/L) dq/dt + (1/LC) q = 0.** »
+
+> **Énergies** (p.83) — « E_C = ½ C.u_C² » ; « E_L = ½ (L/R₀²).u_R₀² » ; « E = E_C + E_L ».
+
+> **Non-conservation** (p.84) — « dE/dt = d/dt(q²/2C + (L/2)i²) = (q/C)(dq/dt) + Li di/dt = i(L di/dt + q/C). Or
+> l'équation différentielle peut s'écrire : L di/dt + q/C + Ri = 0, ce qui donne L di/dt + q/C = − Ri, d'où
+> **dE/dt = − Ri²**. » Note ⊙ : « dE/dt n'est autre que la puissance instantanée p d'un système donné :
+> p = dE/dt » [223433 : « La vitesse de variation de l'énergie totale d'un système dE/dt n'est autre que la
+> puissance instantanée p du même système »]. Texte : « L'énergie totale emmagasinée dans le circuit RLC série
+> diminue au cours du temps, elle est transformée progressivement en énergie thermique par effet Joule. Cette
+> dissipation d'énergie est d'autant plus rapide que la résistance est plus grande. En conséquence, on dit
+> qu'un circuit RLC série en régime libre est un système non conservatif. »
+
+> **Oscillateur LC** (p.85) — « Pour ce circuit, la loi des mailles s'écrit : u_C + u_L = 0, ce qui signifie
+> q/C + L di/dt = 0. Or i = dq/dt, d'où **d²q/dt² + ω₀²q = 0 avec ω₀² = 1/LC** : On constate bien que l'équation
+> différentielle établie est exactement celle des oscillations libres amorties, mais sans le terme (R/L)dq/dt.
+> On admet que la solution générale d'une telle équation différentielle est de la forme :
+> **q(t) = Q_m sin(ω₀t + φ)**. ω₀ : pulsation des oscillations de la charge q, exprimée en radians par seconde.
+> Q_m : amplitude des oscillations de la charge q, exprimée en coulombs (C). φ : phase initiale de la charge q,
+> exprimée en radians (rad). φ(t) = ωt + φ : phase à l'instant t, exprimée en radians (rad). » [« ωt » sans
+> indice, comme 223433 ; « (rad.s⁻¹) » et « constante positive » de 223433 ne sont plus imprimés.]
+> Vérification : « d²q/dt² = − ω₀²q » ; « − ω₀²q + (1/LC)q = 0 » ; « q(1/LC − ω₀²) = 0 quel que soit q » ;
+> « ω₀ = 1/√LC ».
+
+> **Conclusion** (p.85) — « La charge q du condensateur d'un circuit LC (circuit RLC série non amorti) oscille
+> sinusoïdalement au cours du temps avec la pulsation ω₀ = 1/√LC. Ne dépendant que des grandeurs L et C
+> caractéristiques du circuit, la pulsation des oscillations libres non amorties est qualifiée de pulsation
+> propre de l'oscillateur. »
+
+> **Période et fréquence propres** (p.86) — « La pulsation ω₀ étant propre à l'oscillateur, la période des
+> oscillations T₀ = 2π/ω₀ est appelée période propre. » **T₀ = 2π√LC** ; « De même, la fréquence des oscillations
+> N₀ = 1/T₀ est appelée fréquence propre des oscillations. » **N₀ = 1/(2π√LC)**.
+
+> **Conclusion** (p.88) — « L'amplitude et la phase initiale des oscillations libres d'un circuit RLC série non
+> amorti ne dépendent que des conditions initiales. Toutefois, la valeur de l'amplitude est tributaire de la
+> valeur de la charge initiale du condensateur, tandis que la valeur de la phase initiale est fonction du choix
+> arbitraire de l'origine des temps. »
+
+> **Conservation** (p.88) — « E = E_C + E_L = (1/2C)q² + ½Li². Avec q = Q_m sin(ω₀t + π/2), i = dq/dt =
+> Q_mω₀ cos(ω₀t + π/2). Donc, E = (1/2C)(Q_m cosω₀t)² + ½L(− Q_mω₀ sinω₀t)². E = (Q_m²/2C)cos²(ω₀t) +
+> ½Lω₀²Q_m² sin²(ω₀t). Or, ω₀² = 1/LC, il vient : E = (Q_m²/2C)[(cos²(ω₀t) + sin²(ω₀t)]. On sait que
+> (cos²ω₀t + sin²ω₀t = 1) quel que soit t. Donc, **E = (1/2C)Q_m² = ½ L I_m²**. E reste constante au cours du
+> temps : on dit que l'énergie totale de l'oscillateur LC se conserve. » [223451 ajoute « = ½ L I_m² » dans
+> le résultat.]
+
+> **Conclusion** (p.89) — « L'oscillateur RLC série en oscillation libre non amorti est un système conservatif.
+> Son énergie est proportionnelle au carré de l'amplitude de la grandeur oscillante q(t) ou i(t). »
+> **E = Q_m²/2C = ½ L.I_m² = ½ C U_Cm²**.
+
+> **Conclusion** (p.90) — « Les oscillations libres d'un circuit RLC série non amorti sont dues aux
+> transformations mutuelles et intégrales de ses énergies électrostatique et magnétique : l'énergie totale du
+> système est transférée continuellement de manière intégrale du condensateur à la bobine et inversement. »
+
+### L'essentiel (p.91, VERBATIM, vu)
+
+« ■ L'évolution de la charge du condensateur d'un circuit RLC série est régie en régime libre par l'équation
+différentielle : **d²q/dt² + (R/L) dq/dt + (1/LC) q = 0** ■ Un circuit RLC série auquel on a transféré
+initialement de l'énergie peut être le siège d'oscillations électriques libres amorties, c'est le régime
+pseudo-périodique. ■ Les oscillations libres d'un circuit RLC série sont d'autant plus amorties et leur
+pseudopériode est d'autant plus grande que la résistance R du circuit est plus grande. Pour des valeurs
+suffisamment élevées de la résistance R, c'est le régime apériodique. ■ Si la résistance d'un circuit RLC série
+est nulle, les oscillations libres ne sont plus amorties, elles sont sinusoïdales, c'est le régime périodique.
+■ La période propre d'un oscillateur RLC est : **T₀ = 2π√LC** ■ La pseudo-période des oscillations libres
+amorties d'un circuit RLC série est légèrement supérieure à T₀. ■ Les oscillations libres d'un circuit RLC
+série sont dues aux transformations mutuelles de ses énergies électrostatique et magnétique. ■ En régime
+libre, l'énergie totale d'un circuit RLC série ne se conserve que si sa résistance totale est nulle. »
+[Retouches : « RLC est » (223433 : « RLC série s'exprime ») ; « résistance totale » (223433 : « résistance
+électrique »).]
+
+### Exercice résolu (p.92–94 ; p.92 et p.94 vues) — ⚠️ valeurs de la question 2° modifiées
+
+**Énoncé (p.92, identique)** — E = 5 V, C = 1 μF, L = 10 mH et r, R = 90 Ω, oscilloscope à mémoire,
+interrupteur ; Fig.1 (R, K, A, C ∥ (L;r), B à la masse, Y₁ en A). 1°) r nulle : a) K fermé : tension de la bobine
+nulle, charge du condensateur, I₀ ; b) ouverture à t = 0 : description, équation en u, u = U_m sin(ω₀t + φ),
+ω₀ = 1/√LC à calculer, U_m, φ, q(t), i(t) ; c) origine et valeur de l'énergie. 2°) Fig.2 (oscillogramme
+déclenché juste avant l'ouverture de K ; légende d'échelle « 1V » et « 0,2ms » ; palier avant t = 0 puis
+oscillations amorties ; t₁, t₂ deux maxima successifs) : a- deux méthodes pour r ≠ 0 ; b- r ; c- T comparée à
+T₀ ; d- variation de l'énergie totale entre t₁ et t₂.
+**Solution** — 1°a) (p.93, couche texte) u₁ = ri + L di/dt = 0 en régime permanent ; q nulle ; condensateur ≡
+interrupteur ouvert ; loi de Pouillet **I₀ = E/R = 55,5 mA**. 1°b) **d²u/dt² + (1/LC)u = 0** ; ω₀ = 10⁴ rad.s⁻¹ ;
+φ = π rad ; U_m ≃ 5,55 V (p.94 vue) : **u(t) = 5,55 sin(10⁴t + π)** ; **q = 5,55.10⁻⁶ sin(10⁴t)** ;
+**i = 55,5 sin(10⁴t + π/2)** en mA. 1°c) **E = ½ L.I₀²** = 1,54.10⁻⁵ J. 2°a) amplitude décroissante ; u = 0,5 V
+pour t < 0 ⇒ r = u_AB/I′₀ non nulle. 2°b) **r = u.R/(E − U)** [sic, U pour u], **r = 10 Ω**. ⚠️ 2°c) « D'après
+l'oscillogramme, T = t₂ − t₁ qui correspond à peu près à **3.15 div** sur l'axe des temps. Or, une division
+représente 0,2 ms. Donc, **T = 0,63 ms**. T₀ = 2π/ω₀ = 0,628 ms, d'où T est légèrement supérieure à T₀. »
+[223433 : 3,25 div, T = 0,65 ms.] ⚠️ 2°d) « D'après l'oscillogramme, on a : **U_m1 = 5,5 V et U_m2 = 5 V**.
+Donc, E₂ − E₁ = ½C(U_m2² − U_m1²). A.N : **E₂ − E₁ = − 2,625.10⁻⁶ J**. » [223433 : 5 V et 4,5 V,
+− 2,375.10⁻⁶ J.] (Recalcul : ½·10⁻⁶·(25 − 30,25) = − 2,625·10⁻⁶ J ✓.)
+
+### Exercices à résoudre (p.95–100, vues) — réponses p.262, colonne « Chapitre 3 » (vue)
+
+**Tests rapides des acquis**
+- **1 Vrai ou faux** (p.95, identique) : 1- décharge dans une bobine identique à la décharge dans un résistor ;
+  2- pseudo-période légèrement inférieure à la période propre ; 3- transfert d'énergie d'autant plus rapide
+  que la résistance est grande ; 4- en pseudo-périodique, le nombre d'oscillations augmente quand la
+  pseudo-période augmente ; 5- oscillations d'un RLC amorti dues à des transformations intégrales. Pas de
+  réponse.
+- ⚠️ **2 QCM** (p.95, « la (ou les) proposition(s) juste(s) ») : I- amortissement dû à : a- la capacité du
+  condensateur ; b- l'inductance de la bobine ; c- la résistance du résistor ; d- sa résistance totale
+  [**223433 avait en plus « la résistance de la bobine » (d) et « sa résistance totale » en e**] ; II- décharge
+  dans une bobine purement inductive : a- périodiques ; b- sinusoïdales amorties ; c- pseudo-périodiques non
+  amorties [**la proposition d- « incessantes » de 223433 est supprimée**] ; III- T₀ : a- 2π√(L/C) ;
+  b- 2π√(1/LC) ; c- 2π√LC ; IV- un RLC ne peut entrer en oscillations libres : a- sans lui transférer
+  initialement de l'énergie ; b- sans lui transférer sans cesse de l'énergie ; c- sans qu'il transfère lui-même
+  de l'énergie à l'extérieur ; d- sans les transformations mutuelles. Pas de réponse.
+
+**Exercices d'application**
+- **Ex. 3** (p.95–96) : bobine (r, L), C = 15 μF, pile plate E = 4,5 V, R = 1 kΩ, commutateur 1/2 (Fig.1),
+  acquisition de u_C ; Fig.2 (1 V, 20 ms ; oscillations amorties depuis ~4,5 V) ; 1°) phénomène ; 2°) énergie
+  du condensateur à t = 0 et au bout de deux oscillations, transformations ; 3°) équation en u_C si r nulle ;
+  4°) ω₀, T₀ littéraux ; T ≈ T₀ ⇒ L. Rép. : « 1°) Oscillations libres amorties ; 2°) E = 1,52.10⁻⁴ J ; 4°)
+  L = 2,67 H ».
+- **Ex. 4** (p.96) : L = 1 H, résistance R, C = 1 μF ; u_C et E_C (« Les échelles des ordonnées ne sont pas
+  indiquées » ; abscisses : « 1ms ») ; 1°) R non nulle ; 2°) T ; 3°) T vs T₀ ; 4°) T_E ; 5°) comparer. Rép. :
+  « 1°) L'amplitude décroit au cours du temps ; 2°) T = 6,5 ms ; 3°) T₀ = 6,28 ms ; 4°) T_E = 3,3 ms ;
+  5°) T = 2T_E ».
+- **Ex. 5** (p.96) : C = 0,47 μF chargé sous 5 V, L = 44 mH, résistance nulle, interrupteur ; 1°) a- équation en
+  u_C, T₀ ; b- u_C(t) ; c- q ; 2°) C′ = 4C, L′ = L/2 : T′₀ en fonction de T₀. Pas de réponse.
+- **Ex. 6** (p.97) : d²q/dt² + (1/LC)q = 0 (1), Q₀ = 4.10⁻⁴ C ; 1°) énergie totale du circuit L,C ; 2°) retrouver
+  (1) par la conservation ; 3°) vérifier q = Q_m sin(ω₀t + φ) ; 4°) T₀ littéral et numérique ; 5°) constantes de
+  q(t), fermeture à t = 0 ; C = 30 μF, L = 0,1 H. Pas de réponse.
+- **Ex. 7** (p.97) : C = 1,16 μF, L = 0,35 H, r ; maxima numérotés à partir de 1 ; T = 4,4 ms ; 1°) T vs T₀ ;
+  2°) énergie électrique en t₁ et t₇ ; 3°) a- énergie magnétique et totale aux mêmes instants ; b- conclure.
+  Rép. : « 1°) T₀ = 4,0 ms et T = 4,4 ms, donc T > T₀ ; 2°) E₁ = 1,485 μJ et E₇ = 0,145 μJ ; 3°) b- L'énergie
+  totale diminue au cours du temps ».
+
+**Exercices de synthèse**
+- **Ex. 8** (p.97–98, p.98 vue) : E = 6 V, C = 20 μF, L = 0,8 H (r nulle), deux R = 20 Ω, K₁, K₂. A- K₁ fermé :
+  1°) phénomène (voie 1) ; 2°) schéma, sens du courant, charges, flèche u₁ ; 3°) Fig.2 : τ graphique
+  (« en explicitant la méthode »), C avec R = 20 Ω ; 4°) τ du₁/dt + u₁ = E : a- retrouver ; b- u₁ =
+  E[1 − exp(−t/τ)], u₁(5τ), conclure. B- K₁ ouvert, K₂ fermé : Fig.3 (5 ms/div ; 1 V/div u₁ ; 0,2 mV/div u₂) :
+  1°) attribuer les courbes ; 2°) équation de u₂(t) ; 3°) T vs T₀ ; 4°) Fig.4 et 5 (mêmes réglages) : L ou R
+  augmentée. Pas de réponse.
+- **Ex. 9** (p.98–99, vues) : C = 10 μF chargé sous U₀ = 3 V ; 1°) charge et énergie ; 2°) relié à t = 0 à
+  L = 0,1 H, résistance totale pratiquement nulle : a- schéma, oscilloscope ; b- interprétation énergétique ;
+  c- équation en u_C ; d- relation T₀, C, L pour u_C = U_m sin(ω₀t + φ) ; e- U_m et φ ; f- instants de |i|
+  maximale ; 3°) r non nulle, oscillogramme 10 ms.div⁻¹ : a- T vs T₀ ; b- pourquoi un oscilloscope à mémoire ;
+  c- énergie thermique dissipée entre t₀ = 0 et t₁ = T. Rép. : « 1°) Q₀ = 3.10⁻⁵ C ; 2°) b- Voir cours page
+  [renvoi tronqué] d- U_m = 3 V, φ = π/2 rad ; f- t_k = 0,75 T₀ + kT₀ ; 3°) a- T > T₀ ; c- W_J = 32,2 μJ ».
+- **Ex. 10** (p.99, vue) : vérifier L = 0,2 H ; C = 0,5 μF chargé sous E = 6 V, décharge dans la bobine ; graphe
+  u(V) de 6 V, t 0–50 ms (graduations 25, 50) ; 1°) pourquoi pseudo-périodique et non périodique ; 2°) a-
+  équation en u ; b- forme d²u/dt² + (1/τ) du/dt + ω₀²u = 0 : τ, dimension, signification ; τ approché ⇒ L,
+  R = 20 Ω ; c- écart relatif (L_exp − L)/L, indication correcte ? Rép. : « 1°) L'amplitude des oscillations
+  diminue ; 2°) b- L = 0,255 H ; 25 % ».
+- **Ex. 11** (p.99–100, vues) : E = 6 V, C = 50 μF, R = 30 kΩ, R₀ = 5 Ω, bobine L (Fig.1) ; 1°) charge, K en
+  position 1 à t = 0 ; Fig.2 : u_R et u_C, courbes (1) croissante (≈ 0,5 → 5,5 V) et (2) décroissante
+  (≈ 5,6 → 0,7 V), t 0–4 s ; a- courbe de u_C ; b- charge finale ; c- τ (63 %) ; d- i à t = τ ; 2°) K en position
+  2 : Fig.3 (u_C sur Y₁, u_R₀ sur Y₂ ; 5 ms/div ; 1 V/div et 250 mV/div ; points P, Q) : a- E_C, E_L en P et Q ;
+  b- comparer les énergies totales. Rép. : « 1°) a- A t=0, u_C = E, donc (2) correspond à u_C [?] ; c- τ = 0,7 s
+  [?] ; 1°d) i ≃ 158 μA [?] » (mêmes incohérences que 223433 : RC = 1,5 s ; la courbe (1), croissante, est u_C).
+- **Ex. 12 Étude de texte — Capteur d'humidité** (p.100, vue) : texte et figures identiques (%HR, capteurs
+  « résistifs » / « capacitifs », humidistances, condensateur plan ≈ 120 pF, polymère, Fig.1–2, −10 °C à +40 °C,
+  10 à 100 %, ~30 s). Questions : 1°) permittivité dite hygroscopique, pourquoi ? 2°) humidité ⇒ variation de
+  la fréquence propre ; 3°) « Sachant que la valeur de C est à 40% HR et que la fréquence propre des
+  oscillations au lieu de l'expérience est N₀ = 31850 Hz, déterminer le taux d'humidité relative de l'air en ce
+  lieu. On donne L = 200 mH […] » [phrase incomplète, comme 223433]. Pas de réponse.
+
+### Fiche technique (p.101–103 ; couche texte = 223433 p.107–109)
+
+« Visualisation d'un régime transitoire avec un oscilloscope analogique » : générateur de créneaux ±U₀ = ±5 V,
+demi-période T_e/2 < persistance rétinienne θ_p = 0,1 s et ≫ T ⇒ « LC << θ_p² = 10⁻² s² » ; entrée
+d'oscilloscope ≡ R_osc = 1 MΩ ∥ C_osc ; conditions R/R_osc ≪ 1 et L/((R₀ + r)C) ≪ R_osc = 10⁶ Ω ; exemples
+L = 10 mH, C = 100 μF (« très bon choix ») vs L = 1 H, C = 1 μF (« mauvais choix »). Introduction (p.101) :
+« …on a eu besoin d'un oscilloscope à mémoire qui ne peut être que numérique. Mais, dans le cas échéant,
+c'est-à-dire à défaut d'un oscilloscope de ce type, peut-on se [servir d'un oscilloscope analogique] ? »
+
+### Écart avec la référence (223433)
+
+- **Retiré** : mode d'emploi du tableur-grapheur (p.83 ; reste « A l'aide d'un logiciel, on calcule ») ;
+  « (rad.s⁻¹) » et « constante positive » p.85 ; deux propositions du QCM (ex. 2 : « la résistance de la
+  bobine », « incessantes »).
+- **Modifié** : u_C = u_BM (au lieu de u_NM) et « circuit RLC série » (au lieu de « MNKA ») p.78 ; φ_i p.88 ;
+  **exercice résolu 2°c–d** (3,15 div, T = 0,63 ms ; U_m1 = 5,5 V, U_m2 = 5 V ; − 2,625.10⁻⁶ J) — une mission
+  tirée de cet exercice doit prendre CES valeurs ; L'essentiel : « résistance totale ».
+- **Ajouté** : « = ½ L I_m² » dans le résultat de conservation p.88 ; « électriques » dans le premier objectif.
+- **Pagination** : 28 pages (au lieu de 32) par resserrement ; fiche technique conservée (p.101–103) ; pas d'« En
+  savoir plus » (comme 223433).
+- **Identiques** : données de toutes les manipulations et simulations ; 12 exercices (hors QCM) ; réponses
+  (ex. 3, 4, 7, 9, 10, 11), y compris les incohérences de l'ex. 11.
+
+### Bornes de scope (chapitre 3, section Sciences techniques)
+
+- ✅ INCLUS (mêmes bornes que Sciences exp.) :
+  - Décharge d'un condensateur chargé dans une bobine (L ; r) + R₀ : RLC série libre ; visualisation de u_C
+    (image de q) et u_R₀ (image de i) à l'oscilloscope à mémoire ou par acquisition (console VTT).
+  - Oscillations libres, amorties, pseudopériodiques, pseudopériode T ; régimes pseudopériodique, apériodique,
+    critique (nommé seulement), périodique (R nulle) ; amortissement dû à R = R₀ + r.
+  - Influence qualitative de R ; T légèrement supérieure à T₀ ; T ≈ T₀ pour un faible amortissement.
+  - Équation en q : d²q/dt² + (R/L)dq/dt + (1/LC)q = 0 ; aussi en u (exercices) ; forme
+    d²u/dt² + (1/τ)du/dt + ω₀²u = 0 (ex. 10).
+  - E_C = ½Cu_C² = q²/2C, E_L = ½Li² (et ½(L/R₀²)u_R₀²), E = E_C + E_L ; dE/dt = − Ri² ; p = dE/dt ; non
+    conservatif ; transformations mutuelles non intégrales ; ½C(U_m2² − U_m1²) ; énergie dissipée sur une
+    oscillation.
+  - Oscillateur LC : d²q/dt² + ω₀²q = 0 ; solution ADMISE q = Q_m sin(ω₀t + φ) et sa vérification ; ω₀ = 1/√LC,
+    T₀ = 2π√LC, N₀ = 1/(2π√LC) ; amplitude et phase par les conditions initiales ; i = I_m sin(ω₀t + φ_i),
+    I_m = ω₀Q_m ; instants où |i| est maximale ; simulation logicielle (lecture de T₀).
+  - Conservation E = Q_m²/2C = ½LI_m² = ½CU_Cm² ; E_C = (Q_m²/4C)(1 + cos2ω₀t), E_L = ¼LI_m²(1 − cos2ω₀t) ;
+    période des énergies T₀/2.
+  - Lecture d'oscillogrammes ; calculs T₀, L, C ; T′₀ ; capteur capacitif.
+  - Rappels des chapitres 1–2 (RC dans les ex. 8 et 11 ; régime permanent RL dans l'exercice résolu).
+- ⛔ EXCLU :
+  - Résolution de l'équation amortie (pas d'exponentielle × sinus, décrément, facteur de qualité) ;
+    résistance critique chiffrée ; condition R² vs 4L/C.
+  - Oscillations forcées, résonance, impédance ; entretien des oscillations.
+  - Démonstration de la solution générale ; Fresnel ; analogie mécanique.
+  - Oscilloscope analogique et impédance d'entrée : fiche technique seulement.
+
+### Lecture
+
+- **Couche texte lue** : p.76–103 (28 pages) et p.262 ; comparaison mot à mot scriptée avec 223433 p.78–109.
+- **Pages vues sur l'image (110 dpi)** : **22** — 76, 78, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 94, 95,
+  96, 98, 99, 100, 262 ; zoom 220 dpi : Fig.2 p.92. Non revues sur l'image (couche texte identique à 223433 ou
+  sans formule nouvelle) : 77, 79, 93, 97, 101–103.
+- **Écarts couche texte ↔ image** : ω, φ, π, √ supprimés (« o = 1/LC », « To = 2 LC ») ; équations RLC éclatées
+  (p.82, 84, 85) ; E_L = ½(L/R₀²)u_R₀² illisible (p.83) ; « ≃ » rendu « b » (p.93) ; signes de φ (p.93) ;
+  valeurs des champs des Fig.13/14 et échelles d'oscillogrammes seulement sur l'image ; p.262 colonnes mêlées.
+- **Doutes [?]** :
+  1. Conclusion p.82 (« retour plus rapide ») contredit l'analyse p.81 (durée d'autant plus longue que R₀ est
+     grande).
+  2. Exercice résolu Fig.2 (p.92, zoom) : les flèches d'échelle « 1V » et « 0,2ms » couvrent respectivement
+     ~1 et ~2 carreaux ; la lecture « 3,15 div » et U_m1 = 5,5 V / U_m2 = 5 V ne se vérifie pas sans ambiguïté
+     sur la figure — reprendre les valeurs de la solution, pas une lecture propre.
+  3. Ex. 11 corrigé : « (2) correspond à u_C », τ = 0,7 s, i ≃ 158 μA incompatibles avec RC = 1,5 s et la Fig.2.
+  4. Fig.11a/11b : axe En (μJ) 0–0,6 alors que ½·0,5 μF·(5 V)² = 6,25 μJ.
+  5. p.83 question 4°) sans « de la résistance » ; p.84 deux « t₂ » ; p.85 « ωt » sans indice.
+  6. Ex. 9 « Voir cours page » (renvoi tronqué) ; ex. 12 3°) non résoluble tel qu'imprimé ; ex. 8 « 0,2 mV/div ».
+  7. Exercice résolu 2°b) « r = u.R/(E − U) » : U majuscule pour u.
+
+<!-- fin chapitre 3 -->
+
+<!-- RAPPORT
+Lot A — chapitres 1 à 3 du manuel 223451P00 (Bac Sciences techniques), lu le 2026-12-01.
+Pages lues (couche texte, -layout et brute) : p.4, 10–103 (94 pages), 261, 262. Page PDF = page imprimée.
+Méthode : comparaison mot à mot scriptée de chaque chapitre avec 223433 (n-grammes de 4 mots dans les deux sens
++ difflib sur la couche brute en ordre de lecture) + carte de correspondance des pages par trigrammes ; le diff
+de pixels est inopérant (223451 est entièrement recomposé, aucune page pixel-identique).
+Pages vues en image (110 dpi) : 69 — ch.1 : 10, 15, 16, 18–31, 33–37 ; ch.2 : 42, 49–55, 57–65, 67, 68, 70–74 ;
+ch.3 : 76, 78, 80–92, 94–96, 98–100 ; réponses 261, 262 ; zoom 220 dpi p.92 (Fig.2).
+Écarts substantiels avec 223433 :
+ - ch.1 : objectif τ tronqué ; k = 0,3 V/s supprimé (Fig.9 non graduée) ; « ou inversement » et « en créneaux »
+   supprimés ; ex. 13 (défibrillateur) : questions de calcul (τ, énergie) remplacées par des questions
+   qualitatives ; coquilles de 223433 corrigées (τ2 = R2C, ε dans L'essentiel, u_AB ex. 11) ; nouvelle coquille
+   « ½ q u² » p.19.
+ - ch.2 : 34 p. au lieu de 36 par resserrement (aucun contenu retiré ; p.66 et 73 de 223433, sans couche texte,
+   retrouvées en p.64 et 71) ; prérequis « ligne de champ » retiré ; mentions de l'ordinateur effacées du cours ;
+   renvoi « page 54 » supprimé ; u_AB unifié au §5 ; ex. 12 modifié (R₀ = 50 Ω, r très faible) ; ex. 14
+   questions réécrites ; réponses des ex. 5, 7, 12 absentes p.261.
+ - ch.3 : 28 p. au lieu de 32 (le « 6 pages de moins » du lot = décalage cumulé ; le chapitre lui-même a 4 pages
+   de moins) ; fiche technique PRÉSENTE (p.101–103) ; tableur-grapheur réduit à « un logiciel » ; u_BM au lieu de
+   u_NM ; exercice résolu 2°c–d avec d'autres valeurs (T = 0,63 ms ; 5,5 V / 5 V ; −2,625 µJ) ; QCM ex. 2 privé
+   de deux propositions.
+Doutes [?] principaux : réponse ex. 3 ch.1 (facteur 10) ; ex. 12 ch.2 sans réponse (e(0) ≈ 2,5 V par recalcul) ;
+ex. 11 ch.3 corrigé incohérent ; lecture de la Fig.2 de l'exercice résolu ch.3 ; conclusion p.82 contradictoire.
+Temps passé : ~1 h 30.
+-->
