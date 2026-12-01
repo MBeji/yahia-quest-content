@@ -1,0 +1,126 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître de la cadence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un pendule élastique, de coefficient de frottement h non nul (h < h₀), est en régime permanent forcé par un moteur de fréquence N réglable. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fréquence des oscillations est celle du moteur, quelle que soit la fréquence propre N₀"
+        },
+        {
+          "id": "b",
+          "text": "L'élongation est toujours en retard de phase sur la force excitatrice"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude X_m est maximale lorsque N = N₀"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse est en avance de phase sur la force excitatrice lorsque N < N₀"
+        },
+        {
+          "id": "e",
+          "text": "L'amplitude X_m ne dépend pas du coefficient de frottement h"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La fréquence est imposée par l'excitateur ✓. Pour h > 0, sin φ est négatif à toute fréquence : x est toujours en retard sur F ✓. Pour N < N₀, tan Δφ = (k/ω − mω)/h est positif : v est en avance sur F ✓. En revanche X_m est maximale en N_r, inférieure à N₀, et non en N₀. Enfin h figure au dénominateur de X_m : l'amplitude diminue quand h augmente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule (m, k, h) est excité à sa pulsation propre ω₀ = √(k/m) par un excentrique d'amplitude X_Bm. Que vaut le rapport X_m/X_Bm entre l'amplitude du palet et celle de l'extrémité B du ressort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h·ω₀/k"
+        },
+        {
+          "id": "b",
+          "text": "k/(h·ω₀²)"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "k/(h·ω₀)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F_m = k·X_Bm, et pour ω = ω₀ la construction de Fresnel donne F_m = h·ω₀·X_m, donc X_m/X_Bm = k/(h·ω₀) ✓. La valeur 1 est la limite des basses fréquences, pas celle de la résonance. h·ω₀/k est l'inverse du rapport. k/(h·ω₀²) n'est pas sans dimension : il lui manque un facteur ω₀ au regard du rapport trouvé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule de masse m = 0,250 kg a pour fréquence propre N₀ = 2,00 Hz ; avec la voile actuelle, sa résonance d'élongation est relevée à N_r = 1,90 Hz. On agrandit la voile, ce qui multiplie le coefficient de frottement h par un facteur n. Quelle est la plus grande valeur de n pour laquelle la résonance d'élongation existe encore ?",
+      "answerKey": {
+        "value": 3.2,
+        "tolerance": 0.05,
+        "unit": "sans unité"
+      },
+      "explanation": "h² = 8π²m²(N₀² − N_r²) et h₀² = 2m²ω₀² = 8π²m²N₀², donc (h₀/h)² = N₀²/(N₀² − N_r²) = 4,00 / 0,39 = 10,3 et n = h₀/h = 3,2 ✓ (h = 1,39 kg/s, h₀ = 4,44 kg/s). Au-delà, ω_r² deviendrait négatif : plus de maximum.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule (m = 0,200 kg ; k = 20 N/m ; h = 0,60 kg/s) est excité par une force d'amplitude F_m = 0,30 N, à la pulsation ω = 8,0 rad/s. Calculer la puissance mécanique moyenne reçue par le pendule, en mW.",
+      "answerKey": {
+        "value": 23.1,
+        "tolerance": 0.5,
+        "unit": "mW"
+      },
+      "explanation": "m·ω − k/ω = 0,200 × 8,0 − 20 / 8,0 = 1,6 − 2,5 = −0,90 kg/s, donc Z = √(h² + (mω − k/ω)²) = √(0,36 + 0,81) = 1,082 kg/s. Alors V_m = F_m/Z = 0,30 / 1,082 = 0,277 m/s et P = ½·h·V_m² = ½ × 0,60 × 0,0769 = 0,0231 W = 23,1 mW ✓. Contrôle : cos Δφ = h/Z = 0,555 et ½·F_m·V_m·cos Δφ = ½ × 0,30 × 0,277 × 0,555 = 23,1 mW.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un pendule est excité à la résonance de vitesse. L'élongation de son palet s'écrit x = X_m sin(ωt + π/6), et la force excitatrice F = F_m sin(ωt + φ_F). Quelle est la phase initiale φ_F de la force ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/6 rad"
+        },
+        {
+          "id": "b",
+          "text": "π/3 rad"
+        },
+        {
+          "id": "c",
+          "text": "−π/3 rad"
+        },
+        {
+          "id": "d",
+          "text": "2π/3 rad"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À la résonance de vitesse (N = N₀), l'élongation est en retard de π/2 sur la force : φ_x − φ_F = −π/2, donc φ_F = φ_x + π/2 = π/6 + π/2 = 2π/3 rad ✓. π/6 mettrait la force en phase avec l'élongation, alors que c'est la vitesse qui est en phase avec elle. −π/3 retranche π/2 à φ_x, ce qui placerait l'élongation en avance sur la force. π/3 vient de π/2 − π/6, avec le signe de φ_x inversé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pendant l'essorage, le tambour d'une machine à laver (masse totale 12 kg, suspendu à des ressorts de raideur équivalente k = 8,0 × 10³ N/m) passe du repos à 900 tr/min en 18 s, sa fréquence de rotation croissant proportionnellement au temps. Le balourd excite le panier à la fréquence de rotation du tambour. À quelle date après le départ, en s, la machine traverse-t-elle la résonance ?",
+      "answerKey": {
+        "value": 4.93,
+        "tolerance": 0.1,
+        "unit": "s"
+      },
+      "explanation": "N₀ = (1/2π)√(k/m) = (1/2π)√(8,0 × 10³ / 12) = 25,82 / 6,283 = 4,11 Hz, soit 4,11 × 60 = 246,6 tr/min. La fréquence de rotation croît proportionnellement au temps : t = 18 × 246,6 / 900 = 4,93 s ✓.",
+      "difficulty": 3
+    }
+  ]
+}

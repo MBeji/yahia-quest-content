@@ -1,0 +1,152 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Résonance, surtension et puissance",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Deux circuits RLC série ont les mêmes L et C et sont alimentés par la même tension d'amplitude U_m ; leurs résistances totales valent 30 Ω et 250 Ω. Quelle comparaison de leurs courbes de résonance d'intensité est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le circuit de 250 Ω a le pic le plus haut et le plus étroit, et la même fréquence de résonance que l'autre"
+        },
+        {
+          "id": "b",
+          "text": "Le circuit de 30 Ω a le pic le plus haut, mais il résonne à une fréquence plus élevée que l'autre"
+        },
+        {
+          "id": "c",
+          "text": "Le circuit de 250 Ω a le pic le plus bas, et il résonne à une fréquence plus basse que l'autre"
+        },
+        {
+          "id": "d",
+          "text": "Le circuit de 30 Ω a le pic le plus haut et le plus étroit, et la même fréquence de résonance que l'autre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I_m0 = U_m / R : la plus petite résistance (30 Ω) donne le pic le plus haut, étroit : c'est la résonance aiguë ; la plus grande (250 Ω) donne un pic bas et large, la résonance floue ✓. La fréquence de résonance N₀ = 1/(2π√(LC)) ne dépend ni de R ni de U_m : elle est commune aux deux circuits, ce qui écarte les deux dernières propositions.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel type de courbe de résonance recherche-t-on pour un poste radio ordinaire, et quel type pour une chaîne haute fidélité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poste radio : aiguë ; chaîne haute fidélité : floue"
+        },
+        {
+          "id": "b",
+          "text": "Poste radio : floue ; chaîne haute fidélité : aiguë"
+        },
+        {
+          "id": "c",
+          "text": "Poste radio : aiguë ; chaîne haute fidélité : aiguë"
+        },
+        {
+          "id": "d",
+          "text": "Poste radio : floue ; chaîne haute fidélité : floue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un poste radio doit isoler une seule station : il recherche une résonance aiguë, accordée sur la fréquence de l'émetteur. Une chaîne haute fidélité doit restituer tous les sons audibles avec presque la même amplitude, donc les timbres des voix et des instruments : ses étages répondent par une résonance floue, la plus aplatie possible ✓. Les deux autres propositions appliquent le même choix aux deux appareils, alors que leurs besoins s'opposent.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un circuit RLC série est alimenté par un GBF. Quelles affirmations sont justes quand il est en résonance d'intensité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son impédance est égale à sa résistance totale R"
+        },
+        {
+          "id": "b",
+          "text": "La fréquence imposée par le GBF est égale à sa fréquence propre N₀"
+        },
+        {
+          "id": "c",
+          "text": "L'intensité i est en phase avec la tension u du GBF"
+        },
+        {
+          "id": "d",
+          "text": "Son impédance est la plus grande possible"
+        },
+        {
+          "id": "e",
+          "text": "La tension maximale du condensateur est nécessairement inférieure à U_m"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "À la résonance, Lω₀ = 1/(Cω₀) : Z = R, valeur minimale de l'impédance (et non maximale) ✓ ; N = N₀ = 1/(2π√(LC)) ✓ ; φ = 0, donc i et u sont en phase ✓. La dernière affirmation est fausse : U_Cm = Q·U_m, et dès que Q > 1 la tension du condensateur dépasse celle du GBF (surtension).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un circuit RLC série (R = 150 Ω ; L = 0,30 H ; C = 4,0 µF), alimenté par un GBF de tension maximale U_m = 15 V et de fréquence N = 100 Hz, est en régime permanent. Calculer la tension maximale U_Cm aux bornes du condensateur, en V.",
+      "answerKey": {
+        "value": 23.2,
+        "tolerance": 0.3,
+        "unit": "V"
+      },
+      "explanation": "On a ω = 2π × 100 = 628 rad/s, Lω = 0,30 × 628 = 188 Ω et 1/(Cω) = 1/(4,0 × 10⁻⁶ × 628) = 398 Ω. Donc Z = √(150² + (188 − 398)²) = √(22 500 + 43 900) = 258 Ω et I_m = U_m / Z = 15 / 258 = 58,2 mA. La tension maximale du condensateur est U_Cm = I_m / (Cω) = 0,0582 × 398 = 23,2 V ✓, supérieure à U_m car on est proche de N₀ = 145 Hz (circuit capacitif). Prendre Z = R = 150 Ω, valeur de la résonance, donnerait 15 V × 398 / 150 = 40 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure représente la puissance instantanée p(t) reçue par un dipôle RLC série soumis à une tension sinusoïdale de période T = 20 ms. Quel est le facteur de puissance cos φ de ce dipôle ?\n<svg viewBox=\"0 0 340 205\"><title>Puissance instantanée p(t) d'un dipôle RLC série en watts, en fonction du temps en millisecondes</title><line x1=\"52.0\" y1=\"22.0\" x2=\"52.0\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"120.5\" y1=\"22.0\" x2=\"120.5\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"189.0\" y1=\"22.0\" x2=\"189.0\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"257.5\" y1=\"22.0\" x2=\"257.5\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"326.0\" y1=\"22.0\" x2=\"326.0\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"172.0\" x2=\"326.0\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"153.2\" x2=\"326.0\" y2=\"153.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"134.5\" x2=\"326.0\" y2=\"134.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"115.8\" x2=\"326.0\" y2=\"115.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"97.0\" x2=\"326.0\" y2=\"97.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"78.2\" x2=\"326.0\" y2=\"78.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"59.5\" x2=\"326.0\" y2=\"59.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"40.8\" x2=\"326.0\" y2=\"40.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"22.0\" x2=\"326.0\" y2=\"22.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52.0\" y1=\"176.0\" x2=\"52.0\" y2=\"16.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"172.0\" x2=\"332.0\" y2=\"172.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"336.0,172.0 329.0,175.5 329.0,168.5\" fill=\"#0f172a\"/><polygon points=\"52.0,12.0 55.5,19.0 48.5,19.0\" fill=\"#0f172a\"/><line x1=\"52.0\" y1=\"169.0\" x2=\"52.0\" y2=\"175.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"52.0\" y=\"186.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"120.5\" y1=\"169.0\" x2=\"120.5\" y2=\"175.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"120.5\" y=\"186.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"189.0\" y1=\"169.0\" x2=\"189.0\" y2=\"175.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"189.0\" y=\"186.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"257.5\" y1=\"169.0\" x2=\"257.5\" y2=\"175.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"257.5\" y=\"186.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><line x1=\"326.0\" y1=\"169.0\" x2=\"326.0\" y2=\"175.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"326.0\" y=\"186.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"49.0\" y1=\"172.0\" x2=\"55.0\" y2=\"172.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"175.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"49.0\" y1=\"153.2\" x2=\"55.0\" y2=\"153.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"156.8\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"49.0\" y1=\"134.5\" x2=\"55.0\" y2=\"134.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"138.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"49.0\" y1=\"115.8\" x2=\"55.0\" y2=\"115.8\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"119.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"49.0\" y1=\"97.0\" x2=\"55.0\" y2=\"97.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"100.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"49.0\" y1=\"78.2\" x2=\"55.0\" y2=\"78.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"81.8\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"49.0\" y1=\"59.5\" x2=\"55.0\" y2=\"59.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"63.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"49.0\" y1=\"40.8\" x2=\"55.0\" y2=\"40.8\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"44.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"49.0\" y1=\"22.0\" x2=\"55.0\" y2=\"22.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"46.0\" y=\"25.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"338.0\" y=\"198.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (ms)</text><text x=\"56.0\" y=\"10.0\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">p (W)</text><line x1=\"52.0\" y1=\"134.5\" x2=\"326.0\" y2=\"134.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><polyline points=\"52.0,134.5 52.5,132.3 53.1,130.1 53.6,127.8 54.2,125.4 54.7,122.9 55.3,120.4 55.8,117.8 56.4,115.1 56.9,112.4 57.5,109.7 58.0,106.9 58.6,104.1 59.1,101.3 59.7,98.5 60.2,95.6 60.8,92.8 61.3,90.0 61.9,87.2 62.4,84.4 63.0,81.7 63.5,79.0 64.1,76.3 64.6,73.7 65.2,71.2 65.7,68.7 66.2,66.3 66.8,64.0 67.3,61.7 67.9,59.6 68.4,57.5 69.0,55.5 69.5,53.7 70.1,51.9 70.6,50.3 71.2,48.8 71.7,47.4 72.3,46.1 72.8,45.0 73.4,44.0 73.9,43.1 74.5,42.4 75.0,41.8 75.6,41.3 76.1,41.0 76.7,40.8 77.2,40.8 77.8,40.9 78.3,41.1 78.9,41.5 79.4,42.0 79.9,42.7 80.5,43.5 81.0,44.4 81.6,45.5 82.1,46.7 82.7,48.0 83.2,49.5 83.8,51.1 84.3,52.7 84.9,54.5 85.4,56.4 86.0,58.5 86.5,60.6 87.1,62.8 87.6,65.1 88.2,67.4 88.7,69.9 89.3,72.4 89.8,74.9 90.4,77.6 90.9,80.2 91.5,83.0 92.0,85.7 92.6,88.5 93.1,91.3 93.6,94.1 94.2,97.0 94.7,99.8 95.3,102.6 95.8,105.4 96.4,108.2 96.9,110.9 97.5,113.7 98.0,116.3 98.6,119.0 99.1,121.5 99.7,124.1 100.2,126.5 100.8,128.9 101.3,131.2 101.9,133.4 102.4,135.5 103.0,137.5 103.5,139.4 104.1,141.2 104.6,142.9 105.2,144.5 105.7,145.9 106.3,147.3 106.8,148.5 107.3,149.5 107.9,150.5 108.4,151.3 109.0,152.0 109.5,152.5 110.1,152.9 110.6,153.1 111.2,153.2 111.7,153.2 112.3,153.0 112.8,152.7 113.4,152.3 113.9,151.7 114.5,150.9 115.0,150.1 115.6,149.1 116.1,147.9 116.7,146.7 117.2,145.3 117.8,143.7 118.3,142.1 118.9,140.4 119.4,138.5 120.0,136.6 120.5,134.5 121.0,132.3 121.6,130.1 122.1,127.8 122.7,125.4 123.2,122.9 123.8,120.4 124.3,117.8 124.9,115.1 125.4,112.4 126.0,109.7 126.5,106.9 127.1,104.1 127.6,101.3 128.2,98.5 128.7,95.6 129.3,92.8 129.8,90.0 130.4,87.2 130.9,84.4 131.5,81.7 132.0,79.0 132.6,76.3 133.1,73.7 133.7,71.2 134.2,68.7 134.7,66.3 135.3,64.0 135.8,61.7 136.4,59.6 136.9,57.5 137.5,55.5 138.0,53.7 138.6,51.9 139.1,50.3 139.7,48.8 140.2,47.4 140.8,46.1 141.3,45.0 141.9,44.0 142.4,43.1 143.0,42.4 143.5,41.8 144.1,41.3 144.6,41.0 145.2,40.8 145.7,40.8 146.3,40.9 146.8,41.1 147.4,41.5 147.9,42.0 148.4,42.7 149.0,43.5 149.5,44.4 150.1,45.5 150.6,46.7 151.2,48.0 151.7,49.5 152.3,51.1 152.8,52.7 153.4,54.5 153.9,56.4 154.5,58.5 155.0,60.6 155.6,62.8 156.1,65.1 156.7,67.4 157.2,69.9 157.8,72.4 158.3,74.9 158.9,77.6 159.4,80.2 160.0,83.0 160.5,85.7 161.1,88.5 161.6,91.3 162.1,94.1 162.7,97.0 163.2,99.8 163.8,102.6 164.3,105.4 164.9,108.2 165.4,110.9 166.0,113.7 166.5,116.3 167.1,119.0 167.6,121.5 168.2,124.1 168.7,126.5 169.3,128.9 169.8,131.2 170.4,133.4 170.9,135.5 171.5,137.5 172.0,139.4 172.6,141.2 173.1,142.9 173.7,144.5 174.2,145.9 174.8,147.3 175.3,148.5 175.8,149.5 176.4,150.5 176.9,151.3 177.5,152.0 178.0,152.5 178.6,152.9 179.1,153.1 179.7,153.2 180.2,153.2 180.8,153.0 181.3,152.7 181.9,152.3 182.4,151.7 183.0,150.9 183.5,150.1 184.1,149.1 184.6,147.9 185.2,146.7 185.7,145.3 186.3,143.7 186.8,142.1 187.4,140.4 187.9,138.5 188.5,136.6 189.0,134.5 189.5,132.3 190.1,130.1 190.6,127.8 191.2,125.4 191.7,122.9 192.3,120.4 192.8,117.8 193.4,115.1 193.9,112.4 194.5,109.7 195.0,106.9 195.6,104.1 196.1,101.3 196.7,98.5 197.2,95.6 197.8,92.8 198.3,90.0 198.9,87.2 199.4,84.4 200.0,81.7 200.5,79.0 201.1,76.3 201.6,73.7 202.2,71.2 202.7,68.7 203.2,66.3 203.8,64.0 204.3,61.7 204.9,59.6 205.4,57.5 206.0,55.5 206.5,53.7 207.1,51.9 207.6,50.3 208.2,48.8 208.7,47.4 209.3,46.1 209.8,45.0 210.4,44.0 210.9,43.1 211.5,42.4 212.0,41.8 212.6,41.3 213.1,41.0 213.7,40.8 214.2,40.8 214.8,40.9 215.3,41.1 215.9,41.5 216.4,42.0 216.9,42.7 217.5,43.5 218.0,44.4 218.6,45.5 219.1,46.7 219.7,48.0 220.2,49.5 220.8,51.1 221.3,52.7 221.9,54.5 222.4,56.4 223.0,58.5 223.5,60.6 224.1,62.8 224.6,65.1 225.2,67.4 225.7,69.9 226.3,72.4 226.8,74.9 227.4,77.6 227.9,80.2 228.5,83.0 229.0,85.7 229.6,88.5 230.1,91.3 230.6,94.1 231.2,97.0 231.7,99.8 232.3,102.6 232.8,105.4 233.4,108.2 233.9,110.9 234.5,113.7 235.0,116.3 235.6,119.0 236.1,121.5 236.7,124.1 237.2,126.5 237.8,128.9 238.3,131.2 238.9,133.4 239.4,135.5 240.0,137.5 240.5,139.4 241.1,141.2 241.6,142.9 242.2,144.5 242.7,145.9 243.3,147.3 243.8,148.5 244.3,149.5 244.9,150.5 245.4,151.3 246.0,152.0 246.5,152.5 247.1,152.9 247.6,153.1 248.2,153.2 248.7,153.2 249.3,153.0 249.8,152.7 250.4,152.3 250.9,151.7 251.5,150.9 252.0,150.1 252.6,149.1 253.1,147.9 253.7,146.7 254.2,145.3 254.8,143.7 255.3,142.1 255.9,140.4 256.4,138.5 257.0,136.6 257.5,134.5 258.0,132.3 258.6,130.1 259.1,127.8 259.7,125.4 260.2,122.9 260.8,120.4 261.3,117.8 261.9,115.1 262.4,112.4 263.0,109.7 263.5,106.9 264.1,104.1 264.6,101.3 265.2,98.5 265.7,95.6 266.3,92.8 266.8,90.0 267.4,87.2 267.9,84.4 268.5,81.7 269.0,79.0 269.6,76.3 270.1,73.7 270.7,71.2 271.2,68.7 271.7,66.3 272.3,64.0 272.8,61.7 273.4,59.6 273.9,57.5 274.5,55.5 275.0,53.7 275.6,51.9 276.1,50.3 276.7,48.8 277.2,47.4 277.8,46.1 278.3,45.0 278.9,44.0 279.4,43.1 280.0,42.4 280.5,41.8 281.1,41.3 281.6,41.0 282.2,40.8 282.7,40.8 283.3,40.9 283.8,41.1 284.4,41.5 284.9,42.0 285.4,42.7 286.0,43.5 286.5,44.4 287.1,45.5 287.6,46.7 288.2,48.0 288.7,49.5 289.3,51.1 289.8,52.7 290.4,54.5 290.9,56.4 291.5,58.5 292.0,60.6 292.6,62.8 293.1,65.1 293.7,67.4 294.2,69.9 294.8,72.4 295.3,74.9 295.9,77.6 296.4,80.2 297.0,83.0 297.5,85.7 298.1,88.5 298.6,91.3 299.1,94.1 299.7,97.0 300.2,99.8 300.8,102.6 301.3,105.4 301.9,108.2 302.4,110.9 303.0,113.7 303.5,116.3 304.1,119.0 304.6,121.5 305.2,124.1 305.7,126.5 306.3,128.9 306.8,131.2 307.4,133.4 307.9,135.5 308.5,137.5 309.0,139.4 309.6,141.2 310.1,142.9 310.7,144.5 311.2,145.9 311.8,147.3 312.3,148.5 312.8,149.5 313.4,150.5 313.9,151.3 314.5,152.0 315.0,152.5 315.6,152.9 316.1,153.1 316.7,153.2 317.2,153.2 317.8,153.0 318.3,152.7 318.9,152.3 319.4,151.7 320.0,150.9 320.5,150.1 321.1,149.1 321.6,147.9 322.2,146.7 322.7,145.3 323.3,143.7 323.8,142.1 324.4,140.4 324.9,138.5 325.5,136.6 326.0,134.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,33"
+        },
+        {
+          "id": "b",
+          "text": "0,40"
+        },
+        {
+          "id": "c",
+          "text": "0,67"
+        },
+        {
+          "id": "d",
+          "text": "0,83"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a p = UI·cos φ − UI·cos(2ωt + φ) : p oscille entre P − UI et P + UI. La figure montre un minimum de −1,0 W et un maximum de +5,0 W, donc UI = (5,0 − (−1,0)) / 2 = 3,0 V·A et P = (5,0 + (−1,0)) / 2 = 2,0 W. Alors cos φ = P / UI = 2,0 / 3,0 = 0,67 ✓. 0,40 est P / p_max ; 0,33 est P divisé par l'écart entre les extrêmes ; 0,83 est p_max divisé par cet écart.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une ligne de résistance R_l alimente une installation de puissance moyenne P et de facteur de puissance cos φ imposés. On double la tension U d'alimentation. Que deviennent les pertes par effet Joule dans la ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont multipliées par 2"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont inchangées"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont divisées par 2"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont divisées par 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'intensité en ligne est I = P / (U·cos φ) : elle est divisée par 2 quand U double. Les pertes valent R_l·I² = R_l·P² / (U²·cos²φ) : elles sont divisées par 2² = 4 ✓. Les diviser par 2 oublie que l'intensité intervient au carré ; elles ne peuvent être ni inchangées ni multipliées, puisque P, cos φ et R_l sont fixés et que I diminue.",
+      "difficulty": 2
+    }
+  ]
+}

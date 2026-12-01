@@ -1,0 +1,245 @@
+{
+  "title": "Test de compréhension ⭐ : Les oscillations électriques forcées",
+  "questions": [
+    {
+      "prompt": "À fréquence N fixée, on triple l'amplitude U_m de la tension délivrée par le GBF à un circuit RLC série. Que deviennent l'amplitude I_m de l'intensité et l'impédance Z du circuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I_m inchangée ; Z inchangée"
+        },
+        {
+          "id": "b",
+          "text": "I_m triple ; Z triple"
+        },
+        {
+          "id": "c",
+          "text": "I_m inchangée ; Z triple"
+        },
+        {
+          "id": "d",
+          "text": "I_m triple ; Z inchangée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À N fixée, Z = U_m / I_m est une constante du circuit : elle ne dépend que de R, L, C et de N, pas de l'amplitude du GBF. Si U_m triple, I_m triple dans la même proportion et Z reste égale au même rapport ✓. I_m ne peut pas rester inchangée quand la tension qui la provoque triple, et Z ne triple pas puisque le rapport U_m / I_m est conservé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur l'écran d'un oscilloscope, la courbe de la tension u s'étend de la crête basse à la crête haute sur 6,0 divisions verticales, avec une sensibilité de 0,50 V/div. Quelle est l'amplitude U_m de u ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,1 V"
+        },
+        {
+          "id": "b",
+          "text": "1,5 V"
+        },
+        {
+          "id": "c",
+          "text": "2,1 V"
+        },
+        {
+          "id": "d",
+          "text": "3,0 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "De la crête basse à la crête haute, on lit 6,0 div × 0,50 V/div = 3,0 V : c'est la valeur crête à crête. L'amplitude se lit de l'axe à la crête, soit la moitié : U_m = 1,5 V ✓. 3,0 V est la valeur crête à crête ; 2,1 V et 1,1 V sont des valeurs efficaces (3,0/√2 et 1,5/√2), obtenues en divisant par √2 une amplitude qu'on demande déjà.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux tensions sinusoïdales u₁ et u₂, de même période, sont en opposition de phase. À l'instant où u₁ passe par son maximum +U₁m, que vaut u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "−U₂m/2"
+        },
+        {
+          "id": "c",
+          "text": "+U₂m"
+        },
+        {
+          "id": "d",
+          "text": "−U₂m"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En opposition de phase, |Δφ| = π : les deux courbes sont décalées d'une demi-période, et quand l'une passe par son maximum, l'autre passe par son minimum, donc u₂ = −U₂m ✓. u₂ = 0 décrirait une quadrature (décalage T/4). u₂ = +U₂m décrirait une concordance de phase. −U₂m/2 ne correspond à aucun des cas particuliers du cours.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En régime forcé permanent, l'amplitude des oscillations d'un circuit RLC série reste constante malgré l'effet Joule dans sa résistance. Quelle est l'explication ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La résistance totale du circuit s'annule dès que le régime est permanent"
+        },
+        {
+          "id": "b",
+          "text": "Le condensateur et la bobine échangent leur énergie sans aucune perte"
+        },
+        {
+          "id": "c",
+          "text": "La fréquence imposée par le GBF est toujours égale à la fréquence propre"
+        },
+        {
+          "id": "d",
+          "text": "Le GBF fournit à chaque période l'énergie dissipée dans la résistance"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation u = R·i + L·di/dt + (1/C)·∫ i·dt a un second membre non nul : à chaque instant le GBF apporte l'énergie que la résistance dissipe, et en moyenne les deux se compensent ✓. La résistance ne s'annule pas ; l'échange sans perte est celui d'un circuit LC idéal ; et la fréquence N est imposée par le GBF, elle n'égale N₀ qu'à la résonance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un circuit RLC série alimenté à une pulsation donnée, R = 50 Ω, Lω = 40 Ω et 1/(Cω) = 90 Ω. La tension u du GBF a une phase initiale nulle. Quelle est la phase initiale φ de l'intensité i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,79 rad"
+        },
+        {
+          "id": "b",
+          "text": "+0,68 rad"
+        },
+        {
+          "id": "c",
+          "text": "+0,79 rad"
+        },
+        {
+          "id": "d",
+          "text": "+1,06 rad"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "tg φ = (1/(Cω) − Lω) / R = (90 − 40) / 50 = +1, donc φ = +π/4 ≈ +0,79 rad ✓ : i est en avance sur u, le circuit est capacitif puisque Lω < 1/(Cω). −0,79 rad est une erreur de signe ; +0,68 rad (arctan 0,8) oublie le condensateur ; +1,06 rad (arctan 1,8) oublie la bobine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit RLC série est alimenté à N = 400 Hz. À cette fréquence, Lω = 500 Ω et 1/(Cω) = 800 Ω. Quelle est sa fréquence de résonance d'intensité N₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "250 Hz"
+        },
+        {
+          "id": "b",
+          "text": "316 Hz"
+        },
+        {
+          "id": "c",
+          "text": "506 Hz"
+        },
+        {
+          "id": "d",
+          "text": "640 Hz"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Lω × Cω = LCω² = ω²/ω₀² = (N/N₀)², donc (N/N₀)² = 500/800 = 0,625. Alors N₀ = 400/√0,625 = 506 Hz ✓, plus grande que N puisque le circuit est capacitif (Lω < 1/(Cω)). 316 Hz multiplie par √0,625 au lieu de diviser. 640 Hz oublie la racine. 250 Hz fait les deux erreurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À la résonance d'intensité, un GBF de tension maximale U_m = 6,0 V alimente un circuit comprenant un résistor R₀ = 100 Ω et une bobine de résistance r. L'intensité maximale vaut I_m0 = 40 mA. Quelle est la résistance r de la bobine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 Ω"
+        },
+        {
+          "id": "b",
+          "text": "100 Ω"
+        },
+        {
+          "id": "c",
+          "text": "150 Ω"
+        },
+        {
+          "id": "d",
+          "text": "250 Ω"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À la résonance, Z = R = U_m / I_m0 = 6,0 / 0,040 = 150 Ω. Cette résistance totale vaut R₀ + r, donc r = 150 − 100 = 50 Ω ✓. 150 Ω est la résistance totale et non celle de la bobine ; 100 Ω est R₀ ; 250 Ω additionne R₀ et la résistance totale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On multiplie la capacité C d'un circuit RLC série par 4, sans changer L ni la résistance totale R. Que devient le facteur de surtension Q à la résonance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est divisé par 2"
+        },
+        {
+          "id": "b",
+          "text": "Il est divisé par 4"
+        },
+        {
+          "id": "c",
+          "text": "Il est multiplié par 2"
+        },
+        {
+          "id": "d",
+          "text": "Il est multiplié par 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Q = (1/R)·√(L/C). Quand C est multiplié par 4, √(L/C) est divisé par √4 = 2, donc Q est divisé par 2 ✓. Diviser par 4 oublie la racine carrée ; multiplier par 2 ou par 4 inverse le sens de variation, alors que Q diminue quand C augmente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit RLC série, d'impédance Z = 50 Ω et de résistance totale R = 20 Ω, est parcouru par un courant d'intensité efficace I = 0,30 A. Quelle est la puissance moyenne qu'il reçoit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,90 W"
+        },
+        {
+          "id": "b",
+          "text": "1,8 W"
+        },
+        {
+          "id": "c",
+          "text": "3,6 W"
+        },
+        {
+          "id": "d",
+          "text": "4,5 W"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Toute la puissance moyenne est dissipée par effet Joule dans la résistance totale : P = R·I² = 20 × 0,30² = 1,8 W ✓. 4,5 W est Z·I² = U·I, la puissance apparente en V·A ; 3,6 W utilise les valeurs maximales de U et de I ; 0,90 W divise encore par 2 alors que I est déjà efficace.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une installation reçoit une puissance moyenne P = 4,8 kW avec un facteur de puissance cos φ = 0,60. Quelle est sa puissance apparente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,9 kV·A"
+        },
+        {
+          "id": "b",
+          "text": "4,8 kV·A"
+        },
+        {
+          "id": "c",
+          "text": "8,0 kV·A"
+        },
+        {
+          "id": "d",
+          "text": "13 kV·A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La puissance apparente UI est reliée à P = UI·cos φ : UI = P / cos φ = 4,8 / 0,60 = 8,0 kV·A ✓, toujours supérieure à P quand cos φ < 1. 4,8 kV·A oublie le facteur de puissance ; 2,9 kV·A le multiplie au lieu de diviser ; 13 kV·A le divise deux fois.",
+      "difficulty": 2
+    }
+  ]
+}
