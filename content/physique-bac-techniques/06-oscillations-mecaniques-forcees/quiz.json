@@ -1,0 +1,245 @@
+{
+  "title": "Test de compréhension ⭐ : Oscillations forcées d'un pendule élastique",
+  "questions": [
+    {
+      "prompt": "Un palet est relié par un ressort à un excentrique qui tourne à vitesse constante, et l'on est en régime permanent. On remplace le ressort par un ressort plus raide, sans toucher au moteur. Quelle grandeur reste inchangée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fréquence propre N₀ du pendule"
+        },
+        {
+          "id": "b",
+          "text": "La fréquence des oscillations du palet"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude X_m des oscillations du palet"
+        },
+        {
+          "id": "d",
+          "text": "Le déphasage de l'élongation par rapport à la force excitatrice"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fréquence des oscillations est celle de l'excitateur : le moteur n'a pas changé, elle reste la même ✓. La fréquence propre N₀ = (1/2π)√(k/m) dépend de la raideur et augmente avec elle. L'amplitude X_m = F_m/√(h²ω² + (k − mω²)²) change, car k intervient à la fois dans F_m = k·X_Bm et au dénominateur. Le déphasage dépend lui aussi de k − mω², donc il change.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le tambour d'une machine à laver, mal équilibré, tourne et fait vibrer le panier suspendu à des ressorts. Quel est l'excitateur et quel est le résonateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excitateur : le tambour qui tourne ; résonateur : le panier suspendu"
+        },
+        {
+          "id": "b",
+          "text": "Excitateur : les ressorts ; résonateur : le tambour qui tourne"
+        },
+        {
+          "id": "c",
+          "text": "Excitateur : le panier suspendu ; résonateur : le tambour qui tourne"
+        },
+        {
+          "id": "d",
+          "text": "Excitateur : l'ensemble tambour et panier ; résonateur : les ressorts"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le tambour déséquilibré apporte périodiquement de l'énergie et impose sa fréquence : c'est l'excitateur ; le panier suspendu aux ressorts oscille à cette fréquence imposée : c'est le résonateur ✓. Les ressorts font partie du résonateur, ils ne produisent pas d'énergie. Inverser les rôles revient à croire que le panier impose sa fréquence au tambour. Le tambour et le panier ne peuvent pas être ensemble l'excitateur : le panier est mis en mouvement, il ne fournit pas l'énergie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans l'étude du pendule forcé par un excentrique, B est l'extrémité du ressort liée au moteur (élongation x_B) et x est l'élongation du palet. Quelle est la tension T exercée par le ressort sur le palet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T = −k·x"
+        },
+        {
+          "id": "b",
+          "text": "T = k·(x − x_B)"
+        },
+        {
+          "id": "c",
+          "text": "T = −k·(x − x_B)"
+        },
+        {
+          "id": "d",
+          "text": "T = −k·(x + x_B)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'allongement du ressort est x − x_B, et la tension est une force de rappel, de signe opposé : T = −k·(x − x_B) ✓. Écrire T = −k·x oublie que B se déplace : c'est la tension d'un ressort dont l'extrémité est fixe. Le signe positif ferait de T une force qui amplifie l'allongement. Additionner x et x_B ne correspond à aucun allongement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'excentrique impose à l'extrémité B du ressort une amplitude X_Bm = 2,0 cm ; la raideur du ressort est k = 25 N/m. Quelle est l'amplitude F_m de la force excitatrice équivalente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,25 N"
+        },
+        {
+          "id": "b",
+          "text": "50 N"
+        },
+        {
+          "id": "c",
+          "text": "8,0 × 10⁻⁴ N"
+        },
+        {
+          "id": "d",
+          "text": "0,50 N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F_m = k·X_Bm = 25 × 0,020 = 0,50 N ✓, avec X_Bm converti en mètres. 50 N oublie la conversion des centimètres en mètres. 0,25 N introduit un facteur ½ qui n'existe pas ici : c'est celui d'une énergie. 8,0 × 10⁻⁴ N est X_Bm/k, le quotient au lieu du produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule élastique est excité à une pulsation ω supérieure à sa pulsation propre ω₀. Dans quel intervalle se trouve le déphasage φ = φ_x − φ_F de l'élongation par rapport à la force excitatrice ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ compris entre −π/2 et zéro"
+        },
+        {
+          "id": "b",
+          "text": "φ compris entre −π et −π/2"
+        },
+        {
+          "id": "c",
+          "text": "φ compris entre zéro et π/2"
+        },
+        {
+          "id": "d",
+          "text": "φ compris entre −3π/2 et −π"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans la construction de Fresnel, sin φ = −h·ω·X_m/F_m est négatif, donc φ < 0 ; pour ω > ω₀, k − mω² est négatif, donc cos φ < 0 : φ est entre −π et −π/2 ✓. L'intervalle entre −π/2 et 0 correspond à ω < ω₀. L'intervalle entre 0 et π/2 ferait passer l'élongation en avance sur la force, ce qui n'arrive jamais pour h > 0, et −3π/2 < φ < −π donnerait sin φ > 0, alors que sin φ = −hωX_m/F_m est négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la construction de Fresnel d'un pendule forcé, k − mω² a la même valeur que h·ω (en N/m, avec k − mω² > 0). Que vaut le déphasage φ = φ_x − φ_F de l'élongation par rapport à la force ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+π/4 rad"
+        },
+        {
+          "id": "b",
+          "text": "−π/2 rad"
+        },
+        {
+          "id": "c",
+          "text": "−π/4 rad"
+        },
+        {
+          "id": "d",
+          "text": "−3π/4 rad"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos φ = (k − mω²)·X_m/F_m est positif et sin φ = −hω·X_m/F_m est négatif, avec la même valeur absolue : tan φ = −1, donc φ = −π/4 rad ✓. +π/4 placerait l'élongation en avance sur la force, ce qui n'arrive jamais. −π/2 correspond à k = mω², où le cosinus s'annule. −3π/4 correspondrait à k − mω² négatif, donc à ω > ω₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule élastique, de période propre T₀ = 0,46 s, est excité par un moteur de fréquence N réglable. On relève l'amplitude X_m : pour N = 1,8 ; 1,9 ; 2,0 ; 2,1 ; 2,2 ; 2,3 ; 2,5 Hz, on trouve X_m = 4,8 ; 5,7 ; 6,4 ; 6,8 ; 6,5 ; 5,6 ; 4,2 cm. Quelle fréquence de résonance N_r le relevé donne-t-il, et comment se situe-t-elle par rapport à N₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N_r ≈ 2,1 Hz, légèrement inférieure à N₀ ≈ 2,17 Hz"
+        },
+        {
+          "id": "b",
+          "text": "N_r ≈ 6,8 Hz, très supérieure à N₀ ≈ 2,17 Hz"
+        },
+        {
+          "id": "c",
+          "text": "N_r ≈ 2,3 Hz, légèrement supérieure à N₀ ≈ 2,17 Hz"
+        },
+        {
+          "id": "d",
+          "text": "N_r ≈ 2,1 Hz, très supérieure à N₀ = 0,46 Hz"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N₀ = 1/T₀ = 1/0,46 = 2,17 Hz. L'amplitude est maximale (6,8 cm) pour N = 2,1 Hz : c'est N_r, légèrement en dessous de N₀, comme le prévoit la théorie ✓. La valeur 6,8 est celle de X_m en centimètres, pas une fréquence. 2,3 Hz n'est pas le maximum du relevé : X_m y vaut 5,6 cm. Comparer N_r à 0,46 confond la période propre T₀ avec la fréquence N₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au-delà d'une valeur limite h₀ du coefficient de frottement, la résonance d'élongation disparaît. Que devient la courbe X_m(N) du pendule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste nulle, car le palet cesse d'osciller"
+        },
+        {
+          "id": "b",
+          "text": "Elle devient constante, égale à F_m/k pour toute fréquence"
+        },
+        {
+          "id": "c",
+          "text": "Elle garde un pic, mais plus bas, situé en N₀"
+        },
+        {
+          "id": "d",
+          "text": "Elle décroît dès N = 0, sans passer par un maximum"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour h ≥ h₀, le radicande de N_r est négatif : X_m n'a plus de maximum et décroît à partir de F_m/k, valeur atteinte à fréquence nulle ✓. Le palet oscille toujours : le moteur lui apporte de l'énergie, donc X_m n'est jamais nulle. L'amplitude n'est pas constante, elle diminue quand N augmente. Un pic en N₀ est celui de la vitesse, pas celui de l'élongation, et il disparaît aussi de la courbe X_m(N).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule de coefficient de frottement h non nul est excité à la fréquence N = N₀. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'amplitude X_m est maximale et l'élongation est en phase avec la force"
+        },
+        {
+          "id": "b",
+          "text": "L'amplitude V_m est maximale et la vitesse est en phase avec la force"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude V_m est maximale et l'élongation est en phase avec la force"
+        },
+        {
+          "id": "d",
+          "text": "L'amplitude X_m est maximale et la vitesse est en phase avec la force"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À N = N₀, Z = h est minimale : V_m = F_m/h est maximale et tan Δφ = 0, donc la vitesse est en phase avec la force ✓. L'élongation, en retard de π/2 sur la vitesse, ne peut pas être en phase avec la force. Et X_m n'est pas maximale en N₀ : son maximum est en N_r, légèrement inférieure, ce qui élimine les deux propositions qui l'affirment.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À la résonance de vitesse, on double le coefficient de frottement h du pendule, sans changer l'amplitude F_m de la force excitatrice. Comment varie la puissance mécanique moyenne P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est doublée"
+        },
+        {
+          "id": "b",
+          "text": "Elle est divisée par 4"
+        },
+        {
+          "id": "c",
+          "text": "Elle est divisée par 2"
+        },
+        {
+          "id": "d",
+          "text": "Elle est inchangée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À la résonance de vitesse, V_m = F_m/h et P = ½·h·V_m² = F_m²/(2h) : si h double, P est divisée par 2 ✓. Doubler la puissance suppose que P croît avec h, alors que V_m diminue. La diviser par 4 oublie le facteur h de P = ½·h·V_m² (V_m² est bien divisé par 4, mais h double). La dire inchangée oublie que V_m dépend de h.",
+      "difficulty": 2
+    }
+  ]
+}

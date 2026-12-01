@@ -1,0 +1,141 @@
+{
+  "title": "⭐ Exercice : Premiers va-et-vient du ressort",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un solide de masse 0,100 kg, fixé à un ressort de raideur 20 N·m⁻¹, effectue 10 oscillations en 4,44 s. On le fixe ensuite à un ressort 4 fois plus raide, de raideur 80 N·m⁻¹. Quelle est la durée de 10 oscillations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,11 s"
+        },
+        {
+          "id": "b",
+          "text": "2,22 s"
+        },
+        {
+          "id": "c",
+          "text": "3,14 s"
+        },
+        {
+          "id": "d",
+          "text": "4,44 s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La période propre varie comme 1/√k : une raideur 4 fois plus grande divise T₀ par √4 = 2, donc 4,44/2 = 2,22 s ✓ (on vérifie 10 × 2π·√(0,100/80) ≈ 2,22 s). La valeur 1,11 s divise par 4, comme si T₀ était inversement proportionnelle à k. La valeur 3,14 s divise par √2, ce qui correspond à une raideur doublée. La valeur 4,44 s suppose que la raideur n'influe pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un pendule élastique non amorti rebrousse chemin en x = −X_m. À cet instant, que peut-on dire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse est nulle ; l'énergie est entièrement potentielle"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse est nulle ; l'énergie mécanique est nulle"
+        },
+        {
+          "id": "c",
+          "text": "La vitesse est maximale ; l'énergie est entièrement potentielle"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse est maximale ; l'énergie est entièrement cinétique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Rebrousser chemin, c'est s'arrêter un instant : v = 0, donc E_c = 0 et toute l'énergie mécanique est potentielle : E = ½·k·X_m² ✓. L'énergie mécanique ne s'annule jamais, puisqu'elle est constante et non nulle. Dire que la vitesse est maximale revient à la placer en O, où l'énergie est cinétique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pourquoi appelle-t-on « force de rappel » la tension T⃗ = −k·x·i⃗ du ressort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est toujours orientée dans le sens de la vitesse v"
+        },
+        {
+          "id": "b",
+          "text": "Elle est toujours orientée dans le sens de l'élongation x"
+        },
+        {
+          "id": "c",
+          "text": "Elle est toujours orientée vers la position d'équilibre O"
+        },
+        {
+          "id": "d",
+          "text": "Elle garde la même norme pendant tout le mouvement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le signe « − » de T⃗ = −k·x·i⃗ l'oppose à l'élongation : elle est dirigée vers O quel que soit le côté où se trouve G, d'où son nom ✓. Une force dans le sens de x écarterait le solide de O. Le sens de la vitesse change à chaque aller-retour : T⃗ a le sens de v⃗ quand le solide revient vers O, mais le sens opposé quand il s'en éloigne, donc pas « toujours ». Sa norme k·|x| varie avec l'élongation et s'annule en O.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'enregistrement ci-dessous donne l'élongation d'un pendule élastique non amorti. Quelle est son équation horaire x(t), avec x en cm et t en s ?\n<svg viewBox=\"0 0 340 230\"><title>Enregistrement de l'élongation x(t) d'un pendule élastique non amorti</title><line x1=\"102.4\" y1=\"34\" x2=\"102.4\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"154.9\" y1=\"34\" x2=\"154.9\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"207.3\" y1=\"34\" x2=\"207.3\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"259.8\" y1=\"34\" x2=\"259.8\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"172.0\" x2=\"286\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"112.0\" x2=\"286\" y2=\"112.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"52.0\" x2=\"286\" y2=\"52.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"46\" y1=\"112.0\" x2=\"288\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"296,112.0 288,116.0 288,108.0\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"194\" x2=\"50\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"50,24 54,32 46,32\" fill=\"#0f172a\"/><text x=\"338\" y=\"224\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"56\" y=\"20\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><polyline points=\"50.0,172.0 51.0,171.9 52.1,171.5 53.1,170.9 54.2,170.1 55.2,169.1 56.3,167.8 57.3,166.3 58.4,164.6 59.4,162.7 60.5,160.5 61.5,158.2 62.6,155.7 63.6,153.1 64.7,150.2 65.7,147.3 66.8,144.1 67.8,140.9 68.9,137.5 69.9,134.1 71.0,130.5 72.0,126.9 73.1,123.2 74.1,119.5 75.2,115.8 76.2,112.0 77.3,108.2 78.3,104.5 79.4,100.8 80.4,97.1 81.5,93.5 82.5,89.9 83.6,86.5 84.6,83.1 85.7,79.9 86.7,76.7 87.8,73.8 88.8,70.9 89.9,68.3 90.9,65.8 92.0,63.5 93.0,61.3 94.1,59.4 95.1,57.7 96.2,56.2 97.2,54.9 98.2,53.9 99.3,53.1 100.3,52.5 101.4,52.1 102.4,52.0 103.5,52.1 104.5,52.5 105.6,53.1 106.6,53.9 107.7,54.9 108.7,56.2 109.8,57.7 110.8,59.4 111.9,61.3 112.9,63.5 114.0,65.8 115.0,68.3 116.1,70.9 117.1,73.8 118.2,76.7 119.2,79.9 120.3,83.1 121.3,86.5 122.4,89.9 123.4,93.5 124.5,97.1 125.5,100.8 126.6,104.5 127.6,108.2 128.7,112.0 129.7,115.8 130.8,119.5 131.8,123.2 132.9,126.9 133.9,130.5 135.0,134.1 136.0,137.5 137.1,140.9 138.1,144.1 139.2,147.3 140.2,150.2 141.3,153.1 142.3,155.7 143.4,158.2 144.4,160.5 145.4,162.7 146.5,164.6 147.5,166.3 148.6,167.8 149.6,169.1 150.7,170.1 151.7,170.9 152.8,171.5 153.8,171.9 154.9,172.0 155.9,171.9 157.0,171.5 158.0,170.9 159.1,170.1 160.1,169.1 161.2,167.8 162.2,166.3 163.3,164.6 164.3,162.7 165.4,160.5 166.4,158.2 167.5,155.7 168.5,153.1 169.6,150.2 170.6,147.3 171.7,144.1 172.7,140.9 173.8,137.5 174.8,134.1 175.9,130.5 176.9,126.9 178.0,123.2 179.0,119.5 180.1,115.8 181.1,112.0 182.2,108.2 183.2,104.5 184.3,100.8 185.3,97.1 186.4,93.5 187.4,89.9 188.5,86.5 189.5,83.1 190.6,79.9 191.6,76.7 192.6,73.8 193.7,70.9 194.7,68.3 195.8,65.8 196.8,63.5 197.9,61.3 198.9,59.4 200.0,57.7 201.0,56.2 202.1,54.9 203.1,53.9 204.2,53.1 205.2,52.5 206.3,52.1 207.3,52.0 208.4,52.1 209.4,52.5 210.5,53.1 211.5,53.9 212.6,54.9 213.6,56.2 214.7,57.7 215.7,59.4 216.8,61.3 217.8,63.5 218.9,65.8 219.9,68.3 221.0,70.9 222.0,73.8 223.1,76.7 224.1,79.9 225.2,83.1 226.2,86.5 227.3,89.9 228.3,93.5 229.4,97.1 230.4,100.8 231.5,104.5 232.5,108.2 233.6,112.0 234.6,115.8 235.7,119.5 236.7,123.2 237.8,126.9 238.8,130.5 239.8,134.1 240.9,137.5 241.9,140.9 243.0,144.1 244.0,147.3 245.1,150.2 246.1,153.1 247.2,155.7 248.2,158.2 249.3,160.5 250.3,162.7 251.4,164.6 252.4,166.3 253.5,167.8 254.5,169.1 255.6,170.1 256.6,170.9 257.7,171.5 258.7,171.9 259.8,172.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"102.4\" y1=\"109.0\" x2=\"102.4\" y2=\"115.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"102.4\" y=\"127.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,1</text><line x1=\"154.9\" y1=\"109.0\" x2=\"154.9\" y2=\"115.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"154.9\" y=\"127.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,2</text><line x1=\"207.3\" y1=\"109.0\" x2=\"207.3\" y2=\"115.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"207.3\" y=\"127.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,3</text><line x1=\"259.8\" y1=\"109.0\" x2=\"259.8\" y2=\"115.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"259.8\" y=\"127.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,4</text><line x1=\"47\" y1=\"172.0\" x2=\"53\" y2=\"172.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"175.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−5</text><line x1=\"47\" y1=\"112.0\" x2=\"53\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"115.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"47\" y1=\"52.0\" x2=\"53\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"55.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 10·sin(10π·t − π/2)"
+        },
+        {
+          "id": "b",
+          "text": "x = 5,0·sin(5π·t − π/2)"
+        },
+        {
+          "id": "c",
+          "text": "x = 5,0·sin(10π·t + π/2)"
+        },
+        {
+          "id": "d",
+          "text": "x = 5,0·sin(10π·t − π/2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On lit X_m = 5,0 cm (de O au sommet) et T₀ = 0,20 s (deux maxima séparés de 0,20 s), donc ω₀ = 2π/T₀ = 10π rad·s⁻¹. À t = 0, x₀ = −X_m et la courbe est horizontale : sin φ = −1, donc φ = −π/2 ✓. L'amplitude 10 est la distance du minimum au maximum. La pulsation 5π vient de π/T₀ au lieu de 2π/T₀. La phase +π/2 correspond à un départ au maximum.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide de masse 0,36 kg est fixé à un ressort horizontal. Écarté de 2,0 cm de sa position d'équilibre puis abandonné sans vitesse, il oscille sans frottement avec la période propre T₀ = 0,60 s. Quelle est son énergie mécanique, en mJ, arrondie au dixième ?",
+      "answerKey": {
+        "value": 7.9,
+        "tolerance": 0.1,
+        "unit": "mJ"
+      },
+      "explanation": "De T₀ = 2π·√(m/k) on tire k = 4π²·m/T₀² = 4π² × 0,36/0,36 ≈ 39,5 N·m⁻¹. Abandonné sans vitesse, X_m = 2,0 cm, donc E = ½·k·X_m² = ½ × 39,5 × (0,020)² ≈ 7,9·10⁻³ J, soit 7,9 mJ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule élastique plongé dans un liquide visqueux a pour premiers maxima de x : 10 cm puis 6,0 cm. Quelle fraction de son énergie mécanique a été dissipée entre ces deux maxima ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 %"
+        },
+        {
+          "id": "b",
+          "text": "36 %"
+        },
+        {
+          "id": "c",
+          "text": "40 %"
+        },
+        {
+          "id": "d",
+          "text": "64 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Aux maxima de x, v = 0 et E = ½·k·x², donc E est proportionnelle au carré du maximum : E₂/E₁ = (6,0/10)² = 0,36. Il reste 36 % de l'énergie, donc 64 % a été dissipée ✓. La valeur 36 % est la part restante, non la part perdue. La valeur 40 % est la perte d'amplitude, non d'énergie. La valeur 16 % est le carré de cette perte, (0,40)².",
+      "difficulty": 2
+    }
+  ]
+}

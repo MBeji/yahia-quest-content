@@ -1,0 +1,115 @@
+{
+  "title": "⭐ Exercice : Le moteur prend la main",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Quelle observation permet d'affirmer que les oscillations d'un pendule élastique sont forcées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur amplitude décroît à chaque oscillation, à cause des frottements"
+        },
+        {
+          "id": "b",
+          "text": "Leur période est égale à 2π√(m/k), quelle que soit l'excitation"
+        },
+        {
+          "id": "c",
+          "text": "Leur fréquence est celle d'un excitateur qui entretient le mouvement"
+        },
+        {
+          "id": "d",
+          "text": "Elles commencent quand on lâche le palet écarté de sa position d'équilibre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Des oscillations forcées sont entretenues par un excitateur qui leur impose sa fréquence ✓. Une amplitude qui décroît à cause des frottements décrit des oscillations libres amorties, que rien n'entretient. La période 2π√(m/k) est la période propre, celle du régime libre. Un palet lâché après avoir été écarté est aussi le départ d'oscillations libres.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un excentrique entraîne l'extrémité B d'un ressort de raideur k = 8,0 N/m ; son amplitude est X_Bm = 1,5 cm. Quelle est la valeur algébrique de la force excitatrice F = k·x_B à l'instant où B est à l'élongation x_B = −0,90 cm ? Donner F en N.",
+      "answerKey": {
+        "value": -0.072,
+        "tolerance": 0.002,
+        "unit": "N"
+      },
+      "explanation": "La force excitatrice est F = k·x_B = 8,0 × (−0,0090) = −0,072 N ✓ : elle est négative, de sens opposé à l'axe, car B est du côté des élongations négatives. Son amplitude F_m = k·X_Bm = 0,12 N n'est atteinte qu'aux positions extrêmes de B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le phénomène des marées, la Lune et le Soleil font osciller l'eau d'une baie. Quel est le résonateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau de la baie, de période propre voisine de celle des marées"
+        },
+        {
+          "id": "b",
+          "text": "La Lune, qui attire l'eau avec une période d'environ douze heures"
+        },
+        {
+          "id": "c",
+          "text": "Le Soleil, qui entretient les oscillations de l'eau chaque jour"
+        },
+        {
+          "id": "d",
+          "text": "La centrale marémotrice installée à l'entrée de la baie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les excitateurs sont la Lune et le Soleil, qui apportent périodiquement l'énergie ; le résonateur est l'eau de la baie, dont la période propre voisine de celle des marées explique l'amplification ✓. La Lune et le Soleil sont des excitateurs, pas des résonateurs. La centrale marémotrice exploite le mouvement de l'eau sans en être le siège.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide plongé dans un liquide visqueux est suspendu à un ressort dont l'extrémité supérieure est reliée à un excentrique. On relève l'amplitude X_m en fonction de la fréquence N du moteur : pour N = 1,5 ; 2,0 ; 2,5 ; 2,8 ; 3,1 ; 3,2 ; 3,3 ; 3,6 ; 4,0 ; 4,5 Hz, on trouve X_m = 0,4 ; 0,6 ; 1,0 ; 1,5 ; 2,1 ; 2,3 ; 2,0 ; 1,5 ; 1,0 ; 0,7 cm. Quelle est la période T des oscillations du solide à la résonance d'élongation, en s ?",
+      "answerKey": {
+        "value": 0.31,
+        "tolerance": 0.01,
+        "unit": "s"
+      },
+      "explanation": "L'amplitude est maximale (2,3 cm) pour N = 3,2 Hz : c'est la fréquence de résonance N_r. En régime forcé, le solide oscille à la fréquence de l'excitateur, donc T = 1/N_r = 1/3,2 = 0,31 s ✓ (et non la période propre T₀).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un palet de masse m = 0,200 kg est relié à un ressort de raideur k = 10 N/m et soumis à un frottement visqueux de coefficient h = 0,40 kg/s. À un instant, l'extrémité B du ressort est à l'élongation x_B = +1,0 cm, le palet à x = +3,0 cm, avec la vitesse v = −0,15 m/s. Calculer l'accélération a du palet, en m/s².",
+      "answerKey": {
+        "value": -0.7,
+        "tolerance": 0.02,
+        "unit": "m/s²"
+      },
+      "explanation": "T = −k·(x − x_B) = −10 × (0,030 − 0,010) = −0,20 N et f = −h·v = −0,40 × (−0,15) = +0,060 N. P et R se compensent, donc m·a = T + f = −0,14 N et a = −0,14 / 0,200 = −0,7 m/s² ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On règle le moteur sur une fréquence très basse, qui tend vers zéro. Comment se compare l'amplitude X_m du palet à l'amplitude X_Bm imposée à l'extrémité B du ressort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X_m = 0 : le palet reste immobile, car la force excitatrice tend vers zéro"
+        },
+        {
+          "id": "b",
+          "text": "X_m = X_Bm : le palet suit B instant après instant, sans déphasage"
+        },
+        {
+          "id": "c",
+          "text": "X_m devient très grande devant X_Bm, car N est inférieure à N₀"
+        },
+        {
+          "id": "d",
+          "text": "X_m = X_Bm/2 : le ressort ne transmet que la moitié du mouvement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand N tend vers 0, X_m tend vers F_m/k = k·X_Bm/k = X_Bm, et φ tend vers 0 : le palet suit B pas à pas, comme si le ressort était rigide ✓. La force F = k·x_B ne tend pas vers zéro : son amplitude F_m = k·X_Bm est fixée par l'excentrique. L'amplitude ne devient grande qu'au voisinage de N_r, pas pour N très inférieure à N₀. Le ressort transmet tout le mouvement quand les accélérations sont négligeables, pas la moitié.",
+      "difficulty": 2
+    }
+  ]
+}
