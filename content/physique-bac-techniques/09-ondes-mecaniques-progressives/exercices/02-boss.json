@@ -1,0 +1,99 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du front d'onde",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une corde très longue est excitée en S par yS(t) = 5,0 × 10⁻³ sin(120πt + π/4), avec t en secondes. La célérité de l'onde non amortie est 18 m/s. Quelle équation donne l'élongation du point M situé à x = 0,375 m de S, une fois l'onde arrivée en M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0 × 10⁻³ sin(120πt + 3π/4)"
+        },
+        {
+          "id": "b",
+          "text": "5,0 × 10⁻³ sin(120πt − π/4)"
+        },
+        {
+          "id": "c",
+          "text": "5,0 × 10⁻³ sin(120πt − π/2)"
+        },
+        {
+          "id": "d",
+          "text": "5,0 × 10⁻³ sin(120πt − 3π/4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pulsation 120π rad/s donne N = 60 Hz, donc λ = v/N = 18/60 = 0,30 m, et x/λ = 1,25. La phase de M est φM = φS − 2πx/λ = π/4 − 2,5π = −9π/4, soit −π/4 modulo 2π : yM = 5,0 × 10⁻³ sin(120πt − π/4) ✓. La phase +3π/4 vient d'un signe plus devant 2πx/λ ; −π/2 oublie la phase initiale π/4 de la source ; −3π/4 serait celle d'un point situé à λ/2 de S.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur la surface de l'eau d'une cuve à ondes, une pointe impose à un point O l'élongation yO(t) = 2,0 × 10⁻³ sin(100πt), avec t en secondes. La plus petite distance entre deux points de la surface, sur un même rayon, qui vibrent en quadrature est 1,5 mm. Calculer la célérité de l'onde, en m/s.",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.005,
+        "unit": "m/s"
+      },
+      "explanation": "La pulsation 100π rad/s donne N = 50 Hz. Deux points en quadrature sont distants d'un multiple impair de λ/4, la plus petite distance étant λ/4 : λ = 4 × 1,5 = 6,0 mm. Alors v = λ·N = 6,0 × 10⁻³ × 50 = 0,3 m/s ✓. Prendre 1,5 mm pour λ donnerait 0,075 m/s, et pour λ/2 donnerait 0,15 m/s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une cuve à ondes, un vibreur de fréquence 40 Hz crée des rides circulaires de célérité 0,30 m/s, sans amortissement. À t = 0,10 s après le début des vibrations, les rides ont atteint les points A et B, diamétralement opposés par rapport à la source S (S est le milieu de AB). Combien de points du segment AB vibrent en opposition de phase avec S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a λ = v/N = 0,30/40 = 7,5 mm et xf = v·t = 0,30 × 0,10 = 3,0 cm = 4λ. De chaque côté de S, les points en opposition de phase sont à x = (2k + 1)λ/2, soit 0,5λ ; 1,5λ ; 2,5λ ; 3,5λ : le suivant, 4,5λ, dépasse le front. Cela fait 4 points par côté, donc 8 sur AB ✓. Le nombre 4 oublie le second côté, 5 compte un point au-delà du front d'un seul côté, et 10 cumule les deux erreurs.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fréquence N d'un vibreur est comprise entre 55 Hz et 65 Hz. Éclairée par un stroboscope de fréquence Ne = 20 Hz, la corde qu'il excite paraît immobile. La célérité de l'onde est 9,0 m/s. Calculer la longueur d'onde, en cm.",
+      "answerKey": {
+        "value": 15,
+        "unit": "cm"
+      },
+      "explanation": "L'immobilité apparente se produit pour Ne = N/k, donc N = k × 20 Hz : 20, 40, 60, 80 Hz… Seule la valeur 60 Hz (k = 3) est comprise entre 55 Hz et 65 Hz. Alors λ = v/N = 9,0/60 = 0,15 m = 15 cm ✓. Prendre N = Ne = 20 Hz donnerait λ = 45 cm, ce qui oublie que Te peut valoir plusieurs périodes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une corde de longueur ℓ = 1,00 m est excitée en S par un vibreur ; sa longueur d'onde est 24 cm et l'extrémité opposée absorbe l'onde. Quand l'onde a parcouru toute la corde, combien de points de la corde, S exclu, vibrent en quadrature retard de phase avec la source ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "points"
+      },
+      "explanation": "Les points en quadrature retard sont à x = (4k + 1)λ/4 = (4k + 1) × 6 cm, avec k entier naturel : 6 ; 30 ; 54 ; 78 ; 102 cm… Il faut x ≤ ℓ = 100 cm : 102 cm est hors de la corde, et k va de 0 à 3, soit 4 points ✓. En partant de k = 1, on oublierait le point à λ/4 et on trouverait 3 ; en gardant 102 cm, on trouverait 5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une source démarre à t = 0 en montant sur une corde très longue : yS(t) = a sin ωt, avec N = 30 Hz. La célérité de l'onde non amortie est 4,5 m/s. À l'instant t = 0,21 s, combien de crêtes (points d'élongation maximale +a) la corde présente-t-elle entre la source S, non comptée, et le front d'onde ?",
+      "answerKey": {
+        "value": 7,
+        "unit": "crêtes"
+      },
+      "explanation": "On a λ = v/N = 0,15 m, n = t/T = 0,21 × 30 = 6,3, donc xf = 6,3λ. L'aspect est y = a sin(ωt − 2πx/λ) avec ωt = 12,6π, soit 0,6π modulo 2π. Il est maximal quand 0,6π − 2πx/λ = π/2 modulo 2π, c'est-à-dire x/λ = 0,05 ; 1,05 ; 2,05 ; … ; 6,05, valeurs qui restent inférieures à 6,3 : cela fait 7 crêtes ✓. Se contenter de n = 6,3 et répondre 6 oublie la crête qui suit de très près la source.",
+      "difficulty": 3
+    }
+  ]
+}
