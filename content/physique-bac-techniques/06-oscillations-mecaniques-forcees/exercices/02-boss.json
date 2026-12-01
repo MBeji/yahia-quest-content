@@ -42,38 +42,38 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un pendule (m, k, h) est excité à sa pulsation propre ω₀ = √(k/m) par une force d'amplitude F_m. Que vaut l'amplitude X_m de son élongation ?",
+      "prompt": "Un pendule (m, k, h) est excité à sa pulsation propre ω₀ = √(k/m) par un excentrique d'amplitude X_Bm. Que vaut le rapport X_m/X_Bm entre l'amplitude du palet et celle de l'extrémité B du ressort ?",
       "options": [
         {
           "id": "a",
-          "text": "X_m = F_m/k"
+          "text": "h·ω₀/k"
         },
         {
           "id": "b",
-          "text": "X_m = F_m/h"
+          "text": "k/(h·ω₀²)"
         },
         {
           "id": "c",
-          "text": "X_m = F_m/(h·ω₀)"
+          "text": "1"
         },
         {
           "id": "d",
-          "text": "X_m = F_m/(m·ω₀)"
+          "text": "k/(h·ω₀)"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Pour ω = ω₀, k − mω² = 0 : dans la construction de Fresnel, kX_m et mω₀²X_m se compensent, et il reste F_m = h·ω₀·X_m, donc X_m = F_m/(h·ω₀) ✓. F_m/k serait l'amplitude à fréquence nulle. F_m/h est l'amplitude V_m de la vitesse, en m/s, pas une longueur. F_m/(m·ω₀) a aussi la dimension d'une vitesse et ne correspond à aucune étape de la construction.",
+      "correctOption": "d",
+      "explanation": "F_m = k·X_Bm, et pour ω = ω₀ la construction de Fresnel donne F_m = h·ω₀·X_m, donc X_m/X_Bm = k/(h·ω₀) ✓. La valeur 1 est la limite des basses fréquences, pas celle de la résonance. h·ω₀/k est l'inverse du rapport. k/(h·ω₀²) n'est pas sans dimension : il lui manque un facteur ω₀ au regard du rapport trouvé.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un pendule de masse m = 0,250 kg a pour fréquence propre N₀ = 2,00 Hz. Sa résonance d'élongation est relevée à N_r = 1,90 Hz. Calculer son coefficient de frottement h, en kg/s.",
+      "prompt": "Un pendule de masse m = 0,250 kg a pour fréquence propre N₀ = 2,00 Hz ; avec la voile actuelle, sa résonance d'élongation est relevée à N_r = 1,90 Hz. On agrandit la voile, ce qui multiplie le coefficient de frottement h par un facteur n. Quelle est la plus grande valeur de n pour laquelle la résonance d'élongation existe encore ?",
       "answerKey": {
-        "value": 1.39,
-        "tolerance": 0.03,
-        "unit": "kg/s"
+        "value": 3.2,
+        "tolerance": 0.05,
+        "unit": "sans unité"
       },
-      "explanation": "N_r² = N₀² − h²/(8π²m²) donne h² = 8π²m²·(N₀² − N_r²) = 78,96 × 0,0625 × (4,00 − 3,61) = 1,925 kg²/s², donc h = 1,39 kg/s ✓. Ce coefficient est inférieur à h₀ = m·ω₀·√2 = 4,4 kg/s : la résonance existe bien.",
+      "explanation": "h² = 8π²m²(N₀² − N_r²) et h₀² = 2m²ω₀² = 8π²m²N₀², donc (h₀/h)² = N₀²/(N₀² − N_r²) = 4,00 / 0,39 = 10,3 et n = h₀/h = 3,2 ✓ (h = 1,39 kg/s, h₀ = 4,44 kg/s). Au-delà, ω_r² deviendrait négatif : plus de maximum.",
       "difficulty": 3
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pendant l'essorage, le tambour d'une machine à laver (masse totale 12 kg, suspendu à des ressorts de raideur équivalente k = 8,0 × 10³ N/m) passe du repos à 900 tr/min en 18 s, avec une accélération angulaire constante. Le balourd excite le panier à la fréquence de rotation du tambour. À quelle date après le départ, en s, la machine traverse-t-elle la résonance ?",
+      "prompt": "Pendant l'essorage, le tambour d'une machine à laver (masse totale 12 kg, suspendu à des ressorts de raideur équivalente k = 8,0 × 10³ N/m) passe du repos à 900 tr/min en 18 s, sa fréquence de rotation croissant proportionnellement au temps. Le balourd excite le panier à la fréquence de rotation du tambour. À quelle date après le départ, en s, la machine traverse-t-elle la résonance ?",
       "answerKey": {
         "value": 4.93,
         "tolerance": 0.1,

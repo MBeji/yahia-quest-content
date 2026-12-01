@@ -224,7 +224,7 @@ Fixe sur le palet une voile : une petite plaque, puis une plaque plus grande, pu
 Comment le coefficient de frottement h transforme-t-il la courbe de résonance ?
 
 ::: definition
-**Résonance aiguë, résonance floue** — Plus h est faible, plus le pic de X_m(N) est haut et étroit : la résonance est **aiguë**. Plus h est grand, plus le pic est bas et large, et plus N_r s'éloigne de N₀ : la résonance est **floue**. Pour h ≥ h₀, il n'y a plus de pic : l'amplitude, très petite, dépend peu de N, et le régime forcé est dit **linéaire**.
+**Résonance aiguë, résonance floue** — Plus h est faible, plus le pic de X_m(N) est haut et étroit : la résonance est **aiguë**. Plus h est grand, plus le pic est bas et large, et plus N_r s'éloigne de N₀ : la résonance est **floue**. Pour h ≥ h₀, il n'y a plus de pic : X_m décroît dès N = 0. Pour un amortissement très important, le pendule ne répond plus que par des oscillations de faible amplitude, qui varient peu au voisinage de N₀ : ce régime forcé, sans résonance, est dit **linéaire**.
 :::
 
 ::: figure Trois courbes X_m(N) pour m = 0,100 kg, k = 6,5 N/m et F_m = 0,065 N (valeurs calculées) : résonance aiguë à h = 0,10 kg/s, floue à h = 0,50 kg/s, absente à h = 1,40 kg/s ; les points marquent les maxima
@@ -259,7 +259,7 @@ h₀ = √(2mk) = √8 = 2,83 kg/s. Pour h = 2,0 kg/s, h est inférieur à h₀ 
 :::
 
 ::: retenir
-Plus h est faible, plus la résonance est aiguë ; plus h est grand, plus elle est floue et plus N_r s'éloigne de N₀ ; pour h ≥ h₀, il n'y a plus de résonance (régime linéaire).
+Plus h est faible, plus la résonance est aiguë ; plus h est grand, plus elle est floue et plus N_r s'éloigne de N₀ ; pour h ≥ h₀, il n'y a plus de résonance (on tend vers le régime linéaire).
 :::
 
 ## 🔌 L'analogie électrique-mécanique : résonance de vitesse et résonance de charge
@@ -384,7 +384,7 @@ Sur une piste dont les bosses sont régulièrement espacées, une voiture à vit
 :::
 
 ::: propriete
-**Ce qui reste vrai** — La résonance se cherche ou s'évite. Elle est recherchée dans la caisse d'un instrument à cordes (résonance aiguë) ; dans une baie dont la période propre, voisine de 12 h, est celle des marées, elle porte l'amplitude à plus de dix mètres, contre environ 30 cm en haute mer ; la membrane d'un haut-parleur, elle, exige une résonance floue. Elle est évitée pour un pont (Tacoma Narrows, 1940 ; pont d'Angers, 1850, sous le pas cadencé d'une troupe), pour un rotor mal équilibré ou un panier de machine à laver, où des amortisseurs la rendent floue. Cas limite : dans le gyroscope à lames, un rotor qui ralentit fait résonner d'abord la lame la plus courte, celle de plus grande fréquence propre.
+**Ce qui reste vrai** — La résonance se cherche ou s'évite. Elle est recherchée dans la caisse d'un instrument à cordes ; dans une baie dont la période propre, voisine de 12 h, est celle des marées, elle porte l'amplitude à plus de dix mètres, contre environ 30 cm en haute mer ; la membrane d'un haut-parleur, elle, exige une résonance floue. Elle est évitée pour un pont (Tacoma Narrows, 1940 ; pont d'Angers, 1850, sous le pas cadencé d'une troupe), pour un rotor mal équilibré ou un panier de machine à laver, où des amortisseurs la rendent floue. Cas limite : dans le gyroscope à lames, un rotor qui ralentit fait résonner d'abord la lame la plus courte, celle de plus grande fréquence propre.
 :::
 
 ::: verifie À toi : le panier d'une machine à laver
