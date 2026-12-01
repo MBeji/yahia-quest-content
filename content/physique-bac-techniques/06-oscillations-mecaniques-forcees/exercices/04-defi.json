@@ -1,0 +1,150 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les pièges de la résonance",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un pendule (m = 0,100 kg ; k = 40 N/m ; h = 0,50 kg/s) est excité à sa résonance de vitesse ; on mesure alors l'amplitude de l'élongation X_m = 23 mm. Quelle amplitude X_Bm l'excentrique impose-t-il à l'extrémité B du ressort, en mm ?",
+      "answerKey": {
+        "value": 5.75,
+        "tolerance": 0.1,
+        "unit": "mm"
+      },
+      "explanation": "À la résonance de vitesse, ω₀ = √(k/m) = √400 = 20 rad/s et V_m = ω₀·X_m = 20 × 0,023 = 0,46 m/s. Comme V_m = F_m/h, F_m = h·V_m = 0,50 × 0,46 = 0,23 N. Enfin F_m = k·X_Bm donne X_Bm = 0,23 / 40 = 5,75 × 10⁻³ m = 5,75 mm ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un pendule (m = 0,200 kg ; k = 20 N/m) est excité par un moteur d'amplitude X_Bm imposée. On remplace la plaque fixée au palet par une plaque plus grande : le coefficient de frottement passe de h = 0,50 kg/s à h = 1,5 kg/s (la valeur limite est h₀ = 2,83 kg/s). Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fréquence propre N₀ du pendule diminue"
+        },
+        {
+          "id": "b",
+          "text": "La fréquence N_r de la résonance d'élongation diminue"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude X_m à très basse fréquence reste voisine de X_Bm"
+        },
+        {
+          "id": "d",
+          "text": "La résonance de vitesse se déplace vers une fréquence plus basse"
+        },
+        {
+          "id": "e",
+          "text": "L'amplitude V_m à la résonance de vitesse est divisée par 3"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "N_r² = N₀² − h²/(8π²m²) passe de 2,533 − 0,079 à 2,533 − 0,713 : N_r passe de 1,57 Hz à 1,35 Hz, elle diminue ✓. À très basse fréquence, X_m tend vers F_m/k = X_Bm quel que soit h ✓. À N₀, V_m = F_m/h : h triple, donc V_m est divisée par 3 ✓. En revanche N₀ = (1/2π)√(k/m) ne dépend pas de h, et la résonance de vitesse reste en N₀ pour toute valeur de h.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule (m = 0,300 kg ; k = 30 N/m ; h = 2,0 kg/s) est excité par une force d'amplitude F_m = 0,45 N. Calculer le rapport entre l'amplitude X_m à la résonance d'élongation et l'amplitude X_m à très basse fréquence.",
+      "answerKey": {
+        "value": 1.59,
+        "tolerance": 0.02,
+        "unit": "sans unité"
+      },
+      "explanation": "À très basse fréquence, X_m = F_m/k = 0,45 / 30 = 1,50 cm. À la résonance, ω_r² = ω₀² − h²/(2m²) = 100 − 4,0 / 0,18 = 77,8 rad²/s², d'où ω_r = 8,82 rad/s ; alors m·ω_r² = 23,3 N/m, k − m·ω_r² = 6,67 N/m et h·ω_r = 17,6 N/m, donc X_m = 0,45 / √(17,6² + 6,67²) = 0,45 / 18,9 = 2,39 cm. Le rapport vaut 2,39 / 1,50 = 1,59 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un pendule (m = 0,200 kg ; k = 20 N/m ; h = 2,0 kg/s) est excité à la pulsation ω = 15 rad/s. Quel est le déphasage φ = φ_x − φ_F de l'élongation par rapport à la force ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+0,88 rad"
+        },
+        {
+          "id": "b",
+          "text": "−0,88 rad"
+        },
+        {
+          "id": "c",
+          "text": "−2,27 rad"
+        },
+        {
+          "id": "d",
+          "text": "−0,69 rad"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "m·ω² = 45 N/m, donc k − mω² = −25 N/m, et h·ω = 30 N/m. cos φ est négatif et sin φ = −hωX_m/F_m est négatif : φ est entre −π et −π/2. La calculatrice donne arctan(−hω/(k − mω²)) = arctan(1,2) = +0,88 rad, qu'il faut ramener dans le bon quadrant en retranchant π : φ = 0,88 − π = −2,27 rad ✓. +0,88 rad placerait x en avance sur F. −0,88 rad ne tient pas compte du signe de k − mω². −0,69 rad résulte de l'inversion du rapport (arctan 25/30).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un circuit RLC série (L = 0,40 H ; C = 10 µF ; R = 40 Ω) est alimenté par un générateur de fréquence réglable. Par analogie avec le pendule forcé, quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'amplitude de l'intensité est maximale pour N ≈ 79,6 Hz"
+        },
+        {
+          "id": "b",
+          "text": "L'amplitude de la charge est maximale pour N ≈ 78,8 Hz"
+        },
+        {
+          "id": "c",
+          "text": "L'amplitude de la charge est maximale pour N ≈ 79,6 Hz"
+        },
+        {
+          "id": "d",
+          "text": "L'amplitude de l'intensité est maximale pour N ≈ 78,8 Hz"
+        },
+        {
+          "id": "e",
+          "text": "À N ≈ 79,6 Hz, l'impédance du circuit vaut 40 Ω"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π × 2,0 × 10⁻³) = 79,6 Hz : l'intensité (analogue de la vitesse) est maximale à N₀ ✓, et l'impédance y est minimale, égale à R = 40 Ω ✓. La charge (analogue de l'élongation) est maximale à N_r = √(N₀² − R²/(8π²L²)) = √(6333 − 127) = 78,8 Hz, un peu en dessous ✓. Les propositions qui échangent les deux fréquences confondent la résonance de charge et la résonance d'intensité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un pendule (m = 0,200 kg ; k = 20 N/m ; h = 1,0 kg/s) est excité à sa résonance de vitesse par un excentrique d'amplitude X_Bm = 2,0 cm. À l'instant où l'extrémité B atteint sa position extrême x_B = +X_Bm, quelles sont l'élongation x et l'accélération a du palet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 0 et a = 0"
+        },
+        {
+          "id": "b",
+          "text": "x = +4,0 cm et a = −4,0 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "x = 0 et a = −4,0 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "x = +4,0 cm et a = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À N₀, x est en retard de π/2 sur F, donc sur x_B : quand x_B est maximale, x passe par 0, avec sa vitesse maximale V_m = F_m/h = k·X_Bm/h = 0,40 m/s. Comme a = −ω²·x, l'accélération est nulle ✓. On le vérifie par les forces : T = −k·(0 − X_Bm) = +0,40 N et f = −h·V_m = −0,40 N se compensent, donc m·a = 0. Les propositions avec x = +4,0 cm (= X_m) placeraient x en phase avec F ; celle avec a = −4,0 m/s² oublie que x = 0 annule l'accélération.",
+      "difficulty": 3
+    }
+  ]
+}
