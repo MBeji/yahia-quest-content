@@ -124,27 +124,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un signal est la somme d'une composante continue et d'une tension sinusoïdale de fréquence 1 kHz. On veut supprimer la composante continue et conserver la tension sinusoïdale. Quelle bande passante convient ?",
+      "prompt": "Un signal est la somme d'une composante continue et d'une tension sinusoïdale de fréquence 1 kHz. Pour supprimer la composante continue, peut-on utiliser un filtre RC dont la sortie est prise aux bornes du condensateur ?",
       "options": [
         {
           "id": "a",
-          "text": "[500 Hz ; 5 kHz] : elle exclut N = 0 et contient 1 kHz"
+          "text": "Non : sa bande passante [0 ; N_h] contient N = 0, il transmet la composante continue"
         },
         {
           "id": "b",
-          "text": "[0 ; 5 kHz] : elle contient N = 0 et 1 kHz"
+          "text": "Oui : le condensateur bloque le courant continu, donc la tension continue de sortie est nulle"
         },
         {
           "id": "c",
-          "text": "[0 ; 500 Hz] : elle contient N = 0 mais pas 1 kHz"
+          "text": "Oui, à condition de choisir sa fréquence de coupure N_h inférieure à 1 kHz, pour ne garder que la sinusoïde"
         },
         {
           "id": "d",
-          "text": "[2 kHz ; 20 kHz] : elle exclut N = 0 mais exclut aussi 1 kHz"
+          "text": "Non : un filtre n'agit que sur des tensions sinusoïdales, jamais sur une tension continue"
         }
       ],
       "correctOption": "a",
-      "explanation": "La composante continue correspond à la fréquence N = 0 : pour la supprimer, la bande passante ne doit pas contenir 0 ; pour conserver la tension sinusoïdale, elle doit contenir 1 kHz. Seule la bande [500 Hz ; 5 kHz] remplit les deux conditions ✓. Les bandes qui commencent à 0 laissent passer la composante continue, et celle qui commence à 2 kHz coupe aussi le signal utile.",
+      "explanation": "La composante continue a la fréquence N = 0. La bande passante du filtre RC, [0 ; N_h], la contient : elle traverse le filtre avec T = 1 ✓. En continu, une fois le condensateur chargé, aucun courant ne traverse R, donc u_S = u_E : le condensateur bloque le courant, pas la tension à ses bornes. Baisser N_h affaiblirait la tension de 1 kHz, mais jamais la composante continue. Enfin, la composante continue est bien un signal que le filtre trie : c'est le cas N = 0.",
       "difficulty": 2
     },
     {

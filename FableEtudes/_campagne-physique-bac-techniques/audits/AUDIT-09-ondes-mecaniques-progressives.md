@@ -224,3 +224,26 @@ descendant). Ici : N, v et t donnés, compter les points d'un autre état (+a). 
   pas les mêmes nombres.
 - **Indices de forme** : aucune explication ne cite une option par sa lettre ; pas d'option consensus ; aucune
   question de difficulté 3 sur du rappel.
+
+## Revérification (après corrections de l'auteur)
+
+Seules les questions modifiées ont été relues et re-résolues à l'aveugle (calculs dans `scratchpad/audit-09/check.py`).
+
+| Question | Ma résolution | Clé du fichier | Verdict |
+|---|---|---|---|
+| quiz n°1 (explication) | b, tridimensionnel | b | ✓ phrase « ne relie pas la scène au balcon » en place |
+| quiz n°5 (clé déplacée) | λ = 4,0/20 = 0,20 m | b « 0,20 m » | ✓ |
+| quiz n°6 (distracteur) | t ≥ x/v | a | ✓ « 0 ≤ t ≤ x/v » remplace x·v ; explication cohérente |
+| pratique n°1 | vrai : énergie, surface transversale, célérité constante ; faux : « ne dépend pas du milieu » | a, c, d | ✓ (options réordonnées) |
+| pratique n°3 | N = 80 Hz, n = t·N = 8 | 8 | ✓ |
+| boss n°1 | λ = 0,30 m, x = 1,75 λ, φS = 3π/4 + 3,5π ≡ π/4 | c | ✓ distracteurs −3π/4, π/2, 3π/4 diagnostiqués |
+| boss n°3 | λ = 8 mm, SB − SA = λ/2 → opposition | d | ✓ clé 29 car., plus courte que « En phase avec A, à un cycle près » (32) : pas la plus longue |
+| boss n°5 | x = (2k+1)·6 cm ≤ 100 → 8 | 8 | ✓ |
+| boss n°6 | θ = 0,133 s, (t − θ)·N = 2,3 → 2 | 2 | ✓ |
+| révision n°1 | amplitude en baisse, décalage 0 → T/2 répété | c | ✓ clé ex aequo avec b (66 car.), pas strictement la plus longue |
+| révision n°3 | Te/T = 2,04 / 1,96 / 2,94 / 3,03 / 2 → A vers O pour 51 et 34 Hz | b, c | ✓ |
+| défi n°3 | ωt₁ + π = 6π → y = −a sin(2πx/λ) | a | ✓ ne rejoue plus le vérifie (−a cos) |
+| cours l. 164, résumé | « le plus souvent », « voisin côté source » | — | ✓ |
+
+**Verdict** : les 6 MAJOR et les MINOR m1–m4, m7–m9 sont levés ; toutes les clés réécrites sont justes. Aucun
+nouveau constat. **Le chapitre peut partir.**

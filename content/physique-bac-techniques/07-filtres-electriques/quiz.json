@@ -2,51 +2,51 @@
   "title": "Test de compréhension ⭐ : Les filtres électriques",
   "questions": [
     {
-      "prompt": "À l'entrée d'un filtre, on applique u_E(t) = U_Em sin(2πNt). Quelle propriété de la tension de sortie permet de dire que ce filtre est linéaire ?",
+      "prompt": "Un quadripôle reçoit u_E(t) = 2,0 sin(2π·200t), en V. Laquelle de ces tensions de sortie prouve qu'il n'est PAS un filtre linéaire ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle est sinusoïdale, de même amplitude U_Em que u_E"
+          "text": "u_S(t) = 1,2 sin(2π·200t − 0,9)"
         },
         {
           "id": "b",
-          "text": "Elle est sinusoïdale, de même phase initiale que u_E"
+          "text": "u_S(t) = 2,0 sin(2π·200t)"
         },
         {
           "id": "c",
-          "text": "Elle est sinusoïdale, de même fréquence N que u_E"
+          "text": "u_S(t) = 1,2 sin(2π·400t − 0,9)"
         },
         {
           "id": "d",
-          "text": "Elle est sinusoïdale, de fréquence double 2N"
+          "text": "u_S(t) = 3,0 sin(2π·200t + 0,4)"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un filtre est linéaire quand une entrée sinusoïdale de fréquence N donne une sortie sinusoïdale de même fréquence N ✓. L'amplitude et la phase initiale de u_S dépendent de N : elles ne sont pas conservées d'une fréquence à l'autre. Une sortie de fréquence 2N ne serait pas celle d'un filtre linéaire.",
+      "explanation": "Un filtre linéaire donne, pour une entrée sinusoïdale de fréquence N, une sortie sinusoïdale de même fréquence. Seule la tension 1,2 sin(2π·400t − 0,9) a une autre fréquence, 400 Hz au lieu de 200 Hz ✓. Une amplitude plus petite, la même amplitude, une amplitude plus grande ou une phase différente ne changent pas la fréquence : elles n'empêchent pas le filtre d'être linéaire.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans le montage RC de la figure, où se trouve la tension de sortie u_S du filtre ?\n<svg viewBox=\"0 0 330 168\"><title>Quadripôle RC : un générateur entre E et M, un résistor R entre E et S, un condensateur C entre S et M</title><circle cx=\"34.0\" cy=\"90.0\" r=\"15\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M26 90 q4 -9 8 0 q4 9 8 0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"75.0\" x2=\"34.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"50.0\" x2=\"76.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"105.0\" x2=\"34.0\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"138.0\" x2=\"252.0\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"76.0\" y=\"26.0\" width=\"200.0\" height=\"126.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><circle cx=\"76.0\" cy=\"50.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"76.0\" cy=\"138.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"112.0\" y=\"41.0\" width=\"50.0\" height=\"18.0\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"76.0\" y1=\"50.0\" x2=\"112.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"162.0\" y1=\"50.0\" x2=\"252.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"137.0\" y=\"36.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"214.0\" y1=\"50.0\" x2=\"214.0\" y2=\"84.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200.0\" y1=\"84.0\" x2=\"228.0\" y2=\"84.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"200.0\" y1=\"95.0\" x2=\"228.0\" y2=\"95.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"214.0\" y1=\"95.0\" x2=\"214.0\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"214.0\" cy=\"50.0\" r=\"3\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"214.0\" cy=\"138.0\" r=\"3\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"93.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"252.0\" cy=\"50.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"252.0\" cy=\"138.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"44.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"256.0\" y=\"44.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"68.0\" y=\"156.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"256.0\" y=\"156.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text></svg>",
+      "prompt": "Dans le montage RC de la figure, quelle est la tension mesurée entre les bornes E et S ?\n<svg viewBox=\"0 0 330 168\"><title>Quadripôle RC : un générateur entre E et M, un résistor R entre E et S, un condensateur C entre S et M</title><circle cx=\"34.0\" cy=\"90.0\" r=\"15\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M26 90 q4 -9 8 0 q4 9 8 0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"75.0\" x2=\"34.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"50.0\" x2=\"76.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"105.0\" x2=\"34.0\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"34.0\" y1=\"138.0\" x2=\"252.0\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"76.0\" y=\"26.0\" width=\"200.0\" height=\"126.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><circle cx=\"76.0\" cy=\"50.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"76.0\" cy=\"138.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"112.0\" y=\"41.0\" width=\"50.0\" height=\"18.0\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"76.0\" y1=\"50.0\" x2=\"112.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"162.0\" y1=\"50.0\" x2=\"252.0\" y2=\"50.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"137.0\" y=\"36.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"214.0\" y1=\"50.0\" x2=\"214.0\" y2=\"84.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"200.0\" y1=\"84.0\" x2=\"228.0\" y2=\"84.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"200.0\" y1=\"95.0\" x2=\"228.0\" y2=\"95.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"214.0\" y1=\"95.0\" x2=\"214.0\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"214.0\" cy=\"50.0\" r=\"3\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"214.0\" cy=\"138.0\" r=\"3\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"194.0\" y=\"93.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"252.0\" cy=\"50.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"252.0\" cy=\"138.0\" r=\"3.8\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"44.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"256.0\" y=\"44.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"68.0\" y=\"156.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"256.0\" y=\"156.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "Entre S et M, aux bornes du condensateur"
+          "text": "La tension du résistor, u_E − u_S : ni l'entrée ni la sortie du filtre"
         },
         {
           "id": "b",
-          "text": "Entre E et S, aux bornes du résistor"
+          "text": "La tension de sortie u_S du filtre, puisque S est la borne de sortie"
         },
         {
           "id": "c",
-          "text": "Entre E et M, aux bornes de l'association R–C"
+          "text": "La tension d'entrée u_E du filtre, puisque E est la borne d'entrée"
         },
         {
           "id": "d",
-          "text": "Nulle part : sans charge branchée en S, il n'y a pas de tension de sortie"
+          "text": "Une tension nulle à vide, puisque l'intensité de sortie i_S est nulle"
         }
       ],
       "correctOption": "a",
-      "explanation": "La sortie d'un filtre est l'accès S–M : le condensateur est branché entre S et M, donc u_S est la tension de ce condensateur ✓. La tension entre E et S est celle du résistor, celle entre E et M est la tension d'entrée u_E (aux bornes de l'association R–C), et la tension de sortie existe même à vide, sans charge (i_S = 0).",
+      "explanation": "Entre E et S se trouve le résistor R : la tension mesurée est celle de R, égale à u_E − u_S ✓. L'entrée du filtre est l'accès E–M et la sortie l'accès S–M : une tension entre E et S n'est ni l'une ni l'autre. Et i_S = 0 à vide n'annule pas la tension du résistor : celui-ci est parcouru par l'intensité i_E, qui charge le condensateur.",
       "difficulty": 1
     },
     {
@@ -58,7 +58,7 @@
         },
         {
           "id": "b",
-          "text": "Le signal est atténué de 0,40 V, quelle que soit U_Em"
+          "text": "Le signal est amplifié de 0,40 V, quelle que soit U_Em"
         },
         {
           "id": "c",
@@ -70,7 +70,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "T = U_Sm/U_Em, donc U_Sm = 0,40 U_Em : T < 1, le signal est atténué ✓. Diviser par 0,40 inverserait le rapport (ce serait T = 2,5, une amplification) ; T est un rapport sans unité, non une différence en volts ; et seule T = 1 signifie « sans atténuation ».",
+      "explanation": "T = U_Sm/U_Em, donc U_Sm = 0,40 U_Em : T < 1, le signal est atténué ✓. Diviser par 0,40 inverserait le rapport (ce serait T = 2,5, une amplification) ; T est un rapport sans unité, non une différence en volts, et n'est pas un gain de 0,40 V ; et seule T = 1 signifie « sans atténuation ».",
       "difficulty": 1
     },
     {

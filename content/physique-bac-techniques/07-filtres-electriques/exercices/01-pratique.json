@@ -127,13 +127,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un filtre est alimenté par une tension sinusoïdale d'amplitude U_Em = 4,00 V. À la fréquence N = 2·10³ Hz, on mesure à sa sortie U_Sm = 0,80 V. Calculer le gain du filtre à cette fréquence, en dB (arrondi au dixième).",
+      "prompt": "Un filtre est alimenté par une tension sinusoïdale d'amplitude U_Em = 4,00 V. On mesure U_Sm = 3,56 V à 200 Hz et U_Sm = 1,80 V à 1 000 Hz. De combien de décibels le gain diminue-t-il entre ces deux fréquences ? (arrondi au dixième)",
       "answerKey": {
-        "value": -14.0,
+        "value": 5.9,
         "tolerance": 0.2,
         "unit": "dB"
       },
-      "explanation": "T = U_Sm/U_Em = 0,80/4,00 = 0,20, puis G = 20 log 0,20 = 20 × (−0,699) ≈ −14 dB ✓ : négatif car T < 1.",
+      "explanation": "G₂ − G₁ = 20 log(U_Sm2/U_Em) − 20 log(U_Sm1/U_Em) = 20 log(U_Sm2/U_Sm1), car U_Em se simplifie. On obtient 20 log(1,80/3,56) = 20 log 0,506 ≈ −5,9 dB : le gain diminue de 5,9 dB ✓. Calculer séparément G₁ ≈ −1,0 dB et G₂ ≈ −6,9 dB donne le même écart.",
       "difficulty": 2
     },
     {
