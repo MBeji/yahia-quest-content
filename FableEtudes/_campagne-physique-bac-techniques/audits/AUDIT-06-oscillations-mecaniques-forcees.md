@@ -153,3 +153,26 @@ Auditeur opus en contexte vierge : il n'a pas écrit ce chapitre. Méthode : `co
 - **Doublons dans la tranche** (ch. 04 et 05) : aucune question identique.
 - **Rendu** : aucun `> -`, aucun `>` seul. Le gras est apparié, et les tableaux sont précédés d'une ligne
   vide. Le cours a 8 notions, comme annoncé. Aucune explication ne cite une option par sa lettre.
+
+## Revérification (après corrections de l'auteur)
+
+J'ai re-résolu à l'aveugle les questions modifiées. Je n'ai pas touché au chapitre.
+
+- **Boss n°2** : la clé `d` = k/(h·ω₀) est juste, puisque F_m = k·X_Bm et X_m = F_m/(hω₀). Les distracteurs
+  sont sains. k/(hω₀²) a bien la dimension d'un temps, comme le dit l'explication.
+- **Boss n°3** : (h₀/h)² = N₀²/(N₀² − N_r²) = 4,00/0,39 = 10,26, donc n = 3,20. La clé 3,20 ± 0,05 est
+  juste, et h = 1,39 kg/s et h₀ = 4,44 kg/s concordent. Ce n'est plus un doublon de sciences-exp/06 ni de
+  math/06.
+- **Boss n°6** : N₀ = 4,11 Hz, soit 246,6 tr/min, d'où t = 4,93 s. La clé est juste et le texte ne parle
+  plus d'accélération angulaire.
+- **Révision n°6** : k = 18 × (10π)² = 17,77 kN/m. La clé est juste et le support (machine-outil sur
+  plots) est nouveau.
+- **M1** : la définition, le `retenir` et le résumé sont corrigés et conformes à la fiche. **Il reste un
+  point (MINOR r1)** : l'exemple de la même notion, étape 4 (`cours.md` l. 241), se termine encore par
+  « … X_m décroît de 1,0 cm (N = 0) à 0,23 cm (N = 2,5 Hz) : c'est le régime linéaire ». Cela contredit la
+  nouvelle définition (« varient peu »). Remplacer « : c'est le régime linéaire. » par « : il n'y a plus de
+  résonance ; le régime linéaire n'apparaît que pour un amortissement bien plus important. »
+- **m4 et m6** : appliqués comme demandé.
+
+**Verdict** : les 2 MAJOR sont levés et les MINOR sont appliqués. Seul reste r1, une phrase dans
+l'exemple, qui ne bloque pas. **La tranche peut partir.**

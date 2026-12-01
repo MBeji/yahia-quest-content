@@ -238,7 +238,7 @@ Sur la figure, la courbe verte (h faible) est haute et étroite autour de N₀ ;
 1. Seuil : h₀ = √(2mk) = √(2 × 0,100 × 6,5) = √1,3 = 1,14 kg/s ; N₀² = 1,646 Hz² et F_m/k = 1,0 cm.
 2. h = 0,10 kg/s : N_r = √(1,646 − 0,0127) = 1,278 Hz, presque N₀, et X_m(N_r) = 8,1 cm, huit fois F_m/k : résonance très aiguë.
 3. h = 0,50 kg/s : N_r = √(1,646 − 0,317) = 1,153 Hz et X_m(N_r) = 1,70 cm : le pic est bas, large, décalé de 0,13 Hz sous N₀ ; la résonance est floue.
-4. h = 1,40 kg/s dépasse h₀ : ω_r² serait négatif, donc il n'y a pas de maximum ; X_m décroît de 1,0 cm (N = 0) à 0,23 cm (N = 2,5 Hz) : c'est le régime linéaire.
+4. h = 1,40 kg/s dépasse h₀ : ω_r² serait négatif, donc il n'y a pas de maximum ; X_m décroît de 1,0 cm (N = 0) à 0,23 cm (N = 2,5 Hz) : il n'y a plus de résonance ; le régime linéaire n'apparaît que pour un amortissement bien plus important.
 
 :::
 
