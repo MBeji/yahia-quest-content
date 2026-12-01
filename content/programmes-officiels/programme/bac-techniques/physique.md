@@ -2677,7 +2677,7 @@ savoir plus « Dangers de la résonance » (p.171). Pas de fiche technique.
 
 - **Manipulation (p.154, vue)** — Fig.1 « Dispositif d'étude des oscillations forcées d'un pendule
   élastique horizontal » (légendes : excentrique, moteur (M), articulation, guide, tige, fil inextensible,
-  B, ressort, A, solide (S), règle graduée, banc à coussin d'air, cylindre enregistreur) : palet (S)
+  B, ressort, A, solide (S), règle graduée, banc à coussin d'air ; cylindre dessiné sans légende) : palet (S)
   **m = 100 g** sur banc à coussin d'air, attaché en A à un ressort **k = 6,5 N.m⁻¹** ; l'autre extrémité B
   reliée par un dispositif de guidage à un excentrique solidaire du moteur (M) de fréquence de rotation N
   réglable ; « lorsque le moteur est en marche, l'extrémité B du ressort est assujettie à se déplacer
@@ -2704,9 +2704,9 @@ savoir plus « Dangers de la résonance » (p.171). Pas de fiche technique.
 - **§2 Manipulation (p.155, VERBATIM, vue)** — « On fait varier la fréquence de rotation du moteur et on
   mesure à chaque fois l'amplitude des oscillations du pendule élastique. Les résultats des mesures
   permettent de tracer la courbe de réponse X_m = f(N) de la figure 4. » Fig.4 « Courbe X_m = f(N) » (lue
-  sur l'image) : X_m (cm) gradué 0–15, N (Hz) gradué 1, 2, 3 ; pic aigu ≈ 13–14 cm vers N ≈ 1,2 Hz,
-  X_m ≈ 3 cm vers 0,6 Hz, ≈ 1 cm vers 2,6 Hz (valeurs non imprimées ; cohérent avec N₀ = (1/2π)√(k/m) ≈
-  1,28 Hz).
+  sur l'image) : X_m (cm) gradué 0–15, N (Hz) gradué 1, 2, 3 ; courbe partant de X_m ≈ 3 cm vers
+  N ≈ 0,2 Hz, pic aigu ≈ 13 cm vers N ≈ 1,2–1,25 Hz, finissant à ≈ 1 cm vers 3 Hz (valeurs non
+  imprimées, relues par R7-B à 300 dpi ; cohérent avec N₀ = (1/2π)√(k/m) ≈ 1,28 Hz).
   [223433 décrivait seulement qualitativement l'évolution de X_m en faisant croître N, sans courbe.]
 - **§2 Questions (p.155–156, VERBATIM)** — « 1°) Décrire la courbe de la figure 4 et en déduire l'influence
   de la fréquence N des excitations sur l'amplitude X_m des oscillations du pendule élastique. 2°) Relever
