@@ -248,3 +248,47 @@ L'explication refait la démonstration du cours. **Remplacer par un calcul en de
 Le chapitre peut partir **après correction des 9 MAJOR** : q dans la mise en équation, six questions refaites
 d'après un chapitre frère, et deux questions qui appliquent tel quel un résultat du cours en défi ou en boss.
 Toutes les corrections sont données sous forme de texte de remplacement.
+
+## Revérification (après corrections de l'auteur, 2026-12-01)
+
+Ce passage ne couvre que les questions réécrites, le cours (absence de q) et les doublons. Chaque question a
+été re-résolue à l'aveugle (script `scratchpad/audit-04/`) avant lecture de la clé.
+
+- **Cours, M1 levé.** La notion « mise en équation » ne calcule plus avec q.
+  - L'exemple et le vérifie passent par u_C (3,0 V → u = −9,0 V ; −5,0 V → u = 19 V). Le titre ne porte plus C.
+  - q ne subsiste que dans la loi des mailles (q/C, q = ∫ i·dt, tableau), comme dans le manuel, et en
+    prérequis (E_C = q²/2C).
+- **Clés re-résolues : 15/15 justes.**
+
+  | Fichier | Question | Résultat re-résolu |
+  |---|---|---|
+  | quiz | Q3 | −U₂m → d |
+  | quiz | Q6 | 400/√0,625 = 506 Hz → c |
+  | quiz | Q9 | 1,8 W → b (options triées) |
+  | pratique | Q3 (nouvelle) | « augmenter N, i en avance, capacitif » → c. Figure revérifiée : crête de Y2 à x = 48,2, avant celle de Y1 à 65,7, donc i en avance. |
+  | pratique | Q4 (nouvelle) | 20 Ω → a |
+  | boss | Q1 | 100 × 0,5625 = 56 pF |
+  | boss | Q2 | u_C = −L·di/dt = −50 V. Cohérent : I_m0 = 0,18 A, U_Cm = 90 V. |
+  | boss | Q3 | 31,25 mW. Figure revérifiée : 2,5 div sur chaque voie, T = 6 div, Y2 en retard de 1 div. |
+  | boss | Q4 | I = 10/923 = 10,83 mA, P₁ = 23,5 mW |
+  | boss | Q5 | parenthèse retirée, 36/90 = 0,40 → b |
+  | défi | Q2 | 1/(4π² × 320 × 781 × 0,10) = 1,01 µF |
+  | défi | Q4 | Q·U = 63,66 × 10 = 637 V |
+  | défi | Q5 | a, b, c ; e reformulée, fausse et cohérente avec l'énoncé |
+  | pratique | Q1, Q2 | inchangées, toujours justes |
+
+- **Titres SVG** : ils ne donnent plus la lecture testée (pratique Q3, boss Q3). Le titre de pratique Q4 cite
+  encore « période 4 divisions », sans incidence puisque la période n'est plus demandée.
+- **Doublons.** Les nouvelles versions de quiz Q3, quiz Q6, pratique Q3, pratique Q4, boss Q2, boss Q3,
+  défi Q2 et défi Q4 ne refont aucune question des chapitres frères, ni aucun exemple ou vérifie du cours.
+  Deux constats restent :
+  - **R1 (MAJOR)** — boss Q4 refait désormais, avec d'autres nombres, `info/05` boss Q3 (P moyenne à partir
+    de R, L, C, U et ω). Cette réécriture vient de ma suggestion m5 : c'est une erreur de l'audit. **Correction**
+    : revenir à la version précédente (rapport P₀/P₁ = (Z₁/R)² = 21,3, tolérance 0,5, sans unité, avec son
+    explication d'origine). Son recoupement avec `sciences-exp/04` défi Q4 n'était que MINOR.
+  - **R2 (MINOR)** — boss Q1 (N²·C constant, de 900 kHz à 1,2 MHz) est voisin de `math/04` quiz Q7 (C × 4 →
+    N₀ ?). La tâche est inverse et chiffrée en pF : à garder.
+- m6 et m8 non appliqués : c'est accepté, ces deux points étaient facultatifs.
+
+**Verdict** : les 9 MAJOR initiaux sont levés et toutes les clés réécrites sont justes. **Un MAJOR résiduel :
+R1 (boss Q4), à remettre dans sa version « rapport 21,3 ».** Une fois ce point fait, le chapitre peut partir.

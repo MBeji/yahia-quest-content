@@ -41,13 +41,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Sous une tension efficace U = 10 V et à la fréquence N₁ = 318 Hz, un circuit RLC série (L = 50 mH ; C = 0,50 µF) a pour résistance totale R = 200 Ω, avec R₀ = 100 Ω et r = 100 Ω. Quelle puissance moyenne reçoit-il, en mW ?",
+      "prompt": "Un GBF de tension efficace constante alimente un circuit RLC série de résistance totale R = 200 Ω (R₀ = 100 Ω ; r = 100 Ω), d'inductance L = 50 mH et de capacité C = 0,50 µF, à la fréquence N₁ = 318 Hz. De quel facteur la puissance moyenne reçue est-elle multipliée quand on règle la fréquence sur la résonance de puissance ?",
       "answerKey": {
-        "value": 23.5,
-        "tolerance": 0.5,
-        "unit": "mW"
+        "value": 21.3,
+        "tolerance": 0.5
       },
-      "explanation": "À N₁, ω₁ = 2π × 318 = 1,998 × 10³ rad/s : Lω₁ = 99,9 Ω et 1/(Cω₁) = 1001 Ω, donc Z₁ = √(200² + 901²) = 923 Ω et I = U / Z₁ = 10 / 923 = 10,8 mA. Alors P = R·I² = 200 × (0,0108)² = 0,0235 W = 23,5 mW ✓. Le circuit est ici loin de N₀ = 1,01 kHz : cos φ = R/Z₁ = 0,22 seulement. À la résonance, la puissance atteindrait U²/R = 500 mW, plus de vingt fois plus ; prendre Z = R = 200 Ω pour N₁ donnerait ce 500 mW à tort.",
+      "explanation": "À N₁, ω₁ = 2π × 318 = 1,998 × 10³ rad/s : Lω₁ = 99,9 Ω et 1/(Cω₁) = 1001 Ω, donc Z₁ = √(200² + 901²) = 923 Ω. On a P₁ = R·U² / Z₁² et, à la résonance, P₀ = U² / R, donc P₀ / P₁ = Z₁² / R² = (923 / 200)² = 21,3 ✓. Le circuit est ici loin de N₀ = 1,01 kHz ; s'accorder sur N₀ multiplie la puissance par plus de vingt, et non par Z₁/R (4,6), qui oublie le carré.",
       "difficulty": 3
     },
     {
