@@ -1,0 +1,69 @@
+{
+ "matiere": "french",
+ "chapitre": "06-concordance-des-temps",
+ "questions_auditees": 64,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — chaque définition, tableau, exemple résolu, piège et « vérifie » re-dérivé (récit/discours, transposition, futur dans le passé, système en « si », méthode, passé antérieur et subjonctif imparfait à reconnaître) : aucune erreur.",
+  "teste_donc_enseigne": "ok avec réserve — trois notions testées par les fichiers 07, 08 et 09 ne sont pas enseignées dans ce cours mais dans des chapitres antérieurs : futur antérieur d'antériorité (05 § futur simple et futur antérieur), choix de l'auxiliaire et accord du participe passé (05 § temps composés, 02 § accord avec « que »), subjonctif après « avant que », indicatif après « pendant que » et « après que » (02), valeurs du conditionnel (05). Voir le constat P2.",
+  "clarte_pour_l_age": "ok — chaque section suit les sept temps (ancrer, nommer, voir, résoudre, distinguer, généraliser, vérifier), en phrases courtes et avec des exemples familiers pour un élève de 14-15 ans. Seule réserve : les flèches inversées « ← » dans l'exemple de la Méthode.",
+  "fidelite_fiche": "ok — fiche 9eme-base/francais.md : temps du récit/discours, valeurs et emplois, futur antérieur, concordance ; le conditionnel passé et le système en « si » sont adossés aux pages 219-221 du manuel citées dans chapter.json. La section « Pour aller plus loin » est présentée comme hors programme, à reconnaître seulement."
+ },
+ "constats": [
+  {
+   "lieu": "exercices/07-examens-2006-2026-futur-simple-ou-futur-anterieur.json, exercices/08-examens-2002-2026-present-ou-passe-compose.json, exercices/09-devoir-simultaneite-anteriorite-et-valeur-du-conditionnel.json#1-3,5,7",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "Ces missions (21 questions) testent des notions que cours.md n'enseigne pas, ou seulement en passant : futur antérieur d'antériorité avec « quand / une fois que », auxiliaire être/avoir et accord du participe (pronominaux, verbes de mouvement, COD placé avant), mode après « avant que / pendant que / après que », valeurs du conditionnel (conseil, reproche, information incertaine). Toutes sont enseignées dans les chapitres antérieurs 02 et 05, donc rien n'est « jamais enseigné ». Mais un élève qui révise depuis ce seul chapitre n'y trouve ni la règle ni un renvoi.",
+   "preuve": "grep sur les cours : 05-modes-et-temps-verbaux/cours.md § « Le futur simple et le futur antérieur » (l. 250-308), propriété sur l'auxiliaire (l. 85-90), tableau des valeurs du conditionnel (l. 401-402) ; 02-propositions-subordonnees/cours.md § accord avec « que » (l. 135-187), tableau antériorité/simultanéité (l. 323-348). 06/cours.md ne mentionne le futur antérieur que dans la liste des temps du discours et dans la transformation en conditionnel passé.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "::: methode\n\n1. **Récit ou discours ?** Repères _ce jour-là / la veille_ ou _aujourd'hui / hier / demain_.",
+    "apres": "::: methode\n\n0. Rappels (chapitres 2 et 5) : deux actions futures → futur antérieur pour la première achevée (_quand j'**aurai fini**, je sortirai_) ; auxiliaire _être_ pour les pronominaux et les verbes de mouvement ; subjonctif après _avant que_, indicatif après _pendant que_ et _après que_.\n1. **Récit ou discours ?** Repères _ce jour-là / la veille_ ou _aujourd'hui / hier / demain_."
+   }
+  },
+  {
+   "lieu": "cours.md § 🏆 Méthode : choisir le temps d'un verbe dans un texte",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Dans l'exemple « applique les quatre questions », la conséquence est notée par une flèche inversée « ← » (« Aucun repère du moment présent ← récit ») au lieu de « → ». Partout ailleurs dans le cours, « → » signifie « donne / devient ». Ici la flèche se lit à l'envers (« vient de »).",
+   "preuve": "Lignes 252-256 : quatre occurrences de « ← » ; les lignes 81-83, 89-93 et 149-151 emploient « → » dans le même sens de conséquence.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "Aucun repère du moment présent ← **récit**, temps du passé.",
+     "apres": "Aucun repère du moment présent → **récit**, temps du passé."
+    },
+    {
+     "champ": "cours.md",
+     "avant": "action ponctuelle de premier plan ← _**arriva**_",
+     "apres": "action ponctuelle de premier plan → _**arriva**_"
+    },
+    {
+     "champ": "cours.md",
+     "avant": "action qui dure (_depuis une heure_) ← _**attendaient**_",
+     "apres": "action qui dure (_depuis une heure_) → _**attendaient**_"
+    },
+    {
+     "champ": "cours.md",
+     "avant": "action **déjà achevée** avant l'arrivée ← _**étaient partis**_",
+     "apres": "action **déjà achevée** avant l'arrivée → _**étaient partis**_"
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/07-examens-2006-2026-futur-simple-ou-futur-anterieur.json#7",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "La fin de l'explication, « ou prendre « avoir » pour un verbe de mouvement », peut se lire comme « confondre avoir avec un verbe de mouvement ». Sens visé : employer « avoir » avec un verbe de mouvement.",
+   "preuve": "Lecture de l'explication.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "ou prendre « avoir » pour un verbe de mouvement.",
+    "apres": "ou employer l'auxiliaire « avoir » avec un verbe de mouvement."
+   }
+  }
+ ],
+ "verdict": "Chapitre juste : 64 clés sur 64 confirmées à l'aveugle, explications exactes, cours sans erreur. Restent deux réserves P2 (renvoi aux prérequis des chapitres 02 et 05, flèches inversées dans la Méthode) et une retouche de style."
+}
