@@ -1,0 +1,128 @@
+{
+ "matiere": "math-8eme",
+ "chapitre": "12-muthallath-qa2im-wa-da2ira",
+ "questions_auditees": 41,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — figure du cours vérifiée (IA = IB = IC = 70, AB·AC = 0), exemples 6-8-10 → R = 5 et 10/6 → 8 re-dérivés, rectangle juste ; une phrase rhétorique littéralement fausse (§ المبرهنة المباشرة, P2)",
+  "teste_donc_enseigne": "ok — centre = milieu de l'hypoténuse, R = BC/2, médiane = BC/2, réciproque (cercle et IA = BC/2), lien Pythagore (ch. 11), rectangle ; aire/périmètre/triangle équilatéral sont des acquis antérieurs ; seule la propriété « la médiane partage l'aire en deux » (06#4) n'est pas enseignée, mais l'explication la justifie (P2)",
+  "clarte_pour_l_age": "ok pour 13-14 ans ; le cours ne suit pas le patron des sept temps (aucun bloc ::: definition/exemple/verifie, pas de vérifie sur place) — hors de mon axe de justesse, signalé pour mémoire",
+  "fidelite_fiche": "sans fiche (aucune fiche math pour 8eme-base ; chapter.json indique un scope web « À REVALIDER »)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/02-boss.json#4",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "La figure contredit l'hypothèse de l'énoncé : elle montre un triangle quelconque à angle A nettement aigu où IA ≈ 1,46 × IB, alors que l'énoncé pose AI = BC/2 — l'élève voit un angle A non droit précisément là où il doit conclure qu'il est droit. La question reste soluble par le texte (d'où P1 et non P0), mais la figure plaide pour la mauvaise réponse.",
+   "preuve": "Figure : A(62,34), B(38,126), C(172,118), I(105,122) = milieu de [BC] (ok). Mais IA = √(43²+88²) ≈ 97,9 alors que IB = IC = √(134²+8²)/2 ≈ 67,1 ; AB·AC = (−24)(110)+(92)(84) = 5088 ≠ 0 (angle A aigu ≈ 64°) ; pour 04#4, AI ≈ 97,9, IB ≈ 67,1, AB ≈ 95,1 : AIB n'est pas équilatéral. Proposition : A(71,5 ; 60), B(38,118), C(172,118), I(105,118) : IA = IB = IC = AB ≈ 67 et AB·AC = −3367+3364 ≈ 0 → triangle rectangle en A avec AIB équilatéral, vrai pour les quatre énoncés.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "<polygon points=\"62,34 38,126 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"62\" y1=\"34\" x2=\"105\" y2=\"122\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"122\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"60\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"134\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"109\" y=\"137\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>",
+    "apres": "<polygon points=\"71.5,60 38,118 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"71.5\" y1=\"60\" x2=\"105\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"118\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"69\" y=\"52\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"105\" y=\"133\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>"
+   }
+  },
+  {
+   "lieu": "exercices/03-revision.json#5",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "La figure contredit l'hypothèse de l'énoncé : elle montre un triangle quelconque à angle A nettement aigu où IA ≈ 1,46 × IB, alors que l'énoncé pose IA = IB = IC — l'élève voit un angle A non droit précisément là où il doit conclure qu'il est droit. La question reste soluble par le texte (d'où P1 et non P0), mais la figure plaide pour la mauvaise réponse.",
+   "preuve": "Figure : A(62,34), B(38,126), C(172,118), I(105,122) = milieu de [BC] (ok). Mais IA = √(43²+88²) ≈ 97,9 alors que IB = IC = √(134²+8²)/2 ≈ 67,1 ; AB·AC = (−24)(110)+(92)(84) = 5088 ≠ 0 (angle A aigu ≈ 64°) ; pour 04#4, AI ≈ 97,9, IB ≈ 67,1, AB ≈ 95,1 : AIB n'est pas équilatéral. Proposition : A(71,5 ; 60), B(38,118), C(172,118), I(105,118) : IA = IB = IC = AB ≈ 67 et AB·AC = −3367+3364 ≈ 0 → triangle rectangle en A avec AIB équilatéral, vrai pour les quatre énoncés.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "<polygon points=\"62,34 38,126 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"62\" y1=\"34\" x2=\"105\" y2=\"122\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"122\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"60\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"134\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"109\" y=\"137\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>",
+    "apres": "<polygon points=\"71.5,60 38,118 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"71.5\" y1=\"60\" x2=\"105\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"118\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"69\" y=\"52\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"105\" y=\"133\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>"
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#4",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "La figure contredit l'hypothèse de l'énoncé : elle montre un triangle quelconque à angle A nettement aigu où IA ≈ 1,46 × IB, alors que l'énoncé pose AIB équilatéral (de côté 6) — l'élève voit un angle A non droit précisément là où il doit conclure qu'il est droit. La question reste soluble par le texte (d'où P1 et non P0), mais la figure plaide pour la mauvaise réponse.",
+   "preuve": "Figure : A(62,34), B(38,126), C(172,118), I(105,122) = milieu de [BC] (ok). Mais IA = √(43²+88²) ≈ 97,9 alors que IB = IC = √(134²+8²)/2 ≈ 67,1 ; AB·AC = (−24)(110)+(92)(84) = 5088 ≠ 0 (angle A aigu ≈ 64°) ; pour 04#4, AI ≈ 97,9, IB ≈ 67,1, AB ≈ 95,1 : AIB n'est pas équilatéral. Proposition : A(71,5 ; 60), B(38,118), C(172,118), I(105,118) : IA = IB = IC = AB ≈ 67 et AB·AC = −3367+3364 ≈ 0 → triangle rectangle en A avec AIB équilatéral, vrai pour les quatre énoncés.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "<polygon points=\"62,34 38,126 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"62\" y1=\"34\" x2=\"105\" y2=\"122\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"122\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"60\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"134\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"109\" y=\"137\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>",
+    "apres": "<polygon points=\"71.5,60 38,118 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"71.5\" y1=\"60\" x2=\"105\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"118\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"69\" y=\"52\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"105\" y=\"133\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>"
+   }
+  },
+  {
+   "lieu": "exercices/06-defi-elite.json#3",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "La figure contredit l'hypothèse de l'énoncé : elle montre un triangle quelconque à angle A nettement aigu où IA ≈ 1,46 × IB, alors que l'énoncé pose IA = IB — l'élève voit un angle A non droit précisément là où il doit conclure qu'il est droit. La question reste soluble par le texte (d'où P1 et non P0), mais la figure plaide pour la mauvaise réponse.",
+   "preuve": "Figure : A(62,34), B(38,126), C(172,118), I(105,122) = milieu de [BC] (ok). Mais IA = √(43²+88²) ≈ 97,9 alors que IB = IC = √(134²+8²)/2 ≈ 67,1 ; AB·AC = (−24)(110)+(92)(84) = 5088 ≠ 0 (angle A aigu ≈ 64°) ; pour 04#4, AI ≈ 97,9, IB ≈ 67,1, AB ≈ 95,1 : AIB n'est pas équilatéral. Proposition : A(71,5 ; 60), B(38,118), C(172,118), I(105,118) : IA = IB = IC = AB ≈ 67 et AB·AC = −3367+3364 ≈ 0 → triangle rectangle en A avec AIB équilatéral, vrai pour les quatre énoncés.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "<polygon points=\"62,34 38,126 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"62\" y1=\"34\" x2=\"105\" y2=\"122\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"122\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"60\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"134\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"109\" y=\"137\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>",
+    "apres": "<polygon points=\"71.5,60 38,118 172,118\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"71.5\" y1=\"60\" x2=\"105\" y2=\"118\" stroke=\"#64748b\" stroke-width=\"1.8\"/><circle cx=\"105\" cy=\"118\" r=\"2\" fill=\"#0f172a\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"69\" y=\"52\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">A</text><text x=\"28\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">B</text><text x=\"181\" y=\"126\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">C</text><text x=\"105\" y=\"133\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"13\">I</text></g>"
+   }
+  },
+  {
+   "lieu": "exercices/03-revision.json#2",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Énoncé composé (« احسب الوتر ثمّ نصف قطر دائرته المحيطة ») avec des options à une seule valeur : l'option « 5 cm » est exactement la valeur juste de la première grandeur demandée (le وتر), mais elle est comptée fausse. Un élève qui lit littéralement peut la choisir à bon droit.",
+   "preuve": "Hypoténuse = √(3²+4²) = √25 = 5 cm ; R = 5/2 = 2,5 cm. Les deux valeurs 5 et 2,5 figurent dans les options et répondent chacune à une moitié de la consigne ; la clé b (2,5) ne répond qu'à la seconde.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "مثلثٌ قائم ضلعاه القائمان 3 cm و4 cm. احسب الوتر ثمّ نصف قطر دائرته المحيطة.",
+    "apres": "مثلثٌ قائم ضلعاه القائمان 3 cm و4 cm. احسب نصف قطر دائرته المحيطة (ابدأ بحساب الوتر)."
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'énoncé nomme [BC] « الوتر » alors que le triangle ABC n'est pas donné rectangle (c'est une conséquence, que l'explication établit). Mot présupposant la conclusion ; « طول الضلع BC » serait exact.",
+   "preuve": "Hypothèses : I milieu de [BC], AIB équilatéral → IA = IB = IC = 6 → rectangle en A seulement après raisonnement.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "احسب طول الوتر BC.",
+    "apres": "احسب طول الضلع BC."
+   }
+  },
+  {
+   "lieu": "exercices/06-defi-elite.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "La propriété « la médiane partage le triangle en deux triangles de même aire » n'est pas enseignée dans cours.md ; l'explication ne donne que l'égalité des bases, pas la hauteur commune.",
+   "preuve": "Aire(ABI) = BI·h/2, Aire(AIC) = IC·h/2 avec h la hauteur issue de A, BI = IC ⇒ aires égales = 24/2 = 12 cm² (clé d juste).",
+   "correction": {
+    "champ": "explanation",
+    "avant": "المتوسّط AI يقسم المثلث إلى مثلثين متساويي المساحة (BI = IC)",
+    "apres": "المتوسّط AI يقسم المثلث إلى مثلثين متساويي المساحة (قاعدتاهما BI = IC ولهما نفس الارتفاع الصادر من A)"
+   }
+  },
+  {
+   "lieu": "cours.md § 🎯 المبرهنة المباشرة: المركزُ هو منتصفُ الوتر",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« وهو أبعدُ نقطةٍ في الفكرة عن A » : tournure obscure et, prise à la lettre, fausse (I est à la distance R de A, alors que B ou C est plus loin de A puisque max(AB, AC) ≥ BC/√2 > BC/2).",
+   "preuve": "IA = BC/2 ; AB² + AC² = BC² ⇒ max(AB, AC) ≥ BC/√2 > BC/2 = IA.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "المركزُ هو منتصفُ **الوتر** I، وهو أبعدُ نقطةٍ في الفكرة عن A.",
+    "apres": "المركزُ هو منتصفُ **الوتر** I، لا الرأسُ A الذي يقع على الدائرة نفسها."
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#6 et exercices/06-defi-elite.json#3",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "Clé seule option longue portant toute la justification (« لأنّ قطرَي المستطيل… إذن OA = OB = OC = OD », « بما أنّ I منتصف [BC]… فالمثلث قائمٌ في A ») face à des distracteurs d'une ligne ; en 04#6 le distracteur « لا تبعد O بنفس المسافة » nie une prémisse de l'énoncé. Indice de forme, hors de mon axe.",
+   "preuve": "Lecture des options.",
+   "correction": null
+  },
+  {
+   "lieu": "cours.md § 📏 / § 🔮 ; exercices/05-entrainement.json#4",
+   "gravite": "P3",
+   "categorie": "forme",
+   "constat": "Mots arabes à l'intérieur de blocs $$ … $$ (« R = 10/2 = 5 cm و AI = … », « IA = BC/2 ⇒ المثلث ABC قائم الزاوية في A ») et option « IA = نصف BC » : rendu bidi à risque.",
+   "preuve": "cours.md lignes 44 et 60.",
+   "correction": null
+  }
+ ],
+ "verdict": "Clés toutes justes (41/41 en accord, explications exactes) ; aucun P0 ; à corriger en priorité la figure partagée par quatre questions de réciproque, qui dessine un angle A aigu là où l'énoncé force l'angle droit, et le stem composé de 03#2."
+}

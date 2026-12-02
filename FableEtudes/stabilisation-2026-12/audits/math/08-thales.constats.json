@@ -1,0 +1,241 @@
+{
+  "matiere": "math",
+  "chapitre": "08-thales",
+  "questions_auditees": 156,
+  "desaccords": 3,
+  "desaccords_leves": [
+    "exercices/05-entrainement.json#7 : ma réponse « (MN) و(BC) متوازيان » contient la clé « متوازيان » ; désaccord de forme seulement.",
+    "exercices/02-boss.json#7 : j'avais répondu « نسبة التصغير » ; la clé « الجزء على الكلّ » est défendable (et figure dans l'énoncé) — pas de clé fausse, constat P2 de formulation.",
+    "exercices/04-defi.json#7 : « الجداء المتقاطع » = synonyme de la clé « الضرب التقاطعي » ; pas de clé fausse, constat P2 sur les réponses acceptées."
+  ],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés justes (2/5, 1/4, 3,2/2,4, AN=4, NC=6, AN=12, 27≠28, 2/5=6/15, x=4,5, BC=16, CD=10, AB=4, AG=8/GK=4, BG=7/BJ=10,5) ; figures vérifiées (M,N sur les côtés et (MN)∥(BC), papillon O aligné, G=(160,158) centre de gravité, IJNM parallélogramme). Une faute de langue (« قد يُقطعا », P1) et deux formulations imprécises (P2).",
+    "teste_donc_enseigne": "partiel — non enseignés : rapport des aires = k² (06-defi-concours#2, cité aussi dans l'explication de 04-defi#6) et cosinus (06-defi-concours#4). La droite des milieux, testée dans 6 items (09#4, 10#1, 13#4, 15#3, 08-defi#2…), n'est enseignée qu'au détour de la démonstration du centre de gravité (exemple, étape 1), sans bloc propre. Les notions des missions d'examen (radicaux, valeur absolue, calcul littéral, repère, pourcentages, échelle) relèvent de chapitres antérieurs.",
+    "clarte_pour_l_age": "ok — langue et progression adaptées à la 9ème ; figures captionnées.",
+    "fidelite_fiche": "conforme (aucune notion hors programme dans le cours) mais plus mince que le manuel ch. 10 : absents Thalès dans le trapèze, Thalès général (3 parallèles/projection), conservation du milieu par projection, partage d'un segment, triangle rectangle et cercle circonscrit (seul le cas « médiane = moitié de l'hypoténuse » figure). Hors programme dans les questions : cosinus (06-defi-concours#4, P1). Terminologie : « نظرية طاليس » au lieu de « مبرهنة طالس » (P2)."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication (et l'option-clé c) affirment que M et N doivent être « à l'intérieur des côtés » et que « sans ces deux conditions le théorème ne s'applique pas ». C'est faux : le théorème vaut pour M ∈ (AB), N ∈ (AC) (cours.md § ⚡ : « M نقطة من (AB) »), y compris configuration papillon (cours § 🧮) ; le manuel énonce D ∈ (AB), E ∈ (AC) (fiche p.150). La question enseigne une condition inexistante et contredit le cours.",
+      "preuve": "Cours § ⚡ propriété : « إذا كانت M نقطة من (AB) و N نقطة من (AC) بحيث (MN) مواز لـ (BC) فإنّ AM/AB = AN/AC = MN/BC » ; cours § 🧮 : OA/OC = OB/OD = AB/CD avec A, C de part et d'autre de O, donc hors des segments [OC]… ; ex. 2003 (16-examen#4) et 2025 utilisent des points sur les droites. La seule condition est (MN) ∥ (BC). La clé reste c (seule option qui contient le parallélisme), mais son second membre et l'explication sont faux.",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "أن يكون (MN) ∥ (BC) وأن تكون M وN داخل الضلعين",
+          "apres": "أن يكون المستقيم (MN) موازيًا للمستقيم (BC)"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الشرط الجوهري هو أن يكون المستقيم (MN) موازيًا للضلع (BC)، وأن تكون النقطتان M وN داخل الضلعين (بين الرأس والقاعدة). دون هذين الشرطين لا تنطبق النظرية.",
+          "apres": "الشرط الجوهري هو أن يكون المستقيم (MN) موازيًا للمستقيم (BC): بدونه لا تتساوى النسب. ولا يُشترط شيء على الأطوال ولا على شكل المثلّث، ولا يلزم أن تكون M وN داخل الضلعين: النظرية تصحّ أيضًا إذا كانت M على المستقيم (AB) وN على المستقيم (AC)، كما في وضعية الفراشة."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La question demande cos(ABC︿). La trigonométrie n'est ni dans ce cours ni au programme de 9ème : la fiche (programme/9eme-base/maths.md, ch. 11 p.170-188) note « ⛔ TOUTE la trigonométrie… aucune occurrence de جيب التمام », et le chapitre Thalès précède de toute façon 09-triangle-rectangle-trigo. Calcul juste (cos B = 8/10 = 0,8) mais notion hors programme et non enseignée.",
+      "preuve": "AB = 8, AN/AC = AM/AB = 1/2 ⇒ AC = 6, BC = 10, cos B = 0,8 : la clé est juste ; le défaut est le programme (fiche, lignes 8326-8333).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "المثلّث ABC قائم الزاوية في A. النقطة M على [AB] والنقطة N على [AC] بحيث (MN) ∥ (BC)، مع AM = 4 cm وAN = 3 cm وMB = 4 cm. احسب cos(ABC︿) (جيب تمام الزاوية B في المثلّث ABC).",
+          "apres": "المثلّث ABC قائم الزاوية في A. النقطة M على [AB] والنقطة N على [AC] بحيث (MN) ∥ (BC)، مع AM = 4 cm وAN = 3 cm وMB = 4 cm. احسب طول الوتر BC."
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "cos(B) = 0,8",
+          "apres": "BC = 10 cm"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "cos(B) = 0,6",
+          "apres": "BC = 5 cm"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "cos(B) = 0,75",
+          "apres": "BC = 6 cm"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "cos(B) = 1,33",
+          "apres": "BC = 14 cm"
+        },
+        {
+          "champ": "options.b.misconceptionTag",
+          "avant": "math.geo.cosinus-sinus-confondus",
+          "apres": "(supprimer le champ)"
+        },
+        {
+          "champ": "options.d.misconceptionTag",
+          "avant": "math.geo.trigo-rapport-inverse",
+          "apres": "(supprimer le champ)"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الخطوة 1 — في المثلّث AMN القائم في A: MN² = AM² + AN² = 4² + 3² = 25، إذن MN = 5 cm. الخطوة 2 — نسبة طاليس: AB = AM + MB = 4 + 4 = 8 cm، فـ k = AM/AB = 4/8 = 1/2. الخطوة 3 — الأضلاع في ABC: AC = AN/k = 3/(1/2) = 6 cm، وBC = MN/k = 5/(1/2) = 10 cm (أو بيثاغورس: BC = √(8² + 6²) = √100 = 10 cm ✓). الخطوة 4 — في المثلّث القائم في A، بالنسبة للزاوية B: الضلع المجاور هو AB والوتر هو BC، إذن cos(B) = AB/BC = 8/10 = 0,8. ✓ الخطأ الشائع: أخذ الضلع المقابل بدل المجاور cos = AC/BC = 6/10 = 0,6 (وهذا هو sin B)، أو حساب tan = AC/AB = 6/8 = 0,75، أو قلب النسبة AB/AC = 1,33 (مستحيل: جيب التمام لا يتجاوز 1).",
+          "apres": "الخطوة 1 — في المثلّث AMN القائم في A: MN² = AM² + AN² = 4² + 3² = 25، إذن MN = 5 cm. الخطوة 2 — نسبة طاليس: AB = AM + MB = 4 + 4 = 8 cm، فـ AM/AB = 4/8 = 1/2. الخطوة 3 — بنظرية طاليس مع (MN) ∥ (BC): MN/BC = AM/AB = 1/2، إذن BC = 2 × 5 = 10 cm ✓. التحقّق: AC = 2 × AN = 6 cm، و √(8² + 6²) = √100 = 10 cm ✓. الخطأ الشائع: التوقّف عند MN = 5 cm، وهو القطعة الموازية لا الوتر؛ أو إعطاء AC = 6 cm بدل BC؛ أو جمع الضلعين القائمين AB + AC = 8 + 6 = 14 cm بدل تطبيق بيثاغورس."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#2",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "L'explication repose sur « نسبة المساحات تساوي مربّع نسبة الأطوال » (k²), règle jamais enseignée dans cours.md (le cours n'enseigne que S₁/S₂ = AD/AB à hauteur commune) ni au manuel (fiche : liste des notions du ch. 10). Clé juste (84 cm²) ; la question est soluble avec la seule propriété enseignée, appliquée deux fois — l'explication doit le faire.",
+      "preuve": "Aire(ADC) = (AD/AB)·100 = 40 (hauteur commune issue de C) ; AE/AC = AD/AB = 2/5 (Thalès) ; Aire(ADE) = (AE/AC)·Aire(ADC) = 16 (hauteur commune issue de D) ; trapèze = 100 − 16 = 84.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "بما أنّ (DE) ∥ (BC) فالمثلّث ADE مصغّر للمثلّث ABC بنسبة الأطوال k = AD/AB = 2/5. نسبة المساحات تساوي مربّع نسبة الأطوال: k² = (2/5)² = 4/25. الخطوة 1 — مساحة ADE = 100 × 4/25 = 16 cm². الخطوة 2 — مساحة شبه المنحرف = مساحة ABC − مساحة ADE = 100 − 16 = 84 cm². ✓ الخطأ الشائع: استعمال نسبة الأطوال 2/5 مباشرةً للمساحات (100 × 2/5 = 40، فيخرج شبه المنحرف 60 cm²) — نسبة المساحات هي مربّع نسبة الأطوال لا النسبة نفسها. الجواب 16 cm² هو مساحة ADE وحده لا شبه المنحرف.",
+        "apres": "نطبّق خاصيّة الارتفاع المشترك مرّتين. الخطوة 1 — المثلّثان ADC و ABC لهما الارتفاع نفسه الصادر من C، فمساحة ADC = (AD/AB) × 100 = (2/5) × 100 = 40 cm². الخطوة 2 — بنظرية طاليس AE/AC = AD/AB = 2/5، والمثلّثان ADE و ADC لهما الارتفاع نفسه الصادر من D، فمساحة ADE = (2/5) × 40 = 16 cm². الخطوة 3 — مساحة شبه المنحرف = 100 − 16 = 84 cm² ✓. الخطأ الشائع: استعمال النسبة 2/5 مرّة واحدة (100 × 2/5 = 40، فيخرج شبه المنحرف 60 cm²)، و 40 cm² هي مساحة ADC لا ADE. أمّا 16 cm² فهي مساحة ADE وحده لا شبه المنحرف."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 وضعية الفراشة — الرأس يصير نقطة تقاطع",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute de grammaire : après قد + inaccompli (indicatif), le verbe garde le ن du duel : « قد يُقطعا » → « قد يُقطَعان ».",
+      "preuve": "Aucun outil de jussif/subjonctif (لم، لن، أن…) ne précède le verbe ; قد ne régit pas : المضارع مرفوع بثبوت النون.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "لكن مستقيمَين متوازيَين قد يُقطعا بمستقيمَين",
+        "apres": "لكن مستقيمَين متوازيَين قد يُقطَعان بمستقيمَين"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Option d : tashkeel faux « المثلّثَ » (fatha) sur le مبتدأ d'une phrase nominale autonome ; il est مرفوع. Le manuel dit de plus « متقايس الأضلاع ».",
+      "preuve": "« المثلّث AMN متساوي الأضلاع » : مبتدأ + خبر, aucun ناصب (ni إنّ ni أنّ) ⇒ المثلّثُ.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "المثلّثَ AMN متساوي الأضلاع",
+        "apres": "المثلّث AMN متقايس الأضلاع"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication : « كلّما … كلّما » (répétition fautive de كلّما, لحن classique) et « القطعة المتوازية مع (BC) » (on dit « الموازية لـ »).",
+      "preuve": "كلّما s'emploie une seule fois : « كلّما اقتربنا … زادت ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ملاحظة: كلّما اقتربنا من B كلّما زادت القطعة المتوازية مع (BC)،",
+        "apres": "ملاحظة: كلّما اقتربنا من B زاد طول القطعة الموازية لـ (BC)،"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La réponse attendue (« الجزء على الكلّ ») est écrite dans l'énoncé (« هذه النسبة التي يكون فيها الجزء على الكلّ ») : la question ne teste rien ; l'explication parle de ne pas mélanger deux écritures, sans rapport avec la question posée. Désaccord de l'auditeur (« نسبة التصغير ») dû à cette circularité.",
+      "preuve": "Lecture littérale de l'énoncé : il contient la clé mot pour mot.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في مثلّث ABC حيث (MN) ∥ (BC)، نكتب AM/AB = AN/AC. ماذا نسمّي هذه النسبة التي يكون فيها الجزء على الكلّ؟",
+        "apres": "في مثلّث ABC حيث (MN) ∥ (BC)، نكتب AM/AB = AN/AC، فنقسم كلّ جزء على الضلع كاملًا. ونكتب أيضًا AM/MB = AN/NC. ما اسم هذه الصيغة الثانية؟ (وتصير الإجابة « الجزء على الجزء المتبقّي »، فيتّسق معها الشرح الحالي)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Réponses acceptées incomplètes : « الجداء المتقاطع » / « الضرب المتقاطع », synonymes exacts de la clé, sont refusés (faux négatif constaté par l'auditeur).",
+      "preuve": "Même procédé (a/b = c/d ⇔ a×d = b×c) ; la liste accepte déjà « الجداء التقاطعي ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الضرب في تقاطع\", \"جداء الطرفين والوسطين\", \"الجداء التقاطعي\"]",
+        "apres": "[\"الضرب في تقاطع\", \"جداء الطرفين والوسطين\", \"الجداء التقاطعي\", \"الجداء المتقاطع\", \"الضرب المتقاطع\"]"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4 ; exercices/02-boss.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Les explications parlent de « نسبة التشابه » : la similitude n'est ni enseignée dans le cours (qui dit « معامل التصغير ») ni au programme de 9ème. Calculs justes.",
+      "preuve": "cours.md § ⚡ : « نحسب أوّلًا معامل التصغير » ; aucune occurrence de « التشابه » dans cours.md.",
+      "correction": [
+        {
+          "champ": "explanation (01-pratique#4)",
+          "avant": "نسبة التشابه = AM/AB = 4/12 = 1/3.",
+          "apres": "معامل التصغير = AM/AB = 4/12 = 1/3."
+        },
+        {
+          "champ": "explanation (02-boss#1)",
+          "avant": "نسبة التشابه = AM/AB = 6/10 = 3/5.",
+          "apres": "معامل التصغير = AM/AB = 6/10 = 3/5."
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § ⚡ نصّ نظرية طاليس وتساوي النسب ; quiz.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« كلّ نسبة تمثّل «الجزء على الكلّ» في الضلع المقابل » est imprécis : AM/AB et AN/AC portent sur les côtés issus de A, pas sur « le côté opposé » ; seul MN/BC concerne le côté opposé à A.",
+      "preuve": "AM et AB sont sur le même côté [AB] ; [BC] est le seul côté opposé à A.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "كلّ نسبة تمثّل «الجزء على الكلّ» في الضلع المقابل، والنسب الثلاث متساوية.",
+          "apres": "كلّ نسبة تقسم طولًا من المثلّث الصغير AMN على الطول الموافق له في المثلّث ABC، والنسب الثلاث متساوية."
+        },
+        {
+          "champ": "explanation (quiz#2)",
+          "avant": "كلّ نسبة تمثّل «الجزء على الكلّ» في الضلع المقابل، والنسب الثلاث متساوية.",
+          "apres": "كلّ نسبة تقسم طولًا من المثلّث الصغير AMN على الطول الموافق له في المثلّث ABC، والنسب الثلاث متساوية."
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § ⚡ نصّ نظرية طاليس وتساوي النسب",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Piège formulé de façon obscure : « كتابة النسب بين الأطوال بدل الاحتفاظ بها كنسب » (on veut dire : égaler les longueurs au lieu des rapports).",
+      "preuve": "L'exemple qui suit (AM = AN) illustre une égalité de longueurs, pas une « écriture de rapports ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "كتابة النسب بين الأطوال بدل الاحتفاظ بها كنسب — مثلًا AM = AN لأنّ",
+        "apres": "مساواة الأطوال بدل مساواة النسب — مثلًا AM = AN لأنّ"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7 ; exercices/06-defi-concours.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Terminologie : tout le chapitre dit « نظرية طاليس », le manuel officiel dit « مبرهنة طالس » (fiche, § 3). Les réponses courtes refusent la graphie du manuel (« مبرهنة طالس », « عكس مبرهنة طالس »), qu'un élève tunisien écrira.",
+      "preuve": "Fiche 9eme-base/maths.md § 3 : « مبرهنة طالس — p.147, 153, 159 ».",
+      "correction": [
+        {
+          "champ": "acceptedAnswers (01-pratique#7)",
+          "avant": "[\"عكس طاليس\", \"مبرهنة طاليس العكسية\", \"النظرية العكسية لنظرية طاليس\"]",
+          "apres": "[\"عكس طاليس\", \"مبرهنة طاليس العكسية\", \"النظرية العكسية لنظرية طاليس\", \"عكس مبرهنة طالس\", \"مبرهنة طالس العكسية\", \"عكس طالس\"]"
+        },
+        {
+          "champ": "acceptedAnswers (06-defi-concours#7)",
+          "avant": "[\"طاليس\", \"مبرهنة طاليس\", \"نظرية طاليس المباشرة\"]",
+          "apres": "[\"طاليس\", \"مبرهنة طاليس\", \"نظرية طاليس المباشرة\", \"مبرهنة طالس\", \"طالس\"]"
+        }
+      ]
+    },
+    {
+      "lieu": "chapitre (quiz#1 b, 22-examen#4, 06-defi-concours titre/#1/#6 vs 08-defi, 12-devoir#6-8)",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Termes hors manuel ou non uniformes : « متساوي الأضلاع / متساوي الساقين » (manuel : متقايس الأضلاع / متقايس الضلعين) ; « بيثاغورس » (06) vs « فيثاغورس » (08) ; « الصنتيمتر » (12) vs « الصنتمتر » (14-23).",
+      "preuve": "Fiche § 3 (vocabulaire officiel).",
+      "correction": {
+        "champ": "(divers)",
+        "avant": "متساوي الأضلاع / بيثاغورس / الصنتيمتر",
+        "apres": "متقايس الأضلاع / فيثاغورس / الصنتمتر"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (156/156 après jugement) ; un P0 (quiz#1 : explication qui exige M et N « dans les côtés », contraire au théorème et au cours), cinq P1 (cosinus hors programme, règle k² non enseignée, trois fautes de langue), le reste en P2/P3."
+}
