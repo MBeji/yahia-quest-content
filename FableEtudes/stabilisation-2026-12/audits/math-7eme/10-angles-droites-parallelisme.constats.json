@@ -1,0 +1,71 @@
+{
+ "matiere": "math-7eme",
+ "chapitre": "10-angles-droites-parallelisme",
+ "questions_auditees": 41,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — définitions, deux propriétés perpendicularité/parallélisme, angles opposés par le sommet / adjacents, alternes-internes / correspondants, réciproque ; exemples (55°/125°, 72°, 48°) justes ; figures re-dérivées (O = (150,110) à l'intersection ; A = (103.97,60) et B = (191.32,150) sur le transversal ; arcs F obtus et Z aigus correctement placés)",
+  "teste_donc_enseigne": "ok",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "sans fiche (pas de programme/7eme-base/math*.md)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/03-revision.json#6",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "L'énoncé dit qu'il s'agit des bords d'une table RECTANGULAIRE (donc parallèles par définition), puis la clé conclut qu'ils ne sont pas parallèles (89° ≠ 91°). La prémisse contredit la clé, et l'option « oui, l'écart est faible » devient défendable (erreur de mesure).",
+   "preuve": "Dans un rectangle, les côtés opposés sont parallèles (tous deux perpendiculaires au même côté — c'est le raisonnement même de 04-defi#3). « Table rectangulaire » ⇒ (d) ∥ (d′), ce qui est incompatible avec la conclusion « non parallèles » tirée de mesures. Il faut retirer la prémisse rectangulaire pour que seule la mesure décide.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "أرادت منى أن تتأكّد من توازي حافّتَي طاولةٍ مستطيلة (d) و(d′).",
+    "apres": "أرادت منى أن تتأكّد من توازي حافّتَين (d) و(d′) للوحٍ خشبيّ، يقطعهما خطٌّ مستقيمٌ مرسوم (قاطع)."
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#5 ; exercices/03-revision.json#4",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "Dans la figure (droites parallèles + transversal), l'arc marqué en A est l'angle OBTUS (≈ 121°) mais il porte « 60° » (01-pratique#5) et « 47° » (03-revision#4) : la figure contredit l'énoncé. La clé reste juste par la propriété, mais l'élève voit un angle obtus étiqueté aigu. Doute sur la gravité (figure fausse = BLOCKER selon content-audit ; ici la réponse reste calculable), d'où P1.",
+   "preuve": "Transversal (130,28)→(70,128), de direction (−60, 100), soit 121° en repère écran ; A = (118,48). L'arc va du rayon droit (140,48), à 0°, jusqu'à (106.68,66.86) sur le transversal descendant, à 121°, en passant par le bas (sweep 1) : il mesure 121°, l'angle obtus. L'angle aigu intérieur en A (59°) est à gauche du transversal, entre (96,48) et (106.68,66.86).",
+   "correction": [
+    {
+     "champ": "exercices/01-pratique.json#5 prompt (svg)",
+     "avant": "<path d=\"M 140 48 A 22 22 0 0 1 106.68 66.86\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n<text x=\"134.75\" y=\"81.59\"",
+     "apres": "<path d=\"M 96 48 A 22 22 0 0 0 106.68 66.86\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n<text x=\"85\" y=\"71\""
+    },
+    {
+     "champ": "exercices/03-revision.json#4 prompt (svg)",
+     "avant": "<path d=\"M 140 48 A 22 22 0 0 1 106.68 66.86\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n<text x=\"134.75\" y=\"81.59\"",
+     "apres": "<path d=\"M 96 48 A 22 22 0 0 0 106.68 66.86\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n<text x=\"85\" y=\"71\""
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/06-defi-elite.json#5",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "La consigne « صحّح خطأَي سامر » (au duel) annonce qu'il y a deux erreurs : elle élimine d'emblée les options « aucune erreur » et « une seule erreur » et livre la clé.",
+   "preuve": "Le duel « خطأَي » présuppose deux erreurs ; seule l'option c en compte deux.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "صحّح خطأَي سامر إن وُجدا.",
+    "apres": "ما الأخطاءُ في حلّ سامر، إن وُجدت؟"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#6",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "L'explication désigne un distracteur par sa lettre « الخيارُ (b) » alors que les options sont mélangées (lettre juste, mais invisible pour l'élève).",
+   "preuve": "Les options sont mélangées (shuffleOptions).",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الخيارُ (b) يصف الزاويتَين المتبادلتَين داخليًّا لا المتناظرتَين.",
+    "apres": "أمّا «زاويتان تقعان بين المستقيمَين وعلى جهتَين مختلفتَين من القاطع» فتصف الزاويتَين المتبادلتَين داخليًّا لا المتناظرتَين."
+   }
+  }
+ ],
+ "verdict": "Clés toutes justes (41/41) et cours exact ; une prémisse contradictoire (03-revision#6) et une figure qui étiquette aigu un angle obtus (01-pratique#5, 03-revision#4) à corriger."
+}
