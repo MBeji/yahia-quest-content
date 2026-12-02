@@ -1,180 +1,182 @@
 {
- "matiere": "math-7eme",
- "chapitre": "13-solides-prisme-cylindre",
- "questions_auditees": 41,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "ok pour tous les exemples re-calculés (15 arêtes, 31,4 ; 108 ; 251,2 ; 360 ; 628) ; seule réserve : base du cylindre dite « دائرة » au lieu de « قرص » (P1)",
-  "teste_donc_enseigne": "ok, sauf l'usage inverse des formules (trouver h / aire de base) testé 7 fois sans exemple (P2)",
-  "clarte_pour_l_age": "ok ; patron des sept temps absent (P2)",
-  "fidelite_fiche": "sans fiche"
- },
- "constats": [
-  {
-   "lieu": "quiz.json#3",
-   "gravite": "P1",
-   "categorie": "cours-faux",
-   "constat": "La clé « دائرتان متطابقتان ومتوازيتان » nomme les bases du cylindre « cercles » (دائرة = la ligne) alors que la base est un disque (قرص). Le chapitre 12 de la même matière pose explicitement la distinction دائرة / قرص, et la figure du cours (ch. 13) écrit « قرصان ». Aucune option ne dit قرص, donc pas de double réponse, mais la clé est inexacte au sens que la matière vient d'enseigner. P1 et non P0 : l'usage « قاعدتاها دائرتان » est une simplification répandue — doute assumé.",
-   "preuve": "12-quadrilateres-aires/cours.md l.114 : « الدائرة (المنحنى المغلَق، أي الخطُّ نفسُه) و القرص (السطحُ الذي تحيط به هذه الدائرة) ». Une base de solide est une surface ⇒ قرص. cours.md ch.13, titre SVG : « قرصان متطابقان ».",
-   "correction": {
-    "champ": "options.a.text",
-    "avant": "دائرتان متطابقتان ومتوازيتان",
-    "apres": "قرصان متطابقان ومتوازيان"
-   }
+  "matiere": "math-7eme",
+  "chapitre": "13-solides-prisme-cylindre",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour tous les exemples re-calculés (15 arêtes, 31,4 ; 108 ; 251,2 ; 360 ; 628) ; seule réserve : base du cylindre dite « دائرة » au lieu de « قرص » (P1)",
+    "teste_donc_enseigne": "ok, sauf l'usage inverse des formules (trouver h / aire de base) testé 7 fois sans exemple (P2)",
+    "clarte_pour_l_age": "ok ; patron des sept temps absent (P2)",
+    "fidelite_fiche": "sans fiche"
   },
-  {
-   "lieu": "quiz.json#4",
-   "gravite": "P1",
-   "categorie": "cours-faux",
-   "constat": "Même confusion دائرة / قرص : le patron du cylindre est formé de deux disques et d'un rectangle ; la clé et l'explication disent « دائرتان ». La figure du patron dans le cours étiquette « قرص ».",
-   "preuve": "Un patron est une surface dépliée ; ses deux bases sont des disques (ch. 12 l.114 ; figure « بترون الأسطوانة: قرصان + مستطيل »).",
-   "correction": [
+  "constats": [
     {
-     "champ": "options.d.text",
-     "avant": "دائرتان ومستطيل",
-     "apres": "قرصان ومستطيل"
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La clé « دائرتان متطابقتان ومتوازيتان » nomme les bases du cylindre « cercles » (دائرة = la ligne) alors que la base est un disque (قرص). Le chapitre 12 de la même matière pose explicitement la distinction دائرة / قرص, et la figure du cours (ch. 13) écrit « قرصان ». Aucune option ne dit قرص, donc pas de double réponse, mais la clé est inexacte au sens que la matière vient d'enseigner. P1 et non P0 : l'usage « قاعدتاها دائرتان » est une simplification répandue — doute assumé.",
+      "preuve": "12-quadrilateres-aires/cours.md l.114 : « الدائرة (المنحنى المغلَق، أي الخطُّ نفسُه) و القرص (السطحُ الذي تحيط به هذه الدائرة) ». Une base de solide est une surface ⇒ قرص. cours.md ch.13, titre SVG : « قرصان متطابقان ».",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "دائرتان متطابقتان ومتوازيتان",
+        "apres": "قرصان متطابقان ومتوازيان"
+      }
     },
     {
-     "champ": "options.b.text",
-     "avant": "دائرتان فقط",
-     "apres": "قرصان فقط"
+      "lieu": "quiz.json#4",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Même confusion دائرة / قرص : le patron du cylindre est formé de deux disques et d'un rectangle ; la clé et l'explication disent « دائرتان ». La figure du patron dans le cours étiquette « قرص ».",
+      "preuve": "Un patron est une surface dépliée ; ses deux bases sont des disques (ch. 12 l.114 ; figure « بترون الأسطوانة: قرصان + مستطيل »).",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "دائرتان ومستطيل",
+          "apres": "قرصان ومستطيل"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "دائرتان فقط",
+          "apres": "قرصان فقط"
+        },
+        {
+          "champ": "explanation",
+          "avant": "يتكوّن من دائرتَين متطابقتَين (القاعدتان)",
+          "apres": "يتكوّن من قرصَين متطابقَين (القاعدتان)"
+        }
+      ]
     },
     {
-     "champ": "explanation",
-     "avant": "يتكوّن من دائرتَين متطابقتَين (القاعدتان)",
-     "apres": "يتكوّن من قرصَين متطابقَين (القاعدتان)"
+      "lieu": "cours.md § 🏰 المجسّمان القائمان: تعريفٌ عام",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours et le résumé donnent « دائرة » comme forme de la base du cylindre (tableau, tableau du patron, résumé), contredisant la distinction دائرة/قرص du ch. 12 et ses propres figures (« قرص »). C'est la source des clés de quiz#3 et quiz#4.",
+      "preuve": "cours.md l.14 « | دائرة | », l.73 « القاعدتان (دائرتان متطابقتان) » ; resume.md l.3 « وقاعدةُ الأسطوانة دائرة » ; figures l.48 et l.76 « قرصان ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| الأسطوانة الدائريّة القائمة | دائرة                         | سطحٌ منحنٍ واحد          |",
+          "apres": "| الأسطوانة الدائريّة القائمة | قرص (تحدّه دائرة)             | سطحٌ منحنٍ واحد          |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "القاعدتان (دائرتان متطابقتان)",
+          "apres": "القاعدتان (قرصان متطابقان)"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "وقاعدةُ الأسطوانة دائرة.",
+          "apres": "وقاعدةُ الأسطوانة قرص (تحدّه دائرة)."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que le volume du second réservoir vaut 942 × 1,2 = 1 130,4 m³ ; c'est faux : une augmentation de capacité de 20 % par un second réservoir donne à celui-ci 0,2 × 942 = 188,4 m³ ; 1 130,4 m³ est la capacité TOTALE après agrandissement. La clé (3 m) est juste. Doute P0/P1 : l'erreur porte sur le diagnostic d'un distracteur, pas sur la clé — P1 par la règle du doute.",
+      "preuve": "Capacité initiale 942 ; +20 % ⇒ 942 × 1,2 = 1 130,4 = capacité totale ; second réservoir = 1 130,4 − 942 = 188,4 m³ (= 942 × 0,2).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الإجابةُ بحجم الخزّان الثاني المطلوب",
+        "apres": "الإجابةُ بالسعة الكلّيّة بعد الزيادة"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par l'arbitre : l'explication affirme un volume faux (grille : explication fausse = P0)"
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Tashkeel faux dans l'énoncé : « وحجمِه 942 م³ » — حجم est coordonné à « نصفُ قطره » (phrase nominale qualificative), donc مرفوع : « وحجمُه ». Matière non linguistique, énoncé ⇒ P1.",
+      "preuve": "« نصفُ قطره 10 أمتار وحجمُه 942 م³ » : deux phrases nominales coordonnées, sujet au nominatif ; aucun régisseur du génitif.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "وحجمِه 942",
+        "apres": "وحجمُه 942"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Tashkeel faux dans l'explication : « نسيانُ الاستهلاكَ كليًّا » — le maṣdar نسيانُ, sans tanwīn, est en annexion : son complément est au génitif « الاستهلاكِ ».",
+      "preuve": "نسيانُ (مضاف، بلا تنوين) + الاستهلاكِ (مضاف إليه مجرور).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نسيانُ الاستهلاكَ كليًّا",
+        "apres": "نسيانُ الاستهلاكِ كليًّا"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Reste d'auto-correction visible dans l'explication : « x = 8 سم (عرضُ... طولُ القاعدة) » — le lecteur lit d'abord « largeur » (fausse : la largeur est 5).",
+      "preuve": "Énoncé : عرضُه 5 سم وطولُه x ⇒ x est la longueur.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "(عرضُ... طولُ القاعدة)",
+        "apres": "(طولُ القاعدة)"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Diagnostic imprécis du distracteur 48 : « نسيانُ ضرب المساحة في الارتفاع (الاكتفاءُ بـ 6×8=48) » — 48 n'est pas l'aire (24) : c'est l'oubli de la division par 2 ET de la multiplication par la hauteur.",
+      "preuve": "Aire de base = 6×8÷2 = 24 ; 6×8 = 48 = double de l'aire, sans hauteur.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نسيانُ ضرب المساحة في الارتفاع (الاكتفاءُ بـ 6×8=48)",
+        "apres": "الاكتفاءُ بجداء الساقَين 6×8=48 (دون القسمة على 2 ودون الضرب في الارتفاع)"
+      }
+    },
+    {
+      "lieu": "cours.md § 📐 المساحة الجانبيّة / 🧮 الحجم",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Sept questions (02-boss#4, #5 ; 04-defi#1, #5 ; 05#5 ; 06#2, #6) demandent l'usage inverse des formules (trouver h ou l'aire de base par division). Le cours n'en montre aucun exemple. Les formules sont enseignées et la division découle du ch. 06 (équations) : lacune de méthode plutôt que notion absente, d'où P2. Proposer un exemple « h = V ÷ مساحة القاعدة ».",
+      "preuve": "Aucune occurrence de « ÷ » appliquée à h ou à l'aire de base dans cours.md (seulement (6 × 8) ÷ 2).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "",
+        "apres": "Ajouter après l'exemple 2 du § الحجم : « **مثال 3 — عكسيّ**: موشورٌ حجمُه 360 سم³ ومساحةُ قاعدته 24 سم²، إذن الارتفاعُ = 360 ÷ 24 = 15 سم. »"
+      }
+    },
+    {
+      "lieu": "cours.md (ensemble)",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le cours ne suit pas le patron des sept temps : les sections s'ouvrent sur la définition (pas d'ancrage), aucun bloc typé (::: definition / exemple / verifie), aucune vérification sur place. Juste mais statique.",
+      "preuve": "Aucun « ::: » dans cours.md.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est la seule option longue et justifiée (« نسي القسمةَ على 2 …؛ الحجمُ الصحيحُ 240 سم³ ») face à trois options courtes.",
+      "preuve": "Longueur des options : a ≫ b, c, d.",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § 🗺️ بترون الموشور والأسطوانة (figure)",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Dans la figure du patron du cylindre, le disque inférieur (centre y=203, r=27, haut à y=176) est détaché du rectangle (bas à y=132) : un patron doit être connexe. Par ailleurs, dans la figure du prisme, l'arête cachée (110,133)–(150,58) est tracée en trait plein alors que le sommet (110,133) est caché.",
+      "preuve": "203 − 27 = 176 ≠ 62 + 70 = 132 ; (110,133) intérieur au triangle avant (bords à x≈72 et x≈126,5 pour y=133).",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md / exercices (terminologie)",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« متطابقة » pour des bases superposables ; les manuels tunisiens disent plutôt « متقايسة ». Correct, simple écart de terminologie.",
+      "preuve": "—",
+      "correction": null
     }
-   ]
-  },
-  {
-   "lieu": "cours.md § 🏰 المجسّمان القائمان: تعريفٌ عام",
-   "gravite": "P1",
-   "categorie": "cours-faux",
-   "constat": "Le cours et le résumé donnent « دائرة » comme forme de la base du cylindre (tableau, tableau du patron, résumé), contredisant la distinction دائرة/قرص du ch. 12 et ses propres figures (« قرص »). C'est la source des clés de quiz#3 et quiz#4.",
-   "preuve": "cours.md l.14 « | دائرة | », l.73 « القاعدتان (دائرتان متطابقتان) » ; resume.md l.3 « وقاعدةُ الأسطوانة دائرة » ; figures l.48 et l.76 « قرصان ».",
-   "correction": [
-    {
-     "champ": "cours.md",
-     "avant": "| الأسطوانة الدائريّة القائمة | دائرة                         | سطحٌ منحنٍ واحد          |",
-     "apres": "| الأسطوانة الدائريّة القائمة | قرص (تحدّه دائرة)             | سطحٌ منحنٍ واحد          |"
-    },
-    {
-     "champ": "cours.md",
-     "avant": "القاعدتان (دائرتان متطابقتان)",
-     "apres": "القاعدتان (قرصان متطابقان)"
-    },
-    {
-     "champ": "resume.md",
-     "avant": "وقاعدةُ الأسطوانة دائرة.",
-     "apres": "وقاعدةُ الأسطوانة قرص (تحدّه دائرة)."
-    }
-   ]
-  },
-  {
-   "lieu": "exercices/06-defi-elite.json#6",
-   "gravite": "P1",
-   "categorie": "explication-fausse",
-   "constat": "L'explication affirme que le volume du second réservoir vaut 942 × 1,2 = 1 130,4 m³ ; c'est faux : une augmentation de capacité de 20 % par un second réservoir donne à celui-ci 0,2 × 942 = 188,4 m³ ; 1 130,4 m³ est la capacité TOTALE après agrandissement. La clé (3 m) est juste. Doute P0/P1 : l'erreur porte sur le diagnostic d'un distracteur, pas sur la clé — P1 par la règle du doute.",
-   "preuve": "Capacité initiale 942 ; +20 % ⇒ 942 × 1,2 = 1 130,4 = capacité totale ; second réservoir = 1 130,4 − 942 = 188,4 m³ (= 942 × 0,2).",
-   "correction": {
-    "champ": "explanation",
-    "avant": "الإجابةُ بحجم الخزّان الثاني المطلوب",
-    "apres": "الإجابةُ بالسعة الكلّيّة بعد الزيادة"
-   }
-  },
-  {
-   "lieu": "exercices/06-defi-elite.json#6",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Tashkeel faux dans l'énoncé : « وحجمِه 942 م³ » — حجم est coordonné à « نصفُ قطره » (phrase nominale qualificative), donc مرفوع : « وحجمُه ». Matière non linguistique, énoncé ⇒ P1.",
-   "preuve": "« نصفُ قطره 10 أمتار وحجمُه 942 م³ » : deux phrases nominales coordonnées, sujet au nominatif ; aucun régisseur du génitif.",
-   "correction": {
-    "champ": "prompt",
-    "avant": "وحجمِه 942",
-    "apres": "وحجمُه 942"
-   }
-  },
-  {
-   "lieu": "exercices/04-defi.json#3",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Tashkeel faux dans l'explication : « نسيانُ الاستهلاكَ كليًّا » — le maṣdar نسيانُ, sans tanwīn, est en annexion : son complément est au génitif « الاستهلاكِ ».",
-   "preuve": "نسيانُ (مضاف، بلا تنوين) + الاستهلاكِ (مضاف إليه مجرور).",
-   "correction": {
-    "champ": "explanation",
-    "avant": "نسيانُ الاستهلاكَ كليًّا",
-    "apres": "نسيانُ الاستهلاكِ كليًّا"
-   }
-  },
-  {
-   "lieu": "exercices/04-defi.json#2",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Reste d'auto-correction visible dans l'explication : « x = 8 سم (عرضُ... طولُ القاعدة) » — le lecteur lit d'abord « largeur » (fausse : la largeur est 5).",
-   "preuve": "Énoncé : عرضُه 5 سم وطولُه x ⇒ x est la longueur.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "(عرضُ... طولُ القاعدة)",
-    "apres": "(طولُ القاعدة)"
-   }
-  },
-  {
-   "lieu": "exercices/02-boss.json#2",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Diagnostic imprécis du distracteur 48 : « نسيانُ ضرب المساحة في الارتفاع (الاكتفاءُ بـ 6×8=48) » — 48 n'est pas l'aire (24) : c'est l'oubli de la division par 2 ET de la multiplication par la hauteur.",
-   "preuve": "Aire de base = 6×8÷2 = 24 ; 6×8 = 48 = double de l'aire, sans hauteur.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "نسيانُ ضرب المساحة في الارتفاع (الاكتفاءُ بـ 6×8=48)",
-    "apres": "الاكتفاءُ بجداء الساقَين 6×8=48 (دون القسمة على 2 ودون الضرب في الارتفاع)"
-   }
-  },
-  {
-   "lieu": "cours.md § 📐 المساحة الجانبيّة / 🧮 الحجم",
-   "gravite": "P2",
-   "categorie": "non-enseigne",
-   "constat": "Sept questions (02-boss#4, #5 ; 04-defi#1, #5 ; 05#5 ; 06#2, #6) demandent l'usage inverse des formules (trouver h ou l'aire de base par division). Le cours n'en montre aucun exemple. Les formules sont enseignées et la division découle du ch. 06 (équations) : lacune de méthode plutôt que notion absente, d'où P2. Proposer un exemple « h = V ÷ مساحة القاعدة ».",
-   "preuve": "Aucune occurrence de « ÷ » appliquée à h ou à l'aire de base dans cours.md (seulement (6 × 8) ÷ 2).",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "",
-    "apres": "Ajouter après l'exemple 2 du § الحجم : « **مثال 3 — عكسيّ**: موشورٌ حجمُه 360 سم³ ومساحةُ قاعدته 24 سم²، إذن الارتفاعُ = 360 ÷ 24 = 15 سم. »"
-   }
-  },
-  {
-   "lieu": "cours.md (ensemble)",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Le cours ne suit pas le patron des sept temps : les sections s'ouvrent sur la définition (pas d'ancrage), aucun bloc typé (::: definition / exemple / verifie), aucune vérification sur place. Juste mais statique.",
-   "preuve": "Aucun « ::: » dans cours.md.",
-   "correction": null
-  },
-  {
-   "lieu": "exercices/04-defi.json#4",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "Indice de forme : la clé est la seule option longue et justifiée (« نسي القسمةَ على 2 …؛ الحجمُ الصحيحُ 240 سم³ ») face à trois options courtes.",
-   "preuve": "Longueur des options : a ≫ b, c, d.",
-   "correction": null
-  },
-  {
-   "lieu": "cours.md § 🗺️ بترون الموشور والأسطوانة (figure)",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "Dans la figure du patron du cylindre, le disque inférieur (centre y=203, r=27, haut à y=176) est détaché du rectangle (bas à y=132) : un patron doit être connexe. Par ailleurs, dans la figure du prisme, l'arête cachée (110,133)–(150,58) est tracée en trait plein alors que le sommet (110,133) est caché.",
-   "preuve": "203 − 27 = 176 ≠ 62 + 70 = 132 ; (110,133) intérieur au triangle avant (bords à x≈72 et x≈126,5 pour y=133).",
-   "correction": null
-  },
-  {
-   "lieu": "cours.md / exercices (terminologie)",
-   "gravite": "P3",
-   "categorie": "style",
-   "constat": "« متطابقة » pour des bases superposables ; les manuels tunisiens disent plutôt « متقايسة ». Correct, simple écart de terminologie.",
-   "preuve": "—",
-   "correction": null
-  }
- ],
- "verdict": "Toutes les clés sont justes (41/41) ; à corriger : la confusion دائرة/قرص (quiz#3, quiz#4, cours, résumé), une explication fausse sur le second réservoir (06#6) et deux fautes de tashkeel."
+  ],
+  "verdict": "Toutes les clés sont justes (41/41) ; à corriger : la confusion دائرة/قرص (quiz#3, quiz#4, cours, résumé), une explication fausse sur le second réservoir (06#6) et deux fautes de tashkeel."
 }
