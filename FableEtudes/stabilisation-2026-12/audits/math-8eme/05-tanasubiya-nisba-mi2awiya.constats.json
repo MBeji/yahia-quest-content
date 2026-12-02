@@ -1,0 +1,52 @@
+{
+  "matiere": "math-8eme",
+  "chapitre": "05-tanasubiya-nisba-mi2awiya",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tableau k = 4, quatrième proportionnelle (15 × 8) ÷ 6 = 20, 15 % de 240 = 36, 90 × 0,8 = 72, 500 × 1,1 = 550, 72 ÷ 0,8 = 90, variation 80 → 100 = 25 %, échelle 7 × 50000 cm = 3,5 km, 120 ÷ 1,5 = 80 km/h : tous re-dérivés, justes ; pièges correctement diagnostiqués",
+    "teste_donc_enseigne": "ok — toutes les notions testées (k, quatrième proportionnelle, pourcentage, coefficient multiplicateur et sens inverse, taux de variation, échelle, vitesse moyenne et conversions min → h, distance = v × t) sont enseignées ; la vitesse moyenne sur deux étapes (06-defi-elite#5) découle directement de la définition distance totale ÷ temps total",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (aucune fiche math dans content/programmes-officiels/programme/8eme-base/)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute d'accord du تمييز dans l'énoncé (matière non linguistique) : après 500 (centaines), le tamyiz est au génitif singulier — « 500 دينارٍ / 500 دينار », non « 500 دينارًا » (l'énoncé écrit d'ailleurs correctement « 400 دينار » juste après).",
+      "preuve": "Règle : مئة/ألف et leurs multiples → تمييز مفرد مجرور (خمسمئة دينارٍ) ; l'accusatif singulier ne vaut que pour 11–99 (ou quand la dizaine est le dernier terme énoncé, ex. 250 = مئتان وخمسون دينارًا). 500 = خمسمئة → دينارٍ.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "انخفض ثمنُ هاتفٍ من 500 دينارًا إلى 400 دينار. ما نسبةُ التخفيض؟",
+        "apres": "انخفض ثمنُ هاتفٍ من 500 دينار إلى 400 دينار. ما نسبةُ التخفيض؟"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Même faute d'accord du تمييز dans l'explication : « 600 دينارًا » au lieu de « 600 دينار ».",
+      "preuve": "600 = ستّمئة → تمييز مفرد مجرور : ستّمئة دينارٍ.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "750 ÷ 1,25 = 600 دينارًا (نتحقّق",
+        "apres": "750 ÷ 1,25 = 600 دينار (نتحقّق"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication décrit le piège « oubli de conversion » par 3 ÷ 50000 = 0,00006, valeur qui ne figure parmi aucune option ; les distracteurs réels (0,06 cm = conversion km → m seulement ; 60 cm = un zéro de trop) ne sont pas nommés. Juste, mais l'élève qui a choisi 0,06 ne retrouve pas son erreur.",
+      "preuve": "3 km = 3000 m → 3000 ÷ 50000 = 0,06 (option a) ; 3 000 000 ÷ 50000 = 60 (option b) ; 3 ÷ 50000 = 0,00006 (absent des options).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأُ الشائع: نسيانُ تحويل الكيلومتر إلى سنتيمتر (3 ÷ 50000 = 0,00006)، أو خطأٌ في عدد الأصفار عند التحويل.",
+        "apres": "الخطأُ الشائع: التحويلُ إلى الأمتار فقط بدل السنتيمترات (3000 ÷ 50000 = 0,06)، أو صفرٌ زائدٌ عند التحويل (3000000 ÷ 50000 = 60)."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 41/41 clés confirmées, cours et explications exacts ; deux fautes d'accord du tamyiz après une centaine (une dans un énoncé) et une explication de piège à réaligner sur les options."
+}

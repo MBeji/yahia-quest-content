@@ -1,0 +1,83 @@
+{
+  "matiere": "math-8eme",
+  "chapitre": "09-zawaya-mustaqimat-mutawaziya",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "règles et exemples justes (opposés par le sommet, 180° − 110° = 70°, alternes-internes / correspondants égaux, co-internes 180° − 65° = 115°, réciproques, 180° − 115° = 65°, (n − 2)×180°, 720° ÷ 6 = 120°, piège 5×180° = 900°) ; deux réserves : la définition de « متكاملتان » restreinte aux angles adjacents (contredite par l'usage du cours pour les co-internes) et une étiquette α mal placée dans la figure 2",
+    "teste_donc_enseigne": "ok pour les questions ; l'explication de 06-defi-elite#4 s'appuie d'abord sur « somme des angles extérieurs = 360° », jamais enseignée (P2)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (aucune fiche math dans content/programmes-officiels/programme/8eme-base/)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ➕ زاويتان متكاملتان وزاويتان متتامّتان",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La définition présente deux angles supplémentaires comme « متجاورتان على استقامة واحدة » : c'est un cas particulier, pas la définition (deux angles sont متكاملتان dès que leur somme vaut 180°). Le cours lui-même qualifie ensuite de « متكاملتان » les angles co-internes, qui ne sont pas adjacents : l'élève reçoit une définition que le chapitre contredit. Le résumé reprend la restriction. Doute P0/P1 : la règle numérique (somme 180°) reste juste, d'où P1.",
+      "preuve": "Définition : deux angles sont supplémentaires si la somme de leurs mesures est 180°, adjacents ou non. Contre-exemple dans le cours même : tableau « المتحالفتان داخليًّا | متكاملتان (مجموعهما 180°) », figure 2 (α en haut, 180° − α en bas : non adjacents).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **زاويتان متكاملتان** (متجاورتان على استقامة واحدة): مجموعهما 180°.",
+          "apres": "- **زاويتان متكاملتان**: مجموعهما 180° (مثل زاويتَين متجاورتَين على استقامة واحدة، لكنّ التجاورَ ليس شرطًا)."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **المتكاملتان:** مجموعهما 180° (على استقامة واحدة)؛ **المتتامّتان:** مجموعهما 90°.",
+          "apres": "- **المتكاملتان:** مجموعهما 180° (متجاورتين على استقامة واحدة أو لا)؛ **المتتامّتان:** مجموعهما 90°."
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § 📐 الزوايا والتوازي (الخاصيات)",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Figure 2 : la seconde étiquette α (angle alterne-interne en bas) est placée de l'autre côté de la sécante, dans la zone de l'angle co-interne 180° − α, séparée de son propre arc vert ; la figure attribue visuellement α et 180° − α au même angle.",
+      "preuve": "Sécante (202,32)–(98,141) ; elle coupe (d') en (118,04 ; 120). L'arc vert du bas va de (140,120) à (133,08 ; 103,98) : angle entre la demi-droite droite de (d') et la sécante montante (direction 0° → 46,4°), à DROITE de la sécante. L'étiquette α est en (129,88 ; 86,02) : vue de (118,04 ; 120), direction ≈ 71°, au-delà de 46,4° ; à y = 81,5 la sécante passe en x ≈ 154,8, donc l'étiquette est ≈ 25 px à GAUCHE de la sécante, dans le secteur 46,4° → 180° où se trouvent l'arc orange et l'étiquette « 180°−α ». Position corrigée (152 ; 110) : direction ≈ 23° (bissectrice du secteur 0°–46,4°), au-dessus de (d') (y < 120), à droite de la sécante (x = 131,9 à y = 105,5).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<text x=\"129.88\" y=\"86.02\" text-anchor=\"middle\" fill=\"#0f6e56\" font-size=\"13\">α</text>",
+        "apres": "<text x=\"152\" y=\"110\" text-anchor=\"middle\" fill=\"#0f6e56\" font-size=\"13\">α</text>"
+      }
+    },
+    {
+      "lieu": "cours.md § 📐 الزوايا والتوازي (الخاصيات)",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« تُرسمان على شكل حرفَي Z » : duel erroné (« deux lettres Z ») ; les deux angles alternes forment UN Z — « على شكل حرف Z », comme « حرف U/C » juste après.",
+      "preuve": "Accord : le Z est une seule lettre ; « حرفَي » (duel en construct) ne se justifie pas.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "المتبادلتان تُرسمان على شكل حرفَي **Z** (متساويتان)",
+        "apres": "المتبادلتان تُرسمان على شكل حرف **Z** (متساويتان)"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Clé juste (12), mais l'explication mène d'abord par « مجموع الزوايا الخارجية 360° », notion absente du cours ; la méthode enseignée (formule de l'angle du polygone régulier) n'apparaît qu'en parenthèse.",
+      "preuve": "((n − 2)×180) ÷ n = 150 ⇔ 180n − 360 = 150n ⇔ n = 12 ; vérif. (10×180) ÷ 12 = 150. Le cours (§ ⬡) ne parle jamais d'angles extérieurs d'un polygone.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "كلّ زاوية خارجية = 180° − 150° = 30°، ومجموع الزوايا الخارجية 360°، فعدد الأضلاع = 360° ÷ 30° = 12 ✓ (أو حلّ (n − 2)×180° ÷ n = 150 يعطي n = 12).",
+        "apres": "الزاوية الواحدة = (n − 2)×180° ÷ n = 150°، أي 180n − 360 = 150n، فـ 30n = 360 و n = 12 ✓ (نتحقّق: (12 − 2)×180° ÷ 12 = 1800° ÷ 12 = 150°)."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication cite le piège « 540° au lieu de 360° », qui ne correspond à aucune option (il donnerait 270°), et ne nomme pas les distracteurs réels 80°, 100°, 180°.",
+      "preuve": "540 − 270 = 270 ∉ {80, 180, 90, 100}.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو 540° بدل 360°.",
+        "apres": "أو تكرارُ إحدى الزوايا المعطاة (80° أو 100°) دون حساب."
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41) et explications exactes ; le cours doit corriger la définition restrictive des angles supplémentaires, une étiquette α mal placée dans sa figure des alternes-internes et un duel fautif."
+}

@@ -1,0 +1,64 @@
+{
+ "matiere": "math-7eme",
+ "chapitre": "06-equations",
+ "questions_auditees": 41,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — tous les exemples re-dérivés (3x−2=10, 5x+1=21, 3x+5=20, 4x−6=10, −2x+3=11, 6x=42, 3x+2=11, x+(x−2)=18) sont justes ; figure du balancier juste",
+  "teste_donc_enseigne": "ok, sauf la règle des signes de la division (diviser par un négatif) seulement montrée par un exemple, jamais énoncée — voir constat P2",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "sans fiche (pas de programme/7eme-base/math*.md)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/04-defi.json#5",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'explication attribue le distracteur 24 à « l'oubli de doubler x », ce qui est faux : 24 est la valeur de 3x (oubli de la division finale).",
+   "preuve": "Oublier de doubler x revient à prendre l'après-midi = x + 3 : x + (x + 3) = 27 → 2x = 24 → x = 12, pas 24. Le 24 provient de 3x + 3 = 27 → 3x = 24 sans diviser par 3. Clé (8) correcte ; seul le diagnostic de piège est faux et enseigne un calcul erroné.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "أو نسيانُ مضاعفة x يعطي 24",
+    "apres": "أو نسيانُ القسمة النهائية يعطي 24 (وهو قيمة 3x لا x)"
+   }
+  },
+  {
+   "lieu": "cours.md § 📐 وضعُ مسألةٍ في معادلة وحلّها",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Accord fautif : « إضافيّة » (féminin) qualifie « دينار » (masculin) ; avec le chiffre 2 on attend le duel.",
+   "preuve": "دينار مذكّر ؛ الصفة تتبع الموصوف : « دينارَين إضافيَّين ».",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "ودفع 2 دينارٍ إضافيّة ثمنَ علبة أقلام",
+    "apres": "ودفع دينارَين إضافيَّين ثمنَ علبة أقلام"
+   }
+  },
+  {
+   "lieu": "cours.md § 🔮 حالاتٌ خاصّة: معاملٌ سالب، أو حدٌّ عدديّ معدوم",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Trois questions (02-boss#4, 03-revision#6, 05-entrainement#5) divisent par un négatif ; le cours le montre sur un exemple mais n'énonce pas la règle des signes du quotient (le ch. 03 n'enseigne que celle du produit).",
+   "preuve": "cours.md : « x = 8 ÷ (−2) = −4 » sans règle ; 03-entiers-decimaux-relatifs/cours.md ne traite que « ضربُ الأعداد النسبية ».",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "نقسم على عددٍ سالب فيصبح الحلُّ سالبًا أحيانًا. القاعدةُ نفسُها تبقى صحيحة.",
+    "apres": "نقسم على عددٍ سالب. قاعدةُ الإشارات في القسمة هي نفسُها في الضرب: عددان من الإشارة نفسها ← ناتجٌ موجب، وعددان من إشارتَين مختلفتَين ← ناتجٌ سالب. القاعدةُ نفسُها في الحلّ تبقى صحيحة."
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#6",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "L'explication désigne les distracteurs par leur lettre « (a) … (b) … (d) » ; les options sont mélangées à l'affichage (lettres justes mais invisibles pour l'élève).",
+   "preuve": "Les options étant mélangées (shuffleOptions), « الخيارُ (a) » ne désigne rien pour l'élève.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الخيارُ (a) ينسى ضربَ ثمن الكتاب في 3، و(b) يخطئ في الإشارة (الإنفاقُ طرحٌ لا جمع)، و(d) يضرب",
+    "apres": "المعادلةُ x − 12 = 5 تنسى ضربَ ثمن الكتاب في 3، وx + 36 = 5 تخطئ في الإشارة (الإنفاقُ طرحٌ لا جمع)، و3x − 12 = 5 تضرب"
+   }
+  }
+ ],
+ "verdict": "Clés toutes justes (41/41) et cours exact ; un diagnostic de piège faux dans une explication (04-defi#5) et une faute d'accord dans le cours à corriger."
+}
