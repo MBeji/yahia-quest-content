@@ -278,8 +278,8 @@ Une phrase a donc un type et des formes en même temps. Comment la décrire sans
 :::
 
 ::: piege Erreur fréquente
-« _N'as-tu jamais lu ce livre ?_ est à la forme interrogative. » ✗ L'interrogation est un
-**type**, pas une forme. ✓ La phrase est de **type interrogatif** et de **forme négative**.
+« _N'as-tu jamais lu ce livre ?_ est une phrase interrogative, un point c'est tout. » ✗ On a
+donné le **type** et oublié la **forme**. ✓ La phrase est de **type interrogatif** et de **forme négative** (_ne… jamais_).
 :::
 
 ::: methode

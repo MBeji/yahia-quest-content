@@ -1,0 +1,123 @@
+{
+  "matiere": "sciences-vie-terre",
+  "chapitre": "05-barakin",
+  "questions_auditees": 44,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un point inexact : « الكُتل الصخرية (القنابل البركانية) » assimile blocs et bombes (cf. constat) ; le reste (structure, magma/lave, viscosité ↔ type d'éruption, Kilauea / Saint Helens 1980, ceinture de feu) est juste",
+    "teste_donc_enseigne": "une lacune : les signes précurseurs d'une éruption (essaims de petits séismes, gonflement, dégazage), testés en 06-defi-concours#4, ne sont pas enseignés ; 06#3 (ride / subduction) se résout sur l'énoncé",
+    "clarte_pour_l_age": "ok, mais seule la section « أنواع الثورات » suit le patron (ancrage, exemple, piège, vérifie) ; les six autres sont des listes sans exemple ni vérifie (P2)",
+    "fidelite_fiche": "chapitre hors programme (fiche 9eme-base svt.md : aucun محور de géologie) — déjà déclaré dans chapter.json (domain « خارج البرنامج الرسمي ») ; pas de constat ajouté"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question porte sur les signes précurseurs d'une éruption (micro-séismes, gonflement de l'édifice, hausse des émissions de gaz) ; cours.md n'en dit rien (ni surveillance volcanique, ni précurseurs).",
+      "preuve": "Recherche dans cours.md / resume.md : aucune occurrence de « انتفاخ », « مؤشّر », « رصد », « وشيك ». La clé (remontée du magma, éruption imminente) est juste.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **الفوائد**: خصوبة التربة البركانية، الطاقة الحرارية الأرضية (الجيوحرارية)، والثروات المعدنية، إضافةً إلى ينابيع المياه الساخنة.",
+        "apres": "- **الفوائد**: خصوبة التربة البركانية، الطاقة الحرارية الأرضية (الجيوحرارية)، والثروات المعدنية، إضافةً إلى ينابيع المياه الساخنة.\n- **الرصد والوقاية**: صعود الصهارة نحو السطح يُنذر بنفسه: تتزايد الزلازل الصغيرة، وينتفخ سطح البركان، ويرتفع انبعاث الغازات. واجتماع هذه المؤشّرات يدلّ على ثوران وشيك، فتُخلى المناطق المهدَّدة."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § المقذوفات البركانية",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours (et l'explication de 02-tamrin#3) pose « الكُتل الصخرية (القنابل البركانية) » comme synonymes. Or bombe ≠ bloc : la bombe est un lambeau de lave projeté fondu qui se fige en vol ; le bloc est un fragment de roche déjà solide arraché à l'édifice. Le chapitre lui-même les traite comme distincts (02-tamrin#6 les oppose en deux options). Doute P0/P1 : imprécision de définition, sans clé fausse.",
+      "preuve": "Classification standard des pyroclastes : cendres (< 2 mm), lapilli (2–64 mm), bombes et blocs (> 64 mm), distingués par l'état — fondu (bombe) ou solide (bloc) — au moment de l'éjection.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **موادّ صلبة**: الرماد البركاني، الحصى، والكُتل الصخرية (القنابل البركانية).",
+          "apres": "- **موادّ صلبة**: الرماد البركاني، الحصى، والكُتل الصخرية، والقنابل البركانية (قطع من اللابة تُقذف منصهرة فتتصلّب في الهواء)."
+        },
+        {
+          "champ": "exercices/02-tamrin.json#3 explanation",
+          "avant": "الرماد البركاني والكُتل الصخرية (القنابل البركانية) هي موادّ صلبة مقذوفة.",
+          "apres": "الرماد البركاني والكُتل الصخرية والقنابل البركانية موادّ صلبة مقذوفة."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord du verbe : le verbe qui précède un sujet coordonné s'accorde avec le premier élément ; « الرماد » est masculin ⇒ « يُعدّ ».",
+      "preuve": "يُعدّ الرمادُ والغازاتُ… (فعل متقدّم على فاعل معطوف يطابق الأوّل).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "لماذا تُعدّ الرماد والغازات البركانية خطرًا واسع النطاق؟",
+        "apres": "لماذا يُعدّ الرماد والغازات البركانية خطرًا واسع النطاق؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Dans l'explication, « لأنّ الموقع وكمّية الغازات تختلف » : sujet coordonné de deux termes placé avant le verbe ⇒ le verbe se met au duel (masculin, le premier terme l'étant).",
+      "preuve": "المبتدأ المعطوف المتقدّم (الموقع وكمّية الغازات) يطابقه الفعل بعده في العدد: يختلفان.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لأنّ الموقع وكمّية الغازات تختلف",
+        "apres": "لأنّ الموقع وكمّية الغازات يختلفان"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« المقذوفات البركانية الثلاثة » vise les trois catégories (liquide, gaz, solide) ; le distracteur « رماد + كُتل صخرية + قنابل بركانية » est aussi un trio de projections réelles. Le cours (« ثلاثة أصناف ») tranche, mais « الأصناف » dans l'énoncé lèverait toute hésitation.",
+      "preuve": "cours.md : « يقذف البركان أثناء ثورانه ثلاثة أصناف من الموادّ ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أيّ المجموعات التالية تمثّل المقذوفات البركانية الثلاثة؟",
+        "apres": "أيّ المجموعات التالية تمثّل الأصناف الثلاثة للمقذوفات البركانية؟"
+      }
+    },
+    {
+      "lieu": "cours.md § أنواع الثورات (الانبثاقات) البركانية",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« صهارة لزجة (كثيفة) » (cours, quiz#4) : la glose « كثيفة » peut se lire « dense », or c'est la viscosité, pas la densité, qui commande le type d'éruption.",
+      "preuve": "Viscosité (résistance à l'écoulement) et masse volumique sont deux grandeurs distinctes.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "صهارة **لزجة (كثيفة)** غنيّة بالغازات",
+        "apres": "صهارة **لزجة (عسيرة السيلان)** غنيّة بالغازات"
+      }
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Six sections sur sept (ما هو البركان، البنية، الصهارة واللابة، المقذوفات، التوزّع، المخاطر والفوائد) sont des listes : ni ancrage, ni exemple résolu, ni « vérifie » ; seule la section des types d'éruption suit le patron de notion.",
+      "preuve": "Lecture de cours.md : un seul ::: exemple, un seul ::: verifie, un seul ::: piege dans tout le fichier.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(structure des sections)",
+        "apres": "(réécriture au patron par content-cours)"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Explications de 06-defi-concours portant des notes d'auteur visibles (« (تمرين تحليل مؤشّرات.) » #4, « (تمرين «صيد الخطأ».) » #6) et un « ✓ » collé devant « الخطأ الشائع » (#1 à #5).",
+      "preuve": "Lecture des champs explanation.",
+      "correction": {
+        "champ": "explanation",
+        "avant": " (تمرين تحليل مؤشّرات.)",
+        "apres": ""
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (44/44) ; une notion testée non enseignée, une confusion bloc/bombe dans le cours, deux fautes d'accord ; cours peu développé hors la section des éruptions."
+}

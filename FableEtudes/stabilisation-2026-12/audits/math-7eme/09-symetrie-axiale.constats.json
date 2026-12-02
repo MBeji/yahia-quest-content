@@ -1,0 +1,95 @@
+{
+ "matiere": "math-7eme",
+ "chapitre": "09-symetrie-axiale",
+ "questions_auditees": 41,
+ "desaccords": 1,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — définitions, propriétés conservées, tableau des axes et exemples justes ; figures re-dérivées (M/M′ à 85 px de part et d'autre de x=155 avec angle droit ; diagonales du carré passant par le centre (60,65) ; axes du rectangle et du triangle isocèle justes)",
+  "teste_donc_enseigne": "ok, sauf « seuls les diamètres sont axes du cercle » (06-defi-elite#3) non énoncé explicitement — P2",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "sans fiche (pas de programme/7eme-base/math*.md)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/04-defi.json#6",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Énoncé contradictoire : un axe qui passe par les milieux des deux grands côtés leur est perpendiculaire, il ne peut pas leur être parallèle. Lu littéralement, cet axe coupe chaque grand côté en son milieu (distance 0, absente des options). L'explication parle d'ailleurs d'un axe qui passe « par le milieu de la largeur », c'est-à-dire par les milieux des petits côtés.",
+   "preuve": "Rectangle de longueur L et de largeur 6 : l'axe parallèle aux grands côtés est la droite qui passe par les milieux des deux PETITS côtés (largeurs), à 6 ÷ 2 = 3 cm de chaque grand côté → clé 3 cm juste pour l'énoncé voulu. L'axe qui passe par les milieux des GRANDS côtés est la médiatrice de ces côtés, il leur est perpendiculaire et les coupe : distance 0. L'énoncé actuel n'a aucune réponse défendable.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "أحدُ محوري تناظره يمرّ بمنتصفَي الضلعين الكبيرين، موازيًا لهما.",
+    "apres": "أحدُ محوري تناظره يمرّ بمنتصفَي الضلعين الصغيرين، موازيًا للضلعين الكبيرين."
+   },
+   "suite": "corrigé"
+  },
+  {
+   "lieu": "cours.md § 📐 محاورُ تناظر الأشكال الاعتيادية",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Le tableau donne « triangle isocèle : 1 axe » sans exclure le triangle équilatéral, qui est un isocèle particulier à 3 axes. Du coup 01-pratique#6 (option « ثلاثة » présente) et 02-boss#5 (« quelle affirmation est fausse ? », dont l'option c « للمثلّث متساوي الساقين محورُ تناظرٍ واحد » devient fausse pour un équilatéral) ont une seconde lecture. Doute : l'usage scolaire courant sous-entend « non équilatéral », d'où P1 et non P0.",
+   "preuve": "Le triangle équilatéral a ses trois côtés égaux, donc deux côtés égaux : il est isocèle, et il a 3 axes (les trois médiatrices). « Tout triangle isocèle a exactement 1 axe » est donc faux dans le cas général.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "| المثلّث متساوي الساقين | 1                  | الموسّطُ العموديّ للقاعدة (يمرّ برأس المثلّث المقابل لها)     |",
+     "apres": "| المثلّث متساوي الساقين (غير المتساوي الأضلاع) | 1                  | الموسّطُ العموديّ للقاعدة (يمرّ برأس المثلّث المقابل لها)؛ أمّا المثلّثُ المتساوي الأضلاع فله 3 محاور     |"
+    },
+    {
+     "champ": "exercices/01-pratique.json#6 prompt",
+     "avant": "كم محورَ تناظرٍ للمثلّث متساوي الساقين؟",
+     "apres": "كم محورَ تناظرٍ للمثلّث متساوي الساقين غيرِ المتساوي الأضلاع؟"
+    },
+    {
+     "champ": "exercices/02-boss.json#5 options.c.text",
+     "avant": "للمثلّث متساوي الساقين محورُ تناظرٍ واحد",
+     "apres": "للمثلّث متساوي الساقين غيرِ المتساوي الأضلاع محورُ تناظرٍ واحد"
+    }
+   ],
+   "suite": "corrigé (cours, 01-pratique#6, 02-boss#5 option c ; résumé aligné)"
+  },
+  {
+   "lieu": "cours.md § 📐 محاورُ تناظر الأشكال الاعتيادية",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "06-defi-elite#3 teste « tous les axes du cercle passent par O / une corde non diamétrale n'est pas un axe » ; le cours dit seulement que chaque diamètre est un axe, sans dire qu'il n'y en a pas d'autres.",
+   "preuve": "Ligne du tableau : « كلُّ قُطرٍ من أقطارها محورُ تناظرٍ لها », sans aucune phrase sur l'exclusivité.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "| الدائرة                | عددٌ لا نهائيّ     | كلُّ قُطرٍ من أقطارها محورُ تناظرٍ لها                        |",
+    "apres": "| الدائرة                | عددٌ لا نهائيّ     | كلُّ قُطرٍ من أقطارها محورُ تناظرٍ لها، ولا محورَ غيرُ الأقطار (كلُّها تمرّ بالمركز) |"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#5 ; exercices/06-defi-elite.json#3",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "Les explications désignent les options par leur lettre (« (b) », « (a, c, d) », « (d) », « (a, b, c) ») alors que les options sont mélangées à l'affichage.",
+   "preuve": "Les options sont mélangées (shuffleOptions) : la lettre ne désigne rien pour l'élève.",
+   "correction": [
+    {
+     "champ": "exercices/02-boss.json#5 explanation",
+     "avant": "العبارةُ الخاطئة هي (b): ",
+     "apres": "العبارةُ الخاطئة هي «قُطرا المستطيل محورا تناظرٍ له»: "
+    },
+    {
+     "champ": "exercices/02-boss.json#5 explanation",
+     "avant": "العباراتُ الأخرى (a, c, d) صحيحةٌ جميعًا.",
+     "apres": "العباراتُ الثلاث الأخرى صحيحةٌ جميعًا."
+    },
+    {
+     "champ": "exercices/06-defi-elite.json#3 explanation",
+     "avant": "العبارةُ الخاطئة هي (d): ",
+     "apres": "العبارةُ الخاطئة هي «وترٌ لا يمرّ بالمركز O يمكن أن يكون محورَ تناظرٍ لها»: "
+    },
+    {
+     "champ": "exercices/06-defi-elite.json#3 explanation",
+     "avant": "العباراتُ الأخرى (a, b, c) صحيحةٌ جميعًا:",
+     "apres": "العباراتُ الثلاث الأخرى صحيحةٌ جميعًا:"
+    }
+   ]
+  }
+ ],
+ "verdict": "Clés justes et cours exact ; un énoncé contradictoire (04-defi#6) et l'exception du triangle équilatéral à préciser."
+}

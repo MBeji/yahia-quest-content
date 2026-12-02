@@ -468,6 +468,10 @@ phrase simple, _trop… pour_ annonce un résultat **empêché** — _« Il est 
 **pour** sortir »_ : il ne sort pas.
 :::
 
+> 💡 Voisine de la conséquence, la **corrélation** fait évoluer deux faits ensemble :
+> _plus… plus_, _moins… moins_, _plus… moins_, _moins… plus_ — _« **Plus** on court, **plus** on
+> se fatigue. »_ Le sens dépend du couple choisi : _« **Plus** on court, **moins** on a froid. »_
+
 ::: verifie
 _« Elle a tellement travaillé qu'elle a obtenu la meilleure note »_ — pure ou intense ?
 
