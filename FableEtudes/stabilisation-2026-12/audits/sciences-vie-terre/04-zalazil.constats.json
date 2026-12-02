@@ -1,0 +1,64 @@
+{
+ "matiere": "sciences-vie-terre",
+ "chapitre": "04-zalazil",
+ "questions_auditees": 44,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — exemples re-dérivés : d/4 − d/8 = 20 ⇒ d = 160 km ; vérifie 10 s ⇒ 80 km ; 160/8 = 20 s, 160/3 ≈ 53,3 s ⇒ ≈ 33 s ; tous justes",
+  "teste_donc_enseigne": "une lacune : le caractère logarithmique (×10 par unité) du barème de Richter, testé en 06-defi-concours#4, n'est pas enseigné",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "chapitre hors programme (fiche 9eme-base svt.md : aucun محور de géologie) — déjà déclaré dans chapter.json (domain « خارج البرنامج الرسمي ») et arbitré ; pas de constat ajouté"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/06-defi-concours.json#4",
+   "gravite": "P1",
+   "categorie": "non-enseigne",
+   "constat": "La question teste que le barème de Richter est logarithmique (×10 d'amplitude par unité) ; cours.md ne dit de Richter que « عدديّ » et « انطلاقًا من تسجيلات المرصاد ». La clé (10 مرّات) est juste mais non déductible du cours.",
+   "preuve": "Recherche dans cours.md et resume.md : aucune occurrence de « لوغاريتم », « 10 مرّات », « عشر ». Fait vérifié : magnitude locale de Richter ML = log10(A) + correction ⇒ +1 unité = amplitude ×10.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "مهما تعدّدت أماكن القياس، ويُقاس بسلّم **ريشتر** انطلاقًا من تسجيلات المرصاد.",
+    "apres": "مهما تعدّدت أماكن القياس، ويُقاس بسلّم **ريشتر** انطلاقًا من تسجيلات المرصاد. وسلّم ريشتر **لوغاريتميّ**: كلّ زيادة بدرجة واحدة في المقدار تعني سعة اهتزاز مسجَّلة **أكبر بعشر مرّات**."
+   }
+  },
+  {
+   "lieu": "cours.md § ما هو الزلزال؟",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Faute d'accord dans le ::: verifie : « قِصَر » est masculin, le verbe doit l'être (« يعني »), et c'est le sujet (مرفوع).",
+   "preuve": "قِصَر مصدر مذكّر ⇒ هل يعني قِصَرُ المدّة… ; « تعني » suppose un sujet féminin.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "هل تعني قصر المدّة أنّ طاقته كانت ضعيفة؟",
+    "apres": "هل يعني قِصَر المدّة أنّ طاقته كانت ضعيفة؟"
+   }
+  },
+  {
+   "lieu": "exercices/01-tamrin.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Dans l'explication, « لأنّ هذا في العمق وذاك على السطح » : le démonstratif proche « هذا » renvoie naturellement au dernier nommé (المركز السطحي), ce qui fait dire l'inverse du fait. Lecture hésitante.",
+   "preuve": "Phrase précédente : « وليست في نفس مكان المركز السطحي » — dernier référent = المركز السطحي.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "لأنّ هذا في العمق وذاك على السطح.",
+    "apres": "لأنّ البؤرة في العمق والمركز السطحي على السطح."
+   }
+  },
+  {
+   "lieu": "exercices/06-defi-concours.json#5",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "Explications de 06-defi-concours portant des notes d'auteur visibles par l'élève (« (تمرين تحليل وضعية.) » en #5, « (تمرين «صيد الخطأ».) » en #6) et un « ✓ » collé devant « الخطأ الشائع » (#2 à #5).",
+   "preuve": "Lecture des champs explanation.",
+   "correction": {
+    "champ": "explanation",
+    "avant": " (تمرين تحليل وضعية.)",
+    "apres": ""
+   }
+  }
+ ],
+ "verdict": "Clés toutes justes (44/44), cours exact ; une notion testée non enseignée (Richter logarithmique) et une faute d'accord dans le cours."
+}
