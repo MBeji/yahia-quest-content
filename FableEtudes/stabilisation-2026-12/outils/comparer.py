@@ -7,10 +7,10 @@ Lit   : audits/<matiere>/<chapitre>.reponses.json  — {"<fichier>#<n>": répons
 Écrit : audits/<matiere>/<chapitre>.comparaison.json et affiche les désaccords avec clé + explication."""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from aveugle import items
+from aveugle import items, SUF
 def norm(s): return ' '.join(str(s).lower().replace('ـ', '').split())
 def main(subject, chapter):
-    rp = f"{HERE}/../audits/{subject}/{chapter}.reponses.json"
+    rp = f"{HERE}/../audits/{subject}/{chapter}{SUF}.reponses.json"
     rep = json.load(open(rp)); res = []; n = ok = 0
     for rel, i, d, q in items(subject, chapter):
         qid = f"{rel}#{i}"; t = q.get('type', 'qcm'); t = 'qcm' if t == 'mcq' else t; n += 1
@@ -32,6 +32,6 @@ def main(subject, chapter):
             print('énoncé :', q['prompt'][:600]); 
             for o in q.get('options', []): print('  ', o['id'], o['text'][:200])
             print('explication :', q.get('explanation', '')[:900])
-    json.dump(res, open(f"{HERE}/../audits/{subject}/{chapter}.comparaison.json", 'w'), ensure_ascii=False, indent=1)
+    json.dump(res, open(f"{HERE}/../audits/{subject}/{chapter}{SUF}.comparaison.json", 'w'), ensure_ascii=False, indent=1)
     print(f"\n{subject}/{chapter} : {ok}/{n} accords, {n - ok} désaccords")
 if __name__ == '__main__': main(sys.argv[1], sys.argv[2])

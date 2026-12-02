@@ -5,10 +5,15 @@ Les options des questions `ordering` et la colonne droite des `matching` sont m�
 Usage (racine du dépôt) : python3 -I .../aveugle.py <matiere> <chapitre> [<chapitre>…]
 Sortie : FableEtudes/stabilisation-2026-12/travail/<matiere>/<chapitre>.aveugle.json"""
 import json, glob, os, random, sys
+SUF = ('.p' + os.environ['PART'].split('/')[0]) if os.environ.get('PART') else ''
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 def items(subject, chapter):
     base = f"{ROOT}/content/{subject}/{chapter}"
     files = [f"{base}/quiz.json"] + sorted(glob.glob(f"{base}/exercices/*.json"))
+    files = [f for f in files if os.path.exists(f)]
+    part = os.environ.get('PART')  # « k/n » : k-ième tranche contiguë des fichiers (gros chapitres)
+    if part:
+        k, n = map(int, part.split('/')); size = -(-len(files) // n); files = files[(k - 1) * size:k * size]
     for f in files:
         if not os.path.exists(f): continue
         rel = os.path.relpath(f, base); d = json.load(open(f))
@@ -35,5 +40,5 @@ if __name__ == '__main__':
     for c in sys.argv[2:]:
         os.makedirs(f"{HERE}/../travail/{s}", exist_ok=True)
         b = blind(s, c)
-        json.dump(b, open(f"{HERE}/../travail/{s}/{c}.aveugle.json", 'w'), ensure_ascii=False, indent=1)
+        json.dump(b, open(f"{HERE}/../travail/{s}/{c}{SUF}.aveugle.json", 'w'), ensure_ascii=False, indent=1)
         print(f"{s}/{c}: {len(b)} questions")
