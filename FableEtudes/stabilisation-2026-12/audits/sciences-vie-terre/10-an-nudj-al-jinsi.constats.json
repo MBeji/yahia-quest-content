@@ -1,0 +1,64 @@
+{
+ "matiere": "sciences-vie-terre",
+ "chapitre": "10-an-nudj-al-jinsi",
+ "questions_auditees": 50,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — re-dérivé : accroissements annuels (filles +6,+8,+5,+5,+2,+1,+1,0 ; garçons +5,+5,+7,+10,+5,+3,+3,+1), pics 11-12 et 13-14, bilans 39 et 28 cm, 12 × 35 = 420, 150/65 ≈ 2,3 ; classement primaire/secondaire et anatomie conformes au manuel. Un chiffre à revérifier sur le manuel : « أكثر من مليونين في المليلتر » (cf. P2)",
+  "teste_donc_enseigne": "ok pour les 46 questions propres au chapitre ; 07-examen-2021 #1-#3 (respiration cellulaire, sang oxygéné, petite circulation) relèvent des chapitres 07-ad-dawaran et 08-at-tanaffus, antérieurs dans l'ordre de la matière — placement conforme à la règle « une mission par exercice d'examen »",
+  "clarte_pour_l_age": "ok — patron de notion suivi dans les six sections, registre adapté à 14-15 ans",
+  "fidelite_fiche": "ok — درس 3.1 du manuel 105905P00 (p.151-159), dans le programme ; durée de vie de l'ovule (24 h) conforme à la fiche §6.5"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/07-examen-2021-ex1-qcm-respiration-cellulaire-sang-oxygene-petite-circulation-ovocyte.json#2",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Dans l'explication, « فيحملون » (pluriel masculin humain) pour trois vaisseaux sanguins : un pluriel non humain s'accorde au féminin singulier.",
+   "preuve": "جمع غير العاقل يعامل معاملة المفردة المؤنّثة: الشّريان الرّئويّ والوريدان الأجوفان فتحمل…",
+   "correction": {
+    "champ": "explanation",
+    "avant": "أمّا الشّريان الرّئويّ والوريدان الأجوفان فيحملون دمًا محمّلًا بثنائي أكسيد الكربون.",
+    "apres": "أمّا الشّريان الرّئويّ والوريدان الأجوفان فتحمل دمًا محمّلًا بثنائي أكسيد الكربون."
+   }
+  },
+  {
+   "lieu": "quiz.json#2",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'énoncé ne donne qu'un accroissement par sexe (141→149 ; 153→163) : à partir de ces seules données, on ne peut pas savoir que ce sont les plus grands — le « pic » se lit sur le tableau complet du cours. La clé est juste, mais l'énoncé se lit comme autosuffisant.",
+   "preuve": "Tableau du cours : accroissements filles max +8 (11→12), garçons max +10 (13→14) ; l'énoncé omet les autres années.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "من الجدول: قامة الفتيات 141 صم في 11 سنة و 149 في 12 سنة، وقامة الفتيان 153 في 13 سنة و 163 في 14 سنة. أين تقع قمّة سرعة النّموّ عند كلّ منهما؟",
+    "apres": "في جدول الدّرس، أكبر زيادة سنويّة في القامة: عند الفتيات من 141 صم في 11 سنة إلى 149 في 12 سنة، وعند الفتيان من 153 صم في 13 سنة إلى 163 في 14 سنة. أين تقع قمّة سرعة النّموّ عند كلّ منهما؟"
+   }
+  },
+  {
+   "lieu": "cours.md § الحيوان المنويّ: خليّة لا تحمل إلّا ما يلزم للسّفر",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« أكثر من مليونين في المليلتر » (cours, résumé, quiz#8, 04-defi#1 et #6) : littéralement vrai, mais d'un ordre de grandeur sous les valeurs de référence (seuil OMS ≈ 15 millions/mL, valeurs courantes 20 à 100 millions/mL). Aucune source du dépôt ne permet de vérifier le chiffre du manuel (p.155-157) : possible glissement « 20 millions » → « 2 millions ». À vérifier sur le manuel avant toute correction ; doute, d'où P2.",
+   "preuve": "OMS, Laboratory Manual for the Examination of Human Semen (2010, 2021) : limite inférieure de référence 15-16 × 10⁶/mL. grep du dépôt : la valeur n'apparaît que dans ce chapitre.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "بعدد مرتفع (**أكثر من مليونين في المليلتر**).",
+    "apres": "(à fixer après lecture du manuel p.155-157 ; même valeur dans resume.md, quiz.json#8, exercices/04-defi.json#1 et #6)"
+   }
+  },
+  {
+   "lieu": "quiz.json#9",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Doublons au sein du chapitre : quiz#9 et quiz#10 reprennent mot pour mot deux ::: verifie du cours ; quiz#8 ≈ 04-defi#6 (même fait, même clé) ; quiz#10 ≈ 01-tamrin#5 ≈ 04-defi#5 ; quiz#7 ≈ 04-defi#1-#2 ; 04-defi#4 ≈ 07-examen#4 (« متى ينتهي نضج البويضة » / « يكتمل نضج البويضة »).",
+   "preuve": "Comparaison des énoncés et clés.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "(doublons listés)",
+    "apres": "(réécrire un item de chaque paire, en gardant l'item d'examen officiel 07#4)"
+   }
+  }
+ ],
+ "verdict": "Chapitre solide : clés toutes justes (50/50), cours exact et au patron ; une faute d'accord dans une explication, un chiffre (spermatozoïdes/mL) à confronter au manuel, des doublons."
+}
