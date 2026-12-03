@@ -7,7 +7,7 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Un élève écrit l'exposant i au lieu de Length (ch) - i : `total := total + Valeur_Chiffre (ch[i]) * Puiss (b, i)`, dans la boucle `For i := Length (ch) Downto 1`. Que renvoie Conv_10 ('12', 3) avec ce code ?",
+      "prompt": "Un élève écrit l'exposant i au lieu de Length (ch) - i : total := total + Valeur_Chiffre (ch[i]) * Puiss (b, i), dans la boucle For i := Length (ch) Downto 1. Que renvoie Conv_10 ('12', 3) avec ce code ?",
       "options": [
         {
           "id": "a",
@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Cette boucle de Conv_B2 renvoie 1101 pour n = 11 et b = 2, au lieu de 1011. Elle contient `ch := ch + Convert (n Mod b)`. Par quelle ligne faut-il la remplacer ?",
+      "prompt": "Cette boucle de Conv_B2 renvoie 1101 pour n = 11 et b = 2, au lieu de 1011. Elle contient ch := ch + Convert (n Mod b). Par quelle ligne faut-il la remplacer ?",
       "options": [
         {
           "id": "a",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le premier reste est le chiffre de droite : il faut l'écrire à gauche de ch, puis chaque reste suivant devant les précédents ✓. La ligne avec Convert (n Div b) utilise le quotient au lieu du reste : pour n = 11, elle écrirait 5, puis 2. La ligne `ch := ch + Convert (n Div b)` cumule les deux défauts, quotient et ajout à droite. La ligne `ch := Convert (n Mod b)` écrase ch à chaque tour : il ne reste que le dernier reste, 1.",
+      "explanation": "Le premier reste est le chiffre de droite : il faut l'écrire à gauche de ch, puis chaque reste suivant devant les précédents ✓. La ligne avec Convert (n Div b) utilise le quotient au lieu du reste : pour n = 11, elle écrirait 5, puis 2. La ligne ch := ch + Convert (n Div b) cumule les deux défauts, quotient et ajout à droite. La ligne ch := Convert (n Mod b) écrase ch à chaque tour : il ne reste que le dernier reste, 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans Conv_Oct, un élève écrit `v := v + Valeur_Chiffre (g[j])` au lieu de `v := v * 2 + Valeur_Chiffre (g[j])`. Que renvoie Conv_Oct ('111010') ?",
+      "prompt": "Dans Conv_Oct, un élève écrit v := v + Valeur_Chiffre (g[j]) au lieu de v := v * 2 + Valeur_Chiffre (g[j]). Que renvoie Conv_Oct ('111010') ?",
       "options": [
         {
           "id": "a",
@@ -110,7 +110,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un élève écrit `Valeur_Chiffre := Ord (UpCase (c)) - 55` pour tous les caractères, chiffres compris. Que renvoie Valeur_Chiffre ('7') ?",
+      "prompt": "Un élève écrit Valeur_Chiffre := Ord (UpCase (c)) - 55 pour tous les caractères, chiffres compris. Que renvoie Valeur_Chiffre ('7') ?",
       "options": [
         {
           "id": "a",
@@ -134,7 +134,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un élève écrit la boucle `For i := 1 To r` au lieu de `For i := 1 To r Div 2` dans Renverser. Avec restes = (3, 1, 4, 2) et r = 4, que contient restes après l'appel ?",
+      "prompt": "Un élève écrit la boucle For i := 1 To r au lieu de For i := 1 To r Div 2 dans Renverser. Avec restes = (3, 1, 4, 2) et r = 4, que contient restes après l'appel ?",
       "options": [
         {
           "id": "a",

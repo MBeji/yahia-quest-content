@@ -75,15 +75,15 @@ Quand un mot t'est inconnu, ne bloque pas : utilise les **indices autour**.
 3. Remplace le mot par chaque option et garde celle qui a un **sens logique**.
 
 > ⚔️ Exemple travaillé — démonte le piège
->
+
 > Texte : _« Malgré un budget colossal et des acteurs célèbres, le film s'est révélé un fiasco total : la salle était presque vide et la critique unanimement sévère. Le réalisateur, pourtant chevronné, a manifestement sous-estimé l'attente du public. »_
->
+
 > **Q : Que signifie « fiasco » ici ?**
 > Indices : _« la salle était presque vide »_, _« la critique unanimement sévère »_, et le connecteur _« Malgré »_ qui oppose le gros budget au résultat. Tout pointe vers un **échec retentissant**. → _fiasco_ = un échec total. (Pas « un succès » : ce serait ignorer _presque vide_ et _sévère_.)
->
+
 > **Q : Quel est le point de vue de l'auteur sur ce film ?**
 > Le vocabulaire (_fiasco total, sévère, sous-estimé_) est entièrement négatif : l'auteur juge le film **raté**. ✓
->
+
 > **Q : « Le réalisateur a sous-estimé l'attente du public » est-ce un fait ou une opinion ?**
 > Le mot _manifestement_ et le verbe d'interprétation _sous-estimé_ signalent un **jugement** de l'auteur : c'est une **opinion**, pas un fait vérifiable.
 

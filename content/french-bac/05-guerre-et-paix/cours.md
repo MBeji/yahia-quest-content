@@ -11,12 +11,12 @@ Le centre d'intérêt est celui qui fait le plus écrire, et le point de langue 
 Le manuel enseigne les deux modes de façon **inductive** : aucun tableau de conjugaison n'est imprimé, on observe des textes et on identifie les valeurs. Toute la règle tient dans un seul encadré, placé en vis-à-vis du texte d'entrée. Le voici tel qu'il est imprimé.
 
 > **Repères** — Le choix des modes et des temps nous renseigne sur l'intention de l'auteur et nous aide à saisir le sens et les enjeux du texte.
->
+
 > **Le conditionnel :**
 > • Il présente l'action comme imaginaire ou dépendant d'une condition (exprimée ou non). Ex : – Les pieds dans les glaïeuls, il dort. Souriant comme sourirait un enfant malade… – Et si c'était à refaire, je referais ce chemin.
 > • Il sert aussi à exprimer l'incertitude, la politesse, l'ordre atténué.
 > • Il peut représenter également un futur dans la subordonnée par rapport à une principale au passé.
->
+
 > **Le subjonctif :**
 > • Il présente l'action comme étant envisagée par l'esprit.
 > • Il se rencontre généralement dans les subordonnées complétives après les verbes exprimant le doute, l'attente, la défense, l'ordre ou le sentiment et dans les circonstancielles après des locutions conjonctives variées (jusqu'à ce que, pour que…).

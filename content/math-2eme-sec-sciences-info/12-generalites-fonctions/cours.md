@@ -31,7 +31,7 @@ Muni d'un repère, on peut placer, pour chaque x de E, le point dont l'abscisse 
 > **Définition (encadré officiel).** Le plan est muni d'un repère (O, i⃗, j⃗). Soit f une fonction définie sur un ensemble E. On appelle **représentation graphique** de f, ou **courbe représentative** de f, l'ensemble des points M de coordonnées (x ; f(x)), où x appartient à E.
 
 > **Vocabulaire.** On dit que C a pour **équation y = f(x)**, avec x ∈ E. Autrement dit :
->
+
 > $$ M(x ; y) ∈ C ⟺ (x ∈ E et y = f(x)) $$
 
 Cette équivalence est un test, et c'est le seul dont tu aies besoin pour décider si un point est sur la courbe : on remplace, on calcule, on compare.
@@ -67,7 +67,7 @@ _Exemple détaillé_ : sur la figure ci-dessus, l'image de 1 est 5, et c'est la 
 Le même geste, répété, résout des équations et des inéquations sans le moindre calcul. Il suffit de traduire.
 
 > **À retenir (les quatre traductions).**
->
+
 > - **f(x) = k** : on trace la droite horizontale d'équation y = k ; les solutions sont les **abscisses** des points d'intersection avec C.
 > - **f(x) < k** : les solutions sont les abscisses des points de C situés **strictement au-dessous** de cette droite.
 > - **f(x) = g(x)** : les solutions sont les **abscisses** des points d'intersection de Cf et de Cg.

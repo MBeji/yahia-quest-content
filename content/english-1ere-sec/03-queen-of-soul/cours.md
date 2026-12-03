@@ -9,7 +9,7 @@ You already know how to **build** the three tenses of this level: the present si
 Read this short portrait. The singer is **invented for this lesson**: every fact below belongs to her and to nobody else.
 
 > **The Voice from the Old Town**
->
+
 > Everybody calls her Nour, but her real name is Nour Belhaj Amara. She was born in Bizerte in 1994, and she now lives in Sousse with her husband and their two sons. She is a singer and a songwriter. She sang her first songs with her grandmother, and she recorded her first album, _Long Nights_, in a friend's garage in 2015. Since then she has released three more records and has toured in six countries. She has never given a television interview. "I have already said everything in my songs," she says.
 
 ## 🧭 Choosing the tense in a life story
@@ -56,9 +56,9 @@ To sum up a career you use the **present perfect**, because the career is **not 
 Careful: _Would you like…?_ does **not** ask for an opinion — it asks about a **wish**. Here are the tools in action:
 
 > — **What do you think of** her silence with the press?
->
+
 > — **I believe that** she is right. **In my opinion**, a singer owes us songs, not a private life.
->
+
 > — **I'm afraid I can't agree.** **I'm sure that** publicity is part of her work.
 
 > ⚠️ Two traps. **agree** is a **verb**, never an adjective: _I **agree** with you._ ✓ — "I am agree with you." ✗ · _I **don't agree**._ ✓ — "I am not agree." ✗ (you agree **with** a person and **on** a subject). And _What do you think **of** it?_ asks for a **judgement**, while _think **about**_ usually means to **consider**: _I'm thinking about my future._ Both _What do you think **of** it?_ and _What do you think **about** it?_ are correct; your textbook uses **of**, so use **of**.

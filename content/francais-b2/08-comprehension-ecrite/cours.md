@@ -61,15 +61,15 @@ _« Quelle merveilleuse réforme : trois ans plus tard, les files d'attente n'on
 **Inférer**, c'est déduire ce qui n'est pas écrit — mais **uniquement à partir du texte**, jamais de ta culture générale.
 
 > ⚔️ Exemple travaillé — démonte le piège
->
+
 > Texte : _« On nous vante sans relâche les vertus du télétravail : autonomie, sérénité, fin des transports harassants. Soit. Mais derrière cette belle vitrine, combien de salariés isolés, joignables à toute heure, dont le salon est devenu un bureau qui ne ferme jamais ? La frontière entre vie privée et travail, jadis nette, s'est dissoute comme un sucre dans l'eau. »_
->
+
 > **Q : Quelle est la thèse de l'auteur ?**
 > L'ouverture (« On nous vante ») rapporte l'opinion commune ; le « Mais » qui suit annonce la riposte. La vraie thèse est **critique** : le télétravail efface la frontière vie privée/travail, au détriment du salarié. ✓ (Choisir « le télétravail apporte autonomie et sérénité » serait prendre la voix adverse pour celle de l'auteur — le piège classique.)
->
+
 > **Q : Que signifie « cette belle vitrine » ?**
 > _Vitrine_ = une image flatteuse mais trompeuse ; l'adjectif ironique « belle » et le « derrière » qui suit révèlent une **façade** masquant une réalité moins reluisante. (Pas « un magasin » : le sens est ici **figuré**.)
->
+
 > **Q : « s'est dissoute comme un sucre dans l'eau » — quel est l'effet de cette image ?**
 > La comparaison souligne une disparition **progressive et irréversible** de la frontière : elle rend l'idée concrète et frappante. ✓
 

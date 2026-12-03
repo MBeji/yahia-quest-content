@@ -53,7 +53,7 @@ _Exemple détaillé (un cas déguisé)_ : la suite uₙ = √(7ⁿ) semble étra
 Appliquer la règle mille fois pour obtenir u₁₀₀₀ serait absurde. Comme chaque pas multiplie par q, faire n pas revient à multiplier par q **n fois**, donc par qⁿ.
 
 > **Retenir — Terme général (encadré officiel).** Soit (Vₙ) une suite géométrique de premier terme V₀ et de raison q ≠ 0. On a :
->
+
 > $$ Vₙ = V₀ qⁿ, pour tout n ∈ ℕ ; Vₙ = Vₚ qⁿ⁻ᵖ ; en particulier Vₙ = V₁ qⁿ⁻¹ $$
 
 _Exemple détaillé_ : (uₙ) est géométrique, u₀ = 2 et q = 5. Alors u₃ = 2 × 5³ = 2 × 125 = **250**. Et si l'on ne connaît que u₂ = 4 avec q = 3, on saute directement de 2 à 6, soit **4 pas** : u₆ = 4 × 3⁴ = 4 × 81 = **324**.
@@ -92,11 +92,11 @@ _Exemple détaillé_ : des points d'ordonnées 2 ; 6 ; 18 ; 54 aux rangs 0, 1, 2
 Comment additionner 1 + 2 + 4 + … + 2⁹ sans poser dix additions ? L'astuce officielle tient en deux lignes. On pose S = 1 + q + q² + … + qⁿ⁻¹, on multiplie tout par q, puis on soustrait : dans S − qS, tous les termes du milieu disparaissent et il ne reste que S − qS = 1 − qⁿ. Il n'y a plus qu'à diviser par 1 − q.
 
 > **Retenir — Somme de termes consécutifs (encadré officiel).** La somme S de **n termes consécutifs** d'une suite géométrique de raison q (**q ≠ 1**) est
->
+
 > $$ S = a × (1 − qⁿ)/(1 − q), où a est le premier terme $$
->
+
 > autrement dit S = premier terme × (1 − (raison)^(nombre de termes))/(1 − raison). **Si q = 1, alors S = na.** En particulier
->
+
 > $$ 1 + q + q² + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q), q ≠ 1 ; et si q = 1, 1 + q + … + qⁿ = n + 1 $$
 
 _Exemple détaillé (« Quitte ou double »)_ : ton ami te donne 1 dinar le premier jour, 2 le deuxième, 4 le troisième, en doublant chaque jour pendant 10 jours. Ici a = 1, q = 2 et le **nombre de termes** est 10 :

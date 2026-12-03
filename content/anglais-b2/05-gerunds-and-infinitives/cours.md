@@ -85,7 +85,7 @@ _I'm interested **in learning** more._
 _Thank you **for helping** me._
 
 > ⚠️ Trap: **to** can be a preposition (not an infinitive marker) — in this case it ALSO takes the gerund, not the base verb:
->
+
 > - **look forward to seeing** you _(not: look forward to see)_
 > - **be used to working** hard _(not: be used to work)_
 > - **object to paying** _(not: object to pay)_

@@ -249,7 +249,7 @@ Pour dater les événements géologiques, le géologue a effectué un découpage
 Chiffres à mémoriser dans l'ordre : **0 · 2 · 5 · 23 · 35 · 55 · 135 · 205 · 245 · 290 · 380 · 410 · 435 · 500 · 540 · 4500**.
 
 > 📖 **Une note de vocabulaire, pour ne pas être surpris.** Dans le tableau du manuel, la colonne « Période » porte le mot **« Paléocène »** en face de l'oligocène et de l'éocène. L'échelle internationale, elle, nomme cette période le **Paléogène**, et réserve le nom de **Paléocène** à une **époque** bien précise : celle qui **précède immédiatement l'éocène**, d'environ **66 à 56 millions d'années**. Retiens donc les deux sens du mot : dans le tableau p.154, « Paléocène » désigne une **période** ; ailleurs — et au chapitre suivant — le **Paléocène** est l'**époque juste avant l'éocène**.
->
+
 > **Et c'est là qu'il faut ouvrir l'œil** : cette époque **ne figure pas** dans le tableau du manuel, qui passe directement du crétacé à l'éocène. Le tableau donne donc l'impression que le crétacé s'arrête à 55 Ma — alors qu'il se termine en réalité à **66 Ma**, et que les **10 millions d'années manquantes (66 à 56 Ma), c'est justement le Paléocène**. Ce n'est pas un détail d'érudition : tu verras au chapitre suivant que la **base de la série phosphatée tunisienne s'est déposée précisément dans ce trou du tableau**. La borne qui compte pour l'examen reste celle du tableau, et elle est juste : **l'éocène va de 55 à 35 millions d'années**.
 
 ## 🇹🇳 La Tunisie, ère par ère

@@ -88,7 +88,7 @@ In a **short reply**, English changes tools again — and this time the subject 
 | _I have never flown._             | _**Neither have I.**_ · _I haven't **either**._ |
 
 > 🗡️ **Rewriting with *either*** is a classic exam task. Three shapes turn up again and again:
->
+
 > - _Both Salma **and** Amine arrived late._ → _Salma arrived late, and Amine arrived late **too**._ (affirmative → **too**)
 > - _**Neither** Salma **nor** Amine phoned the hostel._ → _Salma didn't phone the hostel, and Amine didn't phone it **either**._
 > - _The little station has **no** cafe and **no** waiting room._ → _The little station hasn't got a cafe, and it hasn't got a waiting room **either**._
