@@ -67,7 +67,7 @@ Le premier système parle d'une condition **possible** (j'aurai peut-être le te
 C'est l'erreur n° 1 des apprenants. Après le **« si » d'hypothèse**, on ne met **JAMAIS** ni futur ni conditionnel.
 
 > ⚠️ Pièges classiques à éviter :
->
+
 > - ~~Si je **serais** riche…~~ → **Si j'étais** riche, je serais content. (si + imparfait)
 > - ~~Si j'**aurais** le temps…~~ → **Si j'avais** le temps, j'irais. (si + imparfait)
 > - ~~Si tu **viendras**…~~ → **Si tu viens**, on dînera ensemble. (si + présent)

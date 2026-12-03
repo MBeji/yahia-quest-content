@@ -94,7 +94,7 @@ _Exemple détaillé_ : simplifions 4u⃗ + 9u⃗ − 6u⃗. On additionne les co
 Deux vecteurs colinéaires portent la même direction. Le signe du coefficient dit le reste : si u⃗ = αv⃗ avec α > 0, les deux vecteurs ont le **même sens** ; avec α < 0, ils sont de **sens contraires**.
 
 > **Retenir (les deux traductions à connaître par cœur).**
->
+
 > - A, B et C (avec A ≠ B) sont **alignés** ⟺ AB⃗ et AC⃗ sont colinéaires ⟺ il existe un réel x tel que AC⃗ = xAB⃗.
 > - Les droites (AB) et (CD) sont **parallèles** ⟺ AB⃗ et CD⃗ sont colinéaires.
 
@@ -203,7 +203,7 @@ C'est seulement dans une base orthonormée que les longueurs se calculent, grâc
 :::
 
 > **Retenir (les trois formules analytiques, dans un repère orthonormé).**
->
+
 > - Norme : si u⃗(x ; y), alors ‖u⃗‖ = √(x² + y²).
 > - Distance : si A(xA ; yA) et B(xB ; yB), alors AB = √((xB − xA)² + (yB − yA)²).
 > - Orthogonalité : u⃗(x ; y) ⊥ v⃗(x' ; y') **si et seulement si** xx' + yy' = 0.

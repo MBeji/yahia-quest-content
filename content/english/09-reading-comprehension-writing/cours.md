@@ -123,9 +123,9 @@ Three people talk about their free time in your book, and under their words stan
 Three people, nine empty boxes. How do you fill them without copying the whole text?
 
 > **Hedi, 16**: "I spend my Sunday afternoons playing football at the stadium. It is my passion."
->
+
 > **Leila, 41**: "After work, I read novels on my balcony. It relaxes me."
->
+
 > **Walid, 67**: "I don't use the internet. I prefer the radio and my newspaper."
 
 ::: definition

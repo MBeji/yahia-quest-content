@@ -47,7 +47,7 @@ personnages ni schéma narratif. ✓ L'article sur la crue est **informatif**.
 
 > 📰 **Article de presse** : un circuit court (surtitre, titre, chapeau en gras qui donne
 > l'essentiel), puis un circuit long en paragraphes — dates, chiffres, témoignages, sans avis.
->
+
 > 📨 **Lettre** : lieu et date, formule d'appel, signature ; la **privée** tutoie un proche,
 > l'**officielle** vouvoie et suit une présentation précise. Les **écrire** : chapitre 15.
 
