@@ -235,7 +235,12 @@ gh workflow run apply-content.yml -f subjects="<subject-id>" -f dry_run=true    
 gh workflow run apply-content.yml -f subjects="<subject-id>" -f dry_run=false    # l'application
 ```
 
-`subjects` toujours renseigné (vide = tout le corpus, ~45 min de charge). Vérifier les étapes
+`subjects` toujours renseigné (vide = tout le corpus, ~45 min de charge), avec les **ids émis**
+(les fichiers `sql/content/<id>.sql`), pas les noms de dossiers : un dossier multi-sections
+(`english-2eme-sec`, `french-bac`, `philosophie-bac`…) émet un sujet par section, et un nom de
+dossier fait échouer le plan (« Sujet inconnu », 2026-12-03). La liste juste :
+`node --experimental-strip-types scripts/content/build.ts --sql-dir /tmp/emit --subject <dossier>`
+dans le moteur, puis `ls /tmp/emit`. Vérifier les étapes
 « Appliquer », « Vérifier en base », « Journaliser », puis l'issue `content-drift` close. Un lot de
 fiche ne publie rien.
 
