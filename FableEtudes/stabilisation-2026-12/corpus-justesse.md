@@ -98,11 +98,18 @@ Détail, preuve et texte exact avant/après : `audits/<matière>/<chapitre>.cons
 
 Tous corrigés dans la PR #971, sauf deux :
 - transmis à C1 (forme pure) : libellés de la figure du triangle isocèle, `math-7eme/09` ;
-- **reporté à l'arbitrage** : `math/08-thales/06-defi-concours#4` demande cos B. La fiche
-  `programme/9eme-base/maths.md` établit que le manuel de 9ᵉ ne contient **aucune trigonométrie**,
-  alors que la matière porte un chapitre `09-triangle-rectangle-trigo` de 425 questions. La
-  contradiction dépasse la question : à trancher (fiche ou chapitre) avant d'y toucher — les lots
-  L002-L005 auditent précisément ce chapitre.
+- **reporté à l'arbitrage du propriétaire** : `math/08-thales/06-defi-concours#4` demande cos B.
+  La fiche `programme/9eme-base/maths.md` établit que le manuel de 9ᵉ ne contient **aucune
+  trigonométrie**. Ce n'est pas une découverte : le manifeste `9eme-base.json` le consigne depuis
+  le 2026-08-17 (« la trigonométrie de `09-triangle-rectangle-trigo` est sans source : marquée
+  dans le chapitre, pas exclue », décision provisoire). Ce qui en dépend, compté par script
+  (`trigonometrie-9eme.json`, termes cos/sin/tan, جا، جتا، ظا، النسب المثلثية — candidats à
+  relire, pas un verdict) : **36 questions sur 425 dans le chapitre 09**, toutes dans le quiz et
+  les six missions d'origine (`01-pratique` à `06-defi-concours`) plus une de devoir — les 40
+  missions d'examen national du chapitre n'en usent pas ; et **18 candidates ailleurs** (`08-thales` 1,
+  `14-annales-sujets-types` 4, `18-quadrilateres` 3, `07-statistiques` 1, `04-equations-inequations`
+  9 — ces dernières probablement de faux positifs). Le cours et le résumé du chapitre 09, et le
+  cours du chapitre 14, l'enseignent. Rien n'est touché avant la décision.
 
 À vérifier au manuel avant correction (P2) : `sciences-vie-terre/10` donne « plus de 2 millions de
 spermatozoïdes par mL », un ordre de grandeur sous les valeurs de référence.
