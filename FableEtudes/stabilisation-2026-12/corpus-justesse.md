@@ -5,6 +5,66 @@
 > 2026-12-02 à 18 h 40 UTC sur consigne de l'orchestratrice (quota hebdomadaire à 80 %), reprise
 > prévue le samedi 5 décembre depuis `lots-restants.json`.** Empreinte du corpus sondé : `main@494bc30a`.
 
+## 0. Reprise — pour la session qui continue ce sondage
+
+**Où on en est** : 8 lots rendus sur 98 (800 questions), corrigés et publiés (PR #971, `apply-content`
+du 2026-12-02). Restent **90 lots, 9 133 questions**. Tout est dans ce dossier ; rien n'est à refaire.
+
+**Lancer le lot suivant** — prendre le premier identifiant de `file-de-reprise.json` dont les
+chapitres n'ont pas encore de `.constats.json` (un lot est rendu quand chaque chapitre de
+`lots.json` a le sien dans `audits/<matière>/`), puis lancer UN sous-agent opus avec ce seul texte :
+
+> Dans le dépôt /home/user/yahia-quest-content, exécute
+> `python3 -I FableEtudes/stabilisation-2026-12/outils/consigne.py LXXX` : la sortie est ta consigne
+> complète (audit indépendant d'un lot de chapitres, lecture seule sur content/). Suis-la à la
+> lettre, y compris le brief qu'elle te fait lire. Ne lance aucun sous-agent, ne committe rien.
+
+**Règles** : 2 auditeurs opus au plus en parallèle · résolution à l'aveugle AVANT d'ouvrir le
+chapitre (`outils/aveugle.py`, puis `outils/comparer.py`) · tout désaccord = seconde résolution
+indépendante par l'auditeur · **tout P0 est arbitré par la session, calcul refait au script, avant
+correction** ; aucune clé changée sur un seul avis · point de sauvegarde poussé tous les 5 lots ·
+compte rendu à l'orchestratrice par tranche de 20 lots · zéro contenu neuf, aucun slug renommé.
+
+**Ordre** (`file-de-reprise.json` le porte déjà) : classe C, le Bac d'abord (L021-L023
+`math-bac-math`, puis les autres `*-bac-*`, `math-2eme-sec-sciences-info`, `physique-`/`chimie-3eme-sec`,
+`arabic-8eme`, `fiqh`) → `math` 9ᵉ à compléter (L002-L006) → classe D → le reste.
+
+**Après chaque matière entièrement sondée** : `python3 -I outils/bilan.py` (taux, classement ;
+`--md` pour le tableau du § 3) ; corrections P0/P1 par `python3 -I outils/appliquer.py <matière>
+<chapitre>` (remplacements textuels exacts des constats, marque `suite`) ou, s'il faut du jugement
+(figure à recalculer, cours à compléter), un correcteur sonnet avec `BRIEF-CORRECTEUR.md` ; relire le
+diff ; gates depuis `../engine` (`npm run content:gates`) ; PR, merge, `apply-content.yml` avec
+`subjects` renseigné, vérifier « Appliquer », « Vérifier en base », « Journaliser », `/api/health`,
+issue `content-drift`.
+
+**Pièges rencontrés**
+- *Quota* : les auditeurs opus consomment ~200 000 jetons par lot de 120 questions ; à la coupure
+  « five_hour » ils meurent, mais leurs fichiers écrits au fil de l'eau restent et
+  `SendMessage` (« reprends où tu t'es arrêté ») les relance avec leur contexte.
+- *Hook d'arrêt* : il exige un commit + push à chaque fin de tour, pendant que les sous-agents
+  écrivent. Garder la PR en **brouillon** tant qu'un lot tourne (l'automerge mergerait un état à
+  moitié corrigé) ; chaque push relance la CI.
+- *Une seule branche pour la session* : après le squash-merge, `git fetch origin main && git merge
+  origin/main` avant de continuer ; le push suivant ouvre une PR neuve, au diff vide tant qu'on n'a
+  rien ajouté — l'ouvrir soi-même en brouillon.
+- *Les éditions d'un correcteur sont avalées par les commits du hook* : son `git diff --stat` revient
+  vide ; relire avec `git diff origin/main -- content/<matière>`.
+- *Gravité* : un auditeur qui doute classe P1 une explication fausse ; l'arbitre reclasse en
+  ajoutant `arbitrage_gravite` (et `arbitrage`) au constat — `bilan.py` et `appliquer.py` le lisent.
+  `"arbitrage": "rejete"` retire un constat des comptes.
+- *`appliquer.py` ne fait que du texte* : clé (`correctOption`, `answerKey`), étiquette
+  `misconceptionTag` ou correction à plusieurs fichiers ⇒ « À LA MAIN ». Il passe `--sauf <lieu>`
+  pour laisser un constat en suspens.
+- *Un auditeur peut proposer une phrase de cours au-dessus de l'âge* (« سلّم ريشتر لوغاريتميّ » en
+  9ᵉ) : relire chaque ajout de cours avant de le garder.
+- *Gros chapitres* : `PART=k/n` devant les outils (déjà prévu dans la consigne des lots concernés :
+  `math/09` en 4 tranches, `math-bac-sciences-exp/08` en 2) ; les fichiers portent `.pK`.
+- *`content:tranche --changed`* (mesure locale) rougit sur des paires proches antérieures ; le
+  cliquet de la CI est `--fresh`, c'est lui qui compte.
+- *Pas de fiche programme* pour les maths de 7ᵉ et de 8ᵉ : la fidélité au programme n'y est pas jugée.
+- *`couverture.py`* classe par nom de fichier et par mention : les classes A/B/C/D du § 2 ont été
+  relues à la main (listes en tête de `outils/echantillon.py`).
+
 ## 1. Méthode et graine
 
 - **Périmètre** : 111 matières sources de `content/` (41 703 questions). Les 136 matières et
@@ -98,11 +158,18 @@ Détail, preuve et texte exact avant/après : `audits/<matière>/<chapitre>.cons
 
 Tous corrigés dans la PR #971, sauf deux :
 - transmis à C1 (forme pure) : libellés de la figure du triangle isocèle, `math-7eme/09` ;
-- **reporté à l'arbitrage** : `math/08-thales/06-defi-concours#4` demande cos B. La fiche
-  `programme/9eme-base/maths.md` établit que le manuel de 9ᵉ ne contient **aucune trigonométrie**,
-  alors que la matière porte un chapitre `09-triangle-rectangle-trigo` de 425 questions. La
-  contradiction dépasse la question : à trancher (fiche ou chapitre) avant d'y toucher — les lots
-  L002-L005 auditent précisément ce chapitre.
+- **reporté à l'arbitrage du propriétaire** : `math/08-thales/06-defi-concours#4` demande cos B.
+  La fiche `programme/9eme-base/maths.md` établit que le manuel de 9ᵉ ne contient **aucune
+  trigonométrie**. Ce n'est pas une découverte : le manifeste `9eme-base.json` le consigne depuis
+  le 2026-08-17 (« la trigonométrie de `09-triangle-rectangle-trigo` est sans source : marquée
+  dans le chapitre, pas exclue », décision provisoire). Ce qui en dépend, compté par script
+  (`trigonometrie-9eme.json`, termes cos/sin/tan, جا، جتا، ظا، النسب المثلثية — candidats à
+  relire, pas un verdict) : **36 questions sur 425 dans le chapitre 09**, toutes dans le quiz et
+  les six missions d'origine (`01-pratique` à `06-defi-concours`) plus une de devoir — les 40
+  missions d'examen national du chapitre n'en usent pas ; et **18 candidates ailleurs** (`08-thales` 1,
+  `14-annales-sujets-types` 4, `18-quadrilateres` 3, `07-statistiques` 1, `04-equations-inequations`
+  9 — ces dernières probablement de faux positifs). Le cours et le résumé du chapitre 09, et le
+  cours du chapitre 14, l'enseignent. Rien n'est touché avant la décision.
 
 À vérifier au manuel avant correction (P2) : `sciences-vie-terre/10` donne « plus de 2 millions de
 spermatozoïdes par mL », un ordre de grandeur sous les valeurs de référence.
