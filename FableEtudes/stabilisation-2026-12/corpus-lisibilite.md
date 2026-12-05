@@ -58,10 +58,29 @@
 | Zéro erreur de formule | Sans objet (pas de KaTeX) |
 | Zéro figure absente | Tenu ; débordement non mesurable ici |
 | Zéro mélange de chiffres, zéro inversion bidi détectable | Tenu (le moteur isole déjà les passages LTR) |
-| Corrections en production | À confirmer : PR corpus puis `apply-content.yml` avec `subjects` renseigné (voir le journal ci-dessous) |
+| Corrections en production | Voir « Publication » : les résidus de masse ont été fixés sur `main` par la PR #976 (autre session) ; la PR #981 ne porte que 3 retouches manuelles + le rapport |
 | Contrôles neufs dans le gate, testés | Tenu (PR #1394) |
 | Captures à 360 px par matière et par langue | Non faites : quota |
 
 ## Routines de run proposées
 - Rejouer `content:overflow:check` et `content:manuel:check` en CI (hebdomadaire).
 - Chaque PR de contenu passe `content:qa:strict` (garde de résidus incluse) ; le balayage de rendu est à rejouer après tout changement de `markdown.ts`.
+
+## Publication
+- Moteur : PR #1394 mergée le 2026-12-02 (code en ligne, blocs de code, figures de résumé, garde `qa-render-residues`). C'est un changement d'affichage : il part avec le déploiement Vercel de `main`, aucune application de contenu n'est nécessaire pour lui.
+- Corpus : le gros des résidus (`>` seuls, `####`, légendes) était déjà corrigé sur `main` par la PR #976 quand j'ai fusionné `main` (mes corrections de masse sont devenues identiques à `main`, le diff de la PR #981 ne garde que `arabic-6eme`, `french`, `sciences-vie-terre-8eme` + rapport + scripts). Les trois matières sont à publier avec `apply-content.yml`, `subjects=arabic-6eme,french,sciences-vie-terre-8eme`, après le merge de #981 ; vérifier « Appliquer », « Vérifier en base », « Journaliser », `/api/health`, et l'absence d'issue `content-drift` ouverte.
+- Statut de ces runs : voir le message de clôture envoyé à l'orchestratrice (SHA, run ids).
+
+## Reprise (pour une session qui ne m'a jamais lue)
+1. **Explications qui citent une option par sa lettre** (265 avertissements `content:qa`). Vérifier d'abord que `shuffleOptions` s'applique aux surfaces concernées (src/features/quest/question-maps.ts) : oui à la date du rapport. Puis réécrire en citant le TEXTE de l'option (par matière, relecture humaine ou sous-agent relu ; pas de substitution aveugle : « (d) » est parfois une droite, « d » une variable). La garde existe déjà (`qa-option-refs.ts`, niveau `warn`) : la passer en erreur quand le compte est à zéro.
+2. **Résidus de rendu restants** : aucun au balayage du 2026-12-02 (hors exceptions : LRM/RLM de math-6eme et math-4eme, symboles `>`/`<` en cellule des chapitres « comparaison-rangement » math-1ere à math-5eme). Rejouer le balayage après tout changement de `markdown.ts` ou toute campagne.
+3. **`content:overflow:check`** : échoue ici à sa calibration (police absente du conteneur cloud) — à jouer en CI ou sur un poste, jamais à croire en session cloud. **`content:manuel:check`** : demande le réseau du CNP, injoignable ; à rejouer en CI.
+4. **Listes P2/P3** : 62 règles sans exemple et 62 cours sans « erreur classique » (sortie de `content:qa`), 104 options de plus de 140 caractères et 132 énoncés de plus de 600 caractères (surtout des sujets d'examen : légitimes) — classes `option-trop-longue` et `enonce-trop-long` du balayage, par matière, à confier aux audits complets de la vague 2.
+5. **Constat de forme transmis par C2** : figure du triangle isocèle, `content/math-7eme/09-*/cours.md` — à traiter par la session qui reprend la forme (non regardé ici).
+6. **Captures à 360 px** d'un cours et d'un exercice par matière et par langue : non faites (quota). Procédure : Playwright (Chromium présent), page de leçon en visiteur sur la prod ou en local, viewport 360 × 800, `deviceScaleFactor` 1, relecture humaine.
+7. **Écart de slug** `physique-bac-informatique/12-transmission-des-signaux` : constaté, non touché (aucun renommage de slug publié sans accord).
+
+## Où sont les scripts
+- `scripts/fix-rendu-residus.py content [--write]` (dépôt privé) : règles R1 `>` seul, R2 `####`, R3 légendes de directive, R5 backticks dans les questions ; R4 retirée.
+- `scripts/balayage-rendu.test.ts.txt` (dépôt privé) : copier dans `src/shared/content/__tests__/zz-sweep.test.ts` du moteur, lien `content/` posé, `npx vitest run src/shared/content/__tests__/zz-sweep.test.ts` (≈ 60 s) ; sortie `/tmp/sweep/out.json` (classes, gravité, matière, chapitre, extrait). Ne pas committer le test dans le moteur.
+- Moteur : `scripts/content/qa-render-residues.ts` (garde, tourne dans `content:qa`), `src/shared/content/__tests__/qa-render-residues.test.ts`.
