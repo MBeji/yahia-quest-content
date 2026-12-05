@@ -73,7 +73,7 @@ That is the case of a live broadcast, of a message you pass on at once, of a rul
 > "Ali **will** be in Tunis on Monday," he said. → He said Ali **would** be in Tunis on Monday.
 
 > ⚠️ The **past perfect** (_had_ + past participle) is not a tense you study for itself this year. Here it is a tool and nothing else: it is simply where a past simple and a present perfect land once the report is made in the past. Build it, recognise it, and do not go looking for other uses of it. The same holds, one notch heavier, for the **past perfect continuous** of the fourth line: recognise it when you meet it (_"I have been waiting since nine," he said._ → _He said he **had been waiting** since nine._) and leave it there.
->
+
 > Notice, too, that two different lines of the table arrive at the same place: a **simple past** and a **present perfect** both land on the past perfect. So the table reads safely from left to right, and not always from right to left — a reported _had done_ may come from _did_ or from _has done_, and only the rest of the sentence tells you which.
 
 ## 🧊 What does not move

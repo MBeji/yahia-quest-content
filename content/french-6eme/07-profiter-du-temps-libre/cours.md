@@ -222,17 +222,17 @@ Au féminin : neuf → neuve, beau → belle, bon → bonne, gentil → gentille
 Au club des correspondants, on affiche aujourd'hui une lettre que Rania a envoyée à Yassine. Avant de la lire en détail, il faut regarder le haut de la feuille. Voici la lettre :
 
 > Sousse, le 12 août
->
+
 > Cher Yassine,
->
+
 > Comment vas-tu ? Moi, je vais très bien. Je passe de belles vacances chez ma tante, au bord de la mer.
->
+
 > Le matin, je nage avec mes cousines. L'après-midi, nous jouons aux cartes à l'ombre. Je veux aller au club de voile, mais il est fermé jusqu'à lundi. Cependant, ma tante m'a promis une sortie en bateau.
->
+
 > Et toi, que fais-tu ? Écris-moi vite !
->
+
 > Je t'embrasse très fort.
->
+
 > Rania
 
 Pour comprendre une lettre, par où commencer ? Quelles questions poser au texte ?

@@ -56,10 +56,10 @@ Le groupe de référence est souvent introduit par **de** (« de la troupe », �
 $$ le plus talentueux de la troupe $$
 
 > ⚠️ **Deux pièges à ne jamais confondre** :
->
+
 > - Le **superlatif** se complète avec **de** : _le meilleur **de** la classe_.
 > - Le **comparatif** se complète avec **que** : _meilleur **que** son voisin_.
->
+
 > C'est le grand test de ce chapitre : **que** compare deux éléments ; **de** désigne le groupe où l'on choisit le champion.
 
 > 🗡️ N'oublie jamais l'**article** du superlatif. « Nour est **plus** applaudie du festival » est incorrect : sans article, ce n'est qu'un comparatif inachevé. Il faut « Nour est **la plus** applaudie du festival ».
@@ -92,7 +92,7 @@ Quatre mots très fréquents **refusent** la construction régulière « plus �
 - _C'est la **pire** représentation de la saison._ (ou « la plus mauvaise »)
 
 > ⚠️ Les deux fautes reines du chapitre :
->
+
 > - « **plus bon** » n'existe pas → **meilleur**.
 > - « **plus bien** » n'existe pas → **mieux**.
 

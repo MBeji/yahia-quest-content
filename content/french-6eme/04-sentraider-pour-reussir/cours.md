@@ -288,7 +288,7 @@ Un **texte documentaire** informe sur un sujet. Il est découpé en **rubriques*
 
 > **L'école pour tous les enfants du monde**
 > Apprendre est un droit pour chaque enfant. Pourtant, tous les enfants du monde n'ont pas les mêmes chances. Chaque enfant doit pouvoir apprendre à lire, à écrire et à compter.
->
+
 > **Des objectifs pour demain**
 > Les pays du monde ont choisi des buts : apprendre à lire à presque tous les enfants et aider les adultes qui ne savent pas lire.
 

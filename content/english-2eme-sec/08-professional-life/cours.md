@@ -73,7 +73,7 @@ Lesson 21 prints three structures side by side and asks whether they express a p
 - _They wrote the notice in large letters **so that** everybody **could** read it._ (past → could)
 
 > ⚠️ **A purpose is not a consequence.** They look alike and they are opposites in time. A **purpose** is what you wanted **before** you acted, and nothing says it worked. A **consequence** is what actually happened **after**. _He left at six **so that** he would not miss the train_ = his aim. _He left at six, **so** he did not miss the train_ = the result. One word of difference, and the pupil who writes _so that_ for a result has told the reader that the train was an intention.
->
+
 > 🗡️ Two forms your own language pushes you towards, and English refuses: "**for** to finish", "**for** finishing" as an aim ✗ — the aim of an action is **to** + base verb. And _so that_ is followed by a **subject and a verb**, never by an infinitive: "so that to help him" ✗ → _**so that** I **could** help him_ ✓.
 
 ## 😔 Should have — looking back at what was not done

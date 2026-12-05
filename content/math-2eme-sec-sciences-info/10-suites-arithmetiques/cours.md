@@ -99,13 +99,13 @@ _Exemple détaillé (le contre-exemple)_ : soit Uₙ = n². Alors Uₙ₊₁ −
 Partons de U₀ et ajoutons la raison, encore et encore. Pour arriver au rang n, combien de fois faut-il ajouter r ? Une fois pour passer de U₀ à U₁, une deuxième pour aller à U₂… donc exactement **n fois**.
 
 > **Retenir (terme général).** Soit (Uₙ) une suite arithmétique de premier terme U₀ et de raison r. On a, pour tout n ∈ ℕ :
->
+
 > $$ Uₙ = U₀ + nr $$
->
+
 > et, plus généralement, pour tous entiers naturels n et p :
->
+
 > $$ Uₙ = Uₚ + (n − p)r $$
->
+
 > en particulier, lorsque la suite commence au rang 1 : **Uₙ = U₁ + (n − 1)r**.
 
 > ⚠️ Le piège du chapitre tient en un mot : **c'est le nombre de PAS qui multiplie r, pas le nombre de TERMES.** De U₀ à U₇ il y a huit termes mais **sept** pas, donc U₇ = U₀ + 7r. Écrire U₇ = U₀ + 8r, ou partir de U₁ en gardant nr, décale tout le calcul d'une raison.
@@ -192,11 +192,11 @@ On raconte que le jeune Gauss, à qui l'on demandait la somme 1 + 2 + … + 100,
 :::
 
 > **Retenir (somme de n termes consécutifs).** Soit S une somme de n termes consécutifs d'une suite arithmétique, de premier terme a et de dernier terme b. Alors :
->
+
 > $$ S = n × (a + b)/2 $$
->
+
 > autrement dit S = nombre de termes × (premier + dernier)/2. Cas particulier fondamental :
->
+
 > $$ 1 + 2 + … + n = n(n + 1)/2 $$
 
 Reste à compter les termes, et c'est là que tout se joue.

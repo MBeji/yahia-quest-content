@@ -39,9 +39,9 @@ La note la plus lourde tire la moyenne vers elle. Place maintenant ces notes sur
 Le couple formé d'un point et d'un réel s'appelle un **point pondéré** ; le réel est le **coefficient** du point.
 
 > **Définition (barycentre de deux points).** Soient A et B deux points du plan et α, β deux réels tels que **α + β ≠ 0**. Il existe un point G et un seul vérifiant
->
+
 > $$ αGA⃗ + βGB⃗ = 0⃗ $$
->
+
 > Ce point est appelé le **barycentre des points pondérés (A, α) et (B, β)**. On dit aussi que G est le barycentre des points A et B **affectés des coefficients** α et β.
 
 Deux choses sont à retenir dans cette définition, et elles se perdent facilement.
@@ -54,9 +54,9 @@ Deux choses sont à retenir dans cette définition, et elles se perdent facileme
 Pour construire G, on ne garde jamais la relation sous cette forme : on la ramène à une origine. En écrivant GA⃗ = −AG⃗ et GB⃗ = AB⃗ − AG⃗, la définition devient −αAG⃗ + β(AB⃗ − AG⃗) = 0⃗, soit −(α + β)AG⃗ + βAB⃗ = 0⃗.
 
 > **Retenir (les deux écritures de position).** Si G est le barycentre des points pondérés (A, α) et (B, β), alors
->
+
 > $$ AG⃗ = (β/(α+β)) AB⃗ et BG⃗ = (α/(α+β)) BA⃗ $$
->
+
 > En particulier **G appartient toujours à la droite (AB)**, puisque AG⃗ est un multiple de AB⃗.
 
 Le numérateur est le coefficient du point d'**arrivée** du vecteur — c'est l'erreur la plus fréquente du chapitre que de mettre celui du point de départ.
@@ -121,7 +121,7 @@ Le résultat ne contient plus M : c'est un vecteur **fixe**, entièrement déter
 Voici l'outil qui fait tout le travail dans les exercices. Il transforme une somme portant sur plusieurs points en **un seul** vecteur.
 
 > **Retenir (réduction d'une somme pondérée).** Si G est le barycentre des points pondérés (A, α) et (B, β), alors pour **tout** point M du plan
->
+
 > $$ αMA⃗ + βMB⃗ = (α + β) MG⃗ $$
 
 > On rencontre parfois cette égalité sous le nom de « fonction vectorielle de Leibniz » : c'est un nom d'usage, que le manuel n'emploie pas.
@@ -141,17 +141,17 @@ _Exemple détaillé_ : soit G le barycentre des points pondérés (A, 3) et (B, 
 Tout se transpose mot pour mot.
 
 > **Définition (barycentre de trois points).** Soient A, B, C trois points et α, β, γ trois réels tels que **α + β + γ ≠ 0**. Il existe un unique point G vérifiant
->
+
 > $$ αGA⃗ + βGB⃗ + γGC⃗ = 0⃗ $$
->
+
 > C'est le **barycentre des points pondérés (A, α), (B, β) et (C, γ)**. Lorsque α = β = γ, le point G s'appelle l'**isobarycentre** de A, B et C.
 
 > **Retenir (réduction à trois points).** Avec S = α + β + γ non nul, pour tout point M du plan
->
+
 > $$ αMA⃗ + βMB⃗ + γMC⃗ = S × MG⃗ $$
->
+
 > Appliquée en M = A, cette égalité donne directement la position de G dans le triangle :
->
+
 > $$ AG⃗ = (β/S) AB⃗ + (γ/S) AC⃗ $$
 
 _Exemple détaillé_ : G est le barycentre des points pondérés (A, 4), (B, 1) et (C, 3). La somme vaut S = 8, donc AG⃗ = (1/8)AB⃗ + (3/8)AC⃗. Chacun des deux vecteurs est pesé par le coefficient du sommet vers lequel il pointe, le tout rapporté au total 8 ; le coefficient de A, lui, ne figure nulle part, puisque AA⃗ est nul.

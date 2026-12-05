@@ -15,15 +15,15 @@ Compare les résultats. Dans les deux cas, la figure obtenue a la **même forme*
 ## 🎯 L'homothétie : un centre, un rapport
 
 > **Définition (homothétie).** Soit I un point du plan et k un réel **non nul**. L'application qui à tout point M du plan associe l'unique point M' tel que
->
+
 > $$ IM'⃗ = kIM⃗ $$
->
+
 > est appelée **homothétie de centre I et de rapport k**. On la note h_(I,k). Ainsi h_(I,k)(M) = M' équivaut à IM'⃗ = kIM⃗. Le point M' est l'**image** de M ; le point M est l'**antécédent** de M'.
 
 Deux données suffisent donc à décrire complètement la transformation : **le centre** (un point) et **le rapport** (un réel non nul). Tout le reste en découle.
 
 > **Retenir (les conséquences immédiates).**
->
+
 > - Un point et son image sont **alignés avec le centre** : IM'⃗ est un multiple de IM⃗.
 > - Le centre est son propre image : **h_(I,k)(I) = I**. On dit que I est le **point invariant** de l'homothétie.
 > - L'égalité se retourne : IM'⃗ = kIM⃗ équivaut à IM⃗ = (1/k)IM'⃗. Tout point admet donc **un unique antécédent**, et la transformation qui ramène M' sur M est l'homothétie de **même centre** et de rapport **1/k**.
@@ -94,13 +94,13 @@ La raison est directement la définition : le centre est aligné avec A et A', d
 Voici le théorème qui fait tout le travail. Il transforme une information sur **les points** en une information sur **les vecteurs**, et c'est de lui que découlent toutes les conservations du chapitre.
 
 > **Retenir (propriété caractéristique).** Si M' et N' sont les images respectives de M et N par l'homothétie de rapport k, alors
->
+
 > $$ M'N'⃗ = kMN⃗ $$
 
 La démonstration tient en une ligne de Chasles : M'N'⃗ = M'I⃗ + IN'⃗ = −kIM⃗ + kIN⃗ = k(IN⃗ − IM⃗) = kMN⃗.
 
 > **Retenir (les deux conséquences).** Si A' et B' sont les images respectives de deux points **distincts** A et B par une homothétie de rapport k, alors
->
+
 > $$ (AB) est parallèle à (A'B') et A'B' = |k| × AB $$
 
 Lis bien la propriété caractéristique et la seconde conséquence : M'N'⃗ = kMN⃗ porte sur les **vecteurs** et garde le signe de k ; A'B' = |k| × AB porte sur des **longueurs**, qui sont positives, et ne retient donc que **|k|**.
@@ -151,7 +151,7 @@ _Exemple détaillé_ : le cercle C a pour centre O et pour rayon 6 cm ; h est l'
 Une homothétie multiplie **toutes** les longueurs par |k|. Un périmètre est une somme de longueurs : il est donc lui aussi multiplié par |k|. Une aire, elle, se mesure en unités de longueur **au carré**.
 
 > **Retenir (grandeurs).** Si une figure de périmètre p et d'aire s a pour image par h_(I,k) une figure de périmètre p' et d'aire s', alors
->
+
 > $$ p' = |k| × p et s' = k² × s $$
 
 Le carré k² est toujours positif : c'est la seule formule du chapitre où le signe de k disparaît tout seul, sans qu'on ait à écrire une valeur absolue.
