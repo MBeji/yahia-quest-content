@@ -655,8 +655,7 @@ donne toujours la nature **et** la fonction.
 Tu croiseras dans tes lectures deux tours que le manuel de 9e n'enseigne pas. Il suffit de les
 reconnaître ; ils ne sont pas évalués.
 
-> 🚀 _« Après qu'il **eut vaincu**, la foule l'acclama »_ : _eut vaincu_ est un **passé
-> antérieur**, temps littéraire du récit. _« **Bien qu'il** **soit** blessé, il continue »_ et
+> 🚀 _« Après qu'il **eut vaincu**, la foule l'acclama »_ : _eut vaincu_ est un **passé antérieur**, temps littéraire du récit. _« **Bien qu'il** **soit** blessé, il continue »_ et
 > _« **Même s'il** pleut, il partira »_ expriment la **concession** : un obstacle qui n'empêche
 > rien.
 

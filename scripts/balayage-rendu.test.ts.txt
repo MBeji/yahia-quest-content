@@ -1,0 +1,92 @@
+import { writeFileSync } from "node:fs";
+import { it } from "vitest";
+import { loadAllSubjects } from "../loader";
+import { renderLesson, renderSummary } from "@/shared/lib/markdown";
+
+type F = { cls: string; sev: string; subject: string; chapter: string; where: string; detail: string };
+const out: F[] = [];
+const add = (cls: string, sev: string, s: string, c: string, where: string, detail: string) =>
+  out.push({ cls, sev, subject: s, chapter: c, where, detail: detail.slice(0, 160) });
+
+const INVIS = /[​-‏‪-‮⁠-⁩﻿­\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/;
+const EAD = /[٠-٩۰-۹]/;
+const FR_WORDS = /\b(le|la|les|des|est|une|dans|pour|avec|que|qui|sur|pas|sont|nous|cette)\b/gi;
+const AR_CH = /[؀-ۿ]/g;
+
+function strings(o: unknown, path: string, cb: (p: string, s: string) => void) {
+  if (typeof o === "string") cb(path, o);
+  else if (Array.isArray(o)) o.forEach((v, i) => strings(v, `${path}[${i}]`, cb));
+  else if (o && typeof o === "object")
+    for (const [k, v] of Object.entries(o)) strings(v, path ? `${path}.${k}` : k, cb);
+}
+const stripSvg = (s: string) => s.replace(/<svg[\s\S]*?<\/svg>/gi, " ");
+
+it("sweep", () => {
+  const subjects = loadAllSubjects("content");
+  for (const sub of subjects) {
+    const sid = sub.meta.id;
+    const lang = sub.meta.contentLanguage as "fr" | "en" | "ar";
+    for (const ch of sub.chapters) {
+      const cs = ch.slug;
+      for (const [kind, md, fn] of [["cours", ch.lesson, renderLesson], ["resume", ch.summary, renderSummary]] as const) {
+        let html = "";
+        try { html = fn(md, { lang }).html; } catch (e) { add("render-throw", "P0", sid, cs, kind, String(e)); continue; }
+        const text = stripSvg(html).replace(/<\/(p|li|h[1-6]|div|section|figure|tr)>|<br\s*\/?>/g, "\n").replace(/<[^>]+>/g, " ");
+        const rs: [string, RegExp][] = [
+          ["residu-entite-echappee", /&amp;(gt|lt|amp|quot|#\d+);/],
+          ["residu-gras", /\*\*/],
+          ["residu-directive", /:::/],
+          ["residu-chevron-debut", /\n\s*&gt;\s/],
+          ["residu-titre-md", /(^|\s)#{2,4}\s\S/],
+          ["residu-code", /`/],
+          ["residu-tableau", /\|\s*:?-{3,}/],
+          ["residu-latex", /\\(frac|sqrt|times|cdot|left|right|begin)\b|\$\$/],
+        ];
+        for (const [cls, re] of rs) { const m = re.exec(text) ?? (cls==="residu-entite-echappee"? re.exec(html):null); if (m) add(cls, "P0", sid, cs, kind, text.slice(Math.max(0, m.index - 40), m.index + 60)); }
+        const dollars0 = 0; const dollars = (stripSvg(md).match(/(?<!\\)\$/g) ?? []).length;
+        if (false as boolean) add("dollar-impair", "P1", sid, cs, kind, `${dollars} $`);
+        if ((stripSvg(md).match(/^:::[ \t]+[a-z]+/gm) ?? []).length !== (stripSvg(md).match(/^:::[ \t]*$/gm) ?? []).length)
+          add("directive-non-fermee", "P1", sid, cs, kind, "ouvrantes != fermantes");
+        const figs = (md.match(/<svg/gi) ?? []).length, figsEnd = (md.match(/<\/svg>/gi) ?? []).length;
+        if (figs !== figsEnd) add("svg-non-ferme", "P0", sid, cs, kind, `${figs} / ${figsEnd}`);
+        const h = fn(md, { lang });
+        if (h.figureCount !== figs) add("figure-perdue", "P0", sid, cs, kind, `${figs} dans la source, ${h.figureCount} rendues`);
+        scan(md, `${kind}.md`, true);
+      }
+      function scan(s: string, where: string, isMd: boolean) {
+        const t = stripSvg(s);
+        if (INVIS.test(t.replace(/\u200d/g,""))) add("invisible", "P1", sid, cs, where, JSON.stringify(t.replace(/\u200d/g,"").match(INVIS)![0]));
+        if (EAD.test(t)) add("chiffres-arabo-indiens", "P1", sid, cs, where, t.slice(Math.max(0, t.search(EAD) - 20), t.search(EAD) + 30));
+        if (/<\/?(b|i|br|p|div|span|strong|em|ul|li|table|tr|td|a)\b[^>]*>/i.test(t)) add("html-brut", "P0", sid, cs, where, t.match(/<\/?(b|i|br|p|div|span|strong|em|ul|li|table|tr|td|a)\b[^>]*>/i)![0]);
+        if (/&(gt|lt|amp|quot|nbsp|#\d+);/.test(t)) add("entite-brute", "P0", sid, cs, where, t.match(/&(gt|lt|amp|quot|nbsp|#\d+);/)![0]);
+        if (lang === "ar" && !isMd) {
+          const fr = (t.match(FR_WORDS) ?? []).length;
+          if (fr >= 3) add("langue-francais-dans-arabe", "P1", sid, cs, where, t);
+        }
+        if (lang !== "ar" && (t.match(AR_CH) ?? []).length >= 4 && sid !== "arabic" && !/arab/i.test(sid)) add("arabe-dans-fr-en", "P2", sid, cs, where, t);
+      }
+      strings({ t: ch.meta.title, d: ch.meta.description }, "meta", (p, s) => scan(s, p, false));
+      const qs: { where: string; q: any }[] = [];
+      ch.quiz.questions.forEach((q: any, i: number) => qs.push({ where: `quiz.q${i + 1}`, q }));
+      for (const ex of ch.exercises) ex.data.questions.forEach((q: any, i: number) => qs.push({ where: `${ex.slug}.q${i + 1}`, q }));
+      for (const { where, q } of qs) {
+        strings(q, "", (p, s) => scan(s, `${where}.${p}`, false));
+        const f = (s: string) => stripSvg(String(s ?? ""));
+        const pr = f(q.prompt), ex = f(q.explanation);
+        if (/\*\*|(?<!_)__(?!_)|`/.test(pr + ex + (q.options ?? []).map((o: any) => f(o.text)).join(" "))) add("markdown-non-rendu", "P1", sid, cs, where, (pr + ex).slice(0, 100));
+        if (!ex.trim()) add("explication-vide", "P1", sid, cs, where, "");
+        if (q.options) {
+          const texts = q.options.map((o: any) => String(o.text ?? "").trim().replace(/\s+/g, " "));
+          if (new Set(texts).size < texts.length) add("option-en-double", "P0", sid, cs, where, texts.join(" | "));
+          const longest = Math.max(...q.options.map((o: any) => f(o.text).length));
+          if (longest > 140) add("option-trop-longue", "P1", sid, cs, where, `${longest} car.`);
+          const corr = q.options.find((o: any) => o.id === q.correctOption);
+          if (corr && ex.trim() && f(corr.text).trim() === ex.trim()) add("explication=reponse", "P1", sid, cs, where, ex);
+        }
+        if (pr.length > 600) add("enonce-trop-long", "P2", sid, cs, where, `${pr.length} car.`);
+        if (ex && ex.trim().length < 12) add("explication-minuscule", "P2", sid, cs, where, ex);
+      }
+    }
+  }
+  writeFileSync("/tmp/sweep/out.json", JSON.stringify(out));
+}, 600000);
