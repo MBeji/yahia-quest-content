@@ -69,9 +69,9 @@ Décalque un triangle équilatéral ABC de centre O, plante ta pointe de compas 
 Reste à préciser dans quel sens on a tourné. Le **sens direct** est le sens **contraire des aiguilles d'une montre** ; le **sens indirect** est celui des aiguilles d'une montre. Cette précision n'est pas un détail : à partir d'un point M donné, il existe **deux** points situés à la même distance de O et faisant l'angle voulu, un de chaque côté.
 
 > **Définition (rotation directe, rotation indirecte).** Soient O un point du plan et α un réel appartenant à **]0 ; π[**. L'application du plan dans le plan qui laisse invariant le point O et qui, à tout point M distinct de O, associe le point M′ tel que
->
+
 > $$ OM′ = OM et MÔM′ = α $$
->
+
 > l'angle étant mesuré dans le **sens direct**, est appelée la **rotation directe de centre O et d'angle α**. En mesurant l'angle dans le **sens indirect**, on définit de même la **rotation indirecte de centre O et d'angle α**.
 
 ::: figure Rotation directe de centre O et d'angle α : le point M′ est à la même distance de O que M — les deux traits marquent l'égalité OM′ = OM — et l'angle MÔM′ vaut α, parcouru dans le sens direct, contraire des aiguilles d'une montre

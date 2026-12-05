@@ -57,7 +57,7 @@ _*I **wish** he **would stop** talking.* (He keeps talking and it annoys me.)_
 _*If only the bus **would come** on time.*_
 
 > ⚠️ Trap — the three wish patterns are easy to confuse:
->
+
 > - \*I wish I **knew\*** (present untrue) ✓
 > - \*I wish I **had known\*** (past regret) ✓
 > - \*I wish I **would know\*** — **WRONG**: _would_ is not used with the same subject as _wish_ (except for stubborn habits/annoyance directed at _someone else_).

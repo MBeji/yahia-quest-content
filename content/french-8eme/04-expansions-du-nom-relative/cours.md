@@ -28,10 +28,10 @@ L'**adjectif épithète** est un adjectif qualificatif placé **juste à côté 
 Comme il fait partie du GN, on peut **le supprimer** ou le **déplacer autour du nom** sans casser la phrase : _un décor (somptueux)_.
 
 > ⚠️ **Épithète ≠ attribut du sujet.** Ne confonds pas l'adjectif **épithète** (collé au nom, dans le GN) avec l'adjectif **attribut du sujet**, qui est **relié au sujet par un verbe d'état** : être, paraître, sembler, devenir, rester, demeurer, avoir l'air.
->
+
 > - _une actrice **talentueuse**_ salue → **épithète** (dans le GN « une actrice talentueuse »).
 > - _cette actrice **est talentueuse**_ → **attribut** du sujet « actrice » (relié par le verbe _est_).
->
+
 > L'attribut **n'est pas** une expansion du nom : c'est le verbe d'état qui le rattache au sujet, pas le nom. Si tu peux insérer un verbe d'état (« … qui **est** … »), l'adjectif est attribut, pas épithète.
 
 ## 🔮 Le complément du nom — et le piège du COD
@@ -49,7 +49,7 @@ Le **complément du nom (CdN)** complète un nom au moyen d'une **préposition**
 Le CdN reste **dans le GN** : il précise le noyau, il ne complète pas le verbe.
 
 > ⚠️ **Complément du nom ≠ COD.** Le **complément d'objet direct (COD)** complète un **verbe**, **directement**, **sans préposition** ; c'est une fonction dans la **phrase**, pas dans le GN.
->
+
 > - _Rym admire **le décor du théâtre**._ → **le décor du théâtre** = COD du verbe _admire_ ; à l'intérieur, **du théâtre** = complément du nom « décor ».
 > - Test : le COD répond à « admire **quoi ?** » et suit directement le verbe ; le CdN est **introduit par une préposition** et suit un **nom**.
 
@@ -81,7 +81,7 @@ Le pronom relatif **remplace l'antécédent** à l'intérieur de la relative. On
 - _je te parle **de** ce livre_ → complément en **« de »** → **dont** : _le livre **dont** je te parle_.
 
 > ⚠️ **Les erreurs classiques**
->
+
 > - **qui / que** : « qui » n'a **jamais** de sujet derrière lui (il **est** le sujet) ; « que » a **toujours** un sujet derrière lui. _le livre **que** j'aime_ ✓ (sujet = je) — jamais « le livre **qui** j'aime ». _l'auteur **qui** écrit_ ✓ — jamais « l'auteur **que** écrit ».
 > - **que + il/elle en trop** : « que » remplace déjà l'antécédent, on ne remet pas de pronom. _le film **que** j'ai vu_ ✓ — jamais « le film **que je l'**ai vu ».
 > - **dont / que** : si le verbe se construit avec **« de »** (parler **de**, avoir besoin **de**, être fier **de**), on emploie **dont**. _le spectacle **dont** je rêve_ (rêver **de**) ✓ — jamais « le spectacle **que** je rêve ».

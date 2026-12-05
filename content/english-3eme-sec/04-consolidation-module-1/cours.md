@@ -160,9 +160,9 @@ Sixteen of them are asked at once, each with its meaning printed beside it, so t
 Three of them are worth a warning each.
 
 > ⚠️ **catch up** here is not the *catch up with* of Module Two. _I must **catch up**_ = I am behind with my work; _I **catch up with** old friends_ = I meet people I have not seen for a while. Same verb, two lives, and the preposition is what separates them.
->
+
 > ⚠️ **set off** usually means *start a journey* (_they **set off** at dawn_) or *trigger a device or a reaction* (_the smoke **set off** the alarm_). This module works the sense in which what is triggered is somebody's **temper**, and there the object is a person: _one word about the money **set him off**_.
->
+
 > ⚠️ **pick up** and **give up** **split around their object**, and a pronoun has to go in the middle: _help me **pick** this man **up**_ ✓ · _she **gave** coffee **up**_ ✓ · _she **gave** it **up**_ ✓ — "she gave up it" ✗. *Look for*, *look after*, *gaze at*, *dream of* and *provide for* never split at all.
 
 ## 🛡️ The modals — and *need* on both its faces

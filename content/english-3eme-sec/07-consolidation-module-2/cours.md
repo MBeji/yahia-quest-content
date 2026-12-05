@@ -198,7 +198,7 @@ A news item is the module's tense exercise: a chain of finished events, one of t
 | _he called him_                     | a **name** or a description of the person                   |
 
 > 🗡️ **after having + past participle** has two readings, and the difference is who acted. _After having **won** the title, he retired_ — he did the winning. _After having **his bicycle stolen**, he learnt to fight_ — somebody else did the stealing. The object slipped in front of the participle is the signal that the doer changed: **have something done** takes the action off the subject and puts it on somebody else.
->
+
 > ⚠️ That structure then splits again, and the **meaning of the verb** is what tells you which way. _She **had the roof repaired**_ — she arranged it and paid for it. _He **had his bicycle stolen**_ — nobody arranges to be robbed, so this one simply happened to him. Same three words in the same order, one reading you choose and one you suffer; ask yourself whether anybody would ever want the thing done, and the sentence answers itself.
 
 ## ✒️ The marks that were never printed

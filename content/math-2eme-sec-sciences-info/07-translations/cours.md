@@ -40,7 +40,7 @@ Tu manipules déjà des applications du plan depuis plusieurs années, sans les 
 Une application est libre de faire n'importe quoi. La translation, elle, obéit à une consigne d'une simplicité désarmante : **le même vecteur pour tout le monde**.
 
 > **Définition (translation).** Soit u⃗ un vecteur. L'application du plan dans lui-même qui à tout point M associe l'unique point M' tel que MM'⃗ = u⃗ est appelée **translation de vecteur u⃗**. Elle est notée t_u⃗. On écrit t_u⃗ : P → P, M ↦ t_u⃗(M) = M'.
->
+
 > $$ t_u⃗(M) = M' ⟺ MM'⃗ = u⃗ $$
 
 Le vecteur se lit **de l'antécédent vers l'image**, jamais dans l'autre sens : c'est MM'⃗ qui vaut u⃗, pas M'M⃗.
@@ -77,7 +77,7 @@ Le résultat ne dépend plus du point M : **enchaîner deux symétries centrales
 Voici l'énoncé qui sert dans presque tous les exercices : il reconnaît une translation sans jamais avoir à deviner son vecteur.
 
 > **Propriété caractéristique.** Soit f une application du plan dans lui-même, qui à M associe M' et à N associe N'. Alors
->
+
 > $$ f est une translation ⟺ M'N'⃗ = MN⃗ pour tous points M et N $$
 
 Le sens direct dit qu'une translation transporte le vecteur MN⃗ sans le modifier ; la réciproque dit que **cette seule condition suffit** à garantir qu'on a affaire à une translation.
