@@ -19,7 +19,7 @@ _مثال:_ إذا تقاطع مستقيمان وكانت إحدى الزواي�
 
 ## ➕ زاويتان متكاملتان وزاويتان متتامّتان
 
-- **زاويتان متكاملتان** (متجاورتان على استقامة واحدة): مجموعهما 180°.
+- **زاويتان متكاملتان**: مجموعهما 180° (مثل زاويتَين متجاورتَين على استقامة واحدة، لكنّ التجاورَ ليس شرطًا).
 - **زاويتان متتامّتان**: مجموعهما 90°.
 
 $$ متكاملتان: a + b = 180° ، متتامّتان: a + b = 90° $$
@@ -52,12 +52,12 @@ _مثال محسوب:_ إذا كان (d)//(d') وكانت إحدى زاويتَ�
 
 <svg viewBox="0 0 300 156">
 <title>زاويتان متبادلتان داخليًّا متساويتان (Z) ومتحالفتان داخليًّا متكاملتان</title>
-<line x1="18" y1="52" x2="282" y2="52" stroke="#0f172a" stroke-width="2.5"/><line x1="18" y1="120" x2="282" y2="120" stroke="#0f172a" stroke-width="2.5"/><line x1="202" y1="32" x2="98" y2="141" stroke="#0f172a" stroke-width="2.5"/><path d="M 160 52 A 22 22 0 0 0 166.92 68.02" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M 140 120 A 22 22 0 0 0 133.08 103.98" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M 136.5 100.34 A 27 27 0 0 0 91 120" fill="none" stroke="#d97706" stroke-width="2"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="149.11" y="66.64" text-anchor="middle" fill="#0f6e56" font-size="13">α</text><text x="129.88" y="86.02" text-anchor="middle" fill="#0f6e56" font-size="13">α</text><text x="100.1" y="79.8" text-anchor="middle" fill="#d97706" font-size="11">180°−α</text><text x="268" y="44" text-anchor="middle" fill="#0f172a" font-size="12">(d)</text><text x="268" y="138" text-anchor="middle" fill="#0f172a" font-size="12">(d′)</text></g>
+<line x1="18" y1="52" x2="282" y2="52" stroke="#0f172a" stroke-width="2.5"/><line x1="18" y1="120" x2="282" y2="120" stroke="#0f172a" stroke-width="2.5"/><line x1="202" y1="32" x2="98" y2="141" stroke="#0f172a" stroke-width="2.5"/><path d="M 160 52 A 22 22 0 0 0 166.92 68.02" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M 140 120 A 22 22 0 0 0 133.08 103.98" fill="none" stroke="#0f6e56" stroke-width="2"/><path d="M 136.5 100.34 A 27 27 0 0 0 91 120" fill="none" stroke="#d97706" stroke-width="2"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="149.11" y="66.64" text-anchor="middle" fill="#0f6e56" font-size="13">α</text><text x="152" y="110" text-anchor="middle" fill="#0f6e56" font-size="13">α</text><text x="100.1" y="79.8" text-anchor="middle" fill="#d97706" font-size="11">180°−α</text><text x="268" y="44" text-anchor="middle" fill="#0f172a" font-size="12">(d)</text><text x="268" y="138" text-anchor="middle" fill="#0f172a" font-size="12">(d′)</text></g>
 </svg>
 
 > ⚠️ أخطرُ فخٍّ في الدرس: اعتبارُ **المتحالفتَين داخليًّا متساويتَين**. المتبادلتان داخليًّا متساويتان، أمّا المتحالفتان (على نفس الجهة) فـ **متكاملتان** — مجموعهما 180°، لا متساويتان.
 
-> 🗡️ حيلةُ التمييز: المتبادلتان تُرسمان على شكل حرفَي **Z** (متساويتان)، والمتحالفتان على شكل حرف **U/C** (متكاملتان، مجموعهما 180°).
+> 🗡️ حيلةُ التمييز: المتبادلتان تُرسمان على شكل حرف **Z** (متساويتان)، والمتحالفتان على شكل حرف **U/C** (متكاملتان، مجموعهما 180°).
 
 ## 🔓 شروط التوازي (القاعدة العكسية)
 

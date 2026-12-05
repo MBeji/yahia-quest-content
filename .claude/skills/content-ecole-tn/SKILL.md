@@ -141,6 +141,26 @@ international notation** — Western digits (0–9), LTR formulas, SI units — 
 French/English content. Arabic prose wraps standard math; never Arabic-Indic digits or arabized
 notation. Hard rule: `content-engine/references/math-and-notation.md`.
 
+## Petits lecteurs (1ère–4ème de base) — tashkīl complet, toujours (2026-12-02)
+
+L'élève de 6 à 9 ans lit **seul** : tout texte arabe de ces quatre niveaux (cours, résumé, titre,
+description, énoncé, options, explication) s'écrit **entièrement vocalisé, fins de mots comprises**
+(إعراب juste), comme les manuels CNP. Le corpus existant l'est depuis le 2026-12-02 (#969) ; un
+ajout non vocalisé le ferait régresser. Trois exceptions, et seulement elles :
+
+- **Coran** : la citation reste telle que la source قالون la donne (§ suivant) — jamais vocalisée
+  de mémoire ;
+- **mot-cible d'une question de forme** (حركة، تنوين، شدّة، همزة، تاء مربوطة/مفتوحة، مقاطع…) :
+  il garde exactement les signes qui ne donnent pas la réponse ;
+- **découpages syllabiques et transcriptions de prononciation** (« شَ ـ مْ ـ س »، « كِتابُن ») :
+  objets d'étude, intacts.
+
+Toutes les options d'une question au même degré de vocalisation : une seule option vocalisée est
+un indice de forme. Conventions des manuels : rien sur l'alif de « ال » ni sur la hamzat al-waṣl,
+pas de sukūn sur les lettres de prolongation, tanwīn al-fatḥ sur la lettre avant l'alif. L'app
+affiche ces niveaux en registre « petit lecteur » (gros corps, face arrondie — `isYoungReaderGrade`
+du moteur) : la vocalisation y est lisible, elle doit donc être juste.
+
 ## Texte coranique — رواية قالون عن نافع (مصحف الجمهورية التونسية), jamais حفص
 
 **Toute آية du Coran dans le contenu scolaire — éducation islamique en premier lieu, mais aussi toute

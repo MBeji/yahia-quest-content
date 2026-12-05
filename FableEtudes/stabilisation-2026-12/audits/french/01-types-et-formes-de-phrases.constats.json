@@ -1,0 +1,73 @@
+{
+  "matiere": "french",
+  "chapitre": "01-types-et-formes-de-phrases",
+  "questions_auditees": 38,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — toutes les règles, exemples, pièges et « vérifie » re-dérivés (négation encadrant l'auxiliaire, de après pas, passif au temps de l'actif, on → pas d'agent, c'est… qui/que, accord avec ce sont… qui) : aucun faux.",
+    "teste_donc_enseigne": "ok — chaque notion testée (4 types, négations lexicales encore/plus, quelqu'un/personne, toujours/jamais, personne sujet, pas de / pas beaucoup de / nom sans article, verbe pronominal, passif et temps, on, emphase sujet/COD/pluriel, description type + formes cumulées) est enseignée.",
+    "clarte_pour_l_age": "ok — patron notion respecté, tableaux, exemples à étapes justifiées ; adapté à la 9e.",
+    "fidelite_fiche": "un écart terminologique : la fiche (oral, p. 9-10) écrit « forme interrogative (interrogation directe / indirecte) », alors que le cours marque cette expression comme une erreur (voir constat P1)."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🧭 Décrire une phrase : un type et ses formes",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le piège déclare fautive l'expression « forme interrogative », que le programme officiel emploie lui-même (fiche programme/9eme-base/francais.md § 2.4, Oral p. 9-10 : « forme interrogative (interrogation directe / indirecte) »). Un élève qui reprend la terminologie du programme se voit dire qu'il se trompe. Doute : la fiche emploie peut-être « forme » au sens large ; le cadre « 4 types + formes » du chapitre reste cohérent et les questions (quiz.json#5, 01-pratique.json#6) restent justes puisque leurs phrases ne sont pas interrogatives. D'où P1 et non P0 ; le piège gagne à viser la vraie erreur (oublier la forme) plutôt qu'un mot du programme.",
+      "preuve": "content/programmes-officiels/programme/9eme-base/francais.md l. 209 : « forme interrogative (interrogation directe / indirecte) » ; cours.md l. 281-282 : « est à la forme interrogative. » ✗ L'interrogation est un type, pas une forme.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "« _N'as-tu jamais lu ce livre ?_ est à la forme interrogative. » ✗ L'interrogation est un\n**type**, pas une forme. ✓ La phrase est de **type interrogatif** et de **forme négative**.",
+        "apres": "« _N'as-tu jamais lu ce livre ?_ est une phrase interrogative, un point c'est tout. » ✗ On a\ndonné le **type** et oublié la **forme**. ✓ La phrase est de **type interrogatif** et de **forme négative** (_ne… jamais_)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-examens-2011-2024-forme-negative-qui-garde-le-sens.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« toujours » est polysémique (« sans cesse » → ne… jamais, ou « encore » → ne… plus, qui est le distracteur d). La clé « ne… jamais » est celle de l'examen 2023 technique (la phrase b du même item porte « encore », ce qui fixe le sens « sans cesse » pour a) et le sens « habitude » est le plus naturel ici ; mais l'énoncé isolé ne dit pas quel sens retenir. Préciser « toujours (= à chaque fois) » lèverait le doute.",
+      "preuve": "Examen 2023 technique, ex. 2 q. 2 : a. « …toujours de bonne heure… », b. « …encore devant les fourneaux » — deux négations différentes attendues.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(Examen 2023 technique) Phrase : « Henri se rend toujours de bonne heure dans sa boulangerie. » Quelle phrase dit le contraire exact, à la forme négative ?",
+        "apres": "(Examen 2023 technique) Phrase : « Henri se rend toujours (= chaque jour, sans exception) de bonne heure dans sa boulangerie. » Quelle phrase dit le contraire exact, à la forme négative ?"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Deux distracteurs de remplissage (« Une question », « Une exclamation ») qu'aucune confusion plausible sur « ne… plus » n'encode : l'item se réduit à un choix entre deux options.",
+      "preuve": "Le sens d'une négation lexicale se confond avec d'autres négations (ne… pas encore, ne… jamais, ne… pas), pas avec un type de phrase.",
+      "correction": {
+        "champ": "options.c.text / options.d.text",
+        "avant": "Une question | Une exclamation",
+        "apres": "Une action qui n'a pas encore commencé | Une action qui se produit rarement"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication s'appuie d'abord sur le point d'exclamation, alors que le cours enseigne que la ponctuation ne décide pas du type ; citer le mot exclamatif « quelle » serait plus cohérent.",
+      "preuve": "cours.md § Les quatre types : « La ponctuation ne décide pas du type ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase exprime une émotion et se termine par un point d'exclamation : elle est exclamative.",
+        "apres": "La phrase s'ouvre sur le mot exclamatif « quelle » et exprime une émotion (l'admiration) : elle est exclamative. Le point d'exclamation confirme, mais ne suffit pas à lui seul."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json, exercices/05-entrainement.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampe de difficulté non monotone (02-boss : 2,3,2,3,2,3 ; 05-entrainement : 1,3,2,2,2,3) ; l'émission triée par difficulté réordonne les questions (sans chaîne décomposée ici, donc sans effet sur le sens).",
+      "preuve": "Champs difficulty lus dans les fichiers.",
+      "correction": null
+    }
+  ],
+  "verdict": "Chapitre juste : 38/38 clés confirmées, explications exactes, cours exact et complet ; un écart terminologique avec la fiche (« forme interrogative ») à arbitrer, le reste est cosmétique."
+}

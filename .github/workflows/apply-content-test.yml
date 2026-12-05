@@ -155,8 +155,13 @@ jobs:
           set -euo pipefail
           for f in ${{ steps.plan.outputs.files }}; do
             echo "→ ${f}"
+            # Aucun verrou attendu plus de 10 s (panne du 2026-12-02, constat S1/R1) : un sujet en
+            # file derrière une longue lecture mettait toute l'API en file derrière lui. Au-delà,
+            # l'instruction échoue, la transaction du sujet est annulée, le run rougit et se rejoue.
+            # SET LOCAL dans la transaction (pas PGOPTIONS : le pooler peut refuser `options`).
             psql "${TEST_SUPABASE_DB_URL}" \
-              --set ON_ERROR_STOP=1 --single-transaction -q -f "${f}"
+              --set ON_ERROR_STOP=1 --single-transaction -q \
+              -c "SET LOCAL lock_timeout = '10s'" -f "${f}"
           done
 
       - name: Journaliser la release

@@ -1,0 +1,41 @@
+{
+  "matiere": "math-8eme",
+  "chapitre": "04-mua3adalat-daraja-oula",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples résolus, vérifications et pièges re-dérivés (−3x + 2 = 11 → −3 ; (3/4)x + 2 = 8 → 8 ; x/2 − 3 = 4 → 14 ; 1,2x − 5 = 7 → 10 ; (1/3)x + (1/4)x = 14 → 24 ; rectangle 8x − 4 = 44 → 6 ; piège 6 × 3/4 = 4,5) : tous justes",
+    "teste_donc_enseigne": "un écart : l'inconnue dans les deux membres (06-defi-elite#1, 5x + 2 = 3x + 10) n'est jamais montrée dans le cours ; les « équations à paramètre » (04-defi#6, 06-defi-elite#6) se résolvent par substitution + méthode enseignée, acceptable",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (aucune fiche math dans content/programmes-officiels/programme/8eme-base/)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-defi-elite.json#1",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question demande de résoudre 5x + 2 = 3x + 10 (inconnue dans les deux membres) ; le cours ne traite que ax + b = c et le regroupement de termes semblables dans un même membre. Le transfert d'un terme en x d'un membre à l'autre n'est ni énoncé ni illustré (le titre de la mission l'annonce pourtant : « مجهولٌ على الطرفَين »).",
+      "preuve": "Clé juste : 5x − 3x = 10 − 2 → 2x = 8 → x = 4 ; vérif. 22 = 22. Recherche dans cours.md et resume.md : aucune équation à x dans les deux membres, aucune phrase sur le passage d'un terme en x de l'autre côté.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ لا تجمع المقامات! (1/3) + (1/4) = 7/12، لا 2/7 ولا 1/7. وحِّد المقامَ دائمًا قبل الجمع.",
+        "apres": "> ⚠️ لا تجمع المقامات! (1/3) + (1/4) = 7/12، لا 2/7 ولا 1/7. وحِّد المقامَ دائمًا قبل الجمع.\n\n**وإذا ظهر المجهولُ في الطرفَين** نطبّق مبدأ التوازن: نطرح الحدَّ الحرفيَّ نفسَه من الطرفَين لنجمع الحدودَ الحرفيّة في طرفٍ والعدديّةَ في الآخر.\n\n**مثال محسوب**: حلّ المعادلة 4x + 1 = x + 7 → 4x − x = 7 − 1 → 3x = 6 → x = 2. **التحقّق**: 4 × 2 + 1 = 9 و 2 + 7 = 9 ✓"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚖️ مبدأُ توازن المعادلة",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "La formule du principe d'équilibre emploie les lettres a et b (« إذا كان a = b ») alors que tout le chapitre réserve a et b au coefficient et au terme constant de ax + b = c : collision de notation pour un élève de 8ème.",
+      "preuve": "Lecture : même section que la forme ax + b = c, lettres réutilisées avec un autre sens.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "$$ إذا كان a = b فإنّ a + k = b + k وa − k = b − k $$",
+        "apres": "$$ إذا كان A = B فإنّ A + k = B + k وA − k = B − k $$"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 41/41 clés confirmées, explications et cours exacts ; un seul écart d'enseignement (inconnue dans les deux membres) à combler dans le cours."
+}
