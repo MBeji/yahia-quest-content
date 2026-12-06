@@ -10,7 +10,7 @@ La matière vivante comporte trois groupes de substances organiques : les **gluc
 
 | Substance recherchée                     | Manipulation                                       | Résultat                                                |
 | ---------------------------------------- | -------------------------------------------------- | ------------------------------------------------------- |
-| **Amidon** (tubercule de pomme de terre) | ajouter quelques gouttes d'**eau iodée**           | coloration **bleue foncée**                             |
+| **Amidon** (tubercule de pomme de terre) | ajouter quelques gouttes d'**eau iodée**           | coloration **bleu foncé**                             |
 | **Glucose** (jus de raisin)              | ajouter de la **liqueur de Fehling** et chauffer   | **précipité rouge brique**                              |
 | **Gluten** (graines de fève, de haricot) | recouvrir de **CuSO₄**, vider, ajouter de la soude | coloration **violette**                                 |
 | **Huile** (olive)                        | frotter l'échantillon sur un papier                | **tache translucide** qui ne disparaît pas à la chaleur |
@@ -143,7 +143,7 @@ Les vaisseaux de la sève élaborée forment le **phloème** : ce sont des **tub
 
 Dans quel sens circule cette sève ? Découpe **en anneau** l'écorce d'une tige : la plante reste alimentée en sève brute et la photosynthèse continue. Quelques heures plus tard, les substances organiques sont **anormalement abondantes au-dessus** de la zone décortiquée ; plusieurs semaines plus tard, un **bourrelet de cicatrisation** s'y est formé, **au-dessus** lui aussi. La sève élaborée était donc en train de **descendre** et l'anneau l'a bloquée.
 
-La **sève élaborée** est la solution contenant les produits de la photosynthèse. Elle est distribuée à **tous les organes** — notamment vers le bas, vers les racines et les organes de réserve — à l'inverse de la sève brute, qui ne fait que monter. Une partie des molécules est dégradée pour produire l'énergie des fonctions vitales ; une autre est stockée : dans le tubercule de pomme de terre, l'eau iodée révèle des **amyloplastes**, ces cellules où l'amidon est mis en réserve.
+La **sève élaborée** est la solution contenant les produits de la photosynthèse. Elle est distribuée à **tous les organes** — notamment vers le bas, vers les racines et les organes de réserve — à l'inverse de la sève brute, qui ne fait que monter. Une partie des molécules est dégradée pour produire l'énergie des fonctions vitales ; une autre est stockée : dans les cellules du tubercule de pomme de terre, l'eau iodée révèle des **amyloplastes**, ces petits organites où l'amidon est mis en réserve.
 
 ## 📈 Les conditions optimales de la photosynthèse
 
