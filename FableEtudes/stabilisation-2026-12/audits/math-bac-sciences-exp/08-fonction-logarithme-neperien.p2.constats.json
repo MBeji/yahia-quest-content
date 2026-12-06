@@ -1,0 +1,66 @@
+{
+  "matiere": "math-bac-sciences-exp",
+  "chapitre": "08-fonction-logarithme-neperien",
+  "tranche": "2/2",
+  "questions_auditees": 98,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "audité par la tranche 1 (non jugé ici)",
+    "teste_donc_enseigne": "ok — les notions testées par les fichiers 09 à 17 sont enseignées : dérivée de ln(u) et u′/u, primitives de u′/u et de ln, primitive de ln²x, limite ln(1 + t)/t, croissances comparées, dérivabilité en 0 par le taux, étude avec fonction auxiliaire (cours.md du chapitre 8) ; bijection et réciproque (ch. 4), branches paraboliques et direction asymptotique (ch. 5), accroissements finis et point d'inflexion (ch. 3), intégration par parties et aires (ch. 7), annoncés comme acquis dans l'introduction",
+    "clarte_pour_l_age": "audité par la tranche 1 (non jugé ici)",
+    "fidelite_fiche": "audité par la tranche 1 (non jugé ici)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/10-examen-2020-controle-ex4-etude-x-x-ln-x-aires.json#13",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "f est définie sur [0 ; +∞[ avec f(0) = 0 (énoncé), donc (Γ) et Δ : y = x ont DEUX points communs, O(0 ; 0) et (1 ; 1). La clé « (Γ) est au-dessus de Δ, avec contact au seul point d'abscisse 1 » est littéralement fausse sur l'ensemble de définition annoncé ; aucune option n'est alors exacte. L'explication se place implicitement sur ]0 ; +∞[ (« Comme x > 0 »), comme le sujet officiel (« pour tout x > 0, f(x) − x = x g(x). En déduire la position relative »).",
+      "preuve": "f(x) − x = x(x − 1 − ln x) = x g(x) pour x > 0, ≥ 0, nul seulement en x = 1 ; et en x = 0 : f(0) − 0 = 0, donc O ∈ (Γ) ∩ Δ. Sur [0 ; +∞[ les points communs sont O et (1 ; 1) ; sur ]0 ; +∞[ seul (1 ; 1). Clé b juste seulement si l'on restreint à ]0 ; +∞[.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn sait que g(x) = x − 1 − ln x est positive ou nulle sur ]0 ; +∞[. Que dire de la position de (Γ) par rapport à la droite Δ d'équation y = x ?",
+        "apres": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn sait que g(x) = x − 1 − ln x est positive ou nulle sur ]0 ; +∞[. Pour x > 0, que dire de la position de (Γ) par rapport à la droite Δ d'équation y = x ?"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/09-examen-2019-principale-ex4-fonction-ln-racine-reciproque-suite.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication appelle ln 2 « le maximum », alors que f n'a pas de maximum : elle veut réfuter le distracteur « de f(0) = 0 à ln 2 seulement ». La phrase peut faire croire un instant à un maximum.",
+      "preuve": "f strictement croissante sur [0 ; +∞[, f(1) = ln 2, f → +∞ : ln 2 n'est ni maximum ni borne.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Le maximum ln 2 n'est que la valeur en 1 : f continue de croître au-delà.",
+        "apres": "La valeur ln 2 n'est que f(1) : f continue de croître au-delà, sans maximum."
+      }
+    },
+    {
+      "lieu": "exercices/14-examen-2022-controle-ex4-etude-x-ln-x-fonction-reciproque.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé est la seule option sans article (« branche parabolique… ») quand les trois distracteurs commencent par « une » : petite dissymétrie de forme (indice « option à part »), sans effet sur la justesse.",
+      "preuve": "Options a, b, c : « une branche… », « une asymptote… », « une asymptote… » ; clé d : « branche parabolique… ».",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "branche parabolique de direction (O, j), car f(x)/x → +∞",
+        "apres": "une branche parabolique de direction (O, j), car f(x)/x → +∞"
+      }
+    },
+    {
+      "lieu": "exercices/17-examen-2023-principale-ex3-suites-integrales-encadrement-limites.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« 1 est le majorant de 1/√(1 + x) » : 1 n'est qu'un majorant (le plus petit est 1/√2 sur cet intervalle).",
+      "preuve": "Pour 1 ≤ x ≤ 1 + 1/n, 1/√(1 + x) ≤ 1/√2 < 1.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "1 est le majorant de 1/√(1 + x)",
+        "apres": "1 est un majorant de 1/√(1 + x)"
+      }
+    }
+  ],
+  "verdict": "Tranche 2 (fichiers 09 à 17, 98 questions) : 98 accords à l'aveugle, aucune clé fausse ni explication fausse ; un énoncé à resserrer sur ]0 ; +∞[ (10#13), deux formulations perfectibles et une retouche de style."
+}

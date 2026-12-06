@@ -1,0 +1,29 @@
+{
+  "matiere": "gestion-bac-eco-gestion",
+  "chapitre": "01-notions-comptables",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés (42 000 ; 4 000/400/3 600/648/4 248 ; 2 500/100/2 400/432/2 832 ; 4 130÷1,18 = 3 500, 743,4 et 3 386,6 ; 1 888÷1,18 = 1 600 ; exemple 1 000/180/590/590) : justes",
+    "teste_donc_enseigne": "ok — flux, origine/destination, partie double, journal, charges/produits/résultat, facture (remise, TVA, 601/4366/401, règlement partiel), TTC→HT, apports multiples : tout est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à la section I (p. 10-20) de la fiche : vocabulaire officiel, comptes 601/4366/401, TVA 18 %, classes 6 et 7"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Ordre attendu s1 (calculer les montants) → s2 (repérer les comptes d'emploi et de ressource). Les deux étapes sont indépendantes telles qu'écrites : repérer que 601 et 4366 sont des emplois et 401 la ressource ne demande aucun montant, et l'analyse emploi/ressource avant le calcul est même l'ordre du cours (§ Origine et destination, puis § Partie double). L'ordre s2 → s1 → s3 → s4 est donc défendable et serait compté faux. Doute : la section « De la facture d'achat à l'écriture » calcule d'abord ; d'où P1 et non P0.",
+      "preuve": "s3 (écrire l'article) dépend de s1 et s2 ; s4 dépend de s3 ; mais aucun lien n'impose s1 avant s2 : 601/4366/401 sont identifiables sur la seule nature de l'opération (achat de matières à crédit avec TVA).",
+      "correction": {
+        "champ": "options.s2.text",
+        "avant": "Repérer les comptes d'emploi (601 et 4366) et le compte de ressource (401)",
+        "apres": "Répartir les montants calculés : net commercial et TVA aux emplois (601 et 4366), net à payer à la ressource (401)"
+      },
+      "suite": "corrigé"
+    }
+  ],
+  "verdict": "Chapitre juste : 29/29 clés confirmées, cours exact et fidèle à la fiche ; une seule question d'ordonnancement à rendre univoque."
+}

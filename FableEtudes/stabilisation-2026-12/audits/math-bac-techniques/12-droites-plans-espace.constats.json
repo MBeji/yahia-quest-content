@@ -1,0 +1,28 @@
+{
+  "matiere": "math-bac-techniques",
+  "chapitre": "12-droites-plans-espace",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés : déterminant 10 (A, B, C, D non coplanaires), m = −1, droite du drone et points C/F, forme cartésienne 2x − 3y − 7 = 0 ; 2x + z − 7 = 0, passages cartésien ↔ paramétrique, câbles sécants en I(3, 1, 1), sécantes en I(2, 2, 0), plan 5x − y + 3z − 11 = 0, plan 2x + 4y − z − 3 = 0, plans parallèles/sécants, laser I(3, 5, 2), D′ strictement parallèle / D″ incluse, section du tétraèdre x + 5y + 3z − 2 = 0 avec M(2, 0, 0) et S(0, 2/5, 0), trois plans en (1, 2, 3) et (2, 1, 2). Figure de la section vérifiée par projection affine (P, Q, R, S, M exacts) ; parallélogramme ABD′C exact",
+    "teste_donc_enseigne": "ok — déterminants d'ordre 2 et 3, coplanarité de points, représentations paramétriques et cartésiennes, positions relatives (deux droites, deux plans, droite/plan, trois plans), plan dirigé par deux vecteurs, section par le repère (B, BC⃗, BD⃗, BA⃗) : tout est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — chapitre 12 du manuel 222451 (p.257–274), repère non nécessairement orthonormé, produit scalaire renvoyé au chapitre suivant"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication présente les trois distracteurs comme « une valeur reportée dans la mauvaise droite » ; c'est exact pour (9, 1, 3) (λ = 2 dans D′) et (0, 1, 0) (μ = −1 dans D), mais (2, −1, 4) = D pour λ = 1 ne provient d'aucune des valeurs trouvées (λ = 2, μ = −1) reportée dans l'autre droite : c'est plutôt une erreur de signe sur μ (λ = −μ). Diagnostic approximatif, clé et calcul justes.",
+      "preuve": "Solution : λ = 2, μ = −1, point (3, −2, 6). D(λ = 1) = (2, −1, 4) ; 1 = −μ, pas une valeur trouvée reportée dans la mauvaise droite.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "et (2, −1, 4) est D pour λ = 1.",
+        "apres": "et (2, −1, 4) est D pour λ = 1, valeur obtenue en changeant le signe de μ."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 29/29 clés confirmées, cours, figures et explications exacts ; une seule imprécision de diagnostic (P2)."
+}

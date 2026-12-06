@@ -1,0 +1,31 @@
+{
+  "matiere": "math-bac-techniques",
+  "chapitre": "10-nombres-complexes",
+  "questions_auditees": 30,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque exemple, piège et « vérifie » re-dérivé (produit/quotient, i^n, modules 128 et 5/2, arguments, [r,θ], cos/sin 5π/12, cos²x sin x, cos 3x, sin 3x, triangle rectangle isocèle, alignement, ensembles x+y=2 et (x−1)²+(y−1)²=2, médiatrice x+3y=4) ; figures vérifiées par leurs coordonnées (conjugué, OM=5/MN=2√5, arc 3π/4, polaire π/3, produit zz′ en 5π/12, Euler, triangle A/B/C, cercle de diamètre [AB] et point M sur le cercle)",
+    "teste_donc_enseigne": "ok — toutes les notions testées (quotient, i^n, module du conjugué, arguments, formes trig./exp., inégalité triangulaire et cas d'égalité, linéarisation, perpendicularité par quotient, médiatrice, cercle de diamètre, carré direct par multiplication par i, intégrale après linéarisation) sont enseignées",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme au §2.10 de la fiche (encadrés, Euler, Moivre, linéarisation, colinéarité/orthogonalité, ensembles de points présents dans les activités et exercices du manuel)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur 7π/12 est faux : un mauvais signe sur l'argument du numérateur (π/3 au lieu de −π/3) donne π/3 − π/4 = π/12, pas 7π/12. La valeur 7π/12 s'obtient en retranchant dans le mauvais ordre (arg du dénominateur − arg du numérateur), c'est-à-dire l'argument de l'inverse. La clé et le reste de l'explication sont justes ; P1 plutôt que P0 car seul le commentaire d'un distracteur est en cause.",
+      "preuve": "arg(1 − i√3) = −π/3, arg(1 + i) = π/4. Clé : −π/3 − π/4 = −7π/12 ✓. Signe du numérateur faux : π/3 − π/4 = π/12 ≠ 7π/12. Ordre inversé : π/4 − (−π/3) = 7π/12 = arg((1 + i)/(1 − i√3)).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "7π/12 vient d'un mauvais signe pour l'argument du numérateur ;",
+        "apres": "7π/12 retranche dans le mauvais ordre, π/4 − (−π/3), et donne l'argument de l'inverse (1 + i)/(1 − i√3) ;"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session (précédent C2 : distracteur attribué à un calcul qui ne le donne pas) ; refait : π/3 − π/4 = π/12 ≠ 7π/12 = π/4 + π/3",
+      "suite": "corrigé"
+    }
+  ],
+  "verdict": "Chapitre juste : 30/30 clés confirmées, cours et figures exacts ; une seule explication de distracteur à rectifier (P1)."
+}

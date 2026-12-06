@@ -1,0 +1,53 @@
+{
+  "matiere": "math-bac-info",
+  "chapitre": "01-suites-reelles",
+  "questions_auditees": 32,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés (tₙ, wₙ = (n+2)/3ⁿ, Syracuse u₀ = 6, cₙ = 20n/(n²+9), n² − 6n, vₙ alternée, aₙ rang 500, rang 60 de l'algorithme, √(n²+8n) − n → 4, sₙ ≤ 2, √(4uₙ+5) → 5, escalier SVG recalculé, uₙ = 2 + 7(−1/2)ⁿ, 2/(n+2), 6ⁿ − 1, 6 − (2/3)ⁿ) ; une généralisation abusive dans resume.md (voir constat)",
+    "teste_donc_enseigne": "ok — sommes et produits télescopiques, récurrence à deux pas, suite homographique, rang par inégalité/algorithme, Syracuse : tous enseignés",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme aux encadrés et aux bornes de scope du chapitre 1 (récurrence d'ordre 2 = Ex. 19, produit télescopique = Ex. 10 de la fiche)"
+  },
+  "constats": [
+    {
+      "lieu": "resume.md",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La puce « Suites monotones bornées » affirme « un majorant n'est pas la limite ». Lu littéralement, c'est faux : pour une suite croissante convergente, la limite est elle-même un majorant (uₙ = 2 − 1/n est majorée par 2, qui est sa limite ; c'est d'ailleurs le contre-exemple de 03-revision.json#5). Le cours dit correctement que le théorème ne donne pas la valeur. Doute P0/P1 : l'intention (« pas forcément ») est claire, d'où P1.",
+      "preuve": "uₙ = 2 − 1/n (n ≥ 1) est croissante, uₙ ≤ 2 pour tout n, donc 2 est un majorant, et lim uₙ = 2 : un majorant peut être la limite.",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "le théorème donne l'existence de la limite, pas sa valeur, et un majorant n'est pas la limite ;",
+        "apres": "le théorème donne l'existence de la limite, pas sa valeur, et un majorant n'est pas forcément la limite ;"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔒 Suite majorée, minorée, bornée",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Cas limite : un nombre voisin de la limite n'est pas un majorant » est trop général : 2,01, voisin de la limite 2 de aₙ, est un majorant. Il s'agit d'un nombre inférieur à la limite d'une suite croissante.",
+      "preuve": "aₙ = 2 − 5/(n + 1) < 2 < 2,01 pour tout n.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Cas limite : un nombre voisin de la limite n'est pas un majorant.",
+        "apres": "Cas limite : un nombre inférieur à la limite, même très voisin, n'est pas un majorant d'une suite croissante."
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Pour quelle valeur de n le quotient u/v n'est-il pas défini ? » : d'après la définition du cours, la suite quotient u/v n'existe que si vₙ ≠ 0 pour tout n ; ce qui n'est pas défini en n = 3, c'est le terme uₙ/vₙ. Réponse univoque, formulation à préciser.",
+      "preuve": "n² − 9 = 0 ⟺ n = 3 dans ℕ ; clé a juste.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Pour quelle valeur de n le quotient u/v n'est-il pas défini ?",
+        "apres": "Pour quelle valeur de n le terme uₙ/vₙ n'est-il pas défini ?"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 32/32 clés confirmées, explications exactes, cours re-dérivé sans erreur ; une seule généralisation fausse au résumé (P1) et deux formulations à préciser."
+}

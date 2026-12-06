@@ -1,0 +1,19 @@
+{
+  "matiere": "math-bac-eco-gestion", "chapitre": "10-graphes", "questions_auditees": 32,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — re-dérivé : degrés des bornes (somme 10, 5 arêtes), chaîne eulérienne P-Q-R-S-P-R, cycle O-M-N-O-P-Q-O, γ = 3 du salon et γ = 2 du cycle UVWX, tableau de Dijkstra (S-A-B-C-D-T = 19 km, poids de la figure vérifiés), matrice X-Y-Z-W, A² et A³ (2 en (Z, Y) et en (Z, Z), recalculés par script), distance A-E = 3 et (A + I)³ > 0 (script), p₁ = (0,5 0,5), p₂ = (0,55 0,45), état stable (0,6 0,4) et (0,75 0,25), piège M × p₀ = (0,44 ; 0,54) : aucun écart",
+    "teste_donc_enseigne": "ok — degrés, critères eulériens non orientés et orientés, coloration et bornes de γ, Dijkstra, matrice associée, puissances, distance et diamètre, transition et état stable sont tous enseignés",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à la fiche m10 (critères eulériens orientés d⁺/d⁻, γ(G) entre ordre des sous-graphes complets et Δ + 1, Dijkstra, distance et diamètre par les puissances, graphes probabilistes)"
+  },
+  "constats": [
+    {"lieu": "exercices/01-pratique.json#4", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'option c écrit « 0 impair donne un cycle » : le nom « sommet » manque, la phrase se lit avec effort (« 0 impair » ressemble à un nombre impair). Juste et univoque dans le contexte.",
+     "preuve": "Le critère enseigné porte sur le nombre de sommets de degré impair (cours § Chaînes et cycles eulériens).",
+     "correction": {"champ": "options.c.text",
+                    "avant": "Conclure : 0 impair donne un cycle, 2 une chaîne, plus de 2 aucun parcours",
+                    "apres": "Conclure : 0 sommet impair donne un cycle, 2 une chaîne, plus de 2 aucun parcours"}}
+  ],
+  "verdict": "Chapitre juste : 32 clés confirmées à l'aveugle (puissances de matrices et suites probabilistes recalculées par script), explications et cours exacts ; une seule retouche de formulation (P2)."
+}

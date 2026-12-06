@@ -1,0 +1,132 @@
+{
+  "matiere": "math-bac-math",
+  "chapitre": "09-equations-differentielles",
+  "questions_auditees": 53,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok : tous les exemples résolus re-dérivés (Cauchy y′ − y/2 = 0, −3y′ − y = 0 en ln 8, y′ + 3y + 3/4 = 0, circuit L-r, carbone 14 ≈ 4223 ans, Newton a ≈ −0,0270, y″ + 9y = 0 et forme cos(3x − π/6), y″ + 2y = 0, mobile 2 sin(πt/2), y′ + 2y = x², y″ = 2y′) ; les quatre figures sont vraies (coordonnées recalculées). Seule inexactitude : « Quatre lignes de mémoire » pour une liste de cinq types (P2).",
+    "teste_donc_enseigne": "ok : chaque notion testée est enseignée (y′ = f(x), ke^(ax), Cauchy, −b/a, demi-vie, Newton et seuil, y″ + ω²y, deux conditions, r cos(ωx − φ) avec cos φ = B/r, période 2π/ω, solution particulière imposée, z = y′). Les questions de transfert (équation intégrale, changement g = 1/f) sont guidées et ne mobilisent que des outils enseignés (dérivée de x ↦ ∫₀ˣ f, chapitre 6).",
+    "clarte_pour_l_age": "ok pour le Bac : prose claire et dense, vérification systématique par réinjection. Remarque hors grille : le cours n'emploie pas les blocs typés du patron (::: definition / exemple / verifie) — théorèmes en citation, exemples en italique, aucun « vérifie sur place ».",
+    "fidelite_fiche": "ok : vocabulaire et théorèmes repris verbatim de la fiche §2.9 (manuel 222445 p.190–195), exemples des activités (2y′ + 3y = 0, f(0) = −3 ; e^(−2x) + 3 ; carbone 14 à 60 % ; y″ + 9y = 0 avec f(0) = √3/2, f′(0) = 3/2) ; rien hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/07-annales-bac.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur « y′ = 2y + 1 » affirme un calcul faux : substituer f′ = f² + 2f ne donne pas 2g + 1 mais −2g − 1. La clé (y′ = 2y − 1) et le reste de l'explication sont justes.",
+      "preuve": "g = 1/f, g′ = −f′/f². Avec f′ = f² + 2f (lecture y′ − 2y = y²) : g′ = −(f² + 2f)/f² = −1 − 2/f = −2g − 1, soit y′ = −2y − 1, et non y′ = 2y + 1. Avec la bonne relation f′ = f² − 2f : g′ = −(f² − 2f)/f² = −1 + 2g ; c'est en écrivant −f²/f² = +1 qu'on obtient 2g + 1. L'explication annonce donc un résultat de substitution faux. (Doute sur la gravité : l'erreur porte sur le diagnostic d'un distracteur, pas sur la clé ; mais l'explication affirme un calcul faux, d'où P0.)",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La proposition y′ = 2y + 1 est juste sur le terme en y mais garde +1 : elle a substitué f′ = f² + 2f, c'est-à-dire lu (E) comme y′ − 2y = y².",
+        "apres": "La proposition y′ = 2y + 1 est juste sur le terme en y mais garde +1 : elle a simplifié −f²/f² en +1 au lieu de −1."
+      },
+      "arbitrage": "confirmé par la session : g′ = −(f² + 2f)/f² = −1 − 2g (calcul refait)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur « f(x) = −(1/9)e^(−3x) − x/3 + 1/9 » dit qu'il est « décroissante alors que f′ = z doit rester positive ». Sur ℝ c'est faux des deux côtés : la vraie dérivée z(x) = (1/3)(1 − e^(−3x)) est négative pour x < 0, et le distracteur est croissant sur ]−∞, 0]. L'affirmation n'est vraie que sur [0, +∞[. P1 et non P0 : vraie sur la demi-droite qu'un élève lit naturellement, la clé n'est pas touchée.",
+      "preuve": "Clé : z = −(1/3)e^(−3x) + 1/3 = (1/3)(1 − e^(−3x)) ; z(−1) = (1/3)(1 − e³) ≈ −6,36 < 0. Distracteur : dérivée (1/3)e^(−3x) − 1/3 = −z, positive pour x < 0. Formulation exacte sur ℝ : la dérivée du distracteur est l'opposée de z.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "puis la réponse « f(x) = −(1/9)e^(−3x) − x/3 + 1/9 », décroissante alors que f′ = z doit rester positive.",
+        "apres": "puis la réponse « f(x) = −(1/9)e^(−3x) − x/3 + 1/9 », dont la dérivée (1/3)e^(−3x) − 1/3 est exactement l'opposée de la bonne fonction z = −(1/3)e^(−3x) + 1/3."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'explication désigne les affirmations par leur lettre (« Seule l'affirmation b est vraie », « L'affirmation a/c/d est fausse ») alors que les options sont mélangées à l'affichage : l'élève lit une lettre qui ne correspond pas à ce qu'il voit.",
+      "preuve": "Les lettres sont exactes dans le fichier mais shuffleOptions les rend invisibles ; quality-bar § « Explanations name options by their text ».",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "Seule l'affirmation b est vraie ✓",
+          "apres": "Seule l'affirmation sur la solution nulle (f(0) = 0 et f′(0) = 0 imposent f = 0) est vraie ✓"
+        },
+        {
+          "champ": "explanation",
+          "avant": "L'affirmation a est fausse",
+          "apres": "L'affirmation sur 2cos x − 3sin x est fausse"
+        },
+        {
+          "champ": "explanation",
+          "avant": "L'affirmation c est fausse",
+          "apres": "L'affirmation sur la période 4 est fausse"
+        },
+        {
+          "champ": "explanation",
+          "avant": "L'affirmation d est fausse",
+          "apres": "L'affirmation « déterminée par la seule donnée de f(0) » est fausse"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Phrase d'ouverture trompeuse : « l'explication décrit donc un raisonnement volontairement faux » — c'est l'énoncé qui contient la copie fautive, l'explication, elle, est juste.",
+      "preuve": "Lecture du champ explanation : toutes les affirmations qui suivent sont exactes (B = r cos φ, A = r sin φ, φ = −π/4).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Ceci est une chasse à l'erreur : la solution proposée contient une faute plantée, l'explication décrit donc un raisonnement volontairement faux.",
+        "apres": "Ceci est une chasse à l'erreur : la solution proposée dans l'énoncé contient une faute plantée, qu'il s'agit de localiser."
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Diagnostic du distracteur « 3e^x + 3 » confus (« le bon terme constant en apparence mais le mauvais signe et un k qui ne compense rien ») ; seul le calcul final est clair.",
+      "preuve": "3e^x + 3 : f′ = 3e^x, f + 3 = 3e^x + 6 ; l'erreur est le signe du terme constant (+3 au lieu de −3), k est indifférent.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La réponse « x ↦ 3e^x + 3 » a le bon terme constant en apparence mais le mauvais signe et un k qui ne compense rien : f′(x) = 3e^x alors que f(x) + 3 = 3e^x + 6.",
+        "apres": "La réponse « x ↦ 3e^x + 3 » commet la même erreur de signe sur le terme constant, quel que soit k : f′(x) = 3e^x alors que f(x) + 3 = 3e^x + 6."
+      }
+    },
+    {
+      "lieu": "exercices/07-annales-bac.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication renvoie au « pointillé de mi-palier » de chaque courbe ; la figure ne trace que les deux paliers (50 et 100 mg), aucun pointillé à 25 mg.",
+      "preuve": "SVG : deux lignes pointillées seulement, y = 100 (50 mg) et y = 35 (100 mg).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Sur la figure, les deux courbes coupent leur pointillé de mi-palier à la même abscisse : la violette atteint 50 mg quand la verte atteint 25 mg.",
+        "apres": "Sur la figure, les deux courbes atteignent la moitié de leur palier à la même abscisse : la violette atteint 50 mg quand la verte atteint 25 mg."
+      }
+    },
+    {
+      "lieu": "exercices/05-mission-interactive.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication écarte a = −0,4 parce que « la figure montre une montée achevée en quelques centièmes de seconde » ; l'axe des temps de la figure n'est pas gradué, l'élève ne peut pas le lire (la figure est par ailleurs juste : tangente de pente 20, palier 0,4).",
+      "preuve": "SVG : aucune graduation sur l'axe t ; échelle implicite 23 px pour 0,01 s.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "alors que la figure montre une montée achevée en quelques centièmes de seconde",
+        "apres": "alors que la tangente de pente 20 atteint le palier 0,4 dès t = 0,02 s"
+      }
+    },
+    {
+      "lieu": "cours.md § Deux techniques que le bac réclame",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le récapitulatif liste cinq types (y′ = f(x), y′ = ay, y′ = ay + b, y″ + ω²y = 0, y″ = ay′ + b) puis annonce « Quatre lignes de mémoire ».",
+      "preuve": "Décompte du bloc 🗡️ final : cinq flèches.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Quatre lignes de mémoire",
+        "apres": "Cinq lignes de mémoire"
+      }
+    }
+  ],
+  "verdict": "Chapitre solide : 53/53 clés justes à l'aveugle, cours exact et fidèle à la fiche, figures vraies ; un diagnostic de distracteur faux (annales #2, P0) et un approximatif (boss #3, P1) à corriger, le reste est de la finition."
+}

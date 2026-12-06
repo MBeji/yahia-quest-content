@@ -1,0 +1,91 @@
+{
+  "matiere": "math-bac-sciences-exp",
+  "chapitre": "14-droites-plans-spheres",
+  "questions_auditees": 122,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — les 8 sections re-dérivées : chaque exemple (laser, intersection de deux droites, toit x + y + z − 3 = 0, plan (ABC) 5x − y + 3z − 8 = 0, drone d = 3 et H(1, 1, 1), droite commune Δ, D ∩ R = (3, 0, 5), radar, sphère par 4 points, sphère de diamètre [AB] et plan médiateur, positions P_d, cercle de centre H(2, −2, 1), plan tangent 2x + y + 2z − 18 = 0), chaque piège et chaque « vérifie » sont justes ; les figures sont vraies (paramètres α = −1/0/1/3 alignés, M = A + 0,45u + 0,4v, coupe R = 3, h = 2, r = √5 à l'échelle, angle droit inscrit).",
+    "teste_donc_enseigne": "ok — tout ce que testent quiz et missions est dans cours.md, ou dans le chapitre 13 (produit vectoriel, aire, distance point-droite, volume du tétraèdre), annoncé comme prérequis en tête du cours.",
+    "clarte_pour_l_age": "ok — registre Bac, sections ancrées, une notion par section, résumé fidèle (8 puces pour 8 sections).",
+    "fidelite_fiche": "ok — conforme à la fiche §2.14 (manuel 222434 p.48–62) : droite, plan, vecteur normal, positions relatives, sphère, intersection sphère-plan ; rien hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-examen-2016-controle-ex1-cube-produit-vectoriel-sphere-tangente.json#8",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La dernière phrase de l'explication est confuse : « comparer la distance au carré du rayon sans le carré » ne dit pas clairement quelle comparaison mène à la section (c'est d² = 3/7 comparé à R ≈ 0,65).",
+      "preuve": "d = 3/√21 ≈ 0,655, R = √(3/7) ≈ 0,655, R² = 3/7 ≈ 0,429. Comparer d² = 3/7 à R donne d² < R, d'où la fausse conclusion « section » ; comparer d à R² donnerait au contraire « aucun point commun ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "comparer la distance au carré du rayon sans le carré pourrait faire croire à une section",
+        "apres": "comparer le carré de la distance (3/7) au rayon lui-même (≈ 0,65) ferait croire à une section"
+      }
+    },
+    {
+      "lieu": "exercices/07-examen-2016-principale-ex1-plans-paralleles-sphere-volume-tetraedre.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Quelle condition portent les coordonnées de M ? » n'est pas idiomatique (des coordonnées ne « portent » pas une condition).",
+      "preuve": "Tournure correcte attendue : « Quelle condition vérifient les coordonnées de M ? ». Le sens reste compréhensible, la clé (x + y − z = 5 ou −7) est juste.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quelle condition portent les coordonnées de M ?",
+        "apres": "Quelle condition vérifient les coordonnées de M ?"
+      }
+    },
+    {
+      "lieu": "exercices/08-examen-2017-controle-ex1-cube-repere-plan-sphere-tangente.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication inverse les rôles : une droite ne « dirige » pas un vecteur, elle est dirigée par lui.",
+      "preuve": "Règle du cours (§ Le vecteur normal) : « Toute droite dirigée par n⃗ est alors perpendiculaire à P ». La clé (CD⃗ colinéaire à AE⃗ ∧ AG⃗) est juste : CD⃗(3, −3, 3) = (1/3)(9, −9, 9).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Une droite est perpendiculaire à un plan si elle dirige un vecteur normal à ce plan",
+        "apres": "Une droite est perpendiculaire à un plan si elle est dirigée par un vecteur normal à ce plan"
+      }
+    },
+    {
+      "lieu": "exercices/10-examen-2018-controle-ex1-tetraedre-plan-sphere-cercle-section.json#11",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La mission redéfinit E : à la question 10, E est le second point d'intersection de (AB) et du cercle (AE⃗ = −(3/11)AB⃗, comme dans le sujet officiel) ; à la question 11, E est le point tel que AE⃗ = −(5/4)AB⃗. Le calcul est juste (V′/V = 5/4), mais le même nom pour deux points dans un exercice qui annonce le sujet du Bac 2018 (où V′ = (3/11)V) peut dérouter.",
+      "preuve": "Les tétraèdres ont le sommet I et des bases coplanaires de sommet C : V′/V = AE/AB = 5/4 ✓. Sujet officiel 2018-controle, Ex. 1, 4/d : « V′ du tétraèdre AECI est égal à (3/11) V » avec AE⃗ = (−3/11)AB⃗.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Soit E un point de la droite (AB) tel que AE⃗ = −(5/4) AB⃗",
+        "apres": "Soit F un point de la droite (AB) tel que AF⃗ = −(5/4) AB⃗ (renommer aussi AECI → AFCI dans l'énoncé, et E → F dans l'explication)"
+      }
+    },
+    {
+      "lieu": "exercices/14-examen-2020-controle-ex2-plan-sphere-tangente-triangle-rectangle.json#9",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La justification du distracteur de vecteur directeur (1 ; 1 ; 1) est incohérente : la somme des coordonnées de A(1 ; 1 ; 2) vaut 4, elle ne donne pas le vecteur (1 ; 1 ; 1).",
+      "preuve": "AI⃗ = (−2 ; −2 ; −1) ; (1 ; 1 ; 1) ne lui est pas colinéaire, et aucune lecture de « somme des coordonnées de A » ne produit (1 ; 1 ; 1). La clé (x = 1 − 2t ; y = 1 − 2t ; z = 2 − t) est juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "la représentation de vecteur directeur (1 ; 1 ; 1) prend la somme des coordonnées de A comme direction",
+        "apres": "la représentation de vecteur directeur (1 ; 1 ; 1) part bien de A, mais ce vecteur n'est pas colinéaire à AI⃗"
+      },
+      "arbitrage_gravite": "P1",
+      "arbitrage": "reclassé P1 par la session : l'explication attribue le distracteur à une opération qui ne le produit pas (somme des coordonnées de A = 4) ; affirmation trop vague pour un P0, mais fausse et visible",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/10-examen-2018-controle-ex1-tetraedre-plan-sphere-cercle-section.json#6",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampe qui redescend : la question 6 (d2) suit des questions d3 et sera émise avant elles (tri par difficulté), alors que son explication s'appuie sur le rayon √5 calculé à la question 5. Même rampe descendante en 14-examen-2020-controle#6 (d2 après des d3), sans conséquence de lecture là-bas.",
+      "preuve": "Difficultés 10 : 2, 2, 3, 3, 3, 2, 3… ; 14 : 2, 2, 3, 3, 3, 2, 3…",
+      "correction": {
+        "champ": "difficulty",
+        "avant": "ordre actuel",
+        "apres": "à arbitrer par l'auteur (réordonner sans changer les clés, ou laisser)"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 122/122 accords à l'aveugle, aucune clé ni explication fausse, cours exact et complet ; seulement cinq formulations perfectibles (P2) et une remarque de rampe (P3)."
+}
