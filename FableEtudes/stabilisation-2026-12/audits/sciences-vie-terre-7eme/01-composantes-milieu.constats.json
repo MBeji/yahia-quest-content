@@ -1,0 +1,88 @@
+{
+  "matiere": "sciences-vie-terre-7eme",
+  "chapitre": "01-composantes-milieu",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une erreur de fait : les bactéries et champignons microscopiques sont rangés parmi les « الكائنات الحيوانية » (cours.md et resume.md) — voir constat P0",
+    "teste_donc_enseigne": "ok (seule 06-defi-elite#6 s'appuie sur « les grands arbres ont besoin de plus d'eau », non énoncé mais déductible du § توزّع الكائنات)",
+    "clarte_pour_l_age": "ok — phrases courtes, tableaux, exemples tunisiens ; pas de blocs ::: definition/exemple/verifie (patron de notion absent, hors de mon axe)",
+    "fidelite_fiche": "sans fiche (programmes-officiels/programme/7eme-base/ ne contient pas de SVT)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🐾 الحيوانات والكائنات الدقيقة",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le cours classe les bactéries et les champignons microscopiques parmi les « كائنات حيوانية » ; le résumé les range sous l'étiquette « الحيوانات ». C'est biologiquement faux : bactéries et champignons ne sont pas des animaux.",
+      "preuve": "Les bactéries sont des procaryotes (règne des bactéries), les champignons forment un règne à part (Fungi) ; ni l'un ni l'autre n'appartient au règne animal. La phrase « صنفين من الكائنات الحيوانية : … كائنات دقيقة … مثل البكتيريا وبعض الفطريات المجهرية » enseigne donc qu'une bactérie est un animal. Le titre de section (« الحيوانات والكائنات الدقيقة ») et les questions (03-revision#4, 01-pratique#4) les distinguent correctement ; seule cette phrase et la puce du résumé se trompent.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "يضمّ الوسط البيئي أيضًا صنفين من الكائنات الحيوانية:",
+          "apres": "يضمّ الوسط البيئي أيضًا، إلى جانب النباتات، صنفين آخرين من الكائنات الحيّة:"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الحيوانات**: **ظاهرة** (تُرى بالعين المجرّدة) و**كائنات دقيقة** (تُرى بالمجهر فقط: بكتيريا، فطريات مجهرية).",
+          "apres": "- **الحيوانات والكائنات الدقيقة**: حيوانات **ظاهرة** (تُرى بالعين المجرّدة) و**كائنات دقيقة** (تُرى بالمجهر فقط: بكتيريا، فطريات مجهرية)."
+        }
+      ],
+      "arbitrage": "session : confirmé — bactéries et champignons ne sont pas des animaux",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« البلّورة تكبر حجمها » : le verbe كَبُرَ est intransitif, il ne peut pas prendre « حجمها » comme complément ; le sujet grammatical est « حجمها » (masculin).",
+      "preuve": "Tournure correcte : « البلّورة يكبر حجمها » (جملة فعلية خبر للمبتدأ، الفاعل «حجمُها» مذكّر) ou « البلّورة تكبر بمرور الوقت ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "البلّورة تكبر حجمها بمرور الوقت. هل هي كائن حيّ؟",
+        "apres": "البلّورة يكبر حجمها بمرور الوقت. هل هي كائن حيّ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord : « تعيش السرخس » (féminin) alors que « السرخس » est masculin, et la même phrase reprend par « لا يمكنه » (masculin) et « نبات ».",
+      "preuve": "السرخس اسم مذكّر (يُقال : السرخس نباتٌ…) ; le verbe doit être « يعيش » ; l'énoncé se contredit lui-même (تعيش … يمكنه).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في غابة عين دراهم تعيش السرخس (نبات يحتاج رطوبة عالية باستمرار)، بينما لا يمكنه العيش في الواحة. فسّر ذلك بربط عاملين مناخيّين اثنين بمكوّنات الوسط.",
+        "apres": "في غابة عين دراهم يعيش السرخس (نبات يحتاج رطوبة عالية باستمرار)، بينما لا يمكنه العيش في الواحة. فسّر ذلك بربط عاملين مناخيّين اثنين بمكوّنات الوسط."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication : « … جزء من مجموعة الكائنات الحيّة (biocénose)، لا عاملًا مناخيًّا غير حيّ » — le terme coordonné par لا suit le خبر مرفوع « جزءٌ » et doit être au nominatif.",
+      "preuve": "«نوعُ الحيوانات … جزءٌ … لا عاملٌ مناخيٌّ» : العطف بـ«لا» يتبع المعطوف عليه في إعرابه (الرفع)، لا موجب للنصب.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نوع الحيوانات الموجودة جزء من مجموعة الكائنات الحيّة (biocénose)، لا عاملًا مناخيًّا غير حيّ.",
+        "apres": "نوع الحيوانات الموجودة جزء من مجموعة الكائنات الحيّة (biocénose)، لا عاملٌ مناخيٌّ غير حيّ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🌱 الكائنات الحيّة والكائنات غير الحيّة",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« لا واحدة منهما تتنفّس » est un calque ; « لا هذه ولا تلك تتنفّس » ou « كلتاهما لا تتنفّس » est plus idiomatique.",
+      "preuve": "Calque de « aucune des deux » signalé par content-audit § 6.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "لكن لا واحدة منهما تتنفّس أو تتغذّى أو تتكاثر",
+        "apres": "لكنّ كلتيهما لا تتنفّس ولا تتغذّى ولا تتكاثر"
+      }
+    }
+  ],
+  "verdict": "Clés justes partout (41/41) ; à corriger avant publication : une erreur de fait dans le cours et le résumé (bactéries et champignons présentés comme des animaux) et trois fautes d'arabe."
+}
