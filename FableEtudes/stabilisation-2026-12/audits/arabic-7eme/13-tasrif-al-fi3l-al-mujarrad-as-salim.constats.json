@@ -1,0 +1,125 @@
+{
+  "matiere": "arabic-7eme",
+  "chapitre": "13-tasrif-al-fi3l-al-mujarrad-as-salim",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une erreur : la racine de «انطلقَ» donnée comme (ن ل ق) au lieu de (ط ل ق) ; le tableau de conjugaison de كَتَبَ (13 formes), les règles de بناء الماضي, les أفعال خمسة et la doctrine de حركة عين المضارع sont justes",
+    "teste_donc_enseigne": "ok — toutes les questions relèvent du cours",
+    "clarte_pour_l_age": "ok — tableaux clairs ; petite incohérence : le titre annonce « أربع عشرة صورة » pour un tableau de 13 lignes",
+    "fidelite_fiche": "lacune : la leçon S2 du manuel (ص99–105) conjugue aussi le الماضي المبنيّ للمجهول et le المضارع المنصوب / المجزوم / المبنيّ للمجهول (objectif « التّمييز بين دلالات نواصب الفعل وجوازمه ») ; le chapitre se limite au ماضٍ معلوم et au مضارع مرفوع. Rien de hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-defi-elite.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication qualifie «الفلاّحاتُ» de « جمع تكسير », alors que c'est un جمع مؤنّث سالم (singulier فلّاحة + ـات). La clé (d) reste juste.",
+      "preuve": "فلّاحة → فلّاحات : le singulier est conservé intact et suffixé de ـات, définition même du جمع المؤنّث السّالم ; un جمع تكسير brise la forme du singulier (كتاب → كُتُب). La conclusion (حَصَدْنَ avec نون النّسوة) ne dépend pas de ce qualificatif, qui est simplement faux.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "«الفلاّحاتُ» جمع تكسير لمؤنّث غائب، فيلزمه نون النّسوة لا واو الجماعة",
+        "apres": "«الفلاّحاتُ» جمع مؤنّث سالم للغائبات، فيلزمه نون النّسوة لا واو الجماعة"
+      },
+      "arbitrage": "session : confirmé — فلّاحة → فلّاحات, جمع مؤنّث سالم",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 الفعل الثّلاثيّ المجرّد السّالم: تعريف",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La racine de «انطلقَ» est donnée comme (ن ل ق) ; elle est (ط ل ق) : انطلق = همزة الوصل + نون المطاوعة + طلق (وزن انفعل).",
+      "preuve": "انْطَلَقَ sur le وزن اِنْفَعَلَ : ا (زائدة) + ن (زائدة) + ط ل ق (ف ع ل). Le cours enseigne à l'élève à extraire la racine ; l'exemple donne une racine fausse, et le chapitre précédent (الجذر) enseigne précisément cette extraction.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "خلافًا لفعلٍ مثل _انطلقَ_ الذي زيدت على جذره الثّلاثيّ (ن ل ق) حروفٌ",
+        "apres": "خلافًا لفعلٍ مثل _انطلقَ_ الذي زيدت على جذره الثّلاثيّ (ط ل ق) حروفٌ"
+      },
+      "arbitrage": "session : confirmé — انطلق sur انفعل, racine ط ل ق",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Terminologie fausse dans l'explication : « يبدأ بياء الجماعة » — la ياء initiale de يَحْسُنُونَ est la « ياء المضارعة » ; « ياء الجماعة » n'existe pas (le pluriel est porté par la واو). Même glissement, moins grave, en 01-pratique#6 (« نون الجماعة » pour نون المضارعة, cf. constat P2).",
+      "preuve": "Le cours lui-même nomme les « أحرف المضارعة الأربعة » (ي، ت، أ، ن).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والمضارع يبدأ بياء الجماعة مع واو ونون الرّفع",
+        "apres": "والمضارع يبدأ بياء المضارعة وتتّصل به واو الجماعة ونون الرّفع"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute de syntaxe dans deux explications : la réponse de « أمّا » n'est pas introduite par la فاء obligatoire (« أمّا «قالَ» معتلّ الوسط », « أمّا «وَجَدَ» فاؤه واو »). Matière de langue, explication : P1.",
+      "preuve": "أمّا حرف شرط وتفصيل ؛ جوابها يقترن بالفاء وجوبًا : « أمّا زيدٌ فمنطلقٌ ».",
+      "correction": [
+        {
+          "champ": "explanation (quiz.json#2)",
+          "avant": "أمّا «قالَ» معتلّ الوسط، و«مَدَّ» مضاعف، و«أَخَذَ» مهموز الفاء.",
+          "apres": "أمّا «قالَ» فمعتلّ الوسط، و«مَدَّ» مضاعف، و«أَخَذَ» مهموز الفاء."
+        },
+        {
+          "champ": "explanation (exercices/01-pratique.json#1)",
+          "avant": "أمّا «وَجَدَ» فاؤه واو، و«سَأَلَ» مهموز العين، و«رَدَّ» مضاعف.",
+          "apres": "أمّا «وَجَدَ» ففاؤه واو، و«سَأَلَ» مهموز العين، و«رَدَّ» مضاعف."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« يبدأ المضارع بنون الجماعة » : le terme attendu est « نون المضارعة » ; « نون الجماعة » prête à confusion avec نون النّسوة, enseignée dans le même chapitre.",
+      "preuve": "cours.md § 🔮 : « أحرف المضارعة الأربعة … أو النّون (نحن) ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مع «نحن» يبدأ المضارع بنون الجماعة، فيصبح «نَفْهَمُ».",
+        "apres": "مع «نحن» يبدأ المضارع بنون المضارعة، فيصبح «نَفْهَمُ»."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« تتّصل تاء الفاعل بضمير «تُما» » : «تُما» n'est pas un pronom auquel s'attache la تاء ; c'est la تاء الفاعل elle-même suivie de la marque du duel. Formulation inexacte, réponse juste.",
+      "preuve": "ضَرَبْتُمَا : التاء ضمير متّصل في محلّ رفع فاعل، والميم والألف حرفان للتثنية.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "تتّصل تاء الفاعل بضمير «تُما»",
+        "apres": "يتّصل بالفعل الضّمير «تُما» (تاء الفاعل مع علامة التّثنية)"
+      }
+    },
+    {
+      "lieu": "cours.md § ⚡ تصريف الفعل «كَتَبَ» مع الضّمائر: الماضي والمضارع المرفوع",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le titre du cours promet « أربع عشرة صورة » ; le tableau en donne 13 (أنتما y est une seule ligne). Un élève qui compte ne retrouve pas le compte annoncé.",
+      "preuve": "Lignes du tableau : هو، هما م، هم، هي، هما مؤ، هنّ، أنتَ، أنتما، أنتم، أنتِ، أنتنّ، أنا، نحن = 13.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| أنتما             | كَتَبْتُما  | تَكْتُبَانِ     |",
+        "apres": "| أنتما (مذكّر/مؤنّث) | كَتَبْتُما  | تَكْتُبَانِ     |"
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 المضارع المرفوع: البداية والنّهاية",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Lacune de programme (sans question associée) : la leçon S2 du manuel donne aussi le الماضي المبنيّ للمجهول (فُعِلْتُ…) et le مضارع منصوب / مجزوم / مبنيّ للمجهول, avec l'objectif « التّمييز بين دلالات نواصب الفعل وجوازمه » ; le chapitre ne les traite pas.",
+      "preuve": "fiche 7eme-base/arabe.md, S2 ص99–105 (tables « نماذجُ من التّصريف » ص101–103) et objectifs صرف 3.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "—",
+        "apres": "ajouter une section « المضارع المنصوب والمجزوم والمبنيّ للمجهول » sur le modèle des tables du manuel (arbitrage de l'auteur)"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41 à l'aveugle) ; deux erreurs factuelles à corriger — la racine de «انطلق» dans le cours et « الفلاّحات جمع تكسير » dans une explication — plus des fautes de terminologie et de syntaxe dans les explications."
+}

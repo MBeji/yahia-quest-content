@@ -1,0 +1,81 @@
+{
+  "matiere": "arabic-7eme",
+  "chapitre": "10-al-istithna-wal-hasr",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur le fond — les trois cas (تامّ مثبت / تامّ منفيّ / ناقص منفيّ = حصر), غير/سوى et le tableau sont justes ; une faute de tashkeel dans un exemple (لم يفزْ اللاعبونَ)",
+    "teste_donc_enseigne": "ok — chaque question est traitable avec le cours seul",
+    "clarte_pour_l_age": "ok — tableau et exemples clairs pour 12–13 ans",
+    "fidelite_fiche": "écarts : (1) la الخلاصة ص87 pose « المستثنى بعد إلّا وعدا منصوب » sans le cas البدل, que le chapitre enseigne et teste abondamment (correct en grammaire, mais au-delà du manuel et appuyé sur البدل, non enseigné comme باب en 7ème) ; (2) عدا / ما عدا, cités par la الخلاصة parmi « أهمّ أدوات الاستثناء », absents du cours"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "Faute de tashkeel dans l'énoncé : «لم يفزْ اللاعبونَ» — le jussif se termine par un سكون suivi de la hamza de liaison de «ال» : التقاء الساكنين impose la kasra «لم يفزِ اللاعبونَ», graphie d'ailleurs correcte dans la seconde phrase du même énoncé.",
+      "preuve": "يفزْ (مجزوم بالسكون) + اللاعبون (همزة وصل ساقطة في الدرج، لام ساكنة) → ساكنان متتاليان → يُحرَّك الأوّل بالكسر : لم يفزِ اللاعبون. Comparer 05-entrainement#3 «لم يفزْ في السّباقِ», correct car «في» ne commence pas par un ساكن.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "«لم يفزْ اللاعبونَ إلاّ لاعبًا» و«لم يفزِ اللاعبونَ إلاّ لاعبٌ» — ما الصّحيح في هذا الاستثناء؟",
+        "apres": "«لم يفزِ اللاعبونَ إلاّ لاعبًا» و«لم يفزِ اللاعبونَ إلاّ لاعبٌ» — ما الصّحيح في هذا الاستثناء؟"
+      },
+      "arbitrage": "session : confirmé — التقاء الساكنين, « لم يفزِ اللاعبون » ; la seconde phrase du même énoncé porte la bonne graphie",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ الاستثناء التّامّ المنفي: النّصب أو البدل جوازًا",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Même faute de tashkeel dans l'exemple du cours : «لم يفزْ اللاعبونَ» au lieu de «لم يفزِ اللاعبونَ».",
+      "preuve": "Voir le constat 02-boss.json#1 (التقاء الساكنين).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- _لم يفزْ اللاعبونَ إلاّ لاعبًا_ (نصب) — أو _لم يفزِ اللاعبونَ إلاّ لاعبٌ_ (بدل مرفوع).",
+        "apres": "- _لم يفزِ اللاعبونَ إلاّ لاعبًا_ (نصب) — أو _لم يفزِ اللاعبونَ إلاّ لاعبٌ_ (بدل مرفوع)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ الاستثناء التّامّ المنفي: النّصب أو البدل جوازًا",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La الخلاصة officielle (L15, ص87) dit « يكون المستثنى بعد «إلَّا» و«عَدَا» منصوبا » sans distinguer le تامّ منفيّ ; le chapitre enseigne et teste (≈ 12 questions : quiz#3, 02-boss#1/#2/#6, 03-revision#5, 04-defi#4/#5, 05-entrainement#4/#5, 06-defi-elite#2/#6…) le إتباع على البدليّة, qui s'appuie sur البدل, notion qui n'est pas une leçon en 7ème (fiche §2 bis). La règle est grammaticalement juste (aucune clé fausse) ; c'est un écart de périmètre à arbitrer, d'où P1 avec doute.",
+      "preuve": "fiche content/programmes-officiels/programme/7eme-base/arabe.md, L15 الخلاصة ص87 (verbatim) et § bornes : « النعت · العطف · البدل · التّوكيد comme أبواب autonomes → en 7ᵉ ils n'existent que comme formes d'un constituant ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "إذا كان **المستثنى منه مذكورًا**، لكنّ **الكلام منفيًّا** (بما، لا، لم، لن…)، سُمّي الاستثناء **تامًّا منفيًّا**، ويجوز في المستثنى **وجهان**:",
+        "apres": "إذا كان **المستثنى منه مذكورًا**، لكنّ **الكلام منفيًّا** (بما، لا، لم، لن…)، سُمّي الاستثناء **تامًّا منفيًّا**. يبقى **النّصبُ** هو الوجهَ الّذي يعتمده الكتابُ المدرسيّ، ويجيز النّحاةُ معه وجهًا ثانيًا، فيكون في المستثنى **وجهان**:"
+      },
+      "suite": "reporté à l'arbitrage du propriétaire : le chapitre enseigne et teste (~12 questions) le إتباع على البدليّة, juste en grammaire mais au-delà de la الخلاصة du manuel ; aucune correction textuelle sans réécriture du chapitre"
+    },
+    {
+      "lieu": "cours.md § 🧮 غير وسوى: أداتان اسميّتان للاستثناء",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "« عدا » et « ما عدا », que la الخلاصة officielle range parmi « أهمّ أدوات الاستثناء » (avec المستثنى منصوب après عدا), ne sont pas enseignés ; le cours ne présente que إلّا, غير, سوى. Aucune question ne les teste.",
+      "preuve": "fiche, L15 الخلاصة ص87 : « أهمُّ أدواتِ الاستثناءِ هي : إلَّا، عَدَا، مَا عَدَا، غَيَر، سِوَى » ; cours.md ne cite « ما عدا » qu'en paraphrase (« جميعًا ما عدا واحدًا »).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ الاسم الواقع بعد «غير» أو «سوى» **مجرور بالإضافة دائمًا**، مهما كان إعراب «غير»/«سوى» نفسها في الجملة.",
+        "apres": "> 🗡️ الاسم الواقع بعد «غير» أو «سوى» **مجرور بالإضافة دائمًا**، مهما كان إعراب «غير»/«سوى» نفسها في الجملة.\n\nومن أدوات الاستثناء أيضًا **عدا** و**ما عدا**، ويكون المستثنى بعدهما **منصوبًا**: _حضر التلاميذُ عدا تلميذًا_."
+      }
+    },
+    {
+      "lieu": "exercices/*.json (chapitre)",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Clé strictement la plus longue dans 35/41 questions (85 %) : la clé est presque toujours la seule option qui porte sa justification (« لأنّ… », « والتّقدير … (حصر) »), ex. 02-boss#4, 04-defi#1/#2/#3, 05-entrainement#3/#5/#6, 06-defi-elite#1/#4/#5 ; un élève trouve la réponse à la forme.",
+      "preuve": "Mesure par script (longueur en caractères, clé > chaque distracteur) : quiz 4/5, 01 4/6, 02 6/6, 03 5/6, 04 6/6, 05 5/6, 06 5/6.",
+      "correction": {
+        "champ": "options",
+        "avant": "—",
+        "apres": "donner aux distracteurs une justification (fausse) de même longueur, ou déplacer « والتّقدير … » de la clé vers l'explication"
+      },
+      "suite": "transmis à C1 (forme : clé la plus longue dans 35 questions sur 41)"
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41 à l'aveugle) ; une faute de tashkeel dans un énoncé (P0) répétée dans le cours, un écart de périmètre (البدل) à arbitrer et une fuite de forme massive (clé la plus longue 85 %)."
+}
