@@ -1,0 +1,35 @@
+{
+  "matiere": "french-3eme", "chapitre": "02-mon-ecole", "questions_auditees": 29,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — lieux, affaires, il y a … dans …, qui/que/où, syllabes do/ru/mo/lu, oppositions o/ou, p/b, u/i, nombres 10 à 20 justes. Une réserve de formulation : le bureau, défini comme « la table de la maîtresse », est rangé parmi les lieux.",
+    "teste_donc_enseigne": "ok — tout ce que testent les 29 questions est dans le cours (seules les syllabes « du » et « cou » n'y figurent pas mot pour mot, mais elles se déduisent des lettres et des sons enseignés).",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — Unité 2 : lexique de l'école (cour, cantine, préau, bureau, bibliothèque, maîtresse, camarade, drapeau), il y a … dans …, qui ? que ? où ?, graphies o-d-u-r, phonèmes o/ou, p/b, u/i, nombres de 10 à 20."
+  },
+  "constats": [
+    {"lieu": "exercices/01-pratique.json#5", "gravite": "P2", "categorie": "formulation",
+     "constat": "« Avec quoi est-ce que je lis ? » / explication « Je lis avec un livre » : on lit un livre, on ne lit pas « avec » un livre. Tournure peu idiomatique dans une matière de langue, alors que la clé est univoque.",
+     "preuve": "Les autres items de la série (« avec quoi j'efface », « je trace un trait avec une règle ») emploient un instrument ; le livre n'en est pas un. Le cours dit lui-même « un livre pour lire ».",
+     "correction": [
+       {"champ": "prompt", "avant": "Avec quoi est-ce que je lis ?", "apres": "Quelle affaire me sert à lire ?"},
+       {"champ": "explanation", "avant": "Je lis avec un livre.", "apres": "Le livre sert à lire : je lis un livre."}
+     ]},
+    {"lieu": "exercices/02-boss.json#1", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'énoncé demande « Quelle lettre… » alors que toutes les options sont des sons (« le son d »…). La clé est juste, mais la question et les réponses ne parlent pas de la même chose.",
+     "preuve": "domino [dɔ.mi.no] commence par [d] ; les options parlent toutes de sons.",
+     "correction": {"champ": "prompt", "avant": "Quelle lettre fais-tu entendre au début du mot « domino » ?", "apres": "Quel son entends-tu au début du mot « domino » ?"}},
+    {"lieu": "cours.md § 🏫 Les lieux de mon école", "gravite": "P2", "categorie": "formulation",
+     "constat": "Le bureau figure dans la liste des lieux de l'école mais il est défini comme « la table de la maîtresse », qui n'est pas un lieu. La fiche range le bureau parmi les lieux (préau/bureau/cantine). Le même écart se retrouve dans le résumé.",
+     "preuve": "Les questions 01-pratique #1 et #6 l'emploient comme distracteur de lieu (« Dans quel lieu… ? ») : avec la définition du cours, ce distracteur est incohérent, même s'il reste faux.",
+     "correction": [
+       {"champ": "cours.md", "avant": "- le **bureau** : c'est la table de la maîtresse.", "apres": "- le **bureau** : c'est la salle du directeur."},
+       {"champ": "resume.md", "avant": "le bureau (la table de la maîtresse)", "apres": "le bureau (la salle du directeur)"}
+     ]},
+    {"lieu": "exercices/04-defi.json#6", "gravite": "P3", "categorie": "style",
+     "constat": "L'énoncé demande de ranger les trois nombres puis ne demande que le plus petit. Ce n'est pas faux, juste redondant.",
+     "preuve": "douze (12) < seize (16) < dix-neuf (19) : la clé douze est juste.",
+     "correction": {"champ": "prompt", "avant": "Range ces nombres du plus petit au plus grand : seize, douze, dix-neuf. Lequel est le plus petit ?", "apres": "Voici trois nombres : seize, douze, dix-neuf. Lequel est le plus petit ?"}}
+  ],
+  "verdict": "Chapitre juste : 29 clés confirmées, explications exactes, conforme à l'Unité 2. Trois remarques de formulation (P2) et une de style (P3)."
+}

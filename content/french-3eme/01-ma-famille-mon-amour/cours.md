@@ -62,7 +62,7 @@ J'écoute bien le son **on**, comme dans le chant de la famille :
 - m**on** papa, t**on** frère, s**on** oncle
 - b**on**jour, le sal**on**, un garç**on**
 
-Quand j'entends **on**, je pense à **mon** et à **maman** qui dit « b**on**jour ! ».
+Quand j'entends **on**, je pense à **mon** et à « b**on**jour ! ». Attention : dans **maman**, j'entends **an**, pas **on**.
 
 ## 🔢 Je compte de 1 à 10
 
