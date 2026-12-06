@@ -1,0 +1,88 @@
+{
+  "matiere": "french-4eme",
+  "chapitre": "03-ecrire-une-recette",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur les faits (conjugaison de faire, ç, déterminants) ; doctrine de la phrase minimale contestable (« Maman prépare. » avec un verbe transitif, « un délicieux gâteau » présenté comme enrichissement répondant à « comment ? ») — voir constats",
+    "teste_donc_enseigne": "ok",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "écarts : la fiche (§2bis Unité 3, relue à l'image) donne la conjugaison des verbes en « ir » et de « faire », l'orthographe « m devant m, p et b » et la majuscule S ; le chapitre enseigne les verbes en -er (objectif de l'Unité 2), omet « m devant m, p, b » et la majuscule S. La fiche se contredit elle-même dans ses « Bornes de scope » (2ᵉ groupe -ir exclu, -er pour U2/U3)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Deux options défendables selon la définition retenue de la phrase minimale : « Maman prépare. » (doctrine du chapitre : GS + verbe seul) et « Maman prépare un gâteau. » (grammaire usuelle : le complément d'objet de « préparer » est essentiel et ne s'efface pas ; c'est aussi la lecture courante des manuels du primaire, où l'enrichissement porte sur les compléments de lieu/temps et l'adjectif). Doute réel sur la doctrine du manuel officiel, d'où P1 et non P0.",
+      "preuve": "« préparer » est transitif ; « Maman prépare. » n'est acceptable qu'en emploi absolu. « Maman prépare un gâteau. » ne contient ni complément de lieu, ni adjectif, ni complément de temps : rien à retirer selon la grammaire usuelle.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "Maman prépare un gâteau.",
+        "apres": "Maman prépare un gâteau le matin."
+      }
+    },
+    {
+      "lieu": "cours.md § 🛡️ La phrase minimale et la phrase enrichie",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La ligne « précision de qualité » met en gras tout le groupe « un délicieux gâteau » et le rattache à « comment ? » : l'élève peut croire que le complément « un gâteau » est un enrichissement à supprimer, alors que seule la qualité « délicieux » est ajoutée. Le choix d'un verbe transitif (« prépare ») pour illustrer la phrase minimale nourrit l'ambiguïté signalée en quiz#3.",
+      "preuve": "Dans « Maman prépare un délicieux gâteau », la précision de qualité est l'adjectif « délicieux » (comment est le gâteau ?).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| une **précision de qualité** | comment ? | Maman prépare **un délicieux gâteau**.                |",
+        "apres": "| une **précision de qualité** | comment est-il ? | Maman prépare un **délicieux** gâteau.                |"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 Je conjugue les verbes en **-er** et le verbe **faire**",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La fiche (§2bis Unité 3, p.134, « relu à l'image : le guide dit « ir », pas « er » ») place en Unité 3 la conjugaison des verbes en « ir » et de « faire » ; le chapitre (cours, chapter.json, 01-pratique#5, 02-boss#4, 03-revision#4) traite les verbes en -er, objectif de l'Unité 2. Doute : la même fiche exclut le 2ᵉ groupe -ir dans ses « Bornes de scope » et y range -er en U2/U3. À trancher par le propriétaire de la fiche avant toute réécriture. Pas de correction textuelle proposée : la réécriture (section de conjugaison en -ir + questions 01-pratique#5, 02-boss#4, 03-revision#4) dépend de l'arbitrage de la fiche.",
+      "preuve": "programme/4eme-base/francais.md §2bis Unité 3 : « Conjugaison (présent) : conjuguer les verbes en « ir » et « faire » au présent ».",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § ✏️ J'écris les majuscules",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "La fiche donne pour l'Unité 3 les majuscules S - I - J - F et l'orthographe « m devant m, p et b » ; le chapitre n'enseigne que I, J, F et omet la règle du m devant m, p, b (aucune question ne les teste, d'où P2).",
+      "preuve": "programme/4eme-base/francais.md §2bis Unité 3 : « Majuscules : S - I - J - F » ; « écrire c = ç = s / m devant m, p et b ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Cette unité, j'apprends trois majuscules : **I · J · F**.",
+        "apres": "Cette unité, j'apprends quatre majuscules : **S · I · J · F**."
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne l'option par sa lettre (« La phrase b ») alors que les options sont mélangées à l'affichage.",
+      "preuve": "content-audit § 2 : jamais de référence par lettre.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase b ajoute des précisions au groupe verbal",
+        "apres": "La phrase « Le médecin écoute mon cœur avec attention. » ajoute des précisions au groupe verbal"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« un gâteau au four » peut se lire comme un type de gâteau (complément du nom) plutôt qu'un lieu ; « dans le four » ou « dans la cuisine » serait sans équivoque.",
+      "preuve": "—",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Distracteurs absurdes (« Dormir les fruits », « Raconter les fruits ») : l'item ne teste rien au-delà du sens commun.",
+      "preuve": "—",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés toutes confirmées (23/23) ; un P1 d'ambiguïté sur la phrase minimale (quiz#3) et un écart de programme (verbes -er au lieu de -ir selon la fiche, elle-même contradictoire) à arbitrer."
+}

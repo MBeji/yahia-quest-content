@@ -1,0 +1,131 @@
+{
+  "matiere": "french-4eme",
+  "chapitre": "04-decrire-une-fete",
+  "questions_auditees": 23,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P0 : l'exemple « Sans adjectif : Le parc est plein de monde. » est faux (« plein » est un adjectif qualificatif attribut) ; « Il se place à côté du nom » est contredit par les propres exemples du cours (« la maison est propre et joyeuse »). Conjugaisons et accords justes.",
+    "teste_donc_enseigne": "ok, sauf l'adjectif attribut (séparé du nom par « être »), testé en 02-boss#5 et 03-revision#6 mais présenté comme « à côté du nom »",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "écarts : la fiche (§2bis Unité 4, p.153) donne « mettre » et « prendre » au présent et précise que l'ancienne fiche écrivait à tort « être, avoir et prendre » — c'est exactement ce que suit le chapitre (mettre absent) ; la marque du pluriel « s » et « x », objectif d'orthographe de l'unité, n'est pas enseignée. Majuscules B, P, R, X conformes."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "La phrase-clé contient trois adjectifs, pas deux (grand, plein, joyeux), et l'option « Le parc est plein de monde. » en contient un ; l'explication affirme que « les autres phrases n'en contiennent pas », ce qui est faux. Aucune option ne contient exactement deux adjectifs : la question n'a pas de réponse juste au sens littéral.",
+      "preuve": "« plein » dans « Le parc est plein de monde » est un adjectif qualificatif attribut du sujet « parc » (il s'accorde : la salle est pleine, les parcs sont pleins) — même construction que « La salle est grande » (02-boss#5) ou « Mon oncle est grand » (03-revision#6), que le chapitre traite comme descriptions par adjectif. Décompte : a = 1 (plein), b = 0, c = 3 (grand, plein, joyeux), d = 0.",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "Le parc est plein de monde.",
+          "apres": "Le parc est près de la maison."
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "Le grand parc est plein de monde joyeux.",
+          "apres": "Les enfants joyeux jouent dans le grand parc."
+        },
+        {
+          "champ": "explanation",
+          "avant": "« Grand » et « joyeux » disent comment sont le parc et le monde : ce sont deux adjectifs. Les autres phrases n'en contiennent pas.",
+          "apres": "« Joyeux » et « grand » disent comment sont les enfants et le parc : ce sont deux adjectifs. Les autres phrases n'en contiennent pas."
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § 🔮 L'adjectif qualificatif",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "L'exemple « Sans adjectif : Le parc est plein de monde. » est faux : « plein » est un adjectif qualificatif. L'exemple « avec adjectifs » en contient donc trois et non deux. Le cours enseigne l'erreur reprise par 01-pratique#5.",
+      "preuve": "« plein » qualifie « parc » par l'intermédiaire de « est » (attribut) et s'accorde en genre et en nombre (la salle est pleine).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "Sans adjectif : *Le parc est plein de monde.*",
+          "apres": "Sans adjectif : *Les enfants jouent dans le parc.*"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "Avec adjectifs : *Le **grand** parc est plein de monde **joyeux**.*",
+          "apres": "Avec adjectifs : *Les enfants **joyeux** jouent dans le **grand** parc.*"
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § 🔮 L'adjectif qualificatif",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "« Il se place à côté du nom » : l'adjectif attribut, séparé du nom par « être », n'est pas enseigné comme tel, alors que le cours lui-même l'emploie (« la maison est propre et joyeuse ») et que 02-boss#5 (« La salle est grande… ») et 03-revision#6 (« Mon oncle est grand… ») reposent dessus.",
+      "preuve": "Dans « la maison est propre », « propre » n'est pas à côté de « maison ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Il se place à côté du **nom**.",
+        "apres": "Il se place à côté du **nom**, ou après le verbe **être** : *la maison est **propre***."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 Je conjugue **être**, **avoir** et **prendre**",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La fiche (§2bis Unité 4, p.153) donne la conjugaison de « mettre » et « prendre » au présent et signale que l'ancienne fiche écrivait à tort « être, avoir et prendre » — le chapitre (chapter.json, cours, résumé) suit cette ancienne erreur et n'enseigne pas « mettre ». (Être et avoir restent légitimes en reprise, selon les « Bornes de scope ».)",
+      "preuve": "programme/4eme-base/francais.md §2bis Unité 4 : « Conjugaison (présent) : conjuguer les verbes « mettre » et « prendre » au présent (p.153 ; la fiche écrivait « être, avoir et prendre ») ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Et au pluriel, il y a **deux n** : *ils prennent*.",
+        "apres": "Et au pluriel, il y a **deux n** : *ils prennent*.\n\nJe conjugue aussi **mettre** : je **mets**, tu **mets**, il / elle **met**, nous **mettons**, vous **mettez**, ils / elles **mettent**."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧩 L'adjectif s'accorde avec le nom",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "L'objectif d'orthographe de l'unité selon la fiche (« employer la marque du pluriel « s » et « x » ») n'est enseigné qu'à moitié : le pluriel en x n'est jamais expliqué, alors que « des gâteaux » figure dans le cours et les questions (non testé directement, d'où P2).",
+      "preuve": "programme/4eme-base/francais.md §2bis Unité 4 : « Orthographe : employer la marque du pluriel « s » et « x » ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Le plus souvent : **+ e** pour le féminin, **+ s** pour le pluriel.",
+        "apres": "Le plus souvent : **+ e** pour le féminin, **+ s** pour le pluriel. Les mots en **-eau** prennent un **x** : *un gâteau → des gâteaux*, *un beau parc → de beaux parcs*."
+      }
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne les options par leurs lettres (« La phrase a », « La b », « la c », « la d ») alors que l'ordre est mélangé à l'affichage.",
+      "preuve": "content-audit § 2.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase a donne des informations sur la télévision, sans raconter d'histoire : c'est un texte informatif. La b est un dialogue, la c une recette et la d un récit.",
+        "apres": "La phrase sur la télévision donne des informations, sans raconter d'histoire : c'est un texte informatif. La phrase de Karim est un dialogue, celle des fruits une recette et celle de Sami un récit."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explication par lettres (« La phrase b », « La a », « la c », « la d ») ; l'énoncé « Quelle phrase est un texte descriptif ? » est par ailleurs maladroit.",
+      "preuve": "content-audit § 2.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase b dit comment est la salle : elle décrit. La a est prescriptive, la c impérative et la d raconte un événement.",
+        "apres": "La phrase sur la salle dit comment elle est : elle décrit. La phrase sur les fruits est prescriptive, « Range ta chambre. » est impérative et celle sur les invités raconte un événement."
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explication par lettre (« La phrase b »).",
+      "preuve": "content-audit § 2.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase b dit comment est l'oncle",
+        "apres": "La phrase sur l'oncle dit comment il est"
+      }
+    }
+  ],
+  "verdict": "Un exemple de cours faux (« plein » non reconnu comme adjectif) qui rend 01-pratique#5 sans réponse juste (P0) ; écart de programme sur « mettre » ; le reste des clés est juste."
+}
