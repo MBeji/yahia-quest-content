@@ -1,0 +1,28 @@
+{
+  "matiere": "chimie-bac-sciences-exp",
+  "chapitre": "01-avancement-reaction-chimique",
+  "questions_auditees": 30,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples, pièges et « vérifie » re-dérivés (redox MnO₄⁻/Fe²⁺ et Cr₂O₇²⁻/I⁻ : charges justes ; tableau Pb²⁺/I⁻ : x_max = 3,75×10⁻³ mol ; permanganate/oxalate : 1,0×10⁻⁴ mol ; pH 1→2 : x = 4,5×10⁻³ mol ; prises 10× : 1,2×10⁻³ et 4,5×10⁻⁴ mol ; fil de l'eau : 3,0×10⁻⁴ mol ; figure t₁/₂ : x_f = 4, x_f/2 lu à 5 min, x(10 min) = 3,0 → « il manque le quart » juste ; étalonnage 4,90 mS ↔ 0,35 mol·L⁻¹ cohérent avec la droite)",
+    "teste_donc_enseigne": "ok — chaque notion testée (redox à deux couples, x/coef, y, x_max, x_f limitée, t₁/₂ sur x ou [produit], pH, titrage sur prise et au fil de l'eau, étalonnage conductimétrique, rapide/lente) figure au cours",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme aux encadrés et aux bornes de scope de la fiche §2.1 (pas de τ_f, pas de Beer-Lambert chiffré, t_f ≠ 2 t₁/₂)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication justifie le rejet de l'affirmation e en ajoutant que la quantité du réactif en excès « varie peu » : c'est faux en général (dans 03-revision#5, l'oxalate en excès perd un tiers de sa quantité). Le rejet est juste, la justification ajoutée est inutile et généralisable à tort.",
+      "preuve": "Contre-exemple interne : 03-revision#5, n_i(H₂C₂O₄) = 3,0×10⁻³ mol, n_f = 3,0×10⁻³ − 5 × 2,0×10⁻⁴ = 2,0×10⁻³ mol, soit −33 %.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Enfin la définition porte sur l'avancement, pas sur le réactif en excès, dont la quantité varie peu.",
+        "apres": "Enfin la définition porte sur l'avancement, pas sur le réactif en excès : à t₁/₂, c'est la moitié du réactif limitant (réaction totale) qui a disparu, pas celle du réactif en excès."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 30/30 clés confirmées à l'aveugle, explications exactes, cours et résumé exacts et fidèles à la fiche ; un seul P2 de formulation."
+}
