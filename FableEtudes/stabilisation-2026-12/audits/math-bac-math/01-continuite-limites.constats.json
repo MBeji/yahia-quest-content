@@ -1,0 +1,99 @@
+{
+ "matiere": "math-bac-math",
+ "chapitre": "01-continuite-limites",
+ "questions_auditees": 47,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — définitions, théorèmes (TVI, corollaire, gendarmes, comparaison, composée, limite monotone), exemples (5x+2)/(x−4)→5, √(x²+4x)−x→2, x³+x−3 : f(1)=−1, f(2)=7, f(1,5)=1,875, (√(x+1)−1)/x→1/2 et le « vérifie » re-dérivés justes",
+  "teste_donc_enseigne": "ok — toutes les notions testées (prolongement, limites latérales avec |x−1|, composée, x·sin(1/x) via sin t/t, contre-exemple discontinu au TVI) sont enseignées",
+  "clarte_pour_l_age": "ok pour la 4ème Maths ; seule réserve : l'exemple d'asymptote verticale justifié par « le dénominateur s'annule » (voir P2)",
+  "fidelite_fiche": "écart : la fiche (§2.1, partie II « Branches infinies », manuel p.9-10) met l'asymptote oblique dans ce chapitre ; le cours la renvoie à un chapitre « étude de fonctions » qui n'existe pas dans la matière (P1)"
+ },
+ "constats": [
+  {
+   "lieu": "cours.md § 📐 Asymptotes verticales et horizontales",
+   "gravite": "P1",
+   "categorie": "hors-programme",
+   "constat": "Le cours affirme que l'asymptote oblique et les branches infinies « appartiennent au chapitre étude de fonctions — plus tard ». Aucun tel chapitre n'existe dans math-bac-math (01…19), et la fiche officielle place les branches infinies et l'asymptote oblique dans ce chapitre 1 (partie II, p.9-10, activités 2-4, encadré « nature de la branche infinie »). Notion du manuel absente et renvoi trompeur ; le résumé répète le renvoi.",
+   "preuve": "ls content/math-bac-math : aucun chapitre « étude de fonctions » ; grep 'oblique' : seuls ch.01 (renvoi) et ch.07. Fiche programme/bac-math/mathematiques.md §2.1 « II. Branches infinies » : asymptote oblique, f(x)/x, f(x) − x.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "L'asymptote oblique et l'étude complète des branches infinies appartiennent au chapitre «étude de fonctions» — plus tard dans ta quête.",
+     "apres": "Troisième cas, en ±∞ : si lim x→+∞ [f(x) − (ax + b)] = 0 (a ≠ 0), la droite d'équation **y = ax + b** est une **asymptote oblique** de la courbe ; on trouve a = lim x→+∞ f(x)/x, puis b = lim x→+∞ (f(x) − ax). _Exemple_ : f(x) = x + 1 + 1/x admet l'asymptote oblique y = x + 1 en +∞, car f(x) − (x + 1) = 1/x → 0."
+    },
+    {
+     "champ": "resume.md",
+     "avant": "(l'asymptote oblique relève du chapitre étude de fonctions)",
+     "apres": "; lim [f(x) − (ax + b)] = 0 en ±∞ ⇒ oblique y = ax + b (a = lim f(x)/x, b = lim (f(x) − ax))"
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/01-pratique.json#5",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "La figure de l'énoncé porte l'étiquette « x = −2 » sous la droite pointillée : elle écrit la réponse clé mot pour mot (option « La droite d'équation x = −2 »). La question ne teste plus rien.",
+   "preuve": "Le SVG contient le texte « x = −2 » ; la clé a = « La droite d'équation x = −2 ».",
+   "correction": {
+    "champ": "prompt",
+    "avant": "<text x=\"125.0\" y=\"184.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = −2</text>",
+    "apres": ""
+   }
+  },
+  {
+   "lieu": "quiz.json#3",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "La figure trace la droite pointillée verticale étiquetée « x = 3 » : elle montre l'asymptote verticale que la question demande de déduire (discrimine c/d à vue).",
+   "preuve": "SVG : ligne verticale pointillée en x = 3 + étiquette « x = 3 ».",
+   "correction": {
+    "champ": "prompt",
+    "avant": "x = 3</text>",
+    "apres": "</text>"
+   }
+  },
+  {
+   "lieu": "quiz.json#4",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "La figure étiquette « m » et « M » au minimum et au maximum ; seule l'option clé emploie m et M : indice de forme.",
+   "preuve": "SVG : textes « m » et « M » ; option c « Le segment [m ; M] … », aucun distracteur ne nomme m, M.",
+   "correction": null
+  },
+  {
+   "lieu": "cours.md § 📐 Asymptotes verticales et horizontales",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'exemple justifie l'asymptote verticale par « le dénominateur s'annule en 3 » : c'est précisément la règle fausse que 07-annales-bac#6 (option b) et le Vrai/Faux du manuel invalident. La vraie raison est la limite infinie (numérateur non nul).",
+   "preuve": "(2·3+1) = 7 ≠ 0 donc lim x→3± = ±∞ ; contre-exemple (x²−4)/(x−2) → 4 en 2.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "l'asymptote verticale x = 3 (le dénominateur s'annule en 3)",
+    "apres": "l'asymptote verticale x = 3 (en 3 le dénominateur s'annule mais pas le numérateur, qui vaut 7 : la limite est infinie)"
+   }
+  },
+  {
+   "lieu": "cours.md § 🏰 Continuité en un point et sur un intervalle",
+   "gravite": "P2",
+   "categorie": "langue",
+   "constat": "Légende de figure : « la limite à gauche et à droite diffèrent » — sujet singulier, verbe pluriel (ellipse discutable).",
+   "preuve": "lecture de la légende ::: figure.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "la limite à gauche et à droite diffèrent",
+    "apres": "les limites à gauche et à droite diffèrent"
+   }
+  },
+  {
+   "lieu": "exercices/07-annales-bac.json",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Le titre « Annales Bac … Session principale » laisse croire à un sujet officiel, mais aucune session n'est citée dans chapter.json sources[] (exigence de citation pour la reprise d'examens nationaux). Soit citer la session, soit titrer « type Bac ».",
+   "preuve": "chapter.json sources[] : seulement la fiche et le programme.",
+   "correction": null
+  }
+ ],
+ "verdict": "Clés et explications toutes justes (47/47) ; un P1 de fidélité (asymptote oblique du manuel renvoyée à un chapitre inexistant) et un P1 de figure qui écrit la réponse."
+}
