@@ -1,0 +1,89 @@
+{
+  "matiere": "sciences-physiques-8eme",
+  "chapitre": "04-dara-kahraba2iya",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — rôles des composants, symboles (pile : long trait = +), circuit ouvert/fermé, conducteurs/isolants, propriétés série/dérivation (modèle idéal de 8ème) exacts ; figures vérifiées : série (une boucle, sens conventionnel du + vers le −) et dérivation (deux branches entre deux nœuds) justes",
+    "teste_donc_enseigne": "le court-circuit (الدارة القصيرة, tester 06-defi-elite#1, #5, #6, 05-entrainement#3) n'est jamais enseigné (P1) ; l'élément placé sur le tronc commun d'un montage en dérivation (04-defi#3, #4 ; 06-defi-elite#2, #5) n'est pas énoncé, seulement déductible (P2)",
+    "clarte_pour_l_age": "ok — tableaux, règle d'or, comparaison série/dérivation claire",
+    "fidelite_fiche": "sans fiche"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔌 الدارة المفتوحة والدارة المغلقة",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le court-circuit (fil reliant directement les bornes du générateur, ou court-circuit d'une lampe) est la clé de 06-defi-elite#1, un argument de 06-defi-elite#5 et #6 et de 04-defi#6 (explication), et l'objet de 05-entrainement#3 (lampe court-circuitée en série → l'autre brille davantage). Ni cours.md ni resume.md n'en parlent.",
+      "preuve": "Recherche « قصير », « قصّر » dans cours.md et resume.md : 0 occurrence.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ القاعدة الذهبية: **دارة مغلقة = تيّار يجري = مستقبل يعمل**؛ **دارة مفتوحة ولو في نقطة واحدة = لا تيّار = مستقبل متوقّف بالكامل**، مهما بدت بقية الحلقة متّصلة.",
+          "apres": "> 🗡️ القاعدة الذهبية: **دارة مغلقة = تيّار يجري = مستقبل يعمل**؛ **دارة مفتوحة ولو في نقطة واحدة = لا تيّار = مستقبل متوقّف بالكامل**، مهما بدت بقية الحلقة متّصلة.\n\n> ⚠️ **الدارة القصيرة**: إذا وصل سلك ناقل قطبَي المولّد مباشرةً دون المرور بأيّ مستقبل، يندفع فيه تيّار قويّ قد يسخّن السلك ويسبّب حريقًا أو يتلف المولّد — وهي حالة خطيرة. وإذا وصل سلك طرفَي مصباح في تركيب بالتسلسل، يمرّ التيّار عبر السلك لا عبر المصباح فينطفئ هذا المصباح (نقول إنّه **مُقصَّر**)، ويضيء المصباح الآخر أقوى لأنّه صار كأنّه وحده في الحلقة."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **مفتوحة/مغلقة**: دارة مغلقة (لا انقطاع) = تيّار يجري = المستقبل يعمل؛ دارة مفتوحة (انقطاع في نقطة واحدة على الأقلّ) = لا تيّار = المستقبل متوقّف.",
+          "apres": "- **مفتوحة/مغلقة**: دارة مغلقة (لا انقطاع) = تيّار يجري = المستقبل يعمل؛ دارة مفتوحة (انقطاع في نقطة واحدة على الأقلّ) = لا تيّار = المستقبل متوقّف. **الدارة القصيرة**: سلك يصل قطبَي المولّد مباشرة دون مستقبل = تيّار قويّ خطير؛ مصباح مُقصَّر بسلك ينطفئ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔀 التركيب بالتفرّع (على التوازي)",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Quatre items (04-defi#3, #4 ; 06-defi-elite#2, #5) reposent sur le « tronc commun » (الجذع المشترك) : interrupteur, lampe ou panne avant les nœuds coupe toutes les branches. Déductible de la règle du circuit ouvert, mais le terme n'est jamais défini dans le cours.",
+      "preuve": "Recherche « الجذع » dans cours.md et resume.md : 0 occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **يمكن التحكّم في كلّ فرع على حدة**: قاطع موضوع على فرع واحد يتحكّم في مصباح ذلك الفرع فقط دون سواه.",
+        "apres": "- **يمكن التحكّم في كلّ فرع على حدة**: قاطع موضوع على فرع واحد يتحكّم في مصباح ذلك الفرع فقط دون سواه.\n- **الجذع المشترك يتحكّم في الكلّ**: الجزء من الدارة الذي يصل المولّد بنقطتَي التفرّع يمرّ فيه تيّار كلّ الفروع؛ فقاطع مفتوح أو مصباح محترق أو انقطاع على هذا الجذع يُطفئ كلّ الفروع معًا."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#6, exercices/04-defi.json#5, exercices/05-entrainement.json#6, exercices/06-defi-elite.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Les explications désignent l'option par sa lettre arabe (« (ج) », « (أ) ») ; les options étant mélangées à l'affichage, l'élève ne voit pas cette lettre. Les quatre renvois sont justes aujourd'hui (clé c, c, c, a) mais pointent au hasard pour l'élève.",
+      "preuve": "02-boss#6 key=c « العبارة الخاطئة هي (ج) » ; 04-defi#5 key=c « الصحيحة الوحيدة هي (ج). » ; 05-entrainement#6 key=c « الصحيحة هي (ج): » ; 06-defi-elite#5 key=a « الصحيحة الوحيدة (أ): ».",
+      "correction": [
+        {
+          "champ": "exercices/02-boss.json#6 explanation",
+          "avant": "العبارة الخاطئة هي (ج): في التفرّع",
+          "apres": "العبارة الخاطئة هي التي تزعم أنّ احتراق مصباح فرع يطفئ كلّ المصابيح: في التفرّع"
+        },
+        {
+          "champ": "exercices/04-defi.json#5 explanation",
+          "avant": "الصحيحة الوحيدة هي (ج). العبارات الأخرى خاطئة:",
+          "apres": "الصحيحة الوحيدة هي التي تقابل إضعاف الإضاءة في التسلسل باستقلال الفروع في التفرّع. العبارات الأخرى خاطئة:"
+        },
+        {
+          "champ": "exercices/05-entrainement.json#6 explanation",
+          "avant": "الصحيحة هي (ج): التسلسل مسار وحيد يعبر كلّ المصابيح.",
+          "apres": "الصحيحة: التسلسل مسار وحيد يعبر كلّ المصابيح."
+        },
+        {
+          "champ": "exercices/06-defi-elite.json#5 explanation",
+          "avant": "الصحيحة الوحيدة (أ): مصباح على الجذع المشترك",
+          "apres": "الصحيحة الوحيدة: مصباح على الجذع المشترك"
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § 🔀 التركيب بالتفرّع (على التوازي)",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Figure de la dérivation : les fils du haut et du bas se prolongent de x = 210 à x = 232 au-delà de la dernière branche (deux bouts de fil pendants). Sans conséquence sur la lecture.",
+      "preuve": "<line x1=\"46\" y1=\"55\" x2=\"232\" …/> et <line x1=\"46\" y1=\"162\" x2=\"232\" …/> alors que la dernière branche est en x = 210.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<line x1=\"46\" y1=\"55\" x2=\"232\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"46\" y1=\"162\" x2=\"232\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"2.5\"/>",
+        "apres": "<line x1=\"46\" y1=\"55\" x2=\"210\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"46\" y1=\"162\" x2=\"210\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"2.5\"/>"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41) et explications exactes ; une notion testée non enseignée (court-circuit) à ajouter au cours, et quatre renvois par lettre à remplacer."
+}
