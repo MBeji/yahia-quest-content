@@ -1,0 +1,55 @@
+{
+  "matiere": "french-5eme",
+  "chapitre": "08-medias-complements-de-phrase",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour la conjugaison de mettre (présent, passé composé, famille) et les exemples de compléments de phrase. Réserve : le cours définit l'essentiel comme « impossible à supprimer » puis range « à son cousin » (supprimable : « Didier envoie un message chaque dimanche ») parmi les essentiels ; la classification est celle de la grammaire scolaire, mais le test énoncé ne la justifie pas — repris dans le constat sur boss#1.",
+    "teste_donc_enseigne": "ok — tests de suppression/déplacement, questions quand/où/comment/pourquoi, distinction essentiel/de phrase, mettre et sa famille, mots invariables : tout est enseigné.",
+    "clarte_pour_l_age": "ok — tableau de décision clair, exemples tirés du thème.",
+    "fidelite_fiche": "ok — compléments de phrase, mettre au présent et au passé composé, révision du vocabulaire : conforme au module 8 ; pas de subordonnées."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que « à son cousin » « résiste aux deux tests » ; c'est faux pour la suppression : « Didier envoie un message chaque dimanche. » est correct. La clé (« chaque dimanche ») reste juste — c'est le seul groupe qui accepte nettement les deux tests — mais l'explication justifie la réponse par un test erroné. Doute P0/P1 (affirmation fausse dans l'explication, clé juste) : classé P1.",
+      "preuve": "Suppression de « à son cousin » : « Didier envoie un message chaque dimanche. » — phrase complète et correcte. Déplacement : « À son cousin, Didier envoie un message chaque dimanche » est peu naturel, donc « à son cousin » ne passe pas le test du déplacement. Il est essentiel parce qu'il complète le verbe (envoyer quelque chose à quelqu'un) et ne se déplace pas, pas parce qu'il résisterait à la suppression.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "« Chaque dimanche » répond à quand ?, se supprime et se déplace : complément de phrase. ✓ « Un message » et « à son cousin » résistent aux deux tests : ils sont essentiels.",
+        "apres": "« Chaque dimanche » répond à quand ?, se supprime et se déplace : complément de phrase. ✓ « Un message » et « à son cousin » complètent le verbe (envoyer quelque chose à quelqu'un) et ne se déplacent pas en tête : ils sont essentiels."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : « Didier envoie un message chaque dimanche. » est correct, donc « à son cousin » ne résiste pas à la suppression ; explication fausse sur le diagnostic d'un distracteur (précédent math-7eme/06)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé ne donne ni la phrase de départ ni le groupe testé : les options parlent de « Papa lit ses courriels » sans que l'élève sache de quelle phrase on a retiré quel groupe ; et « Quelle phrase » annonce des phrases alors que les options sont des constats (dont un qui n'est pas une phrase citée). Soluble, mais seulement en reconstruisant le contexte depuis les options.",
+      "preuve": "Lecture de l'énoncé seul : aucune phrase ni groupe n'est désigné. La clé suppose la phrase du cours « Le soir, papa lit ses courriels » et le groupe « le soir ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quelle phrase montre qu'un groupe est un complément de phrase ?",
+        "apres": "Dans « Le soir, papa lit ses courriels », quelle observation montre que « le soir » est un complément de phrase ?"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Quel groupe est un complément essentiel ? » alors que les options sont des phrases entières : l'élève doit deviner que l'on vise le groupe placé après le verbe.",
+      "preuve": "Options : « Elle envoie un courriel. », « Elle écrit dans sa chambre. »… — des phrases, pas des groupes.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quel groupe est un complément essentiel ?",
+        "apres": "Dans quelle phrase le groupe placé après le verbe est-il un complément essentiel ?"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste dans ses clés ; une explication s'appuie sur un test de suppression faux pour « à son cousin », deux énoncés à préciser."
+}

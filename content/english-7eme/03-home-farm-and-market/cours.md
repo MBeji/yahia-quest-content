@@ -100,7 +100,7 @@ So say **Sami's schoolbag**, NOT "the schoolbag of Sami". **Linkers** join your 
 - **and** = adds (_a cake **and** candles_) · **but** = contrasts (_I like it, **but** it's small_)
 - **because** = gives a reason (_I love parties **because** they are fun_) · **then** = next step (_We light the candles, **then** we blow them out_)
 
-At a **birthday party** you see **balloons, a cake, candles, presents**, and you name **colours**: **red, green, yellow, pink, brown, white**. _My dress is **pink and white**._
+At a **birthday party** you see **balloons, a cake, candles, presents**, and you name **colours**: **red, green, yellow, pink, brown, white**. Ask about colours with **What colour**: _**What colour** is your dress? — It's **pink and white**._
 
 > ⚠️ Watch the apostrophe: _my **parents' car**_ (plural owners), _the **cat's** food_ (one owner) — a missing apostrophe ("my parents car") is wrong.
 

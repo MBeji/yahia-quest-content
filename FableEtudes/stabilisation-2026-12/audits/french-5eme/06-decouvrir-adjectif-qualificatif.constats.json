@@ -1,0 +1,47 @@
+{
+  "matiere": "french-5eme",
+  "chapitre": "06-decouvrir-adjectif-qualificatif",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définition, places de l'adjectif, accord en genre et en nombre, féminins particuliers (-er/-ère, -eux/-euse, -f/-ve, -en/-enne, -eau/-elle), accord avec plusieurs noms, conjugaison être/avoir/lire re-dérivés justes. Réserve P2 : le test « encadrer par très » est mal nommé (très se place devant) et ne marche pas sur l'exemple « une carte postale » donné juste au-dessus.",
+    "teste_donc_enseigne": "ok — toutes les notions testées (reconnaissance, accord, féminins, place, lire au présent, adjectif attribut après être) sont enseignées.",
+    "clarte_pour_l_age": "ok — tableaux d'accord et de féminins, exemples concrets du thème.",
+    "fidelite_fiche": "ok — adjectif qualificatif (reconnaissance + accord), être/avoir/lire au présent ; pas de degrés de l'adjectif, conformément à la borne de la fiche."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé parle du « mot souligné » alors qu'aucun mot n'est souligné (texte brut) ; la question reste soluble grâce aux options, mais l'élève cherche un soulignement inexistant.",
+      "preuve": "Le prompt est une chaîne sans balisage : « une belle ville », « cette ville »… ne portent aucune marque. Les options désignent les mots (ancienne, animée, belle, cette).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Dans quel groupe le mot souligné n'est-il pas un adjectif : « une belle ville », « cette ville », « une ville ancienne », « une ville animée » ?",
+        "apres": "Dans ces groupes, quel mot n'est pas un adjectif : « une belle ville », « cette ville », « une ville ancienne », « une ville animée » ?"
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 L'adjectif qualificatif (et resume.md)",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« je vérifie que je peux l'encadrer par très » : très ne l'encadre pas, il se place devant ; et le test échoue sur « une carte postale », cité deux lignes plus haut comme adjectif après le nom (« très postale » est impossible).",
+      "preuve": "Encadrer = placer de part et d'autre. L'exemple du cours (« une ville très animée ») place très devant l'adjectif. « postale » est un adjectif qualificatif (relationnel) qui n'admet pas très.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "ou je vérifie que je peux l'encadrer par *très*.",
+          "apres": "ou je vérifie que je peux placer *très* devant lui (cela marche pour la plupart des adjectifs)."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "ou je l'encadre par **très** — *une ville très animée*.",
+          "apres": "ou je place **très** devant lui — *une ville très animée*."
+        }
+      ]
+    }
+  ],
+  "verdict": "Chapitre juste : toutes les clés confirmées, cours exact ; deux retouches de formulation."
+}

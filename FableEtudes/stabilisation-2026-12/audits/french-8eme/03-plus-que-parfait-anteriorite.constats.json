@@ -1,0 +1,120 @@
+{
+  "matiere": "french-8eme",
+  "chapitre": "03-plus-que-parfait-anteriorite",
+  "questions_auditees": 41,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un défaut — le piège « les voyageurs avaient partis » est mal diagnostiqué (voir constat cours.md § L'accord du participe passé) ; tout le reste (formation, auxiliaires, tableau PC/PQP, accords être/avoir/COD antéposé, exemples du récit) re-dérivé et juste.",
+    "teste_donc_enseigne": "ok — l'accord avec un pronom COD antéposé (« nous avaient sauvés », 04-defi#6) n'est illustré que par des relatives « que/qu' », mais la règle générale « COD placé avant » est enseignée ; les pronominaux sont traités par la règle « être → accord avec le sujet », suffisante pour les items posés.",
+    "clarte_pour_l_age": "ok — clair, tableaux, fil narratif Nour ; pas de blocs ::: verifie / ::: exemple (patron non suivi, hors de mon axe).",
+    "fidelite_fiche": "écart — la fiche 8eme-base/francais.md exclut « plus-que-parfait / passé antérieur systématiques » en 8ème et ne cite pas le plus-que-parfait au Module 3 ; le chapitre en fait une étude systématique (voir constat chapter.json). L'accord du participe passé, lui, est au programme (Texte long 1)."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "« Quelle phrase est entièrement correcte ? » : la phrase d « Dès qu'elles sont descendues, le bus est reparti. » est elle aussi entièrement correcte (passé composé, auxiliaires et accords justes). L'explication ne l'écarte que parce qu'elle est « au passé composé », ce que l'énoncé n'interdit pas : deux réponses défendables.",
+      "preuve": "d : descendre (intransitif) → être, sujet « elles » féminin pluriel → « sont descendues » ✓ ; repartir → être, sujet « le bus » masculin singulier → « est reparti » ✓. Aucune faute de temps, d'auxiliaire ni d'accord. a est correcte aussi ; l'énoncé ne précise pas le temps attendu.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quelle phrase est entièrement correcte ?",
+        "apres": "Quelle phrase est entièrement correcte au plus-que-parfait ?"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication présente « était terminée » comme le plus-que-parfait de « terminer » (« être à l'imparfait + participe accordé ») et dit que « avait terminée » « se trompe d'auxiliaire ». C'est faux : « terminer » se conjugue avec avoir (ni mouvement ni pronominal, selon la règle même du cours) ; « la fête était terminée » est un imparfait passif / un état (participe attribut), pas un plus-que-parfait ; le plus-que-parfait serait « s'était terminée » (ou passif « avait été terminée »). La clé « était » reste la meilleure option, mais l'explication enseigne une règle d'auxiliaire fausse qui contredit le cours.",
+      "preuve": "Cours § Comment former : être pour les verbes de mouvement et les pronominaux, avoir pour les autres → terminer prend avoir (« ils avaient terminé le repas »). « La fête était terminée » = être à l'imparfait + participe adjectival (même structure que « la porte était fermée »). L'erreur de « avait terminée » n'est pas l'auxiliaire, c'est l'accord (et l'emploi intransitif peu correct de « terminer »). Correction proposée : passer par le pronominal, vrai plus-que-parfait avec être.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Choisis le bon temps : « Quand nous sommes arrivés, la fête ___ déjà terminée. »",
+          "apres": "Choisis le bon temps : « Quand nous sommes arrivés, la fête ___ déjà terminée. » (se terminer)"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "était",
+          "apres": "s'était"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "est",
+          "apres": "s'est"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "sera",
+          "apres": "se sera"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "avait",
+          "apres": "s'avait"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La fin de la fête est antérieure à notre arrivée → plus-que-parfait « était terminée » (être à l'imparfait + participe accordé). « est terminée » serait un passé composé, sans l'idée d'antériorité, et « avait terminée » se trompe d'auxiliaire.",
+          "apres": "La fin de la fête est antérieure à notre arrivée → plus-que-parfait. « Se terminer » est pronominal, donc il prend être : « s'était terminée » (être à l'imparfait + participe accordé avec « la fête »). « s'est terminée » serait un passé composé, sans l'idée d'antériorité, « se sera terminée » un futur antérieur et « s'avait terminée » emploie avoir pour un verbe pronominal."
+        }
+      ],
+      "arbitrage": "session : confirmé — « terminer » prend avoir ; « était terminée » est un état à l'imparfait, pas un plus-que-parfait ; question réécrite sur « se terminer », identifiant de clé inchangé",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ L'accord du participe passé",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le piège « accorder le participe avec le sujet quand l'auxiliaire est avoir » est illustré par « les voyageurs avaient partis ». Or l'erreur première de cette forme est l'auxiliaire (partir prend être : « étaient partis ») ; corriger seulement l'accord donnerait « les voyageurs avaient parti », lui aussi fautif. Le diagnostic est donc partiel et peut induire l'élève en erreur. P1 plutôt que P0 : la phrase est bien présentée comme fautive.",
+      "preuve": "Cours § Comment former : partir est dans la liste des verbes qui prennent être → « les voyageurs étaient partis ». La correction implicite du piège (« avaient parti ») viole cette règle.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "On n'écrit **pas** « les voyageurs avaient partis » ni « elle avait préparés ses bagages ».",
+        "apres": "On n'écrit **pas** « les voyageurs avaient mangés » ni « elle avait préparés ses bagages »."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "chapter.json",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La fiche du programme (8eme-base/francais.md, bornes du Module 2) range « plus-que-parfait / passé antérieur systématiques » dans ⛔ EXCLU pour la 8ème, et le Module 3 « Voyages et découvertes » ne mentionne pas le plus-que-parfait (compléments de temps et de lieu, détermination, modalisation). Le chapitre en fait une étude systématique. Doute : la fiche reconstitue le programme sans le manuel élève ; le chapitre lui-même porte « À REVALIDER sur le programme officiel ».",
+      "preuve": "Fiche l.184-185 : « ⛔ EXCLU : conjugaison exhaustive du passé simple à toutes les personnes en production ; plus-que-parfait / passé antérieur systématiques. » ; Module 3 : « Langue : les indicateurs / compléments de temps et de lieu ; la détermination ; la modalisation ».",
+      "correction": {
+        "champ": "chapter.json",
+        "avant": "(chapitre entier)",
+        "apres": "arbitrage humain requis : confirmer sur le manuel élève 121804P00 que le plus-que-parfait est enseigné en 8ème, sinon retirer le chapitre ou le requalifier en approfondissement — aucune réécriture textuelle ne règle ce point"
+      },
+      "suite": "reporté à l'arbitrage du propriétaire : écart de chapitrage avec la fiche (plus-que-parfait exclu de la 8ᵉ), aucune correction textuelle possible"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication renvoie aux options par leur lettre (« a inverse…, c les rend…, d fait… ») alors qu'elles sont mélangées à l'affichage.",
+      "preuve": "Options mélangées à chaque tentative ; la lettre n'est pas visible.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "a inverse les deux actions, c les rend simultanées (il faudrait « partait quand… ») et d fait du plus-que-parfait un futur, ce qu'il n'est jamais.",
+        "apres": "« Ils sont arrivés, puis le train est parti » inverse les deux actions, « à l'instant même » les rend simultanées (il faudrait « partait quand… ») et « devait partir après » fait du plus-que-parfait un futur, ce qu'il n'est jamais."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« l'emport » n'est pas un nom usuel pour « le fait d'emporter » (terme technique : capacité d'emport) ; formulation maladroite dans l'explication.",
+      "preuve": "Usage courant : « la construction avant la destruction du pont ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "(avec, entre eux, un ordre : la construction avant l'emport)",
+        "apres": "(avec, entre eux, un ordre : le pont a été construit avant d'être emporté)"
+      }
+    }
+  ],
+  "verdict": "40/41 clés confirmées ; une question à deux réponses (P1), une explication qui enseigne un faux auxiliaire pour « terminer » (P0), un piège du cours mal diagnostiqué (P1) et un chapitre que la fiche place hors programme (P1, à arbitrer)."
+}

@@ -1,0 +1,126 @@
+{
+  "matiere": "sciences-physiques-7eme",
+  "chapitre": "02-eau-importance-sources",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok, sauf une généralisation : le tableau des étendues d'eau (et le résumé) déclarent toutes les lacs « ماء عذب », alors que la question quiz#2 elle-même cite une « بحيرة مالحة » (P1)",
+    "teste_donc_enseigne": "ok — toutes les notions testées (importance, sources, sources vs puits, barrages, surface/souterrain, sulfate de cuivre anhydre, eau naturelle non pure) sont enseignées",
+    "clarte_pour_l_age": "ok pour 12 ans ; cours en listes et tableaux, sans blocs exemple/vérifie du patron de notion (hors axe de justesse)",
+    "fidelite_fiche": "sans fiche (aucune fiche programme de physique 7eme-base)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« أبيض » est un adjectif sur le schème أفعل, diptote (ممنوع من الصرف) : il ne prend pas le tanwīn, donc « بقي المسحوق أبيضًا » est fautif ; dans l'explication, le féminin de أبيض est « بيضاء », pas « أبيضة ».",
+      "preuve": "أفعل الصفة (أبيض، أزرق، أحمر) ممنوع من الصرف : خبر « بقي » منصوب بالفتحة دون تنوين → « أبيضَ ». مؤنّثه فعلاء → « بيضاء ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "فبقي المسحوق أبيضًا دون أيّ تغيّر في لونه",
+          "apres": "فبقي المسحوق أبيضَ دون أيّ تغيّر في لونه"
+        },
+        {
+          "champ": "explanation",
+          "avant": "بقاء كبريتات النحاس اللامائية أبيضة اللون",
+          "apres": "بقاء كبريتات النحاس اللامائية بيضاءَ اللون"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P1",
+      "categorie": "formulation",
+      "constat": "L'explication désigne la clé par un ordinal (« العبارة الرابعة خاطئة ») alors que les options sont mélangées à l'affichage : l'élève est renvoyé, la plupart du temps, à une affirmation juste.",
+      "preuve": "Le moteur mélange les options à chaque tentative (shuffleOptions) ; « الرابعة » ne désigne l'option d que par hasard. Le contenu de la clé (le sens bleu → blanc) doit être cité à la place.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "العبارة الرابعة خاطئة: الاتّجاه الصحيح",
+        "apres": "العبارة الخاطئة هي التي تجعل اللون يتحوّل من الأزرق إلى الأبيض: الاتّجاه الصحيح"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P1",
+      "categorie": "formulation",
+      "constat": "Même défaut : « العبارة الأولى خاطئة » désigne par un ordinal une option mélangée à l'affichage.",
+      "preuve": "Options mélangées à chaque tentative ; l'ordinal pointe au hasard. La clé est l'affirmation « ماء البحر صالح للشرب مباشرة ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "العبارة الأولى خاطئة: ماء البحر مالح",
+        "apres": "العبارة الخاطئة هي القائلة إنّ ماء البحر صالح للشرب مباشرة: ماء البحر مالح"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 💧 المسطّحات المائية في الطبيعة",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le tableau affirme que lacs et barrages contiennent de l'« eau douce » sans réserve ; or il existe des lacs salés (y compris en Tunisie : شطّ الجريد، بحيرة بنزرت), et quiz.json#2 propose justement « بحيرة مالحة » comme exemple d'eau salée. Généralisation inexacte ; doute entre P0 et P1, d'où P1.",
+      "preuve": "Lacs salés et lagunes existent (Chott el-Jérid, lac de Bizerte) ; la clé de quiz#2 et son explication (« البحيرات المالحة مصادر مياه مالحة ») contredisent la généralisation du tableau.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| **البحيرات والسدود** | ماء عذب يتجمّع في حوض         |",
+          "apres": "| **البحيرات والسدود** | ماء عذب غالبًا يتجمّع في حوض (وبعض البحيرات مالحة) |"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "أنهار وأودية وبحيرات وسدود (عذبة)",
+          "apres": "أنهار وأودية وسدود وأغلب البحيرات (عذبة)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« وتتسرّب لتكوّن العيون والآبار » : la pluie ne « forme » pas les puits, creusés par l'homme ; le cours dit justement qu'elle alimente les eaux souterraines.",
+      "preuve": "cours.md : « تتسرّب في التربة فتغذّي المياه الجوفية » ; البئر « حُفَر يحفرها الإنسان ».",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "وتتسرّب لتكوّن العيون والآبار",
+        "apres": "وتتسرّب فتغذّي المياه الجوفية (العيون والآبار)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« رتّب » (ordonner) pour une tâche de classement : la question demande un تصنيف, non un ordre.",
+      "preuve": "Les options sont des classements surface/souterrain, aucun ordre n'est demandé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "رتّب المصادر التالية بحسب موقع مائها",
+        "apres": "صنّف المصادر التالية بحسب موقع مائها"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Distracteur a « الماء لا يحتوي على أيّ ماء » absurde (éliminé à vue, n'encode aucune erreur) et tautologie « الماء يحتوي على ماء » dans la clé ; mieux vaut parler de « السائل ».",
+      "preuve": "« ماء البئر لا يحتوي على ماء » est contradictoire dans les termes.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "الماء لا يحتوي على أيّ ماء لأنّ لونه تغيّر",
+        "apres": "السائل نقيّ تمامًا لأنّ تحوّل اللون يدلّ على الماء وحده"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Quasi-doublon de quiz.json#5 et de exercices/03-revision.json#2 (même notion « transparent ≠ pur », mêmes distracteurs « لونه أزرق قاتم/غامق دائمًا », « أثقل من الزيت دائمًا »).",
+      "preuve": "Comparaison des trois items : même clé de contenu, distracteurs repris presque mot pour mot.",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41 en accord) ; à corriger : une faute de langue (أبيضًا/أبيضة), deux explications qui désignent la clé par un ordinal, et la généralisation « lacs = eau douce » du cours et du résumé."
+}

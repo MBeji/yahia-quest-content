@@ -42,7 +42,7 @@ $$ -rai · -ras · -ra · -rons · -rez · -ront $$
 
 - _je range**rai**, tu range**ras**, il range**ra**, nous range**rons**, vous range**rez**, ils range**ront**_
 
-Certains verbes très fréquents changent de **radical** au futur — apprends-les par cœur :
+Certains verbes très fréquents changent de **radical** au futur — apprends-les par cœur. Attention : dans ce tableau, le radical **contient déjà le r du futur** ; on n'ajoute donc que la fin de la terminaison (-ai, -as, -a, -ons, -ez, -ont) : _ser + ai = serai_, _fer + ons = ferons_ (un seul r !) :
 
 | Verbe | Radical du futur | Exemple                     |
 | ----- | ---------------- | --------------------------- |

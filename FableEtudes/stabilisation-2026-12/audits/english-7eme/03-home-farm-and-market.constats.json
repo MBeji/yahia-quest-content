@@ -1,0 +1,68 @@
+{
+  "matiere": "english-7eme",
+  "chapitre": "03-home-farm-and-market",
+  "questions_auditees": 41,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque règle et exemple re-vérifié (there is/are + règle du premier élément de liste, prépositions, pronoms, a/an au son, pluriels, génitif, linkers)",
+    "teste_donc_enseigne": "ok sauf « What colour … ? » (05-entrainement#1), forme de question jamais enseignée (P1)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — fiche 7eme-base/anglais.md Module Three (S1-S4) : there is/are, prépositions, What's…like?, pronoms, articles, pluriels, génitif, linkers, couleurs ; rien hors programme"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "La question demande où est la photo « exactly between them » ; l'option « between » reprend le mot de l'énoncé et correspond exactement à la définition du cours (« between = in the middle of TWO things »). La clé « in the middle » ne se justifie que par l'incomplétude de « between » seul, argument de forme qu'un élève de 7e ne peut pas trancher : deux réponses défendables.",
+      "preuve": "Désaccord à l'aveugle (auditeur : c). Seconde résolution : situation = photo entre l'horloge (gauche) et le vase (droite). Le cours, § Where is it?, tableau : « between | in the middle of TWO things », « in the middle | in the centre ». Les deux descriptions s'appliquent ; l'énoncé contient lui-même « between them ». Rien dans l'énoncé (pas de cadre de phrase) n'exclut « between ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "On a shelf, the clock is on the left and the vase is on the right. Where is the photo, if it sits exactly between them?",
+          "apres": "On a shelf, the clock is on the left, the vase is on the right and the photo is in the centre. Complete: \"The photo is ___ of the shelf.\""
+        },
+        {
+          "champ": "explanation",
+          "avant": "The photo is in the centre of the shelf, so we say it is \"in the middle\" ✓. \"Between\" would need to name two things (between the clock and the vase); on its own it is incomplete, and \"near / next to\" only say it is close to something.",
+          "apres": "The photo is in the centre of the shelf, so it is \"in the middle of the shelf\" ✓. \"Between\" needs two things after it (between the clock and the vase), never \"of the shelf\", and \"near / next to\" only say it is close to something."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question teste la question « What colour is … ? » ; ni le cours de ce chapitre ni ceux des chapitres 01-02 n'enseignent cette forme (seuls When / What / How old / What time le sont). Réponse trouvable par élimination, mais la notion testée n'est pas enseignée.",
+      "preuve": "grep « What colour » sur content/english-7eme/*/cours.md : aucune occurrence. Le cours § Happy birthday se limite à « colours: red, green… _My dress is pink and white._ ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "_My dress is **pink and white**._",
+          "apres": "Ask about colours with **What colour**: _**What colour** is your dress? — It's **pink and white**._"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "colours red, green, yellow, pink, brown, white",
+          "apres": "colours red, green, yellow, pink, brown, white (**What colour** is it? — It's pink.)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#2",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'explication désigne l'option par sa lettre (« so sentence (c) is true ») alors que les options sont mélangées à l'affichage ; la lettre est juste ici mais ne correspond pas à ce que voit l'élève.",
+      "preuve": "Clé c = « The clock is between two windows. » ; l'explication cite « sentence (c) ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The clock sits between two windows, so sentence (c) is true ✓.",
+        "apres": "The clock sits between two windows, so \"The clock is between two windows\" is true ✓."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste et bien enseigné : aucune clé fausse ; une question à deux réponses défendables (boss#5) et une forme de question (What colour) non enseignée."
+}

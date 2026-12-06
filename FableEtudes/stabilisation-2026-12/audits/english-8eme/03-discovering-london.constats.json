@@ -1,0 +1,111 @@
+{
+  "matiere": "english-8eme",
+  "chapitre": "03-discovering-london",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — be going to (formes, négation, question, prédiction sur indice), comparatifs/superlatifs (règles d'orthographe, irréguliers good/bad/far), directions et suggestions : règles et exemples re-vérifiés, justes",
+    "teste_donc_enseigne": "ok — chaque notion testée a sa section (busy/happy relèvent de la ligne « ending in -y », crowded/modern de « long », far → farther du tableau des irréguliers)",
+    "clarte_pour_l_age": "ok — tableaux, pièges explicites, contexte de voyage adapté à 12-13 ans ; petite tension non bloquante : le tableau dit « long (2+ syllables) → more » alors que busy/happy (2 syllabes) prennent -ier, ce que la ligne -y couvre",
+    "fidelite_fiche": "écart : la fiche (programme/8eme-base/anglais.md) place au Module 3 les loisirs (invitation card, shopping list, present tense, prepositions of place, prédiction de récit, homophones) et range explicitement « comparatif/superlatif morphologiques systématiques » dans l'EXCLU (9ème) ; be going to y relève du Module 2. Voir constat P1 hors-programme. chapter.json porte lui-même « À REVALIDER sur le guide CNP officiel 541805 »."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 📏 Comparatives — comparing two things (…-er / more … than)",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le chapitre fait des comparatifs et superlatifs morphologiques (-er/-est, more/the most, irréguliers) une leçon systématique, avec 3 sections du cours et ~20 questions, alors que la fiche du couple les classe dans l'EXCLU de la 8ème (« comparatif/superlatif morphologiques systématiques → relèvent du collège supérieur (9ème) »). Doute : la fiche est une transcription du guide enseignant seul (manuel élève non lu, § 6) ; à trancher contre le manuel 141806.",
+      "preuve": "content/programmes-officiels/programme/8eme-base/anglais.md, § Bornes de scope, ⛔ EXCLU : « present perfect, past perfect, past continuous systématique, conditionnels, voix passive, discours rapporté, comparatif/superlatif morphologiques systématiques → relèvent du collège supérieur (9ème) ». Le Module 3 de la fiche (p.30–37) ne cite ni comparatif ni superlatif.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "## 📏 Comparatives — comparing two things (…-er / more … than)",
+        "apres": "Arbitrage de chapitrage (humain) : soit revalider la notion contre le manuel élève 141806 et corriger la fiche, soit déplacer les sections comparatifs/superlatifs/irréguliers et leurs questions hors de la 8ème. Aucune substitution textuelle ne règle seule ce constat."
+      },
+      "suite": "reporté à l'arbitrage du propriétaire : écart de chapitrage avec la fiche (guide enseignant seul), aucune correction textuelle possible sans contenu neuf"
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication dit que « more tall » marque le comparatif deux fois : faux, « more tall » ne le marque qu'une fois (avec more) — son défaut est d'employer more avec un adjectif court, règle que le cours énonce (« never \"more\" on a short adjective »). Mauvais diagnostic d'un distracteur ; doute P0/P1, la clé et la règle principale restant justes.",
+      "preuve": "Double marquage = more + -er (more taller). « more tall » n'a pas de -er : une seule marque, mais la mauvaise pour un adjectif d'une syllabe.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"More tall\" and \"more taller\" mark the comparative twice, and \"tallest\" is the superlative",
+        "apres": "\"More tall\" uses \"more\" with a short adjective, \"more taller\" marks the comparative twice, and \"tallest\" is the superlative"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : « more + adjectif court » ne porte qu'une marque du comparatif ; le diagnostic « marks it twice » est faux (précédent math-7eme/06)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Même mauvais diagnostic : « more wide marks it twice » — « more wide » ne porte qu'une marque ; il est faux parce que wide est court.",
+      "preuve": "wide (1 syllabe) → wider ; « more wide » = more sans -er, donc pas de double marquage.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"more wide\" marks it twice",
+        "apres": "\"more wide\" uses \"more\" with a short adjective"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : « more + adjectif court » ne porte qu'une marque du comparatif ; le diagnostic « marks it twice » est faux (précédent math-7eme/06)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Même mauvais diagnostic : « more big marks it twice ».",
+      "preuve": "big (1 syllabe) → bigger ; « more big » = une seule marque, mais more est exclu pour un adjectif court.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"more big\" marks it twice",
+        "apres": "\"more big\" uses \"more\" with a short adjective"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : « more + adjectif court » ne porte qu'une marque du comparatif ; le diagnostic « marks it twice » est faux (précédent math-7eme/06)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le ✓ est accolé à la forme fautive (« \"more slower\" ✓ is the error ») et la parenthèse « (or \"more slow\" is also wrong; slow is short, so \"slower\") » est embrouillée.",
+      "preuve": "Le contenu est juste (phrase 3 fautive), mais la coche sur la forme erronée peut se lire comme une validation.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Sentence 3 marks the comparative twice: \"more slower\" ✓ is the error — it should be \"slower than\" (or \"more slow\" is also wrong; slow is short, so \"slower\").",
+        "apres": "Sentence 3 marks the comparative twice: \"more slower\" is the error — \"slow\" is short, so it should be \"slower than\" ✓."
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le ✓ est accolé à la forme fautive (« \"the most cheapest\" ✓ is the error »).",
+      "preuve": "Contenu juste (phrase 2 fautive), coche mal placée.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"the most cheapest\" ✓ is the error — \"cheap\" is short, so it should be \"the cheapest\".",
+        "apres": "\"the most cheapest\" is the error — \"cheap\" is short, so it should be \"the cheapest\" ✓."
+      }
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« the little wheel in the town fair » : l'usage idiomatique est « at the town fair ».",
+      "preuve": "On est at a fair (lieu-événement) ; « in the fair » n'est pas fautif au point de gêner la compréhension.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "the little wheel in the town fair",
+        "apres": "the little wheel at the town fair"
+      },
+      "suite": "corrigé (même question réécrite)"
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41) et cours exact ; trois explications diagnostiquent mal « more + adjectif court » (P1), et le cœur du chapitre (comparatifs/superlatifs systématiques) est classé hors 8ème par la fiche — à arbitrer."
+}

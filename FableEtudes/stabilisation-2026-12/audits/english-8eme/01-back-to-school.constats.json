@@ -1,0 +1,53 @@
+{
+  "matiere": "english-8eme",
+  "chapitre": "01-back-to-school",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tables (présent, adverbes de fréquence et leur place, -ed : orthographe et trois prononciations, irréguliers, did/didn't, WH-questions dont questions-sujet) re-vérifiées, aucune règle ni exemple faux",
+    "teste_donc_enseigne": "ok — toutes les notions testées sont dans cours.md (le terme « past participle » n'apparaît que dans des explications de distracteurs, sans être testé)",
+    "clarte_pour_l_age": "ok — phrases courtes, tableaux, pièges signalés ; adapté à 12-13 ans (A2+)",
+    "fidelite_fiche": "écart de chapitrage, pas de notion exclue : la fiche (programme/8eme-base/anglais.md § Module 1) place au Module 1 le futur will, Yes/no + WH-questions, l'invitation, les adverbes séquentiels et la lettre informelle ; le chapitre traite surtout le simple past (que la fiche dit « réinvesti dans le récit, pas l'objet d'une leçon-cible ») et ignore will. chapter.json le signale lui-même (« À REVALIDER sur le guide CNP officiel 541805 »). Arbitrage de chapitrage, hors d'une correction textuelle."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "L'énoncé renvoie à des « underlined words » mais la chaîne ne porte aucun soulignement (texte brut) : l'élève ne sait pas sur quel groupe porte la question (They → Who, a documentary → What, on Sunday → When).",
+      "preuve": "Le prompt est une chaîne JSON sans balise ni marque de soulignement. La clé (What did they watch on Sunday?) n'est trouvable que parce que c'est la seule option correctement formée — la question ne teste donc plus le choix du mot interrogatif annoncé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Make a question about the underlined words: \"They watched a documentary on Sunday.\"",
+        "apres": "Make a question about the words \"a documentary\": \"They watched a documentary on Sunday.\""
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication qualifie « Who met they » d'« ordre de question-sujet » : une question-sujet serait « Who met them? » (sens inverse) ; « Who met they » est simplement agrammatical (pronom sujet en position objet).",
+      "preuve": "Question-sujet = Who + verbe + complément (Who met them?). Ici « they » est un pronom sujet placé après le verbe : ce n'est ni l'ordre objet (Who did they meet?) ni l'ordre sujet.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "and \"Who met they\" is a subject-question order, which does not fit here.",
+        "apres": "and \"Who met they\" puts the subject after the verb without an auxiliary, which is not English word order."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Deux distracteurs de remplissage (« stopd », « stopize ») ne codent aucune erreur plausible ; seul « stoped » est tentant.",
+      "preuve": "Aucun élève de 8ème ne forme un passé en -ize ; l'item se réduit à stopped / stoped.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "stopize",
+        "apres": "stopt"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 41/41 clés confirmées, explications exactes, cours exact et complet pour ce qu'il teste ; un énoncé renvoie à un soulignement absent (P1), et le chapitrage diverge de la fiche du Module 1 (à arbitrer)."
+}

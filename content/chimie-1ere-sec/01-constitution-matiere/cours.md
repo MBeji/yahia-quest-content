@@ -42,6 +42,8 @@ Comment prouver qu'un corps est pur ? Par ses **critères de pureté** — des g
 | Or            | 19300                            | 1063                       | 2600                          |
 | Fer           | 7800                             | 1535                       | 3000                          |
 
+Une eau limpide n'est pas pour autant buvable : pour rendre potable une eau naturelle, on la traite par **dégrillage** (des grilles retiennent les gros détritus), **aération** avec écumage, **filtration** sur lit de sable — qui retient les particules en suspension, pas les corps dissous — puis **stérilisation** au dichlore ou à ses dérivés, qui élimine les organismes pathogènes.
+
 > ⚠️ Un mélange est **constitué de corps purs**. Dire « l'eau de mer est un corps pur parce qu'elle est homogène » est l'erreur classique : homogène décrit ce que l'œil voit, pur décrit ce que le corps **est**.
 
 ## ⚒️ Les alliages
@@ -54,7 +56,7 @@ Un **alliage** est un solide homogène constitué généralement de deux métaux
 
 Enflamme un morceau de plastique dans l'air : il brûle avec une flamme bordée d'une **fumée noire** — du carbone. Enflamme du magnésium : flamme éclairante, solide blanc, **pas de fumée noire**. Le plastique contient du carbone, le magnésium n'en contient pas.
 
-Recommence avec l'alcool absolu, l'acétone, le tétrachlorure de carbone et le butane : tous brûlent avec une fumée noire, tous contiennent donc du carbone. Mais leur comportement avec l'eau diffère — l'alcool absolu donne un mélange homogène avec l'eau, tandis que l'acétone et le tétrachlorure de carbone en donnent un hétérogène, à deux phases. Le butane, lui, se transvase par déplacement d'eau : preuve qu'il ne se mélange pas à elle.
+Le manuel cite aussi l'alcool absolu, l'acétone, le tétrachlorure de carbone et le butane : tous contiennent du carbone, ce sont des corps organiques. Mais leur comportement avec l'eau diffère — l'alcool absolu donne un mélange homogène avec l'eau, tandis que le tétrachlorure de carbone en donne un hétérogène, à deux phases. Le butane, lui, se transvase par déplacement d'eau : preuve qu'il ne se mélange pas à elle.
 
 D'où les définitions :
 

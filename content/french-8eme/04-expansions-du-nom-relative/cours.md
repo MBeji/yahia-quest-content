@@ -32,7 +32,7 @@ Comme il fait partie du GN, on peut **le supprimer** ou le **déplacer autour du
 > - _une actrice **talentueuse**_ salue → **épithète** (dans le GN « une actrice talentueuse »).
 > - _cette actrice **est talentueuse**_ → **attribut** du sujet « actrice » (relié par le verbe _est_).
 
-> L'attribut **n'est pas** une expansion du nom : c'est le verbe d'état qui le rattache au sujet, pas le nom. Si tu peux insérer un verbe d'état (« … qui **est** … »), l'adjectif est attribut, pas épithète.
+> L'attribut **n'est pas** une expansion du nom : c'est le verbe d'état qui le rattache au sujet, pas le nom. Le test : si un verbe d'état **sépare** déjà le sujet et l'adjectif dans la phrase (_cette actrice **est** talentueuse_), l'adjectif est attribut ; s'il est collé au nom, sans verbe entre eux (_une actrice talentueuse_), il est épithète.
 
 ## 🔮 Le complément du nom — et le piège du COD
 
@@ -41,7 +41,7 @@ Le **complément du nom (CdN)** complète un nom au moyen d'une **préposition**
 | Préposition + … | Exemple                      |
 | --------------- | ---------------------------- |
 | de + nom        | _le costume **de l'acteur**_ |
-| à + nom         | _une salle **à manger**_     |
+| à + nom         | _un moulin **à vent**_       |
 | en + nom        | _une statue **en bronze**_   |
 | de + infinitif  | _la peur **de tomber**_      |
 | à + infinitif   | _une machine **à écrire**_   |

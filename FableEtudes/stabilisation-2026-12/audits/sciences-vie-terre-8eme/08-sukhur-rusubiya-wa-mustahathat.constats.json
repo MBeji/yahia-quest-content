@@ -1,0 +1,157 @@
+{
+  "matiere": "sciences-vie-terre-8eme",
+  "chapitre": "08-sukhur-rusubiya-wa-mustahathat",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour l'essentiel (définition, trois roches sédimentaires et leurs propriétés, test à l'acide, étapes érosion → transport → dépôt → accumulation → consolidation, principe de superposition, conditions de fossilisation, types de fossiles, signification paléo-environnementale ; figure de superposition juste). Réserve : « الصخرة الصهاريّة (البركانيّة) » donnée comme équivalence, avec le granite en exemple (P1).",
+    "teste_donc_enseigne": "ok — chaque notion testée (perméabilité/imperméabilité, effervescence, superposition, conditions de fossilisation, empreinte = أثر, paléo-environnement, nappe au-dessus de l'argile via كتيمة/نفوذة) est enseignée.",
+    "clarte_pour_l_age": "ok sur le fond ; mais deux tableaux du cours (types de roches, types de fossiles) sont cassés par des lignes vides entre les rangées et s'affichent en lignes brutes de « | » (constat forme P1). Pas de blocs ::: exemple / verifie — hors axe.",
+    "fidelite_fiche": "sans fiche (programme/8eme-base ne contient que anglais, arabe, francais)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🌍 ما هي الصخور الرسوبية؟ (tableau) + resume.md + quiz.json#1, #4 + exercices/01-pratique.json#1, #6",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours assimile roche magmatique et roche volcanique : « الصخرة الصهاريّة (البركانيّة) », avec pour exemples « البازلت، الغرانيت ». Le granite n'est pas volcanique : c'est une roche magmatique plutonique (جوفيّة), refroidie lentement en profondeur. La parenthèse se répète dans le résumé, l'encart ⚠️ du cours, l'explication de quiz#1, l'énoncé de quiz#4 et deux options de 01-pratique. Aucune clé n'en dépend. P1 et non P0 parce que les exemples sont bien des roches magmatiques : c'est la glose d'équivalence qui est fausse.",
+      "preuve": "Roches magmatiques = volcaniques (refroidissement rapide en surface : basalte) + plutoniques (refroidissement lent en profondeur : granite). Le granite, aux cristaux visibles, ne se forme pas dans un volcan ; « صهاريّة » ≠ « بركانيّة ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| **الصخرة الصهاريّة (البركانيّة)**            |",
+          "apres": "| **الصخرة الصهاريّة**                         |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "لأنّ الصخور الصهاريّة (البركانيّة) تتكوّن من مادّةٍ منصهرةٍ",
+          "apres": "لأنّ الصخور الصهاريّة (البركانيّة والجوفيّة) تتكوّن من مادّةٍ منصهرةٍ"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "الصهاريّة (البركانيّة) تتكوّن من تبرّد الصهارة",
+          "apres": "الصهاريّة (البركانيّة كالبازلت والجوفيّة كالغرانيت) تتكوّن من تبرّد الصهارة"
+        },
+        {
+          "champ": "prompt (quiz.json#4)",
+          "avant": "لماذا لا نجد أبدًا مستحاثاتٍ داخل الصخور الصهاريّة (البركانيّة)؟",
+          "apres": "لماذا لا نجد أبدًا مستحاثاتٍ داخل الصخور الصهاريّة؟"
+        },
+        {
+          "champ": "explanation (quiz.json#1)",
+          "avant": "فهي صخرة صهاريّة (بركانيّة).",
+          "apres": "فهي صخرة صهاريّة."
+        },
+        {
+          "champ": "options.b.text (exercices/01-pratique.json#1)",
+          "avant": "صخرة صهاريّة (بركانيّة)",
+          "apres": "صخرة صهاريّة"
+        },
+        {
+          "champ": "options.a.text (exercices/01-pratique.json#6)",
+          "avant": "الصخور الصهاريّة (البركانيّة)",
+          "apres": "الصخور الصهاريّة"
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : le cours pose « صهاريّة = بركانيّة » avec le granite en exemple ; le granite est plutonique — fait faux dans un cours",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏖️ أنواع الصخور الرسوبية وخصائصها",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Tashkeel faux : « أمّا الرمل والطين فلا يُفوران » — فارَ يفورُ est un verbe de forme I, intransitif ; la damma sur le préfixe en fait la forme IV أفارَ (faire bouillonner).",
+      "preuve": "فارَ الماءُ يفورُ فورانًا (مجرّد) ; « يُفور » n'existe pas (أفارَ يُفيرُ). Le résumé écrit correctement « لا يفوران ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أمّا الرمل والطين فلا يُفوران.",
+        "apres": "أمّا الرمل والطين فلا يفوران."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏖️ أنواع الصخور الرسوبية وخصائصها (tableau) et § 🦴 المستحاثات: تعريفها وتشكّلها (tableau)",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Les deux tableaux ont une ligne vide entre chaque rangée : en Markdown ce ne sont plus des tableaux mais des paragraphes de « | … | » bruts. Le tableau des trois roches sédimentaires (cœur du chapitre) et celui des types de fossiles s'affichent illisibles.",
+      "preuve": "cours.md lignes 31-39 et 89-95 : rangées séparées par des lignes vides (lecture brute du fichier).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| الصخرة                    | أصلها وحبيباتها                                                     | خاصّية مميّزة                                                                  |\n\n| ------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------ |\n\n| **الرمل / الحجر الرمليّ** | حبيبات صغيرة **مرئيّة بالعين** ومنفصلة (رمل)، أو ملتحمة (حجر رمليّ) | **نفوذة**: يتسرّب الماء عبرها بسهولة                                           |\n\n| **الطين (الصلصال)**       | حبيبات **دقيقة جدًّا** غير مرئيّة                                   | **كتيمة** (يصعب مرور الماء)، وتصبح **لدنة لزجة** عند بلّها                     |\n\n| **الكلس (الحجر الكلسيّ)** | غنيّ بكربونات الكلسيوم، غالبًا من بقايا أصداف ومرجان                | **يتفاعل مع حمض كلور الماء المخفّف** فينطلق **فوران** (غاز ثاني أكسيد الكربون) |",
+          "apres": "| الصخرة                    | أصلها وحبيباتها                                                     | خاصّية مميّزة                                                                  |\n| ------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------ |\n| **الرمل / الحجر الرمليّ** | حبيبات صغيرة **مرئيّة بالعين** ومنفصلة (رمل)، أو ملتحمة (حجر رمليّ) | **نفوذة**: يتسرّب الماء عبرها بسهولة                                           |\n| **الطين (الصلصال)**       | حبيبات **دقيقة جدًّا** غير مرئيّة                                   | **كتيمة** (يصعب مرور الماء)، وتصبح **لدنة لزجة** عند بلّها                     |\n| **الكلس (الحجر الكلسيّ)** | غنيّ بكربونات الكلسيوم، غالبًا من بقايا أصداف ومرجان                | **يتفاعل مع حمض كلور الماء المخفّف** فينطلق **فوران** (غاز ثاني أكسيد الكربون) |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| نوع المستحاثة    | مثال                                        |\n\n| ---------------- | ------------------------------------------- |\n\n| **بقايا مباشرة** | عظمٌ، صَدفة، سنّ، جذعٌ متحجّر               |\n\n| **آثار**         | بصمة ورقة نبات، أثر أقدام حيوان، قالب صَدفة |",
+          "apres": "| نوع المستحاثة    | مثال                                        |\n| ---------------- | ------------------------------------------- |\n| **بقايا مباشرة** | عظمٌ، صَدفة، سنّ، جذعٌ متحجّر               |\n| **آثار**         | بصمة ورقة نبات، أثر أقدام حيوان، قالب صَدفة |"
+        }
+      ],
+      "suite": "transmis à C1 (forme : deux tableaux cassés par des lignes vides)"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5, exercices/02-boss.json#2, exercices/06-defi-elite.json#1, #6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Les explications emploient « يعكس » au sens de « inverse » (« أيّ ترتيبٍ آخر يعكس منطق العمليّة », « اختيار الكلس أوّلًا يعكس قاعدة التعاقب »), mais la lecture courante est « reflète » : la phrase semble alors valider le distracteur. « يقلب » est univoque.",
+      "preuve": "عكسَ = refléter (عكست المرآة) autant qu'inverser ; dans « يعكس منطق العمليّة », le sens « reflète la logique » vient en premier.",
+      "correction": [
+        {
+          "champ": "explanation (01-pratique#5)",
+          "avant": "أيّ ترتيبٍ آخر يعكس منطق العمليّة.",
+          "apres": "أيّ ترتيبٍ آخر يقلب منطق العمليّة."
+        },
+        {
+          "champ": "explanation (02-boss#2)",
+          "avant": "اختيار الكلس أوّلًا يعكس قاعدة التعاقب.",
+          "apres": "اختيار الكلس أوّلًا يقلب قاعدة التعاقب."
+        },
+        {
+          "champ": "explanation (06-defi-elite#1)",
+          "avant": "فيعكس ترتيب الطبقات",
+          "apres": "فيقلب ترتيب الطبقات"
+        },
+        {
+          "champ": "explanation (06-defi-elite#6)",
+          "avant": "يعكس القاعدة",
+          "apres": "يقلب القاعدة"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« طبقةً رمليّةً نفوذةً وطبقةً طينيّةً كتيمةً متجاورتَين » : pour que l'eau s'accumule « فوق الطين », il faut que le sable repose sur l'argile ; « متجاورتين » (côte à côte) ne le dit pas.",
+      "preuve": "La nappe se forme dans la couche perméable reposant sur la couche imperméable : relation de superposition, non de juxtaposition.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "متجاورتَين",
+        "apres": "تعلو الأولى الثانية"
+      }
+    },
+    {
+      "lieu": "cours.md § 🌍 ما هي الصخور الرسوبية؟ (tableau)",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Ligne « أين تتشكّل؟ » : la colonne magmatique répond « من تبرّد الصهارة (المهل) » (comment, non où), et la ligne suivante « كيف تتشكّل؟ » répète la même idée.",
+      "preuve": "Lecture du tableau.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| أين تتشكّل؟ | قرب سطح الأرض          | من تبرّد الصهارة (المهل)                     |",
+        "apres": "| أين تتشكّل؟ | قرب سطح الأرض          | في باطن الأرض أو عند فوهة البركان            |"
+      }
+    },
+    {
+      "lieu": "chapitre entier (04-defi, 05-entrainement, 06-defi-elite)",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Fuite par la longueur : clé strictement la plus longue dans 30 questions sur 41 (6/6 en 05 et 06, 5/6 en 04).",
+      "preuve": "Mesure par script : quiz 3/5, 01 3/6, 02 3/6, 03 4/6, 04 5/6, 05 6/6, 06 6/6.",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41) et cours exact sur l'essentiel ; à corriger : l'équivalence fausse « صهاريّة = بركانيّة » (granite en exemple), un tashkeel faux (يُفوران) et deux tableaux du cours cassés à l'affichage — aucun P0."
+}

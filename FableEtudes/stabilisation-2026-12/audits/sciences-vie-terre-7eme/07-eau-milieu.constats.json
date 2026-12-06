@@ -1,0 +1,115 @@
+{
+  "matiere": "sciences-vie-terre-7eme",
+  "chapitre": "07-eau-milieu",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur le fond (bosse du chameau = graisse, halètement du chien, sols argileux / sableux, sources de pollution, O₂ dissous). Une imprécision : le lac Ichkeul, saumâtre, est donné en exemple d'eau douce (P1) ; un renvoi faux « الفصل السّابق » (P2)",
+    "teste_donc_enseigne": "ok, sauf 06-defi-elite#6 (érosion et recharge des nappes par le couvert végétal : l'érosion n'est enseignée dans aucun cours de la matière ; P2) ; 04-defi#3 et 06-defi-elite#1 font appel à des inférences non enseignées mais déductibles",
+    "clarte_pour_l_age": "ok ; une phrase mal construite au § جودة الماء (P2)",
+    "fidelite_fiche": "sans fiche (pas de fiche SVT 7eme-base)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-revision.json#1",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Le distracteur « بحيرة إشكل » est lui aussi une eau impropre à la boisson à cause de sa salinité : le lac Ichkeul est une lagune saumâtre (eau douce en hiver, salée en été, échanges avec le lac de Bizerte via l'oued Tinja). Un élève informé peut le choisir à bon droit. La clé « ماء البحر » reste la meilleure réponse, d'où P1 et non P0.",
+      "preuve": "Le lac Ichkeul (site UNESCO / Ramsar) est réputé pour l'alternance saisonnière eau douce / eau salée ; sa salinité estivale dépasse largement le seuil de potabilité. Ce n'est pas une ressource d'eau potable (les eaux potables du nord viennent des barrages : Sidi Salem, Sidi el Barrak, Joumine…). Doute résiduel : le cours ne parle pas de cette salinité, donc l'élève qui s'en tient au cours choisira « ماء البحر » ; c'est le fait réel qui rend le distracteur défendable.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "بحيرة إشكل",
+        "apres": "مياه سدّ سيدي سالم"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏞️ الماء في التّربة وفي الوسط البيئي",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La phrase donne Ichkeul comme exemple de lac, puis range « مياه … البحيرات … العذبة الّتي تُستعمل للشّرب والسّقي » face à l'eau de mer : l'élève en conclut que l'eau du lac Ichkeul est douce et potable, ce qui est inexact (lagune saumâtre). C'est une imprécision, pas une règle fausse, d'où P1.",
+      "preuve": "Même source que le constat précédent : salinité saisonnière d'Ichkeul. Les eaux douces utilisées pour la boisson en Tunisie sont celles des oueds, des barrages et des nappes.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وفي البحيرات (كبحيرة إشكل بجهة بنزرت)، وفي المياه الجوفية تحت سطح الأرض، وفي البحر. تجدر الإشارة إلى أنّ **ماء البحر مالح** ولا يصلح للشّرب مباشرة، بخلاف مياه الأودية والبحيرات والمياه الجوفية العذبة الّتي تُستعمل للشّرب والسّقي.",
+        "apres": "وفي البحيرات (كبحيرة إشكل بجهة بنزرت)، وفي السّدود (كسدّ سيدي سالم)، وفي المياه الجوفية تحت سطح الأرض، وفي البحر. تجدر الإشارة إلى أنّ **ماء البحر مالح** ولا يصلح للشّرب مباشرة، بخلاف مياه الأودية والسّدود والمياه الجوفية العذبة الّتي تُستعمل للشّرب والسّقي."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🐾 الماء عند الحيوان",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord : « تستعمله الجمل » (verbe au féminin) alors que « الجمل » est masculin ; la même phrase dit ensuite « يساعده ».",
+      "preuve": "الجمل اسم مذكّر ⇒ «يستعمله الجملُ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "تستعمله الجمل كمخزون طاقة",
+        "apres": "يستعمله الجمل كمخزون طاقة"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🌱 الماء عند النّبات الأخضر",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« تعرّفت في الفصل السّابق على الامتصاص الجذريّ » : le chapitre précédent est 06-sol ; l'absorption racinaire est enseignée au chapitre 03-nutrition-vegetal-vert. Le renvoi trompe l'élève qui veut réviser.",
+      "preuve": "grep : « الامتصاص الجذري » n'apparaît que dans 03-nutrition-vegetal-vert/cours.md et 07-eau-milieu/cours.md.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "تعرّفت في الفصل السّابق على **الامتصاص الجذريّ**",
+        "apres": "تعرّفت في فصل تغذية النّبات الأخضر على **الامتصاص الجذريّ**"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧪 جودة الماء والمحافظة عليه من التّلوّث",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« يضرّ الماء الملوّث بجودته بالكائنات الحيّة » se lit mal (deux compléments en بـ, « بجودته » sans fonction claire).",
+      "preuve": "Sens voulu : la pollution dégrade la qualité de l'eau et nuit aux êtres vivants.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "يضرّ الماء الملوّث بجودته بالكائنات الحيّة الّتي تعيش فيه أو تعتمد عليه: فهو يقلّل",
+        "apres": "يضرّ التّلوّث بجودة الماء وبالكائنات الحيّة الّتي تعيش فيه أو تعتمد عليه: فهو يقلّل"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'explication désigne l'option par sa lettre « (ج) » ; les options sont mélangées à l'affichage, la lettre ne correspond pas à ce que voit l'élève.",
+      "preuve": "content-audit § 2 / quality-bar : jamais de référence par lettre. Le contenu cité ensuite est juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "العبارة الخاطئة هي (ج): العوالق النّباتية",
+        "apres": "العبارة الخاطئة هي الّتي تنفي حاجة العوالق النّباتية إلى الماء: العوالق النّباتية"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#6",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "La clé repose sur « le couvert végétal fixe le sol » et sur la recharge des nappes ; l'érosion n'est enseignée dans aucun cours de la matière, et le cours ne dit que « الغطاء النّباتي الّذي يساعد التّربة على الاحتفاظ بماء نظيف ». La clé se trouve facilement (distracteurs faibles), d'où P2.",
+      "preuve": "grep « تعرية » : 0 occurrence dans les sept cours.md de la matière.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "والمحافظة على الغطاء النّباتي الّذي يساعد التّربة على الاحتفاظ بماء نظيف،",
+        "apres": "والمحافظة على الغطاء النّباتي الّذي يثبّت التّربة ويحميها من التّعرية ويساعدها على الاحتفاظ بماء الأمطار الّذي يغذّي المياه الجوفية،"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Terminologie flottante : « الوسط غير الحيّ (biotope) » ici, « الوسط الفيزيائي (biotope) » au chapitre 01.",
+      "preuve": "01-composantes-milieu/cours.md : « الوسط الفيزيائي (biotope) ».",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "عنصر غير حيّ ضمن الوسط غير الحيّ (biotope)",
+        "apres": "عنصر غير حيّ ضمن الوسط الفيزيائي (biotope)"
+      }
+    }
+  ],
+  "verdict": "41/41 clés confirmées. À corriger : le lac Ichkeul, saumâtre, est présenté comme une eau douce (dans le cours et dans un distracteur, P1) ; une faute d'accord dans le cours ; quelques P2 de forme et de renvoi."
+}

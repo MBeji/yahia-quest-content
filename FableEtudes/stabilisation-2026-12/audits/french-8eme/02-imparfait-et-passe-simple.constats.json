@@ -1,0 +1,98 @@
+{
+  "matiere": "french-8eme",
+  "chapitre": "02-imparfait-et-passe-simple",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — formation de l'imparfait, trois séries du passé simple, verbes particuliers (venir/tenir, avoir/être), alternance décor/événement : tout re-dérivé, juste. Seule nuance : « Il fit beau » présenté comme fautif dans l'absolu (il est correct borné dans le temps : « il fit beau toute la semaine ») — règle d'usage acceptable à ce niveau, non relevée.",
+    "teste_donc_enseigne": "ok — toutes les formes demandées en production sont enseignées (revenir dérivé de venir, expliqué dans la correction ; ouvrir rattaché à la série -is « beaucoup de verbes du 3e groupe »). « eut fini » (04-defi#5) mobilise un passé antérieur non enseigné, mais seule la forme « eut » est demandée.",
+    "clarte_pour_l_age": "ok — clair pour 12-13 ans, tableaux et indices ; le cours ne suit pas le patron en sept temps (pas de ::: exemple / ::: verifie), hors de mon axe.",
+    "fidelite_fiche": "ok — fiche 8eme-base/francais.md Module 2 (p.23) : imparfait + passé simple, emplois décor/événement ; production surtout à la 3e personne, conforme."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue aux distracteurs b et d des descriptions de temps qui sont elles-mêmes fausses : « infinitif + -rai, -ras… » n'est pas le futur (chanter + rai = *chanterrai), et « infinitif + -ai, -as, -a, -âmes… » n'est pas le passé simple (chanter + ai = chanterai, un futur). Elle contredit en outre les corrections 02-boss#2 et 04-defi#1 (« on ne construit pas le passé simple sur l'infinitif »). La clé (a) reste juste. P1 plutôt que P0 : l'erreur porte sur l'étiquette des distracteurs, pas sur la réponse.",
+      "preuve": "Futur simple : infinitif + -ai, -as, -a, -ons, -ez, -ont (chanter → je chanterai). Passé simple 1er groupe : radical + -ai, -as, -a, -âmes, -âtes, -èrent (chant- → je chantai). « infinitif + -rai » donnerait *chanterrai ; « infinitif + -ai » donne chanterai (futur), pas chantai.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "Sur l'infinitif + -rai, -ras, -ra, -rons, -rez, -ront",
+          "apres": "Sur l'infinitif + -ai, -as, -a, -ons, -ez, -ont"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "Sur l'infinitif + -ai, -as, -a, -âmes, -âtes, -èrent",
+          "apres": "Sur le radical du verbe + -ai, -as, -a, -âmes, -âtes, -èrent"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La construction « infinitif + -rai, -ras, -ra… » décrit le futur simple ; « auxiliaire être ou avoir + participe passé » le passé composé ; « infinitif + -ai, -as, -a, -âmes… » le passé simple du 1er groupe.",
+          "apres": "La construction « infinitif + -ai, -as, -a… » décrit le futur simple ; « auxiliaire être ou avoir + participe passé » le passé composé ; « radical + -ai, -as, -a, -âmes… » le passé simple du 1er groupe."
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : « infinitif + -ai… -âmes » donnerait « chanterai », pas le passé simple « chantai » ; explication fausse sur deux distracteurs (précédent math-7eme/06)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne les options par leur lettre (« La phrase c », « les phrases b et d ») alors que l'ordre des options est mélangé à l'affichage : l'élève est renvoyé à des phrases au hasard. Le contenu dit est juste.",
+      "preuve": "Moteur : shuffleOptions par tentative ; les lettres ne sont pas visibles.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase c laisse tout à l'imparfait (aucun événement ne surgit), et les phrases b et d mettent la pluie, qui est le décor, au passé simple.",
+        "apres": "« Il pleuvait quand la voiture tombait en panne » laisse tout à l'imparfait (aucun événement ne surgit), et les deux phrases avec « il plut » mettent la pluie, qui est le décor, au passé simple."
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Même défaut : l'explication renvoie aux options par lettre (« La phrase c », « les phrases b et d ») alors qu'elles sont mélangées à l'affichage.",
+      "preuve": "Options mélangées à chaque tentative.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase c laisse tout à l'imparfait (aucun événement ne surgit), et les phrases b et d mettent le décor de la mer au passé simple.",
+        "apres": "« La mer était calme lorsque le bateau levait l'ancre » laisse tout à l'imparfait (aucun événement ne surgit), et les deux phrases avec « la mer fut calme » mettent le décor au passé simple."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le distracteur « prda » n'est pas une forme verbale plausible (suite de lettres sans erreur de raisonnement identifiable) : il ne teste rien.",
+      "preuve": "Aucune règle mal appliquée ne produit « prda » ; un distracteur utile serait « prendit » (passé simple bâti sur l'infinitif, piège réel).",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "prda",
+          "apres": "prendit"
+        },
+        {
+          "champ": "explanation",
+          "avant": "« prenait » est l'imparfait ; « prena » et « prda » sont des formes inventées.",
+          "apres": "« prenait » est l'imparfait ; « prena » et « prendit » sont des formes inventées (on ne bâtit pas le passé simple sur l'infinitif)."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "La phrase « Quand elle eut fini son travail » fait manipuler un passé antérieur, temps que la fiche exclut en étude systématique en 8ème et que le cours n'enseigne pas ; seule la forme « eut » est demandée, la question reste soluble.",
+      "preuve": "Fiche 8eme-base/francais.md : « ⛔ EXCLU : … plus-que-parfait / passé antérieur systématiques ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Complète au passé simple : « Quand elle ___ (avoir) fini son travail, elle ___ (être) enfin tranquille. »",
+        "apres": "Complète au passé simple : « Elle ___ (avoir) enfin du temps libre et elle ___ (être) tranquille. »"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 41/41 clés confirmées, cours exact ; une explication de quiz qui décrit faussement les distracteurs (P1) et trois retouches de forme."
+}

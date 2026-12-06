@@ -1,0 +1,66 @@
+{
+  "matiere": "sciences-physiques-8eme",
+  "chapitre": "05-shiddat-tayyar-kahraba2i",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — sens conventionnel, unité et conversions (0.25 A = 250 mA ; 80 mA = 0.08 A), branchement en série et polarité de l'ampèremètre, unicité de l'intensité en série, loi des nœuds et ses trois exemples (0.3 + 0.5 = 0.8 ; 0.6 − 0.25 = 0.35 ; 1.2 / 2 = 0.6) re-dérivés ; figures vérifiées (ampèremètre en série, courant entrant par la borne + ; nœud I → I1 + I2)",
+    "teste_donc_enseigne": "ok ; seule la notion de calibre/précision d'un ampèremètre (04-defi#6) n'est pas enseignée (P2)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-defi-elite.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "La question demande l'unique affirmation FAUSSE ; la clé est d (« في التفرّع، شدّة كلّ فرع تساوي شدّة التيّار الرئيسي كاملةً »), juste. Mais l'explication commence par « الخاطئة هي (ج) » : (ج) = c = « قانون العقد يُعمَّم إلى أيّ عدد من الفروع », une affirmation VRAIE que la même explication déclare juste plus loin. L'explication désigne donc un distracteur vrai comme la réponse (renvoi par lettre qui inverse la clé), et de toute façon les options sont mélangées à l'affichage.",
+      "preuve": "Re-résolution : a vrai (signe − = bornes inversées, valeur absolue) ; b vrai (ajout d'une lampe en série : I diminue, reste la même partout) ; c vrai (I = I1 + I2 + I3 + …) ; d faux (I1 < I dès qu'il y a deux branches parcourues : I = I1 + I2 avec I2 > 0). Clé d ✓. Lettre citée : ج = 3ᵉ lettre (أ ب ج د) = c ≠ d.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخاطئة هي (ج): في التفرّع ينقسم التيّار الرئيسي بين الفروع، فشدّة كلّ فرع أصغر من الرئيسي لا مساوية له.",
+        "apres": "العبارة الخاطئة هي التي تزعم أنّ شدّة كلّ فرع تساوي شدّة التيّار الرئيسي: في التفرّع ينقسم التيّار الرئيسي بين الفروع، فشدّة كلّ فرع أصغر من الرئيسي لا مساوية له."
+      },
+      "arbitrage": "session : confirmé — re-résolu, seule la quatrième affirmation est fausse (I = I1 + I2 ⇒ I1 < I) ; l'explication désignait par sa lettre une affirmation vraie",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Explication qui désigne la réponse par sa lettre « (د) » : juste aujourd'hui (clé d) mais invisible pour l'élève, les options étant mélangées.",
+      "preuve": "« الصحيحة هي (د): I = I1 + I2 … » ; correctOption = d.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الصحيحة هي (د): I = I1 + I2 فالرئيسي أكبر من كلّ فرع.",
+        "apres": "الصحيحة هي التي تجعل التيّار الرئيسي مجموع تيّارات الفروع: I = I1 + I2 فالرئيسي أكبر من كلّ فرع."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le choix d'un ampèremètre selon son calibre (« يقرأ حتّى 200 mA ») et sa précision (« بدقّة 1 mA ») n'est pas enseigné : le cours dit seulement « تيّار ضعيف ← mA ». La question reste résoluble par bon sens, d'où P2.",
+      "preuve": "Recherche « مجال », « دقّة » dans cours.md et resume.md : 0 occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "تذكّر دائمًا: 1 A = 1000 mA، فالعدد بالمليأمبير أكبر بألف مرّة من نظيره بالأمبير.",
+        "apres": "تذكّر دائمًا: 1 A = 1000 mA، فالعدد بالمليأمبير أكبر بألف مرّة من نظيره بالأمبير. ونختار من الأجهزة المتوفّرة الذي يكون التيّار المنتظر داخل **مجاله** (أصغر من أكبر قيمة يقرؤها) وبأدقّ قراءة ممكنة."
+      }
+    },
+    {
+      "lieu": "quiz.json#4, quiz.json#5, exercices/02-boss.json#3",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Les figures écrivent les décimaux avec une virgule (« 0,4 A », « I₁ = 0,3 A », « 0,15 A ») alors que l'énoncé, les options et tout le chapitre utilisent le point (« 0.4 A ») : deux notations pour la même valeur côte à côte.",
+      "preuve": "quiz.json#4 : énoncé « 0.4 A », figure « 0,4 A » ; idem I₁/I₂ dans quiz#5 et boss#3.",
+      "correction": {
+        "champ": "prompt (texte SVG)",
+        "avant": ">0,4 A</text>",
+        "apres": ">0.4 A</text>"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (41/41) et cours exact ; un P0 : l'explication de 06-defi-elite#6 désigne par lettre (ج) une affirmation vraie comme la fausse."
+}

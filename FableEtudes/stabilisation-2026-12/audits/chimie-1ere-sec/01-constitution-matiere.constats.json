@@ -1,0 +1,87 @@
+{
+  "matiere": "chimie-1ere-sec",
+  "chapitre": "01-constitution-matiere",
+  "questions_auditees": 17,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sauf l'affirmation, reprise du manuel, que l'alcool absolu, l'acétone, le tétrachlorure de carbone et le butane brûlent tous avec une fumée noire (CCl4 est ininflammable, l'éthanol brûle sans fumée) — voir constat P1",
+    "teste_donc_enseigne": "une lacune : les étapes du traitement de l'eau (dégrillage, aération, filtration, stérilisation) testées en 03-revision#3 ne figurent pas dans cours.md",
+    "clarte_pour_l_age": "ok — prose claire, exemples du manuel ; pas de blocs typés ni de « vérifie » (patron des sept temps absent, hors axe de ce sondage)",
+    "fidelite_fiche": "ok — très fidèle à la fiche (chapitre I, p.9-17), définitions reprises mot pour mot"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🧪 Organique ou inorganique : la question du carbone",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours (et deux questions qui s'y appuient) affirme que le tétrachlorure de carbone et l'alcool absolu brûlent dans l'air avec une fumée noire. C'est faux : CCl4 est ininflammable (ancien agent extincteur) et l'éthanol brûle d'une flamme bleue presque invisible, sans suie. L'affirmation est reprise fidèlement du manuel (fiche, III-2 p.13), d'où P1 et non P0 — doute : un fait faux enseigné relève normalement du P0.",
+      "preuve": "Propriétés connues : CCl4, tétrachlorométhane, non combustible, utilisé historiquement dans les extincteurs ; combustion de l'éthanol : C2H5OH + 3 O2 → 2 CO2 + 3 H2O, flamme bleue peu éclairante, pas de carbone libéré en air libre. La fiche confirme que la phrase vient du manuel (« alcool absolu, acétone, tétrachlorure de carbone et butane brûlent tous dans l'air avec une fumée noire »).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "Recommence avec l'alcool absolu, l'acétone, le tétrachlorure de carbone et le butane : tous brûlent avec une fumée noire, tous contiennent donc du carbone.",
+          "apres": "Le manuel cite aussi l'alcool absolu, l'acétone, le tétrachlorure de carbone et le butane : tous contiennent du carbone, ce sont des corps organiques."
+        },
+        {
+          "champ": "exercices/03-revision.json#5 prompt",
+          "avant": "Le tétrachlorure de carbone brûle dans l'air avec une fumée noire, mais forme deux phases lorsqu'on le verse dans l'eau. Comment le classe-t-on ?",
+          "apres": "Le tétrachlorure de carbone contient du carbone (ce n'est ni un oxyde de carbone ni un carbonate) et forme deux phases lorsqu'on le verse dans l'eau. Comment le classe-t-on ?"
+        },
+        {
+          "champ": "exercices/03-revision.json#5 explanation",
+          "avant": "La fumée noire signale la présence de carbone : le corps est organique ✓. Les deux phases obtenues avec l'eau confirment la règle du cours — les corps purs organiques ne donnent pas généralement de mélange homogène avec l'eau. Le classer inorganique reviendrait à ignorer la fumée noire. Deux phases excluent le mélange homogène. Et un alliage est un solide formé de métaux.",
+          "apres": "Il contient du carbone et n'appartient pas aux exceptions (carbone, oxydes de carbone, carbonates) : c'est un corps organique ✓. Les deux phases obtenues avec l'eau confirment la règle du cours — les corps purs organiques ne donnent pas généralement de mélange homogène avec l'eau. Le classer inorganique reviendrait à ignorer la présence de carbone. Deux phases excluent le mélange homogène. Et un alliage est un solide formé de métaux."
+        },
+        {
+          "champ": "exercices/03-revision.json#6 explanation",
+          "avant": "L'alcool absolu reste organique : il contient du carbone et brûle avec une fumée noire.",
+          "apres": "L'alcool absolu reste organique : il contient du carbone."
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "session : CCl4 est ininflammable (ancien agent extincteur) et l'éthanol brûle sans suie ; fait faux dans un cours, même repris du manuel",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question porte sur les étapes du traitement de l'eau (dégrillage, aération/écumage, filtration, stérilisation au dichlore) ; cours.md n'en dit pas un mot. L'élève ne peut savoir par le cours que la stérilisation est l'étape qui manque. (Mineur : une « station d'épuration » traite les eaux usées, rarement pour les rendre potables.)",
+      "preuve": "grep « stérilis », « dichlore », « traitement » dans cours.md : aucune occurrence. La fiche liste « traitements de l'eau (dégrillage, aération/écumage, filtration, stérilisation) » parmi les exercices du manuel.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ Un mélange est **constitué de corps purs**.",
+        "apres": "Une eau limpide n'est pas pour autant buvable : pour rendre potable une eau naturelle, on la traite par **dégrillage** (des grilles retiennent les gros détritus), **aération** avec écumage, **filtration** sur lit de sable — qui retient les particules en suspension, pas les corps dissous — puis **stérilisation** au dichlore ou à ses dérivés, qui élimine les organismes pathogènes.\n\n> ⚠️ Un mélange est **constitué de corps purs**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 👁️ Homogène ou hétérogène : ce que l'œil nu décide",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Définitions reprises mot pour mot du manuel avec une négation suivie de l'article partitif/indéfini : « on n'y distingue pas des parties », « ne contient pas généralement du carbone » (§ organique). Le français standard attend « pas de parties », « ne contient généralement pas de carbone » (le résumé écrit déjà « pas de parties »). P2 car citation verbatim de l'encadré officiel.",
+      "preuve": "Après une négation absolue, l'article indéfini/partitif devient « de ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "on n'y distingue pas des parties d'aspects différents.",
+        "apres": "on n'y distingue pas de parties d'aspects différents."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧪 Organique ou inorganique : la question du carbone (acétone)",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Relevé par la session à la relecture du diff : le cours dit que l'acétone donne avec l'eau un mélange hétérogène à deux phases. L'acétone est miscible à l'eau en toutes proportions.",
+      "preuve": "Propriété connue (propanone, miscible à l'eau) ; aucune question du chapitre ne s'appuie sur cette phrase (grep « cétone »).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "tandis que l'acétone et le tétrachlorure de carbone en donnent un hétérogène, à deux phases",
+        "apres": "tandis que le tétrachlorure de carbone en donne un hétérogène, à deux phases"
+      },
+      "arbitrage": "session : constat de l'arbitre, hors auditeur",
+      "suite": "corrigé"
+    }
+  ],
+  "verdict": "17 clés justes, explications correctes ; à corriger : l'affirmation (reprise du manuel) que CCl4 et l'alcool absolu brûlent avec une fumée noire, et le traitement de l'eau testé sans être enseigné."
+}

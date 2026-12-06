@@ -8,7 +8,7 @@ Tu sais déjà raconter au présent et au passé composé, et tu sais qu'une phr
 
 Le **futur simple** exprime une **action qui n'a pas encore eu lieu** : _Demain, nous visiterons la médina._
 
-Sa grande force : au futur, **tous les verbes ont les mêmes terminaisons**, ajoutées le plus souvent à l'infinitif.
+Sa grande force : au futur, **tous les verbes ont les mêmes terminaisons**, qui font toutes entendre un **r**.
 
 | Personne   | Terminaison | Exemple (_visiter_) |
 | ---------- | ----------- | ------------------- |
@@ -19,13 +19,13 @@ Sa grande force : au futur, **tous les verbes ont les mêmes terminaisons**, ajo
 | vous       | -rez        | vous visite**rez**  |
 | ils/elles  | -ront       | ils visite**ront**  |
 
-Pour un **verbe régulier**, le radical est l'infinitif : _finir → je finirai_. Les verbes en **-re** perdent le **e** final : _prendre → je prendrai_.
+Pour un **verbe régulier**, on retrouve l'infinitif en entier : son **r** final est celui de la terminaison (_finir → je fini**rai**_, un seul r). Les verbes en **-re** perdent le **e** final : _prendre → je prendrai_.
 
 > ⚠️ N'écris jamais « je visite**rais** » pour le futur : à la 1re personne du singulier, la terminaison est **-rai**, sans « s » (« -rais » appartient à un autre temps).
 
 ## ⚡ Les cinq radicaux irréguliers à connaître par cœur
 
-Quelques verbes très fréquents changent de **radical** au futur — mais les terminaisons ne changent pas. Retiens ces cinq-là :
+Quelques verbes très fréquents changent de **radical** au futur — mais les terminaisons ne changent pas. Dans ce tableau, le radical est écrit avec le **r** du futur : on n'en ajoute pas un second (_ser- → je serai_). Retiens ces cinq-là :
 
 | Infinitif                   | Radical du futur | Exemple           |
 | --------------------------- | ---------------- | ----------------- |

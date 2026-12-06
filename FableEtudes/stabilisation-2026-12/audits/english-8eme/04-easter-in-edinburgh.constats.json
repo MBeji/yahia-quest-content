@@ -1,0 +1,107 @@
+{
+  "matiere": "english-8eme",
+  "chapitre": "04-easter-in-edinburgh",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — have/has + participe passé, accord have/has, participes réguliers et irréguliers (been, gone, seen, taken, done, met, left, read, eaten, written, bought, flown, ridden), place de ever/never/just, lexique du voyage, Excuse me / Could you tell me : tout re-vérifié, juste. Détail P3 : « Two little words » annonce deux mots puis en traite trois (ever, never, just).",
+    "teste_donc_enseigne": "ok — chaque participe testé figure au tableau ; lexique (luggage, boarding gate, hotel, check-in) et formules polies enseignés ; « baggage claim », « check-in machine » n'apparaissent qu'en distracteur ou en contexte évident",
+    "clarte_pour_l_age": "ok — progression simple, tableaux, pièges nommés ; adapté à 12-13 ans",
+    "fidelite_fiche": "écart majeur : la fiche (programme/8eme-base/anglais.md) range le present perfect dans l'EXCLU de la 8ème (« ne formalise pas le present perfect… Ne pas remonter ces points en 8ème ») ; le Module 4 officiel porte sur agreement, « how » questions, transport (suffixe -s, mots composés), accommodation/booking + relatives who, currency, shopping. Le chapitre ne garde du Module 4 que le cadre (Pâques à Édimbourg) et le lexique du voyage. chapter.json : « À REVALIDER sur le guide CNP officiel 541805 ». Voir constat P1."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "Le participe « landed » est déjà dans l'énoncé alors que chaque option le contient aussi : la phrase complétée avec la clé donne « The plane has just landed landed », agrammaticale. Énoncé fautif dans une matière de langue.",
+      "preuve": "Prompt : « The plane ___ landed; … » ; options : « just has landed / have just landed / has just landed / has landed just ». Remplacer ___ par la clé : « The plane has just landed landed; we are collecting our bags now. » Aucune option ne produit une phrase correcte.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Complete: \"The plane ___ landed; we are collecting our bags now.\"",
+        "apres": "Complete: \"The plane ___; we are collecting our bags now.\" (verb: land, with \"just\")"
+      },
+      "arbitrage": "session : confirmé, la phrase complétée par la clé répète le mot déjà présent dans l'énoncé",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "Même défaut : « arrived » est dans l'énoncé et dans toutes les options ; la clé donne « The tourists have arrived arrived at the airport ».",
+      "preuve": "Prompt : « The tourists ___ arrived at the airport in Edinburgh. » ; options : « has arrived / have arrived / have arrive / has arrive ». Phrase complétée avec la clé : « The tourists have arrived arrived at the airport in Edinburgh. » — agrammaticale.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Complete: \"The tourists ___ arrived at the airport in Edinburgh.\"",
+        "apres": "Complete: \"The tourists ___ at the airport in Edinburgh.\" (verb: arrive)"
+      },
+      "arbitrage": "session : confirmé, la phrase complétée par la clé répète le mot déjà présent dans l'énoncé",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#4",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "L'énoncé a deux trous et porte déjà « just » (« it ___ just ___ ») alors que chaque option est un groupe complet « has just left » : la phrase complétée répète « just » et ne se lit pas.",
+      "preuve": "Prompt : « We missed the bus — it ___ just ___. » ; options : « has just left / has just leaved / have just left / has just leave ». Aucune répartition de « has just left » sur les deux trous ne donne une phrase correcte (« it has just left just » ou « it has just just left »).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Complete: \"We missed the bus — it ___ just ___.\" (verb: leave)",
+        "apres": "Complete: \"We missed the bus — it ___.\" (verb: leave, with \"just\")"
+      },
+      "arbitrage": "session : confirmé, la phrase complétée par la clé répète le mot déjà présent dans l'énoncé",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 The present perfect — a bridge from the past to now",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le chapitre entier (cours et 41 questions) est consacré au present perfect, que la fiche du couple exclut nommément de la 8ème ; les notions officielles du Module 4 (agreement, « how » questions, suffixe -s, mots composés, relatives who, currency, transaction en magasin) sont absentes. Doute : la fiche ne repose que sur le guide enseignant (manuel élève non lu, § 6).",
+      "preuve": "content/programmes-officiels/programme/8eme-base/anglais.md, § Bornes de scope, ⛔ EXCLU : « la 8ème … ne formalise pas le present perfect, le passif, le rapporté ni les conditionnels. Ne pas remonter ces points en 8ème. » ; § Module 4 (p.38–46) : aucune mention du present perfect.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "## 🏰 The present perfect — a bridge from the past to now",
+        "apres": "Arbitrage de chapitrage (humain) : revalider contre le manuel élève 141806 ; si la fiche est confirmée, réécrire le chapitre sur le scope officiel du Module 4 (agreement, how-questions, transport/accommodation, relatives who, currency, shopping) et déplacer le present perfect en 9ème. Aucune substitution textuelle ne règle seule ce constat."
+      },
+      "suite": "reporté à l'arbitrage du propriétaire : écart de chapitrage avec la fiche (guide enseignant seul), aucune correction textuelle possible sans contenu neuf"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'explication désigne les options par leur lettre (« Sentences a, b and d ») alors que le moteur mélange les options : les lettres ne correspondent pas à ce que voit l'élève.",
+      "preuve": "Options mélangées à l'affichage (shuffleOptions) ; la référence reste juste au fichier mais pas à l'écran.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Sentences a, b and d correctly use the participles seen, eaten and read.",
+        "apres": "The other three sentences correctly use the participles seen, eaten and read."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« We have flown from Tunis to Edinburgh in about four hours » : un vol unique, achevé et mesuré se dit naturellement au simple past (« We flew … in about four hours ») ; le present perfect est ici forcé par les options.",
+      "preuve": "La clé reste la seule forme grammaticale parmi les options ; c'est le contexte qui sonne peu naturel. Avec « just » le present perfect devient idiomatique.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Complete: \"We ___ from Tunis to Edinburgh in about four hours.\" (verb: fly)",
+        "apres": "Complete: \"We ___ from Tunis to Edinburgh, and we are tired now.\" (verb: fly)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication affirme que « the guide speaks to more than one visitor », ce que l'énoncé ne dit pas (« you » peut être singulier) ; le troisième trou ne teste rien, l'option « tourist » étant déjà éliminée par « staid ».",
+      "preuve": "« '___ you ever ___ in a Scottish castle?' the guide asked the ___. » : rien n'impose le pluriel ; « tourist » serait aussi correct.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "and the guide speaks to more than one visitor → \"tourists\": Have you ever stayed … tourists ✓.",
+        "apres": "so the guide asked the tourists: \"Have you ever stayed in a Scottish castle?\" ✓."
+      }
+    }
+  ],
+  "verdict": "Clés justes (41/41) et cours exact, mais trois énoncés à trous répètent dans la phrase ce que l'option contient déjà (P0 de langue), et tout le chapitre porte sur le present perfect que la fiche exclut de la 8ème (P1, à arbitrer)."
+}

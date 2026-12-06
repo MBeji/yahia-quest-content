@@ -1,0 +1,116 @@
+{
+  "matiere": "french-8eme",
+  "chapitre": "04-expansions-du-nom-relative",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "deux défauts — un test épithète/attribut faux (§ L'adjectif épithète) et un exemple mal classé dans le tableau du complément du nom (« salle à manger » rangé en « à + nom ») ; le reste (choix qui/que/où/dont, méthode de reconstruction, erreurs classiques, élision, équivalences) re-dérivé et juste.",
+    "teste_donc_enseigne": "ok — la valeur partitive de « dont » (06-defi-elite#2, « dont trois viennent de Sfax ») n'est pas nommée dans le cours mais se résout par la règle enseignée « complément en de » (trois des artistes) ; l'accord d'un pronom COD antéposé est rappelé dans la correction.",
+    "clarte_pour_l_age": "ok — tableaux, méthode en trois questions, pièges nommés ; clair pour 12-13 ans.",
+    "fidelite_fiche": "ok — fiche 8eme-base/francais.md Module 2 (fiche p.21) : expansions du GN, groupe adjectival et proposition relative ; le complément du nom et la distinction attribut/épithète sont des prolongements cohérents."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ⚡ L'adjectif épithète — et le piège de l'attribut",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le test donné pour distinguer épithète et attribut est faux : « Si tu peux insérer un verbe d'état (« … qui est … »), l'adjectif est attribut, pas épithète. » Toute épithète admet cette insertion (c'est même le test classique de l'épithète) : « un décor somptueux » → « un décor qui est somptueux ». Appliqué à la lettre, ce test classe toutes les épithètes du chapitre en attributs, et ferait échouer quiz#4, 02-boss#5, 03-revision#3, 04-defi#5.",
+      "preuve": "« une actrice talentueuse » (exemple d'épithète du cours même) → « une actrice qui est talentueuse » : l'insertion est possible, donc le test conclurait « attribut », contre le cours lui-même. Le critère juste est la présence effective d'un verbe d'état entre le sujet et l'adjectif dans la phrase.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Si tu peux insérer un verbe d'état (« … qui **est** … »), l'adjectif est attribut, pas épithète.",
+        "apres": "Le test : si un verbe d'état **sépare** déjà le sujet et l'adjectif dans la phrase (_cette actrice **est** talentueuse_), l'adjectif est attribut ; s'il est collé au nom, sans verbe entre eux (_une actrice talentueuse_), il est épithète."
+      },
+      "arbitrage": "session : confirmé à la relecture (« une actrice qui est talentueuse » est possible pour une épithète ; « manger » est un infinitif)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 Le complément du nom — et le piège du COD",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Dans le tableau des constructions du complément du nom, la ligne « à + nom » a pour exemple « une salle à manger », où « manger » est un infinitif, pas un nom. L'exemple contredit sa catégorie (et double la ligne « à + infinitif » / « une machine à écrire »).",
+      "preuve": "« manger » est un verbe à l'infinitif ; « salle à manger » est construit comme « machine à écrire » (à + infinitif). Un vrai exemple « à + nom » : « une tasse à café », « un moulin à vent ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| à + nom         | _une salle **à manger**_     |",
+        "apres": "| à + nom         | _un moulin **à vent**_       |"
+      },
+      "arbitrage": "session : confirmé à la relecture (« une actrice qui est talentueuse » est possible pour une épithète ; « manger » est un infinitif)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« le complément du nom n'est pas un pronom relatif » est confus (une fonction comparée à une classe de mots) et masque que « dont » peut justement être complément du nom (« l'actrice dont le talent éblouit », exemple du cours).",
+      "preuve": "Cours § Choisir le bon pronom relatif : « dont » = complément en « de », y compris complément du nom (le talent de l'actrice).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Le COD correspond à « que », le complément de lieu à « où », et le complément du nom n'est pas un pronom relatif.",
+        "apres": "Le COD correspond à « que », le complément de lieu à « où », et la fonction de complément du nom revient à « dont » (l'actrice dont le talent éblouit)."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication renvoie à une option par sa lettre (« erreur en a ») alors que les options sont mélangées à l'affichage.",
+      "preuve": "Options mélangées à chaque tentative.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "on n'ajoute pas de pronom « l' » (erreur en a).",
+        "apres": "on n'ajoute pas de pronom « l' » (erreur de « que je l'ai regardé »)."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Renvoi par lettres (« erreurs en b et d ») à des options mélangées.",
+      "preuve": "Options mélangées à chaque tentative.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "on ne répète donc pas « son » (erreurs en b et d).",
+        "apres": "on ne répète donc pas « son » (erreur de « dont j'admire son style » et de « dont son style est célèbre »)."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Renvoi par lettres (« Dans a… ; c écrit… ; d laisse… ») à des options mélangées.",
+      "preuve": "Options mélangées à chaque tentative.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Dans a, le pronom est SUJET de « applaudit » : il faut « qui », qui ne s'élide JAMAIS (« l'ami qui applaudit fort ») ; c écrit « qui' », impossible pour la même raison ; d laisse « que il » alors que l'élision est obligatoire devant une voyelle.",
+        "apres": "Dans « L'ami qu'applaudit fort », le pronom est SUJET de « applaudit » : il faut « qui », qui ne s'élide JAMAIS (« l'ami qui applaudit fort ») ; « qui' » est impossible pour la même raison ; « que il » oublie l'élision, obligatoire devant une voyelle."
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-elite.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Renvoi par lettre (« Seule la phrase b ») à des options mélangées.",
+      "preuve": "Options mélangées à chaque tentative.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Seule la phrase b combine correctement « qui » (sujet) et « dont » (parler de).",
+        "apres": "Seule la phrase « La pièce qui raconte cette histoire, dont je t'ai parlé… » combine correctement « qui » (sujet) et « dont » (parler de)."
+      }
+    },
+    {
+      "lieu": "cours.md § ⚡ L'adjectif épithète — et le piège de l'attribut",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Balises Markdown cassées : « des applaudissements **nourris**\\_ » (italique ouvert manquant, « \\_ » affiché) ; même type d'échappement « \\**qu'\\** » ligne 88 (et cours du chapitre 03, ligne 67).",
+      "preuve": "Rendu : underscore et astérisques littéraux.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "des applaudissements **nourris**\\_",
+        "apres": "_des applaudissements **nourris**_"
+      }
+    }
+  ],
+  "verdict": "41/41 clés confirmées ; le cours porte deux erreurs à corriger (test épithète/attribut faux, exemple « salle à manger » mal classé — P0), le reste est juste."
+}
