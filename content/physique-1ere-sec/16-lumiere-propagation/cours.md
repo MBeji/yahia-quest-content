@@ -10,7 +10,7 @@ Dans l'obscurité, les objets sont invisibles. Éclairés, ils deviennent visibl
 
 > **Un objet n'est visible que s'il envoie de la lumière, qu'il produit ou qu'il reçoit, dans nos yeux.**
 
-Cette lumière traverse les milieux transparents de l'œil et forme, sur la **rétine**, l'image de l'objet : l'**œil joue le rôle de détecteur de lumière**.
+Cette lumière traverse les milieux transparents de l'œil et forme, sur la **rétine**, l'image de l'objet : l'**œil joue le rôle de détecteur de lumière**. D'autres objets reçoivent la lumière sans en produire et réagissent à elle : la **photopile** (cellule photovoltaïque) ou le capteur d'une caméra sont aussi des **détecteurs de lumière**.
 
 ## 💡 Sources primaires et secondaires
 

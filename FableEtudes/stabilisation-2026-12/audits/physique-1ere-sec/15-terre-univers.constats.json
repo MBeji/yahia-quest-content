@@ -1,6 +1,9 @@
 {
-  "matiere": "physique-1ere-sec", "chapitre": "15-terre-univers", "questions_auditees": 23,
-  "desaccords": 0, "desaccords_leves": [],
+  "matiere": "physique-1ere-sec",
+  "chapitre": "15-terre-univers",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
   "cours": {
     "exactitude": "ok sur le fond (conforme à la fiche : étoiles qui scintillent, Soleil = étoile, anneaux des gazeuses, 23 h 56 min « un jour », Amas Local) ; figures justes (moitié éclairée côté Soleil, ceinture entre Mars et Jupiter). Réserve : la rotation en 23 h 56 min présentée comme « soit un jour » (jour sidéral ; la succession jour/nuit a une période de 24 h) — repris tel quel du manuel, non relevé.",
     "teste_donc_enseigne": "ok — Halley/Véga/Io (02-boss#1) ne sont pas nommés dans le cours mais les catégories le sont et les noms viennent de l'exercice du manuel ; l'échelle d'un modèle réduit (02-boss#4-6) relève du calcul de proportionnalité.",
@@ -8,33 +11,78 @@
     "fidelite_fiche": "ok"
   },
   "constats": [
-    {"lieu": "exercices/02-boss.json#4", "gravite": "P0", "categorie": "explication-fausse",
-     "constat": "L'explication affirme que les deux erreurs « donnent un système solaire dix, puis cent quarante fois trop grand » : c'est l'inverse, plus de kilomètres par centimètre rend le modèle plus PETIT. Les diagnostics sont aussi inexacts : oublier le 14 donne 1,4 × 10⁶ (pas 10⁶), et multiplier par 14 donne 1,96 × 10⁷ (pas 14 × 10⁶).",
-     "preuve": "Échelle juste : 1,4×10⁶ km / 14 cm = 10⁵ km/cm → Soleil = 14 cm. Avec 1 cm ↔ 10⁶ km : Soleil = 1,4×10⁶/10⁶ = 1,4 cm, 10 fois plus petit. Avec 1 cm ↔ 14×10⁶ km : Soleil = 0,1 cm, 140 fois plus petit. 1,4×10⁶ × 14 = 1,96×10⁷ (python).",
-     "correction": {"champ": "explanation",
-       "avant": "L'échelle est le rapport entre la mesure réelle et celle du modèle : 1,4 × 10⁶ km pour 14 cm, donc 1,4 × 10⁶ / 14 = 10⁵ km pour 1 cm ✓. Répondre 10⁶ km revient à avoir oublié le facteur 14 du dénominateur, et 14 × 10⁶ à avoir multiplié au lieu de diviser — deux erreurs qui donnent un système solaire dix, puis cent quarante fois trop grand.",
-       "apres": "L'échelle est le rapport entre la mesure réelle et celle du modèle : 1,4 × 10⁶ km pour 14 cm, donc 1,4 × 10⁶ / 14 = 10⁵ km pour 1 cm ✓. Avec 10⁶ km pour 1 cm, le Soleil ne mesurerait que 1,4 cm au lieu de 14 cm : une puissance de dix a été perdue dans la division, et le modèle serait dix fois trop petit. Avec 14 × 10⁶ km pour 1 cm, on a pris la mesure du modèle pour une distance réelle, et le Soleil ne ferait plus qu'un millimètre."}},
-    {"lieu": "exercices/02-boss.json#3", "gravite": "P0", "categorie": "explication-fausse",
-     "constat": "L'explication du distracteur 2,24 × 10¹² km affirme que « l'étoile serait alors plus proche que le Soleil » : c'est faux, 2,24 × 10¹² km est environ 15 000 fois la distance Terre-Soleil.",
-     "preuve": "9,46 / 4,22 ≈ 2,24 → 2,24×10¹² km ; distance Terre-Soleil ≈ 1,5×10⁸ km (02-boss#6) ; 2,24×10¹² / 1,5×10⁸ ≈ 1,5×10⁴ (python). L'étoile serait donc bien plus loin que le Soleil.",
-     "correction": {"champ": "explanation",
-       "avant": "Et 2,24 × 10¹² correspond à une division au lieu d'une multiplication : l'étoile serait alors plus proche que le Soleil.",
-       "apres": "Et 2,24 × 10¹² correspond à une division au lieu d'une multiplication : on obtiendrait moins d'une année-lumière pour une étoile annoncée à plus de quatre."}},
-    {"lieu": "quiz.json#1", "gravite": "P1", "categorie": "explication-fausse",
-     "constat": "L'énoncé et l'explication affirment que le Soleil « scintille dans le ciel » : c'est faux à l'observation (seules les étoiles vues comme des points, la nuit, scintillent ; le disque solaire ne scintille pas). Le manuel dit « les corps lumineux qui scintillent sont appelés étoiles » et « le Soleil est une étoile », sans affirmer que le Soleil scintille : la question tire une conséquence fausse de deux énoncés justes. Doute P0/P1 car la formulation vient d'une lecture littérale du manuel.",
-     "preuve": "Le scintillement est dû à la turbulence atmosphérique sur une source ponctuelle ; un disque étendu comme le Soleil (≈ 0,5° de diamètre apparent) ne scintille pas.",
-     "correction": [
-       {"champ": "prompt", "avant": "Le Soleil produit sa propre lumière et scintille dans le ciel. C'est donc...", "apres": "Le Soleil produit sa propre lumière. C'est donc..."},
-       {"champ": "explanation", "avant": "Le Soleil est une étoile ✓ : il produit sa propre lumière et scintille. Les planètes, elles, ne font que renvoyer la lumière qu'elles reçoivent.", "apres": "Le Soleil est une étoile ✓ : il produit sa propre lumière, comme les étoiles qui scintillent la nuit. Les planètes, elles, ne font que renvoyer la lumière qu'elles reçoivent."}
-     ]},
-    {"lieu": "exercices/02-boss.json#5", "gravite": "P2", "categorie": "formulation",
-     "constat": "« Les autres réponses […] donneraient une Terre grosse comme le Soleil » n'est vrai que pour 13 cm et 12,8 cm ; 1,3 cm donne une Terre dix fois trop grosse, pas grosse comme le Soleil.",
-     "preuve": "12 756 / 10⁵ = 0,128 cm ; 1,3 cm = ×10 ; 13 cm ≈ 14 cm du Soleil.",
-     "correction": {"champ": "explanation", "avant": "Les autres réponses viennent d'un facteur dix ou cent oublié dans la division, et donneraient une Terre grosse comme le Soleil.", "apres": "Les autres réponses viennent d'un facteur dix ou cent oublié dans la division : la Terre serait dix fois trop grosse, voire presque aussi grosse que le Soleil."}},
-    {"lieu": "exercices/02-boss.json#2", "gravite": "P2", "categorie": "formulation",
-     "constat": "La clé et l'explication citent Uranus et Neptune comme seules autres planètes à anneaux ; Jupiter en possède aussi (anneaux ténus découverts en 1979). La clé reste vraie (« aussi » n'exclut pas) et suit le manuel, mais l'élève retient une liste incomplète.",
-     "preuve": "Les quatre planètes géantes (Jupiter, Saturne, Uranus, Neptune) ont des anneaux ; le cours dit lui-même « planètes gazeuses […] avec des anneaux ».",
-     "correction": {"champ": "options.a.text", "avant": "Non : Uranus et Neptune en possèdent aussi, bien moins visibles", "apres": "Non : Jupiter, Uranus et Neptune en possèdent aussi, bien moins visibles"}}
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que les deux erreurs « donnent un système solaire dix, puis cent quarante fois trop grand » : c'est l'inverse, plus de kilomètres par centimètre rend le modèle plus PETIT. Les diagnostics sont aussi inexacts : oublier le 14 donne 1,4 × 10⁶ (pas 10⁶), et multiplier par 14 donne 1,96 × 10⁷ (pas 14 × 10⁶).",
+      "preuve": "Échelle juste : 1,4×10⁶ km / 14 cm = 10⁵ km/cm → Soleil = 14 cm. Avec 1 cm ↔ 10⁶ km : Soleil = 1,4×10⁶/10⁶ = 1,4 cm, 10 fois plus petit. Avec 1 cm ↔ 14×10⁶ km : Soleil = 0,1 cm, 140 fois plus petit. 1,4×10⁶ × 14 = 1,96×10⁷ (python).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "L'échelle est le rapport entre la mesure réelle et celle du modèle : 1,4 × 10⁶ km pour 14 cm, donc 1,4 × 10⁶ / 14 = 10⁵ km pour 1 cm ✓. Répondre 10⁶ km revient à avoir oublié le facteur 14 du dénominateur, et 14 × 10⁶ à avoir multiplié au lieu de diviser — deux erreurs qui donnent un système solaire dix, puis cent quarante fois trop grand.",
+        "apres": "L'échelle est le rapport entre la mesure réelle et celle du modèle : 1,4 × 10⁶ km pour 14 cm, donc 1,4 × 10⁶ / 14 = 10⁵ km pour 1 cm ✓. Avec 10⁶ km pour 1 cm, le Soleil ne mesurerait que 1,4 cm au lieu de 14 cm : une puissance de dix a été perdue dans la division, et le modèle serait dix fois trop petit. Avec 14 × 10⁶ km pour 1 cm, on a pris la mesure du modèle pour une distance réelle, et le Soleil ne ferait plus qu'un millimètre."
+      },
+      "arbitrage": "session : calcul refait — 1,4e6/1e6 = 1,4 cm (modèle 10 fois trop petit, pas trop grand) ; 2,24e12 / 1,5e8 ≈ 15 000 fois la distance Terre-Soleil (pas « plus proche »)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication du distracteur 2,24 × 10¹² km affirme que « l'étoile serait alors plus proche que le Soleil » : c'est faux, 2,24 × 10¹² km est environ 15 000 fois la distance Terre-Soleil.",
+      "preuve": "9,46 / 4,22 ≈ 2,24 → 2,24×10¹² km ; distance Terre-Soleil ≈ 1,5×10⁸ km (02-boss#6) ; 2,24×10¹² / 1,5×10⁸ ≈ 1,5×10⁴ (python). L'étoile serait donc bien plus loin que le Soleil.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Et 2,24 × 10¹² correspond à une division au lieu d'une multiplication : l'étoile serait alors plus proche que le Soleil.",
+        "apres": "Et 2,24 × 10¹² correspond à une division au lieu d'une multiplication : on obtiendrait moins d'une année-lumière pour une étoile annoncée à plus de quatre."
+      },
+      "arbitrage": "session : calcul refait — 1,4e6/1e6 = 1,4 cm (modèle 10 fois trop petit, pas trop grand) ; 2,24e12 / 1,5e8 ≈ 15 000 fois la distance Terre-Soleil (pas « plus proche »)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'énoncé et l'explication affirment que le Soleil « scintille dans le ciel » : c'est faux à l'observation (seules les étoiles vues comme des points, la nuit, scintillent ; le disque solaire ne scintille pas). Le manuel dit « les corps lumineux qui scintillent sont appelés étoiles » et « le Soleil est une étoile », sans affirmer que le Soleil scintille : la question tire une conséquence fausse de deux énoncés justes. Doute P0/P1 car la formulation vient d'une lecture littérale du manuel.",
+      "preuve": "Le scintillement est dû à la turbulence atmosphérique sur une source ponctuelle ; un disque étendu comme le Soleil (≈ 0,5° de diamètre apparent) ne scintille pas.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Le Soleil produit sa propre lumière et scintille dans le ciel. C'est donc...",
+          "apres": "Le Soleil produit sa propre lumière. C'est donc..."
+        },
+        {
+          "champ": "explanation",
+          "avant": "Le Soleil est une étoile ✓ : il produit sa propre lumière et scintille. Les planètes, elles, ne font que renvoyer la lumière qu'elles reçoivent.",
+          "apres": "Le Soleil est une étoile ✓ : il produit sa propre lumière, comme les étoiles qui scintillent la nuit. Les planètes, elles, ne font que renvoyer la lumière qu'elles reçoivent."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Les autres réponses […] donneraient une Terre grosse comme le Soleil » n'est vrai que pour 13 cm et 12,8 cm ; 1,3 cm donne une Terre dix fois trop grosse, pas grosse comme le Soleil.",
+      "preuve": "12 756 / 10⁵ = 0,128 cm ; 1,3 cm = ×10 ; 13 cm ≈ 14 cm du Soleil.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Les autres réponses viennent d'un facteur dix ou cent oublié dans la division, et donneraient une Terre grosse comme le Soleil.",
+        "apres": "Les autres réponses viennent d'un facteur dix ou cent oublié dans la division : la Terre serait dix fois trop grosse, voire presque aussi grosse que le Soleil."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé et l'explication citent Uranus et Neptune comme seules autres planètes à anneaux ; Jupiter en possède aussi (anneaux ténus découverts en 1979). La clé reste vraie (« aussi » n'exclut pas) et suit le manuel, mais l'élève retient une liste incomplète.",
+      "preuve": "Les quatre planètes géantes (Jupiter, Saturne, Uranus, Neptune) ont des anneaux ; le cours dit lui-même « planètes gazeuses […] avec des anneaux ».",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "Non : Uranus et Neptune en possèdent aussi, bien moins visibles",
+        "apres": "Non : Jupiter, Uranus et Neptune en possèdent aussi, bien moins visibles"
+      }
+    }
   ],
   "verdict": "Clés toutes justes (23/23) et cours conforme, mais deux explications de boss affirment des conséquences fausses sur les distracteurs (P0), et le quiz fait scintiller le Soleil (P1)."
 }
