@@ -1,0 +1,40 @@
+{
+  "matiere": "chimie-bac-sciences-exp",
+  "chapitre": "02-vitesse-reaction-chimique",
+  "questions_auditees": 30,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés : horloge S₁/S₂/S₃ (4,0·10⁻⁵ et 2,0·10⁻⁵ mol ; 5,0·10⁻⁷, 8,0·10⁻⁷ mol·s⁻¹), tableau H₂O₂/I⁻ (5,5·10⁻⁴ ; 5,1·10⁻³ mol ; y = 7,5·10⁻³ mol·L⁻¹), vitesses moyennes 0,40/0,20/0,10/0,05 et 0,15 mmol·min⁻¹, tangente 0,28 et 0,14, conversions SI, relation aux concentrations (S₂O₈²⁻/I⁻, NH₃/O₂), suivi Mg/H₂ (x_max = 5,0·10⁻³ mol, 120 mL, v_vol = 1,75·10⁻³ mol·L⁻¹·s⁻¹), CaCO₃ (1,0·10⁻³), t* ≈ 12,5 min < 15 min, 94 % de x_max",
+    "teste_donc_enseigne": "ok — horloge iodométrique et ajouts successifs, Δx/Δt, tangente, v_vol = v/V, relation aux concentrations avec coefficients, gaz x = V/V_m, conversions mmol·L⁻¹·min⁻¹ ↔ mol·m⁻³·s⁻¹, indépendance de v_vol vis-à-vis de V, instant t* : tout est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme aux bornes de scope §2.2 (v_vol indépendante de V, unités SI, méthode de la corde, t* par tangente parallèle ; pas de loi de vitesse)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue au distracteur 4,6·10⁻² mol le calcul « ajoute 2x » : c'est faux, 4,0·10⁻² + 2x = 5,2·10⁻² mol ; 4,6·10⁻² mol correspond à 4,0·10⁻² + x. La clé (2,8·10⁻² mol) et son calcul sont justes. Doute P0/P1 : l'erreur de calcul porte sur le diagnostic d'un distracteur, pas sur la réponse ; classée P1.",
+      "preuve": "x = n(O₂) = 6,0·10⁻³ mol ; 4,0·10⁻² + 2 × 6,0·10⁻³ = 5,2·10⁻² ≠ 4,6·10⁻² ; 4,0·10⁻² + 6,0·10⁻³ = 4,6·10⁻² mol.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La valeur 4,6·10⁻² mol ajoute 2x au lieu de le retrancher, alors que H₂O₂ est un réactif.",
+        "apres": "La valeur 4,6·10⁻² mol ajoute x au lieu de retrancher 2x, alors que H₂O₂ est un réactif."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé suppose x_f = x_max (réaction totale), mais l'énoncé ne dit pas que la réaction est totale ; t₁/₂ étant défini par x_f/2, le mot manque pour que la donnée suffise. L'oxydation de I⁻ par H₂O₂ est totale dans le manuel, d'où P2 seulement.",
+      "preuve": "Sans « totale », x_f est inconnu et x(t₁/₂) = x_f/2 n'est pas calculable ; avec « totale », x_f = x_max = 2,0·10⁻³ mol (I⁻ limitant), x(t₁/₂) = 1,0·10⁻³ mol, v_moy = 2,0·10⁻⁴ mol·min⁻¹ = clé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "avec de l'acide en excès : H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O. Le temps",
+        "apres": "avec de l'acide en excès ; la réaction, totale, a pour équation H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O. Le temps"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 30/30 clés confirmées à l'aveugle, cours et résumé exacts et fidèles à la fiche ; un P1 (diagnostic d'un distracteur mal calculé dans une explication) et un P2."
+}

@@ -1,68 +1,69 @@
 {
- "matiere": "math-bac-math",
- "chapitre": "05-primitives",
- "questions_auditees": 53,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "ok — tous les exemples re-dérivés justes (G(1)=2 → c=11/6 ; 1/x³ ; linéarité ; u′u avec c=−5/2 ; u′/u² avec c=1/10 ; u′√u ; u′/√u ; x² sin(x³+1) ; √(2−x) c=2/3 ; décomposition a=2, b=−3, c=2 ; sin², sin³, cos³, tan², tan³/cos² ; chimie c=17 et plafond 17 ; cinématique), tables conformes à la fiche (p.99-100)",
-  "teste_donc_enseigne": "ok — chaque notion testée (F(kx), intervalle requis, |t−2| continue non dérivable, signe de f → variations de F, cos³(2x), décompositions) a sa section ou son exemple",
-  "clarte_pour_l_age": "ok pour la 4ème Maths ; une faute de conjugaison (voir P1)",
-  "fidelite_fiche": "ok — définition, théorèmes et tables repris verbatim de la fiche §2.5"
- },
- "constats": [
-  {
-   "lieu": "cours.md § 🏰 Qu'est-ce qu'une primitive ?",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Faute de conjugaison dans le cours : « tu la propose » (2ᵉ personne du singulier : « tu la proposes »).",
-   "preuve": "cours.md ligne 15 : « Tu ne « trouves » jamais une primitive : tu la propose puis tu la **dérives**. »",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "tu la propose puis tu la **dérives**",
-    "apres": "tu la proposes puis tu la **dérives**"
-   }
+  "matiere": "math-bac-math",
+  "chapitre": "05-primitives",
+  "questions_auditees": 53,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples re-dérivés justes (G(1)=2 → c=11/6 ; 1/x³ ; linéarité ; u′u avec c=−5/2 ; u′/u² avec c=1/10 ; u′√u ; u′/√u ; x² sin(x³+1) ; √(2−x) c=2/3 ; décomposition a=2, b=−3, c=2 ; sin², sin³, cos³, tan², tan³/cos² ; chimie c=17 et plafond 17 ; cinématique), tables conformes à la fiche (p.99-100)",
+    "teste_donc_enseigne": "ok — chaque notion testée (F(kx), intervalle requis, |t−2| continue non dérivable, signe de f → variations de F, cos³(2x), décompositions) a sa section ou son exemple",
+    "clarte_pour_l_age": "ok pour la 4ème Maths ; une faute de conjugaison (voir P1)",
+    "fidelite_fiche": "ok — définition, théorèmes et tables repris verbatim de la fiche §2.5"
   },
-  {
-   "lieu": "exercices/04-defi.json#5",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "L'explication s'ouvre sur une phrase méta fausse : « l'explication décrit donc un raisonnement volontairement faux » — c'est la copie proposée qui est fausse, pas l'explication, qui est juste. Phrase à supprimer.",
-   "preuve": "Le reste de l'explication est exact : étape 2 fausse (u′u³ = 2x(x²+4)³ = 2f), F = (x²+4)⁴/8 − 32.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "Ceci est une chasse à l'erreur : la solution proposée contient une faute plantée, l'explication décrit donc un raisonnement volontairement faux. ",
-    "apres": ""
-   }
-  },
-  {
-   "lieu": "exercices/05-mission-interactive.json#7",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "La figure met en évidence (point et étiquette orange) l'abscisse t = 2, qui est la réponse clé ; la lecture du changement de signe de v est faite pour l'élève.",
-   "preuve": "SVG : <circle cx=120 cy=110 fill=#b45309> et étiquette « 2 » orange ; v(t) = 3 − 1,5t, x max en t = 2 (x(2)=3, x(4)=0).",
-   "correction": {
-    "champ": "prompt",
-    "avant": "<circle cx=\"120\" cy=\"110\" r=\"3.5\" fill=\"#b45309\"/>",
-    "apres": ""
-   }
-  },
-  {
-   "lieu": "exercices/05-mission-interactive.json#5",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "L'énoncé ne dit pas que Q(t) est la masse produite depuis le début ; « quelle masse a été produite au bout de 10 secondes » se lit Q(10) = 8,5 (clé) mais un élève peut calculer la masse produite entre 5 et 10 s (4,5). Préciser « Q(t) est la masse totale produite à l'instant t ».",
-   "preuve": "Q(t) = 12 − 30/t − 50/t² ; Q(10) = 8,5 ; Q(10) − Q(5) = 4,5.",
-   "correction": null
-  },
-  {
-   "lieu": "exercices/06-histoire-primitives.json, exercices/07-annales-bac.json",
-   "gravite": "P3",
-   "categorie": "style",
-   "constat": "Clé « a » pour les 6 questions de chacun des deux fichiers (sans effet visible : options mélangées à l'affichage).",
-   "preuve": "correctOption = a ×12.",
-   "correction": null
-  }
- ],
- "verdict": "Chapitre solide : 53/53 clés justes, explications et cours exacts ; une faute de conjugaison dans le cours (P1), quelques retouches de forme."
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 Qu'est-ce qu'une primitive ?",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute de conjugaison dans le cours : « tu la propose » (2ᵉ personne du singulier : « tu la proposes »).",
+      "preuve": "cours.md ligne 15 : « Tu ne « trouves » jamais une primitive : tu la propose puis tu la **dérives**. »",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "tu la propose puis tu la **dérives**",
+        "apres": "tu la proposes puis tu la **dérives**"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication s'ouvre sur une phrase méta fausse : « l'explication décrit donc un raisonnement volontairement faux » — c'est la copie proposée qui est fausse, pas l'explication, qui est juste. Phrase à supprimer.",
+      "preuve": "Le reste de l'explication est exact : étape 2 fausse (u′u³ = 2x(x²+4)³ = 2f), F = (x²+4)⁴/8 − 32.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Ceci est une chasse à l'erreur : la solution proposée contient une faute plantée, l'explication décrit donc un raisonnement volontairement faux. ",
+        "apres": ""
+      }
+    },
+    {
+      "lieu": "exercices/05-mission-interactive.json#7",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La figure met en évidence (point et étiquette orange) l'abscisse t = 2, qui est la réponse clé ; la lecture du changement de signe de v est faite pour l'élève.",
+      "preuve": "SVG : <circle cx=120 cy=110 fill=#b45309> et étiquette « 2 » orange ; v(t) = 3 − 1,5t, x max en t = 2 (x(2)=3, x(4)=0).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<circle cx=\"120\" cy=\"110\" r=\"3.5\" fill=\"#b45309\"/>",
+        "apres": ""
+      }
+    },
+    {
+      "lieu": "exercices/05-mission-interactive.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé ne dit pas que Q(t) est la masse produite depuis le début ; « quelle masse a été produite au bout de 10 secondes » se lit Q(10) = 8,5 (clé) mais un élève peut calculer la masse produite entre 5 et 10 s (4,5). Préciser « Q(t) est la masse totale produite à l'instant t ».",
+      "preuve": "Q(t) = 12 − 30/t − 50/t² ; Q(10) = 8,5 ; Q(10) − Q(5) = 4,5.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/06-histoire-primitives.json, exercices/07-annales-bac.json",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Clé « a » pour les 6 questions de chacun des deux fichiers (sans effet visible : options mélangées à l'affichage).",
+      "preuve": "correctOption = a ×12.",
+      "correction": null
+    }
+  ],
+  "verdict": "Chapitre solide : 53/53 clés justes, explications et cours exacts ; une faute de conjugaison dans le cours (P1), quelques retouches de forme."
 }

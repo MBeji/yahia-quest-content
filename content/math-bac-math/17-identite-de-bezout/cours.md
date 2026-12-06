@@ -54,6 +54,8 @@ C'est le théorème le plus utilisé du chapitre. Il autorise la seule « simpli
 
 _Exemple détaillé_ — 7 divise 5n. Comme 7 ∧ 5 = 1, le lemme de Gauss donne **7 divise n**. _Contre-exemple qui montre l'importance de l'hypothèse_ — 6 divise 4 × 3 = 12, mais 6 ne divise ni 4 ni 3 : ici 6 ∧ 4 = 2 ≠ 1, le lemme ne s'applique pas.
 
+> **Cas d'un nombre premier** — Si p est premier et ne divise pas a, alors a ∧ p = 1 (les seuls diviseurs positifs de p sont 1 et p). Avec Gauss : **si un nombre premier p divise un produit ab, alors p divise a ou p divise b** (lemme d'Euclide). _Exemple_ — 43 est premier ; si 43 divise (x − 1)(x² + x + 1), alors 43 divise x − 1 ou 43 divise x² + x + 1.
+
 > **Théorème** — « Soit a et b deux entiers naturels non nuls et n un entier. Si a ∧ b = 1, n ≡ 0 (mod a) et n ≡ 0 (mod b) alors n ≡ 0 (mod ab). »
 
 _Exemple détaillé_ — déterminons le reste de 129286 modulo 221, sachant que 221 = 13 × 17. On a 129285 = 13 × 9945, donc 129286 ≡ 1 (mod 13) ; et 129285 = 17 × 7605, donc 129286 ≡ 1 (mod 17). L'entier n = 129286 − 1 est donc divisible par 13 et par 17, qui sont premiers entre eux : il est divisible par 221. **129286 ≡ 1 (mod 221).** _Contrôle_ — 129285 = 221 × 585 ✓.

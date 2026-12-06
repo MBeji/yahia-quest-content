@@ -12,7 +12,7 @@ Prends f(x) = 3x² + 4x − 1 et F(x) = x³ + 2x² − x + 2. Dérive F : F′(x
 
 Retiens les deux exigences : F doit être **dérivable sur I**, et l'égalité F′ = f doit valoir **en tout point de I**. La primitive se définit toujours **sur un intervalle**, jamais « en un point ».
 
-> 🗡️ **Le réflexe de vérification.** Tu ne « trouves » jamais une primitive : tu la propose puis tu la **dérives**. Si tu retombes sur f, c'est gagné, et la preuve tient en une ligne. Fais-le systématiquement, même en devoir.
+> 🗡️ **Le réflexe de vérification.** Tu ne « trouves » jamais une primitive : tu la proposes puis tu la **dérives**. Si tu retombes sur f, c'est gagné, et la preuve tient en une ligne. Fais-le systématiquement, même en devoir.
 
 _Exemple détaillé_ — vérifions que F(x) = tan x est une primitive de f(x) = 1/cos²x sur ]−π/2, π/2[. F est dérivable sur cet intervalle et F′(x) = 1 + tan²x. Or 1 + tan²x = 1 + sin²x/cos²x = (cos²x + sin²x)/cos²x = 1/cos²x = f(x). ✓
 

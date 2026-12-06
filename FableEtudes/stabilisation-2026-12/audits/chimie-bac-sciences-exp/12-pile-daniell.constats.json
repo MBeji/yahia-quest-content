@@ -1,0 +1,40 @@
+{
+  "matiere": "chimie-bac-sciences-exp",
+  "chapitre": "12-pile-daniell",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — demi-équations et bilans (Fe/Cu²⁺, Cu/Ag⁺, Zn/Pb²⁺), sens courant/électrons, migrations K⁺/Cl⁻, convention de l'équation associée, E = V_D − V_G et lecture COM, valeurs Daniell ±1,10 V, Zn-Pb +0,63 V, Cu-Pb −0,47 V (= −0,13 − 0,34), Pb-Zn −0,63 V, Fe-Zn −0,35 V (valeur mesurée du manuel, à 0,01 mol·L⁻¹ selon la fiche), comptage k(k−1)/2, micropile (2 Fe + O₂ + 2 H₂O → 2 Fe²⁺ + 4 OH⁻, charges 0/0) : tout re-dérivé juste",
+    "teste_donc_enseigne": "ok — oxydant/réducteur, demi-pile, anode/cathode/bornes, pont salin, symbole et équation associée, signe de E et borne COM, comptage des piles de type Daniell (exclusion des couples sans métal et des charges différentes), classement par pouvoir réducteur, micropile et bilan : tout est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à la fiche §2.12 (convention ⇄ / →, E = V_D − V_G, piles à ions de même charge, micropiles)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § Les piles du type pile Daniell : généraliser et classer les métaux",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La définition et le « cas limite » parlent de « n = m » alors que la lettre m n'est jamais introduite (les deux ions sont notés M₁ⁿ⁺ et M₂ⁿ⁺) ; l'élève ne peut pas lire cette condition. Même tournure reprise dans l'explication de exercices/04-defi.json#2.",
+      "preuve": "Recherche de « m » dans cours.md : seule occurrence comme symbole dans « n = m » (lignes de la définition et du cas limite) ; aucun Mᵐ⁺ défini.",
+      "correction": [
+        {"champ": "cours.md", "avant": "avec la même charge n pour les deux ions (n = m dans ce chapitre).", "apres": "avec la même charge n pour les deux ions : ce chapitre se limite à ce cas."},
+        {"champ": "cours.md", "avant": "un couple dont l'ion n'a pas la même charge sort du cadre de ce chapitre, limité à n = m.", "apres": "un couple dont l'ion n'a pas la même charge sort du cadre de ce chapitre, limité à des ions de même charge."},
+        {"champ": "explanation (exercices/04-defi.json#2)", "avant": "une pile zinc-argent existe, mais elle sort du cadre n = m de ce chapitre.", "apres": "une pile zinc-argent existe, mais elle sort du cadre de ce chapitre, limité à des ions de même charge."}
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'explication désigne les affirmations par leur lettre (« (a, c) », « (d) », « Pour b », « Pour e ») ; l'ordre affiché des options pouvant être mélangé, ces lettres ne correspondent pas forcément à ce que voit l'élève. Les renvois sont justes sur le fichier.",
+      "preuve": "Clé {a, c, d} ; l'explication cite a, c, d comme justes et b, e comme fausses : cohérent, mais par lettres.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "E > 0 donne la réaction directe de l'équation associée (a, c) et E < 0 la réaction inverse (d) ✓. Pour b, E < 0 impose",
+        "apres": "E > 0 donne la réaction directe de l'équation associée (piles fer-cuivre et zinc-nickel) et E < 0 la réaction inverse (pile cuivre-zinc, Zn + Cu²⁺ → Zn²⁺ + Cu) ✓. Pour la pile cuivre-plomb, E < 0 impose"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 29/29 clés confirmées à l'aveugle, explications exactes, cours et résumé exacts et fidèles à la fiche ; deux P2 (lettre m non définie, renvois par lettres)."
+}

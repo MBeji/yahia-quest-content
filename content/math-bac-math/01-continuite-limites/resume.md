@@ -6,7 +6,7 @@
 - **Opérations** : somme, produit, quotient (dénominateur non nul) et composée u ∘ v de fonctions continues sont continues.
 - **Formes indéterminées** : ∞ − ∞, 0 × ∞, ∞/∞, 0/0 → transformer avant de conclure : terme de plus haut degré, factorisation, expression conjuguée ; limite infinie en un point : étudier le signe du dénominateur de part et d'autre.
 - **Gendarmes** : u ≤ f ≤ v et lim u = lim v = ℓ ⇒ lim f = ℓ ; théorèmes de comparaison pour les limites infinies ; **composée** : lim x→a v(x) = b et lim y→b u(y) = ℓ ⇒ lim x→a u(v(x)) = ℓ.
-- **Asymptotes** : limite infinie en un point a ⇒ verticale x = a ; limite finie ℓ en ±∞ ⇒ horizontale y = ℓ (l'asymptote oblique relève du chapitre étude de fonctions).
+- **Asymptotes** : limite infinie en un point a ⇒ verticale x = a ; limite finie ℓ en ±∞ ⇒ horizontale y = ℓ ; lim [f(x) − (ax + b)] = 0 en ±∞ ⇒ oblique y = ax + b (a = lim f(x)/x, b = lim (f(x) − ax)).
 - **Image d'un intervalle** : l'image de [a ; b] par f continue est [m ; M] (minimum ; maximum), pas forcément [f(a) ; f(b)].
 - **TVI** : f continue sur [a ; b] et k compris entre f(a) et f(b) ⇒ f(x) = k admet au moins une solution ; f(a) · f(b) < 0 ⇒ f s'annule au moins une fois.
 - **Corollaire de la bijection** : f continue **et strictement monotone** ⇒ solution unique (l'unicité exige la stricte monotonie, jamais le TVI seul).

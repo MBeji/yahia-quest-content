@@ -1,0 +1,119 @@
+{
+  "matiere": "math-bac-math",
+  "chapitre": "17-identite-de-bezout",
+  "questions_auditees": 139,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples re-dérivés (4851 ∧ 616, 462 ∧ (−1155), n − 2 / 3n + 1, 129286 mod 221, 21x + 35y = 0, 495 ∨ 2541, système ab = −1176, inverses mod 13 et 17, remontée 51/22, tableau étendu 2015/2007, corollaire 391/323 et 391x − 323y = 204, 7x + 11y = 1 et 2, 46x + 115y = a, x² − y² = 12, système mod 9 et 11) ; figure 2x + 3y = 1 vérifiée point par point (repère 20 px/unité, origine (125, 100)) ; résumé conforme au cours.",
+    "teste_donc_enseigne": "un écart : le lemme d'Euclide (p premier divise ab ⇒ p divise a ou b) et « p premier ne divisant pas a ⇒ a ∧ p = 1 » ne sont pas énoncés, alors que plusieurs missions d'examen (15#2 dont c'est la clé, 15#6, 16#5, 18#4, 10#5, 13#3) les mobilisent — voir constat P1. Fermat, congruences et produit vectoriel relèvent des chapitres 15-16, déjà vus.",
+    "clarte_pour_l_age": "ok pour le Bac (dense mais progressif) ; le patron en sept temps n'est pas suivi (pas de bloc ::: verifie / ::: exemple, contrôles intégrés en prose) — constat P2 forme.",
+    "fidelite_fiche": "ok — structure et exemples suivent la fiche §2.17 (manuel 222446 p.161–178 : 4851 ∧ 616, 462 ∧ −1155, n − 2 / 3n + 1, −60/84, 21x + 35y = 0, 129286 mod 221, 495/2541, système −1176/84, 6u ≡ 1 mod 9, 27u + 10v, 11413/191, 2x + 3y = 1, 7x + 11y = 1) ; rien d'hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ⚡ Entiers premiers entre eux et lemme de Gauss",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le lemme d'Euclide (un nombre premier qui divise un produit divise l'un des facteurs) et le fait qu'un premier p ne divisant pas a vérifie a ∧ p = 1 ne sont énoncés nulle part dans le cours ni le résumé, et le chapitre 16 les déclare non traités. Or exercices/15-…#2 en fait sa clé (« 43 premier divise un produit s'il divise un facteur », explication : « lemme d'Euclide, cas particulier de Gauss »), et 15#6, 16#5, 18#4 (« lemme d'Euclide »), 10#5 et 13#3 (« 53 premier donne x ∧ 53 = 1 ») s'en servent.",
+      "preuve": "grep « Euclide » dans 16-divisibilite-dans-z/cours.md : seulement la division euclidienne ; fiche §2.16 : « ⛔ NON traité : le théorème de Gauss, le lemme d'Euclide ». Dans 17/cours.md, la section Gauss ne donne que l'énoncé général a ∧ b = 1 et a | bc ⇒ a | c, sans le cas premier.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_Exemple détaillé_ — 7 divise 5n. Comme 7 ∧ 5 = 1, le lemme de Gauss donne **7 divise n**. _Contre-exemple qui montre l'importance de l'hypothèse_ — 6 divise 4 × 3 = 12, mais 6 ne divise ni 4 ni 3 : ici 6 ∧ 4 = 2 ≠ 1, le lemme ne s'applique pas.",
+        "apres": "_Exemple détaillé_ — 7 divise 5n. Comme 7 ∧ 5 = 1, le lemme de Gauss donne **7 divise n**. _Contre-exemple qui montre l'importance de l'hypothèse_ — 6 divise 4 × 3 = 12, mais 6 ne divise ni 4 ni 3 : ici 6 ∧ 4 = 2 ≠ 1, le lemme ne s'applique pas.\n\n> **Cas d'un nombre premier** — Si p est premier et ne divise pas a, alors a ∧ p = 1 (les seuls diviseurs positifs de p sont 1 et p). Avec Gauss : **si un nombre premier p divise un produit ab, alors p divise a ou p divise b** (lemme d'Euclide). _Exemple_ — 43 est premier ; si 43 divise (x − 1)(x² + x + 1), alors 43 divise x − 1 ou 43 divise x² + x + 1."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-histoire-bezout.json#4",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Dans la réfutation du distracteur « Dans 11 jours », l'explication affirme que le nord « se relèvera la veille et le surlendemain » : faux pour la veille. Clé (101 jours) et raisonnement principal justes. Doute P0/P1 : l'erreur est périphérique (réfutation d'un distracteur), d'où P1.",
+      "preuve": "Relèves du nord : x ≡ 5 (mod 8), soit les jours 5, 13, 21… Le jour 11, la veille est le jour 10 (10 ≡ 2 mod 8, pas une relève) et le surlendemain le jour 13 (13 ≡ 5 mod 8, relève). Seul « le surlendemain » est vrai.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Ce jour-là seule la garde du sud se relève ; le nord se relèvera la veille et le surlendemain.",
+        "apres": "Ce jour-là seule la garde du sud se relève ; le nord s'est relevé le jour 5 et ne se relèvera que le jour 13, le surlendemain."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session (précédent C2 : une phrase fausse dans une explication, même en réfutation d'un distracteur, est une explication fausse) ; vérifié : relèves du nord aux jours 5 et 13, pas 10",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/07-annales-bac.json#3",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "En réfutant l'option « par transitivité », l'explication écrit que « 493 ne divise pas 899x + 493y − 145, qui vaut 0 pour une solution » : c'est faux (493 divise 0) et la phrase se contredit. Clé et démonstration principale justes. Doute P0/P1 : erreur dans la réfutation d'un distracteur, d'où P1.",
+      "preuve": "Pour (x, y) solution de (E), 899x + 493y − 145 = 0, et 0 = 493 × 0 : 493 le divise. Ce qui rend l'argument de l'option inopérant, c'est que cette divisibilité est triviale et ne porte pas sur x + 30, non qu'elle soit fausse.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "et de plus 493 ne divise pas 899x + 493y − 145, qui vaut 0 pour une solution, mais alors la propriété est vide et ne dit rien sur x.",
+        "apres": "et de plus, pour une solution, 899x + 493y − 145 vaut 0 : dire que 493 le divise est vrai mais vide, et ne dit rien sur x."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session (précédent C2 : une phrase fausse dans une explication, même en réfutation d'un distracteur, est une explication fausse) ; vérifié : 493 divise 0",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La réfutation de « x ≡ 15 (mod 17) » dit que « l'ensemble annoncé est alors deux fois trop gros », ce qui suggère qu'il contient les vraies solutions ; il ne les contient pas toutes (48, solution, vérifie 48 ≡ 14 mod 17).",
+      "preuve": "48 = 15 + 33 est solution (17 × 48 + 9 = 825 = 33 × 25) et 48 = 2 × 17 + 14.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "l'ensemble annoncé est alors deux fois trop gros, et x = 32",
+        "apres": "l'ensemble annoncé n'est pas le bon : il oublie la solution 48 (48 ≡ 14 mod 17) et contient des non-solutions, comme x = 32"
+      }
+    },
+    {
+      "lieu": "exercices/07-annales-bac.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« on chercherait alors une infinité de candidats dans l'intervalle » : un intervalle borné d'entiers n'en contient qu'un nombre fini.",
+      "preuve": "[1000, 1600] contient 601 entiers.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "on chercherait alors une infinité de candidats dans l'intervalle, alors qu'il n'y en a qu'un",
+        "apres": "on chercherait alors des dizaines de candidats dans l'intervalle, alors qu'il n'y en a qu'un"
+      }
+    },
+    {
+      "lieu": "exercices/12-examen-2019-controle-ex4-intersection-plans-points-entiers-bezout.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Énoncé tautologique : « l'entier z est-il un entier ».",
+      "preuve": "z = (11y − 4x)/2 n'est entier que pour k impair ; le nommer « l'entier z » présuppose la réponse.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Pour quelles valeurs de k l'entier z est-il un entier ?",
+        "apres": "Pour quelles valeurs de k le nombre z est-il un entier ?"
+      }
+    },
+    {
+      "lieu": "exercices/16-examen-2022-principale-ex3-bezout-congruence-idempotents-modulo-produit.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Origine du distracteur 44 incohérente : « le signe de −7 est perdu : −7 + 11 = 4 » mélange le module 11 avec la congruence modulo 19 (perdre le signe donnerait −7 + 19 = 12, déjà attribué à 132). Le calcul est juste, la justification n'a pas de sens.",
+      "preuve": "11k ≡ 1 (mod 19) ⇒ k ≡ 7 ; une erreur de signe donnerait k ≡ −7 ≡ 12 (mod 19).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "k = 4 (le signe de −7 est perdu : −7 + 11 = 4) donne 44",
+        "apres": "k = 4 (on recopie le −4 du couple de Bézout en oubliant son signe) donne 44"
+      }
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Le cours ne suit pas le patron en sept temps (course-explanation) : aucune section n'ouvre sur un ancrage, pas de bloc ::: definition / ::: exemple / ::: verifie, les contrôles sont intégrés en prose, et chapter.json ne déclare pas de coursePitfalls. Contenu juste et complet par ailleurs.",
+      "preuve": "grep ':::' cours.md → seul le bloc ::: figure ; chapter.json sans clé coursePitfalls.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(structure)",
+        "apres": "à reprendre au patron par content-cours, sans changer les exemples (tous vérifiés)"
+      }
+    }
+  ],
+  "verdict": "139 questions re-résolues à l'aveugle, 139 accords : aucune clé fausse ; cours et résumé exacts ; deux phrases fausses dans des réfutations de distracteurs (P1), un lemme d'Euclide utilisé par les missions d'examen mais non enseigné (P1), et quelques formulations à polir."
+}
