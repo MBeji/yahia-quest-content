@@ -9,4 +9,4 @@
 - **Repère utile** : l'adjectif donne un nom de **qualité** (libre → la liberté), le verbe un nom d'**action** (porter → le port). Elle sert à **condenser** — d'où son emploi dans les titres et les phrases de synthèse.
 - **Insérer une citation** : elle s'amène, s'insère dans la phrase et se **commente**. Non citée, une idée reste une opinion ; citée sans commentaire, elle reste un ornement.
 - **Vocabulaire de la liberté** : se libérer de, s'affranchir de, revendiquer ses droits, militer pour · être assujetti à, être sous le joug de, se soumettre à, de gré ou de force · liberté d'expression, d'association, de circulation, vestimentaire, religieuse, syndicale.
-- **Nuancer une opinion** : _soutenir que_ engage celui qui parle, _prétendre que_ met la parole en doute, _sous prétexte que_ la disqualifie. Choisir le verbe, c'est déjà argumenter.
+- **Nuancer une opinion** : _penser, estimer, juger que_ rapportent un avis de façon neutre, _soutenir que_ engage fortement celui qui parle, _prétendre que_ met la parole en doute, _sous prétexte que_ la disqualifie. Choisir le verbe, c'est déjà argumenter.

@@ -1,6 +1,9 @@
 {
-  "matiere": "french-bac", "chapitre": "03-liberte-j-ecris-ton-nom", "questions_auditees": 23,
-  "desaccords": 0, "desaccords_leves": [],
+  "matiere": "french-bac",
+  "chapitre": "03-liberte-j-ecris-ton-nom",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
   "cours": {
     "exactitude": "ok — repères verbatim du manuel (comparaison, métaphore, métaphore filée, ironie, nominalisation) ; exemples re-dérivés : bête → bêtise, porter → le port, libre → liberté ; citations de Lamartine, Diop, Voltaire exactes",
     "teste_donc_enseigne": "un écart — la valeur « neutre » de « estimer que », clé de exercices/02-boss.json#6, n'est enseignée nulle part (le cours ne caractérise que soutenir / prétendre / sous prétexte que)",
@@ -8,25 +11,55 @@
     "fidelite_fiche": "ok — conforme à content/programmes-officiels/programme/bac-math/francais.md, Module d'apprentissage 3 (repères p. 103, 113, 116 ; ressources linguistiques p. 97 ; essai et citations p. 120-123)"
   },
   "constats": [
-    {"lieu": "exercices/02-boss.json#6", "gravite": "P1", "categorie": "non-enseigne",
-     "constat": "La clé « estimer que » repose sur une valeur (attribuer une thèse sans engagement fort ni doute) que le cours n'enseigne pas : l'encadré « nuancer son opinion » liste estimer que sans le qualifier, et l'astuce ne caractérise que soutenir que, prétendre que et sous prétexte que. L'élève ne peut répondre que par élimination. De plus l'énoncé demande « quel verbe » alors que deux options (« sous prétexte que », « il est indéniable que ») ne sont pas des verbes : elles s'éliminent par la forme.",
-     "preuve": "cours.md § L'oral : « Soutenir que engage celui qui parle ; prétendre que met la parole en doute ; sous prétexte que la disqualifie franchement. » — aucune mention de la valeur de estimer, penser, juger. La clé est défendable (estimer présente un jugement personnel sans le renforcer ni le contester) mais non enseignée.",
-     "correction": [
-       {"champ": "cours.md", "avant": "> 🗡️ Ces verbes ne sont pas interchangeables. _Soutenir que_ engage celui qui parle ; _prétendre que_ met la parole en doute ; _sous prétexte que_ la disqualifie franchement. Choisir le verbe, c'est déjà argumenter.",
-        "apres": "> 🗡️ Ces verbes ne sont pas interchangeables. _Penser que_, _estimer que_, _juger que_ rapportent un avis sans le renforcer ni le contester : c'est la position neutre. _Soutenir que_ engage fortement celui qui parle ; _prétendre que_ met la parole en doute ; _sous prétexte que_ la disqualifie franchement. Choisir le verbe, c'est déjà argumenter."},
-       {"champ": "resume.md", "avant": "- **Nuancer une opinion** : _soutenir que_ engage celui qui parle, _prétendre que_ met la parole en doute, _sous prétexte que_ la disqualifie. Choisir le verbe, c'est déjà argumenter.",
-        "apres": "- **Nuancer une opinion** : _penser, estimer, juger que_ rapportent un avis de façon neutre, _soutenir que_ engage fortement celui qui parle, _prétendre que_ met la parole en doute, _sous prétexte que_ la disqualifie. Choisir le verbe, c'est déjà argumenter."},
-       {"champ": "prompt", "avant": "Dans une copie, quel verbe attribue une thèse à son auteur sans lui prêter d'engagement fort ni la mettre en doute ?",
-        "apres": "Dans une copie, quelle tournure attribue une thèse à son auteur sans lui prêter d'engagement fort ni la mettre en doute ?"}
-     ]},
-    {"lieu": "quiz.json#1", "gravite": "P2", "categorie": "formulation",
-     "constat": "« un orage qui montait » : la relative prolonge l'image par un mot de son réseau, et le cours dit qu'une métaphore filée est « une seule et même image, prolongée par plusieurs mots de son réseau » et « peut tenir dans une seule » phrase. Un élève scrupuleux peut hésiter avec l'option « métaphore filée, car l'image se poursuit ». La clé (métaphore simple) reste la meilleure — « monter » se dit aussi littéralement de la colère et ne constitue pas une seconde image — mais la relative est inutile au test.",
-     "preuve": "Rapprochement colère / orage sans outil ⇒ métaphore. « montait » : un seul verbe, commun au comparé et au comparant, pas une série d'images complémentaires ⇒ non filée. Doute réel pour un élève de terminale, d'où la proposition.",
-     "correction": {"champ": "prompt", "avant": "« Sa colère était un orage qui montait. » Quelle figure reconnaît-on, et pourquoi ?", "apres": "« Sa colère était un orage. » Quelle figure reconnaît-on, et pourquoi ?"}},
-    {"lieu": "exercices/02-boss.json#5", "gravite": "P3", "categorie": "style",
-     "constat": "Le distracteur b « des guillemets, absents de la phrase » est démenti par l'énoncé lui-même, qui affiche les guillemets : il s'élimine à vue.",
-     "preuve": "L'énoncé contient « “est le droit de faire tout ce que les lois permettent” ».",
-     "correction": {"champ": "options.b.text", "avant": "des guillemets, absents de la phrase", "apres": "un verbe introducteur plus précis que « disait »"}}
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La clé « estimer que » repose sur une valeur (attribuer une thèse sans engagement fort ni doute) que le cours n'enseigne pas : l'encadré « nuancer son opinion » liste estimer que sans le qualifier, et l'astuce ne caractérise que soutenir que, prétendre que et sous prétexte que. L'élève ne peut répondre que par élimination. De plus l'énoncé demande « quel verbe » alors que deux options (« sous prétexte que », « il est indéniable que ») ne sont pas des verbes : elles s'éliminent par la forme.",
+      "preuve": "cours.md § L'oral : « Soutenir que engage celui qui parle ; prétendre que met la parole en doute ; sous prétexte que la disqualifie franchement. » — aucune mention de la valeur de estimer, penser, juger. La clé est défendable (estimer présente un jugement personnel sans le renforcer ni le contester) mais non enseignée.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ Ces verbes ne sont pas interchangeables. _Soutenir que_ engage celui qui parle ; _prétendre que_ met la parole en doute ; _sous prétexte que_ la disqualifie franchement. Choisir le verbe, c'est déjà argumenter.",
+          "apres": "> 🗡️ Ces verbes ne sont pas interchangeables. _Penser que_, _estimer que_, _juger que_ rapportent un avis sans le renforcer ni le contester : c'est la position neutre. _Soutenir que_ engage fortement celui qui parle ; _prétendre que_ met la parole en doute ; _sous prétexte que_ la disqualifie franchement. Choisir le verbe, c'est déjà argumenter."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **Nuancer une opinion** : _soutenir que_ engage celui qui parle, _prétendre que_ met la parole en doute, _sous prétexte que_ la disqualifie. Choisir le verbe, c'est déjà argumenter.",
+          "apres": "- **Nuancer une opinion** : _penser, estimer, juger que_ rapportent un avis de façon neutre, _soutenir que_ engage fortement celui qui parle, _prétendre que_ met la parole en doute, _sous prétexte que_ la disqualifie. Choisir le verbe, c'est déjà argumenter."
+        },
+        {
+          "champ": "prompt",
+          "avant": "Dans une copie, quel verbe attribue une thèse à son auteur sans lui prêter d'engagement fort ni la mettre en doute ?",
+          "apres": "Dans une copie, quelle tournure attribue une thèse à son auteur sans lui prêter d'engagement fort ni la mettre en doute ?"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« un orage qui montait » : la relative prolonge l'image par un mot de son réseau, et le cours dit qu'une métaphore filée est « une seule et même image, prolongée par plusieurs mots de son réseau » et « peut tenir dans une seule » phrase. Un élève scrupuleux peut hésiter avec l'option « métaphore filée, car l'image se poursuit ». La clé (métaphore simple) reste la meilleure — « monter » se dit aussi littéralement de la colère et ne constitue pas une seconde image — mais la relative est inutile au test.",
+      "preuve": "Rapprochement colère / orage sans outil ⇒ métaphore. « montait » : un seul verbe, commun au comparé et au comparant, pas une série d'images complémentaires ⇒ non filée. Doute réel pour un élève de terminale, d'où la proposition.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "« Sa colère était un orage qui montait. » Quelle figure reconnaît-on, et pourquoi ?",
+        "apres": "« Sa colère était un orage. » Quelle figure reconnaît-on, et pourquoi ?"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Le distracteur b « des guillemets, absents de la phrase » est démenti par l'énoncé lui-même, qui affiche les guillemets : il s'élimine à vue.",
+      "preuve": "L'énoncé contient « “est le droit de faire tout ce que les lois permettent” ».",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "des guillemets, absents de la phrase",
+        "apres": "un verbe introducteur plus précis que « disait »"
+      }
+    }
   ],
   "verdict": "Chapitre juste : 23/23 clés confirmées à l'aveugle, cours fidèle au manuel ; une clé de boss s'appuie sur une nuance d'opinion non enseignée (P1), à ajouter au cours."
 }
