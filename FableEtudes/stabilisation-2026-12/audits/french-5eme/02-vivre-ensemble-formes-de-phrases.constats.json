@@ -18,8 +18,16 @@
       "constat": "Le distracteur « Aucun enfant ne travaille. » contient lui aussi une négation complète (aucun … ne) : deux options répondent à la consigne. L'explication l'admet implicitement (« n'est pas la forme étudiée ici »), ce qui ne le rend pas faux.",
       "preuve": "« Aucun enfant ne travaille » : la négation est portée par le couple « aucun … ne », deux mots, aucun n'est omis — phrase négative correcte et complète, au même titre que « Un enfant ne doit jamais travailler ». La consigne « contient une négation complète » est donc satisfaite par a et c.",
       "correction": [
-        {"champ": "options.a.text", "avant": "Aucun enfant ne travaille.", "apres": "Un enfant ne doit travailler."},
-        {"champ": "explanation", "avant": "« Ne … jamais » encadre correctement le verbe. « Un enfant doit pas travailler. » oublie le « ne », « Les enfants ont des droits. » est affirmative et « Aucun enfant ne travaille. » n'est pas la forme étudiée ici.", "apres": "« Ne … jamais » encadre correctement le verbe : la négation a ses deux mots. « Un enfant doit pas travailler. » oublie le « ne », « Un enfant ne doit travailler. » oublie le second mot et « Les enfants ont des droits. » est affirmative."}
+        {
+          "champ": "options.a.text",
+          "avant": "Aucun enfant ne travaille.",
+          "apres": "Un enfant ne doit travailler."
+        },
+        {
+          "champ": "explanation",
+          "avant": "« Ne … jamais » encadre correctement le verbe. « Un enfant doit pas travailler. » oublie le « ne », « Les enfants ont des droits. » est affirmative et « Aucun enfant ne travaille. » n'est pas la forme étudiée ici.",
+          "apres": "« Ne … jamais » encadre correctement le verbe : la négation a ses deux mots. « Un enfant doit pas travailler. » oublie le « ne », « Un enfant ne doit travailler. » oublie le second mot et « Les enfants ont des droits. » est affirmative."
+        }
       ]
     },
     {
@@ -28,7 +36,12 @@
       "categorie": "ambigue",
       "constat": "Dans « Elle ne se moque … de personne. », la négation est déjà fermée par « personne » (ne … personne) : l'explication, qui dit que les distracteurs « ne ferment pas la négation ouverte par ne », repose sur une prémisse fausse, et « toujours » donne une phrase correcte (« Elle ne se moque toujours de personne » = encore maintenant). Doute P0/P1 sur l'explication : classé P1.",
       "preuve": "« Elle ne se moque de personne » est déjà une phrase négative complète (ne … personne). Insérer « toujours » au sens de « encore » donne « Elle ne se moque toujours de personne », grammatical. « ne … personne » n'est pas enseigné dans le cours. La question teste donc mal la notion visée (ne … jamais).",
-      "correction": {"champ": "prompt", "avant": "Quel mot complète la négation : « Elle ne se moque … de personne. » ?", "apres": "Quel mot complète la négation : « Elle ne se moque … des autres. » ?"}
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quel mot complète la négation : « Elle ne se moque … de personne. » ?",
+        "apres": "Quel mot complète la négation : « Elle ne se moque … des autres. » ?"
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/01-pratique.json#1",
@@ -36,7 +49,11 @@
       "categorie": "formulation",
       "constat": "L'explication désigne l'option par sa lettre (« La phrase a ») alors que les options sont mélangées à l'affichage.",
       "preuve": "Les options sont mélangées (shuffleOptions) ; la lettre « a » ne correspond pas à ce que voit l'élève.",
-      "correction": {"champ": "explanation", "avant": "La phrase a ne contient aucune négation : elle affirme.", "apres": "« Karim et Sami sont amis. » ne contient aucune négation : elle affirme."}
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase a ne contient aucune négation : elle affirme.",
+        "apres": "« Karim et Sami sont amis. » ne contient aucune négation : elle affirme."
+      }
     },
     {
       "lieu": "exercices/03-revision.json#5",
@@ -44,7 +61,11 @@
       "categorie": "formulation",
       "constat": "L'explication désigne les distracteurs par leur lettre (« La c », « la b », « la a ») ; options mélangées à l'affichage.",
       "preuve": "Lettres non visibles par l'élève après mélange.",
-      "correction": {"champ": "explanation", "avant": "La c est interrogative mais négative, la b déclarative et négative, la a exclamative.", "apres": "« Ne s'entraident-ils pas ? » est interrogative mais négative, « Ils ne s'entraident pas. » déclarative et négative, « Comme ils s'entraident ! » exclamative."}
+      "correction": {
+        "champ": "explanation",
+        "avant": "La c est interrogative mais négative, la b déclarative et négative, la a exclamative.",
+        "apres": "« Ne s'entraident-ils pas ? » est interrogative mais négative, « Ils ne s'entraident pas. » déclarative et négative, « Comme ils s'entraident ! » exclamative."
+      }
     },
     {
       "lieu": "cours.md § 🔤 Les valeurs de la lettre g",
@@ -52,7 +73,11 @@
       "categorie": "formulation",
       "constat": "« l'orangeade » est rangé avec geste et girafe (g devant e, i, y) alors qu'il illustre le cas « ge devant a » (comme pigeon) ; l'exemple est littéralement défendable mais brouille la règle que le tableau oppose.",
       "preuve": "o-r-a-n-g-e-a-d-e : le e est muet et ne sert qu'à garder le son [ʒ] devant a — exactement le mécanisme de « pigeon », « nous mangeons ».",
-      "correction": {"champ": "cours.md", "avant": "| **g** — *le geste, la girafe, l'orangeade* |", "apres": "| **g** — *le geste, la girafe, la gymnastique* |"}
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| **g** — *le geste, la girafe, l'orangeade* |",
+        "apres": "| **g** — *le geste, la girafe, la gymnastique* |"
+      }
     }
   ],
   "verdict": "Chapitre juste dans ses clés et son cours ; deux questions à reprendre (une négation « aucun … ne » donnée comme distracteur, une négation déjà fermée par « personne »)."
