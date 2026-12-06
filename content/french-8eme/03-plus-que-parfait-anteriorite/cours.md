@@ -67,7 +67,7 @@ Le plus-que-parfait suit **exactement** les règles d'accord du passé composé.
   > _La piste \**qu'\**il **avait suivie** menait à l'oasis._ (« qu' » reprend « la piste », féminin singulier, placé avant → suivi**e**)
   > Mais : _Il **avait suivi** la piste._ (COD « la piste » placé **après** → pas d'accord)
 
-> ⚠️ Piège classique : accorder le participe avec le sujet quand l'auxiliaire est _avoir_. On n'écrit **pas** « les voyageurs avaient partis » ni « elle avait préparés ses bagages ».
+> ⚠️ Piège classique : accorder le participe avec le sujet quand l'auxiliaire est _avoir_. On n'écrit **pas** « les voyageurs avaient mangés » ni « elle avait préparés ses bagages ».
 
 ## 📜 Le plus-que-parfait dans le récit
 
