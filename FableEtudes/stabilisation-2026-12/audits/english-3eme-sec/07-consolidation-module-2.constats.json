@@ -1,0 +1,32 @@
+{
+  "matiere": "english-3eme-sec",
+  "chapitre": "07-consolidation-module-2",
+  "questions_auditees": 23,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/03-revision.json#4 : j'avais répondu « training » par lecture hâtive ; « after having » + participe passé (gérondif parfait) exige « trained » — « after having training » est agrammatical. La clé est juste."
+  ],
+  "cours": {
+    "exactitude": "ok — accentuation (-ing/-ment neutres, -tion/-sion, sigles accentués sur la dernière lettre), comptes de lettres, ponctuation (comma splice, point-virgule, deux-points), majuscules, have something done, by seulement si l'information est nécessaire : tout re-vérifié ; les quinze mots se répartissent bien 7 + 8 ; figures cohérentes avec le paragraphe de exercices/02-boss.json#5",
+    "teste_donc_enseigne": "ok — chaque notion testée a sa section dans cours.md",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — le chapter.json renvoie au § Consolidation Module 2 de la fiche ; aucune notion hors du périmètre des modules 3-4 et du Grammar summary"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication est en texte brut : « DVD is said D-V-D, and DNA beside it is said D-N-A » ne montre plus où tombe l'accent (dans le cours, la dernière lettre est en gras). La phrase ne transmet donc rien de la règle qu'elle illustre.",
+      "preuve": "Les explications ne sont pas rendues en Markdown ; « D-V-D » y est neutre.",
+      "correction": {"champ": "explanation", "avant": "so DVD is said D-V-D, and DNA beside it is said D-N-A.", "apres": "so DVD is said dee-vee-DEE, with the beat on the final D, and DNA beside it is said dee-en-AY."}
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Les options disent « He states it… » alors que l'énoncé ne présente aucun auteur des deux avertissements ; « The writer states it… » lirait plus naturellement. Sans effet sur la réponse."
+    }
+  ],
+  "verdict": "Chapitre juste : 23/23 clés exactes (un désaccord levé, erreur de l'auditeur), cours exact et complet ; une explication à rendre lisible sans gras."
+}
