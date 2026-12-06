@@ -7,6 +7,11 @@
 
 ## 0. Reprise — pour la session qui continue ce sondage
 
+> **Point de sauvegarde C2b, 2026-12-06** : 18 lots rendus sur 98 (les 8 de C2 + L021-L023, L056, L061-L066 :
+> 874 questions de plus, 0 clé fausse, 4 explications fausses et 10 P1 corrigés). Restent 80 lots
+> (`file-de-reprise.json`, tenu à jour par `python3 -I outils/reprise.py`). Le tableau du § 3 est refait à la clôture de C2b ;
+> d'ici là `python3 -I outils/bilan.py --md` le donne à jour.
+
 **Où on en est** : 8 lots rendus sur 98 (800 questions), corrigés et publiés (PR #971, `apply-content`
 du 2026-12-02). Restent **90 lots, 9 133 questions**. Tout est dans ce dossier ; rien n'est à refaire.
 
