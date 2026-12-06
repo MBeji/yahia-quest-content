@@ -1,0 +1,40 @@
+{
+  "matiere": "math-bac-sciences-exp",
+  "chapitre": "05-etudes-de-fonctions",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque exemple, piège, cas limite et « À toi » re-dérivé (valeurs numériques f(0,99)=52,25, f(1,01)=−47,75, 109/11, 20 300/102, −4/25, discriminants 2 et −4, asymptote y = √2x − √2/2, centre I(1 ; 1) et positions (√(2−x)−1)²/2, g(2−x) pour 2x³−6x²+5x, f(2π/3)=4/√3, g(π/3)=3/4…) : aucune erreur ; résumé conforme au cours",
+    "teste_donc_enseigne": "ok — asymptotes, f(x)/x, décomposition, f(x)=k, axe/centre, point d'inflexion (f″), demi-tangente verticale, parité/périodicité enseignés ; dérivée de la réciproque (defi#4) et sens de variation d'une composée (defi#6) relèvent des chapitres antérieurs annoncés comme acquis en introduction",
+    "clarte_pour_l_age": "ok — niveau Bac sciences exp., progression ancrée sur les activités et exemples du manuel",
+    "fidelite_fiche": "ok — reprend fidèlement les Act. I.1–4, II.1–2 et les Ex. 1, 3, 4, 5 de la fiche §2.5 (manuel 222433, p.67–84) ; définitions conformes aux encadrés verbatim"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication du distracteur « lim x→5⁺ f(x) = 0 » dit que « la courbe passe par un point ordinaire » : une limite finie en 5⁺ n'implique pas que f soit définie en 5, donc la courbe ne passe pas forcément par ce point. Juste dans l'idée (pas d'asymptote verticale), imprécis dans la lettre.",
+      "preuve": "Contre-exemple : f(x) = (x − 5)·x/(x − 5) non définie en 5, de limite 5·… finie ; plus simplement f(x) = (x−5)²/(x−5) a pour limite 0 en 5 sans être définie en 5.",
+      "correction": {"champ": "explanation", "avant": "La limite 0 en 5 est finie : la courbe passe par un point ordinaire.", "apres": "La limite 0 en 5 est finie : pas de branche infinie en 5, donc pas d'asymptote verticale."}
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La justification du distracteur y = −x − 6 est alambiquée (« prend −1 au lieu de −2 pour la limite de f(x)/x − 1, c'est-à-dire oublie que f(x) − x vaut environ −2x, et ne divise pas par 2 ») : trois reformulations de la même erreur, difficile à suivre.",
+      "preuve": "6/(f(x)/x − 1) → 6/(−2) = −3 ; l'erreur visée est 6/(−1) = −6.",
+      "correction": {"champ": "explanation", "avant": "y = −x − 6 prend −1 au lieu de −2 pour la limite de f(x)/x − 1, c'est-à-dire oublie que f(x) − x vaut environ −2x, et ne divise pas par 2.", "apres": "y = −x − 6 oublie que le dénominateur f(x) − x vaut environ −2x et ne divise pas 6 par −2."}
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Pléonasme dans l'explication : « Il n'y en a qu'une seule seulement ».",
+      "preuve": "« ne … que » et « seulement » expriment la même restriction.",
+      "correction": {"champ": "explanation", "avant": "Il n'y en a qu'une seule seulement pour la valeur minimale", "apres": "Il n'y en a qu'une seule pour la valeur minimale"}
+    }
+  ],
+  "verdict": "Chapitre juste : 29/29 clés confirmées à l'aveugle, explications et cours exacts et fidèles à la fiche ; seulement trois retouches de formulation P2."
+}
