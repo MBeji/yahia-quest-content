@@ -66,6 +66,12 @@ jobs:
           path: engine
           fetch-depth: 1
 
+      - name: Checkout de ce dépôt (scripts de garde seulement)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: self
+          sparse-checkout: .github/scripts
+
       - name: Setup Node
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
@@ -165,3 +171,14 @@ jobs:
           else
             echo "Rien à refermer : aucune garde en échec."
           fi
+
+      # Deuxième cron indépendant pour la sauvegarde (R1b, 2026-12-06) : `db-backup.yml` porte
+      # la même garde, mais le planificateur de GitHub perd des créneaux ; si les six créneaux
+      # d'une journée se perdent, c'est ici que la sauvegarde périmée se voit. Placée en dernier
+      # et sans `continue-on-error` : un rouge ici rend ce run rouge, que le suivant relève.
+      - name: Fraîcheur de la sauvegarde PROD (≤ 26 h)
+        if: ${{ always() }}
+        env:
+          LABEL: sauvegarde-perimee
+          MAX_AGE_HOURS: "26"
+        run: self/.github/scripts/backup-alert.sh

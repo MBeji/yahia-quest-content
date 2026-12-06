@@ -7,39 +7,92 @@
 # novembre au 2026-12-02. Ici, les artefacts ne sont lisibles que des collaborateurs.
 # `harness:check` du moteur refuse désormais tout dump publié en artefact là-bas.
 #
-# - schedule : dump PROD chaque nuit 02:30 UTC, PUIS drill de restauration dans un Postgres
-#   17 jetable (invariants vérifiés). Chaque nuit prouve donc qu'une sauvegarde RESTAURABLE
-#   existe, pas seulement qu'un fichier a été écrit. Un rouge est relevé par `guard-watch`.
-# - workflow_dispatch : dump de test|prod, drill au choix.
+# POURQUOI SIX CRÉNEAUX ET UN SAUT (R1b, 2026-12-06) — le planificateur de GitHub n'est pas
+# fiable sur ces dépôts : le cron unique de 02:30 est parti entre 03:24 et 19:36, et la nuit
+# du 2026-12-03 a SAUTÉ (39 h sans sauvegarde, l'engagement RPO 24 h rompu). Un créneau toutes
+# les 4 h, et chaque créneau planifié sort sans rien faire si une sauvegarde réussie a moins
+# de 20 h : un cron perdu ne coûte plus une nuit, et le stockage ne grossit pas (≈ 1 dump/jour).
+#
+# - schedule : si la dernière sauvegarde a ≥ 20 h → dump PROD, PUIS drill de restauration dans
+#   un Postgres 17 jetable (invariants vérifiés). L'artefact n'est publié qu'après le drill.
+# - workflow_dispatch : dump de test|prod (une sauvegarde PROD est toujours restaurée), ou
+#   `aucune` = la garde de fraîcheur seule.
+# - garde de fraîcheur (chaque run, saut compris) : ROUGE si la dernière sauvegarde PROD
+#   réussie a plus de 26 h, et issue `sauvegarde-perimee` qui mentionne le propriétaire.
+#   `guard-watch.yml` relit la même fraîcheur toutes les 6 h : deux crons indépendants.
 # Couverture : schémas public + auth. Hors périmètre : Storage (non utilisé), config
 # Vercel, code (= git). Runbook : docs/backup-restore-runbook.md du moteur.
-# RPO ≤ 24 h (Supabase Free n'a aucune sauvegarde gérée).
+# RPO ≤ 24 h visé, 26 h garanti visible (Supabase Free n'a aucune sauvegarde gérée).
 name: db-backup
 
 on:
   schedule:
-    - cron: "30 2 * * *" # 03:30 Tunis — cible prod, avec drill
+    # Minute 17 : hors du pic des crons ronds. Un créneau toutes les 4 h (UTC).
+    - cron: "17 */4 * * *"
   workflow_dispatch:
     inputs:
       target:
-        description: "Base à sauvegarder"
+        description: "Base à sauvegarder (aucune = garde de fraîcheur seule)"
         type: choice
-        options: [test, prod]
+        options: [test, prod, aucune]
         default: prod
       drill:
-        description: "Drill : restaurer dans un Postgres jetable + vérifier les invariants"
+        description: "Drill pour une cible test (une sauvegarde prod est toujours restaurée)"
         type: boolean
         default: true
+      max_age_hours:
+        description: "Âge maximal toléré (h). Autre valeur que 26 = exercice : issue [EXERCICE]"
+        type: string
+        default: "26"
 
 permissions:
   contents: read
+  # Lire les runs et artefacts de ce workflow (âge de la dernière sauvegarde).
+  actions: read
+  # Issue `sauvegarde-perimee`.
+  issues: write
 
 concurrency:
   group: db-backup
   cancel-in-progress: false
 
 jobs:
+  decide:
+    name: une sauvegarde est-elle due ?
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.d.outputs.run }}
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          sparse-checkout: .github/scripts
+      - id: d
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ github.event.inputs.target }}" = "aucune" ]; then
+              echo "run=false" >> "$GITHUB_OUTPUT"; echo "Garde seule : pas de dump."
+            else
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
+          age="$(.github/scripts/backup-freshness.sh)"
+          echo "Dernière sauvegarde PROD : $age min."
+          if [ "$age" != "none" ] && [ "$age" -lt $((20 * 60)) ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "⏭️ Sauvegarde de moins de 20 h ($((age / 60)) h) : créneau sauté." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   backup:
+    needs: decide
+    if: needs.decide.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -91,7 +144,7 @@ jobs:
           [ "$OBJECTS" -gt 50 ] || { echo "::error::Dump suspect ($OBJECTS objets)."; exit 1; }
 
       - name: Drill de restauration (Postgres 17 jetable)
-        if: ${{ github.event_name == 'schedule' || github.event.inputs.drill == 'true' }}
+        if: ${{ github.event_name == 'schedule' || github.event.inputs.target == 'prod' || github.event.inputs.drill == 'true' }}
         run: |
           docker run -d --name drillpg -e POSTGRES_PASSWORD=drill -p 55432:5432 postgres:17
           for i in $(seq 1 30); do
@@ -134,3 +187,23 @@ jobs:
           path: ${{ env.FILE }}
           retention-days: 14
           if-no-files-found: error
+
+  freshness:
+    name: la dernière sauvegarde a-t-elle moins de 26 h ?
+    needs: [decide, backup]
+    # Toujours, y compris quand le dump a échoué ou a été sauté : c'est elle qui dit vrai.
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      CURRENT_RUN_ID: ${{ github.run_id }}
+      MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '26' }}
+      LABEL: sauvegarde-perimee
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          sparse-checkout: .github/scripts
+      - name: Garde de fraîcheur
+        run: .github/scripts/backup-alert.sh
