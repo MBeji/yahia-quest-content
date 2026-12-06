@@ -1,0 +1,27 @@
+{
+  "matiere": "french-bac", "chapitre": "02-histoires-d-amour", "questions_auditees": 23,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions et repères conformes aux encadrés du manuel (fiche § Module 2) ; Hermina 1815 / 22 juin 1878 = 63 ans d'écart, vérifié ; symbolique des couleurs, exposé, langage dramatique, anaphore, infinitif substantivé repris fidèlement",
+    "teste_donc_enseigne": "ok — les 23 questions portent sur des notions enseignées (emboîtements, quatre critères récit/discours, énoncé/énonciation, objectif/subjectif, dénotation/connotation, couleurs, anaphore, chute, infinitif substantivé, repérage/interprétation, trois exigences, exposé, didascalie/tirade)",
+    "clarte_pour_l_age": "ok — registre adapté à la terminale ; résumé fidèle mais l'ordre des puces dérive (voir constat P3)",
+    "fidelite_fiche": "ok — conforme à content/programmes-officiels/programme/bac-math/francais.md, Module d'apprentissage 2"
+  },
+  "constats": [
+    {"lieu": "exercices/01-pratique.json#6", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'énoncé parle de « ces trois exigences » alors que l'élève voit quatre options et qu'une seule exigence est demandée : la phrase oblige à relire pour comprendre que « trois » renvoie à la liste du manuel.",
+     "preuve": "Le manuel pose trois conditions (compris le texte, compris la question, ne pas recopier) ; deux sont citées dans l'énoncé, la troisième est la clé a. Le démonstratif « ces » pointe vers les options affichées (quatre).",
+     "correction": {"champ": "prompt",
+       "avant": "Selon le manuel, laquelle de ces trois exigences complète « avoir compris le texte » et « avoir compris la question » quand on répond à une question de compréhension ?",
+       "apres": "Selon le manuel, quelle troisième exigence complète « avoir compris le texte » et « avoir compris la question » quand on répond à une question de compréhension ?"}},
+    {"lieu": "exercices/01-pratique.json#4", "gravite": "P2", "categorie": "formulation",
+     "constat": "Le distracteur b « une description objective insérée » ne répond pas à la question « Quel emboîtement » (ce n'est pas un des deux emboîtements du cours) et frôle la justesse : le cours dit lui-même qu'une description peut servir à « expliquer ». Distracteur éliminé par la forme plus que par la notion ; d est un quasi-doublon de b.",
+     "preuve": "Le cadre est un récit, l'insert une explication du narrateur adressée au lecteur ⇒ discours dans le récit (c), ce que confirme la clé. Les options b et d ne diffèrent que par « dans un dialogue ».",
+     "correction": {"champ": "options.b.text", "avant": "une description objective insérée", "apres": "un récit à l'intérieur du récit"}},
+    {"lieu": "resume.md", "gravite": "P3", "categorie": "style",
+     "constat": "La puce « Les deux grands types de questions » est placée en 3ᵉ position, entre récit/discours et énoncé/énonciation, alors que la notion est enseignée dans la section « L'écrit » du cours, avant-dernière ; le miroir cours ↔ résumé perd son ordre.",
+     "preuve": "Ordre des sections du cours : récit/discours, énoncé/énonciation, caractérisation, dénotation/connotation, procédés, écrit, oral, langage dramatique.",
+     "correction": {"champ": "resume.md", "avant": "(puce « Les deux grands types de questions » en 3ᵉ position)", "apres": "(déplacer la puce juste avant « Répondre à une question de compréhension »)"}}
+  ],
+  "verdict": "Chapitre juste : 23/23 clés confirmées à l'aveugle, explications exactes, cours fidèle au manuel ; deux retouches de formulation et un ordre de résumé."
+}

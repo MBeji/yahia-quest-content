@@ -1,0 +1,28 @@
+{
+  "matiere": "physique-bac-sciences-exp",
+  "chapitre": "06-oscillations-mecaniques-forcees",
+  "questions_auditees": 32,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés (N₀ ≈ 1,0 Hz, φ_x = −π/6 ; F = 0,10 N et −0,080 N ; tableau X_m(N) 1,25/1,53/2,01/1,99/0,81/0,39 cm recalculé ; X_m = 2,0 cm, Z = 1,0 kg/s ; piège N au lieu de ω ≈ 1,3 cm ; 5,0 cm/0,50 m/s ; N_r = 0,900 Hz, 2,08 cm vs 1,98 cm, maxima confirmés par balayage numérique ; 1,59/1,53 Hz ; 0,64 rad et −0,93 rad ; h = 0,20/0,80/1,2 kg/s → 1,000/0,900/0,747 Hz, 7,9/2,08/1,50 cm ; seuil 1,79 kg/s ; 6,25 et 4,0 mW ; v_c = 45,8 km/h ; camion 29 km/h). Figures vérifiées : x(t) (x(0) = −1 cm croissant, X_m = 2 cm, crêtes à 1,25 s d'intervalle), X_m(N) avec maximum à 0,90 Hz/2,08 cm, trois courbes d'amortissement (pics 7,93 et 2,08 cm, courbe h = 1,9 sans pic).",
+    "teste_donc_enseigne": "ok — fréquence imposée, rôles excitateur/résonateur, lecture d'enregistrement et phase initiale, analogie et équation, X_m, Z = F_m/V_m, limite F_m/k, N_r et condition h² < 2mk, résonance de vitesse et déphasages v/F et x/F (tableau N ≶ N₀), effet de h, P = ½hV_m² et P/P₀ = h²/Z², vitesse critique : tout est enseigné.",
+    "clarte_pour_l_age": "ok — niveau Bac sciences expérimentales, vocabulaire du manuel.",
+    "fidelite_fiche": "ok — conforme au § 2.6 (équations par analogie et non par la RFD, résonance de vitesse « Nr = No » comme dans l'Essentiel, limite h = mω₀√2)."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🚀 La résonance de vitesse et le retard de phase",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La définition écrit « à la fréquence N_r = N₀ » pour la résonance de vitesse, alors que la section précédente vient de réserver N_r à la résonance d'élongation (N_r < N₀). Notation reprise de l'Essentiel du manuel, mais, dans le cours, les deux sens de N_r se télescopent à quelques lignes d'intervalle et l'égalité lue littéralement contredit N_r < N₀.",
+      "preuve": "cours.md ligne de la définition « Résonance de vitesse » vs encadré « Résonance d'élongation » (N_r = √(N₀² − h²/(8π²m²)) < N₀) ; la physique est juste (V_m maximale à N₀).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "c'est-à-dire quand mω = k/ω : à la fréquence N_r = N₀, **quel que soit h**.",
+        "apres": "c'est-à-dire quand mω = k/ω : à la fréquence propre N₀, **quel que soit h**."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 32/32 clés confirmées à l'aveugle, explications et rationnels de distracteurs exacts, cours et figures sans erreur ; une notation à clarifier dans le cours (P2)."
+}
