@@ -400,7 +400,7 @@ Quelle réaction nucléaire alimente le Soleil, et pourquoi ne la voit-on pas se
 :::
 
 ::: propriete
-**Ce qui reste vrai** — La fusion libère de l'énergie quand les noyaux formés sont plus liés que les noyaux de départ (notion 8). La bombe H utilise une fusion non contrôlée, amorcée par l'explosion d'une bombe atomique à fission. Cas limite : la fusion contrôlée n'est pas encore maîtrisée de façon durable ; la fusion de l'hydrogène dans le Soleil fournit une grande partie de l'énergie que la Terre reçoit, en moyenne de l'ordre de 1 kW par mètre carré de sol.
+**Ce qui reste vrai** — La fusion libère de l'énergie quand les noyaux formés sont plus liés que les noyaux de départ (notion 8). La bombe H utilise une fusion non contrôlée, amorcée par l'explosion d'une bombe atomique à fission. Cas limite : la fusion contrôlée n'est pas encore maîtrisée de façon durable ; la fusion de l'hydrogène dans le Soleil fournit une grande partie de l'énergie que la Terre reçoit : en plein soleil, le sol en reçoit de l'ordre de 1 kW par mètre carré.
 :::
 
 ::: verifie À toi : une fusion avec l'hélium 3
