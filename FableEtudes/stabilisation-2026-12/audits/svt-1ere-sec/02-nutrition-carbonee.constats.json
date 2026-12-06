@@ -1,0 +1,34 @@
+{
+  "matiere": "svt-1ere-sec", "chapitre": "02-nutrition-carbonee", "questions_auditees": 17,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un défaut : les amyloplastes sont présentés comme des « cellules » alors que ce sont des plastes (organites) des cellules de réserve ; le reste re-dérivé (tests, marquages, Gaffron, équation, annélation, IPN = IPB − IR, figure CO₂ conforme aux données de l'exercice 03#5, seuils nitrates conformes au manuel) est juste",
+    "teste_donc_enseigne": "ok — chaque notion testée (tests, montages, chloroplaste, marquage, Gaffron, équation, tube criblé, annélation, IP, compensation, plantes de soleil/d'ombre, palier, seuils nitrates, confusion des mâles) est dans cours.md",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à la transcription programme/1ere-sec/svt.md § 2.2 (manuel p.44-73)"
+  },
+  "constats": [
+    {"lieu": "cours.md § 🚚 La sève élaborée et le phloème", "gravite": "P0", "categorie": "cours-faux",
+     "constat": "Les amyloplastes sont définis comme « ces cellules où l'amidon est mis en réserve ». Un amyloplaste est un plaste (organite) qui stocke l'amidon à l'intérieur d'une cellule, pas une cellule.",
+     "preuve": "Amyloplaste = leucoplaste spécialisé dans la mise en réserve de l'amidon, organite intracellulaire (suffixe -plaste, comme chloroplaste). Le manuel lui-même (fiche § 2.2, document 5, figure 6) légende « Les amyloplastes des cellules de pomme de terre » : les amyloplastes sont DANS les cellules. Le cours enseigne donc une définition fausse d'un terme en gras.",
+     "correction": {"champ": "cours.md",
+       "avant": "dans le tubercule de pomme de terre, l'eau iodée révèle des **amyloplastes**, ces cellules où l'amidon est mis en réserve.",
+       "apres": "dans les cellules du tubercule de pomme de terre, l'eau iodée révèle des **amyloplastes**, ces petits organites où l'amidon est mis en réserve."}},
+    {"lieu": "quiz.json#1", "gravite": "P1", "categorie": "langue",
+     "constat": "« coloration bleue foncée » : un adjectif de couleur composé est invariable — « bleu foncé ». Même faute dans le tableau du cours (le résumé écrit correctement « bleu foncé »).",
+     "preuve": "Règle d'accord des adjectifs de couleur composés (bleu foncé, vert clair) : invariables.",
+     "correction": [
+       {"champ": "options.a.text", "avant": "L'eau iodée ; coloration bleue foncée", "apres": "L'eau iodée ; coloration bleu foncé"},
+       {"champ": "cours.md", "avant": "coloration **bleue foncée**", "apres": "coloration **bleu foncé**"}
+     ]},
+    {"lieu": "quiz.json#5", "gravite": "P1", "categorie": "langue",
+     "constat": "« Que cela signifie-t-il ? » est une interrogation fautive (avec « que » interrogatif, l'inversion complexe n'est pas admise).",
+     "preuve": "On écrit « Que signifie cela ? » ou « Qu'est-ce que cela signifie ? » ; « Que cela signifie-t-il » est une faute classique de construction interrogative.",
+     "correction": {"champ": "prompt",
+       "avant": "Un dispositif mesure le taux d'oxygène du milieu autour d'une plante éclairée. Pour un certain éclairement, ce taux reste constant. Que cela signifie-t-il ?",
+       "apres": "Un dispositif mesure le taux d'oxygène du milieu autour d'une plante éclairée. Pour un certain éclairement, ce taux reste constant. Qu'est-ce que cela signifie ?"}},
+    {"lieu": "exercices/01-pratique.json#6", "gravite": "P2", "categorie": "formulation",
+     "constat": "Le distracteur « 6 mg/l » ne repose sur aucune confusion de teneur (l'explication reconnaît qu'il s'agit de l'âge en mois) ; et l'explication renvoie à « le texte » que l'élève n'a pas sous les yeux. Juste et univoque, mais perfectible (un distracteur 25 mg/l ou 75 mg/l serait plus instructif)."}
+  ],
+  "verdict": "Clés toutes justes (17/17) ; un P0 de cours (amyloplastes appelés « cellules ») et deux fautes de langue visibles en énoncé/option à corriger."
+}

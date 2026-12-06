@@ -1,0 +1,27 @@
+{
+  "matiere": "physique-1ere-sec", "chapitre": "16-lumiere-propagation", "questions_auditees": 23,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — visibilité, sources primaires/secondaires, transparent/translucide/opaque, propagation rectiligne, c = 3×10⁸ m·s⁻¹, faisceaux (figure juste), ombre propre/portée, pénombre, phases, éclipses (ordres Soleil–Lune–Terre et Soleil–Terre–Lune justes). Figure de l'éclipse : le cône d'ombre s'arrête à x = 231 alors que la Terre commence à x = 233 (voir constat forme).",
+    "teste_donc_enseigne": "un écart — la photopile comme détecteur de lumière (02-boss#1) n'est pas enseignée : le cours ne nomme que l'œil, alors que le manuel (Activité I, remarque) cite les cellules photovoltaïques comme détecteurs électroniques. La relation R = (1 + d₂/d₁)·r est fournie dans l'énoncé.",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok"
+  },
+  "constats": [
+    {"lieu": "exercices/02-boss.json#1", "gravite": "P1", "categorie": "non-enseigne",
+     "constat": "La question attend « photopile = détecteur ». Le cours ne présente que l'œil comme détecteur de lumière ; la notion de détecteur non biologique (photopile, cellule photovoltaïque, capteur) n'y figure pas, alors que le manuel la donne en remarque de l'Activité I. Correction proposée dans cours.md.",
+     "preuve": "cours.md § Voir un objet : seule phrase « l'œil joue le rôle de détecteur de lumière » ; fiche ch. 16, Activité I : « capteurs CCD (caméras) et cellules photovoltaïques = détecteurs électroniques ».",
+     "correction": {"champ": "cours.md",
+       "avant": "Cette lumière traverse les milieux transparents de l'œil et forme, sur la **rétine**, l'image de l'objet : l'**œil joue le rôle de détecteur de lumière**.",
+       "apres": "Cette lumière traverse les milieux transparents de l'œil et forme, sur la **rétine**, l'image de l'objet : l'**œil joue le rôle de détecteur de lumière**. D'autres objets reçoivent la lumière sans en produire et réagissent à elle : la **photopile** (cellule photovoltaïque) ou le capteur d'une caméra sont aussi des **détecteurs de lumière**."}},
+    {"lieu": "cours.md § Les phases de la Lune et les éclipses", "gravite": "P3", "categorie": "forme",
+     "constat": "Dans la figure de l'éclipse de Soleil, la pointe du cône d'ombre (231,55) n'atteint pas la Terre (bord gauche à x = 252 − 19 = 233), alors que la légende dit que la Lune « projette son ombre sur une région de la Terre ». L'écart est de 2 unités, à peine visible.",
+     "preuve": "polygon points=\"160,47 160,63 231,55\" ; circle cx=\"252\" r=\"19\".",
+     "correction": {"champ": "cours.md", "avant": "<polygon points=\"160,47 160,63 231,55\"", "apres": "<polygon points=\"160,47 160,63 238,55\""}},
+    {"lieu": "cours.md § La propagation rectiligne", "gravite": "P3", "categorie": "style",
+     "constat": "La célérité c = 3×10⁸ m·s⁻¹ et « voisine dans l'air » sont dites deux fois (bloc propriete puis paragraphe sous la figure).",
+     "preuve": "Lecture du fichier.",
+     "correction": {"champ": "cours.md", "avant": "Dans le **vide**, la lumière se propage à la **célérité** c = 3×10⁸ m·s⁻¹ ; dans l'air, sa vitesse est voisine de c.\n\n", "apres": ""}}
+  ],
+  "verdict": "Chapitre juste : 23/23 clés confirmées, explications exactes ; une notion testée non enseignée (photopile = détecteur, P1) et deux retouches de forme."
+}
