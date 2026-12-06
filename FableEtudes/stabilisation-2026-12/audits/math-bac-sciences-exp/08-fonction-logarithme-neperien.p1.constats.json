@@ -1,0 +1,41 @@
+{
+ "matiere": "math-bac-sciences-exp",
+ "chapitre": "08-fonction-logarithme-neperien",
+ "tranche": "1/2",
+ "questions_auditees": 83,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — chaque exemple, piège et « vérifie » re-dérivé (encadrement 37/60 ≤ ln 2 ≤ 47/60, ln 3 > 1 par 8 rectangles ≈ 1,020, résolutions, ln 108 / ln(81/8) / ln 72, n = 14 et n = 17, limites par nombre dérivé, croissances comparées, dérivées de ln(u) et ln|u|, primitives u′/u, ∫₁² dt/(t(t+1)) = ln(4/3), IPP 3 ln 2 − (3/2) ln 3 ≈ 0,432, aire → 1/2, V = π(e − 2), étude de x² ln²x et de 2 − x + (ln x)/x) ; figures vérifiées (courbe de ln, hyperbole, x² ln²x) ; seules deux imprécisions mineures notées (P2/P3)",
+  "teste_donc_enseigne": "ok — toutes les notions testées dans la tranche sont enseignées (ou relèvent des chapitres antérieurs : point d'inflexion, bijection réciproque, suites, intégrales par parties, volume)",
+  "clarte_pour_l_age": "ok — registre Bac, sept temps présents par section, pièges corrigés",
+  "fidelite_fiche": "ok — encadrés cités verbatim (p.125–131), exemples du manuel repris (Act. 2, exercices résolus 1 et 2, Act. 3 et 6 de V), aucune notion exclue (exp, log décimal) utilisée"
+ },
+ "constats": [
+  {
+   "lieu": "cours.md § 📈 Limites, variations et courbe de ln",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Argument 1 : « Pour tout entier n ≥ 1, sur [2ⁿ, 2ⁿ⁺¹] … La relation de Chasles recolle n morceaux » — la même lettre n sert d'indice du morceau et de nombre de morceaux, et le morceau [1, 2] (indice 0) est exclu par « n ≥ 1 » alors qu'il est nécessaire pour obtenir ln(2ⁿ) = ∫₁^{2ⁿ}.",
+   "preuve": "ln(2ⁿ) = Σ_{k=0}^{n−1} ∫_{2ᵏ}^{2ᵏ⁺¹} dt/t, chaque terme ≥ 2ᵏ/2ᵏ⁺¹ = 1/2 ; le morceau k = 0 est indispensable. Le résultat ln(2ⁿ) ≥ n/2 est juste, seule la rédaction est flottante.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "**1. ln n'est pas majorée.** Pour tout entier n ≥ 1, sur [2ⁿ, 2ⁿ⁺¹] on a 1/t ≥ 1/2ⁿ⁺¹, donc ∫ de 2ⁿ à 2ⁿ⁺¹ de dt/t ≥ 2ⁿ/2ⁿ⁺¹ = 1/2.",
+    "apres": "**1. ln n'est pas majorée.** Pour tout entier k ≥ 0, sur [2ᵏ, 2ᵏ⁺¹] on a 1/t ≥ 1/2ᵏ⁺¹, donc ∫ de 2ᵏ à 2ᵏ⁺¹ de dt/t ≥ 2ᵏ/2ᵏ⁺¹ = 1/2."
+   }
+  },
+  {
+   "lieu": "cours.md § 🧮 Les propriétés algébriques : le produit devient une somme",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "« ln 108 = 2 ln 2 + 3 ln 3 ≈ 2(0,693) + 3(1,099) = 4,682 » : avec les valeurs affichées, le calcul donne 1,386 + 3,297 = 4,683 (4,682 est la valeur exacte arrondie). Le « = » final ne correspond pas au calcul écrit.",
+   "preuve": "2 × 0,693 = 1,386 ; 3 × 1,099 = 3,297 ; somme 4,683. ln 108 = 4,6821…",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "≈ 2(0,693) + 3(1,099) = 4,682.",
+    "apres": "≈ 2(0,693) + 3(1,099) = 4,683 (la calculatrice donne 4,682)."
+   }
+  }
+ ],
+ "verdict": "Tranche 1/2 saine : 83 questions re-résolues à l'aveugle, 83 accords, aucune clé fausse, aucune explication fausse ; cours et résumé exacts et fidèles à la fiche, deux imprécisions mineures de rédaction."
+}
