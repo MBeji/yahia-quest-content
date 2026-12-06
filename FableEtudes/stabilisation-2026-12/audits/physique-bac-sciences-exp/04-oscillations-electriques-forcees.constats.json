@@ -1,0 +1,28 @@
+{
+  "matiere": "physique-bac-sciences-exp",
+  "chapitre": "04-oscillations-electriques-forcees",
+  "questions_auditees": 34,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés (Z = 200 Ω, Q_m = 8,0 µC ; 1,0 kHz/20 mA/300 Ω/3,2 µC ; π/4 et +π/2 ; u = 2,0 V aux deux instants ; Fresnel Z ≈ 67 Ω, I_m ≈ 74 mA, φ_i = −0,73 rad ; N₀ = 159 Hz, 100/25 mA ; 2,0·10³ rad/s, 318 Hz, 60 mA ; N_r ≈ 113 Hz et Q_m0 ≈ 58 µC confirmés par balayage numérique ; Q = 10, U_Cm = 50 V, bobine ≈ 50 V ; Q = 4, 20 V ; P = 0,138 W, P₀ = 0,25 W ; pertes 50/200 W et 250/160 W). Figures vérifiées : décalage d'1 div sur 8, vecteurs de Fresnel orthogonaux dans le rapport 50:125:80 refermés sur U_m à −42°, sommets I_m(N) à 159 Hz (100/50/25 mA), maxima Q_m(N) à 149 Hz (103 µC) et 112 Hz (58 µC), p(t) entre −1 et 3 W de période T/2.",
+    "teste_donc_enseigne": "ok — choix de la masse, lecture d'amplitude crête/crête-à-crête, déphasage et φ_i = φ_q + π/2, équation des mailles, Z et tan φ_i, caractère inductif/capacitif, N₀, résonance de charge (N_r, condition R² < 2L/C), facteur de surtension, tension de la bobine à la résonance, P = UI cos φ = RI² = RU²/Z², pertes en ligne : tout est enseigné.",
+    "clarte_pour_l_age": "ok — niveau Bac sciences expérimentales, vocabulaire du manuel (excitateur/résonateur, résonance aiguë/floue, facteur de puissance).",
+    "fidelite_fiche": "ok — conforme au § 2.4 (bornes de scope : pas de complexes, pas de bande passante, résonance de charge et surtension de la bobine présentes au manuel)."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#8",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé demande « quelle affirmation … est exacte » mais les options sont des fragments de lieu et de condition (« À N_r < N₀, si R est assez faible »), pas des affirmations. Juste et univoque, mais la question et les réponses ne s'emboîtent pas grammaticalement.",
+      "preuve": "Lecture de l'énoncé et des quatre options ; la clé (N_r < N₀ si R² < 2L/C) est juste.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quelle affirmation sur la résonance de charge d'un circuit RLC série est exacte ?",
+        "apres": "À quelle fréquence, et à quelle condition, se produit la résonance de charge d'un circuit RLC série ?"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 34/34 clés confirmées à l'aveugle, explications et rationnels de distracteurs exacts, cours et figures sans erreur ; une seule formulation perfectible (P2)."
+}
