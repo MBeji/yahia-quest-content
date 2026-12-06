@@ -84,7 +84,7 @@ Pick yours from the class list: _I'll review the vocabulary in every lesson. I'l
 - **Hedi:** No, I haven't. Why not keep a notebook for new words?
 - **Salma:** Good idea. What about testing each other every Friday?
 - **Hedi:** If you do that, you will remember them much longer. I'll bring the first list.
-- **Salma:** Then we agree: our strong point is grammar, and our main difficulty is vocabulary.
+- **Salma:** Then we agree: I'll keep a notebook, and we'll test each other every Friday.
 
 ## 🔭 Planning ahead — your research mission
 

@@ -1,0 +1,102 @@
+{
+ "matiere": "english-3eme-sec",
+ "chapitre": "03-we-learn-to-give-share-and-care",
+ "questions_auditees": 23,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok dans l'ensemble (emphatique, need, phrasal verbs, should have, present perfect/simple past, since/for, past irréel, figure de la ligne du temps vérifiée) ; deux généralisations fausses ou trop fortes sur les suffixes et les adjectifs composés",
+  "teste_donc_enseigne": "ok — tout ce qui est testé est enseigné, sauf « a bequest », distracteur jamais défini (P2)",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "ok — Module Two de la fiche 3eme-sec-math/anglais.md (non relue en détail ; sources du chapter.json cohérentes)"
+ },
+ "constats": [
+  {
+   "lieu": "quiz.json#2",
+   "gravite": "P1",
+   "categorie": "distracteur-juste",
+   "constat": "Le distracteur « donator » n'est pas un non-mot : il figure dans plusieurs dictionnaires de référence (Collins, Wiktionary : « donator = donor », rare). « a regular donator » est donc rare et peu idiomatique, mais pas faux au sens où l'affirment l'explication (« which English refuses ») et le cours (« donator ✗ »). Doute réel : la norme scolaire et le manuel attendent « donor », d'où P1 et non P0.",
+   "preuve": "« donor » est la seule forme courante (blood donor) ; « donator » est attesté comme variante rare de donor. Une question à compléter dont un distracteur est une variante attestée du mot attendu a deux réponses défendables pour un lecteur muni d'un dictionnaire.",
+   "correction": [
+    {
+     "champ": "options.c.text",
+     "avant": "donator",
+     "apres": "donater"
+    },
+    {
+     "champ": "explanation",
+     "avant": "\"donator\" adds -or to the whole verb, which English refuses here even though it accepts actor and visitor.",
+     "apres": "\"donater\" hangs the ordinary -er on the whole verb, but donate is one of the verbs whose person takes -or, so the word English uses is donor."
+    }
+   ]
+  },
+  {
+   "lieu": "cours.md § 🧱 The person who does it — agent nouns in -er, -or and -ist",
+   "gravite": "P1",
+   "categorie": "cours-faux",
+   "constat": "Le cours (et, à sa suite, le résumé et l'explication de exercices/03-revision.json#2) dit que les noms d'agent en -or forment « a small closed group ». C'est faux : -or est très productif sur les verbes latins, notamment en -ate (creator, director, inventor, editor, translator, operator, educator…). La régularité honnête est que les verbes en -ate prennent souvent -or. Règle fausse dans le cours, mais atténuée par « usually » : P1 avec doute.",
+   "preuve": "Contre-exemples courants au niveau du lycée : educate → educator, invent → inventor, direct → director, translate → translator, operate → operator, create → creator.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "2. a **verb** usually gives its person in **-er**, and a small closed group takes **-or** instead: *donate → donor*, *act → actor*, *visit → visitor*.",
+     "apres": "2. a **verb** usually gives its person in **-er**, but many verbs of Latin origin — especially those in **-ate** — take **-or** instead: *donate → donor*, *act → actor*, *visit → visitor*, *educate → educator*."
+    },
+    {
+     "champ": "resume.md",
+     "avant": "a verb usually gives **-er**, a small closed group **-or**.",
+     "apres": "a verb usually gives **-er**, many Latin verbs (often in -ate) **-or**."
+    },
+    {
+     "champ": "exercices/03-revision.json#2 explanation",
+     "avant": "donor is built on donate with -or, the small closed group of verbs that take that ending instead of -er.",
+     "apres": "donor is built on donate with -or, the ending that many verbs of Latin origin take instead of -er."
+    }
+   ]
+  },
+  {
+   "lieu": "cours.md § 🔗 Compound adjectives — two words, one hyphen, one meaning",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Le cours affirme que le premier mot d'un adjectif composé « never takes the plural -s », le résumé dit « almost never ». Le résumé a raison (a sports-loving family, an arms-control treaty) ; le cours devrait dire « almost never » pour ne pas contredire sa propre fiche de révision. L'explication de exercices/01-pratique.json#3 reprend le « never ».",
+   "preuve": "resume.md : « The first word **almost never takes -s** » vs cours.md : « the first word **never takes the plural -s** ».",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "the first word **never takes the plural -s**",
+    "apres": "the first word **almost never takes the plural -s**"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#1",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "Le distracteur « a bequest » n'est défini nulle part dans cours.md ; l'élève ne peut ni le choisir ni l'écarter en connaissance de cause (la clé reste trouvable).",
+   "preuve": "grep bequest : absent de cours.md et resume.md."
+  },
+  {
+   "lieu": "quiz.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'explication dit que « Our students give every year. » répond au visiteur « without contradicting her » : la phrase la contredit bel et bien, simplement sans insistance.",
+   "preuve": "Le visiteur affirme « young people never give anything » ; « Our students give every year » le dément.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "so it answers the visitor without contradicting her.",
+    "apres": "so it contradicts the visitor without pushing the fact back at her."
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#5",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Même glissement : « gave » « does not answer the claim » — il y répond, mais sans l'insistance demandée.",
+   "preuve": "« The shops of this street gave four hundred meals a week » dément « this street gave nothing ».",
+   "correction": {
+    "champ": "explanation",
+    "avant": "so it does not answer the claim.",
+    "apres": "so it does not push back against the claim."
+   }
+  }
+ ],
+ "verdict": "Chapitre juste : 23/23 clés confirmées à l'aveugle ; un distracteur attesté en dictionnaire (donator, P1) et une généralisation fausse sur -or dans le cours (P1), le reste en formulation."
+}
