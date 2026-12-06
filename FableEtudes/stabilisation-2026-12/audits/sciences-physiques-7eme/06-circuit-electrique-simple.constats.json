@@ -1,0 +1,116 @@
+{
+  "matiere": "sciences-physiques-7eme",
+  "chapitre": "06-circuit-electrique-simple",
+  "questions_auditees": 41,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — composants, symboles (figures ouverte/fermée vérifiées : interrupteur fermé = trait continu, ouvert = trait basculé ; + sur le grand trait), circuit ouvert/fermé, conducteurs/isolants, court-circuit ; réserve : l'eau du robinet rangée parmi les matériaux qui laissent passer le courant « بسهولة » (voir constat 04-defi#5)",
+    "teste_donc_enseigne": "ok — toutes les notions testées sont enseignées (laine et tissu comme isolants : « القماش الجافّ » figure au tableau)",
+    "clarte_pour_l_age": "ok pour 12 ans",
+    "fidelite_fiche": "sans fiche (aucune fiche programme de physique 7eme-base)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord : sujet singulier « الزجاج » avec le prédicat pluriel « موادّ ناقلة ». Même faute dans 04-defi.json#4 (option c) et 06-defi-elite.json#4 (option c, duel « كلاهما » + pluriel).",
+      "preuve": "الخبر يطابق المبتدأ عددًا : الزجاج مادّةٌ ؛ كلّ مادّة … هي مادّةٌ ؛ الزجاج والخشب كلاهما مادّةٌ (كلا لفظه مفرد) أو « مادّتان ».",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "الزجاج موادّ ناقلة ممتازة للتيّار الكهربائي",
+          "apres": "الزجاج مادّة ناقلة ممتازة للتيّار الكهربائي"
+        },
+        {
+          "champ": "exercices/04-defi.json#4 options.c.text",
+          "avant": "كلّ مادّة شفّافة كالزجاج هي بالضرورة موادّ ناقلة للتيّار",
+          "apres": "كلّ مادّة شفّافة كالزجاج هي بالضرورة مادّة ناقلة للتيّار"
+        },
+        {
+          "champ": "exercices/06-defi-elite.json#4 options.c.text",
+          "avant": "الزجاج والخشب الجافّ كلاهما موادّ ناقلة جيّدة للتيّار الكهربائي",
+          "apres": "الزجاج والخشب الجافّ مادّتان ناقلتان جيّدتان للتيّار الكهربائي"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ الرموز الاصطلاحية للدارة الكهربائية",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« غير متساويين الطول » : en annexion (إضافة غير محضة), le duel perd son nūn → « غير متساويَي الطول » (forme correcte employée d'ailleurs dans 02-boss.json#1).",
+      "preuve": "المثنّى المضاف تُحذف نونه : « متساويَي الطول ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "خطّان متوازيان غير متساويين الطول:",
+        "apres": "خطّان متوازيان غير متساويَي الطول:"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "formulation",
+      "constat": "Les explications désignent la clé par une lettre arabe (« هي (د) ») alors que les options sont mélangées et ne portent aucune lettre à l'écran. Même défaut : 05-entrainement.json#6 « هي (ب) », 06-defi-elite.json#4 « هي (ب) ».",
+      "preuve": "shuffleOptions par tentative : la lettre ne correspond à rien de visible ; il faut citer le contenu de la clé.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "العبارة الصحيحة الوحيدة هي (د): فتح القاطع",
+          "apres": "العبارة الصحيحة الوحيدة هي أنّ القاطع المفتوح يوقف التيّار كليًّا: فتح القاطع"
+        },
+        {
+          "champ": "exercices/05-entrainement.json#6 explanation",
+          "avant": "الجملة الخاطئة هي (ب): لمس الأسلاك",
+          "apres": "الجملة الخاطئة هي التي تزعم أنّ لمس الأسلاك العارية بيدين مبلّلتين آمن: لمس الأسلاك"
+        },
+        {
+          "champ": "exercices/06-defi-elite.json#4 explanation",
+          "avant": "العبارة الصحيحة الوحيدة هي (ب): مادّة عازلة",
+          "apres": "العبارة الصحيحة الوحيدة هي التي تقول إنّ مادّة عازلة واحدة تكفي لمنع التيّار: مادّة عازلة"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Observation présentée comme expérimentale : l'eau du robinet « allume la lampe » d'un circuit scolaire (pile + petite lampe). En pratique, l'eau du robinet conduit trop faiblement pour allumer une lampe à incandescence de ce type ; c'est l'eau salée qui l'allume (faiblement). Le cours renforce l'idée en la rangeant parmi les matériaux qui conduisent « بسهولة ». Doute entre P0 et P1 (la déduction demandée reste cohérente avec les données de l'énoncé), d'où P1.",
+      "preuve": "Résistance d'une colonne d'eau du robinet de quelques cm entre deux électrodes : de l'ordre du kΩ ou plus (conductivité ≈ 0,05 S/m) ; une lampe 3,5 V–0,2 A demande ≈ 17 Ω : courant de quelques mA, filament non incandescent. L'eau fortement salée (≈ 5 S/m) abaisse la résistance d'un facteur ~100 : la lampe peut briller faiblement.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "ماء الصنبور العادي (أضاء المصباح)",
+          "apres": "ماء مذاب فيه ملح كثير (أضاء المصباح)"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "النحاس وماء الصنبور موادّ ناقلة، بينما البلاستيك والمطّاط موادّ عازلة",
+          "apres": "النحاس والماء المالح موادّ ناقلة، بينما البلاستيك والمطّاط موادّ عازلة"
+        },
+        {
+          "champ": "explanation",
+          "avant": "النحاس وماء الصنبور (الذي يحوي أملاحًا مذابة) أضاءا المصباح",
+          "apres": "النحاس والماء المالح (الذي يحوي أملاحًا مذابة) أضاءا المصباح"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« لا يجب إدخال أيّ جسم معدني » signifie littéralement « il n'est pas obligatoire d'introduire » ; la règle de sécurité visée est « يجب عدم إدخال ». Lu au pied de la lettre, l'élève pourrait juger cette phrase fausse aussi.",
+      "preuve": "النفي واقع على الوجوب لا على الفعل.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "لا يجب إدخال أيّ جسم معدني في المقابس الكهربائية",
+        "apres": "يجب عدم إدخال أيّ جسم معدني في المقابس الكهربائية"
+      }
+    }
+  ],
+  "verdict": "41/41 en accord, aucun P0 ; à corriger : accords « الزجاج موادّ » (3 options) et « متساويين الطول » au cours, trois explications qui renvoient à une lettre, et l'eau du robinet qui « allume la lampe »."
+}
