@@ -1,0 +1,25 @@
+{
+  "matiere": "math-1ere-sec", "chapitre": "03-rapports-trigonometriques", "questions_auditees": 17,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions CAH-SOH-TOA, exemple 3-4-5, AB = 10 × cos 60° = 5, arccos 0,6 ≈ 53,13°, sin a = 4/5 pour cos a = 3/5, table 30°/45°/60°, AC = 8 × sin 30° = 4, relations métriques et exemple 6-8-10 (AH = 4,8, BH = 3,6) re-dérivés : tous justes ; figures (3-4-5, complémentarité) conformes",
+    "teste_donc_enseigne": "ok — toutes les notions testées (rapports, Pythagore, sin²+cos²=1, complémentarité, valeurs remarquables, AB×AC = AH×BC, AB² = BH×BC) sont dans le cours",
+    "clarte_pour_l_age": "ok pour la 1ère secondaire ; cours court, sans blocs « vérifie » ni pièges typés (hors axe de ce sondage)",
+    "fidelite_fiche": "ok — conforme au Retenir de la fiche §2.3 ; plus mince que le manuel (constructions d'angles et de segments √(ab), angles d'élévation/dépression absents), ce qu'aucune question ne teste"
+  },
+  "constats": [
+    {"lieu": "exercices/01-pratique.json#1", "gravite": "P2", "categorie": "forme",
+     "constat": "Les figures de 01-pratique (#1 à #4) et de 03-revision (#1 à #3) réutilisent un même gabarit (AB tracé 160, AC tracé 110, angle B ≈ 34,5°) qui contredit visuellement les données : AB = 8 tracé plus long que AC = 15 (#1, #2), AB = 5 plus long que AC = 12 (#4), angle B annoncé 60° mais tracé plus petit que C (révision #1 et #2), triangle annoncé isocèle à 45° tracé non isocèle (révision #3). Les clés restent justes (les données numériques priment), mais la figure ne peut pas servir de contrôle.",
+     "preuve": "Sommets du gabarit : A(45,140), B(205,140), C(45,30) ⇒ AB = 160, AC = 110, B = arctan(110/160) ≈ 34,5°, C ≈ 55,5°. Révision #1 : AB/BC = 5/10 ⇒ B = 60° ; révision #3 : B = 45° ⇒ AB = AC.",
+     "correction": {"champ": "prompt", "avant": "(gabarit SVG commun : polygon points=\"45,140 205,140 45,30\")", "apres": "redessiner chaque triangle à l'échelle de ses données (ex. AB = 8, AC = 15 : C plus haut que B n'est loin ; B = 60° : AC ≈ 1,73 × AB ; B = 45° : AB = AC)"}},
+    {"lieu": "exercices/03-revision.json#2", "gravite": "P3", "categorie": "style",
+     "constat": "Distracteurs de remplissage : « 6 cm » (expliqué comme « une estimation sans calcul ») ici, et en révision #3 « 3,5 cm » et « 14 cm » (« ne correspondent à aucune relation »). Ils n'encodent aucune erreur identifiable.",
+     "preuve": "Explications du fichier : « 6 cm est une estimation sans calcul » ; « 3,5 cm et 14 cm ne correspondent à aucune relation ».",
+     "correction": {"champ": "options", "avant": "6 cm", "apres": "4√3 ≈ 6,93 cm est déjà pris ; proposer par ex. « 4,62 cm » (4 / cos 30°, angle confondu) et, en révision #3, « 4,95 cm » (7 × sin 45°) et « 7√2 ≈ 9,9 cm » conservé"}},
+    {"lieu": "cours.md § Cosinus, sinus et tangente d'un angle aigu", "gravite": "P3", "categorie": "style",
+     "constat": "Typographie : espace manquante avant le deux-points dans la légende de figure « Rectangle en A: vu de l'angle B ».",
+     "preuve": "Règle typographique française : espace (insécable) avant « : ».",
+     "correction": {"champ": "cours.md", "avant": "::: figure Rectangle en A: vu de l'angle B", "apres": "::: figure Rectangle en A : vu de l'angle B"}}
+  ],
+  "verdict": "Chapitre juste : 17 clés confirmées à l'aveugle, explications et cours exacts ; seulement des défauts de forme (figures hors d'échelle qui contredisent visuellement les données) et de style."
+}

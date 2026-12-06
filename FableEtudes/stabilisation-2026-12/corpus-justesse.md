@@ -1,19 +1,16 @@
 # Axe C2 — Corpus : sondage de justesse pédagogique et de langue
 
 > Chantier « Stabilisation & passage en mode run » (commande du propriétaire, 2026-12-02).
-> **État : PARTIEL — 8 lots sur 98 rendus (800 questions sur 9 935), sondage suspendu le
-> 2026-12-02 à 18 h 40 UTC sur consigne de l'orchestratrice (quota hebdomadaire à 80 %), reprise
-> prévue le samedi 5 décembre depuis `lots-restants.json`.** Empreinte du corpus sondé : `main@494bc30a`.
+> **État : PARTIEL — 28 lots sur 98 rendus (2 648 questions sur 9 935) : 8 par C2 (2026-12-02), 20 par C2b
+> (2026-12-06, le Bac d'abord). Restent 70 lots, 7 286 questions (`file-de-reprise.json`).** Empreinte du corpus
+> sondé : `main@494bc30a` pour C2, `main@23fbbe8a` pour C2b.
 
 ## 0. Reprise — pour la session qui continue ce sondage
 
-> **Point de sauvegarde C2b, 2026-12-06** : 18 lots rendus sur 98 (les 8 de C2 + L021-L023, L056, L061-L066 :
-> 874 questions de plus, 0 clé fausse, 4 explications fausses et 10 P1 corrigés). Restent 80 lots
-> (`file-de-reprise.json`, tenu à jour par `python3 -I outils/reprise.py`). Le tableau du § 3 est refait à la clôture de C2b ;
-> d'ici là `python3 -I outils/bilan.py --md` le donne à jour.
-
-**Où on en est** : 8 lots rendus sur 98 (800 questions), corrigés et publiés (PR #971, `apply-content`
-du 2026-12-02). Restent **90 lots, 9 133 questions**. Tout est dans ce dossier ; rien n'est à refaire.
+**Où on en est** : 28 lots rendus sur 98 (2 648 questions), corrigés et publiés (C2 : PR #971 ; C2b : PR #983
+et #987, `apply-content` du 2026-12-06). Restent **70 lots, 7 286 questions**. Tout est dans ce dossier ; rien
+n'est à refaire. `python3 -I outils/reprise.py` retire de `file-de-reprise.json` et de `lots-restants.json` les
+lots rendus ; `python3 -I outils/bilan.py --md` redonne le tableau du § 3.
 
 **Lancer le lot suivant** — prendre le premier identifiant de `file-de-reprise.json` dont les
 chapitres n'ont pas encore de `.constats.json` (un lot est rendu quand chaque chapitre de
@@ -30,9 +27,10 @@ indépendante par l'auditeur · **tout P0 est arbitré par la session, calcul re
 correction** ; aucune clé changée sur un seul avis · point de sauvegarde poussé tous les 5 lots ·
 compte rendu à l'orchestratrice par tranche de 20 lots · zéro contenu neuf, aucun slug renommé.
 
-**Ordre** (`file-de-reprise.json` le porte déjà) : classe C, le Bac d'abord (L021-L023
-`math-bac-math`, puis les autres `*-bac-*`, `math-2eme-sec-sciences-info`, `physique-`/`chimie-3eme-sec`,
-`arabic-8eme`, `fiqh`) → `math` 9ᵉ à compléter (L002-L006) → classe D → le reste.
+**Ordre** (`file-de-reprise.json` le porte déjà) : fin de la classe C hors Bac (L058, L073, L032, L034, L038,
+L046, L049 : `math-2eme-sec-sciences-info`, `physique-`/`chimie-3eme-sec`, `arabic-8eme`, `fiqh`…) → `math` 9ᵉ à
+compléter (L002-L006) → classe D → le reste. Du Bac, seules `english-bac` et `physique-bac-techniques`
+(classe A, rapport versionné) restent à sonder.
 
 **Après chaque matière entièrement sondée** : `python3 -I outils/bilan.py` (taux, classement ;
 `--md` pour le tableau du § 3) ; corrections P0/P1 par `python3 -I outils/appliquer.py <matière>
@@ -66,6 +64,13 @@ issue `content-drift`.
   `math/09` en 4 tranches, `math-bac-sciences-exp/08` en 2) ; les fichiers portent `.pK`.
 - *`content:tranche --changed`* (mesure locale) rougit sur des paires proches antérieures ; le
   cliquet de la CI est `--fresh`, c'est lui qui compte.
+- *Gravité des explications (C2b)* : les auditeurs classent P1, « dans le doute », une explication qui attribue
+  un distracteur à un calcul qui ne le donne pas. Précédent de C2 (`math-7eme/06`) : c'est une explication
+  fausse, donc P0 après calcul refait par la session (`arbitrage_gravite`). Sept reclassements en C2b.
+- *`appliquer.py` et les tranches* : un constat `.pK.constats.json` (gros chapitre) ou une correction dont un
+  `champ` nomme un autre fichier d'exercices s'appliquent à la main.
+- *Automerge et hook d'arrêt* : chaque push de preuves relance la CI ; la PR ne se merge que dans une fenêtre
+  sans écriture d'auditeur (~3 min). Sortir la PR du brouillon entre deux vagues, pas pendant.
 - *Pas de fiche programme* pour les maths de 7ᵉ et de 8ᵉ : la fidélité au programme n'y est pas jugée.
 - *`couverture.py`* classe par nom de fichier et par mention : les classes A/B/C/D du § 2 ont été
   relues à la main (listes en tête de `outils/echantillon.py`).
@@ -108,7 +113,7 @@ issue `content-drift`.
 | **C** (17) | « audit opus » déclaré (PILOTAGE, commits), **aucun rapport versionné** | `math-bac-math`, `-sciences-exp`, `-techniques`, `-info`, `-eco-gestion` ; `physique-bac-math`, `-sciences-exp`, `-info` ; `chimie-bac-sciences-exp` ; `gestion-bac-eco-gestion` ; `technologie-bac-techniques` ; `philosophie-bac-lettres` ; `math-2eme-sec-sciences-info` ; `physique-` et `chimie-3eme-sec-sciences-exp` ; `arabic-8eme` ; `fiqh` |
 | **D** (27) | aucune trace d'audit | `arabic-7eme`, `arabic-2eme-sec-lettres` ; `math-7eme`, `math-8eme` ; `french-3eme`, `-4eme`, `-5eme`, `-7eme`, `-8eme`, `-1ere-sec`, `-2eme-sec`, `-bac` ; `english-7eme`, `-8eme`, `-1ere-sec`, `-2eme-sec`, `-3eme-sec` ; `sciences-physiques-7eme`, `-8eme` ; `sciences-vie-terre-7eme`, `-8eme` ; `math-`, `physique-`, `chimie-`, `svt-1ere-sec` ; `philosophie-bac` ; `informatique-bac-info` |
 
-## 3. Résultats par matière (état partiel)
+## 3. Résultats par matière (état partiel : 21 matières sur 111)
 
 | Matière | Couv. | Questions (total) | Auditées (chap.) | Clés fausses | Expl. fausses | Cours faux | Ambiguës | Langue (P0+P1) | P0 | P1 | P2 | Défauts majeurs (IC 95 %) | Clés fausses, borne haute 95 % | Classe |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -116,18 +121,53 @@ issue `content-drift`.
 | `math` | A | 2698 | 156 (1) | 0 | 1 | 0 | 0 | 3 | 1 | 5 | 6 | 3.8 % [1.8 ; 8.1] | 2.4 % | ⏳ |
 | `math-7eme` | D | 533 | 164 (4) | 0 | 2 | 0 | 3 | 3 | 2 | 10 | 12 | 7.3 % [4.2 ; 12.4] | 2.3 % | 🟠 |
 | `math-8eme` | D | 492 | 164 (4) | 0 | 0 | 0 | 1 | 3 | 0 | 11 | 6 | 6.7 % [3.8 ; 11.6] | 2.3 % | 🟠 |
+| `math-bac-math` | C | 1751 | 292 (4) | 0 | 3 | 0 | 0 | 1 | 3 | 5 | 18 | 2.7 % [1.4 ; 5.3] | 1.3 % | 🟠 |
 | `sciences-vie-terre` | A | 1234 | 138 (3) | 0 | 0 | 0 | 0 | 4 | 0 | 7 | 7 | 5.1 % [2.5 ; 10.1] | 2.7 % | 🟠 |
+| `french-bac` | D | 161 | 69 (3) | 0 | 1 | 0 | 0 | 0 | 1 | 2 | 4 | 4.3 % [1.5 ; 12.0] | 5.3 % | 🟠 |
+| `informatique-bac-info` | D | 292 | 89 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0.0 % [0.0 ; 4.1] | 4.1 % | 🟢 |
+| `math-1ere-sec` | D | 272 | 51 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0.0 % [0.0 ; 7.0] | 7.0 % | 🟢 |
+| `philosophie-bac` | D | 66 | 66 (3) | 0 | 0 | 0 | 2 | 1 | 0 | 4 | 2 | 6.1 % [2.4 ; 14.6] | 5.5 % | 🟠 |
+| `chimie-bac-sciences-exp` | C | 383 | 89 (3) | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 4 | 1.1 % [0.2 ; 6.1] | 4.1 % | 🟢 |
+| `gestion-bac-eco-gestion` | C | 933 | 93 (3) | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 2 | 3.2 % [1.1 ; 9.1] | 4.0 % | 🟠 |
+| `math-bac-eco-gestion` | C | 312 | 97 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0.0 % [0.0 ; 3.8] | 3.8 % | 🟢 |
+| `math-bac-info` | C | 416 | 96 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 1.0 % [0.2 ; 5.7] | 3.8 % | 🟢 |
+| `math-bac-sciences-exp` | C | 1159 | 332 (3) | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 10 | 0.6 % [0.2 ; 2.2] | 1.1 % | 🟢 |
+| `math-bac-techniques` | C | 478 | 90 (3) | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 1.1 % [0.2 ; 6.0] | 4.1 % | 🟢 |
+| `philosophie-bac-lettres` | C | 260 | 99 (3) | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 3 | 1.0 % [0.2 ; 5.5] | 3.7 % | 🟢 |
+| `physique-bac-info` | C | 416 | 96 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 % [0.0 ; 3.8] | 3.8 % | 🟢 |
+| `physique-bac-math` | C | 359 | 101 (3) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 1.0 % [0.2 ; 5.4] | 3.7 % | 🟢 |
+| `physique-bac-sciences-exp` | C | 354 | 100 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0.0 % [0.0 ; 3.7] | 3.7 % | 🟢 |
+| `technologie-bac-techniques` | C | 741 | 88 (3) | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 2 | 1.1 % [0.2 ; 6.2] | 4.2 % | 🟢 |
 
-Les 106 autres matières ne sont pas encore sondées (⏳ = sondage de la matière incomplet).
-**Zéro clé fausse sur 800 questions re-résolues à l'aveugle** (borne haute à 95 % sur l'ensemble :
-0,5 % ; elle ne vaut que pour ces cinq matières). Les deux matières jamais auditées sondées
-(`math-7eme`, `math-8eme`) portent 6,7 à 7,3 % de défauts majeurs — trois fois le seuil : 🟠.
+Les 90 autres matières ne sont pas encore sondées (⏳ = sondage de la matière incomplet).
+**Zéro clé fausse sur 2 648 questions re-résolues à l'aveugle** (borne haute à 95 % sur l'ensemble : 0,15 % ;
+elle ne vaut que pour ces 21 matières). C2b : 1 848 questions, 2 désaccords à l'aveugle (tous deux levés ou
+ramenés à une ambiguïté), 0 clé fausse, 7 P0 (6 explications fausses, 1 fait faux dans un cours), 19 P1,
+57 P2, 19 P3.
 
-### Le Bac et les 17 audits déclarés sans rapport (classe C)
+### Le Bac — la déclaration « audit opus » tenait-elle ?
 
-**Aucune matière de classe C n'a encore été sondée** : le sondage a été suspendu avant leurs lots.
-La déclaration « audit opus, 0 clé fausse » de PILOTAGE n'est donc ni confirmée ni infirmée ; ce
-sont les premiers lots à passer à la reprise (§ 6).
+**Oui sur l'essentiel, non sur la finition.** 14 matières du Bac sondées (12 de la classe C « audit déclaré,
+aucun rapport versionné », plus `french-bac`, `informatique-bac-info` et `philosophie-bac`, jamais auditées) :
+**1 797 questions re-résolues à l'aveugle, 0 clé fausse** (borne haute à 95 % : 0,2 % sur l'ensemble, 1 à 5 %
+matière par matière). Cours et résumés re-dérivés : exacts, à un fait près (`physique-bac-math/11`, « 1 kW/m²
+en moyenne »). La déclaration « 0 clé fausse » de PILOTAGE est donc confirmée par une première preuve écrite.
+
+Ce qu'elle ne couvrait pas : **7 P0 et 19 P1 en 1 797 questions (1,4 %)**. Les P0 sont presque tous de la même
+famille — une explication juste sur la réponse, fausse sur le diagnostic d'un distracteur (calcul attribué qui
+ne donne pas la valeur) : `math-bac-math` ×3, `chimie-bac-sciences-exp`, `math-bac-techniques`, plus une règle de
+concordance fausse dans `french-bac/05`. Les P1 : ordres d'étapes non forcés en gestion (×3), deux notions
+testées non enseignées (lemme d'Euclide, asymptote oblique renvoyée à un chapitre inexistant), une figure qui
+donnait la réponse, des fautes de langue isolées, et en `philosophie-bac` une question bâtie sur une phrase mal
+traduite du manuel (Durkheim) et un lexique du manuel inversé par rapport à l'usage.
+
+Classement : 🟢 pour 10 matières du Bac (défauts majeurs ≤ 2 %) ; 🟠 pour `math-bac-math` (2,7 %),
+`gestion-bac-eco-gestion` (3,2 %), `french-bac` (4,3 %) et `philosophie-bac` (6,1 %, sondée en entier : 66
+questions). Aucune 🔴. Les intervalles restent larges (≈ 90 à 330 questions par matière) : un 🟢 écarte un
+défaut massif, il ne vaut pas audit complet.
+
+Restent de la classe C, hors Bac : `math-2eme-sec-sciences-info`, `physique-` et `chimie-3eme-sec-sciences-exp`,
+`arabic-8eme`, `fiqh` — en tête de `file-de-reprise.json`.
 
 ## 4. Constats P0 et P1, et leur correction
 
@@ -176,6 +216,23 @@ Tous corrigés dans la PR #971, sauf deux :
   9 — ces dernières probablement de faux positifs). Le cours et le résumé du chapitre 09, et le
   cours du chapitre 14, l'enseignent. Rien n'est touché avant la décision.
 
+### C2b (2026-12-06) — 7 P0 et 19 P1, tous corrigés (PR #983, #987)
+
+**P0** (aucun changement de clé) : `math-bac-math/09#07-annales-bac#2` (substitution qui ne donne pas le
+distracteur), `17#06-histoire-bezout#4` (relève « la veille » : jours 5 et 13), `17#07-annales-bac#3` (« 493 ne
+divise pas 0 ») ; `chimie-bac-sciences-exp/02#quiz#2` (4,6·10⁻² = nᵢ + x, pas + 2x) ;
+`math-bac-techniques/10#02-boss#3` (7π/12 = ordre inversé, pas signe faux) ; `french-bac/05#02-boss#2` (le
+conditionnel « dès que l'action est postérieure ») ; `physique-bac-math/11` cours (1 kW/m² « en moyenne »).
+
+**P1** : voir le paragraphe Bac ci-dessus et les `.constats.json` (champ `suite`). Deux corrections ont demandé
+un arbitrage : `gestion-bac-eco-gestion/18#quiz#3` (l'auditeur proposait de changer l'ordre-clé ; les libellés
+des étapes ont été réécrits pour forcer l'ordre, clé inchangée) et `philosophie-bac/05#quiz#6` (question
+réécrite sur la thèse d'inséparabilité, identifiant de clé inchangé ; l'original de Durkheim est cité de
+mémoire par deux lectures concordantes, **à vérifier sur le texte français** quand une source sera à portée).
+P2 non traités, listés pour une passe ultérieure : 57 (dont deux explications qui désignent une option par
+sa lettre — `math-bac-math/09#02-boss#6`, `chimie-bac-sciences-exp/12#04-defi#6` — et la coquille « التمذجة »
+reprise du manuel en `philosophie-bac/03`).
+
 À vérifier au manuel avant correction (P2) : `sciences-vie-terre/10` donne « plus de 2 millions de
 spermatozoïdes par mL », un ordre de grandeur sous les valeurs de référence.
 
@@ -183,25 +240,29 @@ spermatozoïdes par mL », un ordre de grandeur sous les valeurs de référence.
 
 | Critère | État |
 |---|---|
-| Les 136 matières ont un taux mesuré et un classement | ❌ 5 matières sources sur 111 (4 complètes, `math` au quart) |
-| Zéro clé fausse connue en production | ✅ aucune trouvée à ce stade ; 3 explications fausses corrigées |
-| P1 des chapitres sondés corrigés | ✅ 33 sur 35 (1 transmis à C1, 1 reporté) |
+| Les 136 matières ont un taux mesuré et un classement | ❌ 21 matières sources sur 111 (20 complètes, `math` au quart) |
+| Zéro clé fausse connue en production | ✅ aucune trouvée sur 2 648 questions ; 9 explications fausses et 1 fait de cours corrigés |
+| P1 des chapitres sondés corrigés | ✅ 52 sur 54 (1 transmis à C1, 1 reporté : trigonométrie de 9ᵉ) |
 | Vague 2 proposée, chiffrée, ordonnée | ⏳ amorce au § 6, à compléter après le sondage |
 
 ## 6. Reprise et amorce de vague 2
 
-**Lots restants : 90 (9 133 questions)** — liste exacte dans `lots-restants.json`, composition dans
+**Lots restants : 70 (7 286 questions)** — liste exacte dans `lots-restants.json`, composition dans
 `lots.json`. Reprendre sans rien refaire : pour chaque lot, un auditeur opus avec la consigne
 `python3 -I outils/consigne.py LXXX` ; un lot est rendu quand chaque chapitre a son
 `.constats.json`. Ordre recommandé :
-1. **classe C — le Bac d'abord** (priorité du propriétaire) : lots des matières `*-bac-*`,
-   `math-2eme-sec-sciences-info`, `physique-`/`chimie-3eme-sec-sciences-exp`, `arabic-8eme`, `fiqh` ;
+1. **fin de la classe C** (le Bac est fait) : `math-2eme-sec-sciences-info`,
+   `physique-`/`chimie-3eme-sec-sciences-exp`, `arabic-8eme`, `fiqh` ;
 2. le reste des plus jouées (L002-L006 `math`, L011 `arabic`, L013 `math-1ere`, L016-L029) ;
 3. classe D hors Bac, puis A et B.
 Débit mesuré : ~5 minutes et ~200 000 jetons par lot de 120 questions ; à trois auditeurs, le
 reste du sondage tient en ~2 h 30 d'horloge et ~18 M de jetons.
 
-**Vague 2, à ce stade** (audit complet requis) : `math-8eme` (492 questions, dont 164 déjà faites)
+**Vague 2, côté Bac** (audit complet requis, par ordre) : `math-bac-math` (1 751 questions, 2,7 % — la plus grosse
+et la plus exposée), `gestion-bac-eco-gestion` (933, les `ordering` à relire en priorité), `french-bac` (161),
+`philosophie-bac` (déjà sondée en entier : reste à vérifier Durkheim sur l'original).
+
+**Vague 2, hors Bac** (audit complet requis) : `math-8eme` (492 questions, dont 164 déjà faites)
 et `math-7eme` (533, dont 164) — domaine « sciences et mathématiques », en tête parce que 2ᵉ et
 7ᵉ matières les plus jouées, jamais auditées, 6,7 et 7,3 % de défauts majeurs. `sciences-vie-terre`
 (5,1 %, surtout des accords en arabe) : passe de langue ciblée plutôt qu'audit complet.

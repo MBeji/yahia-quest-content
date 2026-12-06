@@ -1,0 +1,23 @@
+{
+  "matiere": "math-1ere-sec", "chapitre": "13-equations-inegalites-1er-degre", "questions_auditees": 17,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — 5x − 2 = 3x + 4 ⇒ x = 3 (vérifié 13 = 13), produit nul (x − 2)(x + 5), x² = a en trois cas, 2x − 6 ≥ 0 ⇒ x ≥ 3, −2x ≥ 4 ⇒ x ≤ −2, signe de 2x − 1 autour de 1/2, 3x + 5 = 26 ⇒ x = 7 re-dérivés : justes ; conforme au Retenir de la fiche (tableau « signe de −a, 0, signe de a »)",
+    "teste_donc_enseigne": "ok — ax + b = 0, produit nul, x² = a, changement de sens, signe d'un binôme, mise en équation (entiers consécutifs, côté d'un carré) : tout est enseigné",
+    "clarte_pour_l_age": "ok ; la phrase « d'un côté de la racine le signe de −a, de l'autre le signe de a » ne dit pas quel côté, mais l'exemple qui suit lève le doute",
+    "fidelite_fiche": "ok sur les notions testées ; les équations avec valeur absolue (annoncées par chapter.json et incluses par la fiche) ne sont pas enseignées, et aucune question ne les teste"
+  },
+  "constats": [
+    {"lieu": "quiz.json#3", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'explication affirme que les distracteurs « Une seule : x = −2 » et « Deux : x = 2 et x = −2 » « correspondent à x² = 4 » ; seul le second est l'ensemble des solutions de x² = 4. Le premier est une solution partielle. Imprécision sans effet sur la clé.",
+     "preuve": "x² = 4 ⟺ x = 2 ou x = −2 : « une seule solution x = −2 » ne correspond pas à x² = 4.",
+     "correction": {"champ": "explanation",
+       "avant": "Les réponses « Une seule : x = −2 » et « Deux : x = 2 et x = −2 » correspondent à x² = 4 (où −4 est le second membre pris à tort positif) ;",
+       "apres": "La réponse « Deux : x = 2 et x = −2 » résout x² = 4, en prenant à tort le second membre positif, et « Une seule : x = −2 » n'en garde qu'une racine ;"}},
+    {"lieu": "exercices/01-pratique.json#2", "gravite": "P3", "categorie": "style",
+     "constat": "Explication peu enseignante pour les distracteurs (« Les autres réponses proviennent d'erreurs de transposition ») ; même remarque pour révision#1 (« erreurs de développement ou de transposition »).",
+     "preuve": "Aucune erreur précise n'est montrée (ex. x = 5 : 4x − 2x = 9 + 1 ; x = 10 : oubli de diviser).",
+     "correction": {"champ": "explanation", "avant": "Les autres réponses proviennent d'erreurs de transposition (oubli de changer un signe en passant un terme de l'autre côté).", "apres": "x = 5 vient de 2x = 9 + 1 (signe de 1 non changé en le passant de l'autre côté) ; x = 2 et x = 10 viennent d'autres erreurs de transposition ou de division."}}
+  ],
+  "verdict": "Chapitre juste : 17 clés confirmées à l'aveugle, cours exact et fidèle au Retenir de la fiche ; une imprécision d'explication (P2) et des explications de distracteurs trop vagues (P3)."
+}
