@@ -56,7 +56,7 @@ Le manuel fournit un encadré de **ressources linguistiques** à réemployer :
 - **nommer les libertés** : liberté d'expression, d'association, de circulation, d'entreprise… · liberté vestimentaire, religieuse, syndicale… ;
 - **nuancer son opinion** : penser que, croire que, soutenir que, estimer que, juger que, **prétendre que**, sous prétexte que, ne pas penser que, voir que · il est évident, indéniable, sûr, probable, possible, improbable, peu probable, certain, clair que… · sans doute, sans aucun doute.
 
-> 🗡️ Ces verbes ne sont pas interchangeables. _Soutenir que_ engage celui qui parle ; _prétendre que_ met la parole en doute ; _sous prétexte que_ la disqualifie franchement. Choisir le verbe, c'est déjà argumenter.
+> 🗡️ Ces verbes ne sont pas interchangeables. _Penser que_, _estimer que_, _juger que_ rapportent un avis sans le renforcer ni le contester : c'est la position neutre. _Soutenir que_ engage fortement celui qui parle ; _prétendre que_ met la parole en doute ; _sous prétexte que_ la disqualifie franchement. Choisir le verbe, c'est déjà argumenter.
 
 ## 📖 Les textes du module
 

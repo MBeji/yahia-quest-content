@@ -171,7 +171,7 @@ Chaque fonction technique appelle ensuite son processeur ou son composant. La **
 
 Et l'on descend encore d'un cran sur la branche du déplacement du chariot transversal suivant (oy) :
 
-- **déplacer manuellement** — utiliser un moteur à double sorties d'arbre, et tourner l'arbre moteur à la main → le **volant de manœuvre** ;
+- **déplacer manuellement** — utiliser un moteur à double sortie d'arbre, et tourner l'arbre moteur à la main → le **volant de manœuvre** ;
 - **déplacer automatiquement** — gérer les ordres de commande → le **DCN** ; distribuer l'énergie électrique → la **carte de puissance** ; convertir l'énergie → le **moteur** ; transmettre la rotation de l'arbre moteur à la vis → l'**accouplement** ; transformer la rotation en translation → la **vis et sa noix** ; guider en translation et rattraper le jeu → le **guidage prismatique** et son réglage.
 
 Cette branche montre les deux opérateurs à l'œuvre. **Déplacer manuellement** et **déplacer automatiquement** sont deux solutions **alternatives** : c'est un **OU**. À l'intérieur du mode automatique en revanche, gérer les ordres, distribuer, convertir, transmettre, transformer et guider sont toutes nécessaires **ensemble** : c'est un **ET**.

@@ -1,0 +1,19 @@
+{
+  "matiere": "informatique-bac-info", "chapitre": "07a-tri-rapide-hanoi", "questions_auditees": 29,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — la procédure Partition du cours a été exécutée par script sur tous les exemples, pièges et « vérifie » ([14,5,20,…], trace de l'activité 1 du manuel, [9,4,12,2,15,7], [4,9,7,8], [4,2,5,1,3], [3,1,2], [8,…,1], [4,1,3,2,6,5,7], pivot du milieu 3 partitions, valeurs égales 6 partitions) : tous justes ; Hanoï n = 2, n = 3, (2,3,1,2), piège des rôles inchangés, 2⁶⁴ − 1 ≈ 585 milliards d'années, LongInt jusqu'à n = 31, tri comptage et son piège : justes ; l'algorithme fautif de la p.220 n'est pas repris",
+    "teste_donc_enseigne": "ok — partition, place m = g + nb(≤), test g < d, pire cas et pivot du milieu, Hanoï (règle, procédure, 2ⁿ − 1, débordement de compteur), tri comptage : tout est enseigné ; le cas des valeurs égales au pivot (boss#6) et le tri décroissant (révision#5) se déduisent directement de la méthode",
+    "clarte_pour_l_age": "ok — niveau Bac, figures et traces cohérentes",
+    "fidelite_fiche": "ok — notions 7a de la fiche (tri rapide, Hanoï, tri comptage de l'exercice 1)"
+  },
+  "constats": [
+    {"lieu": "exercices/03-revision.json#6", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'explication désigne un distracteur par « la séquence qui finit par 3 vers 2 », alors que deux options finissent par « 3 vers 2 » (« 1 vers 3, puis 1 vers 2, puis 3 vers 2 », déjà commentée, et « 1 vers 2, puis 1 vers 3, puis 3 vers 2 », celle qui est visée). La désignation est ambiguë ; le contenu reste juste.",
+     "preuve": "Options b et d se terminent toutes deux par « 3 vers 2 » ; la phrase vise d (petit disque garé en 2, grand disque en 3, puis 3 vers 2 pose le grand sur le petit).",
+     "correction": {"champ": "explanation",
+       "avant": "La séquence qui finit par 3 vers 2 se trompe dans le second appel",
+       "apres": "La séquence 1 vers 2, 1 vers 3, 3 vers 2 se trompe dans le second appel"}}
+  ],
+  "verdict": "Chapitre juste : 29 clés confirmées à l'aveugle, procédure de partition du cours vérifiée par exécution sur toutes les traces ; un seul P2 (désignation ambiguë d'un distracteur dans une explication)."
+}

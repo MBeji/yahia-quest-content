@@ -1,0 +1,25 @@
+{
+  "matiere": "math-1ere-sec", "chapitre": "09-activites-numeriques-i", "questions_auditees": 17,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — 452 = 6 × 75 + 2, 84 = 2² × 3 × 7, Euclide (2430, 756) → 54, PGCD(175, 196) = 7 et 25/28, ensembles emboîtés, 6 371 = 6,371 × 10³, 0,0003 = 3 × 10⁻⁴ re-dérivés : justes",
+    "teste_donc_enseigne": "ok — division euclidienne, divisibilité par 6 (critères 2 et 3 supposés connus du collège), facteurs premiers, PGCD par exposants minimaux (enseigné implicitement par l'exemple 175/196), PPCM et relation produit, Euclide, premiers entre eux, notation scientifique et produit de puissances de 10 : enseignés ou acquis du collège",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok sur les notions testées ; plus mince que le manuel (radicaux, arrondis et valeurs approchées, échelles, droite réelle absents du cours), non testé"
+  },
+  "constats": [
+    {"lieu": "quiz.json#5", "gravite": "P2", "categorie": "forme",
+     "constat": "Indice de forme : la clé est la seule option qui porte une justification entre parenthèses (« (son écriture décimale est illimitée) »), les trois distracteurs sont nus ; un élève la choisit à la forme.",
+     "preuve": "Options : « Q, les rationnels (son écriture décimale est illimitée) » / « D, les décimaux » / « ℤ, les entiers relatifs » / « IN, les entiers naturels ».",
+     "correction": {"champ": "options.a.text", "avant": "Q, les rationnels (son écriture décimale est illimitée)", "apres": "Q, les rationnels"}},
+    {"lieu": "cours.md § Notation scientifique et ordre de grandeur", "gravite": "P2", "categorie": "formulation",
+     "constat": "« L'ordre de grandeur est la puissance de 10 dominante : celui de 6 371 est 10³ » est flou : selon la convention usuelle (puissance de 10 la plus proche), l'ordre de grandeur de 6 371 serait plutôt 10⁴, ou 6 × 10³ en écriture approchée. La phrase n'est pas fausse sous la lecture « puissance de 10 de l'écriture scientifique », mais elle ne définit pas la notion ; aucune question ne la teste. Doute assumé : P2.",
+     "preuve": "6 371 = 6,371 × 10³ ; 6,371 > √10 ≈ 3,16, donc la puissance de 10 la plus proche de 6 371 est 10⁴.",
+     "correction": {"champ": "cours.md", "avant": "L'**ordre de grandeur** est la puissance de 10 dominante : celui de 6 371 est 10³.", "apres": "Un **ordre de grandeur** s'obtient en arrondissant le facteur a à l'unité : celui de 6 371 est 6 × 10³."}},
+    {"lieu": "exercices/03-revision.json#5", "gravite": "P3", "categorie": "style",
+     "constat": "L'explication ne dit rien du distracteur « 1,2 × 10³ » (exposant non corrigé après réécriture de 12 en 1,2 × 10¹).",
+     "preuve": "12 × 10³ = 1,2 × 10⁴ ; 1,2 × 10³ oublie le facteur 10¹.",
+     "correction": {"champ": "explanation", "avant": "12 × 10³ est la bonne valeur mais pas une notation scientifique valable ;", "apres": "12 × 10³ est la bonne valeur mais pas une notation scientifique valable ; 1,2 × 10³ oublie d'ajouter 1 à l'exposant en écrivant 12 = 1,2 × 10¹ ;"}}
+  ],
+  "verdict": "Chapitre juste : 17 clés confirmées à l'aveugle, cours et explications exacts ; un indice de forme (quiz#5), une formulation floue de l'ordre de grandeur dans le cours, un détail d'explication."
+}

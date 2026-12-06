@@ -1,0 +1,55 @@
+{
+  "matiere": "french-bac",
+  "chapitre": "05-guerre-et-paix",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour le cours (Repères verbatim, tableaux de valeurs du conditionnel et des déclencheurs du subjonctif re-vérifiés, registres, rôles de l'exposé, grille à 4 critères, lexique, affiche) ; une puce du résumé énonce la règle du déclencheur à l'envers du cours (P1)",
+    "teste_donc_enseigne": "ok — les 23 questions portent sur des notions enseignées (valeurs du conditionnel, subjonctif en complétive et circonstancielle, registres, il est + nom, transitions, grille, exposé et rôles, abattre/exécuter, front, émigration/immigration, verbes passe-partout, affiche)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à content/programmes-officiels/programme/bac-math/francais.md, Module d'apprentissage 4 (Repères p. 157 et 170, exercice 9 p. 162, grille p. 167, essai Guéhenno p. 178-179 ; Vian daté 1955 comme le manuel)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "La dernière phrase de l'explication énonce une règle fausse, démentie par la phrase même de la question : « C'est seulement quand l'action de la subordonnée lui est postérieure qu'elle appelle le conditionnel, à valeur de futur du passé. » Or dans « Le commandant refusa que l'on fasse feu », l'action de la subordonnée (faire feu) est postérieure au refus, et le mode est le subjonctif. La postériorité ne suffit pas : le futur du passé au conditionnel n'apparaît que dans une subordonnée à l'indicatif, après un verbe qui affirme ou annonce.",
+      "preuve": "Re-résolution : refuser (verbe de défense) ⇒ complétive au subjonctif quel que soit le temps de la principale ; avant que ⇒ subjonctif. Contre-exemple à la règle énoncée, dans l'item : principale au passé « refusa », action postérieure « fasse feu », mode subjonctif — non conditionnel. Le Repère du manuel dit seulement que le conditionnel « peut représenter » un futur dans la subordonnée par rapport à une principale au passé ; l'explication en fait une condition suffisante, ce que l'item réfute. La clé b reste juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "C'est seulement quand l'action de la subordonnée lui est postérieure qu'elle appelle le conditionnel, à valeur de futur du passé.",
+        "apres": "Le conditionnel à valeur de futur du passé n'apparaît que dans une subordonnée à l'indicatif, après un verbe qui affirme ou annonce (« il promit qu'il viendrait ») ; après un verbe de défense comme « refuser », le subjonctif s'impose, même quand l'action est postérieure."
+      },
+      "arbitrage": "confirmé par la session : la règle énoncée est démentie par la phrase même de l'item (« refusa que l'on fasse feu » : action postérieure, subjonctif)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La puce « Le déclencheur est le verbe de la principale » contredit le cours (« Le déclencheur n'est pas le verbe pris seul, c'est ce qu'il pose ») et son propre exemple, où le même verbe croire donne l'indicatif puis le subjonctif. Elle oublie aussi la circonstancielle, où le déclencheur est la locution. Doute P0/P1 : la règle telle qu'écrite est fausse, mais l'exemple qui suit rétablit le sens ; d'où P1.",
+      "preuve": "cours.md § Le subjonctif : « Je crois qu'il viendra affirme une certitude : indicatif. Je ne crois pas qu'il vienne pose un doute : subjonctif. Même verbe, même personne — seule la négation a bougé, et le mode a suivi. »",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "- **Le déclencheur est le verbe de la principale** : _je crois qu'il viendra_ (certitude, indicatif) contre _je ne crois pas qu'il vienne_ (doute, subjonctif).",
+        "apres": "- **Le déclencheur est ce que pose la principale, pas le verbe seul** : _je crois qu'il viendra_ (certitude, indicatif) contre _je ne crois pas qu'il vienne_ (doute, subjonctif)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La dernière phrase de l'explication réfute des options qui n'existent pas (une demande polie adressée à l'état-major, un ordre adressé aux troupes) au lieu des distracteurs réels (hypothèse pure, information non garantie, condition implicite). Rien de faux, mais la correction ne parle pas des options que l'élève a vues.",
+      "preuve": "Options : a hypothèse, b information non garantie, c condition implicite, d futur du passé (clé, juste : principale « annonçait » au passé, retrait postérieur).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Aucune demande n'est adressée à l'état-major, qui est celui qui parle ; et les troupes ne sont pas les destinataires de la phrase, qui rapporte une information au lieu de commander.",
+        "apres": "Aucune condition, même sous-entendue, ne suspend le retrait ; et rien ne marque la réserve de celui qui rapporte : c'est la concordance avec « annonçait » qui impose ce conditionnel."
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (23/23 à l'aveugle) et cours fidèle ; une explication de boss énonce une règle de concordance fausse (P0) et une puce du résumé renverse la règle du déclencheur (P1)."
+}
