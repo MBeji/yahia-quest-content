@@ -6,4 +6,4 @@
 - **Articles**: **a** + consonant sound (a dress), **an** + vowel sound (an apple, **an hour**, **a uniform** — the sound, not the letter), **the** = a specific known thing (first _a_, then _the_).
 - **Plurals**: add **-s**; **-es** after s/sh/ch/x (dresses); **-ies** for consonant+y (parties); irregular **child→children, man→men, woman→women, foot→feet, tooth→teeth, person→people** (never "childs/mans").
 - **Genitive ('s)**: one owner **name's** (Sami's schoolbag, not "the bag of Sami") · plural owners **+ '** (sisters') · irregular plural **+ 's** (children's).
-- **Linkers & colours**: **and** (add), **but** (contrast), **because** (reason), **then** (next step) · colours red, green, yellow, pink, brown, white · WH **when** (time) / **what** (thing).
+- **Linkers & colours**: **and** (add), **but** (contrast), **because** (reason), **then** (next step) · colours red, green, yellow, pink, brown, white (**What colour** is it? — It's pink.) · WH **when** (time) / **what** (thing).
