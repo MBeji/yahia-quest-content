@@ -23,12 +23,12 @@ Quand je raconte, je réponds à *qui ? où ? quand ?*. Quand je **décris**, j'
 
 ## 🔮 L'adjectif qualificatif
 
-L'**adjectif qualificatif** est le mot qui dit **comment est** la personne, l'animal ou la chose. Il se place à côté du **nom**.
+L'**adjectif qualificatif** est le mot qui dit **comment est** la personne, l'animal ou la chose. Il se place à côté du **nom**, ou après le verbe **être** : *la maison est **propre***.
 
 - une maison **propre** · des gâteaux **sucrés** · un **grand** parc · une **belle** journée
 
-Sans adjectif : *Le parc est plein de monde.*
-Avec adjectifs : *Le **grand** parc est plein de monde **joyeux**.*
+Sans adjectif : *Les enfants jouent dans le parc.*
+Avec adjectifs : *Les enfants **joyeux** jouent dans le **grand** parc.*
 
 > 🗝️ Pour trouver l'adjectif, je demande : **comment est-il ? comment est-elle ?**
 

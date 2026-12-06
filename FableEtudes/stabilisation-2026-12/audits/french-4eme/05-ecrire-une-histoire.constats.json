@@ -1,0 +1,72 @@
+{
+  "matiere": "french-4eme",
+  "chapitre": "05-ecrire-une-histoire",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (féminins, conjugaisons d'aller/partir/être/avoir, types de phrases, négation re-vérifiés)",
+    "teste_donc_enseigne": "ok, à une nuance près : le mot « négative » (02-boss#5) n'apparaît pas dans le cours, seul l'exemple est donné ; le résumé nomme « affirmative et négative » sans que le cours le fasse",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok (§2bis Unité 5 : types et formes, féminin des noms, être/avoir/partir/aller, légender, remettre en ordre, écrire la fin, majuscules H-T-U-V-Z)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🧩 Je reprends les types et les formes de phrases",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Les deux formes ne sont pas nommées dans le cours (« Et les deux formes : Le voleur est loin. / Le voleur n'est pas loin. »), alors que 02-boss#5 demande « la forme négative » et que le résumé dit « affirmative et négative » (puce sans appui dans le cours). L'exemple et le rappel de l'Unité 1 rendent l'item faisable, d'où P2.",
+      "preuve": "Recherche de « négative » / « affirmative » dans cours.md : aucune occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Et les deux **formes** : *Le voleur est loin.* / *Le voleur **n'**est **pas** loin.*",
+        "apres": "Et les deux **formes** : la forme **affirmative** *Le voleur est loin.* / la forme **négative** *Le voleur **n'**est **pas** loin.*"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explication par lettre (« La phrase b ») alors que les options sont mélangées.",
+      "preuve": "content-audit § 2.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase b présente un personnage",
+        "apres": "« Il était une fois un berger très pauvre. » présente un personnage"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explication par lettres (« La phrase b », « la d », « la c »).",
+      "preuve": "content-audit § 2.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "La phrase b ouvre le conte, la d amène le problème et la c appartient à une recette.",
+        "apres": "« Il était une fois… » ouvre le conte, « Un jour, son troupeau disparaît. » amène le problème et « Mélanger le sucre et la farine. » appartient à une recette."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Le « piège » annoncé (« suivre l'ordre où les phrases sont écrites ») n'a pas de sens pour une question où chaque option est déjà une suite ordonnée.",
+      "preuve": "—",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Le piège courant est de suivre l'ordre où les phrases sont écrites au lieu de suivre les mots qui marquent le temps : il était une fois, un jour, enfin.",
+        "apres": "Le piège courant est d'oublier les mots qui marquent le temps : il était une fois, un jour, enfin."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 Je conjugue **être**, **avoir**, **aller** et **partir**",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« il part, sans t ajouté » est déroutant : « part » se termine déjà par un t ; le piège réel (repris en 02-boss#3) est d'écrire « il parts » avec le s de « tu pars ».",
+      "preuve": "—",
+      "correction": null
+    }
+  ],
+  "verdict": "Chapitre juste : 23/23 clés confirmées, aucun P0 ni P1 ; retouches mineures (nommer les formes de phrase, explications par lettres)."
+}
