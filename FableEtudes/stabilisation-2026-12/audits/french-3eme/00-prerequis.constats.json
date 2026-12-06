@@ -1,0 +1,25 @@
+{
+  "matiere": "french-3eme", "chapitre": "00-prerequis", "questions_auditees": 29,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — salutations, présentation, famille, école, corps, couleurs, jours et nombres 1-10 justes ; tout en minuscules, choix assumé (programme : écriture en minuscules), y compris les prénoms (elyssa, adam, lola…).",
+    "teste_donc_enseigne": "ok pour le lexique ; le cours nomme les parties du corps sans dire à quoi elles servent (voir, sentir, marcher) ni le lien grand-mère = maman du papa, que testent 03-revision #1, #2, #6 et 04-defi #4 (savoir d'élève de 8 ans, d'où P2).",
+    "clarte_pour_l_age": "ok — phrases très courtes, lexique de 2ᵉ année.",
+    "fidelite_fiche": "ok — conforme à l'Unité 0 de la fiche (actes de parole, lexique famille/école, couleurs, jours, nombres 1 à 10, négation ne… pas, énumération avec et)."
+  },
+  "constats": [
+    {"lieu": "exercices/02-boss.json#5", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'énoncé dit que lola montre « sa main » (une seule) puis demande combien elle a de mains : la mise en scène contredit la question et peut troubler un élève de 8 ans. La clé (deux) est juste et univoque.",
+     "preuve": "On a deux mains ; « cinq » (doigts), « dix », « trois » sont faux. Seule la phrase d'amorce est incohérente.",
+     "correction": {"champ": "prompt", "avant": "lola montre sa main. combien a-t-elle de mains ?", "apres": "lola montre ses mains. combien a-t-elle de mains ?"}},
+    {"lieu": "cours.md § 🧍 mon corps", "gravite": "P2", "categorie": "non-enseigne",
+     "constat": "Les exercices demandent à quoi servent le nez (sentir), les yeux (voir), les pieds (marcher) et qui est la maman du papa ; le cours ne donne que les noms. Savoir de bon sens à cet âge, mais une ligne au cours le rendrait explicite.",
+     "preuve": "03-revision #2 (nez), #6 (pieds), 04-defi #4 (yeux), 03-revision #1 (grand-mère) : aucune de ces relations n'est écrite dans cours.md.",
+     "correction": {"champ": "cours.md", "avant": "je dis : **j'ai un nez** et **j'ai deux mains.**", "apres": "je dis : **j'ai un nez** et **j'ai deux mains.**\n\nje **vois** avec mes yeux, je **sens** avec mon nez, je **marche** avec mes pieds."}},
+    {"lieu": "exercices/*.json (explications)", "gravite": "P3", "categorie": "style",
+     "constat": "Tout le chapitre est en minuscules par choix, sauf « L'erreur fréquente » qui garde sa majuscule dans chaque explication : convention incohérente (aucune n'est fautive en soi).",
+     "preuve": "ex. quiz.json#1 : « le matin, je salue avec « bonjour ». L'erreur fréquente : … »",
+     "correction": {"champ": "explanation", "avant": "L'erreur fréquente", "apres": "l'erreur fréquente"}}
+  ],
+  "verdict": "Chapitre juste : 29 clés confirmées, explications exactes, conforme à l'Unité 0 ; seulement deux remarques de formulation et une de style."
+}

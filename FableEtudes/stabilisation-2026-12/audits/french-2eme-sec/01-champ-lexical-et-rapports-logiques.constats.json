@@ -1,0 +1,59 @@
+{
+  "matiere": "french-2eme-sec",
+  "chapitre": "01-champ-lexical-et-rapports-logiques",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions, tableaux (si opposition/conséquence/condition, cause par quatre moyens, relatives but/hypothèse/opposition) et pièges re-dérivés ; conformes à l'Explicitation p. 14 et à l'encadré p. 11 (les listes « malgré » parmi les mots grammaticaux et « le charme de la nouveauté » → mode reprennent le manuel)",
+    "teste_donc_enseigne": "ok — chaque notion testée (quatre modes de regroupement, polysémie par domaine, classement par catégorie grammaticale, champs contradictoires, nomenclature, trois familles de moyens, si à trois valeurs, relative porteuse de rapport, participe passé/présent et sujet qui subit/agit, analogie « de même que », intention du locuteur) est enseignée",
+    "clarte_pour_l_age": "ok — 2e secondaire, registre adapté",
+    "fidelite_fiche": "ok — dans les bornes de la séquence 1.1 (la relative porteuse de rapport et le passage participe passé/présent sont des développements de la p. 14, sans contradiction)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé annonce que les quatre phrases « relient les deux mêmes faits », ce qui est faux : deviner la suite, être ému, écouter le récit, le récit qui a ému sont des faits différents. Juste et univoque pour la question posée, mais l'affirmation liminaire est inexacte.",
+      "preuve": "Options : « Devinant la suite du récit » / « Ému par ce récit » / « En écoutant ce récit » / « parce que ce récit l'avait ému » — seul le second fait (il détourna les yeux) est commun.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Ces quatre phrases relient les deux mêmes faits par des moyens différents.",
+        "apres": "Ces quatre phrases expliquent le même geste par des moyens différents."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le distracteur « du fait de » est agrammatical devant la proposition « le second poursuit… » (il appelle un groupe nominal, l'explication le reconnaît) : il s'élimine à vue sans tester la notion d'analogie.",
+      "preuve": "« … ; du fait de, le second poursuit une image… » ne se construit pas ; les trois autres options sont des adverbes/locutions adverbiales insérables.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "du fait de",
+          "apres": "en effet"
+        },
+        {
+          "champ": "explanation",
+          "avant": "« du fait de » introduirait une cause et appellerait un groupe nominal, non une proposition.",
+          "apres": "« en effet » introduirait une justification, comme si la seconde phrase expliquait la première."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication cite « si pressé qu'il oublia » comme une citation, alors que la phrase porte « si pressé ce matin-là qu'il oublia ».",
+      "preuve": "Option a : « Il était si pressé ce matin-là qu'il oublia son cartable. »",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Dans « si pressé qu'il oublia »,",
+        "apres": "Dans « si pressé ce matin-là qu'il oublia »,"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 23 clés confirmées à l'aveugle, explications exactes, cours fidèle au manuel ; seulement deux retouches de formulation au boss."
+}

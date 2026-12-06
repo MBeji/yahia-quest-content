@@ -1,0 +1,68 @@
+{
+  "matiere": "french-3eme",
+  "chapitre": "01-ma-famille-mon-amour",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une erreur : la rubrique « le son on » range « maman » parmi les mots où l'on entend on (résumé) et l'associe à on dans le cours. Or maman = [mamɑ̃], son an. C'est justement l'opposition on/an que la fiche met au programme de l'unité. Le reste est juste : famille, pièces, présentatifs, questions, syllabes ma/la/mi/li, nombres.",
+    "teste_donc_enseigne": "ok — tout ce que testent les 23 questions (membres de la famille, pièces, c'est/voici/voilà, où ?, comment t'appelles-tu ?, syllabes, son on, nombres) est dans le cours.",
+    "clarte_pour_l_age": "ok — phrases courtes, exemples nombreux.",
+    "fidelite_fiche": "ok — Unité 1 : lexique famille/maison, présentatifs, interrogation simple, graphies a-l-i-m, phonème on, nombres 1 à 10."
+  },
+  "constats": [
+    {
+      "lieu": "resume.md",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La ligne « Le son on » donne « maman » comme exemple du son on. Dans maman, on n'entend pas on mais an.",
+      "preuve": "maman se prononce [ma.mɑ̃] : la dernière syllabe est la voyelle nasale [ɑ̃] (an/en), pas [ɔ̃] (on). La fiche (Unité 1, phonétique p.49) met au programme l'opposition « on-an [ɔ̃ / ã] » : un élève qui retient maman comme mot en on apprend l'inverse de ce qu'il faut. Mon, bonjour, salon, garçon, ton, son contiennent bien [ɔ̃].",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "- **Le son on** : mon, ton, son, bonjour, salon, garçon (mon, maman, bonjour).",
+        "apres": "- **Le son on** : mon, ton, son, bonjour, salon, garçon (attention : dans maman, j'entends an, pas on)."
+      },
+      "arbitrage": "session : confirmé — maman [mamɑ̃], son « an », pas « on »",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🎵 J'écoute le son on",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "« Quand j'entends on, je pense à mon et à maman qui dit « bonjour ! » » : la phrase met maman sur le même plan que mon comme repère du son on. On peut lire maman comme celle qui parle, mais un élève de 8 ans retiendra « mon, maman = on », ce qui est faux (maman = an). P1 plutôt que P0, parce que la phrase admet une lecture juste.",
+      "preuve": "maman [ma.mɑ̃] ne contient pas [ɔ̃] ; même erreur que dans le résumé, où elle n'admet pas de lecture juste.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Quand j'entends **on**, je pense à **mon** et à **maman** qui dit « b**on**jour ! ».",
+        "apres": "Quand j'entends **on**, je pense à **mon** et à « b**on**jour ! ». Attention : dans **maman**, j'entends **an**, pas **on**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "L'option « mami » est orthographiée autrement que partout ailleurs dans le chapitre (cours, résumé, chapter.json, autres questions et fiche : « mamie »). La graphie usuelle est mamie (ou mamy) ; « mami » n'est pas la forme enseignée. Dans une matière de langue, une faute dans une option serait un P0 ; je mets P1 parce que l'usage familier varie et que la clé n'est pas touchée.",
+      "preuve": "grep « mami » sans e : une seule occurrence dans french-3eme ; fiche Unité 1 : « grand-mère/ mamie ».",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "mami",
+        "apres": "mamie"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication nomme comme erreur fréquente la confusion avec « mamie », qui ne figure pas parmi les options (papi, le frère, l'oncle). Elle reste juste, mais elle ne s'adresse à aucun distracteur.",
+      "preuve": "Options : papi, maman, le frère, l'oncle.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "L'erreur fréquente : confondre maman (la mère) avec mamie (la grand-mère).",
+        "apres": "L'erreur fréquente : choisir papi, qui est le grand-père, pas la mère."
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (23/23). Une erreur de phonétique : maman est rangé sous le son on, dans le résumé (P0) et dans le cours (P1). S'y ajoutent une graphie « mami » isolée (P1) et un détail d'explication."
+}

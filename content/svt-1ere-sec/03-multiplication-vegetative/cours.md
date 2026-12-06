@@ -62,11 +62,11 @@ _Exemple détaillé_ : un fragment de tubercule de pomme de terre planté en **a
 
 ## 🔗 Le greffage
 
-Le **greffage** met en jeu deux plantes. Le **greffon** est un fragment de tige — un bourgeon ou un jeune rameau — prélevé sur un végétal **sélectionné pour la qualité de ses fruits ou de ses fleurs**. Le **porte greffe** est la plante sur laquelle on le fixe. Tous deux appartiennent à la **même espèce ou à des espèces voisines**.
+Le **greffage** met en jeu deux plantes. Le **greffon** est un fragment de tige — un bourgeon ou un jeune rameau — prélevé sur un végétal **sélectionné pour la qualité de ses fruits ou de ses fleurs**. Le **porte-greffe** est la plante sur laquelle on le fixe. Tous deux appartiennent à la **même espèce ou à des espèces voisines**.
 
-**Principe** : le greffon est fixé sur le porte greffe de telle sorte que **les vaisseaux conducteurs des deux se raccordent**. Sans ce raccordement, la sève ne passe pas et la greffe échoue.
+**Principe** : le greffon est fixé sur le porte-greffe de telle sorte que **les vaisseaux conducteurs des deux se raccordent**. Sans ce raccordement, la sève ne passe pas et la greffe échoue.
 
-::: figure Le greffon, taillé en biseau, est glissé dans la fente du porte greffe puis ligaturé et masticé — tout l'enjeu est que les vaisseaux conducteurs des deux se raccordent
+::: figure Le greffon, taillé en biseau, est glissé dans la fente du porte-greffe puis ligaturé et masticé — tout l'enjeu est que les vaisseaux conducteurs des deux se raccordent
 <svg viewBox="0 0 340 230">
 <rect x="10" y="195" width="320" height="32" fill="#a16207" opacity="0.20"/>
 <path d="M10 195 H330" fill="none" stroke="#0f172a" stroke-width="2"/>
@@ -89,7 +89,7 @@ Le **greffage** met en jeu deux plantes. Le **greffon** est un fragment de tige 
 </g>
 <g font-size="12" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">
 <text x="243" y="70" text-anchor="middle" fill="#0f6e56">greffon</text>
-<text x="256" y="172" text-anchor="middle" fill="#0f172a">porte greffe</text>
+<text x="256" y="172" text-anchor="middle" fill="#0f172a">porte-greffe</text>
 <text x="80" y="122" text-anchor="middle" fill="#0f172a">ligature</text>
 </g>
 </svg>
@@ -97,23 +97,23 @@ Le **greffage** met en jeu deux plantes. Le **greffon** est un fragment de tige 
 
 Deux modalités sont au programme.
 
-| Modalité              | Le greffon                                                                                                    | Le porte greffe                                                                                     | La finition                                    |
+| Modalité              | Le greffon                                                                                                    | Le porte-greffe                                                                                     | La finition                                    |
 | --------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
 | **Greffe en fente**   | un **rameau taillé en biseau**                                                                                | **au moins 3 cm** de diamètre, **rabattu 10 à 20 cm** au-dessus du sol, **fendu** longitudinalement | ligature + **mastic** ; écorces au même niveau |
 | **Greffe en écusson** | un **bourgeon** accompagné d'une bande d'écorce, prélevé sur un rameau d'un arbre âgé d'**au moins deux ans** | écorce **incisée en T**, greffon inséré entre les deux lèvres, en contact avec le bois              | ligature                                       |
 
-**Le résultat**, et c'est tout l'intérêt : le porte greffe conserve son **appareil absorbant** complet (les racines) et une partie du tronc ; le greffon développe un **appareil assimilateur et de fructification** (rameaux, tige, feuilles, fruits) **à l'exclusion de toute racine**. La nouvelle plante porte les **caractères de la plante qui a fourni le greffon**.
+**Le résultat**, et c'est tout l'intérêt : le porte-greffe conserve son **appareil absorbant** complet (les racines) et une partie du tronc ; le greffon développe un **appareil assimilateur et de fructification** (rameaux, tige, feuilles, fruits) **à l'exclusion de toute racine**. La nouvelle plante porte les **caractères de la plante qui a fourni le greffon**.
 
-Un **végétal franc** est un végétal provenant des semis. C'est souvent lui qu'on utilise comme porte greffe :
+Un **végétal franc** est un végétal provenant des semis. C'est souvent lui qu'on utilise comme porte-greffe :
 
-| Modalité          | Greffon    | Porte greffe                     | Période |
+| Modalité          | Greffon    | Porte-greffe                     | Période |
 | ----------------- | ---------- | -------------------------------- | ------- |
 | Greffe en fente   | pommier    | pommier franc                    | hiver   |
 | Greffe en fente   | poirier    | poirier franc, cognassier        | —       |
 | Greffe en écusson | abricotier | abricotier franc, amandier franc | mai     |
 | Greffe en écusson | pêcher     | pêcher franc, amandier franc     | juin    |
 
-> 🗡️ Retiens la répartition des rôles : **les racines viennent du porte greffe, les fruits viennent du greffon**. C'est pour cela qu'on peut greffer un abricotier sur un **amandier** franc — l'amandier fournit les racines, l'abricotier les abricots.
+> 🗡️ Retiens la répartition des rôles : **les racines viennent du porte-greffe, les fruits viennent du greffon**. C'est pour cela qu'on peut greffer un abricotier sur un **amandier** franc — l'amandier fournit les racines, l'abricotier les abricots.
 
 ## 🧫 La culture in vitro
 

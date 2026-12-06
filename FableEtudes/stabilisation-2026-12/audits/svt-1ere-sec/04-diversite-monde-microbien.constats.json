@@ -1,0 +1,60 @@
+{
+  "matiere": "svt-1ere-sec",
+  "chapitre": "04-diversite-monde-microbien",
+  "questions_auditees": 17,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "calculs re-dérivés justes (15 × 40 = 600 ; 1 h = 3 divisions → 2³ = 8 dans la figure du résumé ; taille réelle = mesurée ÷ G) ; figures bactérie / coques / virus conformes. Un point inexact repris du manuel : la taille des virus « de quelques angströms » (voir constat). Candida albicans rangé sous « Moisissures » (c'est une levure) : repris tel quel du tableau du manuel p.103, non testé — signalé sans constat",
+    "teste_donc_enseigne": "ok — toutes les notions testées sont dans cours.md (dont 2ⁿ, qui découle de la bipartition toutes les 20 min, illustré dans le résumé)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à programme/1ere-sec/svt.md § 2.4 (manuel p.92-106)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ☣️ Les virus",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "« dont la taille va de quelques angströms (1 A° = 10⁻¹⁰ m) à quelques micromètres » : aucun virus ne mesure quelques angströms (c'est la taille d'un atome). Les plus petits virus mesurent environ 17 à 20 nm, soit ~200 Å ; le tableau du cours lui-même donne 100 à 240 nm (1000 à 2400 Å). Phrase reprise verbatim du manuel p.100, d'où P1 et non P0 ; la notation « A° » est en outre non standard (Å).",
+      "preuve": "1 Å = 10⁻¹⁰ m = 0,1 nm ; « quelques angströms » ≈ 0,3 nm, mille fois moins que le V.I.H. (100 nm) du tableau voisin. Plus petits virus connus (circovirus, parvovirus) : ~17-25 nm = 170-250 Å ; plus grands (virus géants) : ~1 μm.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "dont la taille va de quelques **angströms** (1 A° = 10⁻¹⁰ m) à quelques **micromètres** (1 μm = 10⁻⁶ m).",
+        "apres": "dont la taille va de quelques centaines d'**angströms** (1 Å = 10⁻¹⁰ m) à environ un **micromètre** (1 μm = 10⁻⁶ m)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Nom scientifique mal orthographié dans l'énoncé : « Eschérishia Coli » pour « Escherichia coli » (graphie fautive du manuel, marquée [sic] dans la fiche). Même famille : « Pénicillium notatum » (option d de exercices/01-pratique.json#4) s'écrit « Penicillium notatum », et « Phytophtora » (cours, résumé, chapter.json, explication de quiz.json#4) s'écrit « Phytophthora ». À corriger partout, y compris dans cours.md, resume.md et chapter.json.",
+      "preuve": "Nomenclature binominale : Escherichia coli (Escherich, 1885 ; épithète en minuscule) ; Penicillium notatum (sans accent) ; Phytophthora infestans. La fiche programme note elle-même « Eschérishia Coli (E. Coli) [sic] » et « Phytophtora [sic] ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Placée dans des conditions favorables, Eschérishia Coli s'allonge et se divise en deux. À quel rythme ?",
+          "apres": "Placée dans des conditions favorables, Escherichia coli s'allonge et se divise en deux. À quel rythme ?"
+        },
+        {
+          "champ": "exercices/01-pratique.json#4 options.d.text",
+          "avant": "Du Pénicillium notatum",
+          "apres": "Du Penicillium notatum"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "**Eschérishia Coli** — un bacille",
+          "apres": "**Escherichia coli** — un bacille"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication affirme que la paramécie n'est pas visible à l'œil nu ; or une paramécie (≈ 0,1 à 0,3 mm) est à la limite de la visibilité, perceptible comme un point mobile. La clé (« fondamentalement » : le vrai noyau) reste seule défendable ; il suffirait d'écrire que ce critère de taille n'est pas fondamental plutôt que de le nier."
+    }
+  ],
+  "verdict": "Clés toutes justes (17/17) ; une donnée de taille des virus fausse reprise du manuel et des noms scientifiques mal orthographiés, à corriger."
+}

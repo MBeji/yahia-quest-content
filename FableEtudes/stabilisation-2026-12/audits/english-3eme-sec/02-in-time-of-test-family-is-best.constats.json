@@ -1,0 +1,60 @@
+{
+  "matiere": "english-3eme-sec",
+  "chapitre": "02-in-time-of-test-family-is-best",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour cours.md (silent letters, sons de ou, affixes, structures re-vérifiés) ; résumé : un exemple mal rangé (answer sous « w before r »)",
+    "teste_donc_enseigne": "ok — rôles, If + present + present, want + objet + to, make/let/have, -ful/-less/-ly, im-/un-, lettres muettes (t de whistle, b de doubt, w de wrong), sons de ou, phrases d'interruption/désaccord, idiomes : tout est dans cours.md ; ungrateful n'y figure pas en exemple mais le cours pose que le préfixe s'apprend avec le mot (acceptable en 3ème sec.)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — grammaire, prononciation et fonctions conformes au Module One de la fiche 3eme-sec-math/anglais.md"
+  },
+  "constats": [
+    {
+      "lieu": "resume.md",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le résumé range « answer » sous la règle « w before r » : dans answer, le w muet précède un e, pas un r. Le cours, lui, distingue bien « before r » (write, wrong) et « a few odd words » (answer, sword, two). Exemple faux dans un résumé ; P1 plutôt que P0 parce que la bijection avec le cours lève l'ambiguïté.",
+      "preuve": "answer = a-n-s-w-e-r : la lettre qui suit le w est e. cours.md § Pronunciation : « w | before r, and in a few odd words | write · wrong — answer · sword · two ».",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "**w** before r (write, answer).",
+        "apres": "**w** before r (write, wrong) and in a few odd words (answer, two)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le résumé dit que le mot après want « is an object pronoun », alors que le cours (et l'exemple même du résumé, wants my brother to phone) admet un nom ; seul le pronom, quand c'en est un, doit être au cas objet.",
+      "preuve": "Exemple du résumé : « My grandmother wants my brother to phone her » — my brother n'est pas un pronom.",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "The word after want is an **object pronoun** (me, you, him, her, us, them) and the **to** is compulsory.",
+        "apres": "The word after want is a noun or an **object pronoun** (me, you, him, her, us, them) and the **to** is compulsory."
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication écarte « thoughtfully » parce qu'un adverbe ne peut « describe a person after is », mais la phrase citée ne contient aucun is ; l'argument juste est qu'un adverbe ne qualifie pas une personne.",
+      "preuve": "Énoncé : « Sami noticed that his grandmother was cold and brought her a blanket… » — pas de « is ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "not describe a person after is.",
+        "apres": "not describe a person."
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "La lettre ne dit rien du sexe de l'auteur (« I am seventeen »), mais les quatre options et l'explication disent « Her father ». Sans effet sur la réponse.",
+      "preuve": "Texte de la lettre : aucun indice de genre."
+    }
+  ],
+  "verdict": "Chapitre juste : 23/23 clés confirmées à l'aveugle, explications exactes ; un exemple mal rangé dans le résumé (P1) et deux retouches de formulation."
+}

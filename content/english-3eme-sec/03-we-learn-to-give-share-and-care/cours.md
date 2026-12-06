@@ -43,7 +43,7 @@ English names the doer by hanging a suffix on the act. Three suffixes do nearly 
 Two regularities make the choice less blind than it looks:
 
 1. a noun ending in **-ism** almost always gives its person in **-ist**: *activism → activist*, *altruism → altruist*, *egoism → egoist*;
-2. a **verb** usually gives its person in **-er**, and a small closed group takes **-or** instead: *donate → donor*, *act → actor*, *visit → visitor*.
+2. a **verb** usually gives its person in **-er**, but many verbs of Latin origin — especially those in **-ate** — take **-or** instead: *donate → donor*, *act → actor*, *visit → visitor*, *educate → educator*.
 
 > ⚠️ Three traps. "donator" ✗ → *donor* (the verb loses its ending before **-or**). "philanthroper" ✗ → *philanthropist*. And **volunteer** is its own person-word — there is no "volunteerer" ✗: the same form is the verb (*to volunteer*) and the person. Facing the giver stands the **beneficiary**: the one who receives.
 

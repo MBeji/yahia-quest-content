@@ -65,7 +65,7 @@ Les coques, elles, se classent sur un critère qui n'est pas leur forme individu
 | **Streptocoque** (une chaîne)  | abcès ; broncho-pneumonie ; angine, dont la complication en l'absence de traitement est le rhumatisme articulaire aigu et l'atteinte cardiaque |
 | **Staphylocoque** (une grappe) | abondants partout — peau, nez, gorge, intestin ; infectent l'organisme à la faveur d'une plaie → furoncle ou abcès                             |
 
-**La multiplication.** Placée dans des conditions favorables, **Eschérishia Coli** — un bacille qui vit normalement dans l'intestin de l'homme et fait partie de la **flore intestinale** — s'allonge et se divise en deux : c'est la **bipartition**. **Deux bactéries se forment à partir d'une bactérie initiale toutes les 20 minutes.** Les bactéries ont donc une grande capacité de multiplication dès que le milieu est favorable.
+**La multiplication.** Placée dans des conditions favorables, **Escherichia coli** — un bacille qui vit normalement dans l'intestin de l'homme et fait partie de la **flore intestinale** — s'allonge et se divise en deux : c'est la **bipartition**. **Deux bactéries se forment à partir d'une bactérie initiale toutes les 20 minutes.** Les bactéries ont donc une grande capacité de multiplication dès que le milieu est favorable.
 
 **Et les utiles ?** Les **bactéries du sol** décomposent la matière organique des cadavres et des déchets animaux et végétaux, et les transforment en **sels minéraux** et en dioxyde de carbone : c'est la **minéralisation**, qui restitue au sol les sels minéraux puisés par les plantes. Tu reconnais la fertilisation organique du chapitre 1 — voici les ouvriers.
 
@@ -76,19 +76,19 @@ Les **champignons** sont des organismes **eucaryotes** apparentés aux végétau
 | Catégorie                     | Exemples et signes                                                                                                                                  |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Unicellulaires**            | la **levure de bière** : cellules sphériques ou ovoïdes de **6 à 10 μm**, qui se multiplient par **bourgeonnement** ; elle sert à fabriquer le pain |
-| **Filamenteux** (moisissures) | la **moisissure de pain** (**mycélium** + **sporanges**, ces boîtes à spores) ; le **Pénicille** ; le **trichophyton** ; le **Phytophtora**         |
+| **Filamenteux** (moisissures) | la **moisissure de pain** (**mycélium** + **sporanges**, ces boîtes à spores) ; le **Pénicille** ; le **trichophyton** ; le **Phytophthora**         |
 
 _Exemple détaillé_ : dilue 1 gramme de levure du commerce dans 10 ml d'une solution de saccharose à 10 % à 37 °C, laisse reposer quelques heures, observe à × 1500 : tu vois des cellules **en bourgeonnement**. Autre exemple : place un morceau de pain humide dans un cristallisoir couvert, à 25 à 30 °C ; au bout de **deux jours**, le pain se recouvre d'un **duvet blanc** — la moisissure, observable à × 400.
 
 Trois champignons à connaître par leur effet :
 
-- **Pénicillium notatum** — une moisissure **verte** à partir de laquelle est fabriquée la **pénicilline**, un **antibiotique**. Utile.
+- **Penicillium notatum** — une moisissure **verte** à partir de laquelle est fabriquée la **pénicilline**, un **antibiotique**. Utile.
 - **Le trichophyton** — un champignon filamenteux qui infecte la **peau** et les **cheveux** ; il est l'agent de la **teigne**, caractérisée par une chute des cheveux. **Parasite.**
-- **Le Phytophtora** — un champignon filamenteux, agent du **mildiou**, maladie qui attaque la tomate, la pomme de terre et la vigne. **Parasite.**
+- **Le Phytophthora** — un champignon filamenteux, agent du **mildiou**, maladie qui attaque la tomate, la pomme de terre et la vigne. **Parasite.**
 
 ## ☣️ Les virus
 
-Un **virus** est une **particule organisée incapable de se développer en dehors d'une cellule vivante**. C'est une particule **très petite**, observable seulement au **microscope électronique**, dont la taille va de quelques **angströms** (1 A° = 10⁻¹⁰ m) à quelques **micromètres** (1 μm = 10⁻⁶ m).
+Un **virus** est une **particule organisée incapable de se développer en dehors d'une cellule vivante**. C'est une particule **très petite**, observable seulement au **microscope électronique**, dont la taille va de quelques centaines d'**angströms** (1 Å = 10⁻¹⁰ m) à environ un **micromètre** (1 μm = 10⁻⁶ m).
 
 ::: figure Une capsule, du matériel génétique, et rien d'autre : ni cytoplasme, ni membrane cytoplasmique, ni noyau — le virus n'a pas l'organisation d'une cellule
 <svg viewBox="0 0 340 200">
@@ -161,6 +161,6 @@ _Exemple détaillé_ : un oculaire × 15 et un objectif × 40 donnent un grossis
 
 $$ taille réelle = taille mesurée ÷ grossissement $$
 
-- **Le microscope électronique** prend le relais quand l'objet est trop petit pour le microscope optique : c'est lui qui révèle la structure de E. Coli (au MEB, × 27 000) et celle des virus. Repère utile : **1 μm = 1 millième de mm**.
+- **Le microscope électronique** prend le relais quand l'objet est trop petit pour le microscope optique : c'est lui qui révèle la structure de E. coli (au MEB, × 27 000) et celle des virus. Repère utile : **1 μm = 1 millième de mm**.
 
 > 🏆 Quatrième quête franchie, héros : tu sais nommer les quatre groupes, reconnaître un procaryote, distinguer un virus d'une cellule et calculer un grossissement. Tu tiens la carte. Reste à savoir ce que ces microbes font vraiment à un organisme — c'est le prochain chapitre.

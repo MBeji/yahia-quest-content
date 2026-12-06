@@ -95,7 +95,7 @@ Selon le temps de la subordonnée en « si », on obtient deux valeurs :
 - **l'irréel du présent** — si + **imparfait** → **conditionnel présent** : _Si je parlais l'italien, je lirais ce roman dans le texte._ (je ne parle pas l'italien, je ne le lis pas dans le texte)
 - **l'irréel du passé** — si + **plus-que-parfait** → **conditionnel passé** : _Si la pluie était tombée en mars, la récolte aurait été meilleure._ (il n'a pas plu en mars, la récolte a été mauvaise)
 
-L'exemple même du manuel combine les deux : _S'il **n'était pas mort** en 1978, il **aurait connu** P. Kaas_ — « n'était pas mort » suppose un état qui **durerait encore**, « aurait connu » place la conséquence **dans le passé**. Les deux temps peuvent ainsi se croiser quand le fait supposé et sa conséquence n'appartiennent pas au même moment.
+L'exemple même du manuel est un **irréel du passé** : _S'il **n'était pas mort** en 1978, il **aurait connu** P. Kaas_ — « n'était pas mort » est le **plus-que-parfait** de _mourir_ (l'auxiliaire _être_ à l'imparfait, suivi du participe passé), « aurait connu » le **conditionnel passé**. Ne prends pas ce plus-que-parfait pour un imparfait : seul l'auxiliaire est à l'imparfait, et la date « en 1978 » situe bien le fait supposé dans le passé.
 
 ## ↩️ De l'hypothèse au fait réel
 

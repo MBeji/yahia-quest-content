@@ -1,0 +1,66 @@
+{
+  "matiere": "svt-1ere-sec",
+  "chapitre": "03-multiplication-vegetative",
+  "questions_auditees": 17,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/01-pratique.json#4 : j'avais répondu 40 000 de mémoire ; le manuel (fiche § 2.3, p.81 : « en un an on obtient 400000 oliviers ») et le cours donnent 400 000 — la clé d est juste."
+  ],
+  "cours": {
+    "exactitude": "ok — exemples re-dérivés (rapport 1 à 8 : ~6 mois contre 48 mois ; 25 500 / 9 ≈ 2833 ; répartition racines/fruits ; protocole olivier ; figures bouture/marcotte et greffe en fente conformes)",
+    "teste_donc_enseigne": "ok — toutes les notions testées sont dans cours.md (le chiffre 200 000 à 400 000 rosiers n'est que dans resume.md, mais ex03#3 le donne dans l'énoncé et teste la fragmentation répétée, enseignée)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à programme/1ere-sec/svt.md § 2.3"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme « Les deux techniques emploient bien des tiges aériennes, et non des racines ». C'est faux pour le bouturage, qui part aussi d'un tubercule (tige souterraine), d'un éclat de souche, voire d'une feuille ou d'un rhizome — ce que dit l'explication de quiz.json#1 (« feuille, tige, rhizome ») et le cours (pomme de terre, souchet). Affirmation incidente, la clé n'est pas touchée : P1 plutôt que P0.",
+      "preuve": "cours.md § Le bouturage : « Le tubercule est une portion de tige souterraine… Planté, il fournit un plant complet » ; « Le bouturage par éclat de souche : la protubérance de la base du tronc… ». Le bouturage n'emploie donc pas que des tiges aériennes.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Les deux techniques emploient bien des tiges aériennes, et non des racines.",
+        "apres": "Le marcottage emploie une tige aérienne, et non des racines ; le bouturage, lui, part de divers organes végétatifs — rameau, tubercule, éclat de souche."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« porte greffe » s'écrit avec un trait d'union : « porte-greffe » (n. m., pl. porte-greffes). La graphie sans trait d'union reprend une coquille du manuel et court dans tout le chapitre : options de quiz.json#3, exercices/01-pratique.json#3 (option a), énoncé et option-justifications de exercices/03-revision.json#2, explications, cours.md, resume.md, chapter.json (description). À remplacer partout « porte greffe » → « porte-greffe ». Doute : l'usage est celui du manuel ; si l'on tient à la fidélité graphique au manuel, ramener à P2.",
+      "preuve": "Dictionnaires de référence (Larousse, Robert, TLFi) : « porte-greffe ».",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "Les racines viennent du porte greffe, les fruits viennent du greffon",
+          "apres": "Les racines viennent du porte-greffe, les fruits viennent du greffon"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "Les racines viennent du greffon, les fruits viennent du porte greffe",
+          "apres": "Les racines viennent du greffon, les fruits viennent du porte-greffe"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "Les racines et les fruits viennent tous deux du porte greffe",
+          "apres": "Les racines et les fruits viennent tous deux du porte-greffe"
+        },
+        {
+          "champ": "exercices/01-pratique.json#3 options.a.text",
+          "avant": "Le porte greffe",
+          "apres": "Le porte-greffe"
+        },
+        {
+          "champ": "exercices/03-revision.json#2 prompt",
+          "avant": "On greffe en écusson un greffon d'abricotier sur un porte greffe d'amandier franc.",
+          "apres": "On greffe en écusson un greffon d'abricotier sur un porte-greffe d'amandier franc."
+        }
+      ],
+      "suite": "corrigé (remplacement dans tout le chapitre)"
+    }
+  ],
+  "verdict": "Clés toutes justes (17/17, mon seul désaccord était une erreur de mémoire) ; une explication incidente inexacte et la graphie « porte greffe » à corriger."
+}
