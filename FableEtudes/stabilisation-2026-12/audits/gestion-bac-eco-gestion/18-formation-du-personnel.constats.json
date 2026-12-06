@@ -1,0 +1,59 @@
+{
+  "matiere": "gestion-bac-eco-gestion",
+  "chapitre": "18-formation-du-personnel",
+  "questions_auditees": 33,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — plan Hannibal (840 + 330 + 60 = 1 230 ; ristournes 630 + 165 + 15 = 810 ; coût réel 420 ; piège 922,50), verifie 1 030 / 520 / 600-672-72 / 230, Boutique Lila (1 260 ; 1 944 ; 684), apprentie (27 × 25 + 120 = 795), deux apprentis (1 368) re-dérivés : justes",
+    "teste_donc_enseigne": "ok — rôle et trois savoirs, initiale/continue, interne/externe/alternance, éléments du coût, coût global par niveau, heures/jour hors calcul, ristourne par niveau et coût réel, unités de facturation (personne, groupe, groupe pour toute la durée), critères autres que le coût, coût d'un apprenti (jours, mois, années, primes) : tout est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à la section III du ch. 5 (p. 213-219) : définitions verbatim respectées, méthode du corrigé p. 216 (coût global − ristourne), coût d'accueil d'un apprenti issu des activités 2 et 4"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Ordre attendu a → b → c → d. Après a (coût de chaque niveau), les étapes b (additionner les niveaux : coût global) et c (ristourne de chaque niveau) sont indépendantes : chacune n'a besoin que des coûts par niveau. L'ordre a → c → b → d est donc tout aussi juste et serait compté faux.",
+      "preuve": "Dépendances : b exige a ; c exige a (coût du niveau × taux) ; d exige b (coût global) et c (ristourne totale). Deux ordres linéaires respectent ces contraintes : a,b,c,d et a,c,b,d. Le cours lui-même (§ La ristourne et le coût réel, verifie) calcule les ristournes avant le coût global.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "Additionner les niveaux pour obtenir le coût global",
+          "apres": "Additionner les ristournes des niveaux pour obtenir la ristourne totale"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "Retrancher la ristourne totale du coût global",
+          "apres": "Retrancher la ristourne totale du coût global (somme des coûts des niveaux)"
+        },
+        {
+          "champ": "answerKey.order",
+          "avant": "[\"a\", \"b\", \"c\", \"d\"]",
+          "apres": "[\"a\", \"c\", \"b\", \"d\"]"
+        },
+        {
+          "champ": "explanation",
+          "avant": "On chiffre d'abord chaque niveau, puis le coût global ; la ristourne se calcule ensuite niveau par niveau, et le coût réel est obtenu en dernier, en retranchant la ristourne totale du coût global.",
+          "apres": "On chiffre d'abord chaque niveau ; la ristourne se calcule ensuite niveau par niveau, avec son taux, puis on additionne ces ristournes. Le coût réel est obtenu en dernier, en retranchant la ristourne totale du coût global."
+        }
+      ],
+      "arbitrage": "constat confirmé par la session (b et c indépendantes)",
+      "suite": "corrigé autrement : clé inchangée (a, b, c, d) ; les libellés des étapes sont réécrits pour que l'ordre soit forcé (coût par niveau → ristourne par niveau → somme des ristournes → coût global moins ristourne totale)"
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'ordre a (repérer l'unité de facturation) → b (compter groupes ou personnes) est le bon, mais le lien qui l'impose (on ne sait quoi compter qu'une fois l'unité connue) reste implicite dans l'option b ; un élève peut croire les deux étapes interchangeables.",
+      "preuve": "Selon l'unité (par personne ou par groupe), on compte les personnes ou les groupes : b dépend de a, mais la formulation ne le dit pas.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "Compter les groupes ou les personnes concernés",
+        "apres": "Compter, selon cette unité, les groupes ou les personnes concernés"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 33/33 clés confirmées, cours exact et fidèle à la fiche ; une question d'ordonnancement à deux ordres valides à reprendre."
+}

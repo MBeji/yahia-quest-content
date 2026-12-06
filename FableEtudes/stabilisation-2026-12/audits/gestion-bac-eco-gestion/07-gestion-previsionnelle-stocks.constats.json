@@ -1,0 +1,48 @@
+{
+  "matiere": "gestion-bac-eco-gestion",
+  "chapitre": "07-gestion-previsionnelle-stocks",
+  "questions_auditees": 31,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tableau N = 1 à 7 (514,29 ; 1 214,29), Wilson √36 = 6, verifie 1 740 / 1 350 / 10 commandes / 600 unités / 1 500 D, pièges (30 cartouches, √1,8 ≈ 1,3, 6 000 cartouches) et dérivée f'(N) = p − C·i/(2N²) re-dérivés : justes",
+    "teste_donc_enseigne": "ok — niveaux de stock, état du stock, passation/possession, stock moyen C/(2N), Wilson, sensibilités de N* à p et i, lot économique, intervalle 12/N, coût minimal = 2 × passation, surcoût hors optimum : tout est enseigné",
+    "clarte_pour_l_age": "ok — seule réserve : la section « résolution graphique » décrit le graphique en mots, sans figure (voir constat forme)",
+    "fidelite_fiche": "ok — conforme à la section III (p. 69-77) ; le calcul chiffré du stock minimum (consommation journalière × délai), noté « exclu » par la fiche faute d'exemple numérique au manuel, découle directement de la définition officielle : extension légère, sans contradiction, non relevée"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Ordre attendu a → b → c → d. L'étape d (vérifier qu'à N* passation = possession) ne dépend que de N*, pas du lot q* : elle peut se faire juste après b. L'ordre a → b → d → c est donc défendable et serait compté faux ; l'explication (« la vérification vient en dernier, car elle utilise le résultat ») justifie seulement d après b, non après c.",
+      "preuve": "Dépendances : b exige a (C) ; c exige b (N*) ; d exige b (N*) et C, mais aucune donnée de c. Deux ordres linéaires respectent ces dépendances : a,b,c,d et a,b,d,c.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "Vérifier qu'à N* le coût de passation égale le coût de possession",
+          "apres": "Vérifier que N* lots de q* unités redonnent la consommation annuelle Q"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La formule de Wilson demande C : on le calcule d'abord. N* en découle, puis le lot q* = Q ÷ N* qui en dépend. La vérification vient en dernier, car elle utilise le résultat : à N*, passation et possession doivent être égales.",
+          "apres": "La formule de Wilson demande C : on le calcule d'abord. N* en découle, puis le lot q* = Q ÷ N* qui en dépend. La vérification vient en dernier, car elle utilise le lot : N* × q* doit redonner la quantité annuelle Q."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📈 La résolution graphique : lire N* sur un graphique",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La section annonce « un graphique le montre » mais n'en porte aucun : les trois courbes (droite de passation, hyperbole de possession, U du total) et leur intersection sont décrites en mots seulement ; le résumé non plus n'est pas illustré. Le manuel (p. 74-75) enseigne précisément cette lecture sur graphique.",
+      "preuve": "grep « <svg » sur cours.md et resume.md : 0 occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(aucune figure dans la section)",
+        "apres": "Ajouter un ::: figure avec les courbes de Mabrouk Bureautique (passation 100N, possession 3 600/N, total) se coupant en N = 6, ordonnée 600 D, total minimal 1 200 D"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 31/31 clés confirmées, cours exact et fidèle à la fiche ; une question d'ordonnancement à rendre univoque et une figure manquante dans la section graphique."
+}
