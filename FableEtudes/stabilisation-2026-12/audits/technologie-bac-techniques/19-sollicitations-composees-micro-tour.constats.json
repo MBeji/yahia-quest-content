@@ -1,0 +1,32 @@
+{
+  "matiere": "technologie-bac-techniques",
+  "chapitre": "19-sollicitations-composees-micro-tour",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaîne de puissance (506 W, 375 tr/min, 39,27 rad/s, 12,885 N·m, 1 432 N, contrôle 537 N), statique (RB = −2 774,5 N, RA = +1 879,5 N, contrôle en B), Mf par tronçons (−21,48 / +85,92 N·m, zéro à 56 mm), Mfi = 86,88 N·m, d = 20,7 mm, section creuse D = 24,7 / d = 19,7 mm et 51 % de matière, tous les pièges (6,44 ; 14,0 ; 716 ; 5 549 ; 166 470 ; 44,6 ; 26,1 ; 29,1 mm) et tous les « vérifie » re-calculés par script ; figures (modèle de poutre, diagrammes Mt/Mf à échelle commune, sections) re-dérivées sur leurs coordonnées : exactes",
+    "teste_donc_enseigne": "ok — formule générale de Mfi pour λ ≠ 0,5 (defi#2), inversion Mf = √(Mfi² − Mt²), effet de k sur 1 − k⁴, proportionnalité d³ ∝ Mfi, rapport de matière creuse/pleine : tous enseignés",
+    "clarte_pour_l_age": "ok — adapté au Bac technique",
+    "fidelite_fiche": "sans fiche"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § épigraphe",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'épigraphe dit que l'arbre « n'est pas seulement tiré, il est aussi tordu », puis parle de « pliage » : « tiré » évoque la traction, que le chapitre exclut explicitement (effort axial négligé, distracteur « traction-flexion » de quiz.json#5). Le mot attendu est « plié » / « fléchi ».",
+      "preuve": "Le chapitre établit en B une flexion-torsion sans effort normal ; la phrase suivante de l'épigraphe parle elle-même du « pliage et la torsion ».",
+      "correction": {"champ": "cours.md", "avant": "n'est pas seulement tiré, il est aussi tordu.", "apres": "n'est pas seulement plié, il est aussi tordu."}
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Valeur intermédiaire légèrement fausse dans l'explication : π × 22³ × 100 / 32 = 104 531,6 N·mm, non 104 536. Sans effet sur la réponse (1 723 N).",
+      "preuve": "22³ = 10 648 ; π × 10 648 × 100 / 32 = 104 531,6 ; 104 531,6 / 60,67 = 1 722,9 → 1 723.",
+      "correction": {"champ": "explanation", "avant": "Mfi = π × 22³ × 100 / 32 ≈ 104 536 N·mm, donc FT ≈ 104 536 / 60,67 ≈ 1723 N", "apres": "Mfi = π × 22³ × 100 / 32 ≈ 104 532 N·mm, donc FT ≈ 104 532 / 60,67 ≈ 1723 N"}
+    }
+  ],
+  "verdict": "29/29 clés confirmées par re-calcul, explications justes, cours exact et figures vraies : seulement une épigraphe imprécise (« tiré ») et une valeur intermédiaire arrondie de travers."
+}
