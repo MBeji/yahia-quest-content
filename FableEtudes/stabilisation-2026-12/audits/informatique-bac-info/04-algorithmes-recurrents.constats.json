@@ -1,0 +1,24 @@
+{
+  "matiere": "informatique-bac-info", "chapitre": "04-algorithmes-recurrents", "questions_auditees": 29,
+  "desaccords": 0, "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — re-dérivés : cumul 2×2 (10), passage U1→U2 de Thue_Morse, lignes 5 et 6 du triangle, Val_Triangle (3,5) = 6 et 5 appels pour (2,4), Fibo_It1 (6) = 8, λ² = λ + 1, rang d'arrêt 12 du Bac 2004 (écarts 0,000204 puis 0,000078), V(13) = 1,6180, Racine (2) et le piège sans valeur absolue (1,4166667), logistique 0,64 / 0,9216, débordement 46368 → −19168, rang 23 = 28657, lignes 19-20 (48620, 92378) : tout est juste",
+    "teste_donc_enseigne": "ok — ordre (y compris triangle d'ordre 2, comme le manuel), Thue-Morse et pas de 2, Remplir_Mat, Val_Triangle (cas d'arrêt, non-terminaison hors triangle), trois Fibonacci, nombre d'or et critère d'arrêt, Héron, logistique, types entiers : tout est enseigné ; seuls le comptage d'appels (boss#5) et la somme 2ⁿ⁻¹ d'une ligne (défi#3) sont des extensions calculables à partir du cours",
+    "clarte_pour_l_age": "ok — niveau Bac, traces pas à pas",
+    "fidelite_fiche": "ok — notions 1 à 8 de la fiche ch.4 ; rien d'exclu (pas de Newton ni de balayage)"
+  },
+  "constats": [
+    {"lieu": "exercices/03-revision.json#4", "gravite": "P2", "categorie": "formulation",
+     "constat": "L'état décrit (Ch = '0110' avec j = 3 pendant une passe) ne peut pas survenir dans Thue_Morse : à j = 3, Ch[1..2] vaut déjà le premier caractère suivi de son complément inséré, donc le terme d'origine serait '010', qui n'est pas un terme de la suite. La clé (j = 5) reste juste et univoque, mais la trace proposée est fictive.",
+     "preuve": "Passe partant de U2 = '0110' : j = 1, Ch[1] = '0', Insert('1', Ch, 2) → '01110' ; j = 3, Ch[3] = '1', Insert('0', Ch, 4) → '011010' ; j = 5 lit le '1' d'origine. Avec Ch = '0110' à j = 3, le terme d'origine serait Ch[1] + Ch[3..4] = '0' + '10' = '010' (aucun Un ne vaut '010').",
+     "correction": [
+       {"champ": "prompt",
+        "avant": "Pendant une passe de Thue_Morse, Ch vaut '0110' et j = 3. Après le traitement de Ch[3], la chaîne vaut '01100'. Quelle valeur de j permet de lire le caractère suivant du terme d'origine ?",
+        "apres": "Pendant la passe de Thue_Morse qui part de '0110', Ch vaut '01110' et j = 3. Après le traitement de Ch[3], la chaîne vaut '011010'. Quelle valeur de j permet de lire le caractère suivant du terme d'origine ?"},
+       {"champ": "explanation",
+        "avant": "On vient d'insérer un caractère en position 4 : le caractère d'origine suivant, le dernier '0', est maintenant en position 5, soit j + 2 ✓. Avec j = 3, on relit le même caractère et la boucle ne progresse pas. Avec j = 4, on lit le caractère qu'on vient d'insérer : on lui ajouterait un caractère de plus, et la chaîne obtenue serait fausse. Avec j = 6, on dépasse la longueur 5 : le dernier caractère d'origine ne serait pas traité.",
+        "apres": "On vient d'insérer un caractère en position 4 : le caractère d'origine suivant, le second '1' de '0110', est maintenant en position 5, soit j + 2 ✓. Avec j = 3, on relit le même caractère et la boucle ne progresse pas. Avec j = 4, on lit le caractère qu'on vient d'insérer : on lui ajouterait un caractère de plus, et la chaîne obtenue serait fausse. Avec j = 6, on saute le '1' d'origine en position 5 : il ne serait jamais traité."}
+     ]}
+  ],
+  "verdict": "Chapitre juste : 29 clés confirmées à l'aveugle (dont 4 numériques recalculées par script), cours exact et fidèle à la fiche ; un seul P2 (trace Thue-Morse fictive en révision#4)."
+}
