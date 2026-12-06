@@ -40,6 +40,10 @@ on:
         description: "Drill pour une cible test (une sauvegarde prod est toujours restaurée)"
         type: boolean
         default: true
+      comme_planifie:
+        description: "Se comporter comme un créneau planifié (saut sous 20 h) — prouve le saut sans attendre le planificateur"
+        type: boolean
+        default: false
       max_age_hours:
         description: "Âge maximal toléré (h). Autre valeur que 26 = exercice : issue [EXERCICE]"
         type: string
@@ -73,7 +77,7 @@ jobs:
       - id: d
         run: |
           set -euo pipefail
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.comme_planifie }}" != "true" ]; then
             if [ "${{ github.event.inputs.target }}" = "aucune" ]; then
               echo "run=false" >> "$GITHUB_OUTPUT"; echo "Garde seule : pas de dump."
             else
