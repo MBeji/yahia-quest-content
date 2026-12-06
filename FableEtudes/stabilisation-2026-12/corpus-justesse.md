@@ -71,6 +71,9 @@ issue `content-drift`.
   `champ` nomme un autre fichier d'exercices s'appliquent à la main.
 - *Automerge et hook d'arrêt* : chaque push de preuves relance la CI ; la PR ne se merge que dans une fenêtre
   sans écriture d'auditeur (~3 min). Sortir la PR du brouillon entre deux vagues, pas pendant.
+- *Slugs de publication ≠ dossiers* : `french-bac` et `philosophie-bac` sont des sources à `compileTo` ; passer le
+  nom du dossier à `apply-content.yml` l'arrête à « Établir le plan » (« Sujet inconnu », rien d'écrit). Les slugs
+  à passer sont ceux de l'issue `content-drift` (`french-bac-math`, `philosophie-bac-info`…), qui les liste.
 - *Pas de fiche programme* pour les maths de 7ᵉ et de 8ᵉ : la fidélité au programme n'y est pas jugée.
 - *`couverture.py`* classe par nom de fichier et par mention : les classes A/B/C/D du § 2 ont été
   relues à la main (listes en tête de `outils/echantillon.py`).
