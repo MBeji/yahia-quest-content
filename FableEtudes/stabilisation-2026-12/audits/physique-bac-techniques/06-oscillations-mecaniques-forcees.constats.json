@@ -1,0 +1,59 @@
+{
+  "matiere": "physique-bac-techniques",
+  "chapitre": "06-oscillations-mecaniques-forcees",
+  "questions_auditees": 34,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une phrase fausse (cours.md § Le régime forcé, propriété : amplitude « la plus grande » à N = N₀, voir constat P0). Tout le reste est re-dérivé par script et juste : enregistrement (T = 0,667 s, φ_x = 5π/6, crête à 0,556 s sur la figure), forces à un instant (T = +0,065 N, f = −0,049 N, a = +0,16 m/s², contrôle 0,038 N), Fresnel (X_m = 1,81 cm, φ = −0,78 rad, Δt = 0,12 s ; piège φ = −2,13 rad ; vérifie X_m = 1,15 cm, φ = −0,22 rad), résonance (tableau 1,17…0,66 cm, N_r = 1,252 Hz, X_m = 3,26 cm contre 3,22 cm à N₀ ; vérifie h₀ = 4,47 kg/s, N_r = 1,90 Hz), amortissement (h₀ = 1,14 kg/s ; 1,278 Hz et 8,1 cm ; 1,153 Hz et 1,70 cm ; 0,71 cm et 0,23 cm ; vérifie 1,13 Hz et absence à 3,0 kg/s), analogie (N_r = 0,91 Hz pour h = 0,80 ; Δφ = +1,02 rad ; RLC 50,3 Hz et 50,1 Hz), puissance (8,45 mW ; 2,32 mW ; piège 3,8 mW ; 0,12 W), vitesse critique (0,835 s ; 7,2 m/s = 26 km/h ; 4,2 Hz), machine à laver (4,50 Hz = 270 tr/min).",
+    "teste_donc_enseigne": "ok — chaque notion testée (T = −k(x − x_B), F_m = k·X_Bm, intervalles de φ, quadrants de la tangente, N_r et h₀, limites basse et haute fréquence, résonance de vitesse et V_m = F_m/h, résonance de charge par analogie, P = ½hV_m² et P₀ = F_m²/2h, vitesse critique, excitateur/résonateur dont marées et machine à laver) est enseignée.",
+    "clarte_pour_l_age": "ok — niveau Bac, sections au patron complet.",
+    "fidelite_fiche": "ok — conforme au § 2.6 de la fiche bac-techniques (RFD, Fresnel mécanique, N_r par dérivée, h₀, analogie limitée à Z, V_m, résonance de charge admise ; la formule de cos φ est donnée juste, alors que la fiche signale celle du manuel comme fautive)."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🎛️ Le régime forcé : excitateur et résonateur",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La propriété affirme que N = N₀ est « la situation où l'amplitude devient la plus grande ». Pour h > 0, l'amplitude de l'élongation X_m est maximale à N_r < N₀, pas à N₀. Le cours le dit lui-même aux notions 4 et 5, auxquelles cette phrase renvoie. La phrase enseigne exactement le distracteur que le chapitre pénalise : quiz.json#9 (options « L'amplitude X_m est maximale » à N = N₀) et exercices/02-boss.json#1 (option c « X_m est maximale lorsque N = N₀ », clé : fausse).",
+      "preuve": "X_m = F_m/√D avec D = h²ω² + (k − mω²)². dD/dω = 2h²ω − 4mω(k − mω²) s'annule pour ω_r² = ω₀² − h²/(2m²) < ω₀² dès que h > 0. Valeurs du cours (m = 0,100 kg ; k = 6,5 N/m ; h = 0,25 kg/s ; F_m = 0,065 N) recalculées : X_m(N_r = 1,252 Hz) = 3,264 cm > X_m(N₀ = 1,283 Hz) = F_m/(h·ω₀) = 3,225 cm. L'amplitude n'est donc pas la plus grande à N₀ ; seule V_m l'est.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Cas limite : si N est égale à N₀, les oscillations restent forcées ; c'est même la situation où l'amplitude devient la plus grande (notions 4 et 5).",
+        "apres": "Cas limite : si N est égale à N₀, les oscillations restent forcées ; c'est même au voisinage de N₀ que l'amplitude devient la plus grande, son maximum étant atteint à une fréquence N_r légèrement inférieure (notions 4 et 5)."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧭 L'amplitude et la phase, par la construction de Fresnel",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« en retard sur la force, de −π/2 exactement » cumule deux négations : un retard de −π/2 se lirait comme une avance. On dit que le retard vaut π/2, c'est-à-dire φ = −π/2. La même tournure revient dans resume.md, puce « Amplitude et phase (Fresnel) » : « x est en retard sur F, de −π/2 exactement pour ω = ω₀ ».",
+      "preuve": "φ = φ_x − φ_F = −π/2 à ω₀, donc le retard de x sur F vaut +π/2.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "X_m = F_m / √(h²ω² + (k − mω²)²), avec φ < 0 : l'élongation est toujours en retard sur la force, de −π/2 exactement pour ω = ω₀.",
+          "apres": "X_m = F_m / √(h²ω² + (k − mω²)²), avec φ < 0 : l'élongation est toujours en retard sur la force, de π/2 exactement (φ = −π/2) pour ω = ω₀."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "x est en retard sur F, de −π/2 exactement pour ω = ω₀.",
+          "apres": "x est en retard sur F, de π/2 exactement (φ = −π/2) pour ω = ω₀."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« vibre le plus fort » désigne le maximum d'élongation, atteint à N_r < N₀. L'explication assimile cette fréquence à N₀, ce qui n'est légitime que si l'amortissement est faible ; l'énoncé ne le dit pas. Même hypothèse implicite dans exercices/02-boss.json#6 (« traverse la résonance » calculée à N₀). La clé reste la seule réponse attendue au niveau Bac, mais une précision lève le doute.",
+      "preuve": "N_r = √(N₀² − h²/(8π²m²)) : sans h, k = m(2πN)² n'est exact que si N_r ≈ N₀, c'est-à-dire pour h ≪ h₀.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Une machine-outil de 18 kg, posée sur des plots élastiques, vibre le plus fort lorsque son moteur tourne à 300 tr/min. Calculer la raideur équivalente des plots, en kN/m.",
+        "apres": "Une machine-outil de 18 kg, posée sur des plots élastiques peu amortis, vibre le plus fort lorsque son moteur tourne à 300 tr/min. Calculer la raideur équivalente des plots, en kN/m."
+      }
+    }
+  ],
+  "verdict": "34 clés confirmées à l'aveugle et explications exactes ; une phrase du cours (§ 1, cas limite) est fausse et contredit les clés du chapitre (P0) ; deux formulations à préciser (P2)."
+}
