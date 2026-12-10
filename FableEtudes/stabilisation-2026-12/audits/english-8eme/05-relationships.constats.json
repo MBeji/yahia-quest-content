@@ -1,0 +1,89 @@
+{
+ "matiere": "english-8eme",
+ "chapitre": "05-relationships",
+ "questions_auditees": 41,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok sauf une règle fausse/confuse (§ Expressing your opinion : « don't answer a question with them ») — voir constat P1 ; tableaux should/must et -ly re-dérivés justes (quick→quickly, happy→happily, gentle→gently, good→well, fast→fast, hard→hard).",
+  "teste_donc_enseigne": "ok pour l'essentiel ; « I think so » (distracteur de 02-boss#3, expliqué comme « only reacts to someone else's idea ») n'est pas enseigné — couvert par la correction proposée du § opinion.",
+  "clarte_pour_l_age": "ok (phrases courtes, contextes familiers) ; le cours ne suit pas le patron de notion (aucun exemple résolu typé ni ::: verifie) — hors de l'axe justesse, non compté.",
+  "fidelite_fiche": "écart : la fiche (programme/8eme-base/anglais.md, Module 5) cible pronoms réfléchis, pronoms possessifs, whose, modal could, description de personnes et structure du récit — tous absents du chapitre ; les adverbes de manière (-ly), testés dans ~14 questions, ne figurent pas dans la fiche (voir constat P1)."
+ },
+ "constats": [
+  {
+   "lieu": "exercices/01-pratique.json#6",
+   "gravite": "P1",
+   "categorie": "distracteur-juste",
+   "constat": "Le distracteur « happier » est grammatical : « I feel happier when my team wins the match. » est une phrase anglaise correcte (adjectif comparatif après feel). L'explication affirme à tort qu'un comparatif « cannot follow feel ».",
+   "preuve": "feel est un verbe d'état suivi d'un adjectif ; un adjectif au comparatif reste un adjectif (« I feel better », « I feel happier when… » sont idiomatiques). Rien dans l'énoncé n'exclut le comparatif. Ajouter « very » l'exclut (« very happier » est agrammatical) sans toucher aux options.",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "Complete with a feeling: \"I feel ___ when my team wins the match.\"",
+     "apres": "Complete with a feeling: \"I feel very ___ when my team wins the match.\""
+    },
+    {
+     "champ": "explanation",
+     "avant": "After \"feel\" we use an adjective: I feel happy. \"Happily\" is an adverb, \"happiness\" is a noun, and \"happier\" is a comparative — none of them can follow \"feel\" here.",
+     "apres": "After \"feel\" we use an adjective: I feel very happy. \"Happily\" is an adverb and \"happiness\" is a noun, so neither can follow \"feel\"; \"happier\" is a comparative, which cannot follow \"very\"."
+    }
+   ]
+  },
+  {
+   "lieu": "cours.md § 🔮 Expressing your opinion",
+   "gravite": "P1",
+   "categorie": "cours-faux",
+   "constat": "La règle « After I think and In my opinion you give your own idea — don't answer a question with them » est fausse prise à la lettre : on répond très normalement à « What do you think? » par « I think (that)… » / « In my opinion, … ». L'intention probable (distinguer I think that + phrase de la simple réaction I think so) n'est pas enseignée, alors que 02-boss#3 l'exploite. Doute : formulation maladroite plutôt que règle fausse voulue, d'où P1.",
+   "preuve": "« What do you think of the film? — I think it's great. / In my opinion, it's too long. » : réponses standard à une question. La seule restriction réelle porte sur « I think so / I don't think so », qui réagissent à une idée et ne sont jamais suivis d'une phrase.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "> ⚠️ After **I think** and **In my opinion** you give your own idea — don't answer a question with them. And it is _I **agree with** you_ (never \"I am agree\").",
+    "apres": "> ⚠️ After **I think (that)** and **In my opinion** comes your own full idea: _I think that pets are great._ **I think so** / **I don't think so** only react to someone else's idea — they are never followed by a sentence. And it is _I **agree with** you_ (never \"I am agree\")."
+   }
+  },
+  {
+   "lieu": "chapter.json (périmètre du chapitre)",
+   "gravite": "P1",
+   "categorie": "hors-programme",
+   "constat": "Écart à la fiche officielle : les adverbes de manière (-ly), notion phare du chapitre (cours § Adverbs of manner, ~14 questions), ne figurent ni dans le Module 5 ni dans les bornes de la fiche 8ème ; inversement les points de langue du Module 5 (pronoms réfléchis, pronoms possessifs, whose, could, structure du récit) sont absents. chapter.json lui-même note « À REVALIDER sur le guide CNP officiel 541805 ». Doute : les adverbes en -ly sont un acquis A2 courant et peuvent figurer au Student's Book non transcrit, d'où P1 et non plus.",
+   "preuve": "programme/8eme-base/anglais.md l.100-106 (Module 5 : reflexive pronouns, whose, possessive pronouns, could, narrative structure) et l.112 (liste grammaticale du niveau, sans adverbes de manière).",
+   "correction": {
+    "champ": "chapter.json description / cours.md",
+    "avant": "(décision de programme — pas de correction textuelle ponctuelle)",
+    "apres": "(à arbitrer par l'humain : revalider le scope sur le guide 541805 ; ajouter réfléchis/possessifs/whose/could, et garder ou retirer les adverbes de manière)"
+   }
+  },
+  {
+   "lieu": "exercices/03-revision.json#2",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'énoncé annonce « Complete the advice » alors que la clé est must, que le cours oppose explicitement à l'advice (should) ; l'explication parle d'ailleurs d'« obligation ». Pas d'ambiguïté (should n'est pas proposé), mais l'énoncé contredit la distinction enseignée.",
+   "preuve": "cours § Strong rules : « Should is only advice … use the stronger modal must » ; tableau : should = good idea, must = necessary.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Complete the advice: \"Good friends ___ trust each other and share their secrets.\"",
+    "apres": "Complete the sentence about friendship: \"Good friends ___ trust each other and share their secrets.\""
+   }
+  },
+  {
+   "lieu": "quiz.json#1",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'explication dit que « mustn't » « would advise against it » ; le cours enseigne que mustn't = forbidden, pas un conseil. Même glissement dans exercices/05-entrainement.json#1 (« Shouldn't and mustn't advise against it »).",
+   "preuve": "cours, tableau : mustn't = it is forbidden ; shouldn't = it is a bad idea.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "To give friendly advice we use \"should\" + base verb: You should see a dentist. \"Shouldn't\" and \"mustn't\" would advise against it, and \"aren't\" is not a modal of advice.",
+    "apres": "To give friendly advice we use \"should\" + base verb: You should see a dentist. \"Shouldn't\" would advise against it, \"mustn't\" would forbid it, and \"aren't\" is not a modal of advice."
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#3",
+   "gravite": "P3",
+   "categorie": "forme",
+   "constat": "Espace avant la virgule dans l'énoncé : « \"___ , factories… »."
+  }
+ ],
+ "verdict": "41/41 clés justes ; un distracteur grammaticalement juste (01-pratique#6), une règle de cours confuse sur I think / In my opinion, et un écart de périmètre à la fiche Module 5 à arbitrer."
+}
