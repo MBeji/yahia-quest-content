@@ -46,7 +46,7 @@ To react to someone else's idea, **agree** or **disagree**:
 - Agree: _**I agree with you.** / You're right._
 - Disagree: _**I disagree.** / I don't think so._
 
-> ⚠️ After **I think** and **In my opinion** you give your own idea — don't answer a question with them. And it is _I **agree with** you_ (never "I am agree").
+> ⚠️ After **I think (that)** and **In my opinion** comes your own full idea: _I think that pets are great._ **I think so** / **I don't think so** only react to someone else's idea — they are never followed by a sentence. And it is _I **agree with** you_ (never "I am agree").
 
 ## 🧡 Talking about feelings
 
