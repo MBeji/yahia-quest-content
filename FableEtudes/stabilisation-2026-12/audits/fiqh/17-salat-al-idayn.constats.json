@@ -1,0 +1,40 @@
+{
+  "matiere": "fiqh",
+  "chapitre": "17-salat-al-idayn",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — re-dérivé : 7 (avec الإحرام) + 5 (sans القيام) = 12 ; 6 + 5 = 11 ; 7 + 5 + 1 = 13 ; calendrier du تكبير 4 + 5 + 5 + 1 = 15 (vérifié par script) ; المعلومات = أيّام النحر الثلاثة, المعدودات = les trois jours après يوم النحر ; ordre صلاة ← تشهّد وسلام ← منبر ; جلستان في أوّل الخطبة ووسطها : conformes au متن. Une glose imprécise dans le lexique initial (يوم النحر), voir constats.",
+    "teste_donc_enseigne": "ok — les 35 questions portent sur des notions enseignées (les trois totaux, le calendrier, les deux صيغ, « ونحوهما », la gradation des termes de حكم).",
+    "clarte_pour_l_age": "ok — tableaux de comptage, pièges nommés, calendrier croisé.",
+    "fidelite_fiche": "sans fiche (gradeSlug null, matière hors programme scolaire)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🧭 خطّة الباب",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Glose « يوم النحر : اليوم الذي تُذبح فيه الأضاحي » laisse entendre que le sacrifice n'a lieu que ce jour-là, alors que le même cours enseigne plus bas « الأيّام المعلومات أيّام النحر الثلاثة ». Imprécision, pas d'effet sur les clés.",
+      "preuve": "Le متن lui-même : « والأيام المعلومات أيام النحر الثلاثة » — le sacrifice s'étend sur trois jours ; يوم النحر est le premier, le 10 ذي الحجّة.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| **يوم النَّحْر**     | اليوم الذي تُذبح فيه الأضاحي، أوّل أيّام عيد الأضحى      |",
+        "apres": "| **يوم النَّحْر**     | يومُ عيد الأضحى، أوّلُ الأيّام التي تُذبح فيها الأضاحي      |"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indice de forme : la clé « ضَحْوةً من أوّل النهار » est la seule option vocalisée ; elle se distingue à l'œil (quality-bar § « No form clue » n° 1). Clé juste et univoque.",
+      "preuve": "Options a, c, d sans aucune حركة ; b porte فتحة/سكون/تنوين.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "ضَحْوةً من أوّل النهار",
+        "apres": "ضحوةً من أوّل النهار"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 35/35 clés confirmées à l'aveugle (calculs 12/13/15 refaits), explications et cours exacts et complets ; deux retouches mineures de formulation."
+}

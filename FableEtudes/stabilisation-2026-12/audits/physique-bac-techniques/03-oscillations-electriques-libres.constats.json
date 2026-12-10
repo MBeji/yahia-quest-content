@@ -1,0 +1,28 @@
+{
+  "matiere": "physique-bac-techniques",
+  "chapitre": "03-oscillations-electriques-libres",
+  "questions_auditees": 34,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés par script : décharge oscillante (C = 0,5 µF, L = 1 H, R = 112,5 Ω : extrema 5,0 / 4,41 / 3,89 / 3,43 V, T ≈ 4,45 ms, T₀ = 4,44 ms), R₀ = 500 Ω (T ≈ 4,52 ms, −2,8 / +1,57 / −0,88 / +0,49 V), régime apériodique (0,5 V atteint à 2,99 / 4,27 / 5,50 ms pour R₀ = 3 / 4 / 5 kΩ, R_critique = 2√(L/C) ≈ 2,83 kΩ), énergies 6,25 / 4,87 / 3,79 µJ, p ≈ −1,2 mW, LC (6,28 ms ; 159 Hz ; 158 pF ; 1,67·10³ rad/s, 3,77 ms, 265 Hz), conditions initiales (0,60 A ; 5,0 µC ; 10 V ; 25 µJ ; r ≈ 13 Ω), conservation (5,875 µJ, 10,8 mA, 3,5 V, 9,5 mA), oscillogramme (10,05 mH, 0,5 %, −5,5 µJ, 8,7 mW ; 65 mH, −2,6 µJ). Orientation u_AM = −R₀·i cohérente avec le sens de i décrit.",
+    "teste_donc_enseigne": "ok — chaque notion testée (τ = L/R, régimes, dE/dt = −R·i², E_L par la voie Y₂, n maxima → n − 1 périodes, date des minima, 3T₀/4 pour i maximale positive, déphasage q/i, moyenne de E_C, régime permanent avec bobine shuntée) est enseignée ou directement dérivable d'une propriété du cours.",
+    "clarte_pour_l_age": "ok — niveau Bac, sections au patron (ancrage, définition, figure, exemple, piège, propriété, vérifie, retenir).",
+    "fidelite_fiche": "ok — conforme au § 2.3 de la fiche bac-techniques (bornes incluses ; la contradiction « retour plus rapide » de la conclusion p.82 est correctement traitée comme piège ; critique seulement nommé ; aucune notion exclue)."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'option de droite r4 définit le régime critique comme la « limite entre les deux premiers régimes » : la colonne de droite est mélangée à l'affichage, « les deux premiers » ne désigne donc rien de fixe pour l'élève. La réponse reste trouvable par l'option de gauche l4, mais la définition gagnerait à nommer les régimes.",
+      "preuve": "Dans le fichier aveugle, la colonne de droite apparaît dans l'ordre r2, r3, r4, r1 : « les deux premiers régimes » y désignerait l'apériodique et le périodique, ce qui est faux.",
+      "correction": {
+        "champ": "options.r4.text",
+        "avant": "Régime critique : limite entre les deux premiers régimes",
+        "apres": "Régime critique : limite entre les régimes pseudopériodique et apériodique"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 34 clés confirmées à l'aveugle, explications exactes, cours et résumé re-dérivés sans erreur ; une seule formulation perfectible (P2)."
+}

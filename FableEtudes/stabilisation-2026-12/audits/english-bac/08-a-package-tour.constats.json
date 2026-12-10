@@ -1,0 +1,93 @@
+{
+  "matiere": "english-bac",
+  "chapitre": "08-a-package-tour",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok, une réserve : la règle « [æ] seulement en syllabe accentuée » est énoncée comme absolue (voir constat P1) ; tous les exemples (capital, separate verbe/adjectif, chance US/UK, festival, announced, access) re-dérivés justes",
+    "teste_donc_enseigne": "ok — vocabulaire des quatre familles, half board/bed and breakfast, check in, astérisque, admission/discount/contest/exhibition/several, cinq cadres d'intérêt, interested/interesting, intérêt ≠ commande, objet et quatre mouvements de l'e-mail, faithfully/sincerely, relance, mots de liaison, [æ]/[ə], projet : tout est enseigné",
+    "clarte_pour_l_age": "ok — dense mais adapté au Bac",
+    "fidelite_fiche": "ok — conforme à la leçon 6 de la fiche bac-math/anglais.md (lexique, amorces imposées, encadré PRONUNCIATION, projet en trois étapes, divergence [e]/[ə] signalée dans le cours)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔊 Pronunciation — [æ] and [ə]",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours affirme que [æ] n'apparaît « only in a syllable that carries the stress » (et le résumé « only in a stressed syllable »). C'est une tendance, pas une règle : [æ] existe en syllabe inaccentuée (Batman [ˈbætmæn], fantastic [fænˈtæstɪk]). L'inverse (schwa seulement hors accent) est juste. Doute P0/P1 : simplification pédagogique courante, aucune question ne devient fausse, d'où P1.",
+      "preuve": "Dictionnaires (Cambridge, Longman) : fantastic /fænˈtæs.tɪk/ — [æ] dans la 1re syllabe non accentuée ; Batman /ˈbæt.mæn/ — [æ] dans la 2e syllabe non accentuée. La phrase « only in a syllable that carries the stress » est donc littéralement fausse. Les items quiz#4 et 03-revision#2 ne reposent que sur la direction juste (syllabe inaccentuée → [ə]) et restent corrects.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "It turns up **only in a syllable that carries the stress**.",
+          "apres": "In the words of this lesson it turns up **only in a syllable that carries the stress**."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "**[æ]** is the wide-open vowel of _cat_ and appears **only in a stressed syllable**;",
+          "apres": "**[æ]** is the wide-open vowel of _cat_ and, in the words of this lesson, appears **only in a stressed syllable**;"
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : « only » est une règle fausse dans un cours (fantastic /fænˈtæstɪk/) ; précédent « fait faux dans un cours »",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔊 Pronunciation — [æ] and [ə]",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Dans le tableau des mots, le gras marque la syllabe accentuée pour **pack**age, **acc**ess, **cap**ital, mais la voyelle étudiée pour festi**val** et **a**nnounced, qui sont précisément inaccentuées : le lecteur qui a pris le gras pour l'accent lit FESTI-VAL et A-nnounced accentués à tort. Même code dans resume.md.",
+      "preuve": "festival [ˈfestɪvəl] : accent sur fes- ; announced [əˈnaʊnst] : accent sur -nounced. Le gras posé sur la syllabe inaccentuée contredit la convention des trois lignes du dessus.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| festi**val**              |",
+          "apres": "| festi_val_                |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| **a**nnounced             |",
+          "apres": "| _a_nnounced               |"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'indice de l4 (« the thing this town was built around ») ne correspond pas à la définition enseignée de monument (« raised to keep a person or an event in memory ») : une ville bâtie autour d'un édifice évoque plutôt un temple ou un palais. La paire ne se trouve que par élimination.",
+      "preuve": "Définition du cours : monument = construction élevée pour garder en mémoire une personne ou un événement ; l'explication de l'item reprend cette définition, que l'énoncé n'évoque pas.",
+      "correction": {
+        "champ": "options.l4.text",
+        "avant": "\"I want an hour in front of the thing this town was built around.\"",
+        "apres": "\"I want an hour in front of the thing this town put up to remember its founder.\""
+      }
+    },
+    {
+      "lieu": "cours.md § 📣 An ad has one job — persuading",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "La ligne « Show your student card and keep a fifth of your money » ajoute un chiffre (20 %) absent de la ligne informative « A reduction is granted to students », alors que le cours conclut « The facts are the same facts ».",
+      "preuve": "La colonne de gauche ne chiffre pas la réduction.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| A reduction is granted to students.         |",
+        "apres": "| Students receive a 20% reduction.           |"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« Pass holders only may enter our photograph contest » est grammatical mais guindé ; « Only pass holders may enter… » est l'ordre naturel. Par ailleurs l'item est d2 en fin d'un boss d3 : le compilateur le fera passer en tête (items indépendants, sans conséquence).",
+      "preuve": "—",
+      "correction": {
+        "champ": "prompt",
+        "avant": "\"Pass holders only may enter our photograph contest.\"",
+        "apres": "\"Only pass holders may enter our photograph contest.\""
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 23/23 clés confirmées à l'aveugle, explications exactes, cours fidèle à la fiche ; une règle de phonétique énoncée trop absolument (P1) et deux formulations à reprendre."
+}
