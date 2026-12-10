@@ -95,9 +95,18 @@ jobs:
           # Ce workflow ne s'exclut PAS de son propre scan : un run qui meurt ne rapporte rien,
           # l'exclure ne protégerait de rien et le rendrait aveugle à ses propres pannes.
           fields=databaseId,workflowName,conclusion,createdAt,event,url
-          gh run list --created ">=$since" --status failure   --limit 200 --json "$fields" > rouges.json
-          gh run list --created ">=$since" --status timed_out --limit 200 --json "$fields" > lents.json
-          jq -s 'add' rouges.json lents.json > runs.json
+          # Un appel par conclusion rouge, liste lue dans le module partagé du moteur
+          # (`LISTED_STATUSES`) : `--status failure` ne rend NI `timed_out` NI `startup_failure`.
+          # Faute de ce dernier, la garde du moteur est passée six fois au vert pendant que son
+          # nightly mourait au démarrage (2026-12-07 → 09, R1d) ; ce dépôt avait le même trou.
+          # Affectation seule : sous `set -e`, un `node` qui échoue arrête l'étape.
+          statuts="$(node -e 'import("./engine/scripts/ci/guard-watch.mjs").then(m => console.log(m.LISTED_STATUSES.join(" ")))')"
+          [ -n "$statuts" ] || { echo "::error::Liste des conclusions rouges vide."; exit 1; }
+          : > runs.ndjson
+          for st in $statuts; do
+            gh run list --created ">=$since" --status "$st" --limit 200 --json "$fields" >> runs.ndjson
+          done
+          jq -s 'add' runs.ndjson > runs.json
 
           # UN RUN À ZÉRO JOB N'A RIEN ÉVALUÉ — il ne peut donc pas avoir échoué. C'était la
           # signature des `pull_request` mort-nés de ce dépôt, et les compter a produit une
