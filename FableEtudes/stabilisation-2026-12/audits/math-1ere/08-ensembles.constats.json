@@ -1,64 +1,66 @@
 {
- "matiere": "math-1ere",
- "chapitre": "08-ensembles",
- "questions_auditees": 17,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "ok — exemples (fruits, éléphants de la classe = { }, carrés) justes ; figure 1 vraie (3 éléments + ensemble vide { }), figure 2 vraie (4 bleus, 3 oranges, 3 liaisons, un élément entouré sans liaison)",
-  "teste_donc_enseigne": "ok — élément, { }, ensemble vide, classement par propriété, comparaison terme à terme (أكثر / أقلّ / على قدر), piège taille ≠ nombre : tous enseignés ; « ينتمي » (02-boss#5) n'est pas nommé mais se comprend par le classement",
-  "clarte_pour_l_age": "ok dans l'ensemble — la définition « تجمّع لأشياء نعرفها جيّدا » est un calque opaque pour 6 ans (constat P2) ; pas de ::: exemple ni ::: verifie",
-  "fidelite_fiche": "partielle — la fiche 1ere-base/maths.md liste aussi الانتماء وعدم الانتماء، التجزئة، التقابل ; le cours ne nomme ni l'appartenance ni la partition (non testées : pas de constat de gravité, noté ici)"
- },
- "constats": [
-  {
-   "lieu": "exercices/02-boss.json#6",
-   "gravite": "P1",
-   "categorie": "hors-programme",
-   "constat": "L'explication justifie par une soustraction (« لِأَنَّ 4 نَاقِصَ 1 يُسَاوِي 3 ») ; la soustraction est explicitement exclue de la 1ère année.",
-   "preuve": "Fiche programme/1ere-base/maths.md l.83 : « la soustraction (الطرح) — totalement absente de la خارطة et du توزيع, c'est une notion de 2ème année ». La clé 3 est juste (4 éléments de A, un seul sans liaison ⇒ 3 liaisons ⇒ 3 éléments dans B), mais se justifie par la correspondance terme à terme enseignée.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "بَقِيَ فِي A عُنْصُرٌ وَاحِدٌ بِلَا وَصْلٍ، فَعَنَاصِرُ B أَقَلُّ مِنْ A بِوَاحِدٍ: B فِيهَا 3 عَنَاصِرَ (لِأَنَّ 4 نَاقِصَ 1 يُسَاوِي 3).",
-    "apres": "نَرْسُمُ عَنَاصِرَ A الْأَرْبَعَةَ وَنَصِلُ كُلَّ عُنْصُرٍ مِنْ B بِوَاحِدٍ مِنْهَا: يَبْقَى عُنْصُرٌ وَاحِدٌ بِلَا وَصْلٍ، إِذَنْ وَصَلْنَا 3 عَنَاصِرَ فَقَطْ. B فِيهَا 3 عَنَاصِرَ، فَهِيَ أَقَلُّ مِنْ A."
-   }
+  "matiere": "math-1ere",
+  "chapitre": "08-ensembles",
+  "questions_auditees": 17,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples (fruits, éléphants de la classe = { }, carrés) justes ; figure 1 vraie (3 éléments + ensemble vide { }), figure 2 vraie (4 bleus, 3 oranges, 3 liaisons, un élément entouré sans liaison)",
+    "teste_donc_enseigne": "ok — élément, { }, ensemble vide, classement par propriété, comparaison terme à terme (أكثر / أقلّ / على قدر), piège taille ≠ nombre : tous enseignés ; « ينتمي » (02-boss#5) n'est pas nommé mais se comprend par le classement",
+    "clarte_pour_l_age": "ok dans l'ensemble — la définition « تجمّع لأشياء نعرفها جيّدا » est un calque opaque pour 6 ans (constat P2) ; pas de ::: exemple ni ::: verifie",
+    "fidelite_fiche": "partielle — la fiche 1ere-base/maths.md liste aussi الانتماء وعدم الانتماء، التجزئة، التقابل ; le cours ne nomme ni l'appartenance ni la partition (non testées : pas de constat de gravité, noté ici)"
   },
-  {
-   "lieu": "cours.md § 🎨 نُصَنِّفُ حَسَبَ خَاصِّيَةٍ",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "« إِمَّا اللَّوْنُ، إِمَّا الشَّكْلُ، إِمَّا الْحَجْمُ » : « إمّا » répétée sans واو ; la règle est « إمّا … وإمّا … ».",
-   "preuve": "إمّا التفصيليّة تتكرّر مسبوقةً بالواو في الثانية وما بعدها (﴿إِمَّا شَاكِرًا وَإِمَّا كَفُورًا﴾) ; son omission est jugée fautive.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "إِمَّا اللَّوْنُ، إِمَّا الشَّكْلُ، إِمَّا الْحَجْمُ.",
-    "apres": "إِمَّا اللَّوْنُ، وَإِمَّا الشَّكْلُ، وَإِمَّا الْحَجْمُ."
-   }
-  },
-  {
-   "lieu": "exercices/02-boss.json#4",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Doublon exact de quiz.json#5 : même figure (3 points dans A, 3 dans B, mêmes coordonnées), mêmes quatre options, même clé « هُمَا عَلَى قَدْرٍ », placé en boss d3 alors qu'il est d2 dans le quiz.",
-   "preuve": "SVG identiques octet pour octet ; options a–d identiques.",
-   "correction": {
-    "champ": "prompt",
-    "avant": "مَا الْعَلَاقَةُ بَيْنَ الْمَجْمُوعَتَيْنِ A وَ B؟",
-    "apres": "(réécrire avec une autre figure, p. ex. A = 4 points et B = 4 points disposés en deux rangées de longueurs différentes, pour tester « على قدر » malgré l'étalement ; clé et options inchangées)"
-   }
-  },
-  {
-   "lieu": "cours.md § 🧺 مَا هِيَ الْمَجْمُوعَةُ؟",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Définition « تَجَمُّعٌ لِأَشْيَاءَ نَعْرِفُهَا جَيِّدًا » : calque de « objets bien définis », opaque pour un enfant de 6 ans (« نعرفها جيّدا » laisse croire qu'il faut connaître les objets) ; reprise telle quelle par 02-boss#1 et resume.md.",
-   "preuve": "Le sens mathématique est « on sait dire de chaque objet s'il est dedans ou non » ; l'introduction du cours dit justement « أشياء تشترك في صفة واحدة ».",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "**الْمَجْمُوعَةُ** هِيَ تَجَمُّعٌ لِأَشْيَاءَ نَعْرِفُهَا جَيِّدًا.",
-    "apres": "**الْمَجْمُوعَةُ** هِيَ تَجَمُّعٌ لِأَشْيَاءَ نَعْرِفُ بِوُضُوحٍ مَا يَدْخُلُ فِيهِ وَمَا لَا يَدْخُلُ."
-   }
-  }
- ],
- "verdict": "17 clés justes ; une explication s'appuie sur la soustraction, hors programme de 1ère année, une faute « إمّا … إمّا » dans le cours, et une question du boss double exactement le quiz."
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "L'explication justifie par une soustraction (« لِأَنَّ 4 نَاقِصَ 1 يُسَاوِي 3 ») ; la soustraction est explicitement exclue de la 1ère année.",
+      "preuve": "Fiche programme/1ere-base/maths.md l.83 : « la soustraction (الطرح) — totalement absente de la خارطة et du توزيع, c'est une notion de 2ème année ». La clé 3 est juste (4 éléments de A, un seul sans liaison ⇒ 3 liaisons ⇒ 3 éléments dans B), mais se justifie par la correspondance terme à terme enseignée.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "بَقِيَ فِي A عُنْصُرٌ وَاحِدٌ بِلَا وَصْلٍ، فَعَنَاصِرُ B أَقَلُّ مِنْ A بِوَاحِدٍ: B فِيهَا 3 عَنَاصِرَ (لِأَنَّ 4 نَاقِصَ 1 يُسَاوِي 3).",
+        "apres": "نَرْسُمُ عَنَاصِرَ A الْأَرْبَعَةَ وَنَصِلُ كُلَّ عُنْصُرٍ مِنْ B بِوَاحِدٍ مِنْهَا: يَبْقَى عُنْصُرٌ وَاحِدٌ بِلَا وَصْلٍ، إِذَنْ وَصَلْنَا 3 عَنَاصِرَ فَقَطْ. B فِيهَا 3 عَنَاصِرَ، فَهِيَ أَقَلُّ مِنْ A."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🎨 نُصَنِّفُ حَسَبَ خَاصِّيَةٍ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« إِمَّا اللَّوْنُ، إِمَّا الشَّكْلُ، إِمَّا الْحَجْمُ » : « إمّا » répétée sans واو ; la règle est « إمّا … وإمّا … ».",
+      "preuve": "إمّا التفصيليّة تتكرّر مسبوقةً بالواو في الثانية وما بعدها (﴿إِمَّا شَاكِرًا وَإِمَّا كَفُورًا﴾) ; son omission est jugée fautive.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "إِمَّا اللَّوْنُ، إِمَّا الشَّكْلُ، إِمَّا الْحَجْمُ.",
+        "apres": "إِمَّا اللَّوْنُ، وَإِمَّا الشَّكْلُ، وَإِمَّا الْحَجْمُ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon exact de quiz.json#5 : même figure (3 points dans A, 3 dans B, mêmes coordonnées), mêmes quatre options, même clé « هُمَا عَلَى قَدْرٍ », placé en boss d3 alors qu'il est d2 dans le quiz.",
+      "preuve": "SVG identiques octet pour octet ; options a–d identiques.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "مَا الْعَلَاقَةُ بَيْنَ الْمَجْمُوعَتَيْنِ A وَ B؟",
+        "apres": "(réécrire avec une autre figure, p. ex. A = 4 points et B = 4 points disposés en deux rangées de longueurs différentes, pour tester « على قدر » malgré l'étalement ; clé et options inchangées)"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧺 مَا هِيَ الْمَجْمُوعَةُ؟",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Définition « تَجَمُّعٌ لِأَشْيَاءَ نَعْرِفُهَا جَيِّدًا » : calque de « objets bien définis », opaque pour un enfant de 6 ans (« نعرفها جيّدا » laisse croire qu'il faut connaître les objets) ; reprise telle quelle par 02-boss#1 et resume.md.",
+      "preuve": "Le sens mathématique est « on sait dire de chaque objet s'il est dedans ou non » ; l'introduction du cours dit justement « أشياء تشترك في صفة واحدة ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "**الْمَجْمُوعَةُ** هِيَ تَجَمُّعٌ لِأَشْيَاءَ نَعْرِفُهَا جَيِّدًا.",
+        "apres": "**الْمَجْمُوعَةُ** هِيَ تَجَمُّعٌ لِأَشْيَاءَ نَعْرِفُ بِوُضُوحٍ مَا يَدْخُلُ فِيهِ وَمَا لَا يَدْخُلُ."
+      }
+    }
+  ],
+  "verdict": "17 clés justes ; une explication s'appuie sur la soustraction, hors programme de 1ère année, une faute « إمّا … إمّا » dans le cours, et une question du boss double exactement le quiz."
 }
