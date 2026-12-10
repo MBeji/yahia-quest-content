@@ -1,0 +1,84 @@
+{
+  "matiere": "math",
+  "chapitre": "09-triangle-rectangle-trigo (tranche 4/4 : exercices/42 à 55)",
+  "questions_auditees": 100,
+  "desaccords": 8,
+  "desaccords_leves": [
+    "exercices/42#4, #5, #6 : erreur de saisie de ma part en encodant la chaîne de réponses (j'ai écrit « cadcacd » au lieu de « cadbcad ») ; mes résolutions posées donnaient bien 18 (AC entre A(−9;12) et C(9;12)), 7√2 et 7√3, soit b, c, a = la clé. Re-vérifié : 9−(−9)=18 ; √98=7√2 ; √(98+49)=√147=7√3.",
+    "exercices/53#8 : saisie « a » au lieu de « b » ; ma résolution était (a−2)²+12 ⇒ min T = (√3/4)×12 = 3√3 = clé b.",
+    "exercices/54#4 à #7 : chaîne décalée d'un rang à la saisie ; ma résolution donnait #4 a (NJ/BI = AJ/AI = JM/IH), #5 b (AH² = BH×HC ⇒ HC = 1/2), #6 a (MJ ⊥ AH et MJ = AM car IH = AH = 1), #7 c (MN = 2·AM), soit la clé dans les quatre cas. Re-vérifié en coordonnées H(0;0), A(0;1), B(2;0) : M(0;m), J(1−m;m), N(2−2m;m) ⇒ JM = 1−m = AM, MN = 2(1−m), HC = 1/2.",
+    "Le fichier des réponses aveugles est laissé tel qu'écrit (non retouché après comparaison) : ces 8 lignes sont des fautes de transcription, pas des divergences de fond. Aucune clé de la tranche n'est fausse."
+  ],
+  "cours": {
+    "exactitude": "non audité ici (tranche 1) — lu seulement pour « testé donc enseigné »",
+    "teste_donc_enseigne": "ok pour l'essentiel : Pythagore et réciproque, AH × BC = AB × AC, AH² = BH × CH dans cours.md ; centre de gravité (2/3) en 08-thales ; distance dans le repère en 12-repere-plan ; radicaux, encadrement/inverse, |x|, identités et produit nul dans 02/17/19/03/04 (placés avant) ; médiane = moitié de l'hypoténuse ET « point du cercle de diamètre [BC] ⇒ triangle rectangle » enseignés en math-8eme/12-muthallath-qa2im-wa-da2ira (classe précédente) — ce qui couvre 44#4-5, 45#1-2, 55#3-4-10 et, à mon avis, lève aussi les constats P1 « cercle de diamètre » des tranches 1 et 2 (la règle de la barre compte les classes précédentes) ; orthocentre défini dans l'énoncé (55#10). Une exception : les coordonnées du symétrique par rapport à un axe (42#3, 42#4), enseignées seulement en 18-quadrilateres (displayOrder 13, après ce chapitre) — voir constat.",
+    "clarte_pour_l_age": "ok — sujets de devoirs et du concours de 9ème découpés pas à pas, énoncés autonomes, une figure vraie sur chaque question spatiale",
+    "fidelite_fiche": "non audité ici (tranche 1) ; rien de hors programme dans la tranche (Pythagore, relations métriques, Thalès, repère, algèbre de 9ème)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/42-devoir-difference-carres-symetrie-et-cube.json#3",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "42#3 (coordonnées du symétrique de A par rapport à (OI)) et 42#4 (symétrique par rapport à (OJ), puis AC) testent la règle (x ; y) ↦ (x ; −y) / (−x ; y). Elle n'est enseignée ni dans ce chapitre, ni dans 12-repere-plan (displayOrder 10), ni en 7ème/8ème (seul le symétrique par rapport à O figure en math-8eme/07) ; on ne la trouve qu'en 18-quadrilateres (displayOrder 13), après ce chapitre. Les clés sont justes et les explications énoncent la règle, mais l'élève ne peut la connaître à ce rang du parcours.",
+      "preuve": "grep sur math/*/cours.md, math-7eme, math-8eme : « محور الفواصل » avec règle de symétrie n'apparaît que dans math/18-quadrilateres/cours.md l. 542 (« مناظر A بالنسبة إلى محور الفواصل = (xA ; −yA) … »). Clés re-vérifiées : B(−9 ; −12) ; C(9 ; 12), AC = 18.",
+      "correction": {
+        "champ": "content/math/12-repere-plan/cours.md (tableau « خلاصة الصيغ — بطاقة البطل »)",
+        "avant": "| المسافة AB          | √((xB − xA)² + (yB − yA)²)                      |",
+        "apres": "| المسافة AB          | √((xB − xA)² + (yB − yA)²)                      |\n| مناظر A بالنسبة إلى محور الفواصل / محور التراتيب | (xA ; −yA) / (−xA ; yA) |"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/50-examen-2021-technique-ex3-support-mur-pythagore-parallelisme-thales-longueur.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication : « المستقيم الذي يعمدانه معًا » — verbe impropre : « عَمَدَ » signifie « viser, se proposer » ; « être perpendiculaire à » se dit « عامَدَ » (« يعامدانه »), forme employée ailleurs dans le chapitre (55#10 « ويعامدان (IC) »). Même faute en 51#3 (constat suivant).",
+      "preuve": "عَمَدَ إلى الشيء = قصده ؛ عامَدَ المستقيمُ المستقيمَ = كان عموديًّا عليه.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ما لم نذكر المستقيم الذي يعمدانه معًا.",
+        "apres": "ما لم نذكر المستقيم الذي يعامدانه معًا."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/51-examen-2022-technique-ex3-triangle-droite-perpendiculaire-pythagore-parallelisme-thales.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication : « مستقيمًا واحدًا يعمدانه معًا » — même verbe impropre que 50#4 ; il faut « يعامدانه ».",
+      "preuve": "voir 50#4.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والقاعدة تشترط مستقيمًا واحدًا يعمدانه معًا",
+        "apres": "والقاعدة تشترط مستقيمًا واحدًا يعامدانه معًا"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/48-examen-2020-technique-ex3-terrain-triangle-pythagore-hauteur-aire-echelle.json#4",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Explication : « اعتبار [AH] ميانة » — « ميانة » est l'unique occurrence du terme dans tout le corpus ; le chapitre, le manuel tunisien et math-8eme disent « موسّط » (44#4, 45#1, 55#2…). Pas une faute au sens strict (synonyme régional), mais une terminologie hors manuel ; P2 plutôt que P1 pour cette raison.",
+      "preuve": "grep -r « ميانة » content/ : 1 seule occurrence (ce fichier).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "اعتبار [AH] ميانة فنجد نصف الوتر",
+        "apres": "اعتبار [AH] موسّطًا فنجد نصف الوتر"
+      }
+    },
+    {
+      "lieu": "exercices/47-examen-2019-technique-ex1-qcm-proportion-valeur-numerique-pythagore-perimetre-demi-cercle.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Graphie « بالصنتمتر » (47#3, #4, énoncés) alors que la tranche écrit ailleurs « بالسنتيمتر » (42–46, 52–55) ou « بالسنتمتر » (48, 51). Trois graphies de la même unité dans un chapitre ; aucune n'est fautive, mais une seule suffirait.",
+      "preuve": "comptage par fichier.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "بالصنتمتر",
+        "apres": "بالسنتيمتر"
+      }
+    }
+  ],
+  "verdict": "Tranche 4/4 juste sur le fond : 100 questions re-résolues, aucune clé ni explication fausse, toutes les figures vérifiées par leurs coordonnées (angles droits, points sur segments, proportions) ; restent une règle de symétrie dans le repère testée avant d'être enseignée (42#3-4), un verbe impropre dans deux explications (50#4, 51#3) et deux remarques de terminologie."
+}
