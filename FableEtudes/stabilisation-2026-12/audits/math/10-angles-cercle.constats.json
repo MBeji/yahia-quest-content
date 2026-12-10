@@ -1,0 +1,172 @@
+{
+  "matiere": "math",
+  "chapitre": "10-angles-cercle",
+  "questions_auditees": 47,
+  "desaccords": 4,
+  "desaccords_leves": [
+    "exercices/03-revision.json#7 : j'avais répondu « قوس » ; la clé « القوس » est la même réponse, et free-answer.ts ajoute la variante sans article — accord de fond.",
+    "exercices/04-defi.json#7 : « مثلث قائم » vs « مثلّث قائم » — seule la شدّة diffère (normalisée au scoring) ; accord de fond.",
+    "exercices/05-entrainement.json#7 : « وتر » vs « الوتر » — article seul ; accord de fond.",
+    "exercices/05-entrainement.json#6 : j'avais répondu null ; maintenu après re-résolution — c'est le constat P1 ci-dessous (énoncé contradictoire), non une erreur de ma part."
+  ],
+  "cours": {
+    "exactitude": "Tous les exemples, pièges et « vérifie » re-dérivés justes (70°, 265°, 115°, 100°, 55°, 62°, 65°, 84°, 72°, 74°) ; les trois figures vérifiées (points sur le cercle, 80°/40° exacts, angle droit en B exact). Une erreur dans le texte de la démonstration : le cas « centre sur un côté » est celui démontré, mais il est cité comme cas restant (P1).",
+    "teste_donc_enseigne": "Un trou : la propriété du quadrilatère inscriptible (angles opposés supplémentaires), testée en 06-defi-concours#2 et utilisée en #4, n'est pas enseignée (P1). La formule de l'angle intérieur d'un polygone régulier (06#5) n'est pas au cours, mais la question est soluble par la méthode des arcs enseignée (exemple du pentagone).",
+    "clarte_pour_l_age": "ok — langue claire, ancrage (stade) suivi ; terminologie « نصف القطر » au lieu du « شعاع » des manuels tunisiens (P2).",
+    "fidelite_fiche": "Chapitre entier hors programme 9ème : la fiche (programme/9eme-base/maths.md §6.2-6.3) constate zéro occurrence de زاوية محيطية / مركزية / قوس / وتر dans le manuel 102905 ; le chapter.json le déclare et le conserve sur décision du 2026-08-17 (P1 rappelé)."
+  },
+  "constats": [
+    {
+      "lieu": "chapter.json",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Tout le chapitre (angle au centre, angle inscrit, arcs, quadrilatère inscriptible) est hors du programme officiel de 9ème année de base. Déjà déclaré dans chapter.json (domain « خارج البرنامج الرسمي ») et conservé par décision du 2026-08-17 « à réexaminer » : constat rappelé pour arbitrage humain, aucune correction de texte proposée.",
+      "preuve": "programme/9eme-base/maths.md §6.2 (ligne `10-angles-cercle` : ⛔ hors programme, 0 occurrence sur 221 p.) et §6.3 (question 3 « زوايا في الدائرة » → NON pour chaque chapitre du manuel).",
+      "correction": {
+        "champ": "chapter.json",
+        "avant": "(aucune — décision humaine : conserver ou retirer le chapitre)",
+        "apres": "(aucune)"
+      },
+      "suite": "reporté à l'arbitrage du propriétaire (chapitre hors programme, conservé par décision provisoire du 2026-08-17 ; rien retiré)"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "L'énoncé se contredit : il demande « القوس الكبير AB (الذي لا يحوي C) ». Avec ACB = 54° (aigu), l'arc qui ne contient pas C est le PETIT arc (108°) — l'explication le dit elle-même (« القوس الصغير AB المقابل للزاوية المحيطية = 108° »). Le grand arc (252°) contient C. Lecture de la parenthèse ⇒ 108° (distracteur a) ; lecture de « الكبير » ⇒ 252° (clé c).",
+      "preuve": "Angle inscrit ACB = 54° ⇒ arc intercepté (ne contenant pas C) = 2 × 54 = 108° < 180° : c'est le petit arc. Grand arc = 360 − 108 = 252°, et C, sommet de l'angle, est sur l'arc complémentaire de l'arc intercepté, donc sur ce grand arc. La parenthèse est fausse ; deux réponses défendables.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في دائرة، الزاوية المحيطية ACB = 54°. ما قيس القوس الكبير AB (الذي لا يحوي C)؟",
+        "apres": "في دائرة، الزاوية المحيطية ACB = 54°. ما قيس القوس الكبير AB (الذي يحوي C)؟"
+      },
+      "arbitrage": "confirmé par la session : arc intercepté par ACB = 108° (ne contient pas C) ; le grand arc 252° contient C",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#2",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question repose sur « في الرباعيّ الدائريّ، كلّ زاويتَين متقابلتَين متكاملتان », propriété (et terme « رباعيّ دائريّ ») jamais enseignée dans cours.md ni resume.md ; 06#4 l'invoque aussi en vérification. Elle se déduit du cours, mais une question d3 ne doit pas exiger une propriété non énoncée sous un nom jamais défini.",
+      "preuve": "grep « رباعي » / « متكامل » dans cours.md et resume.md : aucune occurrence. Valeur de la clé vérifiée : A et C interceptent deux arcs complémentaires (somme 360°) ⇒ A + C = 180° ⇒ C = 110° ✓.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ **الخطأ الشائع**: تطبيق « نفس الزاوية » على نقطتين من **جهتين مختلفتين** للوتر. الشرط هو\n> الجهة نفسها ؛ من الجهة الأخرى يُقرأ القوس الكبير.",
+        "apres": "> ⚠️ **الخطأ الشائع**: تطبيق « نفس الزاوية » على نقطتين من **جهتين مختلفتين** للوتر. الشرط هو\n> الجهة نفسها ؛ من الجهة الأخرى يُقرأ القوس الكبير.\n\n> 🗡️ **الرباعيّ الدائريّ**: إذا كانت رؤوس الرباعيّ ABCD على دائرة، فالزاويتان المتقابلتان A و C\n> تحصران قوسين مجموعهما 360°، فمجموعهما 360° ÷ 2 = **180°**: هما **متكاملتان**. في المثال السابق:\n> 80° + 100° = 180°."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📐 النظرية الكبرى — المحيطية نصف المركزية",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La démonstration prouve AOX = 2 × OCA, c'est-à-dire le cas où le centre est SUR un côté de l'angle inscrit (ACX), puis annonce qu'il reste à traiter « المركز خارج الزاوية، أو على أحد ضلعيها » : le cas « sur un côté » est précisément celui qu'on vient de faire, et le cas de la figure (O à l'intérieur de ACB) n'est pas couvert. « وهو المطلوب » laisse croire que ACB est démontré. Affirmation fausse mais incidente (méta-énoncé sur la preuve, pas sur la règle) — d'où P1 et non P0.",
+      "preuve": "X = second point de (CO) sur le cercle ⇒ [CX] diamètre, côté de l'angle ACX passant par O. Triangle OAC isocèle ⇒ AOX = OAC + OCA = 2·ACX : cas « centre sur un côté ». Cas « centre intérieur » = somme de deux tels cas (ACX + XCB) ; cas « centre extérieur » = différence. Les deux cas restants sont donc intérieur et extérieur.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "4. أي أنّ المركزية ضعف المحيطية — وهو المطلوب. ويُستكمل البرهان بمعالجة الحالتين الأخريين\n   (المركز خارج الزاوية، أو على أحد ضلعيها).",
+        "apres": "4. أي أنّ المركزية AOX ضعف المحيطية ACX: هذه حالة المركز على أحد ضلعي الزاوية المحيطية.\n   وفي شكلنا، حيث O داخل الزاوية ACB، نطبّقها على الجزأين ACX و XCB ثمّ نجمع. وتبقى حالة المركز\n   خارج الزاوية، وتُعالَج بالطرح بدل الجمع."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : le cours donne pour « restant à traiter » le cas qu'il vient de démontrer et laisse croire démontré le cas de la figure — affirmation fausse dans un cours (précédent C2c) ; démonstration relue : AOX = 2·ACX est bien le cas « centre sur un côté »",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé donne deux angles de mesures DIFFÉRENTES (80° et 40°) puis demande le nom de deux angles de MÊME mesure : la donnée est hors sujet et déroute (l'élève cherche une relation entre 80° et 40°). La réponse « متقايستان » reste univoque.",
+      "preuve": "Lecture : les deux angles cités ne sont pas égaux ; l'explication parle d'angles inscrits interceptant le même arc, absents de l'énoncé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "زاوية مركزية قيسها 80° وزاوية محيطية تحصر القوس نفسه قيسها 40°. ماذا نسمّي زاويتين لهما القيس نفسه؟",
+        "apres": "زاويتان محيطيتان تحصران القوس نفسه، قيس كلّ منهما 40°. ماذا نسمّي زاويتين لهما القيس نفسه؟"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La parenthèse finale présente une seconde méthode juste (angle extérieur du triangle MBC : AMB = DBC + ACB = 36° + 36° = 72°) puis dit « لكنّ الطريقة الصحيحة هي … », ce qui la fait passer pour fausse.",
+      "preuve": "AMB est extérieur au triangle MBC en M ⇒ AMB = MBC + MCB ; DBC intercepte l'arc DC = 72° ⇒ 36° ; ACB intercepte l'arc AB = 72° ⇒ 36° ; somme 72° ✓ — méthode correcte.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "(تحقّق بديل: الزاوية في M = مجموع زاويتين محيطيتين حوله = 36° + 36° = 72° — لكنّ الطريقة الصحيحة هي استعمال مجموع زوايا المثلث ABM كما تبيّن).",
+        "apres": "(طريقة ثانية: الزاوية AMB خارجية للمثلّث MBC، فتساوي DBC + ACB = 36° + 36° = 72° — النتيجة نفسها.)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La position de D par rapport à C n'est pas précisée : l'explication suppose BAD = BAC + CAD = 48° (C entre B et D) ; si D est entre B et C, BAD = 8° et DBA = 82° (absent des options). Une seule option possible, mais l'énoncé gagnerait à le dire.",
+      "preuve": "D au-delà de C : triangle ADB rectangle en D ⇒ DBA = 90 − 48 = 42° ✓ (clé). D entre B et C : DBA = 90 − 8 = 82°.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في دائرة مركزها O، [AB] قطر، والنقطتان C وD على نفس القوس (نفس الجهة بالنسبة لـ AB). الزاوية BAC = 28° والزاوية CAD = 20°. ما قيمة الزاوية DBA؟",
+        "apres": "في دائرة مركزها O، [AB] قطر، والنقطتان C وD على نفس القوس (نفس الجهة بالنسبة لـ AB)، وC بين B وD. الزاوية BAC = 28° والزاوية CAD = 20°. ما قيمة الزاوية DBA؟"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'ordre des points n'est pas donné et « القوس الذي لا يحتوي A ولا B ولا C » est maladroit (l'arc CA a A et C pour extrémités). Préciser l'ordre A, B, C, D.",
+      "preuve": "Avec l'ordre A, B, C, D : arc ABC = 80 + 110 = 190° ⇒ ADC = 95° ✓ (clé).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في دائرة مركزها O، النقاط A وB وC وD على الدائرة. قيس القوس الصغير AB = 80° وقيس القوس BC = 110°، والنقطة D على القوس الذي لا يحتوي A ولا B ولا C. ما قيمة الزاوية ADC؟",
+        "apres": "في دائرة مركزها O، النقاط A وB وC وD على الدائرة بهذا الترتيب. قيس القوس الصغير AB = 80° وقيس القوس BC = 110°، والنقطة D على القوس CA الذي لا يحتوي B. ما قيمة الزاوية ADC؟"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "L'explication nomme la réciproque « عكس نظرية طالس في الدائرة » : dans les manuels tunisiens, « مبرهنة طالس » désigne la proportionnalité (chapitre 08-thales) ; le cours ne l'appelle jamais ainsi. Source de confusion.",
+      "preuve": "cours.md § 🏆 nomme la propriété « زاوية نصف الدائرة » sans Thalès.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "وهو عكس نظرية طالس في الدائرة.",
+        "apres": "وهي الخاصّيّة العكسيّة لزاوية نصف الدائرة."
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication appelle le centre « القلب » (« في القلب ») au lieu du terme officiel « المركز ».",
+      "preuve": "Terme du cours : « المركز O ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "هنا الرأس في القلب",
+        "apres": "هنا الرأس في المركز"
+      }
+    },
+    {
+      "lieu": "cours.md § 🏰 عناصر الدائرة — التذكير",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Le rayon est nommé « نصف القطر » (cours, résumé, explications) ; le manuel tunisien emploie « الشعاع » (« الدائرة التي مركزها O وشعاعها 4 », cité par la fiche). Terminologie hors manuel, sans erreur de fond.",
+      "preuve": "programme/9eme-base/maths.md §6.3 (p.144 ex.5-2).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **نصف القطر (rayon) r**: المسافة من المركز إلى أيّ نقطة على الدائرة.",
+        "apres": "- **الشعاع (نصف القطر، rayon) r**: المسافة من المركز إلى أيّ نقطة على الدائرة."
+      }
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est nettement l'option la plus longue et la plus détaillée (quiz#1 b, quiz#4 d) ; en quiz#5 seule la clé porte une parenthèse « (الزاويتان متقايستان) ». Aucune question du chapitre (sujet spatial) ne porte de figure.",
+      "preuve": "Comparaison des longueurs d'options ; aucune balise <svg> dans quiz.json ni exercices/*.json.",
+      "correction": {
+        "champ": "options",
+        "avant": "(homogénéiser les options)",
+        "apres": "(hors axe de ce sondage)"
+      }
+    }
+  ],
+  "verdict": "Clés justes sur 46/47 questions ; un énoncé contradictoire (05#6), une propriété testée non enseignée (quadrilatère inscriptible) et un méta-énoncé faux dans la démonstration du cours ; le chapitre reste entièrement hors programme 9ème (déjà déclaré)."
+}
