@@ -1,0 +1,22 @@
+{
+  "matiere": "physique-3eme-sec-sciences-exp",
+  "chapitre": "04-interaction-gravitationnelle",
+  "questions_auditees": 30,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — re-dérivés : Soleil-Jupiter 4,2·10²³ N ; 1,6·10⁻⁹ N puis 4,0·10⁻¹⁰ N ; pétanque 5,4·10⁻⁹ N ; Terre-Lune 2,1·10²⁰ N ; hydrogène F(g) = 3,6·10⁻⁴⁷ N, F(é) = 8,2·10⁻⁸ N, rapport 4,4·10⁻⁴⁰ ; Cavendish G = 6,7·10⁻¹¹ et α = 2,0·10⁻³ rad ; champ au sol 9,8 et à 32 km 9,704 N·kg⁻¹ (0,98 %) ; pomme 1,63·10⁻²⁵ N·kg⁻¹ (6·10²⁵) ; point neutre Terre-Lune d = 0,9·D = 3,42·10⁵ km ; jumeau x = D/6 = 1,0·10⁵ km ; h = R : 2,45 N·kg⁻¹ ; poids 784 / 782,4 / 786,4 N ; astronaute 171,5 N ; 2 UA = 2,99·10⁸ km ; tous justes",
+    "teste_donc_enseigne": "ok — loi de Newton et facteurs, symétrie sphérique (distance des centres), Cavendish (formule, C), satellisation et canon de Newton, champ 𝒢 (définition, altitude, surface d'un astre, point neutre, rapport des champs pomme/Terre), pesanteur (masse/poids, latitude, altitude), marées vives/mortes eaux, UA : tout est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à §T3 (L'essentiel p.93, bornes de scope)"
+  },
+  "constats": [
+    {"lieu": "exercices/03-revision.json#3", "gravite": "P2", "categorie": "formulation",
+     "constat": "La clé (option d) compare le champ de la Terre « au niveau de la pomme » à « celui créé par la pomme » sans dire où ce second champ est évalué ; l'explication précise « celui de la pomme au niveau de la Terre ». La comparaison n'a de sens qu'avec ce lieu.",
+     "preuve": "Le champ créé par la pomme dépend du point considéré ; la comparaison pertinente (cours § champ de gravitation, piège) est G·m/R² au centre de la Terre contre G·M/R² au niveau de la pomme.",
+     "correction": {"champ": "options.d.text",
+                    "avant": "Le champ créé par la Terre au niveau de la pomme est bien plus grand que celui créé par la pomme",
+                    "apres": "Le champ créé par la Terre au niveau de la pomme est bien plus grand que celui créé par la pomme au niveau de la Terre"}}
+  ],
+  "verdict": "Chapitre juste : 30/30 accords, cours et explications exacts ; une seule formulation perfectible (P2)."
+}
