@@ -1,0 +1,130 @@
+{
+  "matiere": "arabic-8eme",
+  "chapitre": "23-al-hal",
+  "questions_auditees": 35,
+  "desaccords": 2,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P0 — exemple résolu faux : dans «كُنْتُ جَالِسًا أَقْرَأُ الْجَرَائِدَ…» le cours fait de «جَالِسًا» une حال مفردة, alors que c'est le خبر de «كان». P1 — la 6ᵉ forme (مركّب حرفيّ يتضمّن إسنادًا) est illustrée par «وعلى رأسِها قفّتُها», qui est une جملة اسميّة (خبر مقدّم + مبتدأ مؤخّر). Le reste (définition, six formes, trois règles de ربط, exception «وقد غابتِ الشمسُ», trois sens, حال/نعت, حال/مفعول مطلق) re-dérivé juste.",
+    "teste_donc_enseigne": "ok — toutes les notions testées sont enseignées",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok pour la خلاصة ص 84 ; la phrase de clôture annonce «اسم العدد» comme reste du علم الإعراب de 8ème, ce que la fiche (manuel révisé 101808) dément (P2)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 ما الحالُ؟ وأشكالُها البسيطةُ والمركّبةُ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Exemple « الحالُ تصفُ صاحبَها لا الفعلَ », étape 1 : « الحالُ «جَالِسًا» مفردةٌ تصفُ المتكلّمَ ». «جَالِسًا» est le خبر de «كان» (كُنْتُ = كان + اسمها التاء), pas une حال ; l'étape 4 (« حالانِ: واحدةٌ بسيطةٌ وأخرى… ») en hérite l'erreur.",
+      "preuve": "«كان» ناسخ : اسمه التاء المتحرّكة (مرفوع المحلّ), et le premier منصوب qui suit, «جَالِسًا», est son خبر (sans lui, «كنتُ» seul n'a pas de خبر ; «كنتُ أقرأُ الجرائدَ» ferait de «أقرأُ…» le خبر). La حال décrivant le locuteur est donc «أَقْرَأُ الْجَرَائِدَ» (مركّب إسناديّ فعليّ مضارع, رابطه الضمير المستتر «أنا») — ou un خبر ثانٍ, mais en aucun cas «جالسًا». Les deux حال de la phrase («أقرأُ الجرائدَ» et «وهو يلعبُ») portent chacune une نواة فرعيّة.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "1. **صاحبُ الحالِ الأوّلُ**: التاءُ في «كُنْتُ» ⟵ الحالُ «جَالِسًا» **مفردةٌ** تصفُ المتكلّمَ.",
+          "apres": "1. **صاحبُ الحالِ الأوّلُ**: التاءُ في «كُنْتُ» (اسمُ «كان»، و«جَالِسًا» خبرُها) ⟵ الحالُ «أَقْرَأُ الْجَرَائِدَ» **مركّبٌ إسناديٌّ فعليٌّ** يصفُ المتكلّمَ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "4. **الحكمُ**: الجملةُ **مركّبةٌ**، وفيها حالانِ: واحدةٌ بسيطةٌ وأخرى تحملُ نواةً فرعيّةً.",
+          "apres": "4. **الحكمُ**: الجملةُ **مركّبةٌ**، وفيها حالانِ تحملُ كلٌّ منهما نواةً فرعيّةً."
+        }
+      ],
+      "arbitrage": "confirmé par la session : «جالسًا» est le خبر de «كان» (اسمها التاء), pas une حال",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "(1) « ما شكل ما سُطّر؟ » : rien n'est souligné dans l'énoncé (texte brut), l'élève ne sait pas quel segment est visé. (2) La clé « مركّب حرفيّ يتضمّن إسنادًا » est contredite par l'explication elle-même : «على رأسِها» خبر مقدّم + «قفّتُها» مبتدأ مؤخّر = مركّب إسناديّ اسميّ, forme absente des options. Doute : je ne peux pas exclure que le manuel p.83-84 classe lui-même cette phrase dans la 6ᵉ forme ; d'où P1 et non P0.",
+      "preuve": "Le cours définit l'إسناديّ اسميّ par la présence d'un مبتدأ et d'un خبر (vérifie de la section 🏰 : « لا مبتدأَ فيه ولا فعلَ مُسنَدًا، فهو مركّبٌ اسميٌّ لا إسناديٌّ ») ; «قفّتُها» est مبتدأ, «على رأسِها» خبر : c'est la structure de «والنّاسُ من حَوْلِنا يبتسمونَ» que exercices/05-entrainement.json#4 classe إسناديّ اسميّ. Dans un مركّب حرفيّ يتضمّن إسنادًا (parallèle de la forme 3 du مفعول فيه, « المجرور فيه مشتمل على مركّب إسناديّ »), c'est le مجرور qui contient la نواة : ex. «عادتِ الأمُّ بقلبٍ يخفقُ فرحًا». Ici le مجرور «رأسِها» ne contient aucun إسناد.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "في «فخرجتْ منه صبيّةٌ ضئيلةُ الجسمِ وعلى رأسِها قفّتُها»، ما شكل ما سُطّر؟",
+          "apres": "في «فخرجتْ منه صبيّةٌ ضئيلةُ الجسمِ وعلى رأسِها قفّتُها»، ما شكل الحال «وعلى رأسِها قفّتُها»؟"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "مركّب حرفيّ يتضمّن إسنادًا",
+          "apres": "مركّب إسناديّ اسميّ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "«على رأسِها» جارّ ومجرور خبر مقدّم، و«قفّتُها» مبتدأ مؤخّر: فالمركّب الحرفيّ يتضمّن إسنادًا. وهذا ثالث الأشكال المركّبة في خلاصة ص 84، ولذلك الجملة مركّبة.",
+          "apres": "«قفّتُها» مبتدأ مؤخّر، و«على رأسِها» جارّ ومجرور خبر مقدّم: فالحال مبتدأ وخبر، أي مركّب إسناديّ اسميّ، وهو أوّل الأشكال المركّبة في خلاصة ص 84، ولذلك الجملة مركّبة. وليس مركّبًا حرفيًّا بسيطًا، لأنّ «على رأسِها» جزء من إسناد لا متمّم وحده."
+        }
+      ],
+      "arbitrage": "analyse de l'auditeur partagée par la session (واو الحال + خبر مقدّم + مبتدأ مؤخّر = مركّب إسناديّ اسميّ), mais la convention du manuel ص 83-84 pour « مركّب حرفيّ يتضمّن مركّبًا إسناديًّا » n'a pas pu être relue (101808P02.pdf > 10 Mo, hors de portée du connecteur) : clé non changée sur ce seul fondement",
+      "suite": "reporté à l'arbitrage du propriétaire : à vérifier sur le manuel 101808 ص 83-84 ; énoncé corrigé (segment visé nommé, rien n'était souligné)"
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Même confusion : «وَفِي قَلْبِهَا لَوْعَةٌ» (خبر مقدّم + مبتدأ مؤخّر, comme l'explique la question elle-même) est keyé « مركّب حرفيّ يتضمّن إسنادًا » ; la forme est إسناديّ اسميّ (rattachée par الواو والضمير). Même doute sur une éventuelle convention du manuel.",
+      "preuve": "«لَوْعَةٌ» مبتدأ مؤخّر مرفوع, «في قلبِها» خبر مقدّم : نواة اسميّة complète ; le مجرور «قلبِها» ne contient pas d'إسناد. Rattachement : واو + ضمير «ها» → la partie « ورابطها الواو والضمير » de la clé est juste, seule la forme est fausse.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "مركّب حرفيّ يتضمّن إسنادًا، ورابطها الواو والضمير",
+          "apres": "مركّب إسناديّ اسميّ، ورابطها الواو والضمير"
+        },
+        {
+          "champ": "explanation",
+          "avant": "«في قَلْبِهَا» خبر مقدّم و«لَوْعَةٌ» مبتدأ مؤخّر، فالمركّب الحرفيّ يتضمّن إسنادًا.",
+          "apres": "«في قَلْبِهَا» خبر مقدّم و«لَوْعَةٌ» مبتدأ مؤخّر، فالحال مركّب إسناديّ اسميّ."
+        }
+      ],
+      "arbitrage": "analyse de l'auditeur partagée par la session (واو الحال + خبر مقدّم + مبتدأ مؤخّر = مركّب إسناديّ اسميّ), mais la convention du manuel ص 83-84 pour « مركّب حرفيّ يتضمّن مركّبًا إسناديًّا » n'a pas pu être relue (101808P02.pdf > 10 Mo, hors de portée du connecteur) : clé non changée sur ce seul fondement",
+      "suite": "reporté à l'arbitrage du propriétaire : à vérifier sur le manuel 101808 ص 83-84"
+    },
+    {
+      "lieu": "cours.md § 🏰 ما الحالُ؟ وأشكالُها البسيطةُ والمركّبةُ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le tableau des six formes (et resume.md) illustre « مركّبٌ حرفيٌّ يتضمّنُ إسنادًا » par «وعلى رأسِها قفّتُها», qui est un إسناديّ اسميّ (voir exercices/02-boss.json#3). Exemple de remplacement où le مجرور porte la نواة (hors manuel : à signaler, la colonne s'intitule « مثالٌ من كتابِك »). Même doute de convention → P1.",
+      "preuve": "Voir exercices/02-boss.json#3. «عادتِ الأمُّ بقلبٍ يخفقُ فرحًا» : «بقلبٍ» جارّ ومجرور حالٌ من الأمّ, et le مجرور «قلبٍ» est décrit par la جملة «يخفقُ فرحًا» (نواة فعليّة) : le مركّب حرفيّ contient bien un مركّب إسناديّ.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| **مركّبةٌ**   | **مركّبٌ حرفيٌّ يتضمّنُ إسنادًا**        | _فخرجتْ منه صبيّةٌ ضئيلةُ الجسمِ **وعلى رأسِها قفّتُها**._      |",
+          "apres": "| **مركّبةٌ**   | **مركّبٌ حرفيٌّ يتضمّنُ إسنادًا**        | _عادتِ الأمُّ **بقلبٍ يخفقُ فرحًا**._      |"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "**مركّبٌ حرفيٌّ يتضمّنُ مركّبًا إسناديًّا** (_وعلى رأسِها قفّتُها_)",
+          "apres": "**مركّبٌ حرفيٌّ يتضمّنُ مركّبًا إسناديًّا** (_بقلبٍ يخفقُ فرحًا_)"
+        }
+      ],
+      "arbitrage": "analyse de l'auditeur partagée par la session (واو الحال + خبر مقدّم + مبتدأ مؤخّر = مركّب إسناديّ اسميّ), mais la convention du manuel ص 83-84 pour « مركّب حرفيّ يتضمّن مركّبًا إسناديًّا » n'a pas pu être relue (101808P02.pdf > 10 Mo, hors de portée du connecteur) : clé non changée sur ce seul fondement",
+      "suite": "reporté à l'arbitrage du propriétaire : à vérifier sur le manuel 101808 ص 83-84"
+    },
+    {
+      "lieu": "cours.md § 🏰 ما الحالُ؟ وأشكالُها البسيطةُ والمركّبةُ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Bloc « retenir » : « وثلاثةٌ **مركّبةٍ** » — avec «ثلاثةٌ» tanwīné (non مضاف), «مركّبة» est نعت et doit être مرفوع : «مركّبةٌ». Tashkeel faux.",
+      "preuve": "«ثلاثةٌ» منوّن مرفوع ⟵ ما بعده نعت تابع له في الرفع : «ثلاثةٌ مركّبةٌ» (la construction génitive exigerait «ثلاثةُ» sans tanwīn, comme dans « ثلاثةُ أشكالٍ بسيطةٍ » juste avant).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وثلاثةٌ **مركّبةٍ**",
+        "apres": "وثلاثةٌ **مركّبةٌ**"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 معاني الحالِ الثلاثةُ (clôture 🏆)",
+      "gravite": "P2",
+      "categorie": "hors-programme",
+      "constat": "« لم يبقَ من علمِ الإعرابِ في سنتِك إلّا اسمُ العددِ » : selon la fiche (autorité de scope : manuel révisé 101808), الحال est la 13ᵉ et dernière leçon de علم الإعراب et اسم العدد est absent du manuel de 8ème (chapitre 06-3adad = préparation à la 9ème).",
+      "preuve": "Fiche 8eme-base/arabe.md : tableau des treize leçons de علم الإعراب (درس 13 = الحال) et § « le numéral اسم العدد est absent du manuel (§2 quater) ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "لم يبقَ من علمِ الإعرابِ في سنتِك إلّا **اسمُ العددِ** — وقد لقيتَه في فصلٍ سابقٍ.",
+        "apres": "وبهذا الدرسِ يُختمُ علمُ الإعرابِ في سنتِك."
+      }
+    }
+  ],
+  "verdict": "33 clés justes ; un exemple résolu faux dans le cours («جَالِسًا» خبر كان présenté comme حال) et une confusion systématique إسناديّ اسميّ / حرفيّ يتضمّن إسنادًا (deux clés, tableau, résumé) à trancher contre le scan du manuel avant correction."
+}
