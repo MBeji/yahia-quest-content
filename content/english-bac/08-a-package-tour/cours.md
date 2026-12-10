@@ -159,7 +159,7 @@ Then the body, in **four moves**:
 
 Two vowels, and one rule decides between them.
 
-- **[æ]** is the short, wide-open vowel of _cat_, _bad_, _man_. Your mouth opens and the sound is full. It turns up **only in a syllable that carries the stress**.
+- **[æ]** is the short, wide-open vowel of _cat_, _bad_, _man_. Your mouth opens and the sound is full. In the words of this lesson it turns up **only in a syllable that carries the stress**.
 - **[ə]** — its name is **schwa** — is the weak, colourless vowel at the end of _teacher_ and at the start of _about_. It is the **commonest sound in English**, and it lives **only in syllables that carry no stress**.
 
 So the two never compete: **find the stress first, and the vowel follows.**
