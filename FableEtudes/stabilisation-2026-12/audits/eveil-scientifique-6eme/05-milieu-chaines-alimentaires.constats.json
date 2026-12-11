@@ -1,0 +1,42 @@
+{
+ "matiere": "eveil-scientifique-6eme",
+ "chapitre": "05-milieu-chaines-alimentaires",
+ "questions_auditees": 77,
+ "desaccords": 1,
+ "desaccords_leves": [
+  "exercices/05-entrainement.json#7 : ma réponse « البوصفّير » ne diffère de la clé « البوصفير » que par la shadda ; le correcteur de réponse libre (engine src/shared/content/free-answer.ts) retire le tashkeel U+064B–U+0652, donc accord de fond."
+ ],
+ "cours": {
+  "exactitude": "ok — chaque exemple, piège et « vérifie » re-dérivé (degrés des consommateurs, chaîne de l'étang, figure de la station d'épuration conforme au schéma du guide p.166 : ترسيب → ترشيح → كلور → تهوئة → خزّان, tableau des maladies conforme au guide p.150).",
+  "teste_donc_enseigne": "ok — tout notion testée est enseignée (milieu vivant/non vivant, producteur/consommateur, flèche « يتغذّى على », degrés, décomposeurs et bactérie en tête de chaîne, maillon absent, origine terrestre/marine, potabilisation, trois maladies, contagion et prévention) ; les maladies de carence citées en 08#9 (الكساح، فقر الدم، الإسقربوط) sont enseignées au chapitre 04-nutrition qui précède.",
+  "clarte_pour_l_age": "ok — phrases courtes, contextes familiers (jardin, oued, ماجل, صفاقس).",
+  "fidelite_fiche": "ok — conforme à eveil.md §7.37–§7.42 (flèche vers l'aliment, trois maladies, étapes de la station d'épuration)."
+ },
+ "constats": [
+  {
+   "lieu": "exercices/06-exams-2016-2026-construire-et-corriger-une-chaine-alimentaire.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'explication affirme une règle générale « le plus fort est en tête de chaîne », alors que le même fichier (#9) enseigne que ni la taille ni la force ne fixent la place : c'est la relation alimentaire. Juste dans la plupart des chaînes, mais critère à ne pas enseigner.",
+   "preuve": "Dans « البكتيريا ← الصقر ← … » (06#1) la tête de chaîne est la bactérie, qui n'est pas « الأقوى » ; la place dépend de qui mange qui.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "والشمس ليست حلقة لأنّها ليست كائنًا حيًّا، والحيوان الأقوى يكون في بداية السلسلة لا في نهايتها.",
+    "apres": "والشمس ليست حلقة لأنّها ليست كائنًا حيًّا، وقوّة الحيوان لا تحدّد مكانه في السلسلة، بل علاقة الأكل."
+   }
+  },
+  {
+   "lieu": "exercices/08-exams-2009-2026-eau-polluee-et-maladies-hydriques.json#5",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "« فلا أحد منهما مشترك » : « أحد » renvoie ici à deux symptômes (non humains) ; tournure plus juste : « فليس أيّ منهما مشتركًا ».",
+   "preuve": "Usage : « لا أحد » s'emploie surtout pour des personnes ; l'option c du même item dit déjà « ليس أيّ منهما مشتركًا ».",
+   "correction": {
+    "champ": "explanation",
+    "avant": "فلا أحد منهما مشترك.",
+    "apres": "فليس أيّ منهما مشتركًا."
+   }
+  }
+ ],
+ "verdict": "Chapitre juste : 77 clés vérifiées sans erreur, cours exact et fidèle à la fiche ; deux retouches mineures d'explication seulement."
+}
