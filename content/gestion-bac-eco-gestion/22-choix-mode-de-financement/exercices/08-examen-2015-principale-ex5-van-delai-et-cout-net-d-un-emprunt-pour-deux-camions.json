@@ -1,0 +1,226 @@
+{
+  "title": "🏛️ Bac 2015 · session principale · Dossier 3 ⭐⭐⭐⭐ : coût d'exploitation, VAN, délai de récupération et coût net d'un emprunt",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Pour livrer ses produits, la société de M. Ali peut acquérir deux camions : coût de fonctionnement (chauffeurs, carburant, entretien, assurance) de 50 000 D par an et amortissement annuel de 20 000 D. Quel est le coût d'exploitation annuel de cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 000 D"
+        },
+        {
+          "id": "b",
+          "text": "70 000 D"
+        },
+        {
+          "id": "c",
+          "text": "95 000 D"
+        },
+        {
+          "id": "d",
+          "text": "100 000 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Coût d'exploitation = coût de fonctionnement + amortissement = 50 000 + 20 000 = 70 000 D ✓. Piège courant : oublier l'amortissement (50 000 D), reprendre le paiement de la société de transport (95 000 D) ou le coût d'acquisition des camions (100 000 D).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La société de M. Ali veut financer 60 % du coût d'acquisition de deux camions (100 000 D) par un crédit bancaire et autofinancer le reste. Quel est le montant de l'autofinancement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 000 D"
+        },
+        {
+          "id": "b",
+          "text": "40 000 D"
+        },
+        {
+          "id": "c",
+          "text": "60 000 D"
+        },
+        {
+          "id": "d",
+          "text": "75 000 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Autofinancement = 40 % × 100 000 = 40 000 D ✓ (l'emprunt est de 60 % × 100 000 = 60 000 D). Piège courant : donner le montant de l'emprunt (60 000 D) ou confondre avec le taux d'impôt (25 % : 25 000 D).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une société peut confier ses livraisons à un transporteur pour 95 000 D par an, ou acheter deux camions : fonctionnement de 50 000 D par an, amortissement de 20 000 D par an. Quelle économie annuelle (avant impôt) réalise-t-elle avec les camions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 000 D"
+        },
+        {
+          "id": "b",
+          "text": "45 000 D"
+        },
+        {
+          "id": "c",
+          "text": "75 000 D"
+        },
+        {
+          "id": "d",
+          "text": "165 000 D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Coût des camions = 50 000 + 20 000 = 70 000 D. Économie = 95 000 − 70 000 = 25 000 D ✓. Piège courant : oublier l'amortissement (95 000 − 50 000 = 45 000 D), oublier le fonctionnement (75 000 D) ou additionner les deux coûts (165 000 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un emprunt de 60 000 D est remboursé sur 5 ans par annuités constantes de 15 425,55 D. Les intérêts de la 1re année sont de 5 400 D. Quel est le taux d'intérêt de l'emprunt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 %"
+        },
+        {
+          "id": "b",
+          "text": "10 %"
+        },
+        {
+          "id": "c",
+          "text": "25 %"
+        },
+        {
+          "id": "d",
+          "text": "40 %"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Taux = intérêts de la 1re année ÷ capital restant dû en début d'année = 5 400 ÷ 60 000 = 9 % ✓. Piège courant : reprendre le taux d'actualisation (10 %), le taux d'impôt (25 %) ou la part d'autofinancement (40 %).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux camions coûtent 100 000 D et rapportent un cash-flow net de 38 750 D par an pendant 5 ans, sans valeur résiduelle. Taux d'actualisation 10 % : (1 − (1 + i)⁻ⁿ) ÷ i vaut 3,790787 pour n = 5. Quelle est la VAN du projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−28 923 D"
+        },
+        {
+          "id": "b",
+          "text": "46 893 D"
+        },
+        {
+          "id": "c",
+          "text": "93 750 D"
+        },
+        {
+          "id": "d",
+          "text": "146 893 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Flux actualisés = 38 750 × 3,790787 = 146 893 D (arrondi). VAN = 146 893 − 100 000 = 46 893 D, positive : le projet est rentable ✓. Piège courant : oublier de retrancher l'investissement (146 893 D), ne pas actualiser (5 × 38 750 − 100 000 = 93 750 D) ou prendre un flux de 18 750 D, soit le résultat net sans l'amortissement (−28 923 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux camions coûtent 100 000 D et rapportent un cash-flow net constant de 38 750 D par an. Quel est le délai de récupération du capital investi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ans et 7 mois"
+        },
+        {
+          "id": "b",
+          "text": "2 ans et 10 mois"
+        },
+        {
+          "id": "c",
+          "text": "4 ans"
+        },
+        {
+          "id": "d",
+          "text": "5 ans et 4 mois"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cash-flow constant, sans actualisation : 100 000 ÷ 38 750 = 2,58 ans, soit 2 ans et 0,58 × 12 = 7 mois ✓. Piège courant : actualiser les flux (2 ans et 10 mois), diviser par l'économie avant impôt de 25 000 D (4 ans) ou par le résultat net de 18 750 D (5 ans et 4 mois).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société de M. Ali étudie l'acquisition de deux camions de livraison pour 100 000 D (durée du projet 5 ans, valeur résiduelle nulle, amortissement annuel de 20 000 D, impôt sur les bénéfices de 25 %, taux d'actualisation de 10 %). Financement : emprunt de 60 000 D, annuité de 15 425,55 D dont 5 400 D d'intérêts en 1re année. Quel est le flux net de trésorerie de la 1re année ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−15 425,55 D"
+        },
+        {
+          "id": "b",
+          "text": "−14 075,55 D"
+        },
+        {
+          "id": "c",
+          "text": "−10 425,55 D"
+        },
+        {
+          "id": "d",
+          "text": "−9 075,55 D"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Décaissement : annuité de 15 425,55 D. Économie d'impôt sur les intérêts : 5 400 × 0,25 = 1 350 D. Économie d'impôt sur l'amortissement : 20 000 × 0,25 = 5 000 D. Flux net = −15 425,55 + 1 350 + 5 000 = −9 075,55 D ✓. Piège courant : ne retenir que l'annuité (−15 425,55 D), oublier l'économie sur l'amortissement (−14 075,55 D) ou celle sur les intérêts (−10 425,55 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société de M. Ali étudie l'acquisition de deux camions de livraison pour 100 000 D (durée du projet 5 ans, valeur résiduelle nulle, amortissement annuel de 20 000 D, impôt sur les bénéfices de 25 %, taux d'actualisation de 10 %). Financement : apport de 40 000 D et emprunt de 60 000 D, annuité constante de 15 425,55 D ; intérêts : 5 400 ; 4 497,70 ; 3 514,19 ; 2 442,17 ; 1 273,68 D. Coefficients d'actualisation à 10 % pour n = 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921. Quel est le coût net de financement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−36 089,70 D"
+        },
+        {
+          "id": "b",
+          "text": "−76 089,70 D"
+        },
+        {
+          "id": "c",
+          "text": "−79 521,04 D"
+        },
+        {
+          "id": "d",
+          "text": "−95 043,63 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Époque 0 : −100 000 + 60 000 = −40 000 D. Flux nets des années 1 à 5 : −9 075,55 ; −9 301,13 ; −9 547,00 ; −9 815,01 ; −10 107,13 D (annuité, plus économies d'impôt sur les intérêts et sur l'amortissement de 5 000 D). Actualisés, leur somme est de −36 089,70 D. Coût net = −40 000 − 36 089,70 = −76 089,70 D ✓. Piège courant : oublier l'époque 0 (−36 089,70 D), oublier l'économie sur les intérêts (−79 521,04 D) ou celle sur l'amortissement (−95 043,63 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un gérant retient un projet si la VAN dépasse 30 000 D, si le délai de récupération ne dépasse pas 3 ans et 6 mois et si le coût de financement est inférieur à 80 000 D. Un autre projet affiche une VAN de 46 000 D, un délai de 3 ans et un coût de financement de 82 000 D. Que décide-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rejeté : la VAN est inférieure à 30 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Rejeté : le délai dépasse 3 ans et 6 mois"
+        },
+        {
+          "id": "c",
+          "text": "Rejeté : le coût de financement dépasse 80 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Retenu : la VAN est élevée, le coût compte moins"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La VAN (46 000 D) dépasse 30 000 D et le délai de 3 ans est inférieur à 3 ans et 6 mois, mais le coût de financement de 82 000 D dépasse 80 000 D : une condition échoue. Les trois doivent être remplies, donc le projet est rejeté ✓. Piège courant : compenser un coût trop élevé par une bonne VAN.",
+      "difficulty": 3
+    }
+  ]
+}

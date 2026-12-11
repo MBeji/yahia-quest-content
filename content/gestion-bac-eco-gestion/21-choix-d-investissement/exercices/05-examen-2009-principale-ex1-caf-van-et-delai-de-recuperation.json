@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 1 ⭐⭐ : justification de la CAF, VAN et délai de récupération",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "La société RUSPINA actualise ses flux au taux de 12 %. Le coefficient (1 + i)⁻ⁿ vaut 0,711780 pour n = 3. Sa CAF est de 34 000 D par an. Quelle est la valeur actuelle, à la date 0, de la CAF reçue à la fin de la 3e année ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21 760 D"
+        },
+        {
+          "id": "b",
+          "text": "24 200,52 D"
+        },
+        {
+          "id": "c",
+          "text": "34 000 D"
+        },
+        {
+          "id": "d",
+          "text": "47 767,55 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Valeur actuelle = flux × (1 + i)⁻ⁿ = 34 000 × 0,711780 = 24 200,52 D ✓. Piège courant : ne pas actualiser (34 000 D), multiplier par (1 + i)ⁿ au lieu de (1 + i)⁻ⁿ (47 767,55 D) ou retrancher 12 % par an de façon simple (21 760 D).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La société RUSPINA envisage un investissement de 100 000 D, durée de vie 5 ans, amorti linéairement, valeur résiduelle nulle, impôt sur les sociétés de 30 %. Sa capacité d'autofinancement (CAF) est de 34 000 D par an. Dotation annuelle = 100 000 ÷ 5 = 20 000 D. Quel est le résultat avant impôt qui permet de justifier cette CAF ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14 000 D"
+        },
+        {
+          "id": "b",
+          "text": "18 200 D"
+        },
+        {
+          "id": "c",
+          "text": "20 000 D"
+        },
+        {
+          "id": "d",
+          "text": "46 667 D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "CAF = résultat net + dotation, donc résultat net = 34 000 − 20 000 = 14 000 D. Ce résultat est après impôt à 30 % : résultat avant impôt = 14 000 ÷ 0,70 = 20 000 D, impôt = 6 000 D ✓. Piège courant : s'arrêter au résultat net (14 000 D), ajouter 30 % au lieu de diviser par 0,70 (18 200 D) ou diviser par 0,30 (46 667 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société RUSPINA investit 100 000 D pour une CAF constante de 34 000 D par an pendant 5 ans, sans valeur résiduelle. Taux d'actualisation 12 % : le coefficient (1 − (1 + i)⁻ⁿ) ÷ i vaut 3,604776 pour n = 5. Quelle est la VAN du projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−49 533,14 D"
+        },
+        {
+          "id": "b",
+          "text": "22 562,38 D"
+        },
+        {
+          "id": "c",
+          "text": "70 000 D"
+        },
+        {
+          "id": "d",
+          "text": "122 562,38 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Flux actualisés = 34 000 × 3,604776 = 122 562,38 D. VAN = 122 562,38 − 100 000 = 22 562,38 D, positive : le projet est rentable ✓. Piège courant : oublier de retrancher l'investissement (122 562,38 D), ne pas actualiser (5 × 34 000 − 100 000 = 70 000 D) ou partir du résultat net de 14 000 D (−49 533,14 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société RUSPINA investit 100 000 D pour une CAF constante de 34 000 D par an. Quel est le délai de récupération du capital investi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ans et 11 mois"
+        },
+        {
+          "id": "b",
+          "text": "3 ans et 4 mois"
+        },
+        {
+          "id": "c",
+          "text": "5 ans exactement"
+        },
+        {
+          "id": "d",
+          "text": "7 ans et 2 mois"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le délai se calcule sans actualisation, à cash-flow constant : 100 000 ÷ 34 000 = 2,94 an, soit 2 ans et 0,94 × 12 = 11,3 mois, environ 2 ans et 11 mois ✓. Piège courant : actualiser le flux (3 ans et 4 mois), diviser par la dotation de 20 000 D (5 ans) ou par le résultat net de 14 000 D (7 ans et 2 mois).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le projet de la société RUSPINA a une VAN positive de 22 562,38 D et un délai de récupération de 2 ans et 11 mois. Les dirigeants jugent le projet risqué et exigent un délai de récupération inférieur à 3 ans. Quelle décision prennent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rejeter : le délai de 2 ans et 11 mois dépasse la norme de 3 ans"
+        },
+        {
+          "id": "b",
+          "text": "Accepter : la VAN est positive et le délai respecte la norme de 3 ans"
+        },
+        {
+          "id": "c",
+          "text": "Rejeter : un délai si proche de 3 ans reste trop risqué malgré la VAN"
+        },
+        {
+          "id": "d",
+          "text": "Accepter : seule la VAN compte, le délai est sans importance ici"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le délai (2 ans et 11 mois) est inférieur à la norme de 3 ans : le critère de rejet ne joue pas. La VAN est positive : le projet est rentable. Il faut donc l'accepter ✓. Piège courant : comparer à tort 2 ans et 11 mois à 3 ans en le jugeant supérieur, ou ignorer la norme fixée par l'entreprise.",
+      "difficulty": 2
+    }
+  ]
+}

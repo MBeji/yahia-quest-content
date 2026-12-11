@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Dossier 2 ⭐⭐⭐ : cash-flow net, VAN avec valeur résiduelle, délai de récupération",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "La société lance le « Gel de jasmin » : investissement de 350 000 D, durée du projet 5 ans, amortissement annuel de 50 000 D, valeur résiduelle de 100 000 D, résultat annuel net d'impôts de 52 000 D, taux d'actualisation de 10 %. Quel est le cash-flow net annuel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 000 D"
+        },
+        {
+          "id": "b",
+          "text": "52 000 D"
+        },
+        {
+          "id": "c",
+          "text": "102 000 D"
+        },
+        {
+          "id": "d",
+          "text": "152 000 D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Cash-flow net = résultat net d'impôts + dotation aux amortissements = 52 000 + 50 000 = 102 000 D ✓. Piège courant : s'arrêter au résultat net (52 000 D), ne retenir que la dotation (50 000 D) ou ajouter la valeur résiduelle au flux annuel (152 000 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un projet dure 5 ans et rapporte 102 000 D par an, avec une valeur résiduelle de 100 000 D à la fin de la 5e année. Au taux de 10 %, (1 + i)⁻⁵ = 0,620921. Quelle est la valeur résiduelle actualisée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "62 092,10 D"
+        },
+        {
+          "id": "b",
+          "text": "100 000 D"
+        },
+        {
+          "id": "c",
+          "text": "161 051 D"
+        },
+        {
+          "id": "d",
+          "text": "56 447,40 D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La valeur résiduelle se reçoit à la fin de la 5e année : on l'actualise comme un flux de l'année 5. 100 000 × 0,620921 = 62 092,10 D ✓. Piège courant : l'ajouter sans l'actualiser (100 000 D), multiplier par (1 + i)ⁿ au lieu de (1 + i)⁻ⁿ (161 051 D) ou l'actualiser sur 6 ans au lieu de 5 (56 447,40 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société lance le « Gel de jasmin » : investissement de 350 000 D, durée du projet 5 ans, amortissement annuel de 50 000 D, valeur résiduelle de 100 000 D, résultat annuel net d'impôts de 52 000 D, taux d'actualisation de 10 %. Le cash-flow net annuel est de 102 000 D. Pour n = 5 à 10 %, (1 − (1 + i)⁻ⁿ) ÷ i = 3,790787 et (1 + i)⁻ⁿ = 0,620921. Quelle est la VAN du projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "36 660,27 D"
+        },
+        {
+          "id": "b",
+          "text": "98 752,37 D"
+        },
+        {
+          "id": "c",
+          "text": "136 660,27 D"
+        },
+        {
+          "id": "d",
+          "text": "448 752,37 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Flux actualisés = 102 000 × 3,790787 = 386 660,27 D. Valeur résiduelle actualisée = 100 000 × 0,620921 = 62 092,10 D. VAN = 386 660,27 + 62 092,10 − 350 000 = 98 752,37 D ✓. Piège courant : oublier la valeur résiduelle (36 660,27 D), oublier de retrancher l'investissement (448 752,37 D) ou ajouter la valeur résiduelle sans l'actualiser (136 660,27 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société lance le « Gel de jasmin » : investissement de 350 000 D, durée du projet 5 ans, amortissement annuel de 50 000 D, valeur résiduelle de 100 000 D, résultat annuel net d'impôts de 52 000 D, taux d'actualisation de 10 %. Le cash-flow net annuel est de 102 000 D. Quel est le délai de récupération du capital investi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ans et 5 mois"
+        },
+        {
+          "id": "b",
+          "text": "3 ans et 5 mois"
+        },
+        {
+          "id": "c",
+          "text": "6 ans et 9 mois"
+        },
+        {
+          "id": "d",
+          "text": "7 ans"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cash-flow constant, sans actualisation : 350 000 ÷ 102 000 = 3,43 ans, soit 3 ans et 0,43 × 12 = 5,2 mois, environ 3 ans et 5 mois ✓. Piège courant : diviser par la seule dotation de 50 000 D (7 ans), par le résultat net de 52 000 D (6 ans et 9 mois) ou retrancher la valeur résiduelle du coût (2 ans et 5 mois).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un gérant ne retient un projet que si sa VAN dépasse 90 000 D et si son délai de récupération ne dépasse pas 4 ans. Pour le « Gel de jasmin », la VAN est de 98 752,37 D et le délai de 3 ans et 5 mois. Que décide-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rejeter : la VAN est trop proche du seuil de 90 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Retenir : la VAN dépasse 90 000 D et le délai est inférieur à 4 ans"
+        },
+        {
+          "id": "c",
+          "text": "Rejeter : un délai de 3 ans et 5 mois reste trop long pour un projet risqué"
+        },
+        {
+          "id": "d",
+          "text": "Retenir : seule la VAN est un critère valable ici"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux conditions sont remplies : 98 752,37 est supérieur à 90 000 D, et 3 ans et 5 mois est inférieur à 4 ans. Le projet est retenu ✓. Piège courant : n'examiner qu'un critère, alors que le projet doit satisfaire les deux conditions à la fois.",
+      "difficulty": 3
+    }
+  ]
+}
