@@ -1,0 +1,112 @@
+{
+ "matiere": "culture-generale-economie-ar",
+ "chapitre": "01-notions-de-base",
+ "questions_auditees": 29,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok (définitions PIB, inflation, offre/demande, fonctions de la monnaie, dates 1776/1944/2002 justes)",
+  "teste_donc_enseigne": "lacunes : coût d'opportunité, récession (deux trimestres), limites du PIB (travail domestique), inflation par les coûts, sens d'action du taux directeur, concurrence pure et parfaite — testés en 03-revision#6 et 04-defi#1-5 sans être enseignés (constat P1)",
+  "clarte_pour_l_age": "ok (thème non scolaire, niveau grand public)",
+  "fidelite_fiche": "sans fiche (gradeSlug null)"
+ },
+ "constats": [
+  {
+   "lieu": "cours.md § 🧪 حُرّاس النظام الكبار",
+   "gravite": "P1",
+   "categorie": "non-enseigne",
+   "constat": "Six notions testées ne sont enseignées nulle part dans cours.md : كلفة الفرصة البديلة (04-defi#3), الركود et sa définition par deux trimestres (04-defi#4), le travail domestique hors PIB (04-defi#1), le relèvement des taux directeurs contre l'inflation (04-defi#2, le cours dit seulement que la BC fixe les taux), la concurrence pure et parfaite (04-defi#5), l'inflation par les coûts (03-revision#6).",
+   "preuve": "Recherche dans cours.md : aucune occurrence de « الفرصة البديلة », « الركود », « المنزلي », « بفعل الكلفة », « المنافسة » ; le cours ne dit pas dans quel sens agit le taux directeur.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "## 🧪 حُرّاس النظام الكبار",
+    "apres": "## 📉 مفاهيم للتعمّق\n\n- **كلفة الفرصة البديلة**: قيمة أفضل خيار نتخلّى عنه حين نختار؛ من يدرس أمسيته يتخلّى عن الخروج فيها.\n- **الركود**: تراجع النشاط؛ وتعريفه الشائع انخفاض الناتج المحلي الإجمالي الحقيقي خلال فصلين متتاليين.\n- **حدود الناتج المحلي الإجمالي**: لا يحتسب العمل المنزلي غير المأجور (التنظيف، رعاية الأطفال في البيت).\n- **مصدرا التضخم**: التضخم بفعل الطلب (طلب يفوق العرض) والتضخم بفعل الكلفة (ارتفاع كلفة الإنتاج ينعكس على أسعار البيع).\n- **مكافحة التضخم**: يرفع البنك المركزي أسعار الفائدة الرئيسية، فيغلو الاقتراض ويتباطأ الطلب.\n- **المنافسة التامة**: منتجات متجانسة، وبائعون ومشترون كثيرون جدًّا، ومعلومات تامة عن الأسعار، وحرية الدخول إلى السوق.\n\n## 🧪 حُرّاس النظام الكبار"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#6",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "L'explication conclut que « la quantité offerte et le prix évoluent en sens contraires » : énoncé comme règle générale, c'est l'inverse de la loi de l'offre (le long de la courbe d'offre, quantité offerte et prix varient dans le même sens). Ce qui fait baisser le prix ici, c'est le déplacement de l'offre. La clé est juste ; doute P0/P1 car le contexte (choc d'offre) rend le sens visé lisible.",
+   "preuve": "Loi de l'offre : ∂Qs/∂P > 0. Un déplacement de la courbe d'offre vers la droite à demande inchangée fait baisser le prix d'équilibre et monter la quantité échangée — ce n'est pas une relation générale entre quantité offerte et prix.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الكمية المعروضة والسعر يتحرّكان في اتجاهين متعاكسين، لا في الاتجاه نفسه.",
+    "apres": "زيادة العرض مع ثبات الطلب تُنزل سعر التوازن ولا ترفعه."
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#2",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "« والفخّ هو الاعتقاد بوجوب خفض الأسعار: فهذا على العكس يُنعش الطلب وبالتالي التضخم » : il manque « الفائدة » ; lu littéralement, la phrase dit que baisser les prix relance l'inflation, ce qui est faux. Le sens visé (baisser les taux d'intérêt) est récupérable par le contexte, d'où P1.",
+   "preuve": "Les options parlent de « أسعار الفائدة الرئيسية » ; « خفض الأسعار » seul désigne en arabe les prix des biens.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "والفخّ هو الاعتقاد بوجوب خفض الأسعار",
+    "apres": "والفخّ هو الاعتقاد بوجوب خفض أسعار الفائدة"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#5",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "« يُآكِل » est fautif (graphie et forme : la forme III s'écrirait يُؤاكِل et signifie « manger avec ») ; le sens visé « éroder » est « يأكل » ou « يُقلّص قيمة ».",
+   "preuve": "Règle de la hamza médiane après damma : support واو (يُؤاكل) ; et آكَلَ/يُؤاكِل = partager un repas.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "فالتضخم يُآكِل المدّخرات غير المستثمرة",
+    "apres": "فالتضخم يأكل قيمة المدّخرات غير المستثمرة"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#3",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "L'explication désigne une option par sa lettre (« الخيار «a» ») alors que les options sont mélangées à l'affichage ; la lettre est ici juste, mais ne correspond à rien pour l'élève.",
+   "preuve": "Option a = « الناتج الحقيقي يشمل التضخم، والناتج الاسمي يستبعده ».",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الخيار «a» يعكس المفهومين تمامًا: هذا هو الفخّ.",
+    "apres": "والخيار الذي يجعل الناتج الحقيقي شاملًا للتضخم يعكس المفهومين تمامًا: هذا هو الفخّ."
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#2",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« وريكاردو، معاصر سميث » : Ricardo (1772-1823) avait 18 ans à la mort de Smith (1790) et publie en 1817 ; c'est un successeur, pas un contemporain.",
+   "preuve": "Dates de vie et de publication des Principles (1817).",
+   "correction": {
+    "champ": "explanation",
+    "avant": "وريكاردو، معاصر سميث،",
+    "apres": "وريكاردو، الذي جاء بعد سميث،"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Distracteurs de remplissage absurdes (« تزيين المحافظ », « تحديد حالة طقس الأسواق ») qui n'encodent aucune idée fausse ; même remarque pour quiz.json#5 d (« تحدّد بمفردها معدّل البطالة ») dont la négation de l'énoncé n'est pas mise en relief. Les deux items (fonctions de la monnaie) se recoupent aussi.",
+   "preuve": "—",
+   "correction": {
+    "champ": "options.a.text",
+    "avant": "تزيين المحافظ",
+    "apres": "زيادة الإنتاج تلقائيًا"
+   }
+  },
+  {
+   "lieu": "exercices/03-revision.json#6",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "Calques de « à quoi correspond » : « إلى أيّ آلية تضخّم يتوافق ذلك؟ » (et 04-defi#6 « إلامَ يتوافق ») ; l'arabe dirait « بأيّ آلية تضخّم يتعلّق ذلك؟ ».",
+   "preuve": "—",
+   "correction": {
+    "champ": "prompt",
+    "avant": "إلى أيّ آلية تضخّم يتوافق ذلك؟",
+    "apres": "بأيّ آلية تضخّم يتعلّق ذلك؟"
+   }
+  }
+ ],
+ "verdict": "29/29 clés justes ; aucun P0, mais six notions testées en défi/révision manquent au cours et deux explications énoncent une règle fausse prises à la lettre (P1)."
+}
