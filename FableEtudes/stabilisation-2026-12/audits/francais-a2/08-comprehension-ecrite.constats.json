@@ -1,0 +1,85 @@
+{
+  "matiere": "francais-a2",
+  "chapitre": "08-comprehension-ecrite",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemple complet re-déroulé (invitation), règles des temps et connecteurs justes ; une coquille dans l'exemple (P1)",
+    "teste_donc_enseigne": "ok — repérage, temps du verbe (futur = pas encore réalisé), intention, mot en contexte : tout est enseigné ; le résumé ajoute une « méthode » et un « piège » absents du cours (P2)",
+    "clarte_pour_l_age": "ok (A2)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 📜 Combat d'entraînement — un exemple complet",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Coquille dans l'étape 1 de l'exemple résolu : « _Qui / qui ?_ » répète le même mot, alors que l'étape oppose l'auteur et le destinataire, comme le montre la suite (« Yassine écrit à Nour »).",
+      "preuve": "La table du Sort 1 distingue « l'auteur, le destinataire ». Il faut donc lire « Qui écrit ? / À qui ? ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "1. _Qui / qui ?_ → Yassine (signature) écrit à Nour (« Salut Nour »).",
+        "apres": "1. _Qui écrit ? À qui ?_ → Yassine (signature) écrit à Nour (« Salut Nour »)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-drill.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé définit un adjectif pluriel (« affamés ») par un infinitif, « Avoir très faim. », alors que les trois distracteurs sont des adjectifs accordés (« Très fatigués. », « Très contents. », « Perdus. »). La clé se repère donc à sa forme, et l'équivalence est grammaticalement bancale. L'explication reprend la même tournure (« le mot veut dire avoir très faim »).",
+      "preuve": "affamés = « qui ont très faim » ; on ne remplace pas un adjectif attribut par un infinitif (« nous étions avoir très faim » ne se dit pas).",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "Avoir très faim.",
+          "apres": "Qui ont très faim."
+        },
+        {
+          "champ": "explanation",
+          "avant": "« Affamés » est lié à « nous avons tout mangé » : le mot veut dire avoir très faim. La fatigue, la joie ou le fait d'être perdu n'expliquent pas le fait de tout manger.",
+          "apres": "« Affamés » est lié à « nous avons tout mangé » : être affamé, c'est avoir très faim. La fatigue, la joie ou le fait d'être perdu n'expliquent pas le fait de tout manger."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Deux défauts. L'explication présente « elle aimerait visiter » comme un « conditionnel/futur », alors que c'est un conditionnel seul, temps que le cours ne présente pas. Le distracteur « Tous ces pays sont déjà visités. » est maladroit : on attend « Lucie a déjà visité tous ces pays ».",
+      "preuve": "aimerait = aimer au conditionnel présent (radical aimer- + -ait).",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "Tous ces pays sont déjà visités.",
+          "apres": "Elle a déjà visité tous ces pays."
+        },
+        {
+          "champ": "explanation",
+          "avant": "Le Japon est annoncé au conditionnel/futur : « L'été prochain, elle aimerait visiter le Japon » : ce n'est donc pas encore fait. Le Maroc (« l'an dernier ») et l'Italie (« cette année ») sont au passé, donc déjà visités.",
+          "apres": "Le Japon est un souhait pour plus tard : « L'été prochain, elle aimerait visiter le Japon » ; ce n'est donc pas encore fait. Le Maroc (« l'an dernier ») et l'Italie (« cette année ») sont au passé composé, donc déjà visités."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication dit qu'on profite de l'offre « seulement avant cette date ». Or « jusqu'au 30 » inclut le 30, qui n'est pas « avant » lui-même.",
+      "preuve": "jusqu'à + date : la date limite est incluse.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "« Valable jusqu'au 30 » signifie que l'on peut profiter de l'offre seulement avant cette date : elle se termine le 30. « Jusqu'au » marque une limite de fin, pas un début ni une durée illimitée.",
+        "apres": "« Valable jusqu'au 30 » signifie que l'on peut profiter de l'offre jusqu'à cette date, le 30 compris : elle se termine le 30. « Jusqu'au » marque une limite de fin, pas un début ni une durée illimitée."
+      }
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le résumé contient deux puces que le cours n'enseigne pas. « Méthode » : lire d'abord la question, puis scanner le texte. « Piège » : ne pas confondre l'heure du rendez-vous et celle de l'événement, un point que teste 05-drill#1. Il faudrait les ajouter au cours, par exemple dans l'exemple complet, ou les retirer du résumé."
+    }
+  ],
+  "verdict": "Les 35 clés sont justes et les questions univoques. Il reste à corriger une coquille dans l'exemple du cours (P1) et quatre formulations perfectibles."
+}

@@ -1,0 +1,93 @@
+{
+  "matiere": "francais-b1",
+  "chapitre": "04-subjonctif-present",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — formation (radical de « ils » + terminaisons), deux radicaux, irréguliers et tableau indicatif/subjonctif re-vérifiés",
+    "teste_donc_enseigne": "une lacune : « il est probable que » + indicatif est testé (04-defi#3) sans être enseigné (P1) ; le « ne » explétif n'est pas expliqué (P2)",
+    "clarte_pour_l_age": "ok (B1)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "Le trou suit « bien que », et toutes les options commencent par « il » : complétée avec la clé, la phrase devient « Il travaille bien que il soit très fatigué », sans l'élision obligatoire (« bien qu'il »). C'est une faute dans l'énoncé d'une matière de langue. L'explication écrit d'ailleurs « bien qu'il soit fatigué ».",
+      "preuve": "Devant il ou elle, que s'élide toujours : « bien qu'il », jamais « bien que il ». Les quatre options (il est, il sera, il soit, il était) donnent la même faute. En plaçant l'élision dans l'énoncé, on garde les options telles quelles.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Complète : « Il travaille bien que ___ très fatigué. » (il est)",
+        "apres": "Complète : « Il travaille bien qu'___ très fatigué. » (il est)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Deux options sont défendables. « Il est probable que » se construit avec l'indicatif, au présent comme au futur : « Il est probable qu'il sera malade ; on verra demain » est correct, et c'est même la construction la plus courante. L'explication rejette pourtant « sera » au seul motif que « c'est le futur ». La règle sur « il est probable que » n'est d'ailleurs enseignée nulle part dans le cours : son tableau ne connaît que « il est possible que » et « il est certain que ».",
+      "preuve": "Première résolution : est ou sera (indicatif), donc null. Seconde résolution : « il est probable que » + indicatif (Grevisse, Bescherelle) ; le futur y est très fréquent (« il est probable qu'il pleuvra »). Le contexte « on verra demain » n'exclut pas la lecture future (il sera probablement malade, on le saura demain). Seul l'imparfait se heurte au contexte, et seul le subjonctif contredit la règle. Les deux formes de l'indicatif, présent et futur, restent donc défendables. Correction : remplacer « sera » par un distracteur sans ambiguïté et enseigner la règle.",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "sera",
+          "apres": "être"
+        },
+        {
+          "champ": "explanation",
+          "avant": "Le piège courant : « il est probable que » exprime une quasi-certitude → indicatif (il est malade), alors que « il est possible que » appellerait le subjonctif. « soit » serait le subjonctif, « sera » le futur, « était » l'imparfait.",
+          "apres": "Le piège courant : « il est probable que » exprime une quasi-certitude → indicatif (il est malade), alors que « il est possible que » appellerait le subjonctif. « soit » serait le subjonctif, « être » l'infinitif, et « était » l'imparfait, qui ne va pas avec « on verra demain »."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| **il est possible que**           | **subjonctif** | _Il est possible qu'il **réussisse**._  |",
+          "apres": "| **il est possible que**           | **subjonctif** | _Il est possible qu'il **réussisse**._  |\n| **il est probable que**           | **indicatif**  | _Il est probable qu'il **est** malade._ |"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4 · 02-revision.json#3 · 02-revision.json#5 · 03-boss.json#6 · 05-drill.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Cinq distracteurs de remplissage répètent un mot qui suit déjà le trou : « partons tôt » (trou suivi de « tôt »), « partez déjà » (suivi de « déjà »), « ayons du retard » (suivi de « en retard »), « manquons le train » (suivi de « le train »), « travaillions ensemble » (suivi de « ensemble »). Insérés, ils donnent « partions tôt tôt », etc. On les élimine sans connaître la notion. Le dernier contient même la bonne forme verbale. Il faudrait les remplacer par l'infinitif, comme dans les autres items du chapitre.",
+      "correction": [
+        {
+          "champ": "exercices/01-pratique.json#4 options.c.text",
+          "avant": "partons tôt",
+          "apres": "partir"
+        },
+        {
+          "champ": "exercices/02-revision.json#3 options.d.text",
+          "avant": "partez déjà",
+          "apres": "partir"
+        },
+        {
+          "champ": "exercices/02-revision.json#5 options.a.text",
+          "avant": "ayons du retard",
+          "apres": "avoir"
+        },
+        {
+          "champ": "exercices/03-boss.json#6 options.d.text",
+          "avant": "manquons le train",
+          "apres": "manquer"
+        },
+        {
+          "champ": "exercices/05-drill.json#4 options.d.text",
+          "avant": "travaillions ensemble",
+          "apres": "travailler"
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § 🛡️ Quand dégainer le subjonctif",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le « ne » explétif apparaît dans l'exemple du cours (« J'ai peur qu'il ne soit en retard ») et dans 04-defi#5 (« avant qu'il ne fasse »), mais le cours ne l'explique jamais. Seule l'explication de 04-defi#5 dit qu'il est « facultatif ». Il suffirait d'une phrase disant que ce « ne » n'est pas une négation."
+    }
+  ],
+  "verdict": "Les clés sont justes, sauf un item à deux réponses défendables (P1, « il est probable que », non enseigné). Une faute d'élision dans l'énoncé du quiz (P0) et cinq distracteurs de remplissage sont à corriger."
+}

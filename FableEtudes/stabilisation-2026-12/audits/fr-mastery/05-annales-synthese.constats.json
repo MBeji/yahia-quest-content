@@ -1,0 +1,73 @@
+{
+  "matiere": "fr-mastery",
+  "chapitre": "05-annales-synthese",
+  "questions_auditees": 26,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — méthodologie juste ; paronymes, valeurs de la ponctuation, concordance (« je croyais qu'il viendrait ») vérifiés.",
+    "teste_donc_enseigne": "partiel — le subjonctif après un sentiment (02#4), la conséquence voulue « de sorte que » + subjonctif (03#4), le subjonctif imparfait (quiz#8) et le conditionnel passé 2e forme / irréel du passé par inversion (03#3) ne sont enseignés ni ici ni dans 03-grammaire (constat P1).",
+    "clarte_pour_l_age": "ok pour le niveau « perfectionnement » annoncé ; cours méthodologique sans exemple résolu ni vérification sur place.",
+    "fidelite_fiche": "sans fiche (gradeSlug null, module hors programme)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 3. Vérifier la correction (grammaire)",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Quatre formes testées aux niveaux d3 ne sont enseignées nulle part dans le module (ni ce cours ni 03-grammaire) : subjonctif après l'expression d'un sentiment (« Il est étonnant que… », 02-palier2#4), conséquence voulue « de sorte que » + subjonctif (03-palier3#4), subjonctif imparfait (« sans qu'il en eût conscience », quiz#8), conditionnel passé 2e forme / irréel du passé par inversion (« Eût-il osé… », 03-palier3#3). Le cours limite le subjonctif au « doute, volonté, concession ».",
+      "preuve": "grep sur les cinq cours.md du module : aucune occurrence de « sentiment », « de sorte que », « sans que », « 2e forme / deuxième forme », « imparfait du subjonctif ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **Modes et temps** : le subjonctif après l'expression du doute, de la volonté, de la concession ; le conditionnel d'hypothèse ou d'information non confirmée ; l'imparfait/passé simple dans le récit.",
+        "apres": "- **Modes et temps** : le subjonctif après l'expression du doute, de la volonté, du sentiment (_il est étonnant que_), de la concession, et après _sans que_ ; le conditionnel d'hypothèse ou d'information non confirmée ; l'imparfait/passé simple dans le récit. _De sorte que_ prend l'indicatif pour une conséquence réelle (_de sorte qu'on ne pouvait rien lui reprocher_) et le subjonctif pour une conséquence recherchée (_de sorte qu'on ne pût rien lui reprocher_).\n- **Formes soutenues** : après un verbe au passé, la langue littéraire emploie le subjonctif imparfait (_sans qu'il en **eût** conscience_). Le conditionnel passé 2e forme, de même forme que le plus-que-parfait du subjonctif, exprime l'irréel du passé : _**Eût-il osé**, on l'**eût** admiré_ = _S'il avait osé, on l'aurait admiré_."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/*.json et quiz.json (chapitre)",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Fuite par la forme systémique : la clé est strictement l'option la plus longue dans 17 questions sur 26 (65 %), et 9 sur 9 dans le palier 3 ; elle est souvent la seule à porter une justification (« commandé par « sans que » », « (la déresponsabilisation aboutit…) »).",
+      "preuve": "Comptage par script des longueurs d'options (strictement la plus longue) : quiz 3/8, palier1 4/6, palier2 4/6, palier3 6/6.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/02-palier2.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne les options par leur lettre (« b : on dirait « parce que » », « c », « d ») alors que l'ordre des options est mélangé à l'affichage.",
+      "preuve": "« Ce n'est pas une cause (b : on dirait « parce que »), ni un but (c : « afin que »), ni une condition (d : « si »). »",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Ce n'est pas une cause (b : on dirait « parce que »), ni un but (c : « afin que »), ni une condition (d : « si »).",
+        "apres": "Ce n'est pas une cause (on dirait « parce que »), ni un but (« afin que »), ni une condition (« si »)."
+      }
+    },
+    {
+      "lieu": "quiz.json#5, exercices/02-palier2.json#1-#3, exercices/03-palier3.json#1, #3, #4, #6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explications où les distracteurs sont cités par des fragments tronqués et agrammaticaux, d'une lecture pénible : « Il n'y a pas d'affaiblissement « gradation descendante » » (quiz#5) ; « « disparaît dès » inverse la thèse » (02#1) ; « « Vérifier l'exactitude d'une » » (02#2) ; « Ce n'est pas une citation « Ils introduisent une citation… » » (02#3) ; « « célèbre » prend l'éloge… » (03#1) ; « des passés simples de faits réels « simples de l'indicatif énonçant » » (03#3) ; « ni d'une cause « fait certain et accompli » » (03#4) ; « « Admirer » et « estimer » sont strictement synonymes ; la… nie une nuance » (03#6).",
+      "preuve": "Lecture des explications : fragments coupés en milieu de syntagme, sans sens autonome.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/01-palier1.json#5, exercices/02-palier2.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé annonce un piège de paronyme (« sans le confondre avec son paronyme ») mais aucune option n'est un paronyme de la clé : dissipation, dissertation, dissension ne sont pas des paronymes de « dissimulation » (le vrai serait « simulation ») ; délateur, détracteur, correcteur ne le sont pas de « colporteur ». La consigne promet une difficulté absente.",
+      "preuve": "Paronymes = mots de forme et de prononciation très proches, de sens différent ; ici seule la finale ou le préfixe est commun.",
+      "correction": null
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Deux distracteurs sur trois (« confitures », « conjugaisons ») sont des intrus absurdes que l'explication reconnaît comme tels ; seul « conjonctures » encode une vraie confusion.",
+      "preuve": "Explication : « des intrus sans rapport sémantique ».",
+      "correction": null
+    }
+  ],
+  "verdict": "Aucune clé fausse ni ambiguë ; à corriger : quatre formes verbales soutenues testées sans être enseignées, une fuite par la longueur systémique et des explications mal rédigées (fragments, lettres)."
+}

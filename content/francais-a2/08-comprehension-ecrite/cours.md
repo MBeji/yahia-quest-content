@@ -72,7 +72,7 @@ Lis ce courriel, puis suis le raisonnement :
 
 **Question : Pourquoi Yassine écrit-il ce courriel ?**
 
-1. _Qui / qui ?_ → Yassine (signature) écrit à Nour (« Salut Nour »).
+1. _Qui écrit ? À qui ?_ → Yassine (signature) écrit à Nour (« Salut Nour »).
 2. _Quand ?_ → _samedi soir_, rendez-vous à _19 h_ (présent/futur : c'est un **projet**).
 3. _Connecteurs_ → _d'abord… puis_ = l'ordre des étapes.
 4. _Intention_ → le verbe clé est **« je t'écris pour t'inviter »** → le but est **une invitation**.
