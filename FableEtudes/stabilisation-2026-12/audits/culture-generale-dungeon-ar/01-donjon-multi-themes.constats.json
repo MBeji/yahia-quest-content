@@ -1,0 +1,76 @@
+{
+ "matiere": "culture-generale-dungeon-ar",
+ "chapitre": "01-donjon-multi-themes",
+ "questions_auditees": 17,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok (cours méta : règles de la zanzana, aucun fait affirmé faux ; Sydney ≠ capitale exact)",
+  "teste_donc_enseigne": "par conception, le cours n'enseigne aucun des 17 faits testés (donjon de révision multi-domaines, chaque explication sert de mini-leçon) ; non relevé comme constat car c'est le format déclaré par chapter.json",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "sans fiche (gradeSlug null)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/01-donjon-boss.json#5",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'explication affirme qu'une vitesse de 300 000 km/h serait « plus lente de centaines de milliers de fois » que 300 000 km/s ; le rapport réel est 3 600.",
+   "preuve": "300 000 km/s = 300 000 × 3 600 km/h = 1 080 000 000 km/h ; 1 080 000 000 / 300 000 = 3 600 (vérifié en python). Même valeur numérique, seule l'unité change : le facteur est exactement le nombre de secondes dans une heure, 3 600, et non des centaines de milliers.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "300 000 كم/ساعة سيكون أبطأ بمئات آلاف المرّات.",
+    "apres": "300 000 كم/ساعة سيكون أبطأ بـ 3 600 مرّة (عدد الثواني في الساعة)."
+   }
+  },
+  {
+   "lieu": "exercices/02-donjon-elite.json#6",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "L'explication dit que l'ONU est née le 24 octobre 1945 « après la ratification de la Charte par les 51 États fondateurs ». La Charte est entrée en vigueur après ratification par les cinq membres permanents et la majorité des autres signataires (29 ratifications), pas par les 51. Détail périphérique (la clé 1945 est juste), d'où P1 plutôt que P0.",
+   "preuve": "Art. 110 de la Charte : entrée en vigueur au dépôt des ratifications de la Chine, de la France, de l'URSS, du Royaume-Uni, des États-Unis et de la majorité des autres États signataires — atteint le 24 octobre 1945 ; la Pologne, 51e membre originel, n'a signé que le 15 octobre et l'ensemble des 51 n'avait pas ratifié à cette date.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "بعد مصادقة الدول المؤسِّسة الإحدى والخمسين على ميثاقها",
+    "apres": "بعد دخول ميثاقها حيّز التنفيذ إثر مصادقة الأعضاء الخمسة الدائمين وأغلبية الدول الموقِّعة"
+   }
+  },
+  {
+   "lieu": "exercices/01-donjon-boss.json#6",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« من أيّ بلدٍ كان موتسارت » : au passé, Salzbourg (1756) était une principauté ecclésiastique du Saint-Empire, ni l'Autriche ni l'Allemagne actuelles ; l'explication le reconnaît. La réponse « النمسا » reste la seule défendable au sens courant, mais l'énoncé gagnerait à dire « في أيّ بلدٍ تقع اليوم مدينة سالزبورغ، مسقط رأس موتسارت ».",
+   "preuve": "Salzbourg n'est rattaché à l'Autriche qu'en 1805/1816.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "الفنون — من أيّ بلدٍ كان فولفغانغ أماديوس موتسارت، مؤلّف أوبرا «الناي السحري»؟",
+    "apres": "الفنون — إلى أيّ بلدٍ اليوم تنتمي سالزبورغ، مسقط رأس فولفغانغ أماديوس موتسارت مؤلّف أوبرا «الناي السحري»؟"
+   }
+  },
+  {
+   "lieu": "exercices/02-donjon-elite.json#1",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "« الملك يوحنا (جون) المفتقِر إلى الأرض » calque lourd de « Jean sans Terre » ; l'usage arabe courant est « يوحنا (جون) بلا أرض ».",
+   "preuve": "—",
+   "correction": {
+    "champ": "prompt",
+    "avant": "الملك يوحنا (جون) المفتقِر إلى الأرض",
+    "apres": "الملك يوحنا (جون) بلا أرض"
+   }
+  },
+  {
+   "lieu": "cours.md § titre",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "« قفازٌ من المعارف » calque de l'anglais « gauntlet » (épreuve) : en arabe قفاز = gant, l'image ne passe pas ; « سلسلة تحدّيات » ou « مضمار » serait idiomatique.",
+   "preuve": "—",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "قفازٌ من الثقافة العامة",
+    "apres": "مضمارٌ من الثقافة العامة"
+   }
+  }
+ ],
+ "verdict": "17/17 clés justes ; un P0 d'explication (facteur 3 600 annoncé comme « centaines de milliers ») et un P1 factuel périphérique sur l'entrée en vigueur de la Charte de l'ONU."
+}
