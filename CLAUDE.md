@@ -19,6 +19,12 @@ bilan du chantier de stabilisation, liste unique de ce qui attend le propriétai
 du moteur. Les rapports de justesse et de lisibilité du corpus restent ici
 (`FableEtudes/stabilisation-2026-12/`).
 
+📣 **Marketing : [`na9ra-marketing/`](na9ra-marketing/README.md)** — le harnais de campagne qui fait
+connaître la plateforme aux parents (Facebook, Instagram) : trois compétences (`na9ra-campagne`,
+`na9ra-tournee-groupes`, `na9ra-contenu-et-boost`) rangées dans `na9ra-marketing/.claude/skills/`, donc
+chargées **seulement** quand la session est ouverte dans ce dossier, sur le poste de Mohamed. Une
+session de contenu n'y touche pas ; rien n'en sort vers le moteur (tactique et identifiants de la Page).
+
 🧭 **Pilotage unique du contenu scolaire : [`FableEtudes/PILOTAGE.md`](FableEtudes/PILOTAGE.md)** — à lire
 AVANT toute action de contenu, à mettre à jour DANS la PR qui fait avancer un couple. **Priorité
 fixée par Mohamed le 2026-11-03 : le Bac, matières principales d'abord** (`PILOTAGE.md` § 0).
