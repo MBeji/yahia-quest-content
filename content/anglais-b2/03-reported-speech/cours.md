@@ -22,6 +22,7 @@ When the reporting verb (_said_, _told_, _asked_) is in the **past**, the verb i
 | present continuous (_"I am working"_) | → past continuous (\*she said she **was working\***) |
 | past simple (_"I worked"_)            | → past perfect (\*she said she **had worked\***)     |
 | present perfect (_"I have worked"_)   | → past perfect (\*she said she **had worked\***)     |
+| present perfect continuous (_"I have been working"_) | → past perfect continuous (_she said she **had been working**_) |
 | _will_ (_"I will go"_)                | → _would_ (\*she said she **would go\***)            |
 | _can_ (_"I can help"_)                | → _could_ (\*she said she **could help\***)          |
 | _must_ (_"I must leave"_)             | → _had to_ (\*she said she **had to leave\***)       |

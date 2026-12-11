@@ -1,0 +1,265 @@
+{
+ "matiere": "anglais-c1",
+ "chapitre": "02-cleft-sentences",
+ "questions_auditees": 35,
+ "desaccords": 3,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "P0 : règle d'accord fausse (cours § Agreement + résumé) ; P1 : interdiction du to-infinitif après All/What…did was sur-généralisée",
+  "teste_donc_enseigne": "ok (It/Wh/All/reverse clefts, temps, raison, contraste not X but Y, anticipatory it)",
+  "clarte_pour_l_age": "ok (niveau C1)",
+  "fidelite_fiche": "sans fiche (thème hors programme scolaire)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/05-drill.json#6",
+   "gravite": "P0",
+   "categorie": "cle-fausse",
+   "constat": "Aucune option ne complète la phrase : la clé « what » donne « However, what that derailed the project was… », agrammatical (Wh-cleft + « that » parasite). L'explication cite d'ailleurs la phrase SANS « that ».",
+   "preuve": "Substitution des 4 options dans « However, ___ that derailed the project was the sudden withdrawal… » : a « it was what that derailed… was » (double cadre), b « all what that derailed… » (all what + that), c « what that derailed the project was… » (une relative « that » ne peut suivre le pronom « what » qui est déjà sujet de derailed), d « it that derailed the project was… » (sujet « it » + relative + was : pas un It-cleft, qui exige « It was X that… »). Aucune n'est grammaticale ; l'explication réécrit la phrase « What derailed the project was… », donc l'énoncé est fautif. En retirant « that » du gabarit, seule « what » marche.",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "Complete the formal academic sentence to identify the cause: \"Many observers blamed mismanagement. However, ___ that derailed the project was the sudden withdrawal of government funding.\"",
+     "apres": "Complete the formal academic sentence to identify the cause: \"Many observers blamed mismanagement. However, ___ derailed the project was the sudden withdrawal of government funding.\""
+    },
+    {
+     "champ": "explanation",
+     "avant": "but the sentence as given continues with \"that derailed\", so the slot before \"that\" needs the focused element, not just \"it\".",
+     "apres": "and \"It derailed the project was…\" has no cleft frame at all."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/05-drill.json#4",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "« Find the INCORRECT cleft » sans réponse : la clé d « What I did was to consider all the options » est grammaticale (to-infinitif facultatif après « What/All … did was »). Les trois autres phrases sont correctes aussi.",
+   "preuve": "Swan, Practical English Usage (cleft sentences : « What I did was (to) … ») et Hewings, Advanced Grammar in Use (source du chapitre) donnent l'infinitif avec ou sans « to » après « What X did was » ; l'infinitif nu est plus fréquent, pas obligatoire. Doute P0/P1 : la règle prescriptive du cours (« not to ») est sur-généralisée, d'où P1.",
+   "correction": [
+    {
+     "champ": "options.d.text",
+     "avant": "What I did was to consider all the options.",
+     "apres": "All what I did was consider all the options."
+    },
+    {
+     "champ": "explanation",
+     "avant": "\"I did\" is wrong: after \"All/What [subject] did was\", the verb takes the bare infinitive, not the to-infinitive. Correct: What I did was consider all the options. The use of \"to consider\" (to-infinitive) after \"did was\" is the classic learner error for this cleft type. \"she objected\", \"poor planning\" and \"needs reviewing\" are all correctly formed — a Wh-cleft, an It-cleft with a because-clause, and an It-cleft in the present tense.",
+     "apres": "\"All what I did…\" is wrong: an All-cleft never takes \"what\" after All — the correct form is \"All I did was consider all the options\" (or the Wh-cleft \"What I did was consider all the options\"). \"What she objected to was the lack of transparency\", \"It was because of poor planning that the launch failed\" and \"It is the budget that needs reviewing\" are all correctly formed — a Wh-cleft, an It-cleft with a because-phrase, and an It-cleft in the present tense."
+    }
+   ]
+  },
+  {
+   "lieu": "cours.md § 🔮 Type 3: All-cleft (limiting cleft)",
+   "gravite": "P1",
+   "categorie": "cours-faux",
+   "constat": "Règle sur-généralisée : le cours barre « to argue » comme faux ; après « All/What + sujet + did + was », l'infinitif nu est l'usage courant mais le to-infinitif est correct (Swan, Hewings). Cette règle fonde des clés/distracteurs (quiz#4, 01#4, 02#6, 05#4, 05#5) qui déclarent faux un énoncé grammatical. Doute P0/P1 (norme pédagogique vs grammaire), d'où P1.",
+   "preuve": "Swan PEU « What I did was (to) give him a good talking-to » ; Cambridge Grammar of English : « All I did was (to) ask ». Le chapitre cite Hewings, qui note aussi « What he did was (to) … ».",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "> ⚠️ Trap: \"All I did was complain\" does NOT need _to_ before the verb — the base form (bare infinitive) follows _was_ directly when the focused element is a verb action: _All he did was **argue**_, not ~~to argue~~.",
+     "apres": "> ⚠️ Trap: after \"All/What + subject + did + was\", the focused verb normally takes the **bare infinitive**: _All he did was **argue**_. The to-infinitive (_All he did was to argue_) is also grammatical, but heavier and less common — and never use _-ing_ or a past form here (~~was arguing~~ in this sense, ~~was argued~~)."
+    },
+    {
+     "champ": "resume.md",
+     "avant": "- ⚠️ All-cleft with verb action: \\*All she did was **cry\\***, NOT _to cry_.",
+     "apres": "- ⚠️ All-cleft with verb action: _All she did was **cry**_ (bare infinitive, the usual form; _to cry_ is possible but heavier), never ~~cried~~."
+    },
+    {
+     "champ": "resume.md",
+     "avant": "  - After _was_, use **bare infinitive** (not _to_-infinitive) for actions.",
+     "apres": "  - After _was_, the **bare infinitive** is the usual form for actions (_to_-infinitive possible but heavier)."
+    }
+   ]
+  },
+  {
+   "lieu": "quiz.json#4",
+   "gravite": "P1",
+   "categorie": "distracteur-juste",
+   "constat": "Le distracteur « to stare » donne « All she did was to stare at the ceiling », grammatical (infinitif avec ou sans to). Deux réponses défendables.",
+   "preuve": "Voir constat cours.md § Type 3 (Swan, Hewings).",
+   "correction": [
+    {
+     "champ": "options.a.text",
+     "avant": "to stare",
+     "apres": "stares"
+    },
+    {
+     "champ": "explanation",
+     "avant": "After \"All [subject] did was\" the focused verb uses the bare infinitive (no to): All she did was stare. \"to stare\" (to-infinitive) is the most common learner error here. \"staring\" (gerund/present participle) and \"stared\" (past tense) are both wrong after was in this All-cleft structure.",
+     "apres": "After \"All [subject] did was\" the focused verb uses the bare infinitive: All she did was stare. \"stares\" (present tense with -s), \"staring\" (gerund/present participle) and \"stared\" (past tense) are all wrong after was in this All-cleft structure."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/01-pratique.json#4",
+   "gravite": "P1",
+   "categorie": "distracteur-juste",
+   "constat": "« All she did was to listen » est grammatical : deux options correctes pour « Choose the correct All-cleft ».",
+   "preuve": "Infinitif avec ou sans to après « All X did was » (Swan PEU, Hewings).",
+   "correction": [
+    {
+     "champ": "options.a.text",
+     "avant": "All she did was to listen.",
+     "apres": "All she did was listening."
+    },
+    {
+     "champ": "explanation",
+     "avant": "After \"All [subject] did was\", use the bare infinitive: All she did was listen. \"to listen\" (to-infinitive) is the classic learner trap here. \"listened\" (past tense after was) is ungrammatical. \"All what\" is never correct — the relative pronoun in this structure is simply dropped or just \"All\".",
+     "apres": "After \"All [subject] did was\", use the bare infinitive: All she did was listen. \"listening\" (an -ing form after did was) is a classic learner trap here. \"listened\" (past tense after was) is ungrammatical. \"All what\" is never correct — the relative pronoun in this structure is simply dropped or just \"All\"."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/05-drill.json#5",
+   "gravite": "P1",
+   "categorie": "distracteur-juste",
+   "constat": "« All she did was to resign » est grammatical : deux options correctes.",
+   "preuve": "Infinitif avec ou sans to après « All X did was » (Swan PEU, Hewings).",
+   "correction": [
+    {
+     "champ": "options.c.text",
+     "avant": "All she did was to resign.",
+     "apres": "All she did was resigned."
+    },
+    {
+     "champ": "explanation",
+     "avant": "\"To resign\" (to-infinitive) after \"did was\" is the common error — the bare infinitive is required.",
+     "apres": "\"resigned\" (a past form after \"did was\") is ungrammatical — the bare infinitive is needed."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/02-revision.json#6",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "La clé (All-cleft, qui rend « simply ») est juste, mais l'explication affirme que « to resign » est fautif et l'infinitif nu « required » : faux.",
+   "preuve": "« What she did was to resign » est grammatical (Swan, Hewings) ; il est moins bon ici parce qu'il ne rend pas « simply » (valeur limitative de All).",
+   "correction": {
+    "champ": "explanation",
+    "avant": "The bare infinitive (resign, not to resign) is required after All…did was. \"What she did was to resign\" uses \"to resign\" which is the common error.",
+    "apres": "\"All\" carries the limiting meaning of \"simply\" (nothing more than resigning). \"What she did was to resign\" is grammatical but neutral: it loses the idea of \"simply\"."
+   }
+  },
+  {
+   "lieu": "cours.md § 🧱 Agreement in It-clefts",
+   "gravite": "P0",
+   "categorie": "cours-faux",
+   "constat": "Règle fausse : « The verb be in the cleft agrees with the focused element, not with it ». Dans un It-cleft, be reste « is/was » (accord avec it) ; c'est le verbe de la relative qui s'accorde avec l'élément focalisé. Les propres exemples du cours (It is your words) et la question 03-boss#5 (« It are » déclaré faux) le contredisent. L'affirmation que « It is the judges that decides » est « common in speech » est également fausse.",
+   "preuve": "It is your words that wound me : be = « is » (singulier) malgré « words » pluriel ; wound (pluriel) s'accorde avec words. Quirk et al. / Swan : « It is/was » invariable en tête de cleft ; *It are the students… est agrammatical, ce que 03-boss#5 enseigne justement. « the judges that decides » n'est pas un usage natif courant.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "The verb **be** in the cleft agrees with the **focused element**, not with \"it\":",
+     "apres": "In an It-cleft, **be stays singular** (_It is / It was_ — it agrees with \"it\"); it is the **verb of the relative clause** that agrees with the **focused element**:"
+    },
+    {
+     "champ": "cours.md",
+     "avant": "_It is **your words** that wound me._ (plural subject after that → wound)\n_It was **the judges** who decided._ (plural focused element)\n\nBut in practice, native speakers often use _It is/was_ regardless: _It is the judges that decides_ is common in speech (though prescriptively incorrect).",
+     "apres": "_It is **your words** that wound me._ (words = plural → wound, but still _It is_)\n_It is **the students** who decide the pace._ (not ~~who decides~~, and never ~~It are~~)"
+    }
+   ]
+  },
+  {
+   "lieu": "resume.md",
+   "gravite": "P0",
+   "categorie": "cours-faux",
+   "constat": "Même règle fausse dans le résumé : « verb be agrees with the focused noun » (alors que be = « is » dans l'exemple même).",
+   "preuve": "Dans « It is the results that matter », be = is (singulier) ; c'est « matter » qui s'accorde avec results.",
+   "correction": {
+    "champ": "resume.md",
+    "avant": "- **Agreement** — verb be agrees with the focused noun: _It is the results that matter_ (matter, not matters).",
+    "apres": "- **Agreement** — _It is/was_ stays singular; the verb after that/who agrees with the focused noun: _It is the results that matter_ (matter, not matters)."
+   }
+  },
+  {
+   "lieu": "exercices/02-revision.json#2",
+   "gravite": "P1",
+   "categorie": "distracteur-juste",
+   "constat": "« It wasn't the price which put them off » est grammatical (which est possible, quoique moins fréquent, après un élément focalisé non humain). L'explication affirme à tort que which n'est « not used in cleft construction ».",
+   "preuve": "Quirk et al., A Comprehensive Grammar (§ 18.26) et Swan PEU : It-cleft avec that/who/which (« It's the money which/that I care about »).",
+   "correction": [
+    {
+     "champ": "options.a.text",
+     "avant": "which",
+     "apres": "where"
+    },
+    {
+     "champ": "explanation",
+     "avant": "\"Which\" is a defining relative pronoun, not used in cleft construction.",
+     "apres": "\"Where\" introduces a place, and the price is not a place."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/04-defi.json#3",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "« What I ask for is your honesty » est grammatical et emphatique ; l'explication le reconnaît. « Maximum emphasis » ne départage pas objectivement c et d.",
+   "preuve": "Les deux clefts (Wh- et All-) focalisent « your honesty » après le rejet de loyalty/obedience ; seul le sens limitatif (« rien d'autre ») distingue All, et l'énoncé ne le demande pas explicitement.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Complete for maximum emphasis in a formal speech: \"I am not asking for loyalty or obedience. ___ is your honesty.\"",
+    "apres": "Complete to stress that honesty is the ONLY thing you want, in a formal speech: \"I am not asking for loyalty or obedience. ___ is your honesty.\""
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#2",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Explication incohérente (substitution mécanique des lettres d'options) : « \"It\" wrongly attacks the correct Wh-cleft. \"was that\" should be \"was what\"; \"what prompted\" should be… wrongly changes \"was that\" in \"It\". … makes an unnecessary change to \"It\". »",
+   "preuve": "Les fragments ne désignent plus les options a, b, d ; la phrase ne se lit pas.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "There is only ONE error: in the It-cleft \"It was this realisation what prompted her…\", the linker must be \"that\", not \"what\" (which belongs to Wh-clefts). \"What she realised was that…\" is a perfectly correct Wh-cleft — What [clause] + was + that-clause. \"It\" wrongly attacks the correct Wh-cleft. \"was that\" should be \"was what\"; \"what prompted\" should be… wrongly changes \"was that\" in \"It\". \"What she realised was that\" should be \"What she realised was\"… makes an unnecessary change to \"It\".",
+    "apres": "There is only ONE error: in the It-cleft \"It was this realisation what prompted her…\", the linker must be \"that\", not \"what\" (which belongs to Wh-clefts). \"What she realised was that…\" is a perfectly correct Wh-cleft — What [clause] + was + that-clause. So the answers that also replace \"What she realised\" with \"It\", change \"was that\" into \"was what\", or turn \"prompted\" into \"prompting\" all \"correct\" something that was already right."
+   }
+  },
+  {
+   "lieu": "cours.md § 🧭 Reverse Wh-cleft (end-focus)",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Le titre parle d'« end-focus » alors que la section explique que la forme inversée place l'élément focalisé au DÉBUT.",
+   "preuve": "A long holiday is what I need : le focus est en tête.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "## 🧭 Reverse Wh-cleft (end-focus)",
+    "apres": "## 🧭 Reverse Wh-cleft (focus first)"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#5",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« focus on the underlined word » : rien n'est souligné ; la cible reste déductible par « not the sales team ».",
+   "preuve": "Le texte de l'énoncé ne porte aucun soulignement.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Rewrite using an It-cleft to focus on the underlined word: \"The design team won the award, not the sales team.\"",
+    "apres": "Rewrite using an It-cleft to focus on WHO won: \"The design team won the award, not the sales team.\""
+   }
+  },
+  {
+   "lieu": "quiz.json#5, 02-revision#4-5, 03-boss#3-6, 04-defi#1,#4,#6, 05-drill#4",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "Explications aux renvois d'options mal substitués : un mot isolé remplace l'option (« \"is\" is a reverse Wh-cleft », « \"All\" uses \"All\" incorrectly », « \"It\" and \"there\" are grammatically incoherent », « \"actually\" is informal and uses \"actually\" », « \"I did\" is wrong ») et un renvoi par lettre subsiste en 03-boss#4 (« does not soften (c — … »).",
+   "preuve": "Lecture des champs explanation listés.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "(multiples)",
+    "apres": "citer le texte complet de l'option visée"
+   }
+  },
+  {
+   "lieu": "resume.md",
+   "gravite": "P3",
+   "categorie": "forme",
+   "constat": "Markdown cassé « \\*All she did was **cry\\*** » (italique échappé imbriqué) — couvert par la correction proposée ci-dessus.",
+   "preuve": "rendu",
+   "correction": null
+  }
+ ],
+ "verdict": "Clés justes sauf 05-drill#6 (aucune option grammaticale) ; corriger la règle d'accord du cours/résumé et assouplir la règle du to-infinitif, qui rend fausses ou ambiguës cinq questions."
+}
