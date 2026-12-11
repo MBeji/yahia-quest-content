@@ -1,61 +1,64 @@
 {
- "matiere": "education-islamique-1ere",
- "chapitre": "01-sourate-al-fatiha",
- "questions_auditees": 35,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "un défaut : la sourate est affichée en 6 lignes après la basmala alors que le cours dit 7 versets et exclut la basmala (voir constat) ; une faute de إعراب dans le commentaire de «إيّاك نعبد»",
-  "teste_donc_enseigne": "ok",
-  "clarte_pour_l_age": "ok",
-  "fidelite_fiche": "un écart : sources[] cite « رواية ورش/حفص » et le découpage final suit le compte kūfī, alors que la fiche prescrit قالون (voir constat 1)"
- },
- "constats": [
-  {
-   "lieu": "cours.md § 🕌 نَقْرَأُ السُّورَةَ بِتَرْتِيلٍ",
-   "gravite": "P1",
-   "categorie": "ambigue",
-   "pour_proprietaire": true,
-   "constat": "Découpage des versets incohérent avec le compte enseigné. Le cours dit « نَبْدَأُ دَائِمًا بِالْبَسْمَلَةِ، ثُمَّ نَقْرَأُ آيَاتِ السُّورَةِ » et « أَوَّلُ آيَةٍ فِيهَا هِيَ الحمد لله ربّ العالمين (بَعْدَ الْبَسْمَلَةِ) » : la basmala n'est donc pas comptée (compte madanī, celui de la lecture de Qālūn/Warsh qu'emploie aussi le texte : « مَلِكِ يَوْمِ الدِّينِ »). Or le texte n'affiche que 6 lignes après la basmala, la dernière réunissant « صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ » et « غَيْرِ الْمَغْضُوبِ … الضَّالِّينَ » (découpage kūfī, celui de Ḥafṣ, où la basmala est le verset 1). Un enfant qui compte les lignes trouve 6 versets, alors que le chapitre enseigne et teste « 7 آيات » (quiz#2, revision#3, boss#5, entrainement#5). Même mélange dans exercices/05-entrainement.json#2 dont l'explication appelle « صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالّين » « آخِرُ آيَةٍ » (vrai en compte kūfī seulement), et dans chapter.json sources « رواية ورش/حفص » alors que le texte suit Qālūn/Warsh (« مَلِكِ » ; Ḥafṣ lit « مَالِكِ »). La fiche (programme/1ere-base/islamique.md § 6) prescrit la رواية قالون عن نافع (مصحف الجمهورية التونسية) et proscrit ورش : le compte madanī est donc celui du programme, et la source « ورش/حفص » contredit la fiche. Je marque pour le propriétaire parce qu'il s'agit du découpage d'un texte coranique ; la correction proposée suit Qālūn.",
-   "preuve": "Lignes après la basmala dans le cours : الْحَمْدُ… / الرَّحْمَنِ… / مَلِكِ… / إِيَّاكَ… / اهْدِنَا… / صِرَاطَ… الضَّالِّينَ = 6. Compte madanī (Qālūn/Warsh) : 1 الحمد لله رب العالمين, 2 الرحمن الرحيم, 3 ملك يوم الدين, 4 إياك نعبد وإياك نستعين, 5 اهدنا الصراط المستقيم, 6 صراط الذين أنعمت عليهم, 7 غير المغضوب عليهم ولا الضالين. Compte kūfī (Ḥafṣ) : 1 = البسملة, … 7 = صراط الذين … الضالين. Texte coranique vérifié lettre à lettre (rasm et ḥarakāt) : conforme à Qālūn/Warsh, aucune faute de ḥaraka.",
-   "correction": [
+  "matiere": "education-islamique-1ere",
+  "chapitre": "01-sourate-al-fatiha",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un défaut : la sourate est affichée en 6 lignes après la basmala alors que le cours dit 7 versets et exclut la basmala (voir constat) ; une faute de إعراب dans le commentaire de «إيّاك نعبد»",
+    "teste_donc_enseigne": "ok",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "un écart : sources[] cite « رواية ورش/حفص » et le découpage final suit le compte kūfī, alors que la fiche prescrit قالون (voir constat 1)"
+  },
+  "constats": [
     {
-     "champ": "cours.md",
-     "avant": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
-     "apres": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ\n\nغَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ"
+      "lieu": "cours.md § 🕌 نَقْرَأُ السُّورَةَ بِتَرْتِيلٍ",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "pour_proprietaire": true,
+      "constat": "Découpage des versets incohérent avec le compte enseigné. Le cours dit « نَبْدَأُ دَائِمًا بِالْبَسْمَلَةِ، ثُمَّ نَقْرَأُ آيَاتِ السُّورَةِ » et « أَوَّلُ آيَةٍ فِيهَا هِيَ الحمد لله ربّ العالمين (بَعْدَ الْبَسْمَلَةِ) » : la basmala n'est donc pas comptée (compte madanī, celui de la lecture de Qālūn/Warsh qu'emploie aussi le texte : « مَلِكِ يَوْمِ الدِّينِ »). Or le texte n'affiche que 6 lignes après la basmala, la dernière réunissant « صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ » et « غَيْرِ الْمَغْضُوبِ … الضَّالِّينَ » (découpage kūfī, celui de Ḥafṣ, où la basmala est le verset 1). Un enfant qui compte les lignes trouve 6 versets, alors que le chapitre enseigne et teste « 7 آيات » (quiz#2, revision#3, boss#5, entrainement#5). Même mélange dans exercices/05-entrainement.json#2 dont l'explication appelle « صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالّين » « آخِرُ آيَةٍ » (vrai en compte kūfī seulement), et dans chapter.json sources « رواية ورش/حفص » alors que le texte suit Qālūn/Warsh (« مَلِكِ » ; Ḥafṣ lit « مَالِكِ »). La fiche (programme/1ere-base/islamique.md § 6) prescrit la رواية قالون عن نافع (مصحف الجمهورية التونسية) et proscrit ورش : le compte madanī est donc celui du programme, et la source « ورش/حفص » contredit la fiche. Je marque pour le propriétaire parce qu'il s'agit du découpage d'un texte coranique ; la correction proposée suit Qālūn.",
+      "preuve": "Lignes après la basmala dans le cours : الْحَمْدُ… / الرَّحْمَنِ… / مَلِكِ… / إِيَّاكَ… / اهْدِنَا… / صِرَاطَ… الضَّالِّينَ = 6. Compte madanī (Qālūn/Warsh) : 1 الحمد لله رب العالمين, 2 الرحمن الرحيم, 3 ملك يوم الدين, 4 إياك نعبد وإياك نستعين, 5 اهدنا الصراط المستقيم, 6 صراط الذين أنعمت عليهم, 7 غير المغضوب عليهم ولا الضالين. Compte kūfī (Ḥafṣ) : 1 = البسملة, … 7 = صراط الذين … الضالين. Texte coranique vérifié lettre à lettre (rasm et ḥarakāt) : conforme à Qālūn/Warsh, aucune faute de ḥaraka.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+          "apres": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ\n\nغَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ"
+        },
+        {
+          "champ": "exercices/05-entrainement.json#2 explanation",
+          "avant": "آخِرُ آيَةٍ فِي الْفَاتِحَةِ: صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالّين.",
+          "apres": "آخِرُ آيَةٍ فِي الْفَاتِحَةِ: غير المغضوب عليهم ولا الضالّين."
+        },
+        {
+          "champ": "chapter.json sources[1]",
+          "avant": "القرآن الكريم، سورة الفاتحة (المصحف، رواية ورش/حفص) — quran.com",
+          "apres": "القرآن الكريم، سورة الفاتحة (المصحف التونسي، رواية قالون عن نافع)"
+        }
+      ],
+      "suite": "reporté au propriétaire",
+      "arbitrage": "Non tranché par la session : découpage des versets de la Fātiḥa et رواية citée dans sources[] — à lire sur le مصحف الجمهورية التونسية."
     },
     {
-     "champ": "exercices/05-entrainement.json#2 explanation",
-     "avant": "آخِرُ آيَةٍ فِي الْفَاتِحَةِ: صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالّين.",
-     "apres": "آخِرُ آيَةٍ فِي الْفَاتِحَةِ: غير المغضوب عليهم ولا الضالّين."
+      "lieu": "cours.md § 🤲 مَاذَا تَعْنِي السُّورَةُ؟",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute de إعراب : dans « لَا نَعْبُدُ إِلَّا أَنْتَ », l'excepté d'une exception مفرّغ occupe la place du complément d'objet de نعبد et doit être un pronom séparé منصوب : « إِيَّاكَ ». « أنت » (pronom de رفع) est fautif.",
+      "preuve": "لا نعبد إلا X : استثناء مفرّغ، X مفعول به منصوب ؛ الضمير المنفصل المنصوب للمخاطب = إيّاك (cf. la paraphrase correcte de l'explication quiz#5 : « لَا نَعْبُدُ إِلَّا اللَّهَ »).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أَيْ لَا نَعْبُدُ إِلَّا أَنْتَ",
+        "apres": "أَيْ لَا نَعْبُدُ إِلَّا إِيَّاكَ"
+      },
+      "suite": "corrigé"
     },
     {
-     "champ": "chapter.json sources[1]",
-     "avant": "القرآن الكريم، سورة الفاتحة (المصحف، رواية ورش/حفص) — quran.com",
-     "apres": "القرآن الكريم، سورة الفاتحة (المصحف التونسي، رواية قالون عن نافع)"
+      "lieu": "exercices/*.json (chapitre)",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Plusieurs clés sont l'option la plus longue face à des distracteurs absurdes et brefs (quiz#5, 01-pratique#6, 02-boss#1, 04-defi#5, 04-defi#6, 05-entrainement#4, 05-entrainement#5) : l'élève trouve la clé à la forme. Distracteurs peu plausibles (« نَلْعَبُ كَثِيرًا », « عِنْدَ مُشَاهَدَةِ التِّلْفَازِ »).",
+      "preuve": "Lecture des options : clé = seule option développée dans les 7 items listés.",
+      "correction": null
     }
-   ]
-  },
-  {
-   "lieu": "cours.md § 🤲 مَاذَا تَعْنِي السُّورَةُ؟",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Faute de إعراب : dans « لَا نَعْبُدُ إِلَّا أَنْتَ », l'excepté d'une exception مفرّغ occupe la place du complément d'objet de نعبد et doit être un pronom séparé منصوب : « إِيَّاكَ ». « أنت » (pronom de رفع) est fautif.",
-   "preuve": "لا نعبد إلا X : استثناء مفرّغ، X مفعول به منصوب ؛ الضمير المنفصل المنصوب للمخاطب = إيّاك (cf. la paraphrase correcte de l'explication quiz#5 : « لَا نَعْبُدُ إِلَّا اللَّهَ »).",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "أَيْ لَا نَعْبُدُ إِلَّا أَنْتَ",
-    "apres": "أَيْ لَا نَعْبُدُ إِلَّا إِيَّاكَ"
-   }
-  },
-  {
-   "lieu": "exercices/*.json (chapitre)",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "Plusieurs clés sont l'option la plus longue face à des distracteurs absurdes et brefs (quiz#5, 01-pratique#6, 02-boss#1, 04-defi#5, 04-defi#6, 05-entrainement#4, 05-entrainement#5) : l'élève trouve la clé à la forme. Distracteurs peu plausibles (« نَلْعَبُ كَثِيرًا », « عِنْدَ مُشَاهَدَةِ التِّلْفَازِ »).",
-   "preuve": "Lecture des options : clé = seule option développée dans les 7 items listés.",
-   "correction": null
-  }
- ],
- "verdict": "Clés toutes justes (35/35) ; à corriger : le découpage des versets de la sourate dans le cours, incohérent avec « 7 آيات » (choix de riwāya à confirmer par le propriétaire), et une faute de إعراب (« إلا أنت ») dans le cours."
+  ],
+  "verdict": "Clés toutes justes (35/35) ; à corriger : le découpage des versets de la sourate dans le cours, incohérent avec « 7 آيات » (choix de riwāya à confirmer par le propriétaire), et une faute de إعراب (« إلا أنت ») dans le cours."
 }
