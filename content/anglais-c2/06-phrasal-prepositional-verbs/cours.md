@@ -14,7 +14,7 @@ Three types exist at advanced level:
 | **Phrasal verb** (transitive)   | verb + adverb + object               | _She **put off** the meeting._        |
 | **Three-part phrasal verb**     | verb + adverb + preposition + object | _He can't **put up with** the noise._ |
 
-Three-part phrasal verbs are always **inseparable** — the particles stay together.
+Three-part phrasal verbs are normally **inseparable** — the particles stay together (rare exceptions put the object after the verb: _take someone **up on** an offer_).
 
 ## ⚡ Separability: the critical rule
 
@@ -44,6 +44,9 @@ Prepositional verbs (verb + preposition, no adverb) are also **always inseparabl
 | _run out of_      | exhaust the supply of                    | neutral          | _We've **run out of** time._                                  |
 | _face up to_      | accept and deal with honestly            | neutral          | _You need to **face up to** your responsibilities._           |
 | _get on with_     | continue; also: have a good relationship | neutral          | _Just **get on with** your work._                             |
+| _sell out_        | sell all available stock                 | neutral          | _The tickets **sold out** within an hour._                    |
+| _back down_       | withdraw a claim or position under pressure | neutral       | _The minister refused to **back down**._                      |
+| _pay off_         | bring a good result after effort or risk | neutral          | _All her hard work finally **paid off**._                     |
 
 ## 🔮 Nuance: near-synonyms and precise meaning
 
@@ -53,6 +56,7 @@ _put off_ → postpone (but "put off" also implies reluctance: _I was **put off*
 _bring about_ → cause (more formal, implies deliberate agency: _The reforms **brought about** significant change._)
 _look into_ → investigate (neutral; _The police **looked into** the case._)
 _account for_ → explain the existence or reason of (_That accounts for the delay._)
+_bring out_ → reveal, make visible (≠ _bring about_, cause: _The report **brought out** serious flaws._)
 
 > ⚠️ Trap: _call off_ (cancel) ≠ _call out_ (challenge/expose) ≠ _call for_ (demand/require). The particle changes everything — never guess.
 
