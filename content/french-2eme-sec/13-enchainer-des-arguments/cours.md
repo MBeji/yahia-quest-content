@@ -10,7 +10,7 @@ Tu sais déjà dégager une thèse et retrouver ses arguments. Cette première s
 
 Le texte est « **Une existence exemplaire** », tiré de _Vieille France_ de **Roger Martin du Gard** (1881-1958), romancier et dramaturge qui, dit l'encadré du manuel, a relié l'histoire de son temps aux crises individuelles ; il a reçu le prix Nobel en 1937.
 
-Un chef de gare, seul dans son bureau, fixe le plancher. Dans deux mois, il partira à la retraite et un autre prendra sa place. Il refait alors le compte de trente années de service : aucune sanction, aucune erreur dans ses registres. Il s'est imposé une conduite sévère, n'a jamais montré la moindre faiblesse, et n'a eu pour loisirs qu'une collection de timbres et quelques volumes de théâtre hérités de son parrain. Tout le reste, il l'a sacrifié à un seul idéal : être un chef de gare parfait. Mais à la veille du départ, ce devoir accompli ne le console de rien.
+Un chef de gare, seul dans son bureau, fixe le plancher. Dans deux mois, il partira à la retraite et un autre prendra sa place. Il refait alors le compte de trente années de service : aucune sanction, aucune erreur dans ses registres. Il s'est imposé une conduite sévère, n'a jamais montré la moindre faiblesse, et n'a eu pour loisirs qu'une collection de timbres et les quatorze volumes de théâtre que lui avait légués son parrain. Tout le reste, il l'a sacrifié à un seul idéal : être un chef de gare parfait. Mais à la veille du départ, ce devoir accompli ne le console de rien.
 
 Le manuel en tire deux axes de lecture : **une carrière sans faille**, pauvre en événements mais exemplaire par sa rigueur, puis **un bilan plein d'amertume**, où la retraite est comparée à la mort et où le narrateur laisse voir qu'il compatit à la douleur du personnage.
 
@@ -26,12 +26,12 @@ Les deux élèves ne décrivent pas l'atelier : ils disent ce qu'il leur a fait 
 **Manuel, p. 197** — « Le bien-être est une sensation agréable procurée par : – la satisfaction des besoins physiques ; – l'absence de tension psychologique. » Et l'**Explicitation** : « Dans la colonne du milieu du tableau suivant, figurent, sous forme d'adjectifs, les effets physiques et psychologiques du travail. Ces effets se distribuent sur les deux autres colonnes selon qu'ils sont négatifs ou positifs. »
 :::
 
-| Malaise                             | Effets du travail (adjectifs du manuel)                             | Bien-être                                          |
+| Malaise                             | Effets du travail (répartition proposée)                            | Bien-être                                          |
 | ----------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------- |
 | gêne, inquiétude, malaise, angoisse | **négatifs** : fatigant, épuisant, astreignant, contraignant        |                                                    |
 |                                     | **positifs** : agréable, passionnant, libérateur, intéressant, aisé | plaisir, contentement, bonheur, aise, satisfaction |
 
-Ce tableau range les adjectifs du manuel selon l'effet qu'ils nomment : ceux de la ligne du haut mènent au malaise, ceux du bas au bien-être. Le dernier adjectif de la liste, _absorbant_, n'a pas sa place d'office : la section suivante dira pourquoi.
+Le manuel laisse la répartition à faire ; voici celle que propose le cours : les adjectifs de la ligne du haut mènent au malaise, ceux du bas au bien-être. Un adjectif de la liste du manuel, _absorbant_, n'est pas rangé : il n'a pas sa place d'office, la section suivante dira pourquoi.
 
 ::: exemple classer des synonymes de « travail »
 
@@ -129,7 +129,7 @@ Ces phrases sont justes, mais posées ainsi, elles ne prouvent rien. Qu'est-ce q
 | **opposition**  | malgré quoi ?        | en revanche, pourtant, quoique, mais                                                          |
 | **addition**    | quoi d'autre ?       | par ailleurs, également, enfin                                                                |
 
-Ce classement reprend les quatre colonnes que le manuel demande de remplir (p. 202) : chaque articulateur de sa liste y est rangé selon le rapport qu'il introduit.
+Ce classement propose une manière de remplir les quatre colonnes du manuel (p. 202) : chaque articulateur de sa liste y est rangé selon le rapport qu'il introduit.
 
 ::: exemple classer un articulateur
 
@@ -147,7 +147,7 @@ Classer « **aussi** » toujours au même endroit. Dans _Les salles sont sombres
 :::
 
 ::: propriete
-Un même rapport s'exprime par plusieurs articulateurs, et le test de remplacement par l'articulateur type (parce que, donc, mais, de plus) permet de les classer. Cas-limite : « à cause de » et « en raison de » introduisent un groupe nominal (_à cause du bruit_), non une proposition ; ils marquent pourtant bien une cause.
+Un même rapport s'exprime par plusieurs articulateurs, et le test de remplacement par l'articulateur type (parce que, donc, mais, de plus) permet de les classer. Cas-limite : « à cause de » et « en raison de » introduisent un groupe nominal (_à cause du bruit_), non une proposition ; ils marquent pourtant bien une cause. Autre cas-limite : « ainsi » peut aussi introduire un exemple, et « enfin » clore une énumération (addition) ou tout un raisonnement ; c'est encore le test de remplacement qui tranche.
 :::
 
 ::: verifie
@@ -232,7 +232,7 @@ Le tableau reprend les phrases du manuel : « si… que » enchaîne deux argume
 1. **Thèse** : _Ce quartier n'est pas fait pour les enfants._
 2. **Argument 1** : _la circulation y est dense_. **Argument 2** : _aucun enfant ne peut y jouer dehors_.
 3. **Cherche l'ordre des faits** : c'est la circulation qui empêche de jouer, et non l'inverse. L'argument 2 est donc la conséquence de l'argument 1.
-4. **Enchaîne** : _Ce quartier n'est pas fait pour les enfants, parce que la circulation y est **si** dense \**qu'\**aucun enfant ne peut y jouer dehors._ « Si » porte sur l'adjectif de la cause, « que » ouvre la conséquence.
+4. **Enchaîne** : _Ce quartier n'est pas fait pour les enfants, parce que la circulation y est **si** dense **qu'aucun** enfant ne peut y jouer dehors._ « Si » porte sur l'adjectif de la cause, « que » ouvre la conséquence.
 
 :::
 
@@ -251,7 +251,7 @@ Enchaîne ces deux arguments de la thèse « _Ce métier est usant_ » : _les jo
 
 ---
 
-_Ce métier est usant, parce que les journées sont **si** longues \**qu'\**on rentre chez soi épuisé._ L'épuisement découle des longues journées : c'est la cause qui porte « si », et la conséquence vient après « que ».
+_Ce métier est usant, parce que les journées sont **si** longues **qu'on** rentre chez soi épuisé._ L'épuisement découle des longues journées : c'est la cause qui porte « si », et la conséquence vient après « que ».
 :::
 
 ::: retenir
@@ -265,7 +265,7 @@ Il reste une phrase du manuel : « Aussi faut-il que les usines soient conçues 
 Elle tire une leçon de tout ce qui précède. Où doit-elle se placer, et qu'est-ce qui le signale ?
 
 ::: propriete
-**Explicitation (manuel, p. 201)** — « **Aussi** permet d'annoncer l'aboutissement d'un raisonnement. »
+**Explicitation (manuel, p. 200-201)** — « **Aussi** permet d'annoncer l'aboutissement d'un raisonnement. »
 :::
 
 | Étape            | Phrase du raisonnement sur les usines                                                                                                                              |
@@ -282,7 +282,7 @@ Ce tableau est une mise en ordre possible des phrases du manuel, reliées par le
 
 1. **Repère la thèse** : c'est l'opinion que tout le reste soutient. Elle ouvre le raisonnement.
 2. **Place les arguments** juste après, car ils la justifient, et enchaîne ceux qui découlent l'un de l'autre. Un argument introduit par « en effet », qui annonce une explication, ne peut suivre que la phrase qu'il explique.
-3. **Place les contre-arguments** ensuite, avec la phrase qui leur répond (_Cela n'est pas suffisant_), pour qu'ils n'aient pas le dernier mot.
+3. **Place les contre-arguments** ensuite, avec la phrase qui leur répond (_Cela n'est pas suffisant_), pour qu'ils n'aient pas le dernier mot ; s'il est concédé par « certes » et réfuté par « mais », un contre-argument peut aussi précéder l'argument décisif.
 4. **Termine par la conclusion**, introduite par « aussi » : elle ne peut venir qu'après ce dont elle découle.
 
 :::
@@ -294,7 +294,7 @@ Ouvrir par la conclusion : _Aussi faut-il concevoir autrement les usines. Elles 
 :::
 
 ::: propriete
-La conclusion est une conséquence de tout le raisonnement. Elle peut donc être annoncée par d'autres articulateurs de conséquence : _donc_, _par conséquent_, _c'est pourquoi_. Cas-limite : « aussi » d'aboutissement entraîne l'inversion du sujet (_Aussi **faut-il**…_, _Aussi les élèves **ont-ils**…_), qui le distingue d'« aussi » d'addition.
+La conclusion est une conséquence de tout le raisonnement. Elle peut donc être annoncée par d'autres articulateurs de conséquence : _donc_, _par conséquent_, _c'est pourquoi_. Cas-limite : « aussi » d'aboutissement entraîne en principe l'inversion du sujet (_Aussi **faut-il**…_, _Aussi les élèves **ont-ils**…_), qui le distingue d'« aussi » d'addition.
 :::
 
 ::: verifie

@@ -8,7 +8,7 @@ Tu sais reconnaître les mots qui font l'éloge et retrouver les arguments d'une
 
 Le texte est « **Monsieur ou Mondamoiseau ?** », paru dans le journal _Le Monde_ en 1975. Son autrice, **France de Lagarde**, est présentée par le manuel comme « écrivain et journaliste contemporaine ».
 
-C'est un **texte à monde inversé** : le récit d'un entretien d'embauche dans lequel hommes et femmes ont échangé leurs rôles sociaux. Un homme, Bernard Batier, répond à une offre d'emploi. La chef du personnel veut savoir s'il est « monsieur » ou « mondamoiseau », puis réclame son nom de jeune homme. Elle redoute d'engager un homme marié : trop de pères s'absentent pour leurs enfants. Lui la rassure : il a déjà deux enfants et n'en souhaite pas davantage. Il raconte ses études courtes — ses parents ont fait passer ses sœurs d'abord — et ses emplois d'intérim, pris pour garder les petits. Sa femme, elle, dirige un chantier. La chef du personnel en conclut qu'il ne cherche qu'un petit salaire d'appoint, de l'argent de poche pour ses menus achats.
+C'est un **texte à monde inversé** : le récit d'un entretien d'embauche dans lequel hommes et femmes ont échangé leurs rôles sociaux. Un homme, Bernard Batier, répond à une offre d'emploi. La chef du personnel veut savoir s'il est « monsieur » ou « mondamoiseau », puis réclame son « nom de jeune homme ». Elle redoute d'engager un homme marié : trop de pères s'absentent pour leurs enfants. Lui la rassure : il a déjà deux enfants et n'en souhaite pas davantage. Il raconte ses études courtes — ses parents ont fait passer ses sœurs d'abord — et ses emplois d'intérim, pris pour garder les petits. Sa femme, elle, dirige un chantier. La chef du personnel en conclut qu'il ne cherche qu'un petit salaire d'appoint, de l'argent de poche pour ses menus achats.
 
 La **chute** retourne tout : Batier part plein d'espoir, mais la future directrice du groupe ne veut que de grands blonds célibataires. Trois jours après, il reçoit une lettre de refus.
 
@@ -309,7 +309,7 @@ Un argument cache souvent un chaînon ou une idée qu'il ne dit pas : on les ret
 
 Le manuel part de deux énoncés : _Elle sait rentrer sa voiture au garage._ / _Elle n'a pas besoin de voiture renforcée._ Ils semblent liés, mais rien ne dit encore comment.
 
-Comment en faire un raisonnement complet, que personne ne puisse contester ?
+Comment en faire un raisonnement complet, dont la conclusion découle nécessairement de ce qui précède ?
 
 ::: propriete
 **Manuel, p. 186** — Le schéma est : « Si ... alors ... Or ... donc ... ». L'exemple du manuel : « Si une femme sait rentrer sa voiture au garage, alors elle n'a pas besoin de voiture renforcée. Or ma mère sait rentrer sa voiture au garage, donc elle n'a pas besoin de voiture renforcée. »

@@ -134,7 +134,7 @@ Quels autres mots peuvent reprendre un élément déjà nommé ?
 | terme générique | Ce menuisier fabrique des armoires, des lits, des chaises... **Ces meubles** sont de vrais bijoux. | toute l'énumération |
 | périphrase      | Dans **le monde froid du métal**, la présence de ses camarades le réconforte.                      | l'usine             |
 
-Chaque ligne remplace un mot par un mot ou un groupe de mots **pleins** — et non par un pronom : c'est ce qui distingue la reprise lexicale de la reprise pronominale.
+Chaque ligne remplace un mot par un mot ou un groupe de mots **pleins** — et non par un pronom : c'est ce qui distingue la reprise lexicale de la reprise pronominale. Dans l'énoncé du facteur, « cette tenue » reprend « uniforme » : c'est un **synonyme**.
 
 ::: exemple reconnaître et caractériser une reprise lexicale
 
@@ -152,7 +152,7 @@ Choisir un substitut qui ne désigne pas la même réalité : _Le boulanger pét
 :::
 
 ::: propriete
-Le manuel le souligne : « Les reprises lexicales permettent souvent au locuteur de porter un **jugement de valeur** sur telle ou telle caractéristique de la personne ou de la chose désignée. » Reprendre un employeur par _ce despote_, un travail par _cette corvée_ ou un écrivain par _cet écrivaillon_, c'est dire ce qu'on en pense. Cas-limite : une même réalité accepte des périphrases opposées — un moraliste peut devenir _un donneur de leçons_, et un écrivain _un artisan de mots_.
+Le manuel le souligne : « Les reprises lexicales permettent souvent au locuteur de porter un **jugement de valeur** sur telle ou telle caractéristique de la personne ou de la chose désignée. » Reprendre un employeur par _ce despote_, un travail par _cette corvée_ ou un écrivain par _cet écrivaillon_, c'est dire ce qu'on en pense. Cas-limite : une même réalité accepte des périphrases opposées — sous une plume admirative, un écrivain devient _un artisan de mots_ ; sous une plume méprisante, _un gratte-papier_. De même, un moraliste peut être reçu comme _un donneur de leçons_.
 :::
 
 ::: verifie
@@ -184,7 +184,7 @@ Comment passe-t-on ainsi d'une poubelle à l'existence même ?
 | 3     | « vivre encore »                     | découle du fait 2                             |
 | 4     | « ne pas être encore mort »          | découle du fait 3                             |
 
-Selon l'analyse du manuel, « autrement dit » établit une **équivalence** entre ces quatre faits, et « donc » permet de **déduire** chacun du fait qui le précède : chaque ligne du tableau est conclue de la ligne du dessus. C'est la déduction au sens de la note ; le **raisonnement par déduction** proprement dit, que définit l'exercice suivant, part, lui, d'une idée générale.
+Selon l'analyse du manuel, « autrement dit » établit une **équivalence** entre ces quatre faits, et « donc » permet de **déduire** chacun du fait qui le précède : chaque ligne du tableau est conclue de la ligne du dessus. Le manuel intitule cette analyse « Un raisonnement par déduction » : chaque fait y est conclu du précédent, au sens de la note. L'exercice 1 du manuel (p. 217) en donne la forme la plus nette, celle de la définition encadrée : on part d'une idée **générale** et on l'applique à un cas **particulier**. C'est cette forme que tu reconnaîtras dans les exercices.
 
 ::: exemple analyser un raisonnement par déduction
 
