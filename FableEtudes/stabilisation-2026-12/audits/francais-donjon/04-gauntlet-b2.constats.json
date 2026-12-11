@@ -1,0 +1,97 @@
+{
+  "matiere": "francais-donjon",
+  "chapitre": "04-gauntlet-b2",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur le fond (passif, subjonctif passé, après que + indicatif, quoique/quoi que, relatifs composés après locution, gérondif, paronymes). Approximations sans conséquence : « grâce à » rangé avec un « mode indicatif » (c'est une préposition) ; « exigé après un superlatif », alors que l'indicatif y est admis (Grevisse) — le subjonctif reste la norme enseignée en B2.",
+    "teste_donc_enseigne": "ok — toutes les notions testées figurent au cours ; « appartenir » non passivable s'appuie sur la règle « être + participe » et la notion de COD, connue en B2.",
+    "clarte_pour_l_age": "ok — public adulte ou adolescent B2.",
+    "fidelite_fiche": "sans fiche (thème non scolaire, CECRL B2)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-boss.json#4",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« En étant très matinale, elle est rarement fatiguée le soir » se défend aussi. Le cours lui-même enseigne que le gérondif « exprime simultanéité, cause, moyen, condition ». L'explication, qui écarte « en étant » au motif qu'il « insisterait sur la simultanéité, pas sur la cause », contredit donc la leçon.",
+      "preuve": "cours.md § Gérondif : « Gérondif = en + -ant, exprime simultanéité, cause, moyen, condition ». Le gérondif de cause ou de moyen est correct (« En étant matinale, elle évite la fatigue du soir »). Deux options sont défendables. Correction : remplacer ce distracteur par « Étante », qui encode l'erreur d'accord du participe présent, déjà enseignée (participe présent invariable).",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "En étant",
+          "apres": "Étante"
+        },
+        {
+          "champ": "explanation",
+          "avant": "Pour exprimer la cause par une circonstance, on emploie le participe présent seul : « Étant très matinale, elle… ». ✓ Le gérondif « en étant » insisterait sur la simultanéité, pas sur la cause ; « Été » est un participe passé ; « Pour être » exprimerait le but.",
+          "apres": "Pour exprimer la cause par une circonstance, on emploie le participe présent seul, apposé au sujet : « Étant très matinale, elle… ». ✓ Le piège courant est « Étante » : le participe présent est invariable, il ne s'accorde pas avec « elle » (seul l'adjectif verbal s'accorde) ; « Été » est un participe passé ; « Pour être » exprimerait le but."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que « depuis ce matin » « appelle le passé composé ». C'est faux : pour une action ponctuelle dont l'état dure, « depuis » appelle le présent (« Les résultats sont publiés depuis ce matin »). La phrase-clé « ont été publiés … depuis ce matin » est elle-même peu idiomatique. On supprime « depuis » pour que le passé composé s'impose.",
+      "preuve": "« depuis + durée ou point de départ » s'emploie avec le présent pour une situation qui dure (« il habite ici depuis 2010 ») ; le passé composé ne s'y emploie que pour des faits répétés ou une négation (« je n'ai rien mangé depuis ce matin »). Avec « ce matin » seul, l'action est achevée et datée : le passé composé passif « ont été publiés » est la seule forme juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Grammaire — Voix passive (temps composé) : « Les résultats ___ par le comité depuis ce matin. »",
+          "apres": "Grammaire — Voix passive (temps composé) : « Les résultats ___ par le comité ce matin. »"
+        },
+        {
+          "champ": "explanation",
+          "avant": "« Depuis ce matin » appelle le passé composé, et les résultats subissent l'action : passif au passé composé = avoir été + participe = « ont été publiés ».",
+          "apres": "« Ce matin » situe une action achevée, donc le passé composé ; et les résultats subissent l'action : passif au passé composé = avoir été + participe = « ont été publiés »."
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 : l’explication affirme une règle fausse (« depuis » n’appelle pas le passé composé ; avec lui, « sont publiés » devenait défendable).",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Le titre de l'énoncé annonce « Subjonctif passé ». Or la réponse attendue, « soit », est un subjonctif PRÉSENT, comme le dit l'explication. L'énoncé d'une matière de langue nomme donc un faux temps et égare l'élève. Gravité P1 plutôt que P0, car aucune option au subjonctif passé ne peut piéger l'élève ; le doute est signalé.",
+      "preuve": "« soit » = subjonctif présent de être ; le subjonctif passé serait « ait été ». Explication : « « Avant que » impose le subjonctif présent ici ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Conjugaison — Subjonctif passé : « Pars avant qu'il ne ___ trop tard. »",
+        "apres": "Conjugaison — Subjonctif après « avant que » : « Pars avant qu'il ne ___ trop tard. »"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 : énoncé fautif dans une matière de langue (il annonce un subjonctif passé, la clé « soit » est au présent).",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication qualifie « appartenir » d'« intransitif ». Dans la terminologie scolaire, « appartenir à » est transitif indirect. La raison avancée (pas de COD, donc pas de passif) reste juste.",
+      "preuve": "appartenir à quelqu'un = complément d'objet indirect.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "« appartenir » est un verbe intransitif (il n'a pas de COD)",
+        "apres": "« appartenir » est un verbe transitif indirect (« appartenir à » : il n'a pas de COD)"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« sera (futur) et serait (conditionnel) sont des modes incorrects » : le futur est un temps de l'indicatif, pas un mode.",
+      "preuve": "Les modes personnels sont l'indicatif, le subjonctif, le conditionnel et l'impératif.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "« est » (indicatif présent), « sera » (futur) et « serait » (conditionnel) sont des modes incorrects après cette conjonction de concession.",
+        "apres": "« est » (indicatif présent), « sera » (indicatif futur) et « serait » (conditionnel) ne sont pas au mode voulu après cette conjonction de concession."
+      }
+    }
+  ],
+  "verdict": "Aucune clé fausse. Trois P1 à corriger dans le boss : un distracteur défendable que le cours valide (gérondif de cause), une explication fausse sur « depuis » et une étiquette « subjonctif passé » erronée."
+}

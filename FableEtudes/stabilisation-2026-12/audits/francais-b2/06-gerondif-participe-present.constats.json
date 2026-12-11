@@ -1,0 +1,131 @@
+{
+ "matiere": "francais-b2",
+ "chapitre": "06-gerondif-participe-present",
+ "questions_auditees": 35,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "un P0 : « parlants » déclaré inexistant (§ 3) ; le reste (formation sur « nous », trois irréguliers, gérondif à sujet partagé, paires fatiguant/fatigant, différant/différent, provoquant/provocant, négligeant/négligent, communiquant/communicant) re-vérifié juste",
+  "teste_donc_enseigne": "forme composée « ayant + participe passé » testée (03-boss#6, 04-defi#5) mais non enseignée ; « sans + infinitif » (03-boss#1) et la paire convainquant/convaincant reposent sur des acquis ou des exemples du cours, acceptable",
+  "clarte_pour_l_age": "ok (adultes B2)",
+  "fidelite_fiche": "sans fiche"
+ },
+ "constats": [
+  {
+   "lieu": "cours.md § 🛡️ 3. Le participe présent : INVARIABLE",
+   "gravite": "P0",
+   "categorie": "cours-faux",
+   "constat": "Le piège affirme que la forme « parlants » « n'existe pas ». C'est faux : « parlant, parlante » est un adjectif verbal courant, qui s'accorde (« des films parlants », « des chiffres parlants », « une horloge parlante »). Ce qui est fautif, c'est l'accord de la forme verbale suivie d'un complément (*des étudiants parlants anglais*). Le cours enseigne une règle fausse, et contredit sa propre section 5 (l'adjectif verbal s'accorde).",
+   "preuve": "Le Robert et le TLFi donnent l'entrée « parlant, ante, adj. » (film parlant, cinéma parlant ; « ces chiffres sont parlants »). Test du cours lui-même (§ 5) : « des films parlants » se remplace par un adjectif (« sonores ») → adjectif verbal accordé. La distinction pertinente est la présence d'un complément d'objet (« anglais »), qui impose la forme verbale invariable.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "avec _des étudiants **parlants**_ — cette dernière forme n'existe pas.",
+    "apres": "avec ~~des étudiants **parlants** anglais~~ — fautif : suivie d'un complément, la forme en -ant est un verbe et ne s'accorde pas. (_Parlant_ adjectif existe — _des films **parlants**_ —, mais il n'a pas de complément.)"
+   }
+  },
+  {
+   "lieu": "cours.md § 🛡️ 3. Le participe présent : INVARIABLE",
+   "gravite": "P1",
+   "categorie": "non-enseigne",
+   "constat": "La forme composée du participe présent (« ayant fait », « ayant terminé »), clé de 03-boss#6 et de 04-defi#5 et nommée « participe présent composé » dans leurs explications, n'est enseignée nulle part : le cours ne cite « ayant » que comme participe irrégulier d'« avoir ».",
+   "preuve": "03-boss#6 : « ___ leurs preuves… (= qui ont fait) » → « Ayant fait » ; 04-defi#5 : clé « Ayant terminé le travail, ils sont rentrés. » Aucune occurrence de « ayant + participe passé » ni d'« antériorité » dans cours.md ou resume.md.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "- Équivalent d'une relative : _Les candidats **parlant** trois langues sont prioritaires._ (= qui parlent)",
+    "apres": "- Équivalent d'une relative : _Les candidats **parlant** trois langues sont prioritaires._ (= qui parlent)\n- Forme composée (**ayant / étant + participe passé**) pour une action **antérieure** : _**Ayant terminé** le travail, ils sont rentrés._ (= comme ils avaient terminé) — invariable elle aussi : ~~ayants~~."
+   }
+  },
+  {
+   "lieu": "exercices/05-drill.json#3",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "« des couleurs différentes d'un écran à l'autre » est du français parfaitement correct et idiomatique (adjectif « différent » + « d'un… à l'autre ») : le distracteur a est défendable. Seule la glose « (= qui diffèrent) » départage, et « différentes » (= qui sont différentes) la satisfait presque autant. L'explication affirme à tort que l'adjectif ne peut pas avoir ce complément.",
+   "preuve": "« Les prix sont différents d'un magasin à l'autre », « des usages différents d'une région à l'autre » : tours usuels, adjectif accordé. Le complément « d'un écran à l'autre » n'est pas un complément d'objet ni de mesure réservé au verbe. Un complément de mesure (« de trois minutes ») ne se construit en revanche qu'avec le verbe : « différer de trois minutes », non *« différentes de trois minutes ».",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "« Ce sont des couleurs ___ d'un écran à l'autre. » (= qui diffèrent)",
+     "apres": "« Ces deux horloges, ___ de trois minutes, ne donnent jamais la même heure. » (= qui diffèrent)"
+    },
+    {
+     "champ": "explanation",
+     "avant": "Avec le complément « d'un écran à l'autre », il s'agit du participe présent invariable « différant » (avec a), équivalent à « qui diffèrent ». L'adjectif verbal « différentes » (avec e) décrirait une qualité sans complément verbal.",
+     "apres": "Avec le complément de mesure « de trois minutes », il s'agit du participe présent invariable « différant » (avec a), équivalent à « qui diffèrent » : on « diffère de trois minutes ». L'adjectif « différentes » (avec e) ne prend pas ce complément, « différents » est en plus mal accordé, et le gérondif « en différant » n'a pas de sens ici."
+    }
+   ]
+  },
+  {
+   "lieu": "quiz.json#5",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication tronquée par un remplacement automatique : la phrase désignée est réduite à un fragment qui ne permet pas de l'identifier.",
+   "preuve": "Fragment cité : et dans « cheval, tu », « en fatiguant » est un gérondif",
+   "correction": {
+    "champ": "explanation",
+    "avant": "et dans « cheval, tu », « en fatiguant » est un gérondif",
+    "apres": "et dans « En fatiguant le cheval, tu le rendras nerveux », « en fatiguant » est un gérondif"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#6",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication tronquée par un remplacement automatique : la phrase désignée est réduite à un fragment qui ne permet pas de l'identifier.",
+   "preuve": "Fragment cité : « préféré se taire » emploie",
+   "correction": {
+    "champ": "explanation",
+    "avant": "« préféré se taire » emploie",
+    "apres": "« Sachant la vérité, il a préféré se taire » emploie"
+   }
+  },
+  {
+   "lieu": "exercices/03-boss.json#5",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication tronquée par un remplacement automatique : la phrase désignée est réduite à un fragment qui ne permet pas de l'identifier.",
+   "preuve": "Fragment cité : Dans « train était déjà parti », le sujet",
+   "correction": {
+    "champ": "explanation",
+    "avant": "Dans « train était déjà parti », le sujet",
+    "apres": "Dans « En arrivant à la gare, le train était déjà parti », le sujet"
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#5",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication tronquée par un remplacement automatique : la phrase désignée est réduite à un fragment qui ne permet pas de l'identifier.",
+   "preuve": "Fragment cité : « ont fait une pause » accorde à tort « étant »",
+   "correction": {
+    "champ": "explanation",
+    "avant": "« ont fait une pause » accorde à tort « étant »",
+    "apres": "« Étants fatigués, ils ont fait une pause » accorde à tort « étant »"
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#1",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication tronquée par un remplacement automatique : la phrase désignée est réduite à un fragment qui ne permet pas de l'identifier.",
+   "preuve": "Fragment cité : « négligents » confond avec l'adjectif verbal « négligents »",
+   "correction": {
+    "champ": "explanation",
+    "avant": "« négligents » confond avec l'adjectif verbal « négligents »",
+    "apres": "« Les élèves négligents leurs devoirs… » emploie l'adjectif verbal « négligents »"
+   }
+  },
+  {
+   "lieu": "exercices/05-drill.json#6",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication tronquée par un remplacement automatique : la phrase désignée est réduite à un fragment qui ne permet pas de l'identifier.",
+   "preuve": "Fragment cité : dans « ouvert la lettre », « en tremblant »",
+   "correction": {
+    "champ": "explanation",
+    "avant": "dans « ouvert la lettre », « en tremblant »",
+    "apres": "dans « En tremblant, elle a ouvert la lettre », « en tremblant »"
+   }
+  }
+ ],
+ "verdict": "Clés toutes justes (35/35) ; un P0 de cours (« parlants n'existe pas »), une notion testée non enseignée (participe composé), une question à deux réponses défendables (05-drill#3) et six explications tronquées."
+}

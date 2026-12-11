@@ -6,7 +6,7 @@ Héros, te voici devant la dernière salle du Donjon. Les bandes A2, B1, B2 et C
 
 ## 🏰 Les temps littéraires — l'arme du récit
 
-Le **passé simple** porte les actions ponctuelles de premier plan dans un récit écrit : _il entra, vit, vainquit_. Le **passé antérieur** (auxiliaire au passé simple + participe) marque l'antériorité immédiate dans ce même registre : _quand il **eut achevé**, il sortit_. Le **subjonctif imparfait** (_qu'il chantât, qu'il fût_) appartient à la concordance des temps soutenue : \*je voulais qu'il **vînt\***. Bold les terminaisons : 3ᵉ pers. sing. du subj. imparfait toujours en **-ât / -ît / -ût** avec accent circonflexe.
+Le **passé simple** porte les actions ponctuelles de premier plan dans un récit écrit : _il entra, vit, vainquit_. Le **passé antérieur** (auxiliaire au passé simple + participe) marque l'antériorité immédiate dans ce même registre : _quand il **eut achevé**, il sortit_. Le **subjonctif imparfait** (_qu'il chantât, qu'il fût_) appartient à la concordance des temps soutenue : _je voulais qu'il **vînt**_. À la 3ᵉ personne du singulier, il porte toujours l'accent circonflexe : **-ât, -ît, -ût**, ou **-înt** pour _venir_ et _tenir_ (_qu'il vînt, qu'il tînt_).
 
 | Temps                    | Exemple                      | Emploi                                          |
 | ------------------------ | ---------------------------- | ----------------------------------------------- |
@@ -24,7 +24,9 @@ Le **chiasme** croise l'ordre (AB / BA : _il faut manger pour vivre et non vivre
 
 ## 🔮 Nuances lexicales et paronymes savants
 
-> ⚠️ Le piège favori du C2 : les **paronymes**. _Infliger_ une peine (≠ _infOliger_ n'existe pas ; ne pas confondre avec _affliger_ = attrister). _Éminent_ (remarquable) ≠ _imminent_ (tout proche). _Conjecture_ (hypothèse) ≠ _conjoncture_ (situation). _Acception_ (sens d'un mot) ≠ _acceptation_ (fait d'accepter). Un seul phonème, et la phrase bascule.
+> ⚠️ Le piège favori du C2 : les **paronymes**. On _inflige_ une peine ; ne pas confondre avec _affliger_ (= attrister). _Éminent_ (remarquable) ≠ _imminent_ (tout proche). _Conjecture_ (hypothèse) ≠ _conjoncture_ (situation). _Acception_ (sens d'un mot) ≠ _acceptation_ (fait d'accepter). Un son change, et la phrase bascule.
+
+Mots savants à manier sans faute : _laconique_ (qui s'exprime en très peu de mots, concis jusqu'à la sécheresse ; contraire : _prolixe_, trop bavard) ; _idoine_ (parfaitement approprié).
 
 ## 🧪 Expressions rares, proverbes et locutions latines
 
