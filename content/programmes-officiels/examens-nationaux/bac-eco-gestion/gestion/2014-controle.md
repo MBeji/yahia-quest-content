@@ -104,7 +104,7 @@ Bilan fonctionnel condensé au 31/12/2013 (Valeurs en dinars)
 
 | Emplois | Montant | Ressources | Montant |
 |---|---|---|---|
-| Emplois stables | 1 250 000 | Ressources sables [sic] (1) | 1 500 000 |
+| Emplois stables | 1 250 000 | Ressources stables (1) | 1 500 000 |
 | Actifs courants (hors trésorerie) | 1 242 500 | Passifs courants (hors trésorerie) | 917 500 |
 | Trésorerie de l'actif | 7 500 | Trésorerie du passif | 82 500 |
 | (total) | 2 500 000 | (total) | 2 500 000 |
@@ -118,7 +118,7 @@ Ratios de rotation et de structure
 | Durée moyenne de stockage des produits finis | 20 jours | 12 jours |
 | Durée moyenne des crédits clients | 70 jours | 60 jours |
 | Durée moyenne des crédits fournisseurs | 30 jours | 50 jours |
-| Ratio d'endettement : Dettes financières / Ressources stables | 40 % | 50 % |
+| Ratio d'endettement : Dettes financières / Ressources sables [sic] | 40 % | 50 % |
 
 ## Exercice 4 (dossier n° 2)
 

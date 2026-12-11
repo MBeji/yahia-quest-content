@@ -31,51 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "En 2016, la société STYLE CONFECTION a un stock moyen de matières premières de 150 000 D et un coût d'achat des matières premières consommées de 600 000 D. L'année compte 360 jours. Quelle est la durée moyenne de stockage des matières premières ?",
+      "prompt": "En 2016, la société STYLE CONFECTION a un stock moyen de matières premières de 150 000 D pour 600 000 D de matières consommées, et doit 200 000 D à ses fournisseurs pour 800 000 D d'achats nets toutes taxes comprises. L'année compte 360 jours. Quelles sont la durée moyenne de stockage des matières premières et la durée moyenne du crédit fournisseurs ?",
       "options": [
         {
           "id": "a",
-          "text": "90 jours"
+          "text": "90 jours et 90 jours"
         },
         {
           "id": "b",
-          "text": "45 jours"
+          "text": "90 jours et 106 jours"
         },
         {
           "id": "c",
-          "text": "60 jours"
+          "text": "45 jours et 90 jours"
         },
         {
           "id": "d",
-          "text": "1 440 jours"
+          "text": "90 jours et 120 jours"
         }
       ],
       "correctOption": "a",
-      "explanation": "Coefficient de rotation = coût d'achat des matières consommées ÷ stock moyen = 600 000 ÷ 150 000 = 4. Durée de stockage = 360 ÷ rotation = 360 ÷ 4 = 90 jours ✓. Piège courant : prendre au dénominateur le coût de production des produits finis vendus (45 jours), mélanger le stock des produits finis et les matières (60 jours) ou multiplier par la rotation au lieu de diviser (1 440 jours).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "En 2016, la société STYLE CONFECTION doit 200 000 D à ses fournisseurs et a réalisé 800 000 D d'achats nets toutes taxes comprises. L'année compte 360 jours. Quelle est la durée moyenne du crédit fournisseurs ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "106 jours"
-        },
-        {
-          "id": "b",
-          "text": "120 jours"
-        },
-        {
-          "id": "c",
-          "text": "60 jours"
-        },
-        {
-          "id": "d",
-          "text": "90 jours"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Les dettes fournisseurs contiennent la TVA : on les rapporte aux achats TTC. Durée = fournisseurs ÷ achats nets TTC × 360 = 200 000 ÷ 800 000 × 360 = 90 jours ✓. Piège courant : diviser par des achats hors taxes (800 000 ÷ 1,18 donne environ 106 jours), par le coût des matières consommées, qui n'est pas le montant des achats (120 jours) ou par le coût de production des produits vendus (60 jours).",
+      "explanation": "Stockage : rotation = 600 000 ÷ 150 000 = 4, durée = 360 ÷ 4 = 90 jours. Crédit fournisseurs : les dettes contiennent la TVA, on les rapporte aux achats TTC : 200 000 ÷ 800 000 × 360 = 90 jours ✓. Piège courant : diviser par des achats hors taxes (environ 106 jours), prendre le coût de production des produits vendus au dénominateur du stockage (45 jours) ou diviser les fournisseurs par le coût des matières consommées (120 jours).",
       "difficulty": 2
     },
     {
@@ -219,7 +195,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Stock moyen = consommation annuelle ÷ (2 × N), avec C = 1 500 × 360 = 540 000 D. Avec 4 commandes : 540 000 ÷ 8 = 67 500 D. Avec le nombre optimal de commandes N* = √(540 000 × 0,096 ÷ (2 × 180)) : 540 000 ÷ (2 × N*) = 22 500 D. Le stock moyen, donc le besoin en fonds de roulement, diminue de 67 500 − 22 500 = 45 000 D ✓. Piège courant : oublier de diviser par 2 (90 000 D), donner le stock moyen actuel au lieu de la baisse (67 500 D) ou confondre la baisse du stock avec l'économie de coût d'approvisionnement (2 880 D).",
+      "explanation": "Stock moyen = consommation annuelle ÷ (2 × N), avec C = 1 500 × 360 = 540 000 D. Avec 4 commandes : 540 000 ÷ 8 = 67 500 D. Avec le nombre optimal de commandes N* = √(540 000 × 0,096 ÷ (2 × 180)) : 540 000 ÷ (2 × N*) = 22 500 D. Le stock moyen, donc le besoin en fonds de roulement, diminue de 67 500 − 22 500 = 45 000 D ✓. Piège courant : oublier de diviser par 2 (90 000 D), donner le stock moyen actuel au lieu de la baisse (67 500 D) ou confondre la baisse du stock avec l'écart de coût de passation (1 440 D).",
       "difficulty": 3
     }
   ]
