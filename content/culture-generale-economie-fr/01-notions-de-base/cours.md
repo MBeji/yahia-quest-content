@@ -6,7 +6,7 @@ Bienvenue, apprenti stratège. Avant de conquérir les marchés, il te faut maî
 
 ## 🏰 Qu'est-ce que l'économie ?
 
-L'**économie** est la science qui étudie comment les humains produisent, échangent, répartissent et consomment des **biens** (objets) et des **services** (prestations) face à des ressources **rares**. La rareté est le point de départ : nos besoins sont illimités, mais le temps, l'argent et les matières premières, eux, sont limités. Toute décision économique est donc un **choix** — et tout choix a un coût.
+L'**économie** est la science qui étudie comment les humains produisent, échangent, répartissent et consomment des **biens** (objets) et des **services** (prestations) face à des ressources **rares**. La rareté est le point de départ : nos besoins sont illimités, mais le temps, l'argent et les matières premières, eux, sont limités. Toute décision économique est donc un **choix** — et tout choix a un coût : le **coût d'opportunité**, la valeur de la meilleure option à laquelle on renonce (une soirée passée à réviser, c'est une sortie sacrifiée).
 
 On distingue deux grands regards :
 
@@ -30,6 +30,8 @@ Un **marché** est le lieu (réel ou virtuel) où s'échangent un bien ou un ser
 
 Le **prix d'équilibre** est le point magique où la quantité offerte égale la quantité demandée : ni pénurie, ni surplus. Le prix exprime ainsi la **rareté** d'un bien.
 
+Dans le modèle idéal de la **concurrence pure et parfaite**, vendeurs et acheteurs sont très nombreux, les produits sont homogènes (identiques), tout le monde connaît les prix et chacun peut entrer librement sur le marché. Un seul vendeur, c'est au contraire un **monopole**.
+
 > ⚠️ Piège classique : croire qu'« un prix élevé = mauvaise économie ». Un prix élevé signale souvent une forte demande ou une offre rare — c'est un signal, pas une punition.
 
 ## 🛡️ La monnaie et l'inflation
@@ -38,6 +40,8 @@ La **monnaie** sert à trois choses : payer (intermédiaire des échanges), mesu
 
 L'**inflation** est la **hausse générale et durable des prix**. Une inflation de 5 % signifie qu'en moyenne, ce qui coûtait 100 coûte désormais 105 : ton argent perd du **pouvoir d'achat**. Une baisse générale et durable des prix s'appelle la **déflation** — plus rare, mais redoutable.
 
+L'inflation a deux grandes sources : l'**inflation par la demande** (la demande dépasse l'offre) et l'**inflation par les coûts** (les coûts de production — matières premières, salaires — augmentent et les entreprises les répercutent sur leurs prix de vente).
+
 ## 🧮 Mesurer la richesse : le PIB
 
 Le **Produit Intérieur Brut (PIB)** mesure la valeur de tous les biens et services produits dans un pays sur une année. C'est le « score » de l'économie nationale.
@@ -45,14 +49,16 @@ Le **Produit Intérieur Brut (PIB)** mesure la valeur de tous les biens et servi
 - **PIB nominal** : calculé aux prix courants (inclut l'inflation).
 - **PIB réel** : corrigé de l'inflation → reflète la vraie production.
 
-La **croissance économique**, c'est l'augmentation du PIB réel d'une année sur l'autre.
+La **croissance économique**, c'est l'augmentation du PIB réel d'une année sur l'autre. À l'inverse, une **récession** est un recul de l'activité ; on la définit couramment par deux trimestres consécutifs de baisse du PIB réel.
+
+Le PIB ne mesure pas tout : il ne compte que la production marchande ou rémunérée, et laisse de côté le **travail domestique non rémunéré** (ménage, garde des enfants à la maison).
 
 ## 🧪 Les grands gardiens du système
 
 Quelques figures et institutions à connaître :
 
 - **Adam Smith** publie en **1776** _La Richesse des Nations_, acte de naissance de l'économie moderne et de la fameuse **« main invisible »** : la poursuite de l'intérêt individuel profiterait à tous.
-- La **banque centrale** (BCE pour la zone euro) fixe les **taux directeurs** et veille à la stabilité des prix.
+- La **banque centrale** (BCE pour la zone euro) fixe les **taux directeurs** et veille à la stabilité des prix : pour freiner une inflation trop forte, elle **relève** ses taux, ce qui renchérit le crédit et ralentit la demande.
 - Le **Fonds Monétaire International (FMI)**, créé en **1944** aux accords de **Bretton Woods**, surveille la stabilité monétaire mondiale et aide les pays en difficulté.
 - L'**euro**, en circulation sous forme de billets et pièces depuis le **1ᵉʳ janvier 2002**, est la monnaie de la zone euro.
 

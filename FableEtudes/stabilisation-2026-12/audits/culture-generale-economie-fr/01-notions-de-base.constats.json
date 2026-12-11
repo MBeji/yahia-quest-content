@@ -1,0 +1,91 @@
+{
+  "matiere": "culture-generale-economie-fr",
+  "chapitre": "01-notions-de-base",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (définitions PIB nominal/réel, inflation 5 % → 105, offre/demande, fonctions de la monnaie, agents, facteurs, dates 1776/1944/2002 vérifiés)",
+    "teste_donc_enseigne": "lacunes : coût d'opportunité, récession (deux trimestres), limites du PIB (travail domestique), inflation par les coûts, sens d'action des taux directeurs, concurrence pure et parfaite — testés en 03-revision#6 et 04-defi#1-5 sans être enseignés (constat P1)",
+    "clarte_pour_l_age": "ok (thème non scolaire, grand public)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "report": "L083",
+      "constat": "La clé (le prix d'équilibre baisse) est juste, mais l'explication généralise une règle fausse : « la quantité offerte et le prix évoluent en sens inverse, pas dans le même sens ». La loi de l'offre dit l'inverse : le long de la courbe d'offre, quantité offerte et prix varient dans le même sens. Ce qui fait baisser le prix ici est le déplacement de l'offre (offre accrue à demande inchangée). L082 l'avait classé P1 ; je retiens P0 comme L083 : la phrase énonce littéralement l'inverse de la loi enseignée.",
+      "preuve": "Loi de l'offre : p ↑ ⇒ quantité offerte ↑ (pente positive de la courbe d'offre). Choc d'offre : la courbe se déplace vers la droite, le nouvel équilibre a un prix plus bas et une quantité échangée plus haute — quantité et prix y bougent en sens contraires du fait du déplacement, pas en vertu d'une relation inverse quantité offerte / prix.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Le piège est de croire que doubler l'offre double le prix : la quantité offerte et le prix évoluent en sens inverse, pas dans le même sens.",
+        "apres": "Le piège est de croire que doubler l'offre double le prix : quand l'offre augmente à demande inchangée, le bien devient plus abondant et son prix baisse, il ne monte pas."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "report": "L083",
+      "constat": "Six notions testées ne sont enseignées nulle part dans cours.md : coût d'opportunité (04-defi#3), récession = deux trimestres de baisse du PIB réel (04-defi#4), conditions de la concurrence pure et parfaite (04-defi#5), PIB excluant le travail domestique non rémunéré (04-defi#1), hausse des taux directeurs contre l'inflation (04-defi#2 ; le cours dit seulement que la banque centrale « fixe les taux directeurs »), inflation par les coûts vs par la demande (03-revision#6).",
+      "preuve": "Lecture intégrale de cours.md : aucun de ces six termes ou mécanismes n'y figure ; « tout choix a un coût » ne nomme pas le coût d'opportunité.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "Toute décision économique est donc un **choix** — et tout choix a un coût.",
+          "apres": "Toute décision économique est donc un **choix** — et tout choix a un coût : le **coût d'opportunité**, la valeur de la meilleure option à laquelle on renonce (une soirée passée à réviser, c'est une sortie sacrifiée)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "Le prix exprime ainsi la **rareté** d'un bien.",
+          "apres": "Le prix exprime ainsi la **rareté** d'un bien.\n\nDans le modèle idéal de la **concurrence pure et parfaite**, vendeurs et acheteurs sont très nombreux, les produits sont homogènes (identiques), tout le monde connaît les prix et chacun peut entrer librement sur le marché. Un seul vendeur, c'est au contraire un **monopole**."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "Une baisse générale et durable des prix s'appelle la **déflation** — plus rare, mais redoutable.",
+          "apres": "Une baisse générale et durable des prix s'appelle la **déflation** — plus rare, mais redoutable.\n\nL'inflation a deux grandes sources : l'**inflation par la demande** (la demande dépasse l'offre) et l'**inflation par les coûts** (les coûts de production — matières premières, salaires — augmentent et les entreprises les répercutent sur leurs prix de vente)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "La **croissance économique**, c'est l'augmentation du PIB réel d'une année sur l'autre.",
+          "apres": "La **croissance économique**, c'est l'augmentation du PIB réel d'une année sur l'autre. À l'inverse, une **récession** est un recul de l'activité ; on la définit couramment par deux trimestres consécutifs de baisse du PIB réel.\n\nLe PIB ne mesure pas tout : il ne compte que la production marchande ou rémunérée, et laisse de côté le **travail domestique non rémunéré** (ménage, garde des enfants à la maison)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- La **banque centrale** (BCE pour la zone euro) fixe les **taux directeurs** et veille à la stabilité des prix.",
+          "apres": "- La **banque centrale** (BCE pour la zone euro) fixe les **taux directeurs** et veille à la stabilité des prix : pour freiner une inflation trop forte, elle **relève** ses taux, ce qui renchérit le crédit et ralentit la demande."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "report": "L082",
+      "constat": "« Ricardo, contemporain de Smith » : Ricardo (1772-1823) avait 18 ans à la mort de Smith (1790) et publie ses Principes en 1817 ; c'est un successeur plutôt qu'un contemporain.",
+      "preuve": "Dates de vie et de publication.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Ricardo, contemporain de Smith,",
+        "apres": "Ricardo, venu après Smith,"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Deux distracteurs de remplissage absurdes (« À décorer les portefeuilles », « À fixer la météo des marchés ») qui n'encodent aucune idée fausse ; l'item recoupe aussi quiz.json#5 (fonctions de la monnaie).",
+      "preuve": "Lecture directe.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "À décorer les portefeuilles",
+        "apres": "À augmenter automatiquement la production"
+      }
+    }
+  ],
+  "verdict": "29/29 clés justes ; un P0 d'explication (loi de l'offre énoncée à l'envers en 02-boss#6, report L083) et un P1 de couverture : six notions des missions 03-04 jamais enseignées au cours."
+}

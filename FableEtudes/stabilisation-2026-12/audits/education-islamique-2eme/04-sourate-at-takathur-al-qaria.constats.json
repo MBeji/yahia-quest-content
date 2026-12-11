@@ -1,0 +1,132 @@
+{
+ "matiere": "education-islamique-2eme",
+ "chapitre": "04-sourate-at-takathur-al-qaria",
+ "questions_auditees": 35,
+ "desaccords": 1,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "un écart : le nombre de versets d'al-Qāriʿa (11) et le découpage de son début (« القارعة » seul en verset 1) suivent le compte kūfī (Ḥafṣ), pas Qālūn que prescrit la fiche (voir constat 1) ; deux fautes de langue (« تَثْقُلُ مِيزَانَنَا »). Le texte coranique affiché (أَلْهَاكُمُ التَّكَاثُرُ ; الْقَارِعَةُ / مَا الْقَارِعَةُ / وَمَا أَدْرَاكَ مَا الْقَارِعَةُ) est juste lettre à lettre, rasm et ḥarakāt.",
+  "teste_donc_enseigne": "quasi ok : « عيشة راضية » (03-revision#5) et « خفّت موازينه » (04-defi#2) ne sont pas dans le cours, mais se résolvent par élimination (voir constat P2)",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "un écart de riwāya (voir constat 1) ; plan de la fiche respecté (التكاثر + القارعة + الاستئذان, الفترة الثانية)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/03-revision.json#1",
+   "gravite": "P1",
+   "categorie": "cle-fausse",
+   "pour_proprietaire": true,
+   "constat": "Nombre de versets d'al-Qāriʿa : la clé « 11 » est le compte kūfī (celui de Ḥafṣ). La fiche (2eme-base/islamique.md § 6) prescrit la رواية قالون (مصحف الجمهورية التونسية), dont le compte madanī donne 10 versets, réponse absente des options ; et le distracteur « 8 » est le compte baṣrī/shāmī. Dans la riwāya du programme, aucune option n'est juste. Le même compte kūfī se retrouve dans le cours (« إِحْدَى عَشْرَةَ », trois premiers versets « الْقَارِعَةُ / مَا الْقَارِعَةُ / وَمَا أَدْرَاكَ… »), dans le résumé, dans 01-pratique#2 (« أوّل آية … القارعة ») et 04-defi#1 (« الآية التي تأتي بعد «القارعة» » = « ما القارعة »), alors qu'en compte madanī le verset 1 est « الْقَارِعَةُ مَا الْقَارِعَةُ ». Je ne mets pas P0 : le choix du compte relève du propriétaire. Doute : je n'ai pas le manuel ni le muṣḥaf tunisien sous les yeux pour vérifier sa numérotation. Si le compte de référence est celui du muṣḥaf Qālūn (madanī), ce constat devient un P0.",
+   "preuve": "Seconde résolution, par la tradition du ʿadd (al-Dānī, al-Bayān fī ʿadd āy al-Qurʾān) : al-Qāriʿa compte 11 versets en kūfī, 10 en ḥijāzī (madanī I et II, celui de Nāfiʿ/Qālūn), 8 en baṣrī et shāmī. Trois têtes de verset divergent : « القارعة » (la première, comptée seulement par les Kūfiens), « ثقلت موازينه » et « خفت موازينه » (comptées par les Ḥijāzīs et les Kūfiens). Les groupes de mémorisation du guide (fiche § 2 : « 1·2·3·4 ؛ 5·6 ؛ 7·8·9 ؛ ثمّ السورة كاملة ») ne tranchent pas : ils ne couvrent pas systématiquement tous les versets (al-Nās : 1–4 puis la sourate entière, pour 6 versets). Takāthur = 8 dans tous les comptes : quiz#1 et 05-entrainement#1 sont justes.",
+   "correction": [
+    {
+     "champ": "exercices/03-revision.json#1 options.a.text",
+     "avant": "11",
+     "apres": "10"
+    },
+    {
+     "champ": "exercices/03-revision.json#1 explanation",
+     "avant": "عَدَدُ آيَاتِ سُورَةِ الْقَارِعَةِ 11 آيَةً.",
+     "apres": "عَدَدُ آيَاتِ سُورَةِ الْقَارِعَةِ 10 آيَاتٍ فِي مُصْحَفِنَا (رِوَايَةُ قَالُونَ)، وَ8 هُوَ عَدَدُ آيَاتِ سُورَةِ التَّكَاثُرِ."
+    },
+    {
+     "champ": "cours.md",
+     "avant": "عَدَدُ آيَاتِهَا **إِحْدَى عَشْرَةَ** آيَةً",
+     "apres": "عَدَدُ آيَاتِهَا **عَشْرُ** آيَاتٍ"
+    },
+    {
+     "champ": "cours.md",
+     "avant": "نَقْرَأُ مِنْهَا أَوَّلَ ثَلَاثِ آيَاتٍ:\n\nالْقَارِعَةُ\n\nمَا الْقَارِعَةُ\n\nوَمَا أَدْرَاكَ مَا الْقَارِعَةُ",
+     "apres": "نَقْرَأُ مِنْهَا أَوَّلَ آيَتَيْنِ:\n\nالْقَارِعَةُ مَا الْقَارِعَةُ\n\nوَمَا أَدْرَاكَ مَا الْقَارِعَةُ"
+    },
+    {
+     "champ": "cours.md",
+     "avant": "وَسُورَةُ الْقَارِعَةِ **11** آيَةً.",
+     "apres": "وَسُورَةُ الْقَارِعَةِ **10** آيَاتٍ."
+    },
+    {
+     "champ": "resume.md",
+     "avant": "- **سُورَةُ الْقَارِعَةِ**: 11 آيَةً،",
+     "apres": "- **سُورَةُ الْقَارِعَةِ**: 10 آيَاتٍ،"
+    },
+    {
+     "champ": "exercices/01-pratique.json#2 options.b.text",
+     "avant": "القارعة",
+     "apres": "القارعة ما القارعة"
+    },
+    {
+     "champ": "exercices/01-pratique.json#2 explanation",
+     "avant": "أَوَّلُ آيَةٍ فِي سُورَةِ الْقَارِعَةِ هِيَ: القارعة.",
+     "apres": "أَوَّلُ آيَةٍ فِي سُورَةِ الْقَارِعَةِ هِيَ: القارعة ما القارعة."
+    },
+    {
+     "champ": "exercices/04-defi.json#1 prompt",
+     "avant": "رَتِّبْ آيَاتِ سُورَةِ الْقَارِعَةِ: مَا الْآيَةُ الَّتِي تَأْتِي بَعْدَ «القارعة»؟",
+     "apres": "رَتِّبْ آيَاتِ سُورَةِ الْقَارِعَةِ: مَا الْآيَةُ الَّتِي تَأْتِي بَعْدَ «القارعة ما القارعة»؟"
+    },
+    {
+     "champ": "exercices/04-defi.json#1 options.a.text",
+     "avant": "ما القارعة",
+     "apres": "وما أدراك ما القارعة"
+    },
+    {
+     "champ": "exercices/04-defi.json#1 explanation",
+     "avant": "بَعْدَ «القارعة» تَأْتِي: ما القارعة، ثُمَّ: وما أدراك ما القارعة.",
+     "apres": "بَعْدَ «القارعة ما القارعة» تَأْتِي: وما أدراك ما القارعة."
+    }
+   ]
+  },
+  {
+   "lieu": "cours.md (épigraphe et § ✨ نَعْمَلُ الصَّالِحَاتِ)",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "« ثَقُلَ » est intransitif : « الْأَعْمَالَ الصَّالِحَةَ تَثْقُلُ مِيزَانَنَا » et « لِتَثْقُلَ مِيزَانَنَا » lui donnent un complément d'objet. Il faut le transitif « تُثَقِّلُ / لِتُثَقِّلَ » (forme déjà bien employée dans 03-revision#6 et 04-defi#5).",
+   "preuve": "ثَقُلَ يَثْقُلُ ثِقَلًا : لازم (ثَقُلَ الشيءُ) ; المتعدّي ثَقَّلَ يُثَقِّلُ. Ailleurs dans le chapitre, « لِتَثْقُلَ فِي مِيزَانِنَا » (sans objet) est juste.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "«نَتَعَلَّمُ أَنَّ الْأَعْمَالَ الصَّالِحَةَ تَثْقُلُ مِيزَانَنَا يَوْمَ الْقِيَامَةِ",
+     "apres": "«نَتَعَلَّمُ أَنَّ الْأَعْمَالَ الصَّالِحَةَ تُثَقِّلُ مِيزَانَنَا يَوْمَ الْقِيَامَةِ"
+    },
+    {
+     "champ": "cours.md",
+     "avant": "لِتَثْقُلَ مِيزَانَنَا يَوْمَ الْقِيَامَةِ، وَأَنْ نَسْتَأْذِنَ",
+     "apres": "لِتُثَقِّلَ مِيزَانَنَا يَوْمَ الْقِيَامَةِ، وَأَنْ نَسْتَأْذِنَ"
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/03-revision.json#5 ; exercices/04-defi.json#2",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "« عِيشَةٍ رَاضِيَةٍ » (clé de 03-revision#5, avec une glose « (سَعَادَةٍ) » que seule la clé porte, ce qui la désigne à la forme) et « مَنْ خَفَّتْ مَوَازِينُهُ … خَسِرَ » (04-defi#2) ne figurent pas dans le cours, qui ne parle que de « مَنْ ثَقُلَتْ أَعْمَالُهُ … فَازَ بِالْجَنَّةِ ». Les deux items se résolvent par élimination, d'où P2.",
+   "preuve": "grep « عيشة » et « خفّت » dans cours.md et resume.md : 0 occurrence.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "مَنْ ثَقُلَتْ أَعْمَالُهُ الصَّالِحَةُ فَازَ بِالْجَنَّةِ.",
+    "apres": "مَنْ ثَقُلَتْ أَعْمَالُهُ الصَّالِحَةُ كَانَ فِي عِيشَةٍ رَاضِيَةٍ وَفَازَ بِالْجَنَّةِ، وَمَنْ خَفَّتْ مَوَازِينُهُ خَسِرَ."
+   }
+  },
+  {
+   "lieu": "exercices/03-revision.json#3",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« فِي هَذِهِ السُّورَةِ » n'a pas de référent : le chapitre porte sur deux sourates, et l'item est autonome.",
+   "preuve": "Énoncé sans mention de sourate.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "مَا اسْمُ يَوْمِ الْقِيَامَةِ فِي هَذِهِ السُّورَةِ؟",
+    "apres": "بِأَيِّ اسْمٍ سُمِّيَ يَوْمُ الْقِيَامَةِ فِي إِحْدَى سُورَتَيِ الدَّرْسِ؟"
+   }
+  },
+  {
+   "lieu": "exercices/*.json (chapitre)",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "La clé est souvent la seule option développée face à des distracteurs absurdes (02-boss#3, 02-boss#4, 02-boss#5, 04-defi#3, 04-defi#4, 04-defi#6, 05-entrainement#4, 05-entrainement#5, 05-entrainement#6).",
+   "preuve": "Lecture des options.",
+   "correction": null
+  }
+ ],
+ "verdict": "34/35 accords. Al-Qāriʿa est comptée en kūfī (11 versets, « القارعة » seul en verset 1), alors que le compte madanī de la riwāya Qālūn prescrite donne 10 versets : clé de 03-revision#1 et cours à revoir (P1 pour le propriétaire, P0 si le compte Qālūn est retenu). S'y ajoutent deux fautes de transitivité (« تَثْقُلُ مِيزَانَنَا ») dans le cours."
+}
