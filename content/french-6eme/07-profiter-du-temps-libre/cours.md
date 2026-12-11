@@ -214,7 +214,7 @@ _Une **bonne** idée_ (on double le **n** et on ajoute **e**), _des **gros** bat
 :::
 
 ::: retenir
-Au féminin : neuf → neuve, beau → belle, bon → bonne, gentil → gentille. Au pluriel : on ajoute **s** (beau → beaux).
+Au féminin : neuf → neuve, beau → belle, bon → bonne, gentil → gentille. Au pluriel : on ajoute **s** (bon → bons), mais les adjectifs en -eau prennent **x** (beau → beaux).
 :::
 
 ## 💌 Lire une lettre : qui, à qui, quand, d'où ?

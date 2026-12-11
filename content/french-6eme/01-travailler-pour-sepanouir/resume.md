@@ -1,6 +1,6 @@
 # 📜 Résumé : Travailler pour s'épanouir
 
-- **Le groupe nominal** — un **nom propre** seul (majuscule : _Hédi_, _Paris_) ou un **déterminant** (_le, la, l', les, un, une, des_) + un **nom commun** (_le comptoir_). Un verbe n'accepte jamais de déterminant devant lui.
+- **Le groupe nominal** — un **nom propre** seul (majuscule : _Hédi_, _Paris_), un **déterminant** (_le, la, l', les, un, une, des_) + un **nom commun** (_le comptoir_), ou un **pronom personnel** qui remplace un nom (_elle_). Un verbe n'accepte jamais de déterminant devant lui.
 - **Les pronoms personnels** — _je, tu, il, elle, nous, vous, ils, elles_ remplacent un GN ; le pronom reprend tout le groupe, et un groupe mixte donne _ils_.
 - **Les trois temps** — **présent** (maintenant), **passé composé** (_a_ ou _est_ + un participe : _a aidé, a pris, est sorti_ ; l'action est faite), **futur** (_r_ + terminaison : l'action est à venir).
 - **Verbe conjugué ou infinitif** — le conjugué change avec la personne et le temps ; l'**infinitif** garde sa forme de dictionnaire (_aller, finir, apprendre_). Dans _vous avez appris_, l'infinitif est _apprendre_.
