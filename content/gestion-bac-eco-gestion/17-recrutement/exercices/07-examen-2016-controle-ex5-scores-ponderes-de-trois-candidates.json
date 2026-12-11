@@ -7,6 +7,30 @@
   "displayOrder": 7,
   "questions": [
     {
+      "prompt": "Pour recruter une conseillère de vente, l'entreprise note les candidates sur la formation, l'expérience, les attitudes, la disponibilité et l'âge. Lequel de ces éléments est un autre critère de sélection pertinent pour ce poste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coût de l'annonce parue dans la presse"
+        },
+        {
+          "id": "b",
+          "text": "L'aisance relationnelle avec les clients"
+        },
+        {
+          "id": "c",
+          "text": "Le nombre total de candidatures reçues"
+        },
+        {
+          "id": "d",
+          "text": "La date de parution de l'annonce choisie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un critère de sélection décrit le candidat par rapport au poste : pour une conseillère de vente, l'aisance relationnelle avec les clients en est un ✓. Piège courant : retenir des éléments qui concernent l'annonce ou la procédure (coût, nombre de candidatures, date de parution) et non la candidate.",
+      "difficulty": 1
+    },
+    {
       "prompt": "Pour recruter une conseillère de vente, les coefficients sont : formation 2, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 1. Les notes vont de 1 à 5. La candidate 1 obtient : formation 3,25 ; expérience 3 ; attitudes 3 ; disponibilité 1 ; âge 3. Quel est son total pondéré ?",
       "options": [
         {
@@ -55,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour recruter une conseillère de vente, les coefficients sont : formation 2, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 1. Les notes vont de 1 à 5. La candidate 3 obtient : formation 3 ; expérience 4,5 ; attitudes 1,5 ; disponibilité 1,5 ; âge 3,5. Quel est son total pondéré ?",
+      "prompt": "Pour recruter une conseillère de vente, les coefficients sont : formation 2, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 1. Les notes vont de 1 à 5. Candidate 2 : formation 3,75 ; expérience 3 ; attitudes 2 ; disponibilité 3 ; âge 2. Candidate 3 : formation 3 ; expérience 4,5 ; attitudes 1,5 ; disponibilité 1,5 ; âge 3,5. Quelle note d'attitudes la candidate 3 aurait-elle dû obtenir, ses autres notes restant inchangées, pour égaler le total pondéré de la candidate 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "14"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "22,5"
+          "text": "2,25"
         },
         {
           "id": "c",
-          "text": "26"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "26,5"
+          "text": "4,5"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Total pondéré = 3 × 2 + 4,5 × 2 + 1,5 × 3 + 1,5 × 2 + 3,5 × 1 = 6 + 9 + 4,5 + 3 + 3,5 = 26 ✓. Piège courant : additionner les notes sans coefficients (14), oublier le critère de l'âge (22,5) ou appliquer les coefficients dans l'ordre inverse (26,5).",
+      "correctOption": "a",
+      "explanation": "Total de la candidate 2 : 3,75 × 2 + 3 × 2 + 2 × 3 + 3 × 2 + 2 = 27,5. Total de la candidate 3 : 3 × 2 + 4,5 × 2 + 1,5 × 3 + 1,5 × 2 + 3,5 = 26. Écart : 1,5 point pondéré. Les attitudes ont le coefficient 3 : il faut 1,5 ÷ 3 = 0,5 point de note en plus, soit 1,5 + 0,5 = 2 ✓ (contrôle : 6 + 9 + 6 + 3 + 3,5 = 27,5). Piège courant : ajouter l'écart sans diviser par le coefficient (3), le diviser par 2 (2,25) ou confondre note et valeur pondérée (1,5 × 3 = 4,5).",
       "difficulty": 2
     },
     {
@@ -100,30 +124,6 @@
       ],
       "correctOption": "a",
       "explanation": "Totaux pondérés : candidate 1, 26,5 ; candidate 2, 27,5 ; candidate 3, 26. La méthode des scores retient le total pondéré le plus élevé : la candidate 2 ✓. Piège courant : se fier à la somme brute des notes (13,25 ; 13,75 ; 14), qui favorise la candidate 3, ou à un seul critère (les attitudes, qui avantagent la candidate 1, ou l'expérience et l'âge, qui avantagent la candidate 3) alors que les cinq critères pèsent selon leurs coefficients.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Pour recruter une conseillère de vente, les coefficients sont : formation 2, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 1. Les notes vont de 1 à 5. Candidate 1 : formation 3,25, expérience 3, attitudes 3, disponibilité 1, âge 3. Candidate 2 : 3,75, 3, 2, 3, 2. Candidate 3 : 3, 4,5, 1,5, 1,5, 3,5. Quel est le classement des candidates par total pondéré décroissant ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Candidate 2, puis candidate 1, puis candidate 3"
-        },
-        {
-          "id": "b",
-          "text": "Candidate 3, puis candidate 2, puis candidate 1"
-        },
-        {
-          "id": "c",
-          "text": "Candidate 1, puis candidate 2, puis candidate 3"
-        },
-        {
-          "id": "d",
-          "text": "Candidate 3, puis candidate 1, puis candidate 2"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Totaux pondérés : candidate 2, 27,5 ; candidate 1, 26,5 ; candidate 3, 26. Le classement est donc candidate 2, candidate 1, candidate 3 ✓. Piège courant : classer d'après la somme brute des notes (candidate 3, candidate 2, candidate 1), d'après le seul critère le plus pondéré, les attitudes (candidate 1, candidate 2, candidate 3), ou lire les coefficients à l'envers (totaux 26,5 ; 26,25 ; 25,75, soit candidate 3, candidate 1, candidate 2).",
       "difficulty": 2
     }
   ]

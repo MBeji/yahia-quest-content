@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Le coût de production regroupe les charges de fabrication, amortissements compris, mais pas la distribution : 0,080 + 0,010 + 0,030 + 0,020 + 0,028 + 0,015 = 0,183 D ✓. Piège courant : ajouter la distribution (0,190 D, c'est le coût de revient), oublier les amortissements (0,168 D) ou ne retenir que les charges variables de fabrication (0,150 D).",
+      "explanation": "Le coût de production regroupe les charges de fabrication, amortissements compris, mais pas la distribution : 0,080 + 0,010 + 0,030 + 0,020 + 0,028 + 0,015 = 0,183 D ✓. Piège courant : ajouter la distribution (0,190 D, c'est le coût de revient), oublier les amortissements (0,168 D) ou ne retenir que le coût variable total, distribution comprise (0,150 D).",
       "difficulty": 1
     },
     {
@@ -71,11 +71,11 @@
         },
         {
           "id": "d",
-          "text": "0,067 D, objectif non atteint car 0,067 ÷ 0,250 = 27 %"
+          "text": "0,067 D, objectif atteint car 0,067 ÷ 0,250 = 27 %"
         }
       ],
       "correctOption": "a",
-      "explanation": "Résultat unitaire = prix de vente − coût de revient = 0,250 − 0,190 = 0,060 D. En pourcentage du prix de vente : 0,060 ÷ 0,250 = 24 %, supérieur aux 20 % visés : l'objectif est atteint ✓. Piège courant : prendre la marge sur coût variable (0,100 D) ou le coût de production (0,067 D) à la place du coût de revient, ou comparer le résultat au prix sans calculer le pourcentage.",
+      "explanation": "Résultat unitaire = prix de vente − coût de revient = 0,250 − 0,190 = 0,060 D. En pourcentage du prix de vente : 0,060 ÷ 0,250 = 24 %, supérieur aux 20 % visés : l'objectif est atteint ✓. Piège courant : prendre la marge sur coût variable (0,100 D) ou le coût de production (0,067 D, soit 27 %) à la place du coût de revient, ou comparer le résultat au prix sans calculer le pourcentage.",
       "difficulty": 2
     },
     {
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "1 500 000 D"
+          "text": "1 000 000 D"
         }
       ],
       "correctOption": "a",
-      "explanation": "Résultat unitaire = 0,250 − 0,190 = 0,060 D ; résultat global avant impôt = 0,060 × 10 000 000 = 600 000 D. Impôt = 600 000 × 0,25 = 150 000 D. Résultat net = 600 000 − 150 000 = 450 000 D ✓. Piège courant : s'arrêter avant impôt (600 000 D), majorer de 25 % au lieu de déduire (750 000 D) ou raisonner sur la marge unitaire de 0,150 D (1 500 000 D).",
+      "explanation": "Résultat unitaire = 0,250 − 0,190 = 0,060 D ; résultat global avant impôt = 0,060 × 10 000 000 = 600 000 D. Impôt = 600 000 × 0,25 = 150 000 D. Résultat net = 600 000 − 150 000 = 450 000 D ✓. Piège courant : s'arrêter avant impôt (600 000 D), majorer de 25 % au lieu de déduire (750 000 D) ou multiplier la marge sur coût variable de 0,100 D par les pots sans retrancher les charges fixes (1 000 000 D).",
       "difficulty": 3
     },
     {
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une société rembourse son emprunt par l'autofinancement généré par son projet. Son projet dégage une CAF annuelle de 600 000 D, dont 275 000 D sont versés aux associés en dividendes. Les annuités de l'emprunt sont de 264 000 ; 248 000 ; 232 000 et 216 000 D. Quel est l'autofinancement annuel disponible, et la société peut-elle rembourser ?",
+      "prompt": "Une société rembourse son emprunt par l'autofinancement généré par son projet. Son projet dégage une CAF annuelle de 600 000 D, dont 275 000 D sont versés aux associés en dividendes. L'emprunt de 800 000 D est remboursé par 4 amortissements constants au taux de 8 % ; la plus forte annuité est la première, de 264 000 D. Quel est l'autofinancement annuel disponible, et la société peut-elle rembourser ?",
       "options": [
         {
           "id": "a",
@@ -207,7 +207,7 @@
         },
         {
           "id": "b",
-          "text": "325 000 D : non, il reste inférieur au total des annuités de 960 000 D"
+          "text": "325 000 D : non, il reste inférieur au total des annuités à rembourser"
         },
         {
           "id": "c",

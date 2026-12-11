@@ -68,7 +68,7 @@ Pour réaliser ce projet, elle exige que le taux d'évolution de sa masse salari
 | Chiffre d'affaires annuel prévisionnel | 172 800 D | 345 600 D |
 | Chiffre d'affaires annuel prévisionnel moyen par vendeur | 57 600 D | 86 400 D |
 
-On suppose que les vendeurs à recruter travailleront 12 mois par an et seront rémunérées mensuellement comme suit :
+On suppose que les vendeurs à recruter travailleront 12 mois par an et seront rémunérés mensuellement comme suit :
 
 | Rémunération mensuelle : variable en fonction du chiffre d'affaires (CA) HTVA | Taux | Fixe |
 |---|---|---|

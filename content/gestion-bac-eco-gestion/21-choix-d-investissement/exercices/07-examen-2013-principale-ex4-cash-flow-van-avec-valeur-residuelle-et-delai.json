@@ -103,27 +103,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un gérant ne retient un projet que si sa VAN dépasse 90 000 D et si son délai de récupération ne dépasse pas 4 ans. Pour le « Gel de jasmin », la VAN est de 98 752,37 D et le délai de 3 ans et 5 mois. Que décide-t-il ?",
+      "prompt": "Un gérant ne retient un projet que si sa VAN dépasse 90 000 D et si son délai de récupération ne dépasse pas 4 ans. Le projet « Gel de jasmin » coûte 350 000 D ; il rapporte un cash-flow net de 102 000 D par an pendant 5 ans, plus une valeur résiduelle de 100 000 D en fin de 5e année ; taux d'actualisation 10 % ((1 − 1,10⁻⁵) ÷ 0,10 = 3,790787 ; 1,10⁻⁵ = 0,620921). Que décide-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Rejeter : la VAN est trop proche du seuil de 90 000 D"
+          "text": "Rejeter : la VAN n'atteint pas les 90 000 D exigés par le gérant"
         },
         {
           "id": "b",
-          "text": "Retenir : la VAN dépasse 90 000 D et le délai est inférieur à 4 ans"
+          "text": "Retenir : la VAN dépasse 90 000 D et le délai reste sous 4 ans"
         },
         {
           "id": "c",
-          "text": "Rejeter : un délai de 3 ans et 5 mois reste trop long pour un projet risqué"
+          "text": "Rejeter : le délai de récupération dépasse la limite de 4 ans"
         },
         {
           "id": "d",
-          "text": "Retenir : seule la VAN est un critère valable ici"
+          "text": "Retenir : seule la VAN est un critère valable dans ce cas"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les deux conditions sont remplies : 98 752,37 est supérieur à 90 000 D, et 3 ans et 5 mois est inférieur à 4 ans. Le projet est retenu ✓. Piège courant : n'examiner qu'un critère, alors que le projet doit satisfaire les deux conditions à la fois.",
+      "explanation": "VAN = 102 000 × 3,790787 + 100 000 × 0,620921 − 350 000 = 98 752,37 D, supérieure à 90 000 D. Délai = 350 000 ÷ 102 000 = 3,43 ans, inférieur à 4 ans. Les deux conditions sont remplies : le projet est retenu ✓. Piège courant : oublier la valeur résiduelle (VAN de 36 660,27 D, donc rejet), ou n'examiner qu'un critère alors que les deux doivent être satisfaits.",
       "difficulty": 3
     }
   ]

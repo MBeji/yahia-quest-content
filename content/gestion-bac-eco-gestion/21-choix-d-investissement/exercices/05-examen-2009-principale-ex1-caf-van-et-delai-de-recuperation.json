@@ -99,31 +99,31 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le délai se calcule sans actualisation, à cash-flow constant : 100 000 ÷ 34 000 = 2,94 an, soit 2 ans et 0,94 × 12 = 11,3 mois, environ 2 ans et 11 mois ✓. Piège courant : actualiser le flux (3 ans et 4 mois), diviser par la dotation de 20 000 D (5 ans) ou par le résultat net de 14 000 D (7 ans et 2 mois).",
+      "explanation": "Le délai se calcule sans actualisation, à cash-flow constant : 100 000 ÷ 34 000 = 2,94 an, soit 2 ans et 0,94 × 12 = 11,3 mois, environ 2 ans et 11 mois ✓. Piège courant : diviser par le flux actualisé de la 1re année (100 000 ÷ 30 357 = 3,29 an, soit 3 ans et 4 mois), diviser par la dotation de 20 000 D (5 ans) ou par le résultat net de 14 000 D (7 ans et 2 mois).",
       "difficulty": 2
     },
     {
-      "prompt": "Le projet de la société RUSPINA a une VAN positive de 22 562,38 D et un délai de récupération de 2 ans et 11 mois. Les dirigeants jugent le projet risqué et exigent un délai de récupération inférieur à 3 ans. Quelle décision prennent-ils ?",
+      "prompt": "La société RUSPINA investit 100 000 D pour une CAF constante de 34 000 D par an pendant 5 ans, sans valeur résiduelle ; taux d'actualisation de 12 % ((1 − 1,12⁻⁵) ÷ 0,12 = 3,604776). Les dirigeants jugent le projet risqué et exigent de récupérer le capital en moins de 3 ans. Quelle décision prennent-ils ?",
       "options": [
         {
           "id": "a",
-          "text": "Rejeter : le délai de 2 ans et 11 mois dépasse la norme de 3 ans"
+          "text": "Accepter : la VAN est positive et le délai est inférieur à 3 ans"
         },
         {
           "id": "b",
-          "text": "Accepter : la VAN est positive et le délai respecte la norme de 3 ans"
+          "text": "Rejeter : le délai dépasse la norme de 3 ans fixée par les dirigeants"
         },
         {
           "id": "c",
-          "text": "Rejeter : un délai si proche de 3 ans reste trop risqué malgré la VAN"
+          "text": "Rejeter : la VAN est négative, le projet ne crée pas de valeur"
         },
         {
           "id": "d",
           "text": "Accepter : seule la VAN compte, le délai est sans importance ici"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le délai (2 ans et 11 mois) est inférieur à la norme de 3 ans : le critère de rejet ne joue pas. La VAN est positive : le projet est rentable. Il faut donc l'accepter ✓. Piège courant : comparer à tort 2 ans et 11 mois à 3 ans en le jugeant supérieur, ou ignorer la norme fixée par l'entreprise.",
+      "correctOption": "a",
+      "explanation": "VAN = 34 000 × 3,604776 − 100 000 = 22 562,38 D, positive : le projet est rentable. Délai = 100 000 ÷ 34 000 = 2,94 an, inférieur à la norme de 3 ans : le critère de rejet ne joue pas. Il faut donc accepter ✓. Piège courant : oublier de comparer le délai à la norme fixée par l'entreprise, ou conclure à une VAN négative en oubliant d'actualiser avec le bon coefficient.",
       "difficulty": 2
     }
   ]
