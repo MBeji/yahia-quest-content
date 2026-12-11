@@ -16,6 +16,8 @@
 
 > 🗡️ مثالٌ من الحياة: حافّتا المسطرة **متوازيتان**، وحافّتا الكتاب المتجاورتان **متعامدتان**.
 
+> 💡 خاصيّة: إذا كان مستقيمان عموديّين على مستقيمٍ ثالثٍ نفسِه فهما **متوازيان**: (د1) ⊥ (د) و(د2) ⊥ (د) ⟹ (د1) ∥ (د2). لذلك نرسم المتوازيَ بإزلاق الكوس على المسطرة.
+
 > ⚠️ الفخّ الشائع: الظنّ أنّ كلّ مستقيمين متقاطعين متعامدان. التقاطعُ وحدَه لا يكفي — يجب أن تكون الزاويةُ **قائمة** (مربّعٌ صغير في الرسم).
 
 ## 📐 الزوايا وأنواعها
@@ -63,7 +65,7 @@
 - **متساوي الساقين:** له ضلعان متساويان.
 - **مختلف الأضلاع:** أضلاعُه الثلاثة مختلفة الأطوال.
 
-<svg viewBox="0 0 200 84"><polygon points="34,72 14,72 24,28" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M 17 51 l 6 2" stroke="#1f2937" stroke-width="1.5"/><path d="M 31 51 l -6 2" stroke="#1f2937" stroke-width="1.5"/><path d="M 22 72 l 0 0" stroke="#1f2937" stroke-width="1.5"/><line x1="22" y1="70" x2="26" y2="70" stroke="#1f2937" stroke-width="1.5"/><text x="6" y="82" font-size="10" fill="currentColor">متساوي الأضلاع</text><polygon points="92,72 132,72 112,30" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M 99 53 l 5 -2" stroke="#1f2937" stroke-width="1.5"/><path d="M 124 53 l -5 -2" stroke="#1f2937" stroke-width="1.5"/><text x="86" y="82" font-size="10" fill="currentColor">متساوي الساقين</text><polygon points="158,72 196,72 174,34" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="138" y="82" font-size="10" fill="currentColor">مختلف الأضلاع</text></svg>
+<svg viewBox="0 0 200 84"><polygon points="14,72 54,72 34,37.4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M 21.4 53.2 L 26.6 56.2" stroke="#1f2937" stroke-width="1.5"/><path d="M 41.4 56.2 L 46.6 53.2" stroke="#1f2937" stroke-width="1.5"/><line x1="34" y1="69" x2="34" y2="75" stroke="#1f2937" stroke-width="1.5"/><text x="6" y="82" font-size="10" fill="currentColor">متساوي الأضلاع</text><polygon points="92,72 132,72 112,30" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M 99 53 l 5 -2" stroke="#1f2937" stroke-width="1.5"/><path d="M 124 53 l -5 -2" stroke="#1f2937" stroke-width="1.5"/><text x="86" y="82" font-size="10" fill="currentColor">متساوي الساقين</text><polygon points="158,72 196,72 174,34" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="138" y="82" font-size="10" fill="currentColor">مختلف الأضلاع</text></svg>
 
 **حسب الزوايا:**
 
@@ -83,12 +85,12 @@
 | --------------- | ------------------------------- | ------------- |
 | المربّع         | 4 أضلاع متساوية                 | 4 زوايا قائمة |
 | المستطيل        | المتقابلة متساوية               | 4 زوايا قائمة |
-| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة    |
-| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة    |
+| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة بالضرورة |
+| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة بالضرورة |
 
 في **متوازي الأضلاع** كلُّ ضلعين متقابلين **متوازيان ومتساويان**. والمربّعُ والمستطيلُ والمعيّنُ كلُّها حالاتٌ خاصّة من متوازي الأضلاع.
 
-**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (لكنّ زواياه ليست قائمة)، نعلّم تساوي أضلاعه بتشريطات:
+**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (وزواياه ليست قائمة بالضرورة؛ فإن كانت قائمةً فهو مربّع)، نعلّم تساوي أضلاعه بتشريطات:
 
 <svg viewBox="0 0 100 90"><polygon points="50,16 86,46 50,76 14,46" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M 66 28 l 3 4" stroke="#1f2937" stroke-width="1.5"/><path d="M 66 64 l 3 -4" stroke="#1f2937" stroke-width="1.5"/><path d="M 34 28 l -3 4" stroke="#1f2937" stroke-width="1.5"/><path d="M 34 64 l -3 -4" stroke="#1f2937" stroke-width="1.5"/></svg>
 
@@ -124,6 +126,8 @@ $$ d = 2 × r $$
 نرسمه بالمسطرة والكوس: نحدّد المنتصفَ M، ثمّ نرسم العموديَّ على [AB] في M (مربّعٌ صغير علامةُ التعامد، وتشريطان متماثلان يدلّان على تساوي MA = MB):
 
 <svg viewBox="0 0 120 90"><line x1="20" y1="60" x2="100" y2="60" stroke="currentColor" stroke-width="2.5"/><line x1="60" y1="14" x2="60" y2="84" stroke="#1f2937" stroke-width="2.5"/><rect x="60" y="50" width="10" height="10" fill="none" stroke="#1f2937" stroke-width="1.5"/><line x1="38" y1="56" x2="42" y2="64" stroke="#1f2937" stroke-width="1.5"/><line x1="78" y1="56" x2="82" y2="64" stroke="#1f2937" stroke-width="1.5"/><circle cx="20" cy="60" r="2.4" fill="currentColor"/><circle cx="100" cy="60" r="2.4" fill="currentColor"/><circle cx="60" cy="60" r="2.4" fill="currentColor"/><text x="14" y="74" font-size="11" fill="currentColor">A</text><text x="97" y="74" font-size="11" fill="currentColor">B</text><text x="62" y="74" font-size="11" fill="currentColor">M</text></svg>
+
+> 🗡️ خاصيّة: كلُّ نقطةٍ N من الموسّط العمودي لـ[AB] تبعُد البُعدَ نفسَه عن A وعن B: NA = NB، وليس المنتصفُ وحدَه.
 
 > ⚠️ الفخّ الشائع: مستقيمٌ يمرّ بالمنتصف لكنّه **مائل** (غيرُ عمودي) ليس موسّطًا؛ والعموديُّ الذي **لا يمرّ بالمنتصف** ليس موسّطًا. لا بدّ من الشرطين معًا.
 

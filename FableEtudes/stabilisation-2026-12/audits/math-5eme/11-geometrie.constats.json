@@ -18,10 +18,24 @@
       "constat": "La règle est contradictoire. Le tableau (colonne « الزوايا ») et la phrase « المعيّن … (لكنّ زواياه ليست قائمة) » posent que le losange et le parallélogramme n'ont pas d'angles droits. Or le cours affirme aussitôt que le carré, le rectangle et le losange sont des cas particuliers du parallélogramme, et que « كلّ مربّعٍ مستطيلٌ ومعيّن ». Un carré ne peut pas être un losange « aux angles non droits ». L'une des deux affirmations est donc fausse : avec la définition inclusive, que le cours retient lui-même, c'est « ليست قائمة » qui l'est. 05-entrainement#6 reprend l'affirmation fausse dans son explication.",
       "preuve": "Définition inclusive retenue par le cours : losange = quadrilatère à 4 côtés égaux, et un carré a 4 côtés égaux, donc un carré est un losange. Or ses angles sont droits. « Les angles d'un losange ne sont pas droits » est donc faux ; c'est « pas nécessairement droits » qui est juste. Même raisonnement pour le parallélogramme, puisque le rectangle est donné comme parallélogramme. Les questions restent justes : 02-boss#3 et 04-defi#6 précisent dans l'énoncé que les angles ne sont pas droits, et 05-entrainement#6 garde sa clé (le carré et le rectangle sont les seuls à avoir toujours 4 angles droits).",
       "correction": [
-        {"champ": "cours.md", "avant": "| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة    |\n| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة    |", "apres": "| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة بالضرورة |\n| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة بالضرورة |"},
-        {"champ": "cours.md", "avant": "**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (لكنّ زواياه ليست قائمة)، نعلّم تساوي أضلاعه بتشريطات:", "apres": "**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (وزواياه ليست قائمة بالضرورة؛ فإن كانت قائمةً فهو مربّع)، نعلّم تساوي أضلاعه بتشريطات:"},
-        {"champ": "exercices/05-entrainement.json#6 explanation", "avant": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمة؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمة (وإن كانت أضلاعُهما متوازية).", "apres": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمةٌ دائمًا؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمةً بالضرورة (وإن كانت أضلاعُهما المتقابلة متوازية)."}
-      ]
+        {
+          "champ": "cours.md",
+          "avant": "| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة    |\n| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة    |",
+          "apres": "| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة بالضرورة |\n| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة بالضرورة |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (لكنّ زواياه ليست قائمة)، نعلّم تساوي أضلاعه بتشريطات:",
+          "apres": "**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (وزواياه ليست قائمة بالضرورة؛ فإن كانت قائمةً فهو مربّع)، نعلّم تساوي أضلاعه بتشريطات:"
+        },
+        {
+          "champ": "exercices/05-entrainement.json#6 explanation",
+          "avant": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمة؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمة (وإن كانت أضلاعُهما متوازية).",
+          "apres": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمةٌ دائمًا؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمةً بالضرورة (وإن كانت أضلاعُهما المتقابلة متوازية)."
+        }
+      ],
+      "arbitrage": "confirmé par la session (côtés de la figure recalculés : 20 / 45,1 / 45,1 avant ; 40 / 39,96 / 39,96 après)",
+      "suite": "corrigé à la main (cours, tableau, explication de 05-entrainement#6)"
     },
     {
       "lieu": "cours.md § 🔺 المثلّثات وأنواعها",
@@ -33,7 +47,9 @@
         "champ": "cours.md",
         "avant": "<polygon points=\"34,72 14,72 24,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M 17 51 l 6 2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M 31 51 l -6 2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M 22 72 l 0 0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><line x1=\"22\" y1=\"70\" x2=\"26\" y2=\"70\" stroke=\"#1f2937\" stroke-width=\"1.5\"/>",
         "apres": "<polygon points=\"14,72 54,72 34,37.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M 21.4 53.2 L 26.6 56.2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M 41.4 56.2 L 46.6 53.2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"69\" x2=\"34\" y2=\"75\" stroke=\"#1f2937\" stroke-width=\"1.5\"/>"
-      }
+      },
+      "arbitrage": "confirmé par la session (côtés de la figure recalculés : 20 / 45,1 / 45,1 avant ; 40 / 39,96 / 39,96 après)",
+      "suite": "corrigé"
     },
     {
       "lieu": "quiz.json#3",
@@ -45,7 +61,8 @@
         "champ": "prompt",
         "avant": "مثلّثٌ أطوالُ أضلاعه 6 cm و6 cm و6 cm. ما نوعُه حسب الأضلاع؟",
         "apres": "مثلّثٌ أطوالُ أضلاعه 6 cm و6 cm و6 cm. ما أدقُّ وصفٍ له حسب الأضلاع؟"
-      }
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "cours.md § 📐 الموسّط العمودي لقطعة",
@@ -57,7 +74,8 @@
         "champ": "cours.md",
         "avant": "> ⚠️ الفخّ الشائع: مستقيمٌ يمرّ بالمنتصف لكنّه **مائل**",
         "apres": "> 🗡️ خاصيّة: كلُّ نقطةٍ N من الموسّط العمودي لـ[AB] تبعُد البُعدَ نفسَه عن A وعن B: NA = NB، وليس المنتصفُ وحدَه.\n\n> ⚠️ الفخّ الشائع: مستقيمٌ يمرّ بالمنتصف لكنّه **مائل**"
-      }
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "cours.md § 📏 المستقيمان المتوازيان والمتعامدان",
@@ -69,7 +87,8 @@
         "champ": "cours.md",
         "avant": "> 🗡️ مثالٌ من الحياة: حافّتا المسطرة **متوازيتان**، وحافّتا الكتاب المتجاورتان **متعامدتان**.",
         "apres": "> 🗡️ مثالٌ من الحياة: حافّتا المسطرة **متوازيتان**، وحافّتا الكتاب المتجاورتان **متعامدتان**.\n\n> 💡 خاصيّة: إذا كان مستقيمان عموديّين على مستقيمٍ ثالثٍ نفسِه فهما **متوازيان**: (د1) ⊥ (د) و(د2) ⊥ (د) ⟹ (د1) ∥ (د2). لذلك نرسم المتوازيَ بإزلاق الكوس على المسطرة."
-      }
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/04-defi.json#1",
@@ -81,7 +100,8 @@
         "champ": "prompt",
         "avant": "زاويةٌ قيسُها 90° قُسّمت بنصفٍ إلى زاويتين متساويتين. ما نوعُ كلِّ زاوية ناتجة؟",
         "apres": "زاويةٌ قيسُها 90° قُسّمت إلى زاويتين متساويتين. ما نوعُ كلِّ زاويةٍ ناتجة؟"
-      }
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/05-entrainement.json#2",
@@ -89,7 +109,11 @@
       "categorie": "forme",
       "constat": "L'énoncé parle de « القطعة الملوّنة », mais le rayon est tracé en #1f2937 (gris foncé) et le cercle en currentColor, sombre lui aussi : aucun segment n'est réellement coloré. La parenthèse de l'énoncé lève l'ambiguïté.",
       "preuve": "SVG : line stroke=\"#1f2937\" ; circle stroke=\"currentColor\".",
-      "correction": {"champ": "prompt", "avant": "ما اسمُ القطعة الملوّنة (من المركز إلى نقطةٍ على الدائرة)؟", "apres": "ما اسمُ القطعة المرسومة (من المركز إلى نقطةٍ على الدائرة)؟"}
+      "correction": {
+        "champ": "prompt",
+        "avant": "ما اسمُ القطعة الملوّنة (من المركز إلى نقطةٍ على الدائرة)؟",
+        "apres": "ما اسمُ القطعة المرسومة (من المركز إلى نقطةٍ على الدائرة)؟"
+      }
     }
   ],
   "verdict": "Les 35 clés sont justes. Mais le cours se contredit sur le losange et le parallélogramme (« angles non droits » contre « tout carré est un losange »), sa figure d'équilatéral est un isocèle, et deux propriétés testées ne sont pas enseignées : chapitre à corriger avant d'être déclaré sain."

@@ -21,7 +21,9 @@
         "champ": "explanation",
         "avant": "الخطأ الشائع 9,53 من محاذاة الأرقام من اليمين فيُجمع 5 مع 8، والصواب محاذاة الفاصلة فيُجمع 5 مع 3.",
         "apres": "الخطأ الشائع 9,43 من محاذاة الأرقام من اليمين (كأنّنا نجمع 7,05 + 2,38) فيُجمع 5 مع 8، والصواب محاذاة الفاصلة فيُجمع 5 مع 3."
-      }
+      },
+      "arbitrage": "confirmé au calcul par la session (7,05 + 2,38 = 9,43 ; 9,40 − 3,25 avec 5 − 0 = 5 donne 6,25, avec 0 donne 6,20)",
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/02-boss.json#4",
@@ -33,7 +35,9 @@
         "champ": "explanation",
         "avant": "الخطأ الشائع 6,25 من نسيان الاستلاف وطرح 0 − 5 على أنّه 0.",
         "apres": "الخطأ الشائع 6,25 من نسيان الاستلاف وطرح الرقم الأصغر من الأكبر (5 − 0 = 5 بدل 10 − 5 = 5 مع الاستلاف)."
-      }
+      },
+      "arbitrage": "confirmé au calcul par la session (7,05 + 2,38 = 9,43 ; 9,40 − 3,25 avec 5 − 0 = 5 donne 6,25, avec 0 donne 6,20)",
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/04-defi.json#4",
@@ -42,9 +46,18 @@
       "constat": "L'énoncé demande quel résultat est « raisonnable » d'après l'estimation de l'ordre de grandeur. Or 30,9 est aussi proche de l'estimation 30 que la clé 29,9 (écart 0,9 contre 0,1, tous deux « proches de 30 »). Seul le calcul exact les départage, ce que l'énoncé ne demande pas.",
       "preuve": "18,7 ≈ 19 et 11,2 ≈ 11, d'où l'estimation 19 + 11 = 30. 29,9 et 30,9 sont tous deux à moins de 1 de 30 : par estimation, les deux sont raisonnables. La valeur exacte est 29,9.",
       "correction": [
-        {"champ": "options.d.text", "avant": "30,9", "apres": "40,9"},
-        {"champ": "explanation", "avant": "الخطأ الشائع 19,9 من نسيان جمع العشرات.", "apres": "الخطأ الشائع 19,9 من نسيان جمع العشرات، أمّا 40,9 فبعيدةٌ جدًّا عن التقدير 30."}
-      ]
+        {
+          "champ": "options.d.text",
+          "avant": "30,9",
+          "apres": "40,9"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الخطأ الشائع 19,9 من نسيان جمع العشرات.",
+          "apres": "الخطأ الشائع 19,9 من نسيان جمع العشرات، أمّا 40,9 فبعيدةٌ جدًّا عن التقدير 30."
+        }
+      ],
+      "suite": "corrigé"
     },
     {
       "lieu": "cours.md § 🔮 إكمال الجزء العشري بالأصفار",
@@ -56,7 +69,8 @@
         "champ": "cours.md",
         "avant": "لأنّ إضافة صفرٍ في آخر الجزء العشري **لا يغيّر قيمة العدد**",
         "apres": "لأنّ إضافة صفرٍ في آخر الجزء العشري **لا تغيّر قيمة العدد**"
-      }
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "cours.md § 📐 تقدير رتبة المقدار للتثبّت",
@@ -67,8 +81,10 @@
       "correction": {
         "champ": "cours.md",
         "avant": "## 📐 تقدير رتبة المقدار للتثبّت",
-        "apres": "## 🧠 حساب ذهني وعدد ناقص\n\n- **تجميع ما يكوّن عددًا صحيحًا:** في 3,8 + 4,5 + 1,2 نجمع أوّلًا 3,8 + 1,2 = 5 (8 أعشار + 2 أعشار = وحدة)، ثمّ 5 + 4,5 = 9,5.\n- **التدوير ثمّ التعديل:** 1,9 قريبٌ من 2، فـ 5,3 + 1,9 = 5,3 + 2 − 0,1 = 7,2. وفي الطرح: 7,4 − 2,9 = 7,4 − 3 + 0,1 = 4,5 (طرحنا 0,1 زيادةً فنعيدها).\n- **التكميل:** لحساب 10 − 6,25 نصعد من 6,25 إلى 7 (0,75) ثمّ إلى 10 (3)، فالفرق 3,75.\n- **العدد الناقص:** في … + 2,5 = 7,2 نجده بالطرح: 7,2 − 2,5 = 4,7؛ وفي 10 − … = 6,4 نجده بالطرح أيضًا: 10 − 6,4 = 3,6. نتثبّت دائمًا بإعادة العمليّة.\n\n## 📐 تقدير رتبة المقدار للتثبّت"
-      }
+        "apres": "> 🧠 **للحساب الذهني وللعدد الناقص:**\n\n- **تجميع ما يكوّن عددًا صحيحًا:** في 3,8 + 4,5 + 1,2 نجمع أوّلًا 3,8 + 1,2 = 5 (8 أعشار + 2 أعشار = وحدة)، ثمّ 5 + 4,5 = 9,5.\n- **التدوير ثمّ التعديل:** 1,9 قريبٌ من 2، فـ 5,3 + 1,9 = 5,3 + 2 − 0,1 = 7,2. وفي الطرح: 7,4 − 2,9 = 7,4 − 3 + 0,1 = 4,5 (طرحنا 0,1 زيادةً فنعيدها).\n- **التكميل:** لحساب 10 − 6,25 نصعد من 6,25 إلى 7 (0,75) ثمّ إلى 10 (3)، فالفرق 3,75.\n- **العدد الناقص:** في … + 2,5 = 7,2 نجده بالطرح: 7,2 − 2,5 = 4,7؛ وفي 10 − … = 6,4 نجده بالطرح أيضًا: 10 − 6,4 = 3,6. نتثبّت دائمًا بإعادة العمليّة.\n\n## 📐 تقدير رتبة المقدار للتثبّت"
+      },
+      "arbitrage": "ajout gardé sans titre de section neuf (encadré), selon la règle du chantier",
+      "suite": "corrigé"
     }
   ],
   "verdict": "Les 51 clés sont justes. Deux explications diagnostiquent faussement leur piège (boss #1, #4), un distracteur d'estimation est lui aussi raisonnable (défi #4), et les stratégies de calcul mental ne sont pas enseignées : chapitre à corriger avant d'être déclaré sain."
