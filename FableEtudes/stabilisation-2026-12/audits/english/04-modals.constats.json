@@ -1,0 +1,87 @@
+{
+  "matiere": "english",
+  "chapitre": "04-modals",
+  "questions_auditees": 47,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — every rule, table, worked example, pitfall and 'verifie' re-derived (must/have to/has to, had to/will have to, mustn't/Don't, should/ought to, may/might/could, can/be able to/be unable to, choosing by function): all correct",
+    "teste_donc_enseigne": "ok pour les notions discriminantes ; two exam explanations lean on uses the course does not teach (can = general possibility, could = past possibility/ability), but the items stay answerable by form (P2 below)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — must/have to (M2), may/might, should/ought to/must/don't (M3), can/cannot/be able to (M6) as in the fiche"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/07-exams-2011-2026-writing-advise-warn-set-rules.json#1",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "The stem asks for 'the clearest warning' against the dangers of online shopping. Distractor d, 'You might lose money on a website you don't know.', is itself a warning in ordinary English (it alerts the reader to a danger) — the explanation even concedes that it 'says that something bad is possible'. Only the subjective 'clearest' separates it from the key, which makes the item rest on taste rather than on the notion.",
+      "preuve": "A warning = telling someone about a possible danger so that they avoid it; 'You might lose money on a website you don't know' does exactly that (cf. 'Be careful: you might…'). Key a ('You mustn't give your card number…') is also a warning, more direct. Two defensible answers; replacing d by a non-warning possibility removes the doubt while keeping the 'might' misconception.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "You might lose money on a website you don't know.",
+          "apres": "Online shopping might become even more popular next year."
+        },
+        {
+          "champ": "explanation",
+          "avant": "One sentence only describes what many people do, another only says that something bad is possible, and",
+          "apres": "One sentence only describes what many people do, another only makes a guess about the future of online shopping, and"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Ungrammatical phrase in the explanation: '\"Don't\" takes the base verb (Don't run), never by -ing'.",
+      "preuve": "'never by -ing' has no verb to attach to (a leftover of 'never followed by -ing'); a native reader stumbles.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "takes the base verb (Don't run), never by -ing",
+        "apres": "takes the base verb (Don't run), never the -ing form"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Distractor b pairs 'You can't swim.' with 'Don't swim!' as inability vs prohibition. In everyday English 'You can't swim' is also very often a prohibition (= you are not allowed to swim), so a strong reader may hesitate; the key c stays the only pair unambiguous under the course's taxonomy. Using 'I can't swim' keeps the intended inability and removes the second reading.",
+      "preuve": "'You can't swim (here).' = 'You're not allowed to swim' is standard usage; 'I can't swim' cannot be a self-prohibition, so it reads only as inability.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "You can't swim. / Don't swim!",
+          "apres": "I can't swim. / Don't swim!"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/06-exams-2005-2023-modals-meaning-and-form.json#6",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "The explanation justifies 'can' as saying 'what is possible for a giraffe', whereas the course teaches can only as ability and possibility only with may/might/could. The key is still the only well-formed option (is be / may to / had to), so the item is answerable; the explanation should tie it to the course.",
+      "preuve": "cours.md § Ability: can = ability; § Possibility: may, might, could. 'A large adult giraffe can be up to 6 meters' = what a giraffe is able to reach, a fact about its size.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Can + base verb says what is possible for a giraffe: it can be up to 6 meters.",
+        "apres": "Can + base verb says what a giraffe is able to reach: it can be up to 6 meters."
+      }
+    },
+    {
+      "lieu": "exercices/06-exams-2005-2023-modals-meaning-and-form.json#5",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "The explanation presents 'could' in a past story as possibility, while the course says may/might/could express possibility 'in the present or in the future'; here 'the sites I could visit' is the past of can (what he was able to visit). Answerable by elimination (was able without to, must, can't contradicted by 'amazed').",
+      "preuve": "cours.md § Possibility, propriete: 'Present or future'. In 'I was amazed by the different sites I could visit', could = was able to.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Could + base verb says what is possible, and it also works in a past story: the sites I could visit.",
+        "apres": "In a past story, could + base verb is the past of can: the sites I could visit = the sites I was able to visit."
+      }
+    }
+  ],
+  "verdict": "All 47 keys confirmed blind with no disagreement; the course is accurate. One P1 option that is also a valid warning, one P1 language slip in an explanation, three P2."
+}

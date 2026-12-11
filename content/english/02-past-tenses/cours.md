@@ -216,6 +216,8 @@ The present perfect is used for:
 2. a **change** between the past and now → _The town **has become** bigger._
 3. a piece of **news** → _The school **has decided** to open a library._
 
+With **since** + a starting point (_since 1959_, _since she left school_) or **for** + a length of time (_for three years_), the present perfect says that the situation began in the past and **is still true now**: _The population of Tunisia **has increased** since 1959._ — _He **has done** voluntary work for three years._
+
 Edge case: with a regular verb the simple past and the participle look the same (_visited_). Only **have / has** tells you it is the present perfect.
 
 :::
