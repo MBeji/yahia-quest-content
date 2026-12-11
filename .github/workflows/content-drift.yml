@@ -321,3 +321,25 @@ jobs:
           else
             echo "Rien à refermer : prod à jour."
           fi
+
+  # Relais de sauvegarde (R1e, 2026-12-11) : un cron de plus qui, si la dernière sauvegarde PROD
+  # a ≥ 10 h, dispatche `db-backup.yml` (target=prod). GitHub ne livre que 1 à 3 créneaux par
+  # jour et par workflow ; plusieurs workflows qui portent le même relais tiennent l'engagement
+  # de 26 h là où un seul ne le tient pas. Job à part, à portée propre : le job `drift` garde ses
+  # droits. Jamais rouge pour une raison de relais. Récit : en-tête de `backup-relay.sh`.
+  relais-sauvegarde:
+    name: Relais de sauvegarde (≥ 10 h → db-backup dispatché)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      RELAY_HOURS: "10"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          sparse-checkout: .github/scripts
+      - run: .github/scripts/backup-relay.sh

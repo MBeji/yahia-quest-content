@@ -330,6 +330,29 @@ jobs:
             # checks — visible, et rattrapable par une relance de ce workflow.
             echo "::warning title=PR sans checks::Au moins un check n'a pas démarré sur '$BRANCH'. automerge.yml ne merge pas un SHA sans check run : cette PR restera ouverte jusqu'à ce que ses checks tournent."
           fi
+      # Relais de sauvegarde (R1e, 2026-12-11) — un déclencheur HORS du planificateur de
+      # GitHub : si la dernière sauvegarde PROD a ≥ 10 h, dispatcher `db-backup.yml`. Du
+      # 2026-12-02 03:34 au 12-03 05:25 aucun cron de ce dépôt n'a été livré, mais des poussées
+      # ont eu lieu : ce relais aurait couvert le trou. Lu dans `main` (pas dans la branche
+      # poussée), jamais bloquant (`continue-on-error`), et AVANT le réveil d'automerge, qui
+      # doit rester la dernière étape. Récit : en-tête de `.github/scripts/backup-relay.sh`.
+      - name: Relais de sauvegarde (≥ 10 h → db-backup dispatché)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          GH_REPO: ${{ github.repository }}
+          RELAY_HOURS: "10"
+        run: |
+          set -uo pipefail
+          d="$RUNNER_TEMP/relais"; mkdir -p "$d"
+          for f in backup-relay.sh backup-freshness.sh; do
+            gh api "repos/$GH_REPO/contents/.github/scripts/$f?ref=main" --jq '.content' | base64 -d > "$d/$f" \
+              || { echo "::warning title=Relais de sauvegarde::$f illisible sur main."; exit 0; }
+          done
+          chmod +x "$d"/*.sh
+          "$d/backup-relay.sh"
+
       # Réveiller automerge EN DERNIER — le trou de #720 et #723 (2026-10-18/19).
       #
       # `content-ci.yml` réveille déjà automerge en fin de course, mais ce job-ci
