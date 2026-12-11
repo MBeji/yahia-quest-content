@@ -210,4 +210,4 @@
 - **enrichissement** : 10 PDF
   - décisions en attente (`differee`) : `128703`, `128803`, `128903`, `228103`, `228233`, `228362`, `228363`, `228461`, `228462`
 
-**Totaux (calculés)** : 75 fiches suivies (34 partielle · 13 complete · 28 validee-r7) · 346 PDF au corpus · 114 œuvres principales restant à rattacher.
+**Totaux (calculés)** : 75 fiches suivies (33 partielle · 13 complete · 29 validee-r7) · 346 PDF au corpus · 113 œuvres principales restant à rattacher.
