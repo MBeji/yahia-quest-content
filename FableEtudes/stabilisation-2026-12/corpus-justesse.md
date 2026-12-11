@@ -1,17 +1,19 @@
 # Axe C2 — Corpus : sondage de justesse pédagogique et de langue
 
 > Chantier « Stabilisation & passage en mode run » (commande du propriétaire, 2026-12-02).
-> **État : PARTIEL — 63 lots sur 98 rendus (5 907 questions sur 9 935) : 8 par C2 (2026-12-02), 20 par C2b
+> **État : PARTIEL — 83 lots sur 98 rendus (8 259 questions sur 9 935) : 8 par C2 (2026-12-02), 20 par C2b
 > (2026-12-06, le Bac d'abord), 20 par C2c (2026-12-06, la classe D « jamais auditée » d'abord), 15 par C2d
-> (2026-12-10, fin de la classe C, `math` 9ᵉ complétée, classe D refermée). Restent 35 lots, 4 028 questions
+> (2026-12-10, fin de la classe C, `math` 9ᵉ complétée, classe D refermée), 20 par C2e (2026-12-11, les plus jouées
+> du primaire et de la 6ᵉ, puis les pistes libres). Restent 15 lots, 1 676 questions
 > (`file-de-reprise.json`).** Empreinte du corpus sondé : `main@494bc30a` pour C2, `main@23fbbe8a` pour C2b,
-> `main@4bcfb43e` pour C2c, `main@49bdda06` pour C2d.
+> `main@4bcfb43e` pour C2c, `main@49bdda06` pour C2d, `main@98cb9650` pour C2e.
 
 ## 0. Reprise — pour la session qui continue ce sondage
 
-**Où on en est** : 63 lots rendus sur 98 (5 907 questions), corrigés et publiés (C2 : PR #971 ; C2b : PR #983
+**Où on en est** : 83 lots rendus sur 98 (8 259 questions), corrigés et publiés (C2 : PR #971 ; C2b : PR #983
 et #987 ; C2c : PR #1003 et #1005, `apply-content` du 2026-12-06 ; C2d : PR #1013, #1016 et la PR des lots 13-15,
-`apply-content` du 2026-12-10). Restent **35 lots, 4 028 questions**. Tout est
+`apply-content` du 2026-12-10 ; C2e : PR #1021, #1025 et #1026, `apply-content` du 2026-12-11). Restent
+**15 lots, 1 676 questions** : L084 à L098, dans cet ordre. Tout est
 dans ce dossier ; rien n'est à refaire. `python3 -I outils/reprise.py` retire de `file-de-reprise.json` et de
 `lots-restants.json` les lots rendus ; `python3 -I outils/bilan.py --md` redonne le tableau du § 3.
 
@@ -30,9 +32,11 @@ indépendante par l'auditeur · **tout P0 est arbitré par la session, calcul re
 correction** ; aucune clé changée sur un seul avis · point de sauvegarde poussé tous les 5 lots ·
 compte rendu à l'orchestratrice par tranche de 20 lots · zéro contenu neuf, aucun slug renommé.
 
-**Ordre** (`file-de-reprise.json` le porte déjà) : les plus jouées qui restent (L016-L020, L028, L029) → `french`
-et `english` du Bac et de 9ᵉ restants (L055, L057, L059, L060) → le reste (classes A et B : 6ᵉ, primaire, pistes
-libres, L074-L098). **Les classes C et D sont entièrement sondées** ; `math` 9ᵉ l'est aussi (6 lots, 628 questions).
+**Ordre** (`file-de-reprise.json` le porte déjà) : L084 (culture générale en français — **commencer par y reporter
+les constats de L082 et L083**, les trois langues portent le même contenu, voir les pièges), L085 à L098 (éducation
+islamique, éveil scientifique et français du primaire, pistes libres restantes). **Les classes C et D sont
+entièrement sondées** ; `math` 9ᵉ aussi (6 lots, 628 questions) ; les matières les plus jouées du primaire et de
+la 6ᵉ le sont depuis C2e.
 
 **Après chaque matière entièrement sondée** : `python3 -I outils/bilan.py` (taux, classement ;
 `--md` pour le tableau du § 3) ; corrections P0/P1 par `python3 -I outils/appliquer.py <matière>
@@ -109,6 +113,22 @@ issue `content-drift`.
   98, 102, 125 et 100 (total 425, juste). Ne pas s'en inquiéter.
 - *Erreurs de recopie des auditeurs (C2d)* : sur les gros lots (~100 questions), 12 des 23 désaccords étaient des
   décalages d'un rang dans le fichier de réponses, levés par une seconde résolution ; aucun ne touchait une clé.
+- *Matières traduites (C2e)* : les `culture-generale-*-ar`, `-en` et `-fr` portent le même contenu en trois langues.
+  L082 (arabe) et L083 (anglais) ont trouvé les mêmes défauts (3 600 et non « des centaines de milliers » ; loi de
+  l'offre à l'envers ; six à dix faits testés jamais enseignés) — et chacun en a vu que l'autre n'a pas vus (Charte
+  de l'ONU « ratifiée par les 51 », souveraineté nationale / populaire, impeachment). Les reporter d'une langue à
+  l'autre : fait de l'arabe vers l'anglais pour la Charte ; **reste à faire vers le français (L084)** et, pour
+  l'impeachment, vers l'arabe.
+- *Définition reprise d'une classe à l'autre (C2e)* : la définition fautive des « مسالك متكافئة » était à la fois en
+  `math-3eme/05` et en `math-4eme/13`. Quand un cours est faux, chercher le même terme dans les classes voisines.
+- *`appliquer.py` et les constats groupés (C2e)* : un constat qui couvre plusieurs questions (« quiz#3, 01#3, … ») ou
+  dont un `champ` nomme un autre fichier reste « À LA MAIN ». Deux applicateurs de repli ont servi (le fichier lu
+  dans `champ` ; la recherche de `"text": "<avant>"` dans tout le chapitre pour une option) — toujours relire le diff.
+- *Sections neuves proposées par les auditeurs (C2e)* : cinq corrections « non enseigné » ajoutaient un titre `##`.
+  Elles ont été gardées sans titre (encadré ou liste), selon la règle « pas de section neuve ».
+- *Deux applications à la suite (C2e)* : `apply-content` est en file (`cancel-in-progress: false`) ; on peut en
+  lancer une seconde pendant que la première tourne, elle attend. Cinq à six matières : 20 à 25 min, dont l'essentiel
+  dans « Appliquer ».
 - *`couverture.py`* classe par nom de fichier et par mention : les classes A/B/C/D du § 2 ont été
   relues à la main (listes en tête de `outils/echantillon.py`).
 
@@ -150,17 +170,23 @@ issue `content-drift`.
 | **C** (17) | « audit opus » déclaré (PILOTAGE, commits), **aucun rapport versionné** | `math-bac-math`, `-sciences-exp`, `-techniques`, `-info`, `-eco-gestion` ; `physique-bac-math`, `-sciences-exp`, `-info` ; `chimie-bac-sciences-exp` ; `gestion-bac-eco-gestion` ; `technologie-bac-techniques` ; `philosophie-bac-lettres` ; `math-2eme-sec-sciences-info` ; `physique-` et `chimie-3eme-sec-sciences-exp` ; `arabic-8eme` ; `fiqh` |
 | **D** (27) | aucune trace d'audit | `arabic-7eme`, `arabic-2eme-sec-lettres` ; `math-7eme`, `math-8eme` ; `french-3eme`, `-4eme`, `-5eme`, `-7eme`, `-8eme`, `-1ere-sec`, `-2eme-sec`, `-bac` ; `english-7eme`, `-8eme`, `-1ere-sec`, `-2eme-sec`, `-3eme-sec` ; `sciences-physiques-7eme`, `-8eme` ; `sciences-vie-terre-7eme`, `-8eme` ; `math-`, `physique-`, `chimie-`, `svt-1ere-sec` ; `philosophie-bac` ; `informatique-bac-info` |
 
-## 3. Résultats par matière (état partiel : 51 matières sur 111)
+## 3. Résultats par matière (état partiel : 83 matières sur 111)
 
 | Matière | Couv. | Questions (total) | Auditées (chap.) | Clés fausses | Expl. fausses | Cours faux | Ambiguës | Langue (P0+P1) | P0 | P1 | P2 | Défauts majeurs (IC 95 %) | Clés fausses, borne haute 95 % | Classe |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `arabic` | A | 1041 | 117 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0.0 % [0.0 ; 3.2] | 3.2 % | 🟢 |
+| `arabic-1ere` | B | 280 | 105 (3) | 0 | 1 | 0 | 3 | 3 | 2 | 8 | 8 | 9.5 % [5.3 ; 16.6] | 3.5 % | 🟠 |
+| `english` | A | 545 | 132 (3) | 0 | 0 | 0 | 1 | 1 | 0 | 3 | 6 | 2.3 % [0.8 ; 6.5] | 2.8 % | 🟠 |
 | `english-8eme` | D | 205 | 164 (4) | 0 | 4 | 1 | 1 | 3 | 8 | 4 | 8 | 7.3 % [4.2 ; 12.4] | 2.3 % | 🟠 |
 | `french` | A | 816 | 178 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 5 | 1.1 % [0.3 ; 4.0] | 2.1 % | 🟢 |
 | `french-4eme` | D | 138 | 92 (4) | 0 | 1 | 1 | 1 | 0 | 2 | 4 | 15 | 6.5 % [3.0 ; 13.5] | 4.0 % | 🟠 |
 | `french-5eme` | D | 184 | 92 (4) | 0 | 1 | 0 | 2 | 0 | 1 | 2 | 9 | 3.3 % [1.1 ; 9.2] | 4.0 % | 🟠 |
 | `math` | A | 2698 | 628 (4) | 0 | 1 | 1 | 1 | 7 | 2 | 14 | 18 | 2.5 % [1.6 ; 4.1] | 0.6 % | 🟠 |
 | `math-1ere` | A | 317 | 77 (3) | 0 | 0 | 0 | 0 | 3 | 0 | 6 | 8 | 7.8 % [3.6 ; 16.0] | 4.8 % | 🟠 |
+| `math-3eme` | B | 344 | 129 (3) | 0 | 5 | 2 | 0 | 1 | 7 | 1 | 9 | 6.2 % [3.2 ; 11.8] | 2.9 % | 🟠 |
+| `math-4eme` | B | 758 | 121 (3) | 1 | 2 | 1 | 2 | 2 | 4 | 7 | 8 | 9.1 % [5.2 ; 15.5] | 4.5 % | 🟠 |
+| `math-5eme` | B | 524 | 129 (3) | 0 | 3 | 3 | 2 | 3 | 6 | 9 | 3 | 11.6 % [7.2 ; 18.3] | 2.9 % | 🟠 |
+| `math-6eme` | A | 1649 | 204 (3) | 0 | 0 | 0 | 7 | 2 | 0 | 9 | 6 | 4.4 % [2.3 ; 8.2] | 1.8 % | 🟠 |
 | `math-7eme` | D | 533 | 164 (4) | 0 | 2 | 0 | 3 | 3 | 2 | 10 | 12 | 7.3 % [4.2 ; 12.4] | 2.3 % | 🟠 |
 | `math-8eme` | D | 492 | 164 (4) | 0 | 0 | 0 | 1 | 3 | 0 | 11 | 6 | 6.7 % [3.8 ; 11.6] | 2.3 % | 🟠 |
 | `math-bac-math` | C | 1751 | 292 (4) | 0 | 3 | 0 | 0 | 1 | 3 | 5 | 18 | 2.7 % [1.4 ; 5.3] | 1.3 % | 🟠 |
@@ -192,8 +218,12 @@ issue `content-drift`.
 | `sciences-vie-terre-7eme` | D | 287 | 123 (3) | 0 | 0 | 1 | 1 | 5 | 1 | 7 | 6 | 6.5 % [3.3 ; 12.3] | 3.0 % | 🟠 |
 | `sciences-vie-terre-8eme` | D | 328 | 123 (3) | 0 | 1 | 1 | 0 | 4 | 2 | 7 | 12 | 7.3 % [3.9 ; 13.3] | 3.0 % | 🟠 |
 | `svt-1ere-sec` | D | 136 | 51 (3) | 0 | 0 | 1 | 0 | 4 | 1 | 6 | 2 | 13.7 % [6.8 ; 25.7] | 7.0 % | 🟠 |
+| `arabic-6eme` | A | 684 | 72 (2) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 1.4 % [0.2 ; 7.5] | 5.1 % | 🟢 |
 | `chimie-bac-sciences-exp` | C | 383 | 89 (3) | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 4 | 1.1 % [0.2 ; 6.1] | 4.1 % | 🟢 |
+| `english-6eme` | A | 405 | 113 (2) | 0 | 2 | 1 | 0 | 1 | 3 | 3 | 3 | 5.3 % [2.5 ; 11.1] | 3.3 % | 🟠 |
 | `english-bac` | A | 348 | 47 (2) | 0 | 1 | 1 | 1 | 0 | 2 | 1 | 4 | 6.4 % [2.2 ; 17.2] | 7.6 % | 🟠 |
+| `eveil-scientifique-6eme` | A | 801 | 133 (2) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0.8 % [0.1 ; 4.1] | 2.8 % | 🟢 |
+| `french-6eme` | A | 538 | 120 (2) | 0 | 0 | 1 | 2 | 2 | 1 | 5 | 4 | 5.0 % [2.3 ; 10.5] | 3.1 % | 🟠 |
 | `gestion-bac-eco-gestion` | C | 933 | 93 (3) | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 2 | 3.2 % [1.1 ; 9.1] | 4.0 % | 🟠 |
 | `math-bac-eco-gestion` | C | 312 | 97 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0.0 % [0.0 ; 3.8] | 3.8 % | 🟢 |
 | `math-bac-info` | C | 416 | 96 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 1.0 % [0.2 ; 5.7] | 3.8 % | 🟢 |
@@ -204,16 +234,39 @@ issue `content-drift`.
 | `physique-bac-math` | C | 359 | 101 (3) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 1.0 % [0.2 ; 5.4] | 3.7 % | 🟢 |
 | `physique-bac-sciences-exp` | C | 354 | 100 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0.0 % [0.0 ; 3.7] | 3.7 % | 🟢 |
 | `physique-bac-techniques` | A | 299 | 68 (2) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 3 | 1.5 % [0.3 ; 7.9] | 5.3 % | 🟢 |
+| `svt` | B | 446 | 70 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 2 | 1.4 % [0.3 ; 7.7] | 5.2 % | 🟢 |
 | `technologie-bac-techniques` | C | 741 | 88 (3) | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 2 | 1.1 % [0.2 ; 6.2] | 4.2 % | 🟢 |
+| `anglais-a1` | B | 175 | 70 (2) | 0 | 1 | 0 | 2 | 1 | 1 | 5 | 4 | 8.6 % [4.0 ; 17.5] | 5.2 % | 🟠 |
+| `anglais-a2` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 3 | 5.7 % [2.2 ; 13.8] | 5.2 % | 🟠 |
+| `anglais-b1` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 6 | 1.4 % [0.3 ; 7.7] | 5.2 % | 🟢 |
+| `anglais-b2` | B | 245 | 70 (2) | 0 | 2 | 0 | 7 | 3 | 5 | 9 | 8 | 20.0 % [12.3 ; 30.8] | 5.2 % | 🟠 |
+| `anglais-c1` | B | 245 | 70 (2) | 0 | 0 | 2 | 6 | 2 | 3 | 10 | 5 | 18.6 % [11.2 ; 29.2] | 5.2 % | 🟠 |
+| `anglais-c2` | B | 245 | 70 (2) | 0 | 1 | 1 | 2 | 1 | 2 | 5 | 5 | 10.0 % [4.9 ; 19.2] | 5.2 % | 🟠 |
+| `anglais-donjon` | B | 174 | 58 (2) | 1 | 1 | 0 | 3 | 0 | 2 | 4 | 2 | 10.3 % [4.8 ; 20.8] | 9.1 % | 🟠 |
+| `arabic-2eme` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 8 | 5.7 % [2.2 ; 13.8] | 5.2 % | 🟠 |
+| `arabic-3eme` | B | 280 | 70 (2) | 0 | 1 | 1 | 1 | 0 | 2 | 6 | 5 | 11.4 % [5.9 ; 21.0] | 5.2 % | 🟠 |
+| `arabic-4eme` | B | 280 | 70 (2) | 0 | 0 | 1 | 3 | 4 | 3 | 7 | 5 | 14.3 % [7.9 ; 24.3] | 5.2 % | 🟠 |
+| `arabic-5eme` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 2 | 0 | 7 | 5 | 10.0 % [4.9 ; 19.2] | 5.2 % | 🟠 |
+| `culture-generale-dungeon-ar` | B | 17 | 17 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 11.8 % [3.3 ; 34.3] | 18.4 % | 🟠 |
+| `culture-generale-dungeon-en` | B | 17 | 17 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 11.8 % [3.3 ; 34.3] | 18.4 % | 🟠 |
+| `culture-generale-economie-ar` | B | 29 | 29 (1) | 0 | 1 | 0 | 0 | 1 | 1 | 3 | 3 | 13.8 % [5.5 ; 30.6] | 11.7 % | 🟠 |
+| `culture-generale-economie-en` | B | 29 | 29 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
+| `culture-generale-geographie-ar` | B | 29 | 29 (1) | 0 | 0 | 0 | 1 | 1 | 0 | 3 | 0 | 10.3 % [3.6 ; 26.4] | 11.7 % | 🟠 |
+| `culture-generale-geographie-en` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
+| `culture-generale-histoire-ar` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
+| `culture-generale-histoire-en` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
+| `culture-generale-politique-ar` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 1 | 0 | 3 | 1 | 10.3 % [3.6 ; 26.4] | 11.7 % | 🟠 |
+| `culture-generale-politique-en` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
 
-Les 60 autres matières ne sont pas encore sondées (⏳ = sondage de la matière incomplet ; `arabic`, `math-1ere`,
-`english-bac` et `physique-bac-techniques`, de classe A, sont sondées sur leur échantillon).
-**5 907 questions re-résolues à l'aveugle, deux réponses fausses** : `sciences-physiques-7eme/05`, défi élite,
-question 4 (C2c), et `arabic-8eme/20-al-maf3ul-fihi`, révision, question 3 (C2d) — «إلى حيثُ يجتمعُ المصطافونَ» donné
-pour « مركّب موصوليّ », aucune option juste (libellé réécrit, identifiant de clé inchangé). Borne haute à 95 % du
-taux de clés fausses sur l'ensemble : 0,12 % ; elle ne vaut que pour ces 51 matières. C2b : 1 848 questions, 0 clé
-fausse, 7 P0, 19 P1. C2c : 1 959 questions, 1 réponse fausse, 33 P0, 71 P1, 123 P2, 31 P3. C2d : 1 300 questions,
-23 désaccords à l'aveugle (22 levés), 1 réponse fausse, 10 P0, 25 P1, 45 P2, 8 P3.
+Les 28 autres matières ne sont pas encore sondées (15 lots). `arabic`, `math-1ere`, `english-bac` et
+`physique-bac-techniques`, de classe A, sont sondées sur leur échantillon.
+**8 259 questions re-résolues à l'aveugle, quatre réponses fausses** : `sciences-physiques-7eme/05`, défi élite,
+question 4 (C2c) ; `arabic-8eme/20-al-maf3ul-fihi`, révision, question 3 (C2d) ; `math-4eme/13-quadrillage-reperage`,
+boss, question 3 et `anglais-donjon/06-gauntlet-c2`, révision, question 4 (C2e, détail au § 4). Borne haute à 95 %
+du taux de clés fausses sur l'ensemble : 0,12 % ; elle ne vaut que pour ces 83 matières. C2b : 1 848 questions,
+0 clé fausse, 7 P0, 19 P1. C2c : 1 959 questions, 1 réponse fausse, 33 P0, 71 P1, 123 P2, 31 P3. C2d : 1 300
+questions, 23 désaccords à l'aveugle (22 levés), 1 réponse fausse, 10 P0, 25 P1, 45 P2, 8 P3. C2e : 2 352 questions,
+21 désaccords à l'aveugle, 2 réponses fausses, 45 P0, 127 P1, 121 P2, 30 P3.
 
 ### `math` 9ᵉ, une fois complétée — que vaut la matière la plus jouée ?
 
@@ -447,18 +500,89 @@ Sans défaut majeur : `arabic` 9ᵉ (117 questions, 0 désaccord, 🟢 — la mi
 `arabic` 9ᵉ, deux explications imprécises de `13-at-tasghir` et une question qui donne la réponse de la suivante
 en `19`).
 
+### C2e (2026-12-11) — 2 réponses fausses, 45 P0 et 127 P1 ; 169 corrigés, 2 reportés, 1 transmis (PR #1021, #1025, #1026)
+
+Ordre suivi (celui de `file-de-reprise.json` sur `main@98cb9650`, sans écart) : L016 `math-4eme`, L017 `english` 9ᵉ,
+L018 `math-3eme`, L019-L020 `math-6eme`, L028 `arabic-1ere`, L029 `math-5eme` ; L055 `arabic-6eme`, L057
+`english-6eme`, L059 `eveil-scientifique-6eme`, L060 `french-6eme` ; L074 `svt` 9ᵉ, L076 `anglais-a1` / `-a2`, L077
+`anglais-b1` / `-b2`, L078 `anglais-c1` / `-c2`, L079 `anglais-donjon`, L080 `arabic-2eme` / `-3eme`, L081
+`arabic-4eme` / `-5eme`, L082 et L083 culture générale en arabe et en anglais. 2 352 questions, 21 désaccords à
+l'aveugle : 2 réponses fausses, 12 questions sans réponse unique (P0 ou P1 selon l'explication), 7 erreurs de
+l'auditeur levées.
+
+**Réponses fausses (2)**
+1. `math-4eme/13-quadrillage-reperage/exercices/02-boss.json#3` — « deux chemins de même nombre de pas » → clé
+   « مسلكان متكافئان ». La fiche `4eme-base/maths.md` (guide CNP § 11, p. 62-63) définit les **المسالك المتكافئة** par
+   « نفس عقدة الانطلاق ونفس عقدة الوصول » ; c'est le nombre de pas qui définit les **مختصرة**. Le cours et le résumé
+   confondaient les deux, trois autres questions en héritaient (une explication qui niait l'équivalence de deux chemins
+   de mêmes extrémités, un distracteur juste, une prémisse impossible). Auditeur et session concordants. Énoncé réécrit
+   sur la définition officielle, identifiant de clé inchangé. **Même définition fautive en `math-3eme/05`** (guide de
+   3ᵉ, p. 59) : cours, résumé et quatre questions corrigés, sans clé fausse là — une question y avait quatre options
+   justes (reclassée « explication fausse »).
+2. `anglais-donjon/06-gauntlet-c2/exercices/02-revision.json#4` — « A ___ rain fell… never stopping for more than
+   an hour » → clé « continuous ». L'énoncé décrit des arrêts brefs : c'est « continual » au sens du cours du chapitre
+   (« repeated, with gaps »). Énoncé réécrit (« without a single moment's break »), distracteur « constant » remplacé,
+   identifiant de clé inchangé.
+
+**P0 (43 autres), par famille** — huit sont des reclassements P1 → P0 par l'arbitre (`arbitrage_gravite`), deux des
+reclassements de catégorie (« clé fausse » → explication ou énoncé fautif, la clé prévue étant juste) :
+- *Explication fausse* (23), dont les diagnostics de distracteur refaits au calcul : `math-3eme/04` (125 × 8 sans retenues = 860, pas 800),
+  `math-5eme/04` (7,05 + 2,38 = 9,43 ; 9,40 − 3,25 avec 5 − 0), `math-5eme/08` (350 ÷ 10 = 35), les deux donjons de
+  culture générale (300 000 km/h : 3 600 fois trop lent, pas « des centaines de milliers »), la loi de l'offre énoncée
+  à l'envers dans les deux langues, `arabic-1ere/05` (la flèche « vers la gauche comme le français »).
+- *Cours ou résumé faux* (13) : chemins équivalents (3ᵉ et 4ᵉ, cours et résumé), tableau des masses de `math-5eme/08` (deux rangs
+  entre t et kg), losange « aux angles non droits » et triangle « équilatéral » dessiné isocèle (`math-5eme/11`, figure
+  recalculée : côtés 40 / 39,96 / 39,96), « beau → beaux » pour illustrer « on ajoute s » (`french-6eme/07`), a / an
+  choisi « sur la première lettre » (`english-6eme/07`), accord de *be* dans l'It-cleft (`anglais-c1/02`), « a powerful
+  argument » barré (`anglais-c2/04`), «بنت» rangé sous la تاء المربوطة (`arabic-3eme/04`), «ماء / سماء» décrits
+  « همزة على ألف » (`arabic-4eme/07`).
+- *Énoncé ou option fautifs dans une matière de langue* (7) : trois énoncés à mot doublé et un « that » parasite
+  (`anglais-b2/01`, `anglais-c1/02` : aucune option ne complétait la phrase), «بـ ـا ـب … من حرفين» (`arabic-1ere/05`),
+  deux options-clés portant « همزة على ألف » (`arabic-4eme/07`).
+- *Parmi les explications fausses, celles qui affirment une erreur de langue* : `anglais-a1/02` (« she study French? » donné pour correct),
+  `anglais-b2/01` (deux), `anglais-c2/04` (« historic mistake »), `anglais-donjon/06` (« every delegate » pluriel),
+  `english-6eme` (« on a plane = above », « the same three letters »), `arabic-3eme/04` («الأمّ حنونٌ» donné pour faute).
+
+**P1 (127)** : 124 corrigés. Distracteurs justes ou questions à deux réponses (42, dont les sept durées non
+réduites de `math-6eme/22` qui valaient la clé, et le *to*-infinitif après « All I did was » en `anglais-c1`) ;
+notions testées jamais enseignées (30, surtout les missions « défi » : un ajout d'une à quelques lignes au cours,
+sans titre de section) ; langue (26) ; règles de cours fausses ou trop absolues (12) ; explications imprécises (8) ;
+forme (4), hors programme (4), formulation (1).
+**Reportés au propriétaire (2)** : `arabic-3eme/04-al-mudhakkar-wal-muannath` (la fiche place le genre du nom et la
+مطابقة en 4ᵉ-5ᵉ) et `arabic-3eme/08-ithraa-al-mu3jam` (la fiche marque le lexique ⛔ en 3ᵉ ; le chapitre recouvre
+`arabic-2eme/06`) — huitième et neuvième écarts de placement, rien de touché. **Transmis à C1, forme (1)** :
+`anglais-c1/07-reading-inference`, clé strictement la plus longue dans 27 questions sur 35.
+
+**Corrections qui s'écartent de la proposition de l'auditeur** : `math-4eme/13#03-revision#5` (énoncé ramené à un
+seul chemin, clé inchangée, plutôt qu'un changement de coordonnées et de clé) ; `arabic-1ere/08` (le lait du bol passé
+en clair dans les cinq occurrences de la figure) ; `math-5eme/08` (le quintal ajouté au tableau des masses **et** à la
+liste, avec 1 q = 100 kg) ; `english-6eme/04` (« mop » retiré de l'ajout) ; cinq ajouts de cours gardés sans titre de
+section. À la lecture croisée de L082 et L083, la phrase sur la ratification de la Charte de l'ONU a été corrigée
+aussi dans la version anglaise.
+
+**Ce que le lot apprend.** Les matières les plus jouées du primaire tiennent sur les clés (une réponse fausse sur
+1 406 questions de la 1ʳᵉ à la 6ᵉ) mais pas sur la finition : `math-5eme` 11,6 %, `math-4eme` 9,1 %, `arabic-1ere`
+9,5 %, `arabic-4eme` 14,3 % de défauts majeurs. Sortent 🟢 : `arabic-6eme` (1,4 %), `eveil-scientifique-6eme` (0,8 %),
+`anglais-b1` (1,4 %) ; `english` 9ᵉ (2,3 %, 0 P0) et `math-6eme` (4,4 %, 0 P0, 0 désaccord sur 204 questions) sont
+🟠 de peu. **Les pistes libres d'anglais sont le point faible du lot** : `anglais-b2` 20,0 % [12,3 ; 30,8],
+`anglais-c1` 18,6 %, `anglais-donjon` 10,3 % avec une réponse fausse, `anglais-c2` 10,0 % — règles trop absolues qui
+font condamner des phrases correctes, énoncés cassés par un outil de gabarit. Aucune matière 🔴.
+P2 non traités : 121 ; P3 : 30. À vérifier sur le sujet officiel avant correction (P2) : `french-6eme/07`, mission
+des examens 2022, question 4 — « idée fabuleuse » est attribuée à la mère, la seule occurrence transcrite est dite par
+Mme Leroux ; la clé reste juste dans les deux cas.
+
 ## 5. Critères de sortie de l'axe — état
 
 | Critère | État |
 |---|---|
-| Les 136 matières ont un taux mesuré et un classement | ❌ 51 matières sources sur 111, toutes complètes sur leur échantillon (classes C et D entières, `math` 9ᵉ comprise) |
-| Zéro clé fausse connue en production | ✅ deux trouvées sur 5 907 questions, corrigées et publiées (`sciences-physiques-7eme/05`, `arabic-8eme/20`) ; deux libellés de `arabic-8eme/23` en attente d'une lecture du manuel |
-| P1 des chapitres sondés corrigés | ✅ 134 sur 150 (3 transmis à C1, 13 reportés au propriétaire : trigonométrie et chapitre 10 de 9ᵉ, sept écarts de chapitrage, trois constats de `arabic-8eme/23`) |
+| Les 136 matières ont un taux mesuré et un classement | ❌ 83 matières sources sur 111, toutes complètes sur leur échantillon (classes C et D entières, `math` 9ᵉ, primaire et 6ᵉ les plus joués, pistes d'anglais) ; restent 28 matières, 15 lots |
+| Zéro clé fausse connue en production | ✅ quatre trouvées sur 8 259 questions, corrigées et publiées (`sciences-physiques-7eme/05`, `arabic-8eme/20`, `math-4eme/13`, `anglais-donjon/06`) ; deux libellés de `arabic-8eme/23` en attente d'une lecture du manuel |
+| P1 des chapitres sondés corrigés | ✅ 258 sur 277 (4 transmis à C1, 15 reportés au propriétaire : trigonométrie et chapitre 10 de 9ᵉ, neuf écarts de chapitrage, trois constats de `arabic-8eme/23`) |
 | Vague 2 proposée, chiffrée, ordonnée | ⏳ amorce au § 6, à compléter après le sondage |
 
 ## 6. Reprise et amorce de vague 2
 
-**Lots restants : 35 (4 028 questions)** — liste exacte dans `lots-restants.json`, composition dans
+**Lots restants : 15 (1 676 questions)**, L084 à L098 — liste exacte dans `lots-restants.json`, composition dans
 `lots.json`. Reprendre sans rien refaire : pour chaque lot, un auditeur opus avec la consigne
 `python3 -I outils/consigne.py LXXX` ; un lot est rendu quand chaque chapitre a son
 `.constats.json`. Ordre recommandé : § 0 (les plus jouées qui restent, puis A et B).
@@ -473,6 +597,15 @@ et la plus exposée), `gestion-bac-eco-gestion` (933, les `ordering` à relire e
 avec le manuel 101808 lisible ; `math` 9ᵉ et `math-1ere` (7,8 % sur 77 questions, surtout de la langue et deux
 notions non définies) relèvent d'une passe ciblée ; `english-bac` (6,4 % sur 47 questions) reste à confirmer sur
 un échantillon plus large.
+
+**Vague 2, ajouts de C2e** : les pistes libres d'anglais d'abord — `anglais-b2`, `anglais-c1`, `anglais-c2` et
+`anglais-donjon` (10 à 20 % de défauts majeurs sur 58 à 70 questions chacune, une réponse fausse) demandent un audit
+complet, chapitre par chapitre, avec deux consignes : relire toute règle dite « never / always » contre une grammaire
+de référence, et rechercher par script les énoncés à trou dont l'option répète un mot voisin. Puis les mathématiques
+du primaire (`math-5eme`, `math-4eme`, `math-3eme` : 6 à 12 %), en commençant par les diagnostics de distracteurs
+(« l'erreur fréquente donne … » se vérifie au script) et par les définitions contre les fiches. `arabic-4eme` et
+`arabic-3eme` : passe ciblée d'orthographe et de terminologie. Les `culture-generale-*` : report des constats entre
+les trois langues, puis ajout au cours des faits que les missions « défi » testent.
 
 **Vague 2, hors Bac** (audit complet requis) : `math-8eme` (492 questions, dont 164 déjà faites)
 et `math-7eme` (533, dont 164) — domaine « sciences et mathématiques », en tête parce que 2ᵉ et
