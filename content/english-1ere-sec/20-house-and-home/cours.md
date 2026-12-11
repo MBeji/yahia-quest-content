@@ -128,7 +128,7 @@ So which word do you need after _I_, after _she_, after _they_, and how is it bu
 Read the right-hand column as two families: one person or thing ends in **-self**, several end in **-selves**.
 
 ::: exemple
-Complete: \_Dammi and his wife decorated the house _\_\_._
+Complete: _Dammi and his wife decorated the house ………._
 
 1. Find the subject: _Dammi and his wife_, two people → **they**.
 2. Take the reflexive of **they**: **themselves**.
@@ -147,7 +147,7 @@ Edge case: **you** has two reflexives. To one friend: _Did you paint your room *
 :::
 
 ::: verifie Your turn
-Complete: \_My sister and I painted our room _\_\_._
+Complete: _My sister and I painted our room ………._
 
 ---
 
