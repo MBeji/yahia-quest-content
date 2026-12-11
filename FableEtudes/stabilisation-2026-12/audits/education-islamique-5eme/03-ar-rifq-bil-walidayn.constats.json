@@ -1,0 +1,64 @@
+{
+  "matiere": "education-islamique-5eme",
+  "chapitre": "03-ar-rifq-bil-walidayn",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — texte des آيتين 23-24 de الإسراء vérifié lettre à lettre (graphie simplifiée sans signes de pause, lecture قالون conforme : أُفٍّ, رَبَّيَانِي) ; une faute d'orthographe « ربّياننا » (voir constat)",
+    "teste_donc_enseigne": "ok — toutes les notions testées (قضى، أفّ، النهر، القول الكريم، خفض الجناح، الكبر، عندك، الدعاء، الطاعة في المعروف) sont dans cours.md",
+    "clarte_pour_l_age": "ok — clair pour 10-11 ans ; le cours n'a ni bloc ::: verifie ni ::: exemple (patron des sept temps absent), hors axe de justesse",
+    "fidelite_fiche": "ok — conforme à la fiche 5eme-base/islamique.md (الإسراء 23–24، موقف سلوكي في البيت)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que les trois autres invocations « وردت في مواضع أخرى من القرآن ». C'est faux : aucune des trois n'est un texte coranique tel qu'écrit.",
+      "preuve": "« ربّ اغفر لي ذنبي كلّه » : absent du Coran (la formule « اللّهمّ اغفر لي ذنبي كلّه » vient d'un hadith, Muslim). « ربّ زدني علمًا وفهمًا ورشدًا » : le Coran (طه 114) dit seulement ﴿رَبِّ زِدْنِي عِلْمًا﴾ ; « وفهمًا ورشدًا » est un ajout. « ربّ يسّر لي أمري كلّه ولا تُعسّره عليّ » : le Coran (طه 26) dit ﴿وَيَسِّرْ لِي أَمْرِي﴾ ; la formule entière n'est pas coranique. L'explication attribue donc au Coran des textes qui n'en sont pas — erreur de fait en éducation islamique.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "قال الله ﴿وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾. وباقي الأدعية كريمة، لكنّها وردت في مواضع أخرى من القرآن.",
+        "apres": "قال الله ﴿وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾. وباقي الأدعية حسنة، لكنّها ليست الدعاءَ الذي علّمنا اللهُ في هذه الآية أن ندعوَ به لوالدينا."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "La question demande « لماذا … ؟ » ; la clé seule commence par « أنّ » au lieu de « لأنّ » (les trois distracteurs commencent par « لأنّ »). Réponse agrammaticale à un « لماذا », et indice de forme : la clé est la seule option qui ne porte pas « لأنّ ».",
+      "preuve": "Une réponse causale à « لماذا » exige « لأنّ » ; « أنّ ترك الأذى… » ne se rattache à rien. Les options b, c, d : « لأنّ النهي… », « لأنّ الأمر… », « لأنّ القول… ».",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "أنّ ترك الأذى وحده لا يكفي",
+        "apres": "لأنّ ترك الأذى وحده لا يكفي"
+      }
+    },
+    {
+      "lieu": "cours.md § 🌟 لماذا قُرن الإحسانُ إلى الوالدين بعبادة الله؟",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute d'orthographe : « ربّياننا » (nūn en trop). Le verbe au duel « ربّيا » + pronom « نا » donne « ربّيانا ».",
+      "preuve": "رَبَّى → رَبَّيَا (duel du passé) → رَبَّيَانَا (ils nous ont élevés, eux deux). « ربّياننا » n'existe pas.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "يأتي حقُّ مَن كانا سببًا في وجودنا وربّياننا صغارًا.",
+        "apres": "يأتي حقُّ مَن كانا سببًا في وجودنا وربّيانا صغارًا."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« وهو الموضع الذي حذّرت منه الآية » : la آية ne met pas en garde contre la vieillesse, elle la met en relief (تنبيه). Formulation impropre, sens compréhensible.",
+      "preuve": "La آية dit ﴿إِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ﴾ : elle signale ce moment comme le plus exigeant, sans « avertir » contre lui.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الكِبَرُ يُضعف الذاكرة، وهو الموضع الذي حذّرت منه الآية بالذات:",
+        "apres": "الكِبَرُ يُضعف الذاكرة، وهو الموضع الذي نبّهت عليه الآية بالذات:"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) ; une explication attribue à tort au Coran trois invocations qui n'y figurent pas (P0), plus une faute d'option et une faute d'orthographe dans le cours."
+}
