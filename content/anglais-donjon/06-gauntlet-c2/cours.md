@@ -31,7 +31,7 @@ Idioms are non-compositional: the meaning cannot be predicted from the words. C2
 
 - Understanding them from context when you have never seen them before.
 - Distinguishing idioms from literal uses (_break a leg_ vs _break a bone_).
-- Key clusters: **body-part idioms** (_cost an arm and a leg_, _get cold feet_, _keep an eye on_, _bite the bullet_, _hit the nail on the head_), **animal idioms** (_let the cat out of the bag_, _the elephant in the room_, _beat around the bush_), **colour idioms** (_out of the blue_, _red tape_, _green light_, _once in a blue moon_), **idioms of effort/failure** (_go the extra mile_, _miss the boat_, _burn bridges_).
+- Key clusters: **body-part idioms** (_cost an arm and a leg_, _get cold feet_, _keep an eye on_, _hit the nail on the head_), **animal idioms** (_let the cat out of the bag_, _the elephant in the room_), **colour idioms** (_out of the blue_, _red tape_, _green light_, _once in a blue moon_), **idioms of effort/failure** (_go the extra mile_, _miss the boat_, _burn bridges_, _bite the bullet_), **idioms of speech** (_beat around the bush_).
 - Figurative language: metaphor (_the economy is bleeding_), metonymy (_the White House announced_), hyperbole (_I've told you a million times_).
 
 ### Register, Formality, and Nominalisation

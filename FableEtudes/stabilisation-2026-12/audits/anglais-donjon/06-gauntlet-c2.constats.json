@@ -1,0 +1,127 @@
+{
+  "matiere": "anglais-donjon",
+  "chapitre": "06-gauntlet-c2",
+  "questions_auditees": 29,
+  "desaccords": 2,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "règles justes (subjonctif mandatif, unreal past, ellipse/substitution, paires confusables, orthographe) ; une erreur de classement des idiomes (voir constat cours.md)",
+    "teste_donc_enseigne": "ok — toutes les notions testées figurent au cours (subjonctif, formules figées, wish/if only/I'd rather, idiomes cités, implies/infers, disinterested, continual/continuous, nominalisation, do so, orthographes)",
+    "clarte_pour_l_age": "ok (niveau CECR C2)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-revision.json#4",
+      "gravite": "P0",
+      "categorie": "cle-fausse",
+      "constat": "L'énoncé dit « never stopping for more than an hour » : la pluie s'arrête donc, par pauses d'une heure au plus — c'est la définition de continual (« repeated, with gaps ») donnée par le cours lui-même, pas de continuous (« unbroken, without pause »). La clé « continuous » et l'explication (« rain without any break ») contredisent l'énoncé. En outre « constant » est un distracteur juste (constant couvre les deux sens ; l'explication l'admet : « close in meaning »).",
+      "preuve": "Lecture littérale : 'never stopping for more than an hour' = ne jamais s'arrêter PLUS d'une heure ⇒ il y a des arrêts, chacun ≤ 1 h ⇒ action répétée avec des intervalles = continual (cours.md § Nuance and Confusable Words : « continual (repeated, with gaps) vs continuous (unbroken, without pause) »). La clé continuous exigerait 'never stopping at all'. Doute signalé : l'auteur visait sans doute 'never stopping' ; la correction ci-dessous lève toute ambiguïté en gardant la clé d.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Usage — Confusable: \"A ___ rain fell on the city throughout the winter, never stopping for more than an hour.\"",
+          "apres": "Usage — Confusable: \"A ___ rain fell on the city for three days and nights, without a single moment's break.\""
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "constant",
+          "apres": "contiguous"
+        },
+        {
+          "champ": "explanation",
+          "avant": "The phrase \"never stopping for more than an hour\" describes rain without any break — that is continuous (unbroken). \"continual\" means repeated at intervals with pauses (a continual cough = one that keeps coming back). \"constant\" is close in meaning but less precise about the unbroken quality. \"repetitive\" describes something done over and over in an identical way — it focuses on sameness, not unbrokenness.",
+          "apres": "The phrase \"without a single moment's break\" describes rain with no pause at all — that is continuous (unbroken). \"continual\" means repeated at intervals with pauses (a continual cough = one that keeps coming back). \"contiguous\" means touching or next to each other in space (contiguous rooms), not unbroken in time. \"repetitive\" describes something done over and over in an identical way — it focuses on sameness, not unbrokenness."
+        }
+      ],
+      "arbitrage": "confirmé par la session (seconde lecture indépendante) : « never stopping for more than an hour » suppose des arrêts, donc « continual » au sens du cours ; l'énoncé est réécrit pour que « continuous » soit la seule réponse, identifiant de clé inchangé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« Tom said he would call back, and so would Lisa. » est grammatical : so + would reprend « would call back » (Lisa rappellera aussi). Deux options défendables (did / would) ; l'explication rejette « would » pour une raison non grammaticale (« drops the past context of said » — would est déjà la forme passée de will).",
+      "preuve": "so + auxiliaire + sujet reprend l'auxiliaire du groupe verbal visé : visé 'said' → so did Lisa ; visé 'would call back' → so would Lisa. Les deux sont corrects ; seul le sens change (Lisa l'a dit aussi / Lisa rappellera aussi). 'said' (so said Lisa, autre construction) et 'does' (présent) restent faux.",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "would",
+          "apres": "had"
+        },
+        {
+          "champ": "explanation",
+          "avant": "The ellipsis replaces said she would call back: the auxiliary did substitutes the past action. In so + auxiliary inversion (so did Lisa), the auxiliary did echoes the past reference of said. \"said\" would need an object (so said Lisa is archaic/poetic and the ellipsis is incomplete). \"would\" keeps the future sense but drops the past context of said. \"does\" is present tense and doesn't match the past narrative.",
+          "apres": "The ellipsis replaces said she would call back: the auxiliary did substitutes the past action. In so + auxiliary inversion (so did Lisa), the auxiliary did echoes the past reference of said. \"said\" would need an object (so said Lisa is archaic/poetic and the ellipsis is incomplete). \"had\" would echo a perfect tense (had said), which the first clause does not contain. \"does\" is present tense and doesn't match the past narrative."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« The two reports confirm each other's findings, making the conclusion very reliable. » est correct et naturel ; l'explication l'admet (« confirm is correct in meaning »). Deux options défendables (confirm / corroborate) dans une question à trou.",
+      "preuve": "confirm + findings : collocation standard ; le sens (deux rapports qui se valident) rend la conclusion fiable. La consigne ne demande pas « le terme le plus technique » ; un candidat C2 ne peut écarter confirm.",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "confirm",
+          "apres": "contradict"
+        },
+        {
+          "champ": "explanation",
+          "avant": "corroborate means to strengthen or confirm a claim by providing independent supporting evidence — the precise academic/legal term for two separate reports arriving at the same findings. \"confirm\" is correct in meaning but less precise and more general. \"collaborate\" means to work together — reports do not collaborate, people do. \"commemorate\" means to honour the memory of something — an entirely different word that happens to start with co-.",
+          "apres": "corroborate means to strengthen or confirm a claim by providing independent supporting evidence — the precise academic/legal term for two separate reports arriving at the same findings. \"contradict\" means the opposite: reports that contradict each other would make the conclusion unreliable. \"collaborate\" means to work together — reports do not collaborate, people do. \"commemorate\" means to honour the memory of something — an entirely different word that happens to start with co-."
+        }
+      ]
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication qualifie « every delegate » de troisième personne du pluriel ; c'est une troisième personne du singulier (et c'est justement là que l'absence de -s/« be » se voit). Le reste de l'explication est juste. Doute P0/P1 : erreur de terminologie, sans effet sur la clé.",
+      "preuve": "every + nom singulier → accord au singulier (every delegate is…) : 3e personne du singulier.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "including third-person plural: every delegate be present.",
+        "apres": "including third-person singular: every delegate be present."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 : l'explication affirme une erreur de grammaire (every delegate = singulier)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § Idioms and Figurative Language",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Classement erroné des idiomes : « bite the bullet » rangé parmi les body-part idioms (aucune partie du corps) et « beat around the bush » parmi les animal idioms (aucun animal). Doute P0/P1 : erreur de taxonomie, pas de règle de langue.",
+      "preuve": "bite the bullet : bullet = balle ; beat around the bush : bush = buisson. Ni partie du corps ni animal.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "**body-part idioms** (_cost an arm and a leg_, _get cold feet_, _keep an eye on_, _bite the bullet_, _hit the nail on the head_), **animal idioms** (_let the cat out of the bag_, _the elephant in the room_, _beat around the bush_), **colour idioms** (_out of the blue_, _red tape_, _green light_, _once in a blue moon_), **idioms of effort/failure** (_go the extra mile_, _miss the boat_, _burn bridges_).",
+        "apres": "**body-part idioms** (_cost an arm and a leg_, _get cold feet_, _keep an eye on_, _hit the nail on the head_), **animal idioms** (_let the cat out of the bag_, _the elephant in the room_), **colour idioms** (_out of the blue_, _red tape_, _green light_, _once in a blue moon_), **idioms of effort/failure** (_go the extra mile_, _miss the boat_, _burn bridges_, _bite the bullet_), **idioms of speech** (_beat around the bush_)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication affirme d'abord que « would modernise » s'emploie avec It's time pour le comportement d'autrui, puis dit que c'est faux : phrase contradictoire et confuse (la clé et la règle restent justes).",
+      "preuve": "It's time + past simple ; jamais would.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"would modernise\" is used in It's time for someone else's behaviour (It's time you would… is wrong — no conditional modal).",
+        "apres": "\"would modernise\" is wrong: It's time is never followed by a conditional modal."
+      }
+    },
+    {
+      "lieu": "exercices/03-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explication répétitive et maladroite : citations dédoublées (« \"fact that\" — \"The fact that…\" », « \"The warnings were not responded to by them, failing…\" — \"The warnings…\" ») et « this is \"Their failure\", the correct answer ». Juste et univoque.",
+      "preuve": "—",
+      "correction": null
+    }
+  ],
+  "verdict": "Une clé contredite par son propre énoncé (continual/continuous), deux distracteurs également corrects, une erreur de terminologie en explication et une erreur de classement au cours ; le reste (24 questions) est juste."
+}
