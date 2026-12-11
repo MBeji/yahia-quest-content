@@ -13,6 +13,12 @@ permission est une validation manuelle. Une ligne « en attente d'un humain » s
 avant d'être crue. Texte canonique :
 [`docs/agents/zero-intervention.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/agents/zero-intervention.md).
 
+📚 **Carte de la documentation des deux dépôts** — où se trouve chaque savoir, état de référence daté,
+bilan du chantier de stabilisation, liste unique de ce qui attend le propriétaire, ordre de reprise :
+[`docs/base-de-connaissances.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/base-de-connaissances.md)
+du moteur. Les rapports de justesse et de lisibilité du corpus restent ici
+(`FableEtudes/stabilisation-2026-12/`).
+
 🧭 **Pilotage unique du contenu scolaire : [`FableEtudes/PILOTAGE.md`](FableEtudes/PILOTAGE.md)** — à lire
 AVANT toute action de contenu, à mettre à jour DANS la PR qui fait avancer un couple. **Priorité
 fixée par Mohamed le 2026-11-03 : le Bac, matières principales d'abord** (`PILOTAGE.md` § 0).
