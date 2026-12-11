@@ -1,0 +1,41 @@
+{
+  "matiere": "eveil-scientifique-6eme",
+  "chapitre": "12-dhaw",
+  "questions_auditees": 56,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples, pièges et « vérifie » re-dérivés ; figures vérifiées par calcul : réflexion (incident (110,130) → réfléchi (110,−130), angles égaux), réfraction air→eau 50,7° → 35,6° (rapport des sinus 1,33, rapproché de la normale), pièce de monnaie eau→air 27,8° → 37° avec prolongement exactement colinéaire jusqu'à l'image (110 ; 169,4).",
+    "teste_donc_enseigne": "un écart : 06-exams#3 teste « يختلف عنه من حيث الشفّافيّة » (formule du programme officiel, eveil.md l.534 et l.704, et du concours 2017), alors que le cours définit la réfraction par « وسطٍ شفّافٍ آخر يختلفُ عنه » sans dire en quoi ; le reste (normale, rapprochement/éloignement, rayon normal non dévié, rayon perpendiculaire au miroir renvoyé sur lui-même, Lune non source) est enseigné.",
+    "clarte_pour_l_age": "ok — contextes familiers (chambre, cour, verre d'eau, rétroviseur), tashkeel posé juste là où il est posé.",
+    "fidelite_fiche": "ok — conforme à eveil.md (unité 1 : انتشار، انتثار، انعكاس، انكسار ; شفّاف/شافّ/عاتم)."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-exams-2016-2017-refraction-definition-et-rayons.json#3",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question attend « الشفّافيّة » comme critère de différence entre les deux milieux ; la clé est conforme au programme officiel et au concours 2017, mais le cours ne nomme jamais ce critère (définition : « وسطٍ شفّافٍ آخر يختلفُ عنه »). L'élève qui n'a que le cours ne peut que deviner.",
+      "preuve": "cours.md § انكسارُ الضّوء, bloc definition : « … من وسطٍ شفّاف إلى وسطٍ شفّافٍ آخر يختلفُ عنه، إذا وردت بشكلٍ مائل … » — aucune occurrence de « من حيث » ni de « الشّفافيّة » dans cours.md ou resume.md (grep). Fiche eveil.md l.534 : « … إلى وسط شفّاف آخر يختلف عنه من حيث الشّفافيّة ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وسطٍ شفّافٍ آخر يختلفُ عنه، إذا وردت",
+        "apres": "وسطٍ شفّافٍ آخر يختلفُ عنه من حيث الشّفافيّة، إذا وردت"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-exams-2016-2017-refraction-definition-et-rayons.json#4",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Dans les options b et c, le trait pointillé censé prolonger le rayon émergent n'est pas tout à fait colinéaire avec lui (pente 0,88 au lieu de 0,71 en c ; 2,48 au lieu de 1,88 en b) ; il ne passe donc pas exactement par le poisson apparent. La lecture reste univoque.",
+      "preuve": "Option c : rayon dans l'air (105,60)→(162,19,3), pente 40,7/57 = 0,714 ; son prolongement atteint x = 60 en y = 92,1 (poisson apparent, juste). Le pointillé tracé (105,60)→(72,89,1) a une pente 29,1/33 = 0,882 et passerait à y ≈ 99,7 en x = 60. Même écart dans l'option b.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "<line x1=\"105\" y1=\"60\" x2=\"72\" y2=\"89.1\"",
+        "apres": "<line x1=\"105\" y1=\"60\" x2=\"72\" y2=\"83.6\""
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 56 clés vérifiées sans erreur et figures exactes ; un seul écart de fond (critère « الشّفافيّة » testé mais absent du cours), à combler par une demi-ligne de cours."
+}
