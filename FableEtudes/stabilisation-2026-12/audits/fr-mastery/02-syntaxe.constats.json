@@ -1,0 +1,168 @@
+{
+ "matiere": "fr-mastery",
+ "chapitre": "02-syntaxe",
+ "questions_auditees": 28,
+ "desaccords": 1,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok sur le fond (fonctions, modes de liaison, mise en relief, ponctuation) ; un exemple au markdown cassé en § 3 (forme). La définition de l'épithète (« sans verbe intermédiaire ») ne permet pas de la distinguer de l'attribut du COD quand l'adjectif suit immédiatement le nom (cf. quiz#4).",
+  "teste_donc_enseigne": "non — les paliers 3 et + testent une dizaine de notions absentes du cours : subordonnée sujet, « quiconque », relative vs complétive, mode de la complétive, régime « veiller à ce que », zeugme, coordination de verbes à régimes différents, participe détaché mal rattaché, corrélation « tant de… que » (constat P1 sur cours.md).",
+  "clarte_pour_l_age": "ok pour un public adulte/lycée avancé (module premium) ; le cours est un exposé en tableaux, sans exemple résolu ni « vérifie » (patron de notion non appliqué).",
+  "fidelite_fiche": "sans fiche (gradeSlug null, module hors programme)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/03-palier3.json#6",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Deux options au moins sont correctes : « C'est pourquoi il faut examiner les contre-arguments, avant de conclure. » est irréprochable (ordre canonique, complément d'infinitif détaché en fin de phrase), et l'explication ne dit pas pourquoi elle serait fautive. « C'est pourquoi avant de conclure il faut… » est aussi admissible (la virgule après un circonstanciel court en tête n'est pas obligatoire).",
+   "preuve": "Re-résolution : (a) correct ; (b) fautif (incise ouverte sans être fermée, attachement ambigu) ; (c) ordre V + COD + circonstanciel détaché : construction standard, aucune contrainte violée ; (d) au pire une virgule facultative manquante. Il y a donc au moins deux réponses défendables (a, c).",
+   "correction": [
+    {
+     "champ": "options.c.text",
+     "avant": "C'est pourquoi il faut examiner les contre-arguments, avant de conclure.",
+     "apres": "C'est pourquoi faut-il, avant de conclure, examiner les contre-arguments."
+    },
+    {
+     "champ": "options.d.text",
+     "avant": "C'est pourquoi avant de conclure il faut examiner les contre-arguments.",
+     "apres": "C'est pourquoi il faut avant de conclure, examiner les contre-arguments."
+    },
+    {
+     "champ": "explanation",
+     "avant": "La phrase « C'est pourquoi il faut, avant de conclure, examiner les contre-arguments… » place l'infinitive circonstancielle « avant de conclure » en incise, entre virgules, immédiatement après le verbe modal « faut », ce qui est syntaxiquement et stylistiquement correct : la frontière entre le verbe principal et son COD reste lisible. La phrase « C'est pourquoi il faut examiner, avant de conclure les contre-arguments… » crée une ambiguïté d'attachement : on ne sait pas si « avant de conclure » modifie « examiner » ou si « les contre-arguments » est COD de « conclure ». La phrase « C'est pourquoi avant de conclure il faut examiner les contre-arguments… » omet les virgules nécessaires à l'incise.",
+     "apres": "La phrase « C'est pourquoi il faut, avant de conclure, examiner les contre-arguments » place l'infinitive circonstancielle « avant de conclure » en incise, encadrée par deux virgules, entre « il faut » et l'infinitif « examiner » : la construction est correcte et la frontière entre le verbe et son complément reste lisible. « C'est pourquoi faut-il… » inverse le sujet alors que « c'est pourquoi » n'autorise pas l'inversion (à la différence d'« aussi » ou d'« ainsi » en tête de phrase). « C'est pourquoi il faut avant de conclure, examiner… » ouvre l'incise sans l'annoncer : la virgule unique sépare indûment « il faut » de son complément « examiner ». « C'est pourquoi il faut examiner, avant de conclure les contre-arguments » ouvre l'incise sans la fermer et crée une ambiguïté : « les contre-arguments » semble devenir le COD de « conclure »."
+    }
+   ]
+  },
+  {
+   "lieu": "quiz.json#4",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'explication justifie la réponse (juste) par un fait faux : « il n'est pas directement accolé au nom » — or « irrecevable » suit immédiatement « argument ». L'élève voit l'adjectif collé au nom et lit le contraire ; le vrai critère (pronominalisation du COD) n'est pas donné.",
+   "preuve": "« On juge cet argument irrecevable » : la séquence est « argument irrecevable », sans aucun mot entre nom et adjectif. Le test discriminant est la pronominalisation : « On le juge irrecevable » — l'adjectif reste hors du pronom, donc attribut du COD (une épithète serait absorbée : « un argument solide convainc » → « il convainc »).",
+   "correction": {
+    "champ": "explanation",
+    "avant": "Ce n'est pas une épithète car il n'est pas directement accolé au nom sans verbe intermédiaire.",
+    "apres": "Ce n'est pas une épithète, même si l'adjectif suit immédiatement le nom : quand on remplace le COD par un pronom, l'adjectif reste en dehors (« On le juge irrecevable »), alors qu'une épithète disparaîtrait avec le nom dans le pronom."
+   }
+  },
+  {
+   "lieu": "exercices/03-palier3.json#1",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "Le diagnostic donné du distracteur « C'est lui qu'on a remis le prix » est faux : il n'y a ni COD disloqué ni reprise pronominale manquante. La faute est l'extraction d'un COI sans sa préposition.",
+   "preuve": "« remettre qqch. à qqn » : « lui » = à lui (COI). L'extraction par présentatif conserve la préposition : « C'est à lui qu'on a remis le prix ». « le prix » reste COD en place, non disloqué ; parler de « reprise pronominale obligatoire après le COD disloqué » enseigne une analyse erronée.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "La phrase « C'est lui qu'on a remis le prix » est fautive car elle omet la reprise pronominale obligatoire après le COD disloqué.",
+    "apres": "La phrase « C'est lui qu'on a remis le prix » est fautive : « lui » est un COI (remettre quelque chose à quelqu'un) et l'extraction doit conserver la préposition (« C'est à lui qu'on a remis le prix »)."
+   }
+  },
+  {
+   "lieu": "exercices/04-palier-plus.json#4",
+   "gravite": "P0",
+   "categorie": "langue",
+   "constat": "« la zeugme » : zeugme est un nom masculin (TLFi, Robert, Larousse : « un zeugme »). Faute de genre dans l'énoncé d'une matière de langue. De plus l'exemple est un zeugme sémantique (sens concret / sens figuré de « sortir », comme le dit l'explication), non « syntaxique ».",
+   "preuve": "TLFi : « ZEUGMA, ZEUGME, subst. masc. » ; l'explication elle-même fonde la faute sur le sens (« on ne sort pas des excuses »), pas sur la construction.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Choisissez la phrase qui corrige la zeugme syntaxique de « *Il sortit son mouchoir et ses excuses ».",
+    "apres": "Choisissez la phrase qui corrige le zeugme de « *Il sortit son mouchoir et ses excuses »."
+   }
+  },
+  {
+   "lieu": "exercices/03-palier3.json#4",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Même faute de genre dans l'explication : « la zeugme fautive » (zeugme est masculin).",
+   "preuve": "TLFi : zeugme, subst. masc.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "laisse subsister la zeugme fautive",
+    "apres": "laisse subsister le zeugme fautif"
+   }
+  },
+  {
+   "lieu": "exercices/04-palier-plus.json#3",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "L'énoncé demande une « concordance des temps fautive », mais la faute de la clé est une faute de MODE (subjonctif au lieu de l'indicatif après « penser que »). En concordance stricte de la langue soutenue, c'est au contraire « Il voulait que nous partions » qui s'écarte de la règle (« partissions » attendu) ; l'explication le reconnaît (« présent admis dans l'usage »). Un élève qui applique la concordance des temps peut défendre cette phrase-là.",
+   "preuve": "Concordance classique : principale au passé → subjonctif imparfait : « que nous partissions » (≠ « partions ») ; « que tu réussisses » est à la fois présent et imparfait du subjonctif, donc irréprochable. La clé d ne viole pas la concordance des temps mais le choix du mode.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Laquelle de ces phrases comporte une concordance des temps fautive ?",
+    "apres": "Laquelle de ces phrases emploie un mode fautif dans la subordonnée ?"
+   }
+  },
+  {
+   "lieu": "exercices/02-palier2.json#5",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "Terminologie fausse dans l'explication : « étant fatigué » est un participe apposé au sujet « il », pas une « construction participiale absolue » (la participiale absolue a son propre sujet : « Le soir tombant, il rentra »). Doute P0/P1 : l'erreur ne touche pas la clé.",
+   "preuve": "Participiale (absolue) = participe + sujet propre distinct de celui de la principale ; ici aucun sujet propre, le participe se rapporte à « il ».",
+   "correction": {
+    "champ": "explanation",
+    "avant": "le participe présent « étant fatigué » (construction participiale absolue)",
+    "apres": "le participe présent apposé « étant fatigué », qui se rapporte au sujet « il »,"
+   }
+  },
+  {
+   "lieu": "cours.md § 5. Ponctuation à valeur syntaxique",
+   "gravite": "P1",
+   "categorie": "non-enseigne",
+   "constat": "Une dizaine de notions testées aux paliers 3 et + ne sont enseignées nulle part : subordonnée sujet (03#3), « quiconque » (04#1), relative vs complétive (04#6), mode de la complétive (04#3), régime « veiller à ce que » (04#5), coordination de verbes à régimes différents (03#4), zeugme (04#4), participe détaché mal rattaché / anacoluthe (03#2), corrélation « tant de… que » (03#5), et le test qui distingue attribut du COD et épithète (quiz#4, 01#5).",
+   "preuve": "Lecture intégrale de cours.md (5 sections) et resume.md : aucun de ces termes ni exemples n'y figure.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "> **À retenir** : analyser une phrase, c'est identifier ses propositions, les relier logiquement, puis attribuer à chaque groupe nominal ou verbal sa fonction précise au sein de la proposition qui le contient.",
+    "apres": "## 6. Subordonnées et constructions fautives à repérer\n\n- **Relative ou complétive ?** La **relative** complète un nom (son antécédent) et son « que » est un pronom qui a une fonction dans la subordonnée : _L'argument **que tu avances** me convainc_ (= lequel tu avances). La **complétive** complète un verbe ; son « que » est une simple conjonction : _Je sais **que tu as raison**._\n- **Subordonnée sujet** : une complétive ou une relative sans antécédent peut être sujet du verbe. _**Que cette hypothèse soit réfutée** ne surprend personne._ — _**Quiconque a lu ce roman** en mesure la portée._ (Qu'est-ce qui… ? / Qui est-ce qui… ?)\n- **Mode de la complétive** : les verbes d'opinion à la forme affirmative appellent l'indicatif (_Nous pensions qu'il **viendrait**_), les verbes de volonté, de souhait et de crainte le subjonctif (_Il voulait que nous **partions**_).\n- **Régime du verbe** : chaque verbe impose sa construction. _Veiller **à ce que**_ + subjonctif, mais _exiger **que**_, _ordonner **que**_. Deux verbes coordonnés de régimes différents ne peuvent partager le même complément : ✗ _Il s'intéresse et admire la syntaxe_ → ✓ _Il s'intéresse à la syntaxe et l'admire._\n- **Le zeugme** : un seul verbe régit deux compléments dans deux sens différents (✗ _Il sortit son mouchoir et ses excuses_). En dehors d'un effet de style voulu, on donne à chaque complément son verbe : _Il sortit son mouchoir et présenta ses excuses._\n- **Le participe détaché** se rapporte au sujet de la principale ; sinon, il y a rupture de construction (anacoluthe) : ✗ _Ayant relu son texte, les erreurs furent corrigées_ → ✓ _Ayant relu son texte, il en corrigea les erreurs._\n- **Corrélation de conséquence** : _tant de_, _tellement_, _si_ + … + **que**. Le corrélatif appelle « que » seul, jamais « si bien que » : _Il parla avec tant de clarté **que** l'auditoire fut conquis._\n- **Attribut du COD ou épithète ?** Remplace le COD par un pronom : l'attribut reste hors du pronom (_On **le** juge irrecevable_), l'épithète disparaît avec le nom (_Un argument solide convainc_ → _**Il** convainc_).\n\n> **À retenir** : analyser une phrase, c'est identifier ses propositions, les relier logiquement, puis attribuer à chaque groupe nominal ou verbal sa fonction précise au sein de la proposition qui le contient."
+   }
+  },
+  {
+   "lieu": "cours.md § 3. Ordre des mots et topicalisation",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "Exemple d'incise au markdown cassé : « _« Partez ! » \\_cria-t-il_.\\_ » s'affiche avec des tirets bas parasites.",
+   "preuve": "Source : `_« Partez ! » \\_cria-t-il_.\\_`.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "Ex. : _« Partez ! » \\_cria-t-il_.\\_",
+    "apres": "Ex. : _« Partez ! » cria-t-il._"
+   }
+  },
+  {
+   "lieu": "exercices/04-palier-plus.json#1",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Phrase tronquée dans l'explication : « « d'objet direct » confond avec le COD, qui est « la portée » ».",
+   "preuve": "Le nom de l'option est « Complément d'objet direct du verbe « mesure » » ; le début a été coupé.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "« d'objet direct » confond avec le COD, qui est « la portée ».",
+    "apres": "« Complément d'objet direct » confond avec le vrai COD, qui est « la portée »."
+   }
+  },
+  {
+   "lieu": "exercices/03-palier3.json#2",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explication mal amorcée : « La phrase « furent corrigées » présente un participe… » désigne la phrase par un fragment qui ne contient pas le participe.",
+   "preuve": "Le participe « Ayant relu » n'est pas dans « furent corrigées ».",
+   "correction": {
+    "champ": "explanation",
+    "avant": "La phrase « furent corrigées » présente un participe passé composé détaché (« Ayant relu »)",
+    "apres": "La phrase « Ayant relu son argumentation, les incohérences furent corrigées » présente un participe passé composé détaché (« Ayant relu »)"
+   }
+  },
+  {
+   "lieu": "exercices/02-palier2.json#6",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "Clé nettement la plus longue et la seule nuancée (« met en relief… et crée un cadre interprétatif… ») face à trois distracteurs courts et absurdes : trouvable à la forme.",
+   "preuve": "Longueurs : b ≈ 95 caractères, autres 45–55.",
+   "correction": null
+  }
+ ],
+ "verdict": "Clés justes sauf un item à deux réponses (03#6) ; trois explications/énoncés à corriger (quiz#4, 03#1, « la zeugme ») et un cours qui n'enseigne pas la moitié de ce que les paliers 3 et + testent."
+}
