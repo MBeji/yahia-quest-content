@@ -1,0 +1,68 @@
+{
+  "matiere": "english-bac",
+  "chapitre": "15-online-learning",
+  "questions_auditees": 24,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur les règles (deux emplois de la virgule, test de retrait, registre formel, tact) ; deux réserves de formulation : la citation C est présentée comme suivant quatre temps (demande/objection/réponse/preuve) qu'elle ne contient pas, et « like all learning » est traité dans la section de l'apposition sans être une apposition au sens strict",
+    "teste_donc_enseigne": "ok — apposition et ses trois règles, virgule de liste, double emploi, citation = preuve d'une opinion, hedge if not more, time commitment, making time, flexibilité (quand/où) vs engagement (combien), avantages/inconvénients, registre, arguments, tact, lexique : tout est enseigné ; l'ordre en quatre temps de 03-revision#4 est explicitement enseigné",
+    "clarte_pour_l_age": "ok — dense, adapté au Bac",
+    "fidelite_fiche": "ok — conforme à la leçon 4 de la fiche (encadré virgule verbatim, consignes de la lettre, lexique) ; voir le constat sur « when/if » du 03-revision#5"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Deux ordres se défendent sur les seuls indices de l'énoncé : la clé c-b-d-a, mais aussi c-d-b-a (la demande ; « Yet » un apprenant à court de temps peut en faire plus ; « But » personne n'a jamais ajouté une 25e heure — objection à d ; les exemples, qui montrent des heures déplacées et non ajoutées, répondent à b). La consigne « each sentence answers the objection that the sentence before it has raised » ne départage pas (dans la clé, b ne répond à rien : il objecte). Doute : l'ordre de la clé est mieux soudé (« still » appelle un obstacle juste énoncé) et il est enseigné tel quel dans le cours, d'où P1 et non P0.",
+      "preuve": "Ordre auditeur c-d-b-a : c (demande) → d « Yet … can still make more of it » (contraste avec la demande d'heures) → b « But nobody has ever added a twenty-fifth hour » (objection directe à « make more ») → a (deux exemples d'heures prises ailleurs, ce qui lève l'objection de b). Chaque connecteur trouve un antécédent ; aucun indice lexical n'impose b avant d. chapter.json reconnaît d'ailleurs que l'objection et le « Yet » sont une reconstruction du chapitre, absente de la citation imprimée.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "Yet a learner who has not got enough time can still make more of it.",
+        "apres": "Yet a day that cannot be lengthened can still be re-spent: a learner who has not got enough time can make more of it."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication fonde son raisonnement sur la lettre de la consigne : « it says when you counter, not if ». Or la consigne officielle, citée verbatim dans le cours (§ The letter) et dans la fiche, dit précisément « Be tactful IF you counter his valid point of view ». L'élève qui a lu le cours voit l'explication affirmer le contraire du texte. La clé reste juste.",
+      "preuve": "cours.md : « The instruction is exact: *be tactful if you counter his valid point of view.* » ; fiche bac-math/anglais.md l. 3258 : « Be tactful if you counter his valid point of view. »",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The instruction takes it for granted that you are going to disagree — it says when you counter, not if — and asks only that the wording spare the man on the other end of the letter.",
+        "apres": "The instruction leaves the disagreement standing and asks only that the wording spare the man on the other end of the letter."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : l'explication cite la consigne à l'envers (« when, not if » alors que le texte officiel dit « if ») ; vérifié dans cours.md",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🕐 Making more time",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le cours écrit « The third learner does not stop at the demand. The demand invites an objection … Only then comes the claim », ce qui prête à la citation C une objection qu'elle ne contient pas (chapter.json le reconnaît : demande → affirmation → exemple). La reconstruction en quatre temps devrait être présentée comme la lecture du chapitre.",
+      "preuve": "Citation C (fiche l. 3229-3231) : « Online learning, like all learning, requires a commitment of time. If you don't have enough time, you can make more time. Some options are sleeping less… » — aucune objection.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "The third learner does not stop at the demand. The demand invites an objection, and the objection is fair:",
+        "apres": "The third learner does not stop at the demand. Between his two sentences sits an objection he leaves unsaid, and it is fair:"
+      }
+    },
+    {
+      "lieu": "cours.md § ✒️ The comma, and its two jobs",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le piège « additional never means useless » est illustré, dans la section de l'apposition, par « like all learning », qui n'est pas une apposition (c'est une incise comparative, sans nom qui renomme « online learning ») ; l'élève peut en conclure que toute incise entre virgules est une apposition. Le manuel et son guide font le même rapprochement, d'où P2.",
+      "preuve": "Une apposition est un groupe nominal qui renomme le nom qui précède (John Bears, author of…) ; « like all learning » est un groupe prépositionnel de comparaison.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "fences three words inside his sentence — *like all learning* — those three words",
+        "apres": "fences three words inside his sentence — *like all learning*, a comparison rather than an apposition, but fenced and removable in exactly the same way — those three words"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste et fidèle : 23/24 clés confirmées, un ordering à deux ordres défendables (P1) et une explication qui contredit la consigne officielle citée par le cours (P1)."
+}

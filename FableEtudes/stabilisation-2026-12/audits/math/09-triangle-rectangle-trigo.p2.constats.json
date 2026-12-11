@@ -1,0 +1,52 @@
+{
+  "matiere": "math",
+  "chapitre": "09-triangle-rectangle-trigo",
+  "tranche": "2/4",
+  "questions_auditees": 102,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "non audité ici (tranche 1) — lu seulement pour « testé donc enseigné »",
+    "teste_donc_enseigne": "ok pour l'essentiel : relations métriques, Pythagore et réciproque, sinus (15#8) dans cours.md ; radicaux, rationalisation, valeur absolue, puissances, repère, pourcentages, Thalès, centre de gravité (2/3) dans des chapitres antérieurs (displayOrder) ; propriété du milieu de l'hypoténuse et sa réciproque rappelées dans les énoncés (25#2, 26#4) ; orthocentre défini dans l'énoncé (15#4–7). Une exception : « un point du cercle de diamètre [AC] forme avec A et C un triangle rectangle » (15#1, 15#4–6), enseigné seulement dans 18-quadrilateres et 10-angles-cercle, placés après ce chapitre (voir constat)",
+    "clarte_pour_l_age": "ok (sujets du concours de 9ème, découpés pas à pas)",
+    "fidelite_fiche": "ok — la fiche (manuel p.179) utilise elle-même la propriété du cercle de diamètre comme un acquis antérieur"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/15-devoir-hauteurs-dans-le-cercle.json#1",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La propriété « B sur le cercle de diamètre [AC] ⟹ ABC rectangle en B » est indispensable à 15#1 (calcul de AB), puis à 15#4, #5 et #6 (DC ⊥ AD, BC ⊥ AB). Or elle n'apparaît ni dans le cours de ce chapitre (seulement utilisée en passant, cours.md l.331), ni dans un chapitre placé avant lui : elle est enseignée dans 18-quadrilateres (displayOrder 13) et 10-angles-cercle (17), le chapitre 09 étant au rang 12. Doute assumé : la fiche note que le manuel la traite comme un acquis antérieur (correction p.179), d'où P1 et non P2 seulement par prudence. L'énoncé de 26#4 montre la bonne pratique : il rappelle la propriété.",
+      "preuve": "grep des cours de math : « قطرها » et « نصف دائرة » n'apparaissent comme propriété énoncée que dans 10-angles-cercle/cours.md l.246-290 et 18-quadrilateres/cours.md l.322-333. displayOrder (chapter.json) : 09 = 12, 18 = 13, 10 = 17.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "[AC] قطر في دائرة مركزها O، وAC = 75 cm. النقطة B تنتمي إلى الدائرة وBC = 45 cm. ما طول AB بالسنتيمتر ؟",
+          "apres": "[AC] قطر في دائرة مركزها O، وAC = 75 cm. النقطة B تنتمي إلى الدائرة وBC = 45 cm. نذكّر بأنّ كلّ نقطة من الدائرة غير A و C تكوّن مع طرفي القطر [AC] مثلّثًا قائمًا فيها. ما طول AB بالسنتيمتر ؟"
+        },
+        {
+          "champ": "prompt (exercices/15-devoir-hauteurs-dans-le-cercle.json#4)",
+          "avant": "[AC] قطر في دائرة، و B و D نقطتان من الدائرة نظيرتان بالنسبة إلى المستقيم (AC). S نقطة تلاقي الارتفاعات الثلاثة للمثلّث ABD. أيّ مستقيم من المستقيمات التالية عمودي على كلّ من (BS) و (DC) ؟",
+          "apres": "[AC] قطر في دائرة، و B و D نقطتان من الدائرة نظيرتان بالنسبة إلى المستقيم (AC). نذكّر بأنّ كلّ نقطة من الدائرة غير A و C تكوّن مع طرفي القطر [AC] مثلّثًا قائمًا فيها. S نقطة تلاقي الارتفاعات الثلاثة للمثلّث ABD. أيّ مستقيم من المستقيمات التالية عمودي على كلّ من (BS) و (DC) ؟"
+        }
+      ],
+      "suite": "corrigé autrement : la propriété est désormais rappelée dans cours.md du chapitre (constat de la tranche 1) ; énoncés de devoir laissés tels quels",
+      "arbitrage_gravite": "P2",
+      "arbitrage": "reclassé P2 par la session : la propriété (cercle de diamètre l'hypoténuse) est enseignée en math-8eme/12-muthallath-qa2im-wa-da2ira, classe précédente — prérequis, non « jamais enseignée » ; le rappel d'une ligne ajouté au cours du chapitre est conservé"
+    },
+    {
+      "lieu": "exercices/14-devoir-point-mobile-et-reciproque.json#7",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication : « فتظهر جذران وهميّان » — accord fautif (جذر est masculin : le verbe qui précède un duel masculin est يظهر) ; de plus « وهميّان » (« imaginaires ») est un terme impropre en 9ème pour deux valeurs fausses obtenues par erreur de signe.",
+      "preuve": "جذران مثنّى مذكّر ⟹ « فيظهر جذران ». Les valeurs 5 ± √11 sont des nombres réels, pas des « racines imaginaires » : elles ne vérifient simplement pas l'équation (x − 5)² + 11 = 0.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فتظهر جذران وهميّان 5 ± √11",
+        "apres": "فيظهر حلّان خاطئان 5 ± √11"
+      },
+      "suite": "corrigé"
+    }
+  ],
+  "verdict": "Tranche 2/4 sûre sur le fond : 102 questions re-résolues à l'aveugle, 102 accords ; explications justes et figures vérifiées par leurs coordonnées. Restent un rappel à ajouter (propriété du cercle de diamètre, encore non enseignée à ce rang du parcours) et une faute d'accord dans une explication."
+}

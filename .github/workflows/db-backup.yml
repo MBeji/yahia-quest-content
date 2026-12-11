@@ -164,16 +164,39 @@ jobs:
           echo "- Taille : **$SIZE** — objets listés : **$OBJECTS**" >> "$GITHUB_STEP_SUMMARY"
           [ "$OBJECTS" -gt 50 ] || { echo "::error::Dump suspect ($OBJECTS objets)."; exit 1; }
 
-      - name: Drill de restauration (Postgres 17 jetable)
+      # POURQUOI UNE ÉTAPE À PART, ET EN TCP (R1d, 2026-12-10). Le 2026-12-08 02:13 (run
+      # 47969103840), `pg_isready` sur le socket Unix a répondu pendant le serveur TEMPORAIRE
+      # que l'entrypoint de `postgres:17` lance pour s'initialiser (socket Unix seulement,
+      # `listen_addresses=''`), puis l'arrête : `psql` a trouvé le socket disparu, le drill a
+      # échoué, et l'artefact — publié après le drill — n'est jamais parti : 31 h sans
+      # sauvegarde. Le vrai serveur est le seul à écouter en TCP : on attend donc
+      # `pg_isready -h 127.0.0.1` PUIS une vraie requête, DANS le conteneur. Au-delà du délai,
+      # l'étape échoue sous SON nom, avec les journaux du conteneur : une panne d'infrastructure
+      # ne se lit plus comme un dump invalide.
+      - name: Postgres jetable du drill prêt (TCP)
+        id: drillpg
         if: ${{ github.event_name == 'schedule' || github.event.inputs.target == 'prod' || github.event.inputs.drill == 'true' }}
+        env:
+          DELAI_S: "90"
         run: |
-          docker run -d --name drillpg -e POSTGRES_PASSWORD=drill -p 55432:5432 postgres:17
-          for i in $(seq 1 30); do
-            docker exec drillpg pg_isready -U postgres && break
+          docker run -d --name drillpg -e POSTGRES_PASSWORD=drill -p 55432:5432 postgres:17 >/dev/null
+          debut=$(date +%s)
+          until docker exec drillpg pg_isready -q -h 127.0.0.1 -p 5432 -U postgres \
+            && docker exec drillpg psql -h 127.0.0.1 -U postgres -tAc 'SELECT 1' >/dev/null 2>&1; do
+            if [ $(( $(date +%s) - debut )) -ge "$DELAI_S" ]; then
+              docker logs --tail 30 drillpg 2>&1 | sed 's/^/  conteneur | /'
+              echo "::error title=Drill — infrastructure::Le Postgres jetable n'écoute pas en TCP après ${DELAI_S} s. Panne du conteneur, PAS du dump : relancer le run."
+              exit 1
+            fi
             sleep 1
           done
+          echo "Postgres jetable prêt en TCP après $(( $(date +%s) - debut )) s."
+
+      - name: Drill de restauration (Postgres 17 jetable)
+        if: ${{ steps.drillpg.outcome == 'success' }}
+        run: |
           RESTORE_URL="postgresql://postgres:drill@localhost:55432/postgres"
-          docker exec drillpg psql -U postgres -c 'CREATE EXTENSION IF NOT EXISTS pgcrypto; CREATE EXTENSION IF NOT EXISTS "uuid-ossp";'
+          docker exec drillpg psql -h 127.0.0.1 -U postgres -c 'CREATE EXTENSION IF NOT EXISTS pgcrypto; CREATE EXTENSION IF NOT EXISTS "uuid-ossp";'
           # --no-owner/--no-privileges : les rôles Supabase (anon/authenticated/...) n'existent
           # pas dans un Postgres vanilla ; on valide structure + données, pas les GRANTs.
           set +e
@@ -184,7 +207,7 @@ jobs:
           echo "pg_restore exit=$RESTORE_EXIT, erreurs=$ERRORS (GRANTs/owners attendus en vanilla)"
           tail -5 restore-errors.log || true
           # Invariants : les données critiques sont là et requêtables.
-          docker exec drillpg psql -U postgres -v ON_ERROR_STOP=1 -tA -c "
+          docker exec drillpg psql -h 127.0.0.1 -U postgres -v ON_ERROR_STOP=1 -tA -c "
             SELECT 'profiles='||count(*) FROM public.profiles
             UNION ALL SELECT 'subjects='||count(*) FROM public.subjects
             UNION ALL SELECT 'exercises='||count(*) FROM public.exercises

@@ -40,7 +40,7 @@ Sur la figure, l'amplitude X_m se lit de l'axe t à une crête, la période T en
 :::
 
 ::: propriete
-**Ce qui reste vrai** — En régime permanent, x(t) a la fréquence N de l'excitateur quels que soient m, k et h ; seules l'amplitude X_m et la phase φ_x dépendent du pendule. Cas limite : si N est égale à N₀, les oscillations restent forcées ; c'est même la situation où l'amplitude devient la plus grande (notions 4 et 5).
+**Ce qui reste vrai** — En régime permanent, x(t) a la fréquence N de l'excitateur quels que soient m, k et h ; seules l'amplitude X_m et la phase φ_x dépendent du pendule. Cas limite : si N est égale à N₀, les oscillations restent forcées ; c'est même au voisinage de N₀ que l'amplitude devient la plus grande, son maximum étant atteint à une fréquence N_r légèrement inférieure (notions 4 et 5).
 :::
 
 ::: verifie À toi : un autre enregistrement

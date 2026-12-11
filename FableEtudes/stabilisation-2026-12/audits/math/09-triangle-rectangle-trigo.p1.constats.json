@@ -1,0 +1,101 @@
+{
+  "matiere": "math",
+  "chapitre": "09-triangle-rectangle-trigo",
+  "tranche": "1/4",
+  "questions_auditees": 98,
+  "desaccords": 6,
+  "desaccords_leves": [
+    "exercices/02-boss.json#2 : erreur de saisie de ma part (résolu c : cos A = 3/6 = 1/2 ⇒ 60°, tapé a) — la clé c est juste.",
+    "exercices/02-boss.json#3 : erreur de saisie (résolu a : 49 + 576 = 625 = 25², tapé c) — la clé a est juste.",
+    "exercices/02-boss.json#4 : erreur de saisie (résolu c : tan 60° = √3, tapé b) — la clé c est juste.",
+    "exercices/13-devoir-radicaux-carres-et-hauteur.json#5 : erreur de saisie (résolu c : 4/(√7 − 1) = 4(√7 + 1)/6 = 2(√7 + 1)/3, tapé b) — la clé c est juste ; b = 4(√7 + 1)/8 est bien le distracteur « 7 + 1 au dénominateur ».",
+    "exercices/02-boss.json#7 : « مثلث قائم الزاوية » (sans chadda) vs clé « مثلّث قائم » / accepté « مثلّث قائم الزاوية » : même réponse, écart de tashkeel seulement.",
+    "exercices/03-revision.json#7 : « الظل » vs clé « الظلّ » : même réponse, écart de chadda seulement.",
+    "Vérification sans désaccord, notée pour mémoire : exercices/10-devoir-rayon-du-bassin-et-contrainte.json#3, l'origine annoncée du distracteur r² + 18r − 63 (« le dernier terme négatif dans les deux carrés ») semblait fausse (−1 − 64 = −65) ; elle est juste avec le développement écrit dans l'explication elle-même, (8 − r)² = 64 − 16r + r² : r² − 2r − 1 + 64 − 16r − r² − r² = 0 ⇔ r² + 18r − 63 = 0. Aucun constat."
+  ],
+  "cours": {
+    "exactitude": "ok — toutes les règles, exemples, pièges et « vérifie » re-dérivés (6-8-10, 25/7 → 24, 17/15 → 8, 9-12-15, 7-9-11, 15-20-25 → AH = 12 et le piège 18,75, 12-16 → 9,6, 9 × 16 = 144, 4 × 25 = 100, triangle isocèle rectangle AH = 2√2, équilatéral 1 ≠ 3, CH = 20, rapports 3-4-5, valeurs remarquables, sin = 0,6 → cos = 0,8, tan B = 2/3 → 2√13/13 et 3√13/13, BC = 5, A = 60°, AB = 4√2) ; les figures sont justes (angles droits vérifiés par produit scalaire, 15:20:25 et 9:16 à l'échelle) ; resume.md juste et fidèle.",
+    "teste_donc_enseigne": "un écart : la réciproque « A sur le cercle de diamètre [BC] (ou IA = BC/2) ⇒ ABC rectangle en A », utilisée par exercices/08#2 et 11#1 et par le cours lui-même (§ AH² = BH × CH, construction de √(ab)), n'est enseignée dans aucun chapitre placé avant celui-ci (elle l'est en 18-quadrilateres, displayOrder 13, et 10-angles-cercle, 17) ; le reste de la tranche (repère, milieu, distance, Thalès, centre de gravité, droite des milieux, |a|, produit nul) est enseigné dans des chapitres antérieurs ou rappelé dans l'énoncé (orthocentre, 11#2).",
+    "clarte_pour_l_age": "ok — patron de notion suivi section par section, exemples avec leur pourquoi, vérifications sur place ; niveau 9ème.",
+    "fidelite_fiche": "écart déjà connu : toute la partie trigonométrique (4 sections du cours, 3 puces du résumé, ~33 questions de la tranche) est hors du manuel 102905 selon la fiche programme/9eme-base/maths.md ch. 11 § 6 ; reporté à l'arbitrage du propriétaire (corpus-justesse.md, C2a)."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔮 النسب المثلثية في زاوية حادّة",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La trigonométrie (jا، جتا، ظا, valeurs remarquables, sin² + cos² = 1) est absente du manuel officiel de 9ème : la fiche du chapitre 11 (§ 6 « ABSENT ») l'établit sur les 19 pages et sur le فهرس. Dans la tranche 1/4 elle porte : cours.md §§ 🔮, 🗡️, 📐, 🧮, 🏆 ; resume.md (3 puces) ; quiz.json#3–5 ; 01-pratique#2–6 ; 02-boss#2, #4–6 ; 03-revision#3–7 (titre « نمط امتحان ») ; 04-defi#1–7 (l'explication de #7 dit « الخطأ الأوّل في المناظرة », or le concours n'en contient pas) ; 05-entrainement#4–7 ; 06-defi-concours#1–6 (titre « تحدّي المناظرة »). Constat déjà consigné et transmis au propriétaire (corpus-justesse.md, C2a ; manifeste 9eme-base.json, 2026-08-17) : rien à corriger avant sa décision.",
+      "preuve": "content/programmes-officiels/programme/9eme-base/maths.md l.7666–7670 et l.8327–8336 : « Ce chapitre ne contient AUCUNE trigonométrie… aucune valeur remarquable… Le chapitre en production intitulé « المثلث القائم والنسب المثلثية » a donc une moitié sans source ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "## 🔮 النسب المثلثية في زاوية حادّة",
+        "apres": "(décision du propriétaire attendue : retirer les sections et questions trigonométriques du chapitre, ou les garder marquées « hors manuel » — aucune réécriture proposée avant cet arbitrage)"
+      },
+      "suite": "reporté à l'arbitrage du propriétaire (trigonométrie de 9ᵉ, déjà consigné en C2 ; rien retiré ni déplacé)"
+    },
+    {
+      "lieu": "exercices/08-defi-relations-metriques.json#2",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La clé exige la réciproque « IA = IB = IC (A sur le cercle de diamètre [BC]) ⇒ ABC rectangle en A » ; même besoin en exercices/11-devoir-demi-cercle-et-gravite.json#1 (énoncé : « A تنتمي إلى الدائرة التي قطرها [BC] », sans dire que le triangle est rectangle). Le cours de ce chapitre l'utilise (§ AH² = BH × CH, construction de √(ab)) sans l'énoncer, et aucun chapitre placé avant (displayOrder < 12) ne l'enseigne : elle n'apparaît qu'en 18-quadrilateres (13) et 10-angles-cercle (17). Doute assumé : le manuel la traite lui-même comme un acquis importé (fiche ch. 11 § 6) — d'où P1 et non P0, avec une correction minimale d'une ligne dans le cours.",
+      "preuve": "grep « قطرها|منتصف الوتر » sur content/math/*/cours.md : 09 (usage seul, l.331), 10-angles-cercle, 11, 13, 18-quadrilateres — aucun chapitre de displayOrder < 12. 08-thales l.431 ne donne que le sens direct (médiane = moitié de l'hypoténuse dans un triangle rectangle). Sans la réciproque, 08#2 (AI = 5 = BC/2) et 11#1 (A sur le demi-cercle) ne permettent pas d'établir l'angle droit, donc ni AC = 8 ni AC = 3√7.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "المثلّث ABC قائم في A لأنّ A على هذه الدائرة، إذن AH² = a × b",
+        "apres": "المثلّث ABC قائم في A لأنّ A على هذه الدائرة (تذكير: إذا انتمى الرأس A إلى الدائرة التي قطرها [BC]، أي إذا كان IA = IB = IC حيث I منتصف [BC]، فإنّ المثلّث ABC قائم في A)، إذن AH² = a × b"
+      },
+      "suite": "corrigé",
+      "arbitrage": "reclassé P2 par la session : la propriété (cercle de diamètre l'hypoténuse) est enseignée en math-8eme/12-muthallath-qa2im-wa-da2ira, classe précédente — prérequis, non « jamais enseignée » ; le rappel d'une ligne ajouté au cours du chapitre est conservé",
+      "arbitrage_gravite": "P2"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le distracteur d invoque « الدائرة المثلّثية », notion jamais enseignée (ni ici ni ailleurs en 9ème) : l'élève ne peut ni le choisir ni l'écarter en connaissance de cause. Clé b juste et explication juste.",
+      "preuve": "grep « الدائرة المثلثية|الدائرة المثلّثية » : absent de tous les cours de content/math.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "تعريف الدائرة المثلّثية فقط دون فيثاغورس",
+        "apres": "تعريف جيب التمام وحده دون فيثاغورس"
+      }
+    },
+    {
+      "lieu": "cours.md § 🛡️ نظرية فيثاغورس — حساب الوتر",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Trois graphies du même nom : « نظريّة بيتاغور » (encadré du cours, graphie du manuel), « فيثاغورس » (titre, partout ailleurs) et « بيثاغورس » (explications de 06-defi-concours#1 et #5). Aucune n'est fautive ; le cours gagnerait à dire une fois que بيتاغور et فيثاغورس désignent la même personne, et 06#1/#5 à s'aligner sur l'une des deux.",
+      "preuve": "cours.md l.61 et l.68 ; 06-defi-concours.json#1 et #5, explanation.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "**نظريّة بيتاغور** (théorème de Pythagore):",
+        "apres": "**نظريّة بيتاغور** (théorème de Pythagore، ويُكتب الاسم أيضًا فيثاغورس):"
+      }
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Question de quiz en difficulté 3 (le quiz doit rester en d1–2).",
+      "preuve": "\"difficulty\": 3 dans quiz.json, question 5.",
+      "correction": {
+        "champ": "difficulty",
+        "avant": "3",
+        "apres": "2"
+      }
+    },
+    {
+      "lieu": "cours.md § 🗡️ النسب الثلاث — جا وجتا وظا",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Les blocs $$ … $$ de la propriété mêlent mots arabes et notation latine (« $$ cos(x) = الضلع المجاور/الوتر $$ ») : rendu bidi fragile.",
+      "preuve": "cours.md l.410–412.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "$$ cos(x) = الضلع المجاور/الوتر $$",
+        "apres": "(hors axe : à reprendre par C1 si le rendu est brouillé)"
+      }
+    }
+  ],
+  "verdict": "Tranche 1/4 juste : 98 questions re-résolues, aucune clé fausse, aucune explication fausse, cours et résumé exacts, figures vraies ; restent l'écart de programme trigonométrique déjà soumis au propriétaire et une réciproque (cercle de diamètre ⇒ angle droit) utilisée avant d'être enseignée."
+}

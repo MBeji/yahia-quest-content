@@ -1,0 +1,75 @@
+{
+  "matiere": "arabic-8eme",
+  "chapitre": "13-al-fa3il-mawsuli",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/02-boss.json#1 : j'avais classé la صلة «كَانَ صَعْبًا» comme إسناديّ فعليّ ; la convention du manuel tunisien 101808 range la phrase à ناسخ dans la جملة اسميّة (leçon 07 « المبتدأ أو اسم الناسخ » dans « الجملة الاسميّة المركّبة », خلاصة ص 60 : la phrase à فعل مقاربة/شروع est اسميّة, ces verbes étant « من النواسخ الفعليّة »). La clé « مركّب إسناديّ اسميّ » et le cours sont cohérents avec la fiche : aucun constat."
+  ],
+  "cours": {
+    "exactitude": "ok — règles, tableaux, exemples et « vérifie » re-dérivés sans erreur de fond ; un décompte faux dans l'ancre de la section ⚡ (voir constat)",
+    "teste_donc_enseigne": "ok — tout ce que testent les 35 questions est enseigné (forme du فاعل, موصول اسميّ/حرفيّ, صلة فعليّة/اسميّة, عائد, لا محلّ لها, «مَا» نافية/مصدريّة/موصولة, méthode)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme à la خلاصة ص 20 (درس 03) transcrite dans la fiche"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ⚡ المركّبُ الموصوليُّ فاعلًا: لماذا تصيرُ الجملةُ مركّبةً؟",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "L'ancre affirme que les deux فاعل comptent trois mots et que « الطولُ واحدٌ » ; or «الّذينَ قَصَدُوا هذا الفندقَ» compte quatre mots (الّذينَ / قَصَدُوا / هذا / الفندقَ) contre trois pour «نُزَلَاءُ الفندقِ الجُدُدُ». Le raisonnement (le critère n'est pas la longueur) reste juste, mais le constat chiffré est faux. P1 et non P0 : ce n'est ni la règle ni un exemple résolu.",
+      "preuve": "Décompte : نُزَلَاءُ (1) الفندقِ (2) الجُدُدُ (3) ; الّذينَ (1) قَصَدُوا (2) هذا (3) الفندقَ (4).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "الفاعلُ في كلتيهما كتلةٌ من ثلاثِ كلماتٍ، لا كلمةٌ واحدةٌ.",
+          "apres": "الفاعلُ في كلتيهما كتلةٌ من كلماتٍ عدّةٍ، لا كلمةٌ واحدةٌ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "فما الذي فرّقَ بينهما، ما دامَ الطولُ واحدًا؟",
+          "apres": "فما الذي فرّقَ بينهما، والطولُ متقاربٌ؟"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« «مَا» ثلاثُ وجوهٍ » : faute d'accord du nombre. «وجه» est masculin ; de 3 à 10 le nombre prend le genre opposé au singulier du معدود : « ثلاثةُ وجوهٍ ».",
+      "preuve": "مفرد المعدود «وَجْه» مذكّر ⟵ العدد 3 مؤنّث : ثلاثةُ وجوهٍ (cf. ثلاثةُ رجالٍ).",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "**«مَا» ثلاثُ وجوهٍ**",
+        "apres": "**«مَا» ثلاثةُ وجوهٍ**"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« ما وظيفة «مَا» الأولى؟ » alors que la phrase ne contient qu'un seul «مَا» : l'adjectif «الأولى» suggère un second «مَا» inexistant et fait chercher l'élève.",
+      "preuve": "Phrase : «مَا غَابَ عن الطاهرِ الحدّادِ أنَّ بيئتَهُ لم تتهيّأْ بعدُ» — une seule occurrence de «مَا».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "ما وظيفة «مَا» الأولى؟",
+        "apres": "ما وظيفة «مَا»؟"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« الفعل «أصَابَ» يطلب من فعل الإصابة » ne se lit pas (on comprend « on demande : مَن فعل الإصابة ؟ »).",
+      "preuve": "Lecture native : la proposition n'a pas de complément cohérent après «يطلب من».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الفعل «أصَابَ» يطلب من فعل الإصابة، والذين",
+        "apres": "نسأل عن الفعل «أصَابَ»: مَن أصاب؟ والذين"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 35 clés vérifiées sans erreur (un désaccord levé par la convention du manuel sur les نواسخ), cours fidèle à la خلاصة ص 20 ; deux P1 de surface (décompte faux dans une ancre, accord du nombre dans le résumé)."
+}

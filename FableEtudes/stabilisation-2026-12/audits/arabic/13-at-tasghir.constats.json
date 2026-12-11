@@ -1,0 +1,40 @@
+{
+  "matiere": "arabic",
+  "chapitre": "13-at-tasghir",
+  "questions_auditees": 42,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — toutes les formes re-dérivées : جُبَيْل، نُهَيْر، وُلَيْد، شُجَيْرَة، بُطَيْن، تُمَيْرة، قُلَيْم، جُنَيْنَة، كُوَيْكِب، دُرَيْهِم، مُفَيْتِيح، عُصَيْفِير، قُنَيْدِيل، سُرَيْوِيل، سُوَيْعة (س و ع)، عُوَيْمِل، خُوَيْتِم، شُوَيْعِر، كُتَيِّب، كُرَيَّة، حُمَيْراء، أُبَيّ، أُخَيّ، أُخَيّة، دُبَيْب، دُوَيْبّة ; retours كُلَيْب←كَلْب، سُمَيْكة←سَمَكة، دُفَيْتِر←دَفْتَر، كُتَيِّب←كِتاب، قُطَيْط←قِطّ، هُرَيْرة←هِرّة، حُسَيْن←حَسَن ; six معاني conformes à la خلاصة. Aucun exemple, piège ni « vérifie » faux.",
+    "teste_donc_enseigne": "ok — les trois طرائق, la formation, les trois أوزان, علامتا التأنيث hors compte, الألف الزّائدة/المنقلبة, حرف اللّين الثّالث, الثنائي, المضعّف, le retour au أصل, les أعلام (فُعَيْل / فَعِيل) et les six معاني sont tous enseignés ; حُدَيِّقة (explication 04-defi#6) relève de la règle كُتَيِّب enseignée.",
+    "clarte_pour_l_age": "ok — patron en sept temps, tableaux par section, exemples du manuel ; adapté à la 9ème.",
+    "fidelite_fiche": "ok — définition, formation, trois أوزان et six معاني identiques à la خلاصة p.166-167 ; les trois طرائق (معجمي/تركيبي/اشتقاقي) du مدخل p.164 sont reprises."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-examens-2025-2026-tasghir-qubayl-fann-shair.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication décrit l'erreur attendue comme « une seule نون مشدّدة après la ياء », alors que l'erreur déclarée (expectedMistakes) et l'analogie donnée (« دُبَيّ ») sont « فُنَيٌّ », c'est-à-dire une ياء مشدّدة sans seconde نون. La description ne correspond pas à la forme qu'elle corrige.",
+      "preuve": "expectedMistakes[0].text = « فُنَيٌّ » ; analogie « دُبّ → دُبَيّ » : dans les deux cas la seconde lettre du redoublement disparaît et la ياء porte la شدّة ; aucune نون مشدّدة n'apparaît.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ومن كتبَ بعدَ الياءِ نونًا واحدةً مشدَّدةً عدَّ المشدَّدَ حرفًا واحدًا كمن يصغّرُ «دُبّ» على «دُبَيّ»",
+        "apres": "ومن كتبَ «فُنَيٌّ» عدَّ المشدَّدَ حرفًا واحدًا كمن يصغّرُ «دُبّ» على «دُبَيّ»"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« و«كُتَيْب» بياءٍ واحدةٍ يُهملُ الحرفَ الرابعَ من الأصلِ » : la lettre perdue dans « كُتَيْب » est l'ألف, troisième lettre de « كِتاب » (ك ت ا ب), non la quatrième ; le diagnostic est juste sur le fond (un رباعي traité en ثلاثي) mais la désignation de la lettre est imprécise.",
+      "preuve": "كِتاب = ك(1) ت(2) ا(3) ب(4) ; كُتَيْب = ك ت + ياء التّصغير + ب : la باء (4ᵉ) est conservée, l'ألف (3ᵉ) a disparu au lieu de devenir ياء مدغمة.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "و«كُتَيْب» بياءٍ واحدةٍ يُهملُ الحرفَ الرابعَ من الأصلِ.",
+        "apres": "و«كُتَيْب» بياءٍ واحدةٍ يُسقطُ الألفَ فيعاملُ الرباعيَّ معاملةَ الثلاثيِّ."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 42/42 clés confirmées à l'aveugle (dont les deux short_answer فُنَيْنٌ et شُوَيْعِرٌ), cours et résumé exacts et fidèles à la خلاصة ; deux imprécisions d'explication sans effet sur la clé (P2)."
+}

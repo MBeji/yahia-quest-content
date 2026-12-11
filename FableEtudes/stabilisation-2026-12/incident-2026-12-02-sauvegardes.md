@@ -29,14 +29,16 @@
 
 ## Chronologie (UTC)
 
-| Quand            | Quoi                                                                                              |
-| ---------------- | ------------------------------------------------------------------------------------------------- |
-| 2026-12-02 ~12:05 | Constat par l'axe R1 ; P0 signalé à l'orchestratrice                                             |
-| 2026-12-02 12:12 | privé#972 mergée : la sauvegarde quotidienne passe au dépôt privé                                 |
-| 2026-12-02 12:16 | Première sauvegarde privée, restaurée dans un Postgres jetable : invariants verts                  |
-| 2026-12-02 ~12:15 | L'orchestratrice télécharge les 22 artefacts (pont de restauration) ; leur suppression est refusée par le garde-fou de permissions et portée au propriétaire |
-| 2026-12-02 19:55 | #1393 mergée : plus aucun dump en clair publié par le dépôt public ; garde `harness:check`        |
-| 2026-12-05 20:30 | 17 dumps publics encore téléchargeables (les autres ont expiré) ; expiration du dernier au plus tard le 2026-12-15 |
+| Quand               | Quoi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 2026-12-02 ~12:05   | Constat par l'axe R1 ; P0 signalé à l'orchestratrice                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| 2026-12-02 12:12    | privé#972 mergée : la sauvegarde quotidienne passe au dépôt privé                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| 2026-12-02 12:16    | Première sauvegarde privée, restaurée dans un Postgres jetable : invariants verts                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| 2026-12-02 ~12:15   | L'orchestratrice télécharge les 22 artefacts (pont de restauration) ; leur suppression est refusée par le garde-fou de permissions et portée au propriétaire                                                                                                                                                                                                                                                                                                                                                                                     |
+| 2026-12-02 19:55    | #1393 mergée : plus aucun dump en clair publié par le dépôt public ; garde `harness:check`                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| 2026-12-05 20:30    | 17 dumps publics encore téléchargeables (les autres ont expiré) ; expiration du dernier au plus tard le 2026-12-15                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| 2026-12-10 10:48    | Sur l'ordre du propriétaire (« ok supprime les dumps en clair »), l'orchestratrice supprime les 8 artefacts en clair encore téléchargeables (`db-prod-20261126` à `db-prod-20261201`, deux `prod-pre-migration-20261129-*` ; les 9 autres avaient expiré). Constat : chaque identifiant répond 404 ; restent trois `prod-pre-migration-*` (05/12, 06/12), vérifiés chiffrés (PGP symétrique AES-256, pas d'en-tête PGDMP, aucun `COPY auth.users` lisible). **Plus aucun dump en clair de la prod n'est téléchargeable depuis le dépôt public.** |
+| 2026-12-10 10:50:44 | Sur l'accord du propriétaire, révocation de toutes les sessions de production (une instruction : suppression des lignes de `auth.sessions`, les jetons de rafraîchissement suivent par cascade) : 111 sessions de 89 comptes, dont 101 ouvertes avant le 2026-12-02 20:00. Constaté après : 0 session, 0 jeton de rafraîchissement (374 avant), 117 comptes et 117 profils intacts, `/api/health` 200 (`database: ok`, `auth: ok`). Les jetons d'accès émis s'éteignent en une heure au plus.                                                    |
 
 ⚠️ Le titre et le message de commit de #1393 (dépôt public) disent que des dumps étaient publiés
 en artefacts : l'exposition est donc aussi **signalée** publiquement tant que les artefacts
@@ -44,12 +46,15 @@ existent.
 
 ## Décisions qui appartiennent au propriétaire
 
-1. **Supprimer maintenant les 17 artefacts restants** (noms commençant par `db-prod-` et
-   `prod-pre-migration-`, dépôt public) : la restauration est couverte par la sauvegarde privée.
-2. **Révoquer toutes les sessions** (`auth.sessions`, `auth.refresh_tokens`) : chacun se
+1. ✅ **Faite le 2026-12-10** (chronologie). ~~**Supprimer maintenant les 17 artefacts restants** (noms commençant par `db-prod-` et
+   `prod-pre-migration-`, dépôt public) : la restauration est couverte par la sauvegarde privée.~~
+2. ✅ **Faite le 2026-12-10** (chronologie). **Révoquer toutes les sessions** (`auth.sessions`, `auth.refresh_tokens`) : chacun se
    reconnecte une fois, les jetons éventuellement récupérés deviennent inutiles.
 3. **INPDP et information des utilisateurs** : données d'élèves mineurs, e-mails, hachés ; aucune
    preuve d'exploitation, aucune preuve d'absence. Le dossier INPDP du projet est
    `docs/inventaire-traitements-inpdp.md` (moteur).
+   Restent au propriétaire : la politique de mots de passe (les hachés ont été exposés) et la
+   déclaration INPDP (points 3 et 4).
+
 4. Facultatif : activer la protection contre les mots de passe compromis (Supabase Auth),
    désactivée aujourd'hui.
