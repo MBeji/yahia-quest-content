@@ -104,7 +104,7 @@ Bilan fonctionnel condensé au 31/12/2013 (Valeurs en dinars)
 
 | Emplois | Montant | Ressources | Montant |
 |---|---|---|---|
-| Emplois stables | 1 250 000 | Ressources stables (1) | 1 500 000 |
+| Emplois stables | 1 250 000 | Ressources sables [sic] (1) | 1 500 000 |
 | Actifs courants (hors trésorerie) | 1 242 500 | Passifs courants (hors trésorerie) | 917 500 |
 | Trésorerie de l'actif | 7 500 | Trésorerie du passif | 82 500 |
 | (total) | 2 500 000 | (total) | 2 500 000 |
