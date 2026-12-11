@@ -43,7 +43,7 @@ _All I ask is **your patience**._
 _All she wanted was **to be left alone**._
 _All he did was **complain**._
 
-> ⚠️ Trap: "All I did was complain" does NOT need _to_ before the verb — the base form (bare infinitive) follows _was_ directly when the focused element is a verb action: _All he did was **argue**_, not ~~to argue~~.
+> ⚠️ Trap: after "All/What + subject + did + was", the focused verb normally takes the **bare infinitive**: _All he did was **argue**_. The to-infinitive (_All he did was to argue_) is also grammatical, but heavier and less common — and never use _-ing_ or a past form here (~~was arguing~~ in this sense, ~~was argued~~).
 
 ## 🧭 Reverse Wh-cleft (end-focus)
 
@@ -56,12 +56,10 @@ This works for **contrast or dramatic announcement** — you state the topic fir
 
 ## 🧱 Agreement in It-clefts
 
-The verb **be** in the cleft agrees with the **focused element**, not with "it":
+In an It-cleft, **be stays singular** (_It is / It was_ — it agrees with "it"); it is the **verb of the relative clause** that agrees with the **focused element**:
 
-_It is **your words** that wound me._ (plural subject after that → wound)
-_It was **the judges** who decided._ (plural focused element)
-
-But in practice, native speakers often use _It is/was_ regardless: _It is the judges that decides_ is common in speech (though prescriptively incorrect).
+_It is **your words** that wound me._ (words = plural → wound, but still _It is_)
+_It is **the students** who decide the pace._ (not ~~who decides~~, and never ~~It are~~)
 
 ## ✨ Register note
 

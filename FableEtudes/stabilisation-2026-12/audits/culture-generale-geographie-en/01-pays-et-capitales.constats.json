@@ -1,0 +1,60 @@
+{
+  "matiere": "culture-generale-geographie-en",
+  "chapitre": "01-pays-et-capitales",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (superficies Asie 44,5 M km², Antarctique ~14 M, Sahara ~9,4 M, Russie ~17 M, Vatican 0,44 km², Everest 8 849 m, Nil ~6 650 km, Canberra 1913, Brasília 1960, Ankara 1923, Inde 2023 vérifiés)",
+    "teste_donc_enseigne": "lacune : les six questions du défi (Berne, Pretoria, Astana, mer Caspienne, Lesotho, Gibraltar) et quelques capitales de base (Paris, Tokyo, Madrid, Égypte en Afrique) ne sont pas dans le cours",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les notions des six questions de 04-defi.json (capitale de la Suisse, capitale exécutive de l'Afrique du Sud, capitale du Kazakhstan, plus grand lac = mer Caspienne, Lesotho enclavé dans l'Afrique du Sud, détroit de Gibraltar) ne figurent nulle part dans cours.md ni resume.md.",
+      "preuve": "Lecture intégrale de cours.md : aucune occurrence de Bern, Pretoria, Astana, Caspian, Lesotho, Gibraltar.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **United States** → **Washington, D.C.**, not New York.",
+          "apres": "- **United States** → **Washington, D.C.**, not New York.\n- **Switzerland** → **Bern** (the \"federal city\"), not Zurich or Geneva.\n- **South Africa** → three capitals: **Pretoria** (executive, seat of government), Cape Town (legislative) and Bloemfontein (judicial); not Johannesburg.\n- **Kazakhstan** → **Astana**, which replaced Almaty in 1997."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- Largest hot desert: the **Sahara**, in North Africa.",
+          "apres": "- Largest hot desert: the **Sahara**, in North Africa.\n- Largest lake: the **Caspian Sea**, a lake despite its name.\n- **Lesotho** is a country entirely surrounded by South Africa.\n- The **Strait of Gibraltar** separates Europe (Spain) from Africa (Morocco) and links the Atlantic to the Mediterranean."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« traditionally » laisse ouverte la convention : 7 est le modèle courant dans l'anglophonie (et celui du cours), mais 6 (Amérique unique, modèle latin) ou 5 (anneaux olympiques) sont aussi « traditionnels » ailleurs. La clé reste défendable grâce au cours ; préciser le modèle lève tout doute.",
+      "preuve": "Modèles des continents : 7 (anglophone), 6 (Amérique unique), 5 (continents habités / olympique).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "How many continents does the Earth traditionally have?",
+        "apres": "In the model most commonly taught in English-speaking countries, how many continents does the Earth have?"
+      }
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« nearly twice as small as Russia » : tournure peu idiomatique et approximative (17,1 / 9,98 ≈ 1,7).",
+      "preuve": "17,1 M km² / 9,98 M km² = 1,71.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "it is vast but still nearly twice as small as Russia.",
+        "apres": "it is vast but Russia is still about 1.7 times larger."
+      }
+    }
+  ],
+  "verdict": "Clés et faits tous justes ; le niveau défi teste six notions que le cours n'enseigne pas."
+}

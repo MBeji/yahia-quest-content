@@ -1,0 +1,94 @@
+{
+  "matiere": "anglais-b1",
+  "chapitre": "05-relative-clauses",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — pronoun table, whose/who's, where = in which, object-pronoun omission and its quick test all re-checked; only the closing callout is false about the subject structure (see constat)",
+    "teste_donc_enseigne": "ok — 'when' (03-boss#2) is taught only by one table row and the résumé, but it is taught",
+    "clarte_pour_l_age": "ok (B1); the section '🌍 Defining vs the rest' announces a contrast it never makes (no non-defining clause is taught) — harmless",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "The explanation ends with a stray repeated word: '… and \"where\" marks a place, not possession \"where\".'",
+      "preuve": "Read aloud: the final quoted \"where\" has no syntactic role in the sentence.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "and \"where\" marks a place, not possession \"where\".",
+        "apres": "and \"where\" marks a place, not possession."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Form clue: the three distractors print their pronoun in parentheses — '(that)', '(who)', '(which)', the very convention the course uses for 'may be dropped' — and only the key 'The train that leaves at noon…' has none. The item asking which pronoun can NOT be left out is solved by spotting the missing brackets.",
+      "preuve": "Options a, b, d contain '(that)', '(who)', '(which)'; option c is the only one without brackets and is the key.",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "The song (that) she sang was beautiful.",
+          "apres": "The song that she sang was beautiful."
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "The people (who) we invited didn't come.",
+          "apres": "The people who we invited didn't come."
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "The letter (which) I wrote got lost.",
+          "apres": "The letter which I wrote got lost."
+        },
+        {
+          "champ": "explanation",
+          "avant": "In \"The song (that) she sang was beautiful\", \"The people (who) we invited didn't come\" and \"The letter (which) I wrote got lost\"",
+          "apres": "In \"The song that she sang was beautiful\", \"The people who we invited didn't come\" and \"The letter which I wrote got lost\""
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "De facto duplicate of quiz.json#5: same stem 'Which sentence is correct?', same four pronouns (what / who / where / that) in the same frame 'The [thing] ___ I [verb] was/is …', same key 'that'; only the noun changes (book → song). Tagged d3 here though it is the d2 quiz item.",
+      "preuve": "quiz.json#5: 'The book what/who/where/that I bought is interesting' (key that); 01-pratique#6: 'The song what/that/who/where I heard was beautiful' (key that).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Which sentence is correct?",
+        "apres": "Which sentence is correct? (Choose the one with the right pronoun for a person.)"
+      }
+    },
+    {
+      "lieu": "cours.md § 🌍 Defining vs the rest",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "The closing callout says relative clauses are 'the last competence of your intermediate journey' and announces the B1 Donjon, but the subject continues with 06-used-to-would, 07-phrasal-verbs and 08-reading.",
+      "preuve": "ls content/anglais-b1 → 01…08; this chapter is 05.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🏆 Final B1 gate cleared! Relative clauses are the last competence of your intermediate journey — with them you can link ideas like a fluent speaker. You've conquered the present perfect, the past, conditionals, modals and now relative clauses. Your reward awaits: the **B1 Donjon**, where every B1 skill is tested at once in a single varied gauntlet. Step in, hero.",
+        "apres": "> 🏆 Gate cleared! With relative clauses you can link ideas like a fluent speaker. Next on your B1 journey: **used to** and **would** for past habits."
+      }
+    },
+    {
+      "lieu": "exercices/02-revision.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explanations refer to correct options by unreadable fragments: '\"stayed was cheap\", \"borrowed lives in Tunis\"' (here), '\"actor who won\"' (01-pratique#5), '\"called you\" … \"lives upstairs\"' (03-boss#1), '\"engineer designed\"' (03-boss#4). In 05-drill#5 the summary 'that for a person and a thing, which as the subject of a thing, and that as the object of a thing' counts 'that for a thing' twice. Correct but clumsy.",
+      "preuve": "Read aloud: the fragments do not identify the sentences they stand for.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"stayed was cheap\", \"borrowed lives in Tunis\" and",
+        "apres": "\"The hotel where we stayed was cheap\", \"The friend whose car we borrowed lives in Tunis\" and"
+      }
+    }
+  ],
+  "verdict": "Keys all confirmed (35/35) and the course is sound; one P1 typo in an explanation, a bracket form clue in 04-defi#2 and a few P2 wording points."
+}

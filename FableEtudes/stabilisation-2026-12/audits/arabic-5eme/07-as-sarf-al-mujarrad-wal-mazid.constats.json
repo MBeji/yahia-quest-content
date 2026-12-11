@@ -1,0 +1,80 @@
+{
+  "matiere": "arabic-5eme",
+  "chapitre": "07-as-sarf-al-mujarrad-wal-mazid",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P1 — la 1ʳᵉ section et resume.md donnent « فَعَلَ » comme LE وزن du مجرّد (« وزنُه فَعَلَ ») alors que 05-entrainement#2 et 01-pratique#6 testent « شَرِبَ ← فَعِلَ » ; le reste (أوزان, تضعيف, زوائد) re-dérivé juste",
+    "teste_donc_enseigne": "non — le رباعي (تدحرجَ ← تفعللَ, اطمأنَّ ← افعَلَلَّ) et le إبدال de la تاء du افتعال (ازدحمَ) sont testés sans être enseignés",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — fiche 5eme-base (درس 3, أوزان فَعَلَ/فَعُلَ/فَعِلَ et أفعل…استفعل) ; le رباعي et le إبدال n'y figurent pas"
+  },
+  "constats": [
+    {
+      "lieu": "resume.md",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "« الفعل الثلاثيّ المجرّد : … وزنُه فَعَلَ » (résumé), « وزنُه على الميزان: فَعَلَ » (cours § 🏰) et l'explication de quiz#1 (« ووزنُه فَعَلَ ») présentent فَعَلَ comme le seul وزن du مجرّد ; or le مجرّد a trois أوزان (فَعَلَ، فَعِلَ، فَعُلَ — fiche, manuel ص 11) et 01-pratique#6 / 05-entrainement#2 testent « شَرِبَ ← فَعِلَ ». Doute P0/P1 : le cours corrige plus bas (« عَلِمَ ← فَعِلَ. كَرُمَ ← فَعُلَ »), mais le résumé seul enseigne une règle fausse.",
+      "preuve": "شَرِبَ : ش (فاء, فتحة) ر (عين, كسرة) ب (لام, فتحة) → فَعِلَ ≠ فَعَلَ ; كَرُمَ → فَعُلَ.",
+      "correction": [
+        {
+          "champ": "resume.md",
+          "avant": "وزنُه **فَعَلَ**، مثل كَتَبَ ونَصَرَ.",
+          "apres": "وزنُه **فَعَلَ** أو **فَعِلَ** أو **فَعُلَ** بحسب حركة العين، مثل كَتَبَ (فَعَلَ) وشَرِبَ (فَعِلَ) وكَرُمَ (فَعُلَ)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "وزنُه على الميزان: **فَعَلَ** (الكافُ تقابلُ الفاء، والتاءُ العين، والباءُ اللام).",
+          "apres": "وزنُ «كَتَبَ» على الميزان: **فَعَلَ** (الكافُ تقابلُ الفاء، والتاءُ العين، والباءُ اللام)، وقد تكونُ عينُ المجرّد مكسورةً أو مضمومةً: شَرِبَ ← فَعِلَ، كَرُمَ ← فَعُلَ."
+        },
+        {
+          "champ": "explanation (quiz.json#1)",
+          "avant": "ووزنُه فَعَلَ، مثل «كَتَبَ».",
+          "apres": "ووزنُه فَعَلَ أو فَعِلَ أو فَعُلَ، مثل «كَتَبَ» و«شَرِبَ» و«كَرُمَ»."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#6, exercices/04-defi.json#1, exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le رباعي (« تدحرجَ » ← تفعللَ ; « اطمأنَّ » ← افعَلَلَّ) et le إبدال de la تاء du افتعال (« ازدحمَ ») sont testés ; le cours ne traite que du ثلاثي et n'évoque pas le إبدال. Clés justes mais non apprenables ; la fiche ne liste pas ces notions (risque hors programme : soit ajouter la note ci-dessous, soit remplacer les trois items par des verbes ثلاثيّة).",
+      "preuve": "تدحرجَ : دحرج (فعلل) + ت → تفعللَ ✓ ; اطمأنَّ : طمأن (فعلل) + همزة وصل + تضعيف اللام الثانية → افعَلَلَّ ✓ ; ازدحمَ : زحم → ازتحمَ → ازدحمَ (افتعَلَ) ✓. cours.md : aucune occurrence de « رباعي » ni « إبدال ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **بزيادة ثلاثة أحرف**: استقبلَ ← استفعَل.",
+        "apres": "- **بزيادة ثلاثة أحرف**: استقبلَ ← استفعَل.\n\n> 💡 بعضُ الأفعال أصلُها **أربعةُ** أحرف (رباعيّ)، مثل «دحرجَ» ← فعللَ؛ فإذا زِيدَ عليه زِدنا في الميزان أيضًا: «تدحرجَ» ← تفعللَ، «اطمأنَّ» ← افعَلَلَّ. وفي وزن «افتعَلَ» تُقلبُ التاءُ دالًا بعد الزاي: «زحم» ← «ازتحمَ» ← «ازدحمَ»، ويبقى الوزنُ «افتعَلَ»."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#5, exercices/04-defi.json#2, exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé énonce elle-même le critère demandé : « قدَّمَ وعلَّمَ (كلاهما على فعَّلَ) », « استخرجَ (كلاهما على استفعَلَ) », « استعلمَ (… على وزن استفعَلَ) » — trouvable sans peser les verbes.",
+      "preuve": "L'énoncé demande quel verbe partage / prend tel وزن ; seule la clé porte la mention du وزن.",
+      "correction": [
+        {
+          "champ": "options.d.text (02-boss#5)",
+          "avant": "قدَّمَ وعلَّمَ (كلاهما على فعَّلَ)",
+          "apres": "قدَّمَ وعلَّمَ"
+        },
+        {
+          "champ": "options.d.text (04-defi#2)",
+          "avant": "استخرجَ (كلاهما على استفعَلَ)",
+          "apres": "استخرجَ"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/02-boss.json#1, #4, #6, 03-revision.json#5, #6, 04-defi.json#1, #3, #4, #5, 05-entrainement.json#5, #6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de longueur systémique : la clé est la seule option développée (parenthèse, zawā'id détaillées, origine) dans 14 items sur 35 (≈ 40 %).",
+      "preuve": "Comptage strict : clé strictement la plus longue dans 14/35 items."
+    }
+  ],
+  "verdict": "Clés toutes justes ; à corriger : le résumé fait de فَعَلَ l'unique وزن du مجرّد (contredit par شَرِبَ ← فَعِلَ testé), et le رباعي / le إبدال testés sans être enseignés ; indice de forme marqué."
+}

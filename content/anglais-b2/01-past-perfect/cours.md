@@ -61,9 +61,9 @@ Earlier action (past perfect)  →  Later action (past simple)  →  NOW
 - _She left **before** he arrived._ (clear order — past simple acceptable)
 - _She **had** already left **before** he arrived._ (more emphatic — past perfect preferred)
 
-**Without a time marker — past perfect is NECESSARY:**
+**Without a time marker — past perfect is the clearest choice when the order could be misread:**
 
-- _He was tired because he **had worked** all night._ (not: _had work_, not: _worked_ — "worked" would suggest two simultaneous events)
+- _He was tired because he **had worked** all night._ (not: _had work_; _worked_ is possible, but _had worked_ makes it clear the work came first)
 
 ---
 

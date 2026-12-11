@@ -1,0 +1,67 @@
+{
+  "matiere": "culture-generale-dungeon-en",
+  "chapitre": "01-donjon-multi-themes",
+  "questions_auditees": 17,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (le cours ne pose qu'un fait : Sydney n'est pas la capitale de l'Australie, juste)",
+    "teste_donc_enseigne": "par conception : chapitre donjon transversal, le cours présente les règles du jeu et non les faits ; seul le piège Sydney/Canberra est enseigné. Les faits testés relèvent des matières sœurs (histoire, géographie, politique, économie). Pas de constat ouvert, à arbitrer au niveau de la doctrine donjon.",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/01-donjon-boss.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que 300 000 km/h serait « des centaines de milliers de fois trop lent » ; le facteur réel entre km/s et km/h est 3 600.",
+      "preuve": "300 000 km/s = 300 000 × 3 600 km/h = 1,08 × 10^9 km/h. Rapport (300 000 km/s) / (300 000 km/h) = 3 600 s/h → 3 600 fois, soit « des milliers de fois », pas « des centaines de milliers ». Vérifié par python : 300000*3600/300000 = 3600.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The trap \"km/h\" uses the wrong unit: 300,000 km/h would be hundreds of thousands of times too slow.",
+        "apres": "The trap \"km/h\" uses the wrong unit: 300,000 km/h would be 3,600 times too slow (an hour has 3,600 seconds)."
+      },
+      "arbitrage": "confirmé au calcul : 300 000 km/s ÷ 300 000 km/h = 3 600",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-donjon-elite.json#1",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est la seule option portant une parenthèse explicative « (Great Charter) » et la plus longue : indice de forme.",
+      "preuve": "Options : « The Magna Carta (Great Charter) » vs trois intitulés nus.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "The Magna Carta (Great Charter)",
+        "apres": "The Magna Carta"
+      }
+    },
+    {
+      "lieu": "exercices/01-donjon-boss.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Typographie française dans une matière anglaise : « 2 % » (espace avant %), idem « ≥ 80 % » dans cours.md et resume.md. L'usage anglais est « 2% ».",
+      "preuve": "Lecture directe.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "around 2 % per year",
+        "apres": "around 2% per year"
+      }
+    },
+    {
+      "lieu": "exercices/02-donjon-elite.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Ajouté par la session à la lecture croisée de L082 (version arabe du même chapitre) : l'explication dit la Charte « ratified by the 51 founding states » au 24 octobre 1945 ; elle est entrée en vigueur après ratification par les cinq membres permanents et la majorité des autres signataires (art. 110). Clé 1945 juste.",
+      "preuve": "Charte des Nations unies, art. 110 ; même constat, même preuve que culture-generale-dungeon-ar.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "after its Charter was ratified by the 51 founding states",
+        "apres": "after its Charter was ratified by the five permanent members and a majority of the other signatory states"
+      },
+      "suite": "corrigé"
+    }
+  ],
+  "verdict": "Clés toutes justes ; une explication avec une erreur d'ordre de grandeur (facteur 3 600 annoncé comme « centaines de milliers ») à corriger."
+}

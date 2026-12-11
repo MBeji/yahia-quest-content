@@ -1,0 +1,185 @@
+{
+  "matiere": "anglais-b2",
+  "chapitre": "03-reported-speech",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — backshift, must exception, time words, say/tell, questions, conditionals, commands, still-true exception all re-checked; markdown italics broken (forme)",
+    "teste_donc_enseigne": "gap: present perfect continuous and past continuous backshift (03-boss#3, 05-drill#6) not in the table — P1; 'last night → the previous night' (03-boss#4) only by analogy with 'last week'",
+    "clarte_pour_l_age": "ok (B2)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-drill.json#6",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Three defensible answers. In reported speech a past continuous normally stays unchanged, and a past simple inside a 'when' time clause usually stays too (Swan, Practical English Usage; Murphy). 'He told me he was waiting for the bus when he saw the accident' (a) and 'he had been waiting for the bus when he saw the accident' (d) are both natural and correct; the key 'had been waiting … when he had seen' (b) is grammatical but the least natural of the three. Moreover, the course's backshift table has no past-continuous row, so 'past continuous → past perfect continuous' is never taught.",
+      "preuve": "Re-solved twice: (1) backshift of 'was waiting' is optional → 'was waiting' or 'had been waiting'; (2) 'saw' in a when-clause describing a moment inside the waiting → 'saw' (preferred) or 'had seen'. Combinations a, b, d are all acceptable; only c ('was waiting / had seen' — the seeing placed before the waiting) is odd.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Direct: \"I was waiting for the bus when I saw the accident.\" → He told me he ___ for the bus when he ___ the accident.",
+          "apres": "Direct: \"I saw the accident from the bus stop.\" → He told me he ___ the accident from the bus stop."
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "was waiting / saw",
+          "apres": "was seeing"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "had been waiting / had seen",
+          "apres": "had seen"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "was waiting / had seen",
+          "apres": "has seen"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "had been waiting / saw",
+          "apres": "sees"
+        },
+        {
+          "champ": "explanation",
+          "avant": "In backshift, both verbs move one tense back: past continuous 'was waiting' → past perfect continuous 'had been waiting', and past simple 'saw' → past perfect 'had seen'. So: he had been waiting for the bus when he had seen the accident. The other options each leave a verb un-backshifted: 'was waiting / saw' shifts neither; 'was waiting / had seen' keeps the first in the present-tense-area; 'had been waiting / saw' leaves 'saw' un-backshifted.",
+          "apres": "Backshift moves the past simple 'saw' one step back to the past perfect: he told me he had seen the accident from the bus stop. 'has seen' (present perfect) and 'sees' (present simple) are not past forms at all, and 'was seeing' uses the continuous with 'see', a verb of perception normally used in simple forms."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-revision.json#4",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "In 02-revision#4, 03-boss#2 and 05-drill#4 the distractor 'to not + verb' (split infinitive) is called an error ('incorrectly splits the infinitive', 'an error in standard reported command structure'). 'She asked them to not make any noise' is grammatical English, accepted by current reference grammars (Cambridge, Merriam-Webster); 'not to' is the more frequent and more formal order, not the only correct one. So each item has two correct options, and the explanations teach a false prohibition. Doubt P1/P2 (prescriptive tradition), hence P1.",
+      "preuve": "The split infinitive is a usage preference, not a grammatical rule; 'to not' + base verb is attested and accepted. The course itself (§ 7) only teaches 'not to', it never forbids 'to not'.",
+      "correction": [
+        {
+          "lieu": "exercices/02-revision.json#4",
+          "champ": "options.b.text",
+          "avant": "to not make any noise",
+          "apres": "to don't make any noise"
+        },
+        {
+          "lieu": "exercices/02-revision.json#4",
+          "champ": "explanation",
+          "avant": "\"to not make any noise\" incorrectly splits the infinitive by placing 'not' between 'to' and 'make'.",
+          "apres": "\"to don't make any noise\" keeps the auxiliary 'don't' of the imperative after 'to', which is impossible: the negative infinitive is 'not to' + base verb."
+        },
+        {
+          "lieu": "exercices/03-boss.json#2",
+          "champ": "options.a.text",
+          "avant": "to not open the window",
+          "apres": "to don't open the window"
+        },
+        {
+          "lieu": "exercices/03-boss.json#2",
+          "champ": "explanation",
+          "avant": "\"to not open the window\" splits the infinitive by placing 'not' between 'to' and 'open' — this is an error in standard reported command structure.",
+          "apres": "\"to don't open the window\" keeps the auxiliary 'don't' of the imperative after 'to', which is impossible: the negative infinitive is 'not to' + base verb."
+        },
+        {
+          "lieu": "exercices/05-drill.json#4",
+          "champ": "options.a.text",
+          "avant": "to not use their phones during the exam",
+          "apres": "to don't use their phones during the exam"
+        },
+        {
+          "lieu": "exercices/05-drill.json#4",
+          "champ": "explanation",
+          "avant": "\"to not use their phones during the exam\" splits the infinitive by inserting 'not' between 'to' and 'use' — this is incorrect for reported commands.",
+          "apres": "\"to don't use their phones during the exam\" keeps the auxiliary 'don't' of the imperative after 'to', which is impossible: the negative infinitive is 'not to' + base verb."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#1",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "A past simple often stays unchanged in reported speech when the time reference makes the order clear: 'She told her boss she finished the report the day before' (03-boss#1, option 'finished') and 'She asked him why he didn't call her' (03-boss#5, option 'why he didn't call her') are both acceptable English; the explanations call them 'not backshifted' as if wrong. Doubt P1/P2: the course only teaches the full backshift, so the keys are the expected answers, but the distractors are not wrong.",
+      "preuve": "Swan (Practical English Usage, indirect speech) and Murphy note that past simple can stay past simple in reported speech; here 'the day before' already fixes the order.",
+      "correction": [
+        {
+          "lieu": "exercices/03-boss.json#1",
+          "champ": "options.a.text",
+          "avant": "finished",
+          "apres": "finishes"
+        },
+        {
+          "lieu": "exercices/03-boss.json#1",
+          "champ": "explanation",
+          "avant": "\"finished\" keeps past simple without backshifting.",
+          "apres": "\"finishes\" is a present form and cannot report a finished action of the day before."
+        },
+        {
+          "lieu": "exercices/03-boss.json#5",
+          "champ": "options.c.text",
+          "avant": "why he didn't call her",
+          "apres": "why he doesn't call her"
+        },
+        {
+          "lieu": "exercices/03-boss.json#5",
+          "champ": "explanation",
+          "avant": "\"why he didn't call her\" has correct order but doesn't backshift — 'didn't call' should become 'hadn't called'.",
+          "apres": "\"why he doesn't call her\" has correct order but moves the verb forward to the present instead of back to the past perfect."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ 2. Tense Backshift",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "The backshift table has no row for the present perfect continuous (tested in 03-boss#3: 'have been waiting' → 'had been waiting') nor for the past continuous (05-drill#6). The pupil must guess the extrapolation.",
+      "preuve": "Table rows: present simple, present continuous, past simple, present perfect, will, can, must — nothing for 'have been + -ing' or 'was + -ing'.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| present perfect (_\"I have worked\"_)   | → past perfect (\\*she said she **had worked\\***)     |",
+        "apres": "| present perfect (_\"I have worked\"_)   | → past perfect (\\*she said she **had worked\\***)     |\n| present perfect continuous (_\"I have been working\"_) | → past perfect continuous (_she said she **had been working**_) |"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "The course (§ 8) says the original tense may be kept when the content is still true when reported; yet several items with no context call the unshifted option simply wrong: quiz#1 'She said she is tired', 01-pratique#1 'works', 02-revision#1 'if I like', 04-defi#2 'if I work hard, I will succeed' (general advice, still valid). Not a double answer at B2 (the default is backshift), but a stem cue ('Report it the following week' / 'Backshift the verb') would remove the doubt.",
+      "preuve": "Course § 8: 'If the reported information is still true at the time of reporting, you may keep the original tense'.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "She said, \"I am tired.\" What is the correct reported form?",
+        "apres": "She said, \"I am tired.\" What is the correct reported form, with backshift?"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explanations name options by meaningless fragments: '\"day\" applies all backshifts correctly' and '\"spoke\" applies no changes' (here), '\"that\" uses told that' (04-defi#6), '\"She told\" and \"They asked\"' (quiz#5), '\"finished my homework\", \"been all day\"' (02-revision#6). Correct but clumsy.",
+      "preuve": "Read aloud.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"day\" applies all backshifts correctly",
+        "apres": "\"Omar said he had spoken to the director there that day and that the director had told him he could start the new job that week\" applies all backshifts correctly"
+      }
+    },
+    {
+      "lieu": "cours.md § ⚡ 2. Tense Backshift",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Broken italics throughout the course: escaped asterisks render literally, e.g. '(\\*she said she **worked\\***)' in every row of the backshift table, '\\*She said, **\"I am tired.\"\\***' (§ 1), '\\*She **told me\\*** is right' (§ 4).",
+      "preuve": "'\\*' is an escaped literal asterisk; the intended italics are never opened.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "→ past simple (\\*she said she **worked\\***)",
+        "apres": "→ past simple (_she said she **worked**_)"
+      }
+    }
+  ],
+  "verdict": "No wrong key, but 05-drill#6 has three acceptable answers and several distractors (split infinitive, unshifted past simple) are correct English presented as errors; course table lacks the continuous rows."
+}

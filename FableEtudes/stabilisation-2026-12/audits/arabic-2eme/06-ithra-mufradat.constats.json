@@ -1,0 +1,111 @@
+{
+  "matiere": "arabic-2eme",
+  "chapitre": "06-ithra-mufradat",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (familles, couleurs, fruits, tableaux de ضدّ et de مرادف re-vérifiés)",
+    "teste_donc_enseigne": "deux trous : le groupe « الجسم » (يد، رأس، رجل) est testé et jamais enseigné ; la notion de « الكلمة الدخيلة », testée 4 fois, n'apparaît que dans resume.md, pas dans cours.md",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "notion conforme (مرادف / مضادّ, fiche 2eme-base/arabe.md) ; la fiche signale que le lexique choisi (famille, couleurs, fruits, corps) est celui de la 1re année et non des cinq مدارات de la 2e"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🍎 كَلِمَاتُ الْفَوَاكِهِ وَالْخُضَرِ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le groupe « الجسم » est la clé de 04-defi#3 (« يد » → الجسم) et de 05-entrainement#3 (intrus dans « يد، رأس، رجل »), et sert d'option dans 6 autres items ; le cours n'a aucune section ni aucun mot sur le corps (le resume non plus). chapter.json l'annonce pourtant dans sa description.",
+      "preuve": "grep « الجسم » dans cours.md et resume.md : 0 occurrence ; sections du cours : العائلة، الألوان، الفواكه، المضادّ، المترادف.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "التُّفَّاحَةُ وَالْمَوْزُ وَالْبُرْتُقَالَةُ كُلُّهَا تَنْتَمِي إِلَى مَجْمُوعَةِ **الْفَوَاكِهِ**.",
+        "apres": "التُّفَّاحَةُ وَالْمَوْزُ وَالْبُرْتُقَالَةُ كُلُّهَا تَنْتَمِي إِلَى مَجْمُوعَةِ **الْفَوَاكِهِ**.\n\nلِجِسْمِنَا أَعْضَاءٌ، وَلِكُلِّ عُضْوٍ **اسْمٌ**: **رَأْسٌ، يَدٌ، رِجْلٌ**.\n\n_مِثَالٌ: أَكْتُبُ بِيَدِي، وَأَمْشِي بِرِجْلَيَّ._\n\nكُلُّ هَذِهِ الْكَلِمَاتِ تَنْتَمِي إِلَى مَجْمُوعَةٍ وَاحِدَةٍ اسْمُهَا **الْجِسْمُ**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🌗 الْمُتَرَادِفُ الْبَسِيطُ (حِيلَةٌ سَرِيعَةٌ)",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La « كلمة دخيلة » (intrus) est le sujet de 02-boss#2, 03-revision#4, 04-defi#1, 05-entrainement#3, mais le terme n'est défini que dans resume.md — le résumé invente une notion absente du cours.",
+      "preuve": "grep « الدخيلة » : resume.md ligne 7 seulement ; cours.md 0 occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ حِيلَةٌ سَرِيعَةٌ: لِتَتَذَكَّرَ كَلِمَةً جَدِيدَةً، ضَعْهَا فِي **مَجْمُوعَتِهَا**. كَلِمَةُ «بُرْتُقَالَةٌ»؟ ← مَجْمُوعَةُ **الْفَوَاكِهِ**. كَلِمَةُ «أُخْتٌ»؟ ← مَجْمُوعَةُ **الْعَائِلَةِ**.",
+        "apres": "> 🗡️ حِيلَةٌ سَرِيعَةٌ: لِتَتَذَكَّرَ كَلِمَةً جَدِيدَةً، ضَعْهَا فِي **مَجْمُوعَتِهَا**. كَلِمَةُ «بُرْتُقَالَةٌ»؟ ← مَجْمُوعَةُ **الْفَوَاكِهِ**. كَلِمَةُ «أُخْتٌ»؟ ← مَجْمُوعَةُ **الْعَائِلَةِ**.\n\n> 🔎 **الْكَلِمَةُ الدَّخِيلَةُ** هِيَ الْكَلِمَةُ الَّتِي **لَا تَنْتَمِي** إِلَى مَجْمُوعَةِ الْكَلِمَاتِ الْأُخْرَى: فِي «مَوْزٌ، أُخْتٌ، تُفَّاحَةٌ» الْكَلِمَةُ الدَّخِيلَةُ هِيَ «أُخْتٌ»، لِأَنَّهَا مِنَ الْعَائِلَةِ وَالْبَاقِي فَوَاكِهُ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#2, #5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Les distracteurs portent leur propre réfutation (« سَعِيدٌ (هَذَا مُرَادِفٌ لَا ضِدٌّ) », « قَبِيحٌ (هَذَا ضِدٌّ لَا مُرَادِفٌ) ») : ils s'éliminent à la lecture et l'item de défi n'évalue plus rien.",
+      "preuve": "04-defi#2 : deux options sur quatre se déclarent fausses ; reste « كَبِيرٌ » (hors sujet) et la clé « حَزِينٌ ».",
+      "correction": [
+        {
+          "champ": "options.a.text (04-defi#2)",
+          "avant": "سَعِيدٌ (هَذَا مُرَادِفٌ لَا ضِدٌّ)",
+          "apres": "سَعِيدٌ"
+        },
+        {
+          "champ": "options.b.text (04-defi#2)",
+          "avant": "مَسْرُورٌ (هَذَا مُرَادِفٌ لَا ضِدٌّ)",
+          "apres": "مَسْرُورٌ"
+        },
+        {
+          "champ": "options.a.text (04-defi#5)",
+          "avant": "قَبِيحٌ (هَذَا ضِدٌّ لَا مُرَادِفٌ)",
+          "apres": "قَبِيحٌ"
+        }
+      ]
+    },
+    {
+      "lieu": "quiz.json#2 / exercices/03-revision.json#5 ; 01-pratique.json#2 / 05-entrainement.json#5 ; quiz.json#5 / 05-entrainement.json#2 ; 01-pratique.json#5 / 04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons de fait : même mot, même tâche, options identiques ou presque (quiz#2 et 03-revision#5 ont les quatre mêmes options « طويل، واسع، صغير، ضخم »).",
+      "preuve": "Comparaison directe des énoncés et des options."
+    },
+    {
+      "lieu": "quiz.json#4, exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Distracteur de remplissage : « جَدَّةٌ » / « جَدٌّ » proposé comme nom de fruit sous l'image d'une banane / d'une pomme ; il ne correspond à aucune confusion plausible.",
+      "preuve": "La question « ما اسم هذه الفاكهة؟ » ; l'explication elle-même dit « كلمة من العائلة لا فاكهة »."
+    },
+    {
+      "lieu": "chapter.json (description) / ensemble du chapitre",
+      "gravite": "P2",
+      "categorie": "hors-programme",
+      "constat": "La fiche (2eme-base/arabe.md, tableau des chapitres) note que la notion مرادف/مضادّ est au programme mais que le lexique choisi (famille, couleurs, fruits, corps) relève de la 1re année ; les champs lexicaux de la 2e sont les cinq مدارات (citoyenneté, environnement/consommation, santé, médias, initiative/métiers). Choix de thème plutôt que notion hors programme, d'où P2 ; décision de réécriture à prendre par l'humain.",
+      "preuve": "Fiche § tableau : « ✅ sur la notion, ⚠️ hors-thème sur le lexique »."
+    },
+    {
+      "lieu": "cours.md § 🍎 كَلِمَاتُ الْفَوَاكِهِ وَالْخُضَرِ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le titre annonce « وَالْخُضَرِ » mais la section ne cite aucun légume.",
+      "preuve": "Section : تُفَّاحَةٌ، مَوْزٌ، بُرْتُقَالَةٌ seulement.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "## 🍎 كَلِمَاتُ الْفَوَاكِهِ وَالْخُضَرِ",
+        "apres": "## 🍎 كَلِمَاتُ الْفَوَاكِهِ"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« فَأَضْدَادٌ عَكْسٌ فِي الْمَعْنَى » : apposition maladroite.",
+      "preuve": "—",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أَمَّا الْأَزْوَاجُ الْأُخْرَى فَأَضْدَادٌ عَكْسٌ فِي الْمَعْنَى.",
+        "apres": "أَمَّا الْأَزْوَاجُ الْأُخْرَى فَأَضْدَادٌ مَعْنَاهَا مُتَعَاكِسٌ."
+      }
+    }
+  ],
+  "verdict": "35/35 clés justes et explications exactes ; deux notions testées non enseignées (le groupe الجسم, la كلمة دخيلة présente seulement dans le résumé), le reste relève de la forme et du choix lexical."
+}

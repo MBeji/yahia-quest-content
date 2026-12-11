@@ -28,6 +28,9 @@ A **capital** is the city where a country's government is seated — it is not a
 - **Brazil** → **Brasília**, a city built from scratch and inaugurated in 1960, not Rio de Janeiro.
 - **Turkey** → **Ankara**, not Istanbul (Ankara became the capital in 1923).
 - **United States** → **Washington, D.C.**, not New York.
+- **Switzerland** → **Bern** (the "federal city"), not Zurich or Geneva.
+- **South Africa** → three capitals: **Pretoria** (executive, seat of government), Cape Town (legislative) and Bloemfontein (judicial); not Johannesburg.
+- **Kazakhstan** → **Astana**, which replaced Almaty in 1997.
 
 > ⚠️ Classic trap: a country's largest city is not necessarily its capital. Always check which city houses the **seat of government**.
 
@@ -50,5 +53,8 @@ For decades, **China** was the most populated country. But in **2023**, **India*
 - Highest peak: **Mount Everest**, at **8,849 m** (Nepal–China border).
 - Longest river: the **Nile** (~6,650 km) in Africa, closely followed by the **Amazon** — a debate still open among geographers.
 - Largest hot desert: the **Sahara**, in North Africa.
+- Largest lake: the **Caspian Sea**, a lake despite its name.
+- **Lesotho** is a country entirely surrounded by South Africa.
+- The **Strait of Gibraltar** separates Europe (Spain) from Africa (Morocco) and links the Atlantic to the Mediterranean.
 
 > 🏆 First gateway cleared! You can now tell continents, oceans, trap capitals and the records of the planet apart. Sharpen your mental map: the next dungeon will take you further into the wonders of the world.

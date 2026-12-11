@@ -48,7 +48,7 @@ A **collocation** is a pair of words that naturally go together. Using the wrong
 | _have a shower_      | ~~_make a shower_~~                        |
 | _do research_        | ~~_make research_~~                        |
 | _raise awareness_    | ~~_rise awareness_~~                       |
-| _a strong argument_  | ~~_a powerful argument_~~ (less idiomatic) |
+| _a strong argument_  | ~~_a thick argument_~~                     |
 | _deeply concerned_   | ~~_strongly concerned_~~                   |
 | _commit a crime_     | ~~_make a crime_~~                         |
 | _reach a conclusion_ | ~~_arrive a conclusion_~~                  |
@@ -59,4 +59,4 @@ A **collocation** is a pair of words that naturally go together. Using the wrong
 
 Occasionally _effect_ IS used as a verb, meaning "to bring about, to make happen": _The new management **effected** significant changes._ This is rare and highly formal. The everyday rule holds: **affect = verb, effect = noun**.
 
-> 🏆 Gate cleared! Every word choice is a message about your command of English. At C2, the right collocation, the correct connotation, and the precise confusable separate you from the near-native from the truly native-sounding writer. One chapter remains.
+> 🏆 Gate cleared! Every word choice is a message about your command of English. At C2, the right collocation, the correct connotation, and the precise confusable separate the near-native writer from the truly native-sounding one. One chapter remains.

@@ -1,0 +1,65 @@
+{
+  "matiere": "anglais-a2",
+  "chapitre": "04-comparatives-and-superlatives",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — -er/-est, more/most, doubling, y → i, -e + r/st, good/bad/far irregulars, no double marking, as … as all re-derived; the syllable rule is the usual A2 simplification",
+    "teste_donc_enseigne": "ok — every tested notion (incl. as … as, than/then, further) is in cours.md",
+    "clarte_pour_l_age": "ok for A2",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-drill.json#4",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "The explanation names the options by position ('The error is in the third sentence', 'The first sentence…', 'The second…', 'The fourth…'). Options are shuffled at display, so these ordinals point the learner at random sentences — possibly calling the wrong sentence the error.",
+      "preuve": "Options are reordered per attempt (shuffleOptions); 'the third sentence' is only option c in authoring order.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The error is in the third sentence: heavy ends in consonant + y, so the comparative is heavier — not more heavier, which double-marks the comparison with both more and -er. The first sentence correctly uses more for a long adjective. The second uses the -est superlative. The fourth uses the most for a long adjective.",
+        "apres": "The error is \"This bag is more heavier than yours\": heavy ends in consonant + y, so the comparative is heavier — not more heavier, which double-marks the comparison with both more and -er. \"Paris is more beautiful than this town\" correctly uses more for a long adjective, \"He is the youngest player on the team\" uses the -est superlative, and \"She is the most creative student in the class\" uses the most for a long adjective."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Garbled fragment in the explanation: '\"most\" uses \"the most big\"' (an option label stripped to one word).",
+      "preuve": "The distractor is 'My house is bigger than yours, but theirs is the most big.'",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Big is a short adjective: it doubles the g for both forms — comparative bigger than, superlative the biggest. Only \"My house is bigger than yours, but theirs is the biggest\" has both. \"My house is more big than yours, but theirs is the biggest\" uses \"more big\", \"most\" uses \"the most big\", and \"My house is more bigger than yours, but theirs is the biggest…\" double-marks the comparative with \"more bigger\".",
+        "apres": "Big is a short adjective: it doubles the g for both forms — comparative bigger than, superlative the biggest. Only \"My house is bigger than yours, but theirs is the biggest\" has both. \"My house is more big than yours…\" uses \"more big\", \"…but theirs is the most big\" uses \"the most big\", and \"My house is more bigger than yours…\" double-marks the comparative with \"more bigger\"."
+      }
+    },
+    {
+      "lieu": "exercices/05-drill.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Explanation sentence is broken: 'The worst is the superlative and would need in a group' (missing words).",
+      "preuve": "Ungrammatical clause in the explanation.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Bad is irregular: its comparative is worse (comparing two people). I am worse than my sister. More bad and badder both invent non-existent regular forms. The worst is the superlative and would need in a group, not a direct comparison of two people.",
+        "apres": "Bad is irregular: its comparative is worse (comparing two people). I am worse than my sister. More bad and badder both invent non-existent regular forms. The worst is the superlative: it picks the top of a whole group, not one of two people."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Awkward clause in the explanation: 'the pro is in the middle \"The pro model\"'.",
+      "preuve": "The quoted option is pasted after the clause without punctuation.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The ultra costs more than the pro, and the pro costs more than the basic, so the ultra model is the most expensive. The basic is the cheapest (\"The basic model\" is wrong), the pro is in the middle \"The pro model\", and the three prices are clearly different, so \"They all cost the same\" is false.",
+        "apres": "The ultra costs more than the pro, and the pro costs more than the basic, so the ultra model is the most expensive. The basic is the cheapest, the pro is in the middle, and the three prices are clearly different, so \"They all cost the same\" is false."
+      }
+    }
+  ],
+  "verdict": "Keys all correct (35/35 blind agreement), course accurate and complete; only explanation-wording fixes, one of which (ordinals) can point at the wrong sentence."
+}

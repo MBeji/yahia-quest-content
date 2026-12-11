@@ -20,6 +20,8 @@ In _The Spirit of the Laws_ (**1748**), the philosopher **Montesquieu** develope
 | **Executive**   | Enforce the laws             | The head of state / the government |
 | **Judicial**    | Judge and interpret the laws | The courts, independent judges     |
 
+The 1789 Declaration made it a founding rule: its **Article 16** states that "any society in which the guarantee of rights is not assured, nor the separation of powers determined, has no Constitution."
+
 > 🗡️ Hero's tip: think "**write / enforce / judge**". If a single person does all three, it is dictatorship.
 
 ## 🛡️ Parliamentary vs presidential
@@ -27,7 +29,7 @@ In _The Spirit of the Laws_ (**1748**), the philosopher **Montesquieu** develope
 Two great architectures of modern democracy:
 
 - **Parliamentary regime**: the government is **accountable to Parliament**, which can bring it down (a vote of no confidence). The head of state is often symbolic. Examples: the United Kingdom, Germany.
-- **Presidential regime**: the president, elected by the people, is both head of state and head of government; they **cannot be removed** by Parliament. The textbook example is the **United States**.
+- **Presidential regime**: the president, elected by the people, is both head of state and head of government; Parliament **cannot bring them down** with a vote of no confidence (only impeachment, for serious offences, can remove them). The textbook example is the **United States**.
 
 **France** under the Fifth Republic blends the two: this is called a **semi-presidential** regime.
 

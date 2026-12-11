@@ -1,0 +1,88 @@
+{
+  "matiere": "anglais-c2",
+  "chapitre": "06-phrasal-prepositional-verbs",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sauf sur-généralisation « three-part verbs always inseparable » (P1)",
+    "teste_donc_enseigne": "sell out, bring out, back down, pay off testés mais non enseignés (P1)",
+    "clarte_pour_l_age": "ok (C2)",
+    "fidelite_fiche": "sans fiche (thème hors programme scolaire)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-drill.json#1, #5, #6 ; exercices/04-defi.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les clés « sell out » (05#1), « bring out » (05#5), « back down » (05#6) et « pay off » (04#5) ne sont enseignées nulle part dans cours.md (le cours enseigne bring about, pas bring out).",
+      "preuve": "Recherche dans cours.md et resume.md : aucune occurrence de sell out, bring out, back down, pay off.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| _get on with_     | continue; also: have a good relationship | neutral          | _Just **get on with** your work._                             |",
+          "apres": "| _get on with_     | continue; also: have a good relationship | neutral          | _Just **get on with** your work._                             |\n| _sell out_        | sell all available stock                 | neutral          | _The tickets **sold out** within an hour._                    |\n| _back down_       | withdraw a claim or position under pressure | neutral       | _The minister refused to **back down**._                      |\n| _pay off_         | bring a good result after effort or risk | neutral          | _All her hard work finally **paid off**._                     |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "_account for_ → explain the existence or reason of (_That accounts for the delay._)",
+          "apres": "_account for_ → explain the existence or reason of (_That accounts for the delay._)\n_bring out_ → reveal, make visible (≠ _bring about_, cause: _The report **brought out** serious flaws._)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« She looked carefully after them » est grammatical : un verbe prépositionnel admet un adverbe entre le verbe et la préposition (contrairement à l'objet). L'explication l'interdit à tort. Doute : tour moins naturel, mais non fautif.",
+      "preuve": "Quirk et al., verbes prépositionnels : insertion d'adverbe possible (« He looked hard at the picture »), à la différence des verbes à particule adverbiale ; « She looked lovingly after the children » est attesté.",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "She looked carefully after them.",
+          "apres": "She looked after carefully them."
+        },
+        {
+          "champ": "explanation",
+          "avant": "Inserting the object or an adverb between look and after breaks the verb, which is ungrammatical.",
+          "apres": "Inserting the object between look and after, or an adverb between after and its object, is ungrammatical."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 What multi-word verbs are",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "« Three-part phrasal verbs are always inseparable » : sur-généralisation ; quelques verbes à trois éléments prennent l'objet après le verbe (take sb up on, put sth down to, let sb in on). Repris dans le résumé et quiz#1 (« never grammatical »). Doute P0/P1 : vrai pour tous les verbes du chapitre, d'où P1.",
+      "preuve": "Oxford Phrasal Verbs Dictionary (source du chapitre) : « I'll take you up on that offer », « She put her success down to luck ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "Three-part phrasal verbs are always **inseparable** — the particles stay together.",
+          "apres": "Three-part phrasal verbs are normally **inseparable** — the particles stay together (rare exceptions put the object after the verb: _take someone **up on** an offer_)."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **Inseparable verbs** — all three-part phrasal verbs and all prepositional verbs never split (_look after them_, never _~~look after it down~~_).",
+          "apres": "- **Inseparable verbs** — prepositional verbs and (almost) all three-part phrasal verbs never split (_look after them_, never _~~look them after~~_)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 Nuance: near-synonyms and precise meaning",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« put off → postpone (but \"put off\" also implies reluctance: I was put off by his attitude) » confond deux sens distincts (postpone / discourage, repel) ; l'exemple n'illustre pas une nuance du sens postpone. Idem résumé.",
+      "preuve": "Oxford : put sth off = postpone ; put sb off = make sb dislike / lose interest.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_put off_ → postpone (but \"put off\" also implies reluctance: _I was **put off** by his attitude._)",
+        "apres": "_put off_ → postpone (and a second, different sense — discourage, repel: _I was **put off** by his attitude._)"
+      }
+    }
+  ],
+  "verdict": "35 clés justes, explications exactes ; ajouter au cours les quatre verbes testés non enseignés et nuancer deux règles générales."
+}

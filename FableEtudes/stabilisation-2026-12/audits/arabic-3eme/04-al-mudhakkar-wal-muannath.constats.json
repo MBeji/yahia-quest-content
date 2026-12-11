@@ -1,0 +1,129 @@
+{
+  "matiere": "arabic-3eme",
+  "chapitre": "04-al-mudhakkar-wal-muannath",
+  "questions_auditees": 35,
+  "desaccords": 2,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "deux erreurs : le tableau range « بِنْتٌ » parmi les noms « بِالتَّاءِ الْمَرْبُوطَةِ (ة) » (sa ت est ouverte) ; « أغلب الأسماء المذكّرة تنتهي بحرف ساكن » est faux pour des mots vocalisés « وَلَدٌ، قَلَمٌ » (tanwīn, pas سكون).",
+    "teste_donc_enseigne": "l'accord du nom avec sa صفة (« المطابقة بين الاسم وصفته »), testé par 7 items, n'est jamais formulé comme règle ; le cours ne montre que كبير ← كبيرة dans une liste de mots isolés et l'accord du verbe",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "la fiche 3eme-base/arabe.md marque le chapitre « ⚠️ ⬆️ 4ᵉ–5ᵉ » : en 3e, le genre n'existe que dans le pronom et la ة comme graphie ; genre du nom et مطابقة relèvent de la 4e (النعت والتطابق) et de la 5e"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Deux options sont justes : « الْأُمُّ حَنُونٌ » est correct (حَنُون, sur le schème فَعُول au sens de فاعل, sert au masculin et au féminin sans ة : امرأةٌ حنونٌ، صبورٌ). L'explication affirme pourtant que décrire « أُمّ » par une صفة sans ة est une faute : elle enseigne une règle fausse et sanctionne une réponse juste.",
+      "preuve": "Re-résolution : a « الْيَدُ نَظِيفٌ » faux (يد féminin → نظيفة) ; b « الْأَرْضُ وَاسِعٌ » faux (→ واسعة) ; c « الشَّمْسُ سَاطِعَةٌ » juste ; d « الْأُمُّ حَنُونٌ » juste : règle « فَعُول بمعنى فاعل يستوي فيه المذكّر والمؤنّث » (cf. « الأمّ الحنون », usage courant et classique). Seconde vérification : le dictionnaire donne « الحَنُون » comme adjectif commun aux deux genres. Deux clés défendables ; l'explication contredit la langue.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "الْأُمُّ حَنُونٌ",
+          "apres": "الْعَيْنُ جَمِيلٌ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "«الشَّمْسُ» مُؤَنَّثَةٌ بِلَا تَاءٍ، فَصِفَتُهَا مُؤَنَّثَةٌ: سَاطِعَةٌ. الْخَطَأُ الشَّائِعُ وَصْفُ الْمُؤَنَّثِ بِلَا تَاءٍ (يَدٌ، أَرْضٌ، أُمٌّ) بِصِفَةٍ مُذَكَّرَةٍ.",
+          "apres": "«الشَّمْسُ» مُؤَنَّثَةٌ بِلَا تَاءٍ، فَصِفَتُهَا مُؤَنَّثَةٌ: سَاطِعَةٌ. الْخَطَأُ الشَّائِعُ وَصْفُ الْمُؤَنَّثِ بِلَا تَاءٍ (يَدٌ، أَرْضٌ، عَيْنٌ) بِصِفَةٍ مُذَكَّرَةٍ."
+        }
+      ],
+      "arbitrage": "confirmé par la session («حنون» على وزن فَعُول يستوي فيه المذكّر والمؤنّث ؛ «بنت» تُكتب بتاء مفتوحة)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ عَلَامَةُ التَّأْنِيثِ الْكُبْرَى: التَّاءُ الْمَرْبُوطَةُ (ة)",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le tableau donne « بِنْتٌ » comme exemple de nom féminin « بِالتَّاءِ الْمَرْبُوطَةِ (ة) » ; « بنت » finit par une تاء مفتوحة (ت), pas par ة. L'exemple contredit la règle qu'il illustre, dans la leçon même qui doit apprendre à reconnaître la ة.",
+      "preuve": "بِنْت s'écrit ب‑ن‑ت : dernière lettre ت (ouverte, se prononce t même à la pause) ; la ة (ة/ـة) se prononce h à la pause. Les trois autres exemples (مُعَلِّمَةٌ، وَرْدَةٌ، قِطَّةٌ) portent bien ة.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| **مُؤَنَّثٌ** | بِالتَّاءِ الْمَرْبُوطَةِ (ة) | _بِنْتٌ، مُعَلِّمَةٌ، وَرْدَةٌ، قِطَّةٌ_ |",
+        "apres": "| **مُؤَنَّثٌ** | بِالتَّاءِ الْمَرْبُوطَةِ (ة) | _تِلْمِيذَةٌ، مُعَلِّمَةٌ، وَرْدَةٌ، قِطَّةٌ_ |"
+      },
+      "arbitrage": "confirmé par la session («حنون» على وزن فَعُول يستوي فيه المذكّر والمؤنّث ؛ «بنت» تُكتب بتاء مفتوحة)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 مَا الِاسْمُ الْمُذَكَّرُ؟",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "« أغلب الأسماء المذكّرة تنتهي بحرف ساكن بلا تاء » : les exemples vocalisés juste au-dessus (وَلَدٌ، قَلَمٌ، بَابٌ) finissent par un tanwīn, non par un سكون. Vrai seulement à la pause, ce qui n'est pas dit (doute P0/P1 : d'où P1). Ce qui compte pour l'élève est l'absence de ة.",
+      "preuve": "قَلَمٌ : dernière lettre م portant ضمّتان, pas سكون.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أَغْلَبُ الْأَسْمَاءِ الْمُذَكَّرَةِ **تَنْتَهِي بِحَرْفٍ سَاكِنٍ بِلَا تَاءٍ** فِي آخِرِهَا.",
+        "apres": "أَغْلَبُ الْأَسْمَاءِ الْمُذَكَّرَةِ **لَا تَنْتَهِي بِتَاءٍ مَرْبُوطَةٍ (ة)**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ أُحَوِّلُ الْمُذَكَّرَ إِلَى مُؤَنَّثٍ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Sept items testent l'accord du nom et de sa صفة (02-boss#4, #6 ; 03-revision#5 ; 04-defi#4, #6 ; 05-entrainement#4, #6), et trois d'entre eux emploient les termes « المطابقة » et « صفته » ; le cours ne formule jamais cette règle ni ces termes (il ne montre que l'accord du verbe).",
+      "preuve": "grep « مطابق » et « صفت » dans cours.md : 0 occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_مِثَالٌ فِي جُمْلَةٍ: «الْمُعَلِّمُ شَرَحَ الدَّرْسَ» تَصِيرُ «الْمُعَلِّمَةُ شَرَحَتِ الدَّرْسَ»._",
+        "apres": "_مِثَالٌ فِي جُمْلَةٍ: «الْمُعَلِّمُ شَرَحَ الدَّرْسَ» تَصِيرُ «الْمُعَلِّمَةُ شَرَحَتِ الدَّرْسَ»._\n\n**الْمُطَابَقَةُ:** الْكَلِمَةُ الَّتِي تَصِفُ الِاسْمَ اسْمُهَا **صِفَةٌ**، وَهِيَ تَتْبَعُهُ: إِذَا كَانَ الِاسْمُ مُؤَنَّثًا صَارَتْ صِفَتُهُ مُؤَنَّثَةً، حَتَّى لَوْ كَانَ الِاسْمُ بِلَا تَاءٍ. _الْمُعَلِّمُ كَبِيرٌ ← الْمُعَلِّمَةُ كَبِيرَةٌ ؛ الشَّمْسُ مُشْرِقَةٌ._"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Dans « قَطَفَتِ الْبِنْتُ وَرْدَةً حَمْرَاءَ », « حَمْرَاءَ » est aussi un nom (صفة) féminin (ألف التأنيث الممدودة) : l'option « ثَلَاثَةُ أَسْمَاءٍ مُؤَنَّثَةٍ » est défendable, et un élève qui applique l'accord enseigné (une صفة d'un féminin est féminine) peut la choisir.",
+      "preuve": "Mots féminins nominaux : البنت (sens), وردة (ة), حمراء (féminin de أحمر, schème فَعْلاء). 2 si l'on exclut la صفة, 3 sinon ; l'énoncé ne tranche pas.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "فِي جُمْلَةِ «قَطَفَتِ الْبِنْتُ وَرْدَةً حَمْرَاءَ»، كَمِ اسْمًا مُؤَنَّثًا تَجِدُ؟",
+        "apres": "فِي جُمْلَةِ «قَطَفَتِ الْبِنْتُ وَرْدَةً مِنَ الْبُسْتَانِ»، كَمِ اسْمًا مُؤَنَّثًا تَجِدُ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "chapter.json / ensemble du chapitre",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La fiche du niveau classe ce chapitre « ⚠️ ⬆️ 4ᵉ–5ᵉ » : en 3e le genre n'est travaillé que dans le pronom (المخاطب/المخاطبة…) et la ة comme graphie (leçon 34, sans le mot مؤنّث) ; genre du nom et مطابقة arrivent en 4e (النعت والتطابق) et 5e. Pas de correction textuelle possible : décision de programme (garder en avance, alléger la مطابقة, ou déplacer) à arbitrer par l'humain.",
+      "preuve": "content/programmes-officiels/programme/3eme-base/arabe.md, tableau des chapitres, ligne 4.",
+      "suite": "reporté au propriétaire : écart de placement du chapitre (fiche 3eme-base/arabe.md), rien de touché"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« مَا الِاسْمُ الْمُؤَنَّثُ؟ » au singulier défini, alors que la phrase en contient deux (الْمُعَلِّمَةُ et السَّبُّورَةِ) ; la clé reste unique parmi les options.",
+      "preuve": "السَّبُّورَة porte ة et se dit « هذه سبّورة ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "فِي جُمْلَةِ «كَتَبَتِ الْمُعَلِّمَةُ الدَّرْسَ عَلَى السَّبُّورَةِ»، مَا الِاسْمُ الْمُؤَنَّثُ؟",
+        "apres": "فِي جُمْلَةِ «كَتَبَتِ الْمُعَلِّمَةُ الدَّرْسَ عَلَى السَّبُّورَةِ»، أَيُّ هَذِهِ الْكَلِمَاتِ اسْمٌ مُؤَنَّثٌ؟"
+      }
+    },
+    {
+      "lieu": "cours.md (introduction)",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« كُلُّ اسْمٍ فِي الْعَرَبِيَّةِ نَوْعَانِ » dit que chaque nom est de deux genres à la fois ; on attend « الِاسْمُ نوعان » ou « كلّ اسم إمّا… وإمّا… ».",
+      "preuve": "La phrase suivante (« مُذَكَّرٌ أَوْ مُؤَنَّثٌ ») montre le sens visé.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "كُلُّ اسْمٍ فِي الْعَرَبِيَّةِ نَوْعَانِ: **مُذَكَّرٌ** أَوْ **مُؤَنَّثٌ**.",
+        "apres": "الِاسْمُ فِي الْعَرَبِيَّةِ نَوْعَانِ: **مُذَكَّرٌ** وَ**مُؤَنَّثٌ**."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est la seule option qui donne la règle et la preuve (« … نَقُولُ هَذِهِ يَدٌ ») et la plus longue.",
+      "preuve": "Comparaison des quatre options."
+    }
+  ],
+  "verdict": "33 clés justes sur 35 et un item à deux réponses justes (05#6 : « الأمّ حنون » est correct, l'explication dit le contraire), un item ambigu (02-boss#3, « حمراء ») ; le cours range « بنت » parmi les noms en ة et n'enseigne pas la مطابقة qu'il teste ; chapitre en avance sur la fiche."
+}

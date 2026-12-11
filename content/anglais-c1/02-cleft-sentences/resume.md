@@ -7,7 +7,7 @@
   - Context first → key info last.
 - **Reverse Wh-cleft** — _[focus] + is/was + Wh- clause_: _A break is what I need._
 - **All-cleft** — _All + subject + verb + is/was + [focus]_: _All I ask is patience; All he did was argue._
-  - After _was_, use **bare infinitive** (not _to_-infinitive) for actions.
-- **Agreement** — verb be agrees with the focused noun: _It is the results that matter_ (matter, not matters).
+  - After _was_, the **bare infinitive** is the usual form for actions (_to_-infinitive possible but heavier).
+- **Agreement** — _It is/was_ stays singular; the verb after that/who agrees with the focused noun: _It is the results that matter_ (matter, not matters).
 - ⚠️ Do NOT confuse It-cleft (_It is recycling that matters_ — focuses) with anticipatory it (_It is important to recycle_ — no focus element after that).
-- ⚠️ All-cleft with verb action: \*All she did was **cry\***, NOT _to cry_.
+- ⚠️ All-cleft with verb action: _All she did was **cry**_ (bare infinitive, the usual form; _to cry_ is possible but heavier), never ~~cried~~.
