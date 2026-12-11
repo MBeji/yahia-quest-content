@@ -1,0 +1,76 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "01-nombres-jusqu-9999",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque exemple re-dérivé (3 758, 4 206, 5 130, 5 050, 3 070, 2 406, piège 3 040/340) est juste",
+    "teste_donc_enseigne": "partiel — le comptage par pas (100, 10 en descendant), l'ajout/retrait de 1000 ou 100 avec échange (06-hisab-dhihni #2, #3, #5, #7) et la formation du plus grand/plus petit nombre avec des chiffres donnés (02-boss #5-#6, 04-defi #4, #6) ne sont pas enseignés dans ce cours (la comparaison est le chapitre 02) ; voir constats P2",
+    "clarte_pour_l_age": "ok — phrases courtes, tableaux, deux figures ; le patron en sept temps (exemple résolu, vérifie) n'est pas suivi, mais ce n'est pas l'axe de justesse",
+    "fidelite_fiche": "ok — notions dans le périmètre de la fiche (rangs, lecture/écriture, valeur, décomposition, milliers entiers, ≤ 9999) ; terminologie : la fiche dit « جذاء », le cours dit « حاصلات ضرب » (voir P2)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🏯 الْآلَافُ الْكَامِلَةُ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« وَكُلُّ رُتَبٍ أُخْرَى فِيهِ صِفْرٌ » : « كُلُّ » suivi d'un pluriel indéfini (« رُتَبٍ ») avec un prédicat singulier « صِفْرٌ » — accord défectueux ; on attend « كُلُّ رُتْبَةٍ أُخْرَى » (ou « كُلُّ الرُّتَبِ الْأُخْرَى فِيهِ أَصْفَارٌ »).",
+      "preuve": "« كلّ » + nom indéfini = « chaque » et exige le singulier pour que le prédicat singulier « صفرٌ » s'accorde ; avec le pluriel indéfini la phrase signifie « chaque groupe de rangs » et ne s'accorde pas avec « صفر ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وَكُلُّ رُتَبٍ أُخْرَى فِيهِ صِفْرٌ.",
+        "apres": "وَكُلُّ رُتْبَةٍ أُخْرَى فِيهِ صِفْرٌ."
+      }
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#2",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le comptage par pas de 100 / de 10 en descendant (#2, #5) et l'ajout/retrait de 1000 ou 100 avec échange à travers les milliers (#3, #7 : 6050 − 100 = 5950) ne figurent pas dans cours.md, qui n'enseigne que le suivant/précédent (±1) et la règle « 10 unités d'un rang = 1 unité du rang supérieur ». Les réponses s'en déduisent, mais l'échange inverse (casser un millier en 10 centaines, #7) n'est jamais montré. P2 et non P1 : le calcul mental est travaillé en continu selon la fiche et la règle d'échange est enseignée ; à défaut, ajouter un exemple dans le cours.",
+      "preuve": "Recherche dans cours.md : aucune occurrence de « خُطْوَة » ni d'exemple d'ajout de 100/1000 ; seule la section des nombres naturels traite « يَلِيهِ / يَسْبِقُهُ » avec ±1.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- وَلِكُلِّ عَدَدٍ (مَا عَدَا 0) _عَدَدٌ يَسْبِقُهُ_ (سَابِقٌ): سَابِقُ 1000 هُوَ 999.",
+        "apres": "- وَلِكُلِّ عَدَدٍ (مَا عَدَا 0) _عَدَدٌ يَسْبِقُهُ_ (سَابِقٌ): سَابِقُ 1000 هُوَ 999.\n- نَعُدُّ أَيْضًا بِخُطْوَةِ 10 أَوْ 100 أَوْ 1000: 2 450، 2 550، 2 650… (يَزِيدُ رَقْمُ الْمِئَاتِ بِوَاحِدٍ). وَإِذَا كَانَ الرَّقْمُ الَّذِي نُنْقِصُ مِنْهُ صِفْرًا نَفُكُّ وَحْدَةً مِنَ الرُّتْبَةِ الْأَعْلَى: 6 050 − 100 = 5 950."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Former le plus grand / le plus petit nombre avec des chiffres donnés (02-boss #5, #6 ; 04-defi #4) et trouver le nombre le plus proche de 5 000 (04-defi #6) demandent de comparer des nombres à 4 chiffres, notion du chapitre 02 (comparaison-rangement), non enseignée ici. Les clés sont justes et les explications donnent la méthode ; une phrase dans le cours (« pour former le plus grand nombre, on place le plus grand chiffre au rang le plus élevé ; un nombre de 4 chiffres ne commence pas par 0 ») suffirait.",
+      "preuve": "cours.md ne contient ni comparaison ni règle « أَكْبَرُ رَقْمٍ فِي أَعْلَى رُتْبَةٍ » ; seule l'explication de 02-boss #5 la donne.",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § ⚡ التَّفْكِيكُ وَالتَّرْكِيبُ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La décomposition est écrite en produits (3 × 1000 + 7 × 100 …) et nommée « مجموع حاصلات ضرب », alors que la multiplication n'est introduite qu'au chapitre 04 (période 3 selon la fiche, « nouveauté de la 3ème ») et que le terme officiel du produit est « جذاء ». Les questions 01-pratique #4, 02-boss #4, 03-revision #6, 05-entrainement #4 reposent sur cette écriture. Juste mathématiquement ; doute sur l'ordre pédagogique, d'où P2. Au minimum, remplacer « حَاصِلَاتِ ضَرْبٍ » par le terme du chapitre 04 (« جُدَاء » ; la fiche transcrit « جذاء »).",
+      "preuve": "Fiche programme 3eme-base/maths.md § Multiplication : « l'opération elle-même est une nouveauté de la 3ème », vocabulaire officiel « جذاء (produit) ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "**مَجْمُوعَ حَاصِلَاتِ ضَرْبٍ**",
+        "apres": "**مَجْمُوعَ جُدَاءَاتٍ**"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 الرُّتَبُ الْأَرْبَعُ",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "La première figure range les rangs de gauche à droite آحاد → عشرات → مئات → آلاف, à l'inverse de leur place dans l'écriture du nombre (milliers à gauche, comme dans le tableau et dans la seconde figure). Un enfant de 8 ans peut lire « les unités sont à gauche ».",
+      "preuve": "SVG : rect آحاد à x=12, آلاف à x=264 ; seconde figure : آلاف à x=10, آحاد à x=226.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#1",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Tout le fichier 06-hisab-dhihni écrit les nombres à 4 chiffres sans espace (5000, 3586, 6050) alors que le cours impose l'espace des milliers (« نَتْرُكُ فَرَاغًا صَغِيرًا ») et que les autres fichiers l'appliquent.",
+      "preuve": "Énoncés #1-#8 du fichier.",
+      "correction": null
+    }
+  ],
+  "verdict": "Chapitre juste : 43/43 clés confirmées, explications correctes ; une faute d'accord dans le cours et quelques notions testées (comptage par pas, plus grand/plus petit nombre) que le cours n'enseigne pas explicitement."
+}
