@@ -1,0 +1,68 @@
+{
+  "matiere": "svt-3eme-sec-sciences-exp",
+  "chapitre": "08-excretion-urinaire",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les calculs re-dérivés (bilan 2,55 l, urine 0,5 l puis 1,8 l ; urée ×20, créatinine ≈ 28, K⁺ 7,5 ; filtrat 0,12 l/min × 1 440 = 172,8 l, ÷ 1,5 ≈ 115 ; P_F 25, 0 et 40 mmHg ; réabsorption eau/Na⁺ 99,1 %, Cl⁻ 98,5 %, K⁺ 92,4 %, phosphate 76,5 %, Ca²⁺ 98,8 % ; urée 20 g/l ≈ 67× ; seuil 204 ÷ 120 = 1,7 g/l, 96/216/36 mg/min) ; figures re-mesurées sur leurs coordonnées (pressions, barres de réabsorption, courbes du seuil, débits ADH) : conformes aux tableaux",
+    "teste_donc_enseigne": "ok — une nuance : la réabsorption active du glucose et des acides aminés n'est enseignée que pour « les tubes contournés », sans désigner le proximal qu'attend la paire de revision #3 (soluble par élimination, voir constats)",
+    "clarte_pour_l_age": "ok — accord masculin fautif de « ammoniaque » (nom féminin) dans le cours et une mission, voir constats",
+    "fidelite_fiche": "ok — conforme à la fiche §T1.8 (seuils 1,7 et 5,6 g/l, régime sans sel « abondante mais diluée », ADH et aldostérone, documents 5, 12, 13, 16)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« ammoniaque » est un nom féminin ; l'option et l'explication l'accordent au masculin (« ajouté », « absent », « il est sécrété »). Faute visible dans une option d'une matière non linguistique.",
+      "preuve": "Larousse / TLFi : ammoniaque, n. f. Option c : « L'ammoniaque est ajouté à l'urine par les tubes » ; explanation : « L'ammoniaque, absent du plasma et de la capsule, apparaît dans le tube collecteur : il est sécrété. »",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "L'ammoniaque est ajouté à l'urine par les tubes",
+          "apres": "L'ammoniaque est ajoutée à l'urine par les tubes"
+        },
+        {
+          "champ": "explanation",
+          "avant": "L'ammoniaque, absent du plasma et de la capsule, apparaît dans le tube collecteur : il est sécrété.",
+          "apres": "L'ammoniaque, absente du plasma et de la capsule, apparaît dans le tube collecteur : elle est sécrétée."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔄 De l'urine primitive à l'urine définitive : réabsorption et sécrétion",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Même faute d'accord sur « ammoniaque » (féminin) à deux endroits de la section : l'ancrage et l'étape 4 de l'exemple.",
+      "preuve": "« Pourtant l'ammoniaque, absent du plasma et de la capsule, apparaît… » ; « Ammoniaque : 0 g/l […] Il a été ajouté dans le tube : c'est une sécrétion. »",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "Pourtant l'ammoniaque, absent du plasma et de la capsule, apparaît dans le tube collecteur.",
+          "apres": "Pourtant l'ammoniaque, absente du plasma et de la capsule, apparaît dans le tube collecteur."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "Il a été ajouté dans le tube : c'est une sécrétion.",
+          "apres": "Elle a été ajoutée dans le tube : c'est une sécrétion."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La paire « Tube contourné proximal ↔ Réabsorbe activement le glucose et les acides aminés » attribue au seul proximal un rôle que le cours n'enseigne que pour « les tubes contournés ». L'appariement reste unique par élimination (les trois autres paires sont enseignées), d'où P2 ; la précision manque au cours, pas à la question.",
+      "preuve": "cours.md, propriété : « Dans les tubes contournés, l'eau suit passivement ; les sels minéraux, le glucose et les acides aminés sont réabsorbés activement. » — aucune mention du proximal.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "les sels minéraux, le glucose et les acides aminés sont réabsorbés activement.",
+        "apres": "les sels minéraux, le glucose et les acides aminés sont réabsorbés activement, le glucose et les acides aminés dès le tube contourné proximal."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 29/29 clés confirmées à l'aveugle, explications et diagnostics des distracteurs exacts, calculs et figures du cours vérifiés ; seul défaut notable, l'accord masculin de « ammoniaque » (P1 langue, cours + une mission)."
+}
