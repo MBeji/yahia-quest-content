@@ -9,9 +9,9 @@ Dinner is over. The plates are dirty, the table is full, and your mother has wor
 You stand up and you start. That small moment has a name in English, and this whole unit is built on it.
 
 ::: definition
-To **care** means to think about somebody and to do something for them. To **take care of** somebody is to look after them.
+To **care** means to think about somebody and to do something for them. To **take care of** somebody is to look after them. When other people take care of you, you are **cared for**: _a baby is loved and cared for._
 
-The actions of this unit: to **help**, to **share**, to **wash the dishes**, to **tidy** the room, to **clean up** the street, to **come together**.
+The actions of this unit: to **help**, to **share**, to **wash the dishes**, to **tidy** the room, to **clean up** the street, to **collect** rubbish (pick it up and put it together in the bin), to **come together**.
 
 The words that describe what you find: **dirty** (it needs cleaning), **tidy** (everything is in its place), a **neighbour** (the person who lives next to you), **alone** (with nobody).
 

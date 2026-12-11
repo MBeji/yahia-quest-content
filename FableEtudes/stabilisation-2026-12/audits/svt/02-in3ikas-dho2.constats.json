@@ -1,0 +1,60 @@
+{
+  "matiere": "svt",
+  "chapitre": "02-in3ikas-dho2",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque exemple, vérifie et figure re-dérivé (90°−50°=40°, 90°−66°=24°, 2i=100°⇒50°, mirroirs ⊥ 60°/30° et figure cohérente, 1,2 m→2,4 m puis 3 m)",
+    "teste_donc_enseigne": "ok — tout est enseigné, y compris la conversion angle/surface, les deux miroirs et la mirroir à face avant (أستغلّ وثيقة du manuel) ; seul le mot « مماثلة » des options n'apparaît pas dans le cours (qui dit « بطول الجسم »)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — conforme aux leçons 23–24 (définition, deux lois, image virtuelle symétrique, exercices 2, 6, 7, 8, 9, document « المرآة المسطّحة »)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Deux fautes de langue : dans l'énoncé, le verbe نصّ se construit avec على (« على ماذا ينصّ ») ; dans l'explication, verbe au duel « يقعان » pour trois référents (الشعاعان والعمود).",
+      "preuve": "نصَّ على الشيء : transitif indirect ; « ماذا ينصّ » omet la préposition. Le sujet « الشعاعَين والعمود » désigne trois droites : accord au pluriel (non-humain : تقع), comme dans exercices/05-tadrib.json#2 (« الشعاع الوارد والمنعكس والعمود تقع »).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "ماذا ينصّ القانون الثاني للانعكاس؟",
+          "apres": "على ماذا ينصّ القانون الثاني للانعكاس؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "القانون الثاني للانعكاس ينصّ على أنّ زاوية الانعكاس تساوي زاوية الورود: r = i. أمّا القانون الأوّل فينصّ على أنّ الشعاعَين والعمود يقعان في مستوٍ واحد.",
+          "apres": "القانون الثاني للانعكاس ينصّ على أنّ زاوية الانعكاس تساوي زاوية الورود: r = i. أمّا القانون الأوّل فينصّ على أنّ الشعاعَين والعمود تقع في مستوٍ واحد."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication dit que le retour sur son propre chemin « لا يحدث إلّا إذا ورد عموديًّا » : vrai après UNE réflexion, mais sur deux miroirs parallèles un rayon normal revient, après la seconde réflexion, dans le sens incident — ce qui confirme d'ailleurs la clé. La parenthèse est imprécise, pas fausse sur la clé.",
+      "preuve": "i=0 : M1 renvoie le rayon vers M2 en sens opposé ; M2 le renvoie à nouveau ⇒ après 2 réflexions, direction = celle du rayon incident.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لأنّ المرآتين متوازيتان، فعموداهما متوازيان، وبتطبيق قانون الانعكاس مرّتين يخرج الشعاع موازيًا لاتجاه وروده الأصليّ لكن مُزاحًا جانبيًّا. ✓ الخطأ الشائع: ظنّه يعود على مساره نفسه (لا يحدث هذا إلّا إذا ورد عموديًّا على المرآة، i = 0°؛ والخروج الموازي في عكس الاتّجاه خاصّ بالمرآتين المتعامدتين)؛ أو عموديًّا.",
+        "apres": "لأنّ المرآتين متوازيتان، فعموداهما متوازيان، وبتطبيق قانون الانعكاس مرّتين يخرج الشعاع موازيًا لاتجاه وروده الأصليّ لكن مُزاحًا جانبيًّا. ✓ الخطأ الشائع: ظنّه يعود على مساره نفسه (يرتدّ الشعاع على نفسه بعد انعكاس واحد إذا ورد عموديًّا، i = 0°؛ والخروج الموازي في عكس الاتّجاه خاصّ بالمرآتين المتعامدتين)؛ أو عموديًّا."
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le terme « مماثلة » (même taille), clé de 01-pratique#5 et 05-tadrib#5, n'est pas employé dans cours.md, qui dit « بطول الجسم » ; l'explication le définit. Ajouter « (مماثلة له) » dans la propriété du cours lèverait toute hésitation.",
+      "preuve": "grep « مماثل » dans cours.md : aucune occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "والصورة بطول الجسم. إذا ابتعد",
+        "apres": "والصورة بطول الجسم (مماثلة له). إذا ابتعد"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 35/35 clés confirmées, cours exact et fidèle aux leçons 23–24 ; une faute de langue (quiz#3) et deux retouches mineures."
+}

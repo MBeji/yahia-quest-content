@@ -203,7 +203,7 @@ Repair the two sentences of the journey, step by step:
 ::: piege
 The classic mistake: _**a** amphitheatre_ ✗ and _**an** cape_ ✗
 
-It tempts you because both little words mean the same thing, so the hand takes the first one. What separates them is not their meaning: it is the **first letter of the next word**. A vowel is hard to say after _a_, so English slides an **n** in.
+It tempts you because both little words mean the same thing, so the hand takes the first one. What separates them is not their meaning: it is the **first sound of the next word**. A vowel sound is hard to say after _a_, so English slides an **n** in.
 
 The right forms: _**an** amphitheatre_ ✓ and _**a** cape_ ✓
 

@@ -9,10 +9,11 @@ Hédi est boulanger. Chaque nuit, il pose les pains sur le comptoir. Dans cette 
 Un détail frappe : _Hédi_ se tient seul, alors que _pains_ et _comptoir_ ont chacun un petit mot devant eux. Pourquoi, et comment s'y retrouver ?
 
 ::: definition
-Un **groupe nominal** (GN) est un groupe de mots construit autour d'un **nom**. Il prend l'une de ces deux formes :
+Un **groupe nominal** (GN) est un groupe de mots construit autour d'un **nom**, ou un mot qui le remplace. Il prend l'une de ces trois formes :
 
 - un **nom propre**, seul : il désigne une personne, un lieu ou un animal en particulier et commence par une **majuscule** (_Hédi_, _Paris_) ;
-- un **déterminant** suivi d'un **nom commun** : le nom commun désigne n'importe quel élément d'une catégorie (_pain_, _comptoir_, _métier_) et s'écrit sans majuscule.
+- un **déterminant** suivi d'un **nom commun** : le nom commun désigne n'importe quel élément d'une catégorie (_pain_, _comptoir_, _métier_) et s'écrit sans majuscule ;
+- un **pronom personnel**, qui remplace un nom : _Joséphine_ → _elle_.
 
 Le **déterminant** (_le, la, l', les, un, une, des_) se place **devant** le nom commun.
 
@@ -56,7 +57,7 @@ Dans « _Karim apporte des fleurs à la boutique_ », donne le nom propre et les
 :::
 
 ::: retenir
-Un GN, c'est un nom propre seul, ou un déterminant (_le, la, les, un, une, des_) + un nom commun.
+Un GN, c'est un nom propre seul, un déterminant (_le, la, les, un, une, des_) + un nom commun, ou un pronom personnel qui remplace un nom.
 
 :::
 
@@ -152,7 +153,7 @@ Trouve le temps de « _Le soir, le boulanger rentrera chez lui fatigué._ »
 ::: piege
 L'erreur classique : lire « _Ce matin, Samir **a** vérifié les freins_ » comme un présent, parce qu'on reconnaît le petit mot _a_ (qui se conjugue au présent).
 
-Il tente parce que _a_ est bien le verbe _avoir_ au présent. Pourtant ici _a vérifié_ forme **un seul verbe en deux mots** (_a_ + _vérifié_) : c'est un **passé composé**, et l'action est terminée. On retrouve la même forme avec _est sorti_.
+Elle tente parce que _a_ est bien le verbe _avoir_ au présent. Pourtant ici _a vérifié_ forme **un seul verbe en deux mots** (_a_ + _vérifié_) : c'est un **passé composé**, et l'action est terminée. On retrouve la même forme avec _est sorti_.
 
 :::
 
@@ -313,7 +314,7 @@ Résultat : _Karim scie une planche. Il ponce le morceau de bois. L'apprenti ver
 ::: piege
 L'erreur classique : remplacer par un mot qui peut désigner **deux** personnages, par exemple « _Karim parle à Hédi. **Il** sourit._ »
 
-Il tente parce que le pronom paraît naturel. Mais on ne sait plus qui sourit : Karim ou Hédi ? Quand deux personnages sont possibles, on précise : _Hédi sourit._ ou _Le menuisier sourit._
+Elle tente parce que le pronom paraît naturel. Mais on ne sait plus qui sourit : Karim ou Hédi ? Quand deux personnages sont possibles, on précise : _Hédi sourit._ ou _Le menuisier sourit._
 
 :::
 

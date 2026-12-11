@@ -1,0 +1,94 @@
+{
+  "matiere": "math-5eme",
+  "chapitre": "08-mesure-grandeurs",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "1 P0 — le tableau des masses (t, une case vide, kg) ne compte que deux cases entre t et kg. Avec la règle du cours, « autant de zéros que de cases », il donne 1 t = 100 kg, ce qui contredit 1 t = 1 000 kg écrit juste en dessous. Le reste a été re-dérivé et est juste : 2,5 m = 250 cm ; 2,5 km = 2 500 m ; 350 g = 0,35 kg ; 1,5 L = 150 cL ; 1 500 mL = 1,5 L ; 135 min ; 125 cm ; 160 cm.",
+    "teste_donc_enseigne": "ok — tout ce que testent les questions est enseigné. Seuls les symboles h et min (06#7) n'apparaissent pas dans le cours, qui écrit ساعة/دقيقة, ce qui reste mineur.",
+    "clarte_pour_l_age": "ok — tableaux, exemples concrets, pièges nommés.",
+    "fidelite_fiche": "partiel — la fiche (p.118) inclut le quintal (القنطار, q) parmi les unités de masse, et le cours ne le mentionne pas. La correction du tableau ci-dessous le réintroduit."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ⚖️ وحدات الكتلة",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le tableau des masses ne met qu'une case vide entre t et kg, soit deux cases d'écart. Le cours enseigne que le nombre de cases entre deux unités est le nombre de zéros du facteur (« عدد الخانات بين الوحدتين هو عدد الأصفار »). Ce tableau donne donc 1 t = 100 kg et contredit la relation 1 t = 1 000 kg écrite deux lignes plus bas. La vraie suite est t, q, (10 kg), kg, hg, dag, g : trois cases de t à kg. Le quintal (q), qui figure dans la fiche officielle, manque aussi.",
+      "preuve": "Colonnes affichées : t | ∅ | kg | ∅ | ∅ | g. De t à kg : 2 pas, donc ×100 selon la règle du cours. De kg à g : 3 pas, donc ×1000 (juste). Or 1 t = 1 000 kg = 10 q, et 1 q = 100 kg. Il faut trois colonnes entre t et kg exclu (q, 10 kg), soit t → q → (10 kg) → kg.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| t   |     | kg  |     |     | g   |\n| --- | --- | --- | --- | --- | --- |",
+        "apres": "| t   | q   |     | kg  |     |     | g   |\n| --- | --- | --- | --- | --- | --- | --- |"
+      },
+      "arbitrage": "confirmé par la session (t → kg : trois rangs ; 350 ÷ 10 = 35, ÷ 100 = 3,5)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du piège est faux : déplacer la virgule d'une seule case dans 350 donne 35 kg (option b), pas 3,5 kg. On obtient 3,5 kg en la déplaçant de deux cases, c'est-à-dire en divisant par 100.",
+      "preuve": "350 ÷ 10 = 35 (une case) ; 350 ÷ 100 = 3,5 (deux cases) ; 350 ÷ 1 000 = 0,35 (trois cases, la clé). L'explication attribue 3,5 kg à un déplacement d'une case, ce qui est faux. 05-entrainement#2 diagnostique correctement la même erreur : « القسمة على 100 (25 kg) ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع 3,5 kg من تحريك الفاصلة خانةً واحدة بدل ثلاث.",
+        "apres": "الخطأ الشائع 3,5 kg من تحريك الفاصلة خانتين (القسمة على 100) بدل ثلاث."
+      },
+      "arbitrage": "confirmé par la session (t → kg : trois rangs ; 350 ÷ 10 = 35, ÷ 100 = 3,5)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Le sens de la soustraction est inversé dans le diagnostic. En arabe, « طرح 75 من 3 » signifie 3 − 75, alors que le distracteur 72 vient de 75 − 3. P1 et non P0 : la valeur 72 est bien identifiée, seule la formulation est fausse.",
+      "preuve": "«طرح أ من ب» = ب − أ. 3 − 75 = −72, alors que 75 − 3 = 72, l'option a.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع طرح 75 من 3 مباشرةً (72) دون تحويل المتر إلى صنتيمتر.",
+        "apres": "الخطأ الشائع طرح 3 من 75 مباشرةً (72) دون تحويل المتر إلى صنتيمتر."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 ما هو القيس ولماذا الوحدات؟",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute d'accord : le sujet « قارورةٌ » est féminin, le verbe doit être « تسعه ».",
+      "preuve": "الفاعل «قارورةٌ» مؤنّث حقيقيّ التأنيث اللفظي ومتّصل بالفعل: ما تسعه قارورةٌ.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- نقيس **السعة** باللتر (L): ما يسعه قارورةٌ أو دلو.",
+        "apres": "- نقيس **السعة** باللتر (L): ما تسعه قارورةٌ أو دلوٌ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le piège nommé dans l'explication, oublier de multiplier par le nombre de sacs, mène à 2 500 g, qui n'est pas parmi les options. Le distracteur 6 500 g (4 + 2,5 au lieu de 4 × 2,5) n'est pas expliqué.",
+      "preuve": "2,5 kg = 2 500 g (option absente) ; (4 + 2,5) kg = 6,5 kg = 6 500 g (option d).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع نسيان ضرب الكتلة في عدد الأكياس قبل التحويل.",
+        "apres": "الخطأ الشائع جمع 4 + 2,5 = 6,5 kg (أي 6 500 g) بدل ضرب الكتلة في عدد الأكياس."
+      }
+    },
+    {
+      "lieu": "cours.md § 📏 وحدات الطول وجدول التحويل",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Point à vérifier au rendu, sans certitude. Le cours dit « كلّ وحدةٍ تساوي 10 أضعاف التي على يمينها » et « نزلنا خانةً نحو اليمين نضرب في 10 », ce qui suppose km à gauche, comme dans la figure SVG. Mais un tableau markdown dans une page RTL s'affiche avec sa première colonne (km) à droite. Si c'est le cas dans l'application, « يمين » désigne la mauvaise direction.",
+      "preuve": "Tableau source : | km | hm | dam | m | dm | cm | mm |, dont la première colonne s'affiche à droite en contexte dir=rtl. Le SVG, lui, place km à x = 35, à gauche.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "كلّ وحدةٍ تساوي **10 أضعاف** التي على يمينها:",
+        "apres": "كلّ وحدةٍ تساوي **10 أضعاف** الوحدة الأصغر منها مباشرةً:"
+      }
+    }
+  ],
+  "verdict": "Les 43 clés sont justes. Mais le tableau des masses du cours contredit sa propre règle (1 t = 100 kg) et une explication diagnostique faussement son piège (boss #3) : à corriger en priorité."
+}

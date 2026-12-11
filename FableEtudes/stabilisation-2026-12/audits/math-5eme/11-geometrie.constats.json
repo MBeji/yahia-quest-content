@@ -1,0 +1,120 @@
+{
+  "matiere": "math-5eme",
+  "chapitre": "11-geometrie",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "2 P0. (1) Le cours se contredit sur les quadrilatères : le tableau et la définition donnent au losange et au parallélogramme des angles « ليست قائمة », puis le cours affirme que « كلّ مربّعٍ مستطيلٌ ومعيّن » et que le carré, le rectangle et le losange sont des cas particuliers du parallélogramme. (2) La figure intitulée « متساوي الأضلاع » est un triangle isocèle allongé (base 20, côtés 45). Les 9 autres figures ont été re-dérivées et sont vraies : perpendiculaires, parallèles, aigu 38°, obtus 139°, rapporteur 60°, triangle rectangle, losange, parallélogramme, cercle d = 2r, médiatrice au milieu de [AB]. Les exemples numériques sont justes (d = 10 cm, r = 4 cm).",
+    "teste_donc_enseigne": "partiel — deux propriétés testées ne sont pas enseignées : tout point de la médiatrice est équidistant de A et B (04-defi #4 ; le cours ne dit MA = MB que pour le milieu M), et deux droites perpendiculaires à une même droite sont parallèles (02-boss #6). Le « partage d'un angle en deux » (04-defi #1) n'est pas enseigné non plus, mais il se résout par 90 ÷ 2.",
+    "clarte_pour_l_age": "ok — tableaux, figures sous chaque notion, pièges nommés.",
+    "fidelite_fiche": "ok — couvre les droites ∥/⊥, les angles au rapporteur, les triangles, les quadrilatères, le cercle et la médiatrice, sans la somme des angles (exclue par la fiche). La propriété d'équidistance de la médiatrice, citée par la fiche, manque au cours (voir constat)."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔷 الرباعيّات وخاصياتها",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La règle est contradictoire. Le tableau (colonne « الزوايا ») et la phrase « المعيّن … (لكنّ زواياه ليست قائمة) » posent que le losange et le parallélogramme n'ont pas d'angles droits. Or le cours affirme aussitôt que le carré, le rectangle et le losange sont des cas particuliers du parallélogramme, et que « كلّ مربّعٍ مستطيلٌ ومعيّن ». Un carré ne peut pas être un losange « aux angles non droits ». L'une des deux affirmations est donc fausse : avec la définition inclusive, que le cours retient lui-même, c'est « ليست قائمة » qui l'est. 05-entrainement#6 reprend l'affirmation fausse dans son explication.",
+      "preuve": "Définition inclusive retenue par le cours : losange = quadrilatère à 4 côtés égaux, et un carré a 4 côtés égaux, donc un carré est un losange. Or ses angles sont droits. « Les angles d'un losange ne sont pas droits » est donc faux ; c'est « pas nécessairement droits » qui est juste. Même raisonnement pour le parallélogramme, puisque le rectangle est donné comme parallélogramme. Les questions restent justes : 02-boss#3 et 04-defi#6 précisent dans l'énoncé que les angles ne sont pas droits, et 05-entrainement#6 garde sa clé (le carré et le rectangle sont les seuls à avoir toujours 4 angles droits).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة    |\n| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة    |",
+          "apres": "| المعيّن         | 4 أضلاع متساوية                 | ليست قائمة بالضرورة |\n| متوازي الأضلاع   | المتقابلة متوازية ومتساوية      | ليست قائمة بالضرورة |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (لكنّ زواياه ليست قائمة)، نعلّم تساوي أضلاعه بتشريطات:",
+          "apres": "**المعيّن** متوازي أضلاعٍ أضلاعُه الأربعة متساوية (وزواياه ليست قائمة بالضرورة؛ فإن كانت قائمةً فهو مربّع)، نعلّم تساوي أضلاعه بتشريطات:"
+        },
+        {
+          "champ": "exercices/05-entrainement.json#6 explanation",
+          "avant": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمة؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمة (وإن كانت أضلاعُهما متوازية).",
+          "apres": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمةٌ دائمًا؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمةً بالضرورة (وإن كانت أضلاعُهما المتقابلة متوازية)."
+        }
+      ],
+      "arbitrage": "confirmé par la session (côtés de la figure recalculés : 20 / 45,1 / 45,1 avant ; 40 / 39,96 / 39,96 après)",
+      "suite": "corrigé à la main (cours, tableau, explication de 05-entrainement#6)"
+    },
+    {
+      "lieu": "cours.md § 🔺 المثلّثات وأنواعها",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La figure étiquetée « متساوي الأضلاع » est fausse. Sommets (34,72), (14,72), (24,28) : la base mesure 20 et les deux autres côtés environ 45,1. C'est un triangle isocèle très allongé, avec un codage sur deux côtés seulement (le trait sur la base est horizontal, donc invisible). La figure enseigne une forme fausse de l'équilatéral, juste à côté de l'isocèle.",
+      "preuve": "|(14,72)−(34,72)| = 20 ; |(14,72)−(24,28)| = √(10² + 44²) = 45,1 ; |(34,72)−(24,28)| = 45,1. Pour un triangle équilatéral de côté 40 posé sur (14,72)–(54,72), le sommet est en (34 ; 72 − 40·√3/2) = (34 ; 37,4). Vérification : √(20² + 34,6²) = 40.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<polygon points=\"34,72 14,72 24,28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M 17 51 l 6 2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M 31 51 l -6 2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M 22 72 l 0 0\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><line x1=\"22\" y1=\"70\" x2=\"26\" y2=\"70\" stroke=\"#1f2937\" stroke-width=\"1.5\"/>",
+        "apres": "<polygon points=\"14,72 54,72 34,37.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><path d=\"M 21.4 53.2 L 26.6 56.2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M 41.4 56.2 L 46.6 53.2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><line x1=\"34\" y1=\"69\" x2=\"34\" y2=\"75\" stroke=\"#1f2937\" stroke-width=\"1.5\"/>"
+      },
+      "arbitrage": "confirmé par la session (côtés de la figure recalculés : 20 / 45,1 / 45,1 avant ; 40 / 39,96 / 39,96 après)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Le cours définit « متساوي الساقين : له ضلعان متساويان ». Un triangle 6/6/6 a bien deux côtés égaux, donc le distracteur « متساوي الساقين » est vrai au sens littéral de la définition du cours. La clé « متساوي الأضلاع » est seulement la réponse la plus précise, et l'énoncé ne demande pas la plus précise.",
+      "preuve": "6 = 6 : la condition « له ضلعان متساويان » est remplie. Comparer 01-pratique#5, dont l'explication écrit « ضلعان متساويان فقط » : c'est bien le « seulement » qui distingue l'isocèle strict.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "مثلّثٌ أطوالُ أضلاعه 6 cm و6 cm و6 cm. ما نوعُه حسب الأضلاع؟",
+        "apres": "مثلّثٌ أطوالُ أضلاعه 6 cm و6 cm و6 cm. ما أدقُّ وصفٍ له حسب الأضلاع؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📐 الموسّط العمودي لقطعة",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "04-defi#4 teste que tout point M de la médiatrice vérifie MA = MB. Le cours n'enseigne pas cette propriété : il ne parle que de MA = MB pour le milieu M, sous la même lettre, ce qui ajoute une confusion. La fiche cite pourtant la médiatrice comme « ensemble équidistant ».",
+      "preuve": "Les seules occurrences de « MA = MB » dans cours.md concernent le milieu M de [AB]. Aucune phrase n'étend l'égalité à un point quelconque de la médiatrice.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ الفخّ الشائع: مستقيمٌ يمرّ بالمنتصف لكنّه **مائل**",
+        "apres": "> 🗡️ خاصيّة: كلُّ نقطةٍ N من الموسّط العمودي لـ[AB] تبعُد البُعدَ نفسَه عن A وعن B: NA = NB، وليس المنتصفُ وحدَه.\n\n> ⚠️ الفخّ الشائع: مستقيمٌ يمرّ بالمنتصف لكنّه **مائل**"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📏 المستقيمان المتوازيان والمتعامدان",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "02-boss#6 teste que deux droites perpendiculaires à une même droite sont parallèles. Le cours n'énonce pas cette propriété.",
+      "preuve": "La section ne contient que les définitions de ⊥ et de ∥ et le tracé à l'équerre glissée sur la règle. La propriété n'apparaît nulle part dans cours.md ni dans resume.md.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ مثالٌ من الحياة: حافّتا المسطرة **متوازيتان**، وحافّتا الكتاب المتجاورتان **متعامدتان**.",
+        "apres": "> 🗡️ مثالٌ من الحياة: حافّتا المسطرة **متوازيتان**، وحافّتا الكتاب المتجاورتان **متعامدتان**.\n\n> 💡 خاصيّة: إذا كان مستقيمان عموديّين على مستقيمٍ ثالثٍ نفسِه فهما **متوازيان**: (د1) ⊥ (د) و(د2) ⊥ (د) ⟹ (د1) ∥ (د2). لذلك نرسم المتوازيَ بإزلاق الكوس على المسطرة."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« قُسّمت بنصفٍ إلى زاويتين متساويتين » est fautif : « بنصفٍ » ne veut rien dire ici (on attendrait « إلى نصفين » ou « بمنصّفها »). C'est une faute de langue dans l'énoncé d'une matière non linguistique.",
+      "preuve": "التركيب السليم: «قُسّمت إلى زاويتين متساويتين» (أو «قُسّمت نصفين»)؛ الباء مع «نصف» لا تؤدّي معنى القسمة.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "زاويةٌ قيسُها 90° قُسّمت بنصفٍ إلى زاويتين متساويتين. ما نوعُ كلِّ زاوية ناتجة؟",
+        "apres": "زاويةٌ قيسُها 90° قُسّمت إلى زاويتين متساويتين. ما نوعُ كلِّ زاويةٍ ناتجة؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'énoncé parle de « القطعة الملوّنة », mais le rayon est tracé en #1f2937 (gris foncé) et le cercle en currentColor, sombre lui aussi : aucun segment n'est réellement coloré. La parenthèse de l'énoncé lève l'ambiguïté.",
+      "preuve": "SVG : line stroke=\"#1f2937\" ; circle stroke=\"currentColor\".",
+      "correction": {
+        "champ": "prompt",
+        "avant": "ما اسمُ القطعة الملوّنة (من المركز إلى نقطةٍ على الدائرة)؟",
+        "apres": "ما اسمُ القطعة المرسومة (من المركز إلى نقطةٍ على الدائرة)؟"
+      }
+    }
+  ],
+  "verdict": "Les 35 clés sont justes. Mais le cours se contredit sur le losange et le parallélogramme (« angles non droits » contre « tout carré est un losange »), sa figure d'équilatéral est un isocèle, et deux propriétés testées ne sont pas enseignées : chapitre à corriger avant d'être déclaré sain."
+}

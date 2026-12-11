@@ -1,0 +1,93 @@
+{
+  "matiere": "english-6eme",
+  "chapitre": "04-caring",
+  "questions_auditees": 57,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque exemple, piège et « vérifie » re-dérivé (possessifs, superlatif old/big/happy, verb+er drive/run, will/won't, impératif/Don't, h muet hour/school/where/dishes/should) ; seule réserve : le tableau des orthographes du superlatif a deux lignes qui se recouvrent (P2)",
+    "teste_donc_enseigne": "deux trous : le verbe « collect » (clé de exercices/06#1, vocabulaire officiel de la leçon 4) et la forme « cared for » (clé de exercices/06#6) ne sont pas enseignés dans cours.md",
+    "clarte_pour_l_age": "ok — phrases courtes, contextes familiers (classe, voisins, animaux), A1",
+    "fidelite_fiche": "ok — les cinq leçons de l'Unit IV (possessifs, superlatif, verb+er, will/won't, impératif/Don't) sont couvertes ; le vocabulaire de la leçon 4 (collect, mop, floor) manque au cours"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-exams-2023-2025-superlative-and-jobs.json#1",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La clé « collect » n'est enseignée nulle part dans cours.md (ni dans resume.md), alors que c'est du vocabulaire officiel de la leçon 4 (fiche : clean / collect / tidy-up / mop…). La liste des actions du cours s'arrête à help, share, wash the dishes, tidy, clean up, come together.",
+      "preuve": "grep « collect » dans cours.md et resume.md : 0 occurrence. Le mot n'apparaît que dans les questions (05-entrainement#1 comme distracteur, 06#1 comme clé).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "The actions of this unit: to **help**, to **share**, to **wash the dishes**, to **tidy** the room, to **clean up** the street, to **come together**.",
+        "apres": "The actions of this unit: to **help**, to **share**, to **wash the dishes**, to **tidy** the room, to **clean up** the street, to **collect** rubbish (pick it up and put it together in the bin), to **come together**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-exams-2023-2025-superlative-and-jobs.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La clé « cared » (every child is loved and cared for) repose sur la forme passive / participe passé « be cared for », jamais enseignée dans le cours (le passé n'arrive qu'à l'unité V). L'élève ne peut que deviner par analogie avec « loved ».",
+      "preuve": "cours.md définit care / take care of, mais ne montre jamais « cared for » ; grep « cared » dans cours.md et resume.md : 0 occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "To **care** means to think about somebody and to do something for them. To **take care of** somebody is to look after them.",
+        "apres": "To **care** means to think about somebody and to do something for them. To **take care of** somebody is to look after them. When other people take care of you, you are **cared for**: _a baby is loved and cared for._"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que « a carpenter » finit par « the same three letters » que builder ; c'est faux (carpen-ter / buil-der) : les deux mots ne partagent que les deux lettres -er de la terminaison étudiée. Clé juste ; erreur périphérique, d'où P1 (doute P0/P1 : c'est une affirmation fausse dans une explication, mais elle ne touche pas la règle testée).",
+      "preuve": "builder se termine par « der », carpenter par « ter » ; la terminaison commune est « er » (2 lettres), qui est d'ailleurs celle de l'énoncé (« the ending -er »).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The word \"a carpenter\" ends in the same three letters but there is no verb carpent behind it,",
+        "apres": "The word \"a carpenter\" ends in the same -er but there is no verb carpent behind it,"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session (précédent C2 : explication ou règle de cours fausse) ; fait vérifié",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏆 The best of all — the superlative",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le tableau des orthographes a deux lignes qui se recouvrent : « ends in a consonant → -est » s'applique aussi à big (qui finit par une consonne), alors que la ligne suivante lui impose le doublement. Un élève qui lit la première ligne seule peut écrire « bigest ».",
+      "preuve": "big finit par la consonne g → ligne 1 donnerait « the bigest », contredite par la ligne 2 « the biggest ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| ends in a consonant      | **-est** | old → the old**est**, young → the young**est** |",
+        "apres": "| ends in two consonants   | **-est** | old → the old**est**, young → the young**est** |"
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 Promises — the future with will and won't",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La consigne du « vérifie » est obscure : « Write the negative promise: Karim, walk in with dirty shoes. » se lit comme un ordre de marcher avec des chaussures sales ; l'idée (Karim promet de ne pas entrer avec des chaussures sales) n'est comprise qu'à la correction.",
+      "preuve": "Lecture littérale : impératif adressé à Karim ; rien ne dit que la phrase de départ est « Karim walks in with dirty shoes ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Write the negative promise: Karim, walk in with dirty shoes. Use the short form.",
+        "apres": "Karim promises not to walk in with dirty shoes. Write his promise in the negative future, with the short form."
+      }
+    },
+    {
+      "lieu": "exercices/07-exam-2026-reading-world-caring-day.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Which word of the text means very happy? » : seul un extrait est cité, et « beautiful » et « special » n'y figurent pas ; l'explication renvoie à des passages (bracelets, présent) que l'élève ne voit pas. Juste et univoque, mais la question ne se suffit pas.",
+      "preuve": "L'extrait cité contient thrilled et wonderful, pas beautiful ni special.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Which word of the text means very happy?",
+        "apres": "Which word means very happy?"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (57/57 en accord) et cours exact ; à corriger : deux notions testées non enseignées (collect, cared for) et une petite erreur dans une explication du quiz."
+}
