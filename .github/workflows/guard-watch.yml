@@ -40,8 +40,9 @@ permissions:
   contents: read
   # Ouvrir, mettre à jour et refermer l'issue de suivi.
   issues: write
-  # Lire les runs des autres workflows.
-  actions: read
+  # Lire les runs des autres workflows ; `write` pour le relais de sauvegarde (R1e) :
+  # dispatcher `db-backup.yml` quand la dernière sauvegarde a ≥ 10 h.
+  actions: write
 
 jobs:
   watch:
@@ -176,6 +177,16 @@ jobs:
       # la même garde, mais le planificateur de GitHub perd des créneaux ; si les six créneaux
       # d'une journée se perdent, c'est ici que la sauvegarde périmée se voit. Placée en dernier
       # et sans `continue-on-error` : un rouge ici rend ce run rouge, que le suivant relève.
+      # Relais (R1e, 2026-12-11) : avant de juger, AGIR — une sauvegarde de ≥ 10 h fait
+      # dispatcher `db-backup` tout de suite, au lieu d'attendre un créneau planifié de
+      # `db-backup` que GitHub peut ne pas livrer. Ne fait jamais rougir ce run (la garde
+      # ci-dessous reste le juge). Récit : en-tête de `backup-relay.sh`.
+      - name: Relais de sauvegarde (≥ 10 h → db-backup dispatché)
+        if: ${{ always() }}
+        env:
+          RELAY_HOURS: "10"
+        run: self/.github/scripts/backup-relay.sh
+
       - name: Fraîcheur de la sauvegarde PROD (≤ 26 h)
         if: ${{ always() }}
         env:
