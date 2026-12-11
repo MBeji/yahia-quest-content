@@ -131,7 +131,7 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 
 | Couple | Fiche / manuel | Contenu | En cours · prochaine action |
 | --- | --- | --- | --- |
-| 5ème de base — maths (`math-5eme`) | ⚠️ `partielle/generation`, 45 % (guide `502503` seul) ; manuel élève `102511` (168 p.) et كرّاس `102509` (30 p.) jamais ouverts | 12/12 chapitres servis sur une fiche sous la barre R-5 | ⏳ A3 — **réservée** le 2026-12-11 par `claude/project-thread-3be6u8` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : compléter la fiche (plages du guide, manuel et cahier), R-7, puis mise à niveau des 12 chapitres sur la fiche |
+| 5ème de base — maths (`math-5eme`) | ✅ `validee-r7/generation` (2026-12-11) : guide `502503` 208/208, manuel `102511` 168/168, cahier `102509` 30/30 ; R-7 sur 211 pages, 14 corrections. 6 bornes renversées (× décimal × décimal, ÷ par décimal, milliards, temps, unités d'aire, angles) ; pourcentage et simplification des fractions hors programme | 12/12 chapitres servis sur l'ancienne fiche ; chapitrage porté à **20** (13 à 20 neufs, manifeste à jour) | ⏳ A3 — **réservée** par `claude/project-thread-3be6u8` : mise à niveau des chapitres 01, 05-11 sur la fiche, puis écriture des chapitres 13 à 20 |
 
 ### Lycée hors Bac
 
