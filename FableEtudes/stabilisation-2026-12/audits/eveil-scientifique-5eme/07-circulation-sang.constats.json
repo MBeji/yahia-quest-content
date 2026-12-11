@@ -1,24 +1,65 @@
 {
-  "matiere": "eveil-scientifique-5eme", "chapitre": "07-circulation-sang", "questions_auditees": 35,
-  "desaccords": 0, "desaccords_leves": [],
-  "cours": {"exactitude": "ok. Figure du cours juste : l'artère pulmonaire est en bleu et la veine pulmonaire en rouge, ce qui est conventionnel, et le piège « انظر إلى الاتّجاه لا إلى لونه » rend cela cohérent. Les trois figures des questions (quiz#5, 03-revision#6, 04-defi#6) ont été vérifiées sur leurs coordonnées : flèches entrantes et sortantes justes, sans contradiction avec l'énoncé.", "teste_donc_enseigne": "ok, sauf la sueur (05-entrainement#4), absente du cours", "clarte_pour_l_age": "ok", "fidelite_fiche": "ok (fiche 5eme-base/eveil.md, وحدة جسم الإنسان : الدورة الدمويّة الصغرى/الكبرى، شريان/وريد ; piège شريان/وريد listé)"},
+  "matiere": "eveil-scientifique-5eme",
+  "chapitre": "07-circulation-sang",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok. Figure du cours juste : l'artère pulmonaire est en bleu et la veine pulmonaire en rouge, ce qui est conventionnel, et le piège « انظر إلى الاتّجاه لا إلى لونه » rend cela cohérent. Les trois figures des questions (quiz#5, 03-revision#6, 04-defi#6) ont été vérifiées sur leurs coordonnées : flèches entrantes et sortantes justes, sans contradiction avec l'énoncé.",
+    "teste_donc_enseigne": "ok, sauf la sueur (05-entrainement#4), absente du cours",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok (fiche 5eme-base/eveil.md, وحدة جسم الإنسان : الدورة الدمويّة الصغرى/الكبرى، شريان/وريد ; piège شريان/وريد listé)"
+  },
   "constats": [
-    {"lieu": "exercices/04-defi.json#3", "gravite": "P1", "categorie": "langue",
-     "constat": "Option clé : le sujet duel est placé avant le verbe, qui doit donc s'accorder au duel. « الرئتان تأخذ » est une faute d'accord ; il faut « الرئتان تأخذان ». L'explication, elle, écrit correctement « تأخذ الرئتان », verbe en tête.",
-     "preuve": "Règle : un verbe placé après son sujet porte le pronom du sujet ; un sujet duel féminin donne تأخذان (comparer, dans le même chapitre, 02-boss#6 : « الرئتان تأخذان الأكسجين »).",
-     "correction": {"champ": "options.c.text", "avant": "الرئتان تأخذ الأكسجين ← الدم يحمله ← القلب يضخّه في الشرايين ← يصل عضلة الساق", "apres": "الرئتان تأخذان الأكسجين ← الدم يحمله ← القلب يضخّه في الشرايين ← يصل عضلة الساق"}},
-    {"lieu": "exercices/02-boss.json#6", "gravite": "P2", "categorie": "formulation",
-     "constat": "L'explication écrit « والدم (تدفعه الدورة الدمويّة) ». C'est le cœur qui pousse le sang, pas « la circulation » : la formulation est approximative, alors que tout le chapitre enseigne « القلب مضخّة ».",
-     "preuve": "cours.md § القلب: المضخّة : « يعمل القلب مضخّةً … فيضخّ الدم ».",
-     "correction": {"champ": "explanation", "avant": "والدم (تدفعه الدورة الدمويّة) ينقله", "apres": "والدم (يضخّه القلب) ينقله"}},
-    {"lieu": "exercices/05-entrainement.json#4", "gravite": "P2", "categorie": "non-enseigne",
-     "constat": "L'énoncé est double (visage rouge ET sueur). La clé n'explique que la rougeur ; la sueur et le refroidissement ne sont pas enseignés dans cours.md et n'apparaissent que dans l'explication. La réponse reste univoque, car les distracteurs sont absurdes.",
-     "preuve": "cours.md : aucune occurrence de عرق / تبريد.",
-     "correction": {"champ": "prompt", "avant": "لماذا يصبح وجه الإنسان أحمر ويتصبّب عرقًا أثناء الجهد الكبير؟", "apres": "لماذا يصبح وجه الإنسان أحمر أثناء الجهد الكبير؟"}},
-    {"lieu": "quiz.json#2 · exercices/02-boss.json#3 · exercices/04-defi.json#3 · exercices/05-entrainement.json#6", "gravite": "P2", "categorie": "forme",
-     "constat": "Indice de forme : la clé est la seule option qui porte une parenthèse justificative (« (دفعات الدم مع نبض القلب) », « (القلب ← الرئتان ← القلب) », « (أخذ الأكسجين وطرح غاز الفحم) ») ou la seule chaîne complète, face à des distracteurs nus.",
-     "preuve": "Constat de forme hors axe principal, relevé sans recherche systématique.",
-     "correction": {"champ": "options", "avant": "parenthèse justificative présente dans la seule clé", "apres": "déplacer la parenthèse dans l'explication, ou en donner une équivalente à chaque distracteur"}}
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Option clé : le sujet duel est placé avant le verbe, qui doit donc s'accorder au duel. « الرئتان تأخذ » est une faute d'accord ; il faut « الرئتان تأخذان ». L'explication, elle, écrit correctement « تأخذ الرئتان », verbe en tête.",
+      "preuve": "Règle : un verbe placé après son sujet porte le pronom du sujet ; un sujet duel féminin donne تأخذان (comparer, dans le même chapitre, 02-boss#6 : « الرئتان تأخذان الأكسجين »).",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "الرئتان تأخذ الأكسجين ← الدم يحمله ← القلب يضخّه في الشرايين ← يصل عضلة الساق",
+        "apres": "الرئتان تأخذان الأكسجين ← الدم يحمله ← القلب يضخّه في الشرايين ← يصل عضلة الساق"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication écrit « والدم (تدفعه الدورة الدمويّة) ». C'est le cœur qui pousse le sang, pas « la circulation » : la formulation est approximative, alors que tout le chapitre enseigne « القلب مضخّة ».",
+      "preuve": "cours.md § القلب: المضخّة : « يعمل القلب مضخّةً … فيضخّ الدم ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والدم (تدفعه الدورة الدمويّة) ينقله",
+        "apres": "والدم (يضخّه القلب) ينقله"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "L'énoncé est double (visage rouge ET sueur). La clé n'explique que la rougeur ; la sueur et le refroidissement ne sont pas enseignés dans cours.md et n'apparaissent que dans l'explication. La réponse reste univoque, car les distracteurs sont absurdes.",
+      "preuve": "cours.md : aucune occurrence de عرق / تبريد.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "لماذا يصبح وجه الإنسان أحمر ويتصبّب عرقًا أثناء الجهد الكبير؟",
+        "apres": "لماذا يصبح وجه الإنسان أحمر أثناء الجهد الكبير؟"
+      }
+    },
+    {
+      "lieu": "quiz.json#2 · exercices/02-boss.json#3 · exercices/04-defi.json#3 · exercices/05-entrainement.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est la seule option qui porte une parenthèse justificative (« (دفعات الدم مع نبض القلب) », « (القلب ← الرئتان ← القلب) », « (أخذ الأكسجين وطرح غاز الفحم) ») ou la seule chaîne complète, face à des distracteurs nus.",
+      "preuve": "Constat de forme hors axe principal, relevé sans recherche systématique.",
+      "correction": {
+        "champ": "options",
+        "avant": "parenthèse justificative présente dans la seule clé",
+        "apres": "déplacer la parenthèse dans l'explication, ou en donner une équivalente à chaque distracteur"
+      }
+    }
   ],
   "verdict": "Chapitre juste : 35 clés sur 35 confirmées, cours exact ; une faute d'accord dans une option (P1) et trois remarques P2."
 }
