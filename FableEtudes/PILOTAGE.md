@@ -133,6 +133,12 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 | --- | --- | --- | --- |
 | 5ème de base — maths (`math-5eme`) | ⚠️ `partielle/generation`, 45 % (guide `502503` seul) ; manuel élève `102511` (168 p.) et كرّاس `102509` (30 p.) jamais ouverts | 12/12 chapitres servis sur une fiche sous la barre R-5 | ⏳ A3 — **réservée** le 2026-12-11 par `claude/project-thread-3be6u8` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : compléter la fiche (plages du guide, manuel et cahier), R-7, puis mise à niveau des 12 chapitres sur la fiche |
 
+### Collège hors concours
+
+| Couple | Fiche / manuel | Contenu | En cours · prochaine action |
+| --- | --- | --- | --- |
+| 7ème de base — français (`french-7eme`) | ✅ `validee-r7` le 2026-12-11, profondeur de génération, 100 % : fiche refaite sur le manuel élève `121707` (232 p., lu en entier, texte et image, sondage 0 écart) ; l'ancienne fiche sur le parascolaire `521702` (hors programme) est remplacée. R-7 par 2 auditeurs opus, escalade en relecture intégrale (12 substantielles, 32 de forme, toutes corrigées). 12 chapitres de plateforme : 6 de langue (dossiers 01-06 gardés, contenu à réécrire sur le manuel) et 6 de lecture et d'écriture (07-12 à écrire), ordre d'affichage entrelacé par module | 6/12 servis sur l'ancienne fiche (parascolaire) | ⏳ **réservée** le 2026-12-11 par `claude/project-thread-po41rm` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : réécrire 01-06 et écrire 07-12 par tranches de 3, auteur par chapitre, audit opus à l'aveugle ; pas de missions d'examen (aucun examen national en 7ème) |
+
 ### Lycée hors Bac
 
 | Couple | Fiche / manuel | Contenu | En cours · prochaine action |
@@ -193,6 +199,7 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 
 ## 6. Historique des sessions
 
+- **2026-12-11 — français 7ème de base, fiche** (`claude/project-thread-po41rm`) : fiche refaite sur le manuel élève `121707` (232 p.), 7 lecteurs opus, R-7 par 2 auditeurs puis relecture intégrale par 3 relecteurs (44 corrections) ; manifeste réécrit en 12 chapitres, registre `validee-r7`. Génération à suivre dans la même session.
 - **2026-10-14 — devoir D34** (session `session_018x5pAMz22vU4Pyc9g78NUm`) : un devoir de contrôle 1 photographié et transmis
   par le propriétaire (« génère les exercices dans la plate-forme ») passe par la salle blanche du gisement : lecture (orchestrateur),
   5 lignes, plan `content:gisement:plan`, auteur sonnet, audit opus à l'aveugle, livraison ; point de sauvegarde
