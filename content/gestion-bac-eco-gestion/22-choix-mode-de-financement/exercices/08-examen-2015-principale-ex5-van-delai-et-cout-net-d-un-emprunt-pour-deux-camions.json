@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La société de M. Ali étudie l'acquisition de deux camions de livraison pour 100 000 D (durée du projet 5 ans, valeur résiduelle nulle, amortissement annuel de 20 000 D, impôt sur les bénéfices de 25 %, taux d'actualisation de 10 %). Financement : apport de 40 000 D et emprunt de 60 000 D, annuité constante de 15 425,55 D ; intérêts : 5 400 ; 4 497,70 ; 3 514,19 ; 2 442,17 ; 1 273,68 D. Coefficients d'actualisation à 10 % pour n = 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921. Quel est le coût net de financement ?",
+      "prompt": "La société de M. Ali étudie l'acquisition de deux camions de livraison pour 100 000 D (durée du projet 5 ans, valeur résiduelle nulle, amortissement annuel de 20 000 D, impôt sur les bénéfices de 25 %, taux d'actualisation de 10 %). Financement : emprunt de 60 000 D, le reste étant autofinancé, annuité constante de 15 425,55 D ; intérêts : 5 400 ; 4 497,70 ; 3 514,19 ; 2 442,17 ; 1 273,68 D. Coefficients d'actualisation à 10 % pour n = 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921. Quel est le coût net de financement ?",
       "options": [
         {
           "id": "a",
@@ -199,11 +199,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un gérant retient un projet si la VAN dépasse 30 000 D, si le délai de récupération ne dépasse pas 3 ans et 6 mois et si le coût de financement est inférieur à 80 000 D. Pour l'acquisition des deux camions, les calculs donnent une VAN d'environ 47 000 D, un délai de récupération d'environ 2 ans et demi et un coût net de financement d'environ 76 000 D. Que décide-t-il ?",
+      "prompt": "Un gérant retient un projet si la VAN dépasse 30 000 D, si le délai de récupération ne dépasse pas 3 ans et 6 mois et si le coût net de financement est inférieur à 80 000 D en valeur absolue. Pour l'acquisition des deux camions, la VAN est supérieure à 30 000 D et le délai inférieur à 3 ans et 6 mois. Financement : camions de 100 000 D, emprunt de 60 000 D, le reste étant autofinancé, annuité constante de 15 425,55 D ; intérêts 5 400 ; 4 497,70 ; 3 514,19 ; 2 442,17 ; 1 273,68 D ; amortissement de 20 000 D par an ; impôt de 25 %. Coefficients d'actualisation à 10 % pour n = 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921. Que décide-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "Rejeté : le coût de financement dépasse la limite de 80 000 D"
+          "text": "Rejeté : le coût net de financement dépasse la limite de 80 000 D"
         },
         {
           "id": "b",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "VAN (environ 47 000 D) supérieure à 30 000 D ; délai (environ 2 ans et demi) inférieur à 3 ans et 6 mois ; coût net de financement (environ 76 000 D) inférieur à 80 000 D. Les trois conditions sont remplies : le projet est retenu ✓. Piège courant : confondre le coût net avec le total des annuités de l'emprunt (77 127,75 D) ou oublier les économies d'impôt, ce qui rapprocherait à tort le coût de la limite.",
+      "explanation": "Coût net : époque 0 = −100 000 + 60 000 = −40 000 D ; flux des années 1 à 5 = annuité de 15 425,55 D, plus économies d'impôt sur les intérêts (25 %) et sur l'amortissement (5 000 D). Actualisés, ils donnent un coût net de 76 089,70 D en valeur absolue, inférieur à 80 000 D. VAN et délai respectent aussi leurs seuils : le projet est retenu ✓. Piège courant : oublier les économies d'impôt (coût supérieur à 80 000 D, donc rejet à tort) ou comparer à 80 000 D le total des annuités (77 127,75 D) au lieu du coût net actualisé.",
       "difficulty": 3
     }
   ]
