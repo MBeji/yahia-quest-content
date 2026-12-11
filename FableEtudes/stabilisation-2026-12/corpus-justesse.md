@@ -563,7 +563,7 @@ aussi dans la version anglaise.
 **Ce que le lot apprend.** Les matières les plus jouées du primaire tiennent sur les clés (une réponse fausse sur
 1 406 questions de la 1ʳᵉ à la 6ᵉ) mais pas sur la finition : `math-5eme` 11,6 %, `math-4eme` 9,1 %, `arabic-1ere`
 9,5 %, `arabic-4eme` 14,3 % de défauts majeurs. Sortent 🟢 : `arabic-6eme` (1,4 %), `eveil-scientifique-6eme` (0,8 %),
-`anglais-b1` (1,4 %) ; `english` 9ᵉ (2,3 %, 0 P0) et `math-6eme` (4,4 %, 0 P0, 0 désaccord sur 204 questions) sont
+`svt` 9ᵉ (1,4 %) et `anglais-b1` (1,4 %) ; `english` 9ᵉ (2,3 %, 0 P0) et `math-6eme` (4,4 %, 0 P0, 0 désaccord sur 204 questions) sont
 🟠 de peu. **Les pistes libres d'anglais sont le point faible du lot** : `anglais-b2` 20,0 % [12,3 ; 30,8],
 `anglais-c1` 18,6 %, `anglais-donjon` 10,3 % avec une réponse fausse, `anglais-c2` 10,0 % — règles trop absolues qui
 font condamner des phrases correctes, énoncés cassés par un outil de gabarit. Aucune matière 🔴.
