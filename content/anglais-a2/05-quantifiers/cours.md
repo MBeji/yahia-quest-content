@@ -7,7 +7,7 @@
 Before you can say _how much_ of something you have, you must know **what kind** of noun it is.
 
 - **Countable nouns** can be counted one by one. They have a plural and can take _a / an_ and a number: _a book, two books, three friends._
-- **Uncountable nouns** are seen as a single mass — no plural, no _a / an_, and they take a **singular verb**: _water, money, rice, music, time, information, advice, bread, homework._
+- **Uncountable nouns** are seen as a single mass — no plural, no _a / an_, and they take a **singular verb**: _water, money, rice, music, time, information, advice, bread, homework, furniture, traffic._ To count them, use a unit: _a piece of furniture, two pieces of advice._
 
 _I have **two books** and **a little money**. The **information** **is** useful (not ~~informations are~~)._
 
@@ -51,6 +51,8 @@ Both mean "a small quantity", and again the noun type decides.
 - **a little** + uncountable: _a little milk, a little time._
 
 _We have **a few** eggs and **a little** flour, so we can bake a cake._
+
+Without _a_, **few** and **little** sound negative — they mean "not many / not much": _**Few** students passed — only three out of twenty._ And **several** + countable plural means "more than two, but not many": _She speaks **several** languages._
 
 > 🗡️ Tip: think _a **few f**riends_ (both start with the same family of countable, plural ideas) and _a **little l**iquid_ — _little_ pairs with the mass nouns like milk, water and time.
 

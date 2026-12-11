@@ -1,0 +1,79 @@
+{
+  "matiere": "anglais-a2",
+  "chapitre": "05-quantifiers",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — countable/uncountable, some/any (+ some in offers/requests), much/many/a lot of, a few/a little, how much/how many all re-checked",
+    "teste_donc_enseigne": "gaps: 'few' without a (negative meaning) and 'several' are keys but never taught; 'furniture' and 'traffic' are tested as uncountable but absent from the course's list",
+    "clarte_pour_l_age": "ok for A2 (the 'a few friends' mnemonic is muddled, P3)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔮 a few vs a little",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Two items key on quantifiers the course never teaches: 'few' without a, meaning 'not many' (04-defi #3 'many / few', 05-drill #6 'Few of the students passed'), and 'several' (02-revision #6). A learner who only read cours.md knows only 'a few' = a small number and cannot choose 'few' or 'several' knowingly.",
+      "preuve": "cours.md mentions few only as 'a few'; 'several' does not occur in cours.md or resume.md. Keys themselves are correct: 3 out of 20 → 'Few of the students'; 'many people … few of them stayed'; three languages → 'several'.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_We have **a few** eggs and **a little** flour, so we can bake a cake._",
+        "apres": "_We have **a few** eggs and **a little** flour, so we can bake a cake._\n\nWithout _a_, **few** and **little** sound negative — they mean \"not many / not much\": _**Few** students passed — only three out of twenty._ And **several** + countable plural means \"more than two, but not many\": _She speaks **several** languages._"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 Two kinds of noun",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "04-defi #2 (furniture → never 'furnitures', 'pieces of furniture') and 04-defi #5 (traffic, never 'many traffic') test that furniture and traffic are uncountable, but the course's list of uncountable nouns does not include them — the classic false friends for learners whose language counts them.",
+      "preuve": "The list in § Two kinds of noun reads water, money, rice, music, time, information, advice, bread, homework; 'furniture', 'traffic' and 'a piece of' appear nowhere in cours.md.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_water, money, rice, music, time, information, advice, bread, homework._",
+        "apres": "_water, money, rice, music, time, information, advice, bread, homework, furniture, traffic._ To count them, use a unit: _a piece of furniture, two pieces of advice._"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-drill.json#5",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "The explanation names options by position ('The error is in the third sentence', 'The first…', 'The second…', 'The fourth…'); options are shuffled at display, so the ordinals point at random sentences.",
+      "preuve": "Options are reordered per attempt (shuffleOptions); 'the third sentence' is only option c in authoring order.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The error is in the third sentence: information is uncountable and never has a plural — there is no form informations. The correct sentence is they didn't give us any information. The first uses a few correctly with the countable minutes. The second uses much correctly with the uncountable sugar. The fourth uses a little correctly with the uncountable time.",
+        "apres": "The error is \"They didn't give us any informations\": information is uncountable and never has a plural — there is no form informations. The correct sentence is They didn't give us any information. \"She has a few minutes to spare\" uses a few correctly with the countable minutes, \"There isn't much sugar in the bowl\" uses much correctly with the uncountable sugar, and \"We need a little more time\" uses a little correctly with the uncountable time."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "The explanation rejects 'many / much' and 'much / a little' for the wrong reason ('many/much usually appear in questions and negatives'); the real errors are 'many pepper' (many + uncountable), 'much tomatoes' and 'a little tomatoes' (uncountable quantifier + countable plural).",
+      "preuve": "'This soup needs many pepper but only much tomatoes' — both mismatched; 'needs much pepper but only a little tomatoes' — 'a little tomatoes' mismatched.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Pepper is uncountable → a little pepper; tomatoes is a countable plural → a few tomatoes. So it is a little / a few. \"a few / a little\" reverses the two, and \"many / much\"/\"much / a little\" misuse many/much, which usually appear in questions and negatives.",
+        "apres": "Pepper is uncountable → a little pepper; tomatoes is a countable plural → a few tomatoes. So it is a little / a few. \"a few / a little\" reverses the two, \"many / much\" puts many on uncountable pepper and much on countable tomatoes, and \"much / a little\" puts a little on countable tomatoes."
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 a few vs a little",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "The mnemonic 'a few friends (both start with the same family of countable, plural ideas)' does not make sense as written.",
+      "preuve": "'f' of few/friends is not a 'family of countable ideas'.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ Tip: think _a **few f**riends_ (both start with the same family of countable, plural ideas) and _a **little l**iquid_ — _little_ pairs with the mass nouns like milk, water and time.",
+        "apres": "> 🗡️ Tip: think _a **few f**riends_ (things you can count) and _a **little l**iquid_ (a mass you cannot count) — _little_ pairs with mass nouns like milk, water and time."
+      }
+    }
+  ],
+  "verdict": "Keys all correct (35/35 blind agreement) and the course is accurate; add 'few/several' and the furniture/traffic nouns to the course, and fix one ordinal-based explanation."
+}

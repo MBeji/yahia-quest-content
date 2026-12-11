@@ -1,90 +1,95 @@
 {
- "matiere": "anglais-a1",
- "chapitre": "02-present-simple",
- "questions_auditees": 35,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "ok — every rule, example and trap re-derived (third-person -s, -es/-ies spelling, don't/doesn't + base verb, do/does questions, short answers, frequency adverbs before main verb / after be)",
-  "teste_donc_enseigne": "one gap: 'either … or' proximity agreement (04-defi #5) is never taught",
-  "clarte_pour_l_age": "ok for A1",
-  "fidelite_fiche": "sans fiche (gradeSlug null)"
- },
- "constats": [
-  {
-   "lieu": "exercices/04-defi.json#5",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "Tests agreement with 'either … or' (verb agrees with the nearest subject). The course never mentions either/or or proximity agreement, and the notion is above A1 (it is a B1/B2 point). Key 'open' is right, but the student cannot learn it from cours.md.",
-   "preuve": "cours.md sections: uses, basic form, -s spelling, negative, questions, frequency adverbs — no occurrence of 'either', 'or' agreement, or compound subjects. Key itself correct: nearest subject 'his brothers' is plural → 'open'.",
-   "correction": [
+  "matiere": "anglais-a1",
+  "chapitre": "02-present-simple",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — every rule, example and trap re-derived (third-person -s, -es/-ies spelling, don't/doesn't + base verb, do/does questions, short answers, frequency adverbs before main verb / after be)",
+    "teste_donc_enseigne": "one gap: 'either … or' proximity agreement (04-defi #5) is never taught",
+    "clarte_pour_l_age": "ok for A1",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
     {
-     "champ": "prompt",
-     "avant": "Complete: \"Either Sami or his brothers ___ the shop in the morning.\"",
-     "apres": "Complete: \"Sami and his brothers ___ the shop every morning.\""
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Tests agreement with 'either … or' (verb agrees with the nearest subject). The course never mentions either/or or proximity agreement, and the notion is above A1 (it is a B1/B2 point). Key 'open' is right, but the student cannot learn it from cours.md.",
+      "preuve": "cours.md sections: uses, basic form, -s spelling, negative, questions, frequency adverbs — no occurrence of 'either', 'or' agreement, or compound subjects. Key itself correct: nearest subject 'his brothers' is plural → 'open'.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Complete: \"Either Sami or his brothers ___ the shop in the morning.\"",
+          "apres": "Complete: \"Sami and his brothers ___ the shop every morning.\""
+        },
+        {
+          "champ": "explanation",
+          "avant": "With \"either … or …\", the verb agrees with the nearest subject — here \"his brothers\" (plural), so use the base verb: open. \"opens\" would agree with a singular subject (the trap is the nearby \"Sami\"), and \"is opening\"/\"to open\" are not present-simple forms.",
+          "apres": "\"Sami and his brothers\" is a plural subject (= they), so use the base verb with no -s: Sami and his brothers open the shop every morning. \"opens\" is the trap — the singular name \"Sami\" is closest to the verb, but the whole subject is plural; \"is opening\" and \"to open\" are not present-simple forms."
+        }
+      ],
+      "suite": "corrigé"
     },
     {
-     "champ": "explanation",
-     "avant": "With \"either … or …\", the verb agrees with the nearest subject — here \"his brothers\" (plural), so use the base verb: open. \"opens\" would agree with a singular subject (the trap is the nearby \"Sami\"), and \"is opening\"/\"to open\" are not present-simple forms.",
-     "apres": "\"Sami and his brothers\" is a plural subject (= they), so use the base verb with no -s: Sami and his brothers open the shop every morning. \"opens\" is the trap — the singular name \"Sami\" is closest to the verb, but the whole subject is plural; \"is opening\" and \"to open\" are not present-simple forms."
-    }
-   ]
-  },
-  {
-   "lieu": "exercices/04-defi.json#6",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Explanation is garbled: it calls 'she study French?' correct (an ungrammatical fragment) and refers to the other pairs as 'he live', 'they work', 'you like tea?' — remnants of option labels stripped out. A learner reads 'Only \"she study French?\" is correct', which teaches the wrong form.",
-   "preuve": "Option c is '\"Does she study French?\" — \"No, she doesn't.\"'; the explanation quotes a truncated fragment instead of the full pair.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "Only \"she study French?\" is correct: a question with Does is answered with does/doesn't — No, she doesn't. \"he live\" mismatches the auxiliary (he → does, so \"Yes, he does\"), \"they work\" uses does with they (should be \"they do\"), and \"you like tea?\" repeats the main verb instead of the auxiliary (should be \"Yes, I do\").",
-    "apres": "Only \"Does she study French?\" — \"No, she doesn't.\" is correct: a question with Does is answered with does/doesn't. \"Yes, he do\" mismatches the auxiliary (he → \"Yes, he does\"), \"Yes, they does\" uses does with they (should be \"Yes, they do\"), and \"Yes, I likes\" repeats the main verb instead of the auxiliary (should be \"Yes, I do\")."
-   }
-  },
-  {
-   "lieu": "exercices/04-defi.json#4",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Explanation garbled in the same way: '\"always\" misplaces \"always\"' and '\"does\" wrongly adds does' — option labels replaced by single words, so the sentence does not say which distractor is meant.",
-   "preuve": "Distractors are 'My mother goes always to the market on Fridays.' and 'My mother does goes to the market on Fridays.'; the explanation names neither.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "\"My mother\" = she, and go takes -es: My mother goes to the market. \"go\" forgets the -s, \"always\" misplaces \"always\" (it must come before the verb: always goes), and \"does\" wrongly adds does to an affirmative sentence and keeps the -s.",
-    "apres": "\"My mother\" = she, and go takes -es: My mother goes to the market. \"My mother go\" forgets the -s, \"goes always\" misplaces the adverb (it must come before the verb: always goes), and \"does goes\" wrongly adds does to an affirmative sentence and keeps the -s."
-   }
-  },
-  {
-   "lieu": "exercices/01-pratique.json#3",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Distractor 'stud/ying' is a non-word with a slash — filler that no learner would choose; it tests nothing.",
-   "preuve": "No misconception produces 'stud/ying'.",
-   "correction": [
-    {
-     "champ": "options.d.text",
-     "avant": "stud/ying",
-     "apres": "studying"
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Explanation is garbled: it calls 'she study French?' correct (an ungrammatical fragment) and refers to the other pairs as 'he live', 'they work', 'you like tea?' — remnants of option labels stripped out. A learner reads 'Only \"she study French?\" is correct', which teaches the wrong form.",
+      "preuve": "Option c is '\"Does she study French?\" — \"No, she doesn't.\"'; the explanation quotes a truncated fragment instead of the full pair.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Only \"she study French?\" is correct: a question with Does is answered with does/doesn't — No, she doesn't. \"he live\" mismatches the auxiliary (he → does, so \"Yes, he does\"), \"they work\" uses does with they (should be \"they do\"), and \"you like tea?\" repeats the main verb instead of the auxiliary (should be \"Yes, I do\").",
+        "apres": "Only \"Does she study French?\" — \"No, she doesn't.\" is correct: a question with Does is answered with does/doesn't. \"Yes, he do\" mismatches the auxiliary (he → \"Yes, he does\"), \"Yes, they does\" uses does with they (should be \"Yes, they do\"), and \"Yes, I likes\" repeats the main verb instead of the auxiliary (should be \"Yes, I do\")."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : l'explication donne pour correct le fragment fautif « she study French? »",
+      "suite": "corrigé"
     },
     {
-     "champ": "explanation",
-     "avant": "With we (plural), use the base verb: We study English. The -ies spelling (\"studies\") belongs only to he/she/it, \"studys\" is never correct, and \"stud/ying\" is not a word.",
-     "apres": "With we (plural), use the base verb: We study English. The -ies spelling (\"studies\") belongs only to he/she/it, \"studys\" is never correct, and \"studying\" is the -ing form, which needs be (We are studying)."
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explanation garbled in the same way: '\"always\" misplaces \"always\"' and '\"does\" wrongly adds does' — option labels replaced by single words, so the sentence does not say which distractor is meant.",
+      "preuve": "Distractors are 'My mother goes always to the market on Fridays.' and 'My mother does goes to the market on Fridays.'; the explanation names neither.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "\"My mother\" = she, and go takes -es: My mother goes to the market. \"go\" forgets the -s, \"always\" misplaces \"always\" (it must come before the verb: always goes), and \"does\" wrongly adds does to an affirmative sentence and keeps the -s.",
+        "apres": "\"My mother\" = she, and go takes -es: My mother goes to the market. \"My mother go\" forgets the -s, \"goes always\" misplaces the adverb (it must come before the verb: always goes), and \"does goes\" wrongly adds does to an affirmative sentence and keeps the -s."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Distractor 'stud/ying' is a non-word with a slash — filler that no learner would choose; it tests nothing.",
+      "preuve": "No misconception produces 'stud/ying'.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "stud/ying",
+          "apres": "studying"
+        },
+        {
+          "champ": "explanation",
+          "avant": "With we (plural), use the base verb: We study English. The -ies spelling (\"studies\") belongs only to he/she/it, \"studys\" is never correct, and \"stud/ying\" is not a word.",
+          "apres": "With we (plural), use the base verb: We study English. The -ies spelling (\"studies\") belongs only to he/she/it, \"studys\" is never correct, and \"studying\" is the -ing form, which needs be (We are studying)."
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § ⚡ The basic form — and the third-person -s",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "The example line opens with an escaped underscore '\\_' and never closes the italics, so a literal '_' is displayed before 'I work'.",
+      "preuve": "Line reads '\\_I **work**. …' — the other example lines use a matching pair of '_'.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "\\_I **work**. You **work**. We **work**. They **work**. → But: He **works**. She **works**. It **works**.",
+        "apres": "_I **work**. You **work**. We **work**. They **work**. → But: He **works**. She **works**. It **works**._"
+      }
     }
-   ]
-  },
-  {
-   "lieu": "cours.md § ⚡ The basic form — and the third-person -s",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "The example line opens with an escaped underscore '\\_' and never closes the italics, so a literal '_' is displayed before 'I work'.",
-   "preuve": "Line reads '\\_I **work**. …' — the other example lines use a matching pair of '_'.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "\\_I **work**. You **work**. We **work**. They **work**. → But: He **works**. She **works**. It **works**.",
-    "apres": "_I **work**. You **work**. We **work**. They **work**. → But: He **works**. She **works**. It **works**._"
-   }
-  }
- ],
- "verdict": "Keys all correct (35/35 blind agreement); course accurate; fix one untaught above-level item (either/or) and two garbled explanations in the challenge."
+  ],
+  "verdict": "Keys all correct (35/35 blind agreement); course accurate; fix one untaught above-level item (either/or) and two garbled explanations in the challenge."
 }
