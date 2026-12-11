@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "En 2019, la société SOLTAN MEUBLE vend en janvier pour 339 150 D TTC. Les clients règlent 30 % au comptant, 35 % à 1 mois et le reste à 2 mois. Quel est l'encaissement de janvier sur ces ventes ?",
+      "prompt": "En 2019, la société SOLTAN MEUBLE vend en janvier pour 339 150 D TTC (TVA 19 %). Les clients règlent 30 % au comptant, 35 % à 1 mois et le reste à 2 mois. Quel est l'encaissement de janvier sur ces ventes ?",
       "options": [
         {
           "id": "a",
@@ -39,7 +39,7 @@
         },
         {
           "id": "b",
-          "text": "85 500 D"
+          "text": "220 447,50 D"
         },
         {
           "id": "c",
@@ -51,32 +51,8 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Seul le comptant est encaissé le mois de la vente, sur le montant toutes taxes comprises : 30 % × 339 150 = 101 745 D ✓. Piège courant : prendre la part à un mois (118 702,50 D), calculer sur le hors taxes de 285 000 D (85 500 D) ou encaisser les 70 % différés (237 405 D).",
+      "explanation": "Seul le comptant est encaissé le mois de la vente, sur le montant toutes taxes comprises : 30 % × 339 150 = 101 745 D ✓. Piège courant : prendre la part à un mois (118 702,50 D), cumuler le comptant et la part à 1 mois (220 447,50 D) ou encaisser les 70 % différés (237 405 D).",
       "difficulty": 2
-    },
-    {
-      "prompt": "En février 2019, la société SOLTAN MEUBLE a une TVA collectée de 53 770 D, une TVA déductible de 26 600 D sur achats et de 7 125 D sur autres charges, et un crédit de TVA antérieur de 17 575 D. Quelle TVA reste à décaisser (en mars) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "20 045 D"
-        },
-        {
-          "id": "b",
-          "text": "2 470 D"
-        },
-        {
-          "id": "c",
-          "text": "37 620 D"
-        },
-        {
-          "id": "d",
-          "text": "29 070 D"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "TVA à payer = collectée − déductible − crédit antérieur = 53 770 − (26 600 + 7 125) − 17 575 = 2 470 D ✓. Piège courant : oublier d'imputer le crédit antérieur (20 045 D), l'ajouter au lieu de le retrancher (37 620 D) ou oublier la TVA sur achats (29 070 D).",
-      "difficulty": 3
     },
     {
       "prompt": "La société SOLTAN MEUBLE vend pour 339 150 D TTC en janvier et 336 770 D TTC en février ; ses clients règlent 30 % au comptant, 35 % à 1 mois et le reste à 2 mois. Elle a aussi une créance de 81 634 D à encaisser en février. Quel est son encaissement de février ?",
@@ -123,7 +99,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En mars, on paie 40 % des achats de mars (66 640 D) et 60 % de ceux de janvier (99 960 D), plus les autres charges et la TVA : 68 625 + 66 640 + 99 960 + 2 470 = 237 695 D ✓. Piège courant : oublier le solde des achats de janvier (137 735 D), ajouter des dettes fournisseurs de 55 440 D déjà soldées en février (293 135 D) ou payer tous les achats de mars (337 655 D).",
+      "explanation": "En mars, on paie 40 % des achats de mars (66 640 D) et 60 % de ceux de janvier (99 960 D), plus les autres charges et la TVA : 68 625 + 66 640 + 99 960 + 2 470 = 237 695 D ✓. Piège courant : oublier le solde des achats de janvier (137 735 D), ajouter les dettes fournisseurs de 55 440 D déjà soldées en janvier (293 135 D) ou payer tous les achats de mars (337 655 D).",
       "difficulty": 3
     },
     {
@@ -147,15 +123,15 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Encaissements = 163 268 + 101 745 ; décaissements = 55 440 + 68 625 + 66 640 + 238 000 + 19 950. Trésorerie finale = 180 000 + encaissements − décaissements ✓ : légèrement négative, l'investissement absorbant la trésorerie. Piège courant : changer le signe, oublier l'investissement (+234 358 D) ou une autre sortie de caisse (+51 798 D).",
+      "explanation": "Encaissements = 163 268 + 101 745 ; décaissements = 55 440 (dettes fournisseurs) + 68 625 + 66 640 + 238 000 + 19 950. Trésorerie finale = 180 000 + encaissements − décaissements ✓ : légèrement négative, l'investissement absorbant la trésorerie. Piège courant : changer le signe, oublier l'investissement (+234 358 D) ou une autre sortie de caisse (+51 798 D).",
       "difficulty": 3
     },
     {
-      "prompt": "La trésorerie prévisionnelle de la société SOLTAN MEUBLE est légèrement négative à la fin de janvier, à cause d'un gros investissement, puis nettement positive en février et en mars. Quel conseil est le plus adapté ?",
+      "prompt": "La trésorerie prévisionnelle de la société SOLTAN MEUBLE est tendue en janvier à cause d'un gros investissement, puis redevient nettement excédentaire en février et en mars. Quel conseil est le plus adapté ?",
       "options": [
         {
           "id": "a",
-          "text": "Couvrir le court déficit de janvier par un découvert, puis placer les excédents"
+          "text": "Couvrir la tension de janvier par un découvert, puis placer les excédents"
         },
         {
           "id": "b",
@@ -167,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "Réduire immédiatement les ventes à crédit pour augmenter le déficit de trésorerie"
+          "text": "Augmenter le capital dès janvier pour couvrir l'ensemble du trimestre"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un déficit court et faible, suivi d'excédents, relève d'un financement à court terme : un découvert d'un mois coûte peu et les excédents de février et mars peuvent être placés ✓. Un emprunt à long terme serait disproportionné ; retarder le paiement des fournisseurs d'autant dégrade la relation commerciale ; réduire le crédit client améliore la trésorerie au lieu de la dégrader. Piège courant : prendre un financement long pour un besoin passager.",
+      "explanation": "Une tension passagère, suivie d'excédents, relève d'un financement à court terme : un découvert d'un mois coûte peu et les excédents de février et mars peuvent être placés ✓. Un emprunt à long terme serait disproportionné ; retarder le paiement des fournisseurs d'autant dégrade la relation commerciale ; augmenter le capital pour un besoin d'un mois mobilise des fonds durables, bien plus que nécessaire. Piège courant : prendre un financement long pour un besoin passager.",
       "difficulty": 3
     }
   ]

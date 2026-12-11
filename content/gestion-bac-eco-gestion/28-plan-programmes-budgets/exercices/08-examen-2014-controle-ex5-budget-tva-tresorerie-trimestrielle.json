@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "238 500 D"
+          "text": "113 400 D"
         },
         {
           "id": "c",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La TVA de février est payée en mars : 342 000 − (75 600 + 37 800) = 228 600 D ✓. Piège courant : reprendre la TVA de mars, payable en avril (238 500 D), payer la TVA collectée sans déduction (342 000 D) ou oublier la TVA sur les autres charges (266 400 D).",
+      "explanation": "La TVA de février est payée en mars : 342 000 − (75 600 + 37 800) = 228 600 D ✓. Piège courant : ne donner que la TVA déductible (113 400 D), payer la TVA collectée sans déduction (342 000 D) ou oublier la TVA sur les autres charges (266 400 D).",
       "difficulty": 3
     },
     {
-      "prompt": "Les ventes TTC de la société sont de 2 124 000 D en janvier et 2 242 000 D en février ; 10 % des clients paient au comptant, les autres à 60 jours. Les clients du 31 décembre 2013 doivent 650 000 D en janvier et 550 000 D en février. Quel est l'encaissement de février (hors emprunt) ?",
+      "prompt": "Les ventes TTC de la société sont de 2 124 000 D en janvier et 2 242 000 D en février ; 10 % des clients paient au comptant, les autres à 60 jours. Les clients du 31 décembre 2013 doivent 650 000 D en janvier et 550 000 D en février. Quel est l'encaissement de février ?",
       "options": [
         {
           "id": "a",
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Décaissements de janvier 2014 : autres charges diverses TTC 236 000 D ; investissement TTC 177 000 D ; TVA de décembre 56 520 D ; fournisseurs de décembre 236 000 D ; salaires nets 250 000 D ; CNSS de décembre 125 000 D ; impôts sur salaires de décembre 27 000 D. Les achats de janvier se paient à 60 jours. Quel est le total des décaissements de janvier ?",
+      "prompt": "Décaissements de janvier 2014 : autres charges diverses TTC 236 000 D ; investissement TTC 177 000 D ; TVA de décembre 56 520 D ; fournisseurs de décembre 236 000 D ; salaires nets 250 000 D ; CNSS de décembre 125 000 D ; impôts sur salaires de décembre 27 000 D. Les achats de janvier (472 000 D TTC) se paient à 60 jours ; les charges sociales de janvier (75 000 D) sont payables le mois qui suit le trimestre. Quel est le total des décaissements de janvier ?",
       "options": [
         {
           "id": "a",
@@ -148,6 +148,30 @@
       ],
       "correctOption": "d",
       "explanation": "On additionne uniquement ce qui sort en janvier : 236 000 + 177 000 + 56 520 + 236 000 + 250 000 + 125 000 + 27 000 = 1 107 520 D ✓. Les achats de janvier sont payés en mars, et les charges sociales de janvier après le trimestre. Piège courant : y inclure les charges sociales de janvier (1 182 520 D) ou les achats de janvier (1 579 520 D), ou oublier les fournisseurs de décembre (871 520 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au 1er janvier 2014, la trésorerie de la société est de −75 000 D. Encaissements de janvier : 10 % des ventes TTC de janvier (2 124 000 D) au comptant, 650 000 D de créances de décembre et 75 000 D d'emprunt. Décaissements de janvier : autres charges diverses TTC 236 000 D ; investissement TTC 177 000 D ; TVA de décembre 56 520 D ; fournisseurs de décembre 236 000 D ; salaires nets 250 000 D ; CNSS de décembre 125 000 D ; impôts sur salaires de décembre 27 000 D. Quelle est la trésorerie finale de janvier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−170 120 D"
+        },
+        {
+          "id": "b",
+          "text": "−245 120 D"
+        },
+        {
+          "id": "c",
+          "text": "−95 120 D"
+        },
+        {
+          "id": "d",
+          "text": "−320 120 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Encaissements = 212 400 + 650 000 + 75 000 = 937 400 D. Décaissements = somme des sept sorties de janvier. Trésorerie finale = trésorerie initiale + encaissements − décaissements = −75 000 + 937 400 − (236 000 + 177 000 + 56 520 + 236 000 + 250 000 + 125 000 + 27 000) ✓. Piège courant : oublier la trésorerie initiale négative (−170 120 D), la compter positive (−95 120 D) ou la retrancher deux fois (−320 120 D).",
       "difficulty": 3
     }
   ]
