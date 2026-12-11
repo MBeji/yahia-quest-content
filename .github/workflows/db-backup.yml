@@ -13,7 +13,7 @@
 # les 4 h, et chaque créneau planifié sort sans rien faire si une sauvegarde réussie a moins
 # de 20 h : un cron perdu ne coûte plus une nuit, et le stockage ne grossit pas (≈ 1 dump/jour).
 #
-# - schedule : si la dernière sauvegarde a ≥ 20 h → dump PROD, PUIS drill de restauration dans
+# - schedule : si la dernière sauvegarde a ≥ 12 h (R1e ; 20 h avant) → dump PROD, PUIS drill de restauration dans
 #   un Postgres 17 jetable (invariants vérifiés). L'artefact n'est publié qu'après le drill.
 # - workflow_dispatch : dump de test|prod (une sauvegarde PROD est toujours restaurée), ou
 #   `aucune` = la garde de fraîcheur seule.
@@ -23,6 +23,20 @@
 # Couverture : schémas public + auth. Hors périmètre : Storage (non utilisé), config
 # Vercel, code (= git). Runbook : docs/backup-restore-runbook.md du moteur.
 # RPO ≤ 24 h visé, 26 h garanti visible (Supabase Free n'a aucune sauvegarde gérée).
+#
+# POURQUOI UN SEUIL À 12 H ET DES RELAIS (R1e, 2026-12-11) — malgré les six créneaux, 36 h sans
+# sauvegarde du 12-09 18:00 au 12-11 05:58, sans un run rouge. Mesure sur 30 jours (les deux
+# dépôts, `backup-cadence-replay.py`) : GitHub ne livre que 1 à 3 créneaux par jour ET PAR
+# WORKFLOW quel que soit le cron (horaire au moteur → 82 runs en 30 j, médiane 8 h ; `*/4` ici →
+# médiane 16 h ; un dépôt public n'est pas mieux servi), avec un trou de 26 à 32 h pour chaque
+# workflow pris seul, et du 12-02 03:34 au 12-03 05:25 AUCUN cron de ce dépôt n'a été livré. Le
+# seuil « due » de 20 h sautait donc le seul créneau d'une journée. Désormais :
+# - un créneau planifié de ce workflow sauvegarde si la dernière a ≥ DUE_HOURS (12 h) ;
+# - `backup-relay.sh` dispatche ce workflow (target=prod) dès que la dernière a ≥ 10 h, depuis
+#   `guard-watch` et `content-drift` (crons à eux) et `auto-pr` (chaque poussée de branche :
+#   hors planificateur, il a couvert le trou du 12-02).
+# Rejeu des 30 derniers jours de créneaux livrés : intervalle maximal 21,7 h, ≈ 1,85 dump/jour.
+# Rétention 7 j (au lieu de 14) : même empreinte de stockage qu'à 1 dump/jour sur 14 j.
 name: db-backup
 
 on:
@@ -41,7 +55,7 @@ on:
         type: boolean
         default: true
       comme_planifie:
-        description: "Se comporter comme un créneau planifié (saut sous 20 h) — prouve le saut sans attendre le planificateur"
+        description: "Se comporter comme un créneau planifié (saut sous 12 h) — prouve le saut sans attendre le planificateur"
         type: boolean
         default: false
       max_age_hours:
@@ -70,6 +84,9 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_REPO: ${{ github.repository }}
+      # Seuil « due » d'un créneau planifié (R1e) : 12 h, pour que tout créneau livré au-delà
+      # d'une demi-journée sauvegarde — GitHub n'en livre parfois qu'un par jour.
+      DUE_HOURS: "12"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -87,9 +104,9 @@ jobs:
           fi
           age="$(.github/scripts/backup-freshness.sh)"
           echo "Dernière sauvegarde PROD : $age min."
-          if [ "$age" != "none" ] && [ "$age" -lt $((20 * 60)) ]; then
+          if [ "$age" != "none" ] && [ "$age" -lt $((DUE_HOURS * 60)) ]; then
             echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "⏭️ Sauvegarde de moins de 20 h ($((age / 60)) h) : créneau sauté." >> "$GITHUB_STEP_SUMMARY"
+            echo "⏭️ Sauvegarde de moins de ${DUE_HOURS} h ($((age / 60)) h) : créneau sauté." >> "$GITHUB_STEP_SUMMARY"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
@@ -206,13 +223,13 @@ jobs:
           done
           echo "- ✅ Invariants OK — le dump est restaurable." >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Publier l'artefact (rétention 14 j)
+      - name: Publier l'artefact (rétention 7 j)
         # v7 = runtime Node 24 (Node 20 forcé obsolète sur les runners le 2026-06-16).
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: db-${{ env.TARGET }}-${{ env.STAMP }}
           path: ${{ env.FILE }}
-          retention-days: 14
+          retention-days: 7
           if-no-files-found: error
 
   freshness:
