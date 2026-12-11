@@ -1,0 +1,192 @@
+{
+  "matiere": "math-6eme",
+  "chapitre": "22-durees",
+  "questions_auditees": 113,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque exemple, piège, cas limite et « vérifie » re-dérivé (7:40 sur la figure vérifié par angles ; 3:15:14+6:10:58=9:26:12 ; 3 سا − 45 د 30 ثا = 2:14:30 ; 12:15−7:40=4:35 ; 17:15−9:45=7:30 ; 16:05−8:30=7:35 ; 6×7:15=43:30 ; 7×3 سا 45 ثا=21:05:15 ; 4×2:27=9:48 ; 175 د=2:55) : aucune erreur.",
+    "teste_donc_enseigne": "ok — conversions, fractions d'heure, ±, ×, durée écoulée, passage de minuit, heures décimales, lecture d'horloge enseignés ; vitesse et fractions venues des chapitres 13/15 ; seule « إلّا الربع » (09#1) non enseignée, acquis antérieur (P2).",
+    "clarte_pour_l_age": "ok — sections au patron, phrases courtes, figures vraies et légendées.",
+    "fidelite_fiche": "ok — conforme à la leçon 5 (ص 16–18) : addition, soustraction, multiplication de durées, mêmes exemples (femme de ménage 43 سا 30 د, horloge 10 ثا/سا, grossiste, laboureur 840 آر)."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#6",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "3 × 1 سا 20 د = 3 سا 60 د ; 60 د = 1 سا ⇒ 3 سا 60 د = 4 سا = clé b. L'option a vaut 3×60+60 = 240 د = 4 سا.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "3 سا 60 د",
+        "apres": "3 سا",
+        "note": "encode la retenue perdue (les 60 د jetées) ; distinct des options 4 سا / 3 سا 20 د / 4 سا 20 د"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "4 × 1 سا 25 د = 4 سا 100 د = 5 سا 40 د (100 = 60 + 40) = clé c. L'option a vaut 240+100 = 340 د = 5 سا 40 د.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "4 سا 100 د",
+        "apres": "4 سا 40 د",
+        "note": "encode « 60 د retirées sans ajouter l'heure » ; distinct des autres options"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#8",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "2:40:30 + 1:25:45 = 3 سا 65 د 75 ثا ; en secondes : 3×3600+65×60+75 = 14 775 ثا = 4×3600+6×60+15 = clé d.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "3 سا 65 د 75 ثا",
+        "apres": "3 سا 6 د 15 ثا",
+        "note": "encode « retenues converties mais heure portée oubliée » ; distinct des autres options"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#9",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "3 × 15 د 20 ثا = 45 د 60 ثا = 46 د = clé b (60 ثا = 1 د).",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "45 د 60 ثا",
+        "apres": "45 د",
+        "note": "encode « 60 ثا jetées » ; distinct de 46 د / 45 د 20 ثا / 48 د"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "3 سا 45 د + 1 سا 50 د = 4 سا 95 د = 5 سا 35 د = clé a (240+95 = 335 = 5×60+35).",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "4 سا 95 د",
+        "apres": "5 سا 45 د",
+        "note": "encode une retenue mal faite (95 − 50) ; distinct de 5 سا 35 د / 6 سا 35 د / 4 سا 35 د"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "1 سا 50 د + 2 سا 20 د = 3 سا 70 د = 4 سا 10 د = clé a (180+70 = 250 = 4×60+10).",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "3 سا 70 د",
+        "apres": "4 سا 70 د",
+        "note": "encode « heure ajoutée sans retirer 60 د » (diagnostic déjà employé dans 12-hisab-dhihni#4) ; distinct des autres options"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#9",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Distracteur égal à la clé en valeur : la forme non réduite désigne exactement la même durée que la réponse attendue. Le cours lui-même écrit ces égalités (« 3 سا 75 د = 4 سا 15 د », « 42 سا 90 د = 43 سا 30 د »), donc l'élève qui coche cette option n'a commis aucune erreur de valeur, seulement de présentation. Doute : le cours pose la convention « المدّة لا تحمل أبدًا 60 دقيقة أو أكثر », ce qui rend la forme non canonique ; je classe P1 (deux options défendables en valeur), pas P0.",
+      "preuve": "5 × 30 د 20 ثا = 150 د 100 ثا ; 2 سا 30 د 100 ثا = 9000+100 = 9 100 ثا = 2 سا 31 د 40 ثا (7200+1860+40) = clé b.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "2 سا 30 د 100 ثا",
+        "apres": "2 سا 30 د 40 ثا",
+        "note": "encode « minute de la retenue oubliée » ; distinct des autres options"
+      }
+    },
+    {
+      "lieu": "exercices/06-exam-2025-p3-bus-quatre-tours.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Option « 2 توقّفات » : en arabe le nombre deux ne se construit pas avec un pluriel (lu « اثنان توقّفات ») ; il faut le duel « توقّفان », comme le fait déjà l'option de 06#1. Faute visible dans une option d'une matière non linguistique.",
+      "preuve": "Règle du العدد : 3 à 10 + pluriel (3 توقّفات… 5 توقّفات corrects) ; 1 et 2 s'expriment par le nom seul au singulier/duel.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "2 توقّفات",
+        "apres": "توقّفان"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication « = 2 دقيقتان » : chiffre 2 suivi du duel (lu « اثنتان دقيقتان »), construction fautive.",
+      "preuve": "Le duel porte seul le nombre deux ; on écrit « دقيقتان » ou « 2 د ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نقسمُ على 60: 120 ÷ 60 = 2 دقيقتان.",
+        "apres": "نقسمُ على 60: 120 ÷ 60 = 2، أي دقيقتان (2 د)."
+      }
+    },
+    {
+      "lieu": "exercices/06-exam-2025-p3-bus-quatre-tours.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Diagnostic du distracteur « 7 سا 75 د » mal décrit : il naît de la conversion en base 100 (175 د lu 1 سا 75 د), non d'une « heure non retenue ». Calcul et clé justes.",
+      "preuve": "6 سا + 1 سا 75 د = 7 سا 75 د ; 175 = 1×100 + 75 (base 100) alors que 175 = 2×60 + 55.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "من كتب 7 سا 75 د حوّل 175 د إلى 1 سا 75 د دون أن يحتفظ بالساعة الزائدة",
+        "apres": "من كتب 7 سا 75 د حوّل 175 د إلى 1 سا 75 د كأنّ الساعة 100 د لا 60 د"
+      }
+    },
+    {
+      "lieu": "exercices/08-exam-2020-p1-ouvrier-bus-toutes-les-demi-heures.json#9",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication diagnostique « 8 سا 0 د » par un retard de 15 د et une arrivée habituelle 7 سا 45 د qui ne figurent pas dans l'énoncé (autonome : bus 7 سا 30 د, 36 د, 9 د). L'élève ne peut pas suivre ce diagnostic. Clé et calcul justes.",
+      "preuve": "7:30 + 0:36 + 0:09 = 8:15 ; les données 15 د / 7 سا 45 د sont absentes du prompt.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ومن وجد 8 سا 0 د أضاف التأخّر 15 د مباشرةً إلى ساعة وصوله المعتادة 7 سا 45 د، ونسي أنّ فوات حافلة 7 سا يؤخّره 30 د لا 15 د.",
+        "apres": "ومن وجد 8 سا 0 د أضاف 30 د فقط إلى ساعة انطلاق الحافلة بدل 36 د + 9 د = 45 د."
+      }
+    },
+    {
+      "lieu": "exercices/09-exam-2019-p2-voiture-retour-au-depart-reservoir.json#1",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "La lecture « التاسعة إلّا الربع » (heure dite en lettres, « إلّا الربع / والربع ») n'est pas enseignée dans cours.md. C'est un acquis des classes antérieures et la section « أجزاء الساعة » donne 1/4 سا = 15 د, d'où P2 et non P1.",
+      "preuve": "Recherche dans cours.md : ni « إلّا » ni « والربع ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "نصف ساعة 30 د، وربعها 15 د، وثلاثة أرباعها 45 د: نقسم 60 على المقام، لا 100.",
+        "apres": "نصف ساعة 30 د، وربعها 15 د، وثلاثة أرباعها 45 د: نقسم 60 على المقام، لا 100. ونقول «التاسعة والربع» لـ 9 سا 15 د، و«التاسعة إلّا الربع» لـ 8 سا 45 د."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Quasi-doublon de quiz.json#1 (« كم ثانيةً في الدقيقة؟ », mêmes options 60/100/10 ou 30, même clé). Plus largement, « كم دقيقةً في N ساعات » revient 5 fois (quiz#3, 01#5, 02#2, 03#3, 04#1).",
+      "preuve": "Comparaison des énoncés et options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كم ثانيةً في الدقيقة؟",
+        "apres": "كم ثانيةً في 5 دقائق؟",
+        "note": "options alors à adapter : 300 ثا (clé) / 500 ثا / 50 ثا / 120 ثا"
+      }
+    },
+    {
+      "lieu": "cours.md § clôture 🏆",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« بقيت لمسةٌ أخيرة في القيس: مساحاتُ المُجسّمات » : le chapitre 25-perimetre-figure-composee (domaine القيس, displayOrder 25) suit encore ; « أخيرة » est inexact.",
+      "preuve": "chapter.json de 23 (displayOrder 24) et 25 (displayOrder 25), tous deux domaine القيس.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "بقيت لمسةٌ\n> أخيرة في القيس",
+        "apres": "تنتظرك\n> خطوةٌ تالية في القيس"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 113/113 clés confirmées à l'aveugle, cours exact ; à reprendre : 7 distracteurs en forme non réduite égaux à la clé (P1 systémique) et deux fautes d'arabe (2 توقّفات, 2 دقيقتان)."
+}
