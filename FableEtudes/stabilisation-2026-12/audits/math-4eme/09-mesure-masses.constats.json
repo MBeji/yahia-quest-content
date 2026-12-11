@@ -1,0 +1,94 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "09-mesure-masses",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur le fond — relations 1 kg = 1000 g et 1 t = 1000 kg, exemples (3 kg, 5 kg, 4 000 g, 2 t, 500 + 250, 1 kg + 500 g, 400 + 100 / 500 − 100) re-dérivés justes ; mais les flèches des parenthèses de la règle de conversion s'affichent inversées (voir constat forme).",
+    "teste_donc_enseigne": "ok — unités, choix de l'unité, conversions, demi/quart de kilo, somme/différence, masse brute/nette/tare sont tous enseignés ; la multiplication 4 × 250 g / 4 × 750 g s'appuie sur le chapitre 05.",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — kg, g, t et conversions entières, conformes à la fiche (الكتل) ; aucune mesure décimale."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔮 التَّحْوِيلُ بَيْنَ الْوَحَدَاتِ",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Les parenthèses « (kg ← g، أَوْ t ← kg) » et « (g ← kg، أَوْ kg ← t) » sont prises dans un même segment LTR (flèche neutre entre deux symboles latins, règle bidi N1) : la flèche s'affiche pointant vers kg dans la règle « من الكبيرة إلى الصغيرة », donc elle montre g → kg, l'inverse de la règle énoncée (et de même pour la seconde ligne). Un élève qui se fie au dessin des flèches apprend le sens contraire. Doute sur le rendu exact du moteur, d'où P1 et non P0.",
+      "preuve": "Dans « kg ← g », k, g (forts L) encadrent l'espace et « ← » (neutres) : ils prennent la direction L ; le segment s'affiche tel quel de gauche à droite, « ← » pointant sur « kg ». La règle dit au contraire kg → g (grande vers petite unité, ×1000).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "(kg ← g، أَوْ t ← kg).",
+          "apres": "(مِنْ kg إِلَى g، أَوْ مِنْ t إِلَى kg)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "(g ← kg، أَوْ kg ← t).",
+          "apres": "(مِنْ g إِلَى kg، أَوْ مِنْ kg إِلَى t)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« اشْتَرَى أَبِي 2 kg تُفَّاحٍ بِـ 3 kg بُرْتُقَالٍ » : la préposition « بِـ » signifie « en échange de / au prix de » ; lu littéralement, le père a acheté les pommes CONTRE les oranges, et la quantité de fruits restante n'est plus 2 + 3 − 1. Coquille pour « وَ ». La clé 4 kg n'est juste qu'avec « وَ ».",
+      "preuve": "Avec « وَ » : 2 + 3 = 5 kg, 5 − 1 = 4 kg (clé b). Avec « بِـ » (troc) : il resterait 2 − 1 = 1 kg de pommes, valeur absente des options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "2 kg تُفَّاحٍ بِـ 3 kg بُرْتُقَالٍ",
+        "apres": "2 kg تُفَّاحٍ وَ 3 kg بُرْتُقَالٍ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json + exercices/01…06 (toutes occurrences)",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Le mot « غرام » isolé est vocalisé avec un sukūn sur la première lettre : « كَمْ غْرَامًا » (quiz#1, #3, #5 ; 01-pratique#2, #3, #5 ; 02-boss#1, #4 ; 03-revision#2 ; 04-defi#1 ; 05-entrainement#4), « الْغْرَامُ » (options de quiz#2, 01-pratique#1, 03-revision#1, 05-entrainement#1), « بِالْغْرَامِ » (03-revision#5, 04-defi#2, #5, 05-entrainement#6) et dans les explications (« غْرَامٍ », « غْرَامَاتٍ »). Un mot arabe ne commence pas par une lettre sākina, et « الْغْرَامُ » cumule deux sukūn ; le cours et le résumé écrivent correctement « الْغِرَامُ / غِرَامًا ». Faute de tashkeel dans des énoncés et options d'une matière non linguistique → P1.",
+      "preuve": "غِرام (ou غُرام) : la première radicale porte une voyelle ; ال + غِرام → الْغِرَامُ (cf. cours.md « الْغِرَامُ | g »).",
+      "correction": [
+        {
+          "champ": "prompt (toutes les questions citées)",
+          "avant": "كَمْ غْرَامًا",
+          "apres": "كَمْ غِرَامًا"
+        },
+        {
+          "champ": "options (quiz#2.a, 01-pratique#1.b, 03-revision#1.c, 05-entrainement#1.b)",
+          "avant": "الْغْرَامُ (g)",
+          "apres": "الْغِرَامُ (g)"
+        },
+        {
+          "champ": "prompt (03-revision#5, 04-defi#2, 04-defi#5, 05-entrainement#6)",
+          "avant": "بِالْغْرَامِ؟",
+          "apres": "بِالْغِرَامِ؟"
+        },
+        {
+          "champ": "explanation (quiz#1, 01-pratique#2)",
+          "avant": "1000 غْرَامٍ.",
+          "apres": "1000 غِرَامٍ."
+        },
+        {
+          "champ": "explanation (quiz#2)",
+          "avant": "وَهِيَ الْغْرَامُ (g)",
+          "apres": "وَهِيَ الْغِرَامُ (g)"
+        },
+        {
+          "champ": "explanation (04-defi#2, 04-defi#5, 05-entrainement#6)",
+          "avant": "إِلَى غْرَامَاتٍ.",
+          "apres": "إِلَى غِرَامَاتٍ."
+        },
+        {
+          "champ": "chapter.json (description)",
+          "avant": "وَالْغْرَامِ (g)",
+          "apres": "وَالْغِرَامِ (g)"
+        }
+      ],
+      "suite": "corrigé à la main : 62 occurrences « غْرَا » → « غِرَا » dans tout le chapitre"
+    }
+  ],
+  "verdict": "Clés et explications toutes justes (43/43) ; à corriger : la vocalisation « غْرَام » répétée dans les énoncés, une coquille « بِـ » qui change le sens d'un défi, et les flèches de la règle de conversion qui s'affichent à l'envers."
+}

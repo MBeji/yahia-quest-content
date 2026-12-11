@@ -1,0 +1,132 @@
+{
+  "matiere": "arabic-1ere",
+  "chapitre": "05-al-khatt-wal-kitaba",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sauf une simplification : « le harf ne tombe jamais sous la ligne » ignore les lettres à jambage (ر، ن، م، و…) — P1",
+    "teste_donc_enseigne": "ok (ز n'est pas enseigné mais n'apparaît qu'en distracteur et dans une explication — P2)",
+    "clarte_pour_l_age": "ok — phrases courtes, figures colorées, tableau des points ; pas de blocs ::: verifie (patron des sept temps non suivi)",
+    "fidelite_fiche": "ok — fiche 1ere-base/arabe.md § 2-5-1 الخطّ والنسخ ; la tenue de la main (وضع اليد) du guide n'est pas traitée, ce qui est un manque assumable, pas une erreur"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication désigne comme piège « le flèche orientée vers la gauche, comme le français » : c'est précisément la bonne réponse (la clé d). Le français s'écrit vers la droite.",
+      "preuve": "Option d : polyline 100,30 → 20,30, pointe du polygone en x=20 ⇒ flèche vers la gauche = de droite à gauche = sens de l'arabe (clé d, juste). Option a : 20,30 → 100,30, pointe en x=100 ⇒ vers la droite = sens du français. Le distracteur « comme le français » est donc la flèche orientée à DROITE ; l'explication dit « يسارًا », ce qui valide la clé comme piège et contredit la première phrase.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْفَخُّ الشَّائِعُ هُوَ اخْتِيَارُ السَّهْمِ الْمُتَّجِهِ يَسَارًا كَالْفَرَنْسِيَّةِ.",
+        "apres": "الْفَخُّ الشَّائِعُ هُوَ اخْتِيَارُ السَّهْمِ الْمُتَّجِهِ يَمِينًا كَالْفَرَنْسِيَّةِ."
+      },
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session, fichier relu"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "Énoncé d'une matière de langue : la décomposition «بـ ـا ـب» donne au second ب une forme finale liée (ـب) alors que l'alif ne se lie jamais à la lettre suivante (le ب final de «باب» est en forme isolée) ; et « مِنْ حَرْفَيْنِ » est faux : «باب» s'écrit avec trois lettres (ب، ا، ب).",
+      "preuve": "Les lettres non liantes à gauche (ا، د، ذ، ر، ز، و) imposent à la lettre suivante sa forme initiale ou isolée ; enseigné au chapitre 04-ashkal-al-harf (« د ـد » seul pour une lettre non liante, fiche § 2 bis). باب = بـ + ـا + ب (isolé). Comptage : ب + ا + ب = 3 lettres (2 lettres distinctes seulement). La clé (commencer à droite) n'est pas touchée.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "لِنَكْتُبْ كَلِمَةَ «بـ ـا ـب» مِنْ حَرْفَيْنِ عَلَى السَّطْرِ. مِنْ أَيْنَ نَبْدَأُ الْقَلَمَ؟",
+        "apres": "لِنَكْتُبْ كَلِمَةَ «بَاب» عَلَى السَّطْرِ. مِنْ أَيْنَ نَبْدَأُ الْقَلَمَ؟"
+      },
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session, fichier relu"
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Les options numérotent les cartes de gauche à droite (« الأولى (ب) » = carte x=41, la plus à gauche) alors que le chapitre enseigne que l'arabe se lit de droite à gauche : pour l'élève, la « première » carte est ث. Seule la lettre entre parenthèses lève la contradiction ; l'explication répète « البطاقة الأولى ».",
+      "preuve": "SVG : ب à x=41, ت à x=131, ن à x=221, ث à x=311. Lecture RTL : 1re = ث, 2e = ن, 3e = ت, 4e = ب. Les ordinaux des options contredisent donc la lettre qu'ils annoncent.",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "الْبِطَاقَةُ الْأُولَى (ب)",
+          "apres": "بِطَاقَةُ الْحَرْفِ ب"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "الْبِطَاقَةُ الثَّانِيَةُ (ت)",
+          "apres": "بِطَاقَةُ الْحَرْفِ ت"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "الْبِطَاقَةُ الثَّالِثَةُ (ن)",
+          "apres": "بِطَاقَةُ الْحَرْفِ ن"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "الْبِطَاقَةُ الرَّابِعَةُ (ث)",
+          "apres": "بِطَاقَةُ الْحَرْفِ ث"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْبِطَاقَةُ الْأُولَى فِيهَا الْحَرْفُ ب، وَنُقْطَتُهُ تَحْتَهُ.",
+          "apres": "بِطَاقَةُ الْحَرْفِ ب هِيَ الصَّحِيحَةُ، لِأَنَّ نُقْطَتَهُ تَحْتَهُ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📏 الْحَرْفُ يَجْلِسُ عَلَى السَّطْرِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La règle « le harf ne vole pas au-dessus et ne tombe pas sous la ligne » est fausse pour les lettres à jambage (ر، ز، ن، م، و…), dont la queue descend sous la ligne — y compris ر, donné en clé de 02-boss#4 « نرسمه على السطر ». Doute : simplification délibérée pour 6 ans ; d'où P1 et non P0.",
+      "preuve": "En naskh/écriture scolaire (réglures du cahier 101111), le corps de la lettre repose sur la ligne de base mais ر، ز، و، ن et م isolé ont un jambage sous la ligne ; le cours le reconnaît d'ailleurs pour la nuqta de ب (« تحت السطر »).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أَرْسُمُ الْحَرْفَ فَوْقَ **السَّطْرِ** كَأَنَّهُ يَجْلِسُ عَلَيْهِ، لَا يَطِيرُ فَوْقَهُ وَلَا يَسْقُطُ تَحْتَهُ. السَّطْرُ هُوَ الْخَطُّ الَّذِي أَكْتُبُ عَلَيْهِ:",
+        "apres": "أَرْسُمُ الْحَرْفَ فَوْقَ **السَّطْرِ** كَأَنَّهُ يَجْلِسُ عَلَيْهِ، لَا يَطِيرُ فَوْقَهُ وَلَا يَسْقُطُ كُلُّهُ تَحْتَهُ. بَعْضُ الْحُرُوفِ، مِثْلُ **ر** وَ**ن**، يَنْزِلُ ذَيْلُهَا قَلِيلًا تَحْتَ السَّطْرِ. السَّطْرُ هُوَ الْخَطُّ الَّذِي أَكْتُبُ عَلَيْهِ:"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "L'explication (« الخلط مع ز التي فوقها نقطة واحدة ») et le distracteur 03-revision#5 c (« ن، ز، ذ ») s'appuient sur ز / ذ, absents du tableau des points du cours. Juste, mais non enseigné ici ; sans effet sur la clé.",
+      "preuve": "cours.md, tableau : ب، ت، ث، ن ; sans point : د، ر، س، ل، م. ز et ذ n'y figurent pas.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| **ن**             | نُقْطَةٌ وَاحِدَةٌ | **فَوْقَ** الْحَرْفِ |",
+        "apres": "| **ن**             | نُقْطَةٌ وَاحِدَةٌ | **فَوْقَ** الْحَرْفِ |\n| **ز، ذ**          | نُقْطَةٌ وَاحِدَةٌ | **فَوْقَ** الْحَرْفِ |"
+      }
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Répétitions : « أَيْنَ تُوضَعُ نُقْطَةُ الْحَرْفِ ب؟ » posé mot pour mot en quiz#3, 01-pratique#3 et 05-entrainement#3 ; « quelle lettre a sa nuqta dessous (ت ب ن ث) » en 02-boss#3, 03-revision#4 et 04-defi#2 ; 04-defi#5 ≈ 05-entrainement#6. Le chapitre teste 6 fois le même fait.",
+      "preuve": "Comparaison des énoncés et options des fichiers cités."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« نَضَعُهَا أَسْفَلَهُ عَلَى السَّطْرِ » (et 05-entrainement#3 « عَلَامَتُهُ عَلَى السَّطْرِ ») : la nuqta de ب est sous la ligne selon le cours ; « على السطر » prête à confusion.",
+      "preuve": "cours.md : « وَنُقْطَتُهُ الْوَاحِدَةُ تَحْتَ السَّطْرِ »."
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« وَثَلَاثُ **ث** فَوْقَهُ » elliptique (« trois ث ») ; préférer « وَثَلَاثُ نُقَطِ **ث** فَوْقَهُ ». Alternance du genre de la lettre (نقطته / فوقها) dans le même fichier : les deux sont admis, l'alternance est du style. cours.md épigraphe : tatwīl parasite dans « مَيْدَانِـي ».",
+      "preuve": "Lecture."
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est l'option la plus longue et la plus détaillée en quiz#5, 01-pratique#6, 03-revision#6, 05-entrainement#5.",
+      "preuve": "Longueurs comparées des options."
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) ; à corriger : une explication qui désigne la clé comme piège (defi#1) et une décomposition graphique fausse de «باب» dans un énoncé (defi#4)."
+}

@@ -1,0 +1,199 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "13-quadrillage-reperage",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "1 notion fausse — la définition des « مسالك متكافئة » (même longueur) contredit la définition officielle (même nœud de départ et même nœud d'arrivée, guide CNP p.62). Le reste est juste : repérage (sens des numéros, (2 ; 3)), comptage des pas (3 pas pour 4 nœuds), distance (1 ; 1)→(3 ; 4) = 3 + 2 = 5, translation d'un triangle ; les 3 figures du cours ont été vérifiées sur leurs coordonnées.",
+    "teste_donc_enseigne": "ok — toutes les notions testées figurent au cours (nœud, case, ligne/colonne, couple (ligne ; colonne), pas, plus court chemin et distance, chemins équivalents, translation).",
+    "clarte_pour_l_age": "ok, sauf « نزلنا سطرين من الأعلى (السطر 2) » qui compte les lignes comme des déplacements, à rebours de la règle « on compte les pas, pas les nœuds » (P2).",
+    "fidelite_fiche": "écarts — définition officielle des المسالك المتكافئة non respectée (P0 ci-dessous) ; terme officiel « التربيعة » remplacé par « الخانة » et directions officielles (يمين/شمال/قدام/وراء) absentes (P1) ; repérage par lettres, réseau régulier/irrégulier et écriture symbolique des chemins (أسهم / ش، ي، و، أ) non traités (cours plus mince que le manuel, P2)."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔮 الْمَسَالِكُ الْمُتَكَافِئَةُ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le cours définit les chemins équivalents comme des chemins « مختلفة في الشكل لكنها متساوية في الطول (نفس عدد الخطوات) ». La définition officielle (guide CNP 4ème, §11 p.62, transcrite dans la fiche maths 4eme-base) est : « المسالك المتكافئة لها نفس عقدة الانطلاق ونفس عقدة الوصول », quel que soit leur nombre de pas. La définition du cours est fausse dans les deux sens : deux chemins de même longueur entre des nœuds différents ne sont pas équivalents, et un chemin de 3 pas et un chemin de 5 pas entre les mêmes nœuds le sont. Le résumé répète l'erreur. Trois questions en héritent (02-boss#3, 02-boss#4, 05-entrainement#6).",
+      "preuve": "Fiche content/programmes-officiels/programme/4eme-base/maths.md, thème الشّبكة والمسالك : « المسالك المتكافئة (« لها نفس عقدة الانطلاق ونفس عقدة الوصول », p.62), المسالك المختصرة (« لها نفس عدد الخطوات ولا تحوي خطوات متعاكسة », p.63) ». Contre-exemple au cours : (1 ; 1)→(1 ; 3) et (2 ; 1)→(2 ; 3) ont chacun 2 pas, mais ne relient pas les mêmes nœuds ; ils ne sont pas équivalents.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "**الْمَسَالِكُ الْمُتَكَافِئَةُ** مَسَالِكُ مُخْتَلِفَةٌ فِي الشَّكْلِ لَكِنَّهَا **مُتَسَاوِيَةٌ فِي الطُّولِ** (نَفْسُ عَدَدِ الْخُطُوَاتِ). بَيْنَ عُقْدَتَيْنِ، كُلُّ الْمَسَالِكِ الْمُخْتَصَرَةِ مُتَكَافِئَةٌ: لَهَا كُلِّهَا طُولُ الْمَسَافَةِ نَفْسُهُ.",
+          "apres": "**الْمَسَالِكُ الْمُتَكَافِئَةُ** مَسَالِكُ مُخْتَلِفَةٌ فِي الشَّكْلِ لَكِنَّ لَهَا **نَفْسَ عُقْدَةِ الِانْطِلَاقِ وَنَفْسَ عُقْدَةِ الْوُصُولِ**، وَلَوِ اخْتَلَفَ عَدَدُ خُطُوَاتِهَا. وَالْمَسَالِكُ الْمُخْتَصَرَةُ بَيْنَ عُقْدَتَيْنِ مُتَكَافِئَةٌ، وَلَهَا كُلُّهَا طُولُ الْمَسَافَةِ نَفْسُهُ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الْمَسَالِكُ الْمُتَكَافِئَةُ**: مُخْتَلِفَةٌ شَكْلًا، مُتَسَاوِيَةٌ طُولًا (نَفْسُ عَدَدِ الْخُطُوَاتِ)؛ كُلُّ الْمَسَالِكِ الْمُخْتَصَرَةِ بَيْنَ عُقْدَتَيْنِ مُتَكَافِئَةٌ.",
+          "apres": "- **الْمَسَالِكُ الْمُتَكَافِئَةُ**: مُخْتَلِفَةٌ شَكْلًا، لَهَا نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ؛ وَالْمَسَالِكُ الْمُخْتَصَرَةُ بَيْنَ عُقْدَتَيْنِ مُتَكَافِئَةٌ وَمُتَسَاوِيَةُ الطُّولِ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : la fiche 4eme-base/maths.md (guide CNP §11, p. 62-63) définit المتكافئة par « نفس عقدة الانطلاق ونفس عقدة الوصول » et المختصرة par le nombre de pas ; le cours confondait les deux. Identifiant de clé inchangé partout."
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P0",
+      "categorie": "cle-fausse",
+      "constat": "« ماذا نسمي مسلكين مختلفين في الشكل لكنهما متساويان في عدد الخطوات؟ » → clé « مسلكان متكافئان ». Selon la définition officielle, l'égalité du nombre de pas ne fait pas l'équivalence (il faut les mêmes nœuds de départ et d'arrivée) : la clé est fausse et l'explication répète la définition erronée.",
+      "preuve": "Définition officielle (guide p.62) : même départ, même arrivée. Contre-exemple à la clé : les chemins (1 ; 1)→(1 ; 3) et (3 ; 2)→(3 ; 4) ont chacun 2 pas et ne sont pas équivalents. En réécrivant l'énoncé selon la définition officielle, la clé a redevient juste et b (« مختصران فقط ») reste fausse (deux chemins équivalents ne sont pas forcément raccourcis).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "مَاذَا نُسَمِّي مَسْلَكَيْنِ مُخْتَلِفَيْنِ فِي الشَّكْلِ لَكِنَّهُمَا مُتَسَاوِيَانِ فِي عَدَدِ الْخُطُوَاتِ؟",
+          "apres": "مَاذَا نُسَمِّي مَسْلَكَيْنِ مُخْتَلِفَيْنِ فِي الشَّكْلِ لَهُمَا نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْمَسْلَكَانِ الْمُتَكَافِئَانِ مُخْتَلِفَانِ شَكْلًا وَمُتَسَاوِيَانِ طُولًا (نَفْسُ عَدَدِ الْخُطُوَاتِ). كُلُّ الْمَسَالِكِ الْمُخْتَصَرَةِ بَيْنَ عُقْدَتَيْنِ مُتَكَافِئَةٌ لِأَنَّ لَهَا كُلِّهَا طُولَ الْمَسَافَةِ نَفْسَهُ.",
+          "apres": "الْمَسْلَكَانِ الْمُتَكَافِئَانِ مُخْتَلِفَانِ شَكْلًا وَلَهُمَا نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ، وَلَيْسَ ضَرُورِيًّا أَنْ يَكُونَا مُخْتَصَرَيْنِ. أَمَّا الْمَسَالِكُ الْمُخْتَصَرَةُ بَيْنَ عُقْدَتَيْنِ فَمُتَكَافِئَةٌ وَلَهَا كُلُّهَا طُولُ الْمَسَافَةِ نَفْسُهُ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : la fiche 4eme-base/maths.md (guide CNP §11, p. 62-63) définit المتكافئة par « نفس عقدة الانطلاق ونفس عقدة الوصول » et المختصرة par le nombre de pas ; le cours confondait les deux. Identifiant de clé inchangé partout."
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Deux chemins entre (1 ; 1) et (3 ; 2), de 3 et 5 pas. L'explication affirme « ليسا متكافئين لاختلاف طولهما » : c'est faux selon la définition officielle, car ils ont le même départ et la même arrivée, donc ils SONT équivalents. Du coup le distracteur a « هما متكافئان » est lui aussi juste : deux réponses correctes (a et b).",
+      "preuve": "Les deux chemins partent de (1 ; 1) et arrivent en (3 ; 2), donc ils sont équivalents (guide p.62). Distance = (2 − 1) + (3 − 1) = 3 : le premier (3 pas) est un raccourci, le second (5 pas) non. b reste juste, a l'est aussi.",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "هُمَا مُتَكَافِئَانِ",
+          "apres": "كِلَاهُمَا مُخْتَصَرٌ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "لَيْسَا مُتَكَافِئَيْنِ لِاخْتِلَافِ طُولِهِمَا.",
+          "apres": "هُمَا مُتَكَافِئَانِ (نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ)، لَكِنَّ الْأَوَّلَ وَحْدَهُ مُخْتَصَرٌ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : la fiche 4eme-base/maths.md (guide CNP §11, p. 62-63) définit المتكافئة par « نفس عقدة الانطلاق ونفس عقدة الوصول » et المختصرة par le nombre de pas ; le cours confondait les deux. Identifiant de clé inchangé partout."
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "La dernière phrase de l'explication, « المتكافئة فقط هي المختصرة التي لا ترجع للوراء », est fausse : le chemin pointillé de la figure relie les mêmes nœuds que le chemin plein, il lui est donc équivalent sans être un raccourci. La clé (chemin plein, 2 pas) reste juste.",
+      "preuve": "Figure : plein (20,20)→(50,20)→(50,50) = 2 pas ; pointillé (20,20)→(20,80)→(50,80)→(80,80)→(80,50)→(50,50) = 2 + 1 + 1 + 1 + 1 = 6 pas ; même départ et même arrivée, donc les deux chemins sont équivalents (guide p.62) et seul le plein est un raccourci.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ كُلَّ الْمَسَالِكِ مُتَسَاوِيَةٌ؛ الْمُتَكَافِئَةُ فَقَطْ هِيَ الْمُخْتَصَرَةُ الَّتِي لَا تَرْجِعُ لِلْوَرَاءِ.",
+        "apres": "الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ كُلَّ الْمَسَالِكِ بَيْنَ عُقْدَتَيْنِ مُتَسَاوِيَةُ الطُّولِ؛ الْمُخْتَصَرَةُ وَحْدَهَا، الَّتِي لَا تَرْجِعُ لِلْوَرَاءِ، طُولُهَا الْمَسَافَةُ."
+      },
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : la fiche 4eme-base/maths.md (guide CNP §11, p. 62-63) définit المتكافئة par « نفس عقدة الانطلاق ونفس عقدة الوصول » et المختصرة par le nombre de pas ; le cours confondait les deux. Identifiant de clé inchangé partout."
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Désaccord (auditeur : null ; clé : c « خطوتان »). Entre (1 ; 2) et (3 ; 2), sur la même colonne, il n'existe qu'UN seul chemin qui ne revient pas en arrière (deux pas vers le bas). La prémisse « رسم سامي ثلاثة مسالك مختلفة، كل منها لا يرجع للوراء » est donc impossible. Si on lit « ne revient pas en arrière » comme « ne remonte jamais », des détours latéraux deviennent possibles et les longueurs diffèrent : l'option a « تختلف الأطوال » devient défendable. L'explication justifie en plus par la définition erronée « متساوية طولًا ».",
+      "preuve": "Différence de colonnes 2 − 2 = 0, différence de lignes 3 − 1 = 2 : un raccourci ne contient que 2 pas « vers le bas », un seul arrangement possible. Avec arrivée en (3 ; 3) : 2 pas vers le bas + 1 à droite, soit C(3,1) = 3 raccourcis différents, tous de 3 pas, ce qui rend la prémisse vraie.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "لِلذَّهَابِ مِنْ (1 ; 2) إِلَى (3 ; 2) رَسَمَ سَامِي",
+          "apres": "لِلذَّهَابِ مِنْ (1 ; 2) إِلَى (3 ; 3) رَسَمَ سَامِي"
+        },
+        {
+          "champ": "correctOption",
+          "avant": "c",
+          "apres": "b"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْعُقْدَتَانِ عَلَى نَفْسِ الْعَمُودِ (2)، وَفَرْقُ الْأَسْطُرِ 3 − 1 = 2. كُلُّ مَسْلَكٍ مُخْتَصَرٍ طُولُهُ الْمَسَافَةُ نَفْسُهَا: خُطْوَتَانِ. هَذِهِ مَسَالِكُ مُتَكَافِئَةٌ (مُخْتَلِفَةٌ شَكْلًا، مُتَسَاوِيَةٌ طُولًا).",
+          "apres": "فَرْقُ الْأَسْطُرِ 3 − 1 = 2 وَفَرْقُ الْأَعْمِدَةِ 3 − 2 = 1، فَالْمَسَافَةُ 2 + 1 = 3. كُلُّ مَسْلَكٍ لَا يَرْجِعُ لِلْوَرَاءِ مُخْتَصَرٌ وَطُولُهُ الْمَسَافَةُ نَفْسُهَا: 3 خُطُوَاتٍ. وَهَذِهِ الْمَسَالِكُ الثَّلَاثَةُ مُتَكَافِئَةٌ لِأَنَّ لَهَا نَفْسَ عُقْدَةِ الِانْطِلَاقِ وَنَفْسَ عُقْدَةِ الْوُصُولِ. مَنْ يَعُدُّ الْأَسْطُرَ وَحْدَهَا يَجِدُ خُطْوَتَيْنِ."
+        }
+      ],
+      "suite": "corrigé autrement : énoncé ramené à UN chemin sans retour (prémisse des trois chemins impossible), clé inchangée (خطوتان), phrase sur les chemins équivalents retirée de l'explication"
+    },
+    {
+      "lieu": "cours.md § 🏰 الشَّبَكَةُ وَمُكَوِّنَاتُهَا",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Terminologie non officielle : le guide CNP nomme la case « التربيعة » (« كل رباعيّ قيس ضلع من أضلاعه خطوة », p.60) ; le cours, le résumé et 4 questions (quiz#2, 01-pratique#1, 03-revision#1, 02-boss#3) n'emploient que « الخانة », terme absent du vocabulaire officiel de la fiche. De même, les directions officielles (يمين/شمال/قدام/وراء) ne sont jamais citées. Correction minimale : introduire le terme officiel en gardant « الخانة » en glose, ce qui laisse les questions valides.",
+      "preuve": "Fiche maths 4eme-base, vocabulaire officiel : « شبكة … عقدة، خطوة، تربيعة، سطر، عمود … يمين/شمال/قدام/وراء ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **الْخَانَةُ**: الْمُرَبَّعُ الصَّغِيرُ الْمَحْصُورُ بَيْنَ أَرْبَعِ عُقَدٍ.",
+        "apres": "- **التَّرْبِيعَةُ** (وَنُسَمِّيهَا أَيْضًا **الْخَانَةَ**): الْمُرَبَّعُ الصَّغِيرُ الْمَحْصُورُ بَيْنَ أَرْبَعِ عُقَدٍ، وَطُولُ كُلِّ ضِلْعٍ مِنْ أَضْلَاعِهِ خُطْوَةٌ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« المسالك المختصرة المختلفة (المتكافئة) » met les deux notions en apposition, comme si « équivalent » voulait dire « raccourci ». Selon la définition officielle, les chemins équivalents de (1 ; 1) à (2 ; 2) sont en nombre illimité. Le décompte des raccourcis (2) est juste.",
+      "preuve": "Raccourcis : D puis B, ou B puis D, donc 2 (clé a).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كَمْ عَدَدُ الْمَسَالِكِ الْمُخْتَصَرَةِ الْمُخْتَلِفَةِ (الْمُتَكَافِئَةِ) الْمُمْكِنَةِ؟",
+        "apres": "كَمْ عَدَدُ الْمَسَالِكِ الْمُخْتَصَرَةِ الْمُخْتَلِفَةِ الْمُمْكِنَةِ؟"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧭 مَوْضِعُ عُقْدَةٍ: زَوْجٌ (سَطْرٌ، عَمُودٌ)",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« نزلنا سطرين من الأعلى (السطر 2)، وتقدمنا ثلاثة أعمدة من اليسار (العمود 3) » compte les lignes comme des déplacements : depuis la ligne 1, on n'atteint la ligne 2 qu'en descendant d'UN pas. Cela contredit la règle de la section suivante (« compter les pas, pas les nœuds ») et peut produire un décalage d'une unité. Même tournure dans quiz.json#1 (explication) et dans 05-entrainement.json#1 (« كم نزلنا من الأعلى »).",
+      "preuve": "Nœud (2 ; 3) atteint depuis (1 ; 1) : 1 pas vers le bas + 2 pas à droite, et non 2 + 3.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "نَزَلْنَا سَطْرَيْنِ مِنَ الْأَعْلَى (السَّطْرُ 2)، وَتَقَدَّمْنَا ثَلَاثَةَ أَعْمِدَةٍ مِنَ الْيَسَارِ (الْعَمُودُ 3)",
+        "apres": "نَعُدُّ الْأَسْطُرَ مِنَ الْأَعْلَى: الْأَوَّلُ ثُمَّ الثَّانِي (السَّطْرُ 2)، وَنَعُدُّ الْأَعْمِدَةَ مِنَ الْيَسَارِ: الْأَوَّلُ ثُمَّ الثَّانِي ثُمَّ الثَّالِثُ (الْعَمُودُ 3)"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« بينهما عمودان » peut se lire « deux colonnes entre elles » (exclusives), ce qui donnerait 3 pas ; seul l'exemple entre parenthèses ((2 ; 1) et (2 ; 3)) fixe la lecture « écart de 2 colonnes ».",
+      "preuve": "(2 ; 1)→(2 ; 3) : 3 − 1 = 2 pas (clé c) ; avec deux colonnes intercalées, ce serait (2 ; 1)→(2 ; 4) : 3 pas.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "بَيْنَهُمَا عَمُودَانِ",
+        "apres": "وَفَرْقُ عَمُودَيْهِمَا 2"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'option c « (3, 4) » est la seule écrite avec une virgule au lieu de « ; » : distracteur reconnaissable à sa forme. Même incohérence dans l'énoncé de 04-defi.json#1 « (1, 1) ».",
+      "preuve": "Toutes les autres paires du chapitre s'écrivent « (a ; b) ».",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "(3, 4)",
+        "apres": "(3 ; 4)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé « طوله 6 خطوات: 4 أفقيا و2 عموديا » est la seule option qui porte une justification ; elle est repérable à sa longueur. Calcul juste : (5 − 1) + (3 − 1) = 6.",
+      "preuve": "Les autres options sont nues (« طوله 4 خطوات »…).",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "طُولُهُ 6 خُطُوَاتٍ: 4 أُفُقِيًّا وَ2 عَمُودِيًّا",
+        "apres": "طُولُهُ 6 خُطُوَاتٍ"
+      }
+    },
+    {
+      "lieu": "cours.md (ensemble)",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Cours plus mince que le manuel d'après la fiche : réseau régulier / irrégulier, repérage d'un nœud ou d'une case par lettres (p.61), écriture symbolique des chemins (flèches / ش، ي، و، أ), définition officielle du chemin raccourci (« نفس عدد الخطوات ولا تحوي خطوات متعاكسة »). Aucune question ne les teste.",
+      "preuve": "Fiche maths 4eme-base, thème الشّبكة والمسالك.",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés de calcul et figures justes, mais la définition des « مسالك متكافئة » est fausse par rapport au guide officiel (cours, résumé et trois questions à corriger, P0) ; il faut aussi réparer une question à prémisse impossible et adopter la terminologie officielle (التربيعة)."
+}

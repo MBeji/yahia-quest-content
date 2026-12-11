@@ -1,0 +1,92 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "01-nombres-jusqu-9999",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples (4 825, 3 030, 7 240, 7 003, 3 509, 3 500 < 3 800) re-dérivés justes ; seule réserve de vocalisation sur « ثَمَانُمِئَةٍ » (P2).",
+    "teste_donc_enseigne": "partiel — le nombre suivant/précédent (التالي/السابق) est testé (02-boss#6, 05-entrainement#4) sans être enseigné ; le calcul mental ±10/±100 avec passage de rang (06-hisab-dhihni) ne s'appuie que sur la phrase « 10 وحدات = وحدة من الرتبة الأعلى ».",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — rappel des nombres à 4 chiffres conforme à la fiche maths 4eme-base (تكوين الأعداد) ; calcul mental prévu en continu par la fiche."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Le nombre 4 940 contient DEUX fois le chiffre 4 (rang des milliers et rang des dizaines) ; l'énoncé « ما قيمة الرقم 4 » ne dit pas lequel. 4 000 et 40 (option b) sont toutes deux défendables. L'explication tranche après coup (« المطلوب الرقم 4 الأول ») sans que l'énoncé l'ait dit, et « الأول » est lui-même ambigu (premier depuis la gauche ou depuis la droite, l'explication des autres questions comptant « ابتداءً من اليمين »).",
+      "preuve": "4 940 = 4×1000 + 9×100 + 4×10 + 0 : le chiffre 4 vaut 4 000 au rang des milliers et 40 au rang des dizaines ; les deux valeurs figurent dans les options (d et b).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "مَا قِيمَةُ الرَّقْمِ 4 فِي الْعَدَدِ 4 940؟",
+          "apres": "مَا قِيمَةُ الرَّقْمِ 4 الْوَاقِعِ عَلَى الْيَسَارِ فِي الْعَدَدِ 4 940؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْمَطْلُوبُ الرَّقْمُ 4 الْأَوَّلُ فَقِيمَتُهُ 4 000.",
+          "apres": "الْمَطْلُوبُ الرَّقْمُ 4 الْوَاقِعُ عَلَى الْيَسَارِ فَقِيمَتُهُ 4 000."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧮 الْمُقَارَنَةُ وَالتَّرْتِيبُ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les notions « العدد التالي » / « العدد السابق » (02-boss#6 : suivant de 4 199 ; 05-entrainement#4 : précédent de 6 000) et l'ajout mental de 10 / 100 avec passage au rang supérieur (06-hisab-dhihni#1, #4, #5) sont testées mais ne figurent nulle part dans cours.md ni resume.md. Les deux questions sur suivant/précédent glosent le terme entre parenthèses, mais le passage par les retenues (4 199 → 4 200, 6 000 → 5 999, 6 905 + 100 → 7 005) n'est montré par aucun exemple du cours.",
+      "preuve": "Recherche de « التالي », « السابق », « + 100 », « + 10 » dans cours.md et resume.md : aucune occurrence. Vérification des exemples proposés : 2 399 + 1 = 2 400 ; 3 000 − 1 = 2 999 ; 2 345 + 100 = 2 445 ; 2 950 + 100 = 3 050.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ الرَّمْزُ يَفْتَحُ فَمَهُ دَائِمًا نَحْوَ الْعَدَدِ الْأَكْبَرِ: فِي 5 < 9 الْفَتْحَةُ نَحْوَ 9.",
+        "apres": "> 🗡️ الرَّمْزُ يَفْتَحُ فَمَهُ دَائِمًا نَحْوَ الْعَدَدِ الْأَكْبَرِ: فِي 5 < 9 الْفَتْحَةُ نَحْوَ 9.\n\n- **الْعَدَدُ التَّالِي** هُوَ الَّذِي يَأْتِي مُبَاشَرَةً بَعْدَ الْعَدَدِ (نُضِيفُ 1): التَّالِي لِـ 2 399 هُوَ 2 400. وَ**الْعَدَدُ السَّابِقُ** هُوَ الَّذِي يَأْتِي مُبَاشَرَةً قَبْلَهُ (نَطْرَحُ 1): السَّابِقُ لِـ 3 000 هُوَ 2 999.\n- عِنْدَ إِضَافَةِ 10 أَوْ 100 يَزِيدُ رَقْمُ الْعَشَرَاتِ أَوْ رَقْمُ الْمِئَاتِ بِوَاحِدٍ: 2 345 + 100 = 2 445؛ وَإِذَا كَانَ ذَلِكَ الرَّقْمُ 9 صَارَ 0 وَزِدْنَا 1 فِي الرُّتْبَةِ الْأَعْلَى: 2 950 + 100 = 3 050."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« كم قيمة الرقم 3 في العدد 3 100 أكبر منها في العدد 1 300؟ » se lit mal (« كم … أكبر » calqué) et présuppose que la valeur est plus grande, ce qui élimine à vue les options « متساويتان » et « أصغر منها » (qui ne répondent d'ailleurs pas à « كم »). Clé juste (3 000 − 300 = 2 700).",
+      "preuve": "3 100 : 3 au rang des milliers → 3 000 ; 1 300 : 3 au rang des centaines → 300 ; 3 000 − 300 = 2 700.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كَمْ قِيمَةُ الرَّقْمِ 3 فِي الْعَدَدِ 3 100 أَكْبَرُ مِنْهَا فِي الْعَدَدِ 1 300؟",
+        "apres": "قَارِنْ قِيمَةَ الرَّقْمِ 3 فِي الْعَدَدِ 3 100 بِقِيمَتِهِ فِي الْعَدَدِ 1 300."
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 قِرَاءَةُ الْعَدَدِ وَكِتَابَتُهُ",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« وَثَمَانُمِئَةٍ » (cours.md et resume.md) : la vocalisation usuelle et celle du même chapitre (02-boss#3, option « ثَمَانِمِئَةٍ ») est ثَمَانِي مِئَةٍ → « ثَمَانِمِئَةٍ » (ثماني منقوص, ياء محذوفة خطًّا). La forme « ثمانُ » (إعراب على النون) est attestée comme lughat mais rare ; doute, d'où P2 et non P1. Incohérence interne au chapitre dans tous les cas.",
+      "preuve": "ثماني + مئة : الاسم المنقوص مرفوع بضمّة مقدّرة على الياء، فيُضبط ما قبل الياء بالكسر : ثَمَانِمِئَةٍ.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "«أَرْبَعَةُ آلَافٍ وَثَمَانُمِئَةٍ وَخَمْسَةٌ وَعِشْرُونَ».",
+          "apres": "«أَرْبَعَةُ آلَافٍ وَثَمَانِمِئَةٍ وَخَمْسَةٌ وَعِشْرُونَ»."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "«أَرْبَعَةُ آلَافٍ وَثَمَانُمِئَةٍ وَخَمْسَةٌ وَعِشْرُونَ»",
+          "apres": "«أَرْبَعَةُ آلَافٍ وَثَمَانِمِئَةٍ وَخَمْسَةٌ وَعِشْرُونَ»"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« 1 مِئَاتٍ » (ici) et « 1 عَشَرَاتٍ » (03-revision.json#4) : le pluriel après 1 sonne faux ; « مِئَةٌ وَاحِدَةٌ » / « عَشَرَةٌ وَاحِدَةٌ » serait plus naturel. Sans incidence sur le sens.",
+      "preuve": "—",
+      "correction": {
+        "champ": "explanation",
+        "avant": "8 عَشَرَاتٍ، 1 مِئَاتٍ، 2 آلَافٍ.",
+        "apres": "8 عَشَرَاتٍ، مِئَةٌ وَاحِدَةٌ، 2 آلَافٍ."
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (43/43) ; un énoncé ambigu (chiffre 4 présent deux fois dans 4 940) et la notion suivant/précédent testée sans être enseignée sont à corriger (P1), le reste est de la finition."
+}

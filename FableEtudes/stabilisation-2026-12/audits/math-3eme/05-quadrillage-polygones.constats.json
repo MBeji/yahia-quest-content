@@ -1,0 +1,176 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "05-quadrillage-polygones",
+  "questions_auditees": 35,
+  "desaccords": 2,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "FAUX sur une notion : le cours définit les « مسالك متكافئة » comme des chemins ayant le même nombre de pas, alors que le guide officiel les définit comme des chemins ayant le même nœud de départ et le même nœud d'arrivée (voir P0). Le reste est juste : figure du repérage (nœud x=70/y=55 = (2 ; 3)), chemin de 3 pas, deux chemins de 4 pas A→B, table des polygones, égalité côtés = sommets.",
+    "teste_donc_enseigne": "ok — nœud, case, lignes/colonnes, couple (ligne ; colonne), comptage des pas (segments, pas nœuds), polygones 3 à 6 côtés, côtés = sommets ; tout est enseigné (y compris la notion fausse, propagée aux questions)",
+    "clarte_pour_l_age": "ok — phrases courtes, figures sur presque chaque notion, pièges explicites",
+    "fidelite_fiche": "écart majeur : définition des chemins équivalents contraire au guide (p.59 du guide de 3ème ; même définition p.62 du guide de 4ème, qui appelle « المسالك المختصرة » les chemins de même nombre de pas sans pas opposés) ; terminologie : la fiche dit « التّربيعة » pour la case, le chapitre dit « الخانة » (P2)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔀 الْمَسَالِكُ الْمُتَكَافِئَةُ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Définition fausse : « إِذَا كَانَ لِمَسْلَكَيْنِ نَفْسُ عَدَدِ الْخُطُوَاتِ نَقُولُ إِنَّهُمَا مُتَكَافِئَانِ (مُتَسَاوِيَانِ فِي الطُّولِ) ». Le guide officiel de 3ème définit les chemins équivalents comme ceux qui « لها نفس عقدة الانطلاق ونفس عقدة الوصول », sans condition de longueur. Le chapitre enseigne donc une autre notion sous le nom officiel, et ses questions appellent « erreur fréquente » la définition officielle (04-defi #6, 05-entrainement #6).",
+      "preuve": "content/programmes-officiels/programme/3eme-base/maths.md l.97 : « المسالك المتكافئة (chemins équivalents : « لها نفس عقدة الانطلاق ونفس عقدة الوصول », p.59) » ; confirmé par 4eme-base/maths.md l.118 (guide de 4ème p.62, même définition), qui distingue « المسالك المختصرة » (« لها نفس عدد الخطوات ولا تحوي خطوات متعاكسة », p.63). Deux chemins A→B de 4 et 6 pas sont équivalents selon le guide, non équivalents selon le cours : la règle du cours est fausse.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "إِذَا كَانَ لِمَسْلَكَيْنِ **نَفْسُ عَدَدِ الْخُطُوَاتِ** نَقُولُ إِنَّهُمَا **مُتَكَافِئَانِ** (مُتَسَاوِيَانِ فِي الطُّولِ)، حَتَّى لَوِ اخْتَلَفَ شَكْلُهُمَا.",
+          "apres": "نَقُولُ عَنْ مَسْلَكَيْنِ إِنَّهُمَا **مُتَكَافِئَانِ** إِذَا كَانَ لَهُمَا **نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ**، حَتَّى لَوِ اخْتَلَفَ شَكْلُهُمَا أَوْ عَدَدُ خُطُوَاتِهِمَا."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "هُنَا مَسْلَكَانِ مِنْ A إِلَى B: الْمَسْلَكُ الْعُلْوِيُّ وَالْمَسْلَكُ السُّفْلِيُّ، وَكِلَاهُمَا **4 خُطُوَاتٍ** — إِذَنْ هُمَا **مُتَكَافِئَانِ**.",
+          "apres": "هُنَا مَسْلَكَانِ مِنْ A إِلَى B: الْمَسْلَكُ الْعُلْوِيُّ وَالْمَسْلَكُ السُّفْلِيُّ. كِلَاهُمَا يَنْطَلِقُ مِنْ A وَيَصِلُ إِلَى B — إِذَنْ هُمَا **مُتَكَافِئَانِ** (وَلِكُلٍّ مِنْهُمَا هُنَا 4 خُطُوَاتٍ، لَكِنَّ تَسَاوِيَ الطُّولِ لَيْسَ شَرْطًا)."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : fiche 3eme-base/maths.md (guide CNP p. 59) — المتكافئة = même nœud de départ et même nœud d'arrivée. Identifiants de clé inchangés."
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le résumé reprend la définition fausse des chemins équivalents (même nombre de pas).",
+      "preuve": "Voir le constat cours.md § الْمَسَالِكُ الْمُتَكَافِئَةُ.",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "- **الْمَسَالِكُ الْمُتَكَافِئَةُ**: مَسْلَكَانِ لَهُمَا **نَفْسُ عَدَدِ الْخُطُوَاتِ** مُتَكَافِئَانِ حَتَّى لَوِ اخْتَلَفَ شَكْلُهُمَا.",
+        "apres": "- **الْمَسَالِكُ الْمُتَكَافِئَةُ**: مَسْلَكَانِ لَهُمَا **نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ** مُتَكَافِئَانِ حَتَّى لَوِ اخْتَلَفَ شَكْلُهُمَا أَوْ طُولُهُمَا."
+      },
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : fiche 3eme-base/maths.md (guide CNP p. 59) — المتكافئة = même nœud de départ et même nœud d'arrivée. Identifiants de clé inchangés."
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "« أَيُّ زَوْجٍ مِنَ الْمَسَالِكِ بَيْنَ نَفْسِ النُّقْطَتَيْنِ يَكُونُ حَتْمًا مُتَكَافِئًا؟ » : selon la définition officielle, les quatre paires (toutes entre les mêmes deux points) sont équivalentes ; la question n'a pas de réponse unique, et l'explication désigne la définition officielle comme « الخطأ الشائع ». De plus l'option d écrit « 2 خُطْوَةٍ » (accord fautif : « خُطْوَتَانِ »). Correction : reformuler pour que la seule paire équivalente soit celle qui partage départ et arrivée ; la clé reste c.",
+      "preuve": "Définition du guide (p.59) : même nœud de départ et même nœud d'arrivée ⇒ toute paire de chemins « بين نفس النقطتين » est équivalente, quelle que soit la longueur ⇒ a, b, c, d sont toutes vraies. Auditeur à l'aveugle : null.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ زَوْجٍ مِنَ الْمَسَالِكِ بَيْنَ نَفْسِ النُّقْطَتَيْنِ يَكُونُ حَتْمًا مُتَكَافِئًا؟",
+          "apres": "أَيُّ زَوْجٍ مِنَ الْمَسَالِكِ يَكُونُ حَتْمًا مُتَكَافِئًا؟"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "مَسْلَكَانِ طُولُهُمَا 3 خُطُوَاتٍ وَ4 خُطُوَاتٍ",
+          "apres": "مَسْلَكٌ مِنْ A إِلَى B وَمَسْلَكٌ مِنْ A إِلَى C، طُولُ كُلٍّ مِنْهُمَا 4 خُطُوَاتٍ"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "مَسْلَكَانِ طُولُهُمَا 5 خُطُوَاتٍ وَ6 خُطُوَاتٍ",
+          "apres": "مَسْلَكٌ مِنْ A إِلَى B وَمَسْلَكٌ مِنْ C إِلَى B، طُولُ كُلٍّ مِنْهُمَا 5 خُطُوَاتٍ"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "مَسْلَكَانِ طُولُهُمَا 4 خُطُوَاتٍ وَ4 خُطُوَاتٍ",
+          "apres": "مَسْلَكَانِ مِنْ A إِلَى B، طُولُهُمَا 4 خُطُوَاتٍ وَ6 خُطُوَاتٍ"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "مَسْلَكَانِ طُولُهُمَا 2 خُطْوَةٍ وَ4 خُطُوَاتٍ",
+          "apres": "مَسْلَكٌ مِنْ A إِلَى B وَمَسْلَكٌ مِنْ C إِلَى D، لَهُمَا نَفْسُ الشَّكْلِ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْمَسْلَكَانِ مُتَكَافِئَانِ فَقَطْ إِذَا تَسَاوَى عَدَدُ خُطُوَاتِهِمَا؛ 4 = 4 وَحْدَهَا تُحَقِّقُ ذَلِكَ. الْخَطَأُ الشَّائِعُ: اعْتِبَارُ أَيِّ مَسْلَكَيْنِ بَيْنَ نَفْسِ النُّقْطَتَيْنِ مُتَكَافِئَيْنِ، لَكِنَّ الطُّولَ قَدْ يَخْتَلِفُ.",
+          "apres": "يَكُونُ الْمَسْلَكَانِ مُتَكَافِئَيْنِ إِذَا كَانَ لَهُمَا نَفْسُ عُقْدَةِ الِانْطِلَاقِ وَنَفْسُ عُقْدَةِ الْوُصُولِ: الْمَسْلَكَانِ مِنْ A إِلَى B مُتَكَافِئَانِ وَلَوِ اخْتَلَفَ طُولُهُمَا (4 وَ6 خُطُوَاتٍ). الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ التَّكَافُؤَ هُوَ تَسَاوِي عَدَدِ الْخُطُوَاتِ أَوِ الشَّكْلِ، مَعَ أَنَّ الْمَسْلَكَيْنِ فِي الْأَزْوَاجِ الْأُخْرَى لَا يَبْدَآنِ أَوْ لَا يَنْتَهِيَانِ فِي نَفْسِ الْعُقْدَةِ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : fiche 3eme-base/maths.md (guide CNP p. 59) — المتكافئة = même nœud de départ et même nœud d'arrivée. Identifiants de clé inchangés. Reclassé de « cle-fausse » en « explication-fausse » : la clé figurait parmi quatre options toutes justes (question sans réponse unique, explication fausse), elle n'affirmait rien de faux."
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Deux chemins entre les mêmes points (7 et 5 pas) : selon la définition officielle ils sont équivalents, donc l'option b « هُمَا مُتَكَافِئَانِ » est juste en même temps que la clé a (« الثاني أقصر ») ; l'explication affirme « لَا يَكُونَانِ مُتَكَافِئَيْنِ إِلَّا إِذَا تَسَاوَى عَدَدُ خُطُوَاتِهِمَا » (faux) et appelle la définition officielle « الخطأ الشائع ». Correction : remplacer l'option b par un distracteur faux, garder la clé a, corriger l'explication.",
+      "preuve": "Mêmes nœuds de départ et d'arrivée ⇒ équivalents (guide p.59) ⇒ b vraie ; 5 < 7 ⇒ a vraie. Deux options justes. Auditeur à l'aveugle : null.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "هُمَا مُتَكَافِئَانِ",
+          "apres": "الْمَسْلَكُ الْأَوَّلُ أَقْصَرُ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نُقَارِنُ عَدَدَ الْخُطُوَاتِ: 5 أَقَلُّ مِنْ 7، فَالْمَسْلَكُ الثَّانِي أَقْصَرُ. لَا يَكُونَانِ مُتَكَافِئَيْنِ إِلَّا إِذَا تَسَاوَى عَدَدُ خُطُوَاتِهِمَا. الْخَطَأُ الشَّائِعُ: اعْتِبَارُ كُلِّ مَسْلَكَيْنِ بَيْنَ نَفْسِ النُّقْطَتَيْنِ مُتَكَافِئَيْنِ.",
+          "apres": "نُقَارِنُ عَدَدَ الْخُطُوَاتِ: 5 أَقَلُّ مِنْ 7، فَالْمَسْلَكُ الثَّانِي أَقْصَرُ. وَهُمَا مَعَ ذَلِكَ مُتَكَافِئَانِ، لِأَنَّ لَهُمَا نَفْسَ عُقْدَةِ الِانْطِلَاقِ وَنَفْسَ عُقْدَةِ الْوُصُولِ. الْخَطَأُ الشَّائِعُ: قَلْبُ الْمُقَارَنَةِ وَالظَّنُّ أَنَّ الْمَسْلَكَ ذَا الْخُطُوَاتِ الْخَمْسِ أَطْوَلُ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : fiche 3eme-base/maths.md (guide CNP p. 59) — المتكافئة = même nœud de départ et même nœud d'arrivée. Identifiants de clé inchangés."
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Clé juste (a « مُتَكَافِئَانِ ») mais justification fausse : « الْمَسْلَكَانِ لَهُمَا نَفْسُ عَدَدِ الْخُطُوَاتِ (5 وَ5)، فَهُمَا مُتَكَافِئَانِ » — ils sont équivalents parce qu'ils vont tous deux de A à B, non parce qu'ils ont 5 pas. L'explication enseigne la règle fausse du cours.",
+      "preuve": "Définition officielle (guide p.59) : même départ, même arrivée. L'égalité 5 = 5 n'est ni nécessaire ni la raison.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْمَسْلَكَانِ لَهُمَا نَفْسُ عَدَدِ الْخُطُوَاتِ (5 وَ5)، فَهُمَا مُتَكَافِئَانِ حَتَّى لَوِ اخْتَلَفَ شَكْلُهُمَا. الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ الْمَسْلَكَ الْأَكْثَرَ تَعَرُّجًا أَطْوَلُ، بَيْنَمَا الْعِبْرَةُ بِعَدَدِ الْخُطُوَاتِ فَقَطْ.",
+        "apres": "الْمَسْلَكَانِ يَنْطَلِقَانِ مِنْ A وَيَصِلَانِ إِلَى B، فَهُمَا مُتَكَافِئَانِ حَتَّى لَوِ اخْتَلَفَ شَكْلُهُمَا؛ وَلَهُمَا هُنَا نَفْسُ الطُّولِ (5 وَ5 خُطُوَاتٍ) فَلَا أَحَدَ مِنْهُمَا أَطْوَلُ. الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ الْمَسْلَكَ الْأَكْثَرَ تَعَرُّجًا أَطْوَلُ، بَيْنَمَا الطُّولُ يُقَاسُ بِعَدَدِ الْخُطُوَاتِ."
+      },
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : fiche 3eme-base/maths.md (guide CNP p. 59) — المتكافئة = même nœud de départ et même nœud d'arrivée. Identifiants de clé inchangés."
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Clé juste (même longueur) mais l'option clé « هُمَا مُتَكَافِئَانِ (نَفْسُ الطُّولِ) » et l'explication « 4 = 4، فَهُمَا مُتَكَافِئَانِ » assimilent équivalence et égalité de longueur — la règle fausse du cours. La question demande « أَيُّهُمَا أَطْوَلُ ؟ » : la réponse attendue est « même longueur ».",
+      "preuve": "Définition officielle (guide p.59) : l'équivalence tient au départ et à l'arrivée communs, pas au nombre de pas.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "هُمَا مُتَكَافِئَانِ (نَفْسُ الطُّولِ)",
+          "apres": "لَهُمَا نَفْسُ الطُّولِ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الطُّولُ يُقَاسُ بِعَدَدِ الْخُطُوَاتِ لَا بِالشَّكْلِ: 4 = 4، فَهُمَا مُتَكَافِئَانِ.",
+          "apres": "الطُّولُ يُقَاسُ بِعَدَدِ الْخُطُوَاتِ لَا بِالشَّكْلِ: 4 = 4، فَلَهُمَا نَفْسُ الطُّولِ (وَهُمَا أَيْضًا مُتَكَافِئَانِ لِأَنَّهُمَا مِنْ A إِلَى B)."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "confirmé par la session : fiche 3eme-base/maths.md (guide CNP p. 59) — المتكافئة = même nœud de départ et même nœud d'arrivée. Identifiants de clé inchangés."
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Terminologie : le chapitre appelle la case « الخانة (المربّع) » (cours, quiz #1, 03-revision #1) ; le guide et la fiche emploient « التّربيعة ».",
+      "preuve": "Fiche 3eme-base/maths.md l.97-98 : « التّربيعة (la case, p.57) », vocabulaire officiel « تربيعة ».",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« أَصْغَرُ مَسْلَكٍ » pour un chemin le plus court : on attend « أَقْصَرُ مَسْلَكٍ ».",
+      "preuve": "La longueur d'un chemin se qualifie par قصير/طويل, comme dans le reste du chapitre (« أَقْصَرُ » en 05-entrainement #6).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَصْغَرُ مَسْلَكٍ مِنْ A إِلَى B",
+        "apres": "أَقْصَرُ مَسْلَكٍ مِنْ A إِلَى B"
+      }
+    },
+    {
+      "lieu": "cours.md § 🔺 الْمُضَلَّعَاتُ: خَطٌّ مُنْكَسِرٌ مُغْلَقٌ",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Le pentagone présenté « مَرْسُومٌ عَلَى الشَّبَكَةِ » a deux sommets hors des nœuds (x = 80 et x = 40, alors que les lignes sont à x = 20, 60, 100).",
+      "preuve": "SVG : polygon points=\"60,20 100,50 80,80 40,80 20,50\" ; lignes verticales à 20, 60, 100.",
+      "correction": null
+    }
+  ],
+  "verdict": "Chapitre à corriger avant diffusion : la définition des chemins équivalents contredit le guide officiel et fausse le cours, le résumé et quatre questions (deux sans réponse unique, deux mal justifiées) ; le repérage et les polygones sont justes."
+}

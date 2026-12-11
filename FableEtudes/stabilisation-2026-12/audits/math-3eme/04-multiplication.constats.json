@@ -1,0 +1,74 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "04-multiplication",
+  "questions_auditees": 51,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tous les exemples re-dérivés : 4 × 3 = 12, table 3..7 × 3..7 (25 cases vérifiées), 6 × 4 = 24, 8 × 5, (2 × 3) × 5 = 2 × (3 × 5) = 30, 6 × (4 + 3) = 42, 7 × 8 = 28 + 28 = 56, ×10/×100/×1000, 8 × 30 = 240, 8 × 300 = 2 400, 234 × 3 = 702 (retenues 1 puis 1), piège 47 × 6 = 282 (sans retenue 242) ; figure du rectangle aux bonnes proportions (96/72 × 144 = 4/3 × 6)",
+    "teste_donc_enseigne": "ok — sens (addition réitérée), facteur/produit, tables, 0 et 1, double, trois propriétés, ×10/100/1000 et dizaines/centaines entières, technique posée avec retenue ; seule la recherche d'un facteur manquant (04-defi #2 : ? × 4 = 32) n'est pas montrée, mais se résout par la table",
+    "clarte_pour_l_age": "ok — phrases courtes, tableaux, deux figures ; ordre tables → propriétés (le guide demande les propriétés avant les tables, voir fidélité)",
+    "fidelite_fiche": "ok sur le périmètre (×1 chiffre avec retenue, pas de division) ; écarts mineurs : le guide (note p.47) veut les propriétés AVANT les tables, le cours fait l'inverse ; la fiche transcrit « جذاء » quand tout le chapitre écrit « جُدَاء » (voir P2)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme « نِسْيَانُ الِاحْتِفَاظِ يُعْطِي 800 » : c'est faux, oublier les retenues dans 125 × 8 donne 860. Le distracteur 800 correspond en réalité à 8 × 100 (on ne multiplie que les centaines). La clé (1 000) est juste ; l'explication enseigne un calcul faux sur le piège.",
+      "preuve": "125 × 8 sans retenues : unités 8 × 5 = 40 → on écrit 0 ; dizaines 8 × 2 = 16 → on écrit 6 ; centaines 8 × 1 = 8 → 8. Résultat 860 ≠ 800. Avec retenues : 0 (ret. 4), 16 + 4 = 20 → 0 (ret. 2), 8 + 2 = 10 → 1 000 ✓. 800 = 8 × 100.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ: نِسْيَانُ الِاحْتِفَاظِ يُعْطِي 800.",
+        "apres": "الْخَطَأُ الشَّائِعُ: ضَرْبُ 8 فِي الْمِئَةِ وَحْدَهَا (8 × 100) وَإِهْمَالُ 25 يُعْطِي 800."
+      },
+      "suite": "corrigé",
+      "arbitrage": "confirmé au calcul : 125 × 8 sans retenues = 860 ; 800 = 8 × 100."
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le défi ⭐⭐⭐⭐ reprend mot pour mot des exemples résolus du cours : #1 (2 × 3 × 5, exemple de l'associativité) et #6 (234 × 3, exemple de la technique) ; de même 02-boss #5 est le piège du cours (47 × 6) et quiz #5 l'exemple de la distributivité. La réponse se récupère par mémoire, sans calcul ; changer les nombres (ex. 2 × 7 × 5 ; 243 × 3 ; 38 × 6).",
+      "preuve": "cours.md § التجميعية : « نَحْسُبُ 2 × 3 × 5 » ; § تقنية الضرب : « نَحْسُبُ 234 × 3 » ; piège : « فِي 47 × 6 ».",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § 🧮 الْخَاصِّيَّةُ الثَّالِثَةُ: التَّوْزِيعِيَّةُ عَلَى الْجَمْعِ",
+      "gravite": "P2",
+      "categorie": "niveau",
+      "constat": "La légende de la figure parle de « مَجْمُوعُ مِسَاحَتَيْهِمَا » : l'aire n'est pas une notion de 3ème (fiche : « aire non chiffrée à ce niveau »). Le modèle rectangulaire reste utile, mais la légende doit parler de cases ou de parties, pas d'aires.",
+      "preuve": "Fiche 3eme-base/maths.md § Périmètre : « ⛔ aire/مساحة chiffrée et formalisée ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "فَمَجْمُوعُ مِسَاحَتَيْهِمَا هُوَ الْجُدَاءُ",
+        "apres": "فَمَجْمُوعُ الْقِطْعَتَيْنِ هُوَ الْجُدَاءُ"
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 جَدَاوِلُ الضَّرْبِ",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Dans la figure de la table, l'étiquette « 6 × 4 = 24 » (y = 192, centrée en x = 150, ~80 px de large) est posée sur la dernière ligne de cases (y 162–192) et recouvre les nombres 28 et 35 de la ligne 7.",
+      "preuve": "SVG : <text x=\"150.0\" y=\"192.0\" …>6 × 4 = 24</text> ; cases de la ligne 7 à y=162, h=30, textes « 28 » (x=120, y=183) et « 35 » (x=164, y=183). Agrandir le viewBox (hauteur 220) et poser l'étiquette à y = 212.",
+      "correction": null
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Tout le chapitre écrit « الْجُدَاءُ » (dal) ; la fiche du programme de 3ème transcrit le terme du guide officiel « جذاء » (ذال : « مذكرة 3 : فكرة جذاء عددين »), graphie aussi relevée dans le manuel de 6ème. Les deux graphies circulent et le corpus (math-4eme…8eme) emploie « جداء » ; doute réel, d'où P2 : à trancher une fois pour tout le corpus primaire, pas ici seul.",
+      "preuve": "content/programmes-officiels/programme/3eme-base/maths.md l.4 et l.50 (« جذاء (produit) ») ; 6eme-base/maths.md l.5360 (« الجذاءات ») ; 4eme-base/maths.md l.51 (« جداء »).",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#5",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Les fichiers 06 et 07 de calcul mental écrivent 2300, 2000, 9000 sans l'espace des milliers, alors que les autres fichiers et le cours écrivent 7 000, 3 200.",
+      "preuve": "06-hisab-dhihni #5, #7 (options et explications) ; 07-hisab-dhihni-sprint #2, #5, #7.",
+      "correction": null
+    }
+  ],
+  "verdict": "51/51 clés justes et cours exact ; une explication fausse sur le piège de 8 × 125 (P0), le reste est de la forme ou de l'ordre pédagogique."
+}
