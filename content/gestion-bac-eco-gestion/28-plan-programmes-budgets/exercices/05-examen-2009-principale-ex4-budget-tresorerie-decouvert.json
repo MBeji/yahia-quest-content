@@ -1,9 +1,9 @@
 {
   "title": "🏛️ Bac 2009 · session principale · Dossier 2 ⭐⭐⭐ : budget de trésorerie, échéanciers d'encaissements et de décaissements, coût du découvert",
-  "difficulty": 4,
-  "mode": "challenge",
-  "xpReward": 300,
-  "rewardCoins": 60,
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
   "displayOrder": 5,
   "questions": [
     {
@@ -28,6 +28,30 @@
       ],
       "correctOption": "a",
       "explanation": "Le règlement à 60 jours d'une vente de janvier tombe deux mois plus tard, en mars : 60 % × 19 500 = 11 700 D ✓. Piège courant : prendre la part de janvier ou de février (20 % : 3 900 D), reprendre le même pourcentage sur les ventes de février (4 680 D) ou celui des ventes de février à 60 % (14 040 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société SARRA doit combler un décalage de trésorerie de quelques jours en fin de mois. Elle n'a ni effet de commerce en portefeuille, ni stock saisonnier à financer. Quel financement bancaire à court terme est adapté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un escompte, qui suppose un effet de commerce détenu"
+        },
+        {
+          "id": "b",
+          "text": "Un crédit de campagne, qui finance un stock saisonnier"
+        },
+        {
+          "id": "c",
+          "text": "Une facilité de caisse, qui couvre un décalage de quelques jours"
+        },
+        {
+          "id": "d",
+          "text": "Un emprunt à long terme, qui finance un investissement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une facilité de caisse permet de supporter, quelques jours par mois, un solde débiteur en attendant un encaissement ✓. L'escompte exige un effet de commerce, le crédit de campagne répond à un cycle saisonnier de stockage et l'emprunt à long terme finance des investissements durables, non un simple décalage.",
       "difficulty": 2
     },
     {
@@ -127,51 +151,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "La société SARRA obtient un découvert bancaire à 15 % l'an, avec une commission fixe de 50 D par mois ou fraction de mois. Elle l'utilise en janvier pour 10 000 D pendant un mois. Quel est le coût du découvert de janvier ?",
+      "prompt": "En janvier, la société SARRA a une trésorerie initiale nulle, des encaissements de 3 900 D et des décaissements de 8 750 D. Elle exige une trésorerie minimale de 5 000 D à la fin du mois. Quel est le montant à financer pour y parvenir ?",
       "options": [
         {
           "id": "a",
-          "text": "125 D"
+          "text": "9 850 D"
         },
         {
           "id": "b",
-          "text": "175 D"
+          "text": "13 750 D"
         },
         {
           "id": "c",
-          "text": "1 500 D"
+          "text": "8 750 D"
         },
         {
           "id": "d",
-          "text": "1 550 D"
+          "text": "5 000 D"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Intérêts = capital × taux × durée = 10 000 × 15 % × 1/12 = 125 D. Coût = intérêts + commission = 125 + 50 = 175 D ✓. Piège courant : oublier la commission (125 D), garder le taux annuel sans le proratiser (1 500 D) ou ajouter la commission au taux annuel (1 550 D).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "La société SARRA utilise un découvert de 16 000 D pendant un mois en février, au taux de 15 % l'an, avec une commission de 50 D par mois. Le plafond autorisé est de 20 000 D. Quel est le coût du découvert de février ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "200 D"
-        },
-        {
-          "id": "b",
-          "text": "2 450 D"
-        },
-        {
-          "id": "c",
-          "text": "250 D"
-        },
-        {
-          "id": "d",
-          "text": "300 D"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Les intérêts portent sur le montant utilisé, non sur le plafond : 16 000 × 15 % × 1/12 = 200 D, plus la commission de 50 D : 250 D ✓. Piège courant : oublier la commission (200 D), ne pas proratiser (16 000 × 15 % + 50 = 2 450 D) ou calculer sur le plafond de 20 000 D (300 D).",
+      "correctOption": "a",
+      "explanation": "Trésorerie finale avant financement = 3 900 − 8 750, soit un déficit. Pour atteindre le minimum exigé, il faut combler ce déficit puis ajouter 5 000 D : besoin = 5 000 + (8 750 − 3 900) = 9 850 D ✓. Piège courant : oublier les encaissements (13 750 D), ne couvrir que les décaissements (8 750 D) ou ne financer que le minimum exigé (5 000 D).",
       "difficulty": 3
     },
     {
