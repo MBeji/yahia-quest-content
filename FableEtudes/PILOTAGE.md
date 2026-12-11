@@ -131,7 +131,13 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 
 | Couple | Fiche / manuel | Contenu | En cours · prochaine action |
 | --- | --- | --- | --- |
-| 5ème de base — maths (`math-5eme`) | ⚠️ `partielle/generation`, 45 % (guide `502503` seul) ; manuel élève `102511` (168 p.) et كرّاس `102509` (30 p.) jamais ouverts | 12/12 chapitres servis sur une fiche sous la barre R-5 | ⏳ A3 — **réservée** le 2026-12-11 par `claude/project-thread-3be6u8` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : compléter la fiche (plages du guide, manuel et cahier), R-7, puis mise à niveau des 12 chapitres sur la fiche |
+| 5ème de base — maths (`math-5eme`) | ✅ `validee-r7/generation` (2026-12-11) : guide `502503` 208/208, manuel `102511` 168/168, cahier `102509` 30/30 ; R-7 sur 211 pages, 14 corrections. 6 bornes renversées (× décimal × décimal, ÷ par décimal, milliards, temps, unités d'aire, angles) ; pourcentage et simplification des fractions hors programme | 12/12 chapitres servis sur l'ancienne fiche ; chapitrage porté à **20** (13 à 20 neufs, manifeste à jour) | ⏳ A3 — **réservée** par `claude/project-thread-3be6u8` : mise à niveau des chapitres 01, 05-11 sur la fiche, puis écriture des chapitres 13 à 20 |
+
+### Collège hors concours
+
+| Couple | Fiche / manuel | Contenu | En cours · prochaine action |
+| --- | --- | --- | --- |
+| 7ème de base — français (`french-7eme`) | ✅ `validee-r7` le 2026-12-11, profondeur de génération, 100 % : fiche refaite sur le manuel élève `121707` (232 p., lu en entier, texte et image, sondage 0 écart) ; l'ancienne fiche sur le parascolaire `521702` (hors programme) est remplacée. R-7 par 2 auditeurs opus, escalade en relecture intégrale (12 substantielles, 32 de forme, toutes corrigées). 12 chapitres de plateforme : 6 de langue (dossiers 01-06 gardés, contenu à réécrire sur le manuel) et 6 de lecture et d'écriture (07-12 à écrire), ordre d'affichage entrelacé par module | 6/12 servis sur l'ancienne fiche (parascolaire) | ⏳ **réservée** le 2026-12-11 par `claude/project-thread-po41rm` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : réécrire 01-06 et écrire 07-12 par tranches de 3, auteur par chapitre, audit opus à l'aveugle ; pas de missions d'examen (aucun examen national en 7ème) |
 
 ### Lycée hors Bac
 
@@ -141,6 +147,7 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 | 3ème sec Sciences expérimentales — SVT (`svt-3eme-sec-sciences-exp`) | ✅ fiche `validee-r7` le 2026-11-24 : manuel `225333` P01–P03 lu en entier (336 p., 8 lecteurs opus, texte + image, sondages 0 écart de prose), R-7 par 4 auditeurs opus (70 corrections, surtout des erreurs scientifiques du manuel désormais signalées [sic]) ; le `225342` est celui de la section Mathématiques | ✅ 17/17 — matière complète (ch.01–15 en prod ; ch.16–17 livrés le 2026-11-27 ; auteur sonnet par chapitre, audit opus à l'aveugle, reprises et revérification, 0 clé fausse) | ✅ publiée en prod le 2026-11-27 (`apply-content.yml`, 17 chapitres, 68 exercices, 411 questions) ; dossier de campagne `FableEtudes/_campagne-svt-3eme-sec-sciences-exp/` |
 | 3ème sec Sciences expérimentales — physique (`physique-3eme-sec-sciences-exp`) | ✅ fiche `validee-r7` le 2026-11-28 : manuel `223333` lu en entier (296 p., 10 chapitres ; 13 chapitres de plate-forme, les ch.2 et 8 découpés à leurs leçons), R-7 par 3 auditeurs opus (18 corrections) | ✅ 13/13 — matière complète (ch.01–08 en prod ; ch.09–13 livrés le 2026-11-30 : projectile, particule dans un champ électrique, puis magnétique, lentilles minces, instruments d'optique ; auteur sonnet par chapitre, audit opus à l'aveugle, reprises et revérification, 0 constat ouvert) | ✅ publiée en prod le 2026-11-30 (`apply-content.yml`, 13 chapitres, 65 exercices, 397 questions) |
 | 3ème sec Sciences expérimentales — chimie (`chimie-3eme-sec-sciences-exp`) | ✅ fiche `validee-r7` le 2026-11-28 : manuel `224333` lu en entier (336 p., 5 thèmes, 14 chapitres), R-7 par 3 auditeurs opus (corrigé de fin de manuel recoupé) | ✅ 14/14 — matière complète (ch.01–11 en prod le 2026-11-30 ; ch.12–14 livrés le 2026-11-30 : dosages, quantité de matière par une grandeur physique, avancement ; auteur sonnet par chapitre, audit opus à l'aveugle, reprises et revérification, 0 constat ouvert) | `claude/compassionate-brown-858x22` : publication |
+| 1ère sec — anglais (`english-1ere-sec`) | ✅ `validee-r7` (2026-07-13), profondeur de génération, 100 % (Pupil's Book `241104P00`, 35 leçons) | 13/35 chapitres : leçons 1-9, puis 10-13 livrées le 2026-12-11 (auteur opus par chapitre, audit opus à l'aveugle, 0 clé fausse, 1 BLOCKER et 9 MAJOR corrigés et revérifiés ; rapports `FableEtudes/campagnes/anglais-1ere-sec/`) | ⏳ B2 — **réservée** le 2026-12-11 par `claude/project-thread-rku8t3` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : ch.14-35 par tranches de 4, auteur par chapitre, audit opus à l'aveugle ; pas de missions d'examen (aucun examen national en 1ère secondaire) |
 
 ## 3. File d'attente (ordre arbitré par le propriétaire : la 9ᵉ finie avant tout, puis la 6ᵉ)
 
@@ -192,6 +199,7 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 
 ## 6. Historique des sessions
 
+- **2026-12-11 — français 7ème de base, fiche** (`claude/project-thread-po41rm`) : fiche refaite sur le manuel élève `121707` (232 p.), 7 lecteurs opus, R-7 par 2 auditeurs puis relecture intégrale par 3 relecteurs (44 corrections) ; manifeste réécrit en 12 chapitres, registre `validee-r7`. Génération à suivre dans la même session.
 - **2026-10-14 — devoir D34** (session `session_018x5pAMz22vU4Pyc9g78NUm`) : un devoir de contrôle 1 photographié et transmis
   par le propriétaire (« génère les exercices dans la plate-forme ») passe par la salle blanche du gisement : lecture (orchestrateur),
   5 lignes, plan `content:gisement:plan`, auteur sonnet, audit opus à l'aveugle, livraison ; point de sauvegarde
