@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 1 ⭐⭐⭐ : contraintes de capacité, plein emploi de deux ateliers et test d'une commande",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Dans l'atelier Assemblage, un filtre du modèle A demande 30 minutes et un filtre du modèle B 24 minutes ; la capacité mensuelle est de 680 heures. A et B sont les quantités mensuelles fabriquées. Quelle inéquation exprime la contrainte de cet atelier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 A + 24 B ≤ 680"
+        },
+        {
+          "id": "b",
+          "text": "0,4 A + 0,5 B ≤ 680"
+        },
+        {
+          "id": "c",
+          "text": "0,5 A + 0,4 B ≤ 680"
+        },
+        {
+          "id": "d",
+          "text": "0,5 A + 0,4 B = 680 + A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La capacité est en heures : il faut convertir les temps, 30 min = 0,5 h et 24 min = 0,4 h. La contrainte est 0,5 A + 0,4 B ≤ 680 ✓. Garder les minutes (30 A + 24 B) mélange deux unités ; inverser les coefficients attribue au modèle A le temps du modèle B ; la dernière écriture n'est pas une inéquation de capacité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Les ateliers du nord » fabrique deux filtres à eau, vendus 22 D (modèle A) et 32 D (modèle B). Atelier Préparation : 0,75 heure par modèle A, 1 heure par modèle B, capacité mensuelle de 1 300 heures. Atelier Assemblage : 30 minutes par modèle A, 24 minutes par modèle B, capacité mensuelle de 680 heures. Quelles quantités mensuelles des modèles A et B assurent le plein emploi des deux ateliers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A = 800 et B = 700"
+        },
+        {
+          "id": "b",
+          "text": "A = 700 et B = 800"
+        },
+        {
+          "id": "c",
+          "text": "A = 1 000 et B = 550"
+        },
+        {
+          "id": "d",
+          "text": "A = 600 et B = 950"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Plein emploi : 0,75 A + B = 1 300 et 0,5 A + 0,4 B = 680. De la première, B = 1 300 − 0,75 A ; dans la seconde : 0,5 A + 520 − 0,3 A = 680, donc 0,2 A = 160 et A = 800, puis B = 700 ✓. Contrôle : 0,5 × 800 + 0,4 × 700 = 680 h. Les valeurs interverties ne vérifient aucune égalité ; (1 000 ; 550) sature seulement la Préparation et dépasse l'Assemblage (720 h) ; (600 ; 950) sature seulement l'Assemblage et dépasse la Préparation (1 400 h).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société « Les ateliers du nord » fabrique deux filtres à eau, vendus 22 D (modèle A) et 32 D (modèle B). Atelier Préparation : 0,75 heure par modèle A, 1 heure par modèle B, capacité mensuelle de 1 300 heures. Atelier Assemblage : 30 minutes par modèle A, 24 minutes par modèle B, capacité mensuelle de 680 heures. Quel chiffre d'affaires mensuel la société réalise-t-elle si elle fabrique et vend les quantités de plein emploi (800 modèles A et 700 modèles B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "41 000 D"
+        },
+        {
+          "id": "b",
+          "text": "40 000 D"
+        },
+        {
+          "id": "c",
+          "text": "17 600 D"
+        },
+        {
+          "id": "d",
+          "text": "25 600 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chiffre d'affaires = 800 × 22 + 700 × 32 = 17 600 + 22 400 = 40 000 D ✓. Intervertir les quantités donne 41 000 D ; 17 600 D ne compte que le modèle A ; 25 600 D valorise 800 unités du modèle B au lieu de 700.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société « Les ateliers du nord » fabrique deux filtres à eau, vendus 22 D (modèle A) et 32 D (modèle B). Atelier Préparation : 0,75 heure par modèle A, 1 heure par modèle B, capacité mensuelle de 1 300 heures. Atelier Assemblage : 30 minutes par modèle A, 24 minutes par modèle B, capacité mensuelle de 680 heures. Elle reçoit une commande de 600 filtres du modèle A et 850 du modèle B. Peut-elle la satisfaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : elle comprend 850 modèles B alors que le plein emploi n'en permet que 700, donc les capacités des ateliers sont dépassées."
+        },
+        {
+          "id": "b",
+          "text": "Non : elle demande 1 450 filtres au total, soit plus que les 1 300 heures de capacité de l'atelier Préparation."
+        },
+        {
+          "id": "c",
+          "text": "Oui : la commande reste en dessous du plein emploi de chaque atelier, puisque 600 est inférieur à 800 modèles A."
+        },
+        {
+          "id": "d",
+          "text": "Oui : la commande demande 1 300 h à la Préparation et 640 h à l'Assemblage, ce qui reste dans les capacités de 1 300 h et 680 h."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Temps demandés : Préparation 0,75 × 600 + 1 × 850 = 450 + 850 = 1 300 h (capacité 1 300 h) ; Assemblage 0,5 × 600 + 0,4 × 850 = 300 + 340 = 640 h (capacité 680 h). Les deux contraintes sont respectées, la Préparation étant juste saturée ✓. Comparer produit par produit au plein emploi ignore qu'un produit peut en compenser un autre ; additionner des filtres et des heures mélange les unités ; seule la comparaison des heures demandées aux capacités permet de conclure.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société « Les ateliers du nord » fabrique deux filtres à eau, vendus 22 D (modèle A) et 32 D (modèle B). Atelier Préparation : 0,75 heure par modèle A, 1 heure par modèle B, capacité mensuelle de 1 300 heures. Atelier Assemblage : 30 minutes par modèle A, 24 minutes par modèle B, capacité mensuelle de 680 heures. Quel est le chiffre d'affaires mensuel correspondant à une commande de 600 modèles A et 850 modèles B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 400 D"
+        },
+        {
+          "id": "b",
+          "text": "37 900 D"
+        },
+        {
+          "id": "c",
+          "text": "40 000 D"
+        },
+        {
+          "id": "d",
+          "text": "13 200 D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chiffre d'affaires = 600 × 22 + 850 × 32 = 13 200 + 27 200 = 40 400 D ✓. Intervertir les prix donne 37 900 D ; 40 000 D est le chiffre d'affaires de la combinaison de plein emploi ; 13 200 D ne compte que le modèle A.",
+      "difficulty": 3
+    }
+  ]
+}
