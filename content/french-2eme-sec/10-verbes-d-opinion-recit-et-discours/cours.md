@@ -118,9 +118,9 @@ Le manuel le pose (p. 154) : « Les verbes suivants peuvent tous être employés
 
 :::
 
-| Verbes de parole                                                  | Verbes d'opinion                                   |
-| ----------------------------------------------------------------- | -------------------------------------------------- |
-| dire, déclarer, demander, répondre, ordonner, objecter, rétorquer | juger, estimer, croire, supposer, admettre, savoir |
+| Verbes de parole                                                             | Verbes d'opinion                                   |
+| ---------------------------------------------------------------------------- | -------------------------------------------------- |
+| dire, déclarer, demander, répondre, ordonner, objecter, rétorquer, prétendre | juger, estimer, croire, supposer, admettre, savoir |
 
 La fonction (introduire) est la même pour toute la liste ; c'est le **sens** du verbe qui les sépare en deux colonnes.
 
@@ -138,6 +138,8 @@ L'erreur classique : ranger parmi les verbes de parole tout verbe suivi de « qu
 :::
 
 Le cas limite est **savoir** : il n'exprime aucun doute, et pourtant c'est un verbe d'opinion — il dit ce que quelqu'un tient pour certain. Les verbes d'opinion vont de l'hypothèse (_supposer_) à la certitude (_savoir_).
+
+Deux autres verbes de la liste demandent réflexion. _Prétendre_ dit qu'une parole a été prononcée : c'est un verbe de parole, mais un verbe subjectif (séquence précédente), car il laisse entendre que le rapporteur n'y croit pas. _Admettre_ va du côté de l'opinion quand il veut dire « tenir pour vrai » (_j'admets que tu as raison_) ; s'il rapporte une concession prononcée (_il admit devant tous qu'il s'était trompé_), il se rapproche des verbes de parole : seul le contexte tranche.
 
 ::: verifie
 Classe _objecter_ et _juger_.
@@ -164,9 +166,9 @@ Le manuel demande de « rapporter une relation de faits sous forme d'attitudes e
 
 :::
 
-| Verbes qui relatent ce que fait le texte | Verbes qui rendent l'attitude de l'auteur |
-| ---------------------------------------- | ----------------------------------------- |
-| raconter, décrire, énumérer              | dénoncer, plaindre, affirmer, conclure    |
+| Verbes qui relatent ce que fait le texte | Verbes qui rendent la position ou le sentiment de l'auteur |
+| ---------------------------------------- | ---------------------------------------------------------- |
+| raconter, décrire, énumérer              | dénoncer, plaindre, affirmer, conclure                     |
 
 ::: exemple
 Résumons l'article en trois phrases.
@@ -189,7 +191,7 @@ Non : _décrire_ relate ce que fait le texte. Pour rendre l'attitude, il faut un
 :::
 
 ::: retenir
-Pour rendre compte d'un texte, on dit ce qu'il relate (raconter, décrire, énumérer) et surtout ce que l'auteur en pense (dénoncer, plaindre, affirmer, conclure).
+Pour rendre compte d'un texte, on dit ce qu'il relate (raconter, décrire, énumérer) et surtout la position et les sentiments de l'auteur (dénoncer, plaindre, affirmer, conclure).
 
 :::
 
@@ -245,7 +247,7 @@ Un récit raconte des faits situés dans le temps et met en scène des personnag
 
 ## ⏳ Temps du récit, temps du discours : les deux présents
 
-Le récit de Mary Webb se déroule au passé simple. Puis la narratrice coupe court : « _jusqu'à ce que... mais n'allons pas si vite dans notre histoire !_ »
+Le récit de Mary Webb se déroule au passé simple. Puis la narratrice s'interrompt net : elle s'adresse au lecteur, au présent, pour lui dire de ne pas aller trop vite dans son histoire.
 
 Pourquoi ce présent soudain, après tant de passés ?
 
@@ -303,7 +305,7 @@ Chez Alexandre Dumas (_La Guerre des femmes_), le narrateur interrompt son histo
 Qui parle alors, à qui, et quand ?
 
 ::: definition
-**Explicitation (manuel, p. 158)** — Un récit peut intégrer des discours : « Le narrateur rapporte les paroles des personnages » ; « Le narrateur parle directement au lecteur ». Pour les personnages, le manuel rappelle que « le discours direct produit une rupture dans le récit », que « le discours indirect s'intègre dans le récit » et que « le discours indirect libre allège le récit ».
+**Explicitation (manuel, p. 158-159)** — Un récit peut intégrer des discours : « Le narrateur rapporte les paroles des personnages » ; « Le narrateur parle directement au lecteur ». Pour les personnages, le manuel rappelle que « le discours direct produit une rupture dans le récit », que « le discours indirect s'intègre dans le récit » et que « le discours indirect libre allège le récit ».
 
 :::
 
@@ -393,6 +395,6 @@ Pour passer du discours au récit : 3e personne, temps du passé, indicateurs co
 
 ## 🎤 À l'oral : combattre les préjugés
 
-La rubrique d'expression orale pose une question : « Existe-t-il des métiers spécifiques aux femmes et des métiers spécifiques aux hommes ? », sous deux photographies — une chirurgienne, une menuisière. Les pistes du manuel : la division entre métiers d'hommes et métiers de femmes, les arguments des tenants de la discrimination et ceux des partisans de la non-discrimination, l'éducation pour combattre les préjugés. Le lexique proposé — _avoir des préjugés tenaces_, _faire évoluer les mentalités_, _reconnaître les aptitudes, les capacités de…_, _réhabiliter…_ — est celui de l'**opinion** : c'est le moment d'approuver, de désapprouver ou de nuancer à voix haute, arguments à l'appui. Elle se joue devant la classe : aucun exercice écrit n'en tient lieu.
+La rubrique d'expression orale pose une question : « Existe-t-il des métiers spécifiques aux femmes et des métiers spécifiques aux hommes ? », sous deux photographies — une chirurgienne, une menuisière. Les pistes du manuel : la division entre métiers d'hommes et métiers de femmes, les arguments des tenants de la discrimination et ceux des partisans de la non-discrimination, l'éducation pour combattre les préjugés. Le lexique proposé — _avoir des préjugés tenaces_, _faire évoluer les mentalités_, _reconnaître les aptitudes, les capacités de…_, _réhabiliter…_ — est celui de l'**opinion** : c'est le moment d'approuver, de désapprouver ou de nuancer à voix haute, arguments à l'appui. Cette prise de parole se joue devant la classe : aucun exercice écrit n'en tient lieu.
 
 > 🏆 Porte franchie. Tu sais distinguer une assertion d'une thèse, nommer une approbation nuancée, séparer verbes de parole et verbes d'opinion ; tu sais reconnaître un récit, distinguer présent de narration et présent de l'énonciation, repérer le narrateur qui parle au lecteur, et passer du discours au récit. La séquence suivante te fera repérer, dans un texte argumentatif, les **arguments** liés à la **thèse** et le **vocabulaire mélioratif** qui les sert.

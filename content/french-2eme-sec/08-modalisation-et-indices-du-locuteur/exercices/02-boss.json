@@ -37,7 +37,11 @@
     {
       "prompt": "Deux phrases emploient « devrait » : (1) « Vous devriez remercier ces bénévoles. » (2) « Le car devrait arriver vers midi. » Quelle analyse est exacte ?",
       "options": [
-        { "id": "a", "text": "les deux expriment une obligation, adoucie par le conditionnel" },
+        {
+          "id": "a",
+          "text": "les deux expriment une obligation, adoucie par le conditionnel",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
         { "id": "b", "text": "(1) exprime une obligation adoucie ; (2) exprime une probabilité" },
         { "id": "c", "text": "(1) exprime une probabilité ; (2) exprime une obligation adoucie" },
         { "id": "d", "text": "les deux expriment une probabilité, renforcée par le conditionnel" }
@@ -50,12 +54,16 @@
       "prompt": "Dans un récit dont les faits sont situés les uns par rapport aux autres, un élève écrit : « Un jour, des jeunes ont repeint l'école du village ; demain, le maire est venu les féliciter. » Quelle correction s'impose ?",
       "options": [
         { "id": "a", "text": "« un jour » renvoie au moment où l'on parle : il faut « ce jour-là »" },
-        { "id": "b", "text": "« demain » situe le fait avant le moment où l'on parle : il faut « hier »" },
+        {
+          "id": "b",
+          "text": "« demain » contredit le passé composé « est venu » : il faut « hier »",
+          "misconceptionTag": "fr.discours.indicateur-mal-transpose"
+        },
         { "id": "c", "text": "« un jour » est trop vague pour un récit : il faut « le 12 mai »" },
         { "id": "d", "text": "« demain » renvoie au moment où l'on parle : il faut « le lendemain »" }
       ],
       "correctOption": "d",
-      "explanation": "« Demain » se compte à partir du moment de l'énonciation et place le fait après lui, ce qui contredit le passé composé « est venu ». Un récit coupé de la situation d'énonciation situe ce fait par rapport au précédent : « le lendemain » ✓. Le piège courant est de corriger en restant dans la même famille d'indicateurs : « hier » renvoie lui aussi au moment où l'on parle (et le place avant, non après). « Un jour » ne pose aucun problème : il ne renvoie pas au moment de l'énonciation, et le remplacer laisserait « demain » en place.",
+      "explanation": "« Demain » se compte à partir du moment de l'énonciation et place le fait après lui, ce qui contredit le passé composé « est venu ». Un récit coupé de la situation d'énonciation situe ce fait par rapport au précédent : « le lendemain » ✓. Le piège courant est de corriger en restant dans la même famille d'indicateurs : « hier » s'accorderait avec le passé composé, mais il renvoie lui aussi au moment où l'on parle, alors que le récit situe chaque fait par rapport au précédent. « Un jour » ne pose aucun problème : il ne renvoie pas au moment de l'énonciation, et le remplacer laisserait « demain » en place.",
       "difficulty": 3
     },
     {

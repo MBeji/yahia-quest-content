@@ -10,7 +10,7 @@ Le texte est « **Un roi déchu** », extrait de _La Française et la France_ de
 
 C'est un **texte argumentatif**. Il part d'un constat : la femme d'aujourd'hui ne croit plus guère, comme jadis, que l'homme règne. Autrefois, mari et épouse s'accordaient sans le dire sur une fiction : chaque matin, l'homme partait affronter un dehors plein de périls, dont dépendaient son foyer, son pays et jusqu'à l'ordre du monde ; elle lui tendait manteau et chapeau en tenant son rôle, sans qu'on sache si elle y croyait. L'auteur grossit ce départ quotidien jusqu'à l'approcher de celui d'**Hector**, le chef troyen de l'_Iliade_.
 
-Il remonte ensuite le temps : la compagne du chasseur des cavernes, qui affrontait les fauves, et celle du paysan, qui laboure et sème, avaient de bonnes raisons d'y croire. Mais quand la femme exerce à son tour un métier au-dehors, elle découvre la comédie. Et l'homme, qui a vu au travail des femmes habiles et endurantes, cesse de les juger faibles au moment même où elles cessent de le juger fort.
+Il remonte ensuite le temps : la compagne du chasseur des cavernes, qui affrontait les fauves, avait de bonnes raisons d'y croire, et celle du paysan, qui laboure et sème, a encore raison d'y croire. Mais quand la femme exerce à son tour un métier au-dehors, elle découvre la comédie. Et l'homme, qui a vu au travail des femmes habiles et endurantes, cesse de les juger faibles au moment même où elles cessent de le juger fort.
 
 > 🗡️ Deux mots des notes du manuel résument l'enjeu. **Démystifier** : « priver de son mystère en montrant sous son vrai jour » ; **réhabiliter** : « rétablir dans l'estime, dans la considération ». En **tournant l'homme en dérision**, le texte démystifie l'un et réhabilite l'autre. Retiens ce paradoxe : ici, l'exagération ne grandit pas l'homme, elle le **ridiculise**.
 
@@ -84,7 +84,7 @@ Les quatre lignes du tableau sont quatre outils ; dans le poème, ils convergent
 ::: exemple analyser l'éloge d'un portrait
 
 1. **Phrase** : _Notre gardien de but, le meilleur du championnat, plonge comme un félin : c'est un mur devant ses filets._
-2. **« le meilleur du championnat »** : un superlatif, qui porte la qualité à son plus haut degré, donc une **exagération**.
+2. **« le meilleur du championnat »** : un superlatif qui place le gardien au-dessus de tous les autres et porte l'éloge à son plus haut degré, comme « les plus beaux yeux » de Prévert : c'est une **exagération**.
 3. **« comme un félin »** : le mot-outil _comme_ relie le gardien à un animal admiré pour sa souplesse, donc une **comparaison valorisante**.
 4. **« c'est un mur »** : plus de mot-outil, le gardien est assimilé à ce qu'on ne franchit pas, donc une **métaphore**.
 5. **Bilan** : trois procédés au service d'une même visée, l'**éloge**.
@@ -241,11 +241,11 @@ Prendre une reformulation de la thèse pour un argument. _Les hommes ont le devo
 :::
 
 ::: verifie
-Thèse : _Chaque élève devrait pratiquer un sport chaque semaine._ L'argument « Les terrains de football sont souvent loin des villes » est-il pertinent ?
+Thèse : _Chaque élève devrait pratiquer un sport chaque semaine._ L'argument « Le football est né en Angleterre au XIXᵉ siècle » est-il pertinent ?
 
 ---
 
-Non. Il ne répond pas à « pourquoi chaque élève devrait-il faire du sport ? » ; il n'est pas en relation logique avec la thèse. Un argument pertinent serait par exemple : _parce que l'exercice entretient la santé._
+Non. Ce fait, vrai, ne répond pas à « pourquoi chaque élève devrait-il faire du sport ? » : il n'est pas en relation logique avec la thèse. Un argument pertinent serait par exemple : _parce que l'exercice entretient la santé._
 :::
 
 ::: retenir

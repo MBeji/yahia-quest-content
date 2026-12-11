@@ -149,7 +149,7 @@ Le manuel étend la question aux **verbes d'opinion**, sur le modèle « _D'apr�
 
 | Verbe employé pour Paul | Le fait, pour Jean | Pourquoi |
 | --- | --- | --- |
-| _sait_, _ignore_, _regrette_ | **vrai** | le fait est posé comme acquis ; seule la connaissance ou le sentiment de Paul varie |
+| _sait_, _ne sait pas_, _ignore_, _n'ignore pas_, _regrette_ | **vrai** | le fait est posé comme acquis ; seule la connaissance ou le sentiment de Paul varie |
 | _s'imagine_ | **faux** | le fait n'existe que dans l'esprit de Paul |
 | _pense_, _suppose_, _est sûr_ | **ni vrai ni faux** | Paul s'engage ; Jean, lui, ne dit rien |
 
@@ -161,7 +161,7 @@ Le manuel étend la question aux **verbes d'opinion**, sur le modèle « _D'apr�
 
 - Devant _devoir_ : chercher un **indice** dont le locuteur tire une conclusion (probabilité) ou une **exigence** (obligation).
 - Devant un verbe d'opinion rapporté : se demander ce que **celui qui rapporte** tient pour vrai, non ce que pense la personne citée.
-- Cas-limite : _Paul ignore que…_ — la négation de sens que porte _ignorer_ ne rend pas le fait faux ; c'est Paul qui ne le connaît pas.
+- Cas-limite : _Paul ignore que…_ — la négation de sens que porte _ignorer_ ne rend pas le fait faux ; c'est Paul qui ne le connaît pas. La négation (_ne sait pas_, _n'ignore pas_) porte sur la connaissance de Paul, jamais sur le fait.
 
 :::
 
@@ -326,7 +326,7 @@ Dans _Le Roi se meurt_, d'Ionesco, le Roi sait qu'il va mourir et s'y résigne. 
 Dans une pièce, aucun narrateur ne parle : qui, alors, exprime les points de vue que l'on entend ?
 
 ::: definition
-**Explicitation (manuel, p. 124-125)** — « Une pièce de théâtre, parce qu'elle se présente sous forme de dialogues, est toujours un lieu de confrontation de points de vue différents. » — « Le metteur en scène doit transformer la pièce en spectacle. Pour cela, il a besoin d'indications données par l'auteur : ce sont les **indications scéniques** (appelées aussi **didascalies**). »
+**Le manuel (p. 124-125, questionnaire de la Compréhension de l'écrit)** — « Une pièce de théâtre, parce qu'elle se présente sous forme de dialogues, est toujours un lieu de confrontation de points de vue différents. » — « Le metteur en scène doit transformer la pièce en spectacle. Pour cela, il a besoin d'indications données par l'auteur : ce sont les **indications scéniques** (appelées aussi **didascalies**). »
 :::
 
 | Qui parle | À qui | Par quel moyen | Dans l'extrait |
@@ -385,7 +385,7 @@ Dans un texte, comment savoir si une idée est celle de l'auteur, celle qu'il ci
 
 :::
 
-Jacquard, lui, fait entendre d'autres voix que la sienne. Sa conclusion repose sur un **argument d'autorité** — la science des généticiens —, introduit par _puisque_ : la cause y est présentée comme déjà admise, donc difficile à réfuter, ce que _parce que_ ne ferait pas. Et quand il écrit que les généticiens ont cru **naïvement** vaincre le racisme par leur démonstration, l'adverbe modalisateur _naïvement_ est **son** jugement sur leur croyance, non leur pensée.
+Jacquard, lui, fait entendre d'autres voix que la sienne. Sa conclusion repose sur un **argument d'autorité** — la science des généticiens —, introduit par _puisque_ : la cause y est présentée comme déjà admise, donc difficile à réfuter, ce que _parce que_ ne ferait pas (vu au chapitre 2). Et quand il écrit que les généticiens ont cru **naïvement** vaincre le racisme par leur démonstration, l'adverbe modalisateur _naïvement_ est **son** jugement sur leur croyance, non leur pensée.
 
 ::: piege Erreur fréquente : prendre l'idée concédée pour la thèse de l'auteur
 « Touraine soutient que seule la charité est efficace » ✗. Il l'**accorde**, par un « il est vrai que », puis déclare plus vraie encore l'idée qui suit. ✓ Sa thèse vient **après** la concession : sans solidarité, la charité devient un alibi. Ce qu'un auteur concède n'est pas ce qu'il soutient.

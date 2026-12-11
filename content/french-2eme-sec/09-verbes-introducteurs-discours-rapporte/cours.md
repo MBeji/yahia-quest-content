@@ -12,7 +12,7 @@ Le texte est extrait de _Stances à Sophie_, roman de **Christiane Rochefort** (
 
 Quelques femmes au foyer bavardent. Aucune n'est nommée, sauf la dernière : les répliques s'enchaînent derrière des tirets, sans qu'on sache qui parle. L'une se plaint que son époux veuille savoir où passe chaque sou du ménage ; une autre avoue qu'elle aussi arrange ses comptes, parce que l'argent qu'on leur confie est trop maigre. Une troisième remarque que ces hommes ne sont avares qu'envers leurs femmes. Puis le ton change : on plaint les maris, accablés de responsabilités — les charges, l'avenir, les impôts —, on énumère leurs « assommantes corvées », on les imagine enfermés dans des bureaux privés de lumière, tandis que les épouses, elles, ne sauraient que bavarder et essayer des toilettes. La dernière réplique revient à **Julia** : des comptes faux, dit-elle en substance, amusent bien plus que des comptes justes, et c'est sa mère qui lui a donné ce conseil.
 
-> 🗡️ Le texte ne dit pas ce qu'il pense : il le **retourne**. Le manuel nomme le procédé dans ses questions : « L'ironie est un procédé qui consiste à dire le contraire de ce qu'on pense ». Quand ces femmes plaignent les maris d'avoir « la plus mauvaise part », elles dénoncent en réalité une répartition qui les tient, elles, à l'écart de l'argent. Lire une thèse, c'est parfois lire sous les mots.
+> 🗡️ Le texte ne dit pas ce qu'il pense : il le **retourne**. Le manuel nomme le procédé dans ses questions : « L'ironie est un procédé qui consiste à dire le contraire de ce qu'on pense ». Quand ces femmes plaignent les maris d'avoir « la plus mauvaise part », elles dénoncent en réalité leur dépendance financière : des maris qui comptent et contrôlent l'argent du ménage. Lire une thèse, c'est parfois lire sous les mots.
 
 ## 🗣️ Le verbe introducteur et le type de phrase
 
@@ -23,7 +23,7 @@ Le seul verbe « dire » suffit-il à rendre l'admiration de l'une et l'interdic
 « Les verbes de parole permettent à un locuteur de rapporter, de citer les paroles d'autrui : ce sont des **verbes introducteurs**. » (manuel, p. 137) Leur choix dépend du **type de phrase** introduite, de leur rôle dans la **progression du dialogue**, du **degré d'objectivité** du locuteur rapporteur, et de **l'état psychologique et la voix** du locuteur cité.
 :::
 
-Le premier critère est le plus simple : « A chacun des quatre types de phrases correspond une catégorie de verbes introducteurs » (manuel, p. 137).
+Le premier critère est le plus simple : « A chacun des quatre types de phrases correspond une catégorie de verbes introducteurs » (manuel, p. 137-138).
 
 | Type de phrase | Fonction | Verbes introducteurs (manuel) |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Chaque ligne relie une forme de phrase, que l'on voit, à une famille de verbes,
 
 ::: exemple choisir le verbe de « Je te défends de répondre à ma place. »
 
-1. **Le type** : la réplique interdit, elle vise à faire agir l'autre ← c'est une injonction, même sans verbe à l'impératif.
+1. **Le type** : la phrase est déclarative par sa forme, mais elle interdit — sa fonction est l'injonction, et c'est la fonction (colonne du tableau) qui guide le choix ← une injonction, même sans verbe à l'impératif.
 2. **La famille** : les verbes de l'injonction ← ordonner, interdire, exiger…
 3. **Le choix** : « il lui **interdit** de répondre à sa place » ← le verbe porte à lui seul l'interdiction.
 
@@ -47,7 +47,7 @@ Chaque ligne relie une forme de phrase, que l'on voit, à une famille de verbes,
 :::
 
 ::: propriete
-Le verbe introducteur s'accorde au type de la phrase qu'il introduit. Cas-limite : « dire », verbe neutre, peut introduire tous les types — le manuel écrit « François m'a dit : Va voir le docteur » —, mais il n'apporte aucune précision ; c'est pourquoi on lui préfère souvent un verbe plus exact.
+Le verbe introducteur s'accorde au type et à la fonction de la phrase qu'il introduit. Cas-limite : « dire », verbe neutre, peut introduire tous les types — le manuel écrit « François m'a dit : Va voir le docteur » —, mais il n'apporte aucune précision ; c'est pourquoi on lui préfère souvent un verbe plus exact.
 :::
 
 ::: verifie
@@ -68,7 +68,7 @@ Deux camarades rapportent le même propos d'un élève. Le premier : « Il **dit
 Qu'est-ce qui a changé, et chez qui ?
 
 ::: definition
-« Le locuteur qui rapporte les paroles de quelqu'un peut adopter l'une de ces deux attitudes » (manuel, p. 138) : ne porter **aucun jugement appréciatif** sur ce qu'il rapporte — il emploie alors des verbes **neutres** (dire, demander, répondre…) — ou porter un **jugement appréciatif** — il emploie alors des verbes **subjectifs** (prétendre, se figurer, s'imaginer…).
+« Le locuteur qui rapporte les paroles de quelqu'un peut adopter l'une de ces deux attitudes » (manuel, p. 137-138) : ne porter **aucun jugement appréciatif** sur ce qu'il rapporte — il emploie alors des verbes **neutres** (dire, demander, répondre…) — ou porter un **jugement appréciatif** — il emploie alors des verbes **subjectifs** (prétendre, se figurer, s'imaginer…).
 :::
 
 | Verbe neutre | Verbe subjectif | Ce que le rapporteur laisse entendre |
@@ -76,7 +76,7 @@ Qu'est-ce qui a changé, et chez qui ?
 | Il **dit** qu'il est malade. | Il **prétend** qu'il est malade. | qu'il n'en croit rien |
 | Elle **pense** qu'on l'attend. | Elle **s'imagine** qu'on l'attend. | qu'elle se fait des illusions |
 
-Seul le verbe change d'une colonne à l'autre : c'est donc le verbe, et lui seul, qui porte le jugement.
+Seul le verbe change d'une colonne à l'autre : c'est donc le verbe, et lui seul, qui porte le jugement. L'exercice 1 du manuel fait classer d'autres verbes selon ce critère — le rapporteur juge-t-il « l'attitude du locuteur cité » ? — parmi lesquels répondre, déclarer, rétorquer, déplorer, insinuer : dire de quelqu'un qu'il **insinue**, c'est l'accuser d'avancer une attaque à mots couverts.
 
 ::: exemple analyser « Il se figure que tout le monde l'admire. »
 
@@ -112,7 +112,7 @@ Neutre (dire, demander, répondre) : le rapporteur s'efface ; subjectif (préten
 Que nous apprend le verbe, cette fois ?
 
 ::: definition
-Le locuteur rapporteur peut aussi peindre celui qu'il cite. Il « interprète et rapporte les **sentiments** du locuteur cité : s'étonner, se plaindre, regretter, supplier, se réjouir, protester ... » ; il « décrit la **voix** du locuteur cité (la voix révèle les sentiments et l'état d'esprit) : crier, s'exclamer, appeler, hurler ... » (manuel, p. 138)
+Le locuteur rapporteur peut aussi peindre celui qu'il cite. Il « interprète et rapporte les **sentiments** du locuteur cité : s'étonner, se plaindre, regretter, supplier, se réjouir, protester ... » ; il « décrit la **voix** du locuteur cité (la voix révèle les sentiments et l'état d'esprit) : crier, s'exclamer, appeler, hurler ... » (manuel, p. 137-138)
 :::
 
 L'exercice 2 du manuel demande de trier une liste de verbes entre ceux qui caractérisent la **voix** — forte ou faible — et ceux qui caractérisent l'**élocution**, c'est-à-dire la prononciation. Voici ce tri :
@@ -124,7 +124,7 @@ L'exercice 2 du manuel demande de trier une liste de verbes entre ceux qui carac
 | l'élocution (la prononciation) | balbutier, bégayer, bafouiller, bredouiller |
 | un sentiment interprété | s'étonner, se plaindre, regretter, supplier, se réjouir, protester |
 
-Les trois premières lignes décrivent ce qu'on **entend** ; la dernière, ce que le rapporteur **devine**.
+Marmonner, le douzième verbe de la liste, cumule deux traits : une voix faible et une articulation confuse. Les trois premières lignes décrivent ce qu'on **entend** ; la dernière, ce que le rapporteur **devine**.
 
 ::: exemple choisir le verbe de « Je… je ne sais plus… »
 
@@ -160,16 +160,16 @@ Un élève raconte une dispute : « Il dit… Elle dit… Il dit… Elle dit… 
 Comment faire sentir qu'un dialogue commence, avance et se termine ?
 
 ::: definition
-Selon le manuel, certains verbes « permettent d'introduire des répliques dans un dialogue rapporté (ou raconté) et de marquer les étapes (début, développement et fin) de ce dialogue » (p. 138). Et un verbe introducteur peut occuper **trois positions** : avant la réplique (« Le personnage dit : »), après elle (« (réplique), dit le personnage »), ou à l'intérieur (« Oui, lui dit-elle, je viendrai. »).
+Selon le manuel, certains verbes « permettent d'introduire des répliques dans un dialogue rapporté (ou raconté) et de marquer les étapes (début, développement et fin) de ce dialogue » (exercice 4, p. 138-139). Et un verbe introducteur peut occuper **trois positions** : avant la réplique (« Le personnage dit : »), après elle (« (réplique), dit le personnage »), ou à l'intérieur (« Oui, lui dit-elle, je viendrai. ») (exercice 5, p. 139).
 :::
 
-| Étape du dialogue | Verbes qui la marquent (liste du manuel) |
+| Étape du dialogue | Verbes de la liste du manuel (classement proposé) |
 | --- | --- |
 | l'engager | annoncer, demander, déclarer |
 | le développer | ajouter, insister, reprendre, poursuivre, expliquer, préciser, répondre, interrompre |
 | le terminer | conclure, achever |
 
-Le verbe dit **où en est** l'échange : « conclure » ne peut pas ouvrir une conversation, ni « annoncer » la clore.
+Répéter, affirmer, faire observer, également dans la liste, peuvent servir à plusieurs étapes. Le verbe dit **où en est** l'échange : « conclure » ne peut pas ouvrir une conversation, ni « annoncer » la clore.
 
 ::: exemple alléger « Il dit : "J'ai une nouvelle." Elle dit : "Laquelle ?" Il dit : "Je pars." »
 
@@ -180,7 +180,7 @@ Le verbe dit **où en est** l'échange : « conclure » ne peut pas ouvrir une c
 :::
 
 ::: piege Erreur fréquente
-« Oui, **elle dit**, je viendrai » ✗ — dans un verbe placé après ou à l'intérieur de la réplique, le sujet ne reste pas devant le verbe. ✓ « Oui, **dit-elle**, je viendrai » : le sujet passe derrière le verbe, comme dans les exemples du manuel (« dit le personnage », « lui dit-elle »).
+« Oui, **elle dit**, je viendrai » ✗ — quand le verbe est placé après la réplique ou à l'intérieur, son sujet ne reste pas devant lui. ✓ « Oui, **dit-elle**, je viendrai » : le sujet passe derrière le verbe, comme dans les exemples du manuel (« dit le personnage », « lui dit-elle »).
 :::
 
 ::: propriete
@@ -219,7 +219,7 @@ La ligne du milieu est l'indice le plus sûr : au discours direct les paroles re
 ::: exemple reconnaître les deux discours
 
 1. « François m'a dit : Écoute-moi donc, Geneviève ! » ← deux points, et la phrase exclamative de François est conservée telle quelle : **discours direct**.
-2. « Il pense qu'une mère qui travaille néglige ses enfants. » ← le propos est devenu une subordonnée introduite par « pense que » : **discours indirect**.
+2. « Il affirme qu'une mère qui travaille ne peut être qu'une mauvaise mère. » ← le propos est devenu une subordonnée introduite par « affirme que » : **discours indirect**.
 3. Dans la phrase 2, plus de « je » de François, plus d'exclamation ← au discours indirect, c'est le sens qu'on rapporte, non les mots.
 
 :::
@@ -276,7 +276,7 @@ Chaque ligne obéit à la même logique : un mot qui désignait une personne ou 
 :::
 
 ::: piege Erreur fréquente
-« Il m'a dit d'aller voir le docteur, puis de venir **me** retrouver **ici**. » ✗ — les pronoms et le lieu de François sont restés tels quels : le docteur comprendrait que c'est Geneviève qu'on attend chez lui. ✓ « … d'aller **le** retrouver **là-bas**. »
+« Il m'a dit d'aller voir le docteur, puis de venir **me** retrouver **ici**. » ✗ — les pronoms et le lieu de François sont restés tels quels : le docteur comprendrait que c'est Geneviève qu'on attend chez lui. ✓ « Il m'a dit de **venir vous** voir, puis d'**aller le** retrouver **là-bas**. »
 :::
 
 ::: propriete
@@ -299,6 +299,10 @@ Transposer, c'est redire qui, à qui et où depuis la situation de celui qui rap
 
 Il y a un mois, Françoise a annoncé : « La semaine prochaine, je serai promue chef de service. » Tu le racontes aujourd'hui.
 Écrire « Françoise a annoncé que la semaine prochaine elle sera promue » est-il juste, alors que cette semaine-là est déjà passée ?
+
+::: definition
+La **concordance des temps** règle le temps de la complétive sur celui du verbe introducteur ; les **indicateurs temporels** (demain, hier, la semaine prochaine…) se comptent depuis le moment où l'on parle et se transposent avec lui.
+:::
 
 ::: exemple transposer « Caroline lui répondit : "J'ai à faire demain." »
 
@@ -323,7 +327,7 @@ Seule la colonne de droite change les temps : c'est le passé du verbe introduct
 :::
 
 ::: propriete
-Avec un verbe introducteur au passé — dans un récit, ou quand on rapporte des paroles longtemps après —, le présent devient imparfait, le futur devient conditionnel, le passé composé devient plus-que-parfait, et les indicateurs temporels se transposent : demain → le lendemain, hier → la veille, la semaine prochaine → la semaine suivante — « Françoise a annoncé qu'elle serait promue la semaine suivante ». Avec un verbe introducteur au présent, les temps ne bougent pas. Cas-limite : « Je dis que je te plaignais » est correct — l'imparfait n'est pas une transposition, il rapporte un fait passé.
+Avec un verbe introducteur au passé — dans un récit, ou quand on rapporte des paroles longtemps après —, le présent devient imparfait, le futur devient conditionnel, le passé composé devient plus-que-parfait, et les indicateurs temporels se transposent : demain → le lendemain, hier → la veille, la semaine prochaine → la semaine suivante, ce matin → ce matin-là — « Françoise a annoncé qu'elle serait promue la semaine suivante ». Avec un verbe introducteur au présent, les temps ne bougent pas. Cas-limite : « Je dis que je te plaignais » est correct — l'imparfait n'est pas une transposition, il rapporte un fait passé.
 :::
 
 ::: verifie
@@ -361,7 +365,7 @@ La consigne : « Un dialogue entre un homme et une femme. L'homme pense que les 
 
 1. **Formuler les deux thèses** ← l'émancipation est acquise / rien n'est acquis : chaque réplique devra servir l'une ou l'autre.
 2. **Faire alterner les arguments** ← chacun répond à l'argument précédent ; un dialogue où chacun parle seul ne confronte rien.
-3. **Choisir les verbes** ← au discours indirect (sujet 2), des verbes « significatifs (modalisateurs) », comme le demande le manuel : il **prétend** que tout est gagné ; elle lui **rappelle** que…
+3. **Choisir les verbes** ← au discours indirect (sujet 2), des verbes qui ont « un caractère significatif (modalisateur) », comme le manuel le demande dans un exercice voisin (p. 148) : il **prétend** que tout est gagné ; elle lui **rappelle** que…
 
 :::
 
@@ -369,7 +373,7 @@ La consigne : « Un dialogue entre un homme et une femme. L'homme pense que les 
 Attribuer à la journaliste la thèse qu'elle rapporte ✗. ✓ Quand un auteur fait parler ses adversaires sans verbe introducteur, il ne parle pas en son nom : l'ironie et le choix des fragments cités montrent qu'il **condamne** ce qu'il rapporte.
 :::
 
-Un dialogue sert aussi à défendre sa propre thèse. Dans son discours de 1870, **Jules Ferry** imagine la question que lui ferait une femme — à quoi bon tant d'études ? — pour y répondre qu'elles serviront à élever… leurs maris. Faire parler l'objection, c'est la prévoir, et pouvoir la retourner.
+Un dialogue sert aussi à défendre sa propre thèse. Dans son discours de 1870, **Jules Ferry** imagine la question que lui ferait une femme — à quoi bon tant d'études ? — pour y répondre qu'elles serviront à élever… leurs maris. Faire parler l'objection, c'est la prévoir, et pouvoir la retourner. Le manuel propose même d'opposer Ferry à Joseph de Maistre, pour qui le rôle de la femme est de « faire des hommes » (exercice 3, p. 149).
 
 ::: verifie
 Un rapporteur écrit : « Il soutint que l'égalité était acquise ; elle lui objecta que rien ne l'était jamais. » Quelles thèses s'opposent, et comment le verbe marque-t-il la confrontation ?
