@@ -1,13 +1,13 @@
 {
   "title": "🏛️ Bac 2019 · session principale · Dossier 3 ⭐⭐⭐ : valeur acquise de placements, équilibre et autonomie après emprunt, choix entre deux banques et coût net de financement",
-  "difficulty": 4,
-  "mode": "challenge",
-  "xpReward": 300,
-  "rewardCoins": 60,
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "L'entreprise ALUMATLAS a placé 10 000 D par an pendant 5 ans à intérêts composés de 8 % l'an ; le dernier placement date du 02/01/2018. On donne ((1,08)⁵ − 1) ÷ 0,08 = 5,866 601 et 1,08. Quelle est la valeur acquise de ces placements au 02/01/2019 (arrondie au dinar supérieur) ?",
+      "prompt": "L'entreprise ALUMATLAS a placé 10 000 D par an pendant 5 ans à intérêts composés de 8 % l'an ; le dernier placement date du 02/01/2018. On donne ((1,08)⁵ − 1) ÷ 0,08 = 5,866 601, (1,08)⁵ = 1,469 328 et 1,08. Quelle est la valeur acquise de ces placements au 02/01/2019 (arrondie au dinar supérieur) ?",
       "options": [
         {
           "id": "a",
@@ -103,35 +103,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "ALUMATLAS emprunte 150 000 D à 10,5 % l'an, remboursés en 5 amortissements constants de 30 000 D (banque A). Le taux d'impôt est de 25 % et les intérêts sont déductibles. Quel est le décaissement net de la 4e année (amortissement + intérêts − économie d'impôt sur les intérêts) ?",
+      "prompt": "ALUMATLAS étudie un emprunt de 150 000 D à 10 % l'an sur 5 ans, remboursé par annuités constantes (banque B). On donne i ÷ (1 − (1 + i)⁻ⁿ) pour n = 5 : 0,263 797 5 ; pour n = 4 : 0,315 470 8 ; pour n = 3 : 0,402 114 8. Quelle est l'annuité constante ?",
       "options": [
         {
           "id": "a",
-          "text": "34 725 D"
-        },
-        {
-          "id": "b",
-          "text": "36 300 D"
-        },
-        {
-          "id": "c",
-          "text": "41 812,50 D"
-        },
-        {
-          "id": "d",
-          "text": "37 087,50 D"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Au début de la 4e année, trois amortissements ont été payés : capital dû = 150 000 − 3 × 30 000 = 60 000 D. Intérêts = 60 000 × 10,5 % = 6 300 D ; économie d'impôt = 6 300 × 25 % = 1 575 D. Décaissement net = 30 000 + 6 300 − 1 575 = 34 725 D ✓. Piège courant : oublier l'économie d'impôt (36 300 D), calculer les intérêts sur le capital initial (41 812,50 D) ou employer le capital dû d'une autre année (37 087,50 D, qui est celui de la 3e).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "ALUMATLAS étudie un emprunt de 150 000 D à 10 % l'an sur 5 ans, remboursé par annuités constantes (banque B). On donne i ÷ (1 − (1 + i)⁻ⁿ) = 0,263 797 5 pour n = 5. Quelle est l'annuité constante ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "30 000 D"
+          "text": "60 317,22 D"
         },
         {
           "id": "b",
@@ -147,15 +123,15 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Annuité = capital × i ÷ (1 − (1 + i)⁻ⁿ) = 150 000 × 0,263 797 5 = 39 569,625 D, soit 39 569,63 D ✓. Piège courant : diviser le capital par 5 (30 000 D), répartir capital et intérêts simples sur 5 ans, (150 000 + 75 000) ÷ 5 (45 000 D), ou utiliser le facteur de 4 ans, 0,315 470 8 (47 320,62 D).",
+      "explanation": "Annuité = capital × i ÷ (1 − (1 + i)⁻ⁿ) = 150 000 × 0,263 797 5 = 39 569,625 D, soit 39 569,63 D ✓. Piège courant : utiliser le facteur de 3 ans (60 317,22 D), répartir capital et intérêts simples sur 5 ans, (150 000 + 75 000) ÷ 5 (45 000 D), ou utiliser le facteur de 4 ans (47 320,62 D).",
       "difficulty": 3
     },
     {
-      "prompt": "L'entreprise emprunte 150 000 D à 10 % l'an, sur 5 ans, par annuités constantes de 39 569,625 D (banque B). Le taux d'impôt est de 25 %. Quel est le décaissement net de la première année (annuité − économie d'impôt sur les intérêts) ?",
+      "prompt": "L'entreprise emprunte 150 000 D à 10 % l'an, sur 5 ans, par annuités constantes (banque B) calculées avec le facteur 0,263 797 5. Le taux d'impôt est de 25 %. Quel est le décaissement net de la première année (annuité − économie d'impôt sur les intérêts) ?",
       "options": [
         {
           "id": "a",
-          "text": "39 569,63 D"
+          "text": "43 319,63 D"
         },
         {
           "id": "b",
@@ -171,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Intérêts de la 1re année = 150 000 × 10 % = 15 000 D. Économie d'impôt = 15 000 × 25 % = 3 750 D. Décaissement net = annuité − économie = 39 569,625 − 3 750 = 35 819,63 D ✓ : seule la part intérêts est déductible, pas le capital. Piège courant : oublier l'économie (39 569,63 D), l'appliquer à toute l'annuité (29 677,22 D) ou la retrancher de la seule part de capital (20 819,63 D).",
+      "explanation": "Intérêts de la 1re année = 150 000 × 10 % = 15 000 D. Économie d'impôt = 15 000 × 25 % = 3 750 D. Décaissement net = annuité − économie = 39 569,625 − 3 750 = 35 819,63 D ✓ : seule la part intérêts est déductible, pas le capital. Piège courant : ajouter l'économie au lieu de la retrancher (43 319,63 D), l'appliquer à toute l'annuité (29 677,22 D) ou la retrancher de la seule part de capital (20 819,63 D).",
       "difficulty": 3
     },
     {
@@ -223,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "ALUMATLAS finance un investissement de 250 000 D (amorti linéairement sur 20 ans, revendu après 5 ans pour sa valeur comptable nette) par 100 000 D de fonds propres et un emprunt de 150 000 D à 10 % sur 5 ans en annuités constantes de 39 569,625 D. Intérêts annuels : 15 000 ; 12 543,038 ; 9 840,379 ; 6 867,454 ; 3 597,254 D. Impôt à 25 %, actualisation à 12 % (coefficients : 0,892 857 ; 0,797 194 ; 0,711 780 ; 0,635 518 ; 0,567 427). Quel est le coût net de financement (flux actualisés, année 0 comprise) ?",
+      "prompt": "ALUMATLAS finance un investissement de 250 000 D (amorti linéairement sur 20 ans, revendu après 5 ans pour sa valeur comptable nette) par 100 000 D de fonds propres et un emprunt de 150 000 D à 10 % sur 5 ans en annuités constantes (facteur 0,263 797 5). Intérêts annuels : 15 000 ; 12 543,038 ; 9 840,379 ; 6 867,454 ; 3 597,254 D. Impôt à 25 %, actualisation à 12 % (coefficients : 0,892 857 ; 0,797 194 ; 0,711 780 ; 0,635 518 ; 0,567 427). Quel est le coût net de financement (flux actualisés, année 0 comprise) ?",
       "options": [
         {
           "id": "a",

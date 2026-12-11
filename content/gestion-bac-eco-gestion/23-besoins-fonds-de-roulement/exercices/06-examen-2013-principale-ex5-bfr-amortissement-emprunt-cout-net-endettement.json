@@ -1,57 +1,33 @@
 {
-  "title": "🏛️ Bac 2013 · session principale · Dossier 3 ⭐⭐⭐⭐ : besoin en fonds de roulement, amortissement d'un emprunt, flux actualisés de financement, plafond d'endettement",
-  "difficulty": 4,
-  "mode": "challenge",
-  "xpReward": 300,
-  "rewardCoins": 60,
+  "title": "🏛️ Bac 2013 · session principale · Dossier 3 ⭐⭐⭐ : besoin en fonds de roulement, amortissement d'un emprunt, flux actualisés de financement, plafond d'endettement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
   "displayOrder": 6,
   "questions": [
     {
-      "prompt": "Pour le lancement du « Gel de Jasmin », la société « Le Jasmin » relève, en jours de chiffre d'affaires hors taxes (CA HT) : stockage des matières premières 10 jours ; production 1 jour ; stockage du produit fini 20 jours ; délai de crédit clients 60 jours ; autres besoins d'exploitation 10 jours ; délai de crédit fournisseurs 45 jours ; autres ressources d'exploitation 6 jours. Quel est le besoin en fonds de roulement engendré par le lancement, en jours de CA HT ?",
+      "prompt": "Pour le lancement du « Gel de Jasmin », la société « Le Jasmin » relève, en jours de chiffre d'affaires hors taxes (CA HT) : stockage des matières premières 10 jours ; production 1 jour ; stockage du produit fini 20 jours ; délai de crédit clients 60 jours ; autres besoins d'exploitation 10 jours ; autres ressources d'exploitation 6 jours. Le besoin en fonds de roulement engendré est de 50 jours de CA HT. Quel est le délai de crédit fournisseurs, en jours ?",
       "options": [
         {
           "id": "a",
-          "text": "56 jours"
+          "text": "45 jours"
         },
         {
           "id": "b",
-          "text": "152 jours"
+          "text": "51 jours"
         },
         {
           "id": "c",
-          "text": "50 jours"
+          "text": "57 jours"
         },
         {
           "id": "d",
-          "text": "40 jours"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Besoins d'exploitation : 10 + 1 + 20 + 60 + 10 = 101 jours. Ressources d'exploitation : 45 + 6 = 51 jours. BFR en jours = besoins − ressources = 101 − 51 = 50 jours ✓. Piège courant : ne retrancher que le crédit fournisseurs et oublier les autres ressources (56 jours), additionner les ressources aux besoins (152 jours) ou laisser de côté les autres besoins d'exploitation (40 jours).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Pour le lancement du « Gel de Jasmin », la société « Le Jasmin » relève, en jours de chiffre d'affaires hors taxes (CA HT) : stockage des matières premières 10 jours ; production 1 jour ; stockage du produit fini 20 jours ; délai de crédit clients 60 jours ; autres besoins d'exploitation 10 jours ; délai de crédit fournisseurs 45 jours ; autres ressources d'exploitation 6 jours. Le CA HT supplémentaire est de 1 000 D par jour. Quel est le besoin en fonds de roulement engendré, exprimé en valeur ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "50 000 D"
-        },
-        {
-          "id": "b",
-          "text": "101 000 D"
-        },
-        {
-          "id": "c",
-          "text": "56 000 D"
-        },
-        {
-          "id": "d",
-          "text": "40 000 D"
+          "text": "95 jours"
         }
       ],
       "correctOption": "a",
-      "explanation": "Montant du BFR = BFR en jours × CA HT d'un jour = [(10 + 1 + 20 + 60 + 10) − (45 + 6)] × 1 000 = 50 000 D ✓. Piège courant : valoriser les seuls besoins sans retrancher les ressources (101 000 D), oublier les autres ressources (56 000 D) ou négliger les autres besoins (40 000 D).",
+      "explanation": "Besoins d'exploitation : 10 + 1 + 20 + 60 + 10 = 101 jours. BFR = besoins − ressources, donc ressources = 101 − 50 = 51 jours. Elles se composent du crédit fournisseurs et des autres ressources (6 jours) : crédit fournisseurs = 51 − 6 = 45 jours ✓. Piège courant : prendre les ressources totales pour le seul crédit fournisseurs (51 jours), ajouter les autres ressources au lieu de les retrancher (57 jours) ou retrancher les seules autres ressources des besoins (95 jours).",
       "difficulty": 2
     },
     {
@@ -103,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un emprunt de 245 000 D au taux de 8 %, remboursé par annuités constantes de 61 361,83 D, présente un capital restant dû de 109 424 D au début de la 4e période. Quel est l'amortissement (part de capital remboursée) de la 4e période, arrondi au dinar ?",
+      "prompt": "Un emprunt de 245 000 D au taux de 8 %, remboursé par annuités constantes de 61 361,843 D, présente un capital restant dû de 109 424 D au début de la 4e période. Quel est l'amortissement (part de capital remboursée) de la 4e période, arrondi au dinar ?",
       "options": [
         {
           "id": "a",
@@ -111,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "41 762 D"
+          "text": "70 116 D"
         },
         {
           "id": "c",
@@ -123,11 +99,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Intérêts de la 4e période : 109 424 × 0,08 ≈ 8 754 D. Amortissement = annuité − intérêts = 61 361,83 − 8 754 ≈ 52 608 D ✓. Piège courant : croire que le capital se rembourse par parts égales (245 000 ÷ 5 = 49 000 D) alors que l'annuité est constante et que les intérêts diminuent ; recopier l'amortissement de la 1re période (41 762 D) ; ou prendre la part d'intérêts (8 754 D) pour la part de capital.",
+      "explanation": "Intérêts de la 4e période : 109 424 × 0,08 ≈ 8 754 D. Amortissement = annuité − intérêts = 61 361,843 − 8 754 ≈ 52 608 D ✓. Piège courant : croire que le capital se rembourse par parts égales (245 000 ÷ 5 = 49 000 D) alors que l'annuité est constante et que les intérêts diminuent ; ajouter les intérêts à l'annuité au lieu de les retrancher (70 116 D) ; ou prendre la part d'intérêts (8 754 D) pour la part de capital.",
       "difficulty": 2
     },
     {
-      "prompt": "M. Mohamed finance un investissement de 350 000 D, amorti de 50 000 D par an, avec un emprunt de 245 000 D à 8 % sur 5 ans, remboursé par annuités constantes de 61 361,83 D ; les intérêts de la 1re année valent 19 600 D. Le taux d'impôt sur les bénéfices est de 30 %. Quel est le flux net de trésorerie de la 1re année, en tenant compte des économies d'impôt ?",
+      "prompt": "M. Mohamed finance un investissement de 350 000 D, amorti de 50 000 D par an, avec un emprunt de 245 000 D à 8 % sur 5 ans, remboursé par annuités constantes de 61 361,843 D ; les intérêts de la 1re année valent 19 600 D. Le taux d'impôt sur les bénéfices est de 30 %. Quel est le flux net de trésorerie de la 1re année, en tenant compte des économies d'impôt ?",
       "options": [
         {
           "id": "a",
@@ -147,11 +123,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Décaissement de l'année 1 : l'annuité, 61 361,83 D. Encaissements : économie d'impôt sur l'amortissement, 50 000 × 0,30 = 15 000 D (on amortit tout le bien, même financé par emprunt), et économie d'impôt sur les intérêts, 19 600 × 0,30 = 5 880 D. Flux net = −61 361,83 + 15 000 + 5 880 = −40 481,83 D, soit −40 482 D ✓. Piège courant : compter les économies d'impôt comme des décaissements (−82 242 D), oublier celle des intérêts (−46 362 D) ou celle de l'amortissement (−55 482 D).",
+      "explanation": "Décaissement de l'année 1 : l'annuité, 61 361,843 D. Encaissements : économie d'impôt sur l'amortissement, 50 000 × 0,30 = 15 000 D (on amortit tout le bien, même financé par emprunt), et économie d'impôt sur les intérêts, 19 600 × 0,30 = 5 880 D. Flux net = −61 361,843 + 15 000 + 5 880 = −40 481,843 D, soit −40 482 D ✓. Piège courant : compter les économies d'impôt comme des décaissements (−82 242 D), oublier celle des intérêts (−46 362 D) ou celle de l'amortissement (−55 482 D).",
       "difficulty": 3
     },
     {
-      "prompt": "M. Mohamed finance un investissement de 350 000 D (prélèvement de 105 000 D sur les fonds propres, emprunt de 245 000 D à 8 % sur 5 ans) ; amortissement de 50 000 D par an ; annuités constantes de 61 361,83 D ; intérêts des trois premières années : 19 600 D, 16 259 D et 12 651 D ; capital restant dû à la fin de la 3e année : 109 424 D. Taux d'impôt 30 %, valeur résiduelle de 100 000 D encaissée en fin de 5e année, taux d'actualisation 10 % (coefficients des années 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921). Quel est le coût net de financement, c'est-à-dire la somme des flux nets de trésorerie actualisés ?",
+      "prompt": "M. Mohamed finance un investissement de 350 000 D, dont 245 000 D par un emprunt à 8 % sur 5 ans et le reste sur fonds propres ; amortissement de 50 000 D par an ; annuités constantes de 61 361,843 D ; intérêts des trois premières années : 19 600 D, 16 259 D et 12 651 D ; capital restant dû à la fin de la 3e année : 109 424 D. Taux d'impôt 30 %, valeur résiduelle de 100 000 D encaissée en fin de 5e année, taux d'actualisation 10 % (coefficients des années 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921). Quel est le coût net de financement, c'est-à-dire la somme des flux nets de trésorerie actualisés ?",
       "options": [
         {
           "id": "a",
@@ -207,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "55 000 D"
+          "text": "150 000 D"
         },
         {
           "id": "c",
@@ -219,7 +195,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Ressources propres : 1 000 000 − 350 000 = 650 000 D. À 100 %, les dettes financières peuvent atteindre 650 000 D ; elles valent déjà 350 000 D, donc le maximum d'emprunt nouveau est 650 000 − 350 000 = 300 000 D ✓. Piège courant : prendre le plafond total de 650 000 D pour le nouvel emprunt, sans déduire les dettes déjà contractées ; ou retrancher deux fois l'emprunt de 245 000 D (650 000 − 595 000 = 55 000 D) ; ou plafonner sur les ressources stables (1 000 000 D). Avec ce plafond de 300 000 D, un emprunt de 245 000 D reste donc possible.",
+      "explanation": "Ressources propres : 1 000 000 − 350 000 = 650 000 D. À 100 %, les dettes financières peuvent atteindre 650 000 D ; elles valent déjà 350 000 D, donc le maximum d'emprunt nouveau est 650 000 − 350 000 = 300 000 D ✓. Piège courant : prendre le plafond total de 650 000 D pour le nouvel emprunt, sans déduire les dettes déjà contractées ; ou appliquer un plafond de 50 % des ressources stables (500 000 − 350 000 = 150 000 D) ; ou plafonner sur les ressources stables (1 000 000 D). Avec ce plafond de 300 000 D, un emprunt de 245 000 D reste donc possible.",
       "difficulty": 3
     }
   ]

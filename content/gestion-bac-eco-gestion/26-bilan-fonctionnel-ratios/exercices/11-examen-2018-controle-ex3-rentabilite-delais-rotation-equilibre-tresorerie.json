@@ -1,9 +1,9 @@
 {
   "title": "🏛️ Bac 2018 · session de contrôle · Dossier 1 ⭐⭐⭐ : taux d'évolution et de rentabilité, délais clients et fournisseurs, rotation des stocks, équilibre financier et décisions sur la trésorerie",
-  "difficulty": 4,
-  "mode": "challenge",
-  "xpReward": 300,
-  "rewardCoins": 60,
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
   "displayOrder": 11,
   "questions": [
     {
@@ -55,6 +55,30 @@
       "difficulty": 2
     },
     {
+      "prompt": "Le bilan de l'entreprise ESPOIR montre une trésorerie nette fortement négative, financée par un découvert. Son délai de crédit clients est nettement supérieur à celui du secteur (30 jours) et son délai de crédit fournisseurs est inférieur à celui du secteur (50 jours). Quelle décision améliore le plus directement la trésorerie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Augmenter le découvert bancaire pour couvrir le besoin, sans toucher aux délais de paiement actuels"
+        },
+        {
+          "id": "b",
+          "text": "Raccourcir le crédit aux clients et allonger celui des fournisseurs, pour réduire le BFR"
+        },
+        {
+          "id": "c",
+          "text": "Allonger encore les délais accordés aux clients pour accroître les ventes de l'année suivante"
+        },
+        {
+          "id": "d",
+          "text": "Acheter de nouvelles immobilisations avec les ressources stables pour renforcer la structure financière"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La trésorerie nette vaut FDR − BFR. Pour l'améliorer, il faut augmenter le FDR ou diminuer le BFR. Réclamer plus vite les clients (ramener leur délai vers 30 jours) et obtenir plus de crédit des fournisseurs (vers 50 jours) réduit les créances et accroît les dettes d'exploitation, donc le BFR ✓. Piège courant : un découvert plus élevé creuse la trésorerie du passif, un crédit client plus long gonfle le BFR, et de nouvelles immobilisations financées par les ressources stables diminuent le FDR.",
+      "difficulty": 2
+    },
+    {
       "prompt": "L'entreprise ESPOIR a réalisé en 2017 des ventes nettes de 1 300 000 D hors taxes, des achats nets de matières premières de 620 000 D hors taxes (TVA de 18 % sur les ventes et sur les achats). Les créances clients sont de 230 100 D. Quel est le délai de crédit clients, en jours (année de 360 jours) ?",
       "options": [
         {
@@ -91,7 +115,7 @@
         },
         {
           "id": "c",
-          "text": "46,5 jours"
+          "text": "21,5 jours"
         },
         {
           "id": "d",
@@ -99,7 +123,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Les dettes fournisseurs sont toutes taxes comprises : elles se rapportent aux achats TTC. Délai fournisseurs = dettes ÷ achats TTC × 360 = 91 450 ÷ (620 000 × 1,18) × 360 = 45 jours ✓. Piège courant : utiliser les achats hors taxes (53,1 jours), diviser par 1,18 au lieu de multiplier (62,7 jours) ou prendre le coût d'achat des matières consommées (46,5 jours) à la place des achats de l'année.",
+      "explanation": "Les dettes fournisseurs sont toutes taxes comprises : elles se rapportent aux achats TTC. Délai fournisseurs = dettes ÷ achats TTC × 360 = 91 450 ÷ (620 000 × 1,18) × 360 = 45 jours ✓. Piège courant : utiliser les achats hors taxes (53,1 jours), diviser par 1,18 au lieu de multiplier (62,7 jours) ou rapporter les dettes aux ventes TTC (21,5 jours).",
       "difficulty": 3
     },
     {
@@ -135,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "29 jours"
+          "text": "60 jours"
         },
         {
           "id": "c",
@@ -147,7 +171,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Durée de stockage = 360 ÷ coefficient de rotation. Rotation = 600 000 ÷ [(40 000 + 60 000) ÷ 2] ; durée = 360 ÷ [600 000 ÷ 50 000] = 30 jours ✓. Comparée aux 36 jours du secteur, l'entreprise stocke moins longtemps. Piège courant : prendre le stock final comme stock moyen (36 jours), prendre les achats pour consommations (29 jours) ou le stock initial (24 jours).",
+      "explanation": "Durée de stockage = 360 ÷ coefficient de rotation. Rotation = 600 000 ÷ [(40 000 + 60 000) ÷ 2] ; durée = 360 ÷ [600 000 ÷ 50 000] = 30 jours ✓. Comparée aux 36 jours du secteur, l'entreprise stocke moins longtemps. Piège courant : prendre le stock final comme stock moyen (36 jours), oublier de diviser par 2 la somme des stocks (60 jours) ou prendre le stock initial (24 jours).",
       "difficulty": 3
     },
     {
@@ -167,35 +191,11 @@
         },
         {
           "id": "d",
-          "text": "−5 000 D"
+          "text": "−200 000 D"
         }
       ],
       "correctOption": "b",
-      "explanation": "Fonds de roulement = 1 200 000 − 1 120 000. Besoin en fonds de roulement = 700 000 − 500 000, trésorerie exclue. Trésorerie nette = FDR − BFR = (1 200 000 − 1 120 000) − (700 000 − 500 000), ce que confirme la trésorerie de l'actif moins celle du passif : 0 − 120 000. Elle est négative ✓. Piège courant : lui donner le signe positif, additionner FDR et BFR avec un signe négatif (−280 000 D) ou reprendre la variation annuelle (−5 000 D) à la place du niveau.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Le bilan de l'entreprise ESPOIR montre une trésorerie nette fortement négative, financée par un découvert. Son délai de crédit clients est nettement supérieur à celui du secteur (30 jours) et son délai de crédit fournisseurs est inférieur à celui du secteur (50 jours). Quelle décision améliore le plus directement la trésorerie ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Augmenter le découvert bancaire pour couvrir le besoin, sans toucher aux délais de paiement actuels"
-        },
-        {
-          "id": "b",
-          "text": "Raccourcir le crédit aux clients et allonger celui des fournisseurs, pour réduire le BFR"
-        },
-        {
-          "id": "c",
-          "text": "Allonger encore les délais accordés aux clients pour accroître les ventes de l'année suivante"
-        },
-        {
-          "id": "d",
-          "text": "Acheter de nouvelles immobilisations avec les ressources stables pour renforcer la structure financière"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "La trésorerie nette vaut FDR − BFR. Pour l'améliorer, il faut augmenter le FDR ou diminuer le BFR. Réclamer plus vite les clients (ramener leur délai vers 30 jours) et obtenir plus de crédit des fournisseurs (vers 50 jours) réduit les créances et accroît les dettes d'exploitation, donc le BFR ✓. Piège courant : un découvert plus élevé creuse la trésorerie du passif, un crédit client plus long gonfle le BFR, et de nouvelles immobilisations financées par les ressources stables diminuent le FDR.",
+      "explanation": "Fonds de roulement = 1 200 000 − 1 120 000. Besoin en fonds de roulement = 700 000 − 500 000, trésorerie exclue. Trésorerie nette = FDR − BFR = (1 200 000 − 1 120 000) − (700 000 − 500 000), ce que confirme la trésorerie de l'actif moins celle du passif : 0 − 120 000. Elle est négative ✓. Piège courant : lui donner le signe positif, additionner FDR et BFR avec un signe négatif (−280 000 D) ou retrancher le seul BFR sans le FDR (−200 000 D).",
       "difficulty": 3
     }
   ]
