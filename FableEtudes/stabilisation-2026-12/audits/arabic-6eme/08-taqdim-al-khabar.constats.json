@@ -1,0 +1,42 @@
+{
+  "matiere": "arabic-6eme",
+  "chapitre": "08-taqdim-al-khabar",
+  "questions_auditees": 36,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/01-pratique.json#6 : faute de saisie de ma part (« a » au lieu de « d ») ; ma résolution était « شمسًا » (اسم لعلّ منصوب، متأخّر) — la clé d est juste."
+  ],
+  "cours": {
+    "exactitude": "ok — chaque définition, exemple résolu, piège et « vérifie » re-dérivé (لعلّ/إنّ/كأنّ/ليت تنصب الاسم وترفع الخبر ؛ كان/أصبح/صار/ظلّ/ما زال/ليس/لم يكن ترفع الاسم وتنصب الخبر ؛ «سرُّ النّجاحِ عملٌ» : مبتدأ معرّف بالإضافة، pas d'inversion ; «على الأشجارِ عصافيرُ» : ممنوع من الصّرف correctement traité) ; aucun faux.",
+    "teste_donc_enseigne": "ok — les quatre notions testées (condition d'inversion, transformation, خبر الناسخ المتقدّم et اسم الناسخ selon le type, distinction des fonctions avec la terminologie « مركّب بالجرّ / بالإضافة ») sont enseignées ; «عندي» / «مع» comme ظرف couverts par l'encadré « لي، بيننا ».",
+    "clarte_pour_l_age": "ok — phrases courtes, tableaux comparatifs, motif notion complet dans les quatre sections.",
+    "fidelite_fiche": "ok — fiche 6eme-base/arabe.md : الوحدة الثّالثة « تقديم الخبر على المبتدإ » et « تقديم خبر النّاسخ على اسمه » (leçons 12-13, p.45 et 49) ; « يميّز الوظائف بعضها من بعض » présent."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé « إذا كان المبتدأُ نكرةً والخبرُ حرفَ جرٍّ واسمًا مجرورًا » ne donne que la moitié de la règle (le cas ظرف ومضاف إليه, enseigné et testé ailleurs — quiz#3, quiz#6, boss#5 — est omis). Elle reste la seule option défendable et l'explication complète la règle ; mais l'énoncé « متى يتقدّم الخبر ؟ » suggère une condition exhaustive.",
+      "preuve": "cours.md § متى يتقدّمُ الخبرُ — propriete : nakira + (جارّ ومجرور أو ظرف ومضاف إليه). Les trois distracteurs violent l'une des conditions ; la clé est vraie mais partielle.",
+      "correction": {"champ": "prompt", "avant": "متى يتقدّمُ الخبرُ على المبتدإ؟", "apres": "في أيِّ حالةٍ من هذه الحالاتِ يتقدّمُ الخبرُ على المبتدإ؟"}
+    },
+    {
+      "lieu": "exercices/02-revision.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Quasi-doublon : même tâche (« ما وظيفةُ » du nom indéfini après un ناسخ فعليّ + خبر متقدّم), mêmes quatre options (اسم النّاسخ / خبر النّاسخ / مبتدأ / مضاف إليه) et même clé que quiz.json#4 («كانَ في البيتِ ضيفٌ») et exercices/04-defi.json#2 («لم يكنْ داخلَ المنجمِ عمّالٌ»). Seul le ناسخ change.",
+      "preuve": "Comparaison directe des trois items : options identiques, clé « اسمُ النّاسخِ » dans les trois.",
+      "correction": {"champ": "prompt", "avant": "«صارَ في الحقلِ زرعٌ» — ما وظيفةُ «زرعٌ»؟", "apres": "«صارَ في الحقلِ زرعٌ» — ما وظيفةُ «في الحقلِ»؟ (à accompagner d'une clé « خبرُ النّاسخِ » et d'une explication réécrite)"}
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Distracteur « لا خبرَ في الجملة » peu plausible (éliminé sans connaître la notion).",
+      "preuve": "Toute phrase nominale de la leçon a un خبر ; aucune idée fausse du registre ne mène à cette option.",
+      "correction": {"champ": "options.d.text", "avant": "لا خبرَ في الجملة", "apres": "«على» وحدَها"}
+    }
+  ],
+  "verdict": "Chapitre juste : 36 clés confirmées, explications exactes, cours exact et complet ; deux P2 de formulation et un P3."
+}
