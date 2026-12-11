@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Dossier 2 ⭐⭐⭐ : coûts de passation et de possession, nombre optimal de commandes et économie à réaliser",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "La société de M. Mohamed consomme 100 000 mètres de tissu par an (360 jours), régulièrement, à 12 D le mètre. Une commande entraîne 500 D de frais et le coût de possession est de 12 % du coût du stock moyen. Elle passe actuellement 4 commandes par an, une par trimestre. Quel est le coût annuel de possession du système actuel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 000 D"
+        },
+        {
+          "id": "b",
+          "text": "36 000 D"
+        },
+        {
+          "id": "c",
+          "text": "1 500 D"
+        },
+        {
+          "id": "d",
+          "text": "150 000 D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Valeur de la consommation : C = 100 000 × 12 = 1 200 000 D. Avec 4 commandes égales, le stock moyen vaut C ÷ (2 × 4) = 150 000 D. Coût de possession = 150 000 × 0,12 = 18 000 D ✓. Oublier de diviser par 2 (stock moyen pris égal à la commande entière) donne 36 000 D ; employer la quantité (100 000 m) au lieu de la valeur donne 1 500 D ; oublier le taux donne 150 000 D, soit le stock moyen lui-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société de M. Mohamed consomme 100 000 mètres de tissu par an (360 jours), régulièrement, à 12 D le mètre. Une commande entraîne 500 D de frais et le coût de possession est de 12 % du coût du stock moyen. Elle passe actuellement 4 commandes par an, une par trimestre. Le rythme actuel de 4 commandes par an répond-il à l'objectif de minimiser les coûts liés aux stocks ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : une commande par trimestre est un rythme régulier, donc le coût total d'approvisionnement est automatiquement minimal pour l'entreprise."
+        },
+        {
+          "id": "b",
+          "text": "Non : le coût de possession est très supérieur au coût de passation ; à l'optimum ils s'égalisent, il faut donc commander plus souvent."
+        },
+        {
+          "id": "c",
+          "text": "Oui : commander peu souvent minimise le coût de passation, donc le coût total, qui est celui que l'entreprise cherche à réduire."
+        },
+        {
+          "id": "d",
+          "text": "Non : le coût de passation est trop élevé, il faudrait grouper les commandes et commander moins souvent pour le réduire fortement."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec 4 commandes, la passation coûte 4 × 500 = 2 000 D et la possession 18 000 D : les deux coûts sont très inégaux. Le total est minimal quand ils s'égalisent ; ici la possession domine, il faut réduire le stock moyen en commandant plus souvent ✓. La régularité des commandes ne garantit pas l'optimum ; minimiser la seule passation ignore la possession ; commander moins souvent aggraverait la possession.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société de M. Mohamed consomme 100 000 mètres de tissu par an (360 jours), régulièrement, à 12 D le mètre. Une commande entraîne 500 D de frais et le coût de possession est de 12 % du coût du stock moyen. Elle passe actuellement 4 commandes par an, une par trimestre. Quel est le nombre optimal de commandes selon le modèle de Wilson ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,46 commandes"
+        },
+        {
+          "id": "b",
+          "text": "120 commandes"
+        },
+        {
+          "id": "c",
+          "text": "12 commandes"
+        },
+        {
+          "id": "d",
+          "text": "16,97 commandes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N* = √(C × i ÷ (2 × p)) avec C = 1 200 000 D, i = 0,12 et p = 500 D : N* = √(144 000 ÷ 1 000) = √144 = 12 commandes ✓. La quantité (100 000) au lieu de la valeur donne √12 ≈ 3,46 ; le taux 12 au lieu de 0,12 donne 120 ; l'oubli du facteur 2 donne √288 ≈ 16,97.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société de M. Mohamed consomme 100 000 mètres de tissu par an (360 jours), régulièrement, à 12 D le mètre. Une commande entraîne 500 D de frais et le coût de possession est de 12 % du coût du stock moyen. Elle passe actuellement 4 commandes par an, une par trimestre. En passant de 4 commandes par an au nombre optimal de commandes selon Wilson, quelle économie annuelle de coût d'approvisionnement (passation plus possession) réalise-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 000 D"
+        },
+        {
+          "id": "b",
+          "text": "2 000 D"
+        },
+        {
+          "id": "c",
+          "text": "18 000 D"
+        },
+        {
+          "id": "d",
+          "text": "8 000 D"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Système actuel : 4 × 500 + 18 000 = 20 000 D. Avec N* = 12 : passation 12 × 500 = 6 000 D ; possession 1 200 000 × 0,12 ÷ 24 = 6 000 D ; total 12 000 D. Économie : 20 000 − 12 000 = 8 000 D ✓ : l'entreprise a intérêt à adopter le modèle. L'économie ne se limite pas à la possession (12 000 D) ; une possession calculée avec N au lieu de 2N (12 000 D, soit 18 000 D au total) ne donnerait que 2 000 D ; 18 000 D est le coût de possession actuel, non une économie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une société de confection, 10 % du tissu en stock devient inutilisable et invendable, car sa longue durée de détention le rend démodé. Quelle solution réduit le plus directement ce coût ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commander plus souvent de plus petites quantités, afin de réduire le stock moyen et la durée de détention du tissu"
+        },
+        {
+          "id": "b",
+          "text": "Commander une fois par an la totalité des besoins, afin de profiter d'une remise et de réduire les frais de passation"
+        },
+        {
+          "id": "c",
+          "text": "Augmenter le stock de sécurité, afin de garantir qu'aucun tissu ne manque à l'atelier de coupe pendant l'année"
+        },
+        {
+          "id": "d",
+          "text": "Valoriser le stock au prix de vente plutôt qu'au coût d'achat, afin de faire disparaître la perte constatée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le vieillissement du tissu est un coût de possession qui croît avec la durée de détention, donc avec le stock moyen. Des commandes plus fréquentes et plus petites (12 par an au lieu de 4, selon Wilson) raccourcissent la détention et réduisent la part démodée ✓. Une commande annuelle et un stock de sécurité plus gros allongent la détention ; changer la valorisation modifie les écritures, pas le tissu invendable.",
+      "difficulty": 3
+    }
+  ]
+}
