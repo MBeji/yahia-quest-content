@@ -127,6 +127,12 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 | anglais (`english-6eme`) | ✅ `validee-r7`, 100 % ; guide 541608 (manuel élève absent du corpus CNP, D1) ; 6ᵉ = **3ᵉ année d'anglais** (D7, corrigé) | ✅ armé le 2026-10-18 (7 ch., section « Let's pronounce » au 07) | ✅ patron entier étiqueté (51–65 % des distracteurs selon le chapitre, muets à raison, E7) ; 19 étiquettes neuves `english.*`, 6 élargies | ✅ 4 lots audités à l'aveugle (opus), corrigés, re-vérifiés | ✅ 17 sessions du concours lues (2008–2026 ; 2011 et 2014 introuvables) : **19 missions** d'examen ; 2 missions de devoirs en salle blanche (9 devoirs lus) | rapports dans `FableEtudes/campagnes/anglais-6eme/` — **publiés** le 2026-10-18 (privé#720 ; registre : 21 missions `publiee`) |
 | français 6ᵉ (`french-6eme`) | ✅ `validee-r7`, 100 % (5 sources CNP, 927 p.) | ✅ armé le 2026-10-19 : 8 chapitres écrits de zéro au patron (1 par module), audités à l'aveugle (opus), corrigés, re-vérifiés | ✅ 44 étiquettes `fr.*` neuves, 10 élargies | ✅ | ✅ 17 sujets du concours lus (2008–2026 ; 2011 et 2014 introuvables) : **27 missions** d'examen ; 9 devoirs lus (D06 écarté, plafond par auteur), 6 missions en salle blanche ; pas de vague 2 (28 % de signatures neuves) — 538 questions au total | décisions F1–F9, E1–E8 dans `FableEtudes/campagnes/francais-6eme/` ; F1 (faits du seul Fichier-classe non enseignés) reste révisable par le propriétaire — publiés le 2026-10-19 (privé#730 ; registre : 33 missions `publiee`) |
 
+### Primaire hors concours
+
+| Couple | Fiche / manuel | Contenu | En cours · prochaine action |
+| --- | --- | --- | --- |
+| 5ème de base — maths (`math-5eme`) | ⚠️ `partielle/generation`, 45 % (guide `502503` seul) ; manuel élève `102511` (168 p.) et كرّاس `102509` (30 p.) jamais ouverts | 12/12 chapitres servis sur une fiche sous la barre R-5 | ⏳ A3 — **réservée** le 2026-12-11 par `claude/project-thread-3be6u8` (demande de Mohamed du 2026-12-11 : campagnes en parallèle sur les 13 niveaux) : compléter la fiche (plages du guide, manuel et cahier), R-7, puis mise à niveau des 12 chapitres sur la fiche |
+
 ### Lycée hors Bac
 
 | Couple | Fiche / manuel | Contenu | En cours · prochaine action |
