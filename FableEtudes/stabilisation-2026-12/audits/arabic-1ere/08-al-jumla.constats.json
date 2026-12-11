@@ -1,0 +1,103 @@
+{
+  "matiere": "arabic-1ere",
+  "chapitre": "08-al-jumla",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une règle fausse : « كُلُّ جُمْلَةٍ تُخْبِرُنِي مَنِ الَّذِي فَعَلَ وَمَاذَا فَعَلَ », illustrée par «الشَّمْسُ فَوْقَ الدَّارِ», qui ne contient aucune action (et « مَنْ » y désigne le soleil) — P1 ; comptage des mots juste",
+    "teste_donc_enseigne": "ok — comptage, appariement phrase/image, مَنْ / مَاذَا / mot manquant (le mot manquant n'a pas de section propre mais il s'appuie sur « مَاذَا يَفْعَلُ »)",
+    "clarte_pour_l_age": "ok — phrases de 2 à 4 mots, figures colorées ; la consigne « أَعُدُّ الْمَسَافَاتِ، ثُمَّ أَعْرِفُ كَمْ كَلِمَةً » peut faire compter les espaces (2 pour 3 mots) — P2",
+    "fidelite_fiche": "ok — fiche § 4, `08-al-jumla` ✅ 1ère (النصّ التأليفيّ + الإنتاج الكتابيّ)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "« أَيُّ جُمْلَةٍ تَصِفُ هَذِهِ الصُّورَةَ بِدِقَّةٍ؟ » : les options b (الْحَلِيبَ) et d (الْمَاءَ) ne diffèrent que par la boisson, que la figure ne permet pas de trancher — le liquide du bol est dessiné en bleu ciel (#38bdf8), la couleur même de la goutte d'eau des chapitres voisins. Un élève qui regarde « avec précision » peut défendre d.",
+      "preuve": "Deuxième résolution, figure seule : chat orange + bol bleu clair (#bfdbfe) + trait ondulé bleu (#38bdf8) = surface d'un liquide bleu. Rien ne désigne du lait (blanc). La clé b n'est déductible que si l'on sait d'avance que le chat boit du lait (cours). Deux réponses défendables ⇒ P1.",
+      "correction": {
+        "champ": "prompt (SVG du bol ; même figure à aligner dans quiz#2, 01-pratique#1, 03-revision#6 et cours.md § 🧩)",
+        "avant": "<path d=\"M120 76 q20 -10 40 0\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"6\"/>",
+        "apres": "<path d=\"M120 76 q20 -10 40 0\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"6\"/>"
+      },
+      "suite": "corrigé à la main (toutes les occurrences de la figure / des deux explications)"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "La figure place l'oiseau à côté de l'arbre (à sa gauche, à hauteur du feuillage), pas au-dessus ; la clé « الْعُصْفُورُ يَطِيرُ فَوْقَ الشَّجَرَةِ » et l'explication (« وَهُوَ فَوْقَ الشَّجَرَةِ لَا الدَّارِ ») décrivent ce que la figure ne montre pas, dans une question sur la description « juste » d'une image. Même figure en 02-boss#2 et 04-defi#3 (option d), dont les explications avouent « يَطِيرُ بِجَانِبِ شَجَرَةٍ ». La clé reste trouvable par élimination, d'où P1.",
+      "preuve": "Oiseau : x 28→90, y 38→68 ; arbre : feuillage ellipse cx=150, rx=40 (x 110→190), cy=58, ry=32 (y 26→90). Aucun point de l'oiseau n'est au-dessus du feuillage (y < 26) ni dans sa projection horizontale.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M150 118 v-46\" stroke=\"#92400e\" stroke-width=\"8\"/><ellipse cx=\"150\" cy=\"58\" rx=\"40\" ry=\"32\" fill=\"#22c55e\" stroke=\"#1f2937\" stroke-width=\"3\"/><path d=\"M40 50",
+          "apres": "<svg viewBox=\"0 -40 200 170\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M150 118 v-46\" stroke=\"#92400e\" stroke-width=\"8\"/><ellipse cx=\"150\" cy=\"58\" rx=\"40\" ry=\"32\" fill=\"#22c55e\" stroke=\"#1f2937\" stroke-width=\"3\"/><g transform=\"translate(92,-50)\"><path d=\"M40 50"
+        },
+        {
+          "champ": "prompt",
+          "avant": "<path d=\"M40 56 l-12 6 l12 4 z\" fill=\"#f59e0b\" stroke=\"#1f2937\" stroke-width=\"2\"/></svg>",
+          "apres": "<path d=\"M40 56 l-12 6 l12 4 z\" fill=\"#f59e0b\" stroke=\"#1f2937\" stroke-width=\"2\"/></g></svg>"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🌞 أَفْهَمُ مَنْ فَعَلَ وَمَاذَا فَعَلَ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle « كُلُّ جُمْلَةٍ تُخْبِرُنِي: مَنِ الَّذِي فَعَلَ، وَمَاذَا فَعَلَ » fausse pour une phrase sans action, et l'exemple choisi pour l'illustrer, «الشَّمْسُ فَوْقَ الدَّارِ», n'en a précisément aucune (le cours bascule alors sur « أَيْنَ؟ »). resume.md reprend la même règle et le même exemple. Doute : simplification pour 6 ans, d'où P1 et non P0.",
+      "preuve": "«الشَّمْسُ فَوْقَ الدَّارِ» : aucun verbe ni action ; la question « مَاذَا فَعَلَتِ الشَّمْسُ؟ » n'a pas de réponse dans la phrase. Le cours lui-même n'y pose que « مَنْ؟ » et « أَيْنَ؟ ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "كُلُّ جُمْلَةٍ تُخْبِرُنِي: **مَنِ** الَّذِي فَعَلَ، وَ**مَاذَا** فَعَلَ. فِي جُمْلَةِ **«الشَّمْسُ فَوْقَ الدَّارِ»**: مَنْ؟ الشَّمْسُ. أَيْنَ هِيَ؟ فَوْقَ الدَّارِ.",
+          "apres": "الْجُمْلَةُ تُخْبِرُنِي عَنْ شَيْءٍ: **مَنِ** الَّذِي فَعَلَ وَ**مَاذَا** فَعَلَ، أَوْ **أَيْنَ** هُوَ. فِي جُمْلَةِ **«الطِّفْلُ يَلْعَبُ بِالْكُرَةِ»**: مَنْ؟ الطِّفْلُ. مَاذَا يَفْعَلُ؟ يَلْعَبُ. وَفِي جُمْلَةِ **«الشَّمْسُ فَوْقَ الدَّارِ»**: مَا الَّذِي فَوْقَ الدَّارِ؟ الشَّمْسُ. أَيْنَ هِيَ؟ فَوْقَ الدَّارِ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **أَفْهَمُ مَنْ فَعَلَ وَمَاذَا فَعَلَ:** كُلُّ جُمْلَةٍ تُخْبِرُنِي مَنِ الَّذِي فَعَلَ وَمَاذَا فَعَلَ (**«الشَّمْسُ فَوْقَ الدَّارِ»**: مَنْ؟ الشَّمْسُ).",
+          "apres": "- **أَفْهَمُ مَنْ فَعَلَ وَمَاذَا فَعَلَ:** الْجُمْلَةُ تُخْبِرُنِي مَنْ فَعَلَ وَمَاذَا فَعَلَ، أَوْ أَيْنَ الشَّيْءُ (**«الطِّفْلُ يَلْعَبُ بِالْكُرَةِ»**: مَنْ؟ الطِّفْلُ. مَاذَا يَفْعَلُ؟ يَلْعَبُ)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« فِي جُمْلَةِ «الشَّمْسُ فَوْقَ الدَّارِ»، مَنْ فَوْقَ الدَّارِ؟ » : « مَنْ » interroge sur un être doué de raison ; pour le soleil, « مَا الَّذِي » / « مَاذَا ». Faute d'énoncé dans une matière de langue ; laissée en P1 parce que les livres de lecture étendent souvent « مَنْ » aux animaux et choses personnifiés.",
+      "preuve": "Règle : مَنْ لِلْعَاقِلِ، وَمَا لِغَيْرِ الْعَاقِلِ. Le soleil n'est pas personnifié dans la phrase ; l'explication écrit d'ailleurs correctement « فَالَّذِي فَوْقَ الدَّارِ هُوَ الشَّمْسُ ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "فِي جُمْلَةِ «الشَّمْسُ فَوْقَ الدَّارِ»، مَنْ فَوْقَ الدَّارِ؟",
+        "apres": "فِي جُمْلَةِ «الشَّمْسُ فَوْقَ الدَّارِ»، مَا الَّذِي فَوْقَ الدَّارِ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ␣ الْكَلِمَاتُ تَفْصِلُ بَيْنَهَا مَسَافَاتٌ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« أَعُدُّ الْمَسَافَاتِ، ثُمَّ أَعْرِفُ كَمْ كَلِمَةً » pousse à compter les espaces (2 pour « الْقِطَّةُ تَشْرَبُ الْحَلِيبَ », qui a 3 mots) ; et l'astuce « عَدَدُ الْكَلِمَاتِ = عَدَدُ الْكَلِمَاتِ بَيْنَ الْفَرَاغَاتِ » est une tautologie. Mieux : « أَعُدُّ الْكَلِمَاتِ الَّتِي تَفْصِلُ بَيْنَهَا الْمَسَافَاتُ ».",
+      "preuve": "Phrase-exemple : 2 espaces (␣) pour 3 mots."
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "02-boss#6 et 04-defi#5 décrivent l'image en mots (« صُورَةٌ فِيهَا قِطَّةٌ تَشْرَبُ الْحَلِيبَ ») puis demandent la phrase qui la décrit : la clé recopie l'énoncé ; item trivial étiqueté d3. Plusieurs doublons par ailleurs (quiz#1 = 05-entrainement#1 ; 02-boss#1 = 03-revision#5 ; 02-boss#5 = 04-defi#4 ; quiz#3 = 05-entrainement#4).",
+      "preuve": "Comparaison des énoncés."
+    },
+    {
+      "lieu": "chapter.json",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "La description annonce « جُمْلَةً قَصِيرَةً مِنْ ثَلَاثِ أَوْ أَرْبَعِ كَلِمَاتٍ » alors que le cours et le quiz commencent par des phrases de 2 mots (« الْبِنْتُ تَقْرَأُ »).",
+      "preuve": "cours.md, tableau du § 🔢 : 2, 3, 4."
+    }
+  ],
+  "verdict": "34/35 clés confirmées ; boss#4 a deux réponses défendables (le lait du dessin est bleu), deux figures contredisent la phrase-clé « فوق الشجرة », et le cours énonce une règle « toute phrase dit qui a fait quoi » sur un exemple sans action."
+}

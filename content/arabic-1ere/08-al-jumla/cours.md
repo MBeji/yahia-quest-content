@@ -8,7 +8,7 @@
 
 الْجُمْلَةُ هِيَ **عِدَّةُ كَلِمَاتٍ** نَضَعُهَا مَعًا فَتُعْطِي مَعْنًى. مِثَالٌ: **«الْقِطَّةُ تَشْرَبُ الْحَلِيبَ»**. هَذِهِ جُمْلَةٌ تُخْبِرُنَا بِشَيْءٍ: مَنْ؟ الْقِطَّةُ. مَاذَا تَفْعَلُ؟ تَشْرَبُ.
 
-<svg viewBox="0 0 200 130" xmlns="http://www.w3.org/2000/svg"><ellipse cx="78" cy="84" rx="40" ry="26" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><circle cx="44" cy="58" r="22" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><path d="M28 42 l-6 -16 l16 8 z" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><path d="M60 42 l6 -16 l-16 8 z" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><circle cx="38" cy="56" r="3" fill="#1f2937" stroke="none"/><circle cx="52" cy="56" r="3" fill="#1f2937" stroke="none"/><path d="M118 96 h44 v-22 h-44 z" fill="#bfdbfe" stroke="#1f2937" stroke-width="3"/><path d="M120 76 q20 -10 40 0" fill="none" stroke="#38bdf8" stroke-width="6"/></svg>
+<svg viewBox="0 0 200 130" xmlns="http://www.w3.org/2000/svg"><ellipse cx="78" cy="84" rx="40" ry="26" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><circle cx="44" cy="58" r="22" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><path d="M28 42 l-6 -16 l16 8 z" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><path d="M60 42 l6 -16 l-16 8 z" fill="#fb923c" stroke="#1f2937" stroke-width="3"/><circle cx="38" cy="56" r="3" fill="#1f2937" stroke="none"/><circle cx="52" cy="56" r="3" fill="#1f2937" stroke="none"/><path d="M118 96 h44 v-22 h-44 z" fill="#bfdbfe" stroke="#1f2937" stroke-width="3"/><path d="M120 76 q20 -10 40 0" fill="none" stroke="#f8fafc" stroke-width="6"/></svg>
 
 ## ␣ الْكَلِمَاتُ تَفْصِلُ بَيْنَهَا مَسَافَاتٌ
 
@@ -38,7 +38,7 @@
 
 ## 🌞 أَفْهَمُ مَنْ فَعَلَ وَمَاذَا فَعَلَ
 
-كُلُّ جُمْلَةٍ تُخْبِرُنِي: **مَنِ** الَّذِي فَعَلَ، وَ**مَاذَا** فَعَلَ. فِي جُمْلَةِ **«الشَّمْسُ فَوْقَ الدَّارِ»**: مَنْ؟ الشَّمْسُ. أَيْنَ هِيَ؟ فَوْقَ الدَّارِ.
+الْجُمْلَةُ تُخْبِرُنِي عَنْ شَيْءٍ: **مَنِ** الَّذِي فَعَلَ وَ**مَاذَا** فَعَلَ، أَوْ **أَيْنَ** هُوَ. فِي جُمْلَةِ **«الطِّفْلُ يَلْعَبُ بِالْكُرَةِ»**: مَنْ؟ الطِّفْلُ. مَاذَا يَفْعَلُ؟ يَلْعَبُ. وَفِي جُمْلَةِ **«الشَّمْسُ فَوْقَ الدَّارِ»**: مَا الَّذِي فَوْقَ الدَّارِ؟ الشَّمْسُ. أَيْنَ هِيَ؟ فَوْقَ الدَّارِ.
 
 <svg viewBox="0 0 200 130" xmlns="http://www.w3.org/2000/svg"><circle cx="48" cy="40" r="20" fill="#facc15" stroke="#1f2937" stroke-width="3"/><g stroke="#f59e0b" stroke-width="4" stroke-linecap="round"><line x1="48" y1="8" x2="48" y2="18"/><line x1="14" y1="40" x2="24" y2="40"/><line x1="24" y1="20" x2="31" y2="27"/></g><path d="M104 116 v-44 l40 -26 l40 26 v44 z" fill="#fde68a" stroke="#1f2937" stroke-width="3"/><path d="M100 74 l44 -28 l44 28" fill="#ef4444" stroke="#1f2937" stroke-width="3"/><rect x="132" y="92" width="24" height="24" fill="#92400e" stroke="#1f2937" stroke-width="3"/></svg>
 
