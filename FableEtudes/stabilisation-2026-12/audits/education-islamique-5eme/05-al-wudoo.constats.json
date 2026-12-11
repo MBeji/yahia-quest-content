@@ -20,10 +20,23 @@
       "constat": "« مَن الصحابيّ الذي توضّأ ليُري الناس كيف كان طُهور رسول الله ﷺ ؟ » a deux réponses vraies parmi les options : عليّ (clé, athar cité par le cours) et عثمان بن عفّان, dont la démonstration du wudu prophétique (hadith de حُمران) est la plus célèbre de toutes. Un élève qui connaît le hadith de عثمان est sanctionné. De plus la clé « عليّ رضي الله عنه » est la seule option sans nom complet (indice de forme).",
       "preuve": "Hadith de حُمران مولى عثمان : عثمان demanda de l'eau, fit le wudu trois fois chaque membre puis dit « رأيتُ رسول الله ﷺ توضّأ نحو وضوئي هذا » (البخاري 159، مسلم 226). L'athar de عليّ (« أحببتُ أن أُريكم كيف كان طهور رسول الله ﷺ ») est chez أبو داود والترمذي والنسائي. Les deux compagnons ont donc fait exactement ce que décrit l'énoncé ; seule la restriction au texte du cours départage, et l'énoncé ne la pose pas.",
       "correction": [
-        {"champ": "prompt", "avant": "مَن الصحابيّ الذي توضّأ ليُري الناس كيف كان طُهور رسول الله ﷺ؟", "apres": "في الأثر الذي ذكره الدرس، مَن الصحابيّ الذي توضّأ ثمّ قال: «أَحْبَبْتُ أَنْ أُرِيَكُمْ كَيْفَ كَانَ طُهُورُ رَسُولِ اللهِ ﷺ»؟"},
-        {"champ": "options.c.text", "avant": "عثمان بن عفّان رضي الله عنه", "apres": "أبو عبيدة بن الجرّاح رضي الله عنه"},
-        {"champ": "options.d.text", "avant": "عليّ رضي الله عنه", "apres": "عليّ بن أبي طالب رضي الله عنه"}
-      ]
+        {
+          "champ": "prompt",
+          "avant": "مَن الصحابيّ الذي توضّأ ليُري الناس كيف كان طُهور رسول الله ﷺ؟",
+          "apres": "في الأثر الذي ذكره الدرس، مَن الصحابيّ الذي توضّأ ثمّ قال: «أَحْبَبْتُ أَنْ أُرِيَكُمْ كَيْفَ كَانَ طُهُورُ رَسُولِ اللهِ ﷺ»؟"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "عثمان بن عفّان رضي الله عنه",
+          "apres": "أبو عبيدة بن الجرّاح رضي الله عنه"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "عليّ رضي الله عنه",
+          "apres": "عليّ بن أبي طالب رضي الله عنه"
+        }
+      ],
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/04-defi.json#3",
@@ -31,7 +44,11 @@
       "categorie": "formulation",
       "constat": "L'explication dit « والغسل يُسنّ ثلاثًا » alors que le cours range « الغسلة الثانية والثالثة » parmi les مستحبّات, pas parmi les huit سنن. Dans un chapitre qui fait précisément distinguer سنّة et مستحبّ, le terme technique est mal employé (même flottement en 02-boss.json#2 : « والغسل ثلاثًا سنّةٌ ومستحبّ »).",
       "preuve": "cours.md § سنن الوضوء ومستحبّاته : المستحبّات … « الغسلة الثانية والثالثة » ; la liste des سنن ne la contient pas.",
-      "correction": {"champ": "explanation", "avant": "والمسح مرّةٌ واحدة، والغسل يُسنّ ثلاثًا — عكس ما في أحد الخيارات.", "apres": "والمسح مرّةٌ واحدة، والغسل يُستحبّ ثلاثًا — عكس ما في أحد الخيارات."}
+      "correction": {
+        "champ": "explanation",
+        "avant": "والمسح مرّةٌ واحدة، والغسل يُسنّ ثلاثًا — عكس ما في أحد الخيارات.",
+        "apres": "والمسح مرّةٌ واحدة، والغسل يُستحبّ ثلاثًا — عكس ما في أحد الخيارات."
+      }
     },
     {
       "lieu": "exercices/01-pratique.json#5",
@@ -39,7 +56,11 @@
       "categorie": "formulation",
       "constat": "« كم مرّةً توضّأ النبيّ ﷺ … » se lit littéralement « combien de fois a-t-il fait le wudu », alors qu'on demande combien de fois il lavait chaque membre ; et « لا تُستحبّ الزيادة » affaiblit le cours, qui dit la زيادة « مكروهة ».",
       "preuve": "cours.md § مكروهات الوضوء : « الزيادة على الثلاث — توضّأ النبيّ ﷺ ثلاثًا ثلاثًا ».",
-      "correction": {"champ": "prompt", "avant": "كم مرّةً توضّأ النبيّ ﷺ في العدد الذي لا تُستحبّ الزيادة عليه؟", "apres": "كم مرّةً كان النبيّ ﷺ يغسل كلَّ عضوٍ في الوضوء، وهو العدد الذي تُكره الزيادة عليه؟"}
+      "correction": {
+        "champ": "prompt",
+        "avant": "كم مرّةً توضّأ النبيّ ﷺ في العدد الذي لا تُستحبّ الزيادة عليه؟",
+        "apres": "كم مرّةً كان النبيّ ﷺ يغسل كلَّ عضوٍ في الوضوء، وهو العدد الذي تُكره الزيادة عليه؟"
+      }
     },
     {
       "lieu": "cours.md § ⛔ نواقض الوضوء (encadré ⚠️ تنبيه) — et exercices/02-boss.json#4",

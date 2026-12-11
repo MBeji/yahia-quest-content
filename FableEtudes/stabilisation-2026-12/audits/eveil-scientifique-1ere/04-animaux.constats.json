@@ -1,0 +1,71 @@
+{
+  "matiere": "eveil-scientifique-1ere",
+  "chapitre": "04-animaux",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — cinq modes (طيران، سباحة، زحف، مشي وقفز، أكثر من طريقة) justes pour le niveau ; figures vraies (oiseau, poisson, serpent, lapin)",
+    "teste_donc_enseigne": "ok — tous les animaux et modes testés (عصفور، حمامة، سمكة، ثعبان، حلزون، أرنب، قطّ، حصان، بطّة) sont dans cours.md",
+    "clarte_pour_l_age": "ok — phrases courtes, tashkeel complet et juste, une figure par mode",
+    "fidelite_fiche": "ok — fiche 1ere-base/eveil.md, محور 4 « تنقّل الحيوانات » : يصنّف الحيوانات حسب أنماط تنقّلها"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé est la seule option longue, développée et à parenthèse « (وَتَطِيرُ) » ; les trois distracteurs sont courts et absolus (« فَقَطْ », « لَا … أَبَدًا »). Indice de forme ; la même notion (la canne se déplace de plusieurs façons) est en outre posée quatre fois dans le chapitre (quiz.json#5, 02-boss.json#6, 04-defi.json#4, 05-entrainement.json#6), dont 02-boss#6 et 04-defi#4 sous un énoncé presque identique.",
+      "preuve": "Options de 02-boss.json#6 : a « الْبَطَّةُ تَزْحَفُ وَلَا تَمْشِي », c « الْبَطَّةُ تَطِيرُ فَقَطْ », d « الْبَطَّةُ لَا تَسْتَطِيعُ السِّبَاحَةَ » contre b « الْبَطَّةُ تَتَنَقَّلُ بِأَكْثَرَ مِنْ طَرِيقَةٍ: تَسْبَحُ وَتَمْشِي (وَتَطِيرُ) ».",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "الْبَطَّةُ تَتَنَقَّلُ بِأَكْثَرَ مِنْ طَرِيقَةٍ: تَسْبَحُ وَتَمْشِي (وَتَطِيرُ)",
+        "apres": "الْبَطَّةُ تَسْبَحُ وَتَمْشِي"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« الْحَلَزُونُ يَمْشِي بِبُطْءٍ عَلَى بَطْنِهِ » emploie le verbe d'un autre mode (المشي, enseigné comme mode distinct, « بِأَرْجُلِهَا ») pour décrire le زحف qu'on demande de reconnaître. L'option « مشي » n'étant pas proposée, la clé reste unique, mais l'énoncé brouille la distinction que le cours installe (« الثُّعْبَانُ يَزْحَفُ وَلَا يَمْشِي »).",
+      "preuve": "cours.md § ⚠️ : « وَالثُّعْبَانُ يَزْحَفُ وَلَا يَمْشِي » ; § الْمَشْيُ وَالْقَفْزُ : on marche « بِأَرْجُلِهَا ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "الْحَلَزُونُ يَمْشِي بِبُطْءٍ عَلَى بَطْنِهِ قَرِيبًا مِنَ الْأَرْضِ.",
+        "apres": "الْحَلَزُونُ يَتَحَرَّكُ بِبُطْءٍ عَلَى بَطْنِهِ قَرِيبًا مِنَ الْأَرْضِ."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Option « وَلَا وَاحِدٌ » (calque relevé par la barre de qualité) et clé seule à nommer l'animal (« وَاحِدٌ فَقَطْ: الْعُصْفُورُ ») face à des nombres nus.",
+      "preuve": "Options : « ثَلَاثَةٌ » · « وَاحِدٌ فَقَطْ: الْعُصْفُورُ » · « كُلُّهَا » · « وَلَا وَاحِدٌ ».",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "وَاحِدٌ فَقَطْ: الْعُصْفُورُ",
+          "apres": "وَاحِدٌ"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "وَلَا وَاحِدٌ",
+          "apres": "اثْنَانِ"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "La figure porte un <title>ثعبان يزحف على بطنه</title> qui affiche la réponse en info-bulle (et pour les lecteurs d'écran).",
+      "preuve": "prompt : « <title>ثعبان يزحف على بطنه</title> » alors que la question demande « كَيْفَ يَتَنَقَّلُ؟ » avec la clé « بِالزَّحْفِ عَلَى بَطْنِهِ ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<title>ثعبان يزحف على بطنه</title>",
+        "apres": "<title>حيوان</title>"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 35 clés exactes, cours exact et illustré ; seulement des retouches de forme (un indice de longueur, un verbe mal choisi, une info-bulle qui donne la réponse)."
+}
