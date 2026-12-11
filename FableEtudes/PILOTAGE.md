@@ -49,7 +49,7 @@ Drive, **validée par Mohamed le 2026-11-03**) et état mesuré par `programme:e
 Matières communes, au rang suivant : philosophie des sections scientifiques (`210402` ; fiche `bac-math`
 partielle 75 %, tenue par `feat/transcription-bac-philosophie-mabhath2`), arabe (`201403`), français
 (`221402`, fiche `bac-math` complète, 7/7), anglais (`241403` + guide `641404`, fiche `bac-math`
-partielle 92 %, 15/42, tenue par trois branches `english-bac`). Les sujets communs déjà en base
+partielle 92 %, 15/42 ; **réservé** le 2026-12-11 par `claude/project-thread-tkmxan` (demande de Mohamed du 2026-12-11) pour les ch.16 et suivants, par tranches de 3 ; les trois anciennes branches `english-bac` d'août sont dépassées par `main`, qui porte leurs chapitres 04-09 corrigés). Les sujets communs déjà en base
 (`philosophie-`, `english-`, `french-bac-<section>`) attendent leur rattachement A5.4.
 
 ## 1. La procédure
