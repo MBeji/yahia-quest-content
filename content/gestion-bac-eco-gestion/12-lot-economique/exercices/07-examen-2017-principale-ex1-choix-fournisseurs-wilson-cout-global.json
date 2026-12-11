@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 1 ⭐⭐⭐ : cadence et quantité optimales par fournisseur, coût global annuel et choix sous contraintes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "La société « Meubles de la nouvelle époque » achète 1 200 panneaux MDF par an. Fournisseur 1 : coût unitaire d'achat 95 D, frais de passation 200 D par commande, possession 12 D par panneau et par an en stock moyen, quantité minimale par commande 180 panneaux. Fournisseur 2 : coût unitaire d'achat 100 D, frais de passation 121,875 D par commande, possession 13 D par panneau et par an en stock moyen, quantité minimale par commande 100 panneaux. Quel est le nombre optimal de commandes N* auprès du fournisseur 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "64"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11,3"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec un coût de possession exprimé par panneau (13 D), la formule de Wilson devient N* = √(Q × possession ÷ (2 × p)) = √(1 200 × 13 ÷ (2 × 121,875)) = √(15 600 ÷ 243,75) = √64 = 8 commandes ✓. Piège courant : oublier la racine (64), oublier le facteur 2 du dénominateur (√128 ≈ 11,3), ou multiplier la valeur d'achat (120 000 D) par la possession par panneau, ce qui revient à compter deux fois le prix (√6 400 = 80).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Meubles de la nouvelle époque » achète 1 200 panneaux MDF par an. Fournisseur 1 : coût unitaire d'achat 95 D, frais de passation 200 D par commande, possession 12 D par panneau et par an en stock moyen, quantité minimale par commande 180 panneaux. Fournisseur 2 : coût unitaire d'achat 100 D, frais de passation 121,875 D par commande, possession 13 D par panneau et par an en stock moyen, quantité minimale par commande 100 panneaux. Quelle est la quantité optimale q* à commander auprès du fournisseur 1, en panneaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "150"
+        },
+        {
+          "id": "c",
+          "text": "200"
+        },
+        {
+          "id": "d",
+          "text": "141"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N* = √(1 200 × 12 ÷ (2 × 200)) = √36 = 6 commandes. Quantité optimale q* = Q ÷ N* = 1 200 ÷ 6 = 200 panneaux ✓. Piège courant : donner le nombre de commandes au lieu de la quantité (6), reprendre la quantité du fournisseur 2 (1 200 ÷ 8 = 150), ou oublier le facteur 2 dans la formule de Wilson (N ≈ 8,5, soit environ 141 panneaux).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Meubles de la nouvelle époque » achète 1 200 panneaux MDF par an. Fournisseur 1 : coût unitaire d'achat 95 D, frais de passation 200 D par commande, possession 12 D par panneau et par an en stock moyen, quantité minimale par commande 180 panneaux. Fournisseur 2 : coût unitaire d'achat 100 D, frais de passation 121,875 D par commande, possession 13 D par panneau et par an en stock moyen, quantité minimale par commande 100 panneaux. Le gérant veut que chaque commande atteigne la quantité minimale du fournisseur. En commandant la quantité optimale de Wilson, quelle conclusion est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seul le fournisseur 1 respecte son minimum : la quantité optimale du fournisseur 2 est inférieure à 180 panneaux"
+        },
+        {
+          "id": "b",
+          "text": "Seul le fournisseur 2 respecte son minimum : la quantité optimale du fournisseur 1 est inférieure à 180 panneaux"
+        },
+        {
+          "id": "c",
+          "text": "Aucun des deux ne respecte son minimum : les nombres optimaux de commandes sont inférieurs aux minimums"
+        },
+        {
+          "id": "d",
+          "text": "Les deux respectent leur minimum : chaque quantité optimale dépasse celui de son fournisseur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Fournisseur 1 : q* = 1 200 ÷ 6 = 200 panneaux, supérieur au minimum de 180. Fournisseur 2 : q* = 1 200 ÷ 8 = 150 panneaux, supérieur au minimum de 100 ✓. Chaque quantité optimale se compare au minimum de SON fournisseur. Piège courant : comparer la quantité du fournisseur 2 au minimum du fournisseur 1 (150 < 180), oublier le facteur 2 de Wilson, qui donne environ 141 panneaux pour le fournisseur 1, sous son minimum, ou comparer le nombre de commandes (6 et 8) à des minimums exprimés en panneaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Meubles de la nouvelle époque » achète 1 200 panneaux MDF par an. Fournisseur 1 : coût unitaire d'achat 95 D, frais de passation 200 D par commande, possession 12 D par panneau et par an en stock moyen, quantité minimale par commande 180 panneaux. Fournisseur 2 : coût unitaire d'achat 100 D, frais de passation 121,875 D par commande, possession 13 D par panneau et par an en stock moyen, quantité minimale par commande 100 panneaux. Quel est le coût global annuel d'approvisionnement (achat, passation et possession) auprès du fournisseur 1, en D, en commandant la quantité optimale de Wilson ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "116 400"
+        },
+        {
+          "id": "b",
+          "text": "117 600"
+        },
+        {
+          "id": "c",
+          "text": "115 200"
+        },
+        {
+          "id": "d",
+          "text": "116 546"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N* = 6 commandes de 200 panneaux. Achat = 1 200 × 95 = 114 000 D ; passation = 6 × 200 = 1 200 D ; possession = stock moyen (200 ÷ 2 = 100 panneaux) × 12 = 1 200 D. Coût global = 114 000 + 1 200 + 1 200 = 116 400 D ✓. Piège courant : prendre le lot entier comme stock moyen (200 × 12 = 2 400 D de possession, soit 117 600 D), oublier la possession (115 200 D), ou oublier le facteur 2 de Wilson (N ≈ 8,5 commandes, soit environ 116 546 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société « Meubles de la nouvelle époque » achète 1 200 panneaux MDF par an. Fournisseur 1 : coût unitaire d'achat 95 D, frais de passation 200 D par commande, possession 12 D par panneau et par an en stock moyen, quantité minimale par commande 180 panneaux. Fournisseur 2 : coût unitaire d'achat 100 D, frais de passation 121,875 D par commande, possession 13 D par panneau et par an en stock moyen, quantité minimale par commande 100 panneaux. Quel est le coût global annuel d'approvisionnement (achat, passation et possession) auprès du fournisseur 2, en D, en commandant la quantité optimale de Wilson ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "122 925"
+        },
+        {
+          "id": "b",
+          "text": "121 950"
+        },
+        {
+          "id": "c",
+          "text": "120 975"
+        },
+        {
+          "id": "d",
+          "text": "122 068"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "N* = 8 commandes de 150 panneaux. Achat = 1 200 × 100 = 120 000 D ; passation = 8 × 121,875 = 975 D ; possession = stock moyen (150 ÷ 2 = 75 panneaux) × 13 = 975 D. Coût global = 120 000 + 975 + 975 = 121 950 D ✓. Piège courant : prendre le lot entier comme stock moyen (150 × 13 = 1 950 D de possession, soit 122 925 D), oublier la possession (120 975 D), ou oublier le facteur 2 de Wilson (N ≈ 11,3 commandes, soit environ 122 068 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société « Meubles de la nouvelle époque » achète 1 200 panneaux MDF par an. Fournisseur 1 : coût unitaire d'achat 95 D, frais de passation 200 D par commande, possession 12 D par panneau et par an en stock moyen, quantité minimale par commande 180 panneaux. Fournisseur 2 : coût unitaire d'achat 100 D, frais de passation 121,875 D par commande, possession 13 D par panneau et par an en stock moyen, quantité minimale par commande 100 panneaux. Le gérant exige une livraison au plus tard 10 jours après la commande et un paiement à 30 jours fin de mois au minimum. Le fournisseur 1 livre en 7 jours et accorde 65 jours de crédit ; le fournisseur 2 livre en 8 jours et accorde 75 jours. Quel fournisseur retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fournisseur 2 : il accorde le crédit le plus long et respecte aussi le délai de livraison exigé"
+        },
+        {
+          "id": "b",
+          "text": "Le fournisseur 2 : sa quantité minimale par commande est plus faible, ce qui réduit le stock moyen"
+        },
+        {
+          "id": "c",
+          "text": "Aucun des deux : leurs délais de livraison dépassent l'exigence d'une livraison sous 10 jours"
+        },
+        {
+          "id": "d",
+          "text": "Le fournisseur 1 : il coûte moins cher par an et respecte le délai et le paiement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux fournisseurs respectent les exigences : livraison en 7 et 8 jours (≤ 10 jours) et paiement à 65 et 75 jours (au-delà de 30 jours fin de mois, soit 60 jours au plus). Le critère qui les départage est le coût global annuel, plus bas chez le fournisseur 1 que chez le fournisseur 2 : le fournisseur 1 est à retenir ✓. Piège courant : choisir sur le seul délai de paiement, qui n'est pas un coût d'approvisionnement ; croire que la quantité minimale la plus faible est un avantage, alors que les quantités optimales dépassent déjà les minimums ; conclure à tort qu'un délai de 7 ou 8 jours dépasse 10 jours.",
+      "difficulty": 3
+    }
+  ]
+}
