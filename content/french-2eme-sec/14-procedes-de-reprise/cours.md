@@ -134,7 +134,7 @@ Quels autres mots peuvent reprendre un élément déjà nommé ?
 | terme générique | Ce menuisier fabrique des armoires, des lits, des chaises... **Ces meubles** sont de vrais bijoux. | toute l'énumération |
 | périphrase      | Dans **le monde froid du métal**, la présence de ses camarades le réconforte.                      | l'usine             |
 
-Chaque ligne remplace un mot par un mot ou un groupe de mots **pleins** — et non par un pronom : c'est ce qui distingue la reprise lexicale de la reprise pronominale. Dans l'énoncé du facteur, « cette tenue » reprend « uniforme » : c'est un **synonyme**.
+Chaque ligne remplace un mot par un mot ou un groupe de mots **pleins** — et non par un pronom : c'est ce qui distingue la reprise lexicale de la reprise pronominale. Dans l'énoncé du facteur, « cette tenue » reprend « uniforme » par un nom, et non par un pronom : c'est une reprise lexicale, de sens voisin mais un peu plus général, puisqu'un uniforme est une tenue particulière.
 
 ::: exemple reconnaître et caractériser une reprise lexicale
 
@@ -152,7 +152,7 @@ Choisir un substitut qui ne désigne pas la même réalité : _Le boulanger pét
 :::
 
 ::: propriete
-Le manuel le souligne : « Les reprises lexicales permettent souvent au locuteur de porter un **jugement de valeur** sur telle ou telle caractéristique de la personne ou de la chose désignée. » Reprendre un employeur par _ce despote_, un travail par _cette corvée_ ou un écrivain par _cet écrivaillon_, c'est dire ce qu'on en pense. Cas-limite : une même réalité accepte des périphrases opposées — sous une plume admirative, un écrivain devient _un artisan de mots_ ; sous une plume méprisante, _un gratte-papier_. De même, un moraliste peut être reçu comme _un donneur de leçons_.
+Le manuel le souligne : « Les reprises lexicales permettent souvent au locuteur de porter un **jugement de valeur** sur telle ou telle caractéristique de la personne ou de la chose désignée. » Reprendre un employeur par _ce despote_, un travail par _cette corvée_ ou un écrivain par _cet écrivaillon_, c'est dire ce qu'on en pense. Cas-limite : une même réalité accepte des périphrases opposées — sous une plume admirative, un écrivain devient _un artisan de mots_ ; sous une plume méprisante, _un noircisseur de papier_. De même, un moraliste peut être reçu comme _un donneur de leçons_.
 :::
 
 ::: verifie

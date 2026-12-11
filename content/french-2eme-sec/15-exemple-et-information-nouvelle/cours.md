@@ -18,7 +18,7 @@ Rien de tout cela, conclut-il, n'égale la durée de la pierre : la marque de so
 
 ## 🧩 L'exemple et l'idée : avant ou après
 
-Le manuel confronte deux extraits. Dans l'un (D. Huisman et A. Vergez, _L'Action_), on lit d'abord ce que le maître ne fait plus lui-même — cultiver son jardin, cuire ses aliments, allumer son feu —, puis l'idée qu'en travaillant à sa place, l'esclave reconquiert sa liberté. Dans l'autre (Alain, _Propos sur le bonheur_), l'idée vient d'abord : des forçats accablés par des travaux inutiles, comme mettre en pièces une vieille barque pour un bois qui ne vaut presque rien, et ranimés par une tâche utile, comme déblayer la neige.
+Le manuel confronte deux extraits. Dans l'un (D. Huisman et A. Vergez, _L'Action_), on lit d'abord ce que le maître ne fait plus lui-même — cultiver son jardin, cuire ses aliments, allumer son feu —, puis l'idée qu'en travaillant à sa place, l'esclave reconquiert sa liberté. Dans l'autre (Alain, _Propos sur le bonheur_), l'idée vient d'abord : des forçats accablés par des travaux inutiles, comme démolir un vieux bateau pour un bois qui ne vaut presque rien, et ranimés par une tâche utile, comme déblayer la neige.
 
 Les deux auteurs donnent des exemples. Pourquoi ne les placent-ils pas au même endroit ?
 
@@ -29,7 +29,7 @@ Les deux auteurs donnent des exemples. Pourquoi ne les placent-ils pas au même 
 | Extrait           | Ordre              | Exemple                                         | Valeur           |
 | ----------------- | ------------------ | ----------------------------------------------- | ---------------- |
 | Huisman et Vergez | exemple, puis idée | les tâches que le maître ne sait plus accomplir | **argumentatif** |
-| Alain             | idée, puis exemple | la barque démolie ; la neige à déblayer         | **illustratif**  |
+| Alain             | idée, puis exemple | le vieux bateau démoli ; la neige à déblayer    | **illustratif**  |
 
 Lis la colonne « Ordre » avant la colonne « Valeur » : c'est la place de l'exemple qui décide de son rôle, pas son contenu.
 
@@ -116,7 +116,7 @@ Par exemple, ainsi, en particulier, notamment, dont, tel est le cas de signalent
 
 ## 🧭 De l'exemple à la thèse
 
-Le manuel donne une fable d'**Ésope**, « La cigale et les fourmis » : en hiver, une cigale affamée demande à manger aux fourmis ; elle avoue qu'elle a chanté tout l'été au lieu d'amasser des provisions, et les fourmis la renvoient en riant. Selon la consigne, « ce récit constitue un exemple illustrant une thèse implicite ».
+Le manuel donne une fable d'**Ésope**, « La cigale et les fourmis » : en hiver, une cigale affamée demande à manger aux fourmis ; elle avoue qu'elle a chanté tout l'été au lieu d'amasser des provisions, et les fourmis lui répondent par une moquerie avant d'éclater de rire. Selon la consigne, « ce récit constitue un exemple illustrant une thèse implicite ».
 
 Le récit ne dit jamais l'idée qu'il défend. Comment la retrouver, et comment l'y relier ?
 
@@ -196,7 +196,7 @@ Juger que A et B disent « la même chose » parce qu'elles ont les mêmes mots.
 :::
 
 ::: propriete
-L'information connue se place de préférence en tête de phrase, sous une forme qui la reprend sans la répéter ; l'information nouvelle se place dans le groupe verbal principal. Ce qui est glissé entre virgules (une relative, un participe) est présenté comme déjà acquis. Cas-limite : un adverbe peut **annoncer** l'information nouvelle avant qu'elle arrive. Selon le manuel, dans l'extrait de G. Friedmann, « l'adverbe "seulement" prépare l'idée nouvelle » : au bonheur déjà décrit s'ajoute une forme de sagesse et de sérénité.
+L'information connue se place de préférence en tête de phrase, sous une forme qui la reprend sans la répéter ; l'information nouvelle se place dans le groupe verbal principal. Ce qui est glissé entre virgules (une relative, un participe) est d'ordinaire présenté comme secondaire, censé être connu : c'est l'analyse que demande l'exercice 5 du manuel. Cas-limite : un adverbe peut **annoncer** l'information nouvelle avant qu'elle arrive. Selon le manuel, dans l'extrait de G. Friedmann, « l'adverbe "seulement" prépare l'idée nouvelle » : au bonheur déjà décrit s'ajoute une forme de sagesse et de sérénité.
 :::
 
 ::: verifie
@@ -228,7 +228,7 @@ Peut-on fondre les deux en une phrase simple, qui garde l'information connue de 
 | cultiver    | la culture       | le cultivateur                 |
 | administrer | l'administration | l'administrateur               |
 
-C'est le tableau que le manuel fait remplir pour d'autres verbes : la colonne du milieu fournit les noms de la nominalisation ; celle de droite nomme la personne, non l'action.
+C'est le tableau de l'exercice 1 du manuel (p. 226), qui part de neuf verbes : quatre sont faits ici, à toi de traiter bricoler, tourner, coopérer, versifier et élaborer. La colonne du milieu fournit les noms de la nominalisation ; celle de droite nomme la personne, non l'action.
 
 ::: exemple nominaliser l'information connue (manuel, exercice 2)
 
@@ -345,7 +345,7 @@ Prendre pour la thèse de l'auteur l'opinion qu'il présente pour la combattre. 
 :::
 
 ::: propriete
-« Comme si » présente une opinion comme sans fondement ; la question oratoire la réfute en laissant le lecteur donner lui-même la réponse évidente. Un plan de ce type réfute d'abord les thèses adverses, puis expose la thèse défendue. Cas-limite : dans « Ni ouvriers ni savants… seulement des hommes », **Bakounine** fait au contraire **alterner** les deux thèses, objection après objection, comme dans un faux dialogue. Le manuel demande quel autre plan on peut proposer : on peut, par exemple, regrouper d'abord tous les arguments de la thèse adverse, puis tous ceux de la thèse défendue. Le manuel rattache ce texte au plan dialectique, vu dans la séquence précédente.
+« Comme si » présente l'opinion adverse en la donnant pour irréelle ; les fausses questions, dit le manuel, la présentent « comme n'ayant aucun fondement » en laissant le lecteur donner lui-même la réponse évidente. Un plan de ce type réfute d'abord les thèses adverses, puis expose la thèse défendue. Cas-limite : dans « Ni ouvriers ni savants… seulement des hommes », **Bakounine** fait au contraire **alterner** les deux thèses, objection après objection, comme dans un faux dialogue. Le manuel demande quel autre plan on peut proposer : on peut, par exemple, regrouper d'abord tous les arguments de la thèse adverse, puis tous ceux de la thèse défendue. Le manuel rattache ce texte au plan dialectique, vu dans la séquence précédente.
 :::
 
 ::: verifie
