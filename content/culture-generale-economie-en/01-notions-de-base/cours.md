@@ -6,7 +6,7 @@ Welcome, apprentice strategist. Before you can conquer the markets, you must mas
 
 ## 🏰 What is economics?
 
-**Economics** is the science that studies how humans produce, trade, distribute, and consume **goods** (objects) and **services** (provided work) in the face of **scarce** resources. Scarcity is the starting point: our wants are unlimited, but time, money, and raw materials are limited. Every economic decision is therefore a **choice** — and every choice has a cost.
+**Economics** is the science that studies how humans produce, trade, distribute, and consume **goods** (objects) and **services** (provided work) in the face of **scarce** resources. Scarcity is the starting point: our wants are unlimited, but time, money, and raw materials are limited. Every economic decision is therefore a **choice** — and every choice has a cost: the **opportunity cost**, the value of the best option you give up (an evening spent studying is an outing given up).
 
 There are two main lenses:
 
@@ -30,6 +30,8 @@ A **market** is the place (real or virtual) where a good or a service is traded.
 
 The **equilibrium price** is the magic point where the quantity supplied equals the quantity demanded: neither shortage nor surplus. The price thus expresses the **scarcity** of a good.
 
+In the ideal model of **perfect competition**, sellers and buyers are very numerous, the goods are homogeneous (identical), everyone knows the prices, and anyone can enter the market: no single player can set the price.
+
 > ⚠️ Classic trap: believing that "a high price = a bad economy." A high price often signals strong demand or scarce supply — it is a signal, not a punishment.
 
 ## 🛡️ Money and inflation
@@ -38,6 +40,8 @@ The **equilibrium price** is the magic point where the quantity supplied equals 
 
 **Inflation** is the **general and lasting rise in prices**. Inflation of 5% means that, on average, what used to cost 100 now costs 105: your money loses **purchasing power**. A general and lasting fall in prices is called **deflation** — rarer, but fearsome.
 
+Inflation has two classic causes: **demand-pull inflation** (demand exceeds what firms can supply) and **cost-push inflation** (production costs such as raw materials or wages rise and firms pass them on to their prices). To fight inflation that is too high, a central bank **raises** its key interest rates: credit becomes more expensive, demand slows, and prices calm down.
+
 ## 🧮 Measuring wealth: GDP
 
 **Gross Domestic Product (GDP)** measures the value of all the goods and services produced in a country over one year. It is the "score" of the national economy.
@@ -45,7 +49,9 @@ The **equilibrium price** is the magic point where the quantity supplied equals 
 - **Nominal GDP**: calculated at current prices (includes inflation).
 - **Real GDP**: adjusted for inflation → reflects true production.
 
-**Economic growth** is the increase in real GDP from one year to the next.
+**Economic growth** is the increase in real GDP from one year to the next. When real GDP falls for two consecutive quarters, economists commonly speak of a **recession**.
+
+GDP does not measure everything: it counts only market or paid production, so **unpaid domestic work** (housework, caring for children at home) is left out.
 
 ## 🧪 The great guardians of the system
 

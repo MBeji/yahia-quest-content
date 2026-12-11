@@ -1,0 +1,78 @@
+{
+  "matiere": "culture-generale-politique-en",
+  "chapitre": "01-institutions-et-regimes",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une imprécision : « the president cannot be removed by Parliament » (régime présidentiel) ignore la destitution (impeachment) — voir constat ; le reste vérifié (Montesquieu 1748, art. 3 DDHC, 4 octobre 1958, quinquennat 2000, ordonnance 1944 / vote 1945, révision 2008, ONU 1945 / 51 / 193 / New York)",
+    "teste_donc_enseigne": "lacune : l'article 16 de la Déclaration de 1789 (04-defi#3) n'est pas enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🛡️ Parliamentary vs presidential",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours, le résumé et l'explication de 01-pratique#4 affirment que le président d'un régime présidentiel « cannot be removed by Parliament / by Congress ». Aux États-Unis, l'exemple même cité, le Congrès peut destituer le président (impeachment par la Chambre, condamnation par le Sénat, art. II sect. 4 de la Constitution). Ce que la science politique dit, c'est qu'il n'est pas politiquement responsable : le Parlement ne peut pas le renverser par un vote de défiance. P1 et non P0 : c'est le raccourci usuel des manuels, mais tel quel il est faux. (Le distracteur de 03-revision#3 « The president can never be removed by Parliament » reste faux pour un régime parlementaire, la question est saine.)",
+      "preuve": "Constitution des États-Unis, art. II, sect. 4 : « The President… shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery, or other high Crimes and Misdemeanors. » La destitution est pénale, pas politique : aucune motion de censure n'existe.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "they **cannot be removed** by Parliament.",
+          "apres": "Parliament **cannot bring them down** with a vote of no confidence (only impeachment, for serious offences, can remove them)."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "cannot be removed by Parliament (United States)",
+          "apres": "cannot be brought down by a vote of no confidence (United States)"
+        },
+        {
+          "champ": "explanation (exercices/01-pratique.json#4)",
+          "avant": "and cannot be removed by Congress.",
+          "apres": "and Congress cannot bring them down with a vote of no confidence."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "04-defi#3 teste l'article 16 de la Déclaration de 1789 (« toute société… n'a point de constitution ») ; le cours ne cite que l'article 3.",
+      "preuve": "Lecture intégrale de cours.md : aucune occurrence de « Article 16 » ni de « has no Constitution ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ Hero's tip: think \"**write / enforce / judge**\". If a single person does all three, it is dictatorship.",
+        "apres": "The 1789 Declaration made it a founding rule: its **Article 16** states that \"any society in which the guarantee of rights is not assured, nor the separation of powers determined, has no Constitution.\"\n\n> 🗡️ Hero's tip: think \"**write / enforce / judge**\". If a single person does all three, it is dictatorship."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé dit « emanates from the people » et l'explication « National (or popular) sovereignty » : souveraineté nationale (la nation, art. 3) et souveraineté populaire (le peuple, Rousseau) sont deux notions distinctes. La clé reste la seule option possible, mais la question confond les deux.",
+      "preuve": "Art. 3 DDHC : « Le principe de toute souveraineté réside essentiellement dans la Nation. »",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Which principle states that political authority emanates from the people and not from a king by divine right?",
+        "apres": "Which principle states that political authority emanates from the nation and not from a king by divine right?"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "L'énoncé donne la réponse : « quinquennat » signifie mandat de cinq ans.",
+      "preuve": "quinquennat < lat. quinque, « cinq ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "What is the current length of the French president's term of office (the quinquennat)?",
+        "apres": "What is the current length of the French president's term of office?"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes ; le cours présente le président américain comme irrévocable par le Congrès (oubli de l'impeachment) et n'enseigne pas l'article 16 testé au défi."
+}

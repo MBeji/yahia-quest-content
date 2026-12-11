@@ -1,0 +1,53 @@
+{
+  "matiere": "culture-generale-histoire-en",
+  "chapitre": "01-grandes-dates",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (476/Odoacre, 1492/Bahamas, 14 juillet et 26 août 1789, fête nationale 1880, armistice de Rethondes, 8 mai / 2 septembre 1945, traité du Bardo 1881, 20 mars 1956, Bourguiba président 1957, Apollo 11 le 21 juillet 1969 heure française vérifiés)",
+    "teste_donc_enseigne": "lacune : trois notions du défi non enseignées (Farhat Hached, première capitulation à Reims le 7 mai 1945, Michael Collins resté en orbite)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Trois réponses de 04-defi.json ne sont enseignées ni dans cours.md ni dans resume.md : Farhat Hached, fondateur de l'UGTT assassiné le 5 décembre 1952 (#2) ; la première signature de la capitulation allemande à Reims le 7 mai 1945 (#4) ; Michael Collins, resté en orbite pendant Apollo 11 (#5).",
+      "preuve": "Lecture intégrale de cours.md : aucune occurrence de Hached, UGTT, Reims, Collins.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- The **Second World War** (1939-1945) ended in Europe on **8 May 1945** (German surrender) and worldwide on **2 September 1945** (Japan's surrender).",
+          "apres": "- The **Second World War** (1939-1945) ended in Europe on **8 May 1945** (German surrender) and worldwide on **2 September 1945** (Japan's surrender). The German surrender was first signed at **Reims** on 7 May 1945, then signed again in Berlin at Stalin's request."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- Its principal architect was **Habib Bourguiba**, leader of the **Neo-Destour**, who would become the first president of the Tunisian Republic in **1957**.",
+          "apres": "- Its principal architect was **Habib Bourguiba**, leader of the **Neo-Destour**, who would become the first president of the Tunisian Republic in **1957**.\n- The trade unionist **Farhat Hached**, founder of the **UGTT** (1946), was assassinated on **5 December 1952** and became a martyr of the independence struggle."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- His sentence remains famous: \"_That's one small step for man, one giant leap for mankind._\"",
+          "apres": "- **Buzz Aldrin** joined him on the surface, while **Michael Collins** stayed in lunar orbit aboard the command module.\n- His sentence remains famous: \"_That's one small step for man, one giant leap for mankind._\""
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« celebrates its independence day on 20 March 1956 » : une fête se célèbre chaque 20 mars, pas « le 20 mars 1956 ». De plus la question double quiz.json#3 (même fait), comme pratique#1/#2/#4/#5 doublent quiz#1/#2/#4/#5.",
+      "preuve": "Lecture comparée quiz.json et 01-pratique.json.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Which country celebrates its independence day on 20 March 1956?",
+        "apres": "Which country celebrates its independence day every 20 March, in memory of 1956?"
+      }
+    }
+  ],
+  "verdict": "Clés, explications et cours exacts ; trois réponses du défi ne sont pas enseignées, et le quiz et la pratique se doublent."
+}

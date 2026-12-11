@@ -45,7 +45,7 @@ The founding event of modern France and a universal symbol of liberty.
 ## 🌐 The two world wars (1914-1945)
 
 - The **First World War** (1914-1918) ended with the **armistice of 11 November 1918**, signed at Rethondes.
-- The **Second World War** (1939-1945) ended in Europe on **8 May 1945** (German surrender) and worldwide on **2 September 1945** (Japan's surrender).
+- The **Second World War** (1939-1945) ended in Europe on **8 May 1945** (German surrender) and worldwide on **2 September 1945** (Japan's surrender). The German surrender was first signed at **Reims** on 7 May 1945, then signed again in Berlin at Stalin's request.
 - From its ruins was born the **United Nations (UN)** in **1945**, to safeguard peace.
 
 ## 🇹🇳 Tunisia's independence (1956)
@@ -54,11 +54,13 @@ A pivotal turning point in our national history.
 
 - On **20 March 1956**, France recognized Tunisia's **independence** and abrogated the **Treaty of Bardo** of 1881, which had established the protectorate.
 - Its principal architect was **Habib Bourguiba**, leader of the **Neo-Destour**, who would become the first president of the Tunisian Republic in **1957**.
+- The trade unionist **Farhat Hached**, founder of the **UGTT** (1946), was assassinated on **5 December 1952** and became a martyr of the independence struggle.
 - The **20th of March** is today Tunisia's **national holiday**.
 
 ## 🚀 Humanity conquers space (1969)
 
 - On **21 July 1969** (French time), **Neil Armstrong** became the first person to walk on the **Moon**, during the **Apollo 11** mission.
+- **Buzz Aldrin** joined him on the surface, while **Michael Collins** stayed in lunar orbit aboard the command module.
 - His sentence remains famous: "_That's one small step for man, one giant leap for mankind._"
 - The feat, watched by around **600 million** television viewers, marked the high point of the **space race** between the United States and the USSR.
 
