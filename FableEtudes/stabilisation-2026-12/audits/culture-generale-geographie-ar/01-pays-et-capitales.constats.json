@@ -1,0 +1,66 @@
+{
+ "matiere": "culture-generale-geographie-ar",
+ "chapitre": "01-pays-et-capitales",
+ "questions_auditees": 29,
+ "desaccords": 1,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok (records, superficies, dates de capitales vérifiés)",
+  "teste_donc_enseigne": "lacunes : capitales de France, Japon, Espagne, Suisse, Afrique du Sud, Kazakhstan, continent de l'Égypte, mer Caspienne, Lesotho, détroit de Gibraltar non enseignés (constat P1 ; les quatre premières relèvent de la culture commune, les six dernières sont des items défi)",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "sans fiche (gradeSlug null)"
+ },
+ "constats": [
+  {
+   "lieu": "quiz.json#5",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "« Combien de continents compte traditionnellement la Terre ? » admet plusieurs réponses selon la tradition : 7 (modèle anglo-saxon), 6 (Amériques réunies, ou modèle français avec Antarctique), 5 (modèle olympique / continents peuplés, courant dans l'enseignement francophone et arabe). « تقليديًّا » ne tranche pas ; l'explication écarte 6 mais ignore 5. Le cours enseigne 7, donc l'item est répondable depuis le cours, mais la question isolée n'a pas de réponse unique.",
+   "preuve": "Re-résolution 1 : sans convention précisée, 5, 6 et 7 sont chacun « traditionnels » dans une aire culturelle. Re-résolution 2 : les anneaux olympiques (5 continents), le modèle latino-américain (6), le modèle anglophone (7) coexistent ; aucune autorité unique.",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "كم عدد القارات التي تتألف منها الأرض تقليديًّا؟",
+     "apres": "إذا فصلنا بين الأمريكتين وعددنا أنتاركتيكا قارةً، كم عدد القارات التي تتألف منها الأرض؟"
+    },
+    {
+     "champ": "explanation",
+     "avant": "ويأتي الرقم ست من بعض التصنيفات التي تدمج الأمريكتين، لكن العدّ المرجعي هو سبع.",
+     "apres": "أمّا ست فتأتي من تصنيفات تدمج الأمريكتين، وخمس من التقسيم الأولمبي الذي لا يعدّ إلّا القارات المأهولة: لذلك حدّد السؤال طريقة العدّ."
+    }
+   ]
+  },
+  {
+   "lieu": "cours.md § 🏛️ العواصم… وأفخاخها",
+   "gravite": "P1",
+   "categorie": "non-enseigne",
+   "constat": "Dix faits testés ne figurent pas au cours : capitales de France (pratique#1), Japon (pratique#4), Espagne (revision#3), Suisse (defi#1), Afrique du Sud (defi#2), Kazakhstan (defi#3) ; continent de l'Égypte (pratique#2) ; mer Caspienne (defi#4) ; Lesotho (defi#5) ; Gibraltar (defi#6).",
+   "preuve": "Recherche dans cours.md : aucune occurrence de باريس، طوكيو، مدريد، برن، بريتوريا، أستانا، مصر، قزوين، ليسوتو، طارق.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "- **الولايات المتحدة** ← **واشنطن العاصمة (D.C.)**، لا نيويورك.",
+     "apres": "- **الولايات المتحدة** ← **واشنطن العاصمة (D.C.)**، لا نيويورك.\n- **سويسرا** ← **برن** («المدينة الفيدرالية»)، لا زيورخ ولا جنيف.\n- **جنوب إفريقيا** ← ثلاث عواصم: **بريتوريا** (التنفيذية)، وكيب تاون (التشريعية)، وبلومفونتين (القضائية)؛ لا جوهانسبرغ.\n- **كازاخستان** ← **أستانا** منذ 1997، لا ألماتي.\n- وفي المقابل، كثير من العواصم هي أيضًا أكبر المدن: **باريس** (فرنسا)، **طوكيو** (اليابان)، **مدريد** (إسبانيا)."
+    },
+    {
+     "champ": "cours.md",
+     "avant": "- أكبر صحراء حارة: **الصحراء الكبرى**، في شمال إفريقيا.",
+     "apres": "- أكبر صحراء حارة: **الصحراء الكبرى**، في شمال إفريقيا.\n- أكبر بحيرة: **بحر قزوين**، رغم اسمه؛ وأكبر بحيرة مياه عذبة هي سوبيريور، والأعمق بايكال.\n- بلد محاط بالكامل ببلد آخر: **ليسوتو**، داخل جنوب إفريقيا.\n- **مضيق جبل طارق** يفصل أوروبا عن إفريقيا ويصل الأطلسي بالمتوسط.\n- **مصر** بلد إفريقي، وإن كانت سيناء تقع في آسيا."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/04-defi.json#4",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Accord fautif : « ما هي أكبر مسطّح مائي داخلي » — مسطّح est masculin, le pronom doit être « هو ».",
+   "preuve": "مسطّحٌ اسم مذكّر ؛ ضمير الفصل يطابقه : ما هو.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "ما هي أكبر مسطّح مائي داخلي (أكبر بحيرة) في العالم؟",
+    "apres": "ما هو أكبر مسطّح مائي داخلي (أكبر بحيرة) في العالم؟"
+   }
+  }
+ ],
+ "verdict": "28 clés justes, une question ambiguë (nombre de continents) ; aucun P0, des lacunes de cours sur dix faits testés."
+}
