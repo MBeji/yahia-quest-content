@@ -1,0 +1,104 @@
+{
+ "matiere": "anglais-a1",
+ "chapitre": "03-articles-and-plurals",
+ "questions_auditees": 35,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok — a/an by sound (university, one-euro, hour, honest, MP), a → the on second mention, zero article for general plurals/uncountables, -es/-ies/-ves and irregular tables all re-checked",
+  "teste_donc_enseigne": "one gap: 'the + musical instrument' (04-defi #6) is never taught",
+  "clarte_pour_l_age": "ok for A1",
+  "fidelite_fiche": "sans fiche (gradeSlug null)"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/04-defi.json#6",
+   "gravite": "P1",
+   "categorie": "non-enseigne",
+   "constat": "The keyed error 'He plays a guitar every day' rests on the rule 'play the + instrument', which cours.md never teaches. The rule is also not absolute ('plays guitar' with zero article is standard, especially in American English), so the item is unfair for a learner who only read the course.",
+   "preuve": "cours.md sections cover a/an by sound, the vs a vs nothing, zero article, regular and irregular plurals — no mention of instruments. The other three sentences are correct, so the item hinges entirely on the untaught rule.",
+   "correction": [
+    {
+     "champ": "options.b.text",
+     "avant": "He plays a guitar every day.",
+     "apres": "I saw a elephant at the zoo."
+    },
+    {
+     "champ": "explanation",
+     "avant": "The error is \"He plays a guitar every day\": with musical instruments English uses the, so it should be he plays the guitar. The others are right — an honest (silent h → vowel sound), the sun (unique thing), and a general plural with zero article (Buses…, plus bus → buses).",
+     "apres": "The error is \"I saw a elephant at the zoo\": elephant begins with the vowel sound /e/, so it takes an — I saw an elephant. The others are right — an honest (silent h → vowel sound), the sun (unique thing), and a general plural with zero article (Buses…, plus bus → buses)."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/01-pratique.json#5",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Two defensible answers: 'The Earth goes around the sun' and 'Earth goes around the sun' (zero article, Earth as the planet's name) are both standard English — the zero-article form is the usual style in science writing. The '(no article)' distractor is therefore also correct.",
+   "preuve": "Earth, like Mars or Venus, can be used as a proper name without an article ('Earth orbits the Sun'); 'the Earth' is equally correct. 'Moon' in the sense of our moon, by contrast, needs 'the'.",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "Complete with the correct article: \"___ Earth goes around the sun.\"",
+     "apres": "Complete with the correct article: \"___ moon goes around the Earth.\""
+    },
+    {
+     "champ": "explanation",
+     "avant": "There is only one Earth, so we use the for this unique thing: The Earth goes around the sun. We use a/an for one of many, but here there is just one Earth.",
+     "apres": "There is only one moon in our sky, so we use the for this unique thing: The moon goes around the Earth. We use a/an for one of many, but here there is just one moon."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/05-drill.json#1",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "'Please bring the umbrella — it is raining.' is fully natural (the family umbrella by the door), so the distractor 'the' is defensible; the explanation itself concedes that 'the' works if a known umbrella is meant, and nothing in the stem excludes it.",
+   "preuve": "A request to bring an object at home usually refers to a known object: 'Please bring the umbrella' is idiomatic. The stem gives no first-mention or 'one of many' cue.",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "Choose the correct article: \"Please bring ___ umbrella — it is raining.\"",
+     "apres": "Choose the correct article: \"I want to buy ___ umbrella — mine is broken.\""
+    },
+    {
+     "champ": "explanation",
+     "avant": "Umbrella starts with the vowel sound /ʌ/, so it takes an: an umbrella. The article a is used before consonant sounds, and the would only work if a specific, already-known umbrella were meant. First mention of an unspecified object gets a or an depending on the sound.",
+     "apres": "Umbrella starts with the vowel sound /ʌ/, so it takes an: an umbrella. The article a is used before consonant sounds, and the would mean a specific, already-known umbrella — but here it is any new umbrella, one of many. First mention of an unspecified object gets a or an depending on the sound."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/03-boss.json#3",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "De facto duplicate of 02-revision.json#5: both 'Find the INCORRECT plural' items have the same key 'mans'.",
+   "preuve": "02-revision #5 key 'mans' (man → men); 03-boss #3 key 'mans' (man → men).",
+   "correction": [
+    {
+     "champ": "options.d.text",
+     "avant": "mans",
+     "apres": "womans"
+    },
+    {
+     "champ": "explanation",
+     "avant": "The wrong one is mans: man is irregular and its plural is men, never mans. The others are correct irregulars — mouse → mice, foot → feet, and person → people.",
+     "apres": "The wrong one is womans: woman is irregular and its plural is women, never womans. The others are correct irregulars — mouse → mice, foot → feet, and person → people."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/04-defi.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Explanation names the distractors by fragments ('\"woman\" leaves woman singular…', '\"womans\" and \"womens\" add -s…'), which is hard to map to the options.",
+   "preuve": "Options are full sentences; the explanation quotes single words from them.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "Both nouns are irregular: woman → women and child → children, each with no extra -s. \"woman\" leaves woman singular and misuses \"childs\"; \"womans\" and \"womens\" add -s to forms that are already plural or keep child singular after a number.",
+    "apres": "Both nouns are irregular: woman → women and child → children, each with no extra -s. \"two woman and three childs\" keeps woman singular and adds -s to child; \"two womans and three childrens\" adds -s to both; \"two womens and three child\" adds -s to an already-plural form and keeps child singular after a number."
+   }
+  }
+ ],
+ "verdict": "Keys all correct (35/35 blind agreement) and the course is accurate; fix one untaught rule (instruments) and two items where 'the'/zero article is also defensible."
+}
