@@ -1,0 +1,112 @@
+{
+  "matiere": "eveil-scientifique-3eme",
+  "chapitre": "07-zaman",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions périodique / non périodique, unités (60 s, 60 min, 24 h), quatre horloges, pendule (période liée à la longueur, non à la masse) justes au niveau visé.",
+    "teste_donc_enseigne": "ok — tout ce que testent quiz et exercices est enseigné.",
+    "clarte_pour_l_age": "ok — tableaux et figures ; une tournure maladroite (« مِنْ 12 إِلَى 11 », P2).",
+    "fidelite_fiche": "ok — conforme au محور 6 de 3eme-base/eveil.md (الحدث الدوري / غير الدوري، النواس، الساعات الرمليّة والمائيّة وذات العقارب والرقميّة)."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« عَلَى مَاذَا تَتَعَلَّقُ … » et options « عَلَى طُولِ الْخَيْطِ »… : le verbe « تَعَلَّقَ » au sens de « dépendre de » se construit avec « بِـ » (« يَتَوَقَّفُ عَلَى » prend « على ») ; le cours lui-même écrit « تَتَعَلَّقُ بِطُولِ الْخَيْطِ ».",
+      "preuve": "تعلّق الشيءُ بالشيء = ارتبط به ; « تعلّق على » est un croisement avec « توقّف على ». Cours § 🪀 : « مُدَّةُ نَوْسَةِ النَّوَّاسِ تَتَعَلَّقُ بِطُولِ الْخَيْطِ ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "عَلَى مَاذَا تَتَعَلَّقُ مُدَّةُ نَوْسَةِ النَّوَّاسِ؟",
+          "apres": "بِمَاذَا تَتَعَلَّقُ مُدَّةُ نَوْسَةِ النَّوَّاسِ؟"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "عَلَى طُولِ الْخَيْطِ",
+          "apres": "بِطُولِ الْخَيْطِ"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "عَلَى كُتْلَةِ الثِّقْلِ الْمُعَلَّقِ",
+          "apres": "بِكُتْلَةِ الثِّقْلِ الْمُعَلَّقِ"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "عَلَى لَوْنِ الْخَيْطِ",
+          "apres": "بِلَوْنِ الْخَيْطِ"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "عَلَى حَجْمِ الْحَدِيقَةِ",
+          "apres": "بِحَجْمِ الْحَدِيقَةِ"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« لَهَا عَقَارِبٌ » : « عَقَارِبُ » (صيغة منتهى الجموع) est ممنوع من الصرف ; le tanwīn posé est une ḥaraka fausse (le cours écrit bien « عَقَارِبُ »).",
+      "preuve": "Pluriel sur le schème مَفَاعِل → pas de tanwīn : « لَيْسَتْ لَهَا عَقَارِبُ » (cours.md, tableau des outils).",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "السَّاعَةُ الرَّقْمِيَّةُ لَهَا عَقَارِبٌ تَدُورُ",
+        "apres": "السَّاعَةُ الرَّقْمِيَّةُ لَهَا عَقَارِبُ تَدُورُ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "La fiche de révision ajoute un exemple absent du cours : « الِاحْتِفَالُ بِالْمَوْلِدِ كُلَّ سَنَةٍ » (juste — fête annuelle donc périodique — mais le cours ne le cite pas ; règle résumé ↔ cours).",
+      "preuve": "grep « المولد » dans cours.md : aucune occurrence.",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "- **أَمْثِلَةٌ دَوْرِيَّةٌ:** شُرُوقُ الشَّمْسِ وَغُرُوبُهَا، أَيَّامُ الْأُسْبُوعِ، نَبَضَاتُ الْقَلْبِ، الِاحْتِفَالُ بِالْمَوْلِدِ كُلَّ سَنَةٍ.",
+        "apres": "- **أَمْثِلَةٌ دَوْرِيَّةٌ:** شُرُوقُ الشَّمْسِ وَغُرُوبُهَا، أَيَّامُ الْأُسْبُوعِ، نَبَضَاتُ الْقَلْبِ، الْفُصُولُ الْأَرْبَعَةُ."
+      }
+    },
+    {
+      "lieu": "cours.md § 🕰️ السَّاعَةُ ذَاتُ الْعَقَارِبِ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« الْأَرْقَامُ مِنْ 12 إِلَى 11 » déroute un enfant de 8 ans (on attend « de 1 à 12 »). Par ailleurs la figure du cours dessine l'aiguille rouge plus longue que la bleue, alors que 01-pratique#6 fait de la rouge l'aiguille courte des heures : codes couleurs inversés d'une figure à l'autre.",
+      "preuve": "Figure cours : rouge (75,75)→(75,40) = 35 ; bleue (75,75)→(105,75) = 30. Figure 01-pratique#6 : rouge 29, bleue 35.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "فَوْقَ وَجْهٍ عَلَيْهِ الْأَرْقَامُ مِنْ 12 إِلَى 11",
+        "apres": "فَوْقَ وَجْهٍ عَلَيْهِ الْأَرْقَامُ مِنْ 1 إِلَى 12"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Dans la figure, le tas de sable de la chambre basse s'arrête à y=110 alors que le fond du verre est à y=134 : le sable flotte au milieu de l'ampoule. La lecture « en bas » reste possible.",
+      "preuve": "path sable « M40 110 Q40 86 65 78 Q90 86 90 110 z » ; fond du sablier « L98 134 ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<path d=\"M40 110 Q40 86 65 78 Q90 86 90 110 z\"",
+        "apres": "<path d=\"M33 134 L33 112 Q40 88 65 80 Q90 88 97 112 L97 134 z\""
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est la seule option qui porte sa justification (« لَا تَتَغَيَّرُ؛ الْمُدَّةُ تَتَعَلَّقُ بِالطُّولِ لَا بِالْكُتْلَةِ ») ; même motif en 04-defi#1, #4, 05-entrainement#3 (« … بِانْتِظَامٍ »), distracteurs souvent absurdes (« يَذُوبُ فِي الْمَاءِ », « الْيُمْنَى إِلَى الْأَمَامِ »).",
+      "preuve": "Comparaison des longueurs d'options item par item.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "لَا تَتَغَيَّرُ؛ الْمُدَّةُ تَتَعَلَّقُ بِالطُّولِ لَا بِالْكُتْلَةِ",
+        "apres": "لَا تَتَغَيَّرُ"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste (35/35 clés confirmées, cours exact) ; deux fautes de langue P1 dans des énoncés/options (« تتعلّق على », « عَقَارِبٌ ») et quelques remarques P2."
+}
