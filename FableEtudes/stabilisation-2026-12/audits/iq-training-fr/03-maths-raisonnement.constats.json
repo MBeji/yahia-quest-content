@@ -1,0 +1,128 @@
+{
+  "matiere": "iq-training-fr",
+  "chapitre": "03-maths-raisonnement",
+  "questions_auditees": 36,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — cours de deux lignes, sans leçon par conception ; rien de faux",
+    "teste_donc_enseigne": "sans objet par conception (entraînement QI sans théorie). Moyenne, pourcentage, équation et multiples ne sont expliqués que dans les corrections. Pas de section à ajouter (règle du chantier)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que, pour 1, 2, 4, « seule la règle « ×2 » convient : l'addition est exclue car l'écart change ». C'est faux : la règle « l'écart grandit de 1 » (+1, +2, puis +3) reproduit aussi 1, 2, 4 et donne 7. Le chapitre l'enseigne lui-même (« écart des écarts », 02-defi#6 et 04-elite#1). La clé 8 reste la seule option possible, parce que 7 n'est pas proposé.",
+      "preuve": "1+1 = 2, 2+2 = 4, 4+3 = 7 : la règle des écarts croissants marche sur les trois termes donnés. 1×2 = 2, 2×2 = 4, 4×2 = 8 : la règle ×2 marche aussi. Options 5, 6, 8, 16 : seule 8 suit une règle cohérente, d'où une clé juste mais une justification fausse.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Avec trois termes donnés (1, 2, 4), seule la règle « ×2 » convient : l'addition est exclue car l'écart change (de 1 à 2, puis de 2 à 4).",
+        "apres": "Parmi les réponses proposées, seule la règle « ×2 » aboutit : un écart qui grandit de 1 (+1, +2, +3) mènerait à 7, qui ne fait pas partie des choix."
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic de distracteur faux : « 10 additionne les extrêmes de la base (2 + 3 + 5 = 10) ». Les extrêmes de la base sont 2 et 5 (somme 7) ; 10 vient de la somme de TOUTE la base.",
+      "preuve": "Base : 2, 3, 5. Extrêmes : 2 + 5 = 7 ≠ 10 ; toute la base : 2 + 3 + 5 = 10.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "10 additionne les extrêmes de la base (2 + 3 + 5 = 10)",
+        "apres": "10 additionne toute la base (2 + 3 + 5 = 10)"
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/04-elite.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic de distracteur faux : « Piège (4) : on a additionné seulement 3 + 7 + 1 » donne 11, pas 4. On obtient 4 en retirant de 15 la ligne ET le 1 du dessus (15 − 3 − 7 − 1). Autre point dans la même explication : « la colonne 1 + ? + 9 » se lit « colonne 1 » alors qu'il s'agit de la colonne du milieu (1, ?, 9).",
+      "preuve": "python : 3+7+1 = 11 ; 15−3−7−1 = 4 ; clé 15−3−7 = 5 (vérifiée aussi sur 1+5+9 et 8+5+2).",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "Piège (4) : on a additionné seulement 3 + 7 + 1 sans fixer la bonne somme cible.",
+          "apres": "Piège (4) : on a retiré de 15 la ligne et le 1 du dessus (15 − 3 − 7 − 1 = 4), en mélangeant ligne et colonne."
+        },
+        {
+          "champ": "explanation",
+          "avant": "la colonne 1 + ? + 9 = 15 donne aussi 5",
+          "apres": "la colonne du milieu, 1 + ? + 9 = 15, donne aussi 5"
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/04-elite.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic de distracteur incohérent : « Piège (20) : on a vu « +7 » (3+7=10) et appliqué +13, ou additionné au hasard ». Qui retient « +7 » obtient 7 + 7 = 14, pas 20 ; « +13 » ne découle de rien, et « au hasard » n'est pas un diagnostic. 20 s'explique par ×3 − 1 au lieu de ×3 + 1.",
+      "preuve": "7+7 = 14 ≠ 20 ; 7×3−1 = 20 ; la règle ×3−1 donnerait 3 → 8 ≠ 10. Clé : 3×3+1 = 10, 5×3+1 = 16, 7×3+1 = 22.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Piège (20) : on a vu « +7 » (3+7=10) et appliqué +13, ou additionné au hasard ; cette règle ne marche pas sur 5 → 16.",
+        "apres": "Piège (20) : on a multiplié par 3 puis retiré 1 au lieu d'ajouter 1 (7×3 − 1 = 20) ; cette règle donnerait 8 pour 3, pas 10."
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/02-defi.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "« L'option 44 saute à un écart de +14 (deux crans de trop) » : les écarts montent de 2 en 2 (4, 6, 8, 10, 12, 14), donc +14 n'est qu'UN cran au-delà de +12. Le diagnostic est faux si le cran est l'unité de la suite des écarts, juste seulement si on compte en unités (+2). Doute, d'où P1 plutôt que P0.",
+      "preuve": "Écarts : 4, 6, 8, 10 → 12 (clé : 30+12 = 42) → 14 (30+14 = 44). 14 est l'écart qui suit 12.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "L'option 44 saute à un écart de +14 (deux crans de trop).",
+        "apres": "L'option 44 saute à un écart de +14 (un cran de trop)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Piège (10) : on a additionné 4 + 6 puis ajusté » : 4 + 6 = 10 directement, sans ajustement.",
+      "preuve": "4+6 = 10.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Piège (10) : on a additionné 4 + 6 puis ajusté, en confondant somme et produit.",
+        "apres": "Piège (10) : on a additionné 4 + 6, en confondant somme et produit."
+      }
+    },
+    {
+      "lieu": "exercices/02-defi.json#4, exercices/02-defi.json#5, exercices/04-elite.json#1, quiz.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons de fait. 02-defi#4 (2 mesures → 6 galettes, 5 mesures → 15 ; options 9, 12, 30, 15) reprend exactement les nombres et les options de 01-pratique#5 (2 billes → 6, 5 billes → 15). 04-elite#1 et 02-defi#6 posent la même suite 2, 6, 12, 20, 30 → 42, déjà présente aussi en 02-logique 04-elite#6. 02-defi#5 et 04-elite#3 utilisent le même carré magique 8 1 6 / 3 5 7 / 4 9 2. quiz#2 (3 → 6, 5 → 10) reprend la règle et le résultat de 01-pratique#2.",
+      "preuve": "Comparaison des énoncés et des options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(à réécrire par l'auteur, un item de chaque paire)",
+        "apres": "(p. ex. 04-elite#1 : 1, 3, 7, 15, 31, ? → 63)"
+      }
+    },
+    {
+      "lieu": "exercices/06-choix-multiples.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« Quelles suites suivantes avancent » : tournure peu naturelle.",
+      "preuve": "Lecture.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quelles suites suivantes avancent",
+        "apres": "Parmi ces suites, lesquelles avancent"
+      }
+    }
+  ],
+  "verdict": "Toutes les clés sont justes (36/36 en accord, calculs vérifiés au script). En revanche, quatre explications sont fausses : une unicité de règle affirmée à tort et trois diagnostics de distracteur faux. S'y ajoutent un diagnostic douteux et plusieurs doublons de fait."
+}
