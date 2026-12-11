@@ -1,0 +1,127 @@
+{
+ "matiere": "anglais-c2",
+ "chapitre": "04-nuance-confusables",
+ "questions_auditees": 35,
+ "desaccords": 1,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "P0 : « a powerful argument » barré comme fautif ; reste exact (paires, connotations, effect verbe)",
+  "teste_donc_enseigne": "ok (toutes les paires, connotation, collocations testées figurent au cours)",
+  "clarte_pour_l_age": "ok (C2) ; phrase de clôture agrammaticale",
+  "fidelite_fiche": "sans fiche (thème hors programme scolaire)"
+ },
+ "constats": [
+  {
+   "lieu": "cours.md § 🔮 Collocation: the right word's right neighbour",
+   "gravite": "P0",
+   "categorie": "cours-faux",
+   "constat": "Le tableau barre « a powerful argument » comme collocation fautive (« less idiomatic ») : c'est une collocation standard, au même titre que « a strong argument ».",
+   "preuve": "Oxford Collocations Dictionary (source citée du chapitre), entrée argument : adjectifs « compelling, convincing, persuasive, powerful, strong… ». « a powerful argument » est courant dans tous les registres ; le barrer enseigne une erreur.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "| _a strong argument_  | ~~_a powerful argument_~~ (less idiomatic) |",
+    "apres": "| _a strong argument_  | ~~_a thick argument_~~                     |"
+   }
+  },
+  {
+   "lieu": "cours.md § 🔮 Collocation: the right word's right neighbour",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "La colonne s'intitule « Wrong (but grammatically fine) » alors que « arrive a conclusion » est agrammatical (arrive exige at).",
+   "preuve": "*arrive a conclusion — arrive est intransitif.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "| _reach a conclusion_ | ~~_arrive a conclusion_~~                  |",
+    "apres": "| _reach a conclusion_ | ~~_get a conclusion_~~                     |"
+   }
+  },
+  {
+   "lieu": "cours.md § 🌍 Effect as a verb?",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Phrase de clôture agrammaticale : « separate you from the near-native from the truly native-sounding writer ».",
+   "preuve": "Double « from » : la phrase ne se construit pas.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "separate you from the near-native from the truly native-sounding writer.",
+    "apres": "separate the near-native writer from the truly native-sounding one."
+   }
+  },
+  {
+   "lieu": "exercices/05-drill.json#2",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Aucune option ne convient idiomatiquement : « continual volunteers » n'est pas de l'anglais naturel (continual qualifie un processus/événement, pas des personnes), et « now and again » (de temps en temps) ne correspond pas à continual (« repeated frequently », selon le cours). Accord « volunteers… just someone » bancal.",
+   "preuve": "Cours : continual = repeated frequently but with breaks ; « now and again » = occasionally. La phrase réclame « occasional », absent des options.",
+   "correction": [
+    {
+     "champ": "prompt",
+     "avant": "Complete: \"We need ___ volunteers for this project — not a constant stream, just someone willing to help now and again.\"",
+     "apres": "Complete: \"We've had ___ offers of help for this project — not a constant stream, but new offers arriving again and again, with gaps in between.\""
+    },
+    {
+     "champ": "explanation",
+     "avant": "\"Continual\" means recurring at intervals with breaks — fitting the context of helping \"now and again\". \"Continuous\" means without any interruption at all, which contradicts \"not a constant stream\". Historic means significant or landmark; principal means main — neither relates to frequency of volunteering.",
+     "apres": "\"Continual\" means repeated frequently but with breaks — offers arriving again and again, with gaps in between. \"Continuous\" means without any interruption at all, which contradicts \"not a constant stream\". Historic means significant or landmark; principal means main — neither relates to how often the offers come."
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/05-drill.json#6",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "Clé juste (did → made a mistake), mais l'explication affirme que « historic » ne collocate pas avec mistake et propose « historical » : faux. « a historic mistake » (erreur d'une portée historique) est usuel ; « a historical mistake » signifie autre chose (une erreur du passé / sur l'histoire).",
+   "preuve": "Usage courant (« a historic mistake/error » chez les commentateurs politiques) conforme à la définition du cours : historic = significant, landmark. La seule faute de la phrase c est « did ».",
+   "correction": {
+    "champ": "explanation",
+    "avant": "\"Did a historic mistake\" contains two errors: the correct collocation is make a mistake (not do), and the correct adjective is historical (relating to the past) or simply a serious mistake. \"Historic\" means landmark or significant and does not collocate naturally with mistake. Raise awareness, reach a decision, and commit a foul are all standard collocations.",
+    "apres": "\"Did a historic mistake\" is the error: the fixed collocation is make a mistake, not do a mistake — \"They made a historic mistake\". (\"Historic\" is fine here: a mistake of landmark importance.) Raise awareness, reach a decision, and commit a foul are all standard collocations."
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'explication qualifie « is made up of » d'« informal » : c'est un tour neutre, simplement moins formel que comprises.",
+   "preuve": "Dictionnaires (Oxford, Cambridge) : made up of sans marque de registre.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "\"Is made up of\" is informal.",
+    "apres": "\"Is made up of\" is correct but neutral rather than formal."
+   }
+  },
+  {
+   "lieu": "quiz.json#2",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Le texte cité est à la 1re personne (« I could tell ») mais la phrase à compléter dit « he ___ it ».",
+   "preuve": "Incohérence de référent narrateur/he.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Who IMPLIES and who INFERS?\n\"She never said the meeting was cancelled, but I could tell from her tone.\"\nShe ___ it; he ___ it from her tone.",
+    "apres": "Who IMPLIES and who INFERS?\n\"She never said the meeting was cancelled, but he could tell from her tone.\"\nShe ___ it; he ___ it from her tone."
+   }
+  },
+  {
+   "lieu": "quiz.json#4",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« it keeps stopping and starting » : « it » n'a pas d'antécédent (interruptions est pluriel).",
+   "preuve": "Lecture de l'énoncé.",
+   "correction": {
+    "champ": "prompt",
+    "avant": "Complete: \"She has ___ interruptions from her neighbour all week — it keeps stopping and starting.\"",
+    "apres": "Complete: \"She has ___ interruptions from her neighbour all week — the noise keeps stopping and starting.\""
+   }
+  },
+  {
+   "lieu": "cours.md § ⚡ The essential confusable pairs ; 01-pratique#2 (explication)",
+   "gravite": "P3",
+   "categorie": "forme",
+   "constat": "Markdown cassé dans le tableau (« **\\*Fewer** mistakes; **less** time.\\* », idem Continual) ; renvois d'options mal substitués dans quelques explications (« \"class this year\" uses \"less students\" »).",
+   "preuve": "rendu",
+   "correction": null
+  }
+ ],
+ "verdict": "Clés justes sauf 05-drill#2 (aucune option idiomatique) ; une fausse collocation à retirer du cours et une explication fausse sur « historic mistake »."
+}
