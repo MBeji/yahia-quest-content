@@ -7,147 +7,108 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "لإيجاد نظير مثلّثٍ بالنسبة إلى مستقيم، نوجد:",
-      "options": [
-        {
-          "id": "a",
-          "text": "منتصفَ كلِّ ضلع"
-        },
-        {
-          "id": "b",
-          "text": "مركزَ المثلّث"
-        },
-        {
-          "id": "c",
-          "text": "نظيرَ كلِّ رأسٍ من رؤوسه ثمّ نصل بينها بالترتيب نفسه"
-        },
-        {
-          "id": "d",
-          "text": "نظيرَ رأسٍ واحدٍ فقط ونكتفي به"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "نظيرُ شكلٍ هو الشكلُ المكوّنُ من نظائر رؤوسه: نوجد نظيرَ كلِّ رأسٍ ثمّ نصلها بالترتيب نفسه فنحصل على نظير المثلّث المطابق له.",
+      "type": "numeric",
+      "prompt": "رسم مهندس نصف شكل شمال المحور (م). نتمّ الشكل ليكون (م) محور تناظره. ضلع كلّ مربّع من الشبكة 1 صم. كم محيط الشكل الكامل بالصم؟ <svg viewBox=\"0 0 268 242\"><path d=\"M30 30 V212 M56 30 V212 M82 30 V212 M108 30 V212 M134 30 V212 M160 30 V212 M186 30 V212 M212 30 V212 M238 30 V212 M30 30 H238 M30 56 H238 M30 82 H238 M30 108 H238 M30 134 H238 M30 160 H238 M30 186 H238 M30 212 H238\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><path d=\"M134 56 L82 56 L82 108 L56 108 L56 186 L134 186 Z\" fill=\"#0f6e56\" opacity=\"0.14\"/><path d=\"M134 56 L82 56 L82 108 L56 108 L56 186 L134 186 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M134 22 V220\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7 4\"/><text x=\"134\" y=\"10.5\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">(م)</text></svg>",
+      "answerKey": {
+        "value": 22
+      },
+      "explanation": "أضلاع النصف المرسوم التي لا تقع على (م): 2 + 2 + 1 + 3 + 3 = 11 صم. صورته لها الأطوال نفسها، والقطعة الواقعة على (م) تصير داخل الشكل فلا تدخل في المحيط: 11 + 11 = 22 صم.",
       "difficulty": 2
     },
     {
-      "prompt": "كم محورَ تناظرٍ لهذا الشكل (معيّن)؟ <svg viewBox=\"0 0 100 100\"><polygon points=\"50,16 74,50 50,84 26,50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"85\" stroke=\"#ef4444\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"15\" y1=\"50\" x2=\"85\" y2=\"50\" stroke=\"#ef4444\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/></svg>",
+      "prompt": "ك1 صورة العقدة ك (3ي ، 2أ) بالنسبة إلى المحور الأفقيّ للشبكة، وك2 صورة ك1 بالنسبة إلى المحور العموديّ. ما إحداثيّات ك2؟",
       "options": [
         {
           "id": "a",
-          "text": "محوران (قُطراه)"
+          "text": "(3ي ، 2و)"
         },
         {
           "id": "b",
-          "text": "4 محاور"
+          "text": "(3ي ، 2أ)"
         },
         {
           "id": "c",
-          "text": "محورٌ واحد"
+          "text": "(3ش ، 2أ)"
         },
         {
           "id": "d",
-          "text": "لا محورَ له"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "للمعيّن محورا تناظرٍ هما قُطراه (المتقطّعان في الشكل). الخطأ الشائع: ظنُّ أنّ له 4 محاورٍ كالمربّع؛ لكنّ المستقيمين المارّين بمنتصفَي ضلعيه ليسا محورَي تناظرٍ لأنّ زواياه ليست قائمة.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "نقطةٌ B تبعد 4 وحداتٍ يمينَ المحور. أين يقع نظيرُها B′؟",
-      "options": [
-        {
-          "id": "a",
-          "text": "على بُعد وحدتين يسارَ المحور"
-        },
-        {
-          "id": "b",
-          "text": "على بُعد 4 وحداتٍ يسارَ المحور، على نفس العمود"
-        },
-        {
-          "id": "c",
-          "text": "على بُعد 4 وحداتٍ يمينَ المحور (نفس الجهة)"
-        },
-        {
-          "id": "d",
-          "text": "على بُعد 8 وحداتٍ يسارَ المحور"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "النظيرُ يقع على الجهة المقابلة (اليسار) على نفس العمود وبنفس البُعد: 4 وحدات. الخطأ الشائع: ترك النقطة على الجهة نفسها (يمين)، أو مضاعفة البُعد إلى 8 وحدات؛ كلاهما يخالف تساوي البُعد عن المحور.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "أيُّ هذه الأشكال ليس له أيُّ محور تناظر؟",
-      "options": [
-        {
-          "id": "a",
-          "text": "المثلّث متساوي الساقين"
-        },
-        {
-          "id": "b",
-          "text": "المستطيل"
-        },
-        {
-          "id": "c",
-          "text": "المربّع"
-        },
-        {
-          "id": "d",
-          "text": "المثلّث مختلفُ الأضلاع"
+          "text": "(3ش ، 2و)"
         }
       ],
       "correctOption": "d",
-      "explanation": "المثلّثُ مختلفُ الأضلاع أضلاعُه الثلاثة مختلفة، فلا يوجد خطُّ طيٍّ ينطبق عنده نصفاه: 0 محاور. أمّا متساوي الساقين فله محورٌ واحد، والمستطيل 2، والمربّع 4.",
+      "explanation": "صورة ك بالنسبة إلى المحور الأفقيّ: يتبدّل أ ↔ و، فـ ك1 هي (3ي ، 2و). ثمّ صورة ك1 بالنسبة إلى المحور العموديّ: يتبدّل ي ↔ ش، فـ ك2 هي (3ش ، 2و). تبدّل الحرفان كلاهما، كالربع المقابل الذي نقلبه مرّتين.",
       "difficulty": 3
     },
     {
-      "prompt": "نظيرُ مستقيمٍ بالنسبة إلى محورٍ هو:",
+      "type": "multi",
+      "prompt": "في كلّ شكل خطّ متقطّع. اختر كلّ الأشكال التي يكون فيها الخطّ المتقطّع محور تناظر للشكل. <svg viewBox=\"0 0 440 132\"><g transform=\"translate(330 0)\"><path d=\"M20 20 H80 V80 H20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M50 8 V92\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-dasharray=\"7 4\"/><text x=\"50\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">1</text></g><g transform=\"translate(220 0)\"><path d=\"M50 10 L90 50 L50 90 L10 50 Z\" fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M50 2 V98\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-dasharray=\"7 4\"/><text x=\"50\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">2</text></g><g transform=\"translate(110 0)\"><path d=\"M8 30 H92 V72 H8 Z\" fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M0 76 L100 26\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-dasharray=\"7 4\"/><text x=\"50\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">3</text></g><g transform=\"translate(0 0)\"><path d=\"M8 30 H92 V72 H8 Z\" fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M36 18 V84\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-dasharray=\"7 4\"/><text x=\"50\" y=\"124\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">4</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "مستقيمٌ أيضًا"
+          "text": "الشكل 1"
         },
         {
           "id": "b",
-          "text": "منحنٍ"
+          "text": "الشكل 2"
         },
         {
           "id": "c",
-          "text": "نقطةٌ واحدة"
+          "text": "الشكل 3"
         },
         {
           "id": "d",
-          "text": "خطٌّ منكسر"
+          "text": "الشكل 4"
         }
       ],
-      "correctOption": "a",
-      "explanation": "التناظرُ المحوري يحفظ الاستقامة، فصورةُ (نظيرُ) كلِّ مستقيمٍ مستقيمٌ مثلُه. الخطأ الشائع: ظنُّ أنّ الانعكاس «يقوّس» الخطّ؛ بل يحفظ شكلَه ويغيّر اتّجاهه فقط.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "في الشكل 1 يمرّ الخطّ بمنتصفي ضلعين متقابلين للمربّع ويعامدهما، وفي الشكل 2 الخطّ قطر للمربّع، وقطرا المربّع محوران: في الشكلين ينطبق النصفان إذا طوينا. في الشكل 3 الخطّ قطر لمستطيل ليس مربّعًا، فإذا طوينا عليه لا يقع رأس على رأس. وفي الشكل 4 لا يمرّ الخطّ بمنتصفي الضلعين، فالجزءان مختلفان.",
       "difficulty": 3
     },
     {
-      "prompt": "للحرف H محوران للتناظر، وللحرف A محورٌ واحد. كم محورًا لهما معًا؟",
+      "type": "numeric",
+      "prompt": "للمستطيل محورا تناظر. الجزء من المحور الأوّل الواقع داخل المستطيل طوله 8 صم، والجزء من المحور الثاني الواقع داخله طوله 5 صم. كم محيط المستطيل بالصم؟",
+      "answerKey": {
+        "value": 26
+      },
+      "explanation": "كلّ محور يمرّ بمنتصفي ضلعين متقابلين ويعامدهما، فالجزء منه داخل المستطيل يساوي طول الضلعين الآخرين: بعدا المستطيل 8 صم و5 صم، ومحيطه (8 + 5) × 2 = 26 صم.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "منديل مستطيل عرضه 4 صم وطوله ضعف عرضه. قصصناه على محور تناظره الذي يعامد ضلعيه الأطولين، فحصلنا على قطعتين. كم محيط كلّ قطعة بالصم؟",
+      "answerKey": {
+        "value": 16
+      },
+      "explanation": "طول المنديل 4 × 2 = 8 صم. المحور الذي يعامد الضلعين الأطولين يمرّ بمنتصفيهما، فيقسم كلّ منهما إلى 4 صم و4 صم: كلّ قطعة مربّع ضلعه 4 صم، ومحيطه 4 × 4 = 16 صم.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "زخرفة لها محوران متعامدان متقطّعان، رُسم ربعها الأعلى جهة اليمين باللون الداكن. أيّ رسم يتمّ الزخرفة تمامًا؟",
       "options": [
         {
           "id": "a",
-          "text": "4 محاور"
+          "text": "<svg viewBox=\"0 0 100 100\"><path d=\"M50 2 V98 M2 50 H98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M56 44 L90 44 L90 34 L66 34 L66 20 L56 20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.3\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M10 44 L44 44 L44 34 L20 34 L20 20 L10 20 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M56 90 L90 90 L90 80 L66 80 L66 66 L56 66 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M10 90 L44 90 L44 80 L20 80 L20 66 L10 66 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>"
         },
         {
           "id": "b",
-          "text": "محورٌ واحد"
+          "text": "<svg viewBox=\"0 0 100 100\"><path d=\"M50 2 V98 M2 50 H98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M56 44 L90 44 L90 34 L66 34 L66 20 L56 20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.3\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M44 44 L44 10 L34 10 L34 34 L20 34 L20 44 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M44 56 L10 56 L10 66 L34 66 L34 80 L44 80 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M56 56 L56 90 L66 90 L66 66 L80 66 L80 56 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>"
         },
         {
           "id": "c",
-          "text": "3 محاور"
+          "text": "<svg viewBox=\"0 0 100 100\"><path d=\"M50 2 V98 M2 50 H98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M56 44 L90 44 L90 34 L66 34 L66 20 L56 20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.3\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M44 44 L10 44 L10 34 L34 34 L34 20 L44 20 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M56 90 L90 90 L90 80 L66 80 L66 66 L56 66 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M44 90 L10 90 L10 80 L34 80 L34 66 L44 66 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>"
         },
         {
           "id": "d",
-          "text": "محوران"
+          "text": "<svg viewBox=\"0 0 100 100\"><path d=\"M50 2 V98 M2 50 H98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M56 44 L90 44 L90 34 L66 34 L66 20 L56 20 Z\" fill=\"#0f6e56\" fill-opacity=\"0.3\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M44 44 L10 44 L10 34 L34 34 L34 20 L44 20 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M56 56 L90 56 L90 66 L66 66 L66 80 L56 80 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M44 56 L10 56 L10 66 L34 66 L34 80 L44 80 Z\" fill=\"#b45309\" fill-opacity=\"0.3\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>"
         }
       ],
-      "correctOption": "c",
-      "explanation": "للحرف H محوران (عموديٌّ وأفقيّ) وللحرف A محورٌ واحد (عموديّ)، والمجموع 2 + 1 = 3 محاور.",
+      "correctOption": "d",
+      "explanation": "في الرسم الصحيح الربع الأعلى جهة الشمال صورة الربع الداكن بالنسبة إلى المحور العموديّ، والربعان الأسفلان صورتا الربعين الأعليين بالنسبة إلى المحور الأفقيّ، فينطبق كلّ ربع على جاره إذا طوينا. أمّا الرسم الذي نُقل فيه الربع كما هو، والرسم الذي يدور فيه الربع كالمروحة، والرسم الذي نُقل فيه النصف الأعلى إلى الأسفل دون قلب، فلا ينطبق فيها كلّ ربع على جاره بالطيّ.",
       "difficulty": 3
     }
   ]
