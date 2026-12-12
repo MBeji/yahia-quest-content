@@ -109,7 +109,7 @@ Lecture des colonnes :
 | islamique (`education-islamique-5eme`) | ⚠️ partielle 19 % | 12/20 | — pas d'examen national | compléter la fiche ; écrire 8 chapitre(s) |
 | eveil (`eveil-scientifique-5eme`) | ✅ complète | 10/10 | — pas d'examen national | — |
 | francais (`french-5eme`) | ⚠️ partielle 26 % | 8 | — pas d'examen national | compléter la fiche |
-| maths (`math-5eme`) | ✅ validée R-7 | 20/20 | — pas d'examen national | ch.02-05 et 12 encore sur l'ancienne fiche (mise à niveau) |
+| maths (`math-5eme`) | ✅ validée R-7 | 20/20 | — pas d'examen national | ch.12 encore sur l'ancienne fiche (mise à niveau) |
 
 ### 6ᵉ année de base (concours)
 

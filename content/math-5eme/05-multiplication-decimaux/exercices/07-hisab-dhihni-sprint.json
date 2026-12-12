@@ -8,107 +8,113 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "احسب ذهنيًّا: 0,7 × 100.",
+      "prompt": "احسب ذهنيًّا: 0,06 × 1000. اكتب العدد فقط.",
       "answerKey": {
-        "value": 70
+        "value": 60
       },
-      "explanation": "الضرب في 100 يُزيح الفاصلة مرتبتين نحو اليمين ونكمل بصفر: 0,7 × 100 = 70.",
+      "explanation": "الضرب في 1000 يُزيح الفاصلة ثلاث رتب نحو اليمين: 0,06 ← 0,6 ← 6 ← 60. إذن 0,06 × 1000 = 60.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "احسب ذهنيًّا: 0,08 × 1000.",
+      "prompt": "احسب ذهنيًّا: 7 × 0,001. اكتب العدد فقط.",
       "answerKey": {
-        "value": 80
+        "value": 0.007,
+        "tolerance": 0.0001
       },
-      "explanation": "الضرب في 1000 يُزيح الفاصلة ثلاث مراتب نحو اليمين: 0,08 → 0,8 → 8 → 80. إذن 0,08 × 1000 = 80.",
+      "explanation": "الضرب في 0,001 يُزيح الفاصلة الخفيّة بعد آحاد 7 ثلاث رتب نحو اليسار، فنكمل بصفرين: 7 × 0,001 = 0,007.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "احسب ذهنيًّا: 0,3 × 3.",
+      "prompt": "احسب ذهنيًّا: 0,3 × 0,3. اكتب العدد فقط.",
       "answerKey": {
-        "value": 0.9,
+        "value": 0.09,
         "tolerance": 0.001
       },
-      "explanation": "3 أعشار مضروبةٌ في 3 تعطي 9 أعشار: 3 × 3 = 9، ثمّ رقمٌ واحد بعد الفاصلة، فالجداء 0,9.",
-      "difficulty": 1
-    },
-    {
-      "type": "numeric",
-      "prompt": "احسب ذهنيًّا: 1,5 × 6.",
-      "answerKey": {
-        "value": 9
-      },
-      "explanation": "نفكّك: 1 × 6 = 6 و 0,5 × 6 = 3 (نصف 6)، ثمّ نجمع 6 + 3 = 9.",
+      "explanation": "3 × 3 = 9، وفي كلّ عاملٍ رقمٌ واحد بعد الفاصلة: 1 + 1 = 2، فنكمل بصفر: 0,09.",
       "difficulty": 2
     },
     {
-      "type": "mcq",
-      "prompt": "احسب ذهنيًّا: 0,4 × 5",
+      "prompt": "احسب ذهنيًّا: 0,5 × 0,8",
       "options": [
         {
           "id": "a",
-          "text": "0,2"
+          "text": "4",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
         },
         {
           "id": "b",
-          "text": "20"
+          "text": "0,04",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
         },
         {
           "id": "c",
-          "text": "0,9"
+          "text": "0,4"
         },
         {
           "id": "d",
-          "text": "2"
+          "text": "1,3",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
         }
       ],
-      "correctOption": "d",
-      "explanation": "4 × 5 = 20، وفي العامل 0,4 رقمٌ واحد بعد الفاصلة، فالجداء 2,0 أي 2. من يضع رقمين بعد الفاصلة يجد 0,2، ومن ينسى الفاصلة يجد 20، ومن يجمع بدل أن يضرب يجد 0,9.",
+      "correctOption": "c",
+      "explanation": "5 × 8 = 40، وفي كلّ عاملٍ رقمٌ واحد بعد الفاصلة: رقمان في الجذاء، 0,40 = 0,4، وهو نصف 0,8. أمّا 4 و 0,04 فعدّ خاطئ للأرقام، و 1,3 مجموع العددين.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "احسب ذهنيًّا: 2,5 × 8.",
+      "prompt": "احسب ذهنيًّا بتغيير ترتيب العوامل: 2,5 × 3,6 × 4. اكتب العدد فقط.",
       "answerKey": {
-        "value": 20
+        "value": 36
       },
-      "explanation": "2,5 × 4 = 10، و 8 = 4 × 2، فنضاعف: 10 × 2 = 20. إذن 2,5 × 8 = 20.",
+      "explanation": "نضرب أوّلًا 2,5 × 4 = 10، ثمّ 10 × 3,6 = 36. إذن 2,5 × 3,6 × 4 = 36.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "احسب ذهنيًّا: 0,25 × 40.",
+      "prompt": "احسب ذهنيًّا: 1000 × 0,1 × 0,45. اكتب العدد فقط.",
       "answerKey": {
-        "value": 10
+        "value": 45
       },
-      "explanation": "0,25 × 4 = 1، و 40 = 4 × 10، فالجداء 1 × 10 = 10.",
+      "explanation": "1000 × 0,1 = 100، ثمّ 100 × 0,45: نزيح الفاصلة رتبتين نحو اليمين، فنجد 45.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 0,25 × 4,8 (الربع هو نصف النصف). اكتب العدد فقط.",
+      "answerKey": {
+        "value": 1.2,
+        "tolerance": 0.001
+      },
+      "explanation": "الضرب في 0,25 يعطي الربع: نصف 4,8 هو 2,4، ونصف 2,4 هو 1,2. ونتثبّت: 25 × 48 = 1200، و 2 + 1 = 3 أرقام: 1,200 = 1,2.",
       "difficulty": 3
     },
     {
-      "type": "mcq",
-      "prompt": "احسب ذهنيًّا: 0,5 × 46",
+      "prompt": "احسب ذهنيًّا: 19,5 × 0,2",
       "options": [
         {
           "id": "a",
-          "text": "23"
+          "text": "39",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
         },
         {
           "id": "b",
-          "text": "2,3"
+          "text": "3,9"
         },
         {
           "id": "c",
-          "text": "230"
+          "text": "0,39",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
         },
         {
           "id": "d",
-          "text": "92"
+          "text": "19,7",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
         }
       ],
-      "correctOption": "a",
-      "explanation": "الضرب في 0,5 يعطي النصف: نصف 46 هو 23. من يخطئ في موضع الفاصلة يجد 2,3 أو 230، ومن يضاعف بدل التنصيف يجد 92.",
+      "correctOption": "b",
+      "explanation": "2 × 195 = 390، و 1 + 1 = 2 رقمان بعد الفاصلة: 3,90 = 3,9. والتقدير 20 × 0,2 = 4 قريبٌ منه. أمّا 39 و 0,39 فعدّ خاطئ، و 19,7 مجموع العددين.",
       "difficulty": 3
     }
   ]

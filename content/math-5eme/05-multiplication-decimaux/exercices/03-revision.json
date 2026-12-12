@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ تمرين مراجعة (نمط امتحان): ضرب الأعداد العشرية",
+  "title": "⭐⭐ تمرين مراجعة (نمط امتحان): ضرب الأعداد العشريّة",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,75 +7,165 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "ما نتيجة 1,4 × 2؟",
+      "prompt": "ما جذاء 2,4 × 0,5؟",
       "options": [
-        { "id": "a", "text": "1,8" },
-        { "id": "b", "text": "2,8" },
-        { "id": "c", "text": "3,2" },
-        { "id": "d", "text": "28" }
+        {
+          "id": "a",
+          "text": "12",
+          "misconceptionTag": "math.num.virgule-perdue-dans-le-resultat"
+        },
+        {
+          "id": "b",
+          "text": "0,12",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "c",
+          "text": "1,2"
+        },
+        {
+          "id": "d",
+          "text": "2,9",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "نضرب دون اعتبار الفاصلتين: 24 × 5 = 120. في كلّ عاملٍ رقمٌ واحد بعد الفاصلة: 1 + 1 = 2، فالجذاء 1,20 = 1,2، وهو نصف 2,4. أمّا 12 فنسي الفاصلة، و 0,12 وضع ثلاثة أرقام، و 2,9 مجموع العددين.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ما جذاء 7,08 × 1000؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "708",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "7080"
+        },
+        {
+          "id": "c",
+          "text": "70 800",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "0,00708",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        }
       ],
       "correctOption": "b",
-      "explanation": "نضرب 14 × 2 = 28، وفي 1,4 رقمٌ واحد بعد الفاصلة فنضع رقمًا واحدًا: 2,8.",
+      "explanation": "في 1000 ثلاثة أصفار، فنزيح الفاصلة ثلاث رتب نحو اليمين ونكمل بصفر: 7,08 × 1000 = 7080. أمّا 708 فإزاحة رتبتين (× 100)، و 70 800 أربع رتب، و 0,00708 إزاحةٌ نحو اليسار.",
       "difficulty": 1
     },
     {
-      "prompt": "ما نتيجة 6,5 × 10؟",
+      "prompt": "ما جذاء 15,6 × 0,01؟",
       "options": [
-        { "id": "a", "text": "0,65" },
-        { "id": "b", "text": "6,5" },
-        { "id": "c", "text": "65" },
-        { "id": "d", "text": "650" }
-      ],
-      "correctOption": "c",
-      "explanation": "في الضرب في 10 نُزيح الفاصلة مرتبةً واحدة نحو اليمين، فتصير 6,5 × 10 = 65.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "ما نتيجة 2,3 × 4؟",
-      "options": [
-        { "id": "a", "text": "9,2" },
-        { "id": "b", "text": "9,6" },
-        { "id": "c", "text": "12" },
-        { "id": "d", "text": "92" }
-      ],
-      "correctOption": "a",
-      "explanation": "نضرب 23 × 4 = 92، وفي 2,3 رقمٌ واحد بعد الفاصلة فنضع رقمًا واحدًا: 9,2.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "ما نتيجة 0,8 × 100؟",
-      "options": [
-        { "id": "a", "text": "0,08" },
-        { "id": "b", "text": "0,8" },
-        { "id": "c", "text": "8" },
-        { "id": "d", "text": "80" }
+        {
+          "id": "a",
+          "text": "1560",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "1,56",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "0,0156",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "0,156"
+        }
       ],
       "correctOption": "d",
-      "explanation": "في الضرب في 100 نُزيح الفاصلة مرتبتين نحو اليمين ونكمل بالأصفار، فتصير 0,8 × 100 = 80.",
+      "explanation": "الضرب في 0,01 يُزيح الفاصلة رتبتين نحو اليسار: 15,6 × 0,01 = 0,156. الجذاء أصغر من 15,6 لأنّ 0,01 أصغر من 1. أمّا 1560 فهو 15,6 × 100، و 1,56 رتبةٌ واحدة، و 0,0156 ثلاث رتب.",
       "difficulty": 2
     },
     {
-      "prompt": "ثمن الكرّاس الواحد 2,5 دينار. كم ثمن 4 كرّاريس؟",
+      "prompt": "نعرف أنّ 36 × 45 = 1620. ما جذاء 3,6 × 0,45 دون وضع العمليّة؟",
       "options": [
-        { "id": "a", "text": "10 دنانير" },
-        { "id": "b", "text": "12,5 دينارًا" },
-        { "id": "c", "text": "25 دينارًا" },
-        { "id": "d", "text": "100 دينار" }
+        {
+          "id": "a",
+          "text": "1,62"
+        },
+        {
+          "id": "b",
+          "text": "16,2",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "c",
+          "text": "0,162",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "162",
+          "misconceptionTag": "math.num.virgule-perdue-dans-le-resultat"
+        }
       ],
       "correctOption": "a",
-      "explanation": "الثمن الجمليّ = ثمن الواحد × العدد = 2,5 × 4. نضرب 25 × 4 = 100، وفي 2,5 رقمٌ واحد بعد الفاصلة فنضع رقمًا واحدًا: 10,0 أي 10 دنانير. (الخطأ الشائع 100 هو نسيان الفاصلة.)",
+      "explanation": "نحتفظ بأرقام 1620، ونعدّ الأرقام بعد الفاصلة: رقمٌ واحد في 3,6 ورقمان في 0,45، أي 3: 1,620 = 1,62. والتقدير 4 × 0,5 = 2 قريبٌ منه. أمّا 16,2 و 0,162 فعدّ خاطئ، و 162 نسي الفاصلة.",
       "difficulty": 2
     },
     {
-      "prompt": "ما نتيجة 5,25 × 3؟",
+      "prompt": "ثمن المتر من القماش 18,750 د. اشترت خيّاطةٌ 2,4 م. كم دفعت؟",
       "options": [
-        { "id": "a", "text": "1,575" },
-        { "id": "b", "text": "15,15" },
-        { "id": "c", "text": "15,75" },
-        { "id": "d", "text": "157,5" }
+        {
+          "id": "a",
+          "text": "450,000 د",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "b",
+          "text": "21,150 د",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "45,000 د"
+        },
+        {
+          "id": "d",
+          "text": "4,500 د",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        }
       ],
       "correctOption": "c",
-      "explanation": "نضرب 525 × 3 = 1575، وفي 5,25 رقمان بعد الفاصلة فنضع رقمين: 15,75.",
+      "explanation": "الثمن الجمليّ = 18,75 × 2,4. نضرب 1875 × 24 = 45 000، و 2 + 1 = 3 أرقام بعد الفاصلة: 45,000، أي 45,000 د. والتقدير 20 × 2 = 40 قريبٌ منه. أمّا 450,000 د و 4,500 د فعدّ خاطئ للأرقام، و 21,150 د مجموع العددين.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "أيّ هذه الأعداد هو جذاء 49,6 × 3,05؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "1512,8",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "b",
+          "text": "151,28"
+        },
+        {
+          "id": "c",
+          "text": "15,128",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "1,5128",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "نقدّر: 50 × 3 = 150، فالجذاء قريبٌ من 150. ونتثبّت: 496 × 305 = 151 280، و 1 + 2 = 3 أرقام بعد الفاصلة: 151,280 = 151,28. الخيارات الأخرى لها الأرقام نفسها لكنّ فاصلتها في غير موضعها.",
       "difficulty": 2
     }
   ]
