@@ -1,0 +1,10 @@
+# 📜 Résumé : Écrire un récit et faire parler les personnages
+
+- **Rechercher des idées** — on lit la situation d'écrit (mot de présentation, support, consigne), puis on se demande : qui ? quel problème ? quelles actions, quelle aide ? où et quand ? quels sentiments ? On ne garde que les idées qui servent la consigne (un match en ville est hors sujet pour « la vie à la campagne »).
+- **Planifier** — on met de l'ordre dans ses idées : présentation du personnage (prénom, âge, lieu, temps), problème, solutions, pensées et sentiments (_Hamza, 11 ans → la brebis perdue → les recherches → la fierté_).
+- **Améliorer et présenter** — on évite les répétitions (pronoms, mots de même sens : _Selma → elle_, _les chèvres → les bêtes_) et on lie les phrases ; au propre : alinéa, ligne sautée après chaque paragraphe, ponctuation, majuscules au début des phrases et aux noms propres.
+- **Répliques et verbes introducteurs** — les paroles rapportées informent, décrivent et font avancer l'action ; on remplace _dire_ par un verbe plus précis : _demander_ (question), _s'exclamer_, _s'écrier_ (émotion), _chuchoter_ (à voix basse), _rectifier_ (pour corriger).
+- **Ponctuer les répliques** — en général, un tiret au début de chaque réplique ; l'incise entre virgules (pas de virgule après ? ou !) ; dans l'incise, le verbe puis le sujet : « – Le coffre est plein, dit-il. »
+- **Un mot, plusieurs sens** — _ligne, pièce, frais, montagne, perdre_ changent de sens selon la phrase : _une montagne de devoirs_ = une grande quantité ; _le robinet perd de l'eau_ = il fuit ; _perdre connaissance_ = s'évanouir ; _en faire une montagne_ = exagérer.
+- **Le dictionnaire** — première lettre, deuxième lettre, mots-repères en haut de page, puis le sens qui va avec la phrase (_faux_ : l'outil qui coupe l'herbe).
+- **Les mots justes de la ville et de la campagne** — ferme (traite, tonte, labour, moisson, vendanges, étable pour les vaches, écurie pour les chevaux, silo), métiers (apiculteur, berger, éboueur, cheminot), goût (épicé ≠ fade, amer, acide) ; _il fait froid_, _j'ai froid_, _la soupe est froide_.

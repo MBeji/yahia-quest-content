@@ -1,0 +1,10 @@
+# 📜 Résumé : En famille
+
+- **Se présenter, présenter quelqu'un** — la présentation sommaire donne l'identité (nom, âge, adresse) ; la présentation détaillée ajoute la famille, les goûts, une qualité. On présente avec _Je vous présente…_, _Voici…_, _C'est… qui…_ ; on répond _Enchanté(e)_, _Ravi(e) de faire votre connaissance_.
+- **La situation d'écrit** — un support (carte, lettre, image), des phrases qui l'expliquent (lieux, temps, personnages) et une consigne qui dit la tâche : « _Imagine ce qu'il écrit_ » demande d'imaginer **et** d'écrire le texte de ce personnage.
+- **La démarche d'écriture** — je comprends la situation, je recherche des idées, je les mets en ordre, je rédige, je relis, je corrige, je réécris ; puis je m'évalue avec une grille.
+- **Qui raconte ?** — le narrateur est celui qui raconte : un enfant, un animal, un adulte qui se souvient… Le _je_ du narrateur n'est pas forcément l'auteur ; le récit est autobiographique quand l'auteur raconte sa propre vie ; le cadre peut être réel même si l'histoire est imaginaire.
+- **Le récit à la première personne et au présent** — le narrateur se désigne par _je_, _nous_, _me_, _moi_, _mon_… (jamais par son prénom ni par _il_ ou _elle_) et les verbes du récit sont au présent ; on garde la personne et le temps fixés par la consigne jusqu'au bout (_J'entre dans la cuisine ; je vois ma mère._).
+- **Les mots de reprise** — un même personnage est désigné par plusieurs mots (_une dame_, _la voyageuse_, _elle_) ; dans une réplique, _moi_ désigne le personnage qui parle (« _C'est moi_ », a répondu maman).
+- **La famille et la table** — arrière-grands-parents, grands-parents, parents, enfants ; l'aîné, le cadet ; adopter, enfant adoptif, héritier, héritage ; pousser un cri de joie, de douleur ; _ravi_ (content) ≠ _ravissant_ (très joli) ; mettre le couvert, passer à table, servir, débarrasser.
+- **Perception et heure** — _voir_, _entendre_ : percevoir sans le vouloir ; _regarder_, _écouter_ : avec attention ; on _connaît_ une personne, on _sait_ une information ; midi, minuit, trois heures et quart, et demie, quatre heures moins le quart.
