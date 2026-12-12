@@ -22,7 +22,7 @@ Les **corrigés** ré-hébergés n'ont pas été ouverts : sans en-tête du Mini
 à établir (fiche `web-devoir-tn` § 9), donc source tierce (R-2). Les explications des missions sont
 celles des auteurs, re-résolues par les auditeurs.
 
-## Ce qui a été produit (2026-12-11 → 2026-12-12) — PR privé#1030
+## Ce qui a été produit (2026-12-11 → 2026-12-12) — publié en production le 2026-12-12 (privé#1030, apply-content run 49006146334)
 
 - 22 transcriptions fidèles sous `programmes-officiels/examens-nationaux/bac-eco-gestion/gestion/`.
 - 114 missions, une par exercice ou dossier officiel, placées au chapitre qu'elles mobilisent
