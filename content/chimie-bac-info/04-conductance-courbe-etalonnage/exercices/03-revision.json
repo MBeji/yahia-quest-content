@@ -1,0 +1,207 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet du conductimétriste",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque modification de l'expérience au facteur de la conductance qu'elle fait varier.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "On remplace la solution de chlorure de sodium par une solution d'hydroxyde de sodium de même concentration"
+        },
+        {
+          "id": "l2",
+          "text": "On réchauffe la solution de 20 °C à 30 °C"
+        },
+        {
+          "id": "l3",
+          "text": "On rapproche les deux électrodes de la cellule"
+        },
+        {
+          "id": "l4",
+          "text": "On dilue la solution avant de la mesurer"
+        },
+        {
+          "id": "r1",
+          "text": "La constante de cellule"
+        },
+        {
+          "id": "r2",
+          "text": "La concentration de l'électrolyte"
+        },
+        {
+          "id": "r3",
+          "text": "La nature de l'électrolyte"
+        },
+        {
+          "id": "r4",
+          "text": "La température"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Changer de soluté à concentration égale change la nature de l'électrolyte ; réchauffer change la température ; rapprocher les électrodes diminue d, donc la constante de cellule K = d / S ; diluer diminue la concentration de l'électrolyte. Chacune de ces modifications change la conductance : c'est pourquoi on n'en fait varier qu'une à la fois.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Quel nom donne-t-on au graphique G = f(C) tracé à partir des conductances de solutions d'un même électrolyte, de concentrations connues, mesurées dans les mêmes conditions ?",
+      "answerKey": {
+        "text": "courbe d'étalonnage"
+      },
+      "acceptedAnswers": [
+        "droite d'étalonnage",
+        "courbe étalon"
+      ],
+      "explanation": "Ce graphique se trace à partir d'une gamme de solutions étalons ; pour des solutions diluées, c'est une droite passant par l'origine, G = k · C, qui sert ensuite à lire la concentration d'une solution du même électrolyte mesurée dans les mêmes conditions.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "La conductance d'une solution inconnue, diluée 20 fois, a déjà été mesurée. Remets dans l'ordre les étapes qui mènent à sa concentration par étalonnage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Préparer, par dilution d'une solution mère, des solutions étalons du même électrolyte"
+        },
+        {
+          "id": "b",
+          "text": "Mesurer la conductance de chaque solution étalon dans les conditions de la mesure de l'inconnue"
+        },
+        {
+          "id": "c",
+          "text": "Tracer le graphique G = f(C) des solutions étalons"
+        },
+        {
+          "id": "d",
+          "text": "Reporter la conductance de la solution diluée sur la droite et lire sa concentration"
+        },
+        {
+          "id": "e",
+          "text": "Multiplier la concentration lue par le facteur de dilution 20"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On ne mesure que des solutions qui existent : les étalons se préparent avant d'être mesurés. Le graphique demande toutes leurs conductances, et la lecture demande la droite. La concentration lue est celle de la solution diluée ; on ne remonte à la solution inconnue qu'en dernier, en multipliant par 20.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur la conductance G d'une portion de solution électrolytique sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est l'inverse de la résistance de la portion de solution"
+        },
+        {
+          "id": "b",
+          "text": "Elle s'exprime en siemens"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue quand l'aire immergée des électrodes augmente"
+        },
+        {
+          "id": "d",
+          "text": "Elle dépend de la température"
+        },
+        {
+          "id": "e",
+          "text": "Elle est égale au quotient de la tension par l'intensité, U / I"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "G = 1 / R ✓, en siemens ✓, et elle dépend de la température ✓, comme de la nature et de la concentration de l'électrolyte. Elle augmente, et non diminue, avec l'aire immergée S. Le quotient U / I est la résistance R ; la conductance est le quotient inverse, I / U.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une droite d'étalonnage s'écrit G = 0,12 · C, avec G en mS et C en mmol·L⁻¹. Quelle est la valeur de son coefficient directeur quand G est exprimée en S et C en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2·10⁻⁴ S·L·mol⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "1,2·10⁻¹ S·L·mol⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "1,2·10² S·L·mol⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "1,2·10⁵ S·L·mol⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "k = 0,12 mS par mmol·L⁻¹ = 0,12·10⁻³ S par 10⁻³ mol·L⁻¹ : les deux facteurs 10⁻³ se simplifient, et k = 0,12 = 1,2·10⁻¹ S·L·mol⁻¹ ✓. Ne convertir que G donne 1,2·10⁻⁴ ; ne convertir que C donne 1,2·10² ; multiplier par 10³ deux fois donne 1,2·10⁵.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout 0,234 g de chlorure de sodium (M = 58,5 g·mol⁻¹) dans de l'eau distillée pour obtenir 1,000 L de solution. Quelle conductance un élève doit-il s'attendre à lire sur ses appareils, avec la cellule et à la température qui ont donné la relation G = 0,125 · C (G en mS, C en mmol·L⁻¹) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0·10⁻⁴ mS",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2,9·10⁻² mS",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10⁻¹ mS"
+        },
+        {
+          "id": "d",
+          "text": "32 mS"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La concentration massique vaut 0,234 g·L⁻¹, d'où C = C_m / M = 0,234 / 58,5 = 4,0·10⁻³ mol·L⁻¹ = 4,0 mmol·L⁻¹, donc G = 0,125 × 4,0 = 0,50 mS ✓. Prendre la concentration massique pour la concentration donne 0,125 × 0,234 ≈ 2,9·10⁻² mS ; garder C en mol·L⁻¹ dans une relation écrite en mmol·L⁻¹ donne 5,0·10⁻⁴ mS ; et diviser C par k au lieu de multiplier donne 32 mS.",
+      "difficulty": 2
+    }
+  ]
+}

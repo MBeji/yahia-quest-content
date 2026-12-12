@@ -1,0 +1,131 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien des étiquettes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une solution hydroalcoolique de masse 2,00 kg contient, en masse, 40 % d'éthanol C₂H₆O (M = 46 g·mol⁻¹) et 60 % d'eau. Quelle quantité d'éthanol contient-elle ?",
+      "options": [
+        {
+          "id": "d",
+          "text": "1,74·10⁻² mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "a",
+          "text": "17,4 mol"
+        },
+        {
+          "id": "b",
+          "text": "26,1 mol"
+        },
+        {
+          "id": "c",
+          "text": "43,5 mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m(éthanol) = 0,40 × 2 000 = 800 g, donc n = 800 / 46 ≈ 17,4 mol ✓. Appliquer 60 % au lieu de 40 % donne 1 200 / 46 ≈ 26,1 mol ; oublier le pourcentage et diviser toute la masse par M donne 2 000 / 46 ≈ 43,5 mol ; laisser la masse en kilogrammes donne 0,40 × 2,00 / 46 ≈ 1,74·10⁻² mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'étiquette d'une ammoniaque commerciale indique : « NH₃ 28 % en masse ; d = 0,90 ». Quelle est la concentration molaire de l'ammoniac dans cette solution ? Donnée : M(NH₃) = 17 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,48·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.qm.masse-volumique-eau-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1,65 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "14,8 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "16,5 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.pourcentage-mal-applique"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "ρ_sln = 1 000 × 0,90 = 900 g·L⁻¹ ; un litre contient 0,28 × 900 = 252 g d'ammoniac, d'où C = 252 / 17 ≈ 14,8 mol·L⁻¹ ✓. Le piège courant est de compter 1 000 g pour un litre de solution : 0,28 × 1 000 / 17 ≈ 16,5 mol·L⁻¹, alors que cette solution est moins dense que l'eau. Oublier ρ_eau donne 0,28 × 0,90 / 17 ≈ 1,48·10⁻² mol·L⁻¹, et lire 28 % comme 28 g par litre donne 1,65 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On chauffe 2,50 g de cristaux bleus de sulfate de cuivre hydraté CuSO₄,xH₂O jusqu'à ce que leur masse ne varie plus : il reste 1,60 g de sulfate de cuivre anhydre CuSO₄, blanc. Données : M(CuSO₄) = 159,6 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹. Quelle est la valeur de l'entier x ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "La perte de masse est l'eau de cristallisation : m(eau) = 2,50 − 1,60 = 0,90 g, soit n(eau) = 0,90 / 18 = 5,0·10⁻² mol. Le sel anhydre donne n(CuSO₄) = 1,60 / 159,6 ≈ 1,00·10⁻² mol. Le rapport n(eau) / n(CuSO₄) ≈ 5,0 donne x = 5 ✓ : la formule est CuSO₄,5H₂O. Le piège courant est de diviser la masse totale 2,50 g par M(CuSO₄), comme si les cristaux ne contenaient pas d'eau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On verse un excès d'acide chlorhydrique sur 1,68 g d'hydrogénocarbonate de sodium NaHCO₃ (M = 84 g·mol⁻¹). La réaction totale HCO₃⁻ + H₃O⁺ → CO₂(g) + 2 H₂O dégage du dioxyde de carbone (M = 44 g·mol⁻¹), recueilli à 20 °C sous 1,013·10⁵ Pa (V_M = 24,0 L·mol⁻¹). Quel volume de gaz obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,448 L",
+          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+        },
+        {
+          "id": "b",
+          "text": "0,480 L"
+        },
+        {
+          "id": "c",
+          "text": "0,916 L"
+        },
+        {
+          "id": "d",
+          "text": "40,3 L"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(HCO₃⁻) = 1,68 / 84 = 2,00·10⁻² mol ; les coefficients 1 et 1 donnent n(CO₂) = 2,00·10⁻² mol, d'où V = 2,00·10⁻² × 24,0 = 0,480 L ✓. Le piège courant est de diviser la masse d'hydrogénocarbonate par M(CO₂) : 1,68 / 44 × 24,0 ≈ 0,916 L, alors que la masse pesée est celle du réactif. Prendre 22,4 L·mol⁻¹ à 20 °C donne 0,448 L ; multiplier la masse par V_M donne 40,3 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le magnésium réagit avec l'acide chlorhydrique selon la réaction totale Mg + 2 H₃O⁺ → Mg²⁺ + H₂(g) + 2 H₂O. Quel volume minimal d'acide chlorhydrique de concentration [H₃O⁺] = 0,40 mol·L⁻¹ faut-il pour consommer entièrement 0,36 g de magnésium ? Donnée : M(Mg) = 24 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 mL"
+        },
+        {
+          "id": "b",
+          "text": "37,5 mL",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "75 mL"
+        },
+        {
+          "id": "d",
+          "text": "150 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Mg) = 0,36 / 24 = 1,5·10⁻² mol ; le coefficient 2 donne n(H₃O⁺) = 3,0·10⁻² mol, d'où V = n / C = 3,0·10⁻² / 0,40 = 7,5·10⁻² L = 75 mL ✓. Le piège courant est d'ignorer le coefficient 2 : 1,5·10⁻² / 0,40 donne 37,5 mL, et la moitié du magnésium ne réagirait pas. Multiplier n par C au lieu de diviser donne 12 mL ; prendre le numéro atomique 12 pour la masse molaire donne 150 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier dispose de 156 m³ d'eau propre pour diluer des eaux usées contenant 2,0 g·L⁻¹ d'ions nitrate. Dans cet exercice, la norme de rejet fixe la concentration massique en ions nitrate à 50 mg·L⁻¹ au plus. Quel volume maximal d'eaux usées, en m³, peut-on traiter ainsi ?",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.05,
+        "unit": "m³"
+      },
+      "explanation": "F = 2 000 / 50 = 40 (2,0 g·L⁻¹ = 2 000 mg·L⁻¹) : le volume final vaut 40 fois le volume d'eaux usées V₀, donc l'eau ajoutée vaut 39 V₀. 39 V₀ = 156 m³ donne V₀ = 156 / 39 = 4 m³ ✓. Le piège courant est de diviser 156 par 40 (3,9 m³), comme si l'eau ajoutée était le volume final.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "Test de compréhension ⭐ : la neutralisation et son équivalence",
+  "questions": [
+    {
+      "prompt": "Quels caractères une réaction doit-elle présenter pour servir de réaction de dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lente, limitée et spécifique de l'entité à doser"
+        },
+        {
+          "id": "b",
+          "text": "rapide, limitée et commune à tous les ions présents"
+        },
+        {
+          "id": "c",
+          "text": "lente, totale et commune à tous les ions présents",
+          "misconceptionTag": "phys.dos.reaction-lente-acceptee"
+        },
+        {
+          "id": "d",
+          "text": "rapide, totale et spécifique de l'entité à doser"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une réaction de dosage doit être rapide, totale et spécifique de l'entité à doser ✓. Lente, la teinte ne changerait pas au moment où tombe la goutte décisive, même si la réaction finit par être totale ; limitée, une partie de l'entité ne réagirait pas ; commune à tous les ions, elle ne permettrait pas de compter l'entité dosée seule.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dose une solution d'acide nitrique par une solution de potasse KOH. Quelle est l'équation de la réaction de dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃O⁺ + OH⁻ → 2 H₂O"
+        },
+        {
+          "id": "b",
+          "text": "HNO₃ + KOH → KNO₃ + H₂O",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "c",
+          "text": "H₃O⁺ + OH⁻ → H₂O",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
+        },
+        {
+          "id": "d",
+          "text": "H₃O⁺ + K⁺ + OH⁻ → 2 H₂O + K⁺",
+          "misconceptionTag": "phys.redox.ions-spectateurs-ecrits"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'acide nitrique et la potasse sont totalement ionisés ; seuls H₃O⁺ et OH⁻ réagissent : H₃O⁺ + OH⁻ → 2 H₂O ✓. Il n'existe en solution ni molécule HNO₃ ni entité KOH ; K⁺ est un ion spectateur qui ne s'écrit pas ; et un seul H₂O laisserait un atome d'oxygène et deux atomes d'hydrogène non conservés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dose de l'acide chlorhydrique par de la soude. On a versé un volume de soude inférieur au volume à l'équivalence. Quel ion a complètement disparu du mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cl⁻"
+        },
+        {
+          "id": "b",
+          "text": "H₃O⁺",
+          "misconceptionTag": "phys.dos.avant-equivalence-base-en-exces"
+        },
+        {
+          "id": "c",
+          "text": "Na⁺"
+        },
+        {
+          "id": "d",
+          "text": "OH⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avant l'équivalence, chaque ion OH⁻ versé réagit aussitôt avec un ion H₃O⁺ : OH⁻ est le réactif limitant et disparaît complètement, tandis que H₃O⁺ reste en excès ✓. Na⁺ et Cl⁻ sont spectateurs : ils sont toujours présents.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dose un volume V_A d'acide chlorhydrique de concentration C_A par une solution de potasse de concentration C_B. L'équivalence est atteinte pour V_BE = 2·V_A. Que vaut C_A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_A = C_B / 2"
+        },
+        {
+          "id": "b",
+          "text": "C_A = C_B",
+          "misconceptionTag": "phys.dos.equivalence-concentrations-egales"
+        },
+        {
+          "id": "c",
+          "text": "C_A = 2·C_B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'équivalence C_A·V_A = C_B·V_BE = C_B × 2·V_A, donc C_A = 2·C_B ✓ : il a fallu deux fois plus de base en volume, l'acide est donc deux fois plus concentré. Les concentrations ne sont égales que si les volumes le sont ; C_B / 2 inverse le rapport des volumes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose un volume V_B de soude par de l'acide chlorhydrique de concentration C_A ; l'équivalence est atteinte pour un volume d'acide V_AE. Quelle expression donne la concentration C_B de la soude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_B = C_A",
+          "misconceptionTag": "phys.dos.equivalence-concentrations-egales"
+        },
+        {
+          "id": "b",
+          "text": "C_B = C_A·V_AE / V_B"
+        },
+        {
+          "id": "c",
+          "text": "C_B = C_A·V_B / V_AE"
+        },
+        {
+          "id": "d",
+          "text": "C_B = C_A·V_AE·V_B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'équivalence n(OH⁻)base = n(H₃O⁺)acide, soit C_B·V_B = C_A·V_AE, d'où C_B = C_A·V_AE / V_B ✓ : chaque volume reste avec sa propre concentration. C_B = C_A confond quantités et concentrations ; C_A·V_B / V_AE inverse les volumes ; et le produit des deux volumes n'a pas l'unité d'une concentration.",
+      "difficulty": 2
+    }
+  ]
+}

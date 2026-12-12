@@ -1,0 +1,192 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet de mesures",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque mesure à la relation qui donne la quantité de matière n de l'espèce mesurée.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Masse m d'un solide pesé"
+        },
+        {
+          "id": "l2",
+          "text": "Volume V d'un gaz"
+        },
+        {
+          "id": "l3",
+          "text": "Volume V d'un liquide pur de densité d"
+        },
+        {
+          "id": "l4",
+          "text": "Volume V d'une solution de concentration C"
+        },
+        {
+          "id": "r1",
+          "text": "n = C · V"
+        },
+        {
+          "id": "r2",
+          "text": "n = m / M"
+        },
+        {
+          "id": "r3",
+          "text": "n = ρ_eau · d · V / M"
+        },
+        {
+          "id": "r4",
+          "text": "n = V / V_M"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Une pesée donne n = m / M. Un volume de gaz donne n = V / V_M, avec V_M pris dans les conditions de la mesure. Un volume de liquide pur passe par sa masse, ρ_eau · d · V, avant d'être divisé par M. Le volume d'une solution donne la quantité de soluté par n = C · V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sous pression constante, comment la masse volumique de l'eau liquide varie-t-elle avec la température ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est maximale vers 4 °C"
+        },
+        {
+          "id": "b",
+          "text": "Elle est maximale à 0 °C"
+        },
+        {
+          "id": "c",
+          "text": "Elle augmente toujours avec la température"
+        },
+        {
+          "id": "d",
+          "text": "Elle reste la même à toute température"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'eau liquide fait exception à la règle générale : sa masse volumique augmente de 0 °C à 4 °C, où elle vaut 1,00000 g·cm⁻³, puis diminue (0,99823 g·cm⁻³ à 20 °C). Elle est donc maximale vers 4 °C ✓, et non à 0 °C. Les écarts restent faibles, ce qui permet de prendre 1 g·cm⁻³ dans un calcul courant.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes du calcul de la concentration molaire d'un soluté à partir de l'étiquette d'une solution commerciale (pourcentage massique et densité).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer la masse volumique de la solution : ρ_sln = ρ_eau · d"
+        },
+        {
+          "id": "b",
+          "text": "Calculer la masse d'un litre de solution"
+        },
+        {
+          "id": "c",
+          "text": "Appliquer le pourcentage massique à la masse d'un litre de solution"
+        },
+        {
+          "id": "d",
+          "text": "Diviser la masse de soluté contenue dans un litre par sa masse molaire"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d"]
+      },
+      "explanation": "La densité donne d'abord ρ_sln, qui est la masse d'un litre de solution. Le pourcentage massique ne s'applique qu'à une masse : on l'applique donc à cette masse d'un litre pour obtenir la masse de soluté par litre. Divisée par la masse molaire, elle donne la quantité de soluté par litre, c'est-à-dire la concentration molaire.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Deux flacons identiques de 1,0 L sont remplis à 20 °C sous 1,013·10⁵ Pa (V_M = 24,0 L·mol⁻¹), l'un de dioxygène O₂ (M = 32 g·mol⁻¹), l'autre de dioxyde de carbone CO₂ (M = 44 g·mol⁻¹). Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux flacons renferment la même quantité de matière"
+        },
+        {
+          "id": "b",
+          "text": "Chaque flacon renferme environ 4,2·10⁻² mol de gaz"
+        },
+        {
+          "id": "c",
+          "text": "Les deux flacons renferment la même masse de gaz"
+        },
+        {
+          "id": "d",
+          "text": "Le gaz du flacon de CO₂ est plus lourd d'environ 0,50 g"
+        },
+        {
+          "id": "e",
+          "text": "Le flacon de CO₂ renferme plus de moles, car ce gaz est plus lourd"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Même volume, même température, même pression : même quantité de matière ✓, n = 1,0 / 24,0 ≈ 4,2·10⁻² mol dans chaque flacon ✓. Les masses diffèrent, car les masses molaires diffèrent : 4,2·10⁻² × (44 − 32) ≈ 0,50 g de plus pour le CO₂ ✓. La nature du gaz change la masse, pas la quantité de matière : les deux autres affirmations sont fausses.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève calcule la quantité de matière contenue dans 40,0 mL de toluène C₇H₈ (d = 0,87 ; M = 92 g·mol⁻¹) en écrivant n = 1 × 0,87 × 0,0400 / 92. Quelle est la valeur correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,78·10⁻⁴ mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "1,67·10⁻³ mol",
+          "misconceptionTag": "phys.qm.volume-molaire-tout-corps-pur"
+        },
+        {
+          "id": "c",
+          "text": "0,378 mol"
+        },
+        {
+          "id": "d",
+          "text": "378 mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec ρ_eau = 1 g·cm⁻³, le volume doit être en cm³ : n = 1 × 0,87 × 40,0 / 92 ≈ 0,378 mol ✓ (ou 1 000 × 0,87 × 0,0400 / 92, avec ρ_eau en g·L⁻¹ et V en L). Le calcul de l'élève mélange g·cm⁻³ et litres et trouve 3,78·10⁻⁴ mol ; le mélange inverse donne 378 mol ; et 0,0400 / 24,0 ≈ 1,67·10⁻³ mol applique à un liquide le volume molaire des gaz.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut diluer 8 fois 25 mL d'une solution en la complétant à l'eau distillée. Quel volume d'eau faut-il ajouter environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,1 mL"
+        },
+        {
+          "id": "d",
+          "text": "22 mL"
+        },
+        {
+          "id": "b",
+          "text": "175 mL"
+        },
+        {
+          "id": "c",
+          "text": "200 mL",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Diluer 8 fois, c'est obtenir un volume final V = 8 × 25 = 200 mL ; l'eau à ajouter est V − V₀ = 200 − 25 = 175 mL ✓. 200 mL est le volume final. Ajouter 200 mL d'eau, c'est prendre le facteur pour le rapport volume d'eau / prélèvement : on obtiendrait 225 mL de solution, une dilution par 9. 3,1 mL et 22 mL lisent 25 mL comme le volume de la solution fille, alors que c'est le prélèvement.",
+      "difficulty": 2
+    }
+  ]
+}

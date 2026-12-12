@@ -1,0 +1,146 @@
+{
+  "title": "⭐ Exercice : les premières mesures du conductimétriste",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Une portion de solution électrolytique a une conductance G = 0,40 mS. Quelle est sa résistance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻⁴ Ω",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "b",
+          "text": "0,40 Ω",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "c",
+          "text": "2,5 Ω",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        },
+        {
+          "id": "d",
+          "text": "2,5·10³ Ω"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "G = 0,40 mS = 4,0·10⁻⁴ S, donc R = 1 / G = 1 / 4,0·10⁻⁴ = 2,5·10³ Ω ✓. Inverser 0,40 sans convertir les millisiemens donne 2,5 Ω ; 4,0·10⁻⁴ et 0,40 sont la conductance elle-même, en S ou en mS, et non une résistance.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sous une tension efficace U = 2,00 V, l'ampèremètre, réglé sur un calibre alternatif, indique I = 0,86 mA. Quelle est la conductance de la portion de solution, en mS ?",
+      "answerKey": {
+        "value": 0.43,
+        "tolerance": 0.01,
+        "unit": "mS"
+      },
+      "explanation": "G = I / U = 0,86·10⁻³ / 2,00 = 4,3·10⁻⁴ S, soit 0,43 mS ✓ : avec I en mA et U en V, le quotient est directement en mS. Le piège courant est de calculer U / I = 2,00 / 0,86·10⁻³ ≈ 2,3·10³ Ω, qui est la résistance de la portion de solution.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le montage de mesure de la conductance d'une solution, comment sont branchés l'ampèremètre et le voltmètre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ampèremètre en série avec la cellule, voltmètre aux bornes de la cellule"
+        },
+        {
+          "id": "b",
+          "text": "Ampèremètre aux bornes de la cellule, voltmètre en série avec la cellule"
+        },
+        {
+          "id": "c",
+          "text": "Ampèremètre et voltmètre tous les deux en série avec la cellule"
+        },
+        {
+          "id": "d",
+          "text": "Ampèremètre et voltmètre tous les deux aux bornes de la cellule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'ampèremètre doit être traversé par le courant qui traverse la solution : il est en série avec la cellule ; le voltmètre mesure la tension entre les deux électrodes : il est branché à leurs bornes ✓. Les deux appareils ne jouent pas le même rôle, ils ne peuvent donc pas être branchés de la même façon.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On prépare une gamme étalon de nitrate de potassium à partir d'une solution mère à 20 mmol·L⁻¹, dans des fioles jaugées de 50,0 mL. Quel volume de solution mère faut-il prélever pour obtenir la solution à 4,0 mmol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,6 mL"
+        },
+        {
+          "id": "b",
+          "text": "5,0 mL"
+        },
+        {
+          "id": "c",
+          "text": "10,0 mL"
+        },
+        {
+          "id": "d",
+          "text": "40,0 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dilution conserve le soluté : V₀ = C · V / C₀ = 4,0 × 50,0 / 20 = 10,0 mL ✓, que l'on complète à 50,0 mL avec de l'eau distillée. 40,0 mL est à peu près le volume d'eau à ajouter, pas le prélèvement ; 5,0 mL confond le facteur de dilution F = 20 / 4,0 = 5 avec le volume à prélever, et 1,6 mL vient du calcul C · C₀ / V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La courbe d'étalonnage d'une gamme de chlorure d'ammonium est une droite passant par l'origine, de coefficient directeur k = 0,30 mS·L·mmol⁻¹. Une solution de chlorure d'ammonium mesurée dans les mêmes conditions a une conductance G = 1,20 mS, comprise dans la gamme. Quelle est sa concentration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,25 mmol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,36 mmol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "4,0 mmol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "4,0 mol·L⁻¹",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "G = k · C, donc C = G / k = 1,20 / 0,30 = 4,0 mmol·L⁻¹ ✓. Écrire 4,0 mol·L⁻¹ oublie l'unité de k, qui est par mmol·L⁻¹ ; multiplier G par k donne 0,36 et diviser k par G donne 0,25 : ni l'un ni l'autre n'inverse G = k · C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure représente la courbe d'étalonnage d'une gamme de chlorure de potassium. Une solution de chlorure de potassium, mesurée dans les mêmes conditions, a une conductance G = 1,00 mS. Quelle est sa concentration ?<svg viewBox=\"0 0 320 235\"><title>Courbe d'étalonnage G = f(C) d'une gamme de chlorure de potassium</title><path d=\"M45 155 L295 155 M45 115 L295 115 M45 75 L295 75 M45 35 L295 35\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\"/><path d=\"M105 195 L105 30 M165 195 L165 30 M225 195 L225 30 M285 195 L285 30\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"0.8\"/><g font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><text x=\"38\" y=\"159\" text-anchor=\"end\">0,4</text><text x=\"38\" y=\"119\" text-anchor=\"end\">0,8</text><text x=\"38\" y=\"79\" text-anchor=\"end\">1,2</text><text x=\"38\" y=\"39\" text-anchor=\"end\">1,6</text><text x=\"38\" y=\"202\" text-anchor=\"end\">0</text><text x=\"105\" y=\"212\" text-anchor=\"middle\">2</text><text x=\"165\" y=\"212\" text-anchor=\"middle\">4</text><text x=\"225\" y=\"212\" text-anchor=\"middle\">6</text><text x=\"285\" y=\"212\" text-anchor=\"middle\">8</text></g><path d=\"M45 195 L300 195 M45 195 L45 25\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M300 190 L310 195 L300 200 Z M40 26 L45 16 L50 26 Z\" fill=\"#0f172a\"/><text x=\"316\" y=\"230\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C (mmol·L⁻¹)</text><text x=\"55\" y=\"16\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">G (mS)</text><path d=\"M45 195 L285 35\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><g fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.5\"><circle cx=\"105\" cy=\"155\" r=\"4.5\"/><circle cx=\"165\" cy=\"115\" r=\"4.5\"/><circle cx=\"225\" cy=\"75\" r=\"4.5\"/><circle cx=\"285\" cy=\"35\" r=\"4.5\"/></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "5,0 mol·L⁻¹",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite passe par l'origine et par le point (8 ; 1,6), donc k = 1,6 / 8 = 0,20 mS·L·mmol⁻¹ ; 1,00 mS est dans la gamme, et C = G / k = 1,00 / 0,20 = 5,0 mmol·L⁻¹, soit 5,0·10⁻³ mol·L⁻¹ ✓. Lire la valeur 1,00 de G comme une concentration donne 1,0·10⁻³ mol·L⁻¹ ; multiplier G par k donne 2,0·10⁻⁴ mol·L⁻¹ ; et 5,0 mol·L⁻¹ oublie que l'axe est gradué en mmol·L⁻¹.",
+      "difficulty": 2
+    }
+  ]
+}
