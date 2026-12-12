@@ -128,27 +128,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "A et B sont les points d'affixes z_A = −i√2 et z_B = −1 + i√2, (𝒞) est le cercle de diamètre [AB] et Δ la médiatrice de [AB]. La droite Δ coupe (𝒞) en deux points, dont E d'affixe z_E = (√2 − 1/2) + (1/2)i. Quelle est l'affixe de l'autre point d'intersection F ?",
+      "prompt": "A et B sont les points d'affixes z_A = −i√2 et z_B = −1 + i√2. Le point F, distinct de A et de B, a une affixe z_F qui vérifie :\n(z_F + 1 − i√2)/(z_F + i√2) = i\nQuelle est l'affixe de F ?",
       "options": [
         {
           "id": "a",
-          "text": "(−1/2 − √2) + (1/2)i"
+          "text": "−1/2 + (√2 − 1/2)i"
         },
         {
           "id": "b",
-          "text": "(1/2 − √2) − (1/2)i"
+          "text": "−1/2 + (√2 + 1/2)i"
         },
         {
           "id": "c",
-          "text": "(−1/2 − √2) − (1/2)i"
+          "text": "−1/2 − √2 − (1/2)i"
         },
         {
           "id": "d",
-          "text": "(√2 − 1/2) − (1/2)i"
+          "text": "√2 − 1/2 + (1/2)i"
         }
       ],
       "correctOption": "c",
-      "explanation": "La médiatrice Δ passe par le milieu Ω de [AB], qui est le centre de (𝒞) : z_Ω = (z_A + z_B)/2 = −1/2. Les deux points communs à Δ et (𝒞) sont donc diamétralement opposés, et Ω est le milieu de [EF] : z_F = 2z_Ω − z_E = −1 − (√2 − 1/2) − (1/2)i = (−1/2 − √2) − (1/2)i ✓. Le piège courant : le conjugué (√2 − 1/2) − (1/2)i est le symétrique de E par rapport à l'axe des réels, il est sur (𝒞) mais pas sur Δ ; l'opposé (1/2 − √2) − (1/2)i est le symétrique de E par rapport à O ; oublier de changer le signe de la partie imaginaire de z_E dans 2z_Ω − z_E donne (−1/2 − √2) + (1/2)i, un point de (𝒞) qui n'est pas sur Δ.",
+      "explanation": "On a z_F + 1 − i√2 = i(z_F + i√2) = i z_F + i²√2 = i z_F − √2, donc (1 − i)z_F = −1 − √2 + i√2. On multiplie par (1 + i)/2, l'inverse de 1 − i : z_F = (−1 − √2 + i√2)(1 + i)/2 = (−1 − 2√2 − i)/2 = −1/2 − √2 − (1/2)i ✓. Le piège courant : écrire i × i√2 = +√2, en oubliant que i² = −1, mène à −1/2 + (√2 − 1/2)i ; diviser par 1 − i en multipliant par (1 − i)/2 au lieu de (1 + i)/2 mène à −1/2 + (√2 + 1/2)i ; résoudre le quotient égal à −i au lieu de i mène à √2 − 1/2 + (1/2)i.",
       "difficulty": 3
     }
   ]

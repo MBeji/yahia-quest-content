@@ -95,11 +95,11 @@
       "options": [
         {
           "id": "a",
-          "text": "centre I(3 ; 0 ; 4) et rayon 3"
+          "text": "centre (3 ; 0 ; 4) et rayon 3"
         },
         {
           "id": "b",
-          "text": "centre I(3 ; 0 ; 4) et rayon 9",
+          "text": "centre (3 ; 0 ; 4) et rayon 9",
           "misconceptionTag": "math.vec.distance-sans-racine"
         },
         {
@@ -141,7 +141,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0), C(6/5 ; 0 ; 2/5) et I(3 ; 0 ; 4) ; le triangle IAB est rectangle en A et le triangle ICB est rectangle en C. Soit J le milieu de [IB] et S′ la sphère de centre J et de rayon IB/2. Pourquoi les points A et C appartiennent-ils à S′ ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0), C(6/5 ; 0 ; 2/5) et I(3 ; 0 ; 4). Soit J le milieu de [IB] et S′ la sphère de centre J et de rayon IB/2. Quel argument prouve que les points A et C appartiennent à S′ ?",
       "options": [
         {
           "id": "a",
@@ -157,12 +157,12 @@
         },
         {
           "id": "d",
-          "text": "IAB et ICB sont rectangles en I",
+          "text": "IA⃗ . IB⃗ = 0 et IC⃗ . IB⃗ = 0",
           "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
         }
       ],
       "correctOption": "a",
-      "explanation": "La sphère de centre J et de rayon IB/2 est la sphère de diamètre [IB] : c'est l'ensemble des points M tels que MI⃗ . MB⃗ = 0. Les triangles étant rectangles en A et en C, on a AI⃗ . AB⃗ = 0 et CI⃗ . CB⃗ = 0 : A et C sont sur S′ ✓, comme I et B, extrémités du diamètre. Le piège courant est de placer l'angle droit au sommet I, commun aux deux triangles : c'est le sommet opposé à l'hypoténuse [IB] qui compte. Être dans le plan (ABC) ne dit rien de la distance à J ; et le fait que J soit le milieu de [IB] donne JI = JB, pas JA = JC.",
+      "explanation": "La sphère de centre J et de rayon IB/2 est la sphère de diamètre [IB] : c'est l'ensemble des points M tels que MI⃗ . MB⃗ = 0. Or AI⃗(1 ; 2 ; 2) . AB⃗(0 ; 2 ; −2) = 0 + 4 − 4 = 0 et CI⃗(9/5 ; 0 ; 18/5) . CB⃗(4/5 ; 0 ; −2/5) = 36/25 − 36/25 = 0 : A et C sont sur S′ ✓, comme I et B, extrémités du diamètre. Le piège courant est de placer l'angle droit au sommet I, commun aux deux triangles : IA⃗ . IB⃗ = 9 ≠ 0, l'angle droit n'est pas en I ; c'est le sommet opposé au diamètre [IB] qui compte. Être dans le plan (ABC) ne dit rien de la distance à J ; et le fait que J soit le milieu de [IB] donne JI = JB, pas JA = JC.",
       "difficulty": 3
     },
     {

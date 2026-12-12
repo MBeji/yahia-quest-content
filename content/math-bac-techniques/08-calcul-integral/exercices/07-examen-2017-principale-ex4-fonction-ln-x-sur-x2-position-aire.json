@@ -151,11 +151,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nPour tout λ > 1, la partie du plan comprise entre (C) et la courbe de x ↦ 1/x, de x = 1 à x = λ, a une aire I_λ égale à ∫ de 1 à λ de (ln x)/x² dx. Vers quelle valeur I_λ tend-il quand λ tend vers +∞ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nPour tout λ > 1, on note I_λ l'aire, en u.a, de la partie du plan comprise entre (C) et la courbe de x ↦ 1/x, de x = 1 à x = λ. Vers quelle valeur I_λ tend-il quand λ tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "−∞"
+          "text": "1/2"
         },
         {
           "id": "b",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Le calcul par parties donne I_λ = 1 − (1/λ) − (ln λ)/λ. Quand λ → +∞, 1/λ → 0 et (ln λ)/λ → 0 (croissances comparées), donc I_λ → 1 ✓ : la partie illimitée entre (C) et (Γ), à droite de x = 1, a une aire finie de 1 u.a. La réponse 0 retient la limite de l'intégrande et non celle de l'intégrale. Le piège courant est de penser qu'une partie illimitée a forcément une aire infinie.",
+      "explanation": "Le calcul par parties donne I_λ = 1 − (1/λ) − (ln λ)/λ. Quand λ → +∞, 1/λ → 0 et (ln λ)/λ → 0 (croissances comparées), donc I_λ → 1 ✓ : la partie illimitée entre (C) et (Γ), à droite de x = 1, a une aire finie de 1 u.a. La réponse 0 retient la limite de l'intégrande et non celle de l'intégrale. La valeur 1/2 vient d'une primitive de 1/x² prise égale à −1/(2x) au lieu de −1/x. Le piège courant est de penser qu'une partie illimitée a forcément une aire infinie.",
       "difficulty": 3
     }
   ]

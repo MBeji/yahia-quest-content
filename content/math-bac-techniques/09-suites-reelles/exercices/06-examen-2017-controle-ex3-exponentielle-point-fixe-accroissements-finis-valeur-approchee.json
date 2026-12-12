@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (4/5)(x + e^(−x))\nSa dérivée est f′(x) = (4/5)(1 − e^(−x)). Pour tout réel x ≥ 0, quel encadrement de 1 − e^(−x) est vrai ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (4/5)(x + e^(−x))\nPour tout réel x ≥ 0, quel encadrement de 1 − e^(−x) est vrai ?",
       "options": [
         {
           "id": "a",
@@ -52,7 +52,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour x ≥ 0, −x ≤ 0, donc 0 < e^(−x) ≤ e⁰ = 1. En multipliant par −1, l'ordre s'inverse : −1 ≤ −e^(−x) < 0 ; en ajoutant 1 : 0 ≤ 1 − e^(−x) < 1 ✓. Multiplié par 4/5 > 0, cet encadrement donne 0 ≤ f′(x) < 4/5, donc 0 ≤ f′(x) ≤ 4/5. Le piège courant : garder chaque borne à sa place en changeant de signe. La borne stricte « 0 < e^(−x) » devient « 1 − e^(−x) < 1 », et la borne large « e^(−x) ≤ 1 » devient « 0 ≤ 1 − e^(−x) » : écrire 0 < 1 − e^(−x) est faux en x = 0. Ajouter e^(−x) au lieu de le retrancher donne 1 < … ≤ 2, et 4/5 borne f′(x), pas 1 − e^(−x) (pour x = 5, 1 − e^(−5) dépasse 0,99).",
+      "explanation": "Pour x ≥ 0, −x ≤ 0, donc 0 < e^(−x) ≤ e⁰ = 1. En multipliant par −1, l'ordre s'inverse : −1 ≤ −e^(−x) < 0 ; en ajoutant 1 : 0 ≤ 1 − e^(−x) < 1 ✓. C'est cet encadrement qui permet de borner la dérivée de f sur ℝ₊. Le piège courant : garder chaque borne à sa place en changeant de signe. La borne stricte « 0 < e^(−x) » devient « 1 − e^(−x) < 1 », et la borne large « e^(−x) ≤ 1 » devient « 0 ≤ 1 − e^(−x) » : écrire 0 < 1 − e^(−x) est faux en x = 0. Ajouter e^(−x) au lieu de le retrancher donne 1 < … ≤ 2, et 4/5 borne f′(x), pas 1 − e^(−x) (pour x = 5, 1 − e^(−5) dépasse 0,99).",
       "difficulty": 2
     },
     {
@@ -149,7 +149,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "uₙ et α appartiennent à ℝ₊, intervalle où |f′(x)| ≤ 4/5 : l'inégalité des accroissements finis donne |f(uₙ) − f(α)| ≤ (4/5)|uₙ − α|. Comme f(uₙ) = uₙ₊₁ et f(α) = α, on obtient |uₙ₊₁ − α| ≤ (4/5)|uₙ − α| ✓. Le piège courant : le théorème des accroissements finis fournit un réel c, inconnu, strictement compris entre uₙ et α, et non c = α ; l'inégalité f(x) ≤ (4/5)x est fausse (f(0) = 4/5 > 0), car une borne de f′ majore des écarts entre deux images, pas les valeurs de f ; et la croissance de f ne dit rien de la taille des écarts.",
+      "explanation": "uₙ et α appartiennent à ℝ₊, intervalle où |f′(x)| ≤ 4/5 : l'inégalité des accroissements finis donne |f(uₙ) − f(α)| ≤ (4/5)|uₙ − α|. Comme f(uₙ) = uₙ₊₁ et f(α) = α, on obtient |uₙ₊₁ − α| ≤ (4/5)|uₙ − α| ✓. Le piège courant : le théorème des accroissements finis fournit un réel c, inconnu, strictement compris entre uₙ et α, et non c = α ; l'inégalité f(x) ≤ (4/5)x est fausse (f(1) ≈ 1,09 > 4/5), car une borne de f′ majore des écarts entre deux images, pas les valeurs de f ; et la croissance de f ne dit rien de la taille des écarts.",
       "difficulty": 3
     },
     {

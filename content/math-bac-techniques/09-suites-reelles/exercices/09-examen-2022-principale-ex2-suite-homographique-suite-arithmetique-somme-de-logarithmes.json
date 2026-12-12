@@ -4,7 +4,7 @@
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
-  "displayOrder": 10,
+  "displayOrder": 9,
   "questions": [
     {
       "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn démontre par récurrence que uₙ > 1 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
@@ -15,7 +15,7 @@
         },
         {
           "id": "b",
-          "text": "Si uₙ > 1, alors uₙ₊₁ − 1 = (uₙ − 1)/uₙ est le quotient de deux nombres strictement positifs, donc uₙ₊₁ > 1."
+          "text": "Si uₙ > 1, alors 2uₙ − 1 > uₙ > 0, donc uₙ₊₁ = (2uₙ − 1)/uₙ > 1."
         },
         {
           "id": "c",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Si uₙ > 1, alors uₙ₊₁ − 1 = (2uₙ − 1 − uₙ)/uₙ = (uₙ − 1)/uₙ ; le numérateur et le dénominateur sont strictement positifs, donc uₙ₊₁ − 1 > 0, soit uₙ₊₁ > 1 ✓. Le piège courant : croire que le quotient de deux nombres supérieurs à 1 dépasse 1 (2 et 3 sont supérieurs à 1, mais 2/3 ne l'est pas) ; partir de uₙ₊₁ pour remonter à uₙ, ce qui démontre l'implication à l'envers ; ou conclure à partir de quelques termes calculés.",
+      "explanation": "Si uₙ > 1, alors (2uₙ − 1) − uₙ = uₙ − 1 > 0, donc 2uₙ − 1 > uₙ > 0 ; en divisant par uₙ > 0, on obtient uₙ₊₁ = (2uₙ − 1)/uₙ > 1 ✓. Le piège courant : croire que le quotient de deux nombres supérieurs à 1 dépasse 1 (2 et 3 sont supérieurs à 1, mais 2/3 ne l'est pas) ; partir de uₙ₊₁ > 1 pour remonter à uₙ > 1, ce qui démontre l'implication réciproque et non l'hérédité ; ou conclure à partir de quelques termes calculés.",
       "difficulty": 2
     },
     {
@@ -55,11 +55,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn sait que (uₙ) est décroissante et que uₙ > 1 pour tout n. Que peut-on dire de sa limite ?",
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn sait que (uₙ) est décroissante et que uₙ > 1 pour tout n. Quel raisonnement établit la limite de (uₙ) ?",
       "options": [
         {
           "id": "a",
-          "text": "(uₙ), décroissante et minorée par 1, converge ; sa limite est son minorant 1."
+          "text": "(uₙ), décroissante et minorée par 1, converge, et une suite minorée tend vers son minorant : ℓ = 1."
         },
         {
           "id": "b",
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout n ∈ ℕ, uₙ = (n + 2)/(n + 1). On pose Sₙ = ln(u₀) + ln(u₁) + … + ln(uₙ). Que vaut S₁ ?",
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ, uₙ₊₁ = (2uₙ − 1)/uₙ. On pose Sₙ = ln(u₀) + ln(u₁) + … + ln(uₙ). Que vaut S₁ ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "S₁ = ln(u₀) + ln(u₁) = ln 2 + ln(3/2) = ln(2 × 3/2) = ln 3 ✓. Le piège courant : transformer la somme des logarithmes en logarithme de la somme, ln(2 + 3/2) = ln(7/2) ; ne garder que le terme ln(u₁) ; ou ajouter le terme ln(u₂) = ln(4/3), alors que S₁ ne compte que deux termes.",
+      "explanation": "u₁ = (2u₀ − 1)/u₀ = (4 − 1)/2 = 3/2, donc S₁ = ln(u₀) + ln(u₁) = ln 2 + ln(3/2) = ln(2 × 3/2) = ln 3 ✓. Le piège courant : transformer la somme des logarithmes en logarithme de la somme, ln(2 + 3/2) = ln(7/2) ; ne garder que le terme ln(u₁) ; ou ajouter le terme ln(u₂), avec u₂ = (2 × 3/2 − 1)/(3/2) = 4/3, ce qui donne ln 4, alors que S₁ ne compte que deux termes.",
       "difficulty": 3
     },
     {

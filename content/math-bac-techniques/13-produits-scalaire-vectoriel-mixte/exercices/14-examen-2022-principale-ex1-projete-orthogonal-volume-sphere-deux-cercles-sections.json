@@ -53,7 +53,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On a AB⃗(−1 ; 0 ; 1), AC⃗(2 ; 2 ; −4) et AB⃗ ∧ AC⃗ = (0 − 2 ; 2 − 4 ; −2 − 0) = (−2 ; −2 ; −2). Avec AE⃗(2 ; 1 ; 3), le produit mixte vaut −4 − 2 − 6 = −12, et V = |−12|/6 = 2 ✓. Par la base : l'aire de ABC vaut ‖AB⃗ ∧ AC⃗‖/2 = √3, la hauteur vaut 2√3, et (1/3) × √3 × 2√3 = 2. Le piège courant est d'oublier la moitié dans l'aire du triangle, ce qui donne 4. La valeur 12 oublie la division par 6 ; 1 divise une fois de trop par 2.",
+      "explanation": "On a AB⃗(−1 ; 0 ; 1), AC⃗(2 ; 2 ; −4) et AB⃗ ∧ AC⃗ = (0 − 2 ; 2 − 4 ; −2 − 0) = (−2 ; −2 ; −2). Avec AE⃗(2 ; 1 ; 3), le produit mixte vaut −4 − 2 − 6 = −12, et V = |−12|/6 = 2 ✓. Le piège courant est d'oublier la moitié de l'aire du triangle ABC dans V = (1/3) × aire × hauteur : cela revient à diviser le produit mixte par 3 au lieu de 6, ce qui donne 4. La valeur 12 oublie la division par 6 ; 1 divise une fois de trop par 2.",
       "difficulty": 2
     },
     {
@@ -82,16 +82,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S a pour centre E(1 ; 0 ; 2) et pour rayon √14 ; le plan P d'équation x + y + z + 3 = 0 la coupe suivant un cercle ζ₁. Calcule le rayon de ζ₁. Donne la valeur décimale arrondie au centième.",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0) et C(1 ; 1 ; −5). Calcule l'aire du triangle ABC, en unités d'aire. Donne la valeur décimale arrondie au centième.",
       "answerKey": {
-        "value": 1.41,
+        "value": 1.73,
         "tolerance": 0.01
       },
-      "explanation": "La distance du centre au plan vaut d = |1 + 0 + 2 + 3|/√3 = 6/√3 = 2√3, donc d² = 12. Le rayon vaut √(R² − d²) = √(14 − 12) = √2 ≈ 1,41 ✓. Le piège courant est d'écrire r = R − d = √14 − 2√3, environ 0,28.",
+      "explanation": "On a AB⃗(−1 ; 0 ; 1) et AC⃗(2 ; 2 ; −4), d'où AB⃗ ∧ AC⃗ = (0 × (−4) − 1 × 2 ; 1 × 2 − (−1) × (−4) ; (−1) × 2 − 0 × 2) = (−2 ; −2 ; −2) = −2N⃗, avec N⃗(1 ; 1 ; 1). Ce vecteur n'est pas nul : A, B et C ne sont pas alignés. L'aire du triangle vaut la moitié de sa norme : ‖AB⃗ ∧ AC⃗‖/2 = 2√3/2 = √3 ≈ 1,73 ✓. Le piège courant est d'oublier la moitié : 2√3 ≈ 3,46 est l'aire du parallélogramme construit sur AB⃗ et AC⃗.",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S de centre E(1 ; 0 ; 2) et de rayon √14 coupe le plan P d'équation x + y + z + 3 = 0 suivant le cercle ζ₁ de centre H(−1 ; −2 ; 0) et de rayon √2. Quel argument prouve que A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0) sont sur ζ₁ ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S d'équation x² + y² + z² − 2x − 4z − 9 = 0 coupe le plan P d'équation x + y + z + 3 = 0 suivant le cercle ζ₁ de centre H(−1 ; −2 ; 0) et de rayon √2. Quel argument prouve que A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0) sont sur ζ₁ ?",
       "options": [
         {
           "id": "a",
@@ -107,11 +107,11 @@
         },
         {
           "id": "d",
-          "text": "EA = EB, car E est équidistant de A et B"
+          "text": "A et B sont à la même distance du centre de S"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un point est sur ζ₁ s'il est dans P et à distance √2 de H. A donne −1 − 1 − 1 + 3 = 0 et B donne −2 − 1 + 0 + 3 = 0 ; HA⃗(0 ; 1 ; −1) et HB⃗(−1 ; 1 ; 0) donnent HA = HB = √2 ✓. Le piège courant est de ne vérifier qu'une condition : être dans P ne place pas sur le cercle, et HA = HB sans la valeur √2 non plus. EA = EB dit seulement que A et B sont à même distance du centre de la sphère.",
+      "explanation": "Un point est sur ζ₁ s'il est dans P et à distance √2 de H. A donne −1 − 1 − 1 + 3 = 0 et B donne −2 − 1 + 0 + 3 = 0 ; HA⃗(0 ; 1 ; −1) et HB⃗(−1 ; 1 ; 0) donnent HA = HB = √2 ✓. Le piège courant est de ne vérifier qu'une condition : être dans P ne place pas sur le cercle, et HA = HB sans la valeur √2 non plus. Être à la même distance du centre de S place A et B sur une même sphère de ce centre, pas dans P.",
       "difficulty": 3
     },
     {
@@ -163,7 +163,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S de centre E(1 ; 0 ; 2) et de rayon √14 contient les points A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0). Elle coupe le plan P d'équation x + y + z + 3 = 0 suivant un cercle ζ₁ et le plan Q d'équation x − 5y + z − 3 = 0 suivant un cercle ζ₂ ; les plans P et Q se coupent suivant la droite (AB). Quelle est l'intersection de ζ₁ et ζ₂ ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S d'équation x² + y² + z² − 2x − 4z − 9 = 0 contient les points A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0). Elle coupe le plan P d'équation x + y + z + 3 = 0 suivant un cercle ζ₁ et le plan Q d'équation x − 5y + z − 3 = 0 suivant un cercle ζ₂ ; les plans P et Q se coupent suivant la droite (AB). Quelle est l'intersection de ζ₁ et ζ₂ ?",
       "options": [
         {
           "id": "a",

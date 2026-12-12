@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 1 ⭐⭐⭐⭐ : produit vectoriel, plan, triangle rectangle, cercle circonscrit, volume d'un tétraèdre et sphère",
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 1 ⭐⭐⭐⭐ : produit vectoriel, plan, nature d'un triangle, cercle circonscrit, volume d'un tétraèdre et sphère",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -80,27 +80,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1). Soit I(2 ; 1 ; 0) et ζ le cercle du plan (ABC) de centre I et de rayon √3. Qu'est-ce qui garantit que ζ est le cercle circonscrit au triangle ABC ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1), C(3 ; 2 ; 1) et I(2 ; 1 ; 0), milieu de [BC]. Le cercle ζ du plan (ABC) de centre I et de rayon √3 = BC/2 passe par B et par C. Qu'est-ce qui garantit qu'il passe aussi par A ?",
       "options": [
         {
           "id": "a",
-          "text": "[BC] est l'hypoténuse et I son milieu"
+          "text": "le triangle ABC est rectangle en A"
         },
         {
           "id": "b",
-          "text": "I est le milieu du segment [BC] de ABC"
+          "text": "le point A appartient au plan (ABC)"
         },
         {
           "id": "c",
-          "text": "ABC est rectangle, de sommet A"
+          "text": "le triangle ABC est isocèle en A"
         },
         {
           "id": "d",
-          "text": "le point I est dans le plan de ABC"
+          "text": "la droite (AI) est perpendiculaire à la droite (BC)"
         }
       ],
       "correctOption": "a",
-      "explanation": "AB⃗ . AC⃗ = 0 : ABC est rectangle en A, d'hypoténuse [BC]. Le cercle circonscrit à un triangle rectangle a pour diamètre l'hypoténuse : son centre est le milieu de [BC], ((1 + 3)/2 ; (0 + 2)/2 ; (−1 + 1)/2) = (2 ; 1 ; 0) = I, et son rayon BC/2 = 2√3/2 = √3 ✓. Le piège courant est de ne retenir qu'un des deux faits : le milieu de [BC] n'est équidistant de A que parce que l'angle en A est droit, et l'angle droit seul ne dit pas où est le centre. Être dans le plan est nécessaire, pas suffisant.",
+      "explanation": "AB⃗ . AC⃗ = 0 × 2 + (−2) × 0 + (−2) × 0 = 0 : ABC est rectangle en A, donc A est sur le cercle de diamètre [BC], de centre I et de rayon BC/2 = 2√3/2 = √3 ✓ ; contrôle : AI⃗ = (1 ; −1 ; −1), IA = √3. Le piège courant : appartenir au plan (ABC) est nécessaire mais ne fixe pas IA ; ABC n'est pas isocèle en A (AB = 2√2, AC = 2), et un point équidistant de B et de C est sur le plan médiateur de [BC], pas forcément sur le cercle ; (AI) n'est pas perpendiculaire à (BC), car AI⃗ . BC⃗ = (1 ; −1 ; −1) . (2 ; 2 ; 2) = −2.",
       "difficulty": 3
     },
     {
@@ -169,11 +169,11 @@
         },
         {
           "id": "d",
-          "text": "au centre de la sphère S"
+          "text": "à l'intérieur de la sphère S si 2α² < √3, à l'extérieur sinon"
         }
       ],
       "correctOption": "a",
-      "explanation": "On complète les carrés : (x − 2)² + (y − 1)² + z² = 4 + 1 − 2 = 3. S est la sphère de centre I(2 ; 1 ; 0) et de rayon √3. Or IM_α² = 0² + (−α)² + α² = 2α², et pour 0 < |α| < 1 on a 2α² < 2 < 3 : M_α est à l'intérieur de S ✓. Le piège courant est de comparer IM_α² au rayon √3 au lieu de R² = 3, ou de prendre la constante 2 pour R². M_α n'est au centre que pour α = 0, exclu ici.",
+      "explanation": "On complète les carrés : (x − 2)² + (y − 1)² + z² = 4 + 1 − 2 = 3. S est la sphère de centre I(2 ; 1 ; 0) et de rayon √3. Or IM_α² = 0² + (−α)² + α² = 2α², et pour 0 < |α| < 1 on a 2α² < 2 < 3 : M_α est à l'intérieur de S ✓. Le piège courant est de comparer IM_α² = 2α² au rayon √3 au lieu de R² = 3, ce qui ferait sortir M_α de S pour |α| proche de 1 ; être sur S exigerait 2α² = 3, soit |α| = √6/2 > 1 ; être à l'extérieur, 2α² > 3.",
       "difficulty": 3
     }
   ]

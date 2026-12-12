@@ -1,11 +1,35 @@
 {
-  "title": "🏛️ Bac 2023 · session principale · Exercice 2 ⭐⭐⭐ : aire, distance à un plan, volume, sphère, section plane et sphères S_m",
+  "title": "🏛️ Bac 2023 · session principale · Exercice 2 ⭐⭐⭐ : vecteur normal, aire, distance à un plan, volume, sphère, section plane et sphères S_m",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 16,
   "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; −2 ; 3), B(1 ; 0 ; 5) et C(3 ; −2 ; 3). Quel vecteur est normal au plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; 1 ; −1)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 0 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 1 ; −1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un vecteur normal est orthogonal à AB⃗(0 ; 2 ; 2) et à AC⃗(2 ; 0 ; 0). AB⃗ ∧ AC⃗ = (0 ; 4 ; −4) = 4(0 ; 1 ; −1) ✓ ; contrôle : 0 + 2 − 2 = 0 et 0 + 0 + 0 = 0. Le piège courant est de prendre un vecteur du plan pour un vecteur normal : (0 ; 1 ; 1) est colinéaire à AB⃗ et (1 ; 0 ; 0) à AC⃗. Le vecteur (1 ; 1 ; −1) est orthogonal à AB⃗ mais pas à AC⃗ : une seule direction du plan ne suffit pas.",
+      "difficulty": 2
+    },
     {
       "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; −2 ; 3), B(1 ; 0 ; 5) et C(3 ; −2 ; 3). Quelle est l'aire du triangle ABC ?",
       "options": [
@@ -29,30 +53,6 @@
       ],
       "correctOption": "a",
       "explanation": "On a AB⃗(0 ; 2 ; 2) et AC⃗(2 ; 0 ; 0), d'où AB⃗ ∧ AC⃗ = (2 × 0 − 2 × 0 ; 2 × 2 − 0 × 0 ; 0 × 0 − 2 × 2) = (0 ; 4 ; −4), de norme √32 = 4√2. L'aire du triangle vaut la moitié : 2√2 ✓. Le piège courant est d'oublier la moitié (4√2, aire du parallélogramme) ou d'oublier la racine dans la norme : 32/2 = 16, et la moitié de 16 donne 8.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; −2 ; 3), B(1 ; 0 ; 5) et C(3 ; −2 ; 3). Quel vecteur est normal au plan (ABC) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(0 ; 1 ; −1)"
-        },
-        {
-          "id": "b",
-          "text": "(0 ; 1 ; 1)"
-        },
-        {
-          "id": "c",
-          "text": "(1 ; 0 ; 0)"
-        },
-        {
-          "id": "d",
-          "text": "(1 ; 1 ; −1)"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Un vecteur normal est orthogonal à AB⃗(0 ; 2 ; 2) et à AC⃗(2 ; 0 ; 0). AB⃗ ∧ AC⃗ = (0 ; 4 ; −4) = 4(0 ; 1 ; −1) ✓ ; contrôle : 0 + 2 − 2 = 0 et 0 + 0 + 0 = 0. Le piège courant est de prendre un vecteur du plan pour un vecteur normal : (0 ; 1 ; 1) est colinéaire à AB⃗ et (1 ; 0 ; 0) à AC⃗. Le vecteur (1 ; 1 ; −1) est orthogonal à AB⃗ mais pas à AC⃗ : une seule direction du plan ne suffit pas.",
       "difficulty": 2
     },
     {

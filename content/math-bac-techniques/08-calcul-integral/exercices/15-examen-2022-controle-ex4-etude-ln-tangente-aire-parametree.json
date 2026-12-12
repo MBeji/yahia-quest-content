@@ -56,6 +56,30 @@
       "difficulty": 1
     },
     {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuelle est l'expression de la dérivée f′(x), pour x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1 + 2(ln x − 1)/x²"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1 + 2(1 − ln x)/x²"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 2(1 − ln x)/x²"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1 + 2/x²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le quotient (ln x)/x se dérive par (u/v)′ = (u′v − uv′)/v² avec u = ln x et v = x : ((1/x) × x − ln x × 1)/x² = (1 − ln x)/x². Avec la dérivée 1 du terme x, f′(x) = 1 + 2(1 − ln x)/x² ✓, soit encore (x² + 2 − 2 ln x)/x². 1 + 2(ln x − 1)/x² inverse l'ordre u′v − uv′ du numérateur ; 2(1 − ln x)/x² oublie la dérivée 1 du terme x ; et 1 + 2/x² dérive (ln x)/x comme (1/x)/1, en dérivant séparément numérateur et dénominateur.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuel est le sens de variation de f sur ]0 ; +∞[ ?",
       "options": [
         {
@@ -76,7 +100,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La dérivée de (ln x)/x est (1 − ln x)/x², donc f′(x) = 1 + 2(1 − ln x)/x² = (x² + 2 − 2 ln x)/x² = g(x)/x², avec g(x) = x² + 2 − 2 ln x. Le minimum de g sur ]0 ; +∞[ est g(1) = 3 > 0, donc f′(x) > 0 : f est strictement croissante sur ]0 ; +∞[ ✓. Recopier les variations de g, c'est confondre le signe de g′ avec celui de g ; oublier la dérivée 1 du terme x laisse f′(x) = 2(1 − ln x)/x², du signe de 1 − ln x, d'où un changement de sens en e.",
+      "explanation": "La dérivée de (ln x)/x est (1 − ln x)/x², donc f′(x) = 1 + 2(1 − ln x)/x² = (x² + 2 − 2 ln x)/x² = g(x)/x², avec g(x) = x² + 2 − 2 ln x. Le minimum de g sur ]0 ; +∞[ est g(1) = 3 > 0, donc f′(x) > 0 : f est strictement croissante sur ]0 ; +∞[ ✓. Recopier les variations de g, c'est confondre le signe de g′ avec celui de g ; oublier la dérivée 1 du terme x laisse f′(x) = 2(1 − ln x)/x², du signe de 1 − ln x, d'où un changement de sens en e ; et « décroissante puis croissante autour de e » lit en plus ce signe de 1 − ln x à l'envers.",
       "difficulty": 2
     },
     {
@@ -101,30 +125,6 @@
       ],
       "correctOption": "d",
       "explanation": "f(x) − x = (2 ln x)/x a le signe de ln x, car 2/x > 0 : négatif sur ]0 ; 1[, nul en 1 et positif sur ]1 ; +∞[. (C) est donc au-dessous de Δ sur ]0 ; 1[, la coupe au point (1 ; 1) et est au-dessus sur ]1 ; +∞[ ✓. De plus (2 ln x)/x → 0 en +∞ : Δ est asymptote à (C). Le piège courant est de croire (2 ln x)/x toujours positif ; et le seuil n'est pas e : ln x s'annule en 1.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuelle est l'expression de la dérivée f′(x), pour x > 0 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "f′(x) = 1 + 2(ln x − 1)/x²"
-        },
-        {
-          "id": "b",
-          "text": "f′(x) = 1 + 2(1 − ln x)/x²"
-        },
-        {
-          "id": "c",
-          "text": "f′(x) = 2(1 − ln x)/x²"
-        },
-        {
-          "id": "d",
-          "text": "f′(x) = 1 + 2/x²"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Le quotient (ln x)/x se dérive par (u/v)′ = (u′v − uv′)/v² avec u = ln x et v = x : ((1/x) × x − ln x × 1)/x² = (1 − ln x)/x². Avec la dérivée 1 du terme x, f′(x) = 1 + 2(1 − ln x)/x² ✓, soit encore (x² + 2 − 2 ln x)/x². 1 + 2(ln x − 1)/x² inverse l'ordre u′v − uv′ du numérateur ; 2(1 − ln x)/x² oublie la dérivée 1 du terme x ; et 1 + 2/x² dérive (ln x)/x comme (1/x)/1, en dérivant séparément numérateur et dénominateur.",
       "difficulty": 2
     },
     {
@@ -208,7 +208,7 @@
         },
         {
           "id": "b",
-          "text": "λ = e^(√2)",
+          "text": "λ = e^(√2) seulement, car λ > 0",
           "misconceptionTag": "math.num.racine-carree-negative-oubliee"
         },
         {
@@ -217,11 +217,11 @@
         },
         {
           "id": "d",
-          "text": "λ = −e^(√2) ou λ = e^(√2)"
+          "text": "λ = e^(−1) ou λ = e^(1)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec la primitive (ln x)² de (2 ln x)/x, I(λ) = (ln λ)², que λ soit plus grand ou plus petit que 1. I(λ) = 2 ⟺ (ln λ)² = 2 ⟺ ln λ = √2 ou ln λ = −√2 ⟺ λ = e^(√2) ou λ = e^(−√2) ✓. Les deux valeurs sont inverses l'une de l'autre, comme le prévoit I(1/λ) = (−ln λ)² = I(λ). Le piège courant est d'oublier la racine négative de (ln λ)² = 2 ; résoudre ln λ = ±2 oublie la racine carrée ; et −e^(√2) n'est pas un réel strictement positif.",
+      "explanation": "Avec la primitive (ln x)² de (2 ln x)/x, I(λ) = (ln λ)², que λ soit plus grand ou plus petit que 1. I(λ) = 2 ⟺ (ln λ)² = 2 ⟺ ln λ = √2 ou ln λ = −√2 ⟺ λ = e^(√2) ou λ = e^(−√2) ✓. Les deux valeurs sont inverses l'une de l'autre, comme le prévoit I(1/λ) = (−ln λ)² = I(λ). Le piège courant est d'écarter e^(−√2) au nom de λ > 0, alors que e^(−√2) est strictement positif : c'est ln λ qui est négatif, pas λ ; e^(±2) vient de (ln λ)²/2 = 2 et e^(±1) de 2(ln λ)² = 2, deux primitives fausses de (2 ln x)/x.",
       "difficulty": 3
     }
   ]

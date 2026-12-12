@@ -32,7 +32,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nQuelles sont les limites de f(x) quand x tend vers 0 par valeurs supérieures, puis quand x tend vers +∞ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nQuelles sont les limites de f(x) quand x tend vers 0 par valeurs supérieures, puis quand x tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -56,7 +56,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nQuel est le sens de variation de f sur ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nQuel est le sens de variation de f sur ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -80,7 +80,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nQuel est le signe de f(x) suivant les valeurs de x ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nQuel est le signe de f(x) suivant les valeurs de x ?",
       "options": [
         {
           "id": "a",
@@ -104,7 +104,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nOn admet que, pour tout x > 0, ln(g(x)) = x − f(x), où g(x) = eˣ/(eˣ − 1). Quelle est la position de (Γ) par rapport à la droite Δ d'équation y = x, et pourquoi ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nOn admet que, pour tout x > 0, ln(g(x)) = x − f(x), où g(x) = eˣ/(eˣ − 1). Quelle est la position de (Γ) par rapport à la droite Δ d'équation y = x, et pourquoi ?",
       "options": [
         {
           "id": "a",
@@ -128,7 +128,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nSoit g(x) = eˣ/(eˣ − 1), et h la fonction définie sur ]0 ; +∞[ par h(x) = f(x) − g(x). On admet que g′(x) < 0 sur ]0 ; +∞[, que h tend vers −∞ en 0⁺ et vers +∞ en +∞, et que f′ = g. Pourquoi l'équation f(x) = g(x) admet-elle une seule solution α dans ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nSoit g(x) = eˣ/(eˣ − 1), et h la fonction définie sur ]0 ; +∞[ par h(x) = f(x) − g(x). On admet que g′(x) < 0 sur ]0 ; +∞[, que h tend vers −∞ en 0⁺ et vers +∞ en +∞, et que f′ = g. Pourquoi l'équation f(x) = g(x) admet-elle une seule solution α dans ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -136,7 +136,7 @@
         },
         {
           "id": "b",
-          "text": "h est continue et strictement décroissante, car h′(x) = g′(x) − g(x) < 0, et elle va de −∞ à +∞"
+          "text": "h est continue et strictement croissante, car h′(x) = g(x) + g′(x) > 0, et elle va de −∞ à +∞"
         },
         {
           "id": "c",
@@ -148,11 +148,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "h′(x) = f′(x) − g′(x) = g(x) − g′(x). Or g(x) > 0 et g′(x) < 0, donc h′(x) > 0 : h est continue et strictement croissante sur ]0 ; +∞[, de −∞ à +∞. Elle réalise une bijection de ]0 ; +∞[ sur ℝ et 0 a un seul antécédent α ✓. Dériver f en f′ au lieu de g mène au mauvais signe de h′ ; g est décroissante, pas croissante ; et un changement de signe donne l'existence d'une solution (théorème des valeurs intermédiaires), pas son unicité.",
+      "explanation": "h′(x) = f′(x) − g′(x) = g(x) − g′(x). Or g(x) > 0 et g′(x) < 0, donc h′(x) > 0 : h est continue et strictement croissante sur ]0 ; +∞[, de −∞ à +∞. Elle réalise une bijection de ]0 ; +∞[ sur ℝ et 0 a un seul antécédent α ✓. Écrire h′ = g + g′ perd le signe moins de −g′ ; or g + g′ = eˣ(eˣ − 2)/(eˣ − 1)² est négatif sur ]0 ; ln 2[ ; g est décroissante, pas croissante ; et un changement de signe donne l'existence d'une solution (théorème des valeurs intermédiaires), pas son unicité.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nOn admet que, pour tout x > 0, e^(2x)/(eˣ − 1) = eˣ + eˣ/(eˣ − 1). Soit α un réel de ]1 ; 2[. Que vaut J = ∫ de ln 2 à α de e^(2x)/(eˣ − 1) dx ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nOn admet que, pour tout x > 0, e^(2x)/(eˣ − 1) = eˣ + eˣ/(eˣ − 1). Soit α un réel de ]1 ; 2[. Que vaut J = ∫ de ln 2 à α de e^(2x)/(eˣ − 1) dx ?",
       "options": [
         {
           "id": "a",
@@ -176,7 +176,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nSoit α un réel de ]1 ; 2[ et I = ∫ de ln 2 à α de eˣ ln(eˣ − 1) dx. On intègre par parties en posant u(x) = ln(eˣ − 1) et v′(x) = eˣ. Quelle égalité obtient-on ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nSoit α un réel de ]1 ; 2[ et I = ∫ de ln 2 à α de eˣ ln(eˣ − 1) dx. On intègre par parties en posant u(x) = ln(eˣ − 1) et v′(x) = eˣ. Quelle égalité obtient-on ?",
       "options": [
         {
           "id": "a",
@@ -200,7 +200,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i, j).\nSoit g(x) = eˣ/(eˣ − 1) et α l'unique réel de ]0 ; +∞[ tel que f(α) = g(α). Que vaut I = ∫ de ln 2 à α de eˣ ln(eˣ − 1) dx ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln(eˣ − 1), de courbe (Γ) dans un repère orthonormé (O, i⃗, j⃗).\nSoit g(x) = eˣ/(eˣ − 1) et α l'unique réel de ]0 ; +∞[ tel que f(α) = g(α). Que vaut I = ∫ de ln 2 à α de eˣ ln(eˣ − 1) dx ?",
       "options": [
         {
           "id": "a",
@@ -216,11 +216,11 @@
         },
         {
           "id": "d",
-          "text": "I = e^α"
+          "text": "I = 3"
         }
       ],
       "correctOption": "b",
-      "explanation": "Par parties (u = ln(eˣ − 1), v′ = eˣ), I = e^α f(α) − J avec J = ∫ de ln 2 à α de e^(2x)/(eˣ − 1) dx. Comme e^(2x)/(eˣ − 1) = eˣ + eˣ/(eˣ − 1), J = e^α + f(α) − 2. Donc I = e^α f(α) − e^α − f(α) + 2 = f(α)(e^α − 1) − e^α + 2. Or f(α) = g(α) = e^α/(e^α − 1), d'où f(α)(e^α − 1) = e^α et I = 2 ✓. Oublier la borne ln 2 dans J donne 0 ; −2 vient du signe inversé dans la formule de parties ; et e^α reste si l'on n'utilise pas f(α) = g(α).",
+      "explanation": "Par parties (u = ln(eˣ − 1), v′ = eˣ), I = e^α f(α) − J avec J = ∫ de ln 2 à α de e^(2x)/(eˣ − 1) dx. Comme e^(2x)/(eˣ − 1) = eˣ + eˣ/(eˣ − 1), J = e^α + f(α) − 2. Donc I = e^α f(α) − e^α − f(α) + 2 = f(α)(e^α − 1) − e^α + 2. Or f(α) = g(α) = e^α/(e^α − 1), d'où f(α)(e^α − 1) = e^α et I = 2 ✓. Oublier la borne ln 2 dans J donne 0 ; −2 vient d'écrire I = J − e^α f(α), formule des parties renversée ; et prendre f(ln 2) = 1 dans J, soit J = e^α + f(α) − 3, donne 3.",
       "difficulty": 3
     }
   ]

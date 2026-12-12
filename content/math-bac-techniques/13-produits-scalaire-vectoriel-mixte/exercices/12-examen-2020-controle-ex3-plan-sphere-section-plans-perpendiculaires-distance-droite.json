@@ -80,13 +80,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). La sphère S a pour centre I(3 ; −1 ; 2) et pour rayon 5 ; le plan P a pour équation 2x + 2y − z + 7 = 0. Le plan P coupe S suivant un cercle ζ. Calcule le rayon de ζ.",
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² − 6x + 2y − 4z − 11 = 0 et P le plan d'équation 2x + 2y − z + 7 = 0 ; P coupe S suivant un cercle ζ. Calcule le rayon de ζ.",
       "answerKey": {
         "value": 4,
         "tolerance": 0.001
       },
-      "explanation": "La distance du centre au plan vaut d = |6 − 2 − 2 + 7|/√(4 + 4 + 1) = 9/3 = 3. Le rayon du cercle vaut √(R² − d²) = √(25 − 9) = 4 ✓. Le piège courant est d'écrire r = R − d = 2, ou d'oublier la racine et de répondre 16.",
-      "difficulty": 2
+      "explanation": "On complète les carrés : (x − 3)² + (y + 1)² + (z − 2)² = 9 + 1 + 4 + 11 = 25, donc S a pour centre I(3 ; −1 ; 2) et pour rayon R = 5. La distance du centre au plan vaut d = |6 − 2 − 2 + 7|/√(4 + 4 + 1) = 9/3 = 3. Le rayon du cercle vaut √(R² − d²) = √(25 − 9) = 4 ✓. Le piège courant est d'écrire r = R − d = 2, ou d'oublier la racine et de répondre 16.",
+      "difficulty": 3
     },
     {
       "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x + 2y − z + 7 = 0 et Q le plan d'équation x − 2y − 2z + 11 = 0. Sur quoi s'appuie-t-on pour affirmer que les plans P et Q sont perpendiculaires ?",
@@ -177,11 +177,11 @@
         },
         {
           "id": "d",
-          "text": "(11/3 ; −7/3 ; 29/3)"
+          "text": "(−25/9 ; 8/9 ; 29/9)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le point le plus proche est le projeté orthogonal M de H sur Δ : HM⃗ . u⃗ = 0 avec u⃗(−2 ; 1 ; −2). Pour M(−1 − 2α ; α ; 5 − 2α), HM⃗ = (−2 − 2α ; α + 3 ; 2 − 2α), et HM⃗ . u⃗ = 4 + 4α + α + 3 − 4 + 4α = 9α + 3 = 0, donc α = −1/3 et M(−1/3 ; −1/3 ; 17/3) ✓. Le piège courant est une faute de signe qui donne α = 1/3, soit (−5/3 ; 1/3 ; 13/3). Le point (−1 ; 0 ; 5) est sur Δ (α = 0) mais n'est pas le pied de la perpendiculaire ; (11/3 ; −7/3 ; 29/3), obtenu pour α = −7/3, non plus : il donne HM⃗ . u⃗ = −18.",
+      "explanation": "Le point le plus proche est le projeté orthogonal M de H sur Δ : HM⃗ . u⃗ = 0 avec u⃗(−2 ; 1 ; −2). Pour M(−1 − 2α ; α ; 5 − 2α), HM⃗ = (−2 − 2α ; α + 3 ; 2 − 2α), et HM⃗ . u⃗ = 4 + 4α + α + 3 − 4 + 4α = 9α + 3 = 0, donc α = −1/3 et M(−1/3 ; −1/3 ; 17/3) ✓. Le piège courant est une faute de signe qui donne α = 1/3, soit (−5/3 ; 1/3 ; 13/3). Le point (−1 ; 0 ; 5) est sur Δ (α = 0) mais n'est pas le pied de la perpendiculaire ; (−25/9 ; 8/9 ; 29/9), obtenu pour α = 8/9, est le projeté orthogonal de O, et non de H, sur Δ.",
       "difficulty": 3
     }
   ]
