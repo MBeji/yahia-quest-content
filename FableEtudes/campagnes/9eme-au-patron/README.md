@@ -2,9 +2,9 @@
 
 Ce dossier rassemble ce qui vivait dans le scratchpad de la session « corriger 9eme cours programme »
 (fermée le 2026-10-12 à la fusion des sessions) : sans lui, la reprise devrait tout relire. Les
-mandats citent des chemins `/tmp/claude-0/…/scratchpad/ar9/…` : lire `FableEtudes/_campagne-9eme-au-patron/arabe-9eme/…`.
+mandats citent des chemins `/tmp/claude-0/…/scratchpad/ar9/…` : lire `FableEtudes/campagnes/9eme-au-patron/arabe-9eme/…`.
 
-Le pilotage (état, file d'attente, règles anti-doublon) est dans [`../PILOTAGE.md`](../PILOTAGE.md).
+Le pilotage (état, reste à faire, règles anti-doublon) est dans [`../../PILOTAGE.md`](../../PILOTAGE.md).
 
 ## `arabe-9eme/`
 
@@ -19,4 +19,4 @@ Le pilotage (état, file d'attente, règles anti-doublon) est dans [`../PILOTAGE
 ## `maths-9eme/`
 
 `brief-recentrage.md` : mandat du recentrage de `01-nombres-reels` et `02-racines-carrees` (fait le
-2026-10-12, voir le rapport dans `../PILOTAGE.md` §3).
+2026-10-12, voir le rapport dans `../../PILOTAGE.md`, version du 2026-10-12 (historique git)).

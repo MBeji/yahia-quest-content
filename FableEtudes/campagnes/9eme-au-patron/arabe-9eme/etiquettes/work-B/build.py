@@ -1,7 +1,7 @@
 import json,re,os,glob,sys
 from collections import defaultdict,OrderedDict
 ROOT='/home/user/wt-arabe'
-ET=ROOT+'/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes'
+ET=ROOT+'/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes'
 NEW=OrderedDict(); PG={}; ASSIGN=[]; CP={}; PREC=[]; SANS=[]; LT3=[]; NOTES=[]
 def A(i,ch,q,opts,note=''):
     for o in opts: ASSIGN.append((i,ch,q,o,note))

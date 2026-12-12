@@ -283,7 +283,7 @@ avec sa règle de flexion. Le contenu servi les effleure (`المقصور` 1 occ
 > porte une notion** — p. 3–21, 31–33, 63, 66–67, 99, 140, 212, 228, 291, 313–320 — et le reste **par sa couche
 > texte décodée** (police à encodage propriétaire), qui a permis l'inventaire **exhaustif** de la بلاغة et de la
 > production. S'y ajoutent **11 sujets nationaux de 9ᵉ** (2007–2026 ; corpus officiel depuis le 2026-09-28). Notes
-> complètes, leçon par leçon : `FableEtudes/_campagne-9eme-au-patron/arabe-9eme/`.
+> complètes, leçon par leçon : `FableEtudes/campagnes/9eme-au-patron/arabe-9eme/`.
 
 ### Ce que `101908` enseigne — un نحو **énonciatif**, pas إعرابيّ
 

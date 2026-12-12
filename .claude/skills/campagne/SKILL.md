@@ -25,14 +25,14 @@ autres documents ne sont plus des déroulés :
 | `content-ecole-tn`, `prof-<matière>-<cycle>`, `content-cours`, `content-interactif` | règles d'écriture par programme et par matière | l'auteur |
 | `content-ingest` | les règles de fidélité R-1…R-7 et les **consignes de rôle** du lecteur, des auteurs de mission et de l'auditeur (`references/gisement-*.md`) | les sous-agents de lecture et de mission |
 | `FableEtudes/METHODE-GENERATION-CONTENU.md` | **annexe** : l'historique et le détail des règles citées (R-x, T-x, § B2…) | jamais en entier ; seulement un paragraphe cité |
-| `FableEtudes/PILOTAGE.md` | la **priorité** (§ 0) et le **tableau de bord** des couples | au début, et mis à jour dans chaque PR |
+| `FableEtudes/PILOTAGE.md` | le **tableau de suivi** des 13 niveaux (§ 2) et **ce qui reste à faire** (§ 3) — aucune priorité | au début, et mis à jour dans chaque PR |
 
 En cas de désaccord : **AGENTS.md du moteur → règles d'écriture → ce fichier → l'annexe**.
 
 **Les cinq règles qui ne bougent pas.**
 
 1. **L'humain choisit le couple.** Tu présentes les faits et tu demandes ; jamais « je recommande »,
-   jamais de priorité de ton cru (la seule est celle du `PILOTAGE.md` § 0). Pas de réponse ⇒ rien ne
+   jamais de priorité de ton cru (il n'y en a aucune : décision du 2026-12-12). Pas de réponse ⇒ rien ne
    se lance.
 2. **Fidélité.** Rien d'inventé ; le programme officiel gagne ; `[?]` pour l'illisible.
 3. **Une étape ne se refait pas.** Une page lue ne se relit pas, un chapitre a un seul auteur à la
@@ -83,8 +83,8 @@ Le nom de matière change de langue d'une branche à l'autre (`anglais`/`english
 branche n'est pas normalisé : greper les deux noms, jamais un préfixe. Un couple trouvé est **TENU** :
 il se présente quand même, préfixé `⚠️ TENU par <branche ou #PR>`.
 
-**Présenter** dans l'ordre du `PILOTAGE.md` § 0 (depuis le 2026-11-03 : le Bac d'abord, matières
-principales en tête), puis l'ordre du registre. Question par `AskUserQuestion` : une option = un couple
+**Présenter** dans l'ordre du registre (ordre scolaire des niveaux) : aucune priorité n'ordonne les
+couples (décision du 2026-12-12, `PILOTAGE.md`). Question par `AskUserQuestion` : une option = un couple
 `<niveau> / <matière>`, description = le fait + l'étape (« complète, 13/25 — écrire ch. 14-16 »). Un
 couple bloquant se présente préfixé `⛔`, avec ce qui reste faisable (« ⛔ génération interdite —
 compléter la fiche »). Plus de 4 couples ⇒ ceux du niveau demandé, « Other » ouvert. Les matières

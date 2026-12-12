@@ -1,5 +1,5 @@
 import json,collections
-exec(open('/home/user/wt-arabe/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes/work-F/build.py').read().split("if __name__")[0])
+exec(open('/home/user/wt-arabe/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes/work-F/build.py').read().split("if __name__")[0])
 vA=json.load(open(E+'/vocab-arabe9-A.json')); vB=json.load(open(E+'/vocab-arabe9-B.json'))
 out=[]; P=out.append
 # origin of each final new id
