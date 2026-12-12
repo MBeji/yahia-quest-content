@@ -1,0 +1,110 @@
+{
+  "matiere": "francais-a1",
+  "chapitre": "03-articles-genre-nombre",
+  "questions_auditees": 35,
+  "desaccords": 2,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok, sauf l'astuce sur les pluriels en -al / -eu énoncée sans exception (« jamais ») alors que festivals, bals, carnavals, pneus, bleus existent (P1).",
+    "teste_donc_enseigne": "ok — articles définis/indéfinis, élision, genre, pluriel en -s, -eaux, -aux, -eux et passage un → le à la seconde mention sont tous enseignés.",
+    "clarte_pour_l_age": "ok pour un A1 : phrases courtes, tableaux, exemples ; un anglicisme dans un titre (« le rulebook »).",
+    "fidelite_fiche": "sans fiche (gradeSlug null, matière hors programme scolaire)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Deux suites sont correctes : « L'enfant joue avec des jeux dans le jardin » est aussi grammatical et naturel que « L'enfant joue avec les jeux dans le jardin ». Rien dans la phrase n'impose le défini devant « jeux ».",
+      "preuve": "Re-résolution : 1re case « L' » (élision devant voyelle) ; 2e case : « avec des jeux » (indéfini pluriel, jeux quelconques) et « avec les jeux » (jeux déterminés) sont tous deux corrects ; 3e case « le » (jardin, masculin). Les options b et d sont donc justes.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "L' … des … le",
+          "apres": "L' … des … la"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La suite correcte est donc « L' … les … le ».",
+          "apres": "La suite correcte est donc « L' … les … le ». La suite « L' … des … la » se trompe sur le genre de « jardin », qui est masculin : le jardin."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-drill.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Le distracteur « Un » donne une phrase correcte : « Un ami de Sophie arrive demain. » Deux réponses sont donc justes (L' et Un).",
+      "preuve": "« ami » est masculin : « un ami » est la forme indéfinie correcte, et « Un ami de Sophie arrive demain » est une phrase parfaitement naturelle (un ami parmi d'autres).",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "Un",
+          "apres": "Une"
+        },
+        {
+          "champ": "explanation",
+          "avant": "et « la » serait une erreur de genre (ami est masculin).",
+          "apres": "et « la » ou « une » seraient des erreurs de genre (ami est masculin)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧮 Les pluriels irréguliers — le rulebook",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "L'astuce présente les règles -al → -aux et -eu → -eux comme absolues (« jamais »), alors que des noms courants y échappent : un festival → des festivals, un bal → des bals, un carnaval → des carnavals ; un pneu → des pneus, un bleu → des bleus. L'élève apprend une règle fausse telle qu'énoncée. Doute P0/P1 : l'intro de section dit « presque jamais ».",
+      "preuve": "Pluriels réguliers en -als (bal, carnaval, chacal, festival, récital, régal) et en -eus (pneu, bleu, émeu) : règle classique de grammaire française (Grevisse, § pluriel des noms).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ Repère la terminaison du **singulier** : un nom en _-eau_ prend _-eaux_ (jamais _~~gâteaus~~_), un nom en _-al_ prend _-aux_ (jamais _~~animals~~_), un nom en _-eu_ prend _-eux_ (jamais _~~jeus~~_).",
+        "apres": "> 🗡️ Repère la terminaison du **singulier** : un nom en _-eau_ prend _-eaux_ (jamais _~~gâteaus~~_), un nom en _-al_ prend _-aux_ (jamais _~~animals~~_), un nom en _-eu_ prend _-eux_ (jamais _~~jeus~~_). Attention : quelques noms font exception et prennent un simple _-s_ (_des festivals_, _des pneus_)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧮 Les pluriels irréguliers — le rulebook",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Anglicisme dans un titre de section d'un cours de français : « le rulebook ».",
+      "preuve": "« rulebook » est un mot anglais ; le contenu doit être entièrement en français.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "## 🧮 Les pluriels irréguliers — le rulebook",
+        "apres": "## 🧮 Les pluriels irréguliers — les règles à retenir"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« J'achète une livre. » est aussi une phrase correcte (une livre = un demi-kilo) : un locuteur natif peut hésiter. Au niveau A1 la lecture attendue est claire, mais un contexte lèverait le doute.",
+      "preuve": "« livre » (n.f.) = unité de masse : « J'achète une livre de cerises ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Choisis l'article correct : « J'achète ___ livre. »",
+        "apres": "Choisis l'article correct : « Je lis ___ livre. »"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication dit « « école » s'élide en « l'école » » (c'est l'article qui s'élide), cite deux fois la même option et ne relève pas la faute « beaucoup des élèves ». La phrase-clé « L'école a beaucoup d'animaux savants » est en outre étrange de sens.",
+      "preuve": "Lecture de l'explication.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/02-revision.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication glose « (l'amie de Marie) » alors que la phrase est « Marie a une amie très sympathique ».",
+      "preuve": "Énoncé vs explication.",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés justes, mais deux items à double réponse (04-defi#1, 05-drill#2) à corriger, une astuce de pluriel trop absolue et un anglicisme dans le cours."
+}

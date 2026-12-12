@@ -1,5 +1,5 @@
 {
-  "title": "👑 تحدّي النخبة ⭐⭐⭐⭐: أسرار الهندسة",
+  "title": "👑 تحدّي النخبة ⭐⭐⭐⭐: أسرار الدائرة والقطرين",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -7,75 +7,150 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "زاويةٌ قيسُها 90° قُسّمت إلى زاويتين متساويتين. ما نوعُ كلِّ زاويةٍ ناتجة؟",
+      "prompt": "دائرة مركزها م وشعاعها 4 cm. النقطتان أ وب منها، و أ ب = 8 cm. ماذا نستنتج؟",
       "options": [
-        { "id": "a", "text": "حادّة (45°)" },
-        { "id": "b", "text": "قائمة (90°)" },
-        { "id": "c", "text": "منفرجة" },
-        { "id": "d", "text": "مستقيمة (180°)" }
-      ],
-      "correctOption": "a",
-      "explanation": "نصفُ الزاوية القائمة = 90° ÷ 2 = 45°، وهو أصغرُ من 90° فالزاوية حادّة.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "مثلّثٌ فيه زاويةٌ قائمة وله ضلعان متساويان. أيُّ وصفٍ يطابقه؟",
-      "options": [
-        { "id": "a", "text": "قائم الزاوية ومتساوي الساقين معًا" },
-        { "id": "b", "text": "متساوي الأضلاع فقط" },
-        { "id": "c", "text": "لا يمكن أن يجتمع الوصفان" },
-        { "id": "d", "text": "مختلف الأضلاع" }
-      ],
-      "correctOption": "a",
-      "explanation": "التصنيفُ حسب الزوايا مستقلٌّ عن التصنيف حسب الأضلاع، فيجوز اجتماعُهما: قائمُ الزاوية (زاوية 90°) ومتساوي الساقين (ضلعان متساويان). الخطأ الشائع: ظنُّ أنّ النوعين يتنافيان.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "رباعيٌّ أضلاعُه الأربعة متساوية وزواياه الأربعة قائمة. ما أدقُّ اسمٍ له؟",
-      "options": [
-        { "id": "a", "text": "معيّن فقط" },
-        { "id": "b", "text": "مستطيل فقط" },
-        { "id": "c", "text": "مربّع" },
-        { "id": "d", "text": "متوازي أضلاع مختلف الأضلاع" }
+        {
+          "id": "a",
+          "text": "[أ ب] شعاع لهذه الدائرة",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "[أ ب] حبل لا يمرّ بالمركز م"
+        },
+        {
+          "id": "c",
+          "text": "[أ ب] قطر يمرّ بالمركز م"
+        },
+        {
+          "id": "d",
+          "text": "لا يمكن رسم هذا الحبل فيها"
+        }
       ],
       "correctOption": "c",
-      "explanation": "تساوي الأضلاع الأربعة + الزوايا القائمة = مربّع (وهو في الوقت نفسه معيّن ومستطيل). الخطأ الشائع: التوقّفُ عند «معيّن» وإهمالُ شرط الزوايا القائمة الذي يجعله مربّعًا.",
+      "explanation": "القطر = 2 × 4 = 8 cm، وهو أطول حبل في الدائرة. الحبل الذي طوله 8 cm هو إذن قطر، فهو يمرّ بالمركز م.",
       "difficulty": 3
     },
     {
-      "prompt": "نقطةٌ M تقع على الموسّط العمودي للقطعة [AB]. ماذا نستنتج عن بُعدَيها عن A وعن B؟",
+      "prompt": "كم نقطة تبعد البعد نفسه عن الرؤوس الأربعة لهذا المستطيل؟ <svg viewBox=\"0 0 260 220\"><path d=\"M40 50 L220 50 L220 170 L40 170 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"50\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"220\" cy=\"50\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"220\" cy=\"170\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"40\" cy=\"170\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"30\" y=\"42\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"230\" y=\"42\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"230\" y=\"190\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"30\" y=\"190\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">د</text><text x=\"130\" y=\"40\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">6 cm</text><text x=\"244\" y=\"114\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">4 cm</text></svg>",
       "options": [
-        { "id": "a", "text": "MA أكبرُ من MB دائمًا" },
-        { "id": "b", "text": "MA أصغرُ من MB دائمًا" },
-        { "id": "c", "text": "لا علاقة بينهما" },
-        { "id": "d", "text": "MA = MB (متساويان)" }
-      ],
-      "correctOption": "d",
-      "explanation": "كلُّ نقطةٍ على الموسّط العمودي للقطعة [AB] تبعُد بُعدًا متساويًا عن طرفيها: MA = MB. الخطأ الشائع: الخلطُ بين الموسّط (تساوي البعدين) والمستقيم المائل العشوائي.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "نريد رسمَ زاوية قيسُها 50° بالمنقلة. ما الترتيبُ الصحيح؟ (1) نرسم ضلعًا  (2) نضع مركزَ المنقلة على طرفه ونطابق الصفر مع الضلع  (3) نُعلّم نقطةً عند 50° ونصلُها بالرأس",
-      "options": [
-        { "id": "a", "text": "3 ثمّ 2 ثمّ 1" },
-        { "id": "b", "text": "1 ثمّ 2 ثمّ 3" },
-        { "id": "c", "text": "2 ثمّ 1 ثمّ 3" },
-        { "id": "d", "text": "1 ثمّ 3 ثمّ 2" }
+        {
+          "id": "a",
+          "text": "لا توجد أيّ نقطة"
+        },
+        {
+          "id": "b",
+          "text": "نقطة واحدة"
+        },
+        {
+          "id": "c",
+          "text": "نقطتان"
+        },
+        {
+          "id": "d",
+          "text": "أربع نقاط"
+        }
       ],
       "correctOption": "b",
-      "explanation": "نرسم الضلعَ أوّلًا (1)، ثمّ نضع المنقلةَ ونطابق الصفر (2)، ثمّ نعلّم 50° ونصل (3). الخطأ الشائع: وضعُ المنقلة قبل رسم الضلع، فلا يكون للزاوية رأسٌ نضع عليه المركز.",
+      "explanation": "نقطة تقاطع القطرين تبعد عن الرؤوس الأربعة نصف القطر، لأنّ القطرين متقايسان ومتقاطعان في منتصفيهما. وهي النقطة الوحيدة: يجب أن تقع على الموسّطين العموديّين لضلعين متجاورين، وهما يتقاطعان في نقطة واحدة.",
       "difficulty": 3
     },
     {
-      "prompt": "رباعيٌّ أضلاعُه المتقابلة متوازية ومتساوية، لكنّ زواياه ليست قائمة وأضلاعُه المتجاورة مختلفة الطول. ما اسمُه؟",
+      "prompt": "في الشكل، [أ ب] قطر للدائرة، و ج نقطة أخرى منها. ماذا نقول عن الزاوية التي رأسها ج وضلعاها [ج أ] و[ج ب]؟ <svg viewBox=\"0 0 260 220\"><circle cx=\"130\" cy=\"115\" r=\"85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M45 115 L215 115\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M94.1 38 L45 115\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M94.1 38 L215 115\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"45\" cy=\"115\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"215\" cy=\"115\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"94.1\" cy=\"38\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"130\" cy=\"115\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"33\" y=\"120\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"227\" y=\"120\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"86.1\" y=\"28\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"130\" y=\"135\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text></svg>",
       "options": [
-        { "id": "a", "text": "معيّن" },
-        { "id": "b", "text": "مربّع" },
-        { "id": "c", "text": "مستطيل" },
-        { "id": "d", "text": "متوازي الأضلاع" }
+        {
+          "id": "a",
+          "text": "قائمة أينما كانت ج على الدائرة"
+        },
+        {
+          "id": "b",
+          "text": "قائمة فقط إذا كانت ج في منتصف القوس"
+        },
+        {
+          "id": "c",
+          "text": "ليست قائمة أينما كانت ج على الدائرة"
+        },
+        {
+          "id": "d",
+          "text": "قائمة فقط إذا كان ج أ يساوي الشعاع"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "نرسم القطر الآخر المارّ بـ ج: نحصل على مستطيل قطره [أ ب] وأحد رؤوسه ج، وزوايا المستطيل قائمة. وهذا صحيح لكلّ نقطة ج من الدائرة غير أ وب.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "في الشكل، [أ ج] = 8 cm و[ب د] = 5 cm، وكلّ منهما محمولة على الموسّط العموديّ للأخرى. ماذا نقول عن الرباعيّ أ ب ج د؟ <svg viewBox=\"0 0 260 220\"><path d=\"M30 110 L230 110\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M130 47.5 L130 172.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M139 110 L139 101 L130 101\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M80 104 L80 116\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M180 104 L180 116\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M136 76.2 L124 76.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M136 81.2 L124 81.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M136 138.8 L124 138.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M136 143.8 L124 143.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"110\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"47.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"230\" cy=\"110\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"172.5\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"110\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"18\" y=\"115\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"130\" y=\"37.5\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"242\" y=\"115\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"130\" y=\"192.5\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">د</text><text x=\"142\" y=\"130\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "أضلاعه متقايسة وزواياه قائمة"
+        },
+        {
+          "id": "b",
+          "text": "زواياه قائمة وأضلاعه غير متقايسة"
+        },
+        {
+          "id": "c",
+          "text": "أضلاعه غير متقايسة وزواياه غير قائمة"
+        },
+        {
+          "id": "d",
+          "text": "أضلاعه متقايسة وزواياه غير قائمة"
+        }
       ],
       "correctOption": "d",
-      "explanation": "الأضلاعُ المتقابلة متوازية ومتساوية لكن لا تساويَ للأضلاع الأربعة ولا زوايا قائمة، فهو متوازي أضلاع عامّ. الخطأ الشائع: تسميتُه معيّنًا (يلزمه تساوي الأضلاع الأربعة) أو مستطيلًا (يلزمه زوايا قائمة).",
+      "explanation": "كلّ رأس يقع على الموسّط العموديّ للقطر الآخر، فهو يبعد البعد نفسه عن طرفيه: الأضلاع الأربعة متقايسة. لكنّ القطرين غير متقايسين (8 cm و5 cm)، فالشكل ليس مستطيلًا ولا مربّعًا، وزواياه غير قائمة.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "رسمت أمل (ع) عموديًّا على (س) ويمرّ بـ أ، ثمّ (ص) عموديًّا على (ع) في أ، ثمّ (ت) عموديًّا على (ص) في نقطة ب من (ص) غير أ. ما وضعيّة (ت) بالنسبة إلى (ع)؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ت) ∥ (ع)"
+        },
+        {
+          "id": "b",
+          "text": "(ت) ⊥ (ع)",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "c",
+          "text": "(ت) و(ع) منطبقان"
+        },
+        {
+          "id": "d",
+          "text": "(ت) يقطع (ع) في أ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(ت) و(ع) عموديّان كلاهما على المستقيم نفسه (ص)، فهما متوازيان. ولا يمرّ (ت) بـ أ لأنّه يقطع (ص) في ب.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "نريد نقل الرباعيّ ع ك ن س بالبركار والمسطرة غير المدرّجة. نقلنا القطر [ع ن]، ونعيّن الرأس ك بقوسين: الأوّل مركزه ع وفتحته ع ك. ما مركز القوس الثاني وما فتحته؟ <svg viewBox=\"0 0 260 220\"><path d=\"M40 150 L110 45 L222 82 L165 182 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><path d=\"M40 150 L222 82\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"40\" cy=\"150\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"110\" cy=\"45\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"222\" cy=\"82\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"165\" cy=\"182\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"28\" y=\"155\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ع</text><text x=\"110\" y=\"35\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ك</text><text x=\"234\" y=\"87\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ن</text><text x=\"169\" y=\"202\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">س</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "مركزه ك وفتحته ن ك"
+        },
+        {
+          "id": "b",
+          "text": "مركزه ن وفتحته ع ك",
+          "misconceptionTag": "math.geo.arcs-ouvertures-permutees"
+        },
+        {
+          "id": "c",
+          "text": "مركزه ن وفتحته ع ن"
+        },
+        {
+          "id": "d",
+          "text": "مركزه ن وفتحته ن ك"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ك تبعد عن ن البعد ن ك، فالقوس الثاني مركزه ن وفتحته ن ك. لا يمكن أن يكون المركز ك لأنّنا لم نعيّنها بعد، والفتحة ع ك تخصّ القوس الذي مركزه ع.",
       "difficulty": 3
     }
   ]

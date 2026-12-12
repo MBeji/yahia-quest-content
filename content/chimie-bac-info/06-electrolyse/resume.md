@@ -1,0 +1,10 @@
+# 📜 Résumé : électrolyse
+
+- **Réaction imposée** : une réaction spontanée (Cu + Br₂ → Cu²⁺ + 2 Br⁻) se produit dès que les réactifs sont en présence ; l'électrolyse, transformation réalisée par passage du courant, impose la réaction inverse (Cu²⁺ + 2 Br⁻ → Cu + Br₂) grâce à l'énergie électrique fournie en continu par un générateur, au-delà d'une tension minimale.
+- **Anode et cathode** : l'anode, reliée au pôle +, est le siège d'une oxydation et attire les anions ; la cathode, reliée au pôle −, est le siège d'une réduction et attire les cations. Dans les fils, les électrons vont de l'anode vers la cathode en passant par le générateur.
+- **Anode soluble** : avec une anode du métal M dans une solution d'ions Mⁿ⁺, M → Mⁿ⁺ + n e⁻ à l'anode et Mⁿ⁺ + n e⁻ → M à la cathode ; le métal est transporté de l'anode vers la cathode et la concentration en ions Mⁿ⁺ reste constante.
+- **Électrodes inattaquables** : seules les espèces de la solution réagissent (SnCl₂ : Sn²⁺ + 2 Cl⁻ → Sn + Cl₂) ; quand du dioxygène se dégage à l'anode, c'est l'eau qui s'oxyde, 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻ ; la solution s'appauvrit.
+- **Faraday** : Q = I × t (t en secondes) et F ≈ 96 500 C·mol⁻¹ ; une électrode forme ou consomme n_S = Q / (n × F) moles, n étant le nombre d'électrons de sa demi-équation (n = 1 pour Ag).
+- **Gaz, durée, intensité, épaisseur** : le même Q traverse les deux électrodes ; m = n_S × M, V = n_S × V_M, n = 4 pour O₂ ; en sens inverse, Q = n × F × m / M, puis t = Q / I ou I = Q / t, avec m = ρ × S × e pour un dépôt d'épaisseur e.
+- **Concentration finale** : avec des électrodes inattaquables, on soustrait Q / (n × F) à la quantité initiale d'ions avant de diviser par le volume ; la masse déposée ne peut dépasser celle des ions présents au départ ; avec une anode soluble, la concentration ne change pas.
+- **Applications** : affinage (cuivre impur à l'anode, boue anodique d'argent et d'or), galvanostégie (nickelage, argenture), galvanoplastie (moule graphité), préparation du zinc et du cuivre ; l'objet qui reçoit le métal est toujours la cathode.

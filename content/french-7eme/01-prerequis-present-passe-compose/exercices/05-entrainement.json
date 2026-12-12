@@ -1,81 +1,182 @@
 {
-  "title": "📝 Entraînement ⭐⭐⭐ : révision globale (type examen)",
+  "title": "📝 Entraînement ⭐⭐⭐ : Le grand tour des acquis",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 5,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "7-8, 12, 17, 19-21",
+    "items": [
+      "Fiche d'autoévaluation de l'oral p. 7",
+      "Exercices de remédiation p. 7-8",
+      "Lecture à haute voix, exercice 1 p. 12",
+      "Je m'exerce ex. 1 p. 17",
+      "Exercice de vocabulaire ex. 1 p. 19",
+      "Exercices de grammaire ex. 1, 4 p. 20-21"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Complète au présent de l'indicatif : « Vous ___ (prendre) le louage pour aller à Kairouan. »",
+      "type": "matching",
+      "prompt": "Pendant sa présentation, Walid a eu plusieurs difficultés. Relie chacune au point de la fiche d'autoévaluation qu'il doit cocher « À améliorer ».",
       "options": [
-        { "id": "a", "text": "prendez" },
-        { "id": "b", "text": "prennez" },
-        { "id": "c", "text": "prenez" },
-        { "id": "d", "text": "prener" }
+        {
+          "id": "l1",
+          "text": "Au fond de la classe, personne ne l'entend."
+        },
+        {
+          "id": "l2",
+          "text": "Il parle très lentement et répète « euh… euh… »."
+        },
+        {
+          "id": "l3",
+          "text": "Il dit « bain » quand il veut dire « pain »."
+        },
+        {
+          "id": "l4",
+          "text": "Il coupe la parole à ses camarades."
+        },
+        {
+          "id": "r1",
+          "text": "le volume de la voix"
+        },
+        {
+          "id": "r2",
+          "text": "le rythme"
+        },
+        {
+          "id": "r3",
+          "text": "la prononciation"
+        },
+        {
+          "id": "r4",
+          "text": "les règles de la communication orale"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "Prendre est un verbe du 3e groupe : avec « vous », la terminaison est -ez et le radical perd le -d → vous prenez. « Prendez » garde le -d de l'infinitif à tort ; « prennez » double le -n (réservé à ils/elles : prennent).",
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Si on ne l'entend pas au fond de la classe, c'est le volume de la voix. Parler trop lentement en répétant des sons, c'est le rythme. Confondre deux sons proches (b et p), c'est la prononciation. Couper la parole, c'est ne pas respecter les tours de parole : une règle de la communication orale.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle phrase est de type exclamatif ?",
+      "prompt": "Tu lis cette phrase à haute voix. Où faut-il marquer les pauses (//) ?",
       "options": [
-        { "id": "a", "text": "Comme ce match est passionnant !" },
-        { "id": "b", "text": "Est-ce que tu regardes le match ?" },
-        { "id": "c", "text": "Le match commence à seize heures." },
-        { "id": "d", "text": "Ce match ne finit pas avant vingt heures." }
+        {
+          "id": "a",
+          "text": "Le lendemain matin, // le vieux pêcheur et sa petite-fille // repartirent en mer."
+        },
+        {
+          "id": "b",
+          "text": "Le lendemain // matin, le vieux // pêcheur et sa petite-fille repartirent en mer."
+        },
+        {
+          "id": "c",
+          "text": "Le lendemain matin, le vieux pêcheur et sa // petite-fille repartirent // en mer."
+        },
+        {
+          "id": "d",
+          "text": "Le // lendemain matin, le vieux pêcheur // et sa petite-fille repartirent en mer."
+        }
       ],
       "correctOption": "a",
-      "explanation": "« Comme ce match est passionnant ! » exprime un sentiment (l'enthousiasme) et se termine par « ! » : c'est une phrase exclamative. La b est interrogative, la c déclarative affirmative, la d déclarative négative.",
+      "explanation": "Dans une phrase longue, on marque une pause entre les groupes de mots : après le moment (« Le lendemain matin »), puis après ceux dont on parle (« le vieux pêcheur et sa petite-fille »), avant ce qu'on en dit. Les autres lectures coupent un groupe en deux (« le vieux // pêcheur », « sa // petite-fille », « Le // lendemain »), ce qui brouille le sens.",
       "difficulty": 2
     },
     {
-      "prompt": "Complète au passé composé : « Nadia a ___ (écrire) une longue lettre à sa tante. »",
+      "prompt": "« Après trois jours de tempête, les pêcheurs, désœuvrés, restaient assis sur le quai à regarder la mer. » Que veut dire désœuvrés ?",
       "options": [
-        { "id": "a", "text": "écris" },
-        { "id": "b", "text": "écrivé" },
-        { "id": "c", "text": "écrivu" },
-        { "id": "d", "text": "écrit" }
-      ],
-      "correctOption": "d",
-      "explanation": "Le participe passé d'écrire se termine par -it → Nadia a écrit. « Écrivé » applique à tort la terminaison -é du 1er groupe, et « écrivu » la terminaison -u : le participe correct est écrit.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète au passé composé : « Les randonneurs ___ (monter) au sommet de Zaghouan avant midi. »",
-      "options": [
-        { "id": "a", "text": "ont monté" },
-        { "id": "b", "text": "sont monté" },
-        { "id": "c", "text": "sont montés" },
-        { "id": "d", "text": "sont montées" }
-      ],
-      "correctOption": "c",
-      "explanation": "Deux étapes : (1) monter est un verbe de mouvement → auxiliaire être ; (2) le participe s'accorde avec le sujet masculin pluriel « les randonneurs » → sont montés ✓. Le piège courant : choisir « ont monté » (mauvais auxiliaire) ou « sont monté » (accord oublié).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Complète : « Karim ___ dépêché ce matin, car ___ le jour de l'examen. »",
-      "options": [
-        { "id": "a", "text": "c'est / s'est" },
-        { "id": "b", "text": "s'est / c'est" },
-        { "id": "c", "text": "s'est / s'est" },
-        { "id": "d", "text": "c'est / c'est" }
+        {
+          "id": "a",
+          "text": "malades à cause du froid"
+        },
+        {
+          "id": "b",
+          "text": "sans travail à faire"
+        },
+        {
+          "id": "c",
+          "text": "en colère contre la mer"
+        },
+        {
+          "id": "d",
+          "text": "pressés de rentrer chez eux"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« ___ dépêché » est suivi d'un participe passé → verbe pronominal « se dépêcher » au passé composé : s'est ✓. « ___ le jour de l'examen » se remplace par « cela est le jour… » → c'est ✓. Le piège courant : inverser les deux — le test « cela est » ne marche que pour le second.",
+      "explanation": "On observe la formation du mot : dans « désœuvrés », on trouve « œuvre », qui veut dire « travail » : les pêcheurs n'ont pas de travail à faire. Les autres mots de la phrase le confirment : après la tempête, ils ne peuvent pas sortir en mer et restent assis à regarder. Rien ne dit qu'ils sont malades, en colère ou pressés : ils restent assis sans bouger.",
       "difficulty": 3
     },
     {
-      "prompt": "Lis ce récit : « Dans le vieux port, un pêcheur répare son filet. L'homme travaille depuis l'aube. Bientôt, une barque colorée s'approche du quai. » Quel mot reprend « un pêcheur » pour éviter la répétition ?",
+      "prompt": "Texte : « Chaque soir, Yasmine trie les poissons, lave les paniers et range les filets dans la barque. » Question : « Que fait Yasmine pour aider son grand-père ? » Quelle réponse est la mieux construite ?",
       "options": [
-        { "id": "a", "text": "« le filet »" },
-        { "id": "b", "text": "« la barque »" },
-        { "id": "c", "text": "« le quai »" },
-        { "id": "d", "text": "« l'homme »" }
+        {
+          "id": "a",
+          "text": "Elle fait beaucoup de choses pour aider son grand-père."
+        },
+        {
+          "id": "b",
+          "text": "Des paniers.",
+          "misconceptionTag": "fr.lecture.reponse-non-redigee"
+        },
+        {
+          "id": "c",
+          "text": "Elle trie les poissons et range les filets."
+        },
+        {
+          "id": "d",
+          "text": "Oui, elle l'aide beaucoup chaque soir."
+        }
       ],
-      "correctOption": "d",
-      "explanation": "« L'homme » désigne la même personne que « un pêcheur » : c'est un synonyme employé comme substitut, pour ne pas répéter le mot ✓. Le piège courant : choisir « la barque », qui est un nouvel élément du décor, pas une reprise du pêcheur.",
+      "correctOption": "c",
+      "explanation": "On répond par une phrase, en remplaçant « faire » par des verbes d'action précis pris dans le texte : elle trie les poissons et range les filets. « Elle fait beaucoup de choses » garde le verbe vague « faire » ; « Des paniers » n'est qu'un mot isolé, pas une réponse rédigée ; « oui » répondrait à une question en « est-ce que », pas à une question en « que ».",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans quelles phrases le temps du verbe va-t-il avec l'indicateur de temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demain, nous irons au souk de Nabeul."
+        },
+        {
+          "id": "b",
+          "text": "Hier, mon oncle est venu de Sfax."
+        },
+        {
+          "id": "c",
+          "text": "Chaque vendredi, grand-mère prépare le couscous."
+        },
+        {
+          "id": "d",
+          "text": "Hier, les pêcheurs rentreront tard."
+        },
+        {
+          "id": "e",
+          "text": "Demain, j'ai pris le car pour Gabès."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "« Demain » appelle le futur (nous irons), « hier » le passé composé (il est venu), « chaque vendredi » une habitude au présent (elle prépare). « Hier… rentreront » met au futur une action passée, et « Demain, j'ai pris » met au passé composé une action à venir : le temps contredit l'indicateur.",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "« Quand la nuit tombe, le berger compte ses chèvres. » Écris le GV qui porte l'information essentielle de cette phrase.",
+      "answerKey": {
+        "text": "compte ses chèvres"
+      },
+      "explanation": "On cherche d'abord de qui l'on parle : le berger, c'est le GNS. Le GV dit ce que fait le berger : on écrit le verbe conjugué avec le groupe qui l'accompagne, sans le GNS ; c'est l'information essentielle. La partie qui commence par « Quand » contient aussi un verbe, mais elle indique seulement le moment.",
       "difficulty": 3
     }
   ]

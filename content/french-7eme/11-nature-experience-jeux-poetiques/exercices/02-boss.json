@@ -1,0 +1,178 @@
+{
+  "title": "⚔️ Boss ⭐⭐⭐ : La musique des vers",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "181, 184-186",
+    "items": [
+      "J'enrichis mon vocabulaire ex. 1 p. 181",
+      "J'enrichis mon vocabulaire ex. 2 p. 181",
+      "J'enrichis mon vocabulaire ex. 3 p. 181",
+      "Je m'exerce, exercice n° 3 p. 185",
+      "Je m'exerce, exercice n° 4 p. 185",
+      "Je produis, exercice n° 2 p. 186"
+    ]
+  },
+  "questions": [
+    {
+      "prompt": "Pour un jeu sur les rimes, quel mot rime avec « verdure » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "verdir"
+        },
+        {
+          "id": "b",
+          "text": "feuillage"
+        },
+        {
+          "id": "c",
+          "text": "murmure"
+        },
+        {
+          "id": "d",
+          "text": "verger"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La rime est le même son à la fin des mots : « verdure » et « murmure » finissent tous deux par le son « -ure ». « Verdir » et « verger » commencent comme « verdure », mais une rime se cherche à la fin, pas au début ; « feuillage » finit par « -age ».",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Dans le vocabulaire de la poésie, comment appelle-t-on le nombre de syllabes d'un vers ? Écris un seul nom.",
+      "answerKey": {
+        "text": "mètre"
+      },
+      "expectedMistakes": [
+        {
+          "text": "rythme",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        },
+        {
+          "text": "rime",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        }
+      ],
+      "explanation": "Parmi les mots de la poésie, la rime est le son répété en fin de vers, le rythme est le mouvement de la lecture ; le nom demandé est celui qu'on obtient en comptant les syllabes, comme huit pour un vers de Gautier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de syllabes compte le vers « Une étoile glisse en silence » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On découpe en syllabes prononcées : U / né / toi / le / gli / ssen / si / len(ce). Le e de « une » et celui de « glisse » sont suivis d'une voyelle : ils ne se prononcent pas. Le e d'« étoile » est suivi d'une consonne : il compte. Le e final de « silence » ne compte pas. Total : 8 syllabes. Le piège : compter tous les e écrits.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes pour écrire une strophe sur le modèle d'un poème.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer les autres mots par tes propres images, sans toucher aux mots fixes."
+        },
+        {
+          "id": "b",
+          "text": "Lire le poème modèle à voix haute."
+        },
+        {
+          "id": "c",
+          "text": "Relire ta strophe à voix haute pour vérifier sa musique."
+        },
+        {
+          "id": "d",
+          "text": "Repérer les mots à garder, par exemple ceux en gras."
+        },
+        {
+          "id": "e",
+          "text": "Chercher des images nouvelles qui vont avec le sujet."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "e", "a", "c"]
+      },
+      "explanation": "On lit d'abord le modèle pour en entendre la musique, puis on repère ce qui est fixe : sans cela, on risquerait de le changer. On cherche ensuite des images nouvelles qui vont avec le sujet, on les met à la place des mots non fixes, et la relecture à voix haute vient en dernier, sur la strophe terminée.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quels vers contiennent une image poétique ou une comparaison inattendue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le soleil est une orange posée sur la mer."
+        },
+        {
+          "id": "b",
+          "text": "Le soleil se couche plus tôt en hiver."
+        },
+        {
+          "id": "c",
+          "text": "La dune dort comme un chameau fatigué."
+        },
+        {
+          "id": "d",
+          "text": "Le palmier est un grand balai qui nettoie le ciel."
+        },
+        {
+          "id": "e",
+          "text": "Les dunes du Sahara sont faites de sable."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "Le soleil devient une orange, la dune est comparée à un chameau avec « comme », le palmier devient un balai : chaque fois, deux choses qui ne vont pas ensemble d'habitude sont rapprochées. Les deux autres vers donnent une information exacte sur la nature, sans image.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un poème, on lit : « Le vent est un berger qui pousse les nuages. » Que veut dire cette image ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un berger souffle très fort pour faire avancer les nuages.",
+          "misconceptionTag": "fr.lexique.sens-figure-lu-au-propre"
+        },
+        {
+          "id": "b",
+          "text": "Le vent garde un troupeau de moutons dans le ciel.",
+          "misconceptionTag": "fr.lexique.sens-figure-lu-au-propre"
+        },
+        {
+          "id": "c",
+          "text": "Les nuages ont peur du vent et se cachent de lui.",
+          "misconceptionTag": "fr.lecture.deduction-sans-indice"
+        },
+        {
+          "id": "d",
+          "text": "Le vent pousse les nuages comme un berger son troupeau."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une image poétique rapproche deux choses pour faire voir une idée : le vent mène les nuages comme un berger mène ses moutons. Lire l'image au sens propre, c'est imaginer un vrai berger ou de vrais moutons dans le ciel ; et le vers ne dit nulle part que les nuages ont peur.",
+      "difficulty": 3
+    }
+  ]
+}

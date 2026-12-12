@@ -1,50 +1,38 @@
 # Axe C2 — Corpus : sondage de justesse pédagogique et de langue
 
 > Chantier « Stabilisation & passage en mode run » (commande du propriétaire, 2026-12-02).
-> **État : PARTIEL — 83 lots sur 98 rendus (8 259 questions sur 9 935) : 8 par C2 (2026-12-02), 20 par C2b
-> (2026-12-06, le Bac d'abord), 20 par C2c (2026-12-06, la classe D « jamais auditée » d'abord), 15 par C2d
-> (2026-12-10, fin de la classe C, `math` 9ᵉ complétée, classe D refermée), 20 par C2e (2026-12-11, les plus jouées
-> du primaire et de la 6ᵉ, puis les pistes libres). Restent 15 lots, 1 676 questions
-> (`file-de-reprise.json`).** Empreinte du corpus sondé : `main@494bc30a` pour C2, `main@23fbbe8a` pour C2b,
-> `main@4bcfb43e` pour C2c, `main@49bdda06` pour C2d, `main@98cb9650` pour C2e.
+> **État : SONDAGE CLOS — 98 lots sur 98 rendus (9 935 questions, 111 matières sources) : 8 par C2 (2026-12-02),
+> 20 par C2b (2026-12-06), 20 par C2c (2026-12-06), 15 par C2d (2026-12-10), 20 par C2e (2026-12-11), 15 par C2f
+> (2026-12-11, éducation islamique, éveil scientifique, pistes libres de français, `iq-training`, culture générale en
+> français, `math-2eme`, `svt-3eme-sec-sciences-exp`).** Empreinte du corpus sondé : `main@494bc30a` pour C2,
+> `main@23fbbe8a` pour C2b, `main@4bcfb43e` pour C2c, `main@49bdda06` pour C2d, `main@98cb9650` pour C2e,
+> `main@d6fb4f2c` pour C2f. Ce qui reste est la **vague 2** (§ 6) : des audits complets, matière par matière.
 
-## 0. Reprise — pour la session qui continue ce sondage
+## 0. Reprise — pour la session qui continue
 
-**Où on en est** : 83 lots rendus sur 98 (8 259 questions), corrigés et publiés (C2 : PR #971 ; C2b : PR #983
-et #987 ; C2c : PR #1003 et #1005, `apply-content` du 2026-12-06 ; C2d : PR #1013, #1016 et la PR des lots 13-15,
-`apply-content` du 2026-12-10 ; C2e : PR #1021, #1025 et #1026, `apply-content` du 2026-12-11). Restent
-**15 lots, 1 676 questions** : L084 à L098, dans cet ordre. Tout est
-dans ce dossier ; rien n'est à refaire. `python3 -I outils/reprise.py` retire de `file-de-reprise.json` et de
-`lots-restants.json` les lots rendus ; `python3 -I outils/bilan.py --md` redonne le tableau du § 3.
+**Le sondage est clos** : 98 lots sur 98, 9 935 questions re-résolues à l'aveugle, corrigées, preuves dans `audits/`.
+`file-de-reprise.json` et `lots-restants.json` sont vides. Ne rien re-sonder : la suite est la **vague 2** du § 6 —
+des audits **complets** (toutes les questions d'une matière, pas un échantillon), avec la même méthode et les mêmes outils
+(`aveugle.py`, `comparer.py`, `appliquer.py`, `BRIEF-AUDITEUR.md`, `BRIEF-CORRECTEUR.md`).
 
-**Lancer le lot suivant** — prendre le premier identifiant de `file-de-reprise.json` dont les
-chapitres n'ont pas encore de `.constats.json` (un lot est rendu quand chaque chapitre de
-`lots.json` a le sien dans `audits/<matière>/`), puis lancer UN sous-agent opus avec ce seul texte :
+**État de production** : tout le sondage est publié (C2f : PR #1038, `apply-content` run 48976284202 du 2026-12-12, 28
+matières). Actions a été bloqué par la facturation du compte du 2026-12-11 17:12 UTC au 2026-12-12 au matin (voir le
+piège « facturation »).
 
-> Dans le dépôt /home/user/yahia-quest-content, exécute
-> `python3 -I FableEtudes/stabilisation-2026-12/outils/consigne.py LXXX` : la sortie est ta consigne
-> complète (audit indépendant d'un lot de chapitres, lecture seule sur content/). Suis-la à la
-> lettre, y compris le brief qu'elle te fait lire. Ne lance aucun sous-agent, ne committe rien.
+**Lancer un audit complet** : un chapitre = une consigne. `consigne.py` ne connaît que les lots du sondage ; pour la vague
+2, donner à l'auditeur opus le brief et la liste des chapitres (`python3 -I outils/aveugle.py <matière> <chapitre>`,
+puis `comparer.py`, puis jugement fichiers ouverts), **un chapitre de ≤ 150 questions par auditeur**, deux auditeurs au
+plus en parallèle (~200 000 jetons par 120 questions, ~4 à 6 min).
 
-**Règles** : 2 auditeurs opus au plus en parallèle · résolution à l'aveugle AVANT d'ouvrir le
-chapitre (`outils/aveugle.py`, puis `outils/comparer.py`) · tout désaccord = seconde résolution
-indépendante par l'auditeur · **tout P0 est arbitré par la session, calcul refait au script, avant
-correction** ; aucune clé changée sur un seul avis · point de sauvegarde poussé tous les 5 lots ·
-compte rendu à l'orchestratrice par tranche de 20 lots · zéro contenu neuf, aucun slug renommé.
+**Règles** (inchangées) : résolution à l'aveugle AVANT d'ouvrir le chapitre · tout désaccord = seconde résolution ·
+**tout P0 arbitré par la session, calcul refait au script** ; aucune clé changée sur un seul avis · une explication
+fausse sur le diagnostic d'un distracteur est un P0 · pas de section neuve, pas de slug renommé, pas de contenu neuf ·
+tashkeel du primaire (1ʳᵉ-4ᵉ) jamais retiré · éducation islamique : un doute de fond va au propriétaire · point de
+sauvegarde poussé tous les 5 chapitres.
 
-**Ordre** (`file-de-reprise.json` le porte déjà) : L084 (culture générale en français — **commencer par y reporter
-les constats de L082 et L083**, les trois langues portent le même contenu, voir les pièges), L085 à L098 (éducation
-islamique, éveil scientifique et français du primaire, pistes libres restantes). **Les classes C et D sont
-entièrement sondées** ; `math` 9ᵉ aussi (6 lots, 628 questions) ; les matières les plus jouées du primaire et de
-la 6ᵉ le sont depuis C2e.
-
-**Après chaque matière entièrement sondée** : `python3 -I outils/bilan.py` (taux, classement ;
-`--md` pour le tableau du § 3) ; corrections P0/P1 par `python3 -I outils/appliquer.py <matière>
-<chapitre>` (remplacements textuels exacts des constats, marque `suite`) ou, s'il faut du jugement
-(figure à recalculer, cours à compléter), un correcteur sonnet avec `BRIEF-CORRECTEUR.md` ; relire le
-diff ; gates depuis `../engine` (`npm run content:gates`) ; PR, merge, `apply-content.yml` avec
-`subjects` renseigné, vérifier « Appliquer », « Vérifier en base », « Journaliser », `/api/health`,
-issue `content-drift`.
+**Ce qui attend le propriétaire** (à ne pas trancher en session) : § 4, listes « reportés au propriétaire » de C2c à C2f
+— dix écarts de placement, les comptes de versets et la riwāya de l'éducation islamique, `arabic-8eme/23` (manuel
+101808 illisible en session), trigonométrie et chapitre 10 de 9ᵉ.
 
 **Pièges rencontrés**
 - *Quota* : les auditeurs opus consomment ~200 000 jetons par lot de 120 questions ; à la coupure
@@ -131,6 +119,21 @@ issue `content-drift`.
   dans « Appliquer ».
 - *`couverture.py`* classe par nom de fichier et par mention : les classes A/B/C/D du § 2 ont été
   relues à la main (listes en tête de `outils/echantillon.py`).
+- *Facturation GitHub Actions (C2f)* : le 2026-12-11 à 17:12 UTC, plus aucun job ne démarre sur ce dépôt (« recent
+  account payments have failed or your spending limit needs to be increased » ; 0 étape, aucun runner). Le push marche,
+  les checks meurent. Ni merge, ni `apply-content` tant que *Billing & plans* n'est pas réglé ; ne pas relancer les runs
+  en boucle. Diagnostic en une commande : `gh api repos/<dépôt>/check-runs/<id>/annotations`.
+- *`programme/_INDEX.md` périmé sur `main` (C2f)* : une PR de fiche qui oublie `npm run programme:index` fait rougir
+  `programme:check` sur **toutes** les PR suivantes (la CI fusionne `main`). Régénérer depuis le moteur et committer.
+- *Applicateurs de repli (C2f)* : en plus de `appliquer.py`, deux scripts ont servi — le fichier lu dans `champ`, et un
+  remplacement **borné au bloc de la question** `<fichier>#<n>` pour les options courtes qui reviennent plusieurs fois dans
+  un fichier (« Un », « sera », « prendre »). Attention : `appliquer.py` écrit les fichiers secondaires (résumé) **avant**
+  d'échouer sur le principal ; relire le diff de tout constat « À LA MAIN ».
+- *Riwāya et compte des versets (C2f)* : la fiche impose Qālūn ; le corpus suit souvent Ḥafṣ (compte kūfī, lectures). Une
+  lecture de Nāfiʿ bien attestée se corrige (al-Ghāšiya 11) ; un **compte de versets** ne se tranche pas en session (les
+  auditeurs eux-mêmes s'y trompent : al-Qāriʿa vaut 8 en ḥijāzī, pas 10) — au propriétaire, muṣḥaf tunisien en main.
+- *Rendu bidi des flèches (C2f)* : « → » en prose arabe n'est pas mis en miroir par le moteur ; un auditeur propose de
+  réécrire les flèches une à une. C'est de la forme : axe lisibilité, d'un bloc.
 
 ## 1. Méthode et graine
 
@@ -170,7 +173,7 @@ issue `content-drift`.
 | **C** (17) | « audit opus » déclaré (PILOTAGE, commits), **aucun rapport versionné** | `math-bac-math`, `-sciences-exp`, `-techniques`, `-info`, `-eco-gestion` ; `physique-bac-math`, `-sciences-exp`, `-info` ; `chimie-bac-sciences-exp` ; `gestion-bac-eco-gestion` ; `technologie-bac-techniques` ; `philosophie-bac-lettres` ; `math-2eme-sec-sciences-info` ; `physique-` et `chimie-3eme-sec-sciences-exp` ; `arabic-8eme` ; `fiqh` |
 | **D** (27) | aucune trace d'audit | `arabic-7eme`, `arabic-2eme-sec-lettres` ; `math-7eme`, `math-8eme` ; `french-3eme`, `-4eme`, `-5eme`, `-7eme`, `-8eme`, `-1ere-sec`, `-2eme-sec`, `-bac` ; `english-7eme`, `-8eme`, `-1ere-sec`, `-2eme-sec`, `-3eme-sec` ; `sciences-physiques-7eme`, `-8eme` ; `sciences-vie-terre-7eme`, `-8eme` ; `math-`, `physique-`, `chimie-`, `svt-1ere-sec` ; `philosophie-bac` ; `informatique-bac-info` |
 
-## 3. Résultats par matière (état partiel : 83 matières sur 111)
+## 3. Résultats par matière (sondage complet : 111 matières sur 111)
 
 | Matière | Couv. | Questions (total) | Auditées (chap.) | Clés fausses | Expl. fausses | Cours faux | Ambiguës | Langue (P0+P1) | P0 | P1 | P2 | Défauts majeurs (IC 95 %) | Clés fausses, borne haute 95 % | Classe |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -196,7 +199,7 @@ issue `content-drift`.
 | `arabic-8eme` | C | 877 | 105 (3) | 1 | 0 | 3 | 2 | 2 | 4 | 6 | 4 | 9.5 % [5.3 ; 16.6] | 5.2 % | 🟠 |
 | `chimie-1ere-sec` | D | 187 | 51 (3) | 0 | 0 | 2 | 0 | 0 | 2 | 1 | 3 | 5.9 % [2.0 ; 15.9] | 7.0 % | 🟠 |
 | `chimie-3eme-sec-sciences-exp` | C | 413 | 91 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0.0 % [0.0 ; 4.1] | 4.1 % | 🟢 |
-| `english-1ere-sec` | D | 207 | 69 (3) | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 3 | 2.9 % [0.8 ; 10.0] | 5.3 % | 🟠 |
+| `english-1ere-sec` | D | 299 | 69 (3) | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 3 | 2.9 % [0.8 ; 10.0] | 5.3 % | 🟠 |
 | `english-2eme-sec` | D | 187 | 51 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0.0 % [0.0 ; 7.0] | 7.0 % | 🟢 |
 | `english-3eme-sec` | D | 209 | 69 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 8 | 2.9 % [0.8 ; 10.0] | 5.3 % | 🟠 |
 | `english-7eme` | D | 205 | 123 (3) | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 2 | 1.6 % [0.4 ; 5.7] | 3.0 % | 🟢 |
@@ -249,24 +252,54 @@ issue `content-drift`.
 | `arabic-5eme` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 2 | 0 | 7 | 5 | 10.0 % [4.9 ; 19.2] | 5.2 % | 🟠 |
 | `culture-generale-dungeon-ar` | B | 17 | 17 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 11.8 % [3.3 ; 34.3] | 18.4 % | 🟠 |
 | `culture-generale-dungeon-en` | B | 17 | 17 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 11.8 % [3.3 ; 34.3] | 18.4 % | 🟠 |
+| `culture-generale-dungeon-fr` | B | 17 | 17 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 11.8 % [3.3 ; 34.3] | 18.4 % | 🟠 |
 | `culture-generale-economie-ar` | B | 29 | 29 (1) | 0 | 1 | 0 | 0 | 1 | 1 | 3 | 3 | 13.8 % [5.5 ; 30.6] | 11.7 % | 🟠 |
 | `culture-generale-economie-en` | B | 29 | 29 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
+| `culture-generale-economie-fr` | B | 29 | 29 (1) | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
 | `culture-generale-geographie-ar` | B | 29 | 29 (1) | 0 | 0 | 0 | 1 | 1 | 0 | 3 | 0 | 10.3 % [3.6 ; 26.4] | 11.7 % | 🟠 |
 | `culture-generale-geographie-en` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
+| `culture-generale-geographie-fr` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
 | `culture-generale-histoire-ar` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
 | `culture-generale-histoire-en` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 3.4 % [0.6 ; 17.2] | 11.7 % | 🟠 |
+| `culture-generale-histoire-fr` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 1 | 0 | 2 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
 | `culture-generale-politique-ar` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 1 | 0 | 3 | 1 | 10.3 % [3.6 ; 26.4] | 11.7 % | 🟠 |
 | `culture-generale-politique-en` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
+| `culture-generale-politique-fr` | B | 29 | 29 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 6.9 % [1.9 ; 22.0] | 11.7 % | 🟠 |
+| `education-islamique-1ere` | B | 280 | 70 (2) | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 3 | 2.9 % [0.8 ; 9.8] | 5.2 % | 🟠 |
+| `education-islamique-2eme` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 3 | 6 | 4.3 % [1.5 ; 11.9] | 5.2 % | 🟠 |
+| `education-islamique-3eme` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 3 | 9 | 4.3 % [1.5 ; 11.9] | 5.2 % | 🟠 |
+| `education-islamique-4eme` | B | 525 | 70 (2) | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 6 | 1.4 % [0.3 ; 7.7] | 5.2 % | 🟢 |
+| `education-islamique-5eme` | A | 420 | 70 (2) | 0 | 1 | 0 | 1 | 2 | 1 | 3 | 5 | 5.7 % [2.2 ; 13.8] | 5.2 % | 🟠 |
+| `eveil-scientifique-1ere` | B | 315 | 70 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 2 | 7 | 2.9 % [0.8 ; 9.8] | 5.2 % | 🟠 |
+| `eveil-scientifique-2eme` | B | 350 | 70 (2) | 2 | 2 | 2 | 0 | 1 | 6 | 2 | 5 | 11.4 % [5.9 ; 21.0] | 9.8 % | 🟠 |
+| `eveil-scientifique-3eme` | B | 280 | 70 (2) | 0 | 0 | 1 | 0 | 2 | 1 | 2 | 6 | 4.3 % [1.5 ; 11.9] | 5.2 % | 🟠 |
+| `eveil-scientifique-4eme` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0.0 % [0.0 ; 5.2] | 5.2 % | 🟢 |
+| `eveil-scientifique-5eme` | B | 358 | 70 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 7 | 1.4 % [0.3 ; 7.7] | 5.2 % | 🟢 |
+| `fr-mastery` | B | 138 | 54 (2) | 0 | 2 | 0 | 2 | 2 | 3 | 6 | 8 | 16.7 % [9.0 ; 28.7] | 6.6 % | 🟠 |
+| `francais-a1` | B | 210 | 70 (2) | 0 | 0 | 0 | 3 | 1 | 0 | 7 | 3 | 10.0 % [4.9 ; 19.2] | 5.2 % | 🟠 |
+| `francais-a2` | B | 280 | 70 (2) | 0 | 0 | 0 | 0 | 2 | 1 | 1 | 6 | 2.9 % [0.8 ; 9.8] | 5.2 % | 🟠 |
+| `francais-b1` | B | 280 | 70 (2) | 0 | 1 | 0 | 1 | 1 | 2 | 2 | 5 | 5.7 % [2.2 ; 13.8] | 5.2 % | 🟠 |
+| `francais-b2` | B | 280 | 70 (2) | 0 | 1 | 1 | 2 | 1 | 2 | 4 | 9 | 8.6 % [4.0 ; 17.5] | 5.2 % | 🟠 |
+| `francais-c1` | B | 280 | 70 (2) | 0 | 1 | 0 | 2 | 1 | 2 | 4 | 5 | 8.6 % [4.0 ; 17.5] | 5.2 % | 🟠 |
+| `francais-c2` | B | 280 | 70 (2) | 0 | 0 | 0 | 1 | 0 | 0 | 2 | 4 | 2.9 % [0.8 ; 9.8] | 5.2 % | 🟠 |
+| `francais-donjon` | B | 174 | 58 (2) | 0 | 1 | 1 | 1 | 2 | 3 | 3 | 3 | 10.3 % [4.8 ; 20.8] | 6.2 % | 🟠 |
+| `iq-training-ar` | B | 128 | 46 (2) | 0 | 2 | 0 | 1 | 4 | 2 | 6 | 10 | 17.4 % [9.1 ; 30.7] | 7.7 % | 🟠 |
+| `iq-training-en` | B | 128 | 46 (2) | 0 | 4 | 0 | 3 | 7 | 4 | 10 | 14 | 30.4 % [19.1 ; 44.8] | 7.7 % | 🟠 |
+| `iq-training-fr` | B | 128 | 59 (2) | 0 | 8 | 0 | 1 | 0 | 8 | 3 | 6 | 18.6 % [10.7 ; 30.4] | 6.1 % | 🟠 |
+| `math-2eme` | A | 359 | 102 (2) | 0 | 0 | 0 | 0 | 1 | 0 | 7 | 4 | 6.9 % [3.4 ; 13.5] | 3.6 % | 🟠 |
+| `svt-3eme-sec-sciences-exp` | A | 505 | 58 (2) | 0 | 0 | 0 | 0 | 2 | 0 | 2 | 5 | 3.4 % [1.0 ; 11.7] | 6.2 % | 🟠 |
 
-Les 28 autres matières ne sont pas encore sondées (15 lots). `arabic`, `math-1ere`, `english-bac` et
-`physique-bac-techniques`, de classe A, sont sondées sur leur échantillon.
-**8 259 questions re-résolues à l'aveugle, quatre réponses fausses** : `sciences-physiques-7eme/05`, défi élite,
-question 4 (C2c) ; `arabic-8eme/20-al-maf3ul-fihi`, révision, question 3 (C2d) ; `math-4eme/13-quadrillage-reperage`,
-boss, question 3 et `anglais-donjon/06-gauntlet-c2`, révision, question 4 (C2e, détail au § 4). Borne haute à 95 %
-du taux de clés fausses sur l'ensemble : 0,12 % ; elle ne vaut que pour ces 83 matières. C2b : 1 848 questions,
-0 clé fausse, 7 P0, 19 P1. C2c : 1 959 questions, 1 réponse fausse, 33 P0, 71 P1, 123 P2, 31 P3. C2d : 1 300
-questions, 23 désaccords à l'aveugle (22 levés), 1 réponse fausse, 10 P0, 25 P1, 45 P2, 8 P3. C2e : 2 352 questions,
-21 désaccords à l'aveugle, 2 réponses fausses, 45 P0, 127 P1, 121 P2, 30 P3.
+**Les 111 matières sources sont sondées sur tout leur échantillon : 9 935 questions re-résolues à l'aveugle, six
+réponses fausses** — `sciences-physiques-7eme/05`, défi élite, question 4 (C2c) ; `arabic-8eme/20-al-maf3ul-fihi`,
+révision, question 3 (C2d) ; `math-4eme/13-quadrillage-reperage`, boss, question 3 et `anglais-donjon/06-gauntlet-c2`,
+révision, question 4 (C2e) ; `eveil-scientifique-2eme/08-temps`, défi, question 6 et boss, question 4 (C2f, détail
+au § 4). Taux de clés fausses sur l'ensemble : 0,06 % [0,03 ; 0,13]. Défauts majeurs (P0 + P1) : 495 sur 9 935, soit
+**4,98 % [4,57 ; 5,43]**. **29 matières 🟢, 82 🟠, aucune 🔴.** C2b : 1 848 questions, 0 clé fausse, 7 P0, 19 P1.
+C2c : 1 959 questions, 1 réponse fausse, 33 P0, 71 P1, 123 P2, 31 P3. C2d : 1 300 questions, 23 désaccords à
+l'aveugle (22 levés), 1 réponse fausse, 10 P0, 25 P1, 45 P2, 8 P3. C2e : 2 352 questions, 21 désaccords à l'aveugle,
+2 réponses fausses, 45 P0, 127 P1, 121 P2, 30 P3. C2f : 1 676 questions, 11 désaccords à
+l'aveugle (1 clé fausse, 6 questions à deux réponses, 3 comptes de versets reportés au propriétaire, 1 levé), 2 réponses
+fausses, 38 P0, 82 P1, 147 P2.
 
 ### `math` 9ᵉ, une fois complétée — que vaut la matière la plus jouée ?
 
@@ -571,47 +604,105 @@ P2 non traités : 121 ; P3 : 30. À vérifier sur le sujet officiel avant correc
 des examens 2022, question 4 — « idée fabuleuse » est attribuée à la mère, la seule occurrence transcrite est dite par
 Mme Leroux ; la clé reste juste dans les deux cas.
 
-## 5. Critères de sortie de l'axe — état
+### C2f (2026-12-11) — 2 réponses fausses, 38 P0 et 82 P1 ; 111 corrigés, 9 reportés au propriétaire (PR #1038, `apply-content` run 48976284202)
+
+Ordre suivi (celui de `file-de-reprise.json` sur `main@d6fb4f2c`, sans écart) : L084 culture générale en français
+(constats de L082 et L083 reportés d'abord), L085-L087 éducation islamique de la 1ʳᵉ à la 5ᵉ (et `eveil-scientifique-1ere`),
+L088-L089 éveil scientifique de la 2ᵉ à la 5ᵉ, L090-L093 `fr-mastery` et les pistes libres de français, L094-L096
+`iq-training-*`, L097 `math-2eme`, L098 `svt-3eme-sec-sciences-exp`. 1 676 questions.
+
+**Réponses fausses (2), dans un même chapitre**
+- `eveil-scientifique-2eme/08-temps/exercices/04-defi.json#6` et `exercices/02-boss.json#4` — le chapitre rangeait
+  « عيد الميلاد » parmi les événements **non** périodiques, contre sa propre définition (« يتكرّر بانتظام ») et contre la
+  fiche `2eme-base/eveil.md` (guide CNP : « مشاهد لأحداث دوريّة (الأعياد، عيد الميلاد…) »). Le défi comptait 2 événements
+  périodiques sur quatre (il y en a 3 : clé c → a) ; le boss donnait pour « erreur fréquente » la bonne réponse (question
+  remise à l'endroit, identifiant de clé inchangé). Cours, résumé et deux explications corrigés ; les saisons ajoutées aux
+  exemples périodiques (l'ordre des saisons était testé sans être enseigné). Auditeur et session concordants.
+
+**P0 (36 autres), par famille** — neuf sont des reclassements P1 → P0 par l'arbitre (`arbitrage_gravite`) :
+- *Explication fausse dans `iq-training-*`* (14), presque toutes sur le diagnostic d'un distracteur : diagnostics refaits au calcul
+  (2 + 3 + 5 = 10 et non « les extrêmes » ; 3 + 7 + 1 = 11, c'est 15 − 3 − 7 − 1 qui donne 4 ; deux pas de +3 donnent 17)
+  ou sur les coordonnées SVG (carré « plein » qui est vide, union de grilles mal décrite, miroir pris pour une rotation) ;
+  « seule la croix se plie en cube » (11 patrons, dont la clé d'une autre question du chapitre).
+- *Explication fausse ailleurs* (11) : les deux explications de `eveil-scientifique-2eme/08` qui suivaient la définition fautive, 300 000 km/h « des centaines de milliers de fois » trop lent (3 600) et
+  loi de l'offre à l'envers (report de L082/L083 en français), « s'inquiéter » sans « pour », « depuis ce matin » au passé
+  composé, invocations « citées ailleurs dans le Coran » (`education-islamique-5eme/03`), explications de `fr-mastery`
+  (épithète « non accolée », COD « disloqué ») et de `francais-c1/08` (clé dite « contraire au texte »).
+- *Cours faux* (6) : cours et résumé de `eveil-scientifique-2eme/08` (l'anniversaire), « parlants n'existe pas » (`francais-b2/06`), subjonctif imparfait « toujours -ât/-ît/-ût » à côté de
+  « vînt » (`francais-donjon/06`), glose « الولود البيضي » (ovoviviparité) collée aux ovipares (`eveil-scientifique-3eme/03`),
+  verset 11 d'al-Ghāšiya donné dans la lecture de Ḥafṣ (« لَا تَسْمَعُ … لَاغِيَةً ») au lieu de Qālūn, prescrite par la fiche
+  (« لَا تُسْمَعُ … لَاغِيَةٌ », lecture de Nāfiʿ, contrôlée par la session ; le résumé l'avait déjà).
+- *Énoncé fautif dans une matière de langue* (5) : « je ___ » + « arriverai », « bien que ___ » + « il soit », « la zeugme »,
+  « subjonctif passé » pour « soit », « ceux … que la connexion fait défaut ».
+
+**P1 (82)** : 73 corrigés. Langue (accords, tamyīz, tanwīn sur un ممنوع من الصرف, étiquettes de figures restées en
+français dans `iq-training-en`/`-ar`, anglicisme « rulebook ») ; questions à deux réponses (« des jeux », « un ami »,
+« s'inquiéter pour », عثمان et عليّ pour le wuḍūʾ du Prophète ﷺ, « il viendra demain » sous un recul des temps enseigné
+comme absolu) ; notions testées jamais enseignées (faits des missions « défi » de culture générale, « intrinsèque »,
+« laconique », nombre manquant en 2ᵉ, ordre des saisons) — un ajout d'une à quelques lignes, toujours sans titre de
+section (l'ajout de syntaxe de `fr-mastery`, proposé en « § 6 », a été gardé en liste).
+**Reportés au propriétaire (9)** : nombre de versets d'al-Qāriʿa (11) et d'al-ʿAlaq (19) en compte kūfī, alors que la fiche
+prescrit Qālūn (compte madanī) — la session a contre-vérifié que la proposition de l'auditeur (10) n'est pas sûre non plus
+(al-Dānī : 8 en ḥijāzī) ; découpage de la Fātiḥa (6 lignes affichées après la basmala pour 7 versets annoncés) et
+`sources[]` « ورش/حفص » ; فرائض et سنن التيمّم absents (contenu religieux neuf) ; emprunt en soustraction de 2ᵉ et ses
+quatre questions d'emprunt à travers un zéro (la fiche limite la 2ᵉ à « الطرح دون زيادة ولا تفكيك » ; dixième écart de
+placement). Notés P2 pour le propriétaire, sans trancher : couper la prière au doute (`education-islamique-5eme/05`),
+« اليدين إلى العضد », « oublier l'intention », « إماطة الأذى » cité sans source, « العلم النافع صدقة جارية ». **Hors lot, à
+vérifier par le propriétaire** : les autres sourates dont le nombre de versets diffère entre comptes kūfī et madanī
+(al-Zalzala en 2ᵉ, al-Māʿūn en 1ʳᵉ…).
+**Transmis à l'axe lisibilité (1)** : la flèche « → » des chaînes alimentaires en prose arabe s'affiche vers le mangé
+(moteur, `PROSE_ARROW_RE`) dans `eveil-scientifique-5eme/09` — et probablement en SVT 7ᵉ-8ᵉ ; à traiter d'un bloc.
+
+**Hors sondage, au passage** : `programme/_INDEX.md` était périmé sur `main` depuis #1041/#1042 (rouge de `programme:check`
+pour toute PR) ; régénéré dans #1038. Report de L083 vers l'arabe fait : le régime présidentiel « لا يمكن للبرلمان إسقاطه »
+précisé « بسحب الثقة » (l'arabe disait déjà « renverser », pas « destituer »).
+
+**Ce que le lot apprend.** Les dernières matières tiennent sur les clés (2 réponses fausses sur 1 676, dans un même
+chapitre, venues d'une définition de cours fausse) mais pas sur la finition : 7,2 % [6,0 ; 8,5] de défauts majeurs. Le
+point faible est **`iq-training-*`** : 17 à 30 % de défauts, presque tous des diagnostics de distracteurs que personne
+n'a recalculés et des étiquettes de figures non traduites. L'éducation islamique est saine sur le texte coranique (vérifié
+lettre à lettre) ; ce qui reste est une question de riwāya et de compte des versets que seul le propriétaire, muṣḥaf
+tunisien en main, peut trancher. Sortent 🟢 : `eveil-scientifique-4eme` (0 %), `-5eme` (1,4 %), `education-islamique-4eme`
+(1,4 %). Aucune matière 🔴. P2 non traités : 147.
+
+## 5. Critères de sortie de l'axe — état et verdict du sondage complet
 
 | Critère | État |
 |---|---|
-| Les 136 matières ont un taux mesuré et un classement | ❌ 83 matières sources sur 111, toutes complètes sur leur échantillon (classes C et D entières, `math` 9ᵉ, primaire et 6ᵉ les plus joués, pistes d'anglais) ; restent 28 matières, 15 lots |
-| Zéro clé fausse connue en production | ✅ quatre trouvées sur 8 259 questions, corrigées et publiées (`sciences-physiques-7eme/05`, `arabic-8eme/20`, `math-4eme/13`, `anglais-donjon/06`) ; deux libellés de `arabic-8eme/23` en attente d'une lecture du manuel |
-| P1 des chapitres sondés corrigés | ✅ 258 sur 277 (4 transmis à C1, 15 reportés au propriétaire : trigonométrie et chapitre 10 de 9ᵉ, neuf écarts de chapitrage, trois constats de `arabic-8eme/23`) |
-| Vague 2 proposée, chiffrée, ordonnée | ⏳ amorce au § 6, à compléter après le sondage |
+| Les 136 matières ont un taux mesuré et un classement | ✅ les 111 matières sources (qui se compilent vers les 136 de la production), chacune sur tout son échantillon : **29 🟢, 82 🟠, 0 🔴** ; défauts majeurs 4,98 % [4,57 ; 5,43] sur 9 935 questions |
+| Zéro clé fausse connue en production | ✅ six trouvées sur 9 935 questions (0,06 %, borne haute 0,13 %), toutes corrigées et publiées — les deux dernières (`eveil-scientifique-2eme/08`, C2f) par la PR #1038 et `apply-content` run 48976284202 du 2026-12-12 (28 matières, « Appliquer », « Vérifier en base », « Journaliser » verts) ; deux libellés de `arabic-8eme/23` en attente d'une lecture du manuel |
+| P1 des chapitres sondés corrigés | ✅ 331 sur 359 (4 transmis à C1, 24 reportés au propriétaire : trigonométrie et chapitre 10 de 9ᵉ, dix écarts de chapitrage, comptes de versets et riwāya, `arabic-8eme/23`) |
+| Vague 2 proposée, chiffrée, ordonnée | ✅ § 6 |
 
-## 6. Reprise et amorce de vague 2
+**Verdict.** Le corpus est **juste sur ses clés** : six réponses fausses sur 9 935 questions, aucune matière 🔴, et chaque
+clé fausse venait d'une erreur de cours ou d'une définition, pas d'un calcul — c'est le cours qu'il faut relire d'abord. Il
+n'est **pas fini** : un défaut majeur pour vingt questions, et 82 matières sur 111 au-dessus du seuil de 2 % qui dispense
+d'audit complet. Les défauts se concentrent dans trois familles, qui orientent la vague 2 : les **diagnostics de
+distracteurs** jamais recalculés (« l'erreur fréquente donne … »), les **notions testées par les missions « défi »
+jamais enseignées**, et la **langue** des matières de langue (énoncés cassés par les gabarits, règles « toujours / jamais »
+trop absolues). **Les quatre critères sont remplis** depuis la publication de la PR #1038 (2026-12-12) ; le chantier de justesse passe à la
+vague 2.
 
-**Lots restants : 15 (1 676 questions)**, L084 à L098 — liste exacte dans `lots-restants.json`, composition dans
-`lots.json`. Reprendre sans rien refaire : pour chaque lot, un auditeur opus avec la consigne
-`python3 -I outils/consigne.py LXXX` ; un lot est rendu quand chaque chapitre a son
-`.constats.json`. Ordre recommandé : § 0 (les plus jouées qui restent, puis A et B).
-Débit mesuré en C2c : ~4 minutes et ~200 000 jetons par lot ; à deux auditeurs, 20 lots tiennent en ~1 h 30
-d'horloge, arbitrage et corrections compris.
+## 6. Vague 2 — audits complets, dans cet ordre
 
-**Vague 2, côté Bac** (audit complet requis, par ordre) : `math-bac-math` (1 751 questions, 2,7 % — la plus grosse
-et la plus exposée), `gestion-bac-eco-gestion` (933, les `ordering` à relire en priorité), `french-bac` (161),
-`philosophie-bac` (déjà sondée en entier : reste à vérifier Durkheim sur l'original).
+Coût mesuré : ~1 700 jetons par question en audit opus (200 000 par lot de 120), arbitrage et corrections compris
+~1,5 fois plus d'horloge. Un audit complet couvre **toutes** les questions de la matière, chapitre par chapitre.
 
-**Vague 2, ajouts de C2d** : `arabic-8eme` (877 questions, 9,5 %) entre dans la liste des audits complets, à faire
-avec le manuel 101808 lisible ; `math` 9ᵉ et `math-1ere` (7,8 % sur 77 questions, surtout de la langue et deux
-notions non définies) relèvent d'une passe ciblée ; `english-bac` (6,4 % sur 47 questions) reste à confirmer sur
-un échantillon plus large.
+| Rang | Matières | Questions | Coût estimé | Pourquoi là |
+|---|---|---|---|---|
+| 1 | Bac, matières principales : `math-bac-math` (2,7 %), `gestion-bac-eco-gestion` (3,2 %, les `ordering` d'abord), `french-bac` (4,3 %), `philosophie-bac` (Durkheim sur l'original) | 2 911 | ~5 M | priorité du propriétaire (PILOTAGE § 0) ; enjeu d'examen ; la plus grosse matière |
+| 2 | Collège : `math-7eme` (7,3 %), `math-8eme` (6,7 %), `arabic-8eme` (9,5 %, avec le manuel 101808 lisible) | 1 902 | ~3,2 M | 2ᵉ et 7ᵉ matières les plus jouées, jamais auditées avant C2 ; `arabic-8eme` porte deux libellés en suspens |
+| 3 | Primaire le plus joué : `math-5eme` (11,6 %), `math-4eme` (9,1 %), `math-3eme` (6,2 %), `arabic-4eme` (14,3 %), `arabic-3eme` (11,4 %), `arabic-1ere` (9,5 %), `eveil-scientifique-2eme` (11,4 %, deux clés fausses) | 2 816 | ~4,8 M | public le plus jeune, taux les plus hauts ; commencer par les diagnostics de distracteurs (au script) et les définitions contre les fiches |
+| 4 | Pistes libres : `iq-training-*` (17 à 30 %), `anglais-b2`, `-c1`, `-c2`, `-donjon` (10 à 20 %), `fr-mastery` (16,7 %), `francais-a1`, `francais-donjon` (10 %) | 1 815 | ~3,1 M | taux les plus hauts du corpus, mais hors programme scolaire ; `iq-training` est petit (384 questions) : le faire en premier dans ce rang |
+| 5 | Le reste des 🟠, par taux décroissant (tableau du § 3) ; `culture-generale-*` : report des constats entre les trois langues puis ajout au cours des faits testés | — | — | moins joués ou plus près du seuil |
 
-**Vague 2, ajouts de C2e** : les pistes libres d'anglais d'abord — `anglais-b2`, `anglais-c1`, `anglais-c2` et
-`anglais-donjon` (10 à 20 % de défauts majeurs sur 58 à 70 questions chacune, une réponse fausse) demandent un audit
-complet, chapitre par chapitre, avec deux consignes : relire toute règle dite « never / always » contre une grammaire
-de référence, et rechercher par script les énoncés à trou dont l'option répète un mot voisin. Puis les mathématiques
-du primaire (`math-5eme`, `math-4eme`, `math-3eme` : 6 à 12 %), en commençant par les diagnostics de distracteurs
-(« l'erreur fréquente donne … » se vérifie au script) et par les définitions contre les fiches. `arabic-4eme` et
-`arabic-3eme` : passe ciblée d'orthographe et de terminologie. Les `culture-generale-*` : report des constats entre
-les trois langues, puis ajout au cours des faits que les missions « défi » testent.
+**Consignes propres à la vague 2** : relire toute règle « toujours / jamais » contre une grammaire de référence ; rechercher
+par script les énoncés à trou dont l'option répète un mot voisin ou casse une élision ; recalculer chaque « l'erreur
+fréquente donne … » ; pour un cours faux, chercher le même terme dans les classes voisines (C2e : chemins équivalents en 3ᵉ et
+4ᵉ) ; les traductions (`culture-generale-*`, `iq-training-*`) se corrigent dans toutes leurs langues à la fois.
 
-**Vague 2, hors Bac** (audit complet requis) : `math-8eme` (492 questions, dont 164 déjà faites)
-et `math-7eme` (533, dont 164) — domaine « sciences et mathématiques », en tête parce que 2ᵉ et
-7ᵉ matières les plus jouées, jamais auditées, 6,7 et 7,3 % de défauts majeurs. `sciences-vie-terre`
-(5,1 %, surtout des accords en arabe) : passe de langue ciblée plutôt qu'audit complet.
-La suite de l'ordre, pour toute la classe D, est au § 3 « La classe D ».
+**Hors vague 2, au propriétaire** : les écarts de placement et les points religieux du § 4 ; `sciences-vie-terre` (5,1 %,
+surtout des accords en arabe) relève d'une passe de langue ciblée plutôt que d'un audit complet.
 
 ## 7. Routines de run (proposition)
 

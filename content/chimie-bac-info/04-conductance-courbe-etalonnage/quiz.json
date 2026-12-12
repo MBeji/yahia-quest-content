@@ -1,0 +1,159 @@
+{
+  "title": "Test de compréhension ⭐ : Conductance et courbe d'étalonnage",
+  "questions": [
+    {
+      "prompt": "Sous une tension U = 4,0 V, une portion de solution électrolytique est traversée par un courant d'intensité I = 10 mA. Quelle est sa conductance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5·10⁻³ S"
+        },
+        {
+          "id": "b",
+          "text": "2,5 S",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        },
+        {
+          "id": "c",
+          "text": "4,0·10⁻² S"
+        },
+        {
+          "id": "d",
+          "text": "4,0·10² S",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "I = 10 mA = 1,0·10⁻² A, donc G = I / U = 1,0·10⁻² / 4,0 = 2,5·10⁻³ S ✓, soit 2,5 mS. Garder I en mA donne 2,5 S, mille fois trop ; U / I = 4,0·10² est la résistance, en ohms, pas la conductance ; et le produit U · I = 4,0 × 1,0·10⁻² = 4,0·10⁻² n'est pas une conductance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On remplace une cellule par une autre dont l'écartement d est trois fois plus grand et l'aire immergée S deux fois plus grande, avec la même solution à la même température. Que deviennent la constante de cellule K = d / S et la conductance G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K augmente et G augmente",
+          "misconceptionTag": "phys.qm.conductance-augmente-avec-l-sur-s"
+        },
+        {
+          "id": "b",
+          "text": "K augmente et G diminue"
+        },
+        {
+          "id": "c",
+          "text": "K diminue et G augmente"
+        },
+        {
+          "id": "d",
+          "text": "K ne change pas et G ne change pas"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "K est multipliée par 3 / 2 = 1,5 : elle augmente ✓ ; la conductance varie en sens inverse de K, elle diminue. Faire varier G dans le même sens que K est l'erreur classique ; K ne reste la même que si d et S sont multipliés par le même nombre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une courbe d'étalonnage a été tracée avec des solutions de chlorure de sodium de 1,0 à 10,0 mmol·L⁻¹, avec la cellule A, à 25 °C. Toutes les mesures proposées sont faites à 25 °C. Dans quel cas peut-on lire directement la concentration de la solution sur la courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chlorure de potassium, cellule A, G au-dessus du dernier point",
+          "misconceptionTag": "phys.qm.conductance-ne-depend-que-concentration"
+        },
+        {
+          "id": "b",
+          "text": "Chlorure de sodium, cellule B, G au-dessus du dernier point",
+          "misconceptionTag": "phys.qm.etalonnage-hors-gamme-extrapole"
+        },
+        {
+          "id": "c",
+          "text": "Chlorure de potassium, cellule B, G entre les deux points extrêmes",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "d",
+          "text": "Chlorure de sodium, cellule A, G entre les deux points extrêmes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La courbe ne vaut que pour le même électrolyte, mesuré avec la même cellule et à l'intérieur de la gamme : seule la solution de chlorure de sodium mesurée avec la cellule A, de conductance comprise entre les points extrêmes, remplit les trois conditions ✓. Le chlorure de potassium est un autre électrolyte, la cellule B n'a pas la même constante, et une conductance au-dessus du dernier point obligerait à prolonger la droite : chaque autre cas viole au moins une condition.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une gamme de nitrate de potassium, tracée de 1,0 à 10,0 mmol·L⁻¹, donne la droite d'étalonnage suivante (G en mS, C en mmol·L⁻¹) :\nG = 0,20 · C\nUne solution de nitrate de potassium mesurée dans les mêmes conditions donne G = 1,30 mS. Quelle est sa concentration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "2,6·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "6,5·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "6,5 mol·L⁻¹",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1,30 mS est dans la gamme (0,20 à 2,0 mS) ; C = G / k = 1,30 / 0,20 = 6,5 mmol·L⁻¹, soit 6,5·10⁻³ mol·L⁻¹ ✓. Annoncer 6,5 mol·L⁻¹ oublie que C est exprimée en mmol·L⁻¹ ; multiplier G par k donne 0,26 mmol·L⁻¹ (2,6·10⁻⁴ mol·L⁻¹) et diviser k par G donne environ 0,15 mmol·L⁻¹ (1,5·10⁻⁴ mol·L⁻¹).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution S, trop concentrée pour la gamme, est diluée 25 fois. La lecture sur la courbe d'étalonnage donne, pour la solution diluée, C_d = 4,0 mmol·L⁻¹. Quelle est la concentration de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,6·10⁻⁴ mol·L⁻¹",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "b",
+          "text": "4,0·10⁻³ mol·L⁻¹",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "c",
+          "text": "1,0·10⁻¹ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,0·10² mol·L⁻¹",
+          "misconceptionTag": "phys.mes.prefixes-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "S est 25 fois plus concentrée que la solution mesurée : C₀ = 25 × 4,0 = 100 mmol·L⁻¹ = 1,0·10⁻¹ mol·L⁻¹ ✓. 4,0·10⁻³ mol·L⁻¹ est la concentration de la solution diluée, pas celle de S ; diviser par 25 donne 1,6·10⁻⁴ mol·L⁻¹, alors qu'une solution mère est toujours plus concentrée ; et 1,0·10² mol·L⁻¹ oublie que 100 est un nombre de mmol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour des solutions de chlorure de sodium, la droite d'étalonnage s'écrit G = k · C avec k = 0,12 S·L·mol⁻¹. Une solution de chlorure de sodium de volume V = 0,200 L, mesurée dans les mêmes conditions et dans la gamme, a une conductance G = 6,0·10⁻⁴ S. Quelle quantité de chlorure de sodium contient-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,4·10⁻⁵ mol"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "40 mol"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = G · V / k = 6,0·10⁻⁴ × 0,200 / 0,12 = 1,0·10⁻³ mol ✓ : la concentration C = G / k = 5,0·10⁻³ mol·L⁻¹ est multipliée par le volume. 5,0·10⁻³ mol reprend cette concentration en oubliant le volume ; le produit G · V · k donne 1,4·10⁻⁵ mol, et k · V / G donne 40.",
+      "difficulty": 2
+    }
+  ]
+}

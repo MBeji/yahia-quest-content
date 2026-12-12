@@ -1,81 +1,188 @@
 {
-  "title": "⭐ Exercice : la journée de la famille",
+  "title": "⭐ Exercice : Le présent de la maison",
   "difficulty": 1,
   "mode": "practice",
   "xpReward": 50,
   "rewardCoins": 10,
   "displayOrder": 1,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "32-34, 45",
+    "items": [
+      "Je m'exerce ex. 1 p. 32",
+      "Encadré « Le présent… » p. 34",
+      "Je m'exerce ex. 5 p. 33",
+      "Je m'exerce ex. 1 p. 45"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Complète au passé composé : « Ce midi, nous ___ mangé le couscous chez grand-mère. »",
+      "prompt": "Complète au présent : « Mes cousins … (dire) bonjour à toute la famille. »",
       "options": [
-        { "id": "a", "text": "a" },
-        { "id": "b", "text": "avons" },
-        { "id": "c", "text": "ont" },
-        { "id": "d", "text": "sommes" }
-      ],
-      "correctOption": "b",
-      "explanation": "Le sujet est « nous » : l'auxiliaire avoir se conjugue à la 1re personne du pluriel, « nous avons mangé ». « a » et « ont » correspondent à d'autres personnes, et « manger » ne se conjugue pas avec être.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Complète au futur simple : « Demain matin, je ___ ma chambre avant de sortir. »",
-      "options": [
-        { "id": "a", "text": "rangerai" },
-        { "id": "b", "text": "rangerais" },
-        { "id": "c", "text": "rangera" },
-        { "id": "d", "text": "rangerons" }
-      ],
-      "correctOption": "a",
-      "explanation": "Avec « je », la terminaison du futur simple est -rai : « je rangerai ». Attention au piège « rangerais » : ce -s final est une erreur fréquente à la 1re personne du futur.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quel est l'ordre correctement écrit à l'impératif ?",
-      "options": [
-        { "id": "a", "text": "Tu ranges ta chambre !" },
-        { "id": "b", "text": "Ranges ta chambre !" },
-        { "id": "c", "text": "Range ta chambre !" },
-        { "id": "d", "text": "Rangez ta chambre !" }
-      ],
-      "correctOption": "c",
-      "explanation": "À l'impératif, le sujet n'est pas exprimé, et les verbes du 1er groupe perdent le -s à la 2e personne du singulier : « Range ta chambre ! ». « Rangez » ne convient pas : « ta » indique qu'on parle à une seule personne.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Complète : « Tu ___ fini ton assiette, bravo ! »",
-      "options": [
-        { "id": "a", "text": "à" },
-        { "id": "b", "text": "a" },
-        { "id": "c", "text": "ont" },
-        { "id": "d", "text": "as" }
+        {
+          "id": "a",
+          "text": "dites"
+        },
+        {
+          "id": "b",
+          "text": "disons"
+        },
+        {
+          "id": "c",
+          "text": "dit",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "d",
+          "text": "disent"
+        }
       ],
       "correctOption": "d",
-      "explanation": "On peut dire « Tu avais fini ton assiette » : c'est le verbe avoir à la 2e personne du singulier, « as ». « a » correspond à « il/elle » et « à » est une préposition.",
+      "explanation": "« Mes cousins » peut être remplacé par « ils » : au présent, « dire » donne ils disent. « Dit » oublie l'accord avec le sujet pluriel ; « dites » va avec « vous » et « disons » avec « nous ».",
       "difficulty": 1
     },
     {
-      "prompt": "Laquelle de ces phrases est une phrase non verbale ?",
+      "type": "matching",
+      "prompt": "Relie chaque sujet à la forme du verbe « aller » au présent.",
       "options": [
-        { "id": "a", "text": "Quel désordre dans le salon !" },
-        { "id": "b", "text": "Le salon est en désordre." },
-        { "id": "c", "text": "Rim range le salon." },
-        { "id": "d", "text": "Nous rangerons le salon demain." }
+        {
+          "id": "l1",
+          "text": "je"
+        },
+        {
+          "id": "l2",
+          "text": "tu"
+        },
+        {
+          "id": "l3",
+          "text": "nous"
+        },
+        {
+          "id": "l4",
+          "text": "ils"
+        },
+        {
+          "id": "r1",
+          "text": "allons"
+        },
+        {
+          "id": "r2",
+          "text": "vont"
+        },
+        {
+          "id": "r3",
+          "text": "vais"
+        },
+        {
+          "id": "r4",
+          "text": "vas"
+        }
       ],
-      "correctOption": "a",
-      "explanation": "« Quel désordre dans le salon ! » ne contient aucun verbe conjugué : c'est une phrase non verbale. Les trois autres phrases contiennent un verbe conjugué (est, range, rangerons) : elles sont verbales.",
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Aller » est irrégulier au présent : je vais, tu vas, nous allons, ils vont. Il finit en -er mais ne se conjugue pas comme « écouter » : on n'écrit jamais « j'alle ».",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Complète au présent : « Les enfants … (finir) leur goûter dans le jardin. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "finit",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "b",
+          "text": "finissent"
+        },
+        {
+          "id": "c",
+          "text": "finient"
+        },
+        {
+          "id": "d",
+          "text": "finissons"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Finir » est du deuxième groupe : radical fin- + is, is, it, issons, issez, issent. Avec « les enfants » (ils), on écrit ils finissent. « Finient » oublie le -iss- du pluriel, « finit » n'est pas accordé avec le sujet pluriel et « finissons » va avec « nous ».",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Complète avec le pronom réfléchi qui convient : « Mes sœurs … coiffent devant le miroir. »",
+      "answerKey": {
+        "text": "se"
+      },
+      "explanation": "« Coiffer » est ici un verbe pronominal : le pronom réfléchi reprend la même personne que le sujet. « Mes sœurs » équivaut à « elles », 3e personne du pluriel : on emploie le même pronom réfléchi qu'avec « il » ou « elle ». « Me » irait avec « je », « te » avec « tu ».",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles phrases expriment une vérité générale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau bout à cent degrés."
+        },
+        {
+          "id": "b",
+          "text": "Regarde, le facteur sonne à la porte."
+        },
+        {
+          "id": "c",
+          "text": "La Lune tourne autour de la Terre."
+        },
+        {
+          "id": "d",
+          "text": "Un triangle a trois côtés."
+        },
+        {
+          "id": "e",
+          "text": "Hier, je rentre à la maison et je trouve un chaton."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "L'eau qui bout à cent degrés, la Lune qui tourne autour de la Terre et le triangle à trois côtés sont vrais tout le temps : on peut ajouter « toujours ». « Regarde, le facteur sonne » décrit une action en train de se réaliser ; la phrase avec « Hier » raconte un souvenir au présent pour le rendre plus vivant.",
       "difficulty": 2
     },
     {
-      "prompt": "Complète au futur simple : « L'année prochaine, tu ___ (être) en 8ème année. »",
+      "type": "multi",
+      "prompt": "Quelles phrases contiennent un verbe pronominal ?",
       "options": [
-        { "id": "a", "text": "sera" },
-        { "id": "b", "text": "serais" },
-        { "id": "c", "text": "seras" },
-        { "id": "d", "text": "êtras" }
+        {
+          "id": "a",
+          "text": "Je me lave les mains avant le repas."
+        },
+        {
+          "id": "b",
+          "text": "Mamie me raconte une histoire."
+        },
+        {
+          "id": "c",
+          "text": "Nous nous promenons sur la corniche."
+        },
+        {
+          "id": "d",
+          "text": "Tu te réveilles toujours le premier."
+        },
+        {
+          "id": "e",
+          "text": "Mon oncle nous appelle au téléphone."
+        }
       ],
-      "correctOption": "c",
-      "explanation": "Le verbe être a un radical irrégulier au futur : ser-. Avec « tu », on ajoute la terminaison -ras : « tu seras ». « êtras » invente un radical qui n'existe pas, « sera » correspond à « il/elle » et « serais » n'est pas une forme du futur simple.",
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "Un verbe pronominal a deux pronoms de la même personne : je me lave, nous nous promenons, tu te réveilles. Dans « Mamie me raconte », le sujet est « Mamie » et « me » désigne une autre personne ; dans « Mon oncle nous appelle », « nous » n'est pas de la même personne que « mon oncle ».",
       "difficulty": 2
     }
   ]

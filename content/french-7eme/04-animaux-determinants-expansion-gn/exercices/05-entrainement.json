@@ -1,81 +1,158 @@
 {
-  "title": "📝 Entraînement ⭐⭐⭐ : La grande traversée du module (révision globale)",
+  "title": "📝 Entraînement ⭐⭐⭐ : La Grande Parade du cirque",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 5,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "138-139",
+    "items": [
+      "Encadré de règle p. 138",
+      "Je m'exerce ex. 4 p. 139",
+      "Je m'exerce ex. 5 p. 139",
+      "Mots croisés ex. 7 p. 139"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Dans la phrase « Plusieurs flamants roses hivernent sur le lac de Tunis », le mot « plusieurs » est…",
+      "prompt": "Le présentateur du cirque annonce : « Venez voir des singes … ! » Quelle suite complète l'annonce avec une proposition relative ?",
       "options": [
-        { "id": "a", "text": "un article indéfini" },
-        { "id": "b", "text": "un déterminant numéral" },
-        { "id": "c", "text": "un déterminant indéfini" },
-        { "id": "d", "text": "un déterminant démonstratif" }
-      ],
-      "correctOption": "c",
-      "explanation": "« plusieurs » indique une quantité imprécise : c'est un déterminant indéfini, comme chaque et quelques ✓. Les articles indéfinis sont seulement un, une, des ; un numéral donnerait un nombre exact (deux, trois) ; un démonstratif montrerait (ces flamants).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète avec le déterminant exclamatif qui convient : « ___ étranges créatures peuplent les fonds marins ! »",
-      "options": [
-        { "id": "a", "text": "Quelles" },
-        { "id": "b", "text": "Quels" },
-        { "id": "c", "text": "Quelle" },
-        { "id": "d", "text": "Quel" }
-      ],
-      "correctOption": "a",
-      "explanation": "« créatures » est un nom féminin pluriel : le déterminant exclamatif s'accorde → Quelles étranges créatures ! ✓. « Quels » est masculin pluriel, « Quelle » féminin singulier, « Quel » masculin singulier.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète : « La réserve d'Ichkeul est l'endroit ___ des milliers d'oiseaux passent l'hiver. »",
-      "options": [
-        { "id": "a", "text": "que" },
-        { "id": "b", "text": "qui" },
-        { "id": "c", "text": "quand" },
-        { "id": "d", "text": "où" }
-      ],
-      "correctOption": "d",
-      "explanation": "« l'endroit » désigne un lieu : la relative s'introduit par où → l'endroit où des milliers d'oiseaux passent l'hiver ✓. « qui » remplacerait le sujet, « que » le COD ; « quand » n'introduit pas une relative après un nom de lieu.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "« Le gardien observe les oiseaux migrateurs, les tortues du parc et les poissons qui remontent l'oued. » Quel GN étendu a pour expansion un complément du nom ?",
-      "options": [
-        { "id": "a", "text": "les oiseaux migrateurs" },
-        { "id": "b", "text": "les tortues du parc" },
-        { "id": "c", "text": "les poissons qui remontent l'oued" },
-        { "id": "d", "text": "le gardien" }
+        {
+          "id": "a",
+          "text": "aux longues queues brunes"
+        },
+        {
+          "id": "b",
+          "text": "qui jonglent avec des balles"
+        },
+        {
+          "id": "c",
+          "text": "très agiles et très drôles"
+        },
+        {
+          "id": "d",
+          "text": "avec leurs balles de couleur"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« du parc » = préposition contractée (de + le) + nom → complément du nom ✓. « migrateurs » est un adjectif épithète, « qui remontent l'oued » une proposition relative, et « le gardien » est un GN minimal sans expansion. Le piège courant : confondre les trois types d'expansion — repère la construction, pas le sens.",
+      "explanation": "Une proposition relative commence par « qui » et contient un verbe conjugué : « qui jonglent avec des balles » (verbe jonglent). « Aux longues queues brunes » est un complément du nom, « très agiles et très drôles » sont des adjectifs épithètes, et « avec leurs balles de couleur » n'a pas de verbe conjugué.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Devinette : « Je suis un grand oiseau aux pattes très longues, au plumage rose, qui vit en groupe dans les lagunes. Qui suis-je ? »",
+      "options": [
+        {
+          "id": "a",
+          "text": "le flamant"
+        },
+        {
+          "id": "b",
+          "text": "la cigogne",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        },
+        {
+          "id": "c",
+          "text": "le faucon"
+        },
+        {
+          "id": "d",
+          "text": "le martin-pêcheur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque expansion est un indice : « aux pattes très longues » et « au plumage rose » (compléments du nom), « qui vit en groupe dans les lagunes » (relative). Le flamant a ces trois traits. La cigogne a aussi de longues pattes, mais son plumage est blanc et noir ; le faucon et le martin-pêcheur ont des pattes courtes.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans quelles phrases le groupe entre crochets est-il une expansion du nom ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chien [du berger] surveille le troupeau."
+        },
+        {
+          "id": "b",
+          "text": "Le chien dort [dans sa niche]."
+        },
+        {
+          "id": "c",
+          "text": "Un chat [qui miaule] attend devant la porte."
+        },
+        {
+          "id": "d",
+          "text": "[Le soir], les chats sortent dans la cour."
+        },
+        {
+          "id": "e",
+          "text": "Les oies [blanches] traversent la cour."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "« Du berger » précise « chien » (complément du nom), « qui miaule » précise « chat » (relative), « blanches » précise « oies » (adjectif épithète). « Dans sa niche » dit où le chien dort et « le soir » dit quand les chats sortent : ces groupes renseignent sur l'action et se déplacent, ce sont des compléments de phrase.",
       "difficulty": 3
     },
     {
-      "prompt": "Écris le verbe au passé composé : « Les cigognes ___ sur le minaret de la mosquée. » (s'installer)",
+      "prompt": "Quel adjectif peut remplacer « de la préhistoire » dans « les animaux de la préhistoire » ?",
       "options": [
-        { "id": "a", "text": "s'ont installées" },
-        { "id": "b", "text": "se sont installé" },
-        { "id": "c", "text": "se sont installées" },
-        { "id": "d", "text": "se sont installés" }
+        {
+          "id": "a",
+          "text": "historiques",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        },
+        {
+          "id": "b",
+          "text": "préhistoriques"
+        },
+        {
+          "id": "c",
+          "text": "des temps anciens"
+        },
+        {
+          "id": "d",
+          "text": "modernes",
+          "misconceptionTag": "fr.lexique.contraire-pour-synonyme"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Préhistoriques » veut dire « de la préhistoire » : le sens est gardé. « Historiques » renvoie à l'histoire, période plus récente ; « modernes » dit le contraire ; « des temps anciens » garde à peu près l'idée, mais c'est un complément du nom, pas un adjectif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle phrase dit que c'est le cheval qui porte un plumet rouge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cheval suit l'écuyère qui porte un plumet rouge."
+        },
+        {
+          "id": "b",
+          "text": "L'écuyère qui suit le cheval porte un plumet rouge."
+        },
+        {
+          "id": "c",
+          "text": "Le cheval qui porte un plumet rouge suit l'écuyère."
+        },
+        {
+          "id": "d",
+          "text": "Le cheval suit l'écuyère au plumet rouge."
+        }
       ],
       "correctOption": "c",
-      "explanation": "Les verbes pronominaux se conjuguent avec être, et le participe passé s'accorde avec le sujet « les cigognes » (féminin pluriel) → se sont installées ✓. Le piège courant : employer avoir (« s'ont ») ou oublier l'accord (« installé », « installés » au masculin).",
+      "explanation": "Une relative se place après le nom qu'elle précise, sans en être séparée par un autre nom qu'elle pourrait préciser. Dans la bonne phrase, la relative « qui porte un plumet rouge » suit directement « cheval ». Quand elle suit « écuyère », c'est l'écuyère qui porte le plumet ; « au plumet rouge » est un complément du nom qui précise aussi « écuyère » ; et dans la phrase où l'écuyère est sujet, c'est elle qui porte le plumet.",
       "difficulty": 3
     },
     {
-      "prompt": "Complète : « Le troupeau a survécu à la sécheresse ___ barrage du village. »",
-      "options": [
-        { "id": "a", "text": "à cause du" },
-        { "id": "b", "text": "grâce à le" },
-        { "id": "c", "text": "grâce le" },
-        { "id": "d", "text": "grâce au" }
-      ],
-      "correctOption": "d",
-      "explanation": "La cause est positive (le barrage a sauvé le troupeau) → grâce à, et « à + le » se contracte en au : grâce au barrage ✓. Le piège courant : « à cause du », réservé aux causes négatives ou fâcheuses. « grâce à le » oublie la contraction obligatoire et « grâce le » perd la préposition.",
+      "type": "short_answer",
+      "prompt": "Dans « la cage du lion de l'Atlas », quel nom le complément « de l'Atlas » précise-t-il ?",
+      "answerKey": {
+        "text": "lion"
+      },
+      "explanation": "On se demande ce qui vient des montagnes de l'Atlas : ce n'est pas la cage, c'est l'animal qui y vivait autrefois. C'est donc ce nom-là que le complément précise.",
       "difficulty": 3
     }
   ]

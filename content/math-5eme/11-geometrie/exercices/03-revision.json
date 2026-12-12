@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ تمرين مراجعة (نمط امتحان): جولة في الهندسة",
+  "title": "⭐⭐ تمرين مراجعة (نمط امتحان): الدائرة والبناءات الهندسيّة",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,75 +7,149 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "الزاويةُ المنفرجة قيسُها:",
+      "prompt": "بعد رسم مستقيم عموديّ بالبركار، بأيّ أداة نتحقّق أنّ الزاوية قائمة فعلًا؟",
       "options": [
-        { "id": "a", "text": "يساوي 90°" },
-        { "id": "b", "text": "أصغر من 90°" },
-        { "id": "c", "text": "أكبر من 90° وأصغر من 180°" },
-        { "id": "d", "text": "يساوي 180°" }
+        {
+          "id": "a",
+          "text": "البركار"
+        },
+        {
+          "id": "b",
+          "text": "الكوس"
+        },
+        {
+          "id": "c",
+          "text": "المسطرة غير المدرّجة"
+        },
+        {
+          "id": "d",
+          "text": "الورقة الشفّافة"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "الزاويةُ المنفرجة فتحتُها واسعة: قيسُها أكبرُ من 90° وأصغرُ من 180°.",
+      "correctOption": "b",
+      "explanation": "الكوس هو الأداة التي نتحقّق بها من الزاوية القائمة. البركار يرسم الأقواس، والمسطرة غير المدرّجة ترسم المستقيمات.",
       "difficulty": 1
     },
     {
-      "prompt": "ما نوعُ المثلّث المبيّن في الشكل حسب زواياه؟ <svg viewBox=\"0 0 100 80\"><polygon points=\"22,70 22,26 72,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"22\" y=\"60\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.5\"/></svg>",
+      "prompt": "في الشكل دائرة مركزها م. أيّ جملة صحيحة؟ <svg viewBox=\"0 0 250 200\"><circle cx=\"120\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"100\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"173.6\" cy=\"55\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"210.1\" cy=\"152\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"122\" y=\"90\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text><text x=\"183.6\" y=\"49\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"222.1\" y=\"156\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text></svg>",
       "options": [
-        { "id": "a", "text": "حادّ الزوايا" },
-        { "id": "b", "text": "قائم الزاوية" },
-        { "id": "c", "text": "منفرج الزاوية" },
-        { "id": "d", "text": "متساوي الأضلاع" }
+        {
+          "id": "a",
+          "text": "المركز م ينتمي إلى الدائرة",
+          "misconceptionTag": "math.geo.cercle-et-disque-confondus"
+        },
+        {
+          "id": "b",
+          "text": "المركز م ينتمي إلى القرص الدائريّ"
+        },
+        {
+          "id": "c",
+          "text": "النقطة ج تنتمي إلى القرص الدائريّ"
+        },
+        {
+          "id": "d",
+          "text": "النقطة أ لا تنتمي إلى القرص الدائريّ",
+          "misconceptionTag": "math.geo.cercle-et-disque-confondus"
+        }
       ],
       "correctOption": "b",
-      "explanation": "المربّعُ الصغير عند الرأس يدلّ على زاوية قائمة (90°)، فالمثلّثُ قائمُ الزاوية.",
+      "explanation": "المركز م يبعد عن نفسه 0 cm، وهو أقلّ من الشعاع، فهو ينتمي إلى القرص ولا ينتمي إلى الدائرة. والنقطة أ على الدائرة فهي تنتمي إلى القرص أيضًا، والنقطة ج خارج القرص.",
       "difficulty": 1
     },
     {
-      "prompt": "ما هذا الرباعيّ؟ <svg viewBox=\"0 0 100 100\"><rect x=\"16\" y=\"32\" width=\"68\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"16\" y=\"32\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/></svg>",
+      "prompt": "النقطة ج على المستقيم (ع). رسمنا قوسًا مركزه ج يقطع (ع) في أ وب. ماذا تمثّل ج بالنسبة إلى [أ ب]؟",
       "options": [
-        { "id": "a", "text": "مربّع" },
-        { "id": "b", "text": "معيّن" },
-        { "id": "c", "text": "مستطيل" },
-        { "id": "d", "text": "متوازي أضلاع مائل" }
-      ],
-      "correctOption": "c",
-      "explanation": "زواياه قائمة (المربّع الصغير) وطولُه أكبرُ من عرضه (الأضلاع المتقابلة فقط متساوية)، فهو مستطيل.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "دائرةٌ شعاعُها 9 cm. ما طولُ قطرها؟",
-      "options": [
-        { "id": "a", "text": "9 cm" },
-        { "id": "b", "text": "18 cm" },
-        { "id": "c", "text": "4,5 cm" },
-        { "id": "d", "text": "27 cm" }
-      ],
-      "correctOption": "b",
-      "explanation": "القطرُ ضعفُ الشعاع: d = 2 × r = 2 × 9 = 18 cm.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "أيُّ عبارةٍ صحيحةٌ حول التوازي والتعامد؟",
-      "options": [
-        { "id": "a", "text": "المستقيمان المتوازيان لا يتقاطعان مهما امتدّا" },
-        { "id": "b", "text": "المستقيمان المتعامدان لا يتقاطعان أبدًا" },
-        { "id": "c", "text": "كلُّ مستقيمين متقاطعين متعامدان" },
-        { "id": "d", "text": "المتوازيان يتقاطعان بزاوية قائمة" }
+        {
+          "id": "a",
+          "text": "منتصفها، لأنّ ج أ = ج ب"
+        },
+        {
+          "id": "b",
+          "text": "أحد طرفيها، لأنّ ج على (ع)"
+        },
+        {
+          "id": "c",
+          "text": "نقطة خارجها، لأنّ القوس يحيط بها"
+        },
+        {
+          "id": "d",
+          "text": "نقطة منها، أقرب إلى أ منها إلى ب"
+        }
       ],
       "correctOption": "a",
-      "explanation": "المتوازيان لا يتقاطعان ويبقى البعدُ بينهما ثابتًا؛ أمّا المتعامدان فيتقاطعان بزاوية قائمة 90°.",
+      "explanation": "أ وب على القوس الذي مركزه ج، فـ ج أ = ج ب، و ج بينهما على (ع): ج منتصف [أ ب]. والعموديّ على (ع) في ج هو إذن الموسّط العموديّ لـ[أ ب].",
       "difficulty": 2
     },
     {
-      "prompt": "ما القطعةُ التي تصلُ نقطتين على الدائرة مارّةً بالمركز؟",
+      "prompt": "رتّب خطوات رسم الموسّط العموديّ لـ[أ ب] بالبركار: (1) نرسم المستقيم المارّ بنقطتي التقاطع. (2) نفتح البركار أكثر من نصف أ ب. (3) نرسم بالفتحة نفسها قوسين من أ وقوسين من ب.",
       "options": [
-        { "id": "a", "text": "الشعاع" },
-        { "id": "b", "text": "الموسّط" },
-        { "id": "c", "text": "الضلع" },
-        { "id": "d", "text": "القطر" }
+        {
+          "id": "a",
+          "text": "1 ثمّ 2 ثمّ 3"
+        },
+        {
+          "id": "b",
+          "text": "2 ثمّ 1 ثمّ 3"
+        },
+        {
+          "id": "c",
+          "text": "2 ثمّ 3 ثمّ 1"
+        },
+        {
+          "id": "d",
+          "text": "3 ثمّ 2 ثمّ 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "نختار الفتحة أوّلًا (2)، ثمّ نرسم الأقواس من أ ومن ب (3) فتظهر نقطتا التقاطع، وأخيرًا نرسم المستقيم المارّ بهما (1): 2 ثمّ 3 ثمّ 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "هـ ك ن ع مربّع قطره [هـ ن] محمول على المستقيم (ل)، و م منتصف [هـ ن]. أين يقع الرأس ع؟ <svg viewBox=\"0 0 260 220\"><path d=\"M12 120 L248 120\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M50 120 L210 120\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M130 40 L50 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M130 40 L210 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M123.6 46.4 L130 52.7 L136.4 46.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"50\" cy=\"120\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"210\" cy=\"120\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"40\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"120\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"46\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">هـ</text><text x=\"214\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ن</text><text x=\"130\" y=\"30\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ك</text><text x=\"130\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text><text x=\"236\" y=\"110\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">(ل)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "على المستقيم الموازي لـ(ل) المارّ بـ ك"
+        },
+        {
+          "id": "b",
+          "text": "على المستقيم (ل) بحيث ن ع = ك ن"
+        },
+        {
+          "id": "c",
+          "text": "على العموديّ على (ل) المارّ بـ ن"
+        },
+        {
+          "id": "d",
+          "text": "نظير ك بالنسبة إلى المستقيم (ل)"
+        }
       ],
       "correctOption": "d",
-      "explanation": "القطرُ يصل نقطتين على الدائرة ويمرّ بالمركز، وطولُه ضعفُ الشعاع؛ أمّا الشعاعُ فيصل المركزَ بنقطةٍ واحدة على الدائرة.",
+      "explanation": "القطر الثاني [ك ع] للمربّع عموديّ على [هـ ن] في منتصفه م وله الطول نفسه، فـ ع على العموديّ على (ل) في م، في الجهة الأخرى، و م ع = م ك: ع هي نظير ك بالنسبة إلى (ل).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "أيّ جملة صحيحة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "قطرا المستطيل متعامدان دائمًا"
+        },
+        {
+          "id": "b",
+          "text": "للمستطيل أربعة محاور تناظر"
+        },
+        {
+          "id": "c",
+          "text": "قطرا المربّع محورا تناظر فيه"
+        },
+        {
+          "id": "d",
+          "text": "قطرا المستطيل محورا تناظر فيه"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "للمربّع أربعة محاور تناظر: قطراه والموسّطان العموديّان لضلعيه المتجاورين. أمّا المستطيل الذي ليس مربّعًا فله محوران فقط، هما الموسّطان العموديّان لضلعيه، وقطراه ليسا متعامدين ولا محوري تناظر.",
       "difficulty": 2
     }
   ]

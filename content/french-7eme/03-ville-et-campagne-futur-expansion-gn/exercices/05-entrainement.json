@@ -1,81 +1,188 @@
 {
-  "title": "📝 Entraînement ⭐⭐⭐ : révision globale (type examen)",
+  "title": "📝 Entraînement ⭐⭐⭐ : La Carte de Testour",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 5,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "74-75, 82, 90",
+    "items": [
+      "Encadré « Le futur » p. 74",
+      "Je m'exerce ex. 1 et 3 p. 74-75",
+      "Je m'exerce ex. 1 p. 82",
+      "Je m'exerce ex. 1 p. 90"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Complète : « Samedi, nous ____ le marché hebdomadaire de Testour. » (faire)",
+      "prompt": "Dans sa carte de Testour, Selma écrit : « Après la cueillette, nous irons au hammam du village. » À quel temps est le verbe « irons », et quel est son infinitif ?",
       "options": [
-        { "id": "a", "text": "fairons" },
-        { "id": "b", "text": "ferons" },
-        { "id": "c", "text": "feront" },
-        { "id": "d", "text": "faisons" }
+        {
+          "id": "a",
+          "text": "présent, verbe aller"
+        },
+        {
+          "id": "b",
+          "text": "présent, verbe avoir",
+          "misconceptionTag": "fr.conj.infinitif-mal-retrouve"
+        },
+        {
+          "id": "c",
+          "text": "futur, verbe aller"
+        },
+        {
+          "id": "d",
+          "text": "futur, verbe avoir",
+          "misconceptionTag": "fr.conj.infinitif-mal-retrouve"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Irons » porte la terminaison -rons du futur, avec « nous ». C'est la forme propre d'« aller » au futur (j'irai, nous irons) : le verbe est au futur, verbe aller. Le présent d'aller serait « nous allons » ; « irons » ne vient pas d'avoir (nous avons, nous aurons).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans quelles phrases peut-on placer le groupe entre parenthèses en tête de phrase sans la rendre incorrecte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les bergers rentrent au coucher du soleil. (au coucher du soleil)"
+        },
+        {
+          "id": "b",
+          "text": "Grand-mère prépare le couscous. (le couscous)"
+        },
+        {
+          "id": "c",
+          "text": "Les enfants jouent sous la tonnelle. (sous la tonnelle)"
+        },
+        {
+          "id": "d",
+          "text": "Hamza range ses livres. (ses livres)"
+        },
+        {
+          "id": "e",
+          "text": "Le vieux chameau avance tranquillement. (tranquillement)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Un complément de phrase se déplace : « Au coucher du soleil, les bergers rentrent », « Sous la tonnelle, les enfants jouent », « Tranquillement, le vieux chameau avance ». « Le couscous » et « ses livres » accompagnent le verbe dans le GV : « Le couscous, Grand-mère prépare » n'est pas une phrase correcte.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Relie chaque complément de la carte de Selma à ce qu'il indique.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "« à l'aube » dans « Demain, à l'aube, Hamza et moi irons sur la colline. »"
+        },
+        {
+          "id": "l2",
+          "text": "« à voix basse » dans « Pendant la veillée, nous parlerons à voix basse. »"
+        },
+        {
+          "id": "l3",
+          "text": "« en ville » dans « Samedi, nous dînerons en ville. »"
+        },
+        {
+          "id": "r1",
+          "text": "le temps"
+        },
+        {
+          "id": "r2",
+          "text": "le lieu"
+        },
+        {
+          "id": "r3",
+          "text": "la manière"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r3"],
+          ["l3", "r2"]
+        ]
+      },
+      "explanation": "Les trois groupes commencent par une préposition (« à », « en ») : elle ne dit pas le sens. On pose la question au verbe : quand irons-nous sur la colline ? à l'aube (temps) ; comment parlerons-nous ? à voix basse (manière) ; où dînerons-nous ? en ville (lieu).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans « Grand-père nous a confié une mission », que faut-il dire du mot « a » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est la préposition : on ne peut pas le remplacer par « avait ».",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        },
+        {
+          "id": "b",
+          "text": "C'est le verbe avoir : on peut le remplacer par « avait »."
+        },
+        {
+          "id": "c",
+          "text": "C'est le verbe avoir, mais il faudrait écrire « as ».",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "d",
+          "text": "C'est la préposition : il faudrait écrire « à ».",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« Faire » a le radical irrégulier fer- au futur : « nous ferons » ✓. « Fairons » construit le futur sur l'infinitif à tort, « feront » est la forme de « ils », et « faisons » est le présent.",
-      "difficulty": 2
+      "explanation": "« Grand-père nous avait confié une mission » est possible : le mot vient du verbe avoir, et avec le sujet « Grand-père » (il) on écrit « a », sans accent. « As » s'emploie avec « tu », et la préposition « à » ne se remplace jamais par « avait ».",
+      "difficulty": 3
     },
     {
-      "prompt": "Quel groupe nominal est correctement accordé ?",
+      "prompt": "Dans quelle phrase de la carte de Selma le futur annonce-t-il une action à venir, et non un ordre ?",
       "options": [
-        { "id": "a", "text": "des maisons blanc" },
-        { "id": "b", "text": "des maisons blanche" },
-        { "id": "c", "text": "des maisons blanches" },
-        { "id": "d", "text": "des maisons blancs" }
-      ],
-      "correctOption": "c",
-      "explanation": "« Maisons » est féminin pluriel : l'épithète prend le féminin (blanc → blanche) et le pluriel → « blanches » ✓. Les autres formes oublient le genre, le nombre, ou les deux.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans quelle phrase le verbe est-il au futur simple ?",
-      "options": [
-        { "id": "a", "text": "On traversera le vieux pont." },
-        { "id": "b", "text": "On traverse le vieux pont." },
-        { "id": "c", "text": "On a traversé le vieux pont." },
-        { "id": "d", "text": "Traverse le vieux pont !" }
-      ],
-      "correctOption": "a",
-      "explanation": "« Traversera » porte la terminaison -ra du futur simple ✓. « Traverse » est au présent, « a traversé » au passé composé, et « Traverse le vieux pont ! » est à l'impératif.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans la phrase « Ce vieux quartier paraît tranquille. », quelle analyse est correcte ?",
-      "options": [
-        { "id": "a", "text": "« vieux » et « tranquille » sont tous les deux épithètes" },
-        { "id": "b", "text": "« vieux » est attribut et « tranquille » est épithète" },
-        { "id": "c", "text": "« vieux » et « tranquille » sont tous les deux attributs" },
-        { "id": "d", "text": "« vieux » est épithète et « tranquille » est attribut" }
+        {
+          "id": "a",
+          "text": "« Tu rangeras tes affaires avant le dîner », dit Grand-mère à Hamza.",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
+        {
+          "id": "b",
+          "text": "« Vous ramasserez les olives tombées », dit Grand-père aux enfants.",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
+        {
+          "id": "c",
+          "text": "« Vous rentrerez avant la nuit », dit Tata Aïcha aux enfants.",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
+        {
+          "id": "d",
+          "text": "« Tu verras les cigognes sur le minaret », dit Grand-mère à Selma."
+        }
       ],
       "correctOption": "d",
-      "explanation": "« Vieux » touche le nom « quartier » dans le GN : épithète ✓. « Tranquille » suit le verbe d'état « paraître » : attribut du sujet ✓. Le piège courant est de donner le même rôle aux deux adjectifs alors que leur place dans la phrase diffère.",
+      "explanation": "Les quatre phrases s'adressent à quelqu'un avec « tu » ou « vous » : la forme ne suffit pas. Grand-mère ne demande pas à Selma d'agir : « Tu verras les cigognes sur le minaret » annonce ce qui va se passer, le futur exprime une action à venir. Ranger ses affaires, ramasser les olives, rentrer avant la nuit sont des actions que l'on commande : ce sont des ordres.",
       "difficulty": 3
     },
     {
-      "prompt": "Un élève a écrit : « Dans dix ans, on construira des immeubles moderne et la ville s'étendra vers le nord. » Quelle erreur a-t-il commise ?",
-      "options": [
-        { "id": "a", "text": "« on » devrait s'écrire « ont »" },
-        { "id": "b", "text": "« construira » devrait s'écrire « construiera »" },
-        { "id": "c", "text": "« moderne » devrait s'écrire « modernes »" },
-        { "id": "d", "text": "« s'étendra » devrait s'écrire « s'étendera »" }
+      "type": "short_answer",
+      "prompt": "Selma ajoute : « Hamza et moi (trier) les olives tombées. » Écris ce verbe au futur : « Hamza et moi … les olives tombées. »",
+      "answerKey": {
+        "text": "trierons"
+      },
+      "expectedMistakes": [
+        {
+          "text": "trirons",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "text": "trieront",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "L'épithète s'accorde avec « des immeubles » (masculin pluriel) : « modernes » ✓ — c'est la seule erreur de la phrase. « On » est bien le pronom sujet, et « construira » comme « s'étendra » sont des futurs corrects ; les corrections « construiera » et « s'étendera » inventent des formes fautives.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Complète : « Les habitants ____ planté des arbres, ____ la place du village ____ devenue magnifique. »",
-      "options": [
-        { "id": "a", "text": "ont … et … est" },
-        { "id": "b", "text": "on … et … est" },
-        { "id": "c", "text": "ont … est … et" },
-        { "id": "d", "text": "on … est … es" }
-      ],
-      "correctOption": "a",
-      "explanation": "« Les habitants ont planté » : verbe avoir, remplaçable par « avaient » ✓ ; « et » relie les deux phrases (« et puis ») ✓ ; « la place est devenue » : verbe être, remplaçable par « était » ✓. Le piège courant est d'écrire « on » après un sujet pluriel déjà exprimé.",
+      "explanation": "Le sujet « Hamza et moi » équivaut à « nous » : la terminaison est -rons. « Trier » est un verbe en -ier : on écrit l'infinitif entier, avec son e muet qu'on ne prononce pas, puis -ons. Le piège courant est d'écrire le verbe comme on l'entend, sans ce e.",
       "difficulty": 3
     }
   ]

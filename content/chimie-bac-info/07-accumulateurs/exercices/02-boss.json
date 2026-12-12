@@ -1,0 +1,143 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître du chargeur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un élève décrit la recharge d'une batterie au plomb. Quelle affirmation est FAUSSE ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« La réaction imposée est l'inverse de la réaction de décharge »"
+        },
+        {
+          "id": "b",
+          "text": "« L'électrolyte s'enrichit en ions hydronium H₃O⁺ »"
+        },
+        {
+          "id": "c",
+          "text": "« Les deux électrodes se couvrent de sulfate de plomb »"
+        },
+        {
+          "id": "d",
+          "text": "« Le pôle + de la batterie est relié au pôle + du chargeur »"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'affirmation fausse est celle du sulfate de plomb : il se forme sur les deux électrodes pendant la décharge, et la charge le fait disparaître, 2 PbSO₄ + 6 H₂O → PbO₂ + Pb + 4 H₃O⁺ + 2 SO₄²⁻. Les trois autres sont exactes : la réaction (−1) inverse la décharge, elle produit des ions H₃O⁺ qui reconstituent l'acide, et l'on relie les bornes de même signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pendant une décharge, 1,124 g de cadmium ont été oxydés au pôle − d'un accumulateur Cd-Ni. Quelle masse de NiOOH a été réduite au pôle + ? M(Cd) = 112,4 g·mol⁻¹ ; M(NiOOH) = 91,7 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,459 g"
+        },
+        {
+          "id": "b",
+          "text": "0,917 g",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "1,83 g"
+        },
+        {
+          "id": "d",
+          "text": "2,25 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Cd) = 1,124 / 112,4 = 0,0100 mol. Un atome de cadmium cède 2 électrons, un NiOOH n'en capte qu'un : la réaction 2 NiOOH + Cd + 2 H₂O → 2 Ni(OH)₂ + Cd(OH)₂ associe 2 NiOOH à 1 Cd. n(NiOOH) = 0,0200 mol et m = 0,0200 × 91,7 = 1,83 g ✓. Le piège courant est d'oublier ce coefficient 2 (0,917 g) ; le placer du mauvais côté donne 0,459 g, et doubler la masse de cadmium au lieu de sa quantité de matière donne 2,25 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On recharge un élément d'accumulateur au plomb sous un courant constant de 2,0 A. Quelle durée minimale, en secondes, faut-il pour reformer 2,072 g de plomb au pôle − ? M(Pb) = 207,2 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 965,
+        "tolerance": 5,
+        "unit": "s"
+      },
+      "explanation": "En charge, le pôle − est la cathode : PbSO₄ + 2 e⁻ → Pb + SO₄²⁻, 2 électrons par atome de plomb. n(Pb) = 2,072 / 207,2 = 0,0100 mol, donc n(e⁻) = 0,0200 mol et Q = 0,0200 × 96 500 = 1 930 C. t = Q / I = 1 930 / 2,0 = 965 s ✓, soit environ 16 min. Oublier le facteur 2 donnerait une durée deux fois trop courte.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En 1 h 20 min de charge sous courant constant, le pôle + d'un accumulateur Cd-Ni reforme 1,834 g de NiOOH. Quelle est l'intensité du courant ? M(NiOOH) = 91,7 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,201 A"
+        },
+        {
+          "id": "b",
+          "text": "0,402 A"
+        },
+        {
+          "id": "c",
+          "text": "0,804 A"
+        },
+        {
+          "id": "d",
+          "text": "24,1 A",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au pôle +, l'anode de la charge : Ni(OH)₂ + OH⁻ → NiOOH + H₂O + e⁻, un électron par NiOOH. n(NiOOH) = 1,834 / 91,7 = 0,0200 mol = n(e⁻), d'où Q = 0,0200 × 96 500 = 1 930 C. t = 1 h 20 min = 4 800 s, donc I = 1 930 / 4 800 = 0,402 A ✓. Garder la durée en minutes (80 min) donne 24,1 A ; prendre 2 électrons par NiOOH, comme pour le cadmium, donne 0,804 A, et diviser par 2 au lieu de multiplier, 0,201 A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élément d'accumulateur au plomb débite un courant constant de 1,0 A pendant 32 min 10 s. On admet que tout le sulfate de plomb formé reste fixé sur les électrodes. De combien la masse de son électrode négative augmente-t-elle ? M(Pb) = 207,2 g·mol⁻¹ ; M(S) = 32,1 g·mol⁻¹ ; M(O) = 16,0 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,96 g"
+        },
+        {
+          "id": "b",
+          "text": "1,92 g"
+        },
+        {
+          "id": "c",
+          "text": "2,07 g"
+        },
+        {
+          "id": "d",
+          "text": "3,03 g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "t = 32 × 60 + 10 = 1 930 s, Q = 1,0 × 1 930 = 1 930 C et n(e⁻) = 0,0200 mol. Au pôle −, Pb + SO₄²⁻ → PbSO₄ + 2 e⁻ : n(Pb) = 0,0100 mol. Chaque atome de plomb reste sur l'électrode, mais sous forme de PbSO₄ : il gagne un groupe SO₄ de 32,1 + 4 × 16,0 = 96,1 g·mol⁻¹. Gain = 0,0100 × 96,1 = 0,961 g, soit 0,96 g ✓. 2,07 g est la masse de plomb transformée et 3,03 g celle du sulfate formé, pas ce que l'électrode gagne ; 1,92 g oublie que chaque plomb cède 2 électrons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève calcule la masse de cadmium reformée au pôle − d'un accumulateur Cd-Ni rechargé sous 0,40 A pendant 2 h 8 min 40 s ; M(Cd) = 112,4 g·mol⁻¹. Quelle est la première étape fausse de sa solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 2 × 3 600 s + 8 × 60 s + 40 s = 7 720 s"
+        },
+        {
+          "id": "b",
+          "text": "Q = I × t = 0,40 × 7 720 = 3 088 C"
+        },
+        {
+          "id": "c",
+          "text": "n(Cd) = Q / F = 3 088 / 96 500 = 0,0320 mol"
+        },
+        {
+          "id": "d",
+          "text": "m(Cd) = n(Cd) × M(Cd) = 0,0320 × 112,4 = 3,60 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La première erreur est le calcul de n(Cd) = Q / F = 0,0320 mol : Q / F est la quantité d'électrons. La demi-équation Cd(OH)₂ + 2 e⁻ → Cd + 2 OH⁻ demande 2 électrons par atome, donc n(Cd) = Q / (2 × F) = 0,0160 mol et m = 0,0160 × 112,4 = 1,80 g. La conversion de la durée et le calcul de Q sont justes ; la dernière étape applique correctement m = n × M, mais à une quantité déjà fausse.",
+      "difficulty": 3
+    }
+  ]
+}

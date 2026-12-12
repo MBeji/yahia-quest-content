@@ -1,0 +1,10 @@
+# 📜 Résumé : les accumulateurs
+
+- **Accumulateur** : une pile rechargeable ; en décharge, générateur et réaction spontanée (énergie chimique → électrique) ; en charge, électrolyseur branché sur un générateur de tension continue et réaction imposée, inverse de la décharge (énergie électrique → chimique). Une pile ordinaire ne se recharge pas : l'électrolyse n'y reforme pas les réactifs et peut dégager des gaz.
+- **Plomb-acide, constitution** : PbO₂ au pôle +, plomb spongieux au pôle −, sur des grilles en alliage de plomb ; acide sulfurique à 6 à 7 mol·L⁻¹ ; séparateurs poreux ; 2 V par élément, 6 éléments en série pour 12 V. Couples désignés par le manuel : PbO₂/Pb et PbSO₄/Pb ; en réalité PbO₂ est réduit directement en PbSO₄, avec 2 électrons par réaction (1).
+- **Décharge = pile** : pôle − anode, Pb + SO₄²⁻ → PbSO₄ + 2 e⁻ ; pôle + cathode, où PbO₂ est réduit ; réaction (1) PbO₂ + Pb + 4 H₃O⁺ + 2 SO₄²⁻ → 2 PbSO₄ + 6 H₂O ; l'acide est consommé.
+- **Charge = électrolyseur** : pôle + de l'accumulateur relié au pôle + du générateur ; les pôles gardent leur signe, mais le pôle + devient l'anode et le pôle − la cathode ; réaction imposée (−1), inverse de (1), l'acide se reconstitue.
+- **Usure du plomb** : démarrage, recharge par l'alternateur ; la sulfatation (PbSO₄ détaché, non retransformé) et l'oxydation des électrodes découvertes par un électrolyte trop bas réduisent de façon irréversible la capacité de la batterie.
+- **Cadmium-nickel** : Cd au pôle −, NiOOH au pôle +, potasse à 5 mol·L⁻¹, 1,2 V ; décharge 2 NiOOH + Cd + 2 H₂O → 2 Ni(OH)₂ + Cd(OH)₂ (2 NiOOH par Cd), charge inverse ; rapide, durable, bon marché, mais le cadmium est toxique.
+- **Nickel-métal hydrure** : NiOOH au pôle +, alliage hydrurable (type LaNi₅) au pôle −, couples NiOOH/Ni(OH)₂ et M/MH, 1,2 V ; NiOOH + MH → Ni(OH)₂ + M ; sans cadmium, 20 à 30 % de capacité en plus, plus durable : le moins nocif pour l'environnement, et rapporté à la collecte une fois usé.
+- **Bilan quantitatif** : en charge comme en décharge, Q = I × t (t en secondes) et chaque électrode forme ou consomme n_S = Q / (n × F) moles, n lu dans sa demi-équation (2 pour Cd et Pb, 1 pour NiOOH).

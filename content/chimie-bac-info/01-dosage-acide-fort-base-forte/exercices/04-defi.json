@@ -1,0 +1,131 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme du laboratoire d'analyse",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On dose de l'acide chlorhydrique par de la soude, à 25 °C. Quelle affirmation sur le mélange à l'équivalence est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[H₃O⁺] = [OH⁻] = 1,0·10⁻⁷ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "il ne contient plus aucun ion"
+        },
+        {
+          "id": "c",
+          "text": "[H₃O⁺] = C_A, la concentration de l'acide dosé"
+        },
+        {
+          "id": "d",
+          "text": "la quantité de OH⁻ versée y est égale à la quantité de H₃O⁺ restante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'équivalence aucun réactif n'est en excès : la solution est neutre, pH = 7, donc [H₃O⁺] = [OH⁻] = 1,0·10⁻⁷ mol·L⁻¹ à 25 °C ✓. Il reste des ions spectateurs Na⁺ et Cl⁻ ; [H₃O⁺] est alors très inférieure à C_A, presque tous les H₃O⁺ ayant réagi ; et c'est la quantité initiale de H₃O⁺, non la quantité restante, qui est égale à la quantité de OH⁻ versée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détartrant a pour seule espèce acide l'acide sulfamique NH₂SO₃H (M = 97 g·mol⁻¹), dont la dissolution est totale et qui se dose comme un monoacide fort. On dissout 1,50 g de détartrant pour obtenir 200,0 mL de solution. On dose 10,0 mL de cette solution par de la soude à 0,050 mol·L⁻¹ : V_BE = 14,6 mL. Quel est le pourcentage massique d'acide sulfamique dans le détartrant, en % ?",
+      "answerKey": {
+        "value": 94.4,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "Dans la prise d'essai : n = 0,050 × 14,6·10⁻³ = 7,3·10⁻⁴ mol. Les 200,0 mL en contiennent 20 fois plus : 1,46·10⁻² mol, soit m = 1,46·10⁻² × 97 = 1,416 g. %(NH₂SO₃H) = 1,416 / 1,50 = 0,944, soit 94,4 % ✓. Le piège courant est d'oublier le facteur 20 entre la prise d'essai et la solution entière, ce qui donnerait un pourcentage vingt fois trop petit.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 10,0 mL d'acide chlorhydrique de concentration C_A inconnue et 15,0 mL de soude à 0,020 mol·L⁻¹, en présence de BBT. Le mélange est bleu. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_A < 2,0·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.dos.equivalence-concentrations-egales"
+        },
+        {
+          "id": "b",
+          "text": "C_A < 3,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "C_A > 2,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "C_A > 3,0·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Bleu signifie OH⁻ en excès : n(OH⁻) = 0,020 × 15,0·10⁻³ = 3,0·10⁻⁴ mol dépasse n(H₃O⁺) = C_A × 10,0·10⁻³, donc C_A < 3,0·10⁻² mol·L⁻¹ ✓. C_A > 3,0·10⁻² mol·L⁻¹ correspondrait à un mélange jaune. Le piège courant est de comparer directement C_A à C_B = 2,0·10⁻² mol·L⁻¹, dans un sens ou dans l'autre : ce sont les quantités C·V qu'il faut comparer, et les volumes diffèrent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On prélève 4,0 mL d'un déboucheur et on les complète à 100,0 mL. On dose 10,0 mL de cette solution diluée par de l'acide chlorhydrique à 0,20 mol·L⁻¹ : V_AE = 12,0 mL. Un élève rédige : (1) C₁ = 0,20 × 12,0 / 10,0 = 0,24 mol·L⁻¹ ; (2) F = 100,0 / 10,0 = 10 ; (3) C₀ = F × C₁ = 2,4 mol·L⁻¹ ; (4) m = 2,4 × 40 = 96 g de NaOH par litre de déboucheur. Quelle étape contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'étape (1) : les volumes sont inversés, C₁ = 0,20 × 10,0 / 12,0"
+        },
+        {
+          "id": "b",
+          "text": "l'étape (2) : F se calcule avec le volume prélevé dans le déboucheur"
+        },
+        {
+          "id": "c",
+          "text": "l'étape (3) : la dilution conserve la concentration, donc C₀ = C₁",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "l'étape (3) : il faut diviser C₁ par F, puisque le déboucheur a été dilué",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le facteur de dilution compare la fiole au volume prélevé dans la solution mère : F = 100,0 / 4,0 = 25, pas 100,0 / 10,0 ✓. D'où C₀ = 25 × 0,24 = 6,0 mol·L⁻¹ et m = 6,0 × 40 = 240 g par litre. Le piège courant est de mettre la prise d'essai de 10,0 mL dans F : elle ne change pas la concentration de la solution diluée. L'étape (1) est juste (base dosée : C₁ = C_A·V_AE / V_B) ; la dilution conserve la quantité de soluté, pas la concentration ; et la solution mère, plus concentrée, s'obtient en multipliant par F.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 40,0 mL d'acide chlorhydrique à 0,030 mol·L⁻¹ et 25,0 mL de soude à 0,040 mol·L⁻¹. Quel volume de cette même soude faut-il encore ajouter pour atteindre l'équivalence, en mL ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "mL"
+      },
+      "explanation": "n(H₃O⁺) = 0,030 × 40,0·10⁻³ = 1,2·10⁻³ mol et n(OH⁻) = 0,040 × 25,0·10⁻³ = 1,0·10⁻³ mol : il reste 2,0·10⁻⁴ mol de H₃O⁺. Il faut encore 2,0·10⁻⁴ mol de OH⁻, soit V = 2,0·10⁻⁴ / 0,040 = 5,0·10⁻³ L, soit 5 mL ✓. Contrôle : V_BE total = 0,030 × 40,0 / 0,040 = 30,0 mL, et 30,0 − 25,0 = 5,0 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose V_A = 25,0 mL d'acide chlorhydrique par de la soude à C_B = 5,0·10⁻² mol·L⁻¹. Le tableau donne quelques mesures faites au cours du dosage. Quelle est la concentration C_A de l'acide ?<svg viewBox=\"0 0 360 120\"><title>Mesures du dosage : volume versé, pH et teinte du BBT</title><rect x=\"10\" y=\"10\" width=\"340\" height=\"96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M10 42 L350 42 M10 74 L350 74\" stroke=\"#0f172a\" stroke-width=\"1\" fill=\"none\"/><path d=\"M80 10 L80 106 M125 10 L125 106 M170 10 L170 106 M215 10 L215 106 M260 10 L260 106 M305 10 L305 106\" stroke=\"#0f172a\" stroke-width=\"1\" fill=\"none\"/><text x=\"45\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">V_B (mL)</text><text x=\"102.5\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">6,0</text><text x=\"147.5\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">10,0</text><text x=\"192.5\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">11,5</text><text x=\"237.5\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">12,0</text><text x=\"282.5\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">12,5</text><text x=\"327.5\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">14,0</text><text x=\"45\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">pH</text><text x=\"102.5\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">2,0</text><text x=\"147.5\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">2,5</text><text x=\"192.5\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">3,2</text><text x=\"237.5\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">7,0</text><text x=\"282.5\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">10,8</text><text x=\"327.5\" y=\"63\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">11,4</text><text x=\"45\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">BBT</text><text x=\"102.5\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">jaune</text><text x=\"147.5\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">jaune</text><text x=\"192.5\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">jaune</text><text x=\"237.5\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">vert</text><text x=\"282.5\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">bleu</text><text x=\"327.5\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">bleu</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻¹ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "5,0·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.dos.equivalence-concentrations-egales"
+        },
+        {
+          "id": "c",
+          "text": "2,4·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "2,3·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le BBT est vert et le pH vaut 7,0 pour V_B = 12,0 mL : c'est l'équivalence, V_BE = 12,0 mL. Alors C_A = C_B·V_BE / V_A = 5,0·10⁻² × 12,0 / 25,0 = 2,4·10⁻² mol·L⁻¹ ✓. Le piège courant est de prendre le dernier volume où le BBT est encore jaune (11,5 mL, d'où 2,3·10⁻² mol·L⁻¹) ; 1,0·10⁻¹ mol·L⁻¹ vient des volumes inversés et 5,0·10⁻² mol·L⁻¹ de l'égalité des concentrations.",
+      "difficulty": 3
+    }
+  ]
+}

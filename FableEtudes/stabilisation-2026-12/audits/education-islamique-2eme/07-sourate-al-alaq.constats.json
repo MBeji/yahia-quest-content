@@ -1,0 +1,103 @@
+{
+  "matiere": "education-islamique-2eme",
+  "chapitre": "07-sourate-al-alaq",
+  "questions_auditees": 35,
+  "desaccords": 2,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "le texte des cinq premiers versets (اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ / خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ / اقْرَأْ وَرَبُّكَ الْأَكْرَمُ / الَّذِي عَلَّمَ بِالْقَلَمِ / عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ) est juste lettre à lettre, rasm et ḥarakāt, et conforme à Qālūn. Le nombre de versets (19) suit le compte kūfī (voir constat 1). « أَوَّلُ مَا نَزَلَ » est dit de toute la sourate (voir constat P2).",
+    "teste_donc_enseigne": "ok ; le sens de « ربّك الأكرم » (04-defi#4) n'est pas expliqué dans le cours, mais l'item se résout par élimination",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok pour le plan (الفترتان 3 و4) ; même écart de compte de versets que pour al-Qāriʿa (chapitre 04)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#5 ; exercices/03-revision.json#1",
+      "gravite": "P1",
+      "categorie": "cle-fausse",
+      "pour_proprietaire": true,
+      "constat": "Nombre de versets d'al-ʿAlaq : la clé « 19 » est le compte kūfī (et baṣrī), celui de Ḥafṣ. Dans le compte madanī de la رواية قالون que prescrit la fiche (2eme-base/islamique.md § 6), al-ʿAlaq a 20 versets, réponse absente des deux items. Le cours (« تِسْعَ عَشْرَةَ », « **19** ») et le résumé disent aussi 19. Même problème qu'al-Qāriʿa au chapitre 04 : je ne tranche pas le choix du compte, qui revient au propriétaire. Si le compte du muṣḥaf Qālūn est retenu, c'est un P0.",
+      "preuve": "Seconde résolution, par la tradition du ʿadd (al-Dānī, al-Bayān) : al-ʿAlaq compte 19 versets en kūfī et baṣrī, 20 en ḥijāzī (madanī, celui de Nāfiʿ/Qālūn), 18 en shāmī. Aucune option n'offre 20. Les autres options (5, 8, 3) restent fausses dans tous les comptes. Le texte des versets 1–5 est le même chez Qālūn et Ḥafṣ, rien à corriger.",
+      "correction": [
+        {
+          "champ": "quiz.json#5 options.d.text",
+          "avant": "19 آيَةً",
+          "apres": "20 آيَةً"
+        },
+        {
+          "champ": "quiz.json#5 explanation",
+          "avant": "عَدَدُ آيَاتِ سُورَةِ الْعَلَقِ 19 آيَةً.",
+          "apres": "عَدَدُ آيَاتِ سُورَةِ الْعَلَقِ 20 آيَةً فِي مُصْحَفِنَا (رِوَايَةُ قَالُونَ)."
+        },
+        {
+          "champ": "exercices/03-revision.json#1 options.a.text",
+          "avant": "19",
+          "apres": "20"
+        },
+        {
+          "champ": "exercices/03-revision.json#1 explanation",
+          "avant": "عَدَدُ آيَاتِ سُورَةِ الْعَلَقِ 19 آيَةً.",
+          "apres": "عَدَدُ آيَاتِ سُورَةِ الْعَلَقِ 20 آيَةً فِي مُصْحَفِنَا (رِوَايَةُ قَالُونَ)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "عَدَدُ آيَاتِهَا **تِسْعَ عَشْرَةَ** آيَةً.",
+          "apres": "عَدَدُ آيَاتِهَا **عِشْرُونَ** آيَةً."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "وَسُورَةُ الْعَلَقِ **19** آيَةً.",
+          "apres": "وَسُورَةُ الْعَلَقِ **20** آيَةً."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **سُورَةُ الْعَلَقِ**: 19 آيَةً،",
+          "apres": "- **سُورَةُ الْعَلَقِ**: 20 آيَةً،"
+        }
+      ],
+      "suite": "reporté au propriétaire",
+      "arbitrage": "Non tranché par la session : compte des versets (kūfī du corpus vs compte de la رواية قالون prescrite par la fiche). Contre-vérification de la session : selon al-Dānī (al-Bayān), al-Qāriʿa compte 8 versets en ḥijāzī (madanī), 10 en baṣrī/šāmī, 11 en kūfī ; al-ʿAlaq 20 en ḥijāzī, 19 en kūfī — la proposition de l'auditeur (10) n'est donc pas sûre non plus. À lire sur le مصحف الجمهورية التونسية."
+    },
+    {
+      "lieu": "cours.md § 🌟 سُورَةُ الْعَلَقِ ; resume.md ; quiz.json#2 ; exercices/01-pratique.json#5 ; exercices/05-entrainement.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« وَهِيَ أَوَّلُ مَا نَزَلَ مِنَ الْقُرْآنِ » est dit de toute la sourate, alors que seuls ses premiers versets (1–5) sont la première révélation ; le reste (épisode d'Abū Jahl, v. 6–19/20) est descendu plus tard. C'est un raccourci scolaire courant, que la fiche emploie aussi (« أوّل ما نزل »), d'où P2. Il vaut mieux dire « أَوَّلُ آيَاتِهَا ». Les clés restent justes.",
+      "preuve": "Ḥadīth ʿĀʾisha (al-Bukhārī, badʾ al-waḥy) : la première révélation s'arrête à « عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "وَهِيَ **أَوَّلُ مَا نَزَلَ** مِنَ الْقُرْآنِ الْكَرِيمِ عَلَى نَبِيِّنَا **مُحَمَّدٍ ﷺ**.",
+          "apres": "وَأَوَّلُ آيَاتِهَا هِيَ **أَوَّلُ مَا نَزَلَ** مِنَ الْقُرْآنِ الْكَرِيمِ عَلَى نَبِيِّنَا **مُحَمَّدٍ ﷺ**."
+        },
+        {
+          "champ": "exercices/05-entrainement.json#2 explanation",
+          "avant": "نَزَلَتْ سُورَةُ الْعَلَقِ أَوَّلًا عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ، وَهُوَ أَوَّلُ مَا نَزَلَ مِنَ الْقُرْآنِ.",
+          "apres": "نَزَلَتْ أَوَّلُ آيَاتِ سُورَةِ الْعَلَقِ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ، وَهِيَ أَوَّلُ مَا نَزَلَ مِنَ الْقُرْآنِ."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "explication-fausse",
+      "pour_proprietaire": true,
+      "constat": "« فَالْعِلْمُ النَّافِعُ صَدَقَةٌ جَارِيَةٌ » assimile deux choses que le ḥadīth « إذا مات الإنسان انقطع عنه عمله إلا من ثلاثة: صدقة جارية، أو علم يُنتفع به، أو ولد صالح يدعو له » (Muslim) distingue. C'est une imprécision de fond religieux, pas une erreur de clé. Je ne la tranche pas : à confirmer par le propriétaire.",
+      "preuve": "Ḥadīth d'Abū Hurayra, Ṣaḥīḥ Muslim : trois catégories distinctes.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فَالْعِلْمُ النَّافِعُ صَدَقَةٌ جَارِيَةٌ.",
+        "apres": "فَالْعِلْمُ الَّذِي يَنْتَفِعُ بِهِ النَّاسُ يَبْقَى أَجْرُهُ لِصَاحِبِهِ."
+      }
+    },
+    {
+      "lieu": "exercices/*.json (chapitre)",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est souvent la seule option développée face à des distracteurs absurdes (02-boss#3, 02-boss#5, 04-defi#2 à #6, 05-entrainement#6).",
+      "preuve": "Lecture des options.",
+      "correction": null
+    }
+  ],
+  "verdict": "33/35 accords. Les deux désaccords portent sur le nombre de versets d'al-ʿAlaq : 19 (kūfī/Ḥafṣ) contre 20 dans le compte madanī de la riwāya Qālūn prescrite. P1 pour le propriétaire, P0 si le compte Qālūn est retenu. Texte coranique juste."
+}

@@ -1,0 +1,149 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la teinte violette",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Ranger dans l'ordre les étapes qui mènent à l'équation de la réaction des ions MnO₄⁻ avec les ions Fe²⁺ en milieu acide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire les demi-équations des couples MnO₄⁻/Mn²⁺ et Fe³⁺/Fe²⁺"
+        },
+        {
+          "id": "b",
+          "text": "Multiplier par 5 la demi-équation du couple Fe³⁺/Fe²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Additionner membre à membre les deux demi-équations"
+        },
+        {
+          "id": "d",
+          "text": "Contrôler la disparition des électrons et la conservation des charges"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d"]
+      },
+      "explanation": "On ne peut égaliser les électrons qu'après avoir écrit les deux demi-équations ; on multiplie celle du fer par 5, car MnO₄⁻ capte 5 électrons et Fe²⁺ n'en cède qu'un. L'addition vient ensuite, puisqu'elle doit faire disparaître les électrons, et le contrôle des atomes et des charges (17 de chaque côté) se fait sur l'équation obtenue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un comprimé contre l'anémie contient du sulfate de fer (II). On le dissout dans de l'eau acidifiée et on complète à 100,0 mL. On dose 25,0 mL de cette solution par du permanganate de potassium à 0,0100 mol·L⁻¹ ; V_OxE = 16,0 mL (valeurs d'illustration ; seuls les ions Fe²⁺ réagissent). Quelle masse de fer contient le comprimé ? Données : M(Fe) = 56 g·mol⁻¹ ; M(FeSO₄) = 152 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "35,8 mg",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "b",
+          "text": "44,8 mg"
+        },
+        {
+          "id": "c",
+          "text": "179 mg"
+        },
+        {
+          "id": "d",
+          "text": "486 mg"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C = 5 × C_Ox × V_OxE / V_Red = 5 × 0,0100 × 16,0 / 25,0 = 0,0320 mol·L⁻¹. Les 100,0 mL contiennent n(Fe²⁺) = 0,0320 × 0,1000 = 3,20 × 10⁻³ mol, soit m(Fe) = 3,20 × 10⁻³ × 56 = 0,179 g = 179 mg ✓. Le piège courant est d'oublier le facteur 5 (35,8 mg) ; calculer la masse dans la seule prise d'essai donne 44,8 mg, et multiplier par M(FeSO₄) donne la masse de sulfate, 486 mg, pas celle du fer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose 10,0 mL d'eau oxygénée par du permanganate de potassium acidifié à 0,0400 mol·L⁻¹ (couples MnO₄⁻/Mn²⁺ et O₂/H₂O₂) ; la teinte violette persiste à partir de 15,0 mL. Quelle est la concentration de l'eau oxygénée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0240 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "0,0600 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,150 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,300 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation est 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O, donc n(MnO₄⁻) / 2 = n(H₂O₂) / 5. n(MnO₄⁻) = 0,0400 × 15,0 × 10⁻³ = 6,00 × 10⁻⁴ mol, n(H₂O₂) = 2,5 × 6,00 × 10⁻⁴ = 1,50 × 10⁻³ mol, d'où C = 1,50 × 10⁻³ / 10,0 × 10⁻³ = 0,150 mol·L⁻¹ ✓. Le piège courant est d'inverser le rapport (0,0240 mol·L⁻¹) ; le rapport 1 pour 1 donne 0,0600 mol·L⁻¹, et le facteur 5 du fer (II) donne 0,300 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On acidifie 20,0 mL d'une solution de fer (II) à 0,0500 mol·L⁻¹, puis on y verse 12,0 mL de permanganate de potassium à 0,0250 mol·L⁻¹. Quelle quantité d'ions MnO₄⁻, en mmol, reste dans le mélange ?",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.005,
+        "unit": "mmol"
+      },
+      "explanation": "n(Fe²⁺) = 0,0500 × 20,0 = 1,00 mmol ; l'équivalence demande n(MnO₄⁻) = 1,00 / 5 = 0,200 mmol, soit 8,0 mL. On a versé 0,0250 × 12,0 = 0,300 mmol : on a dépassé l'équivalence, Fe²⁺ est limitant, 0,200 mmol de MnO₄⁻ ont réagi et il en reste 0,300 − 0,200 = 0,1 mmol ✓, d'où un mélange violet. Le piège courant est d'oublier que le permanganate a réagi et de répondre 0,30 mmol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève dose 20,0 mL d'une solution de fer (II) par du permanganate à 0,0100 mol·L⁻¹ ; V_OxE = 18,0 mL. Voici sa solution.\n(1) n(MnO₄⁻) = 0,0100 × 18,0 × 10⁻³ = 1,80 × 10⁻⁴ mol\n(2) n(Fe²⁺) = n(MnO₄⁻) / 5 = 3,60 × 10⁻⁵ mol\n(3) C_Red = n(Fe²⁺) / V_Red\n(4) C_Red = 3,60 × 10⁻⁵ / 20,0 × 10⁻³ = 1,80 × 10⁻³ mol·L⁻¹\nQuelle ligne contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1)"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2)"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3)"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne (2) inverse le rapport : l'équation compte 5 Fe²⁺ pour 1 MnO₄⁻, donc n(Fe²⁺) = 5 × n(MnO₄⁻) = 9,00 × 10⁻⁴ mol, et C_Red = 9,00 × 10⁻⁴ / 20,0 × 10⁻³ = 0,0450 mol·L⁻¹ ✓. Les lignes (1) et (3) sont justes, et la ligne (4) calcule correctement à partir de la valeur fausse : l'erreur est née en (2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un échantillon de 2,00 g de sel de Mohr impur (M = 392 g·mol⁻¹ ; les impuretés ne réagissent pas avec le permanganate) est dissous pour obtenir 100,0 mL de solution. On dose 10,0 mL de cette solution, acidifiés, par du permanganate de potassium à 0,0100 mol·L⁻¹ ; V_OxE = 9,6 mL. Quel est le pourcentage massique de sel de Mohr dans l'échantillon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,76 %",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "9,41 %"
+        },
+        {
+          "id": "c",
+          "text": "18,8 %",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "94,1 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C = 5 × 0,0100 × 9,6 / 10,0 = 0,0480 mol·L⁻¹ ; dans les 100,0 mL, n = 0,0480 × 0,1000 = 4,80 × 10⁻³ mol, soit m = 4,80 × 10⁻³ × 392 = 1,88 g. Pourcentage massique : %(sel de Mohr) = 1,88 / 2,00 = 0,941, soit 94,1 % ✓. Le piège courant est d'oublier le facteur 5 (18,8 %) ; s'arrêter à la prise d'essai de 10,0 mL donne 9,41 %, et diviser par 5 au lieu de multiplier donne 3,76 %.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la teinte qui persiste",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes qui permettent d'oxyder un alcool par le permanganate de potassium, puis d'identifier le produit formé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mélanger l'alcool, l'acide sulfurique et la solution de permanganate de potassium"
+        },
+        {
+          "id": "b",
+          "text": "Chauffer modérément le mélange pendant quelques minutes"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter du cyclohexane, agiter puis laisser décanter"
+        },
+        {
+          "id": "d",
+          "text": "Récupérer la phase supérieure, qui contient les produits organiques"
+        },
+        {
+          "id": "e",
+          "text": "Partager cette phase en portions et tester chacune à la DNPH, au réactif de Schiff ou à la liqueur de Fehling"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "La réaction exige d'abord l'alcool et l'oxydant en milieu acide ; le chauffage modéré la mène à son terme. Le cyclohexane ne se mélange pas à l'eau : on ne peut récupérer la phase supérieure qu'après agitation et décantation. Les tests viennent en dernier, sur cette phase organique partagée en portions, une par réactif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On écrit, avec les plus petits coefficients entiers, l'équation de l'oxydation ménagée du 2-méthylpropan-1-ol, C₄H₁₀O, en aldéhyde par les ions permanganate en milieu acide. Quel est le coefficient de l'eau H₂O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10",
+          "misconceptionTag": "phys.alc.bilan-electrons-oublie"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "24"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'alcool cède 2 électrons : C₄H₁₀O + 2 H₂O → C₄H₈O + 2 H₃O⁺ + 2 e⁻ ; MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O en capte 5. On multiplie par 5 et par 2 (10 électrons), on additionne : 10 H₂O consommées, 24 formées, d'où 5 C₄H₁₀O + 2 MnO₄⁻ + 6 H₃O⁺ → 5 C₄H₈O + 2 Mn²⁺ + 14 H₂O, coefficient 14 ✓. Le piège courant : additionner sans égaliser les électrons, ce qui laisse 3 e⁻ dans l'équation et donne 10 H₂O. 24 oublie de retrancher l'eau consommée par l'alcool ; 12 est le coefficient de la seule demi-équation de MnO₄⁻.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lors de la combustion complète d'un échantillon de butan-2-ol, C₄H₁₀O, 3,6 L de dioxygène ont été consommés (V_M = 24 L·mol⁻¹). Quelle masse d'eau s'est formée, en g ? (M(H₂O) = 18 g·mol⁻¹)",
+      "answerKey": {
+        "value": 2.25,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "C₄H₁₀O + 6 O₂ → 4 CO₂ + 5 H₂O. n(O₂) = 3,6 / 24 = 0,15 mol ; l'équation associe 6 O₂ à 5 H₂O, donc n(H₂O) = 5/6 × 0,15 = 0,125 mol et m = 0,125 × 18 = 2,25 g ✓. Le piège courant : oublier l'oxygène apporté par l'alcool et écrire 13/2 O₂ ; on trouve alors n(H₂O) = 5 × 0,15 / 6,5 ≈ 0,115 mol, soit environ 2,08 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On oxyde le 2,2-diméthylpropan-1-ol, CH₃–C(CH₃)₂–CH₂–OH, par un excès de permanganate de potassium acidifié. Quel produit organique obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du dioxyde de carbone et de l'eau",
+          "misconceptionTag": "phys.alc.combustion-oxydation-menagee-confondues"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–C(CH₃)₂–CHO",
+          "misconceptionTag": "phys.alc.defaut-exces-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Aucun, car l'alcool est tertiaire",
+          "misconceptionTag": "phys.alc.classe-par-ramification"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–C(CH₃)₂–COOH"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le carbone fonctionnel est un CH₂ : l'alcool est primaire, même si son carbone voisin, lié à trois méthyles, ne porte aucun H. Avec l'oxydant en excès, l'oxydation va jusqu'à l'acide carboxylique de même chaîne, CH₃–C(CH₃)₂–COOH ✓ (C₅H₁₀O₂). L'aldéhyde CH₃–C(CH₃)₂–CHO est ce que l'on recueille avec l'oxydant en défaut. Le piège courant : classer l'alcool d'après son carbone le plus ramifié et le croire tertiaire. Une oxydation ménagée conserve la chaîne : elle ne donne pas de CO₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour oxyder entièrement en acide carboxylique 0,015 mol d'un alcool primaire par le dichromate de potassium en milieu acide, quelle quantité minimale d'ions Cr₂O₇²⁻ faut-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0·10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻² mol"
+        },
+        {
+          "id": "c",
+          "text": "1,5·10⁻² mol",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2,25·10⁻² mol",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour devenir un acide, l'alcool cède 4 électrons ; l'ion Cr₂O₇²⁻ en capte 6 : l'équation associe 3 alcools à 2 ions dichromate (3 × 4 = 2 × 6). n(Cr₂O₇²⁻) = 2/3 × 0,015 = 1,0·10⁻² mol ✓. 5,0·10⁻³ mol, dans le rapport 3 pour 1, ne suffit que pour s'arrêter à l'aldéhyde. Le piège courant : inverser le rapport, 3/2 × 0,015 = 2,25·10⁻² mol. 1,5·10⁻² mol suppose un rapport 1 pour 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève identifie un alcool de formule C₅H₁₂O. Le produit de son oxydation ménagée précipite en jaune orangé avec la DNPH et ne colore pas le réactif de Schiff. Il écrit : (1) le produit est un aldéhyde ou une cétone ; (2) le réactif de Schiff exclut l'aldéhyde, c'est donc une cétone ; (3) une cétone provient d'un alcool tertiaire ; (4) l'alcool est donc le 2-méthylbutan-2-ol. Quelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'étape (1)"
+        },
+        {
+          "id": "b",
+          "text": "l'étape (2)"
+        },
+        {
+          "id": "c",
+          "text": "l'étape (3)"
+        },
+        {
+          "id": "d",
+          "text": "l'étape (4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les étapes (1) et (2) sont justes : la DNPH répond à l'aldéhyde et à la cétone, et le réactif de Schiff, négatif, écarte l'aldéhyde. L'erreur est à l'étape (3) ✓ : une cétone provient d'un alcool secondaire ; un alcool tertiaire ne subit pas d'oxydation ménagée et ne donne aucun produit. L'étape (4) est fausse aussi, mais seulement parce qu'elle découle de (3) : l'alcool est l'un des alcools secondaires C₅H₁₂O, pas le 2-méthylbutan-2-ol, qui est tertiaire.",
+      "difficulty": 3
+    }
+  ]
+}

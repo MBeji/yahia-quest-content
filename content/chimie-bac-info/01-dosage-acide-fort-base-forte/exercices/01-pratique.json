@@ -1,0 +1,157 @@
+{
+  "title": "⭐ Exercice : premiers pas au poste de dosage",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Dans le dosage d'une solution d'acide chlorhydrique par une solution de soude, associer chaque élément du montage à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "la burette graduée"
+        },
+        {
+          "id": "l2",
+          "text": "la pipette munie d'une propipette"
+        },
+        {
+          "id": "l3",
+          "text": "le bleu de bromothymol"
+        },
+        {
+          "id": "l4",
+          "text": "l'agitateur magnétique"
+        },
+        {
+          "id": "r1",
+          "text": "verser la soude de concentration connue et lire le volume versé"
+        },
+        {
+          "id": "r2",
+          "text": "prélever avec précision la prise d'essai d'acide"
+        },
+        {
+          "id": "r3",
+          "text": "signaler l'équivalence par son changement de teinte"
+        },
+        {
+          "id": "r4",
+          "text": "homogénéiser le mélange pendant l'ajout"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "La burette contient la solution titrante, la soude, dont on lit le volume versé ; la pipette mesure avec précision la prise d'essai d'acide ; le BBT change de teinte à l'équivalence ; l'agitateur magnétique, avec son barreau aimanté, homogénéise le mélange pour que chaque goutte réagisse aussitôt.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On verse 12,0 mL de soude à 0,050 mol·L⁻¹ dans une prise d'essai d'acide. Quelle quantité d'ions OH⁻ a-t-on apportée, en mmol ?",
+      "answerKey": {
+        "value": 0.6,
+        "unit": "mmol"
+      },
+      "explanation": "n(OH⁻) = C_B·V_B = 0,050 × 12,0·10⁻³ = 6,0·10⁻⁴ mol, soit 0,60 mmol, c'est-à-dire 0,6 mmol ✓. Raccourci utile : des mol·L⁻¹ multipliés par des mL donnent directement des mmol (0,050 × 12,0 = 0,60).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pourquoi dit-on que la réaction entre l'acide chlorhydrique et la soude est spécifique des ions H₃O⁺ et OH⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce que seuls ces deux ions réagissent, Na⁺ et Cl⁻ restant inchangés"
+        },
+        {
+          "id": "b",
+          "text": "parce qu'elle s'achève dès que les deux solutions sont mélangées"
+        },
+        {
+          "id": "c",
+          "text": "parce qu'elle s'arrête quand l'un des deux réactifs a complètement disparu"
+        },
+        {
+          "id": "d",
+          "text": "parce que tous les ions du mélange y sont transformés en eau"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une réaction spécifique ne concerne que certaines entités : ici seuls H₃O⁺ et OH⁻ réagissent, Na⁺ et Cl⁻ sont spectateurs ✓. S'achever dès le mélange, c'est être rapide ; s'arrêter à la disparition d'un réactif, c'est être totale ; et Na⁺ et Cl⁻ ne deviennent jamais de l'eau.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On dose de l'acide chlorhydrique par de la soude en présence de BBT, et l'on a dépassé l'équivalence (V_B > V_BE). Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "le BBT est bleu"
+        },
+        {
+          "id": "b",
+          "text": "le pH est supérieur à 7"
+        },
+        {
+          "id": "c",
+          "text": "les ions H₃O⁺ apportés par l'acide ont été entièrement consommés"
+        },
+        {
+          "id": "d",
+          "text": "les ions OH⁻ versés ont tous été consommés"
+        },
+        {
+          "id": "e",
+          "text": "la solution est neutre"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Après l'équivalence, H₃O⁺ est le réactif limitant : il a été entièrement consommé, et les ions OH⁻ versés en trop restent en excès. Le milieu est donc basique : pH supérieur à 7 et BBT bleu ✓. Les OH⁻ ne sont pas tous consommés, puisqu'ils sont en excès, et la solution n'est neutre qu'à l'équivalence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose une solution de soude par de l'acide chlorhydrique en présence de BBT. Après un ajout d'acide, la solution est jaune. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'équivalence n'est pas atteinte : les ions OH⁻ sont en excès"
+        },
+        {
+          "id": "b",
+          "text": "l'équivalence n'est pas atteinte : les ions H₃O⁺ sont en excès"
+        },
+        {
+          "id": "c",
+          "text": "on est à l'équivalence : aucun ion n'est en excès"
+        },
+        {
+          "id": "d",
+          "text": "l'équivalence est dépassée : les ions H₃O⁺ sont en excès"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Jaune signifie milieu acide : des ions H₃O⁺ sont en excès. Quand on dose une base, chaque ion H₃O⁺ versé réagit aussitôt avec un ion OH⁻ : l'acide ne peut rester en excès qu'après l'équivalence ✓. Avant l'équivalence, ce sont les ions OH⁻ de la soude qui restent en excès (BBT bleu) ; à l'équivalence, le BBT est vert.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut doser 10,0 mL d'acide nitrique à 0,060 mol·L⁻¹ par une solution de potasse à 0,025 mol·L⁻¹. Quel volume V_BE de potasse faut-il prévoir, en mL ?",
+      "answerKey": {
+        "value": 24,
+        "unit": "mL"
+      },
+      "explanation": "À l'équivalence C_A·V_A = C_B·V_BE, donc V_BE = C_A·V_A / C_B = 0,060 × 10,0 / 0,025 = 24 mL ✓. La potasse est moins concentrée que l'acide : il en faut un volume plus grand que la prise d'essai.",
+      "difficulty": 2
+    }
+  ]
+}

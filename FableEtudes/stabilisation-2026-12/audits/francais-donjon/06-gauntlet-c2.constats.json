@@ -1,0 +1,69 @@
+{
+  "matiere": "francais-donjon",
+  "chapitre": "06-gauntlet-c2",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "écarts — § Temps littéraires : une consigne d'auteur oubliée (« Bold les terminaisons ») et une règle « toujours en -ât/-ît/-ût » contredite par l'exemple voisin « vînt » ; § Paronymes : un mot corrompu, « infOliger ». Le reste est juste : passé simple et passé antérieur, figures, chiasme et anaphore, latinismes, sophismes.",
+    "teste_donc_enseigne": "écart — « laconique » (04-defi#5) n'est pas enseigné dans ce cours ; le résumé cite « idoine, laconique », absents du cours.",
+    "clarte_pour_l_age": "ok — public adulte, niveau C2.",
+    "fidelite_fiche": "sans fiche (thème non scolaire, CECRL C2)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 Les temps littéraires — l'arme du récit",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le paragraphe garde un résidu d'édition en anglais, « Bold les terminaisons : », et un italique cassé, « \\*je voulais qu'il **vînt\\*** », qui s'affiche avec des astérisques. Surtout, la règle « 3ᵉ pers. sing. du subj. imparfait toujours en -ât / -ît / -ût » est démentie par l'exemple de la phrase précédente, « vînt » (finale -înt, comme « tînt »).",
+      "preuve": "venir → qu'il vînt, tenir → qu'il tînt : la finale est -înt, ni -ât, ni -ît, ni -ût. La consigne « Bold les terminaisons » n'est pas du français et s'adresse à un rédacteur, pas à l'élève.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Le **subjonctif imparfait** (_qu'il chantât, qu'il fût_) appartient à la concordance des temps soutenue : \\*je voulais qu'il **vînt\\***. Bold les terminaisons : 3ᵉ pers. sing. du subj. imparfait toujours en **-ât / -ît / -ût** avec accent circonflexe.",
+        "apres": "Le **subjonctif imparfait** (_qu'il chantât, qu'il fût_) appartient à la concordance des temps soutenue : _je voulais qu'il **vînt**_. À la 3ᵉ personne du singulier, il porte toujours l'accent circonflexe : **-ât, -ît, -ût**, ou **-înt** pour _venir_ et _tenir_ (_qu'il vînt, qu'il tînt_)."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 : règle de cours fausse (« toujours -ât/-ît/-ût ») contredite par « vînt » ; plus un résidu d’édition.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 Nuances lexicales et paronymes savants",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "La parenthèse « ≠ _infOliger_ n'existe pas » contient un mot corrompu et n'a pas de sens ; elle s'affiche telle quelle à l'élève. Accessoirement, « Un seul phonème, et la phrase bascule » est faux pour affliger/infliger et pour acception/acceptation, qui diffèrent de plus d'un phonème. (La reformulation de cette dernière phrase est portée par la correction du constat sur 04-defi.json#5, qui touche la même ligne.)",
+      "preuve": "« infOliger » n'est pas un mot. /afliʒe/ et /ɛ̃fliʒe/ diffèrent de deux phonèmes ; « acceptation » a une syllabe de plus qu'« acception ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_Infliger_ une peine (≠ _infOliger_ n'existe pas ; ne pas confondre avec _affliger_ = attrister).",
+        "apres": "On _inflige_ une peine ; ne pas confondre avec _affliger_ (= attrister)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question demande le sens de « laconique », que le cours de ce chapitre n'enseigne nulle part. Le résumé (dernière puce) cite « idoine, laconique », matière absente du cours. La correction ajoute deux lignes à la fin du § 🔮 (pas de section neuve), rend la puce du résumé fidèle au cours et remplace au passage « Un seul phonème », qui est inexact.",
+      "preuve": "grep « laconique » dans cours.md : aucune occurrence ; resume.md : « mots rares (idoine, laconique) ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Un seul phonème, et la phrase bascule.",
+        "apres": "Un son change, et la phrase bascule.\n\nMots savants à manier sans faute : _laconique_ (qui s'exprime en très peu de mots, concis jusqu'à la sécheresse ; contraire : _prolixe_, trop bavard) ; _idoine_ (parfaitement approprié)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est la seule option qui porte une parenthèse justificative, et la plus longue : « une inversion (mise en relief de l'attribut) ». C'est un indice de forme ; l'explication suffit à la justification.",
+      "preuve": "Les autres options sont nues : « une anaphore », « une apostrophe », « une ellipse ».",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "une inversion (mise en relief de l'attribut)",
+        "apres": "une inversion"
+      }
+    }
+  ],
+  "verdict": "Aucune clé fausse. Le cours a deux passages corrompus (résidu d'édition, « infOliger ») et une règle de terminaison inexacte ; « laconique » est testé sans être enseigné."
+}

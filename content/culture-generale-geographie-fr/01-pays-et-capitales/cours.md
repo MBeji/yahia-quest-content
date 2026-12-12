@@ -28,6 +28,10 @@ Une **capitale** est la ville où siège le gouvernement d'un pays — ce n'est 
 - **Brésil** → **Brasília**, ville bâtie de toutes pièces et inaugurée en 1960, pas Rio de Janeiro.
 - **Turquie** → **Ankara**, pas Istanbul (Ankara devient capitale en 1923).
 - **États-Unis** → **Washington, D.C.**, pas New York.
+- **Suisse** → **Berne** (la « ville fédérale »), pas Zurich ni Genève.
+- **Afrique du Sud** → trois capitales : **Pretoria** (exécutive, siège du gouvernement), Le Cap (législative) et Bloemfontein (judiciaire) ; pas Johannesburg.
+- **Kazakhstan** → **Astana**, qui a remplacé Almaty en 1997.
+- À l'inverse, bien des capitales sont aussi la plus grande ville : **Paris** (France), **Tokyo** (Japon), **Madrid** (Espagne).
 
 > ⚠️ Piège classique : la plus grande ville d'un pays n'est pas forcément sa capitale. Vérifie toujours qui abrite le **siège du gouvernement**.
 
@@ -50,5 +54,9 @@ Pendant des décennies, la **Chine** fut le pays le plus peuplé. Mais en **2023
 - Plus haut sommet : le **mont Everest**, à **8 849 m** (frontière Népal–Chine).
 - Plus long fleuve : le **Nil** (~6 650 km) en Afrique, talonné par l'**Amazone** — un débat de géographes encore ouvert.
 - Plus grand désert chaud : le **Sahara**, en Afrique du Nord.
+- Plus grand lac : la **mer Caspienne**, un lac malgré son nom ; le lac Supérieur est le plus grand lac d'eau douce, le Baïkal le plus profond.
+- Pays entièrement entouré par un autre : le **Lesotho**, enclavé dans l'Afrique du Sud.
+- Le **détroit de Gibraltar** sépare l'Europe (Espagne) de l'Afrique (Maroc) et relie l'Atlantique à la Méditerranée.
+- L'**Égypte** est un pays d'Afrique, même si sa péninsule du Sinaï se trouve en Asie.
 
 > 🏆 Première porte franchie ! Tu sais désormais distinguer continents, océans, capitales-pièges et records de la planète. Affûte ta carte mentale : le prochain donjon t'emmènera plus loin dans les merveilles du monde.

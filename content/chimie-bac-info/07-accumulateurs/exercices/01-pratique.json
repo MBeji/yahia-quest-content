@@ -1,0 +1,156 @@
+{
+  "title": "⭐ Exercice : l'étagère des piles rechargeables",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque accumulateur à la matière active de son pôle −.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Accumulateur au plomb"
+        },
+        {
+          "id": "l2",
+          "text": "Accumulateur cadmium-nickel"
+        },
+        {
+          "id": "l3",
+          "text": "Accumulateur nickel-métal hydrure"
+        },
+        {
+          "id": "r1",
+          "text": "Plomb spongieux"
+        },
+        {
+          "id": "r2",
+          "text": "Cadmium"
+        },
+        {
+          "id": "r3",
+          "text": "Alliage hydrurable du type LaNi₅"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      },
+      "explanation": "Au pôle −, chaque accumulateur porte son réducteur : du plomb spongieux sur des grilles en alliage de plomb pour le plomb-acide, du cadmium sur des toiles en acier pour le Cd-Ni, un alliage à base de lanthane et de nickel, chargé d'hydrogène, pour le Ni-MH. Le Ni-MH ne diffère du Cd-Ni que par ce pôle −.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la tension nominale d'un élément d'accumulateur cadmium-nickel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 V"
+        },
+        {
+          "id": "b",
+          "text": "1,5 V"
+        },
+        {
+          "id": "c",
+          "text": "2 V"
+        },
+        {
+          "id": "d",
+          "text": "12 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un élément Cd-Ni, comme un élément Ni-MH, a une tension nominale de 1,2 V. 2 V est celle d'un élément au plomb, 12 V celle d'une batterie de voiture qui en associe six en série, et 1,5 V celle d'une pile saline ou alcaline, qui n'est pas rechargeable.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une batterie au plomb alimente les phares d'une voiture à l'arrêt. Comment évolue l'acidité de son électrolyte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente, car la réaction de décharge consomme de l'eau"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste constante, car l'acide sert seulement d'électrolyte"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue, car des ions H₃O⁺ et SO₄²⁻ sont consommés"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente, car le sulfate de plomb se dissout dans l'acide"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans la réaction de décharge PbO₂ + Pb + 4 H₃O⁺ + 2 SO₄²⁻ → 2 PbSO₄ + 6 H₂O, les ions de l'acide sont des réactifs : l'électrolyte s'appauvrit en ions hydronium. L'eau figure parmi les produits, pas parmi les réactifs, et le sulfate de plomb formé reste solide sur les électrodes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lampe de poche fonctionne sous 4,8 V. Combien d'éléments Ni-MH faut-il associer en série pour obtenir cette tension ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "éléments"
+      },
+      "explanation": "Un élément Ni-MH a une tension nominale de 1,2 V, et la mise en série additionne les tensions : 4,8 / 1,2 = 4 éléments ✓. C'est le même raisonnement que pour la batterie au plomb de 12 V, qui associe 12 / 2 = 6 éléments de 2 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pendant la décharge d'un accumulateur Ni-MH, quelle demi-équation se produit à son pôle − ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MH + OH⁻ + e⁻ → M + H₂O",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        },
+        {
+          "id": "b",
+          "text": "M + H₂O + e⁻ → MH + OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "NiOOH + H₂O + e⁻ → Ni(OH)₂ + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "MH + OH⁻ → M + H₂O + e⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En décharge, le pôle − est l'anode : l'hydrure MH, réducteur, s'y oxyde et cède un électron, écrit parmi les produits, MH + OH⁻ → M + H₂O + e⁻ (charge −1 de chaque côté ✓). Placer l'électron à gauche ne conserve pas la charge ; M + H₂O + e⁻ → MH + OH⁻ est la réaction de ce même pôle pendant la charge ; la réduction de NiOOH a lieu au pôle +.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pendant la recharge d'un accumulateur Cd-Ni, d'où partent et où arrivent les électrons qui circulent dans les fils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils partent des toiles au cadmium et arrivent aux toiles au nickel"
+        },
+        {
+          "id": "b",
+          "text": "Ils partent des toiles au nickel et arrivent aux toiles au cadmium"
+        },
+        {
+          "id": "c",
+          "text": "Ils partent du chargeur et arrivent aux deux sortes de toiles"
+        },
+        {
+          "id": "d",
+          "text": "Ils partent des deux sortes de toiles et arrivent au chargeur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En charge, les toiles au nickel, reliées au pôle + du chargeur, sont l'anode : Ni(OH)₂ y est oxydé et libère des électrons, qui traversent le chargeur et arrivent aux toiles au cadmium, la cathode, où Cd(OH)₂ est réduit. C'est le sens inverse de la décharge. Le chargeur ne remplit pas l'accumulateur d'électrons : autant en sortent par un pôle qu'il en entre par l'autre.",
+      "difficulty": 2
+    }
+  ]
+}

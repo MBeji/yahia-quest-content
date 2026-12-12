@@ -1,0 +1,158 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet du garagiste",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on une pile rechargeable, dont on peut reformer les réactifs par électrolyse ?",
+      "answerKey": {
+        "text": "accumulateur"
+      },
+      "acceptedAnswers": ["accumulateurs"],
+      "explanation": "C'est le nom que le cours donne à ce dispositif : générateur pendant la décharge, où sa réaction est spontanée, il devient électrolyseur pendant la charge, où un générateur lui impose la réaction inverse. Une batterie de voiture en associe six en série.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour reformer tous les réactifs d'une batterie au plomb déchargée, quelle énergie électrique le chargeur doit-il lui fournir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une énergie égale à la moitié de celle cédée pendant la décharge"
+        },
+        {
+          "id": "b",
+          "text": "Une énergie au moins égale à celle cédée pendant la décharge"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : au repos, la batterie reforme seule ses réactifs"
+        },
+        {
+          "id": "d",
+          "text": "Une énergie quelconque, puisque la charge est spontanée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La charge est une réaction imposée, l'inverse de la décharge : il faut fournir à la batterie une énergie électrique au moins égale à celle qu'elle a cédée en débitant. Rien ne se reforme seul au repos, puisque la réaction de charge n'est pas spontanée, et une moitié de cette énergie ne reformerait qu'une partie des réactifs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une batterie au plomb, dont le niveau d'électrolyte a toujours été entretenu, ne lance plus le moteur après quelques années, même juste après une recharge. Quel phénomène irréversible est le plus probablement en cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'oxydation des électrodes de plomb au contact de l'air"
+        },
+        {
+          "id": "b",
+          "text": "La destruction de l'acide sulfurique à chaque recharge"
+        },
+        {
+          "id": "c",
+          "text": "L'inversion des signes des deux pôles à chaque recharge"
+        },
+        {
+          "id": "d",
+          "text": "La sulfatation, le sulfate de plomb détaché des grilles"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le PbSO₄ formé à chaque décharge se détache en partie des grilles et n'est plus retransformé pendant la charge : la capacité de la batterie baisse, même bien entretenue. L'oxydation des électrodes demande qu'un niveau d'électrolyte trop bas les laisse à l'air, ce que l'énoncé exclut ; la charge reconstitue l'acide au lieu de le détruire, et les pôles gardent toujours leur signe.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Pendant la décharge d'un accumulateur cadmium-nickel, associe chaque espèce à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "NiOOH"
+        },
+        {
+          "id": "l2",
+          "text": "Cd"
+        },
+        {
+          "id": "l3",
+          "text": "Ni(OH)₂"
+        },
+        {
+          "id": "l4",
+          "text": "Cd(OH)₂"
+        },
+        {
+          "id": "r1",
+          "text": "Oxydant consommé au pôle +"
+        },
+        {
+          "id": "r2",
+          "text": "Réducteur consommé au pôle −"
+        },
+        {
+          "id": "r3",
+          "text": "Réducteur formé au pôle +"
+        },
+        {
+          "id": "r4",
+          "text": "Oxydant formé au pôle −"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Au pôle +, NiOOH + H₂O + e⁻ → Ni(OH)₂ + OH⁻ : l'oxydant NiOOH est consommé et forme le réducteur Ni(OH)₂ de son couple NiOOH/Ni(OH)₂. Au pôle −, Cd + 2 OH⁻ → Cd(OH)₂ + 2 e⁻ : le réducteur Cd est consommé et forme l'oxydant Cd(OH)₂ du couple Cd(OH)₂/Cd.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pendant une décharge, 4,784 g de dioxyde de plomb sont réduits au pôle + d'une batterie au plomb. Quelle masse de plomb, en g arrondie au centième, est oxydée au pôle − ? M(PbO₂) = 239,2 g·mol⁻¹ ; M(Pb) = 207,2 g·mol⁻¹.",
+      "answerKey": {
+        "value": 4.14,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(PbO₂) = 4,784 / 239,2 = 0,0200 mol. Chaque électrode échange 2 électrons par entité (PbO₂ en capte 2, Pb en cède 2), et la réaction PbO₂ + Pb + 4 H₃O⁺ + 2 SO₄²⁻ → 2 PbSO₄ + 6 H₂O associe 1 Pb à 1 PbO₂ : n(Pb) = 0,0200 mol et m = 0,0200 × 207,2 = 4,144 g, soit 4,14 g ✓. Inutile de connaître I ou t : les deux électrodes échangent les mêmes électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur l'accumulateur cadmium-nickel sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son électrolyte est une solution de potasse KOH"
+        },
+        {
+          "id": "b",
+          "text": "Le cadmium qu'il contient est un métal toxique et polluant"
+        },
+        {
+          "id": "c",
+          "text": "Il supporte un grand nombre de cycles de charge et de décharge"
+        },
+        {
+          "id": "d",
+          "text": "Sa réaction de charge est une réaction spontanée"
+        },
+        {
+          "id": "e",
+          "text": "Son pôle + est formé de toiles recouvertes de cadmium"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "L'électrolyte du Cd-Ni est la potasse à 5 mol·L⁻¹ ✓ ; le cadmium est toxique et polluant, son principal inconvénient ✓ ; il se recharge vite, supporte de nombreux cycles et coûte peu ✓. Sa charge est une réaction imposée par un générateur, pas spontanée, et le cadmium garnit le pôle −, le pôle + portant NiOOH.",
+      "difficulty": 2
+    }
+  ]
+}

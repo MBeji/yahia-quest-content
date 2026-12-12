@@ -1,0 +1,157 @@
+{
+  "title": "Test de compréhension ⭐ : Quantité de matière — masse, volume, concentration",
+  "questions": [
+    {
+      "prompt": "Un échantillon de 9,0 g d'eau H₂O a été pesé. Sachant que M(H₂O) = 18 g·mol⁻¹, que contient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "162 mol de molécules"
+        },
+        {
+          "id": "b",
+          "text": "0,50 mol de molécules"
+        },
+        {
+          "id": "c",
+          "text": "0,50 molécule",
+          "misconceptionTag": "phys.qm.masse-molaire-masse-molecule"
+        },
+        {
+          "id": "d",
+          "text": "3,0·10²³ mol de molécules"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = m / M = 9,0 / 18 = 0,50 mol de molécules ✓ : la masse molaire est la masse d'une mole, soit 6,02·10²³ molécules. Lire 18 g comme la masse d'une seule molécule donne « 0,50 molécule » ; multiplier m par M donne 162 ; et 3,0·10²³ est un nombre de molécules, pas une quantité en moles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 20 °C sous 1,013·10⁵ Pa, le volume molaire d'un gaz vaut V_M = 24,0 L·mol⁻¹. Quel volume occupent 0,25 mol de diazote dans ces conditions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻² L"
+        },
+        {
+          "id": "b",
+          "text": "5,6 L",
+          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+        },
+        {
+          "id": "c",
+          "text": "6,0 L"
+        },
+        {
+          "id": "d",
+          "text": "96 L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V = n · V_M = 0,25 × 24,0 = 6,0 L ✓. Prendre 22,4 L·mol⁻¹, valeur des conditions normales (0 °C), donne 5,6 L alors que la mesure est à 20 °C ; diviser V_M par n donne 96 L, et diviser n par V_M donne 1,0·10⁻² L.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une solution sucrée contient 20 % de saccharose et 80 % d'eau, en masse. Quelle masse d'eau contiennent 250 g de cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,5 g"
+        },
+        {
+          "id": "b",
+          "text": "50 g"
+        },
+        {
+          "id": "c",
+          "text": "80 g",
+          "misconceptionTag": "phys.acba.pourcentage-mal-applique"
+        },
+        {
+          "id": "d",
+          "text": "200 g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le pourcentage massique est la part de la masse de la solution : m(eau) = 0,80 × 250 = 200 g ✓. 50 g est la masse de saccharose, pas celle de l'eau ; 80 g lit le pourcentage comme une masse, et 12,5 g vient de 250 / 20.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'éthylène glycol est un liquide de densité d = 1,11 par rapport à l'eau. Quelle est la masse de 20,0 mL d'éthylène glycol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,22·10⁻² g",
+          "misconceptionTag": "phys.qm.masse-volumique-eau-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "18,0 g"
+        },
+        {
+          "id": "c",
+          "text": "22,2 g"
+        },
+        {
+          "id": "d",
+          "text": "2,22·10⁴ g",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec V en mL, ρ = ρ_eau · d = 1 × 1,11 = 1,11 g·cm⁻³, donc m = ρ · V = 1,11 × 20,0 = 22,2 g ✓. Multiplier d par V en litres sans ρ_eau donne 2,22·10⁻² g ; prendre ρ_eau = 1 000 g·L⁻¹ avec V en mL donne 2,22·10⁴ g ; diviser V par d donne 20,0 / 1,11 ≈ 18,0 g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle quantité de soluté contiennent 75 mL d'une solution de concentration molaire C = 0,040 mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,3·10⁻⁴ mol"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "1,9 mol"
+        },
+        {
+          "id": "d",
+          "text": "3,0 mol",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V = 75 mL = 0,075 L, donc n = C · V = 0,040 × 0,075 = 3,0·10⁻³ mol ✓. Garder V en mL donne 3,0 mol ; diviser V par C donne 1,9, et diviser C par un volume laissé en mL donne 5,3·10⁻⁴ : ces quotients ne sont pas des quantités de matière.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une fiole jaugée de 100,0 mL, on verse 20,0 mL d'une solution à 0,30 mol·L⁻¹, puis on complète au trait de jauge avec de l'eau distillée. Quelle est la concentration de la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,060 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,075 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "c",
+          "text": "0,30 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,5 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.dilution-concentration-multipliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le facteur de dilution est F = V / V₀ = 100,0 / 20,0 = 5, donc C = 0,30 / 5 = 0,060 mol·L⁻¹ ✓. Diviser par 80 / 20 = 4, en ne comptant que l'eau ajoutée, donne 0,075 mol·L⁻¹ ; multiplier par 5 donne 1,5 mol·L⁻¹ ; et la concentration ne reste pas 0,30 mol·L⁻¹ : c'est la quantité de soluté qui se conserve.",
+      "difficulty": 2
+    }
+  ]
+}

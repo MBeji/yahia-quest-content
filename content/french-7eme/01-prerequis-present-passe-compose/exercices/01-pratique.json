@@ -1,81 +1,186 @@
 {
-  "title": "⭐ Exercice : réveille tes acquis",
+  "title": "⭐ Exercice : Réveille tes acquis",
   "difficulty": 1,
   "mode": "practice",
   "xpReward": 50,
   "rewardCoins": 10,
   "displayOrder": 1,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "6, 9, 17, 19-21",
+    "items": [
+      "Activité 1 p. 6",
+      "J'ai une difficulté, j'en parle ! p. 9",
+      "Je m'exerce ex. 1 p. 17",
+      "Exercice de vocabulaire ex. 1 p. 19",
+      "Exercices de grammaire ex. 1 p. 20",
+      "Exercices de grammaire ex. 5 p. 21"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Complète au présent de l'indicatif : « Tu ___ (finir) ton exercice avant la récréation. »",
+      "prompt": "La leçon est finie. Tu quittes ton professeur de français. Que lui dis-tu ?",
       "options": [
-        { "id": "a", "text": "finies" },
-        { "id": "b", "text": "finissez" },
-        { "id": "c", "text": "finis" },
-        { "id": "d", "text": "finit" }
+        {
+          "id": "a",
+          "text": "Bonjour, monsieur, bonne journée."
+        },
+        {
+          "id": "b",
+          "text": "Salut, à plus tard !",
+          "misconceptionTag": "fr.registre.familier-garde"
+        },
+        {
+          "id": "c",
+          "text": "Au revoir, monsieur, bonne journée."
+        },
+        {
+          "id": "d",
+          "text": "Merci ! À demain, tu seras là pour la leçon ?",
+          "misconceptionTag": "fr.registre.familier-garde"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Finir est un verbe du 2e groupe : avec « tu », la terminaison est -is → tu finis. « Finit » correspond à il/elle, et « finissez » à vous.",
+      "explanation": "Pour prendre congé d'un adulte, on dit « Au revoir, monsieur » et on peut ajouter « bonne journée ». « Bonjour » sert à saluer en arrivant, pas en partant. « Salut » et le tutoiement s'emploient entre camarades.",
       "difficulty": 1
     },
     {
-      "prompt": "Quel est le type de la phrase : « Le match commence à trois heures. » ?",
+      "type": "matching",
+      "prompt": "Relie chaque mot interrogatif à une réponse qui lui convient.",
       "options": [
-        { "id": "a", "text": "Déclarative" },
-        { "id": "b", "text": "Exclamative" },
-        { "id": "c", "text": "Interrogative" },
-        { "id": "d", "text": "Affirmative" }
+        {
+          "id": "l1",
+          "text": "Où ?"
+        },
+        {
+          "id": "l2",
+          "text": "Quand ?"
+        },
+        {
+          "id": "l3",
+          "text": "Qui ?"
+        },
+        {
+          "id": "l4",
+          "text": "Combien ?"
+        },
+        {
+          "id": "r1",
+          "text": "trois barques"
+        },
+        {
+          "id": "r2",
+          "text": "au port de Sfax"
+        },
+        {
+          "id": "r3",
+          "text": "le vieux pêcheur"
+        },
+        {
+          "id": "r4",
+          "text": "avant l'aube"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Le mot interrogatif annonce le genre de réponse : « Où » demande un lieu (au port de Sfax), « Quand » un moment (avant l'aube), « Qui » une personne (le vieux pêcheur), « Combien » une quantité (trois barques).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Enrichis la phrase « Le pêcheur pousse sa barque. » en précisant le moment. Quelle phrase convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque matin, le pêcheur pousse sa barque."
+        },
+        {
+          "id": "b",
+          "text": "Le vieux pêcheur pousse sa barque."
+        },
+        {
+          "id": "c",
+          "text": "Le pêcheur pousse sa barque jusqu'au bord de la mer."
+        },
+        {
+          "id": "d",
+          "text": "Le pêcheur pousse lentement sa barque."
+        }
       ],
       "correctOption": "a",
-      "explanation": "La phrase donne une information et se termine par un point : elle est déclarative. « Affirmative » désigne une forme de phrase, pas un type.",
+      "explanation": "Préciser le moment, c'est dire quand : « Chaque matin ». « Vieux » dit comment est le pêcheur, « jusqu'au bord de la mer » où il va, « lentement » comment il pousse. Dans les quatre phrases, on parle toujours du pêcheur et de ce qu'il fait.",
       "difficulty": 1
     },
     {
-      "prompt": "Quelle est la forme négative correcte de : « Sami joue au football. » ?",
+      "type": "multi",
+      "prompt": "Quelles lignes sont des consignes, qui te demandent un travail ?",
       "options": [
-        { "id": "a", "text": "Sami joue pas au football." },
-        { "id": "b", "text": "Sami ne joue pas au football." },
-        { "id": "c", "text": "Sami ne joue au football." },
-        { "id": "d", "text": "Sami non joue au football." }
+        {
+          "id": "a",
+          "text": "Complète le tableau des temps"
+        },
+        {
+          "id": "b",
+          "text": "Lecture à haute voix"
+        },
+        {
+          "id": "c",
+          "text": "Retrouve les répliques du poisson"
+        },
+        {
+          "id": "d",
+          "text": "Écoute d'une chanson"
+        },
+        {
+          "id": "e",
+          "text": "Souligne le mot interrogatif"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "La négation encadre le verbe avec deux mots : ne… pas → « Sami ne joue pas au football. » Il ne faut oublier ni « ne » ni « pas ».",
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "« Complète », « Retrouve » et « Souligne » sont des verbes à l'impératif : chacun annonce une tâche à réaliser. « Lecture à haute voix » et « Écoute d'une chanson » commencent par un nom (« écoute » est suivi de « d'une chanson ») : ce sont des titres d'étape, qui annoncent une activité sans rien demander.",
       "difficulty": 1
     },
     {
-      "prompt": "Complète : « ___ cartable est trop lourd pour moi. »",
+      "prompt": "Complète avec le verbe voir : « Hier, Yasmine … le poisson d'or pour la première fois. »",
       "options": [
-        { "id": "a", "text": "Ce" },
-        { "id": "b", "text": "Se" },
-        { "id": "c", "text": "C'est" },
-        { "id": "d", "text": "Ses" }
-      ],
-      "correctOption": "a",
-      "explanation": "Devant un nom masculin singulier que l'on montre, on écrit le déterminant démonstratif « ce » : ce cartable. « Se » accompagne toujours un verbe pronominal, jamais un nom.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Mets au passé composé : « Elle ___ (aller) au marché central. »",
-      "options": [
-        { "id": "a", "text": "elle a allé" },
-        { "id": "b", "text": "elle a allée" },
-        { "id": "c", "text": "elle est allé" },
-        { "id": "d", "text": "elle est allée" }
+        {
+          "id": "a",
+          "text": "voit",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "id": "b",
+          "text": "verra",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "id": "c",
+          "text": "est vu",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "a vu"
+        }
       ],
       "correctOption": "d",
-      "explanation": "Aller est un verbe de mouvement : il se conjugue avec être. Avec être, le participe passé s'accorde avec le sujet féminin singulier → elle est allée.",
+      "explanation": "« Hier » annonce une action passée et terminée : on emploie le passé composé. « Voir » se conjugue avec l'auxiliaire avoir : elle a vu. « Voit » est au présent et « verra » au futur, deux temps qui ne vont pas avec « hier » ; « est vu » prend le mauvais auxiliaire.",
       "difficulty": 2
     },
     {
-      "prompt": "« Hier, au souk : soudain, un chat bondit sur l'étal et renverse les paniers. » Quelle est la valeur du verbe au présent « bondit » ?",
-      "options": [
-        { "id": "a", "text": "Une vérité générale" },
-        { "id": "b", "text": "Une action en train de se réaliser au moment où l'on parle" },
-        { "id": "c", "text": "Une action future" },
-        { "id": "d", "text": "Le présent de narration" }
-      ],
-      "correctOption": "d",
-      "explanation": "La scène s'est passée hier, mais elle est racontée au présent pour rendre le récit plus vivant : c'est le présent de narration.",
+      "type": "short_answer",
+      "prompt": "« Le vent de sable a assombri le ciel de Tozeur. » Le verbe assombrir est formé à partir d'un adjectif. Écris cet adjectif.",
+      "answerKey": {
+        "text": "sombre"
+      },
+      "explanation": "On observe la formation du mot : dans le verbe assombrir, on enlève le début « a- » et la fin « -ir », et l'on retrouve, avec un e muet à la fin, un adjectif qui veut dire peu éclairé, foncé. Le reste de la phrase le confirme : le vent de sable cache la lumière, le ciel devient foncé. « Ombre » est un nom, pas un adjectif.",
       "difficulty": 2
     }
   ]

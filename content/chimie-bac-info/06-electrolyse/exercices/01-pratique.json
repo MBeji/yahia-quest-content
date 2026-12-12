@@ -1,0 +1,155 @@
+{
+  "title": "⭐ Exercice : premiers pas devant l'électrolyseur",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque observation faite pendant une électrolyse entre électrodes de graphite à l'espèce chimique qui en est responsable.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Dépôt rouge sur une électrode, dans une solution de bromure de cuivre (II)"
+        },
+        {
+          "id": "l2",
+          "text": "Coloration jaune près de l'autre électrode, dans la même solution"
+        },
+        {
+          "id": "l3",
+          "text": "Dépôt gris sur une électrode, dans une solution de chlorure d'étain (II)"
+        },
+        {
+          "id": "l4",
+          "text": "Gaz qui décolore l'encre près de l'autre électrode, dans la même solution"
+        },
+        {
+          "id": "r1",
+          "text": "Cuivre"
+        },
+        {
+          "id": "r2",
+          "text": "Dibrome"
+        },
+        {
+          "id": "r3",
+          "text": "Étain"
+        },
+        {
+          "id": "r4",
+          "text": "Dichlore"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Les dépôts métalliques viennent des cations : le cuivre rouge des ions Cu²⁺, l'étain gris des ions Sn²⁺. Les anions donnent les espèces de l'autre électrode : les ions Br⁻ forment le dibrome, qui colore la solution en jaune, et les ions Cl⁻ forment le dichlore, gaz qui décolore l'encre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On électrolyse une solution de bromure de cuivre (II) en augmentant progressivement la tension appliquée aux électrodes. Que se passe-t-il tant que la tension reste inférieure à la tension minimale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un courant passe mais rien ne se forme"
+        },
+        {
+          "id": "b",
+          "text": "Aucun courant ne passe et rien ne se forme"
+        },
+        {
+          "id": "c",
+          "text": "Aucun courant ne passe mais du cuivre se dépose"
+        },
+        {
+          "id": "d",
+          "text": "Un courant passe et du cuivre se dépose lentement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au-dessous de la tension minimale (environ 0,8 V pour une solution de CuBr₂ à 1,0 mol·L⁻¹), l'ampèremètre indique un courant nul et aucune transformation n'a lieu : l'énergie fournie ne suffit pas. Le dépôt de cuivre et le passage du courant apparaissent ensemble, juste au-dessus de cette tension.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une quantité d'électricité Q = 1 930 C traverse un électrolyseur. Quelle quantité d'électrons, en mmol, a circulé dans les fils ? F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.1,
+        "unit": "mmol"
+      },
+      "explanation": "Une mole d'électrons porte la charge F = 96 500 C, donc n(e⁻) = Q / F = 1 930 / 96 500 = 0,0200 mol, soit 20 mmol ✓. Multiplier Q par F au lieu de diviser donnerait une quantité absurde, de l'ordre de 10⁸ mol.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'affinage du plomb se fait par électrolyse à anode soluble, l'anode étant en plomb impur. Quelle demi-équation traduit la transformation du plomb à l'anode ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pb²⁺ + 2 e⁻ → Pb"
+        },
+        {
+          "id": "b",
+          "text": "Pb + 2 e⁻ → Pb²⁺",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        },
+        {
+          "id": "c",
+          "text": "Pb → Pb²⁺ + 2 e⁻"
+        },
+        {
+          "id": "d",
+          "text": "Pb²⁺ → Pb + 2 e⁻",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'anode est le siège d'une oxydation : les atomes de plomb cèdent 2 électrons, écrits parmi les produits, Pb → Pb²⁺ + 2 e⁻ (charge nulle de chaque côté). Pb²⁺ + 2 e⁻ → Pb est la réduction qui se produit à la cathode ; les deux autres écritures placent les électrons du mauvais côté et ne conservent pas la charge.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On électrolyse une solution de chlorure de nickel (II) NiCl₂ entre deux électrodes de graphite. Vers quelle électrode migrent les ions Cl⁻, et que leur arrive-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers l'anode, où ils subissent une oxydation"
+        },
+        {
+          "id": "b",
+          "text": "Vers l'anode, où ils subissent une réduction"
+        },
+        {
+          "id": "c",
+          "text": "Vers la cathode, où ils subissent une oxydation",
+          "misconceptionTag": "phys.chim.electrode-attire-meme-signe"
+        },
+        {
+          "id": "d",
+          "text": "Vers la cathode, où ils subissent une réduction"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les ions Cl⁻ sont des anions : ils migrent vers l'anode, reliée au pôle +, car des charges de signes contraires s'attirent. Ils y perdent des électrons, 2 Cl⁻ → Cl₂ + 2 e⁻ : c'est une oxydation. La cathode attire les cations Ni²⁺, et une perte d'électrons n'est jamais une réduction.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une électrolyse de sulfate de cuivre (II) à anode de cuivre met en jeu une quantité d'électricité Q = 3 474 C. De combien de grammes la masse de l'anode diminue-t-elle ? Réponse arrondie au millième ; M(Cu) = 63,5 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 1.143,
+        "tolerance": 0.005,
+        "unit": "g"
+      },
+      "explanation": "À l'anode, Cu → Cu²⁺ + 2 e⁻ : il part 1 atome de cuivre pour 2 électrons. n(e⁻) = 3 474 / 96 500 = 0,0360 mol, donc n(Cu) = 0,0180 mol et la masse perdue vaut 0,0180 × 63,5 = 1,143 g ✓, exactement la masse gagnée par la cathode. Oublier de diviser par 2 donnerait 2,286 g.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme des flacons sans étiquette",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le méthanol se fabrique selon CO + 2 H₂ → CH₃OH. Quelle masse de méthanol peut-on obtenir, au plus, à partir de 56 kg de monoxyde de carbone, le dihydrogène étant en excès ? (M(CO) = 28 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "32 kg"
+        },
+        {
+          "id": "b",
+          "text": "56 kg"
+        },
+        {
+          "id": "c",
+          "text": "64 kg"
+        },
+        {
+          "id": "d",
+          "text": "128 kg"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(CO) = 56·10³ / 28 = 2,0·10³ mol. L'équation fait correspondre une mole de CH₃OH à une mole de CO : n(CH₃OH) = 2,0·10³ mol, et avec M(CH₃OH) = 12 + 4 × 1 + 16 = 32 g·mol⁻¹, m = 2,0·10³ × 32 = 64·10³ g = 64 kg ✓. Garder 56 kg oublie la masse du dihydrogène fixé ; multiplier par le coefficient 2, qui est celui de H₂, donne 128 kg ; diviser par ce coefficient donne 32 kg.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un monoalcool aliphatique saturé (A), liquide, a une masse volumique ρ = 0,815 g·mL⁻¹. Un échantillon de 27,0 mL de (A) contient 0,250 mol d'alcool. Combien d'atomes de carbone compte la molécule de (A) ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "m = ρ · V = 0,815 × 27,0 ≈ 22,0 g ; M = m / n = 22,0 / 0,250 ≈ 88,0 g·mol⁻¹ ; 14n + 18 = 88 donne 14n = 70 et n = 5 : (A) est en C₅H₁₂O.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alcool (A) de formule brute C₄H₁₀O a pour isomère de chaîne un alcool secondaire. Quel est (A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le butan-1-ol",
+          "misconceptionTag": "phys.alc.isomeres-chaine-position-inverses"
+        },
+        {
+          "id": "b",
+          "text": "le butan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "le 2-méthylpropan-1-ol"
+        },
+        {
+          "id": "d",
+          "text": "le 2-méthylpropan-2-ol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les quatre alcools C₄H₁₀O forment deux couples d'isomères de chaîne, de même indice : le butan-1-ol et le 2-méthylpropan-1-ol (indice 1), le butan-2-ol et le 2-méthylpropan-2-ol (indice 2). Le seul alcool secondaire est le butan-2-ol ; son isomère de chaîne est le 2-méthylpropan-2-ol ✓. Le butan-1-ol a le butan-2-ol pour isomère de position, pas de chaîne. Le butan-2-ol ne peut pas être son propre isomère, et l'isomère de chaîne du 2-méthylpropan-1-ol, le butan-1-ol, est primaire.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur les huit alcools de formule brute C₅H₁₂O sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un seul d'entre eux est tertiaire"
+        },
+        {
+          "id": "b",
+          "text": "Quatre d'entre eux sont primaires"
+        },
+        {
+          "id": "c",
+          "text": "Deux d'entre eux seulement sont secondaires"
+        },
+        {
+          "id": "d",
+          "text": "Le 2,2-diméthylpropan-1-ol n'a aucun isomère de position"
+        },
+        {
+          "id": "e",
+          "text": "Ils n'ont pas tous la même masse molaire"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Le seul alcool tertiaire est le 2-méthylbutan-2-ol ✓. Les primaires sont le pentan-1-ol, le 2-méthylbutan-1-ol, le 3-méthylbutan-1-ol et le 2,2-diméthylpropan-1-ol : quatre ✓. Dans le 2,2-diméthylpropane, le carbone central ne porte aucun H et les quatre CH₃ sont équivalents : –OH n'a qu'une place, d'où aucun isomère de position ✓. Les secondaires sont trois : le pentan-2-ol, le pentan-3-ol et le 3-méthylbutan-2-ol ; avec 1 tertiaire et 4 primaires, on retrouve bien les 8 alcools. Isomères, les huit alcools ont la même formule brute, donc la même masse molaire, 88 g·mol⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un litre d'eau dissout environ 0,3 mol de pentan-1-ol. Quel volume d'eau minimal, en mL, faut-il pour dissoudre entièrement 4,4 g de pentan-1-ol ?",
+      "answerKey": {
+        "value": 167,
+        "tolerance": 5,
+        "unit": "mL"
+      },
+      "explanation": "Le pentan-1-ol est en C₅H₁₂O : M = 14 × 5 + 18 = 88 g·mol⁻¹, donc n = 4,4 / 88 = 0,050 mol. Un litre en dissout environ 0,3 mol : il faut au moins V = 0,050 / 0,3 ≈ 0,167 L, soit environ 167 mL. Prendre 1 mol par litre, comme pour le butan-1-ol, donnerait 50 mL, et une partie du pentan-1-ol formerait une seconde phase.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un mélange de pentan-1-ol et de 2-méthylbutan-2-ol, de composition inconnue, a une masse de 17,6 g. Quelle quantité de matière d'alcool contient-il en tout ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20 mol"
+        },
+        {
+          "id": "b",
+          "text": "0,24 mol"
+        },
+        {
+          "id": "c",
+          "text": "Impossible à calculer sans la composition du mélange"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le pentan-1-ol et le 2-méthylbutan-2-ol sont isomères : même formule brute C₅H₁₂O, donc même masse molaire, M = 14 × 5 + 18 = 88 g·mol⁻¹. Un gramme de l'un ou de l'autre représente la même quantité de matière, quelle que soit la composition : n = 17,6 / 88 = 0,20 mol ✓. Prendre M = 74 g·mol⁻¹, en ne comptant que les 4 carbones de la chaîne principale du 2-méthylbutan-2-ol, donne 0,24 mol.",
+      "difficulty": 3
+    }
+  ]
+}

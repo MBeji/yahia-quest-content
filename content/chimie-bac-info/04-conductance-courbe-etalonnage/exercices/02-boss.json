@@ -1,0 +1,135 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la cellule",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une solution S de chlorure d'ammonium NH₄Cl (M = 53,5 g·mol⁻¹) est diluée 10 fois. La solution diluée, mesurée dans les conditions d'une gamme dont la droite d'étalonnage s'écrit G = 0,16 · C (G en mS, C en mmol·L⁻¹, de 1,0 à 10,0 mmol·L⁻¹), a une conductance G_d = 0,96 mS. Quelle est la concentration massique de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,2·10⁻² g·L⁻¹",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "b",
+          "text": "3,2·10⁻¹ g·L⁻¹",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "c",
+          "text": "3,2 g·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "3,2·10³ g·L⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "0,96 mS est dans la gamme : C_d = 0,96 / 0,16 = 6,0 mmol·L⁻¹. S est dix fois plus concentrée : C₀ = 10 × 6,0 = 60 mmol·L⁻¹ = 6,0·10⁻² mol·L⁻¹, d'où C_m = C₀ · M = 6,0·10⁻² × 53,5 ≈ 3,2 g·L⁻¹ ✓. Le piège courant est d'oublier de remonter à S : 6,0·10⁻³ × 53,5 ≈ 0,32 g·L⁻¹. Diviser par 10 au lieu de multiplier donne 3,2·10⁻² g·L⁻¹, et garder 60 mmol·L⁻¹ sans conversion donne 3,2·10³ g·L⁻¹, une masse de sel supérieure à celle d'un litre d'eau.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une ampoule de 10,0 mL contient 0,812 g de chlorure de magnésium hydraté MgCl₂,xH₂O dissous. Son contenu est dilué 100 fois ; la solution diluée donne G_d = 1,80 mS dans les conditions d'une gamme de chlorure de magnésium dont la droite s'écrit G = 0,45 · C (G en mS, C en mmol·L⁻¹, de 1,0 à 10,0 mmol·L⁻¹). Données : M(MgCl₂) = 95 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹. Quelle est la valeur de l'entier x ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "C_d = 1,80 / 0,45 = 4,00 mmol·L⁻¹, dans la gamme ; l'ampoule est cent fois plus concentrée : C₀ = 100 × 4,00 = 400 mmol·L⁻¹ = 0,400 mol·L⁻¹. Elle contient n = C₀ · V = 0,400 × 0,0100 = 4,00·10⁻³ mol de MgCl₂, soit m = 4,00·10⁻³ × 95 = 0,380 g. Le reste des 0,812 g est de l'eau de cristallisation : 0,432 g, soit 0,432 / 18 = 2,40·10⁻² mol. Le rapport 2,40·10⁻² / 4,00·10⁻³ donne x = 6 ✓ : MgCl₂,6H₂O. Le piège courant est d'oublier le facteur 100 : on trouverait 4,00·10⁻⁵ mol de sel, une masse de MgCl₂ très inférieure à 0,812 g et une valeur de x absurde.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève vérifie l'étiquette d'une ampoule de chlorure de sodium (20 g·L⁻¹ annoncés) avec une gamme dont la droite s'écrit G = 0,125 · C (G en mS, C en mmol·L⁻¹), tracée de 2,0 à 10,0 mmol·L⁻¹. Voici sa démarche.\nÉtape 1 : il dilue l'ampoule 20 fois.\nÉtape 2 : il mesure G_d = 2,14 mS dans les conditions de la gamme.\nÉtape 3 : C_d = 2,14 / 0,125 ≈ 17,1 mmol·L⁻¹.\nÉtape 4 : C₀ = 20 × 17,1 = 342 mmol·L⁻¹, soit 0,342 × 58,5 ≈ 20,0 g·L⁻¹.\nQuelle critique faut-il faire à cette démarche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'étape 3, il fallait multiplier G_d par k au lieu de la diviser"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 3 prolonge la droite hors de la gamme : il fallait diluer davantage"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 4 est inutile : l'étape 3 donne déjà directement la concentration de l'ampoule",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "d",
+          "text": "À l'étape 4, il fallait diviser par 20, car l'ampoule a été diluée",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La gamme s'arrête à 10,0 mmol·L⁻¹, soit G = 0,125 × 10,0 = 1,25 mS ; la mesure G_d = 2,14 mS est au-delà, et la lecture de l'étape 3 (17,1 mmol·L⁻¹) prolonge la droite là où la proportionnalité n'a pas été vérifiée ✓. Il fallait diluer davantage, par exemple 50 fois (342 / 50 ≈ 6,8 mmol·L⁻¹, dans la gamme). Que le résultat tombe sur l'étiquette ne valide pas la méthode. Le calcul C_d = G_d / k est juste, et l'étape 4 a raison de multiplier par 20 : la solution mesurée est vingt fois moins concentrée que l'ampoule.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une fiole jaugée contient 250,0 mL d'une solution de chlorure de potassium KCl (M = 74,5 g·mol⁻¹). Mesurée dans les conditions d'une gamme dont la droite s'écrit G = 0,15 · C (G en mS, C en mmol·L⁻¹, de 1,0 à 8,0 mmol·L⁻¹), elle a une conductance G = 0,90 mS. Quelle masse de chlorure de potassium a été dissoute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5·10⁻³ g"
+        },
+        {
+          "id": "b",
+          "text": "1,1·10⁻¹ g"
+        },
+        {
+          "id": "c",
+          "text": "4,5·10⁻¹ g"
+        },
+        {
+          "id": "d",
+          "text": "1,1·10² g",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0,90 mS est dans la gamme (0,15 à 1,20 mS). n = G · V / k = 0,90 × 0,2500 / 0,15 = 1,50 mmol = 1,50·10⁻³ mol, d'où m = n · M = 1,50·10⁻³ × 74,5 ≈ 0,11 g, soit 1,1·10⁻¹ g ✓. Le piège courant est de garder V en mL : 0,90 × 250,0 / 0,15 = 1 500 mmol donnerait 1,1·10² g de sel. Multiplier la concentration C = 6,0 mmol·L⁻¹ par M sans le volume donne 4,5·10⁻¹ g, la masse contenue dans un litre ; le produit G · V · k donne 2,5·10⁻³ g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mesure, avec la même cellule et à la même température, la conductance de solutions d'hydroxyde de sodium :\nC (mmol·L⁻¹) : 2,0 ; 4,0 ; 6,0 ; 8,0\nG (mS) : 0,50 ; 0,99 ; 1,49 ; 2,00\nUne solution S d'hydroxyde de sodium est diluée 5 fois ; la solution diluée, mesurée dans les mêmes conditions, donne G_d = 1,20 mS. Quelle est la concentration de S, en mmol·L⁻¹, arrondie à l'unité ?",
+      "answerKey": {
+        "value": 24,
+        "tolerance": 0.5,
+        "unit": "mmol·L⁻¹"
+      },
+      "explanation": "Les quotients G / C valent 0,25 ; 0,2475 ; 0,248 ; 0,25 mS·L·mmol⁻¹ : G est proportionnelle à C, avec k ≈ 0,25 mS·L·mmol⁻¹. G_d = 1,20 mS est dans la gamme (0,50 à 2,00 mS), d'où C_d = 1,20 / 0,25 = 4,8 mmol·L⁻¹. S est cinq fois plus concentrée : C₀ = 5 × 4,8 = 24 mmol·L⁻¹ ✓. Le piège courant est de s'arrêter à 4,8 mmol·L⁻¹, la concentration de la solution diluée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève dispose d'une courbe d'étalonnage de chlorure de sodium tracée à 25 °C avec la cellule A : G = 0,125 · C (G en mS, C en mmol·L⁻¹, de 2,0 à 10,0 mmol·L⁻¹). Il mesure une solution de chlorure de sodium à 25 °C, mais avec une cellule B dont les électrodes sont deux fois plus écartées (même aire immergée), et trouve G = 0,40 mS. Il en déduit C = 0,40 / 0,125 = 3,2 mmol·L⁻¹. Que faut-il penser de ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est valable, car la gamme et la mesure portent toutes deux sur le chlorure de sodium à 25 °C",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "b",
+          "text": "Il est valable, car la conductance mesurée est comprise dans la gamme",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "c",
+          "text": "Il n'est pas valable : la cellule B ne donne pas les mêmes conductances que la cellule A"
+        },
+        {
+          "id": "d",
+          "text": "Il est faux : la vraie valeur est 1,6 mmol·L⁻¹, car écarter les électrodes augmente G",
+          "misconceptionTag": "phys.qm.conductance-augmente-avec-l-sur-s"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La cellule B a une constante K = d / S deux fois plus grande que la cellule A : pour une même solution, elle donne une conductance différente (plus petite). La droite ne vaut que pour la cellule A, donc la lecture n'est pas valable ✓ ; il faut mesurer la solution avec la cellule A, ou refaire la gamme avec la cellule B. Même électrolyte et conductance dans la gamme ne suffisent pas : les mêmes conditions opératoires sont aussi exigées. Et écarter les électrodes ne fait pas augmenter G, au contraire.",
+      "difficulty": 3
+    }
+  ]
+}

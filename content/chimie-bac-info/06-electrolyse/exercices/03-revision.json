@@ -1,0 +1,158 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet de l'électrochimiste",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque application industrielle de l'électrolyse à son but.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Affinage"
+        },
+        {
+          "id": "l2",
+          "text": "Galvanostégie"
+        },
+        {
+          "id": "l3",
+          "text": "Galvanoplastie"
+        },
+        {
+          "id": "l4",
+          "text": "Préparation des métaux"
+        },
+        {
+          "id": "r1",
+          "text": "Purifier un métal en éliminant ses impuretés"
+        },
+        {
+          "id": "r2",
+          "text": "Couvrir un objet d'une couche métallique mince et adhérente"
+        },
+        {
+          "id": "r3",
+          "text": "Reproduire un objet grâce à un dépôt peu adhérent sur un moule"
+        },
+        {
+          "id": "r4",
+          "text": "Obtenir un métal à partir des ions d'un minerai mis en solution"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "L'affinage purifie, par exemple le cuivre des câbles électriques ; la galvanostégie dépose une couche adhérente qui protège ou embellit (nickelage, argenture) ; la galvanoplastie dépose un métal peu adhérent sur un moule graphité, que l'on détache pour obtenir la copie ; la préparation des métaux réduit à la cathode les ions issus d'un minerai, comme les ions Zn²⁺ issus de ZnS.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment s'appelle la constante F, égale à la charge, en valeur absolue, d'une mole d'électrons (environ 96 500 C·mol⁻¹) ?",
+      "answerKey": {
+        "text": "constante de Faraday"
+      },
+      "acceptedAnswers": ["Faraday"],
+      "explanation": "Cette constante est le produit du nombre d'Avogadro par la charge élémentaire : N_A × e = 6,023 × 10²³ × 1,602 × 10⁻¹⁹ ≈ 96 500 C·mol⁻¹. Elle permet de passer d'une quantité d'électricité Q à une quantité d'électrons, n(e⁻) = Q / F.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pendant l'électrolyse d'une solution de chlorure de cuivre (II) entre électrodes de graphite, on recueille 0,360 L de dichlore à l'anode. Quelle masse de cuivre, en g arrondie au centième, s'est déposée à la cathode ? V_M = 24 L·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.95,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(Cl₂) = 0,360 / 24 = 0,0150 mol ; l'anode a libéré 2 électrons par molécule (2 Cl⁻ → Cl₂ + 2 e⁻), soit 0,0300 mol, que la cathode a captés. Cu²⁺ + 2 e⁻ → Cu : n(Cu) = 0,0150 mol et m = 0,0150 × 63,5 = 0,9525 g, soit 0,95 g ✓. Il n'est pas besoin de connaître I ni t : les deux électrodes échangent les mêmes électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur une électrolyse sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité d'électrons captée à la cathode est égale à celle libérée à l'anode"
+        },
+        {
+          "id": "b",
+          "text": "Les cations migrent vers l'anode"
+        },
+        {
+          "id": "c",
+          "text": "Avec une anode soluble, la concentration en cations métalliques reste constante"
+        },
+        {
+          "id": "d",
+          "text": "L'anode est le siège d'une réduction"
+        },
+        {
+          "id": "e",
+          "text": "Dans les fils, le courant est dû à un déplacement d'électrons"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Les électrons libérés à l'anode sont ceux qui arrivent à la cathode ✓ ; avec une anode soluble, chaque ion métallique réduit est remplacé par un ion formé à l'anode ✓ ; dans les fils, le courant est porté par les électrons ✓, en solution par les ions. Les cations migrent vers la cathode, pas vers l'anode, et l'anode est le siège d'une oxydation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la préparation industrielle du zinc, on électrolyse une solution acidifiée de sulfate de zinc entre des anodes en plomb et des cathodes en aluminium. Où le zinc se forme-t-il, et selon quelle demi-équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'anode : Zn → Zn²⁺ + 2 e⁻"
+        },
+        {
+          "id": "b",
+          "text": "À l'anode : Zn²⁺ + 2 e⁻ → Zn"
+        },
+        {
+          "id": "c",
+          "text": "À la cathode : Zn → Zn²⁺ + 2 e⁻"
+        },
+        {
+          "id": "d",
+          "text": "À la cathode : Zn²⁺ + 2 e⁻ → Zn"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le zinc métallique se forme par réduction des ions Zn²⁺ du bain, Zn²⁺ + 2 e⁻ → Zn, donc à la cathode, reliée au pôle −. L'anode est le siège d'une oxydation, pas d'une réduction, et l'écriture Zn → Zn²⁺ + 2 e⁻ fait disparaître le zinc au lieu de le produire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On argente un objet par électrolyse à anode d'argent, sous un courant constant de 1,00 A. Quelle durée faut-il pour déposer 3,24 g d'argent ? M(Ag) = 107,9 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "24,1 min"
+        },
+        {
+          "id": "b",
+          "text": "48,3 min"
+        },
+        {
+          "id": "c",
+          "text": "96,6 min"
+        },
+        {
+          "id": "d",
+          "text": "2 898 min"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Ag) = 3,24 / 107,9 = 3,00 × 10⁻² mol ; Ag⁺ + e⁻ → Ag n'échange qu'un électron, donc Q = n(Ag) × F = 3,00 × 10⁻² × 96 500 = 2 898 C. t = Q / I = 2 898 s, soit 48,3 min ✓. Le piège courant est de compter 2 électrons par atome (96,6 min) ; diviser par 2 donne 24,1 min, et 2 898 min confond secondes et minutes.",
+      "difficulty": 2
+    }
+  ]
+}

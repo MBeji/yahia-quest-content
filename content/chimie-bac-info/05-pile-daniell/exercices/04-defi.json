@@ -1,0 +1,138 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'atelier des piles",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Pour la pile Sn | Sn²⁺ (0,10 mol·L⁻¹) || Ni²⁺ (0,10 mol·L⁻¹) | Ni, la mesure donne E = −0,11 V. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'équation associée est Sn + Ni²⁺ ⇄ Sn²⁺ + Ni"
+        },
+        {
+          "id": "b",
+          "text": "La borne positive est la lame d'étain"
+        },
+        {
+          "id": "c",
+          "text": "Quand la pile débite, Ni + Sn²⁺ → Ni²⁺ + Sn"
+        },
+        {
+          "id": "d",
+          "text": "Dans le fil, les électrons vont de l'étain vers le nickel"
+        },
+        {
+          "id": "e",
+          "text": "La concentration des ions Sn²⁺ augmente quand la pile débite"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "L'étain est à gauche dans le symbole, donc à gauche dans l'équation associée : Sn + Ni²⁺ ⇄ Sn²⁺ + Ni ✓. E < 0 : la borne + est à gauche, l'étain ✓, et c'est la réaction inverse qui se produit, Ni + Sn²⁺ → Ni²⁺ + Sn ✓. Le nickel s'oxyde : les électrons vont du nickel vers l'étain, et les ions Sn²⁺, réduits, voient leur concentration diminuer.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile Daniell est schématisée cuivre à gauche : au départ, le bécher de gauche contient 200 mL de sulfate de cuivre (II) à 0,20 mol·L⁻¹ et celui de droite 200 mL de sulfate de zinc à 0,10 mol·L⁻¹. Le voltmètre, borne COM à gauche, affiche une valeur négative. Au bout d'un moment, les deux solutions contiennent leurs ions métalliques à la même concentration. Quelle masse la lame de zinc a-t-elle perdue, en g, arrondie au millième ? Donnée : M(Zn) = 65,4 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.654,
+        "tolerance": 0.002,
+        "unit": "g"
+      },
+      "explanation": "E < 0 : la borne + est le cuivre ; la réaction est Zn + Cu²⁺ → Zn²⁺ + Cu, donc [Cu²⁺] baisse et [Zn²⁺] monte de la même valeur x, les volumes étant égaux. 0,20 − x = 0,10 + x donne x = 0,050 mol·L⁻¹, soit n = 0,050 × 0,200 = 1,0·10⁻² mol de zinc oxydé et m = 1,0·10⁻² × 65,4 = 0,654 g ✓. Le piège courant est de prendre x égal à tout l'écart, 0,10 mol·L⁻¹ : les deux concentrations se rejoignent à mi-chemin, à 0,15 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'enveloppe de zinc d'une pile Leclanché est assimilée à une plaque de 0,020 mm d'épaisseur, 5,0 cm de longueur et 2,0 cm de largeur. Quelle quantité minimale d'ions H₃O⁺ l'électrolyte doit-il fournir pour que cette plaque soit entièrement consommée, en mmol, arrondie au centième ? Données : ρ(Zn) = 7,14 g·cm⁻³ ; M(Zn) = 65,4 g·mol⁻¹ ; le dioxyde de manganèse est en excès.",
+      "answerKey": {
+        "value": 4.37,
+        "tolerance": 0.03,
+        "unit": "mmol"
+      },
+      "explanation": "0,020 mm = 0,0020 cm, donc V = 0,0020 × 5,0 × 2,0 = 0,020 cm³ et m = 7,14 × 0,020 ≈ 0,143 g, soit n(Zn) = 0,1428 / 65,4 ≈ 2,18·10⁻³ mol. Dans Zn + 2 MnO₂ + 2 H₃O⁺ → Zn²⁺ + 2 MnO₂H + 2 H₂O, chaque atome de zinc consomme 2 ions H₃O⁺ : n(H₃O⁺) = 2 × 2,18·10⁻³ ≈ 4,37·10⁻³ mol, soit 4,37 mmol ✓. Le piège courant est d'oublier le coefficient 2 (2,18 mmol) ; laisser l'épaisseur en 0,020 cm donne une plaque dix fois trop épaisse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une pile Mallory, 1,0·10⁻³ mol de zinc s'oxyde. Quelle quantité d'ions OH⁻ la pile a-t-elle consommée au total ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻³ mol",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "4,0·10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁻³ mol"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le zinc consomme 4 OH⁻ (Zn + 4 OH⁻ → Zn(OH)₄²⁻ + 2 e⁻), mais les deux réductions de MnO₂ en rendent 2 (2 MnO₂ + 2 e⁻ + 2 H₂O → 2 MnO₂H + 2 OH⁻). Le bilan Zn + 2 MnO₂ + 2 OH⁻ + 2 H₂O → Zn(OH)₄²⁻ + 2 MnO₂H donne 2 OH⁻ par atome de zinc : 2,0·10⁻³ mol ✓. Ignorer ce coefficient 2 donne 1,0·10⁻³ mol ; ne compter que l'anode donne 4,0·10⁻³ mol, et ajouter les OH⁻ produits au lieu de les retrancher 6,0·10⁻³ mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une pile Leclanché contient 5,00·10⁻³ mol de zinc ; son électrolyte peut fournir 8,0·10⁻³ mol d'ions H₃O⁺, et le dioxyde de manganèse est en large excès. Quand la pile est déchargée, quel réactif s'est épuisé, et que reste-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions H₃O⁺ ; il reste 1,0·10⁻³ mol de zinc"
+        },
+        {
+          "id": "b",
+          "text": "Le zinc ; il ne reste plus du tout de zinc",
+          "misconceptionTag": "phys.av.limitant-plus-petite-quantite"
+        },
+        {
+          "id": "c",
+          "text": "Les ions H₃O⁺ ; il reste 4,0·10⁻³ mol de zinc"
+        },
+        {
+          "id": "d",
+          "text": "Le zinc ; il reste 3,0·10⁻³ mol d'ions H₃O⁺",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans Zn + 2 MnO₂ + 2 H₃O⁺ → Zn²⁺ + 2 MnO₂H + 2 H₂O, on compare n / coefficient : 5,00·10⁻³ / 1 pour le zinc et 8,0·10⁻³ / 2 = 4,0·10⁻³ pour H₃O⁺. Les ions H₃O⁺ s'épuisent en consommant 4,0·10⁻³ mol de zinc, et il reste 5,00·10⁻³ − 4,0·10⁻³ = 1,0·10⁻³ mol de zinc ✓. Désigner le zinc parce que sa quantité est la plus petite oublie le coefficient 2 ; le même oubli fait croire qu'il resterait 3,0·10⁻³ mol d'ions H₃O⁺. 4,0·10⁻³ mol est le zinc consommé, pas celui qui reste.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pile Pb | Pb²⁺ (0,10 mol·L⁻¹ ; 100 mL) || Zn²⁺ (0,10 mol·L⁻¹ ; 100 mL) | Zn, de f.é.m. E = −0,63 V. Après fonctionnement, la lame de plomb a gagné 0,207 g (M(Pb) = 207,2 g·mol⁻¹). Un élève rédige : (1) E < 0, donc la borne positive est à gauche, c'est le plomb. (2) Dans le fil, les électrons vont donc du plomb vers le zinc. (3) La lame de plomb a reçu n = 0,207 / 207,2 ≈ 1,00·10⁻³ mol de plomb, autant d'ions Pb²⁺ réduits. (4) [Pb²⁺] = 0,10 − 1,00·10⁻³ / 0,100 = 0,090 mol·L⁻¹. Quelle étape contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape (1)"
+        },
+        {
+          "id": "b",
+          "text": "L'étape (2)"
+        },
+        {
+          "id": "c",
+          "text": "L'étape (3)"
+        },
+        {
+          "id": "d",
+          "text": "L'étape (4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ici on cherche l'étape fausse. L'étape (2) se trompe : les électrons quittent la pile par la borne −, l'anode, ici le zinc, et arrivent à la borne +, le plomb ; ils vont donc du zinc vers le plomb ✓, de droite à gauche comme le veut un E négatif. L'étape (1) applique bien le signe de E, l'étape (3) convertit correctement la masse déposée, et l'étape (4) divise bien par le volume en litres : [Pb²⁺] = 0,090 mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}
