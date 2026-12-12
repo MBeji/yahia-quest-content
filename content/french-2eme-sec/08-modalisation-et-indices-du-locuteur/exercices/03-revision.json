@@ -23,7 +23,11 @@
       "options": [
         { "id": "a", "text": "Malheureusement" },
         { "id": "b", "text": "Heureusement" },
-        { "id": "c", "text": "Peut-être" },
+        {
+          "id": "c",
+          "text": "Peut-être",
+          "misconceptionTag": "fr.enonciation.modaliser-pris-pour-douter"
+        },
         { "id": "d", "text": "Incontestablement" }
       ],
       "correctOption": "a",
@@ -45,9 +49,21 @@
     {
       "prompt": "Lequel de ces énoncés est rattaché à la situation d'énonciation ?",
       "options": [
-        { "id": "a", "text": "« Ce jour-là, les sauveteurs entendirent un cri. »" },
-        { "id": "b", "text": "« Le lendemain, ils découvrirent un bébé vivant. »" },
-        { "id": "c", "text": "« Deux jours plus tard, la ville reconstruisait déjà. »" },
+        {
+          "id": "a",
+          "text": "« Ce jour-là, les sauveteurs entendirent un cri. »",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        },
+        {
+          "id": "b",
+          "text": "« Le lendemain, ils découvrirent un bébé vivant. »",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        },
+        {
+          "id": "c",
+          "text": "« Deux jours plus tard, la ville reconstruisait déjà. »",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        },
         { "id": "d", "text": "« Hier, l'émission sur le séisme a ému le public. »" }
       ],
       "correctOption": "d",
@@ -69,10 +85,22 @@
     {
       "prompt": "Dans « La Case de l'oncle Tom », une narratrice raconte à la première personne qu'elle a été vendue avec ses enfants par son mari. On réécrit le passage à la troisième personne en supprimant les marques de sa subjectivité. Quel effet produit cette réécriture ?",
       "options": [
-        { "id": "a", "text": "le passage devient un dialogue, puisque deux voix s'y font entendre" },
-        { "id": "b", "text": "les faits changent, puisque la troisième personne raconte autre chose" },
-        { "id": "c", "text": "les faits demeurent, mais on n'entend plus la peine de la narratrice" },
-        { "id": "d", "text": "le passage devient plus émouvant, car un témoin s'indigne à sa place" }
+        {
+          "id": "a",
+          "text": "le passage devient un dialogue, puisque deux voix s'y font entendre"
+        },
+        {
+          "id": "b",
+          "text": "les faits changent, puisque la troisième personne raconte autre chose"
+        },
+        {
+          "id": "c",
+          "text": "les faits demeurent, mais on n'entend plus la peine de la narratrice"
+        },
+        {
+          "id": "d",
+          "text": "le passage devient plus émouvant, car un témoin s'indigne à sa place"
+        }
       ],
       "correctOption": "c",
       "explanation": "Une réécriture objective garde tous les faits — le luxe passé, le mariage, la vente, les enfants disparus — et retire seulement les modalisateurs. Ce qui disparaît, c'est la voix de la narratrice, sa souffrance et sa haine : le lecteur est informé, il n'est plus ému. Aucun témoin ne s'indigne à sa place, puisque l'indignation est elle-même une marque de subjectivité, et le passage ne devient pas un dialogue.",

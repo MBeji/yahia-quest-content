@@ -1,90 +1,182 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : le maître conteur",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le grand conte de l'oued",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 4,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "200, 208-209, 215, 220",
+    "items": [
+      "Encadré « y et en » p. 220",
+      "Je m'exerce ex. 5 p. 200",
+      "Encadré de règle p. 209",
+      "J'observe et je comprends 1 p. 208",
+      "J'enrichis mon vocabulaire ex. 1 p. 215"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Pronominalise les DEUX compléments : « Le magicien montre le grimoire au prince. »",
-      "options": [
-        { "id": "a", "text": "Le magicien le lui montre." },
-        { "id": "b", "text": "Le magicien lui le montre." },
-        { "id": "c", "text": "Le magicien le leur montre." },
-        { "id": "d", "text": "Le magicien la lui montre." }
-      ],
-      "correctOption": "a",
-      "explanation": "« le grimoire » est COD → « le » ; « au prince » est COI singulier → « lui ». Le COD se place AVANT le COI : « le lui montre ». Le piège courant : inverser en « lui le montre » ; « le leur montre » emploierait un COI pluriel, et « la lui montre » un COD féminin.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans laquelle de ces phrases le participe passé s'accorde-t-il ?",
-      "options": [
-        { "id": "a", "text": "Elle a mangé les cerises." },
-        { "id": "b", "text": "Elle a mangé des cerises rouges." },
-        { "id": "c", "text": "Elle leur a donné des cerises." },
-        { "id": "d", "text": "Les cerises qu'elle a mangées étaient mûres." }
-      ],
-      "correctOption": "d",
-      "explanation": "Avec « avoir », on accorde seulement avec le COD placé AVANT. Seule la phrase d place le COD (« que » = les cerises) avant le verbe → « mangées ». Ailleurs le COD suit le verbe (a, b) ou il s'agit d'un COI (c, « leur »).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Dans quelle phrase le mot « pièce » a-t-il le même sens que dans « Il a rangé les meubles dans la pièce du fond » ?",
-      "options": [
-        { "id": "a", "text": "Il a payé avec une pièce de deux dinars." },
-        { "id": "b", "text": "Cette pièce de théâtre m'a beaucoup fait rire." },
-        { "id": "c", "text": "Chaque pièce de la maison était bien décorée." },
-        { "id": "d", "text": "Il manque une pièce au moteur de la voiture." }
-      ],
-      "correctOption": "c",
-      "explanation": "Ici « pièce » = une salle de la maison. C'est le même sens en c. En a c'est une monnaie, en b une œuvre de théâtre, en d un élément mécanique : la polysémie change selon le contexte.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Quelle phrase est ENTIÈREMENT correcte ?",
-      "options": [
-        { "id": "a", "text": "La chanson que tu l'as écrite est belle." },
-        { "id": "b", "text": "La chanson que tu as écrite est là, sur le piano." },
-        { "id": "c", "text": "La chanson que tu as écrit est la, sur le piano." },
-        { "id": "d", "text": "La chanson que tu l'a écrite est là." }
-      ],
-      "correctOption": "b",
-      "explanation": "Le pronom relatif « que » suffit à reprendre le COD : ajouter « l' » (« que tu l'as écrite », « que tu l'a écrite ») est une faute de double reprise. Le PP « écrite » s'accorde avec « que » = la chanson (féminin). « là » (adverbe de lieu) s'écrit avec accent, ≠ « la » article (d'où la faute dans « est la, sur le piano »).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Quelle SUITE conclut le plus logiquement ce début : « Il était une fois un jeune berger que personne n'écoutait. Un jour, une vieille femme lui offrit une flûte magique… » ?",
+      "prompt": "« Tu te sers de ta calculatrice ? » Quelle réponse remplace correctement « de ta calculatrice » par un pronom ?",
       "options": [
         {
           "id": "a",
-          "text": "Grâce à la flûte, le berger charma le village entier et fut enfin écouté de tous."
+          "text": "Oui, je m'y sers.",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
         },
         {
           "id": "b",
-          "text": "Le berger vendit ses moutons au marché puis rentra tranquillement chez lui."
+          "text": "Oui, je m'en sers."
         },
-        { "id": "c", "text": "La vieille femme reprit aussitôt sa flûte et disparut sans un mot." },
+        {
+          "id": "c",
+          "text": "Oui, je me la sers.",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        },
         {
           "id": "d",
-          "text": "Le berger oublia la flûte au fond de son sac et rien ne changea jamais."
+          "text": "Oui, je me sers d'elle."
         }
       ],
-      "correctOption": "a",
-      "explanation": "Une bonne fin de conte résout le problème posé (« personne ne l'écoutait ») en utilisant l'élément magique (la flûte). Seule la fin a fait cela. Les autres ignorent la flûte ou laissent le manque intact.",
+      "correctOption": "b",
+      "explanation": "On se sert de quelque chose : le complément est introduit par « de » et la calculatrice est une chose, donc « en », placé devant le verbe. « Y » remplace un complément introduit par « à », « la » un COD sans préposition, et « d'elle » se réserve aux personnes.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre ce petit conte : chaque reprise doit renvoyer à un nom déjà cité.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une vieille tortue vit au bord de l'oued."
+        },
+        {
+          "id": "b",
+          "text": "Un matin, elle découvre un melon tombé d'une charrette."
+        },
+        {
+          "id": "c",
+          "text": "Le fruit est énorme et la tortue est trop faible pour le pousser."
+        },
+        {
+          "id": "d",
+          "text": "Alors l'animal appelle à l'aide ses amies les fourmis."
+        },
+        {
+          "id": "e",
+          "text": "Ensemble, elles roulent le melon jusqu'à son trou."
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "La tortue est d'abord présentée avec « une ». Ensuite seulement on peut la reprendre par le pronom « elle », qui découvre le melon. « Le fruit » reprend le melon par un mot de sens plus général : il vient après sa découverte. L'appel « à l'aide » répond au problème (la tortue est trop faible), et « elles » ne peut reprendre les fourmis qu'une fois qu'elles sont nommées.",
       "difficulty": 3
     },
     {
-      "prompt": "Complète au FUTUR en pronominalisant les compléments : « Demain, le prince (retrouver) sa bague et (rendre) sa bague à la fée. »",
+      "prompt": "« Ton bracelet ? Tu … perdu dans … cour ? » Que faut-il écrire ?",
       "options": [
-        { "id": "a", "text": "le prince retrouvera sa bague et la rendra à la fée." },
-        { "id": "b", "text": "le prince la retrouvera et lui la rendra." },
-        { "id": "c", "text": "le prince la retrouvera et la lui rendra." },
-        { "id": "d", "text": "le prince le retrouvera et la lui rendra." }
+        {
+          "id": "a",
+          "text": "l'a – la"
+        },
+        {
+          "id": "b",
+          "text": "la – la",
+          "misconceptionTag": "fr.homophone.la-l-a-confondus"
+        },
+        {
+          "id": "c",
+          "text": "l'as – l'a",
+          "misconceptionTag": "fr.homophone.la-l-a-confondus"
+        },
+        {
+          "id": "d",
+          "text": "l'as – la"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "« Perdu » est un participe passé et le sujet est « tu » : pronom « l' » (le bracelet) + auxiliaire « as », comme « tu as ». « L'a » irait avec « il » ou « elle ». Devant le nom « cour », c'est le déterminant « la » (une cour).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« Tu … promis un cadeau, mais c'est … sœur qui … offert un livre. » Que faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m'a – ma – m'a"
+        },
+        {
+          "id": "b",
+          "text": "m'as – m'a – ma"
+        },
+        {
+          "id": "c",
+          "text": "m'as – ma – m'a"
+        },
+        {
+          "id": "d",
+          "text": "ma – ma – m'as"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Au futur : « retrouvera », « rendra ». « sa bague » (COD féminin) → « la » ; « à la fée » (COI) → « lui ». Le COD passe avant le COI : « la lui rendra ». Pièges : « lui la » (b, mauvais ordre), « le » (d, mauvais genre), a ne pronominalise pas tout.",
+      "explanation": "« Tu … promis » : participe passé et sujet « tu », donc « m'as ». « … sœur » : un nom suit, c'est le possessif « ma ». « Qui … offert » : participe passé, le sujet « qui » reprend « ma sœur », 3e personne, donc « m'a » (comme « elle m'a offert »).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le soir, Rayen relit son journal. Coche les phrases où le temps et la forme du verbe sont corrects.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce matin, j'ai nagé jusqu'au rocher."
+        },
+        {
+          "id": "b",
+          "text": "Ma tante prépare le couscous tous les vendredis."
+        },
+        {
+          "id": "c",
+          "text": "Hier, nous avons découvri un nid de tortues."
+        },
+        {
+          "id": "d",
+          "text": "La mer est calme ce soir."
+        },
+        {
+          "id": "e",
+          "text": "Cet après-midi, mon frère a tombé de vélo."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "« J'ai nagé » : action accomplie ce matin, passé composé. « Prépare … tous les vendredis » : une habitude, au présent. « Est calme » : une information sur la mer au moment où Rayen écrit, au présent. Les deux autres phrases sont fausses : le participe de découvrir est « découvert », et « tomber » se conjugue avec « être » (il est tombé).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans quelle phrase tous les verbes sont-ils des verbes d'action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le lion est vieux et paraît malade."
+        },
+        {
+          "id": "b",
+          "text": "Le lion devient furieux et attaque le chasseur."
+        },
+        {
+          "id": "c",
+          "text": "Le lion se lève, secoue sa crinière et rugit."
+        },
+        {
+          "id": "d",
+          "text": "Le lion reste immobile et guette la gazelle."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Se lève », « secoue » et « rugit » disent tous ce que fait le lion : trois verbes d'action. Ailleurs, un verbe d'état se cache : « est » et « paraît » (vieux, malade), « devient » (furieux), « reste » (immobile) disent comment est le lion.",
       "difficulty": 3
     }
   ]

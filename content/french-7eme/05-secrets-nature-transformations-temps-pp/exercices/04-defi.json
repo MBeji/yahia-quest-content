@@ -1,99 +1,165 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : le maître des transformations",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le pourquoi des choses",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 4,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "173-174, 176-178",
+    "items": [
+      "Encadré de règle p. 177",
+      "Je m'exerce ex. 1 p. 177",
+      "Je m'exerce ex. 2 p. 177",
+      "Je m'exerce ex. 4 p. 177",
+      "Je m'exerce ex. 2 p. 173"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Ce document indique : « Titre : L'Île au trésor — Auteur : R. L. Stevenson — Personnages : Jim, Long John Silver — Mon avis : un roman d'aventures passionnant. » De quel type de document s'agit-il ?",
-      "options": [
-        { "id": "a", "text": "un article de journal" },
-        { "id": "b", "text": "une fiche de lecture" },
-        { "id": "c", "text": "un conte merveilleux" },
-        { "id": "d", "text": "un dialogue de théâtre" }
-      ],
-      "correctOption": "b",
-      "explanation": "Le titre du livre, l'auteur, les personnages et surtout « mon avis » sont les rubriques d'une fiche de lecture. Un article de journal rapporterait des faits réels datés, avec un titre et un chapeau, sans avis personnel sur un livre.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans « Le courant l'a entraînée vers le large », pourquoi écrit-on « l'a » ?",
-      "options": [
-        { "id": "a", "text": "C'est l'article « la » collé au verbe." },
-        {
-          "id": "b",
-          "text": "C'est le pronom l' + avoir à la 2e personne (tu) : on dirait « l'avais »."
-        },
-        {
-          "id": "c",
-          "text": "C'est le pronom l' + le verbe avoir (il/elle) : on peut dire « l'avait entraînée »."
-        },
-        { "id": "d", "text": "Il faut plutôt écrire « la », car il n'y a pas de verbe avoir." }
-      ],
-      "correctOption": "c",
-      "explanation": "Le sujet est « le courant » (il), et on peut remplacer par « l'avait entraînée » : c'est donc le pronom l' + le verbe avoir à la 3e personne → « l'a ». « L'as » irait avec « tu », et « la » ne contient pas le verbe avoir.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Transforme au passé composé : « Les randonneurs arrivent au sommet et admirent le paysage. »",
-      "options": [
-        { "id": "a", "text": "Les randonneurs ont arrivé au sommet et ont admiré le paysage." },
-        { "id": "b", "text": "Les randonneurs sont arrivés au sommet et sont admirés le paysage." },
-        { "id": "c", "text": "Les randonneurs sont arrivé au sommet et ont admirés le paysage." },
-        { "id": "d", "text": "Les randonneurs sont arrivés au sommet et ont admiré le paysage." }
-      ],
-      "correctOption": "d",
-      "explanation": "« Arriver » est un verbe de mouvement : auxiliaire être + accord avec le sujet (masculin pluriel) → « sont arrivés » ✓. « Admirer » se conjugue avec avoir, et son COD « le paysage » est après le verbe → participe invariable : « ont admiré » ✓. Le piège courant : employer être partout ou accorder « admiré » avec le sujet.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Complète : « Ces coquillages, les enfants les ___ sur la plage. »",
-      "options": [
-        { "id": "a", "text": "ont ramassé" },
-        { "id": "b", "text": "ont ramassés" },
-        { "id": "c", "text": "ont ramassées" },
-        { "id": "d", "text": "a ramassés" }
-      ],
-      "correctOption": "b",
-      "explanation": "Le sujet « les enfants » est pluriel → auxiliaire « ont ». Le COD « les » reprend « ces coquillages » (masculin pluriel) et il est placé avant le verbe → accord : ramassés ✓. Le piège courant : oublier l'accord (« ramassé ») ou accorder au féminin (« ramassées »).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Une seule de ces phrases respecte l'accord du participe passé. Laquelle ?",
-      "options": [
-        { "id": "a", "text": "La lettre, il l'a écrite ce matin." },
-        { "id": "b", "text": "La lettre, il l'a écrit ce matin." },
-        { "id": "c", "text": "Il a écrite une longue lettre." },
-        { "id": "d", "text": "Elle a récités ses devoirs." }
-      ],
-      "correctOption": "a",
-      "explanation": "Dans « La lettre, il l'a écrite ce matin », le COD « l' » reprend « la lettre » (féminin singulier) et précède le verbe → accord : écrite ✓. « il l'a écrit ce matin » oublie cet accord. Dans « Il a écrite une longue lettre » et « Elle a récités ses devoirs », le COD est APRÈS le verbe : le participe reste invariable (a écrit, a récité).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Transforme au futur simple : « La nuit vient, les lucioles brillent et nous voyons mille lumières. »",
+      "prompt": "Complète : « … le sentier est glissant, nous marchons lentement. »",
       "options": [
         {
           "id": "a",
-          "text": "La nuit viendra, les lucioles brilleront et nous verrons mille lumières."
+          "text": "Car"
         },
         {
           "id": "b",
-          "text": "La nuit viendra, les lucioles brillerons et nous verrons mille lumières."
+          "text": "Comme"
         },
         {
           "id": "c",
-          "text": "La nuit vientra, les lucioles brilleront et nous voirons mille lumières."
+          "text": "Donc",
+          "misconceptionTag": "fr.logique.rapport-logique-confondu"
         },
         {
           "id": "d",
-          "text": "La nuit viendra, les lucioles brilleront et nous voyerons mille lumières."
+          "text": "Pourtant",
+          "misconceptionTag": "fr.logique.rapport-logique-confondu"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Trois radicaux à maîtriser : venir → viendr- (viendra), briller → briller- (brilleront, 3e pers. du pluriel), voir → verr- (verrons). Les pièges : « vientra » et « voirons/voyerons » (radicaux inventés) et « brillerons » (terminaison de « nous », pas de « ils »).",
+      "correctOption": "b",
+      "explanation": "Le sentier glissant explique pourquoi on marche lentement : c'est la cause, et elle est placée en tête de phrase. En tête de phrase, « comme » convient : c'est le mot de cause qui se place en tête. « Car » relie la cause placée après le fait (nous marchons lentement, car le sentier est glissant) ; « donc » annonce une conséquence et « pourtant » une opposition.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle phrase relie correctement le fait et sa cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a beaucoup plu parce que le lac déborde.",
+          "misconceptionTag": "fr.lecture.cause-consequence-inversees"
+        },
+        {
+          "id": "b",
+          "text": "Comme le lac déborde, il a beaucoup plu.",
+          "misconceptionTag": "fr.lecture.cause-consequence-inversees"
+        },
+        {
+          "id": "c",
+          "text": "À cause du lac qui déborde, il a beaucoup plu.",
+          "misconceptionTag": "fr.lecture.cause-consequence-inversees"
+        },
+        {
+          "id": "d",
+          "text": "Le lac déborde parce qu'il a beaucoup plu."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On pose « pourquoi ? » au fait : pourquoi le lac déborde-t-il ? Parce qu'il a beaucoup plu. La pluie est la cause, c'est elle qui doit suivre le mot de cause. Les trois autres phrases mettent le débordement à la place de la cause, comme si le lac faisait tomber la pluie.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les phrases qui contiennent une expression de la cause.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chiot tremble de peur."
+        },
+        {
+          "id": "b",
+          "text": "Le guide parle avec calme."
+        },
+        {
+          "id": "c",
+          "text": "En raison des orages, la sortie est annulée."
+        },
+        {
+          "id": "d",
+          "text": "Nous partirons à l'aube."
+        },
+        {
+          "id": "e",
+          "text": "Grâce au beau temps, Rim voit les flamants."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "« De peur » dit pourquoi le chiot tremble ; « en raison des orages » dit pourquoi la sortie est annulée ; « grâce au beau temps » dit pourquoi Rim voit les flamants : trois causes, chacune avec un groupe nominal. « Avec calme » dit comment le guide parle (manière) et « à l'aube » quand on partira (temps).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Exprime la cause avec un groupe nominal, sans changer le sens : « Les oliviers ont beaucoup produit parce que l'hiver a été pluvieux. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les oliviers ont beaucoup produit malgré l'hiver pluvieux.",
+          "misconceptionTag": "fr.logique.rapport-logique-confondu"
+        },
+        {
+          "id": "b",
+          "text": "Les oliviers ont beaucoup produit grâce à l'hiver a été pluvieux."
+        },
+        {
+          "id": "c",
+          "text": "Les oliviers ont beaucoup produit grâce à l'hiver pluvieux."
+        },
+        {
+          "id": "d",
+          "text": "Les oliviers ont beaucoup produit, donc l'hiver a été pluvieux.",
+          "misconceptionTag": "fr.logique.rapport-logique-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On garde le nom qui porte la cause, « l'hiver », avec son adjectif « pluvieux », et le verbe disparaît : « grâce à l'hiver a été pluvieux » garde un verbe derrière la préposition. La pluie a aidé les oliviers : c'est une cause heureuse, d'où « grâce à » ; « malgré » exprimerait une opposition. « Donc » renverse la relation en conséquence.",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Complète par une préposition de cause qui convient : « Le bateau reste au port … la brume épaisse. »",
+      "answerKey": {
+        "text": "à cause de"
+      },
+      "acceptedAnswers": ["en raison de"],
+      "explanation": "« La brume épaisse » est un groupe nominal : il faut une préposition de cause, pas « parce que ». La brume empêche le bateau de sortir, c'est une cause qui gêne : on écarte donc « grâce à », réservé à une cause qui aide.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« Un aigle survole la vallée. Cet oiseau cherche sa proie. » Pourquoi l'auteur écrit-il « Cet oiseau » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il présente un oiseau dont on n'a pas parlé ; « cet » vient de la voyelle d'« oiseau »."
+        },
+        {
+          "id": "b",
+          "text": "Il reprend l'aigle déjà nommé ; « cet » vient de la voyelle d'« oiseau »."
+        },
+        {
+          "id": "c",
+          "text": "Il reprend l'aigle déjà nommé ; « cet » vient du genre féminin d'« oiseau ».",
+          "misconceptionTag": "fr.det.demonstratif-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "Il dit à qui est l'oiseau ; « cet » vient de la voyelle d'« oiseau »."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux justifications sont demandées. L'emploi : le démonstratif reprend ce dont on vient de parler, ici l'aigle de la première phrase ; il ne présente pas un nouvel oiseau et ne dit pas à qui il est. La forme : « oiseau » est masculin singulier et commence par une voyelle, d'où « cet » ; un nom féminin aurait demandé « cette ».",
       "difficulty": 3
     }
   ]

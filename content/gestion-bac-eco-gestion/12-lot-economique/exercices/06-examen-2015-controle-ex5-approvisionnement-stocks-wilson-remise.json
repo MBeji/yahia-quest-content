@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Dossier 3 ⭐⭐⭐ : stocks de sécurité et minimum, cadence et quantité optimales, offre de remise",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. Le stock de sécurité couvre 7 jours de consommation. Quel est le stock de sécurité, en kg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 000"
+        },
+        {
+          "id": "b",
+          "text": "2 800"
+        },
+        {
+          "id": "c",
+          "text": "3 000"
+        },
+        {
+          "id": "d",
+          "text": "1 400"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Consommation journalière = 72 000 ÷ 360 = 200 kg. Stock de sécurité = 7 × 200 = 1 400 kg ✓. Piège courant : se tromper d'un rang dans la consommation journalière (72 000 ÷ 36 = 2 000 kg), valoriser la réserve en dinars (1 400 × 2 = 2 800 D), ou ajouter la consommation du délai à la réserve, ce qui donne le stock d'alerte (3 000 kg).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. Quel est le stock minimum, c'est-à-dire la quantité consommée pendant le délai de réapprovisionnement, en kg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 000"
+        },
+        {
+          "id": "b",
+          "text": "9 000"
+        },
+        {
+          "id": "c",
+          "text": "1 600"
+        },
+        {
+          "id": "d",
+          "text": "16 000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Consommation journalière = 72 000 ÷ 360 = 200 kg. Le stock minimum couvre la consommation du délai : 8 × 200 = 1 600 kg ✓ ; il donne le signal de la commande. Piège courant : prendre le stock d'alerte, qui ajoute au minimum le stock de sécurité de 7 jours (1 600 + 1 400 = 3 000 kg), diviser la consommation annuelle par le délai (72 000 ÷ 8 = 9 000 kg), ou se tromper d'un rang dans la consommation journalière (2 000 × 8 = 16 000 kg).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. Quelle est la cadence optimale d'approvisionnement selon le modèle de Wilson, en nombre de commandes par an ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8,5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur annuelle est 72 000 × 2 = 144 000 D et le taux de possession 12 % (0,24 ÷ 2). N* = √(144 000 × 0,12 ÷ (2 × 240)) = √(17 280 ÷ 480) = √36 = 6 commandes ✓. Piège courant : oublier la racine (36), oublier le facteur 2 du dénominateur (√72 ≈ 8,5), ou donner l'intervalle en mois au lieu du nombre de commandes (12 ÷ 6 = 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. Quelle est la quantité optimale à commander, en kg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 000"
+        },
+        {
+          "id": "b",
+          "text": "2 000"
+        },
+        {
+          "id": "c",
+          "text": "24 000"
+        },
+        {
+          "id": "d",
+          "text": "8 485"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nombre optimal de commandes est N* = √(144 000 × 0,12 ÷ (2 × 240)) = 6. Quantité optimale q* = Q ÷ N* = 72 000 ÷ 6 = 12 000 kg ✓. Piège courant : diviser par 36, résultat de la formule avant la racine (72 000 ÷ 36 = 2 000 kg), diviser la valeur de 144 000 D au lieu de la quantité (24 000), ou oublier le facteur 2 de la formule de Wilson (72 000 ÷ 8,485 ≈ 8 485 kg).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. La société commande par lots de la quantité optimale de Wilson, à intervalle régulier. Quel est son coût total annuel (achats, passation et possession), en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "145 440"
+        },
+        {
+          "id": "b",
+          "text": "144 000"
+        },
+        {
+          "id": "c",
+          "text": "146 880"
+        },
+        {
+          "id": "d",
+          "text": "148 320"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec 6 commandes de 12 000 kg : achats = 72 000 × 2 = 144 000 D ; passation = 6 × 240 = 1 440 D ; possession = stock moyen (12 000 ÷ 2 = 6 000 kg) × 0,24 = 1 440 D. Coût total = 144 000 + 1 440 + 1 440 = 146 880 D ✓. Piège courant : oublier la possession (145 440 D), ne retenir que le coût d'achat (144 000 D), ou prendre le lot entier comme stock moyen (12 000 × 0,24 = 2 880 D de possession, soit 148 320 D au total).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. Le fournisseur propose une remise de 3 % sur le prix d'achat, pour toute commande d'au moins 18 000 kg. La société commande exactement 18 000 kg à chaque fois ; la possession reste de 0,240 D par kg et par an. Quel est son coût total annuel (achats, passation et possession), en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "139 680"
+        },
+        {
+          "id": "b",
+          "text": "144 960"
+        },
+        {
+          "id": "c",
+          "text": "142 560"
+        },
+        {
+          "id": "d",
+          "text": "142 800"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Commandes de 18 000 kg : 72 000 ÷ 18 000 = 4 commandes. Achats = 72 000 × 2 × 0,97 = 139 680 D ; passation = 4 × 240 = 960 D ; possession = stock moyen (18 000 ÷ 2 = 9 000 kg) × 0,24 = 2 160 D. Coût total = 139 680 + 960 + 2 160 = 142 800 D ✓. Piège courant : ne retenir que le coût d'achat remisé (139 680 D), prendre le lot entier comme stock moyen (144 960 D), ou appliquer la remise à des commandes de 12 000 kg, qui n'atteignent pas le seuil de 18 000 kg (142 560 D).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société prévoit de consommer 72 000 kg de résine en 360 jours, à 2 D le kg. Le coût de passation d'une commande est de 240 D ; le coût de possession est de 0,240 D par kg stocké et par an (soit 12 % du prix d'achat). Le délai de réapprovisionnement est de 8 jours ; la consommation est régulière. Le fournisseur propose une remise de 3 % pour toute commande d'au moins 18 000 kg. Sans remise, la société commande la quantité optimale de Wilson. Quel est l'avantage de l'offre, en comparant le coût total annuel (achats, passation et possession) avec et sans remise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "240 D en faveur de l'offre avec remise"
+        },
+        {
+          "id": "b",
+          "text": "4 080 D en faveur de l'offre avec remise"
+        },
+        {
+          "id": "c",
+          "text": "240 D en faveur de l'offre sans remise"
+        },
+        {
+          "id": "d",
+          "text": "4 080 D en faveur de l'offre sans remise"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sans remise, la société commande la quantité optimale (6 commandes de 12 000 kg) ; avec remise, 4 commandes de 18 000 kg. Poste par poste, l'offre avec remise réduit les achats de 144 000 × 3 % = 4 320 D, réduit la passation de 1 440 − 960 = 480 D et alourdit la possession de 2 160 − 1 440 = 720 D. Avantage net = 4 320 + 480 − 720 = 4 080 D en faveur de l'offre avec remise : la société a intérêt à accepter ✓. Piège courant : ne comparer que la passation et la possession (2 880 D contre 3 120 D, soit 240 D en faveur de l'offre sans remise), ou lire la différence dans le mauvais sens.",
+      "difficulty": 3
+    }
+  ]
+}

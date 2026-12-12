@@ -1,76 +1,132 @@
 {
-  "title": "Test de compréhension ⭐",
+  "title": "Vérification de compréhension ⭐",
   "questions": [
     {
-      "prompt": "Un article de journal rapporte avant tout :",
-      "options": [
-        { "id": "a", "text": "une histoire imaginaire inventée par l'auteur" },
-        { "id": "b", "text": "le résumé d'un livre et l'avis du lecteur" },
-        { "id": "c", "text": "des faits réels et récents" },
-        { "id": "d", "text": "une conversation entre deux personnages" }
-      ],
-      "correctOption": "c",
-      "explanation": "L'article de journal rapporte des faits réels et récents : il répond aux questions qui ? quoi ? où ? quand ? pourquoi ?. Le résumé d'un livre avec l'avis du lecteur, c'est la fiche de lecture.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Au futur simple, quelles terminaisons sont communes à tous les verbes ?",
-      "options": [
-        { "id": "a", "text": "-rais, -rais, -rait, -rions, -riez, -raient" },
-        { "id": "b", "text": "-rai, -ras, -ra, -rons, -rez, -ront" },
-        { "id": "c", "text": "-e, -es, -e, -ons, -ez, -ent" },
-        { "id": "d", "text": "-é, -i, -u, -is, -it" }
-      ],
-      "correctOption": "b",
-      "explanation": "Au futur simple, tous les verbes prennent les mêmes terminaisons : -rai, -ras, -ra, -rons, -rez, -ront. La série -rais, -rait, -raient est celle du conditionnel, et les terminaisons en -é, -i, -u sont celles du participe passé, pas du futur.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Dans la phrase « Avant l'aube, les pêcheurs quittent le port », quel groupe est le complément circonstanciel ?",
-      "options": [
-        { "id": "a", "text": "les pêcheurs" },
-        { "id": "b", "text": "le port" },
-        { "id": "c", "text": "quittent" },
-        { "id": "d", "text": "Avant l'aube" }
-      ],
-      "correctOption": "d",
-      "explanation": "« Avant l'aube » répond à la question « quand ? » : c'est un complément circonstanciel de temps, déplaçable et supprimable. « Le port » répond à « quittent quoi ? » : c'est le COD, pas un CC.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Pourquoi écrit-on « Sa leçon, elle l'a récitée » avec la terminaison -ée ?",
+      "prompt": "Mets le verbe « offrir » au passé composé : « Pour son anniversaire, nous … un bouquet de jasmin à mamie. »",
       "options": [
         {
           "id": "a",
-          "text": "Le COD « l' » (= sa leçon) est placé avant le verbe, donc le participe s'accorde avec lui."
+          "text": "avons offri",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
         },
         {
           "id": "b",
-          "text": "Avec l'auxiliaire avoir, le participe passé s'accorde toujours avec le sujet « elle »."
+          "text": "avons offert"
         },
         {
           "id": "c",
-          "text": "Avec l'auxiliaire avoir, le participe passé s'accorde toujours avec le COD, où qu'il soit."
+          "text": "avons offrit",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
         },
         {
           "id": "d",
-          "text": "Le participe passé avec avoir est toujours invariable : la phrase contient une erreur."
+          "text": "sommes offert",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Offrir » est irrégulier : son participe passé finit en -ert, comme « ouvert », et on l'entend au féminin (une fleur offerte). Ce n'est ni un verbe de mouvement ni un verbe pronominal : il prend l'auxiliaire avoir, nous avons offert. « Offri » est fabriqué sur « dormi ».",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Mets le verbe « vouloir » au futur : « L'an prochain, je … visiter le parc de l'Ichkeul. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "vouloirai",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "id": "b",
+          "text": "veuxrai",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "id": "c",
+          "text": "voudrai"
+        },
+        {
+          "id": "d",
+          "text": "voudra",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Vouloir » a un radical propre au futur, voudr-, qui ne vient pas de l'infinitif ; on y ajoute la terminaison de « je », -ai : je voudrai. « Vouloirai » garde l'infinitif comme un verbe régulier, « veuxrai » part du présent, et « voudra » est la forme de « il ».",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel mot est bien écrit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un glacon"
+        },
+        {
+          "id": "b",
+          "text": "une çerise"
+        },
+        {
+          "id": "c",
+          "text": "un garcon"
+        },
+        {
+          "id": "d",
+          "text": "un hameçon"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans « hameçon », on entend « s » devant o : il faut la cédille, sinon le c se lirait « k ». « Glaçon » et « garçon » ont besoin de la même cédille devant o. Devant e, au contraire, le c se prononce déjà « s » : on écrit « cerise », sans cédille.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Complète avec un adjectif possessif : « Sur la carte, Amira montre … île préférée, Djerba. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "son"
+        },
+        {
+          "id": "b",
+          "text": "sa"
+        },
+        {
+          "id": "c",
+          "text": "ses"
+        },
+        {
+          "id": "d",
+          "text": "leur",
+          "misconceptionTag": "fr.det.son-leur-confondus"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement quand celui-ci est placé avant le verbe. Ici « l' » reprend « sa leçon » (féminin singulier) et précède le verbe : récitée.",
+      "explanation": "« Île » est un nom féminin singulier, mais il commence par une voyelle : la première lettre compte, et l'on dit « son île », comme « son écorce ». « Ses » demanderait un nom pluriel, et « leur » plusieurs possesseurs, alors qu'il n'y a qu'Amira.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour garder le son [ʒ] devant la lettre « o », comme dans « un plon…on », on écrit :",
+      "prompt": "Complète pour exprimer la cause : « La baignade est interdite … la pollution. »",
       "options": [
-        { "id": "a", "text": "g seul : un plongon" },
-        { "id": "b", "text": "gu : un plonguon" },
-        { "id": "c", "text": "ge : un plongeon" },
-        { "id": "d", "text": "j : un plonjon" }
+        {
+          "id": "a",
+          "text": "grâce à"
+        },
+        {
+          "id": "b",
+          "text": "par conséquent",
+          "misconceptionTag": "fr.logique.rapport-logique-confondu"
+        },
+        {
+          "id": "c",
+          "text": "à cause de"
+        },
+        {
+          "id": "d",
+          "text": "parce que"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Devant a, o, u, la lettre g se prononce [g]. Pour garder le son doux [ʒ], on intercale un e : un plongeon, nous nageons.",
+      "explanation": "« La pollution » est un groupe nominal sans verbe : il lui faut une préposition de cause, et non « parce que », qui demande une proposition avec un verbe. La pollution fait du tort : on écrit « à cause de », car « grâce à » annonce une cause qui aide. « Par conséquent » introduit une conséquence, pas une cause.",
       "difficulty": 2
     }
   ]

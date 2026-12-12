@@ -1,81 +1,199 @@
 {
-  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien du conte",
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des pronoms",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 2,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "200, 218-220",
+    "items": [
+      "Je m'exerce ex. 1 p. 200",
+      "Je m'exerce ex. 3 p. 200",
+      "Je m'exerce ex. 4 p. 218",
+      "Je m'exerce ex. 6 p. 219",
+      "Encadré « y et en » p. 220"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Remplace le groupe souligné : « Le roi promet une récompense À SES CHEVALIERS. »",
+      "type": "matching",
+      "prompt": "« Un vieux pêcheur vit à Bizerte. Chaque matin, il répare ses filets. Les vagues ne font pas peur à l'homme : Slim part en mer par tous les temps. » Relie chaque reprise du pêcheur à son procédé.",
       "options": [
-        { "id": "a", "text": "Le roi lui promet une récompense." },
-        { "id": "b", "text": "Le roi leur promet une récompense." },
-        { "id": "c", "text": "Le roi les promet une récompense." },
-        { "id": "d", "text": "Le roi y promet une récompense." }
+        {
+          "id": "l1",
+          "text": "Slim"
+        },
+        {
+          "id": "l2",
+          "text": "ses"
+        },
+        {
+          "id": "l3",
+          "text": "il"
+        },
+        {
+          "id": "l4",
+          "text": "l'homme"
+        },
+        {
+          "id": "r1",
+          "text": "reprise par un pronom"
+        },
+        {
+          "id": "r2",
+          "text": "reprise nominale"
+        },
+        {
+          "id": "r3",
+          "text": "mot de sens plus général"
+        },
+        {
+          "id": "r4",
+          "text": "reprise par un déterminant"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "« À ses chevaliers » est un COI (introduit par « à ») au pluriel : on le remplace par « leur ». « lui » serait un singulier ; « les » est un COD ; « y » ne remplace pas des personnes.",
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "« Il » remplace le pêcheur, sujet de « répare » : pronom. « Ses » (filets) est un déterminant : les filets du pêcheur. « L'homme » désigne une catégorie plus large que « pêcheur » : mot de sens plus général. « Slim » est un nom qui reprend « un vieux pêcheur » et nous apprend son nom : reprise nominale.",
       "difficulty": 2
     },
     {
-      "prompt": "Complète avec la forme correcte : « La lettre que le prince a ___ était magique. » (écrire)",
+      "prompt": "« Ce matin-là, mon père m'a réveillé très tôt : je devais l'accompagner au souk pour vendre ses olives. » Quel mot reprend le narrateur par un déterminant ?",
       "options": [
-        { "id": "a", "text": "écrit" },
-        { "id": "b", "text": "écrits" },
-        { "id": "c", "text": "écrite" },
-        { "id": "d", "text": "écrites" }
-      ],
-      "correctOption": "c",
-      "explanation": "Avec « avoir », le participe passé s'accorde avec le COD placé avant. Ici le COD est « que » = la lettre (féminin singulier), placé avant le verbe → « écrite ».",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Quelle phrase est correctement orthographiée ?",
-      "options": [
-        { "id": "a", "text": "Elle la mangée hier soir." },
-        { "id": "b", "text": "Il l'a pose sur la table." },
-        { "id": "c", "text": "Tu la vu partir." },
-        { "id": "d", "text": "Le chasseur l'a poursuivie longtemps." }
-      ],
-      "correctOption": "d",
-      "explanation": "« l'a poursuivie » = pronom « l' » + auxiliaire « a » + participe passé accordé avec « l' » (féminin). Erreurs des autres : « la mangée » → « l'a mangée » ; « l'a pose » → « la pose » (présent, pas de PP) ; « la vu » → « l'as vu » (avec « tu »).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Dans un conte merveilleux, quel événement vient LOGIQUEMENT en premier ?",
-      "options": [
-        { "id": "a", "text": "Il était une fois un pauvre bûcheron, seul au bord de la forêt." },
-        { "id": "b", "text": "Le héros combat l'ogre et le vainc." },
-        { "id": "c", "text": "Le bûcheron épouse la princesse et devient prince." },
-        { "id": "d", "text": "Un ogre affamé se met à rôder autour du village." }
+        {
+          "id": "a",
+          "text": "mon"
+        },
+        {
+          "id": "b",
+          "text": "m'"
+        },
+        {
+          "id": "c",
+          "text": "ses",
+          "misconceptionTag": "fr.lecture.personnage-confondu"
+        },
+        {
+          "id": "d",
+          "text": "l'",
+          "misconceptionTag": "fr.lecture.personnage-confondu"
+        }
       ],
       "correctOption": "a",
-      "explanation": "La partie qui présente le héros (« Il était une fois… ») ouvre le conte. Vient ensuite le problème (l'ogre), puis les épreuves, et enfin le dénouement heureux (le mariage).",
-      "difficulty": 3
+      "explanation": "« Mon » se place devant le nom « père » et dit à qui est le père : c'est un déterminant qui renvoie au narrateur. « M' » reprend aussi le narrateur, mais c'est un pronom. « Ses » est bien un déterminant, mais les olives sont celles du père ; « l' » est un pronom qui reprend le père.",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans « Le paysan retourne la terre avant de semer », le mot « terre » désigne :",
+      "prompt": "« Le cheikh accueille le jeune voyageur sous sa tente. Il lui offre du thé. » Le thé est offert par l'hôte, celui qui accueille. Quelle réécriture de la seconde phrase le dit sans doute possible ?",
       "options": [
-        { "id": "a", "text": "la planète où nous vivons" },
-        { "id": "b", "text": "le sol que l'on cultive" },
-        { "id": "c", "text": "le monde entier" },
-        { "id": "d", "text": "un vaste domaine" }
-      ],
-      "correctOption": "b",
-      "explanation": "« Terre » est un mot polysémique. Ici, le contexte (semer, paysan) montre qu'il s'agit du sol cultivé, et non de la planète ni du monde.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Quel mot remplace « demeure » sans changer le sens dans « Le roi habite une vaste demeure » ?",
-      "options": [
-        { "id": "a", "text": "cabane" },
-        { "id": "b", "text": "chaumière" },
-        { "id": "c", "text": "habitation" },
-        { "id": "d", "text": "ruine" }
+        {
+          "id": "a",
+          "text": "Il lui offre son thé.",
+          "misconceptionTag": "fr.reprise.pronom-ambigu"
+        },
+        {
+          "id": "b",
+          "text": "Le voyageur lui offre du thé.",
+          "misconceptionTag": "fr.lecture.personnage-confondu"
+        },
+        {
+          "id": "c",
+          "text": "Le cheikh lui offre du thé."
+        },
+        {
+          "id": "d",
+          "text": "Il lui offre du thé chaud.",
+          "misconceptionTag": "fr.reprise.pronom-ambigu"
+        }
       ],
       "correctOption": "c",
-      "explanation": "« Habitation » est le synonyme le plus fidèle de « demeure ». « cabane » et « chaumière » désignent de petites maisons modestes, et « ruine » un bâtiment détruit : le sens changerait.",
+      "explanation": "« Le cheikh » et « le jeune voyageur » sont deux noms masculins singuliers : « il » peut désigner l'un ou l'autre. On lève le doute en écrivant le nom à la place du pronom : le cheikh lui offre du thé. Garder « il », même en changeant la fin, laisse le doute ; « le voyageur » change le sens.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« Le conteur raconte des histoires aux enfants du village. » Quelle phrase remplace correctement « aux enfants du village » par un pronom ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le conteur leurs raconte des histoires.",
+          "misconceptionTag": "fr.pronom.leur-avec-s"
+        },
+        {
+          "id": "b",
+          "text": "Le conteur les raconte des histoires.",
+          "misconceptionTag": "fr.pronom.cod-coi-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le conteur lui raconte des histoires.",
+          "misconceptionTag": "fr.reprise.substitut-ne-correspond-pas"
+        },
+        {
+          "id": "d",
+          "text": "Le conteur leur raconte des histoires."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On raconte quelque chose à quelqu'un : « aux enfants » est un COI pluriel, donc « leur », placé devant le verbe. Le pronom « leur » ne prend jamais de s ; « les » serait un COD, et « lui » ne reprend qu'une seule personne.",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Pour ne pas répéter « à ton frère », Sonia transforme l'ordre « Rends ce livre à ton frère ! » en « Rends-… ce livre ! ». Quel mot manque ?",
+      "answerKey": {
+        "text": "lui"
+      },
+      "expectedMistakes": [
+        {
+          "text": "le",
+          "misconceptionTag": "fr.pronom.cod-coi-confondus"
+        },
+        {
+          "text": "leur",
+          "misconceptionTag": "fr.reprise.substitut-ne-correspond-pas"
+        }
+      ],
+      "explanation": "On rend quelque chose à quelqu'un : « à ton frère » est un COI, une seule personne, donc le pronom COI de la 3e personne du singulier. À l'impératif affirmatif, il se place après le verbe, relié par un trait d'union. « Le » serait un COD, sans préposition ; « leur » reprendrait plusieurs personnes.",
+      "difficulty": 3,
+      "acceptedAnswers": ["rends-lui"]
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les phrases correctes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma grand-mère ? Je pense souvent à elle."
+        },
+        {
+          "id": "b",
+          "text": "Le règlement ? J'y obéis toujours."
+        },
+        {
+          "id": "c",
+          "text": "Mon cousin ? J'en parle à tout le monde."
+        },
+        {
+          "id": "d",
+          "text": "Ce stylo ? J'en ai besoin pour écrire."
+        },
+        {
+          "id": "e",
+          "text": "Ce gâteau ? J'y ai envie depuis ce matin."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "« Je pense à elle » : pour une personne, on garde « à » + pronom tonique. « J'y obéis » : le règlement est une chose, introduite par « à ». « J'en ai besoin » : le stylo est une chose, introduite par « de ». En revanche, le cousin est une personne : on écrit « je parle de lui à tout le monde ». Et on a envie de quelque chose : « j'en ai envie », pas « j'y ai envie ».",
       "difficulty": 3
     }
   ]

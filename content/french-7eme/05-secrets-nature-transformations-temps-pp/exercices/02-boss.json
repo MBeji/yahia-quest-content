@@ -1,81 +1,167 @@
 {
-  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien des quatre temps",
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de la grotte",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 2,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "160",
+    "items": ["Je m'exerce ex. 1 p. 160", "Je m'exerce ex. 2 p. 160"]
+  },
   "questions": [
     {
-      "prompt": "Transforme à l'impératif, à la 2e personne du singulier : « Tu ranges tes filets avant la tempête. »",
+      "prompt": "« Les anciens du village ont su garder le secret de la source. » De quel verbe vient la forme « ont su » ?",
       "options": [
-        { "id": "a", "text": "Ranges tes filets avant la tempête !" },
-        { "id": "b", "text": "Tu range tes filets avant la tempête !" },
-        { "id": "c", "text": "Rangez vos filets avant la tempête !" },
-        { "id": "d", "text": "Range tes filets avant la tempête !" }
-      ],
-      "correctOption": "d",
-      "explanation": "À l'impératif, le sujet n'est pas exprimé, et les verbes en -er ne prennent pas de -s à la 2e personne du singulier : « Range tes filets ! » ✓. Le piège courant : garder le -s du présent (« ranges ») ou passer à la 2e personne du pluriel (« rangez »).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "« VIOLENTE TEMPÊTE SUR LE GOLFE — Des vents de 120 km/h ont frappé la côte hier soir. — Dès la tombée de la nuit, les habitants ont vu les vagues grossir… » Comment s'appelle le passage placé sous le titre, qui résume l'essentiel de l'information ?",
-      "options": [
-        { "id": "a", "text": "le chapeau" },
-        { "id": "b", "text": "le sous-titre du livre" },
-        { "id": "c", "text": "le corps de l'article" },
-        { "id": "d", "text": "l'avis du lecteur" }
-      ],
-      "correctOption": "a",
-      "explanation": "Dans un article de journal, le petit texte placé sous le titre et qui résume l'information s'appelle le chapeau. Le corps de l'article développe ensuite les faits en détail ; l'avis du lecteur appartient à la fiche de lecture.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Quel GN sujet peut remplacer le pronom « Elles » dans « Elles se cachent sous les rochers » ?",
-      "options": [
-        { "id": "a", "text": "Les poissons" },
-        { "id": "b", "text": "Les crevettes" },
-        { "id": "c", "text": "La crevette" },
-        { "id": "d", "text": "Le banc de poissons" }
-      ],
-      "correctOption": "b",
-      "explanation": "Le pronom « elles » est féminin pluriel : seul « les crevettes » garde le même genre et le même nombre. « Les poissons » est masculin pluriel (→ ils), « la crevette » est au singulier (→ elle) et « le banc de poissons » est masculin singulier (→ il).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète : « Ces photos du volcan, le reporter ___ dans son article. »",
-      "options": [
-        { "id": "a", "text": "les a publié" },
-        { "id": "b", "text": "les a publiés" },
-        { "id": "c", "text": "les a publiées" },
-        { "id": "d", "text": "l'a publiées" }
+        {
+          "id": "a",
+          "text": "suivre",
+          "misconceptionTag": "fr.conj.infinitif-mal-retrouve"
+        },
+        {
+          "id": "b",
+          "text": "sortir"
+        },
+        {
+          "id": "c",
+          "text": "savoir"
+        },
+        {
+          "id": "d",
+          "text": "sourire"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Le COD « les » reprend « ces photos » (féminin pluriel) et il est placé avant le verbe : le participe s'accorde avec lui → publiées ✓. Le piège courant : oublier l'accord (« publié ») ou accorder au masculin (« publiés ») ; « l'a » est impossible, car le COD est pluriel.",
-      "difficulty": 3
+      "explanation": "« Ont su » est un passé composé : auxiliaire avoir + participe passé « su », celui du verbe savoir (ils savent garder un secret → ils ont su le garder). Se fier aux premières lettres trompe : suivre donne « suivi », sortir « sorti », sourire « souri ».",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans « Les habitants ont quitté le village avant l'aube par prudence », les groupes « avant l'aube » et « par prudence » sont des compléments circonstanciels de :",
+      "prompt": "Dans quelle phrase le verbe au futur est-il bien formé ?",
       "options": [
-        { "id": "a", "text": "temps, puis cause" },
-        { "id": "b", "text": "lieu, puis cause" },
-        { "id": "c", "text": "temps, puis manière" },
-        { "id": "d", "text": "manière, puis lieu" }
+        {
+          "id": "a",
+          "text": "Demain, tu voiras l'oasis de Tozeur.",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "id": "b",
+          "text": "Demain, vous viendrez visiter l'oasis."
+        },
+        {
+          "id": "c",
+          "text": "Demain, ils pouveront aller à Tozeur.",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "id": "d",
+          "text": "Demain, je savrai le chemin de l'oasis.",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Venir » a pour radical de futur viendr- : vous viendrez. Les trois autres verbes ont, eux aussi, un radical propre qu'il fallait employer : tu verras (et non voiras), ils pourront (et non pouveront), je saurai (et non savrai). Les fabriquer sur l'infinitif est l'erreur classique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Mets au passé composé ET au pluriel : « Il s'assied sous l'arbre et il boit de l'eau fraîche. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils se sont assis sous l'arbre et ils ont bu de l'eau fraîche."
+        },
+        {
+          "id": "b",
+          "text": "Ils ont assis sous l'arbre et ils ont bu de l'eau fraîche.",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "Ils se sont assiés sous l'arbre et ils ont boit de l'eau fraîche.",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
+        },
+        {
+          "id": "d",
+          "text": "Ils se sont assis sous l'arbre et ils sont bus de l'eau fraîche.",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        }
       ],
       "correctOption": "a",
-      "explanation": "« Avant l'aube » répond à « quand ? » : CC de temps ✓. « Par prudence » répond à « pourquoi ? » : CC de cause ✓. Attention : « le village » n'est pas un CC, c'est le COD (« quitté quoi ? »).",
+      "explanation": "Deux contraintes à la fois. « S'asseoir » est pronominal : auxiliaire être, participe « assis », qui ne change pas au masculin pluriel → ils se sont assis. « Boire » n'est ni pronominal ni un verbe de mouvement : auxiliaire avoir, participe « bu » → ils ont bu. Le piège courant : garder « ont » pour un verbe pronominal, ou prendre « être » pour boire.",
       "difficulty": 3
     },
     {
-      "prompt": "Transforme au passé composé : « La marée monte et recouvre les rochers. »",
+      "type": "short_answer",
+      "prompt": "Conjugue « envoyer » au futur (un seul mot) : « Chaque soir, les gardiens du parc … un message au village. »",
+      "answerKey": {
+        "text": "enverront"
+      },
+      "expectedMistakes": [
+        {
+          "text": "envoyeront",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "text": "envoieront",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        }
+      ],
+      "explanation": "« Envoyer » ne forme pas son futur sur l'infinitif : il a un radical propre, avec deux r, comme voir (je verrai). Le sujet « les gardiens » est de la 3e personne du pluriel : la terminaison est celle de « ils », -ront.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le carnet de Sami, un seul verbe est mal écrit : « Hier, nous avons parcouru la forêt. Nous avons apercevu un sanglier, puis nous avons ouvert la cabane et nous avons dormi. » Lequel ?",
       "options": [
-        { "id": "a", "text": "La marée a monté et a recouvert les rochers." },
-        { "id": "b", "text": "La marée est montée et est recouverte les rochers." },
-        { "id": "c", "text": "La marée est monté et a recouvert les rochers." },
-        { "id": "d", "text": "La marée est montée et a recouvert les rochers." }
+        {
+          "id": "a",
+          "text": "avons parcouru"
+        },
+        {
+          "id": "b",
+          "text": "avons ouvert"
+        },
+        {
+          "id": "c",
+          "text": "avons dormi"
+        },
+        {
+          "id": "d",
+          "text": "avons apercevu"
+        }
       ],
       "correctOption": "d",
-      "explanation": "« Monter » est un verbe de mouvement : auxiliaire être + accord avec le sujet « la marée » → est montée ✓. « Recouvrir » se conjugue avec avoir, et son COD « les rochers » est placé après le verbe → participe invariable : a recouvert ✓. Le piège courant : employer être partout ou oublier l'accord de « montée ».",
+      "explanation": "Le participe passé d'« apercevoir » ne se fabrique pas sur l'infinitif : c'est « aperçu », avec une cédille pour garder le son « s » devant u. Les trois autres formes sont justes : parcouru (parcourir), ouvert (ouvrir), dormi (dormir).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les phrases dont le verbe est correctement conjugué.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les explorateurs verront l'aurore boréale."
+        },
+        {
+          "id": "b",
+          "text": "Le pêcheur a offert une perle à sa fille."
+        },
+        {
+          "id": "c",
+          "text": "Nous avons vivé trois ans à Bizerte."
+        },
+        {
+          "id": "d",
+          "text": "Tu enverras une photo du volcan."
+        },
+        {
+          "id": "e",
+          "text": "Les oiseaux se sont taisés."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "« Verront » emploie le radical de futur de voir (verr-) ; « a offert » le participe en -ert d'offrir ; « enverras » le radical de futur d'envoyer (enverr-). En revanche, le participe de vivre est « vécu » (nous avons vécu) et celui de se taire est « tu » (les oiseaux se sont tus) : « vivé » et « taisés » sont fabriqués comme des participes réguliers.",
       "difficulty": 3
     }
   ]

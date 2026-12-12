@@ -1,64 +1,127 @@
 {
-  "title": "Test de compréhension ⭐",
+  "title": "Vérification de compréhension ⭐",
   "questions": [
     {
-      "prompt": "Une histoire où un ogre parle et où une fée transforme une citrouille en carrosse est :",
+      "prompt": "« Les pêcheurs rentrent au port. Leurs barques sont pleines de poissons. » Dans la seconde phrase, quel procédé reprend « les pêcheurs » ?",
       "options": [
-        { "id": "a", "text": "un article de journal" },
-        { "id": "b", "text": "un récit réel" },
-        { "id": "c", "text": "un récit historique" },
-        { "id": "d", "text": "un récit imaginaire" }
-      ],
-      "correctOption": "d",
-      "explanation": "La magie et les personnages surnaturels (ogre, fée) sont inventés : rien n'est vérifiable. C'est un récit imaginaire, comme le conte merveilleux.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Par quelle formule commence traditionnellement un conte merveilleux ?",
-      "options": [
-        { "id": "a", "text": "« Il était une fois »" },
-        { "id": "b", "text": "« Ce matin-là »" },
-        { "id": "c", "text": "« D'après l'article »" },
-        { "id": "d", "text": "« Cher journal »" }
-      ],
-      "correctOption": "a",
-      "explanation": "Le conte merveilleux s'ouvre presque toujours par « Il était une fois », qui installe un temps et un lieu imaginaires.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Remplace le groupe souligné par un pronom : « Le bûcheron aperçoit LE CHÂTEAU. »",
-      "options": [
-        { "id": "a", "text": "Le bûcheron le aperçoit." },
-        { "id": "b", "text": "Le bûcheron l'aperçoit." },
-        { "id": "c", "text": "Le bûcheron lui aperçoit." },
-        { "id": "d", "text": "Le bûcheron y aperçoit." }
+        {
+          "id": "a",
+          "text": "une reprise par un pronom"
+        },
+        {
+          "id": "b",
+          "text": "une reprise par un déterminant"
+        },
+        {
+          "id": "c",
+          "text": "une reprise par un mot de sens plus général"
+        },
+        {
+          "id": "d",
+          "text": "une reprise nominale"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« Le château » est COD (aperçoit quoi ?), donc on le remplace par « le ». Devant la voyelle « a » d'aperçoit, « le » devient « l' » : « Le bûcheron l'aperçoit. »",
+      "explanation": "« Leurs » se place devant le nom « barques » : c'est un déterminant, qui dit à qui sont les barques, aux pêcheurs. Un pronom remplacerait le nom (« ils »), une reprise nominale ou un mot plus général serait un nom (« les marins », « les hommes »).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "« Sami écrit souvent à sa grand-mère. » Par quel pronom remplace-t-on « à sa grand-mère » dans « Sami … écrit souvent » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'",
+          "misconceptionTag": "fr.pronom.cod-coi-confondus"
+        },
+        {
+          "id": "b",
+          "text": "leur",
+          "misconceptionTag": "fr.reprise.substitut-ne-correspond-pas"
+        },
+        {
+          "id": "c",
+          "text": "y",
+          "misconceptionTag": "fr.pronom.y-pour-personne"
+        },
+        {
+          "id": "d",
+          "text": "lui"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On écrit à quelqu'un : « à sa grand-mère » est un COI, une personne au singulier, donc « lui » (Sami lui écrit souvent). « L' » serait un COD, sans préposition ; « leur » reprendrait plusieurs personnes ; « y » ne remplace jamais une personne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "« Le spectacle de fin d'année ? Toute la classe … parle depuis une semaine. » Quel pronom complète la phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "le",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        },
+        {
+          "id": "d",
+          "text": "lui"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On parle de quelque chose : le complément est introduit par « de » et désigne une chose, donc « en » (toute la classe en parle). « Y » remplace un complément introduit par « à », « le » un COD sans préposition, et « lui » s'emploie pour une personne.",
       "difficulty": 2
     },
     {
-      "prompt": "Choisis la bonne graphie : « Le maître ___ interrogé sur sa leçon. »",
+      "prompt": "Dans quelle phrase le verbe est-il un verbe d'état ?",
       "options": [
-        { "id": "a", "text": "là" },
-        { "id": "b", "text": "la" },
-        { "id": "c", "text": "l'a" },
-        { "id": "d", "text": "l'as" }
+        {
+          "id": "a",
+          "text": "Le renard est sorti du bois.",
+          "misconceptionTag": "fr.attribut.verbe-etat-hors-sens"
+        },
+        {
+          "id": "b",
+          "text": "Le renard saute sur la poule."
+        },
+        {
+          "id": "c",
+          "text": "Le renard semble bien affamé."
+        },
+        {
+          "id": "d",
+          "text": "Le renard court vers la ferme."
+        }
       ],
       "correctOption": "c",
-      "explanation": "On peut dire « le maître l'avait interrogé » : c'est donc le pronom « l' » + l'auxiliaire avoir « a », suivi du participe passé « interrogé ». On écrit « l'a ».",
+      "explanation": "« Semble », suivi de « bien affamé », ne dit pas ce que fait le renard mais comment il est : c'est un verbe d'état. Dans « est sorti », « est » n'est que l'auxiliaire du passé composé de « sortir », une action, comme « saute » et « court ».",
       "difficulty": 1
     },
     {
-      "prompt": "Quel mot est un SYNONYME de « content » ?",
+      "prompt": "Le soir, Rayen écrit dans son journal : « Aujourd'hui, mon frère … prêté son masque de plongée. » Que faut-il écrire ?",
       "options": [
-        { "id": "a", "text": "heureux" },
-        { "id": "b", "text": "triste" },
-        { "id": "c", "text": "fatigué" },
-        { "id": "d", "text": "méchant" }
+        {
+          "id": "a",
+          "text": "m'a"
+        },
+        {
+          "id": "b",
+          "text": "ma",
+          "misconceptionTag": "fr.homophone.ma-m-a-confondus"
+        },
+        {
+          "id": "c",
+          "text": "m'as"
+        }
       ],
       "correctOption": "a",
-      "explanation": "Un synonyme est un mot de sens proche : « heureux » a le même sens que « content ». « triste » en est le contraire.",
+      "explanation": "« Prêté » est un participe passé : il faut le pronom « me » et l'auxiliaire « avoir », m'a (au pluriel : mes frères m'ont prêté). « Ma » se place devant un nom, et « m'as » ne va qu'avec le sujet « tu ».",
       "difficulty": 2
     }
   ]

@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**112 subjects · 1141 chapters · 5904 exercises · 6 themes · 0 stub(s)**
+**112 subjects · 1144 chapters · 6030 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -48,7 +48,7 @@
 | `french-bac` | Français | — | fr | 7 | 21 | 7 |
 | `english-2eme-sec` | English | — | en | 11 | 22 | 11 |
 | `english-3eme-sec` | English | — | en | 9 | 27 | 9 |
-| `english-bac` | English | — | en | 27 | 93 | 27 |
+| `english-bac` | English | — | en | 30 | 105 | 30 |
 | `philosophie-bac` | الفلسفة | — | ar | 3 | 8 | 3 |
 | `arabic-1ere` | اللغة العربية | 1ere-base | ar | 8 | 40 | 8 |
 | `math-1ere` | الرياضيات | 1ere-base | ar | 9 | 43 | 9 |
@@ -107,7 +107,7 @@
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
 | `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 40 | 10 |
-| `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 116 | 29 |
+| `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 52 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 52 | 13 |
 | `informatique-bac-info` | Informatique | bac-info | fr | 10 | 40 | 10 |

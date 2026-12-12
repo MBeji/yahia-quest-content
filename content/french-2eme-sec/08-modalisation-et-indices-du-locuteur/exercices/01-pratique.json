@@ -34,9 +34,21 @@
       "prompt": "Laquelle de ces indications situe un fait par rapport à un autre fait, et non par rapport au moment où l'on parle ?",
       "options": [
         { "id": "a", "text": "ce jour-là" },
-        { "id": "b", "text": "après-demain" },
-        { "id": "c", "text": "avant-hier" },
-        { "id": "d", "text": "dans une heure" }
+        {
+          "id": "b",
+          "text": "après-demain",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        },
+        {
+          "id": "c",
+          "text": "avant-hier",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        },
+        {
+          "id": "d",
+          "text": "dans une heure",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        }
       ],
       "correctOption": "a",
       "explanation": "« Ce jour-là » désigne le jour d'un autre fait dont on parle : il ne dépend pas du moment de l'énonciation, et l'on dirait « aujourd'hui » s'il s'agissait du jour où l'on parle. « Après-demain » et « dans une heure » situent un fait après le moment où l'on parle, « avant-hier » avant lui : tous trois rattachent l'énoncé à la situation d'énonciation.",
@@ -45,7 +57,11 @@
     {
       "prompt": "« Tu dois t'excuser : tu l'as blessé. » Quelle valeur modale prend ici « devoir » ?",
       "options": [
-        { "id": "a", "text": "la probabilité, déduite d'un indice" },
+        {
+          "id": "a",
+          "text": "la probabilité, déduite d'un indice",
+          "misconceptionTag": "fr.enonciation.devoir-valeur-confondue"
+        },
         { "id": "b", "text": "l'obligation, imposée au destinataire" },
         { "id": "c", "text": "le regret, éprouvé par le locuteur" },
         { "id": "d", "text": "l'étonnement, devant un fait inattendu" }
@@ -58,12 +74,20 @@
       "prompt": "Pour réécrire objectivement « Hélas ! ma pauvre grand-mère a perdu ses lunettes au marché. », on passe à la troisième personne. Quels mots faut-il en outre supprimer ?",
       "options": [
         { "id": "a", "text": "« hélas » et « pauvre », signes de la pitié du locuteur" },
-        { "id": "b", "text": "« pauvre » et « au marché », deux précisions inutiles" },
-        { "id": "c", "text": "« hélas » et « perdu », deux mots qui disent le malheur" },
+        {
+          "id": "b",
+          "text": "« pauvre » et « au marché », deux précisions inutiles",
+          "misconceptionTag": "fr.enonciation.reecriture-objective-mal-faite"
+        },
+        {
+          "id": "c",
+          "text": "« hélas » et « perdu », deux mots qui disent le malheur",
+          "misconceptionTag": "fr.enonciation.mot-descriptif-pris-pour-modalisateur"
+        },
         {
           "id": "d",
           "text": "aucun : le passage à la troisième personne suffit à l'objectiver",
-          "misconceptionTag": "fr.lecture.consigne-incomplete"
+          "misconceptionTag": "fr.enonciation.reecriture-objective-mal-faite"
         }
       ],
       "correctOption": "a",

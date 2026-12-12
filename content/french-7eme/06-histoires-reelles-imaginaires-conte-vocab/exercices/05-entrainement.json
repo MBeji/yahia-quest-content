@@ -1,153 +1,186 @@
 {
-  "title": "📝 Entraînement ⭐⭐⭐ : la grande révision du module",
+  "title": "📝 Entraînement ⭐⭐⭐ : La grande révision de l'atelier",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 5,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "200, 208-209, 218, 220",
+    "items": [
+      "Je m'exerce ex. 4 p. 200",
+      "Encadré « y et en » p. 220",
+      "J'observe et je comprends 1 p. 208",
+      "Encadré de règle p. 209",
+      "Tableau des pronoms p. 220",
+      "Je m'exerce ex. 3 p. 218"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Parmi ces débuts, lequel annonce un récit RÉEL ?",
+      "prompt": "« Un jeune dromadaire s'est perdu dans le désert. Les nomades cherchent longtemps la bête. » Comment le dromadaire est-il repris dans la seconde phrase ?",
       "options": [
         {
           "id": "a",
-          "text": "Il était une fois un royaume caché sous la mer."
+          "text": "par le pronom « la », placé devant « bête »"
         },
         {
           "id": "b",
-          "text": "Un dragon crachant des flammes gardait la montagne."
+          "text": "par le nom « les nomades »",
+          "misconceptionTag": "fr.lecture.personnage-confondu"
         },
         {
           "id": "c",
-          "text": "Le 3 mars, notre classe a visité le musée national."
+          "text": "par le nom « la bête », de sens plus large"
         },
         {
           "id": "d",
-          "text": "La fée agita sa baguette étoilée sur le berceau."
+          "text": "par le déterminant « la », devant « bête »"
         }
       ],
       "correctOption": "c",
-      "explanation": "Une date précise et un fait vécu et vérifiable (une visite scolaire) signalent un récit réel. Les autres débuts contiennent du surnaturel : ils ouvrent un récit imaginaire.",
+      "explanation": "« La bête » désigne le dromadaire perdu : c'est un nom de sens plus large (tout dromadaire est une bête), un mot de sens plus général. Devant « bête », « la » n'est pas un pronom, qui remplacerait le nom (« il »), et ce n'est pas lui qui reprend l'animal : il accompagne le nom, et c'est le nom « bête » qui fait la reprise. « Les nomades » sont ceux qui cherchent.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans « Le roi leur pardonne », le mot « leur » est :",
+      "prompt": "« Le festival de Douz ? Nous … allons en car et nous … garderons un beau souvenir. » Quels pronoms complètent la phrase ?",
       "options": [
         {
           "id": "a",
-          "text": "un pronom personnel COD"
+          "text": "en – y",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
         },
         {
           "id": "b",
-          "text": "un pronom personnel COI"
+          "text": "y – en"
         },
         {
           "id": "c",
-          "text": "un déterminant possessif"
+          "text": "y – y",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
         },
         {
           "id": "d",
-          "text": "un pronom personnel sujet"
+          "text": "en – en",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
         }
       ],
       "correctOption": "b",
-      "explanation": "« leur » remplace « à eux » (pardonne à qui ?) : c'est un pronom personnel COI. Ne le confonds pas avec le déterminant possessif « leur(s) », qui se place devant un nom (« leurs épées »).",
+      "explanation": "On va à Douz : le lieu est introduit par « à », il se reprend par « y » (nous y allons). On garde un souvenir de quelque chose : le complément est introduit par « de », il se reprend par « en » (nous en garderons un beau souvenir). Les deux pronoms se placent devant le verbe ; c'est la préposition qui choisit, pas l'ordre des mots.",
       "difficulty": 2
     },
     {
-      "prompt": "Complète : « Les histoires que grand-mère nous a ___ étaient passionnantes. » (raconter)",
+      "prompt": "Dans son journal, Ines écrit : « Ce matin, nous avons vu des flamants roses au lac de Tunis. Chaque hiver, ils … (revenir) sur ce lac. » Que faut-il écrire ?",
       "options": [
         {
           "id": "a",
-          "text": "raconté"
+          "text": "reviennent"
         },
         {
           "id": "b",
-          "text": "racontés"
+          "text": "sont revenus",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
         },
         {
           "id": "c",
-          "text": "racontée"
+          "text": "revient"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "« Chaque hiver » signale une habitude, encore vraie : dans un journal, elle se dit au présent, et le sujet « ils » demande « reviennent ». « Sont revenus » ferait croire que les flamants ne reviennent plus ; « revient » ne s'accorde pas avec « ils ».",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "« Le jardin ? C'est mon frère qui s'… occupe depuis le printemps. » Complète avec le petit mot qui reprend le jardin.",
+      "answerKey": {
+        "text": "en"
+      },
+      "expectedMistakes": [
+        {
+          "text": "y",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        },
+        {
+          "text": "le",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        }
+      ],
+      "explanation": "On s'occupe de quelque chose (s'occuper du jardin, « du » valant « de + le ») : le complément est introduit par la préposition « de » et le jardin est une chose. Il se remplace donc par le petit pronom des compléments introduits par « de », placé devant le verbe. Le pronom des compléments introduits par « à » ne convient pas, et « le » remplacerait un COD sans préposition.",
+      "difficulty": 3,
+      "acceptedAnswers": ["s'en"]
+    },
+    {
+      "prompt": "« Mon chat ? … voisine … trouvé dans … cage d'escalier. » Que faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma – la – la"
+        },
+        {
+          "id": "b",
+          "text": "M'a – l'a – la"
+        },
+        {
+          "id": "c",
+          "text": "Ma – l'a – l'a"
         },
         {
           "id": "d",
-          "text": "racontées"
+          "text": "Ma – l'a – la"
         }
       ],
       "correctOption": "d",
-      "explanation": "Avec « avoir », le PP s'accorde avec le COD placé avant. Le COD est « que » = les histoires (féminin pluriel), placé avant le verbe → « racontées ». (« nous » est ici COI, il ne commande pas l'accord.)",
+      "explanation": "« … voisine » : un nom suit, c'est le possessif « Ma ». « … trouvé » : participe passé, il faut le pronom « l' » (le chat) et l'auxiliaire « a » ; au pluriel, on dirait « mes voisines l'ont trouvé ». « … cage » : un nom suit, c'est le déterminant « la ».",
       "difficulty": 3
     },
     {
-      "prompt": "Complète : « Cette énigme, c'est toi qui ___ résolue ! »",
+      "type": "matching",
+      "prompt": "Relie chaque pronom à sa fonction.",
       "options": [
         {
-          "id": "a",
-          "text": "l'as"
+          "id": "l1",
+          "text": "« le » dans « Sami le cherche partout »"
         },
         {
-          "id": "b",
-          "text": "l'a"
+          "id": "l2",
+          "text": "« lui » dans « Sami lui répond »"
         },
         {
-          "id": "c",
-          "text": "la"
+          "id": "l3",
+          "text": "« moi » dans « Sami part avec moi »"
         },
         {
-          "id": "d",
-          "text": "là"
+          "id": "l4",
+          "text": "« se » dans « Sami se lave les mains »"
+        },
+        {
+          "id": "r1",
+          "text": "pronom COI"
+        },
+        {
+          "id": "r2",
+          "text": "pronom réfléchi"
+        },
+        {
+          "id": "r3",
+          "text": "pronom COD"
+        },
+        {
+          "id": "r4",
+          "text": "pronom tonique"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Le sujet est « toi » (2ᵉ personne) : l'auxiliaire avoir se conjugue « as ». On écrit donc « l'as » (« l' » + « as » + participe passé « résolue »). Avec « il/elle », on écrirait « l'a ».",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Quel mot n'est pas de la même famille que « terre » ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "terrestre"
-        },
-        {
-          "id": "b",
-          "text": "atterrir"
-        },
-        {
-          "id": "c",
-          "text": "terrible"
-        },
-        {
-          "id": "d",
-          "text": "souterrain"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "« terrestre », « atterrir » et « souterrain » partagent le radical et le sens de « terre ». « terrible » vient de « terreur » : la ressemblance de forme ne suffit pas, il faut un sens commun.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Quel verbe est le SYNONYME le plus proche de « contempler » dans « Le prince contemple le paysage » ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "admirer"
-        },
-        {
-          "id": "b",
-          "text": "surveiller"
-        },
-        {
-          "id": "c",
-          "text": "apercevoir"
-        },
-        {
-          "id": "d",
-          "text": "chercher"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "« contempler », c'est regarder longuement avec admiration : « admirer » en est le synonyme le plus proche. « surveiller », « apercevoir » et « chercher » expriment d'autres façons de regarder.",
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r1"],
+          ["l3", "r4"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "On cherche quelqu'un, sans préposition : « le » est COD. On répond à quelqu'un : « lui » est COI. « Moi » suit la préposition « avec » : c'est un pronom tonique. « Se » reprend le sujet Sami dans le verbe pronominal « se laver » : c'est un pronom réfléchi.",
       "difficulty": 3
     }
   ]
