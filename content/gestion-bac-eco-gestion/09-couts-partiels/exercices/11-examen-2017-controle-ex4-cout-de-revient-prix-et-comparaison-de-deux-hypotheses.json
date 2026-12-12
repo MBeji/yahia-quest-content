@@ -35,7 +35,7 @@
       "options": [
         {
           "id": "a",
-          "text": "24,000 D"
+          "text": "26,200 D"
         },
         {
           "id": "b",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Coût de production : 14,375 + 2,5 + 0,225 + 2,7 + 1,2 + 3 = 24 D. Coût de revient = coût de production + distribution = 24 + 1 = 25 D ✓. Le coût de production seul (24 D) oublie la distribution ; la retrancher donne 23 D ; la compter deux fois donne 26 D.",
+      "explanation": "Coût de production : 14,375 + 2,5 + 0,225 + 2,7 + 1,2 + 3 = 24 D. Coût de revient = coût de production + distribution = 24 + 1 = 25 D ✓. Compter deux fois les charges indirectes de l'atelier coupe (1,200 D) donne 26,200 D ; retrancher la distribution donne 23 D ; la compter deux fois donne 26 D.",
       "difficulty": 2
     },
     {
-      "prompt": "Le coût de revient d'un pantalon est de 25 D. Le gérant souhaite une marge bénéficiaire égale à 30 % du coût de revient. Quel est le prix de vente hors taxes d'un pantalon ?",
+      "prompt": "La société STYLE CONFECTION fabrique des pantalons pour hommes. Pour un pantalon : tissu 1,25 m à 11,500 D le mètre ; fournitures 2,500 D ; main-d'œuvre directe de 3 minutes à l'atelier coupe (4,500 D l'heure) et de 45 minutes à l'atelier piquage et finition (3,600 D l'heure) ; charges indirectes de production de 3 minutes à l'atelier coupe (24 D l'heure) et de 30 minutes à l'atelier piquage et finition (6 D l'heure) ; charges de distribution de 1 D. Le gérant souhaite une marge bénéficiaire égale à 30 % du coût de revient. Quel est le prix de vente hors taxes d'un pantalon ?",
       "options": [
         {
           "id": "a",
@@ -75,8 +75,8 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Prix de vente = coût de revient × (1 + 0,30) = 25 × 1,30 = 32,5 D ✓. Diviser par 0,70 donne 35,714 D : la marge serait alors 30 % du prix de vente ; appliquer le taux au seul coût de production (24 × 1,3 = 31,2 D) oublie la distribution dans la base ; l'appliquer au coût de production puis ajouter la distribution donne 32,2 D.",
-      "difficulty": 2
+      "explanation": "Coût de revient = 24 + 1 = 25 D. Prix de vente = coût de revient × (1 + 0,30) = 25 × 1,30 = 32,5 D ✓. Diviser par 0,70 donne 35,714 D : la marge serait alors 30 % du prix de vente ; appliquer le taux au seul coût de production (24 × 1,3 = 31,2 D) oublie la distribution dans la base ; l'appliquer au coût de production puis ajouter la distribution donne 32,2 D.",
+      "difficulty": 3
     },
     {
       "prompt": "STYLE CONFECTION envisage deux hypothèses pour ses pantalons. Hypothèse n° 1 : prix de vente 32,500 D, 12 000 pantalons vendus. Hypothèse n° 2 : prix de vente 34 D, 11 000 pantalons vendus. Le coût variable d'un pantalon est de 22 D et les charges fixes de la période de 36 000 D. Quel est le résultat de l'hypothèse n° 1 ?",
@@ -148,6 +148,30 @@
       ],
       "correctOption": "b",
       "explanation": "Marge sur coût variable unitaire : 34 − 22 = 12 D, soit un taux de 12 ÷ 34. Seuil en valeur = 36 000 ÷ (12 ÷ 34) = 102 000 D ✓ (3 000 pantalons × 34 D). Diviser par le taux de coût variable (22 ÷ 34) donne 55 636 D ; diviser par le taux de résultat (96 000 ÷ 374 000) donne 140 250 D ; 3 000 est la quantité du seuil, non sa valeur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "STYLE CONFECTION envisage deux hypothèses pour ses pantalons. Hypothèse n° 1 : prix de vente 32,500 D, 12 000 pantalons vendus. Hypothèse n° 2 : prix de vente 34 D, 11 000 pantalons vendus. Le coût variable d'un pantalon est de 22 D et les charges fixes de la période de 36 000 D. Quelle est la marge de sécurité en valeur de l'hypothèse n° 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "111 429 D"
+        },
+        {
+          "id": "b",
+          "text": "278 571 D"
+        },
+        {
+          "id": "c",
+          "text": "354 000 D"
+        },
+        {
+          "id": "d",
+          "text": "336 818 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chiffre d'affaires : 12 000 × 32,5 = 390 000 D. Seuil de rentabilité en valeur : 36 000 ÷ (10,5 ÷ 32,5) ≈ 111 429 D. Marge de sécurité = chiffre d'affaires − seuil = 390 000 − 111 429 ≈ 278 571 D ✓. Le seuil lui-même (111 429 D) n'est pas la marge de sécurité ; 354 000 D retranche les charges fixes du chiffre d'affaires au lieu du seuil ; un seuil calculé avec le taux de coût variable (22 ÷ 32,5) donne 53 182 D et une marge de 336 818 D.",
       "difficulty": 3
     },
     {

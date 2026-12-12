@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La société « ESPOIR » fabrique deux chauffages électriques, CE800 et CE1000, dans deux ateliers (fabrication : capacité mensuelle 3 250 h ; assemblage : 2 500 h). Avant investissement, le CE800 demande 1 h 15 min en fabrication et 45 min en assemblage ; le CE1000 demande 45 min en fabrication et 1 h en assemblage. L'investissement fait gagner 15 minutes par atelier et par produit. Après investissement, les temps sont : CE800, 1 h en fabrication et 0,5 h en assemblage ; CE1000, 0,5 h en fabrication et 0,75 h en assemblage. Quelles quantités mensuelles assurent le plein emploi des deux ateliers ?",
+      "prompt": "La société « ESPOIR » fabrique deux chauffages électriques, CE800 et CE1000, dans deux ateliers (fabrication : capacité mensuelle 3 250 h ; assemblage : 2 500 h). Avant investissement, le CE800 demande 1 h 15 min en fabrication et 45 min en assemblage ; le CE1000 demande 45 min en fabrication et 1 h en assemblage. L'investissement fait gagner 15 minutes par atelier et par produit. Quelles quantités mensuelles assurent le plein emploi des deux ateliers ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Plein emploi : A + 0,5 B = 3 250 et 0,5 A + 0,75 B = 2 500. De la première, A = 3 250 − 0,5 B ; dans la seconde : 1 625 − 0,25 B + 0,75 B = 2 500, donc B = 1 750 et A = 2 375 ✓. Contrôle : 2 375 + 875 = 3 250 h et 1 187,5 + 1 312,5 = 2 500 h. (2 000 ; 1 000) est le plein emploi d'avant l'investissement ; les valeurs interverties ne vérifient rien ; (2 500 ; 1 500) sature la fabrication mais pas l'assemblage.",
+      "explanation": "Après un gain de 15 min par atelier et par produit : CE800, 1 h en fabrication et 0,5 h en assemblage ; CE1000, 0,5 h en fabrication et 0,75 h en assemblage. Plein emploi : A + 0,5 B = 3 250 et 0,5 A + 0,75 B = 2 500. De la première, A = 3 250 − 0,5 B ; dans la seconde : 1 625 − 0,25 B + 0,75 B = 2 500, donc B = 1 750 et A = 2 375 ✓. Contrôle : 2 375 + 875 = 3 250 h et 1 187,5 + 1 312,5 = 2 500 h. (2 000 ; 1 000) est le plein emploi d'avant l'investissement ; les valeurs interverties ne vérifient rien ; (2 500 ; 1 500) sature la fabrication mais pas l'assemblage.",
       "difficulty": 3
     },
     {
@@ -124,6 +124,30 @@
       ],
       "correctOption": "a",
       "explanation": "Marges unitaires : CE800, 40 × 0,30 = 12 D ; CE1000, 48 × 0,30 = 14,40 D. Quantités annuelles supplémentaires : 375 × 12 = 4 500 CE800 et 750 × 12 = 9 000 CE1000. Marge : 4 500 × 12 + 9 000 × 14,40 = 54 000 + 129 600 = 183 600 D ✓ : l'objectif d'une marge supérieure à 160 000 D est atteint. 15 300 D est la marge d'un mois ; passer par les prix TTC donne 218 484 D ; appliquer la marge de 12 D aux deux modèles donne 162 000 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après investissement, la société « ESPOIR » fabrique chaque mois 375 CE800 et 750 CE1000 de plus, toute l'année. Le CE800 se vend 40 D hors TVA et le CE1000 48 D hors TVA ; la marge bénéficiaire est de 30 % du prix de vente hors TVA. La direction veut que ces quantités supplémentaires rapportent plus de 160 000 D de marge bénéficiaire par an. L'investissement est-il justifié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : la marge d'un seul mois reste très inférieure à l'objectif de 160 000 D, l'investissement n'est donc pas justifié."
+        },
+        {
+          "id": "b",
+          "text": "Oui : la marge bénéficiaire annuelle des quantités supplémentaires dépasse l'objectif de 160 000 D, donc l'investissement est justifié."
+        },
+        {
+          "id": "c",
+          "text": "Non : l'objectif de 160 000 D n'est atteint qu'en comptant les prix TTC ; hors taxes, la marge est insuffisante."
+        },
+        {
+          "id": "d",
+          "text": "Oui : toute production supplémentaire justifie l'investissement, quel que soit le montant de la marge obtenue par rapport à l'objectif."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Marge annuelle des quantités supplémentaires : 4 500 × 12 + 9 000 × 14,40 = 183 600 D, supérieure à 160 000 D : l'investissement atteint l'objectif ✓. La marge d'un seul mois (15 300 D) ne se compare pas à un objectif annuel ; les prix TTC gonflent la marge sans la rendre réelle (218 484 D), et hors taxes l'objectif est tout de même atteint ; une production supplémentaire ne se juge pas sans en comparer la marge à l'objectif fixé.",
       "difficulty": 3
     }
   ]
