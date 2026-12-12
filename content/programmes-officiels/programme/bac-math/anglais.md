@@ -5609,6 +5609,8 @@ keypals, portfolio, editing.
 16. **p.172 (Lesson 7, encadré DID YOU KNOW …?)** — « Sir Thomas Browny » [sic] (probablement
     *Sir Thomas Browne*) ; « the Celsius scale was **divided** by … Anders Celsius » [sic]
     (probablement *devised*) ; l'item 4 commence par une minuscule. Recopiés tels qu'imprimés.
+    L'item 2 date de **1841** le premier moteur électrique de Faraday ; on le date d'habitude de
+    **1821**. Recopié tel qu'imprimé ; le ch.28 ne reprend ni ne teste cette date.
 17. **p.174 (Lesson 8, titre imprimé)** — « 'THE DAFFODILS by WILLIAM **WORSDWORTH** » [sic] pour
     *Wordsworth* (la signature sous le poème, p.175, écrit correctement « William Wordsworth »).
 18. **p.177 / guide p.34 (Lesson 8, activité 12.a)** — le manuel demande quel ordre des mots
