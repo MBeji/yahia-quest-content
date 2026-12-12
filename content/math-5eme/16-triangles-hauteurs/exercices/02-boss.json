@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ زعيم الفصل ⭐⭐⭐: معركة المثلّثات",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "أيّ ثلاثيّات الأطوال هذه (بالصم) يمكن أن نرسم بها مثلّثًا؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 و4 و3"
+        },
+        {
+          "id": "b",
+          "text": "8 و4 و3"
+        },
+        {
+          "id": "c",
+          "text": "11 و6 و6"
+        },
+        {
+          "id": "d",
+          "text": "10 و5 و5"
+        },
+        {
+          "id": "e",
+          "text": "7 و7 و7"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "نقارن أطول ضلع بمجموع الضلعين الآخرين: 5 أصغر من 4 + 3 = 7 ✓، و11 أصغر من 6 + 6 = 12 ✓، و7 أصغر من 7 + 7 = 14 ✓. أمّا 8 فأكبر من 4 + 3 = 7، و10 يساوي 5 + 5 فيلتقي القوسان على القطعة نفسها ولا نحصل على مثلّث.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "مثلّث قائم الزاوية، قسنا إحدى زاويتيه الأخريين فوجدنا 35°. ما قيس الزاوية الثالثة الذي نتوقّع أن نجده بالقيس؟",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "نلاحظ بالقيس أنّ مجموع أقيسة زوايا المثلّث 180°، والزاوية القائمة 90°، فالزاويتان الأخريان معًا 180 − 90 = 90°، والثالثة 90 − 35 = 55°. نتحقّق: 90 + 35 + 55 = 180 ✓. الخطأ الشائع أن نطرح من 360 فنجد 235°، وهو أكبر من قيس الزاوية المستقيمة.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "في الشكل، الزاوية عند ب منفرجة، وم منتصف [ب ج]. أيّ قطعة هي الارتفاع الصادر من أ؟ <svg viewBox=\"0 0 340 225\"><path d=\"M60 55 L140 190 L310 190 Z\" fill=\"#0f6e56\" opacity=\"0.08\"/><path d=\"M60 55 L140 190 L310 190 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M60 190 L140 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M60 55 L60 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M60 55 L225 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M60 179 L71 179 L71 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M182.5 184 L182.5 196\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M267.5 184 L267.5 196\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"55\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"140\" cy=\"190\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"310\" cy=\"190\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"60\" cy=\"190\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"225\" cy=\"190\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"60\" y=\"43\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"142\" y=\"212\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"310\" y=\"212\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"60\" y=\"212\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ن</text><text x=\"225\" y=\"212\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "[أ ب]",
+          "misconceptionTag": "math.geo.intersection-prise-pour-perpendicularite"
+        },
+        {
+          "id": "b",
+          "text": "[أ م]",
+          "misconceptionTag": "math.geo.intersection-prise-pour-perpendicularite"
+        },
+        {
+          "id": "c",
+          "text": "[أ ن]"
+        },
+        {
+          "id": "d",
+          "text": "[أ ج]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "الارتفاع الصادر من أ عموديّ على المستقيم الحامل لـ[ب ج]. الزاوية عند ب منفرجة فيقع خارج المثلّث: مددنا [ج ب] بخطّ متقطّع، و[أ ن] تعامد هذا الامتداد كما يدلّ المربّع عند ن. الخطأ الشائع أن نختار [أ ب] لأنّها داخل المثلّث وتصل أ بالضلع، لكنّها لا تعامده، ولا [أ م] التي تصل أ بمنتصف الضلع.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "المثلّث ك ل م قائم الزاوية في ل. ما الارتفاع الصادر من م؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "الضلع [م ل]"
+        },
+        {
+          "id": "b",
+          "text": "الضلع [م ك]",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "c",
+          "text": "الضلع [ل ك]"
+        },
+        {
+          "id": "d",
+          "text": "قطعة من م تقطع [ك ل] في منتصفه"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "الارتفاع الصادر من م يعامد الضلع المقابل [ل ك]. الزاوية القائمة في ل، فالضلع [م ل] عموديّ على [ل ك]: هو نفسه الارتفاع الصادر من م. الخطأ الشائع أن نختار [م ك] كأنّ الزاوية القائمة في ك، و[ل ك] يمرّ بالرأس ل لا بالرأس م، والقطعة إلى المنتصف لا تعامد [ك ل].",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "المثلّث ص س ع متقايس الضلعين ورأسه الرئيسيّ ص، و[ص و] الارتفاع الصادر من ص. إذا كان س و = 4 صم، فما طول القاعدة [س ع] بالصم؟",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "الارتفاع الصادر من الرأس الرئيسيّ يقع في منتصف القاعدة الرئيسيّة، فـ و ع = س و = 4 صم، وطول [س ع] = 4 × 2 = 8 صم. الخطأ الشائع أن نجيب 4 صم، وهو نصف القاعدة فقط.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "رتّب مراحل رسم المثلّث أ ب ج حيث ب ج = 7 صم وأ ب = 6 صم وأ ج = 3 صم.",
+      "options": [
+        {
+          "id": "a",
+          "text": "نتأكّد أنّ 7 أصغر من 6 + 3 = 9"
+        },
+        {
+          "id": "b",
+          "text": "نرسم بالمسطرة [ب ج] طولها 7 صم"
+        },
+        {
+          "id": "c",
+          "text": "نرسم قوسًا مركزه ب فتحته 6 صم، وقوسًا مركزه ج فتحته 3 صم"
+        },
+        {
+          "id": "d",
+          "text": "نسمّي أ نقطة تقاطع القوسين ونصلها بـ ب وبـ ج"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "نبدأ بالمقارنة لأنّها تخبرنا هل يمكن رسم المثلّث أصلًا: 7 أصغر من 9 فالقوسان سيلتقيان. ثمّ نرسم الضلع الأطول [ب ج]، ثمّ القوسين، فتحة كلّ منهما طول الضلع الذي يبدأ من مركزه، وفي الأخير نعيّن أ عند تقاطعهما ونرسم الضلعين.",
+      "difficulty": 3
+    }
+  ]
+}
