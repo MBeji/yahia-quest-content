@@ -1,0 +1,144 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Exercice 1 ⭐⭐⭐ : conductance, courbe d'étalonnage et transfert direct d'électrons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On dispose d'une solution S₀ de sulfate de zinc de concentration C₀ inconnue. On en prélève V₀ = 10 mL, que l'on dilue à l'eau distillée pour obtenir une solution S₁ de concentration C₁ et de volume V₁ = 200 mL. Un GBF impose une tension alternative sinusoïdale à une cellule conductimétrique plongée dans S₁ ; le voltmètre et l'ampèremètre indiquent les valeurs efficaces U = 2 V et I = 12 mA. Quelle est la conductance G de la solution S₁, en mS ?",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.05,
+        "unit": "mS"
+      },
+      "explanation": "G = I / U = 12·10⁻³ / 2 = 6·10⁻³ S, soit 6 mS ✓ (avec I en mA et U en V, I / U donne directement des mS). Le piège courant : calculer U / I, qui est la résistance de la portion de solution, environ 167 Ω, et non sa conductance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dispose d'une solution S₀ de sulfate de zinc de concentration C₀ inconnue. On en prélève V₀ = 10 mL, que l'on dilue à l'eau distillée pour obtenir une solution S₁ de concentration C₁ et de volume V₁ = 200 mL. Quelle relation donne C₀ à partir de C₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₀ = C₁",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "b",
+          "text": "C₀ = C₁ · V₀ / V₁",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "c",
+          "text": "C₀ = C₁ · V₁ / V₀"
+        },
+        {
+          "id": "d",
+          "text": "C₀ = C₁ · (V₁ − V₀) / V₀",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dilution conserve la quantité d'ions zinc prélevée : C₀ · V₀ = C₁ · V₁, d'où C₀ = C₁ · V₁ / V₀ ✓, avec un facteur de dilution V₁ / V₀ = 200 / 10 = 20. Le piège courant : donner la concentration de la solution diluée comme celle de S₀, ou diviser par le facteur de dilution ; S₀ est forcément plus concentrée que S₁. Le volume final de la fiole est V₁, et non le volume d'eau ajoutée V₁ − V₀.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un bécher, on mélange 100 mL d'une solution de sulfate de zinc et 100 mL d'une solution de sulfate de cuivre, puis on y plonge une lame de zinc et une lame de cuivre. Il se produit la transformation Zn + Cu²⁺ → Zn²⁺ + Cu. Où ce transfert d'électrons s'effectue-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la surface de la lame de cuivre, où les ions Zn²⁺ cèdent leurs électrons"
+        },
+        {
+          "id": "b",
+          "text": "À la surface de la lame de zinc, au contact des ions Cu²⁺ de la solution"
+        },
+        {
+          "id": "c",
+          "text": "Dans un fil reliant les deux lames, parcouru par les électrons du zinc"
+        },
+        {
+          "id": "d",
+          "text": "Dans toute la solution, où les électrons passent d'un ion à un autre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le zinc cède des électrons, Zn → Zn²⁺ + 2 e⁻, et les ions Cu²⁺ les captent, Cu²⁺ + 2 e⁻ → Cu. La lame de zinc baigne dans un mélange qui contient des ions Cu²⁺ : le transfert est direct et a lieu à la surface de la lame de zinc, au contact de ces ions ✓, qui s'y couvre de cuivre. Le piège courant : imaginer un passage par un fil, comme dans une pile ; ici aucun fil ne relie les lames. Les électrons ne circulent jamais librement dans une solution.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut exploiter le transfert d'électrons Zn + Cu²⁺ → Zn²⁺ + Cu pour alimenter un circuit extérieur : on construit une pile avec une lame de zinc, une lame de cuivre, une solution de sulfate de zinc, une solution de sulfate de cuivre et un pont salin. Quelle description du schéma annoté convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zinc dans le sulfate de cuivre, cuivre dans le sulfate de zinc ; électrons du cuivre vers le zinc dans le fil"
+        },
+        {
+          "id": "b",
+          "text": "Zinc dans le sulfate de zinc, cuivre dans le sulfate de cuivre ; électrons du cuivre vers le zinc dans le fil"
+        },
+        {
+          "id": "c",
+          "text": "Zinc dans le sulfate de cuivre, cuivre dans le sulfate de zinc ; électrons du zinc vers le cuivre dans le fil"
+        },
+        {
+          "id": "d",
+          "text": "Zinc dans le sulfate de zinc, cuivre dans le sulfate de cuivre ; électrons du zinc vers le cuivre dans le fil"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour que les électrons passent par le circuit extérieur, le zinc ne doit plus toucher les ions Cu²⁺ : chaque métal plonge dans la solution de ses propres ions, les deux solutions étant reliées par le pont salin. Le zinc s'oxyde et cède ses électrons, qui vont dans le fil du zinc vers le cuivre ✓. Le piège courant : laisser le zinc dans le sulfate de cuivre, ce qui garde le transfert direct et ne fait passer aucun courant dans le fil.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dispose d'une solution S₀ de sulfate de zinc de concentration C₀ inconnue. On en prélève V₀ = 10 mL, que l'on dilue à l'eau distillée pour obtenir une solution S₁ de concentration C₁ et de volume V₁ = 200 mL. Un GBF impose une tension alternative sinusoïdale à une cellule conductimétrique plongée dans S₁ ; le voltmètre et l'ampèremètre indiquent les valeurs efficaces U = 2 V et I = 12 mA. Les conductances de solutions de sulfate de zinc, mesurées dans les mêmes conditions, donnent la courbe d'étalonnage ci-dessous. Que vaut la concentration C₁ de S₁ ?<svg viewBox=\"0 0 340 250\"><title>Courbe d'étalonnage G = f(C) de solutions de sulfate de zinc</title><path d=\"M70 210 L70 25 M90 210 L90 25 M110 210 L110 25 M130 210 L130 25 M150 210 L150 25 M170 210 L170 25 M190 210 L190 25 M210 210 L210 25 M230 210 L230 25 M250 210 L250 25 M270 210 L270 25 M290 210 L290 25 M50 190 L295 190 M50 170 L295 170 M50 150 L295 150 M50 130 L295 130 M50 110 L295 110 M50 90 L295 90 M50 70 L295 70 M50 50 L295 50 M50 30 L295 30\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"0.7\"/><path d=\"M50 210 L305 210 M50 210 L50 18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M305 205 L315 210 L305 215 Z M45 20 L50 10 L55 20 Z\" fill=\"#0f172a\"/><g font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\"><text x=\"44\" y=\"214\" text-anchor=\"end\">0</text><text x=\"44\" y=\"174\" text-anchor=\"end\">2</text><text x=\"44\" y=\"134\" text-anchor=\"end\">4</text><text x=\"44\" y=\"94\" text-anchor=\"end\">6</text><text x=\"44\" y=\"54\" text-anchor=\"end\">8</text><text x=\"90\" y=\"226\" text-anchor=\"middle\">0,5</text><text x=\"130\" y=\"226\" text-anchor=\"middle\">1,0</text><text x=\"170\" y=\"226\" text-anchor=\"middle\">1,5</text><text x=\"210\" y=\"226\" text-anchor=\"middle\">2,0</text><text x=\"250\" y=\"226\" text-anchor=\"middle\">2,5</text></g><text x=\"318\" y=\"244\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C (10⁻³ mol·L⁻¹)</text><text x=\"58\" y=\"14\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">G (mS)</text><path d=\"M50 210 L90 180\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M90 180 L290 30\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "6,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,8·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On calcule d'abord G = I / U = 12·10⁻³ / 2 = 6·10⁻³ S = 6 mS. La droite passe par l'origine et par (1,0 ; 3), soit 3 mS pour 1,0·10⁻³ mol·L⁻¹ : G = 6 mS correspond à C₁ = 2,0·10⁻³ mol·L⁻¹ ✓, valeur comprise dans le tracé en trait plein. Le piège courant : lire la valeur de G comme une concentration (6,0·10⁻³), multiplier G par le coefficient directeur (1,8·10⁻²) ou diviser ce coefficient par G (5,0·10⁻⁴) au lieu de diviser G par lui.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un bécher, on mélange V_A = 100 mL d'une solution de sulfate de zinc de concentration 4·10⁻² mol·L⁻¹ et V_B = 100 mL d'une solution de sulfate de cuivre de même concentration, puis on y plonge une lame de zinc et une lame de cuivre. Il se produit la transformation Zn + Cu²⁺ → Zn²⁺ + Cu. Après une certaine durée, il s'est déposé une masse de cuivre de 127 mg. Quelle est alors la concentration des ions Zn²⁺ dans le mélange ? Donnée : M(Cu) = 63,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au départ, le mélange contient n₀(Zn²⁺) = 4·10⁻² × 0,100 = 4,0·10⁻³ mol. Le dépôt de cuivre correspond à n = 0,127 / 63,5 = 2,00·10⁻³ mol, et la réaction forme autant d'ions Zn²⁺ : n(Zn²⁺) = 6,0·10⁻³ mol. Le mélange a un volume de 0,200 L : [Zn²⁺] = 6,0·10⁻³ / 0,200 = 3,0·10⁻² mol·L⁻¹ ✓. Le piège courant : oublier que la solution de sulfate de zinc a été diluée de moitié en la mélangeant (4·10⁻² + n / 0,200 donne 5,0·10⁻²), diviser par 0,100 L au lieu du volume du mélange (6,0·10⁻²), ou donner la quantité de matière comme une concentration.",
+      "difficulty": 3
+    }
+  ]
+}

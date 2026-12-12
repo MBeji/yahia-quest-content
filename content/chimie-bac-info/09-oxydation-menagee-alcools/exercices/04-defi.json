@@ -1,0 +1,149 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme du flacon de vin",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Dans l'organisme, l'éthanol est oxydé selon CH₃–CH₂–OH + NAD⁺ → CH₃–CHO + NADH + H⁺, en présence d'alcool déshydrogénase. Quel rôle joue NAD⁺ dans cette réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est l'enzyme qui catalyse la réaction"
+        },
+        {
+          "id": "b",
+          "text": "Il est le réducteur : il est réduit en NADH",
+          "misconceptionTag": "phys.redox.reducteur-subit-reduction"
+        },
+        {
+          "id": "c",
+          "text": "Il est l'oxydant : il est oxydé en NADH",
+          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Il est l'oxydant : il est réduit en NADH"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'éthanol est oxydé en éthanal : il cède des électrons. NAD⁺ les capte et devient NADH, sa forme réduite : il est l'oxydant, et il est réduit ✓. Le piège courant : rapprocher « réduit » de « réducteur » ; le réducteur est celui qui cède les électrons, ici l'éthanol. Un oxydant n'est jamais oxydé : il subit la réduction. L'enzyme est l'alcool déshydrogénase ; NAD⁺ est la coenzyme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La combustion complète de 4,4 g d'un monoalcool aliphatique saturé produit 11,0 g de dioxyde de carbone (M(CO₂) = 44 g·mol⁻¹). Combien d'atomes de carbone compte une molécule de cet alcool ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "n(CO₂) = 11,0 / 44 = 0,25 mol. Une mole d'alcool CₙH₂ₙ₊₂O donne n moles de CO₂, donc n(alcool) = 0,25 / n ; c'est aussi 4,4 / (14n + 18). D'où 4,4n = 0,25 × (14n + 18) = 3,5n + 4,5, soit 0,9n = 4,5 et n = 5 ✓ : C₅H₁₂O, M = 88 g·mol⁻¹, 0,050 mol d'alcool. Contrôle : 0,050 × 5 = 0,25 mol de CO₂. Le piège courant : poser n(alcool) = n(CO₂), alors qu'une mole d'alcool donne n moles de CO₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour oxyder entièrement en acide éthanoïque l'éthanol contenu dans 10,0 mL d'une solution S, un vin dilué, il faut 2,0·10⁻³ mol d'ions Cr₂O₇²⁻ en milieu acide. Quelle est la concentration massique de l'éthanol dans S ? (M(C₂H₆O) = 46 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,1 g·L⁻¹",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "9,2 g·L⁻¹",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "13,8 g·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "27,6 g·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation associe 3 éthanol à 2 ions dichromate : n(éthanol) = 3/2 × 2,0·10⁻³ = 3,0·10⁻³ mol, dans 10,0 mL. C = 3,0·10⁻³ / 0,0100 = 0,30 mol·L⁻¹ et C_m = C × M = 0,30 × 46 = 13,8 g·L⁻¹ ✓. Le piège courant : inverser le rapport (2/3 × 2,0·10⁻³ mol) donne 6,1 g·L⁻¹. Un rapport 1 pour 1 donne 9,2 g·L⁻¹ ; le rapport 3 pour 1, qui vaut pour l'éthanal, donne 27,6 g·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alcool (A), C₅H₁₂O, a une chaîne ramifiée. Oxydé par un excès de dichromate de potassium acidifié, il donne un produit qui rougit le papier pH humide. Le carbone voisin de son carbone fonctionnel porte un seul atome d'hydrogène. Quel est ce produit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH(CH₃)–CH₂–COOH"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CH₂–CH(CH₃)–COOH"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–C(CH₃)₂–COOH"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH(CH₃)–COOH"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le produit est un acide carboxylique : (A) est primaire. Les alcools primaires C₅H₁₂O ramifiés sont le 2-méthylbutan-1-ol, dont le carbone voisin du carbone fonctionnel est un CH, le 3-méthylbutan-1-ol, dont le voisin est un CH₂, et le 2,2-diméthylpropan-1-ol, dont le voisin ne porte aucun H. (A) est donc le 2-méthylbutan-1-ol, HO–CH₂–CH(CH₃)–CH₂–CH₃, et l'acide de même chaîne est CH₃–CH₂–CH(CH₃)–COOH ✓. CH₃–CH(CH₃)–CH₂–COOH et CH₃–C(CH₃)₂–COOH viennent des deux autres alcools. CH₃–CH(CH₃)–COOH a bien un carbone voisin CH, mais ne compte que 4 carbones : il vient du 2-méthylpropan-1-ol, C₄H₁₀O, pas d'un alcool C₅H₁₂O.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 0,010 mol de butan-1-ol et 0,010 mol d'ions permanganate en milieu acide, puis on chauffe jusqu'à la fin de la réaction. Qu'observe-t-on, et quel produit organique obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le mélange se décolore ; un aldéhyde",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le violet persiste ; un aldéhyde",
+          "misconceptionTag": "phys.alc.defaut-exces-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Le mélange se décolore ; un acide carboxylique",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "d",
+          "text": "Le violet persiste ; un acide carboxylique"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Oxyder entièrement l'alcool en acide exige 4 MnO₄⁻ pour 5 alcools : 4/5 × 0,010 = 8,0·10⁻³ mol. On en a 0,010 mol : l'oxydant est en excès, il en reste 2,0·10⁻³ mol, la teinte violette persiste et tout l'alcool devient acide butanoïque ✓. Avec un rapport 1 pour 1, on croirait l'oxydant juste consommé et la solution décolorée. Inverser le rapport (5/4 × 0,010 = 1,25·10⁻² mol nécessaires) ferait croire l'oxydant en défaut, avec un aldéhyde. Associer l'aldéhyde à un oxydant en excès, c'est inverser les deux cas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Laquelle de ces affirmations est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Selon la quantité d'oxydant, un alcool primaire donne un produit qui rosit le réactif de Schiff ou qui rougit le papier pH"
+        },
+        {
+          "id": "b",
+          "text": "La DNPH suffit à distinguer le produit d'un alcool primaire, l'oxydant étant en défaut, du produit obtenu avec un alcool secondaire",
+          "misconceptionTag": "phys.alc.test-dnph-aldehyde-seul"
+        },
+        {
+          "id": "c",
+          "text": "Un alcool secondaire donne une cétone lorsque l'oxydant est en défaut, et un aldéhyde lorsque l'oxydant est en excès",
+          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+        },
+        {
+          "id": "d",
+          "text": "Un alcool tertiaire, qui ne subit pas d'oxydation ménagée, ne peut pas non plus brûler dans le dioxygène de l'air",
+          "misconceptionTag": "phys.alc.combustion-oxydation-menagee-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un alcool primaire donne l'aldéhyde, qui rosit le réactif de Schiff, avec l'oxydant en défaut, et l'acide carboxylique, qui rougit le papier pH, avec l'oxydant en excès ✓. La DNPH précipite avec l'aldéhyde comme avec la cétone : elle ne distingue pas ces deux produits. Un alcool secondaire ne donne jamais d'aldéhyde : son groupe C=O reste lié à deux carbones. Un alcool tertiaire brûle comme les autres alcools : la combustion, qui détruit la chaîne, ne dépend pas de la classe.",
+      "difficulty": 3
+    }
+  ]
+}

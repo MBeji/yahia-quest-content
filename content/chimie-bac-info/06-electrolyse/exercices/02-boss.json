@@ -1,0 +1,149 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de la cuve d'électrolyse",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On veut déposer une couche d'argent d'épaisseur e sur une surface S, sous un courant d'intensité I connue. Remets dans l'ordre les étapes du calcul de la durée de l'électrolyse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le volume d'argent à déposer, V = S × e"
+        },
+        {
+          "id": "b",
+          "text": "Calculer la masse d'argent à déposer, m = ρ × V"
+        },
+        {
+          "id": "c",
+          "text": "Calculer la quantité d'argent à déposer, n_Ag = m / M"
+        },
+        {
+          "id": "d",
+          "text": "Calculer la quantité d'électricité Q = n_Ag × F, car Ag⁺ + e⁻ → Ag"
+        },
+        {
+          "id": "e",
+          "text": "Calculer la durée de l'électrolyse, t = Q / I"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "La masse se déduit du volume, que seuls S et e fixent ; la quantité de matière se déduit de la masse. La demi-équation Ag⁺ + e⁻ → Ag (un électron par atome) transforme ensuite cette quantité en quantité d'électricité, Q = n_Ag × F, et la durée ne vient qu'en dernier, puisqu'elle demande Q : t = Q / I.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lors d'un nickelage entre une anode de graphite et la pièce à recouvrir, dans une solution de sulfate de nickel (II), du dioxygène se dégage à l'anode. Quand 1,174 g de nickel se sont déposés, quel volume de dioxygène s'est dégagé ? M(Ni) = 58,7 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,120 L"
+        },
+        {
+          "id": "b",
+          "text": "0,240 L"
+        },
+        {
+          "id": "c",
+          "text": "0,480 L"
+        },
+        {
+          "id": "d",
+          "text": "0,960 L"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Ni) = 1,174 / 58,7 = 0,0200 mol ; la cathode a capté 2 électrons par atome, soit n(e⁻) = 0,0400 mol, et l'anode en a libéré autant. L'oxydation 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻ libère 4 électrons par molécule : n(O₂) = 0,0400 / 4 = 0,0100 mol et V = 0,0100 × 24 = 0,240 L ✓. Le piège courant est de prendre autant de moles de O₂ que de nickel (0,480 L) ; inverser le rapport donne 0,960 L, et diviser n(Ni) par 4 donne 0,120 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut déposer 0,762 g de cuivre en 20 min par électrolyse d'une solution de sulfate de cuivre (II) à anode de cuivre. Quelle intensité constante faut-il imposer ? M(Cu) = 63,5 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,483 A"
+        },
+        {
+          "id": "b",
+          "text": "0,965 A"
+        },
+        {
+          "id": "c",
+          "text": "1,93 A"
+        },
+        {
+          "id": "d",
+          "text": "116 A",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Cu) = 0,762 / 63,5 = 0,0120 mol ; Cu²⁺ + 2 e⁻ → Cu, donc Q = 2 × F × n(Cu) = 2 × 96 500 × 0,0120 = 2 316 C. Avec t = 20 × 60 = 1 200 s, I = Q / t = 2 316 / 1 200 = 1,93 A ✓. Le piège courant est de diviser par 20 min au lieu de 1 200 s (116 A) ; oublier les 2 électrons donne 0,965 A, et diviser par 2 au lieu de multiplier 0,483 A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On électrolyse 200 mL d'une solution de chlorure de cuivre (II) à 0,150 mol·L⁻¹ entre électrodes de graphite, sous un courant constant de 2,00 A. Au bout de combien de minutes la concentration en ions Cu²⁺ atteint-elle 0,050 mol·L⁻¹ ? On suppose le volume constant ; réponse arrondie au dixième.",
+      "answerKey": {
+        "value": 32.2,
+        "tolerance": 0.2,
+        "unit": "min"
+      },
+      "explanation": "Les électrodes sont inattaquables : les ions Cu²⁺ réduits ne sont pas remplacés. Ions à réduire : (0,150 − 0,050) × 0,200 = 0,0200 mol ; Q = 2 × F × 0,0200 = 3 860 C ; t = Q / I = 3 860 / 2,00 = 1 930 s, soit 32,2 min ✓. Le piège courant est de calculer avec la concentration finale (0,050 × 0,200 = 0,0100 mol), comme si la question portait sur les ions qui restent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève calcule la masse d'argent déposée par une électrolyse à anode d'argent, sous 0,50 A pendant 1 930 s. Voici sa solution.\n(1) Q = I × t = 0,50 × 1 930 = 965 C\n(2) À la cathode : Ag⁺ + e⁻ → Ag\n(3) n(Ag) = Q / (2F) = 965 / 193 000 = 5,0 × 10⁻³ mol\n(4) m = 5,0 × 10⁻³ × 107,9 = 0,54 g\nQuelle ligne contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1)"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2)"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3)"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne (3) divise par 2F alors que la demi-équation de la ligne (2), juste, n'échange qu'un électron par atome : n(Ag) = Q / F = 965 / 96 500 = 1,0 × 10⁻² mol, et m = 1,0 × 10⁻² × 107,9 = 1,08 g ✓. La ligne (1) est juste, la durée étant déjà en secondes, et la ligne (4) calcule correctement à partir de la valeur fausse : l'erreur est née en (3). Le piège courant est d'appliquer Q / (2F) à tous les métaux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On réalise deux électrolyses de solutions identiques de sulfate de cuivre (II), avec la même quantité d'électricité : (1) avec une anode en cuivre ; (2) entre deux électrodes de graphite, avec dégagement de dioxygène à l'anode. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux fois plus de cuivre en (1) ; les deux solutions s'appauvrissent en Cu²⁺"
+        },
+        {
+          "id": "b",
+          "text": "Deux fois plus de cuivre en (1) ; seule la solution (2) s'appauvrit en ions Cu²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Même masse de cuivre déposée ; les deux solutions s'appauvrissent en Cu²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Même masse de cuivre déposée ; seule la solution (2) s'appauvrit en ions Cu²⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans les deux cuves, la cathode est le siège de Cu²⁺ + 2 e⁻ → Cu, avec la même quantité d'électricité : n(Cu) = Q / (2F) est la même, donc la masse déposée aussi. En (1), l'anode de cuivre régénère un ion Cu²⁺ pour chaque ion réduit : la concentration reste constante. En (2), c'est l'eau qui s'oxyde, et la solution s'appauvrit. Le piège courant est de croire que l'anode soluble double le dépôt : elle fournit des ions, pas des électrons supplémentaires.",
+      "difficulty": 3
+    }
+  ]
+}

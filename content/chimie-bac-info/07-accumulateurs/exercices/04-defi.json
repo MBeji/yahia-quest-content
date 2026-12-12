@@ -1,0 +1,130 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'atelier des batteries",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Dans un compte rendu sur la décharge d'une batterie au plomb, un élève écrit : « Au pôle −, la cathode, le plomb est oxydé : Pb + SO₄²⁻ → PbSO₄ + 2 e⁻. » Quelle correction faut-il apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer « oxydé » par « réduit » : le plomb capte des électrons",
+          "misconceptionTag": "phys.redox.reducteur-subit-reduction"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer « la cathode » par « l'anode » : l'oxydation a lieu à l'anode"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer « pôle − » par « pôle + » : la cathode d'une pile est le pôle +"
+        },
+        {
+          "id": "d",
+          "text": "Aucune : en décharge comme en électrolyse, la cathode est au pôle −"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La demi-équation est juste : le plomb cède 2 électrons, il est oxydé. L'électrode où se produit une oxydation est l'anode, quelle que soit la phase ; en décharge, l'accumulateur est une pile et son anode est le pôle −. Le piège courant est de garder le vocabulaire de l'électrolyse, où le pôle − est la cathode : en décharge, ce pôle n'est relié à aucun générateur. Déplacer le plomb au pôle + ou le dire réduit contredirait la demi-équation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une batterie de 12 V, formée de 6 éléments au plomb en série, débite un courant constant de 4,0 A pendant 1 h 36 min 30 s. Quelle masse totale de plomb métallique est oxydée dans la batterie ? M(Pb) = 207,2 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "24,9 g"
+        },
+        {
+          "id": "b",
+          "text": "49,7 g"
+        },
+        {
+          "id": "c",
+          "text": "149 g"
+        },
+        {
+          "id": "d",
+          "text": "298 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "t = 3 600 + 36 × 60 + 30 = 5 790 s et Q = 4,0 × 5 790 = 23 160 C. En série, le même courant traverse chacun des 6 éléments : dans chacun, n(e⁻) = 23 160 / 96 500 = 0,240 mol et n(Pb) = 0,240 / 2 = 0,120 mol. Pour la batterie, n = 6 × 0,120 = 0,720 mol et m = 0,720 × 207,2 = 149 g ✓. Le piège courant est de compter un seul élément (24,9 g) ; oublier les 2 électrons par atome donne 49,7 g pour un élément et 298 g pour six.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un élément au plomb contient 0,50 L d'électrolyte. Il débite un courant constant de 4,0 A pendant 1 h 20 min 25 s. De combien la concentration en ions sulfate SO₄²⁻ diminue-t-elle, en mol·L⁻¹ arrondie au centième ? On néglige la variation du volume de l'électrolyte. F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.01,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "t = 3 600 + 20 × 60 + 25 = 4 825 s, Q = 4,0 × 4 825 = 19 300 C et n(e⁻) = 0,200 mol. Chaque électrode consomme un ion SO₄²⁻ pour 2 électrons : Pb + SO₄²⁻ → PbSO₄ + 2 e⁻ et PbO₂ + SO₄²⁻ + 4 H₃O⁺ + 2 e⁻ → PbSO₄ + 6 H₂O. Les deux électrodes en consomment donc 2 × 0,100 = 0,200 mol, comme l'annonce le coefficient 2 de l'équation (1). Baisse de concentration : 0,200 / 0,50 = 0,4 mol·L⁻¹, soit 0,40 mol·L⁻¹ ✓. Ne compter qu'une électrode donne la moitié.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur un élément Ni-MH, une seule de ces affirmations est exacte. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En décharge, l'hydrure MH est l'oxydant du couple M/MH, au pôle −",
+          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+        },
+        {
+          "id": "b",
+          "text": "En décharge, NiOOH est oxydé au pôle +, qui est alors l'anode"
+        },
+        {
+          "id": "c",
+          "text": "En charge, le pôle − change de signe et devient le pôle + de l'élément"
+        },
+        {
+          "id": "d",
+          "text": "En charge, l'alliage M est réduit au pôle −, qui devient la cathode"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En charge, le pôle − est relié au pôle − du chargeur : M + H₂O + e⁻ → MH + OH⁻, l'alliage capte un électron et se recharge en hydrogène ; c'est une réduction, donc cette électrode est la cathode ✓. En décharge, MH cède un électron : c'est le réducteur, pas l'oxydant ; NiOOH capte un électron, il est réduit à la cathode, pas oxydé ; et un pôle garde toujours son signe, seul son nom d'anode ou de cathode change.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une batterie au plomb est rechargée sous un courant constant de 3,0 A pendant 1 h 4 min 20 s. Quelle masse totale de sulfate de plomb, en g arrondie au dixième, est transformée sur l'ensemble des deux électrodes d'un élément ? M(PbSO₄) = 303,3 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 36.4,
+        "tolerance": 0.2,
+        "unit": "g"
+      },
+      "explanation": "t = 3 600 + 4 × 60 + 20 = 3 860 s, Q = 3,0 × 3 860 = 11 580 C et n(e⁻) = 0,120 mol. À la cathode, PbSO₄ + 2 e⁻ → Pb + SO₄²⁻ ; à l'anode, PbSO₄ + 6 H₂O → PbO₂ + SO₄²⁻ + 4 H₃O⁺ + 2 e⁻ : chaque électrode transforme 0,120 / 2 = 0,0600 mol de PbSO₄, soit 0,120 mol au total, comme le coefficient 2 de PbSO₄ dans la réaction (−1). m = 0,120 × 303,3 = 36,4 g ✓. Ne compter qu'une électrode donne 18,2 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élément Cd-Ni et un élément Ni-MH débitent le même courant pendant la même durée. Que peut-on dire des quantités de matière transformées dans les deux éléments ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Autant de NiOOH réduit dans les deux ; deux fois moins de MH que de Cd oxydé"
+        },
+        {
+          "id": "b",
+          "text": "Deux fois plus de NiOOH réduit dans le Ni-MH ; autant de MH que de Cd oxydé"
+        },
+        {
+          "id": "c",
+          "text": "Autant de NiOOH réduit dans les deux ; deux fois plus de MH que de Cd oxydé"
+        },
+        {
+          "id": "d",
+          "text": "Deux fois moins de NiOOH réduit dans le Ni-MH ; autant de MH que de Cd oxydé"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Même courant et même durée : même Q, donc même quantité d'électrons n(e⁻) = Q / F dans les deux éléments. Au pôle +, la même demi-équation NiOOH + H₂O + e⁻ → Ni(OH)₂ + OH⁻ réduit n(e⁻) mol de NiOOH dans chacun. Au pôle −, le cadmium cède 2 électrons par atome, n(Cd) = n(e⁻) / 2, mais MH n'en cède qu'un, n(MH) = n(e⁻) : il s'oxyde deux fois plus de MH que de Cd ✓. Inverser ce rapport revient à donner 2 électrons à MH et 1 au cadmium.",
+      "difficulty": 3
+    }
+  ]
+}

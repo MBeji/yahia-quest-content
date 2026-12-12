@@ -1,0 +1,160 @@
+{
+  "title": "⭐⭐ Révision (type examen) : le carnet des tests et des équations",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Quel gaz trouble l'eau de chaux lors de la combustion complète d'un alcool ?",
+      "answerKey": {
+        "text": "dioxyde de carbone"
+      },
+      "acceptedAnswers": ["gaz carbonique", "co2"],
+      "explanation": "Chaque atome de carbone de l'alcool finit dans une molécule de CO₂ ; ce gaz précipite le carbonate de calcium CaCO₃ dans l'eau de chaux, qui se trouble. L'eau formée se repère, elle, à la buée sur une paroi froide.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque ion à sa teinte en solution aqueuse.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "MnO₄⁻"
+        },
+        {
+          "id": "l2",
+          "text": "Mn²⁺"
+        },
+        {
+          "id": "l3",
+          "text": "Cr₂O₇²⁻"
+        },
+        {
+          "id": "l4",
+          "text": "Cr³⁺"
+        },
+        {
+          "id": "r1",
+          "text": "violet"
+        },
+        {
+          "id": "r2",
+          "text": "incolore"
+        },
+        {
+          "id": "r3",
+          "text": "orangé"
+        },
+        {
+          "id": "r4",
+          "text": "vert"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Les ions permanganate MnO₄⁻ sont violets et leur forme réduite, Mn²⁺, est incolore : la décoloration signale leur réduction. Les ions dichromate Cr₂O₇²⁻ sont orangés et leur forme réduite, Cr³⁺, est verte : c'est le virage de l'éthylotest.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle demi-équation correspond au couple C₃H₆O₂ / C₃H₈O en milieu acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₃H₈O + 2 H₂O → C₃H₆O₂ + 2 H₃O⁺ + 2 e⁻"
+        },
+        {
+          "id": "b",
+          "text": "C₃H₈O + 4 H₂O → C₃H₆O₂ + 4 H₃O⁺ + 4 e⁻"
+        },
+        {
+          "id": "c",
+          "text": "C₃H₈O + 5 H₂O → C₃H₆O₂ + 4 H₃O⁺ + 4 e⁻"
+        },
+        {
+          "id": "d",
+          "text": "C₃H₈O + 5 H₂O + 4 e⁻ → C₃H₆O₂ + 4 H₃O⁺",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour passer de C₃H₈O à l'acide C₃H₆O₂, il faut un atome O de plus et deux H de moins. Avec 5 H₂O et 4 H₃O⁺, on compte 6 O et 18 H de chaque côté, et la charge vaut 0 à gauche comme à droite (4 − 4) ✓. Avec 2 H₂O, on garde les coefficients de l'aldéhyde : 3 O à gauche pour 4 à droite. Avec 4 H₂O, il manque un oxygène à gauche. Écrire les électrons parmi les réactifs donnerait une charge de −4 à gauche et de +4 à droite : l'alcool, réducteur, cède des électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lors de l'oxydation ménagée d'un alcool secondaire en cétone, 4,0·10⁻³ mol d'ions permanganate ont été entièrement consommés en milieu acide. Quelle quantité d'alcool a été oxydée, en mol ?",
+      "answerKey": {
+        "value": 0.01,
+        "tolerance": 0.0002,
+        "unit": "mol"
+      },
+      "explanation": "L'alcool cède 2 électrons pour devenir une cétone, MnO₄⁻ en capte 5 : l'équation associe 5 alcools à 2 ions permanganate, soit n(alcool) / 5 = n(MnO₄⁻) / 2. n(alcool) = 5/2 × 4,0·10⁻³ = 1,0·10⁻² mol, soit 0,01 mol ✓. Prendre le rapport à l'envers donnerait 1,6·10⁻³ mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le produit (B) de l'oxydation ménagée d'un alcool (A) précipite en jaune orangé avec la DNPH et donne, à chaud, un précipité rouge brique avec la liqueur de Fehling. Que peut-on dire de l'alcool (A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est primaire"
+        },
+        {
+          "id": "b",
+          "text": "Il est secondaire"
+        },
+        {
+          "id": "c",
+          "text": "Il est tertiaire",
+          "misconceptionTag": "phys.alc.tertiaire-oxydable"
+        },
+        {
+          "id": "d",
+          "text": "Il est primaire ou secondaire, sans qu'on puisse trancher"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La DNPH indique un aldéhyde ou une cétone ; la liqueur de Fehling, positive, tranche : (B) est un aldéhyde. Un aldéhyde provient d'un alcool primaire ✓. Un alcool secondaire aurait donné une cétone, sans réaction avec la liqueur de Fehling ; un alcool tertiaire ne subit pas d'oxydation ménagée. Hésiter entre primaire et secondaire, c'est ne lire que la DNPH et oublier le second test.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur l'éthylotest au dichromate de potassium sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'éthanol y est oxydé en acide éthanoïque"
+        },
+        {
+          "id": "b",
+          "text": "Les ions dichromate y sont réduits en ions chrome (III)"
+        },
+        {
+          "id": "c",
+          "text": "Le nitrate d'argent y sert de catalyseur"
+        },
+        {
+          "id": "d",
+          "text": "L'éthanol y joue le rôle d'oxydant"
+        },
+        {
+          "id": "e",
+          "text": "La zone verte raccourcit quand l'éthanol expiré augmente"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Dans l'éthylotest, l'éthanol est oxydé en acide éthanoïque ✓ et les ions Cr₂O₇²⁻ orangés sont réduits en ions Cr³⁺ verts ✓ ; le nitrate d'argent catalyse la réaction ✓. L'éthanol cède des électrons : il est le réducteur, pas l'oxydant. Plus l'air expiré contient d'éthanol, plus il réduit de dichromate, et plus la zone verte s'allonge.",
+      "difficulty": 2
+    }
+  ]
+}

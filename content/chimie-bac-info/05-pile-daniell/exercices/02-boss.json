@@ -1,0 +1,130 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le juge du signe de E",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une lame de fer plongée dans une solution de sulfate de nickel (II) se couvre de nickel. Dans les mêmes conditions de concentration, on réalise la pile Ni | Ni²⁺ || Fe²⁺ | Fe. Que peut-on prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E > 0, et la borne positive est le nickel"
+        },
+        {
+          "id": "b",
+          "text": "E < 0, et la borne positive est le fer"
+        },
+        {
+          "id": "c",
+          "text": "E < 0, et la borne positive est le nickel"
+        },
+        {
+          "id": "d",
+          "text": "E > 0, et la borne positive est le fer"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'observation montre la réaction spontanée Fe + Ni²⁺ → Fe²⁺ + Ni ; dans la pile, la même réaction a lieu par transfert indirect. Le fer s'oxyde, c'est l'anode, borne − ; le nickel est la cathode, borne +. La borne + est à gauche dans Ni | Ni²⁺ || Fe²⁺ | Fe, donc E = V_Fe − V_Ni < 0 ✓. Un E positif placerait la borne + à droite, sur le fer, et une borne + sur le fer contredirait le dépôt de nickel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la pile Sn | Sn²⁺ || Zn²⁺ | Zn, la mesure donne E = −0,62 V. Le pont salin contient du nitrate de potassium. Vers quel compartiment migrent les ions NO₃⁻ quand la pile débite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers celui du zinc, où des ions Zn²⁺ apparaissent"
+        },
+        {
+          "id": "b",
+          "text": "Vers celui de l'étain, où des ions Sn²⁺ apparaissent"
+        },
+        {
+          "id": "c",
+          "text": "Vers celui de l'étain, où des ions Sn²⁺ disparaissent",
+          "misconceptionTag": "phys.chim.cation-anion-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Vers celui du zinc, où des ions Zn²⁺ disparaissent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E < 0 : la borne + est à gauche (étain) et la réaction qui a lieu est l'inverse de l'équation associée, Zn + Sn²⁺ → Zn²⁺ + Sn. Le zinc s'oxyde, des ions Zn²⁺ s'ajoutent à droite : les anions NO₃⁻ migrent vers le compartiment du zinc ✓. Croire que des ions Sn²⁺ se forment revient à lire E comme positif. Le compartiment de l'étain perd bien des ions Sn²⁺, mais il reçoit les cations K⁺, pas les anions.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile Cu | Cu²⁺ (0,20 mol·L⁻¹) || Zn²⁺ (0,050 mol·L⁻¹) | Zn a une f.é.m. négative ; chaque compartiment contient 150 mL de solution. Après un certain temps de fonctionnement, [Zn²⁺] vaut 0,080 mol·L⁻¹. Quelle masse de cuivre s'est déposée, en g, arrondie au millième ? Données : M(Cu) = 63,5 g·mol⁻¹ ; M(Zn) = 65,4 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.286,
+        "tolerance": 0.002,
+        "unit": "g"
+      },
+      "explanation": "E < 0 : la borne + est le cuivre, à gauche ; la réaction est Zn + Cu²⁺ → Zn²⁺ + Cu, et [Zn²⁺] augmente comme prévu. Ions Zn²⁺ formés : n = (0,080 − 0,050) × 0,150 = 4,5·10⁻³ mol, donc autant de cuivre déposé (coefficients 1). m = 4,5·10⁻³ × 63,5 ≈ 0,286 g ✓. Le piège courant est de multiplier par la masse molaire du zinc (0,294 g) : c'est le cuivre qui se dépose, donc on prend M(Cu).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans la pile Cu | Cu²⁺ || Zn²⁺ | Zn, le compartiment du cuivre contient 200 mL de solution et celui du zinc 50,0 mL, les deux ions étant à 0,10 mol·L⁻¹ au départ. Après fonctionnement, la lame de zinc a perdu 0,654 g. Que vaut alors [Zn²⁺] ? Donnée : M(Zn) = 65,4 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 mol·L⁻¹",
+          "misconceptionTag": "phys.redox.volume-non-converti"
+        },
+        {
+          "id": "b",
+          "text": "0,14 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,15 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,30 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(Zn) = 0,654 / 65,4 = 1,00·10⁻² mol d'ions Zn²⁺ formés, tous dans le compartiment du zinc, de volume 0,0500 L : [Zn²⁺] = 0,10 + 1,00·10⁻² / 0,0500 = 0,10 + 0,20 = 0,30 mol·L⁻¹ ✓. Diviser par 50 (le volume laissé en mL) donne 2,0·10⁻⁴ mol·L⁻¹ et une concentration quasi inchangée, 0,10 mol·L⁻¹. Diviser par le volume total 0,250 L donne 0,14 mol·L⁻¹, et par le volume du compartiment du cuivre, 0,200 L, 0,15 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour la pile Zn | Zn²⁺ || Co²⁺ | Co, la mesure donne E = +0,48 V. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lame de cobalt s'amincit pendant que la pile débite"
+        },
+        {
+          "id": "b",
+          "text": "Dans le fil, les électrons vont de la borne zinc à la borne cobalt"
+        },
+        {
+          "id": "c",
+          "text": "La concentration des ions Co²⁺ augmente pendant que la pile débite"
+        },
+        {
+          "id": "d",
+          "text": "Écrite cobalt à gauche, cette pile aurait sa borne + à droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E > 0 : la borne + est à droite, le cobalt, et la réaction directe Zn + Co²⁺ → Zn²⁺ + Co a lieu. Le zinc, anode, envoie ses électrons dans le fil vers le cobalt, cathode ✓. Le cobalt se dépose : sa lame grossit et [Co²⁺] diminue. Écrire la pile cobalt à gauche change le signe de E, pas la polarité : la borne + reste le cobalt, qui serait alors à gauche.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile Cu | Cu²⁺ (0,050 mol·L⁻¹) || Pb²⁺ (0,10 mol·L⁻¹) | Pb a une f.é.m. E = −0,47 V ; chaque compartiment contient 100 mL de solution, et la lame de plomb est assez épaisse pour ne jamais s'épuiser. La pile débite jusqu'à ce qu'elle s'arrête. Que vaut alors [Pb²⁺], en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.15,
+        "tolerance": 0.002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "E < 0 : la borne + est le cuivre, à gauche, et la réaction est l'inverse de l'équation associée, Pb + Cu²⁺ → Pb²⁺ + Cu. La pile s'arrête quand les ions Cu²⁺ sont épuisés : n = 0,050 × 0,100 = 5,0·10⁻³ mol, autant d'ions Pb²⁺ formés dans 0,100 L. [Pb²⁺] = 0,10 + 5,0·10⁻³ / 0,100 = 0,15 mol·L⁻¹ ✓. Le piège courant est de lire E < 0 comme une consommation des ions Pb²⁺, ce qui ferait baisser leur concentration au lieu de l'augmenter.",
+      "difficulty": 3
+    }
+  ]
+}
