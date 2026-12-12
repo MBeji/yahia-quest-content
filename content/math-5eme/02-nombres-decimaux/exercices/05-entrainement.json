@@ -1,5 +1,5 @@
 {
-  "title": "📝 تدريب ⭐⭐⭐: الأعداد العشرية (مراجعة شاملة)",
+  "title": "📝 تدريب ⭐⭐⭐: الأعداد العشريّة (مراجعة شاملة)",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -7,75 +7,160 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "في العدد 23,8 ما هو الجزء العشري؟",
+      "prompt": "كم غرامًا في 1,2 كغ؟",
       "options": [
-        { "id": "a", "text": "23" },
-        { "id": "b", "text": "8" },
-        { "id": "c", "text": "238" },
-        { "id": "d", "text": "2,3" }
+        {
+          "id": "a",
+          "text": "12 غ",
+          "misconceptionTag": "math.num.virgule-ignoree-nombre-lu-entier"
+        },
+        {
+          "id": "b",
+          "text": "1 200 غ"
+        },
+        {
+          "id": "c",
+          "text": "120 غ",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "1 020 غ"
+        }
       ],
       "correctOption": "b",
-      "explanation": "الجزء العشري هو ما يقع يمين الفاصلة، وهو 8. أمّا 23 فهو الجزء الصحيح.",
+      "explanation": "الغرام جزءٌ ألفيّ من الكيلوغرام، فنبحث عن عدد الأجزاء الألفيّة: نكمل بأصفارٍ غير مفيدة فنكتب 1,200، ثمّ نقرأ الأرقام حتّى منزلة الأجزاء الألفيّة: 1 200 غ. أمّا 120 فهو عدد الأجزاء المائويّة (الدكاغرامات)، و 12 عدد الأعشار.",
       "difficulty": 2
     },
     {
-      "prompt": "كيف نكتب الكسر العشري 6/100 عددًا ذا فاصلة؟",
+      "prompt": "كم دينارًا في 4 250 مي؟",
       "options": [
-        { "id": "a", "text": "0,6" },
-        { "id": "b", "text": "6,0" },
-        { "id": "c", "text": "0,06" },
-        { "id": "d", "text": "0,006" }
-      ],
-      "correctOption": "c",
-      "explanation": "المقام 100 يستلزم رقمين بعد الفاصلة، فنُكمل بصفرٍ: 6/100 = 0,06.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "في العدد 5,294 ما رتبة الرقم 9؟",
-      "options": [
-        { "id": "a", "text": "الأعشار" },
-        { "id": "b", "text": "الأجزاء من مئة" },
-        { "id": "c", "text": "الآحاد" },
-        { "id": "d", "text": "الأجزاء من ألف" }
+        {
+          "id": "a",
+          "text": "42,5 د",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "4,25 د"
+        },
+        {
+          "id": "c",
+          "text": "425 د",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "4,025 د"
+        }
       ],
       "correctOption": "b",
-      "explanation": "بعد الفاصلة: 2 أعشار، 9 أجزاء من مئة، 4 أجزاء من ألف. فالرقم 9 في الرتبة الثانية، أي الأجزاء من مئة.",
+      "explanation": "المليم جزءٌ ألفيّ من الدينار، فنضع الفاصلة بحيث تبقى على يمينها ثلاثة أرقام: 4 250 مي = 4,250 د = 4,25 د بعد حذف الصفر غير المفيد.",
       "difficulty": 2
     },
     {
-      "prompt": "ما العدد ذو الفاصلة الذي يساوي 308/100؟",
+      "prompt": "أيّ هذه الأعداد جزؤه الصّحيح 0؟",
       "options": [
-        { "id": "a", "text": "30,8" },
-        { "id": "b", "text": "0,308" },
-        { "id": "c", "text": "3,08" },
-        { "id": "d", "text": "308,0" }
+        {
+          "id": "a",
+          "text": "45,0",
+          "misconceptionTag": "math.num.partie-entiere-et-decimale-confondues"
+        },
+        {
+          "id": "b",
+          "text": "0,45"
+        },
+        {
+          "id": "c",
+          "text": "4,05",
+          "misconceptionTag": "math.num.partie-entiere-et-decimale-confondues"
+        },
+        {
+          "id": "d",
+          "text": "40,5"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "308/100 = 300/100 + 8/100 = 3 + 0,08 = 3,08؛ الجزء الصحيح 3 والباقي 8 أجزاء من مئة.",
+      "correctOption": "b",
+      "explanation": "الجزء الصّحيح ما على يسار الفاصلة: في 0,45 هو 0، فالعدد أصغر من 1. أمّا 45,0 فجزؤه الصّحيح 45، و 4,05 جزؤه 4، و 40,5 جزؤه 40؛ والصفر الذي يلي الفاصلة ليس جزءًا صحيحًا.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "حذفت سلمى الأصفار غير المفيدة من 30,600 كغ. ماذا كتبت؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "30,06 كغ"
+        },
+        {
+          "id": "b",
+          "text": "3,6 كغ",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "c",
+          "text": "306 كغ",
+          "misconceptionTag": "math.num.virgule-ignoree-nombre-lu-entier"
+        },
+        {
+          "id": "d",
+          "text": "30,6 كغ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "نحذف الأصفار في آخر الجزء العشريّ فقط: 30,600 = 30,6 كغ. صفر الجزء الصّحيح في 30 مفيد، فمن حذفه كتب 3,6 كغ وهي كتلةٌ أخرى؛ و 30,06 كغ تنقل 6 إلى منزلة الأجزاء المائويّة.",
       "difficulty": 3
     },
     {
-      "prompt": "ما قيمة الرقم 6 في العدد 1,062؟",
+      "prompt": "أيّ كسرٍ عشريّ يساوي 4,07؟",
       "options": [
-        { "id": "a", "text": "6/10" },
-        { "id": "b", "text": "6" },
-        { "id": "c", "text": "6/1000" },
-        { "id": "d", "text": "6/100" }
+        {
+          "id": "a",
+          "text": "47/100"
+        },
+        {
+          "id": "b",
+          "text": "407/10",
+          "misconceptionTag": "math.frac.decimale-rang-du-denominateur-errone"
+        },
+        {
+          "id": "c",
+          "text": "407/100"
+        },
+        {
+          "id": "d",
+          "text": "407/1000",
+          "misconceptionTag": "math.frac.decimale-rang-du-denominateur-errone"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "بعد الفاصلة: 0 أعشار، 6 أجزاء من مئة، 2 أجزاء من ألف. فالرقم 6 في رتبة الأجزاء من مئة، قيمته 6/100.",
+      "correctOption": "c",
+      "explanation": "في 4,07 رقمان على يمين الفاصلة، فالمقام 100، والبسط هو العدد دون فاصلة: 407. إذن 4,07 = 407/100. نتحقّق: 407 جزءًا مائويًّا = 4 وحدات و 7 أجزاء مائويّة ✓. أمّا 47/100 فهي 0,47 بلا جزءٍ صحيح.",
       "difficulty": 3
     },
     {
-      "prompt": "أيّ عددٍ يُقرأ «صفر فاصلة خمسة وعشرون»؟",
+      "prompt": "اكتب بالدكل فقط: 6 ل و 7 صل.",
       "options": [
-        { "id": "a", "text": "0,025" },
-        { "id": "b", "text": "2,5" },
-        { "id": "c", "text": "25" },
-        { "id": "d", "text": "0,25" }
+        {
+          "id": "a",
+          "text": "6,07 دكل",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "0,067 دكل",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "60,7 دكل",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "0,607 دكل"
+        }
       ],
       "correctOption": "d",
-      "explanation": "الجزء الصحيح صفر، والجزء العشري 25 في رتبتي الأعشار والأجزاء من مئة، فيكون العدد 0,25 (أي 25 جزءًا من مئة).",
+      "explanation": "في جدول السعات: 0 في خانة دكل، و 6 في خانة ل، و 0 في خانة دسل، و 7 في خانة صل. الفاصلة على يمين خانة الدكل: 0,607 دكل، لأنّ 6 ل و 7 صل أقلّ من دكل. الخطأ الشائع 6,07 دكل: هو القيس باللتر لا بالدكل.",
       "difficulty": 3
     }
   ]

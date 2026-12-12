@@ -2,63 +2,137 @@
   "title": "اختبار فهم الدرس ⭐",
   "questions": [
     {
-      "prompt": "ما نتيجة 2,5 × 3؟",
+      "prompt": "ما جذاء 3,24 × 6؟",
       "options": [
-        { "id": "a", "text": "6,5" },
-        { "id": "b", "text": "7,5" },
-        { "id": "c", "text": "75" },
-        { "id": "d", "text": "0,75" }
+        {
+          "id": "a",
+          "text": "1944",
+          "misconceptionTag": "math.num.virgule-perdue-dans-le-resultat"
+        },
+        {
+          "id": "b",
+          "text": "19,44"
+        },
+        {
+          "id": "c",
+          "text": "194,4",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "18,24"
+        }
       ],
       "correctOption": "b",
-      "explanation": "نضرب كأنّهما صحيحان: 25 × 3 = 75، وفي 2,5 رقمٌ واحد بعد الفاصلة فنضع رقمًا واحدًا: 7,5. ويطابق الجمع 2,5 + 2,5 + 2,5 = 7,5.",
+      "explanation": "نضرب دون اعتبار الفاصلة: 324 × 6 = 1944. في 3,24 رقمان بعد الفاصلة، فنضع رقمين من اليمين: 19,44. والتقدير 3 × 6 = 18 قريبٌ منه. أمّا 1944 فنسي الفاصلة، و 194,4 وضع رقمًا واحدًا، و 18,24 ضرب الجزء الصحيح وحده.",
       "difficulty": 1
     },
     {
-      "prompt": "ما نتيجة 3,17 × 10؟",
+      "prompt": "ما جذاء 0,46 × 100؟",
       "options": [
-        { "id": "a", "text": "0,317" },
-        { "id": "b", "text": "3,170" },
-        { "id": "c", "text": "31,7" },
-        { "id": "d", "text": "317" }
-      ],
-      "correctOption": "c",
-      "explanation": "في الضرب في 10 نُزيح الفاصلة مرتبةً واحدة نحو اليمين، فتصير 3,17 × 10 = 31,7.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "في العامل 1,25 رقمان بعد الفاصلة. كم رقمًا نضع بعد الفاصلة في جداء 1,25 × 4؟",
-      "options": [
-        { "id": "a", "text": "رقمان" },
-        { "id": "b", "text": "رقمٌ واحد" },
-        { "id": "c", "text": "ثلاثة أرقام" },
-        { "id": "d", "text": "لا شيء" }
-      ],
-      "correctOption": "a",
-      "explanation": "عدد أرقام الجزء العشري في الجداء يساوي عددها في العاملين، وفي 1,25 رقمان بعد الفاصلة فنضع في الجداء رقمين.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "ما نتيجة 1,2 × 4؟",
-      "options": [
-        { "id": "a", "text": "0,48" },
-        { "id": "b", "text": "5,2" },
-        { "id": "c", "text": "48" },
-        { "id": "d", "text": "4,8" }
+        {
+          "id": "a",
+          "text": "0,0046",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "4,6",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "460",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
       ],
       "correctOption": "d",
-      "explanation": "نضرب كأنّهما صحيحان: 12 × 4 = 48، وفي 1,2 رقمٌ واحد بعد الفاصلة فنضع رقمًا واحدًا: 4,8.",
+      "explanation": "في 100 صفران، فنزيح الفاصلة رتبتين نحو اليمين: 0,46 × 100 = 46. أمّا 4,6 فإزاحة رتبةٍ واحدة (× 10)، و 460 ثلاث رتب (× 1000)، و 0,0046 إزاحةٌ نحو اليسار.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ما جذاء 0,4 × 0,3؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,12"
+        },
+        {
+          "id": "b",
+          "text": "0,012",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "c",
+          "text": "1,2",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "misconceptionTag": "math.num.virgule-perdue-dans-le-resultat"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "نضرب دون اعتبار الفاصلتين: 4 × 3 = 12. في كلّ عاملٍ رقمٌ واحد بعد الفاصلة، و 1 + 1 = 2، فالجذاء 0,12. أمّا 1,2 فعدّ أرقام عاملٍ واحد، و 0,012 وضع ثلاثة أرقام، و 12 نسي الفاصلة.",
       "difficulty": 2
     },
     {
-      "prompt": "ما نتيجة 0,6 × 100؟",
+      "prompt": "ما جذاء 52 × 0,01؟",
       "options": [
-        { "id": "a", "text": "0,006" },
-        { "id": "b", "text": "6" },
-        { "id": "c", "text": "60" },
-        { "id": "d", "text": "600" }
+        {
+          "id": "a",
+          "text": "5200",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "5,2",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "0,52"
+        },
+        {
+          "id": "d",
+          "text": "0,052",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        }
       ],
       "correctOption": "c",
-      "explanation": "في الضرب في 100 نُزيح الفاصلة مرتبتين نحو اليمين ونكمل بالأصفار عند اللزوم، فتصير 0,6 × 100 = 60.",
+      "explanation": "الضرب في 0,01 يُزيح الفاصلة رتبتين نحو اليسار، والفاصلة خفيّة بعد آحاد 52: 52 × 0,01 = 0,52. الجذاء أصغر من 52 لأنّ 0,01 أصغر من 1. أمّا 5200 فهو 52 × 100، و 5,2 رتبةٌ واحدة، و 0,052 ثلاث رتب.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ثمن الكيلوغرام من الزيتون 8,500 د. اشترت أمّ 1,6 كغ. كم دفعت؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "10,100 د",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "13,600 د"
+        },
+        {
+          "id": "c",
+          "text": "136,000 د",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "1,360 د",
+          "misconceptionTag": "math.num.produit-decimales-mal-comptees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "الثمن الجمليّ = ثمن الكيلوغرام × الكتلة = 8,5 × 1,6. نضرب 85 × 16 = 1360، و 1 + 1 = 2 رقمان بعد الفاصلة: 13,60، أي 13,600 د. والتقدير 8 × 2 = 16 قريبٌ منه. أمّا 136,000 د فوضع رقمًا واحدًا، و 1,360 د ثلاثة أرقام، و 10,100 د جمع العددين.",
       "difficulty": 2
     }
   ]
