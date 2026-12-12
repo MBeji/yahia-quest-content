@@ -7,75 +7,157 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "كم يساوي 47 ÷ 10؟",
+      "prompt": "ما خارج القسمة 9 156 ÷ 7؟",
       "options": [
-        { "id": "a", "text": "470" },
-        { "id": "b", "text": "4,7" },
-        { "id": "c", "text": "0,47" },
-        { "id": "d", "text": "37" }
-      ],
-      "correctOption": "b",
-      "explanation": "للقسمة على 10 نُزيح الفاصلة مرتبةً واحدةً نحو اليسار، فـ 47 ÷ 10 = 4,7.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "كم يساوي 1 250 ÷ 100؟",
-      "options": [
-        { "id": "a", "text": "125" },
-        { "id": "b", "text": "1,25" },
-        { "id": "c", "text": "12,5" },
-        { "id": "d", "text": "1 150" }
-      ],
-      "correctOption": "c",
-      "explanation": "للقسمة على 100 نُزيح الفاصلة مرتبتين نحو اليسار، فـ 1 250 ÷ 100 = 12,5.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "بتمديد القسمة، كم يساوي 18 ÷ 5؟",
-      "options": [
-        { "id": "a", "text": "3 والباقي 3" },
-        { "id": "b", "text": "3,5" },
-        { "id": "c", "text": "9" },
-        { "id": "d", "text": "3,6" }
+        {
+          "id": "a",
+          "text": "138",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "b",
+          "text": "1 380"
+        },
+        {
+          "id": "c",
+          "text": "1 318"
+        },
+        {
+          "id": "d",
+          "text": "1 308"
+        }
       ],
       "correctOption": "d",
-      "explanation": "18 ÷ 5: الخارج 3 والباقي 3، نُنزل صفرًا فيصير 30، و 30 ÷ 5 = 6، فالخارج 3,6. تحقّق: 5 × 3,6 = 18 ✓.",
-      "difficulty": 2
+      "explanation": "9 ÷ 7 = 1 والباقي 2؛ 21 ÷ 7 = 3؛ ننزل 5: العدد 5 أصغر من 7 فنكتب 0؛ ننزل 6 فنجد 56 ÷ 7 = 8. الخارج 1 308، ونتحقّق: 7 × 1 308 = 9 156.",
+      "difficulty": 1
     },
     {
-      "prompt": "كم يساوي 7 ÷ 100؟",
+      "prompt": "ما أكبر باقٍ ممكن في قسمةٍ إقليديّة قاسمها 25؟",
       "options": [
-        { "id": "a", "text": "0,07" },
-        { "id": "b", "text": "0,7" },
-        { "id": "c", "text": "7" },
-        { "id": "d", "text": "700" }
-      ],
-      "correctOption": "a",
-      "explanation": "نُزيح الفاصلة مرتبتين نحو اليسار ونكمل بصفرٍ على اليسار: 7 ÷ 100 = 0,07.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "بتمديد القسمة، كم يساوي 9 ÷ 4؟",
-      "options": [
-        { "id": "a", "text": "2 والباقي 1" },
-        { "id": "b", "text": "2,5" },
-        { "id": "c", "text": "2,25" },
-        { "id": "d", "text": "4,5" }
+        {
+          "id": "a",
+          "text": "26",
+          "misconceptionTag": "math.num.reste-superieur-ou-egal-au-diviseur"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "25",
+          "misconceptionTag": "math.num.reste-superieur-ou-egal-au-diviseur"
+        }
       ],
       "correctOption": "c",
-      "explanation": "9 ÷ 4: الخارج 2 والباقي 1، نُنزل صفرًا (10) فالخارج 2 والباقي 2، ثمّ صفرًا (20) فـ 5، إذن 2,25. تحقّق: 4 × 2,25 = 9 ✓.",
+      "explanation": "الباقي أصغر دائمًا من القاسم، فأكبر باقٍ ممكن هو 25 − 1 = 24. باقٍ يساوي 25 يكفي لحصّةٍ أخرى فيزيد الخارج.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "عند تاجرٍ 1 440 كغ من التمر يعبّئها في صناديق يسع كلٌّ منها 15 كغ. كم صندوقًا يملأ؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "96 صندوقًا"
+        },
+        {
+          "id": "b",
+          "text": "906 صناديق",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "c",
+          "text": "21 600 صندوق",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "69 صندوقًا"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "نبحث عن عدد الحصص: 144 عشرة ÷ 15 = 9 والباقي 9؛ ننزل 0 فنجد 90 ÷ 15 = 6. الخارج 96، ونتحقّق: 15 × 96 = 1 440. أمّا 21 600 فهو 1 440 × 15.",
       "difficulty": 2
     },
     {
-      "prompt": "كم يساوي 6,5 ÷ 10؟",
+      "prompt": "دون إنجاز القسمة، بين أيّ عددين يقع خارج القسمة 6 215 ÷ 9؟",
       "options": [
-        { "id": "a", "text": "65" },
-        { "id": "b", "text": "0,65" },
-        { "id": "c", "text": "6,05" },
-        { "id": "d", "text": "0,065" }
+        {
+          "id": "a",
+          "text": "بين 60 و 70",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        },
+        {
+          "id": "b",
+          "text": "بين 6 000 و 7 000",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        },
+        {
+          "id": "c",
+          "text": "بين 700 و 800"
+        },
+        {
+          "id": "d",
+          "text": "بين 600 و 700"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "الرقم 6 أصغر من 9، فنأخذ 62 مئة: الخارج من 3 أرقام. و 9 × 600 = 5 400 و 9 × 700 = 6 300، و 6 215 بينهما، فالخارج بين 600 و 700. وفعلًا 6 215 ÷ 9 = 690 والباقي 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "أنفقت عائلةٌ 3 960 د في 12 شهرًا. ما معدّل إنفاقها في الشهر الواحد؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "47 520 د",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "330 د"
+        },
+        {
+          "id": "c",
+          "text": "33 د",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "d",
+          "text": "303 د"
+        }
       ],
       "correctOption": "b",
-      "explanation": "نُزيح الفاصلة مرتبةً واحدةً نحو اليسار، فـ 6,5 ÷ 10 = 0,65.",
+      "explanation": "المعدّل هو المجموع مقسومًا على عدد الأشهر: 39 مئة ÷ 12 = 3 والباقي 3؛ 36 ÷ 12 = 3؛ ننزل 0 فنكتب 0. المعدّل 330 د، ونتحقّق: 12 × 330 = 3 960.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ما خارج القسمة 147 000 ÷ 420؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "350"
+        },
+        {
+          "id": "b",
+          "text": "35",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "c",
+          "text": "3 500"
+        },
+        {
+          "id": "d",
+          "text": "305"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "نحذف صفرًا من كلٍّ منهما: 14 700 ÷ 42. ثمّ 147 مئة ÷ 42 = 3 والباقي 21؛ 210 ÷ 42 = 5؛ ننزل 0 فنكتب 0. الخارج 350، ونتحقّق: 420 × 350 = 147 000.",
       "difficulty": 2
     }
   ]
