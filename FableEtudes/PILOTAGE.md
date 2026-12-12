@@ -131,7 +131,7 @@ Légende : ✅ fait · ⏳ en cours · ❌ à faire · — sans objet.
 
 | Couple | Fiche / manuel | Contenu | En cours · prochaine action |
 | --- | --- | --- | --- |
-| 5ème de base — maths (`math-5eme`) | ✅ `validee-r7/generation` (2026-12-11) : guide `502503` 208/208, manuel `102511` 168/168, cahier `102509` 30/30 ; R-7 sur 211 pages, 14 corrections. 6 bornes renversées (× décimal × décimal, ÷ par décimal, milliards, temps, unités d'aire, angles) ; pourcentage et simplification des fractions hors programme | 12/12 chapitres servis sur l'ancienne fiche ; chapitrage porté à **20** (13 à 20 neufs, manifeste à jour) | ⏳ A3 — **réservée** par `claude/project-thread-3be6u8` : mise à niveau des chapitres 01, 05-11 sur la fiche, puis écriture des chapitres 13 à 20 |
+| 5ème de base — maths (`math-5eme`) | ✅ `validee-r7/generation` (2026-12-11) : guide `502503` 208/208, manuel `102511` 168/168, cahier `102509` 30/30 ; R-7 sur 211 pages, 14 corrections. 6 bornes renversées (× décimal × décimal, ÷ par décimal, milliards, temps, unités d'aire, angles) ; pourcentage et simplification des fractions hors programme | 15/20 servis (2026-12-12) : 01, 06, 07, 08, 10, 11 mis à niveau sur la fiche ; 13, 14, 17 neufs ; reste 02-05, 09, 12 sur l'ancienne fiche ; 15, 16, 18, 19, 20 à écrire | ⏳ A3 — **réservée** par `claude/project-thread-3be6u8` : mise à niveau de 02-05, 09 (unités d'aire en arabe), 11 (cm → صم), 12, puis écriture de 15, 16, 18, 19, 20 |
 
 ### Collège hors concours
 
