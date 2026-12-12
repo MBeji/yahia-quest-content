@@ -1,64 +1,131 @@
 {
-  "title": "Test de compréhension ⭐ : les déterminants et l'expansion du GN",
+  "title": "Vérification de compréhension ⭐",
   "questions": [
     {
-      "prompt": "À quoi sert le déterminant placé devant un nom ?",
+      "prompt": "Quelle phrase est bien écrite ?",
       "options": [
-        { "id": "a", "text": "Il remplace le nom pour éviter une répétition." },
-        { "id": "b", "text": "Il exprime l'action faite par le nom." },
-        { "id": "c", "text": "Il apporte des précisions sur le genre et le nombre du nom." },
-        { "id": "d", "text": "Il relie deux phrases entre elles." }
+        {
+          "id": "a",
+          "text": "Au zoo, ont a vu des girafes qui on un très long cou.",
+          "misconceptionTag": "fr.homophone.on-ont-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Au zoo, on a vu des girafes qui on un très long cou.",
+          "misconceptionTag": "fr.homophone.on-ont-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Au zoo, on a vu des girafes qui ont un très long cou."
+        },
+        {
+          "id": "d",
+          "text": "Au zoo, ont a vu des girafes qui ont un très long cou.",
+          "misconceptionTag": "fr.homophone.on-ont-confondus"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Le déterminant marche devant le nom et indique son genre (masculin/féminin) et son nombre (singulier/pluriel) : un chameau, une gazelle, des moutons.",
+      "explanation": "Devant « a vu », on peut dire « il a vu » : c'est le pronom sujet « on ». Après « des girafes qui », on peut dire « avaient un très long cou » : c'est le verbe avoir, « ont ». Seule la phrase qui écrit « on a vu » puis « qui ont » respecte les deux essais.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans la phrase « Sami emmène son chien au parc », le mot « au » est…",
+      "prompt": "Complète : « Mon lapin … blanc … noir, mais toi, tu … tout gris ! »",
       "options": [
-        { "id": "a", "text": "une préposition toute seule" },
-        { "id": "b", "text": "un article défini contracté (à + le)" },
-        { "id": "c", "text": "un article indéfini" },
-        { "id": "d", "text": "un déterminant démonstratif" }
-      ],
-      "correctOption": "b",
-      "explanation": "« au » est la contraction obligatoire de « à + le » : on ne dit jamais « à le parc ». C'est un article défini contracté, comme aux, du et des.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Complète : « La chatte surveille ___ chatons. »",
-      "options": [
-        { "id": "a", "text": "ses" },
-        { "id": "b", "text": "sa" },
-        { "id": "c", "text": "son" },
-        { "id": "d", "text": "leur" }
+        {
+          "id": "a",
+          "text": "est … et … es"
+        },
+        {
+          "id": "b",
+          "text": "et … est … es",
+          "misconceptionTag": "fr.homophone.et-est-confondus"
+        },
+        {
+          "id": "c",
+          "text": "est … et … est"
+        },
+        {
+          "id": "d",
+          "text": "es … et … est"
+        }
       ],
       "correctOption": "a",
-      "explanation": "« chatons » est un nom pluriel : le possessif doit être au pluriel → ses. « sa » et « son » s'emploient devant un nom singulier, et il n'y a qu'une seule chatte (pas de « leur »).",
+      "explanation": "« Mon lapin était blanc » est correct : verbe être, 3ème personne, « est ». Entre « blanc » et « noir », on relie deux mots (blanc + noir) : « et ». Avec le sujet « tu », le verbe être s'écrit « es ».",
       "difficulty": 1
     },
     {
-      "prompt": "Dans le GN « le cheval de la ferme », l'expansion « de la ferme » est…",
+      "prompt": "Dans « un lézard qui se chauffe au soleil », quelle sorte d'expansion précise le nom « lézard » ?",
       "options": [
-        { "id": "a", "text": "un adjectif épithète" },
-        { "id": "b", "text": "une proposition relative" },
-        { "id": "c", "text": "un complément circonstanciel de lieu" },
-        { "id": "d", "text": "un complément du nom" }
+        {
+          "id": "a",
+          "text": "une proposition relative"
+        },
+        {
+          "id": "b",
+          "text": "un adjectif épithète"
+        },
+        {
+          "id": "c",
+          "text": "un complément du nom"
+        },
+        {
+          "id": "d",
+          "text": "un complément de phrase de lieu"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "Préposition (de) + nom (la ferme) placés après un nom : c'est un complément du nom. Il enrichit le nom « cheval », il ne complète pas la phrase entière comme un CC de lieu.",
+      "correctOption": "a",
+      "explanation": "Le groupe « qui se chauffe au soleil » commence par « qui », contient un verbe conjugué (se chauffe) et suit le nom « lézard » : c'est une proposition relative. Un adjectif épithète serait un seul adjectif, un complément du nom commencerait par une préposition, et un complément de phrase se déplacerait dans la phrase, ce qui est impossible ici.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Remplace l'expansion par un adjectif de même sens : « des animaux qui vivent le jour » → « des animaux … »",
+      "options": [
+        {
+          "id": "a",
+          "text": "nocturnes",
+          "misconceptionTag": "fr.lexique.contraire-pour-synonyme"
+        },
+        {
+          "id": "b",
+          "text": "diurnes"
+        },
+        {
+          "id": "c",
+          "text": "journaliers",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        },
+        {
+          "id": "d",
+          "text": "matinaux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'idée de l'expansion est « le jour » : l'adjectif qui veut dire « qui vit le jour » est « diurnes ». « Nocturnes » dit le contraire (qui vit la nuit). « Journaliers » veut dire « de chaque jour », et « matinaux » se dit de ceux qui se lèvent tôt : aucun des deux ne veut dire « qui vit le jour ».",
       "difficulty": 2
     },
     {
-      "prompt": "Le complément circonstanciel de cause répond à quelle question ?",
+      "prompt": "« Le gardien du parc revient de la forêt. » Quel groupe est un complément du nom ?",
       "options": [
-        { "id": "a", "text": "Quand ?" },
-        { "id": "b", "text": "Pourquoi ?" },
-        { "id": "c", "text": "Où ?" },
-        { "id": "d", "text": "Comment ?" }
+        {
+          "id": "a",
+          "text": "de la forêt",
+          "misconceptionTag": "fr.gn.complement-nom-ou-verbe"
+        },
+        {
+          "id": "b",
+          "text": "Le gardien"
+        },
+        {
+          "id": "c",
+          "text": "du parc"
+        },
+        {
+          "id": "d",
+          "text": "revient"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "Le CC de cause donne la raison de l'action : il répond à « pourquoi ? ». Exemple : le chien aboie parce qu'un inconnu approche. « Quand ? » = temps, « Où ? » = lieu, « Comment ? » = manière.",
+      "correctOption": "c",
+      "explanation": "« Du parc » précise le nom « gardien » : il dit de quel gardien on parle. « De la forêt » commence aussi par « de », mais il ne précise aucun nom : il dit d'où le gardien revient, il complète le verbe « revient ».",
       "difficulty": 2
     }
   ]

@@ -1,99 +1,195 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'escorte royale du GN",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le Grand Carnet de la réserve",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 4,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "132, 138-139",
+    "items": [
+      "Encadrés de règle p. 132",
+      "Je m'exerce ex. 2 p. 132",
+      "Encadré de règle p. 138",
+      "Je m'exerce ex. 1 et 2 p. 138",
+      "Je m'exerce ex. 6 p. 139"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Relie la phrase à son complément de cause : « La cigogne quitte le nord. Le froid arrive. »",
+      "type": "matching",
+      "prompt": "Associe chaque groupe nominal étendu aux expansions qui précisent son nom principal.",
       "options": [
-        { "id": "a", "text": "La cigogne quitte le nord quand le froid arrive." },
-        { "id": "b", "text": "La cigogne quitte le nord où le froid arrive." },
-        { "id": "c", "text": "Le froid arrive parce que la cigogne quitte le nord." },
-        { "id": "d", "text": "La cigogne quitte le nord parce que le froid arrive." }
+        {
+          "id": "l1",
+          "text": "un âne aux longues oreilles qui brait"
+        },
+        {
+          "id": "l2",
+          "text": "une vieille tortue qui dort au soleil"
+        },
+        {
+          "id": "l3",
+          "text": "le grand nid d'une cigogne blanche"
+        },
+        {
+          "id": "l4",
+          "text": "un petit mulet gris et têtu"
+        },
+        {
+          "id": "r1",
+          "text": "un complément du nom et une relative"
+        },
+        {
+          "id": "r2",
+          "text": "un adjectif épithète et une relative"
+        },
+        {
+          "id": "r3",
+          "text": "un adjectif épithète et un complément du nom"
+        },
+        {
+          "id": "r4",
+          "text": "des adjectifs épithètes seulement"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "La cause du départ est le froid : la cigogne quitte le nord parce que le froid arrive ✓ (réponse à « pourquoi ? »). Le piège courant : l'option qui renverse cause et conséquence — le départ de la cigogne ne fait pas arriver le froid. « quand » exprimerait le temps, « où » le lieu.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Réécris à l'impératif (2ᵉ personne du singulier) ET à la forme négative : « Tu donnes des graines aux poussins. »",
-      "options": [
-        { "id": "a", "text": "Ne donne pas des graines aux poussins." },
-        { "id": "b", "text": "Ne donnes pas de graines aux poussins." },
-        { "id": "c", "text": "Ne donne pas de graines aux poussins." },
-        { "id": "d", "text": "Tu ne donnes pas de graines aux poussins." }
-      ],
-      "correctOption": "c",
-      "explanation": "Deux règles à la fois : impératif en -er sans -s (donne) et « des » qui devient « de » à la forme négative → Ne donne pas de graines ✓. Le piège courant : garder « des » après la négation. « donnes » garde un -s fautif, et la phrase avec « Tu » reste à l'indicatif, pas à l'impératif.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Chasse à l'erreur : quelle phrase contient une faute ?",
-      "options": [
-        { "id": "a", "text": "Yasmine emmène son petit frère au parc des oiseaux." },
-        { "id": "b", "text": "Le gardien parle à les visiteurs du zoo de Tunis." },
-        { "id": "c", "text": "Les mouettes tournent autour du port de La Goulette." },
-        { "id": "d", "text": "Le dresseur donne des ordres aux fauves." }
-      ],
-      "correctOption": "b",
-      "explanation": "Ici la bonne réponse est la phrase fautive : « à les visiteurs » est incorrect, car « à + les » se contracte obligatoirement en « aux » → le gardien parle aux visiteurs ✓. Les trois autres phrases emploient correctement les contractés au, du, des et aux.",
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Pour chaque groupe, on cherche d'abord le nom principal, puis ce qui le précise. L'âne : « aux longues oreilles » commence par une préposition, « qui brait » par « qui » avec un verbe conjugué ; « longues » précise « oreilles », pas « âne ». La tortue : « vieille » et « qui dort au soleil ». Le nid : « grand » et « d'une cigogne blanche » ; « blanche » précise « cigogne ». Le mulet : « petit », « gris » et « têtu » sont trois adjectifs.",
       "difficulty": 3
     },
     {
-      "prompt": "« Chaque soir, deux chacals rôdent autour de la bergerie. » Quelle analyse des déterminants est exacte ?",
+      "prompt": "« Les tortues qui vivent dans la mer pondent sur les plages des îles Kuriat. » Quelle phrase remplace la relative par un adjectif de même sens ?",
       "options": [
         {
           "id": "a",
-          "text": "« chaque » est un déterminant indéfini et « deux » un déterminant numéral."
+          "text": "Les tortues de mer pondent sur les plages des îles Kuriat."
         },
         {
           "id": "b",
-          "text": "« chaque » est un article défini et « deux » un déterminant indéfini."
+          "text": "Les tortues terrestres pondent sur les plages des îles Kuriat.",
+          "misconceptionTag": "fr.lexique.contraire-pour-synonyme"
         },
         {
           "id": "c",
-          "text": "« chaque » est un déterminant démonstratif et « deux » un déterminant numéral."
+          "text": "Les tortues marines pondent sur les plages des îles Kuriat."
         },
         {
           "id": "d",
-          "text": "« chaque » est un déterminant exclamatif et « deux » un article défini."
+          "text": "Les tortues des plages pondent sur les îles Kuriat."
         }
       ],
-      "correctOption": "a",
-      "explanation": "« chaque » appartient à la série des déterminants indéfinis (chaque, quelques, plusieurs…) et « deux » indique un nombre précis : c'est un numéral ✓. Le piège courant : confondre l'indéfini « chaque » avec un démonstratif — il ne montre rien, il envisage les soirs un à un.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Remplace le complément du nom par une proposition relative de même sens : « la tortue du désert ».",
-      "options": [
-        { "id": "a", "text": "la tortue qui traverse le désert" },
-        { "id": "b", "text": "la tortue que vit dans le désert" },
-        { "id": "c", "text": "la tortue qui vit dans le désert" },
-        { "id": "d", "text": "la tortue qu'elle vit dans le désert" }
-      ],
       "correctOption": "c",
-      "explanation": "« du désert » signifie que la tortue y vit → la tortue qui vit dans le désert ✓ : « qui » remplace le sujet (la tortue vit). Le piège courant : employer « que » devant un verbe qui a déjà son sujet caché — « que vit » est fautif, tout comme « qu'elle vit » qui ajoute un pronom en trop. « qui traverse le désert » change le sens (passer ≠ habiter).",
+      "explanation": "« Marines » est un adjectif qui veut dire « qui vivent dans la mer » : le sens est gardé et la relative est remplacée par un adjectif épithète. « De mer » a le même sens, mais c'est un complément du nom, pas un adjectif. « Terrestres » dit le contraire, et « des plages » change le sens.",
       "difficulty": 3
     },
     {
-      "prompt": "« Le vétérinaire leur donne leurs vaccins. » Quelle est la nature de « leur » puis de « leurs » ?",
+      "type": "multi",
+      "prompt": "« Chaque printemps, sur le toit de l'école, un couple de cigognes construit un énorme nid de branches. » Coche les expansions d'un nom.",
       "options": [
-        { "id": "a", "text": "Les deux sont des déterminants possessifs." },
+        {
+          "id": "a",
+          "text": "Chaque printemps"
+        },
         {
           "id": "b",
-          "text": "« leur » est un pronom personnel invariable, « leurs » un déterminant possessif."
+          "text": "de l'école"
         },
         {
           "id": "c",
-          "text": "« leur » est un déterminant possessif, « leurs » un pronom personnel."
+          "text": "de cigognes"
         },
-        { "id": "d", "text": "Les deux sont des pronoms personnels." }
+        {
+          "id": "d",
+          "text": "sur le toit de l'école"
+        },
+        {
+          "id": "e",
+          "text": "énorme"
+        },
+        {
+          "id": "f",
+          "text": "de branches"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "« leur » est placé devant le verbe donne : c'est le pronom personnel invariable (= à eux), qui ne prend jamais de -s. « leurs » est placé devant le nom vaccins : c'est le déterminant possessif, accordé au pluriel ✓. Le piège courant : accorder le pronom en écrivant « le vétérinaire leurs donne ».",
+      "answerKey": {
+        "correct": ["b", "c", "e", "f"]
+      },
+      "explanation": "« De l'école » précise « toit », « de cigognes » précise « couple », « énorme » et « de branches » précisent « nid ». « Chaque printemps » dit quand : c'est un complément de phrase. « Sur le toit de l'école » dit où et peut se déplacer : c'est aussi un complément de phrase, même s'il contient lui-même une expansion du nom « toit ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Complète : « Tu … sûr qu'… a fermé l'enclos ? Les chèvres … l'habitude de s'échapper, … la plus rusée … la noire. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "est – on – ont – et – est"
+        },
+        {
+          "id": "b",
+          "text": "es – ont – on – et – est",
+          "misconceptionTag": "fr.homophone.on-ont-confondus"
+        },
+        {
+          "id": "c",
+          "text": "es – on – ont – est – et",
+          "misconceptionTag": "fr.homophone.et-est-confondus"
+        },
+        {
+          "id": "d",
+          "text": "es – on – ont – et – est"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec « tu », le verbe être s'écrit « es ». « Qu'il a fermé » est correct : pronom sujet « on ». « Les chèvres avaient l'habitude » : verbe avoir, « ont ». Puis on relie deux parties de la phrase : « et ». Enfin « la plus rusée était la noire » : verbe être, « est ».",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Remplace « d'Asie » par un adjectif de même sens : « L'éléphant d'Asie a de plus petites oreilles que l'éléphant d'Afrique. » → « L'éléphant … a de plus petites oreilles… »",
+      "answerKey": {
+        "text": "asiatique"
+      },
+      "expectedMistakes": [
+        {
+          "text": "africain",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        }
+      ],
+      "explanation": "L'idée de l'expansion est « l'Asie ». L'adjectif est de la même famille que ce nom, comme « africain » vient de « Afrique » ; attention à ne pas reprendre l'adjectif du second éléphant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« Le vétérinaire du Belvédère sort de bonne heure de la clinique et s'occupe des lionceaux. » Un seul des groupes qui commencent par « de », « du » ou « des » précise un nom. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "du Belvédère"
+        },
+        {
+          "id": "b",
+          "text": "de bonne heure"
+        },
+        {
+          "id": "c",
+          "text": "de la clinique",
+          "misconceptionTag": "fr.gn.complement-nom-ou-verbe"
+        },
+        {
+          "id": "d",
+          "text": "des lionceaux",
+          "misconceptionTag": "fr.gn.complement-nom-ou-verbe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "« Du Belvédère » précise le nom « vétérinaire » : quel vétérinaire ? celui du parc du Belvédère. « De bonne heure » dit quand il sort ; « de la clinique » dit d'où il sort et « des lionceaux » de qui il s'occupe : ces groupes renseignent sur l'action ou se rattachent aux verbes « sort » et « s'occupe », pas à un nom.",
       "difficulty": 3
     }
   ]
