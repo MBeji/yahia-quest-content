@@ -142,7 +142,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic`) | ⚠️ partielle 12 % | 17/17 | ✅ 38 sujets 2002-2026 · 39 missions · 8 épreuves blanches | compléter la fiche ; ch.11 : clé la plus longue dans 27 questions sur 44 du quiz et des mini-sujets (procédure : `content-engine/references/correction-cle-longue.md`) ; 12 pièges sans distracteur (`campagnes/9eme-au-patron/arabe-9eme/etiquettes/rapport-fusion.md` § 6) ; relecture native des 38 libellés d'étiquette |
+| arabe (`arabic`) | ⚠️ partielle 12 % | 17/17 | ✅ 38 sujets 2002-2026 · 39 missions · 8 épreuves blanches | compléter la fiche ; 5 pièges sans distracteur faute de question qui teste la notion (01 n°1, 04 n°10, 06 n°4, 15 n°12, 16 n°6 ; `campagnes/9eme-au-patron/arabe-9eme/etiquettes/rapport-fusion.md` § 6) ; relecture native des libellés d'étiquette (38 + 7 neufs du 2026-12-12) |
 | anglais (`english`) | ✅ complète | 10/10 | ✅ 41 sujets 2001-2026 · 26 missions · 3 épreuves blanches | noms des chapitres 06 et 07 du manifeste ≠ contenu (`36-…/en-cours/anglais/SUIVIS.md` S1) |
 | francais (`french`) | ✅ validée R-7 | 15/15 | ✅ 41 sujets 2001-2026 · 33 missions · 7 épreuves blanches | épreuve blanche du module 5 possible |
 | maths (`math`) | ✅ complète | 15/15 | ✅ 40 sujets 2001-2026 · 238 missions · 10 épreuves blanches | mission `01/08-devoir` : questions 1, 6 et 7 débordent du chapitre (à reprendre) |
