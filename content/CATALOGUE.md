@@ -89,7 +89,7 @@
 | `english-6eme` | English | 6eme-base | en | 7 | 57 | 7 |
 | `french-6eme` | Français | 6eme-base | fr | 8 | 73 | 8 |
 | `math-7eme` | الرياضيات | 7eme-base | ar | 13 | 78 | 13 |
-| `french-7eme` | Français | 7eme-base | fr | 6 | 36 | 6 |
+| `french-7eme` | Français | 7eme-base | fr | 9 | 48 | 9 |
 | `arabic-7eme` | العربية | 7eme-base | ar | 17 | 102 | 17 |
 | `sciences-physiques-7eme` | العلوم الفيزيائية | 7eme-base | ar | 6 | 36 | 6 |
 | `english-7eme` | English | 7eme-base | en | 5 | 30 | 5 |
