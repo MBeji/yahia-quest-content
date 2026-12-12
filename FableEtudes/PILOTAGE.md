@@ -187,8 +187,8 @@ Lecture des colonnes :
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
 | chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ❌ à faire | missions d'examen |
-| anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 33/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 19 chapitre(s) ; missions d'examen |
-| anglais (`english-…` × 5 sections) | ⚠️ partielle 92 % | 33/42 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 9 chapitre(s) ; missions d'examen |
+| anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 36/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 16 chapitre(s) ; missions d'examen |
+| anglais (`english-…` × 5 sections) | ⚠️ partielle 92 % | 36/42 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 6 chapitre(s) ; missions d'examen |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
@@ -244,7 +244,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 - 5ᵉ : éducation islamique 8 chapitres (13-20) ; mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
 - 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
-- Bac : anglais 9 chapitres (34-42 ; 19 pour la section Lettres) ; philosophie des sections scientifiques 2 chapitres sur 5.
+- Bac : anglais 6 chapitres (37-42 ; 16 pour la section Lettres) ; philosophie des sections scientifiques 2 chapitres sur 5.
 - Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
 
 **C. Fiches à compléter** (lecture du manuel ; tant qu'une fiche est partielle, les chapitres en
