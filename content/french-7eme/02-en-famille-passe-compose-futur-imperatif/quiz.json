@@ -1,67 +1,80 @@
 {
-  "title": "Test de compréhension ⭐",
+  "title": "Vérification de compréhension ⭐",
   "questions": [
     {
-      "prompt": "Comment se forme le passé composé ?",
+      "prompt": "Complète au présent : « Vous … la vaisselle après le repas. »",
       "options": [
-        { "id": "a", "text": "Avec le verbe seul, terminé par -ait" },
-        { "id": "b", "text": "Avec l'auxiliaire être ou avoir au présent + le participe passé" },
-        { "id": "c", "text": "Avec l'auxiliaire être ou avoir au futur + l'infinitif" },
-        { "id": "d", "text": "Avec le pronom sujet + l'infinitif du verbe" }
+        { "id": "a", "text": "faisons" },
+        { "id": "b", "text": "faites" },
+        {
+          "id": "c",
+          "text": "faisez",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        { "id": "d", "text": "font" }
       ],
       "correctOption": "b",
-      "explanation": "Le passé composé s'écrit toujours en deux mots : l'auxiliaire être ou avoir conjugué au présent, suivi du participe passé (ex. : « papa a préparé », « ma sœur est rentrée »).",
+      "explanation": "Avec « vous », le présent de « faire » est irrégulier : vous faites, comme vous dites et vous êtes. « Faisez » imite à tort « vous chantez » ; « faisons » va avec « nous » et « font » avec « ils ».",
       "difficulty": 1
     },
     {
-      "prompt": "Au futur simple, quelles sont les terminaisons, valables pour tous les verbes ?",
-      "options": [
-        { "id": "a", "text": "-e, -es, -e, -ons, -ez, -ent" },
-        { "id": "b", "text": "-ais, -ais, -ait, -ions, -iez, -aient" },
-        { "id": "c", "text": "-rai, -ras, -ra, -rons, -rez, -ront" },
-        { "id": "d", "text": "-é, -i, -u, -is, -it, -us" }
-      ],
-      "correctOption": "c",
-      "explanation": "Au futur simple, tous les verbes, sans exception, prennent les mêmes terminaisons : -rai, -ras, -ra, -rons, -rez, -ront (ex. : je rangerai, nous rangerons).",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelles sont les deux caractéristiques du verbe à l'impératif ?",
+      "prompt": "Quel verbe se conjugue avec l'auxiliaire « être » au passé composé ?",
       "options": [
         {
           "id": "a",
-          "text": "Le sujet n'est pas exprimé et le verbe ne compte que trois personnes."
+          "text": "marcher",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
         },
-        { "id": "b", "text": "Le sujet est toujours exprimé et le verbe compte six personnes." },
-        { "id": "c", "text": "Le verbe est toujours au pluriel et se termine par -ez." },
-        { "id": "d", "text": "Le verbe est précédé de « ne » et suivi de « pas »." }
+        { "id": "b", "text": "écouter" },
+        { "id": "c", "text": "arriver" },
+        {
+          "id": "d",
+          "text": "courir",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        }
       ],
-      "correctOption": "a",
-      "explanation": "L'impératif sert à donner des ordres ou des conseils : le sujet n'est pas exprimé et le verbe ne se conjugue qu'à trois personnes (tu, nous, vous) : « Range ! Rangeons ! Rangez ! ».",
+      "correctOption": "c",
+      "explanation": "« Arriver » est un verbe de mouvement de la liste (aller, venir, partir, arriver…) : il est arrivé. « Marcher » et « courir » parlent aussi d'un déplacement mais prennent « avoir » (j'ai marché, il a couru) ; « écouter » prend « avoir » comme la plupart des verbes.",
       "difficulty": 1
     },
     {
-      "prompt": "De quoi est constituée une phrase minimale ?",
+      "prompt": "Quelle est la valeur du présent dans « Le soleil se couche à l'ouest. » ?",
       "options": [
-        { "id": "a", "text": "D'un verbe conjugué et d'un complément circonstanciel" },
-        { "id": "b", "text": "D'un groupe sujet et d'un complément de temps" },
-        { "id": "c", "text": "D'un seul mot suivi d'un point d'exclamation" },
-        { "id": "d", "text": "D'un groupe sujet et d'un groupe verbal" }
+        { "id": "a", "text": "Une action en train de se réaliser" },
+        { "id": "b", "text": "Un récit passé rendu plus vivant" },
+        { "id": "c", "text": "Une action achevée avant une autre" },
+        { "id": "d", "text": "Une vérité générale" }
       ],
       "correctOption": "d",
-      "explanation": "La phrase minimale est réduite à ses deux groupes obligatoires : le groupe sujet (qui fait l'action) et le groupe verbal (ce que fait ou ce qu'est le sujet), ex. : « Mon frère débarrasse la table. »",
+      "explanation": "La phrase est vraie tous les jours, pour tout le monde : on peut ajouter « toujours » sans changer le sens. C'est une vérité générale. Aucun indice ne la situe maintenant ou dans un récit passé, et l'action achevée est la valeur du passé composé, pas du présent.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle phrase est une phrase impérative ?",
+      "options": [
+        { "id": "a", "text": "Ne mets pas tes pieds sur la table !" },
+        {
+          "id": "b",
+          "text": "Quel désordre il y a sur la table !",
+          "misconceptionTag": "fr.phrase.type-par-ponctuation"
+        },
+        { "id": "c", "text": "Papa met la table pour le dîner ce soir." },
+        { "id": "d", "text": "Qui a mis les assiettes sur la table ?" }
+      ],
+      "correctOption": "a",
+      "explanation": "« Ne mets pas tes pieds sur la table ! » interdit quelque chose, sans sujet exprimé : c'est une phrase impérative, même avec un point d'exclamation. « Quel désordre… ! » exprime un sentiment (exclamative), « Papa met la table… » donne une information (déclarative), « Qui a mis… ? » demande une information (interrogative).",
       "difficulty": 2
     },
     {
-      "prompt": "Complète : « Yasmine ___ rangé sa chambre avant le déjeuner. »",
+      "prompt": "Complète : « … dimanche, mon oncle … assis près de la fenêtre. »",
       "options": [
-        { "id": "a", "text": "à" },
-        { "id": "b", "text": "a" },
-        { "id": "c", "text": "as" },
-        { "id": "d", "text": "ont" }
+        { "id": "a", "text": "Se – s'est" },
+        { "id": "b", "text": "Ce – s'est" },
+        { "id": "c", "text": "Ce – c'est" },
+        { "id": "d", "text": "Se – c'est" }
       ],
       "correctOption": "b",
-      "explanation": "On peut dire « Yasmine avait rangé sa chambre » : c'est donc le verbe avoir à la 3e personne du singulier, qui s'écrit « a » sans accent. « à » est une préposition et « as » correspond au sujet « tu ».",
+      "explanation": "Devant le nom « dimanche », on écrit le déterminant « ce ». Après le sujet « mon oncle », le verbe pronominal « s'asseoir » au passé composé s'écrit « s'est » : on dirait « je me suis assis ». « Se » ne se place jamais devant un nom, et « c'est » ne suit pas un sujet.",
       "difficulty": 2
     }
   ]

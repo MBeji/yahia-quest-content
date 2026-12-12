@@ -1,64 +1,139 @@
 {
-  "title": "Test de compréhension ⭐",
+  "title": "Vérification de compréhension ⭐",
   "questions": [
     {
-      "prompt": "Qu'exprime le futur simple ?",
+      "prompt": "« Tu donneras à boire aux chèvres », dit le berger à son fils. Qu'exprime ici le futur, et qu'est-ce qui le montre ?",
       "options": [
-        { "id": "a", "text": "Une action passée et terminée" },
-        { "id": "b", "text": "Une action qui se déroule en ce moment" },
-        { "id": "c", "text": "Une action à venir" },
-        { "id": "d", "text": "Une vérité générale" }
+        {
+          "id": "a",
+          "text": "une action à venir : le verbe est au futur",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
+        {
+          "id": "b",
+          "text": "un ordre : le verbe se termine par -ras",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
+        {
+          "id": "c",
+          "text": "un ordre : le berger demande à son fils d'agir"
+        },
+        {
+          "id": "d",
+          "text": "une action à venir : le berger prévoit ce qui arrivera",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Le futur simple exprime une action à venir : « Demain, nous visiterons la médina. » L'action passée relève du passé composé, l'action en cours et la vérité générale relèvent du présent.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelles sont les terminaisons du futur simple, identiques pour tous les verbes ?",
-      "options": [
-        { "id": "a", "text": "-e, -es, -e, -ons, -ez, -ent" },
-        { "id": "b", "text": "-rai, -ras, -ra, -rons, -rez, -ront" },
-        { "id": "c", "text": "-rais, -rais, -rait, -rions, -riez, -raient" },
-        { "id": "d", "text": "-s, -s, -t, -ons, -ez, -ont" }
-      ],
-      "correctOption": "b",
-      "explanation": "Au futur simple, tous les verbes prennent les terminaisons -rai, -ras, -ra, -rons, -rez, -ront. Attention au piège du « s » : « je visiterai » s'écrit sans « s » final.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "De quoi est composé un groupe nominal minimal ?",
-      "options": [
-        { "id": "a", "text": "D'un déterminant et d'un nom" },
-        { "id": "b", "text": "D'un nom et d'un adjectif épithète" },
-        { "id": "c", "text": "D'un déterminant, d'un nom et d'un adjectif" },
-        { "id": "d", "text": "D'un sujet et d'un verbe" }
-      ],
-      "correctOption": "a",
-      "explanation": "Le GN minimal se réduit à un déterminant + un nom : « le souk », « une ferme ». Dès qu'on ajoute un adjectif épithète, le GN devient étendu.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Où se trouve l'adjectif attribut ?",
-      "options": [
-        { "id": "a", "text": "Toujours placé devant le nom" },
-        { "id": "b", "text": "Dans le GN, directement à côté du nom" },
-        { "id": "c", "text": "Toujours en début de phrase" },
-        { "id": "d", "text": "Après un verbe d'état comme « être » ou « sembler »" }
-      ],
-      "correctOption": "d",
-      "explanation": "L'attribut est relié au nom par un verbe d'état (être, sembler, paraître, devenir, rester) : « La campagne est calme. » L'adjectif placé à côté du nom dans le GN est, lui, une épithète.",
+      "explanation": "Le berger ne prévoit pas un événement : il demande à son fils d'agir. Le futur « donneras » exprime donc un ordre, et c'est la situation qui le montre : qui parle, à qui, pour quoi faire. La forme seule ne suffit pas : « tu prendras le louage » se termine aussi par -ras et annonce une action à venir.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour vérifier qu'il faut écrire « est » (et non « et »), on peut le remplacer par :",
+      "prompt": "Complète au futur : « Demain, les enfants (jouer) … dans le pré. »",
       "options": [
-        { "id": "a", "text": "« et puis »" },
-        { "id": "b", "text": "« était »" },
-        { "id": "c", "text": "« il »" },
-        { "id": "d", "text": "« avaient »" }
+        {
+          "id": "a",
+          "text": "jouront",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "id": "b",
+          "text": "jouent",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "id": "c",
+          "text": "jouerons",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "d",
+          "text": "joueront"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le sujet « les enfants » est à la 3e personne du pluriel : la terminaison du futur est -ront. « Jouer » est un verbe en -ouer : on écrit l'infinitif entier, avec son e muet qu'on ne prononce pas, d'où « joueront ». « Jouront » oublie ce e, « jouent » est un présent et « jouerons » est la terminaison de « nous ».",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la phrase minimale de : « Au printemps, dans les champs, les paysans sèment le blé. » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les paysans sèment le blé."
+        },
+        {
+          "id": "b",
+          "text": "Au printemps, les paysans sèment le blé.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Dans les champs, les paysans sèment le blé.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Les paysans sèment.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La phrase minimale garde seulement le GNS (« les paysans ») et le GV (« sèment le blé ») : « Les paysans sèment le blé. » « Au printemps » et « dans les champs » sont des compléments de phrase : on peut les supprimer sans perdre le sens, donc ils ne restent pas, même déplacés à la fin. « Le blé » fait partie du GV : il accompagne le verbe et ne se déplace pas, on le garde.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que peut-on dire du groupe « en silence » dans « Les élèves traversent la cour en silence. » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "complément de phrase de lieu",
+          "misconceptionTag": "fr.complement.lieu-temps-maniere-confondus"
+        },
+        {
+          "id": "b",
+          "text": "complément de phrase de manière"
+        },
+        {
+          "id": "c",
+          "text": "complément de phrase de temps",
+          "misconceptionTag": "fr.complement.lieu-temps-maniere-confondus"
+        },
+        {
+          "id": "d",
+          "text": "il fait partie du GV : on ne peut pas le supprimer",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« est » est le verbe être à la 3e personne du singulier : on peut le remplacer par « était ». Si c'est « et puis » qui convient, il faut écrire « et » ; « avaient » sert à vérifier « ont » et « il » à vérifier « on ».",
+      "explanation": "On pose la question au verbe : les élèves traversent la cour comment ? En silence. C'est un complément de phrase de manière : il ne répond ni à « où ? » ni à « quand ? ». Sans lui, « Les élèves traversent la cour » reste complet : il ne fait pas partie du GV.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Complète : « Tu … une maison … la campagne ? »",
+      "options": [
+        {
+          "id": "a",
+          "text": "as / à"
+        },
+        {
+          "id": "b",
+          "text": "as / a",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        },
+        {
+          "id": "c",
+          "text": "a / à",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "d",
+          "text": "a / a",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On peut dire « Tu avais une maison » : c'est le verbe avoir, et avec « tu » on écrit « as ». « Avais la campagne » est impossible : c'est la préposition invariable « à ». On écrit donc « Tu as une maison à la campagne ? »",
       "difficulty": 2
     }
   ]

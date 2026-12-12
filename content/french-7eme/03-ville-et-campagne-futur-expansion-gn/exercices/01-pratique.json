@@ -1,82 +1,195 @@
 {
-  "title": "⭐ Exercice : premiers pas entre ville et campagne",
+  "title": "⭐ Exercice : Premiers pas sur la route de Testour",
   "difficulty": 1,
   "mode": "practice",
   "xpReward": 50,
   "rewardCoins": 10,
   "displayOrder": 1,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "74-75, 82-83, 90",
+    "items": [
+      "Encadré « Le futur » p. 74",
+      "Je m'exerce ex. 3 p. 74-75",
+      "Je m'exerce ex. 1 p. 82",
+      "Encadré « Compléments de phrase » p. 83",
+      "Encadré « Attention » p. 83",
+      "Je m'exerce ex. 1 p. 90"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Complète : « Demain, nous ____ la médina de Tunis. » (visiter)",
+      "prompt": "Complète au futur : « Ce soir, je (téléphoner) … à mon oncle de Kairouan. »",
       "options": [
-        { "id": "a", "text": "visitons" },
-        { "id": "b", "text": "visiterons" },
-        { "id": "c", "text": "visiterions" },
-        { "id": "d", "text": "visitrons" }
+        {
+          "id": "a",
+          "text": "téléphoneras",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "b",
+          "text": "téléphonerai"
+        },
+        {
+          "id": "c",
+          "text": "téléphone",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "id": "d",
+          "text": "téléphonera",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« Demain » annonce une action à venir : futur simple. Radical (l'infinitif) + terminaison de « nous » : visiter + -ons → « visiterons ». « Visitons » est le présent et « visiterions » n'a pas la terminaison -rons du futur.",
+      "explanation": "Le sujet est « je » : au futur, la terminaison est -rai. On écrit l'infinitif entier « téléphoner », puis -ai : je téléphonerai. « Téléphoneras » va avec « tu », « téléphonera » avec « il » ou « elle », et « téléphone » est un présent.",
       "difficulty": 1
     },
     {
-      "prompt": "Complète : « L'année prochaine, j'____ chez mes grands-parents au village. » (aller)",
+      "type": "multi",
+      "prompt": "Coche les phrases dont le verbe porte une terminaison du futur.",
       "options": [
-        { "id": "a", "text": "allerai" },
-        { "id": "b", "text": "vais" },
-        { "id": "c", "text": "irai" },
-        { "id": "d", "text": "irais" }
+        {
+          "id": "a",
+          "text": "Nous partirons à l'aube."
+        },
+        {
+          "id": "b",
+          "text": "Le car arrive à Sousse."
+        },
+        {
+          "id": "c",
+          "text": "Vous verrez la mer de Mahdia."
+        },
+        {
+          "id": "d",
+          "text": "Ils ont cueilli les figues."
+        },
+        {
+          "id": "e",
+          "text": "Tu seras content de ton voyage."
+        }
       ],
-      "correctOption": "c",
-      "explanation": "« Aller » a un radical irrégulier au futur : ir-. On écrit « j'irai ». « Allerai » régularise le verbe à tort, « vais » est le présent, et « irais » ajoute un « s » que la 1re personne du futur ne prend pas.",
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Au futur, tous les verbes se terminent par -rai, -ras, -ra, -rons, -rez, -ront : « partirons », « verrez » et « seras » (futur de être) en font partie. « Arrive » est un présent et « ont cueilli » un passé composé : ils n'ont pas ces terminaisons.",
       "difficulty": 1
     },
     {
-      "prompt": "Lequel de ces groupes est un GN minimal (déterminant + nom) ?",
+      "prompt": "Laquelle de ces phrases est une phrase étendue ?",
       "options": [
-        { "id": "a", "text": "le souk" },
-        { "id": "b", "text": "le grand souk" },
-        { "id": "c", "text": "il" },
-        { "id": "d", "text": "le souk animé" }
+        {
+          "id": "a",
+          "text": "Les pêcheurs réparent leurs filets le soir."
+        },
+        {
+          "id": "b",
+          "text": "Les pêcheurs de Sfax vont au port du village.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Les vieux pêcheurs réparent leurs filets."
+        },
+        {
+          "id": "d",
+          "text": "Les pêcheurs de Sfax réparent leurs filets."
+        }
       ],
       "correctOption": "a",
-      "explanation": "« Le souk » = déterminant + nom, sans expansion : c'est un GN minimal. « Le grand souk » et « le souk animé » contiennent un adjectif épithète (GN étendus), et « il » est un pronom : c'est aussi un GN minimal, mais il n'a pas la forme « déterminant + nom » demandée.",
-      "difficulty": 1
+      "explanation": "Une phrase étendue est une phrase minimale enrichie d'un complément de phrase. Dans « Les pêcheurs réparent leurs filets le soir », « le soir » répond à « quand ? », se déplace (« Le soir, les pêcheurs réparent leurs filets ») et se supprime : c'est un complément de phrase. « Vieux » et « de Sfax » précisent le nom « pêcheurs » sans être des compléments de phrase, et « au port du village » fait partie du GV de « vont » : ces trois phrases n'ont aucun complément de phrase, elles ne sont pas étendues.",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans la phrase « Les ruelles étroites de la médina attirent les visiteurs. », quel mot est un adjectif épithète ?",
+      "type": "matching",
+      "prompt": "Relie chaque groupe en guillemets à ce qu'il est dans sa phrase.",
       "options": [
-        { "id": "a", "text": "Les" },
-        { "id": "b", "text": "ruelles" },
-        { "id": "c", "text": "étroites" },
-        { "id": "d", "text": "visiteurs" }
+        {
+          "id": "l1",
+          "text": "« le soir » dans « Mon voisin arrose son jardin le soir. »"
+        },
+        {
+          "id": "l2",
+          "text": "« lentement » dans « Le vieil âne avance lentement. »"
+        },
+        {
+          "id": "l3",
+          "text": "« dans le jardin » dans « Ma sœur lit dans le jardin. »"
+        },
+        {
+          "id": "l4",
+          "text": "« à l'école » dans « Le petit Adam va à l'école. »"
+        },
+        {
+          "id": "r1",
+          "text": "un complément de phrase de temps"
+        },
+        {
+          "id": "r2",
+          "text": "un complément de phrase de manière"
+        },
+        {
+          "id": "r3",
+          "text": "un complément de phrase de lieu"
+        },
+        {
+          "id": "r4",
+          "text": "un complément qui fait partie du GV"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "« Étroites » est placé dans le GN, directement à côté du nom « ruelles » : c'est un adjectif épithète. « Les » est un déterminant, « ruelles » et « visiteurs » sont des noms.",
-      "difficulty": 1
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "On pose la question au verbe : mon voisin arrose son jardin quand ? le soir (temps) ; l'âne avance comment ? lentement (manière) ; ma sœur lit où ? dans le jardin (lieu). « À l'école » répond aussi à « où ? », mais sans lui « Le petit Adam va » est incomplet : il fait partie du GV et ne peut pas être supprimé.",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans la phrase « La campagne est calme. », le mot « calme » est :",
+      "prompt": "Quelle phrase est bien écrite ?",
       "options": [
-        { "id": "a", "text": "un déterminant" },
-        { "id": "b", "text": "un adjectif épithète" },
-        { "id": "c", "text": "un nom" },
-        { "id": "d", "text": "un adjectif attribut" }
+        {
+          "id": "a",
+          "text": "Le berger à conduit ses moutons à la source.",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le berger a conduit ses moutons a la source.",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le berger à conduit ses moutons a la source.",
+          "misconceptionTag": "fr.homophone.a-a-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le berger a conduit ses moutons à la source."
+        }
       ],
       "correctOption": "d",
-      "explanation": "« Calme » est relié au nom par le verbe d'état « est » : c'est un adjectif attribut du sujet « la campagne ». Il serait épithète s'il touchait le nom dans le GN : « la campagne calme ».",
-      "difficulty": 1
+      "explanation": "On peut dire « Le berger avait conduit » : c'est le verbe avoir, qu'on écrit « a », sans accent. On ne peut pas dire « avait la source » : c'est la préposition invariable « à », avec un accent grave. Une seule phrase respecte les deux choix.",
+      "difficulty": 2
     },
     {
-      "prompt": "Complète : « Mes cousins ____ une oliveraie au Cap Bon. »",
-      "options": [
-        { "id": "a", "text": "on" },
-        { "id": "b", "text": "ont" },
-        { "id": "c", "text": "et" },
-        { "id": "d", "text": "est" }
+      "type": "short_answer",
+      "prompt": "Écris le verbe « créer » au futur, sans le pronom : « Je … un petit jardin sur mon balcon. »",
+      "answerKey": {
+        "text": "créerai"
+      },
+      "expectedMistakes": [
+        {
+          "text": "crérai",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "On peut dire « Mes cousins avaient une oliveraie » : il s'agit donc du verbe avoir, « ont ». « On » est un pronom sujet (remplaçable par « il ») et ne convient pas ici.",
-      "difficulty": 1
+      "explanation": "« Créer » est un verbe en -éer : on écrit l'infinitif entier, avec son e muet, puis la terminaison -ai de « je ». Ce e ne se prononce pas, mais il s'écrit : c'est le e final de l'infinitif, qu'on garde au futur.",
+      "difficulty": 2
     }
   ]
 }

@@ -1,81 +1,180 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : transformations sous contraintes",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conteur du Cap Bon",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 4,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "9, 13, 16-17, 20",
+    "items": [
+      "J'ai une difficulté, j'en parle ! p. 9",
+      "Lecture compréhension p. 13",
+      "Échange et évaluation p. 16",
+      "Encadré Pour répondre à… p. 17",
+      "Exercices de grammaire ex. 1 et 3 p. 20"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Quelle phrase est à la fois de type interrogatif et de forme négative ?",
+      "prompt": "Consigne : « Relève un indice qui montre que l'histoire se passe en hiver. » Rim ne connaît pas le mot indice. Que dit-elle à son professeur ?",
       "options": [
-        { "id": "a", "text": "Pourquoi ne viens-tu pas à l'entraînement ?" },
-        { "id": "b", "text": "Ne dis rien à ton adversaire !" },
-        { "id": "c", "text": "Tu ne viens pas à l'entraînement." },
-        { "id": "d", "text": "Viens-tu à l'entraînement ?" }
+        {
+          "id": "a",
+          "text": "Excusez-moi, que signifie le mot « indice » ?"
+        },
+        {
+          "id": "b",
+          "text": "« Indice », c'est quoi ce truc ?",
+          "misconceptionTag": "fr.registre.familier-garde"
+        },
+        {
+          "id": "c",
+          "text": "Monsieur, je peux sauter cette question ?"
+        },
+        {
+          "id": "d",
+          "text": "Vous pouvez répéter toute la consigne plus fort ?"
+        }
       ],
       "correctOption": "a",
-      "explanation": "La phrase a pose une question (« ? ») et contient la négation « ne… pas » : elle cumule le type interrogatif et la forme négative ✓. La phrase c est négative mais déclarative, la d est interrogative mais affirmative.",
+      "explanation": "La difficulté de Rim est dans le vocabulaire : un mot clé lui manque. Elle demande donc poliment son sens : « Excusez-moi, que signifie le mot… ? » « C'est quoi ce truc » est une tournure familière qu'on n'emploie pas avec un professeur ; faire répéter plus fort ne l'aide pas, puisqu'elle a bien entendu ; sauter la question ne règle rien.",
       "difficulty": 2
     },
     {
-      "prompt": "Un élève a écrit : « Je ranges ma chambre, je finis mes devoirs, j'appelle mon frère et nous jouons ensemble. » Quel verbe est mal conjugué ?",
+      "type": "multi",
+      "prompt": "Lis : « À midi, Hamza entend crier son petit frère. Il court très vite, pieds nus, vers la plage, pour l'aider à tirer la barque sur le sable. » Quelles réponses conviennent à la question « Pourquoi Hamza court-il vers la plage ? » ?",
       "options": [
-        { "id": "a", "text": "« finis »" },
-        { "id": "b", "text": "« ranges »" },
-        { "id": "c", "text": "« appelle »" },
-        { "id": "d", "text": "« jouons »" }
+        {
+          "id": "a",
+          "text": "Parce qu'il entend crier son petit frère."
+        },
+        {
+          "id": "b",
+          "text": "Pour aider son frère à tirer la barque."
+        },
+        {
+          "id": "c",
+          "text": "Il court très vite, pieds nus."
+        },
+        {
+          "id": "d",
+          "text": "Il court vers la plage à midi."
+        },
+        {
+          "id": "e",
+          "text": "Oui, il court vers la plage."
+        }
       ],
-      "correctOption": "b",
-      "explanation": "Question « chasse à l'erreur » : la bonne réponse est le verbe fautif. Ranger est du 1er groupe : avec « je », la terminaison est -e → « je range », sans -s ✓. Le piège courant : croire que « je finis » est faux — finir est du 2e groupe et prend bien -is avec je.",
-      "difficulty": 2
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "« Pourquoi » appelle deux sortes de réponses : parce que + la cause (il entend crier son petit frère) et pour + le but (aider son frère à tirer la barque). « Très vite, pieds nus » répond à « comment », « à midi » répond à « quand », et « oui » répondrait à une question en « est-ce que » seul.",
+      "difficulty": 3
     },
     {
-      "prompt": "Transforme au passé composé ET à la forme négative : « Rim se promène sur la plage. »",
+      "prompt": "Texte : « Le poisson saute hors de l'eau et retombe près de la barque. » Consigne : « Relève les deux verbes qui disent ce que fait le poisson, puis dis à quel temps ils sont conjugués. » Quelle réponse traite toute la consigne ?",
       "options": [
-        { "id": "a", "text": "Rim ne c'est pas promenée sur la plage." },
-        { "id": "b", "text": "Rim ne s'est pas promené sur la plage." },
-        { "id": "c", "text": "Rim n'a pas promené sur la plage." },
-        { "id": "d", "text": "Rim ne s'est pas promenée sur la plage." }
+        {
+          "id": "a",
+          "text": "saute, retombe",
+          "misconceptionTag": "fr.lecture.consigne-incomplete"
+        },
+        {
+          "id": "b",
+          "text": "saute, barque : présent"
+        },
+        {
+          "id": "c",
+          "text": "saute, retombe : présent"
+        },
+        {
+          "id": "d",
+          "text": "saute, retombe : passé composé"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La consigne a deux verbes à l'impératif, donc deux tâches : relever les verbes (saute, retombe), puis dire leur temps. Ils sont au présent : un seul mot, sans auxiliaire. Donner seulement les verbes ne traite que la moitié de la consigne ; le passé composé demanderait un auxiliaire et un participe passé (a sauté). « Barque » est un nom, pas un verbe : il ne dit pas ce que fait le poisson.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Lis : « Écoutez, ô gens assis autour du feu ! Autrefois, dans un village du Cap Bon, vivait un berger, Hamma. Chaque jour, il menait ses moutons dans la colline. Chaque soir, il jouait de la flûte devant sa porte. Un soir, pourtant, la flûte de Hamma resta muette devant sa porte : un loup rôdait près de l'enclos. » Quelles phrases appartiennent à la situation d'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque jour, il menait ses moutons dans la colline."
+        },
+        {
+          "id": "b",
+          "text": "Chaque soir, il jouait de la flûte devant sa porte."
+        },
+        {
+          "id": "c",
+          "text": "Un soir, pourtant, la flûte de Hamma resta muette devant sa porte."
+        },
+        {
+          "id": "d",
+          "text": "Écoutez, ô gens assis autour du feu !"
+        },
+        {
+          "id": "e",
+          "text": "Un loup rôdait près de l'enclos."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "La situation d'équilibre est faite d'habitudes : « Chaque jour… », « Chaque soir… ». « Un soir » raconte un moment unique, et le loup qui rôde en fait partie : l'équilibre est fini. « Écoutez… » est la formule d'ouverture, où le conteur parle à son public.",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Conjugue le verbe faire au temps qui convient : « Demain matin, la grand-mère (faire) du pain pour toute la famille. »",
+      "answerKey": {
+        "text": "fera"
+      },
+      "acceptedAnswers": ["la grand-mère fera"],
+      "expectedMistakes": [
+        {
+          "text": "faira",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "text": "fait",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "text": "a fait",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        }
+      ],
+      "explanation": "« Demain matin » annonce une action à venir : on emploie le futur. Faire fait partie des verbes dont le futur s'apprend : il ne se forme pas sur l'infinitif (on dit je ferai, tu feras, et non je fairai) ; à la 3e personne du singulier, la terminaison est -a. Le présent et le passé composé ne vont pas avec « demain ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« Au fond de la cour, sous le vieux figuier, la jarre qui contenait l'eau fraîche attendait les moissonneurs. » Quel est le GNS de cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au fond de la cour, sous le vieux figuier"
+        },
+        {
+          "id": "b",
+          "text": "l'eau fraîche"
+        },
+        {
+          "id": "c",
+          "text": "attendait les moissonneurs"
+        },
+        {
+          "id": "d",
+          "text": "la jarre qui contenait l'eau fraîche"
+        }
       ],
       "correctOption": "d",
-      "explanation": "Trois étapes : (1) verbe pronominal → auxiliaire être : « s'est » ; (2) accord du participe passé avec le sujet féminin « Rim » → « promenée » ; (3) négation « ne… pas » autour de l'auxiliaire ✓. Le piège courant : écrire « c'est » devant le participe passé — devant un participe passé, c'est toujours « s'est ».",
-      "difficulty": 3
-    },
-    {
-      "prompt": "« Hier, je marche tranquillement sur l'avenue quand un cycliste surgit devant moi. » Les verbes sont au présent alors que la scène s'est passée hier. Pourquoi ?",
-      "options": [
-        { "id": "a", "text": "C'est un présent de vérité générale." },
-        { "id": "b", "text": "C'est une erreur : il fallait conjuguer au passé composé." },
-        { "id": "c", "text": "C'est le présent de narration, qui rend le récit plus vivant." },
-        { "id": "d", "text": "C'est une action en train de se réaliser au moment où l'on parle." }
-      ],
-      "correctOption": "c",
-      "explanation": "Le présent peut remplacer les temps du passé dans un récit : c'est le présent de narration, qui rend la scène plus vivante ✓. Ce n'est donc pas une faute. Le piège courant : confondre avec l'action en cours — « hier » prouve que la scène est passée.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Complète : « ___ matin-là, Selim ___ levé en retard : ___ la faute de son réveil cassé ! »",
-      "options": [
-        { "id": "a", "text": "Ce / c'est / s'est" },
-        { "id": "b", "text": "Se / s'est / c'est" },
-        { "id": "c", "text": "Ce / s'est / c'est" },
-        { "id": "d", "text": "Ce / s'est / s'est" }
-      ],
-      "correctOption": "c",
-      "explanation": "« Ce matin-là » : déterminant démonstratif devant un nom masculin ✓. « Selim s'est levé » : suivi d'un participe passé → s'est ✓. « C'est la faute… » : remplaçable par « cela est la faute » → c'est ✓. Le piège courant : inverser s'est et c'est — le test « cela est » tranche à chaque fois.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Transforme en phrase exclamative : « Cette victoire est belle. »",
-      "options": [
-        { "id": "a", "text": "Cette victoire est-elle belle ?" },
-        { "id": "b", "text": "Quelle belle victoire !" },
-        { "id": "c", "text": "Cette victoire n'est pas belle." },
-        { "id": "d", "text": "Est-ce que cette victoire est belle !" }
-      ],
-      "correctOption": "b",
-      "explanation": "La phrase exclamative exprime un sentiment (ici la joie) et se termine par « ! » ; elle commence souvent par « Quel/Quelle » → « Quelle belle victoire ! » ✓. Le piège courant : « Est-ce que cette victoire est belle ! » mélange la structure interrogative « Est-ce que » avec un point d'exclamation — cette construction est incorrecte.",
+      "explanation": "Qui est-ce qui attendait les moissonneurs ? La jarre qui contenait l'eau fraîche : c'est le GNS, enrichi par une précision introduite par « qui ». Les deux groupes du début disent seulement où se trouve la jarre ; « l'eau fraîche » n'est qu'une partie de cette précision ; « attendait les moissonneurs » est le GV, ce qu'on dit de la jarre.",
       "difficulty": 3
     }
   ]

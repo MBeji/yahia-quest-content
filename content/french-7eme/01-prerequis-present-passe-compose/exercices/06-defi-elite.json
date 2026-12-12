@@ -1,87 +1,175 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : le maître des prérequis",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître de la Carte",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 6,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "17, 20-21",
+    "items": [
+      "Encadré Comment poser… p. 17",
+      "Exercice de vocabulaire ex. 4 p. 20",
+      "Exercices de grammaire ex. 1 et 2 p. 20",
+      "Exercices de grammaire ex. 4 p. 21"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Une seule de ces phrases est correctement écrite. Laquelle ?",
+      "prompt": "Transforme la phrase en question par l'inversion sujet / verbe : « Le puits est profond. »",
       "options": [
-        { "id": "a", "text": "Elles sont arrivé en retard." },
-        { "id": "b", "text": "Ma sœur est resté à la maison." },
-        { "id": "c", "text": "Les enfants sont sortis dans la cour." },
-        { "id": "d", "text": "Mon frère est tombée de vélo." }
+        {
+          "id": "a",
+          "text": "Est-il le puits profond ?"
+        },
+        {
+          "id": "b",
+          "text": "Le puits, il est profond ?",
+          "misconceptionTag": "fr.registre.familier-garde"
+        },
+        {
+          "id": "c",
+          "text": "Le puits est-il profond ?"
+        },
+        {
+          "id": "d",
+          "text": "Est profond le puits ?"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Avec l'auxiliaire être, le participe s'accorde avec le sujet. « Les enfants sont sortis » : masculin pluriel, accord correct ✓. Les autres oublient ou ratent l'accord : arrivé → arrivées (fém. plur.), resté → restée (fém. sing.), tombée → tombé (masc. sing., « mon frère »).",
+      "explanation": "Quand le sujet est un nom, on le garde en tête et on place après le verbe un pronom qui le reprend, relié par un trait d'union : « Le puits est-il profond ? », comme « Le pêcheur est-il riche ? ». « Le puits, il est profond ? » est une question de l'oral familier, sans inversion ; les deux autres déplacent les mots dans un ordre qui n'existe pas en français.",
       "difficulty": 2
     },
     {
-      "prompt": "Un élève écrit : « Le matin, je finit mon déjeuner, tu choisis tes habits, il prend le bus et nous partons ensemble. » Un verbe est mal conjugué. Lequel ?",
+      "type": "multi",
+      "prompt": "« Chaque matin, la vieille Mabrouka prépare le café de son mari malade et lui apporte ses remèdes. Puis elle s'assoit sur le seuil et regarde la route. » Quels verbes montrent qu'elle prend soin de son mari ?",
       "options": [
-        { "id": "a", "text": "« je finit »" },
-        { "id": "b", "text": "« tu choisis »" },
-        { "id": "c", "text": "« il prend »" },
-        { "id": "d", "text": "« nous partons »" }
+        {
+          "id": "a",
+          "text": "prépare"
+        },
+        {
+          "id": "b",
+          "text": "apporte"
+        },
+        {
+          "id": "c",
+          "text": "s'assoit"
+        },
+        {
+          "id": "d",
+          "text": "regarde"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Préparer le café du malade et lui apporter ses remèdes, ce sont des actions faites pour lui : elles montrent qu'elle prend soin de lui. S'asseoir et regarder la route sont des actions qu'elle fait pour elle-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Complète : « Que fera Slim de l'or ? — Il le (partager) avec le village, car hier il (trouver) la jarre. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "partagera – a trouvé"
+        },
+        {
+          "id": "b",
+          "text": "partage – a trouvé",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "id": "c",
+          "text": "partagera – trouvera",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "id": "d",
+          "text": "a partagé – trouve",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        }
       ],
       "correctOption": "a",
-      "explanation": "Question « chasse à l'erreur » : la bonne réponse est le verbe fautif. Finir est du 2e groupe : avec « je », la terminaison est -is → « je finis » (le -it est réservé à il/elle : il finit). Le piège courant : croire que « tu choisis » est faux — choisir est aussi du 2e groupe et prend bien -is avec tu.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Réécris au passé composé ET à la forme négative : « Sonia se réveille avant l'aube. »",
-      "options": [
-        { "id": "a", "text": "Sonia n'a pas réveillé avant l'aube." },
-        { "id": "b", "text": "Sonia ne c'est pas réveillée avant l'aube." },
-        { "id": "c", "text": "Sonia ne s'est pas réveillée avant l'aube." },
-        { "id": "d", "text": "Sonia ne s'est pas réveillé avant l'aube." }
-      ],
-      "correctOption": "c",
-      "explanation": "Trois contraintes : (1) « se réveiller » est pronominal → auxiliaire être : « s'est » ; (2) accord du participe avec le sujet féminin « Sonia » → « réveillée » ; (3) négation « ne… pas » autour de l'auxiliaire ✓. Le piège courant : écrire « c'est » devant le participe passé — devant un participe passé, c'est toujours « s'est » ; la forme « ne s'est pas réveillé », elle, oublie l'accord au féminin.",
+      "explanation": "La question est au futur (« fera ») : on répond au futur, il partagera. « Hier » annonce une action passée et terminée : passé composé, il a trouvé. Il faut tenir compte des deux indices à la fois.",
       "difficulty": 3
     },
     {
-      "prompt": "On lit : « Les deux amies sont descendues du bus. » Pourquoi le participe passé s'écrit-il « descendues » ?",
+      "prompt": "La maîtresse demande à la classe : « Qu'avez-vous fait hier ? » Quelle réponse est correcte ?",
       "options": [
-        { "id": "a", "text": "Parce que « descendre » se conjugue avec l'auxiliaire « avoir »." },
+        {
+          "id": "a",
+          "text": "Hier, nous avons allé à Sidi Bou Saïd.",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
         {
           "id": "b",
-          "text": "Parce que l'auxiliaire est « être » et le participe s'accorde avec le sujet féminin pluriel « les deux amies »."
+          "text": "Hier, nous irons ensemble à Sidi Bou Saïd.",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
         },
-        { "id": "c", "text": "Parce que tous les participes passés prennent -es au pluriel." },
+        {
+          "id": "c",
+          "text": "Hier, nous allons à Sidi Bou Saïd.",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
         {
           "id": "d",
-          "text": "Parce que le participe passé s'accorde toujours avec le complément du verbe."
+          "text": "Hier, nous sommes allés à Sidi Bou Saïd."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La question est au passé composé et « hier » annonce une action passée et terminée : on répond au passé composé. Aller se conjugue avec l'auxiliaire être : nous sommes allés, et le participe s'accorde avec le sujet pluriel. « Avons allé » prend le mauvais auxiliaire ; « irons » (futur) et « allons » (présent) ne vont pas avec « hier ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« Dès qu'il arriva à la ferme, le berger, qui avait marché toute la nuit, but un grand bol de lait. » Quel groupe porte l'information essentielle de cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dès qu'il arriva à la ferme",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "b",
+          "text": "but un grand bol de lait"
+        },
+        {
+          "id": "c",
+          "text": "qui avait marché toute la nuit",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "d",
+          "text": "le berger"
         }
       ],
       "correctOption": "b",
-      "explanation": "« Descendre » (verbe de mouvement) se conjugue avec être ; le participe s'accorde alors avec le sujet, ici féminin pluriel « les deux amies » → descendues ✓. Le piège courant : justifier l'accord par l'auxiliaire « avoir » se trompe d'auxiliaire, et invoquer un -es systématique au pluriel ou un accord avec le complément revient à inventer des règles fausses (le participe avec être suit le sujet, pas le complément).",
+      "explanation": "La phrase contient trois verbes, mais elle parle du berger (le GNS) et dit ce qu'il fait : il but un grand bol de lait. C'est le GV, qui porte l'information essentielle. « Dès qu'il arriva à la ferme » indique le moment, et « qui avait marché toute la nuit » est une précision sur le berger : on pourrait les supprimer sans perdre l'essentiel.",
       "difficulty": 3
     },
     {
-      "prompt": "Complète : « ___ enfants adorent leur maîtresse : ___ elle qui leur a appris à lire, et chacun range ___ cahiers avec soin. »",
-      "options": [
-        { "id": "a", "text": "Ces / s'est / ses" },
-        { "id": "b", "text": "Ses / c'est / ces" },
-        { "id": "c", "text": "Ces / c'est / ces" },
-        { "id": "d", "text": "Ces / c'est / ses" }
+      "type": "short_answer",
+      "prompt": "Conjugue le verbe voir au temps qui convient : « Demain, à Kerkennah, tu (voir) les barques rentrer au port. »",
+      "answerKey": {
+        "text": "verras"
+      },
+      "acceptedAnswers": ["tu verras"],
+      "expectedMistakes": [
+        {
+          "text": "voiras",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "text": "vois",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "text": "as vu",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "Trois choix : « Ces enfants » = déterminant démonstratif pluriel (on les désigne) ✓ ; « c'est elle » = « cela est elle » ✓ ; « ses cahiers » = les siens, possession → déterminant possessif ✓. Le piège courant : écrire « ces cahiers » pour le dernier blanc, alors que la possession (« chacun range les siens ») impose « ses ».",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Lis ce récit : « Je m'appelle Farah. Chaque été, je rejoins mes cousins à Tabarka. Nous plongeons du haut des rochers et nous rentrons épuisés mais heureux. » Qui raconte cette histoire ?",
-      "options": [
-        { "id": "a", "text": "Un narrateur extérieur qui ne participe pas à l'histoire." },
-        { "id": "b", "text": "Farah, un personnage de l'histoire qui dit « je »." },
-        { "id": "c", "text": "Les cousins de Farah." },
-        { "id": "d", "text": "On ne peut pas le savoir." }
-      ],
-      "correctOption": "b",
-      "explanation": "Le récit est raconté à la 1re personne (« je m'appelle Farah… je rejoins ») : le narrateur est Farah elle-même, un personnage de l'histoire ✓. Le piège courant : répondre « narrateur extérieur » — c'est le cas quand le récit dit « il/elle », mais ici le « je » désigne clairement une héroïne qui vit l'histoire.",
+      "explanation": "« Demain » annonce une action à venir : on emploie le futur. Voir a un futur qui s'apprend, sans partir de l'infinitif : je verrai, comme dans le tableau de conjugaison ; avec « tu », la terminaison est -as. Le présent et le passé composé ne vont pas avec « demain ».",
       "difficulty": 3
     }
   ]

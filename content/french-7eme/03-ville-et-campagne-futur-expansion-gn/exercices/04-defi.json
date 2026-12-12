@@ -1,87 +1,182 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : maître du futur et du GN",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le Maître de la route",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 4,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "74-75, 82-84, 90",
+    "items": [
+      "Je m'exerce ex. 3 et 4 p. 74-75",
+      "Encadré « Attention » p. 83",
+      "Je m'exerce ex. 5 p. 84",
+      "Je m'exerce ex. 1 p. 90"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Complète au futur simple : « Depuis la terrasse du village, tu ____ une vue sur toute la baie. » (avoir)",
+      "prompt": "Dans quelle phrase le groupe « dans la forêt » peut-il être supprimé ?",
       "options": [
-        { "id": "a", "text": "auras" },
-        { "id": "b", "text": "aura" },
-        { "id": "c", "text": "aurais" },
-        { "id": "d", "text": "avais" }
-      ],
-      "correctOption": "a",
-      "explanation": "« Avoir » a le radical irrégulier aur- au futur : « tu auras » ✓. Le piège courant est d'écrire « aura » (3e personne), de glisser vers le conditionnel « aurais », ou de rester à l'imparfait « avais ».",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Quelle affirmation est vraie ?",
-      "options": [
-        { "id": "a", "text": "Un GN minimal contient toujours un adjectif épithète." },
-        { "id": "b", "text": "L'adjectif épithète est séparé du nom par un verbe d'état." },
-        { "id": "c", "text": "Un GN étendu contient une expansion, comme un adjectif épithète." },
+        {
+          "id": "a",
+          "text": "Le bûcheron va dans la forêt.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le bûcheron est dans la forêt.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le bûcheron travaille dans la forêt."
+        },
         {
           "id": "d",
-          "text": "L'adjectif attribut est toujours placé à l'intérieur du groupe nominal."
+          "text": "Le bûcheron s'est rendu dans la forêt.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le GN étendu = GN minimal + expansion (ici l'adjectif épithète) ✓. Les trois autres affirmations inversent les définitions : le GN minimal n'a aucune expansion, c'est l'attribut (et non l'épithète) qui suit un verbe d'état, et l'attribut est justement hors du GN.",
+      "explanation": "On essaie la suppression : « Le bûcheron travaille. » reste une phrase complète, donc « dans la forêt » y est un complément de phrase. Avec « va », « est » et « s'est rendu », la phrase sans le lieu devient incomplète : le complément fait partie du GV. Le piège courant est de supprimer tout groupe qui répond à « où ? ».",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle phrase est correctement écrite ?",
+      "prompt": "Réécris au futur, avec le sujet « Les ouvriers » : « L'ouvrier trie les fruits et appelle le chef. »",
       "options": [
-        { "id": "a", "text": "Les matinées à la campagne sont fraîche." },
-        { "id": "b", "text": "Les matinées à la campagne sont fraîches." },
-        { "id": "c", "text": "Les matinée à la campagne sont fraîches." },
-        { "id": "d", "text": "Les matinées à la campagne est fraîches." }
-      ],
-      "correctOption": "b",
-      "explanation": "« Fraîches » est attribut du sujet « les matinées » (féminin pluriel) : accord en genre et en nombre ✓, et « sont » s'accorde avec son sujet pluriel ✓. Les autres phrases oublient l'accord de l'adjectif (« sont fraîche »), le pluriel du nom (« les matinée ») ou l'accord sujet-verbe (« les matinées … est »).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Réécris au futur simple : « Nous nous promenons dans les ruelles blanches de Sidi Bou Saïd. »",
-      "options": [
-        { "id": "a", "text": "Nous nous promenons dans les ruelles blanches de Sidi Bou Saïd." },
+        {
+          "id": "a",
+          "text": "Les ouvriers trieront les fruits et appeleront le chef.",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
         {
           "id": "b",
-          "text": "Nous nous sommes promenés dans les ruelles blanches de Sidi Bou Saïd."
+          "text": "Les ouvriers trieront les fruits et appelleront le chef."
         },
-        { "id": "c", "text": "Nous promènerons dans les ruelles blanches de Sidi Bou Saïd." },
-        { "id": "d", "text": "Nous nous promènerons dans les ruelles blanches de Sidi Bou Saïd." }
-      ],
-      "correctOption": "d",
-      "explanation": "Verbe pronominal au futur : le pronom « nous » reste devant le verbe → « nous nous promènerons » ✓ (avec l'accent grave de « promener »). Le piège courant est de perdre le pronom (« nous promènerons ») ; la phrase « Nous nous promenons » est restée au présent et « Nous nous sommes promenés » est au passé composé.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Complète : « ____ visitera d'abord la kasbah, ____ ensuite ____ ira au port. »",
-      "options": [
-        { "id": "a", "text": "On … est … on" },
-        { "id": "b", "text": "On … et … on" },
-        { "id": "c", "text": "Ont … et … on" },
-        { "id": "d", "text": "On … et … ont" }
+        {
+          "id": "c",
+          "text": "Les ouvriers trierons les fruits et appelerons le chef.",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "id": "d",
+          "text": "Les ouvriers trierons les fruits et appellerons le chef.",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« On visitera » et « on ira » : pronom sujet, remplaçable par « il » ✓ ; « et ensuite » relie les deux actions, remplaçable par « et puis » ✓. Le piège courant : « ont » est le verbe avoir, il ne peut jamais être sujet de « visitera » ni de « ira ».",
+      "explanation": "Deux contraintes : le futur et la 3e personne du pluriel (-ront). « Trier » garde son e muet (ils trieront) et « appeler » double le l : ils appelleront. La phrase juste est « Les ouvriers trieront les fruits et appelleront le chef. » Les autres oublient le deuxième l, prennent la terminaison -rons de « nous », ou font les deux erreurs.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans la phrase « Quand tu reviendras au village, tu resteras étonné devant les nouvelles constructions. », quelle analyse est correcte ?",
+      "prompt": "Une seule de ces phrases contient une erreur sur a, as ou à. Laquelle ?",
       "options": [
-        { "id": "a", "text": "« étonné » est épithète et « nouvelles » est attribut" },
-        { "id": "b", "text": "« étonné » et « nouvelles » sont tous les deux épithètes" },
-        { "id": "c", "text": "« étonné » est attribut et « nouvelles » est épithète" },
-        { "id": "d", "text": "« étonné » et « nouvelles » sont tous les deux attributs" }
+        {
+          "id": "a",
+          "text": "As-tu pensé à ton billet de train ?"
+        },
+        {
+          "id": "b",
+          "text": "Il a un champ à labourer avant la pluie."
+        },
+        {
+          "id": "c",
+          "text": "Elle a donné du pain à l'âne du voisin."
+        },
+        {
+          "id": "d",
+          "text": "Tu à oublié ta casquette sur le banc."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On fait le test avec avait / avais. « Tu avais oublié » est possible : il fallait le verbe avoir, et avec « tu » on écrit « as » ; la phrase fautive est « Tu à oublié ta casquette sur le banc ». Dans les autres, « as-tu » et « il a », « elle a » se remplacent par avais / avait, et « à ton billet », « à labourer », « à l'âne » ne le peuvent pas : la préposition est juste.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle est la phrase minimale de « Chaque vendredi, avec son panier, ma grand-mère va au marché de Testour. » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma grand-mère va.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Ma grand-mère va au marché de Testour avec son panier.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Ma grand-mère va au marché de Testour."
+        },
+        {
+          "id": "d",
+          "text": "Chaque vendredi, ma grand-mère va au marché de Testour.",
+          "misconceptionTag": "fr.complement.essentiel-non-essentiel-confondus"
+        }
       ],
       "correctOption": "c",
-      "explanation": "« Étonné » suit le verbe d'état « rester » : attribut du sujet « tu » ✓. « Nouvelles » touche le nom « constructions » dans le GN : épithète ✓. Le piège courant est de croire qu'un adjectif en fin de phrase est forcément attribut : seul le verbe d'état décide.",
+      "explanation": "On supprime « chaque vendredi » et « avec son panier » : ce sont des compléments de phrase (quand ? comment ?), la phrase garde son sens. Mais sans « au marché de Testour », « Ma grand-mère va. » est incomplète : ce complément fait partie du GV et reste dans la phrase minimale.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles phrases sont des phrases simples (un seul verbe conjugué) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les cigognes reviennent au printemps."
+        },
+        {
+          "id": "b",
+          "text": "Mon frère veut devenir agriculteur."
+        },
+        {
+          "id": "c",
+          "text": "Le soleil se lève et les paysans partent aux champs."
+        },
+        {
+          "id": "d",
+          "text": "Nous irons cueillir des figues."
+        },
+        {
+          "id": "e",
+          "text": "Quand il pleut, la route devient boueuse."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "« Reviennent », « veut » et « irons » sont les seuls verbes conjugués de leur phrase : « devenir » et « cueillir » sont des infinitifs, ils ne changent pas avec la personne. La phrase du soleil a deux verbes conjugués (se lève, partent), et celle de la pluie aussi (pleut, devient) : elles ne sont pas simples.",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Mets la phrase au futur et écris seulement le verbe : « L'enfant court jusqu'à la ferme. »",
+      "answerKey": {
+        "text": "courra"
+      },
+      "expectedMistakes": [
+        {
+          "text": "courrai",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "text": "courront",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        },
+        {
+          "text": "courira",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        },
+        {
+          "text": "coura",
+          "misconceptionTag": "fr.conj.futur-mal-forme"
+        }
+      ],
+      "explanation": "« Courir » prend deux r au futur : on part de « cour », puis on ajoute la terminaison de « il », -ra. On ne colle pas la terminaison à l'infinitif comme pour « partir » : « courira » est faux.",
       "difficulty": 3
     }
   ]

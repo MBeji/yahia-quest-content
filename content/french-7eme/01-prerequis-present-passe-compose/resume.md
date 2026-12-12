@@ -1,9 +1,10 @@
-# 📜 Résumé : Prérequis — présent, passé composé et types de phrases
+# 📜 Résumé : Je fais le point
 
-- **Présent de l'indicatif — 3 valeurs** : action en cours (_il pleut_), présent de narration (récit vivant), vérité générale (_la Terre tourne_).
-- **Terminaisons du présent** : 1er groupe _-e, -es, -e, -ons, -ez, -ent_ (je range, jamais « je ranges ») ; 2e groupe avec **-iss-** au pluriel (_ils finissent_) ; 3e groupe _-s, -s, -t, -ons, -ez, -ent_ avec radical variable (_ils viennent_).
-- **Passé composé** = auxiliaire _être_ ou _avoir_ **au présent** + participe passé ; terminaisons du PP : **-é** (mangé), **-i** (fini), **-u** (perdu), **-is** (pris), **-it** (écrit).
-- **Accord du PP avec _être_** : accord avec le **sujet** (_elles sont parties_) ; verbes de mouvement (_aller, arriver, partir, rester…_) et pronominaux (_elles se sont entraînées_) ; mais _courir, marcher, nager_ → **avoir**, et avec **avoir** le PP ne s'accorde pas avec le sujet.
-- **3 types de phrases** : déclarative (.), interrogative (? — _Est-ce que…_ ou inversion), exclamative (! — _Quel… / Comme…_) ; chaque type est de **forme affirmative ou négative** (_ne… pas / jamais / plus / rien_).
-- **Homophones** : _ce_ + nom masculin / _se_ + verbe ; _ces_ = qu'on montre / _ses_ = les siens ; _c'est_ = « cela est » / _s'est_ = toujours suivi d'un **participe passé**.
-- **Lire un récit** : personnages (agissent), narrateur (« je » = personnage, sinon extérieur), substituts (mots qui reprennent un nom), synonymes (sens proche).
+- **Prendre la parole** — on adapte ses formules à la personne : _Salut_ et _tu_ pour un camarade, _Bonjour, madame_ et _vous_ pour un adulte ; on s'évalue sur le volume de la voix, le rythme, la prononciation, le vocabulaire et les règles de la communication orale (_Bien_, _Plutôt bien_, _À améliorer_, _À apprendre_).
+- **Comprendre une consigne** — la consigne dit ce qu'on attend, la tâche est le travail à faire ; elle commence souvent par un verbe à l'impératif, et chaque verbe est une tâche (_Relève…, puis dis…_) ; un titre d'étape commence par un nom (_Écoute d'une chanson_) ; si un mot clé bloque, on demande : « _Que signifie le mot… ?_ »
+- **Lire un conte** — une formule d'ouverture (_Écoutez, petits et grands…_), un cadre (temps, lieu), des personnages, une situation d'équilibre faite d'habitudes (_chaque matin… Tout allait bien_), un changement (_Un jour…_), une formule de clôture.
+- **Lire à haute voix** — des pauses entre les groupes de mots dans une phrase longue, une voix qui suit le type de phrase, un ton qui va avec le texte ; celui qui parle est nommé après le verbe de parole (_— Grand-père, laisse-le partir, dit Yasmine._).
+- **Poser une question et y répondre** — on souligne le mot interrogatif, qui dit quel genre de réponse donner (_Où_ → un lieu) ; _est-ce que_ seul appelle oui ou non ; _pourquoi_ appelle _parce que_ + cause ou _pour_ + but ; on répond par une phrase, avec un verbe d'action précis plutôt que _faire_.
+- **Comprendre un mot nouveau** — on observe sa formation (_accourir_ ← _courir_, _alourdie_ ← _lourd_) et on le relie aux mots de la phrase ; le contexte choisit le sens (_une petite fille_ / _sa petite-fille_).
+- **Choisir le temps** — présent pour ce qui se passe ou se répète, passé composé pour l'action passée terminée (avoir ou être + participe passé : _elle est partie_, _il a pris_), futur pour l'action à venir (_il ira_, _ils mettront_) ; on suit l'indicateur de temps et le temps de la question.
+- **La phrase** — GNS (ce dont on parle) + GV (ce qu'on en dit, l'information essentielle) : _Quand le soleil se couche, **le vieux pêcheur** **range ses filets**._ On l'enrichit en précisant quand, où, comment, sans changer de qui l'on parle ni ce qu'on en dit.

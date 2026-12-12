@@ -1,9 +1,10 @@
-# 📜 Résumé : En famille — passé composé, futur simple et impératif
+# 📜 Résumé : En famille
 
-- **Passé composé** = auxiliaire (_être_ ou _avoir_) **au présent** + **participe passé** (-é, -i, -u) : _papa a préparé, ma sœur est rentrée_. Toujours **deux mots**.
-- **Avec _être_, le participe passé s'accorde avec le sujet** (genre + nombre) : _mes cousines sont arrivées_. Prennent _être_ : les **verbes de mouvement** (aller, venir, arriver, partir, sortir, monter…) et les **verbes pronominaux** (_elles se sont levées_) — jamais « ils ont arrivé ».
-- **Futur simple** = action à venir ou consigne ; terminaisons **identiques pour tous les verbes** : -rai, -ras, -ra, -rons, -rez, -ront. Radicaux irréguliers : être → **ser-**, avoir → **aur-**, aller → **ir-**, faire → **fer-** (un seul r : _nous ferons_), venir → **viendr-**. 1re personne = **-rai** (jamais « -rais »).
-- **Impératif** = ordres et conseils ; **sujet non exprimé**, **trois personnes** (tu, nous, vous). 1er groupe et _aller_ : **pas de -s** à la 2e pers. sing. (_Mange !_, _Va !_) ; autres groupes : -s (_Finis !_, _Prends !_). Irréguliers : _sois, aie_. Pronominal : _Lève-toi !_
-- **Phrase verbale** (verbe conjugué) / **non verbale** (sans verbe conjugué) ; **phrase minimale** = **groupe sujet + groupe verbal**.
-- **Compléments circonstanciels** (temps, lieu, manière) : ils enrichissent la phrase minimale et se laissent **supprimer ou déplacer**.
-- **Homophones** : **a** = avoir (→ _avait_) ; **as** = avoir, 2e pers. (→ _avais_) ; **à** = préposition (test « avait » impossible).
+- **Le présent des verbes fréquents** — _être, avoir, aller, faire, dire_ s'apprennent par cœur (_nous sommes, vous faites, vous dites, ils vont_) ; premier groupe (_écouter_) : -e, -es, -e, -ons, -ez, -ent ; deuxième groupe (_finir_) : -is, -is, -it, -issons, -issez, -issent.
+- **Les valeurs du présent** — action en train de se réaliser (_Chut ! mamie dort._), récit passé rendu plus vivant (_Hier soir, je rentre et j'entends un cri…_), vérité générale (_La Terre tourne autour du Soleil._) : l'indice de temps décide.
+- **Former le passé composé** — auxiliaire _avoir_ ou _être_ au présent + participe passé (_j'ai rangé, il a pris, je suis descendu_) ; _avoir_ pour la plupart des verbes (et pour _être_, _avoir_, _marcher_, _courir_ : _j'ai été, il a couru_), _être_ pour _aller, venir, partir, arriver, monter, descendre…_ et les verbes pronominaux.
+- **Présent ou passé composé** — le présent dit l'action en train de se réaliser, le passé composé l'action achevée, qui se passe avant (_J'ai marché toute la matinée : maintenant, je me repose._) ; _il est parti_ est un passé composé, pas un présent.
+- **Les verbes pronominaux** — deux pronoms de la même personne, un sujet et un réfléchi (_je me lave, nous nous lavons, ils se lavent_) ; au passé composé avec _être_ (_il s'est levé_).
+- **Les types de phrases** — déclarative : informer (.) ; interrogative : demander une information (?) ; impérative : ordonner, conseiller, interdire (. ou !) ; exclamative : exprimer un sentiment (!) ; c'est l'intention, pas seulement la ponctuation, qui décide (_Range ta chambre !_ est impérative).
+- **Les formes de phrases** — toute phrase, quel que soit son type, est affirmative ou négative ; _ne… pas_ encadre le verbe et _ne_ suit immédiatement le sujet (_Je ne me lève pas tôt._).
+- **ce/se, ces/ses, c'est/s'est** — _se_ comme _me, te_ (_il se lève_) ; _ce_ devant un nom ou _qui, que_ (_ce matin_) ; _ces_ pluriel de _ce, cet, cette_ ; _ses_ comme _mes, tes_ (_ses chaussures_) ; _c'est_ = _ce_ + _est_ (_C'est mémé._) ; _s'est_ = _se_ + _est_ après un sujet (_Il s'est couché._).
