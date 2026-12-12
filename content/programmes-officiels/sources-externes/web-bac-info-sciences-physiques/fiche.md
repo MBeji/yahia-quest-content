@@ -1,0 +1,44 @@
+# Bac section sciences de l'informatique — sciences physiques (partie chimie) : missions des examens nationaux (étude 36)
+
+```yaml
+# en-tête de provenance — examen national, corpus officiel (méthode R-2)
+couple: bac-info/sciences-physiques
+titulaire: Ministère de l'Éducation, République tunisienne (sujets officiels du baccalauréat)
+lu_sur: devoir.tn (ré-hébergement ; portail du Ministère injoignable depuis le cloud)
+pdf: Drive cnp-officiel/examens-nationaux/bac/ (index.csv, SHA-256 de chaque fichier)
+consulte_le: 2026-12-11
+regime: corpus officiel — reprise fidèle et citée
+```
+
+## Échantillon
+
+Les sessions **2009 à 2019**, principale et contrôle : 22 sujets, tous porteurs de l'en-tête du
+Ministère. Chaque sujet ne compte qu'un exercice de chimie (5 points), seul repris ici : la physique
+relève d'un autre sujet de la plateforme. Les transcriptions donnent la chimie en entier et la
+physique en une ligne par exercice. Dans le sujet de contrôle 2016, la page 5 (annexe de physique)
+manque, sans effet sur la chimie.
+
+Items hors programme en vigueur, marqués dans les transcriptions : 2013 contrôle partie II (dosage
+d'un acide faible, résultat admis dans l'énoncé de la mission), 2014 principale 1-b (nom de l'acide)
+et 4 (dosage d'un acide faible).
+
+Les **corrigés** ré-hébergés n'ont pas été ouverts : sans en-tête du Ministère, leur origine reste
+à établir (fiche `web-devoir-tn` § 9), donc source tierce (R-2). Les explications des missions sont
+celles des auteurs, re-résolues.
+
+## Ce qui a été produit (2026-12-12)
+
+- 22 transcriptions fidèles sous `programmes-officiels/examens-nationaux/bac-info/sciences-physiques/`
+  (livrées avec les chapitres 01-04, privé#1049).
+- 22 missions, une par exercice officiel, au chapitre le plus avancé qu'elles mobilisent :
+  électrolyse 10, pile Daniell 7, oxydation ménagée des alcools 4, dosage d'oxydoréduction 1 ;
+  toutes en boss d3. Aucun sujet 2009-2019 ne porte sur les accumulateurs. Registre : `gisement.json`.
+- Chaîne : 2 auteurs (opus), 2 auditeurs indépendants (opus, 147 questions re-résolues à
+  l'aveugle : 0 clé fausse ; 21 défauts majeurs), reprise par 2 correcteurs, revérification
+  indépendante des seuls points corrigés, puis une passe sur les explications qui redonnaient la
+  clé d'une autre question de la même mission.
+- Paires proches signalées par `content:tranche` entre missions : la pile Cu/Zn, l'électrolyse
+  de CuBr₂ ou de SnCl₂ et l'argenture reviennent d'une session à l'autre ; chaque mission garde un
+  angle propre (exercices parallèles voulus).
+- Étiquettes d'erreur propres à l'électrochimie absentes du registre (liste dans le rapport de
+  campagne) : options laissées sans étiquette.

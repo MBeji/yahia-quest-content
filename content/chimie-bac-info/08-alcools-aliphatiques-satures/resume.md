@@ -1,0 +1,10 @@
+# 📜 Résumé : les alcools aliphatiques saturés
+
+- **Alcool** : groupe hydroxyle –OH (groupe fonctionnel) lié à un carbone fonctionnel qui ne forme que des liaisons simples. Monoalcool aliphatique saturé : CₙH₂ₙ₊₁–OH, de formule brute CₙH₂ₙ₊₂O (sans oublier le H de –OH) ; le glycérol, à trois –OH, est un polyalcool.
+- **Propriétés physiques et structure** : liquides jusqu'à 12 carbones ; miscibles à l'eau en toutes proportions jusqu'à 3 carbones, puis de moins en moins solubles (≈ 1 mol de butan-1-ol, ≈ 0,3 mol de pentan-1-ol par litre) ; bons solvants ; méthanol toxique (cécité), fabriqué selon CO + 2 H₂ → CH₃OH ; éthanol biocarburant (E85, E100). Carbone fonctionnel tétragonal ; C–O = 1,43 Å, O–H = 0,96 Å, angles ≈ 109° en C et 105° en O.
+- **Nommer** : chaîne linéaire la plus longue qui contient le carbone fonctionnel, numérotée pour que –OH ait l'indice le plus faible ; ramifications, alcane sans « e », indice de –OH, « ol » (3-méthylbutan-1-ol, pas 2-méthylbutan-4-ol).
+- **Du nom à la formule** : chaîne de l'alcane, –OH au carbone de l'indice placé devant « ol », ramifications à leur indice, puis des H jusqu'à quatre liaisons par carbone ; contrôle CₙH₂ₙ₊₂O.
+- **Classes** : on compte les H du seul carbone fonctionnel : deux (trois pour le méthanol), primaire R–CH₂–OH ; un, secondaire R₁–CH(OH)–R₂ ; aucun, tertiaire R₁–C(R₂)(R₃)–OH. Ni la ramification ni l'indice ne donnent la classe.
+- **Isomérie** : même formule brute d'abord ; même indice de –OH et chaînes différentes : isomères de chaîne ; même chaîne et indices différents : isomères de position ; chaîne et indice différents : isomères seulement.
+- **Formule brute** : M = 14n + 18 (g·mol⁻¹) ; %C = m_C / m = 12n / (14n + 18) et %O = 16 / (14n + 18), en décimal ; n doit être entier (oublier O donne un n faux).
+- **Tous les alcools d'une formule brute** : chaque squelette, –OH sur chaque carbone non équivalent porteur d'un H, puis nommer pour éliminer les doublons : 2 alcools C₃H₈O, 4 alcools C₄H₁₀O, 8 alcools C₅H₁₂O ; on trie ensuite par classe et par isomérie.

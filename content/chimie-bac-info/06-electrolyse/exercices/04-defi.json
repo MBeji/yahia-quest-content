@@ -1,0 +1,131 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'énigme de l'atelier d'orfèvrerie",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On électrolyse une solution de nitrate d'argent AgNO₃ entre deux électrodes de graphite : de l'argent se dépose à la cathode et du dioxygène se dégage à l'anode, par oxydation de l'eau. Quelle est l'équation bilan de cette électrolyse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 Ag⁺ + 6 H₂O → 4 Ag + O₂ + 4 H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "2 Ag⁺ + 6 H₂O → 2 Ag + O₂ + 4 H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "2 Ag⁺ + 3 H₂O → 2 Ag + O₂ + 2 H₃O⁺"
+        },
+        {
+          "id": "d",
+          "text": "Ag⁺ + 6 H₂O → Ag + O₂ + 4 H₃O⁺"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cathode : Ag⁺ + e⁻ → Ag ; anode : 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻. Pour égaliser les 4 électrons, on multiplie la demi-équation de l'argent par 4 : 4 Ag⁺ + 6 H₂O → 4 Ag + O₂ + 4 H₃O⁺, charge +4 de chaque côté ✓. Le piège courant est de compter 2 électrons par ion Ag⁺ (coefficient 2, charge +2 contre +4) ; sans égalisation la charge vaut +1 contre +4, et l'écriture à 3 H₂O ne conserve pas l'oxygène (3 contre 4).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On purifie par électrolyse à anode soluble une barre de 20,0 g de cuivre contenant 3,0 % d'impuretés en masse, sous un courant constant de 1,50 A. Quelle durée minimale faut-il pour transporter tout le cuivre de la barre vers la cathode ? M(Cu) = 63,5 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "11,3 h"
+        },
+        {
+          "id": "b",
+          "text": "10,9 h"
+        },
+        {
+          "id": "c",
+          "text": "5,46 h"
+        },
+        {
+          "id": "d",
+          "text": "0,338 h"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "m(Cu) = 0,970 × 20,0 = 19,4 g, soit n(Cu) = 19,4 / 63,5 = 0,3055 mol ; Q = 2 × F × n(Cu) = 2 × 96 500 × 0,3055 = 5,90 × 10⁴ C ; t = Q / I = 3,93 × 10⁴ s, soit 10,9 h ✓. Le piège courant est de compter toute la barre comme du cuivre (11,3 h) ; oublier les 2 électrons donne 5,46 h, et calculer avec la seule masse des impuretés 0,338 h.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On argente une plaque dont la surface à recouvrir mesure 60 cm², sur une épaisseur de 15 µm, par électrolyse à anode d'argent sous un courant constant de 1,20 A. Quelle durée, en secondes, faut-il ? ρ(Ag) = 10,5 g·cm⁻³ ; M(Ag) = 107,9 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 704,
+        "tolerance": 5,
+        "unit": "s"
+      },
+      "explanation": "e = 15 µm = 1,5 × 10⁻³ cm, donc V = S × e = 60 × 1,5 × 10⁻³ = 0,090 cm³ et m = ρ × V = 10,5 × 0,090 = 0,945 g. n(Ag) = 0,945 / 107,9 = 8,76 × 10⁻³ mol ; Ag⁺ + e⁻ → Ag, donc Q = n(Ag) × F = 845 C et t = Q / I = 845 / 1,20 = 704 s ✓. Le piège courant est de laisser l'épaisseur en µm avec une surface en cm², ce qui donne une masse 10 000 fois trop grande.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une plaque d'acier dont la surface totale vaut 100 cm² est nickelée pendant 25 min sous un courant constant de 1,20 A, avec une anode de nickel. Quelle est l'épaisseur du dépôt, supposé uniforme ? ρ(Ni) = 8,9 g·cm⁻³ ; M(Ni) = 58,7 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,3 µm"
+        },
+        {
+          "id": "b",
+          "text": "6,15 µm"
+        },
+        {
+          "id": "c",
+          "text": "3,08 µm"
+        },
+        {
+          "id": "d",
+          "text": "0,103 µm",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Q = 1,20 × 1 500 = 1 800 C ; Ni²⁺ + 2 e⁻ → Ni, donc n(Ni) = 1 800 / (2 × 96 500) = 9,33 × 10⁻³ mol et m = 9,33 × 10⁻³ × 58,7 = 0,547 g. V = m / ρ = 0,0615 cm³, d'où e = V / S = 6,15 × 10⁻⁴ cm = 6,15 µm ✓. Le piège courant est de calculer Q avec 25 min (0,103 µm) ; oublier les 2 électrons donne 12,3 µm, et diviser par 4F 3,08 µm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On électrolyse 200 mL d'une solution de sulfate de nickel (II) à 0,150 mol·L⁻¹ entre électrodes de graphite : du nickel se dépose et du dioxygène se dégage à l'anode. Quand on a recueilli 0,120 L de dioxygène, quelle est la concentration en ions Ni²⁺, en mol·L⁻¹ ? On suppose le volume constant ; V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(O₂) = 0,120 / 24 = 5,00 × 10⁻³ mol ; 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻ libère 4 électrons par molécule, soit n(e⁻) = 0,0200 mol, captés à la cathode par Ni²⁺ + 2 e⁻ → Ni : n(Ni²⁺) réduits = 0,0100 mol. Il y en avait 0,150 × 0,200 = 0,0300 mol ; il en reste 0,0200 mol, soit [Ni²⁺] = 0,0200 / 0,200 = 0,1 mol·L⁻¹ ✓. Le piège courant est de prendre autant d'ions réduits que de moles de O₂, ce qui donne 0,125 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On électrolyse 100 mL d'une solution de sulfate de cuivre (II) à 0,050 mol·L⁻¹ entre électrodes de graphite (cuivre à la cathode, dioxygène à l'anode), sous un courant constant de 1,0 A pendant 20 min. Quelle masse de cuivre recouvre la cathode à la fin ? M(Cu) = 63,5 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,790 g"
+        },
+        {
+          "id": "b",
+          "text": "0,395 g",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        },
+        {
+          "id": "c",
+          "text": "0,318 g"
+        },
+        {
+          "id": "d",
+          "text": "0,00658 g",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Q = 1,0 × 1 200 = 1 200 C pourrait réduire Q / (2F) = 6,22 × 10⁻³ mol d'ions Cu²⁺, mais la solution n'en contient que 0,050 × 0,100 = 5,0 × 10⁻³ mol : tous sont réduits avant la fin, et la masse déposée vaut 5,0 × 10⁻³ × 63,5 = 0,318 g ✓. La suite de l'électrolyse ne dépose plus de cuivre. Le piège courant est d'appliquer la relation sans vérifier les ions disponibles (0,395 g) ; oublier les 2 électrons donne 0,790 g, et calculer Q avec 20 min 0,00658 g.",
+      "difficulty": 3
+    }
+  ]
+}

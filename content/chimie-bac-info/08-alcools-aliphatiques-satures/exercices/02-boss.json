@@ -1,0 +1,148 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien des isomères",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un flacon contient un monoalcool aliphatique saturé dont on connaît la masse molaire et quelques indices. Remets dans l'ordre les étapes qui mènent à son nom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Résoudre 14n + 18 = M pour obtenir le nombre n de carbones"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer n par sa valeur dans CₙH₂ₙ₊₂O pour écrire la formule brute de l'alcool"
+        },
+        {
+          "id": "c",
+          "text": "Dessiner tous les squelettes carbonés que permet cette formule brute"
+        },
+        {
+          "id": "d",
+          "text": "Placer –OH sur chaque carbone non équivalent et nommer chaque alcool obtenu"
+        },
+        {
+          "id": "e",
+          "text": "Retenir l'alcool dont la classe et la chaîne répondent aux indices"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "Le nombre de carbones vient de la masse molaire : on ne remplace n par sa valeur dans CₙH₂ₙ₊₂O qu'une fois n connu. Les squelettes se dessinent à partir de cette formule brute, et –OH ne se place que sur un squelette déjà dessiné ; nommer chaque formule élimine les doublons. La liste complète vient avant le tri : on ne retient l'alcool qui répond aux indices (classe, chaîne ramifiée ou non) qu'après les avoir tous comparés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le propan-1-ol et le 2-méthylpropan-1-ol sont-ils isomères, et de quel type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des isomères de chaîne"
+        },
+        {
+          "id": "b",
+          "text": "Des isomères de position"
+        },
+        {
+          "id": "c",
+          "text": "Des isomères, ni de chaîne ni de position"
+        },
+        {
+          "id": "d",
+          "text": "Des composés non isomères"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le propan-1-ol, CH₃–CH₂–CH₂–OH, est en C₃H₈O ; le 2-méthylpropan-1-ol compte un carbone de plus, celui du méthyle, et il est en C₄H₁₀O. Sans formule brute commune, il n'y a pas d'isomérie : ce sont des composés non isomères ✓. Le nom « propan-1-ol » qu'ils partagent et le même indice 1 font penser à des isomères de chaîne, mais la définition exige d'abord la même formule brute : on compte tous les carbones, ramifications comprises.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le pourcentage massique d'oxygène d'un monoalcool aliphatique saturé vaut %O = 21,6 %. Combien d'atomes de carbone sa molécule compte-t-elle ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Pour une mole d'alcool, %O = m_O / m = 16 / (14n + 18), avec %O = 0,216 en décimal. D'où 14n + 18 = 16 / 0,216 ≈ 74,1, puis 14n ≈ 56,1 et n ≈ 4,0 : n = 4, formule brute C₄H₁₀O (contrôle : 16 / 74 ≈ 0,216). Diviser 16 par 21,6 sans écrire le pourcentage en décimal donnerait une masse molaire inférieure à 1 g·mol⁻¹, absurde.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alcool (A) de formule brute C₅H₁₂O est secondaire, et sa chaîne carbonée est ramifiée. Quel est son nom ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3-méthylbutan-2-ol"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylbutan-2-ol",
+          "misconceptionTag": "phys.alc.classe-par-indice"
+        },
+        {
+          "id": "c",
+          "text": "3-méthylbutan-1-ol",
+          "misconceptionTag": "phys.alc.classe-par-ramification"
+        },
+        {
+          "id": "d",
+          "text": "pentan-2-ol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les alcools secondaires C₅H₁₂O ont un carbone fonctionnel CH : le pentan-2-ol, le pentan-3-ol et le 3-méthylbutan-2-ol, CH₃–CH(OH)–CH(CH₃)–CH₃. Le seul ramifié est le 3-méthylbutan-2-ol ✓. Le pentan-2-ol est secondaire mais à chaîne linéaire. Le 2-méthylbutan-2-ol est ramifié, mais son carbone fonctionnel ne porte aucun H : il est tertiaire, malgré son indice 2. Le 3-méthylbutan-1-ol contient bien un carbone CH, mais ce n'est pas le carbone fonctionnel, qui est un CH₂ : il est primaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le pourcentage massique de carbone d'un monoalcool aliphatique saturé (A) vaut 68,2 %. (A) est primaire, et sa chaîne principale ne compte que 3 carbones. Quelle est sa formule semi-développée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH(CH₃)–CH₂–OH"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CH(CH₃)–CH₂–CH₂–OH"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–CH₂–CH₂–CH₂–CH₂–OH"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–C(CH₃)₂–CH₂–OH"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "%C = 12n / (14n + 18) = 0,682 donne 12n = 9,55n + 12,28, soit 2,45n = 12,28 et n ≈ 5,0 : (A) est en C₅H₁₂O (contrôle : 60 / 88 ≈ 0,682). Parmi les alcools primaires C₅H₁₂O, celui dont la chaîne principale ne compte que 3 carbones porte deux méthyles sur le carbone 2 : CH₃–C(CH₃)₂–CH₂–OH ✓. CH₃–CH(CH₃)–CH₂–OH a bien une chaîne principale de 3 carbones, mais c'est un C₄H₁₀O, dont %C ne vaut que 64,9 %. Les deux autres formules sont en C₅H₁₂O, mais leurs chaînes principales comptent 4 et 5 carbones.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Combien d'alcools de formule brute C₅H₁₂O sont des isomères de chaîne du pentan-1-ol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un isomère de chaîne du pentan-1-ol garde –OH à l'indice 1, sur une chaîne ramifiée. Parmi les 8 alcools C₅H₁₂O, ce sont le 2-méthylbutan-1-ol, le 3-méthylbutan-1-ol et le 2,2-diméthylpropan-1-ol : 3 ✓. En oubliant le squelette 2,2-diméthylpropane, on n'en trouve que 2. En comptant tous les alcools ramifiés sans regarder l'indice, on en trouve 5 ; 7 compte tous les autres isomères, ceux de position compris.",
+      "difficulty": 3
+    }
+  ]
+}
