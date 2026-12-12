@@ -1,0 +1,10 @@
+# 📜 Résumé : Lire une œuvre intégrale — l'impératif et la demande polie
+
+- **Entrer dans une œuvre intégrale** — avant de lire, on fait des hypothèses à partir du titre, de l'auteur, des images et de la première phrase ; l'auteur écrit, le narrateur raconte (dans _Mascotte_, c'est le chien qui dit « je »).
+- **Lire par séquences** — une séquence a un même cadre (où ? quand ?) et un même événement ; les indicateurs de temps et de lieu (_un hiver_, _au printemps_) ouvrent les séquences et fixent l'ordre des faits ; la première séquence est la situation initiale.
+- **Autour du chien** — des expressions figées au sens figuré : _un temps de chien_ (très mauvais temps), _un temps à ne pas mettre un chien dehors_, _une vie de chien_ (vie pénible), _s'entendre comme chien et chat_ (se disputer sans cesse).
+- **Les personnages** — le héros est au centre du récit, les personnages secondaires l'aident ou le gênent ; une qualité se prouve par une action (Rex aboie et réveille le quartier : il est vigilant).
+- **Former l'impératif** — trois personnes, sans sujet ; verbes en -er : _regarde, regardons, regardez_ ; _aller_ : _va, allons, allez_ (cas particulier _vas-y_) ; _être_ : _sois, soyons, soyez_ ; _avoir_ : _aie, ayons, ayez_ ; _savoir_ : _sache, sachons, sachez_.
+- **Les pronoms après l'impératif** — à l'impératif affirmatif, le pronom suit le verbe avec un trait d'union, _me_ devient _moi_ et _te_ devient _toi_ (_Adopte-moi !_, _Sauve-toi !_) ; à la forme négative, il reste devant (_Ne te cache pas !_).
+- **Ordre et demande polie** — l'ordre rapporté (_Il lui dit de rester assis_) devient un impératif sans sujet (_Reste assis !_) ; la politesse ajoute une formule (_Passe-moi le sel, s'il te plaît !_) ou remplace l'impératif par le futur (_Tu fermeras la porte_) ou une invitation (_Et si on allait à la plage !_).
+- **Le Défi-lecture** — chaque groupe pose à un autre un questionnaire sur 20 points, de 5 à 10 questions valant 2 à 4 points ; une question mal posée ou à plusieurs réponses donne tous ses points au groupe interrogé.
