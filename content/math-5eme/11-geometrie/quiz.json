@@ -2,63 +2,127 @@
   "title": "اختبار فهم الدرس ⭐",
   "questions": [
     {
-      "prompt": "ما رمزُ التوازي بين مستقيمين؟",
+      "prompt": "في الشكل دائرة مركزها م. ماذا نقول عن النقطة ب؟ <svg viewBox=\"0 0 250 200\"><circle cx=\"120\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"100\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"173.6\" cy=\"55\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"93.8\" cy=\"118.4\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"210.1\" cy=\"152\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"122\" y=\"90\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text><text x=\"183.6\" y=\"49\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"89.8\" y=\"137.4\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"222.1\" y=\"156\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text></svg>",
       "options": [
-        { "id": "a", "text": "⊥" },
-        { "id": "b", "text": "∥" },
-        { "id": "c", "text": "=" },
-        { "id": "d", "text": "×" }
+        {
+          "id": "a",
+          "text": "تنتمي إلى الدائرة وإلى القرص",
+          "misconceptionTag": "math.geo.cercle-et-disque-confondus"
+        },
+        {
+          "id": "b",
+          "text": "تنتمي إلى القرص ولا تنتمي إلى الدائرة"
+        },
+        {
+          "id": "c",
+          "text": "تنتمي إلى الدائرة ولا تنتمي إلى القرص"
+        },
+        {
+          "id": "d",
+          "text": "لا تنتمي إلى الدائرة ولا إلى القرص"
+        }
       ],
       "correctOption": "b",
-      "explanation": "رمزُ التوازي هو ∥، أمّا ⊥ فهو رمزُ التعامد بين مستقيمين.",
+      "explanation": "ب داخل الدائرة: بعدها عن م أصغر من الشعاع، فهي تنتمي إلى القرص ولا تنتمي إلى الدائرة، لأنّ الدائرة هي الخطّ المنحني وحده.",
       "difficulty": 1
     },
     {
-      "prompt": "ما نوعُ هذه الزاوية؟ <svg viewBox=\"0 0 100 100\"><line x1=\"50\" y1=\"82\" x2=\"95\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"82\" x2=\"50\" y2=\"33\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"50\" y=\"72\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"82\" r=\"2.5\" fill=\"currentColor\"/></svg>",
+      "prompt": "ما اسم القطعة [ب ج] في الشكل؟ <svg viewBox=\"0 0 250 200\"><circle cx=\"120\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M59.4 65 L96.1 165.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"100\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"59.4\" cy=\"65\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"96.1\" cy=\"165.8\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"132\" y=\"104\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text><text x=\"47.4\" y=\"61\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"90.1\" y=\"183.8\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text></svg>",
       "options": [
-        { "id": "a", "text": "حادّة" },
-        { "id": "b", "text": "منفرجة" },
-        { "id": "c", "text": "قائمة" },
-        { "id": "d", "text": "مستقيمة" }
+        {
+          "id": "a",
+          "text": "الشعاع"
+        },
+        {
+          "id": "b",
+          "text": "الحبل"
+        },
+        {
+          "id": "c",
+          "text": "القطر"
+        },
+        {
+          "id": "d",
+          "text": "الموسّط العموديّ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[ب ج] تصل نقطتين من الدائرة ولا تمرّ بالمركز م، فهي حبل. القطر حبل يمرّ بالمركز، والشعاع يصل المركز بنقطة من الدائرة.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "أيّ مستقيم في الشكل هو الموسّط العموديّ للقطعة [أ ب]؟ <svg viewBox=\"0 0 260 210\"><path d=\"M50 125 L210 125\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M87.5 119 L87.5 131\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M92.5 119 L92.5 131\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M167.5 119 L167.5 131\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M172.5 119 L172.5 131\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M80 40 L80 195\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M89 125 L89 116 L80 116\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M95 195 L165 55\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M130 40 L130 195\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M139 125 L139 116 L130 116\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M172 195 L215 60\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"125\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"210\" cy=\"125\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"125\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"38\" y=\"130\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"222\" y=\"130\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"80\" y=\"30\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">1</text><text x=\"170\" y=\"46\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">2</text><text x=\"130\" y=\"30\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">3</text><text x=\"222\" y=\"52\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">4</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "المستقيم 1",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "b",
+          "text": "المستقيم 2",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "c",
+          "text": "المستقيم 3"
+        },
+        {
+          "id": "d",
+          "text": "المستقيم 4"
+        }
       ],
       "correctOption": "c",
-      "explanation": "المربّعُ الصغير عند الرأس علامةُ الزاوية القائمة التي قيسُها 90°.",
+      "explanation": "المستقيم 3 يمرّ بمنتصف [أ ب] ويعامدها. المستقيم 1 عموديّ عليها لكنّه لا يمرّ بمنتصفها، والمستقيم 2 يمرّ بالمنتصف لكنّه مائل، والمستقيم 4 لا يحقّق أيّ شرط.",
       "difficulty": 1
     },
     {
-      "prompt": "مثلّثٌ أطوالُ أضلاعه 6 cm و6 cm و6 cm. ما أدقُّ وصفٍ له حسب الأضلاع؟",
+      "prompt": "ن نقطة تقاطع قوس مركزه أ وفتحته 5 cm وقوس مركزه ب وفتحته 2 cm. كم تبعد ن عن ب؟",
       "options": [
-        { "id": "a", "text": "مختلف الأضلاع" },
-        { "id": "b", "text": "متساوي الساقين" },
-        { "id": "c", "text": "قائم الزاوية" },
-        { "id": "d", "text": "متساوي الأضلاع" }
-      ],
-      "correctOption": "d",
-      "explanation": "أضلاعُه الثلاثة متساوية (6 = 6 = 6)، فهو متساوي الأضلاع.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "في متوازي الأضلاع، الأضلاعُ المتقابلة:",
-      "options": [
-        { "id": "a", "text": "متوازية ومتساوية" },
-        { "id": "b", "text": "متعامدة دائمًا" },
-        { "id": "c", "text": "مختلفة الأطوال" },
-        { "id": "d", "text": "غيرُ متوازية" }
+        {
+          "id": "a",
+          "text": "2 cm"
+        },
+        {
+          "id": "b",
+          "text": "3 cm"
+        },
+        {
+          "id": "c",
+          "text": "5 cm",
+          "misconceptionTag": "math.geo.arcs-ouvertures-permutees"
+        },
+        {
+          "id": "d",
+          "text": "7 cm"
+        }
       ],
       "correctOption": "a",
-      "explanation": "من خاصيات متوازي الأضلاع أنّ كلَّ ضلعين متقابلين متوازيان ومتساويان في الطول.",
+      "explanation": "ن على القوس الذي مركزه ب وفتحته 2 cm، فهي تبعد 2 cm عن ب. أمّا 5 cm فهو بعدها عن أ، لا عن ب.",
       "difficulty": 2
     },
     {
-      "prompt": "دائرةٌ شعاعُها 7 cm. ما طولُ قطرها؟",
+      "prompt": "ما الخاصّيّة التي يتميّز بها قطرا المربّع عن قطري مستطيل ليس مربّعًا؟",
       "options": [
-        { "id": "a", "text": "7 cm" },
-        { "id": "b", "text": "14 cm" },
-        { "id": "c", "text": "3,5 cm" },
-        { "id": "d", "text": "21 cm" }
+        {
+          "id": "a",
+          "text": "متعامدان"
+        },
+        {
+          "id": "b",
+          "text": "متوازيان"
+        },
+        {
+          "id": "c",
+          "text": "متقايسان"
+        },
+        {
+          "id": "d",
+          "text": "متقاطعان في منتصفيهما"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "القطرُ ضعفُ الشعاع: d = 2 × r = 2 × 7 = 14 cm.",
+      "correctOption": "a",
+      "explanation": "قطرا المستطيل وقطرا المربّع كلاهما متقايسان ومتقاطعان في منتصفيهما، لكنّ قطري المربّع وحده متعامدان. والقطران لا يتوازيان أبدًا لأنّهما يتقاطعان.",
       "difficulty": 2
     }
   ]

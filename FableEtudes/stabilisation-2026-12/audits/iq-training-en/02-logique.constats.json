@@ -1,0 +1,251 @@
+{
+  "matiere": "iq-training-en",
+  "chapitre": "02-logique",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (cours d'une ligne, résumé d'une ligne, rien de faux)",
+    "teste_donc_enseigne": "cours volontairement vide (« no lesson », conception du thème muscle-cerveau) : la contraposée (01-pratique#5) et les syllogismes (02-defi#4, 04-elite#5) ne sont enseignés que dans les explications ; pas de constat, la règle du chantier interdit d'ajouter une section",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Le modèle figuré (cercle → triangle) contredit la règle énoncée (« one more side ») : un cercle n'a pas 2 côtés, et l'explication l'avoue (« seen as 0 straight sides… but the readable rule is +1 side »). Lu sur la figure seule (0 → 3, +3 côtés), le carré deviendrait un heptagone, absent des options ; la réponse ne tient que par la consigne verbale.",
+      "preuve": "Modèle SVG : circle(cx=16, r=10) → polygon 52,22 44,38 60,38 (3 sommets). 0 côté droit → 3 côtés = +3, pas +1. La consigne dit +1 ⇒ carré (4) → pentagone (option a, 5 sommets). Clé a juste sous la consigne, mais figure et règle se contredisent. Correction : modèle triangle → carré (3 → 4, vraiment +1).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Analogy: circle is to triangle as square is to … ? On the left is the model (circle → triangle):",
+          "apres": "Analogy: triangle is to square as square is to … ? On the left is the model (triangle → square):"
+        },
+        {
+          "champ": "prompt",
+          "avant": "<circle cx=\"16\" cy=\"30\" r=\"10\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>",
+          "apres": "<polygon points=\"16,20 7,38 25,38\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>"
+        },
+        {
+          "champ": "prompt",
+          "avant": "<polygon points=\"52,22 44,38 60,38\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>",
+          "apres": "<rect x=\"44\" y=\"22\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>"
+        },
+        {
+          "champ": "explanation",
+          "avant": "The model's transformation: you go from a figure to the one that has one more side. The circle (seen as 0 straight sides) becomes a triangle (3 sides)… but the readable rule is « +1 side » applied to the square. The square has 4 sides, so it must become a pentagon, 5 sides.",
+          "apres": "The model's transformation: you go from a figure to the one that has one more side. The triangle (3 sides) becomes a square (4 sides): « +1 side ». The square has 4 sides, so it must become a pentagon, 5 sides."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Texte français dans la figure d'une matière anglaise : l'étiquette SVG « figure bleue ».",
+      "preuve": "Élément <text …>figure bleue</text> du prompt ; contentLanguage = en.",
+      "correction": {
+        "champ": "prompt",
+        "avant": ">figure bleue</text>",
+        "apres": ">blue figure</text>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Étiquette SVG en français (« L'Éclair monte ↑, puis ? »), et sans rapport avec la figure (un triangle, pas un éclair).",
+      "preuve": "<text …>L'Éclair monte ↑, puis ?</text> dans le prompt ; contentLanguage = en.",
+      "correction": {
+        "champ": "prompt",
+        "avant": ">L'Éclair monte ↑, puis ?</text>",
+        "apres": ">Points up ↑ → ?</text>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Étiquette SVG en français : « carré vide → ? ».",
+      "preuve": "<text …>carré vide → ?</text> dans le prompt ; contentLanguage = en.",
+      "correction": {
+        "champ": "prompt",
+        "avant": ">carré vide → ?</text>",
+        "apres": ">empty square → ?</text>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication décrit le distracteur d comme « the solid but shrunken square » ; or ce carré est vide (fill=none) et plus petit. Elle affirme une propriété fausse d'une option (doute P0/P1 : la clé n'est pas touchée).",
+      "preuve": "Option d : rect x=38 y=38 width=24 height=24 fill=\"none\" — carré vide de côté 24 (contre 36 pour a et c). Ce n'est pas un carré plein.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "the solid but shrunken square (changing the size, not the fill)",
+        "apres": "the smaller empty square (changing the size instead of the fill)"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 (précédent du chantier) : explication fausse sur le diagnostic d’un distracteur, vérifiée sur les coordonnées SVG.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Quatre étiquettes SVG en français : « 3 côtés », « 4 côtés », « 5 côtés », « ? = forme suivante ».",
+      "preuve": "Éléments <text> du prompt ; contentLanguage = en.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": ">3 côtés</text>",
+          "apres": ">3 sides</text>"
+        },
+        {
+          "champ": "prompt",
+          "avant": ">4 côtés</text>",
+          "apres": ">4 sides</text>"
+        },
+        {
+          "champ": "prompt",
+          "avant": ">5 côtés</text>",
+          "apres": ">5 sides</text>"
+        },
+        {
+          "champ": "prompt",
+          "avant": ">? = forme suivante</text>",
+          "apres": ">? = next shape</text>"
+        }
+      ],
+      "arbitrage": "Position vérifiée par la session : le centre proposé est dans l’intersection de deux cercles (r=26, centres (40,42) et (60,42)), hors du troisième.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Le passage A (flèche ↑) → B (flèche →) est aussi bien un quart de tour horaire qu'une symétrie d'axe la diagonale « / » ; la première donne ↑ (clé a), la seconde ↓ (option b). Le prompt ne dit pas « rotation » (contrairement à 02-defi#3). Doute : la rotation est la lecture la plus naturelle, d'où P1 et non P0.",
+      "preuve": "Repère écran : ↑ = (0,−1), → = (1,0), ← = (−1,0). Rotation horaire 90° : (x,y) → (−y,x) : ↑→→ ✓, ← → (0,−1) = ↑. Symétrie d'axe « / » : (x,y) → (−y,−x) : ↑ → (1,0) = → ✓, ← → (0,1) = ↓. Deux transformations compatibles avec A→B, deux réponses.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Analogy: A is to B as C is to ? — discover the transformation that leads from A to B, then apply it to C.",
+        "apres": "Analogy: A is to B as C is to ? — discover the rotation that leads from A to B, then apply it to C."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de quiz.json#1 (même matrice 1-2-3 points par ligne, mêmes quatre options, même réponse 3 points), et item trivial étiqueté d3 dans l'exercice élite ⭐⭐⭐⭐.",
+      "preuve": "Comparer les deux SVG : mêmes comptes de points par cellule ; options 1/2/3/4 points dans les deux."
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de 01-pratique.json#2 (même suite 2, 5, 8, 11 → 14) placé, en d1, en tête de l'exercice boss ⭐⭐⭐ ; la fin de l'énoncé « replaces the ?? » se lit mal.",
+      "preuve": "Les deux items demandent 11 + 3 = 14."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Énoncé redondant : la même idée est dite deux fois (« Three of these arrows point in the same direction… » puis « Three of the four arrows share the same direction. »).",
+      "preuve": "Prompt lu tel quel."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne une option par sa lettre (« d invents a claim ») alors que les options sont mélangées à l'affichage.",
+      "preuve": "Texte de l'explication.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "d invents a claim that is unrelated.",
+        "apres": "« no creature wears a hat » invents a claim that is unrelated."
+      }
+    },
+    {
+      "lieu": "exercices/02-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Rang d'option dans l'explication (« The fourth figure »), alors que l'ordre est mélangé (et que la figure ouverte est la 3e option dans le fichier).",
+      "preuve": "Texte de l'explication.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The fourth figure draws three sides of a square",
+        "apres": "The remaining figure draws three sides of a square"
+      }
+    },
+    {
+      "lieu": "exercices/02-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Rang d'option dans l'explication (« The fourth reverses the inclusion »), options mélangées à l'affichage.",
+      "preuve": "Texte de l'explication.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The fourth reverses the inclusion:",
+        "apres": "« All Vrouks are Gloms » reverses the inclusion:"
+      }
+    },
+    {
+      "lieu": "exercices/04-elite.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Rang d'option dans l'explication (« The fourth figure places its dot OUTSIDE »).",
+      "preuve": "Texte de l'explication.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The fourth figure places its dot OUTSIDE the circle:",
+        "apres": "The remaining figure places its dot OUTSIDE the circle:"
+      }
+    },
+    {
+      "lieu": "exercices/02-defi.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Ligne 1, cellule 3 : la « croix » annoncée par l'explication est dessinée en « ⊢ » (trait vertical à x=73, à l'extrémité gauche du trait horizontal 73–89), pas centrée comme la superposition des deux premières cellules. La question reste soluble.",
+      "preuve": "Cellule 1 : vertical centré sur la cellule ; cellule 2 : horizontal centré. Cellule 3 : horizontal x 73→89 (centre 81) mais vertical à x=73.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "x1=\"73\" y1=\"10\" x2=\"73\" y2=\"28\"",
+        "apres": "x1=\"81\" y1=\"10\" x2=\"81\" y2=\"28\""
+      }
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La figure de l'énoncé montre déjà le triangle, le carré et le pentagone (les trois figures conformes) : l'intrus est donc le seul absent de l'énoncé, ce qui livre la clé sans raisonnement.",
+      "preuve": "SVG du prompt : triangle, rect, pentagone ; options : triangle, carré, cercle, pentagone."
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Variété d'anglais mêlée dans la même question : « gray veil » (US) dans l'énoncé, « its colour » (UK) dans l'explication ; le chapitre est en anglais américain (memorizing, neighboring, color).",
+      "preuve": "grep : quiz.json l.101 « gray », l.121 « colour », l.49 « color ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "we already know its colour",
+        "apres": "we already know its color"
+      }
+    },
+    {
+      "lieu": "exercices/04-elite.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Options numériques non triées (40, 42, 36, 56).",
+      "preuve": "Lecture des options."
+    }
+  ],
+  "verdict": "Les 23 clés sont justes (23/23 en aveugle) ; à corriger : des étiquettes de figures en français (4 items), un modèle d'analogie incohérent (quiz#3), une ambiguïté rotation/symétrie (élite#3), une option mal décrite dans une explication et deux doublons."
+}

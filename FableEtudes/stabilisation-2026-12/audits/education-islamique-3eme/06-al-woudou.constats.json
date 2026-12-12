@@ -1,0 +1,105 @@
+{
+  "matiere": "education-islamique-3eme",
+  "chapitre": "06-al-woudou",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur l'essentiel — فرائض الوضوء (7, dont الفور والدّلك) et سننه (7) conformes à la fiche malikite ; une définition ambiguë («الْمِرْفَقُ هُوَ مَفْصِلُ الْيَدِ», lisible comme le poignet) et une tension «سَبْعَةٌ بِالتَّرْتِيبِ» / «تَرْتِيبُ الْفَرَائِضِ سُنَّةٌ»",
+    "teste_donc_enseigne": "ok — toutes les questions sont solubles depuis cours.md",
+    "clarte_pour_l_age": "ok — tableaux et étapes numérotées adaptés à 8-9 ans ; «الرُّسْغَيْنِ» et «الْكُوعَيْنِ» employés tour à tour sans dire que c'est le même endroit",
+    "fidelite_fiche": "partielle — le volet التيمّم omet فرائضه/سننه/شروطه, que la fiche met explicitement dans le périmètre de la 3ème (voir constat)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔥 كَيْفَ نَتَوَضَّأُ عَمَلِيًّا؟",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "«الْمِرْفَقُ هُوَ مَفْصِلُ الْيَدِ» : dans l'usage courant, «مفصل اليد» désigne le poignet (الرسغ), exactement le distracteur «إِلَى الرُّسْغَيْنِ فَقَطْ» des questions. La définition peut faire apprendre la limite fausse. Même phrase dans les explications de quiz.json#4 et exercices/03-revision.json#3.",
+      "preuve": "المرفق = موصل الذراع في العضد (المفصل الذي بين الساعد والعضد) ; «مفصل اليد» se dit du رسغ. Le texte se contredirait donc avec la distinction مرفقين / رسغين que testent quiz#4 et revision#3.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "> ✨ الْكَعْبُ هُوَ الْعَظْمُ النَّاتِئُ فِي الرِّجْلِ، وَالْمِرْفَقُ هُوَ مَفْصِلُ الْيَدِ.",
+          "apres": "> ✨ الْكَعْبُ هُوَ الْعَظْمُ النَّاتِئُ فِي الرِّجْلِ، وَالْمِرْفَقُ هُوَ الْمَفْصِلُ الَّذِي فِي وَسَطِ الذِّرَاعِ، حَيْثُ تَنْثَنِي."
+        },
+        {
+          "champ": "quiz.json#4 explanation",
+          "avant": "مِنْ فَرَائِضِ الْوُضُوءِ غَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَالْمِرْفَقُ هُوَ مَفْصِلُ الْيَدِ.",
+          "apres": "مِنْ فَرَائِضِ الْوُضُوءِ غَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَالْمِرْفَقُ هُوَ الْمَفْصِلُ الَّذِي فِي وَسَطِ الذِّرَاعِ، لَا الرُّسْغُ."
+        },
+        {
+          "champ": "exercices/03-revision.json#3 explanation",
+          "avant": "مِنْ فَرَائِضِ الْوُضُوءِ غَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَالْمِرْفَقُ هُوَ مَفْصِلُ الْيَدِ.",
+          "apres": "مِنْ فَرَائِضِ الْوُضُوءِ غَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَالْمِرْفَقُ هُوَ الْمَفْصِلُ الَّذِي فِي وَسَطِ الذِّرَاعِ، لَا الرُّسْغُ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏜️ التَّيَمُّمُ — طَهَارَةٌ بِالتُّرَابِ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "pour_proprietaire": true,
+      "constat": "Le cours ne donne de التيمّم que la définition, les causes et un geste en trois temps. La fiche (3eme-base/islamique.md § التيمّم, «INCLUS au niveau : تعريفه/أسبابه/فرائضه/سننه/شروطه/الحكمة») attend aussi ses فرائض (النيّة، الضربة الأولى، تعميم الوجه واليدين إلى الكوعين، الموالاة، تيمّم لكلّ فرض), ses سنن (الترتيب، المسح من الكوعين إلى المرفقين، ضربة ثانية) et sa condition (دخول الوقت). Le geste enseigné («الضَّرْبَةُ الْأُولَى» puis mains jusqu'aux coudes sans seconde frappe) n'est pas faux, mais il ne distingue pas le فرض (jusqu'aux كوعين) de la سنّة (jusqu'aux مرفقين). Point de fiqh : la formulation finale est laissée au propriétaire.",
+      "preuve": "Fiche l.102-108 ; cours.md § التيمّم (3 étapes) ; revision#6 et defi#6 testent «إِلَى الْمِرْفَقَيْنِ» comme geste unique.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ التَّيَمُّمُ بَدِيلٌ عَنِ الْوُضُوءِ فَقَطْ **عِنْدَ فَقْدِ الْمَاءِ أَوِ الْعَجْزِ عَنِ اسْتِعْمَالِهِ**. فَإِذَا وَجَدْنَا الْمَاءَ وَقَدِرْنَا عَلَيْهِ عُدْنَا إِلَى الْوُضُوءِ.",
+        "apres": "**فَرَائِضُ التَّيَمُّمِ**: النِّيَّةُ، وَالضَّرْبَةُ الْأُولَى عَلَى الصَّعِيدِ، وَمَسْحُ الْوَجْهِ وَالْيَدَيْنِ إِلَى الْكُوعَيْنِ، وَالْمُوَالَاةُ (نُصَلِّي مُبَاشَرَةً بَعْدَ التَّيَمُّمِ)، وَتَيَمُّمٌ لِكُلِّ صَلَاةٍ مَفْرُوضَةٍ. **وَمِنْ سُنَنِهِ**: التَّرْتِيبُ، وَمَسْحُ الذِّرَاعَيْنِ مِنَ الْكُوعَيْنِ إِلَى الْمِرْفَقَيْنِ، وَضَرْبَةٌ ثَانِيَةٌ لِلْيَدَيْنِ. وَلَا نَتَيَمَّمُ إِلَّا **بَعْدَ دُخُولِ وَقْتِ الصَّلَاةِ**.\n\n> ⚠️ التَّيَمُّمُ بَدِيلٌ عَنِ الْوُضُوءِ فَقَطْ **عِنْدَ فَقْدِ الْمَاءِ أَوِ الْعَجْزِ عَنِ اسْتِعْمَالِهِ**. فَإِذَا وَجَدْنَا الْمَاءَ وَقَدِرْنَا عَلَيْهِ عُدْنَا إِلَى الْوُضُوءِ."
+      },
+      "suite": "reporté au propriétaire",
+      "arbitrage": "Ajout de فرائض/سنن التيمّم = contenu religieux neuf : laissé au propriétaire (fiche à l'appui)."
+    },
+    {
+      "lieu": "cours.md § ⚔️ فَرَائِضُ الْوُضُوءِ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "«وَهِيَ سَبْعَةٌ بِالتَّرْتِيبِ» laisse croire que l'ordre fait partie des فرائض, alors que la section suivante range «تَرْتِيبُ فَرَائِضِ الْوُضُوءِ» parmi les سنن (conforme au malikisme). En outre, avec «فرائض» (sing. فريضة, féminin) la forme attendue est «سَبْعٌ» ; «سَبْعَةٌ» se défend seulement parce que le معدود est omis (même chose dans resume.md «(سَبْعَةٌ)»).",
+      "preuve": "Lecture conjointe des deux tableaux du cours ; règle العدد 3-10 يخالف المعدود.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "إِذَا تَرَكْنَا وَاحِدَةً مِنْهَا لَمْ يَصِحَّ الْوُضُوءُ. وَهِيَ سَبْعَةٌ بِالتَّرْتِيبِ:",
+        "apres": "إِذَا تَرَكْنَا وَاحِدَةً مِنْهَا لَمْ يَصِحَّ الْوُضُوءُ. وَهِيَ سَبْعٌ:"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "pour_proprietaire": true,
+      "constat": "«نَسِيَ النِّيَّةَ وَبَدَأَ يَغْسِلُ أَعْضَاءَهُ مُبَاشَرَةً» → «غَيْرُ صَحِيحٍ». La règle (النيّة فرض) est juste, mais la النيّة est un acte du cœur ; un enfant qui va se laver pour faire ses ablutions a déjà l'intention. L'item peut faire croire qu'il faut la prononcer et nourrir le doute sur des ablutions valides. Doute de fond (fiqh) : à trancher par le propriétaire.",
+      "preuve": "Le cours dit lui-même «نَنْوِي بِقَلْبِنَا» ; la situation «oublier l'intention en commençant à laver» est difficile à concevoir dans ce cadre.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "تِلْمِيذٌ نَسِيَ النِّيَّةَ وَبَدَأَ يَغْسِلُ أَعْضَاءَهُ مُبَاشَرَةً. مَا حُكْمُ وُضُوئِهِ؟",
+        "apres": "غَسَلَ تِلْمِيذٌ أَعْضَاءَهُ لِيَتَبَرَّدَ، وَلَمْ يَقْصِدِ الْوُضُوءَ بِقَلْبِهِ. مَا حُكْمُ وُضُوئِهِ؟"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indices de forme répandus : la clé est strictement la plus longue dans 19/35 items (04-defi 5/6, 02-boss 4/6) ; revision#5 est la seule option avec parenthèse explicative «(التُّرَابَ النَّظِيفَ)» ; de nombreux distracteurs sont absurdes (بِالْعَصِيرِ، الزَّيْتَ، أَنَّهُ نَامَ قَبْلَهَا، أَكْلٌ قَبْلَ الصَّلَاةِ). defi#1 (⭐⭐⭐⭐) se résout sans aucune notion.",
+      "preuve": "Mesure stricte par script ; lecture des options.",
+      "correction": {
+        "champ": "options",
+        "avant": "a «أَنَّهُ نَامَ قَبْلَهَا» · c «أَنَّهُ لَبِسَ ثِيَابًا جَدِيدَةً» · d «أَنَّهُ أَكَلَ قَبْلَهَا»",
+        "apres": "a «أَنَّهُ غَسَلَ يَدَيْهِ فَقَطْ» · c «أَنَّهُ لَبِسَ ثِيَابًا نَظِيفَةً» · d «أَنَّهُ مَسَحَ وَجْهَهُ بِالْمَاءِ»"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons : pratique#1 = entrainement#1 (mêmes options) ; pratique#4 = entrainement#2 ; pratique#6 ≈ entrainement#3 ; quiz#4 = revision#3 ; quiz#5 = entrainement#5 ; quiz#1 ≈ revision#1 ; quiz#3 ≈ revision#2 ≈ boss#1 ; boss#5 ≈ defi#4.",
+      "preuve": "Comparaison des énoncés/options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "الْوُضُوءُ يَكُونُ ... الصَّلَاةِ.",
+        "apres": "الدَّلْكُ فِي الْوُضُوءِ ... (options à réécrire : فَرِيضَةٌ / سُنَّةٌ / لَا يُفْعَلُ / خَاصٌّ بِالتَّيَمُّمِ — clé : فَرِيضَةٌ)"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) et fiqh malikite du وضوء conforme ; à corriger : la définition ambiguë du مرفق (cours + 2 explications) et le volet تيمّم trop mince au regard de la fiche."
+}

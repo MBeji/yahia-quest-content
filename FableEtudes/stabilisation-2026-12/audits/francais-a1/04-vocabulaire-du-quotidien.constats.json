@@ -1,0 +1,83 @@
+{
+  "matiere": "francais-a1",
+  "chapitre": "04-vocabulaire-du-quotidien",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — salutations, présentation, nombres 0–69, jours, mois, famille, couleurs vérifiés.",
+    "teste_donc_enseigne": "partiel — « tante » et « cousin » (04-defi#4) et « bonsoir » pour prendre congé (03-boss#6) ne sont pas enseignés ; le cours présente bonsoir comme salutation d'arrivée et oppose « au revoir » pour partir.",
+    "clarte_pour_l_age": "ok pour un A1.",
+    "fidelite_fiche": "sans fiche (gradeSlug null, matière hors programme scolaire)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 👪 La famille",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "04-defi#4 demande de déduire « cousins » via « la sœur de ton père » (= tante) : ni « tante » ni « cousin » ne figurent dans le cours (tableau limité à mère/père, sœur/frère, fille/fils, grand-mère/grand-père) ni dans le résumé.",
+      "preuve": "grep « tante », « cousin » dans cours.md et resume.md : 0 occurrence ; l'explication de la question s'appuie pourtant sur « La sœur de ton père est ta tante ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_Mon **père** et ma **mère** sont mes **parents**. J'ai une **sœur** et un **frère**._",
+        "apres": "_Mon **père** et ma **mère** sont mes **parents**. J'ai une **sœur** et un **frère**._\n\nLa sœur de ton père ou de ta mère est ta **tante**, son frère ton **oncle**, et leurs enfants sont tes **cousins** (un **cousin**, une **cousine**)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Incohérence de personne : le texte à lire parle de « Mon père » (le narrateur), puis la question demande « Karim et toi êtes… » (le lecteur). Pour le lecteur, Karim est le cousin du narrateur, pas le sien ; la question n'a de sens que si l'on assimile « toi » au « je » du texte.",
+      "preuve": "« Mon père a une sœur » → Karim est cousin de « moi » (narrateur) ; « toi » n'a aucun lien établi avec Karim.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Lis : « Mon père a une sœur. Cette sœur a un fils, Karim. » Karim et toi êtes…",
+        "apres": "Lis : « Ton père a une sœur. Cette sœur a un fils, Karim. » Karim et toi êtes…"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 👋 Saluer et être poli",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "03-boss#6 attend « Bonsoir » comme formule pour PARTIR le soir (« ___ ! À demain. »). Le cours n'enseigne bonsoir que comme salutation du soir et réserve « au revoir / salut » au départ ; son piège souligne même que seul « salut » sert à la fois à l'arrivée et au départ. L'élève ne peut répondre que par élimination.",
+      "preuve": "Cours : « Pour partir, on dit au revoir (ou salut, familier) » ; tableau « Pour partir : Au revoir ». L'emploi est correct en français (TLFi : bonsoir, salutation du soir « en abordant ou en quittant quelqu'un ») mais non enseigné.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Pour partir, on dit **au revoir** (ou **salut**, familier).",
+        "apres": "Pour partir, on dit **au revoir** (ou **salut**, familier) ; le soir, on peut aussi dire **bonsoir** en partant."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-revision.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication affirme que « mercredi et mars commencent par les mêmes lettres » : seule la première lettre est commune (me- / ma-).",
+      "preuve": "m-e-r-c… / m-a-r-s.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "mercredi et mars commencent par les mêmes lettres",
+        "apres": "mercredi et mars commencent par la même lettre"
+      }
+    },
+    {
+      "lieu": "exercices/02-revision.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« quinze (15) qui commence pareil » : quinze et cinquante ne commencent pas pareil à l'écrit (qui- / cin-), seulement par des sons voisins.",
+      "preuve": "Lecture de l'explication.",
+      "correction": null
+    },
+    {
+      "lieu": "quiz.json#4, exercices/02-revision.json#6, exercices/03-boss.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Définitions approximatives dans les explications : « ton père est celui qui t'élève », « ta mère est celle qui t'élève ».",
+      "preuve": "Un parent se définit par la filiation, non par l'éducation.",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés toutes justes ; deux notions testées non enseignées (tante/cousin, bonsoir au départ) et une incohérence de personne en 04-defi#4 à corriger."
+}

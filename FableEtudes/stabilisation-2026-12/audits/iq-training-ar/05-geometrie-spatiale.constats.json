@@ -1,0 +1,139 @@
+{
+  "matiere": "iq-training-ar",
+  "chapitre": "05-geometrie-spatiale",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — cours.md et resume.md réduits à une ligne (thème sans théorie, assumé) ; rien de faux",
+    "teste_donc_enseigne": "ok au sens de la matière : chaque énoncé définit l'opération (rotation horaire, miroir vertical/horizontal, patron, superposition) ; la notion d'« axe de symétrie » est définie dans l'énoncé de elite#6 et de defi#4",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-defi.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication conclut par une règle générale fausse : « seule la disposition en croix/T se plie en cube ». Il existe 11 patrons du cube, dont l'escalier 2-2-2 que la clé de 04-elite.json#4 du même chapitre présente justement comme valide (« أحد المخططات الأحد عشر الصالحة ») — le chapitre se contredit et enseigne une règle fausse. La clé (a, la croix) reste juste.",
+      "preuve": "Simulation par roulement d'un cube (script) : croix de 02-defi#5 option a → valide ; escalier 2-2-2 de 04-elite#4 option a (cases (1,1),(2,1),(2,2),(3,2),(3,3),(4,3)) → valide, 6 faces distinctes, sans croix ni T. Donc « لا تنجح إلا الترتيبة على شكل صليب/T » est faux.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لا تنجح إلا الترتيبة على شكل «صليب/T» دون تكديس.",
+        "apres": "من بين هذه المخططات الأربعة لا ينجح إلا الصليب، وهو واحد من المخططات الأحد عشر الصالحة للمكعب."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication présente le distracteur « coin en bas à droite, bras vers la gauche portant le point, bras vers le haut » comme la rotation antihoraire ; c'est en fait le miroir gauche-droite du modèle. La rotation antihoraire mettrait le point au bout du bras vertical. Diagnostic faux dans un chapitre sur les rotations (clé juste). Doute P0/P1 : l'erreur ne touche qu'un distracteur, d'où P1.",
+      "preuve": "Modèle : point (70,70), coin (30,70), bout (30,30). Antihoraire à l'écran (x,y)→(y,−x), normalisé : point (40,0), coin (40,40), bout (0,40) → point en HAUT. Option d normalisée : point (0,40), coin (40,40), bout (40,0) → identique au miroir gauche-droite (100−x, y). Aucune option n'est la rotation antihoraire.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والتي دارت في الاتجاه المعاكس (عكس عقارب الساعة).",
+        "apres": "والتي نقلت السارية القائمة إلى اليمين والنقطة إلى أسفل اليسار (انعكاس في مرآة عمودية، لا دوران)."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 : l’explication donne pour rotation antihoraire un distracteur qui est le miroir gauche-droite.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#2 ; exercices/04-elite.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« رايّة » / « رايّةً » : شدّة fautive — le mot est « راية » (sans shadda), écrit d'ailleurs correctement « رايته » dans les mêmes explications. 1 occurrence dans l'énoncé de 04-elite#2, 2 dans l'explication de quiz#2, 3 dans celle de 04-elite#2.",
+      "preuve": "راية (ج. رايات) : الياء مخفّفة.",
+      "correction": [
+        {
+          "champ": "prompt (04-elite.json#2)",
+          "avant": "تحمل رايّةً تشير",
+          "apres": "تحمل رايةً تشير"
+        },
+        {
+          "champ": "explanation (quiz.json#2, 2 occurrences)",
+          "avant": "رايّة",
+          "apres": "راية"
+        },
+        {
+          "champ": "explanation (04-elite.json#2, 3 occurrences)",
+          "avant": "رايّة",
+          "apres": "راية"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-defi.json#4",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Indice de forme : seule l'option clé porte un axe de symétrie tracé en pointillés — la question « laquelle a un axe vertical ? » est résolue par la figure, sans raisonnement.",
+      "preuve": "Option a = triangle isocèle + <line … stroke-dasharray=\"3 3\"/> ; aucun distracteur ne porte de ligne.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "<line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"80\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/>",
+        "apres": ""
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "(1) Le « ✓ » est collé au distracteur « المستطيل الممتلئ 3 × 2 » et se lit comme sa validation. (2) L'énoncé affiche un patron en croix (valide) sans dire ce qu'il est, alors qu'il annonce « واحد فقط من هذه المخططات » : la figure d'énoncé est un 5ᵉ patron, valide, qui souffle la forme attendue.",
+      "preuve": "Simulation : patron de l'énoncé → valide ; options : a valide, b, c, d non.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "وينغلق بإحكام تامّ. ✓ المستطيل الممتلئ",
+        "apres": "وينغلق بإحكام تامّ ✓. أمّا المستطيل الممتلئ"
+      }
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Parenthèse contradictoire : « aucun cube caché derrière » puis « l'arrière est plein là où il le faut pour la stabilité » (ce qui suggère des cubes cachés). La réponse 6 reste la seule défendable avec la première clause.",
+      "preuve": "Vue de face 3 + 2 + 1 = 6 ; chaque cube visible repose sur un cube visible, rien n'est requis derrière.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(لا مكعب مخفيًّا خلفه، والخلف ممتلئ حيث يلزم لكي يثبت البناء)",
+        "apres": "(لا مكعب مخفيًّا خلفه)"
+      }
+    },
+    {
+      "lieu": "exercices/04-elite.json#3",
+      "gravite": "P2",
+      "categorie": "niveau",
+      "constat": "Doublon de fait de quiz.json#3 (même escalier 3-2-1 aligné à gauche, même réponse 6) et quasi-doublon de 01-pratique#3 (escalier miroir, 6) ; compter 6 carrés visibles n'est pas un item d'élite ⭐⭐⭐⭐.",
+      "preuve": "quiz#3 : rects (20,66)(40,66)(60,66)(20,46)(40,46)(20,26) ; elite#3 : (20,66)(38,66)(56,66)(20,48)(38,48)(20,30) — même disposition."
+    },
+    {
+      "lieu": "exercices/04-elite.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« الشكلين على اليسار » alors que la phrase suivante place un triangle à gauche et l'autre à droite ; et l'explication nomme le résultat « نجمة داود » — « النجمة السداسية » suffit (P3 de style).",
+      "preuve": "Figure : triangle haut en x 22–46, triangle bas en x 66–90.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "نُراكِب بالضبط الشكلين على اليسار (المركز نفسه)",
+        "apres": "نُراكِب بالضبط هذين الشكلين (المركز نفسه)"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3 ; 02-defi.json#3, #4 ; 04-elite.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Explications qui nomment les options par leur lettre (« a (5) », « c (12) », « المثلث … في a », « الفخّ b (2) ») alors que l'ordre est mélangé à l'affichage. Les valeurs entre parenthèses limitent le dégât ; retirer les lettres.",
+      "preuve": "Lecture des explications."
+    },
+    {
+      "lieu": "exercices/04-elite.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Exercice challenge difficulty 4 dont toutes les questions sont d3, dont plusieurs triviales (comptage de 6, axes du carré) ; 02-defi (boss) s'ouvre par deux d1.",
+      "preuve": "Champs difficulty."
+    }
+  ],
+  "verdict": "23 clés justes (rotations recalculées, patrons vérifiés par simulation de pliage) ; une règle générale fausse sur les patrons du cube (P0) et un diagnostic de rotation faux à corriger, plus une faute d'orthographe récurrente (رايّة)."
+}

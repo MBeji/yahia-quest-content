@@ -1,7 +1,7 @@
 # 📜 Résumé : Institutions et régimes politiques
 
 - **Démocratie** : du grec _dêmos_ (peuple) + _kratos_ (pouvoir) → le pouvoir du peuple ; née à Athènes au Ve siècle av. J.-C.
-- **Souveraineté nationale** : le peuple est souverain et choisit ses dirigeants par le vote (article 3 de la DDHC de 1789).
+- **Souveraineté nationale** : la souveraineté appartient à la nation, non à un roi de droit divin ; les citoyens choisissent leurs dirigeants par le vote (article 3 de la DDHC de 1789). À distinguer de la **souveraineté populaire** de Rousseau.
 - **Séparation des pouvoirs** (Montesquieu, _De l'esprit des lois_, 1748) : trois pouvoirs distincts — **législatif** (faire les lois), **exécutif** (les appliquer), **judiciaire** (juger).
 - **Régime parlementaire** : le gouvernement est responsable devant le Parlement, qui peut le renverser (Royaume-Uni, Allemagne).
 - **Régime présidentiel** : le président, chef de l'État et du gouvernement, n'est pas renversable par le Parlement (États-Unis) ; la France est **semi-présidentielle**.

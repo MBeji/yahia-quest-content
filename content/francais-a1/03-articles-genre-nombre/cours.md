@@ -40,7 +40,7 @@ Pour parler de **plusieurs** choses, on met le nom au **pluriel**. La règle gé
 
 _un chat → **des** chats_ · _le livre → **les** livres_ · _la table → **les** tables_
 
-## 🧮 Les pluriels irréguliers — le rulebook
+## 🧮 Les pluriels irréguliers — les règles à retenir
 
 Certains noms ne suivent pas la règle du -s. Apprends ces trois familles et tu ne te tromperas presque jamais.
 
@@ -50,7 +50,7 @@ Certains noms ne suivent pas la règle du -s. Apprends ces trois familles et tu 
 | **-al**                  | → **-aux**  | un animal → des animaux, un journal → des journaux |
 | **-eu**                  | → **-eux**  | un jeu → des jeux, un cheveu → des cheveux         |
 
-> 🗡️ Repère la terminaison du **singulier** : un nom en _-eau_ prend _-eaux_ (jamais _~~gâteaus~~_), un nom en _-al_ prend _-aux_ (jamais _~~animals~~_), un nom en _-eu_ prend _-eux_ (jamais _~~jeus~~_).
+> 🗡️ Repère la terminaison du **singulier** : un nom en _-eau_ prend _-eaux_ (jamais _~~gâteaus~~_), un nom en _-al_ prend _-aux_ (jamais _~~animals~~_), un nom en _-eu_ prend _-eux_ (jamais _~~jeus~~_). Attention : quelques noms font exception et prennent un simple _-s_ (_des festivals_, _des pneus_).
 
 ## 🧪 Tout assembler — article + genre + nombre
 

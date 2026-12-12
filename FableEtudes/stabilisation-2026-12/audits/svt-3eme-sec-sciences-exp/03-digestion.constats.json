@@ -1,0 +1,76 @@
+{
+  "matiere": "svt-3eme-sec-sciences-exp",
+  "chapitre": "03-digestion",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples, pièges et « vérifie » re-dérivés (saturation 10/20/30/38/40, 38/20 = 1,9 ; courbe thermique max à 35 °C, nulle à 60 °C ; courbes de pH du défi : pepsine 2, amylase 7, trypsine ≈ 8,5 ; n/2 maltose) ; données Spallanzani, villosités (40/mm², 400 m², 50 µm) et voies d'absorption conformes à la fiche (manuel p.58–71)",
+    "teste_donc_enseigne": "ok — chaque notion testée a sa section (nutriments, Spallanzani, empois/eau iodée/Fehling, spécificité, T° et pH, saturation, sucs et bile, chylomicrons et voie lymphatique, monoglycérides cités dans l'ancrage et l'exemple de l'absorption)",
+    "clarte_pour_l_age": "ok — une coquille de décompte (« Deux réactifs » devant un tableau de trois), voir constats",
+    "fidelite_fiche": "ok — conforme à la synthèse du manuel (§T1.3 de la fiche)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé ne dit pas quelle enzyme contient le tube A (« le même substrat », « quantités d'enzyme différentes »), mais l'explanation réfute le distracteur sur la bile en parlant de « l'amylase ». Le diagnostic reste vrai (la bile n'active aucune enzyme), mais il s'appuie sur une donnée absente de l'énoncé ; si le substrat était un lipide, la bile accélérerait bien l'hydrolyse (défi #5), ce que l'explication doit éviter de laisser croire contraire.",
+      "preuve": "Énoncé : « Deux tubes contiennent le même substrat […] mais des quantités d'enzyme différentes » — aucune enzyme nommée ; explanation : « la bile ne contient aucune enzyme et n'active pas l'amylase ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "et la bile ne contient aucune enzyme et n'active pas l'amylase.",
+        "apres": "et la bile ne contient aucune enzyme et n'active aucune enzyme : elle ne fait qu'émulsionner les lipides."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explanation généralise au-delà des données : le tableau ne teste que pH 2 et pH 7, pas « aucun pH ».",
+      "preuve": "Tableau : deux lignes, pH 2 et pH 7 ; amidon « colorée » aux deux.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "n'est hydrolysé à aucun pH : le suc ne contient pas d'amylase.",
+        "apres": "n'est hydrolysé ni à pH 2 ni à pH 7 : le suc ne contient pas d'amylase."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧪 L'amylase salivaire digère l'amidon",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La phrase annonce deux réactifs, le tableau qui suit en compte trois (le biuret, qui ne sert pas dans l'expérience de la salive).",
+      "preuve": "« Deux réactifs suivent l'expérience : » suivi d'un tableau eau iodée / liqueur de Fehling / réaction de biuret.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "Deux réactifs suivent l'expérience :",
+        "apres": "Deux réactifs suivent l'expérience ; le troisième, le biuret, servira pour les protéines :"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Item de boss d3 : deux distracteurs sur trois (amylase salivaire, maltase) sont éliminés d'emblée par la prémisse « Une enzyme fragmente les protéines » ; seul le choix pepsine/trypsine mobilise la notion de pH optimum.",
+      "preuve": "Substrats enseignés : amylase → amidon, maltase → maltose ; l'énoncé pose « fragmente les protéines ».",
+      "correction": {
+        "champ": "options.b.text / options.d.text",
+        "avant": "L'amylase salivaire, enzyme de la salive | La maltase, enzyme du suc intestinal",
+        "apres": "(remplacer par des distracteurs protéasiques plausibles, p. ex. une peptidase du suc intestinal active à pH 2 — à arbitrer par l'auteur)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Redondance « suc gastrique de l'estomac » dans la clé, qui la rend aussi la plus longue des options.",
+      "preuve": "options.a.text = « La pepsine, enzyme du suc gastrique de l'estomac ».",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "La pepsine, enzyme du suc gastrique de l'estomac",
+        "apres": "La pepsine, enzyme du suc gastrique"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 29/29 clés confirmées à l'aveugle, explications et diagnostics des distracteurs exacts, cours fidèle à la fiche ; seulement des retouches de formulation (P2/P3)."
+}

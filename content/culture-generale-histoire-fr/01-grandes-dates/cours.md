@@ -42,10 +42,12 @@ L'événement fondateur de la France moderne et un symbole universel de liberté
 | **1969**      | Premiers pas sur la Lune  | L'humanité quitte la Terre     |
 | **1989**      | Chute du mur de Berlin    | Fin de la guerre froide        |
 
+Le **9 novembre 1989** tombe le **mur de Berlin**, construit en 1961 : il coupait la ville entre l'Est, rattaché à l'**Allemagne de l'Est** communiste (RDA), et l'Ouest, lié à l'**Allemagne de l'Ouest** (RFA). Sa chute ouvre la voie à la réunification allemande de 1990.
+
 ## 🌐 Les deux guerres mondiales (1914-1945)
 
 - La **Première Guerre mondiale** (1914-1918) se termine par l'**armistice du 11 novembre 1918**, signé à Rethondes.
-- La **Seconde Guerre mondiale** (1939-1945) s'achève en Europe le **8 mai 1945** (capitulation allemande) et dans le monde le **2 septembre 1945** (capitulation du Japon).
+- La **Seconde Guerre mondiale** (1939-1945) s'achève en Europe le **8 mai 1945** (capitulation allemande) et dans le monde le **2 septembre 1945** (capitulation du Japon). La capitulation allemande est d'abord signée à **Reims** le 7 mai 1945, puis à nouveau à Berlin à la demande de Staline.
 - De ses ruines naît l'**Organisation des Nations unies (ONU)** en **1945**, pour préserver la paix.
 
 ## 🇹🇳 L'indépendance de la Tunisie (1956)
@@ -55,10 +57,12 @@ Un tournant capital de notre histoire nationale.
 - Le **20 mars 1956**, la France reconnaît l'**indépendance** de la Tunisie et abroge le **traité du Bardo** de 1881 qui avait instauré le protectorat.
 - L'artisan principal en est **Habib Bourguiba**, leader du **Néo-Destour**, qui deviendra le premier président de la République tunisienne en **1957**.
 - Le **20 mars** est aujourd'hui la **fête nationale** tunisienne.
+- Parmi les figures de la lutte, le syndicaliste **Farhat Hached**, fondateur de l'**UGTT** en 1946, est assassiné le **5 décembre 1952**.
 
 ## 🚀 L'humanité conquiert l'espace (1969)
 
 - Le **21 juillet 1969** (heure française), **Neil Armstrong** devient le premier homme à marcher sur la **Lune**, lors de la mission **Apollo 11**.
+- **Buzz Aldrin** le rejoint quelques minutes plus tard, tandis que **Michael Collins**, le troisième astronaute, reste en orbite dans le module de commande.
 - Sa phrase reste célèbre : « _Un petit pas pour l'homme, un bond de géant pour l'humanité._ »
 - L'exploit, suivi par environ **600 millions** de téléspectateurs, marque l'apogée de la **course à l'espace** entre États-Unis et URSS.
 

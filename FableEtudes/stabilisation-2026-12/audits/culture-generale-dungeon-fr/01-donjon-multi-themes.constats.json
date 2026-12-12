@@ -1,0 +1,68 @@
+{
+  "matiere": "culture-generale-dungeon-fr",
+  "chapitre": "01-donjon-multi-themes",
+  "questions_auditees": 17,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (cours méta : règles du donjon ; seul fait affirmé, Sydney n'est pas la capitale de l'Australie, est juste)",
+    "teste_donc_enseigne": "par conception, le cours n'enseigne aucun des 17 faits testés (donjon transversal, les explications servent de mini-leçons) ; non relevé en constat, comme en L082/L083 — à arbitrer au niveau de la doctrine donjon",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/01-donjon-boss.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "report": "L082",
+      "constat": "L'explication affirme que 300 000 km/h serait « des centaines de milliers de fois trop lent » ; le facteur réel entre 300 000 km/s et 300 000 km/h est 3 600.",
+      "preuve": "300 000 km/s = 300 000 × 3 600 km/h = 1 080 000 000 km/h ; 1 080 000 000 / 300 000 = 3 600 (python). Même nombre, seule l'unité change : le rapport est le nombre de secondes dans une heure.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "300 000 km/h serait des centaines de milliers de fois trop lent.",
+        "apres": "300 000 km/h serait 3 600 fois trop lent (une heure compte 3 600 secondes)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-donjon-elite.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "report": "L082",
+      "constat": "L'explication dit l'ONU créée le 24 octobre 1945 « après la ratification de sa Charte par les 51 États fondateurs ». La Charte est entrée en vigueur au dépôt des ratifications des cinq membres permanents et de la majorité des autres signataires (art. 110), pas des 51. Clé 1945 juste ; détail périphérique, d'où P1.",
+      "preuve": "Charte des Nations unies, art. 110 § 3 : entrée en vigueur après ratification par la Chine, la France, l'URSS, le Royaume-Uni, les États-Unis et la majorité des autres signataires — atteinte le 24 octobre 1945 ; la Pologne, 51e membre originel, n'a signé que le 15 octobre 1945 et ne ratifie qu'ensuite.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "après la ratification de sa Charte par les 51 États fondateurs",
+        "apres": "après la ratification de sa Charte par les cinq membres permanents et la majorité des autres États signataires"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-donjon-boss.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« De quel pays Mozart était-il originaire ? » : en 1756, Salzbourg était une principauté ecclésiastique du Saint-Empire, rattachée à l'Autriche seulement au XIXe siècle ; l'explication le reconnaît. « Autriche » reste la seule réponse défendable au sens courant, mais l'énoncé gagnerait à viser la géographie actuelle.",
+      "preuve": "Salzbourg rattaché à l'Autriche en 1805 puis définitivement en 1816.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Arts — De quel pays Wolfgang Amadeus Mozart, compositeur de « La Flûte enchantée », était-il originaire ?",
+        "apres": "Arts — Dans quel pays actuel se trouve Salzbourg, ville natale de Wolfgang Amadeus Mozart, compositeur de « La Flûte enchantée » ?"
+      }
+    },
+    {
+      "lieu": "exercices/02-donjon-elite.json#1",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est la seule option portant une parenthèse « (Grande Charte) » et la plus longue : indice de forme (même constat qu'en L083).",
+      "preuve": "« La Magna Carta (Grande Charte) » face à trois intitulés nus.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "La Magna Carta (Grande Charte)",
+        "apres": "La Magna Carta"
+      }
+    }
+  ],
+  "verdict": "17/17 clés justes ; un P0 d'explication (facteur 3 600 annoncé comme « des centaines de milliers ») et un P1 factuel périphérique sur l'entrée en vigueur de la Charte de l'ONU, tous deux reportés de L082/L083."
+}

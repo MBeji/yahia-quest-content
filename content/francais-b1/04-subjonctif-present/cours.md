@@ -72,6 +72,7 @@ C'est le piège majeur du B1. Une opinion **affirmée** = un fait pour celui qui
 | **j'espère que**                  | **indicatif**  | _J'espère qu'il **viendra**._           |
 | **il est certain / sûr que**      | **indicatif**  | _Il est certain qu'il **réussira**._    |
 | **il est possible que**           | **subjonctif** | _Il est possible qu'il **réussisse**._  |
+| **il est probable que**           | **indicatif**  | _Il est probable qu'il **est** malade._ |
 
 > ⚠️ Piège : _**espérer que**_ reste à l'**indicatif** même s'il exprime un souhait ! _J'espère que tu **vas** bien_ (et non ~~que tu ailles~~). De même, _je pense / je crois / il est sûr que_ + indicatif.
 

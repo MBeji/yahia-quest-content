@@ -1,0 +1,40 @@
+{
+  "matiere": "eveil-scientifique-2eme",
+  "chapitre": "03-corps-humain",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions (3 parties, membres sup./inf., articulation = rencontre de deux os, prévention des accidents) justes ; figures vraies (cercle autour de la tête, bras plié au coude).",
+    "teste_donc_enseigne": "ok, sauf « الكاحل », distracteur de exercices/03-revision.json#3, jamais nommé dans le cours (P2 ci-dessous).",
+    "clarte_pour_l_age": "ok — phrases courtes, figure par notion, tashkeel complet et juste.",
+    "fidelite_fiche": "ok — conforme au محور 3 de la fiche 2eme-base/eveil.md (الأجزاء الرئيسيّة، المفاصل، الحوادث والوقاية)."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le distracteur « الْكَاحِلُ » n'est nommé nulle part dans cours.md (seuls الركبة، المرفق، الكتف، الرقبة y sont cités) ; l'explication le place « فِي السَّاقِ » alors que la cheville relie la jambe au pied. La clé (المرفق) reste juste et univoque.",
+      "preuve": "grep « الكاحل » : présent seulement dans l'option b et l'explication de cette question.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْمِرْفَقُ (الْكُوعُ) مَفْصِلٌ فِي الذِّرَاعِ نَثْنِي بِهِ الذِّرَاعَ؛ أَمَّا الرُّكْبَةُ وَالْكَاحِلُ فَمَفْصِلَانِ فِي السَّاقِ.",
+        "apres": "الْمِرْفَقُ (الْكُوعُ) مَفْصِلٌ فِي الذِّرَاعِ نَثْنِي بِهِ الذِّرَاعَ؛ أَمَّا الرُّكْبَةُ وَالْكَاحِلُ فَمَفْصِلَانِ فِي الطَّرَفِ السُّفْلِيِّ."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est la seule option qui porte le marqueur « الْخَطَأُ الشَّائِعُ: » et la seule développée (idem exercices/04-defi.json#2 ; clé strictement la plus longue aussi en 02-boss#3, 04-defi#5, 05-entrainement#6). Un élève trouve la clé à la forme. Les distracteurs de ces items sont par ailleurs absurdes (« السُّقُوطُ لَا يُؤْلِمُ أَبَدًا », « الْمَفَاصِلُ فِي الشَّعْرِ »).",
+      "preuve": "Lecture des options : seule la clé contient « الخطأ الشائع » et une justification.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "الْخَطَأُ الشَّائِعُ: الْجَرْيُ قُرْبَ الدَّرَجِ يُسَبِّبُ السُّقُوطَ، فَيَجِبُ الْمَشْيُ بِهُدُوءٍ",
+        "apres": "الْجَرْيُ قُرْبَ الدَّرَجِ يُسَبِّبُ السُّقُوطَ، فَيَجِبُ الْمَشْيُ بِهُدُوءٍ"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 35/35 clés confirmées, cours exact et conforme à la fiche ; seulement deux remarques P2 (un distracteur non enseigné, un indice de forme récurrent sur les clés)."
+}
