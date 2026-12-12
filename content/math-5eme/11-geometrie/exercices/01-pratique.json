@@ -1,5 +1,5 @@
 {
-  "title": "⭐ تمرين: أوّلُ خطوات في الهندسة",
+  "title": "⭐ تمرين: أولى خطوات بالبركار",
   "difficulty": 1,
   "mode": "practice",
   "xpReward": 50,
@@ -7,75 +7,149 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "ما رمزُ التعامد بين مستقيمين؟",
+      "prompt": "ماذا نسمّي الحبل الذي يمرّ بمركز الدائرة؟",
       "options": [
-        { "id": "a", "text": "∥" },
-        { "id": "b", "text": "⊥" },
-        { "id": "c", "text": "=" },
-        { "id": "d", "text": "+" }
+        {
+          "id": "a",
+          "text": "الشعاع"
+        },
+        {
+          "id": "b",
+          "text": "القطر"
+        },
+        {
+          "id": "c",
+          "text": "القوس"
+        },
+        {
+          "id": "d",
+          "text": "الموسّط العموديّ"
+        }
       ],
       "correctOption": "b",
-      "explanation": "رمزُ التعامد هو ⊥، أمّا ∥ فهو رمزُ التوازي.",
+      "explanation": "الحبل الذي يمرّ بالمركز هو القطر، وهو أطول حبل في الدائرة. الشعاع يصل المركز بنقطة واحدة من الدائرة.",
       "difficulty": 1
     },
     {
-      "prompt": "ماذا يمثّل هذا الشكل؟ <svg viewBox=\"0 0 100 100\"><line x1=\"8\" y1=\"38\" x2=\"92\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"8\" y1=\"66\" x2=\"92\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2.5\"/><polyline points=\"46,32 53,38 46,44\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><polyline points=\"46,60 53,66 46,72\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.6\"/></svg>",
+      "prompt": "نريد رسم دائرة قطرها 10 cm. كم نفتح البركار؟",
       "options": [
-        { "id": "a", "text": "مثلّث" },
-        { "id": "b", "text": "زاوية قائمة" },
-        { "id": "c", "text": "مستقيمان متعامدان" },
-        { "id": "d", "text": "مستقيمان متوازيان" }
+        {
+          "id": "a",
+          "text": "2,5 cm"
+        },
+        {
+          "id": "b",
+          "text": "5 cm"
+        },
+        {
+          "id": "c",
+          "text": "10 cm",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "20 cm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "فتحة البركار هي الشعاع، والشعاع = القطر ÷ 2 = 10 ÷ 2 = 5 cm. من يفتح البركار 10 cm يرسم دائرة قطرها 20 cm.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "كم نقطة تبعد 3 cm بالضبط عن النقطة م؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "نقطتان فقط"
+        },
+        {
+          "id": "b",
+          "text": "أربع نقاط فقط"
+        },
+        {
+          "id": "c",
+          "text": "ثماني نقاط فقط"
+        },
+        {
+          "id": "d",
+          "text": "عدد لا يحصى"
+        }
       ],
       "correctOption": "d",
-      "explanation": "المستقيمان لا يتقاطعان والسهمان المتماثلان يدلّان على التوازي، فهما متوازيان.",
+      "explanation": "كلّ نقاط الدائرة التي مركزها م وشعاعها 3 cm تبعد 3 cm عن م، وهي عدد لا يحصى من النقاط.",
       "difficulty": 1
     },
     {
-      "prompt": "ما نوعُ هذه الزاوية؟ <svg viewBox=\"0 0 100 100\"><line x1=\"50\" y1=\"82\" x2=\"95\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"82\" x2=\"89\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"82\" r=\"2.5\" fill=\"currentColor\"/></svg>",
+      "prompt": "في الشكل رسمنا قوسين من أ وقوسين من ب بفتحة البركار نفسها، فتقاطعت في ن وق. ماذا يمثّل المستقيم (ن ق) بالنسبة إلى [أ ب]؟ <svg viewBox=\"0 0 260 220\"><path d=\"M143.5 64.6 A95 95 0 0 0 112.4 30.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><path d=\"M112.4 189.3 A95 95 0 0 0 143.5 155.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><path d=\"M147.6 30.7 A95 95 0 0 0 116.5 64.6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><path d=\"M116.5 155.4 A95 95 0 0 0 147.6 189.3\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><path d=\"M60 110 L200 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M130 14 L130 206\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"60\" cy=\"110\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"200\" cy=\"110\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"45.8\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"130\" cy=\"174.2\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"48\" y=\"115\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"212\" y=\"115\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"142\" y=\"41.8\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ن</text><text x=\"142\" y=\"188.2\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ق</text></svg>",
       "options": [
-        { "id": "a", "text": "حادّة" },
-        { "id": "b", "text": "قائمة" },
-        { "id": "c", "text": "منفرجة" },
-        { "id": "d", "text": "مستقيمة" }
+        {
+          "id": "a",
+          "text": "الموسّط العموديّ لهذه القطعة"
+        },
+        {
+          "id": "b",
+          "text": "قطر الدائرة التي مركزها أ"
+        },
+        {
+          "id": "c",
+          "text": "مستقيم يمرّ بمنتصفها دون أن يعامدها"
+        },
+        {
+          "id": "d",
+          "text": "مستقيم عموديّ عليها لا يمرّ بمنتصفها"
+        }
       ],
       "correctOption": "a",
-      "explanation": "الفتحةُ صغيرةٌ وأقلّ من 90°، فالزاوية حادّة.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "كم ضلعًا للرباعيّ؟",
-      "options": [
-        { "id": "a", "text": "3" },
-        { "id": "b", "text": "4" },
-        { "id": "c", "text": "5" },
-        { "id": "d", "text": "6" }
-      ],
-      "correctOption": "b",
-      "explanation": "الرباعيُّ مضلّعٌ له 4 أضلاع و4 رؤوس (مثل المربّع والمستطيل والمعيّن ومتوازي الأضلاع).",
-      "difficulty": 1
-    },
-    {
-      "prompt": "مثلّثٌ أطوالُ أضلاعه 4 cm و4 cm و6 cm. ما نوعُه حسب الأضلاع؟",
-      "options": [
-        { "id": "a", "text": "متساوي الأضلاع" },
-        { "id": "b", "text": "مختلف الأضلاع" },
-        { "id": "c", "text": "متساوي الساقين" },
-        { "id": "d", "text": "قائم الزاوية" }
-      ],
-      "correctOption": "c",
-      "explanation": "له ضلعان متساويان فقط (4 = 4) والثالث مختلف، فهو متساوي الساقين.",
+      "explanation": "ن وق تبعد كلّ منهما البعد نفسه عن أ وعن ب، فهما على الموسّط العموديّ لـ[أ ب]، والمستقيم (ن ق) هو هذا الموسّط: يمرّ بمنتصف [أ ب] ويعامدها معًا، لا بشرط واحد منهما. ولا يمرّ بـ أ، فليس قطرًا للدائرة التي مركزها أ.",
       "difficulty": 2
     },
     {
-      "prompt": "دائرةٌ قطرُها 12 cm. ما طولُ شعاعها؟",
+      "prompt": "طول [أ ب] هو 7 cm. أيّ فتحة للبركار تسمح بأن يتقاطع القوسان في نقطتين لرسم الموسّط العموديّ لـ[أ ب]؟",
       "options": [
-        { "id": "a", "text": "24 cm" },
-        { "id": "b", "text": "12 cm" },
-        { "id": "c", "text": "6 cm" },
-        { "id": "d", "text": "10 cm" }
+        {
+          "id": "a",
+          "text": "2 cm"
+        },
+        {
+          "id": "b",
+          "text": "3 cm"
+        },
+        {
+          "id": "c",
+          "text": "3,5 cm"
+        },
+        {
+          "id": "d",
+          "text": "4 cm"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "الشعاعُ نصفُ القطر: r = d ÷ 2 = 12 ÷ 2 = 6 cm.",
+      "correctOption": "d",
+      "explanation": "يجب أن تكون الفتحة أكبر من نصف أ ب، أي أكبر من 7 ÷ 2 = 3,5 cm: الفتحة 4 cm مناسبة. بالفتحة 3,5 cm يلتقي القوسان في المنتصف وحده، وبالفتحتين 2 cm و3 cm لا يلتقيان.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "نريد رسم مستقيم يوازي (س) على بعد 3 cm منه. رسمنا مستقيمًا (ع) عموديًّا على (س) يقطعه في هـ. ما الخطوة التالية؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "نعيّن على (ع) نقطة ك تبعد 3 cm عن هـ، ثمّ نرسم في ك العموديّ على (ع)"
+        },
+        {
+          "id": "b",
+          "text": "نعيّن على (س) نقطة ك تبعد 3 cm عن هـ، ثمّ نرسم في ك العموديّ على (س)",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "c",
+          "text": "نعيّن على (ع) نقطة ك تبعد 6 cm عن هـ، ثمّ نرسم في ك العموديّ على (ع)"
+        },
+        {
+          "id": "d",
+          "text": "نرسم الدائرة التي مركزها هـ وشعاعها 3 cm، ثمّ نرسم أحد أقطارها"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "البعد بين المستقيمين يُقاس على العموديّ (ع)، فنعيّن عليه ك على بعد 3 cm من هـ، والعموديّ على (ع) في ك يوازي (س) لأنّهما عموديّان على (ع) نفسه. أمّا العموديّ على (س) فيقطع (س) ولا يوازيه.",
       "difficulty": 2
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "title": "⚔️ زعيم الفصل ⭐⭐⭐: سيّد جدول التحويل",
+  "title": "⚔️ زعيم الفصل ⭐⭐⭐: سيّد الحمولة",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -7,75 +7,162 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "كم مترًا يساوي 2,5 km؟",
+      "prompt": "كم قنطارًا في 47 ط؟",
       "options": [
-        { "id": "a", "text": "25 m" },
-        { "id": "b", "text": "250 m" },
-        { "id": "c", "text": "2 500 m" },
-        { "id": "d", "text": "25 000 m" }
-      ],
-      "correctOption": "c",
-      "explanation": "بين km و m ثلاث خانات فالعامل 1000: 2,5 × 1 000 = 2 500. إذن 2,5 km = 2 500 m. الخطأ الشائع 250 m من استعمال خانتين (×100) بدل ثلاث خانات (×1000).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "كم لترًا يساوي 250 cL؟",
-      "options": [
-        { "id": "a", "text": "0,25 L" },
-        { "id": "b", "text": "2,5 L" },
-        { "id": "c", "text": "25 L" },
-        { "id": "d", "text": "2 500 L" }
-      ],
-      "correctOption": "b",
-      "explanation": "من cL إلى L نصعد خانتين فنقسم على 100: 250 ÷ 100 = 2,5. إذن 250 cL = 2,5 L. الخطأ الشائع 0,25 L من القسمة على 1000 بدل 100.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "كم كيلوغرامًا يساوي 350 g؟",
-      "options": [
-        { "id": "a", "text": "3,5 kg" },
-        { "id": "b", "text": "35 kg" },
-        { "id": "c", "text": "0,035 kg" },
-        { "id": "d", "text": "0,35 kg" }
-      ],
-      "correctOption": "d",
-      "explanation": "من g إلى kg نصعد ثلاث خانات فنقسم على 1000: 350 ÷ 1 000 = 0,35. إذن 350 g = 0,35 kg. الخطأ الشائع 3,5 kg من تحريك الفاصلة خانتين (القسمة على 100) بدل ثلاث.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "كم صنتيلترًا يساوي 1,5 L؟",
-      "options": [
-        { "id": "a", "text": "150 cL" },
-        { "id": "b", "text": "15 cL" },
-        { "id": "c", "text": "1 500 cL" },
-        { "id": "d", "text": "1,5 cL" }
+        {
+          "id": "a",
+          "text": "470 ق"
+        },
+        {
+          "id": "b",
+          "text": "4 070 ق"
+        },
+        {
+          "id": "c",
+          "text": "4 700 ق",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "47 000 ق",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
       ],
       "correctOption": "a",
-      "explanation": "من L إلى cL ننزل خانتين فنضرب في 100: 1,5 × 100 = 150. إذن 1,5 L = 150 cL. الخطأ الشائع 15 cL من الضرب في 10 (خانة واحدة) بدل 100.",
-      "difficulty": 3
+      "explanation": "في كلّ طنٍّ 10 قناطير، فـ 47 ط = 47 × 10 = 470 ق. أمّا 47 000 فهو عدد الكيلوغرامات في 47 ط لا عدد القناطير، و 4 700 ق من الضرب في 100 بدل 10.",
+      "difficulty": 2
     },
     {
-      "prompt": "ساعتان ونصف، كم دقيقةً تساوي؟",
+      "prompt": "كيف نكتب 925 ق بعدّة وحدات؟",
       "options": [
-        { "id": "a", "text": "120 دقيقة" },
-        { "id": "b", "text": "200 دقيقة" },
-        { "id": "c", "text": "150 دقيقة" },
-        { "id": "d", "text": "250 دقيقة" }
+        {
+          "id": "a",
+          "text": "9 ط و 25 ق",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "9 ق و 25 كغ",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "c",
+          "text": "92 ط و 5 ق"
+        },
+        {
+          "id": "d",
+          "text": "9 ط و 2 ق و 5 كغ",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        }
       ],
       "correctOption": "c",
-      "explanation": "الساعة 60 دقيقة فساعتان 2 × 60 = 120، والنصف 30 دقيقة: 120 + 30 = 150. إذن ساعتان ونصف = 150 دقيقة. الخطأ الشائع 250 من تطبيق ×100 على الزمن، والزمن ليس عشريًّا.",
+      "explanation": "كلّ 10 ق طنٌّ واحد، و 925 ق فيها 92 عشرة من القناطير ويبقى 5 ق: 925 ق = 92 ط و 5 ق. من كتب 9 ط و 25 ق جعل الطّنّ 100 قنطار، ومن كتب 9 ق و 25 كغ قرأ 925 كأنّه كيلوغرامات، ومن كتب 9 ط و 2 ق و 5 كغ وزّع الأرقام الثلاثة على ثلاث وحدات.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "كتلة شاحنةٍ فارغةً 3 ط و 6 ق، وكتلتها محمّلةً بالحجارة 11 ط و 1 ق. ما كتلة الحجارة؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 ط و 5 ق"
+        },
+        {
+          "id": "b",
+          "text": "8 ط و 5 ق",
+          "misconceptionTag": "math.num.soustraction-colonne-petit-du-grand"
+        },
+        {
+          "id": "c",
+          "text": "8 ط و 40 كغ",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        },
+        {
+          "id": "d",
+          "text": "14 ط و 7 ق",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "نوحّد بالقنطار: 11 ط و 1 ق = 111 ق، و 3 ط و 6 ق = 36 ق، فالحمولة 111 − 36 = 75 ق = 7 ط و 5 ق. من وجد 8 ط و 5 ق طرح 1 من 6 لأنّه الأصغر، ومن وجد 8 ط و 40 كغ كتب 3 ط و 6 ق = 3 060 كغ، ومن وجد 14 ط و 7 ق جمع بدل أن يطرح.",
       "difficulty": 3
     },
     {
-      "prompt": "أيّ المقدارين أكبر: 1,2 m أم 95 cm؟",
+      "prompt": "بين أيّ قنطارين متتاليين تقع الكتلة 3 ط و 85 كغ؟",
       "options": [
-        { "id": "a", "text": "95 cm" },
-        { "id": "b", "text": "1,2 m" },
-        { "id": "c", "text": "متساويان" },
-        { "id": "d", "text": "لا يمكن المقارنة" }
+        {
+          "id": "a",
+          "text": "بين 3 ق و 4 ق",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "b",
+          "text": "بين 30 ق و 31 ق"
+        },
+        {
+          "id": "c",
+          "text": "بين 38 ق و 39 ق",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        },
+        {
+          "id": "d",
+          "text": "بين 308 ق و 309 ق",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        }
       ],
       "correctOption": "b",
-      "explanation": "نوحّد الوحدة: 1,2 m = 1,2 × 100 = 120 cm. ونقارن: 120 > 95. إذن 1,2 m أكبر من 95 cm. الخطأ الشائع مقارنة 1,2 بـ 95 مباشرةً دون توحيد الوحدة.",
+      "explanation": "نحوّل أوّلًا: 3 ط و 85 كغ = 3 000 + 85 = 3 085 كغ، وخانة القنطار صفر. و 30 ق = 3 000 كغ و 31 ق = 3 100 كغ، فـ 3 000 < 3 085 < 3 100: الكتلة بين 30 ق و 31 ق. من أجاب بين 3 ق و 4 ق ألصق 3 و 85 فقرأ 385 كغ، ومن أجاب بين 38 ق و 39 ق وضع 85 في خانتي ق وعشرات الكيلوغرامات فقرأ 3 850 كغ، ومن أجاب بين 308 ق و 309 ق قسم على 10 بدل 100.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "الحمولة القصوى لشاحنةٍ 8 ط و 5 ق. أيّ هذه الحمولات تتجاوزها؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 ط و 50 كغ",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "84 ق و 90 كغ"
+        },
+        {
+          "id": "c",
+          "text": "8 500 كغ"
+        },
+        {
+          "id": "d",
+          "text": "85 ق و 10 كغ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "نكتب كلّ شيء بالكيلوغرام: الحمولة القصوى 8 500 كغ، و 85 ق و 10 كغ = 8 510 كغ، فهي وحدها أكثر منها، أمّا 84 ق و 90 كغ = 8 490 كغ فأقلّ منها. أمّا 8 500 كغ فتساويها بالضبط فلا تتجاوزها، و 8 ط و 50 كغ = 8 050 كغ أقلّ منها رغم أنّ 50 أكبر من 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "حوضٌ فيه 2 هل و 40 ل من الماء. كتلة اللتر من الماء 1 كغ. ما كتلة الماء في الحوض؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ق و 4 كغ",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        },
+        {
+          "id": "b",
+          "text": "2 ق و 40 كغ"
+        },
+        {
+          "id": "c",
+          "text": "2 ط و 4 ق",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "2 ط و 40 كغ",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "2 هل = 200 ل، فالحوض فيه 200 + 40 = 240 ل، وكتلتها 240 كغ = 2 ق و 40 كغ. من كتب 2 ط و 40 كغ جعل الهكتولتر طنًّا، ومن كتب 2 ط و 4 ق ضرب في 10 مرّةً زائدة.",
       "difficulty": 3
     }
   ]
