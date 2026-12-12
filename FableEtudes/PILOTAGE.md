@@ -46,7 +46,7 @@ Une **réservation** se lit sur les branches (`wip/<couple>`, PR ouvertes), jama
 
 ## 2. Tableau de suivi — niveau × matière × anciens examens
 
-État **mesuré le 2026-12-12** sur `main` (après privé#1066) par `npm run programme:etat -- --json`,
+État **mesuré le 2026-12-12** sur `main` (après privé#1068) par `npm run programme:etat -- --json`,
 les registres `sources-externes/web-*/gisement.json`, les transcriptions de
 `programmes-officiels/examens-nationaux/` et `mock-exams.json`. Pour le re-mesurer : même commande,
 depuis le moteur.
@@ -128,7 +128,7 @@ Lecture des colonnes :
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-7eme`) | ⚠️ partielle 3 % | 17 | — pas d'examen national | compléter la fiche |
 | anglais (`english-7eme`) | ⚠️ partielle 95 % | 5 | — pas d'examen national | compléter la fiche |
-| francais (`french-7eme`) | ✅ validée R-7 | 12/12 | — pas d'examen national | étiquettes d'erreur à créer (ma/m'a, la/l'a, ce/se, ces/ses — ch.04, 06) |
+| francais (`french-7eme`) | ✅ validée R-7 | 12/12 | — pas d'examen national | — |
 
 ### 8ᵉ année de base
 
@@ -242,7 +242,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 
 **B. Chapitres à écrire**
 
-- 5ᵉ : mathématiques 3 chapitres (16, 18, 20) et mise à niveau de 02-05 et 12 ; éducation islamique 8 chapitres (13-20).
+- 5ᵉ : éducation islamique 8 chapitres (13-20) ; mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
 - 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
 - Bac : anglais 12 chapitres (31-42 ; 22 pour la section Lettres) ; philosophie des sections scientifiques 2 chapitres sur 5.
 - Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
@@ -267,7 +267,7 @@ philosophie du Bac (4 ou 5 sections chacun).
 - `arabic` (9ᵉ) ch.11 : clé la plus longue dans 27 questions sur 44 ; 12 pièges sans distracteur.
 - `math` (9ᵉ) : mission `01/08-devoir`, trois questions hors chapitre.
 - `english` (9ᵉ) : noms des chapitres 06 et 07 du manifeste.
-- Étiquettes d'erreur à créer : `french-7eme` (ch.04, 06), `french-2eme-sec` (ch.08, 09, 14, 17),
+- Étiquettes d'erreur à créer : `french-2eme-sec` (ch.08, 09, 14, 17),
   `chimie-bac-info` (électrochimie, alcools).
 - `french-2eme-sec` : défi et blocs `:::` absents des ch.01-07.
 - Rapports d'audit non versionnés de 17 matières (`stabilisation-2026-12/corpus-justesse.md`, classe C).
