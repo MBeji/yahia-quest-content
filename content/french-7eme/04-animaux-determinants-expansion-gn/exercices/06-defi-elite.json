@@ -1,90 +1,164 @@
 {
-  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'arène des maîtres du GN",
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le Maître de la réserve",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
   "rewardCoins": 60,
   "displayOrder": 6,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "132, 138-139",
+    "items": [
+      "Encadrés de règle p. 132",
+      "Je m'exerce ex. 1 et 2 p. 132",
+      "Encadré de règle p. 138",
+      "Je m'exerce ex. 2 p. 138",
+      "Je m'exerce ex. 3 et 6 p. 139"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Une seule de ces affirmations sur les déterminants est exacte. Laquelle ?",
+      "prompt": "« une petite chèvre noire aux cornes pointues qui grimpe sur les rochers » : combien d'expansions précisent le nom « chèvre » ?",
       "options": [
-        { "id": "a", "text": "« des » est toujours un article indéfini." },
-        { "id": "b", "text": "« au » et « du » sont des articles définis contractés." },
+        {
+          "id": "a",
+          "text": "2 expansions"
+        },
+        {
+          "id": "b",
+          "text": "3 expansions"
+        },
         {
           "id": "c",
-          "text": "Devant un verbe, « leur » prend un -s quand il désigne plusieurs personnes."
+          "text": "4 expansions"
         },
         {
           "id": "d",
-          "text": "« cette » s'emploie devant un nom masculin qui commence par une voyelle."
+          "text": "5 expansions"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Chèvre » est précisé par « petite » (épithète placée avant), « noire » (épithète placée après), « aux cornes pointues » (complément du nom) et « qui grimpe sur les rochers » (relative) : 4 expansions. Celui qui en compte 3 oublie l'épithète placée avant le nom ; celui qui en compte 5 ajoute « pointues », qui précise « cornes » et non « chèvre ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Ta grand-mère te demande quel chiot tu veux adopter. Quelle description précise le nom « chiot » avec les trois sortes d'expansions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le chiot de Loulou qui dort dans le panier"
+        },
+        {
+          "id": "b",
+          "text": "un petit chiot tout blanc, joyeux et joueur"
+        },
+        {
+          "id": "c",
+          "text": "un chiot joyeux qui court dans toute la ferme"
+        },
+        {
+          "id": "d",
+          "text": "le petit chiot au nez rose qui mordille"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "« Petit » est un adjectif épithète, « au nez rose » un complément du nom, « qui mordille » une proposition relative : les trois sortes sont là. Le chiot de Loulou n'a pas d'adjectif épithète, le chiot tout blanc n'a que des adjectifs, et le chiot joyeux n'a pas de complément du nom.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les phrases où le groupe qui commence par « de » ou « du » est un complément du nom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La laine du mouton est chaude."
+        },
+        {
+          "id": "b",
+          "text": "Le berger revient du pâturage."
+        },
+        {
+          "id": "c",
+          "text": "Les sabots de la jument claquent."
+        },
+        {
+          "id": "d",
+          "text": "Le renard s'approche du poulailler."
+        },
+        {
+          "id": "e",
+          "text": "Au matin, j'entends le chant du coq."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "« Du mouton » précise « laine », « de la jument » précise « sabots », « du coq » précise « chant » : ce sont des compléments du nom. « Du pâturage » dit d'où le berger revient et « du poulailler » dit de quoi le renard s'approche : ces groupes complètent les verbes « revient » et « s'approche », pas un nom.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Complète : « … dit que les dromadaires … une réserve de graisse dans leur bosse ; cette réserve … précieuse … les aide à supporter la faim. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "On – ont – et – est",
+          "misconceptionTag": "fr.homophone.et-est-confondus"
+        },
+        {
+          "id": "b",
+          "text": "On – ont – est – et"
+        },
+        {
+          "id": "c",
+          "text": "Ont – on – est – et"
+        },
+        {
+          "id": "d",
+          "text": "On – on – est – et"
         }
       ],
       "correctOption": "b",
-      "explanation": "« au » = à + le et « du » = de + le : ce sont bien les articles définis contractés ✓. « des » peut aussi être le contracté de + les (le cri des mouettes) ; devant un verbe, « leur » est un pronom invariable qui ne prend jamais de -s ; devant un masculin à voyelle, c'est « cet » qu'on emploie (cet oiseau), pas « cette ».",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Remets la phrase à la forme affirmative : « Nous n'avons pas vu de gazelles dans la réserve. »",
-      "options": [
-        { "id": "a", "text": "Nous avons vu des gazelles dans la réserve." },
-        { "id": "b", "text": "Nous avons vu de gazelles dans la réserve." },
-        { "id": "c", "text": "Nous avons vu les gazelles dans la réserve." },
-        { "id": "d", "text": "Nous avons vu aux gazelles dans la réserve." }
-      ],
-      "correctOption": "a",
-      "explanation": "À la forme négative, « des » devient « de » ; en repassant à l'affirmative, « de » redevient donc « des » → nous avons vu des gazelles ✓. Le piège courant : garder « de » hors de la négation, ce qui est incorrect. « les » désignerait des gazelles précises déjà connues, et « aux » n'a rien à faire après « voir ».",
+      "explanation": "« Il dit que… » est correct : pronom sujet « On ». « Les dromadaires avaient une réserve » : verbe avoir, « ont ». « Cette réserve était précieuse » : verbe être, « est ». Puis on relie deux parties de la phrase : « et ».",
       "difficulty": 3
     },
     {
-      "prompt": "Quel GN contient exactement DEUX expansions ?",
-      "options": [
-        { "id": "a", "text": "un fennec agile" },
-        { "id": "b", "text": "le fennec qui creuse son terrier au crépuscule" },
-        { "id": "c", "text": "le fennec du désert" },
-        { "id": "d", "text": "le petit fennec du Sahara" }
-      ],
-      "correctOption": "d",
-      "explanation": "« le petit fennec du Sahara » cumule un adjectif épithète (petit) et un complément du nom (du Sahara) : deux expansions ✓. Le piège courant : compter « son terrier » et « au crépuscule » comme des expansions du nom « fennec » — ils sont à l'intérieur de la relative « qui creuse… », qui ne forme qu'une seule expansion. « un fennec agile » et « le fennec du désert » n'en ont qu'une.",
+      "type": "short_answer",
+      "prompt": "Dans « un produit du lait », quel adjectif peut prendre la place de « du lait » sans changer le sens ? Écris-le.",
+      "answerKey": {
+        "text": "laitier"
+      },
+      "explanation": "On dit l'idée en un mot : le lait. Puis on cherche l'adjectif de la même famille, celui qu'on lit sur les rayons du magasin où l'on trouve le yaourt, le fromage et le beurre. Il se place après le nom.",
       "difficulty": 3
     },
     {
-      "prompt": "Chasse à l'erreur : quelle phrase contient une faute d'orthographe grammaticale ?",
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes pour remplacer une expansion par un adjectif de même sens.",
       "options": [
-        { "id": "a", "text": "Les abeilles défendent leur reine." },
-        { "id": "b", "text": "Chaque lionne surveille ses petits." },
-        { "id": "c", "text": "Les chameliers leurs donnent de l'eau fraîche." },
-        { "id": "d", "text": "La jument protège son épaule blessée." }
-      ],
-      "correctOption": "c",
-      "explanation": "Ici la bonne réponse est la phrase fautive : devant le verbe « donnent », « leur » est un pronom personnel invariable → les chameliers leur donnent ✓, jamais « leurs ». Les autres phrases sont correctes : une seule reine partagée (leur reine), chaque → ses, et « son épaule » car le nom féminin commence par une voyelle.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Dans quelle phrase la proposition relative est-elle construite correctement ?",
-      "options": [
-        { "id": "a", "text": "Le documentaire que nous avons regardé montre des loups gris." },
-        { "id": "b", "text": "Le documentaire qui nous avons regardé montre des loups gris." },
-        { "id": "c", "text": "Les loups que hurlent la nuit effraient les bergers." },
-        { "id": "d", "text": "La forêt que vivent les loups est très dense." }
-      ],
-      "correctOption": "a",
-      "explanation": "« que » remplace le COD : nous avons regardé le documentaire → le documentaire que nous avons regardé ✓. Le piège courant : intervertir qui et que — « qui » exige que la relative n'ait pas d'autre sujet (les loups qui hurlent), et un lieu s'introduit par « où » (la forêt où vivent les loups).",
-      "difficulty": 3
-    },
-    {
-      "prompt": "« Ces jeunes flamants restent près de leur mère parce que les eaux du lac sont froides. » Quelle affirmation est exacte ?",
-      "options": [
-        { "id": "a", "text": "« Ces » est un article défini." },
-        { "id": "b", "text": "« leur » devrait s'écrire « leurs »." },
-        { "id": "c", "text": "« du lac » est un complément du nom." },
+        {
+          "id": "a",
+          "text": "Chercher l'adjectif qui exprime la même idée."
+        },
+        {
+          "id": "b",
+          "text": "Repérer l'expansion et le nom qu'elle précise."
+        },
+        {
+          "id": "c",
+          "text": "Relire la phrase pour vérifier que le sens est le même."
+        },
         {
           "id": "d",
-          "text": "« parce que les eaux du lac sont froides » est un complément circonstanciel de temps."
+          "text": "Dire en un mot l'idée de l'expansion."
+        },
+        {
+          "id": "e",
+          "text": "Mettre l'adjectif à la place de l'expansion."
         }
       ],
-      "correctOption": "c",
-      "explanation": "« du lac » = de + le + nom placé après « les eaux » : complément du nom ✓. « Ces » est un déterminant démonstratif, pas un article ; « leur » reste au singulier car les flamants partagent une seule mère ; et « parce que… » répond à « pourquoi ? » : c'est un CC de cause, pas de temps.",
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "On ne peut rien remplacer avant d'avoir trouvé l'expansion et son nom. On dit ensuite son idée en un mot (la nuit, la mer), ce qui permet de chercher l'adjectif de même sens. On le met alors à la place de l'expansion, et on relit en dernier, car on ne peut vérifier le sens que sur la phrase terminée.",
       "difficulty": 3
     }
   ]

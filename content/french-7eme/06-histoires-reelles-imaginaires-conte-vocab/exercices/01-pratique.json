@@ -1,81 +1,176 @@
 {
-  "title": "⭐ Exercice : le conte, les pronoms et les mots",
+  "title": "⭐ Exercice : Les premiers outils du conteur",
   "difficulty": 1,
   "mode": "practice",
   "xpReward": 50,
   "rewardCoins": 10,
   "displayOrder": 1,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "200, 208-209, 215, 220",
+    "items": [
+      "Je m'exerce ex. 1 p. 200",
+      "Tableau des pronoms p. 220",
+      "Encadré « y et en » p. 220",
+      "J'enrichis mon vocabulaire ex. 2 p. 215",
+      "J'observe et je comprends 1 p. 208",
+      "Encadré de règle p. 209"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Lequel de ces personnages appartient typiquement au conte merveilleux ?",
+      "prompt": "« Le marchand ouvre sa boutique dans la médina. Il range les épices sur les étagères. » Quel procédé de reprise est « Il » ?",
       "options": [
-        { "id": "a", "text": "une fée" },
-        { "id": "b", "text": "un journaliste" },
-        { "id": "c", "text": "un médecin" },
-        { "id": "d", "text": "un boulanger" }
+        {
+          "id": "a",
+          "text": "une reprise par un pronom"
+        },
+        {
+          "id": "b",
+          "text": "une reprise par un déterminant"
+        },
+        {
+          "id": "c",
+          "text": "une reprise nominale"
+        },
+        {
+          "id": "d",
+          "text": "une reprise par un mot de sens plus général"
+        }
       ],
       "correctOption": "a",
-      "explanation": "La fée est un personnage type du conte merveilleux, comme le roi, la princesse ou l'ogre. Les autres appartiennent à la vie réelle.",
+      "explanation": "« Il » remplace le nom « le marchand » et sert de sujet à « range » : c'est une reprise par un pronom. Un déterminant se place devant un nom (« sa boutique ») ; une reprise nominale ou un mot plus général serait un nom (« Ali », « l'homme »).",
       "difficulty": 1
     },
     {
-      "prompt": "Le compte rendu d'un voyage scolaire réellement effectué est un récit :",
+      "prompt": "« Les enfants regardent leur maîtresse. » Quel pronom remplace « leur maîtresse » dans « Les enfants … regardent » ?",
       "options": [
-        { "id": "a", "text": "imaginaire" },
-        { "id": "b", "text": "réel" },
-        { "id": "c", "text": "merveilleux" },
-        { "id": "d", "text": "fantastique" }
-      ],
-      "correctOption": "b",
-      "explanation": "Le voyage a vraiment eu lieu : les faits sont vécus et vérifiables. C'est donc un récit réel.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Par quel pronom peut-on remplacer le sujet « la princesse » : « La princesse ouvre la porte. » ?",
-      "options": [
-        { "id": "a", "text": "il" },
-        { "id": "b", "text": "le" },
-        { "id": "c", "text": "elle" },
-        { "id": "d", "text": "lui" }
+        {
+          "id": "a",
+          "text": "lui",
+          "misconceptionTag": "fr.pronom.cod-coi-confondus"
+        },
+        {
+          "id": "b",
+          "text": "le",
+          "misconceptionTag": "fr.reprise.substitut-ne-correspond-pas"
+        },
+        {
+          "id": "c",
+          "text": "la"
+        },
+        {
+          "id": "d",
+          "text": "leur",
+          "misconceptionTag": "fr.pronom.cod-coi-confondus"
+        }
       ],
       "correctOption": "c",
-      "explanation": "« La princesse » est le sujet, féminin singulier : on le remplace par le pronom sujet « elle ». On obtient « Elle ouvre la porte. »",
+      "explanation": "On regarde quelqu'un, sans préposition : « leur maîtresse » est un COD féminin singulier, donc « la » (les enfants la regardent). « Lui » et « leur » sont des pronoms COI, pour un verbe construit avec « à » ; « le » reprendrait un nom masculin.",
       "difficulty": 1
     },
     {
-      "prompt": "Remplace le groupe souligné : « L'ogre mange LA POMME. » → « L'ogre ___ mange. »",
+      "prompt": "« Mon grand-père se souvient de son premier jardin. » Quel pronom peut remplacer « de son premier jardin » ?",
       "options": [
-        { "id": "a", "text": "lui" },
-        { "id": "b", "text": "le" },
-        { "id": "c", "text": "leur" },
-        { "id": "d", "text": "la" }
+        {
+          "id": "a",
+          "text": "y",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        },
+        {
+          "id": "b",
+          "text": "en"
+        },
+        {
+          "id": "c",
+          "text": "le",
+          "misconceptionTag": "fr.pronom.en-y-le-confondus"
+        },
+        {
+          "id": "d",
+          "text": "lui"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "« La pomme » est COD (mange quoi ?), féminin singulier : on le remplace par « la ». « L'ogre la mange. » (« lui » et « leur » seraient des COI.)",
+      "correctOption": "b",
+      "explanation": "On se souvient de quelque chose : le complément est introduit par « de » et le jardin est une chose, donc « en » (mon grand-père s'en souvient). « Y » remplace un complément introduit par « à », « le » un COD sans préposition, et « lui » s'emploie pour une personne.",
       "difficulty": 1
     },
     {
-      "prompt": "Quelle graphie convient : « Le prince ___ délivrée. » (il s'agit de la princesse) ?",
+      "type": "multi",
+      "prompt": "« Le chasseur paraît inquiet. Il charge son fusil, quitte la case et marche vers la forêt. La nuit devient noire. » Coche les verbes d'action.",
       "options": [
-        { "id": "a", "text": "l'a" },
-        { "id": "b", "text": "la" },
-        { "id": "c", "text": "l'as" },
-        { "id": "d", "text": "là" }
+        {
+          "id": "a",
+          "text": "paraît"
+        },
+        {
+          "id": "b",
+          "text": "charge"
+        },
+        {
+          "id": "c",
+          "text": "quitte"
+        },
+        {
+          "id": "d",
+          "text": "marche"
+        },
+        {
+          "id": "e",
+          "text": "devient"
+        }
       ],
-      "correctOption": "a",
-      "explanation": "On peut dire « le prince l'avait délivrée » : c'est le pronom « l' » + l'auxiliaire avoir « a » + le participe passé « délivrée ». On écrit « l'a ».",
+      "answerKey": {
+        "correct": ["b", "c", "d"]
+      },
+      "explanation": "« Charge », « quitte » et « marche » disent ce que fait le chasseur : ce sont des verbes d'action, ils font avancer l'histoire. « Paraît » (inquiet) et « devient » (noire) disent comment sont le chasseur et la nuit : ce sont des verbes d'état.",
       "difficulty": 2
     },
     {
-      "prompt": "Quel mot est le CONTRAIRE de « rapide » ?",
+      "prompt": "Dans son journal, Ahmed écrit : « Hier, nous … (visiter) le musée du Bardo avec la classe. » Que faut-il écrire ?",
       "options": [
-        { "id": "a", "text": "vif" },
-        { "id": "b", "text": "pressé" },
-        { "id": "c", "text": "lent" },
-        { "id": "d", "text": "prompt" }
+        {
+          "id": "a",
+          "text": "visitons",
+          "misconceptionTag": "fr.temps.indicateur-de-temps-ignore"
+        },
+        {
+          "id": "b",
+          "text": "sommes visités",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "avons visiter",
+          "misconceptionTag": "fr.conj.infinitif-a-la-place-du-participe"
+        },
+        {
+          "id": "d",
+          "text": "avons visité"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "Un contraire a le sens opposé : « lent » s'oppose à « rapide ». « vif », « pressé » et « prompt » en sont au contraire des synonymes.",
+      "correctOption": "d",
+      "explanation": "« Hier » situe une action accomplie : dans un journal, elle se met au passé composé. « Visiter » prend l'auxiliaire « avoir », suivi du participe passé en -é : nous avons visité. « Avons visiter » garde l'infinitif, « sommes visités » prend le mauvais auxiliaire, « visitons » est au présent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« Ma voisine … demandé de garder son chat pendant les vacances. » Que faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ma"
+        },
+        {
+          "id": "b",
+          "text": "m'a"
+        },
+        {
+          "id": "c",
+          "text": "m'as"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Demandé » est un participe passé : il faut le pronom « me » et l'auxiliaire « avoir », m'a (au pluriel : mes voisines m'ont demandé). « Ma » se place devant un nom, comme dans « ma voisine », et « m'as » ne va qu'avec le sujet « tu ».",
       "difficulty": 2
     }
   ]

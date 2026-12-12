@@ -1,81 +1,193 @@
 {
-  "title": "⭐ Exercice : premiers pas dans les secrets de la nature",
+  "title": "⭐ Exercice : Les verbes de l'explorateur",
   "difficulty": 1,
   "mode": "practice",
   "xpReward": 50,
   "rewardCoins": 10,
   "displayOrder": 1,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "160",
+    "items": [
+      "J'observe et je comprends c) p. 160",
+      "Je m'exerce ex. 1 p. 160",
+      "Je m'exerce ex. 2 p. 160"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Transforme au futur simple : « Le pêcheur observe la mer. »",
+      "type": "multi",
+      "prompt": "Coche les verbes irréguliers : ceux dont le radical change d'une personne ou d'un temps à l'autre.",
       "options": [
-        { "id": "a", "text": "Le pêcheur a observé la mer." },
-        { "id": "b", "text": "Le pêcheur observera la mer." },
-        { "id": "c", "text": "Le pêcheur observeras la mer." },
-        { "id": "d", "text": "Le pêcheur va observer la mer." }
+        {
+          "id": "a",
+          "text": "siffler"
+        },
+        {
+          "id": "b",
+          "text": "voir"
+        },
+        {
+          "id": "c",
+          "text": "lire"
+        },
+        {
+          "id": "d",
+          "text": "marcher"
+        },
+        {
+          "id": "e",
+          "text": "venir"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c", "e"]
+      },
+      "explanation": "« Voir » change de radical : je vois, nous voyons, je verrai, j'ai vu. « Lire » aussi : je lis, nous lisons, j'ai lu. « Venir » aussi : je viens, nous venons, je viendrai. En revanche, « siffler » garde siffl- et « marcher » garde march- partout : ce sont des verbes réguliers.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Relie chaque verbe à son participe passé.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "boire"
+        },
+        {
+          "id": "l2",
+          "text": "ouvrir"
+        },
+        {
+          "id": "l3",
+          "text": "vivre"
+        },
+        {
+          "id": "l4",
+          "text": "s'asseoir"
+        },
+        {
+          "id": "r1",
+          "text": "assis"
+        },
+        {
+          "id": "r2",
+          "text": "bu"
+        },
+        {
+          "id": "r3",
+          "text": "vécu"
+        },
+        {
+          "id": "r4",
+          "text": "ouvert"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Boire donne « bu » (nous avons bu), ouvrir donne « ouvert » (il a ouvert, une porte ouverte), vivre donne « vécu » (ils ont vécu) et s'asseoir donne « assis » (elle s'est assise). Aucun de ces participes ne se devine à partir de l'infinitif : ils s'apprennent.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Mets le verbe « pouvoir » au futur : « Avec ces jumelles, tu … observer les oiseaux du lac. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "pouvras",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "id": "b",
+          "text": "pourras"
+        },
+        {
+          "id": "c",
+          "text": "pouveras",
+          "misconceptionTag": "fr.conj.forme-irreguliere-regularisee"
+        },
+        {
+          "id": "d",
+          "text": "pourra",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
+        }
       ],
       "correctOption": "b",
-      "explanation": "Au futur simple, « observer » à la 3e personne du singulier donne « observera » (terminaison -ra). « Va observer » est le futur proche, pas le futur simple, et « observeras » est la terminaison de « tu ».",
+      "explanation": "« Pouvoir » a un radical propre au futur, pourr-, avec deux r ; on ajoute la terminaison de « tu », -as : tu pourras. « Pouvras » et « pouveras » sont fabriqués sur l'infinitif, comme pour un verbe régulier ; « pourra » est la forme de « il ».",
       "difficulty": 1
     },
     {
-      "prompt": "Transforme au passé composé : « Les barques sortent du port. »",
-      "options": [
-        { "id": "a", "text": "Les barques ont sorti du port." },
-        { "id": "b", "text": "Les barques sont sortis du port." },
-        { "id": "c", "text": "Les barques sont sorties du port." },
-        { "id": "d", "text": "Les barques sortiront du port." }
+      "type": "short_answer",
+      "prompt": "Complète avec le participe passé de « vouloir » : « Les enfants ont … voir la cascade. »",
+      "answerKey": {
+        "text": "voulu"
+      },
+      "expectedMistakes": [
+        {
+          "text": "voulé",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "« Sortir » est un verbe de mouvement : il se conjugue avec l'auxiliaire être, et le participe passé s'accorde avec le sujet « les barques » (féminin pluriel) : sorties.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Complète par un complément circonstanciel de temps : « ___, les paysans commencent la moisson. »",
-      "options": [
-        { "id": "a", "text": "Dès le lever du soleil" },
-        { "id": "b", "text": "Dans les champs" },
-        { "id": "c", "text": "Avec leurs machines" },
-        { "id": "d", "text": "À cause de la chaleur" }
-      ],
-      "correctOption": "a",
-      "explanation": "Le CC de temps répond à la question « quand ? » : « Dès le lever du soleil ». « Dans les champs » indique le lieu, « avec leurs machines » la manière et « à cause de la chaleur » la cause.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quel pronom personnel remplace le GN sujet dans « Les goélands survolent la falaise » ?",
-      "options": [
-        { "id": "a", "text": "Il" },
-        { "id": "b", "text": "Elle" },
-        { "id": "c", "text": "Elles" },
-        { "id": "d", "text": "Ils" }
-      ],
-      "correctOption": "d",
-      "explanation": "« Les goélands » est un GN masculin pluriel : le pronom sujet qui garde son genre et son nombre est « ils ».",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Complète : « Cette plage, tu ___ découverte l'été dernier. »",
-      "options": [
-        { "id": "a", "text": "la" },
-        { "id": "b", "text": "l'as" },
-        { "id": "c", "text": "l'a" },
-        { "id": "d", "text": "là" }
-      ],
-      "correctOption": "b",
-      "explanation": "On peut remplacer par « l'avais » : « tu l'avais découverte ». C'est donc le pronom l' + le verbe avoir à la 2e personne : l'as. « L'a » correspond à il/elle, et « la » ne se remplace pas par « l'avais ».",
+      "explanation": "« Vouloir » est irrégulier : son participe passé ne finit pas en -é. Il finit en -u, comme ceux de savoir (su), de pouvoir (pu) ou de boire (bu).",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle forme du verbe « nager » est correcte à la 1re personne du pluriel du présent ?",
+      "prompt": "Mets au passé composé : « Fatigués, les randonneurs (s'asseoir) sous un chêne-liège. »",
       "options": [
-        { "id": "a", "text": "nous nagons" },
-        { "id": "b", "text": "nous najons" },
-        { "id": "c", "text": "nous nageons" },
-        { "id": "d", "text": "nous nagueons" }
+        {
+          "id": "a",
+          "text": "ont assis",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "se sont asseyés",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
+        },
+        {
+          "id": "c",
+          "text": "se sont assis"
+        },
+        {
+          "id": "d",
+          "text": "se sont assi",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
+        }
       ],
       "correctOption": "c",
-      "explanation": "Devant « o », le g se prononcerait [g]. Pour garder le son doux [ʒ], on intercale un e : nous nageons.",
+      "explanation": "« S'asseoir » est un verbe pronominal : il prend l'auxiliaire être, ils se sont… Son participe passé est « assis », avec un s qu'on entend au féminin (une femme assise) ; au masculin pluriel, il ne change pas : ils se sont assis.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre la démarche pour savoir si le verbe « venir » est irrégulier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je conjugue le verbe au présent : je viens, nous venons."
+        },
+        {
+          "id": "b",
+          "text": "Je compare les radicaux : vien- et ven-."
+        },
+        {
+          "id": "c",
+          "text": "Je conclus que le radical change : le verbe est irrégulier."
+        },
+        {
+          "id": "d",
+          "text": "Je vérifie ses formes dans les tableaux de conjugaison."
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d"]
+      },
+      "explanation": "On ne peut pas comparer des radicaux avant d'avoir conjugué le verbe : la conjugaison vient d'abord. La comparaison permet ensuite de conclure. Enfin, parce que le verbe est irrégulier et que ses formes ne se devinent pas, on va les vérifier dans les tableaux de conjugaison.",
       "difficulty": 2
     }
   ]

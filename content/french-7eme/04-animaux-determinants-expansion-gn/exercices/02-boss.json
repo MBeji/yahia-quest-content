@@ -1,81 +1,168 @@
 {
-  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le dresseur des déterminants",
+  "title": "⚔️ Boss ⭐⭐⭐ : Le Gardien des expansions",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 2,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "138-139",
+    "items": [
+      "Encadré de règle p. 138",
+      "Je m'exerce ex. 1 p. 138",
+      "Je m'exerce ex. 2 p. 138",
+      "Je m'exerce ex. 4 p. 139",
+      "Mots croisés ex. 7 p. 139"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Dans la phrase « Le chant des cigales berce l'oasis », quelle est la nature du mot « des » ?",
+      "prompt": "« Le cri perçant d'une chouette a réveillé les enfants. » Quel nom l'adjectif épithète « perçant » précise-t-il ?",
       "options": [
-        { "id": "a", "text": "article indéfini" },
-        { "id": "b", "text": "article défini contracté (de + les)" },
-        { "id": "c", "text": "préposition" },
-        { "id": "d", "text": "déterminant indéfini" }
+        {
+          "id": "a",
+          "text": "chouette"
+        },
+        {
+          "id": "b",
+          "text": "cri"
+        },
+        {
+          "id": "c",
+          "text": "enfants"
+        }
       ],
       "correctOption": "b",
-      "explanation": "Astuce du singulier : « le chant des cigales » → « le chant de la cigale » ✓. « des » se remplace par « de la », c'est donc l'article défini contracté de + les. Le piège courant : croire que tout « des » est indéfini — l'indéfini se remplacerait par « une » (il entend des cigales → il entend une cigale).",
+      "explanation": "L'adjectif épithète précise le nom qu'il accompagne dans le GN : « perçant » est placé juste après « cri ». C'est le cri qui est perçant. « Chouette » appartient au complément du nom « d'une chouette », et « enfants » est dans un autre GN, après le verbe.",
       "difficulty": 2
     },
     {
-      "prompt": "Complète : « ___ autruche court plus vite qu'un cheval. »",
+      "prompt": "« Les flamants roses de la lagune cherchent leur nourriture dans la vase. » Quel groupe est un complément de phrase ?",
       "options": [
-        { "id": "a", "text": "Cet" },
-        { "id": "b", "text": "Ce" },
-        { "id": "c", "text": "Cette" },
-        { "id": "d", "text": "Ces" }
-      ],
-      "correctOption": "c",
-      "explanation": "« autruche » est un nom féminin singulier → cette autruche. Le piège courant : employer « cet » parce que le nom commence par une voyelle ; mais « cet » est réservé aux noms masculins (cet oiseau, cet âne). Au féminin, on garde toujours « cette ».",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète : « Voici le poisson ___ le pêcheur de Mahdia a attrapé. »",
-      "options": [
-        { "id": "a", "text": "que" },
-        { "id": "b", "text": "qui" },
-        { "id": "c", "text": "où" },
-        { "id": "d", "text": "dont" }
-      ],
-      "correctOption": "a",
-      "explanation": "Le poisson est le complément d'objet direct du verbe attraper (le pêcheur a attrapé le poisson) → on emploie « que ». « qui » remplacerait le sujet (le pêcheur qui a attrapé…), « où » un lieu. « dont » ne convient pas ici : attraper se construit sans « de ».",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Remplace la proposition relative par un adjectif épithète de même sens : « un chien qui obéit ».",
-      "options": [
-        { "id": "a", "text": "un chien obéi" },
-        { "id": "b", "text": "un chien qui est obéissant" },
-        { "id": "c", "text": "un chien d'obéissance" },
-        { "id": "d", "text": "un chien obéissant" }
+        {
+          "id": "a",
+          "text": "roses"
+        },
+        {
+          "id": "b",
+          "text": "de la lagune",
+          "misconceptionTag": "fr.gn.complement-nom-ou-verbe"
+        },
+        {
+          "id": "c",
+          "text": "leur nourriture"
+        },
+        {
+          "id": "d",
+          "text": "dans la vase"
+        }
       ],
       "correctOption": "d",
-      "explanation": "« qui obéit » = « obéissant » : un chien obéissant ✓ — l'adjectif épithète remplace la relative sans changer le sens. Le piège courant : « un chien qui est obéissant » contient encore « qui » + verbe conjugué, c'est toujours une relative ; « obéi » est un participe passé au sens inverse (qu'on a obéi), et « d'obéissance » est un complément du nom, pas un adjectif.",
+      "explanation": "« Dans la vase » dit où se passe l'action, et on peut le déplacer : « Dans la vase, les flamants roses de la lagune cherchent leur nourriture. » C'est un complément de phrase de lieu. « Roses » et « de la lagune » précisent le nom « flamants » : ce sont des expansions du nom, qu'on ne peut pas déplacer seules. « Leur nourriture » dit ce qu'ils cherchent : il reste après le verbe.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les phrases qui contiennent une proposition relative qui précise un nom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chat qui dort sur le muret appartient à Selma."
+        },
+        {
+          "id": "b",
+          "text": "Le chien de Malek garde la ferme toute la nuit."
+        },
+        {
+          "id": "c",
+          "text": "J'ai vu un hérisson qui traversait la route."
+        },
+        {
+          "id": "d",
+          "text": "Le chevreau bondit joyeusement dans le pré vert."
+        },
+        {
+          "id": "e",
+          "text": "Une chèvre qui a perdu son petit bêle sans arrêt."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "« Qui dort sur le muret » précise « chat », « qui traversait la route » précise « hérisson », « qui a perdu son petit » précise « chèvre » : chacune commence par « qui » et contient un verbe conjugué. « De Malek » est un complément du nom, sans verbe. Dans la phrase du chevreau, « vert » est un adjectif épithète et « joyeusement », « dans le pré » renseignent sur l'action : il n'y a pas de relative.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans le GN « la jument blanche du haras qui galope près de l'oued », quel groupe est le complément du nom ?",
+      "prompt": "« Le chat et le chien sont des animaux qui vivent avec l'homme. » Quelle phrase garde le même sens en remplaçant la relative par un adjectif ?",
       "options": [
-        { "id": "a", "text": "blanche" },
-        { "id": "b", "text": "du haras" },
-        { "id": "c", "text": "qui galope près de l'oued" },
-        { "id": "d", "text": "près de l'oued" }
+        {
+          "id": "a",
+          "text": "Le chat et le chien sont des animaux sauvages.",
+          "misconceptionTag": "fr.lexique.contraire-pour-synonyme"
+        },
+        {
+          "id": "b",
+          "text": "Le chat et le chien sont des animaux domestiques."
+        },
+        {
+          "id": "c",
+          "text": "Le chat et le chien sont des animaux d'appartement."
+        },
+        {
+          "id": "d",
+          "text": "Le chat et le chien sont des animaux humains.",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        }
       ],
       "correctOption": "b",
-      "explanation": "« du haras » = préposition contractée (de + le) + nom → complément du nom ✓. « blanche » est l'adjectif épithète, « qui galope près de l'oued » la proposition relative. Le piège courant : choisir « près de l'oued », qui se trouve à l'intérieur de la relative et ne complète pas le nom « jument ».",
+      "explanation": "Un animal domestique est un animal qui vit avec l'homme, à la maison ou à la ferme : le sens est gardé. « Sauvages » dit le contraire (qui vivent en liberté). « D'appartement » est un complément du nom, pas un adjectif, et il ne parle que de la vie en ville, alors que la phrase parle aussi de la ferme. « Humains » parle des hommes eux-mêmes, pas des animaux qui vivent avec eux.",
       "difficulty": 3
     },
     {
-      "prompt": "Complète : « La cigogne blessée répare ___ aile avant la migration. »",
-      "options": [
-        { "id": "a", "text": "sa" },
-        { "id": "b", "text": "ses" },
-        { "id": "c", "text": "son" },
-        { "id": "d", "text": "leur" }
+      "type": "short_answer",
+      "prompt": "Remplace le complément du nom par un adjectif de même sens : « la race des chats » → « la race … »",
+      "answerKey": {
+        "text": "féline"
+      },
+      "expectedMistakes": [
+        {
+          "text": "canine",
+          "misconceptionTag": "fr.lexique.mot-voisin-du-meme-champ"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "« aile » est féminin singulier, mais il commence par une voyelle : « sa aile » est imprononçable, donc sa devient son → son aile ✓. Le piège courant : écrire « sa » parce que le nom est féminin — la règle de la voyelle l'emporte. « ses » exigerait un pluriel, « leur » plusieurs possesseurs.",
+      "explanation": "On dit l'idée en un mot : le chat. L'adjectif ne ressemble pas à ce nom : c'est celui qu'on emploie aussi pour le lion, le tigre ou le guépard, qui sont de la famille du chat. On l'écrit au féminin, comme « race ». « Canine » se dit du chien, pas du chat.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets les morceaux dans l'ordre pour former un groupe nominal étendu où c'est le chameau qui porte des dattes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "un"
+        },
+        {
+          "id": "b",
+          "text": "petit"
+        },
+        {
+          "id": "c",
+          "text": "chameau"
+        },
+        {
+          "id": "d",
+          "text": "aux genoux usés"
+        },
+        {
+          "id": "e",
+          "text": "qui porte des dattes"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "Le déterminant « un » ouvre le GN, l'adjectif épithète « petit » se place ici avant le nom « chameau ». Le complément du nom « aux genoux usés » suit le nom. La relative vient en dernier : « qui porte » est au singulier, il ne peut aller qu'avec « chameau » et non avec « genoux ». Placée avant le complément du nom, elle le séparerait de son nom.",
       "difficulty": 3
     }
   ]
