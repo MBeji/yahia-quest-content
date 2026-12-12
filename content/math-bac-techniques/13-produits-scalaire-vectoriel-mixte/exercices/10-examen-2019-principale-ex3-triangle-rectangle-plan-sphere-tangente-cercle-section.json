@@ -1,0 +1,193 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 3 ⭐⭐⭐ : triangle rectangle, plan, droite perpendiculaire, sphère tangente et section plane",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0) et C(6/5 ; 0 ; 2/5). Le triangle ABC est rectangle. En quel sommet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "en C"
+        },
+        {
+          "id": "b",
+          "text": "en A",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "c",
+          "text": "en B",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "d",
+          "text": "il n'est rectangle en aucun sommet"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a CA⃗(4/5 ; −2 ; 8/5) et CB⃗(4/5 ; 0 ; −2/5), donc CA⃗ . CB⃗ = 16/25 + 0 − 16/25 = 0 : le triangle est rectangle en C ✓. Aux autres sommets le produit scalaire n'est pas nul : AB⃗ . AC⃗ = 36/5 et BA⃗ . BC⃗ = 4/5. Le piège courant est de tester un produit scalaire dont les deux vecteurs ne partent pas du même sommet, ou de placer l'angle droit au sommet commun aux deux plus longs côtés, alors qu'il est opposé à l'hypoténuse [AB].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0) et C(6/5 ; 0 ; 2/5). Quelle est une équation cartésienne du plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 2y + 2z − 2 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x + y + z − 4 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x − 2y − 2z − 2 = 0"
+        },
+        {
+          "id": "d",
+          "text": "x + 2y + 2z + 2 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On vérifie que chaque point annule l'équation. Pour x + 2y + 2z − 2 = 0 : A donne 2 − 4 + 4 − 2 = 0, B donne 2 − 2 = 0, C donne 6/5 + 4/5 − 2 = 0 ✓. Le piège courant est de ne tester que deux points : 2x + y + z − 4 = 0 et x − 2y − 2z − 2 = 0 passent par A et B, mais pas par C (on trouve respectivement −6/5 et −8/5). Quant à x + 2y + 2z + 2 = 0, il a le bon vecteur normal mais ne passe par aucun des trois points.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Le point A(2 ; −2 ; 2) appartient au plan d'équation x + 2y + 2z − 2 = 0. Quelle est une représentation paramétrique de la droite Δ perpendiculaire à ce plan en A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 2 + α ; y = −2 + 2α ; z = 2 + 2α (α réel)"
+        },
+        {
+          "id": "b",
+          "text": "x = 1 + 2α ; y = 2 − 2α ; z = 2 + 2α (α réel)"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + α ; y = 2α ; z = 2α (α réel)"
+        },
+        {
+          "id": "d",
+          "text": "x = 2 + 4α ; y = −2 + 8α ; z = 2 − α (α réel)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La droite est dirigée par un vecteur normal au plan, n⃗(1 ; 2 ; 2), et passe par A(2 ; −2 ; 2) : x = 2 + α ; y = −2 + 2α ; z = 2 + 2α ✓. Le piège courant est d'échanger les rôles du point et du vecteur, ce qui donne x = 1 + 2α ; y = 2 − 2α ; z = 2 + 2α. La droite x = 2 + α ; y = 2α ; z = 2α est bien perpendiculaire au plan, mais en B(2 ; 0 ; 0). Le vecteur (4 ; 8 ; −1) n'est pas normal à ce plan.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Le plan (ABC) a pour équation x + 2y + 2z − 2 = 0 et J est le point (5/2 ; 0 ; 2). Calcule la distance du point J au plan (ABC). Donne la valeur décimale.",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.001
+      },
+      "explanation": "d(J, (ABC)) = |5/2 + 2 × 0 + 2 × 2 − 2|/√(1² + 2² + 2²) = (9/2)/3 = 3/2 = 1,5 ✓. Le piège courant est de diviser par 9, le carré de la norme du vecteur normal, au lieu de sa norme 3 : on trouverait 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Le plan (ABC) a pour équation x + 2y + 2z − 2 = 0 et contient le point A(2 ; −2 ; 2). Soit S la sphère tangente au plan (ABC) en A et dont le centre appartient au plan P d'équation 4x + 8y − z − 8 = 0. Quels sont le centre et le rayon de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "centre I(3 ; 0 ; 4) et rayon 3"
+        },
+        {
+          "id": "b",
+          "text": "centre I(3 ; 0 ; 4) et rayon 9",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "centre (1 ; −4 ; 0) et rayon 3"
+        },
+        {
+          "id": "d",
+          "text": "centre (1 ; −4 ; 0) et rayon 9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rayon aboutissant au point de contact est perpendiculaire au plan tangent : le centre est sur la droite x = 2 + α ; y = −2 + 2α ; z = 2 + 2α. Il est aussi dans P : 4(2 + α) + 8(−2 + 2α) − (2 + 2α) − 8 = 18α − 18 = 0, donc α = 1 et le centre est I(3 ; 0 ; 4). Le rayon vaut IA = √(1 + 4 + 4) = 3 ✓. Le piège courant est de s'arrêter à IA² = 9. Le point (1 ; −4 ; 0), obtenu pour α = −1, est aussi à distance 3 de A sur cette droite, mais il n'est pas dans P : 4 − 32 − 0 − 8 = −36 ≠ 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0), C(6/5 ; 0 ; 2/5) et I(3 ; 0 ; 4). Le triangle ABC est rectangle en C et la droite (AI) est perpendiculaire au plan (ABC). Quel raisonnement prouve, sans nouveau calcul, que le triangle CIB est rectangle en C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(CB) ⊥ (CA) et (CB) ⊥ (AI), deux sécantes du plan (CAI)"
+        },
+        {
+          "id": "b",
+          "text": "(CB) ⊥ (AI), donc (CB) est orthogonale à toute droite issue de I",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "c",
+          "text": "I est équidistant de C et de B, donc l'angle en C est droit"
+        },
+        {
+          "id": "d",
+          "text": "(AI) est orthogonale au plan (ABC), donc à la droite (CI)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(CB) est orthogonale à (CA) car ABC est rectangle en C, et à (AI) car (AI) est perpendiculaire au plan (ABC) qui contient (CB). Ces deux droites sont sécantes en A et définissent le plan (CAI) : (CB) est orthogonale à ce plan, donc à (CI) ✓. Contrôle : CI⃗(9/5 ; 0 ; 18/5) et CB⃗(4/5 ; 0 ; −2/5) donnent 36/25 − 36/25 = 0. Le piège courant est de conclure avec une seule droite : être orthogonale à (AI) ne rend pas (CB) orthogonale à toute droite passant par I. I n'est pas équidistant de C et B (IC² = 81/5 et IB² = 17), et (CI) n'est pas dans le plan (ABC).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0), C(6/5 ; 0 ; 2/5) et I(3 ; 0 ; 4) ; le triangle IAB est rectangle en A et le triangle ICB est rectangle en C. Soit J le milieu de [IB] et S′ la sphère de centre J et de rayon IB/2. Pourquoi les points A et C appartiennent-ils à S′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AI⃗ . AB⃗ = 0 et CI⃗ . CB⃗ = 0"
+        },
+        {
+          "id": "b",
+          "text": "A et C appartiennent au plan (ABC)"
+        },
+        {
+          "id": "c",
+          "text": "JA = JC car J est le milieu de [IB]"
+        },
+        {
+          "id": "d",
+          "text": "IAB et ICB sont rectangles en I",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La sphère de centre J et de rayon IB/2 est la sphère de diamètre [IB] : c'est l'ensemble des points M tels que MI⃗ . MB⃗ = 0. Les triangles étant rectangles en A et en C, on a AI⃗ . AB⃗ = 0 et CI⃗ . CB⃗ = 0 : A et C sont sur S′ ✓, comme I et B, extrémités du diamètre. Le piège courant est de placer l'angle droit au sommet I, commun aux deux triangles : c'est le sommet opposé à l'hypoténuse [IB] qui compte. Être dans le plan (ABC) ne dit rien de la distance à J ; et le fait que J soit le milieu de [IB] donne JI = JB, pas JA = JC.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S′ a pour centre J(5/2 ; 0 ; 2) et pour rayon √17/2 ; le plan (ABC) a pour équation x + 2y + 2z − 2 = 0. Quelle est l'intersection de S′ et de (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle de centre (2 ; −1 ; 1) et de rayon √2"
+        },
+        {
+          "id": "b",
+          "text": "le cercle de centre (2 ; −1 ; 1) et de rayon √17/2"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de centre J et de rayon √2"
+        },
+        {
+          "id": "d",
+          "text": "le cercle de centre J et de rayon √17/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La distance du centre au plan vaut d = |5/2 + 4 − 2|/3 = 3/2, inférieure à √17/2 : la section est un cercle. Son rayon vaut √(17/4 − 9/4) = √2. Son centre est le projeté de J sur le plan : J + t(1 ; 2 ; 2) avec 9/2 + 9t = 0, soit t = −1/2, ce qui donne (2 ; −1 ; 1), le milieu de [AB] ✓. C'est le cercle de diamètre [AB], puisque AB = 2√2. Le piège courant est de garder le rayon de la sphère, √17/2, ou son centre J, qui n'est pas dans le plan.",
+      "difficulty": 3
+    }
+  ]
+}

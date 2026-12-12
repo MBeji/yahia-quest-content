@@ -1,0 +1,132 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 1 ⭐⭐⭐ : Formule des solutions, carré, alignement et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\nz² + (5 − i√3)z + 4 − 4i√3 = 0\nSon discriminant vaut Δ = 6 + 6i√3, et l'on sait que (3 + i√3)² = 6 + 6i√3. Quelle écriture donne les deux solutions de l'équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = (−5 + i√3 + (3 + i√3))/2 ou z = (−5 + i√3 − (3 + i√3))/2"
+        },
+        {
+          "id": "b",
+          "text": "z = (5 − i√3 + (3 + i√3))/2 ou z = (5 − i√3 − (3 + i√3))/2"
+        },
+        {
+          "id": "c",
+          "text": "z = −5 + i√3 + (3 + i√3) ou z = −5 + i√3 − (3 + i√3)"
+        },
+        {
+          "id": "d",
+          "text": "z = (−5 + i√3 + (6 + 6i√3))/2 ou z = (−5 + i√3 − (6 + 6i√3))/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour az² + bz + c = 0 avec a = 1 et b = 5 − i√3, les solutions s'écrivent z = (−b + δ)/(2a) ou z = (−b − δ)/(2a), où δ est une racine carrée de Δ. Ici δ = 3 + i√3 et −b = −5 + i√3, d'où l'écriture z = (−5 + i√3 + (3 + i√3))/2 ou z = (−5 + i√3 − (3 + i√3))/2 ✓, soit z = −1 + i√3 ou z = −4. Le piège courant : garder b au lieu de −b au numérateur ; oublier de diviser par 2a = 2 ; ou mettre Δ lui-même à la place de sa racine carrée δ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). B est le point d'affixe z_B = −1 + i√3 et C le point d'affixe z_C = −i z_B. Quelle est la forme algébrique de z_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−√3 − i"
+        },
+        {
+          "id": "b",
+          "text": "√3 − i"
+        },
+        {
+          "id": "c",
+          "text": "−√3 + i"
+        },
+        {
+          "id": "d",
+          "text": "√3 + i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On développe : z_C = −i(−1 + i√3) = i − i²√3 = i + √3, puisque i² = −1. Donc z_C = √3 + i ✓. Contrôle : |z_C| = √(3 + 1) = 2 = |z_B|, ce qui convient puisque |−i| = 1. Le piège courant : prendre i² = 1 donne une partie réelle −√3 ; oublier le signe moins devant i change le signe de la partie imaginaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a z_B = −1 + i√3, z_C = −i z_B et z_D = (1 − i) z_B. Quel argument prouve que le quadrilatère OCDB est un carré ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_D = z_B + z_C donne OD⃗ = OB⃗ + OC⃗ (parallélogramme), puis z_C/z_B = −i donne OC = OB et (OB) ⊥ (OC)"
+        },
+        {
+          "id": "b",
+          "text": "z_D = z_B + z_C donne OD⃗ = OB⃗ + OC⃗ (parallélogramme), puis |z_B| = |z_C| = 2 donne deux côtés consécutifs de même longueur",
+          "misconceptionTag": "math.geo.quadrilatere-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "z_C/z_B = −i donne OC = OB et (OB) ⊥ (OC), et tout quadrilatère qui a un angle droit entre deux côtés égaux est un carré"
+        },
+        {
+          "id": "d",
+          "text": "|z_D| = |1 − i| × |z_B| = √2 × 2, donc la diagonale [OD] mesure √2 fois le côté [OB], ce qui ne se produit que dans un carré"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a z_B + z_C = z_B − i z_B = (1 − i) z_B = z_D, donc OD⃗ = OB⃗ + OC⃗ : OCDB est un parallélogramme. Le quotient z_C/z_B = −i a pour module 1 et pour argument −π/2 : OC = OB et (OB) ⊥ (OC). Un parallélogramme qui a deux côtés consécutifs égaux et perpendiculaires est un carré ✓. Le piège courant : deux côtés consécutifs égaux ne donnent qu'un losange ; un angle droit entre deux côtés égaux ne suffit pas sans le parallélogramme ; le rapport √2 entre une diagonale et un côté ne caractérise pas le carré.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A, B et D sont les points d'affixes z_A = −4, z_B = −1 + i√3 et z_D = (1 − i) z_B, et C est le point d'affixe z_C = −i z_B. On sait que le vecteur AB⃗ a pour affixe √3 z_C. Quel argument prouve que A, B et D sont alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "BD⃗ a pour affixe z_D − z_B = −i z_B = z_C, donc AB⃗ = √3 BD⃗ : les deux vecteurs sont colinéaires"
+        },
+        {
+          "id": "b",
+          "text": "AB = √3 × OC et OC = BD, donc AB = √3 × BD : les distances AB et BD sont proportionnelles"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ = √3 OC⃗, donc les droites (AB) et (OC) sont parallèles, et cette seule propriété permet de conclure"
+        },
+        {
+          "id": "d",
+          "text": "Le produit scalaire AB⃗ · OB⃗ est nul, donc la droite (AB) est perpendiculaire à la droite (OB) au point B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On calcule z_D − z_B = (1 − i) z_B − z_B = −i z_B = z_C : le vecteur BD⃗ a pour affixe z_C. Comme AB⃗ a pour affixe √3 z_C, on obtient AB⃗ = √3 BD⃗ ✓ : les vecteurs AB⃗ et BD⃗ sont colinéaires et ont le point B en commun, donc A, B et D sont alignés. Le piège courant : des longueurs proportionnelles ne disent rien de la direction ; le parallélisme de (AB) et (OC) ne fait pas intervenir le point D ; la perpendicularité en B ne suffit pas tant qu'on n'a pas aussi (BD) ⊥ (OB).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est rapporté à un repère orthonormé direct. A est le point d'affixe −4, B le point d'affixe −1 + i√3, et OCDB est un carré de côté 2. On admet que B appartient au segment [AD]. Quelle est l'aire du quadrilatère OADC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 + 2√3"
+        },
+        {
+          "id": "b",
+          "text": "4 + 2√3"
+        },
+        {
+          "id": "c",
+          "text": "6 + 4√3"
+        },
+        {
+          "id": "d",
+          "text": "4 + 4√3",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme B est sur [AD], le quadrilatère OADC se découpe en le triangle OAB et le carré OBDC. Le triangle OAB a pour base OA = 4 et pour hauteur la distance de B à l'axe des réels, soit √3 : son aire vaut (1/2) × 4 × √3 = 2√3. Le carré a pour aire 2² = 4. Total : 4 + 2√3 ✓. Le piège courant : oublier le facteur 1/2 dans l'aire du triangle donne 4√3 au lieu de 2√3 ; découper selon la diagonale [OD] et compter le carré entier au lieu du triangle ODC ajoute 2 de trop.",
+      "difficulty": 3
+    }
+  ]
+}

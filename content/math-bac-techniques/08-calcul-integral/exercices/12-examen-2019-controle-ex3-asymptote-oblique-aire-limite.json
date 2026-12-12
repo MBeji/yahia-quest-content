@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 3 ⭐⭐⭐ : x ↦ x − 1 + e^(1−x), asymptote oblique et aire entre (C) et son asymptote",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 1 + e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x − 1.\nQuel est le signe de l'écart f(x) − (x − 1), et qu'en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toujours négatif : (C) reste au-dessous de Δ et s'en rapproche quand x → +∞"
+        },
+        {
+          "id": "b",
+          "text": "Toujours positif : (C) reste au-dessus de Δ et s'en rapproche quand x → −∞"
+        },
+        {
+          "id": "c",
+          "text": "Toujours négatif : (C) reste au-dessous de Δ et s'en rapproche quand x → −∞"
+        },
+        {
+          "id": "d",
+          "text": "Toujours positif : (C) reste au-dessus de Δ et s'en rapproche quand x → +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − (x − 1) = e^(1−x). Quand x → +∞, 1 − x → −∞ et e^(1−x) → 0 : Δ est asymptote à (C) en +∞ ; en −∞, e^(1−x) → +∞. Comme e^(1−x) > 0 pour tout x, (C) est au-dessus de Δ sur ℝ ✓. Le piège courant est de chercher l'asymptote en −∞, où l'on croit que l'exponentielle s'efface : c'est e^(1−x), pas eˣ, et elle s'efface en +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 1 + e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x − 1.\nVers quoi tend le quotient f(x)/x quand x tend vers −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞, car e^(1−x) tend vers +∞"
+        },
+        {
+          "id": "b",
+          "text": "−∞, car e^(1−x)/x tend vers −∞"
+        },
+        {
+          "id": "c",
+          "text": "1, car e^(1−x)/x tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "0, car x l'emporte sur e^(1−x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≠ 0, f(x)/x = 1 − 1/x + e^(1−x)/x. Quand x → −∞, e^(1−x) → +∞ et x → −∞, donc e^(1−x)/x → −∞ et f(x)/x → −∞ ✓ : (C) admet une branche parabolique de direction l'axe des ordonnées. Le signe vient de x, négatif ; et c'est l'exponentielle qui l'emporte sur x, pas l'inverse. Le piège courant est d'annoncer +∞ parce que f(x) → +∞, sans tenir compte de la division par un x négatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 1 + e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x − 1.\nQuelle est la limite de f(x) quand x tend vers −∞, et comment la justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : x − 1 tend vers −∞ et e^(1−x) tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "0 : les termes x − 1 et e^(1−x) se compensent"
+        },
+        {
+          "id": "c",
+          "text": "+∞ : f(x) = e^(1−x)[1 + (x − 1)e^(x−1)] et (x − 1)e^(x−1) tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "−∞ : f(x) = (x − 1)[1 + e^(1−x)/(x − 1)] et e^(1−x)/(x − 1) tend vers 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En −∞, x − 1 → −∞ et e^(1−x) → +∞ : c'est une forme indéterminée. En factorisant par e^(1−x), f(x) = e^(1−x)[1 + (x − 1)e^(x−1)] ; avec X = x − 1 → −∞, X e^X → 0, donc le crochet tend vers 1 et f(x) → +∞ ✓. Factoriser par x − 1 laisse e^(1−x)/(x − 1), qui tend vers −∞ et non vers 0. Le piège courant est de croire que e^(1−x) tend vers 0 en −∞ : l'exposant 1 − x tend vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 1 + e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x − 1.\nSur quel intervalle f est-elle croissante, et quelle est la plus petite valeur de f sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur [1 ; +∞[, et la plus petite valeur de f est e"
+        },
+        {
+          "id": "b",
+          "text": "Sur [1 ; +∞[, et la plus petite valeur de f est 1"
+        },
+        {
+          "id": "c",
+          "text": "Sur ]−∞ ; 1], et la plus petite valeur de f est 1"
+        },
+        {
+          "id": "d",
+          "text": "Sur ]−∞ ; 1], et la plus petite valeur de f est e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = 1 − e^(1−x). Pour x ≥ 1, 1 − x ≤ 0 et e^(1−x) ≤ 1, donc f′(x) ≥ 0 ; pour x ≤ 1, e^(1−x) ≥ 1 et f′(x) ≤ 0. f est décroissante sur ]−∞ ; 1] et croissante sur [1 ; +∞[ : sa plus petite valeur est f(1) = 0 + e⁰ = 1 ✓. La valeur e lit e^(1−1) comme e¹. Le piège courant est de dériver e^(1−x) en e^(1−x), sans le facteur −1, ce qui rend f′ toujours positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 1 + e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x − 1.\nPour λ > 0, on note A_λ l'aire, en u.a, de la partie du plan limitée par (C), la droite Δ et les droites d'équations x = 0 et x = λ. Quelle est l'expression de A_λ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ²/2 − λ + e − e^(1−λ)"
+        },
+        {
+          "id": "b",
+          "text": "1 − e^(−λ)"
+        },
+        {
+          "id": "c",
+          "text": "e − e^(1−λ)"
+        },
+        {
+          "id": "d",
+          "text": "e − 2λ − e^(1−λ)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(C) est au-dessus de Δ, et f(x) − (x − 1) = e^(1−x). Donc A_λ = ∫ de 0 à λ de e^(1−x) dx = [−e^(1−x)] de 0 à λ = e − e^(1−λ) ✓. λ²/2 − λ + e − e^(1−λ) est l'intégrale de f seule, l'aire sous (C) ; 1 − e^(−λ) remplace e^(1−x) par e^(−x). Le piège courant est d'écrire f(x) − (x − 1) = f(x) − x − 1 : le signe moins change le signe des deux termes de x − 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 1 + e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x − 1.\nLa partie du plan comprise entre (C) et Δ, de x = 0 à x = λ (λ > 0), a une aire notée A_λ. Quelle est la limite de A_λ quand λ tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'écart entre (C) et Δ vaut e^(1−x), donc A_λ = ∫ de 0 à λ de e^(1−x) dx = e − e^(1−λ). Quand λ → +∞, e^(1−λ) → 0 et A_λ → e ✓ : la partie illimitée comprise entre (C) et son asymptote Δ, à droite de l'axe des ordonnées, a une aire finie de e u.a. La réponse 0 retient la limite de l'écart e^(1−x), qui tend vers 0, et non celle de l'aire ; 1 prend e^(1−0) pour e⁰. Le piège courant est de croire qu'une partie illimitée a forcément une aire infinie.",
+      "difficulty": 3
+    }
+  ]
+}

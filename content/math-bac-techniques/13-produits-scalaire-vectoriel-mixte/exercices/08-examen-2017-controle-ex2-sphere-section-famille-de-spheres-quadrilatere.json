@@ -1,0 +1,228 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 2 ⭐⭐⭐⭐ : produit vectoriel, sphère, section plane, famille de sphères S_α et quadrilatère ABCB′",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; 0), B(1 ; 2 ; −1) et C(−1 ; 2 ; 0). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 2 ; 4)"
+        },
+        {
+          "id": "b",
+          "text": "(−2 ; −2 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 2 ; −4)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 4 ; 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(0 ; 2 ; −1) et AC⃗(−2 ; 2 ; 0). Les composantes sont 2 × 0 − (−1) × 2 = 2, puis (−1) × (−2) − 0 × 0 = 2, puis 0 × 2 − 2 × (−2) = 4 : AB⃗ ∧ AC⃗ = (2 ; 2 ; 4) ✓, non nul, donc A, B, C ne sont pas alignés. Contrôle : (2 ; 2 ; 4) . AB⃗ = 0 + 4 − 4 = 0 et (2 ; 2 ; 4) . AC⃗ = −4 + 4 + 0 = 0. Le piège courant est d'inverser les facteurs, ce qui donne l'opposé (−2 ; −2 ; −4). Une faute de signe sur xy′ − yx′ donne (2 ; 2 ; −4), qui n'est plus orthogonal à AB⃗ ; le produit terme à terme (0 ; 4 ; 0) n'est pas un produit vectoriel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P : x + y + 2z − 1 = 0 et I le point (0 ; 1 ; −3). Quelle est la distance du point I au plan P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2√6/3"
+        },
+        {
+          "id": "b",
+          "text": "√6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On applique d(I, P) = |xI + yI + 2zI − 1|/√(1² + 1² + 2²) = |0 + 1 − 6 − 1|/√6 = 6/√6 = √6 ✓. Le piège courant est d'oublier le dénominateur et de répondre 6. Une faute de signe sur la constante, |0 + 1 − 6 + 1| = 4, donne 4/√6 = 2√6/3 ; écrire √(1 + 1 + 2) sans élever le coefficient 2 au carré donne 6/2 = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, S_α est l'ensemble des points M(x ; y ; z) tels que :\nx² + y² + z² − 2y − 2αz − 1 = 0\nS_α est une sphère de centre I_α(0 ; 1 ; α). Quel est son rayon R_α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(2 + α²)"
+        },
+        {
+          "id": "b",
+          "text": "√(1 + α²)"
+        },
+        {
+          "id": "c",
+          "text": "|α|"
+        },
+        {
+          "id": "d",
+          "text": "2 + α²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : y² − 2y = (y − 1)² − 1 et z² − 2αz = (z − α)² − α². L'équation devient x² + (y − 1)² + (z − α)² = 1 + α² + 1 = 2 + α², nombre strictement positif : S_α est une sphère de rayon R_α = √(2 + α²) ✓. Le piège courant est d'oublier le − 1 qui sort de (y − 1)² : on trouve √(1 + α²). Changer le signe de la constante − 1 donne R² = α², soit |α| ; 2 + α² est R², pas R.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S la sphère de centre I(0 ; 1 ; −3) passant par le point A(1 ; 0 ; 0), et P : x + y + 2z − 1 = 0. Quels sont le centre et le rayon du cercle d'intersection de P et de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "centre (1 ; 2 ; −1), rayon √5"
+        },
+        {
+          "id": "b",
+          "text": "centre (1 ; 2 ; −1), rayon √17"
+        },
+        {
+          "id": "c",
+          "text": "centre (−1 ; 0 ; −5), rayon √5"
+        },
+        {
+          "id": "d",
+          "text": "centre (−1 ; 0 ; −5), rayon √17"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rayon de S est IA = √(1 + 1 + 9) = √11 et la distance du centre au plan vaut |0 + 1 − 6 − 1|/√6 = √6. Le centre du cercle est le projeté de I sur P : I + t(1 ; 1 ; 2) est dans P quand −6 + 6t = 0, soit t = 1, ce qui donne (1 ; 2 ; −1), c'est-à-dire le point B. Le rayon vaut √(R² − d²) = √(11 − 6) = √5 ✓. Le piège courant est d'ajouter les carrés au lieu de les soustraire : √(11 + 6) = √17. Une faute de signe sur t (t = −1) envoie le centre en (−1 ; 0 ; −5), qui n'est pas dans P.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, S_α est la sphère d'équation x² + y² + z² − 2y − 2αz − 1 = 0, et P : x + y + 2z − 1 = 0. On donne A(1 ; 0 ; 0) et C(−1 ; 2 ; 0). Pourquoi, pour tout α, le plan P coupe-t-il S_α suivant un cercle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et C sont deux points distincts communs à P et à S_α"
+        },
+        {
+          "id": "b",
+          "text": "A est un point commun à P et à S_α, pour tout réel α"
+        },
+        {
+          "id": "c",
+          "text": "la sphère S_α n'est jamais réduite à un point, quel que soit α"
+        },
+        {
+          "id": "d",
+          "text": "le centre I_α(0 ; 1 ; α) est à égale distance de A et de C"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A donne 1 + 0 + 0 − 0 − 0 − 1 = 0 et C donne 1 + 4 + 0 − 4 − 0 − 1 = 0 : les deux points sont sur S_α pour tout α. Ils sont aussi dans P, car 1 − 1 = 0 et −1 + 2 − 1 = 0. L'intersection d'un plan et d'une sphère est vide, réduite à un point ou un cercle : contenant deux points distincts, c'est un cercle ✓. Le piège courant est de se contenter du seul point A : un seul point commun peut être un point de tangence. Une sphère non réduite à un point peut ne pas rencontrer P ; l'égalité IA = IC découle de A, C ∈ S_α mais ne dit rien du plan.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, S_α est la sphère d'équation x² + y² + z² − 2y − 2αz − 1 = 0, et P : x + y + 2z − 1 = 0. Le plan P coupe S_α suivant un cercle de rayon r_α. Quelle est l'expression de r_α² en fonction de α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 + α²/3"
+        },
+        {
+          "id": "b",
+          "text": "2 + 2α²/3"
+        },
+        {
+          "id": "c",
+          "text": "2 + 8α²/9"
+        },
+        {
+          "id": "d",
+          "text": "2 + 5α²/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S_α a pour centre I_α(0 ; 1 ; α) et R_α² = 2 + α². La distance du centre au plan vaut d = |0 + 1 + 2α − 1|/√6 = 2|α|/√6, d'où d² = 4α²/6 = 2α²/3. Le rayon du cercle vérifie r_α² = R_α² − d² = 2 + α² − 2α²/3 = 2 + α²/3 ✓. Le piège courant est de mal élever d au carré : (2α)²/6 compté 2α²/6 donne 2 + 2α²/3. Diviser par 6 au lieu de √6 donne d² = α²/9 et 2 + 8α²/9 ; ajouter d² au lieu de le retrancher donne 2 + 5α²/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, S_α est la sphère d'équation x² + y² + z² − 2y − 2αz − 1 = 0, et P : x + y + 2z − 1 = 0. Pour quelles valeurs de α le cercle d'intersection de P et de S_α a-t-il pour rayon √5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = −3 ou α = 3"
+        },
+        {
+          "id": "b",
+          "text": "α = 3 seulement"
+        },
+        {
+          "id": "c",
+          "text": "α = −√3 ou α = √3"
+        },
+        {
+          "id": "d",
+          "text": "α = −9 ou α = 9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec R_α² = 2 + α² et d² = (2α)²/6 = 2α²/3, le rayon du cercle vérifie r_α² = 2 + α²/3. Alors r_α = √5 ⟺ 2 + α²/3 = 5 ⟺ α² = 9 ⟺ α = −3 ou α = 3 ✓. Le piège courant est d'oublier la racine négative et de ne garder que α = 3. Résoudre α²/3 = 3 par α² = 3 donne ±√3 ; oublier le carré (α/3 = 3) donne ±9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S_3 d'équation x² + y² + z² − 2y − 6z − 1 = 0 coupe le plan P : x + y + 2z − 1 = 0 suivant un cercle. Quel est le centre de ce cercle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1 ; 0 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 2 ; −1)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 2 ; 5)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 1 ; 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S_3 a pour centre I_3(0 ; 1 ; 3), car x² + (y − 1)² + (z − 3)² = 11. Le centre du cercle est le projeté orthogonal de I_3 sur P : le point I_3 + t(1 ; 1 ; 2) est dans P quand 0 + t + 1 + t + 2(3 + 2t) − 1 = 6 + 6t = 0, soit t = −1. Le centre est (−1 ; 0 ; 1) ✓ ; contrôle : −1 + 0 + 2 − 1 = 0. Le piège courant est de répondre le centre de la sphère, (0 ; 1 ; 3), qui n'est pas dans P. Une faute de signe sur t donne (1 ; 2 ; 5) ; le point (1 ; 2 ; −1) est le centre obtenu pour α = −3, pas pour α = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne les points A(1 ; 0 ; 0), B(1 ; 2 ; −1), C(−1 ; 2 ; 0) et B′(−1 ; 0 ; 1). Sur quels faits repose la conclusion « ABCB′ est un losange » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗ = B′C⃗ et AB = BC"
+        },
+        {
+          "id": "b",
+          "text": "AB = BC = CB′ = B′A",
+          "misconceptionTag": "math.esp.quadrilatere-gauche-pris-pour-parallelogramme"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ = B′C⃗ et AB = B′C"
+        },
+        {
+          "id": "d",
+          "text": "AB = B′C et BC = AB′",
+          "misconceptionTag": "math.esp.quadrilatere-gauche-pris-pour-parallelogramme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(0 ; 2 ; −1) et B′C⃗(0 ; 2 ; −1) : AB⃗ = B′C⃗, donc ABCB′ est un parallélogramme. De plus AB = √5 et BC = ‖(−2 ; 0 ; 1)‖ = √5 : deux côtés consécutifs égaux font de ce parallélogramme un losange ✓. Le piège courant est de s'appuyer sur des longueurs seules : dans l'espace, quatre côtés égaux, ou des côtés opposés égaux, peuvent former un quadrilatère gauche, qui n'est pas plan. Ajouter AB = B′C à AB⃗ = B′C⃗ n'apporte rien : ce sont deux côtés opposés, et l'on n'obtient qu'un parallélogramme.",
+      "difficulty": 3
+    }
+  ]
+}

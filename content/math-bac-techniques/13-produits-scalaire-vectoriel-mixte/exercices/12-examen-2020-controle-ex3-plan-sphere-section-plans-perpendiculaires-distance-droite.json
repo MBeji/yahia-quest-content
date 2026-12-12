@@ -1,0 +1,188 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 3 ⭐⭐⭐ : produit vectoriel, plan, sphère, plans perpendiculaires et distance d'un point à une droite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; 3), B(0 ; −3 ; 1) et C(−3 ; 0 ; 1). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(6 ; 6 ; −3)"
+        },
+        {
+          "id": "b",
+          "text": "(6 ; −6 ; −3)"
+        },
+        {
+          "id": "c",
+          "text": "(−6 ; −6 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(−2 ; −2 ; 4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(1 ; −2 ; −2) et AC⃗(−2 ; 1 ; −2). Les composantes sont (−2) × (−2) − (−2) × 1 = 6, puis (−2) × (−2) − 1 × (−2) = 6, puis 1 × 1 − (−2) × (−2) = −3 : AB⃗ ∧ AC⃗ = (6 ; 6 ; −3) ✓. Ce vecteur est non nul, donc A, B et C ne sont pas alignés et déterminent un plan. Le piège courant est une faute de signe sur la deuxième composante, qui donne (6 ; −6 ; −3). Le vecteur (−6 ; −6 ; 3) est AC⃗ ∧ AB⃗, l'ordre inversé ; (−2 ; −2 ; 4) est le produit composante par composante, qui n'a pas de sens ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; 3), B(0 ; −3 ; 1) et C(−3 ; 0 ; 1). Quelle est une équation cartésienne du plan P passant par A, B et C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x + 2y − z + 7 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x + 2y − z − 7 = 0"
+        },
+        {
+          "id": "c",
+          "text": "6x + 6y − 3z + 7 = 0"
+        },
+        {
+          "id": "d",
+          "text": "x − 2y − 2z + 5 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un vecteur normal est AB⃗ ∧ AC⃗ = (6 ; 6 ; −3) = 3(2 ; 2 ; −1). Le plan a une équation 2x + 2y − z + d = 0, et A donne −2 − 2 − 3 + d = 0, soit d = 7 : 2x + 2y − z + 7 = 0 ✓. Contrôle : B donne 0 − 6 − 1 + 7 = 0 et C donne −6 + 0 − 1 + 7 = 0. Le piège courant est une faute de signe sur la constante, 2x + 2y − z − 7 = 0. L'équation 6x + 6y − 3z + 7 = 0 garde la constante 7 après avoir multiplié les coefficients par 3 : A n'y est plus. Prendre AB⃗ comme vecteur normal donne x − 2y − 2z + 5 = 0, qui passe par A seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 6x + 2y − 4z − 11 = 0. Lequel de ces points appartient à S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(6 ; 3 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 5 ; −2)"
+        },
+        {
+          "id": "c",
+          "text": "(4 ; 2 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "(6 ; 5 ; 2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : (x − 3)² − 9 + (y + 1)² − 1 + (z − 2)² − 4 − 11 = 0, soit (x − 3)² + (y + 1)² + (z − 2)² = 25. S est la sphère de centre (3 ; −1 ; 2) et de rayon 5. Pour (6 ; 3 ; 2) : 3² + 4² + 0² = 25 ✓. Le piège courant est de lire le centre avec les signes des coefficients : (0 ; 5 ; −2) est à distance 5 de (−3 ; 1 ; −2), mais pas du vrai centre (9 + 36 + 16 = 61). Le point (4 ; 2 ; 1) est à distance √11 du centre, le rayon qu'on obtient en prenant la constante 11 pour R² ; (6 ; 5 ; 2) est à distance 5 de (3 ; 1 ; 2), centre lu avec une faute de signe sur y.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). La sphère S a pour centre I(3 ; −1 ; 2) et pour rayon 5 ; le plan P a pour équation 2x + 2y − z + 7 = 0. Le plan P coupe S suivant un cercle ζ. Calcule le rayon de ζ.",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.001
+      },
+      "explanation": "La distance du centre au plan vaut d = |6 − 2 − 2 + 7|/√(4 + 4 + 1) = 9/3 = 3. Le rayon du cercle vaut √(R² − d²) = √(25 − 9) = 4 ✓. Le piège courant est d'écrire r = R − d = 2, ou d'oublier la racine et de répondre 16.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x + 2y − z + 7 = 0 et Q le plan d'équation x − 2y − 2z + 11 = 0. Sur quoi s'appuie-t-on pour affirmer que les plans P et Q sont perpendiculaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n⃗(2 ; 2 ; −1) et n′⃗(1 ; −2 ; −2) vérifient n⃗ . n′⃗ = 0"
+        },
+        {
+          "id": "b",
+          "text": "n⃗(2 ; 2 ; −1) et n′⃗(1 ; −2 ; −2) vérifient n⃗ ∧ n′⃗ ≠ 0⃗"
+        },
+        {
+          "id": "c",
+          "text": "les vecteurs normaux n⃗ et n′⃗ ont la même norme 3"
+        },
+        {
+          "id": "d",
+          "text": "les plans P et Q se coupent suivant une droite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux plans sont perpendiculaires si et seulement si leurs vecteurs normaux sont orthogonaux : n⃗ . n′⃗ = 2 − 4 + 2 = 0 ✓. Le piège courant est de conclure à partir de n⃗ ∧ n′⃗ ≠ 0⃗ : cela prouve seulement que les plans sont sécants, ce qui est aussi le sens de la dernière proposition. L'égalité des normes ne dit rien de l'angle entre les plans.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x + 2y − z + 7 = 0 et Q le plan d'équation x − 2y − 2z + 11 = 0. Quel vecteur dirige la droite d'intersection de P et Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2 ; 1 ; −2)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 2 ; −1)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; −2 ; −2)"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 1 ; 2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un vecteur directeur de la droite commune est orthogonal aux deux vecteurs normaux : n⃗ ∧ n′⃗ = (2 × (−2) − (−1) × (−2) ; (−1) × 1 − 2 × (−2) ; 2 × (−2) − 2 × 1) = (−6 ; 3 ; −6) = 3(−2 ; 1 ; −2) ✓. Contrôle : 2 × (−2) + 2 × 1 − (−2) = 0 et −2 − 2 + 4 = 0. Le piège courant est de prendre un vecteur normal pour un vecteur directeur : (2 ; 2 ; −1) est normal à P et (1 ; −2 ; −2) normal à Q. Le vecteur (2 ; 1 ; 2) vient d'une faute de signe : il n'est orthogonal à aucun des deux vecteurs normaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit Δ la droite de représentation paramétrique x = −1 − 2α ; y = α ; z = 5 − 2α (α réel), et H le point (1 ; −3 ; 3). Quelle est la distance du point H à la droite Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "√17"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le point K(−1 ; 0 ; 5), obtenu pour α = 0, est sur Δ, et u⃗(−2 ; 1 ; −2) la dirige. On a KH⃗(2 ; −3 ; −2) et KH⃗ ∧ u⃗ = (6 + 2 ; 4 + 4 ; 2 − 6) = (8 ; 8 ; −4), de norme 12. Donc d(H, Δ) = 12/‖u⃗‖ = 12/3 = 4 ✓. Le piège courant est d'oublier de diviser par ‖u⃗‖ (on trouve 12) ou de diviser par ‖u⃗‖² = 9 (on trouve 4/3). La valeur √17 est la distance de H au point K, pas à la droite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit Δ la droite de représentation paramétrique x = −1 − 2α ; y = α ; z = 5 − 2α (α réel), et H le point (1 ; −3 ; 3). Quel est le point de Δ le plus proche de H ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1/3 ; −1/3 ; 17/3)"
+        },
+        {
+          "id": "b",
+          "text": "(−1 ; 0 ; 5)"
+        },
+        {
+          "id": "c",
+          "text": "(−5/3 ; 1/3 ; 13/3)"
+        },
+        {
+          "id": "d",
+          "text": "(11/3 ; −7/3 ; 29/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le point le plus proche est le projeté orthogonal M de H sur Δ : HM⃗ . u⃗ = 0 avec u⃗(−2 ; 1 ; −2). Pour M(−1 − 2α ; α ; 5 − 2α), HM⃗ = (−2 − 2α ; α + 3 ; 2 − 2α), et HM⃗ . u⃗ = 4 + 4α + α + 3 − 4 + 4α = 9α + 3 = 0, donc α = −1/3 et M(−1/3 ; −1/3 ; 17/3) ✓. Le piège courant est une faute de signe qui donne α = 1/3, soit (−5/3 ; 1/3 ; 13/3). Le point (−1 ; 0 ; 5) est sur Δ (α = 0) mais n'est pas le pied de la perpendiculaire ; (11/3 ; −7/3 ; 29/3), obtenu pour α = −7/3, non plus : il donne HM⃗ . u⃗ = −18.",
+      "difficulty": 3
+    }
+  ]
+}

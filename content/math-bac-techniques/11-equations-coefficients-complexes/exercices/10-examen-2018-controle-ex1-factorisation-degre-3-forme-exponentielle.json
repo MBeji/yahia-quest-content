@@ -1,0 +1,134 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 1 ⭐⭐⭐ : Factorisation d'un degré 3, parallélogrammes et forme exponentielle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z³ + (1 + i)z² − 2z − i = 0\nOn vérifie que 1 est une solution de (E), et l'on écrit z³ + (1 + i)z² − 2z − i = (z − 1)(z² + az + b). Que valent a et b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 2 + i et b = −i"
+        },
+        {
+          "id": "b",
+          "text": "a = 2 + i et b = i"
+        },
+        {
+          "id": "c",
+          "text": "a = i et b = −i"
+        },
+        {
+          "id": "d",
+          "text": "a = i et b = i",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En développant, (z − 1)(z² + az + b) = z³ + (a − 1)z² + (b − a)z − b. On identifie : a − 1 = 1 + i donne a = 2 + i ; −b = −i donne b = i ; contrôle sur le coefficient de z : b − a = i − 2 − i = −2 ✓. Donc a = 2 + i et b = i ✓. Le piège courant : faire passer −1 dans l'autre membre sans changer son signe donne a = (1 + i) − 1 = i ; oublier le signe moins de −b donne b = −i ; le couple a = i et b = −i cumule les deux fautes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). Quelle est la forme exponentielle de z_B = −√3/2 − (1/2)i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_B = e^(−iπ/6)",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        },
+        {
+          "id": "b",
+          "text": "z_B = e^(−i2π/3)"
+        },
+        {
+          "id": "c",
+          "text": "z_B = e^(i5π/6)",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        },
+        {
+          "id": "d",
+          "text": "z_B = e^(−i5π/6)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a |z_B| = √(3/4 + 1/4) = 1. Un argument θ vérifie cos θ = −√3/2 et sin θ = −1/2 : les deux sont négatifs, θ est dans le troisième quadrant et θ = −5π/6, d'où z_B = e^(−i5π/6) ✓. Le piège courant : ne pas tenir compte du signe du sinus donne 5π/6 ; ne pas tenir compte du signe du cosinus donne −π/6 ; échanger le cosinus et le sinus donne −2π/3, dont le cosinus vaut −1/2 et non −√3/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et C sont les points d'affixes z_A = √3/2 − (1/2)i et z_C = 1, et E est le point d'affixe z_E = z_A − 1. Quelle égalité de vecteurs traduit la relation z_E = z_A − 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OE⃗ = AC⃗",
+          "misconceptionTag": "math.vec.parallelogramme-sommets-mal-ordonnes"
+        },
+        {
+          "id": "b",
+          "text": "OE⃗ = CA⃗"
+        },
+        {
+          "id": "c",
+          "text": "OA⃗ = CE⃗"
+        },
+        {
+          "id": "d",
+          "text": "EA⃗ = CO⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a z_E − z_O = z_E et z_A − z_C = z_A − 1. La relation z_E = z_A − 1 s'écrit donc z_E − z_O = z_A − z_C, c'est-à-dire OE⃗ = CA⃗ ✓ : OEAC est un parallélogramme. Le piège courant : écrire OE⃗ = AC⃗ inverse l'origine et l'extrémité (l'affixe de AC⃗ est 1 − z_A, l'opposé) ; les égalités OA⃗ = CE⃗ et EA⃗ = CO⃗ sont fausses, car z_E − z_C = z_A − 2 et z_A − z_E = 1, alors que z_O − z_C = −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut e^(i5π/12)(e^(i7π/12) + e^(−i7π/12)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(iπ/6) + 1"
+        },
+        {
+          "id": "b",
+          "text": "e^(iπ/6) − 1"
+        },
+        {
+          "id": "c",
+          "text": "e^(−iπ/6) + 1"
+        },
+        {
+          "id": "d",
+          "text": "e^(−iπ/6) − 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On développe : e^(i5π/12) × e^(i7π/12) = e^(i12π/12) = e^(iπ) = −1, et e^(i5π/12) × e^(−i7π/12) = e^(−i2π/12) = e^(−iπ/6). La somme vaut donc e^(−iπ/6) − 1 ✓. Le piège courant : écrire e^(iπ) = 1 donne e^(−iπ/6) + 1 ; se tromper de signe dans 5π/12 − 7π/12 donne e^(iπ/6) − 1 ; l'option e^(iπ/6) + 1 cumule les deux fautes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le point E a pour affixe z_E = (√3 − 2)/2 − (1/2)i, et l'on admet que z_E = 2cos(7π/12) × e^(i5π/12). Quelle est la forme exponentielle de z_E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_E = √(2 − √3) e^(i5π/12)"
+        },
+        {
+          "id": "b",
+          "text": "z_E = √(2 − √3) e^(i17π/12)"
+        },
+        {
+          "id": "c",
+          "text": "z_E = √(2 + √3) e^(i5π/12)"
+        },
+        {
+          "id": "d",
+          "text": "z_E = √(2 + √3) e^(i17π/12)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le module vaut |z_E| = √(((2 − √3)² + 1)/4) = √((8 − 4√3)/4) = √(2 − √3). Comme 7π/12 > π/2, cos(7π/12) < 0 : le facteur 2cos(7π/12) est négatif et ne peut pas servir de module. On écrit z_E = −2cos(7π/12) × (−e^(i5π/12)) = √(2 − √3) × e^(i(5π/12 + π)) = √(2 − √3) e^(i17π/12) ✓, avec −2cos(7π/12) = |z_E|. Contrôle : la partie réelle et la partie imaginaire de z_E sont négatives, comme cos(17π/12) et sin(17π/12). Le piège courant : garder l'argument 5π/12 en oubliant que le facteur réel est négatif place le point dans le premier quadrant ; √(2 + √3) vient d'un signe faux dans (√3 − 2)².",
+      "difficulty": 3
+    }
+  ]
+}

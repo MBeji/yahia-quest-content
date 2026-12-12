@@ -1,0 +1,228 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : fonction auxiliaire, étude de x ↦ x + (2 ln x)/x, position par rapport à une tangente et aire paramétrée",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = x² + 2 − 2 ln x. Sa dérivée g′ est négative sur ]0 ; 1[, nulle en 1 et positive sur ]1 ; +∞[.\nQue peut-on dire de g en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g admet un maximum en 1, égal à 1"
+        },
+        {
+          "id": "b",
+          "text": "g admet un maximum en 1, égal à 3"
+        },
+        {
+          "id": "c",
+          "text": "g admet un minimum en 1, égal à 1"
+        },
+        {
+          "id": "d",
+          "text": "g admet un minimum en 1, égal à 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g′ est négative puis positive : g est décroissante sur ]0 ; 1] puis croissante sur [1 ; +∞[, elle admet donc un minimum en 1. g(1) = 1² + 2 − 2 ln 1 = 1 + 2 − 0 = 3 ✓. Ce minimum est strictement positif, d'où g(x) ≥ 3 > 0 pour tout x > 0. Un maximum lit le tableau de signe à l'envers ; et la valeur 1 vient de ln 1 pris égal à 1, alors que ln 1 = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuelle est la limite de f(x) quand x tend vers 0 par valeurs supérieures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "+∞",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand x → 0⁺, ln x → −∞ et 1/x → +∞, donc (2 ln x)/x = 2 × ln x × (1/x) → −∞ (produit d'un facteur qui tend vers −∞ par un facteur positif qui tend vers +∞), et f(x) = x + (2 ln x)/x → −∞ ✓ : l'axe des ordonnées est asymptote à (C). La limite 0 applique en 0⁺ la croissance comparée ln x/x → 0, qui ne vaut qu'en +∞ ; la valeur 2 confond avec ln(1 + x)/x → 1 en 0 ; et +∞ se trompe sur le signe d'un quotient d'un nombre négatif par un nombre positif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuel est le sens de variation de f sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est décroissante sur ]0 ; 1] puis croissante sur [1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "f est strictement croissante sur ]0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "f est croissante sur ]0 ; e] puis décroissante sur [e ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f est décroissante sur ]0 ; e] puis croissante sur [e ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dérivée de (ln x)/x est (1 − ln x)/x², donc f′(x) = 1 + 2(1 − ln x)/x² = (x² + 2 − 2 ln x)/x² = g(x)/x², avec g(x) = x² + 2 − 2 ln x. Le minimum de g sur ]0 ; +∞[ est g(1) = 3 > 0, donc f′(x) > 0 : f est strictement croissante sur ]0 ; +∞[ ✓. Recopier les variations de g, c'est confondre le signe de g′ avec celui de g ; oublier la dérivée 1 du terme x laisse f′(x) = 2(1 − ln x)/x², du signe de 1 − ln x, d'où un changement de sens en e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuelle est la position de (C) par rapport à la droite Δ d'équation y = x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) est au-dessous de Δ sur ]0 ; e[ et au-dessus sur ]e ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "(C) est au-dessus de Δ sur ]0 ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "(C) est au-dessus de Δ sur ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "(C) est au-dessous de Δ sur ]0 ; 1[ et au-dessus sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − x = (2 ln x)/x a le signe de ln x, car 2/x > 0 : négatif sur ]0 ; 1[, nul en 1 et positif sur ]1 ; +∞[. (C) est donc au-dessous de Δ sur ]0 ; 1[, la coupe au point (1 ; 1) et est au-dessus sur ]1 ; +∞[ ✓. De plus (2 ln x)/x → 0 en +∞ : Δ est asymptote à (C). Le piège courant est de croire (2 ln x)/x toujours positif ; et le seuil n'est pas e : ln x s'annule en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuelle est l'expression de la dérivée f′(x), pour x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1 + 2(ln x − 1)/x²"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1 + 2(1 − ln x)/x²"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 2(1 − ln x)/x²"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1 + 2/x²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le quotient (ln x)/x se dérive par (u/v)′ = (u′v − uv′)/v² avec u = ln x et v = x : ((1/x) × x − ln x × 1)/x² = (1 − ln x)/x². Avec la dérivée 1 du terme x, f′(x) = 1 + 2(1 − ln x)/x² ✓, soit encore (x² + 2 − 2 ln x)/x². 1 + 2(ln x − 1)/x² inverse l'ordre u′v − uv′ du numérateur ; 2(1 − ln x)/x² oublie la dérivée 1 du terme x ; et 1 + 2/x² dérive (ln x)/x comme (1/x)/1, en dérivant séparément numérateur et dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nPour λ > 0, on note I(λ) l'aire, en unités d'aire, du domaine D_λ limité par (C), la droite Δ d'équation y = x et les droites d'équations x = 1 et x = λ. Quelle est l'expression de I(λ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(λ) = (ln λ)²/2"
+        },
+        {
+          "id": "b",
+          "text": "I(λ) = (ln λ)²"
+        },
+        {
+          "id": "c",
+          "text": "I(λ) = 2(ln λ)²"
+        },
+        {
+          "id": "d",
+          "text": "I(λ) = λ²/2 − 1/2 + (ln λ)²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'écart vertical entre (C) et Δ est f(x) − x = (2 ln x)/x = 2 × (1/x) × ln x, de la forme 2u′u avec u = ln x : une primitive est (ln x)². Entre 1 et λ, ln x garde un signe constant, donc I(λ) = |∫ de 1 à λ de (2 ln x)/x dx| = |(ln λ)² − (ln 1)²| = (ln λ)² ✓, que λ soit plus grand ou plus petit que 1. (ln λ)²/2 oublie le facteur 2 de 2u′u ; 2(ln λ)² oublie le 1/2 de la primitive u²/2 de u′u ; et λ²/2 − 1/2 + (ln λ)² intègre f au lieu de l'écart f(x) − x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nQue peut-on dire de l'équation f(x) = 0 sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle admet une solution unique α, et 0,7 < α < 0,8"
+        },
+        {
+          "id": "b",
+          "text": "elle admet une solution unique, x = 1, car ln 1 = 0"
+        },
+        {
+          "id": "c",
+          "text": "elle admet deux solutions, de part et d'autre de 1"
+        },
+        {
+          "id": "d",
+          "text": "elle n'admet aucune solution, car f(1) = 1 > 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est continue et strictement croissante sur ]0 ; +∞[ (f′(x) = (x² + 2 − 2 ln x)/x² > 0), de limite −∞ en 0⁺ et +∞ en +∞ : elle réalise une bijection de ]0 ; +∞[ sur ℝ, et 0 a un unique antécédent α. Avec f(0,7) = 0,7 + 2 ln(0,7)/0,7 ≈ −0,32 < 0 et f(0,8) = 0,8 + 2 ln(0,8)/0,8 ≈ 0,24 > 0, on a 0,7 < α < 0,8 ✓. En 1, ln 1 = 0 mais f(1) = 1 + 0 = 1 ≠ 0 ; une seule valeur positive ne prouve pas l'absence de racine ; et f strictement croissante ne peut pas s'annuler deux fois.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nSoit L la droite d'équation y = x + 2/e. Pour tout x > 0, f(x) − (x + 2/e) = (2/(ex)) × h(x), où h est la fonction définie sur ]0 ; +∞[ par h(x) = e ln x − x. Quelle est la position de (C) par rapport à L ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h admet un maximum h(e) = 0 : (C) est au-dessous de L"
+        },
+        {
+          "id": "b",
+          "text": "h admet un minimum h(e) = 0 : (C) est au-dessus de L"
+        },
+        {
+          "id": "c",
+          "text": "h admet un maximum h(e) = 0 : (C) est au-dessus de L"
+        },
+        {
+          "id": "d",
+          "text": "h admet un minimum h(e) = 0 : (C) est au-dessous de L"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h′(x) = e/x − 1 = (e − x)/x : positive sur ]0 ; e[ et négative sur ]e ; +∞[. h admet donc un maximum en e, h(e) = e ln e − e = 0, et h(x) ≤ 0 pour tout x > 0. Comme 2/(ex) > 0, f(x) − (x + 2/e) a le signe de h(x) : il est négatif ou nul, et (C) est au-dessous de L ✓, qu'elle touche au point d'abscisse e. Lire le signe de h′ à l'envers donne un minimum ; et le facteur 2/(ex) est positif, il ne renverse pas le signe de h.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x + (2 ln x)/x, de courbe (C) dans un repère orthonormé (O, i, j).\nPour λ > 0, on note I(λ) l'aire, en unités d'aire, du domaine limité par (C), la droite Δ d'équation y = x et les droites d'équations x = 1 et x = λ. Pour quelle(s) valeur(s) de λ cette aire est-elle égale à 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ = e^(−√2) ou λ = e^(√2)"
+        },
+        {
+          "id": "b",
+          "text": "λ = e^(√2)",
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "λ = e^(−2) ou λ = e^(2)"
+        },
+        {
+          "id": "d",
+          "text": "λ = −e^(√2) ou λ = e^(√2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec la primitive (ln x)² de (2 ln x)/x, I(λ) = (ln λ)², que λ soit plus grand ou plus petit que 1. I(λ) = 2 ⟺ (ln λ)² = 2 ⟺ ln λ = √2 ou ln λ = −√2 ⟺ λ = e^(√2) ou λ = e^(−√2) ✓. Les deux valeurs sont inverses l'une de l'autre, comme le prévoit I(1/λ) = (−ln λ)² = I(λ). Le piège courant est d'oublier la racine négative de (ln λ)² = 2 ; résoudre ln λ = ±2 oublie la racine carrée ; et −e^(√2) n'est pas un réel strictement positif.",
+      "difficulty": 3
+    }
+  ]
+}

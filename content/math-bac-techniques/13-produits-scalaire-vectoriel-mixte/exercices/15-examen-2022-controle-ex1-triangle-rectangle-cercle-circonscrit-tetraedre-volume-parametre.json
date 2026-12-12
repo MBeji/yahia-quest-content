@@ -1,0 +1,180 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 1 ⭐⭐⭐⭐ : produit vectoriel, plan, triangle rectangle, cercle circonscrit, volume d'un tétraèdre et sphère",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1) définissent les vecteurs AB⃗ et AC⃗. Leur produit vectoriel AB⃗ ∧ AC⃗ vaut :",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; −4 ; 4)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 4 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; −4 ; −4)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 0 ; 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(0 ; −2 ; −2) et AC⃗(2 ; 0 ; 0). Les composantes sont (−2) × 0 − (−2) × 0 = 0, puis (−2) × 2 − 0 × 0 = −4, puis 0 × 0 − (−2) × 2 = 4 : AB⃗ ∧ AC⃗ = (0 ; −4 ; 4) ✓, non nul, donc A, B, C ne sont pas alignés. Le piège courant est d'inverser l'ordre : (0 ; 4 ; −4) est AC⃗ ∧ AB⃗. Une faute de signe sur la troisième composante donne (0 ; −4 ; −4). Le produit composante par composante donne (0 ; 0 ; 0) et ferait croire à tort que les points sont alignés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1). Quelle est une équation cartésienne du plan P passant par A, B et C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − 1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "y − z − 1 = 0"
+        },
+        {
+          "id": "c",
+          "text": "y − z + 1 = 0"
+        },
+        {
+          "id": "d",
+          "text": "y + z − 3 = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le vecteur (0 ; −4 ; 4) = −4(0 ; 1 ; −1) est normal à P : l'équation est y − z + d = 0, et A donne 2 − 1 + d = 0, soit d = −1 : y − z − 1 = 0 ✓. Contrôle : B donne 0 + 1 − 1 = 0 et C donne 2 − 1 − 1 = 0. Le piège courant est de ne tester que deux points : x − 1 = 0 passe par A et B, y + z − 3 = 0 par A et C. L'équation y − z + 1 = 0 a le bon vecteur normal mais une constante de signe faux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1). Quelle est la nature du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "rectangle en A"
+        },
+        {
+          "id": "b",
+          "text": "rectangle en B",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "c",
+          "text": "rectangle et isocèle en A"
+        },
+        {
+          "id": "d",
+          "text": "isocèle en A"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ . AC⃗ = 0 × 2 + (−2) × 0 + (−2) × 0 = 0 : le triangle est rectangle en A ✓. Il n'est pas isocèle : AB = √(4 + 4) = 2√2 et AC = 2. Le piège courant est de placer l'angle droit en B, sommet commun aux deux côtés les plus longs ; or BA⃗ . BC⃗ = (0 ; 2 ; 2) . (2 ; 2 ; 2) = 8 ≠ 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1). Soit I(2 ; 1 ; 0) et ζ le cercle du plan (ABC) de centre I et de rayon √3. Qu'est-ce qui garantit que ζ est le cercle circonscrit au triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[BC] est l'hypoténuse et I son milieu"
+        },
+        {
+          "id": "b",
+          "text": "I est le milieu du segment [BC] de ABC"
+        },
+        {
+          "id": "c",
+          "text": "ABC est rectangle, de sommet A"
+        },
+        {
+          "id": "d",
+          "text": "le point I est dans le plan de ABC"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ . AC⃗ = 0 : ABC est rectangle en A, d'hypoténuse [BC]. Le cercle circonscrit à un triangle rectangle a pour diamètre l'hypoténuse : son centre est le milieu de [BC], ((1 + 3)/2 ; (0 + 2)/2 ; (−1 + 1)/2) = (2 ; 1 ; 0) = I, et son rayon BC/2 = 2√3/2 = √3 ✓. Le piège courant est de ne retenir qu'un des deux faits : le milieu de [BC] n'est équidistant de A que parce que l'angle en A est droit, et l'angle droit seul ne dit pas où est le centre. Être dans le plan est nécessaire, pas suffisant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1). Pour α réel, M_α est le point (2 ; 1 − α ; α). Pour α ≠ 0, on note V_α le volume du tétraèdre ABCM_α. Quelle est l'expression de V_α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2/3)|α|"
+        },
+        {
+          "id": "b",
+          "text": "(4/3)|α|"
+        },
+        {
+          "id": "c",
+          "text": "(8/3)|α|",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "(2√2/3)|α|"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le plan (ABC) a pour équation y − z − 1 = 0, donc d(M_α, (ABC)) = |1 − α − α − 1|/√2 = 2|α|/√2 = √2|α|. L'aire de ABC vaut ‖AB⃗ ∧ AC⃗‖/2 = ‖(0 ; −4 ; 4)‖/2 = 2√2. Alors V_α = (1/3) × 2√2 × √2|α| = (4/3)|α| ✓. Le piège courant est d'oublier la moitié dans l'aire du triangle, ce qui donne (8/3)|α|. Prendre |α| pour la hauteur, sans diviser par √2 ni compter le 2, donne (2√2/3)|α| ; (2/3)|α| divise une fois de trop par 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(1 ; 0 ; −1) et C(3 ; 2 ; 1). Pour α réel, M_α est le point (2 ; 1 − α ; α). Pour α ≠ 0, on note V_α le volume du tétraèdre ABCM_α. Pour quelles valeurs de α a-t-on V_α = 2√6/3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = −√6/2 ou α = √6/2"
+        },
+        {
+          "id": "b",
+          "text": "α = √6/2 seulement"
+        },
+        {
+          "id": "c",
+          "text": "α = −√6/4 ou α = √6/4"
+        },
+        {
+          "id": "d",
+          "text": "α = −√6/3 ou α = √6/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La hauteur vaut d(M_α, (ABC)) = √2|α|, avec (ABC) : y − z − 1 = 0, et l'aire de ABC vaut 2√2 ; donc V_α = (1/3) × 2√2 × √2|α| = (4/3)|α|. L'équation (4/3)|α| = 2√6/3 donne |α| = 2√6/4 = √6/2, soit α = −√6/2 ou α = √6/2 ✓. Le piège courant est d'oublier la valeur absolue et de ne garder que la solution positive. Diviser par 8 au lieu de 4 donne ±√6/4 ; oublier la moitié dans l'aire, (8/3)|α| = 2√6/3, mène aussi à ±√6/4. Les valeurs ±√6/3 viennent du rapport inversé, |α| = (4/3)/(2√6/3) = 2/√6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, M_α est le point (2 ; 1 − α ; α). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 4x − 2y + 2 = 0. Pour 0 < |α| < 1, où se trouve le point M_α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "à l'intérieur de la sphère S"
+        },
+        {
+          "id": "b",
+          "text": "sur la sphère S"
+        },
+        {
+          "id": "c",
+          "text": "à l'extérieur de la sphère S"
+        },
+        {
+          "id": "d",
+          "text": "au centre de la sphère S"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : (x − 2)² + (y − 1)² + z² = 4 + 1 − 2 = 3. S est la sphère de centre I(2 ; 1 ; 0) et de rayon √3. Or IM_α² = 0² + (−α)² + α² = 2α², et pour 0 < |α| < 1 on a 2α² < 2 < 3 : M_α est à l'intérieur de S ✓. Le piège courant est de comparer IM_α² au rayon √3 au lieu de R² = 3, ou de prendre la constante 2 pour R². M_α n'est au centre que pour α = 0, exclu ici.",
+      "difficulty": 3
+    }
+  ]
+}

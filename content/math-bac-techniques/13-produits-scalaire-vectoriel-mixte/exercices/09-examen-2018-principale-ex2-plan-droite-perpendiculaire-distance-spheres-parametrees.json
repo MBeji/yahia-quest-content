@@ -1,0 +1,179 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 2 ⭐⭐⭐ : produit vectoriel, plan, droite perpendiculaire, distance à un plan et sphères S_α",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; −1), B(2 ; 0 ; −2) et C(−1 ; 1 ; 1). Lequel de ces calculs prouve que A, B et C ne sont pas alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗ ∧ AC⃗ = (−5 ; 0 ; −5), vecteur non nul"
+        },
+        {
+          "id": "b",
+          "text": "AB⃗ ∧ AC⃗ = (−3 ; 0 ; −5), vecteur non nul"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ . AC⃗ = −2, réel non nul"
+        },
+        {
+          "id": "d",
+          "text": "AB = √6 et AC = 3, longueurs différentes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(1 ; −2 ; −1) et AC⃗(−2 ; −1 ; 2). Les composantes de AB⃗ ∧ AC⃗ sont (−2) × 2 − (−1) × (−1) = −5, puis (−1) × (−2) − 1 × 2 = 0, puis 1 × (−1) − (−2) × (−2) = −5 : AB⃗ ∧ AC⃗ = (−5 ; 0 ; −5) ✓. Ce vecteur est non nul, donc A, B, C ne sont pas alignés. Le piège courant est une faute de signe dans la première composante, −4 + 1 au lieu de −4 − 1, qui donne (−3 ; 0 ; −5) : la conclusion serait la même, mais le calcul est faux. Un produit scalaire non nul ou des longueurs différentes ne prouvent rien : des points alignés peuvent avoir AB⃗ . AC⃗ ≠ 0 et AB ≠ AC.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; −1), B(2 ; 0 ; −2) et C(−1 ; 1 ; 1), qui ne sont pas alignés. Quelle est une équation cartésienne du plan P passant par A, B et C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + z = 0"
+        },
+        {
+          "id": "b",
+          "text": "x − z − 2 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x − 2y − z + 2 = 0"
+        },
+        {
+          "id": "d",
+          "text": "3x + 5z + 2 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le vecteur AB⃗ ∧ AC⃗ = (−5 ; 0 ; −5) est normal à P, ainsi que (1 ; 0 ; 1). Le plan a donc une équation x + z + d = 0, et A donne 1 − 1 + d = 0, soit d = 0 : x + z = 0 ✓. Contrôle : B donne 2 − 2 = 0 et C donne −1 + 1 = 0. Le piège courant est une faute de signe dans le produit vectoriel : avec (−5 ; 0 ; 5), on obtient x − z − 2 = 0, qui passe par A mais pas par B. Prendre AB⃗ comme vecteur normal donne x − 2y − z + 2 = 0 ; partir du vecteur faux (−3 ; 0 ; −5) donne 3x + 5z + 2 = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation x + z = 0, le point A(1 ; 2 ; −1) et la droite Δ de représentation paramétrique x = α + 1 ; y = 2 ; z = α − 1 (α réel). Pourquoi la droite Δ est-elle perpendiculaire à P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "son vecteur directeur (1 ; 0 ; 1) est normal à P"
+        },
+        {
+          "id": "b",
+          "text": "elle passe par le point A, qui appartient à P"
+        },
+        {
+          "id": "c",
+          "text": "son vecteur directeur est orthogonal à AB⃗, pour B(2 ; 0 ; −2)",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "d",
+          "text": "elle est contenue dans le plan d'équation y = 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le vecteur directeur de Δ se lit sur les coefficients de α : u⃗(1 ; 0 ; 1). Le plan x + z = 0 a pour vecteur normal (1 ; 0 ; 1) : u⃗ est normal à P, donc Δ est perpendiculaire à P ✓, et elle le coupe en A (α = 0). Le piège courant est de se contenter d'une seule direction du plan : u⃗ . AB⃗ = 1 + 0 − 1 = 0 prouve seulement que Δ est orthogonale à (AB) ; il faut deux droites sécantes de P. Passer par un point de P ne dit rien de la direction ; être contenue dans le plan y = 2 non plus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation x + z = 0 et, pour α réel, le point I_α(α + 1 ; 2 ; α − 1). Quelle est la distance du point I_α au plan P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|α|"
+        },
+        {
+          "id": "b",
+          "text": "√2|α|"
+        },
+        {
+          "id": "c",
+          "text": "2|α|"
+        },
+        {
+          "id": "d",
+          "text": "2√2|α|"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On applique la formule de la distance : d(I_α, P) = |(α + 1) + (α − 1)|/√(1² + 0² + 1²) = |2α|/√2 = √2|α| ✓. Le piège courant est d'oublier le dénominateur, ce qui donne 2|α|. Diviser par 2, le carré de la norme, donne |α| ; multiplier par √2 au lieu de diviser donne 2√2|α|.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, S_α est la sphère de centre I_α(α + 1 ; 2 ; α − 1) et de rayon 2√2. Soit P le plan d'équation x + z = 0. Pour quelles valeurs de α la sphère S_α coupe-t-elle le plan P suivant un cercle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 < α < 2"
+        },
+        {
+          "id": "b",
+          "text": "−√2 < α < √2"
+        },
+        {
+          "id": "c",
+          "text": "−2√2 < α < 2√2"
+        },
+        {
+          "id": "d",
+          "text": "α < −2 ou α > 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La distance du centre au plan vaut d = |(α + 1) + (α − 1)|/√2 = √2|α|. La section est un cercle si et seulement si d < R, soit √2|α| < 2√2, c'est-à-dire |α| < 2 : −2 < α < 2 ✓. Pour |α| = 2 le plan est tangent, pour |α| > 2 il ne rencontre pas S_α. Le piège courant est d'oublier la division par √2 : 2|α| < 2√2 donne −√2 < α < √2. Diviser par 2 au lieu de √2 donne |α| < 2√2 . Enfin α < −2 ou α > 2 est la condition inverse d > R, pour laquelle le plan ne rencontre pas la sphère.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour α réel, S_α est la sphère de centre I_α(α + 1 ; 2 ; α − 1) et de rayon 2√2. Pour quelles valeurs de α le point B(2 ; 0 ; −2) appartient-il à la sphère S_α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = −1 ou α = 1"
+        },
+        {
+          "id": "b",
+          "text": "α = 1 seulement"
+        },
+        {
+          "id": "c",
+          "text": "α = −√3 ou α = √3"
+        },
+        {
+          "id": "d",
+          "text": "aucune valeur de α"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B est sur S_α si et seulement si I_αB² = R² = 8. Or I_αB² = (2 − α − 1)² + (0 − 2)² + (−2 − α + 1)² = (1 − α)² + 4 + (1 + α)² = 2α² + 6. Donc 2α² + 6 = 8, α² = 1, et α = −1 ou α = 1 ✓. Le piège courant est d'oublier le terme (0 − 2)² = 4 : 2α² + 2 = 8 donne α = ±√3. Comparer I_αB² au rayon 2√2 au lieu de son carré 8 donne 2α² + 6 = 2√2, sans solution ; garder seulement la racine positive oublie α = −1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S_1 a pour centre I_1(2 ; 2 ; 0) et pour rayon 2√2 ; le plan P a pour équation x + z = 0 et A est le point (1 ; 2 ; −1). Quelle est l'intersection de S_1 et de P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle de centre A et de rayon √6"
+        },
+        {
+          "id": "b",
+          "text": "le cercle de centre A et de rayon √2"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de centre I_1 et de rayon √6"
+        },
+        {
+          "id": "d",
+          "text": "le cercle de centre I_1 et de rayon √2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La distance du centre au plan vaut d = |2 + 0|/√2 = √2, inférieure à 2√2 : la section est un cercle. Son centre est le projeté de I_1 sur P ; or I_1A⃗ = (−1 ; 0 ; −1) est colinéaire au vecteur normal (1 ; 0 ; 1) et A est dans P, donc ce projeté est A. Le rayon vaut √(R² − d²) = √(8 − 2) = √6 ✓ ; contrôle : AB = √(1 + 4 + 1) = √6 pour le point B(2 ; 0 ; −2), qui est bien sur S_1 et dans P. Le piège courant est d'écrire r = R − d = 2√2 − √2 = √2. Le centre de la sphère I_1 n'est pas dans P (2 + 0 = 2 ≠ 0), il ne peut pas être le centre du cercle.",
+      "difficulty": 3
+    }
+  ]
+}

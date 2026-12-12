@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 3 ⭐⭐⭐ : arbre pondéré, formule de Bayes et espérance d'un bénéfice",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Une entreprise fabrique deux types de circuits électriques : 40 % sont de type A et 60 % de type B. Des statistiques ont prouvé que 2 % des circuits de type A et 1 % des circuits de type B présentent un défaut. On choisit un circuit au hasard ; A, B et D désignent les événements « le circuit est de type A », « le circuit est de type B » et « le circuit présente un défaut ». On complète l'arbre pondéré ci-dessous. Quelle probabilité faut-il écrire sur la branche qui va de B à D ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré à compléter : branche vers A portant 0,4, branche vers B vide ; de A et de B partent des branches vers D et D̅, celle de B vers D marquée d'un point d'interrogation</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">D</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">D̅</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">D</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">D̅</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,006"
+        },
+        {
+          "id": "b",
+          "text": "0,01"
+        },
+        {
+          "id": "c",
+          "text": "0,6"
+        },
+        {
+          "id": "d",
+          "text": "0,99"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une branche du second niveau porte une probabilité sachant l'événement du premier niveau. De B à D, c'est p(D/B), la proportion de circuits défectueux parmi ceux de type B : la branche porte 0,01 ✓. 0,006 est p(B ∩ D), la probabilité du chemin entier, produit des deux branches, qui s'écrit au bout du chemin ; 0,6 est p(B), qui va sur la branche du premier niveau ; et 0,99 est p(D̅/B), qui va sur l'autre branche issue de B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une entreprise fabrique deux types de circuits électriques : 40 % sont de type A et 60 % de type B. Des statistiques ont prouvé que 2 % des circuits de type A et 1 % des circuits de type B présentent un défaut. On choisit un circuit au hasard ; A, B et D désignent les événements « le circuit est de type A », « le circuit est de type B » et « le circuit présente un défaut ».\nQuelle est la probabilité p(D) qu'un circuit choisi au hasard présente un défaut ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,008"
+        },
+        {
+          "id": "b",
+          "text": "0,014"
+        },
+        {
+          "id": "c",
+          "text": "0,015",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "d",
+          "text": "0,016"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A et B forment une partition : p(D) = p(A) × p(D/A) + p(B) × p(D/B) = 0,4 × 0,02 + 0,6 × 0,01 = 0,008 + 0,006 = 0,014 ✓. La moyenne simple (0,02 + 0,01)/2 = 0,015 ne tient pas compte des proportions des deux types ; échanger les poids, 0,6 × 0,02 + 0,4 × 0,01 = 0,012 + 0,004, donne 0,016 ; et 0,008 ne garde que le chemin qui passe par A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise fabrique deux types de circuits électriques : 40 % sont de type A et 60 % de type B. Des statistiques ont prouvé que 2 % des circuits de type A et 1 % des circuits de type B présentent un défaut. On choisit un circuit au hasard ; A, B et D désignent les événements « le circuit est de type A », « le circuit est de type B » et « le circuit présente un défaut ». L'usine fabrique chaque semaine 10000 circuits. Tout circuit sans défaut est vendu et rapporte un bénéfice net de 0,3 dinar ; un circuit avec défaut est détruit et fait perdre 0,5 dinar à l'entreprise. On note G le bénéfice net, en dinars, réalisé sur un circuit choisi au hasard. Quelle est la loi de G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G = 0,3 avec la probabilité p(D), G = −0,5 avec la probabilité 1 − p(D)"
+        },
+        {
+          "id": "b",
+          "text": "G = 0,3 avec la probabilité 1 − p(D), G = 0,5 avec la probabilité p(D)"
+        },
+        {
+          "id": "c",
+          "text": "G = 0,3 avec la probabilité p(D), G = 0,5 avec la probabilité 1 − p(D)"
+        },
+        {
+          "id": "d",
+          "text": "G = 0,3 avec la probabilité 1 − p(D), G = −0,5 avec la probabilité p(D)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un circuit sans défaut, événement D̅ de probabilité 1 − p(D), est vendu : G = 0,3. Un circuit défectueux, événement D, est détruit et fait perdre 0,5 dinar : une perte est un bénéfice négatif, donc G = −0,5. La loi associe ainsi la valeur 0,3 à la probabilité 1 − p(D) et la valeur −0,5 à la probabilité p(D) ✓. Écrire G = 0,5 compte la perte comme un gain ; attacher p(D) à la valeur 0,3 échange les deux issues, alors que la plupart des circuits sont sans défaut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise fabrique deux types de circuits électriques : 40 % sont de type A et 60 % de type B. Des statistiques ont prouvé que 2 % des circuits de type A et 1 % des circuits de type B présentent un défaut. On choisit un circuit au hasard ; A, B et D désignent les événements « le circuit est de type A », « le circuit est de type B » et « le circuit présente un défaut ».\nUn circuit choisi au hasard présente un défaut. Quelle est la probabilité qu'il soit de type A, arrondie à 10⁻³ près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,008"
+        },
+        {
+          "id": "b",
+          "text": "0,4"
+        },
+        {
+          "id": "c",
+          "text": "0,429"
+        },
+        {
+          "id": "d",
+          "text": "0,571"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(A/D) = p(A ∩ D)/p(D). On a p(A ∩ D) = 0,4 × 0,02 = 0,008 et p(D) = 0,008 + 0,6 × 0,01 = 0,014, donc p(A/D) = 0,008/0,014 = 4/7 ≈ 0,571 ✓. Un circuit défectueux vient donc plus souvent du type A, bien que ce type ne représente que 40 % de la production : son taux de défaut est le double. 0,429 ≈ 3/7 est p(B/D), la probabilité du type B ; 0,008 est l'intersection, non divisée par p(D) ; et 0,4 garde p(A), comme si le défaut n'apportait aucune information.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise fabrique deux types de circuits électriques : 40 % sont de type A et 60 % de type B. Des statistiques ont prouvé que 2 % des circuits de type A et 1 % des circuits de type B présentent un défaut. On choisit un circuit au hasard ; A, B et D désignent les événements « le circuit est de type A », « le circuit est de type B » et « le circuit présente un défaut ». L'usine fabrique chaque semaine 10000 circuits. Tout circuit sans défaut est vendu et rapporte un bénéfice net de 0,3 dinar ; un circuit avec défaut est détruit et fait perdre 0,5 dinar à l'entreprise. Quel bénéfice moyen, en dinars, l'entreprise réalise-t-elle chaque semaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2888"
+        },
+        {
+          "id": "b",
+          "text": "2930"
+        },
+        {
+          "id": "c",
+          "text": "2958"
+        },
+        {
+          "id": "d",
+          "text": "3000"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "D'abord p(D) = 0,4 × 0,02 + 0,6 × 0,01 = 0,014. Le bénéfice G d'un circuit vaut 0,3 avec la probabilité 0,986 et −0,5 avec la probabilité 0,014, donc E(G) = 0,3 × 0,986 + (−0,5) × 0,014 = 0,2958 − 0,007 = 0,2888 dinar par circuit. Sur 10000 circuits, le bénéfice moyen est 10000 × E(G) = 2888 dinars ✓. 3000 = 10000 × 0,3 oublie les circuits défectueux ; 2958 compte les ventes des circuits sans défaut mais oublie la perte des circuits détruits ; 2930 = 3000 − 0,5 × 140 retire la perte des 140 circuits défectueux en comptant pourtant leur vente.",
+      "difficulty": 3
+    }
+  ]
+}

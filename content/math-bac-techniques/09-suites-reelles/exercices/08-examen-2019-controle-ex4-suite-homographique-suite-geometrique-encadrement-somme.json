@@ -1,0 +1,203 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 4 ⭐⭐⭐ : suite homographique, suite géométrique associée, encadrement par passage aux inverses et somme des termes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn démontre par récurrence que 0 < uₙ < 1 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 0 < uₙ < 1, alors 2 − uₙ > 0 donne uₙ₊₁ > 0, et uₙ < 2 − uₙ donne uₙ₊₁ < 1."
+        },
+        {
+          "id": "b",
+          "text": "Si 0 < uₙ < 1, le quotient uₙ/(2 − uₙ) d'un nombre de ]0 ; 1[ par un nombre positif est dans ]0 ; 1[."
+        },
+        {
+          "id": "c",
+          "text": "Si 0 < uₙ₊₁ < 1, alors 0 < uₙ/(2 − uₙ) < 1, donc 0 < uₙ < 2 − uₙ, d'où 0 < uₙ < 1."
+        },
+        {
+          "id": "d",
+          "text": "Les termes u₀ = 1/2, u₁ = 1/3 et u₂ = 1/5 sont dans ]0 ; 1[, donc tous les termes uₙ y sont."
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si 0 < uₙ < 1, le dénominateur 2 − uₙ est strictement positif, donc uₙ₊₁ = uₙ/(2 − uₙ) > 0. De plus, uₙ₊₁ < 1 équivaut, en multipliant par 2 − uₙ > 0, à uₙ < 2 − uₙ, soit uₙ < 1, ce qui est l'hypothèse : 0 < uₙ₊₁ < 1 ✓. Le piège courant : croire qu'un numérateur entre 0 et 1 divisé par un nombre positif reste entre 0 et 1 (0,5/0,1 = 5) ; remonter de uₙ₊₁ à uₙ démontre l'implication à l'envers ; et trois termes calculés ne remplacent pas l'hérédité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn sait que 0 < uₙ < 1 pour tout n. Que vaut uₙ₊₁ − uₙ, et quel est le sens de variation de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = uₙ(1 − uₙ)/(2 − uₙ), positif : (uₙ) est croissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = uₙ(uₙ − 1)/(2 − uₙ), positif : (uₙ) est croissante"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = uₙ(uₙ − 1)/(2 − uₙ), négatif : (uₙ) est décroissante"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = uₙ(1 − uₙ)/(2 − uₙ), négatif : (uₙ) est décroissante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ − uₙ = uₙ/(2 − uₙ) − uₙ = (uₙ − uₙ(2 − uₙ))/(2 − uₙ) = (uₙ² − uₙ)/(2 − uₙ) = uₙ(uₙ − 1)/(2 − uₙ). Avec 0 < uₙ < 1 : uₙ > 0, uₙ − 1 < 0 et 2 − uₙ > 0, donc la différence est négative et (uₙ) est décroissante ✓. Le piège courant : calculer uₙ − uₙ₊₁ au lieu de uₙ₊₁ − uₙ, ce qui change le signe ; ou se tromper sur le signe du facteur uₙ − 1, négatif puisque uₙ < 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn pose vₙ = uₙ/(1 − uₙ). Quelle expression de vₙ₊₁ en fonction de uₙ est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ₊₁ = uₙ/(1 − uₙ)"
+        },
+        {
+          "id": "b",
+          "text": "vₙ₊₁ = uₙ/(2 − 2uₙ)"
+        },
+        {
+          "id": "c",
+          "text": "vₙ₊₁ = uₙ/2"
+        },
+        {
+          "id": "d",
+          "text": "vₙ₊₁ = 2uₙ/(1 − uₙ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 − uₙ₊₁ = 1 − uₙ/(2 − uₙ) = (2 − uₙ − uₙ)/(2 − uₙ) = (2 − 2uₙ)/(2 − uₙ). Donc vₙ₊₁ = uₙ₊₁/(1 − uₙ₊₁) = [uₙ/(2 − uₙ)] × [(2 − uₙ)/(2 − 2uₙ)] = uₙ/(2 − 2uₙ) ✓, soit (1/2) × uₙ/(1 − uₙ) = (1/2)vₙ : (vₙ) est géométrique de raison 1/2. Le piège courant : écrire 1 − uₙ₊₁ = (1 − uₙ)/(2 − uₙ), sans réduire 1 au dénominateur 2 − uₙ, ce qui donne uₙ/(1 − uₙ) ; ajouter uₙ au lieu de le retrancher, ce qui donne 1 − uₙ₊₁ = 2/(2 − uₙ) puis uₙ/2 ; ou retourner le rapport 1/2 en 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et uₙ₊₁ = uₙ/(2 − uₙ). La suite (vₙ), définie par vₙ = uₙ/(1 − uₙ), est géométrique de raison 1/2. Quelle est l'expression de uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(1 + 2ⁿ⁺¹)"
+        },
+        {
+          "id": "b",
+          "text": "2ⁿ/(1 + 2ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "(1/2)ⁿ − (1/4)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "1/(1 + 2ⁿ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v₀ = u₀/(1 − u₀) = (1/2)/(1/2) = 1, donc vₙ = (1/2)ⁿ. De vₙ = uₙ/(1 − uₙ), on tire vₙ − vₙuₙ = uₙ, soit uₙ = vₙ/(1 + vₙ) = (1/2)ⁿ/(1 + (1/2)ⁿ) = 1/(2ⁿ + 1) en multipliant numérateur et dénominateur par 2ⁿ ✓. Contrôle : la formule donne u₁ = 1/3, et u₀/(2 − u₀) = (1/2)/(3/2) = 1/3. Le piège courant : prendre v₀ = u₀ = 1/2 donne vₙ = (1/2)ⁿ⁺¹ et 1/(1 + 2ⁿ⁺¹) ; écrire uₙ = 1/(1 + vₙ) donne 2ⁿ/(1 + 2ⁿ), qui vaut bien 1/2 pour n = 0 mais 2/3 pour n = 1 ; et uₙ = vₙ(1 − vₙ) ne résout pas l'équation vₙ = uₙ/(1 − uₙ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (vₙ) est géométrique, de premier terme v₀ = 1 et de raison 1/2. On pose S′ₙ = v₀ + v₁ + … + vₙ. Que vaut S′ₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − (1/2)ⁿ⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "1 − (1/2)ⁿ⁺¹"
+        },
+        {
+          "id": "c",
+          "text": "2 − (1/2)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "(2/3)(1 − (1/2)ⁿ⁺¹)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "S′ₙ compte n + 1 termes : S′ₙ = (1 − (1/2)ⁿ⁺¹)/(1 − 1/2) = 2(1 − (1/2)ⁿ⁺¹) = 2 − (1/2)ⁿ ✓, c'est-à-dire 2 − vₙ. Contrôle : S′₁ = 1 + 1/2 = 3/2 = 2 − 1/2. Le piège courant : compter n termes au lieu de n + 1 donne 2 − (1/2)ⁿ⁻¹ ; oublier de diviser par 1 − q donne 1 − (1/2)ⁿ⁺¹ ; diviser par 1 + q au lieu de 1 − q donne (2/3)(1 − (1/2)ⁿ⁺¹).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn sait que (uₙ) est décroissante et que 0 < uₙ < 1 pour tout n ; elle converge donc vers un réel ℓ. Que vaut ℓ, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = 1 : en simplifiant par ℓ, l'égalité ℓ = ℓ/(2 − ℓ) donne 2 − ℓ = 1."
+        },
+        {
+          "id": "b",
+          "text": "ℓ = 0 : l'égalité ℓ = ℓ/(2 − ℓ) a pour solutions 0 et 1, et ℓ ≤ u₀ = 1/2 exclut 1."
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 1/2 : une suite décroissante converge vers son premier terme u₀ = 1/2."
+        },
+        {
+          "id": "d",
+          "text": "ℓ = 1 : l'égalité ℓ = ℓ/(2 − ℓ) a pour solutions 0 et 1, et 1 est un majorant de (uₙ)."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction x ↦ x/(2 − x) est continue en ℓ, qui est compris entre 0 et 1 ; donc ℓ = ℓ/(2 − ℓ), soit ℓ(2 − ℓ) = ℓ, c'est-à-dire ℓ(1 − ℓ) = 0 : ℓ = 0 ou ℓ = 1. La suite étant décroissante, uₙ ≤ u₀ = 1/2 pour tout n, donc ℓ ≤ 1/2 : seule la valeur ℓ = 0 convient ✓. Le piège courant : diviser par ℓ sans savoir qu'il est non nul fait perdre la solution 0 ; une suite décroissante est majorée par son premier terme, elle ne converge pas vers lui ; et 1, majorant de la suite, n'est pas pour autant sa limite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n ∈ ℕ, uₙ = 1/(1 + 2ⁿ) et vₙ = (1/2)ⁿ ; de plus, 2ⁿ ≤ 2ⁿ + 1 ≤ 2ⁿ⁺¹. Quel encadrement de uₙ en découle, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les inverses de nombres positifs se rangent dans l'ordre contraire : (1/2)vₙ ≤ uₙ ≤ vₙ."
+        },
+        {
+          "id": "b",
+          "text": "Les inverses de nombres positifs se rangent dans le même ordre : vₙ ≤ uₙ ≤ (1/2)vₙ.",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "c",
+          "text": "Les inverses de nombres strictement positifs se rangent dans l'ordre contraire : 2vₙ ≤ uₙ ≤ vₙ."
+        },
+        {
+          "id": "d",
+          "text": "Les inverses de nombres positifs se rangent dans le même ordre : vₙ ≤ uₙ ≤ 2vₙ."
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les nombres 2ⁿ, 2ⁿ + 1 et 2ⁿ⁺¹ sont strictement positifs, et la fonction inverse est décroissante sur ]0 ; +∞[ : 1/2ⁿ⁺¹ ≤ 1/(2ⁿ + 1) ≤ 1/2ⁿ. Or 1/2ⁿ = (1/2)ⁿ = vₙ et 1/2ⁿ⁺¹ = (1/2) × (1/2)ⁿ = (1/2)vₙ : (1/2)vₙ ≤ uₙ ≤ vₙ ✓. Le piège courant : garder l'ordre en passant aux inverses ; ou écrire 1/2ⁿ⁺¹ = 2vₙ, alors que 2ⁿ⁺¹ = 2 × 2ⁿ place le facteur 2 au dénominateur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose Sₙ = u₀ + u₁ + … + uₙ et S′ₙ = v₀ + v₁ + … + vₙ. Pour tout n ∈ ℕ,\n(1/2)S′ₙ ≤ Sₙ ≤ S′ₙ\navec S′ₙ = 2 − (1/2)ⁿ, et la suite (Sₙ) est croissante. Que peut-on dire de sa limite L ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle existe, et L = 2 par le théorème des gendarmes."
+        },
+        {
+          "id": "b",
+          "text": "Elle existe, et L = 3/2, moyenne des deux bornes 1 et 2."
+        },
+        {
+          "id": "c",
+          "text": "Elle existe, et L est compris entre 1/2 et 1."
+        },
+        {
+          "id": "d",
+          "text": "Elle existe, et L est compris entre 1 et 2."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sₙ ≤ S′ₙ = 2 − (1/2)ⁿ < 2 : la suite (Sₙ), croissante et majorée par 2, converge vers un réel L. Comme (1/2)ⁿ tend vers 0, S′ₙ tend vers 2 ; en passant à la limite dans (1/2)S′ₙ ≤ Sₙ ≤ S′ₙ, on obtient (1/2) × 2 ≤ L ≤ 2, soit 1 ≤ L ≤ 2 ✓. Le piège courant : invoquer les gendarmes alors que les deux bornes ont des limites différentes, 1 et 2 : on obtient un encadrement de L, pas sa valeur, et rien ne dit qu'il s'agit de la moyenne des bornes ; prendre 1 pour limite de S′ₙ (en oubliant de diviser par 1 − q) donne l'encadrement faux entre 1/2 et 1.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 3 ⭐⭐⭐ : série double, coefficient de corrélation linéaire, droites de régression et prévisions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Une société de distribution de produits cosmétiques dispose d'un parc de voitures de même type. Une étude statistique sur sept voitures du parc relève, pour chacune, le kilométrage total parcouru xᵢ, en kilomètres : 100000 ; 140000 ; 180000 ; 220000 ; 250000 ; 290000 ; 350000, et la consommation yᵢ, en litres pour 100 kilomètres, dans le même ordre : 5,6 ; 5,7 ; 6,1 ; 6,8 ; 7,1 ; 7,5 ; 8,1. On note (X, Y) cette série double. Le nuage de points de la série est représenté ci-dessous. Pour cette série, on a calculé X̄ ≈ 218571,43 ; Ȳ = 6,7 ; V(X) ≈ 6,4408 × 10⁹ ; V(Y) ≈ 0,762857 et Cov(X, Y) ≈ 69428,57. Quelle est la valeur du coefficient de corrélation linéaire r, arrondie au centième, et que peut-on en conclure ?\n<svg viewBox=\"0 0 340 236\"><title>Nuage des sept points (kilométrage, consommation), du point (100000 ; 5,6) au point (350000 ; 8,1)</title><line x1=\"84.0\" y1=\"196\" x2=\"84.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"118.0\" y1=\"196\" x2=\"118.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"152.0\" y1=\"196\" x2=\"152.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"196\" x2=\"186.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"196\" x2=\"220.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"254.0\" y1=\"196\" x2=\"254.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"288.0\" y1=\"196\" x2=\"288.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"196\" x2=\"322.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"156.0\" x2=\"322\" y2=\"156.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"116.0\" x2=\"322\" y2=\"116.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"76.0\" x2=\"322\" y2=\"76.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"36.0\" x2=\"322\" y2=\"36.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"196\" x2=\"330\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"196\" x2=\"50\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50.0\" y1=\"196\" x2=\"50.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"50.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0</text><line x1=\"118.0\" y1=\"196\" x2=\"118.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"118.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">100000</text><line x1=\"186.0\" y1=\"196\" x2=\"186.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">200000</text><line x1=\"254.0\" y1=\"196\" x2=\"254.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"254.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">300000</text><line x1=\"322.0\" y1=\"196\" x2=\"322.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">400000</text><line x1=\"46\" y1=\"196.0\" x2=\"50\" y2=\"196.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"200.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">5</text><line x1=\"46\" y1=\"156.0\" x2=\"50\" y2=\"156.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"160.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">6</text><line x1=\"46\" y1=\"116.0\" x2=\"50\" y2=\"116.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"120.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">7</text><line x1=\"46\" y1=\"76.0\" x2=\"50\" y2=\"76.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"80.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">8</text><line x1=\"46\" y1=\"36.0\" x2=\"50\" y2=\"36.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"40.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">9</text><text x=\"324\" y=\"228\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">kilométrage (km)</text><text x=\"56\" y=\"22\" text-anchor=\"start\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">consommation (L pour 100 km)</text><circle cx=\"118.0\" cy=\"172.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"145.2\" cy=\"168.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"172.4\" cy=\"152.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"199.6\" cy=\"124.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"220.0\" cy=\"112.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"247.2\" cy=\"96.0\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"288.0\" cy=\"72.0\" r=\"4\" fill=\"#0f6e56\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "r ≈ 0,98 ; comme 0,75 ≤ |r| ≤ 1, un ajustement affine est justifié"
+        },
+        {
+          "id": "b",
+          "text": "r ≈ 0,98 ; comme r ≠ 1, les points ne sont pas alignés et aucun ajustement affine n'est justifié"
+        },
+        {
+          "id": "c",
+          "text": "r ≈ 0,99 ; comme r ≠ 1, les points ne sont pas alignés et aucun ajustement affine n'est justifié"
+        },
+        {
+          "id": "d",
+          "text": "r ≈ 0,99 ; comme 0,75 ≤ |r| ≤ 1, un ajustement affine est justifié"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "r = Cov(X, Y)/(σ(X) × σ(Y)) = 69428,57/√(6,4408 × 10⁹ × 0,762857) ≈ 69428,57/70096 ≈ 0,99. Comme 0,75 ≤ |r| ≤ 1, la corrélation linéaire est forte et un ajustement affine est justifié ✓. La valeur 0,98 ≈ Cov²/(V(X) × V(Y)) est r², obtenue en oubliant la racine carrée : elle divise par les variances au lieu des écarts-types. Un ajustement affine n'exige pas des points exactement alignés, ce qui donnerait |r| = 1 : il suffit que |r| atteigne le seuil 0,75.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société de distribution de produits cosmétiques dispose d'un parc de voitures de même type. Une étude statistique sur sept voitures du parc relève, pour chacune, le kilométrage total parcouru xᵢ, en kilomètres : 100000 ; 140000 ; 180000 ; 220000 ; 250000 ; 290000 ; 350000, et la consommation yᵢ, en litres pour 100 kilomètres, dans le même ordre : 5,6 ; 5,7 ; 6,1 ; 6,8 ; 7,1 ; 7,5 ; 8,1. On note (X, Y) cette série double. Pour cette série, on a calculé X̄ ≈ 218571,43 ; Ȳ = 6,7 ; V(X) ≈ 6,4408 × 10⁹ ; V(Y) ≈ 0,762857 et Cov(X, Y) ≈ 69428,57. Quelle est une équation de la droite de régression de Y en X, coefficients arrondis ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y ≈ 1,078 × 10⁻⁵ x + 6,7"
+        },
+        {
+          "id": "b",
+          "text": "y ≈ 1,078 × 10⁻⁴ x + 6,7"
+        },
+        {
+          "id": "c",
+          "text": "y ≈ 1,078 × 10⁻⁵ x + 4,344"
+        },
+        {
+          "id": "d",
+          "text": "y ≈ 1,078 × 10⁻⁴ x + 4,344",
+          "misconceptionTag": "math.num.notation-scientifique-exposant-decale"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite de régression de Y en X a pour équation y = ax + b avec a = Cov(X, Y)/V(X) ≈ 69428,57/(6,4408 × 10⁹) ≈ 1,078 × 10⁻⁵ et b = Ȳ − aX̄ ≈ 6,7 − 1,078 × 10⁻⁵ × 218571,43 ≈ 6,7 − 2,356 = 4,344. L'équation est donc celle d'ordonnée à l'origine 4,344 et de pente 1,078 × 10⁻⁵, qui passe bien par le point moyen G(218571,43 ; 6,7) ✓. Prendre b = Ȳ = 6,7 oublie le terme aX̄ ; une pente de 1,078 × 10⁻⁴ décale d'un rang l'exposant de 10, et la droite ne passerait plus par G.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société de distribution de produits cosmétiques dispose d'un parc de voitures de même type. Une étude statistique sur sept voitures du parc relève, pour chacune, le kilométrage total parcouru xᵢ, en kilomètres : 100000 ; 140000 ; 180000 ; 220000 ; 250000 ; 290000 ; 350000, et la consommation yᵢ, en litres pour 100 kilomètres, dans le même ordre : 5,6 ; 5,7 ; 6,1 ; 6,8 ; 7,1 ; 7,5 ; 8,1. On note (X, Y) cette série double. Pour cette série, on a calculé X̄ ≈ 218571,43 ; Ȳ = 6,7 ; V(X) ≈ 6,4408 × 10⁹ ; V(Y) ≈ 0,762857 et Cov(X, Y) ≈ 69428,57. Quelle est une équation de la droite de régression de X en Y, coefficients arrondis à l'unité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≈ 91011 y + 218571"
+        },
+        {
+          "id": "b",
+          "text": "x ≈ 79491 y − 314017",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "c",
+          "text": "x ≈ 91011 y + 828347"
+        },
+        {
+          "id": "d",
+          "text": "x ≈ 91011 y − 391204"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite de régression de X en Y a pour équation x = a'y + b' avec a' = Cov(X, Y)/V(Y) ≈ 69428,57/0,762857 ≈ 91011,24 et b' = X̄ − a'Ȳ ≈ 218571,43 − 91011,24 × 6,7 ≈ 218571,43 − 609775,3 ≈ −391204. D'où l'équation de pente 91011 et d'ordonnée à l'origine −391204 ✓. Prendre b' = X̄ oublie le terme a'Ȳ ; l'ajouter au lieu de le retrancher donne +828347 ; et diviser la covariance par l'écart-type σ(Y) ≈ 0,8734 au lieu de la variance V(Y) donne la pente 79491.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société de distribution de produits cosmétiques dispose d'un parc de voitures de même type. Une étude statistique sur sept voitures du parc relève, pour chacune, le kilométrage total parcouru xᵢ, en kilomètres : 100000 ; 140000 ; 180000 ; 220000 ; 250000 ; 290000 ; 350000, et la consommation yᵢ, en litres pour 100 kilomètres, dans le même ordre : 5,6 ; 5,7 ; 6,1 ; 6,8 ; 7,1 ; 7,5 ; 8,1. On note (X, Y) cette série double. Pour cette série, on a calculé X̄ ≈ 218571,43 ; Ȳ = 6,7 ; V(X) ≈ 6,4408 × 10⁹ ; V(Y) ≈ 0,762857 et Cov(X, Y) ≈ 69428,57. Quelle consommation, en litres pour 100 kilomètres et arrondie au centième, peut-on estimer pour un kilométrage total parcouru de 400000 kilomètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,31"
+        },
+        {
+          "id": "b",
+          "text": "8,66"
+        },
+        {
+          "id": "c",
+          "text": "8,69"
+        },
+        {
+          "id": "d",
+          "text": "11,01"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On prévoit Y à partir de X : on utilise la droite de régression de Y en X, y = ax + b avec a = Cov(X, Y)/V(X) ≈ 1,078 × 10⁻⁵ et b = Ȳ − aX̄ ≈ 4,344. Pour x = 400000, y ≈ 1,078 × 10⁻⁵ × 400000 + 4,344 ≈ 4,312 + 4,344, soit environ 8,66 litres pour 100 kilomètres ✓. Retourner la droite de X en Y, (400000 + 391204)/91011, donne environ 8,69 : cette droite sert à prévoir X, pas Y. 4,31 oublie l'ordonnée à l'origine b ; et 11,01 la remplace par Ȳ = 6,7.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société de distribution de produits cosmétiques dispose d'un parc de voitures de même type. Une étude statistique sur sept voitures du parc relève, pour chacune, le kilométrage total parcouru xᵢ, en kilomètres : 100000 ; 140000 ; 180000 ; 220000 ; 250000 ; 290000 ; 350000, et la consommation yᵢ, en litres pour 100 kilomètres, dans le même ordre : 5,6 ; 5,7 ; 6,1 ; 6,8 ; 7,1 ; 7,5 ; 8,1. On note (X, Y) cette série double. Pour cette série, on a calculé X̄ ≈ 218571,43 ; Ȳ = 6,7 ; V(X) ≈ 6,4408 × 10⁹ ; V(Y) ≈ 0,762857 et Cov(X, Y) ≈ 69428,57. La société renouvelle une voiture lorsque sa consommation dépasse 8,5 litres pour 100 kilomètres. À partir de quel kilométrage total parcouru, en milliers de kilomètres et arrondi à l'unité, peut-on estimer qu'elle renouvelle la voiture ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "382"
+        },
+        {
+          "id": "b",
+          "text": "386"
+        },
+        {
+          "id": "c",
+          "text": "774"
+        },
+        {
+          "id": "d",
+          "text": "1165"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On cherche X à partir de Y : on utilise la droite de régression de X en Y, x = a'y + b' avec a' = Cov(X, Y)/V(Y) ≈ 91011,24 et b' = X̄ − a'Ȳ ≈ −391204. Pour y = 8,5, x ≈ 91011,24 × 8,5 − 391204 ≈ 773596 − 391204 = 382392 kilomètres, soit environ 382 milliers de kilomètres ✓. Résoudre 8,5 = 1,078 × 10⁻⁵ x + 4,344 sur la droite de Y en X donne environ 386 milliers : c'est retourner la droite de Y en X, alors qu'elle sert à prévoir Y et que la droite de X en Y sert à prévoir X. 774 oublie le terme b' ; et 1165 l'ajoute au lieu de le retrancher.",
+      "difficulty": 3
+    }
+  ]
+}

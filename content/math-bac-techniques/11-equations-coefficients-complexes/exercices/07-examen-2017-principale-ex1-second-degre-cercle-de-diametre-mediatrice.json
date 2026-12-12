@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 1 ⭐⭐⭐ : Second degré, cercle de diamètre [AB] et médiatrice",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z² + z + 2 + i√2 = 0\nQue vaut son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = −8 − 4i√2"
+        },
+        {
+          "id": "b",
+          "text": "Δ = −7 − 4i√2"
+        },
+        {
+          "id": "c",
+          "text": "Δ = −1 − i√2"
+        },
+        {
+          "id": "d",
+          "text": "Δ = 9 + 4i√2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ici a = 1, b = 1 et c = 2 + i√2. Donc Δ = b² − 4ac = 1 − 4(2 + i√2) = 1 − 8 − 4i√2 = −7 − 4i√2 ✓. Le sujet fait remarquer que Δ = (1 − 2i√2)², ce qui livre une racine carrée de Δ. Le piège courant : oublier le facteur 4 donne 1 − 2 − i√2 = −1 − i√2 ; ajouter 4ac au lieu de le retrancher donne 1 + 8 + 4i√2 = 9 + 4i√2 ; oublier le terme b² = 1 donne −8 − 4i√2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A et B sont les points d'affixes z_A = −i√2 et z_B = −1 + i√2, et (𝒞) est le cercle de diamètre [AB]. Quels sont son centre et son rayon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Centre d'affixe −1/2 + i√2 et rayon 3"
+        },
+        {
+          "id": "b",
+          "text": "Centre d'affixe −1/2 + i√2 et rayon 3/2",
+          "misconceptionTag": "math.vec.milieu-difference-au-lieu-de-somme"
+        },
+        {
+          "id": "c",
+          "text": "Centre d'affixe −1/2 et rayon 3"
+        },
+        {
+          "id": "d",
+          "text": "Centre d'affixe −1/2 et rayon 3/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le centre est le milieu de [AB] : (z_A + z_B)/2 = (−1 + i√2 − i√2)/2 = −1/2. Le rayon est AB/2 avec AB = |z_B − z_A| = |−1 + 2i√2| = √(1 + 8) = 3, soit 3/2. Le cercle (𝒞) a donc pour centre le point d'affixe −1/2 et pour rayon 3/2 ✓. Le piège courant : prendre la demi-différence (z_B − z_A)/2 = −1/2 + i√2 pour le milieu ; prendre le diamètre AB = 3 pour le rayon ; l'option qui combine ces deux fautes est fausse deux fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C sont les points d'affixes z_A = −i√2, z_B = −1 + i√2 et z_C = z̄_A. Que vaut le quotient (z_A − z_C)/(z_B − z_C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2i√2"
+        },
+        {
+          "id": "b",
+          "text": "−i√2/4"
+        },
+        {
+          "id": "c",
+          "text": "2√2"
+        },
+        {
+          "id": "d",
+          "text": "2i√2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a z_C = z̄_A = i√2. Alors z_A − z_C = −2i√2 et z_B − z_C = −1, donc le quotient vaut −2i√2/(−1) = 2i√2 ✓. C'est un imaginaire pur non nul : (CA) ⊥ (CB), donc l'angle AĈB est droit et C est sur le cercle de diamètre [AB]. Le piège courant : oublier le signe du dénominateur −1 donne −2i√2 ; calculer le quotient inverse donne −1/(−2i√2) = 1/(2i√2) = −i√2/4 ; perdre le facteur i donne 2√2, un réel, qui traduirait à tort un alignement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et B sont les points d'affixes z_A = −i√2 et z_B = −1 + i√2. À tout point M d'affixe z, distinct de A et de B, on associe le point d'affixe z′ = (z + 1 − i√2)/(z + i√2). Si |z′| = 1, où se trouve le point M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur la médiatrice du segment [AB], car MB = MA"
+        },
+        {
+          "id": "b",
+          "text": "Sur le cercle de diamètre [AB], car (MA) ⊥ (MB)"
+        },
+        {
+          "id": "c",
+          "text": "Sur le cercle de centre A et de rayon 1, car AM = 1"
+        },
+        {
+          "id": "d",
+          "text": "Sur le cercle de centre O et de rayon 1, car OM = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On reconnaît z + 1 − i√2 = z − z_B et z + i√2 = z − z_A, donc z′ = (z − z_B)/(z − z_A) et |z′| = MB/MA. La condition |z′| = 1 donne MB = MA : M est sur la médiatrice de [AB] ✓. Le piège courant : un quotient imaginaire pur, et non de module 1, traduirait (MA) ⊥ (MB) et le cercle de diamètre [AB] ; lire |z′| = 1 comme |z − z_A| = 1 ou comme |z| = 1 oublie que z′ est un quotient de deux distances.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A et B sont les points d'affixes z_A = −i√2 et z_B = −1 + i√2, (𝒞) est le cercle de diamètre [AB] et Δ la médiatrice de [AB]. Le point E d'affixe z_E = (√2 − 1/2) + (1/2)i vérifie (z_E + 1 − i√2)/(z_E + i√2) = −i. Qu'en déduit-on pour le point E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E est sur (𝒞), mais pas sur Δ"
+        },
+        {
+          "id": "b",
+          "text": "E est sur Δ, mais pas sur (𝒞)"
+        },
+        {
+          "id": "c",
+          "text": "E est à la fois sur (𝒞) et sur Δ"
+        },
+        {
+          "id": "d",
+          "text": "E n'est ni sur (𝒞), ni sur la médiatrice Δ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le quotient vaut (z_E − z_B)/(z_E − z_A) = −i. Il est imaginaire pur non nul, donc (EA) ⊥ (EB) et E est sur le cercle (𝒞) de diamètre [AB] ; il a pour module |−i| = 1, donc EB = EA et E est sur la médiatrice Δ. E est un point d'intersection de Δ et de (𝒞) ✓. Le piège courant : ne lire que l'une des deux informations portées par −i (son caractère imaginaire pur, ou son module 1) ; seul un quotient réel traduirait l'alignement de E, A et B.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A et B sont les points d'affixes z_A = −i√2 et z_B = −1 + i√2, (𝒞) est le cercle de diamètre [AB] et Δ la médiatrice de [AB]. La droite Δ coupe (𝒞) en deux points, dont E d'affixe z_E = (√2 − 1/2) + (1/2)i. Quelle est l'affixe de l'autre point d'intersection F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1/2 − √2) + (1/2)i"
+        },
+        {
+          "id": "b",
+          "text": "(1/2 − √2) − (1/2)i"
+        },
+        {
+          "id": "c",
+          "text": "(−1/2 − √2) − (1/2)i"
+        },
+        {
+          "id": "d",
+          "text": "(√2 − 1/2) − (1/2)i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La médiatrice Δ passe par le milieu Ω de [AB], qui est le centre de (𝒞) : z_Ω = (z_A + z_B)/2 = −1/2. Les deux points communs à Δ et (𝒞) sont donc diamétralement opposés, et Ω est le milieu de [EF] : z_F = 2z_Ω − z_E = −1 − (√2 − 1/2) − (1/2)i = (−1/2 − √2) − (1/2)i ✓. Le piège courant : le conjugué (√2 − 1/2) − (1/2)i est le symétrique de E par rapport à l'axe des réels, il est sur (𝒞) mais pas sur Δ ; l'opposé (1/2 − √2) − (1/2)i est le symétrique de E par rapport à O ; oublier de changer le signe de la partie imaginaire de z_E dans 2z_Ω − z_E donne (−1/2 − √2) + (1/2)i, un point de (𝒞) qui n'est pas sur Δ.",
+      "difficulty": 3
+    }
+  ]
+}

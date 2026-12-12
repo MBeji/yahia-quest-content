@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 4 ⭐⭐⭐ : x ↦ (x + ln x)/x², position par rapport à x ↦ 1/x et aire illimitée",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = −x + 1 − 2 ln x.\nQuel est le signe de g(x) sur ]0 ; +∞[, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est décroissante et g(1) = 0, donc g(x) < 0 sur ]0 ; 1[ et g(x) > 0 sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "g est décroissante et g(1) = 0, donc g(x) > 0 sur ]0 ; 1[ et g(x) < 0 sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "g est croissante et g(1) = 0, donc g(x) > 0 sur ]0 ; 1[ et g(x) < 0 sur ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "g est croissante et g(1) = 0, donc g(x) < 0 sur ]0 ; 1[ et g(x) > 0 sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g′(x) = −1 − 2/x < 0 sur ]0 ; +∞[ : g est strictement décroissante, et g(1) = −1 + 1 − 0 = 0. Une fonction décroissante est au-dessus de sa valeur en 1 avant 1 et au-dessous après : g(x) > 0 sur ]0 ; 1[ et g(x) < 0 sur ]1 ; +∞[ ✓. Le piège courant est d'inverser ces deux intervalles, en raisonnant comme pour une fonction croissante.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nQuelles sont les limites de f en 0 à droite et en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ en 0 et 0 en +∞ : les deux axes sont asymptotes à (C)"
+        },
+        {
+          "id": "b",
+          "text": "+∞ en 0 et 0 en +∞ : les deux axes sont asymptotes à (C)"
+        },
+        {
+          "id": "c",
+          "text": "−∞ en 0 et +∞ en +∞ : seul l'axe des ordonnées est asymptote à (C)"
+        },
+        {
+          "id": "d",
+          "text": "+∞ en 0 et +∞ en +∞ : seul l'axe des ordonnées est asymptote à (C)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 0⁺ : x + ln x → −∞ et x² → 0⁺, donc f(x) → −∞ : la droite x = 0 est asymptote. En +∞ : f(x) = 1/x + (ln x)/x² et (ln x)/x² → 0 (croissances comparées), donc f(x) → 0 : la droite y = 0 est asymptote. D'où −∞ en 0 et 0 en +∞ ✓. Le piège courant est d'annoncer +∞ en 0 parce que le dénominateur tend vers 0, sans regarder le signe du numérateur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que f′(x) = g(x)/x³, où g(x) = −x + 1 − 2 ln x. Quelles sont les variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur ]0 ; 1] puis décroissante sur [1 ; +∞[, de maximum f(1) = 2"
+        },
+        {
+          "id": "b",
+          "text": "f est décroissante sur ]0 ; 1] puis croissante sur [1 ; +∞[, de minimum f(1) = 1"
+        },
+        {
+          "id": "c",
+          "text": "f est croissante sur ]0 ; 1] puis décroissante sur [1 ; +∞[, de maximum f(1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "f est décroissante sur ]0 ; 1] puis croissante sur [1 ; +∞[, de minimum f(1) = 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′(x) = −1 − 2/x < 0, donc g est décroissante et s'annule en 1 : g(x) > 0 sur ]0 ; 1[ et g(x) < 0 sur ]1 ; +∞[. Comme x³ > 0, f′(x) a le signe de g(x). f est croissante sur ]0 ; 1] puis décroissante, et son maximum vaut f(1) = (1 + ln 1)/1² = 1 ✓. La valeur 2 prend ln 1 = 1 au lieu de 0. Le piège courant est d'oublier que le signe de f′ dépend aussi de x³, qui est bien positif ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nOn note (Γ) la courbe de la fonction h : x ↦ 1/x sur ]0 ; +∞[. Quelle est la position relative de (C) et (Γ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) est au-dessus de (Γ) sur ]0 ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "(C) est au-dessous de (Γ) sur tout ]0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "(C) est au-dessus de (Γ) sur tout ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "(C) est au-dessous de (Γ) sur ]0 ; 1[ et au-dessus sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − 1/x = (x + ln x)/x² − x/x² = (ln x)/x². Le signe est celui de ln x : négatif sur ]0 ; 1[, positif sur ]1 ; +∞[. Donc (C) est au-dessous de (Γ) sur ]0 ; 1[ et au-dessus sur ]1 ; +∞[ ✓ ; les deux courbes se coupent en (1 ; 1). Le piège courant est de croire que (C) reste d'un seul côté parce que f(x) et 1/x tendent toutes deux vers 0 en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nCombien de solutions l'équation f(x) = 0 admet-elle dans ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule, située dans ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Deux, une dans ]0 ; 1[ et une dans ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Aucune"
+        },
+        {
+          "id": "d",
+          "text": "Une seule, située dans ]0 ; 1["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'étude donne f′(x) = g(x)/x³ avec g(x) = −x + 1 − 2 ln x, positive sur ]0 ; 1[ et négative sur ]1 ; +∞[ : f croît sur ]0 ; 1] puis décroît, avec f(1) = 1. Sur ]0 ; 1], f est continue et strictement croissante de −∞ (limite en 0⁺) à 1 : elle prend la valeur 0 une seule fois. Sur [1 ; +∞[, f décroît de 1 vers sa limite 0 sans l'atteindre : f(x) > 0. L'équation a donc une seule solution, située dans ]0 ; 1[ ✓ (l'énoncé officiel la situe dans ]0,56 ; 0,57[). Le piège courant est de compter la limite 0 en +∞ comme une solution : une limite n'est pas une valeur prise.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nPour λ > 1, on note I_λ l'aire, en u.a, de la partie du plan limitée par (C), la courbe (Γ) de x ↦ 1/x et les droites d'équations x = 1 et x = λ. Quelle est l'expression de I_λ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln λ + 1 − (1/λ)(1 + ln λ)"
+        },
+        {
+          "id": "b",
+          "text": "1 − (1/λ)(1 + ln λ)"
+        },
+        {
+          "id": "c",
+          "text": "(1 − 1/λ) ln λ"
+        },
+        {
+          "id": "d",
+          "text": "(ln λ)²/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [1 ; λ], f(x) − 1/x = (ln x)/x² ≥ 0, donc I_λ = ∫ de 1 à λ de (ln x)/x² dx. Par parties, avec u = ln x et v′ = 1/x², v = −1/x : I_λ = [−(ln x)/x] de 1 à λ + ∫ de 1 à λ de 1/x² dx = −(ln λ)/λ + 1 − 1/λ = 1 − (1/λ)(1 + ln λ) ✓. Ajouter ln λ revient à intégrer f seule, l'aire sous (C) ; (ln λ)²/2 confond (ln x)/x² avec (ln x)/x ; (1 − 1/λ) ln λ sort ln x de l'intégrale comme une constante. Le piège courant est d'oublier de faire la différence entre les deux courbes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + ln x)/x², de courbe (C) dans un repère orthonormé (O, i, j).\nPour tout λ > 1, la partie du plan comprise entre (C) et la courbe de x ↦ 1/x, de x = 1 à x = λ, a une aire I_λ égale à ∫ de 1 à λ de (ln x)/x² dx. Vers quelle valeur I_λ tend-il quand λ tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le calcul par parties donne I_λ = 1 − (1/λ) − (ln λ)/λ. Quand λ → +∞, 1/λ → 0 et (ln λ)/λ → 0 (croissances comparées), donc I_λ → 1 ✓ : la partie illimitée entre (C) et (Γ), à droite de x = 1, a une aire finie de 1 u.a. La réponse 0 retient la limite de l'intégrande et non celle de l'intégrale. Le piège courant est de penser qu'une partie illimitée a forcément une aire infinie.",
+      "difficulty": 3
+    }
+  ]
+}

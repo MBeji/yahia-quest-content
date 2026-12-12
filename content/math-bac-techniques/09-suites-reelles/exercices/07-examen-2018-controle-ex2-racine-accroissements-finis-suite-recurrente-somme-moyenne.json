@@ -1,0 +1,229 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 2 ⭐⭐⭐⭐ : fonction racine, inégalité des accroissements finis, suite récurrente encadrée et limite de Sₙ/n",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nQuelle est l'expression de f′(x) pour x dans [0 ; 2] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (3/2)x/√((3/4)x² + 1)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = (3/4)x/√((3/4)x² + 1)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 1/(2√((3/4)x² + 1))"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (3/8)x/√((3/4)x² + 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u(x) = (3/4)x² + 1, strictement positive, la dérivée de √u est u′/(2√u), et u′(x) = (3/4) × 2x = (3/2)x. Donc f′(x) = (3/2)x/(2√((3/4)x² + 1)) = (3/4)x/√((3/4)x² + 1) ✓. Le piège courant : oublier le 2 du dénominateur de u′/(2√u) laisse (3/2)x au numérateur ; oublier le facteur u′ donne 1/(2√(…)) ; dériver x² en x au lieu de 2x donne (3/8)x au numérateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nPourquoi a-t-on x ≤ √((3/4)x² + 1) pour tout x de [0 ; 2] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux membres sont positifs, et x² ≤ (3/4)x² + 1 équivaut à x² ≤ 4/7, vrai sur [0 ; 2].",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "√((3/4)x² + 1) = (√3/2)x + 1, qui dépasse x pour tout x de l'intervalle [0 ; 2].",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+        },
+        {
+          "id": "c",
+          "text": "Les deux membres sont positifs, et x² ≤ (3/4)x² + 1 équivaut à x² ≤ 4, vrai sur [0 ; 2]."
+        },
+        {
+          "id": "d",
+          "text": "x ≤ (3/4)x² + 1 pour tout réel x, donc x est inférieur à la racine carrée de (3/4)x² + 1."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur [0 ; 2], x ≥ 0 et la racine est positive : comparer deux nombres positifs revient à comparer leurs carrés. x² ≤ (3/4)x² + 1 équivaut à (1/4)x² ≤ 1, soit x² ≤ 4, ce qui est vrai pour 0 ≤ x ≤ 2 ✓. Le piège courant : faire passer (3/4)x² dans l'autre membre sans changer son signe donne (7/4)x² ≤ 1, soit x² ≤ 4/7, faux pour x = 2 ; écrire √((3/4)x² + 1) = (√3/2)x + 1 distribue la racine sur une somme (en x = 2, la racine vaut √4 = 2 et non √3 + 1) ; enfin x ≤ A n'entraîne pas x ≤ √A quand A > 1 : 2 ≤ 3, mais 2 > √3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nSa dérivée est f′(x) = (3/4) × x/√((3/4)x² + 1). Quel argument montre que 0 ≤ f′(x) ≤ 3/4 pour tout x de [0 ; 2] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√((3/4)x² + 1) ≥ 1, donc 0 ≤ f′(x) ≤ (3/4)x, et (3/4)x ≤ 3/4 sur tout l'intervalle [0 ; 2]."
+        },
+        {
+          "id": "b",
+          "text": "x ≤ 2 et √((3/4)x² + 1) ≤ 2 sur [0 ; 2], donc 0 ≤ f′(x) ≤ (3/4) × 2/2 = 3/4.",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "c",
+          "text": "f′(0) = 0 et f′(2) = 3/4, donc f′(x) est compris entre 0 et 3/4 pour tout x de [0 ; 2]."
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ x ≤ √((3/4)x² + 1) donne 0 ≤ x/√((3/4)x² + 1) ≤ 1, puis on multiplie par 3/4."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; 2], 0 ≤ x ≤ √((3/4)x² + 1), et la racine est strictement positive : en divisant, 0 ≤ x/√((3/4)x² + 1) ≤ 1, puis 0 ≤ f′(x) ≤ 3/4 en multipliant par 3/4 > 0 ✓. Le piège courant : majorer un quotient en majorant aussi son dénominateur, alors qu'il faut le minorer (diviser par un nombre plus petit donne un résultat plus grand) ; (3/4)x atteint 3/2 en x = 2, pas 3/4 ; enfin les valeurs aux bornes, f′(0) = 0 et f′(2) = 3/4, n'encadrent pas f′ tant qu'on ne sait pas qu'elle est monotone.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nElle est strictement croissante sur [0 ; 2]. La suite (uₙ) est définie par u₀ = 1 et uₙ₊₁ = f(uₙ). On démontre par récurrence que 0 < uₙ < 2 ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 0 < uₙ < 2, alors f(0) < f(uₙ) < f(2), soit 0 < uₙ₊₁ < 2, puisque f(0) = 0 et f(2) = 2."
+        },
+        {
+          "id": "b",
+          "text": "Si 0 < uₙ < 2, alors f′(uₙ) ≤ 3/4 < 1, donc uₙ₊₁ = f(uₙ) < uₙ < 2, et uₙ₊₁ > 0."
+        },
+        {
+          "id": "c",
+          "text": "Si 0 < uₙ₊₁ < 2, alors 0 < f(uₙ) < 2, donc 0 < uₙ < 2 par croissance de f sur [0 ; 2]."
+        },
+        {
+          "id": "d",
+          "text": "Si 0 < uₙ < 2, alors f(0) < f(uₙ) < f(2), soit 1 < uₙ₊₁ < 2, d'où 0 < uₙ₊₁ < 2."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f est strictement croissante sur [0 ; 2] : 0 < uₙ < 2 donne f(0) < f(uₙ) < f(2). Or f(0) = √1 = 1 et f(2) = √(3 + 1) = 2, donc 1 < uₙ₊₁ < 2, et a fortiori 0 < uₙ₊₁ < 2 ✓. Le piège courant : écrire f(0) = 0 en oubliant le « + 1 » sous la racine ; déduire uₙ₊₁ < uₙ de f′ < 1, ce qui est faux ici (u₁ = √(7/4) ≈ 1,32 dépasse u₀ = 1) ; partir de uₙ₊₁ pour remonter à uₙ inverse l'implication.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout x de [0 ; 2], 0 ≤ 2 − f(x) ≤ (3/4)(2 − x), où f(x) = √((3/4)x² + 1). La suite (uₙ) vérifie u₀ = 1, uₙ₊₁ = f(uₙ) et 0 < uₙ < 2 pour tout n ∈ ℕ. Comment obtient-on 0 ≤ 2 − uₙ₊₁ ≤ (3/4)(2 − uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On remplace x par uₙ₊₁, ce qui est permis car uₙ₊₁ appartient à [0 ; 2]."
+        },
+        {
+          "id": "b",
+          "text": "On remplace x par uₙ, ce qui est permis car uₙ appartient à [0 ; 2]."
+        },
+        {
+          "id": "c",
+          "text": "On remplace x par 2 − uₙ, ce qui est permis car 2 − uₙ appartient à [0 ; 2]."
+        },
+        {
+          "id": "d",
+          "text": "On remplace x par uₙ, ce qui est permis pour tout réel, sans condition sur uₙ."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec x = uₙ, qui est dans [0 ; 2] puisque 0 < uₙ < 2, l'inégalité devient 0 ≤ 2 − f(uₙ) ≤ (3/4)(2 − uₙ), et f(uₙ) = uₙ₊₁ ✓. Le piège courant : oublier que l'inégalité n'est établie que sur [0 ; 2] ; c'est précisément à cela que sert l'encadrement 0 < uₙ < 2. Remplacer x par uₙ₊₁ ferait apparaître f(uₙ₊₁) = uₙ₊₂, et remplacer x par 2 − uₙ ferait apparaître f(2 − uₙ), qui n'est pas un terme de la suite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nOn sait que 0 ≤ f′(x) ≤ 3/4 pour tout x de [0 ; 2]. Quel argument établit que, pour tout x de [0 ; 2],\n0 ≤ 2 − f(x) ≤ (3/4)(2 − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'inégalité des accroissements finis sur [0 ; x] : 0 ≤ f(x) − f(0) ≤ (3/4)x, avec f(0) = 1."
+        },
+        {
+          "id": "b",
+          "text": "La croissance de f sur [0 ; 2] : f(x) ≤ f(2) = 2, ce qui fournit les deux inégalités à la fois."
+        },
+        {
+          "id": "c",
+          "text": "L'inégalité des accroissements finis sur [x ; 2] : 0 ≤ f(2) − f(x) ≤ (3/4)(2 − x), avec f(2) = 2."
+        },
+        {
+          "id": "d",
+          "text": "L'inégalité des accroissements finis sur [x ; 2] : 0 ≤ f(x) − f(2) ≤ (3/4)(x − 2), avec f(2) = 2."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x de [0 ; 2[, on applique l'inégalité des accroissements finis à f sur [x ; 2], intervalle où 0 ≤ f′ ≤ 3/4 : 0 × (2 − x) ≤ f(2) − f(x) ≤ (3/4)(2 − x). Comme f(2) = √(3 + 1) = 2, on obtient 0 ≤ 2 − f(x) ≤ (3/4)(2 − x) ✓, l'égalité étant évidente pour x = 2. Le piège courant : travailler sur [0 ; x] majore f(x) − 1, sans rapport avec 2 − f(x) ; la croissance de f ne fournit que l'inégalité de gauche ; et sur un intervalle [x ; 2], l'inégalité porte sur f(2) − f(x) et 2 − x, pris dans cet ordre : f(x) − f(2) est négatif et ne peut pas être minoré par 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) vérifie u₀ = 1 et, pour tout n ∈ ℕ, 0 ≤ 2 − uₙ₊₁ ≤ (3/4)(2 − uₙ). On démontre par récurrence que 0 ≤ 2 − uₙ ≤ (3/4)ⁿ pour tout n. Quelle rédaction est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − u₀ = 1 = (3/4)⁰ ; puis, si 2 − uₙ ≤ (3/4)ⁿ, alors 2 − uₙ₊₁ ≤ (3/4)(2 − uₙ) ≤ (3/4)ⁿ⁺¹."
+        },
+        {
+          "id": "b",
+          "text": "2 − u₀ = 1 = (3/4)⁰ ; puis, si 2 − uₙ ≤ (3/4)ⁿ, alors 2 − uₙ₊₁ ≤ (3/4)(2 − uₙ) ≤ (3/4)ⁿ."
+        },
+        {
+          "id": "c",
+          "text": "2 − u₀ = 1 = (3/4)⁰ ; puis, si 2 − uₙ₊₁ ≤ (3/4)ⁿ⁺¹, alors (3/4)(2 − uₙ) ≤ (3/4)ⁿ⁺¹, donc 2 − uₙ ≤ (3/4)ⁿ."
+        },
+        {
+          "id": "d",
+          "text": "La suite (2 − uₙ) est géométrique de raison 3/4 et de premier terme 2 − u₀ = 1, donc 2 − uₙ = (3/4)ⁿ."
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Initialisation : u₀ = 1, donc 2 − u₀ = 1 = (3/4)⁰. Hérédité : si 0 ≤ 2 − uₙ ≤ (3/4)ⁿ, on multiplie par 3/4 > 0 : (3/4)(2 − uₙ) ≤ (3/4)ⁿ⁺¹ ; avec 0 ≤ 2 − uₙ₊₁ ≤ (3/4)(2 − uₙ), on obtient 0 ≤ 2 − uₙ₊₁ ≤ (3/4)ⁿ⁺¹ ✓. Le piège courant : s'arrêter à (3/4)ⁿ, qui majore au rang n et non au rang n + 1 ; partir de la propriété au rang n + 1 pour revenir au rang n démontre l'implication à l'envers ; et une inégalité ne fait pas de (2 − uₙ) une suite géométrique : 2 − u₁ ≈ 0,68, alors que (3/4)¹ = 0,75.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout k ∈ ℕ, uₖ ≥ 2 − (3/4)ᵏ. En additionnant ces inégalités pour k allant de 0 à n − 1 (avec n ≥ 1), on minore Sₙ = u₀ + u₁ + … + uₙ₋₁ par 2n − T, où\nT = (3/4)⁰ + (3/4)¹ + … + (3/4)ⁿ⁻¹\nQue vaut T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4(1 − (3/4)ⁿ⁺¹)"
+        },
+        {
+          "id": "b",
+          "text": "3(1 − (3/4)ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "(4/7)(1 − (3/4)ⁿ)"
+        },
+        {
+          "id": "d",
+          "text": "4(1 − (3/4)ⁿ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T est la somme des n premiers termes, des exposants 0 à n − 1, de la suite géométrique de premier terme 1 et de raison 3/4 : T = (1 − (3/4)ⁿ)/(1 − 3/4) = 4(1 − (3/4)ⁿ) ✓. D'où Sₙ ≥ 2n − 4(1 − (3/4)ⁿ). Le piège courant : compter n + 1 termes donne 4(1 − (3/4)ⁿ⁺¹) ; prendre 3/4 pour premier terme oublie que (3/4)⁰ = 1 et donne 3(1 − (3/4)ⁿ) ; diviser par 1 + q au lieu de 1 − q donne (4/7)(1 − (3/4)ⁿ).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (Sₙ) vérifie, pour tout entier n ≥ 1,\n2n − 4(1 − (3/4)ⁿ) ≤ Sₙ ≤ 2n\nQuelle est la limite de Sₙ/n quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En divisant par n > 0 : 2 − 4(1 − (3/4)ⁿ)/n ≤ Sₙ/n ≤ 2. Comme 0 ≤ 1 − (3/4)ⁿ ≤ 1, la quantité 4(1 − (3/4)ⁿ)/n tend vers 0, et la borne de gauche tend vers 2 : par le théorème des gendarmes, Sₙ/n tend vers 2 ✓. Le piège courant : diviser 2n par n en oubliant de diviser 4(1 − (3/4)ⁿ) donne 2 − 4 = −2 ; répondre +∞ confond la limite de Sₙ, qui est bien +∞, avec celle du quotient Sₙ/n ; 1/2 est la limite de l'inverse n/Sₙ.",
+      "difficulty": 3
+    }
+  ]
+}
