@@ -79,16 +79,6 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² − 6x + 2y − 4z − 11 = 0 et P le plan d'équation 2x + 2y − z + 7 = 0 ; P coupe S suivant un cercle ζ. Calcule le rayon de ζ.",
-      "answerKey": {
-        "value": 4,
-        "tolerance": 0.001
-      },
-      "explanation": "On complète les carrés : (x − 3)² + (y + 1)² + (z − 2)² = 9 + 1 + 4 + 11 = 25, donc S a pour centre I(3 ; −1 ; 2) et pour rayon R = 5. La distance du centre au plan vaut d = |6 − 2 − 2 + 7|/√(4 + 4 + 1) = 9/3 = 3. Le rayon du cercle vaut √(R² − d²) = √(25 − 9) = 4 ✓. Le piège courant est d'écrire r = R − d = 2, ou d'oublier la racine et de répondre 16.",
-      "difficulty": 3
-    },
-    {
       "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x + 2y − z + 7 = 0 et Q le plan d'équation x − 2y − 2z + 11 = 0. Sur quoi s'appuie-t-on pour affirmer que les plans P et Q sont perpendiculaires ?",
       "options": [
         {
@@ -135,6 +125,16 @@
       "correctOption": "a",
       "explanation": "Un vecteur directeur de la droite commune est orthogonal aux deux vecteurs normaux : n⃗ ∧ n′⃗ = (2 × (−2) − (−1) × (−2) ; (−1) × 1 − 2 × (−2) ; 2 × (−2) − 2 × 1) = (−6 ; 3 ; −6) = 3(−2 ; 1 ; −2) ✓. Contrôle : 2 × (−2) + 2 × 1 − (−2) = 0 et −2 − 2 + 4 = 0. Le piège courant est de prendre un vecteur normal pour un vecteur directeur : (2 ; 2 ; −1) est normal à P et (1 ; −2 ; −2) normal à Q. Le vecteur (2 ; 1 ; 2) vient d'une faute de signe : il n'est orthogonal à aucun des deux vecteurs normaux.",
       "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² − 6x + 2y − 4z − 11 = 0 et P le plan d'équation 2x + 2y − z + 7 = 0 ; P coupe S suivant un cercle ζ. Calcule le rayon de ζ.",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.001
+      },
+      "explanation": "On complète les carrés : (x − 3)² + (y + 1)² + (z − 2)² = 9 + 1 + 4 + 11 = 25, donc S a pour centre I(3 ; −1 ; 2) et pour rayon R = 5. La distance du centre au plan vaut d = |6 − 2 − 2 + 7|/√(4 + 4 + 1) = 9/3 = 3. Le rayon du cercle vaut √(R² − d²) = √(25 − 9) = 4 ✓. Le piège courant est d'écrire r = R − d = 2, ou d'oublier la racine et de répondre 16.",
+      "difficulty": 3
     },
     {
       "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit Δ la droite de représentation paramétrique x = −1 − 2α ; y = α ; z = 5 − 2α (α réel), et H le point (1 ; −3 ; 3). Quelle est la distance du point H à la droite Δ ?",

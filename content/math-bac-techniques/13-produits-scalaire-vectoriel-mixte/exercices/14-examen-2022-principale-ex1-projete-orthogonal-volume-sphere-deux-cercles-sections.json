@@ -32,6 +32,16 @@
       "difficulty": 2
     },
     {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0) et C(1 ; 1 ; −5). Calcule l'aire du triangle ABC, en unités d'aire. Donne la valeur décimale arrondie au centième.",
+      "answerKey": {
+        "value": 1.73,
+        "tolerance": 0.01
+      },
+      "explanation": "On a AB⃗(−1 ; 0 ; 1) et AC⃗(2 ; 2 ; −4), d'où AB⃗ ∧ AC⃗ = (0 × (−4) − 1 × 2 ; 1 × 2 − (−1) × (−4) ; (−1) × 2 − 0 × 2) = (−2 ; −2 ; −2) = −2N⃗, avec N⃗(1 ; 1 ; 1). Ce vecteur n'est pas nul : A, B et C ne sont pas alignés. L'aire du triangle vaut la moitié de sa norme : ‖AB⃗ ∧ AC⃗‖/2 = 2√3/2 = √3 ≈ 1,73 ✓. Le piège courant est d'oublier la moitié : 2√3 ≈ 3,46 est l'aire du parallélogramme construit sur AB⃗ et AC⃗.",
+      "difficulty": 2
+    },
+    {
       "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0), C(1 ; 1 ; −5) et E(1 ; 0 ; 2). Quel est le volume du tétraèdre EABC ?",
       "options": [
         {
@@ -78,16 +88,6 @@
       ],
       "correctOption": "a",
       "explanation": "On complète les carrés : (x − 1)² − 1 + y² + (z − 2)² − 4 − 9 = 0, soit (x − 1)² + y² + (z − 2)² = 14 : sphère de centre (1 ; 0 ; 2) et de rayon √14 ✓. Le piège courant est de prendre la constante pour R², ce qui donne le rayon √9 = 3, ou de lire le centre avec les signes des coefficients, (−1 ; 0 ; −2).",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0) et C(1 ; 1 ; −5). Calcule l'aire du triangle ABC, en unités d'aire. Donne la valeur décimale arrondie au centième.",
-      "answerKey": {
-        "value": 1.73,
-        "tolerance": 0.01
-      },
-      "explanation": "On a AB⃗(−1 ; 0 ; 1) et AC⃗(2 ; 2 ; −4), d'où AB⃗ ∧ AC⃗ = (0 × (−4) − 1 × 2 ; 1 × 2 − (−1) × (−4) ; (−1) × 2 − 0 × 2) = (−2 ; −2 ; −2) = −2N⃗, avec N⃗(1 ; 1 ; 1). Ce vecteur n'est pas nul : A, B et C ne sont pas alignés. L'aire du triangle vaut la moitié de sa norme : ‖AB⃗ ∧ AC⃗‖/2 = 2√3/2 = √3 ≈ 1,73 ✓. Le piège courant est d'oublier la moitié : 2√3 ≈ 3,46 est l'aire du parallélogramme construit sur AB⃗ et AC⃗.",
       "difficulty": 2
     },
     {

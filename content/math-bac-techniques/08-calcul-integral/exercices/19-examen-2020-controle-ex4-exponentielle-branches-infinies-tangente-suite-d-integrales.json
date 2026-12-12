@@ -227,7 +227,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 2(x + 1)e^(−x) + e^(−2x). Pour n entier naturel non nul,\nUₙ = 9/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)\nQuelle est la limite de Uₙ quand n tend vers +∞ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 2(x + 1)e^(−x) + e^(−2x). Pour n entier naturel non nul,\nUₙ = 9/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)\nOn admet que si une fonction φ tend vers ℓ quand x tend vers +∞, alors φ(n) tend vers ℓ quand n tend vers +∞.\nQuelle est la limite de Uₙ quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -247,7 +247,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Quand n tend vers +∞, e^(−n) et e^(−2n) tendent vers 0, et f(n) = 2ne^(−n) + 2e^(−n) + e^(−2n) tend vers 0 (croissance comparée). Donc Uₙ tend vers 9/2 ✓ : l'aire sous (C) entre 0 et n reste bornée et se rapproche de 9/2 unités d'aire. Le piège courant : croire qu'une aire sur un intervalle de plus en plus long devient forcément infinie ; 5/2 = 9/2 − 2 fait tendre e^(−n) vers 1 au lieu de 0 dans le terme −2e^(−n) ; ou annuler tous les termes, constante comprise.",
+      "explanation": "Quand n tend vers +∞, e^(−n) et e^(−2n) tendent vers 0, et f(n) = 2ne^(−n) + 2e^(−n) + e^(−2n) tend vers 0 (croissance comparée). Donc Uₙ tend vers 9/2 ✓ : l'aire sous (C) entre 0 et n reste bornée et se rapproche de 9/2 unités d'aire. Le piège courant : croire qu'une aire sur un intervalle de plus en plus long devient forcément infinie ; 5/2 = 9/2 − 2 remplace e^(−n) par e⁰ = 1 dans le seul terme −2e^(−n), les autres termes tendant bien vers 0 ; ou annuler tous les termes, constante comprise.",
       "difficulty": 3
     }
   ]
