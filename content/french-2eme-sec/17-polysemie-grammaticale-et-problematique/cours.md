@@ -282,7 +282,7 @@ Le manuel fait « Mettre en évidence et exploiter la polysémie de "et" » puis
 
 | Phrase                                                 | Rapport     | Sans le mot polysémique                           |
 | ------------------------------------------------------ | ----------- | ------------------------------------------------- |
-| _Elle aime la mer **et** elle aime la montagne._       | addition    | _de plus_, elle aime la montagne                  |
+| _Le guide parle trois langues **et** connaît chaque ruelle de la médina._ | addition | _de plus_, il connaît chaque ruelle de la médina |
 | _Les uns travaillent, **et** les autres se délassent._ | opposition  | _alors que_ les autres se délassent               |
 | _Voyage **et** tu découvriras le monde !_              | hypothèse   | _Si_ tu voyages, tu découvriras le monde.         |
 | _Il économise **pour** s'acheter un vélo._             | but         | _afin de_ s'acheter un vélo                       |
@@ -357,7 +357,7 @@ Prendre le **thème** pour la problématique. Le manuel distingue : « Le sujet 
 :::
 
 ::: propriete
-Une problématique est toujours une **question**, et une question qui admet des réponses concurrentes. Le manuel remarque que les mots exacts du sujet imprimé — le verbe _appelle_, l'expression _se mettre en route_, le nom _un ailleurs_, que la reformulation ci-dessus rend par « pousse » et « partir » — suggèrent quelque chose d'obscur, de mystérieux même, dans le comportement de celui qui voyage sans y être contraint : le vocabulaire d'un sujet peut déjà signaler le problème. Cas-limite : une question en « pourquoi » ne pose pas forcément problème — _pourquoi l'eau gèle-t-elle à 0 °C ?_ appelle une explication unique.
+Une problématique est toujours une **question**, et une question qui admet des réponses concurrentes. Le manuel remarque que les mots exacts du sujet imprimé — le verbe _appelle_ et l'expression _se mettre en route_ (que la reformulation ci-dessus rend par « pousse » et « partir »), ainsi que le nom _un ailleurs_ — suggèrent quelque chose d'obscur, de mystérieux même, dans le comportement de celui qui voyage sans y être contraint : le vocabulaire d'un sujet peut déjà signaler le problème. Cas-limite : une question en « pourquoi » ne pose pas forcément problème — _pourquoi l'eau gèle-t-elle à 0 °C ?_ appelle une explication unique.
 :::
 
 ::: verifie
