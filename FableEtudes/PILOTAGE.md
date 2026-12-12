@@ -199,7 +199,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
-| physique (`physique-bac-info`) | ✅ validée R-7 | 12/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen ; écart de slug à corriger (`12-generalites-sur-la-transmission-des-signaux` publié, `12-transmission-des-signaux` attendu) ; ch.05 : l'exemple calcule avec q alors que le chapitre exclut la charge |
+| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ❌ à faire | missions d'examen ; doutes du manuel à re-résoudre avant toute mission (fiche, sous-sections « Lecture ») |
@@ -263,7 +263,6 @@ philosophie du Bac (4 ou 5 sections chacun).
 
 **E. Défauts connus à corriger**
 
-- `physique-bac-info` : slug du ch.12 (manifeste ≠ contenu) ; ch.05, exemple calculé avec q.
 - `arabic` (9ᵉ) ch.11 : clé la plus longue dans 27 questions sur 44 ; 12 pièges sans distracteur.
 - `math` (9ᵉ) : mission `01/08-devoir`, trois questions hors chapitre.
 - `english` (9ᵉ) : noms des chapitres 06 et 07 du manifeste.
