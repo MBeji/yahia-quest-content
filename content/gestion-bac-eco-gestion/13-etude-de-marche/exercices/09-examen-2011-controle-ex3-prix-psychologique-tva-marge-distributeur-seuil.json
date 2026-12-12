@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Dossier 1 ⭐⭐⭐ : prix psychologique, conversion hors TVA, marge du distributeur, seuil de rentabilité et bénéfice",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Une société teste le prix d'une boisson concentrée auprès de 400 consommateurs potentiels. Prix proposés en D, TVA comprise, avec le nombre de personnes qui jugent ce prix « trop cher » puis « de mauvaise qualité » (400 personnes interrogées pour chaque question) : 3,776 : 0 et 90 ; 4,012 : 0 et 70 ; 4,248 : 20 et 60 ; 4,484 : 36 et 46 ; 4,720 : 42 et 34 ; 4,956 : 44 et 30 ; 5,192 : 62 et 36 ; 5,428 : 68 et 24 ; 5,664 : 52 et 10 ; 5,900 : 76 et 0. Quel est le prix psychologique, TVA comprise, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,776"
+        },
+        {
+          "id": "b",
+          "text": "4,720"
+        },
+        {
+          "id": "c",
+          "text": "5,900"
+        },
+        {
+          "id": "d",
+          "text": "5,192"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour chaque prix : refus = cumul croissant des « trop cher » + cumul décroissant des « mauvaise qualité », acheteurs potentiels = 400 − refus. À 4,484 D : 56 + 180 = 236 refus, 164 acheteurs. À 4,720 D : 98 + 134 = 232 refus, 168 acheteurs, le maximum. À 4,956 D : 142 + 100 = 242 refus, 158 acheteurs. Le prix psychologique est 4,720 D ✓. Piège courant : ne compter que les « trop cher » (le minimum de refus est alors au prix le plus bas, 3,776 D), ne compter que les « mauvaise qualité » (au prix le plus haut, 5,900 D), ou prendre le prix où le cumul des « trop cher » dépasse la moitié de l'échantillon (5,192 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix public d'une boisson, payé par le consommateur, est de 4,720 D TVA comprise au taux de 18 %. Quel est ce prix hors TVA, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,570"
+        },
+        {
+          "id": "b",
+          "text": "3,870"
+        },
+        {
+          "id": "c",
+          "text": "4,000"
+        },
+        {
+          "id": "d",
+          "text": "4,540"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Prix TTC = prix HT × 1,18, donc prix HT = 4,72 ÷ 1,18 = 4 D ✓. Piège courant : ajouter la TVA au lieu de l'enlever (4,72 × 1,18 ≈ 5,570 D), retirer 18 % du prix TTC (4,72 × 0,82 ≈ 3,870 D) ou soustraire 0,18 D (4,540 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le prix public d'une boisson, payé par le consommateur, est de 4,720 D TVA comprise au taux de 18 %. L'entreprise vend cette boisson aux distributeurs 3 D hors TVA. Quelle est la marge du distributeur par boisson, sur la base du prix public hors TVA, et son taux de marque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,000 D et 33,33 %"
+        },
+        {
+          "id": "b",
+          "text": "1,720 D et 36,44 %"
+        },
+        {
+          "id": "c",
+          "text": "1,720 D et 57,33 %"
+        },
+        {
+          "id": "d",
+          "text": "1,000 D et 25 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Prix public hors TVA = 4,72 ÷ 1,18 = 4 D. Marge du distributeur = 4 − 3 = 1 D. Taux de marque = marge ÷ prix de vente hors TVA = 1 ÷ 4 = 25 % ✓. Piège courant : calculer la marge sur le prix TTC (4,72 − 3 = 1,72 D, soit 36,44 % du prix TTC), diviser la marge par le coût d'achat de 3 D, ce qui donne un taux de marge de 33,33 %, ou cumuler les deux erreurs (1,72 ÷ 3 ≈ 57,33 %).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société vend une boisson 3 D hors TVA ; le coût variable unitaire est de 1,600 D et le coût fixe total de 70 000 D. Quel est son seuil de rentabilité en quantité, en unités ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 000"
+        },
+        {
+          "id": "b",
+          "text": "43 750"
+        },
+        {
+          "id": "c",
+          "text": "23 334"
+        },
+        {
+          "id": "d",
+          "text": "29 167"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Marge sur coût variable unitaire = 3 − 1,6 = 1,4 D. Seuil de rentabilité en quantité = charges fixes ÷ marge sur coût variable unitaire = 70 000 ÷ 1,4 = 50 000 unités ✓. Piège courant : diviser par le coût variable (70 000 ÷ 1,6 = 43 750), par le prix de vente (70 000 ÷ 3 ≈ 23 334), ou calculer la marge avec le prix hors TVA payé par le consommateur (70 000 ÷ (4 − 1,6) ≈ 29 167).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société vend une boisson 3 D hors TVA ; le coût variable unitaire est de 1,600 D et le coût fixe total de 70 000 D. Quel est son seuil de rentabilité en valeur, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "200 000"
+        },
+        {
+          "id": "b",
+          "text": "236 000"
+        },
+        {
+          "id": "c",
+          "text": "70 000"
+        },
+        {
+          "id": "d",
+          "text": "150 000"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seuil en quantité = 70 000 ÷ (3 − 1,6) = 50 000 unités. Seuil en valeur = 50 000 × 3 = 150 000 D ✓ (ou 70 000 ÷ taux de marge sur coût variable de 46,67 %). Piège courant : valoriser au prix payé par le consommateur hors TVA (50 000 × 4 = 200 000 D) ou TVA comprise (50 000 × 4,72 = 236 000 D), alors que l'entreprise facture 3 D ; ou s'arrêter aux charges fixes (70 000 D), qui ne sont qu'une partie du calcul.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société vend une boisson 3 D hors TVA ; le coût variable unitaire est de 1,600 D et le coût fixe total de 70 000 D. Elle produit et vend 65 000 unités. Quel bénéfice réalise-t-elle, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "91 000"
+        },
+        {
+          "id": "b",
+          "text": "21 000"
+        },
+        {
+          "id": "c",
+          "text": "86 000"
+        },
+        {
+          "id": "d",
+          "text": "45 000"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Marge sur coût variable = 65 000 × (3 − 1,6) = 91 000 D. Bénéfice = 91 000 − 70 000 = 21 000 D ✓. Piège courant : oublier les charges fixes (91 000 D), valoriser les ventes au prix hors TVA payé par le consommateur (65 000 × 2,4 − 70 000 = 86 000 D), ou compter les unités au-delà du seuil de 50 000 au prix de vente entier (15 000 × 3 = 45 000 D) au lieu de leur marge de 1,4 D.",
+      "difficulty": 3
+    }
+  ]
+}
