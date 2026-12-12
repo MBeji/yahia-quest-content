@@ -1,6 +1,6 @@
 # Mandat — FUSION et COMPLÉMENT du vocabulaire d'erreurs de l'arabe 9ᵉ (phase 1 des tags, 2026-10-12)
 
-Tu es un relecteur indépendant (opus). Corpus `/home/user/wt-arabe` (branche `wip/arabe-9eme-patron`, 19 chapitres `content/arabic/`), moteur `/home/user/eng-arabe` (lien `content` → corpus). Dossier de travail : `/home/user/wt-arabe/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes/` (noté `E/`). Tu ne modifies AUCUN fichier sous `content/`. Aucune écriture git.
+Tu es un relecteur indépendant (opus). Corpus `/home/user/wt-arabe` (branche `wip/arabe-9eme-patron`, 19 chapitres `content/arabic/`), moteur `/home/user/eng-arabe` (lien `content` → corpus). Dossier de travail : `/home/user/wt-arabe/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes/` (noté `E/`). Tu ne modifies AUCUN fichier sous `content/`. Aucune écriture git.
 
 ## Ce qui existe
 - **Partie A** (`E/vocab-arabe9-A.json`, 63 ids ; `E/map-arabe9-A.md` ; brouillons `E/work-A/`) : mandat `E/brief-vocab-A.md` — 8 chapitres prévus, mais **seuls 15, 04, 16, 17, 18 ont été faits** (l'agent a été coupé) : **02-an-nawasikh, 03-al-mansoubat, 19-al-adad-wal-madud manquent** (brouillon `work-A/ch02_labels_draft.json`).

@@ -26,8 +26,11 @@ chargées **seulement** quand la session est ouverte dans ce dossier, sur le pos
 session de contenu n'y touche pas ; rien n'en sort vers le moteur (tactique et identifiants de la Page).
 
 🧭 **Pilotage unique du contenu scolaire : [`FableEtudes/PILOTAGE.md`](FableEtudes/PILOTAGE.md)** — à lire
-AVANT toute action de contenu, à mettre à jour DANS la PR qui fait avancer un couple. **Priorité
-fixée par Mohamed le 2026-11-03 : le Bac, matières principales d'abord** (`PILOTAGE.md` § 0).
+AVANT toute action de contenu, à mettre à jour DANS la PR qui fait avancer un couple. C'est **le seul
+fichier de suivi** : un tableau niveau × matière × anciens examens pour les 13 niveaux (§ 2), ce qui
+reste à faire (§ 3), l'index des journaux de campagne, tous rangés dans `FableEtudes/campagnes/` (§ 5).
+**Aucune priorité, aucune file d'attente** (décision de Mohamed du 2026-12-12) : l'humain choisit le
+couple à chaque fois.
 
 ⭐ **Une seule procédure de génération de contenu : le skill
 [`campagne`](.claude/skills/campagne/SKILL.md)** (2026-11-03) — choisir le couple (l'humain tranche),

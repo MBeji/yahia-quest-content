@@ -1,6 +1,6 @@
 # Vérification indépendante des livrables contre le corpus (ne lit que les fichiers produits + content/)
 import json,os,re,glob,collections
-ROOT='/home/user/wt-arabe'; E=ROOT+'/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes'
+ROOT='/home/user/wt-arabe'; E=ROOT+'/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes'
 REG=json.load(open(ROOT+'/content/misconceptions.json'))
 VOC=json.load(open(E+'/vocab-arabe9.json')); AFF=json.load(open(E+'/affectations-arabe9.json')); CPF=json.load(open(E+'/coursePitfalls-arabe9.json'))
 err=[]

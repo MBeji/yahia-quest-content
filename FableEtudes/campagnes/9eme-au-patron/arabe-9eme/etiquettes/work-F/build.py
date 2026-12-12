@@ -1,5 +1,5 @@
 import json,collections
-exec(open('/home/user/wt-arabe/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes/work-F/fusion.py').read())
+exec(open('/home/user/wt-arabe/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes/work-F/fusion.py').read())
 errs=[]
 # ---- assignments
 fileof=lambda ch,f: dict(files_of(ch))[f]

@@ -1,7 +1,7 @@
 # unify A and B data
 import json,os,re,glob,collections
 ROOT='/home/user/wt-arabe'
-E=ROOT+'/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes'
+E=ROOT+'/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes'
 CA=ROOT+'/content/arabic'
 CHDIR={c[:2]:c for c in os.listdir(CA) if re.match(r'\d\d-',c)}
 REG=json.load(open(ROOT+'/content/misconceptions.json'))

@@ -1,5 +1,5 @@
 import json,re,collections,sys
-exec(open('/home/user/wt-arabe/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes/work-F/load.py').read())
+exec(open('/home/user/wt-arabe/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes/work-F/load.py').read())
 WF=E+'/work-F'
 exec(open(WF+'/data_compl.py').read())
 exec(open(WF+'/decisions.py').read())

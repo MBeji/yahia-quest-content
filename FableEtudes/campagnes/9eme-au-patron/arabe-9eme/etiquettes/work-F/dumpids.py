@@ -1,5 +1,5 @@
 import sys
-exec(open('/home/user/wt-arabe/FableEtudes/_campagne-9eme-au-patron/arabe-9eme/etiquettes/work-F/fusion.py').read())
+exec(open('/home/user/wt-arabe/FableEtudes/campagnes/9eme-au-patron/arabe-9eme/etiquettes/work-F/fusion.py').read())
 by=collections.defaultdict(list)
 for a in FIN: by[a['id']].append(a)
 def sh(t,n): t=t.replace('\n',' '); return t if len(t)<=n else t[:n]+'…'

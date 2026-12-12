@@ -17,7 +17,7 @@ Tu transcris fidèlement, tu n'inventes rien, `[?]` pour l'illisible, `[sic]` po
   (zoom 200 dpi avec `-r 200 -x/-y/-W/-H` si une formule est petite). Mets tes PNG dans
   `/tmp/claude-0/-home-user/764908c9-a449-55f7-b6a2-becffe719af5/scratchpad/png-<lot>/`.
 - Comparaison automatique page à page (meilleure page de référence, similarité trigrammes, mots
-  différents) : `FableEtudes/_campagne-physique-bac-techniques/comparaison-pages.txt`
+  différents) : `FableEtudes/campagnes/physique-bac-techniques/comparaison-pages.txt`
   (colonnes : page 223451, meilleure page de référence, jaccard, nb mots, nb mots différents).
   ⚠️ La couche « layout » mélange les colonnes : un score bas ne prouve pas une différence ; seule
   l'image tranche.
@@ -52,7 +52,7 @@ Tu transcris fidèlement, tu n'inventes rien, `[?]` pour l'illisible, `[sic]` po
 
 ## Sortie
 
-- Écris ta partie dans `FableEtudes/_campagne-physique-bac-techniques/parts/<lot>.md` au fil de l'eau
+- Écris ta partie dans `FableEtudes/campagnes/physique-bac-techniques/parts/<lot>.md` au fil de l'eau
   (sauvegarde après chaque chapitre, pour qu'une coupure ne perde rien).
 - Commence chaque chapitre par `## 2.N Chapitre N — <titre exact> (manuel 223451, p.X–Y)`.
 - Termine ton fichier par un bloc `<!-- RAPPORT -->` : pages lues (plages), pages vues en image, écarts

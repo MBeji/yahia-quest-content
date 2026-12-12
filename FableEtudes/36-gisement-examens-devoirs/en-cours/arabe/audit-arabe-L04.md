@@ -12,7 +12,7 @@
 > Sources lues : transcriptions officielles `examens-nationaux/9eme-base/arabic/{2020,2021,2022,2023,2024,2025,2026}-technique.md`
 > et `{2023,2024,2025,2026}-generale.md` ; `assign-arabe-L04.md`, `etiquettes-L04.json` ;
 > `cours.md` des chapitres 15, 04, 16, 17, 18, 03, 19 ; notes de lecture 101908 `L15.md`, `L3.md`,
-> `L110.md` (copie `wt-argis/FableEtudes/_campagne-9eme-au-patron/…/lecture-101908/`, le chemin
+> `L110.md` (copie `wt-argis/FableEtudes/campagnes/9eme-au-patron/…/lecture-101908/`, le chemin
 > `wt-gis/…` n'existe pas) ; manifeste `9eme-base.json` (ordre : 15, 04, 16, 17, 18, 02, 03, 19…) ;
 > `misconceptions.json` ; missions publiées `01…05/06` de chaque chapitre.
 >

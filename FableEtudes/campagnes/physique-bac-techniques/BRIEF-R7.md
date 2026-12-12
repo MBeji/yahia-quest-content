@@ -13,7 +13,7 @@ Exigence R-7 de la procédure (`campagne` étape 3) :
 - **≥ 15 % des pages** de ton lot en sondage sur l'image, en priorité : les pages que la fiche déclare
   « identiques à 223433 / 223471 » (vérifie qu'elles le sont vraiment), les pages d'exercices (données
   numériques, demandes), et les pages que les lecteurs n'ont PAS vues en image (listées dans la sous-section
-  « Lecture » de chaque chapitre et dans `FableEtudes/_campagne-physique-bac-techniques/rapports-lecture.md`).
+  « Lecture » de chaque chapitre et dans `FableEtudes/campagnes/physique-bac-techniques/rapports-lecture.md`).
 - les **bornes de scope** ✅/⛔ : chaque exclusion doit être vraie pour CE manuel (pas héritée d'une référence).
 
 ## Sources (locales, hors git — ne jamais copier un PDF/PNG dans le dépôt)
@@ -35,7 +35,7 @@ Exigence R-7 de la procédure (`campagne` étape 3) :
 1. **Corrige toi-même** chaque écart SUBSTANTIEL dans la fiche (outil Edit, remplacement exact, seulement dans
    les sections de ton lot — d'autres auditeurs éditent les autres sections du même fichier en parallèle :
    ne réécris jamais le fichier entier, pas d'outil Write sur la fiche).
-2. Écris ton rapport dans `FableEtudes/_campagne-physique-bac-techniques/r7/R7-<lot>.md` : pages vues en image
+2. Écris ton rapport dans `FableEtudes/campagnes/physique-bac-techniques/r7/R7-<lot>.md` : pages vues en image
    (liste exacte), encadrés vérifiés (nombre / total), chaque écart (page, nature, avant → après, SUBSTANTIEL ou
    MINEUR, corrigé oui/non), et un **verdict par chapitre** : CONFORME, CONFORME APRÈS CORRECTIONS, ou
    NON CONFORME (seuil d'escalade : > 3 substantiels dans un chapitre ⇒ dis quelles sections relire en entier).

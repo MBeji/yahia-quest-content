@@ -26,7 +26,7 @@ Tu es un **auditeur opus en contexte vierge** d'UN chapitre que tu n'as pas écr
 
 ## Ce que tu rends
 
-Rapport dans `FableEtudes/_campagne-physique-bac-techniques/audits/AUDIT-<slug>.md` : chaque constat classé
+Rapport dans `FableEtudes/campagnes/physique-bac-techniques/audits/AUDIT-<slug>.md` : chaque constat classé
 **BLOCKER / MAJOR / MINOR**, avec fichier, n° de question, le problème, et **la correction précise** (texte de
 remplacement). Tu ne modifies PAS le chapitre (les corrections reviennent à son auteur). Pas de git.
 Réponse finale : ≤ 10 lignes (compte par sévérité, verdict : la tranche peut-elle partir après corrections ?).
