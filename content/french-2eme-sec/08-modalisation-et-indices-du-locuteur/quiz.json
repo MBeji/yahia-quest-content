@@ -6,8 +6,16 @@
       "options": [
         { "id": "a", "text": "« La boulangerie du quartier ferme définitivement samedi. »" },
         { "id": "b", "text": "« Apparemment, la boulangerie du quartier ferme samedi. »" },
-        { "id": "c", "text": "« Hélas ! la boulangerie du quartier ferme samedi. »" },
-        { "id": "d", "text": "« Quelle surprise : la boulangerie du quartier ferme samedi ! »" }
+        {
+          "id": "c",
+          "text": "« Hélas ! la boulangerie du quartier ferme samedi. »",
+          "misconceptionTag": "fr.enonciation.modaliser-pris-pour-douter"
+        },
+        {
+          "id": "d",
+          "text": "« Quelle surprise : la boulangerie du quartier ferme samedi ! »",
+          "misconceptionTag": "fr.enonciation.modaliser-pris-pour-douter"
+        }
       ],
       "correctOption": "b",
       "explanation": "L'adverbe « apparemment » indique que le locuteur se fie aux apparences : le fait est probable et demande confirmation, comme dans l'énoncé E2 du manuel. La phrase sans aucun modalisateur est un constat ; « Hélas ! » donne le fait pour sûr mais regretté ; « Quelle surprise » le donne pour sûr et dit l'étonnement. Modaliser n'est donc pas toujours douter.",
@@ -16,7 +24,11 @@
     {
       "prompt": "Outre le point d'exclamation, quel moyen modalise l'énoncé « Que la paix revienne dans ce pays ! » ?",
       "options": [
-        { "id": "a", "text": "un groupe prépositionnel de lieu" },
+        {
+          "id": "a",
+          "text": "un groupe prépositionnel de lieu",
+          "misconceptionTag": "fr.enonciation.mot-descriptif-pris-pour-modalisateur"
+        },
         { "id": "b", "text": "un adjectif qualificatif de jugement" },
         { "id": "c", "text": "un semi-auxiliaire de possibilité" },
         { "id": "d", "text": "le mode subjonctif du verbe revenir" }
@@ -28,10 +40,18 @@
     {
       "prompt": "« Le stade sera rénové dans deux ans. » Par rapport à quoi ce fait est-il situé dans le temps ?",
       "options": [
-        { "id": "a", "text": "par rapport à un autre événement, antérieur" },
+        {
+          "id": "a",
+          "text": "par rapport à un autre événement, antérieur",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        },
         { "id": "b", "text": "par rapport au lieu où se trouve le locuteur" },
         { "id": "c", "text": "par rapport au moment où le locuteur parle" },
-        { "id": "d", "text": "par rapport à une date fixe du calendrier" }
+        {
+          "id": "d",
+          "text": "par rapport à une date fixe du calendrier",
+          "misconceptionTag": "fr.enonciation.repere-temporel-confondu"
+        }
       ],
       "correctOption": "c",
       "explanation": "« Dans deux ans » se compte à partir du moment où l'on parle : sans le connaître, on ne peut pas dater la rénovation. L'énoncé est rattaché à la situation d'énonciation. Aucun autre fait ne sert de repère, aucune date n'y figure, et aucun mot ne renvoie au lieu du locuteur.",
@@ -41,9 +61,21 @@
       "prompt": "Dans laquelle de ces phrases le semi-auxiliaire « devoir » exprime-t-il la probabilité ?",
       "options": [
         { "id": "a", "text": "« La route doit être glissante : il a gelé cette nuit. »" },
-        { "id": "b", "text": "« Tu dois prévenir tes parents avant de partir. »" },
-        { "id": "c", "text": "« Les élèves doivent présenter leur carte à l'entrée. »" },
-        { "id": "d", "text": "« Nous devons respecter le silence de la bibliothèque. »" }
+        {
+          "id": "b",
+          "text": "« Tu dois prévenir tes parents avant de partir. »",
+          "misconceptionTag": "fr.enonciation.devoir-valeur-confondue"
+        },
+        {
+          "id": "c",
+          "text": "« Les élèves doivent présenter leur carte à l'entrée. »",
+          "misconceptionTag": "fr.enonciation.devoir-valeur-confondue"
+        },
+        {
+          "id": "d",
+          "text": "« Nous devons respecter le silence de la bibliothèque. »",
+          "misconceptionTag": "fr.enonciation.devoir-valeur-confondue"
+        }
       ],
       "correctOption": "a",
       "explanation": "Le locuteur déduit l'état de la route d'un indice, le gel de la nuit : on peut dire « la route est sans doute glissante » sans changer le sens. C'est la probabilité. Dans les trois autres phrases, « devoir » se remplace par « il faut que » : il exprime l'obligation, une règle à respecter et non un fait qu'on suppose.",
@@ -55,10 +87,14 @@
         {
           "id": "a",
           "text": "le Roi, qui confie sa joie à Juliette",
-          "misconceptionTag": "fr.lecture.personnage-confondu"
+          "misconceptionTag": "fr.theatre.didascalie-lue-comme-replique"
         },
         { "id": "b", "text": "l'auteur, qui s'adresse au metteur en scène" },
-        { "id": "c", "text": "Juliette, qui décrit le Roi au public" },
+        {
+          "id": "c",
+          "text": "Juliette, qui décrit le Roi au public",
+          "misconceptionTag": "fr.theatre.didascalie-lue-comme-replique"
+        },
         { "id": "d", "text": "le metteur en scène, qui s'adresse au public" }
       ],
       "correctOption": "b",
