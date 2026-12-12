@@ -41,7 +41,7 @@ Les trois exemples sont ceux du manuel. Dans chaque ligne, c'est une **structure
 1. **Repère l'essentiel** : un fait (la neige sur les routes) et ce qu'il entraîne (dormir à l'auberge). Tout le reste doit s'organiser autour de ces deux idées.
 2. **Fais de la proposition de temps le sujet** : _Quand la neige recouvrit les routes_ devient _L'enneigement des routes_, comme le coucher du soleil devient sujet dans l'exemple du manuel ; le fait passe au premier plan.
 3. **Remplace la relative par l'adjectif** : _qui étaient inquiets_ devient _inquiets_, car l'adjectif dit la même chose sans proposition.
-4. **Remplace la complétive par un complément** : _comprirent qu'ils devraient dormir_ devient _obligea… à dormir_ ; le nouveau verbe, dont le sujet est le fait, se construit avec un infinitif.
+4. **Change le verbe pour que le fait commande la suite** : _comprirent qu'ils devraient dormir_ devient _obligea… à dormir_ ; la complétive disparaît dans le nouveau tour, où le fait (l'enneigement) contraint les voyageurs.
 5. **Relis** : _L'enneigement des routes obligea les voyageurs inquiets à dormir à l'auberge._ Onze mots, et aucun fait perdu.
 
 :::
@@ -123,9 +123,9 @@ Une négation ou une image peut se réduire à un seul mot propre, à condition 
 
 ## 🔀 « Si » conjonction : un mot, plusieurs rapports logiques
 
-Baudelaire écrit : « Si tu peux rester, reste ; / Pars s'il le faut. » Maurice Carême, dans un poème du module, s'exclame devant des chemins qu'il dit « si aériens ». Le manuel demande de comparer ces vers.
+Baudelaire écrit : « Si tu peux rester, reste ; / Pars s'il le faut. » Rester n'est ici qu'une possibilité : le poète la suppose, sans savoir si elle se réalisera.
 
-Est-ce le même « si », et dit-il la même chose ?
+Ce « si » suppose-t-il toujours quelque chose ?
 
 ::: definition
 **Explicitation (manuel, p. 252)** — « Certains mots grammaticaux (conjonction, adverbe...) n'ont qu'un seul sens : ils sont **monosémiques** (exemple : "parce que" exprime la cause). D'autres sont **polysémiques** : le locuteur y recourt pour construire des raisonnements de types différents, donc pour établir des rapports logiques différents entre les idées. C'est le cas, entre autres, de "si". »
@@ -155,7 +155,7 @@ Croire que « si » suivi d'une proposition marque toujours l'hypothèse. Dans _
 :::
 
 ::: propriete
-La conjonction « si » peut introduire la conséquence (si + adjectif + que + indicatif), l'hypothèse, l'opposition et la concession (si + adjectif + que + subjonctif) ; le test de l'articulateur équivalent tranche. Cas-limite : une hypothèse peut s'exprimer **sans** « si » — par un impératif suivi de _et_, par _sans_, par un gérondif, par _sinon_ — et se réécrire avec « si » en changeant temps et modes : _En partant plus tôt, nous aurions évité la foule_ → _Si nous étions partis plus tôt, nous aurions évité la foule._
+La conjonction « si » peut introduire la conséquence (si + adjectif + que + indicatif), l'hypothèse, l'opposition entre deux faits réels (= alors que) et la concession (si + adjectif + que + subjonctif = bien que) ; le test de l'articulateur équivalent tranche. Cas-limite : une hypothèse peut s'exprimer **sans** « si » — par un impératif suivi de _et_, par _sans_, par un gérondif, par _sinon_ — et se réécrire avec « si » en changeant temps et modes : _En partant plus tôt, nous aurions évité la foule_ → _Si nous étions partis plus tôt, nous aurions évité la foule._
 :::
 
 > ⚠️ Dans cette réécriture, rappelle-toi la règle vue en séquence 3 du module 1 : **jamais de conditionnel juste après « si »** d'hypothèse (~~si nous serions partis~~).
@@ -174,9 +174,9 @@ L'**opposition**. Les deux faits sont réels (rien n'est supposé) et mis en bal
 
 ## ❗ « Si » adverbe : l'affirmation et l'intensité
 
-Ta mère te demande : « Tu n'as pas encore fini tes devoirs ? » Tu as fini. Tu réponds : « Si ! », et non « Oui ».
+Ta mère te demande : « Tu n'as pas encore fini tes devoirs ? » Tu as fini. Tu réponds : « Si ! », et non « Oui ». Maurice Carême, dans un poème du module, s'exclame devant des chemins qu'il dit « si aériens » ; le manuel demande de comparer ces vers à ceux de Baudelaire.
 
-Pourquoi ce « si », et qu'a-t-il de commun avec celui des chemins « si aériens » ?
+Pourquoi ce « si » de réponse, et qu'a-t-il de commun avec celui des chemins « si aériens » ou avec celui de Baudelaire ?
 
 ::: definition
 **Explicitation (manuel, p. 252)** — « L'adverbe "si" peut exprimer l'affirmation et l'intensité : • L'**affirmation** : «Paul ne part donc pas ?» demande Tom. «Si» , répond Alice. (Si = assurément, certainement, oui...) • L'**intensité** : la soirée était si agréable ! → La soirée était tellement agréable ! »
@@ -282,6 +282,7 @@ Le manuel fait « Mettre en évidence et exploiter la polysémie de "et" » puis
 
 | Phrase                                                 | Rapport     | Sans le mot polysémique                           |
 | ------------------------------------------------------ | ----------- | ------------------------------------------------- |
+| _Elle aime la mer **et** elle aime la montagne._       | addition    | _de plus_, elle aime la montagne                  |
 | _Les uns travaillent, **et** les autres se délassent._ | opposition  | _alors que_ les autres se délassent               |
 | _Voyage **et** tu découvriras le monde !_              | hypothèse   | _Si_ tu voyages, tu découvriras le monde.         |
 | _Il économise **pour** s'acheter un vélo._             | but         | _afin de_ s'acheter un vélo                       |
@@ -356,7 +357,7 @@ Prendre le **thème** pour la problématique. Le manuel distingue : « Le sujet 
 :::
 
 ::: propriete
-Une problématique est toujours une **question**, et une question qui admet des réponses concurrentes. Le manuel remarque que les mots exacts du sujet — le verbe _appelle_, l'expression _se mettre en route_, le nom _un ailleurs_ — suggèrent quelque chose d'obscur, de mystérieux même, dans le comportement de celui qui voyage sans y être contraint : le vocabulaire d'un sujet peut déjà signaler le problème. Cas-limite : une question en « pourquoi » ne pose pas forcément problème — _pourquoi l'eau gèle-t-elle à 0 °C ?_ appelle une explication unique.
+Une problématique est toujours une **question**, et une question qui admet des réponses concurrentes. Le manuel remarque que les mots exacts du sujet imprimé — le verbe _appelle_, l'expression _se mettre en route_, le nom _un ailleurs_, que la reformulation ci-dessus rend par « pousse » et « partir » — suggèrent quelque chose d'obscur, de mystérieux même, dans le comportement de celui qui voyage sans y être contraint : le vocabulaire d'un sujet peut déjà signaler le problème. Cas-limite : une question en « pourquoi » ne pose pas forcément problème — _pourquoi l'eau gèle-t-elle à 0 °C ?_ appelle une explication unique.
 :::
 
 ::: verifie
@@ -381,10 +382,10 @@ Deux auteurs, deux thèses : sur quelle question exacte s'opposent-ils ?
 **Manuel (p. 257-258)** — Le manuel propose de résumer la thèse de Baudelaire par la formule « "L'homme est un éternel insatisfait" » et précise que « cette thèse découle d'une question : où l'homme se sent-il le mieux ? ». Le parallèle avec Reverdy demande ensuite de formuler la **problématique** en une phrase, définie comme « la question essentielle ; celle sur quoi doit porter la discussion ».
 :::
 
-| Auteur         | Sa thèse, selon le manuel                 | La question à laquelle il répond                      |
-| -------------- | ----------------------------------------- | ----------------------------------------------------- |
-| **Baudelaire** | « on peut être mieux là où on n'est pas » | Changer de lieu peut-il rendre l'homme plus heureux ? |
-| **Reverdy**    | « être ici ou là, c'est pareil »          | Changer de lieu peut-il rendre l'homme plus heureux ? |
+| Auteur         | Sa thèse, selon le manuel                 | La question à laquelle il répond                        |
+| -------------- | ----------------------------------------- | ------------------------------------------------------- |
+| **Baudelaire** | « on peut être mieux là où on n'est pas » | _Où l'homme se sent-il le mieux ?_ (question du manuel) |
+| **Reverdy**    | « être ici ou là, c'est pareil »          | _Où l'homme se sent-il le mieux ?_                      |
 
 La dernière colonne porte deux fois la même question, et c'est le point : les deux thèses sont deux réponses opposées à **une seule** question. C'est cette question, et non l'une des deux réponses, qui forme la problématique.
 

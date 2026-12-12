@@ -26,7 +26,7 @@ Amine, élève à Kasserine, rêve d'aller étudier à Montréal. Son cousin, in
 L'ailleurs est-il donc un lieu qu'on peut placer sur une carte ?
 
 ::: definition
-**Explicitation (manuel, p. 238)** — « Les deux mots-clés du titre sont antithétiques » : **Ici** s'oppose à **Ailleurs**. L'Ici est le « Lieu où se trouve le locuteur », l'Ailleurs le « Lieu auquel aspire le locuteur ». L'homme est « toujours en quête d'un "Ailleurs" meilleur qu'"Ici". Cela se traduit par une **idéalisation** de "l'Ailleurs" et une **dépréciation** de "l'Ici". »
+**Explicitation (manuel, p. 238)** — « Les deux mots-clés du titre sont antithétiques » : **Ici** s'oppose à **Ailleurs**. L'Ici est le « Lieu où se trouve le locuteur », l'Ailleurs le « Lieu auquel aspire le locuteur ». L'homme est « toujours en quête d'un "Ailleurs" meilleur qu'"Ici". Cela se traduit par une **idéalisation** de "l'Ailleurs" et une **dépréciation** de "l'Ici" [coquille du manuel corrigée]. »
 :::
 
 | Ici                           | Ailleurs                       |
@@ -49,12 +49,12 @@ Les deux colonnes ne nomment aucun pays : elles se définissent toutes deux **pa
 
 ::: piege Erreur fréquente
 
-Croire que l'ailleurs désigne toujours un pays lointain et exotique. Le manuel donne un extrait de **François Brune** qui prouve le contraire : pour l'Européen, le tiers-monde est un ailleurs pittoresque, une parenthèse de vacances ; pour l'homme du tiers-monde, c'est l'Occident qui est l'ailleurs, un mode de vie jugé supérieur. L'ici de l'un est l'ailleurs de l'autre.
+Croire que l'ailleurs est le même lieu exotique pour tout le monde. L'extrait de **François Brune**, donné par le manuel, montre le contraire : pour l'Européen, le tiers-monde est un ailleurs pittoresque, une parenthèse de vacances ; pour l'homme du tiers-monde, c'est l'Occident qui est l'ailleurs, un mode de vie jugé supérieur. L'ici de l'un est l'ailleurs de l'autre.
 
 :::
 
 ::: propriete
-L'ici et l'ailleurs ne sont pas des lieux mais des **positions** : tout dépend de celui qui parle. Chacun idéalise ce qu'il n'a pas et déprécie ce qu'il vit. Cas-limite : deux personnes peuvent idéaliser le même ailleurs de manière différente — chez Brune, l'Européen consomme les cultures lointaines comme un spectacle, alors que l'homme du tiers-monde voit dans l'Occident ce qu'il faudrait devenir.
+L'ici et l'ailleurs ne sont pas des lieux mais des **positions** : tout dépend de celui qui parle. Chacun idéalise ce qu'il n'a pas et déprécie ce qu'il vit. Cas-limite : tout le monde n'idéalise pas l'ailleurs de la même façon. Chez Brune, l'Européen fait du tiers-monde un décor de vacances, tandis que l'homme du tiers-monde voit dans l'Occident un modèle à atteindre.
 :::
 
 ::: verifie
@@ -206,7 +206,7 @@ Donner la valeur d'un mode d'après sa seule forme : « conditionnel = doute »,
 :::
 
 ::: propriete
-L'indicatif présente le fait comme réel ; l'impératif comme commandé ; le conditionnel comme dépendant d'une condition, ou comme incertain ; le subjonctif comme voulu, possible ou envisagé dans la pensée. Cas-limite : changer de mode sans changer le contexte change le **rapport entre les interlocuteurs**. _Je te prie de me prêter ta voiture_ (indicatif) formule une demande ; _Pourrais-tu me prêter ta voiture ?_ (conditionnel) l'adoucit, comme on le fait avec quelqu'un qu'on ménage.
+L'indicatif présente le fait comme réel ; l'impératif comme commandé ; le conditionnel comme dépendant d'une condition, ou comme incertain ; le subjonctif comme voulu, possible ou envisagé dans la pensée. La condition n'est pas toujours introduite par « si » : _Avec plus d'argent, nous voyagerions_. C'est l'information rapportée (selon, d'après) qui signale l'incertain. Cas-limite : changer de mode sans changer le contexte change le **rapport entre les interlocuteurs**. _Je te prie de me prêter ta voiture_ (indicatif) formule une demande ; _Pourrais-tu me prêter ta voiture ?_ (conditionnel) l'adoucit, comme on le fait avec quelqu'un qu'on ménage.
 :::
 
 ::: verifie
@@ -214,7 +214,7 @@ Donne le mode et la valeur de chaque verbe : _Ferme la fenêtre._ — _Selon la 
 
 ---
 
-_Ferme_ : impératif, action **commandée**. _Pleuvrait_ : conditionnel, fait **incertain** — c'est une information rapportée, non vérifiée (« selon la radio ») ; il n'y a ici aucune condition en « si ». _Pleut_ : indicatif, fait **réel**, vérifiable.
+_Ferme_ : impératif, action **commandée**. _Pleuvrait_ : conditionnel, fait **incertain** — c'est une information rapportée, non vérifiée (« selon la radio ») ; aucune condition n'est posée, ni par « si » ni autrement. _Pleut_ : indicatif, fait **réel**, vérifiable.
 :::
 
 ::: retenir
@@ -283,11 +283,11 @@ Pourquoi deux locutions si proches imposent-elles deux modes ?
 
 Rempli avec les phrases de l'exercice, le tableau donne :
 
-| Comment l'action de la subordonnée est présentée    | Mode                               | Locutions temporelles                            |
-| --------------------------------------------------- | ---------------------------------- | ------------------------------------------------ |
-| reportée dans un futur incertain, douteux           | subjonctif                         | avant que · en attendant que · jusqu'à ce que    |
-| envisagée dans l'avenir et présentée comme certaine | indicatif (futur, futur antérieur) | jusqu'au moment où · quand · dès que · après que |
-| envisagée comme réelle                              | indicatif (présent)                | pendant que                                      |
+| Comment l'action de la subordonnée est présentée    | Mode                                           | Locutions temporelles                            |
+| --------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------ |
+| reportée dans un futur incertain, douteux           | subjonctif                                     | avant que · en attendant que · jusqu'à ce que    |
+| envisagée dans l'avenir et présentée comme certaine | indicatif (ici au futur ou au futur antérieur) | jusqu'au moment où · quand · dès que · après que |
+| envisagée comme réelle                              | indicatif (ici au présent)                     | pendant que                                      |
 
 La première colonne explique la deuxième : une action qui n'est pas encore assurée passe au subjonctif ; une action présentée comme acquise reste à l'indicatif.
 
@@ -307,7 +307,7 @@ La première colonne explique la deuxième : une action qui n'est pas encore ass
 :::
 
 ::: propriete
-_Avant que_, _en attendant que_, _jusqu'à ce que_ régissent le subjonctif ; _quand_, _dès que_, _jusqu'au moment où_, _après que_ l'indicatif, au futur pour une action à venir ; _pendant que_ l'indicatif présent pour une action réelle et simultanée. Cas-limite : _jusqu'à ce que_ et _jusqu'au moment où_ décrivent la même attente, mais le manuel les range dans deux cases : la première présente l'arrivée comme reportée dans un futur incertain, la seconde comme certaine. Ce n'est pas l'élève qui choisit le mode : c'est la locution qui l'impose.
+_Avant que_, _en attendant que_, _jusqu'à ce que_ régissent le subjonctif ; _quand_, _dès que_, _jusqu'au moment où_, _après que_ l'indicatif, au futur pour une action à venir ; _pendant que_ l'indicatif pour une action réelle et simultanée (au présent dans la phrase h du manuel, à l'imparfait dans un récit au passé : _pendant que nous visitions le musée_). Cas-limite : _jusqu'à ce que_ et _jusqu'au moment où_ décrivent la même attente, mais le tableau de l'exercice 4 conduit à les ranger dans deux cases : la première présente l'arrivée comme reportée dans un futur incertain, la seconde comme certaine. Ce n'est pas l'élève qui choisit le mode : c'est la locution qui l'impose.
 :::
 
 ::: verifie
@@ -359,11 +359,11 @@ Souligne l'affirmation à examiner, puis encadre les mots qui disent la tâche (
 :::
 
 ::: verifie
-Sépare l'assertion et la consigne : _À l'aide d'exemples empruntés à votre expérience, montrez que les voyages forment la jeunesse._
+Sépare l'assertion et la consigne : _À l'aide d'exemples empruntés à votre expérience, montrez que la musique aide à supporter l'ennui._
 
 ---
 
-L'assertion est _Les voyages forment la jeunesse._ La consigne tient en deux segments : « montrez que » (la tâche) et « à l'aide d'exemples empruntés à votre expérience » (le support imposé). Une reformulation possible : _En quoi mon expérience prouve-t-elle que les voyages forment la jeunesse ?_
+L'assertion est _La musique aide à supporter l'ennui._ La consigne tient en deux segments : « montrez que » (la tâche) et « à l'aide d'exemples empruntés à votre expérience » (le support imposé). Une reformulation possible : _En quoi mon expérience prouve-t-elle que la musique aide à supporter l'ennui ?_
 :::
 
 ::: retenir
@@ -372,7 +372,7 @@ Un sujet d'essai comporte une assertion, l'idée à examiner, et une consigne, l
 
 ## 🧭 La tâche que demande la consigne : analyser l'extrait, non l'expliquer
 
-Reprends le sujet sur le rêve et l'extrait de **Colette**, tiré des _Vrilles de la vigne_. La locutrice décrit à un « tu » le pays qu'elle a quitté : des forêts éclatantes, une herbe d'un vert apaisant. Au conditionnel, elle imagine qu'il y arrive un jour d'été et ne veut plus en repartir. Puis elle se reprend : qu'il n'y aille pas, il ne trouverait qu'une campagne triste et pauvre.
+Reprends le sujet sur le rêve et l'extrait de **Colette**, tiré des _Vrilles de la vigne_. La locutrice décrit à un « tu » la région natale dont elle s'est éloignée : des forêts éclatantes, une herbe d'un vert apaisant. Au conditionnel, elle imagine qu'il y arrive un jour d'été et ne veut plus en repartir. Puis elle se reprend : qu'il n'y aille pas, il ne trouverait qu'une campagne triste et pauvre.
 
 Que faut-il faire de cet extrait : l'expliquer ligne à ligne, ou s'en servir ?
 
@@ -403,7 +403,7 @@ Transformer l'essai en explication de texte : relever les procédés de chaque p
 :::
 
 ::: propriete
-Les verbes de la consigne fixent la tâche : « dites », « s'appuyer sur » invitent à analyser et à expliquer ; un extrait proposé comme appui oriente la réflexion et sert de preuve, il n'est pas à expliquer. Cas-limite : « Qu'en pensez-vous ? », placé après une assertion (manuel, exercice 2), te demande au contraire ton propre jugement sur cette assertion.
+Les verbes de la consigne fixent la tâche : « dites », « s'appuyer sur » invitent à analyser et à expliquer ; « Montrez que » et « expliquez » imposent eux aussi d'établir l'assertion, sans la discuter ; un extrait proposé comme appui oriente la réflexion et sert de preuve, il n'est pas à expliquer. Cas-limite : « Qu'en pensez-vous ? », placé après une assertion (manuel, exercice 2), te demande au contraire ton propre jugement sur cette assertion.
 :::
 
 ::: verifie

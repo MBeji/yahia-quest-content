@@ -26,13 +26,13 @@ Comment un titre de quelques mots peut-il déjà orienter ta lecture ?
 **Explicitation (manuel, p. 260)** — « Le titre d'un livre (ou d'un film) a toujours un **pouvoir suggestif** : il est conçu pour éveiller la curiosité et susciter l'intérêt du lecteur (ou du spectateur). » Le manuel classe les titres selon leur base : un **groupe nominal minimal**, un **groupe nominal étendu** ou une **phrase**.
 :::
 
-| Titre (manuel, p. 260) | Analyse syntaxique                     | Ce que le titre produit                                         |
-| ---------------------- | -------------------------------------- | --------------------------------------------------------------- |
-| L'étranger             | déterminant + nom                      | un sens ouvert : un homme étranger, ou l'ensemble des pays étrangers ? |
-| Sindbad                | nom propre                             | un **titre emblématique** : c'est un **personnage-titre**       |
-| Spleen et Idéal        | nom + conjonction de coordination + nom | une structure binaire qui associe deux termes antithétiques     |
-| Toits sans toits       | nom + préposition + nom                | un jeu sur les sonorités et sur la polysémie du mot « toit »    |
-| Le chant du monde      | déterminant + nom + préposition + nom  | le monde est personnifié : il « chante »                        |
+| Titre (manuel, p. 260) | Analyse syntaxique                      | Ce que le titre produit                                                |
+| ---------------------- | --------------------------------------- | ---------------------------------------------------------------------- |
+| L'étranger             | déterminant + nom                       | un sens ouvert : un homme étranger, ou l'ensemble des pays étrangers ? |
+| Sindbad                | nom propre                              | un **titre emblématique** : c'est un **personnage-titre**              |
+| Spleen et Idéal        | nom + conjonction de coordination + nom | une structure binaire qui associe deux termes antithétiques            |
+| Toits sans toits       | nom + préposition + nom                 | un jeu sur les sonorités et sur la polysémie du mot « toit »           |
+| Le chant du monde      | déterminant + nom + préposition + nom   | le monde est personnifié : il « chante »                               |
 
 Les deux premières lignes sont des groupes nominaux **minimaux** ; les trois suivantes des groupes **étendus**, où le nom reçoit un complément ou un autre nom coordonné. Chaque mot ajouté donne au lecteur une piste de plus.
 
@@ -52,7 +52,7 @@ Fermer trop vite le sens d'un titre court. Devant _L'étranger_, on décide auss
 :::
 
 ::: propriete
-Un **groupe nominal minimal** se réduit à un déterminant et un nom, ou à un nom propre seul ; un **groupe nominal étendu** enrichit le nom par une préposition et un complément, ou par un second nom coordonné. Plus le titre est étendu, plus il oriente le lecteur ; plus il est réduit, plus il laisse ouvert. Cas-limite : un nom propre seul, comme _Sindbad_, peut suffire à tout suggérer quand le personnage est devenu un symbole — ici celui du « voyageur ».
+Un **groupe nominal minimal** se réduit à un déterminant et un nom, ou à un nom propre seul ; un **groupe nominal étendu** enrichit le nom par une préposition et un complément, ou par un second nom coordonné. Souvent, plus le titre est étendu, plus il oriente le lecteur, et plus il est réduit, plus il laisse de lectures ouvertes ; mais un titre étendu peut aussi jouer sur un double sens, comme _Toits sans toits_. Cas-limite : un nom propre seul, comme _Sindbad_, peut suffire à tout suggérer quand le personnage est devenu un symbole — ici celui du « voyageur ».
 :::
 
 ::: verifie
@@ -77,11 +77,11 @@ Pourquoi ne produisent-ils pas le même effet sur le lecteur ?
 **Explicitation (manuel, p. 261)** — Titre formé à partir d'une phrase : « Phrase interrogative — Qu'est-ce que la littérature ? » : « L'interrogation crée chez le lecteur un besoin d'information sur la littérature. » « Phrase infinitive — Partir » : « L'infinitif fait disparaître le sujet de l'action pour donner à celle-ci une portée générale. » « Phrase verbale — Quand la Chine se réveillera » : « Le titre suscite certaines questions : - Que se passera-t-il quand la Chine se réveillera ? - Quand cela se produira-t-il ? »
 :::
 
-| Titre                  | Structure                        | Effet sur le lecteur                                  |
-| ---------------------- | -------------------------------- | ----------------------------------------------------- |
-| Le départ              | groupe nominal minimal           | il nomme un événement, sans dire qui part ni quand    |
-| Partir                 | phrase infinitive                | l'action vaut pour tous : personne n'est désigné      |
-| Quand partirons-nous ? | phrase interrogative             | le lecteur attend une réponse : il veut savoir        |
+| Titre                  | Structure              | Effet sur le lecteur                               |
+| ---------------------- | ---------------------- | -------------------------------------------------- |
+| Le départ              | groupe nominal minimal | il nomme un événement, sans dire qui part ni quand |
+| Partir                 | phrase infinitive      | l'action vaut pour tous : personne n'est désigné   |
+| Quand partirons-nous ? | phrase interrogative   | le lecteur attend une réponse : il veut savoir     |
 
 Les deux dernières lignes contiennent un **verbe** : c'est ce qui fait d'un titre une phrase, quelle que soit sa longueur.
 
@@ -126,11 +126,11 @@ Qu'est-ce qui donne à un titre son pouvoir sur le lecteur ?
 **Encadré de synthèse (manuel, p. 261)** — « Plusieurs éléments interviennent pour donner un **pouvoir évocateur** au titre : la structure syntaxique, les figures de style, les jeux de sonorités... » L'exercice 1 retient trois figures, que tu connais depuis le module 1 : l'**antithèse** (des termes contraires disposés de façon symétrique), la **métaphore** (le comparé directement assimilé au comparant, sans outil de comparaison) et la **personnification** (faire agir ou parler une chose comme une personne).
 :::
 
-| Titre (manuel, p. 261)       | Figure             | Comment elle fonctionne                                  |
-| ---------------------------- | ------------------ | -------------------------------------------------------- |
-| Les Rayons et les ombres     | antithèse          | « rayons » et « ombres » s'opposent, de part et d'autre de « et » |
-| Voyage au bout de la nuit    | métaphore          | la nuit devient un territoire que l'on parcourt jusqu'au bout |
-| Dialogue des civilisations   | personnification   | des civilisations se parlent, comme des personnes        |
+| Titre (manuel, p. 261)     | Figure (notre classement) | Comment elle fonctionne                                           |
+| -------------------------- | ------------------------- | ----------------------------------------------------------------- |
+| Les Rayons et les ombres   | antithèse                 | « rayons » et « ombres » s'opposent, de part et d'autre de « et » |
+| Voyage au bout de la nuit  | métaphore                 | la nuit devient un territoire que l'on parcourt jusqu'au bout     |
+| Dialogue des civilisations | personnification          | des civilisations se parlent, comme des personnes                 |
 
 Le titre _Toits sans toits_ ajoute un quatrième levier : les **sonorités**. Le manuel y relève une allitération et une assonance, c'est-à-dire la reprise d'un même son consonne (le [t]) et d'un même son voyelle d'un mot à l'autre.
 
@@ -176,10 +176,10 @@ Comment nommer ces deux parties d'une phrase ?
 **Explicitation (manuel, p. 264)** — « Pour comprendre comment s'enchaînent les phrases dans un texte : il est nécessaire de distinguer le **thème** et le **propos**. – Le thème → ce dont on parle (l'objet de l'information). – Le propos → ce qu'on dit du thème (l'information nouvelle qu'on apporte). » Exemple du manuel : « Daniel / aimait la mer » — « Daniel » est le thème, « aimait la mer » le propos.
 :::
 
-| Phrase (manuel, exercice 1, p. 266)                        | Thème            | Propos                                     |
-| ---------------------------------------------------------- | ---------------- | ------------------------------------------ |
-| La publicité est une affirmation d'optimisme et de gaîté.  | La publicité     | est une affirmation d'optimisme et de gaîté |
-| Celle-ci me plaît davantage.                               | Celle-ci         | me plaît davantage                         |
+| Phrase (manuel, exercice 1, p. 266)                       | Thème        | Propos                                      |
+| --------------------------------------------------------- | ------------ | ------------------------------------------- |
+| La publicité est une affirmation d'optimisme et de gaîté. | La publicité | est une affirmation d'optimisme et de gaîté |
+| Celle-ci me plaît davantage.                              | Celle-ci     | me plaît davantage                          |
 
 Le thème répond à la question « de qui ou de quoi parle-t-on ? », le propos à « qu'est-ce qu'on en dit ? » : ce sont les deux questions que le manuel propose pour s'aider.
 
@@ -224,11 +224,11 @@ D'où vient le thème de chaque nouvelle phrase ?
 **Explicitation (manuel, p. 264-266)** — « Une progression est indispensable pour passer d'une phrase à l'autre. Il existe trois types de progression (trois façons d'enchaîner les phrases). » On distingue la **progression à thème constant**, la **progression à thème linéaire** — ou « **progression en escalier** » — et la **progression à thème éclaté**.
 :::
 
-| Progression       | Schéma (manuel, p. 265-266)                                        | Exemple                                                                                    |
-| ----------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| à thème constant  | thème 1 → propos 1 ; thème 1 → propos 2 ; thème 1 → propos 3       | « La jeune fille entra. Elle alla vers la fenêtre. Elle l'ouvrit et regarda le paysage. » (p. 266) |
-| à thème linéaire  | thème 1 → propos 1 ; thème 2 (tiré du propos 1) → propos 2 ; …     | « Daniel s'identifiait à Sindbad. Le personnage des «Mille et une nuits» le fascinait… » (p. 264) |
-| à thème éclaté    | thème global → sous-thème 1, sous-thème 2, sous-thème 3            | les Européens → « Les Allemands », « Les Britanniques », « Les Suédois » (p. 264-265)       |
+| Progression      | Schéma (manuel, p. 265-266)                                    | Exemple                                                                                            |
+| ---------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| à thème constant | thème 1 → propos 1 ; thème 1 → propos 2 ; thème 1 → propos 3   | « La jeune fille entra. Elle alla vers la fenêtre. Elle l'ouvrit et regarda le paysage. » (p. 266) |
+| à thème linéaire | thème 1 → propos 1 ; thème 2 (tiré du propos 1) → propos 2 ; … | « Daniel s'identifiait à Sindbad. Le personnage des «Mille et une nuits» le fascinait… » (p. 264)  |
+| à thème éclaté   | thème global → sous-thème 1, sous-thème 2, sous-thème 3        | les Européens → « Les Allemands », « Les Britanniques », « Les Suédois » (p. 264-265)              |
 
 Lis la colonne du milieu : tout se joue sur l'**origine du nouveau thème** — le même thème repris, le propos d'avant, ou une partie d'un thème plus large.
 
@@ -273,10 +273,10 @@ Quelle progression convient à quel type de texte ?
 **Manuel, p. 267** — « La progression à thème constant est le type de progression le plus approprié au **récit**. » « La progression à thème linéaire et la progression à thème éclaté conviennent particulièrement à la **description**, à l'**explication** et à l'**argumentation**. »
 :::
 
-| Type de texte                            | Progression conseillée       | Ce qu'elle permet                                                                    |
-| ---------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------ |
-| récit                                    | à thème constant             | suivre un même personnage d'action en action                                         |
-| description, explication, argumentation  | à thème linéaire ou éclaté   | l'éclaté passe en revue les parties d'un lieu ou d'une question ; le linéaire fait naître chaque idée de la précédente |
+| Type de texte                           | Progression conseillée     | Ce qu'elle permet                                                                                                      |
+| --------------------------------------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| récit                                   | à thème constant           | suivre un même personnage d'action en action                                                                           |
+| description, explication, argumentation | à thème linéaire ou éclaté | l'éclaté passe en revue les parties d'un lieu ou d'une question ; le linéaire fait naître chaque idée de la précédente |
 
 La colonne de droite est notre lecture des conseils du manuel : elle dit pourquoi chaque progression sert chaque type de texte.
 
@@ -321,13 +321,13 @@ Comment tirer un plan d'un sujet qui ne pose pas de question ?
 **Encadré « Compréhension du sujet » (manuel, p. 269)** — « C'est un sujet à trois termes : la ville, la nature et le bonheur. Il s'agit d'examiner les rapports qui existent entre chacun de ces termes et les deux autres. » « L'élément commun entre les trois termes, c'est l'homme. » « On peut, de ce fait, dégager la **problématique**. Où l'homme peut-il être heureux : en ville ou dans la nature ? » « Le **plan** du sujet découle de la problématique. »
 :::
 
-| Étape                      | Sur le sujet du manuel                                        |
-| -------------------------- | ------------------------------------------------------------- |
-| les termes du sujet        | la ville, la nature, le bonheur                               |
-| leur élément commun        | l'homme                                                       |
-| la problématique           | Où l'homme peut-il être heureux : en ville ou dans la nature ? |
-| la réponse de la thèse     | les romantiques : dans la nature                              |
-| les parties du plan        | 1) La ville exclut le bonheur. 2) La nature est propice au bonheur. |
+| Étape                  | Sur le sujet du manuel                                              |
+| ---------------------- | ------------------------------------------------------------------- |
+| les termes du sujet    | la ville, la nature, le bonheur                                     |
+| leur élément commun    | l'homme                                                             |
+| la problématique       | Où l'homme peut-il être heureux : en ville ou dans la nature ?      |
+| la réponse de la thèse | les romantiques : dans la nature                                    |
+| les parties du plan    | 1) La ville exclut le bonheur. 2) La nature est propice au bonheur. |
 
 Chaque partie du plan répond à la problématique : c'est elle, et non le thème seul, qui découpe le développement.
 
@@ -373,10 +373,10 @@ Comment la grammaire et le vocabulaire d'un texte en livrent-ils le plan ?
 **Encadré « Compréhension du poème » (manuel, p. 269)** — « Dans les subordonnées (les sept premiers vers), la ville est évoquée seulement à travers les souffrances de ceux qui y vivent → champ lexical de la souffrance. » « Ce n'est que dans la proposition principale (vers 8) que le mot "villes" est mentionné (le pluriel permet la généralisation) ». « Le plan est le suivant : 1) La ville exclut le bonheur. 2) Il faut quitter la ville... et se réfugier dans la nature. »
 :::
 
-| Partie du poème                | Indice                       | Partie du plan                                   |
-| ------------------------------ | ---------------------------- | ------------------------------------------------ |
-| vers 1 à 7 : subordonnées      | champ lexical de la souffrance | 1) La ville exclut le bonheur.                 |
-| vers 8 et 9 : principale       | impératif, « villes » au pluriel | 2) Il faut quitter la ville… et se réfugier dans la nature. |
+| Partie du poème           | Indice                           | Partie du plan                                              |
+| ------------------------- | -------------------------------- | ----------------------------------------------------------- |
+| vers 1 à 7 : subordonnées | champ lexical de la souffrance   | 1) La ville exclut le bonheur.                              |
+| vers 8 et 9 : principale  | impératif, « villes » au pluriel | 2) Il faut quitter la ville… et se réfugier dans la nature. |
 
 La structure de la phrase (subordonnées, puis principale) donne les deux parties ; le champ lexical donne le contenu de chacune.
 
