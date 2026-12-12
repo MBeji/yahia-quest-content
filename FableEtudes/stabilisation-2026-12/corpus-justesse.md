@@ -15,10 +15,9 @@
 des audits **complets** (toutes les questions d'une matière, pas un échantillon), avec la même méthode et les mêmes outils
 (`aveugle.py`, `comparer.py`, `appliquer.py`, `BRIEF-AUDITEUR.md`, `BRIEF-CORRECTEUR.md`).
 
-**Avant toute chose** : (1) vérifier que GitHub Actions démarre de nouveau (voir le piège « facturation ») ; (2) si la
-PR #1038 (C2f) n'est pas mergée, la sortir du brouillon, attendre `content-ci` verte, merger, puis publier
-`apply-content.yml` avec les slugs **compilés** des 28 matières de C2f (liste dans l'issue `content-drift` ouverte au
-merge) et vérifier « Appliquer », « Vérifier en base », « Journaliser », l'issue `content-drift` close.
+**État de production** : tout le sondage est publié (C2f : PR #1038, `apply-content` run 48976284202 du 2026-12-12, 28
+matières). Actions a été bloqué par la facturation du compte du 2026-12-11 17:12 UTC au 2026-12-12 au matin (voir le
+piège « facturation »).
 
 **Lancer un audit complet** : un chapitre = une consigne. `consigne.py` ne connaît que les lots du sondage ; pour la vague
 2, donner à l'auditeur opus le brief et la liste des chapitres (`python3 -I outils/aveugle.py <matière> <chapitre>`,
@@ -605,7 +604,7 @@ P2 non traités : 121 ; P3 : 30. À vérifier sur le sujet officiel avant correc
 des examens 2022, question 4 — « idée fabuleuse » est attribuée à la mère, la seule occurrence transcrite est dite par
 Mme Leroux ; la clé reste juste dans les deux cas.
 
-### C2f (2026-12-11) — 2 réponses fausses, 38 P0 et 82 P1 ; 111 corrigés, 9 reportés au propriétaire (PR #1038)
+### C2f (2026-12-11) — 2 réponses fausses, 38 P0 et 82 P1 ; 111 corrigés, 9 reportés au propriétaire (PR #1038, `apply-content` run 48976284202)
 
 Ordre suivi (celui de `file-de-reprise.json` sur `main@d6fb4f2c`, sans écart) : L084 culture générale en français
 (constats de L082 et L083 reportés d'abord), L085-L087 éducation islamique de la 1ʳᵉ à la 5ᵉ (et `eveil-scientifique-1ere`),
@@ -671,7 +670,7 @@ tunisien en main, peut trancher. Sortent 🟢 : `eveil-scientifique-4eme` (0 %),
 | Critère | État |
 |---|---|
 | Les 136 matières ont un taux mesuré et un classement | ✅ les 111 matières sources (qui se compilent vers les 136 de la production), chacune sur tout son échantillon : **29 🟢, 82 🟠, 0 🔴** ; défauts majeurs 4,98 % [4,57 ; 5,43] sur 9 935 questions |
-| Zéro clé fausse connue en production | ⏳ six trouvées sur 9 935 questions (0,06 %, borne haute 0,13 %), toutes corrigées : quatre publiées (C2c à C2e), **deux (`eveil-scientifique-2eme/08`, C2f) corrigées dans la PR #1038, en attente de merge et de publication** — GitHub Actions bloqué par la facturation du compte ; deux libellés de `arabic-8eme/23` en attente d'une lecture du manuel |
+| Zéro clé fausse connue en production | ✅ six trouvées sur 9 935 questions (0,06 %, borne haute 0,13 %), toutes corrigées et publiées — les deux dernières (`eveil-scientifique-2eme/08`, C2f) par la PR #1038 et `apply-content` run 48976284202 du 2026-12-12 (28 matières, « Appliquer », « Vérifier en base », « Journaliser » verts) ; deux libellés de `arabic-8eme/23` en attente d'une lecture du manuel |
 | P1 des chapitres sondés corrigés | ✅ 331 sur 359 (4 transmis à C1, 24 reportés au propriétaire : trigonométrie et chapitre 10 de 9ᵉ, dix écarts de chapitrage, comptes de versets et riwāya, `arabic-8eme/23`) |
 | Vague 2 proposée, chiffrée, ordonnée | ✅ § 6 |
 
@@ -681,8 +680,8 @@ n'est **pas fini** : un défaut majeur pour vingt questions, et 82 matières sur
 d'audit complet. Les défauts se concentrent dans trois familles, qui orientent la vague 2 : les **diagnostics de
 distracteurs** jamais recalculés (« l'erreur fréquente donne … »), les **notions testées par les missions « défi »
 jamais enseignées**, et la **langue** des matières de langue (énoncés cassés par les gabarits, règles « toujours / jamais »
-trop absolues). Trois critères sur quatre sont remplis ; le quatrième (zéro clé fausse en production) le sera à la
-publication de la PR #1038, dès qu'Actions repart.
+trop absolues). **Les quatre critères sont remplis** depuis la publication de la PR #1038 (2026-12-12) ; le chantier de justesse passe à la
+vague 2.
 
 ## 6. Vague 2 — audits complets, dans cet ordre
 
