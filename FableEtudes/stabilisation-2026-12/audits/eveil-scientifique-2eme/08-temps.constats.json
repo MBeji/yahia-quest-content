@@ -1,0 +1,206 @@
+{
+  "matiere": "eveil-scientifique-2eme",
+  "chapitre": "08-temps",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P0 — cours.md § الأحداث غير الدوريّة et resume.md classent « عيد الميلاد » comme non périodique, contre la définition même du cours (« تعود كلّ مرّة بعد نفس المدّة ») et contre la fiche officielle qui le cite comme exemple de حدث دوريّ. Le reste (ordre chronologique, plus rapide = plus longue distance dans la même durée) est juste ; figures vraies.",
+    "teste_donc_enseigne": "P1 — l'ordre des saisons (exercices/04-defi.json#1) n'est enseigné nulle part ; durées « ساعة / دقيقة » (04-defi#3) non enseignées (simple culture, non retenu).",
+    "clarte_pour_l_age": "ok — phrases courtes, une figure par notion.",
+    "fidelite_fiche": "écart P0 : la fiche 2eme-base/eveil.md (محور 8, المستلزمات) donne « مشاهد لأحداث دوريّة (الأعياد، عيد الميلاد…) » ; le chapitre enseigne l'inverse."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🎈 الْأَحْدَاثُ غَيْرُ الدَّوْرِيَّةِ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le cours range « عِيدُ مِيلَادِكَ » parmi les événements non périodiques. Or il revient chaque année à date fixe : c'est un événement périodique selon la définition donnée deux paragraphes plus haut (« تَعُودُ كُلَّ مَرَّةٍ بَعْدَ نَفْسِ الْمُدَّةِ »), et la fiche officielle (guide CNP p.25) le cite précisément comme exemple de حدث دوريّ. La phrase finale réduit en outre le périodique au quotidien (« لَا تَأْتِي كُلَّ يَوْمٍ »), ce que contredit l'exercice 05#3 (le vendredi chaque semaine, clé « دوريّ »).",
+      "preuve": "Définition du cours : périodique = revient régulièrement après la même durée. Anniversaire : tous les 365/366 jours, même date → périodique (période d'un an), comme les jours de la semaine (période 7 jours) que le cours classe périodiques. Fiche 2eme-base/eveil.md l.126 : « مشاهد لأحداث دوريّة (الأعياد، عيد الميلاد…) ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "مِثْلَ: **نُزُولِ الْمَطَرِ**، وَ**عِيدِ مِيلَادِكَ**، وَ**كَسْرِ قَلَمٍ**، وَ**زِيَارَةِ الْجَدَّةِ**. لَا تَأْتِي كُلَّ يَوْمٍ بِانْتِظَامٍ مِثْلَ اللَّيْلِ وَالنَّهَارِ.",
+          "apres": "مِثْلَ: **نُزُولِ الْمَطَرِ**، وَ**كَسْرِ قَلَمٍ**، وَ**زِيَارَةِ الْجَدَّةِ**. لَا تَعُودُ بِانْتِظَامٍ بَعْدَ نَفْسِ الْمُدَّةِ مِثْلَ اللَّيْلِ وَالنَّهَارِ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "مِثْلَ: **تَعَاقُبِ اللَّيْلِ وَالنَّهَارِ** كُلَّ يَوْمٍ، وَ**أَيَّامِ الْأُسْبُوعِ** السَّبْعَةِ، وَعَوْدَةِ **الصَّبَاحِ** كُلَّ يَوْمٍ.",
+          "apres": "مِثْلَ: **تَعَاقُبِ اللَّيْلِ وَالنَّهَارِ** كُلَّ يَوْمٍ، وَ**أَيَّامِ الْأُسْبُوعِ** السَّبْعَةِ، وَعَوْدَةِ **الصَّبَاحِ** كُلَّ يَوْمٍ، وَ**عِيدِ مِيلَادِكَ** كُلَّ سَنَةٍ، وَ**فُصُولِ السَّنَةِ**: الْخَرِيفُ ثُمَّ الشِّتَاءُ ثُمَّ الرَّبِيعُ ثُمَّ الصَّيْفُ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session : fiche 2eme-base/eveil.md (guide CNP) cite « عيد الميلاد » parmi les أحداث دوريّة ; le cours définit le dوري par « يتكرّر بانتظام » — un anniversaire revient chaque année."
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Le résumé répète l'erreur : « عِيدُ الْمِيلَادِ » donné comme non périodique.",
+      "preuve": "Voir le constat cours.md ci-dessus (anniversaire = période d'un an ; fiche officielle).",
+      "correction": [
+        {
+          "champ": "resume.md",
+          "avant": "- **الْأَحْدَاثُ غَيْرُ الدَّوْرِيَّةِ:** لَا تَتَكَرَّرُ بِانْتِظَامٍ، مِثْلَ نُزُولِ الْمَطَرِ وَعِيدِ الْمِيلَادِ.",
+          "apres": "- **الْأَحْدَاثُ غَيْرُ الدَّوْرِيَّةِ:** لَا تَتَكَرَّرُ بِانْتِظَامٍ، مِثْلَ نُزُولِ الْمَطَرِ وَكَسْرِ قَلَمٍ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الْأَحْدَاثُ الدَّوْرِيَّةُ:** تَتَكَرَّرُ بِانْتِظَامٍ، مِثْلَ تَعَاقُبِ اللَّيْلِ وَالنَّهَارِ وَأَيَّامِ الْأُسْبُوعِ.",
+          "apres": "- **الْأَحْدَاثُ الدَّوْرِيَّةُ:** تَتَكَرَّرُ بِانْتِظَامٍ، مِثْلَ تَعَاقُبِ اللَّيْلِ وَالنَّهَارِ وَأَيَّامِ الْأُسْبُوعِ وَعِيدِ الْمِيلَادِ (كُلَّ سَنَةٍ)."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session : fiche 2eme-base/eveil.md (guide CNP) cite « عيد الميلاد » parmi les أحداث دوريّة ; le cours définit le dوري par « يتكرّر بانتظام » — un anniversaire revient chaque année."
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P0",
+      "categorie": "cle-fausse",
+      "constat": "Parmi « تعاقب الليل والنهار، نزول المطر، أيّام الأسبوع، عيد الميلاد », trois événements sont périodiques (seul la pluie ne l'est pas) ; la clé « 2 » exclut à tort l'anniversaire.",
+      "preuve": "Nuit/jour : période 1 jour ✓ ; jours de la semaine : période 7 jours ✓ ; anniversaire : période 1 an ✓ (fiche officielle : عيد الميلاد = حدث دوريّ) ; pluie : irrégulière ✗ → 3 périodiques. L'option c (2, sans l'anniversaire) encode justement l'idée fausse « périodique = quotidien ».",
+      "correction": [
+        {
+          "champ": "correctOption",
+          "avant": "c",
+          "apres": "a"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "ثَلَاثَةٌ (3)",
+          "apres": "ثَلَاثَةٌ (3): تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ وَأَيَّامُ الْأُسْبُوعِ وَعِيدُ الْمِيلَادِ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الدَّوْرِيُّ يَتَكَرَّرُ بِانْتِظَامٍ: تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ وَأَيَّامُ الْأُسْبُوعِ، أَيِ اثْنَانِ (2)؛ أَمَّا نُزُولُ الْمَطَرِ وَعِيدُ الْمِيلَادِ فَغَيْرُ دَوْرِيَّيْنِ.",
+          "apres": "الدَّوْرِيُّ يَتَكَرَّرُ بِانْتِظَامٍ بَعْدَ نَفْسِ الْمُدَّةِ: تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ (كُلَّ يَوْمٍ)، وَأَيَّامُ الْأُسْبُوعِ (كُلَّ أُسْبُوعٍ)، وَعِيدُ الْمِيلَادِ (كُلَّ سَنَةٍ)، أَيْ ثَلَاثَةٌ (3)؛ أَمَّا نُزُولُ الْمَطَرِ فَغَيْرُ دَوْرِيٍّ. الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ الدَّوْرِيَّ يَتَكَرَّرُ كُلَّ يَوْمٍ فَقَطْ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session : fiche 2eme-base/eveil.md (guide CNP) cite « عيد الميلاد » parmi les أحداث دوريّة ; le cours définit le dوري par « يتكرّر بانتظام » — un anniversaire revient chaque année."
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P0",
+      "categorie": "cle-fausse",
+      "constat": "La clé affirme que l'anniversaire est « غير دوريّ » ; c'est faux (période d'un an, fiche officielle). L'énoncé qualifie de « الخطأ الشائع » une affirmation de l'enfant qui est en réalité juste, et aucune option n'est alors correcte (b ajoute « كلّ الأحداث دوريّة », faux). L'explication invente un critère « بانتظام قريب … اليوميّ » que 05-entrainement#3 contredit (vendredi hebdomadaire = دوريّ).",
+      "preuve": "Définition du cours : périodique = revient après la même durée ; anniversaire : chaque année à la même date → périodique. Donc l'énoncé de l'enfant est vrai et l'option-clé fausse.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "الْخَطَأُ الشَّائِعُ: قَالَ طِفْلٌ «عِيدُ الْمِيلَادِ حَدَثٌ دَوْرِيٌّ مِثْلَ اللَّيْلِ وَالنَّهَارِ». مَا الصَّحِيحُ؟",
+          "apres": "الْخَطَأُ الشَّائِعُ: قَالَ طِفْلٌ «عِيدُ الْمِيلَادِ لَيْسَ دَوْرِيًّا لِأَنَّهُ لَا يَأْتِي كُلَّ يَوْمٍ مِثْلَ اللَّيْلِ وَالنَّهَارِ». مَا الصَّحِيحُ؟"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "عِيدُ الْمِيلَادِ لَا يَعُودُ بِانْتِظَامٍ كُلَّ يَوْمٍ مِثْلَ اللَّيْلِ وَالنَّهَارِ؛ نَعْتَبِرُهُ غَيْرَ دَوْرِيٍّ فِي حَيَاتِنَا الْيَوْمِيَّةِ",
+          "apres": "عِيدُ الْمِيلَادِ يَعُودُ بِانْتِظَامٍ كُلَّ سَنَةٍ، فَهُوَ دَوْرِيٌّ وَإِنْ لَمْ يَأْتِ كُلَّ يَوْمٍ"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "صَحِيحٌ، كُلُّ الْأَحْدَاثِ دَوْرِيَّةٌ",
+          "apres": "صَحِيحٌ، الدَّوْرِيُّ هُوَ مَا يَتَكَرَّرُ كُلَّ يَوْمٍ فَقَطْ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْخَطَأُ الشَّائِعُ: عَدُّ كُلِّ حَدَثٍ مُتَكَرِّرٍ دَوْرِيًّا. الْحَدَثُ الدَّوْرِيُّ يَعُودُ بِانْتِظَامٍ قَرِيبٍ مِثْلَ اللَّيْلِ وَالنَّهَارِ كُلَّ يَوْمٍ؛ أَمَّا عِيدُ الْمِيلَادِ فَلَا يَأْتِي بِهَذَا الِانْتِظَامِ الْيَوْمِيِّ، فَنَعُدُّهُ غَيْرَ دَوْرِيٍّ.",
+          "apres": "الْخَطَأُ الشَّائِعُ: الظَّنُّ أَنَّ الدَّوْرِيَّ يَتَكَرَّرُ كُلَّ يَوْمٍ فَقَطْ. الْحَدَثُ الدَّوْرِيُّ يَعُودُ بِانْتِظَامٍ بَعْدَ نَفْسِ الْمُدَّةِ: اللَّيْلُ وَالنَّهَارُ كُلَّ يَوْمٍ، وَيَوْمُ الْجُمُعَةِ كُلَّ أُسْبُوعٍ، وَعِيدُ الْمِيلَادِ كُلَّ سَنَةٍ؛ فَعِيدُ الْمِيلَادِ حَدَثٌ دَوْرِيٌّ."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session : fiche 2eme-base/eveil.md (guide CNP) cite « عيد الميلاد » parmi les أحداث دوريّة ; le cours définit le dوري par « يتكرّر بانتظام » — un anniversaire revient chaque année."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Clé juste (nuit/jour, seul quotidien), mais l'explication affirme que tout le reste, dont « عيد الميلاد », « لا يتكرّر بانتظام » : faux pour l'anniversaire (annuel).",
+      "preuve": "Anniversaire : revient chaque année à date fixe → se répète régulièrement, mais pas chaque jour ; seule la seconde affirmation sert la clé.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ يَعُودُ بِانْتِظَامٍ كُلَّ يَوْمٍ، فَهُوَ حَدَثٌ دَوْرِيٌّ؛ أَمَّا الْبَاقِي فَلَا يَتَكَرَّرُ بِانْتِظَامٍ.",
+        "apres": "تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ يَعُودُ بِانْتِظَامٍ كُلَّ يَوْمٍ، فَهُوَ حَدَثٌ دَوْرِيٌّ يَوْمِيٌّ؛ أَمَّا عِيدُ الْمِيلَادِ فَيَعُودُ كُلَّ سَنَةٍ لَا كُلَّ يَوْمٍ، وَنُزُولُ الثَّلْجِ وَكَسْرُ الْقَلَمِ لَا يَتَكَرَّرَانِ بِانْتِظَامٍ."
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session : fiche 2eme-base/eveil.md (guide CNP) cite « عيد الميلاد » parmi les أحداث دوريّة ; le cours définit le dوري par « يتكرّر بانتظام » — un anniversaire revient chaque année."
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Clé juste (d), mais l'explication range « الْعِيدُ » parmi les événements non périodiques — faux (les fêtes et l'anniversaire reviennent chaque année ; fiche officielle).",
+      "preuve": "Les options a et c restent fausses à cause de « نزول المطر » / « كسر قلم », sans recourir à l'anniversaire.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ وَأَيَّامُ الْأُسْبُوعِ وَعَوْدَةُ الصَّبَاحِ كُلُّهَا تَتَكَرَّرُ بِانْتِظَامٍ، فَهِيَ دَوْرِيَّةٌ؛ أَمَّا الْمَطَرُ وَالْعِيدُ وَالْحَوَادِثُ فَغَيْرُ دَوْرِيَّةٍ.",
+        "apres": "تَعَاقُبُ اللَّيْلِ وَالنَّهَارِ وَأَيَّامُ الْأُسْبُوعِ وَعَوْدَةُ الصَّبَاحِ كُلُّهَا تَتَكَرَّرُ بِانْتِظَامٍ، فَهِيَ دَوْرِيَّةٌ؛ أَمَّا الْمَجْمُوعَاتُ الْأُخْرَى فَفِي كُلٍّ مِنْهَا حَدَثٌ غَيْرُ دَوْرِيٍّ، مِثْلُ نُزُولِ الْمَطَرِ أَوْ كَسْرِ قَلَمٍ أَوْ حَادِثٍ."
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session : fiche 2eme-base/eveil.md (guide CNP) cite « عيد الميلاد » parmi les أحداث دوريّة ; le cours définit le dوري par « يتكرّر بانتظام » — un anniversaire revient chaque année."
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« 2 مِتْرٍ » et « 1 مِتْرٍ » : le tashkeel impose une lecture au génitif singulier après « 2 » et « 1 », agrammaticale (العدد 2 → مِتْرَيْنِ ; 1 → مِتْرًا وَاحِدًا).",
+      "preuve": "Les nombres 1 et 2 ne prennent pas de تمييز ; on dit « مِتْرَيْنِ » et « مِتْرًا وَاحِدًا ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "الْخَطَأُ الشَّائِعُ: قَالَ طِفْلٌ «السُّلَحْفَاةُ قَطَعَتْ 2 مِتْرٍ فِي سَاعَةٍ، وَالنَّمْلَةُ قَطَعَتْ 1 مِتْرٍ فِي دَقِيقَةٍ، فَالسُّلَحْفَاةُ أَسْرَعُ لِأَنَّ مَسَافَتَهَا أَطْوَلُ». مَا الصَّحِيحُ؟",
+        "apres": "الْخَطَأُ الشَّائِعُ: قَالَ طِفْلٌ «السُّلَحْفَاةُ قَطَعَتْ مِتْرَيْنِ فِي سَاعَةٍ، وَالنَّمْلَةُ قَطَعَتْ مِتْرًا وَاحِدًا فِي دَقِيقَةٍ، فَالسُّلَحْفَاةُ أَسْرَعُ لِأَنَّ مَسَافَتَهَا أَطْوَلُ». مَا الصَّحِيحُ؟"
+      },
+      "suite": "corrigé",
+      "arbitrage": ""
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question teste l'ordre de succession des saisons, absent de cours.md et de resume.md (le chapitre n'en parle pas).",
+      "preuve": "grep « الربيع|الصيف|فصول » dans cours.md / resume.md : aucune occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(même phrase que la 2ᵉ entrée de correction du constat « cours.md § 🎈 الْأَحْدَاثُ غَيْرُ الدَّوْرِيَّةِ »)",
+        "apres": "appliquer cette entrée : elle ajoute « وَ**فُصُولِ السَّنَةِ**: الْخَرِيفُ ثُمَّ الشِّتَاءُ ثُمَّ الرَّبِيعُ ثُمَّ الصَّيْفُ » aux exemples périodiques (§ 🔁)"
+      },
+      "suite": "corrigé (par l’ajout au cours du constat § 🎈)"
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« أَيَّ كَلِمَةٍ نَسْتَعْمِلُهَا » : le verbe est occupé par son pronom (اشتغال) et l'interrogatif a la صدارة ; la lecture normale est le رفع (مبتدأ) : « أَيُّ كَلِمَةٍ ». Doute : certains grammairiens tolèrent le نصب ; le رفع est en tout cas la forme sûre, celle des autres énoncés du chapitre (« أَيُّ كَلِمَةٍ تَدُلُّ »).",
+      "preuve": "Comparer « مَنْ رَأَيْتَهُ؟ » : اسم الاستفهام مبتدأ quand le verbe porte son pronom.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَيَّ كَلِمَةٍ نَسْتَعْمِلُهَا لِلْحَدَثِ الَّذِي وَقَعَ أَوَّلًا؟",
+        "apres": "أَيُّ كَلِمَةٍ نَسْتَعْمِلُهَا لِلْحَدَثِ الَّذِي وَقَعَ أَوَّلًا؟"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« فِي نَفْسِ الْوَقْتِ مِنَ الِانْطِلَاقِ » est lourd ; l'idée est « ils sont partis ensemble ».",
+      "preuve": "Lecture : la clé reste univoque (le premier arrivé, parti en même temps, est le plus rapide).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "فِي سِبَاقٍ، وَصَلَ الْعَدَّاءُ الْأَخْضَرُ إِلَى النِّهَايَةِ أَوَّلًا وَالْعَدَّاءُ الْأَحْمَرُ بَعْدَهُ، فِي نَفْسِ الْوَقْتِ مِنَ الِانْطِلَاقِ. مَنِ الْأَسْرَعُ؟",
+        "apres": "فِي سِبَاقٍ، انْطَلَقَ الْعَدَّاءَانِ مَعًا، فَوَصَلَ الْعَدَّاءُ الْأَخْضَرُ إِلَى النِّهَايَةِ أَوَّلًا وَالْعَدَّاءُ الْأَحْمَرُ بَعْدَهُ. مَنِ الْأَسْرَعُ؟"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme récurrent : la clé est la seule option développée avec sa justification (« لِأَنَّهُ قَطَعَ مَسَافَةً أَطْوَلَ فِي نَفْسِ الْوَقْتِ ») face à des distracteurs nus ou absurdes — 02-boss#3, #4, #6, 03-revision#2, #5, 04-defi#2, #3, #4, 05-entrainement#2, #4, #5. Clé strictement la plus longue dans la majorité des items d3.",
+      "preuve": "Comparaison des longueurs d'options item par item.",
+      "correction": {
+        "champ": "options",
+        "avant": "(motif à l'échelle du chapitre)",
+        "apres": "homogénéiser : retirer la justification de la clé vers l'explication, ou en donner une (fausse) à chaque distracteur"
+      }
+    }
+  ],
+  "verdict": "Chapitre à corriger d'abord : l'anniversaire est enseigné comme non périodique, contre la définition du cours et la fiche officielle ; cela fausse deux clés (02-boss#4, 04-defi#6), deux explications et le résumé."
+}

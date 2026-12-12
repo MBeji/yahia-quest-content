@@ -1,0 +1,66 @@
+{
+  "matiere": "math-2eme",
+  "chapitre": "03-addition",
+  "questions_auditees": 51,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples 234 + 142 = 376 et 27 + 15 = 42 re-dérivés, figure de la retenue juste (colonnes, retenue au-dessus des dizaines), piège « oubli de la retenue → 32 » vérifié",
+    "teste_donc_enseigne": "lacune : le nombre manquant / complément (☐ + 30 = 50, 45 + … = 100) est testé dans 6 questions mais jamais enseigné (voir constat P1) ; le reste (vocabulaire, sans/avec retenue, commutativité, zéro) est enseigné",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — addition avec et sans retenue ≤ 999, commutativité, vocabulaire officiel (الحدّان، المجموع، الاحتفاظ) ; la fiche cite aussi « مكمّل عدد إلى آخر », que le cours n'enseigne pas"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 مَا مَعْنَى الْجَمْعِ؟",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le complément / nombre manquant d'une addition est testé (04-defi #1 à #4, 06-hisab-dhihni #7, 07-hisab-dhihni-sprint #5) et figure dans la fiche (« مكمّل عدد إلى آخر »), mais aucune ligne du cours ni du résumé ne montre comment trouver le terme manquant.",
+      "preuve": "Recherche dans cours.md et resume.md : aucune occurrence de ☐, « …», « مفقود », « مكمّل » ni d'exemple a + ? = b. Les 6 questions citées demandent toutes le terme manquant (12 − 7 = 5 ; 50 − 30 = 20 ; 40 − 26 = 14 ; 200 − 198 = 2 ; 100 − 70 = 30 ; 100 − 45 = 55, vérifié au script).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- الْجَمْعُ يَجْعَلُ الْعَدَدَ **يَكْبُرُ** (إِلَّا إِذَا جَمَعْنَا 0).",
+        "apres": "- الْجَمْعُ يَجْعَلُ الْعَدَدَ **يَكْبُرُ** (إِلَّا إِذَا جَمَعْنَا 0).\n- **مُكَمِّلُ عَدَدٍ:** فِي 4 + ☐ = 7 نَبْحَثُ عَنِ الْعَدَدِ الَّذِي نُضِيفُهُ إِلَى 4 لِنَصِلَ إِلَى 7؛ نَعُدُّ مِنْ 4: 5، 6، 7، فَنَجِدُ 3 لِأَنَّ 4 + 3 = 7."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Tamyiz faux après 400 : « أَرْبَعُمِئَةِ شَخْصٍ » (مفرد مجرور après مئة), non « 400 شَخْصًا ».",
+      "preuve": "400 se lit أربعمئة ; le tamyiz de مئة/ألف est un singulier au génitif (أربعمئةِ شخصٍ). Les autres explications du chapitre (83 كُرَّاسًا، 370 مِلِّيمًا، 383 كِتَابًا) finissent sur une unité/dizaine dont le tamyiz est bien منصوب ; seul 400 est fautif.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فَيَكُونُ الْمَجْمُوعُ 400 شَخْصًا.",
+        "apres": "فَيَكُونُ الْمَجْمُوعُ 400 شَخْصٍ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de fait : même calcul 234 + 142 = 376 que quiz.json#4 (et que l'exemple résolu du cours) ; seule la liste d'options change.",
+      "preuve": "quiz.json#4 et exercices/01-pratique.json#5 : prompt identique « كَمْ يُسَاوِي 234 + 142؟ », clé 376 des deux côtés.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "كَمْ يُسَاوِي 234 + 142؟",
+          "apres": "كَمْ يُسَاوِي 321 + 145؟"
+        },
+        {
+          "champ": "options",
+          "avant": "366 / 376 / 386 / 476",
+          "apres": "456 / 466 / 476 / 566 (clé b = 466)"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَجْمَعُ رُتْبَةً رُتْبَةً: 4 + 2 = 6 آحَادٍ، 3 + 4 = 7 عَشَرَاتٍ، 2 + 1 = 3 مِئَاتٍ، فَيَكُونُ الْمَجْمُوعُ 376.",
+          "apres": "نَجْمَعُ رُتْبَةً رُتْبَةً: 1 + 5 = 6 آحَادٍ، 2 + 4 = 6 عَشَرَاتٍ، 3 + 1 = 4 مِئَاتٍ، فَيَكُونُ الْمَجْمُوعُ 466."
+        }
+      ]
+    }
+  ],
+  "verdict": "Chapitre juste : 51 clés confirmées à l'aveugle, explications et diagnostics de distracteurs (33, 55, 515, 64, 330, 530, 3130, 170) vérifiés au script ; une notion testée non enseignée (complément) et une faute de tamyiz dans une explication."
+}

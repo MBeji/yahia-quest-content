@@ -8,7 +8,7 @@ Bienvenue, stratège. Ici, l'arme n'est pas l'épée mais la **règle du jeu** :
 
 Le mot vient du grec **dêmos** (« le peuple ») + **kratos** (« le pouvoir ») : littéralement, _le pouvoir du peuple_. Née à **Athènes** au Ve siècle av. J.-C., la démocratie s'oppose à deux autres familles de régimes : l'**aristocratie** (le pouvoir de quelques-uns) et la **monarchie** (le pouvoir d'un seul).
 
-Dans une démocratie, le peuple est **souverain** : il choisit ses dirigeants par le vote. C'est le principe de la **souveraineté nationale**, gravé dans l'article 3 de la Déclaration des droits de l'homme et du citoyen de **1789**.
+Dans une démocratie, la souveraineté n'appartient plus à un roi de droit divin : les citoyens choisissent leurs dirigeants par le vote. L'article 3 de la Déclaration des droits de l'homme et du citoyen de **1789** affirme que « le principe de toute souveraineté réside essentiellement dans la **nation** » : c'est la **souveraineté nationale**, proche de la **souveraineté populaire** défendue par Rousseau (la souveraineté appartient au peuple lui-même).
 
 ## ⚖️ La trinité du pouvoir : Montesquieu
 
@@ -21,6 +21,8 @@ Dans _De l'esprit des lois_ (**1748**), le philosophe **Montesquieu** théorise 
 | **Judiciaire** | Juger, interpréter les lois | Les tribunaux, des juges indépendants |
 
 > 🗡️ Astuce de héros : pense « **écrire / appliquer / juger** ». Si une seule personne fait les trois, c'est la dictature.
+
+La Déclaration de 1789 en fait une règle fondatrice : son **article 16** affirme que « toute société dans laquelle la garantie des droits n'est pas assurée, ni la séparation des pouvoirs déterminée, n'a point de Constitution ».
 
 ## 🛡️ Parlementaire vs présidentiel
 

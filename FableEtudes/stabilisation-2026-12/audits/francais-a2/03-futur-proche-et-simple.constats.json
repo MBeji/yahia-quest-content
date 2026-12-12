@@ -1,0 +1,92 @@
+{
+  "matiere": "francais-a2",
+  "chapitre": "03-futur-proche-et-simple",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — formation des deux futurs, négation, radicaux irréguliers et emplois re-vérifiés ; une formulation contradictoire sur les terminaisons (P2, voir constats)",
+    "teste_donc_enseigne": "ok — seul le futur antérieur apparaît en contexte (« nous serons déjà partis », « quand j'aurai fini ») sans être enseigné, mais seule la forme de l'auxiliaire au futur simple est demandée : les items restent solubles",
+    "clarte_pour_l_age": "ok (A2)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-drill.json#5",
+      "gravite": "P0",
+      "categorie": "langue",
+      "constat": "La phrase à trous « je ___ à l'heure » est suivie d'options qui commencent toutes par une voyelle (arrivais, arrive, arriverai) : complétée avec la clé, elle donne « je te promets que je arriverai », sans l'élision obligatoire. L'explication écrit d'ailleurs « j'arriverai ». C'est une faute dans l'énoncé d'une matière de langue. L'item 02-revision#4 fait correctement « j'___ ».",
+      "preuve": "Devant un mot qui commence par une voyelle, je s'élide en j' : on écrit « j'arriverai », jamais « je arriverai ». En insérant chaque option dans le trou, on obtient « je arrivais », « je arrive » et « je arriverai » : les trois sont fautives à l'écrit. Dans la correction proposée, le pronom passe dans les options, puisque « je vais arrivé » ne s'élide pas.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Complète selon le sens : « Calme-toi, je te promets que je ___ à l'heure. » (arriver)",
+          "apres": "Complète selon le sens : « Calme-toi, je te promets que ___ à l'heure. » (arriver)"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "arrivais",
+          "apres": "j'arrivais"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "arrive",
+          "apres": "j'arrive"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "arriverai",
+          "apres": "j'arriverai"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "vais arrivé",
+          "apres": "je vais arrivé"
+        },
+        {
+          "champ": "explanation",
+          "avant": "Une promesse s'exprime au futur simple : je te promets que j'arriverai à l'heure. « arrivais » est l'imparfait (passé), « arrive » le présent, et « vais arrivé » est incorrect (après aller il faut l'infinitif arriver, pas le participe).",
+          "apres": "Une promesse s'exprime au futur simple : je te promets que j'arriverai à l'heure. « j'arrivais » est l'imparfait (passé), « j'arrive » le présent, et « je vais arrivé » est incorrect (après aller il faut l'infinitif arriver, pas le participe)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ Le futur simple : un seul jeu de terminaisons",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le piège affirme que « les terminaisons du futur simple commencent toujours par r + voyelle », alors que le tableau juste au-dessus donne les terminaisons -ai, -as, -a… et place le r dans l'infinitif ou le radical. La règle se contredit d'un paragraphe à l'autre.",
+      "preuve": "Tableau : « Terminaison -ai » ; piège : « les terminaisons … commencent toujours par r ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ Piège classique : les terminaisons du futur simple commencent toujours par **r** + voyelle. On entend ce **r** : _je parle**r**ai_ ≠ _je parle_ (présent).",
+        "apres": "> ⚠️ Piège classique : au futur simple, juste avant la terminaison, on trouve toujours un **r** (celui de l'infinitif ou du radical). On entend ce **r** : _je parle**r**ai_ ≠ _je parle_ (présent)."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le distracteur « Je voudrai un café après le repas. » est grammaticalement correct (c'est un futur simple), mais l'usage naturel est le conditionnel de politesse « je voudrais ». Un bon élève peut le prendre pour la phrase fautive. La clé reste défendable : seule « Elle va devra… » est agrammaticale. Une phrase où le futur de vouloir est naturel serait préférable.",
+      "preuve": "« je voudrai » (futur) existe ; dans ce contexte, une commande au restaurant appelle « je voudrais ».",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "Je voudrai un café après le repas.",
+        "apres": "Je voudrai te revoir quand tu reviendras."
+      }
+    },
+    {
+      "lieu": "exercices/03-boss.json#5",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Seule la clé « Attention, le verre va tomber ! » porte un point d'exclamation : c'est un indice de forme, que ne porte aucun distracteur.",
+      "preuve": "Options a, b, c terminées par « . », d par « ! ».",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "Attention, le verre va tomber !",
+        "apres": "Attention, le verre va tomber."
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : les 35 clés sont confirmées. Une seule faute d'élision dans un énoncé (P0) à corriger, plus deux retouches de formulation."
+}

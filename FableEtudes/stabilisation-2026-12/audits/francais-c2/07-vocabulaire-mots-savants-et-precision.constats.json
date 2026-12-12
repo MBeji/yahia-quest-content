@@ -1,0 +1,72 @@
+{
+  "matiere": "francais-c2",
+  "chapitre": "07-vocabulaire-mots-savants-et-precision",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque définition des tableaux a été vérifiée (idoine, prégnant, obvie, abscons, sibyllin, palinodie, déliquescence, exégèse/herméneutique, subsumer, réifier, obvier à, les quatre disciplines).",
+    "teste_donc_enseigne": "écart — « intrinsèque » (05-drill#2) et « contingent » au sens philosophique (05-drill#3) sont testés comme réponses sans être enseignés : P1 ci-dessous.",
+    "clarte_pour_l_age": "ok — public adulte, niveau C2.",
+    "fidelite_fiche": "sans fiche (thème non scolaire, CECRL C2)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🛡️ Le lexique de l'abstrait et du jugement",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "05-drill#2 attend « intrinsèque » et 05-drill#3 le sens philosophique de « contingent ». Aucun des deux mots ne figure dans le cours ni dans le résumé : l'élève qui n'a que la leçon ne peut pas répondre.",
+      "preuve": "grep « intrinsèque » et « contingent » dans cours.md et resume.md : aucune occurrence.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| **protéiforme**   | qui change sans cesse de forme, aux aspects multiples               |",
+          "apres": "| **protéiforme**   | qui change sans cesse de forme, aux aspects multiples               |\n| **intrinsèque**   | qui appartient en propre à une chose, indépendamment du contexte    |\n| **contingent**    | qui aurait pu ne pas être, non nécessaire (contraire : nécessaire)  |"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "_paradigme_ = modèle de pensée ; _protéiforme_ = aux formes changeantes.",
+          "apres": "_paradigme_ = modèle de pensée ; _protéiforme_ = aux formes changeantes ; _intrinsèque_ = propre à la chose même ; _contingent_ = non nécessaire."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé annonce la série « ferme / obstiné / buté », mais les options sont ferme / constant / résolu / buté : « obstiné » n'est pas proposé, et deux options ne figurent pas dans la série. La clé reste unique (buté).",
+      "preuve": "Les options et la série citée dans l'énoncé ne coïncident pas.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Dans la série « ferme / obstiné / buté », lequel a la connotation la plus péjorative ?",
+        "apres": "Parmi ces mots qui disent tous « tenir bon », lequel a la connotation la plus péjorative ?"
+      }
+    },
+    {
+      "lieu": "exercices/02-revision.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé dit « ambitieux » MÉLIORATIF, alors que le cours le classe « (neutre) » et que l'explication écrit « neutre, voire mélioratif ». La clé est juste, mais l'énoncé contredit la leçon.",
+      "preuve": "cours.md § Nuances : « vouloir réussir | ambitieux (neutre) | arriviste ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quel est l'intrus, c'est-à-dire le seul mot à connotation MÉLIORATIVE dans cette liste ?",
+        "apres": "Quel est l'intrus, c'est-à-dire le seul mot qui ne soit PAS péjoratif dans cette liste ?"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doute signalé : l'explication qualifie le sens « grossesse » d'« anglicisme fautif ». Les dictionnaires historiques (TLFi) donnent pourtant un emploi vieilli : « femelle prégnante », c'est-à-dire pleine. L'emploi moderne pour « enceinte » est bien un calque de l'anglais, mais « fautif » sans nuance est excessif.",
+      "preuve": "TLFi, s.v. prégnant : sens A vieilli, « qui est pleine » (en parlant d'une femelle).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Le sens « grossesse » est un anglicisme fautif (de pregnant) ;",
+        "apres": "Le sens « grossesse » est vieilli en français, et son emploi actuel est un calque critiqué de l'anglais pregnant ;"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes. Un seul défaut de fond : deux mots testés (intrinsèque, contingent) ne sont pas enseignés ; on les ajoute en deux lignes au tableau existant."
+}

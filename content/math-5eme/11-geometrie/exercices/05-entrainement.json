@@ -1,5 +1,5 @@
 {
-  "title": "📝 تدريب ⭐⭐⭐ على الهندسة (مراجعة شاملة)",
+  "title": "📝 تدريب ⭐⭐⭐: مراجعة شاملة للدائرة والبناءات",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -7,75 +7,153 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "كم رأسًا للمثلّث؟",
+      "prompt": "رسم سامي دائرة بفتحة بركار 45 mm. ما طول قطرها؟",
       "options": [
-        { "id": "a", "text": "4" },
-        { "id": "b", "text": "3" },
-        { "id": "c", "text": "2" },
-        { "id": "d", "text": "6" }
-      ],
-      "correctOption": "b",
-      "explanation": "للمثلّث 3 رؤوس، وكذلك 3 أضلاع و3 زوايا.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "ما اسمُ القطعة الملوّنة (من المركز إلى نقطةٍ على الدائرة)؟ <svg viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"50\" r=\"2.5\" fill=\"currentColor\"/><line x1=\"50\" y1=\"50\" x2=\"82\" y2=\"50\" stroke=\"#1f2937\" stroke-width=\"2.5\"/><text x=\"60\" y=\"45\" font-size=\"12\" fill=\"currentColor\">r</text></svg>",
-      "options": [
-        { "id": "a", "text": "الشعاع" },
-        { "id": "b", "text": "القطر" },
-        { "id": "c", "text": "الموسّط" },
-        { "id": "d", "text": "الزاوية" }
-      ],
-      "correctOption": "a",
-      "explanation": "القطعةُ تصلُ المركزَ بنقطةٍ واحدة على الدائرة، فهي الشعاع (r)؛ القطرُ يمرّ بالمركز ويصل نقطتين.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "كم قيسُ الزاوية المستقيمة؟",
-      "options": [
-        { "id": "a", "text": "90°" },
-        { "id": "b", "text": "45°" },
-        { "id": "c", "text": "180°" },
-        { "id": "d", "text": "360°" }
+        {
+          "id": "a",
+          "text": "22,5 mm",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "45 mm"
+        },
+        {
+          "id": "c",
+          "text": "90 mm"
+        },
+        {
+          "id": "d",
+          "text": "180 mm"
+        }
       ],
       "correctOption": "c",
-      "explanation": "الزاويةُ المستقيمة ضلعاها على استقامةٍ واحدة وقيسُها 180°.",
+      "explanation": "فتحة البركار هي الشعاع 45 mm، والقطر = 2 × 45 = 90 mm. القسمة على 2 تعطي الشعاع انطلاقًا من القطر، لا العكس.",
       "difficulty": 2
     },
     {
-      "prompt": "بأيّ أداةٍ نرسم دائرةً بشعاعٍ معطى؟",
+      "prompt": "النقطة ن على الموسّط العموديّ لـ[أ ب]، و ن أ = 7 cm. كم ن ب؟",
       "options": [
-        { "id": "a", "text": "المنقلة" },
-        { "id": "b", "text": "الكوس" },
-        { "id": "c", "text": "المسطرة وحدَها" },
-        { "id": "d", "text": "البركار" }
-      ],
-      "correctOption": "d",
-      "explanation": "نرسم الدائرةَ بالبركار: نثبّت إبرتَه في المركز ونفتحه بطول الشعاع ثمّ ندير.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "ما طبيعةُ هذين المستقيمين؟ <svg viewBox=\"0 0 100 100\"><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"84\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"12\" y1=\"58\" x2=\"90\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"20\" y=\"48\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.5\"/></svg>",
-      "options": [
-        { "id": "a", "text": "متوازيان" },
-        { "id": "b", "text": "متعامدان" },
-        { "id": "c", "text": "متقاطعان وغيرُ متعامدين" },
-        { "id": "d", "text": "منفصلان" }
+        {
+          "id": "a",
+          "text": "3,5 cm"
+        },
+        {
+          "id": "b",
+          "text": "7 cm"
+        },
+        {
+          "id": "c",
+          "text": "14 cm"
+        },
+        {
+          "id": "d",
+          "text": "لا يمكن معرفته"
+        }
       ],
       "correctOption": "b",
-      "explanation": "المربّعُ الصغير عند التقاطع يدلّ على زاوية قائمة (90°)، فالمستقيمان متعامدان.",
+      "explanation": "كلّ نقطة من الموسّط العموديّ لـ[أ ب] تبعد البعد نفسه عن أ وعن ب، فـ ن ب = ن أ = 7 cm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "في الشكل يتقاطع المستقيمان (س) و(ع) في أ. قال ضياء: «المستقيمان متقاطعان، إذن هما متعامدان». ماذا نقول؟ <svg viewBox=\"0 0 260 220\"><path d=\"M20 110 L240 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M176.5 10.3 L83.5 209.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"110\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"144\" y=\"130\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"232\" y=\"100\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">(س)</text><text x=\"196.5\" y=\"24.3\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">(ع)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "صحيح، فكلّ مستقيمين متقاطعين متعامدان",
+          "misconceptionTag": "math.geo.intersection-prise-pour-perpendicularite"
+        },
+        {
+          "id": "b",
+          "text": "صحيح، لأنّ لهما نقطة مشتركة هي أ",
+          "misconceptionTag": "math.geo.intersection-prise-pour-perpendicularite"
+        },
+        {
+          "id": "c",
+          "text": "خطأ، فالمستقيمان المتعامدان لا يتقاطعان",
+          "misconceptionTag": "math.geo.perpendiculaire-et-parallele-confondus"
+        },
+        {
+          "id": "d",
+          "text": "خطأ، فيجب أن تكون الزاوية بينهما قائمة"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "التقاطع وحده لا يكفي: المستقيمان متعامدان فقط إذا كانت الزاوية بينهما قائمة، ونتحقّق بالكوس. والمستقيمان اللذان لا يتقاطعان أبدًا متوازيان، لا متعامدان.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "يضيء مصباح في ساحة كلّ نقطة تبعد عنه 5 m أو أقلّ. المصباح في النقطة م. ما الشكل الذي يضيئه؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "الدائرة التي مركزها م وشعاعها 5 m",
+          "misconceptionTag": "math.geo.cercle-et-disque-confondus"
+        },
+        {
+          "id": "b",
+          "text": "الدائرة التي مركزها م وقطرها 5 m"
+        },
+        {
+          "id": "c",
+          "text": "القرص الذي مركزه م وشعاعه 5 m"
+        },
+        {
+          "id": "d",
+          "text": "القرص الذي مركزه م وقطره 5 m",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "النقاط التي تبعد عن م 5 m أو أقلّ تكوّن القرص الذي مركزه م وشعاعه 5 m. الدائرة وحدها لا تضمّ إلّا النقاط التي تبعد 5 m بالضبط، و5 m هنا شعاع لا قطر.",
       "difficulty": 3
     },
     {
-      "prompt": "أيُّ مجموعةٍ من الرباعيّات زواياها كلُّها قائمة؟",
+      "prompt": "أ ب ج د مستطيل، قطره [د ب] محمول على المستقيم (ل)، و م منتصف [د ب]. أين نضع الرأس ج؟ <svg viewBox=\"0 0 260 220\"><path d=\"M12 120 L248 120\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M50 120 L210 120\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M90 50.7 L50 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M90 50.7 L210 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M85.5 58.5 L93.3 63 L97.8 55.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"50\" cy=\"120\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"210\" cy=\"120\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"50.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"120\" r=\"3.6\" fill=\"#0f6e56\"/><text x=\"46\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">د</text><text x=\"214\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"82\" y=\"40.7\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"130\" y=\"140\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text><text x=\"236\" y=\"110\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">(ل)</text></svg>",
       "options": [
-        { "id": "a", "text": "المربّع والمستطيل" },
-        { "id": "b", "text": "المعيّن ومتوازي الأضلاع" },
-        { "id": "c", "text": "المعيّن والمستطيل" },
-        { "id": "d", "text": "متوازي الأضلاع والمربّع" }
+        {
+          "id": "a",
+          "text": "على المستقيم (أ م) بعد م، بحيث م ج = م أ"
+        },
+        {
+          "id": "b",
+          "text": "نظير أ بالنسبة إلى المستقيم (ل) الحامل للقطر"
+        },
+        {
+          "id": "c",
+          "text": "على المستقيم (ل) بعد ب، بحيث ب ج = أ د"
+        },
+        {
+          "id": "d",
+          "text": "على العموديّ على (ل) المارّ بالرأس ب"
+        }
       ],
       "correctOption": "a",
-      "explanation": "المربّعُ والمستطيلُ وحدَهما زواياهما الأربعة قائمةٌ دائمًا؛ أمّا المعيّنُ ومتوازي الأضلاع فزواياهما ليست قائمةً بالضرورة (وإن كانت أضلاعُهما المتقابلة متوازية).",
+      "explanation": "قطرا المستطيل يتقاطعان في منتصفيهما ولهما الطول نفسه، فالقطر الثاني [أ ج] يمرّ بـ م و م ج = م أ: ج على المستقيم (أ م) بعد م. نظير أ بالنسبة إلى (ل) لا يعطي مستطيلًا إلّا إذا كان مربّعًا.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "مستطيل أ ب ج د قطره 10 cm. رسمنا الدائرة التي مركزها م، نقطة تقاطع القطرين، والتي تمرّ بالرأس أ. ماذا نقول عن الرؤوس ب وج ود؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "تقع كلّها على هذه الدائرة"
+        },
+        {
+          "id": "b",
+          "text": "تقع ج وحدها على هذه الدائرة"
+        },
+        {
+          "id": "c",
+          "text": "تقع كلّها داخل هذه الدائرة"
+        },
+        {
+          "id": "d",
+          "text": "تقع كلّها خارج هذه الدائرة"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "القطران متقايسان ومتقاطعان في منتصفيهما، فـ م أ = م ب = م ج = م د = 10 ÷ 2 = 5 cm: الرؤوس الأربعة كلّها على الدائرة التي مركزها م وشعاعها 5 cm.",
       "difficulty": 3
     }
   ]

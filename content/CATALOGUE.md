@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**112 subjects · 1092 chapters · 5687 exercises · 6 themes · 0 stub(s)**
+**112 subjects · 1122 chapters · 5802 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -44,11 +44,11 @@
 | subject id | name | grade | lang | chapters | exercises | quiz |
 | --- | --- | --- | --- | --: | --: | --: |
 | `math-2eme-sec-sciences-info` | Mathématiques | — | fr | 20 | 80 | 20 |
-| `french-2eme-sec` | Français | — | fr | 7 | 21 | 7 |
+| `french-2eme-sec` | Français | — | fr | 18 | 65 | 18 |
 | `french-bac` | Français | — | fr | 7 | 21 | 7 |
 | `english-2eme-sec` | English | — | en | 11 | 22 | 11 |
 | `english-3eme-sec` | English | — | en | 9 | 27 | 9 |
-| `english-bac` | English | — | en | 15 | 45 | 15 |
+| `english-bac` | English | — | en | 21 | 69 | 21 |
 | `philosophie-bac` | الفلسفة | — | ar | 3 | 8 | 3 |
 | `arabic-1ere` | اللغة العربية | 1ere-base | ar | 8 | 40 | 8 |
 | `math-1ere` | الرياضيات | 1ere-base | ar | 9 | 43 | 9 |
@@ -59,7 +59,7 @@
 | `chimie-1ere-sec` | Chimie | 1ere-sec | fr | 11 | 22 | 11 |
 | `svt-1ere-sec` | Sciences de la Vie et de la Terre | 1ere-sec | fr | 8 | 16 | 8 |
 | `french-1ere-sec` | Français | 1ere-sec | fr | 7 | 28 | 7 |
-| `english-1ere-sec` | English | 1ere-sec | en | 25 | 75 | 25 |
+| `english-1ere-sec` | English | 1ere-sec | en | 33 | 99 | 33 |
 | `arabic-2eme` | اللغة العربية | 2eme-base | ar | 8 | 40 | 8 |
 | `math-2eme` | الرياضيات | 2eme-base | ar | 9 | 49 | 9 |
 | `eveil-scientifique-2eme` | الإيقاظ العلمي | 2eme-base | ar | 10 | 50 | 10 |
@@ -78,7 +78,7 @@
 | `eveil-scientifique-4eme` | الإيقاظ العلمي | 4eme-base | ar | 8 | 40 | 8 |
 | `education-islamique-4eme` | التربية الإسلامية | 4eme-base | ar | 15 | 75 | 15 |
 | `french-4eme` | Français | 4eme-base | fr | 6 | 18 | 6 |
-| `math-5eme` | الرياضيات | 5eme-base | ar | 12 | 73 | 12 |
+| `math-5eme` | الرياضيات | 5eme-base | ar | 14 | 84 | 14 |
 | `eveil-scientifique-5eme` | الإيقاظ العلمي | 5eme-base | ar | 10 | 50 | 10 |
 | `arabic-5eme` | اللغة العربية | 5eme-base | ar | 8 | 40 | 8 |
 | `french-5eme` | Français | 5eme-base | fr | 8 | 24 | 8 |
@@ -89,7 +89,7 @@
 | `english-6eme` | English | 6eme-base | en | 7 | 57 | 7 |
 | `french-6eme` | Français | 6eme-base | fr | 8 | 73 | 8 |
 | `math-7eme` | الرياضيات | 7eme-base | ar | 13 | 78 | 13 |
-| `french-7eme` | Français | 7eme-base | fr | 6 | 36 | 6 |
+| `french-7eme` | Français | 7eme-base | fr | 9 | 48 | 9 |
 | `arabic-7eme` | العربية | 7eme-base | ar | 17 | 102 | 17 |
 | `sciences-physiques-7eme` | العلوم الفيزيائية | 7eme-base | ar | 6 | 36 | 6 |
 | `english-7eme` | English | 7eme-base | en | 5 | 30 | 5 |

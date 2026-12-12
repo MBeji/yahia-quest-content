@@ -1,0 +1,98 @@
+{
+  "matiere": "culture-generale-histoire-fr",
+  "chapitre": "01-grandes-dates",
+  "questions_auditees": 29,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (476/Odoacre, 1453, 1492/Bahamas, 14 juillet et 26 août 1789, fête nationale 1880, armistice de Rethondes, 8 mai / 2 septembre 1945, traité du Bardo 1881, 20 mars 1956, Bourguiba président 1957, Apollo 11 le 21 juillet 1969 heure française vérifiés)",
+    "teste_donc_enseigne": "lacunes : Farhat Hached (04-defi#2), Reims 7 mai 1945 (04-defi#4), Michael Collins resté en orbite (04-defi#5), RDA/RFA séparées par le mur et date du 9 novembre (03-revision#5, quiz#5 ; le résumé cite le 9 novembre absent du cours)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🌐 Les deux guerres mondiales / 🇹🇳 / 🚀 / 📅",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "report": "L082",
+      "constat": "Quatre faits testés absents du cours : Farhat Hached, fondateur de l'UGTT assassiné le 5 décembre 1952 (04-defi#2) ; première capitulation allemande à Reims le 7 mai 1945 (04-defi#4) ; Michael Collins resté en orbite (04-defi#5) ; mur de Berlin séparant l'Est (RDA) de l'Ouest (RFA), et sa date du 9 novembre 1989 (03-revision#5, quiz#5 ; resume.md donne le 9 novembre que le cours ne donne pas).",
+      "preuve": "Lecture intégrale de cours.md : ni Hached, ni Reims, ni Collins, ni RDA/RFA ; le mur n'y figure que comme une ligne du tableau (« 1989 — Chute du mur de Berlin »).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- La **Seconde Guerre mondiale** (1939-1945) s'achève en Europe le **8 mai 1945** (capitulation allemande) et dans le monde le **2 septembre 1945** (capitulation du Japon).",
+          "apres": "- La **Seconde Guerre mondiale** (1939-1945) s'achève en Europe le **8 mai 1945** (capitulation allemande) et dans le monde le **2 septembre 1945** (capitulation du Japon). La capitulation allemande est d'abord signée à **Reims** le 7 mai 1945, puis à nouveau à Berlin à la demande de Staline."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- Le **20 mars** est aujourd'hui la **fête nationale** tunisienne.",
+          "apres": "- Le **20 mars** est aujourd'hui la **fête nationale** tunisienne.\n- Parmi les figures de la lutte, le syndicaliste **Farhat Hached**, fondateur de l'**UGTT** en 1946, est assassiné le **5 décembre 1952**."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- Le **21 juillet 1969** (heure française), **Neil Armstrong** devient le premier homme à marcher sur la **Lune**, lors de la mission **Apollo 11**.",
+          "apres": "- Le **21 juillet 1969** (heure française), **Neil Armstrong** devient le premier homme à marcher sur la **Lune**, lors de la mission **Apollo 11**.\n- **Buzz Aldrin** le rejoint quelques minutes plus tard, tandis que **Michael Collins**, le troisième astronaute, reste en orbite dans le module de commande."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| **1989**      | Chute du mur de Berlin    | Fin de la guerre froide        |",
+          "apres": "| **1989**      | Chute du mur de Berlin    | Fin de la guerre froide        |\n\nLe **9 novembre 1989** tombe le **mur de Berlin**, construit en 1961 : il coupait la ville entre l'Est, rattaché à l'**Allemagne de l'Est** communiste (RDA), et l'Ouest, lié à l'**Allemagne de l'Ouest** (RFA). Sa chute ouvre la voie à la réunification allemande de 1990."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« Quel navigateur, parti pour l'Espagne, a atteint l'Amérique en 1492 ? » : « parti pour l'Espagne » signifie « parti en direction de l'Espagne », contresens (Colomb part d'Espagne, de Palos, au service de la Couronne de Castille). L'explication dit justement « au service de l'Espagne ». Faute visible dans l'énoncé d'une matière non linguistique.",
+      "preuve": "« partir pour + lieu » = destination (Larousse). Colomb appareille de Palos de la Frontera le 3 août 1492.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quel navigateur, parti pour l'Espagne, a atteint l'Amérique en 1492 ?",
+        "apres": "Quel navigateur, au service de l'Espagne, a atteint l'Amérique en 1492 ?"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "report": "L082",
+      "constat": "« Il ne marquait pas une frontière entre pays distincts comme la France ou la Pologne » laisse entendre que la RDA et la RFA n'étaient pas deux États distincts, ce qui est inexact (deux États souverains de 1949 à 1990).",
+      "preuve": "RFA et RDA fondées en 1949, toutes deux membres de l'ONU en 1973.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Il ne marquait pas une frontière entre pays distincts comme la France ou la Pologne.",
+        "apres": "Il ne séparait pas l'Allemagne d'un pays voisin comme la France ou la Pologne."
+      }
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« Le mur d'Hadrien est une fortification romaine en Bretagne » : pour un lecteur actuel, « Bretagne » désigne la région française ; le mur est dans le nord de l'Angleterre (Bretagne romaine = Britannia).",
+      "preuve": "Mur d'Hadrien : de Wallsend à Bowness-on-Solway, nord de l'Angleterre.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "Le mur d'Hadrien est une fortification romaine en Bretagne",
+        "apres": "Le mur d'Hadrien est une fortification romaine du nord de l'Angleterre"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P3",
+      "categorie": "style",
+      "report": "L082",
+      "constat": "Distracteur « Iouri Gagarine » éliminé à vue : l'énoncé demande lequel des astronautes d'Apollo 11, et Gagarine n'en faisait pas partie (indice de forme, pas d'erreur).",
+      "preuve": "Équipage d'Apollo 11 : Armstrong, Aldrin, Collins.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "Iouri Gagarine",
+        "apres": "Aucun : les trois ont marché sur la Lune"
+      }
+    }
+  ],
+  "verdict": "29/29 clés justes, explications exactes ; un P1 de couverture (quatre faits du défi et de la révision absents du cours) et un P1 de langue dans un énoncé (« parti pour l'Espagne »)."
+}

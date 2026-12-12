@@ -43,10 +43,11 @@ Le participe présent est une forme **verbale** : il ne s'accorde jamais, ni en 
 
 - Simultanéité / cause : _**Étant** malade, il est resté chez lui._ (= comme il était malade)
 - Équivalent d'une relative : _Les candidats **parlant** trois langues sont prioritaires._ (= qui parlent)
+- Forme composée (**ayant / étant + participe passé**) pour une action **antérieure** : _**Ayant terminé** le travail, ils sont rentrés._ (= comme ils avaient terminé) — invariable elle aussi : ~~ayants~~.
 
 Remarque : _parlant_ reste invariable même devant un nom pluriel — c'est un verbe, pas un adjectif.
 
-> ⚠️ Piège : ne confonds pas _des étudiants **parlant** anglais_ (participe présent, invariable, action) avec _des étudiants **parlants**_ — cette dernière forme n'existe pas.
+> ⚠️ Piège : ne confonds pas _des étudiants **parlant** anglais_ (participe présent, invariable, action) avec ~~des étudiants **parlants** anglais~~ — fautif : suivie d'un complément, la forme en -ant est un verbe et ne s'accorde pas. (_Parlant_ adjectif existe — _des films **parlants**_ —, mais il n'a pas de complément.)
 
 ---
 

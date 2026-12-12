@@ -1,0 +1,60 @@
+{
+  "matiere": "education-islamique-4eme",
+  "chapitre": "12-adab-attariq",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — لقمان 19 (portion citée «وَاقْصِدْ فِي مَشْيِكَ وَاغْضُضْ مِنْ صَوْتِكَ») conforme en lettres et ḥarakāt (seul le ḍabṭ «مِنْ» avec sukūn diffère de la graphie du muṣḥaf «مِن», convention d'écriture et non de lecture) ; les gloses sont justes ; la formule du hadith «وَإِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ» est donnée sans source (voir constat)",
+    "teste_donc_enseigne": "ok — les 35 items sont solubles depuis cours.md (plusieurs reprennent mot pour mot les «مَوْقِفٌ» du cours)",
+    "clarte_pour_l_age": "ok — langage simple, mises en situation concrètes pour 9-10 ans",
+    "fidelite_fiche": "ok — آداب الطريق (القصد، الغضّ، إفشاء السلام، ضوابط استعمال الطريق) appuyés sur لقمان 19, conformes à la fiche 4eme-base"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🧹 رَابِعًا: لَا نُؤْذِي الْمَارَّةَ وَنُمِيطُ الْأَذَى",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "pour_proprietaire": true,
+      "constat": "Le hadith est cité sous la forme «وَإِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ», sans rāwī ni recueil, et rien dans sources[] ne l'appuie. Les formulations authentiques que je connais sont «وَتُمِيطُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ» (متّفق عليه، حديث أبي هريرة) et «وَإِمَاطَتُهُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ» (أبو داود، حديث أبي ذرّ). Le sens est sûr ; le lafẓ exact cité entre guillemets est à confirmer par le propriétaire, en particulier s'il figure tel quel dans le guide (p.33). La même citation revient dans resume.md, boss#6, revision#5 et entrainement#5.",
+      "preuve": "صحيح البخاري 2989 / صحيح مسلم 1009 : «…وَيُمِيطُ (وَتُمِيطُ) الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ» ; سنن أبي داود 5243.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗝️ «وَإِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ»",
+        "apres": "> 🗝️ «وَتُمِيطُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ» (مُتَّفَقٌ عَلَيْهِ)"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "«مَا حُكْمُ إِزَالَةِ…» appelle un حكم شرعي (مندوب/مستحبّ), alors que la clé donne un فضل («صَدَقَةٌ يُثَابُ عَلَيْهَا»). Le distracteur d «مَكْرُوهٌ تَرْكُهُ فَقَطْ» introduit une notion de fiqh jamais enseignée et discutable.",
+      "preuve": "Le cours ne parle que du فضل (صدقة) ; «حكم» n'y est jamais défini.",
+      "correction": [
+        {"champ": "prompt", "avant": "مَا حُكْمُ إِزَالَةِ الْحَجَرِ وَالزُّجَاجِ الْمُؤْذِي عَنْ طَرِيقِ الْمَارَّةِ؟", "apres": "مَا فَضْلُ إِزَالَةِ الْحَجَرِ وَالزُّجَاجِ الْمُؤْذِي عَنْ طَرِيقِ الْمَارَّةِ؟"},
+        {"champ": "options.d.text", "avant": "مَكْرُوهٌ تَرْكُهُ فَقَطْ", "apres": "عَمَلٌ يُضَيِّعُ الْوَقْتَ"}
+      ]
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'option d «نَصِيحُ عَلَيْهِمْ» ne se raccorde pas à l'énoncé «نَقُولُ لَهُمْ ...», contrairement aux trois autres options qui sont des compléments d'objet («نقول لهم نصيح عليهم» est agrammatical). Elle s'élimine donc sur la forme.",
+      "preuve": "Lecture de l'énoncé complété par chaque option.",
+      "correction": {"champ": "options.d.text", "avant": "نَصِيحُ عَلَيْهِمْ", "apres": "كَلَامًا بِصَوْتٍ عَالٍ"}
+    },
+    {
+      "lieu": "exercices/03-revision.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indices de forme et doublons. La clé est strictement la plus longue dans 24/35 items (quiz 4/5, revision 5/6), et les distracteurs sont presque tous des comportements manifestement mauvais : le chapitre teste la morale générale plus que le contenu. Doublons : quiz#1 / pratique#1 / revision#1 / entrainement#1 (القصد) ; quiz#2 / pratique#2 / entrainement#2 (الغضّ) ; quiz#4 / pratique#5 (إماطة) ; boss#1 / revision#2 / defi#2 (سورة لقمان) ; boss#6 / revision#5 / entrainement#5 (صدقة) ; boss#5 ≈ defi#4. quiz#5, revision#6 et defi#3 recopient les «مَوْقِفٌ» du cours.",
+      "preuve": "Mesure stricte par script ; comparaison des énoncés.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "«الْقَصْدُ فِي الْمَشْيِ» مَعْنَاهُ ...",
+        "apres": "أَوْصَى لُقْمَانُ الْحَكِيمُ ابْنَهُ فِي الْآيَةِ 19 بِأَدَبٍ فِي الْمَشْيِ وَأَدَبٍ فِي ... (options à réécrire : الْكَلَامِ / الْأَكْلِ / اللِّبَاسِ / النَّوْمِ — clé : الْكَلَامِ)"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste (35/35 clés confirmées, verset de لقمان conforme) ; seulement de la finition : lafẓ du hadith à sourcer, un «حكم» mal employé, une option agrammaticale, distracteurs trop faciles et doublons."
+}
