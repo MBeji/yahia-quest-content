@@ -1,0 +1,118 @@
+{
+  "title": "حساب ذهني ⭐⭐",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 4,5 ÷ 10. اكتب العدد فقط.",
+      "answerKey": {
+        "value": 0.45,
+        "tolerance": 0.001
+      },
+      "explanation": "القسمة على 10 تزيح الفاصلة رتبةً واحدة نحو اليسار لأنّ العدد يصغر: 4,5 ÷ 10 = 0,45. نتحقّق: 0,45 × 10 = 4,5.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 27 ÷ 100. اكتب العدد فقط.",
+      "answerKey": {
+        "value": 0.27,
+        "tolerance": 0.001
+      },
+      "explanation": "الفاصلة خفيّة بعد آحاد 27، وفي 100 صفران: نزيحها رتبتين نحو اليسار، 27 ÷ 100 = 0,27. نتحقّق: 0,27 × 100 = 27.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 3,2 ÷ 0,1. اكتب العدد فقط.",
+      "answerKey": {
+        "value": 32
+      },
+      "explanation": "القسمة على 0,1 هي الضرب في 10: نزيح الفاصلة رتبةً واحدة نحو اليمين، 3,2 ÷ 0,1 = 32. نتحقّق: 32 × 0,1 = 3,2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "قدّر ذهنيًّا قبل الحساب: خارج 17,5 ÷ 7 محصورٌ بين الجداءين 7 × .... و 7 × .... . ما العددان؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 و 2"
+        },
+        {
+          "id": "b",
+          "text": "3 و 4"
+        },
+        {
+          "id": "c",
+          "text": "25 و 26",
+          "misconceptionTag": "math.num.virgule-perdue-dans-le-resultat"
+        },
+        {
+          "id": "d",
+          "text": "2 و 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "7 × 2 = 14 و 7 × 3 = 21، و 17,5 بينهما، فالخارج بين 2 و 3. وفعلًا 17,5 ÷ 7 = 2,5. أمّا «25 و 26» فينسى الفاصلة فيقسم 175 ÷ 7 = 25.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 6 ÷ 0,01. اكتب العدد فقط.",
+      "answerKey": {
+        "value": 600
+      },
+      "explanation": "القسمة على 0,01 هي الضرب في 100: 6 ÷ 0,01 = 600 ÷ 1 = 600. نتحقّق: 600 × 0,01 = 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 14 ÷ 0,2. اكتب العدد فقط.",
+      "answerKey": {
+        "value": 70
+      },
+      "explanation": "نضرب المقسوم والقاسم في 10 فلا يتغيّر الخارج: 14 ÷ 0,2 = 140 ÷ 2 = 70. نتحقّق: 70 × 0,2 = 14.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "احسب ذهنيًّا: 18 ÷ 0,3. اكتب العدد فقط.",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "نضرب المقسوم والقاسم في 10 فلا يتغيّر الخارج: 18 ÷ 0,3 = 180 ÷ 3 = 60. نتحقّق: 60 × 0,3 = 18.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "أيّ قسمةٍ خارجها 7000؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 ÷ 0,001"
+        },
+        {
+          "id": "b",
+          "text": "7 ÷ 1000",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "0,7 ÷ 0,01",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "7 ÷ 0,01",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "القسمة على 0,001 هي الضرب في 1000: 7 ÷ 0,001 = 7000. أمّا 7 ÷ 0,01 = 700، و 0,7 ÷ 0,01 = 70، و 7 ÷ 1000 = 0,007 لأنّ القسمة على 1000 تزيح الفاصلة نحو اليسار.",
+      "difficulty": 3
+    }
+  ]
+}

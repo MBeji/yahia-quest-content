@@ -1,5 +1,5 @@
 {
-  "title": "⚔️ زعيم الفصل ⭐⭐⭐: معركة المحيط والمساحة",
+  "title": "⚔️ زعيم الفصل ⭐⭐⭐: سيّد السياج والبلاط",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -7,75 +7,165 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "ما مساحة مستطيلٍ طوله 12 cm وعرضه 5 cm؟\n<svg viewBox=\"0 0 134 66\"><title>مستطيلٌ طوله 12 cm وعرضه 5 cm</title><rect x=\"34\" y=\"18\" width=\"92\" height=\"40\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"80\" y=\"14\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">12 cm</text><text x=\"28\" y=\"41.5\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\">5 cm</text></svg>",
+      "prompt": "لوحةٌ مستطيلة محيطها 64 صم وطولها 20 صم. ما مساحتها؟",
       "options": [
-        { "id": "a", "text": "17 cm²" },
-        { "id": "b", "text": "34 cm²" },
-        { "id": "c", "text": "60 cm²" },
-        { "id": "d", "text": "60 cm" }
-      ],
-      "correctOption": "c",
-      "explanation": "مساحة المستطيل = الطول × العرض = 12 × 5 = 60 cm². الخطأ الشائع: جمع الطول والعرض (12 + 5 = 17) بدل ضربهما، وهذا حسابُ نصف المحيط لا المساحة.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "مربّعٌ طول ضلعه 6 m. ما الفرق بين محيطه ومساحته (عددًا)؟",
-      "options": [
-        { "id": "a", "text": "المحيط 24 m والمساحة 36 m²" },
-        { "id": "b", "text": "المحيط 36 m والمساحة 24 m²" },
-        { "id": "c", "text": "المحيط 24 m² والمساحة 36 m" },
-        { "id": "d", "text": "المحيط 12 m والمساحة 36 m²" }
+        {
+          "id": "a",
+          "text": "240 صم²"
+        },
+        {
+          "id": "b",
+          "text": "320 صم²",
+          "misconceptionTag": "math.mes.perimetre-nombre-de-cotes-errone"
+        },
+        {
+          "id": "c",
+          "text": "880 صم²",
+          "misconceptionTag": "math.mes.perimetre-rectangle-somme-non-doublee"
+        },
+        {
+          "id": "d",
+          "text": "1 280 صم²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        }
       ],
       "correctOption": "a",
-      "explanation": "المحيط = الضلع × 4 = 6 × 4 = 24 m، والمساحة = الضلع × الضلع = 6 × 6 = 36 m². الخطأ الشائع: قلب العمليّتين أو الخلط بين الوحدتين؛ المحيط وحدته m والمساحة وحدتها m².",
+      "explanation": "نصف المحيط 64 ÷ 2 = 32 صم، فالعرض 32 − 20 = 12 صم، والمساحة 20 × 12 = 240 صم². من وجد 880 أخذ العرض 64 − 20 = 44 صم، ومن وجد 320 أخذ العرض 64 ÷ 4 = 16 صم كأنّ اللوحة مربّعة، و 1 280 جداء المحيط في الطول.",
       "difficulty": 2
     },
     {
-      "prompt": "ما مساحة هذا المستطيل؟ <svg viewBox=\"0 0 100 100\"><rect x=\"12\" y=\"32\" width=\"76\" height=\"42\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"38\" y=\"27\" font-size=\"10\" fill=\"currentColor\">9 cm</text><text x=\"2\" y=\"56\" font-size=\"10\" fill=\"currentColor\">4 cm</text></svg>",
+      "prompt": "حديقةٌ مربّعة ضلعها 20 م، في وسطها حوضٌ دائريّ مساحته 314 م²، وبقيّة الحديقة عشب. ما مساحة العشب؟",
       "options": [
-        { "id": "a", "text": "13 cm²" },
-        { "id": "b", "text": "26 cm²" },
-        { "id": "c", "text": "36 cm" },
-        { "id": "d", "text": "36 cm²" }
+        {
+          "id": "a",
+          "text": "86 م²"
+        },
+        {
+          "id": "b",
+          "text": "114 م²",
+          "misconceptionTag": "math.num.soustraction-colonne-petit-du-grand"
+        },
+        {
+          "id": "c",
+          "text": "234 م²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "714 م²",
+          "misconceptionTag": "math.mes.aire-composee-somme-au-lieu-de-difference"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "من الرسم الطول 9 cm والعرض 4 cm، فالمساحة = الطول × العرض = 9 × 4 = 36 cm². الخطأ الشائع: حساب المحيط (9 + 4) × 2 = 26 cm بدل المساحة المطلوبة، أو نسيان أنّ وحدة المساحة مربّعة (cm² لا cm).",
-      "difficulty": 3
+      "correctOption": "a",
+      "explanation": "مساحة الحديقة 20 × 20 = 400 م²، والحوض داخلها فنطرحه: 400 − 314 = 86 م². نتحقّق: 86 + 314 = 400 ✓. 714 جمعٌ للحوض بدل طرحه، و 114 طرحٌ للرقم الأصغر من الأكبر في كلّ عمود دون استلاف، و 234 طرحُ المحيط 80 م من 314.",
+      "difficulty": 2
     },
     {
-      "prompt": "أرضيّة غرفةٍ مربّعةٍ طول ضلعها 5 m. نريد تبليطها كاملةً. ما المساحة التي نغطّيها؟",
+      "prompt": "ما مساحة هذه الأرض؟\n<svg viewBox=\"0 0 330 260\"><path d=\"M60 215 L270 215 L270 140 L150 140 L150 50 L60 50 Z\" fill=\"#0f6e56\" opacity=\"0.12\"/><path d=\"M60 215 L270 215 L270 140 L150 140 L150 50 L60 50 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><g font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"165\" y=\"241\">14 م</text><text x=\"296\" y=\"182\">5 م</text><text x=\"105\" y=\"40\">6 م</text><text x=\"32\" y=\"137\">11 م</text></g></svg>",
       "options": [
-        { "id": "a", "text": "10 m²" },
-        { "id": "b", "text": "20 m²" },
-        { "id": "c", "text": "25 m²" },
-        { "id": "d", "text": "25 m" }
-      ],
-      "correctOption": "c",
-      "explanation": "البلاط يغطّي السطح فنحسب المساحة = الضلع × الضلع = 5 × 5 = 25 m². الخطأ الشائع: حساب المحيط 5 × 4 = 20 m، لكنّ المحيط للسياج لا للبلاط، والبلاط مساحةٌ بوحدة m².",
-      "difficulty": 3
-    },
-    {
-      "prompt": "ما مساحة هذا الشكل المركّب على شكل حرف L؟ <svg viewBox=\"0 0 110 100\"><polygon points=\"15,15 60,15 60,50 95,50 95,85 15,85\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"15\" y1=\"50\" x2=\"60\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"32\" y=\"11\" font-size=\"8\" fill=\"currentColor\">5 cm</text><text x=\"2\" y=\"35\" font-size=\"8\" fill=\"currentColor\">4 cm</text><text x=\"44\" y=\"71\" font-size=\"8\" fill=\"currentColor\">8 cm</text><text x=\"2\" y=\"71\" font-size=\"8\" fill=\"currentColor\">3 cm</text></svg>",
-      "options": [
-        { "id": "a", "text": "24 cm²" },
-        { "id": "b", "text": "44 cm²" },
-        { "id": "c", "text": "20 cm²" },
-        { "id": "d", "text": "40 cm²" }
+        {
+          "id": "a",
+          "text": "50 م²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "106 م²"
+        },
+        {
+          "id": "c",
+          "text": "154 م²",
+          "misconceptionTag": "math.mes.aire-composee-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "202 م²",
+          "misconceptionTag": "math.mes.aire-composee-somme-au-lieu-de-difference"
+        }
       ],
       "correctOption": "b",
-      "explanation": "نقسّم الشكل بالخطّ المتقطّع إلى مستطيلين: علويٌّ 5 × 4 = 20 cm²، وسفليٌّ 8 × 3 = 24 cm². المساحة = 20 + 24 = 44 cm². الخطأ الشائع: حساب مستطيلٍ واحدٍ فقط (20 أو 24) ونسيان جمع الجزأين.",
+      "explanation": "نقسم الأرض إلى مستطيلٍ سفليّ 14 × 5 = 70 م² ومربّعٍ علويّ ضلعه 11 − 5 = 6 م مساحته 36 م²: 70 + 36 = 106 م². نتحقّق: 14 × 11 = 154 م² ناقص الركن الفارغ 8 × 6 = 48 م² يعطي 106 ✓. 154 م² تنسى طرح الركن، و 202 م² تجمعه، و 50 هو المحيط.",
       "difficulty": 3
     },
     {
-      "prompt": "مستطيلٌ مساحته 48 cm² وطوله 8 cm. ما عرضه؟\n<svg viewBox=\"0 0 100 76\"><title>مستطيلٌ مساحته 48 cm² وطوله 8 cm</title><rect x=\"8\" y=\"18\" width=\"84\" height=\"50\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"50\" y=\"14\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">8 cm</text><text x=\"50\" y=\"46.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">S = 48 cm²</text></svg>",
+      "prompt": "نحيط حديقةً مربّعة ضلعها 20 م بمرصوفاتٍ طول الواحدة منها 25 صم. كم مرصوفةً يلزم؟",
       "options": [
-        { "id": "a", "text": "6 cm" },
-        { "id": "b", "text": "40 cm" },
-        { "id": "c", "text": "16 cm" },
-        { "id": "d", "text": "384 cm" }
+        {
+          "id": "a",
+          "text": "32",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "320"
+        },
+        {
+          "id": "c",
+          "text": "1 600",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "3 200",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        }
       ],
-      "correctOption": "a",
-      "explanation": "بما أنّ المساحة = الطول × العرض، فالعرض = المساحة ÷ الطول = 48 ÷ 8 = 6 cm. تحقّق: 8 × 6 = 48 cm² ✓. الخطأ الشائع: طرح الطول من المساحة (48 − 8 = 40) بدل القسمة عليه.",
+      "correctOption": "b",
+      "explanation": "المرصوفات على الحدّ، فنحسب المحيط: 20 × 4 = 80 م. نوحّد الوحدة: 80 م = 8 000 صم لأنّ 1 م = 100 صم، ثمّ 8 000 ÷ 25 = 320 مرصوفة. 32 و 3 200 تحويلان خاطئان (80 م = 800 صم أو 80 000 صم)، و 1 600 تنطلق من المساحة 400 م² بدل المحيط.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "حديقةٌ مستطيلة محيطها 96 م، وطولها ثلاثة أضعاف عرضها. ما بعداها؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 م و 8 م",
+          "misconceptionTag": "math.mes.perimetre-nombre-de-cotes-errone"
+        },
+        {
+          "id": "b",
+          "text": "36 م و 12 م"
+        },
+        {
+          "id": "c",
+          "text": "48 م و 16 م",
+          "misconceptionTag": "math.mes.perimetre-rectangle-somme-non-doublee"
+        },
+        {
+          "id": "d",
+          "text": "72 م و 24 م",
+          "misconceptionTag": "math.mes.perimetre-rectangle-somme-non-doublee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "نصف المحيط = الطول + العرض = 96 ÷ 2 = 48 م. الطول ثلاثة أعراض، فنصف المحيط أربعة أعراض: العرض 48 ÷ 4 = 12 م والطول 36 م. نتحقّق: (36 + 12) × 2 = 96 ✓. 72 و 24 تجعل المجموع 96 كلّه، و 48 و 16 تجعل الطول نصف المحيط، و 24 و 8 تقسم 96 على 4 كأنّ الشكل مربّع.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "قاعةٌ مستطيلة طولها 6 م وعرضها 4 م، نبلّطها ببلاطاتٍ مربّعة ضلع الواحدة منها 40 صم. كم بلاطةً يلزم؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "25",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "50",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "150"
+        },
+        {
+          "id": "d",
+          "text": "6 000",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "نوحّد الوحدة: 6 م = 600 صم و 4 م = 400 صم. في الصفّ 600 ÷ 40 = 15 بلاطة، وعدد الصفوف 400 ÷ 40 = 10، فيلزم 15 × 10 = 150 بلاطة. 25 جمعٌ بدل الضرب (15 + 10)، و 50 تبلّط الحدّ (المحيط 2 000 صم ÷ 40)، و 6 000 تقسم جداء البعدين 600 × 400 على ضلع البلاطة 40 بدل مساحتها 40 × 40 = 1 600 صم².",
       "difficulty": 3
     }
   ]

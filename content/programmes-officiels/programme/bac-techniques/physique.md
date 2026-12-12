@@ -7,7 +7,7 @@
      MOT À MOT par script aux manuels 223433 (Sciences expérimentales) et 223471 (Sciences de l'informatique),
      puis vérification sur l'image (110 dpi, zooms 150–250 dpi) des pages à formule, encadré, tableau, montage,
      courbe exploitée, exercice ou écart. Page PDF = page imprimée (offset 0). Pages vues en image, par chapitre :
-     sous-sections « Lecture » ; rapports des lecteurs : FableEtudes/_campagne-physique-bac-techniques/rapports-lecture.md.
+     sous-sections « Lecture » ; rapports des lecteurs : FableEtudes/campagnes/physique-bac-techniques/rapports-lecture.md.
      Fiche DIFFÉRENTIELLE pour ch.1–6 et 9 ; transcription COMPLÈTE pour ch.7–8 (rédaction propre à ce manuel)
      et pour les parties réécrites du ch.6. -->
 

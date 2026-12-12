@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ تمرين مراجعة (نمط امتحان): المحيط والمساحة",
+  "title": "⭐⭐ تمرين مراجعة (نمط امتحان): مسائل المحيط والمساحة",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,75 +7,161 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "لوحةٌ مستطيلةٌ طولها 15 cm وعرضها 10 cm. ما محيطها؟",
+      "prompt": "حقل كرومٍ مستطيل طوله 80 م وعرضه 48 م. ما محيطه؟",
       "options": [
-        { "id": "a", "text": "25 cm" },
-        { "id": "b", "text": "50 cm" },
-        { "id": "c", "text": "150 cm" },
-        { "id": "d", "text": "150 cm²" }
-      ],
-      "correctOption": "b",
-      "explanation": "محيط المستطيل = (الطول + العرض) × 2 = (15 + 10) × 2 = 25 × 2 = 50 cm. السؤال عن المحيط (طول الإطار) فوحدته cm لا cm².",
-      "difficulty": 1
-    },
-    {
-      "prompt": "حقلٌ مربّعٌ طول ضلعه 20 m. ما مساحته؟",
-      "options": [
-        { "id": "a", "text": "40 m²" },
-        { "id": "b", "text": "80 m²" },
-        { "id": "c", "text": "400 m" },
-        { "id": "d", "text": "400 m²" }
-      ],
-      "correctOption": "d",
-      "explanation": "مساحة المربّع = الضلع × الضلع = 20 × 20 = 400 m². الناتج 80 خطأٌ لأنّه المحيط 20 × 4، والمساحة وحدتها m² لا m.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "أيّ عبارةٍ صحيحة؟",
-      "options": [
-        { "id": "a", "text": "المحيط يُقاس بـ cm² والمساحة بـ cm" },
-        { "id": "b", "text": "المحيط والمساحة يُقاسان بـ cm" },
-        { "id": "c", "text": "المحيط والمساحة يُقاسان بـ cm²" },
-        { "id": "d", "text": "المحيط يُقاس بـ cm والمساحة بـ cm²" }
-      ],
-      "correctOption": "d",
-      "explanation": "المحيط طولُ الحافّة، فوحدته وحدة طولٍ cm. المساحة سطحٌ (طول × عرض)، فوحدتها مربّعة cm². لكلٍّ وحدتُه المختلفة.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "ما مساحة هذا المستطيل؟ <svg viewBox=\"0 0 100 100\"><rect x=\"14\" y=\"34\" width=\"72\" height=\"38\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"38\" y=\"29\" font-size=\"10\" fill=\"currentColor\">11 cm</text><text x=\"2\" y=\"56\" font-size=\"10\" fill=\"currentColor\">3 cm</text></svg>",
-      "options": [
-        { "id": "a", "text": "14 cm²" },
-        { "id": "b", "text": "28 cm²" },
-        { "id": "c", "text": "33 cm²" },
-        { "id": "d", "text": "33 cm" }
+        {
+          "id": "a",
+          "text": "128 م",
+          "misconceptionTag": "math.mes.perimetre-rectangle-somme-non-doublee"
+        },
+        {
+          "id": "b",
+          "text": "208 م",
+          "misconceptionTag": "math.mes.perimetre-nombre-de-cotes-errone"
+        },
+        {
+          "id": "c",
+          "text": "256 م"
+        },
+        {
+          "id": "d",
+          "text": "3 840 م",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        }
       ],
       "correctOption": "c",
-      "explanation": "من الرسم الطول 11 cm والعرض 3 cm، فالمساحة = 11 × 3 = 33 cm². الناتج 28 خطأٌ لأنّه المحيط (11 + 3) × 2، والسؤال عن المساحة.",
-      "difficulty": 2
+      "explanation": "محيط المستطيل = (80 + 48) × 2 = 128 × 2 = 256 م. 128 م نصف المحيط فقط، و 208 م تنسى عرضًا (80 + 80 + 48)، و 3 840 هو 80 × 48 أي المساحة.",
+      "difficulty": 1
     },
     {
-      "prompt": "مربّعٌ محيطه 32 cm. ما طول ضلعه؟",
+      "prompt": "في حقل كرومٍ مستطيل طوله 80 م وعرضه 48 م، تشغل كلّ شجرةٍ حوضًا مربّعًا ضلعه 2 م، والأحواض متلاصقة تغطّي الحقل كلّه. كم شجرةً في الحقل؟",
       "options": [
-        { "id": "a", "text": "8 cm" },
-        { "id": "b", "text": "16 cm" },
-        { "id": "c", "text": "28 cm" },
-        { "id": "d", "text": "128 cm" }
-      ],
-      "correctOption": "a",
-      "explanation": "في المربّع: الضلع = المحيط ÷ 4 = 32 ÷ 4 = 8 cm. تحقّق: 8 × 4 = 32 cm ✓. الناتج 128 خطأٌ لأنّه ضربٌ في 4 بدل القسمة عليه.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "بلاطةٌ مربّعةٌ طول ضلعها 30 cm، ومستطيلٌ طوله 60 cm وعرضه 20 cm. أيّهما مساحته أكبر؟",
-      "options": [
-        { "id": "a", "text": "البلاطة المربّعة (900 cm²)" },
-        { "id": "b", "text": "المستطيل (1 200 cm²)" },
-        { "id": "c", "text": "متساويان في المساحة" },
-        { "id": "d", "text": "لا يمكن المقارنة" }
+        {
+          "id": "a",
+          "text": "128",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "960"
+        },
+        {
+          "id": "c",
+          "text": "1 920"
+        },
+        {
+          "id": "d",
+          "text": "3 840",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
       ],
       "correctOption": "b",
-      "explanation": "مساحة المربّع = 30 × 30 = 900 cm²، ومساحة المستطيل = 60 × 20 = 1 200 cm². بما أنّ 1 200 أكبر من 900، فمساحة المستطيل أكبر.",
+      "explanation": "نعدّ الأحواض صفوفًا: على الطول 80 ÷ 2 = 40 حوضًا، وعلى العرض 48 ÷ 2 = 24 صفًّا، فعدد الأشجار 40 × 24 = 960. 3 840 تضع شجرةً في كلّ م² مع أنّ الحوض 2 م × 2 م، و 1 920 تقسم المساحة على 2 وحده، و 128 تعدّ الأحواض على الحدّ فقط (256 ÷ 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "لفيفة قماشٍ مستطيلة طولها 27 م وعرضها 12 دسم، نقصّها كلّها مناديلَ مربّعة ضلع الواحد منها 3 دسم. كم منديلًا نحصل عليه؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "36",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "90"
+        },
+        {
+          "id": "c",
+          "text": "360"
+        },
+        {
+          "id": "d",
+          "text": "1 080",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "نوحّد الوحدة: 27 م = 270 دسم. على الطول 270 ÷ 3 = 90 منديلًا، وعلى العرض 12 ÷ 3 = 4 صفوف، فنحصل على 90 × 4 = 360 منديلًا. 36 تنسى تحويل 27 م، و 90 صفٌّ واحد فقط، و 1 080 تضرب 90 في 12 بدل القسمة على 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "قطعة أرضٍ مربّعة ضلعها 25 م، بُني عليها منزلٌ مستطيل طوله 15 م وعرضه 12 م. ما مساحة الأرض الباقية دون بناء؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "46 م²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "445 م²"
+        },
+        {
+          "id": "c",
+          "text": "598 م²",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "805 م²",
+          "misconceptionTag": "math.mes.aire-composee-somme-au-lieu-de-difference"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "مساحة الأرض 25 × 25 = 625 م²، ومساحة المنزل 15 × 12 = 180 م²، والباقية 625 − 180 = 445 م². نتحقّق: 445 + 180 = 625 ✓. 805 تجمع المنزل بدل طرحه، و 598 تطرح 15 + 12 بدل مساحة المنزل، و 46 فرق المحيطين 100 − 54.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "أرضٌ مستطيلة طولها 180 م وعرضها ثلث طولها. ما مساحتها؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "480 م²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "10 800 م²"
+        },
+        {
+          "id": "c",
+          "text": "32 400 م²",
+          "misconceptionTag": "math.frac.fraction-d-un-nombre-etape-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "97 200 م²",
+          "misconceptionTag": "math.frac.fraction-d-un-nombre-multipliee-au-lieu-de-divisee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "العرض ثلث الطول: 180 ÷ 3 = 60 م، والمساحة 180 × 60 = 10 800 م². 32 400 تأخذ العرض 180 م ناسيةً الثلث، و 97 200 تضرب في 3 بدل القسمة (عرض 540 م)، و 480 هو المحيط (180 + 60) × 2 لا المساحة.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "بحبلٍ طوله 24 م نحيط حوضًا مستطيلًا بعداه عددان صحيحان من الأمتار. أيّ هذه الأحواض أكبرها مساحةً؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "11 م × 1 م",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "9 م × 3 م"
+        },
+        {
+          "id": "c",
+          "text": "8 م × 4 م"
+        },
+        {
+          "id": "d",
+          "text": "7 م × 5 م"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "للأحواض الأربعة المحيط نفسه 24 م، لكنّ مساحاتها مختلفة: 11 × 1 = 11 م²، و 9 × 3 = 27 م²، و 8 × 4 = 32 م²، و 7 × 5 = 35 م². أكبرها 7 م × 5 م بمساحة 35 م². من اختار 11 م × 1 م ظنّ أنّ الضلع الأطول يعطي المساحة الأكبر، والمحيط الواحد لا يحدّد المساحة.",
       "difficulty": 3
     }
   ]

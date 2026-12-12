@@ -12,7 +12,7 @@ Par où commencer :
 - [`.claude/skills/campagne/SKILL.md`](./.claude/skills/campagne/SKILL.md) — **la procédure unique de
   génération de contenu** (depuis le 2026-11-03), avec les 42 autres compétences pédagogiques de
   [`.claude/skills/`](./.claude/skills/) ;
-- [`FableEtudes/PILOTAGE.md`](./FableEtudes/PILOTAGE.md) — quel couple niveau × matière, dans quel ordre ;
+- [`FableEtudes/PILOTAGE.md`](./FableEtudes/PILOTAGE.md) — le suivi des 13 niveaux (niveau × matière × anciens examens) et ce qui reste à faire, sans priorité ;
 - [`FableEtudes/README.md`](./FableEtudes/README.md) — index des études ; l'étude fondatrice de ce dépôt :
   [`24-protection-ip-contenu`](./FableEtudes/24-protection-ip-contenu/ETUDE.md) ;
 - [`na9ra-marketing/`](./na9ra-marketing/README.md) — le harnais de campagne marketing (Facebook,

@@ -1,0 +1,96 @@
+{
+  "title": "👑 تحدّي النخبة ⭐⭐⭐⭐: ألغاز المثلّثات",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "ثنى ضياء سلكًا طوله 20 صم فصنع منه إطارًا على شكل مثلّث متقايس الضلعين، قاعدته الرئيسيّة 6 صم. كم صم طول كلّ ضلع من الضلعين الآخرين؟",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "طول السلك هو محيط المثلّث. نطرح القاعدة: 20 − 6 = 14 صم، وهو طول الضلعين المتقايسين معًا، فكلّ منهما 14 ÷ 2 = 7 صم. نتحقّق: 7 + 7 + 6 = 20 ✓. الخطأ الشائع أن نقسم 20 على 3 كأنّ المثلّث متقايس الأضلاع.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "في الشكل، المثلّث أ ب ج متقايس الضلعين ورأسه الرئيسيّ أ، والزاوية في أ قيسها 80°، و[أ هـ] الارتفاع الصادر من أ. ما قيس الزاوية ب أ هـ؟ <svg viewBox=\"0 0 340 240\"><path d=\"M170 85.8 L70 205 L270 205 Z\" fill=\"#0f6e56\" opacity=\"0.08\"/><path d=\"M170 85.8 L70 205 L270 205 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M125.9 147.7 L116.7 140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M123.3 150.8 L114.1 143.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M223.3 140 L214.1 147.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M225.9 143.1 L216.7 150.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M170 85.8 L170 205\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M170 194 L181 194 L181 205\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M150.7 108.8 A30 30 0 0 0 189.3 108.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><text x=\"170\" y=\"137.8\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\" direction=\"ltr\" unicode-bidi=\"isolate\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">80°</text><circle cx=\"170\" cy=\"85.8\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"205\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"270\" cy=\"205\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"170\" cy=\"205\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"170\" y=\"74.8\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"55.1\" y=\"215.9\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"284.9\" y=\"215.9\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"170\" y=\"227\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">هـ</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "40°"
+        },
+        {
+          "id": "b",
+          "text": "50°"
+        },
+        {
+          "id": "c",
+          "text": "80°"
+        },
+        {
+          "id": "d",
+          "text": "90°",
+          "misconceptionTag": "math.geo.intersection-prise-pour-perpendicularite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "الارتفاع الصادر من الرأس الرئيسيّ في المثلّث متقايس الضلعين على منصّف الزاوية في أ، فيقسمها إلى زاويتين متقايستين: 80 ÷ 2 = 40°. الخطأ الشائع أن نجيب 50°، وهو قيس كلّ زاوية من زاويتي القاعدة، أو 90°، وهو قيس الزاوية بين الارتفاع والقاعدة عند هـ لا عند أ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "في الشكل دائرة مركزها م وقطرها [ج ب]، والنقطة أ على الدائرة. كم مثلّثًا متقايس الضلعين في الشكل؟ <svg viewBox=\"0 0 340 240\"><circle cx=\"170\" cy=\"125\" r=\"95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M75 125 L265 125\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M137.5 35.7 L75 125\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M137.5 35.7 L170 125\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M137.5 35.7 L265 125\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"125\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"75\" cy=\"125\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"265\" cy=\"125\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"137.5\" cy=\"35.7\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"170\" y=\"147\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text><text x=\"61\" y=\"130\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"279\" y=\"130\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"131.5\" y=\"23.7\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text></svg>",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "في الشكل ثلاثة مثلّثات: أ ج م وأ م ب وأ ج ب. في أ ج م: م أ = م ج لأنّهما شعاعان للدائرة، فهو متقايس الضلعين. وفي أ م ب: م أ = م ب للسبب نفسه. أمّا أ ج ب فأضلاعه الثلاثة مختلفة. العدد إذن 2. الخطأ الشائع أن ننسى المثلّث الكبير أ ج ب في العدّ، أو أن نعدّه متقايس الضلعين دون مقارنة أضلاعه.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "في الشكل مستطيل أ ب ج د، قطراه يتقاطعان في م، وطوله أكبر من عرضه. كم مثلّثًا متقايس الضلعين يمكن أن نكوّن رؤوسه الثلاثة من بين النقاط أ وب وج ود وم؟ <svg viewBox=\"0 0 340 230\"><path d=\"M50 40 L290 40 L290 190 L50 190 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M50 40 L290 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M290 40 L50 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M61 40 L61 51 L50 51\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M290 51 L279 51 L279 40\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M279 190 L279 179 L290 179\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M50 179 L61 179 L61 190\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"50\" cy=\"40\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"290\" cy=\"40\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"290\" cy=\"190\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"50\" cy=\"190\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"170\" cy=\"115\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"36.4\" y=\"36.5\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">أ</text><text x=\"303.6\" y=\"36.5\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ب</text><text x=\"303.6\" y=\"203.5\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">ج</text><text x=\"36.4\" y=\"203.5\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">د</text><text x=\"170\" y=\"139\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">م</text></svg>",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "قطرا المستطيل متقايسان ويتقاطعان في منتصفهما، فـ م أ = م ب = م ج = م د. لذلك المثلّثات م أ ب وم ب ج وم ج د وم د أ كلّها متقايسة الضلعين: 4 مثلّثات. أمّا المثلّثات التي رؤوسها ثلاثة من أ وب وج ود، مثل أ ب ج، فهي قائمة الزاوية وضلعاها القائمان طول المستطيل وعرضه، وهما مختلفان. الخطأ الشائع أن نعدّ أ م ج مثلّثًا، والنقاط أ وم وج على استقامة واحدة.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "في المثلّث أ ب ج الزاوية عند ب منفرجة. أين يقع الارتفاع الصادر من ج؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "هو الضلع [ج ب] نفسه",
+          "misconceptionTag": "math.geo.intersection-prise-pour-perpendicularite"
+        },
+        {
+          "id": "b",
+          "text": "داخل المثلّث، ونهايته على [أ ب]"
+        },
+        {
+          "id": "c",
+          "text": "خارج المثلّث، ونهايته على امتداد [أ ب] بعد ب"
+        },
+        {
+          "id": "d",
+          "text": "خارج المثلّث، ونهايته على امتداد [أ ب] بعد أ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "الارتفاع الصادر من ج يعامد المستقيم الحامل لـ[أ ب]. الزاوية عند ب منفرجة، فالضلع [ب ج] يميل إلى الخارج بعد ب، والعموديّ من ج يقع على امتداد [أ ب] بعد ب، كما وقع الارتفاع الصادر من أ على امتداد [ج ب] بعد ب. الخطأ الشائع أن نأخذ الضلع [ج ب]، لكنّه يكوّن مع [ب أ] زاوية منفرجة لا قائمة.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "رسم ضياء مثلّثًا أ ب ج متقايس الأضلاع محيطه 24 صم، ثمّ رسم الارتفاع الصادر من أ فقطع [ب ج] في هـ. ما طول [ب هـ] بالصم؟",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "طول الضلع 24 ÷ 3 = 8 صم. في المثلّث متقايس الأضلاع كلّ ارتفاع يقع في منتصف الضلع المقابل، فـ ب هـ = 8 ÷ 2 = 4 صم. الخطأ الشائع أن نتوقّف عند 8 صم، طول الضلع كلّه.",
+      "difficulty": 3
+    }
+  ]
+}

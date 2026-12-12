@@ -118,12 +118,12 @@ La loi des mailles u_AM = u_AD + u_DB + u_BM additionne les trois dernières lig
 
 ::: exemple Calculer u à un instant (L = 0,40 H, R₀ = 70 Ω, r = 10 Ω, C = 5,0 µF)
 
-À un instant, on lit q = 15 µC, i = 0,10 A et di/dt = −50 A/s.
+À un instant, on lit u_C = 3,0 V aux bornes du condensateur, i = 0,10 A et di/dt = −50 A/s.
 
 1. R = R₀ + r = 80 Ω : les deux résistances sont en série dans la même maille.
 2. R·i = 80 × 0,10 = 8,0 V : loi d'Ohm sur la résistance totale.
 3. L·di/dt = 0,40 × (−50) = −20 V : le signe de di/dt est conservé, car l'intensité décroît.
-4. q/C = 15 × 10⁻⁶ / (5,0 × 10⁻⁶) = 3,0 V : tension du condensateur.
+4. q/C = u_C = 3,0 V : le terme du condensateur est sa tension, lue directement ; ce chapitre n'étudie pas la charge q.
 5. u = 8,0 − 20 + 3,0 = −9,0 V : la loi des mailles somme les trois tensions.
 
 :::
@@ -137,11 +137,11 @@ La loi des mailles u_AM = u_AD + u_DB + u_BM additionne les trois dernières lig
 :::
 
 ::: verifie À toi : un autre instant
-Même circuit. À un instant, q = −25 µC, i = 0 et di/dt = +60 A/s. Calculer u.
+Même circuit. À un instant, u_C = −5,0 V, i = 0 et di/dt = +60 A/s. Calculer u.
 
 ---
 
-Avec i = 0, le terme R·i est nul. L·di/dt = 0,40 × 60 = 24 V et q/C = −25 × 10⁻⁶ / (5,0 × 10⁻⁶) = −5,0 V, donc u = 0 + 24 − 5,0 = 19 V.
+Avec i = 0, le terme R·i est nul. L·di/dt = 0,40 × 60 = 24 V et le terme q/C vaut u_C = −5,0 V, donc u = 0 + 24 − 5,0 = 19 V.
 :::
 
 ::: retenir

@@ -7,75 +7,164 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "ما محيط مربّعٍ طول ضلعه 12 cm؟",
+      "prompt": "ساحةٌ مربّعة ضلعها 45 م. ما محيطها؟",
       "options": [
-        { "id": "a", "text": "24 cm" },
-        { "id": "b", "text": "48 cm" },
-        { "id": "c", "text": "144 cm" },
-        { "id": "d", "text": "48 cm²" }
+        {
+          "id": "a",
+          "text": "49 م",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "90 م",
+          "misconceptionTag": "math.mes.perimetre-nombre-de-cotes-errone"
+        },
+        {
+          "id": "c",
+          "text": "180 م"
+        },
+        {
+          "id": "d",
+          "text": "2 025 م",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        }
       ],
-      "correctOption": "b",
-      "explanation": "محيط المربّع = الضلع × 4 = 12 × 4 = 48 cm. الخطأ الشائع: حساب 12 × 12 = 144 وهو المساحة لا المحيط؛ والمحيط وحدته cm.",
+      "correctOption": "c",
+      "explanation": "محيط المربّع = الضلع × 4 = 45 × 4 = 180 م. 49 جمعٌ (45 + 4) بدل الضرب، و 90 م تعدّ ضلعين فقط، و 2 025 هو 45 × 45 أي المساحة.",
       "difficulty": 2
     },
     {
-      "prompt": "ما مساحة مستطيلٍ طوله 7 m وعرضه 5 m؟",
+      "prompt": "ما مساحة ملعبٍ مستطيل طوله 35 م وعرضه 12 م؟",
       "options": [
-        { "id": "a", "text": "12 m²" },
-        { "id": "b", "text": "24 m²" },
-        { "id": "c", "text": "35 m²" },
-        { "id": "d", "text": "35 m" }
+        {
+          "id": "a",
+          "text": "47 م²",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "94 م²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "420 م²"
+        },
+        {
+          "id": "d",
+          "text": "1 050 م²",
+          "misconceptionTag": "math.num.rang-du-chiffre-decale"
+        }
       ],
       "correctOption": "c",
-      "explanation": "مساحة المستطيل = الطول × العرض = 7 × 5 = 35 m². الخطأ الشائع: جمع 7 + 5 = 12 بدل الضرب، أو نسيان أنّ وحدة المساحة مربّعة (m²).",
+      "explanation": "مساحة المستطيل = 35 × 12 = 350 + 70 = 420 م². 47 مجموع البعدين، و 94 هو المحيط (35 + 12) × 2، و 1 050 تُزيح الجداء الجزئيّ 70 رتبةً فتجمع 350 + 700.",
       "difficulty": 2
     },
     {
-      "prompt": "ما محيط هذا المستطيل؟ <svg viewBox=\"0 0 100 100\"><rect x=\"12\" y=\"32\" width=\"76\" height=\"42\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"38\" y=\"27\" font-size=\"10\" fill=\"currentColor\">14 cm</text><text x=\"2\" y=\"56\" font-size=\"10\" fill=\"currentColor\">6 cm</text></svg>",
+      "prompt": "سياجٌ طوله 150 م يحيط تمامًا بمرعى مستطيل عرضه 30 م. ما طول المرعى؟",
       "options": [
-        { "id": "a", "text": "20 cm" },
-        { "id": "b", "text": "40 cm" },
-        { "id": "c", "text": "84 cm" },
-        { "id": "d", "text": "40 cm²" }
+        {
+          "id": "a",
+          "text": "45 م"
+        },
+        {
+          "id": "b",
+          "text": "90 م",
+          "misconceptionTag": "math.mes.perimetre-nombre-de-cotes-errone"
+        },
+        {
+          "id": "c",
+          "text": "105 م",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "120 م",
+          "misconceptionTag": "math.mes.perimetre-rectangle-somme-non-doublee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "السياج هو المحيط. نصف المحيط 150 ÷ 2 = 75 م، فالطول 75 − 30 = 45 م. نتحقّق: (45 + 30) × 2 = 150 ✓. 120 م تطرح العرض من المحيط كلّه، و 90 م تطرح العرضين ثمّ تنسى أنّ الباقي طولان، و 105 م جمعٌ بدل الطرح.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "صورةٌ مستطيلة 30 صم × 20 صم يحيط بها إطار، والصورة مع إطارها مستطيلٌ 40 صم × 30 صم. ما مساحة الإطار وحده؟\n<svg viewBox=\"0 0 300 230\"><rect x=\"50\" y=\"35\" width=\"200\" height=\"150\" fill=\"#0f6e56\" opacity=\"0.18\"/><rect x=\"75\" y=\"60\" width=\"150\" height=\"100\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"50\" y=\"35\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><g font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"150\" y=\"24\">40 صم</text><text x=\"150\" y=\"80\">30 صم</text><text x=\"108\" y=\"116\">20 صم</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 صم²",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "600 صم²"
+        },
+        {
+          "id": "c",
+          "text": "1 200 صم²",
+          "misconceptionTag": "math.mes.aire-composee-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "1 800 صم²",
+          "misconceptionTag": "math.mes.aire-composee-somme-au-lieu-de-difference"
+        }
       ],
       "correctOption": "b",
-      "explanation": "من الرسم الطول 14 cm والعرض 6 cm، فالمحيط = (14 + 6) × 2 = 20 × 2 = 40 cm. الخطأ الشائع: حساب المساحة 14 × 6 = 84 cm² بدل المحيط المطلوب.",
+      "explanation": "مساحة المستطيل الكبير 40 × 30 = 1 200 صم²، والصورة داخله مساحتها 30 × 20 = 600 صم²، فالإطار 1 200 − 600 = 600 صم². 1 800 تجمع الصورة بدل طرحها، و 1 200 تنسى طرح الصورة، و 40 فرق المحيطين 140 − 100.",
       "difficulty": 3
     },
     {
-      "prompt": "مستطيلٌ مساحته 72 cm² وطوله 9 cm. ما عرضه؟",
+      "prompt": "مربّعٌ مساحته 64 م². ما محيطه؟",
       "options": [
-        { "id": "a", "text": "8 cm" },
-        { "id": "b", "text": "63 cm" },
-        { "id": "c", "text": "36 cm" },
-        { "id": "d", "text": "648 cm" }
-      ],
-      "correctOption": "a",
-      "explanation": "العرض = المساحة ÷ الطول = 72 ÷ 9 = 8 cm. تحقّق: 9 × 8 = 72 cm² ✓. الخطأ الشائع: طرح الطول من المساحة (72 − 9 = 63) بدل القسمة عليه.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "ما مساحة هذا الشكل المركّب على شكل حرف L؟ <svg viewBox=\"0 0 110 100\"><polygon points=\"15,15 55,15 55,55 95,55 95,85 15,85\" fill=\"#e5e7eb\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"55\" x2=\"15\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"30\" y=\"11\" font-size=\"8\" fill=\"currentColor\">4 cm</text><text x=\"2\" y=\"38\" font-size=\"8\" fill=\"currentColor\">4 cm</text><text x=\"50\" y=\"75\" font-size=\"8\" fill=\"currentColor\">8 cm</text><text x=\"2\" y=\"75\" font-size=\"8\" fill=\"currentColor\">3 cm</text></svg>",
-      "options": [
-        { "id": "a", "text": "16 cm²" },
-        { "id": "b", "text": "24 cm²" },
-        { "id": "c", "text": "40 cm²" },
-        { "id": "d", "text": "32 cm²" }
+        {
+          "id": "a",
+          "text": "8 م",
+          "misconceptionTag": "math.mes.perimetre-nombre-de-cotes-errone"
+        },
+        {
+          "id": "b",
+          "text": "16 م",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "32 م"
+        },
+        {
+          "id": "d",
+          "text": "256 م",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        }
       ],
       "correctOption": "c",
-      "explanation": "نقسّم بالخطّ المتقطّع إلى مستطيلين: علويٌّ 4 × 4 = 16 cm²، وسفليٌّ 8 × 3 = 24 cm². المساحة = 16 + 24 = 40 cm². الخطأ الشائع: حساب جزءٍ واحدٍ فقط ونسيان جمع المستطيلين.",
+      "explanation": "الضلع عددٌ إذا ضُرب في نفسه أعطى 64: إنّه 8 م لأنّ 8 × 8 = 64. ثمّ المحيط 8 × 4 = 32 م. 8 م هو الضلع وحده، و 16 م تقسم المساحة على 4 كأنّها محيط، و 256 تضرب المساحة في 4.",
       "difficulty": 3
     },
     {
-      "prompt": "قاعةٌ مستطيلةٌ طولها 8 m وعرضها 5 m. نريد وضع شريطٍ زخرفيٍّ حول حافّتها وفرشَ سجّادٍ يغطّي أرضها. ما طول الشريط وما مساحة السجّاد؟",
+      "prompt": "مستطيلان لهما المساحة نفسها 48 م²: الأوّل 12 م × 4 م والثاني 8 م × 6 م. بكم مترًا يزيد محيط الأوّل على محيط الثاني؟",
       "options": [
-        { "id": "a", "text": "الشريط 26 m والسجّاد 40 m²" },
-        { "id": "b", "text": "الشريط 40 m والسجّاد 26 m²" },
-        { "id": "c", "text": "الشريط 13 m والسجّاد 40 m²" },
-        { "id": "d", "text": "الشريط 26 m² والسجّاد 40 m" }
+        {
+          "id": "a",
+          "text": "0 م",
+          "misconceptionTag": "math.mes.aire-et-perimetre-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2 م",
+          "misconceptionTag": "math.mes.perimetre-rectangle-somme-non-doublee"
+        },
+        {
+          "id": "c",
+          "text": "4 م"
+        },
+        {
+          "id": "d",
+          "text": "8 م"
+        }
       ],
-      "correctOption": "a",
-      "explanation": "الشريط يحيط بالحافّة فهو محيطٌ = (8 + 5) × 2 = 26 m. والسجّاد يغطّي السطح فهو مساحةٌ = 8 × 5 = 40 m². الخطأ الشائع: قلب المقدارين (محيط للسجّاد ومساحة للشريط) أو الخلط بين وحدتي m وm².",
+      "correctOption": "c",
+      "explanation": "محيط الأوّل (12 + 4) × 2 = 32 م، ومحيط الثاني (8 + 6) × 2 = 28 م، والفرق 32 − 28 = 4 م. 0 م يظنّ أنّ تساوي المساحتين يعني تساوي المحيطين، و 2 م فرق نصفي المحيطين (16 − 14) دون مضاعفة، و 8 م ضعف فرق الطولين وحده (12 − 8) × 2 ناسيًا العرضين.",
       "difficulty": 3
     }
   ]

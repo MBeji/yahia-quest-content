@@ -7,75 +7,163 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "في العدد 12,75 ما هو الجزء الصحيح؟",
+      "prompt": "اكتب بالأرقام: «ستّون فاصل صفر صفر ثمانية».",
       "options": [
-        { "id": "a", "text": "12" },
-        { "id": "b", "text": "75" },
-        { "id": "c", "text": "1275" },
-        { "id": "d", "text": "1,2" }
+        {
+          "id": "a",
+          "text": "60,08",
+          "misconceptionTag": "math.num.zero-apres-virgule-ignore"
+        },
+        {
+          "id": "b",
+          "text": "6,008",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "c",
+          "text": "60,008"
+        },
+        {
+          "id": "d",
+          "text": "60,800"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "الجزء الصّحيح 60، وبعد «فاصل» صفران ثمّ ثمانية: 60,008، فالرقم 8 في منزلة الأجزاء الألفيّة. الخطأ الشائع 60,08: إسقاط صفرٍ مسموع فيصير 8 أجزاءً مائويّة؛ و 6,008 تُسقط صفر الجزء الصّحيح.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "اكتب بالطّنّ فقط: 5 ط و 70 كغ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,7 ط",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "b",
+          "text": "57 ط",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "c",
+          "text": "5,007 ط",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "5,07 ط"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "في جدول الكتل: 5 في خانة ط، و 0 في خانة ق، و 7 في خانة عشرات الكيلوغرامات، و 0 في خانة كغ. الفاصلة على يمين خانة الطّنّ: 5,070 ط = 5,07 ط، لأنّ 10 كغ جزءٌ مائويّ من الطّنّ. الخطأ الشائع 5,7 ط: إسقاط صفر القنطار، و 5,7 ط تعني 5 ط و 7 ق؛ و 5,007 ط تعني 5 ط و 7 كغ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "أيّ مجموعٍ يساوي 30,507؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 + 0,5 + 0,007"
+        },
+        {
+          "id": "b",
+          "text": "3 + 0,5 + 0,07",
+          "misconceptionTag": "math.num.zero-intercalaire-oublie"
+        },
+        {
+          "id": "c",
+          "text": "30 + 0,5 + 0,07",
+          "misconceptionTag": "math.num.rang-decimal-confondu"
+        },
+        {
+          "id": "d",
+          "text": "30 + 0,05 + 0,007",
+          "misconceptionTag": "math.num.rang-decimal-confondu"
+        }
       ],
       "correctOption": "a",
-      "explanation": "الجزء الصحيح هو ما يقع يسار الفاصلة، وهو 12. أمّا 75 فهو الجزء العشري (يمين الفاصلة).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "ما العدد ذو الفاصلة الذي يساوي 7/100؟",
-      "options": [
-        { "id": "a", "text": "0,7" },
-        { "id": "b", "text": "7,0" },
-        { "id": "c", "text": "0,07" },
-        { "id": "d", "text": "0,007" }
-      ],
-      "correctOption": "c",
-      "explanation": "المقام 100 يستلزم رقمين بعد الفاصلة، فنُكمل بصفرٍ: 7/100 = 0,07. الخطأ الشائع كتابة 0,7، وهي تساوي 7/10 لا 7/100.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "في العدد 3,608 ما رتبة الرقم 0؟",
-      "options": [
-        { "id": "a", "text": "الأعشار" },
-        { "id": "b", "text": "الآحاد" },
-        { "id": "c", "text": "الأجزاء من ألف" },
-        { "id": "d", "text": "الأجزاء من مئة" }
-      ],
-      "correctOption": "d",
-      "explanation": "بعد الفاصلة: 6 أعشار، 0 أجزاء من مئة، 8 أجزاء من ألف. فالرقم 0 في رتبة الأجزاء من مئة.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "ما العدد ذو الفاصلة الذي يساوي 125/100؟",
-      "options": [
-        { "id": "a", "text": "12,5" },
-        { "id": "b", "text": "0,125" },
-        { "id": "c", "text": "125,0" },
-        { "id": "d", "text": "1,25" }
-      ],
-      "correctOption": "d",
-      "explanation": "125/100 = 100/100 + 25/100 = 1 + 0,25 = 1,25؛ الجزء الصحيح 1 والباقي 25 جزءًا من مئة. الخطأ الشائع كتابة 12,5، وهي تساوي 125/10.",
+      "explanation": "في 30,507: الجزء الصّحيح 30، ثمّ 5 في الأعشار (0,5)، و 0 في الأجزاء المائويّة، و 7 في الأجزاء الألفيّة (0,007): 30,507 = 30 + 0,5 + 0,007. الخطأ الشائع 30 + 0,5 + 0,07، وهو 30,57: نسيان أنّ الصفر يشغل منزلة الأجزاء المائويّة.",
       "difficulty": 3
     },
     {
-      "prompt": "ما قيمة الرقم 4 في العدد 9,42؟",
+      "prompt": "الدكاغرام جزءٌ مائويّ من الكيلوغرام. كم دكاغرامًا في 8,4 كغ؟",
       "options": [
-        { "id": "a", "text": "4/100" },
-        { "id": "b", "text": "4/10" },
-        { "id": "c", "text": "4" },
-        { "id": "d", "text": "40" }
+        {
+          "id": "a",
+          "text": "84",
+          "misconceptionTag": "math.num.rang-decimal-confondu"
+        },
+        {
+          "id": "b",
+          "text": "840"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8 400",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        }
       ],
       "correctOption": "b",
-      "explanation": "الرقم 4 أوّل رقمٍ بعد الفاصلة، أي في رتبة الأعشار، فقيمته 4/10. الخطأ الشائع وضعه في رتبة الأجزاء من مئة (4/100).",
+      "explanation": "نبحث عن عدد الأجزاء المائويّة في 8,4: نكمل بصفرٍ غير مفيد فنكتب 8,40، ثمّ نقرأ الأرقام حتّى منزلة الأجزاء المائويّة: 840 دكغ. الخطأ الشائع 84: هو عدد الأعشار (الهكتوغرامات) لا الأجزاء المائويّة؛ و 8 400 عدد الغرامات.",
       "difficulty": 3
     },
     {
-      "prompt": "أيّ عددٍ يُقرأ «ثلاثة وأربعة أجزاء من مئة»؟",
+      "prompt": "ما الكتابة بالفاصلة للكسر العشريّ 2075/1000؟",
       "options": [
-        { "id": "a", "text": "3,40" },
-        { "id": "b", "text": "34" },
-        { "id": "c", "text": "3,04" },
-        { "id": "d", "text": "3,4" }
+        {
+          "id": "a",
+          "text": "20,75",
+          "misconceptionTag": "math.frac.decimale-rang-du-denominateur-errone"
+        },
+        {
+          "id": "b",
+          "text": "2,75",
+          "misconceptionTag": "math.num.zero-apres-virgule-ignore"
+        },
+        {
+          "id": "c",
+          "text": "207,5",
+          "misconceptionTag": "math.frac.decimale-rang-du-denominateur-errone"
+        },
+        {
+          "id": "d",
+          "text": "2,075"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "أربعة أجزاء من مئة = 4/100، وهي في الرتبة الثانية بعد الفاصلة، فنُكمل بصفرٍ في الأعشار: 3,04. الخطأ الشائع كتابة 3,4 (أربعة أعشار).",
+      "correctOption": "d",
+      "explanation": "المقام 1 000 يطلب ثلاثة أرقام على يمين الفاصلة: 2075/1000 = 2,075، أي وحدتان و 75 جزءًا ألفيًّا. الخطأ الشائع 2,75: حذف صفر الأعشار وهو صفرٌ مفيد؛ و 20,75 تناسب المقام 100 لا 1 000.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "اكتب 4,25 م بالدسيمتر.",
+      "options": [
+        {
+          "id": "a",
+          "text": "425 دسم",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "42,5 دسم"
+        },
+        {
+          "id": "c",
+          "text": "0,425 دسم",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "4,25 دسم",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "في جدول الأطوال: 4 في خانة م، و 2 في خانة دسم، و 5 في خانة صم. الوحدة المطلوبة الدسيمتر، فالفاصلة على يمين خانة الدسم: 42,5 دسم. الخطأ الشائع 425 دسم: وضع الفاصلة بعد خانة الصنتيمتر، فهو عدد الصنتيمترات.",
       "difficulty": 3
     }
   ]

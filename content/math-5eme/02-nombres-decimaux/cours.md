@@ -1,83 +1,422 @@
-# ⚔️ الأعداد العشرية — بوّابة ما بعد الفاصلة
+# ⚔️ الأعداد العشريّة — بوّابة ما بعد الفاصلة
 
-> 💡 «حين لا تكفي الأعداد الصحيحة، تأتي الفاصلة لتقيس ما هو أصغر من الواحد.»
+> 💡 «حين لا يبلغ القيسُ وحدةً كاملة، تفتح الفاصلةُ بابًا لما هو أصغر من الواحد.»
 
-أهلًا بك أيّها البطل في البوّابة الثانية. في البوّابة الأولى رُضْتَ **الأعداد الكبيرة**، لكنّ العالَم لا يُقاس دائمًا بأعدادٍ صحيحة: ثمنُ خبزةٍ 0,250 دينار، وطولُك قد يكون 1,45 م. اليوم نفتح ما بعد **الفاصلة** ونتعلّم **الأعداد العشرية**.
+تعرف الأعداد الصّحيحة الكبيرة، وتعرف كيف تكتب قيسًا بعدّة وحدات مثل 1 م و 9 دسم و 5 صم. في هذا الفصل تكتب
+القيس **بوحدةٍ واحدة** فيظهر عددٌ جديد فيه **فاصلة**: العدد العشريّ. تتعلّم تكوينه، ومنازل جزئه العشريّ،
+وقراءته وكتابته، وتفكيكه وتركيبه، وصلته بالكسر العشريّ، والأصفار غير المفيدة، ثمّ تتصرّف فيه بتغيير الوحدة.
+أمّا مقارنة الأعداد العشريّة وترتيبها فهي في البوّابة الموالية. الأعداد الواردة في الأمثلة قيمٌ للتوضيح.
 
-## 🏰 ما هو العدد العشري؟
+## 🚪 العدد العشريّ — قيسٌ بوحدةٍ واحدة
 
-تأمَّل قطعةً مقسومة إلى 10 أجزاءٍ متساوية. كلّ جزءٍ هو **عُشر** الواحد، ونكتبه 1/10 أو 0,1.
+قاست أمل طول باب غرفتها فوجدته 1 م و 9 دسم و 5 صم، وعرضه 8 دسم و 5 صم. طلب منها أخوها أن تكتب كلّ قيسٍ
+**بالمتر فقط**. الطول يزيد على المتر بقليل، والعرض لا يبلغ مترًا: فبأيّ عددٍ نكتب ما هو أصغر من متر كامل؟
 
-**العدد العشري** هو عددٌ يحتوي على **جزءٍ صحيح** و**جزءٍ عشري**، تفصل بينهما **الفاصلة**.
+| القيس              | صم  | دسم | م   | بالمتر فقط |
+| ------------------ | --- | --- | --- | ---------- |
+| 1 م و 9 دسم و 5 صم | 5   | 9   | 1   | 1,95 م     |
+| 8 دسم و 5 صم       | 5   | 8   | 0   | 0,85 م     |
+| 2 م و 5 صم         | 5   | 0   | 2   | 2,05 م     |
 
-- _مثال:_ في العدد 3,7 الجزء الصحيح هو 3 والجزء العشري هو 7 (أعشار).
-- العدد الصحيح حالةٌ خاصّة: 5 هو نفسه 5,0 (لا جزء عشري له).
+نضع كلّ رقمٍ في خانة وحدته، ونكتب 0 في كلّ خانةٍ فارغة، ثمّ نضع **فاصلة** على يمين رقم خانة المتر: ما على
+يسارها أمتارٌ كاملة، وما على يمينها جزءٌ من المتر.
 
-## 🔢 الجزء الصحيح والجزء العشري
-
-في كلّ عددٍ عشري، **الفاصلة** هي الحاجز بين عالَمين:
-
-| الموقع         | يسار الفاصلة | يمين الفاصلة |
-| -------------- | ------------ | ------------ |
-| الاسم          | الجزء الصحيح | الجزء العشري |
-| في العدد 24,38 | 24           | 38           |
-
-- الجزء الصحيح يَعدّ **الوِحدات الكاملة** (آحاد، عشرات، مئات…).
-- الجزء العشري يَعدّ **ما هو أصغر من الواحد** (أعشار، أجزاء من مئة…).
-
-> 🗡️ الفاصلة تكتب فاصلةً `,` لا نقطة. ولا تكتب أبدًا «الجزء الصحيح» يمين الفاصلة.
-
-## 🔮 الأعشار والأجزاء من مئة ومن ألف
-
-::: figure نقسم الواحد إلى عشرة فنحصل على العُشر، وإلى مئة فنحصل على الجزء من مئة
-<svg viewBox="0 0 360 170"><text x="66.0" y="22.0" text-anchor="middle" font-size="12" font-weight="700" fill="#6d28d9" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">الواحد مقسومٌ إلى 10</text><rect x="16" y="30" width="24" height="30" rx="0" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/><rect x="40" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="64" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="88" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="112" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="136" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="160" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="184" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="208" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><rect x="232" y="30" width="24" height="30" rx="0" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5"/><text x="28.0" y="78.0" text-anchor="middle" font-size="12" font-weight="700" fill="#6d28d9" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,1</text><text x="150.0" y="78.0" text-anchor="start" font-size="11" font-weight="700" fill="#6d28d9" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">عُشرٌ واحد</text><text x="300.0" y="22.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">وإلى 100</text><rect x="262" y="30" width="9" height="9" rx="0" fill="#93c5fd" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="30" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="39" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="48" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="57" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="66" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="75" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="84" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="93" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="102" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="262" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="271" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="280" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="289" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="298" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="307" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="316" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="325" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="334" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><rect x="343" y="111" width="9" height="9" rx="0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.5"/><text x="300.0" y="145.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,01</text><text x="180.0" y="162.0" text-anchor="middle" font-size="11" font-weight="700" fill="#64748b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">عشرةُ أجزاءٍ من مئة تساوي عُشرًا واحدًا</text></svg>
+::: definition
+**العدد العشريّ** عددٌ تقسمه **الفاصلة** إلى جزأين: **الجزء الصّحيح** على يسارها، و**الجزء العشريّ** على
+يمينها، وقيمته أصغر من 1. في 1,95 الجزء الصّحيح 1 والجزء العشريّ 0,95، فنكتب: 1,95 = 1 + 0,95.
 :::
 
-مثلما نقسم الواحد إلى 10 لِنحصل على العُشر، نقسمه إلى 100 ثمّ إلى 1000:
+::: figure طول الباب على متر مدرّج: يتجاوز العلامة 1 ولا يبلغ العلامة 2، فهو 1,95 م
+<svg viewBox="0 0 340 120"><rect x="20" y="56" width="292.5" height="14" fill="#0f6e56" opacity="0.12"/><line x1="20" y1="70" x2="320" y2="70" stroke="#0f172a" stroke-width="2"/><line x1="20" y1="70" x2="20" y2="86" stroke="#0f172a" stroke-width="2"/><line x1="35" y1="70" x2="35" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="50" y1="70" x2="50" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="65" y1="70" x2="65" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="80" y1="70" x2="80" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="95" y1="70" x2="95" y2="80" stroke="#0f172a" stroke-width="1"/><line x1="110" y1="70" x2="110" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="125" y1="70" x2="125" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="140" y1="70" x2="140" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="155" y1="70" x2="155" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="170" y1="70" x2="170" y2="86" stroke="#0f172a" stroke-width="2"/><line x1="185" y1="70" x2="185" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="200" y1="70" x2="200" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="215" y1="70" x2="215" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="230" y1="70" x2="230" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="245" y1="70" x2="245" y2="80" stroke="#0f172a" stroke-width="1"/><line x1="260" y1="70" x2="260" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="275" y1="70" x2="275" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="290" y1="70" x2="290" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="305" y1="70" x2="305" y2="76" stroke="#0f172a" stroke-width="1"/><line x1="320" y1="70" x2="320" y2="86" stroke="#0f172a" stroke-width="2"/><text x="20" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0</text><text x="170" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text><text x="320" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">2</text><line x1="312.5" y1="30" x2="312.5" y2="68" stroke="#0f6e56" stroke-width="2"/><polygon points="307.5,60 317.5,60 312.5,68" fill="#0f6e56"/><text x="292" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f6e56" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1,95</text></svg>
+:::
 
-| الكتابة الكسرية | الكتابة العشرية | الاسم      |
-| --------------- | --------------- | ---------- |
-| 1/10            | 0,1             | عُشر       |
-| 1/100           | 0,01            | جزء من مئة |
-| 1/1000          | 0,001           | جزء من ألف |
+على المتر المدرّج يقع الطول بعد العلامة 1 وقبل العلامة 2: الجزء الصّحيح 1 هو عدد الأمتار الكاملة، والجزء
+العشريّ 0,95 هو ما بقي دون المتر الثاني.
 
-- 10 أجزاءٍ من مئة تساوي عُشرًا واحدًا: 10/100 = 1/10.
-- _مثال:_ 0,001 أصغر من 0,01، و 0,01 أصغر من 0,1.
+::: exemple باب غرفة أمل
 
-## 🧮 قيمة الموضع بعد الفاصلة
+1. 1 م و 9 دسم و 5 صم = 100 صم + 90 صم + 5 صم = 195 صم — لأنّ المتر 100 صم والدسيمتر 10 صم.
+2. في 195 صم مترٌ كامل ويبقى 95 صم — لأنّ 195 = 100 + 95.
+3. الـ 95 صم أقلّ من متر فتُكتب على يمين الفاصلة: الطول 1,95 م، جزؤه الصّحيح 1 وجزؤه العشريّ 0,95.
+4. العرض 85 صم لا يبلغ مترًا، فالجزء الصّحيح 0: العرض 0,85 م.
 
-كما لكلّ رقمٍ قبل الفاصلة رتبةٌ (آحاد، عشرات…)، فلكلّ رقمٍ **بعد** الفاصلة رتبةٌ كذلك:
+:::
 
-| الرتبة       | … آحاد | الفاصلة | الأعشار | الأجزاء من مئة | الأجزاء من ألف |
-| ------------ | ------ | ------- | ------- | -------------- | -------------- |
-| المثال 6,425 | 6      | ,       | 4       | 2              | 5              |
+> ⚠️ **الخطأ الشائع — إسقاط الخانة الفارغة**: يكتب بعضهم 2 م و 5 صم = 2,5 م. يغري لأنّ الرقمين 2 و 5 هما
+> وحدهما في الكتابة. لكنّ خانة الدسيمتر فارغة فنكتب فيها 0: 2 م و 5 صم = 2,05 م، أمّا 2,5 م فهي 2 م و 5 دسم.
 
-- في 6,425: الرقم 4 يدلّ على **4 أعشار**، والرقم 2 على **2 جزءًا من مئة**، والرقم 5 على **5 أجزاءٍ من ألف**.
-- الرتبة الأولى بعد الفاصلة هي الأعشار، والثانية الأجزاء من مئة، والثالثة الأجزاء من ألف.
+::: propriete
 
-> ⚠️ الفخّ الشائع: الخلط بين الأعشار والأجزاء من مئة. في 0,07 الرقم 7 في رتبة **الأجزاء من مئة** (قيمته 7/100)، لا الأعشار.
+- الجزء الصّحيح يعدّ الوحدات الكاملة، والجزء العشريّ يعدّ ما هو أصغر من الوحدة.
+- إذا كان القيس أصغر من الوحدة فجزؤه الصّحيح 0: 62 صم = 0,62 م.
+- حالة حدّية: 300 صم = 3 م بلا فاصلة، لأنّه لا يبقى شيءٌ دون المتر.
 
-## 🔗 العلاقة بين الكسر العشري والعدد ذي الفاصلة
+:::
 
-كلّ **كسرٍ عشري** (مقامه 10 أو 100 أو 1000) يُكتب عددًا ذا فاصلة، والعكس:
+::: verifie
+اكتب بالمتر فقط: 1 م و 1 دسم، ثمّ 6 دسم و 2 صم.
 
-$$3/10 = 0,3$$
+---
 
-$$25/100 = 0,25$$
+1 م و 1 دسم: الرقم 1 في خانة المتر والرقم 1 في خانة الدسيمتر، وهي أوّل خانةٍ على يمين الفاصلة: 1,1 م. و 6 دسم
+و 2 صم = 62 صم لا يبلغ مترًا، فالجزء الصّحيح 0: 0,62 م.
+:::
 
-- المقام 10 ← رقمٌ واحد بعد الفاصلة؛ المقام 100 ← رقمان؛ المقام 1000 ← ثلاثة أرقام.
-- _مثال:_ 7/100 = 0,07 (نُكمل بصفرٍ بعد الفاصلة حتّى يصير عدد الأرقام موافقًا للمقام).
-- _مثال:_ 125/100 = 1,25 (الجزء الصحيح 1، والباقي 25 جزءًا من مئة).
+::: retenir
+الفاصلة تفصل الجزء الصّحيح (الوحدات الكاملة) عن الجزء العشريّ (ما هو أصغر من الوحدة): 1,95 = 1 + 0,95.
+:::
 
-> 🗡️ عدد الأصفار في المقام = عدد الأرقام بعد الفاصلة. هذه قاعدةٌ تَفتح كلّ التمارين.
+## 🔢 منازل الجزء العشريّ — الأعشار والأجزاء المائويّة والأجزاء الألفيّة
 
-## 🛡️ قراءة وكتابة عددٍ عشري
+في 1,95 م يعدّ الرقم 9 الدسيمترات ويعدّ الرقم 5 الصنتيمترات. لكنّ العدد 1,95 قد يقيس كتلةً أو ثمنًا لا طولًا.
+فما اسم كلّ منزلةٍ على يمين الفاصلة، مهما كانت الوحدة؟
 
-لقراءة عددٍ عشري: نقرأ الجزء الصحيح، ثمّ نقول «فاصلة»، ثمّ نقرأ الجزء العشري حسب رتبته.
+::: definition
+على يمين الفاصلة ثلاث منازل: الأولى **الأعشار** (العُشر 0,1)، والثانية **الأجزاء المائويّة** (الجزء المائويّ
+0,01، أي جزءٌ من مائة)، والثالثة **الأجزاء الألفيّة** (الجزء الألفيّ 0,001، أي جزءٌ من ألف).
+:::
 
-- _مثال:_ 4,5 يُقرأ «أربعة فاصلة خمسة» أو «أربعة وخمسة أعشار».
-- _مثال:_ 0,25 يُقرأ «صفر فاصلة خمسة وعشرون» أو «خمسة وعشرون جزءًا من مئة».
+::: figure الوحدة نفسها مقسومة إلى 10 أجزاء (العُشر 0,1) وإلى 100 جزء (الجزء المائويّ 0,01)
+<svg viewBox="0 0 340 190"><rect x="20" y="30" width="12" height="120" fill="#0f6e56" opacity="0.55" stroke="#0f172a" stroke-width="1"/><rect x="32" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="44" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="56" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="68" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="80" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="92" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="104" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="116" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="128" y="30" width="12" height="120" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="200" y="30" width="12" height="12" fill="#0f6e56" opacity="0.55" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="30" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="42" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="42" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="54" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="54" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="66" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="66" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="78" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="78" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="90" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="90" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="102" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="102" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="114" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="114" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="126" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="126" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="200" y="138" width="12" height="12" fill="#0f6e56" opacity="0.15" stroke="#94a3b8" stroke-width="0.6"/><rect x="212" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="224" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="236" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="248" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="260" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="272" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="284" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="296" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="308" y="138" width="12" height="12" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/><rect x="20" y="30" width="120" height="120" fill="none" stroke="#0f172a" stroke-width="2"/><rect x="200" y="30" width="120" height="120" fill="none" stroke="#0f172a" stroke-width="2"/><text x="26" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#0f6e56" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0,1</text><text x="206" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#0f6e56" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0,01</text><text x="80" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text><text x="260" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" direction="ltr" unicode-bidi="isolate" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text></svg>
+:::
 
-> ⚠️ 0,5 و 0,05 ليسا متساويين: الأوّل 5 أعشار، والثاني 5 أجزاءٍ من مئة. موضع الرقم يُغيّر قيمته.
+نقسم الوحدة إلى 10 أجزاءٍ متساوية فيكون كلّ جزءٍ عُشرًا، وإلى 100 جزءٍ فيكون كلّ جزءٍ جزءًا مائويًّا. العمود
+الأوّل من الشبكة 10 أجزاء مائويّة، وهو بحجم العُشر الواحد في الشريط.
 
-> 🏆 لقد عبرت بوّابة الفاصلة! صرت تفهم العدد العشري وتقرؤه وتكتبه وتربطه بالكسر العشري. استعدّ للبوّابة الموالية حيث نتعلّم **مقارنة الأعداد العشرية وترتيبها**.
+| العدد  | الأجزاء الألفيّة | الأجزاء المائويّة | الأعشار | الفاصلة | الآحاد | العشرات |
+| ------ | --------------- | ---------------- | ------- | ------- | ------ | ------- |
+| 25,718 | 8               | 1                | 7       | ,       | 5      | 2       |
+
+::: exemple زيتٌ في خزّان
+في خزّانٍ 25,718 ل من الزيت.
+
+1. الجزء الصّحيح 25: الرقم 2 في منزلة العشرات والرقم 5 في منزلة الآحاد — كما في الأعداد الصّحيحة.
+2. الرقم 7 أوّل رقمٍ على يمين الفاصلة، فهو في منزلة الأعشار: قيمته 0,7 ل، أي 7 دسل.
+3. الرقم 1 ثاني رقمٍ، فهو في منزلة الأجزاء المائويّة: قيمته 0,01 ل، أي 1 صل.
+4. الرقم 8 ثالث رقمٍ، فهو في منزلة الأجزاء الألفيّة: قيمته 0,008 ل، أي 8 مل.
+
+:::
+
+> ⚠️ **الخطأ الشائع — منزلةٌ في غير موضعها**: في 4,07 م يقول بعضهم إنّ 7 في منزلة الأعشار. يغري لأنّه أوّل
+> رقمٍ غير الصفر بعد الفاصلة. لكنّ المنازل تُعدّ من الفاصلة، والصفر يشغل منزلة الأعشار: 7 في منزلة الأجزاء
+> المائويّة، فقيمته 0,07 م أي 7 صم، لا 7 دسم.
+
+::: propriete
+
+- في الوحدة 10 أعشار، وفي العُشر 10 أجزاء مائويّة، وفي الجزء المائويّ 10 أجزاء ألفيّة.
+- في المتر: الدسيمتر عُشر، والصنتيمتر جزءٌ مائويّ، والميليمتر جزءٌ ألفيّ؛ والغرام جزءٌ ألفيّ من الكيلوغرام،
+  والمليم جزءٌ ألفيّ من الدينار.
+- حالة حدّية: في 6,005 كغ منزلتا الأعشار والأجزاء المائويّة صفران، والرقم 5 أجزاءٌ ألفيّة، أي 5 غ.
+
+:::
+
+::: verifie
+في الثمن 9,365 د، ما منزلة الرقم 6؟ وما قيمته بالمليم؟
+
+---
+
+الرقم 6 ثاني رقمٍ على يمين الفاصلة، فهو في منزلة الأجزاء المائويّة وقيمته 0,06 د. والمليم جزءٌ ألفيّ من الدينار،
+فالجزء المائويّ 10 مي، و 0,06 د = 60 مي.
+:::
+
+::: retenir
+على يمين الفاصلة: الأعشار، ثمّ الأجزاء المائويّة، ثمّ الأجزاء الألفيّة؛ وكلّ منزلةٍ عشرة أضعاف التي على يمينها.
+:::
+
+## 📖 قراءة العدد العشريّ وكتابته
+
+أملى المعلّم على ضياء: «أربعة فاصل صفر سبعة»، ثمّ «صفر فاصل ثلاثمائة وعشرون». ضياء يسمع كلماتٍ ولا يرى
+الفاصلة. فكيف يكتب ما سمعه بالأرقام، وكيف يقرأ عددًا مكتوبًا؟
+
+::: exemple إملاء ضياء
+
+1. «أربعة» قيلت قبل «فاصل»، فالجزء الصّحيح 4 — لأنّ ما قبل «فاصل» هو الجزء الصّحيح.
+2. بعد «فاصل» سمع «صفر» ثمّ «سبعة»، فيكتب 0 ثمّ 7: العدد 4,07 — لأنّ كلّ رقمٍ مسموعٍ يأخذ منزلته بالترتيب.
+3. «صفر فاصل ثلاثمائة وعشرون»: الجزء الصّحيح 0، وعلى يمين الفاصلة الأرقام 3 ثمّ 2 ثمّ 0: العدد 0,320.
+4. وبالعكس، نقرأ 58,32 «ثمانية وخمسون فاصل اثنان وثلاثون»: الجزء الصّحيح، ثمّ «فاصل»، ثمّ 32 عددًا واحدًا.
+
+:::
+
+> ⚠️ **الخطأ الشائع — قراءة العدد كأنّه بلا فاصلة**: يقرأ بعضهم 13,6 «مائة وستّة وثلاثون». يغري لأنّ الأرقام
+> 1 و 3 و 6 متجاورة. لكنّ الفاصلة تفصل جزأين: 13,6 «ثلاثة عشر فاصل ستّة»، أي 13 وحدة و 6 أعشار، وهو أصغر
+> بكثير من 136.
+
+::: methode
+
+- **للقراءة**: نقرأ الجزء الصّحيح، ثمّ نقول «فاصل»، ثمّ نقرأ الأرقام التي على يمين الفاصلة عددًا واحدًا، ونقول
+  «صفر» لكلّ صفرٍ يلي الفاصلة مباشرةً.
+- **للكتابة**: نكتب الجزء الصّحيح، ثمّ الفاصلة، ثمّ الأرقام المسموعة بعد «فاصل» بترتيبها، ومعها كلّ «صفر».
+- حالة حدّية: الصفر الذي يلي الفاصلة يُقرأ ولا يُهمل: 10,01 «عشرة فاصل صفر واحد»، أمّا 10,1 «عشرة فاصل واحد»
+  فعددٌ آخر.
+
+:::
+
+::: verifie
+اكتب بالأرقام: «أربعة وعشرون فاصل صفر تسعة»، ثمّ اقرأ العدد 40,79.
+
+---
+
+الجزء الصّحيح 24، وبعد «فاصل» صفرٌ ثمّ تسعة: 24,09. ويُقرأ 40,79 «أربعون فاصل تسعة وسبعون»: نقرأ 40، ثمّ
+«فاصل»، ثمّ الرقمين 79 عددًا واحدًا.
+:::
+
+::: retenir
+نقرأ الجزء الصّحيح ثمّ «فاصل» ثمّ الجزء العشريّ، ولا نُسقط «صفر» يلي الفاصلة: 4,07 «أربعة فاصل صفر سبعة».
+:::
+
+## 🧮 كم عُشرًا في العدد؟ — عدد الأعشار والأجزاء المائويّة والألفيّة
+
+طلبت السيّدة نور من تاجر القماش 2,35 م. الرقم 3 في منزلة الأعشار، لكنّ القطعة أطول بكثير من 3 دسم. فكم
+دسيمترًا كاملًا في القطعة؟ وكم صنتيمترًا يقيس التاجر؟
+
+::: definition
+**رقم الأعشار** هو الرقم الواحد الذي في منزلة الأعشار. أمّا **عدد الأعشار** فهو كلّ الأعشار التي في العدد:
+نقرأ الأرقام من أوّل العدد حتّى منزلة الأعشار. وكذلك **عدد الأجزاء المائويّة** و**عدد الأجزاء الألفيّة**.
+:::
+
+| العدد  | رقم الأعشار | عدد الأعشار | عدد الأجزاء المائويّة | عدد الأجزاء الألفيّة |
+| ------ | ----------- | ----------- | -------------------- | ------------------- |
+| 2,35   | 3           | 23          | 235                  | 2 350               |
+| 27,452 | 4           | 274         | 2 745                | 27 452              |
+| 3,089  | 0           | 30          | 308                  | 3 089               |
+
+عدد الأعشار يقف عند منزلة الأعشار، وعدد الأجزاء المائويّة يقف عند منزلتها: نقرأ الأرقام دون الفاصلة حتّى تلك
+المنزلة، ونكمل بصفرٍ إذا نقصت المنزلة، كما في 2,35 الذي فيه 2 350 جزءًا ألفيًّا.
+
+::: exemple قماش السيّدة نور
+
+1. نقرأ أرقام 2,35 حتّى منزلة الأعشار فنجد 23: في القطعة 23 عُشر المتر، أي 23 دسم كاملًا — لأنّ في كلّ متر
+   10 أعشار، ففي المترين 20 عُشرًا ومعها 3 أعشار.
+2. نقرأ الأرقام حتّى منزلة الأجزاء المائويّة فنجد 235: في القطعة 235 جزءًا مائويًّا من المتر، أي 235 صم.
+3. التاجر يقيس إذن 235 صم، ورقم الأعشار 3 وحده لا يصف القطعة كلّها.
+
+:::
+
+> ⚠️ **الخطأ الشائع — الخلط بين الرقم والعدد**: يجيب بعضهم أنّ في 27,452 «4 أعشار». يغري لأنّ 4 هو الرقم
+> المكتوب في منزلة الأعشار. لكنّ السؤال عن **عدد** الأعشار: في 27 وحدة 270 عُشرًا ومعها 4 أعشار، فالعدد 274.
+
+::: propriete
+
+- عدد الأعشار = الأرقام من أوّل العدد حتّى منزلة الأعشار: في 27,452 هو 274.
+- كلّ منزلةٍ أبعد عن الفاصلة تضيف رقمًا: 274 عُشرًا، ثمّ 2 745 جزءًا مائويًّا، ثمّ 27 452 جزءًا ألفيًّا.
+- حالة حدّية: في 0,08 لا عُشرَ كاملًا (عدد الأعشار 0)، وفيه 8 أجزاء مائويّة.
+
+:::
+
+::: verifie
+في 675,98 كم عدد الأعشار؟ وكم عدد الأجزاء المائويّة؟
+
+---
+
+نقرأ الأرقام حتّى منزلة الأعشار: 6 759 عُشرًا. ونقرؤها حتّى منزلة الأجزاء المائويّة: 67 598 جزءًا مائويًّا. أمّا
+رقم الأعشار فهو 9 فقط.
+:::
+
+::: retenir
+رقم الأعشار رقمٌ واحد، وعدد الأعشار نقرؤه من أوّل العدد حتّى منزلة الأعشار: في 27,452 رقم الأعشار 4 وعدد الأعشار 274.
+:::
+
+## 🧩 تفكيك العدد العشريّ وتركيبه
+
+أنتجت غابة زيتون 7,645 ط من الحبّ: عُصر منها 7 ط، وبيع 6 ق، وأُهدي 40 كغ، ومُلّح 5 كغ. كيف نكتب كلّ جزءٍ
+**بالطّنّ** لنتأكّد أنّ مجموع الأجزاء هو الصابة كلّها؟
+
+::: definition
+**تفكيك** عددٍ عشريّ كتابته مجموعًا: مجموعَ جزئه الصّحيح وجزئه العشريّ (25,718 = 25 + 0,718)، أو مجموعَ قيم
+أرقامه منزلةً منزلة (25,718 = 20 + 5 + 0,7 + 0,01 + 0,008). و**تركيبه** العمل العكسيّ: نجمع الأجزاء لنكوّن العدد.
+:::
+
+::: exemple صابة الزيتون
+
+1. 7 ط هي الجزء الصّحيح — لأنّها أطنانٌ كاملة.
+2. 6 ق = 0,6 ط — لأنّ في الطّنّ 10 قناطير، فالقنطار عُشر الطّنّ.
+3. 40 كغ = 0,04 ط — لأنّ 10 كغ جزءٌ مائويّ من الطّنّ (في الطّنّ 100 مرّة 10 كغ).
+4. 5 كغ = 0,005 ط — لأنّ في الطّنّ 1 000 كغ، فالكيلوغرام جزءٌ ألفيّ من الطّنّ.
+5. نركّب: 7 + 0,6 + 0,04 + 0,005 = 7,645 ط، وهو الصابة كلّها.
+
+:::
+
+> ⚠️ **الخطأ الشائع — تركيبٌ ينسى المنازل الفارغة**: يركّب بعضهم 0,007 ط + 9 ط فيكتب 9,7 ط. يغري لأنّ 7 هو
+> الرقم الوحيد غير الصفر في الجزء العشريّ. لكنّ 0,007 أجزاءٌ ألفيّة، ومنزلتا الأعشار والأجزاء المائويّة فارغتان
+> فنكتب فيهما 0: 0,007 ط + 9 ط = 9,007 ط.
+
+::: methode
+
+- للتفكيك نكتب قيمة كلّ رقمٍ غير صفر في منزلته: 18,317 = 10 + 8 + 0,3 + 0,01 + 0,007.
+- للتركيب نضع كلّ قيمةٍ في منزلتها ونكتب 0 في كلّ منزلةٍ لم تُذكر: 0,009 + 0,1 + 3 = 3,109.
+- حالة حدّية: في التفكيك إلى «أكبر عدد صحيح ممكن» وعددٍ آخر، العدد الصّحيح هو الجزء الصّحيح: 318,1 = 318 + 0,1،
+  و 0,8 = 0 + 0,8.
+
+:::
+
+::: verifie
+فكّك 10,205 ط إلى مجموع قيم أرقامه، ثمّ ركّب: 0,005 كم + 0,08 كم + 7 كم.
+
+---
+
+10,205 = 10 + 0,2 + 0,005: رقم الأعشار 2، ومنزلة الأجزاء المائويّة 0، ورقم الأجزاء الألفيّة 5. وفي التركيب: 7 في
+الآحاد، ولا أعشار فنكتب 0، ثمّ 8 أجزاء مائويّة و 5 أجزاء ألفيّة: 7,085 كم.
+:::
+
+::: retenir
+نفكّك بكتابة قيمة كلّ رقمٍ في منزلته، ونركّب بوضع كلّ قيمةٍ في منزلتها مع 0 في كلّ منزلةٍ فارغة.
+:::
+
+## 🔟 الكسر العشريّ والكتابة بالفاصلة
+
+تعرف من فصل الأعداد الكسريّة أنّ 7 صم = 7/100 م، وعرفت في هذا الفصل أنّ 7 صم = 0,07 م. فالكتابتان لقيسٍ
+واحد. كيف ننتقل من الكسر العشريّ إلى العدد ذي الفاصلة، ومن العدد ذي الفاصلة إلى الكسر العشريّ؟
+
+| الكسر العشريّ | يُقرأ                         | بالفاصلة |
+| ------------- | ----------------------------- | -------- |
+| 3/10          | ثلاثة أعشار                   | 0,3      |
+| 7/100         | سبعة أجزاء مائويّة            | 0,07     |
+| 45/100        | خمسة وأربعون جزءًا مائويًّا   | 0,45     |
+| 1675/1000     | 1 675 جزءًا ألفيًّا           | 1,675    |
+
+المقام يسمّي منزلة آخر رقم: مقام 10 ← آخر رقم في الأعشار، ومقام 100 ← في الأجزاء المائويّة، ومقام 1 000 ← في
+الأجزاء الألفيّة.
+
+::: exemple القلم والميزان
+
+1. 7/100 م: المقام 100، فآخر رقم في منزلة الأجزاء المائويّة — لأنّ «مائة» تسمّي الأجزاء المائويّة.
+2. نكتب 7 في المنزلة الثانية على يمين الفاصلة، و 0 في الأعشار: 7/100 = 0,07 — لأنّ 7 صم لا تبلغ عُشر المتر.
+3. 1675/1000 كغ: 1 675 جزءًا ألفيًّا، وكلّ 1 000 جزء ألفيّ وحدةٌ كاملة، فالجزء الصّحيح 1 ويبقى 675 جزءًا ألفيًّا:
+   1,675 كغ.
+4. وبالعكس: 0,32 فيه رقمان على يمين الفاصلة، فآخر رقم في منزلة الأجزاء المائويّة: 0,32 = 32/100.
+
+:::
+
+> ⚠️ **الخطأ الشائع — مقامٌ لا يوافق المنزلة**: يكتب بعضهم 7/100 = 0,7. يغري لأنّ البسط 7 يُكتب بعد الفاصلة
+> مباشرةً. لكنّ 0,7 سبعة أعشار، أي 7/10 أو 7 دسم، لا 7 صم. المقام 100 يطلب رقمين على يمين الفاصلة: 7/100 = 0,07.
+
+::: propriete
+
+- عدد الأرقام على يمين الفاصلة = عدد أصفار المقام: 10 ← رقمٌ واحد، 100 ← رقمان، 1 000 ← ثلاثة أرقام.
+- من الفاصلة إلى الكسر: البسط هو العدد مكتوبًا دون فاصلة، والمقام حسب عدد الأرقام على يمين الفاصلة: 4,6 = 46/10،
+  و 3,089 = 3089/1000.
+- نفكّك أيضًا بالكسور العشريّة: 9,25 = 9 + 2/10 + 5/100.
+- حالة حدّية: إذا كان البسط قصيرًا نكمل بأصفار على يمين الفاصلة: 9/1000 = 0,009.
+
+:::
+
+::: verifie
+اكتب 58/1000 بالفاصلة، ثمّ اكتب 2,5 كسرًا عشريًّا.
+
+---
+
+المقام 1 000 فثلاثة أرقام على يمين الفاصلة، والبسط 58 رقمان فقط، فنكمل بصفرٍ في منزلة الأعشار: 58/1000 = 0,058.
+و 2,5 فيه رقمٌ واحد على يمين الفاصلة، فالمقام 10 والبسط 25: 2,5 = 25/10.
+:::
+
+::: retenir
+عدد الأرقام على يمين الفاصلة = عدد أصفار مقام الكسر العشريّ: 7/100 = 0,07، و 4,6 = 46/10.
+:::
+
+## 🧹 الأصفار غير المفيدة
+
+على برميلٍ كُتب «9,70 هل»، وفي الفاتورة «9,7 هل». وعلى لافتة طريقٍ «5,010 كم»، وفي الخريطة «5,01 كم». هل
+أخطأ أحدهم، أم هي الكمّيّة نفسها مكتوبةً بطريقتين؟
+
+::: definition
+**الصفر غير المفيد** صفرٌ نحذفه أو نضيفه دون أن تتغيّر قيمة العدد: هو الصفر في **آخر الجزء العشريّ**، على يمين
+آخر رقمٍ غير صفر. فـ 9,70 = 9,7، و 5,010 = 5,01.
+:::
+
+| الكتابة  | ما تعنيه                                  | دون صفر غير مفيد |
+| -------- | ----------------------------------------- | ---------------- |
+| 9,70 هل  | 9 هل و 7 أعشار و 0 جزء مائويّ             | 9,7 هل           |
+| 5,010 كم | 5 كم و 0 عُشر و 1 جزء مائويّ و 0 جزء ألفيّ | 5,01 كم          |
+| 4,07 م   | الصفر يشغل منزلة الأعشار                  | 4,07 م           |
+
+الصفر الأخير في 9,70 لا يضيف شيئًا، أمّا صفر الأعشار في 4,07 فيدفع 7 إلى منزلة الأجزاء المائويّة، فلا يُحذف.
+
+::: exemple البرميل واللافتة
+
+1. 9,70 هل: 9 هل و 7 أعشار الهل و 0 جزء مائويّ — وعُشر الهل دكل، فهي 9 هل و 7 دكل.
+2. 9,7 هل: 9 هل و 7 أعشار، أي 9 هل و 7 دكل أيضًا — لأنّ الأجزاء المائويّة 0 في الكتابتين.
+3. إذن 9,70 هل = 9,7 هل: الصفر الأخير غير مفيد، ولم يخطئ أحد.
+4. 5,010 كم: نحذف الصفر الأخير فنجد 5,01 كم، ونُبقي صفر الأعشار — لأنّه يحفظ منزلة الرقم 1.
+
+:::
+
+> ⚠️ **الخطأ الشائع — حذف صفرٍ مفيد**: يحذف بعضهم كلّ صفرٍ في الجزء العشريّ فيكتب 4,07 = 4,7. يغري لأنّ الصفر
+> «لا قيمة له» وحده. لكنّ الصفر الذي بين الفاصلة ورقمٍ آخر يحفظ المنزلة: 4,07 م = 4 م و 7 صم، أمّا 4,7 م فهي
+> 4 م و 7 دسم.
+
+::: propriete
+
+- نحذف الأصفار في آخر الجزء العشريّ أو نضيفها هناك: 0,320 = 0,32، و 12 = 12,0 = 12,000.
+- لا نحذف صفرًا بين الفاصلة ورقمٍ غير صفر (4,07)، ولا صفرًا في الجزء الصّحيح (10,5).
+- حالة حدّية: الأصفار في آخر العدد الصّحيح مفيدة: 300 ليس 3، فلا نحذف صفرًا أخيرًا إلّا إذا كان على يمين الفاصلة.
+
+:::
+
+::: verifie
+اكتب دون أصفار غير مفيدة: 0,80 كم، و 20,050 كغ، و 100,30 د.
+
+---
+
+نحذف الأصفار في آخر الجزء العشريّ فقط: 0,80 = 0,8؛ و 20,050 = 20,05، ويبقى صفر الأعشار وصفر الجزء الصّحيح؛
+و 100,30 = 100,3، ويبقى صفرا الجزء الصّحيح.
+:::
+
+::: retenir
+صفر آخر الجزء العشريّ غير مفيد (9,70 = 9,7)، أمّا الصفر الذي يحفظ منزلة رقمٍ فمفيد (4,07 ليس 4,7).
+:::
+
+## 🌾 أتصرّف في الأعداد العشريّة — تغيير الوحدة وقراءة المعطيات
+
+يسجّل فلّاحٌ حليب بقراته: يوم الاثنين 75 ل و 8 دسل، ويريد أن يكتب كلّ الكمّيّات **بالدكل فقط**. وفي جدولٍ
+للصادرات قرأ: «التمور: 105,6 مليون دينار». كيف نكتب قيسًا بوحدةٍ أخرى؟ وكم دينارًا في 105,6 مليون دينار؟
+
+| القيس            | صل  | دسل | ل   | دكل | بالدكل فقط |
+| ---------------- | --- | --- | --- | --- | ---------- |
+| 75 ل و 8 دسل     |     | 8   | 5   | 7   | 7,58 دكل   |
+| 75 ل و 9 صل      | 9   | 0   | 5   | 7   | 7,509 دكل  |
+| 74 ل و 95 صل     | 5   | 9   | 4   | 7   | 7,495 دكل  |
+
+نضع كلّ رقمٍ في خانة وحدته، ونكتب 0 في كلّ خانةٍ فارغة بين رقمين، ثمّ نضع الفاصلة على يمين خانة الوحدة
+المطلوبة، الدكل.
+
+::: exemple حليب الفلّاح وصادرات التمور
+
+1. 75 ل: الرقم 5 في خانة ل والرقم 7 في خانة دكل، ثمّ 8 في خانة دسل — لأنّ كلّ رقمٍ يأخذ خانة وحدته.
+2. الوحدة المطلوبة الدكل، فالفاصلة على يمين خانة الدكل: 7,58 دكل — لأنّ ما على يمينها أجزاءٌ من الدكل.
+3. 75 ل و 9 صل: خانة دسل فارغة بين رقمين فنكتب فيها 0: 7,509 دكل.
+4. التمور: 105,6 مليون = 105 مليون و 6 أعشار المليون؛ والمليون 10 أجزاء كلّ منها 100 000، فـ 6 أعشار المليون
+   = 600 000 د.
+5. المجموع: 105 000 000 + 600 000 = 105 600 000 د.
+
+:::
+
+> ⚠️ **الخطأ الشائع — القفز فوق خانة**: يكتب بعضهم 4 كغ و 9 دكغ = 4,9 كغ. يغري لأنّ الدكغ تُذكر بعد الكغ مباشرةً.
+> لكنّ بين كغ و دكغ خانة الهغ: الهكتوغرام عُشر الكيلوغرام، والدكاغرام جزءٌ مائويّ منه، فنكتب 0 في خانة الهغ:
+> 4 كغ و 9 دكغ = 4,09 كغ.
+
+::: methode
+
+- نكتب القيس في جدول الوحدات، رقمًا في كلّ خانة، و 0 في كلّ خانةٍ فارغة.
+- نضع الفاصلة على يمين خانة الوحدة المطلوبة، ونحذف الأصفار غير المفيدة: 5 م و 1 صم = 5,01 م.
+- قيسٌ عشريّ يُكتب كذلك بوحدةٍ أخرى: 3,14 هغ = 31,4 دكغ، لأنّ الفاصلة تنتقل إلى يمين خانة الدكغ.
+- حالة حدّية: في المعطيات الإحصائيّة «ألف» و«مليون» وحدتان: 850,8 ألف هآ = 850 000 + 800 = 850 800 هآ،
+  لأنّ عُشر الألف 100.
+
+:::
+
+::: verifie
+اكتب 250 ط و 14 كغ بالقنطار، ثمّ اكتب 53 صل بالدسل.
+
+---
+
+250 ط = 2 500 ق لأنّ في الطّنّ 10 قناطير، و 14 كغ أقلّ من قنطار، والكيلوغرام جزءٌ مائويّ من القنطار (1 ق = 100 كغ)، فـ 14 كغ = 0,14 ق، والمجموع
+2 500,14 ق. و 53 صل: 5 في خانة دسل و 3 في خانة صل، والفاصلة على يمين الدسل: 5,3 دسل.
+:::
+
+::: retenir
+لتغيير الوحدة نكتب الأرقام في جدول الوحدات، ونضع الفاصلة على يمين خانة الوحدة المطلوبة.
+:::
+
+> 🏆 عبرتَ بوّابة الفاصلة أيّها البطل! صرت تكوّن العدد العشريّ من قيس، وتسمّي منازله، وتقرؤه وتكتبه، وتفكّكه
+> وتركّبه، وتنتقل بينه وبين الكسر العشريّ، وتغيّر وحدته دون أن تخدعك الأصفار. استعدّ للبوّابة الموالية، حيث
+> تتعلّم **مقارنة الأعداد العشريّة وترتيبها**.

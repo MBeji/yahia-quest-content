@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 1 ⭐⭐⭐ : lecture d'un tableau de coût global, taux de possession et formule de Wilson",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Une société fabrique du marbre sur stock ; la valeur de sa production annuelle est de 600 000 D. Un tableau de variation du coût global donne : pour 2 lots, un coût de lancement de 6 000 D ; pour 3 lots, un stock moyen en valeur de 100 000 D et un coût de possession de 9 000 D. Quel est le coût de lancement d'un seul lot, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 000"
+        },
+        {
+          "id": "b",
+          "text": "3 000"
+        },
+        {
+          "id": "c",
+          "text": "2 000"
+        },
+        {
+          "id": "d",
+          "text": "12 000"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le coût de lancement annuel est proportionnel au nombre de lots : CL × N. Pour 2 lots, il vaut 6 000 D, donc le coût de lancement d'un lot est 6 000 ÷ 2 = 3 000 D ✓. Piège courant : prendre le coût annuel de 2 lots pour le coût d'un lot (6 000 D), diviser par 3 (2 000 D) en confondant avec la ligne de 3 lots, ou multiplier par 2 (12 000 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société fabrique du marbre sur stock ; la valeur de sa production annuelle est de 600 000 D. Un tableau de variation du coût global donne : pour 2 lots, un coût de lancement de 6 000 D ; pour 3 lots, un stock moyen en valeur de 100 000 D et un coût de possession de 9 000 D. Quel est le taux du coût de possession du stock moyen ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 %"
+        },
+        {
+          "id": "b",
+          "text": "4,5 %"
+        },
+        {
+          "id": "c",
+          "text": "11,1 %"
+        },
+        {
+          "id": "d",
+          "text": "1,5 %"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coût de possession est un pourcentage de la valeur du stock moyen : taux = coût de possession ÷ stock moyen en valeur = 9 000 ÷ 100 000 = 0,09, soit 9 % ✓. Contrôle : avec 3 lots, le stock moyen est la moitié d'un lot de 200 000 D, soit 100 000 D. Piège courant : rapporter les 9 000 D à la valeur du lot entier (9 000 ÷ 200 000 = 4,5 %), inverser le rapport (100 000 ÷ 9 000 = 11,1 %), ou le rapporter à la production annuelle (9 000 ÷ 600 000 = 1,5 %).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société fabrique du marbre sur stock ; la valeur de sa production annuelle est de 600 000 D. Un tableau de variation du coût global donne : pour 2 lots, un coût de lancement de 6 000 D ; pour 3 lots, un stock moyen en valeur de 100 000 D et un coût de possession de 9 000 D. Quel est le coût global pour 4 lots, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 500"
+        },
+        {
+          "id": "b",
+          "text": "9 750"
+        },
+        {
+          "id": "c",
+          "text": "18 750"
+        },
+        {
+          "id": "d",
+          "text": "39 000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Coût de lancement d'un lot : 6 000 ÷ 2 = 3 000 D ; taux de possession : 9 000 ÷ 100 000 = 9 %. Avec 4 lots : lot = 600 000 ÷ 4 = 150 000 D, stock moyen en valeur = 150 000 ÷ 2 = 75 000 D, coût de possession = 75 000 × 0,09 = 6 750 D ; coût de lancement = 3 000 × 4 = 12 000 D. Coût global = 6 750 + 12 000 = 18 750 D ✓. Piège courant : prendre le lot entier comme stock moyen (13 500 + 12 000 = 25 500 D), ne compter qu'un lancement (6 750 + 3 000 = 9 750 D), ou oublier de diviser la production annuelle par le nombre de lots (27 000 + 12 000 = 39 000 D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société fabrique du marbre sur stock ; la valeur de sa production annuelle est de 600 000 D. Un tableau de variation du coût global donne : pour 2 lots, un coût de lancement de 6 000 D ; pour 3 lots, un stock moyen en valeur de 100 000 D et un coût de possession de 9 000 D. Quel est, selon la formule de Wilson, le nombre optimal de lots à fabriquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "4,2"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "CL = 3 000 D, taux i = 0,09 et valeur annuelle 600 000 D. N* = √(600 000 × 0,09 ÷ (2 × 3 000)) = √(54 000 ÷ 6 000) = √9 = 3 lots ✓. Piège courant : oublier de prendre la racine (9), oublier le facteur 2 du dénominateur (√18 ≈ 4,2), oublier les deux (18).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société fabrique du marbre sur stock ; la valeur de sa production annuelle est de 600 000 D. Un tableau de variation du coût global donne : pour 2 lots, un coût de lancement de 6 000 D ; pour 3 lots, un stock moyen en valeur de 100 000 D et un coût de possession de 9 000 D. Quel est le coût global minimal, en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 000"
+        },
+        {
+          "id": "b",
+          "text": "618 000"
+        },
+        {
+          "id": "c",
+          "text": "18 000"
+        },
+        {
+          "id": "d",
+          "text": "36 000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On cherche d'abord le nombre optimal de lots par la formule de Wilson : N* = √(600 000 × 0,09 ÷ (2 × 3 000)). Pour ce nombre de lots, le coût de possession vaut 9 000 D (stock moyen de 100 000 D à 9 %) et le coût de lancement 9 000 D également : à l'optimum ils sont égaux. Coût global = 9 000 + 9 000 = 18 000 D ✓. Piège courant : ne retenir que l'un des deux coûts (9 000 D), ajouter le coût de production de 600 000 D, qui ne dépend pas du nombre de lots et ne sert pas à choisir (618 000 D), ou doubler le total (36 000 D).",
+      "difficulty": 3
+    }
+  ]
+}

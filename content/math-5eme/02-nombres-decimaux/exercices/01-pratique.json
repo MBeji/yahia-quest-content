@@ -7,75 +7,161 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "في العدد 8,3 ما هو الجزء العشري؟",
+      "prompt": "اكتب بالأرقام: «سبعة فاصل صفر ثلاثة».",
       "options": [
-        { "id": "a", "text": "8" },
-        { "id": "b", "text": "3" },
-        { "id": "c", "text": "83" },
-        { "id": "d", "text": "0" }
+        {
+          "id": "a",
+          "text": "7,3",
+          "misconceptionTag": "math.num.zero-apres-virgule-ignore"
+        },
+        {
+          "id": "b",
+          "text": "7,03"
+        },
+        {
+          "id": "c",
+          "text": "703",
+          "misconceptionTag": "math.num.virgule-ignoree-nombre-lu-entier"
+        },
+        {
+          "id": "d",
+          "text": "7,003"
+        }
       ],
       "correctOption": "b",
-      "explanation": "الجزء العشري هو ما يقع يمين الفاصلة، وهو هنا 3. أمّا 8 فهو الجزء الصحيح.",
+      "explanation": "قبل «فاصل» الجزء الصّحيح 7، وبعده «صفر» ثمّ «ثلاثة»، فنكتب 0 ثمّ 3: العدد 7,03. من كتب 7,3 أسقط الصفر المسموع، و 703 كتابةٌ بلا فاصلة.",
       "difficulty": 1
     },
     {
-      "prompt": "كيف نكتب الكسر العشري 7/10 عددًا ذا فاصلة؟",
+      "prompt": "اكتب العدد 12,48 مجموعَ جزئه الصّحيح وجزئه العشريّ.",
       "options": [
-        { "id": "a", "text": "0,7" },
-        { "id": "b", "text": "7,0" },
-        { "id": "c", "text": "0,07" },
-        { "id": "d", "text": "70" }
-      ],
-      "correctOption": "a",
-      "explanation": "المقام 10 يعني رقمًا واحدًا بعد الفاصلة، فيكون 7/10 = 0,7 (أي 7 أعشار).",
-      "difficulty": 1
-    },
-    {
-      "prompt": "ما هي الكتابة العشرية للعُشر الواحد 1/10؟",
-      "options": [
-        { "id": "a", "text": "1,0" },
-        { "id": "b", "text": "0,01" },
-        { "id": "c", "text": "0,1" },
-        { "id": "d", "text": "10" }
-      ],
-      "correctOption": "c",
-      "explanation": "العُشر هو جزءٌ من عشرة، أي 1/10 = 0,1، وهو أوّل رتبةٍ بعد الفاصلة.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "في العدد 5,6 ما رتبة الرقم 6؟",
-      "options": [
-        { "id": "a", "text": "الآحاد" },
-        { "id": "b", "text": "المئات" },
-        { "id": "c", "text": "الأجزاء من مئة" },
-        { "id": "d", "text": "الأعشار" }
+        {
+          "id": "a",
+          "text": "0,12 + 48",
+          "misconceptionTag": "math.num.partie-entiere-et-decimale-confondues"
+        },
+        {
+          "id": "b",
+          "text": "12 + 4,8",
+          "misconceptionTag": "math.num.virgule-mal-placee"
+        },
+        {
+          "id": "c",
+          "text": "1 + 2,48",
+          "misconceptionTag": "math.num.virgule-mal-placee"
+        },
+        {
+          "id": "d",
+          "text": "12 + 0,48"
+        }
       ],
       "correctOption": "d",
-      "explanation": "الرقم 6 أوّل رقمٍ بعد الفاصلة، والرتبة الأولى بعد الفاصلة هي الأعشار، فقيمته 6/10.",
+      "explanation": "الجزء الصّحيح ما على يسار الفاصلة: 12، والجزء العشريّ ما على يمينها وقيمته أصغر من 1: 0,48. إذن 12,48 = 12 + 0,48. أمّا 4,8 و 2,48 فليسا أصغر من 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "كم مترًا في 1 صم؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,1 م",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "0,01 م"
+        },
+        {
+          "id": "c",
+          "text": "0,001 م",
+          "misconceptionTag": "math.num.puissance-de-dix-rangs-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "100 م",
+          "misconceptionTag": "math.num.puissance-de-dix-sens-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "في المتر 100 صم، فالصنتيمتر جزءٌ مائويّ من المتر: 1 صم = 0,01 م. أمّا 0,1 م فهي الدسيمتر (عُشر المتر)، و 0,001 م هي الميليمتر.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ما قيمة الرقم 7 في الثمن 3,472 د؟",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 د"
+        },
+        {
+          "id": "b",
+          "text": "0,7 د",
+          "misconceptionTag": "math.num.rang-decimal-confondu"
+        },
+        {
+          "id": "c",
+          "text": "0,07 د"
+        },
+        {
+          "id": "d",
+          "text": "0,007 د",
+          "misconceptionTag": "math.num.rang-decimal-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "على يمين الفاصلة: 4 في الأعشار، ثمّ 7 في الأجزاء المائويّة، ثمّ 2 في الأجزاء الألفيّة. فقيمة الرقم 7 هي 0,07 د، أي 70 مي.",
       "difficulty": 2
     },
     {
-      "prompt": "أيّ عددٍ يُكتب بالأرقام «اثنان فاصلة تسعة»؟",
+      "prompt": "أيّ كسرٍ عشريّ يساوي 0,6؟",
       "options": [
-        { "id": "a", "text": "29" },
-        { "id": "b", "text": "9,2" },
-        { "id": "c", "text": "2,9" },
-        { "id": "d", "text": "0,29" }
+        {
+          "id": "a",
+          "text": "6/100",
+          "misconceptionTag": "math.frac.decimale-rang-du-denominateur-errone"
+        },
+        {
+          "id": "b",
+          "text": "1/6"
+        },
+        {
+          "id": "c",
+          "text": "6/1000",
+          "misconceptionTag": "math.frac.decimale-rang-du-denominateur-errone"
+        },
+        {
+          "id": "d",
+          "text": "6/10"
+        }
       ],
-      "correctOption": "c",
-      "explanation": "الجزء الصحيح 2 يسار الفاصلة، والجزء العشري 9 يمينها، فيكون العدد 2,9.",
+      "correctOption": "d",
+      "explanation": "في 0,6 رقمٌ واحد على يمين الفاصلة، فالمقام 10 والبسط 6: 0,6 = 6/10، أي ستّة أعشار. أمّا 6/100 فهي 0,06، و 6/1000 هي 0,006.",
       "difficulty": 2
     },
     {
-      "prompt": "ما هي الكتابة العشرية للكسر 1/100؟",
+      "prompt": "كم عدد الأعشار في العدد 4,26؟",
       "options": [
-        { "id": "a", "text": "0,1" },
-        { "id": "b", "text": "100" },
-        { "id": "c", "text": "1,00" },
-        { "id": "d", "text": "0,01" }
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "426",
+          "misconceptionTag": "math.num.rang-decimal-confondu"
+        },
+        {
+          "id": "d",
+          "text": "4",
+          "misconceptionTag": "math.num.partie-entiere-et-decimale-confondues"
+        }
       ],
-      "correctOption": "d",
-      "explanation": "المقام 100 يعني رقمين بعد الفاصلة، فيكون 1/100 = 0,01 (جزء واحد من مئة).",
+      "correctOption": "b",
+      "explanation": "نقرأ الأرقام من أوّل العدد حتّى منزلة الأعشار: 42 عُشرًا، لأنّ في 4 وحدات 40 عُشرًا ومعها 2 أعشار. أمّا 2 فهو رقم الأعشار وحده، و 426 عدد الأجزاء المائويّة.",
       "difficulty": 2
     }
   ]
