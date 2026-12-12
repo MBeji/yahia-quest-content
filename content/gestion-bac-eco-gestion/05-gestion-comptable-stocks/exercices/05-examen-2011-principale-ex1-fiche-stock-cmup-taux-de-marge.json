@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le 1er mars 2011, la société « Le confort » (vente en gros de matelas) détient 100 matelas orthopédiques « Feyrouz » évalués à 25 000 D. Mouvements de mars : le 05, entrée de 150 matelas à 253 D l'un ; le 07, sortie de 150 ; le 12, entrée de 100 à 263 D l'un ; le 13, sortie de 100 ; le 25, entrée de 200 à 255 D l'un. Les sorties sont valorisées au CMUP de fin de période, soit 255 D. Quelle est la valeur de la sortie du 07 mars ?",
+      "prompt": "Le 1er mars 2011, la société « Le confort » (vente en gros de matelas) détient 100 matelas orthopédiques « Feyrouz » évalués à 25 000 D. Mouvements de mars : le 05, entrée de 150 matelas à 253 D l'un ; le 07, sortie de 150 ; le 12, entrée de 100 à 263 D l'un ; le 13, sortie de 100 ; le 25, entrée de 200 à 255 D l'un. Les sorties sont valorisées au CMUP de fin de période, stock initial compris. Quelle est la valeur de la sortie du 07 mars ?",
       "options": [
         {
           "id": "a",
@@ -52,10 +52,10 @@
       ],
       "correctOption": "d",
       "explanation": "Au CMUP de fin de période, toutes les sorties du mois portent le même coût : 150 × 255 = 38 250 D ✓. Valoriser aux 250 D du stock initial (150 × 250 = 37 500 D) oublie que le coût est celui de toute la période ; la valoriser aux lots les plus anciens, 100 × 250 + 50 × 253 = 37 650 D, est le PEPS ; la valoriser au coût recalculé après l'entrée du 05 (251,8 D), soit 37 770 D, est le CMUP après chaque entrée.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "prompt": "Le 1er mars 2011, la société « Le confort » (vente en gros de matelas) détient 100 matelas orthopédiques « Feyrouz » évalués à 25 000 D. Mouvements de mars : le 05, entrée de 150 matelas à 253 D l'un ; le 07, sortie de 150 ; le 12, entrée de 100 à 263 D l'un ; le 13, sortie de 100 ; le 25, entrée de 200 à 255 D l'un. Le CMUP de fin de période est de 255 D. Quelle est la valeur du stock final au 31 mars ?",
+      "prompt": "Le 1er mars 2011, la société « Le confort » (vente en gros de matelas) détient 100 matelas orthopédiques « Feyrouz » évalués à 25 000 D. Mouvements de mars : le 05, entrée de 150 matelas à 253 D l'un ; le 07, sortie de 150 ; le 12, entrée de 100 à 263 D l'un ; le 13, sortie de 100 ; le 25, entrée de 200 à 255 D l'un. Les existants sont valorisés au CMUP de fin de période, stock initial compris. Quelle est la valeur du stock final au 31 mars ?",
       "options": [
         {
           "id": "a",
@@ -76,10 +76,10 @@
       ],
       "correctOption": "a",
       "explanation": "Quantité finale : 100 + (150 + 100 + 200) − (150 + 100) = 300 matelas. Valeur : 300 × 255 = 76 500 D ✓. Contrôle : 140 250 − 250 × 255 = 140 250 − 63 750 = 76 500 D. Le calcul à 255,8 D (76 740 D) emploie le CMUP après la dernière entrée ; 63 750 D est la valeur des sorties, non du stock ; 51 000 D est la seule dernière entrée.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "prompt": "Le 1er mars 2011, la société « Le confort » (vente en gros de matelas) détient 100 matelas orthopédiques « Feyrouz » évalués à 25 000 D. Mouvements de mars : le 05, entrée de 150 matelas à 253 D l'un ; le 07, sortie de 150 ; le 12, entrée de 100 à 263 D l'un ; le 13, sortie de 100 ; le 25, entrée de 200 à 255 D l'un. Le prix de vente pratiqué est de 300 D hors taxes l'unité. Le taux de marge se calcule ainsi : taux de marge = (prix de vente HT − coût d'achat) ÷ coût d'achat. Avec un coût d'achat de 255 D le matelas, quel est le taux de marge réalisé ?",
+      "prompt": "Le 1er mars 2011, la société « Le confort » (vente en gros de matelas) détient 100 matelas orthopédiques « Feyrouz » évalués à 25 000 D. Mouvements de mars : le 05, entrée de 150 matelas à 253 D l'un ; le 07, sortie de 150 ; le 12, entrée de 100 à 263 D l'un ; le 13, sortie de 100 ; le 25, entrée de 200 à 255 D l'un. Le prix de vente pratiqué est de 300 D hors taxes l'unité. Le taux de marge se calcule ainsi : taux de marge = (prix de vente HT − coût d'achat) ÷ coût d'achat. Avec un coût d'achat égal au CMUP de fin de période (stock initial compris), quel est le taux de marge réalisé ?",
       "options": [
         {
           "id": "a",
@@ -100,7 +100,7 @@
       ],
       "correctOption": "c",
       "explanation": "Marge unitaire : 300 − 255 = 45 D. Taux de marge : 45 ÷ 255 ≈ 17,65 % ✓, inférieur aux 20 % visés : l'objectif n'est pas atteint. Diviser par le prix de vente, 45 ÷ 300 = 15 %, donne le taux de marque et non le taux de marge ; 20 % est le taux qu'on obtient en retenant le seul coût du stock initial, sans tenir compte des entrées ; 18,58 % (47 ÷ 253) prend le prix de la première entrée au lieu du CMUP.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "prompt": "La société « Le confort » vend ses matelas 300 D hors taxes l'unité et vise un taux de marge de 20 %, avec taux de marge = (prix de vente HT − coût d'achat) ÷ coût d'achat. Quel coût d'achat unitaire maximal lui permet d'atteindre cet objectif ?",
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "255 D"
+          "text": "280 D"
         }
       ],
       "correctOption": "b",
-      "explanation": "Il faut 300 = coût × 1,20, donc coût = 300 ÷ 1,2 = 250 D ✓ (marge de 50 D, soit 50 ÷ 250 = 20 %). Calculer 300 × (1 − 0,20) = 240 D revient à lire 20 % comme un taux de marque ; 300 − 0,2 × 255 = 249 D applique le taux au coût obtenu en mars au lieu de le chercher ; 255 D est justement le coût réalisé, qui donne 17,65 % seulement. Comme le CMUP de mars (255 D) dépasse 250 D, la société n'a pas atteint son objectif.",
+      "explanation": "Il faut 300 = coût × 1,20, donc coût = 300 ÷ 1,2 = 250 D ✓ (marge de 50 D, soit 50 ÷ 250 = 20 %). Calculer 300 × (1 − 0,20) = 240 D revient à lire 20 % comme un taux de marque ; 300 − 0,2 × 255 = 249 D applique le taux au coût obtenu en mars au lieu de le chercher ; 280 D s'obtient en retranchant 20 D au prix (300 − 20), ce qui confond un taux et un montant. Comme le CMUP de mars (255 D) dépasse 250 D, la société n'a pas atteint son objectif.",
       "difficulty": 3
     }
   ]
