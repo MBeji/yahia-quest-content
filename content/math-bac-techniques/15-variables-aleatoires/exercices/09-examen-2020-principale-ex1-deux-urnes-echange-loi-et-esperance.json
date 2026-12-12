@@ -1,0 +1,205 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 1 ⭐⭐⭐ : échange de boules entre deux urnes, arbre pondéré, formule de Bayes, loi et espérance",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ».\nQuelle est la probabilité p(B₂/B₁) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/10"
+        },
+        {
+          "id": "b",
+          "text": "1/3"
+        },
+        {
+          "id": "c",
+          "text": "2/5"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sachant B₁, la boule blanche tirée de U₁ a rejoint U₂, qui contient alors 2 boules blanches et 2 boules noires : p(B₂/B₁) = 2/4 = 1/2 ✓. 1/3 oublie le transfert, puisque U₂ ne contenait au départ qu'une blanche sur trois boules ; 3/10 = 3/5 × 1/2 est la probabilité d'une intersection, pas une probabilité sachant B₁ ; et 2/5 compte 2 blanches sur 5 boules, comme si U₂ en contenait cinq.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ». L'arbre pondéré ci-dessous décrit l'épreuve. Quelle probabilité faut-il écrire sur la branche qui va de B̅₁ à B₂ ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré de l'épreuve : B₁ ou B̅₁, puis B₂ ou B̅₂ ; seule la branche de B̅₁ vers B₂ est marquée d'un point d'interrogation</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B₁</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅₁</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B₂</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅₂</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B₂</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅₂</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/3"
+        },
+        {
+          "id": "c",
+          "text": "2/5"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sachant B̅₁, une boule noire a rejoint U₂, qui contient alors 1 boule blanche et 3 boules noires : la branche porte p(B₂/B̅₁) = 1/4 ✓. 1/3 oublie la boule ajoutée dans U₂ ; 3/4 est p(B̅₂/B̅₁), qui va sur l'autre branche issue de B̅₁ ; et 2/5 est p(B̅₁), qui va sur la branche du premier niveau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ».\nQuelle est la probabilité p(B₂) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,3"
+        },
+        {
+          "id": "b",
+          "text": "0,35"
+        },
+        {
+          "id": "c",
+          "text": "0,375",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "d",
+          "text": "0,4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B₁ et B̅₁ forment une partition, avec p(B₁) = 3/5 et p(B̅₁) = 2/5. Après le transfert, p(B₂/B₁) = 2/4 et p(B₂/B̅₁) = 1/4. Donc p(B₂) = 3/5 × 1/2 + 2/5 × 1/4 = 3/10 + 1/10 = 0,4 ✓. La moyenne simple (1/2 + 1/4)/2 = 0,375 oublie que B₁ est plus probable que B̅₁ ; échanger les poids, 2/5 × 1/2 + 3/5 × 1/4 = 0,20 + 0,15, donne 0,35 ; et 0,3 ne garde que le chemin B₁ puis B₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ». Soit E l'événement « la boule tirée de U₁ est blanche et la boule tirée de U₂ est noire ». Quelle est la probabilité de E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,3"
+        },
+        {
+          "id": "b",
+          "text": "0,36"
+        },
+        {
+          "id": "c",
+          "text": "0,4"
+        },
+        {
+          "id": "d",
+          "text": "0,5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E = B₁ ∩ B̅₂. Sachant B₁, l'urne U₂ contient 2 boules blanches et 2 noires, donc p(B̅₂/B₁) = 2/4 et p(E) = p(B₁) × p(B̅₂/B₁) = 3/5 × 1/2 = 0,3 ✓. 0,5 est la seule probabilité conditionnelle, non multipliée par p(B₁) ; 0,4 = 3/5 × 2/3 oublie la boule blanche ajoutée dans U₂ ; et 0,36 = 3/5 × 3/5 traite les deux tirages comme indépendants, en prenant pour p(B̅₂) la valeur 1 − 0,4 = 0,6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ».\nSachant que la boule tirée de l'urne U₂ est blanche, quelle est la probabilité que la boule tirée de U₁ soit blanche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/10"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "3/5"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche p(B₁/B₂) = p(B₁ ∩ B₂)/p(B₂). D'une part p(B₁ ∩ B₂) = 3/5 × 2/4 = 3/10 ; d'autre part p(B₂) = 3/10 + 2/5 × 1/4 = 3/10 + 1/10 = 2/5. Donc p(B₁/B₂) = (3/10)/(2/5) = 3/4 ✓. 3/10 est l'intersection, non divisée par p(B₂) ; 1/2 est p(B₂/B₁), la probabilité conditionnelle dans l'autre sens ; et 3/5 garde p(B₁), comme si l'information sur la boule de U₂ ne changeait rien.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ». Soit F l'événement « à la fin de l'épreuve, la répartition des boules dans les deux urnes reste inchangée ». Quelle est la probabilité de F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/10"
+        },
+        {
+          "id": "b",
+          "text": "2/5"
+        },
+        {
+          "id": "c",
+          "text": "17/30"
+        },
+        {
+          "id": "d",
+          "text": "3/5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La répartition est inchangée lorsque la boule rendue à U₁ a la même couleur que celle qui en est sortie : F = (B₁ ∩ B₂) ∪ (B̅₁ ∩ B̅₂), réunion de deux événements incompatibles. p(B₁ ∩ B₂) = 3/5 × 2/4 = 3/10 et p(B̅₁ ∩ B̅₂) = 2/5 × 3/4 = 3/10, donc p(F) = 3/10 + 3/10 = 3/5 ✓. 3/10 oublie l'un des deux cas ; 17/30 = 3/10 + 2/5 × 2/3 oublie la boule noire ajoutée dans U₂ ; et 2/5 est la probabilité que la répartition change.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ». On note X la variable aléatoire égale au nombre de boules noires restant dans l'urne U₂ à la fin de l'épreuve. Quelle est la loi de probabilité de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(X = 1) = 0,1 ; p(X = 2) = 0,6 ; p(X = 3) = 0,3"
+        },
+        {
+          "id": "b",
+          "text": "p(X = 1) = p(X = 2) = p(X = 3) = 1/3",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "p(X = 1) = 0,3 ; p(X = 2) = 0,6 ; p(X = 3) = 0,1"
+        },
+        {
+          "id": "d",
+          "text": "p(X = 2) = 0,6 ; p(X = 3) = 0,4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au départ, U₂ contient 2 boules noires. Quatre chemins : B₁ puis B₂ (une blanche entre, une blanche sort) laisse 2 noires, avec la probabilité 3/5 × 2/4 = 0,3 ; B₁ puis B̅₂ (une blanche entre, une noire sort) laisse 1 noire, avec 3/5 × 2/4 = 0,3 ; B̅₁ puis B₂ (une noire entre, une blanche sort) laisse 3 noires, avec 2/5 × 1/4 = 0,1 ; B̅₁ puis B̅₂ laisse 2 noires, avec 2/5 × 3/4 = 0,3. D'où la loi : X vaut 1 avec la probabilité 0,3, vaut 2 avec 0,3 + 0,3 = 0,6 et vaut 3 avec 0,1 ✓ ; contrôle : 0,3 + 0,6 + 0,1 = 1. Échanger 0,3 et 0,1 attribue les deux chemins croisés au mauvais nombre de noires ; la loi à deux valeurs 2 et 3 s'arrête après le premier tirage et oublie la boule qui repart de U₂ ; et la loi uniforme suppose sans raison des valeurs équiprobables.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'urne U₁ contient trois boules blanches et deux boules noires ; l'urne U₂ contient une boule blanche et deux boules noires ; toutes les boules sont indiscernables au toucher. Une épreuve consiste à tirer au hasard une boule de U₁ et à la mettre dans U₂, puis à tirer au hasard une boule de U₂ et à la mettre dans U₁. On note B₁ l'événement « la boule tirée de U₁ est blanche » et B₂ l'événement « la boule tirée de U₂ est blanche ». On note X la variable aléatoire égale au nombre de boules noires restant dans l'urne U₂ à la fin de l'épreuve. Quelle est l'espérance mathématique de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "1,8"
+        },
+        {
+          "id": "c",
+          "text": "2",
+          "misconceptionTag": "math.stat.moyenne-sans-ponderation"
+        },
+        {
+          "id": "d",
+          "text": "2,2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La loi de X se lit sur les quatre chemins de l'arbre : X = 1 pour B₁ ∩ B̅₂, de probabilité 3/5 × 2/4 = 0,3 ; X = 3 pour B̅₁ ∩ B₂, de probabilité 2/5 × 1/4 = 0,1 ; X = 2 dans les deux autres cas, de probabilité 1 − 0,3 − 0,1 = 0,6. Donc E(X) = 1 × 0,3 + 2 × 0,6 + 3 × 0,1 = 0,3 + 1,2 + 0,3 = 1,8 ✓. 2 est la moyenne simple des valeurs 1, 2 et 3, sans les pondérer par leurs probabilités ; 1 est la somme des probabilités ; et 2,2 = 1 × 0,1 + 2 × 0,6 + 3 × 0,3 échange les probabilités des valeurs 1 et 3.",
+      "difficulty": 3
+    }
+  ]
+}

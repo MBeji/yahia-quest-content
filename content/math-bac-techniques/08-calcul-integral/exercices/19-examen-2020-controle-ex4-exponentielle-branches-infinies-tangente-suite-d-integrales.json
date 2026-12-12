@@ -1,0 +1,254 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 4 ⭐⭐⭐ : fonction exponentielle, branches infinies, position par rapport à la tangente et suite d'intégrales",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = xeˣ + 1. Quel est l'extremum de g, qui permet de conclure sur son signe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g admet en −1 un minimum égal à 1 − 1/e"
+        },
+        {
+          "id": "b",
+          "text": "g admet en −1 un minimum égal à 1 − e",
+          "misconceptionTag": "math.num.exposant-negatif-donne-nombre-negatif"
+        },
+        {
+          "id": "c",
+          "text": "g admet en 0 un minimum égal à 1"
+        },
+        {
+          "id": "d",
+          "text": "g admet en −1 un minimum égal à 1 + 1/e",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g′(x) = 1 × eˣ + x × eˣ = (x + 1)eˣ, du signe de x + 1 puisque eˣ > 0 : g décroît sur ]−∞ ; −1] et croît sur [−1 ; +∞[. Son minimum est g(−1) = −1 × e^(−1) + 1 = 1 − 1/e ✓, strictement positif car e > 1 : g(x) > 0 pour tout réel x. Le piège courant : lire e^(−1) comme e, en effaçant l'exposant négatif, donne 1 − e ; oublier le signe du facteur −1 dans (−1) × (1/e) donne 1 + 1/e ; et ne dériver que le facteur eˣ (g′(x) = xeˣ) annule g′ en 0 et donne le minimum g(0) = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nQuelle est la limite de f en +∞, et comment s'interprète-t-elle pour (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite vaut 0 : la droite d'équation x = 0 est asymptote à (C)."
+        },
+        {
+          "id": "b",
+          "text": "La limite vaut 0 : la droite d'équation y = 0 est asymptote à (C) en +∞."
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut +∞, car x + 1 tend vers +∞ : (C) a une branche infinie."
+        },
+        {
+          "id": "d",
+          "text": "La limite vaut 2 : la droite d'équation y = 2 est asymptote à (C) en +∞."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = 2xe^(−x) + 2e^(−x) + e^(−2x). En +∞, e^(−x) et e^(−2x) tendent vers 0, et xe^(−x) = x/eˣ tend vers 0 par croissance comparée : la limite vaut 0 et la droite d'équation y = 0, l'axe des abscisses, est asymptote horizontale à (C) en +∞ ✓. Le piège courant : s'arrêter au facteur x + 1, qui tend vers +∞, sans voir que e^(−x) l'emporte ; croire que (x + 1)e^(−x) tend vers 1 ; ou confondre l'asymptote horizontale y = 0 avec la droite verticale x = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nQuelle est la limite de f(x)/x quand x tend vers −∞, et comment s'interprète-t-elle pour (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite vaut −∞ : (C) admet une branche parabolique de direction celle de (Oy)."
+        },
+        {
+          "id": "b",
+          "text": "La limite vaut +∞ : (C) admet une branche parabolique de direction celle de (Oy).",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut −∞ : (C) admet une branche parabolique de direction celle de (Ox)."
+        },
+        {
+          "id": "d",
+          "text": "La limite vaut +∞ : (C) admet une branche parabolique de direction celle de (Ox)."
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On factorise par e^(−2x) : f(x) = e^(−2x)[2(x + 1)eˣ + 1]. En −∞, (x + 1)eˣ = xeˣ + eˣ tend vers 0, donc le crochet tend vers 1. Comme e^(−2x) tend vers +∞ et que x est négatif, e^(−2x)/x tend vers −∞ : f(x)/x tend vers −∞ ✓. Une limite infinie de f(x)/x signale une branche parabolique de direction celle de l'axe des ordonnées (Oy). Le piège courant : oublier que diviser un nombre positif par x < 0 donne un résultat négatif ; ou associer à une limite infinie de f(x)/x la direction de (Ox), qui correspond à une limite nulle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nQuelle est l'expression de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = −2e^(−x) − 2e^(−2x)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −2xe^(−x) + 2e^(−2x)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = −2xe^(−x) − e^(−2x)"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = −2xe^(−x) − 2e^(−2x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivée de (x + 1)e^(−x) est 1 × e^(−x) + (x + 1) × (−e^(−x)) = −xe^(−x), et celle de e^(−2x) est −2e^(−2x). Donc f′(x) = −2xe^(−x) − 2e^(−2x) ✓ = −2e^(−2x)(xeˣ + 1) = −2e^(−2x)g(x). Le piège courant : dériver le produit (x + 1)e^(−x) en multipliant les dérivées des facteurs, ce qui donne −e^(−x) ; oublier le facteur −2 de la dérivée de −2x dans e^(−2x), ou seulement son signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nOn sait que f′(x) = −2e^(−2x)g(x), avec g(x) > 0 pour tout réel x. Quel est le sens de variation de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est décroissante sur ]−∞ ; −1] et croissante sur [−1 ; +∞[."
+        },
+        {
+          "id": "b",
+          "text": "f est strictement croissante sur ℝ, car e^(−2x) > 0 et g(x) > 0.",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        },
+        {
+          "id": "c",
+          "text": "f est strictement décroissante sur ℝ, car f′(x) < 0 pour tout x."
+        },
+        {
+          "id": "d",
+          "text": "f est croissante sur ]−∞ ; −1] et décroissante sur [−1 ; +∞[."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "e^(−2x) > 0 et g(x) > 0, et le facteur −2 est négatif : f′(x) < 0 pour tout réel x. f est donc strictement décroissante sur ℝ ✓. Le piège courant : oublier le facteur −2 dans le signe du produit, ce qui rend f croissante ; recopier les variations de g, qui change de sens en −1, au lieu d'étudier le signe de f′ ; ou attribuer à f les variations de −g, croissante puis décroissante, alors que f′ a seulement le signe de −g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nQuelle est une équation de la tangente (T) à (C) au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 3x − 2"
+        },
+        {
+          "id": "b",
+          "text": "y = −2x + 3"
+        },
+        {
+          "id": "c",
+          "text": "y = −4x + 3"
+        },
+        {
+          "id": "d",
+          "text": "y = −2x + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(0) = 2 × 1 × e⁰ + e⁰ = 2 + 1 = 3 et f′(0) = −2 × 0 × e⁰ − 2e⁰ = −2. La tangente a pour équation y = f′(0)(x − 0) + f(0), soit y = −2x + 3 ✓. Le piège courant : échanger les rôles de f(0) et de f′(0) donne y = 3x − 2 ; dériver le produit (x + 1)e^(−x) en multipliant les dérivées donne f′(0) = −4 ; oublier le terme e^(−2x), qui vaut 1 en 0, donne f(0) = 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nLa tangente (T) en 0 a pour équation y = −2x + 3. On pose h(x) = f(x) + 2x − 3 ; h est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[. Quelle est la position de (C) par rapport à (T) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h(0) = 0 est le minimum de h, donc h(x) ≥ 0 : (C) est au-dessous de (T)."
+        },
+        {
+          "id": "b",
+          "text": "h(0) = 0 est le maximum de h, donc h(x) ≤ 0 : (C) est au-dessous de (T)."
+        },
+        {
+          "id": "c",
+          "text": "h(0) = 0 est le minimum de h, donc h(x) ≥ 0 : (C) est au-dessus de (T)."
+        },
+        {
+          "id": "d",
+          "text": "h(0) = 0 : (C) traverse (T) au point d'abscisse 0 et change de côté."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h(0) = f(0) + 0 − 3 = 3 − 3 = 0. D'après les variations, h(0) est le minimum de h sur ℝ, donc h(x) ≥ 0 pour tout x. Or h(x) = f(x) − (−2x + 3) est l'écart entre la courbe et la tangente : f(x) ≥ −2x + 3, et (C) est au-dessus de (T) ✓, avec un seul point commun. Le piège courant : lire un maximum dans un tableau « décroissante puis croissante » ; mal traduire h(x) ≥ 0, alors que h(x) est l'ordonnée de la courbe moins celle de la tangente ; ou croire qu'une courbe traverse toujours sa tangente au point de contact.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nf est continue et strictement positive sur ℝ. Pour n entier naturel non nul, on pose Uₙ = ∫₀ⁿ f(t) dt. Que représente Uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aire, en unités d'aire, de la partie du plan limitée par (C), l'axe des abscisses et les droites d'équations x = 0 et x = n."
+        },
+        {
+          "id": "b",
+          "text": "L'aire, en unités d'aire, de la partie du plan limitée par (C), la tangente en 0 et les droites d'équations x = 0 et x = n."
+        },
+        {
+          "id": "c",
+          "text": "La valeur moyenne de f sur l'intervalle [0 ; n]."
+        },
+        {
+          "id": "d",
+          "text": "L'aire, en unités d'aire, de la partie du plan limitée par (C), l'axe des ordonnées et les droites d'équations y = 0 et y = n."
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f étant continue et positive sur [0 ; n], l'intégrale ∫₀ⁿ f(t) dt est l'aire, en unités d'aire, du domaine compris entre (C), l'axe des abscisses et les droites verticales d'équations x = 0 et x = n ✓. Le piège courant : prendre l'intégrale pour sa valeur moyenne, qui est Uₙ divisé par n ; remplacer l'axe des abscisses par la tangente ; ou échanger les rôles des axes, alors que les bornes 0 et n sont des abscisses.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nPour tout réel x, f(x) = 2e^(−x) − e^(−2x) − f′(x). On pose Uₙ = ∫₀ⁿ f(t) dt, pour n entier naturel non nul. Quelle est l'expression de Uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uₙ = 3/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)"
+        },
+        {
+          "id": "b",
+          "text": "Uₙ = 3/2 + 2e^(−n) − (1/2)e^(−2n) − f(n)"
+        },
+        {
+          "id": "c",
+          "text": "Uₙ = 9/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)"
+        },
+        {
+          "id": "d",
+          "text": "Uₙ = −9/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de f est F(t) = −2e^(−t) + (1/2)e^(−2t) − f(t). Donc Uₙ = F(n) − F(0). Or F(0) = −2 + 1/2 − f(0) = −2 + 1/2 − 3 = −9/2, d'où Uₙ = −2e^(−n) + (1/2)e^(−2n) − f(n) + 9/2 ✓. Le piège courant : oublier le terme −f(0) dans F(0), qui donne 3/2 ; oublier le signe moins des primitives de e^(−t) et e^(−2t) donne F̃(t) = 2e^(−t) − (1/2)e^(−2t) − f(t), F̃(0) = −3/2, d'où 3/2 + 2e^(−n) − (1/2)e^(−2n) − f(n) ; ou ajouter F(0) au lieu de le retrancher.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 2(x + 1)e^(−x) + e^(−2x). Pour n entier naturel non nul,\nUₙ = 9/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)\nOn admet que si une fonction φ tend vers ℓ quand x tend vers +∞, alors φ(n) tend vers ℓ quand n tend vers +∞.\nQuelle est la limite de Uₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/2"
+        },
+        {
+          "id": "b",
+          "text": "9/2"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand n tend vers +∞, e^(−n) et e^(−2n) tendent vers 0, et f(n) = 2ne^(−n) + 2e^(−n) + e^(−2n) tend vers 0 (croissance comparée). Donc Uₙ tend vers 9/2 ✓ : l'aire sous (C) entre 0 et n reste bornée et se rapproche de 9/2 unités d'aire. Le piège courant : croire qu'une aire sur un intervalle de plus en plus long devient forcément infinie ; 5/2 = 9/2 − 2 remplace e^(−n) par e⁰ = 1 dans le seul terme −2e^(−n), les autres termes tendant bien vers 0 ; ou annuler tous les termes, constante comprise.",
+      "difficulty": 3
+    }
+  ]
+}

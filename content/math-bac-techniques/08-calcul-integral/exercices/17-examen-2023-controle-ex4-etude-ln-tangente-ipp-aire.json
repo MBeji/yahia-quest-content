@@ -1,0 +1,206 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : étude de x ↦ x² + 1 + ln(1 − x), tangente, dérivée de la réciproque, intégration par parties et aire en cm²",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nQuelle est la limite de f(x) quand x tend vers 1 par valeurs inférieures, et quelle est son interprétation graphique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : la droite d'équation x = 1 est asymptote à C_f"
+        },
+        {
+          "id": "b",
+          "text": "+∞ : la droite d'équation x = 1 est asymptote à C_f"
+        },
+        {
+          "id": "c",
+          "text": "−∞ : la droite d'équation y = 1 est asymptote à C_f"
+        },
+        {
+          "id": "d",
+          "text": "+∞ : la droite d'équation y = 1 est asymptote à C_f"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quand x → 1⁻, 1 − x → 0⁺, donc ln(1 − x) → −∞, tandis que x² + 1 → 2 : f(x) → −∞ ✓. La limite est infinie en un réel, 1 : la droite d'équation x = 1 est asymptote verticale à C_f. +∞ se trompe de signe, car ln t tend vers −∞ quand t → 0⁺ ; et une droite d'équation y = 1 serait une asymptote horizontale, qui vient d'une limite finie quand x tend vers l'infini.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nQuelle est la limite de f(x)/x quand x tend vers −∞, et quelle est l'interprétation graphique de cette limite (sachant que f(x) tend vers +∞ en −∞) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : C_f admet une branche parabolique de direction celle de l'axe des ordonnées"
+        },
+        {
+          "id": "b",
+          "text": "−∞ : C_f admet une branche parabolique de direction celle de l'axe des abscisses"
+        },
+        {
+          "id": "c",
+          "text": "0 : C_f admet une branche parabolique de direction celle de l'axe des abscisses"
+        },
+        {
+          "id": "d",
+          "text": "0 : C_f admet une branche parabolique de direction celle de l'axe des ordonnées"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x)/x = x + 1/x + ln(1 − x)/x. En −∞, ln(1 − x)/x = [ln(1 − x)/(1 − x)] × [(1 − x)/x] tend vers 0 × (−1) = 0 par croissance comparée, et x + 1/x → −∞ : f(x)/x → −∞ ✓. Comme f(x) → +∞ et f(x)/x → ±∞, C_f admet en −∞ une branche parabolique de direction celle de l'axe des ordonnées. La direction de l'axe des abscisses correspond à f(x)/x → 0 ; et 0 applique la croissance comparée au terme x², qui domine ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nOn admet que, pour tout x < 1, f′(x) = (−2x² + 2x − 1)/(1 − x). Quel argument prouve que f est strictement décroissante sur ]−∞ ; 1[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le discriminant de −2x² + 2x − 1 est positif, et le trinôme est négatif entre ses deux racines"
+        },
+        {
+          "id": "b",
+          "text": "le discriminant de −2x² + 2x − 1 est négatif, donc le trinôme a le signe de −2, et 1 − x > 0"
+        },
+        {
+          "id": "c",
+          "text": "ln(1 − x) est décroissante, donc la somme x² + 1 + ln(1 − x) l'est aussi"
+        },
+        {
+          "id": "d",
+          "text": "f(0) = 1 et f tend vers −∞ en 1, donc f décroît sur ]−∞ ; 1["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le trinôme −2x² + 2x − 1 a pour discriminant 2² − 4 × (−2) × (−1) = 4 − 8 = −4 < 0 : il ne s'annule pas et garde le signe de son coefficient −2, il est donc strictement négatif. Comme 1 − x > 0 sur ]−∞ ; 1[, f′(x) < 0 et f est strictement décroissante ✓. Avec un discriminant positif, le trinôme serait positif hors de ses racines ; x² n'est pas décroissante sur ]−∞ ; 1[, donc la somme n'hérite pas du sens de ln(1 − x) ; et deux valeurs ne donnent pas le sens de variation sur tout l'intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nQuelle est une équation de la tangente T à C_f au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −x − 1",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "y = −x + 1"
+        },
+        {
+          "id": "c",
+          "text": "y = −x + 2"
+        },
+        {
+          "id": "d",
+          "text": "y = −x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(0) = 0 + 1 + ln 1 = 1 et f′(x) = 2x − 1/(1 − x), car la dérivée de ln(1 − x) est −1/(1 − x). D'où f′(0) = 0 − 1 = −1 et T : y = f′(0)(x − 0) + f(0) = −x + 1 ✓. y = −x + 2 prend ln 1 pour 1 dans f(0) ; y = −x oublie le terme f(0), comme si T passait par l'origine ; et y = −x − 1 fait passer f(0) de l'autre côté de l'égalité y − f(0) = f′(0)x sans changer son signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nOn admet que f réalise une bijection de ]−∞ ; 1[ sur ℝ, de réciproque f⁻¹. Que vaut le nombre dérivé (f⁻¹)′(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(f⁻¹)′(1) = −f′(0) = 1",
+          "misconceptionTag": "math.num.oppose-inverse-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(f⁻¹)′(1) = f⁻¹(1) = 0"
+        },
+        {
+          "id": "c",
+          "text": "(f⁻¹)′(1) = 1/f′(0) = −1"
+        },
+        {
+          "id": "d",
+          "text": "(f⁻¹)′(1) = 1/f′(1), qui n'existe pas : f⁻¹ n'est pas dérivable en 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0) = 0 + 1 + ln 1 = 1, donc f⁻¹(1) = 0. f est dérivable en 0 avec f′(0) = 0 − 1/(1 − 0) = −1 ≠ 0, donc f⁻¹ est dérivable en 1 et (f⁻¹)′(1) = 1/f′(f⁻¹(1)) = 1/f′(0) = 1/(−1) = −1 ✓. −f′(0) = 1 prend l'opposé au lieu de l'inverse 1/f′(0) ; 0 est f⁻¹(1), l'antécédent de 1, et non le nombre dérivé ; et 1/f′(1) évalue f′ en 1 au lieu de l'évaluer en f⁻¹(1) = 0 — f n'a pas à être définie en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nSoit g la fonction définie sur ]−∞ ; 1[ par g(x) = f(x) + x − 1, dont la dérivée est g′(x) = −x(2x − 1)/(1 − x). Que peut-on dire de g en 1/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g admet un maximum local en 1/2, égal à 3/4 − ln 2"
+        },
+        {
+          "id": "b",
+          "text": "g admet un minimum local en 1/2, égal à 3/4 − ln 2"
+        },
+        {
+          "id": "c",
+          "text": "g admet un maximum local en 1/2, égal à 3/4 + ln 2"
+        },
+        {
+          "id": "d",
+          "text": "g admet un minimum local en 1/2, égal à 3/4 + ln 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur ]0 ; 1/2[, −x < 0 et 2x − 1 < 0, donc −x(2x − 1) > 0 et g′(x) > 0 ; sur ]1/2 ; 1[, −x < 0 et 2x − 1 > 0, donc g′(x) < 0. g croît puis décroît : elle admet un maximum local en 1/2. g(1/2) = 1/4 + 1 + ln(1/2) + 1/2 − 1 = 3/4 + ln(1/2) = 3/4 − ln 2 ✓ (≈ 0,06 > 0). Le piège courant est ln(1/2) = + ln 2 : en fait ln(1/2) = −ln 2 ; et un minimum lit le signe de g′ à l'envers.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nSoit α un réel de ]0 ; 1[. On calcule ∫ de 0 à α de ln(1 − x) dx par parties, en posant u(x) = ln(1 − x) et v′(x) = 1, avec v(x) = x. Quelle égalité obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "∫ de 0 à α de ln(1 − x) dx = α ln(1 − α) − ∫ de 0 à α de x/(1 − x) dx"
+        },
+        {
+          "id": "b",
+          "text": "∫ de 0 à α de ln(1 − x) dx = α ln(1 − α) + ∫ de 0 à α de x/(1 − x) dx"
+        },
+        {
+          "id": "c",
+          "text": "∫ de 0 à α de ln(1 − x) dx = α ln(1 − α) + ∫ de 0 à α de 1/(1 − x) dx"
+        },
+        {
+          "id": "d",
+          "text": "∫ de 0 à α de ln(1 − x) dx = α ln(1 − α) − ∫ de 0 à α de 1/(1 − x) dx"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u′(x) = −1/(1 − x) (la dérivée de 1 − x est −1). La formule ∫ u v′ = [u v] − ∫ u′ v donne [x ln(1 − x)] de 0 à α = α ln(1 − α), puis − ∫ (−1/(1 − x)) × x dx = + ∫ x/(1 − x) dx ✓. Le piège courant est d'oublier le − de u′ : on garde alors le − de la formule. Et 1/(1 − x) oublie de multiplier u′ par v = x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nL'unité graphique est 3 cm. Soit T la tangente à C_f au point d'abscisse 0, et α le réel non nul de ]0,6 ; 0,7[ où C_f recoupe T. On admet que C_f est au-dessus de T sur [0 ; α] et que ∫ de 0 à α de ln(1 − x) dx = −α³. Quelle est l'aire 𝒜, en cm², de la partie colorée, limitée par C_f, T et les droites d'équations x = 0 et x = α ?\n<svg viewBox=\"0 0 300 300\"><title>Courbe C_f et tangente T au point d'abscisse 0 ; la partie colorée est limitée par C_f, T et les droites x = 0 et x = α</title><polygon points=\"70,40 70.68,40.68 71.37,41.36 72.05,42.03 72.74,42.7 73.42,43.37 74.1,44.03 74.79,44.69 75.47,45.35 76.15,46 76.84,46.65 77.52,47.3 78.21,47.94 78.89,48.58 79.57,49.21 80.26,49.85 80.94,50.47 81.62,51.1 82.31,51.72 82.99,52.34 83.68,52.96 84.36,53.58 85.04,54.19 85.73,54.8 86.41,55.4 87.1,56.01 87.78,56.61 88.46,57.21 89.15,57.8 89.83,58.4 90.51,58.99 91.2,59.58 91.88,60.17 92.57,60.75 93.25,61.34 93.93,61.92 94.62,62.5 95.3,63.08 95.98,63.66 96.67,64.23 97.35,64.81 98.04,65.38 98.72,65.95 99.4,66.52 100.09,67.09 100.77,67.66 101.45,68.23 102.14,68.8 102.82,69.37 103.51,69.93 104.19,70.5 104.87,71.07 105.56,71.63 106.24,72.2 106.93,72.77 107.61,73.34 108.29,73.9 108.98,74.47 109.66,75.04 110.34,75.61 111.03,76.18 111.71,76.75 112.4,77.33 113.08,77.9 113.76,78.48 114.45,79.06 115.13,79.64 115.81,80.22 116.5,80.8 117.18,81.39 117.87,81.98 118.55,82.58 119.23,83.17 119.92,83.77 120.6,84.38 121.29,84.99 121.97,85.6 122.65,86.21 123.34,86.83 124.02,87.46 124.7,88.09 125.39,88.73 126.07,89.37 126.76,90.01 127.44,90.67 128.12,91.33 128.81,92 129.49,92.67 130.17,93.35 130.86,94.04 131.54,94.74 132.23,95.45 132.91,96.16 133.59,96.89 134.28,97.62 134.96,98.37 135.65,99.12 136.33,99.89 137.01,100.67 137.7,101.46 138.38,102.27 139.06,103.08 139.75,103.91 140.43,104.76 141.12,105.62 141.8,106.49 142.48,107.39 143.17,108.3 143.85,109.22 144.53,110.17 145.22,111.13 145.9,112.12 146.59,113.13 147.27,114.15 147.95,115.21 148.64,116.28 149.32,117.38 150,118.51 150.69,119.66 151.37,120.84 152.06,122.06 152.06,122.06 151.37,121.37 150.69,120.69 150,120 149.32,119.32 148.64,118.64 147.95,117.95 147.27,117.27 146.59,116.59 145.9,115.9 145.22,115.22 144.53,114.53 143.85,113.85 143.17,113.17 142.48,112.48 141.8,111.8 141.12,111.12 140.43,110.43 139.75,109.75 139.06,109.06 138.38,108.38 137.7,107.7 137.01,107.01 136.33,106.33 135.65,105.65 134.96,104.96 134.28,104.28 133.59,103.59 132.91,102.91 132.23,102.23 131.54,101.54 130.86,100.86 130.17,100.17 129.49,99.49 128.81,98.81 128.12,98.12 127.44,97.44 126.76,96.76 126.07,96.07 125.39,95.39 124.7,94.7 124.02,94.02 123.34,93.34 122.65,92.65 121.97,91.97 121.29,91.29 120.6,90.6 119.92,89.92 119.23,89.23 118.55,88.55 117.87,87.87 117.18,87.18 116.5,86.5 115.81,85.81 115.13,85.13 114.45,84.45 113.76,83.76 113.08,83.08 112.4,82.4 111.71,81.71 111.03,81.03 110.34,80.34 109.66,79.66 108.98,78.98 108.29,78.29 107.61,77.61 106.93,76.93 106.24,76.24 105.56,75.56 104.87,74.87 104.19,74.19 103.51,73.51 102.82,72.82 102.14,72.14 101.45,71.45 100.77,70.77 100.09,70.09 99.4,69.4 98.72,68.72 98.04,68.04 97.35,67.35 96.67,66.67 95.98,65.98 95.3,65.3 94.62,64.62 93.93,63.93 93.25,63.25 92.57,62.57 91.88,61.88 91.2,61.2 90.51,60.51 89.83,59.83 89.15,59.15 88.46,58.46 87.78,57.78 87.1,57.1 86.41,56.41 85.73,55.73 85.04,55.04 84.36,54.36 83.68,53.68 82.99,52.99 82.31,52.31 81.62,51.62 80.94,50.94 80.26,50.26 79.57,49.57 78.89,48.89 78.21,48.21 77.52,47.52 76.84,46.84 76.15,46.15 75.47,45.47 74.79,44.79 74.1,44.1 73.42,43.42 72.74,42.74 72.05,42.05 71.37,41.37 70.68,40.68 70,40\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"none\"/><line x1=\"16\" y1=\"160\" x2=\"294\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"296\" x2=\"70\" y2=\"6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"294,160 286,156 286,164\" fill=\"#0f172a\"/><polygon points=\"70,6 66,14 74,14\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"157\" x2=\"130\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"152.06\" y1=\"157\" x2=\"152.06\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"190\" y1=\"157\" x2=\"190\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"67\" y1=\"280\" x2=\"73\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"67\" y1=\"40\" x2=\"73\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"190\" y1=\"290\" x2=\"190\" y2=\"14\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"38\" y1=\"8\" x2=\"294\" y2=\"264\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><line x1=\"152.06\" y1=\"160\" x2=\"152.06\" y2=\"122.06\" stroke=\"#0f172a\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><polyline points=\"41.77,8 42.12,8.46 42.48,8.91 42.83,9.36 43.19,9.81 43.55,10.26 43.9,10.71 44.26,11.16 44.62,11.6 44.97,12.05 45.33,12.49 45.68,12.93 46.04,13.37 46.4,13.81 46.75,14.25 47.11,14.68 47.47,15.12 47.82,15.55 48.18,15.98 48.53,16.41 48.89,16.84 49.25,17.27 49.6,17.69 49.96,18.12 50.31,18.54 50.67,18.97 51.03,19.39 51.38,19.81 51.74,20.22 52.1,20.64 52.45,21.06 52.81,21.47 53.16,21.88 53.52,22.3 53.88,22.71 54.23,23.12 54.59,23.52 54.95,23.93 55.3,24.33 55.66,24.74 56.01,25.14 56.37,25.54 56.73,25.94 57.08,26.34 57.44,26.74 57.8,27.14 58.15,27.53 58.51,27.93 58.86,28.32 59.22,28.71 59.58,29.1 59.93,29.49 60.29,29.88 60.65,30.26 61,30.65 61.36,31.03 61.71,31.42 62.07,31.8 62.43,32.18 62.78,32.56 63.14,32.94 63.5,33.31 63.85,33.69 64.21,34.06 64.56,34.44 64.92,34.81 65.28,35.18 65.63,35.55 65.99,35.92 66.35,36.29 66.7,36.66 67.06,37.02 67.41,37.39 67.77,37.75 68.13,38.11 68.48,38.47 68.84,38.83 69.2,39.19 69.55,39.55 69.91,39.91 70.26,40.26 70.62,40.62 70.98,40.97 71.33,41.33 71.69,41.68 72.05,42.03 72.4,42.38 72.76,42.73 73.11,43.07 73.47,43.42 73.83,43.77 74.18,44.11 74.54,44.46 74.9,44.8 75.25,45.14 75.61,45.48 75.96,45.82 76.32,46.16 76.68,46.5 77.03,46.83 77.39,47.17 77.75,47.51 78.1,47.84 78.46,48.17 78.81,48.51 79.17,48.84 79.53,49.17 79.88,49.5 80.24,49.83 80.59,50.16 80.95,50.48 81.31,50.81 81.66,51.14 82.02,51.46 82.38,51.79 82.73,52.11 83.09,52.43 83.44,52.75 83.8,53.07 84.16,53.39 84.51,53.71 84.87,54.03 85.23,54.35 85.58,54.67 85.94,54.98 86.29,55.3 86.65,55.62 87.01,55.93 87.36,56.24 87.72,56.56 88.08,56.87 88.43,57.18 88.79,57.49 89.14,57.8 89.5,58.11 89.86,58.42 90.21,58.73 90.57,59.04 90.93,59.35 91.28,59.65 91.64,59.96 91.99,60.26 92.35,60.57 92.71,60.87 93.06,61.18 93.42,61.48 93.78,61.79 94.13,62.09 94.49,62.39 94.84,62.69 95.2,63 95.56,63.3 95.91,63.6 96.27,63.9 96.63,64.2 96.98,64.5 97.34,64.8 97.69,65.09 98.05,65.39 98.41,65.69 98.76,65.99 99.12,66.29 99.48,66.58 99.83,66.88 100.19,67.18 100.54,67.48 100.9,67.77 101.26,68.07 101.61,68.36 101.97,68.66 102.33,68.96 102.68,69.25 103.04,69.55 103.39,69.84 103.75,70.14 104.11,70.43 104.46,70.73 104.82,71.02 105.18,71.32 105.53,71.61 105.89,71.91 106.24,72.2 106.6,72.5 106.96,72.79 107.31,73.09 107.67,73.38 108.03,73.68 108.38,73.98 108.74,74.27 109.09,74.57 109.45,74.86 109.81,75.16 110.16,75.46 110.52,75.76 110.87,76.05 111.23,76.35 111.59,76.65 111.94,76.95 112.3,77.25 112.66,77.54 113.01,77.84 113.37,78.14 113.72,78.45 114.08,78.75 114.44,79.05 114.79,79.35 115.15,79.65 115.51,79.96 115.86,80.26 116.22,80.56 116.57,80.87 116.93,81.18 117.29,81.48 117.64,81.79 118,82.1 118.36,82.41 118.71,82.72 119.07,83.03 119.42,83.34 119.78,83.65 120.14,83.97 120.49,84.28 120.85,84.6 121.21,84.91 121.56,85.23 121.92,85.55 122.27,85.87 122.63,86.19 122.99,86.52 123.34,86.84 123.7,87.16 124.06,87.49 124.41,87.82 124.77,88.15 125.12,88.48 125.48,88.81 125.84,89.15 126.19,89.48 126.55,89.82 126.91,90.16 127.26,90.5 127.62,90.84 127.97,91.18 128.33,91.53 128.69,91.88 129.04,92.23 129.4,92.58 129.76,92.93 130.11,93.29 130.47,93.65 130.82,94.01 131.18,94.37 131.54,94.73 131.89,95.1 132.25,95.47 132.61,95.84 132.96,96.22 133.32,96.59 133.67,96.97 134.03,97.36 134.39,97.74 134.74,98.13 135.1,98.52 135.46,98.91 135.81,99.31 136.17,99.71 136.52,100.11 136.88,100.52 137.24,100.93 137.59,101.34 137.95,101.76 138.31,102.18 138.66,102.6 139.02,103.03 139.37,103.46 139.73,103.89 140.09,104.33 140.44,104.77 140.8,105.22 141.15,105.67 141.51,106.12 141.87,106.58 142.22,107.05 142.58,107.51 142.94,107.99 143.29,108.47 143.65,108.95 144,109.44 144.36,109.93 144.72,110.43 145.07,110.93 145.43,111.44 145.79,111.95 146.14,112.47 146.5,113 146.85,113.53 147.21,114.07 147.57,114.61 147.92,115.16 148.28,115.72 148.64,116.28 148.99,116.85 149.35,117.43 149.7,118.01 150.06,118.6 150.42,119.2 150.77,119.81 151.13,120.42 151.49,121.04 151.84,121.67 152.2,122.31 152.55,122.96 152.91,123.61 153.27,124.28 153.62,124.95 153.98,125.64 154.34,126.33 154.69,127.03 155.05,127.75 155.4,128.47 155.76,129.2 156.12,129.95 156.47,130.7 156.83,131.47 157.19,132.25 157.54,133.04 157.9,133.85 158.25,134.66 158.61,135.49 158.97,136.33 159.32,137.19 159.68,138.06 160.04,138.94 160.39,139.84 160.75,140.76 161.1,141.69 161.46,142.64 161.82,143.6 162.17,144.58 162.53,145.58 162.89,146.59 163.24,147.63 163.6,148.68 163.95,149.75 164.31,150.85 164.67,151.96 165.02,153.1 165.38,154.26 165.74,155.44 166.09,156.64 166.45,157.87 166.8,159.13 167.16,160.41 167.52,161.72 167.87,163.06 168.23,164.42 168.59,165.82 168.94,167.24 169.3,168.7 169.65,170.19 170.01,171.72 170.37,173.28 170.72,174.88 171.08,176.52 171.44,178.2 171.79,179.93 172.15,181.69 172.5,183.5 172.86,185.36 173.22,187.27 173.57,189.23 173.93,191.24 174.28,193.32 174.64,195.45 175,197.64 175.35,199.9 175.71,202.23 176.07,204.63 176.42,207.11 176.78,209.66 177.13,212.31 177.49,215.04 177.85,217.87 178.2,220.8 178.56,223.83 178.92,226.98 179.27,230.26 179.63,233.66 179.98,237.2 180.34,240.89 180.7,244.75 181.05,248.77 181.41,252.99 181.77,257.41 182.12,262.05 182.48,266.94 182.83,272.09 183.19,277.54 183.55,283.31 183.9,289.45 184.26,296\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"124\" y=\"174\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">0,5</text><text x=\"157.06\" y=\"174\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">α</text><text x=\"196\" y=\"174\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">1</text><text x=\"64\" y=\"284\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−1</text><text x=\"64\" y=\"44\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">1</text><text x=\"64\" y=\"174\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">O</text><text x=\"292\" y=\"153\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">x</text><text x=\"77\" y=\"15\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y</text><text x=\"171.6\" y=\"259.32\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"12\">C_f</text><text x=\"248\" y=\"206\" text-anchor=\"start\" fill=\"#0f6e56\" font-size=\"12\">T</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜 = (1/6)α²(3 − 4α) cm²",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "𝒜 = (3/2)α²(3 + 8α) cm²"
+        },
+        {
+          "id": "c",
+          "text": "𝒜 = (1/2)α²(3 − 4α) cm²",
+          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "𝒜 = (3/2)α²(3 − 4α) cm²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T : y = −x + 1 (f(0) = 1, f′(0) = −1), donc f(x) − (−x + 1) = x² + x + ln(1 − x). En unités d'aire : ∫ de 0 à α de (x² + x + ln(1 − x)) dx = α³/3 + α²/2 − α³ = α²/2 − 2α³/3 = (1/6)α²(3 − 4α). Une unité d'aire vaut 3 cm × 3 cm = 9 cm², d'où 𝒜 = 9 × (1/6)α²(3 − 4α) = (3/2)α²(3 − 4α) cm² ✓. (1/6)α²(3 − 4α) oublie la conversion en cm² ; (1/2)α²(3 − 4α) multiplie par 3 au lieu de 3² = 9 ; et (3/2)α²(3 + 8α) prend +α³ pour l'intégrale de ln(1 − x), qui est négative.",
+      "difficulty": 3
+    }
+  ]
+}

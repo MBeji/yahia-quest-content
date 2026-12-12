@@ -1,0 +1,187 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice 4 ⭐⭐⭐ : plan, vecteur normal, milieu, centre de gravité, droite et parallélogramme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Pourquoi les points A, B et C déterminent-ils un plan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗(1 ; 0 ; −2) et AC⃗(1 ; 1 ; 0) ne sont pas colinéaires"
+        },
+        {
+          "id": "b",
+          "text": "AB⃗(1 ; 0 ; −2) et AC⃗(1 ; 1 ; 0) ont un produit scalaire non nul"
+        },
+        {
+          "id": "c",
+          "text": "les longueurs AB = √5 et AC = √2 sont différentes"
+        },
+        {
+          "id": "d",
+          "text": "aucun des points A, B et C n'est l'origine du repère"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Trois points déterminent un plan quand ils ne sont pas alignés, c'est-à-dire quand AB⃗ et AC⃗ ne sont pas colinéaires. Ici AB⃗ ∧ AC⃗ = (0 × 0 − (−2) × 1 ; (−2) × 1 − 1 × 0 ; 1 × 1 − 0 × 1) = (2 ; −2 ; 1) ≠ 0⃗ : AB⃗ et AC⃗ ne sont pas colinéaires ✓. Le piège courant est de s'appuyer sur un produit scalaire non nul ou sur des longueurs différentes : trois points alignés peuvent avoir l'un et l'autre. Ne pas être l'origine ne dit rien de l'alignement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Les points A, B, C déterminent un plan P. Le vecteur n⃗(a ; b ; c) est normal à P si et seulement si :",
+      "options": [
+        {
+          "id": "a",
+          "text": "a − 2c = 0 et a + b = 0"
+        },
+        {
+          "id": "b",
+          "text": "a − 2c = 0",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "c",
+          "text": "n⃗ ∧ AB⃗ = 0⃗ et n⃗ ∧ AC⃗ = 0⃗"
+        },
+        {
+          "id": "d",
+          "text": "a − 2c = 0 et −a + 2c = 0",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n⃗ est normal à P si et seulement s'il est orthogonal à deux vecteurs non colinéaires du plan, AB⃗(1 ; 0 ; −2) et AC⃗(1 ; 1 ; 0) : n⃗ . AB⃗ = a − 2c = 0 et n⃗ . AC⃗ = a + b = 0 ✓, soit a = 2c et b = −2c. Le piège courant est de n'utiliser qu'une direction du plan : a − 2c = 0 seul exprime l'orthogonalité à AB⃗ ; écrire en plus n⃗ . BA⃗ = 0, c'est −a + 2c = 0, la même condition. Les produits vectoriels nuls traduisent la colinéarité avec AB⃗ et AC⃗, impossible à la fois puisque ces vecteurs ne sont pas colinéaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Quelle est une équation cartésienne du plan P passant par A, B et C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x − 2y + z − 1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x − 2y + z + 1 = 0"
+        },
+        {
+          "id": "c",
+          "text": "2x + 2y + z − 1 = 0"
+        },
+        {
+          "id": "d",
+          "text": "x − 2z + 2 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le vecteur (2 ; −2 ; 1) est normal à P ; l'équation est 2x − 2y + z + d = 0 et A donne 1 + d = 0, soit d = −1 : 2x − 2y + z − 1 = 0 ✓. Contrôle : B donne 2 − 1 − 1 = 0 et C donne 2 − 2 + 1 − 1 = 0. Le piège courant est d'oublier le signe de la deuxième composante : 2x + 2y + z − 1 = 0 passe par A et B, mais C donne 4. La constante +1 ne convient pour aucun des trois points ; x − 2z + 2 = 0, qui prend AB⃗ pour vecteur normal, passe par A seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Soient I le milieu du segment [OB] et G le centre de gravité du triangle OAC. Quelles sont les coordonnées de I et de G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(1/2 ; 0 ; −1/2) et G(1/3 ; 1/3 ; 2/3)"
+        },
+        {
+          "id": "b",
+          "text": "I(1/2 ; 0 ; −1/2) et G(1/4 ; 1/4 ; 1/2)",
+          "misconceptionTag": "math.geo.centre-gravite-milieu-mediane"
+        },
+        {
+          "id": "c",
+          "text": "I(1 ; 0 ; −1) et G(1/3 ; 1/3 ; 2/3)",
+          "misconceptionTag": "math.vec.milieu-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "I(1 ; 0 ; −1) et G(1/4 ; 1/4 ; 1/2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le milieu de [OB] a pour coordonnées la demi-somme de celles de O et B : I(1/2 ; 0 ; −1/2). Le centre de gravité de OAC a pour coordonnées la moyenne des trois sommets : G((0 + 0 + 1)/3 ; (0 + 0 + 1)/3 ; (0 + 1 + 1)/3) = (1/3 ; 1/3 ; 2/3) ✓. Le piège courant est d'oublier la moitié pour I, ce qui donne (1 ; 0 ; −1), ou de placer G au milieu de la médiane issue de O, ce qui donne (1/4 ; 1/4 ; 1/2) : G est aux deux tiers de cette médiane à partir de O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Soient I le milieu du segment [OB] et G le centre de gravité du triangle OAC. Quel vecteur dirige la droite (IG) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1 ; 2 ; 7)"
+        },
+        {
+          "id": "b",
+          "text": "(−2 ; 1 ; 5)",
+          "misconceptionTag": "math.vec.milieu-sans-moitie"
+        },
+        {
+          "id": "c",
+          "text": "(−1 ; 1 ; 4)",
+          "misconceptionTag": "math.geo.centre-gravite-milieu-mediane"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; −2 ; 7)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec I(1/2 ; 0 ; −1/2) et G(1/3 ; 1/3 ; 2/3), on obtient IG⃗ = (−1/6 ; 1/3 ; 7/6) = (1/6)(−1 ; 2 ; 7) : (−1 ; 2 ; 7) dirige (IG) ✓. Le piège courant est de prendre I(1 ; 0 ; −1) sans la moitié, d'où (−2/3 ; 1/3 ; 5/3), colinéaire à (−2 ; 1 ; 5). Placer G au milieu de la médiane donne (−1/4 ; 1/4 ; 1), colinéaire à (−1 ; 1 ; 4). Le vecteur (1 ; −2 ; 7) a deux signes inversés : il n'est pas colinéaire à IG⃗.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x − 2y + z − 1 = 0 et la droite de représentation paramétrique x = 1/2 − α ; y = 2α ; z = −1/2 + 7α (α réel). En quel point cette droite coupe-t-elle P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; 1 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; −1 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "(1/4 ; 1/2 ; 5/4)"
+        },
+        {
+          "id": "d",
+          "text": "(1/3 ; 1/3 ; 2/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On remplace dans l'équation de P : 2(1/2 − α) − 2 × 2α + (−1/2 + 7α) − 1 = 1 − 2α − 4α − 1/2 + 7α − 1 = α − 1/2 = 0, donc α = 1/2 et le point est (1/2 − 1/2 ; 1 ; −1/2 + 7/2) = (0 ; 1 ; 3) ✓. Contrôle : 0 − 2 + 3 − 1 = 0. Le piège courant est une faute de signe qui donne α = −1/2, soit (1 ; −1 ; −4). Le point (1/4 ; 1/2 ; 5/4) correspond à α = 1/4 et (1/3 ; 1/3 ; 2/3) à α = 1/6 : ils sont sur la droite mais pas dans P.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Soient I le milieu du segment [OB] et G le centre de gravité du triangle OAC. La droite (IG) coupe le plan (ABC) en un point D. Quelle égalité prouve que ABCD est un parallélogramme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗ = DC⃗"
+        },
+        {
+          "id": "b",
+          "text": "AB⃗ = CD⃗",
+          "misconceptionTag": "math.vec.parallelogramme-sommets-mal-ordonnes"
+        },
+        {
+          "id": "c",
+          "text": "AD⃗ = CB⃗",
+          "misconceptionTag": "math.vec.parallelogramme-sommets-mal-ordonnes"
+        },
+        {
+          "id": "d",
+          "text": "AB = DC et AD = BC",
+          "misconceptionTag": "math.esp.quadrilatere-gauche-pris-pour-parallelogramme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On trouve D(0 ; 1 ; 3) en résolvant α − 1/2 = 0 dans x = 1/2 − α ; y = 2α ; z = −1/2 + 7α. Alors AB⃗ = (1 ; 0 ; −2) et DC⃗ = (1 − 0 ; 1 − 1 ; 1 − 3) = (1 ; 0 ; −2) : AB⃗ = DC⃗ ✓, donc ABCD est un parallélogramme. Le piège courant est de mal ordonner les sommets : pour ABCD on lit AB⃗ = DC⃗ ou AD⃗ = BC⃗, en tournant dans le même sens ; AB⃗ = CD⃗ et AD⃗ = CB⃗ sont fausses ici. Des côtés opposés de même longueur ne suffisent pas dans l'espace : un quadrilatère non plan peut les avoir.",
+      "difficulty": 3
+    }
+  ]
+}

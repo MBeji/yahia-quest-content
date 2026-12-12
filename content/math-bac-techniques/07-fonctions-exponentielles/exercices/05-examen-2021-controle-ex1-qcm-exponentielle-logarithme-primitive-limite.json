@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice 1 ⭐⭐ : dérivée et primitive, calcul avec exp et ln, limite en 0",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "La fonction f définie sur ℝ par f(x) = e + 1/3 est la dérivée de la fonction :",
+      "options": [
+        {
+          "id": "a",
+          "text": "F : x ↦ eˣ + (1/3)x"
+        },
+        {
+          "id": "b",
+          "text": "F : x ↦ eˣ + ln 3"
+        },
+        {
+          "id": "c",
+          "text": "F : x ↦ (e + 1/3)x"
+        },
+        {
+          "id": "d",
+          "text": "F : x ↦ ex + 1/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f est constante, égale au réel e + 1/3 ≈ 3,05 ; la dérivée de x ↦ kx est k, donc F(x) = (e + 1/3)x convient ✓. eˣ + (1/3)x a pour dérivée eˣ + 1/3, qui n'est pas constante : le piège est de lire e comme eˣ. eˣ + ln 3 a pour dérivée eˣ ; et ex + 1/3 a pour dérivée e seulement, car la constante 1/3 se dérive en 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout réel x strictement positif, le réel e^(ln(x²)) + e^(−ln x) est égal à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x + 1/x",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        },
+        {
+          "id": "c",
+          "text": "x² − x"
+        },
+        {
+          "id": "d",
+          "text": "x² + 1/x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour tout réel y > 0, e^(ln y) = y. Donc e^(ln(x²)) = x² et e^(−ln x) = e^(ln(1/x)) = 1/x, d'où x² + 1/x ✓. x vient de eᵃ + eᵇ remplacé par e^(a + b) = e^(2 ln x − ln x) = x, alors que la règle est eᵃ × eᵇ = e^(a + b) ; x² − x prend e^(−ln x) pour −x au lieu de 1/x ; et 2x + 1/x prend x² pour 2x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une primitive F sur ]1 ; +∞[ de la fonction f définie par f(x) = 1/(x ln x) est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "F : x ↦ 1/(ln x)"
+        },
+        {
+          "id": "b",
+          "text": "F : x ↦ ln x"
+        },
+        {
+          "id": "c",
+          "text": "F : x ↦ ln(ln x)"
+        },
+        {
+          "id": "d",
+          "text": "F : x ↦ (ln x)²/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) = (1/x)/ln x est de la forme u′/u avec u(x) = ln x, strictement positif sur ]1 ; +∞[ : une primitive est ln(u(x)) = ln(ln x) ✓ (sa dérivée est (1/x) × 1/ln x). ln x a pour dérivée 1/x seulement ; 1/(ln x) a pour dérivée −1/(x (ln x)²) ; et (ln x)²/2 est une primitive de u′u = (ln x)/x, non de u′/u.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La limite de ln(1 − x²)/x quand x tend vers 0 est égale à :",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≠ 0 voisin de 0, ln(1 − x²)/x = [ln(1 − x²)/(−x²)] × (−x). Quand x → 0, −x² → 0, donc ln(1 − x²)/(−x²) → 1 (limite de ln(1 + h)/h en 0), et −x → 0 : le produit tend vers 1 × 0 = 0 ✓. −1 applique la limite usuelle comme si le dénominateur était x² au lieu de x ; 1 applique ln(1 + h)/h → 1 en lisant ln(1 − x²)/x comme ln(1 + x)/x, sans le signe moins ni le carré ; et −∞ traite le quotient comme celui d'un nombre fixe non nul par x, alors que le numérateur tend lui aussi vers 0 (et un tel quotient n'aurait d'ailleurs pas la même limite à gauche et à droite de 0).",
+      "difficulty": 2
+    }
+  ]
+}

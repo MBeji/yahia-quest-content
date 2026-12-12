@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 4 ⭐⭐⭐ : x ↦ x + (x − 1)e^(2x), asymptote oblique, point d'inflexion et aire entre (C) et y = x",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x + (x − 1)e^(2x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x.\nQue peut-on dire de Δ par rapport à (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ est asymptote à (C) en −∞ ; (C) est au-dessus de Δ sur ]−∞ ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Δ est asymptote à (C) en +∞ ; (C) est au-dessous de Δ sur ]−∞ ; 1[ et au-dessus sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Δ est asymptote à (C) en −∞ ; (C) est au-dessous de Δ sur ]−∞ ; 1[ et au-dessus sur ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Δ est asymptote à (C) en +∞ ; (C) est au-dessus de Δ sur ]−∞ ; 1[ et au-dessous sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − x = (x − 1)e^(2x) = x e^(2x) − e^(2x). En −∞, x e^(2x) → 0 et e^(2x) → 0 : f(x) − x → 0, donc Δ est asymptote à (C) en −∞ ; en +∞, l'écart tend vers +∞. Comme e^(2x) > 0, l'écart a le signe de x − 1 : (C) est au-dessous de Δ sur ]−∞ ; 1[ et au-dessus sur ]1 ; +∞[ ✓. Le piège courant est de chercher l'asymptote en +∞, là où l'exponentielle grandit, au lieu de −∞, là où elle s'efface.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x + (x − 1)e^(2x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x.\nQuelles sont les limites de f(x) et de f(x)/x quand x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim f(x) = +∞ et lim f(x)/x = 1"
+        },
+        {
+          "id": "b",
+          "text": "lim f(x) = +∞ et lim f(x)/x = +∞"
+        },
+        {
+          "id": "c",
+          "text": "lim f(x) = −∞ et lim f(x)/x = 1"
+        },
+        {
+          "id": "d",
+          "text": "lim f(x) = −∞ et lim f(x)/x = +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En +∞, x → +∞ et (x − 1)e^(2x) → +∞, donc f(x) → +∞. Pour x ≠ 0, f(x)/x = 1 + (1 − 1/x)e^(2x), et e^(2x) → +∞ : f(x)/x → +∞ ✓, d'où une branche parabolique de direction l'axe des ordonnées. La limite 1 ne vaut que si le terme exponentiel s'efface, ce qui arrive en −∞, pas en +∞ ; la limite −∞ pour f(x) oublie que x et (x − 1)e^(2x) tendent tous deux vers +∞. Le piège courant est de croire que le terme x impose la limite de f(x)/x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x + (x − 1)e^(2x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x. On admet que f″ est négative sur ]−∞ ; 0[, nulle en 0 et positive sur ]0 ; +∞[, et que f′ décroît de 1 (limite en −∞) jusqu'à f′(0) = 0, puis croît vers +∞.\nQuelles sont les coordonnées du point d'inflexion I de (C), et quelle est une équation de la tangente T en I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(0 ; −1) et T : y = x − 1"
+        },
+        {
+          "id": "b",
+          "text": "I(0 ; 0) et T : y = 0"
+        },
+        {
+          "id": "c",
+          "text": "I(0 ; 0) et T : y = x"
+        },
+        {
+          "id": "d",
+          "text": "I(0 ; −1) et T : y = −1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f″ s'annule en 0 en changeant de signe, donc (C) admet un point d'inflexion d'abscisse 0 ; son ordonnée est f(0) = 0 + (0 − 1)e⁰ = −1, d'où I(0 ; −1). La pente de T est f′(0) = 0 : T : y = 0·(x − 0) − 1, soit y = −1 ✓. La pente 1 est la limite de f′ en −∞, pas sa valeur en 0. Le piège courant est d'oublier le terme (x − 1)e^(2x) en 0, qui vaut −1 : l'abscisse 0 ne donne pas l'ordonnée 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x + (x − 1)e^(2x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x. On admet que f″ est négative sur ]−∞ ; 0[, nulle en 0 et positive sur ]0 ; +∞[, et que f′ décroît de 1 (limite en −∞) jusqu'à f′(0) = 0, puis croît vers +∞.\nQue peut-on en déduire pour f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′ s'annule en 0, donc f admet un extremum en 0"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) > 0 pour tout x ≠ 0, donc f est strictement croissante sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "f″ est négative puis positive, donc f admet un minimum en 0"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) ≥ 1 pour tout réel x, donc f est strictement croissante sur ℝ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D'après le tableau, le minimum de f′ est f′(0) = 0 : f′(x) > 0 pour x ≠ 0 et f′ ne s'annule qu'en 0, sans changer de signe. Donc f est strictement croissante sur ℝ ✓, et (C) a en I une tangente horizontale sans extremum. Le signe de f″ renseigne sur f′, pas sur f ; et 1 est la limite de f′ en −∞, pas un minorant. Le piège courant est de conclure à un extremum dès que f′ s'annule : il faut un changement de signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x + (x − 1)e^(2x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x.\nL'équation f(x) = 0 admet une unique solution α. On donne e^(1,6) ≈ 4,953 et e^(1,8) ≈ 6,050. Quelles valeurs approchées de f(0,8) et f(0,9) permettent de situer α dans ]0,8 ; 0,9[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0,8) ≈ 1,79 et f(0,9) ≈ 1,51"
+        },
+        {
+          "id": "b",
+          "text": "f(0,8) ≈ −0,41 et f(0,9) ≈ 0,40"
+        },
+        {
+          "id": "c",
+          "text": "f(0,8) ≈ −0,19 et f(0,9) ≈ 0,30"
+        },
+        {
+          "id": "d",
+          "text": "f(0,8) ≈ 0,19 et f(0,9) ≈ −0,30"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0,8) = 0,8 + (0,8 − 1)e^(1,6) ≈ 0,8 − 0,2 × 4,953 ≈ −0,19 et f(0,9) = 0,9 − 0,1 × e^(1,8) ≈ 0,9 − 0,605 ≈ 0,30 ✓. Les signes sont contraires et f est continue et strictement croissante, donc α ∈ ]0,8 ; 0,9[. Les valeurs −0,41 et 0,40 échangent e^(1,6) et e^(1,8), alors que 2 × 0,8 = 1,6 ; 1,79 et 1,51 lisent x − 1 comme 1 − x. Le piège courant est l'exposant 2x : pour x = 0,8, c'est e^(1,6).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x + (x − 1)e^(2x), de courbe (C) dans un repère orthonormé (O, i, j), et Δ la droite d'équation y = x.\nCombien vaut, en unités d'aire, l'aire 𝒜 du domaine compris entre (C) et Δ pour 0 ≤ x ≤ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(e² − 3)/2"
+        },
+        {
+          "id": "b",
+          "text": "(e² − 1)/4"
+        },
+        {
+          "id": "c",
+          "text": "(e² + 1)/4"
+        },
+        {
+          "id": "d",
+          "text": "(e² − 3)/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; 1], x − f(x) = (1 − x)e^(2x) ≥ 0, donc l'aire vaut ∫ de 0 à 1 de (1 − x)e^(2x) dx. Par parties, avec u = 1 − x et v′ = e^(2x), v = e^(2x)/2 : [(1 − x)e^(2x)/2] de 0 à 1 + ∫ de 0 à 1 de e^(2x)/2 dx = −1/2 + (e² − 1)/4 = (e² − 3)/4 ✓. (e² − 3)/2 prend v = e^(2x) sans le facteur 1/2 ; (e² − 1)/4 oublie le crochet ; (e² + 1)/4 l'ajoute avec le mauvais signe. Le piège courant est la primitive de e^(2x), qui est e^(2x)/2.",
+      "difficulty": 3
+    }
+  ]
+}

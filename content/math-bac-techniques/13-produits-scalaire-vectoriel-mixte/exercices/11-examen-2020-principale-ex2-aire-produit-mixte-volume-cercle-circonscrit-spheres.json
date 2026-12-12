@@ -1,0 +1,206 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 2 ⭐⭐⭐ : aire, produit mixte, volume, cercle circonscrit, sphère et section plane",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 2), B(2 ; 1 ; 1) et C(1 ; 2 ; 1). Quelle est l'aire du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3/4"
+        },
+        {
+          "id": "b",
+          "text": "√3/2"
+        },
+        {
+          "id": "c",
+          "text": "√3",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "3/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a AB⃗(0 ; 1 ; −1) et AC⃗(−1 ; 2 ; −1), d'où AB⃗ ∧ AC⃗ = (1 × (−1) − (−1) × 2 ; (−1) × (−1) − 0 × (−1) ; 0 × 2 − 1 × (−1)) = (1 ; 1 ; 1). L'aire du triangle vaut la moitié de la norme : √3/2 ✓. Le piège courant est d'oublier la moitié et de répondre √3, qui est l'aire du parallélogramme construit sur AB⃗ et AC⃗. La réponse 3/2 vient de la norme au carré divisée par 2 ; √3/4 divise deux fois par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 2), B(2 ; 1 ; 1), C(1 ; 2 ; 1) et E(−1 ; −1 ; 0). Que vaut le produit mixte (AB⃗ ∧ AC⃗) . AE⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6"
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗ ∧ AC⃗ = (1 ; 1 ; 1) et AE⃗ = (−1 − 2 ; −1 − 0 ; 0 − 2) = (−3 ; −1 ; −2). Le produit mixte vaut −3 − 1 − 2 = −6 ✓ ; il n'est pas nul, donc A, B, C et E ne sont pas coplanaires. Le piège courant est de prendre EA⃗ au lieu de AE⃗, ce qui change le signe et donne 6. Prendre les coordonnées de E au lieu de celles de AE⃗ donne −2 ; la valeur 1 est le volume du tétraèdre, pas le produit mixte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² + 2x + 2y − 12 = 0. Quelle est la nature de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la sphère de centre (−1 ; −1 ; 0) et de rayon √14"
+        },
+        {
+          "id": "b",
+          "text": "la sphère de centre (−1 ; −1 ; 0) et de rayon √10"
+        },
+        {
+          "id": "c",
+          "text": "la sphère de centre (1 ; 1 ; 0) et de rayon √14"
+        },
+        {
+          "id": "d",
+          "text": "la sphère de centre (1 ; 1 ; 0) et de rayon √10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : x² + 2x = (x + 1)² − 1 et y² + 2y = (y + 1)² − 1. L'équation devient (x + 1)² + (y + 1)² + z² = 12 + 1 + 1 = 14 : c'est la sphère de centre (−1 ; −1 ; 0) et de rayon √14 ✓. Le piège courant est de lire le centre avec les signes des coefficients, (1 ; 1 ; 0), ou de soustraire les constantes au lieu de les ajouter, ce qui donne un rayon √10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points I(1 ; 1 ; 2) et E(−1 ; −1 ; 0). Soit F le point défini par IF⃗ = (1/2) EF⃗. Quelles sont les coordonnées de F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 3 ; 4)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 0 ; 1)",
+          "misconceptionTag": "math.vec.symetrique-confondu-avec-milieu"
+        },
+        {
+          "id": "c",
+          "text": "(−3 ; −3 ; −2)"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 2 ; 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "IF⃗ = (1/2) EF⃗ s'écrit 2(F − I) = F − E, soit F = 2I − E = (2 + 1 ; 2 + 1 ; 4 − 0) = (3 ; 3 ; 4) ✓. Autrement dit, I est le milieu de [EF] et F est le symétrique de E par rapport à I. Le piège courant est de calculer le milieu de [EI], (0 ; 0 ; 1), au lieu du symétrique. Le point (−3 ; −3 ; −2) est le symétrique de I par rapport à E ; (2 ; 2 ; 3) vient de IF⃗ = (1/2) EI⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 2), B(2 ; 1 ; 1), C(1 ; 2 ; 1) et E(−1 ; −1 ; 0) ; la distance de E au plan (ABC) vaut 2√3. Quel est le volume du tétraèdre EABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a AB⃗(0 ; 1 ; −1) et AC⃗(−1 ; 2 ; −1), d'où AB⃗ ∧ AC⃗ = (1 ; 1 ; 1) : l'aire de la base ABC vaut ‖AB⃗ ∧ AC⃗‖/2 = √3/2. Le volume d'un tétraèdre vaut un tiers de l'aire de la base multipliée par la hauteur : V = (1/3) × (√3/2) × 2√3 = (1/3) × 3 = 1 ✓. Le piège courant est d'oublier le tiers, ce qui donne 3. La valeur 6 est la valeur absolue du produit mixte (AB⃗ ∧ AC⃗) . AE⃗, sans la division par 6 ; 1/2 vient d'une division par 6 appliquée au produit aire × hauteur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 2), B(2 ; 1 ; 1), C(1 ; 2 ; 1) et E(−1 ; −1 ; 0). Quel point est le centre du cercle circonscrit au triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; 1 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "E(−1 ; −1 ; 0)"
+        },
+        {
+          "id": "c",
+          "text": "(5/3 ; 1 ; 4/3)"
+        },
+        {
+          "id": "d",
+          "text": "(3/2 ; 3/2 ; 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le centre cherché est dans le plan (ABC), d'équation x + y + z − 4 = 0, et à égale distance de A, B et C. Pour (1 ; 1 ; 2) : 1 + 1 + 2 − 4 = 0, et les carrés des distances à A, B, C valent 1 + 1 + 0 = 2, 1 + 0 + 1 = 2 et 0 + 1 + 1 = 2 ✓. Le piège courant est de prendre E : EA² = EB² = EC² = 14, mais E n'est pas dans le plan (ABC) ; il est seulement sur l'axe du cercle. Le point (5/3 ; 1 ; 4/3) est le centre de gravité, et (3/2 ; 3/2 ; 1) est le milieu de [BC] : le triangle n'est pas rectangle en A, ce milieu n'est donc pas équidistant des trois sommets.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² + 2x + 2y − 12 = 0 ; le plan (ABC) a pour équation x + y + z − 4 = 0. Quelle est l'intersection de S et du plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle centré au projeté du centre de S sur (ABC), de rayon √2"
+        },
+        {
+          "id": "b",
+          "text": "le cercle centré au projeté du centre de S sur (ABC), de rayon 2√3"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de même centre que S, de rayon √2"
+        },
+        {
+          "id": "d",
+          "text": "le cercle de même centre que S, de rayon 2√3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : (x + 1)² + (y + 1)² + z² = 14, donc S a pour centre E(−1 ; −1 ; 0) et pour rayon R = √14. La distance de E au plan vaut d = |−1 − 1 + 0 − 4|/√3 = 6/√3 = 2√3, inférieure à √14 : la section est un cercle. Son centre est le projeté orthogonal de E sur le plan, et son rayon vaut √(R² − d²) = √(14 − 12) = √2 ✓. Le piège courant est de prendre pour rayon la distance d = 2√3 du centre au plan. Le centre de S n'est pas dans le plan (−1 − 1 + 0 − 4 ≠ 0), il ne peut pas être le centre du cercle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). Le plan (ABC) a pour équation x + y + z − 4 = 0. Soient E(−1 ; −1 ; 0), I(1 ; 1 ; 2) et S la sphère d'équation x² + y² + z² + 2x + 2y − 12 = 0, qui coupe (ABC) suivant un cercle Γ. Soit F le point tel que IF⃗ = (1/2) EF⃗ et S′ la sphère de centre F et de même rayon que S. Quel argument suffit à établir que S′ coupe aussi le plan (ABC) suivant Γ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F est le symétrique de E par rapport au plan (ABC)"
+        },
+        {
+          "id": "b",
+          "text": "la distance de F au plan (ABC) est inférieure au rayon de S′"
+        },
+        {
+          "id": "c",
+          "text": "F appartient à la droite perpendiculaire au plan (ABC) passant par E"
+        },
+        {
+          "id": "d",
+          "text": "le point I est à égale distance de E et de F"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "E est le centre de S (complétion des carrés : (x + 1)² + (y + 1)² + z² = 14). La relation IF⃗ = (1/2) EF⃗ fait de I le milieu de [EF], donc F(3 ; 3 ; 4). Ce milieu est dans le plan (1 + 1 + 2 − 4 = 0) et EF⃗(4 ; 4 ; 4) est normal au plan : F est le symétrique de E par rapport au plan (ABC) ✓. La symétrie conserve le plan et les distances : elle envoie S sur S′, de même rayon, donc la section S ∩ (ABC) sur S′ ∩ (ABC), et chaque point de Γ, qui est dans le plan, est fixe. Le piège courant est de s'arrêter à d(F, (ABC)) = 2√3, inférieure au rayon √14 : cela prouve que la section est un cercle, pas que c'est Γ. Être sur la droite perpendiculaire au plan passant par E place le centre du cercle au bon endroit, mais le rayon dépend de la distance au plan. Enfin IE = IF ne suffit pas : il faut aussi que I soit dans le plan et que (EF) lui soit perpendiculaire.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 2 ⭐⭐⭐ : produit vectoriel, plans sécants, droite d'intersection, sphère et distances à deux plans",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; −1 ; 0), B(1 ; 1 ; 0) et C(0 ; 0 ; 1). Le produit vectoriel AB⃗ ∧ AC⃗ s'écrit a i⃗ + b j⃗ + c k⃗. Que valent a, b et c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = 2, b = −1, c = 1"
+        },
+        {
+          "id": "b",
+          "text": "a = −2, b = 1, c = −1"
+        },
+        {
+          "id": "c",
+          "text": "a = 2, b = 1, c = 1"
+        },
+        {
+          "id": "d",
+          "text": "a = 0, b = 2, c = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(1 ; 2 ; 0) et AC⃗(0 ; 1 ; 1). Les composantes de AB⃗ ∧ AC⃗ sont 2 × 1 − 0 × 1 = 2, puis 0 × 0 − 1 × 1 = −1, puis 1 × 1 − 2 × 0 = 1 : a = 2, b = −1, c = 1 ✓. Contrôle : (2 ; −1 ; 1) . AB⃗ = 2 − 2 + 0 = 0 et (2 ; −1 ; 1) . AC⃗ = 0 − 1 + 1 = 0. Le piège courant porte sur la deuxième composante, zx′ − xz′ : l'écrire xz′ − zx′ donne b = 1. Calculer AC⃗ ∧ AB⃗ change tous les signes ; multiplier terme à terme donne (0 ; 2 ; 0), qui n'est pas un produit vectoriel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les plans P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0. Pourquoi les plans P et Q sont-ils sécants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "leurs vecteurs normaux ne sont pas colinéaires"
+        },
+        {
+          "id": "b",
+          "text": "le produit scalaire de leurs vecteurs normaux est non nul"
+        },
+        {
+          "id": "c",
+          "text": "le point C(0 ; 0 ; 1) est dans P mais pas dans Q"
+        },
+        {
+          "id": "d",
+          "text": "leurs vecteurs normaux ont la même norme √6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux plans sont parallèles si et seulement si leurs vecteurs normaux sont colinéaires. Ici N⃗(2 ; −1 ; 1) et N′⃗(1 ; 1 ; −2) ne le sont pas, car 2/1 ≠ (−1)/1 : P et Q sont sécants ✓. Le piège courant est de s'appuyer sur N⃗ . N′⃗ = 2 − 1 − 2 = −1 ≠ 0 : cela dit seulement que les plans ne sont pas perpendiculaires, et deux plans parallèles ont aussi un produit scalaire de normales non nul. Un point de P absent de Q n'exclut pas deux plans strictement parallèles ; l'égalité des normes ne dit rien des directions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Quelle représentation paramétrique décrit la droite d'intersection des plans P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = α ; y = 5α − 1 ; z = 3α (α réel)"
+        },
+        {
+          "id": "b",
+          "text": "x = α ; y = −5α − 1 ; z = 3α (α réel)"
+        },
+        {
+          "id": "c",
+          "text": "x = 2α ; y = −α − 1 ; z = α (α réel)"
+        },
+        {
+          "id": "d",
+          "text": "x = α ; y = 5α + 1 ; z = 3α (α réel)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La droite est orthogonale aux deux vecteurs normaux N⃗(2 ; −1 ; 1) et N′⃗(1 ; 1 ; −2), donc dirigée par N⃗ ∧ N′⃗ = ((−1) × (−2) − 1 × 1 ; 1 × 1 − 2 × (−2) ; 2 × 1 − (−1) × 1) = (1 ; 5 ; 3). Le point (0 ; −1 ; 0) est commun aux deux plans : 1 − 1 = 0 dans P et −1 + 1 = 0 dans Q. D'où x = α ; y = 5α − 1 ; z = 3α ✓ ; contrôle pour α = 1 : (1 ; 4 ; 3) donne 2 − 4 + 3 − 1 = 0 et 1 + 4 − 6 + 1 = 0. Le piège courant est le signe de la deuxième composante du produit vectoriel, qui donne la direction (1 ; −5 ; 3). Prendre la normale (2 ; −1 ; 1) de P pour direction fait sortir la droite de P ; le point (0 ; 1 ; 0) n'est dans aucun des deux plans.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que :\nx² + y² + z² + 2x − 2z + 4/3 = 0\nS est une sphère de centre I(−1 ; 0 ; 1). Quel est son rayon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2"
+        },
+        {
+          "id": "b",
+          "text": "2/3"
+        },
+        {
+          "id": "c",
+          "text": "√6/3"
+        },
+        {
+          "id": "d",
+          "text": "√30/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On complète les carrés : x² + 2x = (x + 1)² − 1 et z² − 2z = (z − 1)² − 1. L'équation devient (x + 1)² + y² + (z − 1)² = 1 + 1 − 4/3 = 2/3, donc R = √(2/3) = √6/3 ✓. Le piège courant est d'oublier la racine : 2/3 est R², pas R. Oublier la constante 4/3 donne R² = 2 et R = √2 ; l'ajouter au lieu de la retrancher donne R² = 10/3 et R = √30/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² + 2x − 2z + 4/3 = 0, de centre I(−1 ; 0 ; 1), et les plans P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0. Quelle est la distance de I à chacun de ces plans, et que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√6/3 pour chacun : S est tangente à P et à Q"
+        },
+        {
+          "id": "b",
+          "text": "√6/3 pour chacun : S coupe P et Q selon des cercles"
+        },
+        {
+          "id": "c",
+          "text": "1/3 pour chacun : S coupe P et Q selon des cercles"
+        },
+        {
+          "id": "d",
+          "text": "1/3 pour chacun : S est tangente à P et à Q"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a d(I, P) = |2 × (−1) − 0 + 1 − 1|/√(4 + 1 + 1) = 2/√6 = √6/3 et d(I, Q) = |−1 + 0 − 2 + 1|/√(1 + 1 + 4) = 2/√6 = √6/3. Le rayon vaut √(2/3) = √6/3, car l'équation s'écrit (x + 1)² + y² + (z − 1)² = 2/3. Distance et rayon sont égaux : S est tangente à P et à Q ✓. Le piège courant est de diviser par 6, le carré de la norme, au lieu de √6 : on trouve 1/3, plus petit que le rayon, et l'on croit à deux cercles de section. Avec la bonne distance, conclure à des cercles oublie que d = R signifie un seul point commun.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les plans sécants P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0, le point I(−1 ; 0 ; 1), et J et K les projetés orthogonaux de I sur P et sur Q. Pourquoi le plan (IJK) est-il perpendiculaire au plan P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "il contient la droite (IJ), qui est perpendiculaire à P"
+        },
+        {
+          "id": "b",
+          "text": "il contient la droite (IK), qui est perpendiculaire à Q"
+        },
+        {
+          "id": "c",
+          "text": "il contient le point J, qui appartient au plan P"
+        },
+        {
+          "id": "d",
+          "text": "il contient I, J et K, et l'on a IJ = IK"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "J est le projeté orthogonal de I sur P, donc IJ⃗ est colinéaire au vecteur normal (2 ; −1 ; 1) de P. Un vecteur normal n⃗ de (IJK) est orthogonal à IJ⃗, donc aussi à (2 ; −1 ; 1) : le produit scalaire des deux normales est nul et les plans sont perpendiculaires ✓. Autrement dit, un plan qui contient une droite perpendiculaire à P est perpendiculaire à P. Le piège courant est d'invoquer (IK) : elle prouve que (IJK) est perpendiculaire à Q, pas à P. Avoir le point J en commun avec P dit seulement que les plans se coupent ; l'égalité IJ = IK ne parle pas de direction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Le plan (IJK) passe par I(−1 ; 0 ; 1) et il est perpendiculaire aux deux plans sécants P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0. Quelle est une équation cartésienne du plan (IJK) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 5y + 3z − 2 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x + 5y + 3z + 2 = 0"
+        },
+        {
+          "id": "c",
+          "text": "x − 5y + 3z − 2 = 0"
+        },
+        {
+          "id": "d",
+          "text": "2x − y + z + 1 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Perpendiculaire à P et à Q, le plan (IJK) a un vecteur normal orthogonal à (2 ; −1 ; 1) et à (1 ; 1 ; −2), donc colinéaire à leur produit vectoriel (1 ; 5 ; 3). Son équation s'écrit x + 5y + 3z + d = 0, et I donne −1 + 0 + 3 + d = 0, soit d = −2 : x + 5y + 3z − 2 = 0 ✓. Contrôle : (1 ; 5 ; 3) . (2 ; −1 ; 1) = 2 − 5 + 3 = 0 et (1 ; 5 ; 3) . (1 ; 1 ; −2) = 1 + 5 − 6 = 0. Le piège courant est le signe de d : x + 5y + 3z + 2 = 0 ne passe pas par I. Une faute sur la deuxième composante du produit vectoriel donne x − 5y + 3z − 2 = 0 ; prendre la normale de P donne un plan parallèle à P, pas perpendiculaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les plans P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0, et le plan R passant par I(−1 ; 0 ; 1) et perpendiculaire à P et à Q. Quelles sont les coordonnées du point L commun aux trois plans P, Q et R ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/5 ; 0 ; 3/5)"
+        },
+        {
+          "id": "b",
+          "text": "(−1/5 ; −2 ; −3/5)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; −1 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(5 ; 24 ; 15)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les points communs à P et Q s'écrivent (α ; 5α − 1 ; 3α), la direction (1 ; 5 ; 3) étant le produit vectoriel des deux normales. Le plan R est normal à cette direction et passe par I : x + 5y + 3z − 2 = 0. On remplace : α + 5(5α − 1) + 9α − 2 = 35α − 7 = 0, d'où α = 1/5 et L(1/5 ; 0 ; 3/5) ✓. Contrôle : 2/5 − 0 + 3/5 − 1 = 0 dans P et 1/5 + 0 − 6/5 + 1 = 0 dans Q. Le piège courant est une faute de signe, α = −1/5, qui donne (−1/5 ; −2 ; −3/5). Retourner le quotient (α = 35/7 = 5) donne (5 ; 24 ; 15) ; le point (0 ; −1 ; 0) est sur P et Q mais pas sur R.",
+      "difficulty": 3
+    }
+  ]
+}

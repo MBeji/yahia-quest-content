@@ -1,0 +1,206 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 3 ⭐⭐⭐ : suite récurrente avec racine, suite auxiliaire et somme des carrés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = √(3uₙ² + 4)/2\nOn démontre par récurrence que 0 < uₙ < 2 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 0 < uₙ < 2, alors uₙ₊₁² = (3uₙ² + 4)/4 est inférieur à 3uₙ² + 4 < 16, d'où uₙ₊₁ < 2."
+        },
+        {
+          "id": "b",
+          "text": "Si 0 < uₙ < 2, alors uₙ₊₁ = (√3 uₙ + 2)/2 < (2√3 + 2)/2, d'où 0 < uₙ₊₁ < 2.",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+        },
+        {
+          "id": "c",
+          "text": "Si 0 < uₙ < 2, alors 0 < uₙ² < 4, donc 4 < 3uₙ² + 4 < 16, et 0 < uₙ₊₁ < √16/2 = 2."
+        },
+        {
+          "id": "d",
+          "text": "Si 0 < uₙ₊₁ < 2, alors 3uₙ² + 4 < 16, donc uₙ² < 4, d'où 0 < uₙ < 2."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si 0 < uₙ < 2, alors 0 < uₙ² < 4, puis 4 < 3uₙ² + 4 < 16. La fonction racine carrée est croissante : 2 < √(3uₙ² + 4) < 4, et en divisant par 2, 1 < uₙ₊₁ < 2 : en particulier 0 < uₙ₊₁ < 2 ✓. Le piège courant : un carré inférieur à 16 donne seulement uₙ₊₁ < 4, pas uₙ₊₁ < 2 ; écrire √(3uₙ² + 4) = √3 uₙ + 2, alors que la racine ne se distribue pas sur une somme (et la borne (2√3 + 2)/2 ≈ 2,7 dépasse 2) ; ou remonter de uₙ₊₁ à uₙ, ce qui démontre l'implication à l'envers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = √(3uₙ² + 4)/2\nPour tout n, que vaut uₙ₊₁² − uₙ² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ² + 2)/2"
+        },
+        {
+          "id": "b",
+          "text": "(4 − uₙ²)/4"
+        },
+        {
+          "id": "c",
+          "text": "(4 − uₙ²)/2"
+        },
+        {
+          "id": "d",
+          "text": "(3uₙ² − 4uₙ + 4)/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁² = (3uₙ² + 4)/4, donc uₙ₊₁² − uₙ² = (3uₙ² + 4 − 4uₙ²)/4 = (4 − uₙ²)/4 ✓. Le piège courant : retrancher uₙ² sans le multiplier par 4 au numérateur, ce qui donne (2uₙ² + 4)/4 = (uₙ² + 2)/2 ; élever le dénominateur 2 au carré en 2 au lieu de 4 ; ou retrancher uₙ au lieu de uₙ².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = √(3uₙ² + 4)/2\nOn sait que 0 < uₙ < 2 et que uₙ₊₁² − uₙ² = (4 − uₙ²)/4 ≥ 0. Pourquoi peut-on en déduire que uₙ₊₁ ≥ uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Car élever au carré, ou prendre la racine, conserve toujours l'ordre entre deux réels quelconques.",
+          "misconceptionTag": "math.num.carre-conserve-l-ordre"
+        },
+        {
+          "id": "b",
+          "text": "Car uₙ₊₁ − uₙ = √(uₙ₊₁² − uₙ²) = √((4 − uₙ²)/4), qui est positif.",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+        },
+        {
+          "id": "c",
+          "text": "Car (uₙ) est majorée par 2, donc elle est croissante."
+        },
+        {
+          "id": "d",
+          "text": "Car uₙ₊₁² − uₙ² = (uₙ₊₁ − uₙ)(uₙ₊₁ + uₙ) et uₙ₊₁ + uₙ > 0, les deux termes étant positifs."
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁² − uₙ² = (uₙ₊₁ − uₙ)(uₙ₊₁ + uₙ). Les termes sont strictement positifs, donc uₙ₊₁ + uₙ > 0 et uₙ₊₁ − uₙ a le signe de uₙ₊₁² − uₙ², qui est positif : (uₙ) est croissante ✓. Le piège courant : croire que le passage au carré conserve toujours l'ordre (−3 < 1 mais 9 > 1), alors qu'il faut la positivité des termes ; écrire √(a² − b²) = a − b, alors que la racine ne se distribue pas sur une différence ; ou déduire le sens de variation d'un majorant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = √(3uₙ² + 4)/2\nOn sait que (uₙ) est croissante et que 0 < uₙ < 2 pour tout n. Quel raisonnement détermine sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle converge vers ℓ tel que ℓ² = (3ℓ² + 4)/4, soit ℓ² = 4 : ℓ = 2 ou ℓ = −2, deux limites possibles."
+        },
+        {
+          "id": "b",
+          "text": "Elle converge vers ℓ tel que ℓ² = (3ℓ² + 4)/4, soit ℓ² = 4, et ℓ ≥ u₀ > 0 : ℓ = 2."
+        },
+        {
+          "id": "c",
+          "text": "Elle converge vers son majorant 2, comme toute suite croissante majorée."
+        },
+        {
+          "id": "d",
+          "text": "Elle converge vers ℓ tel que ℓ = (√3 ℓ + 2)/2, soit ℓ = 4 + 2√3.",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Croissante et majorée par 2, la suite converge vers un réel ℓ, avec u₀ ≤ ℓ ≤ 2. Par continuité, ℓ = √(3ℓ² + 4)/2, d'où 4ℓ² = 3ℓ² + 4, soit ℓ² = 4. Comme ℓ ≥ 3/2 > 0, ℓ = 2 ✓. Le piège courant : garder −2, alors qu'une limite de termes positifs est positive et qu'une suite convergente n'a qu'une limite ; affirmer qu'une suite croissante majorée tend vers le majorant qu'on a choisi (elle est aussi majorée par 5) : c'est l'équation qui donne 2 ; ou distribuer la racine sur la somme, ce qui donne une valeur supérieure au majorant 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = √(3uₙ² + 4)/2\nOn pose vₙ = uₙ² − 4. Quelle relation entre vₙ₊₁ et vₙ est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ₊₁ = (3/4)vₙ − 3"
+        },
+        {
+          "id": "b",
+          "text": "vₙ₊₁ = (3/4)vₙ + 1"
+        },
+        {
+          "id": "c",
+          "text": "vₙ₊₁ = (√3/2)vₙ"
+        },
+        {
+          "id": "d",
+          "text": "vₙ₊₁ = (3/4)vₙ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = uₙ₊₁² − 4 = (3uₙ² + 4)/4 − 4 = (3uₙ² − 12)/4 = (3/4)(uₙ² − 4) = (3/4)vₙ ✓ : (vₙ) est géométrique de raison 3/4. Le piège courant : remplacer (3/4)uₙ² par (3/4)vₙ sans tenir compte de uₙ² = vₙ + 4, ce qui laisse un terme constant (−3) ; oublier de retrancher 4, ce qui laisse +1 ; ou travailler sur uₙ au lieu de uₙ², ce qui fait apparaître √3/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et uₙ₊₁ = √(3uₙ² + 4)/2. La suite (vₙ), définie par vₙ = uₙ² − 4, est géométrique de raison 3/4. Quelle est l'expression de vₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = (7/4)(3/4)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = −(7/4)(3/4)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = −(5/2)(3/4)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = −(7/4)(3/4)ⁿ⁺¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "v₀ = u₀² − 4 = 9/4 − 16/4 = −7/4, donc vₙ = v₀ × (3/4)ⁿ = −(7/4)(3/4)ⁿ ✓, et uₙ = √(4 + vₙ) = √(4 − (7/4)(3/4)ⁿ) puisque uₙ > 0. Le piège courant : se tromper de signe sur v₀, alors que u₀² < 4 ; oublier le carré et calculer u₀ − 4 = −5/2 ; ou écrire la formule vₙ = v₀qⁿ⁺¹, valable pour une suite qui commence au rang 1 avec v₁ = v₀q.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n ∈ ℕ, uₙ² = vₙ + 4, où (vₙ) est géométrique de premier terme v₀ = −7/4 et de raison 3/4. On pose Sₙ = u₀² + u₁² + … + uₙ². Quelle est l'expression de Sₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ = −7(1 − (3/4)ⁿ⁺¹) + 4(n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ = −7(1 − (3/4)ⁿ⁺¹) + 4n"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ = −(7/4)(1 − (3/4)ⁿ⁺¹) + 4(n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ = −7(1 − (3/4)ⁿ) + 4(n + 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sₙ = (v₀ + v₁ + … + vₙ) + (4 + 4 + … + 4), avec n + 1 termes dans chaque somme. La somme géométrique vaut v₀ × (1 − (3/4)ⁿ⁺¹)/(1 − 3/4) = −(7/4) × 4 × (1 − (3/4)ⁿ⁺¹) = −7(1 − (3/4)ⁿ⁺¹), et la somme des 4 vaut 4(n + 1) ✓. Le piège courant : compter n termes au lieu de n + 1, dans la somme des 4 ou dans l'exposant ; ou oublier de diviser par 1 − q = 1/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n ∈ ℕ,\nSₙ = −7(1 − (3/4)ⁿ⁺¹) + 4(n + 1)\nQuelle est la limite de Sₙ/n quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sₙ/n = −7(1 − (3/4)ⁿ⁺¹)/n + 4(n + 1)/n. Comme 0 < 3/4 < 1, (3/4)ⁿ⁺¹ tend vers 0, donc le numérateur −7(1 − (3/4)ⁿ⁺¹) tend vers −7 et le premier quotient tend vers 0 ; 4(n + 1)/n = 4 + 4/n tend vers 4 : la limite vaut 4 ✓. Le piège courant : conclure +∞ parce que Sₙ tend vers +∞, sans voir que n croît aussi vite ; ajouter les constantes −7 et 4 sans diviser −7 par n ; ou croire que tout quotient par n tend vers 0.",
+      "difficulty": 3
+    }
+  ]
+}

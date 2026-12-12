@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 2 ⭐⭐⭐ : suite homographique, suite arithmétique associée, somme de logarithmes et seuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn démontre par récurrence que uₙ > 1 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si uₙ > 1, alors 2uₙ − 1 > 1 et uₙ > 1 : le quotient de deux nombres supérieurs à 1 est lui aussi supérieur à 1."
+        },
+        {
+          "id": "b",
+          "text": "Si uₙ > 1, alors 2uₙ − 1 > uₙ > 0, donc uₙ₊₁ = (2uₙ − 1)/uₙ > 1."
+        },
+        {
+          "id": "c",
+          "text": "Si uₙ₊₁ > 1, alors (2uₙ − 1)/uₙ > 1, donc 2uₙ − 1 > uₙ, d'où uₙ > 1."
+        },
+        {
+          "id": "d",
+          "text": "u₀ = 2, u₁ = 3/2 et u₂ = 4/3 sont supérieurs à 1, donc tous les termes uₙ le sont."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si uₙ > 1, alors (2uₙ − 1) − uₙ = uₙ − 1 > 0, donc 2uₙ − 1 > uₙ > 0 ; en divisant par uₙ > 0, on obtient uₙ₊₁ = (2uₙ − 1)/uₙ > 1 ✓. Le piège courant : croire que le quotient de deux nombres supérieurs à 1 dépasse 1 (2 et 3 sont supérieurs à 1, mais 2/3 ne l'est pas) ; partir de uₙ₊₁ > 1 pour remonter à uₙ > 1, ce qui démontre l'implication réciproque et non l'hérédité ; ou conclure à partir de quelques termes calculés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn sait que uₙ > 1 pour tout n. Que vaut uₙ₊₁ − uₙ, et quel est le sens de variation de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = −(uₙ − 1)²/uₙ, donc (uₙ) est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = −(uₙ − 1)²/uₙ, donc (uₙ) est croissante sur ℕ"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 1)²/uₙ, donc (uₙ) est croissante"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = (uₙ − 1)²/uₙ, donc (uₙ) est décroissante sur ℕ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ₊₁ − uₙ = (2uₙ − 1 − uₙ²)/uₙ = −(uₙ² − 2uₙ + 1)/uₙ = −(uₙ − 1)²/uₙ. Un carré est positif et uₙ > 0, donc la différence est négative : (uₙ) est décroissante ✓. Le piège courant : perdre le signe moins en factorisant −uₙ² + 2uₙ − 1, ce qui rend la différence positive ; ou se tromper sur le signe du quotient en concluant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn sait que (uₙ) est décroissante et que uₙ > 1 pour tout n. Quel raisonnement établit la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ), décroissante et minorée par 1, converge, et une suite minorée tend vers son minorant : ℓ = 1."
+        },
+        {
+          "id": "b",
+          "text": "(uₙ), décroissante, converge vers son premier terme u₀ = 2."
+        },
+        {
+          "id": "c",
+          "text": "(uₙ), décroissante et minorée par 1, converge vers ℓ tel que ℓ = (2ℓ − 1)/ℓ, soit (ℓ − 1)² = 0 : ℓ = 1."
+        },
+        {
+          "id": "d",
+          "text": "(uₙ), décroissante et minorée par 1, converge vers ℓ tel que ℓ = (2ℓ − 1)/ℓ, soit ℓ² − 2ℓ − 1 = 0 : ℓ = 1 + √2."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Décroissante et minorée par 1, la suite converge vers un réel ℓ ≥ 1, donc non nul. La fonction x ↦ (2x − 1)/x étant continue en ℓ, on a ℓ = (2ℓ − 1)/ℓ, soit ℓ² = 2ℓ − 1, ou (ℓ − 1)² = 0 : ℓ = 1 ✓. Le piège courant : affirmer qu'une suite minorée converge vers son minorant, ce qui est faux en général (la suite 2 + 1/n est minorée par 1 et tend vers 2) : la valeur 1 se démontre par l'équation ℓ = f(ℓ) ; une suite décroissante est majorée par son premier terme, sans converger vers lui ; et une erreur de signe en transposant donne ℓ² − 2ℓ − 1 = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2uₙ − 1)/uₙ\nOn pose vₙ = 1/(uₙ − 1). Quelle expression de vₙ₊₁ en fonction de uₙ est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ₊₁ = (uₙ − 1)/uₙ"
+        },
+        {
+          "id": "b",
+          "text": "vₙ₊₁ = uₙ/(3uₙ − 1)"
+        },
+        {
+          "id": "c",
+          "text": "vₙ₊₁ = uₙ/(2uₙ − 2)"
+        },
+        {
+          "id": "d",
+          "text": "vₙ₊₁ = uₙ/(uₙ − 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − 1 = (2uₙ − 1)/uₙ − 1 = (2uₙ − 1 − uₙ)/uₙ = (uₙ − 1)/uₙ, donc vₙ₊₁ = 1/(uₙ₊₁ − 1) = uₙ/(uₙ − 1) ✓. Comme uₙ/(uₙ − 1) = (uₙ − 1 + 1)/(uₙ − 1) = 1 + vₙ, la suite (vₙ) est arithmétique de raison 1. Le piège courant : oublier de passer à l'inverse donne (uₙ − 1)/uₙ ; ajouter uₙ au lieu de le retrancher en réduisant au même dénominateur donne uₙ/(3uₙ − 1) ; ne retrancher 1 qu'au numérateur 2uₙ − 1, sans multiplier par uₙ, donne uₙ/(2uₙ − 2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et uₙ₊₁ = (2uₙ − 1)/uₙ. La suite (vₙ), définie par vₙ = 1/(uₙ − 1), est arithmétique de raison 1. Quelle est l'expression de uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = n + 2"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (n + 2)/(n + 1)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (n + 3)/(n + 2)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 1/(n + 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "v₀ = 1/(u₀ − 1) = 1/(2 − 1) = 1, donc vₙ = 1 + n. De vₙ = 1/(uₙ − 1), on tire uₙ − 1 = 1/vₙ, soit uₙ = 1 + 1/(n + 1) = (n + 2)/(n + 1) ✓. Contrôle : la formule donne u₀ = 2/1 = 2 et u₁ = 3/2, et (2 × 2 − 1)/2 = 3/2. Le piège courant : prendre v₀ = u₀ = 2 décale tout et donne (n + 3)/(n + 2) ; écrire uₙ = vₙ + 1 en oubliant l'inverse donne n + 2 ; et uₙ = 1/(vₙ + 1) ne résout pas vₙ = 1/(uₙ − 1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 2 et, pour tout n ∈ ℕ, uₙ₊₁ = (2uₙ − 1)/uₙ. On pose Sₙ = ln(u₀) + ln(u₁) + … + ln(uₙ). Que vaut S₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(7/2)"
+        },
+        {
+          "id": "b",
+          "text": "ln 4"
+        },
+        {
+          "id": "c",
+          "text": "ln(3/2)"
+        },
+        {
+          "id": "d",
+          "text": "ln 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u₁ = (2u₀ − 1)/u₀ = (4 − 1)/2 = 3/2, donc S₁ = ln(u₀) + ln(u₁) = ln 2 + ln(3/2) = ln(2 × 3/2) = ln 3 ✓. Le piège courant : transformer la somme des logarithmes en logarithme de la somme, ln(2 + 3/2) = ln(7/2) ; ne garder que le terme ln(u₁) ; ou ajouter le terme ln(u₂), avec u₂ = (2 × 3/2 − 1)/(3/2) = 4/3, ce qui donne ln 4, alors que S₁ ne compte que deux termes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n ∈ ℕ, uₙ = (n + 2)/(n + 1). On pose Sₙ = ln(u₀) + ln(u₁) + … + ln(uₙ). Quelle est l'expression de Sₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ = (n + 1)ln((n + 2)/(n + 1))"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ = ln((n + 2)/2)"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ = ln(n + 2)"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ = ln(n + 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sₙ = ln(u₀ × u₁ × … × uₙ) = ln[(2/1) × (3/2) × (4/3) × … × ((n + 2)/(n + 1))]. Chaque numérateur se simplifie avec le dénominateur suivant ; il reste le dernier numérateur n + 2 et le premier dénominateur 1 : Sₙ = ln(n + 2) ✓. Contrôle : n = 1 redonne ln 3. Le piège courant : décaler le télescopage d'un rang, ce qui donne ln(n + 1) ; garder 2 au dénominateur alors que le premier dénominateur est 1 ; ou multiplier le dernier terme par le nombre de termes, comme si tous les termes étaient égaux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout n ∈ ℕ, Sₙ = ln(n + 2). On donne e¹⁰ ≈ 22 026,47. Quel est le plus petit entier naturel n tel que Sₙ > 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "22 024"
+        },
+        {
+          "id": "b",
+          "text": "22 025"
+        },
+        {
+          "id": "c",
+          "text": "22 026"
+        },
+        {
+          "id": "d",
+          "text": "22 027"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction exponentielle est strictement croissante : ln(n + 2) > 10 équivaut à n + 2 > e¹⁰ ≈ 22 026,47, soit n > 22 024,47. Le plus petit entier qui convient est n = 22 025 ✓. Le piège courant : arrondir e¹⁰ à 22 026 et écrire n + 2 ≥ 22 026, ce qui donne 22 024 (et 22 024 + 2 = 22 026 < e¹⁰) ; oublier le −2 et prendre n > e¹⁰, ce qui donne 22 027 ; ou décaler l'expression de Sₙ en ln(n + 1).",
+      "difficulty": 3
+    }
+  ]
+}

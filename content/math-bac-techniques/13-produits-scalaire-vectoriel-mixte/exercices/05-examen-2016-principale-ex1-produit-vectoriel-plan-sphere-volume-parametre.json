@@ -1,0 +1,229 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 1 ⭐⭐⭐ : produit vectoriel, plan, droite perpendiculaire, sphère, section et volume d'un tétraèdre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; 2), B(−2 ; 1 ; −1) et C(0 ; 0 ; 1). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1 ; 0 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 0 ; −1)"
+        },
+        {
+          "id": "c",
+          "text": "(3 ; 4 ; −1)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "(3 ; 0 ; 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(−3 ; 1 ; −3) et AC⃗(−1 ; 0 ; −1). La formule (yz′ − zy′ ; zx′ − xz′ ; xy′ − yx′) donne 1 × (−1) − (−3) × 0 = −1, puis (−3) × (−1) − (−3) × (−1) = 0, puis (−3) × 0 − 1 × (−1) = 1. Donc AB⃗ ∧ AC⃗ = (−1 ; 0 ; 1) ✓ ; contrôle : son produit scalaire avec AB⃗ vaut 3 + 0 − 3 = 0 et avec AC⃗ vaut 1 + 0 − 1 = 0. Le piège courant est d'inverser les facteurs : AC⃗ ∧ AB⃗ = (1 ; 0 ; −1) est l'opposé. Additionner les coordonnées des points au lieu de les soustraire mène à (3 ; 4 ; −1) ; multiplier les composantes terme à terme donne (3 ; 0 ; 3), qui n'est pas un produit vectoriel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; 2), B(−2 ; 1 ; −1) et C(0 ; 0 ; 1). Quel raisonnement permet de déduire du calcul de AB⃗ ∧ AC⃗ que A, B et C déterminent un plan P dont x − z + 1 = 0 est une équation cartésienne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗ ∧ AC⃗ est non nul, donc A, B, C ne sont pas alignés ; il est normal au plan et A vérifie l'équation"
+        },
+        {
+          "id": "b",
+          "text": "AB⃗ ∧ AC⃗ est non nul, donc A, B, C ne sont pas alignés ; il dirige le plan et A vérifie l'équation"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ . AC⃗ est non nul, donc A, B, C ne sont pas alignés ; AB⃗ ∧ AC⃗ est normal au plan et A vérifie l'équation"
+        },
+        {
+          "id": "d",
+          "text": "AB⃗ . AC⃗ est non nul, donc A, B, C ne sont pas alignés ; AB⃗ ∧ AC⃗ dirige le plan et A vérifie l'équation"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Trois points sont alignés si et seulement si AB⃗ ∧ AC⃗ = 0⃗ : un produit vectoriel non nul prouve donc que A, B, C définissent un plan. Ce produit est orthogonal à AB⃗ et à AC⃗, donc normal au plan (ABC) : ses composantes sont proportionnelles aux coefficients de x, y, z dans l'équation cherchée. Il reste à vérifier un point : A donne 1 − 2 + 1 = 0 ✓. Le piège courant est de dire que AB⃗ ∧ AC⃗ « dirige » le plan : il lui est perpendiculaire. Quant au produit scalaire AB⃗ . AC⃗ = 3 + 0 + 3 = 6, il ne dit rien de l'alignement : des vecteurs colinéaires ont en général un produit scalaire non nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation x − z + 1 = 0 et Δ la droite passant par I(1 ; −1 ; −1) et perpendiculaire à P. En quel point la droite Δ coupe-t-elle le plan P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2 ; −1 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(−1/2 ; −1 ; 1/2)"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; −1 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(5/2 ; −1 ; −5/2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ est dirigée par le vecteur normal (1 ; 0 ; −1) de P, donc ses points s'écrivent M(1 + t ; −1 ; −1 − t), t réel. M est dans P si et seulement si (1 + t) − (−1 − t) + 1 = 0, soit 3 + 2t = 0 et t = −3/2. Le point cherché est J(−1/2 ; −1 ; 1/2) ✓ ; contrôle : −1/2 − 1/2 + 1 = 0. Le piège courant est une faute de signe sur t : t = 3/2 donne (5/2 ; −1 ; −5/2), qui n'est pas dans P. Oublier de diviser par 2 donne t = −3 et (−2 ; −1 ; 2) ; oublier la constante + 1 de l'équation donne t = −1 et (0 ; −1 ; 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation x − z + 1 = 0 et I le point (1 ; −1 ; −1). La droite Δ passant par I et perpendiculaire à P coupe P au point J. Quelle est la distance IJ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "3/√2"
+        },
+        {
+          "id": "c",
+          "text": "1/√2"
+        },
+        {
+          "id": "d",
+          "text": "9/2",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "J est le projeté orthogonal de I sur P, donc IJ = d(I, P) = |1 − (−1) + 1|/√(1² + 0² + (−1)²) = 3/√2 ✓, soit 3√2/2. Contrôle par la droite : IJ⃗ = t(1 ; 0 ; −1) avec t = −3/2, de norme (3/2) × √2 = 3/√2. Le piège courant est d'oublier la norme √2 du vecteur normal (ou de diviser par son carré 2) : on obtient 3/2. Garder IJ² = 9/4 + 0 + 9/4 sans racine donne 9/2 ; une faute de signe sur −z, qui donne |1 − 1 + 1| = 1 au numérateur, mène à 1/√2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) de l'espace tels que :\nx² + y² + z² − 2x + 2y + 2z − 2 = 0\nQuels sont le centre et le rayon de la sphère S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "centre (1 ; −1 ; −1), rayon √5"
+        },
+        {
+          "id": "b",
+          "text": "centre (−1 ; 1 ; 1), rayon √5"
+        },
+        {
+          "id": "c",
+          "text": "centre (1 ; −1 ; −1), rayon √3"
+        },
+        {
+          "id": "d",
+          "text": "centre (−1 ; 1 ; 1), rayon √3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : x² − 2x = (x − 1)² − 1, y² + 2y = (y + 1)² − 1 et z² + 2z = (z + 1)² − 1. L'équation devient (x − 1)² + (y + 1)² + (z + 1)² = 1 + 1 + 1 + 2 = 5 : S est la sphère de centre I(1 ; −1 ; −1) et de rayon √5 ✓. Le piège courant est de lire le centre avec les signes des coefficients, (−1 ; 1 ; 1), alors que (y + 1) = (y − (−1)). Oublier de reporter la constante − 2 au second membre laisse 1 + 1 + 1 = 3, donc un rayon √3 erroné.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour θ ∈ [0 ; 2π[, on considère le point N(1 + cos θ ; −1 + sin θ ; −3), la sphère S d'équation x² + y² + z² − 2x + 2y + 2z − 2 = 0 et le plan P d'équation x − z + 1 = 0. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N est sur S pour tout θ, et N n'est jamais dans P"
+        },
+        {
+          "id": "b",
+          "text": "N est sur S pour tout θ, et N est dans P pour θ = 0"
+        },
+        {
+          "id": "c",
+          "text": "N n'est sur S pour aucun θ, et N n'est jamais dans P"
+        },
+        {
+          "id": "d",
+          "text": "N n'est sur S pour aucun θ, et N est dans P pour θ = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La sphère s'écrit (x − 1)² + (y + 1)² + (z + 1)² = 5. Pour N : cos²θ + sin²θ + (−3 + 1)² = 1 + 4 = 5, donc N est sur S pour tout θ ✓. Dans l'équation de P : (1 + cos θ) − (−3) + 1 = 5 + cos θ, qui vaut au moins 4 puisque cos θ ≥ −1 : N n'est jamais dans P ✓. Le piège courant est le signe de −z : écrire (1 + cos θ) − 3 + 1 = cos θ − 1 fait croire que N est dans P pour θ = 0. Confondre R² = 5 avec R = 5 fait croire que N, à la distance √5 du centre, n'est pas sur S.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S d'équation x² + y² + z² − 2x + 2y + 2z − 2 = 0 est coupée par le plan P d'équation x − z + 1 = 0. Quel est le rayon r du cercle d'intersection ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "√2/2"
+        },
+        {
+          "id": "c",
+          "text": "√38/2"
+        },
+        {
+          "id": "d",
+          "text": "√5 − 3√2/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S a pour centre I(1 ; −1 ; −1) et pour rayon R = √5, car son équation s'écrit (x − 1)² + (y + 1)² + (z + 1)² = 5. La distance du centre au plan est d = |1 + 1 + 1|/√2 = 3/√2, inférieure à √5. Le triangle formé par I, son projeté sur P et un point du cercle est rectangle, donc r² = R² − d² = 5 − 9/2 = 1/2 et r = √2/2 ✓ (soit 1/√2). Le piège courant est d'écrire r = R − d = √5 − 3√2/2 : les longueurs ne se soustraient pas, ce sont leurs carrés. Garder r² = 1/2 sans racine donne 1/2 ; ajouter les carrés donne √(19/2) = √38/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne A(1 ; 0 ; 2), B(−2 ; 1 ; −1), C(0 ; 0 ; 1) et, pour θ ∈ [0 ; 2π[, le point N(1 + cos θ ; −1 + sin θ ; −3). Que vaut le produit mixte (AB⃗ ∧ AC⃗) . AN⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5 − cos θ"
+        },
+        {
+          "id": "b",
+          "text": "5 + cos θ"
+        },
+        {
+          "id": "c",
+          "text": "−3 − cos θ",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "−5 + cos θ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a AB⃗(−3 ; 1 ; −3), AC⃗(−1 ; 0 ; −1), d'où AB⃗ ∧ AC⃗ = (−1 ; 0 ; 1), et AN⃗(cos θ ; −1 + sin θ ; −5). Le produit scalaire vaut (−1) × cos θ + 0 × (−1 + sin θ) + 1 × (−5) = −5 − cos θ ✓. Le piège courant est de calculer AC⃗ ∧ AB⃗, qui change le signe et donne 5 + cos θ. Additionner les coordonnées de A et de N au lieu de les soustraire donne (2 + cos θ ; −1 + sin θ ; −1) et −3 − cos θ ; une faute de signe sur le premier terme donne −5 + cos θ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne A(1 ; 0 ; 2), B(−2 ; 1 ; −1), C(0 ; 0 ; 1) et, pour θ ∈ [0 ; 2π[, le point N(1 + cos θ ; −1 + sin θ ; −3). Pour quelle valeur de θ le volume du tétraèdre ABCN est-il le plus petit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ = 0"
+        },
+        {
+          "id": "b",
+          "text": "θ = π/2"
+        },
+        {
+          "id": "c",
+          "text": "θ = π"
+        },
+        {
+          "id": "d",
+          "text": "θ = 3π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le volume vaut (1/6)|(AB⃗ ∧ AC⃗) . AN⃗| = (1/6)|−5 − cos θ|. Comme −5 − cos θ ≤ −4 < 0, la valeur absolue vaut 5 + cos θ, et V = (5 + cos θ)/6 est minimal quand cos θ = −1, c'est-à-dire θ = π ✓, avec V = 4/6 = 2/3. Le piège courant est d'oublier la valeur absolue et de minimiser −5 − cos θ : on trouve θ = 0, qui donne en réalité le volume le plus grand, 1. Remplacer cos θ par sin θ conduit à θ = 3π/2 ou θ = π/2.",
+      "difficulty": 3
+    }
+  ]
+}

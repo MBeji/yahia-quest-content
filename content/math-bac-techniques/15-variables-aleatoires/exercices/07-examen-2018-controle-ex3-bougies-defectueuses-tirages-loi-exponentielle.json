@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 3 ⭐⭐⭐ : probabilités composées, tirages avec remise et loi exponentielle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Dans l'atelier de réparation d'une agence de location de voitures, un lot contient un grand nombre de bougies pour moteur à essence : 50 % sont des bougies d'origine, dont 2 % sont défectueuses, et le reste du lot est constitué de bougies adaptables, dont 20 % sont défectueuses. On prélève une bougie au hasard ; D désigne l'événement « la bougie prélevée est défectueuse » et O l'événement « la bougie prélevée est d'origine ».\nQuelles sont la probabilité que la bougie soit défectueuse et d'origine, puis celle qu'elle soit défectueuse et adaptable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(D ∩ O) = 0,01 et p(D ∩ O̅) = 0,2"
+        },
+        {
+          "id": "b",
+          "text": "p(D ∩ O) = 0,02 et p(D ∩ O̅) = 0,1"
+        },
+        {
+          "id": "c",
+          "text": "p(D ∩ O) = 0,01 et p(D ∩ O̅) = 0,1"
+        },
+        {
+          "id": "d",
+          "text": "p(D ∩ O) = 0,02 et p(D ∩ O̅) = 0,2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les pourcentages 2 % et 20 % sont des probabilités conditionnelles : « dont 2 % » se lit parmi les bougies d'origine, donc p(D/O) = 0,02 et p(D/O̅) = 0,2. Par les probabilités composées, p(D ∩ O) = p(O) × p(D/O) = 0,5 × 0,02 = 0,01 et p(D ∩ O̅) = p(O̅) × p(D/O̅) = 0,5 × 0,2 = 0,1 ✓. Garder 0,02 ou 0,2 pour une intersection oublie de multiplier par la probabilité p(O) = p(O̅) = 0,5 de la sorte de bougie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans l'atelier de réparation d'une agence de location de voitures, un lot contient un grand nombre de bougies pour moteur à essence : 50 % sont des bougies d'origine, dont 2 % sont défectueuses, et le reste du lot est constitué de bougies adaptables, dont 20 % sont défectueuses. On prélève une bougie au hasard ; D désigne l'événement « la bougie prélevée est défectueuse » et O l'événement « la bougie prélevée est d'origine ».\nQuelle est la probabilité que la bougie prélevée soit non défectueuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,11"
+        },
+        {
+          "id": "b",
+          "text": "0,8"
+        },
+        {
+          "id": "c",
+          "text": "0,89"
+        },
+        {
+          "id": "d",
+          "text": "0,98"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par les probabilités totales, p(D) = p(D ∩ O) + p(D ∩ O̅) = 0,5 × 0,02 + 0,5 × 0,2 = 0,01 + 0,1 = 0,11. La bougie est non défectueuse avec la probabilité p(D̅) = 1 − 0,11 = 0,89 ✓. 0,11 est p(D), la probabilité qu'elle soit défectueuse : il restait à passer à l'événement contraire. 0,98 = p(D̅/O) et 0,8 = p(D̅/O̅) ne regardent qu'une seule sorte de bougies.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de vie d'une bougie non défectueuse, mesurée en kilomètres, est une variable aléatoire continue X qui suit une loi exponentielle de paramètre λ ; la durée de vie moyenne d'une bougie est de 40000 kilomètres. Quelle est la valeur de λ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5 × 10⁻⁵"
+        },
+        {
+          "id": "b",
+          "text": "2,5 × 10⁻⁴",
+          "misconceptionTag": "math.num.notation-scientifique-exposant-decale"
+        },
+        {
+          "id": "c",
+          "text": "5 × 10⁻³"
+        },
+        {
+          "id": "d",
+          "text": "4 × 10⁴"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour la loi exponentielle de paramètre λ, l'espérance est E(X) = 1/λ. La durée de vie moyenne donne 1/λ = 40000, donc λ = 1/40000 = 0,000025, c'est-à-dire 2,5 × 10⁻⁵ ✓. 4 × 10⁴ prend la moyenne pour le paramètre ; 5 × 10⁻³ résout 1/λ² = 40000, c'est-à-dire prend la moyenne pour la variance ; et 2,5 × 10⁻⁴ décale d'un rang l'exposant de 10 : 1/40000 = 0,000025 a quatre zéros après la virgule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'atelier de réparation d'une agence de location de voitures, un lot contient un grand nombre de bougies pour moteur à essence : 50 % sont des bougies d'origine, dont 2 % sont défectueuses, et le reste du lot est constitué de bougies adaptables, dont 20 % sont défectueuses. On prélève une bougie au hasard ; D désigne l'événement « la bougie prélevée est défectueuse » et O l'événement « la bougie prélevée est d'origine ». Pour changer les bougies d'une voiture, le mécanicien prélève au hasard quatre bougies du lot ; le nombre de bougies étant grand, on assimile ce prélèvement à quatre tirages successifs avec remise. Quelle est la probabilité, arrondie au millième, que les quatre bougies soient non défectueuses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,310"
+        },
+        {
+          "id": "b",
+          "text": "0,373"
+        },
+        {
+          "id": "c",
+          "text": "0,627"
+        },
+        {
+          "id": "d",
+          "text": "0,922"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une bougie est non défectueuse avec la probabilité 1 − (0,5 × 0,02 + 0,5 × 0,2) = 1 − 0,11 = 0,89. Les quatre tirages avec remise sont indépendants et ont chacun cette probabilité, donc la probabilité que les quatre bougies soient non défectueuses est 0,89⁴ ≈ 0,627 ✓. 0,373 = 1 − 0,89⁴ est la probabilité qu'au moins une bougie soit défectueuse ; 0,310 ≈ 4 × 0,11 × 0,89³ est celle qu'une seule le soit ; et 0,922 ≈ 0,98⁴ ne vaudrait que pour quatre bougies d'origine.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La durée de vie d'une bougie non défectueuse, mesurée en kilomètres, est une variable aléatoire continue X qui suit une loi exponentielle de paramètre λ ; la durée de vie moyenne d'une bougie est de 40000 kilomètres. Quelle est la probabilité, arrondie au millième, qu'une bougie dure entre 20000 et 40000 kilomètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,239"
+        },
+        {
+          "id": "b",
+          "text": "0,393"
+        },
+        {
+          "id": "c",
+          "text": "0,500"
+        },
+        {
+          "id": "d",
+          "text": "0,607"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La moyenne 40000 donne λ = 1/40000, donc λ × 20000 = 0,5 et λ × 40000 = 1. Pour la loi exponentielle, p(a ≤ X ≤ b) = e^(−λa) − e^(−λb), d'où p(20000 ≤ X ≤ 40000) = e^(−0,5) − e^(−1) ≈ 0,6065 − 0,3679 ≈ 0,239 ✓. 0,607 ≈ e^(−0,5) est p(X ≥ 20000), sans la borne supérieure ; 0,393 ≈ 1 − e^(−0,5) est p(X ≤ 20000) ; et 0,500 = 20000/40000 répartit la probabilité proportionnellement à la longueur, comme pour une loi uniforme, ce que la loi exponentielle n'est pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La durée de vie d'une bougie non défectueuse, mesurée en kilomètres, est une variable aléatoire continue X qui suit une loi exponentielle de paramètre λ ; la durée de vie moyenne d'une bougie est de 40000 kilomètres. Sachant qu'une bougie a duré 40000 kilomètres, quelle est la probabilité, arrondie au millième, qu'elle dure 5000 kilomètres de plus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,118"
+        },
+        {
+          "id": "b",
+          "text": "0,325"
+        },
+        {
+          "id": "c",
+          "text": "0,368"
+        },
+        {
+          "id": "d",
+          "text": "0,882"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche p(X > 45000 sachant X > 40000), avec λ = 1/40000. La loi exponentielle est sans mémoire : cette probabilité vaut p(X > 5000) = e^(−5000λ) = e^(−0,125) ≈ 0,882 ✓. Contrôle par la définition : p(X > 45000)/p(X > 40000) = e^(−1,125)/e^(−1) = e^(−0,125). 0,325 ≈ e^(−1,125) est p(X > 45000), qui ne tient pas compte de l'information ; 0,118 ≈ 1 − e^(−0,125) est la probabilité que la bougie lâche avant les 5000 kilomètres de plus ; et 0,368 ≈ e^(−1) est p(X > 40000), la probabilité de ce qu'on sait déjà.",
+      "difficulty": 3
+    }
+  ]
+}

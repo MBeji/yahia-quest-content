@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Exercice 1 ⭐⭐ : QCM, loi exponentielle et lancers répétés d'un dé",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "La durée de vie X, exprimée en heures, d'un composant électronique d'une machine jusqu'à ce qu'il tombe en panne suit la loi exponentielle de paramètre 0,001. Quelle est la probabilité qu'un composant électronique ait une durée de vie supérieure à 8000 heures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − e^(−8)"
+        },
+        {
+          "id": "b",
+          "text": "e^(−0,8)"
+        },
+        {
+          "id": "c",
+          "text": "e^(−8)"
+        },
+        {
+          "id": "d",
+          "text": "e^(−8000)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour la loi exponentielle de paramètre λ, p(X > t) = e^(−λt). Ici λt = 0,001 × 8000 = 8, donc la probabilité cherchée est e^(−8) ✓. 1 − e^(−8) est p(X ≤ 8000), la probabilité d'une panne avant 8000 heures ; e^(−0,8) vient d'un produit 0,001 × 8000 décalé d'un rang ; et e^(−8000) oublie le paramètre λ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La durée de vie X, exprimée en heures, d'un composant électronique d'une machine jusqu'à ce qu'il tombe en panne suit la loi exponentielle de paramètre 0,001. Sachant qu'un composant électronique a duré plus de 8000 heures, quelle est la probabilité qu'il dure plus de 9000 heures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − 1/e⁹"
+        },
+        {
+          "id": "b",
+          "text": "1/e"
+        },
+        {
+          "id": "c",
+          "text": "1/e⁹"
+        },
+        {
+          "id": "d",
+          "text": "1/e¹⁷"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On cherche p(X > 9000 sachant X > 8000) = p(X > 9000)/p(X > 8000) = e^(−9)/e^(−8) = e^(−1), c'est-à-dire 1/e ✓. C'est l'absence de mémoire : la probabilité de durer 1000 heures de plus ne dépend pas des 8000 heures déjà écoulées, elle vaut p(X > 1000) = e^(−1). 1/e⁹ est p(X > 9000), qui ignore l'information ; 1 − 1/e⁹ est p(X ≤ 9000) ; et 1/e¹⁷ multiplie les deux probabilités au lieu de les diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance trois fois de suite un dé cubique équilibré dont les six faces sont numérotées de 1 à 6. Quelle est la probabilité que la face numérotée 1 apparaisse exactement deux fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/6)² × 5/6"
+        },
+        {
+          "id": "b",
+          "text": "3 × 1/6 × (5/6)²"
+        },
+        {
+          "id": "c",
+          "text": "1/6 × (5/6)²"
+        },
+        {
+          "id": "d",
+          "text": "3 × (1/6)² × 5/6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les trois lancers sont trois épreuves de Bernoulli indépendantes, de succès « obtenir 1 », de probabilité 1/6. Le nombre de 1 obtenus suit ℬ(3 ; 1/6), et la probabilité de deux succès est C₃² × (1/6)² × (5/6)¹ avec C₃² = 3, soit 15/216 = 5/72 ✓. Le coefficient 3 compte les places possibles du lancer qui ne donne pas 1. Sans lui, on n'a que la probabilité d'une seule suite, par exemple 1, 1 puis un autre numéro ; et les expressions où 5/6 est au carré correspondent à un seul 1 sur les trois lancers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance trois fois de suite un dé cubique équilibré dont les six faces sont numérotées de 1 à 6. Quelle est la probabilité que la face numérotée 1 apparaisse au moins une fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5/6)³"
+        },
+        {
+          "id": "b",
+          "text": "1 − (1/6)³"
+        },
+        {
+          "id": "c",
+          "text": "1 − (5/6)³"
+        },
+        {
+          "id": "d",
+          "text": "(1/6)³"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'événement contraire de « la face 1 apparaît au moins une fois » est « elle n'apparaît jamais », de probabilité (5/6)³ par indépendance des lancers. La probabilité cherchée est donc 1 − 125/216 = 91/216 ✓. (5/6)³ est la probabilité de ne jamais obtenir 1 ; (1/6)³ celle d'obtenir 1 aux trois lancers ; et 1 − (1/6)³ celle de ne pas obtenir 1 aux trois lancers à la fois.",
+      "difficulty": 2
+    }
+  ]
+}

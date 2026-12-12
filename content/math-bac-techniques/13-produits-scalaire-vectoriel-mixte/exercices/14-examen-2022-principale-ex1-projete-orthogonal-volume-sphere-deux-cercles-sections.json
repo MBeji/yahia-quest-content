@@ -1,0 +1,190 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 1 ⭐⭐⭐ : projeté orthogonal, volume, sphère, sections planes et plans sécants",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit le plan P d'équation x + y + z + 3 = 0, de vecteur normal N⃗(1 ; 1 ; 1), et les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0), E(1 ; 0 ; 2) et H(−1 ; −2 ; 0). On a HE⃗ = 2N⃗. Pourquoi H est-il le projeté orthogonal de E sur P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H ∈ P et HE⃗ est colinéaire à N⃗"
+        },
+        {
+          "id": "b",
+          "text": "HE⃗ est colinéaire à N⃗"
+        },
+        {
+          "id": "c",
+          "text": "H ∈ P et HE⃗ est orthogonal à AB⃗",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "d",
+          "text": "H ∈ P et H est équidistant de A et de B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le projeté orthogonal de E sur P est le point H du plan tel que (EH) soit perpendiculaire à P. Ici −1 − 2 + 0 + 3 = 0, donc H ∈ P, et HE⃗ = 2N⃗ est colinéaire au vecteur normal ✓. Le piège courant est d'oublier l'une des deux conditions : HE⃗ colinéaire à N⃗ ne suffit pas si H n'est pas dans P, et l'orthogonalité à AB⃗ seule ne donne qu'une direction du plan. Que H soit à égale distance de A et de B (HA = HB = √2) est vrai, mais ne dit rien de la direction de (EH).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0) et C(1 ; 1 ; −5). Calcule l'aire du triangle ABC, en unités d'aire. Donne la valeur décimale arrondie au centième.",
+      "answerKey": {
+        "value": 1.73,
+        "tolerance": 0.01
+      },
+      "explanation": "On a AB⃗(−1 ; 0 ; 1) et AC⃗(2 ; 2 ; −4), d'où AB⃗ ∧ AC⃗ = (0 × (−4) − 1 × 2 ; 1 × 2 − (−1) × (−4) ; (−1) × 2 − 0 × 2) = (−2 ; −2 ; −2) = −2N⃗, avec N⃗(1 ; 1 ; 1). Ce vecteur n'est pas nul : A, B et C ne sont pas alignés. L'aire du triangle vaut la moitié de sa norme : ‖AB⃗ ∧ AC⃗‖/2 = 2√3/2 = √3 ≈ 1,73 ✓. Le piège courant est d'oublier la moitié : 2√3 ≈ 3,46 est l'aire du parallélogramme construit sur AB⃗ et AC⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; −1), B(−2 ; −1 ; 0), C(1 ; 1 ; −5) et E(1 ; 0 ; 2). Quel est le volume du tétraèdre EABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a AB⃗(−1 ; 0 ; 1), AC⃗(2 ; 2 ; −4) et AB⃗ ∧ AC⃗ = (0 − 2 ; 2 − 4 ; −2 − 0) = (−2 ; −2 ; −2). Avec AE⃗(2 ; 1 ; 3), le produit mixte vaut −4 − 2 − 6 = −12, et V = |−12|/6 = 2 ✓. Le piège courant est d'oublier la moitié de l'aire du triangle ABC dans V = (1/3) × aire × hauteur : cela revient à diviser le produit mixte par 3 au lieu de 6, ce qui donne 4. La valeur 12 oublie la division par 6 ; 1 divise une fois de trop par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 2x − 4z − 9 = 0. Quelle est la nature de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la sphère de centre (1 ; 0 ; 2) et de rayon √14"
+        },
+        {
+          "id": "b",
+          "text": "la sphère de centre (1 ; 0 ; 2) et de rayon 3"
+        },
+        {
+          "id": "c",
+          "text": "la sphère de centre (−1 ; 0 ; −2) et de rayon √14"
+        },
+        {
+          "id": "d",
+          "text": "la sphère de centre (−1 ; 0 ; −2) et de rayon 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : (x − 1)² − 1 + y² + (z − 2)² − 4 − 9 = 0, soit (x − 1)² + y² + (z − 2)² = 14 : sphère de centre (1 ; 0 ; 2) et de rayon √14 ✓. Le piège courant est de prendre la constante pour R², ce qui donne le rayon √9 = 3, ou de lire le centre avec les signes des coefficients, (−1 ; 0 ; −2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S d'équation x² + y² + z² − 2x − 4z − 9 = 0 coupe le plan P d'équation x + y + z + 3 = 0 suivant le cercle ζ₁ de centre H(−1 ; −2 ; 0) et de rayon √2. Quel argument prouve que A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0) sont sur ζ₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, B ∈ P et HA = HB = √2"
+        },
+        {
+          "id": "b",
+          "text": "A et B appartiennent tous deux à P"
+        },
+        {
+          "id": "c",
+          "text": "HA = HB, car H est équidistant de A et B"
+        },
+        {
+          "id": "d",
+          "text": "A et B sont à la même distance du centre de S"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un point est sur ζ₁ s'il est dans P et à distance √2 de H. A donne −1 − 1 − 1 + 3 = 0 et B donne −2 − 1 + 0 + 3 = 0 ; HA⃗(0 ; 1 ; −1) et HB⃗(−1 ; 1 ; 0) donnent HA = HB = √2 ✓. Le piège courant est de ne vérifier qu'une condition : être dans P ne place pas sur le cercle, et HA = HB sans la valeur √2 non plus. Être à la même distance du centre de S place A et B sur une même sphère de ce centre, pas dans P.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit le plan P d'équation x + y + z + 3 = 0, de vecteur normal N⃗(1 ; 1 ; 1), et Q le plan d'équation x − 5y + z − 3 = 0. Pourquoi P et Q se coupent-ils suivant la droite (AB), avec A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P et Q sont distincts et contiennent A et B"
+        },
+        {
+          "id": "b",
+          "text": "A et B appartiennent à P et à Q"
+        },
+        {
+          "id": "c",
+          "text": "N⃗ . (1 ; −5 ; 1) ≠ 0, donc P et Q sont sécants"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; −5 ; 1) est orthogonal à AB⃗"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A et B sont dans P (−3 + 3 = 0 et −3 + 3 = 0) et dans Q (−1 + 5 − 1 − 3 = 0 et −2 + 5 + 0 − 3 = 0). Les vecteurs normaux (1 ; 1 ; 1) et (1 ; −5 ; 1) ne sont pas colinéaires, donc P et Q sont distincts et sécants ; leur intersection est une droite qui contient A et B : c'est (AB) ✓. Le piège courant est de s'arrêter à l'un des deux faits : deux points communs ne suffisent pas si les plans pouvaient être confondus, et des plans sécants ne disent pas suivant quelle droite. L'orthogonalité de (1 ; −5 ; 1) avec AB⃗ dit seulement que (AB) est parallèle à Q.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 2x − 4z − 9 = 0. Soit Q le plan d'équation x − 5y + z − 3 = 0. Quelle est l'intersection de S et de Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle de centre (1 ; 0 ; 2) et de rayon √14"
+        },
+        {
+          "id": "b",
+          "text": "le cercle de centre (1 ; 0 ; 2) et de rayon √2"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de centre (−1 ; −2 ; 0) et de rayon √14"
+        },
+        {
+          "id": "d",
+          "text": "le cercle de centre (−1 ; −2 ; 0) et de rayon √2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S est la sphère de centre (1 ; 0 ; 2) et de rayon √14. Ce centre est dans Q : 1 − 0 + 2 − 3 = 0. La distance du centre au plan est nulle : Q coupe S suivant un grand cercle, de même centre (1 ; 0 ; 2) et de même rayon √14 ✓. Le piège courant est de reprendre le cercle obtenu avec le plan x + y + z + 3 = 0, de centre (−1 ; −2 ; 0) et de rayon √2 : ce point n'est pas dans Q (−1 + 10 + 0 − 3 ≠ 0).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S d'équation x² + y² + z² − 2x − 4z − 9 = 0 contient les points A(−1 ; −1 ; −1) et B(−2 ; −1 ; 0). Elle coupe le plan P d'équation x + y + z + 3 = 0 suivant un cercle ζ₁ et le plan Q d'équation x − 5y + z − 3 = 0 suivant un cercle ζ₂ ; les plans P et Q se coupent suivant la droite (AB). Quelle est l'intersection de ζ₁ et ζ₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les deux points A et B"
+        },
+        {
+          "id": "b",
+          "text": "le seul point A"
+        },
+        {
+          "id": "c",
+          "text": "le cercle ζ₁ tout entier"
+        },
+        {
+          "id": "d",
+          "text": "aucun point"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un point commun à ζ₁ et ζ₂ est sur S, dans P et dans Q, donc sur S et sur la droite (AB). Une droite coupe une sphère en deux points au plus ; A et B sont sur S et sur (AB) : ζ₁ ∩ ζ₂ = {A ; B} ✓. Le piège courant est de croire que deux cercles d'une même sphère se coupent en un seul point, ou qu'ils sont confondus : ils sont dans deux plans distincts, leurs points communs sont sur la droite commune à ces plans.",
+      "difficulty": 3
+    }
+  ]
+}

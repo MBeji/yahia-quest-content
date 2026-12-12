@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 2 ⭐⭐ : loi exponentielle, espérance et loi binomiale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Pour gérer sa production, une usine exploite un programme installé sur ses 100 ordinateurs de mêmes caractéristiques. La durée de vie X, en années, d'un ordinateur avant la première panne de matériel est une variable aléatoire qui suit la loi exponentielle de paramètre λ = 0,214. Quelle est l'espérance E(X), arrondie au centième, et que signifie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E(X) ≈ 21,84 : en moyenne, la première panne de matériel survient après environ 21,84 années"
+        },
+        {
+          "id": "b",
+          "text": "E(X) ≈ 21,84 : chaque ordinateur tombe en panne de matériel au bout de 21,84 années exactement"
+        },
+        {
+          "id": "c",
+          "text": "E(X) ≈ 4,67 : en moyenne, la première panne de matériel survient après environ 4,67 années"
+        },
+        {
+          "id": "d",
+          "text": "E(X) ≈ 4,67 : chaque ordinateur tombe en panne de matériel au bout de 4,67 années exactement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour la loi exponentielle de paramètre λ, E(X) = 1/λ = 1/0,214 ≈ 4,67. C'est une durée moyenne : sur un grand nombre d'ordinateurs, la première panne de matériel survient en moyenne après environ 4,67 années de fonctionnement ✓. 21,84 ≈ 1/0,214² est 1/λ², la variance V(X), pas l'espérance. Et une espérance ne fixe pas la date de chaque panne : la durée de vie reste aléatoire, certains ordinateurs tombent en panne bien avant 4,67 années, d'autres bien après.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une usine exploite un programme de gestion de production sur ses 100 ordinateurs fonctionnels. Un ordinateur peut subir une panne de déprogrammation, qui ne survient qu'à la suite d'une mise à jour de son programme, avec la probabilité 0,03. L'entreprise met à jour le programme de ses 100 ordinateurs de façon indépendante d'un ordinateur à l'autre ; Y est le nombre d'ordinateurs en panne de déprogrammation. Pourquoi Y suit-elle une loi binomiale, et de quels paramètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 épreuves de Bernoulli indépendantes de succès « panne de déprogrammation » : ℬ(100 ; 0,97)"
+        },
+        {
+          "id": "b",
+          "text": "100 épreuves de Bernoulli indépendantes de succès « aucune panne » : ℬ(100 ; 0,97)"
+        },
+        {
+          "id": "c",
+          "text": "100 épreuves de Bernoulli indépendantes de succès « aucune panne » : ℬ(100 ; 0,03)"
+        },
+        {
+          "id": "d",
+          "text": "100 épreuves de Bernoulli indépendantes de succès « panne de déprogrammation » : ℬ(100 ; 0,03)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque mise à jour est une épreuve de Bernoulli dont le succès est « l'ordinateur subit une panne de déprogrammation », de probabilité 0,03. Les 100 mises à jour sont identiques et indépendantes, et Y compte les succès : Y suit la loi binomiale de paramètres n = 100 et p = 0,03 ✓. Avec 0,97, on donne au succès « panne » la probabilité de l'échec. Le succès « aucune panne », de probabilité 0,97, compte les ordinateurs restés fonctionnels, c'est-à-dire 100 − Y et non Y.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour gérer sa production, une usine exploite un programme installé sur ses 100 ordinateurs de mêmes caractéristiques. La durée de vie X, en années, d'un ordinateur avant la première panne de matériel est une variable aléatoire qui suit la loi exponentielle de paramètre λ = 0,214. Quelle est la probabilité, arrondie au millième, qu'un ordinateur de l'usine n'ait aucune panne de matériel au cours des 5 premières années de fonctionnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,073"
+        },
+        {
+          "id": "b",
+          "text": "0,343"
+        },
+        {
+          "id": "c",
+          "text": "0,657"
+        },
+        {
+          "id": "d",
+          "text": "0,807"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Aucune panne de matériel pendant les 5 premières années » est l'événement X > 5. Pour la loi exponentielle, p(X > t) = e^(−λt), donc p(X > 5) = e^(−0,214 × 5) = e^(−1,07) ≈ 0,343 ✓. 0,657 ≈ 1 − e^(−1,07) est p(X ≤ 5), la probabilité d'une panne avant 5 ans ; 0,807 ≈ e^(−0,214) ne regarde que la première année ; et 0,073 ≈ 0,214 × e^(−1,07) est la valeur de la densité en 5, qui n'est pas une probabilité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour gérer sa production, une usine exploite un programme installé sur ses 100 ordinateurs de mêmes caractéristiques. La durée de vie X, en années, d'un ordinateur avant la première panne de matériel est une variable aléatoire qui suit la loi exponentielle de paramètre λ = 0,214. Combien d'ordinateurs, sur les 100 de l'usine, peut-on estimer sans aucune panne de matériel au cours des 5 premières années ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "66"
+        },
+        {
+          "id": "d",
+          "text": "81"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque ordinateur passe les 5 premières années sans panne de matériel avec la probabilité p(X > 5) = e^(−0,214 × 5) = e^(−1,07) ≈ 0,343. Sur 100 ordinateurs, on peut donc en estimer environ 100 × 0,343, soit 34 ✓. 66 compte au contraire ceux qui tombent en panne avant 5 ans ; 81 ≈ 100 × e^(−0,214) ne regarde que la première année ; et 21 ≈ 100 × 0,214 multiplie par le paramètre au lieu d'utiliser e^(−λt).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine exploite un programme de gestion de production sur ses 100 ordinateurs fonctionnels. Un ordinateur peut subir une panne de déprogrammation, qui ne survient qu'à la suite d'une mise à jour de son programme, avec la probabilité 0,03. L'entreprise met à jour le programme de ses 100 ordinateurs de façon indépendante d'un ordinateur à l'autre ; Y est le nombre d'ordinateurs en panne de déprogrammation. Quelle est la probabilité, arrondie au millième, qu'aucun ordinateur ne soit en panne de déprogrammation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,048"
+        },
+        {
+          "id": "b",
+          "text": "0,147"
+        },
+        {
+          "id": "c",
+          "text": "0,952"
+        },
+        {
+          "id": "d",
+          "text": "0,970"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Y suit la loi binomiale ℬ(100 ; 0,03), donc p(Y = 0) = C₁₀₀⁰ × 0,03⁰ × 0,97¹⁰⁰ = 0,97¹⁰⁰ ≈ 0,048 ✓. 0,952 ≈ 1 − 0,97¹⁰⁰ est la probabilité qu'au moins un ordinateur soit en panne ; 0,147 ≈ 100 × 0,03 × 0,97⁹⁹ est p(Y = 1) ; et 0,970 est la probabilité qu'un seul ordinateur échappe à la panne, pas les 100.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine exploite un programme de gestion de production sur ses 100 ordinateurs fonctionnels. Un ordinateur peut subir une panne de déprogrammation, qui ne survient qu'à la suite d'une mise à jour de son programme, avec la probabilité 0,03. L'entreprise met à jour le programme de ses 100 ordinateurs de façon indépendante d'un ordinateur à l'autre ; Y est le nombre d'ordinateurs en panne de déprogrammation. Sur les 100 ordinateurs, combien, en moyenne, ont une panne de déprogrammation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,71"
+        },
+        {
+          "id": "b",
+          "text": "2,91"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "97"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Y suit la loi binomiale ℬ(100 ; 0,03), dont l'espérance est E(Y) = np = 100 × 0,03. En moyenne, 3 ordinateurs sur 100 ont une panne de déprogrammation ✓. 97 compte les ordinateurs sans panne ; 2,91 = 100 × 0,03 × 0,97 est la variance np(1 − p) ; et 1,71 ≈ √2,91 est l'écart-type.",
+      "difficulty": 2
+    }
+  ]
+}

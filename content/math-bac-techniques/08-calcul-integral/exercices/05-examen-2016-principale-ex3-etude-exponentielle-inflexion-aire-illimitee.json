@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 3 ⭐⭐⭐ : étude de x ↦ (x + 1)e^(1−x), point d'inflexion et aire d'un domaine illimité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nAu voisinage de −∞, quelle est la limite de f(x)/x et quelle branche infinie (C) présente-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞, d'où une branche parabolique de direction (O, i)"
+        },
+        {
+          "id": "b",
+          "text": "−∞, d'où une branche parabolique de direction (O, j)"
+        },
+        {
+          "id": "c",
+          "text": "−∞, d'où une branche parabolique de direction (O, i)"
+        },
+        {
+          "id": "d",
+          "text": "+∞, d'où une branche parabolique de direction (O, j)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x ≠ 0, f(x)/x = (1 + 1/x)e^(1−x). Quand x → −∞, 1 + 1/x → 1 et 1 − x → +∞, donc e^(1−x) → +∞ : f(x)/x → +∞ ✓. Une limite infinie de f(x)/x donne une branche parabolique de direction (O, j), celle de l'axe des ordonnées. Le signe −∞ vient d'un raisonnement sur x seul, alors que le quotient (x + 1)/x tend vers 1, positif. Le piège courant est de répondre (O, i) : cette direction-là correspond à f(x)/x → 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nVers quoi tend f(x) quand x tend vers +∞, et qu'en déduit-on pour (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, et la droite d'équation y = 1 est asymptote horizontale"
+        },
+        {
+          "id": "b",
+          "text": "e, et la droite d'équation y = e est asymptote horizontale"
+        },
+        {
+          "id": "c",
+          "text": "0, et la droite d'équation y = 0 est asymptote horizontale"
+        },
+        {
+          "id": "d",
+          "text": "+∞, sans asymptote horizontale"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On écrit f(x) = x e^(1−x) + e^(1−x) = e·x e^(−x) + e^(1−x). Quand x → +∞, x e^(−x) → 0 (croissances comparées) et e^(1−x) → 0 : f(x) → 0 ✓ : la droite d'équation y = 0, l'axe des abscisses, est asymptote horizontale à (C). La valeur e est f(0), une image et non une limite ; c'est aussi ce que l'on obtient en croyant que x e^(−x) tend vers 1. La valeur 1 est e^(1−x) pris en x = 1, encore une image. Le piège courant est de croire que le facteur x + 1, qui tend vers +∞, impose une limite infinie : l'exponentielle e^(1−x) tend vers 0 plus vite que x ne grandit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que, pour tout réel x, f′(x) = −x e^(1−x). Quelles sont les variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur ]−∞ ; 0] puis décroissante sur [0 ; +∞[, de maximum f(0) = 1"
+        },
+        {
+          "id": "b",
+          "text": "f est croissante sur ]−∞ ; 0] puis décroissante sur [0 ; +∞[, de maximum f(0) = e"
+        },
+        {
+          "id": "c",
+          "text": "f est décroissante sur ]−∞ ; 0] puis croissante sur [0 ; +∞[, de minimum f(0) = e"
+        },
+        {
+          "id": "d",
+          "text": "f est décroissante sur ]−∞ ; 0] puis croissante sur [0 ; +∞[, de minimum f(0) = 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme e^(1−x) > 0, f′(x) = −x e^(1−x) a le signe de −x : positif sur ]−∞ ; 0[, négatif sur ]0 ; +∞[. Donc f est croissante sur ]−∞ ; 0] puis décroissante sur [0 ; +∞[, et son maximum vaut f(0) = (0 + 1)e^(1−0) = e ✓. La valeur 1 oublie que l'exposant en 0 vaut 1 − 0 = 1, et non 0. Le piège courant est de lire le signe de x au lieu de celui de −x, ce qui renverse tout le tableau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que f′(x) = −x e^(1−x). La courbe (C) admet un point d'inflexion I. Quelles sont ses coordonnées, et quelle est une équation de la tangente T à (C) en I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(1 ; 2) et T : y = −x + 2"
+        },
+        {
+          "id": "b",
+          "text": "I(−1 ; 0) et T : y = e²x + e²"
+        },
+        {
+          "id": "c",
+          "text": "I(−1 ; 0) et T : y = e²x"
+        },
+        {
+          "id": "d",
+          "text": "I(1 ; 2) et T : y = −x + 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f″(x) = −e^(1−x) − x·(−e^(1−x)) = (x − 1)e^(1−x) : elle s'annule en 1 en changeant de signe, donc I(1 ; f(1)) = I(1 ; 2) est un point d'inflexion. Avec f′(1) = −1, T : y = −1·(x − 1) + 2, soit y = −x + 3 ✓. Le point I(−1 ; 0) vient d'une dérivée de e^(1−x) prise égale à e^(1−x), sans le facteur −1 de la composée ; et y = −x + 2 écrit y = f′(1)x + f(1), sans le décalage (x − 1). Le piège courant est justement ce facteur −1 : la dérivée de e^(1−x) est −e^(1−x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nPour α > −1, on pose I(α) = ∫ de −1 à α de f(x) dx. Quelle interprétation graphique peut-on donner de I(α) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aire de la partie limitée par (C), l'axe des abscisses et les droites x = −1 et x = α, car f(x) ≥ 0 sur [−1 ; α]"
+        },
+        {
+          "id": "b",
+          "text": "L'aire de la partie limitée par (C), l'axe des abscisses et les droites x = −1 et x = α, car f est continue sur [−1 ; α]"
+        },
+        {
+          "id": "c",
+          "text": "L'aire de la partie limitée par (C), l'axe des ordonnées et les droites y = −1 et y = α, car f(x) ≥ 0 sur [−1 ; α]"
+        },
+        {
+          "id": "d",
+          "text": "L'aire de la partie limitée par (C), l'axe des ordonnées et les droites y = −1 et y = α, car f est continue sur [−1 ; α]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [−1 ; α], x + 1 ≥ 0 et e^(1−x) > 0, donc f(x) ≥ 0 : l'intégrale d'une fonction continue positive est l'aire, en u.a, de la partie limitée par (C), l'axe des abscisses et les droites x = −1 et x = α ✓. La continuité assure seulement que l'intégrale existe ; c'est la positivité qui en fait une aire. Le piège courant est de prendre les bornes de l'intégrale pour des ordonnées : −1 et α sont des valeurs de x, donc des droites verticales.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nSachant que f est la somme de sa dérivée seconde f″ et de 2e^(1−x), on cherche une primitive de f. Laquelle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ f′(x) + 2e^(1−x)"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ f(x) − 2e^(1−x)"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ f′(x) − 2e^(1−x)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ f(x) + 2e^(1−x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de f″ est f′, et une primitive de e^(1−x) est −e^(1−x), puisque la dérivée de −e^(1−x) est −(−e^(1−x)) = e^(1−x). Donc F(x) = f′(x) − 2e^(1−x) ✓. Prendre f au lieu de f′ revient à « primitiver » deux fois f″. Le piège courant est d'oublier le signe moins : la primitive de e^(1−x) n'est pas e^(1−x), car dériver la composée fait apparaître le facteur −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que f′(x) = −x e^(1−x) et que f(x) = f″(x) + 2e^(1−x). Pour α > −1, on note I(α) = ∫ de −1 à α de f(x) dx. Quelle est la limite de I(α) quand α tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e²"
+        },
+        {
+          "id": "c",
+          "text": "3e²"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec la primitive F(x) = f′(x) − 2e^(1−x) = −(x + 2)e^(1−x), on a F(−1) = −e² et I(α) = F(α) − F(−1) = e² − (α + 2)e^(1−α). Quand α → +∞, (α + 2)e^(1−α) → 0 (croissances comparées), donc I(α) → e² ✓ : la partie illimitée comprise entre (C) et l'axe des abscisses, à droite de x = −1, a une aire finie égale à e² u.a. La valeur 3e² vient d'un f′(−1) pris égal à −e² au lieu de e² ; 0 confond la limite de f avec celle de l'intégrale. Le piège courant est de croire qu'un domaine illimité a forcément une aire infinie.",
+      "difficulty": 3
+    }
+  ]
+}

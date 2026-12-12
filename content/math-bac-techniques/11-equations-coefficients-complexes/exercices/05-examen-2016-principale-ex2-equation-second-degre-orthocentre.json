@@ -1,0 +1,181 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 2 ⭐⭐⭐ : Équation du second degré, forme exponentielle et orthocentre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z² − (1 + i√3)z − 2 + 2i√3 = 0\nQue vaut son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = 6 − 8i√3",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "b",
+          "text": "Δ = 6 − 6i√3"
+        },
+        {
+          "id": "c",
+          "text": "Δ = 12 − 8i√3"
+        },
+        {
+          "id": "d",
+          "text": "Δ = 12 − 6i√3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ici a = 1, b = −(1 + i√3) et c = −2 + 2i√3. On a b² = (1 + i√3)² = 1 + 2i√3 + 3i² = −2 + 2i√3 et −4ac = 8 − 8i√3. Donc Δ = −2 + 2i√3 + 8 − 8i√3 = 6 − 6i√3 ✓. Le piège courant : écrire (i√3)² = +3 en oubliant que i² = −1 donne b² = 4 + 2i√3, puis Δ = 12 − 6i√3 ; oublier le double produit 2i√3 donne b² = −2, puis Δ = 6 − 8i√3 ; commettre les deux fautes donne b² = 4, puis Δ = 12 − 8i√3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe, B est le point d'affixe b = −1 + i√3 et C le point d'affixe c = b̄, conjugué de b. Quelle est la forme exponentielle de c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c = 2e^(−i2π/3)"
+        },
+        {
+          "id": "b",
+          "text": "c = 4e^(i2π/3)"
+        },
+        {
+          "id": "c",
+          "text": "c = 2e^(i2π/3)"
+        },
+        {
+          "id": "d",
+          "text": "c = 4e^(−i2π/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a |b| = √(1 + 3) = 2, et un argument θ de b vérifie cos θ = −1/2 et sin θ = √3/2, donc θ = 2π/3 et b = 2e^(i2π/3). Le conjugué a le même module et un argument opposé : c = 2e^(−i2π/3) ✓, c'est-à-dire c = −1 − i√3. Le piège courant : oublier de changer le signe de l'argument redonne b lui-même, 2e^(i2π/3) ; 4e^(−i2π/3) garde pour module la somme des carrés 1 + 3 = 4, sans en prendre la racine carrée ; cumuler ces deux fautes donne 4e^(i2π/3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). (C) est le cercle de centre O passant par le point A d'affixe 2 ; B et C sont les points d'affixes b = −1 + i√3 et c = b̄. Pourquoi B et C appartiennent-ils au cercle (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que b + c = −2 est un réel"
+        },
+        {
+          "id": "b",
+          "text": "Parce que b − c = 2i√3 est un imaginaire pur"
+        },
+        {
+          "id": "c",
+          "text": "Parce que |b| = |c| = 2, qui est le rayon OA"
+        },
+        {
+          "id": "d",
+          "text": "Parce que B et C sont symétriques par rapport à l'axe des réels"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le cercle (C) a pour centre O et pour rayon OA = |2| = 2. Or |b| = √((−1)² + (√3)²) = 2 et |c| = |b̄| = |b| = 2 : OB = OC = 2, donc B et C sont sur (C) ✓. Le piège courant : les trois autres faits sont vrais mais ne disent rien de la distance à O. Une somme réelle ou une différence imaginaire pure traduisent seulement que B et C sont symétriques par rapport à l'axe des réels, et deux points symétriques peuvent être à n'importe quelle distance de O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, (C) est le cercle de centre O passant par le point A d'affixe 2. Comment construire le point B d'affixe b = −1 + i√3, qui appartient à (C) ?\n<svg viewBox=\"0 0 240.0 240.0\"><title>Repère orthonormé direct et cercle (C) de centre O passant par le point A d'affixe 2</title><path d=\"M18.0 120.0 H222.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M120.0 222.0 V18.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M222.0 120.0 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M120.0 18.0 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><path d=\"M52.0 117.0 V123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"52.0\" y=\"135.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><path d=\"M86.0 117.0 V123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"86.0\" y=\"135.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><path d=\"M154.0 117.0 V123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"154.0\" y=\"135.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><path d=\"M188.0 117.0 V123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"188.0\" y=\"135.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M117.0 188.0 H123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"114.0\" y=\"191.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><path d=\"M117.0 154.0 H123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"114.0\" y=\"157.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><path d=\"M117.0 86.0 H123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"114.0\" y=\"89.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><path d=\"M117.0 52.0 H123.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"114.0\" y=\"55.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"115.0\" y=\"135.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><circle cx=\"120.0\" cy=\"120.0\" r=\"68.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"188.0\" cy=\"120.0\" r=\"3.5\" fill=\"#b45309\"/><text x=\"194.0\" y=\"114.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"60.5\" y=\"60.5\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "B est l'intersection de (C) et de la droite d'équation x = 1, au-dessus de l'axe des abscisses"
+        },
+        {
+          "id": "b",
+          "text": "B est l'intersection de (C) et de la droite d'équation x = −1, au-dessous de l'axe des abscisses"
+        },
+        {
+          "id": "c",
+          "text": "B est l'intersection de (C) et de la droite d'équation x = 1, au-dessous de l'axe des abscisses"
+        },
+        {
+          "id": "d",
+          "text": "B est l'intersection de (C) et de la droite d'équation x = −1, au-dessus de l'axe des abscisses"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le point B a pour abscisse −1 et pour ordonnée √3 > 0. Comme B est sur (C), on le construit à l'intersection de (C) et de la droite verticale x = −1, du côté des ordonnées positives ✓ (contrôle : 1 + 3 = 4 = 2²). Le piège courant : le point de (C) situé sur x = −1 au-dessous de l'axe a pour affixe −1 − i√3, c'est le conjugué de b ; prendre x = 1 place le point 1 + i√3 ; cumuler les deux erreurs, x = 1 au-dessous de l'axe, place le point 1 − i√3, autre point de (C) qui n'est pas B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C sont les points d'affixes 2, b = −1 + i√3 et c = −1 − i√3. On sait que le quotient 2/(c − b) est un imaginaire pur non nul. Qu'en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(OA) ⊥ (BC)"
+        },
+        {
+          "id": "b",
+          "text": "(OA) // (BC)"
+        },
+        {
+          "id": "c",
+          "text": "OA = BC"
+        },
+        {
+          "id": "d",
+          "text": "(AC) ⊥ (BC)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nombre 2 = 2 − 0 est l'affixe du vecteur OA⃗ et c − b celle du vecteur BC⃗. Un quotient imaginaire pur non nul signifie que (BC⃗, OA⃗) = π/2 (mod π) : les droites (OA) et (BC) sont perpendiculaires ✓. Le piège courant : un quotient RÉEL traduirait le parallélisme, pas un imaginaire pur ; l'égalité des longueurs demanderait un quotient de module 1, or |c − b| = |−2i√3| = 2√3 ≠ 2 ; enfin le quotient ne fait pas intervenir le vecteur AC⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C sont les points d'affixes 2, −1 + i√3 et −1 − i√3, et le sujet a établi deux relations de perpendicularité entre une droite passant par O et un côté du triangle ABC. Quel argument, valable dans n'importe quel triangle, établit que O est l'orthocentre du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O est sur deux médiatrices du triangle ABC",
+          "misconceptionTag": "math.geo.droites-remarquables-confondues"
+        },
+        {
+          "id": "b",
+          "text": "O est sur une hauteur du triangle ABC"
+        },
+        {
+          "id": "c",
+          "text": "O est sur deux hauteurs du triangle ABC"
+        },
+        {
+          "id": "d",
+          "text": "O est à l'intérieur du triangle ABC"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois hauteurs d'un triangle sont concourantes en son orthocentre : un point situé sur deux hauteurs est donc l'orthocentre ✓. Ici, les deux relations de perpendicularité établies par le sujet placent O sur deux des hauteurs du triangle ABC. Le piège courant : être sur deux médiatrices caractérise le centre du cercle circonscrit, qui n'est pas en général l'orthocentre ; une seule hauteur ne suffit pas, elle contient une infinité de points ; être à l'intérieur du triangle est vrai de bien des points. Ici le triangle ABC est équilatéral : ses droites remarquables se confondent, d'où l'exigence d'un argument valable dans tout triangle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "B et C sont les points d'affixes b = −1 + i√3 et c = −1 − i√3. Que vaut le quotient c/(b − 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "b",
+          "text": "1/2 + i√3/3"
+        },
+        {
+          "id": "c",
+          "text": "−i√3"
+        },
+        {
+          "id": "d",
+          "text": "i√3/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a b − 2 = −3 + i√3. On multiplie numérateur et dénominateur par le conjugué −3 − i√3 : c/(b − 2) = (−1 − i√3)(−3 − i√3)/((−3)² + (√3)²) = (3 + i√3 + 3i√3 − 3)/12 = 4i√3/12 = i√3/3 ✓. C'est un imaginaire pur. Le piège courant : calculer b + 2 = 1 + i√3 au lieu de b − 2 donne c/(b + 2) = −1 ; prendre i² = 1 dans le développement donne (6 + 4i√3)/12 = 1/2 + i√3/3 ; calculer le quotient inverse (b − 2)/c donne 3/(i√3) = −i√3.",
+      "difficulty": 3
+    }
+  ]
+}

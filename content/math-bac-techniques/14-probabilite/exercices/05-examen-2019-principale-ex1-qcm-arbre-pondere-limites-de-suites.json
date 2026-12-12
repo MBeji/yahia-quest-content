@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 1 ⭐⭐ : QCM, arbre pondéré, probabilité conditionnelle et limites de suites",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit Ω un univers fini et p une probabilité sur l'ensemble des parties de Ω. Deux événements A et B sont décrits par l'arbre pondéré ci-dessous. Dans cet arbre, que désigne le réel 0,4 ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré : A de probabilité 0,2, puis B avec 0,4 et B̅ avec 0,6 ; A̅ de probabilité 0,8, puis B avec 0,7 et B̅ avec 0,3</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"55.0\" y=\"119.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A̅</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,7</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,3</text><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(B)"
+        },
+        {
+          "id": "b",
+          "text": "p(B/A)"
+        },
+        {
+          "id": "c",
+          "text": "p(B ∩ A)"
+        },
+        {
+          "id": "d",
+          "text": "p(A/B)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans un arbre pondéré, une branche du second niveau porte la probabilité de l'événement qu'elle atteint sachant les événements déjà parcourus sur le chemin. La branche qui va de A à B porte donc la probabilité de B sachant A : 0,4 désigne p(B/A) ✓. La probabilité p(B ∩ A) est celle du chemin entier, produit des deux branches 0,2 et 0,4 : elle s'écrit au bout du chemin, pas sur une branche. p(B) additionne les probabilités des deux chemins qui mènent à B. Enfin p(A/B) conditionne par B, qui n'apparaît qu'au second niveau : elle se calcule par la formule de Bayes et ne se lit sur aucune branche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit Ω un univers fini et p une probabilité sur l'ensemble des parties de Ω. Deux événements A et B sont décrits par l'arbre pondéré ci-dessous. Quelle est la valeur de p(B̅) ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré : A de probabilité 0,2, puis B avec 0,4 et B̅ avec 0,6 ; A̅ de probabilité 0,8, puis B avec 0,7 et B̅ avec 0,3</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A</text><text x=\"55.0\" y=\"119.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">A̅</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,7</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,3</text><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">B̅</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,18"
+        },
+        {
+          "id": "b",
+          "text": "0,36"
+        },
+        {
+          "id": "c",
+          "text": "0,64"
+        },
+        {
+          "id": "d",
+          "text": "0,9"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux chemins mènent à B̅ : A puis B̅, de probabilité 0,2 × 0,6 = 0,12, et A̅ puis B̅, de probabilité 0,8 × 0,3 = 0,24. A et A̅ forment une partition, donc p(B̅) = 0,12 + 0,24 = 0,36 ✓. Contrôle : p(B) = 0,2 × 0,4 + 0,8 × 0,7 = 0,64 et 0,64 + 0,36 = 1. Additionner les deux branches qui aboutissent à B̅, 0,6 + 0,3 = 0,9, oublie de les pondérer par p(A) et p(A̅) ; les multiplier, 0,6 × 0,3 = 0,18, n'a pas de sens car elles ne sont pas sur un même chemin ; et 0,64 est p(B), la probabilité de l'événement contraire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par uₙ = n e^(−n+1). Quelle est la limite de uₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "e"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit uₙ = e × n e^(−n) = e × n/eⁿ. Par croissance comparée, eˣ/x tend vers +∞ quand x tend vers +∞, donc n/eⁿ = 1/(eⁿ/n) tend vers 0, et uₙ tend vers e × 0 = 0 ✓. Le facteur n tend vers +∞, mais l'exponentielle l'emporte sur toute puissance : conclure à +∞, c'est trancher la forme indéterminée « +∞ × 0 » en faveur de n. La valeur e vient du seul facteur e^1 mis de côté, comme si n e^(−n) tendait vers 1. Enfin −∞ est la limite de l'exposant −n + 1, pas celle de e^(−n+1), qui reste strictement positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit x un réel et (vₙ) la suite définie sur ℕ* par vₙ = (−x/2)ⁿ. Pour quelles valeurs de x la suite (vₙ) tend-elle vers 0 (condition nécessaire et suffisante) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x < −2"
+        },
+        {
+          "id": "b",
+          "text": "−1 < x < 1"
+        },
+        {
+          "id": "c",
+          "text": "−2 < x < 2"
+        },
+        {
+          "id": "d",
+          "text": "x > 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(vₙ) est la suite géométrique qⁿ de raison q = −x/2. Elle tend vers 0 si et seulement si −1 < q < 1, c'est-à-dire −1 < −x/2 < 1. En multipliant par −2, ce qui renverse les inégalités, on obtient la condition −2 < x < 2 ✓. Pour x > 2, on a q < −1 et la suite n'a pas de limite ; pour x < −2, on a q > 1 et vₙ tend vers +∞. La condition −1 < x < 1 applique la condition −1 < q < 1 à x au lieu de la raison q = −x/2 : elle écarte à tort x = 1,5, pour lequel q = −0,75 et la suite tend bien vers 0.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 3 ⭐⭐⭐ : dé tétraédrique, tirage simultané ou avec remise, probabilités totales et formule de Bayes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Une boîte contient deux boules rouges et trois boules noires, indiscernables au toucher. On dispose aussi d'un dé équilibré en forme de tétraèdre régulier dont les quatre faces sont numérotées 1, 2, 2, 2 ; le résultat d'un lancer est le numéro de la face sur laquelle repose le dé. On lance le dé : si on obtient 1, on tire simultanément deux boules de la boîte ; si on obtient 2, on tire successivement et avec remise deux boules de la boîte. On note A l'événement « la face sur laquelle repose le dé porte le numéro 1 » et B l'événement « les deux boules tirées sont de même couleur ».\nQuelles sont les probabilités p(A) et p(A̅) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(A) = 1/6 et p(A̅) = 5/6"
+        },
+        {
+          "id": "b",
+          "text": "p(A) = 1/4 et p(A̅) = 3/4"
+        },
+        {
+          "id": "c",
+          "text": "p(A) = 1/3 et p(A̅) = 2/3"
+        },
+        {
+          "id": "d",
+          "text": "p(A) = 1/2 et p(A̅) = 1/2",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dé est équilibré : ses quatre faces ont la même probabilité 1/4. Une seule face porte le numéro 1, donc p(A) = 1/4 ; les trois autres portent le numéro 2, donc p(A̅) = 3/4, ce qui est bien 1 − 1/4 ✓. Les numéros 1 et 2 ne sont pas équiprobables : la réponse 1/2 leur donne la même chance alors que le 2 occupe trois faces sur quatre. La réponse 1/3 compare la face numérotée 1 aux trois autres (une contre trois) au lieu de la rapporter aux quatre faces ; et 1/6 est la probabilité d'une face d'un dé cubique, qui en a six.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une boîte contient deux boules rouges et trois boules noires, indiscernables au toucher. On dispose aussi d'un dé équilibré en forme de tétraèdre régulier dont les quatre faces sont numérotées 1, 2, 2, 2 ; le résultat d'un lancer est le numéro de la face sur laquelle repose le dé. On lance le dé : si on obtient 1, on tire simultanément deux boules de la boîte ; si on obtient 2, on tire successivement et avec remise deux boules de la boîte. On note A l'événement « la face sur laquelle repose le dé porte le numéro 1 » et B l'événement « les deux boules tirées sont de même couleur ».\nQuelles sont les probabilités conditionnelles p(B/A) et p(B/A̅) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(B/A) = 2/5 et p(B/A̅) = 2/5",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "b",
+          "text": "p(B/A) = 13/25 et p(B/A̅) = 13/25",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "p(B/A) = 2/5 et p(B/A̅) = 13/25"
+        },
+        {
+          "id": "d",
+          "text": "p(B/A) = 13/25 et p(B/A̅) = 2/5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sachant A, on tire simultanément 2 boules parmi 5 : il y a C₅² = 10 tirages équiprobables. Deux boules de même couleur sont deux rouges (C₂² = 1 façon) ou deux noires (C₃² = 3 façons), donc p(B/A) = 4/10 = 2/5. Sachant A̅, les deux tirages avec remise sont indépendants, avec à chaque tirage une rouge de probabilité 2/5 et une noire de probabilité 3/5 : p(B/A̅) = (2/5)² + (3/5)² = 4/25 + 9/25 = 13/25. Le bon couple est donc 2/5 sous A et 13/25 sous A̅ ✓. Le piège est d'oublier que le mode de tirage change avec le numéro : garder 2/5 sous A̅ fait comme si la boule n'était pas remise, garder 13/25 sous A comme si elle l'était, et échanger les deux valeurs confond les deux modes à la fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient deux boules rouges et trois boules noires, indiscernables au toucher. On dispose aussi d'un dé équilibré en forme de tétraèdre régulier dont les quatre faces sont numérotées 1, 2, 2, 2 ; le résultat d'un lancer est le numéro de la face sur laquelle repose le dé. On lance le dé : si on obtient 1, on tire simultanément deux boules de la boîte ; si on obtient 2, on tire successivement et avec remise deux boules de la boîte. On note A l'événement « la face sur laquelle repose le dé porte le numéro 1 » et B l'événement « les deux boules tirées sont de même couleur ».\nQuelle est la probabilité p(B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,39"
+        },
+        {
+          "id": "b",
+          "text": "0,43"
+        },
+        {
+          "id": "c",
+          "text": "0,46",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "d",
+          "text": "0,49"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sachant A, le tirage simultané de 2 boules parmi 5 donne p(B/A) = (C₂² + C₃²)/C₅² = 4/10 = 2/5 ; sachant A̅, les deux tirages avec remise donnent p(B/A̅) = (2/5)² + (3/5)² = 13/25. A et A̅ forment une partition, donc p(B) = p(A) × p(B/A) + p(A̅) × p(B/A̅) = 1/4 × 2/5 + 3/4 × 13/25 = 10/100 + 39/100 = 0,49 ✓. La moyenne simple (2/5 + 13/25)/2 = 0,46 oublie que le numéro 2 sort trois fois plus souvent que le 1 ; échanger les poids, 3/4 × 2/5 + 1/4 × 13/25 = 0,30 + 0,13, donne 0,43 ; et 0,39 ne garde que le chemin qui passe par A̅.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une boîte contient deux boules rouges et trois boules noires, indiscernables au toucher. On dispose aussi d'un dé équilibré en forme de tétraèdre régulier dont les quatre faces sont numérotées 1, 2, 2, 2 ; le résultat d'un lancer est le numéro de la face sur laquelle repose le dé. On lance le dé : si on obtient 1, on tire simultanément deux boules de la boîte ; si on obtient 2, on tire successivement et avec remise deux boules de la boîte. On note A l'événement « la face sur laquelle repose le dé porte le numéro 1 » et B l'événement « les deux boules tirées sont de même couleur ».\nLes deux boules obtenues sont de couleurs différentes. Quelle est la probabilité que la face sur laquelle repose le dé porte le numéro 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/20"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "5/17"
+        },
+        {
+          "id": "d",
+          "text": "3/5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On cherche p(A/B̅) = p(A ∩ B̅)/p(B̅). Sachant A, deux boules tirées d'un coup sont de couleurs différentes dans C₂¹ × C₃¹ = 6 tirages sur 10, donc p(B̅/A) = 3/5 et p(A ∩ B̅) = 1/4 × 3/5 = 3/20. Sachant A̅, p(B̅/A̅) = 2 × 2/5 × 3/5 = 12/25, d'où p(B̅) = 3/20 + 3/4 × 12/25 = 15/100 + 36/100 = 51/100. Ainsi p(A/B̅) = (15/100)/(51/100) = 15/51 = 5/17 ✓. 3/20 est l'intersection, qu'il fallait encore diviser par p(B̅) ; 3/5 est p(B̅/A), la probabilité conditionnelle dans l'autre sens ; 1/4 garde p(A), comme si l'information « couleurs différentes » ne changeait rien.",
+      "difficulty": 3
+    }
+  ]
+}

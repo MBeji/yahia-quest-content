@@ -1,0 +1,158 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 1 ⭐⭐⭐ : Forme canonique, cercle, argument, losange et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z² − 2(1 + i)z − 4i = 0\nOn la met sous la forme [z − (1 + i)]² = w. Quelle est la valeur de w ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "w = 4i",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "b",
+          "text": "w = 6i"
+        },
+        {
+          "id": "c",
+          "text": "w = 2 + 6i"
+        },
+        {
+          "id": "d",
+          "text": "w = 8i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a [z − (1 + i)]² = z² − 2(1 + i)z + (1 + i)², donc z² − 2(1 + i)z = [z − (1 + i)]² − (1 + i)². L'équation devient [z − (1 + i)]² = (1 + i)² + 4i. Or (1 + i)² = 1 + 2i + i² = 2i, d'où w = 6i ✓. Contrôle : [√3(1 + i)]² = 3 × 2i = 6i, ce qui donne les solutions (1 + i) ± √3(1 + i). Le piège courant : écrire (1 + i)² = 1 + i² = 0, sans le double produit, donne 4i ; prendre i² = 1 donne (1 + i)² = 2 + 2i et w = 2 + 6i ; ajouter 2(1 + i)² au lieu de (1 + i)² donne 8i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A est le point d'affixe 2i et B le point d'affixe (1 + √3)(1 + i). Quelle est la distance AB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "b",
+          "text": "2√3"
+        },
+        {
+          "id": "c",
+          "text": "2√2"
+        },
+        {
+          "id": "d",
+          "text": "√(8 + 4√3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a z_B − z_A = (1 + √3) + i(1 + √3) − 2i = (1 + √3) + i(√3 − 1). Donc AB² = (1 + √3)² + (√3 − 1)² = (4 + 2√3) + (4 − 2√3) = 8, et AB = √8 = 2√2 ✓. Le piège courant : s'arrêter à AB² = 8 en oubliant la racine carrée ; additionner les parties réelle et imaginaire, (1 + √3) + (√3 − 1) = 2√3, au lieu de prendre le module ; √(8 + 4√3) est la distance OB, pas AB.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). C est le point d'affixe z_C = (1 − √3)(1 + i). Quel est un argument de z_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/4"
+        },
+        {
+          "id": "b",
+          "text": "3π/4"
+        },
+        {
+          "id": "c",
+          "text": "−π/4"
+        },
+        {
+          "id": "d",
+          "text": "5π/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a 1 + i = √2 e^(iπ/4) et 1 − √3 < 0, donc 1 − √3 = (√3 − 1) e^(iπ). Ainsi z_C = (√3 − 1)√2 e^(i(π/4 + π)) = (√3 − 1)√2 e^(i5π/4) : un argument de z_C est 5π/4 ✓. Contrôle : les parties réelle et imaginaire de z_C valent toutes deux 1 − √3, négatives, et C est dans le quart de plan des abscisses et ordonnées négatives. Le piège courant : garder le facteur réel 1 − √3 comme s'il était positif donne π/4 ; 3π/4 et −π/4 correspondent à des points dont les deux coordonnées sont de signes contraires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, 𝒞 est le cercle de centre A d'affixe 2i passant par D d'affixe 2. Le point B de 𝒞, d'affixe z_B = (1 + √3)(1 + i), a pour argument π/4. Comment construire B à la règle et au compas ?\n<svg viewBox=\"0 0 260.0 260.0\"><title>Repère orthonormé direct, points A d'affixe 2i et D d'affixe 2, et cercle 𝒞 de centre A passant par D</title><path d=\"M18.0 178.0 H242.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M114.0 242.0 V18.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M242.0 178.0 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M114.0 18.0 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><path d=\"M50.0 175.0 V181.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"50.0\" y=\"193.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><path d=\"M82.0 175.0 V181.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"82.0\" y=\"193.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><path d=\"M146.0 175.0 V181.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"146.0\" y=\"193.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><path d=\"M178.0 175.0 V181.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"178.0\" y=\"193.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M210.0 175.0 V181.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"210.0\" y=\"193.0\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><path d=\"M111.0 210.0 H117.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108.0\" y=\"213.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><path d=\"M111.0 146.0 H117.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108.0\" y=\"149.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><path d=\"M111.0 114.0 H117.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108.0\" y=\"117.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><path d=\"M111.0 82.0 H117.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108.0\" y=\"85.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><path d=\"M111.0 50.0 H117.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108.0\" y=\"53.5\" text-anchor=\"end\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"109.0\" y=\"193.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><circle cx=\"114.0\" cy=\"114.0\" r=\"90.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"114.0\" cy=\"114.0\" r=\"3.5\" fill=\"#b45309\"/><text x=\"121.0\" y=\"108.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"178.0\" cy=\"178.0\" r=\"3.5\" fill=\"#b45309\"/><text x=\"184.0\" y=\"171.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"43.6\" y=\"40.4\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">𝒞</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l'intersection de 𝒞 et de la droite d'équation y = x, du côté des abscisses négatives"
+        },
+        {
+          "id": "b",
+          "text": "Au point de 𝒞 diamétralement opposé au point D, en traçant la droite (DA)"
+        },
+        {
+          "id": "c",
+          "text": "À l'intersection de 𝒞 et de la droite d'équation y = x, du côté des abscisses positives"
+        },
+        {
+          "id": "d",
+          "text": "À l'intersection de 𝒞 et de l'axe des imaginaires, au-dessus du point A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un argument π/4 place B sur la demi-droite issue de O qui fait un angle de π/4 avec u⃗ : c'est la partie de la droite d'équation y = x où les abscisses sont positives. B est donc à l'intersection de 𝒞 et de la droite y = x, du côté des abscisses positives ✓. Le piège courant : l'autre point d'intersection, du côté des abscisses négatives, n'a pas pour argument π/4 ; le point diamétralement opposé à D a pour affixe −2 + 4i ; le point de 𝒞 au-dessus de A sur l'axe des imaginaires a pour affixe (2 + 2√2)i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct. A, B, C et D sont les points d'affixes 2i, (1 + √3)(1 + i), (1 − √3)(1 + i) et 2, et l'on sait que B, C et D sont sur le cercle de centre A passant par D. Quel argument prouve que ABDC est un losange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[AD] et [BC] ont le même milieu, le point d'affixe 1 + i, et de plus AB = DC"
+        },
+        {
+          "id": "b",
+          "text": "AB = AC = AD : le quadrilatère ABDC a trois côtés de même longueur",
+          "misconceptionTag": "math.geo.quadrilatere-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "Les diagonales [AD] et [BC] sont perpendiculaires, et cela suffit à conclure"
+        },
+        {
+          "id": "d",
+          "text": "[AD] et [BC] ont le même milieu, le point d'affixe 1 + i, et de plus AB = AC"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le milieu de [AD] a pour affixe (2i + 2)/2 = 1 + i, et celui de [BC] a pour affixe (z_B + z_C)/2 = 2(1 + i)/2 = 1 + i : les diagonales ont le même milieu, ABDC est un parallélogramme. Comme B et C sont sur le cercle de centre A, AB = AC : deux côtés consécutifs sont égaux, c'est un losange ✓. Le piège courant : le même milieu et deux côtés opposés égaux (AB = DC) ne donnent qu'un parallélogramme ; [AD] est une diagonale de ABDC, pas un côté ; des diagonales perpendiculaires ne suffisent pas sans le parallélogramme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABDC est un losange de diagonales [AD] et [BC], avec A, B, C et D d'affixes 2i, (1 + √3)(1 + i), (1 − √3)(1 + i) et 2. Quelle est l'aire de ce losange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8√3",
+          "misconceptionTag": "math.mes.aire-losange-sans-moitie"
+        },
+        {
+          "id": "b",
+          "text": "4√3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "2√6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'aire d'un losange est le demi-produit de ses diagonales. On a AD = |2 − 2i| = √8 et BC = |z_B − z_C| = |2√3(1 + i)| = √24. Aire : (√8 × √24)/2 = √192/2 = 8√3/2 = 4√3 ✓. Le piège courant : oublier la moitié donne 8√3 ; 2√6 = √24 est la longueur de la diagonale [BC], pas une aire ; 8 = AD² est le carré d'une seule diagonale, ce n'est pas l'aire du losange.",
+      "difficulty": 3
+    }
+  ]
+}

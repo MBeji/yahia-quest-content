@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2016 · session de contrôle · Exercice 4 ⭐⭐⭐ : arbre pondéré, probabilités totales, formule de Bayes et épreuves répétées",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Lors d'une session de baccalauréat, une étude sur les élèves admis montre que 60 % des admis sont des filles, que 30 % des filles admises sont rachetées et que 45 % des garçons admis sont rachetés. On choisit au hasard un relevé de notes parmi ceux des élèves admis ; F désigne l'événement « le relevé est celui d'une fille » et R l'événement « le relevé est celui d'un élève admis avec rachat ».\nComment se traduit la donnée « 30 % des filles admises sont rachetées » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(R) = 0,3"
+        },
+        {
+          "id": "b",
+          "text": "p(R ∩ F) = 0,3"
+        },
+        {
+          "id": "c",
+          "text": "p(F/R) = 0,3"
+        },
+        {
+          "id": "d",
+          "text": "p(R/F) = 0,3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "« Parmi les filles admises » restreint l'univers aux filles : c'est une probabilité sachant F. La donnée se traduit par p(R/F) = 0,3 ✓. p(R ∩ F) serait la part des filles rachetées parmi tous les admis, produit de deux branches de l'arbre ; p(F/R) serait la part des filles parmi les élèves rachetés ; et p(R) la part des rachetés parmi tous les admis, filles et garçons confondus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lors d'une session de baccalauréat, une étude sur les élèves admis montre que 60 % des admis sont des filles, que 30 % des filles admises sont rachetées et que 45 % des garçons admis sont rachetés. On choisit au hasard un relevé de notes parmi ceux des élèves admis ; F désigne l'événement « le relevé est celui d'une fille » et R l'événement « le relevé est celui d'un élève admis avec rachat ».\nQuelle est la probabilité que le relevé choisi soit celui d'un garçon admis sans rachat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,18"
+        },
+        {
+          "id": "b",
+          "text": "0,22"
+        },
+        {
+          "id": "c",
+          "text": "0,42"
+        },
+        {
+          "id": "d",
+          "text": "0,55"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un garçon admis sans rachat correspond à l'événement F̅ ∩ R̅, et p(F̅ ∩ R̅) = p(F̅) × p(R̅/F̅). Or p(F̅) = 1 − 0,6 = 0,4 et p(R̅/F̅) = 1 − 0,45 = 0,55, d'où 0,4 × 0,55 = 0,22 ✓. 0,55 est la seule probabilité conditionnelle, non multipliée par p(F̅) ; 0,18 prend la branche « racheté » au lieu de la branche « sans rachat » ; et 0,42 = 0,6 × 0,7 suit la branche des filles au lieu de celle des garçons.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lors d'une session de baccalauréat, une étude sur les élèves admis montre que 60 % des admis sont des filles, que 30 % des filles admises sont rachetées et que 45 % des garçons admis sont rachetés. On choisit au hasard un relevé de notes parmi ceux des élèves admis ; F désigne l'événement « le relevé est celui d'une fille » et R l'événement « le relevé est celui d'un élève admis avec rachat ».\nQuelle est la probabilité p(R) que le relevé choisi soit celui d'un élève admis avec rachat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,18"
+        },
+        {
+          "id": "b",
+          "text": "0,36"
+        },
+        {
+          "id": "c",
+          "text": "0,375",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "d",
+          "text": "0,39"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F et F̅ forment une partition : p(R) = p(F) × p(R/F) + p(F̅) × p(R/F̅) = 0,6 × 0,3 + 0,4 × 0,45 = 0,18 + 0,18 = 0,36 ✓. La moyenne simple (0,3 + 0,45)/2 = 0,375 oublie que les filles sont plus nombreuses que les garçons parmi les admis ; échanger les poids, 0,4 × 0,3 + 0,6 × 0,45 = 0,12 + 0,27, donne 0,39 ; et 0,18 ne garde qu'un des deux chemins qui mènent à R.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On prélève au hasard vingt relevés de notes d'élèves admis ; leur nombre étant très grand, on assimile ce prélèvement à vingt tirages successifs avec remise. On note p la probabilité qu'un relevé tiré au hasard soit celui d'un élève admis avec rachat. Quelle est la probabilité p₁ que deux exactement de ces vingt élèves soient admis avec rachat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p² × (1 − p)¹⁸"
+        },
+        {
+          "id": "b",
+          "text": "(1 − p)² × p¹⁸"
+        },
+        {
+          "id": "c",
+          "text": "C₂₀² × p² × (1 − p)¹⁸"
+        },
+        {
+          "id": "d",
+          "text": "C₂₀² × (1 − p)² × p¹⁸"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les vingt tirages avec remise sont vingt épreuves de Bernoulli identiques et indépendantes, de succès « admis avec rachat », de probabilité p. Le nombre X de succès suit la loi binomiale ℬ(20 ; p), et p₁ = p(X = 2) = C₂₀² p² (1 − p)¹⁸ : c'est l'expression avec le coefficient C₂₀² = 190 ✓. Ce coefficient compte les façons de placer les deux succès parmi les vingt tirages. Sans lui, p² × (1 − p)¹⁸ n'est la probabilité que d'une seule suite, par exemple les deux premiers relevés avec rachat et les dix-huit autres sans. Échanger les exposants donne la probabilité de dix-huit succès et deux échecs. Avec la valeur de p tirée de l'arbre, on trouve p₁ ≈ 0,008.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On prélève au hasard vingt relevés de notes d'élèves admis ; leur nombre étant très grand, on assimile ce prélèvement à vingt tirages successifs avec remise. On note p la probabilité qu'un relevé tiré au hasard soit celui d'un élève admis avec rachat. Quelle est la probabilité p₂ qu'au moins un de ces vingt élèves soit admis avec rachat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 − p)²⁰"
+        },
+        {
+          "id": "b",
+          "text": "1 − (1 − p)²⁰"
+        },
+        {
+          "id": "c",
+          "text": "1 − p²⁰"
+        },
+        {
+          "id": "d",
+          "text": "20 × p × (1 − p)¹⁹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'événement contraire de « au moins un élève admis avec rachat » est « aucun élève admis avec rachat », c'est-à-dire X = 0, de probabilité (1 − p)²⁰ par indépendance des tirages. Donc p₂ = 1 − p(X = 0) : c'est l'expression qui retranche (1 − p)²⁰ de 1 ✓. Avec la valeur de p tirée de l'arbre, p₂ ≈ 0,9999. (1 − p)²⁰ est la probabilité qu'aucun ne soit racheté ; 1 − p²⁰ est la probabilité qu'ils ne soient pas tous rachetés ; et 20 × p × (1 − p)¹⁹ est la probabilité qu'un seul le soit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lors d'une session de baccalauréat, une étude sur les élèves admis montre que 60 % des admis sont des filles, que 30 % des filles admises sont rachetées et que 45 % des garçons admis sont rachetés. On choisit au hasard un relevé de notes parmi ceux des élèves admis ; F désigne l'événement « le relevé est celui d'une fille » et R l'événement « le relevé est celui d'un élève admis avec rachat ».\nLe relevé choisi est celui d'un élève admis avec rachat. Quelle est la probabilité que ce relevé soit celui d'un garçon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,18"
+        },
+        {
+          "id": "b",
+          "text": "0,4"
+        },
+        {
+          "id": "c",
+          "text": "0,45"
+        },
+        {
+          "id": "d",
+          "text": "0,5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche p(F̅/R) = p(F̅ ∩ R)/p(R). D'une part p(F̅ ∩ R) = 0,4 × 0,45 = 0,18 ; d'autre part p(R) = 0,6 × 0,3 + 0,18 = 0,36. Donc p(F̅/R) = 0,18/0,36 = 0,5 ✓ : parmi les élèves rachetés, il y a autant de garçons que de filles. 0,18 est l'intersection, non divisée par p(R) ; 0,45 est p(R/F̅), la probabilité conditionnelle dans l'autre sens ; et 0,4 garde p(F̅), comme si savoir que l'élève est racheté ne changeait rien.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 4 ⭐⭐⭐ : x ↦ 1 + (x − 1) ln x, position par rapport à y = x, aire par parties et suite récurrente",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit h la fonction définie sur ]0 ; +∞[ par h(x) = x − 1 + x ln x. Son tableau de variation : h tend vers −1 en 0⁺, décroît jusqu'à son minimum −(1 + e^(−2)) atteint en e^(−2), puis croît vers +∞.\nQuel est le signe de h(x) sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h(x) > 0 sur ]0 ; 1[ et h(x) < 0 sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "h(x) < 0 sur ]0 ; e^(−2)[ et h(x) > 0 sur ]e^(−2) ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "h(x) > 0 sur ]0 ; e^(−2)[ et h(x) < 0 sur ]e^(−2) ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "h(x) < 0 sur ]0 ; 1[ et h(x) > 0 sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "h(1) = 1 − 1 + 1 × ln 1 = 0. Sur ]0 ; e^(−2)], h décroît depuis −1, donc reste négative ; sur [e^(−2) ; +∞[, h croît strictement et s'annule en 1 : h(x) < 0 sur ]0 ; 1[ et h(x) > 0 sur ]1 ; +∞[ ✓. Le piège courant est de couper au point où h atteint son minimum, e^(−2), comme si h y changeait de signe : un minimum négatif ne sépare pas deux signes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1 + (x − 1) ln x, de courbe (C) dans un repère orthonormé (O, i, j).\nQuelle est la limite de f(x) quand x tend vers 0 à droite, et quelle est son interprétation graphique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : (C) admet l'axe des ordonnées pour asymptote verticale"
+        },
+        {
+          "id": "b",
+          "text": "+∞ : (C) admet l'axe des ordonnées pour asymptote verticale"
+        },
+        {
+          "id": "c",
+          "text": "1 : (C) admet la droite y = 1 pour asymptote"
+        },
+        {
+          "id": "d",
+          "text": "1 : f se prolonge par continuité en 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x → 0⁺, x − 1 → −1 et ln x → −∞, donc (x − 1) ln x → +∞ (produit de deux négatifs) et f(x) → +∞ ✓ : la droite x = 0, l'axe des ordonnées, est asymptote verticale à (C). La valeur 1 suppose que (x − 1) ln x tend vers 0, ce qui serait vrai pour x ln x, pas pour (x − 1) ln x. Le piège courant est d'oublier le signe : −1 multiplié par −∞ donne +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1 + (x − 1) ln x, de courbe (C) dans un repère orthonormé (O, i, j). On admet que f′(x) = h(x)/x, où h(x) = x − 1 + x ln x tend vers −1 en 0⁺, décroît jusqu'à son minimum −(1 + e^(−2)) atteint en e^(−2), puis croît vers +∞.\nQuel est le signe de f′(x), et quel extremum f admet-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′ < 0 sur ]0 ; 1[ et f′ > 0 sur ]1 ; +∞[ ; minimum de f : 0"
+        },
+        {
+          "id": "b",
+          "text": "f′ > 0 sur ]0 ; 1[ et f′ < 0 sur ]1 ; +∞[ ; maximum de f : 1"
+        },
+        {
+          "id": "c",
+          "text": "f′ > 0 sur ]0 ; 1[ et f′ < 0 sur ]1 ; +∞[ ; maximum de f : 0"
+        },
+        {
+          "id": "d",
+          "text": "f′ < 0 sur ]0 ; 1[ et f′ > 0 sur ]1 ; +∞[ ; minimum de f : 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "h(1) = 0, et d'après ses variations h(x) < 0 sur ]0 ; 1[ et h(x) > 0 sur ]1 ; +∞[ ; comme x > 0, f′(x) a le signe de h(x). f′ < 0 sur ]0 ; 1[ et f′ > 0 sur ]1 ; +∞[ : f décroît puis croît, et son minimum vaut f(1) = 1 + 0 × ln 1 = 1 ✓. La valeur 0 oublie la constante 1 de f(x) = 1 + (x − 1) ln x. Le piège courant est de recopier le signe de h(x) à l'envers : une dérivée négative donne une fonction décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1 + (x − 1) ln x, de courbe (C) dans un repère orthonormé (O, i, j).\nPour quelles valeurs de x a-t-on f(x) ≤ x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur ]0 ; 1] et sur [e ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Sur ]0 ; e]",
+          "misconceptionTag": "math.alg.inequation-sens-non-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Sur [1 ; e]"
+        },
+        {
+          "id": "d",
+          "text": "Sur [e ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − x = (x − 1) ln x − (x − 1) = (x − 1)(ln x − 1). Le tableau de signes des deux facteurs, nuls en 1 et en e, donne un produit négatif ou nul exactement sur [1 ; e] : f(x) ≤ x sur [1 ; e] seulement ✓, et (C) est au-dessous de la droite y = x sur cet intervalle. Le piège courant est de diviser l'inégalité (x − 1)(ln x − 1) ≤ 0 par x − 1 sans regarder son signe : sur ]0 ; 1[, x − 1 est négatif et le sens doit s'inverser, sinon on garde à tort tout ]0 ; 1[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut calculer ∫ de 1 à e de x ln x dx par une intégration par parties, en posant u(x) = ln x et v′(x) = x. Quelle égalité obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "∫ de 1 à e de x ln x dx = [(x²/2) ln x] de 1 à e + ∫ de 1 à e de (x/2) dx"
+        },
+        {
+          "id": "b",
+          "text": "∫ de 1 à e de x ln x dx = [(x²/2) ln x] de 1 à e − ∫ de 1 à e de (x/2) dx"
+        },
+        {
+          "id": "c",
+          "text": "∫ de 1 à e de x ln x dx = [(x²/2) ln x] de 1 à e − ∫ de 1 à e de (x²/2) dx"
+        },
+        {
+          "id": "d",
+          "text": "∫ de 1 à e de x ln x dx = [(x²/2) ln x] de 1 à e + ∫ de 1 à e de (x²/2) dx"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u = ln x et v′ = x : u′ = 1/x et v = x²/2. La formule ∫ u v′ = [u v] − ∫ u′ v donne [(x²/2) ln x] de 1 à e − ∫ de 1 à e de (1/x)(x²/2) dx, et (1/x)(x²/2) = x/2 ✓. Écrire x²/2 sous la seconde intégrale oublie le facteur u′ = 1/x. Le piège courant est le signe : la formule d'intégration par parties comporte une soustraction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1 + (x − 1) ln x, de courbe (C) dans un repère orthonormé (O, i, j). On considère la suite (uₙ) définie par u₀ = 2 et uₙ₊₁ = f(uₙ) pour tout entier naturel n. On suppose que uₙ ∈ [1 ; e] pour un certain entier n, et l'on veut en déduire que uₙ₊₁ ∈ [1 ; e] (raisonnement par récurrence). Quel argument le permet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur [1 ; e], avec f(1) = 1 et f(e) = e"
+        },
+        {
+          "id": "b",
+          "text": "f(1) = 1 et f(e) = e : les images des bornes sont dans [1 ; e]"
+        },
+        {
+          "id": "c",
+          "text": "f est croissante sur [1 ; e] et f(1) = 1, donc f(uₙ) ≥ 1"
+        },
+        {
+          "id": "d",
+          "text": "f admet un minimum égal à 1, donc f(uₙ) ≥ 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si 1 ≤ uₙ ≤ e, la croissance de f sur [1 ; e] conserve l'ordre : f(1) ≤ f(uₙ) ≤ f(e), c'est-à-dire 1 ≤ uₙ₊₁ ≤ e, car f(1) = 1 et f(e) = 1 + (e − 1) × 1 = e ✓. Les seules valeurs aux bornes ne suffisent pas sans la monotonie ; la croissance et la seule borne f(1) = 1 ne donnent que uₙ₊₁ ≥ 1 ; le minimum donne uₙ₊₁ ≥ 1 mais pas uₙ₊₁ ≤ e. Le piège courant est de ne vérifier qu'une des deux inégalités.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1 + (x − 1) ln x, de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que ∫ de 1 à e de x ln x dx = (e² + 1)/4. Quelle est l'aire A, en u.a, de la partie du plan limitée par (C), la droite d'équation y = x et les droites d'équations x = 1 et x = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(e² + 1)/4"
+        },
+        {
+          "id": "b",
+          "text": "(3e² − 4e + 3)/4"
+        },
+        {
+          "id": "c",
+          "text": "(3e² − 4e − 1)/4",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "(e² − 4e + 5)/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [1 ; e], f(x) ≤ x, donc A = ∫ de 1 à e de (x − f(x)) dx = ∫ de 1 à e de (x − 1 − x ln x + ln x) dx = [x²/2 − x] de 1 à e − (e² + 1)/4 + [x ln x − x] de 1 à e = (e²/2 − e + 1/2) − (e² + 1)/4 + 1 = (e² − 4e + 5)/4 ✓, soit environ 0,38. (e² + 1)/4 prend x ln x comme primitive de ln x, ce qui donne e au lieu de 1 ; (3e² − 4e + 3)/4 prend x² comme primitive de x. Le piège courant est d'écrire x − [1 + (x − 1) ln x] = x − 1 + (x − 1) ln x : le signe moins s'applique à tous les termes de la parenthèse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1 + (x − 1) ln x, de courbe (C) dans un repère orthonormé (O, i, j). On considère la suite (uₙ) définie par u₀ = 2 et uₙ₊₁ = f(uₙ) pour tout entier naturel n. On admet que uₙ ∈ [1 ; e] pour tout n et que (uₙ) est décroissante. Une suite décroissante et minorée converge ; comme f est continue sur [1 ; e], sa limite ℓ vérifie f(ℓ) = ℓ. Quelle est la limite de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = e, car f(ℓ) = ℓ donne ℓ = 1 ou ℓ = e, et ℓ ≥ u₀ = 2"
+        },
+        {
+          "id": "b",
+          "text": "ℓ = 1, car une suite décroissante minorée par 1 converge vers 1"
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 1, car f(ℓ) = ℓ donne ℓ = 1 ou ℓ = e, et ℓ ≤ u₀ = 2"
+        },
+        {
+          "id": "d",
+          "text": "ℓ = e, car une suite majorée par e converge vers e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(ℓ) = ℓ ⇔ (ℓ − 1)(ln ℓ − 1) = 0 ⇔ ℓ = 1 ou ℓ = e. La suite est décroissante, donc tous ses termes sont inférieurs ou égaux à u₀ = 2, et sa limite aussi : ℓ ≤ 2 exclut e ≈ 2,72, d'où ℓ = 1 ✓. Une suite décroissante minorée par 1 converge vers un réel supérieur ou égal à 1, pas forcément vers 1 : seul le calcul de f(ℓ) = ℓ conclut. Le piège courant est de croire que la limite est le minorant lui-même.",
+      "difficulty": 3
+    }
+  ]
+}
