@@ -1,87 +1,194 @@
 {
-  "title": "📝 Entraînement ⭐⭐⭐ : une journée en famille (révision globale)",
+  "title": "📝 Entraînement ⭐⭐⭐ : Un week-end chez mamie (révision globale)",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
   "displayOrder": 5,
+  "manuel": {
+    "code": "121707P00",
+    "pages": "32-34, 39, 48-50",
+    "items": [
+      "Encadré « Le présent… » p. 34",
+      "Je m'exerce p. 39",
+      "Je découvre p. 48",
+      "Je m'exerce ex. 6 p. 34",
+      "Je m'exerce ex. 4 p. 33"
+    ]
+  },
   "questions": [
     {
-      "prompt": "Quelle phrase est correctement orthographiée ?",
-      "options": [
-        { "id": "a", "text": "Sami à aidé sa sœur a ranger le salon." },
-        { "id": "b", "text": "Sami a aidé sa sœur à ranger le salon." },
-        { "id": "c", "text": "Sami a aidé sa sœur a ranger le salon." },
-        { "id": "d", "text": "Sami à aidé sa sœur à ranger le salon." }
-      ],
-      "correctOption": "b",
-      "explanation": "Premier mot : « Sami a aidé » = verbe avoir (on peut dire « Sami avait aidé »), donc « a » sans accent. Second mot : devant l'infinitif « ranger », le test « avait » est impossible, c'est la préposition « à » avec accent.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans la phrase « Ma grand-mère prépare le tajine dans la cuisine. », quel groupe peut-on supprimer ou déplacer sans détruire la phrase ?",
-      "options": [
-        { "id": "a", "text": "Ma grand-mère" },
-        { "id": "b", "text": "prépare" },
-        { "id": "c", "text": "le tajine" },
-        { "id": "d", "text": "dans la cuisine" }
-      ],
-      "correctOption": "d",
-      "explanation": "« Dans la cuisine » est un complément circonstanciel de lieu : on peut le supprimer (« Ma grand-mère prépare le tajine. ») ou le déplacer en tête de phrase. Le groupe sujet et le groupe verbal, eux, sont obligatoires.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète au futur simple : « Bientôt, vous ___ (avoir) une nouvelle petite cousine. »",
-      "options": [
-        { "id": "a", "text": "aurez" },
-        { "id": "b", "text": "avoirez" },
-        { "id": "c", "text": "auriez" },
-        { "id": "d", "text": "avez" }
-      ],
-      "correctOption": "a",
-      "explanation": "Le verbe avoir a le radical irrégulier aur- au futur ; avec « vous », la terminaison est -rez : « vous aurez ». « avoirez » construit le futur sur l'infinitif, « avez » est le présent et « auriez » n'est pas une forme du futur simple.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Complète au passé composé : « Hier, ma mère ___ (rentrer) tard et elle ___ (préparer) le dîner rapidement. »",
-      "options": [
-        { "id": "a", "text": "a rentré … a préparé" },
-        { "id": "b", "text": "est rentré … a préparé" },
-        { "id": "c", "text": "est rentrée … a préparé" },
-        { "id": "d", "text": "est rentrée … est préparé" }
-      ],
-      "correctOption": "c",
-      "explanation": "« Rentrer » est un verbe de mouvement → auxiliaire être, avec accord au sujet féminin : « est rentrée » ✓. « Préparer » → auxiliaire avoir : « a préparé » ✓. Le piège courant : donner le même auxiliaire aux deux verbes, ou oublier le -e de l'accord avec être.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Complète à l'impératif, à la 1re personne du pluriel : « ___ (prendre) le temps de dîner ensemble ! »",
-      "options": [
-        { "id": "a", "text": "Prendons" },
-        { "id": "b", "text": "Prenons" },
-        { "id": "c", "text": "Prennons" },
-        { "id": "d", "text": "Prenez" }
-      ],
-      "correctOption": "b",
-      "explanation": "À l'impératif, la 1re personne du pluriel exprime une proposition faite au groupe : « Prenons ! » (comme au présent : nous prenons) ✓. « Prendons » et « Prennons » déforment le radical, et « Prenez » s'adresse à « vous », pas à « nous ».",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Une seule de ces affirmations est vraie. Laquelle ?",
+      "prompt": "Complète au présent : « Mes grands-parents … une maison à Testour et ils … très accueillants. »",
       "options": [
         {
           "id": "a",
-          "text": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet."
+          "text": "ont – sont"
         },
         {
           "id": "b",
-          "text": "Au futur simple, les terminaisons changent selon le groupe du verbe."
+          "text": "a – est",
+          "misconceptionTag": "fr.accord.verbe-non-accorde-au-sujet"
         },
-        { "id": "c", "text": "L'impératif se conjugue à six personnes, avec un sujet exprimé." },
-        { "id": "d", "text": "Une phrase non verbale contient toujours un verbe conjugué." }
+        {
+          "id": "c",
+          "text": "ont – son",
+          "misconceptionTag": "fr.homophone.son-sont-confondus"
+        },
+        {
+          "id": "d",
+          "text": "avons – sommes"
+        }
       ],
       "correctOption": "a",
-      "explanation": "Avec être, le participe passé s'accorde en genre et en nombre avec le sujet (« mes cousines sont arrivées ») ✓. Les autres affirmations sont fausses : au futur, tous les verbes ont les mêmes terminaisons ; l'impératif ne compte que trois personnes sans sujet exprimé ; une phrase non verbale ne contient justement aucun verbe conjugué.",
+      "explanation": "« Mes grands-parents » équivaut à « ils » : au présent, « avoir » donne ils ont et « être » donne ils sont. « A – est » oublie l'accord avec le sujet pluriel, « son » est un déterminant et non le verbe être, et « avons – sommes » va avec « nous ».",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Relie chaque phrase au mot qui la complète.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Mamie … repose après le déjeuner."
+        },
+        {
+          "id": "l2",
+          "text": "… mon grand-père qui a planté l'olivier."
+        },
+        {
+          "id": "l3",
+          "text": "Mon oncle … installé dans le jardin."
+        },
+        {
+          "id": "l4",
+          "text": "Mon grand-père cherche … lunettes partout."
+        },
+        {
+          "id": "r1",
+          "text": "s'est"
+        },
+        {
+          "id": "r2",
+          "text": "ses"
+        },
+        {
+          "id": "r3",
+          "text": "se"
+        },
+        {
+          "id": "r4",
+          "text": "C'est"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Mamie se repose » : on dirait « je me repose », pronom réfléchi. « C'est mon grand-père » : ce + être en début de phrase. « Mon oncle s'est installé » : après un sujet, verbe pronominal au passé composé. « Ses lunettes » : les lunettes de mon grand-père, comme « mes lunettes ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« Quelle bonne odeur ! » s'écrie mon cousin en entrant dans la cuisine. Que fait-il avec cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il exprime un sentiment."
+        },
+        {
+          "id": "b",
+          "text": "Il demande une information.",
+          "misconceptionTag": "fr.phrase.exclamative-interrogative-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Il donne un ordre."
+        },
+        {
+          "id": "d",
+          "text": "Il donne une information."
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "« Quelle bonne odeur ! » ne pose pas de question et n'attend pas de réponse : elle exprime un sentiment, le plaisir. C'est une phrase exclamative. Le mot « quel » peut tromper, car on le trouve aussi dans des questions (« Quelle heure est-il ? »), mais ici le point d'exclamation et le sens montrent l'émotion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Asma raconte : « L'hiver dernier, la neige tombe sur Aïn Draham. Mon cousin et moi sortons en courant et nous faisons un bonhomme de neige. » Pourquoi emploie-t-elle le présent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour rendre plus vivant un souvenir"
+        },
+        {
+          "id": "b",
+          "text": "Pour exprimer une vérité générale"
+        },
+        {
+          "id": "c",
+          "text": "Pour dire une action en train de se réaliser",
+          "misconceptionTag": "fr.valeur.forme-sans-contexte"
+        },
+        {
+          "id": "d",
+          "text": "Pour dire qu'une action est achevée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "« L'hiver dernier » place la scène dans le passé : la neige ne tombe pas au moment où Asma parle. Ce n'est pas non plus une vérité générale, puisque cela n'est arrivé qu'une fois. Le présent remplace ici un temps du passé pour rendre l'action plus vivante ; dire une action achevée serait le rôle du passé composé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Rami a fait une seule erreur : « Hier, je suis allé chez mamie, nous avons mangé un couscous et mon cousin c'est endormi sur le canapé. » Quel mot faut-il corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "suis",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "avons",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "c'est"
+        },
+        {
+          "id": "d",
+          "text": "allé"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après le sujet « mon cousin », le verbe pronominal « s'endormir » au passé composé s'écrit « s'est » : mon cousin s'est endormi (on dirait « je me suis endormi »). « Je suis allé » est juste, car « aller » est un verbe de mouvement ; « nous avons mangé » aussi, car « manger » prend « avoir » ; « allé » est le bon participe passé.",
+      "difficulty": 3
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Écris le verbe « dire » au passé composé : « Hier, mamie m'… un secret. »",
+      "answerKey": {
+        "text": "a dit"
+      },
+      "acceptedAnswers": ["m'a dit"],
+      "expectedMistakes": [
+        {
+          "text": "est dit",
+          "misconceptionTag": "fr.conj.auxiliaire-mal-choisi"
+        },
+        {
+          "text": "a dire",
+          "misconceptionTag": "fr.conj.infinitif-a-la-place-du-participe"
+        },
+        {
+          "text": "a dis",
+          "misconceptionTag": "fr.conj.participe-passe-mal-termine"
+        }
+      ],
+      "explanation": "« Dire » n'est ni un verbe de mouvement ni un verbe pronominal : il prend l'auxiliaire « avoir », conjugué au présent avec « mamie » (elle). Son participe passé est irrégulier et se termine par un t muet, comme celui de « faire » ou d'« écrire ».",
       "difficulty": 3
     }
   ]

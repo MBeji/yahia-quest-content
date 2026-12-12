@@ -1,10 +1,10 @@
-# 📜 Résumé : Ville et campagne — le futur simple et l'expansion du GN
+# 📜 Résumé : Ville et campagne — le futur, la phrase simple et a / as / à
 
-- **Futur simple** = action à venir ; mêmes terminaisons pour tous les verbes : **-rai, -ras, -ra, -rons, -rez, -ront** (on retrouve l'infinitif, dont le r final est celui de la terminaison : _finir → je finirai_ ; les verbes en -re perdent le e : _prendre → je prendrai_ ; jamais « -rais » à la 1re personne du singulier).
-- **Cinq radicaux irréguliers** : être → _ser-_ (je serai), avoir → _aur-_ (j'aurai), aller → _ir-_ (j'irai), faire → _fer-_ (je ferai), venir/devenir → _viendr-_ (je viendrai).
-- **Verbes pronominaux au futur** : le pronom réfléchi reste devant le verbe (_je me promènerai, les boutiques s'ouvriront_).
-- **GN minimal** = déterminant + nom (_le souk_) ; **GN étendu** = GN enrichi d'une expansion, l'**adjectif épithète** (_le souk animé_).
-- **Épithète** = dans le GN, à côté du nom ; **attribut** = relié au nom par un **verbe d'état** (être, sembler, paraître, devenir, rester).
-- **Accord de l'adjectif** : en genre et en nombre avec le nom (épithète) ou le sujet (attribut) — attention au piège de proximité (_les collines du nord-ouest restent vertes_).
-- **et / est / es** : « et puis » / « était » / « étais » (avec tu) — le test de remplacement décide.
-- **on / ont** : « on » = pronom sujet (remplaçable par « il ») ; « ont » = verbe avoir (remplaçable par « avaient »).
+- **Les valeurs du futur** — le futur exprime une **action à venir** (_Samedi, tu prendras le louage._) ou un **ordre** (_Tu rangeras ta chambre._) ; c'est la situation qui les distingue.
+- **Les terminaisons du futur** — tous les verbes se terminent par **-rai, -ras, -ra, -rons, -rez, -ront** ; on part de l'infinitif (_je visiterai_), le _e_ des verbes en -_re_ tombe (_je prendrai_) ; _être_, _avoir_, _aller_, _faire_ ont leur propre forme (_je serai, j'aurai, j'irai, je ferai_) ; _nous_ -rons, _ils_ -ront.
+- **Le e muet** — pour les verbes en -ouer, -uer, -éer, -ier, on écrit le _e_ de l'infinitif sans le prononcer : _je jouerai, je situerai, je créerai, je crierai_.
+- **Deux l, deux t, un accent, deux r** — _j'appellerai, je jetterai_ (deux l, deux t), _je gèlerai, j'achèterai_ (accent grave), _je courrai_ et ses composés (_ils parcourront_).
+- **La phrase simple et la phrase minimale** — une phrase verbale = **GNS + GV** (+ éventuellement un complément de phrase) ; elle est simple si elle a **un seul verbe conjugué** ; elle est minimale quand elle est réduite à **GNS + GV** (_Mon grand-père taille les oliviers._).
+- **Les compléments de phrase** — adverbes ou GN avec ou sans préposition, ils disent **quand, où, comment** ; on peut les **déplacer** et les **supprimer** ; la phrase enrichie est une **phrase étendue** (_Ce matin, dans le verger, mon grand-père taille les oliviers avec soin._).
+- **Les compléments qu'on ne supprime pas** — sans eux la phrase est incomplète : ils **font partie du GV** et restent dans la phrase minimale (_Hamza se rend chez sa tante._).
+- **a, as ou à** — **a**, **as** = verbe _avoir_, remplaçables par **avait / avais** (_Tu as vu ? Il a perdu._) ; **à** = préposition invariable (_Je l'attends à la gare._).
