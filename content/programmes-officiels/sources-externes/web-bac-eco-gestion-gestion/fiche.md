@@ -22,16 +22,18 @@ Les **corrigés** ré-hébergés n'ont pas été ouverts : sans en-tête du Mini
 à établir (fiche `web-devoir-tn` § 9), donc source tierce (R-2). Les explications des missions sont
 celles des auteurs, re-résolues par les auditeurs.
 
-## Ce qui a été produit (2026-12-11)
+## Ce qui a été produit (2026-12-11 → 2026-12-12) — PR privé#1030
 
 - 22 transcriptions fidèles sous `programmes-officiels/examens-nationaux/bac-eco-gestion/gestion/`.
 - 114 missions, une par exercice ou dossier officiel, placées au chapitre qu'elles mobilisent
-  (735 questions ; 33 en d2, 71 en d3, 10 en d4) : provocation des ventes 17, bilan fonctionnel et
+  (740 questions ; 33 missions d2, 74 d3, 7 d4) : provocation des ventes 17, bilan fonctionnel et
   ratios 9, analyse de l'évolution des stocks 8, coûts partiels 8, rémunération du personnel 8,
   étude de marché 7, puis 1 à 5 par chapitre sur 18 autres chapitres. Registre : `gisement.json`.
 - Chaîne : 4 lecteurs (sonnet, image + texte), 4 auteurs (sonnet, un par groupe de chapitres),
   4 auditeurs indépendants (opus, chaque question re-résolue à l'aveugle avant lecture de la clé),
-  reprise par l'auteur, puis revérification indépendante des seuls points corrigés.
+  reprise par l'auteur, puis revérification indépendante des seuls points corrigés. Bilan des
+  quatre audits : **0 clé fausse** sur toutes les questions re-résolues ; 5 défauts critiques et
+  plus de 100 majeurs, presque tous des fuites entre questions d'une même mission, tous corrigés.
 - Règle de lot fixée pendant l'audit, parce que le donjon tire les questions au hasard : aucun
   énoncé ni aucune option ne contient la clé d'une autre question de la mission (avant ou après) ;
   une explication ne cite pas la clé d'une question placée plus loin ; aucun distracteur ne vaut la
@@ -54,7 +56,7 @@ celles des auteurs, re-résolues par les auditeurs.
 
 ## Mesures d'avant-commit (`content:gates -- --tranche`)
 
-- Clé strictement la plus longue : 0 sur les 735 questions neuves ; positions de clé équilibrées.
+- Clé strictement la plus longue : 0 sur les questions neuves ; positions de clé équilibrées.
 - Paires proches : toutes **internes à une mission** (questions qui partagent l'énoncé commun du
   sujet et demandent des grandeurs différentes) — gardées, c'est la forme d'une mission d'examen.
 - Candidats gabarit entre chapitres : la chaîne FDR → BFR → trésorerie nette revient dans
