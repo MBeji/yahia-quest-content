@@ -1,0 +1,121 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le registre de la sucrerie",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une sucrerie, le jus sucré extrait des betteraves contient, en masse, 13 % de sucre et 87 % d'eau ; sa masse volumique vaut ρ_jus = 1,2 g·cm⁻³. On admet que le sucre est du saccharose (M = 342 g·mol⁻¹). Quelle est la concentration molaire du saccharose dans ce jus, en mol·L⁻¹, arrondie au centième ?",
+      "answerKey": {
+        "value": 0.46,
+        "tolerance": 0.01,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "ρ_jus = 1,2 g·cm⁻³ = 1 200 g·L⁻¹ : un litre de jus pèse 1 200 g, dont 0,13 × 1 200 = 156 g de saccharose. C = 156 / 342 ≈ 0,46 mol·L⁻¹ ✓, c'est-à-dire C = %X · ρ_jus / M. Le piège courant est d'oublier de convertir g·cm⁻³ en g·L⁻¹ : 0,13 × 1,2 / 342 donnerait une concentration mille fois trop petite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 1,00 L d'une solution d'acide sulfurique H₂SO₄ à 0,50 mol·L⁻¹ à partir d'un acide commercial portant l'étiquette « H₂SO₄ 96 % en masse ; d = 1,84 ». Donnée : M(H₂SO₄) = 98 g·mol⁻¹. Quel volume d'acide commercial faut-il prélever, en mL, arrondi au dixième ?",
+      "answerKey": {
+        "value": 27.7,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "Concentration de l'acide commercial : C₀ = 0,96 × 1 840 / 98 ≈ 18,02 mol·L⁻¹. La dilution conserve le soluté : V₀ = C · V / C₀ = 0,50 × 1,00 / 18,02 ≈ 2,77·10⁻² L, soit 27,7 mL ✓ (on verse ensuite l'acide dans l'eau, jamais l'inverse). Le piège courant est d'oublier la pureté de 96 % : C₀ = 1 840 / 98 ≈ 18,8 mol·L⁻¹ conduit à 26,6 mL ; compter 1 000 g pour un litre d'acide conduit à 51,0 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève cherche la quantité d'éthanol (d = 0,79 ; M = 46 g·mol⁻¹) contenue dans 50,0 mL d'un alcool à 70 % en volume. Voici sa solution.\nÉtape 1 : V(éthanol) = 0,70 × 50,0 = 35,0 mL.\nÉtape 2 : ρ(éthanol) = 0,79 g·cm⁻³.\nÉtape 3 : m = ρ · V = 0,79 × 50,0 = 39,5 g.\nÉtape 4 : n = m / M = 39,5 / 46 ≈ 0,86 mol.\nQuelle étape contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étape 1"
+        },
+        {
+          "id": "b",
+          "text": "Étape 2"
+        },
+        {
+          "id": "c",
+          "text": "Étape 3"
+        },
+        {
+          "id": "d",
+          "text": "Étape 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'étape 3 est fausse : la masse doit être calculée avec le volume d'éthanol trouvé à l'étape 1, pas avec le volume de la solution. m = 0,79 × 35,0 ≈ 27,7 g, puis n = 27,7 / 46 ≈ 0,60 mol ✓. L'étape 1 lit correctement le pourcentage en volume ; l'étape 2 applique ρ = ρ_eau · d avec ρ_eau = 1 g·cm⁻³ ; l'étape 4 applique correctement n = m / M à la masse qu'on lui donne.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution S est obtenue en dissolvant 5,00·10⁻² mol d'un soluté de masse molaire 120 g·mol⁻¹ dans de l'eau, pour obtenir 250,0 mL de solution. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La concentration molaire de S vaut 0,200 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "La concentration massique de S vaut 24,0 g·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Diluer S dix fois donne une solution à 2,00 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Un prélèvement de 50,0 mL de S contient 1,00·10⁻² mol de soluté"
+        },
+        {
+          "id": "e",
+          "text": "La concentration massique de S vaut 6,00 g·L⁻¹"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "C = n / V = 5,00·10⁻² / 0,2500 = 0,200 mol·L⁻¹ ✓ ; C_m = C · M = 0,200 × 120 = 24,0 g·L⁻¹ ✓ ; un prélèvement de 50,0 mL contient C · V = 0,200 × 0,0500 = 1,00·10⁻² mol ✓. Diluer dix fois divise la concentration par dix (0,0200 mol·L⁻¹) au lieu de la multiplier. Et 6,00 g est la masse dissoute (5,00·10⁻² × 120), qu'il faut encore diviser par 0,2500 L pour obtenir une concentration massique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion complète du propane s'écrit C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Quel volume de dioxygène, mesuré à 20 °C sous 1,013·10⁵ Pa (V_M = 24,0 L·mol⁻¹), faut-il pour brûler entièrement 2,2 g de propane ? Données : C = 12 ; H = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 L",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "3,6 L"
+        },
+        {
+          "id": "d",
+          "text": "6,0 L"
+        },
+        {
+          "id": "c",
+          "text": "30 L"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(C₃H₈) = 3 × 12 + 8 × 1 = 44 g·mol⁻¹, donc n(C₃H₈) = 2,2 / 44 = 5,0·10⁻² mol. Le coefficient 5 donne n(O₂) = 5 × 5,0·10⁻² = 0,25 mol, et V = 0,25 × 24,0 = 6,0 L ✓. Le piège courant est d'ignorer les coefficients : 5,0·10⁻² × 24,0 = 1,2 L. Prendre le coefficient 3 de CO₂ donne 3,6 L, et appliquer deux fois le coefficient 5 donne 5 × 0,25 × 24,0 = 30 L.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 2,94 g de chlorure de calcium hydraté CaCl₂,xH₂O dans de l'eau distillée et l'on complète à 100,0 mL dans une fiole jaugée. Un dosage montre que la solution obtenue a une concentration en chlorure de calcium de 0,200 mol·L⁻¹. Données : M(CaCl₂) = 111 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹. Quelle est la valeur de l'entier x ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "n(CaCl₂) = C · V = 0,200 × 0,1000 = 2,00·10⁻² mol, soit m(CaCl₂) = 2,00·10⁻² × 111 = 2,22 g. Le reste des cristaux est de l'eau : m(eau) = 2,94 − 2,22 = 0,72 g, soit n(eau) = 0,72 / 18 = 4,0·10⁻² mol. Le rapport n(eau) / n(CaCl₂) = 2 donne x = 2 ✓ : CaCl₂,2H₂O. Le piège courant est de prendre 2,94 g pour la masse de CaCl₂ seul, ce qui oublie l'eau de cristallisation.",
+      "difficulty": 3
+    }
+  ]
+}

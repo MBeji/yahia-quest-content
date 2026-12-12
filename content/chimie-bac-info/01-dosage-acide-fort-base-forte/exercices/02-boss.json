@@ -1,0 +1,159 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien de l'équivalence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "L'essai approximatif a situé le virage du BBT entre 17 et 18 mL. Ranger dans l'ordre les étapes du dosage précis qui suit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "verser d'un coup 17,0 mL de soude dans une nouvelle prise d'essai"
+        },
+        {
+          "id": "b",
+          "text": "poursuivre l'ajout goutte à goutte en agitant"
+        },
+        {
+          "id": "c",
+          "text": "s'arrêter à la goutte qui fait passer le BBT du jaune au vert"
+        },
+        {
+          "id": "d",
+          "text": "relever le volume versé sur la burette"
+        },
+        {
+          "id": "e",
+          "text": "refaire l'essai deux fois et calculer le volume moyen V_BE"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "On verse d'abord d'un coup un volume légèrement inférieur au volume de l'essai approximatif, car l'équivalence n'est pas atteinte avant ; on termine goutte à goutte, seule façon de repérer le virage à une goutte près ; on s'arrête au passage du jaune au vert, puis on lit le volume. La moyenne de plusieurs essais précis vient en dernier, car elle exige d'avoir relevé chaque volume.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un technicien doit doser des prises d'essai de 10,0 mL d'acide chlorhydrique de concentration voisine de 0,15 mol·L⁻¹, et veut que l'équivalence tombe vers 15 mL sur sa burette. Quelle concentration de soude doit-il préparer, en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.1,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "À l'équivalence C_A·V_A = C_B·V_BE, donc C_B = C_A·V_A / V_BE = 0,15 × 10,0 / 15 = 0,10 mol·L⁻¹, c'est-à-dire 0,1 mol·L⁻¹ ✓. Contrôle : on veut verser un volume de soude plus grand que la prise d'essai, la soude doit donc être moins concentrée que l'acide.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un élève dose de l'acide chlorhydrique par de la soude et calcule C_A = C_B·V_BE / V_A avec la valeur de C_B inscrite sur le flacon. Cocher toutes les erreurs de manipulation qui lui font trouver une valeur de C_A trop grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "il a rincé la burette à l'eau distillée seulement, avant de la remplir de soude"
+        },
+        {
+          "id": "b",
+          "text": "il a arrêté l'ajout plusieurs gouttes après le passage du BBT au vert"
+        },
+        {
+          "id": "c",
+          "text": "sa pipette mal remplie a délivré moins de 20,0 mL d'acide, alors qu'il compte V_A = 20,0 mL"
+        },
+        {
+          "id": "d",
+          "text": "il a rincé l'erlenmeyer à l'eau distillée avant d'y verser la prise d'essai"
+        },
+        {
+          "id": "e",
+          "text": "il s'est arrêté à la première goutte qui fait virer le BBT au vert"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Rincée à l'eau seulement, la burette dilue la soude : il en faut un plus grand volume, V_BE est trop grand, donc C_A aussi ✓. Dépasser le virage de plusieurs gouttes augmente aussi V_BE et C_A ✓. Une prise d'essai trop petite contient moins d'acide : V_BE diminue et C_A, calculée avec 20,0 mL, sort trop petite. L'eau de rinçage de l'erlenmeyer ne change pas la quantité d'acide, donc ni V_BE ni C_A ; et s'arrêter à la première goutte qui fait virer est la bonne manipulation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose 10,0 mL de soude par de l'acide chlorhydrique à 0,10 mol·L⁻¹ ; V_AE = 12,5 mL. Un élève rédige : (1) H₃O⁺ + OH⁻ → 2 H₂O ; (2) à l'équivalence, n(H₃O⁺)acide = n(OH⁻)base ; (3) C_B = C_A·V_B / V_AE ; (4) C_B = 0,10 × 10,0 / 12,5 = 0,080 mol·L⁻¹. Quelle étape est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'étape (1) : l'équation doit garder les ions Na⁺ et Cl⁻",
+          "misconceptionTag": "phys.redox.ions-spectateurs-ecrits"
+        },
+        {
+          "id": "b",
+          "text": "l'étape (2) : à l'équivalence, il faut écrire C_A = C_B",
+          "misconceptionTag": "phys.dos.equivalence-concentrations-egales"
+        },
+        {
+          "id": "c",
+          "text": "l'étape (3) : les volumes V_B et V_AE y ont été inversés"
+        },
+        {
+          "id": "d",
+          "text": "l'étape (4) : il fallait convertir les volumes en litres"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'égalité n(OH⁻) = n(H₃O⁺) s'écrit C_B·V_B = C_A·V_AE, donc C_B = C_A·V_AE / V_B = 0,10 × 12,5 / 10,0 = 0,125 mol·L⁻¹ : l'étape (3) inverse les volumes ✓. Contrôle : il a fallu plus d'acide que de soude en volume, la soude est donc plus concentrée que l'acide, et 0,080 mol·L⁻¹ est impossible. Le piège courant est de chercher l'erreur dans l'unité des volumes : leur rapport n'a pas d'unité, la conversion est inutile ; Na⁺ et Cl⁻ sont spectateurs, et C_A = C_B confond quantités et concentrations.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 20,0 mL d'acide chlorhydrique à 0,050 mol·L⁻¹ et 15,0 mL de soude à 0,040 mol·L⁻¹. Quelle est la concentration des ions H₃O⁺ dans le mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "1,1·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2,0·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2,9·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.acba.bilan-sans-reaction"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(H₃O⁺) = 0,050 × 20,0·10⁻³ = 1,0·10⁻³ mol et n(OH⁻) = 0,040 × 15,0·10⁻³ = 6,0·10⁻⁴ mol : OH⁻ est limitant, il reste 4,0·10⁻⁴ mol de H₃O⁺ dans 20,0 + 15,0 = 35,0 mL. [H₃O⁺] = 4,0·10⁻⁴ / 35,0·10⁻³ ≈ 1,1·10⁻² mol·L⁻¹ ✓. Le piège courant est de diviser par les seuls 20,0 mL d'acide (2,0·10⁻² mol·L⁻¹) ; 2,9·10⁻² mol·L⁻¹ oublie la réaction, et 4,0·10⁻⁴ est une quantité en mol, pas une concentration.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des pastilles de soude contiennent 92 % de NaOH en masse. On en dissout 2,0 g et l'on complète à 500 mL. On dose 10,0 mL de cette solution par de l'acide chlorhydrique à 0,050 mol·L⁻¹. Pour quel volume V_AE l'équivalence sera-t-elle atteinte ? (M(NaOH) = 40 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "21,7 mL",
+          "misconceptionTag": "phys.acba.pourcentage-mal-applique"
+        },
+        {
+          "id": "b",
+          "text": "20,0 mL"
+        },
+        {
+          "id": "c",
+          "text": "18,4 mL"
+        },
+        {
+          "id": "d",
+          "text": "5,4 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "m(NaOH) = 0,92 × 2,0 = 1,84 g, soit n = 1,84 / 40 = 0,046 mol dans les 500 mL : C_B = 0,046 / 0,500 = 0,092 mol·L⁻¹. À l'équivalence C_A·V_AE = C_B·V_B, donc V_AE = 0,092 × 10,0 / 0,050 = 18,4 mL ✓. Le piège courant est d'oublier la pureté : des pastilles pures donneraient 0,100 mol·L⁻¹ et 20,0 mL. Diviser par 0,92 donne 21,7 mL, et inverser les volumes dans la relation donne 5,4 mL.",
+      "difficulty": 3
+    }
+  ]
+}

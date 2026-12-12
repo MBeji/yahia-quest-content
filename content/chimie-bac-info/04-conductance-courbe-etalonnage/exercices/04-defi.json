@@ -1,0 +1,141 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le laboratoire sans burette",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On veut préparer, à partir d'une solution mère de chlorure de sodium à 50 mmol·L⁻¹ et dans une fiole jaugée de 100,0 mL, la solution étalon la plus concentrée d'une gamme : elle doit avoir une conductance de 1,50 mS avec une cellule pour laquelle G = 0,125 · C (G en mS, C en mmol·L⁻¹). Quel volume de solution mère faut-il prélever ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,375 mL"
+        },
+        {
+          "id": "b",
+          "text": "4,2 mL"
+        },
+        {
+          "id": "c",
+          "text": "24,0 mL"
+        },
+        {
+          "id": "d",
+          "text": "76,0 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La solution étalon doit avoir C = G / k = 1,50 / 0,125 = 12 mmol·L⁻¹. La dilution conserve le soluté : V₀ = C · V / C₀ = 12 × 100,0 / 50 = 24,0 mL ✓. Le piège courant est de multiplier G par k : C = 0,1875 mmol·L⁻¹ conduit à 0,375 mL. 76,0 mL est à peu près l'eau à ajouter, et 4,2 mL confond le facteur de dilution F = C₀ / C = 50 / 12 ≈ 4,2 avec le volume à prélever.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de lavage nasal ne contient que du chlorure de sodium (M = 58,5 g·mol⁻¹) ; sa masse volumique vaut 1,01·10³ g·L⁻¹. On prélève 2,0 mL de cette solution, que l'on complète à 100,0 mL avec de l'eau distillée. La solution diluée donne G_d = 0,88 mS dans les conditions d'une gamme de chlorure de sodium pour laquelle G = 0,125 · C (G en mS, C en mmol·L⁻¹, de 2,0 à 10,0 mmol·L⁻¹). Quel est le pourcentage massique de chlorure de sodium dans la solution de lavage, en %, arrondi au dixième ?",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "Le facteur de dilution est F = 100,0 / 2,0 = 50. G_d = 0,88 mS est dans la gamme : C_d = 0,88 / 0,125 = 7,04 mmol·L⁻¹, donc C₀ = 50 × 7,04 = 352 mmol·L⁻¹ = 0,352 mol·L⁻¹. Un litre contient m_NaCl = C₀ · M × 1 L = 0,352 × 58,5 ≈ 20,6 g de sel pour une masse m = 1 010 g : le pourcentage massique vaut %NaCl = m_NaCl / m = 20,6 / 1 010 ≈ 0,0204, soit 2,04 %, et 2,0 % au dixième ✓ (environ 2 g de sel dans 100 g de solution). Le piège courant est de compter 1 000 g pour un litre de solution : on trouverait 2,06 %, arrondi à 2,1 %.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève détermine la quantité de nitrate de potassium contenue dans 150,0 mL de solution, avec une gamme dont la droite s'écrit G = 0,145 · C (G en mS, C en mmol·L⁻¹, de 1,0 à 8,0 mmol·L⁻¹). Il mesure G = 0,58 mS dans les conditions de la gamme. Voici sa solution.\nÉtape 1 : 0,58 mS est compris entre 0,145 mS et 1,16 mS, la lecture est permise.\nÉtape 2 : C = G / k = 0,58 / 0,145 = 4,0 mmol·L⁻¹.\nÉtape 3 : C = 4,0·10⁻³ mol·L⁻¹.\nÉtape 4 : n = C · V = 4,0·10⁻³ × 150,0 = 0,60 mol.\nQuelle étape contient l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étape 1"
+        },
+        {
+          "id": "b",
+          "text": "Étape 2"
+        },
+        {
+          "id": "c",
+          "text": "Étape 3"
+        },
+        {
+          "id": "d",
+          "text": "Étape 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'étape 4 est fausse : avec C en mol·L⁻¹, le volume doit être en litres, V = 0,1500 L, d'où n = 4,0·10⁻³ × 0,1500 = 6,0·10⁻⁴ mol ✓. Les étapes précédentes sont justes : la gamme va de 0,145 × 1,0 = 0,145 mS à 0,145 × 8,0 = 1,16 mS, la lecture C = G / k inverse bien G = k · C, et 4,0 mmol·L⁻¹ = 4,0·10⁻³ mol·L⁻¹. Le résultat de l'élève, mille fois trop grand, correspondrait à plus de 60 g de sel dans 150 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour estimer la salinité d'une eau de mer, un élève la dilue 100 fois et mesure G_d = 0,70 mS dans les conditions d'une gamme de chlorure de sodium pour laquelle G = 0,125 · C (G en mS, C en mmol·L⁻¹, de 2,0 à 10,0 mmol·L⁻¹). Il lit 5,6 mmol·L⁻¹ et annonce une concentration en chlorure de sodium de 560 mmol·L⁻¹. Données : composition de l'eau de mer : chlorure de sodium, chlorure de magnésium, sulfate de magnésium, chlorure de potassium. Que vaut son résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est faux : il fallait diviser 5,6 mmol·L⁻¹ par 100, soit 0,056 mmol·L⁻¹",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il est faux : la concentration de l'eau de mer est 5,6 mmol·L⁻¹, celle lue sur la droite",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "c",
+          "text": "Il est valable, car la conductance mesurée est comprise dans la gamme"
+        },
+        {
+          "id": "d",
+          "text": "Il n'est pas valable : la courbe suppose un seul électrolyte dans la solution"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La courbe d'une gamme de chlorure de sodium ne s'utilise que pour une solution qui contient ce seul électrolyte. Dans l'eau de mer, les autres ions conduisent aussi le courant et contribuent à G_d : la valeur lue n'est pas la concentration en chlorure de sodium, et le résultat n'est pas valable ✓. Être dans la gamme ne suffit pas. Par ailleurs, la remontée par le facteur 100 est la bonne démarche : diviser par 100, ou garder la valeur lue, serait faux même pour une solution de chlorure de sodium pur.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mesure, avec la même cellule et à la même température, la conductance de solutions de chlorure de potassium :\nC (mmol·L⁻¹) : 2,0 ; 4,0 ; 6,0 ; 8,0 ; 10,0\nG (mS) : 0,30 ; 0,60 ; 0,89 ; 1,20 ; 1,50\nQuelles conclusions ces mesures permettent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans le domaine exploré, G est proportionnelle à C"
+        },
+        {
+          "id": "b",
+          "text": "Le coefficient directeur de la droite vaut environ 0,15 mS·L·mmol⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Une solution de chlorure de potassium de conductance 0,75 mS, mesurée dans ces conditions, est à 5,0 mmol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Une solution de chlorure de potassium de conductance 2,25 mS, mesurée dans ces conditions, est à 15 mmol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "Le coefficient directeur de la droite ne dépend que de la cellule utilisée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Les quotients G / C valent 0,15 ; 0,15 ; 0,148 ; 0,15 ; 0,15 mS·L·mmol⁻¹ : G est proportionnelle à C dans le domaine exploré ✓, avec k ≈ 0,15 mS·L·mmol⁻¹ ✓. 0,75 mS est dans la gamme et donne C = 0,75 / 0,15 = 5,0 mmol·L⁻¹ ✓. En revanche, 2,25 mS dépasse le dernier point (1,50 mS) : la valeur 15 mmol·L⁻¹ serait une extrapolation, que ces mesures ne permettent pas. Enfin, k dépend de la cellule, mais aussi de l'électrolyte et de la température.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution commerciale S₀ d'hydroxyde de sodium est diluée 10 fois (solution S₁), puis S₁ est diluée 20 fois (solution S₂). Dans les conditions d'une gamme d'hydroxyde de sodium pour laquelle G = 0,25 · C (G en mS, C en mmol·L⁻¹, de 2,0 à 8,0 mmol·L⁻¹), S₂ donne G = 0,60 mS. Quelle masse d'hydroxyde de sodium (M = 40 g·mol⁻¹) contiennent 50,0 mL de S₀, en g, arrondie au centième ?",
+      "answerKey": {
+        "value": 0.96,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "C₂ = 0,60 / 0,25 = 2,4 mmol·L⁻¹, dans la gamme. Les deux dilutions se composent : S₀ a été diluée 10 × 20 = 200 fois, donc C₀ = 200 × 2,4 = 480 mmol·L⁻¹ = 0,480 mol·L⁻¹. Dans 50,0 mL : n = 0,480 × 0,0500 = 2,40·10⁻² mol, soit m = 2,40·10⁻² × 40 = 0,96 g ✓. Le piège courant est d'additionner les facteurs (10 + 20 = 30) au lieu de les multiplier : on trouverait 0,144 g.",
+      "difficulty": 3
+    }
+  ]
+}
