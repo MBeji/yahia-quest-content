@@ -1,0 +1,79 @@
+{
+  "matiere": "eveil-scientifique-5eme",
+  "chapitre": "09-vivants-milieu",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok sur le fond. Le texte et la figure disent la même convention : la flèche va vers celui qui mange, A → B se lit « A est mangé par B ». Le défaut est au rendu de la flèche dans une page arabe (constat 1).",
+    "teste_donc_enseigne": "ok",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok (fiche 5eme-base/eveil.md, وحدة الوسط البيئي : عناصر الوسط، التوازن البيئي، السلسلة الغذائيّة، الاصطياد واستهلاك الغذاء)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔗 السلسلة الغذائيّة ; cours.md § ⚖️ (⚠️ الفخّ الشائع) ; resume.md ; exercices/01-pratique.json#4 ; 02-boss.json#1, #2, #3 ; 03-revision.json#3 ; 04-defi.json#1, #2, #6 ; 05-entrainement.json#2, #6",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Les chaînes alimentaires sont écrites avec « → » entre deux mots arabes, dans un paragraphe RTL. Une flèche ne se met pas en miroir et le moteur ne l'isole pas quand elle est seule entre deux mots (bidi.ts, PROSE_ARROW_RE). « عشب → غزال » s'affiche donc avec عشب à droite, غزال à gauche, et une flèche qui pointe vers la droite, c'est-à-dire vers عشب, celui qui est mangé. Or la règle enseignée est « السهم يتّجه دائمًا نحو الآكل ». À l'écran, chaque chaîne contredit la règle. 02-boss#2 devient même trompeuse : la chaîne « fausse » «أرنب → عشب» s'affiche avec une flèche qui pointe vers le lapin, donc correcte en apparence. Les explications du même chapitre emploient d'ailleurs « ← » au sens « puis » (02-boss#1, 04-defi#1…), ce qui mélange deux conventions. Mis en P1 et non en P0, car la clé reste juste dans l'ordre logique des mots ; mais l'élève qui suit la flèche dessinée lit l'inverse.",
+      "preuve": "engine/src/shared/lib/bidi.ts : « Une flèche écrite en dur ne se retourne pas (le bidi ne met pas les flèches en miroir) et pointait à rebours dans une page arabe (issue #1228) » ; PROSE_ARROW_RE : une flèche « seule entre deux mots arabes, elle prend le sens de la phrase et se dessine telle qu'écrite ». Le chapitre 07-circulation-sang écrit déjà ses parcours avec « ← » (« القلب ← الرئتان ← القلب »), qui pointe vers la suite dans le sens de lecture arabe.",
+      "correction": [
+        {
+          "champ": "cours.md, resume.md, prompt/options/explanation des questions listées (hors <svg>)",
+          "avant": " → ",
+          "apres": " ← "
+        },
+        {
+          "champ": "cours.md",
+          "avant": "$$ نبتة → أرنب → ثعلب $$",
+          "apres": "$$ نبتة ← أرنب ← ثعلب $$"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "(عشب → غزال يعني الغزال يأكل العشب)",
+          "apres": "(عشب ← غزال يعني الغزال يأكل العشب)"
+        }
+      ],
+      "arbitrage_gravite": "P2",
+      "suite": "transmis à C1 (lisibilité)",
+      "arbitrage": "Rendu bidi de « → » en prose arabe (moteur, PROSE_ARROW_RE) : défaut de forme, pas de justesse ; le texte source est juste. Transmis à l'axe lisibilité, à traiter d'un bloc (SVT 7ᵉ-8ᵉ aussi) plutôt que flèche par flèche."
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Celui qui coupe les arbres est un « صيّاد » (chasseur) : l'agent ne colle pas à l'action et brouille un énoncé d'écologie, où le chasseur évoque un autre maillon de la chaîne.",
+      "preuve": "Lecture directe de l'énoncé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "صيّادٌ قطع كلّ أشجار غابةٍ لبناء مصنع.",
+        "apres": "رجلٌ قطع كلّ أشجار غابةٍ لبناء مصنع."
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Quasi-doublon de 01-pratique#6 : même question (« … تأخذ غذاءها من الأزهار عن طريق »), même clé « مصّ الرحيق », avec seulement l'abeille à la place du papillon.",
+      "preuve": "01-pratique#6 : الفراشة … مصّ الرحيق ; 03-revision#5 : النحلة … مصّ الرحيق.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "النحلة تأخذ غذاءها من الأزهار عن طريق:",
+        "apres": "يلتقط العصفور الحبوب ثمّ:"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#4 · exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indices de forme. En 02-boss#4, chaque distracteur affiche sa propre catégorie (« الغزال (عاشب) », « الأسد (لاحم) »), ce qui l'élimine d'emblée. En 04-defi#6, seule la clé porte la justification complète (« عاشب يأكل العشب ويأكله الأسد »).",
+      "preuve": "Constat de forme hors axe principal.",
+      "correction": {
+        "champ": "options",
+        "avant": "parenthèses de catégorie ou de justification dans les options",
+        "apres": "options nues (الغزال، الأسد، الأرنب، الدجاجة ; غزال، صقر، شجرة، حجر), justification déplacée dans l'explication"
+      }
+    }
+  ],
+  "verdict": "Clés justes (35 sur 35) et cours exact, mais toutes les chaînes alimentaires s'affichent avec une flèche inversée dans la page arabe (P1 de forme, à corriger en remplaçant « → » par « ← ») ; trois remarques P2."
+}

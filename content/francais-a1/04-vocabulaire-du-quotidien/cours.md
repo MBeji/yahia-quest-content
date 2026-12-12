@@ -6,7 +6,7 @@
 
 Avant de combattre, un héros salue. Les **salutations** ouvrent toutes les portes.
 
-On dit **bonjour** le matin et la journée, **bonsoir** le soir, et **salut** entre amis (familier). Pour partir, on dit **au revoir** (ou **salut**, familier).
+On dit **bonjour** le matin et la journée, **bonsoir** le soir, et **salut** entre amis (familier). Pour partir, on dit **au revoir** (ou **salut**, familier) ; le soir, on peut aussi dire **bonsoir** en partant.
 
 La **politesse** est ta première armure : **merci** (pour remercier), **s'il vous plaît** (pour demander poliment), **pardon** et **excusez-moi** (pour s'excuser ou attirer l'attention).
 
@@ -75,6 +75,8 @@ Voici le premier cercle de tout héros, la **famille** :
 | **grand-mère** | **grand-père** | grands-parents |
 
 _Mon **père** et ma **mère** sont mes **parents**. J'ai une **sœur** et un **frère**._
+
+La sœur de ton père ou de ta mère est ta **tante**, son frère ton **oncle**, et leurs enfants sont tes **cousins** (un **cousin**, une **cousine**).
 
 > ⚠️ Ne confonds pas : la **fille** (femme) et le **fils** (homme) sont les enfants ; mais « une fille » veut aussi dire une jeune personne de sexe féminin.
 

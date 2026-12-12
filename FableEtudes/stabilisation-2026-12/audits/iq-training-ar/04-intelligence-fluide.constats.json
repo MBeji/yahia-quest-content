@@ -1,0 +1,137 @@
+{
+  "matiere": "iq-training-ar",
+  "chapitre": "04-intelligence-fluide",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — cours.md et resume.md réduits à une ligne (thème sans théorie, assumé par la matière) ; rien de faux",
+    "teste_donc_enseigne": "ok — chaque énoncé énonce sa règle (XOR, rotation horaire, alternance…), les questions sont autoportantes",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-elite.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "La figure contredit la règle qu'elle illustre : la croix (symbole « deux cercles ») est posée dans une zone couverte par UN seul cercle. L'explication affirme pourtant « منطقة بدائرتين تحمل صليبًا ». La clé (étoile) reste juste car la règle est énoncée en toutes lettres, mais l'exemple visuel dément l'énoncé.",
+      "preuve": "Cercles C1 (40,42) r26, C2 (60,42) r26, C3 (50,60) r26. Centre de la croix (70,29) : d(C1)=32,7 > 26 (dehors), d(C2)=16,4 (dedans), d(C3)=36,9 (dehors) → 1 seul cercle. Le trait (26,30) : 18,4 / 36,1 / 38,4 → 1 cercle (cohérent). Le « ? » (50,50) : 12,8 / 12,8 / 10,0 → 3 cercles (cohérent). Point proposé (50,24) : 20,6 / 20,6 / 36,0 → exactement C1∩C2 hors C3. Doute P0/P1 : la question reste soluble par l'énoncé, d'où P1.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<line x1=\"67\" y1=\"26\" x2=\"73\" y2=\"32\"/><line x1=\"73\" y1=\"26\" x2=\"67\" y2=\"32\"/>",
+        "apres": "<line x1=\"47\" y1=\"21\" x2=\"53\" y2=\"27\"/><line x1=\"53\" y1=\"21\" x2=\"47\" y2=\"27\"/>"
+      },
+      "arbitrage": "Position vérifiée par la session : le centre proposé est dans l’intersection de deux cercles (r=26, centres (40,42) et (60,42)), hors du troisième.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Texte français visible dans la figure d'une matière arabe (« PLEIN + croix », « = dans la boîte »). La règle est déjà dans l'énoncé : supprimer les deux étiquettes.",
+      "preuve": "contentLanguage = ar (subject.json) ; la doctrine des figures exclut la prose dans le dessin.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "<text x=\"50\" y=\"66\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">PLEIN + croix</text>",
+          "apres": ""
+        },
+        {
+          "champ": "prompt",
+          "avant": "<text x=\"50\" y=\"78\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">= dans la boîte</text>",
+          "apres": ""
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Texte français visible dans la figure (« exemple : pointe en haut », « devient pointe à gauche ») dans une matière arabe ; il donne de plus la transformation en clair. Supprimer les deux étiquettes (l'énoncé et la flèche suffisent).",
+      "preuve": "contentLanguage = ar.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "<text x=\"50\" y=\"40\" font-size=\"8\" text-anchor=\"middle\" fill=\"#888\">exemple : pointe en haut</text>",
+          "apres": ""
+        },
+        {
+          "champ": "prompt",
+          "avant": "<text x=\"50\" y=\"50\" font-size=\"8\" text-anchor=\"middle\" fill=\"#888\">devient pointe à gauche</text>",
+          "apres": ""
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Texte français visible dans la figure (« exemple : 3 côtés, 2 points ») dans une matière arabe ; l'énoncé donne déjà la règle. Supprimer l'étiquette.",
+      "preuve": "contentLanguage = ar.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<text x=\"50\" y=\"96\" font-size=\"7\" text-anchor=\"middle\" fill=\"#64748b\">exemple : 3 côtés, 2 points</text>",
+        "apres": ""
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication décrit mal deux distracteurs : l'option « 4 coins » n'est pas l'union (union = 3 coins) ; l'option « أعلى-يمين + أسفل-يسار » garde deux coins, pas un seul. Clé et raisonnement principal justes.",
+      "preuve": "Options : b = TL seul ; c = TR + BL ; d = TL+TR+BL+BR. Union des deux cases = TL, TR, BR.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والشبكة التي تجمع كل الزوايا الملوّنة لا تُطفئ أيًّا منها. والتي تبقي على أعلى-يسار المشتركة تحتفظ بما كان يجب أن يختفي. والأخيرة تبقي على زاوية واحدة فقط وتنسى واحدة.",
+        "apres": "والشبكة التي تلوّن الزوايا الأربع لا تُطفئ شيئًا، بل تضيف أسفل-يسار التي لم تكن ملوّنة في أيّ خانة. والتي لا تُبقي إلّا أعلى-يسار المشتركة تحتفظ بما كان يجب أن يختفي وتحذف ما كان يجب أن يبقى. والتي تلوّن أعلى-يمين وأسفل-يسار تستبدل أسفل-يمين بزاوية لم تكن ملوّنة قطّ."
+      }
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de fait de quiz.json#4 : même opération XOR sur les mêmes positions (TL+BR ⊕ TL+TR = TR+BR), mêmes types de distracteurs ; seul l'habillage (cases colorées / points) change. Taguée d1 dans une mission boss ⭐⭐⭐.",
+      "preuve": "Re-résolu : TR et BR dans les deux cas."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé donne la règle ET l'applique à deux exemples, puis indique « المخمّس (5 أضلاع) » : la réponse est lue, pas inférée. Pour un exercice de « قاعدة خفية », retirer « (5 أضلاع) » laisserait au moins le comptage à l'élève.",
+      "preuve": "Réponse 5 lue dans l'énoncé."
+    },
+    {
+      "lieu": "exercices/04-elite.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "2, 3, 5, 8 admet aussi la règle « écarts +1, +2, +3 » → 12, absent des options ; la clé 13 (Fibonacci) est la seule option défendable, donc pas d'ambiguïté réelle, mais un élève qui trouve 12 est dérouté. Options non triées (11, 13, 16, 10).",
+      "preuve": "Écarts 1, 2, 3 → +4 → 12 ; somme des deux précédents → 13."
+    },
+    {
+      "lieu": "exercices/04-elite.json#5",
+      "gravite": "P2",
+      "categorie": "niveau",
+      "constat": "A et C sont identiques (barre horizontale + 4 points) : la réponse est la copie de B, sans appliquer la double transformation. Faible pour un palier élite ⭐⭐⭐⭐.",
+      "preuve": "A : barre (6..30, y30) + 4 points ; C : barre (74..98, y70) + 4 points ; clé = barre verticale + 2 points = B."
+    },
+    {
+      "lieu": "exercices/02-defi.json#6",
+      "gravite": "P3",
+      "categorie": "formulation",
+      "constat": "« الضلع الذي يحمل القطعة » : un coin appartient à deux côtés ; c'est la suite (haut, droite, bas) et l'explication (« الذي يلي القطعة ») qui lèvent l'ambiguïté. Formulation perfectible.",
+      "preuve": "Option c (coin BL + côté bas) porte aussi la pièce au sens littéral ; la suite des côtés tranche pour a."
+    },
+    {
+      "lieu": "exercices/04-elite.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Exercice difficulty 4 (challenge) dont toutes les questions sont d3 ; 02-defi (boss d3) ouvre par deux d1. Calibration.",
+      "preuve": "Lecture des champs difficulty."
+    }
+  ],
+  "verdict": "23 clés justes après re-résolution sur coordonnées ; à corriger : une figure (élite#2) qui contredit sa règle et trois figures portant du texte français."
+}

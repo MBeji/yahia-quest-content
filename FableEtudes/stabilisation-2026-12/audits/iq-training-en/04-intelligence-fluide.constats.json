@@ -1,0 +1,168 @@
+{
+  "matiere": "iq-training-en",
+  "chapitre": "04-intelligence-fluide",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok (cours et résumé d'une ligne, rien de faux)",
+    "teste_donc_enseigne": "cours volontairement vide (« no lesson », conception du thème : problèmes inédits) ; les règles sont données dans les énoncés ou à induire ; pas de constat (aucune section neuve autorisée)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-elite.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "La figure contredit sa propre règle : la croix (« 2 circles → cross ») est posée dans une zone qui n'appartient qu'à UN cercle, et l'explication affirme pourtant « a 2-circle zone carries a cross ». La clé (étoile pour 3 cercles) reste juste par l'énoncé, mais la « légende » montrée enseigne un code faux (doute P0/P1 : la clé n'est pas touchée).",
+      "preuve": "Cercles C1(40,42), C2(60,42), C3(50,60), r=26. Centre de la croix (70,29) : d(C1)=√(30²+13²)=32,7 > 26 ; d(C2)=√(10²+13²)=16,4 < 26 ; d(C3)=√(20²+31²)=36,9 > 26 ⇒ un seul cercle. Le trait (22–30, 30) : C1 seul ✓. Le « ? » (50,50) : dans les trois ✓. Point proposé (50,28) : d(C1)=d(C2)=17,2 < 26, d(C3)=32 > 26 ⇒ exactement deux cercles ; extrémités (47,25), (53,31) vérifiées au script dans C1∩C2 hors C3.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<line x1=\"67\" y1=\"26\" x2=\"73\" y2=\"32\"/><line x1=\"73\" y1=\"26\" x2=\"67\" y2=\"32\"/>",
+        "apres": "<line x1=\"47\" y1=\"25\" x2=\"53\" y2=\"31\"/><line x1=\"53\" y1=\"25\" x2=\"47\" y2=\"31\"/>"
+      },
+      "arbitrage": "Position vérifiée par la session : le centre proposé est dans l’intersection de deux cercles (r=26, centres (40,42) et (60,42)), hors du troisième.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication décrit le distracteur « filled but downward-flipped triangle » ; or les triangles de la suite pointent déjà vers le bas, et ce distracteur pointe vers le HAUT.",
+      "preuve": "Suite : polygon 18,60 6,40 30,40 → sommet (18,60) en bas : pointe en bas. Option c : 50,40 36,62 64,62 → sommet (50,40) en haut : pointe en haut. Option a (clé) : 50,62 36,40 64,40, pointe en bas ✓.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The filled but downward-flipped triangle changes the orientation",
+        "apres": "The filled but upward-flipped triangle changes the orientation"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 (précédent du chantier) : explication fausse sur le diagnostic d’un distracteur, vérifiée sur les coordonnées SVG.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication décrit mal deux distracteurs : la grille aux quatre coins colorés n'est pas « all the coloured corners » additionnés (l'union ferait 3 coins : TL, TR, BR) ; « the last keeps only one corner » décrit l'option à coin unique (TL), déjà citée, alors que l'option restante colore DEUX coins (TR + BL) et n'est jamais décrite.",
+      "preuve": "Gauche = {TL, BR}, milieu = {TL, TR}. XOR = {TR, BR} = option a ✓. Union = {TL, TR, BR} (3 coins) ; option d = 4 coins (ajoute BL, absent des deux). Option b = {TL} ; option c = {TR, BL}.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The grid that adds up all the coloured corners switches none off. The one that keeps the shared top-left keeps what should have disappeared. The last keeps only one corner and forgets one.",
+        "apres": "The grid with all four corners coloured switches nothing off and even adds the bottom-left, which neither box has. The one with only the top-left keeps exactly the corner that should have disappeared. The one with top-right and bottom-left keeps the right top corner but puts the bottom one on the wrong side."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 (précédent du chantier) : explication fausse sur le diagnostic d’un distracteur, vérifiée sur les coordonnées SVG.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication dit que la grille aux quatre points « also gives the union, even more crowded » : c'est faux, l'union des deux grilles n'a que trois points (TL, TR, BR) ; la grille à quatre points ajoute BL, présent dans aucune des deux.",
+      "preuve": "Grille 1 = {TL, BR}, grille 2 = {TL, TR}. Union = {TL, TR, BR} = option b. Option d = {TL, TR, BL, BR}.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "A third also gives the union, even more crowded.",
+        "apres": "A third is even more crowded: it fills all four cells, adding a bottom-left dot that is in neither grid."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 (précédent du chantier) : explication fausse sur le diagnostic d’un distracteur, vérifiée sur les coordonnées SVG.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Étiquettes SVG en français : « PLEIN + croix », « = dans la boîte ».",
+      "preuve": "Éléments <text> du prompt ; contentLanguage = en.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": ">PLEIN + croix</text>",
+          "apres": ">FILLED + cross</text>"
+        },
+        {
+          "champ": "prompt",
+          "avant": ">= dans la boîte</text>",
+          "apres": ">= in the box</text>"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Étiquettes SVG en français : « exemple : pointe en haut », « devient pointe à gauche ».",
+      "preuve": "Éléments <text> du prompt ; contentLanguage = en.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": ">exemple : pointe en haut</text>",
+          "apres": ">example: tip pointing up</text>"
+        },
+        {
+          "champ": "prompt",
+          "avant": ">devient pointe à gauche</text>",
+          "apres": ">turns to point left</text>"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Étiquette SVG en français : « exemple : 3 côtés, 2 points ».",
+      "preuve": "Élément <text> du prompt ; contentLanguage = en.",
+      "correction": {
+        "champ": "prompt",
+        "avant": ">exemple : 3 côtés, 2 points</text>",
+        "apres": ">example: 3 sides, 2 dots</text>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de quiz.json#4 (même configuration exacte : {TL, BR} ⊕ {TL, TR} → {TR, BR}), présenté comme « Brand-new rule » et étiqueté d1 dans l'exercice boss ⭐⭐⭐ ; 04-elite#3 reprend encore la même règle XOR en se disant « Brand-new ».",
+      "preuve": "Comparaison des deux SVG et des clés (option a dans les deux)."
+    },
+    {
+      "lieu": "exercices/04-elite.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "A et C sont identiques (barre horizontale, 4 points) : la réponse est simplement B recopiée, sans appliquer la double transformation ; item trivial pour un d3 élite.",
+      "preuve": "A : line 6,30→30,30 + 4 points ; C : line 74,70→98,70 + 4 points ; clé : barre verticale + 2 points = B."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Énoncé lourd et peu naturel (« The light square is to \"a dark square OF THE SAME SIZE\" as the light circle is to…? ») qui répète la règle déjà dite, et étiquette SVG « | ? » énigmatique.",
+      "preuve": "Lecture du prompt."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne les options par leur lettre (« b (4) », « a (3) », « d (6) ») alors qu'elles sont mélangées à l'affichage.",
+      "preuve": "Texte de l'explication.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "The trap: b (4) copies the square's total without recounting the sides, a (3) copies the triangle's, and d (6) adds one dot too many",
+        "apres": "The trap: 4 dots copies the square's total without recounting the sides, 3 dots copies the triangle's, and 6 dots adds one dot too many"
+      }
+    },
+    {
+      "lieu": "exercices/04-elite.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Options numériques non triées (11, 13, 16, 10).",
+      "preuve": "Lecture des options."
+    }
+  ],
+  "verdict": "Les 23 clés sont justes (23/23 en aveugle) ; à corriger : une figure qui contredit sa légende (élite#2), trois explications qui décrivent mal des distracteurs, des étiquettes de figures en français (3 items) et un doublon XOR. Remarque transverse : ce chapitre écrit en anglais britannique (colour, centre), 02-logique en américain."
+}

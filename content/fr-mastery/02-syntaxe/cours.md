@@ -44,4 +44,14 @@ Deux constructions permettent de focaliser un élément :
 
 La ponctuation n'est pas ornementale : elle structure les relations entre propositions. La **virgule** sépare les éléments juxtaposés et isole les appositions ou les CC détachés. Le **point-virgule** équilibre deux propositions de même rang. Les **deux-points** annoncent une explication, une conséquence ou une énumération. Le **tiret** encadre une incise ou une parenthèse syntaxique.
 
+
+- **Relative ou complétive ?** La **relative** complète un nom (son antécédent) et son « que » est un pronom qui a une fonction dans la subordonnée : _L'argument **que tu avances** me convainc_ (= lequel tu avances). La **complétive** complète un verbe ; son « que » est une simple conjonction : _Je sais **que tu as raison**._
+- **Subordonnée sujet** : une complétive ou une relative sans antécédent peut être sujet du verbe. _**Que cette hypothèse soit réfutée** ne surprend personne._ — _**Quiconque a lu ce roman** en mesure la portée._ (Qu'est-ce qui… ? / Qui est-ce qui… ?)
+- **Mode de la complétive** : les verbes d'opinion à la forme affirmative appellent l'indicatif (_Nous pensions qu'il **viendrait**_), les verbes de volonté, de souhait et de crainte le subjonctif (_Il voulait que nous **partions**_).
+- **Régime du verbe** : chaque verbe impose sa construction. _Veiller **à ce que**_ + subjonctif, mais _exiger **que**_, _ordonner **que**_. Deux verbes coordonnés de régimes différents ne peuvent partager le même complément : ✗ _Il s'intéresse et admire la syntaxe_ → ✓ _Il s'intéresse à la syntaxe et l'admire._
+- **Le zeugme** : un seul verbe régit deux compléments dans deux sens différents (✗ _Il sortit son mouchoir et ses excuses_). En dehors d'un effet de style voulu, on donne à chaque complément son verbe : _Il sortit son mouchoir et présenta ses excuses._
+- **Le participe détaché** se rapporte au sujet de la principale ; sinon, il y a rupture de construction (anacoluthe) : ✗ _Ayant relu son texte, les erreurs furent corrigées_ → ✓ _Ayant relu son texte, il en corrigea les erreurs._
+- **Corrélation de conséquence** : _tant de_, _tellement_, _si_ + … + **que**. Le corrélatif appelle « que » seul, jamais « si bien que » : _Il parla avec tant de clarté **que** l'auditoire fut conquis._
+- **Attribut du COD ou épithète ?** Remplace le COD par un pronom : l'attribut reste hors du pronom (_On **le** juge irrecevable_), l'épithète disparaît avec le nom (_Un argument solide convainc_ → _**Il** convainc_).
+
 > **À retenir** : analyser une phrase, c'est identifier ses propositions, les relier logiquement, puis attribuer à chaque groupe nominal ou verbal sa fonction précise au sein de la proposition qui le contient.

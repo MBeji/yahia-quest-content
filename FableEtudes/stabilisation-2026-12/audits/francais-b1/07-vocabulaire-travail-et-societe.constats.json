@@ -1,0 +1,101 @@
+{
+  "matiere": "francais-b1",
+  "chapitre": "07-vocabulaire-travail-et-societe",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions et collocations justes (« le climat » défini simplement comme « conditions météo d'une région », acceptable en B1)",
+    "teste_donc_enseigne": "ok — chaque mot et chaque collocation testés figurent dans les tableaux du cours",
+    "clarte_pour_l_age": "ok (B1)",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-revision.json#4",
+      "gravite": "P1",
+      "categorie": "formulation",
+      "constat": "Le nom « une décision » figure à la fois dans le texte à trous (« Nous devons ___ une décision rapidement ») et dans chaque option (« prendre une décision »…). Complétée avec la clé, la phrase devient « Nous devons prendre une décision une décision rapidement » : elle est agrammaticale. La réponse attendue reste évidente, mais la phrase modèle est fautive dans une matière de langue. J'ai classé en P1 plutôt qu'en P0, car c'est une erreur de construction de l'item et non d'orthographe ; le doute reste permis.",
+      "preuve": "Les options a à d répètent toutes « une décision ». Il faut garder seulement le verbe dans chaque option.",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "faire une décision",
+          "apres": "faire"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "donner une décision",
+          "apres": "donner"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "prendre une décision",
+          "apres": "prendre"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "jouer une décision",
+          "apres": "jouer"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-boss.json#1",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que « la seule préposition correcte est « de » ». Or « s'inquiéter pour » est tout aussi correct et courant : « je m'inquiète pour l'avenir de la planète », « je m'inquiète pour toi » (Le Robert). La clé reste juste, car « pour » seul n'est pas proposé. Le distracteur « pour à » n'est que du remplissage, construit visiblement pour contourner ce « pour » correct, et l'explication enseigne une règle trop stricte. Doute entre P0 et P1 : « ici » peut se lire « parmi ces options ».",
+      "preuve": "Le Robert, à l'article inquiéter : « s'inquiéter de qqch., pour qqn ». Les deux constructions sont admises. Parmi les options proposées, seul « de » est correct.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "pour à",
+          "apres": "en"
+        },
+        {
+          "champ": "explanation",
+          "avant": "On dit « s'inquiéter DE quelque chose » : je m'inquiète de l'avenir. ✓ Le piège courant est d'employer « à » ou « avec » par analogie avec d'autres verbes ; ici la seule préposition correcte est « de ».",
+          "apres": "On dit « s'inquiéter DE quelque chose » : je m'inquiète de l'avenir (on peut aussi dire « s'inquiéter pour »). ✓ Le piège courant est d'employer « à », « avec » ou « en » par analogie avec d'autres verbes : aucune de ces prépositions ne se construit avec « s'inquiéter »."
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "Reclassé P0 par la session : « s’inquiéter pour quelqu’un / quelque chose » est correct ; l’explication affirme une règle fausse (précédent C2b).",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication désigne la clé par sa lettre (« La phrase a est la seule cohérente »), alors que les options sont mélangées à l'affichage. Elle attribue aussi les erreurs au fait de rendre les deux verbes « transitifs à tort ». C'est vrai pour « démissionner » (« a démissionné l'entreprise / le salarié »), mais « licencier » est transitif : dans « a décidé de licencier » et « qui a licencié », c'est son emploi sans complément qui est fautif.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "L'employé « démissionne » (il part de lui-même) et le patron « licencie » (il renvoie). ✓ La phrase a est la seule cohérente. Le piège des trois autres est d'inverser les deux verbes ou de les rendre transitifs à tort.",
+        "apres": "L'employé « démissionne » (il part de lui-même) et le patron « licencie » (il renvoie). ✓ Seule la phrase « Mécontent, le salarié a décidé de démissionner ; son patron ne l'a pas licencié » est cohérente. Le piège des trois autres est d'inverser les deux verbes ou de donner un complément d'objet à « démissionner », qui n'en prend pas."
+      }
+    },
+    {
+      "lieu": "exercices/05-drill.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Cet item reprend 03-boss#4 : même collocation, mêmes quatre verbes, même clé. De plus, l'énoncé dit « faire ses efforts », peu idiomatique, alors que l'explication et le cours enseignent « faire des efforts ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quel verbe complète : « Pour protéger la planète, chacun doit ___ ses efforts. »",
+        "apres": "Quel verbe complète : « Pour protéger la planète, chacun doit ___ des efforts. »"
+      }
+    },
+    {
+      "lieu": "exercices/05-drill.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé demande « Quel mot signifie « espérer » ? », mais les options sont des définitions, pas des mots.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Quel mot signifie « espérer » ?",
+        "apres": "Que signifie « espérer » ?"
+      }
+    }
+  ],
+  "verdict": "Les 35 clés sont justes. À corriger : un item dont la phrase complétée répète « une décision » (P1), une explication qui exclut à tort « s'inquiéter pour » (P1), et trois formulations."
+}

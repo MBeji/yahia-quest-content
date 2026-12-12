@@ -39,6 +39,8 @@ Apprends d'abord à reconnaître ce que chacun désigne précisément.
 | **dichotomie**    | division nette en deux parties opposées                             |
 | **paradigme**     | modèle de pensée, cadre de référence dominant                       |
 | **protéiforme**   | qui change sans cesse de forme, aux aspects multiples               |
+| **intrinsèque**   | qui appartient en propre à une chose, indépendamment du contexte    |
+| **contingent**    | qui aurait pu ne pas être, non nécessaire (contraire : nécessaire)  |
 
 > ⚠️ Piège : ne confonds pas _exégèse_ (le commentaire d'un texte précis) et _herméneutique_ (la science générale de l'interprétation). On fait l'**exégèse** d'un poème ; on étudie l'**herméneutique** comme discipline.
 

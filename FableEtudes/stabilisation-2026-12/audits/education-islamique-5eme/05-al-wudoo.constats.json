@@ -1,0 +1,83 @@
+{
+  "matiere": "education-islamique-5eme",
+  "chapitre": "05-al-wudoo",
+  "questions_auditees": 35,
+  "desaccords": 2,
+  "desaccords_leves": [
+    "exercices/02-boss.json#4 : j'avais répondu « يعيد الوضوء بعد انتهاء الصلاة » de mémoire ; la question demande explicitement « بحسب التنبيه في الدرس », et l'encadré ⚠️ تنبيه du cours (repris du الدليل) dit « وإن طرأ الشكّ والمصلّي في الصلاة قطعها ». La clé « يقطع الصلاة ويستأنف » est fidèle au cours. Point de fiqh signalé au propriétaire à part (constat P2), sans le trancher."
+  ],
+  "cours": {
+    "exactitude": "ok — آية المائدة 6 vérifiée lettre à lettre (﴿وَأَرْجُلَكُمْ﴾ au nasb, conforme à قالون) ; hadiths conformes aux références citées ; fard/sunan/مستحبّات/نواقض conformes au fiqh malikite tel que le présente le الدليل. Deux points de fiqh à faire confirmer par le propriétaire (constats P2 pour_proprietaire)",
+    "teste_donc_enseigne": "ok — tout ce que testent les 35 questions figure dans cours.md",
+    "clarte_pour_l_age": "ok — dense (sept fard, huit sunan, dix مستحبّات) mais organisé en tableaux et listes, lisible à 10-11 ans",
+    "fidelite_fiche": "ok — conforme à la fiche 5eme-base/islamique.md (الوضوء : الفرائض، السنن، النواقض)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« مَن الصحابيّ الذي توضّأ ليُري الناس كيف كان طُهور رسول الله ﷺ ؟ » a deux réponses vraies parmi les options : عليّ (clé, athar cité par le cours) et عثمان بن عفّان, dont la démonstration du wudu prophétique (hadith de حُمران) est la plus célèbre de toutes. Un élève qui connaît le hadith de عثمان est sanctionné. De plus la clé « عليّ رضي الله عنه » est la seule option sans nom complet (indice de forme).",
+      "preuve": "Hadith de حُمران مولى عثمان : عثمان demanda de l'eau, fit le wudu trois fois chaque membre puis dit « رأيتُ رسول الله ﷺ توضّأ نحو وضوئي هذا » (البخاري 159، مسلم 226). L'athar de عليّ (« أحببتُ أن أُريكم كيف كان طهور رسول الله ﷺ ») est chez أبو داود والترمذي والنسائي. Les deux compagnons ont donc fait exactement ce que décrit l'énoncé ; seule la restriction au texte du cours départage, et l'énoncé ne la pose pas.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "مَن الصحابيّ الذي توضّأ ليُري الناس كيف كان طُهور رسول الله ﷺ؟",
+          "apres": "في الأثر الذي ذكره الدرس، مَن الصحابيّ الذي توضّأ ثمّ قال: «أَحْبَبْتُ أَنْ أُرِيَكُمْ كَيْفَ كَانَ طُهُورُ رَسُولِ اللهِ ﷺ»؟"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "عثمان بن عفّان رضي الله عنه",
+          "apres": "أبو عبيدة بن الجرّاح رضي الله عنه"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "عليّ رضي الله عنه",
+          "apres": "عليّ بن أبي طالب رضي الله عنه"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication dit « والغسل يُسنّ ثلاثًا » alors que le cours range « الغسلة الثانية والثالثة » parmi les مستحبّات, pas parmi les huit سنن. Dans un chapitre qui fait précisément distinguer سنّة et مستحبّ, le terme technique est mal employé (même flottement en 02-boss.json#2 : « والغسل ثلاثًا سنّةٌ ومستحبّ »).",
+      "preuve": "cours.md § سنن الوضوء ومستحبّاته : المستحبّات … « الغسلة الثانية والثالثة » ; la liste des سنن ne la contient pas.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والمسح مرّةٌ واحدة، والغسل يُسنّ ثلاثًا — عكس ما في أحد الخيارات.",
+        "apres": "والمسح مرّةٌ واحدة، والغسل يُستحبّ ثلاثًا — عكس ما في أحد الخيارات."
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« كم مرّةً توضّأ النبيّ ﷺ … » se lit littéralement « combien de fois a-t-il fait le wudu », alors qu'on demande combien de fois il lavait chaque membre ; et « لا تُستحبّ الزيادة » affaiblit le cours, qui dit la زيادة « مكروهة ».",
+      "preuve": "cours.md § مكروهات الوضوء : « الزيادة على الثلاث — توضّأ النبيّ ﷺ ثلاثًا ثلاثًا ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كم مرّةً توضّأ النبيّ ﷺ في العدد الذي لا تُستحبّ الزيادة عليه؟",
+        "apres": "كم مرّةً كان النبيّ ﷺ يغسل كلَّ عضوٍ في الوضوء، وهو العدد الذي تُكره الزيادة عليه؟"
+      }
+    },
+    {
+      "lieu": "cours.md § ⛔ نواقض الوضوء (encadré ⚠️ تنبيه) — et exercices/02-boss.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "pour_proprietaire": true,
+      "constat": "Point de fiqh à confirmer, non tranché : le cours (repris du الدليل) enseigne que le doute sur le حدث survenu pendant la prière oblige à la couper, et 02-boss.json#4 en fait sa clé, avec le distracteur « يُتمّ صلاته ولا يلتفت إلى الشكّ ». Ce distracteur est la position de la majorité des écoles, appuyée sur le hadith « لا ينصرف حتّى يسمع صوتًا أو يجد ريحًا » (البخاري ومسلم), et chez les malikites eux-mêmes on rapporte aussi l'avis qu'on poursuit la prière (يتمادى) puis on refait si le doute persiste. Si le texte du الدليل est bien celui-là, la question est fidèle (l'énoncé dit « بحسب التنبيه في الدرس ») ; à vérifier contre le manuel.",
+      "preuve": "cours.md : « وإن طرأ الشكّ والمصلّي في الصلاة قطعها، وإن كان إمامًا استخلف أحد المأمومين » ; explication de 02-boss.json#4 : « لأنّ الشكّ نفسه من النواقض »."
+    },
+    {
+      "lieu": "cours.md § 🚿 كيفيّة الوضوء — étape 5, et resume.md",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "pour_proprietaire": true,
+      "constat": "« يغسل يده اليمنى إلى العَضُد » (et dans le résumé « اليدين إلى العَضُد ») alors que la فريضة enseignée est « إلى المرفقين » (tableau des فرائض, 01-pratique.json#4). Pour un élève de 10 ans les deux limites se contredisent ; si c'est le libellé du الدليل, le garder mais dire que la فريضة s'arrête aux coudes inclus — à confirmer par le propriétaire.",
+      "preuve": "cours.md tableau : « غسل اليدين إلى المرفقين » ; étape 5 : « إلى العَضُد » ; resume.md : « اليدين إلى العَضُد ثلاثًا »."
+    }
+  ],
+  "verdict": "Clés justes sauf une question à deux réponses vraies (عثمان et عليّ ont tous deux montré le wudu du Prophète ﷺ) ; deux points de fiqh signalés au propriétaire sans être tranchés."
+}

@@ -39,6 +39,7 @@ Quand la principale passe au **passé** (imparfait, passé composé, passé simp
 Compare les deux tableaux : _vient → venait_, _est venu → était venu_, _viendra → viendrait_. La principale au passé fait basculer la subordonnée vers les temps « du fond du passé ».
 
 > ⚠️ Piège : après une principale au passé, **on ne dit pas** _Je croyais qu'il **vient**_ ni _qu'il **viendra**_ — le présent et le futur sont réservés à une principale au présent. Le passé appelle imparfait / plus-que-parfait / conditionnel.
+> Seule exception : un fait **encore vrai ou encore à venir au moment où l'on parle** peut garder le présent ou le futur (_Galilée a soutenu que la Terre **tourne**_ ; _Il m'a dit hier qu'il **viendra** demain_). Dans un récit coupé du présent, le recul s'impose.
 
 ## 🔮 Le conditionnel : le « futur du passé »
 

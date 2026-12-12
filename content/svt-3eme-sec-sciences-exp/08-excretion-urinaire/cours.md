@@ -240,7 +240,7 @@ La filtration glomérulaire, phénomène physique passif, donne l'urine primitiv
 
 ## 🔄 De l'urine primitive à l'urine définitive : réabsorption et sécrétion
 
-En 24 heures, 170 l de filtrat deviennent 1,5 l d'urine, et les 170 g de glucose filtrés ne laissent aucune trace dans l'urine. Pourtant l'ammoniaque, absent du plasma et de la capsule, apparaît dans le tube collecteur.
+En 24 heures, 170 l de filtrat deviennent 1,5 l d'urine, et les 170 g de glucose filtrés ne laissent aucune trace dans l'urine. Pourtant l'ammoniaque, absente du plasma et de la capsule, apparaît dans le tube collecteur.
 Où sont passés l'eau et le glucose, et d'où vient l'ammoniaque ?
 
 ::: definition
@@ -274,7 +274,7 @@ Chaque barre est le rapport quantité réabsorbée ÷ quantité filtrée du tabl
 1. Glucose : 170 g filtrés, 0 g excrétés. Les 170 g sont revenus au sang : réabsorption totale.
 2. Eau : 170 − 1,5 = 168,5 l réabsorbés, soit 99,1 %. Na⁺ : 560 − 5 = 555 g, soit 99,1 %. Cl⁻ : 620 − 9 = 611 g, soit 98,5 %. Il en reste dans l'urine : réabsorption partielle.
 3. Urée : 30 g excrétés dans 1,5 l, soit 30 ÷ 1,5 = 20 g/l dans l'urine contre 0,30 g/l dans le plasma, environ 67 fois plus. L'urée est concentrée parce qu'une grande partie de l'eau a été réabsorbée.
-4. Ammoniaque : 0 g/l dans le plasma et dans la capsule, 0,5 g/l dans le tube collecteur (document 12). Il a été ajouté dans le tube : c'est une sécrétion.
+4. Ammoniaque : 0 g/l dans le plasma et dans la capsule, 0,5 g/l dans le tube collecteur (document 12). Elle a été ajoutée dans le tube : c'est une sécrétion.
 5. Conclure : urine définitive = urine primitive − substances réabsorbées + substances sécrétées.
 
 :::

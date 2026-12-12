@@ -1,0 +1,67 @@
+{
+  "matiere": "education-islamique-4eme",
+  "chapitre": "06-sourate-al-ghashiya",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un défaut de texte coranique : le verset 11 est donné dans la lecture de حفص («لَّا تَسْمَعُ فِيهَا لَٰغِيَةً») alors que chapter.json et la fiche imposent رواية قالون عن نافع, qui lit «لَّا تُسْمَعُ فِيهَا لَٰغِيَةٌ». Les 25 autres versets ont été vérifiés lettre à lettre (rasm et ḥarakāt) et sont conformes ; nombre de versets (26), caractère mecquois, gloses et سبب النزول du v. 17 justes",
+    "teste_donc_enseigne": "ok — toutes les notions testées figurent dans cours.md",
+    "clarte_pour_l_age": "ok pour 9-10 ans ; glossaire riche, sens global clair",
+    "fidelite_fiche": "ok — الغاشية (1→26) au programme de 4ème, الثلاثي الثاني"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🕌 نَقْرَأُ السُّورَةَ بِتَرْتِيلٍ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "pour_proprietaire": true,
+      "constat": "Verset 11 recopié selon حفص : «لَّا تَسْمَعُ فِيهَا لَٰغِيَةً». Dans رواية قالون عن نافع, que déclarent chapter.json («مصحف الجمهورية التونسية (رواية قالون عن نافع)») et la fiche («Jamais ورش, jamais حفص»), on lit «لَّا تُسْمَعُ فِيهَا لَٰغِيَةٌ» (verbe au passif, لاغيةٌ au nominatif). L'élève qui apprend ce texte par cœur récite autrement que le muṣḥaf tunisien. Le glossaire suit la même lecture de حفص («لَٰغِيَةً») ; resume.md donne déjà «لَاغِيَةٌ» au nominatif, ce qui fait une incohérence de plus. Seul ce verset diffère entre les deux riwāyāt dans la sourate : تَصْلَىٰ (نافع : fatḥa), بِمُصَيْطِرٍ (قالون : ṣād) et إِيَابَهُمْ sont conformes. Seule réserve : la graphie de la ṣila du mīm al-jamʿ (لَهُمْ، عَلَيْهِم، إِيَابَهُمْ، حِسَابَهُمْ) dans le muṣḥaf tunisien, que je laisse au propriétaire. Je demande une confirmation sur le muṣḥaf papier.",
+      "preuve": "Lectures du v. 88:11 : نافع «لا تُسمَع فيها لاغيةٌ» ; ابن كثير وأبو عمرو ورويس «لا يُسمَع فيها لاغيةٌ» ; الباقون (dont حفص) «لا تَسمَع فيها لاغيةً» (النشر في القراءات العشر، سورة الغاشية). Le cours glose d'ailleurs «فَلَا يُسْمَعُ فِي الْجَنَّةِ كَلَامٌ سَيِّئٌ», ce qui est le sens de la lecture de نافع.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةً ۝",
+          "apres": "لَّا تُسْمَعُ فِيهَا لَٰغِيَةٌ ۝"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **لَٰغِيَةً**: كَلِمَةً لَغْوًا وَبَاطِلًا؛ فَلَا يُسْمَعُ فِي الْجَنَّةِ كَلَامٌ سَيِّئٌ.",
+          "apres": "- **لَٰغِيَةٌ**: كَلِمَةٌ لَغْوٌ وَبَاطِلٌ؛ فَلَا يُسْمَعُ فِي الْجَنَّةِ كَلَامٌ سَيِّئٌ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "فِي **جَنَّةٍ عَالِيَةٍ**، لَا تَسْمَعُ فِيهَا كَلِمَةً سَيِّئَةً،",
+          "apres": "فِي **جَنَّةٍ عَالِيَةٍ**، لَا تُسْمَعُ فِيهَا كَلِمَةٌ سَيِّئَةٌ،"
+        }
+      ],
+      "arbitrage": "Confirmé par la session : Nāfiʿ (Qālūn) lit «لَا تُسْمَعُ فِيهَا لَاغِيَةٌ» (التاء مضمومة ورفع لاغية ; الشاطبية) ; resume.md porte déjà «لَاغِيَةٌ». Fidélité à la رواية prescrite par la fiche, corrigé.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indices de forme : la clé reprend le mot de l'énoncé (﴿إِلَّا مِن ضَرِيعٍ﴾ → «الضَّرِيعُ، وَهُوَ شَوْكٌ…») ; même chose en quiz#5 (﴿نَّاعِمَةٌ﴾ → «وُجُوهٌ نَاعِمَةٌ…»). En defi#3, la clé est la seule option entre guillemets. La clé est strictement la plus longue dans 22/35 items (03-revision 5/6, 04-defi 5/6) et la plupart des distracteurs sont des repoussoirs moraux qu'on écarte d'emblée.",
+      "preuve": "Mesure stricte par script ; lecture des options.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "الضَّرِيعُ، وَهُوَ شَوْكٌ لَا يُسْمِنُ وَلَا يُغْنِي مِنْ جُوعٍ",
+        "apres": "شَوْكٌ لَا يُسْمِنُ وَلَا يُغْنِي مِنْ جُوعٍ"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons : defi#4 = boss#4 (ordre الإبل/السماء/الجبال/الأرض) ; le nombre de versets (26) est demandé quatre fois (quiz#2, pratique#2, revision#1, entrainement#1) ; quiz#4 = pratique#5 (الغاشية = يوم القيامة) ; boss#3 = entrainement#2 (الضريع) ; quiz#1 ≈ pratique#3 (مكّيّة).",
+      "preuve": "Comparaison des énoncés/options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَرَادَتْ مُعَلِّمَةٌ أَنْ تُرَتِّبَ آيَاتِ التَّأَمُّلِ بِحَسَبِ وُرُودِهَا فِي السُّورَةِ. مَا التَّرْتِيبُ الصَّحِيحُ؟",
+        "apres": "أَيُّ نَعِيمٍ مِنْ نَعِيمِ الْجَنَّةِ ذَكَرَتْهُ السُّورَةُ بَعْدَ ﴿فِيهَا سُرُرٌ مَّرْفُوعَةٌ﴾ مُبَاشَرَةً؟ (options à réécrire : وَأَكْوَابٌ مَّوْضُوعَةٌ / وَنَمَارِقُ مَصْفُوفَةٌ / فِيهَا عَيْنٌ جَارِيَةٌ / وَزَرَابِيُّ مَبْثُوثَةٌ — clé : وَأَكْوَابٌ مَّوْضُوعَةٌ)"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) ; un P0 de texte coranique : le verset 11 est dans la lecture de حفص au lieu de قالون (à confirmer sur le muṣḥaf tunisien) ; le reste est de la finition (indices de forme, doublons)."
+}

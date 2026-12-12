@@ -1,0 +1,192 @@
+{
+  "matiere": "iq-training-fr",
+  "chapitre": "02-logique",
+  "questions_auditees": 23,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — cours de deux lignes, sans leçon par conception (« aucune leçon ») ; rien de faux",
+    "teste_donc_enseigne": "sans objet par conception (matière d'entraînement QI sans théorie) ; les syllogismes et la contraposée ne sont expliqués que dans les corrections. Pas de section à ajouter (règle du chantier)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "sans fiche (gradeSlug null)"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le modèle de l'analogie (rond → triangle) est présenté comme « la figure qui a un côté de plus », ce qui est faux : un rond n'a aucun côté droit et un triangle en a 3 (+3, pas +1). L'explication l'avoue elle-même (« 0 côté droit devient un triangle (3 côtés)… mais la vraie règle lisible est +1 côté »). La figure contredit la règle énoncée ; appliquée telle que le modèle la montre (+3), la règle mènerait à un heptagone, absent des options.",
+      "preuve": "Côtés droits : rond 0, triangle 3 → écart +3. Carré 4 + 3 = 7 (heptagone, non proposé) ; 4 + 1 = 5 (pentagone, la clé). La clé ne tient donc que si on ignore le modèle dessiné et qu'on lit seulement la règle écrite, que ce même modèle contredit. Avec le modèle triangle → carré (3 → 4, +1), la règle, la figure et la clé (pentagone) concordent ; les options restent inchangées (losange 4, triangle 3, hexagone 6 restent des distracteurs justes à diagnostiquer).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "Analogie : le rond est au triangle ce que le carré est à … ? À gauche le modèle (rond → triangle) : on remplace la figure par celle qui a un côté de plus.",
+          "apres": "Analogie : le triangle est au carré ce que le carré est à … ? À gauche le modèle (triangle → carré) : on remplace la figure par celle qui a un côté de plus."
+        },
+        {
+          "champ": "prompt",
+          "avant": "<circle cx=\"16\" cy=\"30\" r=\"10\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>",
+          "apres": "<polygon points=\"16,22 8,38 24,38\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>"
+        },
+        {
+          "champ": "prompt",
+          "avant": "<polygon points=\"52,22 44,38 60,38\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>",
+          "apres": "<rect x=\"44\" y=\"22\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\"/>"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La transformation du modèle : on passe d'une figure à celle qui a un côté de plus. Le rond (vu comme 0 côté droit) devient un triangle (3 côtés)… mais la vraie règle lisible est « +1 côté » appliquée au carré. Le carré a 4 côtés, il doit donc devenir un pentagone, 5 côtés.",
+          "apres": "La transformation du modèle : on passe d'une figure à celle qui a un côté de plus. Le triangle (3 côtés) devient un carré (4 côtés) : +1 côté. Appliquée au carré, qui a 4 côtés, la règle donne une figure à 5 côtés : un pentagone."
+        }
+      ],
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic de distracteur faux : la case à 2 points est attribuée à « on lit le numéro de la colonne au lieu de la ligne ». Or la case « ? » est en colonne 3 : lire la colonne donnerait aussi 3 points, jamais 2.",
+      "preuve": "Dans la figure, le « ? » est à x = 80, dans la 3e colonne (65 → 94) et la 3e ligne (65 → 94). Numéro de ligne = 3, numéro de colonne = 3 : les deux lectures donnent 3 points. La case à 2 points vient de la 2e ligne (recopiée), pas d'une confusion ligne/colonne.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "la case à 2 points (on lit le numéro de la colonne au lieu de la ligne)",
+        "apres": "la case à 2 points (on recopie la 2e ligne)"
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Distracteur mal décrit : l'explication parle d'un « carré plein mais réduit », or l'option est un petit carré VIDE (fill=\"none\"). La parenthèse (« on a changé la taille, pas le remplissage ») se contredit avec « plein ».",
+      "preuve": "Options : carré 36 vide, cercle plein, carré 36 plein (clé), carré 24×24 fill=\"none\" (vide). Aucun carré plein réduit n'existe parmi les options ; le distracteur visé est le petit carré vide.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "le carré plein mais réduit (on a changé la taille, pas le remplissage)",
+        "apres": "le petit carré resté vide (on a changé la taille, pas le remplissage)"
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic de distracteur faux : « 16 saute deux pas (+5) ». Deux pas de +3 donnent 11 + 6 = 17, pas 16 ; 16 correspond à un écart de +5, sans rapport avec « deux pas ».",
+      "preuve": "python : 11+3 = 14 (clé), 11+2*3 = 17 ≠ 16 ; 16 − 11 = 5.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "16 saute deux pas (+5).",
+        "apres": "16 ajoute +5 (écart trop grand)."
+      },
+      "suite": "corrigé",
+      "arbitrage": "Confirmé par la session (calcul refait au script)."
+    },
+    {
+      "lieu": "exercices/02-defi.json#6",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "La figure de la ligne 1 n'est pas la superposition annoncée : dans la 3e case, le trait vertical est tracé en x = 73, à l'extrémité gauche du trait horizontal (73 → 89), ce qui dessine « ⊢ » et non la croix que l'explication affirme. La clé (carré + cercle) reste juste et unique, d'où P1 et non P0.",
+      "preuve": "Case 1 : vertical centré sur x = 19 (centre de la colonne 4 → 34). Case 2 : horizontal 42 → 58, centré sur 50. La superposition en case 3 (66 → 96, centre 81) devrait donner un vertical en x = 81 et un horizontal 73 → 89 : une croix. Le fichier trace le vertical en x = 73. La ligne 2 (cercle centré 82 + trait 74 → 90) est, elle, correcte.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<line x1=\"73\" y1=\"10\" x2=\"73\" y2=\"28\" stroke=\"#1f2937\" stroke-width=\"2\"/>",
+        "apres": "<line x1=\"81\" y1=\"10\" x2=\"81\" y2=\"28\" stroke=\"#1f2937\" stroke-width=\"2\"/>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-elite.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Deux transformations expliquent A → B (flèche vers le haut → flèche vers la droite) : le quart de tour horaire (clé : C vers la gauche → haut) et la symétrie par rapport à la diagonale montante, qui envoie la gauche vers le BAS (un distracteur). Les flèches étant symétriques, rien ne départage. Contrairement à 02-defi#3 (« une rotation ») et 01-pratique#3 (« un demi-tour »), l'énoncé ne précise pas le type. Doute : la rotation est la lecture usuelle des tests de QI, mais la réponse « bas » est défendable.",
+      "preuve": "Repère écran (y vers le bas) : haut = (0,−1), droite = (1,0), gauche = (−1,0). Rotation horaire (x,y)→(−y,x) : (0,−1)→(1,0) ✓, (−1,0)→(0,−1) = haut. Symétrie (x,y)→(−y,−x) : (0,−1)→(1,0) ✓, (−1,0)→(0,1) = bas. Les deux transforment A en B ; elles divergent sur C.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "découvre la transformation qui mène de A à B, puis applique-la à C.",
+        "apres": "découvre la rotation qui mène de A à B, puis applique-la à C."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-defi.json#2, exercices/02-defi.json#4, exercices/04-elite.json#4, exercices/01-pratique.json#5",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Explications qui désignent une option par son rang ou sa lettre alors que l'ordre est mélangé à l'affichage : « La quatrième figure trace trois côtés » (02-defi#2, où ce n'est même pas la 4e dans le fichier), « La quatrième inverse l'inclusion » (02-defi#4), « La quatrième figure pose son point » (04-elite#4), « d invente une affirmation » (01-pratique#5).",
+      "preuve": "Lecture des explications ; shuffleOptions mélange l'ordre à chaque tentative.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "La quatrième figure trace trois côtés d'un carré",
+          "apres": "La ligne brisée trace trois côtés d'un carré"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La quatrième inverse l'inclusion",
+          "apres": "« Tous les Vrouks sont des Gloms » inverse l'inclusion"
+        },
+        {
+          "champ": "explanation",
+          "avant": "La quatrième figure pose son point",
+          "apres": "Le cercle décentré pose son point"
+        },
+        {
+          "champ": "explanation",
+          "avant": "d invente une affirmation",
+          "apres": "« aucune créature ne porte de chapeau » invente une affirmation"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/02-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon : même suite 2, 5, 8, 11 → 14, mêmes distracteurs 13 et 15, que exercices/01-pratique.json#2 ; et ce doublon est placé dans le Défi ⭐⭐⭐. De même 04-elite#1 reprend la grille de quiz#1 (1, 2, 3 points par colonne, mêmes options de 1 à 4 points) : facile pour une « Élite » d3.",
+      "preuve": "Comparaison des énoncés et des options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(à réécrire par l'auteur)",
+        "apres": "(une autre suite arithmétique, p. ex. 3, 7, 11, 15, ? → 19)"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La légende de la figure, « L'Éclair monte ↑, puis ? », nomme un « Éclair » qui ne correspond à rien dans l'énoncé (il s'agit d'un triangle rouge).",
+      "preuve": "Lecture de la balise <text> du SVG de l'énoncé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "L'Éclair monte ↑, puis ?",
+        "apres": "Le triangle pointe ↑, puis ?"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'énoncé répète deux fois la même information.",
+      "preuve": "« Trois de ces flèches pointent dans la même direction […] Trois flèches sur quatre ont la même direction. »",
+      "correction": {
+        "champ": "prompt",
+        "avant": "Trois de ces flèches pointent dans la même direction, une seule est différente. Quel est l'intrus ? Trois flèches sur quatre ont la même direction.",
+        "apres": "Trois de ces flèches pointent dans la même direction, une seule est différente. Quel est l'intrus ?"
+      }
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La figure de l'énoncé montre uniquement les trois polygones conformes (triangle, carré, pentagone) ; l'élève trouve l'intrus en cherchant l'option absente de la figure, sans appliquer la règle. On peut aussi croire que l'intrus se trouve parmi les trois figures dessinées.",
+      "preuve": "Énoncé : triangle, carré, pentagone ; options : triangle, carré, cercle, pentagone.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(figure de l'énoncé)",
+        "apres": "retirer la figure de l'énoncé (les options suffisent)"
+      }
+    }
+  ],
+  "verdict": "Toutes les clés sont justes (23/23 en accord). En revanche, quatre explications sont fausses : le modèle incohérent rond → triangle de quiz#3 et trois diagnostics de distracteur faux. S'y ajoutent une figure de superposition mal tracée, une analogie ambiguë rotation/symétrie, des renvois par rang et des doublons."
+}

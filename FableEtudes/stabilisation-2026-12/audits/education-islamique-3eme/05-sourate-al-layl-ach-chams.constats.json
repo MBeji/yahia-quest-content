@@ -1,0 +1,102 @@
+{
+  "matiere": "education-islamique-3eme",
+  "chapitre": "05-sourate-al-layl-ach-chams",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — texte coranique cité (الليل 1-6، الشمس 1-6 و9-10، الشمس 11 dans les explications) vérifié lettre à lettre (rasm et ḥarakāt) : conforme ; nombres de versets 21 / 15 justes ; sens (لشتّى، اليسرى/العسرى، زكّاها/دسّاها، ثمود والناقة) fidèles au شرح usuel",
+    "teste_donc_enseigne": "ok — toutes les notions testées sont dans cours.md (le verset «ونفس وما سوّاها», distracteur de boss#5, y est évoqué en prose)",
+    "clarte_pour_l_age": "ok — langue simple et entièrement vocalisée ; seul «اسْتَغْنَى» n'est jamais glosé pour un enfant de 8-9 ans",
+    "fidelite_fiche": "ok — الليل (21) et الشمس (15) au programme de 3ème (fiche § المجال 1)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Le démonstratif duel «هَاتَيْنِ» renvoie à deux versets alors que la question en propose quatre, et aucun antécédent n'est posé : l'énoncé ne se lit pas proprement (duel sur un ensemble de quatre).",
+      "preuve": "Quatre options (وَالشَّمْسِ وَضُحَاهَا / وَاللَّيْلِ إِذَا يَغْشَىٰ / وَالْقَمَرِ إِذَا تَلَاهَا / وَنَفْسٍ وَمَا سَوَّاهَا) ; «من هاتين» suppose exactement deux référents. La clé (b) reste juste.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَيُّ آيَةٍ مِنْ هَاتَيْنِ تَدُلُّكَ عَلَى أَنَّ السُّورَةَ هِيَ سُورَةُ اللَّيْلِ لَا الشَّمْسِ؟",
+        "apres": "أَيُّ آيَةٍ مِنْ هَذِهِ الْآيَاتِ تَدُلُّكَ عَلَى أَنَّ السُّورَةَ هِيَ سُورَةُ اللَّيْلِ لَا الشَّمْسِ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Sujet singulier «أَشْقَى قَوْمِ ثَمُودَ» suivi de «فَعَصَوْا» et d'options au pluriel («عَقَرُوا النَّاقَةَ») : l'accord flotte entre l'auteur (أشقاها) et le peuple. Juste et univoque, mais lourd.",
+      "preuve": "Le cours dit «أَشْقَاهُمْ عَقَرَ النَّاقَةَ، فَعَصَوْا رَبَّهُمْ» ; la question attribue l'acte au أشقى puis conjugue au pluriel.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "مَا الَّذِي فَعَلَهُ أَشْقَى قَوْمِ ثَمُودَ فَعَصَوْا بِهِ رَبَّهُمْ كَمَا فِي سُورَةِ الشَّمْسِ؟",
+        "apres": "مَاذَا فَعَلَ قَوْمُ ثَمُودَ بِالنَّاقَةِ فَعَصَوْا رَبَّهُمْ، كَمَا فِي سُورَةِ الشَّمْسِ؟"
+      }
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé donne la réponse : «نَزَلَتَا فِي مَكَّةَ، فَهُمَا سُورَتَانِ ...» → «مَكِّيَّتَانِ». La question ne teste que la dérivation du mot.",
+      "preuve": "La prémisse de l'énoncé contient le critère de la clé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كِلْتَا سُورَتَيِ اللَّيْلِ وَالشَّمْسِ نَزَلَتَا فِي مَكَّةَ، فَهُمَا سُورَتَانِ ...",
+        "apres": "سُورَتَا اللَّيْلِ وَالشَّمْسِ سُورَتَانِ ..."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Option d «لَا نَعْرِفُ» est une méta-option («je ne sais pas»), proscrite par la barre qualité.",
+      "preuve": "quality-bar.md § No meta-options.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "لَا نَعْرِفُ",
+        "apres": "خَطَأٌ، فِيهَا: وَاللَّيْلِ إِذَا يَغْشَىٰ"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indice de forme : la clé est la seule option portant une glose «أَيْ طَرِيقِ الصُّعُوبَةِ» (même chose en quiz.json#3 «أَيْ طَرِيقِ الْخَيْرِ») ; plus largement, la clé est strictement la plus longue dans 12/35 items (05-entrainement 4/6 : #2, #3, #5, #6) et beaucoup de distracteurs sont des absurdités pour l'âge («لِلنَّوْمِ»، «لِلَّعِبِ»، «أَنْ نَلْعَبَ كَثِيرًا»).",
+      "preuve": "Mesure stricte de longueur par script ; lecture des options.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "يُيَسِّرُهُ لِلْعُسْرَى، أَيْ طَرِيقِ الصُّعُوبَةِ",
+        "apres": "يُيَسِّرُهُ لِلْعُسْرَى"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons de fait dans le chapitre : quiz#1 / pratique#1 / entrainement#1 (première آية de الليل) ; quiz#4 / pratique#4 / entrainement#2 (مكّيّتان) ; boss#1 / entrainement#3 (لشتّى, mêmes options) ; quiz#3 / pratique#6 / revision#6 (اليسرى) ; boss#2 / defi#4 (العسرى).",
+      "preuve": "Comparaison des énoncés et options.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَوَّلُ آيَةٍ فِي سُورَةِ اللَّيْلِ هِيَ ...",
+        "apres": "مَا الْآيَةُ الَّتِي تَأْتِي بَعْدَ: وَمَا خَلَقَ الذَّكَرَ وَالْأُنثَىٰ ؟ (options à réécrire : إِنَّ سَعْيَكُمْ لَشَتَّىٰ / فَأَمَّا مَنْ أَعْطَىٰ وَاتَّقَىٰ / وَالنَّهَارِ إِذَا تَجَلَّىٰ / وَصَدَّقَ بِالْحُسْنَىٰ — clé : إِنَّ سَعْيَكُمْ لَشَتَّىٰ)"
+      }
+    },
+    {
+      "lieu": "chapter.json (sources)",
+      "gravite": "P3",
+      "categorie": "forme",
+      "pour_proprietaire": true,
+      "constat": "La fiche impose رواية قالون (مصحف الجمهورية التونسية) ; chapter.json cite quran.com (حفص). Pour les versets cités ici, rasm et ḥarakāt coïncident entre les deux riwāyāt, sauf la ṣila facultative de mīm al-jamʿ chez قالون («سَعْيَكُمْ» / «سَعْيَكُمُو») selon la graphie retenue par le muṣḥaf tunisien — à confirmer par le propriétaire, je ne tranche pas.",
+      "preuve": "Fiche 3eme-base/islamique.md l.133 ; chapter.json sources[1].",
+      "correction": {
+        "champ": "chapter.json sources[1]",
+        "avant": "القرآن الكريم، سورة الليل (92) وسورة الشمس (91) — quran.com",
+        "apres": "القرآن الكريم، سورة الليل (92) وسورة الشمس (91) — المصحف برواية قالون عن نافع (المصحف التونسي)"
+      }
+    }
+  ],
+  "verdict": "Chapitre juste : 35/35 clés confirmées à l'aveugle, texte coranique conforme ; un énoncé mal formé (duel «هاتين» sur quatre options) à reprendre, le reste est de la finition (indices de forme, doublons, distracteurs faibles)."
+}

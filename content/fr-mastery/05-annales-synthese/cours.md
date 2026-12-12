@@ -29,7 +29,8 @@ La syntaxe étudie **comment la phrase est construite** et comment ce montage pr
 La grammaire contrôle les **accords**, les **modes et temps**, et la **cohérence temporelle**.
 
 - **Accords délicats** : participe passé avec _avoir_ (COD antéposé), participe passé des verbes pronominaux, accords du sujet inversé ou collectif.
-- **Modes et temps** : le subjonctif après l'expression du doute, de la volonté, de la concession ; le conditionnel d'hypothèse ou d'information non confirmée ; l'imparfait/passé simple dans le récit.
+- **Modes et temps** : le subjonctif après l'expression du doute, de la volonté, du sentiment (_il est étonnant que_), de la concession, et après _sans que_ ; le conditionnel d'hypothèse ou d'information non confirmée ; l'imparfait/passé simple dans le récit. _De sorte que_ prend l'indicatif pour une conséquence réelle (_de sorte qu'on ne pouvait rien lui reprocher_) et le subjonctif pour une conséquence recherchée (_de sorte qu'on ne pût rien lui reprocher_).
+- **Formes soutenues** : après un verbe au passé, la langue littéraire emploie le subjonctif imparfait (_sans qu'il en **eût** conscience_). Le conditionnel passé 2e forme, de même forme que le plus-que-parfait du subjonctif, exprime l'irréel du passé : _**Eût-il osé**, on l'**eût** admiré_ = _S'il avait osé, on l'aurait admiré_.
 - **Concordance des temps** : harmoniser le temps de la subordonnée avec celui de la principale (« je croyais qu'il **viendrait** », et non « viendra »).
 
 **Méthode** : remonter au déclencheur (verbe principal, conjonction) pour décider du mode et du temps, plutôt que de se fier à l'oreille.
