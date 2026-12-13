@@ -96,8 +96,7 @@ signatures neuves ; les séries ensuite, seulement si la dernière vague a encor
   260 questions, étages d2 à d4, aucune étiquette d'erreur (le registre n'en a pas au niveau Bac :
   les manques sont relevés dans les rapports d'auteurs).
 - **Contrôle local** (`content:gisement:controle`) : 26 textes partageaient une formule d'énoncé
-  standard de 8 mots (« … est muni d'un repère orthonormé direct… », « soit f la fonction définie
-  sur… », « droites de régression de y en x et de x en y ») ; reformulés. Résultat final : 0 plage
+  standard de 8 mots (formule de repère du plan ou de l'espace, présentation d'une fonction, intitulé des deux droites de régression), jamais une donnée ; reformulés. Résultat final : 0 plage
   ≥ 8 mots, 0 exercice source dont trois données soient reprises.
 - **Audit** (trois auditeurs indépendants, re-résolution à l'aveugle) : 0 clé fausse, 0 figure
   fausse sur 260 questions ; reprises faites : 2 doubles réponses, 2 doublons de chaîne entre
