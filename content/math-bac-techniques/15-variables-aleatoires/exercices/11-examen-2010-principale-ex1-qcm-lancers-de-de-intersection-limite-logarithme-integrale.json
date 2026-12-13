@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 1 ⭐⭐ : QCM, lancers répétés d'un dé, probabilité d'une intersection, limite avec logarithme et calcul intégral",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "On lance dix fois de suite un dé cubique équilibré dont les six faces sont numérotées 1, 2, 3, 4, 5 et 6, et l'on note X le nombre de fois où la face numérotée 2 apparaît au cours des dix lancers. Que vaut p(X ≥ 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5/6)¹⁰"
+        },
+        {
+          "id": "b",
+          "text": "(1/6)¹⁰"
+        },
+        {
+          "id": "c",
+          "text": "10 × (1/6) × (5/6)⁹"
+        },
+        {
+          "id": "d",
+          "text": "1 − (5/6)¹⁰"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'événement (X ≥ 1) a pour contraire (X = 0) : la face 2 n'apparaît à aucun des dix lancers. Les lancers sont indépendants et chacun donne une autre face que 2 avec la probabilité 5/6, donc p(X = 0) = (5/6)¹⁰ et p(X ≥ 1) = 1 − (5/6)¹⁰ ✓. La valeur (5/6)¹⁰ est p(X = 0) elle-même, sans passer au contraire ; (1/6)¹⁰ est la probabilité d'obtenir 2 aux dix lancers ; 10 × (1/6) × (5/6)⁹ est p(X = 1), la face 2 exactement une fois.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soient E et F deux événements d'un univers Ω tels que p(F) = 1/3 et p(E/F) = 1/4. Que vaut p(Ē ∩ F) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "11/12"
+        },
+        {
+          "id": "d",
+          "text": "1/12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sachant F, les événements E et Ē sont contraires : p(Ē/F) = 1 − 1/4 = 3/4. Alors p(Ē ∩ F) = p(F) × p(Ē/F) = 1/3 × 3/4 = 1/4 ✓. La valeur 1/12 = 1/3 × 1/4 est p(E ∩ F) ; 1/2 = 2/3 × 3/4 multiplie p(Ē/F) = 3/4 par p(F̄) = 2/3 au lieu de p(F) ; 11/12 = 1 − 1/12 est la probabilité du contraire de E ∩ F.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut la limite de ln(1 + eˣ)/x lorsque x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "e"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On factorise eˣ : 1 + eˣ = eˣ(1 + e^(−x)), donc ln(1 + eˣ) = x + ln(1 + e^(−x)) et ln(1 + eˣ)/x = 1 + ln(1 + e^(−x))/x. Quand x tend vers +∞, e^(−x) tend vers 0, ln(1 + e^(−x)) tend vers ln 1 = 0, et le quotient tend vers 1 ✓. La réponse +∞ ne regarde que le numérateur, qui tend vers +∞ comme le dénominateur ; 0 applique à tort « le logarithme l'emporte moins vite que x », alors qu'ici le logarithme porte sur eˣ ; e est la limite de (1 + eˣ)^(1/x), c'est-à-dire l'expression avant d'en prendre le logarithme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut l'intégrale de √e à e de 1/(x ln x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "ln 2"
+        },
+        {
+          "id": "c",
+          "text": "3/8"
+        },
+        {
+          "id": "d",
+          "text": "−ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [√e ; e], ln x > 0 et 1/(x ln x) = (1/x)/ln x est de la forme u′/u avec u = ln x ; une primitive est ln(ln x). L'intégrale vaut ln(ln e) − ln(ln √e) = ln 1 − ln(1/2) = ln 2 ✓. La valeur −ln 2 calcule F(√e) − F(e), bornes inversées ; 3/8 = 1/2 − 1/8 vient de la primitive (ln x)²/2, qui est celle de (ln x)/x et non de 1/(x ln x) ; 1/2 = ln e − ln √e vient de la primitive ln x, qui oublie le facteur 1/ln x.",
+      "difficulty": 2
+    }
+  ]
+}

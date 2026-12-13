@@ -1,0 +1,183 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 2 ⭐⭐⭐ : produit vectoriel, volume d'un tétraèdre, sphère, section plane, droite perpendiculaire à un plan et symétrique d'un point",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 1 ; 1), B(1 ; 1 ; 0) et C(1 ; 0 ; 1). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1 ; 1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; −1 ; −1)"
+        },
+        {
+          "id": "c",
+          "text": "(−1 ; −1 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 0 ; 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(−1 ; 0 ; −1) et AC⃗(−1 ; −1 ; 0). Avec la règle (yz′ − zy′ ; zx′ − xz′ ; xy′ − yx′) : 0 × 0 − (−1)(−1) = −1 ; (−1)(−1) − (−1) × 0 = 1 ; (−1)(−1) − 0 × (−1) = 1. Donc AB⃗ ∧ AC⃗ = (−1 ; 1 ; 1) ✓. Le piège courant est d'inverser l'ordre des facteurs : (1 ; −1 ; −1) est AC⃗ ∧ AB⃗. (−1 ; −1 ; 1) vient d'une deuxième composante calculée xz′ − zx′, et (1 ; 0 ; 0) des produits terme à terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 1 ; 1), B(1 ; 1 ; 0), C(1 ; 0 ; 1) et D(2 ; 0 ; 0). Quel est le volume 𝒱 du tétraèdre ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "√3/9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ ∧ AC⃗ = (−1 ; 1 ; 1) et AD⃗(0 ; −1 ; −1) : le produit mixte vaut 0 − 1 − 1 = −2, non nul, donc les quatre points ne sont pas coplanaires. 𝒱 = |−2|/6 = 1/3 ✓. Autre calcul : l'aire de ABC vaut ‖AB⃗ ∧ AC⃗‖/2 = √3/2 et la hauteur d(D, (ABC)) = |2 − 0 − 0|/√3 = 2√3/3, d'où 𝒱 = (1/3) × (√3/2) × (2√3/3) = 1/3. Le piège courant est d'oublier le tiers : aire × hauteur = 1. 2 est la valeur absolue du produit mixte, sans division par 6 ; √3/9 vient d'une hauteur calculée en divisant par ‖n⃗‖² = 3 au lieu de √3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points I(3/2 ; 1/2 ; 1/2) et D(2 ; 0 ; 0). (S) est la sphère de centre I passant par D. Quel est le rayon de (S) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3/2"
+        },
+        {
+          "id": "b",
+          "text": "3/4",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "√3/4"
+        },
+        {
+          "id": "d",
+          "text": "3/2",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "ID⃗(1/2 ; −1/2 ; −1/2), donc ID² = 1/4 + 1/4 + 1/4 = 3/4 et le rayon vaut ID = √(3/4) = √3/2 ✓. Le piège courant est de s'arrêter à 3/4, qui est le carré du rayon. √3/4 ne prend la racine que du numérateur, alors que √(3/4) = √3/√4 = √3/2. 3/2 distribue la racine sur la somme : √(1/4 + 1/4 + 1/4) n'est pas 1/2 + 1/2 + 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 1 ; 1), B(1 ; 1 ; 0) et C(1 ; 0 ; 1), le plan P d'équation x − y − z = 0, qui les contient, et la sphère (S) de centre I(3/2 ; 1/2 ; 1/2) passant par D(2 ; 0 ; 0). Quel argument prouve que P coupe (S) suivant un cercle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et B, distincts, appartiennent à la fois à P et à (S)"
+        },
+        {
+          "id": "b",
+          "text": "A appartient à la fois au plan P et à la sphère (S)",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "c",
+          "text": "le centre I n'appartient pas au plan P, car 3/2 − 1/2 − 1/2 ≠ 0"
+        },
+        {
+          "id": "d",
+          "text": "D appartient à la sphère (S) mais pas au plan P, car 2 ≠ 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "IA⃗(1/2 ; 1/2 ; 1/2), IB⃗(−1/2 ; 1/2 ; −1/2) et ID⃗(1/2 ; −1/2 ; −1/2) ont le même carré de norme 3/4 : A et B sont sur (S), et ils sont dans P. L'intersection d'un plan et d'une sphère est vide, réduite à un point (plan tangent) ou un cercle ; puisqu'elle contient deux points distincts, c'est un cercle ✓. Le piège courant est de s'arrêter au seul point A : un plan tangent a lui aussi un point commun avec la sphère. Que I soit hors de P, ou que D soit sur (S) sans être dans P, n'exclut ni la tangence ni l'absence de point commun.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le point I(3/2 ; 1/2 ; 1/2) et le plan P d'équation x − y − z = 0. Δ est la droite passant par I et perpendiculaire à P. Quelle est une représentation paramétrique de Δ (α ∈ ℝ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 3/2 + α ; y = 1/2 − α ; z = 1/2 − α"
+        },
+        {
+          "id": "b",
+          "text": "x = 1 + (3/2)α ; y = −1 + (1/2)α ; z = −1 + (1/2)α"
+        },
+        {
+          "id": "c",
+          "text": "x = 3/2 + α ; y = 1/2 + α ; z = 1/2 + α"
+        },
+        {
+          "id": "d",
+          "text": "x = 3/2 + α ; y = 1/2 − α ; z = 1/2 + α"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Δ est dirigée par un vecteur normal à P, n⃗(1 ; −1 ; −1), lu sur les coefficients de x − y − z = 0, et passe par I : x = 3/2 + α, y = 1/2 − α, z = 1/2 − α ✓. Le piège courant est d'oublier les signes des coefficients : (1 ; 1 ; 1) n'est pas normal à P. Prendre (1 ; −1 ; −1) pour point et (3/2 ; 1/2 ; 1/2) pour vecteur directeur échange le rôle du point et celui du vecteur. Lire le coefficient de z avec le mauvais signe donne la direction (1 ; −1 ; 1), qui n'est pas colinéaire à n⃗(1 ; −1 ; −1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 1 ; 1), B(1 ; 1 ; 0) et C(1 ; 0 ; 1), le plan P d'équation x − y − z = 0, qui les contient, et la sphère (S) de centre I(3/2 ; 1/2 ; 1/2) passant par A. P coupe (S) suivant un cercle (𝒞). Quelles sont les coordonnées du centre Ω de (𝒞) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4/3 ; 2/3 ; 2/3)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(3/2 ; 1/2 ; 1/2)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 2 ; 2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ω est le projeté orthogonal de I sur P, intersection de P et de la droite Δ : x = 3/2 + α, y = 1/2 − α, z = 1/2 − α, perpendiculaire à P en passant par I. En reportant : 3/2 + α − (1/2 − α) − (1/2 − α) = 0, soit 1/2 + 3α = 0 et α = −1/6. Ω = (3/2 − 1/6 ; 1/2 + 1/6 ; 1/2 + 1/6) = (4/3 ; 2/3 ; 2/3) ✓. Contrôle : c'est le centre de gravité de ABC, dont les trois côtés mesurent √2. Le piège courant est de prendre le centre I de la sphère pour celui du cercle : I n'est pas dans P. (2 ; 1 ; 1) vient d'une droite dirigée par (1 ; 1 ; 1), qui n'est pas perpendiculaire à P ; (0 ; 2 ; 2) vient de 3α = −1/2 résolu en α = −3/2 au lieu de α = −1/6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le point D(2 ; 0 ; 0), le plan P d'équation x − y − z = 0 et les points A(2 ; 1 ; 1), B(1 ; 1 ; 0) et C(1 ; 0 ; 1) de P. Ω est le centre du cercle circonscrit au triangle ABC, et D′ le symétrique de D par rapport à Ω. Quelles sont les coordonnées de D′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2/3 ; 4/3 ; 4/3)"
+        },
+        {
+          "id": "b",
+          "text": "(5/3 ; 1/3 ; 1/3)",
+          "misconceptionTag": "math.vec.symetrique-confondu-avec-milieu"
+        },
+        {
+          "id": "c",
+          "text": "(8/3 ; −2/3 ; −2/3)"
+        },
+        {
+          "id": "d",
+          "text": "(−2/3 ; 2/3 ; 2/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB = AC = BC = √2 : le triangle ABC est équilatéral, et le centre de son cercle circonscrit est son centre de gravité, Ω((2 + 1 + 1)/3 ; (1 + 1 + 0)/3 ; (1 + 0 + 1)/3) = (4/3 ; 2/3 ; 2/3). Ω est le milieu de [DD′], donc D′ = 2Ω − D = (8/3 − 2 ; 4/3 − 0 ; 4/3 − 0) = (2/3 ; 4/3 ; 4/3) ✓. Le piège courant est de s'arrêter au milieu de [DΩ], (5/3 ; 1/3 ; 1/3) : le symétrique est de l'autre côté de Ω, à la même distance. (8/3 ; −2/3 ; −2/3) est le symétrique de Ω par rapport à D, rôles inversés ; (−2/3 ; 2/3 ; 2/3) donne les coordonnées du vecteur DΩ⃗, pas celles d'un point.",
+      "difficulty": 3
+    }
+  ]
+}

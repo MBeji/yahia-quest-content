@@ -1,0 +1,165 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 2 ⭐⭐⭐ : plan perpendiculaire à une droite, projeté orthogonal, volume d'un tétraèdre et distance d'un point à une droite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le point A(4 ; 2 ; 2) et la droite Δ : x = 1 + 2α, y = 1 + α, z = 1 + 2α (α ∈ ℝ). (P) est le plan passant par A et perpendiculaire à Δ. Quelle est une équation cartésienne de (P) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x + y + 2z − 14 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x + y + 2z + 14 = 0",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "c",
+          "text": "x + y + z − 8 = 0"
+        },
+        {
+          "id": "d",
+          "text": "2x + y + 2z − 5 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Δ est dirigée par u⃗(2 ; 1 ; 2), lu sur les coefficients de α. Perpendiculaire à Δ, (P) admet u⃗ pour vecteur normal : 2x + y + 2z + d = 0, et A ∈ (P) donne 8 + 2 + 4 + d = 0, d'où d = −14 et 2x + y + 2z − 14 = 0 ✓. Le piège courant est de reporter 14 sans changer son signe. x + y + z − 8 = 0 prend le point (1 ; 1 ; 1) de Δ pour vecteur normal ; 2x + y + 2z − 5 = 0 a le bon vecteur normal mais passe par ce point (1 ; 1 ; 1) au lieu de A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(4 ; 2 ; 2) et B(5 ; −2 ; 3), la droite Δ : x = 1 + 2α, y = 1 + α, z = 1 + 2α (α ∈ ℝ), et le plan (P) passant par A et perpendiculaire à Δ. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B ∈ (P) et A ∉ Δ"
+        },
+        {
+          "id": "b",
+          "text": "B ∈ (P) et A ∈ Δ",
+          "misconceptionTag": "math.alg.systeme-verification-partielle"
+        },
+        {
+          "id": "c",
+          "text": "B ∉ (P) et A ∉ Δ"
+        },
+        {
+          "id": "d",
+          "text": "B ∉ (P) et A ∈ Δ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B ∈ (P) équivaut à AB⃗ orthogonal à u⃗(2 ; 1 ; 2), vecteur directeur de Δ : AB⃗(1 ; −4 ; 1) donne 2 − 4 + 2 = 0, donc B ∈ (P). Pour que A soit sur Δ, il faudrait un même α tel que 4 = 1 + 2α, 2 = 1 + α et 2 = 1 + 2α : la première équation donne α = 3/2, la deuxième α = 1. Aucun α ne convient, donc A ∉ Δ ✓. Le piège courant est de ne vérifier qu'une équation de la représentation paramétrique : chaque coordonnée fournit une valeur de α, et elles doivent toutes coïncider.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points C(1 ; 1 ; 1) et D(3 ; 2 ; 3), la droite Δ : x = 1 + 2α, y = 1 + α, z = 1 + 2α (α ∈ ℝ), et le plan (P) passant par A(4 ; 2 ; 2) et perpendiculaire à Δ. Quel argument prouve que D est le projeté orthogonal de C sur (P) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D ∈ (P), et CD⃗ est colinéaire au vecteur directeur (2 ; 1 ; 2) de Δ"
+        },
+        {
+          "id": "b",
+          "text": "D appartient à (P), et CD⃗ est orthogonal au vecteur AD⃗ du plan (P)",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "c",
+          "text": "CD⃗ est égal au vecteur directeur (2 ; 1 ; 2) de la droite Δ",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "d",
+          "text": "D ∈ (P), et la distance CD est plus petite que la distance CA",
+          "misconceptionTag": "math.esp.distance-au-plan-est-la-plus-courte"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "D ∈ (P) : AD⃗(−1 ; 0 ; 1) vérifie AD⃗ . u⃗ = −2 + 0 + 2 = 0, avec u⃗(2 ; 1 ; 2) normal à (P). CD⃗(2 ; 1 ; 2) = u⃗ est normal à (P) : la droite (CD) est perpendiculaire à (P) et la coupe en D, qui est donc le projeté orthogonal de C ✓. Le piège courant est de se contenter d'une orthogonalité à un seul vecteur du plan. Une bonne direction sans D ∈ (P) ne place pas D dans le plan ; et être plus proche de C qu'un autre point du plan ne prouve pas qu'on en est le plus proche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(4 ; 2 ; 2), B(5 ; −2 ; 3), C(1 ; 1 ; 1) et D(3 ; 2 ; 3). Quel est le volume 𝓋 du tétraèdre ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "9",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "3√2",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(1 ; −4 ; 1), AD⃗(−1 ; 0 ; 1) et AC⃗(−3 ; −1 ; −1). AB⃗ ∧ AD⃗ = (−4 ; −2 ; −4) et (AB⃗ ∧ AD⃗) . AC⃗ = 12 + 2 + 4 = 18, d'où 𝓋 = 18/6 = 3 ✓. Le piège courant est d'oublier le tiers du volume d'une pyramide : on trouve 9. 18 est le produit mixte sans division par 6 ; 3√2 vient d'une longueur laissée sans sa racine carrée dans le calcul de l'aire de la base.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(4 ; 2 ; 2), B(5 ; −2 ; 3) et D(3 ; 2 ; 3). Quelle est la distance d du point D à la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(1 ; −4 ; 1) et AD⃗(−1 ; 0 ; 1) : AB⃗ . AD⃗ = −1 + 0 + 1 = 0. La droite (AD) est donc perpendiculaire à (AB) en A, qui est le projeté orthogonal de D sur (AB) : d = AD = √(1 + 0 + 1) = √2 ✓. Contrôle : ‖AB⃗ ∧ AD⃗‖/‖AB⃗‖ = 6/(3√2) = √2. Le piège courant est d'oublier la racine (d = 2). 6 est ‖AB⃗ ∧ AD⃗‖ non divisé par ‖AB⃗‖, et 1/3 vient d'une division par ‖AB⃗‖² = 18.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(4 ; 2 ; 2), B(5 ; −2 ; 3), C(1 ; 1 ; 1) et D(3 ; 2 ; 3) ; la droite (CD) est perpendiculaire au plan (ABD), et d désigne la distance du point D à la droite (AB). Quelle formule donne le volume 𝓋 du tétraèdre ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝓋 = (AB × d × CD)/6"
+        },
+        {
+          "id": "b",
+          "text": "𝓋 = (AB × d × CD)/3",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "c",
+          "text": "𝓋 = (AB × d × CD)/2",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "d",
+          "text": "𝓋 = (AB × d × AC)/6",
+          "misconceptionTag": "math.esp.distance-au-plan-est-la-plus-courte"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le triangle ABD a pour base AB et pour hauteur relative d, la distance de D à (AB) : son aire est (AB × d)/2. Comme (CD) est perpendiculaire au plan (ABD) en D, la hauteur du tétraèdre issue de C est CD. Donc 𝓋 = (1/3) × (AB × d)/2 × CD = (AB × d × CD)/6 ✓. Numériquement, AB = 3√2, d = √2 et CD = 3 donnent 3√2 × √2 × 3 / 6 = 3. Le piège courant est d'oublier la moitié de l'aire du triangle (division par 3) ou le tiers de la pyramide (division par 2). AC n'est pas perpendiculaire au plan (ABD) : c'est une oblique, plus longue que la hauteur CD.",
+      "difficulty": 3
+    }
+  ]
+}

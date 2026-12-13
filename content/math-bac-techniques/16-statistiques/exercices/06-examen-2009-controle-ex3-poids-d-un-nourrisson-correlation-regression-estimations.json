@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 3 ⭐⭐ : poids d'un nourrisson, corrélation, régression et estimations",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Le nuage de points associé à la série (X, Y) est représenté ci-dessous. Quel raisonnement permet de décider, à la lecture du nuage, si un ajustement affine de cette série est justifié ?\n<svg viewBox=\"0 0 340 236\"><title>Nuage de sept points : en abscisse le nombre de jours de 4 à 22, en ordonnée le poids de 3,6 à 4,5 kilogrammes</title><line x1=\"95.3\" y1=\"196\" x2=\"95.3\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140.7\" y1=\"196\" x2=\"140.7\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"186.0\" y1=\"196\" x2=\"186.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"231.3\" y1=\"196\" x2=\"231.3\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"276.7\" y1=\"196\" x2=\"276.7\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"196\" x2=\"322.0\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"166.9\" x2=\"322\" y2=\"166.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"137.8\" x2=\"322\" y2=\"137.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"108.7\" x2=\"322\" y2=\"108.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"79.6\" x2=\"322\" y2=\"79.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"50.5\" x2=\"322\" y2=\"50.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"196\" x2=\"330\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"196\" x2=\"50\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50.0\" y1=\"196\" x2=\"50.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"50.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0</text><line x1=\"95.3\" y1=\"196\" x2=\"95.3\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"95.3\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">4</text><line x1=\"140.7\" y1=\"196\" x2=\"140.7\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"140.7\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">8</text><line x1=\"186.0\" y1=\"196\" x2=\"186.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"186.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">12</text><line x1=\"231.3\" y1=\"196\" x2=\"231.3\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"231.3\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">16</text><line x1=\"276.7\" y1=\"196\" x2=\"276.7\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"276.7\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">20</text><line x1=\"322.0\" y1=\"196\" x2=\"322.0\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"322.0\" y=\"213\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">24</text><line x1=\"46\" y1=\"196.0\" x2=\"50\" y2=\"196.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"200.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">3,5</text><line x1=\"46\" y1=\"166.9\" x2=\"50\" y2=\"166.9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"170.9\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">3,7</text><line x1=\"46\" y1=\"137.8\" x2=\"50\" y2=\"137.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"141.8\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">3,9</text><line x1=\"46\" y1=\"108.7\" x2=\"50\" y2=\"108.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"112.7\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">4,1</text><line x1=\"46\" y1=\"79.6\" x2=\"50\" y2=\"79.6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"83.6\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">4,3</text><line x1=\"46\" y1=\"50.5\" x2=\"50\" y2=\"50.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"42\" y=\"54.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">4,5</text><text x=\"324\" y=\"228\" text-anchor=\"end\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">jours</text><text x=\"56\" y=\"22\" text-anchor=\"start\" font-size=\"10\" font-weight=\"400\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">poids (kg)</text><circle cx=\"95.3\" cy=\"181.5\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"118.0\" cy=\"159.6\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"152.0\" cy=\"152.4\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"208.7\" cy=\"137.8\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"242.7\" cy=\"123.3\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"265.3\" cy=\"86.9\" r=\"4\" fill=\"#0f6e56\"/><circle cx=\"299.3\" cy=\"50.5\" r=\"4\" fill=\"#0f6e56\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : les points ne sont pas exactement alignés, donc aucune droite ne peut les approcher"
+        },
+        {
+          "id": "b",
+          "text": "Oui : les abscisses sont rangées par ordre croissant et les ordonnées le sont aussi"
+        },
+        {
+          "id": "c",
+          "text": "Oui : les points sont groupés au voisinage d'une droite, sans être exactement alignés"
+        },
+        {
+          "id": "d",
+          "text": "Non : les jours de pesée ne sont pas régulièrement espacés, ce qui interdit tout ajustement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un ajustement affine est justifié lorsque le nuage a une forme allongée, groupée au voisinage d'une droite : c'est le cas ici, les sept points s'étirent régulièrement vers le haut ✓. On n'exige pas un alignement exact, sinon on ne ferait jamais d'ajustement ; des valeurs rangées dans le même ordre se rencontrent aussi pour un nuage en forme de courbe, ce qui ne suffit pas ; enfin l'espacement des abscisses n'a aucune importance pour un ajustement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Pour cette série, on a calculé X̄ = 13 ; Ȳ ≈ 3,971 ; V(X) = 40 ; V(Y) ≈ 0,0828 et Cov(X, Y) ≈ 1,721. Quelle est la valeur, arrondie au centième, du coefficient de corrélation linéaire r de la série (X, Y) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,89"
+        },
+        {
+          "id": "b",
+          "text": "0,52"
+        },
+        {
+          "id": "c",
+          "text": "0,95"
+        },
+        {
+          "id": "d",
+          "text": "0,04"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "r = Cov(X, Y)/(σ(X) × σ(Y)) = Cov(X, Y)/√(V(X) × V(Y)) ≈ 1,721/√(40 × 0,0828) ≈ 1,721/1,820 ≈ 0,95 ✓ : comme 0,75 ≤ |r| ≤ 1, la corrélation est forte. La valeur 0,89 est r² ≈ 0,894, sans extraire la racine carrée ; 0,52 ≈ 1,721/(40 × 0,0828) divise par le produit des variances au lieu du produit des écarts types ; 0,04 ≈ 1,721/40 = Cov(X, Y)/V(X) est le coefficient directeur de la droite de régression de Y en X, pas r.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. On admet qu'une équation de la droite de régression de Y en X est y = 0,04x + 3,41, les coefficients étant donnés à 0,01 près. Quelle estimation du poids du nourrisson, en kilogrammes, peut-on donner 30 jours après sa naissance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,20"
+        },
+        {
+          "id": "b",
+          "text": "4,61"
+        },
+        {
+          "id": "c",
+          "text": "15,41",
+          "misconceptionTag": "math.num.zero-apres-virgule-ignore"
+        },
+        {
+          "id": "d",
+          "text": "3,45"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite de régression de Y en X sert à estimer Y à partir de X : pour x = 30, y = 0,04 × 30 + 3,41 = 1,20 + 3,41 = 4,61 kg ✓. La valeur 1,20 = 0,04 × 30 oublie l'ordonnée à l'origine 3,41 ; 15,41 = 0,4 × 30 + 3,41 lit 0,04 comme 0,4 ; 3,45 = 0,04 + 3,41 remplace x par 1 au lieu de 30.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Pour cette série, on a calculé X̄ = 13 ; Ȳ ≈ 3,971 ; V(X) = 40 ; V(Y) ≈ 0,0828 et Cov(X, Y) ≈ 1,721. On admet qu'une équation de la droite de régression de Y en X est y = 0,04x + 3,41. Le nourrisson pèse 3,85 kg ; on veut estimer son âge à l'aide de la droite de régression de X en Y, d'équation x = a′y + b′ avec a′ = Cov(X, Y)/V(Y) et b′ = X̄ − a′Ȳ. Quelle estimation de son âge, en jours et arrondie au dixième, obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "80,0"
+        },
+        {
+          "id": "b",
+          "text": "11,0"
+        },
+        {
+          "id": "c",
+          "text": "10,5"
+        },
+        {
+          "id": "d",
+          "text": "149,6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour estimer X à partir de Y, on utilise la droite de régression de X en Y : a′ = Cov(X, Y)/V(Y) ≈ 1,721/0,0828 ≈ 20,785 et b′ = X̄ − a′Ȳ ≈ 13 − 20,785 × 3,971 ≈ −69,54. Pour y = 3,85 : x ≈ 20,785 × 3,85 − 69,54 ≈ 80,02 − 69,54 ≈ 10,5 jours ✓. La valeur 11,0 retourne la droite de régression de Y en X, en résolvant 3,85 = 0,04x + 3,41 : les deux droites ne se déduisent pas l'une de l'autre, et c'est celle de X en Y qui prévoit X ; 80,0 ≈ 20,785 × 3,85 oublie b′ ; 149,6 ≈ 80,02 + 69,54 ajoute |b′| au lieu de le retrancher.",
+      "difficulty": 2
+    }
+  ]
+}

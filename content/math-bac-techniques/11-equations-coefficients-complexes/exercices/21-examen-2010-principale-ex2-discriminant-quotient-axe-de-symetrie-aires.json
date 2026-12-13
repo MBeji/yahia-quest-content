@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 2 ⭐⭐⭐ : Discriminant, quotient, axe de symétrie et aires",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z² − (1 + i)z + 2(1 + i) = 0\nQuel est son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = −8 − 8i",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "b",
+          "text": "Δ = 8 + 10i"
+        },
+        {
+          "id": "c",
+          "text": "Δ = −8 − 6i"
+        },
+        {
+          "id": "d",
+          "text": "Δ = 8 + 8i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Δ = b² − 4ac avec a = 1, b = −(1 + i) et c = 2(1 + i). D'une part b² = (1 + i)² = 1 + 2i + i² = 2i ; d'autre part 4ac = 8(1 + i) = 8 + 8i. Donc Δ = 2i − 8 − 8i = −8 − 6i ✓. Le piège courant : oublier le double produit, (1 + i)² = 1 + i² = 0, donne Δ = −8 − 8i ; ajouter 4ac au lieu de le retrancher donne 2i + 8 + 8i = 8 + 10i ; les deux erreurs ensemble donnent 8 + 8i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B, C et D d'affixes respectives 2i, 1 − i, 3 − i et 3 + i. Que vaut le quotient (z_D − z_B)/(z_C − z_A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3i/2"
+        },
+        {
+          "id": "b",
+          "text": "2i/3"
+        },
+        {
+          "id": "c",
+          "text": "(1 + i)/3",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "2/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z_D − z_B = 3 + i − (1 − i) = 2 + 2i et z_C − z_A = 3 − i − 2i = 3 − 3i. En multipliant par le conjugué 3 + 3i : (2 + 2i)(3 + 3i) = 6 + 12i + 6i² = 12i, et (3 − 3i)(3 + 3i) = 9 + 9 = 18. Le quotient vaut 12i/18 = 2i/3 ✓. Autre chemin : (2 + 2i)/(3 − 3i) = (2/3) × (1 + i)/(1 − i) = (2/3) × i. Ce quotient est imaginaire pur : (BD) ⟂ (AC). Le piège courant : écrire 3 + i − (1 − i) = 2 en ne changeant le signe que du premier terme donne 2/(3 − 3i) = (1 + i)/3 ; renverser le quotient donne (3 − 3i)/(2 + 2i) = (3/2) × (−i) = −3i/2 ; simplifier (1 + i)/(1 − i) en 1 donne 2/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B, C et D d'affixes respectives 2i, 1 − i, 3 − i et 3 + i. Quel raisonnement établit que B et D sont symétriques par rapport à la droite (AC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB = AD : le point A est sur la médiatrice de [BD], et cela suffit déjà",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "b",
+          "text": "AB = AD et CB = CD : A et C sont deux points de la médiatrice de [BD]"
+        },
+        {
+          "id": "c",
+          "text": "(AC) ⟂ (BD) : une droite perpendiculaire à [BD] en est forcément l'axe",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "d",
+          "text": "Le milieu de [BD] est sur (AC) : passer par ce milieu suffit pour l'axe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B et D sont symétriques par rapport à (AC) exactement quand (AC) est la médiatrice de [BD]. Or AB = |1 − 3i| = √10 et AD = |3 − i| = √10 : A est équidistant de B et de D. De même CB = |−2| = 2 et CD = |2i| = 2 : C l'est aussi. Deux points distincts équidistants de B et de D déterminent la médiatrice de [BD], qui est donc (AC) ✓. Le piège courant : un seul point équidistant ne fixe pas la droite, une infinité de droites passent par A ; la perpendicularité seule ne suffit pas, toute parallèle à (AC) est aussi perpendiculaire à (BD) ; passer par le milieu de [BD] ne suffit pas non plus, il faut en plus être perpendiculaire à (BD).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B et C d'affixes respectives 2i, 1 − i et 3 − i. Quelle est l'aire du triangle ABC, en unités d'aire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "b",
+          "text": "√10",
+          "misconceptionTag": "math.mes.aire-cote-oblique-pris-pour-hauteur"
+        },
+        {
+          "id": "c",
+          "text": "3√2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B et C ont la même partie imaginaire −1 : le côté [BC] est horizontal et BC = 3 − 1 = 2. La hauteur issue de A est la distance de A à la droite d'équation y = −1, soit 2 − (−1) = 3. L'aire vaut (2 × 3)/2 = 3 ✓. Le piège courant : oublier la moitié donne 6 ; prendre le côté oblique [AB], de longueur √10, pour la hauteur donne (2 × √10)/2 = √10 ; prendre [AC], de longueur 3√2, donne (2 × 3√2)/2 = 3√2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B, C et D d'affixes respectives 2i, 1 − i, 3 − i et 3 + i. On admet que B et D sont symétriques par rapport à la droite (AC). Quelle est l'aire du quadrilatère ABCD, en unités d'aire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "12",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "2√10",
+          "misconceptionTag": "math.mes.aire-cote-oblique-pris-pour-hauteur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite (AC) partage ABCD en deux triangles ABC et ADC, images l'un de l'autre par la symétrie d'axe (AC) : ils ont la même aire. Pour ABC, [BC] est horizontal de longueur 2 et la hauteur issue de A vaut 3, d'où (2 × 3)/2 = 3. L'aire de ABCD vaut 2 × 3 = 6 ✓. Autre chemin : les diagonales sont perpendiculaires, avec AC = |3 − 3i| = 3√2 et BD = |2 + 2i| = 2√2, d'où (3√2 × 2√2)/2 = 6. Le piège courant : s'arrêter au triangle ABC donne 3 ; oublier la moitié dans l'aire du triangle donne 2 × 6 = 12 ; prendre le côté oblique [AB], de longueur √10, pour hauteur donne 2 × √10 = 2√10.",
+      "difficulty": 3
+    }
+  ]
+}

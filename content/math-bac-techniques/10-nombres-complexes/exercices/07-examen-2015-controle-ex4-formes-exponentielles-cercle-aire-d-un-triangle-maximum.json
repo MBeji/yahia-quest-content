@@ -1,0 +1,161 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 4 ⭐⭐⭐ : Formes exponentielles, cercle, aire d'un triangle et maximum",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Quelle est la forme exponentielle du nombre complexe −(√3 + i) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4e^(i5π/6)"
+        },
+        {
+          "id": "b",
+          "text": "2e^(−i5π/6)"
+        },
+        {
+          "id": "c",
+          "text": "4e^(−i5π/6)",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "d",
+          "text": "2e^(i5π/6)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "√3 + i = 2(√3/2 + i/2) = 2e^(iπ/6). Son opposé a le même module et un argument augmenté de π : −(√3 + i) = 2e^(i(π/6 + π)) = 2e^(i7π/6) = 2e^(−i5π/6) ✓. Contrôle : −√3 − i a ses deux parties négatives, son argument est bien dans ]−π ; −π/2[. Le piège courant : changer seulement le signe de la partie réelle donne −√3 + i = 2e^(i5π/6) ; oublier la racine dans le module, 3 + 1 = 4, donne 4e^(−i5π/6) ; les deux erreurs ensemble, racine oubliée et partie réelle seule changée de signe, donnent 4e^(i5π/6).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B et C d'affixes z_A = −1 + i√3, z_B = √3 + i et z_C = −z_B. Quel raisonnement établit que le triangle ABC est rectangle en A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OA = OB = OC = 2 : trois points d'un même cercle forment un triangle rectangle",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "b",
+          "text": "z_B/z_C = −1, donc l'angle (AB⃗, AC⃗) est droit et le triangle rectangle en A"
+        },
+        {
+          "id": "c",
+          "text": "OA = OB = OC = 2 et O milieu de [BC] : A est sur le cercle de diamètre [BC]"
+        },
+        {
+          "id": "d",
+          "text": "AB = AC = 2√2 : le triangle est isocèle en A, et donc rectangle en A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|z_A| = √(1 + 3) = 2, |z_B| = √(3 + 1) = 2 et |z_C| = |z_B| = 2 : A, B et C sont sur le cercle de centre O et de rayon 2. Comme z_C = −z_B, O est le milieu de [BC], qui est donc un diamètre de ce cercle. Un point du cercle de diamètre [BC], distinct de B et C, voit [BC] sous un angle droit : ABC est rectangle en A ✓. Le piège courant : trois points d'un cercle forment un triangle quelconque, il faut que deux d'entre eux soient diamétralement opposés ; z_B/z_C = −1 dit seulement que O, B et C sont alignés, pas que (AB) ⟂ (AC) ; un triangle isocèle n'est pas pour autant rectangle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B et C d'affixes z_A = −1 + i√3, z_B = √3 + i et z_C = −z_B. On admet que le triangle ABC est rectangle en A. Quelle est son aire, en unités d'aire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4√2",
+          "misconceptionTag": "math.mes.aire-cote-oblique-pris-pour-hauteur"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AB = |z_B − z_A| = |(√3 + 1) + (1 − √3)i| = √((√3 + 1)² + (1 − √3)²) = √8 = 2√2, et de même AC = |(1 − √3) − (1 + √3)i| = 2√2. Le triangle étant rectangle en A, son aire vaut (AB × AC)/2 = (2√2 × 2√2)/2 = 4 ✓. Autre chemin : BC = 4 est un diamètre, et la hauteur issue de A est OA = 2, car (OA) ⟂ (BC) ; (4 × 2)/2 = 4. Le piège courant : oublier la moitié donne 8 ; prendre le côté oblique [AB] pour la hauteur relative à [BC] donne (4 × 2√2)/2 = 4√2 ; s'arrêter au triangle OAB, rectangle en O, donne (2 × 2)/2 = 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points B et C d'affixes z_B = √3 + i et z_C = −√3 − i, et, pour θ ∈ ]π/6 ; 7π/6[, le point M d'affixe 2e^(iθ). On note S l'aire du triangle MBC, rectangle en M. Quelle expression de S est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S = 4|e^(2iθ) − e^(iπ/3)|",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "b",
+          "text": "S = 2|e^(2iθ) − e^(iπ/3)|"
+        },
+        {
+          "id": "c",
+          "text": "S = 2|e^(2iθ) + e^(iπ/3)|",
+          "misconceptionTag": "math.alg.difference-carres-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "S = 4|e^(2iθ) + e^(iπ/3)|"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le triangle étant rectangle en M, S = (MB × MC)/2. Avec z_B = 2e^(iπ/6) et z_C = −2e^(iπ/6) : MB × MC = |2e^(iθ) − 2e^(iπ/6)| × |2e^(iθ) + 2e^(iπ/6)| = 4|(e^(iθ) − e^(iπ/6))(e^(iθ) + e^(iπ/6))| = 4|e^(2iθ) − e^(iπ/3)|. D'où S = 2|e^(2iθ) − e^(iπ/3)| ✓. Le piège courant : oublier la moitié donne 4|e^(2iθ) − e^(iπ/3)| ; développer (u − v)(u + v) en u² + v² donne 2|e^(2iθ) + e^(iπ/3)| ; les deux erreurs ensemble donnent 4|e^(2iθ) + e^(iπ/3)|.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points B et C d'affixes z_B = √3 + i et z_C = −√3 − i, et, pour θ ∈ ]π/6 ; 7π/6[, le point M d'affixe 2e^(iθ). On note S l'aire du triangle MBC, rectangle en M. On rappelle que\ne^(2iθ) − e^(iπ/3) = e^(i(θ + π/6))(e^(i(θ − π/6)) − e^(−i(θ − π/6)))\nQuelle expression de S est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S = 2|sin(θ − π/6)|"
+        },
+        {
+          "id": "b",
+          "text": "S = 4|cos(θ − π/6)|"
+        },
+        {
+          "id": "c",
+          "text": "S = 2|cos(θ − π/6)|"
+        },
+        {
+          "id": "d",
+          "text": "S = 4|sin(θ − π/6)|"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "S = (MB × MC)/2 et MB × MC = 4|e^(2iθ) − e^(iπ/3)| (produit de la somme par la différence), donc S = 2|e^(2iθ) − e^(iπ/3)|. Par la formule d'Euler, e^(ia) − e^(−ia) = 2i sin a avec a = θ − π/6, et |e^(i(θ + π/6))| = 1, donc |e^(2iθ) − e^(iπ/3)| = |2i sin(θ − π/6)| = 2|sin(θ − π/6)|. D'où S = 4|sin(θ − π/6)| ✓. Le piège courant : oublier le facteur 2 de 2i sin a donne 2|sin(θ − π/6)| ; confondre avec e^(ia) + e^(−ia) = 2cos a donne 4|cos(θ − π/6)| ; les deux erreurs ensemble donnent 2|cos(θ − π/6)|.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points B et C d'affixes z_B = √3 + i et z_C = −√3 − i, et, pour θ ∈ ]π/6 ; 7π/6[, le point M d'affixe 2e^(iθ). On note S l'aire du triangle MBC, rectangle en M. Pour quelle valeur de θ l'aire S est-elle maximale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "5π/12"
+        },
+        {
+          "id": "c",
+          "text": "π/2"
+        },
+        {
+          "id": "d",
+          "text": "2π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "S = (MB × MC)/2 = 2|e^(2iθ) − e^(iπ/3)| = 4|sin(θ − π/6)|, d'après la formule d'Euler. Sur ]π/6 ; 7π/6[, θ − π/6 décrit ]0 ; π[, et |sin(θ − π/6)| est maximal, égal à 1, pour θ − π/6 = π/2, soit θ = 2π/3 ✓. Alors S = 4. Contrôle géométrique : la base [BC] mesure 4 et la hauteur issue de M est au plus le rayon 2, atteint quand (OM) ⟂ (BC), c'est-à-dire pour l'argument π/6 + π/2 = 2π/3. Le piège courant : écrire θ + π/6 = π/2 donne π/3 ; chercher le maximum de sin θ au lieu de sin(θ − π/6) donne π/2 ; chercher e^(2iθ) perpendiculaire à e^(iπ/3), soit 2θ − π/3 = π/2, donne 5π/12, alors que |e^(2iθ) − e^(iπ/3)| est maximal quand les deux points sont opposés.",
+      "difficulty": 3
+    }
+  ]
+}

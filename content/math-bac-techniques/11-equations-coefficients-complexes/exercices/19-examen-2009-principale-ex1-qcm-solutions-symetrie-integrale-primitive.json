@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 1 ⭐⭐ : Solutions d'une équation, symétrie axiale, intégrale et primitive",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\nz² + z + 1 = 0\nQue peut-on dire de ses deux solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "opposées, mais pas inverses"
+        },
+        {
+          "id": "b",
+          "text": "ni opposées, ni inverses"
+        },
+        {
+          "id": "c",
+          "text": "inverses, mais pas opposées"
+        },
+        {
+          "id": "d",
+          "text": "à la fois opposées et inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour az² + bz + c = 0, la somme des solutions vaut −b/a et leur produit c/a. Ici a = b = c = 1 : la somme vaut −1 ≠ 0, donc les solutions ne sont pas opposées ; le produit vaut 1, donc chacune est l'inverse de l'autre. Elles sont inverses, mais pas opposées ✓. Contrôle : Δ = 1 − 4 = −3 = (i√3)², les solutions sont (−1 + i√3)/2 et (−1 − i√3)/2, et leur produit vaut (1 + 3)/4 = 1. Le piège courant : voir le « ± » de (−1 ± i√3)/2 et croire les solutions opposées, en oubliant la partie commune −1/2 ; prendre le produit égal à −c/a = −1 fait conclure qu'elles ne sont ni opposées (somme −1) ni inverses (produit −1). Être à la fois opposées et inverses exigerait une somme nulle et un produit égal à 1 ; ici la somme vaut −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), A et B sont deux points distincts d'affixes z_A et z_B, symétriques par rapport à l'axe des imaginaires purs. Quelle relation lie z_A et z_B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_A = z̄_B",
+          "misconceptionTag": "math.vec.symetrie-regle-confondue"
+        },
+        {
+          "id": "b",
+          "text": "z_A = −z_B",
+          "misconceptionTag": "math.vec.symetrie-axiale-signe-mal-place"
+        },
+        {
+          "id": "c",
+          "text": "z_A = −z̄_B"
+        },
+        {
+          "id": "d",
+          "text": "z_A = i z_B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Écrivons z_B = x + iy. La symétrie par rapport à l'axe des imaginaires purs garde l'ordonnée et change le signe de l'abscisse : A a pour coordonnées (−x ; y), donc z_A = −x + iy = −(x − iy), c'est-à-dire z_A = −z̄_B ✓. Le piège courant : appliquer la règle d'une autre transformation — z̄_B = x − iy est l'affixe du symétrique de B par rapport à l'axe des réels ; −z_B = −x − iy change les deux signes, c'est la symétrie de centre O ; i z_B = −y + ix est l'image de B par le quart de tour direct de centre O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut l'intégrale ∫₁^e ln x dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On intègre par parties avec u(x) = ln x et v′(x) = 1, donc u′(x) = 1/x et v(x) = x : ∫₁^e ln x dx = [x ln x]₁^e − ∫₁^e 1 dx = (e × 1 − 1 × 0) − (e − 1) = 1 ✓. Autre chemin : x ↦ x ln x − x a pour dérivée ln x + 1 − 1 = ln x ; elle vaut 0 en e et −1 en 1, d'où 0 − (−1) = 1. Le piège courant : oublier le terme − ∫₁^e 1 dx de l'intégration par parties donne [x ln x]₁^e = e ; prendre (ln x)²/2 pour une primitive de ln x (c'en est une de (ln x)/x) donne 1/2 ; soustraire dans le mauvais ordre, F(1) − F(e) = −1 − 0, donne −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions est une primitive sur ℝ de la fonction x ↦ x/(x² + 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ ln(x² + 1)",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ ln(x² + 1)/2"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ 2 ln(x² + 1)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ −1/(2(x² + 1))"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u(x) = x² + 1 > 0, on a u′(x) = 2x, donc x/(x² + 1) = (1/2) × u′(x)/u(x), dont une primitive est (1/2) ln u(x) : c'est x ↦ ln(x² + 1)/2 ✓. Contrôle : la dérivée de ln(x² + 1)/2 est (1/2) × 2x/(x² + 1) = x/(x² + 1). Le piège courant : oublier le facteur 1/2 donne x ↦ ln(x² + 1), dont la dérivée est 2x/(x² + 1) ; multiplier par 2 au lieu de diviser donne x ↦ 2 ln(x² + 1) ; traiter le quotient comme u′/u², dont une primitive est −1/u, donne x ↦ −1/(2(x² + 1)), dont la dérivée est x/(x² + 1)².",
+      "difficulty": 2
+    }
+  ]
+}

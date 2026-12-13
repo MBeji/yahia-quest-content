@@ -1,0 +1,206 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : fonction auxiliaire, étude de x ↦ 2x − 1 − ln x/x², asymptote oblique, position et aire par parties",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 2x³ − 1 + 2 ln x. Elle est continue et strictement croissante, de limite −∞ en 0⁺ et +∞ en +∞ : l'équation g(x) = 0 admet donc une unique solution α.\nQuelles sont les valeurs de g(0,75) et de g(1) qui permettent d'encadrer α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(0,75) ≈ −0,73 et g(1) = 1"
+        },
+        {
+          "id": "b",
+          "text": "g(0,75) ≈ 0,42 et g(1) = 1"
+        },
+        {
+          "id": "c",
+          "text": "g(0,75) ≈ −0,44 et g(1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "g(0,75) ≈ 1,80 et g(1) = 7",
+          "misconceptionTag": "math.num.exposant-porte-sur-le-coefficient"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g(0,75) = 2 × 0,421875 − 1 + 2 ln 0,75 ≈ 0,844 − 1 − 0,575 ≈ −0,73 et g(1) = 2 − 1 + 2 ln 1 = 1. Comme g(0,75) < 0 < g(1) et que g est strictement croissante, 0,75 < α < 1 ✓. Le piège courant est de prendre ln 0,75 positif : ln x < 0 pour x < 1, et l'on trouverait 0,42. Oublier le facteur 2 devant ln donne −0,44 ; et calculer (2x)³ au lieu de 2x³ donne 1,80 et 7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 2x³ − 1 + 2 ln x. Elle est strictement croissante sur ]0 ; +∞[ et s'annule en un unique réel α, compris entre 0,75 et 1.\nQuel est le signe de g(x) suivant les valeurs de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) < 0 sur ]0 ; α[ et g(x) > 0 sur ]α ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "g(x) > 0 sur ]0 ; α[ et g(x) < 0 sur ]α ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "g(x) > 0 sur ]0 ; +∞[, car g est strictement croissante"
+        },
+        {
+          "id": "d",
+          "text": "g(x) < 0 sur ]0 ; 1[ et g(x) > 0 sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g est strictement croissante et g(α) = 0 : pour 0 < x < α, g(x) < g(α) = 0, et pour x > α, g(x) > g(α) = 0 ✓. Une fonction croissante n'est pas forcément positive : elle passe ici de −∞ à +∞. Le signe s'inverse si l'on lit la croissance à l'envers ; et le changement de signe a lieu en α, pas en 1 : c'est ln x, et non g, qui change de signe en 1 (d'ailleurs g(1) = 1 > 0).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est la limite de f(x) quand x tend vers 0 à droite, et quelle est son interprétation graphique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞ : l'axe des ordonnées est asymptote verticale à (C)"
+        },
+        {
+          "id": "b",
+          "text": "−∞ : l'axe des ordonnées est asymptote verticale à (C)"
+        },
+        {
+          "id": "c",
+          "text": "−∞ : la droite d'équation y = 2x − 1 est asymptote à (C)"
+        },
+        {
+          "id": "d",
+          "text": "+∞ : la droite d'équation y = 2x − 1 est asymptote à (C)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 0⁺, ln x → −∞ et 1/x² → +∞, donc ln x/x² = ln x × 1/x² → −∞ et −ln x/x² → +∞. Comme 2x − 1 → −1, f(x) → +∞ ✓ : la droite d'équation x = 0, l'axe des ordonnées, est asymptote verticale à (C). −∞ oublie le signe moins devant ln x/x² ; une limite infinie en un réel donne une asymptote verticale, pas une asymptote oblique ; et −∞ avec la droite d'équation y = 2x − 1 cumule ces deux erreurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuel calcul établit que la droite Δ d'équation y = 2x − 1 est asymptote à (C) au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) − (2x − 1) = −ln x/x², qui tend vers 0 quand x tend vers 0⁺"
+        },
+        {
+          "id": "b",
+          "text": "f(x)/x tend vers 2 quand x tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "f(x) et 2x − 1 tendent toutes deux vers +∞ quand x tend vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "f(x) − (2x − 1) = −ln x/x², qui tend vers 0 quand x tend vers +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ est asymptote en +∞ si l'écart f(x) − (2x − 1) tend vers 0 en +∞. Ici f(x) − (2x − 1) = −ln x/x² = −(ln x/x) × (1/x), et ln x/x → 0 (croissance comparée), 1/x → 0 : l'écart tend vers 0 ✓. La limite 2 de f(x)/x ne donne que la direction de la branche infinie, pas l'asymptote. Deux fonctions qui tendent vers +∞ peuvent s'écarter indéfiniment. Et c'est en +∞ qu'il faut regarder l'écart : en 0⁺, l'écart −ln x/x² ne tend pas vers 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est la position relative de (C) et de la droite Δ d'équation y = 2x − 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) est au-dessous de Δ sur ]0 ; 1[ et au-dessus sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "(C) est au-dessus de Δ sur ]0 ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "(C) est au-dessus de Δ sur ]0 ; 1[ et sur ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "(C) est au-dessous de Δ sur ]0 ; 1[ et sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) − (2x − 1) = −ln x/x², et x² > 0 : l'écart a le signe de −ln x. Pour 0 < x < 1, ln x < 0, donc l'écart est positif : (C) est au-dessus de Δ. Pour x > 1, ln x > 0 : (C) est au-dessous de Δ ✓. Les deux se coupent au point (1 ; 1). Le piège courant est d'oublier le signe moins et de lire le signe de ln x lui-même, ce qui renverse la position ; et l'écart change de signe en 1, il n'est pas de signe constant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est l'expression de f′(x) pour tout x de ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (2x³ − 1 − 2 ln x)/x³"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = (2x − 1 + 2 ln x)/x"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (2x³ − 1 + 2 ln x)/x³"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 2 − 1/(2x²)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour u(x) = ln x et v(x) = x² : (u/v)′ = (u′v − uv′)/v² = (x − 2x ln x)/x⁴ = (1 − 2 ln x)/x³. Donc f′(x) = 2 − (1 − 2 ln x)/x³ = (2x³ − 1 + 2 ln x)/x³ ✓, c'est-à-dire g(x)/x³ avec g(x) = 2x³ − 1 + 2 ln x. Inverser le signe dans le numérateur, (u′v + uv′), donne (2x³ − 1 − 2 ln x)/x³ ; diviser par v au lieu de v² donne (2x − 1 + 2 ln x)/x ; et dériver un quotient comme u′/v′ = (1/x)/(2x) donne 2 − 1/(2x²).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On admet que f est décroissante sur ]0 ; α] et croissante sur [α ; +∞[, où α est l'unique réel tel que g(α) = 0, avec g(x) = 2x³ − 1 + 2 ln x.\nQuelle expression du minimum f(α) ne fait plus intervenir de logarithme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(α) = α − 1 + 1/(2α²)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "f(α) = 3α − 1 − 1/(2α²)"
+        },
+        {
+          "id": "c",
+          "text": "f(α) = α − 1 − 1/(2α²)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "f(α) = α² + 2α − 1 − 1/(2α)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(α) = 0 donne 2 ln α = 1 − 2α³, soit ln α = 1/2 − α³, d'où ln α/α² = 1/(2α²) − α. Donc f(α) = 2α − 1 − (1/(2α²) − α) = 3α − 1 − 1/(2α²) ✓. Ne changer de signe que le premier terme de la parenthèse donne α − 1 − 1/(2α²) ; faire passer 2α³ − 1 de l'autre côté sans changer son signe (2 ln α = 2α³ − 1) donne α − 1 + 1/(2α²) ; et diviser ln α par α au lieu de α² donne 2α − 1 − (1/(2α) − α²) = α² + 2α − 1 − 1/(2α).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nOn note 𝒜 l'aire, en unités d'aire, de la partie du plan limitée par (C), la droite Δ d'équation y = 2x − 1 et les droites d'équations x = 1 et x = e. Que vaut 𝒜 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜 = 1"
+        },
+        {
+          "id": "b",
+          "text": "𝒜 = 1 − 1/e"
+        },
+        {
+          "id": "c",
+          "text": "𝒜 = e² − e − 1 + 2/e",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "𝒜 = 1 − 2/e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [1 ; e], f(x) − (2x − 1) = −ln x/x² ≤ 0 : (C) est au-dessous de Δ, donc 𝒜 = ∫ de 1 à e de (ln x/x²) dx. Par parties, avec u(x) = ln x, v′(x) = 1/x², u′(x) = 1/x et v(x) = −1/x : 𝒜 = [−ln x/x] de 1 à e + ∫ de 1 à e de (1/x²) dx = −1/e + [−1/x] de 1 à e = −1/e + 1 − 1/e = 1 − 2/e ✓ (environ 0,26). Le piège courant est d'oublier le crochet [−ln x/x], qui vaut −1/e : on trouve 1 − 1/e ; le compter +1/e donne 1. Et e² − e − 1 + 2/e est l'aire entre (C) et l'axe des abscisses, une autre partie du plan.",
+      "difficulty": 3
+    }
+  ]
+}

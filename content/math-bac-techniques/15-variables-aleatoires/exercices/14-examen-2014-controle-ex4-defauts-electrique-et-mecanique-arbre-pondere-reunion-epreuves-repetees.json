@@ -1,0 +1,179 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 4 ⭐⭐⭐ : défauts électrique et mécanique, arbre pondéré, réunion d'événements et contrôles répétés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». Quelle égalité traduit l'information « 81 % des machines n'ont aucun défaut » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(M̄/Ē) = 0,81"
+        },
+        {
+          "id": "b",
+          "text": "p(Ē ∩ M̄) = 0,81"
+        },
+        {
+          "id": "c",
+          "text": "p(E ∩ M) = 0,81"
+        },
+        {
+          "id": "d",
+          "text": "p(Ē ∪ M̄) = 0,81"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une machine sans aucun défaut n'a ni défaut électrique ni défaut mécanique : elle réalise à la fois Ē et M̄, donc p(Ē ∩ M̄) = 0,81 ✓. L'événement Ē ∪ M̄ contient aussi les machines qui n'ont qu'un des deux défauts ; p(M̄/Ē) restreindrait l'étude aux machines sans défaut électrique, alors que les 81 % portent sur toutes les machines ; E ∩ M désigne les machines qui ont les deux défauts.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». Quelle égalité permet de calculer p(M̄/Ē) à partir des données ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(M̄/Ē) = p(Ē ∩ M̄)/p(M̄)"
+        },
+        {
+          "id": "b",
+          "text": "p(M̄/Ē) = p(Ē ∩ M̄) × p(Ē)"
+        },
+        {
+          "id": "c",
+          "text": "p(M̄/Ē) = p(Ē ∩ M̄)/p(Ē)"
+        },
+        {
+          "id": "d",
+          "text": "p(M̄/Ē) = p(Ē ∩ M̄) × p(M̄)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par définition d'une probabilité conditionnelle, p(M̄/Ē) = p(Ē ∩ M̄)/p(Ē), avec p(Ē) = 1 − 0,1 = 0,9 non nul ✓. Diviser par p(M̄) donnerait p(Ē/M̄), la probabilité conditionnelle dans l'autre sens ; multiplier par p(Ē) inverse la définition, car c'est p(Ē ∩ M̄) qui vaut p(Ē) × p(M̄/Ē) ; multiplier par p(M̄) cumule les deux erreurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». On complète l'arbre pondéré ci-dessous, associé à cette situation. Quelle pondération faut-il porter sur la branche marquée « ? », qui va de E vers M ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré partiellement complété : de la racine, branche 0,1 vers E et branche sans valeur vers Ē ; de E, branche marquée d'un point d'interrogation vers M et branche 0,3 vers M̄ ; de Ē, branches sans valeur vers M et vers M̄</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,1</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">E</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ē</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,3</text><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,3"
+        },
+        {
+          "id": "b",
+          "text": "0,7"
+        },
+        {
+          "id": "c",
+          "text": "0,03"
+        },
+        {
+          "id": "d",
+          "text": "0,07"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les pondérations des branches issues du nœud E ont pour somme 1, et la branche de E vers M̄ porte p(M̄/E) = 0,3. Donc p(M/E) = 1 − 0,3 = 0,7 ✓. La valeur 0,3 recopie la branche voisine ; 0,07 = 0,1 × 0,7 est p(E ∩ M), la probabilité du chemin et non la pondération de la branche ; 0,03 = 0,1 × 0,3 est p(E ∩ M̄).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». Quelle est la probabilité p(M) qu'une machine choisie au hasard présente un défaut mécanique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,07"
+        },
+        {
+          "id": "b",
+          "text": "0,16"
+        },
+        {
+          "id": "c",
+          "text": "0,8"
+        },
+        {
+          "id": "d",
+          "text": "0,4",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a p(M/E) = 1 − 0,3 = 0,7 et p(M̄/Ē) = p(Ē ∩ M̄)/p(Ē) = 0,81/0,9 = 0,9, d'où p(M/Ē) = 0,1. Par les probabilités totales, p(M) = p(E) × p(M/E) + p(Ē) × p(M/Ē) = 0,1 × 0,7 + 0,9 × 0,1 = 0,07 + 0,09 = 0,16 ✓. La valeur 0,07 ne retient que les machines ayant un défaut électrique ; 0,4 est la moyenne simple (0,7 + 0,1)/2, qui ignore que E est bien moins probable que Ē ; 0,8 = 0,7 + 0,1 additionne les deux probabilités conditionnelles sans les pondérer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». Quelle est la probabilité qu'une machine choisie au hasard présente au moins un des deux défauts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,81"
+        },
+        {
+          "id": "b",
+          "text": "0,33"
+        },
+        {
+          "id": "c",
+          "text": "0,19"
+        },
+        {
+          "id": "d",
+          "text": "0,26"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Au moins un des deux défauts » est l'événement E ∪ M, contraire de Ē ∩ M̄ (aucun défaut). Donc p(E ∪ M) = 1 − 0,81 = 0,19 ✓. On le retrouve par p(E) + p(M) − p(E ∩ M) = 0,1 + 0,16 − 0,07 = 0,19. La valeur 0,26 = 0,1 + 0,16 oublie de retrancher p(E ∩ M) ; 0,33 = 0,26 + 0,07 l'ajoute au lieu de le retrancher ; 0,81 est la probabilité de n'avoir aucun défaut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». On contrôle 20 machines ; on admet que leurs états sont indépendants les uns des autres. On note X le nombre de machines, parmi les 20, qui présentent au moins un des deux défauts. Quelle loi suit X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℬ(20 ; 0,81)"
+        },
+        {
+          "id": "b",
+          "text": "ℬ(20 ; 0,1)"
+        },
+        {
+          "id": "c",
+          "text": "ℬ(20 ; 0,19)"
+        },
+        {
+          "id": "d",
+          "text": "ℬ(20 ; 0,16)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque contrôle est une épreuve à deux issues dont le succès, « la machine présente au moins un défaut », a la probabilité p(E ∪ M) = 1 − p(Ē ∩ M̄) = 1 − 0,81 = 0,19 ; les 20 épreuves sont identiques et indépendantes, et X compte les succès : X suit ℬ(20 ; 0,19) ✓. Le paramètre 0,81 est la probabilité de l'échec ; 0,1 ne compte que le défaut électrique et 0,16 que le défaut mécanique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour contrôler la qualité de ses machines, une usine effectue deux tests : le premier vérifie la partie électrique, le second la partie mécanique ; les deux tests sont effectués séparément. On constate que 81 % des machines n'ont aucun défaut, que 10 % des machines ont un défaut électrique et que, parmi les machines ayant un défaut électrique, 30 % ne présentent pas de défaut mécanique. On choisit une machine au hasard et on note E : « la machine présente un défaut électrique » et M : « la machine présente un défaut mécanique ». On contrôle 20 machines ; on admet que leurs états sont indépendants les uns des autres. Quelle est, arrondie au millième, la probabilité qu'exactement deux des 20 machines présentent au moins un des deux défauts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,211"
+        },
+        {
+          "id": "b",
+          "text": "0,001"
+        },
+        {
+          "id": "c",
+          "text": "0,309"
+        },
+        {
+          "id": "d",
+          "text": "0,155"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une machine présente au moins un défaut avec la probabilité p(E ∪ M) = 1 − 0,81 = 0,19. Le nombre X de telles machines parmi les 20 suit la loi binomiale ℬ(20 ; 0,19), et p(X = 2) = C(20, 2) × 0,19² × 0,81¹⁸ = 190 × 0,0361 × 0,81¹⁸ ≈ 0,155 ✓. La valeur 0,001 oublie le coefficient C(20, 2) = 190 ; 0,309 le remplace par 380 = 20 × 19, qui compte les couples ordonnés ; 0,211 utilise la probabilité 0,16 du seul défaut mécanique.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 2 ⭐⭐⭐ : fonction exponentielle, comparaison de f(x) et x, suite récurrente et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nPour tout x ≥ 0, f′(x) = (1 − x)e^(1−x). Sur quel intervalle la fonction f est-elle croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; e]"
+        },
+        {
+          "id": "b",
+          "text": "[1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "[0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[0 ; 1]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Comme e^(1−x) > 0, f′(x) a le signe de 1 − x : f′(x) ≥ 0 pour 0 ≤ x ≤ 1 et f′(x) ≤ 0 pour x ≥ 1. f est donc croissante sur [0 ; 1] et décroissante sur [1 ; +∞[ ✓. L'intervalle [1 ; +∞[ se trompe sur le signe de 1 − x ; [0 ; +∞[ ne regarde que le facteur e^(1−x), toujours positif ; et e n'a aucun rôle ici, f′ s'annulant en 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nQuel raisonnement montre que f(x) ≥ x pour 0 ≤ x ≤ 1 et que f(x) ≤ x pour x ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x)/x = e^(1−x) vaut 1 en x = 1 ; donc f(x) ≥ x pour x ≤ 1 et f(x) ≤ x pour x ≥ 1, sans autre argument"
+        },
+        {
+          "id": "b",
+          "text": "f est croissante sur [0 ; 1] et décroissante sur [1 ; +∞[ ; elle est donc au-dessus de x avant 1 et au-dessous après"
+        },
+        {
+          "id": "c",
+          "text": "f(x) − x = x(e^(1−x) − 1) ; pour 0 ≤ x ≤ 1, e^(1−x) ≤ 1 car 1 − x ≤ 1 ; pour x ≥ 1, e^(1−x) ≥ 1 ; et x ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "f(x) − x = x(e^(1−x) − 1) ; pour 0 ≤ x ≤ 1, 1 − x ≥ 0 et e^(1−x) ≥ 1 ; pour x ≥ 1, e^(1−x) ≤ 1 ; et x ≥ 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − x = x e^(1−x) − x = x(e^(1−x) − 1). Pour 0 ≤ x ≤ 1, 1 − x ≥ 0 et l'exponentielle est croissante, donc e^(1−x) ≥ e⁰ = 1 ; pour x ≥ 1, 1 − x ≤ 0 et e^(1−x) ≤ 1. Comme x ≥ 0, f(x) − x a le signe de e^(1−x) − 1 ✓. Comparer 1 − x à 1 au lieu de 0 inverse les conclusions ; le sens de variation de f ne permet pas de la comparer à x ; et la valeur en 1 ne suffit pas sans la croissance de l'exponentielle, la division par x excluant de plus x = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nQuelle est la limite de f(x) quand x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = x e^(1−x) = e × x/eˣ. Par croissance comparée, x/eˣ tend vers 0 quand x tend vers +∞, donc f(x) tend vers e × 0 = 0 ✓. La réponse +∞ ne regarde que le facteur x ; e garde le facteur e en oubliant que x/eˣ tend vers 0 ; et 1 est la valeur maximale f(1), pas une limite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nPour tout x ≥ 0, f′(x) = (1 − x)e^(1−x). La suite (uₙ) est définie par u₀ = 1/2 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. On démontre par récurrence que 0 ≤ uₙ ≤ 1 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 0 ≤ uₙ ≤ 1, alors, f étant croissante sur [0 ; 1], f(0) ≤ f(uₙ) ≤ f(1), c'est-à-dire 0 ≤ uₙ₊₁ ≤ 1"
+        },
+        {
+          "id": "b",
+          "text": "Si 0 ≤ uₙ ≤ 1, alors 0 ≤ 1 − uₙ ≤ 1, donc 1 ≤ e^(1−uₙ) ≤ e et 0 ≤ uₙ e^(1−uₙ) ≤ e, c'est-à-dire 0 ≤ uₙ₊₁ ≤ 1"
+        },
+        {
+          "id": "c",
+          "text": "Si 0 ≤ uₙ₊₁ ≤ 1, alors f(uₙ) ∈ [0 ; 1], et comme f est croissante sur [0 ; 1], on en déduit 0 ≤ uₙ ≤ 1"
+        },
+        {
+          "id": "d",
+          "text": "Si 0 ≤ uₙ ≤ 1, alors f(uₙ) ≥ uₙ ≥ 0, donc uₙ₊₁ ≥ 0, et cette minoration suffit pour conclure 0 ≤ uₙ₊₁ ≤ 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [0 ; 1], f′(x) = (1 − x)e^(1−x) ≥ 0, donc f est croissante. Si 0 ≤ uₙ ≤ 1, alors f(0) ≤ f(uₙ) ≤ f(1), avec f(0) = 0 et f(1) = 1 × e⁰ = 1 : 0 ≤ uₙ₊₁ ≤ 1 ✓. La minoration seule ne suffit pas ; l'encadrement par e est juste mais ne donne pas uₙ₊₁ ≤ 1, la conclusion n'en découle pas ; et partir de uₙ₊₁ démontre l'implication à l'envers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nLa suite (uₙ) est définie par u₀ = 1/2 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. On sait que 0 ≤ uₙ ≤ 1 pour tout n, et que f(x) ≥ x pour 0 ≤ x ≤ 1. Quel raisonnement établit que la suite (uₙ) est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur [0 ; 1], ce qui suffit pour que la suite définie par uₙ₊₁ = f(uₙ) soit croissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ≤ 1 pour tout n : la suite est majorée par 1, ce qui entraîne qu'elle est croissante"
+        },
+        {
+          "id": "c",
+          "text": "u₁ = (1/2)e^(1/2) ≈ 0,82 dépasse u₀ = 1/2 : le premier écart étant positif, la suite est croissante"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ, qui est positif puisque uₙ ∈ [0 ; 1] et que f(x) ≥ x sur [0 ; 1]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − uₙ = f(uₙ) − uₙ. Comme uₙ ∈ [0 ; 1] et que f(x) − x ≥ 0 sur [0 ; 1], uₙ₊₁ − uₙ ≥ 0 pour tout n ✓. La croissance de f rend la suite monotone, mais son sens reste à établir ; un seul écart ne prouve rien pour les rangs suivants ; et une suite majorée n'est pas forcément croissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nLa suite (uₙ) est définie par u₀ = 1/2 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. La suite (uₙ) est croissante et 0 ≤ uₙ ≤ 1 pour tout n. Quel raisonnement établit sa convergence et sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante et majorée par 1, elle converge vers 1, puisque toute suite croissante et majorée converge vers son majorant"
+        },
+        {
+          "id": "b",
+          "text": "Croissante et majorée, elle converge vers ℓ ∈ [1/2 ; 1] ; f(ℓ) = ℓ donne ℓ(e^(1−ℓ) − 1) = 0, soit ℓ = 0 ou ℓ = 1, et ℓ ≥ 1/2 exclut 0 : ℓ = 1"
+        },
+        {
+          "id": "c",
+          "text": "Croissante et majorée, elle converge vers ℓ tel que f(ℓ) = ℓ, soit ℓ(e^(1−ℓ) − 1) = 0 : ℓ = 0 ou ℓ = 1, et la suite a ces deux limites possibles"
+        },
+        {
+          "id": "d",
+          "text": "Elle converge vers 1, puisque uₙ₊₁ − uₙ = f(uₙ) − uₙ est positif et que 1 est la seule valeur de [0 ; 1] où f atteint 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Croissante et majorée, (uₙ) converge vers un réel ℓ ; comme uₙ ≥ u₀ = 1/2 et uₙ ≤ 1, on a 1/2 ≤ ℓ ≤ 1. f étant continue, f(ℓ) = ℓ, soit ℓ(e^(1−ℓ) − 1) = 0 : ℓ = 0 ou e^(1−ℓ) = 1, c'est-à-dire ℓ = 1. La condition ℓ ≥ 1/2 exclut 0, donc ℓ = 1 ✓. Une suite convergente n'a qu'une limite, qu'il faut choisir parmi les solutions ; une suite croissante majorée ne tend pas vers n'importe quel majorant (elle est aussi majorée par 2) ; et le signe de uₙ₊₁ − uₙ donne le sens de variation, pas la limite.",
+      "difficulty": 3
+    }
+  ]
+}

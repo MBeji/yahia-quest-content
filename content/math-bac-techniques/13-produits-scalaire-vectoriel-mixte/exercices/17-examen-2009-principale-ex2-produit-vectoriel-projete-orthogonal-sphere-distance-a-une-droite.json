@@ -1,0 +1,211 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 2 ⭐⭐⭐ : produit vectoriel, équation de plan, projeté orthogonal, sphère, position relative, distance à une droite et intersection d'une droite et d'un plan",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(1 ; 3 ; 5), C(−7 ; 2 ; 2) et H(−1 ; 4 ; 3). Quelles sont les composantes du vecteur HB⃗ ∧ HC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5 ; −10 ; −10)"
+        },
+        {
+          "id": "b",
+          "text": "(−5 ; 10 ; 10)"
+        },
+        {
+          "id": "c",
+          "text": "(−5 ; −10 ; −10)"
+        },
+        {
+          "id": "d",
+          "text": "(−12 ; 2 ; −2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "HB⃗(2 ; −1 ; 2) et HC⃗(−6 ; −2 ; −1). Avec la règle (yz′ − zy′ ; zx′ − xz′ ; xy′ − yx′) : (−1)(−1) − 2(−2) = 5 ; 2(−6) − 2(−1) = −10 ; 2(−2) − (−1)(−6) = −10. Donc HB⃗ ∧ HC⃗ = (5 ; −10 ; −10) ✓. Contrôle : ce vecteur est orthogonal à HB⃗ (10 + 10 − 20 = 0) et à HC⃗ (−30 + 20 + 10 = 0). Le piège courant est d'inverser l'ordre des facteurs : (−5 ; 10 ; 10) est HC⃗ ∧ HB⃗, l'opposé. (−5 ; −10 ; −10) vient d'une première composante calculée zy′ − yz′ au lieu de yz′ − zy′. (−12 ; 2 ; −2) multiplie les coordonnées terme à terme, ce qui n'est pas le produit vectoriel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(1 ; 3 ; 5), C(−7 ; 2 ; 2) et H(−1 ; 4 ; 3), qui ne sont pas alignés. Quelle est une équation cartésienne du plan (HBC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − 2y − 2z + 15 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x − 2y − 2z − 15 = 0",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "c",
+          "text": "2x − y + 2z = 0"
+        },
+        {
+          "id": "d",
+          "text": "6x − y + z + 7 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un vecteur normal à (HBC) est HB⃗ ∧ HC⃗ : avec HB⃗(2 ; −1 ; 2) et HC⃗(−6 ; −2 ; −1), on trouve (5 ; −10 ; −10) = 5(1 ; −2 ; −2). Le plan a donc une équation x − 2y − 2z + d = 0, et H(−1 ; 4 ; 3) la vérifie : −1 − 8 − 6 + d = 0, d'où d = 15 et x − 2y − 2z + 15 = 0 ✓. Contrôle avec B : 1 − 6 − 10 + 15 = 0 ; avec C : −7 − 4 − 4 + 15 = 0. Le piège courant est d'écrire d = −15 en reportant −15 sans changer son signe. L'équation 2x − y + 2z = 0 prend HB⃗, un vecteur du plan, pour vecteur normal : C ne la vérifie pas (−14 − 2 + 4 ≠ 0). 6x − y + z + 7 = 0 vient du vecteur (−12 ; 2 ; −2) des produits terme à terme : B ne la vérifie pas (6 − 3 + 5 + 7 ≠ 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1), B(1 ; 3 ; 5), C(−7 ; 2 ; 2) et H(−1 ; 4 ; 3) ; les points B, C et H ne sont pas alignés. Quel argument prouve que H est le projeté orthogonal de A sur le plan (HBC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AH⃗ . HB⃗ = 0 et AH⃗ . HC⃗ = 0, avec H dans le plan : (AH) est orthogonale à deux droites sécantes du plan"
+        },
+        {
+          "id": "b",
+          "text": "AH⃗ . HB⃗ = 0 avec H dans le plan : la droite (AH) est orthogonale à la droite (HB), qui est contenue dans le plan (HBC)",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "c",
+          "text": "AH = 6 est plus petit que AB = 3√5 et que AC = √77",
+          "misconceptionTag": "math.esp.distance-au-plan-est-la-plus-courte"
+        },
+        {
+          "id": "d",
+          "text": "le point A n'appartient pas au plan (HBC), alors que H lui appartient",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AH⃗(−2 ; 4 ; 4), HB⃗(2 ; −1 ; 2) et HC⃗(−6 ; −2 ; −1) : AH⃗ . HB⃗ = −4 − 4 + 8 = 0 et AH⃗ . HC⃗ = 12 − 8 − 4 = 0. Orthogonale aux deux droites sécantes (HB) et (HC) du plan, la droite (AH) est perpendiculaire au plan (HBC) ; comme H est dans ce plan, c'est le projeté orthogonal de A ✓. Le piège courant est de s'arrêter à une seule orthogonalité : une droite orthogonale à (HB) seule peut être oblique au plan. Comparer AH à deux autres longueurs ne suffit pas, il faudrait la comparer aux distances de A à tous les points du plan. Enfin, A hors du plan et H dedans, c'est vrai pour n'importe quel point H du plan.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère l'ensemble S des points M(x ; y ; z) de l'espace tels que x² + y² + z² − 4y − 2z + 1 = 0. S est une sphère : quels sont son centre I et son rayon R ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(0 ; 2 ; 1) et R = 2"
+        },
+        {
+          "id": "b",
+          "text": "I(0 ; 2 ; 1) et R = 4",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "I(0 ; −2 ; −1) et R = 2"
+        },
+        {
+          "id": "d",
+          "text": "I(0 ; −2 ; −1) et R = 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : y² − 4y = (y − 2)² − 4 et z² − 2z = (z − 1)² − 1. L'équation devient x² + (y − 2)² + (z − 1)² − 4 − 1 + 1 = 0, soit x² + (y − 2)² + (z − 1)² = 4 : le centre est I(0 ; 2 ; 1) et le rayon R = √4 = 2 ✓. Le piège courant est de prendre 4, qui est R², pour le rayon. Le centre (0 ; −2 ; −1) vient d'une erreur de signe : (y − 2)² s'annule pour y = 2, pas pour y = −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1) et H(−1 ; 4 ; 3), et un plan 𝒫 tel que le projeté orthogonal de A sur 𝒫 soit H. S est la sphère d'équation x² + y² + z² − 4y − 2z + 1 = 0, de centre I. Quelle est la position relative de S et de 𝒫 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "disjoints : la distance de I à 𝒫 vaut 3 et le rayon de S vaut 2"
+        },
+        {
+          "id": "b",
+          "text": "sécants suivant un cercle : la distance de I à 𝒫 vaut 3 et le rayon de S vaut 4",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "disjoints : la distance de I à 𝒫 vaut 6 et le rayon de S vaut 2",
+          "misconceptionTag": "math.geo.segment-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "disjoints : la distance de I à 𝒫 vaut 6 et le rayon de S vaut 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En complétant les carrés, S : x² + (y − 2)² + (z − 1)² = 4, de centre I(0 ; 2 ; 1) et de rayon 2. Or I est le milieu de [AH] : ((1 − 1)/2 ; (0 + 4)/2 ; (−1 + 3)/2) = (0 ; 2 ; 1). La droite (AH) est perpendiculaire à 𝒫 en H, donc la distance de I à 𝒫 est IH = √(1 + 4 + 4) = 3. Comme 3 > 2, S et 𝒫 sont disjoints ✓. Le piège courant est de prendre R² = 4 pour le rayon, ce qui ferait croire à une section circulaire. La longueur 6 est AH, la distance de A au plan, pas celle du centre I : la conclusion « disjoints » est juste, mais pas sa justification.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1) et J(0 ; 0 ; 1), et la sphère S d'équation x² + y² + z² − 4y − 2z + 1 = 0, de centre I. Quelle est la distance du point I à la droite (AJ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "2√5"
+        },
+        {
+          "id": "c",
+          "text": "2√5/5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En complétant les carrés, I(0 ; 2 ; 1). AI⃗(−1 ; 2 ; 2) et AJ⃗(−1 ; 0 ; 2) donnent AI⃗ ∧ AJ⃗ = (2 × 2 − 2 × 0 ; 2 × (−1) − (−1) × 2 ; (−1) × 0 − 2 × (−1)) = (4 ; 0 ; 2), de norme √20 = 2√5. La distance vaut ‖AI⃗ ∧ AJ⃗‖ / ‖AJ⃗‖ = 2√5 / √5 = 2 ✓. Le piège courant est d'oublier la division par ‖AJ⃗‖ (on garde 2√5) ou de diviser par ‖AJ⃗‖² = 5 (on obtient 2√5/5). La valeur 3 est la distance IA, du centre à un point de la droite, et non à la droite elle-même.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1) et J(0 ; 0 ; 1), et la sphère S d'équation x² + y² + z² − 4y − 2z + 1 = 0, de centre I et de rayon R. On dit qu'une droite est tangente à une sphère lorsqu'elle n'a qu'un seul point commun avec elle. Quel argument prouve que la droite (AJ) est tangente à S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la distance de I à la droite (AJ) est égale au rayon R"
+        },
+        {
+          "id": "b",
+          "text": "le point J appartient à la fois à S et à la droite (AJ)",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "c",
+          "text": "le point A est extérieur à S, car IA = 3 est plus grand que R"
+        },
+        {
+          "id": "d",
+          "text": "la distance de I à la droite (AJ) est inférieure à IA"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Soit K le projeté orthogonal de I sur (AJ). Pour tout point M de (AJ), IM² = IK² + KM² ≥ IK² (Pythagore). Avec I(0 ; 2 ; 1) et AI⃗ ∧ AJ⃗ = (4 ; 0 ; 2), IK = 2√5/√5 = 2, égale à R = 2 : tout point M ≠ K vérifie IM > R et n'est pas sur S, tandis que K est sur S. La droite n'a qu'un point commun avec S, elle lui est tangente ✓. Le piège courant est de croire qu'un point commun suffit : une droite qui passe par J pourrait recouper S en un second point. Que A soit extérieur à S, ou que la distance soit plus petite que IA, n'empêche pas une droite de traverser la sphère.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1) et J(0 ; 0 ; 1), et le plan (HBC) passant par H(−1 ; 4 ; 3), B(1 ; 3 ; 5) et C(−7 ; 2 ; 2). Quelles sont les coordonnées du point d'intersection de la droite (AJ) et du plan (HBC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−13/5 ; 0 ; 31/5)"
+        },
+        {
+          "id": "b",
+          "text": "(17/5 ; 0 ; −29/5)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "c",
+          "text": "(23/5 ; 0 ; −41/5)"
+        },
+        {
+          "id": "d",
+          "text": "(−7/5 ; 0 ; 19/5)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un vecteur normal à (HBC) est HB⃗ ∧ HC⃗ = 5(1 ; −2 ; −2), et H donne l'équation x − 2y − 2z + 15 = 0. La droite (AJ), dirigée par AJ⃗(−1 ; 0 ; 2), a pour représentation x = 1 − t, y = 0, z = −1 + 2t (t ∈ ℝ). En reportant : 1 − t − 2(−1 + 2t) + 15 = 0, soit 18 − 5t = 0 et t = 18/5. Le point est (1 − 18/5 ; 0 ; −1 + 36/5) = (−13/5 ; 0 ; 31/5) ✓. Le piège courant est de résoudre 18 − 5t = 0 en t = −18/5, ce qui donne (23/5 ; 0 ; −41/5). Le point (17/5 ; 0 ; −29/5) vient de l'équation x − 2y − 2z − 15 = 0, dont la constante a le mauvais signe ; (−7/5 ; 0 ; 19/5) cumule les deux erreurs.",
+      "difficulty": 3
+    }
+  ]
+}

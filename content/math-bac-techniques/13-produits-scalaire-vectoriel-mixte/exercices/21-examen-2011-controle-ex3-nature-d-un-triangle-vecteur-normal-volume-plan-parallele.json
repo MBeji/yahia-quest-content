@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 3 ⭐⭐⭐ : nature d'un triangle, vecteur normal, volume d'un tétraèdre, plan parallèle et rapport de volumes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; 1 ; 0), B(1 ; 0 ; 1) et C(0 ; 2 ; −1). Quelle est la description la plus précise du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "rectangle en A"
+        },
+        {
+          "id": "b",
+          "text": "rectangle et isocèle en A",
+          "misconceptionTag": "math.geo.description-la-plus-precise-manquee"
+        },
+        {
+          "id": "c",
+          "text": "rectangle en B",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "d",
+          "text": "rectangle et isocèle en B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(2 ; −1 ; 1) et AC⃗(1 ; 1 ; −1) : AB⃗ . AC⃗ = 2 − 1 − 1 = 0, donc l'angle en A est droit. AB = √6 et AC = √3 sont différents : le triangle est rectangle en A sans être isocèle ✓. Contrôle : AB² + AC² = 6 + 3 = 9 = BC². Le piège courant est d'ajouter « isocèle », que rien ne justifie, ou de placer l'angle droit en B : il est au sommet commun aux deux vecteurs orthogonaux, et BA⃗ . BC⃗ = 2 + 2 + 2 = 6 ≠ 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; 1 ; 0), B(1 ; 0 ; 1), C(0 ; 2 ; −1) et D(−1 ; 3 ; 2). Quel argument prouve que le vecteur AD⃗ est normal au plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AD⃗ . AB⃗ = 0 et AD⃗ . AC⃗ = 0, avec AB⃗ et AC⃗ non colinéaires"
+        },
+        {
+          "id": "b",
+          "text": "AD⃗ . AB⃗ = 0 : AD⃗ est orthogonal au vecteur AB⃗ du plan (ABC)",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ . AC⃗ = 0 et le point D n'appartient pas au plan (ABC)",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "d",
+          "text": "AD⃗ ∧ AB⃗ et AD⃗ ∧ AC⃗ sont tous deux non nuls"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AD⃗(0 ; 2 ; 2) : AD⃗ . AB⃗ = 0 − 2 + 2 = 0 et AD⃗ . AC⃗ = 0 + 2 − 2 = 0. Orthogonal à deux vecteurs non colinéaires du plan (ABC), AD⃗ est orthogonal à tout vecteur de ce plan : il lui est normal ✓. Le piège courant est de s'arrêter à une seule orthogonalité, qui laisse AD⃗ libre de pencher dans la direction de AC⃗. Des produits vectoriels non nuls disent seulement que AD⃗ n'est colinéaire ni à AB⃗ ni à AC⃗. Un angle droit en A et un point D hors du plan, c'est vrai de bien des points D pour lesquels AD⃗ n'est pas normal.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; 1 ; 0), B(1 ; 0 ; 1), C(0 ; 2 ; −1) et D(−1 ; 3 ; 2). Quel est le volume V du tétraèdre DABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "3√2/2",
+          "misconceptionTag": "math.mes.aire-utilisee-comme-volume"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ ∧ AC⃗ = ((−1)(−1) − 1 × 1 ; 1 × 1 − 2 × (−1) ; 2 × 1 − (−1) × 1) = (0 ; 3 ; 3), et (AB⃗ ∧ AC⃗) . AD⃗ = 0 + 6 + 6 = 12. V = |12|/6 = 2 ✓. Autre calcul : l'aire de ABC vaut (1/2) × √6 × √3 = 3√2/2, la hauteur vaut AD = 2√2 (AD⃗ est normal au plan), et V = (1/3) × (3√2/2) × 2√2 = 2. Le piège courant est d'oublier le tiers : aire × hauteur = 6. 12 est le produit mixte sans division par 6, et 3√2/2 est l'aire de la base, pas un volume.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; 1 ; 0), B(1 ; 0 ; 1), C(0 ; 2 ; −1) et D(−1 ; 3 ; 2). Le plan (ABC) admet le vecteur normal (0 ; 1 ; 1). Q est le plan passant par le milieu I de [DA] et parallèle à (ABC). Quelle est une équation cartésienne de Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y + z − 3 = 0"
+        },
+        {
+          "id": "b",
+          "text": "y + z − 1 = 0"
+        },
+        {
+          "id": "c",
+          "text": "y + z + 3 = 0",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "y + z − 6 = 0",
+          "misconceptionTag": "math.vec.milieu-sans-moitie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "I((−1 − 1)/2 ; (3 + 1)/2 ; (2 + 0)/2) = (−1 ; 2 ; 1). Q, parallèle à (ABC), a le même vecteur normal (0 ; 1 ; 1) : y + z + d = 0, et I ∈ Q donne 2 + 1 + d = 0, d'où d = −3 et y + z − 3 = 0 ✓. Le piège courant est d'écrire d = 3 en reportant 3 sans changer son signe. y + z − 6 = 0 vient du « milieu » (−2 ; 4 ; 2), somme des coordonnées non divisée par 2. y + z − 1 = 0 est l'équation du plan (ABC) lui-même : A la vérifie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; 1 ; 0), B(1 ; 0 ; 1), C(0 ; 2 ; −1) et D(−1 ; 3 ; 2). I, J et K sont les milieux respectifs de [DA], [DB] et [DC]. Quel est le volume V′ du tétraèdre DIJK ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/8"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "1",
+          "misconceptionTag": "math.mes.agrandissement-volume-non-cube"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "I, J et K sont les images de A, B et C par l'homothétie de centre D et de rapport 1/2 : DI⃗ = (1/2)DA⃗, DJ⃗ = (1/2)DB⃗, DK⃗ = (1/2)DC⃗. Le produit mixte (DI⃗ ∧ DJ⃗) . DK⃗ est donc multiplié par (1/2)³ = 1/8, et V′ = V/8. Avec V = |(AB⃗ ∧ AC⃗) . AD⃗|/6 = 12/6 = 2, V′ = 2/8 = 1/4 ✓. Le piège courant est d'appliquer au volume le rapport 1/2 (V′ = 1) ou son carré 1/4 (V′ = 1/2) : un volume est multiplié par le cube du rapport. 1/8 est ce rapport lui-même, pas le volume.",
+      "difficulty": 3
+    }
+  ]
+}

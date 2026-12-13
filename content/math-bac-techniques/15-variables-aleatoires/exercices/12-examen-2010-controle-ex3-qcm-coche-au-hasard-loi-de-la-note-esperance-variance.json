@@ -1,0 +1,180 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 3 ⭐⭐ : questionnaire coché au hasard, loi de la note, espérance et variance",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. Quelle est la probabilité de l'événement A : « le candidat coche la réponse exacte de la première question seulement » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/81"
+        },
+        {
+          "id": "b",
+          "text": "1/3"
+        },
+        {
+          "id": "c",
+          "text": "8/81"
+        },
+        {
+          "id": "d",
+          "text": "8/27"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A est réalisé quand le candidat répond juste à la question 1 (probabilité 1/3) et faux à chacune des trois autres questions (probabilité 2/3 chacune). Les questions étant indépendantes, p(A) = 1/3 × (2/3)³ = 1/3 × 8/27 = 8/81 ✓. La valeur 1/3 ne regarde que la première question ; 8/27 = (2/3)³ ne garde que les trois autres ; 1/81 = (1/3)⁴ suppose les quatre réponses exactes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. Quelle est la probabilité de l'événement C : « le candidat ne coche aucune réponse exacte » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "80/81"
+        },
+        {
+          "id": "b",
+          "text": "1/81"
+        },
+        {
+          "id": "c",
+          "text": "16/81"
+        },
+        {
+          "id": "d",
+          "text": "2/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque réponse cochée est fausse avec la probabilité 2/3 et les quatre questions sont indépendantes : p(C) = (2/3)⁴ = 16/81 ✓. La valeur 2/3 ne regarde qu'une question ; 1/81 = (1/3)⁴ est la probabilité de quatre réponses exactes ; 80/81 = 1 − 1/81 est la probabilité qu'au moins une réponse soit fausse, ce qui n'interdit pas les réponses exactes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. On attribue 1 point par réponse exacte et 0 point par réponse fausse, et l'on note X la note totale du candidat dans cet exercice. Quelle loi suit X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℬ(3 ; 1/3)"
+        },
+        {
+          "id": "b",
+          "text": "ℬ(4 ; 2/3)"
+        },
+        {
+          "id": "c",
+          "text": "ℬ(4 ; 1/3)"
+        },
+        {
+          "id": "d",
+          "text": "ℬ(3 ; 2/3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque question est une épreuve à deux issues, le succès « réponse exacte » ayant la probabilité 1/3 ; les quatre épreuves sont identiques et indépendantes, et X compte les succès. X suit donc la loi binomiale de paramètres n = 4 et p = 1/3, notée ℬ(4 ; 1/3) ✓. Le paramètre n = 3 confond le nombre de réponses proposées par question avec le nombre de questions ; p = 2/3 prend la probabilité de l'échec pour celle du succès.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. Quelle est la probabilité de l'événement B : « le candidat coche une seule réponse exacte » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/81"
+        },
+        {
+          "id": "b",
+          "text": "72/81"
+        },
+        {
+          "id": "c",
+          "text": "8/81"
+        },
+        {
+          "id": "d",
+          "text": "32/81"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La réponse exacte peut porter sur l'une des quatre questions, et chacun de ces quatre cas a la probabilité 1/3 × (2/3)³ = 8/81. Donc p(B) = 4 × 8/81 = 32/81 ✓. La valeur 8/81 ne compte qu'un seul emplacement pour la réponse exacte ; 4/81 = 4 × (1/3)⁴ prend 1/3 pour chaque question, y compris pour les réponses fausses ; 72/81 = 4 × 1/3 × 2/3 n'élève pas 2/3 à la puissance 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. On attribue 1 point par réponse exacte et 0 point par réponse fausse, et l'on note X la note totale du candidat. Que vaut p(X = 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16/81"
+        },
+        {
+          "id": "b",
+          "text": "24/81"
+        },
+        {
+          "id": "c",
+          "text": "4/81"
+        },
+        {
+          "id": "d",
+          "text": "48/81"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les quatre questions sont des épreuves indépendantes de même probabilité de succès 1/3, donc X suit la loi binomiale ℬ(4 ; 1/3) et p(X = 2) = C(4, 2) × (1/3)² × (2/3)² = 6 × 1/9 × 4/9 = 24/81 ✓. La valeur 4/81 oublie le coefficient C(4, 2) ; 16/81 prend 4 au lieu de C(4, 2) = 6 ; 48/81 prend 12 = 4 × 3, le nombre de couples ordonnés de questions, au lieu du nombre de paires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. On attribue 1 point par réponse exacte et 0 point par réponse fausse, et l'on note X la note totale du candidat. Quelle est l'espérance mathématique E(X) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8/3"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "4/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "X suit la loi binomiale ℬ(4 ; 1/3), dont l'espérance vaut n × p = 4 × 1/3 = 4/3 ✓. La valeur 1/3 est la probabilité de succès d'une seule question ; 8/3 = 4 × 2/3 utilise la probabilité de l'échec ; 2 est la moyenne simple des valeurs 0, 1, 2, 3 et 4, comme si elles étaient équiprobables.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le premier exercice d'un examen est un questionnaire à choix multiples formé de quatre questions indépendantes ; pour chaque question, trois réponses sont proposées, dont une seule est exacte. Un candidat coche au hasard une seule réponse pour chaque question. On attribue 1 point par réponse exacte et 0 point par réponse fausse, et l'on note X la note totale du candidat. Quelle est la variance V(X) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8/9"
+        },
+        {
+          "id": "b",
+          "text": "8/3",
+          "misconceptionTag": "math.stat.variance-sans-soustraire-le-carre-de-la-moyenne"
+        },
+        {
+          "id": "c",
+          "text": "4/3"
+        },
+        {
+          "id": "d",
+          "text": "2√2/3",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X suit la loi binomiale ℬ(4 ; 1/3), dont la variance vaut n × p × (1 − p) = 4 × 1/3 × 2/3 = 8/9 ✓. On retrouve ce résultat par V(X) = E(X²) − (E(X))² = 8/3 − 16/9 = 8/9. La valeur 8/3 est E(X²) seule, sans soustraire le carré de l'espérance ; 2√2/3 = √(8/9) est l'écart type ; 4/3 = n × p est l'espérance, sans le facteur 1 − p.",
+      "difficulty": 2
+    }
+  ]
+}

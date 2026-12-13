@@ -1,0 +1,180 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 2 ⭐⭐⭐ : suite homographique, encadrement par récurrence, suite auxiliaire et somme de termes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = 4uₙ/(1 + uₙ)\nQue vaut u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "8/3"
+        },
+        {
+          "id": "d",
+          "text": "32/11"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u₁ = 4u₀/(1 + u₀) = 4/2 = 2, puis u₂ = 4u₁/(1 + u₁) = 8/3 ✓. La valeur 2 est u₁, le terme intermédiaire ; 4 = 4 × 2/2 garde le dénominateur 1 + u₀ du calcul précédent ; 32/11 = 4u₂/(1 + u₂) est u₃, un rang trop loin.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = 4uₙ/(1 + uₙ)\nOn démontre par récurrence que 0 < uₙ < 3 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 0 < uₙ₊₁ < 3, alors 4uₙ < 3(1 + uₙ), d'où uₙ < 3, et comme uₙ > 0, on obtient bien 0 < uₙ < 3"
+        },
+        {
+          "id": "b",
+          "text": "Si 0 < uₙ < 3, alors 0 < 4uₙ < 12 et 1 < 1 + uₙ < 4, et en divisant membre à membre on obtient 0 < uₙ₊₁ < 12/4 = 3"
+        },
+        {
+          "id": "c",
+          "text": "Si 0 < uₙ < 3, alors uₙ₊₁ > 0 comme quotient de deux nombres positifs, et 3 − uₙ₊₁ = (3 − 4uₙ)/(1 + uₙ) > 0"
+        },
+        {
+          "id": "d",
+          "text": "Si 0 < uₙ < 3, alors uₙ₊₁ > 0 comme quotient de deux nombres positifs, et 3 − uₙ₊₁ = (3 − uₙ)/(1 + uₙ) > 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si 0 < uₙ < 3, 4uₙ > 0 et 1 + uₙ > 0, donc uₙ₊₁ > 0. Par ailleurs 3 − uₙ₊₁ = (3(1 + uₙ) − 4uₙ)/(1 + uₙ) = (3 − uₙ)/(1 + uₙ), quotient de deux nombres positifs : uₙ₊₁ < 3 ✓. On ne divise pas des inégalités membre à membre : de 4uₙ < 12 et 1 + uₙ > 1 on tire seulement uₙ₊₁ < 12 ; partir de uₙ₊₁ démontre l'implication à l'envers ; et (3 − 4uₙ)/(1 + uₙ) oublie de multiplier 3 par 1 + uₙ, ce qui donne un nombre négatif dès que uₙ > 3/4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = 4uₙ/(1 + uₙ)\nOn pose vₙ = (uₙ − 3)/uₙ pour tout n ∈ ℕ. Quelle expression de vₙ₊₁ en fonction de uₙ est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ₊₁ = (uₙ − 3)/(4uₙ)"
+        },
+        {
+          "id": "b",
+          "text": "vₙ₊₁ = (uₙ − 3)/(4uₙ(1 + uₙ))"
+        },
+        {
+          "id": "c",
+          "text": "vₙ₊₁ = (7uₙ − 3)/(4uₙ)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "vₙ₊₁ = (7uₙ − 3)/(4uₙ(1 + uₙ))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "vₙ₊₁ = (uₙ₊₁ − 3)/uₙ₊₁. Au numérateur, uₙ₊₁ − 3 = (4uₙ − 3(1 + uₙ))/(1 + uₙ) = (uₙ − 3)/(1 + uₙ) ; en divisant par uₙ₊₁ = 4uₙ/(1 + uₙ), le facteur 1 + uₙ se simplifie : vₙ₊₁ = (uₙ − 3)/(4uₙ) ✓. Écrire 4uₙ − 3 − 3uₙ comme 4uₙ − 3 + 3uₙ donne 7uₙ − 3 ; (uₙ − 3)/(4uₙ(1 + uₙ)) garde un facteur 1 + uₙ qui devait se simplifier ; et les deux erreurs ensemble donnent (7uₙ − 3)/(4uₙ(1 + uₙ)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = 4uₙ/(1 + uₙ)\nOn pose vₙ = (uₙ − 3)/uₙ ; on admet que (vₙ) est géométrique de raison 1/4. Quelle est l'expression de uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = 3/(1 + 2(1/4)ⁿ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (1 + 2(1/4)ⁿ)/3"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = 3/(1 + 2 × 4ⁿ)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 3/(3 − n/4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "v₀ = (1 − 3)/1 = −2, donc vₙ = −2(1/4)ⁿ. De vₙ = 1 − 3/uₙ on tire 3/uₙ = 1 − vₙ, puis uₙ = 3/(1 − vₙ) = 3/(1 + 2(1/4)ⁿ) ✓. Les quatre expressions valent 1 pour n = 0 ; mais 3/(1 + 2 × 4ⁿ) prend la raison 4 au lieu de 1/4 ; 3/(3 − n/4) traite (vₙ) comme arithmétique, vₙ = −2 + n/4 ; et (1 + 2(1/4)ⁿ)/3 est 1/uₙ, la fraction renversée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on a\nuₙ = 3/(1 + 2(1/4)ⁿ)\nQuelle est la limite de la suite (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme 0 < 1/4 < 1, (1/4)ⁿ tend vers 0, donc 1 + 2(1/4)ⁿ tend vers 1 et uₙ tend vers 3/1 = 3 ✓. La valeur 0 attribue à uₙ la limite de (1/4)ⁿ ; 1 est u₀, la valeur pour n = 0 ; +∞ confond (1/4)ⁿ avec 4ⁿ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = 4uₙ/(1 + uₙ)\nOn pose wₙ = 3/uₙ ; on admet que wₙ = 1 − vₙ, où (vₙ) est géométrique de premier terme v₀ = −2 et de raison 1/4. On pose Sₙ = w₀ + w₁ + … + wₙ. Quelle est l'expression de Sₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ = n + (8/3)(1 − (1/4)ⁿ⁺¹)"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ = n − (8/3)(1 − (1/4)ⁿ⁺¹)"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ = n + 1 − (8/3)(1 − (1/4)ⁿ⁺¹)"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ = n + 1 + (8/3)(1 − (1/4)ⁿ⁺¹)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sₙ = (1 + 1 + … + 1) − (v₀ + v₁ + … + vₙ), avec n + 1 termes dans chaque somme. La première vaut n + 1 ; la somme géométrique vaut v₀ × (1 − (1/4)ⁿ⁺¹)/(1 − 1/4) = −2 × (4/3)(1 − (1/4)ⁿ⁺¹) = −(8/3)(1 − (1/4)ⁿ⁺¹). D'où Sₙ = n + 1 + (8/3)(1 − (1/4)ⁿ⁺¹) ✓. Le terme n au lieu de n + 1 oublie que la somme compte n + 1 termes, de l'indice 0 à l'indice n ; le signe moins devant 8/3 oublie que la somme des vₖ, négative, est retranchée ; l'option qui porte n et le signe moins cumule les deux erreurs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on a\nSₙ = n + 1 − (v₀ + v₁ + … + vₙ)\noù (vₙ) est la suite géométrique de premier terme v₀ = −2 et de raison 1/4. Quelle est la limite de Sₙ/n quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "11/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme géométrique vaut v₀(1 − (1/4)ⁿ⁺¹)/(1 − 1/4) = −(8/3)(1 − (1/4)ⁿ⁺¹), qui tend vers −8/3 : elle reste bornée. Donc Sₙ/n = (n + 1)/n + (8/3)(1 − (1/4)ⁿ⁺¹)/n, où le premier quotient tend vers 1 et le second vers 0 : la limite vaut 1 ✓. La réponse +∞ s'arrête au fait que Sₙ tend vers +∞, alors que n croît aussi vite ; 11/3 = 1 + 8/3 ajoute la limite de la partie géométrique sans la diviser par n ; 0 croit à tort que (n + 1)/n tend vers 0.",
+      "difficulty": 3
+    }
+  ]
+}

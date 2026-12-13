@@ -1,0 +1,188 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 3 ⭐⭐⭐⭐ : étude de x ↦ 1 − 1/x + ln x, tangente, solutions d'une équation et aire à l'aide d'une primitive",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 − 1/x + ln x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On sait que g(x) tend vers +∞ quand x tend vers +∞.\nQuelle est la limite de g(x)/x en +∞, et quelle branche infinie de (C) en découle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞ : (C) admet une branche parabolique de direction celle de (O, j⃗)"
+        },
+        {
+          "id": "b",
+          "text": "0 : (C) admet une branche parabolique de direction celle de (O, i⃗)"
+        },
+        {
+          "id": "c",
+          "text": "+∞ : (C) admet une branche parabolique de direction celle de (O, i⃗)"
+        },
+        {
+          "id": "d",
+          "text": "0 : (C) admet une branche parabolique de direction celle de (O, j⃗)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(x)/x = 1/x − 1/x² + ln x/x. En +∞, 1/x → 0, 1/x² → 0 et ln x/x → 0 (croissance comparée) : g(x)/x → 0 ✓. Comme g(x) → +∞ et g(x)/x → 0, (C) admet une branche parabolique de direction celle de l'axe des abscisses (O, i⃗). +∞ vient de l'idée que ln x l'emporte sur x ; et une limite 0 de g(x)/x donne la direction de (O, i⃗), pas celle de (O, j⃗).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 − 1/x + ln x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est l'expression de g′(x) pour tout x de ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g′(x) = (x − 1)/x²"
+        },
+        {
+          "id": "b",
+          "text": "g′(x) = (1 + x)/x"
+        },
+        {
+          "id": "c",
+          "text": "g′(x) = (x² + x + 1)/x²"
+        },
+        {
+          "id": "d",
+          "text": "g′(x) = (1 + x)/x²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivée de la constante 1 est 0, celle de −1/x est 1/x², celle de ln x est 1/x : g′(x) = 1/x² + 1/x = (1 + x)/x² ✓, strictement positive, donc g est strictement croissante. Dériver −1/x en −1/x² donne (x − 1)/x² ; garder 1 comme dérivée de la constante donne (x² + x + 1)/x² ; et écrire 1/x² + 1/x = (1 + x)/x revient à oublier de multiplier 1/x par x/x avant d'additionner.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 − 1/x + ln x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est une équation de la tangente (T) à (C) au point A d'abscisse 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2x"
+        },
+        {
+          "id": "b",
+          "text": "y = 2x − 2"
+        },
+        {
+          "id": "c",
+          "text": "y = 3x − 3"
+        },
+        {
+          "id": "d",
+          "text": "y = 2x + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(1) = 1 − 1 + ln 1 = 0 et g′(x) = (1 + x)/x², donc g′(1) = 2. (T) : y = g′(1)(x − 1) + g(1) = 2(x − 1) = 2x − 2 ✓. y = 2x oublie le terme −1 de (x − 1) ; y = 2x + 2 écrit (x + 1) au lieu de (x − 1) ; et y = 3x − 3 vient d'une dérivée fausse où la constante 1 est dérivée en 1 (g′(1) = 3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = −1 + (x − 1) ln x. f est strictement décroissante sur ]0 ; 1] et strictement croissante sur [1 ; +∞[, de limite +∞ en 0⁺ et en +∞, avec f(1) = −1.\nPourquoi l'équation f(x) = 0 admet-elle exactement deux solutions dans ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue sur ]0 ; +∞[ et y change de signe, donc f(x) = 0 y admet exactement deux solutions"
+        },
+        {
+          "id": "b",
+          "text": "Sur ]0 ; 1] puis sur [1 ; +∞[, f est continue, strictement monotone et prend des valeurs de part et d'autre de 0"
+        },
+        {
+          "id": "c",
+          "text": "f(1) = −1 < 0 alors que f tend vers +∞ en 0⁺ et en +∞, donc, par continuité, f s'annule exactement deux fois sur ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f admet un minimum égal à −1 en 1 ; son minimum étant négatif, f s'annule exactement deux fois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur ]0 ; 1], f est continue et strictement décroissante, de +∞ à −1 : elle prend la valeur 0 une seule fois. Sur [1 ; +∞[, elle est continue et strictement croissante, de −1 à +∞ : elle prend la valeur 0 une seule fois ✓. Les autres raisonnements prouvent au mieux l'existence de solutions, pas leur nombre : sans la stricte monotonie sur chaque intervalle, f pourrait s'annuler plusieurs fois de chaque côté de 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = −1 + (x − 1) ln x. f est strictement décroissante sur ]0 ; 1] et strictement croissante sur [1 ; +∞[, de limite +∞ en 0⁺ et en +∞, avec f(1) = −1.\nQuelles valeurs approchées de f(0,2) et de f(0,3) permettent d'établir que 0,2 < α < 0,3, où α est la plus petite solution de f(x) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0,2) ≈ −2,29 et f(0,3) ≈ −1,84"
+        },
+        {
+          "id": "b",
+          "text": "f(0,2) ≈ −2,32 et f(0,3) ≈ −2,36",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        },
+        {
+          "id": "c",
+          "text": "f(0,2) ≈ 0,29 et f(0,3) ≈ −0,16"
+        },
+        {
+          "id": "d",
+          "text": "f(0,2) ≈ 1,29 et f(0,3) ≈ 0,84"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0,2) = −1 + (−0,8) × ln 0,2 ≈ −1 + (−0,8) × (−1,609) ≈ 0,29 et f(0,3) = −1 + (−0,7) × ln 0,3 ≈ −1 + 0,84 ≈ −0,16. f est strictement décroissante sur ]0 ; 1] et f(0,2) > 0 > f(0,3), donc 0,2 < α < 0,3 ✓. Prendre ln 0,2 et ln 0,3 positifs donne −2,29 et −1,84 ; développer (x − 1) ln x en x ln x − 1 donne −2,32 et −2,36 ; et oublier le terme −1 donne 1,29 et 0,84.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = −1 + (x − 1) ln x.\nQuelle est l'expression de f′(x) pour tout x de ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1 − 1/x + ln x"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1/x"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = ln x − (x − 1)/x"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (x − 1)/x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec u(x) = x − 1 et v(x) = ln x : (uv)′ = u′v + uv′ = ln x + (x − 1)/x = ln x + 1 − 1/x ✓. C'est la fonction g de l'exercice : f est une primitive de g. Dériver un produit comme u′v′ donne 1 × 1/x = 1/x ; appliquer la formule du quotient, u′v − uv′, donne ln x − (x − 1)/x ; et ne garder que uv′ donne (x − 1)/x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 − 1/x + ln x, de courbe (C), et f la fonction définie par f(x) = −1 + (x − 1) ln x, de sorte que f′ = g. g est négative sur ]0 ; 1] et positive sur [1 ; +∞[ ; f s'annule en deux réels α et β, avec 0 < α < 1 < β. On note 𝒜 l'aire, en unités d'aire, de la partie colorée (E), limitée par (C), l'axe des abscisses et les droites d'équations x = α et x = β.\nQuelle égalité donne 𝒜 ?\n<svg viewBox=\"0 0 196.38 360\"><title>La courbe (C) de g ; la partie colorée (E) est limitée par (C), l'axe des abscisses et les droites d'équations x = α et x = β, au-dessous de l'axe entre α et 1 et au-dessus entre 1 et β</title><polygon points=\"53.82,302.63 54.59,289.12 55.35,276.98 56.11,265.99 56.87,256 57.63,246.86 58.4,238.46 59.16,230.7 59.92,223.51 60.68,216.83 61.45,210.59 62.21,204.75 62.97,199.28 63.73,194.12 64.49,189.26 65.26,184.66 66.02,180.31 66.78,176.18 67.54,172.25 68.31,168.51 69.07,164.94 69.83,161.53 70.59,158.27 71.35,155.14 72.12,152.14 72.88,149.26 73.64,146.5 74.4,143.83 75.17,141.26 75.93,138.79 76.69,136.4 77.45,134.09 78.21,131.85 78.98,129.69 79.74,127.6 80.5,125.57 81.26,123.6 82.03,121.69 82.79,119.83 83.55,118.03 84.31,116.27 85.07,114.56 85.84,112.9 86.6,111.28 87.36,109.71 88.12,108.17 88.88,106.67 89.65,105.2 90.41,103.77 91.17,102.37 91.93,101.01 92.7,99.67 93.46,98.36 94.22,97.08 94.98,95.83 95.74,94.61 96.51,93.41 97.27,92.23 98.03,91.08 98.79,89.95 99.56,88.84 100.32,87.75 101.08,86.68 101.84,85.64 102.6,84.61 103.37,83.6 104.13,82.6 104.89,81.63 105.65,80.67 106.42,79.73 107.18,78.8 107.94,77.89 108.7,76.99 109.46,76.11 110.23,75.24 110.99,74.38 111.75,73.54 112.51,72.71 113.28,71.89 114.04,71.09 114.8,70.29 115.56,69.51 116.32,68.74 117.09,67.98 117.85,67.23 118.61,66.49 119.37,65.76 120.13,65.04 120.9,64.33 121.66,63.63 122.42,62.94 123.18,62.26 123.95,61.58 124.71,60.92 125.47,60.26 126.23,59.61 126.99,58.97 127.76,58.33 128.52,57.71 129.28,57.09 130.04,56.48 130.81,55.87 131.57,55.27 132.33,54.68 133.09,54.1 133.85,53.52 134.62,52.95 135.38,52.39 136.14,51.83 136.9,51.27 137.67,50.73 138.43,50.18 139.19,49.65 139.95,49.12 140.71,48.59 141.48,48.07 142.24,47.56 143,47.05 143.76,46.55 144.53,46.05 145.29,45.55 145.29,108.35 144.53,108.35 143.76,108.35 143,108.35 142.24,108.35 141.48,108.35 140.71,108.35 139.95,108.35 139.19,108.35 138.43,108.35 137.67,108.35 136.9,108.35 136.14,108.35 135.38,108.35 134.62,108.35 133.85,108.35 133.09,108.35 132.33,108.35 131.57,108.35 130.81,108.35 130.04,108.35 129.28,108.35 128.52,108.35 127.76,108.35 126.99,108.35 126.23,108.35 125.47,108.35 124.71,108.35 123.95,108.35 123.18,108.35 122.42,108.35 121.66,108.35 120.9,108.35 120.13,108.35 119.37,108.35 118.61,108.35 117.85,108.35 117.09,108.35 116.32,108.35 115.56,108.35 114.8,108.35 114.04,108.35 113.28,108.35 112.51,108.35 111.75,108.35 110.99,108.35 110.23,108.35 109.46,108.35 108.7,108.35 107.94,108.35 107.18,108.35 106.42,108.35 105.65,108.35 104.89,108.35 104.13,108.35 103.37,108.35 102.6,108.35 101.84,108.35 101.08,108.35 100.32,108.35 99.56,108.35 98.79,108.35 98.03,108.35 97.27,108.35 96.51,108.35 95.74,108.35 94.98,108.35 94.22,108.35 93.46,108.35 92.7,108.35 91.93,108.35 91.17,108.35 90.41,108.35 89.65,108.35 88.88,108.35 88.12,108.35 87.36,108.35 86.6,108.35 85.84,108.35 85.07,108.35 84.31,108.35 83.55,108.35 82.79,108.35 82.03,108.35 81.26,108.35 80.5,108.35 79.74,108.35 78.98,108.35 78.21,108.35 77.45,108.35 76.69,108.35 75.93,108.35 75.17,108.35 74.4,108.35 73.64,108.35 72.88,108.35 72.12,108.35 71.35,108.35 70.59,108.35 69.83,108.35 69.07,108.35 68.31,108.35 67.54,108.35 66.78,108.35 66.02,108.35 65.26,108.35 64.49,108.35 63.73,108.35 62.97,108.35 62.21,108.35 61.45,108.35 60.68,108.35 59.92,108.35 59.16,108.35 58.4,108.35 57.63,108.35 56.87,108.35 56.11,108.35 55.35,108.35 54.59,108.35 53.82,108.35\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"none\"/><line x1=\"18\" y1=\"108.35\" x2=\"188.38\" y2=\"108.35\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"41.85\" y1=\"340\" x2=\"41.85\" y2=\"8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"188.38,108.35 180.38,104.35 180.38,112.35\" fill=\"#0f172a\"/><polygon points=\"41.85,8 37.85,16 45.85,16\" fill=\"#0f172a\"/><line x1=\"53.82\" y1=\"108.35\" x2=\"53.82\" y2=\"302.63\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"145.29\" y1=\"108.35\" x2=\"145.29\" y2=\"45.55\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"53.82\" y1=\"105.35\" x2=\"53.82\" y2=\"111.35\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"88.03\" y1=\"105.35\" x2=\"88.03\" y2=\"111.35\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"145.29\" y1=\"105.35\" x2=\"145.29\" y2=\"111.35\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"38.85\" y1=\"62.18\" x2=\"44.85\" y2=\"62.18\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"38.85\" y1=\"154.53\" x2=\"44.85\" y2=\"154.53\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"52.93,320.54 53.47,309.44 54.01,299.23 54.55,289.8 55.08,281.06 55.62,272.92 56.16,265.33 56.7,258.23 57.23,251.56 57.77,245.29 58.31,239.38 58.85,233.8 59.39,228.51 59.92,223.5 60.46,218.73 61,214.2 61.54,209.88 62.07,205.75 62.61,201.81 63.15,198.03 63.69,194.42 64.23,190.95 64.76,187.61 65.3,184.41 65.84,181.32 66.38,178.35 66.91,175.48 67.45,172.71 67.99,170.04 68.53,167.45 69.07,164.95 69.6,162.53 70.14,160.18 70.68,157.91 71.22,155.7 71.75,153.55 72.29,151.47 72.83,149.45 73.37,147.48 73.91,145.56 74.44,143.69 74.98,141.88 75.52,140.1 76.06,138.38 76.59,136.69 77.13,135.05 77.67,133.44 78.21,131.87 78.75,130.34 79.28,128.84 79.82,127.37 80.36,125.94 80.9,124.54 81.43,123.16 81.97,121.82 82.51,120.5 83.05,119.21 83.58,117.94 84.12,116.7 84.66,115.49 85.2,114.29 85.74,113.12 86.27,111.97 86.81,110.84 87.35,109.73 87.89,108.64 88.42,107.57 88.96,106.51 89.5,105.48 90.04,104.46 90.58,103.46 91.11,102.48 91.65,101.51 92.19,100.55 92.73,99.62 93.26,98.69 93.8,97.78 94.34,96.89 94.88,96 95.42,95.13 95.95,94.28 96.49,93.43 97.03,92.6 97.57,91.78 98.1,90.97 98.64,90.17 99.18,89.38 99.72,88.61 100.26,87.84 100.79,87.08 101.33,86.34 101.87,85.6 102.41,84.87 102.94,84.15 103.48,83.45 104.02,82.74 104.56,82.05 105.1,81.37 105.63,80.69 106.17,80.03 106.71,79.37 107.25,78.72 107.78,78.07 108.32,77.43 108.86,76.81 109.4,76.18 109.94,75.57 110.47,74.96 111.01,74.36 111.55,73.76 112.09,73.17 112.62,72.59 113.16,72.01 113.7,71.44 114.24,70.88 114.78,70.32 115.31,69.76 115.85,69.22 116.39,68.67 116.93,68.14 117.46,67.61 118,67.08 118.54,66.56 119.08,66.04 119.62,65.53 120.15,65.02 120.69,64.52 121.23,64.02 121.77,63.53 122.3,63.04 122.84,62.56 123.38,62.08 123.92,61.61 124.45,61.14 124.99,60.67 125.53,60.21 126.07,59.75 126.61,59.29 127.14,58.84 127.68,58.4 128.22,57.95 128.76,57.51 129.29,57.08 129.83,56.65 130.37,56.22 130.91,55.79 131.45,55.37 131.98,54.95 132.52,54.54 133.06,54.12 133.6,53.72 134.13,53.31 134.67,52.91 135.21,52.51 135.75,52.11 136.29,51.72 136.82,51.33 137.36,50.94 137.9,50.56 138.44,50.18 138.97,49.8 139.51,49.42 140.05,49.05 140.59,48.68 141.13,48.31 141.66,47.95 142.2,47.58 142.74,47.22 143.28,46.87 143.81,46.51 144.35,46.16 144.89,45.81 145.43,45.46 145.97,45.12 146.5,44.77 147.04,44.43 147.58,44.09 148.12,43.76 148.65,43.42 149.19,43.09 149.73,42.76 150.27,42.43 150.81,42.11 151.34,41.78 151.88,41.46 152.42,41.14 152.96,40.83 153.49,40.51 154.03,40.2 154.57,39.89 155.11,39.58 155.65,39.27 156.18,38.96 156.72,38.66 157.26,38.36 157.8,38.06 158.33,37.76 158.87,37.46 159.41,37.17 159.95,36.87 160.49,36.58 161.02,36.29 161.56,36 162.1,35.72 162.64,35.43 163.17,35.15 163.71,34.87 164.25,34.58 164.79,34.31 165.32,34.03 165.86,33.75 166.4,33.48 166.94,33.21 167.48,32.94 168.01,32.67 168.55,32.4 169.09,32.13 169.63,31.87 170.16,31.6 170.7,31.34 171.24,31.08 171.78,30.82 172.32,30.56 172.85,30.3 173.39,30.05 173.93,29.79 174.47,29.54 175,29.29 175.54,29.04 176.08,28.79 176.62,28.54 177.16,28.29 177.69,28.05 178.23,27.8 178.77,27.56 179.31,27.32 179.84,27.08 180.38,26.84\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"186.38\" y=\"101.35\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">x</text><text x=\"48.85\" y=\"17\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y</text><text x=\"53.82\" y=\"101.35\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">α</text><text x=\"88.03\" y=\"101.35\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">1</text><text x=\"145.29\" y=\"122.35\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">β</text><text x=\"35.85\" y=\"66.18\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">1</text><text x=\"35.85\" y=\"158.53\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">−1</text><text x=\"35.85\" y=\"122.35\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">O</text><text x=\"122.66\" y=\"41.4\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"12\">(C)</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜 = ∫ de α à 1 de g(x) dx + ∫ de 1 à β de g(x) dx"
+        },
+        {
+          "id": "b",
+          "text": "𝒜 = ∫ de 1 à α de g(x) dx − ∫ de 1 à β de g(x) dx"
+        },
+        {
+          "id": "c",
+          "text": "𝒜 = ∫ de 1 à α de g(x) dx + ∫ de 1 à β de g(x) dx"
+        },
+        {
+          "id": "d",
+          "text": "𝒜 = ∫ de α à 1 de g(x) dx − ∫ de 1 à β de g(x) dx"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une aire est l'intégrale de |g|. Sur [α ; 1], g ≤ 0 : l'aire de cette partie vaut ∫ de α à 1 de (−g(x)) dx = ∫ de 1 à α de g(x) dx, en échangeant les bornes. Sur [1 ; β], g ≥ 0 : l'aire vaut ∫ de 1 à β de g(x) dx. Donc 𝒜 = ∫ de 1 à α de g(x) dx + ∫ de 1 à β de g(x) dx ✓. Le piège courant est d'intégrer g telle quelle sur [α ; 1] : ∫ de α à 1 de g + ∫ de 1 à β de g = ∫ de α à β de g, où la partie sous l'axe compte négativement. Changer le signe de la mauvaise partie donne ∫ de 1 à α de g − ∫ de 1 à β de g ; et l'égalité avec ∫ de α à 1 de g − ∫ de 1 à β de g donne −𝒜, un nombre négatif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 − 1/x + ln x, de courbe (C), et f la fonction définie par f(x) = −1 + (x − 1) ln x, de sorte que f′ = g. g est négative sur ]0 ; 1] et positive sur [1 ; +∞[ ; f s'annule en deux réels α et β, avec 0 < α < 1 < β. On note 𝒜 l'aire, en unités d'aire, de la partie (E) du plan, limitée par (C), l'axe des abscisses et les droites d'équations x = α et x = β.\nOn rappelle que f′ = g, f(1) = −1 et f(α) = f(β) = 0. Que vaut 𝒜 ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "𝒜 = ∫ de 1 à α de g(x) dx + ∫ de 1 à β de g(x) dx = [f(x)] de 1 à α + [f(x)] de 1 à β = (f(α) − f(1)) + (f(β) − f(1)) = (0 + 1) + (0 + 1) = 2 ✓. Le piège courant est de calculer directement ∫ de α à β de g(x) dx = f(β) − f(α) = 0 : la partie sous l'axe compense exactement celle au-dessus, mais une aire n'est jamais nulle ici.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 3 ⭐⭐⭐ : produit vectoriel, section d'une sphère par un plan, plan parallèle, position d'un plan et d'une sphère, produit mixte et volume d'un tétraèdre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 1), B(0 ; 2 ; 1) et C(1 ; 2 ; 0). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2 ; −2 ; −2)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 2 ; 2)"
+        },
+        {
+          "id": "c",
+          "text": "(−1 ; −1 ; −1)"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 4 ; 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(−2 ; 2 ; 0) et AC⃗(−1 ; 2 ; −1). Avec la règle (yz′ − zy′ ; zx′ − xz′ ; xy′ − yx′) : 2 × (−1) − 0 × 2 = −2 ; 0 × (−1) − (−2)(−1) = −2 ; (−2) × 2 − 2 × (−1) = −2. Donc AB⃗ ∧ AC⃗ = (−2 ; −2 ; −2) ✓. Le piège courant est d'inverser l'ordre des facteurs : (2 ; 2 ; 2) est AC⃗ ∧ AB⃗. (−1 ; −1 ; −1) est colinéaire au bon résultat, mais simplifié par 2 comme on le ferait pour un vecteur normal : le produit vectoriel, lui, a des composantes imposées. (2 ; 4 ; 0) vient des produits terme à terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le plan P d'équation x + y + z − 3 = 0, qui passe par les points A(2 ; 0 ; 1), B(0 ; 2 ; 1) et C(1 ; 2 ; 0), et la sphère S d'équation x² + y² + z² = 5. Quelle est l'intersection de S et de P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle de centre (1 ; 1 ; 1) et de rayon √2"
+        },
+        {
+          "id": "b",
+          "text": "le cercle de centre (1 ; 1 ; 1) et de rayon √5"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de centre O et de rayon √2"
+        },
+        {
+          "id": "d",
+          "text": "le cercle de centre O et de rayon √5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A, B et C vérifient x² + y² + z² = 5 (4 + 0 + 1, 0 + 4 + 1, 1 + 4 + 0) : ils sont sur S. S a pour centre O et pour rayon √5, et d(O, P) = 3/√3 = √3 < √5 : la section est un cercle. Son centre est le projeté de O sur P, t(1 ; 1 ; 1) avec 3t − 3 = 0, soit (1 ; 1 ; 1), et son rayon vaut √(5 − 3) = √2 ✓. Le piège courant est de garder le rayon √5 de la sphère : seul un plan passant par O couperait S suivant un cercle de ce rayon. O n'est pas dans P (0 + 0 + 0 − 3 ≠ 0), ce n'est pas le centre de la section.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le point D(√(5/3) ; √(5/3) ; √(5/3)) et le plan P d'équation x + y + z − 3 = 0. Q est le plan passant par D et parallèle à P. Quelle est une équation cartésienne de Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + y + z − √15 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x + y + z + √15 = 0",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "c",
+          "text": "x + y + z − 5 = 0",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "x + y + z − √5 = 0",
+          "misconceptionTag": "math.num.facteur-racine-sans-carre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Q est parallèle à P, donc de vecteur normal (1 ; 1 ; 1) : x + y + z + d = 0. D ∈ Q donne 3√(5/3) + d = 0. Or 3√(5/3) = √(9 × 5/3) = √15, d'où x + y + z − √15 = 0 ✓. Le piège courant est de faire entrer 3 sous la racine sans l'élever au carré : 3√(5/3) n'est pas √(3 × 5/3) = √5. x + y + z − 5 = 0 remplace √(5/3) par 5/3 ; x + y + z + √15 = 0 reporte la constante sans changer son signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère la sphère S d'équation x² + y² + z² = 5, le point D(√(5/3) ; √(5/3) ; √(5/3)) et le plan Q passant par D et parallèle au plan P d'équation x + y + z − 3 = 0. Quelle est la position relative de Q et de S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q est tangent à S au point D"
+        },
+        {
+          "id": "b",
+          "text": "Q coupe S suivant un cercle de centre D et de rayon √30/3"
+        },
+        {
+          "id": "c",
+          "text": "Q et S sont disjoints"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Q : x + y + z − √15 = 0, car 3√(5/3) = √15. d(O, Q) = √15/√3 = √5, égale au rayon √5 de S : Q est tangent à S. Le point de contact est le projeté de O sur Q ; D est dans Q, et OD⃗ = √(5/3)(1 ; 1 ; 1) est normal à Q : c'est donc D ✓. Contrôle : D est sur S, car 3 × 5/3 = 5. Le piège courant est de diviser par ‖n⃗‖² = 3 au lieu de √3 : on trouve d = √15/3 < √5 et un faux cercle de rayon √(5 − 15/9) = √30/3. Sans dénominateur, d = √15 > √5 ferait croire que Q et S sont disjoints.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 1), B(0 ; 2 ; 1) et C(1 ; 2 ; 0) et un point M(x ; y ; z) de l'espace. Que vaut le produit mixte (AB⃗ ∧ AC⃗) . AM⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2(x + y + z − 3)"
+        },
+        {
+          "id": "b",
+          "text": "2(x + y + z − 3)"
+        },
+        {
+          "id": "c",
+          "text": "−2(x + y + z + 3)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "2(x + y + z + 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(−2 ; 2 ; 0) et AC⃗(−1 ; 2 ; −1) donnent AB⃗ ∧ AC⃗ = (−2 ; −2 ; −2), et AM⃗(x − 2 ; y ; z − 1). Le produit scalaire vaut −2(x − 2) − 2y − 2(z − 1) = −2x − 2y − 2z + 6 = −2(x + y + z − 3) ✓. Le piège courant est de calculer AC⃗ ∧ AB⃗, ce qui change le signe : 2(x + y + z − 3). −2(x + y + z + 3) vient d'un vecteur AM⃗ obtenu en additionnant les coordonnées, (x + 2 ; y ; z + 1), au lieu de les soustraire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 1), B(0 ; 2 ; 1) et C(1 ; 2 ; 0) et le plan Q passant par D(√(5/3) ; √(5/3) ; √(5/3)) et parallèle au plan (ABC). Pour un point M de Q, quel est le volume V du tétraèdre MABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(5/3) − 1"
+        },
+        {
+          "id": "b",
+          "text": "√15 − 3",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "c",
+          "text": "(√15 − 3)/6"
+        },
+        {
+          "id": "d",
+          "text": "il dépend du point M choisi dans Q"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(AB⃗ ∧ AC⃗) . AM⃗ = −2(x + y + z − 3), donc V = |−2(x + y + z − 3)|/6 = |x + y + z − 3|/3. Le plan (ABC) a pour équation x + y + z − 3 = 0, et Q, qui lui est parallèle et passe par D, vérifie x + y + z = 3√(5/3) = √15 en chacun de ses points. Alors V = (√15 − 3)/3 = √15/3 − 1 = √(5/3) − 1 ✓, la même valeur pour tous les points M de Q, tous à la même distance du plan (ABC). Le piège courant est d'oublier le tiers de la pyramide : aire de ABC × hauteur = √3 × (√15 − 3)/√3 = √15 − 3. (√15 − 3)/6 oublie le facteur 2 du produit mixte.",
+      "difficulty": 3
+    }
+  ]
+}
