@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : fonction (ln x)/(x − 1), prolongement en un point exclu et approximation d'une intégrale par des sommes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). Que vaut la limite de f(x) quand x tend vers 1, et que peut-on faire en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite vaut 0 car ln 1 = 0 : on prolonge f par continuité en posant f(1) = 0"
+        },
+        {
+          "id": "b",
+          "text": "La limite est la forme indéterminée 0/0 : f ne se prolonge pas par continuité en 1"
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut 1 : on prolonge f par continuité en posant f(1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "La limite vaut +∞ car x − 1 tend vers 0 : f ne se prolonge pas par continuité en 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le quotient (ln x)/(x − 1) est la limite de référence lim_{x→1} (ln x)/(x − 1) = 1 (c'est le nombre dérivé de ln en 1). La limite est finie, donc le prolongement par continuité existe, en posant f(1) = 1. Dans la suite, f désigne cette fonction prolongée, définie sur ]0 ; +∞[. L'erreur classique : remplacer ln x par 0 au numérateur sans regarder le dénominateur, ou refuser le prolongement dès qu'on voit 0/0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). Quelles sont les limites de f en 0⁺ et en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ en 0⁺ et 0 en +∞"
+        },
+        {
+          "id": "b",
+          "text": "0 en 0⁺ et 0 en +∞"
+        },
+        {
+          "id": "c",
+          "text": "+∞ en 0⁺ et 0 en +∞"
+        },
+        {
+          "id": "d",
+          "text": "+∞ en 0⁺ et +∞ en +∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En 0⁺, ln x → −∞ et x − 1 → −1 < 0 : le quotient d'un nombre très négatif par un nombre proche de −1 est très positif, donc f(x) → +∞. En +∞, (ln x)/(x − 1) = ((ln x)/x) × x/(x − 1) → 0 × 1 = 0 par croissances comparées. L'erreur classique : oublier que le dénominateur est négatif près de 0, ou croire que ln x l'emporte sur x − 1 en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). Quelle est la dérivée de f sur ]0 ; 1[ ∪ ]1 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (1 − 1/x − ln x)/(x − 1)²"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = (1/x − ln x)/(x − 1)²"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (1 − 1/x + ln x)/(x − 1)²"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1/x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quotient u/v avec u = ln x, v = x − 1 : f′ = (u′v − uv′)/v² = ((1/x)(x − 1) − ln x)/(x − 1)² = (1 − 1/x − ln x)/(x − 1)². L'erreur classique : écrire (u′ − u v′)/v² en oubliant de multiplier u′ par v, ou diviser les dérivées (u′/v′ = 1/x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). On a f′(x) = N(x)/(x − 1)² avec N(x) = 1 − 1/x − ln x et N(1) = 0. Que dire du signe de N et des variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N′(x) = (1 − x)/x² : N est minimale en 1 avec N(1) = 0, donc N ≥ 0 et f est croissante sur ]0 ; 1[ et sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "N s'annule en 1, donc f′ change de signe en 1 et f admet un extremum en x = 1, au point de recollement"
+        },
+        {
+          "id": "c",
+          "text": "N′(x) = 1/x² − 1/x est positive sur ]0 ; +∞[, donc N est croissante et f aussi sur ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "N′(x) = (1 − x)/x² : N est maximale en 1, N(1) = 0, donc N ≤ 0 et f décroît sur ]0 ; 1[ et sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "N′(x) = 1/x² − 1/x = (1 − x)/x² : positive sur ]0 ; 1[, négative sur ]1 ; +∞[. N croît puis décroît, avec un maximum N(1) = 0 : donc N(x) ≤ 0 partout. Comme (x − 1)² > 0, f′ ≤ 0 : f est décroissante sur ]0 ; 1[ et sur ]1 ; +∞[, donc, f étant continue en 1 après prolongement, sur ]0 ; +∞[. L'erreur classique : confondre maximum et minimum, ou croire qu'un zéro de N est un changement de signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). f est prolongée en 1 par f(1) = 1, est décroissante, et vérifie ln x ≤ f(x) ≤ 1 sur [1 ; 2]. Notons I = ∫ de 1 à 2 de f(x) dx. Sachant qu'une primitive de ln est x ↦ x ln x − x, quel encadrement de I obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ln 2 − 2 ≤ I ≤ 1"
+        },
+        {
+          "id": "b",
+          "text": "2 ln 2 − 1 ≤ I ≤ 1"
+        },
+        {
+          "id": "c",
+          "text": "0 ≤ I ≤ 2 ln 2 − 1"
+        },
+        {
+          "id": "d",
+          "text": "ln 2 − 1 ≤ I ≤ 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En intégrant ln x ≤ f(x) ≤ 1 sur [1 ; 2] : ∫₁² ln x dx ≤ I ≤ ∫₁² 1 dx = 1. Or ∫₁² ln x dx = [x ln x − x]₁² = (2 ln 2 − 2) − (0 − 1) = 2 ln 2 − 1. D'où 2 ln 2 − 1 ≤ I ≤ 1. L'erreur classique : oublier de retrancher la valeur de la primitive en 1 (qui vaut −1, pas 0), ou intervertir les bornes de l'encadrement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). f est prolongée en 1 par f(1) = 1. Pour n ≥ 1, on pose S_n = (1/n) Σ de k = 1 à n de f(1 + k/n) et T_n = (1/n) Σ de k = 0 à n − 1 de f(1 + k/n). Que valent S_1 et T_1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S_1 = ln 2 et T_1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "S_1 = ln 2 et T_1 = 1"
+        },
+        {
+          "id": "c",
+          "text": "S_1 = 1 et T_1 = ln 2"
+        },
+        {
+          "id": "d",
+          "text": "S_1 = ln 2 et T_1 n'existe pas, car f n'est pas définie en 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour n = 1, S_1 = f(2) = (ln 2)/(2 − 1) = ln 2, et T_1 = f(1) = 1 grâce au prolongement par continuité. Ces deux nombres encadrent I : ln 2 ≤ I ≤ 1 (f est décroissante). L'erreur classique : appliquer la formule (ln x)/(x − 1) en x = 1 (0/0) ou écrire ln 1 = 0, au lieu d'utiliser la valeur f(1) = 1 imposée par le recollement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). f est prolongée en 1 par f(1) = 1, décroissante, et S_n ≤ I ≤ T_n pour tout n ≥ 1, où S_n = (1/n) Σ de k = 1 à n de f(1 + k/n) et T_n = (1/n) Σ de k = 0 à n − 1 de f(1 + k/n). Que vaut T_n − S_n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−(ln 2)/n"
+        },
+        {
+          "id": "b",
+          "text": "(1 + ln 2)/n"
+        },
+        {
+          "id": "c",
+          "text": "(ln 2 − 1)/n"
+        },
+        {
+          "id": "d",
+          "text": "(1 − ln 2)/n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux sommes ont les mêmes termes f(1 + k/n) pour 1 ≤ k ≤ n − 1 ; elles ne diffèrent que par le terme extrême : T_n contient en plus f(1)/n et S_n contient en plus f(2)/n. Donc T_n − S_n = (f(1) − f(2))/n = (1 − ln 2)/n. L'erreur classique : prendre f(1) = 0 (on trouve −(ln 2)/n) en oubliant le recollement en 1, ou additionner f(1) et f(2) au lieu de les soustraire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; 1[ ∪ ]1 ; +∞[ par f(x) = (ln x)/(x − 1). On sait que S_n ≤ I ≤ T_n et que T_n − S_n = (1 − ln 2)/n, où I = ∫ de 1 à 2 de f(x) dx. Que vaut la limite de S_n quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I, car 0 ≤ I − S_n ≤ T_n − S_n = (1 − ln 2)/n, qui tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "0, car S_n contient un facteur 1/n qui tend vers 0 quand n tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "+∞, car S_n est une somme de n termes tous positifs"
+        },
+        {
+          "id": "d",
+          "text": "ln 2, car S_n est égale au dernier terme f(2) de la somme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De S_n ≤ I ≤ T_n, on tire 0 ≤ I − S_n ≤ T_n − S_n = (1 − ln 2)/n. Le majorant tend vers 0, donc I − S_n → 0 par gendarmes, soit S_n → I. L'erreur classique : regarder le facteur 1/n sans la somme de n termes qui le compense, ou conclure +∞ en oubliant ce même facteur.",
+      "difficulty": 3
+    }
+  ]
+}

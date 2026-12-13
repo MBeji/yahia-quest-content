@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction définie par morceaux au point de raccord, branches infinies, puis composée avec le sinus",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. Que valent les limites de f en 1 à gauche et à droite, et que conclut-on pour la continuité de f en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Limite à gauche 2, limite à droite 0 = f(1) : f est continue à droite en 1 mais pas à gauche, donc pas continue en 1"
+        },
+        {
+          "id": "b",
+          "text": "Limite à droite 0 = f(1) : f est continue en 1, puisque l'expression donnée pour x ≥ 1 suffit à décrire le point de raccord"
+        },
+        {
+          "id": "c",
+          "text": "Limite à gauche 2, forme 0/0 qui se simplifie : f est continue en 1 puisque la limite à gauche existe et reste finie"
+        },
+        {
+          "id": "d",
+          "text": "Limite à gauche +∞, car x − 1 s'annule en 1 : f n'est continue ni à gauche ni à droite en 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour x < 1, x³ − x = x(x − 1)(x + 1), donc f(x) = x(x + 1) et la limite à gauche en 1 vaut 1 × 2 = 2. Pour x ≥ 1, f est continue en 1 et f(1) = √4 − 2 = 0, donc la limite à droite vaut 0 = f(1). Les deux limites latérales diffèrent (2 ≠ 0) : f est continue à droite seulement, donc pas continue en 1 ✓. Piège classique : ne regarder que la branche qui contient f(1) et oublier la limite à gauche, ou croire qu'une limite finie à gauche suffit sans la comparer à f(1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. Quelle description des branches infinies de la courbe de f est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En +∞ : asymptote oblique y = x. En −∞ : branche parabolique de direction l'axe des ordonnées"
+        },
+        {
+          "id": "b",
+          "text": "En +∞ : asymptote oblique y = x − 2. En −∞ : asymptote oblique y = x + 1"
+        },
+        {
+          "id": "c",
+          "text": "En +∞ : asymptote oblique y = x − 2. En −∞ : branche parabolique de direction l'axe des ordonnées"
+        },
+        {
+          "id": "d",
+          "text": "En +∞ : asymptote oblique y = x − 2. En −∞ : branche parabolique de direction l'axe des abscisses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En +∞ : f(x) − (x − 2) = √(x² + 3) − x = 3/(√(x² + 3) + x), qui tend vers 0 (expression conjuguée), donc y = x − 2 est asymptote oblique. En −∞ : f(x) = x² + x, donc f(x) tend vers +∞ et f(x)/x = x + 1 tend vers −∞ : la courbe a une branche parabolique de direction l'axe des ordonnées ✓. Piège classique : remplacer √(x² + 3) par x sans mesurer l'écart (on perd le −2), ou lire le facteur x + 1 comme une asymptote alors que le quotient f(x)/x n'a pas de limite finie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. On admet que f est continue à droite en 1. Que peut-on dire de la dérivabilité de f en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f a une dérivée à droite f′_d(1) = 1/2, donc f est dérivable en 1 : la dérivabilité à droite suffit ici pour conclure"
+        },
+        {
+          "id": "b",
+          "text": "f a une dérivée à droite f′_d(1) = 1/4, mais f n'est pas dérivable en 1 car elle n'est pas continue à gauche en 1"
+        },
+        {
+          "id": "c",
+          "text": "f n'a pas de dérivée à droite en 1 : le taux d'accroissement est de la forme 0/0 et tend vers +∞ en 1⁺"
+        },
+        {
+          "id": "d",
+          "text": "f a une dérivée à droite f′_d(1) = 1/2, mais f n'est pas dérivable en 1 car elle n'est pas continue à gauche en 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x > 1, (f(x) − f(1))/(x − 1) = (√(x² + 3) − 2)/(x − 1) = (x² − 1)/((x − 1)(√(x² + 3) + 2)) = (x + 1)/(√(x² + 3) + 2), qui tend vers 2/4 = 1/2 : f′_d(1) = 1/2. Mais une fonction dérivable en 1 est continue en 1, et f ne l'est pas : f n'est pas dérivable en 1 ✓. Piège classique : conclure à la dérivabilité parce que la dérivée à droite existe, en oubliant que la dérivabilité demande aussi le côté gauche ; ou perdre le facteur x + 1 et trouver 1/4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. Combien l'équation f(x) = 1 admet-elle de solutions dans ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur ]−∞ ; 1[, f(x) = x² + x et x² + x = 1 donne x = (−1 + √5)/2 ou x = (−1 − √5)/2 ; les deux sont strictement inférieurs à 1 (car √5 < 3), soit 2 solutions. Sur [1 ; +∞[, √(x² + 3) − 2 = 1 donne x² = 6, donc x = √6 ≥ 1 (la valeur −√6 est rejetée), soit 1 solution. Au total 3 solutions ✓. Piège classique : n'étudier qu'une branche (on trouve 2 ou 1), ou garder −√6 sans vérifier qu'il n'appartient pas à [1 ; +∞[ (on trouve 4).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. Soit g la fonction définie sur [0 ; π] par g(x) = f(sin x). Quelle est la limite de g en π/2, et g est-elle continue en π/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite à gauche vaut 2 et la limite à droite vaut 0 : g n'a pas de limite en π/2, donc g n'est pas continue en ce point"
+        },
+        {
+          "id": "b",
+          "text": "La limite vaut 2 des deux côtés, car sin x < 1 pour x ≠ π/2 ; mais g(π/2) = f(1) = 0, donc g n'est pas continue en π/2"
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut 0 = g(π/2) = f(1), car f est continue à droite en 1 : g est continue en π/2"
+        },
+        {
+          "id": "d",
+          "text": "La limite vaut 2 des deux côtés, et g est continue en π/2 puisque cette limite existe et reste finie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ∈ [0 ; π] différent de π/2, t = sin x appartient à [0 ; 1[ : on reste sur la branche f(t) = t² + t, de limite 2 quand t tend vers 1 par valeurs inférieures. La limite de g en π/2 vaut donc 2, des deux côtés. Or g(π/2) = f(1) = 0 ≠ 2 : g n'est pas continue en π/2 ✓ (discontinuité qu'on pourrait lever). Piège classique : transporter les deux limites latérales de f en 1 sur les deux côtés de π/2, alors que sin x n'atteint 1 que par valeurs inférieures ; ou oublier de comparer la limite à g(π/2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. On pose g(x) = f(sin x) sur [0 ; π] : g(x) = sin²x + sin x pour x ≠ π/2 et g(π/2) = 0. Quelle est l'image g([0 ; π]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 2]"
+        },
+        {
+          "id": "b",
+          "text": "]0 ; 2["
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 2["
+        },
+        {
+          "id": "d",
+          "text": "[−1/4 ; 2["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≠ π/2, t = sin x décrit [0 ; 1[ et t ↦ t² + t est strictement croissante sur [0 ; 1[, de 0 (atteint) vers 2 (jamais atteint) : g prend toutes les valeurs de [0 ; 2[. Enfin g(π/2) = 0 est déjà dans cet ensemble. L'image est donc [0 ; 2[ ✓. Piège classique : appliquer « l'image d'un segment est un segment » à une fonction qui n'est pas continue en π/2 (on trouve [0 ; 2]), ou prendre le minimum −1/4 de t² + t alors que t = sin x ne peut pas être négatif sur [0 ; π].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. On pose g(x) = f(sin x) sur [0 ; π], avec g(x) = sin²x + sin x pour x ≠ π/2 et g(π/2) = 0. Combien l'équation g(x) = 1 admet-elle de solutions dans [0 ; π], et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule : g prend la valeur 1 sur [0 ; π/2[ par le théorème des valeurs intermédiaires, puis décroît sans jamais la reprendre"
+        },
+        {
+          "id": "b",
+          "text": "Aucune : g(0) = 0 et g(π/2) = 0, donc g ne peut jamais atteindre la valeur 1 sur [0 ; π]"
+        },
+        {
+          "id": "c",
+          "text": "Quatre : l'équation t² + t − 1 = 0 a deux racines pour t = sin x, et chacune a deux antécédents dans [0 ; π]"
+        },
+        {
+          "id": "d",
+          "text": "Deux : sin x = (√5 − 1)/2 a un antécédent dans ]0 ; π/2[ et son symétrique dans ]π/2 ; π[ ; x = π/2 n'est pas solution"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g(x) = 1 avec x ≠ π/2 équivaut à t² + t − 1 = 0 avec t = sin x ∈ [0 ; 1[, soit t = (−1 + √5)/2 (l'autre racine est négative et ne convient pas). Cette valeur de sin x a exactement deux antécédents dans [0 ; π], symétriques par rapport à π/2, et x = π/2 n'est pas solution car g(π/2) = 0 ≠ 1 : il y a 2 solutions ✓. Piège classique : croire qu'après le maximum la fonction ne reprend pas la valeur 1 (g redescend de 2 vers 0 sur ]π/2 ; π]), ou compter la racine négative de t² + t − 1.",
+      "difficulty": 3
+    }
+  ]
+}

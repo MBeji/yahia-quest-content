@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite modulaire, chiffres finaux et diviseurs premiers d'une forme particulière",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "On définit la suite (uₙ) par u₀ = 3 et uₙ₊₁ = 3uₙ + 2 pour tout entier naturel n. Que vaut u₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "105"
+        },
+        {
+          "id": "c",
+          "text": "107"
+        },
+        {
+          "id": "d",
+          "text": "323"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On calcule de proche en proche : u₁ = 3 × 3 + 2 = 11, u₂ = 3 × 11 + 2 = 35, u₃ = 3 × 35 + 2 = 107 ✓. Contrôle par la forme uₙ = 4 × 3ⁿ − 1 : 4 × 27 − 1 = 107 ✓. L'erreur classique est d'oublier le +2 au dernier pas (105) ou de se tromper d'indice (323 est u₄, 35 est u₂).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans ℤ², quel est l'ensemble des solutions de l'équation (E) : 7x − 10y = 3, sachant que (9 ; 6) en est une solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(9 + 7k ; 6 + 10k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(9 + 10k ; 6 − 7k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(9 + 10k ; 6 + 7k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(3 + 10k ; 1 + 7k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "7x − 10y = 7 × 9 − 10 × 6 donne 7(x − 9) = 10(y − 6). Comme 7 ∧ 10 = 1, Gauss donne 10 | x − 9, soit x = 9 + 10k, puis y = 6 + 7k ✓. Vérification avec k = 1 : (19 ; 13) donne 133 − 130 = 3 ✓. L'erreur classique est d'échanger les pas ou de changer le signe d'une seule composante ; (3 ; 1) n'est pas solution, car 21 − 10 = 11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les restes de u₀, u₁, u₂, u₃, u₄ modulo 10 sont 3, 1, 5, 7, 3. Pour justifier que la suite des restes modulo 10 est périodique de période 4, que faut-il vérifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "que u₄ ≡ u₂ (mod 10), car les rangs 2 et 4 sont tous deux pairs"
+        },
+        {
+          "id": "b",
+          "text": "que u₀, u₁, u₂ et u₃ sont deux à deux distincts modulo 10"
+        },
+        {
+          "id": "c",
+          "text": "que u₄ = u₀ dans ℤ, car la suite revient à son premier terme"
+        },
+        {
+          "id": "d",
+          "text": "que u₄ ≡ u₀ (mod 10), car uₙ₊₁ ne dépend que de uₙ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Modulo 10, uₙ₊₁ ≡ 3uₙ + 2 ne dépend que du reste de uₙ. Dès que u₄ ≡ u₀ (mod 10), toute la suite des restes recommence à l'identique tous les 4 rangs ✓. Il faut bien une congruence : u₄ = 323 est différent de u₀ = 3 dans ℤ, mais 323 ≡ 3 (mod 10). L'erreur classique est d'appliquer un motif observé sans s'appuyer sur la récurrence qui le propage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec la période 4 des restes de uₙ modulo 10 (3, 1, 5, 7 pour n ≡ 0, 1, 2, 3 modulo 4), quel est le chiffre des unités de u₂₀₂₆ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "2026 = 4 × 506 + 2, donc 2026 ≡ 2 (mod 4) et u₂₀₂₆ a le même reste modulo 10 que u₂ = 35, soit 5 ✓. Contrôle : 4 × 506 = 2024 et 2024 + 2 = 2026 ✓. L'erreur classique est de lire la ligne du tableau pour n ≡ 0 ou n ≡ 1 en oubliant de calculer 2026 modulo 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On admet uₙ = 4 × 3ⁿ − 1 et 3^20 ≡ 1 (mod 100). Quels sont les deux derniers chiffres de u₂₀₂₆ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "83"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2026 = 20 × 101 + 6, donc 3^2026 ≡ 3^6 = 729 ≡ 29 (mod 100). Alors u₂₀₂₆ ≡ 4 × 29 − 1 = 115 ≡ 15 (mod 100) ✓ ; le chiffre des unités 5 est cohérent avec la question précédente. L'erreur classique est de réutiliser la période 4 trouvée modulo 10 : on obtient u₂ = 35, faux modulo 100, car la récurrence n'a pas été vérifiée modulo 100. On évite aussi d'oublier le −1 (116) et de se tromper de reste d'exposant (83).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit p un nombre premier impair qui divise a² + 1, où a est un entier. On a donc a² ≡ −1 (mod p), et a^(p−1) ≡ 1 (mod p) par Fermat, car p ne divise pas a. En écrivant a^(p−1) = (a²)^((p−1)/2), que conclut-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1)^((p−1)/2) ≡ −1 (mod p), donc (p − 1)/2 est impair"
+        },
+        {
+          "id": "b",
+          "text": "(−1)^((p−1)/2) ≡ 1 (mod p), donc (p − 1)/2 est impair"
+        },
+        {
+          "id": "c",
+          "text": "(−1)^((p−1)/2) ≡ 0 (mod p), donc p divise 1"
+        },
+        {
+          "id": "d",
+          "text": "(−1)^((p−1)/2) ≡ 1 (mod p), donc (p − 1)/2 est pair"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a^(p−1) = (a²)^((p−1)/2) ≡ (−1)^((p−1)/2) (mod p), et cela vaut 1. Comme p ≥ 3, −1 n'est pas congru à 1 modulo p (p ne divise pas 2), donc (−1)^((p−1)/2) = 1 : l'exposant (p − 1)/2 est pair, soit p ≡ 1 (mod 4) ✓. L'erreur classique est de lire (−1)^k ≡ 1 comme « k impair », ou d'oublier que p ≥ 3 interdit −1 ≡ 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "D'après ce qui précède, tout diviseur premier impair d'un nombre de la forme a² + 1 est congru à 1 modulo 4. Parmi les nombres premiers suivants, lequel peut diviser un entier de la forme a² + 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Seul 13 vérifie 13 = 4 × 3 + 1, alors que 3 = 4 × 0 + 3, 7 = 4 × 1 + 3 et 11 = 4 × 2 + 3 sont congrus à 3 modulo 4 ✓. Et 13 divise bien 5² + 1 = 26 = 2 × 13. L'erreur classique est de penser qu'un nombre premier impair quelconque convient, ou de chercher un contre-exemple au hasard sans la contrainte modulo 4.",
+      "difficulty": 3
+    }
+  ]
+}

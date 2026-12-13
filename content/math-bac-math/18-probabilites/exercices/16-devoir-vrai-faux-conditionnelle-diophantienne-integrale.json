@@ -1,0 +1,202 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : trois affirmations à départager (conditionnelle, équation en entiers, intégrale)",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soient A et B deux événements tels que p(A) = 0,4, p(B) = 0,6 et p(A ∩ B) = 0,3. Affirmation 1 : « A et B sont indépendants. » Que vaut p(A / B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,24"
+        },
+        {
+          "id": "b",
+          "text": "0,5"
+        },
+        {
+          "id": "c",
+          "text": "0,7"
+        },
+        {
+          "id": "d",
+          "text": "0,75"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p(A / B) = p(A ∩ B) / p(B) = 0,3 / 0,6 = 0,5 ✓. Contrôle : 0,5 × 0,6 = 0,3 ✓. L'erreur classique est de calculer p(B / A) = 0,3 / 0,4 = 0,75 (mauvais dénominateur), de multiplier p(A) × p(B) = 0,24, ou de donner p(A ∪ B) = 0,7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Mêmes événements : p(A) = 0,4, p(B) = 0,6, p(A ∩ B) = 0,3. Que penser de l'affirmation 1, « A et B sont indépendants » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie, car p(A ∩ B) est non nul"
+        },
+        {
+          "id": "b",
+          "text": "Vraie, car p(A) + p(B) − p(A ∩ B) = 0,7 est inférieur à 1"
+        },
+        {
+          "id": "c",
+          "text": "Fausse, car p(A) est différent de p(B)"
+        },
+        {
+          "id": "d",
+          "text": "Fausse, car p(A ∩ B) = 0,3 ≠ 0,24 = p(A) × p(B)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Deux événements sont indépendants lorsque p(A ∩ B) = p(A) × p(B). Ici 0,3 ≠ 0,24, donc l'affirmation 1 est fausse ✓. De façon équivalente, p(A / B) = 0,5 diffère de p(A) = 0,4. L'erreur classique est de confondre « indépendants » et « non incompatibles » (une intersection non vide ne suffit pas), ou de comparer p(A) et p(B), qui n'ont pas à être égaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation 2 : « pour tout entier relatif c, l'équation 6x + 15y = c admet au moins une solution dans ℤ². » Que vaut le PGCD 6 ∧ 15 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Euclide : 15 = 6 × 2 + 3, puis 6 = 3 × 2 + 0, donc 6 ∧ 15 = 3 ✓. L'équation 6x + 15y = c a des solutions dans ℤ² si et seulement si 3 divise c. L'erreur classique est de supposer 6 ∧ 15 = 1 parce que 6 et 15 « n'ont pas l'air » liés, ou de prendre le plus petit des deux nombres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans ℤ², quel est l'ensemble des solutions de l'équation 6x + 15y = 12, dont le couple (2 ; 0) est solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(2 + 2k ; −5k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(2 + 5k ; −2k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(2 + 5k ; 2k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(2 + 15k ; −6k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On divise par 3 : 2x + 5y = 4, dont (2 ; 0) est solution. Alors 2(x − 2) = −5y ; comme 2 ∧ 5 = 1, Gauss donne x − 2 = 5k puis y = −2k ✓. Vérification avec k = 1 : (7 ; −2) donne 42 − 30 = 12 ✓. L'erreur classique est de garder le pas (15 ; −6) sans diviser par le PGCD : toutes ces solutions conviennent, mais elles ne sont qu'une partie de l'ensemble.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation 2 : « pour tout entier relatif c, l'équation 6x + 15y = c admet au moins une solution dans ℤ². » Que penser de cette affirmation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : 6 et 15 sont non nuls, donc Bézout fournit une solution pour tout c"
+        },
+        {
+          "id": "b",
+          "text": "Vraie : 6x + 15y = 3 a des solutions, donc toute valeur de c en a aussi"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : l'équation n'a de solution pour aucune valeur de c"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : 3 ne divise pas 10, donc 6x + 15y = 10 n'a pas de solution"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation a des solutions si et seulement si 3 = 6 ∧ 15 divise c. Pour c = 10, 3 ne divise pas 10 : elle n'a aucune solution, ce qui suffit à rendre l'affirmation fausse ✓ (contre-exemple : le membre de gauche est toujours un multiple de 3, et 10 n'en est pas un). Elle est pourtant résoluble pour c = 12, comme on vient de le voir. L'erreur classique est de croire qu'une équation de ce type a toujours des solutions, alors que le PGCD décide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation 3 : « ∫ de −2 à 2 de (t³ − 5t)/(t² + 1) dt = 0. » La fonction f définie sur ℝ par f(t) = (t³ − 5t)/(t² + 1) est-elle paire, impaire, ou ni l'une ni l'autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "impaire"
+        },
+        {
+          "id": "b",
+          "text": "paire"
+        },
+        {
+          "id": "c",
+          "text": "ni paire ni impaire"
+        },
+        {
+          "id": "d",
+          "text": "paire et impaire"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le numérateur t³ − 5t est impair (somme de deux puissances impaires) et le dénominateur t² + 1 est pair. Donc f(−t) = (−t³ + 5t)/(t² + 1) = −f(t) : f est impaire ✓. Contrôle : f(1) = −4/2 = −2 et f(−1) = 4/2 = 2 ✓. L'erreur classique est de croire qu'un dénominateur pair rend toute la fonction paire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Affirmation 3 : « ∫ de −2 à 2 de (t³ − 5t)/(t² + 1) dt = 0 ». La fonction f(t) = (t³ − 5t)/(t² + 1) est continue et impaire sur [−2 ; 2]. Que penser de l'affirmation 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : une fonction impaire continue a une intégrale nulle sur [−a ; a]"
+        },
+        {
+          "id": "b",
+          "text": "Vraie : les bornes −2 et 2 sont opposées, ce qui suffit pour toute fonction"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : l'intégrale vaut 2 fois l'intégrale de f sur [0 ; 2]"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : l'aire entre la courbe et l'axe est positive, donc l'intégrale l'est aussi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour f continue et impaire, ∫ de −a à a de f vaut 0 : les aires de part et d'autre de l'origine s'annulent ✓. Les bornes opposées ne suffisent pas à elles seules : pour une fonction paire comme t² l'intégrale sur [−2 ; 2] vaut 16/3, et c'est la formule 2 fois l'intégrale sur [0 ; 2] qui s'applique. L'erreur classique est de mélanger les deux théorèmes de parité, ou de lire une intégrale comme une aire sans tenir compte du signe de f.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois affirmations : (1) « A et B sont indépendants » avec p(A) = 0,4, p(B) = 0,6 et p(A ∩ B) = 0,3 ; (2) « pour tout entier c, 6x + 15y = c a une solution dans ℤ² » ; (3) « l'intégrale de −2 à 2 de (t³ − 5t)/(t² + 1) vaut 0 ». Lesquelles sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seule l'affirmation 2"
+        },
+        {
+          "id": "b",
+          "text": "Les affirmations 1 et 3"
+        },
+        {
+          "id": "c",
+          "text": "Seule l'affirmation 3"
+        },
+        {
+          "id": "d",
+          "text": "Les trois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(1) est fausse : 0,3 ≠ 0,4 × 0,6 = 0,24. (2) est fausse : 6 ∧ 15 = 3 ne divise pas 10. (3) est vraie : la fonction est impaire et continue sur [−2 ; 2]. Seule l'affirmation 3 est donc vraie ✓. L'erreur classique est de valider (2) en croyant qu'une équation diophantienne a toujours des solutions, ou (1) en voyant simplement que p(A ∩ B) n'est pas nul.",
+      "difficulty": 3
+    }
+  ]
+}
