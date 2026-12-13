@@ -36,3 +36,46 @@ celles des auteurs, re-résolues.
 - Paires proches signalées par `content:tranche` entre missions d'examen : même cadre de tâche
   (« soit la fonction définie sur…, limite et interprétation graphique ») sur des fonctions et des
   données différentes, propre aux sujets du Bac — gardées comme exercices parallèles voulus.
+
+## Devoirs d'établissement — salle blanche (T2′), sur demande du propriétaire (2026-12-13)
+
+```yaml
+# en-tête de provenance — profil source-web (étude 27, D-2)
+url: https://drive.google.com/drive/folders/19o5HXghFbgbCTOG5EoXfS5TQUehL24YY
+titulaire: enseignants et établissements nommés par chaque fichier ; collection rassemblée par un tiers
+consulte_le: 2026-12-13
+autorisation: aucune
+tier: T2-prime
+snapshot: scratchpad de la session du 2026-12-13, hors git ; empreintes SHA-256 dans gisement.json
+```
+
+Le propriétaire a fourni ce dossier Drive (« Bac MATH ») pour enrichir le couple. Ce n'est **pas**
+du corpus officiel : devoirs de contrôle et de synthèse de lycées, séries thématiques, livres
+parascolaires. Rien n'en est repris (R-2) : un lecteur rend une ligne anonyme par exercice, un
+auteur écrit une mission neuve par signature distincte sans voir la source, et le contrôle local
+le prouve. Les **corrigés** joints sont d'enseignants : tiers, jamais repris. Le dossier `Livres`
+(manuels parascolaires sous droits) et le recueil `4 Math Lps.pdf` sont **écartés**.
+
+Le dossier compte environ 75 devoirs (DC1 à DC4, DS1 à DS3, bacs blancs, 2010-2024) et 14 dossiers de
+séries par chapitre. Il complète les 77 missions d'examen, qui ne couvrent pas les chapitres
+01-06, 09 et 11 (continuité, suites, dérivabilité, réciproques, primitives, intégrales, équations
+différentielles, isométries).
+
+### Échantillon, vague 1 — fixé le 2026-12-13, avant la lecture de tout document
+
+Neuf devoirs, un par créneau (DC1, DC2, DC3, DC4, DS1, DS2, DS3, bac blanc ; DS3 en double faute
+d'autre créneau), lycées pilotes et ordinaires en alternance (4 + 5), le plus récent du créneau
+d'abord, au plus deux par établissement. Une vague 2 seulement si celle-ci apporte ≥ 30 % de
+signatures neuves ; les séries ensuite, seulement si la dernière vague a encore trouvé du neuf.
+
+| id | créneau | lycée | année | établissement (tel que le fichier le nomme) | pages | SHA-256 (16 premiers) |
+| --- | --- | --- | --- | --- | --- | --- |
+| D01 | DC1 | ordinaire | 2023 | lycée de Hammam-Sousse | 2 | `1bb4cea7e2b1cae1…` |
+| D02 | DC2 | pilote | 2023 | lycée pilote de Sousse | 2 | `9b4d027754b69b12…` |
+| D03 | DC3 | pilote | 2024 | lycées pilotes de Mahdia et de Sfax (commun) | 2 | `eb4cedb8e1481d6d…` |
+| D04 | DC4 | pilote | 2018 | lycée pilote de Sousse (corrigé joint, tiers) | 12 | `01f4e6c02ee8bce3…` |
+| D05 | DS1 | ordinaire | 2023 | lycée Ibn Sina | 4 | `f59101721bf09579…` |
+| D06 | DS2 | ordinaire | 2023 | devoir commun régional, Sousse | 3 | `d09b37ca7419ce0b…` |
+| D07 | DS3 | ordinaire | 2023 | lycée Carthage Byrsa | 3 | `c26316b950951bc5…` |
+| D08 | DS3 | pilote | 2024 | lycée pilote Bourguiba | 3 | `3dd7ccaea0db9cd4…` |
+| D09 | révision | ordinaire | 2023 | bac blanc régional, Sousse | 4 | `8ae2b1484bce8215…` |
