@@ -46,6 +46,19 @@ celles des auteurs, re-résolues par les auditeurs.
   (fonction, limite, tangente, aire ; équation complexe puis forme exponentielle), sur des données
   différentes — gardées comme exercices parallèles voulus.
 
-## Tranche 2 (à faire) — sessions 2009 à 2015
+## Tranche 2 (2026-12-13) — sessions 2009 à 2015
 
-52 missions planifiées au registre (statut `planifiee`, chapitre et étage choisis à la lecture).
+- 52 missions, une par exercice officiel des 13 sujets 2009-2015 transcrits : calcul intégral 10,
+  équations à coefficients complexes 11, produits scalaire, vectoriel et mixte 12, suites 5,
+  variables aléatoires 4, probabilités 4, nombres complexes 2, statistiques 2, exponentielle 1,
+  logarithme 1. Registre : `gisement.json`.
+- Chaîne : 4 auteurs (opus), 4 auditeurs indépendants (opus, 305 questions re-résolues à
+  l'aveugle : **0 clé fausse** ; 0 critique, 25 majeurs, environ 39 mineurs), reprise par quatre
+  correcteurs, puis contre-vérification indépendante (opus) des 67 questions corrigées : 0 clé
+  fausse, 1 majeur et 5 mineurs, corrigés.
+- Options officielles des QCM rétablies là où un auteur les avait remplacées (2009 contrôle,
+  2010 principale et contrôle, 2012 principale, 2014 principale, 2015 contrôle).
+- Aucun cours modifié. 2009 principale (α) et 2010 principale (x₀) aboutissent au même nombre,
+  environ 1,2785 : les deux sujets reviennent à l'équation (x − 1)eˣ = 1.
+- 2011 principale ex. 4 et 2015 contrôle ex. 3 posent le même calcul : une question de 08/29 recoupe
+  08/22, gardée parce que les deux sujets officiels coïncident.
