@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : équation du second degré à paramètre réel, alignement et triangles particuliers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel m, on considère l'équation (Eₘ) : z² − (m + 1 + i)z + m(1 + i) = 0. Quel est le discriminant Δ de (Eₘ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = (m − 1 − i)²"
+        },
+        {
+          "id": "b",
+          "text": "Δ = m² − 2m(1 + i)"
+        },
+        {
+          "id": "c",
+          "text": "Δ = m² − 2m(1 + i) + 2"
+        },
+        {
+          "id": "d",
+          "text": "Δ = (m − 1 + i)²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Δ = (m + 1 + i)² − 4m(1 + i) = m² + 2m(1 + i) + (1 + i)² − 4m(1 + i) = m² − 2m(1 + i) + (1 + i)². Or (1 + i)² = 1 + 2i + i² = 2i, donc Δ = m² − 2m(1 + i) + 2i = (m − (1 + i))² = (m − 1 − i)² ✓. Pièges courants : écrire (1 + i)² = 1 + i² = 0 (on trouve m² − 2m(1 + i)), le prendre égal à 2 (on trouve m² − 2m(1 + i) + 2), ou se tromper de signe sur i en factorisant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel m, on considère l'équation (Eₘ) : z² − (m + 1 + i)z + m(1 + i) = 0. On a Δ = (m − 1 − i)². Quelles sont les solutions de (Eₘ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2m et 2 + 2i"
+        },
+        {
+          "id": "b",
+          "text": "m et 1 + i"
+        },
+        {
+          "id": "c",
+          "text": "−m et −1 − i"
+        },
+        {
+          "id": "d",
+          "text": "m + 1 + i et m − 1 − i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une racine carrée de Δ est δ = m − 1 − i. Les solutions sont z = (m + 1 + i + δ)/2 = (2m)/2 = m et z = (m + 1 + i − δ)/2 = (2 + 2i)/2 = 1 + i ✓. Contrôle : la somme m + 1 + i et le produit m(1 + i) sont bien −b/a et c/a. Pièges courants : oublier de diviser par 2a (on trouve 2m et 2 + 2i), oublier que −b = m + 1 + i (on trouve les opposés), ou s'arrêter à −b ± δ avant de diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour un réel m non nul, on note M le point d'affixe m et N le point d'affixe im. Quelle est la nature du triangle OMN ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "équilatéral"
+        },
+        {
+          "id": "b",
+          "text": "rectangle isocèle en M"
+        },
+        {
+          "id": "c",
+          "text": "rectangle isocèle en O"
+        },
+        {
+          "id": "d",
+          "text": "isocèle en O, sans angle droit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a z_N − z_O = i m = i(z_M − z_O). Donc ON = |i| × OM = OM, et l'angle (OM⃗, ON⃗) a pour mesure arg(i) = π/2 : le triangle OMN est rectangle isocèle en O ✓ (quel que soit le signe de m). Pièges courants : confondre le sommet de l'angle droit, ou croire que le facteur i ne change que la longueur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. On note A le point d'affixe 1 + i, B celui d'affixe −i et M celui d'affixe m, où m est un réel. Pour quelle valeur de m les points A, B et M sont-ils alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −1/2"
+        },
+        {
+          "id": "b",
+          "text": "m = 2"
+        },
+        {
+          "id": "c",
+          "text": "m = −1"
+        },
+        {
+          "id": "d",
+          "text": "m = 1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A, B et M sont alignés si et seulement si (z_M − z_B)/(z_A − z_B) est réel. Ici z_A − z_B = 1 + 2i et z_M − z_B = m + i, donc le quotient vaut (m + i)(1 − 2i)/5 = ((m + 2) + i(1 − 2m))/5. Il est réel si et seulement si 1 − 2m = 0, soit m = 1/2 ✓. Pièges courants : multiplier par 1 + 2i au lieu de son conjugué 1 − 2i (on trouve m = −1/2), inverser la pente de la droite (AB) (on trouve m = 2), ou lire le point B(−i) comme le point d'affixe −1 (on trouve m = −1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. On note A le point d'affixe 1 + i et M le point d'affixe m, où m est un réel. Pour quelle valeur de m le triangle OAM est-il rectangle isocèle en A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 2"
+        },
+        {
+          "id": "b",
+          "text": "m = 1"
+        },
+        {
+          "id": "c",
+          "text": "m = √2"
+        },
+        {
+          "id": "d",
+          "text": "aucune valeur réelle de m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dire que OAM est rectangle isocèle en A signifie que z_M − z_A = ±i(z_O − z_A) = ±i(−1 − i) = ±(1 − i). Le signe + donne z_M = 1 + i + 1 − i = 2, réel ; le signe − donne z_M = 2i, non réel. Donc m = 2 ✓ (AO = AM = √2). Pièges courants : ne tester qu'un seul sens de rotation (avec −i on conclut à tort qu'il n'y a pas de solution réelle) ; placer l'angle droit en M (on trouve m = 1) ; ne traiter que l'égalité OM = OA (on trouve m = √2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. On considère le point A d'affixe 1 + i et le point M d'affixe 2 ; le triangle OAM est rectangle isocèle en A. Quel est l'angle de la rotation de centre A qui envoie M sur O ?\n\n<svg viewBox=\"0 0 300 220\"><path d=\"M35 170 H285\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M60 195 V20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M285 170 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M60 20 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><polygon points=\"60,170 130,100 200,170\" fill=\"#0f6e56\" opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><g fill=\"#0f172a\"><circle cx=\"60\" cy=\"170\" r=\"4\"/><circle cx=\"130\" cy=\"100\" r=\"4\"/><circle cx=\"200\" cy=\"170\" r=\"4\"/></g><text x=\"46\" y=\"186\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"126\" y=\"90\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"196\" y=\"188\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">M</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2"
+        },
+        {
+          "id": "b",
+          "text": "−π/2"
+        },
+        {
+          "id": "c",
+          "text": "π/4"
+        },
+        {
+          "id": "d",
+          "text": "−π/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'angle de la rotation de centre A envoyant M sur O est arg((z_O − z_A)/(z_M − z_A)). Or (−1 − i)/(1 − i) = (−1 − i)(1 + i)/2 = (−1 − 2i + 1)/2 = −i, dont l'argument est −π/2 ✓. Piège courant : orienter la rotation dans le mauvais sens. Comme OAM est rectangle isocèle en A, les deux rotations de centre A envoyant M sur O ou O sur M sont d'angles opposés ; ici, pour passer de M à O il faut tourner dans le sens indirect. On confond aussi l'angle droit en A avec l'angle de 45° aux sommets O et M.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct, A est le point d'affixe 1 + i, M celui d'affixe 2, et r la rotation de centre A qui envoie M sur O, d'angle −π/2. Quelle est l'écriture complexe de r ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = iz + 2"
+        },
+        {
+          "id": "b",
+          "text": "z′ = −iz − 1 + i"
+        },
+        {
+          "id": "c",
+          "text": "z′ = −iz + 2i"
+        },
+        {
+          "id": "d",
+          "text": "z′ = −iz + 1 + i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une rotation d'angle −π/2 et de centre A s'écrit z′ − z_A = −i(z − z_A), donc z′ = −iz + i(1 + i) + 1 + i = −iz + i − 1 + 1 + i = −iz + 2i ✓. Contrôle : r(2) = −2i + 2i = 0 = z_O ✓ et r(1 + i) = −i + 1 + 2i = 1 + i ✓. Pièges courants : prendre l'angle +π/2 (on trouve iz + 2), oublier le terme + z_A dans z′ − z_A = −i(z − z_A), ou prendre b = z_A au lieu de b = (1 − a)z_A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct, A est le point d'affixe 1 + i et M celui d'affixe 2. Le point O est l'image de M par la rotation de centre A et d'angle −π/2. On note E l'image de M par la rotation de centre A et d'angle π/2. Quelles sont l'affixe de E et la position relative de O, A et E ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_E = 2i : O, A et E ne sont pas alignés, A n'est pas le milieu de [OE]"
+        },
+        {
+          "id": "b",
+          "text": "z_E = 1 + i : E est confondu avec A, donc O, A et E sont alignés"
+        },
+        {
+          "id": "c",
+          "text": "z_E = 0 : E est confondu avec O, donc O, A et E sont alignés"
+        },
+        {
+          "id": "d",
+          "text": "z_E = 2 + 2i : O, A et E sont alignés, A étant le milieu de [OE]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La rotation de centre A et d'angle π/2 s'écrit z′ = i(z − 1 − i) + 1 + i = iz + 2. Donc z_E = 2i + 2 = 2 + 2i ✓. Comme z_O = 0 et z_E = 2 + 2i, on a z_O + z_E = 2(1 + i) = 2z_A : A est le milieu de [OE], donc O, A, E sont alignés (O et E sont symétriques de M tournés de ±π/2 autour de A, donc diamétralement opposés). Pièges courants : tourner autour de O au lieu de A (on trouve 2i), oublier le recentrage + z_A (on trouve 1 + i), ou tourner dans le sens −π/2 (on retombe sur O).",
+      "difficulty": 3
+    }
+  ]
+}

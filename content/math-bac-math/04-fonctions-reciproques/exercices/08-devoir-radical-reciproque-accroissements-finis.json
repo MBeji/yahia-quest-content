@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction à radical, réciproque et limite d'une suite par les accroissements finis",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Sur I = [−4/3 ; +∞[, on définit la fonction f par f(x) = √(3x + 4), continue et strictement croissante sur I. Sur quel intervalle f réalise-t-elle une bijection de I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une bijection de I sur [0 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Une bijection de I sur ]0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Une bijection de I sur [−4/3 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Une bijection de I sur [2 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est continue et strictement croissante sur I : elle réalise une bijection de I sur [f(−4/3) ; lim f[ = [0 ; +∞[, puisque f(−4/3) = √0 = 0 et que f(x) tend vers +∞ quand x tend vers +∞ ✓. La valeur 0 est atteinte, donc le crochet est fermé. Piège classique : confondre l'ensemble de départ I = [−4/3 ; +∞[ avec l'ensemble d'arrivée, ou prendre f(0) = 2 pour la borne inférieure de l'image.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur I = [−4/3 ; +∞[, on définit la fonction f par f(x) = √(3x + 4). La fonction f est-elle dérivable à droite en −4/3, et que montre sa courbe en ce point ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable à droite en −4/3, car f′(x) = 3/(2√(3x + 4)) existe pour tout x > −4/3 et f est continue en −4/3"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas dérivable à droite en −4/3 : le taux d'accroissement tend vers +∞, d'où une demi-tangente verticale"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable à droite en −4/3 et f′_d(−4/3) = 0 : la courbe admet une demi-tangente horizontale en ce point"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas dérivable à droite en −4/3, parce que f n'est pas continue en ce point de la courbe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x > −4/3, (f(x) − f(−4/3))/(x + 4/3) = √(3x + 4)/(x + 4/3) = √3/√(x + 4/3), car 3x + 4 = 3(x + 4/3). Ce quotient tend vers +∞ quand x tend vers −4/3 par la droite : f n'est pas dérivable à droite en −4/3, et sa courbe admet une demi-tangente verticale au point (−4/3 ; 0) ✓. Piège classique : conclure à la dérivabilité parce que la formule de f′ existe à l'intérieur de l'intervalle ou parce que f est continue en la borne, alors que f′(x) tend vers +∞ en −4/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur I = [−4/3 ; +∞[, on définit la fonction f par f(x) = √(3x + 4), bijection de I sur [0 ; +∞[. Comment s'écrit f⁻¹(y) pour tout y de [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f⁻¹(y) = (y² + 4)/3 pour y ≥ 0"
+        },
+        {
+          "id": "b",
+          "text": "f⁻¹(y) = (y − 4)/3 pour y ≥ 0"
+        },
+        {
+          "id": "c",
+          "text": "f⁻¹(y) = (y² − 4)/3 pour y ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "f⁻¹(y) = y²/3 − 4 pour y ≥ 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour y ≥ 0 et x ∈ I, y = √(3x + 4) équivaut à y² = 3x + 4, donc x = (y² − 4)/3 ✓. Cette expression est l'unique antécédent de y dans I, et elle n'a de sens comme réciproque que pour y ∈ [0 ; +∞[ (ensemble des valeurs de f). Piège classique : oublier d'élever au carré (on trouve (y − 4)/3), se tromper de signe en isolant x (on trouve (y² + 4)/3), ou diviser par 3 avant de retrancher 4 (on trouve y²/3 − 4, au lieu de (y² − 4)/3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur I = [−4/3 ; +∞[, on définit la fonction f par f(x) = √(3x + 4) ; on donne f⁻¹(y) = (y² − 4)/3 pour y ∈ [0 ; +∞[. Que peut-on dire de la dérivabilité de f⁻¹ à droite en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f⁻¹ n'est pas dérivable à droite en 0, car f n'est pas dérivable en −4/3 : le théorème sur la dérivée d'une réciproque ne s'applique pas"
+        },
+        {
+          "id": "b",
+          "text": "f⁻¹ est dérivable à droite en 0 avec (f⁻¹)′_d(0) = 1/f′(0) = 4/3, la demi-tangente à sa courbe en (0 ; −4/3) ayant cette pente"
+        },
+        {
+          "id": "c",
+          "text": "f⁻¹ n'est pas dérivable à droite en 0 : sa courbe admet au point (0 ; −4/3) une demi-tangente verticale, comme celle de la courbe de f"
+        },
+        {
+          "id": "d",
+          "text": "f⁻¹ est dérivable à droite en 0 avec (f⁻¹)′_d(0) = 0 : sa courbe a en (0 ; −4/3) une demi-tangente horizontale"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f⁻¹ est une fonction polynôme, dérivable sur ℝ, donc à droite en 0 : (f⁻¹)′(y) = 2y/3, donc (f⁻¹)′_d(0) = 0. Sa courbe admet donc en (0 ; −4/3) une demi-tangente horizontale, image par la symétrie d'axe y = x de la demi-tangente verticale de la courbe de f ✓. La formule de dérivation d'une réciproque ne s'applique pas ici, puisque f n'est pas dérivable en −4/3, mais cela ne signifie pas que f⁻¹ ne soit pas dérivable. Piège classique : évaluer f′ en 0 au lieu de en a = f⁻¹(0) = −4/3 (on trouve 4/3), ou croire qu'une tangente verticale se transporte en tangente verticale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = √(3x + 4), de dérivée f′(x) = 3/(2√(3x + 4)) pour x > −4/3. Quelle est la plus petite constante k telle que |f′(x)| ≤ k pour tout x de [0 ; 4] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/8"
+        },
+        {
+          "id": "b",
+          "text": "3/4"
+        },
+        {
+          "id": "c",
+          "text": "3/2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [0 ; 4], 3x + 4 est croissant, donc √(3x + 4) est croissant et f′(x) = 3/(2√(3x + 4)) est décroissante : son maximum est atteint en x = 0, où f′(0) = 3/(2 × 2) = 3/4 ✓ (et f′ > 0). Piège classique : prendre la valeur en l'extrémité droite f′(4) = 3/8, qui est le minimum de f′ sur [0 ; 4] et non son maximum ; ou borner trop largement par 1 ou par 3/2, constantes qui ne sont pas les meilleures.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = √(3x + 4). On pose u_0 = 0 et u_(n+1) = f(u_n) ; on admet que 0 ≤ u_n ≤ 4 pour tout n, que |f′(x)| ≤ 3/4 sur [0 ; 4] et que f(4) = 4. Quelle majoration de |u_n − 4| obtient-on par récurrence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|u_n − 4| ≤ 4 × (3/4)^n"
+        },
+        {
+          "id": "b",
+          "text": "|u_n − 4| ≤ (3/4)^n"
+        },
+        {
+          "id": "c",
+          "text": "|u_n − 4| ≤ (4/3)^n"
+        },
+        {
+          "id": "d",
+          "text": "|u_n − 4| ≤ 4 × (4/3)^n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'inégalité des accroissements finis donne |u_(n+1) − 4| = |f(u_n) − f(4)| ≤ (3/4)|u_n − 4|. Par récurrence, |u_n − 4| ≤ (3/4)^n |u_0 − 4| = 4 × (3/4)^n ✓ (initialisation : |u_0 − 4| = 4). Piège classique : oublier le facteur |u_0 − 4| = 4 (on écrit (3/4)^n), inverser le rapport (4 × (4/3)^n), ou cumuler les deux erreurs ((4/3)^n).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = √(3x + 4), u_0 = 0 et u_(n+1) = f(u_n), avec |u_n − 4| ≤ 4 × (3/4)^n pour tout n. Quelle est la limite ℓ de (u_n), et comment se justifie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = −1 : c'est la plus petite des deux racines de l'équation ℓ² = 3ℓ + 4, obtenue en élevant au carré ℓ = √(3ℓ + 4)"
+        },
+        {
+          "id": "b",
+          "text": "ℓ = 0 : la suite géométrique (3/4)^n tend vers 0, donc u_n tend vers 0 comme elle"
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 4 : (u_n) converge vers 4 d'après la majoration, et 4 est bien la solution positive de ℓ = √(3ℓ + 4)"
+        },
+        {
+          "id": "d",
+          "text": "ℓ = +∞ : la suite (u_n) est croissante, donc elle n'est pas majorée et sa limite est +∞ dans tous les cas"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme (3/4)^n tend vers 0, la majoration |u_n − 4| ≤ 4 × (3/4)^n donne u_n → 4 par le théorème des gendarmes. On vérifie la cohérence avec le point fixe : f est continue, donc ℓ = √(3ℓ + 4), soit ℓ² − 3ℓ − 4 = 0, de racines 4 et −1 ; seule 4 est positive ✓. Piège classique : garder la racine −1 sans vérifier que ℓ = √(…) ≥ 0, confondre la limite de la majoration avec celle de la suite, ou conclure à +∞ parce que (u_n) croît alors qu'elle est majorée par 4.",
+      "difficulty": 3
+    }
+  ]
+}

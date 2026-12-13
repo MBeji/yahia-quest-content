@@ -1,0 +1,178 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Hexagone régulier, deux similitudes de même image, centres et axe",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 27,
+  "questions": [
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Quel est le rapport commun de f et de g ? <svg viewBox=\"0 0 260 240\"><path d=\"M210.0 120.0 L170.0 50.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.0 50.7 L90.0 50.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M90.0 50.7 L50.0 120.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M50.0 120.0 L90.0 189.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M90.0 189.3 L170.0 189.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M170.0 189.3 L210.0 120.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M130.0 120.0 L170.0 50.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M130.0 120.0 L90.0 50.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><g fill=\"#0f172a\"><circle cx=\"210.0\" cy=\"120.0\" r=\"3.6\"/><circle cx=\"170.0\" cy=\"50.7\" r=\"3.6\"/><circle cx=\"90.0\" cy=\"50.7\" r=\"3.6\"/><circle cx=\"50.0\" cy=\"120.0\" r=\"3.6\"/><circle cx=\"90.0\" cy=\"189.3\" r=\"3.6\"/><circle cx=\"170.0\" cy=\"189.3\" r=\"3.6\"/><circle cx=\"130.0\" cy=\"120.0\" r=\"3.6\"/><circle cx=\"150.0\" cy=\"85.4\" r=\"3.6\"/><circle cx=\"110.0\" cy=\"85.4\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"224.0\" y=\"125.0\" text-anchor=\"middle\">A</text><text x=\"178.0\" y=\"42.7\" text-anchor=\"middle\">B</text><text x=\"82.0\" y=\"42.7\" text-anchor=\"middle\">C</text><text x=\"36.0\" y=\"125.0\" text-anchor=\"middle\">D</text><text x=\"82.0\" y=\"207.3\" text-anchor=\"middle\">E</text><text x=\"178.0\" y=\"207.3\" text-anchor=\"middle\">F</text><text x=\"128.0\" y=\"136.0\" text-anchor=\"middle\">O</text><text x=\"162.0\" y=\"87.4\" text-anchor=\"middle\">I</text><text x=\"98.0\" y=\"87.4\" text-anchor=\"middle\">J</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "√3/2"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le rapport est k = IJ/AB. Comme I et J sont les milieux de [OB] et [OC], IJ⃗ = (1/2)BC⃗ donc IJ = BC/2. Dans l'hexagone régulier, tous les côtés sont égaux : BC = AB. Donc k = 1/2. Le piège courant est de confondre avec le rapport √3/2 de l'apothème au côté. Vérification : IJ = AB/2 ✓. L'option 1/4 divise une fois de trop par 2 ; 2 est le quotient écrit à l'envers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Quel est l'angle de la similitude directe f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/6"
+        },
+        {
+          "id": "b",
+          "text": "2π/3"
+        },
+        {
+          "id": "c",
+          "text": "π/3"
+        },
+        {
+          "id": "d",
+          "text": "−π/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'angle de f est (AB⃗, IJ⃗). Or IJ⃗ = (1/2)BC⃗ a la même direction et le même sens que BC⃗ : l'angle vaut (AB⃗, BC⃗), l'angle extérieur de l'hexagone, soit 2π/6 = π/3 dans le sens direct. Le piège courant est de prendre l'angle intérieur 2π/3 de l'hexagone, ou de se tromper de sens. Vérification : six angles extérieurs de π/3 font un tour complet 2π ✓. L'option π/6 est la moitié de l'angle ; −π/3 est le même angle pris dans le sens indirect.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Quel est le centre de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point B"
+        },
+        {
+          "id": "b",
+          "text": "Le point I"
+        },
+        {
+          "id": "c",
+          "text": "Le milieu de [OA]"
+        },
+        {
+          "id": "d",
+          "text": "Le point O"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le centre Ω de f est son unique point fixe : il vérifie ΩI = (1/2)ΩA, ΩJ = (1/2)ΩB et (ΩA⃗, ΩI⃗) ≡ π/3. Pour Ω = O : OI = OB/2 = OA/2, OJ = OC/2 = OB/2, et (OA⃗, OI⃗) = (OA⃗, OB⃗) = π/3. Les trois conditions sont vérifiées, donc le centre est O. Vérification par le calcul : avec O pour origine, f s'écrit z′ = ((1 + i√3)/4)z, qui fixe 0 ✓. Les points B et I ne sont pas fixes (f(B) = J, f(A) = I) ; pour le milieu K de [OA], KI = KA au lieu de KA/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Quel est le centre de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point C"
+        },
+        {
+          "id": "b",
+          "text": "Le point A"
+        },
+        {
+          "id": "c",
+          "text": "Le point J"
+        },
+        {
+          "id": "d",
+          "text": "Le point O"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le centre de g est son unique point fixe. Dans le repère complexe d'origine O et d'unité OA, g(A) = I et g(B) = J donnent g(z) = a·z̄ + b avec a = (1 − i√3)/4 et b = i√3/2, puis un calcul direct montre g(C) = (−1 + i√3)/2, l'affixe de C elle-même : C est le point fixe. Autre contrôle : CI = (1/2)CA car I est le milieu de [CA] (les diagonales du losange OABC se coupent en leur milieu), et CJ = (1/2)CB car CJ = CO/2 et CO = CB. Le piège courant : reprendre O, le centre de f, alors qu'une similitude indirecte a son propre point fixe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Le centre de g est C. Quel est l'axe de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite (CD)"
+        },
+        {
+          "id": "b",
+          "text": "La droite (AC)"
+        },
+        {
+          "id": "c",
+          "text": "La droite (CO)"
+        },
+        {
+          "id": "d",
+          "text": "La droite (BC)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'axe d'une similitude indirecte de centre Ω est la bissectrice de l'angle (ΩM⃗, ΩM′⃗) pour tout point M distinct de Ω. Avec M = A et M′ = I : comme I est le milieu de [CA], les vecteurs CA⃗ et CI⃗ ont même direction et même sens, l'angle est nul, et sa bissectrice est la droite (CA). Le piège courant : confondre avec f et prendre pour direction de l'axe l'angle π/3 (droite (CD)), son opposé (droite (CO)) ou la direction de l'image [IJ] de [AB] (droite (BC)), au lieu de la bissectrice. Vérification : g(A) = I appartient à (AC) ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Le centre de g est C et son axe est (AC). Quelle est la nature de g∘g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'homothétie de centre C et de rapport 1/2"
+        },
+        {
+          "id": "b",
+          "text": "L'homothétie de centre O et de rapport 1/4"
+        },
+        {
+          "id": "c",
+          "text": "L'homothétie de centre C et de rapport 1/4"
+        },
+        {
+          "id": "d",
+          "text": "La rotation de centre C et d'angle 2π/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une similitude indirecte s'écrit g = h∘S, où S est la symétrie d'axe (AC) et h l'homothétie de centre C et de rapport 1/2 ; comme le centre de h est sur l'axe, h et S commutent et g∘g = h∘S∘S∘h = h∘h. C'est l'homothétie de centre C et de rapport (1/2)² = 1/4. Le piège courant : oublier d'élever le rapport au carré, ou garder le centre O de f. Vérification : g(g(A)) = g(I) est le milieu de [CI], soit le point à 1/4 de CA à partir de C ✓. L'option de rapport 1/2 oublie le carré ; le centre O est celui de f ; une rotation est exclue car g∘g réduit les longueurs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCDEF est un hexagone régulier de centre O, les sommets se succédant dans le sens direct. I et J sont les milieux respectifs de [OB] et [OC]. On note f la similitude directe et g la similitude indirecte qui envoient toutes deux A sur I et B sur J. Quelle isométrie φ vérifie g = f∘φ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La symétrie d'axe (AC)"
+        },
+        {
+          "id": "b",
+          "text": "La symétrie d'axe (OB)"
+        },
+        {
+          "id": "c",
+          "text": "La rotation de centre O et d'angle π/3"
+        },
+        {
+          "id": "d",
+          "text": "La symétrie d'axe (AB)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "φ = f⁻¹∘g est une composée de deux similitudes de rapports 2 et 1/2 : c'est une isométrie, indirecte puisque g l'est et f ne l'est pas. De plus φ(A) = f⁻¹(I) = A et φ(B) = f⁻¹(J) = B : elle fixe A et B, donc c'est la symétrie orthogonale d'axe (AB). Le piège courant : choisir la symétrie d'axe (AC), l'axe de g, alors que φ doit fixer A et B. Vérification : f∘S_(AB)(A) = f(A) = I et f∘S_(AB)(B) = f(B) = J, comme g ✓. La symétrie d'axe (OB) ne fixe pas A ; la rotation de centre O et d'angle π/3 est l'angle de f et n'est pas indirecte.",
+      "difficulty": 3
+    }
+  ]
+}

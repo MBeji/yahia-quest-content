@@ -1,0 +1,178 @@
+{
+  "title": "⚔️ Exercice de devoir ⭐⭐⭐ : Une ellipse, une similitude indirecte et la courbe image",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "On rapporte le plan à un repère (O ; i⃗, j⃗) orthonormé direct et on note z = x + iy l'affixe du point M(x, y). Soit ℰ l'ensemble des points M du plan tels que MF + MF′ = 10, où F(3, 0) et F′(−3, 0). Quelle est une équation de ℰ ? <svg viewBox=\"0 0 280 200\"><path d=\"M20.0 100.0 L260.0 100.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M140.0 10.0 L140.0 190.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M86.0 100.0 L188.6 39.4\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M194.0 100.0 L188.6 39.4\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"194.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"86.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"188.6\" cy=\"39.4\" r=\"3.6\"/><circle cx=\"140.0\" cy=\"100.0\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"198.0\" y=\"117.0\" text-anchor=\"middle\">F</text><text x=\"82.0\" y=\"117.0\" text-anchor=\"middle\">F′</text><text x=\"198.6\" y=\"33.4\" text-anchor=\"middle\">M</text><text x=\"131.0\" y=\"116.0\" text-anchor=\"middle\">O</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "x²/16 + y²/25 = 1"
+        },
+        {
+          "id": "b",
+          "text": "x²/25 + y²/16 = 1"
+        },
+        {
+          "id": "c",
+          "text": "x²/100 + y²/91 = 1"
+        },
+        {
+          "id": "d",
+          "text": "x²/25 + y²/34 = 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour une ellipse de foyers F et F′, MF + MF′ = 2a : donc a = 5. La demi-distance focale est c = 3 et b² = a² − c² = 25 − 9 = 16. Les foyers sont sur l'axe des abscisses, donc l'équation est x²/25 + y²/16 = 1. Vérification : M(5, 0) donne MF + MF′ = 2 + 8 = 10 et M(0, 4) donne 5 + 5 = 10 ✓. Le piège courant : prendre 2a = 10 pour a (ce qui donne 100 et 91) ou utiliser b² = a² + c².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan à un repère (O ; i⃗, j⃗) orthonormé direct et on note z = x + iy l'affixe du point M(x, y). Soit ℰ l'ensemble des points M du plan tels que MF + MF′ = 10, où F(3, 0) et F′(−3, 0). Quelle est l'excentricité de ℰ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/5"
+        },
+        {
+          "id": "b",
+          "text": "5/3"
+        },
+        {
+          "id": "c",
+          "text": "3/5"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'excentricité est e = c/a, avec c = 3 et a = 5 (demi-grand axe) : e = 3/5, nombre inférieur à 1 comme il convient pour une ellipse. Vérification : e² = 9/25 = 1 − b²/a² = 1 − 16/25 ✓. Le piège courant : écrire b/a = 4/5 ou l'inverse a/c = 5/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan à un repère orthonormé direct et s est la transformation qui au point M d'affixe z = x + iy associe le point M′ d'affixe z′ = 2i z̄. Quelles sont les coordonnées (x′, y′) de M′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x′ = −2y et y′ = 2x"
+        },
+        {
+          "id": "b",
+          "text": "x′ = 2y et y′ = −2x"
+        },
+        {
+          "id": "c",
+          "text": "x′ = 4y et y′ = 4x"
+        },
+        {
+          "id": "d",
+          "text": "x′ = 2y et y′ = 2x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a z̄ = x − iy, donc i z̄ = ix + y et 2i z̄ = 2y + 2ix : x′ = 2y et y′ = 2x. Vérification : M(1, 0) a pour image 2i, soit M′(0, 2) ✓. Le piège courant : calculer avec z au lieu de z̄, ce qui donne 2iz = −2y + 2ix. L'option x′ = 2y, y′ = −2x perd un signe en conjuguant ; celle en 4y et 4x applique le carré du rapport.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan à un repère orthonormé direct et s est la transformation d'écriture complexe z′ = 2i z̄. Quels sont son rapport et son axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapport 2 et axe la droite d'équation y = x"
+        },
+        {
+          "id": "b",
+          "text": "Rapport 2 et axe la droite d'équation y = −x"
+        },
+        {
+          "id": "c",
+          "text": "Rapport 2 et axe l'axe des ordonnées"
+        },
+        {
+          "id": "d",
+          "text": "Rapport 4 et axe la droite d'équation y = x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "s est une similitude indirecte z′ = az̄ + b avec a = 2i et b = 0 : son centre est O et son rapport |a| = 2. L'axe est la bissectrice de l'angle (OM⃗, OM′⃗) : pour M(1, 0), M′ = s(M) = 2i, soit M′(0, 2), et les vecteurs OM⃗ et OM′⃗ sont perpendiculaires ; la bissectrice de ce quart de tour est la droite y = x. Vérification : s(1 + i) = 2i(1 − i) = 2 + 2i, point de y = x ✓. Le piège courant : retenir la direction de l'image (l'axe des ordonnées) au lieu de la bissectrice, ou la bissectrice de l'angle supplémentaire (y = −x) ; le rapport 4 est le carré du rapport.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan à un repère orthonormé direct ; ℰ a pour équation x²/25 + y²/16 = 1 et s est la similitude d'écriture complexe z′ = 2i z̄, avec x′ = 2y et y′ = 2x. Quelle est une équation de ℰ′ = s(ℰ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x²/100 + y²/64 = 1"
+        },
+        {
+          "id": "b",
+          "text": "x²/64 + y²/100 = 1"
+        },
+        {
+          "id": "c",
+          "text": "x²/50 + y²/32 = 1"
+        },
+        {
+          "id": "d",
+          "text": "x²/25 + y²/16 = 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si M′(x′, y′) = s(M), alors x = y′/2 et y = x′/2. M appartient à ℰ si et seulement si (y′/2)²/25 + (x′/2)²/16 = 1, soit y′²/100 + x′²/64 = 1. Vérification : l'image de (5, 0) est (0, 10), qui vérifie 100/100 = 1, et celle de (0, 4) est (8, 0), qui vérifie 64/64 = 1 ✓. Le piège courant : oublier que s échange les axes (réponse x²/100 + y²/64 = 1) ou multiplier a² et b² par 2 au lieu de 4. L'option x²/25 + y²/16 = 1 laisse la courbe inchangée, comme si s était l'identité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan à un repère orthonormé direct ; ℰ a pour foyers F(3, 0) et F′(−3, 0), s est la similitude x′ = 2y, y′ = 2x, et ℰ′ = s(ℰ) a pour équation x²/64 + y²/100 = 1. Quels sont les foyers de ℰ′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(6, 0) et (−6, 0)"
+        },
+        {
+          "id": "b",
+          "text": "(0, 3) et (0, −3)"
+        },
+        {
+          "id": "c",
+          "text": "(0, 6) et (0, −6)"
+        },
+        {
+          "id": "d",
+          "text": "(3, 0) et (−3, 0)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans x²/64 + y²/100 = 1, le plus grand dénominateur est sous y² : le grand axe est vertical, a′² = 100, b′² = 64 et c′² = 100 − 64 = 36, d'où des foyers (0, ±6). Deuxième méthode : l'image d'un foyer est un foyer de l'image, et s(F) = (0, 6), s(F′) = (0, −6) ✓. Le piège courant : garder les foyers de ℰ, ou les mettre sur l'axe horizontal sans tenir compte de l'échange des axes. L'option (0, 3) et (0, −3) échange les axes mais oublie de multiplier c par le rapport 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan à un repère orthonormé direct ; ℰ′ est l'ellipse d'équation x²/64 + y²/100 = 1. Quelle est la distance entre ses deux directrices ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "64/3"
+        },
+        {
+          "id": "b",
+          "text": "100/3"
+        },
+        {
+          "id": "c",
+          "text": "50/3"
+        },
+        {
+          "id": "d",
+          "text": "200/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le grand axe de ℰ′ est vertical : a′² = 100 (demi-grand axe 10), c′² = 100 − 64 = 36 donc c′ = 6, et les directrices sont y = ±100/6 = ±50/3, à la distance 100/3 l'une de l'autre. Autre route : les directrices de ℰ sont x = ±25/3 (a²/c avec a = 5, c = 3), à la distance 50/3 ; s multiplie les longueurs par 2, d'où 100/3 ✓. Le piège courant : garder la distance 50/3 de ℰ, utiliser 8² = 64 au lieu de 10² (64/3), ou appliquer deux fois le rapport 2 (200/3).",
+      "difficulty": 3
+    }
+  ]
+}

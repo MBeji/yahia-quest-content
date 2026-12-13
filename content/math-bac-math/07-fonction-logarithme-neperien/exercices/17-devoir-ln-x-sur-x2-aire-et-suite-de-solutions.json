@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : fonction (ln x)/x², aire sous la courbe et suite de solutions d'une équation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Quelles sont les limites de f en 0⁺ et en +∞, et quelles asymptotes en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞ en 0⁺ car 1/x² tend vers +∞ ; 0 en +∞ (asymptote horizontale y = 0)"
+        },
+        {
+          "id": "b",
+          "text": "−∞ en 0⁺ ; +∞ en +∞ car ln x tend vers +∞ : aucune asymptote horizontale"
+        },
+        {
+          "id": "c",
+          "text": "−∞ en 0⁺ (asymptote verticale x = 0) ; 0 en +∞ (asymptote horizontale y = 0)"
+        },
+        {
+          "id": "d",
+          "text": "+∞ en 0⁺ car 1/x² tend vers +∞ ; +∞ en +∞ car ln x tend vers +∞ : aucune asymptote horizontale"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En 0⁺, ln x → −∞ et 1/x² → +∞, donc f(x) = ln x × (1/x²) → −∞ : la droite x = 0 est asymptote verticale. En +∞, (ln x)/x² = ((ln x)/x) × (1/x) → 0 × 0 = 0 par croissances comparées : la droite y = 0 est asymptote horizontale. L'erreur classique : ne regarder que 1/x² en 0⁺ en oubliant le signe de ln x, ou croire que ln x l'emporte sur x² en +∞ (limite +∞) ; les deux erreurs ensemble donnent +∞ aux deux bouts.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Quelles sont les variations de f sur ]0 ; +∞[, et quel est son maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croît sur ]0 ; √e], décroît sur [√e ; +∞[ ; le maximum vaut f(√e) = 1/e"
+        },
+        {
+          "id": "b",
+          "text": "f décroît sur ]0 ; √e], croît sur [√e ; +∞[ ; le minimum vaut f(√e) = 1/(2e)"
+        },
+        {
+          "id": "c",
+          "text": "f croît sur ]0 ; √e], décroît sur [√e ; +∞[ ; le maximum vaut f(√e) = 1/(2e)"
+        },
+        {
+          "id": "d",
+          "text": "f décroît sur ]0 ; √e], croît sur [√e ; +∞[ ; le minimum vaut f(√e) = 1/e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quotient : f′(x) = [(1/x) x² − 2x ln x]/x⁴ = (x − 2x ln x)/x⁴ = (1 − 2 ln x)/x³. Comme x³ > 0, f′ a le signe de 1 − 2 ln x : positif si ln x < 1/2, c'est-à-dire x < √e, négatif ensuite. Le maximum est donc en x = √e, où ln x = 1/2 et x² = e : f(√e) = (1/2)/e = 1/(2e). L'erreur classique : lire 1 − 2 ln x = 0 comme ln x = 1 (on trouve x = e), ou inverser le sens du tableau (et, en prenant ln √e = 1, trouver 1/e au lieu de 1/(2e)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Quelle est la primitive F de f sur ]0 ; +∞[ qui s'écrit sous la forme x ↦ −(a + b ln x)/x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = −(1 + ln x)/x"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = −(ln x)/x"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = −(ln x − 1)/x"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = (ln x)²/(2x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par parties avec u = ln x et v′ = 1/x² (v = −1/x) : ∫ (ln x)/x² dx = −(ln x)/x + ∫ 1/x² dx = −(ln x)/x − 1/x = −(1 + ln x)/x. Vérification en dérivant : −[(1/x) x − (1 + ln x)]/x² = −[1 − 1 − ln x]/x² = (ln x)/x² ✓. L'erreur classique : oublier le terme −1/x issu de la seconde intégrale, ou se tromper de signe sur la constante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour λ > 1, on note A(λ) l'aire, en unités d'aire, du domaine délimité par 𝒞, l'axe des abscisses et les droites x = 1 et x = λ. On admet que F(x) = −(1 + ln x)/x est une primitive de f. Que vaut A(λ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A(λ) = −(1 + ln λ)/λ"
+        },
+        {
+          "id": "b",
+          "text": "A(λ) = (1 + ln λ)/λ − 1"
+        },
+        {
+          "id": "c",
+          "text": "A(λ) = 1 − (ln λ)/λ"
+        },
+        {
+          "id": "d",
+          "text": "A(λ) = 1 − (1 + ln λ)/λ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [1 ; λ], ln x ≥ 0 donc f ≥ 0 et A(λ) = ∫ de 1 à λ de f(x) dx = F(λ) − F(1) = −(1 + ln λ)/λ − (−(1 + 0)/1) = 1 − (1 + ln λ)/λ. Contrôle : A(1) = 1 − 1 = 0, l'aire d'un segment est nulle ✓. L'erreur classique : oublier F(1), ou écrire F(1) − F(λ) en inversant les bornes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour λ > 1, l'aire sous 𝒞 entre x = 1 et x = λ vaut A(λ) = 1 − (1 + ln λ)/λ. Que devient A(λ) quand λ tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A(λ) tend vers 0, puisque f(x) tend vers 0 quand x tend vers +∞ et que l'aire suit f"
+        },
+        {
+          "id": "b",
+          "text": "A(λ) tend vers 1 : l'aire reste finie sur un domaine non borné"
+        },
+        {
+          "id": "c",
+          "text": "A(λ) tend vers +∞ : le domaine est infini, donc son aire aussi"
+        },
+        {
+          "id": "d",
+          "text": "A(λ) tend vers 1/(2e), le maximum de f sur ]0 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(1 + ln λ)/λ = 1/λ + (ln λ)/λ, et chacun des deux termes tend vers 0 (croissances comparées pour le second) : A(λ) → 1 − 0 = 1. L'erreur classique : croire que f(x) → 0 implique A(λ) → 0, ou qu'un domaine non borné a une aire infinie ; ici f décroît assez vite pour que l'aire converge.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. On sait que f est continue, strictement décroissante sur [√e ; +∞[, de maximum f(√e) = 1/(2e), et que lim_{+∞} f = 0. Pour n ≥ 2, comment justifier que l'équation f(x) = 1/(4n) admet une unique solution x_n dans [√e ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue et prend la valeur 1/(2e) puis des valeurs proches de 0 : le théorème des valeurs intermédiaires donne l'existence et l'unicité"
+        },
+        {
+          "id": "b",
+          "text": "f réalise une bijection de [√e ; +∞[ sur ]0 ; 1/(2e)], et 1/(4n) appartient à ]0 ; 1/(2e)[ dès que n ≥ 2"
+        },
+        {
+          "id": "c",
+          "text": "f réalise une bijection de [√e ; +∞[ sur [0 ; 1/(2e)], et 1/(4n) appartient à cet intervalle dès que n ≥ 1"
+        },
+        {
+          "id": "d",
+          "text": "f est strictement croissante sur ]0 ; √e], donc réalise une bijection sur ]−∞ ; 1/(2e)], qui contient tous les 1/(4n)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f est continue et strictement décroissante sur [√e ; +∞[ ; elle réalise donc une bijection de cet intervalle sur ]lim_{+∞} f ; f(√e)] = ]0 ; 1/(2e)]. Le réel 1/(4n) y appartient si 1/(4n) < 1/(2e), c'est-à-dire n > e/2 : c'est vrai pour n ≥ 2, pas pour n = 1, puisque 1/4 > 1/(2e) (car 2e > 4). Donc x_n existe et est unique. L'erreur classique : invoquer le seul théorème des valeurs intermédiaires (qui ne donne pas l'unicité), ou fermer la borne 0, valeur jamais atteinte.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour n ≥ 2, x_n est l'unique solution dans [√e ; +∞[ de f(x) = 1/(4n), et f est strictement décroissante sur [√e ; +∞[. Quel raisonnement établit le sens de variation de la suite (x_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x_n) est strictement décroissante, car 1/(4n) décroît et x_n suit le même sens que 1/(4n)"
+        },
+        {
+          "id": "b",
+          "text": "(x_n) est strictement croissante, car f est croissante sur [√e ; +∞[ et 1/(4n) décroît"
+        },
+        {
+          "id": "c",
+          "text": "(x_n) n'a pas de sens de variation, car f n'est pas monotone sur ]0 ; +∞[ tout entier"
+        },
+        {
+          "id": "d",
+          "text": "(x_n) est strictement croissante : f(x_(n+1)) < f(x_n) et f décroît, donc x_(n+1) > x_n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f est strictement décroissante sur [√e ; +∞[ et f(x_(n+1)) = 1/(4n + 4) < 1/(4n) = f(x_n). Une fonction décroissante inverse les inégalités : f(x_(n+1)) < f(x_n) entraîne x_(n+1) > x_n. La suite est donc strictement croissante. L'erreur classique : transporter directement le sens de variation de 1/(4n) à x_n sans passer par la décroissance de f.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour n ≥ 2, x_n est l'unique solution dans [√e ; +∞[ de f(x) = 1/(4n), et (x_n) est strictement croissante. Quel raisonnement établit la limite de (x_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x_n) tend vers +∞ : une limite finie ℓ > 1 donnerait f(ℓ) = 0, or ln ℓ > 0"
+        },
+        {
+          "id": "b",
+          "text": "(x_n) converge vers √e, point où f est maximale, car la suite croît vers ce point"
+        },
+        {
+          "id": "c",
+          "text": "(x_n) converge vers 1, l'unique réel où f s'annule, puisque f(x_n) tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "(x_n) tend vers +∞, car toute suite croissante tend vers +∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une suite croissante converge ou tend vers +∞. Si x_n → ℓ fini, la continuité de f donne f(ℓ) = lim f(x_n) = lim 1/(4n) = 0, soit ln ℓ = 0 et ℓ = 1 ; or x_n ≥ x_2 > √e > 1 donc ℓ > 1 : contradiction. Donc x_n → +∞. L'erreur classique : affirmer qu'une suite croissante tend vers +∞ sans exclure la convergence, ou placer la limite en 1 sans vérifier qu'elle est dans l'intervalle où vivent les x_n.",
+      "difficulty": 3
+    }
+  ]
+}

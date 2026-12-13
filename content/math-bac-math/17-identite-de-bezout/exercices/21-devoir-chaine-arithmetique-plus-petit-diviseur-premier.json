@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : chaîne arithmétique, binôme, Bézout et plus petit diviseur premier",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "On cherche un entier n ≥ 2 tel que n divise 2^n − 1 (hypothèse H). Que peut-on dire de la parité de n, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n est impair : 2^n − 1 est impair et n le divise"
+        },
+        {
+          "id": "b",
+          "text": "n est pair : 2^n − 1 est divisible par 2"
+        },
+        {
+          "id": "c",
+          "text": "n est impair : 2^n est pair, donc n ne le divise pas"
+        },
+        {
+          "id": "d",
+          "text": "on ne peut rien dire : la parité de n est libre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour n ≥ 1, 2^n est pair, donc 2^n − 1 est impair. Un diviseur d'un entier impair est impair, donc n est impair ✓. Contrôle : n = 4 ne divise pas 2^4 − 1 = 15. L'erreur classique est de confondre 2^n et 2^n − 1 : n ne divise pas 2^n, mais c'est de 2^n − 1 qu'il s'agit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sous l'hypothèse H (n ≥ 2 divise 2^n − 1), soit p le plus petit diviseur premier de n. Que vaut le reste de 2^n modulo p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "p − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p divise n, qui divise 2^n − 1 ; donc p divise 2^n − 1, soit 2^n ≡ 1 (mod p) ✓. Le reste est 1, et non 0 : p ne divise pas 2^n, puisque p divise n, qui est impair. L'erreur classique est de confondre « p divise 2^n − 1 » avec « p divise 2^n ».",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour p premier, p divise C_p^k lorsque 1 ≤ k ≤ p − 1 (résultat admis). En écrivant 2^p = (1 + 1)^p avec la formule du binôme, quelle congruence obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2^p ≡ −2 (mod p)"
+        },
+        {
+          "id": "b",
+          "text": "2^p ≡ 0 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "2^p ≡ 1 (mod p)"
+        },
+        {
+          "id": "d",
+          "text": "2^p ≡ 2 (mod p)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(1 + 1)^p = Σ C_p^k, de k = 0 à p. Les termes avec 1 ≤ k ≤ p − 1 sont multiples de p ; il reste C_p^0 + C_p^p = 1 + 1 = 2. Donc 2^p ≡ 2 (mod p) ✓. Contrôle avec p = 5 : 2^5 = 32 = 6 × 5 + 2 ✓. L'erreur classique est de croire que tous les termes s'annulent modulo p, y compris les deux extrêmes, ce qui donnerait 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec p premier impair et 2^p ≡ 2 (mod p), quelle conclusion tire-t-on, et sur quelle justification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2^(p−1) ≡ 1 (mod p), car p divise 2(2^(p−1) − 1) et p ∧ 2 = 1"
+        },
+        {
+          "id": "b",
+          "text": "2^(p−1) ≡ 1 (mod p), car on peut toujours simplifier une congruence par 2"
+        },
+        {
+          "id": "c",
+          "text": "2^(p−1) ≡ 2 (mod p), car on a simplifié sans changer le second membre"
+        },
+        {
+          "id": "d",
+          "text": "2^(p−1) ≡ 0 (mod p), car p divise 2^p"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2^p ≡ 2 signifie que p divise 2^p − 2 = 2(2^(p−1) − 1). Comme p est impair et premier, p ∧ 2 = 1 et le lemme de Gauss donne p | 2^(p−1) − 1 ✓. La condition p ∧ 2 = 1 est indispensable : modulo 4, 2 × 2 ≡ 2 × 0 mais 2 ≢ 0. L'erreur classique est de simplifier une congruence par un facteur sans vérifier qu'il est premier avec le module.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche un entier n ≥ 2 qui divise 3^n − 1 ; p est le plus petit diviseur premier de n. Pour quel nombre premier p la congruence 1 ≡ 3 (mod p) est-elle vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p = 5 : 1 ≡ 3 (mod 5) est vraie"
+        },
+        {
+          "id": "b",
+          "text": "p = 3 : 1 ≡ 3 (mod 3) est vraie"
+        },
+        {
+          "id": "c",
+          "text": "p = 2 : 1 ≡ 3 (mod 2) est vraie"
+        },
+        {
+          "id": "d",
+          "text": "aucun p : 1 ≡ 3 (mod p) est toujours fausse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 ≡ 3 (mod p) signifie p | 2, donc p = 2 ✓. Contrôle : n = 2 divise 3² − 1 = 8, et n = 4 divise 3⁴ − 1 = 80. Modulo 3 ou 5, 1 ≡ 3 est fausse (3 − 1 = 2 n'est divisible ni par 3 ni par 5). L'erreur classique est de croire que 1 ≡ 3 (mod p) n'est jamais vraie, en oubliant le plus petit nombre premier p = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sous l'hypothèse H (n ≥ 2 divise 2^n − 1), n est impair et p est son plus petit diviseur premier, donc p est impair. Que vaut n ∧ (p − 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "un nombre premier impair strictement inférieur à p"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut pas p, car p ne divise pas p − 1. Elle ne vaut pas 3 : 3 diviserait n et p − 1, donc 3 ≤ p − 1 < p, ce que la minimalité de p interdit. Enfin un nombre premier impair strictement inférieur à p ne peut pas diviser n, puisque p est le plus petit diviseur premier de n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sous l'hypothèse H (n ≥ 2 divise 2^n − 1), p étant le plus petit diviseur premier de n (donc 2^n ≡ 1 et 2^(p−1) ≡ 1 modulo p), on a n ∧ (p − 1) = 1 ; on admet qu'il existe des entiers u ≥ 1 et w ≥ 0 tels que nu − (p − 1)w = 1. En calculant 2^(nu) modulo p de deux façons, à quelle égalité parvient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ≡ −1 (mod p)"
+        },
+        {
+          "id": "b",
+          "text": "2 ≡ 0 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "1 ≡ 2 (mod p)"
+        },
+        {
+          "id": "d",
+          "text": "2^(p−1) ≡ 2 (mod p)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Première façon : 2^(nu) = (2^n)^u ≡ 1^u = 1 (mod p). Seconde façon : 2^(nu) = 2^(1 + (p−1)w) = 2 × (2^(p−1))^w ≡ 2 × 1 = 2 (mod p). On obtient 1 ≡ 2 (mod p), donc p divise 1 : impossible ✓. L'hypothèse H est donc fausse : aucun entier n ≥ 2 ne divise 2^n − 1. L'erreur classique est d'oublier de remplacer 2^(p−1) par 1 dans la seconde façon.",
+      "difficulty": 3
+    }
+  ]
+}

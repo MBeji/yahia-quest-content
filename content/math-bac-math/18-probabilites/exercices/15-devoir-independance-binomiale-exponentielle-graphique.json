@@ -1,0 +1,202 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : événements indépendants, loi binomiale et loi exponentielle lue sur un graphique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Un jour donné, dans une serre, le détecteur d'humidité se déclenche (événement A) avec la probabilité 0,6 et le détecteur de gel (événement B) avec la probabilité 0,25. Les deux événements sont indépendants. Que vaut p(A ∩ B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,15"
+        },
+        {
+          "id": "b",
+          "text": "0,35"
+        },
+        {
+          "id": "c",
+          "text": "0,45"
+        },
+        {
+          "id": "d",
+          "text": "0,85"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A et B sont indépendants, donc p(A ∩ B) = p(A) × p(B) = 0,6 × 0,25 = 0,15 ✓. Contrôle : 0,15 est inférieur à chacune des deux probabilités, comme il se doit pour une intersection. L'erreur classique est d'additionner (0,85) ou de soustraire (0,35) au lieu de multiplier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un jour donné, dans une serre, le détecteur d'humidité se déclenche (événement A) avec la probabilité 0,6 et le détecteur de gel (événement B) avec la probabilité 0,25, les deux événements étant indépendants. Quelle est la probabilité qu'au moins un des deux se déclenche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,45"
+        },
+        {
+          "id": "b",
+          "text": "0,6"
+        },
+        {
+          "id": "c",
+          "text": "0,7"
+        },
+        {
+          "id": "d",
+          "text": "0,85"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A et B ne sont pas incompatibles : ils peuvent se produire ensemble. On corrige le double comptage : p(A ∪ B) = p(A) + p(B) − p(A ∩ B) = 0,6 + 0,25 − 0,15 = 0,7 ✓. Contrôle par le contraire : p(aucun) = 0,4 × 0,75 = 0,3 et 1 − 0,3 = 0,7 ✓. L'erreur classique est de traiter A et B comme disjoints et d'écrire 0,6 + 0,25 = 0,85.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un jour donné, dans une serre, le détecteur d'humidité se déclenche (événement A) avec la probabilité 0,6 et le détecteur de gel (événement B) avec la probabilité 0,25, les deux événements étant indépendants. Quelle est la probabilité qu'exactement un des deux se déclenche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,45"
+        },
+        {
+          "id": "b",
+          "text": "0,55"
+        },
+        {
+          "id": "c",
+          "text": "0,7"
+        },
+        {
+          "id": "d",
+          "text": "0,85"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cas A sans B : 0,6 × 0,75 = 0,45. Cas B sans A : 0,4 × 0,25 = 0,1. Les deux cas sont incompatibles, donc la somme vaut 0,55 ✓. Contrôle : p(A ∪ B) − p(A ∩ B) = 0,7 − 0,15 = 0,55 ✓. L'erreur classique est de répondre p(A ∪ B) = 0,7, qui compte aussi le cas où les deux se déclenchent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque jour, au moins un des deux détecteurs se déclenche avec la probabilité 0,7, et les jours sont indépendants. Sur 4 jours, X est le nombre de jours où cela se produit. Quelle est l'espérance E(X) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,7"
+        },
+        {
+          "id": "b",
+          "text": "1,2"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "2,8"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "X suit la loi binomiale B(4 ; 0,7), donc E(X) = np = 4 × 0,7 = 2,8 ✓. Contrôle : sur 4 jours, avec 7 chances sur 10 de succès chaque jour, on attend un peu moins de 3 jours. L'erreur classique est de prendre la probabilité d'échec (4 × 0,3 = 1,2) ou de ne pas multiplier par n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphique donne la densité f de la durée de vie T, en années, d'un composant ; f est la densité d'une loi exponentielle de paramètre λ. Quelle est la valeur de λ ? <svg viewBox=\"0 0 300 200\"><g stroke=\"#cbd5e1\" stroke-width=\"1\"><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"170\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"170\"/><line x1=\"220\" y1=\"25\" x2=\"220\" y2=\"170\"/><line x1=\"40\" y1=\"107.5\" x2=\"280\" y2=\"107.5\"/><line x1=\"40\" y1=\"45.0\" x2=\"280\" y2=\"45.0\"/></g><path d=\"M40 170 H285\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M285 170 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M40 175 V20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M40 20 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><polyline points=\"40.0,45.0 55.0,72.6 70.0,94.2 85.0,111.0 100.0,124.0 115.0,134.2 130.0,142.1 145.0,148.3 160.0,153.1 175.0,156.8 190.0,159.7 205.0,162.0 220.0,163.8 235.0,165.2 250.0,166.2 265.0,167.1 280.0,167.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><g font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"100\" y=\"185\" text-anchor=\"middle\">2</text><text x=\"160\" y=\"185\" text-anchor=\"middle\">4</text><text x=\"220\" y=\"185\" text-anchor=\"middle\">6</text><text x=\"35\" y=\"111.5\" text-anchor=\"end\">0,25</text><text x=\"35\" y=\"49.0\" text-anchor=\"end\">0,5</text><text x=\"278\" y=\"164\" text-anchor=\"end\">t</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,18"
+        },
+        {
+          "id": "b",
+          "text": "0,25"
+        },
+        {
+          "id": "c",
+          "text": "0,5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour la loi exponentielle, f(t) = λe^(−λt), donc f(0) = λ. La courbe coupe l'axe des ordonnées à la graduation 0,5, d'où λ = 0,5 ✓. Contrôle : la courbe décroît de moitié environ tous les 1,4 an (ln 2 / 0,5), ce que le tracé confirme. L'erreur classique est de lire la valeur de f en un autre point que 0 (0,18 vers t = 2) ou de confondre λ avec la durée moyenne 1/λ = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. On installe quatre composants indépendants de ce type ; le nombre Y de ceux qui durent au moins 4 ans suit alors une loi binomiale. Quelle est l'espérance E(Y) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−2)"
+        },
+        {
+          "id": "b",
+          "text": "4e^(−2)"
+        },
+        {
+          "id": "c",
+          "text": "4(1 − e^(−2))"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un composant dure au moins 4 ans avec la probabilité p = e^(−0,5 × 4) = e^(−2), donc Y suit B(4 ; e^(−2)) et E(Y) = np = 4e^(−2) ✓. Contrôle : 4e^(−2) ≈ 0,54 : sur quatre composants, un peu plus d'un demi en moyenne dure au moins 4 ans, ce qui est cohérent avec p ≈ 0,135. L'erreur classique est de donner p sans multiplier par n (e^(−2)), de prendre la probabilité contraire 4(1 − e^(−2)), ou de multiplier n par la durée (16).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque jour, au moins un détecteur d'une serre se déclenche avec la probabilité 0,7 ; les jours sont indépendants. Sur 4 jours, quelle est la probabilité qu'il y ait exactement 3 jours avec un déclenchement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,1029"
+        },
+        {
+          "id": "b",
+          "text": "0,0756"
+        },
+        {
+          "id": "c",
+          "text": "0,2401"
+        },
+        {
+          "id": "d",
+          "text": "0,4116"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nombre de jours avec déclenchement suit B(4 ; 0,7), donc p(X = 3) = C_4^3 × 0,7³ × 0,3 = 4 × 0,343 × 0,3 = 0,4116 ✓. Contrôle : 4 × 0,343 = 1,372 et 1,372 × 0,3 = 0,4116. L'erreur classique est d'oublier le coefficient 4 (0,1029), d'échanger les exposants (4 × 0,7 × 0,3³ = 0,0756) ou de confondre avec quatre déclenchements (0,7^4 = 0,2401).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. On cherche le réel t tel que p(T ≥ t) = 1/4. Quelle est sa valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ln 4"
+        },
+        {
+          "id": "b",
+          "text": "0,5 ln 4"
+        },
+        {
+          "id": "c",
+          "text": "ln 4"
+        },
+        {
+          "id": "d",
+          "text": "2 ln(4/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(T ≥ t) = e^(−0,5t) = 1/4 équivaut à −0,5t = ln(1/4) = −ln 4, donc t = ln 4 / 0,5 = 2 ln 4 ✓. Contrôle : e^(−0,5 × 2 ln 4) = e^(−ln 4) = 1/4 ✓. L'erreur classique est d'oublier de diviser par λ (ln 4), de multiplier par λ au lieu de diviser (0,5 ln 4), ou de résoudre p(T ≤ t) = 1/4 au lieu de p(T ≥ t) = 1/4 (e^(−0,5t) = 3/4, soit 2 ln(4/3)).",
+      "difficulty": 3
+    }
+  ]
+}

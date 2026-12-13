@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : famille de fonctions x + ln x − n, suite de racines et encadrement par accroissements finis",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. Quelles sont les variations de f_n sur ]0 ; +∞[ et ses limites aux bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f_n est strictement croissante ; sa limite est −n en 0⁺ (car ln 0 = 0), et +∞ en +∞"
+        },
+        {
+          "id": "b",
+          "text": "f_n est strictement croissante, car f_n′(x) = 1 + 1/x > 0 ; limite −∞ en 0⁺ et +∞ en +∞"
+        },
+        {
+          "id": "c",
+          "text": "f_n n'est pas monotone : f_n′(x) = 1 − 1/x change de signe en x = 1, d'où un minimum"
+        },
+        {
+          "id": "d",
+          "text": "f_n est strictement croissante ; sa limite est +∞ en 0⁺ comme en +∞, car ln x tend vers +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f_n′(x) = 1 + 1/x > 0 pour x > 0 : f_n est strictement croissante. En 0⁺, x → 0 et ln x → −∞, donc f_n(x) → −∞ ; en +∞, x + ln x → +∞. Contrôle : une fonction croissante qui part de −∞ et arrive à +∞ prend toutes les valeurs réelles. L'erreur classique : dériver ln x en −1/x, ou traiter ln 0 comme une valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. Comment justifier que, pour tout n ≥ 1, l'équation f_n(x) = 0 possède une unique solution a_n dans ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f_n est continue, de limites de signes contraires aux bornes : le théorème des valeurs intermédiaires donne une solution, et elle est unique automatiquement"
+        },
+        {
+          "id": "b",
+          "text": "f_n est dérivable sur ]0 ; +∞[, donc l'équation f_n(x) = 0 a au plus une solution"
+        },
+        {
+          "id": "c",
+          "text": "f_n(1) = 1 − n et f_n(n) = ln n sont de signes contraires, donc il y a exactement une solution entre 1 et n"
+        },
+        {
+          "id": "d",
+          "text": "f_n est continue et strictement croissante sur ]0 ; +∞[, et réalise une bijection de ]0 ; +∞[ sur ℝ, dont 0 a un unique antécédent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f_n est continue et strictement croissante sur l'intervalle ]0 ; +∞[ ; avec les limites −∞ et +∞, elle réalise une bijection de ]0 ; +∞[ sur ℝ. Le réel 0 a donc un unique antécédent a_n. L'erreur classique : n'invoquer que le théorème des valeurs intermédiaires, qui assure l'existence mais jamais l'unicité (il faut la stricte monotonie).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. Pour tout n ≥ 1, on note a_n l'unique solution de f_n(x) = 0, et f_(n+1)(x) = f_n(x) − 1. Quel raisonnement montre que (a_n) est strictement croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f_(n+1)(a_n) = f_n(a_n) − 1 = −1 < 0 = f_(n+1)(a_(n+1)) et f_(n+1) est strictement croissante, donc a_n < a_(n+1)"
+        },
+        {
+          "id": "b",
+          "text": "f_(n+1)(a_n) = f_n(a_n) + 1 = 1 > 0 = f_(n+1)(a_(n+1)) et f_(n+1) est strictement croissante, donc a_n > a_(n+1)"
+        },
+        {
+          "id": "c",
+          "text": "f_(n+1)(x) < f_n(x) : la courbe descend quand n augmente, donc la racine se déplace vers la gauche et (a_n) décroît"
+        },
+        {
+          "id": "d",
+          "text": "a_n = n − ln a_n et n augmente de 1 à chaque rang, donc a_n augmente"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On évalue f_(n+1) en a_n : f_(n+1)(a_n) = f_n(a_n) − 1 = −1, tandis que f_(n+1)(a_(n+1)) = 0. Comme f_(n+1) est strictement croissante, f_(n+1)(a_n) < f_(n+1)(a_(n+1)) entraîne a_n < a_(n+1). L'erreur classique : se tromper du signe de la translation, ou croire qu'une courbe qui descend déplace sa racine vers la gauche (elle la déplace vers la droite, pour une fonction croissante).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. (a_n) est strictement croissante, avec f_n(a_n) = 0. Quelle justification établit la limite de (a_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(a_n) est croissante et majorée par n, donc elle converge vers un réel ℓ, toute suite croissante majorée convergeant"
+        },
+        {
+          "id": "b",
+          "text": "+∞, car (a_n) est croissante et toute suite croissante tend vers +∞ quand n augmente"
+        },
+        {
+          "id": "c",
+          "text": "+∞ : si (a_n) était majorée par M, on aurait n ≤ M + ln M pour tout n, absurde"
+        },
+        {
+          "id": "d",
+          "text": "+∞, car a_n = n − ln a_n et ln a_n tend vers −∞ quand n augmente"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une suite croissante converge ou tend vers +∞. De f_n(a_n) = 0 on tire n = a_n + ln a_n. Si a_n ≤ M pour tout n, alors n ≤ M + ln M pour tout n, ce qui est faux dès que n > M + ln M. Donc (a_n) n'est pas majorée et tend vers +∞. L'erreur classique : conclure qu'une suite croissante tend vers +∞, ou croire que ln a_n tend vers −∞ alors que ln a_n ≥ 0 puisque a_n ≥ 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. On sait que a_n est l'unique solution de f_n(x) = 0 et que 1 ≤ a_n ≤ n. Quel encadrement de a_n en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n − 1 ≤ a_n ≤ n, car a_n = n − ln a_n et ln a_n est compris entre 0 et 1"
+        },
+        {
+          "id": "b",
+          "text": "n ≤ a_n ≤ n + ln n, car a_n = n + ln a_n avec 0 ≤ ln a_n ≤ ln n"
+        },
+        {
+          "id": "c",
+          "text": "n − ln n ≤ a_n ≤ n, car a_n = n − ln a_n avec 0 ≤ ln a_n ≤ ln n"
+        },
+        {
+          "id": "d",
+          "text": "n ≤ a_n ≤ n + 1, car a_n = n + ln a_n avec 0 ≤ ln a_n ≤ 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De f_n(a_n) = 0, a_n = n − ln a_n. Comme 1 ≤ a_n ≤ n, 0 ≤ ln a_n ≤ ln n. Donc n − ln n ≤ n − ln a_n ≤ n, c'est-à-dire n − ln n ≤ a_n ≤ n. L'erreur classique : se tromper du signe de ln a_n dans a_n = n − ln a_n, ou majorer ln a_n par 1 au lieu de ln n, ou cumuler les deux (a_n = n + ln a_n avec ln a_n ≤ 1 donne n ≤ a_n ≤ n + 1, faux dès n = 2 puisque a_n < n).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. Pour tout n ≥ 2, on a n − ln n ≤ a_n ≤ n. Quelle rédaction établit la limite de a_n/n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En divisant par n : 1 − (ln n)/n ≤ a_n/n ≤ 1, et (ln n)/n → 0 ; gendarmes : lim a_n/n = 1"
+        },
+        {
+          "id": "b",
+          "text": "a_n ≤ n donne a_n/n ≤ 1, et comme a_n tend vers +∞, la limite de a_n/n est 1"
+        },
+        {
+          "id": "c",
+          "text": "a_n et n tendent tous deux vers +∞ : le quotient de deux limites infinies tend vers 1"
+        },
+        {
+          "id": "d",
+          "text": "En divisant par n : 1 − (ln n)/n ≤ a_n/n ≤ 1 ; (ln n)/n tend vers +∞, donc a_n/n tend vers 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Diviser n − ln n ≤ a_n ≤ n par n > 0 donne 1 − (ln n)/n ≤ a_n/n ≤ 1. Par croissances comparées (ln n)/n → 0, donc les deux bornes tendent vers 1 et le théorème des gendarmes conclut lim a_n/n = 1. L'erreur classique : conclure à partir d'une seule borne, ou d'un quotient de deux limites infinies (forme indéterminée), sans l'encadrement qui justifie la limite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. On a n − a_n = ln a_n pour tout n. On applique l'inégalité des accroissements finis à la fonction ln sur [a_n ; n], où 1/n ≤ 1/x ≤ 1/a_n. Quel encadrement de ln n − ln a_n obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ln a_n)/a_n ≤ ln n − ln a_n ≤ (ln a_n)/n"
+        },
+        {
+          "id": "b",
+          "text": "1/n ≤ ln n − ln a_n ≤ 1/a_n"
+        },
+        {
+          "id": "c",
+          "text": "a_n ln a_n ≤ ln n − ln a_n ≤ n ln a_n"
+        },
+        {
+          "id": "d",
+          "text": "(ln a_n)/n ≤ ln n − ln a_n ≤ (ln a_n)/a_n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [a_n ; n], la dérivée de ln vérifie 1/n ≤ ln′(x) ≤ 1/a_n. L'inégalité des accroissements finis donne (n − a_n)/n ≤ ln n − ln a_n ≤ (n − a_n)/a_n. Or n − a_n = ln a_n, d'où (ln a_n)/n ≤ ln n − ln a_n ≤ (ln a_n)/a_n. L'erreur classique : oublier de multiplier les bornes de la dérivée par la longueur n − a_n de l'intervalle, ou intervertir les deux bornes (comme a_n ≤ n, 1/n ≤ 1/a_n).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. Pour n ≥ 2, on a n − a_n = ln a_n et 0 ≤ ln n − ln a_n ≤ (ln a_n)/a_n, avec ln a_n ≤ ln n et a_n → +∞. Quelle est la limite de (n − a_n)/(ln n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(n − a_n)/(ln n) = (ln a_n)/(ln n) = 1 − (ln n − ln a_n)/(ln n). Or 0 ≤ (ln n − ln a_n)/(ln n) ≤ (ln a_n)/(a_n ln n) ≤ 1/a_n, car ln a_n ≤ ln n ; comme a_n → +∞, ce majorant tend vers 0 et le quotient aussi, par gendarmes. Donc (n − a_n)/(ln n) → 1 − 0 = 1. L'erreur classique : confondre la différence ln n − ln a_n, qui tend vers 0, avec le rapport (n − a_n)/(ln n) ; ici n − a_n = ln a_n et ln n tendent tous deux vers +∞ et leur rapport tend vers 1.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : famille d'équations y′ − y = −n, racines des solutions et comportement d'une suite",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Pour tout entier n ≥ 2, on considère l'équation différentielle (Eₙ) : y′ − y = −n, et on note fₙ la solution de (Eₙ) qui vérifie fₙ(0) = 1. Quelle est l'expression de fₙ(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fₙ(x) = n − (n − 1)e^x"
+        },
+        {
+          "id": "b",
+          "text": "fₙ(x) = (n + 1)e^x − n"
+        },
+        {
+          "id": "c",
+          "text": "fₙ(x) = (n + 1)e^(−x) − n"
+        },
+        {
+          "id": "d",
+          "text": "fₙ(x) = n − (n − 1)e^(−x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit (Eₙ) sous la forme y′ = y − n, avec a = 1 et b = −n : la solution constante est −b/a = n et les solutions sont x ↦ ke^x + n. La condition fₙ(0) = k + n = 1 donne k = 1 − n, donc fₙ(x) = n − (n − 1)e^x ✓. Contrôle : fₙ′(x) − fₙ(x) = −(n − 1)e^x − n + (n − 1)e^x = −n ✓. Pièges courants : prendre la constante égale à b/a = −n (on trouve (n + 1)e^x − n), changer le signe de l'exposant (on trouve n − (n − 1)e^(−x)), ou cumuler les deux erreurs (on trouve (n + 1)e^(−x) − n).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 2, fₙ(x) = n − (n − 1)e^x pour tout réel x. Quel est le tableau de variation de fₙ sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "strictement croissante sur ℝ, de la limite −∞ en −∞ à la limite n en +∞"
+        },
+        {
+          "id": "b",
+          "text": "strictement décroissante sur ℝ, de la limite n en −∞ à la limite −∞ en +∞"
+        },
+        {
+          "id": "c",
+          "text": "strictement décroissante sur ℝ, de la limite +∞ en −∞ à la limite n en +∞"
+        },
+        {
+          "id": "d",
+          "text": "strictement décroissante sur ℝ, de la limite 1 en −∞ à la limite −∞ en +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive : fₙ′(x) = −(n − 1)e^x < 0 car n − 1 > 0 et e^x > 0, donc fₙ est strictement décroissante. En −∞, e^x → 0, donc fₙ(x) → n. En +∞, e^x → +∞ et n − 1 > 0, donc fₙ(x) → −∞ ✓. Pièges courants : lire le signe de la dérivée à l'envers, échanger les limites en −∞ et en +∞, ou confondre la valeur fₙ(0) = 1 avec une limite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 2, fₙ(x) = n − (n − 1)e^x est continue et strictement décroissante sur ℝ, de la limite n en −∞ à la limite −∞ en +∞. Elle s'annule donc une seule fois, en un réel noté xₙ. Que vaut xₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "xₙ = ln((n − 1)/n)"
+        },
+        {
+          "id": "b",
+          "text": "xₙ = ln n"
+        },
+        {
+          "id": "c",
+          "text": "xₙ = ln(n/(n − 1))"
+        },
+        {
+          "id": "d",
+          "text": "xₙ = (ln n)/(n − 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation fₙ(x) = 0 s'écrit (n − 1)e^x = n, donc e^x = n/(n − 1), et en composant par ln : xₙ = ln(n/(n − 1)) = ln n − ln(n − 1) ✓. Pièges courants : inverser le quotient (on trouve ln((n − 1)/n), un nombre négatif), oublier le facteur n − 1 (on trouve ln n), ou appliquer ln au seul numérateur avant de diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 2, la solution fₙ de (Eₙ) s'annule en xₙ = ln(n/(n − 1)). Pour quel entier n la courbe de fₙ coupe-t-elle l'axe des abscisses au point d'abscisse ln(4/3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 3"
+        },
+        {
+          "id": "b",
+          "text": "n = 5"
+        },
+        {
+          "id": "c",
+          "text": "n = 12"
+        },
+        {
+          "id": "d",
+          "text": "n = 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut n/(n − 1) = 4/3, soit 3n = 4(n − 1), donc 3n = 4n − 4 et n = 4 ✓. Contrôle : 4/(4 − 1) = 4/3. Pièges courants : lire le 3 comme valeur de n, ou le 4 comme valeur de n − 1 (on trouve 5), ou multiplier les deux entiers du quotient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 2, fₙ(x) = n − (n − 1)e^x est strictement décroissante sur ℝ et s'annule en xₙ = ln(n/(n − 1)), avec xₙ > 0. On admet que fₙ₊₁(x) − fₙ(x) = 1 − e^x pour tout réel x. Quel est le signe de fₙ₊₁(xₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "strictement négatif : fₙ₊₁(xₙ) = 1 − e^(xₙ) < 0 car xₙ > 0"
+        },
+        {
+          "id": "b",
+          "text": "nul : xₙ annule fₙ, donc aussi fₙ₊₁"
+        },
+        {
+          "id": "c",
+          "text": "strictement positif : fₙ₊₁(xₙ) = e^(xₙ) − 1 > 0 car xₙ > 0"
+        },
+        {
+          "id": "d",
+          "text": "on ne peut pas conclure sans connaître la valeur de n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On évalue la relation en xₙ : fₙ₊₁(xₙ) = fₙ(xₙ) + 1 − e^(xₙ) = 0 + 1 − e^(xₙ). Comme xₙ > 0, e^(xₙ) > 1, donc fₙ₊₁(xₙ) < 0 ✓. Pièges courants : croire que la racine de fₙ est aussi racine de fₙ₊₁ (les deux fonctions sont différentes), inverser le signe de 1 − e^(xₙ), ou penser que le signe dépend de n alors que la relation est valable pour tout n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 2, fₙ₊₁ est strictement décroissante, fₙ₊₁(xₙ₊₁) = 0, fₙ₊₁(xₙ) < 0 et xₙ > 0. Que peut-on conclure pour la suite (xₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(xₙ) est strictement croissante et majorée par ln 2, donc convergente"
+        },
+        {
+          "id": "b",
+          "text": "(xₙ) est strictement décroissante et minorée par 0, donc convergente"
+        },
+        {
+          "id": "c",
+          "text": "(xₙ) est constante, car fₙ(xₙ) = fₙ₊₁(xₙ₊₁) = 0"
+        },
+        {
+          "id": "d",
+          "text": "(xₙ) est strictement décroissante, mais on ne peut pas affirmer qu'elle converge"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a fₙ₊₁(xₙ) < 0 = fₙ₊₁(xₙ₊₁). Comme fₙ₊₁ est strictement décroissante, une valeur plus petite correspond à un antécédent plus grand : xₙ > xₙ₊₁. La suite (xₙ) est donc strictement décroissante ; étant minorée par 0, elle converge ✓ (théorème de la limite monotone). Pièges courants : oublier que la fonction est décroissante et lire xₙ < xₙ₊₁, conclure à la constance parce que les deux fonctions s'annulent (en des points différents), ou ne pas utiliser le minorant 0 pour la convergence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 2, xₙ = ln(n/(n − 1)). On rappelle que lim_{X→1} (ln X)/(X − 1) = 1. Quelle est la limite de n·xₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "ln 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Posons Xₙ = n/(n − 1), qui tend vers 1, avec Xₙ − 1 = 1/(n − 1). Alors n·xₙ = n ln Xₙ = (n/(n − 1)) × (ln Xₙ)/(Xₙ − 1). Or n/(n − 1) → 1 et (ln Xₙ)/(Xₙ − 1) → 1, donc n·xₙ → 1 ✓. Pièges courants : conclure 0 parce que xₙ → 0, alors que le facteur n tend vers +∞ (forme indéterminée +∞ × 0), conclure +∞ en ne regardant que le facteur n, ou garder la première valeur x₂ = ln 2.",
+      "difficulty": 3
+    }
+  ]
+}

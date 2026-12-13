@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : fonction x² ln x, aire sous la courbe et suite d'intégrales par parties",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = x² ln x si x > 0 et f(0) = 0, de courbe 𝒞. Quelle est la limite de f(x) quand x tend vers 0⁺, et que conclut-on pour f en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite est la forme indéterminée 0 × (−∞), qui ne se lève pas : f n'est pas continue en 0"
+        },
+        {
+          "id": "b",
+          "text": "La limite vaut 0 par croissances comparées, comme f(0) : f est continue à droite en 0"
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut −∞ car ln x tend vers −∞ : f n'est pas continue en 0"
+        },
+        {
+          "id": "d",
+          "text": "La limite vaut f(0) = 0 car ln 0 = 0 : f est continue en 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x > 0, x² ln x = x × (x ln x), et lim_{x→0⁺} x ln x = 0 par croissances comparées ; donc f(x) → 0 = f(0) et f est continue à droite en 0. La forme 0 × (−∞) est indéterminée, mais ici le théorème de croissances comparées la lève. L'erreur classique : lire ln 0 comme une valeur (ln n'est pas défini en 0) ou conclure −∞ en oubliant que x² tend vers 0 plus vite que ln x ne diverge.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = x² ln x si x > 0 et f(0) = 0, de courbe 𝒞. Que peut-on dire de la dérivabilité à droite de f en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f n'est pas dérivable à droite en 0 : on ne peut pas calculer f′_d(0), car l'expression de f′(x) obtenue pour x > 0 est une forme indéterminée en 0"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas dérivable à droite en 0 : le taux d'accroissement x ln x tend vers −∞, donc 𝒞 admet une demi-tangente verticale à l'origine"
+        },
+        {
+          "id": "c",
+          "text": "f n'est pas dérivable à droite en 0 puisque la fonction ln n'est pas définie en 0, et que f(x) est écrit à l'aide de ln x"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable à droite en 0, avec f′_d(0) = 0 : le taux (f(x) − f(0))/x = x ln x tend vers 0, d'où une demi-tangente horizontale"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivabilité en 0 se lit sur le taux d'accroissement, pas sur la formule de f′(x) : (f(x) − f(0))/(x − 0) = x² ln x / x = x ln x pour x > 0. Or x ln x → 0 quand x → 0⁺ (croissances comparées) : la limite est finie : f est donc dérivable à droite en 0, avec f′_d(0) = 0 ; la courbe a en l'origine une demi-tangente horizontale. L'erreur classique : renoncer parce que la formule de f′(x) est indéterminée en 0, alors que la définition par le taux d'accroissement tranche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = x² ln x si x > 0 et f(0) = 0, de courbe 𝒞. On admet que f est dérivable sur ]0 ; +∞[. Quelle est sa dérivée sur cet intervalle, et pour quelle valeur de x s'annule-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = x(2 ln x + 1), qui s'annule en x = e^(−1/2)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 2x ln x, qui s'annule en x = 1"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = x(2 ln x + 1), qui s'annule en x = e^(1/2)"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 2x + 1/x, qui ne s'annule jamais sur ]0 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Produit u v avec u = x², v = ln x : f′(x) = 2x ln x + x² × (1/x) = 2x ln x + x = x(2 ln x + 1). Comme x > 0, f′(x) = 0 équivaut à ln x = −1/2, soit x = e^(−1/2). Vérification : en x = e^(−1/2), 2 ln x + 1 = −1 + 1 = 0 ✓. L'erreur classique : oublier le second terme du produit, ou dériver chaque facteur séparément puis additionner.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = x² ln x si x > 0 et f(0) = 0, de courbe 𝒞. On a f′(x) = x(2 ln x + 1) sur ]0 ; +∞[. Quel est le minimum de f sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/e, atteint en x = e^(−1/2)"
+        },
+        {
+          "id": "b",
+          "text": "1/(2e), atteint en x = e^(−1/2)"
+        },
+        {
+          "id": "c",
+          "text": "−1/(2e), atteint en x = e^(−1/2)"
+        },
+        {
+          "id": "d",
+          "text": "−1/(2√e), atteint en x = e^(−1/2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le signe de f′ est celui de 2 ln x + 1 : négatif pour x < e^(−1/2), positif au-delà. f décroît de f(0) = 0 jusqu'à x = e^(−1/2) puis croît : c'est le minimum. Sa valeur : x² = e^(−1) et ln x = −1/2, donc f(e^(−1/2)) = e^(−1) × (−1/2) = −1/(2e). L'erreur classique : remplacer ln x par −1 au lieu de −1/2, ou écrire x au lieu de x² dans la valeur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = x² ln x si x > 0 et f(0) = 0, de courbe 𝒞. Quelle est une primitive de f sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = (x³/3) ln x − x²/3"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = (x³/3) ln x + x³/9"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = (x³/3) ln x − x³/9"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = (x³/3) ln x + x²/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par parties avec u = ln x et v′ = x² (v = x³/3) : ∫ x² ln x dx = (x³/3) ln x − ∫ (x³/3)(1/x) dx = (x³/3) ln x − ∫ x²/3 dx = (x³/3) ln x − x³/9. Vérification en dérivant : x² ln x + x³/3 × 1/x − x²/3 = x² ln x ✓. L'erreur classique : oublier d'intégrer x²/3 (on garde x²/3), ou se tromper de signe dans la formule de l'intégration par parties (les deux erreurs ensemble donnent (x³/3) ln x + x²/3).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = x² ln x si x > 0 et f(0) = 0, de courbe 𝒞. La courbe 𝒞 est au-dessous de l'axe des abscisses sur ]0 ; 1[. On admet que F(x) = (x³/3) ln x − x³/9 est une primitive de f sur ]0 ; +∞[, avec lim_{x→0⁺} F(x) = 0. Quelle est l'aire, en unités d'aire, du domaine délimité par 𝒞, l'axe des abscisses et les droites x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/9"
+        },
+        {
+          "id": "b",
+          "text": "−1/9"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2/9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [0 ; 1], f ≤ 0, donc l'aire est −∫₀¹ f(x) dx = −[F(1) − F(0)]. Or F(1) = (1/3) × 0 − 1/9 = −1/9 et F(0) = 0 (limite admise, prolongement continu), donc ∫₀¹ f = −1/9 et l'aire vaut 1/9. L'erreur classique : donner l'intégrale elle-même (−1/9) comme aire alors que f est négative, ou oublier le terme −x³/9 et trouver F(1) = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose K_n = ∫ de 1 à e de x² (ln x)ⁿ dx. On intègre par parties K_n, pour n ≥ 1, en posant u(x) = (ln x)ⁿ et v′(x) = x². Quelle relation lie K_n et K_(n−1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K_n = e³/3 − n K_(n−1)"
+        },
+        {
+          "id": "b",
+          "text": "K_n = e³/3 + (n/3) K_(n−1)"
+        },
+        {
+          "id": "c",
+          "text": "K_n = e³/3 + n K_(n−1)"
+        },
+        {
+          "id": "d",
+          "text": "K_n = e³/3 − (n/3) K_(n−1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec v(x) = x³/3 et u′(x) = n (ln x)^(n−1)/x : K_n = [(x³/3)(ln x)ⁿ] de 1 à e − ∫ (x³/3) × n (ln x)^(n−1)/x dx = e³/3 − (n/3) ∫ x² (ln x)^(n−1) dx = e³/3 − (n/3) K_(n−1), car le crochet vaut (e³/3) × 1ⁿ − (1/3) × 0ⁿ = e³/3 pour n ≥ 1. L'erreur classique : oublier le facteur 1/3 de v dans l'intégrale restante, ou changer le signe du terme intégral (les deux erreurs ensemble donnent e³/3 + n K_(n−1)). Un crochet pris avec v = x³ donnerait e³ au lieu de e³/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose K_n = ∫ de 1 à e de x² (ln x)ⁿ dx, avec K_n ≥ 0, et pour tout n ≥ 1, K_n = e³/3 − (n/3) K_(n−1). Quelle est la limite de n K_n quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e³"
+        },
+        {
+          "id": "c",
+          "text": "e³/3"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "De K_n ≥ 0 on tire (n/3) K_(n−1) ≤ e³/3, donc 0 ≤ K_(n−1) ≤ e³/n et K_n → 0. La relation au rang n + 1 s'écrit K_(n+1) = e³/3 − ((n+1)/3) K_n, soit (n + 1) K_n = e³ − 3 K_(n+1). Comme K_(n+1) → 0, (n + 1) K_n → e³, puis n K_n = (n + 1) K_n − K_n → e³ − 0 = e³. L'erreur classique : conclure que n K_n tend vers 0 parce que K_n tend vers 0, sans voir que le facteur n compense exactement la décroissance.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite implicite, volume de révolution, intégrale à bornes variables et méthode de Newton",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Pour tout entier n ≥ 3, soit h_n(x) = e^x − n x sur [0 ; 1]. Quelle justification établit que l'équation h_n(x) = 0 admet une unique solution x_n dans ]0 ; 1[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h_n′(x) = e^x − n < 0 sur [0 ; 1], car e^x ≤ e < n ; h_n est strictement décroissante de h_n(0) = 1 > 0 à h_n(1) = e − n < 0"
+        },
+        {
+          "id": "b",
+          "text": "h_n(0) = 1 > 0 et h_n(1) = e − n < 0 : le théorème des valeurs intermédiaires donne une solution, et elle est unique car h_n est continue"
+        },
+        {
+          "id": "c",
+          "text": "h_n′(x) = e^x − n > 0 sur [0 ; 1], donc h_n est strictement croissante de h_n(0) = 1 à h_n(1) = e − n, ce qui donne une solution unique"
+        },
+        {
+          "id": "d",
+          "text": "h_n(x) = 0 équivaut à x = ln(n x) ; la valeur x = ln n est solution, et elle appartient à ]0 ; 1[ pour tout n ≥ 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour x ∈ [0 ; 1], e^x ≤ e < 3 ≤ n, donc h_n′(x) = e^x − n < 0 : h_n est continue et strictement décroissante, de h_n(0) = 1 > 0 à h_n(1) = e − n < 0. Le corollaire du théorème des valeurs intermédiaires donne une unique solution x_n dans ]0 ; 1[ ✓. Piège classique : invoquer le seul théorème des valeurs intermédiaires, qui garantit l'existence mais pas l'unicité, ou se tromper sur le signe de h_n′ ; enfin ln n > 1 dès que n ≥ 3, donc ln n n'est pas dans ]0 ; 1[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 3, x_n est l'unique solution dans ]0 ; 1[ de e^x = n x. Quel encadrement de x_n obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e/n ≤ x_n ≤ 1/n"
+        },
+        {
+          "id": "b",
+          "text": "1/n ≤ x_n ≤ e/n"
+        },
+        {
+          "id": "c",
+          "text": "1/(en) ≤ x_n ≤ 1/n"
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ x_n ≤ 1/n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "De e^(x_n) = n x_n, on tire x_n = e^(x_n)/n. Comme 0 < x_n < 1 et que exp est croissante, 1 ≤ e^(x_n) ≤ e, donc 1/n ≤ x_n ≤ e/n ✓. Piège classique : inverser les bornes (1/n ≤ e/n, donc e/n ≤ 1/n est impossible), ou majorer par 1/n alors que e^(x_n) > 1 impose x_n > 1/n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche à résoudre e^x = 2 par la méthode de Newton appliquée à f(x) = e^x − 2, à partir d'un réel u_0. Quelle est la relation de récurrence u_(n+1) = u_n − f(u_n)/f′(u_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u_(n+1) = u_n − 1 + 2e^(u_n)"
+        },
+        {
+          "id": "b",
+          "text": "u_(n+1) = u_n + 1 − 2e^(u_n)"
+        },
+        {
+          "id": "c",
+          "text": "u_(n+1) = u_n − 1 + 2e^(−u_n)"
+        },
+        {
+          "id": "d",
+          "text": "u_(n+1) = u_n + 1 − 2e^(−u_n)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici f′(x) = e^x, donc f(u_n)/f′(u_n) = (e^(u_n) − 2)/e^(u_n) = 1 − 2e^(−u_n). Alors u_(n+1) = u_n − (1 − 2e^(−u_n)) = u_n − 1 + 2e^(−u_n) ✓. Piège classique : perdre le signe moins de l'exposant, retrancher le quotient avec le mauvais signe, ou cumuler les deux erreurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n ≥ 3, x_n est l'unique solution dans ]0 ; 1[ de e^x = n x, avec 1/n ≤ x_n ≤ e/n. Que valent les limites de (x_n) et de (n x_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x_n tend vers 0 et n x_n tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "x_n tend vers 0 et n x_n tend vers e"
+        },
+        {
+          "id": "c",
+          "text": "x_n tend vers 1 et n x_n tend vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "x_n tend vers 0 et n x_n tend vers 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les bornes 1/n et e/n tendent vers 0, donc x_n tend vers 0 par le théorème des gendarmes. Ensuite n x_n = e^(x_n) par définition de x_n, et comme e^x est continue en 0, e^(x_n) tend vers e^0 = 1 ✓. Piège classique : conclure 0 pour le produit parce que x_n tend vers 0 (c'est une forme indéterminée n × 0), ou majorer par e sans voir que n x_n n'a pour limite que e^0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On considère f(x) = √(2 − e^x) sur [0 ; ln 2]. Quel est le volume du solide engendré par la rotation autour de l'axe des abscisses de l'arc y = f(x), 0 ≤ x ≤ ln 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π(2 ln 2 − 1)"
+        },
+        {
+          "id": "b",
+          "text": "2 ln 2 − 1"
+        },
+        {
+          "id": "c",
+          "text": "π(2 ln 2 − 2)"
+        },
+        {
+          "id": "d",
+          "text": "2 ln 2 − 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "V = π ∫ de 0 à ln 2 de f²(x) dx = π ∫ de 0 à ln 2 de (2 − e^x) dx = π [2x − e^x] de 0 à ln 2 = π ((2 ln 2 − 2) − (0 − 1)) = π(2 ln 2 − 1) ✓. Piège classique : oublier la valeur de e^x en 0 (on trouve π(2 ln 2 − 2)), le facteur π (on trouve 2 ln 2 − 1), ou cumuler les deux oublis (2 ln 2 − 2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit G(x) = ∫ de x à 2x de (e^t − 2) dt pour tout réel x. Que vaut G′(0) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "−2"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec la primitive e^t − 2t, G(x) = (e^(2x) − 4x) − (e^x − 2x) = e^(2x) − e^x − 2x, donc G′(x) = 2e^(2x) − e^x − 2 et G′(0) = 2 − 1 − 2 = −1 ✓. Ou bien, par dérivation de la borne : G′(x) = 2(e^(2x) − 2) − (e^x − 2), soit −2 + 1 = −1 en 0. Piège classique : oublier le facteur 2 dû à la borne 2x (on trouve 0), ne dériver que la borne supérieure (on trouve −2), ou additionner au lieu de soustraire la contribution de la borne inférieure : 2(e^(2x) − 2) + (e^x − 2) donne −3 en 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour la méthode de Newton sur f(x) = e^x − 2, on pose ψ(x) = x − 1 + 2e^(−x), de sorte que u_(n+1) = ψ(u_n), avec u_0 = 1. Quelle étude de ψ établit que u_n ≥ ln 2 pour tout n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ψ(ln 2) = ln 2 : ln 2 est un point fixe de ψ, donc tous les termes de la suite sont supérieurs à ln 2"
+        },
+        {
+          "id": "b",
+          "text": "ψ′(x) = 1 − 2e^(−x) est positive avant ln 2 et négative après, donc ψ(x) ≤ ψ(ln 2) = ln 2 pour tout réel x"
+        },
+        {
+          "id": "c",
+          "text": "ψ′(x) = 1 − 2e^(−x) est négative avant ln 2 et positive après, donc ψ(x) ≥ ψ(ln 2) = ln 2 pour tout réel x"
+        },
+        {
+          "id": "d",
+          "text": "ψ est décroissante sur ℝ car e^(−x) est décroissante, donc ψ(u_n) ≥ ψ(u_0) = 2/e pour tout n ≥ 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "ψ′(x) = 1 − 2e^(−x) s'annule en x = ln 2 (car e^(−ln 2) = 1/2) et change de signe : négative pour x < ln 2, positive pour x > ln 2. Le minimum de ψ sur ℝ vaut ψ(ln 2) = ln 2 − 1 + 2 × 1/2 = ln 2, donc ψ(x) ≥ ln 2 pour tout réel x, et u_(n+1) = ψ(u_n) ≥ ln 2 quel que soit u_n ✓. Piège classique : prendre un point fixe pour un minorant, ou lire le tableau de variation à l'envers et conclure à un maximum.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour la méthode de Newton sur f(x) = e^x − 2, u_0 = 1 et u_(n+1) = u_n − 1 + 2e^(−u_n), avec u_n ≥ ln 2 pour tout n. Quelle rédaction justifie correctement et complètement la convergence de (u_n) et sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(u_n) est décroissante, car u_(n+1) − u_n = 2e^(−u_n) − 1 ≤ 0 dès que u_n ≥ ln 2, et minorée par ln 2 : elle converge vers ln 2"
+        },
+        {
+          "id": "b",
+          "text": "(u_n) est décroissante, car u_(n+1) − u_n = 2e^(−u_n) − 1 ≤ 0 ; toute suite décroissante converge, et sa limite vérifie e^(−ℓ) = 1/2"
+        },
+        {
+          "id": "c",
+          "text": "(u_n) est croissante et majorée par u_0 = 1 : elle converge vers un réel ℓ ≤ 1, mais on ne peut pas déterminer ℓ ensuite"
+        },
+        {
+          "id": "d",
+          "text": "(u_n) converge vers 0, car sa limite ℓ vérifie ℓ = ℓ − 1 + 2e^(−ℓ), ce qui donne e^(−ℓ) = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u_(n+1) − u_n = 2e^(−u_n) − 1 est négatif dès que e^(−u_n) ≤ 1/2, c'est-à-dire u_n ≥ ln 2, ce qui est assuré par la minoration. La suite est décroissante et minorée par ln 2 : elle converge vers un réel ℓ ≥ ln 2. Par continuité de ψ, ℓ = ℓ − 1 + 2e^(−ℓ), donc e^(−ℓ) = 1/2 et ℓ = ln 2 ✓. Piège classique : affirmer que toute suite décroissante converge (fausse sans minoration : le théorème exige décroissante et minorée, ici par ln 2), ou se tromper dans 2e^(−ℓ) = 1.",
+      "difficulty": 3
+    }
+  ]
+}

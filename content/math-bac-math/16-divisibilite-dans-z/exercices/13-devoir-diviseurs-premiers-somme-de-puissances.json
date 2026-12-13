@@ -1,0 +1,178 @@
+{
+  "title": "⚔️ Exercice de devoir ⭐⭐⭐ : Diviseurs premiers de a² + 1 et congruences",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. Quelle congruence est vérifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a² ≡ −1 (mod p)"
+        },
+        {
+          "id": "b",
+          "text": "a ≡ −1 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "a² ≡ 1 (mod p)"
+        },
+        {
+          "id": "d",
+          "text": "a² ≡ −1 (mod p²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p divise a² + 1 signifie a² + 1 ≡ 0 (mod p), c'est-à-dire a² ≡ −1 (mod p). Vérification avec a = 2 et p = 5 : 4 ≡ −1 (mod 5) puisque 4 + 1 = 5 ✓. Le piège courant : « sortir » la racine carrée et écrire a ≡ −1, ce qui est faux (2 n'est pas congru à −1 modulo 5).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. Pourquoi p ne divise-t-il pas a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que p est impair et ne peut donc pas diviser un carré"
+        },
+        {
+          "id": "b",
+          "text": "Sinon p diviserait a² puis (a² + 1) − a² = 1"
+        },
+        {
+          "id": "c",
+          "text": "Parce que a² + 1 est premier et que p est égal à a² + 1"
+        },
+        {
+          "id": "d",
+          "text": "Parce que p est premier, donc premier avec tout entier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si p divisait a, il diviserait a², et comme il divise aussi a² + 1, il diviserait la différence (a² + 1) − a² = 1 : impossible pour un nombre premier. Ce cas doit être écarté avant d'utiliser le petit théorème de Fermat, qui exige que p ne divise pas a. Vérification : 5 divise 2² + 1 et 5 ne divise pas 2 ✓. Le piège courant : appliquer Fermat directement sans traiter le cas où p divise a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. On sait que p ne divise pas a. Quelle congruence le petit théorème de Fermat donne-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a^p ≡ 1 (mod p)"
+        },
+        {
+          "id": "b",
+          "text": "a^(p−1) ≡ 0 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "a^(p−1) ≡ 1 (mod p)"
+        },
+        {
+          "id": "d",
+          "text": "a^(p+1) ≡ 1 (mod p)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le théorème de Fermat affirme que, pour p premier ne divisant pas a, a^(p−1) ≡ 1 (mod p). Les deux hypothèses sont nécessaires : si p divisait a, on aurait a^(p−1) ≡ 0. Vérification : a = 2 et p = 5 donnent 2⁴ = 16 ≡ 1 (mod 5) ✓. Le piège courant : écrire a^p ≡ 1 au lieu de a^p ≡ a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. On suppose en outre que p ≡ 3 (mod 4), soit p = 4m + 3 avec m entier naturel. Que vaut a^(p−1) modulo p, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, car a^(p−1) = (a²)^(2m+2) et (−1)^(2m+2) = 1"
+        },
+        {
+          "id": "b",
+          "text": "1, car a^(p−1) = (a²)^(2m+1) et a² ≡ 1 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "0, car p divise a² + 1, donc p divise aussi a^(p−1)"
+        },
+        {
+          "id": "d",
+          "text": "−1, car a^(p−1) = (a²)^(2m+1) et (−1)^(2m+1) = −1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a p − 1 = 4m + 2 = 2(2m + 1), donc a^(p−1) = (a²)^(2m+1) ≡ (−1)^(2m+1) = −1 (mod p), car 2m + 1 est impair. Vérification avec p = 7 (m = 1) : p − 1 = 6 = 2 × 3, l'exposant 3 est impair et a⁶ = (a²)³ ≡ (−1)³ = −1. Le piège courant : se tromper sur l'exposant (2m + 2 au lieu de 2m + 1), ou croire que a² ≡ 1 alors que a² ≡ −1 ; l'option 0 oublie que p ne divise pas a, donc pas a^(p−1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. Dans l'hypothèse p ≡ 3 (mod 4), on a a^(p−1) ≡ 1 et a^(p−1) ≡ −1 (mod p). Quelle conclusion en tire-t-on sur p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p ≡ 1 (mod 4)"
+        },
+        {
+          "id": "b",
+          "text": "p ≡ 3 (mod 4)"
+        },
+        {
+          "id": "c",
+          "text": "p ≡ 1 (mod 3)"
+        },
+        {
+          "id": "d",
+          "text": "p ≡ 1 (mod 8)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux congruences donnent 1 ≡ −1, soit p | 2, ce qui est impossible pour un premier impair : l'hypothèse p ≡ 3 (mod 4) est absurde. Comme p est impair, p ≡ 1 ou 3 (mod 4), donc p ≡ 1 (mod 4). Vérification : 5 divise 2² + 1 et 13 divise 5² + 1 = 26, avec 5 ≡ 13 ≡ 1 (mod 4) ✓ ; en revanche p ≡ 1 (mod 8) serait faux, car 5 ≢ 1 (mod 8). Le piège courant : oublier la première étape (p ne divise pas a) et ne pas justifier l'usage de Fermat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On sait que tout nombre premier impair qui divise a² + 1, avec a entier, est congru à 1 modulo 4. Lequel de ces nombres premiers divise 100² + 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "73"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un diviseur premier impair de 100² + 1 = 10 001 est congru à 1 modulo 4. Or 7 ≡ 19 ≡ 23 ≡ 3 (mod 4) : aucun d'eux ne convient, alors que 73 = 4 × 18 + 1 convient. Vérification : 73 × 137 = 10 001 ✓. Le piège courant : essayer des divisions au hasard au lieu d'éliminer par la congruence modulo 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit a un entier relatif. Le résultat « tout nombre premier qui divise a² + 1 est congru à 1 modulo 4 » reste-t-il vrai si on autorise p = 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : 2 est congru à 1 modulo 4, donc la propriété reste vraie ici"
+        },
+        {
+          "id": "b",
+          "text": "Non : 2 divise 3² + 1 = 10, mais 2 n'est pas congru à 1 modulo 4"
+        },
+        {
+          "id": "c",
+          "text": "Oui : le petit théorème de Fermat s'applique aussi bien à p = 2 qu'aux autres"
+        },
+        {
+          "id": "d",
+          "text": "Non : 2 ne divise aucun nombre de la forme a² + 1 quand a est un entier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour a impair, a² + 1 est pair : 2 divise 3² + 1 = 10 alors que 2 n'est pas congru à 1 modulo 4. L'hypothèse « p impair » est donc nécessaire dans l'énoncé. Vérification : 2 ≡ 2 (mod 4) ✓. Le piège courant : croire que la propriété vaut pour tous les premiers.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : répartition en groupes, loi uniforme, loi exponentielle et absence de mémoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). De combien de façons peut-on choisir les quatre élèves de la salle A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "70"
+        },
+        {
+          "id": "c",
+          "text": "256"
+        },
+        {
+          "id": "d",
+          "text": "1 680"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Choisir la salle A revient à choisir 4 élèves parmi 8 : C_8^4 = 70 ✓ (les quatre autres vont en B). Contrôle : C_8^4 = 8 × 7 × 6 × 5 / 24 = 70. L'erreur classique est de diviser par 2 (35) comme si les salles étaient interchangeables, ou de compter les ordres (1 680).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). Soit N le nombre d'élèves parmi Karim et Sara qui sont placés en salle A. Quelle est la probabilité p(N = 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "3/14"
+        },
+        {
+          "id": "c",
+          "text": "2/7"
+        },
+        {
+          "id": "d",
+          "text": "5/14"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si Karim et Sara sont en A, il reste à choisir 2 autres élèves parmi 6 : C_6^2 = 15 choix sur 70, soit 15/70 = 3/14 ✓. Contrôle : en tirant les places une à une, (4/8) × (3/7) = 12/56 = 3/14 ✓. L'erreur classique est d'écrire 1/2 × 1/2 = 1/4 : les placements ne sont pas indépendants, car la salle A a 4 places seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). Soit N le nombre d'élèves parmi Karim et Sara placés en salle A. Quelle est la probabilité p(N = 1) qu'exactement un des deux soit placé en salle A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "3/7"
+        },
+        {
+          "id": "c",
+          "text": "4/7"
+        },
+        {
+          "id": "d",
+          "text": "5/7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un des deux en A (2 choix) et deux autres élèves parmi 6 pour compléter A en comptant 3 places : C_2^1 × C_6^3 = 2 × 20 = 40 cas sur 70, soit 4/7 ✓. Contrôle par une autre voie : Karim en A et Sara en B, ou l'inverse, soit 2 × (4/8) × (4/7) = 4/7 ✓. L'erreur classique est de ne compter qu'un des deux cas (Karim seul en A, ou Sara seule en A) au lieu des deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). Quelle est la probabilité que Karim et Sara soient dans la même salle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/14"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "3/7"
+        },
+        {
+          "id": "d",
+          "text": "4/7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Même salle signifie N = 0 ou N = 2, deux événements incompatibles : 3/14 + 3/14 = 6/14 = 3/7 ✓. Contrôle par une autre voie : Karim étant placé, Sara occupe l'une des 7 places restantes, dont 3 sont dans sa salle : 3/7 ✓. L'erreur classique est de ne compter que la salle A (3/14), ou de croire que la probabilité vaut 1/2 comme pour une pièce équilibrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un bus passe à l'arrêt à un instant X, mesuré en minutes après 7 h 50, qui suit la loi uniforme sur [0 ; 20]. Quelle est la probabilité que le bus passe entre l'instant 8 et l'instant 17, c'est-à-dire que 8 ≤ X ≤ 17 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/20"
+        },
+        {
+          "id": "b",
+          "text": "9/17"
+        },
+        {
+          "id": "c",
+          "text": "11/20"
+        },
+        {
+          "id": "d",
+          "text": "17/20"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour la loi uniforme sur [0 ; 20], p(c ≤ X ≤ d) = (d − c)/20, donc p(8 ≤ X ≤ 17) = (17 − 8)/20 = 9/20 ✓. La probabilité ne dépend que de la longueur de l'intervalle. L'erreur classique est de diviser par la borne d (9/17) au lieu de la longueur 20 de l'intervalle total, de donner la probabilité contraire (11/20), ou de lire p(X ≤ 17) = 17/20 en oubliant la borne basse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée T du trajet d'un bus, en minutes, suit la loi exponentielle de paramètre 0,1. Que vaut p(5 ≤ T ≤ 20) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−2) − e^(−0,5)"
+        },
+        {
+          "id": "b",
+          "text": "e^(−5) − e^(−20)"
+        },
+        {
+          "id": "c",
+          "text": "0,1(e^(−0,5) − e^(−2))"
+        },
+        {
+          "id": "d",
+          "text": "e^(−0,5) − e^(−2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(c ≤ T ≤ d) = e^(−λc) − e^(−λd). Ici λc = 0,1 × 5 = 0,5 et λd = 0,1 × 20 = 2, donc p(5 ≤ T ≤ 20) = e^(−0,5) − e^(−2) ✓. Contrôle : e^(−0,5) ≈ 0,61 et e^(−2) ≈ 0,14, soit ≈ 0,47. L'erreur classique est d'inverser la différence (résultat négatif), d'oublier le facteur λ dans les exposants, ou d'ajouter le facteur 0,1 de la densité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Même bus : X est uniforme sur [0 ; 20], en minutes après 7 h 50. Une élève arrive à l'arrêt à l'instant 4, et le bus n'est pas encore passé, donc X ≥ 4. Quelle est la probabilité que sa durée d'attente soit au plus de 5 minutes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "9/20"
+        },
+        {
+          "id": "c",
+          "text": "4/5"
+        },
+        {
+          "id": "d",
+          "text": "5/16"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sa durée d'attente vaut X − 4, donc « attente au plus 5 minutes » équivaut à 4 ≤ X ≤ 9. Sachant X ≥ 4 : p = p(4 ≤ X ≤ 9) / p(X ≥ 4) = (5/20) / (16/20) = 5/16 ✓. L'erreur classique est de confondre durée et instant : p(X ≤ 5) = 1/4 traite 5 comme un instant d'arrivée du bus, et 9/20 oublie de conditionner par X ≥ 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour la loi exponentielle, on admet l'absence de mémoire : p(T ≥ t + s | T ≥ t) = p(T ≥ s). La durée T d'un trajet, en minutes, suit la loi exponentielle de paramètre 0,1. Le bus roule déjà depuis 10 minutes. Quelle est la probabilité que le trajet dure en tout plus de 25 minutes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−1,5)"
+        },
+        {
+          "id": "b",
+          "text": "1 − e^(−1,5)"
+        },
+        {
+          "id": "c",
+          "text": "e^(−1)"
+        },
+        {
+          "id": "d",
+          "text": "e^(−2,5)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le trajet dure en tout plus de 25 minutes si la durée restante dépasse 15 minutes. Par absence de mémoire, p(T ≥ 25 | T ≥ 10) = p(T ≥ 15) = e^(−0,1 × 15) = e^(−1,5) ✓. Contrôle : p(T ≥ 25) / p(T ≥ 10) = e^(−2,5) / e^(−1) = e^(−1,5) ✓. L'erreur classique est de confondre la durée restante et la durée totale : e^(−2,5) est la probabilité de dépasser 25 minutes depuis le départ, sans l'information des 10 minutes déjà écoulées.",
+      "difficulty": 3
+    }
+  ]
+}

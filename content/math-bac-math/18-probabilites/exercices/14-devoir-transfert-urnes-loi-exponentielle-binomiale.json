@@ -1,0 +1,202 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : transfert entre urnes, loi discrète, loi exponentielle et loi binomiale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Quelle est la probabilité que le jeton transféré soit vert ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/3"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "2/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans A, 4 jetons sur 6 sont verts, donc p(transfert vert) = 4/6 = 2/3 ✓. Contrôle : la probabilité du transfert d'un jaune vaut 2/6 = 1/3, et 2/3 + 1/3 = 1 ✓. L'erreur classique est de raisonner sur le nombre de couleurs (1/2) ou de lire la composition de B au lieu de celle de A (1/4).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Le jeton transféré est vert. Quelle est alors la composition de B avant le second tirage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 vert et 3 jaunes"
+        },
+        {
+          "id": "b",
+          "text": "1 vert et 4 jaunes"
+        },
+        {
+          "id": "c",
+          "text": "2 verts et 2 jaunes"
+        },
+        {
+          "id": "d",
+          "text": "2 verts et 3 jaunes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B gagne le jeton vert : elle passe de 1 vert et 3 jaunes (4 jetons) à 2 verts et 3 jaunes (5 jetons) ✓. Contrôle : 2 + 3 = 5 = 4 + 1. L'erreur classique est de ne pas mettre à jour la composition après le transfert (1 vert et 3 jaunes) et de continuer à calculer avec 4 jetons.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Soit X le nombre de jetons verts dans B juste après le transfert (avant le second tirage). X vaut 2 si le jeton transféré est vert, 1 sinon. Quelle est l'espérance E(X) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "5/3"
+        },
+        {
+          "id": "c",
+          "text": "4/3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p(X = 2) = 2/3 et p(X = 1) = 1/3. Donc E(X) = 2 × 2/3 + 1 × 1/3 = 4/3 + 1/3 = 5/3 ✓. Contrôle : la valeur est comprise entre 1 et 2, plus proche de 2 puisque 2 est la valeur la plus probable. L'erreur classique est de donner le même poids aux deux valeurs (3/2) ou de n'ajouter que la contribution 2 × 2/3 = 4/3 en oubliant le terme 1 × 1/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Quelle est la probabilité que le jeton tiré dans B soit vert ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "4/15"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "2/5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si le transfert est vert (probabilité 2/3), B a 2 verts sur 5 : 2/3 × 2/5 = 4/15. S'il est jaune (probabilité 1/3), B a 1 vert sur 5 : 1/3 × 1/5 = 1/15. Total : 4/15 + 1/15 = 5/15 = 1/3 ✓. L'erreur classique est de garder la composition initiale de B (1 vert sur 4) dans les deux cas, ce qui donne 1/4, ou de ne retenir que le cas du transfert vert (2/5 ou 4/15).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de fonctionnement T d'un capteur, en centaines d'heures, suit la loi exponentielle de paramètre 0,5. Que vaut p(T ≥ 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5e^(−1)"
+        },
+        {
+          "id": "b",
+          "text": "e^(−1)"
+        },
+        {
+          "id": "c",
+          "text": "e^(−0,5)"
+        },
+        {
+          "id": "d",
+          "text": "1 − e^(−1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour la loi exponentielle de paramètre λ, p(T ≥ c) = e^(−λc). Ici λc = 0,5 × 2 = 1, donc p(T ≥ 2) = e^(−1) ✓. Contrôle : e^(−1) ≈ 0,37 et p(T ≤ 2) = 1 − e^(−1) ≈ 0,63, de somme 1 ✓. L'erreur classique est de prendre la valeur de la densité 0,5e^(−1) au lieu de l'intégrale, de donner la probabilité contraire 1 − e^(−1), ou d'oublier de multiplier λ par la durée 2 (e^(−0,5) est p(T ≥ 1)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Sachant que le jeton tiré dans B est vert, quelle est la probabilité que le jeton transféré ait été vert ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/5"
+        },
+        {
+          "id": "b",
+          "text": "8/15"
+        },
+        {
+          "id": "c",
+          "text": "2/3"
+        },
+        {
+          "id": "d",
+          "text": "2/5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(transfert vert ∩ tirage vert) = 4/15 et p(tirage vert) = 1/3, donc p(transfert vert | tirage vert) = (4/15)/(1/3) = 4/5 ✓. Contrôle : 4/5 est supérieur à 2/3, car tirer un vert dans B rend plus probable que B ait reçu un vert. L'erreur classique est de répondre 2/3 (le transfert serait indépendant du tirage) ou 2/5 (probabilité de tirer un vert après un transfert vert).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La durée de fonctionnement T d'un capteur, en centaines d'heures, suit la loi exponentielle de paramètre 0,5. Cinq capteurs indépendants de ce type sont installés. Quelle est la probabilité qu'exactement deux d'entre eux fonctionnent plus de 200 heures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10e^(−2)(1 − e^(−1))³"
+        },
+        {
+          "id": "b",
+          "text": "10e^(−3)(1 − e^(−1))²"
+        },
+        {
+          "id": "c",
+          "text": "20e^(−2)(1 − e^(−1))³"
+        },
+        {
+          "id": "d",
+          "text": "20e^(−3)(1 − e^(−1))²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un capteur dépasse 200 heures avec la probabilité p = p(T ≥ 2) = e^(−1). Le nombre de succès suit B(5 ; e^(−1)), donc p(Y = 2) = C_5^2 × p² × (1 − p)³ = 10e^(−2)(1 − e^(−1))³ ✓. L'erreur classique est d'échanger les exposants (p³ et (1 − p)², qui correspondent à trois succès) ou de remplacer C_5^2 = 10 par un nombre d'arrangements (20), ou de cumuler les deux fautes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cinq capteurs indépendants ont chacun une durée de fonctionnement T, en centaines d'heures, qui suit la loi exponentielle de paramètre 0,5 : chacun dépasse 200 heures avec la probabilité e^(−1). Quelle est la probabilité qu'au moins un d'entre eux dépasse 200 heures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 − e^(−1))^5"
+        },
+        {
+          "id": "b",
+          "text": "1 − e^(−5)"
+        },
+        {
+          "id": "c",
+          "text": "1 − (1 − e^(−1))^5"
+        },
+        {
+          "id": "d",
+          "text": "1 − (1 − e^(−1))^4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le contraire de « au moins un » est « aucun », de probabilité (1 − e^(−1))^5. Donc la probabilité cherchée vaut 1 − (1 − e^(−1))^5 ✓. Contrôle : (1 − e^(−1)) ≈ 0,63, (0,63)^5 ≈ 0,10, donc le résultat est proche de 0,9, valeur plausible. L'erreur classique est de donner la probabilité du contraire, d'écrire 1 − e^(−5), qui est celle d'un seul capteur sur une durée cinq fois plus longue, ou de se tromper d'exposant (4 au lieu de 5).",
+      "difficulty": 3
+    }
+  ]
+}

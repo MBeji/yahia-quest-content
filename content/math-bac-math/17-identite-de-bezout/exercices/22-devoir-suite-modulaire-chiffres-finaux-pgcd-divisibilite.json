@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite modulaire, chiffres finaux, PGCD et divisibilité par 7",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "On définit la suite (uₙ) par u₀ = 3 et uₙ₊₁ = 3uₙ + 2 pour tout entier naturel n. Que vaut u₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "105"
+        },
+        {
+          "id": "c",
+          "text": "107"
+        },
+        {
+          "id": "d",
+          "text": "323"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On calcule de proche en proche : u₁ = 3 × 3 + 2 = 11, u₂ = 3 × 11 + 2 = 35, u₃ = 3 × 35 + 2 = 107 ✓. Contrôle par la forme uₙ = 4 × 3ⁿ − 1 : 4 × 27 − 1 = 107 ✓. L'erreur classique est d'oublier le +2 au dernier pas (105) ou de se tromper d'indice (323 est u₄, 35 est u₂).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans ℤ², quel est l'ensemble des solutions de l'équation (E) : 7x − 10y = 3, sachant que (9 ; 6) en est une solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(9 + 10k ; 6 + 7k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(9 + 10k ; 6 − 7k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(9 + 7k ; 6 + 10k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(9 + 7k ; 6 − 10k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "7x − 10y = 7 × 9 − 10 × 6 donne 7(x − 9) = 10(y − 6). Comme 7 ∧ 10 = 1, Gauss donne 10 | x − 9, soit x = 9 + 10k, puis y = 6 + 7k ✓. Vérification avec k = 1 : (19 ; 13) donne 133 − 130 = 3 ✓. L'erreur classique est d'échanger les pas ou de changer le signe d'une seule composante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les restes de u₀, u₁, u₂, u₃, u₄ modulo 10 sont 3, 1, 5, 7, 3. Pour justifier que la suite des restes modulo 10 est périodique de période 4, que faut-il vérifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "que u₄ ≡ u₂ (mod 10), car les rangs 2 et 4 sont tous deux pairs"
+        },
+        {
+          "id": "b",
+          "text": "que u₀, u₁, u₂ et u₃ sont deux à deux distincts modulo 10"
+        },
+        {
+          "id": "c",
+          "text": "que u₄ = u₀ dans ℤ, car la suite revient à son premier terme"
+        },
+        {
+          "id": "d",
+          "text": "que u₄ ≡ u₀ (mod 10), car uₙ₊₁ ne dépend que de uₙ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Modulo 10, uₙ₊₁ ≡ 3uₙ + 2 ne dépend que du reste de uₙ. Dès que u₄ ≡ u₀ (mod 10), toute la suite des restes recommence à l'identique tous les 4 rangs ✓. Il faut bien une congruence : u₄ = 323 est différent de u₀ = 3 dans ℤ, mais 323 ≡ 3 (mod 10). L'erreur classique est d'appliquer un motif observé sans s'appuyer sur la récurrence qui le propage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec la période 4 des restes de uₙ modulo 10 (3, 1, 5, 7 pour n ≡ 0, 1, 2, 3 modulo 4), quel est le chiffre des unités de u₂₀₂₆ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2026 = 4 × 506 + 2, donc 2026 ≡ 2 (mod 4) et u₂₀₂₆ a le même reste modulo 10 que u₂ = 35, soit 5 ✓. Contrôle : 4 × 506 = 2024 et 2024 + 2 = 2026 ✓. L'erreur classique est de lire la ligne du tableau pour n ≡ 0 ou n ≡ 1 en oubliant de calculer 2026 modulo 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On admet uₙ = 4 × 3ⁿ − 1 et 3^20 ≡ 1 (mod 100). Quels sont les deux derniers chiffres de u₂₀₂₆ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "83"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2026 = 20 × 101 + 6, donc 3^2026 ≡ 3^6 = 729 ≡ 29 (mod 100). Alors u₂₀₂₆ ≡ 4 × 29 − 1 = 115 ≡ 15 (mod 100) ✓ ; le chiffre des unités 5 est cohérent avec la période 4 des restes modulo 10. L'erreur classique est de réutiliser la période 4 trouvée modulo 10 : on obtient u₂ = 35, faux modulo 100, car la récurrence n'a pas été vérifiée modulo 100. On évite aussi d'oublier le −1 (116) et de lire 2026 modulo 20 comme 16 au lieu de 6 (3^16 ≡ 21 donne alors 4 × 21 − 1 = 83).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On définit la suite (uₙ) par u₀ = 3 et uₙ₊₁ = 3uₙ + 2 pour tout entier naturel n, et l'on admet uₙ = 4 × 3ⁿ − 1. Que vaut le PGCD uₙ ∧ uₙ₊₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Soit d = uₙ ∧ uₙ₊₁. Il divise uₙ₊₁ − 3uₙ = 2, donc d vaut 1 ou 2. Or uₙ = 4 × 3ⁿ − 1 est impair, donc d ne peut pas être 2 : d = 1 ✓. Contrôle : u₁ ∧ u₂ = 11 ∧ 35 = 1 et u₂ ∧ u₃ = 35 ∧ 107 = 1 ✓. Les autres valeurs viennent d'erreurs de lecture : 3 lit la récurrence uₙ₊₁ = 3uₙ + 2 comme si 3 divisait les deux termes (alors que 3 ne divise pas uₙ, congru à −1 modulo 3), 5 divise u₂ = 35 mais pas u₃ = 107, et 11 divise u₁ mais pas u₂ = 35.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On définit la suite (uₙ) par uₙ = 4 × 3ⁿ − 1 pour tout entier naturel n. Pour quels entiers n le nombre uₙ est-il divisible par 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 4 (mod 6)"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 2 (mod 6)"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 2 (mod 7)"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 4 (mod 7)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ ≡ 0 (mod 7) équivaut à 4 × 3ⁿ ≡ 1, soit 3ⁿ ≡ 2 (mod 7), car 4 × 2 = 8 ≡ 1. Les puissances de 3 modulo 7 sont 3, 2, 6, 4, 5, 1 pour n = 1, …, 6, puis recommencent : 3ⁿ ≡ 2 si et seulement si n ≡ 2 (mod 6) ✓. Contrôle : u₂ = 35 = 5 × 7 ✓. L'erreur classique est de réduire l'exposant modulo 7 au lieu de la période 6 (n ≡ 2 modulo 7 donne par exemple u₉ = 78 731, qui n'est pas multiple de 7), ou de mal inverser 4 modulo 7 en lisant 3ⁿ ≡ 4 au lieu de 3ⁿ ≡ 2 (n ≡ 4 donne u₄ = 323 = 7 × 46 + 1, non multiple de 7).",
+      "difficulty": 3
+    }
+  ]
+}
