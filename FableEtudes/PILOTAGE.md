@@ -201,7 +201,7 @@ Lecture des colonnes :
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
-| physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
+| physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | 🟡 22 sujets 2009-2019 transcrits (physique et chimie) · 21/66 missions (ch.01, 02, 03, 05, 06, 08) | missions des ch.04, 07, 09, 11 ; étiquettes d'erreur de physique absentes du registre |
 | physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ❌ à faire | missions d'examen ; doutes du manuel à re-résoudre avant toute mission (fiche, sous-sections « Lecture ») |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ❌ à faire | missions d'examen |
 
@@ -231,9 +231,10 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 - **Concours de 6ᵉ** : arabe (`arabic-6eme`, après la fiche) ; éducation islamique (matière à écrire d'abord).
 - **Baccalauréat, matière jamais exploitée** (sujets et corrigés officiels au Drive,
   `examens-nationaux/bac/`) : mathématiques des sections Sciences techniques, Sciences de
-  l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
-  2009-2019 sont déjà transcrits, seule leur partie chimie a ses missions) ; chimie de Sciences
-  expérimentales ; informatique ; technologie ; philosophie (Lettres et sections scientifiques) ;
+  l'informatique et Économie-gestion ; physique des sections Mathématiques, Sciences techniques et Sciences de l'informatique (pour
+  l'informatique, les 22 sujets 2009-2019 sont déjà transcrits, seule leur partie chimie a ses
+  missions) ; chimie de Sciences expérimentales (les 22 sujets 2009-2019 sont déjà transcrits
+  avec la physique de la section) ; informatique ; technologie ; philosophie (Lettres et sections scientifiques) ;
   français ; anglais.
 - **Baccalauréat, sessions restantes d'une matière déjà exploitée** : gestion 2020 et suivantes ;
   mathématiques de la section Mathématiques 2009-2014 ; mathématiques de Sciences expérimentales,
@@ -267,7 +268,8 @@ philosophie du Bac (4 ou 5 sections chacun).
 - `math` (9ᵉ) : mission `01/08-devoir`, trois questions hors chapitre.
 - `english` (9ᵉ) : noms des chapitres 06 et 07 du manifeste.
 - Étiquettes d'erreur à créer : `french-2eme-sec` (ch.08, 09, 14, 17),
-  `chimie-bac-info` (électrochimie, alcools).
+  `chimie-bac-info` (électrochimie, alcools), `physique-bac-sciences-exp` (dipôles RC et RL,
+  oscillations, ondes).
 - `french-2eme-sec` : défi et blocs `:::` absents des ch.01-07.
 - Rapports d'audit non versionnés de 17 matières (`stabilisation-2026-12/corpus-justesse.md`, classe C).
 

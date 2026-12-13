@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Physique, exercice 1 ⭐⭐⭐ : établissement du courant, constante de temps et ouverture du circuit d'un dipôle RL",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. À t = 0, on ferme K. L'intensité i dans la bobine obéit à l'équation di/dt + (1/τ) i = E/L. Quelle est l'expression de la constante de temps τ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ = L/R₀"
+        },
+        {
+          "id": "b",
+          "text": "τ = (R₀ + r)/L"
+        },
+        {
+          "id": "c",
+          "text": "τ = L/(R₀ + r)"
+        },
+        {
+          "id": "d",
+          "text": "τ = R₀/L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La branche de la diode ne conduit pas : le courant du générateur traverse la bobine puis R₀. La loi des mailles donne E = L di/dt + r i + R₀ i ; en divisant par L, di/dt + ((R₀ + r)/L) i = E/L, donc τ = L/(R₀ + r) ✓, homogène à un temps. Le piège courant : oublier la résistance r de la bobine, ou inverser le rapport ; (R₀ + r)/L s'exprime en s⁻¹ et ne peut pas être une durée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un circuit, une bobine en série avec un résistor est alimentée par un générateur ; à l'ouverture de l'interrupteur, une lampe branchée en parallèle sur cet ensemble s'allume brièvement. Quel énoncé est celui de la loi de Lenz ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sens du courant induit est tel que, par ses effets, il s'oppose toujours à la cause qui lui donne naissance"
+        },
+        {
+          "id": "b",
+          "text": "Le courant induit circule toujours en sens contraire du courant inducteur qui, par ses variations, le fait naître"
+        },
+        {
+          "id": "c",
+          "text": "Le champ magnétique créé par le courant induit est toujours de sens contraire au champ magnétique de l'inducteur"
+        },
+        {
+          "id": "d",
+          "text": "Le courant induit est d'autant plus intense que la valeur du champ magnétique de l'inducteur est grande"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Loi de Lenz : le courant induit a un sens tel qu'il s'oppose, par ses effets, à la cause qui lui donne naissance ✓. La cause est une variation : le champ induit est opposé au champ inducteur quand celui-ci augmente, mais il le renforce quand il diminue. Le piège courant : retenir « toujours en sens contraire », ce qui n'est vrai que pour une augmentation. L'intensité d'un courant induit dépend de la rapidité de la variation, pas de la valeur du champ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. Le régime permanent étant établi, on ouvre K : la lampe s'allume pendant une courte durée avant de s'éteindre. Le courant dans la bobine s'annule alors progressivement. Quel phénomène physique est responsable de cette annulation progressive ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'effet Joule : la lampe et le résistor dissipent peu à peu le courant restant"
+        },
+        {
+          "id": "b",
+          "text": "L'auto-induction : la bobine s'oppose à la diminution de son propre courant"
+        },
+        {
+          "id": "c",
+          "text": "Le blocage de la diode, qui freine la chute du courant dans la bobine"
+        },
+        {
+          "id": "d",
+          "text": "L'inertie du générateur, qui continue de débiter après l'ouverture de K"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'ouverture de K, le courant de la bobine tend à diminuer : la bobine est alors le siège d'une f.e.m. d'auto-induction qui s'oppose à cette diminution ✓ et fait circuler le courant dans la lampe jusqu'à ce que l'énergie magnétique soit épuisée. Le piège courant : attribuer l'annulation lente à l'effet Joule ; la lampe et le résistor dissipent bien l'énergie, mais c'est la bobine qui empêche le courant de s'annuler d'un coup. K étant ouvert, le générateur ne débite plus, et la diode conduit le courant au lieu de le bloquer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. Après la fermeture de K, l'intensité s'écrit i(t) = I₀(1 − e^(−t/τ)), avec I₀ = E/(R₀ + r). Quelle est la valeur de di/dt à t = 0, pente de la tangente (Δ) à l'origine de la courbe i(t) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "di/dt = −I₀/τ"
+        },
+        {
+          "id": "b",
+          "text": "di/dt = I₀ τ"
+        },
+        {
+          "id": "c",
+          "text": "di/dt = −I₀ τ"
+        },
+        {
+          "id": "d",
+          "text": "di/dt = I₀/τ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On dérive : di/dt = (I₀/τ) e^(−t/τ), car la dérivée de −e^(−t/τ) est (1/τ) e^(−t/τ). À t = 0, e⁰ = 1, donc di/dt = I₀/τ ✓, positive puisque le courant croît. La tangente (Δ), de pente I₀/τ, atteint donc la valeur I₀ au bout de la durée τ. En reportant dans l'équation à t = 0, où i = 0, on retrouve di/dt = E/L : la fonction proposée vérifie bien l'équation. Le piège courant : perdre le signe en dérivant l'exponentielle, ou multiplier par τ au lieu de diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. La figure donne l'intensité i(t) après la fermeture de K, et sa tangente (Δ) à l'origine. Que valent l'intensité I₀ du régime permanent et la constante de temps τ ?<svg viewBox=\"0 0 340 225\"><title>Intensité i croissante à partir de 0 et tendant vers une asymptote horizontale, avec la tangente (Δ) à l'origine en tirets</title><line x1=\"101.3\" y1=\"196\" x2=\"101.3\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"144.7\" y1=\"196\" x2=\"144.7\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"196\" x2=\"188\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"231.3\" y1=\"196\" x2=\"231.3\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"274.7\" y1=\"196\" x2=\"274.7\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"318\" y1=\"196\" x2=\"318\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"169.3\" x2=\"318\" y2=\"169.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"142.7\" x2=\"318\" y2=\"142.7\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"116\" x2=\"318\" y2=\"116\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"89.3\" x2=\"318\" y2=\"89.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"62.7\" x2=\"318\" y2=\"62.7\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"36\" x2=\"318\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"196\" x2=\"326\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"196\" x2=\"58\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330,196 322,192 322,200\" fill=\"#0f172a\"/><polygon points=\"58,22 54,30 62,30\" fill=\"#0f172a\"/><line x1=\"101.3\" y1=\"196\" x2=\"101.3\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"101.3\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"144.7\" y1=\"196\" x2=\"144.7\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"144.7\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"188\" y1=\"196\" x2=\"188\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"188\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"231.3\" y1=\"196\" x2=\"231.3\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"231.3\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"274.7\" y1=\"196\" x2=\"274.7\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"274.7\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"318\" y1=\"196\" x2=\"318\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"318\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"54\" y1=\"169.3\" x2=\"58\" y2=\"169.3\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"51\" y=\"173.3\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,02</text><line x1=\"54\" y1=\"142.7\" x2=\"58\" y2=\"142.7\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"51\" y=\"146.7\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,04</text><line x1=\"54\" y1=\"116\" x2=\"58\" y2=\"116\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"51\" y=\"120\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,06</text><line x1=\"54\" y1=\"89.3\" x2=\"58\" y2=\"89.3\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"51\" y=\"93.3\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,08</text><line x1=\"54\" y1=\"62.7\" x2=\"58\" y2=\"62.7\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"51\" y=\"66.7\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,1</text><line x1=\"54\" y1=\"36\" x2=\"58\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"51\" y=\"40\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,12</text><text x=\"51\" y=\"213\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"66\" y=\"28\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i (A)</text><text x=\"328\" y=\"188\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (ms)</text><polyline points=\"58,196 60.9,187.4 63.8,179.4 66.7,171.8 69.6,164.8 72.4,158.2 75.3,152 78.2,146.3 81.1,140.9 84,135.8 86.9,131.1 89.8,126.7 92.7,122.6 95.6,118.7 98.4,115.1 101.3,111.7 104.2,108.6 107.1,105.6 110,102.8 112.9,100.2 115.8,97.8 118.7,95.5 121.6,93.4 124.4,91.4 127.3,89.6 130.2,87.9 133.1,86.2 136,84.7 138.9,83.3 141.8,82 144.7,80.7 147.6,79.5 150.4,78.5 153.3,77.4 156.2,76.5 159.1,75.6 162,74.8 164.9,74 167.8,73.3 170.7,72.6 173.6,71.9 176.4,71.3 179.3,70.8 182.2,70.3 185.1,69.8 188,69.3 190.9,68.9 193.8,68.5 196.7,68.1 199.6,67.8 202.4,67.4 205.3,67.1 208.2,66.8 211.1,66.6 214,66.3 216.9,66.1 219.8,65.9 222.7,65.6 225.6,65.5 228.4,65.3 231.3,65.1 234.2,65 237.1,64.8 240,64.7 242.9,64.5 245.8,64.4 248.7,64.3 251.6,64.2 254.4,64.1 257.3,64 260.2,63.9 263.1,63.8 266,63.8 268.9,63.7 271.8,63.6 274.7,63.6 277.6,63.5 280.4,63.5 283.3,63.4 286.2,63.4 289.1,63.3 292,63.3 294.9,63.2 297.8,63.2 300.7,63.2 303.6,63.1 306.4,63.1 309.3,63.1 312.2,63 315.1,63 318,63\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"196\" x2=\"110\" y2=\"36\" stroke=\"#b45309\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"116\" y=\"42.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(Δ)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "I₀ = 0,10 A ; τ = 10 ms"
+        },
+        {
+          "id": "b",
+          "text": "I₀ = 0,12 A ; τ = 2 ms"
+        },
+        {
+          "id": "c",
+          "text": "I₀ = 0,10 A ; τ = 2 ms"
+        },
+        {
+          "id": "d",
+          "text": "I₀ = 0,12 A ; τ = 10 ms"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'intensité tend vers l'asymptote horizontale i = 0,1 A : I₀ = 0,10 A ✓. La tangente (Δ) atteint cette valeur à t = 2 ms, donc τ = 2 ms ✓. Le piège courant : prendre pour τ la durée du régime transitoire, environ 10 ms, qui vaut 5τ. Calculer E/R₀ = 0,12 A oublie la résistance de la bobine, que la courbe sert justement à déterminer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. Après la fermeture de K, la tension aux bornes du résistor R₀ tend vers 5,0 V en régime permanent. Quelles valeurs prend la tension u_AB aux bornes de la bobine à la fermeture de K, puis en régime permanent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 V à la fermeture ; 0 V en régime permanent"
+        },
+        {
+          "id": "b",
+          "text": "6 V à la fermeture ; 1,0 V en régime permanent"
+        },
+        {
+          "id": "c",
+          "text": "0 V à la fermeture ; 1,0 V en régime permanent"
+        },
+        {
+          "id": "d",
+          "text": "0 V à la fermeture ; 0 V en régime permanent"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À la fermeture, i = 0 : le résistor n'a aucune tension et la bobine porte toute la tension du générateur, u_AB = E = 6 V ✓. En régime permanent, la bobine se comporte comme un résistor : u_AB = E − u_R₀ = 6 − 5,0 = 1,0 V ✓. Entre les deux, u_AB décroît en exponentielle. Le piège courant : croire que la tension de la bobine suit le courant et part de 0, ou qu'elle s'annule en régime permanent comme celle d'un fil sans résistance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. Le régime permanent étant établi, on ouvre K : la lampe s'allume pendant une courte durée avant de s'éteindre. Quel est le trajet du courant juste après l'ouverture de K (schéma) ?<svg viewBox=\"0 0 340 215\"><title>Générateur E et interrupteur K ; entre A et M, la bobine (L, r) en série avec R₀ (point B entre les deux) et, en parallèle, une diode D en série avec une lampe L ; la pointe de la diode est tournée vers A</title><circle cx=\"42\" cy=\"115\" r=\"16\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"42\" y1=\"126\" x2=\"42\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"42,100 38,108 46,108\" fill=\"#0f172a\"/><text x=\"20\" y=\"119\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><line x1=\"42\" y1=\"40\" x2=\"42\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"131\" x2=\"42\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"40\" x2=\"95\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"95\" cy=\"40\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"40\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"95\" y1=\"40\" x2=\"126\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"112.5\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">K</text><line x1=\"130\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"40\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"40\" x2=\"190\" y2=\"46\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M190 46 a10 7.0 0 0 1 0 14 a10 7.0 0 0 1 0 14 a10 7.0 0 0 1 0 14 a10 7.0 0 0 1 0 14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"190\" y1=\"102\" x2=\"190\" y2=\"116\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"116\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"116\" x2=\"190\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"182\" y=\"130\" width=\"16\" height=\"40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"190\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"112\" x2=\"290\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"76\" x2=\"290\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"279,98.0 301,98.0 290,77.0\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"278\" y1=\"76\" x2=\"302\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"112\" x2=\"290\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"290\" cy=\"144\" r=\"12\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"281.6\" y1=\"135.6\" x2=\"298.4\" y2=\"152.4\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"281.6\" y1=\"152.4\" x2=\"298.4\" y2=\"135.6\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"156\" x2=\"290\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"190\" x2=\"290\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"180\" y=\"32\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"178\" y=\"121\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"180\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"212\" y=\"78\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(L, r)</text><text x=\"212\" y=\"155\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R₀</text><text x=\"308\" y=\"92\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"306\" y=\"148\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">lampe</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans la bobine de A vers B, puis dans R₀ de B vers M, et retour de M vers A par la lampe et la diode"
+        },
+        {
+          "id": "b",
+          "text": "Dans la bobine de B vers A, puis de A vers M par la diode et la lampe, et enfin retour de M vers B par R₀"
+        },
+        {
+          "id": "c",
+          "text": "Dans la bobine de A vers B, puis dans R₀ de B vers M, et retour de M vers A par le générateur"
+        },
+        {
+          "id": "d",
+          "text": "Dans la bobine de B vers A, puis de A vers M par le générateur, et retour de M vers B par R₀"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'intensité dans une bobine ne peut pas varier brusquement : juste après l'ouverture, le courant garde son sens, de A vers B dans la bobine, puis de B vers M dans R₀ ✓. K étant ouvert, le générateur est hors circuit : le seul retour de M vers A passe par la lampe et la diode, qui conduit dans ce sens puisque sa pointe est tournée vers A. Le piège courant : croire que le courant s'inverse dans la bobine à l'ouverture ; l'intensité est continue et décroît sans changer de sens. De A vers M, la diode serait d'ailleurs bloquée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal de f.e.m. E = 6 V alimente, par l'interrupteur K, deux branches en parallèle entre A et M : une bobine d'inductance L et de résistance r en série avec un résistor R₀ = 50 Ω, le point B étant entre les deux ; et une diode D en série avec une lampe, la diode étant bloquée pour le courant que débite le générateur. Après la fermeture de K, la tension aux bornes du résistor R₀ tend vers 5,0 V en régime permanent, et la tangente à l'origine de la courbe i(t) a pour pente 50 A/s. Que valent la résistance r et l'inductance L de la bobine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r = 10 Ω ; L = 0,10 H"
+        },
+        {
+          "id": "b",
+          "text": "r = 60 Ω ; L = 0,12 H"
+        },
+        {
+          "id": "c",
+          "text": "r = 60 Ω ; L = 0,10 H"
+        },
+        {
+          "id": "d",
+          "text": "r = 10 Ω ; L = 0,12 H"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En régime permanent, le même courant traverse R₀ et la bobine, et la tension E se partage en proportion des résistances : (R₀ + r)/R₀ = E/u_R₀ = 6/5,0, d'où R₀ + r = 60 Ω et r = 60 − 50 = 10 Ω ✓. À t = 0, i = 0 et l'équation di/dt + (1/τ) i = E/L donne di/dt = E/L : L = E/pente = 6/50 = 0,12 H ✓. Le piège courant : prendre pour r la résistance totale, 60 Ω, ou oublier la résistance de la bobine dans la constante de temps, ce qui conduit à 0,10 H.",
+      "difficulty": 3
+    }
+  ]
+}
