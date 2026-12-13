@@ -1,0 +1,202 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : combinaisons de diviseurs, équation de Bézout, système et puissances modulo 11",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit n un entier naturel, A = 3n + 5 et B = 2n + 1, et d = A ∧ B. Que vaut 2A − 3B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−7"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "6n + 7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On développe : 2A = 6n + 10 et 3B = 6n + 3, donc 2A − 3B = 6n + 10 − 6n − 3 = 7 ✓. Le terme en n disparaît, c'est tout l'intérêt de la combinaison. L'erreur classique est de mal distribuer le signe moins sur le terme constant (6n + 10 − 6n + 3 = 13) ou de ne multiplier que le terme en n de B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avec les notations de la question précédente (A = 3n + 5, B = 2n + 1, d = A ∧ B), on a 2A − 3B = 7. Quelles sont les valeurs possibles de d ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ou 7"
+        },
+        {
+          "id": "b",
+          "text": "1 uniquement"
+        },
+        {
+          "id": "c",
+          "text": "7 uniquement"
+        },
+        {
+          "id": "d",
+          "text": "1, 7 ou 14"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le PGCD d divise A et B, donc il divise toute combinaison entière de A et B, en particulier 2A − 3B = 7. Les diviseurs positifs de 7 sont 1 et 7, donc d vaut 1 ou 7 ✓. Les deux valeurs sont possibles : n = 0 donne A = 5 et B = 1 (d = 1), n = 3 donne A = 14 et B = 7 (d = 7). L'erreur classique est de croire que d est forcément égal à 7, alors que 7 n'est que la valeur maximale possible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec A = 3n + 5 et B = 2n + 1 (n entier naturel), on sait que d = A ∧ B vaut 1 ou 7. Pour quels entiers n a-t-on d = 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 3 (mod 7)"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 4 (mod 7)"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 5 (mod 7)"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 6 (mod 7)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d = 7 équivaut à 7 | B (car 2A = 3B + 7 donne alors 7 | 2A, donc 7 | A puisque 7 ∧ 2 = 1). Or 2n + 1 ≡ 0 (mod 7) donne 2n ≡ 6, puis n ≡ 3 (mod 7) en multipliant par 4, inverse de 2 modulo 7 ✓. Vérification : n = 3 donne A = 14 et B = 7, d'où d = 7. L'erreur classique est de résoudre 2n ≡ −1 comme n ≡ −1 en oubliant le facteur 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut un entier naturel n tel que (3n + 5) ∧ (2n + 1) = 3. Existe-t-il un tel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : il suffit que n soit un multiple de 3"
+        },
+        {
+          "id": "b",
+          "text": "Oui : n = 1 convient, car 3 divise B = 3"
+        },
+        {
+          "id": "c",
+          "text": "Non : le PGCD divise 7, et 3 ne divise pas 7"
+        },
+        {
+          "id": "d",
+          "text": "Oui : il suffit que n ≡ 1 (mod 3), car alors 3 divise 2n + 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Tout PGCD possible divise 2A − 3B = 7 : il vaut 1 ou 7, jamais 3 ✓. La valeur imposée est donc incompatible avec les données, sans calcul de n. Contrôle direct : pour n = 1, A = 8 et B = 3 donnent 1 et non 3 ; pour n ≡ 1 (mod 3), 3 divise B mais 3 divise A = 3n + 5 seulement si 3 divise 5, ce qui est faux. L'erreur classique est de ne vérifier qu'un seul des deux nombres, ou de chercher n sans tester d'abord si la valeur du PGCD est possible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans ℤ², on considère l'équation (E) : 13x − 8y = 3, dont le couple (7 ; 11) est une solution. Quel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(7 − 8k ; 11 + 13k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(7 + 8k ; 11 − 13k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(7 + 8k ; 11 + 13k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(7 + 13k ; 11 + 8k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si (x ; y) est solution, 13x − 8y = 13 × 7 − 8 × 11 donne 13(x − 7) = 8(y − 11). Comme 13 ∧ 8 = 1, le lemme de Gauss donne 8 | x − 7, soit x = 7 + 8k, puis y = 11 + 13k ✓. Vérification avec k = 1 : (15 ; 24) donne 195 − 192 = 3 ✓. L'erreur classique est d'échanger les pas (le pas de x est 8, le coefficient de y) ou de changer le signe d'une seule composante, ce qui laisse un terme non nul en k.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel système équivaut à x ≡ 2 (mod 5) et x ≡ 3 (mod 7), avec x ∈ ℤ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≡ 5 (mod 35)"
+        },
+        {
+          "id": "b",
+          "text": "x ≡ 17 (mod 35)"
+        },
+        {
+          "id": "c",
+          "text": "x ≡ 23 (mod 35)"
+        },
+        {
+          "id": "d",
+          "text": "x ≡ 29 (mod 35)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit x = 2 + 5t. Alors 2 + 5t ≡ 3 (mod 7) donne 5t ≡ 1, et comme 5 × 3 = 15 ≡ 1, t ≡ 3 (mod 7), soit t = 3 + 7s. D'où x = 17 + 35s ✓. Contrôle : 17 = 3 × 5 + 2 et 17 = 2 × 7 + 3 ✓. L'erreur classique est de permuter les restes (23 donne 3 modulo 5 et 2 modulo 7) ou d'additionner les restes (5).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le reste de la division euclidienne de 2^2026 par 11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "11 est premier et ne divise pas 2, donc le petit théorème de Fermat donne 2^10 ≡ 1 (mod 11). Comme 2026 = 10 × 202 + 6, on a 2^2026 ≡ 2^6 = 64 = 5 × 11 + 9, donc le reste est 9 ✓. L'erreur classique est de réduire l'exposant modulo 11 (2026 ≡ 2, d'où 2^2 = 4) au lieu de le réduire modulo 10 = 11 − 1, ou de s'arrêter au reste 6 de l'exposant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels entiers naturels k le nombre N = 2^(10k + 4) + 6 est-il divisible par 11 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seulement pour k multiple de 11"
+        },
+        {
+          "id": "b",
+          "text": "Seulement pour k = 0"
+        },
+        {
+          "id": "c",
+          "text": "Seulement pour k pair"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout entier k"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par Fermat, 2^10 ≡ 1 (mod 11), donc 2^(10k) = (2^10)^k ≡ 1 pour tout k. Alors N ≡ 2^4 + 6 = 22 ≡ 0 (mod 11), pour tout k ✓. Contrôle : k = 0 donne 22 et k = 1 donne 2^14 + 6 = 16 390 = 11 × 1 490 ✓. L'erreur classique est de croire qu'une propriété vérifiée pour k = 0 dépend de k, alors que l'exposant 10k disparaît modulo 11.",
+      "difficulty": 3
+    }
+  ]
+}

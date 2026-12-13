@@ -1,0 +1,202 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Carré, similitudes directe et indirecte, centre, axe et écriture complexe",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. Soit s la similitude, directe ou indirecte, qui envoie A sur M et B sur O. Quel est son rapport ? <svg viewBox=\"0 0 190 190\"><path d=\"M30.0 160.0 L150.0 160.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M150.0 160.0 L150.0 40.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M150.0 40.0 L30.0 40.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M30.0 40.0 L30.0 160.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"30.0\" cy=\"160.0\" r=\"3.6\"/><circle cx=\"150.0\" cy=\"160.0\" r=\"3.6\"/><circle cx=\"150.0\" cy=\"40.0\" r=\"3.6\"/><circle cx=\"30.0\" cy=\"40.0\" r=\"3.6\"/><circle cx=\"90.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"90.0\" cy=\"40.0\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"20.0\" y=\"176.0\" text-anchor=\"middle\">A</text><text x=\"160.0\" y=\"176.0\" text-anchor=\"middle\">B</text><text x=\"160.0\" y=\"34.0\" text-anchor=\"middle\">C</text><text x=\"20.0\" y=\"34.0\" text-anchor=\"middle\">D</text><text x=\"102.0\" y=\"94.0\" text-anchor=\"middle\">O</text><text x=\"90.0\" y=\"30.0\" text-anchor=\"middle\">M</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "√2/2"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le rapport d'une similitude est le quotient des distances entre images et antécédents : k = MO/AB. Ici AB = 4 et MO = 2 (les affixes 2 + 4i et 2 + 2i diffèrent de 2i), donc k = 2/4 = 1/2. Le piège courant est d'écrire le quotient à l'envers (AB/MO = 2) : l'image [MO] est plus petite que [AB], le rapport est donc inférieur à 1. Vérification : (1/2) × AB = 2 = MO ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. La similitude directe f envoie A sur M et B sur O. Quelle est son écriture complexe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = (i/2)z + 2 + 4i"
+        },
+        {
+          "id": "b",
+          "text": "z′ = −(i/2)z + 4 + 2i"
+        },
+        {
+          "id": "c",
+          "text": "z′ = −(i/2)z + 2 + 4i"
+        },
+        {
+          "id": "d",
+          "text": "z′ = −2i z + 2 + 4i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une similitude directe s'écrit z′ = az + b. L'image de A (d'affixe 0) est b, donc b = 2 + 4i. L'image de B donne 4a + b = 2 + 2i, d'où 4a = −2i et a = −i/2 : rapport 1/2 et angle −π/2, car AB⃗ pointe vers la droite et MO⃗ vers le bas. Vérification : f(B) = −(i/2) × 4 + 2 + 4i = 2 + 2i ✓. L'erreur classique est de se tromper de sens pour l'angle, ce qui donne +i/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. f est la similitude directe d'écriture complexe z′ = −(i/2)z + 2 + 4i. Quelle est l'affixe de l'image de D par f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4i"
+        },
+        {
+          "id": "c",
+          "text": "10 + 4i"
+        },
+        {
+          "id": "d",
+          "text": "4 + 4i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On remplace z par 4i : f(D) = −(i/2) × 4i + 2 + 4i = 2 + 2 + 4i = 4 + 4i, l'affixe du sommet C. Les erreurs courantes : oublier la translation (on garde 2), se tromper de signe sur a (on trouve 4i) ou inverser le rapport (on trouve 10 + 4i). Vérification par le module : |f(D) − f(A)| = |4 + 4i − (2 + 4i)| = 2 et AD × 1/2 = 2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. g est la similitude indirecte qui envoie A sur M et B sur O. Quelle est son écriture complexe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = −(i/2)z̄ + 2 + 4i"
+        },
+        {
+          "id": "b",
+          "text": "z′ = (i/2)z̄ + 2 + 4i"
+        },
+        {
+          "id": "c",
+          "text": "z′ = −(i/2)z + 2 + 4i"
+        },
+        {
+          "id": "d",
+          "text": "z′ = −(i/2)z̄ + 4 + 2i"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une similitude indirecte s'écrit z′ = az̄ + b. Comme A a pour affixe 0, b = 2 + 4i. Comme B est d'affixe réelle 4, son conjugué est lui-même et 4a + b = 2 + 2i donne a = −i/2. Vérification : g(B) = −(i/2) × 4 + 2 + 4i = 2 + 2i ✓. L'erreur classique est de garder la forme z′ = az + b : elle décrit alors une similitude directe, pas la bonne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. g est la similitude indirecte qui envoie A sur M et B sur O. Son écriture complexe est z′ = −(i/2)z̄ + 2 + 4i. Quel est son centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point B"
+        },
+        {
+          "id": "b",
+          "text": "Le point D"
+        },
+        {
+          "id": "c",
+          "text": "Le point M"
+        },
+        {
+          "id": "d",
+          "text": "Le point O"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le centre d'une similitude de rapport différent de 1 est son unique point fixe. On résout z = −(i/2)z̄ + 2 + 4i ; la formule du cours donne (a·b̄ + b)/(1 − |a|²) avec a = −i/2 et b = 2 + 4i : a·b̄ = (−i/2)(2 − 4i) = −2 − i, donc le numérateur vaut 3i et le centre 3i/(3/4) = 4i, l'affixe de D. Vérification : g(4i) = −(i/2)(−4i) + 2 + 4i = −2 + 2 + 4i = 4i ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. g est la similitude indirecte qui envoie A sur M et B sur O. Son écriture complexe est z′ = −(i/2)z̄ + 2 + 4i et son centre est D. Quel est son axe ? <svg viewBox=\"0 0 190 190\"><path d=\"M30.0 160.0 L150.0 160.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M150.0 160.0 L150.0 40.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M150.0 40.0 L30.0 40.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M30.0 40.0 L30.0 160.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"30.0\" cy=\"160.0\" r=\"3.6\"/><circle cx=\"150.0\" cy=\"160.0\" r=\"3.6\"/><circle cx=\"150.0\" cy=\"40.0\" r=\"3.6\"/><circle cx=\"30.0\" cy=\"40.0\" r=\"3.6\"/><circle cx=\"90.0\" cy=\"100.0\" r=\"3.6\"/><circle cx=\"90.0\" cy=\"40.0\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"20.0\" y=\"176.0\" text-anchor=\"middle\">A</text><text x=\"160.0\" y=\"176.0\" text-anchor=\"middle\">B</text><text x=\"160.0\" y=\"34.0\" text-anchor=\"middle\">C</text><text x=\"20.0\" y=\"34.0\" text-anchor=\"middle\">D</text><text x=\"102.0\" y=\"94.0\" text-anchor=\"middle\">O</text><text x=\"90.0\" y=\"30.0\" text-anchor=\"middle\">M</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite (AD)"
+        },
+        {
+          "id": "b",
+          "text": "La droite (AC)"
+        },
+        {
+          "id": "c",
+          "text": "La droite (BD)"
+        },
+        {
+          "id": "d",
+          "text": "La parallèle à (AC) passant par D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g = h∘S, où S est la symétrie orthogonale par rapport à l'axe Δ et h l'homothétie de centre D ; Δ passe par le centre D et a pour direction l'angle arg(a)/2. Ici arg(a) = −π/2, donc la direction est −π/4, celle du vecteur 1 − i : la droite passe par D(4i) et par B(4), c'est (BD). Vérification : g(B) = O appartient bien à (BD) ✓. Le piège courant : prendre l'angle −π/2 lui-même comme direction (droite verticale (AD)) ou son opposé (parallèle à (AC)) au lieu de sa moitié.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. g est la similitude indirecte qui envoie A sur M et B sur O. Son écriture complexe est z′ = −(i/2)z̄ + 2 + 4i et son centre est D. Quelle est l'affixe de l'image de A par g∘g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2i"
+        },
+        {
+          "id": "b",
+          "text": "4 + 3i"
+        },
+        {
+          "id": "c",
+          "text": "3/2 + 3i/2"
+        },
+        {
+          "id": "d",
+          "text": "3i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g∘g est une similitude directe de rapport (1/2)² = 1/4 et de même centre D ; son angle est nul car a·ā = |a|² est réel positif : c'est l'homothétie de centre D et de rapport 1/4. Donc g∘g(A) = D + (1/4)(A − D) = 4i + (1/4)(−4i) = 3i. Vérification en deux pas : g(A) = 2 + 4i puis g(2 + 4i) = −(i/2)(2 − 4i) + 2 + 4i = −i − 2 + 2 + 4i = 3i ✓. Le piège courant : appliquer le rapport 1/2 (on trouve 2i), ou composer deux fois la similitude directe (on trouve 4 + 3i).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère orthonormé direct. ABCD est le carré d'affixes respectives 0, 4, 4 + 4i et 4i ; O est son centre et M le milieu de [CD]. g est la similitude indirecte qui envoie A sur M et B sur O. Son écriture complexe est z′ = −(i/2)z̄ + 2 + 4i. Quel point N a pour image A par g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 + 4i"
+        },
+        {
+          "id": "b",
+          "text": "8 − 4i"
+        },
+        {
+          "id": "c",
+          "text": "−8 + 4i"
+        },
+        {
+          "id": "d",
+          "text": "4 + 8i"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On résout g(N) = 0, soit −(i/2)N̄ + 2 + 4i = 0, donc N̄ = (2 + 4i)·2/i = (4 + 8i)/i = 8 − 4i. On revient à N en conjuguant : N = 8 + 4i. Vérification : g(8 + 4i) = −(i/2)(8 − 4i) + 2 + 4i = −4i − 2 + 2 + 4i = 0 ✓. Le piège courant : oublier que N̄ et non N est isolé, ce qui donne 8 − 4i.",
+      "difficulty": 3
+    }
+  ]
+}

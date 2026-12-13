@@ -1,0 +1,202 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Tétraèdre, sphère tangente, homothétie et distance à une droite",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Quelle est la nature du triangle ABC ? <svg viewBox=\"0 0 260 220\"><path d=\"M188.9 41.2 L230.0 30.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M188.9 41.2 L117.9 142.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M230.0 30.0 L117.9 142.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M188.9 41.2 L30.0 106.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M230.0 30.0 L30.0 106.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M117.9 142.1 L30.0 106.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"188.9\" cy=\"41.2\" r=\"3.6\"/><circle cx=\"230.0\" cy=\"30.0\" r=\"3.6\"/><circle cx=\"117.9\" cy=\"142.1\" r=\"3.6\"/><circle cx=\"30.0\" cy=\"106.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"178.9\" y=\"53.2\" text-anchor=\"middle\">A</text><text x=\"240.0\" y=\"26.0\" text-anchor=\"middle\">B</text><text x=\"107.9\" y=\"154.1\" text-anchor=\"middle\">C</text><text x=\"42.0\" y=\"116.6\" text-anchor=\"middle\">D</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équilatéral"
+        },
+        {
+          "id": "b",
+          "text": "Isocèle en A mais non rectangle"
+        },
+        {
+          "id": "c",
+          "text": "Rectangle et isocèle en A"
+        },
+        {
+          "id": "d",
+          "text": "Rectangle en A mais non isocèle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a AB⃗(2, 2, 1) et AC⃗(2, −1, −2), donc AB = AC = √9 = 3 et AB⃗·AC⃗ = 4 − 2 − 2 = 0 : le triangle est isocèle et rectangle en A. Vérification : BC⃗(0, −3, −3) donne BC = 3√2, et 9 + 9 = 18 = BC² ✓. Le piège courant : s'arrêter à AB = AC et conclure trop vite au triangle équilatéral, alors que BC = 3√2 ≠ 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Quelle est une équation cartésienne du plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − 2y + 2z − 1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "x + 2y + 2z − 5 = 0"
+        },
+        {
+          "id": "c",
+          "text": "2x − y − 2z + 1 = 0"
+        },
+        {
+          "id": "d",
+          "text": "2x + 2y + z − 5 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ ∧ AC⃗ = (2·(−2) − 1·(−1), 1·2 − 2·(−2), 2·(−1) − 2·2) = (−3, 6, −6) = −3(1, −2, 2) est normal au plan, d'où x − 2y + 2z + d = 0 ; A donne 1 − 2 + 2 + d = 0, soit d = −1. Vérification : B donne 3 − 6 + 4 − 1 = 0 et C donne 3 − 0 − 2 − 1 = 0 ✓. Le piège courant : prendre AB⃗ ou AC⃗ comme vecteur normal, alors qu'ils sont dans le plan.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Quel est le volume du tétraèdre ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "27"
+        },
+        {
+          "id": "d",
+          "text": "9/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V = (1/6)|(AB⃗ ∧ AC⃗)·AD⃗| avec AB⃗ ∧ AC⃗ = (−3, 6, −6) et AD⃗(5, −2, 0) : le produit scalaire vaut −15 − 12 + 0 = −27, donc V = 27/6 = 9/2. Vérification : base d'aire (1/2) × 3 × 3 = 9/2 et hauteur 3, donc (1/3)(9/2)(3) = 9/2 ✓. Le piège courant : oublier le facteur 1/6 et garder 27.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Le plan (ABC) a pour équation x − 2y + 2z − 1 = 0. Quel est le rayon de la sphère de centre D tangente à ce plan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "√29"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une sphère de centre D est tangente à un plan quand son rayon est la distance de D au plan : d(D, (ABC)) = |6 + 2 + 2 − 1|/√(1 + 4 + 4) = 9/3 = 3. Vérification : le volume 9/2 vaut (1/3) × (aire 9/2) × 3 ✓. Le piège courant : oublier de normaliser (on garde 9), diviser par 9 (on trouve 1) ou confondre avec la longueur AD = √29.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Le plan (ABC) a pour équation x − 2y + 2z − 1 = 0 et la sphère Σ de centre D(6, −1, 1) et de rayon 3 lui est tangente. Quel est le point de contact ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(7, −3, 3)"
+        },
+        {
+          "id": "b",
+          "text": "(5, 1, −1)"
+        },
+        {
+          "id": "c",
+          "text": "(3, 5, −5)"
+        },
+        {
+          "id": "d",
+          "text": "(−3, 17, −17)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le point de contact est le projeté orthogonal H de D sur le plan : H = D − (9/9)(1, −2, 2) = (5, 1, −1). Vérification : 5 − 2 − 2 − 1 = 0 ✓ et DH = ‖(1, −2, 2)‖ = 3 ✓. Le piège courant : se tromper de sens (on trouve (7, −3, 3), de l'autre côté du plan) ou ne pas normaliser le vecteur normal.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Quelle est la distance du point D à la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "√29"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "d(D, (AB)) = ‖AD⃗ ∧ AB⃗‖/‖AB⃗‖ avec AD⃗(5, −2, 0) et AB⃗(2, 2, 1) : AD⃗ ∧ AB⃗ = (−2, −5, 14), de norme √(4 + 25 + 196) = 15, donc la distance vaut 15/3 = 5. Vérification : AD² = 29 = 5² + 2² (distance à la droite au carré plus projection de AD sur AB au carré, AD⃗·AB⃗/3 = 2) ✓. Le piège courant : confondre avec la distance au plan (3), seule la distance à la droite compte ici, ou oublier de diviser par ‖AB⃗‖ (15).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Σ est la sphère de centre D et de rayon 3, et D est à la distance 5 de la droite (AB). Quelle est la plus petite distance entre un point de Σ et la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le point de Σ le plus proche de (AB) est sur le segment joignant D à son projeté sur (AB), à la distance 3 de D : la distance minimale vaut 5 − 3 = 2. Vérification : 5 > 3, donc la droite ne coupe pas la sphère, et un résultat nul est exclu ✓. Le piège courant : utiliser la distance de D au plan (3) à la place de celle à la droite, ce qui donnerait 3 − 3 = 0 et ferait croire que la droite touche la sphère.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct de l'espace, on se donne les points A(1, 1, 1), B(3, 3, 2), C(3, 0, −1) et D(6, −1, 1). Soit h l'homothétie de centre A et de rapport −2, et Σ′ = h(Σ), où Σ est la sphère de centre D(6, −1, 1) et de rayon 3. Quel est le centre de Σ′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−9, 5, 1)"
+        },
+        {
+          "id": "b",
+          "text": "(11, −3, 1)"
+        },
+        {
+          "id": "c",
+          "text": "(−3/2, 2, 1)"
+        },
+        {
+          "id": "d",
+          "text": "(−12, 2, −2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le centre de Σ′ est h(D) = A + (−2)·AD⃗ = (1, 1, 1) + (−10, 4, 0) = (−9, 5, 1), et son rayon vaut |−2| × 3 = 6. Vérification : l'homothétie conserve le contact, donc Σ′ reste tangente au plan (ABC) qui contient A : d((−9, 5, 1), (ABC)) = |−9 − 10 + 2 − 1|/3 = 18/3 = 6 ✓. Le piège courant : oublier le signe du rapport (on trouve (11, −3, 1)) ou prendre O comme centre (on trouve (−12, 2, −2)).",
+      "difficulty": 3
+    }
+  ]
+}

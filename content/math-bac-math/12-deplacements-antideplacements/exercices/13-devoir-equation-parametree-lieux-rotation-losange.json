@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : équation à paramètre angulaire, lieux de points, rotation et quadrilatère",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel θ de l'intervalle ]0 ; π[, on considère l'équation (E_θ) : z² − (1 + e^(iθ))z + e^(iθ) = 0. Quel est le discriminant de (E_θ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 − e^(iθ))²"
+        },
+        {
+          "id": "b",
+          "text": "1 + e^(2iθ) − 4e^(iθ)"
+        },
+        {
+          "id": "c",
+          "text": "(1 + e^(iθ))²"
+        },
+        {
+          "id": "d",
+          "text": "1 − e^(2iθ)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Δ = (1 + e^(iθ))² − 4e^(iθ) = 1 + 2e^(iθ) + e^(2iθ) − 4e^(iθ) = 1 − 2e^(iθ) + e^(2iθ) = (1 − e^(iθ))² ✓. Pièges courants : oublier le double produit 2e^(iθ) en développant le carré (on trouve 1 + e^(2iθ) − 4e^(iθ)), oublier de retrancher 4ac (on trouve (1 + e^(iθ))²), ou confondre un carré parfait avec une différence de carrés (on trouve 1 − e^(2iθ)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel θ de l'intervalle ]0 ; π[, on considère l'équation (E_θ) : z² − (1 + e^(iθ))z + e^(iθ) = 0. Le discriminant de (E_θ) vaut (1 − e^(iθ))². Quelles sont les solutions de (E_θ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 et 2e^(iθ)"
+        },
+        {
+          "id": "b",
+          "text": "1 et e^(iθ)"
+        },
+        {
+          "id": "c",
+          "text": "1 + e^(iθ) et 1 − e^(iθ)"
+        },
+        {
+          "id": "d",
+          "text": "−1 et −e^(iθ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une racine carrée du discriminant est δ = 1 − e^(iθ). Les solutions sont (1 + e^(iθ) + δ)/2 = 2/2 = 1 et (1 + e^(iθ) − δ)/2 = 2e^(iθ)/2 = e^(iθ) ✓. Contrôle : leur somme est 1 + e^(iθ) et leur produit e^(iθ). Pièges courants : oublier la division par 2 (on trouve 2 et 2e^(iθ)), s'arrêter à la somme et à δ, ou oublier que −b est positif (on trouve les opposés).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour θ dans ]0 ; π[, on note A le point d'affixe 1, M_θ le point d'affixe e^(iθ) et I le milieu de [AM_θ] ; la figure représente la situation pour une valeur de θ. Quelle est l'écriture trigonométrique de l'affixe de I ?\n\n<svg viewBox=\"0 0 300 200\"><path d=\"M105 150 H285\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M130 175 V25\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M285 150 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M130 25 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><path d=\"M30 150 A100 100 0 0 1 230 150\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"230.0\" y2=\"150.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130.0\" y1=\"150.0\" x2=\"80.0\" y2=\"63.4\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"230.0\" y1=\"150.0\" x2=\"80.0\" y2=\"63.4\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><g fill=\"#0f172a\"><circle cx=\"130.0\" cy=\"150.0\" r=\"4\"/><circle cx=\"230.0\" cy=\"150.0\" r=\"4\"/><circle cx=\"80.0\" cy=\"63.4\" r=\"4\"/></g><g fill=\"#b45309\"><circle cx=\"155.0\" cy=\"106.7\" r=\"4\"/></g><text x=\"116\" y=\"166\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"232\" y=\"166\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"64\" y=\"57\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">M</text><text x=\"161\" y=\"99\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">I</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_I = sin(θ/2) e^(iθ/2)"
+        },
+        {
+          "id": "b",
+          "text": "z_I = 2cos(θ/2) e^(iθ/2)"
+        },
+        {
+          "id": "c",
+          "text": "z_I = cos(θ/2) e^(iθ/2)"
+        },
+        {
+          "id": "d",
+          "text": "z_I = cos θ e^(iθ)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "z_I = (1 + e^(iθ))/2. On factorise par l'angle moitié : 1 + e^(iθ) = e^(iθ/2)(e^(−iθ/2) + e^(iθ/2)) = 2cos(θ/2) e^(iθ/2). Donc z_I = cos(θ/2) e^(iθ/2) ✓, avec cos(θ/2) > 0 puisque θ/2 ∈ ]0 ; π/2[. Pièges courants : confondre avec la factorisation de 1 − e^(iθ) (qui fait apparaître un sinus), oublier de diviser par 2, ou ne pas diviser l'angle par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel θ de l'intervalle ]0 ; π[, on considère l'équation (E_θ) : z² − (1 + e^(iθ))z + e^(iθ) = 0. On note A le point d'affixe 1, M_θ celui d'affixe e^(iθ) et I le milieu de [AM_θ], d'affixe (1 + e^(iθ))/2. Quel est l'ensemble des points I quand θ décrit ]0 ; π[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle entier de diamètre [OA]"
+        },
+        {
+          "id": "b",
+          "text": "le demi-cercle supérieur de diamètre [OA], extrémités O et A comprises"
+        },
+        {
+          "id": "c",
+          "text": "le demi-cercle supérieur de centre O et de rayon 1, sans ses extrémités"
+        },
+        {
+          "id": "d",
+          "text": "le demi-cercle supérieur de diamètre [OA], sans ses extrémités O et A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On a z_I − 1/2 = e^(iθ)/2, donc |z_I − 1/2| = 1/2 : I est sur le cercle de centre le milieu de [OA] et de rayon 1/2, c'est-à-dire de diamètre [OA]. Mais Im(z_I) = (sin θ)/2 > 0 pour θ ∈ ]0 ; π[ : seul le demi-cercle supérieur est décrit, et les extrémités sont atteintes pour θ = 0 (I = A) et θ = π (I = O), valeurs exclues ✓. Piège courant : ignorer le domaine du paramètre et donner le cercle entier, ou en inclure les extrémités. On peut aussi confondre le lieu de I avec celui de M_θ (centre O, rayon 1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel θ de l'intervalle ]0 ; π[, on considère l'équation (E_θ) : z² − (1 + e^(iθ))z + e^(iθ) = 0. Soit f l'application du plan dans lui-même d'écriture complexe z′ = e^(iθ)z + 1 − e^(iθ). Quelle est la nature de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la rotation de centre A(1) et d'angle θ"
+        },
+        {
+          "id": "b",
+          "text": "la rotation de centre O et d'angle θ"
+        },
+        {
+          "id": "c",
+          "text": "la translation de vecteur d'affixe 1 − e^(iθ)"
+        },
+        {
+          "id": "d",
+          "text": "la rotation d'angle θ et de centre le point d'affixe 1 − e^(iθ)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'écriture z′ = az + b avec a = e^(iθ) et b = 1 − e^(iθ). Comme θ ∈ ]0 ; π[, a ≠ 1 : f est une rotation d'angle arg(a) = θ, de centre le point d'affixe b/(1 − a) = (1 − e^(iθ))/(1 − e^(iθ)) = 1, c'est-à-dire A ✓ (contrôle : f(1) = e^(iθ) + 1 − e^(iθ) = 1). Pièges courants : oublier b dans le calcul du centre, prendre b lui-même pour le centre, ou conclure à une translation en oubliant la condition a ≠ 1 — que garantit ici le domaine de θ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel θ de l'intervalle ]0 ; π[, on considère l'équation (E_θ) : z² − (1 + e^(iθ))z + e^(iθ) = 0. On note A le point d'affixe 1, M_θ celui d'affixe e^(iθ), et K le point d'affixe 1 + e^(iθ). Quelle est la nature du quadrilatère OAKM_θ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "un carré, quelle que soit la valeur de θ"
+        },
+        {
+          "id": "b",
+          "text": "un rectangle, qui est un carré uniquement pour θ = π/2"
+        },
+        {
+          "id": "c",
+          "text": "un losange, qui est un carré uniquement pour θ = π/2"
+        },
+        {
+          "id": "d",
+          "text": "un parallélogramme quelconque, jamais un losange"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a z_O + z_K = 1 + e^(iθ) = z_A + z_M : les diagonales [OK] et [AM] ont même milieu, donc OAKM est un parallélogramme. De plus OA = 1 = OM : deux côtés consécutifs sont égaux, c'est un losange. C'est un carré si et seulement si l'angle (OA⃗, OM⃗) = θ vaut π/2 ✓ (θ ∈ ]0 ; π[ garantit que le quadrilatère n'est jamais aplati). Pièges courants : prendre le quadrilatère pour un rectangle (rien n'impose un angle droit), ou pour un carré pour tout θ, ou négliger l'égalité OA = OM.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rapporte le plan complexe à un repère (O ; u⃗, v⃗) orthonormé direct. Pour tout réel θ de l'intervalle ]0 ; π[, on considère l'équation (E_θ) : z² − (1 + e^(iθ))z + e^(iθ) = 0. On note K le point d'affixe 1 + e^(iθ) = 2cos(θ/2) e^(iθ/2). Pour quelle valeur de θ dans ]0 ; π[ le point K appartient-il au cercle de centre O et de rayon 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ = π/3"
+        },
+        {
+          "id": "b",
+          "text": "θ = 2π/3"
+        },
+        {
+          "id": "c",
+          "text": "θ = π/2"
+        },
+        {
+          "id": "d",
+          "text": "θ = 4π/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour θ ∈ ]0 ; π[, cos(θ/2) > 0 donc |z_K| = 2cos(θ/2). La condition |z_K| = 1 donne cos(θ/2) = 1/2, soit θ/2 = π/3 et θ = 2π/3 ✓ (qui est bien dans ]0 ; π[). Pièges courants : oublier de doubler l'angle (on trouve π/3), prendre la valeur du cas du carré où |z_K| = √2 (on trouve π/2), ou résoudre sans tenir compte du domaine : la valeur 4π/3 n'est pas dans ]0 ; π[ et donne d'ailleurs cos(θ/2) < 0.",
+      "difficulty": 3
+    }
+  ]
+}

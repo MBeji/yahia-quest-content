@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : intégrale d'une fonction à deux branches, somme associée à une intégrale et composée",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(t) = t si 0 ≤ t ≤ 1 et f(t) = 1/t² si t > 1, et F(x) = ∫ de 0 à x f(t) dt. Pourquoi F est-elle dérivable sur [0 ; +∞[, et que vaut F′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue en 1, car ses limites à gauche et à droite valent 1 = f(1) : f est continue sur [0 ; +∞[, donc F′ = f"
+        },
+        {
+          "id": "b",
+          "text": "f est continue sur [0 ; 1] et sur ]1 ; +∞[ séparément, ce qui suffit pour que F soit dérivable en 1 avec F′ = f"
+        },
+        {
+          "id": "c",
+          "text": "f n'est pas continue en 1 puisqu'elle change d'expression en ce point : F n'est pas dérivable en 1 et F′ = f ailleurs"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable en 1, donc continue en 1 : F est dérivable sur [0 ; +∞[ et F′ = f partout"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour t ≤ 1, f(t) = t tend vers 1 en 1 par la gauche ; pour t > 1, f(t) = 1/t² tend vers 1 en 1 par la droite ; et f(1) = 1. Les deux limites latérales coïncident avec f(1) : f est continue sur [0 ; +∞[, donc F, primitive de f qui s'annule en 0, est dérivable et F′ = f ✓. Piège classique : étudier chaque morceau séparément sans comparer les limites au point de raccord, ou croire que changer d'expression suffit à créer une discontinuité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(t) = t si 0 ≤ t ≤ 1 et f(t) = 1/t² si t > 1, et F(x) = ∫ de 0 à x f(t) dt. Quelle est l'expression de F(x) pour x ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = 1 − 1/x"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = 3/2 − 1/x"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = 1/x − 1/2"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = x²/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≥ 1, on découpe par Chasles : F(x) = ∫ de 0 à 1 de t dt + ∫ de 1 à x de t⁻² dt = 1/2 + [−1/t] de 1 à x = 1/2 + 1 − 1/x = 3/2 − 1/x ✓. On vérifie le raccord : à x = 1, 3/2 − 1 = 1/2 = F(1). Piège classique : oublier la constante 1/2 apportée par la première branche (la courbe de F aurait alors un saut en 1), se tromper de signe sur la primitive de 1/t², ou garder x²/2 au-delà du point de raccord.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(t) = t si 0 ≤ t ≤ 1 et f(t) = 1/t² si t > 1, et F(x) = ∫ de 0 à x f(t) dt. Quelle est la limite de F(x) quand x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "5/2"
+        },
+        {
+          "id": "c",
+          "text": "3/2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≥ 1, F(x) = 3/2 − 1/x, et 1/x tend vers 0 quand x tend vers +∞ : F(x) tend vers 3/2 ✓. F est croissante (F′ = f ≥ 0) et majorée par 3/2 : l'aire sous la courbe de f, bien que non bornée en largeur, reste finie. Piège classique : conclure à +∞ parce que le domaine d'intégration est infini, s'arrêter à la valeur F(1) = 1/2 du point de raccord, ou se tromper dans la constante d'intégration.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(t) = t si 0 ≤ t ≤ 1 et f(t) = 1/t² si t > 1, et F(x) = ∫ de 0 à x f(t) dt. Que dit-on de la dérivabilité de f en 1, et de l'existence de F″(1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′_g(1) = 1 = f(1) : f est dérivable en 1 et F″(1) = f′(1) existe, la dérivée à gauche suffisant à conclure"
+        },
+        {
+          "id": "b",
+          "text": "f est continue en 1, donc dérivable en 1 : F″(1) = f′(1) existe"
+        },
+        {
+          "id": "c",
+          "text": "f′_g(1) = 1 et f′_d(1) = 2 diffèrent : f n'est pas dérivable en 1, donc F n'a pas de dérivée seconde en 1"
+        },
+        {
+          "id": "d",
+          "text": "f′_g(1) = 1 et f′_d(1) = −2 diffèrent : f n'est pas dérivable en 1, donc F n'a pas de dérivée seconde en 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Comme F′ = f, F″(1) existe si et seulement si f est dérivable en 1. À gauche, f(t) = t donne f′_g(1) = 1. À droite, f(t) = 1/t² donne f′(t) = −2/t³, donc f′_d(1) = −2. Les deux nombres dérivés diffèrent : f n'est pas dérivable en 1 et F″(1) n'existe pas ✓ (la courbe de f a un point anguleux en 1, alors que celle de F reste lisse). Piège classique : n'étudier que le côté gauche, perdre le signe moins en dérivant 1/t², ou confondre continuité et dérivabilité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(t) = t si 0 ≤ t ≤ 1 et f(t) = 1/t² si t > 1, F(x) = ∫ de 0 à x f(t) dt. On admet que, pour toute fonction g continue sur [a ; b], la somme ((b − a)/n) × Σ (k = 1 → n) g(a + k(b − a)/n) tend vers ∫ de a à b de g(t) dt. Soit u_n = (1/n) × Σ (k = 1 → n) f(2k/n). Quelle est la limite de u_n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "1/4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec a = 0, b = 2 et g = f (continue sur [0 ; 2]), la somme (2/n) × Σ (k = 1 → n) f(2k/n) tend vers ∫ de 0 à 2 de f(t) dt = F(2) = 1. Or u_n = (1/2) × (2/n) × Σ (k = 1 → n) f(2k/n), donc u_n tend vers 1/2 ✓. Piège classique : oublier le facteur 1/2 qui sépare u_n de la somme de Riemann (on trouve 1), ou se tromper de branche en calculant l'intégrale, ce qui fausse F(2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(t) = t si 0 ≤ t ≤ 1 et f(t) = 1/t² si t > 1, F(x) = ∫ de 0 à x f(t) dt, et H(x) = F(x²) pour x ≥ 0. Que vaut H′(√2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2/4"
+        },
+        {
+          "id": "b",
+          "text": "√2/2"
+        },
+        {
+          "id": "c",
+          "text": "4√2"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "H = F∘u avec u(x) = x², donc H′(x) = u′(x) × F′(u(x)) = 2x × f(x²). En x = √2 : x² = 2 > 1, donc f(2) = 1/4, et H′(√2) = 2√2 × 1/4 = √2/2 ✓. Piège classique : oublier le facteur u′(x) = 2x (on trouve 1/4), le remplacer par x (on trouve √2/4), ou évaluer f sur la mauvaise branche (f(2) = 2 donnerait 4√2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit F(y) = y²/2 si 0 ≤ y ≤ 1 et F(y) = 3/2 − 1/y si y ≥ 1, et H(x) = F(x²) pour x ≥ 0. Quelle est la solution de l'équation H(x) = 1 dans [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 2"
+        },
+        {
+          "id": "b",
+          "text": "x = ⁴√2"
+        },
+        {
+          "id": "c",
+          "text": "x = √2"
+        },
+        {
+          "id": "d",
+          "text": "H(x) = 1 n'a aucune solution dans [0 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si x ≤ 1, x² ≤ 1 et H(x) = x⁴/2 ≤ 1/2 < 1 : pas de solution. Si x ≥ 1, x² ≥ 1 et H(x) = 3/2 − 1/x² ; H(x) = 1 donne 1/x² = 1/2, soit x² = 2, donc x = √2 ≥ 1 ✓. Piège classique : résoudre F(y) = 1 (on trouve y = 2) sans revenir à x = √y, appliquer la première branche y²/2 = 1 hors de son domaine (on trouve ⁴√2), ou oublier la constante 3/2 et croire que H n'atteint jamais 1.",
+      "difficulty": 3
+    }
+  ]
+}

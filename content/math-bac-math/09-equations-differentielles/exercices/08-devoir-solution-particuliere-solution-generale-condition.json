@@ -1,0 +1,154 @@
+{
+  "title": "⭐⭐ Exercice de devoir : équation y′ − 2y = 6x − 1, solution particulière et solution générale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "On étudie l'équation différentielle (E) : y′ − 2y = 6x − 1, d'inconnue y dérivable sur ℝ. Sur ℝ, on définit la fonction g par g(x) = −3x − 1. Que vaut g′(x) − 2g(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6x − 5"
+        },
+        {
+          "id": "b",
+          "text": "6x − 1"
+        },
+        {
+          "id": "c",
+          "text": "6x + 2"
+        },
+        {
+          "id": "d",
+          "text": "−6x − 5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive : g′(x) = −3. Puis −2g(x) = −2(−3x − 1) = 6x + 2. Donc g′(x) − 2g(x) = −3 + 6x + 2 = 6x − 1 ✓, ce qui est exactement le second membre de (E) : g est une solution particulière de (E). Pièges courants : oublier g′ (on trouve 6x + 2), se tromper de signe sur la constante en développant −2 × (−1) (on trouve 6x − 5), ou calculer g′ + 2g au lieu de g′ − 2g (on trouve −6x − 5).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On étudie l'équation différentielle (E) : y′ − 2y = 6x − 1, d'inconnue y dérivable sur ℝ. La fonction g : x ↦ −3x − 1 est solution de (E). Soit f une solution quelconque de (E) et h = f − g. Quelle équation h vérifie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h′ − 2h = 6x − 1"
+        },
+        {
+          "id": "b",
+          "text": "h′ + 2h = 0"
+        },
+        {
+          "id": "c",
+          "text": "h′ − 2h = 0"
+        },
+        {
+          "id": "d",
+          "text": "h′ − 2h = 12x − 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par linéarité de la dérivation, h′ − 2h = (f′ − 2f) − (g′ − 2g) = (6x − 1) − (6x − 1) = 0 ✓. La différence de deux solutions de (E) élimine le second membre : h est solution de l'équation sans second membre y′ − 2y = 0. Pièges courants : croire que h garde le second membre 6x − 1, changer le signe du coefficient de y, ou additionner f et g au lieu de les soustraire (le second membre double, 12x − 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie l'équation différentielle (E) : y′ − 2y = 6x − 1, d'inconnue y dérivable sur ℝ. La fonction g : x ↦ −3x − 1 est une solution particulière de (E), et toute solution f de (E) vérifie : f − g est solution de y′ − 2y = 0. Quelles sont toutes les solutions de (E) sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ −3x − 1 uniquement"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ ke^(2x), k réel"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ ke^(−2x) − 3x − 1, k réel"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ ke^(2x) − 3x − 1, k réel"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les solutions de y′ − 2y = 0, soit y′ = 2y, sont les fonctions x ↦ ke^(2x), k réel. Comme f − g est de cette forme, f(x) = ke^(2x) + g(x) = ke^(2x) − 3x − 1 ✓ ; réciproquement chacune de ces fonctions vérifie (E). Piège courant : prendre la solution particulière pour LA solution — g n'est qu'une solution parmi une infinité (celle qui correspond à k = 0). On oublie aussi parfois de recopier g, ou on change le signe de l'exposant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie l'équation différentielle (E) : y′ − 2y = 6x − 1, d'inconnue y dérivable sur ℝ. Les solutions de (E) sont les fonctions x ↦ ke^(2x) − 3x − 1, k réel. Quelle est la solution f de (E) qui vérifie f(0) = 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = 3e^(2x) − 3x − 1"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = 2e^(2x) − 3x − 1"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = e^(2x) − 3x − 1"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = 3e^(2x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit la condition sur la solution générale : f(0) = k × e^0 − 3 × 0 − 1 = k − 1. Donc k − 1 = 2, soit k = 3, et f(x) = 3e^(2x) − 3x − 1 ✓ (contrôle : f(0) = 3 − 0 − 1 = 2). Pièges courants : écrire k = f(0) en oubliant que la solution particulière vaut −1 en 0 (on trouve 2e^(2x) − 3x − 1), se tromper de signe sur ce −1 (on trouve k = 1), ou calculer k correctement puis oublier d'ajouter la solution particulière.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ℝ, on définit la fonction f par f(x) = 3e^(2x) − 3x − 1. Pour quelle valeur de x la dérivée f′ s'annule-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = (ln 2)/2"
+        },
+        {
+          "id": "b",
+          "text": "x = −(ln 2)/2"
+        },
+        {
+          "id": "c",
+          "text": "x = −ln 2"
+        },
+        {
+          "id": "d",
+          "text": "x = −(2 ln 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive : f′(x) = 6e^(2x) − 3. Alors f′(x) = 0 ⟺ e^(2x) = 1/2 ⟺ 2x = ln(1/2) = −ln 2 ⟺ x = −(ln 2)/2 ✓. Pièges courants : écrire e^(2x) = 2 (on trouve (ln 2)/2), oublier de diviser par 2 la valeur de 2x (on trouve −ln 2), ou multiplier par 2 au lieu de diviser (on trouve −2 ln 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ℝ, on définit la fonction f par f(x) = 3e^(2x) − 3x − 1, et x₀ = −(ln 2)/2 la valeur en laquelle f′ s'annule. Que vaut f(x₀) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2 − (3 ln 2)/2"
+        },
+        {
+          "id": "b",
+          "text": "3/2 + (3 ln 2)/2"
+        },
+        {
+          "id": "c",
+          "text": "1/2 + (3 ln 2)/2"
+        },
+        {
+          "id": "d",
+          "text": "1/2 + 3 ln 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a e^(2x₀) = e^(−ln 2) = 1/2, donc 3e^(2x₀) = 3/2. Ensuite −3x₀ = (3 ln 2)/2. Ainsi f(x₀) = 3/2 + (3 ln 2)/2 − 1 = 1/2 + (3 ln 2)/2 ✓. Pièges courants : se tromper de signe sur −3x₀ (on trouve 1/2 − (3 ln 2)/2), oublier le −1 final (on trouve 3/2 + (3 ln 2)/2), ou oublier que x₀ contient le facteur 1/2 (on trouve 1/2 + 3 ln 2).",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : racine d'une expression en exponentielles, réciproque, volume et suite d'intégrales",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie par f(x) = √(2e^x − e^(2x)). Quel est son ensemble de définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; ln 2]"
+        },
+        {
+          "id": "b",
+          "text": "[ln 2 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "ℝ tout entier, car e^x est strictement positif pour tout réel x"
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; 2]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x) existe si et seulement si 2e^x − e^(2x) = e^x(2 − e^x) ≥ 0. Comme e^x > 0, cela équivaut à e^x ≤ 2, c'est-à-dire x ≤ ln 2 : l'ensemble de définition est ]−∞ ; ln 2] ✓. Piège classique : inverser l'inégalité en passant au logarithme, confondre e^x ≤ 2 avec x ≤ 2, ou croire que la positivité de e^x suffit à rendre le radicande positif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie par f(x) = √(2e^x − e^(2x)). Elle est définie sur ]−∞ ; ln 2] et f(ln 2) = 0. Que peut-on dire de la dérivabilité de f à gauche en ln 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable à gauche en ln 2 avec f′_g(ln 2) = −2, valeur de e^x(1 − e^x) en ln 2 dans l'expression de f′(x)"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas dérivable à gauche en ln 2 : le taux d'accroissement tend vers −∞, d'où une demi-tangente verticale"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable à gauche en ln 2 avec f′_g(ln 2) = 0, car la courbe y admet une tangente horizontale en son minimum"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable à gauche en ln 2, puisque f′(x) = e^x(1 − e^x)/f(x) est défini pour tout x < ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x < ln 2, f(x)/(x − ln 2) = −e^(x/2) √(2 − e^x)/(ln 2 − x) = −e^(x/2) × √((2 − e^x)/(ln 2 − x)) / √(ln 2 − x). Quand x tend vers ln 2 : e^(x/2) tend vers √2 et (2 − e^x)/(ln 2 − x) tend vers 2 (nombre dérivé de e^x en ln 2), donc le numérateur tend vers −2 et le dénominateur vers 0⁺ : le taux tend vers −∞ ✓. Piège classique : calculer f′ par la formule générale et remplacer x par ln 2 en oubliant que le dénominateur f(x) s'annule, ou croire qu'un point où f s'annule a une tangente horizontale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie par f(x) = √(2e^x − e^(2x)). Sur [0 ; ln 2], f est strictement décroissante, de f(0) = 1 à f(ln 2) = 0, donc bijective de [0 ; ln 2] sur [0 ; 1]. Quelle est l'expression de sa réciproque f⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f⁻¹(y) = ln(1 − √(1 − y²))"
+        },
+        {
+          "id": "b",
+          "text": "f⁻¹(y) = ln(2 − y²)"
+        },
+        {
+          "id": "c",
+          "text": "f⁻¹(y) = ln(1 + √(1 − y²))"
+        },
+        {
+          "id": "d",
+          "text": "f⁻¹(y) = ln(1 + √(1 + y²))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Posons X = e^x ∈ [1 ; 2] : y² = 2X − X², soit (X − 1)² = 1 − y². Comme X ≥ 1 sur [0 ; ln 2], X = 1 + √(1 − y²), donc x = ln(1 + √(1 − y²)) ✓. Contrôle aux bornes : y = 1 donne ln 1 = 0, et y = 0 donne ln 2. Piège classique : retenir la racine X = 1 − √(1 − y²), qui correspond à x ≤ 0 (hors de [0 ; ln 2]), traiter e^(2x) comme e^x (on trouve ln(2 − y²)), ou se tromper de signe sous la racine.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = √(2e^x − e^(2x)) sur [0 ; ln 2]. Quel est le volume du solide engendré par la rotation autour de l'axe des abscisses de l'arc d'équation y = f(x), 0 ≤ x ≤ ln 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "−π"
+        },
+        {
+          "id": "c",
+          "text": "7π/2"
+        },
+        {
+          "id": "d",
+          "text": "π/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le volume vaut V = π ∫ de 0 à ln 2 de f²(x) dx = π ∫ de 0 à ln 2 de (2e^x − e^(2x)) dx = π [2e^x − e^(2x)/2] de 0 à ln 2 = π ((4 − 2) − (2 − 1/2)) = π × 1/2 = π/2 ✓. Piège classique : oublier le facteur π (on trouve 1/2), oublier le facteur 1/2 dans la primitive de e^(2x) (on trouve −π), ou se tromper de signe sur le terme en e^(2x) (on trouve 7π/2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = √(2e^x − e^(2x)) sur [0 ; ln 2], avec 0 ≤ f(x) ≤ 1, et u_n = ∫ de 0 à ln 2 de e^(−nx) f(x) dx pour n ≥ 1. Quel encadrement de u_n obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ≤ u_n ≤ (1 − 2^(−n))/n, car 0 ≤ f(x) ≤ 1 sur [0 ; ln 2]"
+        },
+        {
+          "id": "b",
+          "text": "0 ≤ u_n ≤ n × (1 − 2^(−n)), car 0 ≤ f(x) ≤ 1 sur [0 ; ln 2]"
+        },
+        {
+          "id": "c",
+          "text": "0 ≤ u_n ≤ (2^n − 1)/n, car 0 ≤ f(x) ≤ 1 sur [0 ; ln 2]"
+        },
+        {
+          "id": "d",
+          "text": "(1 − 2^(−n))/n ≤ u_n, car f(x) ≥ 1 sur [0 ; ln 2]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme e^(−nx) > 0 et 0 ≤ f(x) ≤ 1, on a 0 ≤ e^(−nx) f(x) ≤ e^(−nx). En intégrant sur [0 ; ln 2] : 0 ≤ u_n ≤ [−e^(−nx)/n] de 0 à ln 2 = (1 − e^(−n ln 2))/n = (1 − 2^(−n))/n ✓. Piège classique : se tromper dans la primitive de e^(−nx) (facteur n au lieu de 1/n, ou exposant positif), ou inverser le sens de l'inégalité en croyant f(x) ≥ 1 alors que f est majorée par f(0) = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit u_n = ∫ de 0 à ln 2 de e^(−nx) f(x) dx pour n ≥ 1, où f est positive sur [0 ; ln 2]. Que peut-on dire du sens de variation de (u_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(u_n) est croissante, puisque chaque u_n est l'intégrale d'une fonction positive sur [0 ; ln 2]"
+        },
+        {
+          "id": "b",
+          "text": "(u_n) est décroissante : e^(−(n+1)x) ≤ e^(−nx) pour x ≥ 0 et f ≥ 0, donc u_(n+1) ≤ u_n"
+        },
+        {
+          "id": "c",
+          "text": "(u_n) est croissante : pour x ≥ 0, e^(−(n+1)x) ≥ e^(−nx), et f est positive, donc u_(n+1) ≥ u_n"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas conclure sur le sens de variation, car f n'est pas dérivable en ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour tout x de [0 ; ln 2], e^(−(n+1)x) = e^(−nx) × e^(−x) ≤ e^(−nx) car e^(−x) ≤ 1. En multipliant par f(x) ≥ 0 puis en intégrant (positivité de l'intégrale), u_(n+1) ≤ u_n : la suite est décroissante ✓. Piège classique : déduire la croissance de la positivité des intégrales, ou inverser l'inégalité entre deux exponentielles de pente négative.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit u_n = ∫ de 0 à ln 2 de e^(−nx) f(x) dx pour n ≥ 1, avec 0 ≤ u_n ≤ (1 − 2^(−n))/n. Quelle est la limite de (u_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "ln 2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour n ≥ 1, 0 ≤ (1 − 2^(−n))/n ≤ 1/n, qui tend vers 0 : par le théorème des gendarmes, u_n tend vers 0 ✓. Piège classique : prendre la limite du numérateur 1 − 2^(−n), qui tend vers 1, sans diviser par n ; ou majorer e^(−nx) par 1 et conclure ln 2 alors que ce majorant ne dépend pas de n.",
+      "difficulty": 3
+    }
+  ]
+}

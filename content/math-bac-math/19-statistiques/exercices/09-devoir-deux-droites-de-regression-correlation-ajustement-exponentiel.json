@@ -1,0 +1,178 @@
+{
+  "title": "⭐⭐ Exercice de devoir : deux droites de régression, coefficient de corrélation et changement de variable logarithmique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0, sans qu'on sache laquelle est laquelle. Quelles sont les coordonnées du point moyen G du nuage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(8 ; 12)"
+        },
+        {
+          "id": "b",
+          "text": "G(12 ; 8)"
+        },
+        {
+          "id": "c",
+          "text": "G(10 ; 7)"
+        },
+        {
+          "id": "d",
+          "text": "G(4 ; 4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux droites de régression passent par le point moyen : G est leur point d'intersection. De D₁, x = 2y − 4 ; en reportant dans D₂ : 25(2y − 4) − 32y − 44 = 18y − 144 = 0, donc y = 8 et x = 12. Vérification dans D₂ : 25 × 12 − 32 × 8 − 44 = 300 − 256 − 44 = 0 ✓. L'erreur classique : choisir un point qui ne vérifie qu'une seule des deux équations, ou intervertir abscisse et ordonnée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0, sans qu'on sache laquelle est laquelle. Laquelle est la droite de régression de Y en X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D₂, car c'est celle dont la pente 25/32 est la plus proche de 1, donc la plus inclinée"
+        },
+        {
+          "id": "b",
+          "text": "D₂, car son coefficient de x, égal à 25, est le plus grand des quatre coefficients"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut pas décider : les deux attributions possibles donnent deux droites passant par G"
+        },
+        {
+          "id": "d",
+          "text": "D₁ : avec ce choix, le produit des pentes est inférieur à 1 ; avec l'autre, supérieur à 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite de Y en X s'écrit y = ax + b, celle de X en Y s'écrit x = a′y + b′, et ρ² = a × a′ ≤ 1. Si D₁ est celle de Y en X : y = x/2 + 2, a = 1/2 ; D₂ s'écrit x = (32/25)y + 44/25, a′ = 32/25 ; le produit a a′ vaut 16/25 ≤ 1 : possible. Dans l'autre attribution, a = 25/32 et a′ = 2 donneraient a a′ = 25/16 > 1 : impossible pour un carré de coefficient de corrélation. L'erreur classique : attribuer les rôles d'après l'aspect des équations au lieu de contrôler que a a′ = ρ² ≤ 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0, sans qu'on sache laquelle est laquelle. On sait que D₁ est la droite de Y en X (pente a = 1/2) et que D₂ est celle de X en Y (x = a′y + b′, avec a′ = 32/25). Quel est le coefficient de corrélation linéaire ρ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ρ = 0,8"
+        },
+        {
+          "id": "b",
+          "text": "ρ = 0,64"
+        },
+        {
+          "id": "c",
+          "text": "ρ = 0,89"
+        },
+        {
+          "id": "d",
+          "text": "ρ = 0,5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a ρ² = a × a′ = (1/2) × (32/25) = 16/25 = 0,64, donc |ρ| = 0,8. Les deux pentes sont positives, donc la covariance est positive et ρ = +0,8. Contrôle : 0,8 × 0,8 = 0,64 ✓. L'erreur classique : donner ρ² = 0,64 comme valeur de ρ, faire la moyenne des deux pentes, ou prendre la pente de la droite de Y en X pour le coefficient de corrélation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la série (X, Y), le coefficient de corrélation vaut ρ = 0,8, et le seuil d'acceptation d'un ajustement affine est √3/2, soit environ 0,866. Que conclut-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : ρ est positif et proche de 1, donc l'ajustement affine est justifié"
+        },
+        {
+          "id": "b",
+          "text": "Oui : |ρ| est supérieur à 1/2, donc l'ajustement affine est bien justifié"
+        },
+        {
+          "id": "c",
+          "text": "Non : |ρ| = 0,8 est inférieur à √3/2, donc il n'est pas justifié"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas conclure sans connaître l'effectif de la série"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le critère du cours est |ρ| > √3/2 ≈ 0,866 ; ici 0,8 < 0,866, donc la droite de régression de Y en X ne justifie pas des prévisions sûres. On peut la calculer, mais pas s'en servir sans réserve. L'erreur classique : juger ρ « proche de 1 » ou le comparer à un seuil de son choix (1/2), alors que le seuil retenu est √3/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la même série, on pose Z = ln Y. L'ajustement par les moindres carrés de Z en X donne la droite z = 0,1x + 0,8, avec un coefficient de corrélation ρ_XZ ≈ 0,99, et la moyenne de X est X̄ = 12 comme précédemment. Que vaut Z̄, moyenne des valeurs de Z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Z̄ = ln 8"
+        },
+        {
+          "id": "b",
+          "text": "Z̄ = 0,8"
+        },
+        {
+          "id": "c",
+          "text": "Z̄ = 2"
+        },
+        {
+          "id": "d",
+          "text": "Z̄ = 1,2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite de régression de Z en X passe par le point moyen (X̄ ; Z̄) de la série (X, Z). Donc Z̄ = 0,1 × 12 + 0,8 = 1,2 + 0,8 = 2. Contrôle : on ne peut pas poser Z̄ = ln Ȳ = ln 8, car la moyenne des logarithmes n'est pas le logarithme de la moyenne. L'erreur classique : écrire Z̄ = ln Ȳ, ou oublier l'ordonnée à l'origine 0,8, ou ne garder que 0,8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la même série, on pose Z = ln Y, et la droite de régression de Z en X est z = 0,1x + 0,8, avec ρ_XZ ≈ 0,99, supérieur au seuil √3/2. Quelle relation entre y et x en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = e^(0,1x + 0,8) = e^(0,8) × e^(0,1x)"
+        },
+        {
+          "id": "b",
+          "text": "y = e^(0,1x) + e^(0,8), en appliquant l'exponentielle terme à terme"
+        },
+        {
+          "id": "c",
+          "text": "y = ln(0,1x + 0,8), en appliquant le logarithme pour revenir à Y"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,1x + 0,8, la droite de Z étant aussi celle de Y"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Z = ln Y, donc Y = e^Z, soit y = e^(0,1x + 0,8) = e^(0,8) × e^(0,1x) : on applique l'exponentielle au membre de droite tout entier, et e^(a + b) = e^a × e^b. L'erreur classique : écrire e^(a + b) = e^a + e^b, prendre ln au lieu de exp pour revenir à Y, ou oublier de revenir de Z à Y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la même série, on a y = e^(0,1x + 0,8), obtenu à partir de la droite z = 0,1x + 0,8 de Z = ln Y en X. Quelle valeur de y prévoit-on pour x = 22 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 3"
+        },
+        {
+          "id": "b",
+          "text": "y = e^(2,2) + e^(0,8)"
+        },
+        {
+          "id": "c",
+          "text": "y = 22e"
+        },
+        {
+          "id": "d",
+          "text": "y = e³"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x = 22 : 0,1 × 22 + 0,8 = 2,2 + 0,8 = 3, donc y = e³. Contrôle : z = 3 est la valeur de Z = ln Y prévue ; la valeur de Y est son exponentielle. L'erreur classique : donner z = 3 comme valeur de y, ou séparer l'exponentielle de la somme en e^(2,2) + e^(0,8).",
+      "difficulty": 2
+    }
+  ]
+}
