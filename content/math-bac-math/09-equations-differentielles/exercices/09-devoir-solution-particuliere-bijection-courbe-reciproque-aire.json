@@ -59,7 +59,7 @@
       "options": [
         {
           "id": "a",
-          "text": "x ↦ 2xe^(−x) uniquement"
+          "text": "x ↦ (x + k)e^(−2x), k réel"
         },
         {
           "id": "b",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les solutions de y′ + y = 0 sont les x ↦ ke^(−x). Toute solution f de (E) s'écrit donc f = g + ke^(−x) = (2x + k)e^(−x), k réel ✓. Pièges courants : ne garder que la solution particulière (c'est la seule valeur k = 0), diviser par erreur le coefficient de x, ou changer l'exposant de l'équation homogène (e^(−2x) au lieu de e^(−x)).",
+      "explanation": "Les solutions de y′ + y = 0 sont les x ↦ ke^(−x). Toute solution f de (E) s'écrit donc f = g + ke^(−x) = (2x + k)e^(−x), k réel ✓. Pièges courants : diviser par erreur le coefficient de x (on trouve (x + k)e^(−x)), changer l'exposant de l'équation homogène (on trouve (2x + k)e^(−2x)), ou cumuler les deux erreurs (on trouve (x + k)e^(−2x)).",
       "difficulty": 2
     },
     {
@@ -159,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "−4/e"
+          "text": "2/e − 2"
         },
         {
           "id": "c",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On cherche une primitive de x ↦ xe^(−x) : F(x) = −(x + 1)e^(−x) convient, car F′(x) = −e^(−x) + (x + 1)e^(−x) = xe^(−x). Donc l'intégrale de 0 à 1 de 2xe^(−x) dx = 2[−(x + 1)e^(−x)] entre 0 et 1 = 2(−2/e + 1) = 2 − 4/e ✓. Pièges courants : inverser les bornes (on trouve 4/e − 2), oublier la borne 0 (on trouve −4/e), ou primitiver e^(−x) en oubliant le facteur x (on trouve 2 − 2/e).",
+      "explanation": "On cherche une primitive de x ↦ xe^(−x) : F(x) = −(x + 1)e^(−x) convient, car F′(x) = −e^(−x) + (x + 1)e^(−x) = xe^(−x). Donc l'intégrale de 0 à 1 de 2xe^(−x) dx = 2[−(x + 1)e^(−x)] entre 0 et 1 = 2(−2/e + 1) = 2 − 4/e ✓. Pièges courants : inverser les bornes (on trouve 4/e − 2), inverser les bornes et oublier le facteur x dans la primitive (on trouve 2/e − 2), ou primitiver e^(−x) en oubliant le facteur x (on trouve 2 − 2/e).",
       "difficulty": 3
     },
     {

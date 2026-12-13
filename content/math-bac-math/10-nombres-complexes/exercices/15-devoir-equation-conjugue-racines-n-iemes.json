@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "|z| = 1 ou |z| = −1"
+          "text": "|z| = 0 ou |z| = √2, car on lit |z̄| comme 2|z|"
         },
         {
           "id": "d",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On a |z̄| = |z| et |i z³| = |i| × |z|³ = |z|³. Donc |z| = |z|³, soit |z|(|z|² − 1) = 0, d'où |z| = 0 ou |z| = 1 ✓ (un module est positif, donc |z| = −1 est exclu). Pièges courants : diviser par |z| sans traiter le cas |z| = 0, écrire |z|² = 1 ⟹ |z| = ±1, ou croire que le module d'une puissance se multiplie par l'exposant.",
+      "explanation": "On a |z̄| = |z| et |i z³| = |i| × |z|³ = |z|³. Donc |z| = |z|³, soit |z|(|z|² − 1) = 0, d'où |z| = 0 ou |z| = 1 ✓ (un module est positif). Pièges courants : diviser par |z| sans traiter le cas |z| = 0, confondre |z̄| avec 2|z| à cause de z + z̄ = 2Re z (l'égalité donne alors |z|² = 2), ou croire que le module d'une puissance se multiplie par l'exposant.",
       "difficulty": 2
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "On résout dans ℂ l'équation (E) : z̄ = i z³, où z̄ désigne le conjugué de z. Quel est l'ensemble des solutions de (E) ?",
+      "prompt": "On résout dans ℂ l'équation (E) : z̄ = i z³, dont les solutions non nulles sont les quatre nombres e^(i(−π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}. Combien de solutions de (E) ont une partie réelle strictement positive ?",
       "options": [
         {
           "id": "a",
-          "text": "les quatre nombres e^(i(−π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}, et rien d'autre"
+          "text": "1"
         },
         {
           "id": "b",
-          "text": "0 et les quatre racines quatrièmes de l'unité"
+          "text": "2"
         },
         {
           "id": "c",
-          "text": "0 et les quatre nombres e^(i(π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "0 et les quatre nombres e^(i(−π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}"
+          "text": "4"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Les modules possibles sont 0 et 1. Le module 0 donne z = 0, qui vérifie bien 0̄ = i × 0³. Le module 1 donne z⁴ = −i, soit les quatre nombres e^(i(−π/8 + kπ/2)), et chacun vérifie (E) (réciproque : pour |z| = 1, z⁴ = −i entraîne 1 = i z⁴, donc 1/z = i z³, c'est-à-dire z̄ = i z³) ✓. Pièges courants : oublier la solution z = 0 en divisant par |z|, résoudre z⁴ = 1 à la place (oubli du facteur i), ou changer le signe de l'argument.",
+      "correctOption": "b",
+      "explanation": "Les solutions de (E) sont 0 et les quatre nombres de module 1 d'arguments −π/8, 3π/8, 7π/8 et 11π/8. La partie réelle de e^(iφ) est cos φ : elle est strictement positive pour −π/8 et 3π/8 (angles dans ]−π/2 ; π/2[ modulo 2π), négative pour 7π/8 et 11π/8. La solution z = 0 a une partie réelle nulle : elle ne compte pas. Il y a donc 2 solutions ✓. Pièges courants : compter z = 0 parmi les parties réelles positives (on trouve 3), compter toutes les solutions non nulles (on trouve 4), ou ne retenir que l'argument k = 0 (on trouve 1).",
       "difficulty": 3
     },
     {

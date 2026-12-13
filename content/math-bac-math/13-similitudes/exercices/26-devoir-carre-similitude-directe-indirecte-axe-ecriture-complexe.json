@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le rapport d'une similitude est le quotient des distances entre images et antécédents : k = MO/AB. Ici AB = 4 et MO = 2 (les affixes 2 + 4i et 2 + 2i diffèrent de 2i), donc k = 2/4 = 1/2. Le piège courant est d'écrire le quotient à l'envers (AB/MO = 2) : l'image [MO] est plus petite que [AB], le rapport est donc inférieur à 1. Vérification : (1/2) × AB = 2 = MO ✓.",
+      "explanation": "Le rapport d'une similitude est le quotient des distances entre images et antécédents : k = MO/AB. Ici AB = 4 et MO = 2 (les affixes 2 + 4i et 2 + 2i diffèrent de 2i), donc k = 2/4 = 1/2. Le piège courant est d'écrire le quotient à l'envers (AB/MO = 2) : l'image [MO] est plus petite que [AB], le rapport est donc inférieur à 1. Vérification : (1/2) × AB = 2 = MO ✓. Les options 1/4 et √2/2 viennent du carré du rapport (rapport de g∘g) et d'une confusion avec le rapport demi-diagonale sur côté.",
       "difficulty": 2
     },
     {
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Une similitude directe s'écrit z′ = az + b. L'image de A (d'affixe 0) est b, donc b = 2 + 4i. L'image de B donne 4a + b = 2 + 2i, d'où 4a = −2i et a = −i/2 : rapport 1/2 et angle −π/2, car AB⃗ pointe vers la droite et MO⃗ vers le bas. Vérification : f(B) = −(i/2) × 4 + 2 + 4i = 2 + 2i ✓. L'erreur classique est de se tromper de sens pour l'angle, ce qui donne +i/2.",
+      "explanation": "Une similitude directe s'écrit z′ = az + b. L'image de A (d'affixe 0) est b, donc b = 2 + 4i. L'image de B donne 4a + b = 2 + 2i, d'où 4a = −2i et a = −i/2 : rapport 1/2 et angle −π/2, car AB⃗ pointe vers la droite et MO⃗ vers le bas. Vérification : f(B) = −(i/2) × 4 + 2 + 4i = 2 + 2i ✓. L'erreur classique est de se tromper de sens pour l'angle, ce qui donne +i/2. L'option en 4 + 2i échange les parties réelle et imaginaire de b (l'image de A ne serait plus M) ; celle en −2i inverse le rapport.",
       "difficulty": 2
     },
     {
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le centre d'une similitude de rapport différent de 1 est son unique point fixe. On résout z = −(i/2)z̄ + 2 + 4i ; la formule du cours donne (a·b̄ + b)/(1 − |a|²) avec a = −i/2 et b = 2 + 4i : a·b̄ = (−i/2)(2 − 4i) = −2 − i, donc le numérateur vaut 3i et le centre 3i/(3/4) = 4i, l'affixe de D. Vérification : g(4i) = −(i/2)(−4i) + 2 + 4i = −2 + 2 + 4i = 4i ✓.",
+      "explanation": "Le centre d'une similitude de rapport différent de 1 est son unique point fixe. On résout z = −(i/2)z̄ + 2 + 4i ; la formule du cours donne (a·b̄ + b)/(1 − |a|²) avec a = −i/2 et b = 2 + 4i : a·b̄ = (−i/2)(2 − 4i) = −2 − i, donc le numérateur vaut 3i et le centre 3i/(3/4) = 4i, l'affixe de D. Vérification : g(4i) = −(i/2)(−4i) + 2 + 4i = −2 + 2 + 4i = 4i ✓. Les points B, M et O ne sont pas fixes : B est un antécédent, M et O sont les images de A et de B.",
       "difficulty": 3
     },
     {
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "La droite (AC)"
+          "text": "La droite (CD)"
         },
         {
           "id": "c",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "g = h∘S, où S est la symétrie orthogonale par rapport à l'axe Δ et h l'homothétie de centre D ; Δ passe par le centre D et a pour direction l'angle arg(a)/2. Ici arg(a) = −π/2, donc la direction est −π/4, celle du vecteur 1 − i : la droite passe par D(4i) et par B(4), c'est (BD). Vérification : g(B) = O appartient bien à (BD) ✓. Le piège courant : prendre l'angle −π/2 lui-même comme direction (droite verticale (AD)) ou son opposé (parallèle à (AC)) au lieu de sa moitié.",
+      "explanation": "Pour une similitude indirecte de centre Ω, l'axe est la bissectrice de l'angle (ΩM⃗, ΩM′⃗) pour tout point M distinct de Ω (cours). Avec Ω = D, M = A et M′ = g(A) = M (le milieu de [CD]) : DA⃗ pointe vers le bas, DM⃗ vers la droite, et la bissectrice de cet angle droit est la diagonale (DB). Vérification : g(B) = O appartient bien à (BD) ✓. Le piège courant : retenir l'une des deux demi-droites au lieu de la bissectrice, soit (AD), la direction de DA⃗, ou (CD), celle de DM⃗, ou encore la bissectrice de l'angle supplémentaire, parallèle à (AC).",
       "difficulty": 3
     },
     {
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On résout g(N) = 0, soit −(i/2)N̄ + 2 + 4i = 0, donc N̄ = (2 + 4i)·2/i = (4 + 8i)/i = 8 − 4i. On revient à N en conjuguant : N = 8 + 4i. Vérification : g(8 + 4i) = −(i/2)(8 − 4i) + 2 + 4i = −4i − 2 + 2 + 4i = 0 ✓. Le piège courant : oublier que N̄ et non N est isolé, ce qui donne 8 − 4i.",
+      "explanation": "On résout g(N) = 0, soit −(i/2)N̄ + 2 + 4i = 0, donc N̄ = (2 + 4i)·2/i = (4 + 8i)/i = 8 − 4i. On revient à N en conjuguant : N = 8 + 4i. Vérification : g(8 + 4i) = −(i/2)(8 − 4i) + 2 + 4i = −4i − 2 + 2 + 4i = 0 ✓. Le piège courant : oublier que N̄ et non N est isolé, ce qui donne 8 − 4i. L'option −8 + 4i vient d'un signe perdu sur la partie réelle en conjuguant ; 4 + 8i, d'un échange des parties réelle et imaginaire.",
       "difficulty": 3
     }
   ]

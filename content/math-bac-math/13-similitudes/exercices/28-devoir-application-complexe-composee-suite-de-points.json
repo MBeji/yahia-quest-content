@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le centre d'une similitude de rapport différent de 1 est son unique point fixe. La formule du cours donne (a·b̄ + b)/(1 − |a|²) avec a = i/2 et b = 1 + i : a·b̄ = (i/2)(1 − i) = (1 + i)/2, donc le numérateur vaut (3/2)(1 + i) et le centre (3/2)(1 + i)/(3/4) = 2 + 2i. Vérification : g(2 + 2i) = (i/2)(2 − 2i) + 1 + i = (i + 1) + 1 + i = 2 + 2i ✓. Le piège courant : résoudre z = (i/2)z + 1 + i en oubliant le conjugué, ce qui donne 2/5 + 6i/5.",
+      "explanation": "Le centre d'une similitude de rapport différent de 1 est son unique point fixe. La formule du cours donne (a·b̄ + b)/(1 − |a|²) avec a = i/2 et b = 1 + i : a·b̄ = (i/2)(1 − i) = (1 + i)/2, donc le numérateur vaut (3/2)(1 + i) et le centre (3/2)(1 + i)/(3/4) = 2 + 2i. Vérification : g(2 + 2i) = (i/2)(2 − 2i) + 1 + i = (i + 1) + 1 + i = 2 + 2i ✓. Le piège courant : résoudre z = (i/2)z + 1 + i en oubliant le conjugué, ce qui donne 2/5 + 6i/5. L'option 1 + i n'est que la constante b, pas un point fixe ; 2 − 2i est le conjugué du centre.",
       "difficulty": 2
     },
     {
@@ -71,11 +71,11 @@
         },
         {
           "id": "d",
-          "text": "y = x + 2"
+          "text": "y = 2"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'axe d'une similitude indirecte passe par son centre et a pour direction l'angle arg(a)/2. Ici arg(i/2) = π/2, la direction est donc π/4, celle de 1 + i, et la droite passant par Ω(2, 2) est y = x. Vérification : g(1 + i) = (i/2)(1 − i) + 1 + i = (3/2)(1 + i), qui est encore sur la droite y = x ✓. Le piège courant : prendre l'angle π/2 tel quel comme direction de l'axe (droite verticale x = 2) au lieu de sa moitié.",
+      "explanation": "Pour une similitude indirecte de centre Ω, l'axe est la bissectrice de l'angle (ΩM⃗, ΩM′⃗) pour tout point M distinct de Ω (cours). Prenons M = O d'affixe 0 : ΩM⃗ = −2 − 2i et ΩM′⃗ = g(0) − (2 + 2i) = −1 − i ont même direction et même sens, l'angle est nul et la bissectrice est la droite (ΩM), d'équation y = x. Vérification : g(1 + i) = (i/2)(1 − i) + 1 + i = (3/2)(1 + i), encore sur la droite y = x ✓. Le piège courant : lire l'angle π/2 de a comme direction de l'axe (droite verticale x = 2), prendre la perpendiculaire y = −x + 4, ou la direction de l'axe réel (y = 2), au lieu de la bissectrice.",
       "difficulty": 3
     },
     {
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On calcule g(g(z)) = (i/2)·conj((i/2)z̄ + 1 + i) + 1 + i = (i/2)((−i/2)z + 1 − i) + 1 + i = z/4 + (3/2)(1 + i). Le coefficient de z est réel et positif : c'est une homothétie de rapport 1/4, et son centre est le point fixe de g, c'est-à-dire Ω. Vérification : (2 + 2i)/4 + (3/2)(1 + i) = 2(1 + i) ✓. Le piège courant : doubler l'angle de g et conclure à une similitude directe d'angle π/2, alors que les deux symétries se compensent.",
+      "explanation": "On calcule g(g(z)) = (i/2)·conj((i/2)z̄ + 1 + i) + 1 + i = (i/2)((−i/2)z + 1 − i) + 1 + i = z/4 + (3/2)(1 + i). Le coefficient de z est réel et positif : c'est une homothétie de rapport 1/4, et son centre est le point fixe de g, c'est-à-dire Ω. Vérification : (2 + 2i)/4 + (3/2)(1 + i) = 2(1 + i) ✓. Le piège courant : doubler l'angle de g et conclure à une similitude directe d'angle π/2, alors que les deux symétries se compensent. L'option de rapport 1/2 oublie le carré ; celle de rapport −1/4 se trompe de signe, alors que a·ā = |a|² est positif.",
       "difficulty": 3
     },
     {
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Posons wₙ = zₙ − (2 + 2i) ; alors wₙ₊₁ = (i/2)·conj(wₙ). On a w₀ = −2(1 + i). Si wₙ = t(1 + i) avec t réel, wₙ₊₁ = (i/2)t(1 − i) = (t/2)(1 + i) : t est divisé par 2 à chaque pas, donc tₙ = −2·2^(−n) = −2^(1−n) et zₙ = (2 − 2^(1−n))(1 + i). Vérification : z₁ = g(0) = 1 + i ✓ et z₂ = g(1 + i) = (3/2)(1 + i) ✓. Le piège courant : utiliser le rapport 1/4 de g∘g à chaque pas, au lieu de 1/2.",
+      "explanation": "Posons wₙ = zₙ − (2 + 2i) ; alors wₙ₊₁ = (i/2)·conj(wₙ). On a w₀ = −2(1 + i). Si wₙ = t(1 + i) avec t réel, wₙ₊₁ = (i/2)t(1 − i) = (t/2)(1 + i) : t est divisé par 2 à chaque pas, donc tₙ = −2·2^(−n) = −2^(1−n) et zₙ = (2 − 2^(1−n))(1 + i). Vérification : z₁ = g(0) = 1 + i ✓ et z₂ = g(1 + i) = (3/2)(1 + i) ✓. Le piège courant : utiliser le rapport 1/4 de g∘g à chaque pas, au lieu de 1/2. L'option (2ⁿ − 1)(1 + i) multiplie par 2 au lieu de diviser (la suite divergerait) ; (1 − 2^(−n))(1 + i) tend vers 1 + i au lieu du point fixe 2 + 2i.",
       "difficulty": 3
     },
     {
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "zₙ₊₁ − zₙ = (1 + i)(2^(1−n) − 2^(−n)) = (1 + i)·2^(−n), de module √2·2^(−n) puisque |1 + i| = √2. Vérification : M₀M₁ = |1 + i| = √2 et M₁M₂ = |(3/2 + 3i/2) − (1 + i)| = |1/2 + i/2| = √2/2 ✓. Le piège courant : oublier le module de 1 + i et écrire 1/2ⁿ.",
+      "explanation": "zₙ₊₁ − zₙ = (1 + i)(2^(1−n) − 2^(−n)) = (1 + i)·2^(−n), de module √2·2^(−n) puisque |1 + i| = √2. Vérification : M₀M₁ = |1 + i| = √2 et M₁M₂ = |(3/2 + 3i/2) − (1 + i)| = |1/2 + i/2| = √2/2 ✓. Le piège courant : oublier le module de 1 + i et écrire 1/2ⁿ. L'option √2/2ⁿ⁺¹ décale l'indice ; √2/4ⁿ utilise le rapport 1/4 de g∘g.",
       "difficulty": 3
     },
     {
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La somme vaut √2·(1 + 1/2 + … + 1/2ⁿ) = √2·(2 − 1/2ⁿ), qui tend vers 2√2. Vérification géométrique : tous les points Mₙ sont alignés sur la droite y = x et avancent dans le même sens vers Ω, donc la somme tend vers la distance M₀Ω = |2 + 2i| = 2√2 ✓. Le piège courant : utiliser la raison 1/4 de g∘g, ce qui donne √2/(1 − 1/4) = 4√2/3.",
+      "explanation": "La somme vaut √2·(1 + 1/2 + … + 1/2ⁿ) = √2·(2 − 1/2ⁿ), qui tend vers 2√2. Vérification géométrique : tous les points Mₙ sont alignés sur la droite y = x et avancent dans le même sens vers Ω, donc la somme tend vers la distance M₀Ω = |2 + 2i| = 2√2 ✓. Le piège courant : utiliser la raison 1/4 de g∘g, ce qui donne √2/(1 − 1/4) = 4√2/3. L'option √2 ne compte que le premier terme ; 4 vient de |2 + 2i| calculé comme 2 + 2.",
       "difficulty": 3
     }
   ]
