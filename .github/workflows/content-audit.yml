@@ -167,6 +167,14 @@ jobs:
             Report the number of questions re-solved per subject. If you cannot
             verify a key with confidence, file it as a finding rather than passing
             it silently.
+
+            Limits of this run: 60 turns (`--max-turns`) inside a 40-minute job.
+            Re-solving takes most of them. If the scope is larger than the run,
+            audit the subjects in the order of `subjects` and file the issues as
+            you find them. Say in the job log which subjects and chapters you did
+            not reach, so the next run takes them. If the environment blocks you
+            (a missing file, `engine/` not linked, a command that does not do what
+            it should), report that as the outcome. Do not work around it.
           claude_args: |
             --model ${{ steps.model.outputs.model }}
             --max-turns 60
