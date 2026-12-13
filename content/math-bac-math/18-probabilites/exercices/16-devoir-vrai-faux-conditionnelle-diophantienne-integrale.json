@@ -83,23 +83,23 @@
       "options": [
         {
           "id": "a",
-          "text": "{(2 + 2k ; −5k), k ∈ ℤ}"
-        },
-        {
-          "id": "b",
           "text": "{(2 + 5k ; −2k), k ∈ ℤ}"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "{(2 + 5k ; 2k), k ∈ ℤ}"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "{(2 + 15k ; −6k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(2 + 15k ; 6k), k ∈ ℤ}"
         }
       ],
-      "correctOption": "b",
-      "explanation": "On divise par 3 : 2x + 5y = 4, dont (2 ; 0) est solution. Alors 2(x − 2) = −5y ; comme 2 ∧ 5 = 1, Gauss donne x − 2 = 5k puis y = −2k ✓. Vérification avec k = 1 : (7 ; −2) donne 42 − 30 = 12 ✓. L'erreur classique est de garder le pas (15 ; −6) sans diviser par le PGCD : toutes ces solutions conviennent, mais elles ne sont qu'une partie de l'ensemble.",
+      "correctOption": "a",
+      "explanation": "On divise par 3 : 2x + 5y = 4, dont (2 ; 0) est solution. Alors 2(x − 2) = −5y ; comme 2 ∧ 5 = 1, Gauss donne x − 2 = 5k puis y = −2k ✓. Vérification avec k = 1 : (7 ; −2) donne 42 − 30 = 12 ✓. L'erreur classique est de garder le pas (15 ; −6) sans diviser par le PGCD : les couples obtenus conviennent mais ne sont qu'une partie de l'ensemble ; changer le signe d'une seule composante donne des couples qui ne sont plus solutions.",
       "difficulty": 2
     },
     {
@@ -131,11 +131,11 @@
       "options": [
         {
           "id": "a",
-          "text": "impaire"
+          "text": "paire"
         },
         {
           "id": "b",
-          "text": "paire"
+          "text": "impaire"
         },
         {
           "id": "c",
@@ -146,7 +146,7 @@
           "text": "paire et impaire"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "explanation": "Le numérateur t³ − 5t est impair (somme de deux puissances impaires) et le dénominateur t² + 1 est pair. Donc f(−t) = (−t³ + 5t)/(t² + 1) = −f(t) : f est impaire ✓. Contrôle : f(1) = −4/2 = −2 et f(−1) = 4/2 = 2 ✓. L'erreur classique est de croire qu'un dénominateur pair rend toute la fonction paire.",
       "difficulty": 2
     },

@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : équation de Bézout, congruences modulo 8 et équation en puissances",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Parmi les valeurs suivantes de c, laquelle rend l'équation 14x + 21y = c sans aucune solution dans ℤ² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "50"
+        },
+        {
+          "id": "c",
+          "text": "63"
+        },
+        {
+          "id": "d",
+          "text": "84"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "14 ∧ 21 = 7, donc l'équation a des solutions si et seulement si 7 divise c. Or 35 = 5 × 7, 63 = 9 × 7 et 84 = 12 × 7, alors que 50 = 7 × 7 + 1 n'est pas divisible par 7 ✓. L'erreur classique est d'exiger que c soit un multiple de 14 ou de 21 (donc de rejeter 35), alors que seul le PGCD 7 compte.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions dans ℤ² de l'équation 14x + 21y = 35 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(1 + 3k ; 1 − 2k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(1 + 3k ; 1 + 2k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(1 + 2k ; 1 − 3k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(1 + 2k ; 1 + 3k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On divise par 7 : 2x + 3y = 5, dont (1 ; 1) est solution. Alors 2(x − 1) = −3(y − 1) ; comme 2 ∧ 3 = 1, Gauss donne x − 1 = 3k puis y − 1 = −2k ✓. Vérification avec k = 1 : (4 ; −1) donne 56 − 21 = 35 ✓. L'erreur classique est d'échanger les pas (le pas de x est 3, le coefficient de y après division) ou de changer le signe d'une seule composante ; garder le pas (21 ; −14) sans diviser par le PGCD ne donnerait qu'une solution sur sept.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de couples (x ; y) d'entiers naturels vérifient 14x + 21y = 35 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "une infinité"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les solutions entières sont (1 + 3k ; 1 − 2k). On exige 1 + 3k ≥ 0, donc k ≥ 0, et 1 − 2k ≥ 0, donc k ≤ 0 : seul k = 0 convient, d'où l'unique couple (1 ; 1) ✓. Contrôle direct : 2x + 3y = 5 avec x et y naturels impose y ≤ 1, et y = 0 donne 2x = 5, impossible. L'erreur classique est de croire que l'infinité de solutions dans ℤ² reste infinie dans ℕ².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On étudie dans (ℕ*)² l'équation (F) : 2^a − 3^b = 1. Pour quelles valeurs de a a-t-on 2^a ≡ 0 (mod 8) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a ≥ 1"
+        },
+        {
+          "id": "b",
+          "text": "a ≥ 2"
+        },
+        {
+          "id": "c",
+          "text": "a ≥ 3"
+        },
+        {
+          "id": "d",
+          "text": "a pair"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2^a = 8 × 2^(a − 3) est un multiple de 8 exactement lorsque a ≥ 3 ✓. Pour a = 1 et a = 2, 2^a vaut 2 et 4, restes non nuls modulo 8. L'erreur classique est d'oublier cette condition de petite valeur : exploiter « 2^a ≡ 0 » pour tout a fait perdre ou inventer des cas avec a = 1 ou a = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quels restes la division euclidienne de 3^b par 8 peut-elle donner, lorsque b décrit ℕ* ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ou 3"
+        },
+        {
+          "id": "b",
+          "text": "1, 3, 5 ou 7"
+        },
+        {
+          "id": "c",
+          "text": "3 uniquement"
+        },
+        {
+          "id": "d",
+          "text": "3 ou 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On calcule : 3^1 = 3, 3^2 = 9 ≡ 1, 3^3 = 27 ≡ 3, 3^4 ≡ 1, … : multiplier par 3 fait alterner les restes 3 et 1 ✓. Les restes 5 et 7 ne sont jamais atteints. L'erreur classique est de croire que toutes les classes impaires apparaissent, alors que la suite des restes est périodique et très courte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans (F) : 2^a − 3^b = 1, on suppose a ≥ 3. Quel est alors le reste de 3^b = 2^a − 1 modulo 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour a ≥ 3, 2^a est un multiple de 8, donc 2^a − 1 ≡ −1 ≡ 7 (mod 8) ✓. Contrôle : a = 3 donne 2^3 − 1 = 7, a = 4 donne 15 = 8 + 7 ✓. L'erreur classique est de lire 2^a ≡ 1 ou 2^a ≡ 2 au lieu de 0, faute d'avoir vérifié que a ≥ 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans (F) : 2^a − 3^b = 1 avec a et b entiers naturels non nuls, 3^b est congru à 1 ou à 3 modulo 8, et 2^a − 1 est congru à 7 modulo 8 dès que a ≥ 3. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Impossible si a ≤ 2 : 2^a est trop petit pour valoir 3^b + 1"
+        },
+        {
+          "id": "b",
+          "text": "Toujours possible : 7 est congru à 3^b pour b assez grand"
+        },
+        {
+          "id": "c",
+          "text": "Si a ≥ 3, impossible : 7 n'est ni 1 ni 3 modulo 8, donc a ≤ 2"
+        },
+        {
+          "id": "d",
+          "text": "Impossible pour tout a : 2^a − 1 est toujours congru à 7 modulo 8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour a ≥ 3, l'égalité imposerait 3^b ≡ 7 (mod 8), alors que 3^b ≡ 1 ou 3 : aucune solution, donc a ≤ 2 ✓. La congruence ne dit rien des petites valeurs a = 1 et a = 2, qu'il reste à traiter à la main. L'erreur classique est d'appliquer 2^a − 1 ≡ 7 à tout a (a = 1 donne 1 et a = 2 donne 3), et de conclure trop vite qu'il n'y a pas de solution.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quels sont tous les couples (a ; b) de (ℕ*)² vérifiant 2^a − 3^b = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aucun couple"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 0) et (2 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 1) et (4 ; 2)"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On sait que a ≤ 2. Pour a = 1, 3^b = 1 impose b = 0, exclu de ℕ*. Pour a = 2, 3^b = 3 donne b = 1. L'unique couple est (2 ; 1) ✓ : 4 − 3 = 1. L'erreur classique est de garder (1 ; 0), qui sort de (ℕ*)², ou de conclure qu'il n'y a aucune solution parce que la congruence a éliminé a ≥ 3 sans traiter les petites valeurs.",
+      "difficulty": 3
+    }
+  ]
+}

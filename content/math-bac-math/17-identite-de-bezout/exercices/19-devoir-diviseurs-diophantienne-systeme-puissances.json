@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Avec les notations de la question précédente (A = 3n + 5, B = 2n + 1, d = A ∧ B), on a 2A − 3B = 7. Quelles sont les valeurs possibles de d ?",
+      "prompt": "Soit n un entier naturel, A = 3n + 5, B = 2n + 1 et d = A ∧ B. On a 2A − 3B = 7. Quelles sont les valeurs possibles de d ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le PGCD d divise A et B, donc il divise toute combinaison entière de A et B, en particulier 2A − 3B = 7. Les diviseurs positifs de 7 sont 1 et 7, donc d vaut 1 ou 7 ✓. Les deux valeurs sont possibles : n = 0 donne A = 5 et B = 1 (d = 1), n = 3 donne A = 14 et B = 7 (d = 7). L'erreur classique est de croire que d est forcément égal à 7, alors que 7 n'est que la valeur maximale possible.",
+      "explanation": "Le PGCD d divise A et B, donc il divise toute combinaison entière de A et B, en particulier 2A − 3B = 7. Les diviseurs positifs de 7 sont 1 et 7, donc d vaut 1 ou 7 ✓. La valeur 1 se rencontre, par exemple pour n = 0 (A = 5 et B = 1). L'erreur classique est de croire que d est forcément égal à 7, alors que 7 n'est que la valeur maximale possible.",
       "difficulty": 2
     },
     {
@@ -107,7 +107,7 @@
       "options": [
         {
           "id": "a",
-          "text": "{(7 − 8k ; 11 + 13k), k ∈ ℤ}"
+          "text": "{(7 + 13k ; 11 − 8k), k ∈ ℤ}"
         },
         {
           "id": "b",
@@ -115,14 +115,14 @@
         },
         {
           "id": "c",
-          "text": "{(7 + 8k ; 11 + 13k), k ∈ ℤ}"
+          "text": "{(7 + 13k ; 11 + 8k), k ∈ ℤ}"
         },
         {
           "id": "d",
-          "text": "{(7 + 13k ; 11 + 8k), k ∈ ℤ}"
+          "text": "{(7 + 8k ; 11 + 13k), k ∈ ℤ}"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "d",
       "explanation": "Si (x ; y) est solution, 13x − 8y = 13 × 7 − 8 × 11 donne 13(x − 7) = 8(y − 11). Comme 13 ∧ 8 = 1, le lemme de Gauss donne 8 | x − 7, soit x = 7 + 8k, puis y = 11 + 13k ✓. Vérification avec k = 1 : (15 ; 24) donne 195 − 192 = 3 ✓. L'erreur classique est d'échanger les pas (le pas de x est 8, le coefficient de y) ou de changer le signe d'une seule composante, ce qui laisse un terme non nul en k.",
       "difficulty": 2
     },
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On écrit x = 2 + 5t. Alors 2 + 5t ≡ 3 (mod 7) donne 5t ≡ 1, et comme 5 × 3 = 15 ≡ 1, t ≡ 3 (mod 7), soit t = 3 + 7s. D'où x = 17 + 35s ✓. Contrôle : 17 = 3 × 5 + 2 et 17 = 2 × 7 + 3 ✓. L'erreur classique est de permuter les restes (23 donne 3 modulo 5 et 2 modulo 7) ou d'additionner les restes (5).",
+      "explanation": "On écrit x = 2 + 5t. Alors 2 + 5t ≡ 3 (mod 7) donne 5t ≡ 1, et comme 5 × 3 = 15 ≡ 1, t ≡ 3 (mod 7), soit t = 3 + 7s. D'où x = 17 + 35s ✓. Contrôle : 17 = 3 × 5 + 2 et 17 = 2 × 7 + 3 ✓. L'erreur classique est de permuter les restes (23 donne 3 modulo 5 et 2 modulo 7) ou d'additionner les restes (5) ; 29 = 2 × 7 + 3 × 5 échange les poids des deux modules (il donne 4 modulo 5 et 1 modulo 7).",
       "difficulty": 3
     },
     {
@@ -179,23 +179,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Seulement pour k multiple de 11"
+          "text": "Pour les k pairs uniquement"
         },
         {
           "id": "b",
-          "text": "Seulement pour k = 0"
+          "text": "Pour aucun entier k"
         },
         {
           "id": "c",
-          "text": "Seulement pour k pair"
+          "text": "Pour tout entier k"
         },
         {
           "id": "d",
-          "text": "Pour tout entier k"
+          "text": "Pour les k multiples de 11 uniquement"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Par Fermat, 2^10 ≡ 1 (mod 11), donc 2^(10k) = (2^10)^k ≡ 1 pour tout k. Alors N ≡ 2^4 + 6 = 22 ≡ 0 (mod 11), pour tout k ✓. Contrôle : k = 0 donne 22 et k = 1 donne 2^14 + 6 = 16 390 = 11 × 1 490 ✓. L'erreur classique est de croire qu'une propriété vérifiée pour k = 0 dépend de k, alors que l'exposant 10k disparaît modulo 11.",
+      "correctOption": "c",
+      "explanation": "Par Fermat, 2^10 ≡ 1 (mod 11), donc 2^(10k) = (2^10)^k ≡ 1 pour tout k. Alors N ≡ 2^4 + 6 = 22 ≡ 0 (mod 11), pour tout k ✓. Contrôle : k = 0 donne 22 et k = 1 donne 2^14 + 6 = 16 390 = 11 × 1 490 ✓. L'erreur classique est de croire que la propriété dépend de k (ou de conclure qu'aucun k ne convient), alors que l'exposant 10k disparaît modulo 11.",
       "difficulty": 3
     }
   ]

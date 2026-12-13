@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Mêmes détecteurs : p(A) = 0,6 et p(B) = 0,25, événements indépendants. Quelle est la probabilité qu'au moins un des deux se déclenche ?",
+      "prompt": "Un jour donné, dans une serre, le détecteur d'humidité se déclenche (événement A) avec la probabilité 0,6 et le détecteur de gel (événement B) avec la probabilité 0,25, les deux événements étant indépendants. Quelle est la probabilité qu'au moins un des deux se déclenche ?",
       "options": [
         {
           "id": "a",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Mêmes détecteurs. Quelle est la probabilité qu'exactement un des deux se déclenche ?",
+      "prompt": "Un jour donné, dans une serre, le détecteur d'humidité se déclenche (événement A) avec la probabilité 0,6 et le détecteur de gel (événement B) avec la probabilité 0,25, les deux événements étant indépendants. Quelle est la probabilité qu'exactement un des deux se déclenche ?",
       "options": [
         {
           "id": "a",
@@ -127,6 +127,30 @@
       "difficulty": 2
     },
     {
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. On installe trois composants indépendants de ce type ; le nombre Y de ceux qui durent au moins 2 ans suit alors une loi binomiale. Quelle est l'espérance E(Y) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−1)"
+        },
+        {
+          "id": "b",
+          "text": "3e^(−1)"
+        },
+        {
+          "id": "c",
+          "text": "3(1 − e^(−1))"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un composant dure au moins 2 ans avec la probabilité p = e^(−0,5 × 2) = e^(−1), donc Y suit B(3 ; e^(−1)) et E(Y) = np = 3e^(−1) ✓. Contrôle : 3e^(−1) ≈ 1,1, soit un peu plus d'un composant sur trois, comme p ≈ 0,37. L'erreur classique est de donner p sans multiplier par n (e^(−1)), de prendre la probabilité contraire 3(1 − e^(−1)), ou de multiplier n par la durée (6).",
+      "difficulty": 2
+    },
+    {
       "prompt": "Chaque jour, au moins un détecteur se déclenche avec la probabilité 0,7 ; les jours sont indépendants. Sur 4 jours, quelle est la probabilité qu'au moins un jour compte un déclenchement ?",
       "options": [
         {
@@ -151,15 +175,15 @@
       "difficulty": 3
     },
     {
-      "prompt": "T suit la loi exponentielle de paramètre 0,5 (graphique précédent). Quelle est la probabilité p(1 ≤ T ≤ 3) ?",
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. Quelle est la probabilité p(1 ≤ T ≤ 3) ?",
       "options": [
         {
           "id": "a",
-          "text": "0,5(e^(−0,5) − e^(−1,5))"
+          "text": "e^(−0,5) − e^(−1,5)"
         },
         {
           "id": "b",
-          "text": "e^(−0,5) − e^(−1,5)"
+          "text": "e^(−1) − e^(−3)"
         },
         {
           "id": "c",
@@ -167,35 +191,11 @@
         },
         {
           "id": "d",
-          "text": "e^(−1) − e^(−3)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "p(c ≤ T ≤ d) = e^(−λc) − e^(−λd). Avec λ = 0,5, c = 1 et d = 3, on obtient e^(−0,5) − e^(−1,5) ✓. Contrôle : e^(−0,5) ≈ 0,61 et e^(−1,5) ≈ 0,22, d'où ≈ 0,38, positif comme toute probabilité. L'erreur classique est d'oublier le facteur λ dans l'exposant (e^(−1) − e^(−3)), d'inverser la différence (résultat négatif) ou d'ajouter le facteur de la densité.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Trois composants indépendants ont chacun la loi de la question précédente (T exponentielle de paramètre 0,5). Quelle est la probabilité qu'exactement un seul dure au moins 2 ans ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3e^(−1)(1 − e^(−1))²"
-        },
-        {
-          "id": "b",
-          "text": "3e^(−1)(1 − e^(−1))"
-        },
-        {
-          "id": "c",
-          "text": "3e^(−2)(1 − e^(−1))²"
-        },
-        {
-          "id": "d",
-          "text": "e^(−1)(1 − e^(−1))²"
+          "text": "0,5(e^(−0,5) − e^(−1,5))"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un composant dure au moins 2 ans avec la probabilité p = e^(−0,5 × 2) = e^(−1). Le nombre de tels composants suit B(3 ; e^(−1)), donc p(Y = 1) = C_3^1 × p × (1 − p)² = 3e^(−1)(1 − e^(−1))² ✓. L'erreur classique est d'oublier le coefficient binomial 3 (trois choix du composant qui dure), d'écrire (1 − p) à la puissance 1, ou d'élever p au carré.",
+      "explanation": "p(c ≤ T ≤ d) = e^(−λc) − e^(−λd). Avec λ = 0,5, c = 1 et d = 3, on obtient e^(−0,5) − e^(−1,5) ✓. Contrôle : e^(−0,5) ≈ 0,61 et e^(−1,5) ≈ 0,22, d'où ≈ 0,38, positif comme toute probabilité. L'erreur classique est d'oublier le facteur λ dans l'exposant (e^(−1) − e^(−3)), d'inverser la différence (résultat négatif) ou d'ajouter le facteur de la densité.",
       "difficulty": 3
     }
   ]

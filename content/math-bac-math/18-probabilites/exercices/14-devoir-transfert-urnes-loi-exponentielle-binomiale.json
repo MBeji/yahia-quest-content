@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Mêmes urnes (A : 4 verts, 2 jaunes ; B : 1 vert, 3 jaunes). Un jeton vert vient d'être transféré de A vers B. Quelle est maintenant la composition de B ?",
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Le jeton transféré est vert. Quelle est alors la composition de B avant le second tirage ?",
       "options": [
         {
           "id": "a",
@@ -52,10 +52,10 @@
       ],
       "correctOption": "d",
       "explanation": "B gagne le jeton vert : elle passe de 1 vert et 3 jaunes (4 jetons) à 2 verts et 3 jaunes (5 jetons) ✓. Contrôle : 2 + 3 = 5 = 4 + 1. L'erreur classique est de ne pas mettre à jour la composition après le transfert (1 vert et 3 jaunes) et de continuer à calculer avec 4 jetons.",
-      "difficulty": 2
+      "difficulty": 1
     },
     {
-      "prompt": "Mêmes urnes. Soit X le nombre de jetons verts dans B juste après le transfert (avant le second tirage). X vaut 2 si le jeton transféré est vert, 1 sinon. Quelle est l'espérance E(X) ?",
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Soit X le nombre de jetons verts dans B juste après le transfert (avant le second tirage). X vaut 2 si le jeton transféré est vert, 1 sinon. Quelle est l'espérance E(X) ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "p(X = 2) = 2/3 et p(X = 1) = 1/3. Donc E(X) = 2 × 2/3 + 1 × 1/3 = 4/3 + 1/3 = 5/3 ✓. Contrôle : la valeur est comprise entre 1 et 2, plus proche de 2 puisque 2 est la valeur la plus probable. L'erreur classique est de donner le même poids aux deux valeurs (3/2).",
+      "explanation": "p(X = 2) = 2/3 et p(X = 1) = 1/3. Donc E(X) = 2 × 2/3 + 1 × 1/3 = 4/3 + 1/3 = 5/3 ✓. Contrôle : la valeur est comprise entre 1 et 2, plus proche de 2 puisque 2 est la valeur la plus probable. L'erreur classique est de donner le même poids aux deux valeurs (3/2) ou de n'ajouter que la contribution 2 × 2/3 = 4/3 en oubliant le terme 1 × 1/3.",
       "difficulty": 2
     },
     {
-      "prompt": "Mêmes urnes. Après le transfert, on tire un jeton de B. Quelle est la probabilité que ce jeton soit vert ?",
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Quelle est la probabilité que le jeton tiré dans B soit vert ?",
       "options": [
         {
           "id": "a",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour la loi exponentielle de paramètre λ, p(T ≥ c) = e^(−λc). Ici λc = 0,5 × 2 = 1, donc p(T ≥ 2) = e^(−1) ✓. Contrôle : e^(−1) ≈ 0,37 et p(T ≤ 2) = 1 − e^(−1) ≈ 0,63, de somme 1 ✓. L'erreur classique est de prendre la valeur de la densité 0,5e^(−1) au lieu de l'intégrale, ou de donner la probabilité contraire.",
+      "explanation": "Pour la loi exponentielle de paramètre λ, p(T ≥ c) = e^(−λc). Ici λc = 0,5 × 2 = 1, donc p(T ≥ 2) = e^(−1) ✓. Contrôle : e^(−1) ≈ 0,37 et p(T ≤ 2) = 1 − e^(−1) ≈ 0,63, de somme 1 ✓. L'erreur classique est de prendre la valeur de la densité 0,5e^(−1) au lieu de l'intégrale, de donner la probabilité contraire 1 − e^(−1), ou d'oublier de multiplier λ par la durée 2 (e^(−0,5) est p(T ≥ 1)).",
       "difficulty": 2
     },
     {
-      "prompt": "Mêmes urnes. Sachant que le jeton tiré dans B est vert, quelle est la probabilité que le jeton transféré ait été vert ?",
+      "prompt": "Une urne A contient 4 jetons verts et 2 jaunes ; une urne B contient 1 jeton vert et 3 jaunes. On tire au hasard un jeton de A, on le place dans B, puis on tire un jeton de B. Sachant que le jeton tiré dans B est vert, quelle est la probabilité que le jeton transféré ait été vert ?",
       "options": [
         {
           "id": "a",
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Cinq capteurs indépendants ont chacun la loi de la question précédente (T suit la loi exponentielle de paramètre 0,5, en centaines d'heures). Quelle est la probabilité qu'exactement deux d'entre eux fonctionnent plus de 200 heures ?",
+      "prompt": "La durée de fonctionnement T d'un capteur, en centaines d'heures, suit la loi exponentielle de paramètre 0,5. Cinq capteurs indépendants de ce type sont installés. Quelle est la probabilité qu'exactement deux d'entre eux fonctionnent plus de 200 heures ?",
       "options": [
         {
           "id": "a",
@@ -159,23 +159,23 @@
         },
         {
           "id": "b",
-          "text": "10e^(−2)(1 − e^(−1))²"
-        },
-        {
-          "id": "c",
           "text": "10e^(−3)(1 − e^(−1))²"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "20e^(−2)(1 − e^(−1))³"
+        },
+        {
+          "id": "d",
+          "text": "20e^(−3)(1 − e^(−1))²"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un capteur dépasse 200 heures avec la probabilité p = p(T ≥ 2) = e^(−1). Le nombre de succès suit B(5 ; e^(−1)), donc p(Y = 2) = C_5^2 × p² × (1 − p)³ = 10e^(−2)(1 − e^(−1))³ ✓. L'erreur classique est d'écrire (1 − p)² (la somme des exposants vaut alors 4 et non 5) ou de remplacer C_5^2 = 10 par un nombre d'arrangements (20).",
+      "explanation": "Un capteur dépasse 200 heures avec la probabilité p = p(T ≥ 2) = e^(−1). Le nombre de succès suit B(5 ; e^(−1)), donc p(Y = 2) = C_5^2 × p² × (1 − p)³ = 10e^(−2)(1 − e^(−1))³ ✓. L'erreur classique est d'échanger les exposants (p³ et (1 − p)², qui correspondent à trois succès) ou de remplacer C_5^2 = 10 par un nombre d'arrangements (20), ou de cumuler les deux fautes.",
       "difficulty": 3
     },
     {
-      "prompt": "Mêmes cinq capteurs indépendants, chacun fonctionnant plus de 200 heures avec la probabilité e^(−1). Quelle est la probabilité qu'au moins un d'entre eux dépasse 200 heures ?",
+      "prompt": "Cinq capteurs indépendants ont chacun une durée de fonctionnement T, en centaines d'heures, qui suit la loi exponentielle de paramètre 0,5 : chacun dépasse 200 heures avec la probabilité e^(−1). Quelle est la probabilité qu'au moins un d'entre eux dépasse 200 heures ?",
       "options": [
         {
           "id": "a",

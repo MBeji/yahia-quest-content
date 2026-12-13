@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "p divise n, qui divise 2^n − 1 ; donc p divise 2^n − 1, soit 2^n ≡ 1 (mod p) ✓. Le reste est 1, et non 0 : p ne divise pas 2^n, puisque p est impair d'après la question sur n impair. L'erreur classique est de confondre « p divise 2^n − 1 » avec « p divise 2^n ».",
+      "explanation": "p divise n, qui divise 2^n − 1 ; donc p divise 2^n − 1, soit 2^n ≡ 1 (mod p) ✓. Le reste est 1, et non 0 : p ne divise pas 2^n, puisque p divise n, qui est impair. L'erreur classique est de confondre « p divise 2^n − 1 » avec « p divise 2^n ».",
       "difficulty": 1
     },
     {
@@ -103,55 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sous H, p est le plus petit diviseur premier de n, avec p impair. Que vaut n ∧ (p − 1) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "p"
-        },
-        {
-          "id": "b",
-          "text": "2"
-        },
-        {
-          "id": "c",
-          "text": "1"
-        },
-        {
-          "id": "d",
-          "text": "un diviseur premier de n inférieur à p"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut pas 2 non plus, car n est impair.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Sous H, on a n ∧ (p − 1) = 1 ; on admet qu'il existe des entiers u ≥ 1 et w ≥ 0 tels que nu − (p − 1)w = 1. En calculant 2^(nu) modulo p de deux façons, à quelle égalité parvient-on ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1 ≡ −1 (mod p)"
-        },
-        {
-          "id": "b",
-          "text": "1 ≡ 2 (mod p)"
-        },
-        {
-          "id": "c",
-          "text": "2 ≡ 0 (mod p)"
-        },
-        {
-          "id": "d",
-          "text": "2^(p−1) ≡ 2 (mod p)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Première façon : 2^(nu) = (2^n)^u ≡ 1^u = 1 (mod p). Seconde façon : 2^(nu) = 2^(1 + (p−1)w) = 2 × (2^(p−1))^w ≡ 2 × 1 = 2 (mod p). On obtient 1 ≡ 2 (mod p), donc p divise 1 : impossible ✓. L'hypothèse H est donc fausse : aucun entier n ≥ 2 ne divise 2^n − 1. L'erreur classique est d'oublier de remplacer 2^(p−1) par 1 dans la seconde façon.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "On remplace 2^n − 1 par 3^n − 1 : la même chaîne cherche une contradiction 1 ≡ 3 (mod p). Pour quel plus petit diviseur premier p cette égalité est-elle vraie, de sorte qu'aucune contradiction n'apparaît ?",
+      "prompt": "On cherche un entier n ≥ 2 qui divise 3^n − 1, et on note p le plus petit diviseur premier de n. Un raisonnement par l'absurde du même type que pour 2^n − 1 aboutirait à l'égalité 1 ≡ 3 (mod p), contradictoire si elle est fausse. Pour quelle valeur de p cette égalité est-elle vraie, de sorte qu'aucune contradiction n'apparaît ?",
       "options": [
         {
           "id": "a",
@@ -172,6 +124,54 @@
       ],
       "correctOption": "c",
       "explanation": "1 ≡ 3 (mod p) signifie p | 2, donc p = 2 est la seule valeur où il n'y a pas de contradiction ✓. Et la conclusion tombe en effet : n = 2 divise 3^2 − 1 = 8, et n = 4 divise 3^4 − 1 = 80. Modulo 3 ou 5, 1 ≡ 3 est fausse (3 − 1 = 2 n'est divisible ni par 3 ni par 5). L'erreur classique est de négliger le cas du plus petit diviseur premier p = 2, que la parité de n écartait pour 2^n − 1 mais pas pour 3^n − 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sous l'hypothèse H (n ≥ 2 divise 2^n − 1), n est impair et p est son plus petit diviseur premier, donc p est impair. Que vaut n ∧ (p − 1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "p − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut ni 2 ni p − 1 : p − 1 est pair alors que n est impair, et p ne divise pas p − 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sous l'hypothèse H (n ≥ 2 divise 2^n − 1), p étant le plus petit diviseur premier de n (donc 2^n ≡ 1 et 2^(p−1) ≡ 1 modulo p), on a n ∧ (p − 1) = 1 ; on admet qu'il existe des entiers u ≥ 1 et w ≥ 0 tels que nu − (p − 1)w = 1. En calculant 2^(nu) modulo p de deux façons, à quelle égalité parvient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ≡ −1 (mod p)"
+        },
+        {
+          "id": "b",
+          "text": "2 ≡ 0 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "1 ≡ 2 (mod p)"
+        },
+        {
+          "id": "d",
+          "text": "2^(p−1) ≡ 2 (mod p)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Première façon : 2^(nu) = (2^n)^u ≡ 1^u = 1 (mod p). Seconde façon : 2^(nu) = 2^(1 + (p−1)w) = 2 × (2^(p−1))^w ≡ 2 × 1 = 2 (mod p). On obtient 1 ≡ 2 (mod p), donc p divise 1 : impossible ✓. L'hypothèse H est donc fausse : aucun entier n ≥ 2 ne divise 2^n − 1. L'erreur classique est d'oublier de remplacer 2^(p−1) par 1 dans la seconde façon.",
       "difficulty": 3
     }
   ]

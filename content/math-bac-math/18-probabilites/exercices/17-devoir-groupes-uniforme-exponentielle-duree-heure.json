@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Mêmes élèves. Soit N le nombre d'élèves parmi Karim et Sara qui sont placés en salle A. Quelle est la probabilité p(N = 2) ?",
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). Soit N le nombre d'élèves parmi Karim et Sara qui sont placés en salle A. Quelle est la probabilité p(N = 2) ?",
       "options": [
         {
           "id": "a",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Mêmes élèves. Quelle est la probabilité p(N = 1) qu'exactement un des deux soit placé en salle A ?",
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). Soit N le nombre d'élèves parmi Karim et Sara placés en salle A. Quelle est la probabilité p(N = 1) qu'exactement un des deux soit placé en salle A ?",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Mêmes élèves. Quelle est la probabilité que Karim et Sara soient dans la même salle ?",
+      "prompt": "Huit élèves, dont Karim et Sara, sont répartis au hasard en deux salles : quatre dans la salle A et quatre dans la salle B (les salles sont distinctes). Quelle est la probabilité que Karim et Sara soient dans la même salle ?",
       "options": [
         {
           "id": "a",
@@ -111,43 +111,43 @@
         },
         {
           "id": "b",
-          "text": "7/20"
+          "text": "9/17"
         },
         {
           "id": "c",
-          "text": "17/20"
+          "text": "11/20"
         },
         {
           "id": "d",
-          "text": "9/17"
+          "text": "17/20"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour la loi uniforme sur [0 ; 20], p(c ≤ X ≤ d) = (d − c)/20, donc p(8 ≤ X ≤ 17) = (17 − 8)/20 = 9/20 ✓. La probabilité ne dépend que de la longueur de l'intervalle. L'erreur classique est de diviser par la borne d (9/17) au lieu de la longueur 20 de l'intervalle total.",
+      "explanation": "Pour la loi uniforme sur [0 ; 20], p(c ≤ X ≤ d) = (d − c)/20, donc p(8 ≤ X ≤ 17) = (17 − 8)/20 = 9/20 ✓. La probabilité ne dépend que de la longueur de l'intervalle. L'erreur classique est de diviser par la borne d (9/17) au lieu de la longueur 20 de l'intervalle total, de donner la probabilité contraire (11/20), ou de lire p(X ≤ 17) = 17/20 en oubliant la borne basse.",
       "difficulty": 2
     },
     {
-      "prompt": "La durée T du trajet d'un bus, en minutes, suit la loi exponentielle de paramètre 0,1. Que vaut p(T ≥ 10) ?",
+      "prompt": "La durée T du trajet d'un bus, en minutes, suit la loi exponentielle de paramètre 0,1. Que vaut p(5 ≤ T ≤ 20) ?",
       "options": [
         {
           "id": "a",
-          "text": "0,1e^(−1)"
+          "text": "e^(−2) − e^(−0,5)"
         },
         {
           "id": "b",
-          "text": "e^(−0,1)"
+          "text": "e^(−5) − e^(−20)"
         },
         {
           "id": "c",
-          "text": "1 − e^(−1)"
+          "text": "0,1(e^(−0,5) − e^(−2))"
         },
         {
           "id": "d",
-          "text": "e^(−1)"
+          "text": "e^(−0,5) − e^(−2)"
         }
       ],
       "correctOption": "d",
-      "explanation": "p(T ≥ c) = e^(−λc) avec λc = 0,1 × 10 = 1, donc p(T ≥ 10) = e^(−1) ✓. Contrôle : e^(−1) ≈ 0,37 et p(T ≤ 10) = 1 − e^(−1) ≈ 0,63, de somme 1 ✓. L'erreur classique est d'oublier de multiplier λ par la durée (e^(−0,1)) ou de prendre la probabilité contraire.",
+      "explanation": "p(c ≤ T ≤ d) = e^(−λc) − e^(−λd). Ici λc = 0,1 × 5 = 0,5 et λd = 0,1 × 20 = 2, donc p(5 ≤ T ≤ 20) = e^(−0,5) − e^(−2) ✓. Contrôle : e^(−0,5) ≈ 0,61 et e^(−2) ≈ 0,14, soit ≈ 0,47. L'erreur classique est d'inverser la différence (résultat négatif), d'oublier le facteur λ dans les exposants, ou d'ajouter le facteur 0,1 de la densité.",
       "difficulty": 2
     },
     {

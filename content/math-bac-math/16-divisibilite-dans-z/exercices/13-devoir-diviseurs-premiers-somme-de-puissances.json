@@ -47,7 +47,7 @@
         },
         {
           "id": "d",
-          "text": "Parce que a et p sont toujours premiers entre eux"
+          "text": "Parce que p est premier, donc premier avec tout entier"
         }
       ],
       "correctOption": "b",
@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. On suppose en outre que p ≡ 3 (mod 4), soit p = 4m + 3 avec m entier naturel. Que vaut a^(p−1) modulo p ?",
+      "prompt": "Soit a un entier relatif et p un nombre premier impair qui divise a² + 1. On suppose en outre que p ≡ 3 (mod 4), soit p = 4m + 3 avec m entier naturel. Que vaut a^(p−1) modulo p, et pourquoi ?",
       "options": [
         {
           "id": "a",
-          "text": "a^(p−1) ≡ 1 (mod p)"
+          "text": "1, car (−1) est élevé à un exposant impair"
         },
         {
           "id": "b",
-          "text": "a^(p−1) ≡ 0 (mod p)"
+          "text": "−1, car (−1) est élevé à un exposant pair"
         },
         {
           "id": "c",
-          "text": "a^(p−1) ≡ a² (mod p)"
+          "text": "1, car (−1) est élevé à un exposant pair, 2m + 2"
         },
         {
           "id": "d",
-          "text": "a^(p−1) ≡ −1 (mod p)"
+          "text": "−1, car (−1) est élevé à un exposant impair"
         }
       ],
       "correctOption": "d",
-      "explanation": "On a p − 1 = 4m + 2 = 2(2m + 1), donc a^(p−1) = (a²)^(2m+1) ≡ (−1)^(2m+1) = −1 (mod p), car 2m + 1 est impair. Vérification avec m = 0, p = 3 : a^2 = a² ≡ −1 (mod 3) ✓. Le piège courant : se tromper sur la parité de l'exposant 2m + 1 et écrire (−1)^(2m+1) = 1.",
+      "explanation": "On a p − 1 = 4m + 2 = 2(2m + 1), donc a^(p−1) = (a²)^(2m+1) ≡ (−1)^(2m+1) = −1 (mod p), car 2m + 1 est impair. Vérification avec p = 7 (m = 1) : p − 1 = 6 = 2 × 3, l'exposant 3 est impair et a⁶ = (a²)³ ≡ (−1)³ = −1. Le piège courant : se tromper sur la parité de l'exposant 2m + 1 et écrire (−1)^(2m+1) = 1.",
       "difficulty": 3
     },
     {

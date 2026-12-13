@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour y ≥ 2, 2ʸ ≡ 0 (mod 4), donc 3ˣ ≡ 1 (mod 4). Comme 3 ≡ −1 (mod 4), 3ˣ ≡ (−1)ˣ, qui vaut 1 seulement si x est pair. Vérification : 3¹ = 3 ≡ 3 et 3² = 9 ≡ 1 (mod 4) ✓. Le piège courant : oublier que cette réduction n'est valable que pour y ≥ 2 : le cas y = 1 doit être traité à part.",
+      "explanation": "Pour y ≥ 2, 2ʸ ≡ 0 (mod 4), donc 3ˣ ≡ 1 (mod 4). Comme 3 ≡ −1 (mod 4), 3ˣ ≡ (−1)ˣ, qui vaut 1 seulement si x est pair. Vérification : 3¹ = 3 ≡ 3 et 3² = 9 ≡ 1 (mod 4) ✓. Le piège courant : appliquer ce raisonnement sans rappeler l'hypothèse y ≥ 2, indispensable pour que 2ʸ soit divisible par 4.",
       "difficulty": 3
     },
     {
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Chaque facteur divise 2ʸ, donc est une puissance de 2, et (3ᵏ + 1) − (3ᵏ − 1) = 2. Ils ne sont pas impairs : 3ᵏ est impair, donc 3ᵏ ± 1 sont pairs. Vérification : pour k = 1, les facteurs 2 et 4 sont bien des puissances de 2 qui diffèrent de 2 ✓. Le piège courant : écrire que les facteurs sont impairs sous prétexte que 3ᵏ l'est.",
+      "explanation": "Chaque facteur divise 2ʸ, donc est une puissance de 2, et (3ᵏ + 1) − (3ᵏ − 1) = 2. Ils ne sont pas impairs : 3ᵏ est impair, donc 3ᵏ ± 1 sont pairs. Vérification : (3ᵏ + 1) − (3ᵏ − 1) = 2 ✓. Le piège courant : écrire que les facteurs sont impairs sous prétexte que 3ᵏ l'est.",
       "difficulty": 3
     },
     {
-      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. Quelles sont les deux puissances de 2 qui diffèrent de 2 ?",
+      "prompt": "Deux puissances de 2, notées 2ᵖ et 2^q avec p < q, diffèrent de 2. On écrit 2ᵖ(2^(q−p) − 1) = 2. Quelles valeurs de p restent possibles ?",
       "options": [
         {
           "id": "a",
-          "text": "2 et 4"
+          "text": "p = 0 ou p = 1, car 2ᵖ divise 2"
         },
         {
           "id": "b",
-          "text": "1 et 2"
+          "text": "p = 1 uniquement, car 2ᵖ(2^(q−p) − 1) est un nombre pair"
         },
         {
           "id": "c",
-          "text": "4 et 8"
+          "text": "p ≥ 1 quelconque, car 2^(q−p) − 1 est un nombre impair"
         },
         {
           "id": "d",
-          "text": "2 et 8"
+          "text": "p = 0 uniquement, car 2^(q−p) − 1 doit être égal à 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "Si 2ᵖ et 2^q (p < q) diffèrent de 2, alors 2ᵖ(2^(q−p) − 1) = 2 : 2ᵖ divise 2, donc p ≤ 1. Pour p = 0 on aurait 2^q = 3, impossible ; pour p = 1, 2^q = 4. Les deux puissances sont 2 et 4. Vérification : 4 − 2 = 2 ✓, alors que 2 − 1 = 1, 8 − 4 = 4 et 8 − 2 = 6.",
+      "explanation": "Le facteur 2ᵖ divise le produit, qui vaut 2 : 2ᵖ divise 2, donc p = 0 ou p = 1. Pour p ≥ 2, 2ᵖ ≥ 4 ne peut pas diviser 2. Le facteur 2^(q−p) − 1, lui, est impair puisque q > p : c'est pourquoi toute la puissance de 2 est portée par 2ᵖ. Vérification : p = 2 donnerait 4 × (un entier ≥ 1) ≥ 4 ≠ 2 ✓. Le piège courant : croire qu'il suffit que le produit soit pair pour garder tous les p ≥ 1.",
       "difficulty": 3
     },
     {

@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite modulaire, chiffres finaux et diviseurs premiers d'une forme particulière",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite modulaire, chiffres finaux et PGCD et divisibilité par 7",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -35,7 +35,7 @@
       "options": [
         {
           "id": "a",
-          "text": "{(9 + 7k ; 6 + 10k), k ∈ ℤ}"
+          "text": "{(9 + 10k ; 6 + 7k), k ∈ ℤ}"
         },
         {
           "id": "b",
@@ -43,15 +43,15 @@
         },
         {
           "id": "c",
-          "text": "{(9 + 10k ; 6 + 7k), k ∈ ℤ}"
+          "text": "{(9 + 7k ; 6 + 10k), k ∈ ℤ}"
         },
         {
           "id": "d",
-          "text": "{(3 + 10k ; 1 + 7k), k ∈ ℤ}"
+          "text": "{(9 + 7k ; 6 − 10k), k ∈ ℤ}"
         }
       ],
-      "correctOption": "c",
-      "explanation": "7x − 10y = 7 × 9 − 10 × 6 donne 7(x − 9) = 10(y − 6). Comme 7 ∧ 10 = 1, Gauss donne 10 | x − 9, soit x = 9 + 10k, puis y = 6 + 7k ✓. Vérification avec k = 1 : (19 ; 13) donne 133 − 130 = 3 ✓. L'erreur classique est d'échanger les pas ou de changer le signe d'une seule composante ; (3 ; 1) n'est pas solution, car 21 − 10 = 11.",
+      "correctOption": "a",
+      "explanation": "7x − 10y = 7 × 9 − 10 × 6 donne 7(x − 9) = 10(y − 6). Comme 7 ∧ 10 = 1, Gauss donne 10 | x − 9, soit x = 9 + 10k, puis y = 6 + 7k ✓. Vérification avec k = 1 : (19 ; 13) donne 133 − 130 = 3 ✓. L'erreur classique est d'échanger les pas ou de changer le signe d'une seule composante .",
       "difficulty": 2
     },
     {
@@ -87,18 +87,18 @@
         },
         {
           "id": "b",
-          "text": "5"
+          "text": "3"
         },
         {
           "id": "c",
-          "text": "3"
+          "text": "5"
         },
         {
           "id": "d",
           "text": "7"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "c",
       "explanation": "2026 = 4 × 506 + 2, donc 2026 ≡ 2 (mod 4) et u₂₀₂₆ a le même reste modulo 10 que u₂ = 35, soit 5 ✓. Contrôle : 4 × 506 = 2024 et 2024 + 2 = 2026 ✓. L'erreur classique est de lire la ligne du tableau pour n ≡ 0 ou n ≡ 1 en oubliant de calculer 2026 modulo 4.",
       "difficulty": 2
     },
@@ -123,55 +123,55 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "2026 = 20 × 101 + 6, donc 3^2026 ≡ 3^6 = 729 ≡ 29 (mod 100). Alors u₂₀₂₆ ≡ 4 × 29 − 1 = 115 ≡ 15 (mod 100) ✓ ; le chiffre des unités 5 est cohérent avec la question précédente. L'erreur classique est de réutiliser la période 4 trouvée modulo 10 : on obtient u₂ = 35, faux modulo 100, car la récurrence n'a pas été vérifiée modulo 100. On évite aussi d'oublier le −1 (116) et de se tromper de reste d'exposant (83).",
+      "explanation": "2026 = 20 × 101 + 6, donc 3^2026 ≡ 3^6 = 729 ≡ 29 (mod 100). Alors u₂₀₂₆ ≡ 4 × 29 − 1 = 115 ≡ 15 (mod 100) ✓ ; le chiffre des unités 5 est cohérent avec la question précédente. L'erreur classique est de réutiliser la période 4 trouvée modulo 10 : on obtient u₂ = 35, faux modulo 100, car la récurrence n'a pas été vérifiée modulo 100. On évite aussi d'oublier le −1 (116) et de lire 2026 modulo 20 comme 16 au lieu de 6 (3^16 ≡ 21 donne alors 4 × 21 − 1 = 83).",
       "difficulty": 3
     },
     {
-      "prompt": "Soit p un nombre premier impair qui divise a² + 1, où a est un entier. On a donc a² ≡ −1 (mod p), et a^(p−1) ≡ 1 (mod p) par Fermat, car p ne divise pas a. En écrivant a^(p−1) = (a²)^((p−1)/2), que conclut-on ?",
+      "prompt": "On définit la suite (uₙ) par u₀ = 3 et uₙ₊₁ = 3uₙ + 2 pour tout entier naturel n, et l'on admet uₙ = 4 × 3ⁿ − 1. Que vaut le PGCD uₙ ∧ uₙ₊₁ ?",
       "options": [
         {
           "id": "a",
-          "text": "(−1)^((p−1)/2) ≡ −1 (mod p), donc (p − 1)/2 est impair"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "(−1)^((p−1)/2) ≡ 1 (mod p), donc (p − 1)/2 est impair"
+          "text": "1"
         },
         {
           "id": "c",
-          "text": "(−1)^((p−1)/2) ≡ 0 (mod p), donc p divise 1"
+          "text": "4"
         },
         {
           "id": "d",
-          "text": "(−1)^((p−1)/2) ≡ 1 (mod p), donc (p − 1)/2 est pair"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "a^(p−1) = (a²)^((p−1)/2) ≡ (−1)^((p−1)/2) (mod p), et cela vaut 1. Comme p ≥ 3, −1 n'est pas congru à 1 modulo p (p ne divise pas 2), donc (−1)^((p−1)/2) = 1 : l'exposant (p − 1)/2 est pair, soit p ≡ 1 (mod 4) ✓. L'erreur classique est de lire (−1)^k ≡ 1 comme « k impair », ou d'oublier que p ≥ 3 interdit −1 ≡ 1.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "D'après ce qui précède, tout diviseur premier impair d'un nombre de la forme a² + 1 est congru à 1 modulo 4. Parmi les nombres premiers suivants, lequel peut diviser un entier de la forme a² + 1 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3"
-        },
-        {
-          "id": "b",
-          "text": "13"
-        },
-        {
-          "id": "c",
-          "text": "11"
-        },
-        {
-          "id": "d",
-          "text": "7"
+          "text": "6"
         }
       ],
       "correctOption": "b",
-      "explanation": "Seul 13 vérifie 13 = 4 × 3 + 1, alors que 3 = 4 × 0 + 3, 7 = 4 × 1 + 3 et 11 = 4 × 2 + 3 sont congrus à 3 modulo 4 ✓. Et 13 divise bien 5² + 1 = 26 = 2 × 13. L'erreur classique est de penser qu'un nombre premier impair quelconque convient, ou de chercher un contre-exemple au hasard sans la contrainte modulo 4.",
+      "explanation": "Soit d = uₙ ∧ uₙ₊₁. Il divise uₙ₊₁ − 3uₙ = 2, donc d vaut 1 ou 2. Or uₙ = 4 × 3ⁿ − 1 est impair, donc d ne peut pas être 2 : d = 1 ✓. Contrôle : u₁ ∧ u₂ = 11 ∧ 35 = 1 et u₂ ∧ u₃ = 35 ∧ 107 = 1 ✓. L'erreur classique est de s'arrêter à « d divise 2 » et de répondre 2, sans tester la parité de uₙ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On définit la suite (uₙ) par uₙ = 4 × 3ⁿ − 1 pour tout entier naturel n. Pour quels entiers n le nombre uₙ est-il divisible par 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 1 (mod 6)"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 2 (mod 6)"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 5 (mod 6)"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 2 (mod 7)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ ≡ 0 (mod 7) équivaut à 4 × 3ⁿ ≡ 1, soit 3ⁿ ≡ 2 (mod 7), car 4 × 2 = 8 ≡ 1. Les puissances de 3 modulo 7 sont 3, 2, 6, 4, 5, 1 pour n = 1, …, 6, puis recommencent : 3ⁿ ≡ 2 si et seulement si n ≡ 2 (mod 6) ✓. Contrôle : u₂ = 35 = 5 × 7 ✓. L'erreur classique est de réduire l'exposant modulo 7 au lieu de la période 6 (n ≡ 2 modulo 7 donne par exemple u₉ = 78 731, qui n'est pas multiple de 7), ou de lire un autre rang du tableau (n ≡ 1 donne u₁ = 11, n ≡ 5 donne u₅ = 971).",
       "difficulty": 3
     }
   ]

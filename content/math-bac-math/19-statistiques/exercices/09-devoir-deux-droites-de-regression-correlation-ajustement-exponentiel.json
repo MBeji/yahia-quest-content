@@ -31,15 +31,15 @@
       "difficulty": 1
     },
     {
-      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0, sans qu'on sache laquelle est laquelle. Laquelle est la droite de régression de Y en X ?",
+      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0, sans qu'on sache laquelle est laquelle. On écrit la droite de Y en X sous la forme y = ax + b et celle de X en Y sous la forme x = a′y + b′, avec a × a′ = ρ² ≤ 1. Laquelle des deux droites données est la droite de régression de Y en X ?",
       "options": [
         {
           "id": "a",
-          "text": "D₂, car c'est celle dont la pente 25/32 est la plus proche de 1, donc la plus inclinée"
+          "text": "D₂, car c'est celle dont la pente 25/32 est la plus proche de 1, donc la plus inclinée des deux"
         },
         {
           "id": "b",
-          "text": "D₂, car son coefficient de x, égal à 25, est le plus grand des quatre coefficients"
+          "text": "D₂, car son coefficient de x, égal à 25, est le plus grand des quatre coefficients des équations"
         },
         {
           "id": "c",
@@ -47,15 +47,15 @@
         },
         {
           "id": "d",
-          "text": "D₁ : avec ce choix, le produit des pentes est inférieur à 1 ; avec l'autre, supérieur à 1"
+          "text": "D₁ : alors a × a′ = 16/25 ≤ 1, tandis que l'autre attribution donnerait a × a′ = 25/16 > 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "La droite de Y en X s'écrit y = ax + b, celle de X en Y s'écrit x = a′y + b′, et ρ² = a × a′ ≤ 1. Si D₁ est celle de Y en X : y = x/2 + 2, a = 1/2 ; D₂ s'écrit x = (32/25)y + 44/25, a′ = 32/25 ; le produit a a′ vaut 16/25 ≤ 1 : possible. Dans l'autre attribution, a = 25/32 et a′ = 2 donneraient a a′ = 25/16 > 1 : impossible pour un carré de coefficient de corrélation. L'erreur classique : attribuer les rôles d'après l'aspect des équations au lieu de contrôler que a a′ = ρ² ≤ 1.",
+      "explanation": "La droite de Y en X s'écrit y = ax + b, celle de X en Y s'écrit x = a′y + b′, et ρ² = a × a′ ≤ 1. Si D₁ est celle de Y en X : y = x/2 + 2, a = 1/2 ; D₂ s'écrit x = (32/25)y + 44/25, a′ = 32/25 ; le produit a × a′ vaut 16/25 ≤ 1 : possible. Dans l'autre attribution, a = 25/32 et a′ = 2 donneraient a × a′ = 25/16 > 1 : impossible pour un carré de coefficient de corrélation. L'erreur classique : attribuer les rôles d'après l'aspect des équations au lieu de contrôler que a a′ = ρ² ≤ 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0, sans qu'on sache laquelle est laquelle. On sait que D₁ est la droite de Y en X (pente a = 1/2) et que D₂ est celle de X en Y (x = a′y + b′, avec a′ = 32/25). Quel est le coefficient de corrélation linéaire ρ ?",
+      "prompt": "Sur une série statistique double (X, Y), la droite de régression de Y en X et celle de X en Y ont pour équations D₁ : x − 2y + 4 = 0 et D₂ : 25x − 32y − 44 = 0. On sait que D₁ est la droite de Y en X (pente a = 1/2) et que D₂ est celle de X en Y (x = a′y + b′, avec a′ = 32/25). Quel est le coefficient de corrélation linéaire ρ ?",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour la série (X, Y), le coefficient de corrélation vaut ρ = 0,8, et le seuil d'acceptation d'un ajustement affine est √3/2, soit environ 0,866. Que conclut-on ?",
+      "prompt": "Pour la série (X, Y), le coefficient de corrélation vaut ρ = 0,8, et le seuil d'acceptation d'un ajustement affine est √3/2, soit environ 0,866. L'ajustement affine de Y en X est-il justifié ?",
       "options": [
         {
           "id": "a",
@@ -95,7 +95,7 @@
         },
         {
           "id": "d",
-          "text": "On ne peut pas conclure sans connaître l'effectif de la série"
+          "text": "Non : il faudrait |ρ| = 1 pour que l'ajustement affine soit justifié"
         }
       ],
       "correctOption": "c",
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour la même série, on pose Z = ln Y. L'ajustement par les moindres carrés de Z en X donne la droite z = 0,1x + 0,8, avec un coefficient de corrélation ρ_XZ ≈ 0,99, et la moyenne de X est X̄ = 12 comme précédemment. Que vaut Z̄, moyenne des valeurs de Z ?",
+      "prompt": "Pour la même série, on pose Z = ln Y. L'ajustement par les moindres carrés de Z en X donne la droite z = 0,1x + 0,8, avec un coefficient de corrélation ρ_XZ ≈ 0,99, et les moyennes valent X̄ = 12 et Ȳ = 8. Que vaut Z̄, moyenne des valeurs de Z ?",
       "options": [
         {
           "id": "a",
