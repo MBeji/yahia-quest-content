@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "1 ≡ 3 (mod p) signifie p | 2, donc p = 2 est la seule valeur où il n'y a pas de contradiction ✓. Et la conclusion tombe en effet : n = 2 divise 3^2 − 1 = 8, et n = 4 divise 3^4 − 1 = 80. Modulo 3 ou 5, 1 ≡ 3 est fausse (3 − 1 = 2 n'est divisible ni par 3 ni par 5). L'erreur classique est de négliger le cas du plus petit diviseur premier p = 2, que la parité de n écartait pour 2^n − 1 mais pas pour 3^n − 1.",
+      "explanation": "1 ≡ 3 (mod p) signifie p | 2, donc p = 2 ✓. Contrôle : n = 2 divise 3² − 1 = 8, et n = 4 divise 3⁴ − 1 = 80. Modulo 3 ou 5, 1 ≡ 3 est fausse (3 − 1 = 2 n'est divisible ni par 3 ni par 5). L'erreur classique est de croire que 1 ≡ 3 (mod p) n'est jamais vraie, en oubliant le plus petit nombre premier p = 2.",
       "difficulty": 2
     },
     {
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut pas p, car p ne divise pas p − 1. Elle ne vaut pas 3 : un facteur commun premier, 3 compris, serait un diviseur premier de n inférieur ou égal à p − 1, donc à p, ce que la minimalité de p interdit sauf si c'est p lui-même, impossible puisque p ne divise pas p − 1. Enfin un nombre premier impair strictement inférieur à p ne peut pas diviser n, puisque p est le plus petit diviseur premier de n.",
+      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut pas p, car p ne divise pas p − 1. Elle ne vaut pas 3 : 3 diviserait n et p − 1, donc 3 ≤ p − 1 < p, ce que la minimalité de p interdit. Enfin un nombre premier impair strictement inférieur à p ne peut pas diviser n, puisque p est le plus petit diviseur premier de n.",
       "difficulty": 3
     },
     {

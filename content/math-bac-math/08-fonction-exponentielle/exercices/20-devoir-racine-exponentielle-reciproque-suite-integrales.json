@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "f⁻¹(y) = ln(1 − √(1 + y²))"
+          "text": "f⁻¹(y) = ln(1 − √(1 − y))"
         },
         {
           "id": "c",
@@ -71,11 +71,11 @@
         },
         {
           "id": "d",
-          "text": "f⁻¹(y) = ln(1 + √(1 + y²))"
+          "text": "f⁻¹(y) = ln(1 + √(1 − y))"
         }
       ],
       "correctOption": "c",
-      "explanation": "Posons X = e^x ∈ [1 ; 2] : y² = 2X − X², soit (X − 1)² = 1 − y². Comme X ≥ 1 sur [0 ; ln 2], X = 1 + √(1 − y²), donc x = ln(1 + √(1 − y²)) ✓. Contrôle aux bornes : y = 1 donne ln 1 = 0, et y = 0 donne ln 2. Piège classique : retenir la racine X = 1 − √(1 − y²), qui correspond à x ≤ 0 (hors de [0 ; ln 2]), se tromper de signe sous la racine (ln(1 + √(1 + y²))), ou cumuler les deux erreurs (ln(1 − √(1 + y²)), qui n'est même pas défini).",
+      "explanation": "Posons X = e^x ∈ [1 ; 2] : y² = 2X − X², soit (X − 1)² = 1 − y². Comme X ≥ 1 sur [0 ; ln 2], X = 1 + √(1 − y²), donc x = ln(1 + √(1 − y²)) ✓. Contrôle aux bornes : y = 1 donne ln 1 = 0, et y = 0 donne ln 2. Piège classique : retenir la racine X = 1 − √(1 − y²), qui correspond à x ≤ 0 (hors de [0 ; ln 2]) (ln(1 − √(1 − y²))), oublier d'élever y au carré (ln(1 + √(1 − y))), ou cumuler les deux erreurs (ln(1 − √(1 − y))).",
       "difficulty": 3
     },
     {

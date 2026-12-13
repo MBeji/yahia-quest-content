@@ -127,27 +127,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,25. On installe quatre composants indépendants de ce type ; le nombre Y de ceux qui durent au moins 2 ans suit alors une loi binomiale. Quelle est l'espérance E(Y) ?",
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. On installe quatre composants indépendants de ce type ; le nombre Y de ceux qui durent au moins 4 ans suit alors une loi binomiale. Quelle est l'espérance E(Y) ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(−0,5)"
+          "text": "e^(−2)"
         },
         {
           "id": "b",
-          "text": "4e^(−0,5)"
+          "text": "4e^(−2)"
         },
         {
           "id": "c",
-          "text": "4(1 − e^(−0,5))"
+          "text": "4(1 − e^(−2))"
         },
         {
           "id": "d",
-          "text": "8"
+          "text": "16"
         }
       ],
       "correctOption": "b",
-      "explanation": "Un composant dure au moins 2 ans avec la probabilité p = e^(−0,25 × 2) = e^(−0,5), donc Y suit B(4 ; e^(−0,5)) et E(Y) = np = 4e^(−0,5) ✓. Contrôle : 4e^(−0,5) ≈ 2,4, soit un peu plus de la moitié des composants, comme p ≈ 0,61. L'erreur classique est de donner p sans multiplier par n (e^(−0,5)), de prendre la probabilité contraire 4(1 − e^(−0,5)), ou de multiplier n par la durée (8).",
+      "explanation": "Un composant dure au moins 4 ans avec la probabilité p = e^(−0,5 × 4) = e^(−2), donc Y suit B(4 ; e^(−2)) et E(Y) = np = 4e^(−2) ✓. Contrôle : 4e^(−2) ≈ 0,54 : sur quatre composants, un peu plus d'un demi en moyenne dure au moins 4 ans, ce qui est cohérent avec p ≈ 0,135. L'erreur classique est de donner p sans multiplier par n (e^(−2)), de prendre la probabilité contraire 4(1 − e^(−2)), ou de multiplier n par la durée (16).",
       "difficulty": 2
     },
     {
@@ -159,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "0,1764"
+          "text": "0,0756"
         },
         {
           "id": "c",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le nombre de jours avec déclenchement suit B(4 ; 0,7), donc p(X = 3) = C_4^3 × 0,7³ × 0,3 = 4 × 0,343 × 0,3 = 0,4116 ✓. Contrôle : 4 × 0,343 = 1,372 et 1,372 × 0,3 = 0,4116. L'erreur classique est d'oublier le coefficient 4 (0,1029), d'échanger les exposants (4 × 0,7² × 0,3² = 0,1764) ou de confondre avec quatre déclenchements (0,7^4 = 0,2401).",
+      "explanation": "Le nombre de jours avec déclenchement suit B(4 ; 0,7), donc p(X = 3) = C_4^3 × 0,7³ × 0,3 = 4 × 0,343 × 0,3 = 0,4116 ✓. Contrôle : 4 × 0,343 = 1,372 et 1,372 × 0,3 = 0,4116. L'erreur classique est d'oublier le coefficient 4 (0,1029), d'échanger les exposants (4 × 0,7 × 0,3³ = 0,0756) ou de confondre avec quatre déclenchements (0,7^4 = 0,2401).",
       "difficulty": 3
     },
     {
@@ -191,11 +191,11 @@
         },
         {
           "id": "d",
-          "text": "−2 ln 4"
+          "text": "2 ln(4/3)"
         }
       ],
       "correctOption": "a",
-      "explanation": "p(T ≥ t) = e^(−0,5t) = 1/4 équivaut à −0,5t = ln(1/4) = −ln 4, donc t = ln 4 / 0,5 = 2 ln 4 ✓. Contrôle : e^(−0,5 × 2 ln 4) = e^(−ln 4) = 1/4 ✓. L'erreur classique est d'oublier de diviser par λ (ln 4), de multiplier par λ au lieu de diviser (0,5 ln 4), ou de perdre le signe de ln(1/4) (valeur négative, impossible pour une durée).",
+      "explanation": "p(T ≥ t) = e^(−0,5t) = 1/4 équivaut à −0,5t = ln(1/4) = −ln 4, donc t = ln 4 / 0,5 = 2 ln 4 ✓. Contrôle : e^(−0,5 × 2 ln 4) = e^(−ln 4) = 1/4 ✓. L'erreur classique est d'oublier de diviser par λ (ln 4), de multiplier par λ au lieu de diviser (0,5 ln 4), ou de résoudre p(T ≤ t) = 1/4 au lieu de p(T ≥ t) = 1/4 (e^(−0,5t) = 3/4, soit 2 ln(4/3)).",
       "difficulty": 3
     }
   ]
