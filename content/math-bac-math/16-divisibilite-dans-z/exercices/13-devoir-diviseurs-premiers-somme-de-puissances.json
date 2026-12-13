@@ -83,23 +83,23 @@
       "options": [
         {
           "id": "a",
-          "text": "1, car (−1) est élevé à un exposant impair"
+          "text": "1, car a^(p−1) = (a²)^(2m+2) et (−1)^(2m+2) = 1"
         },
         {
           "id": "b",
-          "text": "−1, car (−1) est élevé à un exposant pair"
+          "text": "1, car a^(p−1) = (a²)^(2m+1) et a² ≡ 1 (mod p)"
         },
         {
           "id": "c",
-          "text": "1, car (−1) est élevé à un exposant pair, 2m + 2"
+          "text": "0, car p divise a² + 1, donc p divise aussi a^(p−1)"
         },
         {
           "id": "d",
-          "text": "−1, car (−1) est élevé à un exposant impair"
+          "text": "−1, car a^(p−1) = (a²)^(2m+1) et (−1)^(2m+1) = −1"
         }
       ],
       "correctOption": "d",
-      "explanation": "On a p − 1 = 4m + 2 = 2(2m + 1), donc a^(p−1) = (a²)^(2m+1) ≡ (−1)^(2m+1) = −1 (mod p), car 2m + 1 est impair. Vérification avec p = 7 (m = 1) : p − 1 = 6 = 2 × 3, l'exposant 3 est impair et a⁶ = (a²)³ ≡ (−1)³ = −1. Le piège courant : se tromper sur la parité de l'exposant 2m + 1 et écrire (−1)^(2m+1) = 1.",
+      "explanation": "On a p − 1 = 4m + 2 = 2(2m + 1), donc a^(p−1) = (a²)^(2m+1) ≡ (−1)^(2m+1) = −1 (mod p), car 2m + 1 est impair. Vérification avec p = 7 (m = 1) : p − 1 = 6 = 2 × 3, l'exposant 3 est impair et a⁶ = (a²)³ ≡ (−1)³ = −1. Le piège courant : se tromper sur l'exposant (2m + 2 au lieu de 2m + 1), ou croire que a² ≡ 1 alors que a² ≡ −1 ; l'option 0 oublie que p ne divise pas a, donc pas a^(p−1).",
       "difficulty": 3
     },
     {

@@ -127,75 +127,75 @@
       "difficulty": 2
     },
     {
-      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. On installe trois composants indépendants de ce type ; le nombre Y de ceux qui durent au moins 2 ans suit alors une loi binomiale. Quelle est l'espérance E(Y) ?",
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,25. On installe quatre composants indépendants de ce type ; le nombre Y de ceux qui durent au moins 2 ans suit alors une loi binomiale. Quelle est l'espérance E(Y) ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(−1)"
+          "text": "e^(−0,5)"
         },
         {
           "id": "b",
-          "text": "3e^(−1)"
+          "text": "4e^(−0,5)"
         },
         {
           "id": "c",
-          "text": "3(1 − e^(−1))"
+          "text": "4(1 − e^(−0,5))"
         },
         {
           "id": "d",
-          "text": "6"
+          "text": "8"
         }
       ],
       "correctOption": "b",
-      "explanation": "Un composant dure au moins 2 ans avec la probabilité p = e^(−0,5 × 2) = e^(−1), donc Y suit B(3 ; e^(−1)) et E(Y) = np = 3e^(−1) ✓. Contrôle : 3e^(−1) ≈ 1,1, soit un peu plus d'un composant sur trois, comme p ≈ 0,37. L'erreur classique est de donner p sans multiplier par n (e^(−1)), de prendre la probabilité contraire 3(1 − e^(−1)), ou de multiplier n par la durée (6).",
+      "explanation": "Un composant dure au moins 2 ans avec la probabilité p = e^(−0,25 × 2) = e^(−0,5), donc Y suit B(4 ; e^(−0,5)) et E(Y) = np = 4e^(−0,5) ✓. Contrôle : 4e^(−0,5) ≈ 2,4, soit un peu plus de la moitié des composants, comme p ≈ 0,61. L'erreur classique est de donner p sans multiplier par n (e^(−0,5)), de prendre la probabilité contraire 4(1 − e^(−0,5)), ou de multiplier n par la durée (8).",
       "difficulty": 2
     },
     {
-      "prompt": "Chaque jour, au moins un détecteur se déclenche avec la probabilité 0,7 ; les jours sont indépendants. Sur 4 jours, quelle est la probabilité qu'au moins un jour compte un déclenchement ?",
+      "prompt": "Chaque jour, au moins un détecteur d'une serre se déclenche avec la probabilité 0,7 ; les jours sont indépendants. Sur 4 jours, quelle est la probabilité qu'il y ait exactement 3 jours avec un déclenchement ?",
       "options": [
         {
           "id": "a",
-          "text": "0,0081"
+          "text": "0,1029"
         },
         {
           "id": "b",
+          "text": "0,1764"
+        },
+        {
+          "id": "c",
           "text": "0,2401"
         },
         {
-          "id": "c",
-          "text": "0,7599"
-        },
-        {
           "id": "d",
-          "text": "0,9919"
+          "text": "0,4116"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le contraire de « au moins un jour » est « aucun jour » : 0,3^4 = 0,0081. Donc la probabilité cherchée vaut 1 − 0,0081 = 0,9919 ✓. Contrôle : 0,3² = 0,09 et 0,09² = 0,0081 ✓. L'erreur classique est de donner 0,7^4 = 0,2401 (quatre jours de déclenchement) ou 1 − 0,7^4 = 0,7599 (contraire mal formé).",
+      "explanation": "Le nombre de jours avec déclenchement suit B(4 ; 0,7), donc p(X = 3) = C_4^3 × 0,7³ × 0,3 = 4 × 0,343 × 0,3 = 0,4116 ✓. Contrôle : 4 × 0,343 = 1,372 et 1,372 × 0,3 = 0,4116. L'erreur classique est d'oublier le coefficient 4 (0,1029), d'échanger les exposants (4 × 0,7² × 0,3² = 0,1764) ou de confondre avec quatre déclenchements (0,7^4 = 0,2401).",
       "difficulty": 3
     },
     {
-      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. Quelle est la probabilité p(1 ≤ T ≤ 3) ?",
+      "prompt": "La durée de vie T d'un composant, en années, suit la loi exponentielle de paramètre 0,5. On cherche le réel t tel que p(T ≥ t) = 1/4. Quelle est sa valeur ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(−0,5) − e^(−1,5)"
+          "text": "2 ln 4"
         },
         {
           "id": "b",
-          "text": "e^(−1) − e^(−3)"
+          "text": "0,5 ln 4"
         },
         {
           "id": "c",
-          "text": "e^(−1,5) − e^(−0,5)"
+          "text": "ln 4"
         },
         {
           "id": "d",
-          "text": "0,5(e^(−0,5) − e^(−1,5))"
+          "text": "−2 ln 4"
         }
       ],
       "correctOption": "a",
-      "explanation": "p(c ≤ T ≤ d) = e^(−λc) − e^(−λd). Avec λ = 0,5, c = 1 et d = 3, on obtient e^(−0,5) − e^(−1,5) ✓. Contrôle : e^(−0,5) ≈ 0,61 et e^(−1,5) ≈ 0,22, d'où ≈ 0,38, positif comme toute probabilité. L'erreur classique est d'oublier le facteur λ dans l'exposant (e^(−1) − e^(−3)), d'inverser la différence (résultat négatif) ou d'ajouter le facteur de la densité.",
+      "explanation": "p(T ≥ t) = e^(−0,5t) = 1/4 équivaut à −0,5t = ln(1/4) = −ln 4, donc t = ln 4 / 0,5 = 2 ln 4 ✓. Contrôle : e^(−0,5 × 2 ln 4) = e^(−ln 4) = 1/4 ✓. L'erreur classique est d'oublier de diviser par λ (ln 4), de multiplier par λ au lieu de diviser (0,5 ln 4), ou de perdre le signe de ln(1/4) (valeur négative, impossible pour une durée).",
       "difficulty": 3
     }
   ]

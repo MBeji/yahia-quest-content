@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Deux puissances de 2, notées 2ᵖ et 2^q avec p < q, diffèrent de 2. On écrit 2ᵖ(2^(q−p) − 1) = 2. Quelles valeurs de p restent possibles ?",
+      "prompt": "Deux puissances de 2, notées 2ᵖ et 2^q avec p < q, diffèrent de 2 : 2ᵖ(2^(q−p) − 1) = 2. Quelles valeurs de p conviennent ?",
       "options": [
         {
           "id": "a",
-          "text": "p = 0 ou p = 1, car 2ᵖ divise 2"
+          "text": "p = 1 seulement, car 2ᵖ divise 2 et p = 0 imposerait 2^q = 3"
         },
         {
           "id": "b",
-          "text": "p = 1 uniquement, car 2ᵖ(2^(q−p) − 1) est un nombre pair"
+          "text": "p = 0 ou p = 1, car 2ᵖ divise 2 et chacune donne un couple (p ; q)"
         },
         {
           "id": "c",
-          "text": "p ≥ 1 quelconque, car 2^(q−p) − 1 est un nombre impair"
+          "text": "tout p ≥ 1, car 2^(q−p) − 1 est impair"
         },
         {
           "id": "d",
-          "text": "p = 0 uniquement, car 2^(q−p) − 1 doit être égal à 2"
+          "text": "p = 0 seulement, car 2^(q−p) − 1 doit alors valoir 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le facteur 2ᵖ divise le produit, qui vaut 2 : 2ᵖ divise 2, donc p = 0 ou p = 1. Pour p ≥ 2, 2ᵖ ≥ 4 ne peut pas diviser 2. Le facteur 2^(q−p) − 1, lui, est impair puisque q > p : c'est pourquoi toute la puissance de 2 est portée par 2ᵖ. Vérification : p = 2 donnerait 4 × (un entier ≥ 1) ≥ 4 ≠ 2 ✓. Le piège courant : croire qu'il suffit que le produit soit pair pour garder tous les p ≥ 1.",
+      "explanation": "Le facteur 2ᵖ divise le produit, qui vaut 2 : p = 0 ou p = 1. Si p = 0, le produit vaut 2^q − 1 = 2, donc 2^q = 3, ce qui n'est pas une puissance de 2 : p = 0 est impossible. Il reste p = 1. Pour p ≥ 2, 2ᵖ ≥ 4 ne peut pas diviser 2, et 2^(q−p) − 1 est impair puisque q > p, donc toute la puissance de 2 est portée par 2ᵖ. Vérification : p = 1 donne 2(2^(q−1) − 1) = 2, soit 2^(q−1) = 2 ✓ ; p = 0 donne 2^q = 3 ✗. Le piège courant : garder p = 0 parce que 2⁰ divise 2, sans tester si la valeur donne un couple.",
       "difficulty": 3
     },
     {

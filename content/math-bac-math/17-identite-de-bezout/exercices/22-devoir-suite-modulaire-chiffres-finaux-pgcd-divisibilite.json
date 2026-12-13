@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite modulaire, chiffres finaux et PGCD et divisibilité par 7",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite modulaire, chiffres finaux, PGCD et divisibilité par 7",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "7x − 10y = 7 × 9 − 10 × 6 donne 7(x − 9) = 10(y − 6). Comme 7 ∧ 10 = 1, Gauss donne 10 | x − 9, soit x = 9 + 10k, puis y = 6 + 7k ✓. Vérification avec k = 1 : (19 ; 13) donne 133 − 130 = 3 ✓. L'erreur classique est d'échanger les pas ou de changer le signe d'une seule composante .",
+      "explanation": "7x − 10y = 7 × 9 − 10 × 6 donne 7(x − 9) = 10(y − 6). Comme 7 ∧ 10 = 1, Gauss donne 10 | x − 9, soit x = 9 + 10k, puis y = 6 + 7k ✓. Vérification avec k = 1 : (19 ; 13) donne 133 − 130 = 3 ✓. L'erreur classique est d'échanger les pas ou de changer le signe d'une seule composante.",
       "difficulty": 2
     },
     {
@@ -131,7 +131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "3"
         },
         {
           "id": "b",
@@ -139,15 +139,15 @@
         },
         {
           "id": "c",
-          "text": "4"
+          "text": "5"
         },
         {
           "id": "d",
-          "text": "6"
+          "text": "11"
         }
       ],
       "correctOption": "b",
-      "explanation": "Soit d = uₙ ∧ uₙ₊₁. Il divise uₙ₊₁ − 3uₙ = 2, donc d vaut 1 ou 2. Or uₙ = 4 × 3ⁿ − 1 est impair, donc d ne peut pas être 2 : d = 1 ✓. Contrôle : u₁ ∧ u₂ = 11 ∧ 35 = 1 et u₂ ∧ u₃ = 35 ∧ 107 = 1 ✓. L'erreur classique est de s'arrêter à « d divise 2 » et de répondre 2, sans tester la parité de uₙ.",
+      "explanation": "Soit d = uₙ ∧ uₙ₊₁. Il divise uₙ₊₁ − 3uₙ = 2, donc d vaut 1 ou 2. Or uₙ = 4 × 3ⁿ − 1 est impair, donc d ne peut pas être 2 : d = 1 ✓. Contrôle : u₁ ∧ u₂ = 11 ∧ 35 = 1 et u₂ ∧ u₃ = 35 ∧ 107 = 1 ✓. Les autres valeurs viennent d'erreurs de lecture : 3 lit la récurrence uₙ₊₁ = 3uₙ + 2 comme si 3 divisait les deux termes (alors que 3 ne divise pas uₙ, congru à −1 modulo 3), 5 divise u₂ = 35 mais pas u₃ = 107, et 11 divise u₁ mais pas u₂ = 35.",
       "difficulty": 3
     },
     {
@@ -155,7 +155,7 @@
       "options": [
         {
           "id": "a",
-          "text": "n ≡ 1 (mod 6)"
+          "text": "n ≡ 4 (mod 6)"
         },
         {
           "id": "b",
@@ -163,15 +163,15 @@
         },
         {
           "id": "c",
-          "text": "n ≡ 5 (mod 6)"
+          "text": "n ≡ 2 (mod 7)"
         },
         {
           "id": "d",
-          "text": "n ≡ 2 (mod 7)"
+          "text": "n ≡ 4 (mod 7)"
         }
       ],
       "correctOption": "b",
-      "explanation": "uₙ ≡ 0 (mod 7) équivaut à 4 × 3ⁿ ≡ 1, soit 3ⁿ ≡ 2 (mod 7), car 4 × 2 = 8 ≡ 1. Les puissances de 3 modulo 7 sont 3, 2, 6, 4, 5, 1 pour n = 1, …, 6, puis recommencent : 3ⁿ ≡ 2 si et seulement si n ≡ 2 (mod 6) ✓. Contrôle : u₂ = 35 = 5 × 7 ✓. L'erreur classique est de réduire l'exposant modulo 7 au lieu de la période 6 (n ≡ 2 modulo 7 donne par exemple u₉ = 78 731, qui n'est pas multiple de 7), ou de lire un autre rang du tableau (n ≡ 1 donne u₁ = 11, n ≡ 5 donne u₅ = 971).",
+      "explanation": "uₙ ≡ 0 (mod 7) équivaut à 4 × 3ⁿ ≡ 1, soit 3ⁿ ≡ 2 (mod 7), car 4 × 2 = 8 ≡ 1. Les puissances de 3 modulo 7 sont 3, 2, 6, 4, 5, 1 pour n = 1, …, 6, puis recommencent : 3ⁿ ≡ 2 si et seulement si n ≡ 2 (mod 6) ✓. Contrôle : u₂ = 35 = 5 × 7 ✓. L'erreur classique est de réduire l'exposant modulo 7 au lieu de la période 6 (n ≡ 2 modulo 7 donne par exemple u₉ = 78 731, qui n'est pas multiple de 7), ou de mal inverser 4 modulo 7 en lisant 3ⁿ ≡ 4 au lieu de 3ⁿ ≡ 2 (n ≡ 4 donne u₄ = 323 = 7 × 46 + 1, non multiple de 7).",
       "difficulty": 3
     }
   ]

@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On cherche un entier n ≥ 2 qui divise 3^n − 1, et on note p le plus petit diviseur premier de n. Un raisonnement par l'absurde du même type que pour 2^n − 1 aboutirait à l'égalité 1 ≡ 3 (mod p), contradictoire si elle est fausse. Pour quelle valeur de p cette égalité est-elle vraie, de sorte qu'aucune contradiction n'apparaît ?",
+      "prompt": "On cherche un entier n ≥ 2 qui divise 3^n − 1 ; p est le plus petit diviseur premier de n. Pour quel nombre premier p la congruence 1 ≡ 3 (mod p) est-elle vraie ?",
       "options": [
         {
           "id": "a",
@@ -131,7 +131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "3"
         },
         {
           "id": "b",
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "p − 1"
+          "text": "un nombre premier impair strictement inférieur à p"
         }
       ],
       "correctOption": "b",
-      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut ni 2 ni p − 1 : p − 1 est pair alors que n est impair, et p ne divise pas p − 1.",
+      "explanation": "Soit q un diviseur premier de n ∧ (p − 1). Alors q divise n, donc q ≥ p par minimalité de p ; mais q divise aussi p − 1, donc q ≤ p − 1 : contradiction. Le PGCD n'a aucun diviseur premier, il vaut 1 ✓. L'erreur classique est de négliger ce rôle de la minimalité de p : sans elle, rien n'interdit un facteur commun. Elle ne vaut pas p, car p ne divise pas p − 1. Elle ne vaut pas 3 : un facteur commun premier, 3 compris, serait un diviseur premier de n inférieur ou égal à p − 1, donc à p, ce que la minimalité de p interdit sauf si c'est p lui-même, impossible puisque p ne divise pas p − 1. Enfin un nombre premier impair strictement inférieur à p ne peut pas diviser n, puisque p est le plus petit diviseur premier de n.",
       "difficulty": 3
     },
     {

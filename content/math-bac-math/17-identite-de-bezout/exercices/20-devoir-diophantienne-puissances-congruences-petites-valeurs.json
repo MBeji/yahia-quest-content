@@ -127,7 +127,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans (F) : 2^a − 3^b = 1, on suppose a ≥ 3. Quel est alors le reste de 3^b = 2^a − 1 modulo 8 ?",
+      "prompt": "Dans (F) : 2^a − 3^b = 1, on suppose a ≥ 3. Quel est alors le reste de 2^a − 1 modulo 8 ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour a ≥ 3, 2^a est un multiple de 8, donc 2^a − 1 ≡ −1 ≡ 7 (mod 8) ✓. Contrôle : a = 3 donne 2^3 − 1 = 7, a = 4 donne 15 = 8 + 7 ✓. L'erreur classique est de lire 2^a ≡ 1 ou 2^a ≡ 2 au lieu de 0, faute d'avoir vérifié que a ≥ 3.",
+      "explanation": "Pour a ≥ 3, 2^a est un multiple de 8, donc 2^a − 1 ≡ −1 ≡ 7 (mod 8) ✓. Contrôle : a = 3 donne 2^3 − 1 = 7, a = 4 donne 15 = 8 + 7 ✓. L'erreur classique est de lire 2^a ≡ 1 ou 2^a ≡ 2 au lieu de 0, faute d'avoir vérifié que a ≥ 3. Les restes 1 et 3 sont ceux de 3^b (ou de 2^a − 1 pour a = 1 et a = 2), et 5 est l'opposé −3 du cas a = 2 : aucun ne vaut pour a ≥ 3.",
       "difficulty": 2
     },
     {
@@ -183,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "(1 ; 0) et (2 ; 1)"
+          "text": "(1 ; 1) et (2 ; 1)"
         },
         {
           "id": "c",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On sait que a ≤ 2. Pour a = 1, 3^b = 1 impose b = 0, exclu de ℕ*. Pour a = 2, 3^b = 3 donne b = 1. L'unique couple est (2 ; 1) ✓ : 4 − 3 = 1. L'erreur classique est de garder (1 ; 0), qui sort de (ℕ*)², ou de conclure qu'il n'y a aucune solution parce que la congruence a éliminé a ≥ 3 sans traiter les petites valeurs.",
+      "explanation": "On sait que a ≤ 2. Pour a = 1, 3^b = 1 impose b = 0, exclu de ℕ*. Pour a = 2, 3^b = 3 donne b = 1. L'unique couple est (2 ; 1) ✓ : 4 − 3 = 1. L'erreur classique est de retenir (1 ; 1), qui vérifie 3 − 2 = 1 et non 2 − 3 = 1 (lecture inversée de l'équation), ou de conclure qu'il n'y a aucune solution parce que la congruence a éliminé a ≥ 3 sans traiter les petites valeurs.",
       "difficulty": 3
     }
   ]

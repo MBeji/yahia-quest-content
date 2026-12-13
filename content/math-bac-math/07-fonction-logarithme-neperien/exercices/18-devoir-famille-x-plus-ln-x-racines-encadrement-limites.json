@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "n − ln n ≤ a_n ≤ n + ln n, car a_n = n − ln a_n avec |ln a_n| ≤ ln n"
+          "text": "n ≤ a_n ≤ n + 1, car a_n = n + ln a_n avec 0 ≤ ln a_n ≤ 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "De f_n(a_n) = 0, a_n = n − ln a_n. Comme 1 ≤ a_n ≤ n, 0 ≤ ln a_n ≤ ln n. Donc n − ln n ≤ n − ln a_n ≤ n, c'est-à-dire n − ln n ≤ a_n ≤ n. L'erreur classique : se tromper du signe de ln a_n dans a_n = n − ln a_n, ou majorer ln a_n par 1 au lieu de ln n, ou oublier que ln a_n ≥ 0 (l'encadrement devient alors symétrique, mais trop large).",
+      "explanation": "De f_n(a_n) = 0, a_n = n − ln a_n. Comme 1 ≤ a_n ≤ n, 0 ≤ ln a_n ≤ ln n. Donc n − ln n ≤ n − ln a_n ≤ n, c'est-à-dire n − ln n ≤ a_n ≤ n. L'erreur classique : se tromper du signe de ln a_n dans a_n = n − ln a_n, ou majorer ln a_n par 1 au lieu de ln n, ou cumuler les deux (a_n = n + ln a_n avec ln a_n ≤ 1 donne n ≤ a_n ≤ n + 1, faux dès n = 2 puisque a_n < n).",
       "difficulty": 3
     },
     {
