@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction à racine, réciproque, aire entre courbes et intégrales dépendant d'un paramètre",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1] par f(x) = 2√x − x, de courbe C_f dans un repère orthonormé. Que peut-on dire de la dérivabilité de f à droite en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f n'est pas dérivable à droite en 0 : (f(x) − f(0))/x = 2/√x − 1 tend vers +∞, d'où une demi-tangente verticale"
+        },
+        {
+          "id": "b",
+          "text": "f est dérivable à droite en 0 avec f′_d(0) = −1, car −x est dérivable et √x est continue en 0"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable à droite en 0 avec f′_d(0) = 0, puisque f(0) = 0 et que f est continue en 0"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas dérivable à droite en 0 parce que f n'est pas continue en 0, la racine carrée n'y étant pas définie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour x ∈ ]0 ; 1], (f(x) − f(0))/(x − 0) = (2√x − x)/x = 2/√x − 1, qui tend vers +∞ quand x tend vers 0 par la droite : f n'est pas dérivable à droite en 0 et C_f admet à l'origine une demi-tangente verticale ✓. Piège classique : dériver terme à terme sans regarder la borne (√x n'est pas dérivable en 0), ou confondre continuité en 0 et dérivabilité en 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1] par f(x) = 2√x − x, de courbe C_f dans un repère orthonormé. Pour x ∈ ]0 ; 1[, f′(x) = 1/√x − 1 = (1 − √x)/√x. Quel est l'ensemble des valeurs prises par f sur [0 ; 1], et f est-elle une bijection de [0 ; 1] sur cet ensemble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est une bijection de [0 ; 1] sur [0 ; 2], car 2√x vaut 2 en x = 1 et f est strictement croissante"
+        },
+        {
+          "id": "b",
+          "text": "f est une bijection de [0 ; 1] sur [0 ; 1] : continue, strictement croissante, avec f(0) = 0 et f(1) = 1"
+        },
+        {
+          "id": "c",
+          "text": "f est une bijection de [0 ; 1] sur [0 ; +∞[, car la racine carrée n'est pas bornée et f est strictement croissante"
+        },
+        {
+          "id": "d",
+          "text": "f n'est pas une bijection de [0 ; 1] : f n'est pas dérivable en 0, donc elle ne peut pas être strictement monotone sur [0 ; 1]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ∈ ]0 ; 1[, √x < 1, donc f′(x) > 0 : f est strictement croissante sur [0 ; 1] (elle est continue aux bornes). Elle réalise donc une bijection de [0 ; 1] sur [f(0) ; f(1)] = [0 ; 1], avec f(1) = 2 − 1 = 1 ✓. Piège classique : calculer f(1) en oubliant le terme −x (on trouve 2), ou croire que la non-dérivabilité en 0 empêche f d'être strictement monotone (la continuité en 0 suffit).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1] par f(x) = 2√x − x, de courbe C_f dans un repère orthonormé. Elle réalise une bijection de [0 ; 1] sur [0 ; 1]. Quelle est l'expression de sa fonction réciproque f⁻¹ sur [0 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f⁻¹(y) = 2 − y + 2√(1 − y)"
+        },
+        {
+          "id": "b",
+          "text": "f⁻¹(y) = y²/4"
+        },
+        {
+          "id": "c",
+          "text": "f⁻¹(y) = 2 − y − 2√(1 − y)"
+        },
+        {
+          "id": "d",
+          "text": "f⁻¹(y) = 2 − y − √(1 − y)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Posons t = √x ∈ [0 ; 1] : y = 2t − t² équivaut à t² − 2t + y = 0, de racines t = 1 − √(1 − y) et t = 1 + √(1 − y). Comme t ≤ 1, seule la première convient, et x = t² = (1 − √(1 − y))² = 2 − y − 2√(1 − y) ✓. Piège classique : garder la racine t = 1 + √(1 − y), qui donne x > 1 hors du domaine, ou ne résoudre que 2√x = y en oubliant le terme −x (on trouve y²/4).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1] par f(x) = 2√x − x, de courbe C_f dans un repère orthonormé. Elle réalise une bijection de [0 ; 1] sur [0 ; 1], et sa réciproque est f⁻¹(y) = 2 − y − 2√(1 − y). Que peut-on dire de la tangente à la courbe de f⁻¹ à l'origine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f⁻¹ n'est pas dérivable en 0 : sa courbe admet à l'origine une demi-tangente verticale, comme la courbe de f"
+        },
+        {
+          "id": "b",
+          "text": "f⁻¹ est dérivable en 0 avec (f⁻¹)′(0) = 1/f′(0) = −1, puisque f′(0) vaut −1 d'après le terme −x"
+        },
+        {
+          "id": "c",
+          "text": "f⁻¹ est dérivable en 0 avec (f⁻¹)′(0) = 1 : sa courbe est tangente à la droite y = x à l'origine"
+        },
+        {
+          "id": "d",
+          "text": "f⁻¹ est dérivable en 0 avec (f⁻¹)′(0) = 0 : sa courbe a pour tangente à l'origine l'axe des abscisses"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f⁻¹(y) = 2 − y − 2√(1 − y) est dérivable en 0 (√(1 − y) l'est en 0), et (f⁻¹)′(y) = −1 + 1/√(1 − y), donc (f⁻¹)′(0) = −1 + 1 = 0 ✓. La courbe de f⁻¹ a donc à l'origine une tangente horizontale : c'est le symétrique, par rapport à la droite y = x, de la demi-tangente verticale de la courbe de f. Piège classique : transporter la tangente verticale telle quelle, ou calculer 1/f′(0) avec la seule dérivée du terme −x alors que f n'est pas dérivable en 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1] par f(x) = 2√x − x, de courbe C_f dans un repère orthonormé. Les courbes de f et de f⁻¹ sont symétriques par rapport à la droite d'équation y = x, et f(x) ≥ x sur [0 ; 1]. Quelle est l'aire du domaine limité par ces deux courbes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3 u.a"
+        },
+        {
+          "id": "b",
+          "text": "1/3 u.a"
+        },
+        {
+          "id": "c",
+          "text": "5/6 u.a"
+        },
+        {
+          "id": "d",
+          "text": "4/3 u.a"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le domaine est formé de deux parties symétriques par rapport à la droite y = x : l'aire cherchée vaut 2 fois l'aire entre C_f et cette droite. Or ∫ de 0 à 1 de (f(x) − x) dx = ∫ de 0 à 1 de (2√x − 2x) dx = [(4/3)x√x − x²] de 0 à 1 = 4/3 − 1 = 1/3. L'aire totale vaut donc 2 × 1/3 = 2/3 u.a ✓. Piège classique : ne compter qu'une moitié (1/3), calculer l'aire sous C_f seule (5/6), ou oublier le terme −x (4/3).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; 1] par f(x) = 2√x − x, de courbe C_f dans un repère orthonormé. Pour λ ∈ ]0 ; 1], on pose I(λ) = ∫ de 0 à λ de f(x) dx. Quelle est la limite de I(λ)/(λ√λ) quand λ tend vers 0 par la droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3"
+        },
+        {
+          "id": "b",
+          "text": "4/3"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "3/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une primitive de 2√x − x est (4/3)x√x − x²/2, donc I(λ) = (4/3)λ√λ − λ²/2. Alors I(λ)/(λ√λ) = 4/3 − √λ/2, qui tend vers 4/3 quand λ tend vers 0 ✓. Piège classique : conclure à 0 parce que I(λ) tend vers 0 (forme indéterminée, car λ√λ tend aussi vers 0), ou se tromper dans le coefficient de la primitive de 2√x (on trouve 2/3 ou 3/2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = 2√x − x sur [0 ; 1], de réciproque f⁻¹(y) = 2 − y − 2√(1 − y). Que vaut ∫ de 0 à 3/4 de f⁻¹(y) dy ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13/96"
+        },
+        {
+          "id": "b",
+          "text": "1/6"
+        },
+        {
+          "id": "c",
+          "text": "5/96"
+        },
+        {
+          "id": "d",
+          "text": "229/96"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de f⁻¹ est G(y) = 2y − y²/2 + (4/3)(1 − y)√(1 − y) (la dérivée de (4/3)(1 − y)√(1 − y) est −2√(1 − y)). Alors G(3/4) = 3/2 − 9/32 + 1/6 = 133/96 et G(0) = 4/3 = 128/96, d'où l'intégrale 5/96 ✓. Contrôle par la symétrie : l'intégrale vaut (3/4) × f⁻¹(3/4) − ∫ de 0 à 1/4 de f(x) dx = 18/96 − 13/96 = 5/96, car f⁻¹(3/4) = 1/4. Piège classique : garder la racine positive dans f⁻¹ (on trouve 229/96), confondre les bornes (1/6 est l'intégrale de f⁻¹ sur [0 ; 1]), ou ne retenir que ∫ de 0 à 1/4 de f (13/96).",
+      "difficulty": 3
+    }
+  ]
+}

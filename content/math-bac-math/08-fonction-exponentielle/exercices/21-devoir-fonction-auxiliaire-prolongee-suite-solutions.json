@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction auxiliaire, fonction prolongée, suite de solutions et fonction définie par une intégrale",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ par φ(x) = (x − 1)e^x + 1, de dérivée φ′(x) = x e^x. Que peut-on affirmer du signe de φ(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ′ est négative sur ]−∞ ; 0] et positive sur [0 ; +∞[ avec φ(0) = 0 : φ a un minimum égal à 0, donc φ(x) ≥ 0 pour tout réel x"
+        },
+        {
+          "id": "b",
+          "text": "φ(x) est négative pour x < 0 et positive pour x > 0, puisque φ′(x) = x e^x a le signe de x"
+        },
+        {
+          "id": "c",
+          "text": "φ′ est négative sur ]−∞ ; 0] et positive sur [0 ; +∞[ avec φ(0) = 0 : φ a un maximum égal à 0, donc φ(x) ≤ 0 pour tout réel x"
+        },
+        {
+          "id": "d",
+          "text": "φ(x) = x e^x − e^x + 1 est strictement positive pour tout réel x, car e^x est strictement positif et 1 aussi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "φ′(x) = e^x + (x − 1)e^x = x e^x, du signe de x. Le tableau de variation donne : φ décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[, avec φ(0) = (0 − 1) × 1 + 1 = 0. Le minimum global vaut 0, donc φ(x) ≥ 0 pour tout réel x (et φ(x) > 0 pour x ≠ 0) ✓. Piège classique : lire le signe de φ′ comme celui de φ (sans tableau, on conclut φ(x) < 0 pour x < 0), ou confondre minimum et maximum en 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ℝ* par g(x) = (e^x − 1)/x. Que vaut la limite de g en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x tend vers −∞, e^x tend vers 0, donc le numérateur e^x − 1 tend vers −1, tandis que le dénominateur x tend vers −∞ : le quotient tend vers 0 (par valeurs positives) ✓. Piège classique : retenir seulement la limite du numérateur (−1), ou transposer la croissance comparée e^x/x → +∞ qui n'est valable qu'en +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g(x) = (e^x − 1)/x pour x ≠ 0. On sait que e^x ≥ 1 + x pour tout réel x et que (x − 1)e^x + 1 ≥ 0 pour tout réel x. Quel encadrement de g(x) pour x > 0, et que dit-il de g en 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ≤ g(x) ≤ e^x pour x > 0 ; g a pour limite 0 en 0⁺"
+        },
+        {
+          "id": "b",
+          "text": "e^x ≤ g(x) ≤ 1 pour x > 0 ; g a pour limite 1 en 0⁺"
+        },
+        {
+          "id": "c",
+          "text": "1 ≤ g(x) ≤ e^x pour x > 0 ; g a pour limite 1 en 0⁺"
+        },
+        {
+          "id": "d",
+          "text": "1 ≤ g(x) ≤ e^x pour x > 0 ; g n'a pas de limite en 0⁺ car x s'annule"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > 0, e^x − 1 ≥ x donne g(x) ≥ 1, et (x − 1)e^x + 1 ≥ 0 s'écrit e^x − 1 ≤ x e^x, donc g(x) ≤ e^x. On a ainsi 1 ≤ g(x) ≤ e^x, et comme e^x tend vers 1 quand x tend vers 0, le théorème des gendarmes donne lim g(x) = 1 en 0⁺ ✓. Piège classique : choisir un minorant (0) dont la limite ne coïncide pas avec celle du majorant, ou croire qu'un dénominateur nul interdit toute limite alors que le numérateur s'annule aussi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g(x) = (e^x − 1)/x pour x ≠ 0. On sait que e^x ≥ 1 + x et que (x − 1)e^x + 1 ≥ 0 pour tout réel x. Quel encadrement de g(x) obtient-on pour x < 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 ≤ g(x) ≤ e^x pour x < 0 : on divise par x sans changer le sens des inégalités"
+        },
+        {
+          "id": "b",
+          "text": "g(x) ≤ e^x ≤ 1 pour x < 0 : on divise seulement l'inégalité de gauche par x"
+        },
+        {
+          "id": "c",
+          "text": "e^x ≤ g(x) ≤ 1 pour x < 0 est impossible, car g(x) est négative pour x < 0"
+        },
+        {
+          "id": "d",
+          "text": "e^x ≤ g(x) ≤ 1 pour x < 0 : diviser par x < 0 change le sens des inégalités"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x < 0, e^x − 1 ≥ x donne, en divisant par x < 0 (le sens change), g(x) ≤ 1. De même e^x − 1 ≤ x e^x donne g(x) ≥ e^x. Donc e^x ≤ g(x) ≤ 1 ✓, et comme e^x tend vers 1 quand x tend vers 0, g a pour limite 1 en 0⁻ aussi : le prolongement g(0) = 1 est continu en 0. Piège classique : diviser par un nombre négatif sans retourner les inégalités, ou croire que g est négative alors que e^x − 1 et x ont le même signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la fonction prolongée par g(0) = 1, strictement croissante et continue sur ℝ avec g(x) ≤ e^x pour x > 0. Pour tout entier n ≥ 2, l'équation g(x) = n admet une unique solution x_n > 0. Que peut-on dire de x_n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x_n ≤ ln n, car n = g(x_n) ≤ e^(x_n) ; par conséquent x_n tend vers +∞"
+        },
+        {
+          "id": "b",
+          "text": "x_n ≥ ln n, car n = g(x_n) ≤ e^(x_n) ; par conséquent x_n tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "x_n ≥ n, car g(x) ≥ 1 pour x > 0 ; par conséquent x_n tend vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "x_n ≥ 1/n, car g(x_n) ≥ 1 ; par conséquent x_n tend vers 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme x_n > 0, g(x_n) ≤ e^(x_n), donc n ≤ e^(x_n), c'est-à-dire x_n ≥ ln n par croissance de ln. Puisque ln n tend vers +∞, x_n tend vers +∞ par comparaison ✓. Piège classique : retourner l'inégalité (x_n ≤ ln n ne donnerait aucune limite), ou affirmer x_n ≥ n : g(n) = (e^n − 1)/n dépasse n, donc par croissance de g la solution x_n est inférieure à n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la fonction prolongée par g(0) = 1 et F(x) = ∫ de 0 à x de g(t) dt. On sait que 1 ≤ g(t) ≤ e^t pour t > 0. Quel encadrement de F(x) pour x ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≤ F(x) ≤ e^x"
+        },
+        {
+          "id": "b",
+          "text": "1 ≤ F(x) ≤ e^x − 1"
+        },
+        {
+          "id": "c",
+          "text": "x ≤ F(x) ≤ e^x − 1"
+        },
+        {
+          "id": "d",
+          "text": "e^x − 1 ≤ F(x) ≤ x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On intègre l'encadrement 1 ≤ g(t) ≤ e^t sur [0 ; x] (x ≥ 0) : ∫ de 0 à x de 1 dt = x ≤ F(x) ≤ ∫ de 0 à x de e^t dt = e^x − 1 ✓. Comme x tend vers +∞, F(x) ≥ x donne lim F = +∞ en +∞. Piège classique : oublier de retrancher e^0 = 1 dans l'intégrale de e^t (on trouve e^x), ou intégrer un encadrement sans changer ses bornes d'intégration.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la fonction prolongée par g(0) = 1 et continue sur ℝ, et F(x) = ∫ de 0 à x de g(t) dt. Quelle est l'équation de la tangente à la courbe de F au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 0, car F(0) = 0 et F′(0) = g(0) = 0 puisque e^0 − 1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "y = x + 1, car la tangente en 0 est celle de la fonction exponentielle"
+        },
+        {
+          "id": "c",
+          "text": "Il n'y a pas de tangente en 0, car g n'est pas définie en 0 par sa formule"
+        },
+        {
+          "id": "d",
+          "text": "y = x, car F(0) = 0 et F′(0) = g(0) = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F est la primitive de g qui s'annule en 0 (g est continue sur ℝ grâce au prolongement), donc F(0) = 0 et F′(0) = g(0) = 1. La tangente en 0 est y = F′(0)(x − 0) + F(0) = x ✓. Piège classique : évaluer g(0) par sa formule initiale (0/0), ou oublier le prolongement g(0) = 1 qui rend g continue et donc F dérivable en 0.",
+      "difficulty": 3
+    }
+  ]
+}

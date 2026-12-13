@@ -1,0 +1,178 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Restes de puissances, parité et équation exponentielle en entiers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Quel est le chiffre des unités de 3²⁰²³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les chiffres des unités de 3ⁿ se répètent avec la période 4 : 3, 9, 7, 1 (car 3⁴ = 81 ≡ 1 mod 10). Comme 2023 = 4 × 505 + 3, on a 3²⁰²³ ≡ 3³ = 27 ≡ 7 (mod 10). Vérification : 3³ = 27 se termine par 7 ✓. Le piège courant : prendre le reste 3 de 2023 modulo 4 comme chiffre, sans calculer 3³.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. En réduisant (E) modulo 3, que peut-on dire de y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y est impair"
+        },
+        {
+          "id": "b",
+          "text": "y est pair"
+        },
+        {
+          "id": "c",
+          "text": "y est multiple de 3"
+        },
+        {
+          "id": "d",
+          "text": "y est congru à 1 modulo 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme x ≥ 1, 3ˣ ≡ 0 (mod 3), donc −2ʸ ≡ 1, c'est-à-dire 2ʸ ≡ −1 ≡ 2 (mod 3). Or 2 ≡ −1 (mod 3), donc 2ʸ ≡ (−1)ʸ : on a 2ʸ ≡ 2 seulement si y est impair. Vérification : 2¹ = 2 et 2³ = 8 ≡ 2 (mod 3), tandis que 2² = 4 ≡ 1 ✓. Le piège courant : conclure y pair parce que (−1)ʸ = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. On suppose y ≥ 2. En réduisant (E) modulo 4, que peut-on dire de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x est impair"
+        },
+        {
+          "id": "b",
+          "text": "x est pair"
+        },
+        {
+          "id": "c",
+          "text": "x est multiple de 4"
+        },
+        {
+          "id": "d",
+          "text": "x est multiple de 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour y ≥ 2, 2ʸ ≡ 0 (mod 4), donc 3ˣ ≡ 1 (mod 4). Comme 3 ≡ −1 (mod 4), 3ˣ ≡ (−1)ˣ, qui vaut 1 seulement si x est pair. Vérification : 3¹ = 3 ≡ 3 et 3² = 9 ≡ 1 (mod 4) ✓. Le piège courant : oublier que cette réduction n'est valable que pour y ≥ 2 : le cas y = 1 doit être traité à part.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. On a établi que x est pair pour y ≥ 2. Quel est l'intérêt de cette étude de parité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On peut simplifier par 2 les deux membres de l'équation (E) pour la résoudre"
+        },
+        {
+          "id": "b",
+          "text": "On peut affirmer que 3ˣ − 1 est divisible par 3 quelle que soit la valeur de y"
+        },
+        {
+          "id": "c",
+          "text": "On peut poser x = 2k et factoriser 3ˣ − 1 = (3ᵏ − 1)(3ᵏ + 1)"
+        },
+        {
+          "id": "d",
+          "text": "On peut conclure que y est pair lui aussi, par un simple argument de symétrie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Écrite sous la forme 3ˣ − 1 = 2ʸ, l'équation ne se factorise que si 3ˣ est un carré, donc si x est pair : x = 2k donne 3²ᵏ − 1 = (3ᵏ − 1)(3ᵏ + 1) = 2ʸ. Sans cette étude, la différence de deux carrés n'apparaît pas. Vérification : (3ᵏ − 1)(3ᵏ + 1) = 3²ᵏ − 1 ✓. Le piège courant : factoriser sans avoir étudié la parité de x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. Pour x = 2k, on a (3ᵏ − 1)(3ᵏ + 1) = 2ʸ. Que peut-on dire de 3ᵏ − 1 et 3ᵏ + 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce sont deux puissances de 2 qui diffèrent de 1"
+        },
+        {
+          "id": "b",
+          "text": "Ce sont deux puissances de 3 qui diffèrent de 2"
+        },
+        {
+          "id": "c",
+          "text": "Ce sont deux nombres impairs qui diffèrent de 2"
+        },
+        {
+          "id": "d",
+          "text": "Ce sont deux puissances de 2 qui diffèrent de 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque facteur divise 2ʸ, donc est une puissance de 2, et (3ᵏ + 1) − (3ᵏ − 1) = 2. Ils ne sont pas impairs : 3ᵏ est impair, donc 3ᵏ ± 1 sont pairs. Vérification : pour k = 1, les facteurs 2 et 4 sont bien des puissances de 2 qui diffèrent de 2 ✓. Le piège courant : écrire que les facteurs sont impairs sous prétexte que 3ᵏ l'est.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. Quelles sont les deux puissances de 2 qui diffèrent de 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 et 4"
+        },
+        {
+          "id": "b",
+          "text": "1 et 2"
+        },
+        {
+          "id": "c",
+          "text": "4 et 8"
+        },
+        {
+          "id": "d",
+          "text": "2 et 8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si 2ᵖ et 2^q (p < q) diffèrent de 2, alors 2ᵖ(2^(q−p) − 1) = 2 : 2ᵖ divise 2, donc p ≤ 1. Pour p = 0 on aurait 2^q = 3, impossible ; pour p = 1, 2^q = 4. Les deux puissances sont 2 et 4. Vérification : 4 − 2 = 2 ✓, alors que 2 − 1 = 1, 8 − 4 = 4 et 8 − 2 = 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On cherche les couples (x, y) d'entiers naturels non nuls vérifiant l'équation (E) : 3ˣ − 2ʸ = 1. Quel est l'ensemble des couples (x, y) d'entiers naturels non nuls qui vérifient (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(2, 3)}"
+        },
+        {
+          "id": "b",
+          "text": "{(1, 1)}"
+        },
+        {
+          "id": "c",
+          "text": "{(1, 1) ; (2, 3)}"
+        },
+        {
+          "id": "d",
+          "text": "{(2, 3) ; (4, 5)}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si y = 1, 3ˣ = 3 donc x = 1 : le couple (1, 1) convient. Si y ≥ 2, x = 2k, 3ᵏ − 1 = 2 et 3ᵏ + 1 = 4, donc k = 1, x = 2 et 2ʸ = 8, soit y = 3. Vérification : 3 − 2 = 1 et 9 − 8 = 1 ✓. Le piège courant : oublier le cas y = 1, que l'étude modulo 4 ne couvre pas, et ne garder que (2, 3).",
+      "difficulty": 3
+    }
+  ]
+}

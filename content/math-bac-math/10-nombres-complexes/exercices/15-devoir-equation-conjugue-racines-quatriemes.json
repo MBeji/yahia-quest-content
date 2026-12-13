@@ -1,0 +1,178 @@
+{
+  "title": "⚔️ Boss de devoir ⭐⭐⭐ : équation z̄ = i z³, module 1 et racines quatrièmes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "On résout dans ℂ l'équation (E) : z̄ = i z³, où z̄ désigne le conjugué de z. Que donne l'égalité des modules des deux membres de (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|z| = 0 ou |z| = 1"
+        },
+        {
+          "id": "b",
+          "text": "|z| = 1 uniquement"
+        },
+        {
+          "id": "c",
+          "text": "|z| = 1 ou |z| = −1"
+        },
+        {
+          "id": "d",
+          "text": "|z| = 0 uniquement, car |i z³| = 3|z|"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a |z̄| = |z| et |i z³| = |i| × |z|³ = |z|³. Donc |z| = |z|³, soit |z|(|z|² − 1) = 0, d'où |z| = 0 ou |z| = 1 ✓ (un module est positif, donc |z| = −1 est exclu). Pièges courants : diviser par |z| sans traiter le cas |z| = 0 (le nombre 0 est bien solution de (E)), écrire |z|² = 1 ⟹ |z| = ±1, ou croire que le module d'une puissance se multiplie par l'exposant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit z un nombre complexe de module 1. Laquelle de ces égalités est vraie pour tout tel z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z̄ = 1/z̄"
+        },
+        {
+          "id": "b",
+          "text": "z̄ = z"
+        },
+        {
+          "id": "c",
+          "text": "z̄ = 1/z"
+        },
+        {
+          "id": "d",
+          "text": "z̄ = −z"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme |z| = 1, z z̄ = |z|² = 1, donc z̄ = 1/z ✓. Il en résulte aussi 1/z̄ = z : l'inverse du conjugué est z lui-même, pas z̄. Piège courant : confondre z̄ (qui vaut 1/z) avec 1/z̄ (qui vaut z). Les égalités z̄ = z et z̄ = −z ne sont vraies que pour un réel ou un imaginaire pur ; l'égalité z̄ = 1/z̄ équivaut à z̄² = 1, donc seulement à z = 1 ou z = −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les solutions de (E) : z̄ = i z³ qui sont de module 1. Pour un tel z, que devient l'équation (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z⁴ = i"
+        },
+        {
+          "id": "b",
+          "text": "z² = −i"
+        },
+        {
+          "id": "c",
+          "text": "z⁴ = 1"
+        },
+        {
+          "id": "d",
+          "text": "z⁴ = −i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour |z| = 1, z̄ = 1/z, donc (E) devient 1/z = i z³. En multipliant par z (non nul) : 1 = i z⁴, soit z⁴ = 1/i = −i ✓ (car i × (−i) = 1). Pièges courants : écrire 1/i = i (on trouve z⁴ = i) ; remplacer z̄ par 1/z̄, c'est-à-dire par z (on trouve z = i z³, donc z² = −i) ; oublier le facteur i (on trouve z⁴ = 1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les solutions de (E) de module 1 vérifient z⁴ = −i. Quelles sont les solutions de l'équation z⁴ = −i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = e^(i(−π/2 + kπ/2)), avec k ∈ {0 ; 1 ; 2 ; 3}"
+        },
+        {
+          "id": "b",
+          "text": "z = e^(i(−π/8 + kπ/2)), avec k ∈ {0 ; 1 ; 2 ; 3}"
+        },
+        {
+          "id": "c",
+          "text": "z = e^(i(−π/8 + kπ/4)), avec k ∈ {0 ; 1 ; 2 ; 3}"
+        },
+        {
+          "id": "d",
+          "text": "z = e^(i(π/8 + kπ/2)), avec k ∈ {0 ; 1 ; 2 ; 3}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On écrit −i = e^(−iπ/2), de module 1. Les racines quatrièmes ont pour module 1 et pour arguments (−π/2)/4 + 2kπ/4 = −π/8 + kπ/2, avec k = 0, 1, 2, 3 ✓. Pièges courants : oublier de diviser l'argument par 4 (on garde −π/2), se tromper sur le pas 2π/n (il vaut π/2 pour n = 4), ou prendre pour argument de −i la valeur π/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit z₀ = e^(−iπ/8). Que vaut i z₀³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−3iπ/8)"
+        },
+        {
+          "id": "b",
+          "text": "e^(7iπ/8)"
+        },
+        {
+          "id": "c",
+          "text": "e^(iπ/8)"
+        },
+        {
+          "id": "d",
+          "text": "e^(−7iπ/8)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a i = e^(iπ/2) et z₀³ = e^(−3iπ/8). Donc i z₀³ = e^(i(π/2 − 3π/8)) = e^(iπ/8) ✓, qui est le conjugué de z₀ : z₀ est bien solution de (E). Pièges courants : oublier le facteur i (on trouve e^(−3iπ/8)), ajouter les arguments avec un mauvais signe (on trouve e^(7iπ/8)), ou remplacer i par −i (on trouve e^(−7iπ/8)).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On résout dans ℂ l'équation (E) : z̄ = i z³, où z̄ désigne le conjugué de z. Quel est l'ensemble des solutions de (E) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "les quatre nombres e^(i(−π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}, et rien d'autre"
+        },
+        {
+          "id": "b",
+          "text": "0 et les quatre racines quatrièmes de l'unité"
+        },
+        {
+          "id": "c",
+          "text": "0 et les quatre nombres e^(i(π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}"
+        },
+        {
+          "id": "d",
+          "text": "0 et les quatre nombres e^(i(−π/8 + kπ/2)), k ∈ {0 ; 1 ; 2 ; 3}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les modules possibles sont 0 et 1. Le module 0 donne z = 0, qui vérifie bien 0̄ = i × 0³. Le module 1 donne z⁴ = −i, soit les quatre nombres e^(i(−π/8 + kπ/2)), et chacun vérifie (E) (réciproque : pour |z| = 1, z⁴ = −i entraîne 1 = i z⁴, donc 1/z = i z³, c'est-à-dire z̄ = i z³) ✓. Pièges courants : oublier la solution z = 0 en divisant par |z|, résoudre z⁴ = 1 à la place (oubli du facteur i), ou changer le signe de l'argument.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan muni d'un repère orthonormé direct d'origine O, on note M₀, M₁, M₂ et M₃ les points images des quatre solutions non nulles de l'équation (E) : z̄ = i z³, d'arguments −π/8 + kπ/2. Quelle est l'aire du polygone M₀M₁M₂M₃, exprimée en unités d'aire du repère ?\n\n<svg viewBox=\"0 0 300 260\"><circle cx=\"150\" cy=\"130\" r=\"100\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M30 130 H280\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M150 245 V15\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M280 130 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M150 15 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"140\" y=\"146\" font-size=\"11\" fill=\"#0f172a\">O</text><text x=\"252\" y=\"124\" font-size=\"11\" fill=\"#0f172a\">1</text><circle cx=\"242.4\" cy=\"168.3\" r=\"4\" fill=\"#b45309\"/><text x=\"252.4\" y=\"182.3\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">M₀</text><circle cx=\"188.3\" cy=\"37.6\" r=\"4\" fill=\"#b45309\"/><text x=\"198.3\" y=\"31.6\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">M₁</text><circle cx=\"57.6\" cy=\"91.7\" r=\"4\" fill=\"#b45309\"/><text x=\"33.6\" y=\"85.7\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">M₂</text><circle cx=\"111.7\" cy=\"222.4\" r=\"4\" fill=\"#b45309\"/><text x=\"87.7\" y=\"236.4\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">M₃</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "√2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les quatre points sont les images des racines quatrièmes de −i : ils sont sur le cercle de centre O et de rayon 1 et régulièrement répartis (écart d'angle π/2), donc M₀M₁M₂M₃ est un carré inscrit dans ce cercle. Sa diagonale est un diamètre, de longueur 2, donc son côté vaut √2 et son aire (√2)² = 2 ✓. Pièges courants : prendre la diagonale 2 pour le côté (on trouve 4), donner la longueur du côté √2 au lieu de l'aire, ou prendre le rayon 1 pour le côté.",
+      "difficulty": 3
+    }
+  ]
+}

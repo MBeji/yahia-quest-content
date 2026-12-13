@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : composées d'isométries sur un rectangle, centre, axe et vecteur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. Quelle est l'image du point C par r_B ?\n\n<svg viewBox=\"0 0 300 200\"><path d=\"M25 150 H285\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M50 175 V20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M285 150 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M50 20 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><polygon points=\"50,150 210,150 210,70 50,70\" fill=\"#0f6e56\" opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><g fill=\"#0f172a\"><circle cx=\"50\" cy=\"150\" r=\"4\"/><circle cx=\"210\" cy=\"150\" r=\"4\"/><circle cx=\"210\" cy=\"70\" r=\"4\"/><circle cx=\"50\" cy=\"70\" r=\"4\"/></g><text x=\"34\" y=\"166\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"216\" y=\"166\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"218\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"34\" y=\"64\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 0)"
+        },
+        {
+          "id": "b",
+          "text": "(6 ; 0)"
+        },
+        {
+          "id": "c",
+          "text": "(4 ; −2)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le vecteur BC⃗ = (0 ; 2) tourne de +π/2 en (−2 ; 0). L'image de C est donc B + (−2 ; 0) = (2 ; 0) ✓ (on a bien BC′ = BC = 2). Pièges courants : tourner dans le sens négatif (on trouve (6 ; 0)), tourner d'un demi-tour (on trouve (4 ; −2)), ou utiliser la longueur AB = 4 au lieu de BC = 2 (on trouve (0 ; 0)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. Quelle est la nature de la composée r_B∘r_D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une rotation d'angle π/2"
+        },
+        {
+          "id": "b",
+          "text": "une translation"
+        },
+        {
+          "id": "c",
+          "text": "une rotation d'angle π"
+        },
+        {
+          "id": "d",
+          "text": "une rotation d'angle π/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les angles s'ajoutent : π/2 + π/2 = π, qui n'est pas congru à 0 modulo 2π. La composée est donc une rotation d'angle π, c'est-à-dire une symétrie centrale ✓. Pièges courants : garder l'angle d'une seule des deux rotations, prendre la moyenne des angles (on trouve π/4), ou croire que deux rotations de centres différents se composent en une translation (cela ne se produit que si la somme des angles est nulle modulo 2π).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. La composée r_B∘r_D est une rotation d'angle π. Quel est son centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; −2)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; −1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En écriture complexe, r_D : z ↦ iz + 2 + 2i et r_B : z ↦ iz + 4 − 4i. Donc r_B∘r_D(z) = i(iz + 2 + 2i) + 4 − 4i = −z + 2 − 2i. Le centre est le point invariant : z = −z + 2 − 2i, soit z = 1 − i, c'est-à-dire (1 ; −1) ✓. Pièges courants : composer dans l'ordre inverse (r_D∘r_B a pour centre (3 ; 3)), prendre le milieu (2 ; 1) des centres B et D, ou donner l'image de A, qui est (2 ; −2) mais n'est pas invariante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. On note S la symétrie orthogonale d'axe (IJ), où I(2 ; 0) et J(2 ; 2) sont les milieux de [AB] et [CD], et g = S∘r_B. Quelle est l'image de A par g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; −4)"
+        },
+        {
+          "id": "b",
+          "text": "(4 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "(4 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On applique d'abord r_B : le vecteur BA⃗ = (−4 ; 0) tourne en (0 ; −4), donc r_B(A) = (4 ; −4). Puis S, la symétrie d'axe la droite x = 2, envoie (x ; y) sur (4 − x ; y) : g(A) = (0 ; −4) ✓. Pièges courants : oublier S (on trouve (4 ; −4)), appliquer S avant r_B (on trouve (4 ; 0), car S(A) = B est fixé par r_B), ou se tromper de sens de rotation (on peut trouver (0 ; 4)).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. Soit S la symétrie orthogonale d'axe (IJ), et g = S∘r_B, avec g(A) = (0 ; −4). Que vaut g∘g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la translation de vecteur (−2 ; −2)"
+        },
+        {
+          "id": "b",
+          "text": "la translation de vecteur (−4 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "la translation de vecteur (4 ; 4)"
+        },
+        {
+          "id": "d",
+          "text": "la translation de vecteur (0 ; −4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g est un antidéplacement (composée d'un déplacement et d'un antidéplacement). Il n'a pas de point invariant : g est une symétrie glissante, et g∘g est la translation de vecteur 2u⃗ où u⃗ est son vecteur. Calculons g(g(A)) = g(0 ; −4) : r_B(0 ; −4) = (8 ; −4) (le vecteur (−4 ; −4) tourne en (4 ; −4)), puis S donne (−4 ; −4). Ainsi g∘g(A) − A = (−4 ; −4) ✓. Pièges courants : confondre le vecteur 2u⃗ de g∘g avec le vecteur u⃗ de g (on trouve (−2 ; −2)), se tromper de signe, ou prendre le déplacement de A vers g(A), soit (0 ; −4), pour celui de g∘g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. On admet que g = S∘r_B vérifie g(A) = (0 ; −4) et g(B) = (0 ; 0), et que g est une symétrie glissante. Quelle est l'équation de son axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 2"
+        },
+        {
+          "id": "b",
+          "text": "y = x + 2"
+        },
+        {
+          "id": "c",
+          "text": "y = x − 2"
+        },
+        {
+          "id": "d",
+          "text": "y = −x + 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le milieu de [M g(M)] appartient à l'axe de la symétrie glissante pour tout point M. Pour A : le milieu de [A g(A)] est (0 ; −2). Pour B : celui de [B g(B)] est (2 ; 0). L'axe passe par ces deux points distincts : sa pente est (0 + 2)/(2 − 0) = 1 et son équation y = x − 2 ✓. Pièges courants : donner l'axe (IJ) de la symétrie S utilisée dans la composée (x = 2), se tromper de signe dans l'ordonnée à l'origine, ou changer le sens de la pente.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. Soit S la symétrie orthogonale d'axe (IJ) et g = S∘r_B. Quelle est l'écriture complexe de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = −i z̄ + 4"
+        },
+        {
+          "id": "b",
+          "text": "z′ = iz + 4 − 4i"
+        },
+        {
+          "id": "c",
+          "text": "z′ = −z̄ + 4"
+        },
+        {
+          "id": "d",
+          "text": "z′ = i z̄ − 4i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ici r_B(z) = iz + 4 − 4i et S(z) = 4 − z̄ (symétrie d'axe x = 2). Donc g(z) = S(r_B(z)) = 4 − conj(iz + 4 − 4i) = 4 − (−i z̄ + 4 + 4i) = i z̄ − 4i ✓. Contrôle : g(0) = −4i, soit le point (0 ; −4) ✓. Pièges courants : composer dans l'ordre inverse (on trouve −i z̄ + 4), oublier la symétrie (on garde iz + 4 − 4i, qui est un déplacement), ou oublier la rotation (on garde −z̄ + 4).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABCD est un rectangle direct tel que AB = 4 et AD = 2. Le plan est rapporté au repère orthonormé direct (A ; u⃗, v⃗), avec AB⃗ = 4u⃗ et AD⃗ = 2v⃗ : A(0 ; 0), B(4 ; 0), C(4 ; 2) et D(0 ; 2). On note r_B la rotation de centre B et d'angle π/2, r_D la rotation de centre D et d'angle π/2. Soit S la symétrie orthogonale d'axe (IJ), où I(2 ; 0) et J(2 ; 2) sont les milieux de [AB] et [CD], et g = S∘r_B. Quelles sont les coordonnées du milieu K de [C g(C)] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "(3 ; −1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On applique d'abord r_B : BC⃗ = (0 ; 2) tourne en (−2 ; 0), donc r_B(C) = (2 ; 0) = I. Ce point est sur l'axe (IJ) : S le laisse invariant et g(C) = (2 ; 0). Le milieu de [C g(C)] est K = ((4 + 2)/2 ; (2 + 0)/2) = (3 ; 1) ✓. Ce point est sur l'axe y = x − 2 de la symétrie glissante g (1 = 3 − 2), comme les milieux de [A g(A)] et de [B g(B)] : ces trois milieux sont alignés. Pièges courants : ne garder que la symétrie S (on trouve (2 ; 2), milieu de C et de son symétrique D), prendre g(C) = A (on trouve (2 ; 1)), ou composer dans l'ordre inverse (on trouve (3 ; −1)).",
+      "difficulty": 3
+    }
+  ]
+}
