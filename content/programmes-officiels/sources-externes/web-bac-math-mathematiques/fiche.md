@@ -42,15 +42,19 @@ celles des auteurs, re-résolues.
 ```yaml
 # en-tête de provenance — profil source-web (étude 27, D-2)
 url: https://drive.google.com/drive/folders/19o5HXghFbgbCTOG5EoXfS5TQUehL24YY
-titulaire: enseignants et établissements nommés par chaque fichier ; collection rassemblée par un tiers
+titulaire: enseignants et établissements nommés par chaque fichier ; collection rassemblée par Ayoub Mejri
 consulte_le: 2026-12-13
-autorisation: aucune
+autorisation: accord du titulaire de la collection pour un libre usage, rapporté par le propriétaire le 2026-12-13 (trace écrite à verser au Drive)
+copie: Drive cnp-officiel/sources-autorisees/bac-math--collection-ayoub-mejri/ (copie du 2026-12-13, sans le dossier Livres)
 tier: T2-prime
 snapshot: scratchpad de la session du 2026-12-13, hors git ; empreintes SHA-256 dans gisement.json
 ```
 
-Le propriétaire a fourni ce dossier Drive (« Bac MATH ») pour enrichir le couple. Ce n'est **pas**
-du corpus officiel : devoirs de contrôle et de synthèse de lycées, séries thématiques, livres
+Le propriétaire a fourni ce dossier Drive (« Bac MATH ») pour enrichir le couple ; le titulaire de
+la collection l'ouvre en libre usage (accord rapporté le 2026-12-13), et une copie est gardée chez
+nous. L'accord vaut pour la collection ; chaque devoir reste l'œuvre de l'établissement ou de
+l'enseignant qui l'a écrit. Le régime retenu reste donc la salle blanche, qui n'a besoin d'aucune
+autorisation et protège de toute reprise. Ce n'est **pas** du corpus officiel : devoirs de contrôle et de synthèse de lycées, séries thématiques, livres
 parascolaires. Rien n'en est repris (R-2) : un lecteur rend une ligne anonyme par exercice, un
 auteur écrit une mission neuve par signature distincte sans voir la source, et le contrôle local
 le prouve. Les **corrigés** joints sont d'enseignants : tiers, jamais repris. Le dossier `Livres`
