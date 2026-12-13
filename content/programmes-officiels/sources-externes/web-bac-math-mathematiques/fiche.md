@@ -84,3 +84,27 @@ signatures neuves ; les séries ensuite, seulement si la dernière vague a encor
 | D07 | DS3 | ordinaire | 2023 | lycée Carthage Byrsa | 3 | `c26316b950951bc5…` |
 | D08 | DS3 | pilote | 2024 | lycée pilote Bourguiba | 3 | `3dd7ccaea0db9cd4…` |
 | D09 | révision | ordinaire | 2023 | bac blanc régional, Sousse | 4 | `8ae2b1484bce8215…` |
+
+### Carte et production, vague 1 — 2026-12-13
+
+- **Lecture** : 35 exercices, une ligne anonyme chacun (0 fautive au contrôle des lignes) ;
+  transcriptions intégrales gardées hors git, empreintes dans `gisement.json`.
+- **Plan** : 35 signatures distinctes, toutes neuves (aucune déjà couverte par les 77 missions
+  d'examen) → 35 missions `m001`–`m035` en 7 lots, dans 15 chapitres : 03, 04, 06, 07, 08, 09, 10,
+  12, 13, 14, 15, 16, 17, 18, 19. Les chapitres 03, 04, 06 et 09, sans mission jusque-là, en reçoivent.
+- **Écriture** : cinq auteurs en salle blanche, sans accès aux devoirs ni aux lignes brutes ;
+  260 questions, étages d2 à d4, aucune étiquette d'erreur (le registre n'en a pas au niveau Bac :
+  les manques sont relevés dans les rapports d'auteurs).
+- **Contrôle local** (`content:gisement:controle`) : 26 textes partageaient une formule d'énoncé
+  standard de 8 mots (« … est muni d'un repère orthonormé direct… », « soit f la fonction définie
+  sur… », « droites de régression de y en x et de x en y ») ; reformulés. Résultat final : 0 plage
+  ≥ 8 mots, 0 exercice source dont trois données soient reprises.
+- **Audit** (trois auditeurs indépendants, re-résolution à l'aveugle) : 0 clé fausse, 0 figure
+  fausse sur 260 questions ; reprises faites : 2 doubles réponses, 2 doublons de chaîne entre
+  chapitres (17/20 réécrite sur 2^a − 3^b = 1, 17/22 q6-q7 remplacées), 2 doublons de calcul en
+  probabilités, énoncés rendus autonomes, fuites en avant retirées des explications, ~40 options
+  en « vote terme à terme » remplacées par un plan 2×2, une notion non encore enseignée donnée dans
+  l'énoncé (branche parabolique, ch. 03), la règle « axe = arg(a)/2 » remplacée par la bissectrice
+  enseignée ; contre-vérification ciblée des questions reprises.
+- **Vague 2** : la vague 1 a apporté 100 % de signatures neuves (≥ 30 %) : une vague 2 est
+  justifiée, à lancer sur demande ; les séries thématiques ensuite.
