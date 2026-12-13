@@ -59,47 +59,47 @@
       "options": [
         {
           "id": "a",
-          "text": "f⁻¹(y) = (y² + 4)/3 pour y ∈ [0 ; +∞["
+          "text": "f⁻¹(y) = (y² + 4)/3 pour tout réel y"
         },
         {
           "id": "b",
-          "text": "f⁻¹(y) = (y − 4)/3 pour y ∈ [0 ; +∞["
+          "text": "f⁻¹(y) = (y − 4)/3 pour y ≥ 0"
         },
         {
           "id": "c",
-          "text": "f⁻¹(y) = (y² − 4)/3 pour y ∈ [0 ; +∞["
+          "text": "f⁻¹(y) = (y² − 4)/3 pour y ≥ 0"
         },
         {
           "id": "d",
-          "text": "f⁻¹(y) = (y² − 4)/3 pour y ∈ ℝ"
+          "text": "f⁻¹(y) = (y² − 4)/3 pour tout réel y"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour y ≥ 0 et x ∈ I, y = √(3x + 4) équivaut à y² = 3x + 4, donc x = (y² − 4)/3 ✓. Cette expression est l'unique antécédent de y dans I, et elle n'a de sens comme réciproque que pour y ∈ [0 ; +∞[ (ensemble des valeurs de f). Piège classique : oublier d'élever au carré (on trouve (y − 4)/3), se tromper de signe en isolant x, ou étendre la formule à tout ℝ alors que la racine carrée ne prend que des valeurs positives.",
+      "explanation": "Pour y ≥ 0 et x ∈ I, y = √(3x + 4) équivaut à y² = 3x + 4, donc x = (y² − 4)/3 ✓. Cette expression est l'unique antécédent de y dans I, et elle n'a de sens comme réciproque que pour y ∈ [0 ; +∞[ (ensemble des valeurs de f). Piège classique : oublier d'élever au carré (on trouve (y − 4)/3), se tromper de signe en isolant x (seul, ou combiné avec l'extension à ℝ), ou étendre la formule à tout ℝ alors que la racine carrée ne prend que des valeurs positives.",
       "difficulty": 2
     },
     {
-      "prompt": "Sur I = [−4/3 ; +∞[, on définit la fonction f par f(x) = √(3x + 4) ; on donne f⁻¹(y) = (y² − 4)/3 pour y ∈ [0 ; +∞[. Que peut-on dire de la dérivabilité de f⁻¹ en 0 ?",
+      "prompt": "Sur I = [−4/3 ; +∞[, on définit la fonction f par f(x) = √(3x + 4) ; on donne f⁻¹(y) = (y² − 4)/3 pour y ∈ [0 ; +∞[. Que peut-on dire de la dérivabilité de f⁻¹ à droite en 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "f⁻¹ n'est pas dérivable en 0, car f n'est pas dérivable en −4/3 : le théorème sur la dérivée d'une réciproque ne s'applique pas"
+          "text": "f⁻¹ n'est pas dérivable à droite en 0, car f n'est pas dérivable en −4/3 : le théorème sur la dérivée d'une réciproque ne s'applique pas"
         },
         {
           "id": "b",
-          "text": "f⁻¹ est dérivable en 0 avec (f⁻¹)′(0) = 1/f′(0) = 4/3, la tangente à sa courbe au point (0 ; −4/3) ayant cette pente"
+          "text": "f⁻¹ est dérivable à droite en 0 avec (f⁻¹)′_d(0) = 1/f′(0) = 4/3, la demi-tangente à sa courbe en (0 ; −4/3) ayant cette pente"
         },
         {
           "id": "c",
-          "text": "f⁻¹ n'est pas dérivable en 0 : sa courbe admet au point (0 ; −4/3) une demi-tangente verticale, comme celle de la courbe de f"
+          "text": "f⁻¹ n'est pas dérivable à droite en 0 : sa courbe admet au point (0 ; −4/3) une demi-tangente verticale, comme celle de la courbe de f"
         },
         {
           "id": "d",
-          "text": "f⁻¹ est dérivable en 0 avec (f⁻¹)′(0) = 0 : sa courbe a au point (0 ; −4/3) une tangente horizontale"
+          "text": "f⁻¹ est dérivable à droite en 0 avec (f⁻¹)′_d(0) = 0 : sa courbe a en (0 ; −4/3) une demi-tangente horizontale"
         }
       ],
       "correctOption": "d",
-      "explanation": "f⁻¹ est une fonction polynôme, dérivable sur ℝ : (f⁻¹)′(y) = 2y/3, donc (f⁻¹)′(0) = 0. Sa courbe admet donc en (0 ; −4/3) une tangente horizontale, image par la symétrie d'axe y = x de la demi-tangente verticale de la courbe de f ✓. La formule de dérivation d'une réciproque ne s'applique pas ici, puisque f n'est pas dérivable en −4/3, mais cela ne signifie pas que f⁻¹ ne soit pas dérivable. Piège classique : évaluer f′ en 0 au lieu de en a = f⁻¹(0) = −4/3 (on trouve 4/3), ou croire qu'une tangente verticale se transporte en tangente verticale.",
+      "explanation": "f⁻¹ est une fonction polynôme, dérivable sur ℝ, donc à droite en 0 : (f⁻¹)′(y) = 2y/3, donc (f⁻¹)′_d(0) = 0. Sa courbe admet donc en (0 ; −4/3) une demi-tangente horizontale, image par la symétrie d'axe y = x de la demi-tangente verticale de la courbe de f ✓. La formule de dérivation d'une réciproque ne s'applique pas ici, puisque f n'est pas dérivable en −4/3, mais cela ne signifie pas que f⁻¹ ne soit pas dérivable. Piège classique : évaluer f′ en 0 au lieu de en a = f⁻¹(0) = −4/3 (on trouve 4/3), ou croire qu'une tangente verticale se transporte en tangente verticale.",
       "difficulty": 3
     },
     {
@@ -139,7 +139,7 @@
         },
         {
           "id": "c",
-          "text": "|u_n − 4| ≤ 3 × (3/4)^n"
+          "text": "|u_n − 4| ≤ (4/3)^n"
         },
         {
           "id": "d",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "L'inégalité des accroissements finis donne |u_(n+1) − 4| = |f(u_n) − f(4)| ≤ (3/4)|u_n − 4|. Par récurrence, |u_n − 4| ≤ (3/4)^n |u_0 − 4| = 4 × (3/4)^n ✓ (initialisation : |u_0 − 4| = 4). Piège classique : oublier le facteur |u_0 − 4| = 4 (on écrit (3/4)^n), décaler l'indice (3 × (3/4)^n est faux dès n = 0, car |u_0 − 4| = 4), ou inverser le rapport.",
+      "explanation": "L'inégalité des accroissements finis donne |u_(n+1) − 4| = |f(u_n) − f(4)| ≤ (3/4)|u_n − 4|. Par récurrence, |u_n − 4| ≤ (3/4)^n |u_0 − 4| = 4 × (3/4)^n ✓ (initialisation : |u_0 − 4| = 4). Piège classique : oublier le facteur |u_0 − 4| = 4 (on écrit (3/4)^n), inverser le rapport (4 × (4/3)^n), ou cumuler les deux erreurs ((4/3)^n).",
       "difficulty": 3
     },
     {

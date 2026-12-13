@@ -15,7 +15,7 @@
         },
         {
           "id": "b",
-          "text": "−∞ en 0⁺ ; +∞ en +∞ car ln x tend vers +∞ : pas d'asymptote horizontale"
+          "text": "−∞ en 0⁺ ; +∞ en +∞ car ln x tend vers +∞ : aucune asymptote horizontale"
         },
         {
           "id": "c",
@@ -23,11 +23,11 @@
         },
         {
           "id": "d",
-          "text": "0 en 0⁺ et 0 en +∞, car x² l'emporte sur ln x dans les deux cas : asymptote y = 0"
+          "text": "+∞ en 0⁺ car 1/x² tend vers +∞ ; +∞ en +∞ car ln x tend vers +∞ : aucune asymptote horizontale"
         }
       ],
       "correctOption": "c",
-      "explanation": "En 0⁺, ln x → −∞ et 1/x² → +∞, donc f(x) = ln x × (1/x²) → −∞ : la droite x = 0 est asymptote verticale. En +∞, (ln x)/x² = ((ln x)/x) × (1/x) → 0 × 0 = 0 par croissances comparées : la droite y = 0 est asymptote horizontale. L'erreur classique : ne regarder que 1/x² en 0⁺ en oubliant le signe de ln x, ou croire que x² l'emporte sur ln x même près de 0.",
+      "explanation": "En 0⁺, ln x → −∞ et 1/x² → +∞, donc f(x) = ln x × (1/x²) → −∞ : la droite x = 0 est asymptote verticale. En +∞, (ln x)/x² = ((ln x)/x) × (1/x) → 0 × 0 = 0 par croissances comparées : la droite y = 0 est asymptote horizontale. L'erreur classique : ne regarder que 1/x² en 0⁺ en oubliant le signe de ln x, ou croire que ln x l'emporte sur x² en +∞ (limite +∞) ; les deux erreurs ensemble donnent +∞ aux deux bouts.",
       "difficulty": 2
     },
     {
@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "f croît sur ]0 ; e], décroît sur [e ; +∞[ ; le maximum vaut f(e) = 1/e²"
+          "text": "f décroît sur ]0 ; √e], croît sur [√e ; +∞[ ; le minimum vaut f(√e) = 1/e"
         }
       ],
       "correctOption": "c",
-      "explanation": "Quotient : f′(x) = [(1/x) x² − 2x ln x]/x⁴ = (x − 2x ln x)/x⁴ = (1 − 2 ln x)/x³. Comme x³ > 0, f′ a le signe de 1 − 2 ln x : positif si ln x < 1/2, c'est-à-dire x < √e, négatif ensuite. Le maximum est donc en x = √e, où ln x = 1/2 et x² = e : f(√e) = (1/2)/e = 1/(2e). L'erreur classique : lire 1 − 2 ln x = 0 comme ln x = 1 (on trouve x = e), ou inverser le sens du tableau.",
+      "explanation": "Quotient : f′(x) = [(1/x) x² − 2x ln x]/x⁴ = (x − 2x ln x)/x⁴ = (1 − 2 ln x)/x³. Comme x³ > 0, f′ a le signe de 1 − 2 ln x : positif si ln x < 1/2, c'est-à-dire x < √e, négatif ensuite. Le maximum est donc en x = √e, où ln x = 1/2 et x² = e : f(√e) = (1/2)/e = 1/(2e). L'erreur classique : lire 1 − 2 ln x = 0 comme ln x = 1 (on trouve x = e), ou inverser le sens du tableau (et, en prenant ln √e = 1, trouver 1/e au lieu de 1/(2e)).",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour n ≥ 2, x_n est l'unique solution dans [√e ; +∞[ de f(x) = 1/(4n), et f est strictement décroissante sur [√e ; +∞[. Quel est le sens de variation de la suite (x_n) ?",
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour n ≥ 2, x_n est l'unique solution dans [√e ; +∞[ de f(x) = 1/(4n), et f est strictement décroissante sur [√e ; +∞[. Quel raisonnement établit le sens de variation de la suite (x_n) ?",
       "options": [
         {
           "id": "a",
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour n ≥ 2, x_n est l'unique solution dans [√e ; +∞[ de f(x) = 1/(4n), et (x_n) est strictement croissante. Que dire de sa limite ?",
+      "prompt": "Sur ]0 ; +∞[, on définit la fonction f par f(x) = (ln x)/x², de courbe 𝒞. Pour n ≥ 2, x_n est l'unique solution dans [√e ; +∞[ de f(x) = 1/(4n), et (x_n) est strictement croissante. Quel raisonnement établit la limite de (x_n) ?",
       "options": [
         {
           "id": "a",

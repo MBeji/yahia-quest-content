@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur ℝ, on définit la fonction f par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. Quelle description des branches infinies de la courbe de f est correcte ?",
+      "prompt": "Sur ℝ, on définit la fonction f par f(x) = (x³ − x)/(x − 1) si x < 1 et f(x) = √(x² + 3) − 2 si x ≥ 1. Quelle description des branches infinies de la courbe de f est correcte ? On rappelle : si f(x)/x tend vers +∞ ou −∞, la courbe a une branche parabolique de direction l'axe des ordonnées ; si f(x)/x tend vers 0, de direction l'axe des abscisses.",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "f a une dérivée à droite f′_d(1) = 1/4, mais f n'est pas dérivable en 1 car elle n'est pas continue à gauche en 1"
+          "text": "f a une dérivée à droite f′_d(1) = 1/4, donc f est dérivable en 1 : la dérivabilité à droite suffit ici pour conclure"
         },
         {
           "id": "c",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour x > 1, (f(x) − f(1))/(x − 1) = (√(x² + 3) − 2)/(x − 1) = (x² − 1)/((x − 1)(√(x² + 3) + 2)) = (x + 1)/(√(x² + 3) + 2), qui tend vers 2/4 = 1/2 : f′_d(1) = 1/2. Mais une fonction dérivable en 1 est continue en 1, et f ne l'est pas : f n'est pas dérivable en 1 ✓. Piège classique : conclure à la dérivabilité parce que la dérivée à droite existe, en oubliant que la dérivabilité demande aussi le côté gauche ; ou perdre le facteur x + 1 et trouver 1/4.",
+      "explanation": "Pour x > 1, (f(x) − f(1))/(x − 1) = (√(x² + 3) − 2)/(x − 1) = (x² − 1)/((x − 1)(√(x² + 3) + 2)) = (x + 1)/(√(x² + 3) + 2), qui tend vers 2/4 = 1/2 : f′_d(1) = 1/2. Mais une fonction dérivable en 1 est continue en 1, et f ne l'est pas : f n'est pas dérivable en 1 ✓. Piège classique : conclure à la dérivabilité parce que la dérivée à droite existe, en oubliant que la dérivabilité demande aussi le côté gauche (erreur seule, ou combinée avec la perte du facteur x + 1 qui donne 1/4) ; ou croire que le taux 0/0 tend vers +∞ sans le simplifier.",
       "difficulty": 2
     },
     {

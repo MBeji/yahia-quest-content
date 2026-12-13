@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction auxiliaire, fonction prolongée, suite de solutions et fonction définie par une intégrale",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : étude du taux (e^x − 1)/x, suite de solutions et fonction définie par une intégrale",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -59,7 +59,7 @@
       "options": [
         {
           "id": "a",
-          "text": "0 ≤ g(x) ≤ e^x pour x > 0 ; g a pour limite 0 en 0⁺"
+          "text": "e^x ≤ g(x) ≤ 1 pour x > 0 ; g n'a pas de limite en 0⁺ car x s'annule"
         },
         {
           "id": "b",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour x > 0, e^x − 1 ≥ x donne g(x) ≥ 1, et (x − 1)e^x + 1 ≥ 0 s'écrit e^x − 1 ≤ x e^x, donc g(x) ≤ e^x. On a ainsi 1 ≤ g(x) ≤ e^x, et comme e^x tend vers 1 quand x tend vers 0, le théorème des gendarmes donne lim g(x) = 1 en 0⁺ ✓. Piège classique : choisir un minorant (0) dont la limite ne coïncide pas avec celle du majorant, ou croire qu'un dénominateur nul interdit toute limite alors que le numérateur s'annule aussi.",
+      "explanation": "Pour x > 0, e^x − 1 ≥ x donne g(x) ≥ 1, et (x − 1)e^x + 1 ≥ 0 s'écrit e^x − 1 ≤ x e^x, donc g(x) ≤ e^x. On a ainsi 1 ≤ g(x) ≤ e^x, et comme e^x tend vers 1 quand x tend vers 0, le théorème des gendarmes donne lim g(x) = 1 en 0⁺ ✓. Piège classique : inverser les bornes de l'encadrement, ou croire qu'un dénominateur nul interdit toute limite alors que le numérateur s'annule aussi.",
       "difficulty": 3
     },
     {
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "e^x − 1 ≤ F(x) ≤ x"
+          "text": "1 ≤ F(x) ≤ e^x"
         }
       ],
       "correctOption": "c",
-      "explanation": "On intègre l'encadrement 1 ≤ g(t) ≤ e^t sur [0 ; x] (x ≥ 0) : ∫ de 0 à x de 1 dt = x ≤ F(x) ≤ ∫ de 0 à x de e^t dt = e^x − 1 ✓. Comme x tend vers +∞, F(x) ≥ x donne lim F = +∞ en +∞. Piège classique : oublier de retrancher e^0 = 1 dans l'intégrale de e^t (on trouve e^x), ou intégrer un encadrement sans changer ses bornes d'intégration.",
+      "explanation": "On intègre l'encadrement 1 ≤ g(t) ≤ e^t sur [0 ; x] (x ≥ 0) : ∫ de 0 à x de 1 dt = x ≤ F(x) ≤ ∫ de 0 à x de e^t dt = e^x − 1 ✓. Comme x tend vers +∞, F(x) ≥ x donne lim F = +∞ en +∞. Piège classique : oublier de retrancher e^0 = 1 dans l'intégrale de e^t (on trouve e^x), ou garder les fonctions 1 et e^t comme bornes de F sans les intégrer (1 ≤ F(x) ≤ e^x).",
       "difficulty": 3
     },
     {

@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. (a_n) est strictement croissante, avec f_n(a_n) = 0. Quelle est la limite de (a_n) ?",
+      "prompt": "Pour tout entier n ≥ 1, on pose f_n(x) = x + ln x − n pour x > 0. (a_n) est strictement croissante, avec f_n(a_n) = 0. Quelle justification établit la limite de (a_n) ?",
       "options": [
         {
           "id": "a",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "+∞, car a_n est inférieure à n pour tout n et n tend vers +∞ quand n augmente"
+          "text": "+∞, car a_n = n − ln a_n et ln a_n tend vers −∞ quand n augmente"
         }
       ],
       "correctOption": "c",
-      "explanation": "Une suite croissante converge ou tend vers +∞. De f_n(a_n) = 0 on tire n = a_n + ln a_n. Si a_n ≤ M pour tout n, alors n ≤ M + ln M pour tout n, ce qui est faux dès que n > M + ln M. Donc (a_n) n'est pas majorée et tend vers +∞. L'erreur classique : conclure qu'une suite croissante tend vers +∞, ou invoquer une majoration (a_n ≤ n) : être inférieur à une suite qui tend vers +∞ n'empêche pas de converger.",
+      "explanation": "Une suite croissante converge ou tend vers +∞. De f_n(a_n) = 0 on tire n = a_n + ln a_n. Si a_n ≤ M pour tout n, alors n ≤ M + ln M pour tout n, ce qui est faux dès que n > M + ln M. Donc (a_n) n'est pas majorée et tend vers +∞. L'erreur classique : conclure qu'une suite croissante tend vers +∞, ou croire que ln a_n tend vers −∞ alors que ln a_n ≥ 0 puisque a_n ≥ 1.",
       "difficulty": 3
     },
     {
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "n − ln n ≤ a_n ≤ n − 1, car a_n = n − ln a_n avec ln a_n ≥ 1"
+          "text": "n − ln n ≤ a_n ≤ n + ln n, car a_n = n − ln a_n avec |ln a_n| ≤ ln n"
         }
       ],
       "correctOption": "c",
-      "explanation": "De f_n(a_n) = 0, a_n = n − ln a_n. Comme 1 ≤ a_n ≤ n, 0 ≤ ln a_n ≤ ln n. Donc n − ln n ≤ n − ln a_n ≤ n, c'est-à-dire n − ln n ≤ a_n ≤ n. L'erreur classique : se tromper du signe de ln a_n dans a_n = n − ln a_n, ou majorer ln a_n par 1 au lieu de ln n.",
+      "explanation": "De f_n(a_n) = 0, a_n = n − ln a_n. Comme 1 ≤ a_n ≤ n, 0 ≤ ln a_n ≤ ln n. Donc n − ln n ≤ n − ln a_n ≤ n, c'est-à-dire n − ln n ≤ a_n ≤ n. L'erreur classique : se tromper du signe de ln a_n dans a_n = n − ln a_n, ou majorer ln a_n par 1 au lieu de ln n, ou oublier que ln a_n ≥ 0 (l'encadrement devient alors symétrique, mais trop large).",
       "difficulty": 3
     },
     {

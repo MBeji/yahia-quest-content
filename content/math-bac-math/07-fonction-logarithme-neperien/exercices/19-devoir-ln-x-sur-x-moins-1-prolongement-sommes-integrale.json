@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : fonction (ln x)/(x − 1), prolongement en un point exclu et approximation d'une intégrale par des sommes",
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : fonction (ln x)/(x − 1), sommes qui encadrent une intégrale",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -39,7 +39,7 @@
         },
         {
           "id": "b",
-          "text": "0 en 0⁺ et 0 en +∞"
+          "text": "−∞ en 0⁺ et +∞ en +∞"
         },
         {
           "id": "c",
@@ -71,7 +71,7 @@
         },
         {
           "id": "d",
-          "text": "f′(x) = 1/x"
+          "text": "f′(x) = (1/x + ln x)/(x − 1)²"
         }
       ],
       "correctOption": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "En intégrant ln x ≤ f(x) ≤ 1 sur [1 ; 2] : ∫₁² ln x dx ≤ I ≤ ∫₁² 1 dx = 1. Or ∫₁² ln x dx = [x ln x − x]₁² = (2 ln 2 − 2) − (0 − 1) = 2 ln 2 − 1. D'où 2 ln 2 − 1 ≤ I ≤ 1. L'erreur classique : oublier de retrancher la valeur de la primitive en 1 (qui vaut −1, pas 0), ou intervertir les bornes de l'encadrement.",
+      "explanation": "En intégrant ln x ≤ f(x) ≤ 1 sur [1 ; 2] : ∫₁² ln x dx ≤ I ≤ ∫₁² 1 dx = 1. Or ∫₁² ln x dx = [x ln x − x]₁² = (2 ln 2 − 2) − (0 − 1) = 2 ln 2 − 1. D'où 2 ln 2 − 1 ≤ I ≤ 1. L'erreur classique : oublier de retrancher la valeur de la primitive en 1 (qui vaut −1, pas 0), intervertir les bornes de l'encadrement (0 ≤ I ≤ 2 ln 2 − 1), ou obtenir ln 2 − 1 en confondant la primitive de ln avec ln x − x.",
       "difficulty": 3
     },
     {

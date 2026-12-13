@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "u_(n+1) = u_n − e^(u_n) + 2"
+          "text": "u_(n+1) = u_n + 1 − 2e^(u_n)"
         },
         {
           "id": "c",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Ici f′(x) = e^x, donc f(u_n)/f′(u_n) = (e^(u_n) − 2)/e^(u_n) = 1 − 2e^(−u_n). Alors u_(n+1) = u_n − (1 − 2e^(−u_n)) = u_n − 1 + 2e^(−u_n) ✓. Piège classique : oublier de diviser par f′(u_n) (on garde e^(u_n) − 2), perdre le signe moins de l'exposant, ou retrancher le quotient avec le mauvais signe.",
+      "explanation": "Ici f′(x) = e^x, donc f(u_n)/f′(u_n) = (e^(u_n) − 2)/e^(u_n) = 1 − 2e^(−u_n). Alors u_(n+1) = u_n − (1 − 2e^(−u_n)) = u_n − 1 + 2e^(−u_n) ✓. Piège classique : perdre le signe moins de l'exposant, retrancher le quotient avec le mauvais signe, ou cumuler les deux erreurs.",
       "difficulty": 2
     },
     {
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "π(2 ln 2 + 1)"
+          "text": "2 ln 2 − 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "V = π ∫ de 0 à ln 2 de f²(x) dx = π ∫ de 0 à ln 2 de (2 − e^x) dx = π [2x − e^x] de 0 à ln 2 = π ((2 ln 2 − 2) − (0 − 1)) = π(2 ln 2 − 1) ✓. Piège classique : oublier la valeur de e^x en 0 (on trouve π(2 ln 2 − 2)), le facteur π, ou le signe de la borne inférieure (on trouve π(2 ln 2 + 1)).",
+      "explanation": "V = π ∫ de 0 à ln 2 de f²(x) dx = π ∫ de 0 à ln 2 de (2 − e^x) dx = π [2x − e^x] de 0 à ln 2 = π ((2 ln 2 − 2) − (0 − 1)) = π(2 ln 2 − 1) ✓. Piège classique : oublier la valeur de e^x en 0 (on trouve π(2 ln 2 − 2)), le facteur π (on trouve 2 ln 2 − 1), ou cumuler les deux oublis (2 ln 2 − 2).",
       "difficulty": 3
     },
     {
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "3"
+          "text": "−3"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec la primitive e^t − 2t, G(x) = (e^(2x) − 4x) − (e^x − 2x) = e^(2x) − e^x − 2x, donc G′(x) = 2e^(2x) − e^x − 2 et G′(0) = 2 − 1 − 2 = −1 ✓. Ou bien, par dérivation de la borne : G′(x) = 2(e^(2x) − 2) − (e^x − 2), soit −2 + 1 = −1 en 0. Piège classique : oublier le facteur 2 dû à la borne 2x (on trouve 0), ne dériver que la borne supérieure (on trouve −2), ou se tromper de signe sur la contribution de la borne inférieure (on trouve 3).",
+      "explanation": "Avec la primitive e^t − 2t, G(x) = (e^(2x) − 4x) − (e^x − 2x) = e^(2x) − e^x − 2x, donc G′(x) = 2e^(2x) − e^x − 2 et G′(0) = 2 − 1 − 2 = −1 ✓. Ou bien, par dérivation de la borne : G′(x) = 2(e^(2x) − 2) − (e^x − 2), soit −2 + 1 = −1 en 0. Piège classique : oublier le facteur 2 dû à la borne 2x (on trouve 0), ne dériver que la borne supérieure (on trouve −2), ou additionner au lieu de soustraire la contribution de la borne inférieure : 2(e^(2x) − 2) + (e^x − 2) donne −3 en 0.",
       "difficulty": 3
     },
     {
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour la méthode de Newton sur f(x) = e^x − 2, u_0 = 1 et u_(n+1) = u_n − 1 + 2e^(−u_n), avec u_n ≥ ln 2 pour tout n. Que peut-on conclure de la suite (u_n) ?",
+      "prompt": "Pour la méthode de Newton sur f(x) = e^x − 2, u_0 = 1 et u_(n+1) = u_n − 1 + 2e^(−u_n), avec u_n ≥ ln 2 pour tout n. Quelle rédaction justifie correctement et complètement la convergence de (u_n) et sa limite ?",
       "options": [
         {
           "id": "a",
@@ -183,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "(u_n) est décroissante, car u_(n+1) − u_n = 2e^(−u_n) − 1 ≤ 0 : elle converge donc vers ln 2, la valeur qui annule f(x) = e^x − 2"
+          "text": "(u_n) est décroissante, car u_(n+1) − u_n = 2e^(−u_n) − 1 ≤ 0 ; toute suite décroissante converge, et sa limite vérifie e^(−ℓ) = 1/2"
         },
         {
           "id": "c",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "u_(n+1) − u_n = 2e^(−u_n) − 1 est négatif dès que e^(−u_n) ≤ 1/2, c'est-à-dire u_n ≥ ln 2, ce qui est assuré par la minoration. La suite est décroissante et minorée par ln 2 : elle converge vers un réel ℓ ≥ ln 2. Par continuité de ψ, ℓ = ℓ − 1 + 2e^(−ℓ), donc e^(−ℓ) = 1/2 et ℓ = ln 2 ✓. Piège classique : conclure à la convergence d'une suite décroissante sans la minorer (sans l'encadrement u_n ≥ ln 2, le signe de u_(n+1) − u_n n'est pas justifié et la limite n'est pas garantie), ou se tromper dans 2e^(−ℓ) = 1.",
+      "explanation": "u_(n+1) − u_n = 2e^(−u_n) − 1 est négatif dès que e^(−u_n) ≤ 1/2, c'est-à-dire u_n ≥ ln 2, ce qui est assuré par la minoration. La suite est décroissante et minorée par ln 2 : elle converge vers un réel ℓ ≥ ln 2. Par continuité de ψ, ℓ = ℓ − 1 + 2e^(−ℓ), donc e^(−ℓ) = 1/2 et ℓ = ln 2 ✓. Piège classique : affirmer que toute suite décroissante converge (fausse sans minoration : le théorème exige décroissante et minorée, ici par ln 2), ou se tromper dans 2e^(−ℓ) = 1.",
       "difficulty": 3
     }
   ]
