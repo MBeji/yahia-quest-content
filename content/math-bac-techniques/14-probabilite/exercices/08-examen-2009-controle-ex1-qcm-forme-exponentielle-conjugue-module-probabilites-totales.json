@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 1 ⭐⭐ : forme exponentielle, conjugué, module de 1 + e^(iθ) et probabilités totales",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Quelle est la forme exponentielle du nombre complexe −√3 − i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2e^(−i2π/3)"
+        },
+        {
+          "id": "b",
+          "text": "2e^(−iπ/6)"
+        },
+        {
+          "id": "c",
+          "text": "2e^(i5π/6)"
+        },
+        {
+          "id": "d",
+          "text": "2e^(−i5π/6)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le module vaut |−√3 − i| = √(3 + 1) = 2. Un argument θ vérifie cos θ = −√3/2 et sin θ = −1/2 : le point image est dans le troisième quadrant, donc θ = −5π/6, et −√3 − i = 2e^(−i5π/6) ✓. Le nombre 2e^(−iπ/6) = √3 − i a la bonne partie imaginaire mais une partie réelle positive ; 2e^(i5π/6) = −√3 + i a une partie imaginaire positive ; 2e^(−i2π/3) = −1 − i√3 échange les rôles de cos θ et de sin θ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit z un nombre complexe et z̄ son conjugué. Quel est le conjugué du nombre complexe 1 + iz² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − iz²"
+        },
+        {
+          "id": "b",
+          "text": "−1 − iz²"
+        },
+        {
+          "id": "c",
+          "text": "1 − i z̄²"
+        },
+        {
+          "id": "d",
+          "text": "1 + i z̄²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le conjugué d'une somme est la somme des conjugués et le conjugué d'un produit est le produit des conjugués : le conjugué de 1 + iz² est 1 + (conjugué de i) × (conjugué de z²) = 1 + (−i) × (z̄)² = 1 − i z̄² ✓. Écrire 1 − iz² conjugue i mais oublie de conjuguer z² ; 1 + i z̄² conjugue z² mais oublie que le conjugué de i est −i ; −1 − iz² prend l'opposé du nombre au lieu de son conjugué.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit θ un réel. Quel est le module du nombre complexe z = 1 + e^(iθ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(2(1 − cos θ))"
+        },
+        {
+          "id": "b",
+          "text": "√2"
+        },
+        {
+          "id": "c",
+          "text": "√(2(1 + cos θ))"
+        },
+        {
+          "id": "d",
+          "text": "1 + |e^(iθ)|"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a z = (1 + cos θ) + i sin θ, donc |z|² = (1 + cos θ)² + sin² θ = 1 + 2cos θ + cos² θ + sin² θ = 2 + 2cos θ, d'où |z| = √(2(1 + cos θ)) ✓. Le module d'une somme n'est pas la somme des modules : 1 + |e^(iθ)| = 2 n'est qu'un majorant ; √2 = √(1² + 1²) oublie le terme 2cos θ ; √(2(1 − cos θ)) est le module de 1 − e^(iθ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soient A et B deux événements tels que p(A/B) = 1/4, p(A/B̄) = 1/3 et p(B) = 1/2. Que vaut p(A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7/12"
+        },
+        {
+          "id": "b",
+          "text": "1/8"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "7/24"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B et B̄ forment une partition de l'univers, et p(B̄) = 1 − 1/2 = 1/2. La formule des probabilités totales donne p(A) = p(B) × p(A/B) + p(B̄) × p(A/B̄) = 1/2 × 1/4 + 1/2 × 1/3 = 1/8 + 1/6 = 3/24 + 4/24 = 7/24 ✓. La valeur 7/12 ajoute les deux probabilités conditionnelles sans les pondérer ; 1/8 = p(A ∩ B) ne garde que la partie de A incluse dans B ; 1/2 reprend la donnée p(B) au lieu de calculer p(A).",
+      "difficulty": 2
+    }
+  ]
+}

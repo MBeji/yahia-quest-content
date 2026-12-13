@@ -1,0 +1,158 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 3 ⭐⭐⭐ : produit vectoriel, sphère, position d'un plan et d'une sphère, volume d'un tétraèdre et section plane",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 1 ; 2), B(2 ; 0 ; 3) et C(−1 ; 0 ; 0). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 3 ; −3)"
+        },
+        {
+          "id": "b",
+          "text": "(−3 ; −3 ; 3)"
+        },
+        {
+          "id": "c",
+          "text": "(3 ; −3 ; −3)"
+        },
+        {
+          "id": "d",
+          "text": "(−2 ; 1 ; −2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(2 ; −1 ; 1) et AC⃗(−1 ; −1 ; −2). Avec la règle (yz′ − zy′ ; zx′ − xz′ ; xy′ − yx′) : (−1)(−2) − 1 × (−1) = 3 ; 1 × (−1) − 2 × (−2) = 3 ; 2 × (−1) − (−1)(−1) = −3. Donc AB⃗ ∧ AC⃗ = (3 ; 3 ; −3) ✓ ; il est non nul, donc A, B et C ne sont pas alignés. Le piège courant est d'inverser l'ordre des facteurs : (−3 ; −3 ; 3) est AC⃗ ∧ AB⃗. (3 ; −3 ; −3) vient d'une deuxième composante calculée xz′ − zx′, et (−2 ; 1 ; −2) des produits terme à terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère la sphère (S) d'équation x² + y² + z² − 2x − 4y − 2z + 3 = 0, dont le centre est le point I(1 ; 2 ; 1). Quel est le rayon de (S) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3"
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "√6"
+        },
+        {
+          "id": "d",
+          "text": "√21"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On complète les carrés : (x − 1)² + (y − 2)² + (z − 1)² − 1 − 4 − 1 + 3 = 0, soit (x − 1)² + (y − 2)² + (z − 1)² = 3. Le rayon vaut √3 ✓. Le piège courant est de donner 3, qui est R². √6 oublie la constante + 3 : 1 + 4 + 1 = 6. √21 vient de carrés complétés sans prendre la moitié des coefficients : (x − 2)², (y − 4)² et (z − 2)² ajoutent 4 + 16 + 4 = 24, et 24 − 3 = 21.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le plan P d'équation x + y − z + 1 = 0, le point A(0 ; 1 ; 2) de P et la sphère (S) d'équation x² + y² + z² − 2x − 4y − 2z + 3 = 0. Quelle est l'intersection de P et de (S) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le seul point A : P est tangent à (S) en A"
+        },
+        {
+          "id": "b",
+          "text": "un cercle : celui de centre A et de rayon √6",
+          "misconceptionTag": "math.num.racine-et-carre-confondus"
+        },
+        {
+          "id": "c",
+          "text": "un cercle : celui de centre A et de rayon √2"
+        },
+        {
+          "id": "d",
+          "text": "l'ensemble vide : P et (S) sont disjoints"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(S) : (x − 1)² + (y − 2)² + (z − 1)² = 3, de centre I(1 ; 2 ; 1) et de rayon √3. d(I, P) = |1 + 2 − 1 + 1| / √(1 + 1 + 1) = 3/√3 = √3 = R : le plan est tangent à (S). Le point de contact est le projeté de I sur P ; c'est A, qui est dans P et sur (S) (0 + 1 + 4 − 0 − 4 − 4 + 3 = 0) ✓. Le piège courant est de mal diviser : par 3 au lieu de √3, on trouve d = 1 et un faux cercle de rayon √(3 − 1) = √2 ; sans aucun dénominateur, d = 3 > √3 ferait conclure « disjoints ». Le cercle de rayon √6 vient d'un rayon pris égal à 3 au lieu de √3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 1 ; 2), B(2 ; 0 ; 3), C(−1 ; 0 ; 0) et I(1 ; 2 ; 1). Quel est le volume du tétraèdre IABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "9/2",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "d",
+          "text": "3√3/2",
+          "misconceptionTag": "math.mes.aire-utilisee-comme-volume"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(2 ; −1 ; 1), AC⃗(−1 ; −1 ; −2) et AI⃗(1 ; 1 ; −1) : AB⃗ ∧ AC⃗ = (3 ; 3 ; −3) et le produit mixte (AB⃗ ∧ AC⃗) . AI⃗ vaut 3 + 3 + 3 = 9. Le volume est |9|/6 = 3/2 ✓. Le piège courant est d'oublier le tiers de la pyramide : aire de ABC × hauteur = (3√3/2) × √3 = 9/2. 9 est le produit mixte sans la division par 6, et 3√3/2 est l'aire de la base ABC, pas un volume.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère le plan P d'équation x + y − z + 1 = 0, les points A(0 ; 1 ; 2) et I(1 ; 2 ; 1), et le plan Q passant par le milieu H du segment [IA] et parallèle à P. Quelle est la distance du point I au plan Q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3/2"
+        },
+        {
+          "id": "b",
+          "text": "3/2"
+        },
+        {
+          "id": "c",
+          "text": "2√3/3"
+        },
+        {
+          "id": "d",
+          "text": "√3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "H(1/2 ; 3/2 ; 3/2). Q, parallèle à P, a une équation x + y − z + d = 0 ; H ∈ Q donne 1/2 + 3/2 − 3/2 + d = 0, d'où d = −1/2. Alors d(I, Q) = |1 + 2 − 1 − 1/2| / √3 = (3/2)/√3 = √3/2 ✓. Le piège courant est d'oublier le dénominateur √3 (on garde 3/2). 2√3/3 vient de l'équation x + y − z = 0, où la constante −1/2 a été oubliée ; √3 est la distance de I à P, pas à Q.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère la sphère (S) d'équation x² + y² + z² − 2x − 4y − 2z + 3 = 0, de centre I(1 ; 2 ; 1), le point A(0 ; 1 ; 2) et le plan Q passant par le milieu H de [IA] et parallèle au plan P d'équation x + y − z + 1 = 0. Q coupe (S) suivant un cercle (𝒞). Quels sont le centre et le rayon de (𝒞) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "centre H(1/2 ; 3/2 ; 3/2), rayon 3/2"
+        },
+        {
+          "id": "b",
+          "text": "centre H(1/2 ; 3/2 ; 3/2), rayon √3/2"
+        },
+        {
+          "id": "c",
+          "text": "centre I(1 ; 2 ; 1), rayon 3/2"
+        },
+        {
+          "id": "d",
+          "text": "centre I(1 ; 2 ; 1), rayon √3/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rayon de (S) est R = √3 (carrés complétés). IA⃗(−1 ; −1 ; 1) est colinéaire au vecteur normal (1 ; 1 ; −1) de P, donc de Q : la droite (IA) est perpendiculaire à Q en H, qui est le centre du cercle. d = IH = IA/2 = √3/2, puis r = √(R² − d²) = √(3 − 3/4) = √(9/4) = 3/2 ✓. Le piège courant est de prendre R − d = √3 − √3/2 = √3/2 pour rayon : le rayon se calcule par Pythagore, dans le triangle rectangle formé par I, H et un point du cercle. I n'est pas dans Q : le centre du cercle est le projeté de I sur Q, pas I lui-même.",
+      "difficulty": 3
+    }
+  ]
+}

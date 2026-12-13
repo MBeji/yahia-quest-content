@@ -1,0 +1,110 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 1 ⭐⭐ : Équation produit, forme exponentielle, fonction intégrale et intégrale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(z − i)(z² + 4) = 0\nQuel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{i ; 2 ; −2}",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "{i ; 2i ; −2i}"
+        },
+        {
+          "id": "c",
+          "text": "{−i ; 2i ; −2i}",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "d",
+          "text": "{−i}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un produit est nul quand l'un de ses facteurs l'est. z − i = 0 donne z = i ; z² + 4 = 0 donne z² = −4 = (2i)², donc z = 2i ou z = −2i. L'ensemble des solutions est {i ; 2i ; −2i} ✓ : l'équation a exactement trois solutions. Le piège courant : passer 4 de l'autre côté sans changer son signe, z² = 4, donne 2 et −2 ; lire la solution de z − i = 0 avec le signe de la parenthèse donne −i ; cette même erreur de signe, jointe à la croyance, vraie seulement dans ℝ, que z² + 4 = 0 n'a aucune solution, ne laisse que {−i}.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À quoi est égal le nombre complexe (1 − i)e^(iπ/4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "b",
+          "text": "i√2"
+        },
+        {
+          "id": "c",
+          "text": "√2"
+        },
+        {
+          "id": "d",
+          "text": "2i"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a |1 − i| = √(1 + 1) = √2 et un argument de 1 − i est −π/4, donc 1 − i = √2 e^(−iπ/4). Alors (1 − i)e^(iπ/4) = √2 e^(i(−π/4 + π/4)) = √2 e^0 = √2 ✓. Autre chemin : e^(iπ/4) = (√2/2)(1 + i) et (1 − i)(1 + i) = 2, d'où (√2/2) × 2 = √2. Le piège courant : prendre le module égal à 1² + 1² = 2, sans la racine, donne 2 ; prendre π/4 pour argument de 1 − i donne √2 e^(iπ/2) = i√2 ; les deux erreurs ensemble donnent 2e^(iπ/2) = 2i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = ∫₀^x ln(1 + t²) dt\nQuel est le sens de variation de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "décroissante sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "décroissante sur ]−∞ ; 0], puis croissante sur [0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "croissante sur ℝ"
+        },
+        {
+          "id": "d",
+          "text": "croissante sur ]−∞ ; 0], puis décroissante sur [0 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction t ↦ ln(1 + t²) est continue sur ℝ, donc f est dérivable et f′(x) = ln(1 + x²) : on dérive par rapport à la borne supérieure en évaluant l'intégrande en x. Comme 1 + x² ≥ 1, on a f′(x) ≥ 0, avec égalité seulement en 0. La fonction f est croissante sur ℝ ✓. Le piège courant : dériver l'intégrande au lieu de l'évaluer, f′(x) = 2x/(1 + x²), donne une fonction décroissante sur ]−∞ ; 0] puis croissante ; dériver comme si x était la borne inférieure, f′(x) = −ln(1 + x²), donne une fonction décroissante sur ℝ ; les deux erreurs ensemble donnent f′(x) = −2x/(1 + x²), d'où croissante puis décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut l'intégrale ∫₋₁¹ (e^t − e^(−t))/(e^t + e^(−t)) dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2ln(e + e^(−1))",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "ln(e + e^(−1))"
+        },
+        {
+          "id": "d",
+          "text": "2ln(e − e^(−1))"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u(t) = e^t + e^(−t) > 0, on a u′(t) = e^t − e^(−t) : l'intégrande est u′/u, dont une primitive est ln u. L'intégrale vaut ln(e + e^(−1)) − ln(e^(−1) + e) = 0 ✓. Autre chemin : l'intégrande g vérifie g(−t) = −g(t), et sur l'intervalle [−1 ; 1], centré en 0, les aires de part et d'autre de 0 se compensent. Le piège courant : ajouter F(1) et F(−1) au lieu de les soustraire donne 2ln(e + e^(−1)) ; ne calculer que F(1) donne ln(e + e^(−1)) ; prendre le logarithme du numérateur, t ↦ ln|e^t − e^(−t)|, et ajouter les deux valeurs donne 2ln(e − e^(−1)).",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 3 ⭐⭐ : admission et moyenne annuelle, probabilités totales, conditionnelle inversée et estimation d'un effectif",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Dans un établissement public, les résultats du baccalauréat sont les suivants : 60 % des candidats sont admis ; parmi les candidats admis, 80 % ont une moyenne annuelle supérieure ou égale à 10 sur 20 ; parmi les candidats non admis, 70 % ont une moyenne annuelle supérieure ou égale à 10 sur 20. On interroge au hasard un candidat de cet établissement et on note A : « le candidat interrogé est admis au baccalauréat » et M : « la moyenne annuelle du candidat interrogé est supérieure ou égale à 10 sur 20 ». Que vaut p(M̄/A), la probabilité qu'un candidat admis ait une moyenne annuelle inférieure à 10 sur 20 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,3"
+        },
+        {
+          "id": "b",
+          "text": "0,8"
+        },
+        {
+          "id": "c",
+          "text": "0,2"
+        },
+        {
+          "id": "d",
+          "text": "0,4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sachant A, les événements M et M̄ sont contraires : p(M̄/A) = 1 − p(M/A) = 1 − 0,8 = 0,2 ✓. La valeur 0,8 est p(M/A) elle-même ; 0,3 = 1 − 0,7 est p(M̄/Ā), qui concerne les candidats non admis ; 0,4 = 1 − 0,6 est p(Ā).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un établissement public, les résultats du baccalauréat sont les suivants : 60 % des candidats sont admis ; parmi les candidats admis, 80 % ont une moyenne annuelle supérieure ou égale à 10 sur 20 ; parmi les candidats non admis, 70 % ont une moyenne annuelle supérieure ou égale à 10 sur 20. On interroge au hasard un candidat de cet établissement et on note A : « le candidat interrogé est admis au baccalauréat » et M : « la moyenne annuelle du candidat interrogé est supérieure ou égale à 10 sur 20 ». Quelle est la probabilité que le candidat interrogé soit admis et que sa moyenne annuelle soit inférieure à 10 sur 20 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,12"
+        },
+        {
+          "id": "b",
+          "text": "0,48"
+        },
+        {
+          "id": "c",
+          "text": "0,2"
+        },
+        {
+          "id": "d",
+          "text": "0,18"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On cherche p(A ∩ M̄) = p(A) × p(M̄/A) = 0,6 × (1 − 0,8) = 0,6 × 0,2 = 0,12 ✓. La valeur 0,2 est p(M̄/A) seule, sans la multiplier par p(A) ; 0,48 = 0,6 × 0,8 est p(A ∩ M) ; 0,18 = 0,6 × 0,3 utilise le pourcentage des candidats non admis.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un établissement public, les résultats du baccalauréat sont les suivants : 60 % des candidats sont admis ; parmi les candidats admis, 80 % ont une moyenne annuelle supérieure ou égale à 10 sur 20 ; parmi les candidats non admis, 70 % ont une moyenne annuelle supérieure ou égale à 10 sur 20. On interroge au hasard un candidat de cet établissement et on note A : « le candidat interrogé est admis au baccalauréat » et M : « la moyenne annuelle du candidat interrogé est supérieure ou égale à 10 sur 20 ». L'établissement compte 200 candidats. Quelle estimation peut-on donner du nombre de candidats admis dont la moyenne annuelle est inférieure à 10 sur 20 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "120"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La probabilité qu'un candidat soit admis avec une moyenne inférieure à 10 est p(A ∩ M̄) = 0,6 × (1 − 0,8) = 0,12. Sur 200 candidats, on en estime 200 × 0,12 = 24 ✓. Le nombre 40 = 200 × 0,2 utilise p(M̄/A) au lieu de p(A ∩ M̄) ; 36 = 200 × 0,6 × 0,3 applique aux admis le pourcentage des non-admis ; 120 = 200 × 0,6 compte tous les candidats admis, quelle que soit leur moyenne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un établissement public, les résultats du baccalauréat sont les suivants : 60 % des candidats sont admis ; parmi les candidats admis, 80 % ont une moyenne annuelle supérieure ou égale à 10 sur 20 ; parmi les candidats non admis, 70 % ont une moyenne annuelle supérieure ou égale à 10 sur 20. On interroge au hasard un candidat de cet établissement et on note A : « le candidat interrogé est admis au baccalauréat » et M : « la moyenne annuelle du candidat interrogé est supérieure ou égale à 10 sur 20 ». Quelle est la probabilité p(M) que la moyenne annuelle du candidat interrogé soit supérieure ou égale à 10 sur 20 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,75",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "b",
+          "text": "0,76"
+        },
+        {
+          "id": "c",
+          "text": "0,48"
+        },
+        {
+          "id": "d",
+          "text": "0,74"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A et Ā forment une partition de l'univers ; la formule des probabilités totales donne p(M) = p(A) × p(M/A) + p(Ā) × p(M/Ā) = 0,6 × 0,8 + 0,4 × 0,7 = 0,48 + 0,28 = 0,76 ✓. La valeur 0,75 est la moyenne simple (0,8 + 0,7)/2, qui ignore que les admis sont plus nombreux ; 0,74 = 0,6 × 0,7 + 0,4 × 0,8 échange les deux pondérations ; 0,48 ne retient que les candidats admis.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un établissement public, les résultats du baccalauréat sont les suivants : 60 % des candidats sont admis ; parmi les candidats admis, 80 % ont une moyenne annuelle supérieure ou égale à 10 sur 20 ; parmi les candidats non admis, 70 % ont une moyenne annuelle supérieure ou égale à 10 sur 20. On interroge au hasard un candidat de cet établissement et on note A : « le candidat interrogé est admis au baccalauréat » et M : « la moyenne annuelle du candidat interrogé est supérieure ou égale à 10 sur 20 ». On interroge un candidat dont la moyenne annuelle est supérieure ou égale à 10 sur 20. Quelle est la probabilité qu'il soit admis ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12/25"
+        },
+        {
+          "id": "b",
+          "text": "4/5"
+        },
+        {
+          "id": "c",
+          "text": "3/5"
+        },
+        {
+          "id": "d",
+          "text": "12/19"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche p(A/M) = p(A ∩ M)/p(M). On a p(A ∩ M) = 0,6 × 0,8 = 0,48 et, par les probabilités totales, p(M) = 0,48 + 0,4 × 0,7 = 0,76. Donc p(A/M) = 0,48/0,76 = 48/76 = 12/19 ✓. La valeur 12/25 = 0,48 est p(A ∩ M), non divisée par p(M) ; 3/5 est p(A), qui ignore l'information sur la moyenne ; 4/5 est p(M/A), la probabilité conditionnelle dans l'autre sens.",
+      "difficulty": 2
+    }
+  ]
+}

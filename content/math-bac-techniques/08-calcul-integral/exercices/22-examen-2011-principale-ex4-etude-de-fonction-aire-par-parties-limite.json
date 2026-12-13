@@ -1,0 +1,204 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 4 ⭐⭐⭐⭐ : étude de x ↦ (1 + x)e^(−x), branche infinie, aire par parties et limite d'une suite d'aires",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelles sont les limites de f(x) quand x tend vers −∞ puis vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ en −∞ et 0 en +∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞ en −∞ et 0 en +∞"
+        },
+        {
+          "id": "c",
+          "text": "−∞ en −∞ et +∞ en +∞"
+        },
+        {
+          "id": "d",
+          "text": "+∞ en −∞ et +∞ en +∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En −∞ : 1 + x → −∞ et e^(−x) → +∞, donc le produit tend vers −∞ ✓. En +∞ : f(x) = e^(−x) + x e^(−x) = e^(−x) + x/eˣ, et x/eˣ → 0 par croissance comparée, donc f(x) → 0 ✓. +∞ en −∞ oublie que 1 + x est négatif ; +∞ en +∞ ne regarde que le facteur 1 + x, alors que l'exponentielle l'emporte ; et +∞ aux deux bornes cumule ces deux erreurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est l'expression de f′(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (2 + x)e^(−x)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −x e^(−x)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = −e^(−x)"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = x e^(−x)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u(x) = 1 + x et v(x) = e^(−x), v′(x) = −e^(−x) : f′(x) = 1 × e^(−x) + (1 + x)(−e^(−x)) = e^(−x)(1 − 1 − x) = −x e^(−x) ✓. Prendre e^(−x) pour sa propre dérivée donne (2 + x)e^(−x) ; dériver un produit comme u′v′ donne −e^(−x) ; et écrire 1 − (1 + x) = 1 − 1 + x donne x e^(−x).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout réel x, f′(x) = −x e^(−x).\nQuelles sont les variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur ]−∞ ; 0] et décroissante sur [0 ; +∞[, de maximum f(0) = 0",
+          "misconceptionTag": "math.num.puissance-zero-vaut-zero"
+        },
+        {
+          "id": "b",
+          "text": "f est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[, de minimum f(0) = 1"
+        },
+        {
+          "id": "c",
+          "text": "f est croissante sur ]−∞ ; 0] et décroissante sur [0 ; +∞[, de maximum f(0) = 1"
+        },
+        {
+          "id": "d",
+          "text": "f est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[, de minimum f(0) = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "e^(−x) > 0, donc f′(x) a le signe de −x : positif pour x < 0, négatif pour x > 0. f est croissante sur ]−∞ ; 0] puis décroissante sur [0 ; +∞[, et f(0) = (1 + 0)e⁰ = 1 est son maximum ✓. Lire le signe de x au lieu de celui de −x renverse les variations ; et e⁰ vaut 1, pas 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est la limite de f(x)/x quand x tend vers −∞, et quelle branche infinie de (C) en découle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 : (C) admet une branche parabolique de direction celle de (O, i⃗)"
+        },
+        {
+          "id": "b",
+          "text": "+∞ : (C) admet une branche parabolique de direction celle de (O, j⃗)"
+        },
+        {
+          "id": "c",
+          "text": "+∞ : (C) admet une branche parabolique de direction celle de (O, i⃗)"
+        },
+        {
+          "id": "d",
+          "text": "0 : (C) admet une branche parabolique de direction celle de (O, j⃗)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x)/x = ((1 + x)/x) × e^(−x). En −∞, (1 + x)/x → 1 et e^(−x) → +∞, donc f(x)/x → +∞ ✓. Comme f(x) → −∞ et f(x)/x → +∞, (C) admet en −∞ une branche parabolique de direction celle de l'axe des ordonnées (O, j⃗). Une limite 0 viendrait de e^(−x) confondu avec eˣ ; et c'est une limite 0 de f(x)/x, non une limite infinie, qui donne la direction de (O, i⃗).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout entier n ≥ 1, on note 𝒜ₙ l'aire, en unités d'aire, de la partie du plan limitée par (C), les axes du repère et la droite d'équation x = n.\nPourquoi 𝒜ₙ est-elle égale à l'intégrale de 0 à n de f(x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que f est décroissante sur [0 ; n]"
+        },
+        {
+          "id": "b",
+          "text": "Parce que f est continue sur [0 ; n], ce qui suffit pour qu'une intégrale soit une aire"
+        },
+        {
+          "id": "c",
+          "text": "Parce que sur [0 ; n], 1 + x > 0 et e^(−x) > 0, donc f(x) ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "Parce que f(x) ≤ 1 sur [0 ; n], et l'aire se calcule sous la droite y = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'aire de la partie limitée par une courbe, l'axe des abscisses et deux droites verticales est l'intégrale de f quand f est positive sur l'intervalle. Sur [0 ; n], 1 + x > 0 et e^(−x) > 0, donc f(x) ≥ 0 et 𝒜ₙ = ∫ de 0 à n de f(x) dx ✓. Le sens de variation ne joue aucun rôle ; la continuité seule ne suffit pas : il faut aussi f ≥ 0 ; et la droite y = 1 ne limite pas la partie du plan considérée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout entier n ≥ 1, on note 𝒜ₙ l'aire, en unités d'aire, de la partie du plan limitée par (C), les axes du repère et la droite d'équation x = n.\nOn intègre par parties avec u(x) = 1 + x et v′(x) = e^(−x). Quelle égalité obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜ₙ = [(1 + x)e^(−x)] de 0 à n − ∫ de 0 à n de e^(−x) dx"
+        },
+        {
+          "id": "b",
+          "text": "𝒜ₙ = [−(1 + x)e^(−x)] de 0 à n − ∫ de 0 à n de e^(−x) dx"
+        },
+        {
+          "id": "c",
+          "text": "𝒜ₙ = [(1 + x)e^(−x)] de 0 à n + ∫ de 0 à n de e^(−x) dx"
+        },
+        {
+          "id": "d",
+          "text": "𝒜ₙ = [−(1 + x)e^(−x)] de 0 à n + ∫ de 0 à n de e^(−x) dx"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u′(x) = 1 et une primitive de e^(−x) est v(x) = −e^(−x). La formule ∫uv′ = [uv] − ∫u′v donne [−(1 + x)e^(−x)] de 0 à n − ∫ de 0 à n de (−e^(−x)) dx, soit [−(1 + x)e^(−x)] de 0 à n + ∫ de 0 à n de e^(−x) dx ✓. Prendre v(x) = e^(−x), en oubliant que la dérivée de e^(−x) est −e^(−x), donne le crochet [(1 + x)e^(−x)] suivi de − ∫ e^(−x) ; garder le bon crochet mais oublier le signe de v dans l'intégrale restante donne − ∫ e^(−x) ; et prendre v(x) = e^(−x) dans le crochet tout en gardant + ∫ e^(−x) donne [(1 + x)e^(−x)] + ∫ e^(−x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout entier n ≥ 1, on note 𝒜ₙ l'aire, en unités d'aire, de la partie du plan limitée par (C), les axes du repère et la droite d'équation x = n.\nQue vaut 𝒜ₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜ₙ = 1 − (n + 2)e^(−n)"
+        },
+        {
+          "id": "b",
+          "text": "𝒜ₙ = 1 − (n + 1)e^(−n)"
+        },
+        {
+          "id": "c",
+          "text": "𝒜ₙ = 2 − (n + 1)e^(−n)"
+        },
+        {
+          "id": "d",
+          "text": "𝒜ₙ = 2 − (n + 2)e^(−n)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par parties (u = 1 + x, v = −e^(−x)) : 𝒜ₙ = [−(1 + x)e^(−x)] de 0 à n + ∫ de 0 à n de e^(−x) dx. Le crochet vaut −(1 + n)e^(−n) + 1 et l'intégrale vaut [−e^(−x)] de 0 à n = 1 − e^(−n). Donc 𝒜ₙ = 2 − (n + 2)e^(−n) ✓. Oublier la valeur du crochet en 0 donne 1 − (n + 2)e^(−n) ; oublier l'intégrale restante donne 1 − (n + 1)e^(−n) ; et oublier la valeur en n du crochet [−e^(−x)] donne 2 − (n + 1)e^(−n).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x)e^(−x), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout entier n ≥ 1, on note 𝒜ₙ l'aire, en unités d'aire, de la partie du plan limitée par (C), les axes du repère et la droite d'équation x = n.\nVers quelle limite tend 𝒜ₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "𝒜ₙ = 2 − (n + 2)e^(−n) = 2 − n/eⁿ − 2e^(−n). Par croissance comparée n/eⁿ → 0, et e^(−n) → 0 : 𝒜ₙ → 2 ✓. +∞ vient de l'idée qu'une aire de plus en plus large grandit sans fin, alors que f(x) tend vers 0 très vite. 1 est la limite qu'on trouve en oubliant l'intégrale restante (𝒜ₙ = 1 − (n + 1)e^(−n)) ; et 0 celle qu'on trouve en prenant e⁰ = 0 aux bornes 0 (𝒜ₙ = −(n + 2)e^(−n)).",
+      "difficulty": 3
+    }
+  ]
+}

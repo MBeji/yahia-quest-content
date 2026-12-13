@@ -1,0 +1,109 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 1 ⭐⭐ : Forme algébrique, argument, module et ensemble de points",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Quelle est la forme algébrique du nombre complexe √3 e^(iπ/6) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 − i√3)/2",
+          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(1 + i√3)/2"
+        },
+        {
+          "id": "c",
+          "text": "(3 + i√3)/2"
+        },
+        {
+          "id": "d",
+          "text": "(1 − i√3)/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "√3 e^(iπ/6) = √3(cos(π/6) + i sin(π/6)) = √3(√3/2 + i/2) = 3/2 + i√3/2 = (3 + i√3)/2 ✓. Contrôle : |(3 + i√3)/2| = √(9/4 + 3/4) = √3. Le piège courant : changer le signe de la partie imaginaire donne (3 − i√3)/2, de forme √3 e^(−iπ/6) ; oublier le module √3 tout en échangeant cos(π/6) et sin(π/6) donne e^(iπ/3) = (1 + i√3)/2 ; y ajouter le changement de signe de la partie imaginaire donne (1 − i√3)/2 = e^(−iπ/3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est un argument du nombre complexe (1 − i√3)i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5π/6"
+        },
+        {
+          "id": "b",
+          "text": "π/6"
+        },
+        {
+          "id": "c",
+          "text": "−π/3"
+        },
+        {
+          "id": "d",
+          "text": "π/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 − i√3 = 2(1/2 − i√3/2) = 2e^(−iπ/3) et i = e^(iπ/2), donc (1 − i√3)i = 2e^(i(−π/3 + π/2)) = 2e^(iπ/6). Un argument est π/6 ✓. Autre chemin : (1 − i√3)i = i − i²√3 = √3 + i, de partie réelle √3 et de partie imaginaire 1. Le piège courant : prendre −π/2 pour argument de i donne −π/3 − π/2 = −5π/6 ; oublier le facteur i donne l'argument −π/3 de 1 − i√3 ; ne garder que le facteur i donne π/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut le module du nombre complexe 1 + e^(2iπ/3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.num.valeur-absolue-somme-additive"
+        },
+        {
+          "id": "c",
+          "text": "√3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "e^(2iπ/3) = cos(2π/3) + i sin(2π/3) = −1/2 + i√3/2, donc 1 + e^(2iπ/3) = 1/2 + i√3/2, de module √(1/4 + 3/4) = 1 ✓. Autre chemin : avec la formule d'Euler, 1 + e^(2iπ/3) = e^(iπ/3)(e^(−iπ/3) + e^(iπ/3)) = 2cos(π/3)e^(iπ/3) = e^(iπ/3). Le piège courant : additionner les modules, |1| + |e^(2iπ/3)|, donne 2 ; prendre cos(2π/3) = 1/2 donne |3/2 + i√3/2| = √3 ; appliquer Pythagore comme si 1 et e^(2iπ/3) étaient orthogonaux donne √(1² + 1²) = √2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quel est l'ensemble des points M d'affixe z tels que\n(z − i)(z̄ + i) = 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle de centre le point d'affixe −i et de rayon 1"
+        },
+        {
+          "id": "b",
+          "text": "le cercle de centre le point d'affixe i et de rayon 1"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de centre le point d'affixe −i et de rayon √3"
+        },
+        {
+          "id": "d",
+          "text": "le cercle de centre le point d'affixe i et de rayon √3",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le nombre z̄ + i est le conjugué de z − i, donc (z − i)(z̄ + i) = |z − i|². La condition s'écrit |z − i|² = 1, soit IM = 1 où I a pour affixe i : c'est le cercle de centre le point d'affixe i et de rayon 1 ✓. Autre chemin : avec z = x + iy, le produit vaut x² + y² + i(z − z̄) + 1 = x² + y² − 2y + 1, et l'égalité donne x² + (y − 1)² = 1. Le piège courant : prendre (−i) × i = −1 au lieu de −i² = 1 donne x² + y² − 2y − 1 = 1, soit x² + (y − 1)² = 3, d'où le rayon √3 ; se tromper de signe dans i(z − z̄) = i × 2iy = −2y donne x² + (y + 1)² = 1, d'où le centre −i.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 3 ⭐⭐ : modalité d'hospitalisation, arbre pondéré, probabilités totales et probabilité conditionnelle inversée",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Une caisse d'assurance maladie propose à ses affiliés une modalité d'hospitalisation m. Les employés d'une entreprise sont tous affiliés à cette caisse, et l'on sait que : le tiers des employés choisissent la modalité m ; parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique ; parmi les employés qui n'ont pas choisi la modalité m, 75 % sont atteints d'une maladie chronique. On choisit un employé au hasard et on considère les événements M : « l'employé choisit la modalité m » et C : « l'employé est atteint d'une maladie chronique ». Quelle égalité traduit l'information « parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(M ∩ C) = 0,8"
+        },
+        {
+          "id": "b",
+          "text": "p(C) = 0,8"
+        },
+        {
+          "id": "c",
+          "text": "p(C/M) = 0,8"
+        },
+        {
+          "id": "d",
+          "text": "p(M/C) = 0,8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Parmi les employés qui ont choisi m » restreint l'univers à l'événement M : c'est une probabilité de C sachant M, donc p(C/M) = 0,8 ✓. L'égalité p(M/C) = 0,8 conditionne par le mauvais événement (elle parlerait des malades chroniques) ; p(M ∩ C) = 0,8 porterait sur tous les employés, sans restriction ; p(C) = 0,8 confond la proportion dans le groupe M avec la proportion dans toute l'entreprise.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une caisse d'assurance maladie propose à ses affiliés une modalité d'hospitalisation m. Les employés d'une entreprise sont tous affiliés à cette caisse, et l'on sait que : le tiers des employés choisissent la modalité m ; parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique ; parmi les employés qui n'ont pas choisi la modalité m, 75 % sont atteints d'une maladie chronique. On choisit un employé au hasard et on considère les événements M : « l'employé choisit la modalité m » et C : « l'employé est atteint d'une maladie chronique ». L'arbre pondéré ci-dessous décrit la situation. Quelle pondération faut-il porter sur la branche marquée « ? », qui va de M̄ vers C̄ ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré : de la racine, branche 1/3 vers M et branche 2/3 vers M̄ ; de M, branche 0,8 vers C et branche 0,2 vers C̄ ; de M̄, branche 0,75 vers C et branche marquée d'un point d'interrogation vers C̄</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">1/3</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><text x=\"55.0\" y=\"119.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">2/3</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C̄</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,75</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">?</text><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">C̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/5"
+        },
+        {
+          "id": "b",
+          "text": "1/6"
+        },
+        {
+          "id": "c",
+          "text": "1/4"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme des pondérations des branches issues d'un même nœud vaut 1. Du nœud M̄ partent les branches vers C (0,75) et vers C̄ : p(C̄/M̄) = 1 − 0,75 = 0,25 = 1/4 ✓. La valeur 3/4 est la pondération de la branche voisine, vers C ; 1/5 = 1 − 0,8 est celle de la branche de M vers C̄ ; 1/6 = 2/3 × 1/4 est la probabilité du chemin M̄ puis C̄, c'est-à-dire p(M̄ ∩ C̄), et non la pondération d'une branche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une caisse d'assurance maladie propose à ses affiliés une modalité d'hospitalisation m. Les employés d'une entreprise sont tous affiliés à cette caisse, et l'on sait que : le tiers des employés choisissent la modalité m ; parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique ; parmi les employés qui n'ont pas choisi la modalité m, 75 % sont atteints d'une maladie chronique. On choisit un employé au hasard et on considère les événements M : « l'employé choisit la modalité m » et C : « l'employé est atteint d'une maladie chronique ». Quelle est la probabilité que l'employé choisi ait choisi la modalité m et soit atteint d'une maladie chronique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/5"
+        },
+        {
+          "id": "b",
+          "text": "4/15"
+        },
+        {
+          "id": "c",
+          "text": "4/5"
+        },
+        {
+          "id": "d",
+          "text": "1/15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On cherche p(M ∩ C) = p(M) × p(C/M) = 1/3 × 0,8 = 1/3 × 4/5 = 4/15 ✓. La valeur 4/5 est p(C/M) seule, sans la multiplier par p(M) ; 1/15 = 1/3 × 1/5 suit le chemin M puis C̄ ; 3/5 = 0,8 × 0,75 multiplie les deux pourcentages de l'énoncé au lieu de suivre un chemin de l'arbre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une caisse d'assurance maladie propose à ses affiliés une modalité d'hospitalisation m. Les employés d'une entreprise sont tous affiliés à cette caisse, et l'on sait que : le tiers des employés choisissent la modalité m ; parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique ; parmi les employés qui n'ont pas choisi la modalité m, 75 % sont atteints d'une maladie chronique. On choisit un employé au hasard et on considère les événements M : « l'employé choisit la modalité m » et C : « l'employé est atteint d'une maladie chronique ». Quelle est la probabilité que l'employé choisi n'ait pas choisi la modalité m et soit atteint d'une maladie chronique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/6"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "1/4"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On cherche p(M̄ ∩ C) = p(M̄) × p(C/M̄) = (1 − 1/3) × 0,75 = 2/3 × 3/4 = 1/2 ✓. La valeur 3/4 est p(C/M̄) seule ; 1/6 = 2/3 × 1/4 suit le chemin M̄ puis C̄ ; 1/4 = 1/3 × 3/4 multiplie par p(M) au lieu de p(M̄).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une caisse d'assurance maladie propose à ses affiliés une modalité d'hospitalisation m. Les employés d'une entreprise sont tous affiliés à cette caisse, et l'on sait que : le tiers des employés choisissent la modalité m ; parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique ; parmi les employés qui n'ont pas choisi la modalité m, 75 % sont atteints d'une maladie chronique. On choisit un employé au hasard et on considère les événements M : « l'employé choisit la modalité m » et C : « l'employé est atteint d'une maladie chronique ». Quelle est la probabilité p(C) que l'employé choisi soit atteint d'une maladie chronique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13/30"
+        },
+        {
+          "id": "b",
+          "text": "31/60"
+        },
+        {
+          "id": "c",
+          "text": "23/30"
+        },
+        {
+          "id": "d",
+          "text": "31/40",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M et M̄ forment une partition de l'univers ; la formule des probabilités totales donne p(C) = p(M) × p(C/M) + p(M̄) × p(C/M̄) = 1/3 × 4/5 + 2/3 × 3/4 = 4/15 + 1/2 = 8/30 + 15/30 = 23/30 ✓. La valeur 31/40 est la moyenne simple (0,8 + 0,75)/2, qui oublie que le groupe M̄ est deux fois plus nombreux que le groupe M ; 31/60 pondère les deux pourcentages par 1/3 chacun ; 13/30 = 4/15 + 1/6 ajoute le chemin M̄ puis C̄ au lieu du chemin M̄ puis C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une caisse d'assurance maladie propose à ses affiliés une modalité d'hospitalisation m. Les employés d'une entreprise sont tous affiliés à cette caisse, et l'on sait que : le tiers des employés choisissent la modalité m ; parmi les employés qui ont choisi la modalité m, 80 % sont atteints d'une maladie chronique ; parmi les employés qui n'ont pas choisi la modalité m, 75 % sont atteints d'une maladie chronique. On choisit un employé au hasard et on considère les événements M : « l'employé choisit la modalité m » et C : « l'employé est atteint d'une maladie chronique ». On sait que l'employé choisi est atteint d'une maladie chronique. Quelle est la probabilité qu'il ait choisi la modalité m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3"
+        },
+        {
+          "id": "b",
+          "text": "4/5"
+        },
+        {
+          "id": "c",
+          "text": "4/15"
+        },
+        {
+          "id": "d",
+          "text": "8/23"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche p(M/C) = p(M ∩ C)/p(C). D'une part p(M ∩ C) = 1/3 × 4/5 = 4/15 ; d'autre part, par les probabilités totales, p(C) = 4/15 + 2/3 × 3/4 = 23/30. Donc p(M/C) = (4/15)/(23/30) = 4/15 × 30/23 = 8/23 ✓. La valeur 4/15 est p(M ∩ C), non divisée par p(C) ; 1/3 est p(M), qui ignore l'information « atteint d'une maladie chronique » ; 4/5 est p(C/M), la probabilité conditionnelle dans l'autre sens.",
+      "difficulty": 2
+    }
+  ]
+}

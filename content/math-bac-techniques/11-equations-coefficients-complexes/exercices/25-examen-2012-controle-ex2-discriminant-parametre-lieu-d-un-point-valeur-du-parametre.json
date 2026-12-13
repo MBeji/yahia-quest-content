@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 2 ⭐⭐⭐ : Discriminant paramétré, lieu d'un point et valeur du paramètre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "Soit θ un réel de [0, 2π[. Dans ℂ, on considère l'équation\n(E_θ) : z² − (4 + e^(iθ))z + 2(2 + e^(iθ)) = 0\nQuel est son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = e^(2iθ) − 8e^(iθ)",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "b",
+          "text": "Δ = e^(2iθ)"
+        },
+        {
+          "id": "c",
+          "text": "Δ = 32 + 16e^(iθ) + e^(2iθ)",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "Δ = e^(iθ²)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = (4 + e^(iθ))² − 4 × 2(2 + e^(iθ)) = 16 + 8e^(iθ) + e^(2iθ) − 16 − 8e^(iθ) = e^(2iθ) ✓. C'est le carré de e^(iθ). Le piège courant : oublier le double produit, (4 + e^(iθ))² = 16 + e^(2iθ), donne e^(2iθ) − 8e^(iθ) ; ajouter 4ac au lieu de le retrancher donne 16 + 8e^(iθ) + e^(2iθ) + 16 + 8e^(iθ) = 32 + 16e^(iθ) + e^(2iθ) ; élever l'exposant lui-même au carré donne e^(iθ²), alors que (e^(iθ))² = e^(2iθ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit θ un réel de [0, 2π[. Dans ℂ, on considère l'équation\n(E_θ) : z² − (4 + e^(iθ))z + 2(2 + e^(iθ)) = 0\nQuelles sont ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 et −2 − e^(iθ)"
+        },
+        {
+          "id": "b",
+          "text": "4 et 4 + 2e^(iθ)",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "c",
+          "text": "−4 et −4 − 2e^(iθ)"
+        },
+        {
+          "id": "d",
+          "text": "2 et 2 + e^(iθ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ = (4 + e^(iθ))² − 8(2 + e^(iθ)) = e^(2iθ) = (e^(iθ))². Les solutions sont (4 + e^(iθ) ± e^(iθ))/2 : (4 + 2e^(iθ))/2 = 2 + e^(iθ) et 4/2 = 2. Ce sont 2 et 2 + e^(iθ) ✓. Contrôle : la somme 4 + e^(iθ) et le produit 2(2 + e^(iθ)) sont bien ceux de l'équation. Le piège courant : partir de +b au lieu de −b donne (−4 − e^(iθ) ± e^(iθ))/2, soit −2 et −2 − e^(iθ) ; oublier de diviser par 2 donne 4 et 4 + 2e^(iθ) ; les deux erreurs ensemble donnent −4 et −4 − 2e^(iθ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points I et A d'affixes respectives 2 et 3/2 − i√3/2. Quel raisonnement établit que le triangle OAI est rectangle, et en quel sommet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En I, car OI² = OA² + AI²",
+          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+        },
+        {
+          "id": "b",
+          "text": "En A, car OI² = OA² + AI²"
+        },
+        {
+          "id": "c",
+          "text": "En A, car AI = 1 et OI = 2, soit AI = OI/2",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "d",
+          "text": "En I, car AI = 1 et OI = 2, soit AI = OI/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "OA² = (3/2)² + (√3/2)² = 9/4 + 3/4 = 3, AI² = |2 − 3/2 + i√3/2|² = 1/4 + 3/4 = 1 et OI² = 4. Comme 4 = 3 + 1, OI² = OA² + AI² : d'après la réciproque de Pythagore, le triangle est rectangle au sommet opposé au plus grand côté [OI], c'est-à-dire en A ✓. Le piège courant : placer l'angle droit en I, une extrémité de l'hypoténuse [OI], alors qu'il est au sommet qui lui fait face ; AI = OI/2 ne prouve rien seul, beaucoup de triangles non rectangles vérifient cette égalité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit θ un réel de [0, 2π[. Dans ℂ, on considère l'équation\n(E_θ) : z² − (4 + e^(iθ))z + 2(2 + e^(iθ)) = 0\nOn note M l'image, dans le plan rapporté à un repère orthonormé direct (O, u⃗, v⃗), de la solution de (E_θ) qui dépend de θ. Quel ensemble le point M décrit-il quand θ décrit [0, 2π[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le cercle de centre O et de rayon 1"
+        },
+        {
+          "id": "b",
+          "text": "le cercle de centre le point d'affixe 2 et de rayon 1"
+        },
+        {
+          "id": "c",
+          "text": "le cercle de centre O et de rayon 3",
+          "misconceptionTag": "math.num.valeur-absolue-somme-additive"
+        },
+        {
+          "id": "d",
+          "text": "le demi-cercle de centre le point d'affixe 2 et de rayon 1 situé au-dessus de l'axe réel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = (4 + e^(iθ))² − 8(2 + e^(iθ)) = e^(2iθ), donc les solutions sont 2, indépendante de θ, et 2 + e^(iθ). Le point M a pour affixe 2 + e^(iθ). Si I est le point d'affixe 2, IM = |e^(iθ)| = 1 ; et quand θ décrit [0, 2π[, e^(iθ) fait un tour complet. M décrit le cercle de centre le point d'affixe 2 et de rayon 1 ✓. Le piège courant : oublier la translation de 2 donne le cercle de centre O et de rayon 1 ; écrire |2 + e^(iθ)| = 2 + 1 = 3 donne le cercle de centre O et de rayon 3, or |2 + e^(iθ)| varie de 1 à 3 ; limiter θ à [0, π] donne seulement le demi-cercle supérieur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit θ un réel de [0, 2π[. Dans ℂ, on considère l'équation\n(E_θ) : z² − (4 + e^(iθ))z + 2(2 + e^(iθ)) = 0\nOn note M l'image, dans le plan rapporté à un repère orthonormé direct (O, u⃗, v⃗), de la solution de (E_θ) qui dépend de θ, et A le point d'affixe 3/2 − i√3/2. Pour quelle valeur de θ le triangle OAM est-il rectangle en A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4π/3",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "b",
+          "text": "2π/3",
+          "misconceptionTag": "math.vec.symetrie-regle-confondue"
+        },
+        {
+          "id": "c",
+          "text": "5π/3",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les solutions de (E_θ) sont 2 et 2 + e^(iθ) (Δ = e^(2iθ)) : M a pour affixe 2 + e^(iθ) et décrit le cercle (Γ) de centre I d'affixe 2 et de rayon 1, qui passe par A (IA = |−1/2 − i√3/2| = 1). Le triangle OAI est rectangle en A, car OI² = 4 = OA² + AI² = 3 + 1. Donc OAM est rectangle en A exactement quand M, distinct de A, est sur la droite (AI) : M est le point A′ de (Γ) diamétralement opposé à A, d'affixe 2 × 2 − (3/2 − i√3/2) = 5/2 + i√3/2. Alors e^(iθ) = 5/2 + i√3/2 − 2 = 1/2 + i√3/2 = e^(iπ/3), soit θ = π/3 ✓. Le piège courant : garder M = A, pour e^(iθ) = −1/2 − i√3/2, donne 4π/3, mais le triangle est alors aplati ; écrire −(3/2 − i√3/2) = −3/2 − i√3/2 donne A′ d'affixe 5/2 − i√3/2 et e^(iθ) = 1/2 − i√3/2, soit 5π/3 ; prendre le symétrique de A par rapport à l'axe des réels, d'affixe 3/2 + i√3/2, au lieu du symétrique par rapport à I, donne e^(iθ) = −1/2 + i√3/2, soit 2π/3.",
+      "difficulty": 3
+    }
+  ]
+}

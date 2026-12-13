@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 3 ⭐⭐⭐⭐ : étude de x ↦ (1 − x)eˣ, branche infinie, primitive et volume de révolution",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 − x)eˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nVers quoi tend f(x) aux deux bornes de ℝ, d'abord en +∞, ensuite en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers +∞ en +∞, vers 0 en −∞"
+        },
+        {
+          "id": "b",
+          "text": "Vers −∞ en +∞, vers 0 en −∞"
+        },
+        {
+          "id": "c",
+          "text": "Vers −∞ en +∞, vers +∞ en −∞"
+        },
+        {
+          "id": "d",
+          "text": "Vers +∞ en +∞, vers +∞ en −∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En +∞ : 1 − x → −∞ et eˣ → +∞, donc f(x) → −∞ ✓. En −∞ : f(x) = eˣ − x eˣ, et eˣ → 0, x eˣ → 0 (croissance comparée), donc f(x) → 0 ✓. +∞ en +∞ oublie que 1 − x devient négatif ; +∞ en −∞ fait l'emporter le facteur 1 − x, alors que l'exponentielle tend vers 0 plus vite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 − x)eˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). En +∞, f(x) tend vers −∞.\nQue donne le quotient f(x)/x quand x tend vers +∞, et quelle forme prend alors (C) au voisinage de +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x)/x → −∞ : branche parabolique dirigée par l'axe des ordonnées"
+        },
+        {
+          "id": "b",
+          "text": "f(x)/x → 0 : branche parabolique dirigée par l'axe des abscisses"
+        },
+        {
+          "id": "c",
+          "text": "f(x)/x → −∞ : branche parabolique dirigée par l'axe des abscisses"
+        },
+        {
+          "id": "d",
+          "text": "f(x)/x → 0 : branche parabolique dirigée par l'axe des ordonnées"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x)/x = ((1 − x)/x) × eˣ. En +∞, (1 − x)/x → −1 et eˣ → +∞, donc f(x)/x → −∞ ✓ : (C) admet une branche parabolique de direction celle de l'axe des ordonnées (O, j⃗). 0 vient d'une croissance comparée appliquée à l'envers (c'est x/eˣ qui tend vers 0) ; et une limite infinie de f(x)/x donne la direction de (O, j⃗), pas celle de (O, i⃗).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 − x)eˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est l'expression de f′(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (1 − x)eˣ"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −eˣ"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (2 − x)eˣ"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = −x eˣ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec u(x) = 1 − x et v(x) = eˣ : f′(x) = −eˣ + (1 − x)eˣ = eˣ(−1 + 1 − x) = −x eˣ ✓. Ne garder que le terme uv′ donne (1 − x)eˣ, la fonction elle-même ; dériver le produit comme u′v′ donne −eˣ ; et dériver 1 − x en +1 donne (2 − x)eˣ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 − x)eˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Sa dérivée est f′(x) = −x eˣ.\nComment varie f sur ℝ, et quel est son extremum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f décroît jusqu'en 0 puis croît ; minimum f(0) = 1"
+        },
+        {
+          "id": "b",
+          "text": "f croît jusqu'en 1 puis décroît ; maximum f(1) = 0"
+        },
+        {
+          "id": "c",
+          "text": "f croît jusqu'en 0 puis décroît ; maximum f(0) = 1"
+        },
+        {
+          "id": "d",
+          "text": "f décroît jusqu'en 1 puis croît ; minimum f(1) = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "eˣ > 0, donc f′(x) a le signe de −x : positif pour x < 0, négatif pour x > 0. f est croissante sur ]−∞ ; 0] puis décroissante sur [0 ; +∞[, et f(0) = (1 − 0)e⁰ = 1 est son maximum ✓. Lire le signe de x au lieu de celui de −x renverse les variations ; et 1 est la racine de f, pas celle de f′ : c'est en 0 que f′ change de signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit H la fonction définie sur ℝ par H(x) = (1/4)(3 − 2x)e^(2x).\nQuelle est l'expression de H′(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H′(x) = (1/4)(1 − 2x)e^(2x)"
+        },
+        {
+          "id": "b",
+          "text": "H′(x) = (1 − x)e^(2x)"
+        },
+        {
+          "id": "c",
+          "text": "H′(x) = (4 − 4x)e^(2x)"
+        },
+        {
+          "id": "d",
+          "text": "H′(x) = −e^(2x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dérivée de e^(2x) est 2e^(2x). H′(x) = (1/4)(−2e^(2x) + (3 − 2x) × 2e^(2x)) = (1/4)(4 − 4x)e^(2x) = (1 − x)e^(2x) ✓, c'est-à-dire eˣ × (1 − x)eˣ : H est une primitive de x ↦ eˣ f(x) avec f(x) = (1 − x)eˣ. Prendre e^(2x) pour sa propre dérivée donne (1/4)(1 − 2x)e^(2x) ; oublier le facteur 1/4 donne (4 − 4x)e^(2x) ; et dériver le produit comme u′v′ donne (1/4) × (−2) × 2e^(2x) = −e^(2x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 − x)eˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout réel x, f′(x) = −x eˣ.\nQue vaut l'intégrale ∫ de 0 à 1 de f′(x) f(x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "(e² − 1)/2"
+        },
+        {
+          "id": "c",
+          "text": "−1/2"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′f est de la forme u′u, de primitive u²/2. Donc ∫ de 0 à 1 de f′(x) f(x) dx = [(f(x))²/2] de 0 à 1 = (f(1))²/2 − (f(0))²/2 = 0 − 1/2 = −1/2 ✓, car f(1) = 0 et f(0) = 1. Prendre f² sans le facteur 1/2 donne −1 ; calculer le crochet à l'envers, valeur en 0 moins valeur en 1, donne 1/2 ; et prendre f(1) = e, en oubliant que le facteur 1 − x s'annule en 1, donne (e² − 1)/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 − x)eˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout réel x, (f(x))² = eˣ f(x) + f′(x) f(x), et la fonction H(x) = (1/4)(3 − 2x)e^(2x) est une primitive de x ↦ eˣ f(x).\nQue vaut le volume V, en unités de volume, du solide engendré par la rotation autour de l'axe des abscisses de la partie colorée, limitée par (C), l'axe des abscisses et les droites d'équations x = 0 et x = 1 ?\n<svg viewBox=\"0 0 320 224.25\"><title>La courbe (C) de f ; la partie colorée est limitée par (C), l'axe des abscisses et les droites d'équations x = 0 et x = 1</title><polygon points=\"212,44.75 212.48,44.75 212.96,44.76 213.44,44.77 213.92,44.78 214.4,44.8 214.87,44.82 215.35,44.85 215.83,44.88 216.31,44.92 216.79,44.96 217.27,45.01 217.75,45.06 218.23,45.11 218.71,45.17 219.19,45.24 219.67,45.31 220.15,45.38 220.62,45.47 221.1,45.55 221.58,45.64 222.06,45.74 222.54,45.84 223.02,45.95 223.5,46.07 223.98,46.19 224.46,46.31 224.94,46.44 225.42,46.58 225.9,46.73 226.37,46.88 226.85,47.03 227.33,47.2 227.81,47.37 228.29,47.54 228.77,47.73 229.25,47.92 229.73,48.12 230.21,48.32 230.69,48.53 231.17,48.75 231.65,48.98 232.12,49.21 232.6,49.45 233.08,49.7 233.56,49.96 234.04,50.23 234.52,50.5 235,50.78 235.48,51.07 235.96,51.37 236.44,51.68 236.92,51.99 237.4,52.32 237.88,52.65 238.35,52.99 238.83,53.35 239.31,53.71 239.79,54.08 240.27,54.46 240.75,54.85 241.23,55.25 241.71,55.66 242.19,56.08 242.67,56.51 243.15,56.95 243.62,57.4 244.1,57.86 244.58,58.34 245.06,58.82 245.54,59.32 246.02,59.82 246.5,60.34 246.98,60.87 247.46,61.41 247.94,61.97 248.42,62.53 248.9,63.11 249.37,63.7 249.85,64.3 250.33,64.92 250.81,65.55 251.29,66.19 251.77,66.84 252.25,67.51 252.73,68.2 253.21,68.89 253.69,69.6 254.17,70.33 254.65,71.06 255.12,71.82 255.6,72.59 256.08,73.37 256.56,74.17 257.04,74.98 257.52,75.81 258,76.66 258.48,77.52 258.96,78.39 259.44,79.29 259.92,80.2 260.4,81.13 260.88,82.07 261.35,83.03 261.83,84.01 262.31,85.01 262.79,86.02 263.27,87.06 263.75,88.11 264.23,89.18 264.71,90.27 265.19,91.37 265.67,92.5 266.15,93.65 266.62,94.82 267.1,96 267.58,97.21 268.06,98.44 268.54,99.69 269.02,100.96 269.5,102.25 269.5,102.25 269.02,102.25 268.54,102.25 268.06,102.25 267.58,102.25 267.1,102.25 266.62,102.25 266.15,102.25 265.67,102.25 265.19,102.25 264.71,102.25 264.23,102.25 263.75,102.25 263.27,102.25 262.79,102.25 262.31,102.25 261.83,102.25 261.35,102.25 260.88,102.25 260.4,102.25 259.92,102.25 259.44,102.25 258.96,102.25 258.48,102.25 258,102.25 257.52,102.25 257.04,102.25 256.56,102.25 256.08,102.25 255.6,102.25 255.12,102.25 254.65,102.25 254.17,102.25 253.69,102.25 253.21,102.25 252.73,102.25 252.25,102.25 251.77,102.25 251.29,102.25 250.81,102.25 250.33,102.25 249.85,102.25 249.37,102.25 248.9,102.25 248.42,102.25 247.94,102.25 247.46,102.25 246.98,102.25 246.5,102.25 246.02,102.25 245.54,102.25 245.06,102.25 244.58,102.25 244.1,102.25 243.62,102.25 243.15,102.25 242.67,102.25 242.19,102.25 241.71,102.25 241.23,102.25 240.75,102.25 240.27,102.25 239.79,102.25 239.31,102.25 238.83,102.25 238.35,102.25 237.88,102.25 237.4,102.25 236.92,102.25 236.44,102.25 235.96,102.25 235.48,102.25 235,102.25 234.52,102.25 234.04,102.25 233.56,102.25 233.08,102.25 232.6,102.25 232.12,102.25 231.65,102.25 231.17,102.25 230.69,102.25 230.21,102.25 229.73,102.25 229.25,102.25 228.77,102.25 228.29,102.25 227.81,102.25 227.33,102.25 226.85,102.25 226.37,102.25 225.9,102.25 225.42,102.25 224.94,102.25 224.46,102.25 223.98,102.25 223.5,102.25 223.02,102.25 222.54,102.25 222.06,102.25 221.58,102.25 221.1,102.25 220.62,102.25 220.15,102.25 219.67,102.25 219.19,102.25 218.71,102.25 218.23,102.25 217.75,102.25 217.27,102.25 216.79,102.25 216.31,102.25 215.83,102.25 215.35,102.25 214.87,102.25 214.4,102.25 213.92,102.25 213.44,102.25 212.96,102.25 212.48,102.25 212,102.25\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"none\"/><line x1=\"18\" y1=\"102.25\" x2=\"312\" y2=\"102.25\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"212\" y1=\"204.25\" x2=\"212\" y2=\"8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"312,102.25 304,98.25 304,106.25\" fill=\"#0f172a\"/><polygon points=\"212,8 208,16 216,16\" fill=\"#0f172a\"/><line x1=\"269.5\" y1=\"99.25\" x2=\"269.5\" y2=\"105.25\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"154.5\" y1=\"99.25\" x2=\"154.5\" y2=\"105.25\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"97\" y1=\"99.25\" x2=\"97\" y2=\"105.25\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"209\" y1=\"44.75\" x2=\"215\" y2=\"44.75\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"28,92.41 29.11,92.26 30.23,92.11 31.34,91.96 32.46,91.81 33.57,91.65 34.68,91.5 35.8,91.34 36.91,91.18 38.03,91.02 39.14,90.85 40.25,90.69 41.37,90.52 42.48,90.35 43.6,90.17 44.71,90 45.83,89.82 46.94,89.64 48.05,89.46 49.17,89.27 50.28,89.08 51.4,88.9 52.51,88.7 53.62,88.51 54.74,88.31 55.85,88.11 56.97,87.91 58.08,87.71 59.19,87.5 60.31,87.29 61.42,87.08 62.54,86.87 63.65,86.65 64.76,86.43 65.88,86.21 66.99,85.99 68.11,85.76 69.22,85.53 70.33,85.3 71.45,85.06 72.56,84.83 73.68,84.58 74.79,84.34 75.9,84.1 77.02,83.85 78.13,83.6 79.25,83.34 80.36,83.08 81.47,82.82 82.59,82.56 83.7,82.3 84.82,82.03 85.93,81.76 87.05,81.48 88.16,81.21 89.27,80.93 90.39,80.64 91.5,80.36 92.62,80.07 93.73,79.78 94.84,79.48 95.96,79.19 97.07,78.89 98.19,78.58 99.3,78.28 100.41,77.97 101.53,77.65 102.64,77.34 103.76,77.02 104.87,76.7 105.98,76.38 107.1,76.05 108.21,75.72 109.33,75.39 110.44,75.06 111.55,74.72 112.67,74.38 113.78,74.03 114.9,73.69 116.01,73.34 117.12,72.99 118.24,72.63 119.35,72.27 120.47,71.92 121.58,71.55 122.7,71.19 123.81,70.82 124.92,70.45 126.04,70.08 127.15,69.7 128.27,69.33 129.38,68.95 130.49,68.57 131.61,68.18 132.72,67.8 133.84,67.41 134.95,67.02 136.06,66.63 137.18,66.23 138.29,65.84 139.41,65.44 140.52,65.04 141.63,64.64 142.75,64.24 143.86,63.84 144.98,63.43 146.09,63.03 147.2,62.62 148.32,62.21 149.43,61.81 150.55,61.4 151.66,60.99 152.78,60.58 153.89,60.17 155,59.76 156.12,59.35 157.23,58.94 158.35,58.53 159.46,58.12 160.57,57.71 161.69,57.31 162.8,56.9 163.92,56.5 165.03,56.09 166.14,55.69 167.26,55.29 168.37,54.9 169.49,54.5 170.6,54.11 171.71,53.72 172.83,53.34 173.94,52.95 175.06,52.57 176.17,52.2 177.28,51.83 178.4,51.47 179.51,51.1 180.63,50.75 181.74,50.4 182.85,50.06 183.97,49.72 185.08,49.39 186.2,49.07 187.31,48.75 188.42,48.44 189.54,48.15 190.65,47.86 191.77,47.58 192.88,47.3 194,47.04 195.11,46.79 196.22,46.56 197.34,46.33 198.45,46.12 199.57,45.92 200.68,45.73 201.79,45.56 202.91,45.4 204.02,45.25 205.14,45.13 206.25,45.02 207.36,44.93 208.48,44.85 209.59,44.8 210.71,44.76 211.82,44.75 212.93,44.76 214.05,44.79 215.16,44.84 216.28,44.92 217.39,45.02 218.5,45.15 219.62,45.3 220.73,45.48 221.85,45.7 222.96,45.94 224.08,46.21 225.19,46.52 226.3,46.85 227.42,47.23 228.53,47.63 229.65,48.08 230.76,48.56 231.87,49.09 232.99,49.65 234.1,50.26 235.22,50.91 236.33,51.61 237.44,52.35 238.56,53.14 239.67,53.99 240.79,54.88 241.9,55.83 243.01,56.83 244.13,57.89 245.24,59.01 246.36,60.18 247.47,61.43 248.58,62.73 249.7,64.11 250.81,65.55 251.93,67.06 253.04,68.65 254.15,70.31 255.27,72.05 256.38,73.87 257.5,75.77 258.61,77.76 259.73,79.83 260.84,82 261.95,84.26 263.07,86.61 264.18,89.07 265.3,91.63 266.41,94.29 267.52,97.06 268.64,99.94 269.75,102.94 270.87,106.05 271.98,109.29 273.09,112.65 274.21,116.14 275.32,119.76 276.44,123.52 277.55,127.42 278.66,131.46 279.78,135.66 280.89,140 282.01,144.51 283.12,149.17 284.23,154 285.35,159 286.46,164.18 287.58,169.54 288.69,175.08 289.8,180.82 290.92,186.75 292.03,192.89\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"310\" y=\"95.25\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">x</text><text x=\"219\" y=\"17\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"11\">y</text><text x=\"275.5\" y=\"95.25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">1</text><text x=\"154.5\" y=\"116.25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">−1</text><text x=\"97\" y=\"116.25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"11\">−2</text><text x=\"206\" y=\"60.75\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">1</text><text x=\"206\" y=\"116.25\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"11\">O</text><text x=\"97\" y=\"67.75\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\">(C)</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "V = (π/4)(e² − 3)"
+        },
+        {
+          "id": "b",
+          "text": "V = (π/4)(e² − 1)"
+        },
+        {
+          "id": "c",
+          "text": "V = (π/4)(e² − 7)"
+        },
+        {
+          "id": "d",
+          "text": "V = (π/4)(e² − 5)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V = π∫ de 0 à 1 de (f(x))² dx = π(∫ de 0 à 1 de eˣ f(x) dx + ∫ de 0 à 1 de f′(x) f(x) dx). La première intégrale vaut H(1) − H(0) = e²/4 − 3/4 ; la seconde vaut [(f(x))²/2] de 0 à 1 = −1/2. Donc V = π(e²/4 − 3/4 − 1/2) = (π/4)(e² − 5) ✓ (environ 1,88). Oublier la seconde intégrale donne (π/4)(e² − 3) ; la compter + 1/2 donne (π/4)(e² − 1) ; et la prendre égale à −1, sans le facteur 1/2, donne (π/4)(e² − 7).",
+      "difficulty": 3
+    }
+  ]
+}

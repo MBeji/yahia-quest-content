@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 1 ⭐⭐ : arbre pondéré, événements indépendants et limite mêlant exponentielle et logarithme",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre pondéré ci-dessous, où E et M sont deux événements. Que vaut la probabilité de l'événement M̄ sachant E ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré : de la racine, branche 0,8 vers E et branche 0,2 vers Ē ; de E, branche 0,4 vers M et branche 0,6 vers M̄ ; de Ē, branche 0,5 vers M et branche 0,5 vers M̄</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">E</text><text x=\"55.0\" y=\"119.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ē</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,5</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,5</text><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,58"
+        },
+        {
+          "id": "b",
+          "text": "0,6"
+        },
+        {
+          "id": "c",
+          "text": "0,48"
+        },
+        {
+          "id": "d",
+          "text": "0,32"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une probabilité sachant E se lit directement sur une branche issue du nœud E : la branche de E vers M̄ porte 0,6, donc p(M̄/E) = 0,6 ✓. La valeur 0,48 = 0,8 × 0,6 est p(E ∩ M̄), le produit le long du chemin ; 0,32 = 0,8 × 0,4 est p(E ∩ M) ; 0,58 = 0,8 × 0,6 + 0,2 × 0,5 est p(M̄), sans condition.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une expérience aléatoire est représentée par l'arbre pondéré ci-dessous, où E et M sont deux événements. Que vaut la probabilité de l'événement M̄ ∩ Ē ?\n<svg viewBox=\"0 0 260 170\"><title>Arbre pondéré : de la racine, branche 0,8 vers E et branche 0,2 vers Ē ; de E, branche 0,4 vers M et branche 0,6 vers M̄ ; de Ē, branche 0,5 vers M et branche 0,5 vers M̄</title><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><path d=\"M18 85.0 L92 45.6\"/><path d=\"M92 45.6 L178 26.0\"/><path d=\"M92 45.6 L178 65.3\"/><path d=\"M18 85.0 L92 124.3\"/><path d=\"M92 124.3 L178 104.7\"/><path d=\"M92 124.3 L178 144.0\"/></g><circle cx=\"18\" cy=\"85.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"45.6\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"92\" cy=\"124.3\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55.0\" y=\"58.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,8</text><text x=\"96\" y=\"36.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">E</text><text x=\"55.0\" y=\"119.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,2</text><text x=\"96\" y=\"146.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">Ē</text><circle cx=\"178\" cy=\"26.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"28.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,4</text><text x=\"188\" y=\"30.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><circle cx=\"178\" cy=\"65.3\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"70.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,6</text><text x=\"188\" y=\"69.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text><circle cx=\"178\" cy=\"104.7\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"107.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,5</text><text x=\"188\" y=\"108.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M</text><circle cx=\"178\" cy=\"144.0\" r=\"4\" fill=\"#0f172a\"/><text x=\"135.0\" y=\"149.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">0,5</text><text x=\"188\" y=\"148.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\">M̄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,2"
+        },
+        {
+          "id": "b",
+          "text": "0,48"
+        },
+        {
+          "id": "c",
+          "text": "0,5"
+        },
+        {
+          "id": "d",
+          "text": "0,1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La probabilité d'une intersection est le produit des pondérations le long du chemin : p(M̄ ∩ Ē) = p(Ē) × p(M̄/Ē) = 0,2 × 0,5 = 0,1 ✓. La valeur 0,5 est p(M̄/Ē), la seule pondération de la seconde branche ; 0,2 est p(Ē) seule ; 0,48 = 0,8 × 0,6 suit le chemin E puis M̄.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soient A et B deux événements indépendants tels que p(A) = 1/7 et p(B) = 3/5. Que vaut p(A ∪ B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12/35"
+        },
+        {
+          "id": "b",
+          "text": "3/35"
+        },
+        {
+          "id": "c",
+          "text": "26/35"
+        },
+        {
+          "id": "d",
+          "text": "23/35"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A et B étant indépendants, p(A ∩ B) = p(A) × p(B) = 1/7 × 3/5 = 3/35. Alors p(A ∪ B) = p(A) + p(B) − p(A ∩ B) = 5/35 + 21/35 − 3/35 = 23/35 ✓. La valeur 26/35 = p(A) + p(B) oublie de retrancher l'intersection ; 3/35 = p(A) × p(B) est p(A ∩ B), l'intersection au lieu de la réunion ; 12/35 = 6/7 × 2/5 est p(Ā ∩ B̄), la probabilité qu'aucun des deux ne se réalise.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut la limite de (x + e^(1 + 2ln(x)))/x² lorsque x tend vers 0 par valeurs supérieures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e"
+        },
+        {
+          "id": "c",
+          "text": "e + 1"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x > 0, e^(1 + 2ln(x)) = e × e^(2ln(x)) = e × x². Donc (x + e^(1 + 2ln(x)))/x² = (x + e x²)/x² = 1/x + e. Quand x tend vers 0⁺, 1/x tend vers +∞, donc l'expression tend vers +∞ ✓. La valeur e oublie le terme 1/x ; e + 1 simplifie x/x² en 1 au lieu de 1/x ; 0 suppose à tort que le dénominateur x² l'emporte sur le numérateur, alors que le numérateur tend vers 0 moins vite.",
+      "difficulty": 2
+    }
+  ]
+}

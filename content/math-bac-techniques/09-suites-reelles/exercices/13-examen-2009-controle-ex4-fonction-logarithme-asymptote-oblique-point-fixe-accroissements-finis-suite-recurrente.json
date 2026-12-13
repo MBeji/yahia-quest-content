@@ -1,0 +1,278 @@
+{
+  "title": "🏛️ Bac 2009 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : fonction logarithme, asymptote oblique, équation f(x) = x, inégalité des accroissements finis et suite récurrente",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nQuelle est l'expression de f′(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (1/2) × 1/(1 + eˣ)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −(1/2) × 1/(1 + e^(−x))"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (1/2) × 1/(1 + e^(−x))"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = −(1/2) × 1/(1 + eˣ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f = (1/2)ln u avec u(x) = 1 + e^(−x) > 0 et u′(x) = −e^(−x). Donc f′(x) = (1/2) × u′(x)/u(x) = −(1/2) × e^(−x)/(1 + e^(−x)). En multipliant numérateur et dénominateur par eˣ : e^(−x)/(1 + e^(−x)) = 1/(eˣ + 1), d'où f′(x) = −(1/2) × 1/(1 + eˣ) ✓. L'expression positive (1/2) × 1/(1 + eˣ) oublie le signe moins de la dérivée de e^(−x) ; −(1/2) × 1/(1 + e^(−x)) remplace u′(x) par −1, comme si la dérivée de e^(−x) était −1 ; (1/2) × 1/(1 + e^(−x)) oublie entièrement le facteur u′(x).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nPour tout réel x, f′(x) = −(1/2) × 1/(1 + eˣ). Quel argument établit le sens de variation de f sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme 1 + e^(−x) > 1, on a f(x) > 0 pour tout réel x : f est strictement décroissante sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "Comme x ↦ 1/(1 + eˣ) est décroissante, f′ est croissante sur ℝ : f est donc strictement décroissante sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "Comme eˣ > 1 pour tout réel x, on a f′(x) < 0 : f est strictement décroissante sur ℝ"
+        },
+        {
+          "id": "d",
+          "text": "Comme 1 + eˣ > 0, f′(x) < 0 pour tout réel x : f est strictement décroissante sur ℝ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour tout réel x, eˣ > 0, donc 1 + eˣ > 0 et −(1/2) × 1/(1 + eˣ) < 0 : f′ est strictement négative et f est strictement décroissante sur ℝ ✓. L'argument eˣ > 1 est faux pour x < 0 (par exemple e^(−1) < 1) ; la croissance de f′ ne dit rien du signe de f′ ; et le signe de f(x) renseigne sur la position de la courbe par rapport à l'axe des abscisses, pas sur le sens de variation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nQuel calcul justifie que, pour tout réel x, f(x) = −(1/2)x + (1/2)ln(1 + eˣ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 + e^(−x) = e^(−x)(1 + eˣ), puis ln(ab) = ln a × ln b et ln(e^(−x)) = −x"
+        },
+        {
+          "id": "b",
+          "text": "ln(1 + e^(−x)) = ln 1 + ln(e^(−x)) = −x, puis on ajoute le terme ln(1 + eˣ)"
+        },
+        {
+          "id": "c",
+          "text": "1 + e^(−x) = e^(−x)(1 + eˣ), puis ln(ab) = ln a + ln b et ln(e^(−x)) = −x"
+        },
+        {
+          "id": "d",
+          "text": "1 + e^(−x) = 1/(1 + eˣ), puis ln(1/a) = −ln a et ln(e^(−x)) = −x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On factorise e^(−x) : e^(−x)(1 + eˣ) = e^(−x) + 1. Comme les deux facteurs sont strictement positifs, ln(1 + e^(−x)) = ln(e^(−x)) + ln(1 + eˣ) = −x + ln(1 + eˣ), et en multipliant par 1/2 on obtient f(x) = −(1/2)x + (1/2)ln(1 + eˣ) ✓. Le logarithme d'une somme n'est pas la somme des logarithmes, ce qui écarte ln 1 + ln(e^(−x)) ; 1 + e^(−x) n'est pas égal à 1/(1 + eˣ) (pour x = 0, on trouverait 2 = 1/2) ; et le logarithme transforme un produit en somme, jamais en produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nPour tout réel x, f(x) = −(1/2)x + (1/2)ln(1 + eˣ). On note 𝒞 la courbe de f et Δ la droite d'équation y = −(1/2)x. Que vaut la limite de f(x) + (1/2)x quand x tend vers −∞, et quelle est la position de 𝒞 par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite vaut (1/2)ln 2 et 𝒞 est au-dessus de Δ"
+        },
+        {
+          "id": "b",
+          "text": "La limite vaut (1/2)ln 2 et 𝒞 est au-dessous de Δ"
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut 0 et 𝒞 est au-dessous de Δ"
+        },
+        {
+          "id": "d",
+          "text": "La limite vaut 0 et 𝒞 est au-dessus de Δ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) + (1/2)x = (1/2)ln(1 + eˣ). Quand x tend vers −∞, eˣ tend vers 0, donc ln(1 + eˣ) tend vers ln 1 = 0 : la limite vaut 0 et Δ est asymptote à 𝒞 en −∞. De plus 1 + eˣ > 1, donc (1/2)ln(1 + eˣ) > 0 : f(x) > −(1/2)x et 𝒞 est au-dessus de Δ ✓. La valeur (1/2)ln 2 suppose que eˣ tend vers 1, ce qui n'est vrai qu'en 0 ; la position « au-dessous » se trompe sur le signe de ln(1 + eˣ), positif car 1 + eˣ > 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nOn admet que l'équation f(x) = x admet dans ℝ une unique solution α, et l'on pose g(x) = f(x) − x. Quelles sont les valeurs de g(0) et de g(1), arrondies au centième si besoin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(0) = 0 et g(1) ≈ −0,84",
+          "misconceptionTag": "math.num.puissance-zero-vaut-zero"
+        },
+        {
+          "id": "b",
+          "text": "g(0) ≈ 0,35 et g(1) ≈ −0,84"
+        },
+        {
+          "id": "c",
+          "text": "g(0) = 0 et g(1) ≈ −0,34"
+        },
+        {
+          "id": "d",
+          "text": "g(0) ≈ 0,35 et g(1) ≈ −0,34"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(0) = (1/2)ln(1 + e⁰) − 0 = (1/2)ln 2 ≈ 0,35, car e⁰ = 1 ; g(1) = (1/2)ln(1 + e^(−1)) − 1 ≈ 0,157 − 1 ≈ −0,84 ✓. Comme g(0) > 0 > g(1), g, continue, s'annule entre 0 et 1, et comme α est l'unique solution, 0 < α < 1. Écrire g(0) = 0 revient à prendre e⁰ = 0 ; et −0,34 ≈ (1/2)ln(1 + e) − 1 calcule g(1) avec e^(+1) au lieu de e^(−1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nPour tout réel x ≥ 0, quel encadrement de 1/(1 + eˣ) est vrai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ≤ 1/(1 + eˣ) < 1/2"
+        },
+        {
+          "id": "b",
+          "text": "1/2 ≤ 1/(1 + eˣ) < 1",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "c",
+          "text": "0 < 1/(1 + eˣ) ≤ 1/2"
+        },
+        {
+          "id": "d",
+          "text": "0 < 1/(1 + eˣ) ≤ 1/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≥ 0, eˣ ≥ e⁰ = 1, donc 1 + eˣ ≥ 2 > 0. Le passage à l'inverse de deux nombres positifs renverse l'ordre : 1/(1 + eˣ) ≤ 1/2, et un inverse de nombre positif est strictement positif : 0 < 1/(1 + eˣ) ≤ 1/2 ✓. On en tire |f′(x)| = (1/2) × 1/(1 + eˣ) ≤ 1/4. L'encadrement 1/2 ≤ … < 1 garde l'ordre en passant aux inverses ; la borne 1/4 est celle de |f′(x)|, pas celle de 1/(1 + eˣ) ; et 0 ≤ … < 1/2 échange les inégalités strictes et larges, alors que la valeur 1/2 est atteinte en x = 0 et que 0 ne l'est jamais.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nLa suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. On démontre par récurrence que uₙ ≥ 0 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si uₙ ≥ 0, alors −uₙ ≥ 0, donc e^(−uₙ) ≥ 1 et uₙ₊₁ ≥ (1/2)ln 2 > 0",
+          "misconceptionTag": "math.alg.inequation-sens-non-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Si uₙ ≥ 0, alors 1 + e^(−uₙ) > 1, donc uₙ₊₁ = (1/2)ln(1 + e^(−uₙ)) > 0"
+        },
+        {
+          "id": "c",
+          "text": "Si uₙ₊₁ ≥ 0, alors (1/2)ln(1 + e^(−uₙ)) ≥ 0, et par conséquent on a uₙ ≥ 0"
+        },
+        {
+          "id": "d",
+          "text": "Si uₙ ≥ 0, alors f′(uₙ) < 0, et par conséquent uₙ₊₁ = f(uₙ) ≥ 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si uₙ ≥ 0, uₙ₊₁ = f(uₙ) = (1/2)ln(1 + e^(−uₙ)). Comme e^(−uₙ) > 0, on a 1 + e^(−uₙ) > 1, et ln de ce nombre est strictement positif : uₙ₊₁ > 0, donc uₙ₊₁ ≥ 0 ✓. Multiplier uₙ ≥ 0 par −1 donne −uₙ ≤ 0, et non −uₙ ≥ 0 ; partir de uₙ₊₁ ≥ 0 démontre l'implication à l'envers ; le signe de f′(uₙ) renseigne sur le sens de variation de f, pas sur le signe de f(uₙ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nOn pose g(x) = f(x) − x. Quel raisonnement établit que l'équation f(x) = x admet une unique solution dans ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est continue sur ℝ, de limite +∞ en −∞ et −∞ en +∞ : par le théorème des valeurs intermédiaires, g ne s'annule qu'une seule fois sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "g est continue et strictement décroissante sur ℝ, de limite +∞ en −∞ et −∞ en +∞ : c'est une bijection de ℝ sur ℝ, et 0 a un unique antécédent"
+        },
+        {
+          "id": "c",
+          "text": "f est continue et strictement positive sur ℝ, avec f(0) = (1/2)ln 2 > 0 : sa courbe coupe donc la droite d'équation y = x en un point, et en un seul"
+        },
+        {
+          "id": "d",
+          "text": "g′(x) = f′(x) − 1 < 0 pour tout réel x : g est strictement décroissante sur ℝ et s'annule donc une fois, et une seule, sur ℝ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g′(x) = f′(x) − 1 < 0, donc g, continue, est strictement décroissante sur ℝ. En −∞, f(x) tend vers +∞ et −x aussi, donc g(x) tend vers +∞ ; en +∞, f(x) tend vers (1/2)ln 1 = 0 et −x vers −∞, donc g(x) tend vers −∞. g réalise une bijection de ℝ sur ℝ : 0 a un unique antécédent α ✓. Le théorème des valeurs intermédiaires donne seulement l'existence d'une solution ; la stricte décroissance seule donne seulement l'unicité, car une fonction strictement décroissante peut ne jamais s'annuler ; il faut les deux, ce que réunit la bijection. Enfin, le signe de f ne dit rien du nombre de points communs entre sa courbe et la droite y = x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nOn sait que |f′(x)| ≤ 1/4 pour tout réel x ≥ 0 et que α ≥ 0 vérifie f(α) = α. La suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. On a uₙ ≥ 0 pour tout n. Quel argument donne |uₙ₊₁ − α| ≤ (1/4)|uₙ − α| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De |f′(x)| ≤ 1/4 on tire |f(x)| ≤ (1/4)|x| pour tout x ≥ 0 ; on l'applique à x = uₙ − α, ce qui donne |uₙ₊₁ − α| ≤ (1/4)|uₙ − α|"
+        },
+        {
+          "id": "b",
+          "text": "Le théorème des accroissements finis donne f(uₙ) − f(α) = f′(α)(uₙ − α), et l'on sait que |f′(α)| ≤ 1/4 puisque α ≥ 0"
+        },
+        {
+          "id": "c",
+          "text": "uₙ et α sont dans [0 ; +∞[, où |f′| ≤ 1/4 : l'inégalité des accroissements finis donne |f(uₙ) − f(α)| ≤ (1/4)|uₙ − α|, avec f(uₙ) = uₙ₊₁ et f(α) = α"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable sur ℝ, donc l'inégalité des accroissements finis s'applique avec la borne 1/4 entre deux réels quelconques, quel que soit leur signe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La borne |f′| ≤ 1/4 n'est établie que sur [0 ; +∞[ ; c'est pourquoi on a besoin de uₙ ≥ 0 et α ≥ 0. Sur cet intervalle, l'inégalité des accroissements finis donne |f(uₙ) − f(α)| ≤ (1/4)|uₙ − α|, et comme f(uₙ) = uₙ₊₁ et f(α) = α, on obtient |uₙ₊₁ − α| ≤ (1/4)|uₙ − α| ✓. L'inégalité |f(x)| ≤ (1/4)|x| est fausse (f(0) = (1/2)ln 2 > 0) et ne s'applique pas à une différence ; sur ℝ entier on a seulement |f′(x)| < 1/2, la borne 1/4 n'y vaut pas ; et le théorème des accroissements finis fournit f′(c) pour un réel c inconnu entre uₙ et α, pas f′(α).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nLa suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. Pour tout n ∈ ℕ, |uₙ₊₁ − α| ≤ (1/4)|uₙ − α|, où α est un réel tel que 0 < α < 1. Quel raisonnement donne |uₙ − α| ≤ (1/4)ⁿ pour tout n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par récurrence, |uₙ − α| ≤ (1/4)ⁿ|u₀ − α|, et |u₀ − α| = α < 1"
+        },
+        {
+          "id": "b",
+          "text": "Par récurrence, |uₙ − α| ≤ (n/4)|u₀ − α|, et |u₀ − α| = α < 1",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        },
+        {
+          "id": "c",
+          "text": "Par récurrence, |uₙ − α| ≤ (n/4)|u₀ − α|, et |u₀ − α| = 0 car u₀ = 0"
+        },
+        {
+          "id": "d",
+          "text": "Par récurrence, |uₙ − α| ≤ (1/4)ⁿ|u₀ − α|, et |u₀ − α| = 0 car u₀ = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque rang multiplie la majoration de l'écart par 1/4 : si |uₙ − α| ≤ (1/4)ⁿ|u₀ − α|, alors |uₙ₊₁ − α| ≤ (1/4)|uₙ − α| ≤ (1/4)ⁿ⁺¹|u₀ − α|, et l'égalité est vraie au rang 0. Comme u₀ = 0 et 0 < α < 1, |u₀ − α| = |−α| = α < 1, d'où |uₙ − α| ≤ (1/4)ⁿ ✓. n facteurs égaux à 1/4 font (1/4)ⁿ, pas n/4 ; et |u₀ − α| est la distance de 0 à α, qui vaut α, et non 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit α un réel et (uₙ) une suite telle que, pour tout entier naturel n,\n|uₙ − α| ≤ (1/4)ⁿ\nLes premiers termes de la suite ne varient pas toujours dans le même sens. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La suite (uₙ) converge vers α : l'écart |uₙ − α|, positif et majoré par (1/4)ⁿ qui tend vers 0, tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "La suite (uₙ) converge vers 1/4 : son écart à α est multiplié par au plus 1/4 à chaque rang"
+        },
+        {
+          "id": "c",
+          "text": "La suite (uₙ) converge vers 0 : sa distance à α est majorée par (1/4)ⁿ, et (1/4)ⁿ tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "La suite (uₙ) n'a pas de limite : elle n'est pas monotone, et seule une suite monotone peut avoir une limite finie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme 0 < 1/4 < 1, (1/4)ⁿ tend vers 0. L'écart |uₙ − α| est compris entre 0 et (1/4)ⁿ, donc il tend vers 0 par le théorème des gendarmes : uₙ tend vers α ✓. C'est l'écart |uₙ − α| qui tend vers 0, pas uₙ elle-même ; une suite peut converger sans être monotone, le théorème des suites monotones bornées n'étant qu'une condition suffisante ; et 1/4 est le facteur qui réduit l'écart, pas une valeur de la suite.",
+      "difficulty": 3
+    }
+  ]
+}

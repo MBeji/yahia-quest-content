@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 3 ⭐⭐⭐ : fonction logarithme, solution unique d'une équation, suite récurrente et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. On admet que l'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution, notée α. Quelle égalité vérifie α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln α = −α − 2"
+        },
+        {
+          "id": "b",
+          "text": "α = e^α − 2"
+        },
+        {
+          "id": "c",
+          "text": "ln α = 2 − α",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "ln α = α − 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(α) = 0 s'écrit 2 − α + ln α = 0 ; en faisant passer 2 et −α dans l'autre membre, avec changement de signe, on obtient ln α = α − 2 ✓. L'égalité ln α = 2 − α déplace les termes sans changer leur signe ; ln α = −α − 2 ne change le signe que de 2 ; et α = e^α − 2 applique l'exponentielle terme à terme, alors que ln α = α − 2 équivaut à α = e^(α − 2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. Quel raisonnement établit que l'équation f(x) = 0 admet une unique solution α dans ]1 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(1) = 0, donc la courbe admet une tangente horizontale en 1 ; elle descend ensuite et coupe une seule fois l'axe des abscisses"
+        },
+        {
+          "id": "b",
+          "text": "f(1) = 1 > 0 et f tend vers −∞ en +∞ ; par le théorème des valeurs intermédiaires, f s'annule une seule fois sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "f est continue et strictement décroissante sur ]1 ; +∞[ : bijection de ]1 ; +∞[ sur ]−∞ ; 1[, intervalle qui contient 0"
+        },
+        {
+          "id": "d",
+          "text": "f est strictement décroissante sur ]1 ; +∞[ ; une fonction strictement décroissante s'annule exactement une fois sur un intervalle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f est continue et strictement décroissante sur ]1 ; +∞[ ; ses limites sont f(1) = 1 en 1 et −∞ en +∞. Elle réalise donc une bijection de ]1 ; +∞[ sur ]−∞ ; 1[, et comme 0 appartient à cet intervalle, il a un unique antécédent α ✓. Le théorème des valeurs intermédiaires seul donne l'existence, pas l'unicité ; la stricte décroissance seule donne l'unicité, pas l'existence ; et la tangente horizontale en 1 ne dit rien du nombre de solutions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[. L'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution α. Quel raisonnement donne le signe de f sur [1 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(1) = 1 > 0 et f est décroissante, donc f(x) ≤ f(1) = 1 pour tout x ≥ 1, et f est positive sur [1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "f est strictement décroissante et f(α) = 0 : pour 1 ≤ x < α, f(x) < f(α) = 0, et pour x > α, f(x) > f(α) = 0"
+        },
+        {
+          "id": "c",
+          "text": "ln x ≥ 0 pour x ≥ 1, donc f(x) ≥ 2 − x pour x ≥ 1, et f est donc positive sur tout l'intervalle [1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f est strictement décroissante et f(α) = 0 : pour 1 ≤ x < α, f(x) > f(α) = 0, et pour x > α, f(x) < f(α) = 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une fonction strictement décroissante renverse l'ordre : si 1 ≤ x < α, alors f(x) > f(α) = 0 ; si x > α, alors f(x) < f(α) = 0. Donc f est positive sur [1 ; α] et négative sur [α ; +∞[ ✓. La rédaction qui conclut f(x) < 0 pour x < α garde l'ordre, comme pour une fonction croissante ; f(x) ≤ 1 est une majoration, qui ne donne aucun signe ; et 2 − x est négatif dès que x > 2, donc la minoration f(x) ≥ 2 − x ne prouve rien au-delà.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. L'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution α, et ln α = α − 2. La suite (uₙ) est définie par u₀ = 1 et uₙ₊₁ = 2 + ln uₙ pour tout n ∈ ℕ. On démontre par récurrence que 1 ≤ uₙ ≤ α pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 1 ≤ uₙ ≤ α, la croissance de ln donne 0 ≤ ln uₙ ≤ ln α = α − 2, d'où 2 ≤ uₙ₊₁ ≤ α, donc 1 ≤ uₙ₊₁ ≤ α"
+        },
+        {
+          "id": "b",
+          "text": "Si 1 ≤ uₙ ≤ α, la croissance de ln donne 0 ≤ ln uₙ ≤ α, d'où 2 ≤ uₙ₊₁ ≤ 2 + α, et donc 1 ≤ uₙ₊₁ ≤ α"
+        },
+        {
+          "id": "c",
+          "text": "Si 1 ≤ uₙ₊₁ ≤ α, alors 1 ≤ 2 + ln uₙ ≤ α, d'où −1 ≤ ln uₙ ≤ α − 2, et donc 1 ≤ uₙ ≤ α"
+        },
+        {
+          "id": "d",
+          "text": "Si 1 ≤ uₙ ≤ α, alors f(uₙ) ≥ 0, soit 2 + ln uₙ ≥ uₙ ≥ 1 : on a uₙ₊₁ ≥ 1, et cette minoration achève l'hérédité"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La fonction ln est croissante : 1 ≤ uₙ ≤ α donne ln 1 ≤ ln uₙ ≤ ln α, soit 0 ≤ ln uₙ ≤ α − 2. En ajoutant 2 : 2 ≤ uₙ₊₁ ≤ α, et comme 2 ≥ 1, 1 ≤ uₙ₊₁ ≤ α ✓. La minoration uₙ₊₁ ≥ 1 ne suffit pas, il faut aussi uₙ₊₁ ≤ α ; majorer ln uₙ par α au lieu de ln α = α − 2 donne seulement uₙ₊₁ ≤ 2 + α, qui ne permet pas de conclure ; et partir de uₙ₊₁ démontre l'implication à l'envers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. f est positive sur [1 ; α] et négative sur [α ; +∞[, où α est l'unique solution de f(x) = 0 dans ]1 ; +∞[. La suite (uₙ) est définie par u₀ = 1 et uₙ₊₁ = 2 + ln uₙ pour tout n ∈ ℕ. Pour tout n, 1 ≤ uₙ ≤ α. Quel raisonnement établit que la suite (uₙ) est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fonction x ↦ 2 + ln x est croissante sur [1 ; +∞[, ce qui suffit pour que la suite (uₙ) soit croissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ≤ α pour tout n : la suite (uₙ) est majorée, et une suite majorée est croissante"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = 2 − uₙ + ln uₙ = f(uₙ), et f est positive sur [1 ; α], où se trouve uₙ : donc uₙ₊₁ ≥ uₙ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = 2 − uₙ + ln uₙ, et ln uₙ ≥ 0 puisque uₙ ≥ 1 : donc uₙ₊₁ − uₙ ≥ 0 et la suite est croissante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ − uₙ = 2 + ln uₙ − uₙ = f(uₙ). Comme uₙ ∈ [1 ; α] et que f est positive sur cet intervalle, uₙ₊₁ − uₙ ≥ 0 ✓. La croissance de x ↦ 2 + ln x rend la suite monotone, mais son sens resterait à établir pour chaque rang ; ln uₙ ≥ 0 ne suffit pas, car 2 − uₙ est négatif dès que uₙ > 2 ; et une suite majorée n'est pas forcément croissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. α est l'unique solution de f(x) = 0 dans ]1 ; +∞[. La suite (uₙ) est définie par u₀ = 1 et uₙ₊₁ = 2 + ln uₙ pour tout n ∈ ℕ. La suite (uₙ) est croissante et 1 ≤ uₙ ≤ α pour tout n. Quel raisonnement établit sa convergence et sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'écart uₙ₊₁ − uₙ = f(uₙ) se rapproche de f(α) = 0 quand n grandit : la suite se stabilise donc à la valeur α"
+        },
+        {
+          "id": "b",
+          "text": "Croissante et majorée par α, elle converge vers α, puisque toute suite croissante et majorée converge vers son majorant"
+        },
+        {
+          "id": "c",
+          "text": "Croissante et minorée par 1, elle converge vers un réel ℓ ; l'égalité ℓ = 2 + ln ℓ donne alors f(ℓ) = 0, d'où ℓ = α"
+        },
+        {
+          "id": "d",
+          "text": "Croissante et majorée, elle tend vers ℓ ∈ [1 ; α] ; par continuité, ℓ = 2 + ln ℓ, soit f(ℓ) = 0 ; f(1) ≠ 0, donc ℓ = α"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Croissante et majorée, (uₙ) converge vers un réel ℓ avec 1 ≤ ℓ ≤ α. La fonction x ↦ 2 + ln x est continue en ℓ, donc ℓ = 2 + ln ℓ, c'est-à-dire f(ℓ) = 0. Comme f(1) = 1 ≠ 0, ℓ ∈ ]1 ; α], et l'unicité de la solution de f(x) = 0 dans ]1 ; +∞[ donne ℓ = α ✓. Une suite croissante majorée ne converge pas vers n'importe quel majorant (elle est aussi majorée par 4) ; une suite croissante et minorée peut tendre vers +∞ ; et le raisonnement sur l'écart suppose déjà que uₙ tend vers α.",
+      "difficulty": 3
+    }
+  ]
+}

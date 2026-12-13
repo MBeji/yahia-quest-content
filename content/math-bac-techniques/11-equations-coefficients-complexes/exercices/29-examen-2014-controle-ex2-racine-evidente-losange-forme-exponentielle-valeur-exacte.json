@@ -1,0 +1,113 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 2 ⭐⭐⭐ : Racine évidente, losange, forme exponentielle et valeur exacte",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z² − (√2 + 2 + i√2)z + 2(√2 + i√2) = 0\nOn admet que 2 est une solution de (E). Quelle est l'autre solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2√2 + 2i√2",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "b",
+          "text": "4 + √2 + i√2",
+          "misconceptionTag": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "√2 + i√2"
+        },
+        {
+          "id": "d",
+          "text": "−4 − √2 − i√2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le produit des solutions vaut c/a = 2(√2 + i√2) ; comme l'une vaut 2, l'autre vaut 2(√2 + i√2)/2 = √2 + i√2 ✓. Autre chemin : la somme vaut −b/a = √2 + 2 + i√2, et √2 + 2 + i√2 − 2 = √2 + i√2. Le piège courant : oublier de diviser le produit par 2 donne 2√2 + 2i√2 ; ajouter 2 à la somme au lieu de le retrancher donne 4 + √2 + i√2 ; prendre la somme égale à b/a = −(√2 + 2 + i√2), puis retrancher 2, donne −4 − √2 − i√2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points A, B et C d'affixes z_A = 2, z_B = 2e^(iπ/4) et z_C = z_A + z_B. Quel raisonnement établit que le quadrilatère OACB est un losange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OC⃗ = OA⃗ + OB⃗ donne un parallélogramme, et OA = OB = 2"
+        },
+        {
+          "id": "b",
+          "text": "OC⃗ = OA⃗ + OB⃗ donne un parallélogramme, et OA = CB",
+          "misconceptionTag": "math.geo.quadrilatere-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "OA = OB = 2 : deux côtés consécutifs égaux suffisent pour un losange",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "d",
+          "text": "OC⃗ = OA⃗ + OB⃗ : [OC] et [AB] ont le même milieu, c'est donc un losange"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_C = z_A + z_B s'écrit OC⃗ = OA⃗ + OB⃗ : comme O, A et B ne sont pas alignés (arguments 0 et π/4), OACB est un parallélogramme. Ses côtés consécutifs [OA] et [OB] mesurent |2| = 2 et |2e^(iπ/4)| = 2 : un parallélogramme qui a deux côtés consécutifs égaux est un losange ✓. Le piège courant : OA = CB est vraie dans tout parallélogramme, ce sont des côtés opposés ; deux côtés consécutifs égaux ne suffisent pas sans le parallélogramme ; des diagonales de même milieu ne donnent qu'un parallélogramme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), C est le point d'affixe z_C = 2 + 2e^(iπ/4). On admet que\n1 + e^(iπ/4) = (e^(−iπ/8) + e^(iπ/8))e^(iπ/8)\nQuelle est la forme exponentielle de z_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2cos(π/8)e^(iπ/8)"
+        },
+        {
+          "id": "b",
+          "text": "4e^(iπ/8)",
+          "misconceptionTag": "math.num.valeur-absolue-somme-additive"
+        },
+        {
+          "id": "c",
+          "text": "2i sin(π/8)e^(iπ/8)"
+        },
+        {
+          "id": "d",
+          "text": "4cos(π/8)e^(iπ/8)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "D'après la formule d'Euler, e^(−iπ/8) + e^(iπ/8) = 2cos(π/8), donc 1 + e^(iπ/4) = 2cos(π/8)e^(iπ/8). Alors z_C = 2(1 + e^(iπ/4)) = 4cos(π/8)e^(iπ/8) ✓ ; comme cos(π/8) > 0, c'est bien une forme exponentielle, de module 4cos(π/8) ≈ 3,70 et d'argument π/8. Contrôle : z_C = 2 + √2 + i√2 et |z_C|² = (2 + √2)² + 2 = 8 + 4√2, alors que 16cos²(π/8) = 8(1 + cos(π/4)) = 8 + 4√2. Le piège courant : oublier le facteur 2 de z_C = 2(1 + e^(iπ/4)) donne 2cos(π/8)e^(iπ/8) ; remplacer e^(−iπ/8) + e^(iπ/8) par 1 + 1 = 2 donne 4e^(iπ/8) ; confondre avec la différence e^(iπ/8) − e^(−iπ/8) = 2i sin(π/8), et oublier en plus le facteur 2, donne 2i sin(π/8)e^(iπ/8).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), C est le point d'affixe z_C = 2 + √2 + i√2, et l'on admet que π/8 est un argument de z_C. Que vaut tan(π/8) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2 + 1",
+          "misconceptionTag": "math.geo.trigo-rapport-inverse"
+        },
+        {
+          "id": "b",
+          "text": "√2 − 1"
+        },
+        {
+          "id": "c",
+          "text": "(√2 − 1)/3",
+          "misconceptionTag": "math.alg.difference-carres-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un argument θ de x + iy avec x > 0, tan θ = y/x. Ici tan(π/8) = √2/(2 + √2). En multipliant par la quantité conjuguée 2 − √2 : √2(2 − √2)/((2 + √2)(2 − √2)) = (2√2 − 2)/(4 − 2) = √2 − 1 ✓. Contrôle : √2 − 1 ≈ 0,414, et tan(22,5°) ≈ 0,414. Le piège courant : inverser le rapport, x/y = (2 + √2)/√2, donne √2 + 1 ; écrire (2 + √2)(2 − √2) = 4 + 2 donne (2√2 − 2)/6 = (√2 − 1)/3 ; diviser la tangente par 2 avec l'angle, tan(π/4)/2, donne 1/2.",
+      "difficulty": 3
+    }
+  ]
+}

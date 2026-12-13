@@ -1,0 +1,91 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 1 ⭐⭐ : QCM, sphère et plan, ensemble de points, limite avec l'exponentielle et valeur moyenne",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère la sphère (S) d'équation (x − 1)² + (y − 1)² + (z − 1)² = 3 et le plan P d'équation 2x − y − z = 0. La sphère (S) et le plan P sont :",
+      "options": [
+        {
+          "id": "a",
+          "text": "tangents",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
+        },
+        {
+          "id": "b",
+          "text": "sécants"
+        },
+        {
+          "id": "c",
+          "text": "disjoints"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(S) a pour centre Ω(1 ; 1 ; 1) et pour rayon √3. d(Ω, P) = |2 − 1 − 1| / √(4 + 1 + 1) = 0 < √3 : le centre est dans P, qui coupe (S) suivant un cercle de rayon √3. Ils sont sécants ✓. Le piège courant est de répondre « tangents » parce qu'on repère un point commun, l'origine O, qui vérifie les deux équations : un point commun ne suffit pas, il faut comparer la distance du centre au plan avec le rayon.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit A et B deux points distincts de l'espace. L'ensemble des points M de l'espace tels que AM⃗ . AB⃗ = 0 est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "un plan"
+        },
+        {
+          "id": "b",
+          "text": "une droite"
+        },
+        {
+          "id": "c",
+          "text": "une sphère"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AM⃗ . AB⃗ = 0 signifie que AM⃗ est orthogonal au vecteur non nul AB⃗ : M décrit le plan passant par A et de vecteur normal AB⃗, perpendiculaire à (AB) en A ✓. Le piège courant est de raisonner comme en géométrie plane, où cet ensemble est une droite, la perpendiculaire à (AB) en A. La sphère de diamètre [AB] est l'ensemble des points M tels que MA⃗ . MB⃗ = 0, un autre produit scalaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut la limite de (eˣ − e⁻ˣ)/x quand x tend vers 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction f(x) = eˣ − e⁻ˣ vérifie f(0) = 0 et f′(x) = eˣ + e⁻ˣ, d'où f′(0) = 2. Le quotient (f(x) − f(0))/(x − 0) tend vers f′(0), soit 2 ✓. Autre écriture : (eˣ − 1)/x − (e⁻ˣ − 1)/x tend vers 1 − (−1) = 2. Le piège courant est de conclure 0 parce que le numérateur tend vers 0 : le dénominateur aussi, c'est une forme indéterminée 0/0. Pour la même raison, rien ne permet d'annoncer +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction f est définie sur ℝ par f(x) = (1 − x)eˣ. Quelle est la valeur moyenne de f sur [0 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "2 − e"
+        },
+        {
+          "id": "c",
+          "text": "e − 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La valeur moyenne vaut (1/(1 − 0)) × ∫₀¹ (1 − x)eˣ dx. Une primitive de f est F(x) = (2 − x)eˣ, car F′(x) = −eˣ + (2 − x)eˣ = (1 − x)eˣ. Donc ∫₀¹ f(x) dx = F(1) − F(0) = e − 2 ✓. Le piège courant est de calculer F(0) − F(1) = 2 − e, un nombre négatif alors que f est positive sur [0 ; 1]. −1 est f(1) − f(0) : on a pris f elle-même pour une primitive.",
+      "difficulty": 2
+    }
+  ]
+}
