@@ -45,7 +45,7 @@ url: https://drive.google.com/drive/folders/19o5HXghFbgbCTOG5EoXfS5TQUehL24YY
 titulaire: enseignants et établissements nommés par chaque fichier ; collection rassemblée par Ayoub Mejri
 consulte_le: 2026-12-13
 autorisation: accord du titulaire de la collection pour un libre usage, rapporté par le propriétaire le 2026-12-13 (trace écrite à verser au Drive)
-copie: Drive cnp-officiel/sources-autorisees/bac-math--collection-ayoub-mejri/ (copie du 2026-12-13, sans le dossier Livres)
+copie: Drive cnp-officiel/sources-autorisees/bac-math--collection-ayoub-mejri/ (copie intégrale du 2026-12-13, dossier Livres compris)
 tier: T2-prime
 snapshot: scratchpad de la session du 2026-12-13, hors git ; empreintes SHA-256 dans gisement.json
 ```
@@ -58,7 +58,8 @@ autorisation et protège de toute reprise. Ce n'est **pas** du corpus officiel :
 parascolaires. Rien n'en est repris (R-2) : un lecteur rend une ligne anonyme par exercice, un
 auteur écrit une mission neuve par signature distincte sans voir la source, et le contrôle local
 le prouve. Les **corrigés** joints sont d'enseignants : tiers, jamais repris. Le dossier `Livres`
-(manuels parascolaires sous droits) et le recueil `4 Math Lps.pdf` sont **écartés**.
+(manuels parascolaires d'éditeurs, sous droits) et le recueil `4 Math Lps.pdf` sont copiés pour
+archive mais **écartés** de la lecture : l'accord du collecteur ne vaut pas pour les éditeurs.
 
 Le dossier compte environ 75 devoirs (DC1 à DC4, DS1 à DS3, bacs blancs, 2010-2024) et 14 dossiers de
 séries par chapitre. Il complète les 77 missions d'examen, qui ne couvrent pas les chapitres
