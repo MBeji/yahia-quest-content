@@ -1,106 +1,112 @@
 {
- "matiere": "math-4eme",
- "chapitre": "17-perimetre",
- "questions_auditees": 43,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "P1 : figure du triangle 5-5-8 tracée équilatérale ; tous les exemples et pièges re-calculés justes (29, 18, 28, 22, 5, 7 ; 11 ; 11)",
-  "teste_donc_enseigne": "P1 : côté × n / périmètre ÷ n hors carré non enseigné ; « مساحة » citée sans être enseignée (P2)",
-  "clarte_pour_l_age": "ok",
-  "fidelite_fiche": "P2 : pas de comptage de pas sur la grille ; tension avec « ⛔ formules pour d'autres figures »"
- },
- "constats": [
-  {
-   "lieu": "cours.md § 🔺 مُحِيطُ الْمُثَلَّثِ",
-   "gravite": "P1",
-   "categorie": "cours-faux",
-   "constat": "Figure contre exemple : l'exemple est un triangle 5 cm, 5 cm, 8 cm, mais la figure trace un triangle presque équilatéral (côtés 77,9 ; 77,9 ; 76) : le côté étiqueté 8 cm est le plus COURT. Un élève de 9 ans qui regarde la figure voit trois côtés égaux.",
-   "preuve": "Sommets (50,18), (86,82), (14,82) : |…| = 73,4 ; 72 ; 73,4 (rapport base/côté 0,98 au lieu de 8/5 = 1,6). Correction à l'échelle 10 px = 1 cm : base (10,82)–(90,82) = 80 ; sommet (50,52) : √(40² + 30²) = 50 de chaque côté → 5, 5, 8 exactement ; étiquettes déplacées au milieu des côtés.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "<svg viewBox=\"0 0 100 100\"><polygon points=\"50,18 86,82 14,82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"20\" y=\"46\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"66\" y=\"46\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"42\" y=\"96\" font-size=\"10\" fill=\"currentColor\">8 cm</text></svg>",
-    "apres": "<svg viewBox=\"0 0 100 100\"><polygon points=\"50,52 90,82 10,82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"12\" y=\"62\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"70\" y=\"62\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"42\" y=\"96\" font-size=\"10\" fill=\"currentColor\">8 cm</text></svg>"
-   }
+  "matiere": "math-4eme",
+  "chapitre": "17-perimetre",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P1 : figure du triangle 5-5-8 tracée équilatérale ; tous les exemples et pièges re-calculés justes (29, 18, 28, 22, 5, 7 ; 11 ; 11)",
+    "teste_donc_enseigne": "P1 : côté × n / périmètre ÷ n hors carré non enseigné ; « مساحة » citée sans être enseignée (P2)",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "P2 : pas de comptage de pas sur la grille ; tension avec « ⛔ formules pour d'autres figures »"
   },
-  {
-   "lieu": "exercices/04-defi.json#3",
-   "gravite": "P1",
-   "categorie": "ambigue",
-   "constat": "Énoncé contre figure : « مُرَبَّعٌ كَبِيرٌ نُقِصَ مِنْهُ مُرَبَّعٌ صَغِيرٌ », mais la figure (et ses cotes) montre un RECTANGLE 6 cm × 7 cm privé d'un rectangle 2 cm × 3 cm — aucun des deux n'est un carré. Un élève qui croit l'énoncé (côtés égaux) se trompe de lecture.",
-   "preuve": "Polygone (15,15)(75,15)(75,55)(55,55)(55,85)(15,85) : côtés 60, 40, 20, 30, 40, 70 px = 6, 4, 2, 3, 4, 7 cm (10 px/cm, cohérent avec les étiquettes). Englobant 6 × 7, coin retiré 2 × 3. Périmètre 6+4+2+3+4+7 = 26 cm = clé c (juste).",
-   "correction": {
-    "champ": "prompt",
-    "avant": "الْمُكَوَّنِ مِنْ مُرَبَّعٍ كَبِيرٍ نُقِصَ مِنْهُ مُرَبَّعٌ صَغِيرٌ مِنْ إِحْدَى زَوَايَاهُ؟",
-    "apres": "الْمُكَوَّنِ مِنْ مُسْتَطِيلٍ كَبِيرٍ نُقِصَ مِنْهُ مُسْتَطِيلٌ صَغِيرٌ مِنْ أَحَدِ أَرْكَانِهِ؟"
-   }
-  },
-  {
-   "lieu": "exercices/05-entrainement.json#5",
-   "gravite": "P1",
-   "categorie": "explication-fausse",
-   "constat": "Diagnostic du piège sans objet : « الْقِسْمَةُ عَلَى 4 (نَحْصُلُ تَقْرِيبًا عَلَى غَيْرِ ذَلِكَ) » — 30 ÷ 4 = 7,5 ne donne aucune option, et la parenthèse ne veut rien dire. Les distracteurs réels (24, 180, 6) ne sont pas expliqués.",
-   "preuve": "30 ÷ 4 = 7,5 (∉ {5, 6, 24, 180}). 30 − 6 = 24 ; 30 × 6 = 180 ; 6 = nombre de côtés.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "الْخَطَأُ الشَّائِعُ: الْقِسْمَةُ عَلَى 4 (نَحْصُلُ تَقْرِيبًا عَلَى غَيْرِ ذَلِكَ) بَدَلَ الْقِسْمَةِ عَلَى عَدَدِ الْأَضْلَاعِ 6.",
-    "apres": "الْخَطَأُ الشَّائِعُ: ضَرْبُ الْمُحِيطِ فِي 6 (180) أَوْ طَرْحُ 6 مِنْهُ (24) بَدَلَ قِسْمَتِهِ عَلَى عَدَدِ الْأَضْلَاعِ 6."
-   }
-  },
-  {
-   "lieu": "exercices/04-defi.json#6 · exercices/05-entrainement.json#5 · exercices/02-boss.json#5",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "Périmètre d'un polygone à côtés égaux autre que le carré (côté × 5, périmètre ÷ 3, ÷ 6) : le cours n'enseigne la multiplication / division par le nombre de côtés que pour le carré (× 4, ÷ 4) ; le triangle n'y est traité que par soustraction. Trois items (dont le défi defi#6) testent la généralisation, et la fiche borne « ⛔ périmètres d'autres figures via formules ». Doute P1 : la généralisation est à portée ; soit l'enseigner en une ligne (ci-dessous), soit retirer les trois items.",
-   "preuve": "cours.md § إيجاد ضلع : seuls « الْمُحِيطُ ÷ 4 » (carré) et la soustraction (triangle/polygone). Fiche 4ème § المحيط, Bornes.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "  - _مِثَالٌ:_ مُرَبَّعٌ مُحِيطُهُ 20 cm: الضِّلْعُ = 20 ÷ 4 = **5 cm**.",
-    "apres": "  - _مِثَالٌ:_ مُرَبَّعٌ مُحِيطُهُ 20 cm: الضِّلْعُ = 20 ÷ 4 = **5 cm**.\n- وَكَذَلِكَ فِي **كُلِّ مُضَلَّعٍ أَضْلَاعُهُ مُتَسَاوِيَةٌ**: الْمُحِيطُ = الضِّلْعُ × عَدَدِ الْأَضْلَاعِ، وَالضِّلْعُ = الْمُحِيطُ ÷ عَدَدِ الْأَضْلَاعِ.\n  - _مِثَالٌ:_ مُثَلَّثٌ أَضْلَاعُهُ الثَّلَاثَةُ مُتَسَاوِيَةٌ وَمُحِيطُهُ 15 cm: الضِّلْعُ = 15 ÷ 3 = **5 cm**."
-   }
-  },
-  {
-   "lieu": "cours.md § 🔻 مُحِيطُ مُضَلَّعٍ أَيٍّ · exercices/03-revision.json#3 · exercices/01-pratique.json#6",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "Figures non proportionnées aux cotes : pentagone du cours, le côté étiqueté 7 cm est le plus court tracé (40 px contre 46 pour les côtés de 6 cm) ; 03#3, triangle 9/7/8 tracé presque équilatéral (77,9/77,9/76) ; 01#6, côtés 3 cm et 4 cm tracés égaux (78/79 px). La réponse ne change pas, mais la figure dément les nombres.",
-   "preuve": "Distances calculées au script sur les points des polygones."
-  },
-  {
-   "lieu": "exercices/02-boss.json#6 · exercices/05-entrainement.json#2 · exercices/05-entrainement.json#6",
-   "gravite": "P2",
-   "categorie": "non-enseigne",
-   "constat": "Les explications attribuent le distracteur à « عَمَلِيَّةُ الْمِسَاحَةِ » (9 × 9, 11 × 11, 5 × 4) : l'aire n'est enseignée nulle part dans math-4eme (fiche § 6 : notion non couverte). Le diagnostic est arithmétiquement juste, mais nomme une notion inconnue ; « ضَرْبُ الضِّلْعِ فِي نَفْسِهِ » suffit. Même mention au cours (« لَا وَحْدَةُ مِسَاحَةٍ ») et au résumé.",
-   "preuve": "grep « مساحة » dans les chapitres 01-18 : seules ces mentions."
-  },
-  {
-   "lieu": "exercices/02-boss.json#3",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Diagnostic imprécis : « جَمْعُ الْأَضْلَاعِ الْمَعْلُومَةِ مَعَ الْمُحِيطِ (20 + 7) » — ajouter LES côtés connus donne 20 + 13 = 33 (option d) ; 27 vient de l'ajout d'un seul côté (20 + 7). Écrire « جَمْعُ أَحَدِ الضِّلْعَيْنِ مَعَ الْمُحِيطِ (20 + 7 = 27) ».",
-   "preuve": "20 + 7 = 27 ; 20 + (7 + 6) = 33."
-  },
-  {
-   "lieu": "cours.md (ensemble)",
-   "gravite": "P2",
-   "categorie": "hors-programme",
-   "constat": "La fiche fait introduire le périmètre « انطلاقًا من عدد الخطوات » sur la grille (énoncé p.63, autoritatif) ; le cours ne compte jamais de pas et passe directement aux formules.",
-   "preuve": "Fiche 4ème § المحيط, Énoncé p.63."
-  },
-  {
-   "lieu": "exercices/05-entrainement.json#1",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Indice de forme : la clé est l'option la plus longue et la seule à double formulation (« … = مَجْمُوعُ أَطْوَالِ أَضْلَاعِهِ »).",
-   "preuve": "Longueurs d'options."
-  },
-  {
-   "lieu": "cours.md § 🔺 مُحِيطُ الْمُثَلَّثِ",
-   "gravite": "P3",
-   "categorie": "forme",
-   "constat": "Formule « a + b + c » avec des lettres latines jamais définies dans un cours arabe de 4ème ; écrire « الضِّلْعُ الْأَوَّلُ + الضِّلْعُ الثَّانِي + الضِّلْعُ الثَّالِثُ ».",
-   "preuve": "Lecture."
-  }
- ],
- "verdict": "43/43 clés justes et diagnostics de distracteurs vérifiés au script ; à corriger : la figure du triangle du cours qui dément son exemple, l'énoncé « carré » d'un défi qui montre un rectangle, un piège sans objet (05#5) et la généralisation × n non enseignée."
+  "constats": [
+    {
+      "lieu": "cours.md § 🔺 مُحِيطُ الْمُثَلَّثِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Figure contre exemple : l'exemple est un triangle 5 cm, 5 cm, 8 cm, mais la figure trace un triangle presque équilatéral (côtés 77,9 ; 77,9 ; 76) : le côté étiqueté 8 cm est le plus COURT. Un élève de 9 ans qui regarde la figure voit trois côtés égaux.",
+      "preuve": "Sommets (50,18), (86,82), (14,82) : |…| = 73,4 ; 72 ; 73,4 (rapport base/côté 0,98 au lieu de 8/5 = 1,6). Correction à l'échelle 10 px = 1 cm : base (10,82)–(90,82) = 80 ; sommet (50,52) : √(40² + 30²) = 50 de chaque côté → 5, 5, 8 exactement ; étiquettes déplacées au milieu des côtés.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<svg viewBox=\"0 0 100 100\"><polygon points=\"50,18 86,82 14,82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"20\" y=\"46\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"66\" y=\"46\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"42\" y=\"96\" font-size=\"10\" fill=\"currentColor\">8 cm</text></svg>",
+        "apres": "<svg viewBox=\"0 0 100 100\"><polygon points=\"50,52 90,82 10,82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"12\" y=\"62\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"70\" y=\"62\" font-size=\"10\" fill=\"currentColor\">5 cm</text><text x=\"42\" y=\"96\" font-size=\"10\" fill=\"currentColor\">8 cm</text></svg>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Énoncé contre figure : « مُرَبَّعٌ كَبِيرٌ نُقِصَ مِنْهُ مُرَبَّعٌ صَغِيرٌ », mais la figure (et ses cotes) montre un RECTANGLE 6 cm × 7 cm privé d'un rectangle 2 cm × 3 cm — aucun des deux n'est un carré. Un élève qui croit l'énoncé (côtés égaux) se trompe de lecture.",
+      "preuve": "Polygone (15,15)(75,15)(75,55)(55,55)(55,85)(15,85) : côtés 60, 40, 20, 30, 40, 70 px = 6, 4, 2, 3, 4, 7 cm (10 px/cm, cohérent avec les étiquettes). Englobant 6 × 7, coin retiré 2 × 3. Périmètre 6+4+2+3+4+7 = 26 cm = clé c (juste).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "الْمُكَوَّنِ مِنْ مُرَبَّعٍ كَبِيرٍ نُقِصَ مِنْهُ مُرَبَّعٌ صَغِيرٌ مِنْ إِحْدَى زَوَايَاهُ؟",
+        "apres": "الْمُكَوَّنِ مِنْ مُسْتَطِيلٍ كَبِيرٍ نُقِصَ مِنْهُ مُسْتَطِيلٌ صَغِيرٌ مِنْ أَحَدِ أَرْكَانِهِ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic du piège sans objet : « الْقِسْمَةُ عَلَى 4 (نَحْصُلُ تَقْرِيبًا عَلَى غَيْرِ ذَلِكَ) » — 30 ÷ 4 = 7,5 ne donne aucune option, et la parenthèse ne veut rien dire. Les distracteurs réels (24, 180, 6) ne sont pas expliqués.",
+      "preuve": "30 ÷ 4 = 7,5 (∉ {5, 6, 24, 180}). 30 − 6 = 24 ; 30 × 6 = 180 ; 6 = nombre de côtés.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ: الْقِسْمَةُ عَلَى 4 (نَحْصُلُ تَقْرِيبًا عَلَى غَيْرِ ذَلِكَ) بَدَلَ الْقِسْمَةِ عَلَى عَدَدِ الْأَضْلَاعِ 6.",
+        "apres": "الْخَطَأُ الشَّائِعُ: ضَرْبُ الْمُحِيطِ فِي 6 (180) أَوْ طَرْحُ 6 مِنْهُ (24) بَدَلَ قِسْمَتِهِ عَلَى عَدَدِ الْأَضْلَاعِ 6."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : diagnostic de distracteur sans objet (30 ÷ 4 = 7,5, aucune option) ; 180 = 30 × 6 et 24 = 30 − 6 vérifiés",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6 · exercices/05-entrainement.json#5 · exercices/02-boss.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Périmètre d'un polygone à côtés égaux autre que le carré (côté × 5, périmètre ÷ 3, ÷ 6) : le cours n'enseigne la multiplication / division par le nombre de côtés que pour le carré (× 4, ÷ 4) ; le triangle n'y est traité que par soustraction. Trois items (dont le défi defi#6) testent la généralisation, et la fiche borne « ⛔ périmètres d'autres figures via formules ». Doute P1 : la généralisation est à portée ; soit l'enseigner en une ligne (ci-dessous), soit retirer les trois items.",
+      "preuve": "cours.md § إيجاد ضلع : seuls « الْمُحِيطُ ÷ 4 » (carré) et la soustraction (triangle/polygone). Fiche 4ème § المحيط, Bornes.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "  - _مِثَالٌ:_ مُرَبَّعٌ مُحِيطُهُ 20 cm: الضِّلْعُ = 20 ÷ 4 = **5 cm**.",
+        "apres": "  - _مِثَالٌ:_ مُرَبَّعٌ مُحِيطُهُ 20 cm: الضِّلْعُ = 20 ÷ 4 = **5 cm**.\n- وَكَذَلِكَ فِي **كُلِّ مُضَلَّعٍ أَضْلَاعُهُ مُتَسَاوِيَةٌ**: الْمُحِيطُ = الضِّلْعُ × عَدَدِ الْأَضْلَاعِ، وَالضِّلْعُ = الْمُحِيطُ ÷ عَدَدِ الْأَضْلَاعِ.\n  - _مِثَالٌ:_ مُثَلَّثٌ أَضْلَاعُهُ الثَّلَاثَةُ مُتَسَاوِيَةٌ وَمُحِيطُهُ 15 cm: الضِّلْعُ = 15 ÷ 3 = **5 cm**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔻 مُحِيطُ مُضَلَّعٍ أَيٍّ · exercices/03-revision.json#3 · exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Figures non proportionnées aux cotes : pentagone du cours, le côté étiqueté 7 cm est le plus court tracé (40 px contre 46 pour les côtés de 6 cm) ; 03#3, triangle 9/7/8 tracé presque équilatéral (77,9/77,9/76) ; 01#6, côtés 3 cm et 4 cm tracés égaux (78/79 px). La réponse ne change pas, mais la figure dément les nombres.",
+      "preuve": "Distances calculées au script sur les points des polygones."
+    },
+    {
+      "lieu": "exercices/02-boss.json#6 · exercices/05-entrainement.json#2 · exercices/05-entrainement.json#6",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Les explications attribuent le distracteur à « عَمَلِيَّةُ الْمِسَاحَةِ » (9 × 9, 11 × 11, 5 × 4) : l'aire n'est enseignée nulle part dans math-4eme (fiche § 6 : notion non couverte). Le diagnostic est arithmétiquement juste, mais nomme une notion inconnue ; « ضَرْبُ الضِّلْعِ فِي نَفْسِهِ » suffit. Même mention au cours (« لَا وَحْدَةُ مِسَاحَةٍ ») et au résumé.",
+      "preuve": "grep « مساحة » dans les chapitres 01-18 : seules ces mentions."
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Diagnostic imprécis : « جَمْعُ الْأَضْلَاعِ الْمَعْلُومَةِ مَعَ الْمُحِيطِ (20 + 7) » — ajouter LES côtés connus donne 20 + 13 = 33 (option d) ; 27 vient de l'ajout d'un seul côté (20 + 7). Écrire « جَمْعُ أَحَدِ الضِّلْعَيْنِ مَعَ الْمُحِيطِ (20 + 7 = 27) ».",
+      "preuve": "20 + 7 = 27 ; 20 + (7 + 6) = 33."
+    },
+    {
+      "lieu": "cours.md (ensemble)",
+      "gravite": "P2",
+      "categorie": "hors-programme",
+      "constat": "La fiche fait introduire le périmètre « انطلاقًا من عدد الخطوات » sur la grille (énoncé p.63, autoritatif) ; le cours ne compte jamais de pas et passe directement aux formules.",
+      "preuve": "Fiche 4ème § المحيط, Énoncé p.63."
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indice de forme : la clé est l'option la plus longue et la seule à double formulation (« … = مَجْمُوعُ أَطْوَالِ أَضْلَاعِهِ »).",
+      "preuve": "Longueurs d'options."
+    },
+    {
+      "lieu": "cours.md § 🔺 مُحِيطُ الْمُثَلَّثِ",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Formule « a + b + c » avec des lettres latines jamais définies dans un cours arabe de 4ème ; écrire « الضِّلْعُ الْأَوَّلُ + الضِّلْعُ الثَّانِي + الضِّلْعُ الثَّالِثُ ».",
+      "preuve": "Lecture."
+    }
+  ],
+  "verdict": "43/43 clés justes et diagnostics de distracteurs vérifiés au script ; à corriger : la figure du triangle du cours qui dément son exemple, l'énoncé « carré » d'un défi qui montre un rectangle, un piège sans objet (05#5) et la généralisation × n non enseignée."
 }

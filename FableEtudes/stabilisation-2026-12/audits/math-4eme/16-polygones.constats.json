@@ -1,197 +1,204 @@
 {
- "matiere": "math-4eme",
- "chapitre": "16-polygones",
- "questions_auditees": 35,
- "desaccords": 1,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "P1 : contradiction carré⊂rectangle / « المتقابلة فقط متساوية » ; figures du cours justes (rectangle 50×45, isocèle 71/71/90, équilatéral ≈ 53/53/50)",
-  "teste_donc_enseigne": "ok (sauf « شبه المنحرف » dans une explication)",
-  "clarte_pour_l_age": "ok ; « ورق مسطّر » impropre",
-  "fidelite_fiche": "P1 : classement des triangles par les côtés = 5ème, terminologie non officielle"
- },
- "constats": [
-  {
-   "lieu": "quiz.json#3",
-   "gravite": "P1",
-   "categorie": "distracteur-juste",
-   "constat": "La figure est un triangle rectangle ISOCÈLE : les deux côtés de l'angle droit mesurent exactement 48. L'option « مُتَسَاوِي السَّاقَيْنِ » est donc vraie elle aussi ; deux réponses défendables (un élève qui mesure à la règle la choisit à bon droit).",
-   "preuve": "Sommets (22,78), (22,30), (70,78) : |(22,78)(22,30)| = 48 ; |(22,78)(70,78)| = 48 ; hypoténuse 67,9 ; angles 90°, 45°, 45°. Correction : déplacer le 3ᵉ sommet en (82,78) → côtés 48, 60, 76,8 (rectangle non isocèle, l'angle droit et sa marque inchangés). La clé d reste seule juste.",
-   "correction": {
-    "champ": "prompt",
-    "avant": "<polygon points=\"22,78 22,30 70,78\"",
-    "apres": "<polygon points=\"22,78 22,30 82,78\""
-   }
+  "matiere": "math-4eme",
+  "chapitre": "16-polygones",
+  "questions_auditees": 35,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P1 : contradiction carré⊂rectangle / « المتقابلة فقط متساوية » ; figures du cours justes (rectangle 50×45, isocèle 71/71/90, équilatéral ≈ 53/53/50)",
+    "teste_donc_enseigne": "ok (sauf « شبه المنحرف » dans une explication)",
+    "clarte_pour_l_age": "ok ; « ورق مسطّر » impropre",
+    "fidelite_fiche": "P1 : classement des triangles par les côtés = 5ème, terminologie non officielle"
   },
-  {
-   "lieu": "exercices/05-entrainement.json#2",
-   "gravite": "P1",
-   "categorie": "ambigue",
-   "constat": "Figure contre clé : le triangle « كيفي » (côtés tous différents) a deux côtés de 60 et 60,8 — indiscernables à l'œil comme à la règle ; la figure montre en pratique un triangle isocèle. L'explication affirme « أضلاعه الثلاثة مختلفة », ce que la figure ne laisse pas voir. (L'isocèle n'étant pas proposé, la clé se trouve par élimination, mais la figure enseigne une lecture fausse.)",
-   "preuve": "Sommets (20,72), (80,72), (36,30) : 60,0 ; 60,83 ; 44,94 (écart 1,4 %). Correction : sommet en (30,28) → côtés 60,0 ; 66,6 ; 45,1, angles 77°, 41°, 62° (aucun droit, tous différents).",
-   "correction": {
-    "champ": "prompt",
-    "avant": "<polygon points=\"20,72 80,72 36,30\"",
-    "apres": "<polygon points=\"20,72 80,72 30,28\""
-   }
-  },
-  {
-   "lieu": "cours.md § 🔍 الْفَرْقُ بَيْنَ الْمُرَبَّعِ وَالْمُسْتَطِيلِ",
-   "gravite": "P1",
-   "categorie": "cours-faux",
-   "constat": "Règle contradictoire prise à la lettre : le cours (et la fiche : « relation carré⊂rectangle ») pose « كُلُّ مُرَبَّعٍ مُسْتَطِيلٌ », mais définit le rectangle par « الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ » (tableau, résumé, quiz#5, 05#4) et « الْمُسْتَطِيلُ ضِلْعَاهُ مُخْتَلِفَانِ ». Si seuls les côtés opposés sont égaux, un carré n'est pas un rectangle : l'élève reçoit les deux règles incompatibles, et 05-entrainement#6 (clé « كل مربع مستطيل ») contredit quiz#5 (clé « المستطيل المتقابلة فقط متساوية »).",
-   "preuve": "Carré : côtés opposés égaux ET 4 angles droits ⇒ rectangle ; « فقط » exclut ce cas. Fiche 4ème § المضلّعات, Bornes : « relation carré⊂rectangle ».",
-   "correction": [
+  "constats": [
     {
-     "champ": "cours.md",
-     "avant": "الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ (طُولٌ وَعَرْضٌ)",
-     "apres": "الْمُتَقَابِلَةُ مُتَسَاوِيَةٌ (طُولٌ وَعَرْضٌ)"
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "La figure est un triangle rectangle ISOCÈLE : les deux côtés de l'angle droit mesurent exactement 48. L'option « مُتَسَاوِي السَّاقَيْنِ » est donc vraie elle aussi ; deux réponses défendables (un élève qui mesure à la règle la choisit à bon droit).",
+      "preuve": "Sommets (22,78), (22,30), (70,78) : |(22,78)(22,30)| = 48 ; |(22,78)(70,78)| = 48 ; hypoténuse 67,9 ; angles 90°, 45°, 45°. Correction : déplacer le 3ᵉ sommet en (82,78) → côtés 48, 60, 76,8 (rectangle non isocèle, l'angle droit et sa marque inchangés). La clé d reste seule juste.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<polygon points=\"22,78 22,30 70,78\"",
+        "apres": "<polygon points=\"22,78 22,30 82,78\""
+      },
+      "suite": "corrigé"
     },
     {
-     "champ": "cours.md",
-     "avant": "> 🗡️ تَذَكَّرْ: الْمُسْتَطِيلُ ضِلْعَاهُ مُخْتَلِفَانِ (طُولٌ وَعَرْضٌ)، أَمَّا الْمُرَبَّعُ فَكُلُّ أَضْلَاعِهِ بِطُولٍ وَاحِدٍ.",
-     "apres": "> 🗡️ تَذَكَّرْ: الْمُسْتَطِيلُ يَكْفِيهِ أَنْ تَتَسَاوَى أَضْلَاعُهُ الْمُتَقَابِلَةُ (طُولٌ وَعَرْضٌ)، أَمَّا الْمُرَبَّعُ فَكُلُّ أَضْلَاعِهِ بِطُولٍ وَاحِدٍ."
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Figure contre clé : le triangle « كيفي » (côtés tous différents) a deux côtés de 60 et 60,8 — indiscernables à l'œil comme à la règle ; la figure montre en pratique un triangle isocèle. L'explication affirme « أضلاعه الثلاثة مختلفة », ce que la figure ne laisse pas voir. (L'isocèle n'étant pas proposé, la clé se trouve par élimination, mais la figure enseigne une lecture fausse.)",
+      "preuve": "Sommets (20,72), (80,72), (36,30) : 60,0 ; 60,83 ; 44,94 (écart 1,4 %). Correction : sommet en (30,28) → côtés 60,0 ; 66,6 ; 45,1, angles 77°, 41°, 62° (aucun droit, tous différents).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<polygon points=\"20,72 80,72 36,30\"",
+        "apres": "<polygon points=\"20,72 80,72 30,28\""
+      },
+      "suite": "corrigé"
     },
     {
-     "champ": "resume.md",
-     "avant": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ الْمُتَقَابِلَةُ فَقَطْ.",
-     "apres": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ يَكْفِيهِ تَسَاوِي الْمُتَقَابِلَةِ."
+      "lieu": "cours.md § 🔍 الْفَرْقُ بَيْنَ الْمُرَبَّعِ وَالْمُسْتَطِيلِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle contradictoire prise à la lettre : le cours (et la fiche : « relation carré⊂rectangle ») pose « كُلُّ مُرَبَّعٍ مُسْتَطِيلٌ », mais définit le rectangle par « الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ » (tableau, résumé, quiz#5, 05#4) et « الْمُسْتَطِيلُ ضِلْعَاهُ مُخْتَلِفَانِ ». Si seuls les côtés opposés sont égaux, un carré n'est pas un rectangle : l'élève reçoit les deux règles incompatibles, et 05-entrainement#6 (clé « كل مربع مستطيل ») contredit quiz#5 (clé « المستطيل المتقابلة فقط متساوية »).",
+      "preuve": "Carré : côtés opposés égaux ET 4 angles droits ⇒ rectangle ; « فقط » exclut ce cas. Fiche 4ème § المضلّعات, Bornes : « relation carré⊂rectangle ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ (طُولٌ وَعَرْضٌ)",
+          "apres": "الْمُتَقَابِلَةُ مُتَسَاوِيَةٌ (طُولٌ وَعَرْضٌ)"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ تَذَكَّرْ: الْمُسْتَطِيلُ ضِلْعَاهُ مُخْتَلِفَانِ (طُولٌ وَعَرْضٌ)، أَمَّا الْمُرَبَّعُ فَكُلُّ أَضْلَاعِهِ بِطُولٍ وَاحِدٍ.",
+          "apres": "> 🗡️ تَذَكَّرْ: الْمُسْتَطِيلُ يَكْفِيهِ أَنْ تَتَسَاوَى أَضْلَاعُهُ الْمُتَقَابِلَةُ (طُولٌ وَعَرْضٌ)، أَمَّا الْمُرَبَّعُ فَكُلُّ أَضْلَاعِهِ بِطُولٍ وَاحِدٍ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ الْمُتَقَابِلَةُ فَقَطْ.",
+          "apres": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ يَكْفِيهِ تَسَاوِي الْمُتَقَابِلَةِ."
+        },
+        {
+          "champ": "quiz.json#5 options.b.text",
+          "avant": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ",
+          "apres": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ يَكْفِيهِ تَسَاوِي الْمُتَقَابِلَةِ"
+        },
+        {
+          "champ": "quiz.json#5 explanation",
+          "avant": "أَمَّا الْمُسْتَطِيلُ فَالْأَضْلَاعُ الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ (طُولٌ وَعَرْضٌ).",
+          "apres": "أَمَّا الْمُسْتَطِيلُ فَيَكْفِيهِ أَنْ تَتَسَاوَى أَضْلَاعُهُ الْمُتَقَابِلَةُ (طُولٌ وَعَرْضٌ)؛ لِذَلِكَ كُلُّ مُرَبَّعٍ مُسْتَطِيلٌ."
+        }
+      ],
+      "suite": "corrigé"
     },
     {
-     "champ": "quiz.json#5 options.b.text",
-     "avant": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ",
-     "apres": "الْمُرَبَّعُ كُلُّ أَضْلَاعِهِ مُتَسَاوِيَةٌ، وَالْمُسْتَطِيلُ يَكْفِيهِ تَسَاوِي الْمُتَقَابِلَةِ"
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« شكل له 4 أضلاع متساوية و4 زوايا قائمة » : l'option « الْمُسْتَطِيلُ » est vraie aussi, puisque le chapitre enseigne et teste (05#6, 03#6) « كل مربع مستطيل ». L'explication justifie le rejet par la règle fausse « المتقابلة فقط متساوية ».",
+      "preuve": "Carré ⊂ rectangle (cours § الفرق, ligne « فَكُلُّ مُرَبَّعٍ مُسْتَطِيلٌ »). Demander le nom le plus précis rend la clé c seule juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "شَكْلٌ لَهُ 4 أَضْلَاعٍ مُتَسَاوِيَةٍ وَ4 زَوَايَا قَائِمَةٍ. مَا هُوَ؟",
+          "apres": "شَكْلٌ لَهُ 4 أَضْلَاعٍ مُتَسَاوِيَةٍ وَ4 زَوَايَا قَائِمَةٍ. مَا اسْمُهُ بِدِقَّةٍ؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْمُسْتَطِيلُ زَوَايَاهُ قَائِمَةٌ لَكِنَّ الْمُتَقَابِلَةَ فَقَطْ مُتَسَاوِيَةٌ.",
+          "apres": "هُوَ مُسْتَطِيلٌ أَيْضًا، لَكِنَّ اسْمَهُ الْأَدَقَّ الْمُرَبَّعُ لِأَنَّ كُلَّ أَضْلَاعِهِ مُتَسَاوِيَةٌ."
+        }
+      ],
+      "suite": "corrigé"
     },
     {
-     "champ": "quiz.json#5 explanation",
-     "avant": "أَمَّا الْمُسْتَطِيلُ فَالْأَضْلَاعُ الْمُتَقَابِلَةُ فَقَطْ مُتَسَاوِيَةٌ (طُولٌ وَعَرْضٌ).",
-     "apres": "أَمَّا الْمُسْتَطِيلُ فَيَكْفِيهِ أَنْ تَتَسَاوَى أَضْلَاعُهُ الْمُتَقَابِلَةُ (طُولٌ وَعَرْضٌ)؛ لِذَلِكَ كُلُّ مُرَبَّعٍ مُسْتَطِيلٌ."
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "Figure d'un carré (44 × 44, marques d'égalité, angle droit) avec l'option « الْمُسْتَطِيلُ » : vraie aussi selon « كل مربع مستطيل » enseigné dans le même chapitre.",
+      "preuve": "Même raisonnement que 05#4 ; rect 44×44 = carré, donc rectangle.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "مَا هَذَا الشَّكْلُ؟ <svg viewBox=\"0 0 100 100\"><rect x=\"28\" y=\"28\" width=\"44\"",
+        "apres": "مَا اسْمُ هَذَا الشَّكْلِ بِدِقَّةٍ؟ <svg viewBox=\"0 0 100 100\"><rect x=\"28\" y=\"28\" width=\"44\""
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔺 الْمُثَلَّثُ وَأَنْوَاعُهُ",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Classement des triangles par leurs côtés (isocèle, équilatéral, quelconque) : absent du programme 4ème (fiche : triangle/carré/rectangle et « زاوية قائمة » seulement), c'est le contenu de la 5ème (« classer les triangles par leurs côtés (متقايس الضّلعين، متقايس الأضلاع، عامّ) »). De plus la terminologie n'est pas l'officielle : « مُتَسَاوِي السَّاقَيْنِ / مُتَسَاوِي الْأَضْلَاعِ / كَيْفِيٌّ » au lieu de « متقايس الضّلعين / متقايس الأضلاع / عامّ ». Huit items en dépendent (quiz#3, 02-boss#1, #2, #6, 03#2, 04-defi#3, 05#2, et la définition de « الكيفي » qui exclut l'angle droit, non standard). Décision humaine : retirer (le triangle rectangle reste), ou garder en préfiguration ; s'il est gardé, au minimum la terminologie officielle ci-dessous.",
+      "preuve": "maths.md (4eme-base) § المضلّعات, Vocabulaire officiel : « مضلّع، مثلّث، مربّع، مستطيل، ضلع/أضلاع، رأس/رؤوس، زاوية قائمة، خاصيّة ». maths.md (5eme-base) l.199 et l.1300 (vocabulaire officiel 5ème).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **الْمُثَلَّثُ الْمُتَسَاوِي السَّاقَيْنِ**: لَهُ **ضِلْعَانِ مُتَسَاوِيَانِ**",
+          "apres": "- **الْمُثَلَّثُ الْمُتَقَايِسُ الضِّلْعَيْنِ**: لَهُ **ضِلْعَانِ مُتَقَايِسَانِ (مُتَسَاوِيَانِ)**"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **الْمُثَلَّثُ الْمُتَسَاوِي الْأَضْلَاعِ**: **أَضْلَاعُهُ الثَّلَاثَةُ مُتَسَاوِيَةٌ**",
+          "apres": "- **الْمُثَلَّثُ الْمُتَقَايِسُ الْأَضْلَاعِ**: **أَضْلَاعُهُ الثَّلَاثَةُ مُتَقَايِسَةٌ (مُتَسَاوِيَةٌ)**"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **الْمُثَلَّثُ الْكَيْفِيُّ (الْعَادِيُّ)**: أَضْلَاعُهُ الثَّلَاثَةُ **مُخْتَلِفَةٌ**، وَلَا زَاوِيَةَ قَائِمَةَ فِيهِ.",
+          "apres": "- **الْمُثَلَّثُ الْعَامُّ**: أَضْلَاعُهُ الثَّلَاثَةُ **مُخْتَلِفَةٌ**، وَلَا زَاوِيَةَ قَائِمَةَ فِيهِ."
+        }
+      ],
+      "suite": "reporté au propriétaire : écart avec la fiche 4ᵉ (« ⛔ mesure d'angle en degrés » ; classement des triangles par les côtés, niveau 5ᵉ, terminologie متقايس الضلعين / عامّ) — garder ou retirer relève d'une décision de programme, rien réécrit en session"
+    },
+    {
+      "lieu": "exercices/04-defi.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Énoncé agrammatical : « وَطُولُهُ 7 وَوَحْدَةُ عَرْضِهِ 7 أَيْضًا » (« et l'unité de sa largeur 7 ») n'a pas de sens ; en outre la longueur est sans unité. La parenthèse « (الطُّولُ = الْعَرْضُ) » donne la réponse, et seule la clé porte une justification entre parenthèses (indice de forme).",
+      "preuve": "Lecture littérale : وحدة عرضه = l'unité de sa largeur.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "وَطُولُهُ 7 وَوَحْدَةُ عَرْضِهِ 7 أَيْضًا (الطُّولُ = الْعَرْضُ). مَا هُوَ بِدِقَّةٍ؟",
+          "apres": "وَطُولُهُ 7 صم وَعَرْضُهُ 7 صم أَيْضًا. مَا هُوَ بِدِقَّةٍ؟"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "مُرَبَّعٌ (لِأَنَّ كُلَّ أَضْلَاعِهِ صَارَتْ مُتَسَاوِيَةً)",
+          "apres": "مُرَبَّعٌ"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📐 رَسْمُ الْمُضَلَّعَاتِ عَلَى الشَّبَكَةِ",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« وَرَقٍ مُسَطَّرٍ (شَبَكَةِ مُرَبَّعَاتٍ) » : le ورق مسطّر est le papier ligné (lignes seules) ; le papier quadrillé est « ورق مربّعات » / « الشّبكة » (vocabulaire officiel : شبكة، تربيعة). Même terme dans chapter.json (description).",
+      "preuve": "Fiche 4ème § الشّبكة : « التربيعة », « الشّبكة »."
+    },
+    {
+      "lieu": "exercices/02-boss.json#4 · exercices/04-defi.json#3 · exercices/04-defi.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indice de forme : la clé est la seule option longue portant sa justification (« ؛ المربع يلزمه تساوي كل الأضلاع », « (وزيادة) », « (لأن كل أضلاعه…) ») face à des distracteurs nus. 02-boss#4 : l'explication cite « شِبْهُ الْمُنْحَرِفِ », jamais enseigné.",
+      "preuve": "Comparaison des longueurs d'options ; grep « شبه المنحرف » dans cours.md : absent."
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« كَمْ رَأْسًا أَكْثَرُ لِلسُّدَاسِيِّ مِنَ الْمُثَلَّثِ؟ » : tournure calquée ; « بِكَمْ رَأْسًا يَزِيدُ السُّدَاسِيُّ عَلَى الْمُثَلَّثِ؟ ».",
+      "preuve": "Lecture."
+    },
+    {
+      "lieu": "exercices/04-defi.json (ensemble)",
+      "gravite": "P2",
+      "categorie": "niveau",
+      "constat": "Mission « défi ⭐⭐⭐⭐ » faite de rappels directs (defi#1, #2, #4 = 3 + 5, #6 = « entre 4 et 6 ») ; seuls #3 et #5 demandent un raisonnement. Rien de non enseigné, mais le palier annoncé n'est pas tenu.",
+      "preuve": "Relecture des six items."
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Point d'interrogation latin « ? » dans un énoncé arabe : « (عُدَّ أَضْلَاعَهُ)? » → « ؟ ».",
+      "preuve": "Lecture."
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« (طَبْعًا) » dans l'énoncé : registre familier inutile.",
+      "preuve": "Lecture."
+    },
+    {
+      "lieu": "cours.md (figures)",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Étiquettes arabes dans les SVG (« مضلّع (مغلق) », « قائم الزاوية »…) au lieu d'une légende.",
+      "preuve": "course-figures."
     }
-   ]
-  },
-  {
-   "lieu": "exercices/05-entrainement.json#4",
-   "gravite": "P1",
-   "categorie": "distracteur-juste",
-   "constat": "« شكل له 4 أضلاع متساوية و4 زوايا قائمة » : l'option « الْمُسْتَطِيلُ » est vraie aussi, puisque le chapitre enseigne et teste (05#6, 03#6) « كل مربع مستطيل ». L'explication justifie le rejet par la règle fausse « المتقابلة فقط متساوية ».",
-   "preuve": "Carré ⊂ rectangle (cours § الفرق, ligne « فَكُلُّ مُرَبَّعٍ مُسْتَطِيلٌ »). Demander le nom le plus précis rend la clé c seule juste.",
-   "correction": [
-    {
-     "champ": "prompt",
-     "avant": "شَكْلٌ لَهُ 4 أَضْلَاعٍ مُتَسَاوِيَةٍ وَ4 زَوَايَا قَائِمَةٍ. مَا هُوَ؟",
-     "apres": "شَكْلٌ لَهُ 4 أَضْلَاعٍ مُتَسَاوِيَةٍ وَ4 زَوَايَا قَائِمَةٍ. مَا اسْمُهُ بِدِقَّةٍ؟"
-    },
-    {
-     "champ": "explanation",
-     "avant": "الْمُسْتَطِيلُ زَوَايَاهُ قَائِمَةٌ لَكِنَّ الْمُتَقَابِلَةَ فَقَطْ مُتَسَاوِيَةٌ.",
-     "apres": "هُوَ مُسْتَطِيلٌ أَيْضًا، لَكِنَّ اسْمَهُ الْأَدَقَّ الْمُرَبَّعُ لِأَنَّ كُلَّ أَضْلَاعِهِ مُتَسَاوِيَةٌ."
-    }
-   ]
-  },
-  {
-   "lieu": "exercices/01-pratique.json#4",
-   "gravite": "P1",
-   "categorie": "distracteur-juste",
-   "constat": "Figure d'un carré (44 × 44, marques d'égalité, angle droit) avec l'option « الْمُسْتَطِيلُ » : vraie aussi selon « كل مربع مستطيل » enseigné dans le même chapitre.",
-   "preuve": "Même raisonnement que 05#4 ; rect 44×44 = carré, donc rectangle.",
-   "correction": {
-    "champ": "prompt",
-    "avant": "مَا هَذَا الشَّكْلُ؟ <svg viewBox=\"0 0 100 100\"><rect x=\"28\" y=\"28\" width=\"44\"",
-    "apres": "مَا اسْمُ هَذَا الشَّكْلِ بِدِقَّةٍ؟ <svg viewBox=\"0 0 100 100\"><rect x=\"28\" y=\"28\" width=\"44\""
-   }
-  },
-  {
-   "lieu": "cours.md § 🔺 الْمُثَلَّثُ وَأَنْوَاعُهُ",
-   "gravite": "P1",
-   "categorie": "hors-programme",
-   "constat": "Classement des triangles par leurs côtés (isocèle, équilatéral, quelconque) : absent du programme 4ème (fiche : triangle/carré/rectangle et « زاوية قائمة » seulement), c'est le contenu de la 5ème (« classer les triangles par leurs côtés (متقايس الضّلعين، متقايس الأضلاع، عامّ) »). De plus la terminologie n'est pas l'officielle : « مُتَسَاوِي السَّاقَيْنِ / مُتَسَاوِي الْأَضْلَاعِ / كَيْفِيٌّ » au lieu de « متقايس الضّلعين / متقايس الأضلاع / عامّ ». Huit items en dépendent (quiz#3, 02-boss#1, #2, #6, 03#2, 04-defi#3, 05#2, et la définition de « الكيفي » qui exclut l'angle droit, non standard). Décision humaine : retirer (le triangle rectangle reste), ou garder en préfiguration ; s'il est gardé, au minimum la terminologie officielle ci-dessous.",
-   "preuve": "maths.md (4eme-base) § المضلّعات, Vocabulaire officiel : « مضلّع، مثلّث، مربّع، مستطيل، ضلع/أضلاع، رأس/رؤوس، زاوية قائمة، خاصيّة ». maths.md (5eme-base) l.199 et l.1300 (vocabulaire officiel 5ème).",
-   "correction": [
-    {
-     "champ": "cours.md",
-     "avant": "- **الْمُثَلَّثُ الْمُتَسَاوِي السَّاقَيْنِ**: لَهُ **ضِلْعَانِ مُتَسَاوِيَانِ**",
-     "apres": "- **الْمُثَلَّثُ الْمُتَقَايِسُ الضِّلْعَيْنِ**: لَهُ **ضِلْعَانِ مُتَقَايِسَانِ (مُتَسَاوِيَانِ)**"
-    },
-    {
-     "champ": "cours.md",
-     "avant": "- **الْمُثَلَّثُ الْمُتَسَاوِي الْأَضْلَاعِ**: **أَضْلَاعُهُ الثَّلَاثَةُ مُتَسَاوِيَةٌ**",
-     "apres": "- **الْمُثَلَّثُ الْمُتَقَايِسُ الْأَضْلَاعِ**: **أَضْلَاعُهُ الثَّلَاثَةُ مُتَقَايِسَةٌ (مُتَسَاوِيَةٌ)**"
-    },
-    {
-     "champ": "cours.md",
-     "avant": "- **الْمُثَلَّثُ الْكَيْفِيُّ (الْعَادِيُّ)**: أَضْلَاعُهُ الثَّلَاثَةُ **مُخْتَلِفَةٌ**، وَلَا زَاوِيَةَ قَائِمَةَ فِيهِ.",
-     "apres": "- **الْمُثَلَّثُ الْعَامُّ**: أَضْلَاعُهُ الثَّلَاثَةُ **مُخْتَلِفَةٌ**، وَلَا زَاوِيَةَ قَائِمَةَ فِيهِ."
-    }
-   ]
-  },
-  {
-   "lieu": "exercices/04-defi.json#5",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Énoncé agrammatical : « وَطُولُهُ 7 وَوَحْدَةُ عَرْضِهِ 7 أَيْضًا » (« et l'unité de sa largeur 7 ») n'a pas de sens ; en outre la longueur est sans unité. La parenthèse « (الطُّولُ = الْعَرْضُ) » donne la réponse, et seule la clé porte une justification entre parenthèses (indice de forme).",
-   "preuve": "Lecture littérale : وحدة عرضه = l'unité de sa largeur.",
-   "correction": [
-    {
-     "champ": "prompt",
-     "avant": "وَطُولُهُ 7 وَوَحْدَةُ عَرْضِهِ 7 أَيْضًا (الطُّولُ = الْعَرْضُ). مَا هُوَ بِدِقَّةٍ؟",
-     "apres": "وَطُولُهُ 7 صم وَعَرْضُهُ 7 صم أَيْضًا. مَا هُوَ بِدِقَّةٍ؟"
-    },
-    {
-     "champ": "options.c.text",
-     "avant": "مُرَبَّعٌ (لِأَنَّ كُلَّ أَضْلَاعِهِ صَارَتْ مُتَسَاوِيَةً)",
-     "apres": "مُرَبَّعٌ"
-    }
-   ]
-  },
-  {
-   "lieu": "cours.md § 📐 رَسْمُ الْمُضَلَّعَاتِ عَلَى الشَّبَكَةِ",
-   "gravite": "P2",
-   "categorie": "langue",
-   "constat": "« وَرَقٍ مُسَطَّرٍ (شَبَكَةِ مُرَبَّعَاتٍ) » : le ورق مسطّر est le papier ligné (lignes seules) ; le papier quadrillé est « ورق مربّعات » / « الشّبكة » (vocabulaire officiel : شبكة، تربيعة). Même terme dans chapter.json (description).",
-   "preuve": "Fiche 4ème § الشّبكة : « التربيعة », « الشّبكة »."
-  },
-  {
-   "lieu": "exercices/02-boss.json#4 · exercices/04-defi.json#3 · exercices/04-defi.json#5",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Indice de forme : la clé est la seule option longue portant sa justification (« ؛ المربع يلزمه تساوي كل الأضلاع », « (وزيادة) », « (لأن كل أضلاعه…) ») face à des distracteurs nus. 02-boss#4 : l'explication cite « شِبْهُ الْمُنْحَرِفِ », jamais enseigné.",
-   "preuve": "Comparaison des longueurs d'options ; grep « شبه المنحرف » dans cours.md : absent."
-  },
-  {
-   "lieu": "exercices/02-boss.json#5",
-   "gravite": "P2",
-   "categorie": "langue",
-   "constat": "« كَمْ رَأْسًا أَكْثَرُ لِلسُّدَاسِيِّ مِنَ الْمُثَلَّثِ؟ » : tournure calquée ; « بِكَمْ رَأْسًا يَزِيدُ السُّدَاسِيُّ عَلَى الْمُثَلَّثِ؟ ».",
-   "preuve": "Lecture."
-  },
-  {
-   "lieu": "exercices/04-defi.json (ensemble)",
-   "gravite": "P2",
-   "categorie": "niveau",
-   "constat": "Mission « défi ⭐⭐⭐⭐ » faite de rappels directs (defi#1, #2, #4 = 3 + 5, #6 = « entre 4 et 6 ») ; seuls #3 et #5 demandent un raisonnement. Rien de non enseigné, mais le palier annoncé n'est pas tenu.",
-   "preuve": "Relecture des six items."
-  },
-  {
-   "lieu": "exercices/05-entrainement.json#1",
-   "gravite": "P3",
-   "categorie": "forme",
-   "constat": "Point d'interrogation latin « ? » dans un énoncé arabe : « (عُدَّ أَضْلَاعَهُ)? » → « ؟ ».",
-   "preuve": "Lecture."
-  },
-  {
-   "lieu": "exercices/04-defi.json#6",
-   "gravite": "P3",
-   "categorie": "style",
-   "constat": "« (طَبْعًا) » dans l'énoncé : registre familier inutile.",
-   "preuve": "Lecture."
-  },
-  {
-   "lieu": "cours.md (figures)",
-   "gravite": "P3",
-   "categorie": "forme",
-   "constat": "Étiquettes arabes dans les SVG (« مضلّع (مغلق) », « قائم الزاوية »…) au lieu d'une légende.",
-   "preuve": "course-figures."
-  }
- ],
- "verdict": "Clés justes sauf quiz#3 dont la figure (rectangle isocèle exact) rend un distracteur vrai ; le chapitre enseigne à la fois « tout carré est un rectangle » et « le rectangle n'a que ses côtés opposés égaux », d'où deux distracteurs justes, et déborde sur le classement des triangles de 5ème."
+  ],
+  "verdict": "Clés justes sauf quiz#3 dont la figure (rectangle isocèle exact) rend un distracteur vrai ; le chapitre enseigne à la fois « tout carré est un rectangle » et « le rectangle n'a que ses côtés opposés égaux », d'où deux distracteurs justes, et déborde sur le classement des triangles de 5ème."
 }
