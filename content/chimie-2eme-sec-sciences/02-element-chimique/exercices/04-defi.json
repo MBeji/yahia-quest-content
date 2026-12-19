@@ -1,0 +1,145 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des isotopes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève calcule la masse molaire du cuivre à partir de ses isotopes, cuivre 63 (69,17 %) et cuivre 65 (30,83 %), en prenant leurs nombres de masse pour masses molaires. Il trouve 63,62 g·mol⁻¹, alors que la valeur tabulée est 63,55 g·mol⁻¹. D'où vient l'écart ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des nombres de masse pris au lieu des masses réelles des isotopes"
+        },
+        {
+          "id": "b",
+          "text": "D'un troisième isotope du cuivre naturel, oublié dans le calcul"
+        },
+        {
+          "id": "c",
+          "text": "Des propriétés chimiques différentes du cuivre 63 et du cuivre 65",
+          "misconceptionTag": "phys.elem.isotopes-chimie-differente"
+        },
+        {
+          "id": "d",
+          "text": "D'une moyenne pondérée employée là où il fallait une moyenne simple",
+          "misconceptionTag": "phys.elem.moyenne-non-ponderee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le cuivre naturel n'a que deux isotopes ; leurs masses molaires réelles valent environ 62,93 et 64,93 g·mol⁻¹, un peu moins que 63 et 65. Le calcul avec les nombres de masse surestime donc la moyenne : (69,17 × 62,93 + 30,83 × 64,93) / 100 ≈ 63,55 g·mol⁻¹ ✓. Une moyenne simple donnerait 64, encore plus loin, et les propriétés chimiques des isotopes, identiques, n'interviennent pas dans une masse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On chauffe 6,35 g de cuivre dans le dioxygène jusqu'à le transformer entièrement en oxyde de cuivre (II) : 2 Cu + O₂ → 2 CuO. On chauffe ensuite tout cet oxyde avec un excès de carbone : 2 CuO + C → 2 Cu + CO₂, réaction totale. Quelle masse de cuivre obtient-on à la fin ? Données : M(Cu) = 63,5 g·mol⁻¹ ; M(O) = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,18 g"
+        },
+        {
+          "id": "b",
+          "text": "6,35 g"
+        },
+        {
+          "id": "c",
+          "text": "7,95 g",
+          "misconceptionTag": "phys.anorg.masse-produit-prise-pour-element"
+        },
+        {
+          "id": "d",
+          "text": "12,70 g"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'élément cuivre se conserve à chaque étape : 6,35 / 63,5 = 0,100 mol d'atomes Cu deviennent 0,100 mol de CuO, puis de nouveau 0,100 mol de Cu, soit 6,35 g ✓. 7,95 g est la masse de l'oxyde, 0,100 × 79,5, qui contient aussi l'oxygène. Les coefficients 2 figurent des deux côtés de chaque équation : ils ne doublent ni ne divisent par deux la quantité de cuivre, d'où l'erreur de 12,70 g ou de 3,18 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On considère trois entités : X = ³⁷₁₇Cl⁻, Y = ³⁵₁₇Cl et W = ³⁴₁₆S²⁻. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X et Y appartiennent au même élément"
+        },
+        {
+          "id": "b",
+          "text": "X et Y ont le même nombre d'électrons"
+        },
+        {
+          "id": "c",
+          "text": "X et W ont le même nombre d'électrons"
+        },
+        {
+          "id": "d",
+          "text": "Y et W sont des isotopes"
+        },
+        {
+          "id": "e",
+          "text": "Y et W ont le même nombre de neutrons"
+        },
+        {
+          "id": "f",
+          "text": "X et Y ont des noyaux de même composition"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "X : 17 protons, 20 neutrons, 18 électrons ; Y : 17 protons, 18 neutrons, 17 électrons ; W : 16 protons, 18 neutrons, 18 électrons. X et Y ont le même Z, donc le même élément ✓ ; X et W ont 18 électrons chacun ✓ ; Y et W ont 18 neutrons chacun ✓. Mais Y et W n'ont pas le même Z : ce ne sont pas des isotopes, malgré leurs neutrons communs ; X et Y diffèrent par leurs électrons (18 et 17) et par leurs neutrons (20 et 18).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec mp = mn = 1,67·10⁻²⁷ kg et 𝒩 = 6,02·10²³ mol⁻¹, calculer la masse d'une mole d'atomes de chlore 37, ³⁷₁₇Cl, en g·mol⁻¹, arrondie au dixième. On néglige la masse des électrons.",
+      "answerKey": {
+        "value": 37.2,
+        "tolerance": 0.1,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Le noyau compte A = 37 nucléons de masse 1,67·10⁻²⁷ kg chacun : M = 𝒩 × 37 × mp = 6,02·10²³ × 37 × 1,67·10⁻²⁷ = 3,72·10⁻² kg·mol⁻¹, soit 37,2 g·mol⁻¹ ✓. Compter les seuls 17 protons donnerait 17,1 g·mol⁻¹, et les seuls 20 neutrons 20,1 g·mol⁻¹ : la masse vient de tous les nucléons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle masse de deutérium ²₁H contient 1,0 kg d'eau lourde D₂O ? Données : M(²₁H) = 2 g·mol⁻¹ ; M(¹⁶₈O) = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 g",
+          "misconceptionTag": "phys.chim.indice-ignore"
+        },
+        {
+          "id": "b",
+          "text": "111 g",
+          "misconceptionTag": "phys.elem.isotopes-difference-mal-placee"
+        },
+        {
+          "id": "c",
+          "text": "200 g"
+        },
+        {
+          "id": "d",
+          "text": "222 g",
+          "misconceptionTag": "phys.elem.isotopes-difference-mal-placee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M(D₂O) = 2 × 2 + 16 = 20 g·mol⁻¹, donc 1000 / 20 = 50 mol de D₂O. Chaque molécule contient 2 atomes de deutérium : 100 mol, soit 100 × 2 = 200 g ✓. Avec 18 g·mol⁻¹, la masse molaire de l'eau ordinaire, on oublie le neutron de chaque deutérium et l'on trouve 111 g ou 222 g ; avec un seul atome par molécule, on trouve 100 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon d'hydrogène enrichi contient 90 % d'atomes ¹₁H et 10 % d'atomes de deutérium ²₁H, sans tritium ³₁H. On en fait de l'eau avec de l'oxygène 16. En prenant pour masse molaire de chaque isotope son nombre de masse, quelle est la masse molaire moyenne de cette eau, en g·mol⁻¹, arrondie au dixième ?",
+      "answerKey": {
+        "value": 18.2,
+        "tolerance": 0.05,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "D'abord la masse molaire atomique de cet hydrogène : (90 × 1 + 10 × 2) / 100 = 1,1 g·mol⁻¹. Une molécule d'eau contient deux atomes d'hydrogène et un atome d'oxygène : M = 2 × 1,1 + 16 = 18,2 g·mol⁻¹ ✓. Oublier le deutérium donnerait 18,0, et prendre la moyenne simple de 1 et 2 pour l'hydrogène donnerait 2 × 1,5 + 16 = 19,0 g·mol⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

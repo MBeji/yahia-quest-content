@@ -1,0 +1,148 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des couches",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un ion X²⁺ a pour formule électronique (K)²(L)⁸. Quel est le nombre de charge Z de l'atome X ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "L'ion compte 2 + 8 = 10 électrons. Un ion X²⁺ a perdu 2 électrons : l'atome X en avait donc 10 + 2 = 12, et comme l'atome est neutre, Z = 12 ✓ (c'est le magnésium). Le piège : retrancher la charge (10 − 2 = 8), comme pour un ion négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'atome de chlore a pour nombre de charge Z = 17. Que peut-on dire de la structure électronique de l'ion chlorure Cl⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est (K)²(L)⁸(M)⁸, la même que celle de l'atome d'argon (Z = 18)"
+        },
+        {
+          "id": "b",
+          "text": "Elle est (K)²(L)⁸(M)⁷, la même que celle de l'atome de chlore (Z = 17)",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "c",
+          "text": "Elle est (K)²(L)⁸(M)⁶, la même que celle de l'atome de soufre (Z = 16)",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "Elle est (K)²(L)⁸(M)⁸, la même que celle de l'ion sodium Na⁺ (Z = 11)",
+          "misconceptionTag": "phys.couche.meme-valence-meme-structure"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cl⁻ a gagné 1 électron : il en possède 17 + 1 = 18, répartis en 2, 8 et 8, soit (K)²(L)⁸(M)⁸, la structure de l'atome d'argon qui a lui aussi 18 électrons ✓. Garder (K)²(L)⁸(M)⁷, c'est oublier l'électron gagné ; (K)²(L)⁸(M)⁶ retranche cet électron au lieu de l'ajouter. Enfin, Na⁺ n'a que 11 − 1 = 10 électrons, (K)²(L)⁸ : les deux ions portent 8 électrons sur leur couche externe, mais ce n'est pas la même couche, donc pas la même structure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atome possède 3 électrons de valence, situés sur sa couche M. Quel est son nombre de charge Z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "5",
+          "misconceptionTag": "phys.couche.meme-valence-meme-structure"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "23",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La couche M n'est occupée qu'une fois K et L saturées : l'atome a donc 2 électrons sur K, 8 sur L et 3 sur M, soit 2 + 8 + 3 = 13 électrons et Z = 13 ✓ (c'est l'aluminium). 3 ne compte que la couche externe ; 5 est le Z du bore, qui a aussi 3 électrons de valence mais sur la couche L ; 23 suppose que L peut contenir 18 électrons, capacité de la couche M.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher tous les ions qui ont la même structure électronique que l'ion sodium Na⁺ (Z = 11).",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion fluorure F⁻ (Z = 9)"
+        },
+        {
+          "id": "b",
+          "text": "L'ion chlorure Cl⁻ (Z = 17)"
+        },
+        {
+          "id": "c",
+          "text": "L'ion magnésium Mg²⁺ (Z = 12)"
+        },
+        {
+          "id": "d",
+          "text": "L'ion lithium Li⁺ (Z = 3)"
+        },
+        {
+          "id": "e",
+          "text": "L'ion oxyde O²⁻ (Z = 8)"
+        },
+        {
+          "id": "f",
+          "text": "L'ion potassium K⁺ (Z = 19)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Na⁺ possède 11 − 1 = 10 électrons, (K)²(L)⁸. F⁻ en a 9 + 1 = 10, Mg²⁺ 12 − 2 = 10 et O²⁻ 8 + 2 = 10 : même structure (K)²(L)⁸ ✓. Cl⁻ (17 + 1 = 18) et K⁺ (19 − 1 = 18) ont (K)²(L)⁸(M)⁸ ; Li⁺ (3 − 1 = 2) a (K)². Porter une seule charge positive, comme Li⁺ ou K⁺, ne suffit pas : c'est le nombre d'électrons qui compte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'atome de chlore a pour nombre de charge Z = 17. Sur le schéma de ses couches, dessiné selon la convention du cours (quatre électrons seuls d'abord, puis des doublets), combien de doublets porte sa couche externe ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les 17 électrons se répartissent en (K)²(L)⁸(M)⁷ : la couche externe M porte 7 électrons. Sur le schéma, les quatre premiers sont dessinés seuls, puis chacun des trois suivants forme un doublet avec un célibataire : 3 doublets et 1 électron célibataire, soit 2 × 3 + 1 = 7 ✓. Le piège : répondre 7, le nombre d'électrons de la couche externe, ou 1, le nombre d'électrons célibataires.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le schéma représente la structure électronique d'un ion X⁻, issu d'un atome X par gain d'un électron. Quel est le nombre de charge Z de l'atome X ?<svg viewBox=\"0 0 180 146\"><title>Schéma des couches électroniques d'un ion</title><path d=\"M38 126 H158\" stroke=\"#0f172a\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"22\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">K</text><circle cx=\"93.5\" cy=\"117\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"102.5\" cy=\"117\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M38 78 H158\" stroke=\"#0f172a\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"22\" y=\"83\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><circle cx=\"54.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"63.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"80.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"89.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"106.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"115.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"132.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"141.5\" cy=\"69\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M38 30 H158\" stroke=\"#0f172a\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"22\" y=\"35\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"54.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"63.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"80.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"89.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"106.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"115.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"132.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"141.5\" cy=\"21\" r=\"3.6\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "8",
+          "misconceptionTag": "phys.couche.doublet-compte-un"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "18",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "19",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compte les électrons de l'ion, un doublet valant 2 : K porte 1 doublet (2), L 4 doublets (8), M 4 doublets (8), soit 18 électrons. L'ion X⁻ a gagné 1 électron : l'atome X en avait 18 − 1 = 17, donc Z = 17 ✓ (c'est le chlore). 18 oublie l'électron gagné, 19 l'ajoute au lieu de le retrancher, et 8 vient de compter chaque doublet comme un seul électron (9 − 1).",
+      "difficulty": 3
+    }
+  ]
+}

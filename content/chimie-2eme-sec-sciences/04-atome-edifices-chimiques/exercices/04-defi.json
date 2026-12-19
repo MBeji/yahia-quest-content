@@ -1,0 +1,136 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'architecte des édifices chimiques",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève propose pour le dioxygène O₂ une liaison simple O–O et trois doublets non liants sur chaque atome. Que faut-il lui répondre ? (O : Z = 8)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa proposition compte 7 doublets alors que O₂ n'en a que 6"
+        },
+        {
+          "id": "b",
+          "text": "Sa proposition est juste, car chaque oxygène est entouré de 8 électrons",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        },
+        {
+          "id": "c",
+          "text": "Chaque oxygène n'y a que 6 électrons : il lui manque un doublet non liant",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "L'oxygène doit former 6 liaisons, une par électron de valence",
+          "misconceptionTag": "phys.edif.liaisons-egales-electrons-valence"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "nₜ = 2 × 6 = 12 électrons, soit 6 doublets. La proposition en place 1 + 3 + 3 = 7, soit 14 électrons : deux de trop ✓. Chaque oxygène y paraît bien entouré de 2 + 6 = 8 électrons, mais l'octet ne suffit pas : le total doit aussi être respecté. Avec 6 doublets, seule la double liaison O=O, avec 2 doublets non liants par atome, convient ; et l'oxygène forme 8 − 6 = 2 liaisons, pas 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans PCl₅, le phosphore (Z = 15) est lié à cinq atomes de chlore par des liaisons simples. De combien d'électrons est-il entouré, et qu'en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 électrons : il en manque 3 au phosphore pour l'octet",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "10 électrons : la règle de l'octet n'est pas vérifiée"
+        },
+        {
+          "id": "c",
+          "text": "8 électrons : la règle de l'octet est vérifiée",
+          "misconceptionTag": "phys.edif.octet-toujours-verifie"
+        },
+        {
+          "id": "d",
+          "text": "15 électrons : la règle de l'octet n'est pas vérifiée",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque liaison simple P–Cl apporte au phosphore ses 2 électrons : 5 × 2 = 10 électrons ✓, au-delà de l'octet. PCl₅ fait partie des exceptions au modèle de Lewis. Compter un électron par liaison donne 5 ; ajouter les 5 électrons de valence du phosphore aux 10 électrons des liaisons les compte deux fois ; et supposer l'octet parce que la molécule existe, c'est oublier que le modèle a des limites.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une molécule diatomique X₂ vérifie la règle de l'octet : ses deux atomes sont unis par une triple liaison, et chacun porte un doublet non liant. Combien d'électrons de valence possède un atome X ? Répondre par un nombre entier.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Chaque atome engage 3 électrons dans la triple liaison et en garde 2 dans son doublet non liant : p = 3 + 2 = 5 ✓. Contrôle par n = 8 − p : 3 liaisons, donc p = 5 ; et autour de chaque X, 6 + 2 = 8 électrons. C'est l'azote, N≡N. Le piège : compter pour un seul atome les 6 électrons de la triple liaison, ce qui donne 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le chlorure d'ammonium NH₄Cl est un composé ionique. Quelle affirmation le décrit correctement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est formé d'ions NH₄⁺ et Cl⁻ ; dans NH₄⁺, l'azote porte encore un doublet non liant",
+          "misconceptionTag": "phys.edif.fixation-h-plus-mal-decrite"
+        },
+        {
+          "id": "b",
+          "text": "C'est une molécule où l'azote est lié aux quatre H et au chlore par des liaisons covalentes",
+          "misconceptionTag": "phys.edif.compose-ionique-pris-pour-molecule"
+        },
+        {
+          "id": "c",
+          "text": "Il est formé d'ions N³⁻, H⁺ et Cl⁻ unis uniquement par des liaisons ioniques",
+          "misconceptionTag": "phys.edif.polaire-pris-pour-ionique"
+        },
+        {
+          "id": "d",
+          "text": "Il est formé d'ions NH₄⁺ et Cl⁻ ; dans NH₄⁺, les quatre liaisons N–H sont covalentes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "NH₄Cl est un assemblage d'ions ammonium NH₄⁺ et chlorure Cl⁻ unis par la liaison ionique. Dans NH₄⁺, l'azote a fixé H⁺ sur son doublet non liant : il a 4 liaisons covalentes N–H et plus aucun doublet non liant ✓. Un même composé réunit donc les deux types de liaison. Il ne contient pas de molécule NH₄Cl, et ses liaisons N–H sont des doublets mis en commun, pas des attractions entre ions N³⁻ et H⁺.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un composé ionique a pour formule statistique X₂O₃, et l'oxygène y est présent sous forme d'ions oxyde O²⁻. Combien de charges élémentaires positives porte l'ion de X ? Répondre par un nombre entier.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les trois ions O²⁻ portent 3 × (−2) = −6. La neutralité impose +6 pour les deux ions de X, soit +3 chacun : X³⁺ ✓, comme Al³⁺ dans l'oxyde d'aluminium Al₂O₃. Le piège : lire l'indice 2 de X comme sa charge.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'atome A a pour numéro atomique Z = 9 et l'atome B Z = 11 ; A est plus électronégatif que l'hydrogène. A forme avec l'hydrogène le composé HA, et avec B le composé BA. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HA et BA sont deux molécules à liaison covalente dissymétrique",
+          "misconceptionTag": "phys.edif.compose-ionique-pris-pour-molecule"
+        },
+        {
+          "id": "b",
+          "text": "HA est un cristal d'ions H⁺ et A⁻, comme BA est un cristal d'ions B⁺ et A⁻",
+          "misconceptionTag": "phys.edif.polaire-pris-pour-ionique"
+        },
+        {
+          "id": "c",
+          "text": "HA est une molécule à liaison polarisée δ+ H–A δ− ; BA est un cristal d'ions B⁺ et A⁻"
+        },
+        {
+          "id": "d",
+          "text": "HA est une molécule à liaison polarisée δ+ H–A δ− ; BA est un cristal d'ions B⁻ et A⁺",
+          "misconceptionTag": "phys.elec.exces-defaut-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A (Z = 9), (K)²(L)⁷, gagne 1 électron et donne A⁻ ; B (Z = 11), (K)²(L)⁸(M)¹, en perd 1 et donne B⁺. BA est donc un composé ionique, cristal d'ions B⁺ et A⁻ ✓. Avec l'hydrogène, A met en commun un doublet : HA est une molécule, et comme A est plus électronégatif, sa liaison est polarisée, δ+ H–A δ−, sans ions H⁺ ni A⁻ (δ < 1). Inverser les charges de BA donnerait une charge négative à B, qui perd pourtant un électron.",
+      "difficulty": 3
+    }
+  ]
+}

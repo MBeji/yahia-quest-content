@@ -1,0 +1,148 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître du cortège électronique",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on l'état d'un atome dont la répartition des électrons respecte les deux règles de remplissage ? Réponds en deux mots.",
+      "answerKey": {
+        "text": "état fondamental"
+      },
+      "acceptedAnswers": [
+        "fondamental",
+        "état le plus stable"
+      ],
+      "explanation": "Quand chaque couche contient au plus 2n² électrons et que K, L puis M sont remplies dans cet ordre, l'atome est dans son état fondamental ✓, son état le plus stable.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'ion calcium Ca²⁺ provient de l'atome de calcium (Z = 20). Selon la définition du cours, une couche de rang n est saturée quand elle contient 2n² électrons. Quelles couches de l'ion Ca²⁺ sont saturées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La couche K seulement"
+        },
+        {
+          "id": "b",
+          "text": "Les couches K et L seulement"
+        },
+        {
+          "id": "c",
+          "text": "Les couches K, L et M",
+          "misconceptionTag": "phys.couche.saturee-a-huit"
+        },
+        {
+          "id": "d",
+          "text": "Aucune, car l'ion a perdu deux électrons"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ca²⁺ a perdu 2 électrons : il en possède 20 − 2 = 18, répartis en (K)²(L)⁸(M)⁸. K contient 2 électrons, son maximum 2 × 1² ; L en contient 8, son maximum 2 × 2² : toutes deux sont saturées ✓. M n'en contient que 8 alors que son maximum est 2 × 3² = 18 : elle n'est pas saturée. Le piège courant : appliquer ici le sens « saturée à 8 » que certains exercices donnent à la couche M (pour Z ≤ 18, elle ne reçoit jamais plus de 8 électrons) ; l'énoncé demande la définition 2n², et M n'est saturée qu'à 18.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ion X³⁺ possède autant d'électrons que l'ion fluorure F⁻ (le fluor a Z = 9). Quel est le nombre de charge Z de l'atome X ?",
+      "answerKey": {
+        "value": 13
+      },
+      "explanation": "F⁻ a gagné 1 électron : il en possède 9 + 1 = 10. L'ion X³⁺ en a donc aussi 10 ; ayant perdu 3 électrons, l'atome X en avait 10 + 3 = 13, et Z = 13 ✓ (c'est l'aluminium). Le piège : retrancher la charge de X³⁺ (10 − 3 = 7), ou oublier l'électron gagné par F⁻ (9 + 3 = 12).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un atome A possède 2 électrons de valence sur sa couche L ; un atome B possède 2 électrons de valence sur sa couche M. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et B ont la même structure électronique, puisqu'ils ont autant d'électrons de valence",
+          "misconceptionTag": "phys.couche.meme-valence-meme-structure"
+        },
+        {
+          "id": "b",
+          "text": "A a pour nombre de charge Z = 2 et B a pour nombre de charge Z = 10"
+        },
+        {
+          "id": "c",
+          "text": "A a pour nombre de charge Z = 4 et B a pour nombre de charge Z = 22",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        },
+        {
+          "id": "d",
+          "text": "A a pour nombre de charge Z = 4 et B a pour nombre de charge Z = 12"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour occuper L, A a d'abord saturé K : (K)²(L)², soit Z = 2 + 2 = 4. Pour occuper M, B a saturé K et L : (K)²(L)⁸(M)², soit Z = 2 + 8 + 2 = 12 ✓. Oublier la couche K donne 2 et 10 ; donner 18 électrons à L donne 22. Enfin, A et B ont autant d'électrons de valence, mais pas la même structure.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un atome de nombre de charge Z ≤ 18 possède un seul électron de valence. Cocher toutes les valeurs possibles de Z.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        },
+        {
+          "id": "e",
+          "text": "11"
+        },
+        {
+          "id": "f",
+          "text": "13"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Un seul électron sur la couche externe : (K)¹ pour Z = 1 (hydrogène, dont K est la seule couche, donc la couche externe), (K)²(L)¹ pour Z = 3 et (K)²(L)⁸(M)¹ pour Z = 11 ✓. Z = 2 donne (K)², 2 électrons de valence ; Z = 9 donne (K)²(L)⁷, 7 électrons ; Z = 13 donne (K)²(L)⁸(M)³, 3 électrons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un ion X³⁻ a la même structure électronique que l'atome d'argon (Z = 18). Quelle est la structure électronique de l'atome X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)²(L)⁸(M)⁸",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "b",
+          "text": "(K)²(L)⁸(M)⁶"
+        },
+        {
+          "id": "c",
+          "text": "(K)²(L)⁸(M)⁵"
+        },
+        {
+          "id": "d",
+          "text": "(K)²(L)⁸(M)¹¹",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ion X³⁻ possède 18 électrons, comme l'argon. Il en a gagné 3 : l'atome X en a 18 − 3 = 15, répartis en (K)²(L)⁸(M)⁵ ✓ (c'est le phosphore). (K)²(L)⁸(M)⁸ est la structure de l'ion, pas celle de l'atome ; (K)²(L)⁸(M)¹¹ ajoute les 3 électrons au lieu de les retrancher ; (K)²(L)⁸(M)⁶ ne retranche que 2 électrons.",
+      "difficulty": 3
+    }
+  ]
+}

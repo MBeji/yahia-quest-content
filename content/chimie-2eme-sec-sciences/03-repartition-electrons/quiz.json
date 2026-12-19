@@ -1,0 +1,136 @@
+{
+  "title": "Test de compréhension ⭐ : Un modèle de répartition des électrons",
+  "questions": [
+    {
+      "prompt": "Dans un atome, quels électrons sont les plus retenus par le noyau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ceux de la couche K, la plus proche du noyau"
+        },
+        {
+          "id": "b",
+          "text": "Ceux de la couche externe, la plus éloignée du noyau",
+          "misconceptionTag": "phys.couche.eloignes-plus-retenus"
+        },
+        {
+          "id": "c",
+          "text": "Tous les électrons, retenus avec la même force",
+          "misconceptionTag": "phys.couche.eloignes-plus-retenus"
+        },
+        {
+          "id": "d",
+          "text": "Ceux de la couche qui contient le plus d'électrons"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'attraction du noyau diminue avec la distance : les électrons de la couche K, de rang n = 1, sont les plus proches du noyau et donc les plus retenus ✓. Ceux de la couche externe sont au contraire les moins retenus, et l'énergie à fournir pour arracher un électron n'est pas la même pour tous. Le nombre d'électrons d'une couche ne décide pas de leur liaison au noyau.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien d'électrons la couche L peut-elle contenir au maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 électrons"
+        },
+        {
+          "id": "b",
+          "text": "4 électrons",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        },
+        {
+          "id": "c",
+          "text": "8 électrons"
+        },
+        {
+          "id": "d",
+          "text": "18 électrons"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La couche L a le rang n = 2 ; elle contient au plus 2n² = 2 × 2² = 2 × 4 = 8 électrons ✓. Calculer 2 × 2 = 4 oublie le carré ; 2 est la capacité de K et 18 celle de M.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le noyau de l'atome de magnésium est noté ²⁴₁₂Mg. Quelle est la structure électronique de cet atome dans son état fondamental ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)²(L)²(M)⁸",
+          "misconceptionTag": "phys.couche.ordre-remplissage-ignore"
+        },
+        {
+          "id": "b",
+          "text": "(K)²(L)¹⁰",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        },
+        {
+          "id": "c",
+          "text": "(K)²(L)⁸(M)¹⁴",
+          "misconceptionTag": "phys.couche.a-pris-pour-z"
+        },
+        {
+          "id": "d",
+          "text": "(K)²(L)⁸(M)²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le magnésium a Z = 12, donc 12 électrons : 2 sur K, 8 sur L, puis les 2 restants sur M, soit (K)²(L)⁸(M)² ✓ (2 + 8 + 2 = 12). (K)²(L)²(M)⁸ occupe M avant d'avoir saturé L ; (K)²(L)¹⁰ dépasse la capacité 8 de la couche L ; (K)²(L)⁸(M)¹⁴ répartit 24 électrons, le nombre de masse A au lieu de Z.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'atome de silicium a pour nombre de charge Z = 14. Combien d'électrons de valence possède-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "14",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le silicium a pour formule (K)²(L)⁸(M)⁴ : sa couche externe, la dernière occupée, est M, qui porte 4 électrons, donc 4 électrons de valence ✓. 2 et 8 sont les électrons des couches internes K et L ; 14 est le nombre total d'électrons de l'atome.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'atome d'aluminium a pour nombre de charge Z = 13. Quelle est la structure électronique de l'ion Al³⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)²(L)⁸(M)⁶",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "(K)²(L)⁸(M)³",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "c",
+          "text": "(K)²(L)¹"
+        },
+        {
+          "id": "d",
+          "text": "(K)²(L)⁸"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Al³⁺ a perdu 3 électrons : il en possède 13 − 3 = 10, répartis en 2 sur K et 8 sur L, soit (K)²(L)⁸ ✓. (K)²(L)⁸(M)³ est la structure de l'atome, que l'ion ne garde pas ; (K)²(L)⁸(M)⁶ compte 13 + 3 = 16 électrons, comme si l'ion en avait gagné ; (K)²(L)¹ ne répartit que 3 électrons, le nombre de charges de l'ion.",
+      "difficulty": 2
+    }
+  ]
+}
