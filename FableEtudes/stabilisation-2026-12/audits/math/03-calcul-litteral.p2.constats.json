@@ -1,0 +1,61 @@
+{
+ "matiere": "math",
+ "chapitre": "03-calcul-litteral",
+ "tranche": "2/2",
+ "questions_auditees": 107,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "non audité ici (tranche 1) — cours.md et resume.md relus seulement pour « testé donc enseigné » ; état lu = après le correctif C3b de la tranche 1 (commit 6632ec50)",
+  "teste_donc_enseigne": "ok pour l'essentiel : radicaux (02), valeur absolue et |X| = r (19), puissances (16), ordre, mise au carré, inverses, encadrement et مدى (17), √(X²) = |X| (02), identités et factorisation (ce cours). Les questions de la tranche qui dépendaient de la lacune relevée par la tranche 1 (racine de p − q√r : 33#4, 34#6 ; 35#6 via √((a − 1)²)) sont désormais couvertes par l'exemple « عددٌ فيه جذر يُكتب على شكل مربّع » ajouté au § التعميل بالمتطابقات الشهيرة ; aucune question de la tranche n'utilise le produit nul. Restent trois écarts P2 : pourcentages (27#4, 31#3) et isolement d'une inconnue (31#1-2), acquis des classes antérieures non repris avant ce chapitre ; terme « المرافق » et rationalisation d'un dénominateur à deux radicaux (33#2-3, 30#5, 34#2) non montrés tels quels",
+  "clarte_pour_l_age": "ok — énoncés courts, une seule lecture ; options homogènes (clé strictement la plus longue : 0/102 qcm)",
+  "fidelite_fiche": "ok — 15 missions d'examen confrontées aux transcriptions officielles (examens-nationaux/9eme-base/math : 2017-g, 2019-g, 2020-t, 2022-t, 2024-g, 2024-t, 2025-g, 2026-g sondés) : énoncés et enchaînements fidèles ; aucune notion hors programme"
+ },
+ "constats": [
+  {
+   "lieu": "exercices/27-examen-2020-technique-ex1-qcm-carre-somme-puissance-signe-pourcentage.json#4 · exercices/31-examen-2024-technique-ex1-qcm-isolation-pourcentage-carre-difference.json#3",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "Deux questions de pourcentage (augmentation de 4 % d'un salaire ; 75 % d'une masse) : aucun cours de displayOrder ≤ 7 n'enseigne le calcul d'un pourcentage ou d'une augmentation en pourcentage (première occurrence de « % » dans un cours : 07-statistiques, displayOrder 9, et seulement pour des fréquences). C'est un acquis de la proportionnalité des classes antérieures, testé tel quel par le concours (2020 technique Ex1 Q4, 2024 technique Ex1 Q2) : je ne le classe pas P1, mais l'élève n'a aucun rappel dans l'app.",
+   "preuve": "grep '%|نسبة مئوية|مائوية' sur 15-, 01-, 19-, 02-, 16-, 17-*/cours.md et 03 : aucune occurrence. Clés justes : 1450 × 1,04 = 1508 ; 0,75 × 12 = 9.",
+   "correction": null
+  },
+  {
+   "lieu": "exercices/31-examen-2024-technique-ex1-qcm-isolation-pourcentage-carre-difference.json#1 #2",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "Résolution de 3 − x = 2/3 par transposition : la méthode (« نعزل … ننقل الحدّ مع تغيير إشارته ») n'est enseignée qu'en 04-equations-inequations (displayOrder 8), après ce chapitre ; aucun cours antérieur ne la montre. Acquis du collège (7ᵉ-8ᵉ) et question du concours, donc P2 ; à rapprocher du constat P1 de la tranche 1 sur le produit nul (06#4), qui est, lui, une notion de 9ᵉ.",
+   "preuve": "grep 'نعزل|معادلة' sur 15-, 01-, 19-, 17-, 02-, 16-*/cours.md : aucune méthode de résolution. Clés justes : x = 3 − 2/3 = 7/3 (3 − 7/3 = 2/3).",
+   "correction": null
+  },
+  {
+   "lieu": "exercices/33-examen-2024-generale-ex2-comparaison-racine-de-carre-conjugue-ordre.json#2 #3 · exercices/30-examen-2022-technique-ex2-radicaux-carre-difference-produit-signe-equation.json#5 · exercices/34-examen-2025-generale-ex2-carres-de-somme-conjugue-racine-positive.json#2",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "Les explications disent « نضرب … في مرافق المقام / في المرافق » : le mot « المرافق » n'est défini dans aucun cours (même écart que la tranche 1 en 07#2). De plus 02-racines-carrees ne montre la méthode que pour un dénominateur √a + b ; ici les dénominateurs sont √11 + √2, 3√11 − 7√2, 7 + 4√3, 3 − √5 (généralisation directe, que l'élève doit faire seul). Clés justes, méthode juste : seul le mot et l'extension manquent.",
+   "preuve": "grep 'مرافق' sur content/math/*/cours.md : 0 occurrence ; 02 § 🧪 « مقام على الشكل √a + b ». Recalcul : 27(√11 − √2)/9 + 10√2 = 3√11 + 7√2 ; 1/(3√11 − 7√2) = 3√11 + 7√2 (99 − 98 = 1) ; 1/(7 + 4√3) = 7 − 4√3 (49 − 48 = 1) ; 2/(3 − √5) = (3 + √5)/2.",
+   "correction": null
+  },
+  {
+   "lieu": "exercices/31-examen-2024-technique-ex1-qcm-isolation-pourcentage-carre-difference.json#3",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "Le distracteur 7,5 g (distracteur officiel du sujet) n'a pas de diagnostic : l'explication dit seulement qu'il ne vaut pas 75 % de 12 g. Erreur plausible : lire 75 % comme 75/10 ou poser 12 × 0,625. Les deux autres distracteurs sont bien diagnostiqués (3 g ; 12 ÷ 0,75 = 16 g).",
+   "preuve": "0,75 × 12 = 9 ; 0,25 × 12 = 3 ; 12/0,75 = 16 ; 7,5 n'est produit par aucun des calculs nommés.",
+   "correction": null
+  },
+  {
+   "lieu": "exercices/19-examen-2012-generale-ex2-inverses-carres-somme-de-racines.json#5",
+   "gravite": "P3",
+   "categorie": "formulation",
+   "constat": "« إسقاط الجداء المضاعف فيبقى 194 (كأنّ الجذر يتوزّع على الجمع) » : la parenthèse décrit mal l'erreur qu'elle commente — oublier le double produit revient à faire distribuer le CARRÉ sur la somme ((√x + √y)² = x + y). Le résultat 194 est bien celui de l'erreur ; seule l'image est approximative.",
+   "preuve": "(√(a/b) + √(b/a))² = a/b + b/a + 2 = 196 ; sans 2√(a/b)√(b/a) on obtient 194.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "(كأنّ الجذر يتوزّع على الجمع)",
+    "apres": "(كأنّ التربيع يتوزّع على الجمع)"
+   }
+  }
+ ],
+ "verdict": "Tranche 2 (107 questions, 18 missions d'examen et un devoir) : aucune clé fausse, aucun désaccord, tous les diagnostics de distracteurs recalculés au script et justes ; seulement trois écarts P2 d'enseignement préalable (pourcentages, transposition, mot « المرافق ») et deux P3."
+}
