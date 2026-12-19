@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'architecte des solutions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une solution verte contient deux électrolytes forts : l'un apporte un ion jaune, l'autre un ion bleu. Placée dans un tube en U et traversée par un courant continu, elle fait apparaître une teinte jaune du côté de l'électrode reliée au pôle + et une teinte bleue du côté de l'électrode reliée au pôle −. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion jaune est un cation et l'ion bleu un anion",
+          "misconceptionTag": "phys.chim.electrode-attire-meme-signe"
+        },
+        {
+          "id": "b",
+          "text": "On ne peut rien affirmer sans connaître les formules des deux électrolytes"
+        },
+        {
+          "id": "c",
+          "text": "Seuls les ions colorés migrent, les ions incolores restent en place",
+          "misconceptionTag": "phys.chim.ions-incolores-immobiles"
+        },
+        {
+          "id": "d",
+          "text": "L'ion jaune est un anion et l'ion bleu un cation"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'électrode reliée au pôle + est l'anode : l'ion jaune qui s'y rassemble est négatif, c'est un anion. L'électrode reliée au pôle − est la cathode : l'ion bleu est un cation ✓. Le sens de migration suffit à donner le signe d'un ion, sans connaître les formules, et les ions incolores migrent eux aussi, simplement sans se voir.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le sulfate de fer (III), électrolyte fort, libère en solution des ions Fe³⁺ et SO₄²⁻. Quelle masse de cristaux anhydres faut-il dissoudre pour obtenir 300 mL d'une solution (S) de molarité C = 0,3 mol·L⁻¹ ? Données : M(Fe) = 56 ; M(S) = 32 ; M(O) = 16 g·mol⁻¹. Réponse en g.",
+      "answerKey": {
+        "value": 36,
+        "tolerance": 0.1,
+        "unit": "g"
+      },
+      "explanation": "Neutralité : 2 ions Fe³⁺ (+6) pour 3 ions SO₄²⁻ (−6), la formule est Fe₂(SO₄)₃. M = 2 × 56 + 3 × (32 + 4 × 16) = 112 + 288 = 400 g·mol⁻¹. n = C × V = 0,3 × 0,3 = 0,09 mol, donc m = n × M = 0,09 × 400 = 36 g ✓. Le piège : écrire FeSO₄, qui n'est pas neutre avec Fe³⁺, ou garder V = 300 au lieu de 0,3 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ajoute 1,5 L d'eau pure à 300 mL d'une solution de sulfate de fer (III) Fe₂(SO₄)₃, électrolyte fort, de concentration 0,3 mol·L⁻¹. Quelle est la molarité des ions Fe³⁺ dans la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,05 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        },
+        {
+          "id": "b",
+          "text": "0,10 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,12 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "d",
+          "text": "0,60 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avant dilution, Fe₂(SO₄)₃(sd) → 2Fe³⁺ + 3SO₄²⁻ donne [Fe³⁺] = 2 × 0,3 = 0,6 mol·L⁻¹, soit n(Fe³⁺) = 0,6 × 0,3 = 0,18 mol. Le volume final est 0,3 + 1,5 = 1,8 L : [Fe³⁺] = 0,18 / 1,8 = 0,10 mol·L⁻¹ ✓. La valeur 0,05 mol·L⁻¹ est la nouvelle concentration du soluté, sans le coefficient 2 ; diviser par les 1,5 L d'eau seuls donne 0,12, et 0,60 oublie la dilution.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution (S₁) de chlorure de magnésium MgCl₂, électrolyte fort, a pour concentration C₁ = 0,1 mol·L⁻¹. Quel volume d'eau V₂, en cm³, faut-il ajouter à V₁ = 200 cm³ de (S₁) pour obtenir une solution (S₂) où [Cl⁻] = 0,02 mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 1800,
+        "tolerance": 1,
+        "unit": "cm³"
+      },
+      "explanation": "Dans (S₁), [Cl⁻] = 2C₁ = 0,2 mol·L⁻¹, donc n(Cl⁻) = 0,2 × 0,2 = 0,04 mol, quantité conservée par la dilution. Le volume final doit valoir 0,04 / 0,02 = 2 L = 2000 cm³, d'où V₂ = 2000 − 200 = 1800 cm³ ✓. Le piège : répondre 2000 cm³, qui est le volume final et non l'eau ajoutée, ou partir de [Cl⁻] = C₁ et trouver 800 cm³.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange un volume V d'une solution de chlorure de sodium NaCl à 0,20 mol·L⁻¹ et le même volume V d'une solution de chlorure de calcium CaCl₂ à 0,20 mol·L⁻¹, deux électrolytes forts. Quelle est la molarité des ions Cl⁻ dans le mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,60 mol·L⁻¹",
+          "misconceptionTag": "phys.elyt.molarites-additionnees"
+        },
+        {
+          "id": "b",
+          "text": "0,40 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,30 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,20 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "NaCl apporte 0,20 × V mol d'ions Cl⁻ et CaCl₂(sd) → Ca²⁺ + 2Cl⁻ en apporte 0,40 × V, soit 0,60 × V au total, dans un volume 2V. Donc [Cl⁻] = 0,60V / 2V = 0,30 mol·L⁻¹ ✓. Additionner les molarités, 0,20 + 0,40, donne 0,60 en oubliant que chaque solution dilue l'autre ; 0,40 mol·L⁻¹ est la molarité dans la seule solution de CaCl₂, avant le mélange, et 0,20 mol·L⁻¹ oublie le coefficient 2 de CaCl₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève écrit : « Dans une solution de sulfate de cuivre (II) CuSO₄ à 0,1 mol·L⁻¹, chaque ion porte deux charges, donc [Cu²⁺] = 0,2 mol·L⁻¹ et [SO₄²⁻] = 0,2 mol·L⁻¹. » Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est le coefficient qui compte : [Cu²⁺] = [SO₄²⁻] = 0,1 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Il fallait diviser par la charge : [Cu²⁺] = [SO₄²⁻] = 0,05 mol·L⁻¹",
+          "misconceptionTag": "phys.elyt.charge-prise-pour-coefficient"
+        },
+        {
+          "id": "c",
+          "text": "CuSO₄ est un électrolyte faible : ses ions sont à moins de 0,1 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "d",
+          "text": "Seule [SO₄²⁻] est fausse : [Cu²⁺] = 0,2 mol·L⁻¹ et [SO₄²⁻] = 0,1 mol·L⁻¹",
+          "misconceptionTag": "phys.elyt.charge-prise-pour-coefficient"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "CuSO₄(sd) → Cu²⁺ + SO₄²⁻ : chaque unité libère un ion de chaque sorte, coefficient 1, donc [Cu²⁺] = [SO₄²⁻] = C = 0,1 mol·L⁻¹ ✓. La charge n'intervient que dans le contrôle de neutralité, 2 × 0,1 = 2 × 0,1. La diviser ou la multiplier, pour un ion ou pour les deux, reproduit la même erreur ; et CuSO₄ est un électrolyte fort, totalement dissocié.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des précipités",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux flacons sans étiquette contiennent l'un du sulfate de zinc ZnSO₄, l'autre du sulfate d'aluminium Al₂(SO₄)₃. Quel test permet de les distinguer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter un excès de soude : un seul des deux précipités blancs disparaît",
+          "misconceptionTag": "phys.ident.zinc-aluminium-mal-distingues"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter du chlorure de baryum : un seul flacon donne un précipité blanc",
+          "misconceptionTag": "phys.ident.test-cation-anion-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Précipiter par la soude, puis ajouter de l'ammoniac : un seul se dissout"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter quelques gouttes de soude : un seul flacon donne un précipité",
+          "misconceptionTag": "phys.ident.zinc-aluminium-mal-distingues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seul l'hydroxyde de zinc se dissout dans une solution d'ammoniac : on forme le précipité blanc avec quelques gouttes de soude, puis on ajoute l'ammoniac, et le flacon dont le précipité se dissout est celui de ZnSO₄ ✓. Avec quelques gouttes de soude, les deux flacons précipitent en blanc, et dans un excès de soude les deux précipités disparaissent. Le chlorure de baryum répond à l'anion, commun aux deux flacons : il précipite dans les deux.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les solutions dans lesquelles le nitrate d'argent donne un précipité blanc qui noircit à la lumière.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chlorure de sodium NaCl"
+        },
+        {
+          "id": "b",
+          "text": "Phosphate de potassium K₃PO₄"
+        },
+        {
+          "id": "c",
+          "text": "Chlorure de zinc ZnCl₂"
+        },
+        {
+          "id": "d",
+          "text": "Sulfate de sodium Na₂SO₄ concentré"
+        },
+        {
+          "id": "e",
+          "text": "Chlorure de cuivre (II) CuCl₂"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le précipité blanc qui noircit à la lumière est AgCl : il se forme dans toute solution qui contient des ions Cl⁻, quel que soit le cation. NaCl, ZnCl₂ et CuCl₂ en contiennent ✓. Le phosphate de potassium donne Ag₃PO₄ jaune, et le sulfate de sodium concentré donne Ag₂SO₄ blanc, qui ne noircit pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute un excès de soude à 20 mL d'une solution de chlorure de cuivre (II) CuCl₂ : le précipité bleu, lavé et séché, pèse 0,39 g. Quelle est la concentration des ions chlorure Cl⁻ dans la solution, en mol·L⁻¹ ? Donnée : M(Cu(OH)₂) = 97,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.01,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(Cu(OH)₂) = 0,39 / 97,5 = 4,0 × 10⁻³ mol ; d'après Cu²⁺ + 2 OH⁻ → Cu(OH)₂, n(Cu²⁺) = 4,0 × 10⁻³ mol, donc [Cu²⁺] = 4,0 × 10⁻³ / 20 × 10⁻³ = 0,2 mol·L⁻¹. CuCl₂ libère deux ions Cl⁻ par ion Cu²⁺ : [Cl⁻] = 2 × 0,2 = 0,4 mol·L⁻¹ ✓. Le piège : s'arrêter à 0,2 mol·L⁻¹, qui est la concentration de Cu²⁺ et du soluté, pas celle des ions chlorure.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On verse 10 mL de soude à 0,5 mol·L⁻¹ dans 20 mL d'une solution de sulfate de fer (II) FeSO₄ à 0,1 mol·L⁻¹. Quelle masse d'hydroxyde de fer (II) se forme ? Donnée : M(Fe(OH)₂) = 90 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,18 g"
+        },
+        {
+          "id": "b",
+          "text": "0,23 g",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        },
+        {
+          "id": "c",
+          "text": "0,36 g"
+        },
+        {
+          "id": "d",
+          "text": "0,45 g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(Fe²⁺) = 0,1 × 20 × 10⁻³ = 2,0 × 10⁻³ mol et n(OH⁻) = 0,5 × 10 × 10⁻³ = 5,0 × 10⁻³ mol. Fe²⁺ + 2 OH⁻ → Fe(OH)₂ exige 2 × 2,0 × 10⁻³ = 4,0 × 10⁻³ mol de OH⁻ : la soude est en excès, ce sont les ions Fe²⁺ qui s'épuisent. n(Fe(OH)₂) = 2,0 × 10⁻³ mol et m = 2,0 × 10⁻³ × 90 = 0,18 g ✓. Le piège : calculer à partir de la soude (5,0 × 10⁻³ / 2 × 90 = 0,23 g) alors qu'une partie des ions OH⁻ ne réagit pas ; 0,45 g ignore en plus le coefficient 2, et 0,36 g multiplie n(Fe²⁺) par ce coefficient au lieu de l'appliquer aux ions OH⁻.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut préparer 250 mL d'une solution de chlorure de fer (III) FeCl₃ dans laquelle [Cl⁻] = 0,6 mol·L⁻¹. Quelle masse de FeCl₃ faut-il dissoudre ? Donnée : M(FeCl₃) = 162,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "73,1 g"
+        },
+        {
+          "id": "b",
+          "text": "32,5 g"
+        },
+        {
+          "id": "c",
+          "text": "24,4 g",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        },
+        {
+          "id": "d",
+          "text": "8,1 g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "FeCl₃ → Fe³⁺ + 3 Cl⁻ : [Cl⁻] = 3C, donc C = 0,6 / 3 = 0,2 mol·L⁻¹. Alors m = C × M × V = 0,2 × 162,5 × 0,250 = 8,1 g ✓. Le piège : prendre C = 0,6 mol·L⁻¹, la concentration des ions chlorure, ce qui donne 24,4 g ; 32,5 g est la masse pour 1 L au lieu de 250 mL, et 73,1 g multiplie par 3 au lieu de diviser.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour chercher des ions chlorure dans une eau qui contient aussi des ions sulfate, un élève verse d'abord un excès de chlorure de baryum, filtre, puis ajoute du nitrate d'argent au liquide filtré : un précipité blanc noircit à la lumière. Que vaut sa conclusion « l'eau contient des ions Cl⁻ » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est juste : le précipité qui noircit à la lumière est bien AgCl",
+          "misconceptionTag": "phys.ident.ion-reactif-mal-attribue"
+        },
+        {
+          "id": "b",
+          "text": "Elle ne prouve rien : le chlorure de baryum a apporté des ions Cl⁻"
+        },
+        {
+          "id": "c",
+          "text": "Elle est fausse : ce précipité est du sulfate d'argent Ag₂SO₄",
+          "misconceptionTag": "phys.ident.precipite-blanc-conclusion-hative"
+        },
+        {
+          "id": "d",
+          "text": "Elle est fausse : ce précipité est du sulfate de baryum resté"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le chlorure de baryum agit par ses ions Ba²⁺ ; ses ions Cl⁻ ne réagissent pas et restent dans le liquide filtré. Le précipité AgCl peut donc venir des chlorures du réactif : la conclusion ne prouve rien ✓. Il fallait chercher les chlorures sur un autre échantillon d'eau. Le sulfate d'argent ne noircit pas à la lumière, et le sulfate de baryum a été retiré par la filtration.",
+      "difficulty": 3
+    }
+  ]
+}

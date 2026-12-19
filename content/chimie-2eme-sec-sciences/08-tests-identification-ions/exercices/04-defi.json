@@ -1,0 +1,162 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des signatures",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux solutions (A) et (B) contiennent chacune un seul type de cation et un seul type d'anion, choisis parmi Zn²⁺, Na⁺, Cu²⁺, Cl⁻ et SO₄²⁻. (A) est bleue et ne donne aucun précipité avec le chlorure de baryum. (B) est incolore ; elle donne un précipité blanc avec la soude et un précipité blanc avec le chlorure de baryum. Quels électrolytes contiennent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(A) CuSO₄ ; (B) ZnCl₂"
+        },
+        {
+          "id": "b",
+          "text": "(A) CuCl ; (B) ZnSO₄",
+          "misconceptionTag": "phys.edif.formule-ionique-non-neutre"
+        },
+        {
+          "id": "c",
+          "text": "(A) CuCl₂ ; (B) ZnSO₄"
+        },
+        {
+          "id": "d",
+          "text": "(A) CuCl₂ ; (B) Na₂SO₄"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(A) est bleue : Cu²⁺. Sans précipité avec Ba²⁺, elle ne contient pas SO₄²⁻ : son anion est Cl⁻, et la formule neutre est CuCl₂. (B) précipite en blanc avec la soude : parmi les cations proposés, c'est Zn²⁺ (Na⁺ ne précipite pas) ; le précipité blanc avec Ba²⁺ signe SO₄²⁻ : ZnSO₄ ✓. CuCl ne serait pas neutre, et inverser les anions contredit les tests au chlorure de baryum.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de sulfate de sodium Na₂SO₄ contient des ions Na⁺ à 0,4 mol·L⁻¹. On verse un excès de chlorure de baryum dans 25 mL de cette solution. Quelle masse de sulfate de baryum, en g, recueille-t-on après lavage et séchage ? Donnée : M(BaSO₄) = 233 g·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 1.165,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "Na₂SO₄ → 2 Na⁺ + SO₄²⁻ : [SO₄²⁻] = [Na⁺] / 2 = 0,2 mol·L⁻¹, donc n(SO₄²⁻) = 0,2 × 25 × 10⁻³ = 5,0 × 10⁻³ mol. Le chlorure de baryum est en excès : tous les ions sulfate précipitent selon Ba²⁺ + SO₄²⁻ → BaSO₄, et n(BaSO₄) = 5,0 × 10⁻³ mol. m = 5,0 × 10⁻³ × 233 = 1,165 g, soit 1,17 g ✓. Le piège : prendre [SO₄²⁻] = 0,4 mol·L⁻¹, la concentration des ions sodium, ce qui double la masse (2,33 g).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On analyse deux échantillons de 20 mL d'une solution qui contient un seul type de cation et un seul type d'anion. Avec un excès de soude, le premier donne un précipité vert de 0,27 g ; avec un excès de nitrate d'argent, le second donne un précipité blanc, qui noircit à la lumière, de 0,861 g. Quels sont l'électrolyte et sa concentration ? Données : M(Fe(OH)₂) = 90 g·mol⁻¹ ; M(AgCl) = 143,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "FeCl₂ à 0,15 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "FeCl₂ à 0,30 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        },
+        {
+          "id": "c",
+          "text": "FeCl₃ à 0,15 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.fer-ii-fer-iii-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Fe₂Cl à 0,15 mol·L⁻¹",
+          "misconceptionTag": "phys.edif.formule-ionique-non-neutre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Précipité vert : Fe(OH)₂, le cation est Fe²⁺ ; n = 0,27 / 90 = 3,0 × 10⁻³ mol, [Fe²⁺] = 3,0 × 10⁻³ / 20 × 10⁻³ = 0,15 mol·L⁻¹. Précipité blanc qui noircit : AgCl, l'anion est Cl⁻ ; n = 0,861 / 143,5 = 6,0 × 10⁻³ mol, [Cl⁻] = 0,30 mol·L⁻¹. [Cl⁻] = 2 [Fe²⁺] : FeCl₂, de concentration C = [Fe²⁺] = 0,15 mol·L⁻¹ ✓. 0,30 mol·L⁻¹ est la concentration des ions chlorure, FeCl₃ supposerait l'ion Fe³⁺ et un précipité rouille, et Fe₂Cl inverse le rapport.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un échantillon de 20 mL de sulfate de fer (III) Fe₂(SO₄)₃ à 0,05 mol·L⁻¹ reçoit 10 mL de chlorure de baryum à 0,15 mol·L⁻¹. Combien de grammes de sulfate de baryum recueille-t-on ? Donnée : M(BaSO₄) = 233 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,23 g",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        },
+        {
+          "id": "b",
+          "text": "0,35 g"
+        },
+        {
+          "id": "c",
+          "text": "0,47 g"
+        },
+        {
+          "id": "d",
+          "text": "0,70 g",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Fe₂(SO₄)₃ → 2 Fe³⁺ + 3 SO₄²⁻ : [SO₄²⁻] = 3 × 0,05 = 0,15 mol·L⁻¹, donc n(SO₄²⁻) = 0,15 × 20 × 10⁻³ = 3,0 × 10⁻³ mol, et n(Ba²⁺) = 0,15 × 10 × 10⁻³ = 1,5 × 10⁻³ mol. Ba²⁺ + SO₄²⁻ → BaSO₄ est ion pour ion : les ions Ba²⁺, moins nombreux, sont en défaut et s'épuisent. n(BaSO₄) = 1,5 × 10⁻³ mol et m = 1,5 × 10⁻³ × 233 = 0,35 g ✓. Le piège : calculer à partir des ions sulfate, en excès, donne 0,70 g ; prendre [SO₄²⁻] = 0,05 mol·L⁻¹, la concentration du soluté, rend les sulfates limitants et donne 0,23 g ; lire l'indice 2 du fer comme celui des sulfates, puis partir des sulfates, donne 0,47 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution incolore contient un seul type de cation et un seul type d'anion. Le chlorure de baryum y donne un précipité blanc. Cocher tous les électrolytes compatibles avec ces deux observations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sulfate de sodium Na₂SO₄"
+        },
+        {
+          "id": "b",
+          "text": "Sulfate de cuivre (II) CuSO₄"
+        },
+        {
+          "id": "c",
+          "text": "Sulfate de zinc ZnSO₄"
+        },
+        {
+          "id": "d",
+          "text": "Chlorure de sodium NaCl"
+        },
+        {
+          "id": "e",
+          "text": "Sulfate d'aluminium Al₂(SO₄)₃"
+        },
+        {
+          "id": "f",
+          "text": "Sulfate de fer (II) FeSO₄"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le précipité blanc avec Ba²⁺ est BaSO₄ : l'anion est SO₄²⁻, ce qui écarte NaCl. La solution est incolore : son cation est Na⁺, Zn²⁺ ou Al³⁺, ce qui écarte CuSO₄, bleu, et FeSO₄, vert pâle. Restent Na₂SO₄, ZnSO₄ et Al₂(SO₄)₃ ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout deux électrolytes dans le même flacon d'eau distillée. Quel couple donne forcément un précipité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du chlorure de zinc et du chlorure de sodium"
+        },
+        {
+          "id": "b",
+          "text": "De la soude et du chlorure de sodium"
+        },
+        {
+          "id": "c",
+          "text": "Du nitrate de baryum et du chlorure de cuivre (II)"
+        },
+        {
+          "id": "d",
+          "text": "Du nitrate d'argent et du chlorure de zinc"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nitrate d'argent apporte Ag⁺ et le chlorure de zinc apporte Cl⁻ : ils forment aussitôt AgCl, Ag⁺ + Cl⁻ → AgCl (sd) ✓. Une solution ne peut pas contenir à la fois deux ions qui précipitent ensemble. Les ions Zn²⁺, Na⁺ et Cl⁻ coexistent sans peine ; Ba²⁺ ne précipite ni avec Cl⁻ ni avec NO₃⁻ ; et la soude n'apporte que Na⁺, qui ne précipite avec aucun ion, et OH⁻, qui ne précipite pas avec Cl⁻.",
+      "difficulty": 3
+    }
+  ]
+}

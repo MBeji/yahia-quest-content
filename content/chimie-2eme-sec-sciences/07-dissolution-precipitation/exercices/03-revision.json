@@ -1,0 +1,206 @@
+{
+  "title": "⭐⭐ Révision (type examen) : de la solubilité aux précipités",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes qui permettent de savoir si une masse m d'un soluté, dont la solubilité s est donnée en mol·L⁻¹, se dissout entièrement dans un volume V, puis d'obtenir les concentrations des ions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer la masse maximale m_max = s × V"
+        },
+        {
+          "id": "b",
+          "text": "Convertir la solubilité en g·L⁻¹ en la multipliant par M"
+        },
+        {
+          "id": "c",
+          "text": "Comparer la masse introduite m à m_max"
+        },
+        {
+          "id": "d",
+          "text": "Conclure : C = m / (M × V) si m ≤ m_max, sinon C = s"
+        },
+        {
+          "id": "e",
+          "text": "Écrire l'équation de dissociation pour passer de C aux ions"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "a", "c", "d", "e"]
+      },
+      "explanation": "La relation m_max = s × V demande s en g·L⁻¹ : on convertit d'abord. On calcule ensuite m_max, que l'on compare à la masse introduite ; cette comparaison décide de la valeur de C, qui n'est connue qu'à ce moment. L'équation de dissociation vient en dernier, car elle part de C pour donner les concentrations des ions ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque mélange de solutions assez concentrées au précipité qu'il donne.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Chlorure de potassium KCl et nitrate d'argent AgNO₃"
+        },
+        {
+          "id": "l2",
+          "text": "Chlorure de sodium NaCl et nitrate de plomb Pb(NO₃)₂"
+        },
+        {
+          "id": "l3",
+          "text": "Sulfate de potassium K₂SO₄ et nitrate de plomb Pb(NO₃)₂"
+        },
+        {
+          "id": "l4",
+          "text": "Sulfate de fer (II) FeSO₄ et hydroxyde de potassium KOH"
+        },
+        {
+          "id": "r1",
+          "text": "PbSO₄"
+        },
+        {
+          "id": "r2",
+          "text": "AgCl"
+        },
+        {
+          "id": "r3",
+          "text": "Fe(OH)₂"
+        },
+        {
+          "id": "r4",
+          "text": "PbCl₂"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "Dans chaque mélange, on cherche le couple cation-anion qui précipite : Ag⁺ et Cl⁻ donnent AgCl ; Pb²⁺ et Cl⁻ donnent PbCl₂ ; Pb²⁺ et SO₄²⁻ donnent PbSO₄ ; Fe²⁺ et OH⁻ donnent Fe(OH)₂, vert. Les ions K⁺, Na⁺ et NO₃⁻ restent en solution ; le sulfate du dernier mélange ne rencontre aucun ion plomb.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À la même température, la solubilité de l'iodure de plomb PbI₂ vaut 1,3·10⁻³ mol·L⁻¹ et celle du chlorure de sodium environ 6,3 mol·L⁻¹. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une solution saturée de PbI₂ est bien moins concentrée qu'une solution de NaCl à 1 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Toute solution saturée est plus concentrée qu'une solution non saturée",
+          "misconceptionTag": "phys.sol.saturee-prise-pour-concentree"
+        },
+        {
+          "id": "c",
+          "text": "Une solution de NaCl à 1 mol·L⁻¹ est saturée, car elle est très concentrée",
+          "misconceptionTag": "phys.sol.saturee-prise-pour-concentree"
+        },
+        {
+          "id": "d",
+          "text": "La solution saturée de PbI₂ contient des entités PbI₂ non dissociées, car il est peu soluble",
+          "misconceptionTag": "phys.sol.soluble-pris-pour-fort"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Saturée compare C à la solubilité du soluté : la solution saturée de PbI₂ est à 1,3·10⁻³ mol·L⁻¹, bien moins que 1 mol·L⁻¹ ✓. Une solution de NaCl à 1 mol·L⁻¹ reste loin de 6,3 mol·L⁻¹ : elle n'est pas saturée. Peu soluble ne veut pas dire faible : le peu de PbI₂ dissous est totalement dissocié en ions Pb²⁺ et I⁻.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour préparer une eau de chaux aussi concentrée que possible en hydroxyde de calcium Ca(OH)₂, vaut-il mieux dissoudre le solide dans de l'eau froide ou dans de l'eau chaude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans l'eau chaude, car la solubilité augmente toujours avec la température",
+          "misconceptionTag": "phys.sol.solubilite-croit-toujours-avec-temperature"
+        },
+        {
+          "id": "b",
+          "text": "Dans l'eau froide, car la solubilité de Ca(OH)₂ diminue quand on chauffe"
+        },
+        {
+          "id": "c",
+          "text": "Peu importe, car la solubilité ne dépend que de la nature du soluté"
+        },
+        {
+          "id": "d",
+          "text": "Dans l'eau chaude, car un électrolyte fort comme Ca(OH)₂ s'y dissout bien",
+          "misconceptionTag": "phys.sol.soluble-pris-pour-fort"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La solubilité de l'hydroxyde de calcium diminue quand la température augmente : chauffer une eau de chaux saturée y fait même apparaître du solide. On obtient donc la solution la plus concentrée dans l'eau froide ✓. La règle de l'augmentation vaut pour la plupart des électrolytes, pas pour tous ; la solubilité dépend aussi de la température ; et la force de Ca(OH)₂ ne dit rien de sa solubilité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut précipiter tous les ions chlorure de 20 mL d'une solution de chlorure de calcium CaCl₂ à 0,050 mol·L⁻¹, à l'aide d'une solution de nitrate d'argent à 0,10 mol·L⁻¹. Quel volume minimal de solution de nitrate d'argent faut-il ? Répondre en mL.",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "CaCl₂ → Ca²⁺ + 2 Cl⁻ : [Cl⁻] = 2 × 0,050 = 0,10 mol·L⁻¹, donc n(Cl⁻) = 0,10 × 0,020 = 2,0·10⁻³ mol. L'équation Ag⁺ + Cl⁻ → AgCl(sd) est mole pour mole : il faut 2,0·10⁻³ mol d'ions Ag⁺, soit V = 2,0·10⁻³ / 0,10 = 0,020 L = 20 mL ✓. Le piège : oublier que CaCl₂ apporte deux ions Cl⁻ donne 10 mL, et la moitié des ions chlorure resterait en solution.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On verse une solution d'hydroxyde de sodium NaOH dans une solution de chlorure de cuivre (II) CuCl₂ : un précipité bleu d'hydroxyde de cuivre (II) Cu(OH)₂ apparaît. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le précipité contient aussi du chlorure de sodium, formé par Na⁺ et Cl⁻",
+          "misconceptionTag": "phys.redox.ions-spectateurs-ecrits"
+        },
+        {
+          "id": "b",
+          "text": "Il faut une mole d'ions OH⁻ pour précipiter une mole d'ions Cu²⁺",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Les ions Na⁺ et Cl⁻ restent en solution après la réaction"
+        },
+        {
+          "id": "d",
+          "text": "Seul le chlorure de cuivre (II) réagit ainsi ; le sulfate de cuivre (II) ne précipiterait pas",
+          "misconceptionTag": "phys.sol.compose-pris-pour-reactif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation simplifiée est Cu²⁺ + 2 OH⁻ → Cu(OH)₂(sd) : Na⁺ et Cl⁻ ne participent pas et restent en solution ✓. Ils ne forment pas de solide, l'équation consomme deux ions OH⁻ par ion Cu²⁺, et c'est l'ion Cu²⁺ qui réagit : le sulfate de cuivre (II), qui l'apporte aussi, donnerait le même précipité bleu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange 1 cm³ de nitrate de plomb Pb(NO₃)₂ à 0,01 mol·L⁻¹ et 1 cm³ de chlorure de sodium NaCl à 0,02 mol·L⁻¹ : aucun précipité n'apparaît. Quel changement fait apparaître le précipité blanc de chlorure de plomb PbCl₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mélanger 20 cm³ de chacune des deux solutions, aux mêmes concentrations",
+          "misconceptionTag": "phys.sol.precipitation-par-quantites"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer le chlorure de sodium par du chlorure de potassium à 0,02 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.compose-pris-pour-reactif"
+        },
+        {
+          "id": "c",
+          "text": "Mélanger 1 cm³ de chacune des solutions, cinquante fois plus concentrées"
+        },
+        {
+          "id": "d",
+          "text": "Agiter longuement le mélange limpide obtenu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'apparition du précipité dépend des concentrations des ions dans le mélange : avec des solutions cinquante fois plus concentrées, à 0,5 et 1 mol·L⁻¹, on retrouve l'expérience du cours où PbCl₂ apparaît aussitôt ✓. Vingt fois plus de chaque solution apporte vingt fois plus d'ions, mais aux mêmes concentrations : le mélange reste limpide. Le chlorure de potassium apporte le même ion Cl⁻ à la même concentration, et agiter ne change aucune concentration.",
+      "difficulty": 2
+    }
+  ]
+}

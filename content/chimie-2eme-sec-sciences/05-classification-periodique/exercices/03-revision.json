@@ -1,0 +1,190 @@
+{
+  "title": "⭐⭐ Révision (type examen) : positions, familles et électronégativité",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on une ligne horizontale du tableau de classification périodique ? Réponds en un mot.",
+      "answerKey": {
+        "text": "période"
+      },
+      "acceptedAnswers": ["périodes"],
+      "expectedMistakes": [
+        {
+          "text": "groupe",
+          "misconceptionTag": "phys.classif.ligne-colonne-inversees"
+        },
+        {
+          "text": "famille",
+          "misconceptionTag": "phys.classif.ligne-colonne-inversees"
+        }
+      ],
+      "explanation": "Dans le tableau actuel, une ligne horizontale réunit les éléments dont les atomes ont le même nombre de couches occupées, et son numéro est égal à ce nombre. Les colonnes, elles, s'appellent des groupes, et une colonne forme une famille chimique.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque formule électronique d'atome à la famille de l'élément correspondant.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(K)²"
+        },
+        {
+          "id": "l2",
+          "text": "(K)²(L)¹"
+        },
+        {
+          "id": "l3",
+          "text": "(K)²(L)⁸(M)²"
+        },
+        {
+          "id": "l4",
+          "text": "(K)²(L)⁸(M)⁷"
+        },
+        {
+          "id": "r1",
+          "text": "Gaz rares"
+        },
+        {
+          "id": "r2",
+          "text": "Métaux alcalins"
+        },
+        {
+          "id": "r3",
+          "text": "Métaux alcalino-terreux"
+        },
+        {
+          "id": "r4",
+          "text": "Halogènes"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "(K)² est l'hélium : 2 électrons de valence, mais sa couche externe porte son duet, il est en colonne VIII avec les gaz rares. (K)²(L)¹ est le lithium : 1 électron de valence, colonne I, métaux alcalins. (K)²(L)⁸(M)² est le magnésium : 2 électrons de valence, colonne II, métaux alcalino-terreux. (K)²(L)⁸(M)⁷ est le chlore : 7 électrons de valence, colonne VII, halogènes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élément est situé dans la troisième ligne et dans la colonne III du tableau simplifié. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a 3 couches occupées et donne l'ion X³⁻ par gain de 3 électrons",
+          "misconceptionTag": "phys.elec.exces-defaut-inverses"
+        },
+        {
+          "id": "b",
+          "text": "Il a 3 électrons externes et donne l'ion X⁵⁻ par un gain de 5 électrons",
+          "misconceptionTag": "phys.edif.gaz-rare-pas-le-plus-proche"
+        },
+        {
+          "id": "c",
+          "text": "Il a 3 électrons externes et donne l'ion X³⁺ par perte de 3 électrons"
+        },
+        {
+          "id": "d",
+          "text": "Il a 3 couches remplies et donne l'ion X³⁺ par la perte de 3 électrons",
+          "misconceptionTag": "phys.classif.periode-couches-remplies"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Troisième ligne : 3 couches occupées, K, L et M ; colonne III : 3 électrons externes, d'où (K)²(L)⁸(M)³, l'aluminium. Il perd ses 3 électrons de valence et donne X³⁺ ✓, comme Al³⁺. Il ne gagne pas d'électrons : X³⁻ inverse perte et gain, et gagner 5 électrons pour atteindre l'octet de l'argon viserait un gaz rare plus éloigné que le néon. Enfin sa couche M n'est pas pleine : il a 3 couches occupées, mais 2 seulement sont remplies.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur le tableau périodique simplifié des 18 premiers éléments.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les isotopes ¹²C et ¹⁴C occupent la même case du tableau"
+        },
+        {
+          "id": "b",
+          "text": "Tous les éléments de la colonne VII ont 7 électrons sur leur couche externe"
+        },
+        {
+          "id": "c",
+          "text": "Les éléments dont les atomes ont le même nombre d'électrons externes sont sur une même ligne"
+        },
+        {
+          "id": "d",
+          "text": "L'atome de formule (K)²(L)⁸(M)² est dans la deuxième ligne du tableau"
+        },
+        {
+          "id": "e",
+          "text": "Dans une même ligne, Z augmente d'une unité d'une case à la suivante"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "¹²C et ¹⁴C ont le même numéro atomique, Z = 6 : ils occupent la même case ✓. Les éléments de la colonne VII ont tous 7 électrons externes, ce sont les halogènes ✓. Dans une ligne, on passe d'une case à la suivante en ajoutant un électron, et Z augmente de 1 ✓. En revanche, les éléments de même nombre d'électrons externes sont dans une même colonne, pas sur une même ligne ; et (K)²(L)⁸(M)² a 3 couches occupées : il est dans la troisième ligne, même si sa couche M n'est pas pleine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'argon est un gaz rare de la colonne VIII. Sous quelle forme le trouve-t-on dans l'air ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sous forme de molécules diatomiques Ar₂, comme le dioxygène O₂",
+          "misconceptionTag": "phys.classif.gaz-rare-reactif"
+        },
+        {
+          "id": "b",
+          "text": "Sous forme d'atomes isolés : c'est un gaz monoatomique"
+        },
+        {
+          "id": "c",
+          "text": "Sous forme d'ions Ar⁺ qui ont perdu un électron de valence",
+          "misconceptionTag": "phys.classif.gaz-rare-reactif"
+        },
+        {
+          "id": "d",
+          "text": "Sous forme de composés formés avec le diazote de l'air",
+          "misconceptionTag": "phys.classif.gaz-rare-reactif"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'argon, (K)²(L)⁸(M)⁸, a une couche externe qui porte déjà un octet : il est chimiquement très stable. Sauf rares exceptions, il ne forme ni ions ni molécules polyatomiques : on le trouve dans l'air, en faible quantité, sous forme d'atomes isolés ✓. Une molécule Ar₂, un ion Ar⁺ ou un composé avec l'azote supposeraient qu'il cherche encore à compléter sa couche externe.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger ces éléments par électronégativité croissante, du moins électronégatif au plus électronégatif. (Mg : 3ᵉ période, colonne II ; P : 3ᵉ période, colonne V ; Cl : 3ᵉ période, colonne VII ; F : 2ᵉ période, colonne VII)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cl"
+        },
+        {
+          "id": "b",
+          "text": "F"
+        },
+        {
+          "id": "c",
+          "text": "Mg"
+        },
+        {
+          "id": "d",
+          "text": "P"
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "d", "a", "b"]
+      },
+      "explanation": "Mg, P et Cl sont dans la 3ᵉ période, où l'électronégativité augmente de gauche à droite : Mg (colonne II) < P (colonne V) < Cl (colonne VII). F est au-dessus de Cl dans la colonne VII, et l'électronégativité augmente de bas en haut : F est plus électronégatif que Cl. D'où Mg < P < Cl < F.",
+      "difficulty": 2
+    }
+  ]
+}
