@@ -1,243 +1,250 @@
 {
- "matiere": "math",
- "chapitre": "01-nombres-reels",
- "questions_auditees": 62,
- "desaccords": 1,
- "desaccords_leves": [
-  "exercices/05-entrainement.json#7 : ma réponse « مناظرة M بالنسبة إلى O » est juste mais absente des acceptedAnswers (formes masculines seules) → constat P1, pas une erreur de ma part."
- ],
- "cours": {
-  "exactitude": "ok — exemples, vérifications, pièges et figures (diagramme d'inclusion, carré IJKL, √2 et π sur la droite) re-dérivés justes ; la méthode « رقم في رتبة » est incomplète (reste 0, pré-période) → P1",
-  "teste_donc_enseigne": "lacunes : symbole ∩ (4 questions de 08), terme « ناطق » jamais défini, cas du reste 0 (07#6), √(a/b)=√a/√b (07#8) ; relatifs et puissances = acquis antérieurs",
-  "clarte_pour_l_age": "ok",
-  "fidelite_fiche": "ok — trois sections du manuel couvertes, terminologie conforme sauf « ناطق » (absent du manuel) et la glose droite graduée ; 07#8 et 08#6 débordent sur des notions que la fiche place hors du ch.2"
- },
- "constats": [
-  {
-   "lieu": "exercices/07-devoir-nature-et-ecriture-decimale.json#1",
-   "gravite": "P0",
-   "categorie": "explication-fausse",
-   "constat": "Le diagnostic du distracteur 1000/121 l'attribue à « الضرب في 100 وحده » ; ce calcul ne le donne pas : multiplier numérateur et dénominateur par 100 donne 1000/12,1.",
-   "preuve": "(10 × 100)/(0,121 × 100) = 1000/12,1 (dénominateur non entier), pas 1000/121. Le distracteur 1000/121 vient de l'erreur 0,121 = 121/100 (deux chiffres comptés au lieu de trois) : 10 ÷ (121/100) = 1000/121. De même 100/121 ← 0,121 = 121/10 et 100000/121 ← 0,121 = 121/10000 (vérifié au script avec fractions.Fraction). La clé c (10000/121) est juste.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "الضرب في 100 وحده يعطي 1000/121، وهو الخطأ الذي يقود إلى الحكم بأنّ العدد أصمّ، لأنّ 1000 ليس مربّعًا كاملًا.",
-    "apres": "أمّا عدّ رقمين فقط بعد الفاصل، أي كتابة 0,121 = 121/100 بدل 121/1000، فيعطي 10 × 100/121 = 1000/121، وهو الخطأ الذي يقود إلى الحكم بأنّ العدد أصمّ، لأنّ 1000 ليس مربّعًا كاملًا."
-   }
+  "matiere": "math",
+  "chapitre": "01-nombres-reels",
+  "questions_auditees": 62,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/05-entrainement.json#7 : ma réponse « مناظرة M بالنسبة إلى O » est juste mais absente des acceptedAnswers (formes masculines seules) → constat P1, pas une erreur de ma part."
+  ],
+  "cours": {
+    "exactitude": "ok — exemples, vérifications, pièges et figures (diagramme d'inclusion, carré IJKL, √2 et π sur la droite) re-dérivés justes ; la méthode « رقم في رتبة » est incomplète (reste 0, pré-période) → P1",
+    "teste_donc_enseigne": "lacunes : symbole ∩ (4 questions de 08), terme « ناطق » jamais défini, cas du reste 0 (07#6), √(a/b)=√a/√b (07#8) ; relatifs et puissances = acquis antérieurs",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — trois sections du manuel couvertes, terminologie conforme sauf « ناطق » (absent du manuel) et la glose droite graduée ; 07#8 et 08#6 débordent sur des notions que la fiche place hors du ch.2"
   },
-  {
-   "lieu": "exercices/07-devoir-nature-et-ecriture-decimale.json#4",
-   "gravite": "P0",
-   "categorie": "explication-fausse",
-   "constat": "Même diagnostic faux que #1 : « ضرب غالبًا في 100 بدل 1000، فوصل إلى √(1000/121) » — multiplier les deux termes par 100 conduit à 1000/12,1, pas à 1000/121.",
-   "preuve": "(10 × 100)/(0,121 × 100) = 1000/12,1. On n'obtient √(1000/121) qu'en écrivant 0,121 = 121/100. La clé b (عدد كسري غير عشري : 100/11 = 9,(09)) est juste.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "ومن حكم بأنّه أصمّ فقد ضرب غالبًا في 100 بدل 1000، فوصل إلى √(1000/121) الذي لا يُبسَّط.",
-    "apres": "ومن حكم بأنّه أصمّ فقد كتب غالبًا 0,121 = 121/100 بدل 121/1000، فوصل إلى √(1000/121) الذي لا يُبسَّط."
-   }
-  },
-  {
-   "lieu": "exercices/05-entrainement.json#7",
-   "gravite": "P1",
-   "categorie": "ambigue",
-   "constat": "short_answer : la réponse naturelle pour une نقطة est au féminin (« مناظرة M بالنسبة إلى O », « مناظرتها ») — c'est la forme du cours lui-même (« فاصلة مناظرتها C′ ») et du manuel (« مناظرتي C و D ») — mais acceptedAnswers ne contient que des formes masculines : une réponse juste est refusée. De plus l'explication ne nomme jamais la réponse.",
-   "preuve": "Réponse à l'aveugle « مناظرة M بالنسبة إلى O » refusée par comparer.py (clé : المناظر بالنسبة إلى O / المناظر / نظير M بالنسبة إلى O / المناظر بالنسبة إلى الأصل). cours.md § تدريج, bloc verifie : « ما فاصلة مناظرتها C′ بالنسبة إلى O؟ ». Aucune variante ajoutée n'égale un élément déclaré faux (pas d'options, pas d'expectedMistakes).",
-   "correction": [
+  "constats": [
     {
-     "champ": "acceptedAnswers",
-     "avant": "[\"المناظر\", \"نظير M بالنسبة إلى O\", \"المناظر بالنسبة إلى الأصل\"]",
-     "apres": "[\"المناظر\", \"نظير M بالنسبة إلى O\", \"المناظر بالنسبة إلى الأصل\", \"مناظرة M بالنسبة إلى O\", \"مناظرة M\", \"مناظرتها بالنسبة إلى O\", \"النقطة المناظرة\"]"
+      "lieu": "exercices/07-devoir-nature-et-ecriture-decimale.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur 1000/121 l'attribue à « الضرب في 100 وحده » ; ce calcul ne le donne pas : multiplier numérateur et dénominateur par 100 donne 1000/12,1.",
+      "preuve": "(10 × 100)/(0,121 × 100) = 1000/12,1 (dénominateur non entier), pas 1000/121. Le distracteur 1000/121 vient de l'erreur 0,121 = 121/100 (deux chiffres comptés au lieu de trois) : 10 ÷ (121/100) = 1000/121. De même 100/121 ← 0,121 = 121/10 et 100000/121 ← 0,121 = 121/10000 (vérifié au script avec fractions.Fraction). La clé c (10000/121) est juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الضرب في 100 وحده يعطي 1000/121، وهو الخطأ الذي يقود إلى الحكم بأنّ العدد أصمّ، لأنّ 1000 ليس مربّعًا كاملًا.",
+        "apres": "أمّا عدّ رقمين فقط بعد الفاصل، أي كتابة 0,121 = 121/100 بدل 121/1000، فيعطي 10 × 100/121 = 1000/121، وهو الخطأ الذي يقود إلى الحكم بأنّ العدد أصمّ، لأنّ 1000 ليس مربّعًا كاملًا."
+      },
+      "suite": "corrigé"
     },
     {
-     "champ": "explanation",
-     "avant": "وكلّ عدد حقيقي فاصلة نقطة وحيدة، فالنقطة الموافقة لـ −x وحيدة هي أيضًا.",
-     "apres": "وكلّ عدد حقيقي فاصلة نقطة وحيدة، فالنقطة الموافقة لـ −x وحيدة هي أيضًا: نسمّي M′ مناظرة M بالنسبة إلى O."
-    }
-   ]
-  },
-  {
-   "lieu": "cours.md § 🏰 عوالم الأعداد — لماذا لم يكفِ عالم واحد؟",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "Le terme « ناطق » (rationnel) est employé dès cours.md § الأعداد الصمّاء (exemple « 0,272727… ناطق ») et par quiz#2, 01-pratique#2, 02-boss#2, 04-defi#7 (answerKey « عدد ناطق »), sans jamais être défini ni rattaché à « كسري ». Le manuel (fiche ch.02, § 3) n'emploie que « عدد كسري » : l'élève ne peut pas savoir que ناطق = كسري.",
-   "preuve": "grep « ناطق » : première occurrence ligne 125 (exemple), aucune définition ; la fiche maths.md 9eme-base ne contient pas ce terme pour ce chapitre.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "- **ℚ** الأعداد الكسرية النسبية: تُكتب على شكل كسر a/b حيث a وb صحيحان نسبيان وb ≠ 0.",
-    "apres": "- **ℚ** الأعداد الكسرية النسبية، وتُسمّى أيضًا الأعداد الناطقة: تُكتب على شكل كسر a/b حيث a وb صحيحان نسبيان وb ≠ 0."
-   }
-  },
-  {
-   "lieu": "cours.md § ⚡ الأعداد الصمّاء — حين لا يوجد أيّ دور",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "Le symbole ∩ (تقاطع) n'est enseigné ni dans cours.md / resume.md (0 occurrence) ni dans les cours de 7ᵉ/8ᵉ du corpus, alors que quatre questions de 08-devoir (#3, #4, #5, #7) portent sur B ∩ I, B ∩ 𝔻, A ∩ B, E ∩ ℚ. Le manuel l'emploie (ex. 4 p.28, « A ∩ ℝ ; A ∩ ℚ … »), donc c'est au programme : il manque seulement au cours.",
-   "preuve": "grep '∩' sur content/math/01-nombres-reels/cours.md, resume.md, content/math-7eme, content/math-8eme : aucune occurrence dans un cours.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "مجموعة الأعداد الحقيقية ℝ هي اتّحاد مجموعة الأعداد الكسرية ℚ ومجموعة الأعداد الصمّاء، ونرمز\nلهذه الأخيرة بالرمز **I**، فنكتب: ℝ = ℚ ∪ I.",
-    "apres": "مجموعة الأعداد الحقيقية ℝ هي اتّحاد مجموعة الأعداد الكسرية ℚ ومجموعة الأعداد الصمّاء، ونرمز\nلهذه الأخيرة بالرمز **I**، فنكتب: ℝ = ℚ ∪ I.\nوتقاطع مجموعتين A وB، ونكتبه A ∩ B، هو مجموعة العناصر المشتركة بينهما، مثل: {0 ; √2 ; 1/3} ∩ ℚ = {0 ; 1/3}."
-   }
-  },
-  {
-   "lieu": "cours.md § 🔢 الكتابات العشرية لعدد كسري",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "La méthode « رقم في رتبة معيّنة » est énoncée sans ses deux limites : (1) le cas du reste 0 (le rang tombe sur le DERNIER chiffre de la période) n'est pas enseigné, alors que 07-devoir#6 (d2) le teste précisément ; (2) prise à la lettre, la règle est fausse pour une écriture à pré-période comme 0,1(36), l'exemple même de la section (et du manuel, نشاط 2 : rang 1000 de 3/22). Le résumé reprend la règle sans réserve. Doute P0/P1 (aucune question ne teste la pré-période) → P1.",
-   "preuve": "1279857690 mod 6 = 0 → chiffre de rang 6 de 123456 = 6 (clé de 07#6) ; la méthode du cours ne dit pas quoi faire d'un reste 0. Pour 3/22 = 0,13636…, rang 1000 : règle littérale 1000 = 2×500 + 0 → dernier chiffre de 36 = 6 ; en réalité les rangs pairs ≥ 2 portent 3 (vérifié au script : str(Fraction(3,22)) développé à 1000 décimales → 3).",
-   "correction": [
-    {
-     "champ": "cours.md",
-     "avant": "بما أنّ الدور يتكرّر بانتظام، يكفي أن نقسم رتبة الرقم على طول الدور وننظر إلى **الباقي**.",
-     "apres": "إذا بدأ الدور من أوّل رقم بعد الفاصل، مثل 0,(142857)، يكفي أن نقسم رتبة الرقم على طول الدور وننظر إلى **الباقي**؛ وإذا كان الباقي 0 فالرقم المطلوب هو **آخر** رقم في الدور."
+      "lieu": "exercices/07-devoir-nature-et-ecriture-decimale.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Même diagnostic faux que #1 : « ضرب غالبًا في 100 بدل 1000، فوصل إلى √(1000/121) » — multiplier les deux termes par 100 conduit à 1000/12,1, pas à 1000/121.",
+      "preuve": "(10 × 100)/(0,121 × 100) = 1000/12,1. On n'obtient √(1000/121) qu'en écrivant 0,121 = 121/100. La clé b (عدد كسري غير عشري : 100/11 = 9,(09)) est juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ومن حكم بأنّه أصمّ فقد ضرب غالبًا في 100 بدل 1000، فوصل إلى √(1000/121) الذي لا يُبسَّط.",
+        "apres": "ومن حكم بأنّه أصمّ فقد كتب غالبًا 0,121 = 121/100 بدل 121/1000، فوصل إلى √(1000/121) الذي لا يُبسَّط."
+      },
+      "suite": "corrigé"
     },
     {
-     "champ": "resume.md",
-     "avant": "- **رقم في رتبة معيّنة**: نقسم الرتبة على طول الدور وننظر إلى الباقي.",
-     "apres": "- **رقم في رتبة معيّنة**: إذا بدأ الدور بعد الفاصل مباشرة، نقسم الرتبة على طول الدور وننظر إلى الباقي — والباقي 0 يدلّ على آخر رقم في الدور."
-    }
-   ]
-  },
-  {
-   "lieu": "exercices/07-devoir-nature-et-ecriture-decimale.json#8",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "La clé (option c) et l'explication justifient l'irrationalité par √(14/9) = √14/3 puis « √14 أصمّ ومنه √14/3 أصمّ » : la règle √(a/b) = √a/√b et « irrationnel ÷ rationnel = irrationnel » ne sont pas enseignées dans ce chapitre (le cours les renvoie explicitement au « للتوسّع… خارج هذا الفصل ») et sont hors du ch.2 du manuel (fiche § 6 : « ni √a / √b »). La réponse est juste ; la justification-clé repose sur un non-enseigné.",
-   "preuve": "14/9 est irréductible ; si √(14/9) = p/q irréductible, 14q² = 9p² ⇒ 9 | q², 14 | p²… on retrouve que 14 devrait être un carré : √(14/9) est bien irrationnel. Mais cours.md n'enseigne que « مربّع الكسر هو مربّع بسطه على مربّع مقامه » (√(4/9) = 2/3).",
-   "correction": [
-    {
-     "champ": "options.c.text",
-     "avant": "عدد أصمّ، لأنّ √(14/9) = √14/3 و 14 ليس مربّعًا كاملًا",
-     "apres": "عدد أصمّ، لأنّ 14/9 ليس مربّع أيّ عدد كسري، إذ 14 ليس مربّعًا كاملًا"
+      "lieu": "exercices/05-entrainement.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "short_answer : la réponse naturelle pour une نقطة est au féminin (« مناظرة M بالنسبة إلى O », « مناظرتها ») — c'est la forme du cours lui-même (« فاصلة مناظرتها C′ ») et du manuel (« مناظرتي C و D ») — mais acceptedAnswers ne contient que des formes masculines : une réponse juste est refusée. De plus l'explication ne nomme jamais la réponse.",
+      "preuve": "Réponse à l'aveugle « مناظرة M بالنسبة إلى O » refusée par comparer.py (clé : المناظر بالنسبة إلى O / المناظر / نظير M بالنسبة إلى O / المناظر بالنسبة إلى الأصل). cours.md § تدريج, bloc verifie : « ما فاصلة مناظرتها C′ بالنسبة إلى O؟ ». Aucune variante ajoutée n'égale un élément déclaré faux (pas d'options, pas d'expectedMistakes).",
+      "correction": [
+        {
+          "champ": "acceptedAnswers",
+          "avant": "[\"المناظر\", \"نظير M بالنسبة إلى O\", \"المناظر بالنسبة إلى الأصل\"]",
+          "apres": "[\"المناظر\", \"نظير M بالنسبة إلى O\", \"المناظر بالنسبة إلى الأصل\", \"مناظرة M بالنسبة إلى O\", \"مناظرة M\", \"مناظرتها بالنسبة إلى O\", \"النقطة المناظرة\"]"
+        },
+        {
+          "champ": "explanation",
+          "avant": "وكلّ عدد حقيقي فاصلة نقطة وحيدة، فالنقطة الموافقة لـ −x وحيدة هي أيضًا.",
+          "apres": "وكلّ عدد حقيقي فاصلة نقطة وحيدة، فالنقطة الموافقة لـ −x وحيدة هي أيضًا: نسمّي M′ مناظرة M بالنسبة إلى O."
+        }
+      ],
+      "suite": "corrigé"
     },
     {
-     "champ": "explanation",
-     "avant": "ما تحت الجذر كسري: 1,(5) = 14/9. والسؤال عن جذره: المقام 9 = 3² مربّع كامل، أمّا البسط 14 فليس مربّع أيّ عدد صحيح، فالعدد √14 أصمّ، ومنه √(14/9) = √14/3 عدد أصمّ ✓.",
-     "apres": "ما تحت الجذر كسري: 1,(5) = 14/9، وهو كسر مختزل. ومربّع الكسر هو مربّع بسطه على مربّع مقامه، فلكي يكون √(14/9) كسريًّا يجب أن يكون 14 و 9 مربّعين كاملين. المقام 9 = 3² مربّع كامل، أمّا البسط 14 فليس مربّع أيّ عدد صحيح (3² = 9 و 4² = 16)، إذن √(14/9) عدد أصمّ ✓."
+      "lieu": "cours.md § 🏰 عوالم الأعداد — لماذا لم يكفِ عالم واحد؟",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le terme « ناطق » (rationnel) est employé dès cours.md § الأعداد الصمّاء (exemple « 0,272727… ناطق ») et par quiz#2, 01-pratique#2, 02-boss#2, 04-defi#7 (answerKey « عدد ناطق »), sans jamais être défini ni rattaché à « كسري ». Le manuel (fiche ch.02, § 3) n'emploie que « عدد كسري » : l'élève ne peut pas savoir que ناطق = كسري.",
+      "preuve": "grep « ناطق » : première occurrence ligne 125 (exemple), aucune définition ; la fiche maths.md 9eme-base ne contient pas ce terme pour ce chapitre.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **ℚ** الأعداد الكسرية النسبية: تُكتب على شكل كسر a/b حيث a وb صحيحان نسبيان وb ≠ 0.",
+        "apres": "- **ℚ** الأعداد الكسرية النسبية، وتُسمّى أيضًا الأعداد الناطقة: تُكتب على شكل كسر a/b حيث a وb صحيحان نسبيان وb ≠ 0."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ الأعداد الصمّاء — حين لا يوجد أيّ دور",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le symbole ∩ (تقاطع) n'est enseigné ni dans cours.md / resume.md (0 occurrence) ni dans les cours de 7ᵉ/8ᵉ du corpus, alors que quatre questions de 08-devoir (#3, #4, #5, #7) portent sur B ∩ I, B ∩ 𝔻, A ∩ B, E ∩ ℚ. Le manuel l'emploie (ex. 4 p.28, « A ∩ ℝ ; A ∩ ℚ … »), donc c'est au programme : il manque seulement au cours.",
+      "preuve": "grep '∩' sur content/math/01-nombres-reels/cours.md, resume.md, content/math-7eme, content/math-8eme : aucune occurrence dans un cours.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "مجموعة الأعداد الحقيقية ℝ هي اتّحاد مجموعة الأعداد الكسرية ℚ ومجموعة الأعداد الصمّاء، ونرمز\nلهذه الأخيرة بالرمز **I**، فنكتب: ℝ = ℚ ∪ I.",
+        "apres": "مجموعة الأعداد الحقيقية ℝ هي اتّحاد مجموعة الأعداد الكسرية ℚ ومجموعة الأعداد الصمّاء، ونرمز\nلهذه الأخيرة بالرمز **I**، فنكتب: ℝ = ℚ ∪ I.\nوتقاطع مجموعتين A وB، ونكتبه A ∩ B، هو مجموعة العناصر المشتركة بينهما، مثل: {0 ; √2 ; 1/3} ∩ ℚ = {0 ; 1/3}."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔢 الكتابات العشرية لعدد كسري",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La méthode « رقم في رتبة معيّنة » est énoncée sans ses deux limites : (1) le cas du reste 0 (le rang tombe sur le DERNIER chiffre de la période) n'est pas enseigné, alors que 07-devoir#6 (d2) le teste précisément ; (2) prise à la lettre, la règle est fausse pour une écriture à pré-période comme 0,1(36), l'exemple même de la section (et du manuel, نشاط 2 : rang 1000 de 3/22). Le résumé reprend la règle sans réserve. Doute P0/P1 (aucune question ne teste la pré-période) → P1.",
+      "preuve": "1279857690 mod 6 = 0 → chiffre de rang 6 de 123456 = 6 (clé de 07#6) ; la méthode du cours ne dit pas quoi faire d'un reste 0. Pour 3/22 = 0,13636…, rang 1000 : règle littérale 1000 = 2×500 + 0 → dernier chiffre de 36 = 6 ; en réalité les rangs pairs ≥ 2 portent 3 (vérifié au script : str(Fraction(3,22)) développé à 1000 décimales → 3).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "بما أنّ الدور يتكرّر بانتظام، يكفي أن نقسم رتبة الرقم على طول الدور وننظر إلى **الباقي**.",
+          "apres": "إذا بدأ الدور من أوّل رقم بعد الفاصل، مثل 0,(142857)، يكفي أن نقسم رتبة الرقم على طول الدور وننظر إلى **الباقي**؛ وإذا كان الباقي 0 فالرقم المطلوب هو **آخر** رقم في الدور."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **رقم في رتبة معيّنة**: نقسم الرتبة على طول الدور وننظر إلى الباقي.",
+          "apres": "- **رقم في رتبة معيّنة**: إذا بدأ الدور بعد الفاصل مباشرة، نقسم الرتبة على طول الدور وننظر إلى الباقي — والباقي 0 يدلّ على آخر رقم في الدور."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/07-devoir-nature-et-ecriture-decimale.json#8",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La clé (option c) et l'explication justifient l'irrationalité par √(14/9) = √14/3 puis « √14 أصمّ ومنه √14/3 أصمّ » : la règle √(a/b) = √a/√b et « irrationnel ÷ rationnel = irrationnel » ne sont pas enseignées dans ce chapitre (le cours les renvoie explicitement au « للتوسّع… خارج هذا الفصل ») et sont hors du ch.2 du manuel (fiche § 6 : « ni √a / √b »). La réponse est juste ; la justification-clé repose sur un non-enseigné.",
+      "preuve": "14/9 est irréductible ; si √(14/9) = p/q irréductible, 14q² = 9p² ⇒ 9 | q², 14 | p²… on retrouve que 14 devrait être un carré : √(14/9) est bien irrationnel. Mais cours.md n'enseigne que « مربّع الكسر هو مربّع بسطه على مربّع مقامه » (√(4/9) = 2/3).",
+      "correction": [
+        {
+          "champ": "options.c.text",
+          "avant": "عدد أصمّ، لأنّ √(14/9) = √14/3 و 14 ليس مربّعًا كاملًا",
+          "apres": "عدد أصمّ، لأنّ 14/9 ليس مربّع أيّ عدد كسري، إذ 14 ليس مربّعًا كاملًا"
+        },
+        {
+          "champ": "explanation",
+          "avant": "ما تحت الجذر كسري: 1,(5) = 14/9. والسؤال عن جذره: المقام 9 = 3² مربّع كامل، أمّا البسط 14 فليس مربّع أيّ عدد صحيح، فالعدد √14 أصمّ، ومنه √(14/9) = √14/3 عدد أصمّ ✓.",
+          "apres": "ما تحت الجذر كسري: 1,(5) = 14/9، وهو كسر مختزل. ومربّع الكسر هو مربّع بسطه على مربّع مقامه، فلكي يكون √(14/9) كسريًّا يجب أن يكون 14 و 9 مربّعين كاملين. المقام 9 = 3² مربّع كامل، أمّا البسط 14 فليس مربّع أيّ عدد صحيح (3² = 9 و 4² = 16)، إذن √(14/9) عدد أصمّ ✓."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/08-devoir-ensembles-et-intersections.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication reprend « √(14/9) = √14/3 فأصمّ » (même raccourci non enseigné que 07#8).",
+      "preuve": "Voir 07#8. Clé b {0 ; 3/2} juste : √(9/4) = 3/2, √(14/9), −√8, π irrationnels.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أمّا √(1,(5)) = √(14/9) = √14/3 فأصمّ لأنّ 14 ليس مربّعًا كاملًا",
+        "apres": "أمّا √(1,(5)) = √(14/9) فأصمّ لأنّ 14/9 ليس مربّع أيّ عدد كسري (14 ليس مربّعًا كاملًا)"
+      }
+    },
+    {
+      "lieu": "exercices/08-devoir-ensembles-et-intersections.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le diagnostic du distracteur √3/4 passe par √27 = 3√3, réduction de racine non enseignée à ce stade (chapitre racines carrées, displayOrder suivant ; fiche ch.02 : « ni réduction de √8 en 2√2 »). Calcul juste : √27/12 = 3√3/12 = √3/4.",
+      "preuve": "√27/12 = 5,196/12 = 0,433 = √3/4 ✓ (script).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والثاني جذر 27 وحده لأنّ √27 = 3√3 و 3√3/12 = √3/4.",
+        "apres": "والثاني يُبقي جذرًا في البسط وحده بدل أن يختزل الكسر أوّلًا."
+      }
+    },
+    {
+      "lieu": "exercices/08-devoir-ensembles-et-intersections.json#6",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Calcul de puissances (factoriser 3²⁰¹⁹, aᵐ × aⁿ) : acquis de 8ᵉ, mais absent de cours.md et le chapitre puissances (16) vient après (displayOrder 5) ; hors du ch.2 du manuel (fiche § 6 : « Aucune puissance »). Item tiré d'un devoir réel, juste ; à signaler seulement.",
+      "preuve": "3²⁰²¹/(3²⁰²⁰ + 3²⁰¹⁹) = 9·3²⁰¹⁹/(4·3²⁰¹⁹) = 9/4 (Fraction exacte au script). Diagnostics des distracteurs vérifiés : 3²⁰²¹/3⁴⁰³⁹ = 1/3²⁰¹⁸ ; 3²⁰²¹/(2·3²⁰²⁰) = 3/2 ; 3²⁰²¹/3²⁰²⁰ = 3.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "(aucune)",
+        "apres": "(aucune — signalement de périmètre)"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Second diagnostic « إضافة 1 إلى الجزء العشري بدل الجزء الصحيح » ne produit aucune des options ; le distracteur 4,1(6) n'est attribué à aucune erreur, 2,1(6) non plus.",
+      "preuve": "19/6 = 3,1666… ; aucune option n'est obtenue en ajoutant 1 à la partie décimale.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الأخطاء الشائعة: تغيير الدور، أو إضافة 1 إلى الجزء العشري بدل الجزء الصحيح.",
+        "apres": "الأخطاء الشائعة: تغيير الدور فيُكتب 3,(16)، أو نسخ كتابة 13/6 دون إضافة 1 فيبقى 2,1(6)، أو إضافة 2 بدل 1 فينتج 4,1(6)."
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "short_answer : l'explication ne nomme jamais la réponse attendue (« قيمة تقريبية بالزيادة »).",
+      "preuve": "Texte de l'explication sans le mot بالزيادة.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فالعدد √2 محصور فعلًا بين العددين، وكلّ طرف يحمل الاسم الموافق لموقعه.",
+        "apres": "فالعدد √2 محصور فعلًا بين العددين، وكلّ طرف يحمل الاسم الموافق لموقعه: العدد 1,5 قيمة تقريبية بالزيادة للعدد √2."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "short_answer : l'explication parle de « هذه العائلة » sans jamais dire que 3/22 est كسري / ناطق.",
+      "preuve": "Texte de l'explication sans كسري ni ناطق.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "وحدها الكتابة غير المتناهية وغير الدوريّة تخرج من هذه العائلة.",
+        "apres": "وحدها الكتابة غير المتناهية وغير الدوريّة تخرج من هذه العائلة. إذن 3/22 عدد كسري (ناطق): هو خارج قسمة العدد 3 على العدد 22."
+      }
+    },
+    {
+      "lieu": "cours.md § 📏 تدريج مستقيم بواسطة الأعداد الحقيقية",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Glose française erronée : « المستقيم العددي (droite graduée) » ; le manuel distingue مستقيم مدرّج (droite graduée) et المستقيم العددي (droite numérique).",
+      "preuve": "Fiche ch.02 § 3 : « المستقيم العددي | la droite numérique » ; « مستقيم مدرج | droite graduée ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "**المستقيم العددي** (droite graduée)",
+        "apres": "**المستقيم العددي** (droite numérique)"
+      }
+    },
+    {
+      "lieu": "cours.md § ⚡ الأعداد الصمّاء — حين لا يوجد أيّ دور",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« ولا يمكن كتابة أيّ منه على شكل كسر » : أيّ + ضمير مفرد عائد على «العدد» تركيب غير سليم.",
+      "preuve": "أيّ تقتضي جمعًا أو جنسًا (أيٍّ منها) ؛ المرجع هنا مفرد.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "ولا يمكن كتابة\nأيّ منه على شكل كسر.",
+        "apres": "ولا يمكن كتابته\nعلى شكل كسر."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Trois items de calcul sur les relatifs (02-boss#1, 03-revision#5, 05-entrainement#1) sont hors du thème du chapitre (acquis de 7ᵉ, non enseignés dans ce cours) ; justes, ils diluent le boss « طبيعة الأعداد الحقيقية ».",
+      "preuve": "(−3)(−4)+(−2) = 10 ; −3+8 = 5 ; (−2)·4+(−5)(−3) = 7 ; diagnostics de distracteurs vérifiés.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(aucune)",
+        "apres": "(aucune)"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampes de difficulté non monotones (01-pratique 1,1,1,2,1,2,2 ; 02-boss 2,1,2,1,2,3,3 ; 03-revision 2,3,1,3,1,2,3 ; 05 2,1,2,2,3,3,3 ; 06 2,3,3,3,3,2,3) : le tri à l'émission réordonne. Aucune chaîne décomposée concernée (07 et 08 sont monotones).",
+      "preuve": "Lecture des champs difficulty.",
+      "correction": {
+        "champ": "difficulty",
+        "avant": "(aucune)",
+        "apres": "(aucune)"
+      }
     }
-   ]
-  },
-  {
-   "lieu": "exercices/08-devoir-ensembles-et-intersections.json#7",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "L'explication reprend « √(14/9) = √14/3 فأصمّ » (même raccourci non enseigné que 07#8).",
-   "preuve": "Voir 07#8. Clé b {0 ; 3/2} juste : √(9/4) = 3/2, √(14/9), −√8, π irrationnels.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "أمّا √(1,(5)) = √(14/9) = √14/3 فأصمّ لأنّ 14 ليس مربّعًا كاملًا",
-    "apres": "أمّا √(1,(5)) = √(14/9) فأصمّ لأنّ 14/9 ليس مربّع أيّ عدد كسري (14 ليس مربّعًا كاملًا)"
-   }
-  },
-  {
-   "lieu": "exercices/08-devoir-ensembles-et-intersections.json#1",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Le diagnostic du distracteur √3/4 passe par √27 = 3√3, réduction de racine non enseignée à ce stade (chapitre racines carrées, displayOrder suivant ; fiche ch.02 : « ni réduction de √8 en 2√2 »). Calcul juste : √27/12 = 3√3/12 = √3/4.",
-   "preuve": "√27/12 = 5,196/12 = 0,433 = √3/4 ✓ (script).",
-   "correction": {
-    "champ": "explanation",
-    "avant": "والثاني جذر 27 وحده لأنّ √27 = 3√3 و 3√3/12 = √3/4.",
-    "apres": "والثاني يُبقي جذرًا في البسط وحده بدل أن يختزل الكسر أوّلًا."
-   }
-  },
-  {
-   "lieu": "exercices/08-devoir-ensembles-et-intersections.json#6",
-   "gravite": "P2",
-   "categorie": "non-enseigne",
-   "constat": "Calcul de puissances (factoriser 3²⁰¹⁹, aᵐ × aⁿ) : acquis de 8ᵉ, mais absent de cours.md et le chapitre puissances (16) vient après (displayOrder 5) ; hors du ch.2 du manuel (fiche § 6 : « Aucune puissance »). Item tiré d'un devoir réel, juste ; à signaler seulement.",
-   "preuve": "3²⁰²¹/(3²⁰²⁰ + 3²⁰¹⁹) = 9·3²⁰¹⁹/(4·3²⁰¹⁹) = 9/4 (Fraction exacte au script). Diagnostics des distracteurs vérifiés : 3²⁰²¹/3⁴⁰³⁹ = 1/3²⁰¹⁸ ; 3²⁰²¹/(2·3²⁰²⁰) = 3/2 ; 3²⁰²¹/3²⁰²⁰ = 3.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "(aucune)",
-    "apres": "(aucune — signalement de périmètre)"
-   }
-  },
-  {
-   "lieu": "exercices/04-defi.json#2",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Second diagnostic « إضافة 1 إلى الجزء العشري بدل الجزء الصحيح » ne produit aucune des options ; le distracteur 4,1(6) n'est attribué à aucune erreur, 2,1(6) non plus.",
-   "preuve": "19/6 = 3,1666… ; aucune option n'est obtenue en ajoutant 1 à la partie décimale.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "الأخطاء الشائعة: تغيير الدور، أو إضافة 1 إلى الجزء العشري بدل الجزء الصحيح.",
-    "apres": "الأخطاء الشائعة: تغيير الدور فيُكتب 3,(16)، أو نسخ كتابة 13/6 دون إضافة 1 فيبقى 2,1(6)، أو إضافة 2 بدل 1 فينتج 4,1(6)."
-   }
-  },
-  {
-   "lieu": "exercices/03-revision.json#7",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "short_answer : l'explication ne nomme jamais la réponse attendue (« قيمة تقريبية بالزيادة »).",
-   "preuve": "Texte de l'explication sans le mot بالزيادة.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "فالعدد √2 محصور فعلًا بين العددين، وكلّ طرف يحمل الاسم الموافق لموقعه.",
-    "apres": "فالعدد √2 محصور فعلًا بين العددين، وكلّ طرف يحمل الاسم الموافق لموقعه: العدد 1,5 قيمة تقريبية بالزيادة للعدد √2."
-   }
-  },
-  {
-   "lieu": "exercices/04-defi.json#7",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "short_answer : l'explication parle de « هذه العائلة » sans jamais dire que 3/22 est كسري / ناطق.",
-   "preuve": "Texte de l'explication sans كسري ni ناطق.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "وحدها الكتابة غير المتناهية وغير الدوريّة تخرج من هذه العائلة.",
-    "apres": "وحدها الكتابة غير المتناهية وغير الدوريّة تخرج من هذه العائلة. إذن 3/22 عدد كسري (ناطق): هو خارج قسمة العدد 3 على العدد 22."
-   }
-  },
-  {
-   "lieu": "cours.md § 📏 تدريج مستقيم بواسطة الأعداد الحقيقية",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Glose française erronée : « المستقيم العددي (droite graduée) » ; le manuel distingue مستقيم مدرّج (droite graduée) et المستقيم العددي (droite numérique).",
-   "preuve": "Fiche ch.02 § 3 : « المستقيم العددي | la droite numérique » ; « مستقيم مدرج | droite graduée ».",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "**المستقيم العددي** (droite graduée)",
-    "apres": "**المستقيم العددي** (droite numérique)"
-   }
-  },
-  {
-   "lieu": "cours.md § ⚡ الأعداد الصمّاء — حين لا يوجد أيّ دور",
-   "gravite": "P2",
-   "categorie": "langue",
-   "constat": "« ولا يمكن كتابة أيّ منه على شكل كسر » : أيّ + ضمير مفرد عائد على «العدد» تركيب غير سليم.",
-   "preuve": "أيّ تقتضي جمعًا أو جنسًا (أيٍّ منها) ؛ المرجع هنا مفرد.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "ولا يمكن كتابة\nأيّ منه على شكل كسر.",
-    "apres": "ولا يمكن كتابته\nعلى شكل كسر."
-   }
-  },
-  {
-   "lieu": "exercices/02-boss.json#1",
-   "gravite": "P3",
-   "categorie": "style",
-   "constat": "Trois items de calcul sur les relatifs (02-boss#1, 03-revision#5, 05-entrainement#1) sont hors du thème du chapitre (acquis de 7ᵉ, non enseignés dans ce cours) ; justes, ils diluent le boss « طبيعة الأعداد الحقيقية ».",
-   "preuve": "(−3)(−4)+(−2) = 10 ; −3+8 = 5 ; (−2)·4+(−5)(−3) = 7 ; diagnostics de distracteurs vérifiés.",
-   "correction": {
-    "champ": "prompt",
-    "avant": "(aucune)",
-    "apres": "(aucune)"
-   }
-  },
-  {
-   "lieu": "exercices/03-revision.json",
-   "gravite": "P3",
-   "categorie": "forme",
-   "constat": "Rampes de difficulté non monotones (01-pratique 1,1,1,2,1,2,2 ; 02-boss 2,1,2,1,2,3,3 ; 03-revision 2,3,1,3,1,2,3 ; 05 2,1,2,2,3,3,3 ; 06 2,3,3,3,3,2,3) : le tri à l'émission réordonne. Aucune chaîne décomposée concernée (07 et 08 sont monotones).",
-   "preuve": "Lecture des champs difficulty.",
-   "correction": {
-    "champ": "difficulty",
-    "avant": "(aucune)",
-    "apres": "(aucune)"
-   }
-  }
- ],
- "verdict": "Clés toutes justes ; deux P0 d'explication (diagnostic faux du distracteur 1000/121 dans 07#1 et 07#4) et quatre lacunes d'enseignement P1 à combler dans le cours, plus une short_answer qui refuse la forme féminine juste."
+  ],
+  "verdict": "Clés toutes justes ; deux P0 d'explication (diagnostic faux du distracteur 1000/121 dans 07#1 et 07#4) et quatre lacunes d'enseignement P1 à combler dans le cours, plus une short_answer qui refuse la forme féminine juste."
 }
