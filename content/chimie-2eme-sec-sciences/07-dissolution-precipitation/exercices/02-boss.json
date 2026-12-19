@@ -1,0 +1,120 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de la saturation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On mélange 1 cm³ de chacune des deux solutions indiquées. Dans quel mélange un précipité apparaît-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NaCl à 1 mol·L⁻¹ et KNO₃ à 1 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "ZnSO₄ à 1 mol·L⁻¹ et KNO₃ à 1 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "NaCl à 0,02 mol·L⁻¹ et Pb(NO₃)₂ à 0,01 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.precipitation-par-quantites"
+        },
+        {
+          "id": "d",
+          "text": "KCl à 0,5 mol·L⁻¹ et AgNO₃ à 0,5 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ag⁺, apporté par le nitrate d'argent, et Cl⁻, apporté par le chlorure de potassium, forment le couple qui précipite : Ag⁺ + Cl⁻ → AgCl(sd) ✓. Avec KNO₃, les ions Na⁺, Cl⁻, Zn²⁺, SO₄²⁻, K⁺ et NO₃⁻ ne forment aucun couple qui précipite. Le piège : Pb²⁺ et Cl⁻ peuvent bien précipiter, mais ces deux solutions sont celles du cours diluées cinquante fois ; à ces concentrations, le mélange reste limpide.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 15 °C, la solubilité du carbonate de lithium Li₂CO₃ est 14 g·L⁻¹. On agite longuement 3,0 g de Li₂CO₃ dans 150 mL d'eau à 15 °C. Quelle masse de solide reste non dissoute ? Répondre en grammes.",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "On peut dissoudre au plus m_max = s × V = 14 × 0,150 = 2,1 g. Comme 3,0 g > 2,1 g, la solution est saturée et 3,0 − 2,1 = 0,9 g restent solides ✓. Le piège : comparer 3,0 g à 14 g·L⁻¹ sans tenir compte du volume fait croire que tout se dissout, alors que s est une masse par litre et que l'on n'a que 0,150 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On agite longuement 3,0 g de carbonate de lithium Li₂CO₃ dans 150 mL d'eau à 15 °C, température à laquelle s = 14 g·L⁻¹ ; M(Li₂CO₃) = 74 g·mol⁻¹. Quelle est la concentration des ions lithium Li⁺ dans la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,19 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        },
+        {
+          "id": "b",
+          "text": "0,38 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,54 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.dissolution-crue-illimitee"
+        },
+        {
+          "id": "d",
+          "text": "28 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "m_max = 14 × 0,150 = 2,1 g < 3,0 g : la solution est saturée, donc C = s = 14 / 74 ≈ 0,19 mol·L⁻¹. La dissociation Li₂CO₃ → 2 Li⁺ + CO₃²⁻ donne deux ions Li⁺ par unité dissoute : [Li⁺] = 2 × 0,19 ≈ 0,38 mol·L⁻¹ ✓. Le piège : compter les 3,0 g comme dissous donne C = 3,0 / (74 × 0,150) ≈ 0,27 mol·L⁻¹, puis 0,54 mol·L⁻¹, alors qu'une partie du solide reste au fond. Oublier le coefficient 2 laisse 0,19 mol·L⁻¹, et doubler 14 g·L⁻¹ sans diviser par M ne donne pas une concentration molaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Solubilité de l'hydroxyde de baryum Ba(OH)₂ selon la température :\n10 °C : 35 g·L⁻¹ ; 20 °C : 45 g·L⁻¹ ; 30 °C : 60 g·L⁻¹ ; 40 °C : 80 g·L⁻¹ ; 50 °C : 110 g·L⁻¹ ; 60 °C : 180 g·L⁻¹\nOn introduit 55 g de Ba(OH)₂ dans de l'eau de façon à obtenir 0,5 L de solution à 25 °C, puis on chauffe sans évaporation. À partir de quelle température la dissolution est-elle totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 °C",
+          "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
+        },
+        {
+          "id": "b",
+          "text": "40 °C"
+        },
+        {
+          "id": "c",
+          "text": "50 °C"
+        },
+        {
+          "id": "d",
+          "text": "60 °C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Entièrement dissous, 55 g dans 0,5 L donneraient 55 / 0,5 = 110 g·L⁻¹. La solubilité atteint 110 g·L⁻¹ à 50 °C : c'est à partir de 50 °C que tout est dissous ✓. À 40 °C, on ne peut dissoudre que 80 × 0,5 = 40 g. Le piège : comparer 55 g directement aux 60 g·L⁻¹ de 30 °C oublie qu'on ne dispose que d'un demi-litre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La solubilité de l'hydroxyde de baryum Ba(OH)₂ vaut 180 g·L⁻¹ à 60 °C et 45 g·L⁻¹ à 20 °C. On dissout entièrement 55 g de Ba(OH)₂ dans de l'eau pour obtenir 0,5 L de solution à 60 °C, puis on refroidit jusqu'à 20 °C. Quelle masse de Ba(OH)₂ solide se dépose ? Répondre en grammes.",
+      "answerKey": {
+        "value": 32.5,
+        "tolerance": 0.3,
+        "unit": "g"
+      },
+      "explanation": "À 60 °C, 55 / 0,5 = 110 g·L⁻¹ < 180 g·L⁻¹ : tout est bien dissous. À 20 °C, on ne peut garder dissous que 45 × 0,5 = 22,5 g ; le reste se dépose : 55 − 22,5 = 32,5 g ✓. Le piège : retrancher 45 de 55 sans multiplier par le volume donne 10 g, comme si la solution occupait un litre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 3,0 g d'hydroxyde de sodium NaOH, électrolyte fort (M = 40 g·mol⁻¹), dans l'eau pour obtenir 100 mL de solution (S₁). Pour précipiter pratiquement tous les ions Fe³⁺ contenus dans 0,1 L d'une solution de chlorure de fer (III) FeCl₃, il faut au moins 50 mL de (S₁). Quelle est la concentration molaire de la solution de chlorure de fer (III) ? Répondre en mol·L⁻¹.",
+      "answerKey": {
+        "value": 0.125,
+        "tolerance": 0.003,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "C₁ = (3,0 / 40) / 0,100 = 0,75 mol·L⁻¹, et NaOH → Na⁺ + OH⁻ donne [OH⁻] = 0,75 mol·L⁻¹. Dans 50 mL : n(OH⁻) = 0,75 × 0,050 = 0,0375 mol. L'équation Fe³⁺ + 3 OH⁻ → Fe(OH)₃(sd) demande trois ions OH⁻ par ion Fe³⁺ : n(Fe³⁺) = 0,0375 / 3 = 0,0125 mol dans 0,1 L, soit C = 0,125 mol·L⁻¹ ✓, puisque FeCl₃ apporte un ion Fe³⁺. Le piège : oublier le coefficient 3 donne 0,375 mol·L⁻¹, trois fois trop.",
+      "difficulty": 3
+    }
+  ]
+}

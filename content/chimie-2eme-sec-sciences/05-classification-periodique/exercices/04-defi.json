@@ -1,0 +1,146 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître du tableau périodique",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on le nombre de liaisons covalentes que peut établir un atome ? Réponds en trois mots.",
+      "answerKey": {
+        "text": "capacité de covalence"
+      },
+      "expectedMistakes": [
+        {
+          "text": "électrons de valence",
+          "misconceptionTag": "phys.edif.liaisons-egales-electrons-valence"
+        }
+      ],
+      "explanation": "Ce nombre est égal au nombre d'électrons qui manquent à la couche externe de l'atome pour un duet (hydrogène) ou un octet (autres atomes) : 4 pour le carbone, 3 pour l'azote, 2 pour l'oxygène, 1 pour le chlore. Il se lit sur la colonne, mais ce n'est pas le nombre d'électrons de valence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "De la classification de Mendeleïev, qu'a conservé le tableau actuel, et qu'a-t-il abandonné ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conservé : le classement par numéro atomique Z ; abandonné : le regroupement des propriétés voisines",
+          "misconceptionTag": "phys.classif.critere-masse-z-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Conservé : le classement par masse molaire ; abandonné : le regroupement des propriétés voisines",
+          "misconceptionTag": "phys.classif.critere-masse-z-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Conservé : le classement par masse molaire ; abandonné : la prévision des éléments inconnus",
+          "misconceptionTag": "phys.classif.critere-masse-z-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Conservé : le regroupement des propriétés voisines ; abandonné : le classement par masse molaire"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Mendeleïev rangeait les éléments par masse molaire atomique croissante et réunissait ceux de propriétés voisines. Le tableau actuel garde ce regroupement, aujourd'hui en colonnes (les familles), mais range par numéro atomique Z : c'est la masse molaire qui a été abandonnée comme critère ✓. Le numéro atomique, inconnu en 1869, n'a pas pu être conservé de son tableau ; et le regroupement des propriétés voisines est justement ce qui fait l'intérêt du tableau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans quelle case du tableau simplifié l'hélium (Z = 2) est-il placé, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Période 1, colonne II : il a 2 électrons de valence, comme le béryllium et le magnésium",
+          "misconceptionTag": "phys.classif.helium-colonne-deux"
+        },
+        {
+          "id": "b",
+          "text": "Période 1, colonne VIII : sa couche externe porte un duet, comme le néon un octet"
+        },
+        {
+          "id": "c",
+          "text": "Période 2, colonne VIII : il a autant de couches occupées que le néon, son voisin"
+        },
+        {
+          "id": "d",
+          "text": "Période 1, colonne I : sa seule couche, K, est aussi celle de l'hydrogène"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'hélium, (K)², n'a qu'une couche occupée : période 1. Il n'a que 2 électrons de valence, mais il est placé en colonne VIII ✓ : sa couche externe porte son duet, ce qui le rend chimiquement stable comme le néon et l'argon avec leur octet. La règle « colonne = nombre d'électrons de valence » le rangerait à tort parmi les alcalino-terreux ; le néon a 2 couches occupées et l'hélium une seule ; et partager la couche K avec l'hydrogène ne fait pas de lui un élément de la colonne I.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un composé ionique a pour formule statistique Y₂O, où l'oxygène est l'élément de la colonne VI. L'élément Y est dans la 3ᵉ période. Quel est son numéro atomique Z ? Répondre par un nombre entier.",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "L'oxygène, en colonne VI, gagne 2 électrons : O²⁻. Pour que Y₂O soit neutre, chacun des deux ions de Y porte une charge +1 : Y⁺. Un élément qui perd 1 électron en a 1 de valence : colonne I. En 3ᵉ période, (K)²(L)⁸(M)¹, Z = 2 + 8 + 1 = 11 ✓ : c'est le sodium, et le composé est Na₂O. Prendre la 2ᵉ période donnerait le lithium, Z = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "D'après le cours, comment l'électronégativité de l'azote N (2ᵉ période, colonne V) se compare-t-elle à celle du chlore Cl (3ᵉ période, colonne VII) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont voisines : l'échelle place l'azote et le chlore au même rang"
+        },
+        {
+          "id": "b",
+          "text": "Celle du chlore est plus grande, car son numéro atomique est plus grand",
+          "misconceptionTag": "phys.classif.electronegativite-croit-avec-z"
+        },
+        {
+          "id": "c",
+          "text": "Celle du chlore est plus grande, car il est plus à droite dans le tableau"
+        },
+        {
+          "id": "d",
+          "text": "Celle de l'azote est plus grande, car il est plus haut dans le tableau"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N et Cl ne sont ni dans la même période ni dans la même colonne : les deux règles se contredisent, puisque N est plus haut mais Cl plus à droite. Seule l'échelle tranche, et elle donne N ≈ Cl ✓. Raisonner sur le numéro atomique est faux en général (le fluor, Z = 9, est plus électronégatif que le chlore, Z = 17) ; et chacune des deux règles ne vaut que dans une même période ou une même colonne.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur le silicium (Z = 14).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est dans la troisième période"
+        },
+        {
+          "id": "b",
+          "text": "Il est dans la colonne IV"
+        },
+        {
+          "id": "c",
+          "text": "Il appartient à la même famille que le carbone (Z = 6)"
+        },
+        {
+          "id": "d",
+          "text": "Il peut établir 4 liaisons covalentes"
+        },
+        {
+          "id": "e",
+          "text": "Il est plus électronégatif que le soufre (Z = 16)"
+        },
+        {
+          "id": "f",
+          "text": "Il a autant de couches occupées que le carbone"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c", "d"]
+      },
+      "explanation": "Si : (K)²(L)⁸(M)⁴. Trois couches occupées : troisième période ✓. Quatre électrons de valence : colonne IV ✓, celle du carbone, (K)²(L)⁴, qui a lui aussi 4 électrons de valence : même famille ✓. Il lui manque 4 électrons pour l'octet : il établit 4 liaisons covalentes ✓, comme dans SiCl₄. En revanche, le soufre, (K)²(L)⁸(M)⁶, est dans la même période et plus à droite (colonne VI) : il est plus électronégatif que le silicium ; et le carbone n'a que 2 couches occupées.",
+      "difficulty": 3
+    }
+  ]
+}

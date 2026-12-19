@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des précipités",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "À température constante, on ajoute peu à peu un électrolyte dans 100 mL d'eau, en agitant, jusqu'à bien au-delà de la saturation. Quel graphe représente la concentration C de la solution en fonction de la masse m d'électrolyte introduite ? La ligne pointillée marque la solubilité s.",
+      "options": [
+        {
+          "id": "a",
+          "text": "<svg viewBox=\"0 0 100 80\"><path d=\"M15 30 H95\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"/><path d=\"M15 70 H95\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M15 70 V8\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"15,70 95,10\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">s</text><text x=\"8\" y=\"13\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"92\" y=\"79\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">m</text></svg>",
+          "misconceptionTag": "phys.sol.dissolution-crue-illimitee"
+        },
+        {
+          "id": "b",
+          "text": "<svg viewBox=\"0 0 100 80\"><path d=\"M15 30 H95\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"/><path d=\"M15 70 H95\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M15 70 V8\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"15,70 55,30 95,30\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">s</text><text x=\"8\" y=\"13\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"92\" y=\"79\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">m</text></svg>"
+        },
+        {
+          "id": "c",
+          "text": "<svg viewBox=\"0 0 100 80\"><path d=\"M15 30 H95\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"/><path d=\"M15 70 H95\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M15 70 V8\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"15,70 55,30 95,55\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">s</text><text x=\"8\" y=\"13\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"92\" y=\"79\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">m</text></svg>"
+        },
+        {
+          "id": "d",
+          "text": "<svg viewBox=\"0 0 100 80\"><path d=\"M15 30 H95\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"/><path d=\"M15 70 H95\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M15 70 V8\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"15,30 95,30\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"8\" y=\"33\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">s</text><text x=\"8\" y=\"13\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"92\" y=\"79\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"700\" fill=\"#0f172a\">m</text></svg>"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Tant que la masse introduite reste inférieure à m_max = s × V, tout se dissout et C = m / (M × V) croît en proportion de m : une droite qui part de l'origine. Dès que m dépasse m_max, l'excès reste solide et la concentration reste égale à s : un palier horizontal ✓. Une droite qui monte sans fin compterait comme dissous ce qui reste au fond ; la concentration ne redescend pas, puisque le solide en excès ne retire rien à la solution ; et elle ne vaut pas s dès le départ, puisqu'au début la solution n'est pas saturée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On partage une solution (S) de sulfate de cuivre (II) CuSO₄ en deux prises de 20 mL. Dans la première, un excès d'hydroxyde de potassium précipite tous les ions Cu²⁺ : on recueille 0,195 g de Cu(OH)₂ sec. Dans la seconde, un excès de nitrate de plomb précipite tous les ions sulfate. Quelle masse de sulfate de plomb PbSO₄ obtient-on ? On donne M(Cu(OH)₂) = 97,5 g·mol⁻¹ et M(PbSO₄) = 303 g·mol⁻¹. Répondre en grammes, au millième.",
+      "answerKey": {
+        "value": 0.606,
+        "tolerance": 0.006,
+        "unit": "g"
+      },
+      "explanation": "n(Cu(OH)₂) = 0,195 / 97,5 = 2,0·10⁻³ mol, et Cu²⁺ + 2 OH⁻ → Cu(OH)₂(sd) donne n(Cu²⁺) = 2,0·10⁻³ mol dans 20 mL. CuSO₄ → Cu²⁺ + SO₄²⁻ apporte autant d'ions sulfate que d'ions cuivre : la seconde prise, de même volume, contient 2,0·10⁻³ mol de SO₄²⁻. Pb²⁺ + SO₄²⁻ → PbSO₄(sd) en donne autant de précipité : m = 2,0·10⁻³ × 303 = 0,606 g ✓. Le piège : diviser par 2 à cause du coefficient de OH⁻, qui ne concerne pas les ions sulfate, donne 0,303 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Solubilité de l'hydroxyde de baryum Ba(OH)₂ selon la température :\n10 °C : 35 g·L⁻¹ ; 20 °C : 45 g·L⁻¹ ; 30 °C : 60 g·L⁻¹ ; 40 °C : 80 g·L⁻¹ ; 50 °C : 110 g·L⁻¹ ; 60 °C : 180 g·L⁻¹\nUne solution saturée de Ba(OH)₂, préparée à l'une des températures du tableau, contient des ions hydroxyde OH⁻ à 0,70 mol·L⁻¹. On donne M(Ba(OH)₂) = 171 g·mol⁻¹. Quelle est cette température ? Répondre en °C.",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 1,
+        "unit": "°C"
+      },
+      "explanation": "Ba(OH)₂ → Ba²⁺ + 2 OH⁻ : la concentration de la solution est la moitié de celle des ions hydroxyde, C = 0,70 / 2 = 0,35 mol·L⁻¹. Saturée, elle a C = s, soit s = 0,35 × 171 ≈ 60 g·L⁻¹ : c'est la solubilité à 30 °C ✓. Le piège : oublier le coefficient 2 donne 0,70 × 171 ≈ 120 g·L⁻¹, une valeur qui ne correspond à aucune ligne du tableau.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution contient des ions Na⁺, K⁺, Cl⁻ et SO₄²⁻, tous assez concentrés. On y verse une solution concentrée de nitrate de plomb Pb(NO₃)₂, en quantité suffisante. Cocher tous les précipités qui peuvent se former.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du chlorure de plomb PbCl₂"
+        },
+        {
+          "id": "b",
+          "text": "Du nitrate de sodium NaNO₃"
+        },
+        {
+          "id": "c",
+          "text": "Du sulfate de plomb PbSO₄"
+        },
+        {
+          "id": "d",
+          "text": "Du nitrate de potassium KNO₃"
+        },
+        {
+          "id": "e",
+          "text": "Du sulfate de sodium Na₂SO₄"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Le réactif apporte Pb²⁺ et NO₃⁻. Pb²⁺ forme un couple qui précipite avec Cl⁻, Pb²⁺ + 2 Cl⁻ → PbCl₂(sd), et un autre avec SO₄²⁻, Pb²⁺ + SO₄²⁻ → PbSO₄(sd) : les deux précipités peuvent se former ✓. Na⁺, K⁺ et NO₃⁻ ne forment aucun couple qui précipite : ils restent en solution, et le sulfate de sodium, déjà dissous dans la solution de départ, n'y forme pas de solide.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électrolyte peu soluble X a pour masse molaire M = 136 g·mol⁻¹. On agite longuement 4,00 g de X dans 250 mL d'eau ; après filtration et séchage, il reste 3,50 g de solide non dissous. Quelle est la solubilité de X à cette température ? Répondre en mol·L⁻¹, arrondie au dix-millième.",
+      "answerKey": {
+        "value": 0.0147,
+        "tolerance": 0.0002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Seule la masse dissoute compte : 4,00 − 3,50 = 0,50 g dans 0,250 L de solution saturée, puisque du solide reste au fond. s = 0,50 / 0,250 = 2,0 g·L⁻¹, puis s = 2,0 / 136 ≈ 0,0147 mol·L⁻¹ ✓, soit 1,47·10⁻² mol·L⁻¹. Le piège : prendre les 4,00 g introduits donne 0,118 mol·L⁻¹, et prendre les 3,50 g restants 0,103 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 20 mL d'une solution de sulfate de cuivre (II) CuSO₄ à 0,10 mol·L⁻¹ et 30 mL d'une solution d'hydroxyde de sodium NaOH à 0,10 mol·L⁻¹. Quelle masse de Cu(OH)₂ précipite ? On donne M(Cu(OH)₂) = 97,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,146 g"
+        },
+        {
+          "id": "b",
+          "text": "0,195 g",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,293 g"
+        },
+        {
+          "id": "d",
+          "text": "0,390 g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(Cu²⁺) = 0,10 × 0,020 = 2,0·10⁻³ mol et n(OH⁻) = 0,10 × 0,030 = 3,0·10⁻³ mol. Cu²⁺ + 2 OH⁻ → Cu(OH)₂(sd) demande 4,0·10⁻³ mol d'OH⁻ pour précipiter tout le cuivre : il n'y en a que 3,0·10⁻³, ce sont eux qui limitent. n(Cu(OH)₂) = 3,0·10⁻³ / 2 = 1,5·10⁻³ mol, soit m = 1,5·10⁻³ × 97,5 ≈ 0,146 g ✓. Le piège : croire, avec un rapport mole pour mole, que tous les ions Cu²⁺ précipitent donne 0,195 g ; il resterait pourtant des ions Cu²⁺ en solution, faute d'ions OH⁻. Prendre autant de précipité que d'ions OH⁻ oublie aussi le coefficient 2 (0,293 g), et 0,390 g compte comme précipité les 4,0·10⁻³ mol d'ions OH⁻ qui seraient nécessaires.",
+      "difficulty": 3
+    }
+  ]
+}
