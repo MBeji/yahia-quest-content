@@ -1,0 +1,141 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des solutions acides",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On fait réagir de l'acide sulfurique H₂SO₄ avec une solution d'hydroxyde de potassium KOH, puis on évapore toute l'eau. Quelle est la formule du sel recueilli ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "KSO₄",
+          "misconceptionTag": "phys.edif.formule-ionique-non-neutre"
+        },
+        {
+          "id": "b",
+          "text": "K₂SO₄"
+        },
+        {
+          "id": "c",
+          "text": "Na₂SO₄",
+          "misconceptionTag": "phys.base.sel-mal-identifie"
+        },
+        {
+          "id": "d",
+          "text": "KCl",
+          "misconceptionTag": "phys.base.sel-mal-identifie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les ions H₃O⁺ de l'acide réagissent avec les ions OH⁻ de l'hydroxyde : H₃O⁺ + OH⁻ → 2H₂O. Restent en solution les ions K⁺ de l'hydroxyde et SO₄²⁻ de l'acide ; à l'évaporation, ils forment un sel électriquement neutre, deux ions K⁺ pour un ion SO₄²⁻ : K₂SO₄ ✓. KSO₄ garderait une charge −1 ; Na₂SO₄ est le sel de la soude, absente ici, et KCl celui de l'acide chlorhydrique.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On fait brûler 1,8 L de dihydrogène dans un excès de dichlore selon H₂ + Cl₂ → 2HCl. On dissout tout le chlorure d'hydrogène formé dans l'eau, de façon à obtenir 500 mL de solution. Quelle est la molarité des ions H₃O⁺ dans cette solution, en mol·L⁻¹ ? Donnée : V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(H₂) = 1,8 / 24 = 0,075 mol. L'équation H₂ + Cl₂ → 2HCl forme deux molécules HCl par molécule H₂ : n(HCl) = 0,15 mol. L'ionisation HCl + H₂O → H₃O⁺ + Cl⁻ donne n(H₃O⁺) = 0,15 mol, d'où [H₃O⁺] = 0,15 / 0,5 = 0,3 mol·L⁻¹ ✓. Le piège : oublier le coefficient 2, ce qui donne 0,15 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution, obtenue en mélangeant de l'acide chlorhydrique et de l'acide sulfurique, contient des ions Cl⁻ à 0,04 mol·L⁻¹ et des ions SO₄²⁻ à 0,03 mol·L⁻¹. Quelle est la molarité des ions H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,035 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,070 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,100 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,140 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La solution est électriquement neutre : les charges positives des ions H₃O⁺ compensent les charges négatives. Chaque ion SO₄²⁻ porte deux charges : [H₃O⁺] = [Cl⁻] + 2[SO₄²⁻] = 0,04 + 2 × 0,03 = 0,100 mol·L⁻¹ ✓. Le piège : additionner sans le facteur 2 (0,070), faire une moyenne (0,035), ou doubler aussi les ions Cl⁻, qui ne portent qu'une charge (0,140).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cinq solutions de même concentration ont donné ces observations.\n(S₁) conduit bien le courant ; BBT vert ; précipité blanc qui noircit à la lumière avec le nitrate d'argent.\n(S₂) conduit bien le courant ; BBT jaune ; vive effervescence sur le marbre.\n(S₃) conduit faiblement le courant, mais mieux que l'eau pure ; BBT jaune ; effervescence lente sur le marbre.\n(S₄) conduit bien le courant ; BBT vert ; aucune effervescence sur le marbre.\n(S₅) ne conduit pas mieux que l'eau pure ; BBT vert.\nCocher toutes les solutions d'acide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution (S₁)"
+        },
+        {
+          "id": "b",
+          "text": "La solution (S₂)"
+        },
+        {
+          "id": "c",
+          "text": "La solution (S₃)"
+        },
+        {
+          "id": "d",
+          "text": "La solution (S₄)"
+        },
+        {
+          "id": "e",
+          "text": "La solution (S₅)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c"]
+      },
+      "explanation": "Une solution d'acide contient des ions H₃O⁺ : elle fait jaunir le BBT et attaque le marbre. C'est le cas de (S₂) et de (S₃) ; (S₃) conduit moins bien, comme la solution d'un électrolyte faible tel que l'acide éthanoïque, mais elle est acide. (S₁) contient des ions chlorure et (S₄) des ions, sans être acides : BBT vert, pas d'effervescence. (S₅) n'est même pas une solution électrolytique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 0,6 L de chlorure d'hydrogène dans l'eau pour obtenir 250 mL de solution (S). On verse 25 mL de (S) sur 1,0 g de carbonate de calcium. Quel volume de dioxyde de carbone se dégage ? Données : V_M = 24 L·mol⁻¹ ; M(CaCO₃) = 100 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 mL"
+        },
+        {
+          "id": "b",
+          "text": "60 mL",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "c",
+          "text": "120 mL",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "240 mL",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(HCl) = 0,6 / 24 = 0,025 mol dans 0,25 L, donc [H₃O⁺] = 0,1 mol·L⁻¹ et les 25 mL contiennent 2,5·10⁻³ mol d'ions H₃O⁺. n(CaCO₃) = 1,0 / 100 = 1,0·10⁻² mol. Les ions H₃O⁺ n'attaquent que 2,5·10⁻³ / 2 = 1,25·10⁻³ mol de CaCO₃ : ce sont eux qui s'épuisent. n(CO₂) = 1,25·10⁻³ mol, soit V = 1,25·10⁻³ × 24 = 0,030 L = 30 mL ✓. Le piège : calculer à partir du calcaire, en excès (240 mL), oublier que deux ions H₃O⁺ donnent un seul CO₂ (60 mL), ou multiplier par 2 au lieu de diviser (120 mL).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 200 mL d'acide chlorhydrique en dissolvant du chlorure d'hydrogène gazeux dans l'eau, de sorte que 20 mL de cette solution attaquent exactement 0,15 g de carbonate de calcium, sans excès de l'un ni de l'autre. Quel volume de gaz faut-il dissoudre, en L ? Données : V_M = 24 L·mol⁻¹ ; M(CaCO₃) = 100 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.72,
+        "tolerance": 0.01,
+        "unit": "L"
+      },
+      "explanation": "n(CaCO₃) = 0,15 / 100 = 1,5·10⁻³ mol. L'équation 2H₃O⁺ + CaCO₃(sd) → CO₂(g) + Ca²⁺ + 3H₂O exige 3,0·10⁻³ mol d'ions H₃O⁺, contenus dans 20 mL : [H₃O⁺] = 3,0·10⁻³ / 0,020 = 0,15 mol·L⁻¹. Les 200 mL doivent donc contenir 0,15 × 0,2 = 0,03 mol de HCl, soit V = 0,03 × 24 = 0,72 L ✓. Le piège : s'arrêter aux 20 mL du prélèvement, qui ne demandent que 0,072 L de gaz, ou oublier le coefficient 2 (0,36 L).",
+      "difficulty": 3
+    }
+  ]
+}
