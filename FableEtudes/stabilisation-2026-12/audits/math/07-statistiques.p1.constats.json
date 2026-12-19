@@ -1,0 +1,235 @@
+{
+  "matiere": "math",
+  "chapitre": "07-statistiques (tranche 1/2)",
+  "questions_auditees": 88,
+  "desaccords": 2,
+  "desaccords_leves": [
+    "exercices/06-defi-concours.json#7 : ma réponse « قيمة شاذة » sans chadda est acceptée par le moteur (normalize_recall_text retire le tashkeel) — le comparateur de l'outil ne normalise pas ; aucun constat.",
+    "exercices/08-probabilites-boss.json#9 : mon « سحب متتال مع الإرجاع » est le terme complet du manuel et du cours ; la clé « سحب مع الإرجاع » est juste mais la forme complète est refusée → constat P1 (liste acceptedAnswers trop étroite), pas une clé fausse."
+  ],
+  "cours": {
+    "exactitude": "un P0 (resume.md : « التواتر … ولا يساويه أبدًا », règle « jamais » fausse) et deux P1 associés (retenir « لا يساويه أبدًا بالضرورة » ; règle « nombre de possibilités = produit des choix » posée en général puis contredite par le tirage simultané). Tous les exemples, pièges et verifie re-dérivés au script sont justes (moyenne 245/20 = 12,25 ; 245/6 = 40,83 ; 600/40 = 15 ; x = 14 ; 56/10 = 5,6 ; 31/5 = 6,2 ; médiane 12 ; mode 13 ; 9/20 = 45 % ; 0,4 × 360 = 144° ; 14/30 ≈ 47 % ; 12/60 = 20 % ; arbre 6 issues / 4 bicolores ; complément 33,3 %). Figures vraies : bâtons 17 px par unité (2,4,5,6,2,1), arbre sans remise conforme, disque 180/90/45/45 conforme.",
+    "teste_donc_enseigne": "non : étendue (المدى) absente du cours alors que la tranche 2 la teste ; effectifs/fréquences cumulés croissants et décroissants, polygone cumulé, médiane graphique (interpolation) et classe modale absents alors que 10#3-5, 11#3-5, 09#1 (et la tranche 2) les testent — les énoncés posent la définition, le cours ne construit pas l'outil (P1 ×2). La divisibilité (12#1, #4) est enseignée au chapitre 01. Les missions défi (04, 06) ne testent que des notions enseignées.",
+    "clarte_pour_l_age": "ok ; une coquille dans l'ancre des probabilités (P1), deux sections de représentation sans figure (P2).",
+    "fidelite_fiche": "partielle : convention de médiane enseignée (n pair → moyenne des rangs n/2 et n/2 + 1) conforme au manuel p.114, et appliquée partout — aucune question de la tranche n'a de réponse qui change selon la convention ; « ممكن ⟺ p > 0 » conforme ; manquent la section 3 du manuel (cumulés, polygones, médiane graphique), l'étendue, la classe modale et les termes officiels الموسّط, مخطّط المستطيلات, مخطّط العصيات (P1). Rien d'hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "resume.md",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La fiche de révision affirme une règle « jamais » fausse prise à la lettre : la fréquence observée « ne l'égale JAMAIS » (ولا يساويه أبدًا). Elle peut l'égaler. Le cours dit le contraire, à juste titre, dans son piège (« ولا يساويه بالضرورة ») : la fiche enseigne donc une erreur que le cours corrige.",
+      "preuve": "Pièce équilibrée (probabilité de P = 50 %) lancée 40 fois avec 20 P : fréquence 20/40 = 50 % = la probabilité. Pour 30 lancers (l'exemple du cours), 15 P donne aussi exactement 50 %. La fréquence observée peut donc égaler la probabilité ; ce qui est vrai, c'est « pas nécessairement » (cours, piège du § مقارنة الحظوظ : « التواتر يقترب من الاحتمال، ولا يساويه بالضرورة »).",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "و⚠️ التواتر الملاحظ **يقترب** من الاحتمال ولا يساويه أبدًا.",
+        "apres": "و⚠️ التواتر الملاحظ **يقترب** من الاحتمال كلّما كرّرنا التجربة، ولا يساويه بالضرورة."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🥇 مقارنة الحظوظ، ثمّ التواتر عند التكرار",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Le ::: retenir accole « أبدًا » et « بالضرورة » : « ne l'égale jamais nécessairement » — lu vite (et c'est la ligne qu'on relit), il dit « jamais », ce qui est faux et c'est exactement ce que la fiche de révision a recopié. Le piège juste au-dessus dit correctement « لا يساويه بالضرورة ». Doute P1/P2 : le sens littéral est défendable, la lecture naturelle ne l'est pas.",
+      "preuve": "Voir le P0 de resume.md : 15 P sur 30 lancers donne une fréquence égale à la probabilité 50 %.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "التواتر يقترب من الاحتمال كلّما كرّرنا — ولا يساويه أبدًا بالضرورة.",
+        "apres": "التواتر يقترب من الاحتمال كلّما كرّرنا — ولا يساويه بالضرورة."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🎲 التجربة العشوائية والحدث — وأنواع الحدث",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Mot coupé par l'insertion du terme français : « الاحتمال (probabilité)ات » — le suffixe ات est rejeté après la parenthèse. Faute visible dans l'ancre du premier paragraphe de probabilités.",
+      "preuve": "Le mot voulu est « الاحتمالات » (titre du chapitre et de la section du manuel p.121).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "هذا هو باب الاحتمال (probabilité)ات.",
+        "apres": "هذا هو باب الاحتمالات (probabilités)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🌳 شجرة الاختيار وعدد الإمكانيات",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La propriété pose une règle générale — « le nombre de possibilités EST le produit des choix à chaque tirage » — puis donne, dans la même liste, le tirage simultané à 3 possibilités, qui n'est le produit d'aucun nombre de choix (3 × 2 = 6). Prise à la lettre, la règle est fausse pour un des trois protocoles qu'elle annonce ; la fiche de révision la reprend (« = جذاء الاختيارات … متزامن 3 »). Doute P0/P1 : la liste elle-même rectifie, d'où P1.",
+      "preuve": "3 disques, tirage simultané de 2 : {1;2}, {1;3}, {2;3} = 3 possibilités ; produit des choix successifs = 3 × 2 = 6 ≠ 3. Idem 08-probabilites-boss#2 : 5 disques simultanés → 10, alors que 5 × 4 = 20.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "عدد الإمكانيات هو **جذاء** عدد الاختيارات في كلّ سحب. وهو يتعلّق بالبروتوكول:",
+          "apres": "في **السحب المتتالي**، عدد الإمكانيات هو **جذاء** عدد الاختيارات في كلّ سحب ؛ وفي **السحب المتزامن** نعدّ الأزواج دون ترتيب. فالعدد يتعلّق بالبروتوكول:"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **عدد الإمكانيات** = جذاء الاختيارات، ويتعلّق بالبروتوكول: بدون إرجاع 3 × 2 = 6 ؛ مع الإرجاع 3 × 3 = 9 ؛ متزامن 3. ⚠️ اقرأ البروتوكول قبل أن تضرب.",
+          "apres": "- **عدد الإمكانيات** يتعلّق بالبروتوكول: في السحب المتتالي هو جذاء الاختيارات — بدون إرجاع 3 × 2 = 6 ؛ مع الإرجاع 3 × 3 = 9 ؛ وفي السحب المتزامن نعدّ الأزواج دون ترتيب: 3. ⚠️ اقرأ البروتوكول قبل أن تضرب."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏆 المنوال والوسيط — مؤشّران غير المعدّل",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Deux manques face à la fiche (manuel p.112, 114) : (1) le **المدى** (étendue = plus grande − plus petite valeur ; série continue = borne sup. de la dernière classe − borne inf. de la première, p.115) n'est enseigné nulle part dans cours.md (0 occurrence), alors que la tranche 2 le teste (17-…-etendue…, 18-…-etendue…, 20-…) et que des explications de ma tranche emploient le mot (02-boss#1, 06-defi-concours#5) ; (2) le terme officiel du manuel pour la médiane, **الموسّط**, n'apparaît jamais dans le cours, alors que les missions d'examen l'emploient (« الوسيط (الموسّط) » en 10#2, 11#5, 12#5) et qu'un élève qui suit le manuel le tapera (voir 02-boss#7).",
+      "preuve": "grep « مدى » et « الموسّط » sur cours.md : 0 occurrence. Fiche 9eme-base/maths.md, ch. 08, notions 2, 5, 7 et lexique (« المدى — l'étendue — p.112 », « الموسّط (Med) — la médiane — p.114, 119 »). Exemple proposé re-dérivé : table du cours, plus grande note 15, plus petite 10 → étendue 5 ; classes [150;160[…[170;180[ → 180 − 150 = 30.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "> 💡 المنوال هو «الأكثر شيوعًا» — كالنغمة الأكثر استماعًا في الفصل.",
+          "apres": "> 💡 المنوال هو «الأكثر شيوعًا» — كالنغمة الأكثر استماعًا في الفصل.\n\n::: definition\n**المدى** (étendue) هو الفرق بين أكبر قيمة وأصغر قيمة في السلسلة. وفي سلسلة مجمّعة في فئات: الطرف الأكبر للفئة الأخيرة ناقص الطرف الأصغر للفئة الأولى.\n:::\n\n::: exemple مدى سلسلة علامات\n\n1. في جدول العلامات الأوّل من الدرس، أكبر علامة هي 15 وأصغر علامة هي 10.\n2. المدى = 15 − 10 = **5** — وهو **عدد** واحد، لا مجال.\n3. ولفئات [150 ; 160[ و [160 ; 170[ و [170 ; 180[: المدى = 180 − 150 = **30**.\n\n:::"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "**الوسيط** (médiane) هو القيمة التي تقسم السلسلة المرتّبة إلى نصفين متساويين:",
+          "apres": "**الوسيط** (médiane)، ويسمّيه الكتاب المدرسي **الموسّط**، هو القيمة التي تقسم السلسلة المرتّبة إلى نصفين متساويين:"
+        }
+      ],
+      "arbitrage": "ajouts de cours relus par la session (médiane interpolée : 160 + 5/9 × 10 ≈ 165,6 au script) ; exemple d'étendue rattaché explicitement au premier tableau.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📈 التمثيلات البيانية — المدرَّج والقطاع الدائري",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La section 3 du manuel (p.116–119) est absente du cours : **التكرار التراكمي الصاعد / النازل**, **التواتر التراكمي** (et en %), **مضلّع التكرارات/التواترات التراكمية** et la **détermination graphique du موسّط** (point d'ordonnée N/2 ou 50 %, intersection des deux polygones). Le cours n'enseigne que « التكرار المجمّع » (ascendant, série discrète). Or ma tranche teste ces notions : 10#3 (ligne des cumulés croissants, distracteur = décroissants), 10#4-5 (lecture du polygone cumulé), 11#3 (fréquences cumulées croissantes, distracteur décroissant), 11#4-5 (lecture du polygone, médiane approchée par interpolation) — les énoncés posent une définition, mais l'outil n'est jamais construit ; la tranche 2 en dépend aussi (14, 15, 21–25 : « mediane-approchee », « polygone »). Manquent aussi la **الفئة المنوال** (09#1 la nomme ; fiche notion 9, condition « classes de même amplitude ») et les noms officiels des graphiques : **مخطّط المستطيلات** (le cours dit seulement « المدرّج التكراري »), **مخطّط العصيات**.",
+      "preuve": "grep sur cours.md : « التراكمي », « النازل », « مضلّع », « الفئة المنوال », « مخطّط » → 0 occurrence. Fiche ch. 08 § 2, notions 9, 12–17. Exemple proposé re-dérivé au script : classes [150;160[ (5), [160;170[ (9), [170;180[ (6) ; cumulés croissants aux bornes supérieures 160 → 5, 170 → 14, 180 → 20 ; décroissants aux bornes inférieures 150 → 20, 160 → 15, 170 → 6 ; N/2 = 10 atteint entre 160 et 170 : 160 + (10 − 5) ÷ (14 − 5) × 10 = 165,56 ≈ 165,6 ; intersection des deux segments (160;5)–(170;14) et (160;15)–(170;6) : même abscisse 165,56, ordonnée 10 ✓.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "**المدرَّج التكراري** (histogramme) يُستعمل",
+          "apres": "**المدرَّج التكراري** أو **مخطّط المستطيلات** (histogramme) يُستعمل"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "2. أعلى عمود ارتفاعه 9، إذن الفئة الأكثر تكرارًا هي **[160 ; 170[**.",
+          "apres": "2. أعلى عمود ارتفاعه 9، إذن الفئة الأكثر تكرارًا هي **[160 ; 170[**، ونسمّيها **الفئة المنوال** — وهذا لا يصحّ إلّا لأنّ الفئات الثلاث لها الطول نفسه (10)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "التكرار الكلّي = 12 + 8 = **20**، وتواتر الفئة الأولى = 12/20 = **0,6**، أي **60 %**.\n:::",
+          "apres": "التكرار الكلّي = 12 + 8 = **20**، وتواتر الفئة الأولى = 12/20 = **0,6**، أي **60 %**.\n:::\n\n::: methode التكرارات التراكمية والموسّط بيانيًّا\n- **التكرار التراكمي الصاعد** لفئة: عدد الأفراد الذين قيمتهم أقلّ من طرفها الأكبر ؛ و**النازل**: عدد الذين قيمتهم أكبر من طرفها الأصغر أو تساويه.\n- **التواتر التراكمي** = التكرار التراكمي ÷ التكرار الكلّي (وبالمائة × 100).\n- **مضلّع التكرارات التراكمية الصاعدة**: نصل النقاط (الطرف الأكبر ; التكرار التراكمي الصاعد) بقطع مستقيمة.\n- **الموسّط** هو فاصلة النقطة من المضلّع التي ترتيبتها N/2 (أو 50 % على مضلّع التواترات)، وهي أيضًا فاصلة نقطة تقاطع المضلّعين الصاعد والنازل.\n:::\n\n::: exemple الموسّط التقريبي لمدرَّج الأطوال\n\n1. التكرارات التراكمية الصاعدة: عند 160 نجد **5**، وعند 170 نجد 5 + 9 = **14**، وعند 180 نجد **20**.\n2. N/2 = 20 ÷ 2 = **10**، وهي بين 5 و 14: الموسّط في الفئة [160 ; 170[.\n3. على القطعة من (160 ; 5) إلى (170 ; 14) يزيد التكرار 9 حين يزيد الطول 10، ونحتاج 10 − 5 = 5.\n4. الموسّط ≈ 160 + (5 ÷ 9) × 10 ≈ **165,6** — وهو فعلًا بين 160 و 170 ✓.\n\n:::"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte « الوسيط » : le terme officiel du manuel 9ᵉ, **الموسّط** (p.114, 119), est refusé — il n'est pas dans acceptedAnswers et la normalisation (tashkeel, article) ne le rapproche pas de « الوسيط ». Les missions d'examen du chapitre l'emploient (« الوسيط (الموسّط) »).",
+      "preuve": "normalize_recall_text(« الموسّط ») = « الموسط » ; formes générées pour la clé et les acceptées : الوسيط/وسيط, وسيط السلسلة, القيمة الوسيطة/قيمة وسيطة — aucune ne vaut « موسط ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"وسيط السلسلة\", \"القيمة الوسيطة\"]",
+        "apres": "[\"وسيط السلسلة\", \"القيمة الوسيطة\", \"الموسّط\", \"موسّط السلسلة\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/08-probabilites-boss.json#9",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : le nom complet et officiel du protocole, celui du manuel (« السحب المتتالي مع الإرجاع », p.122) et du cours lui-même (« سحب متتالٍ مع الإرجاع », propriété du § شجرة الاختيار ; énoncé de 07-probabilites#4), est refusé : la comparaison est sur la chaîne entière, et « سحب متتال مع الإرجاع » ≠ « سحب مع الإرجاع ».",
+      "preuve": "Normalisé : « سحبمتتالمعالارجاع » (le tanwīn de متتالٍ est retiré) ; clé et acceptées normalisées : سحبمعالارجاع, معالارجاع, السحبمعالارجاع, بارجاع (+ variantes sans article) — aucune égale.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"مع الإرجاع\", \"السحب مع الإرجاع\", \"بإرجاع\"]",
+        "apres": "[\"مع الإرجاع\", \"السحب مع الإرجاع\", \"بإرجاع\", \"سحب متتالٍ مع الإرجاع\", \"السحب المتتالي مع الإرجاع\", \"سحب متتالٍ بإرجاع\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "L'explication emploie le terme officiel **المدى** pour un intervalle « [5 ; 13] ». Dans le manuel (p.112) et dans les missions d'examen du chapitre (17, 18, 20), المدى est un NOMBRE (plus grande − plus petite valeur, ici 8). L'explication apprend un faux sens du terme que l'élève devra calculer plus loin.",
+      "preuve": "Fiche ch. 08, notion 2 : « مدى = différence entre la plus petite et la plus grande valeur » ; ici 13 − 5 = 8, pas [5 ; 13]. exercices/17-examen-2011-technique-ex2-visiteurs-etendue-mode-moyenne-pourcentage.json#1 : « المدى = 120 − 20 = 100 ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "تحقّق: 10 يقع ضمن المدى [5 ; 13] ✓.",
+        "apres": "تحقّق: 10 يقع بين أصغر علامة (5) وأكبرها (13) ✓."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« منتصف المدى » pour (4 + 20) ÷ 2 : même glissement de sens du terme المدى (qui vaut ici 16, dont la moitié est 8). Le diagnostic lui-même est juste (12 est bien la demi-somme des extrêmes).",
+      "preuve": "(4 + 20) ÷ 2 = 12 ✓ ; المدى = 20 − 4 = 16.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو أخذ منتصف المدى (4 + 20) ÷ 2 = 12.",
+        "apres": "أو أخذ منتصف أصغر قيمة وأكبرها (4 + 20) ÷ 2 = 12."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« مجموع الثواني » (« la somme des secondes ») pour désigner les fréquences : référent obscur, lu d'abord comme « secondes ».",
+      "preuve": "Le référent voulu est « ces nombres », c'est-à-dire les fréquences.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ولذلك مجموع الثواني يساوي 1 دائمًا",
+        "apres": "ولذلك مجموع التواترات يساوي 1 دائمًا"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Rampe [3, 1, 3, 2, 1, 3, 3] : le compilateur trie par difficulté, donc #2 (d1, « بالرجوع إلى الجدول الإحصائي السابق ») s'affiche en premier, avant la question qui « introduit » le tableau ; idem #4 (d2). Le tableau étant recopié dans chaque énoncé, la question reste soluble — seul « السابق » pointe dans le vide. Même formule en #3 et #4. La même correction s'applique telle quelle aux énoncés de #3 et #4 (chaîne identique).",
+      "preuve": "Ordre d'émission : #2 (d1), #5 (d1), #4 (d2), #1, #3, #6, #7 (d3).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "بالرجوع إلى الجدول الإحصائي السابق (علامات 20 تلميذًا):",
+        "apres": "يُعطى الجدول الإحصائي التالي لعلامات 20 تلميذًا:"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "acceptedAnswers admet « تجربة الحظّ », qui n'est pas un terme du manuel ni du cours (« تجربة عشوائية ») : la réponse courte valide un à-peu-près là où elle doit fixer le vocabulaire officiel.",
+      "preuve": "Fiche ch. 08, lexique : « تجربة عشوائية — expérience aléatoire — p.121 » ; « تجربة الحظّ » absent du cours et de la fiche.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"التجربة العشوائية\", \"تجربة الحظّ\"]",
+        "apres": "[\"التجربة العشوائية\"]"
+      }
+    },
+    {
+      "lieu": "cours.md § ⚡ التكرار والتواتر — عددٌ وحصّة",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La figure d'une série DISCRÈTE (barres séparées, une par note) est titrée « مدرّج تكراري », alors que le cours définit plus loin le مدرّج par des colonnes **متجاورة** sur des classes : la figure contredit la définition qu'elle précède. Le manuel appelle ce graphique مخطّط العصيات (diagramme en bâtons). Par ailleurs le § التمثيلات البيانية enseigne la lecture d'un histogramme et le diagramme circulaire sans aucune figure (axe Illustration).",
+      "preuve": "SVG : rect x = 40, 72, 104… largeur 26 → écart de 6 px entre barres ; hauteurs 34, 68, 85, 102, 34, 17 = 17 × (2, 4, 5, 6, 2, 1) ✓ (les effectifs sont justes).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<title>مدرّج تكراري لعلامات فصل (المحور الأفقي: العلامة، العمودي: التكرار)</title>",
+        "apres": "<title>مخطّط بالأعمدة لعلامات فصل (المحور الأفقي: العلامة، العمودي: التكرار)</title>"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« تقعان في فئة العلامة 12 » : « فئة » (classe) employé pour une valeur d'une série discrète.",
+      "preuve": "—",
+      "correction": {
+        "champ": "explanation",
+        "avant": "كلتاهما تقعان في فئة العلامة 12",
+        "apres": "كلتاهما تقعان عند العلامة 12"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (86/88 en accord ; les 2 désaccords sont des réponses courtes, dont une forme officielle refusée) et chaque diagnostic de distracteur recalculé au script sans erreur ; à corriger : la règle « jamais » de la fiche de révision (P0), deux listes acceptedAnswers trop étroites (الموسّط, سحب متتالٍ مع الإرجاع) et les trous du cours face au manuel (étendue, cumulés/polygone/médiane graphique)."
+}
