@@ -1,0 +1,408 @@
+{
+  "matiere": "math",
+  "chapitre": "17-ordre-et-comparaison",
+  "questions_auditees": 120,
+  "desaccords": 2,
+  "desaccords_leves": [
+    "exercices/14-examen-2009-generale-ex2-inverse-et-oppose.json#4 : ma réponse « مقلوب » est acceptée en production (le tier A de free-answer.ts dérive « مقلوب » de « المقلوب ») ; le comparateur, qui ne fait pas cette dérivation, la compte en désaccord. Aucun constat.",
+    "exercices/05-entrainement.json#8 : ma réponse « الترفيع إلى المربّع » est juste et refusée par acceptedAnswers — c'est un vrai constat (P1), pas une erreur de ma part."
+  ],
+  "cours": {
+    "exactitude": "ok — les 7 sections, les 4 figures (droite graduée, balance, amplitude, pavés) et chaque exemple / vérifie / piège re-dérivés et justes ; une phrase d'ancrage fausse (§ مقادير هندسية : « mêmes dimensions », P1) et un vérifie sans cas d'égalité (P2).",
+    "teste_donc_enseigne": "ok pour l'essentiel ; trous : encadrement de |x| quand x change de signe (08#5, P1), factorisation 1 − a² enseignée après ce chapitre (17#5, P1) ; combinaison de deux encadrements d'un même nombre (08#1-2) non enseignée mais définie dans les énoncés ; ensembles, écriture périodique, valeurs approchées (07) et conjugués (09-18) viennent des chapitres 01, 02, 19, placés avant.",
+    "clarte_pour_l_age": "ok — ancrages concrets, une notion par section, exemples avec leur pourquoi ; « قلب القاعدة » ambigu (P2).",
+    "fidelite_fiche": "conforme à la fiche (chapitre 5 du manuel, p.61-77 : les 7 règles encadrées, comparaison de grandeurs géométriques, encadrement et مدى des exercices 14-16). Dépasse la fiche : les « quatre produits » (encart du § الحصر ومداه et 08#7-8), |x| sur un encadrement à cheval sur 0 (08#5) ; voir hors_programme."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Les options c et d portent l'étiquette math.alg.inequation-sens-non-inverse, affichée à l'élève : « تضرب أو تقسم على عدد سالب دون قلب اتجاه التراجح ». La question ne comporte aucune multiplication ; l'élève qui choisit d a justement INVERSÉ le sens (à tort, parce que z serait négatif). L'étiquette décrit une erreur qu'il n'a pas faite.",
+      "preuve": "Options : c « z + x ≤ z + y إذا كان z موجبًا وحده », d « z + x ≥ z + y إذا كان z سالبًا وحده ». Erreur de d : croire qu'ajouter un négatif renverse l'ordre (inversion sans raison) ; erreur de c : croire que le signe de z conditionne la conservation. Aucune des deux n'est « multiplier par un négatif sans inverser ». L'étiquette existante math.num.ordre-inverse-a-tort (« تعكس اتّجاه المتراجحة بلا سبب: إضافة العدد نفسه إلى الطرفَين أو طرحه منهما لا يغيّره أبدًا ») décrit exactement l'erreur.",
+      "correction": [
+        {
+          "champ": "options.c.misconceptionTag",
+          "avant": "math.alg.inequation-sens-non-inverse",
+          "apres": "math.num.ordre-inverse-a-tort"
+        },
+        {
+          "champ": "options.d.misconceptionTag",
+          "avant": "math.alg.inequation-sens-non-inverse",
+          "apres": "math.num.ordre-inverse-a-tort"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option d « 15 > 10 ومنه 3√5 > 5√2 » porte math.num.comparaison-radical-et-entier (« تقارن جذرًا بعدد صحيح بالتخمين: قارن مربّعَي العددين »). Il n'y a aucun entier à comparer et l'élève a bien comparé des carrés : il les a mal calculés en n'élevant au carré que le radical (3 × 5, 5 × 2), comme l'explication le dit elle-même.",
+      "preuve": "(3√5)² = 9 × 5 = 45, (5√2)² = 25 × 2 = 50. Le distracteur donne 3 × 5 = 15 et 5 × 2 = 10 (vérifié au script) : le coefficient n'est pas élevé au carré. C'est l'étiquette existante math.num.exposant-porte-sur-un-seul-facteur (« ترفع عاملًا واحدًا فقط من القوس: في (4√3)² الدليل يخصّ العاملين معًا »), déjà employée pour la même erreur en 09#3, 14#1, 16#3.",
+      "correction": {
+        "champ": "options.d.misconceptionTag",
+        "avant": "math.num.comparaison-radical-et-entier",
+        "apres": "math.num.exposant-porte-sur-un-seul-facteur"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Les options a « 2 لأنّ 5 + (−3) = 2 » et b « −8 لأنّ −3 − 5 = −8 » portent math.int.signe-ignore-dans-somme (« تهمل إشارة العدد النسبي في الجمع »). Le calcul 5 + (−3) = 2 respecte le signe : l'erreur est d'additionner au lieu de soustraire ; b soustrait dans le mauvais ordre. Aucune des deux n'ignore un signe.",
+      "preuve": "Au script : 5 + (−3) = 2, −3 − 5 = −8, amplitude correcte 5 − (−3) = 8. L'explication dit d'ailleurs « الجمع بدل الطرح يعطي 2 ، وعكس ترتيب الطرح يعطي −8 ». Étiquette existante pour a : math.num.operation-inverse-appliquee (« جمعًا بدل الطرح »). Pour b, aucune étiquette du registre ne décrit « soustraction dans l'ordre inverse » : retirer.",
+      "correction": [
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "math.int.signe-ignore-dans-somme",
+          "apres": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "champ": "options.b.misconceptionTag",
+          "avant": "math.int.signe-ignore-dans-somme",
+          "apres": "(retirer la clé misconceptionTag)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option d « −8 ≤ −2x + 5 ≤ −2 » porte math.alg.inequation-sens-non-inverse (« multiplier par un négatif sans inverser »). Or −8 ≤ … ≤ −2 est le bon encadrement de −2x, sens inversé et bornes échangées : l'élève a inversé correctement et a oublié d'ajouter 5 (l'explication le dit : « أو نسيان إضافة 5 »).",
+      "preuve": "1 ≤ x ≤ 4 ⇒ (×(−2), inversion) −8 ≤ −2x ≤ −2 ⇒ (+5) −3 ≤ −2x + 5 ≤ 3. L'option d est le résultat intermédiaire −8 ≤ −2x ≤ −2 (script : −2×4 = −8, −2×1 = −2). Étiquette existante qui le décrit : math.alg.reponse-a-l-autre-inconnue (« تعطي مقدارًا غير المطلوب — المجهول الآخر أو نتيجة وسيطة »).",
+      "correction": {
+        "champ": "options.d.misconceptionTag",
+        "avant": "math.alg.inequation-sens-non-inverse",
+        "apres": "math.alg.reponse-a-l-autre-inconnue"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option a « 4 ≤ xy ≤ 9 » porte math.num.encadrement-bornes-mal-appariees (« تقرن الحدّين بترتيب خاطئ ») ; elle résulte de l'ADDITION des bornes (1 + 3, 4 + 5), comme le dit l'explication (« جمع الحدود بدل ضربها فنجد 4 و 9 ») : les bornes sont bien appariées. Même chose pour la borne haute de d « 3 ≤ xy ≤ 9 » (9 = 4 + 5).",
+      "preuve": "Script : 1+3 = 4, 4+5 = 9 (option a) ; appariement croisé 1×5 = 5, 4×3 = 12 (option c, étiquette juste) ; d : 1×3 = 3 et 4+5 = 9. Étiquette existante : math.num.operation-inverse-appliquee (« جمعًا بدل الضرب »).",
+      "correction": [
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "math.num.encadrement-bornes-mal-appariees",
+          "apres": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "champ": "options.d.misconceptionTag",
+          "avant": "math.num.encadrement-bornes-mal-appariees",
+          "apres": "math.num.operation-inverse-appliquee"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Même défaut qu'en 03-revision#2 : a « 4 + √3 » (addition au lieu de soustraction) et b « √3 − 4 » (soustraction à l'envers) portent math.int.signe-ignore-dans-somme, qui décrit une erreur de signe dans une somme de relatifs que ni l'une ni l'autre ne commet.",
+      "preuve": "Amplitude de √3 ≤ y ≤ 4 : 4 − √3. a additionne les bornes, b les soustrait dans l'ordre inverse (l'explication : « أمّا √3 − 4 فهو مقابله »). Aucun signe d'un relatif n'est ignoré.",
+      "correction": [
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "math.int.signe-ignore-dans-somme",
+          "apres": "math.num.operation-inverse-appliquee"
+        },
+        {
+          "champ": "options.b.misconceptionTag",
+          "avant": "math.int.signe-ignore-dans-somme",
+          "apres": "(retirer la clé misconceptionTag)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du second piège présente un calcul JUSTE comme l'erreur : « إدخال العامل تحت الجذر دون تربيعه فتُكتب 4√3 في صورة √12 و 2√5 في صورة √20 ». Or 2√5 = √20 est exact ; sans élever au carré on obtiendrait √10. Seule l'erreur sur 4√3 (√12 au lieu de √48) produit l'option c. L'option c porte en outre math.num.ordre-des-negatifs-inverse, alors que son erreur est précisément ce facteur non élevé au carré.",
+      "preuve": "Script : 4√3 = √48, 2√5 = √20 ; « sans carré » : 4√3 → √12, 2√5 → √10. Avec 4√3 → √12 et 2√5 = √20 (juste) : √10 < √12 < √20 < 8, d'où −8 < −2√5 < −4√3 < −√10 = option c. Appliquée aussi à 2√5, l'erreur donnerait √10 = √10, aucune option. Étiquette existante : math.num.facteur-racine-sans-carre.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "والثاني هو إدخال العامل تحت الجذر دون تربيعه فتُكتب 4√3 في صورة √12 و 2√5 في صورة √20 ، فيتبادل العددان الأوسطان موقعهما.",
+          "apres": "والثاني هو إدخال العامل 4 تحت الجذر دون تربيعه فتُكتب 4√3 في صورة √12 بدل √48 ، فيبدو أصغر من 2√5 = √20 ويتبادل العددان الأوسطان موقعهما."
+        },
+        {
+          "champ": "options.c.misconceptionTag",
+          "avant": "math.num.ordre-des-negatifs-inverse",
+          "apres": "math.num.facteur-racine-sans-carre"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#7",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option c « 3 × 10⁻⁴ < 25 × 10⁻⁵ < 4 × 10⁻⁵ » est, selon l'explication, « ترتيب صحيح لكن تنازلي بدل تصاعدي » ; elle porte pourtant math.num.notation-scientifique-exposant-decale (« تخطئ بمرتبة في دليل 10 … »), qui décrit une autre erreur. Le registre a l'étiquette exacte.",
+      "preuve": "3 × 10⁻⁴ = 0,0003 > 25 × 10⁻⁵ = 0,00025 > 4 × 10⁻⁵ = 0,00004 (script) : l'option c est l'ordre décroissant écrit avec « < ». Étiquette existante : math.num.ordre-croissant-decroissant-confondus (« ترتّب في الاتّجاه المعاكس »). Les étiquettes de a et d (comparer les mantisses sans normaliser) restent défendables.",
+      "correction": {
+        "champ": "options.c.misconceptionTag",
+        "avant": "math.num.notation-scientifique-exposant-decale",
+        "apres": "math.num.ordre-croissant-decroissant-confondus"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/13-examen-2008-ex2-carre-parfait-et-quotient-entier.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue le distracteur 4 à un calcul qui ne le donne pas : « إسقاط الجداء المضاعف فيخرج (√5 − 1)² = 5 − 1 = 4 ». Supprimer le double produit de u² − 2uv + v² donne 5 + 1 = 6. Le 4 vient de 5 − 1 = u² − v², c'est-à-dire écrire le carré d'une différence comme une différence de carrés. L'étiquette de l'option a (math.alg.carre-somme-sans-double-produit) reprend le même faux diagnostic.",
+      "preuve": "u = √5, v = 1 : u² + v² = 6 (double produit omis), u² − v² = 4 (script). Étiquette existante exacte : math.alg.carre-difference-ecrit-difference-carres (« تنشر مربّع الفرق كأنّه فرق مربّعين »), déjà utilisée pour la même erreur en 18#1.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "الخطأ الشائع إسقاط الجداء المضاعف فيخرج (√5 − 1)² = 5 − 1 = 4 ؛",
+          "apres": "الخطأ الشائع نشر مربّع الفرق كأنّه فرق مربّعين فيخرج (√5 − 1)² = 5 − 1 = 4 ؛"
+        },
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "math.alg.carre-somme-sans-double-produit",
+          "apres": "math.alg.carre-difference-ecrit-difference-carres"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "« لكن هذه العملية ممنوعة طرفًا بطرف » : le démonstratif « هذه » renvoie à l'opération qu'on vient d'effectuer, l'addition, qui est permise. Lu à la lettre, l'énoncé dit que l'addition est interdite et la question n'a plus de réponse cohérente.",
+      "preuve": "La clé « الطرح » désigne une AUTRE opération que celle montrée. Il faut annoncer cette autre opération.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "من x ≤ y ومن z ≤ t نستنتج\nx + z ≤ y + t\nلكن هذه العملية ممنوعة طرفًا بطرف بين متباينتين. ما هي؟",
+        "apres": "من x ≤ y ومن z ≤ t نستنتج\nx + z ≤ y + t\nلكنّ عمليةً أخرى ممنوعةٌ طرفًا بطرف بين متباينتين. ما هي؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "acceptedAnswers refuse des formes justes et naturelles : « إشارة الفرق », « طريقة إشارة الفرق », « دراسة الفرق » (le moteur n'ajoute que des variantes d'article).",
+      "preuve": "La normalisation (free-answer.ts) supprime espaces/tashkeel et gère l'article, pas les mots manquants : « إشارة الفرق » → اشارهالفرق, absent de l'ensemble {المقارنهباشارهالفرق, المقارنهبالفرق, طريقهالفرق, دراسهاشارهالفرق} et de ses variantes sans ال.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"المقارنة بالفرق\", \"طريقة الفرق\", \"دراسة إشارة الفرق\"]",
+        "apres": "[\"المقارنة بالفرق\", \"طريقة الفرق\", \"دراسة إشارة الفرق\", \"إشارة الفرق\", \"طريقة إشارة الفرق\", \"دراسة الفرق\", \"المقارنة بدراسة إشارة الفرق\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "acceptedAnswers refuse « الضرب في عدد سالب قطعًا », « الضرب في عامل سالب », « الضرب في سالب 4 » (lecture naturelle de « ×(−4) »), « ضرب الطرفين في عدد سالب ». La forme « الضرب في −4 » ne peut pas être ajoutée : la normalisation supprime le signe − et accepterait alors « الضرب في 4 », fausse.",
+      "preuve": "normalize_recall_text supprime tout symbole hors [a-z0-9. ء-ي] : « −4 » → « 4 ». Les formes proposées n'ont pas ce risque.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الضرب في عدد سالب\", \"الضرب بعامل سالب\", \"القسمة على سالب\"]",
+        "apres": "[\"الضرب في عدد سالب\", \"الضرب بعامل سالب\", \"القسمة على سالب\", \"الضرب في عدد سالب قطعا\", \"الضرب في عامل سالب\", \"الضرب في سالب 4\", \"ضرب الطرفين في عدد سالب\", \"الضرب في العدد السالب\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#8",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "acceptedAnswers refuse « الترفيع إلى المربّع » (terme tunisien usuel, cf. « الترفيع إلى قوّة » du chapitre des puissances), « مقارنة المربّعين », « تربيع الطرفين ».",
+      "preuve": "« الترفيع إلى المربّع » → الترفيعاليالمربع ≠ رفعاليالمربع / الرفعاليالمربع ; « مقارنة المربّعين » absent ; refusés alors qu'ils nomment exactement la méthode (le cours dit « مقارنة مربّعَي عددين »).",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"تربيع العددين\", \"المقارنة بالتربيع\", \"رفع إلى المربّع\"]",
+        "apres": "[\"تربيع العددين\", \"المقارنة بالتربيع\", \"رفع إلى المربّع\", \"الترفيع إلى المربّع\", \"مقارنة المربّعين\", \"مقارنة مربّعي العددين\", \"تربيع الطرفين\", \"المقارنة بالمربّعات\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "plusieurs options (radical contre radical)",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'étiquette math.num.comparaison-radical-et-entier (« تقارن جذرًا بعدد صحيح بالتخمين ») est posée sur des options où l'on compare deux radicaux, sans entier ; le registre a l'étiquette qui décrit l'erreur réelle (comparer coefficients ou radicandes seuls), et, en 06#2 a, la multiplication membre à membre sans regarder les signes. Doute P0/P1 : le conseil de l'étiquette (« قارن مربّعَي العددين ») reste juste, seule sa première proposition est fausse — d'où P1.",
+      "preuve": "01#6 c « 7 > 3√5 > 4√3 » : 3√5 placé au-dessus de 4√3 (radicande 5 > 3) alors que 45 < 48. 03#4 b, c, d et 03#5 a, c : 2√11, 3√5, √47 / 3√7, 2√13 — aucun entier. 06#2 a « −6 ≤ xz ≤ −5 » = 2×(−3), 5×(−1) : produit membre à membre avec z négatif, ce que dit l'explication (« ضرب الحدّين الأدنيين ثمّ الأعليين »).",
+      "correction": [
+        {
+          "champ": "exercices/01-pratique.json#6 options.c.misconceptionTag",
+          "avant": "math.num.comparaison-radical-et-entier",
+          "apres": "math.num.comparaison-radicaux-partie-par-partie"
+        },
+        {
+          "champ": "exercices/03-revision.json#4 options.b.misconceptionTag",
+          "avant": "math.num.comparaison-radical-et-entier",
+          "apres": "math.num.comparaison-radicaux-partie-par-partie"
+        },
+        {
+          "champ": "exercices/03-revision.json#4 options.c.misconceptionTag",
+          "avant": "math.num.comparaison-radical-et-entier",
+          "apres": "math.num.comparaison-radicaux-partie-par-partie"
+        },
+        {
+          "champ": "exercices/03-revision.json#4 options.d.misconceptionTag",
+          "avant": "math.num.comparaison-radical-et-entier",
+          "apres": "math.num.comparaison-radicaux-partie-par-partie"
+        },
+        {
+          "champ": "exercices/03-revision.json#5 options.a.misconceptionTag",
+          "avant": "math.num.comparaison-radical-et-entier",
+          "apres": "math.num.comparaison-radicaux-partie-par-partie"
+        },
+        {
+          "champ": "exercices/03-revision.json#5 options.c.misconceptionTag",
+          "avant": "math.num.comparaison-radical-et-entier",
+          "apres": "math.num.comparaison-radicaux-partie-par-partie"
+        },
+        {
+          "champ": "exercices/06-defi-concours.json#2 options.a.misconceptionTag",
+          "avant": "math.num.encadrement-bornes-mal-appariees",
+          "apres": "math.num.produit-conserve-l-ordre-sans-signe"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/08-devoir-encadrer-de-la-somme-au-quotient.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Encadrer |x| quand x change de signe (−4 ≤ x ≤ 2 ⇒ 0 ≤ |x| ≤ 4) exige une séparation en deux cas que ni ce cours ni celui de 19-valeur-absolue n'enseignent ; la question (d3, mission « زعيم الفرض ») n'est résoluble qu'à partir de l'explication.",
+      "preuve": "grep du cours : aucune occurrence d'encadrement de |x| ; 19-valeur-absolue traite |x| < r et |x − a| < r (sens inverse). Clé b juste (0 atteint en x = 0, 4 en x = −4).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **المربّع لعدد موجب**: بما أنّ حدّي الحصر موجبان: 9 ≤ x² ≤ 64.",
+        "apres": "- **المربّع لعدد موجب**: بما أنّ حدّي الحصر موجبان: 9 ≤ x² ≤ 64.\n- **القيمة المطلقة لعدد يغيّر إشارته**: مع −4 ≤ x ≤ 2 نميّز حالتين: إذا كان 0 ≤ x ≤ 2 فإنّ 0 ≤ |x| ≤ 2، وإذا كان −4 ≤ x ≤ 0 فإنّ 0 ≤ |x| ≤ 4 (الضرب في −1 يقلب)، إذن 0 ≤ |x| ≤ 4."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/17-examen-2022-generale-ex2-radicaux-signe-ordre-valeurs-absolues-racine-de-carre.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question demande la factorisation 1 − a² = (1 − a)(1 + a) sans la rappeler. Cette identité n'est enseignée qu'en 03-calcul-litteral (displayOrder 7, après ce chapitre, displayOrder 6) ; 02-racines-carrees ne la cite que dans un encart « للتوسّع … دون أسئلة عليه ». Les autres missions d'annales du chapitre rappellent l'identité dans l'énoncé (13#3, 15#6, 16#1, 16#6).",
+      "preuve": "grep des cours de displayOrder 1-6 : seule occurrence de a² − b² = 02-racines-carrees l.248, encart hors questions. Clé d juste : 0 < a < 1 ⇒ 1 − a > 0 et 1 + a > 0.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "نعلم أنّ العدد a يحقّق 0 < a < 1. ما تعميل العبارة 1 − a² ، وما إشارتها ؟",
+        "apres": "نذكّر بالمتطابقة:\nu² − v² = (u − v)(u + v)\nونعلم أنّ العدد a يحقّق 0 < a < 1. ما تعميل العبارة 1 − a² ، وما إشارتها ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧮 مقارنة مقادير هندسية",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "L'ancrage annonce « صندوقان بالأبعاد نفسها لكن مرتّبةً بشكل مختلف » : deux pavés de mêmes dimensions rangées autrement ont le MÊME volume. Or les deux solides de la figure ont les dimensions b, b, a et a, b, a — pas les mêmes —, et l'exemple montre que leurs volumes diffèrent. La phrase d'accroche contredit l'exemple qu'elle introduit. Doute P0/P1 (phrase d'ancrage, non une règle) : P1.",
+      "preuve": "Figure : (1) face 90×90 cotée b, b, profondeur a ⇒ V1 = ab² ; (2) face 40×90 cotée a, b, profondeur a ⇒ V2 = a²b ; V1 − V2 = ab(b − a) > 0. Des dimensions identiques donneraient V1 = V2.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "صندوقان بالأبعاد نفسها لكن مرتّبةً بشكل مختلف: أيّهما يسع أكثر؟",
+        "apres": "صندوقان صُنع كلّ منهما بالطولين a و b وحدهما، لكنّ الأوّل يكرّر b والثاني يكرّر a: أيّهما يسع أكثر؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🗡️ مقارنة مربّعَي عددين حقيقيين",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« الشرط على الإشارة هو قلب القاعدة » : dans un chapitre où « قلب » signifie partout « renverser (l'ordre) », le mot se lit « le renversement de la règle » au lieu de « le cœur de la règle ».",
+      "preuve": "Le chapitre emploie قلب/يقلب/ينقلب au sens de renverser une trentaine de fois.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "الشرط على الإشارة هو قلب القاعدة.",
+        "apres": "الشرط على الإشارة هو جوهر القاعدة."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 مقارنة مقادير هندسية (verifie)",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le « vérifie » des deux rectangles pose 0 < a < b : b − 1 peut alors être négatif (b = 0,5) et le second « rectangle » n'existe pas ; le cas d'égalité b − a = 1 n'est pas dit.",
+      "preuve": "S2 − S1 = b − a − 1 (re-calculé) : nul pour b − a = 1. Avec 1 < a < b, b − 1 > 0.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "والثاني بعداه a + 1 و b − 1، مع 0 < a < b.",
+          "apres": "والثاني بعداه a + 1 و b − 1، مع 1 < a < b."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "إذا كان b − a > 1 فالثاني أكبر ؛ وإذا كان b − a < 1 فالأوّل أكبر. **الفرق وحده يحكم.**",
+          "apres": "إذا كان b − a > 1 فالثاني أكبر ؛ وإذا كان b − a < 1 فالأوّل أكبر ؛ وإذا كان b − a = 1 فالمساحتان متساويتان. **الفرق وحده يحكم.**"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Les distracteurs a « −6 < −3√7 » et b « 3√7 < 6 » sont deux écritures de la même affirmation (multiplier b par −1 donne a) : un seul distracteur réel. Proposition : un distracteur qui inverse le sens mais oublie les signes moins (3√7 ≈ 7,94 > 6).",
+      "preuve": "−6 < −3√7 ⟺ 6 > 3√7 ⟺ 3√7 < 6.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "3√7 < 6",
+        "apres": "6 > 3√7"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Les distracteurs a « الارتفاع في الأوّل أكبر » et d « الارتفاع في الثاني أصغر » affirment la même chose (deux hauteurs seulement) : distracteurs synonymes. Proposition : un distracteur qui encode une autre erreur, déjà réfutée par l'explication (« أمّا قيمة الكمّية فلا حاجة إليها »).",
+      "preuve": "h1 > h2 ⟺ h2 < h1.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "الارتفاع في الثاني أصغر لأنّ مساحة قاعدته 6 m² أصغر من 8 m²",
+        "apres": "لا يمكن المقارنة دون معرفة كمّية الزيت"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« ضرب a في 2 بدل تربيعه فنجد 8 و 18 » : 8 et 18 encadrent 2a ; l'option b affiche −2 et 8 (après −10). Diagnostic juste mais incomplet.",
+      "preuve": "2×4 = 8, 2×9 = 18 ; 8 − 10 = −2, 18 − 10 = 8 = option b.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو ضرب a في 2 بدل تربيعه فنجد 8 و 18 .",
+        "apres": "أو ضرب a في 2 بدل تربيعه فنجد 8 و 18 ثمّ −2 و 8 ."
+      }
+    }
+  ],
+  "hors_programme": [
+    {
+      "partie": "cours.md § 📐 الحصر ومداه — encart 🗡️ « الجداءات الأربعة » (encadrer un produit dont les facteurs ne sont pas tous positifs : calculer les quatre produits des bornes)",
+      "questions": [
+        "exercices/06-defi-concours.json#2",
+        "exercices/08-devoir-encadrer-de-la-somme-au-quotient.json#7",
+        "exercices/08-devoir-encadrer-de-la-somme-au-quotient.json#8",
+        "exercices/04-defi.json#7"
+      ],
+      "note": "Le manuel (ex. 16 p.75-76) encadre xz avec z négatif et un quotient à termes positifs ; il passe par −z positif, chemin que l'encart donne aussi comme justification. 06#2 (x > 0, z < 0) est donc faisable dans le programme, seule son explication s'appuie sur les quatre produits. 08#7 (−4 ≤ x ≤ 2, x change de signe) et 08#8 (x/y avec le même x) ne se font qu'avec les quatre produits ou une séparation en cas : hors manuel. 04-defi#7 (réponse courte) ne teste pas la méthode, son explication la cite."
+    },
+    {
+      "partie": "Encadrement de |x| quand x change de signe (séparation en deux cas)",
+      "questions": [
+        "exercices/08-devoir-encadrer-de-la-somme-au-quotient.json#5"
+      ],
+      "note": "Le manuel (ex. 15) n'encadre que |a − 2| et √3|a + 1| dont le contenu garde un signe fixe. Non enseigné dans le cours (constat P1)."
+    },
+    {
+      "partie": "Combiner deux encadrements d'un même nombre (valeurs communes / plus petit encadrement couvrant les deux)",
+      "questions": [
+        "exercices/08-devoir-encadrer-de-la-somme-au-quotient.json#1",
+        "exercices/08-devoir-encadrer-de-la-somme-au-quotient.json#2"
+      ],
+      "note": "Ni la fiche (aucun intervalle au chapitre 5) ni le cours ne le traitent ; les énoncés définissent eux-mêmes ce qu'on cherche, d'où aucun constat. Proche de ∩ / ∪ d'intervalles."
+    }
+  ],
+  "verdict": "Clés justes sur les 120 questions et cours exact ; 9 P0, tous des diagnostics d'erreur faux (étiquettes misconceptionTag sur des erreurs que l'élève n'a pas faites, deux explications dont le calcul nommé ne donne pas le distracteur) ; à corriger avant publication, rien à refaire sur le fond."
+}

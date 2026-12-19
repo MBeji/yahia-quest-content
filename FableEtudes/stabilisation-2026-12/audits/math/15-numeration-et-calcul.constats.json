@@ -1,0 +1,443 @@
+{
+  "matiere": "math",
+  "chapitre": "15-numeration-et-calcul",
+  "questions_auditees": 106,
+  "desaccords": 2,
+  "desaccords_leves": [
+    "exercices/04-defi.json#7 : ma réponse « قواسم العدد 72 » est juste (même notion que « قواسم العدد ») ; le désaccord vient d'acceptedAnswers trop étroit → constat P1, pas d'erreur de clé.",
+    "exercices/07-serie-chiffres-manquants.json#7 : j'avais répondu « مضاعف مشترك », vrai mais incomplet ; la clé « أصغر مضاعف مشترك » est la réponse exacte (72 = ppcm(8, 9, 12)). Aucune erreur de clé — mais la notion n'est pas enseignée et est hors programme (constats P1)."
+  ],
+  "cours": {
+    "exactitude": "ok — chaque exemple, piège et « vérifie » re-dérivé (4 152 = 6 × 692, 3 516 = 12 × 293, 2 130 = 15 × 142, 86 400 et 86 460 = 60 × 1 440 / 1 441, 3⁴ + 3² = 90, 9² + 3³ = 108, 72 a 12 diviseurs, 10 droites pour 5 points, figures des deux SVG justes : arbre 2 × 3 et pentagone 5 côtés + 5 diagonales)",
+    "teste_donc_enseigne": "non — critère de 8, statut de 0 (multiple, carré parfait, divisible par tout nombre), division euclidienne et ppcm testés sans être enseignés (2 constats P1 avec ajouts proposés)",
+    "clarte_pour_l_age": "ok — sections au patron (ancrage, propriété, exemple, piège, vérifie, retenir) ; deux tournures arabes à reprendre (P2)",
+    "fidelite_fiche": "ok pour le cours (critères 6/12/15, chiffres manquants, puissances, ensemble fini et cardinal, arbre de choix, nombre de diviseurs) ; les missions 07, 09, 12, 13, 14 dépassent la fiche (division euclidienne, ppcm, critère de 8, restes) — voir hors_programme"
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'étiquette affichée sur l'option « 4 وعلى 3 » (et sur « 2 وعلى 4 ») est math.num.divisibilite-composee-facteurs-non-premiers : « تضرب قاسمَين دون التأكّد من عدم اشتراكهما في عامل ». Ce diagnostic ne produit pas ces options : l'élève qui choisit « 4 et 3 » prend le critère de 12, et 4 et 3 sont justement premiers entre eux.",
+      "preuve": "4 et 3 n'ont aucun facteur commun et 4 × 3 = 12 ≠ 6 : multiplier deux diviseurs non premiers entre eux ne mène pas à cette option ; l'explication elle-même dit « القسمة على 3 وعلى 4 تخصّ العدد 12 » (= critère d'un autre diviseur). Pour « 2 et 4 » : 2 × 4 = 8 ≠ 6, le calcul nommé ne donne pas non plus 6 ; l'erreur est d'avoir pris le critère de 4 à la place de celui de 3. L'étiquette juste est math.num.critere-divisibilite-mal-choisi (« تطبّق معيار قاسم آخر »).",
+      "correction": [
+        {
+          "champ": "options.c.misconceptionTag",
+          "avant": "math.num.divisibilite-composee-facteurs-non-premiers",
+          "apres": "math.num.critere-divisibilite-mal-choisi"
+        },
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "math.num.divisibilite-composee-facteurs-non-premiers",
+          "apres": "math.num.critere-divisibilite-mal-choisi"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Options « 10 وعلى 4 ⟹ 6 » et « 90 ⟹ 12 » étiquetées divisibilite-composee-facteurs-non-premiers (« multiplier deux diviseurs qui partagent un facteur : 2 et 6 ne donnent pas 12 »). Aucun des deux énoncés ne vient de ce calcul.",
+      "preuve": "a : 10 × 4 = 40, pas 6 ; le cours (§ من قاسم إلى قاسم) diagnostique ce cas précis : « القسمة على 10 لا تضمن القسمة على 3 » — c'est le libellé de critere-divisibilite-mal-choisi (« رقم الآحاد لا يُثبت شيئًا عن 3 »). d : un seul diviseur (90), aucun produit de deux diviseurs ; 12 ne divise pas 90 (90 = 12 × 7 + 6), l'erreur est de transférer la divisibilité vers un nombre qui ne divise pas 90 — « معيار 9 لا يُثبت شيئًا عن 12 », encore mal-choisi.",
+      "correction": [
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "math.num.divisibilite-composee-facteurs-non-premiers",
+          "apres": "math.num.critere-divisibilite-mal-choisi"
+        },
+        {
+          "champ": "options.d.misconceptionTag",
+          "avant": "math.num.divisibilite-composee-facteurs-non-premiers",
+          "apres": "math.num.critere-divisibilite-mal-choisi"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « A = 3⁷⁷، وكلّ قوّة للعدد 3 تقبل القسمة على 12 مهما كان الأسّ » porte l'étiquette math.num.critere-divisibilite-mal-choisi (« تطبّق معيار قاسم آخر: معيار 9 لا يُثبت شيئًا عن 12… »). L'erreur de l'option est l'addition des exposants dans une SOMME (3⁴⁰ + 3³⁷ = 3⁷⁷), que l'explication nomme d'ailleurs correctement ; aucun critère d'un autre diviseur n'y intervient.",
+      "preuve": "« 3⁴⁰ + 3³⁷ = 3⁷⁷ » additionne les exposants d'une somme (40 + 37 = 77, 40 + 39 = 79, 50 + 17 = 67 sans même convertir 8¹⁷ = 2⁵¹) : c'est l'erreur que le cours appelle « جمع الأسس عند الجمع ». Calcul juste : 3³⁷ × 28, 5³⁹ × 6, 2⁵⁰ × 3 (clés justes). Le registre n'a pas d'étiquette « exposants additionnés dans une somme » (puissances-quotient… et puissances-puissance… portent sur d'autres opérations) : l'étiquette doit être retirée plutôt que de montrer à l'élève un diagnostic faux.",
+      "correction": {
+        "champ": "options.d.misconceptionTag",
+        "avant": "math.num.critere-divisibilite-mal-choisi",
+        "apres": null
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « A = 5⁷⁹، وكلّ قوّة للعدد 5 تقبل القسمة على 15 مهما كان الأسّ » porte l'étiquette math.num.critere-divisibilite-mal-choisi (« تطبّق معيار قاسم آخر: معيار 9 لا يُثبت شيئًا عن 12… »). L'erreur de l'option est l'addition des exposants dans une SOMME (5⁴⁰ + 5³⁹ = 5⁷⁹), que l'explication nomme d'ailleurs correctement ; aucun critère d'un autre diviseur n'y intervient.",
+      "preuve": "« 5⁴⁰ + 5³⁹ = 5⁷⁹ » additionne les exposants d'une somme (40 + 37 = 77, 40 + 39 = 79, 50 + 17 = 67 sans même convertir 8¹⁷ = 2⁵¹) : c'est l'erreur que le cours appelle « جمع الأسس عند الجمع ». Calcul juste : 3³⁷ × 28, 5³⁹ × 6, 2⁵⁰ × 3 (clés justes). Le registre n'a pas d'étiquette « exposants additionnés dans une somme » (puissances-quotient… et puissances-puissance… portent sur d'autres opérations) : l'étiquette doit être retirée plutôt que de montrer à l'élève un diagnostic faux.",
+      "correction": {
+        "champ": "options.c.misconceptionTag",
+        "avant": "math.num.critere-divisibilite-mal-choisi",
+        "apres": null
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « A = 2⁶⁷، وكلّ قوّة للعدد 2 تقبل القسمة على 12 مهما كان الأسّ » porte l'étiquette math.num.critere-divisibilite-mal-choisi (« تطبّق معيار قاسم آخر: معيار 9 لا يُثبت شيئًا عن 12… »). L'erreur de l'option est l'addition des exposants dans une SOMME (2⁵⁰ + 8¹⁷ = 2⁶⁷), que l'explication nomme d'ailleurs correctement ; aucun critère d'un autre diviseur n'y intervient.",
+      "preuve": "« 2⁵⁰ + 8¹⁷ = 2⁶⁷ » additionne les exposants d'une somme (40 + 37 = 77, 40 + 39 = 79, 50 + 17 = 67 sans même convertir 8¹⁷ = 2⁵¹) : c'est l'erreur que le cours appelle « جمع الأسس عند الجمع ». Calcul juste : 3³⁷ × 28, 5³⁹ × 6, 2⁵⁰ × 3 (clés justes). Le registre n'a pas d'étiquette « exposants additionnés dans une somme » (puissances-quotient… et puissances-puissance… portent sur d'autres opérations) : l'étiquette doit être retirée plutôt que de montrer à l'élève un diagnostic faux.",
+      "correction": {
+        "champ": "options.c.misconceptionTag",
+        "avant": "math.num.critere-divisibilite-mal-choisi",
+        "apres": null
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « b = 5 و a = 4 » est étiquetée divisibilite-un-seul-critere, mais aucune application partielle des critères ne la produit.",
+      "preuve": "Si l'élève oublie la divisibilité par 4 (un seul critère manquant) et garde b = 5 : la somme 4 + 1 + 9 + a + 5 = 19 + a doit être multiple de 3 ⟹ a ∈ {2 ; 5 ; 8}, jamais 4 (41 945 : somme 23, non multiple de 3). S'il oublie le critère de 3 : b = 0 et a pair. a = 4 avec b = 5 n'est donc le résultat d'aucun « critère unique ». En remplaçant le texte par le vrai résultat de l'oubli du critère de 4 (cas b = 5), étiquette et option redeviennent cohérentes ; la clé d et l'explication ne changent pas.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "b = 5 و a = 4",
+        "apres": "b = 5 و a من بين 2 و 5 و 8"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/07-serie-chiffres-manquants.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « 2377 و 3337 و 5377 و 6337 » est étiquetée divisibilite-un-seul-critere et l'explication nomme l'erreur « التوقّف عند المضاعف 24 دون إضافة شرط القسمة على 9 » ; or cette erreur donne SIX nombres, pas ces quatre.",
+      "preuve": "x = a3b7, x − 1 = a3b6 multiple de 24 : b ∈ {3 ; 7} (critère de 8 sur 3b6) et a + b + 9 multiple de 3 ⟹ b = 3 : a ∈ {3 ; 6 ; 9}, b = 7 : a ∈ {2 ; 5 ; 8} → 2377, 3337, 5377, 6337, 8377, 9337 (énumération au script, l'explication donne la même liste). L'option b en retient 4 sans critère qui les sépare (8377 et 9337 manquent). On met dans l'option le résultat réel de l'erreur nommée.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "2377 و 3337 و 5377 و 6337",
+        "apres": "2377 و 3337 و 5377 و 6337 و 8377 و 9337"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/08-serie-damas-pas-a-pas.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « الأسّ 2 زوجي، وكلّ قوّة دليلها زوجي تعطي عددًا زوجيًّا » porte l'étiquette math.num.puissance-signe-parite-exposant, dont le libellé affiché est « إشارة القوّة ذات الأساس السالب تتوقّف على زوجية الدليل ». Il n'y a ici ni base négative ni signe : l'erreur est de confondre la parité de l'exposant avec celle du résultat.",
+      "preuve": "a = 36t + 4 ≥ 4 est positif ; le libellé parle du signe de (−a)ⁿ, ce qui ne produit en rien la conclusion « a² pair ». L'explication nomme la vraie erreur (« الخلط بين زوجية الأسّ وزوجية النتيجة — 3² = 9 »). Aucune étiquette du registre ne la décrit : retirer l'étiquette.",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.num.puissance-signe-parite-exposant",
+        "apres": null
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/09-serie-damas-arbre-et-division.json#7",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option 28 est étiquetée math.num.intervalle-borne-mal-incluse (« القوس المفتوح يُقصي الحدّ والقوس المغلق يشمله »). Inclure ou exclure une borne ne peut donner que 23 ou 27, jamais 28.",
+      "preuve": "Bornes : 23 et 27. Avec bornes incluses, les candidats sont 23…27, et le seul multiple de 4 reste 24. 28 > 27 est hors de l'intervalle quel que soit le traitement des bornes ; l'explication dit d'ailleurs « لكنّه خارج المجال ». Le diagnostic affiché ne produit pas le distracteur : retirer l'étiquette.",
+      "correction": {
+        "champ": "options.c.misconceptionTag",
+        "avant": "math.num.intervalle-borne-mal-incluse",
+        "apres": null
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/10-devoir-codes-et-rangements.json#8",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue 9 × 8 × 7 à l'oubli que 5 est réservé aux unités, et l'option porte l'étiquette denombrement-repetition-ignoree. Ce calcul ne donne pas 9 × 8 × 7 : il donne 9² × 8 (l'autre distracteur). 9 × 8 × 7 = 504 compte en réalité les écritures qui commencent par 0.",
+      "preuve": "Oublier que 5 est pris : milliers 9 choix (1…9), centaines 9 (10 − 1), dizaines 8 → 9 × 9 × 8 = 648 = 9² × 8. Accepter 0 en tête : milliers 9 choix (0…9 sauf 5), centaines 8, dizaines 7 → 9 × 8 × 7 = 504. Énumération au script : 448 nombres réels = 8² × 7 ✓ (clé juste). Le registre a l'étiquette exacte : math.prob.denombrement-zero-en-tete-compte.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "الجداء 9 × 8 × 7 ينسى أنّ الرقم 5 محجوز للآحاد، والجداء 9² × 8 يعدّ",
+          "apres": "الجداء 9 × 8 × 7 يسمح بأن يكون رقم الآلاف 0 (9 اختيارات له بدل 8)، والجداء 9² × 8 يعدّ"
+        },
+        {
+          "champ": "options.b.misconceptionTag",
+          "avant": "math.prob.denombrement-repetition-ignoree",
+          "apres": "math.prob.denombrement-zero-en-tete-compte"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/12-devoir-puissances-et-division.json#8",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication dit que « oublier le facteur 1 qui reste du second terme » donne 5⁴¹. Ce calcul donne 5 × 5⁴¹ = 5⁴², pas 5⁴¹.",
+      "preuve": "5⁴² − 5⁴¹ = 5⁴¹ × 5 − 5⁴¹ × 1. Sans le facteur 1 : 5⁴¹ × 5 = 5⁴² (option absente). Le distracteur 5⁴¹ s'obtient en croyant que 5⁴² vaut le double de 5⁴¹ : 2 × 5⁴¹ − 5⁴¹ = 5⁴¹ (vrai seulement pour la base 2). Contrôle numérique : 5⁴² − 5⁴¹ = 4 × 5⁴¹ ✓ (clé c juste).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ونسيان العامل 1 الذي يبقى من الحدّ الثاني يعطي 5⁴¹",
+        "apres": "واعتبار 5⁴² ضِعفَ 5⁴¹ (أي 2 × 5⁴¹ − 5⁴¹) يعطي 5⁴¹، وهذا لا يصحّ إلّا مع الأساس 2"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/08-serie-damas-pas-a-pas.json#5",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "L'option « لأنّ 3 و 5 عددان أوّليان متتاليان في قائمة الأعداد الأوّلية » est une justification défendable : deux nombres premiers distincts sont premiers entre eux, donc un multiple commun est multiple de leur produit. Le mot « متتاليان » est superflu mais n'invalide pas l'argument, et l'explication ne dit pas pourquoi cette option serait fausse.",
+      "preuve": "Si p ≠ q premiers, p | N et q | N ⟹ pq | N (ils n'ont aucun facteur commun). 3 et 5 étant premiers distincts, l'option d entraîne la conclusion ; un élève peut la soutenir. Remplacer par un argument réellement faux (la parité) : contre-exemple 9, divisible par 3 et par 9 (deux impairs) mais pas par 27.",
+      "correction": [
+        {
+          "champ": "options.d.text",
+          "avant": "لأنّ 3 و 5 عددان أوّليان متتاليان في قائمة الأعداد الأوّلية",
+          "apres": "لأنّ 3 و 5 عددان فرديّان، وكلّ عدد يقبل القسمة على عددين فرديّين يقبل القسمة على جدائهما"
+        },
+        {
+          "champ": "explanation",
+          "avant": "لأنّ 2 و 6 يشتركان في العامل 2.",
+          "apres": "لأنّ 2 و 6 يشتركان في العامل 2. والفرديّة لا تكفي أيضًا: العدد 9 يقبل القسمة على 3 وعلى 9 ولا يقبل القسمة على 27."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "short_answer : une forme juste est refusée par acceptedAnswers.",
+      "preuve": "La réponse la plus naturelle à « ماذا أحصينا ؟ » nomme le nombre de l'énoncé : « قواسم العدد 72 », « عدد قواسم 72 ». La normalisation (tashkeel, espaces, article) ne la ramène à aucune entrée : « قواسم العدد 72 » ≠ « قواسم العدد ». Aucune collision : pas d'expectedMistakes. (règle normalizeRecallText du moteur : seuls tashkeel, hamzas, ة/ى, ponctuation et espaces sont pliés ; expandArabic ne retire/ajoute que l'article).",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "قواسم العدد",
+          "عدد قواسم العدد",
+          "القواسم"
+        ],
+        "apres": [
+          "قواسم العدد",
+          "عدد قواسم العدد",
+          "القواسم",
+          "قواسم العدد 72",
+          "عدد قواسم العدد 72",
+          "عدد قواسم 72",
+          "قواسم 72"
+        ]
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "short_answer : une forme juste est refusée par acceptedAnswers.",
+      "preuve": "L'énoncé lui-même écrit « نُخرج 3⁹⁸ عاملًا » : l'élève répond naturellement « عاملًا مشتركًا » (alif du tanwīn conservé par la normalisation, donc ≠ « عامل مشترك ») ; le cours dit « نُخرج أصغر قوّة عاملا مشتركا » d'où « أصغر قوّة ». La mission 11#7 accepte déjà « عاملا مشتركا » ; aucune collision (pas de distracteur). (règle normalizeRecallText du moteur : seuls tashkeel, hamzas, ة/ى, ponctuation et espaces sont pliés ; expandArabic ne retire/ajoute que l'article).",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "عامل مشترك",
+          "أصغر قوّة مشتركة",
+          "العامل المشترك الأكبر"
+        ],
+        "apres": [
+          "عامل مشترك",
+          "أصغر قوّة مشتركة",
+          "العامل المشترك الأكبر",
+          "عاملا مشتركا",
+          "أصغر قوّة"
+        ]
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "short_answer : une forme juste est refusée par acceptedAnswers.",
+      "preuve": "« كمّ » seul (le terme du cours, sans article) est refusé : l'article ajouté à la main (« الكمّ ») n'engendre pas la forme nue, et les variantes automatiques ne partent que de la canonique « كمّ المجموعة ». Même chose pour « كمّها » et « عدد عناصرها ». Aucune collision. (règle normalizeRecallText du moteur : seuls tashkeel, hamzas, ة/ى, ponctuation et espaces sont pliés ; expandArabic ne retire/ajoute que l'article).",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "الكمّ",
+          "كمّ المجموعة المنتهية",
+          "عدد العناصر"
+        ],
+        "apres": [
+          "الكمّ",
+          "كمّ المجموعة المنتهية",
+          "عدد العناصر",
+          "كمّ",
+          "كمّها",
+          "عدد عناصرها"
+        ]
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/09-serie-damas-arbre-et-division.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute d'accord numéral dans l'explication : « 2 غصن » (le nombre 2 avec un singulier). En arabe, deux s'exprime par le duel.",
+      "preuve": "العدد اثنان يُستغنى عنه بالمثنّى: «غصنان»، ولا يُقال «2 غصن».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فيُحسب 2 غصن",
+        "apres": "فيُحسب غصنان"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🗝️ عدّة البداية: قابلية القسمة على 2 و3 و4 و5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Deux notions testées ne sont jamais enseignées : (1) le critère de divisibilité par 8 (trois derniers chiffres), clé de 07#2, 07#3, 07#5 — le cours ne donne que 2, 3, 4, 5 ; (2) le statut de 0 : multiple de tout nombre, divisible par tout nombre non nul, carré parfait — clé de 02#2 (27 et non 18), 11#1, 11#2, 11#4, 11#5 (13), 11#6 (280 et 309). Seules les explications l'énoncent, après coup.",
+      "preuve": "grep du cours : aucune occurrence de « القسمة على 8 » comme critère (seulement « كلّ عدد يقبل القسمة على 8 يقبل القسمة على 2 ») ; « 0 » n'apparaît que comme chiffre pair. Vérifications de l'ajout : 1 000 = 8 × 125, 136 = 8 × 17, 5 136 = 8 × 642. Le critère de 8 ne figure pas dans la fiche (voir hors_programme) : l'ajout sert les missions telles qu'elles existent.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "::: retenir\nمعايير 2 و3 و4 و5 هي حجارة الأساس: كلّ معيار مركّب يُبنى عليها.\n:::",
+        "apres": "::: retenir\nمعايير 2 و3 و4 و5 هي حجارة الأساس: كلّ معيار مركّب يُبنى عليها.\n:::\n\n> 💡 **معيار القسمة على 8**: يقبل العدد القسمة على 8 إذا كان العدد المكوّن من آخر ثلاثة أرقام مضاعفًا للعدد 8، لأنّ 1 000 = 8 × 125. مثال: 5 136 يقبل القسمة على 8 لأنّ 136 = 8 × 17.\n>\n> 💡 **العدد 0** مضاعف لكلّ عدد (0 = 4 × 0)، فكلّ عدد غير معدوم يقسم 0، وهو مربّع كامل أيضًا (0 = 0²)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔗 من قاسم إلى قاسم",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La division euclidienne (quotient, reste, n = bq + r, 0 ≤ r < b) et le plus petit multiple commun sont testés sans être enseignés : 07#4, 07#7 (la clé EST « أصغر مضاعف مشترك »), 09#5, 09#6, 09#8, 12#7, 12#9, 13#2, 13#3, et toute la mission 14 (6 questions, dont un titre « القسمة الإقليدية »). Le cours n'a ni le mot « باقي » ni « خارج » ni « مضاعف مشترك ». Les missions 13 (défi ⭐⭐⭐⭐) et 07 reposent sur ces notions.",
+      "preuve": "grep cours.md : « باق » 0 occurrence, « الإقليدية » 0, « مضاعف مشترك » 0. Vérifications de l'ajout : 23 = 4 × 5 + 3 ; ppcm(8, 12) = 24, ppcm(8, 9, 12) = 72 (script). La fiche exclut ces notions du chapitre (voir hors_programme) : décision du propriétaire de les garder en section optionnelle ; le bloc proposé est fait pour y être rangé avec elles, sans titre ##.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "::: retenir\nالقسمة تنتقل من المضاعف إلى **قاسمه**، لا العكس.\n:::",
+        "apres": "::: retenir\nالقسمة تنتقل من المضاعف إلى **قاسمه**، لا العكس.\n:::\n\n> 💡 **أصغر مضاعف مشترك**: أصغر عدد غير معدوم يقبل القسمة على عدّة أعداد في نفس الوقت يسمّى أصغر مضاعف مشترك لها، وكلّ مضاعف مشترك لها هو مضاعف له. مثلًا: 24 للعددين 8 و12، و72 للأعداد 8 و9 و12.\n\n::: propriete القسمة الإقليدية (تذكير)\nقسمة عدد صحيح طبيعي n على عدد غير معدوم b قسمةً إقليدية تعطي خارجًا q وباقيًا r بحيث:\n$$ n = b × q + r $$\nمع 0 ≤ r < b. مثال: 23 = 4 × 5 + 3، فالخارج 5 والباقي 3. ويكون الباقي 0 إذا وفقط إذا قبل n القسمة على b، وإذا كان الباقي r فإنّ n − r مضاعف للعدد b.\n:::"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "chapitre (voir clé hors_programme)",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Quatre notions dépassent la fiche de 9ᵉ (chapitre 1, § 6 « ABSENT ») : division euclidienne formalisée, plus petit multiple commun, critère de divisibilité par 8, raisonnement sur les restes (congruence implicite). Détail et questions dans la clé hors_programme.",
+      "preuve": "Fiche 9eme-base/maths.md, chapitre 01, § 6 : « Aucune division euclidienne formalisée (pas de « a = bq + r », pas de quotient/reste) », « ni de PGCD/PPCM », « Aucune congruence, aucun modulo » ; critères prérequis listés : 2, 3, 4, 5, 9, 25 (8 absent).",
+      "correction": null,
+      "note": "Décision du propriétaire : parties hors programme gardées, rangement ultérieur en section optionnelle — aucune suppression ni réécriture proposée.",
+      "suite": "hors programme relevé (division euclidienne, PPCM, critère de 8, restes), laissé tel quel : rangement de la section optionnelle"
+    },
+    {
+      "lieu": "cours.md § 🎯 أنشطة في التعداد",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« حين يمنعه الأسئلة، أو منعه حين تسمح به » : accord flottant (يمنعه au masculin, تسمح au féminin) et pluriel « الأسئلة » pour une règle qui vaut question par question.",
+      "preuve": "Lecture native : la phrase hésite sur le sujet ; « السؤال » au singulier rend les deux verbes cohérents.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "السماح بتكرار عنصر حين يمنعه الأسئلة، أو منعه حين تسمح به",
+        "apres": "السماح بتكرار عنصر حين يمنعه السؤال، أو منعه حين يسمح به"
+      }
+    },
+    {
+      "lieu": "cours.md § 🎯 أنشطة في التعداد (verifie)",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« الثلاثة الأعداد » : tournure contestée (article sur le nombre ET sur le compté) ; la forme sûre est « الأعداد الثلاثة ».",
+      "preuve": "Usage normatif : العدد المعرّف يأتي نعتًا بعد المعدود («الأعداد الثلاثة») أو مضافًا إليه («ثلاثة الأعداد»).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "والفرق هو الثلاثة الأعداد",
+        "apres": "والفرق هو الأعداد الثلاثة"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication d'une short_answer ne nomme jamais la réponse (« كمّ ») : « فنكتب النتيجة بالرمز المخصّص لذلك » reste opaque pour l'élève qui s'est trompé.",
+      "preuve": "Le terme attendu est « كمّ المجموعة », noté كمّ (A) dans le cours ; l'explication ne le contient pas.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فنكتب النتيجة بالرمز المخصّص لذلك",
+        "apres": "ويسمّى هذا العدد كمّ المجموعة ونكتب كمّ (A) = 6"
+      }
+    },
+    {
+      "lieu": "exercices/07-serie-chiffres-manquants.json#7",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« 72 = 8 × 9 = 9 × 8 = 12 × 6 » répète deux fois le même produit ; l'intention (multiple de 8, de 9, de 12) se lit mal.",
+      "preuve": "8 × 9 et 9 × 8 sont le même produit.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "72 = 8 × 9 = 9 × 8 = 12 × 6",
+        "apres": "72 = 8 × 9 = 12 × 6"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Énoncé négatif « لا يقسم » signalé par des guillemets plutôt que mis en gras.",
+      "preuve": "Barre qualité : « Negative stems are rare and bolded ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "«لا يقسم»",
+        "apres": "**لا يقسم**"
+      }
+    },
+    {
+      "lieu": "cours.md § ⚡ قابلية القسمة وعبارات فيها قوى",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Première occurrence de « جذاء » dans le chapitre (terminologie du manuel, point ouvert du propriétaire — pas un défaut) : une glose aiderait.",
+      "preuve": "Proposition de glose seulement, à la première occurrence.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أسّ النتيجة هو **جذاء** الأسّين",
+        "apres": "أسّ النتيجة هو **جذاء** الأسّين (أي حاصل ضربهما)"
+      }
+    }
+  ],
+  "hors_programme": [
+    {
+      "partie": "القسمة الإقليدية (خارج وباقٍ، n = bq + r، خارج حرفي) — aucune section du cours",
+      "questions": [
+        "exercices/07-serie-chiffres-manquants.json#4",
+        "exercices/09-serie-damas-arbre-et-division.json#5",
+        "exercices/09-serie-damas-arbre-et-division.json#6",
+        "exercices/09-serie-damas-arbre-et-division.json#8",
+        "exercices/12-devoir-puissances-et-division.json#7",
+        "exercices/12-devoir-puissances-et-division.json#9",
+        "exercices/13-devoir-reste-et-puissance-de-3.json#2",
+        "exercices/13-devoir-reste-et-puissance-de-3.json#3",
+        "exercices/14-devoir-division-euclidienne-a-quotient-litteral.json#1",
+        "exercices/14-devoir-division-euclidienne-a-quotient-litteral.json#2",
+        "exercices/14-devoir-division-euclidienne-a-quotient-litteral.json#3",
+        "exercices/14-devoir-division-euclidienne-a-quotient-litteral.json#4",
+        "exercices/14-devoir-division-euclidienne-a-quotient-litteral.json#5",
+        "exercices/14-devoir-division-euclidienne-a-quotient-litteral.json#6"
+      ],
+      "note": "Fiche § 6 : « Aucune division euclidienne formalisée (pas de a = bq + r, pas de quotient/reste) ». La division euclidienne de base est un acquis des classes antérieures, mais son usage littéral (reste de 6a + 5 par 4, quotient de 5 × 3¹⁰⁴ − 5) dépasse le chapitre. Mission 14 entière (titre compris) et mission 13 (défi) en dépendent."
+    },
+    {
+      "partie": "أصغر مضاعف مشترك (PPCM)",
+      "questions": [
+        "exercices/07-serie-chiffres-manquants.json#3",
+        "exercices/07-serie-chiffres-manquants.json#4",
+        "exercices/07-serie-chiffres-manquants.json#7"
+      ],
+      "note": "Fiche § 6 : « ni de PGCD/PPCM ». 07#7 a pour clé le terme lui-même ; 07#3 et 07#4 l'utilisent dans l'explication (24, 72)."
+    },
+    {
+      "partie": "معيار القسمة على 8 (les trois derniers chiffres)",
+      "questions": [
+        "exercices/07-serie-chiffres-manquants.json#2",
+        "exercices/07-serie-chiffres-manquants.json#3",
+        "exercices/07-serie-chiffres-manquants.json#5"
+      ],
+      "note": "Ni au chapitre ni dans les prérequis que la fiche liste (2, 3, 4, 5, 9, 25)."
+    },
+    {
+      "partie": "raisonnement sur les restes (congruence implicite)",
+      "questions": [
+        "exercices/07-serie-chiffres-manquants.json#6"
+      ],
+      "note": "L'explication raisonne par restes modulo 4 et modulo 3 (« باقي 4070 هو 2، و102b يترك الباقي 2b ») ; fiche § 6 : « Aucune congruence, aucun modulo ». La question reste soluble par les critères du cours en essayant les 25 couples, mais la méthode montrée sort du programme."
+    }
+  ],
+  "verdict": "Aucune clé fausse sur 106 questions (2 désaccords levés) ; 11 P0 sont des diagnostics de distracteurs faux (9 étiquettes misconceptionTag affichées qui ne correspondent pas au calcul, 2 explications qui attribuent un distracteur au mauvais calcul : 10#8 et 12#8), et le cours n'enseigne pas la division euclidienne, le ppcm, le critère de 8 ni le statut de 0, que les missions 07, 09, 11, 12, 13, 14 exigent."
+}

@@ -1,0 +1,209 @@
+{
+  "matiere": "math",
+  "chapitre": "11-vecteurs-translation",
+  "questions_auditees": 47,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "Tous les exemples, pièges et « vérifie » re-dérivés justes (AB≠BA, AB = DC et AD = BC dans ABCD, ABM'M parallélogramme, AC − AB = BC, AB+BC+CD = AD, AB+BC+CA = 0, OA+OC = 0, OB+OD = 0, BA+BC = BD, AB+AD = AC) ; équivalence AB = CD ⟺ ABDC parallélogramme ⟺ [AD] et [BC] de même milieu vérifiée (B−A = D−C ⟺ A+D = B+C). Les trois figures vérifiées : flèches A→B, chaîne A→B→C et pointillé A→C, parallélogramme A(60,180) B(180,180) C(250,80) D(130,80) avec AB = DC = (120 ; 0). Une définition prise à la lettre contredit la propriété d'égalité (« الاتجاه = المستقيم الحامل », P1).",
+    "teste_donc_enseigne": "ok, sauf la composée de deux translations (« مركّبة » et la règle « انسحاب شعاعه مجموع الشعاعين »), affirmée en 06-defi-concours#5 et jamais énoncée au cours (P1). La commutativité de l'addition (« الجمع تبديلي », 02-boss#3) n'est pas énoncée mais est utilisée dans l'exemple résolu AC + BA → BA + AC : suffisant.",
+    "clarte_pour_l_age": "ok — ancrages concrets (table poussée, maison → souk → école), langue claire. Petite tension : la définition annonce quatre خصائص (dont المنشأ) puis le « retenir » dit « شعاع = اتّجاه + منحى + طول » (P2).",
+    "fidelite_fiche": "Chapitre entier hors programme 9ème : la fiche (programme/9eme-base/maths.md §6.2, ligne `11-vecteurs-translation`) constate 0 occurrence de شعاع vectoriel et de انسحاب dans le manuel (le manuel n'emploie que des symétries) ; chapter.json le déclare (domain « خارج البرنامج الرسمي »). Conservé par décision du propriétaire : relevé dans hors_programme, aucune suppression proposée. Le cours emploie à juste titre « نصف القطر » pour le rayon, évitant le faux ami شعاع = rayon du manuel."
+  },
+  "hors_programme": [
+    {
+      "partie": "chapitre entier (vecteurs, égalité, translation, Chasles, vecteur opposé, règle du parallélogramme)",
+      "questions": [
+        "quiz.json#1-5",
+        "exercices/01-pratique.json#1-7",
+        "exercices/02-boss.json#1-7",
+        "exercices/03-revision.json#1-7",
+        "exercices/04-defi.json#1-7",
+        "exercices/05-entrainement.json#1-7",
+        "exercices/06-defi-concours.json#1-7"
+      ],
+      "note": "Fiche §6.2 : ⛔ hors programme (شعاع vectoriel 0, انسحاب 0 sur 221 p.). Déjà rangé dans « خارج البرنامج الرسمي » ; à garder dans la section optionnelle (décision du propriétaire)."
+    }
+  ],
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 تعريف الشعاع",
+      "gravite": "P1",
+      "categorie": "formulation",
+      "constat": "Prise à la lettre, la définition « الاتجاه = المستقيم الحامل للشعاع (أي المستقيم AB) » contredit la propriété d'égalité de la section suivante : dans ABCD, AB = DC alors que les droites (AB) et (DC) sont distinctes — les deux vecteurs n'auraient donc pas « le même اتجاه ». La direction est la droite support À PARALLÉLISME PRÈS. Doute P0/P1 : la définition est imprécise plutôt que fausse au niveau visé, d'où P1.",
+      "preuve": "Parallélogramme de la figure du cours : (AB) : y = 180, (DC) : y = 80, droites distinctes et parallèles ; AB = DC = (120 ; 0). Avec « الاتجاه = المستقيم AB », AB et DC ont des اتجاه différents, donc ne seraient pas égaux selon la propriété « نفس الاتجاه ونفس المنحى ونفس الطول ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **الاتجاه** (direction): المستقيم الحامل للشعاع (أي المستقيم AB).",
+        "apres": "- **الاتجاه** (direction): يحدّده المستقيم الحامل للشعاع (AB) ؛ ولشعاعين الاتجاهُ نفسه إذا كان حاملاهما متوازيين أو منطبقين."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#3",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Dans un chapitre dont la première règle distingue الاتجاه (droite support) et المنحى (sens), cinq explications du fichier emploient « الاتّجاه » pour le sens. En #3 cela produit une affirmation fausse selon le cours : IA et IB auraient des « اتّجاهان متضادّان », alors qu'ils ont le MÊME اتجاه (la droite (AB)) et des منحيان متعاكسان. Mêmes glissements, sans affirmation fausse mais contraires à la terminologie enseignée, en #1, #2, #5 (« قلب الاتّجاه ») et #7 (« الاتّجاهان لا يُخلطان »). Doute P0/P1 (اتجاه au sens courant englobe le sens) : P1.",
+      "preuve": "cours.md § تعريف الشعاع : « الاتجاه: المستقيم الحامل » / « المنحى: من A نحو B (وهو عكس منحى BA) » ; exemple « AB و BA » : « الاتجاه واحد … المنحى هو ما ينقلب ». I ∈ [AB] ⇒ IA et IB portés par (AB) : même اتجاه, منحيان متعاكسان.",
+      "correction": [
+        {
+          "champ": "exercices/06-defi-concours.json#3 explanation",
+          "avant": "بما أنّ I منتصف [AB]، فالشعاعان IA وIB متعاكسان (نفس الطول واتّجاهان متضادّان): IA = −IB. إذن IA + IB = IA − IA = الشعاع المعدوم 0. ✓ الخطأ الشائع: كتابة 2 IA (يصحّ فقط لو كان IA = IB، وهو غير صحيح لأنّهما متعاكسان)؛ خاصّية المنتصف: IA + IB = 0.",
+          "apres": "بما أنّ I منتصف [AB]، فالشعاعان IA وIB متعاكسان (نفس الاتّجاه ونفس الطول ومنحيان متعاكسان): IA = −IB. إذن IA + IB = IA − IA = الشعاع المعدوم 0. ✓ الخطأ الشائع: كتابة 2 IA (يصحّ فقط لو كان IA = IB، وهو غير صحيح لأنّهما متعاكسان)؛ خاصّية المنتصف: IA + IB = 0."
+        },
+        {
+          "champ": "exercices/06-defi-concours.json#1 explanation",
+          "avant": "بعلاقة شال نجمع الأشعّة المتتالية: AB + BC = AC، ثمّ AC + CD = AD. إذن المجموع = AD. ✓ الخطأ الشائع: التوقّف عند AC (نسيان الحدّ الأخير)؛ أو قلب الاتّجاه فيُكتب DA (وهو الشعاع المعاكس −AD).",
+          "apres": "بعلاقة شال نجمع الأشعّة المتتالية: AB + BC = AC، ثمّ AC + CD = AD. إذن المجموع = AD. ✓ الخطأ الشائع: التوقّف عند AC (نسيان الحدّ الأخير)؛ أو قلب المنحى فيُكتب DA (وهو الشعاع المعاكس −AD)."
+        },
+        {
+          "champ": "exercices/06-defi-concours.json#2 explanation",
+          "avant": "AB − AC = AB + CA (لأنّ −AC = CA)، وبعلاقة شال CA + AB = CB. إذن AB − AC = CB. ✓ الخطأ الشائع: قلب الاتّجاه وكتابة BC (وهو المعاكس)؛ القاعدة المفيدة: XB − XC = CB أيًّا كانت النقطة X.",
+          "apres": "AB − AC = AB + CA (لأنّ −AC = CA)، وبعلاقة شال CA + AB = CB. إذن AB − AC = CB. ✓ الخطأ الشائع: قلب المنحى وكتابة BC (وهو المعاكس)؛ القاعدة المفيدة: XB − XC = CB أيًّا كانت النقطة X."
+        },
+        {
+          "champ": "exercices/06-defi-concours.json#5 explanation",
+          "avant": "مركّبة انسحابَين هي انسحاب شعاعه مجموع الشعاعَين: AB + CA = CA + AB = CB (علاقة شال). إذن MM'' = CB. ✓ الخطأ الشائع: قلب الاتّجاه (BC)؛ أو ظنّ أنّ الشعاعَين المختلفَين يتلاشيان (0) — لا يتلاشيان إلّا لو كانا متعاكسَين.",
+          "apres": "مركّبة انسحابَين هي انسحاب شعاعه مجموع الشعاعَين: AB + CA = CA + AB = CB (علاقة شال). إذن MM'' = CB. ✓ الخطأ الشائع: قلب المنحى (BC)؛ أو ظنّ أنّ الشعاعَين المختلفَين يتلاشيان (0) — لا يتلاشيان إلّا لو كانا متعاكسَين."
+        },
+        {
+          "champ": "exercices/06-defi-concours.json#7 explanation",
+          "avant": "الاتّجاهان لا يُخلطان: من M إلى M′ ننسحب بالشعاع u، ومن M′ إلى M ننسحب بالشعاع −u. وفي المعلّم: صورة M(x ; y) بشعاع (a ; b) هي (x + a ; y + b)، والعودة تطرح بدل أن تجمع. ⚠️ الانسحاب بشعاع غير معدوم لا يترك أيّ نقطة في مكانها.",
+          "apres": "المنحيان لا يُخلطان: من M إلى M′ ننسحب بالشعاع u، ومن M′ إلى M ننسحب بالشعاع المعاكس −u. فالنقطة M هي سابقة M′، وM′ صورة M. ⚠️ الانسحاب بشعاع غير معدوم لا يترك أيّ نقطة في مكانها."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#5",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La « مركّبة » de deux translations et la règle « مركّبة انسحابَين هي انسحاب شعاعه مجموع الشعاعَين » (énoncé et explication) ne sont jamais enseignées dans cours.md. 04-defi#2 et #4 sont, eux, auto-suffisants (ils décrivent les deux étapes), 06#5 non : le terme « مركّبة » n'est défini nulle part.",
+      "preuve": "grep « مركّب » dans cours.md : 0 occurrence ; aucune section ne traite l'enchaînement de deux translations. La clé CB est juste : MM' = AB, M'M'' = CA ⇒ MM'' = AB + CA = CA + AB = CB.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "نقول إنّ M' هي **صورة** (image) M بهذا الانسحاب، وإنّ M هي **سابقة** (antécédent) M'. وللعودة من الصورة إلى\nالسابقة ننسحب بالشعاع المعاكس −u.",
+        "apres": "نقول إنّ M' هي **صورة** (image) M بهذا الانسحاب، وإنّ M هي **سابقة** (antécédent) M'. وللعودة من الصورة إلى\nالسابقة ننسحب بالشعاع المعاكس −u. وإذا طبّقنا الانسحاب ذا الشعاع u ثمّ الانسحاب ذا الشعاع v (نسمّي ذلك **مركّبة** الانسحابين)، فإنّ MM'' = u + v بعلاقة شال: المركّبة انسحاب شعاعه u + v."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "acceptedAnswers accepte « الشعاع النظيم », qui n'est pas le vecteur nul (نظيم = la norme d'un vecteur dans l'usage maghrébin) : une réponse fausse serait validée. Inversement, des formes justes sont refusées : « شعاع معدوم » (le prompt dit « طوله معدوم »), « الشعاع المنعدم » / « شعاع منعدم » (usage tunisien).",
+      "preuve": "Ensemble effectif calculé avec withMorphologicalVariants du moteur : [\"الشعاع المعدوم\",\"شعاع صفري\",\"الشعاع النظيم\"] + canonique « الشعاع الصفري » ; « شعاع معدوم », « الشعاع المنعدم » → REFUSE.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الشعاع المعدوم\", \"شعاع صفري\", \"الشعاع النظيم\"]",
+        "apres": "[\"الشعاع المعدوم\", \"شعاع معدوم\", \"شعاع صفري\", \"الشعاع المنعدم\", \"شعاع منعدم\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Forme juste refusée : « الشعاعان متساويان » (réponse naturelle à « ماذا نقول عن هذين الشعاعين؟ »).",
+      "preuve": "withMorphologicalVariants : ensemble [\"شعاعان متساويان\",\"التساوي\",\"متساويين\",\"المتساويان\"] + « متساويان » ; « الشعاعان متساويان » → REFUSE.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"شعاعان متساويان\", \"التساوي\", \"متساويين\"]",
+        "apres": "[\"شعاعان متساويان\", \"الشعاعان متساويان\", \"التساوي\", \"متساويين\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute d'orthographe dans l'explication : « مواٍز » (tanwīn posé sur le و) au lieu de « موازٍ ».",
+      "preuve": "Nom manqūṣ indéfini : مُوازٍ, le tanwīn kasra porte sur la dernière lettre ز.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الانسحاب: MM' = u. خصائصه: يحفظ الأطوال والزوايا والأشكال (يُبقي الشكل دون تغيير حجمه)، وصورة أيّ مستقيم هي مستقيم مواٍز له.",
+        "apres": "الانسحاب: MM' = u. خصائصه: يحفظ الأطوال والزوايا والأشكال (يُبقي الشكل دون تغيير حجمه)، وصورة أيّ مستقيم هي مستقيم موازٍ له."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Le tag math.vec.chasles-sens-inverse, affiché à l'élève (« تعكس منحى الشعاع الناتج في علاقة شال »), est posé comme fourre-tout sur des distracteurs qui ne sont PAS le résultat retourné : 01-pratique#3 a « 2AB », b « BA », d « AB » (résultat 0, rien à retourner) ; quiz#3 a et 01-pratique#1 c « BA » (résultat AC, retourné = CA) ; 01-pratique#6 a « AC » et 05-entrainement#5 d « IA + IB = AB » (Chasles appliqué à des lettres non contiguës) ; 02-boss#3 c « AC » (retourné = BC) ; 02-boss#5 c « CA » (retourné = CB) ; 03-revision#4 c « CB » (retourné = AC) ; 03-revision#5 d « CA » et 04-defi#4 d « −u » (résultat nul) ; 06-defi-concours#5 a « AC » et b « BA » (retourné = BC) ; 06-defi-concours#6 c « لا خطأ » ; 05-entrainement#1 b, c, d (lettres d'un TERME inversées, pas du résultat). Le diagnostic affiché nomme donc un calcul qui ne donne pas le distracteur. Doute P0/P1 : le cours appelle lui-même « تطبيق شال في الاتّجاه المعكوس » l'erreur AB + CB = AC, que le libellé pourrait couvrir s'il était élargi — d'où P1 et une correction du libellé plutôt que de 18 étiquettes. Même défaut isolé : quiz.json#2 d « حين يقعان على نفس المستقيم » porte math.vec.egalite-longueur-seule (c'est la direction seule, pas la longueur seule).",
+      "preuve": "Pour chaque item cité, résultat juste et son opposé recalculés : AB + BC = AC (opposé CA ≠ BA) ; AB + BA = 0 ; AB + CA = CB (opposé BC ≠ AC) ; v = BC (opposé CB ≠ CA) ; v = CA (opposé AC ≠ CB) ; AB + CA = CB (opposé BC ∉ {AC, BA}). Libellés lus dans content/misconceptions.json.",
+      "correction": [
+        {
+          "champ": "content/misconceptions.json → math.vec.chasles-sens-inverse.labels.ar",
+          "avant": "تعكس منحى الشعاع الناتج في علاقة شال",
+          "apres": "تخطئ في منحى شعاع: تقلب حرفَيه (BA بدل AB)، أو تطبّق شال على حرفين غير متلاصقين"
+        },
+        {
+          "champ": "content/misconceptions.json → math.vec.chasles-sens-inverse.labels.fr",
+          "avant": "Tu inverses le sens du vecteur résultant dans la relation de Chasles",
+          "apres": "Tu te trompes de sens sur un vecteur : tu inverses ses lettres (BA au lieu de AB) ou tu appliques Chasles à deux lettres qui ne se suivent pas"
+        },
+        {
+          "champ": "content/misconceptions.json → math.vec.chasles-sens-inverse.labels.en",
+          "avant": "You reverse the resulting vector's orientation in Chasles' relation",
+          "apres": "You get a vector's orientation wrong: you swap its letters (BA for AB) or apply Chasles to two letters that do not follow on"
+        },
+        {
+          "champ": "quiz.json#2 options.d.misconceptionTag",
+          "avant": "math.vec.egalite-longueur-seule",
+          "apres": "(supprimer la clé misconceptionTag de l'option d)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est la seule option portant une parenthèse « (النورم) » (indice de forme), et « النورم » est un calque du français absent du cours (qui dit « الطول … ‖AB‖ »). Par ailleurs le cours compte quatre خصائص (dont المنشأ) puis résume « شعاع = اتّجاه + منحى + طول » : la question fige la version à quatre.",
+      "preuve": "Options : seule a contient une parenthèse ; grep « نورم » dans cours.md : 0.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "المنشأ، الاتجاه، المنحى، الطول (النورم)",
+        "apres": "المنشأ، الاتجاه، المنحى، الطول"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La mission « تحدّي المناظرة ⭐⭐⭐⭐ » redemande à l'identique des calculs déjà posés ailleurs dans le chapitre : #1 = 01-pratique#5 (AB + BC + CD, mêmes trois premières options), #3 = 05-entrainement#5 (IA + IB), #4 = verifie du cours (AB + AD), #6 = 01-pratique#3 (AB + BA). Doublons de fait, peu de défi pour un palier 4.",
+      "preuve": "Comparaison des énoncés et options des fichiers cités.",
+      "correction": {
+        "champ": "(réécriture d'auteur)",
+        "avant": "—",
+        "apres": "—"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "L'explication introduit les coordonnées (« صورة M(x ; y) بشعاع (a ; b) هي (x + a ; y + b) »), notion non enseignée dans ce chapitre. Couvert par la correction proposée au constat 06-defi-concours#3 (#7).",
+      "preuve": "cours.md : aucune coordonnée de vecteur.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "(voir constat 06-defi-concours.json#3, correction #7)",
+        "apres": "(idem)"
+      }
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Question de quiz étiquetée difficulty 3 (le quiz reste d1–2) ; c'est une lecture directe du cours (AB = DC).",
+      "preuve": "quality-bar : « quiz stays d1–2 ».",
+      "correction": {
+        "champ": "difficulty",
+        "avant": "3",
+        "apres": "2"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (47/47 à l'aveugle) et cours exact ; à corriger avant diffusion : la définition de الاتجاه prise à la lettre, le glissement اتجاه/منحى de la mission concours, la composée de translations non enseignée et deux ensembles de réponses acceptées (dont « الشعاع النظيم » accepté à tort). Chapitre hors programme, gardé en section optionnelle."
+}

@@ -1,0 +1,334 @@
+{
+  "matiere": "math",
+  "chapitre": "13-geometrie-espace",
+  "questions_auditees": 47,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/05-entrainement.json#7 : j'avais répondu « cm² » ; la clé « سنتيمتر مربّع » accepte « cm2 », et la normalisation NFKC du moteur change « ² » en « 2 » : « cm² » est ACCEPTÉ (vérifié avec withMorphologicalVariants + normalizeRecallText). Accord de fond."
+  ],
+  "cours": {
+    "exactitude": "Tous les exemples, pièges et « vérifie » re-dérivés au script justes (60 ; 60 ; 9√3 ≈ 15,59 ; 150 ; 36π ≈ 113,04, 75,36, 56,52, 131,88 ; 20π ; 48 ; √41 ; 20 ; 12π ≈ 37,68, l = 5, 15π ≈ 47,1 ; 10 ; 36π cm³ et 36π cm² ; 32π/3 et 16π ; h = 9 ; r = 9 ; h = 2 ; 480 ; 540 et 216). Figures vérifiées : prisme (translation (55 ; −40) des trois sommets, sommet caché (115 ; 140) bien intérieur à la face avant), pyramide (base parallélogramme, décalage (140 ; 0)), cylindre et cône (h et r issus du centre). Une définition prise à la lettre ne définit pas le prisme droit (P1).",
+    "teste_donc_enseigne": "ok — chaque notion testée a sa section (classement, prisme, cylindre, pyramide et arête latérale, cône et génératrice, sphère, problèmes inverses, agrandissement) ; la formule de l'aire du triangle équilatéral (04-defi#6) est donnée en 🗡️.",
+    "clarte_pour_l_age": "ok — ancrages concrets (pile de feuilles, sable, boîte), langue claire ; « نصف القطر » au lieu du « شعاع » du manuel (P2, glose proposée).",
+    "fidelite_fiche": "Chapitre hors programme 9ème : la fiche (§6.2 ligne `13-geometrie-espace`, ch.13 « التعامد في الفضاء » § Bornes) constate qu'aucune leçon de volume n'existe au manuel (volumes du prisme, du pavé, du cylindre et de la pyramide seulement « supposés connus » dans 5 consignes), et que sphère, cône, aires latérales/totales, agrandissement k³ et racine cubique sont absents. Le contenu officiel du ch.13 (orthogonalité) est porté par 20-orthogonalite-espace. Déjà rangé dans « خارج البرنامج الرسمي » : relevé dans hors_programme, aucune suppression proposée."
+  },
+  "hors_programme": [
+    {
+      "partie": "chapitre entier (domaine « خارج البرنامج الرسمي ») — les volumes du prisme, du cylindre et de la pyramide sont des prérequis supposés connus au manuel, non une leçon de 9ème",
+      "questions": [
+        "quiz.json#1-3",
+        "exercices/01-pratique.json#1-3",
+        "exercices/01-pratique.json#6-7",
+        "exercices/02-boss.json#1",
+        "exercices/02-boss.json#3",
+        "exercices/02-boss.json#5",
+        "exercices/03-revision.json#1-2",
+        "exercices/03-revision.json#5-7",
+        "exercices/05-entrainement.json#1",
+        "exercices/05-entrainement.json#3",
+        "exercices/06-defi-concours.json#1",
+        "exercices/06-defi-concours.json#5",
+        "exercices/06-defi-concours.json#7"
+      ],
+      "note": "Fiche ch.13 : « Aucune leçon sur les volumes … outil supposé connu »."
+    },
+    {
+      "partie": "cours.md § 🧮 الكرة — الصيغة المنفردة (volume et aire de la sphère)",
+      "questions": [
+        "quiz.json#4",
+        "exercices/01-pratique.json#5",
+        "exercices/02-boss.json#4",
+        "exercices/03-revision.json#4",
+        "exercices/04-defi.json#3",
+        "exercices/04-defi.json#4",
+        "exercices/04-defi.json#6",
+        "exercices/05-entrainement.json#4",
+        "exercices/05-entrainement.json#6",
+        "exercices/05-entrainement.json#7",
+        "exercices/06-defi-concours.json#2"
+      ],
+      "note": "Fiche ch.13 § ABSENT : « Sphère, cône : NON »."
+    },
+    {
+      "partie": "cours.md § 🧪 المخروط — ثلث أسطوانته (volume, génératrice, aire latérale du cône)",
+      "questions": [
+        "exercices/01-pratique.json#4",
+        "exercices/02-boss.json#2",
+        "exercices/02-boss.json#6",
+        "exercices/02-boss.json#7",
+        "exercices/03-revision.json#3",
+        "exercices/04-defi.json#4",
+        "exercices/04-defi.json#5",
+        "exercices/05-entrainement.json#2",
+        "exercices/06-defi-concours.json#4"
+      ],
+      "note": "Fiche ch.13 § ABSENT : « Sphère, cône : NON »."
+    },
+    {
+      "partie": "aires latérales et totales (cylindre, cône) — cours § الأسطوانة et § المخروط",
+      "questions": [
+        "quiz.json#5",
+        "exercices/02-boss.json#6",
+        "exercices/04-defi.json#5",
+        "exercices/05-entrainement.json#5"
+      ],
+      "note": "Fiche ch.13 § ABSENT : « Aires latérales / totales des solides : NON »."
+    },
+    {
+      "partie": "cours.md § 🗝️ المسائل العكسيّة — racine cubique (∛729)",
+      "questions": [
+        "exercices/05-entrainement.json#4"
+      ],
+      "note": "Fiche ch.03 : « Aucune racine cubique, aucun radical d'indice ≠ 2 »."
+    },
+    {
+      "partie": "cours.md § ⚖️ تكبير مجسّم — قوّة المعامل k (k, k², k³)",
+      "questions": [
+        "exercices/04-defi.json#1",
+        "exercices/04-defi.json#7",
+        "exercices/05-entrainement.json#6",
+        "exercices/06-defi-concours.json#3",
+        "exercices/06-defi-concours.json#6"
+      ],
+      "note": "Fiche ch.10 (Thalès) : agrandissement/réduction non traités par le manuel ; absents du ch.13."
+    }
+  ],
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue le distracteur 1/3 à « نسيان شرط h = 2r ». Or oublier la condition (prendre h = r) donne 1/4 (l'autre distracteur), pas 1/3 ; 1/3 vient de la lecture du seul coefficient du cône.",
+      "preuve": "h = r : V(cône)/V(boule) = (1/3)πr³ ÷ (4/3)πr³ = 1/4 (script : 0.25). h = 2r : (2/3)/(4/3) = 1/2 (clé juste). Aucun calcul « sans h = 2r » ne donne 1/3.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطوة 1 — حجم المخروط (بـ h = 2r): V(مخروط) = (1/3)πr²h = (1/3)πr² × 2r = (2/3)πr³.\n\nالخطوة 2 — حجم الكرة: V(كرة) = (4/3)πr³.\n\nالخطوة 3 — النسبة: V(مخروط) ÷ V(كرة) = (2/3)πr³ ÷ (4/3)πr³ = 2/4 = 1/2.\n\nإذن حجم المخروط يساوي نصف حجم الكرة حين يتشاركان نفس r وارتفاعه h = 2r. تأكّد من إلغاء πr³ من البسط والمقام معًا. الخطأ الشائع هو نسيان شرط h = 2r والإجابة بـ 1/3.",
+        "apres": "الخطوة 1 — حجم المخروط (بـ h = 2r): V(مخروط) = (1/3)πr²h = (1/3)πr² × 2r = (2/3)πr³.\n\nالخطوة 2 — حجم الكرة: V(كرة) = (4/3)πr³.\n\nالخطوة 3 — النسبة: V(مخروط) ÷ V(كرة) = (2/3)πr³ ÷ (4/3)πr³ = 2/4 = 1/2.\n\nإذن حجم المخروط يساوي نصف حجم الكرة حين يتشاركان نفس r وارتفاعه h = 2r. تأكّد من إلغاء πr³ من البسط والمقام معًا. الخطأ الشائع هو نسيان شرط h = 2r وأخذ h = r، فيُحصل على 1/4 ؛ أو الاكتفاء بمعامل الثلث في صيغة المخروط والإجابة بـ 1/3."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le distracteur 72 cm³ porte le tag « تنسى الثلث في حجم الهرم أو المخروط », mais oublier le tiers donne 144 cm³ (option déjà taguée ainsi) ; 72 = moitié au lieu du tiers. Le tag est affiché à l'élève qui choisit l'option (quest-review-list.tsx, libellé de misconceptions.json : « تنسى الثلث في حجم الهرم أو المخروط »).",
+      "preuve": "S × h = 36 × 4 = 144 ; (1/2) × 36 × 4 = 72 (script).",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.mes.volume-pyramide-sans-tiers",
+        "apres": "(supprimer la clé misconceptionTag de l'option b)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le distracteur 75,36 cm³ porte le tag « oubli du tiers », mais oublier le tiers donne 113,04 (option a, déjà taguée). 75,36 = 2πrh, l'aire latérale du cylindre associé. Le tag est affiché à l'élève qui choisit l'option (quest-review-list.tsx, libellé de misconceptions.json : « تنسى الثلث في حجم الهرم أو المخروط »).",
+      "preuve": "π r² h = 3,14 × 9 × 4 = 113,04 ; 2πrh = 2 × 3,14 × 3 × 4 = 75,36 (script).",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.mes.volume-pyramide-sans-tiers",
+        "apres": "math.mes.aire-utilisee-comme-volume"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le distracteur 678,24 cm³ porte le tag « oubli du tiers », mais oublier le tiers donne 1017,36 (option a, déjà taguée). 678,24 = π r³ (un r³ à la place de r²h). Le tag est affiché à l'élève qui choisit l'option (quest-review-list.tsx, libellé de misconceptions.json : « تنسى الثلث في حجم الهرم أو المخروط »).",
+      "preuve": "π r² h = 3,14 × 36 × 9 = 1017,36 ; π r³ = 3,14 × 216 = 678,24 (script).",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.mes.volume-pyramide-sans-tiers",
+        "apres": "math.mes.formules-solides-confondues"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le distracteur 144 cm³ porte le tag « oubli du tiers », mais oublier le tiers donne 288 (option a, déjà taguée) ; 144 = moitié au lieu du tiers. Le tag est affiché à l'élève qui choisit l'option (quest-review-list.tsx, libellé de misconceptions.json : « تنسى الثلث في حجم الهرم أو المخروط »).",
+      "preuve": "36 × 8 = 288 ; 36 × 8 / 2 = 144 (script).",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.mes.volume-pyramide-sans-tiers",
+        "apres": "(supprimer la clé misconceptionTag de l'option b)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le tag « oubli du tiers » est posé sur 27 cm, alors que l'explication (juste) dit que l'oubli du tiers donne h = 3 cm — l'option a, non taguée. L'élève qui choisit 27 reçoit un diagnostic faux, celui qui choisit 3 n'en reçoit aucun.",
+      "preuve": "Sans le tiers : 108π = π × 36 × h ⇒ h = 3 ; 27 ne sort que d'un calcul sans rapport (3 × 108 / 12) (script).",
+      "correction": [
+        {
+          "champ": "options.c.misconceptionTag",
+          "avant": "math.mes.volume-pyramide-sans-tiers",
+          "apres": "(supprimer la clé misconceptionTag de l'option c)"
+        },
+        {
+          "champ": "options.a.misconceptionTag",
+          "avant": "(absent)",
+          "apres": "math.mes.volume-pyramide-sans-tiers"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le distracteur √7 cm porte le tag « تجمع الأطوال أو تطرحها بدل مربّعاتها », mais √7 = √(4² − 3²) : ce sont bien les carrés qui sont soustraits (hauteur prise pour hypoténuse) ; additionner ou soustraire les longueurs donne 7 (option b, bien taguée) ou 1.",
+      "preuve": "3 + 4 = 7 ; 4 − 3 = 1 ; √(16 − 9) = √7 ≈ 2,65 (script).",
+      "correction": {
+        "champ": "options.c.misconceptionTag",
+        "avant": "math.geo.pythagore-sans-carres",
+        "apres": "(supprimer la clé misconceptionTag de l'option c)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ الموشور القائم — القاعدة في الارتفاع",
+      "gravite": "P1",
+      "categorie": "formulation",
+      "constat": "Prise à la lettre, la définition « مجسّم ارتفاعه عموديّ على القاعدة » ne définit pas le prisme droit : la hauteur de tout prisme (et de toute pyramide) est perpendiculaire à la base. Il manque les deux bases superposables parallèles et les arêtes latérales perpendiculaires (que la légende de la figure, elle, dit justement).",
+      "preuve": "Un prisme oblique a aussi une hauteur perpendiculaire à ses bases ; une pyramide aussi (« ارتفاعه h هو العمود النازل من S على القاعدة », même cours).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "**الموشور القائم** (prisme droit) مجسّم ارتفاعه عموديّ على القاعدة، والقاعدة أيّ مضلّع:",
+        "apres": "**الموشور القائم** (prisme droit) مجسّم له قاعدتان متقايستان ومتوازيتان، وأحرفه الجانبية عموديّة عليهما، والقاعدة أيّ مضلّع:"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "acceptedAnswers accepte « معامل التصغير » pour un facteur 2 qui AGRANDIT le solide : réponse fausse validée.",
+      "preuve": "Énoncé : « كبّرنا مجسّمًا بمعامل 2، فصارت أطواله ضعفًا » ; un facteur > 1 est un agrandissement.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"معامل التصغير\", \"نسبة التكبير\", \"معامل التشابه\"]",
+        "apres": "[\"نسبة التكبير\", \"معامل التشابه\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Formes justes refusées : « بالسنتيمتر المربّع » (réponse naturelle à « بماذا »), « صم² » et « الصنتيمتر المربّع » (graphies des manuels tunisiens : « بالصم », « بالصنتمتر »).",
+      "preuve": "withMorphologicalVariants : [\"cm2\",\"السنتيمتر المربّع\",\"وحدة مربّعة\",\"السنتيمتر مربّع\"] + canonique ; « بالسنتيمتر المربع », « صم² », « الصم المربع » → REFUSE.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"cm2\", \"السنتيمتر المربّع\", \"وحدة مربّعة\"]",
+        "apres": "[\"cm2\", \"السنتيمتر المربّع\", \"بالسنتيمتر المربّع\", \"الصنتيمتر المربّع\", \"صم²\", \"وحدة مربّعة\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Forme juste refusée : « المخروط الدوراني » (avec article).",
+      "preuve": "withMorphologicalVariants : [\"مخروط دوراني\",\"المخروط القائم\",\"مخروط\"] ; « المخروط الدوراني » → REFUSE.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"مخروط دوراني\", \"المخروط القائم\"]",
+        "apres": "[\"مخروط دوراني\", \"المخروط الدوراني\", \"المخروط القائم\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Forme juste refusée : « ارتفاع الموشور ».",
+      "preuve": "withMorphologicalVariants : [\"ارتفاع المجسّم\",\"العلوّ\",\"الارتفاع العمودي\",\"ارتفاع\"] ; « ارتفاع الموشور » → REFUSE.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"ارتفاع المجسّم\", \"العلوّ\", \"الارتفاع العمودي\"]",
+        "apres": "[\"ارتفاع المجسّم\", \"ارتفاع الموشور\", \"العلوّ\", \"الارتفاع العمودي\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ الأسطوانة — الموشور ذو القاعدة الدائرية",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le cours dit partout « نصف القطر » ; le manuel tunisien (fiche, vocabulaire ch.05, ch.11, ch.13) dit « شعاع » pour le rayon. Proposition : une glose à la première occurrence, sans réécriture.",
+      "preuve": "Fiche : « شعاع | rayon | p.62, 63, 71, 72 », « شعاع الدّائرة | le rayon du cercle ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "للأسطوانة (cylindre) نصف قطر قاعدتها r وارتفاعها h:",
+        "apres": "للأسطوانة (cylindre) نصف قطر قاعدتها r (ويسمّيه الكتاب المدرسي **الشعاع**) وارتفاعها h:"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Plusieurs items reprennent à l'identique un exemple résolu du cours, réponse comprise — on y répond de mémoire : 01-pratique#1 (5×3×4 = 60), 01-pratique#3 (pyramide 6, 4 → 48), 01-pratique#4 (cône 3, 4 → 37,68), 03-revision#3 (108π, r = 6 → 9), 05-entrainement#2 (l = 5), 05-entrainement#4 (972π → 9), 02-boss#4 (= la 🗡️ sphère 3 / cylindre 3×4), et surtout 04-defi#2 (a = 8, h = 3 → √41), item de défi identique à l'exemple « فيثاغورس في الفضاء ». 06-defi-concours#2 refait 03-revision#4 (sphère r = 6).",
+      "preuve": "Comparaison des données numériques avec cours.md.",
+      "correction": {
+        "champ": "(réécriture d'auteur : changer les données)",
+        "avant": "—",
+        "apres": "—"
+      }
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Les distracteurs « ضعف » et « نصف حجم الموشور » portent le tag « تنسى الثلث » : choisir la moitié ou le double n'est pas oublier le tiers (ce serait « حجم الهرم = حجم الموشور », option a). Item conceptuel, d'où P2.",
+      "preuve": "Libellé du tag : « تنسى الثلث في حجم الهرم أو المخروط ».",
+      "correction": {
+        "champ": "options.b.misconceptionTag ; options.d.misconceptionTag",
+        "avant": "math.mes.volume-pyramide-sans-tiers",
+        "apres": "(supprimer la clé sur b et d)"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Figure non proportionnée : r = 4 cm et h = 3 cm, mais le dessin a h ≈ 1,41 × r (82 px de haut pour un rayon de 58 px) — la figure suggère h > r.",
+      "preuve": "SVG : rayon tracé 105→163 (58 px), hauteur 46→128 (82 px) ; 82/58 = 1,41 contre 3/4 = 0,75.",
+      "correction": {
+        "champ": "prompt (svg)",
+        "avant": "(proportions actuelles)",
+        "apres": "(redessiner avec une hauteur ≈ 0,75 × le rayon, ex. rayon 58 px et hauteur 44 px)"
+      }
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est l'option la plus longue et la seule qui décrit les deux solides en détail (indice de forme).",
+      "preuve": "Longueurs : clé 94 caractères, distracteurs 46–70.",
+      "correction": {
+        "champ": "(homogénéiser les options)",
+        "avant": "—",
+        "apres": "—"
+      }
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Question de quiz en difficulty 3 (le quiz reste d1–2).",
+      "preuve": "quality-bar : « quiz stays d1–2 ».",
+      "correction": {
+        "champ": "difficulty",
+        "avant": "3",
+        "apres": "2"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (47/47 au fond) et cours exact au calcul ; à corriger : une explication qui attribue un distracteur à un calcul qui ne le donne pas (04-defi#4) et six étiquettes d'erreur affichées à l'élève qui nomment un calcul ne donnant pas le distracteur, plus la définition du prisme droit et quatre ensembles de réponses acceptées. Chapitre hors programme (sphère, cône, aires, k³, racine cubique), gardé en section optionnelle."
+}

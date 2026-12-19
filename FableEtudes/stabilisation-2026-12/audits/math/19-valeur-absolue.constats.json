@@ -1,0 +1,245 @@
+{
+  "matiere": "math",
+  "chapitre": "19-valeur-absolue",
+  "questions_auditees": 64,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/03-revision.json#7 : « مثال مضاد » (sans chadda) — normalize_recall_text retire la chadda, la forme est acceptée ; désaccord d'outil, aucun constat."
+  ],
+  "cours": {
+    "exactitude": "ok pour les exemples, pièges et « vérifie » (tous re-dérivés : |√6 − 3| = 3 − √6, |x − 3| = 2 → {1 ; 5}, −1 < x < 5, −5 ≤ x ≤ 1, AB = 5, CD = 5, (3 − √2)(√6 − 1), (√5 − 2)(1 + √2)) et pour les quatre figures (graduations recalculées : M(−3), N(2), A(−6), B(−1), segments ]−3 ; 3[ et ]−1 ; 5[) ; deux règles « فقط » / « a سالب » fausses au cas limite 0 (P1, ci-dessous).",
+    "teste_donc_enseigne": "ok — la seule notion utilisée sans être posée est l'abscisse du milieu comme moyenne des abscisses (07-serie#3, #6, #7, enseignée au chapitre repère, displayOrder 10) ; les questions restent solubles par les distances (IN = IP), et 07#7 donne la formule dans l'énoncé.",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — définition |x| = OM, cas x positif / négatif, |x| = 0, |x| = a, |ab|, |a/b|, |1/b| (chap. 3 § III, p.38-39 et bilan p.43) ; AB = |x_B − x_A| (p.131) ; symétrique d'un point (نظير) (p.38 نشاط 1) ; traduction de |x| < a, ≤, >, ≥ et |x − 3| = 2, |x + 2| ≤ 1/2 (chap. 7, p.102-104). Ces dernières sections sont au programme de 9ᵉ mais anticipées ici (displayOrder 3) avant l'ordre dans ℝ et les intervalles : écart d'ordre, pas de contenu, aucun constat."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/07-serie-droite-graduee.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option 1/4 porte l'étiquette math.vec.milieu-sans-moitie, affichée à l'élève : « تجمع الإحداثيّات دون أخذ النصف لإيجاد المنتصف ». Additionner sans diviser par 2 donne 5/2 + (−2) = 1/2, pas 1/4. 1/4 est l'abscisse du milieu de [AB] correctement calculée (avec la moitié) — l'explication le dit : « حساب منتصف [AB] فتخرج 1/4 ». L'étiquette diagnostique un calcul qui ne donne pas le distracteur.",
+      "preuve": "(5/2 + (−2)) = 1/2 ; (5/2 + (−2)) ÷ 2 = 1/4. L'erreur réelle est de donner une autre grandeur que celle demandée (le milieu au lieu du symétrique) : c'est l'étiquette math.alg.reponse-a-l-autre-inconnue, déjà employée sur l'option 9/2 de la même question.",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.vec.milieu-sans-moitie",
+        "apres": "math.alg.reponse-a-l-autre-inconnue"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🗡️ حساب القيمة المطلقة حسب إشارة العدد",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle « prise à la lettre » : « |a − b| = b − a … هي صحيحة فقط لمّا يكون a − b سالبًا » — fausse au cas a = b, où |0| = 0 = b − a. Répétée dans resume.md. (Doute P0/P1 : cas limite, l'élève n'en sera pas trompé sur les exercices ; écrit P1.)",
+      "preuve": "a = b = 2 : |a − b| = 0 et b − a = 0, l'égalité est vraie alors que a − b n'est pas négatif (au sens strict utilisé par le cours : « موجبة أو معدومة »).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "هي صحيحة\n> فقط لمّا يكون a − b سالبًا. اختبر الإشارة أوّلًا، دائمًا.",
+          "apres": "هي صحيحة\n> فقط لمّا يكون a − b سالبًا أو معدومًا. اختبر الإشارة أوّلًا، دائمًا."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "هي صحيحة فقط إذا كان a − b سالبًا.",
+          "apres": "هي صحيحة فقط إذا كان a − b سالبًا أو معدومًا."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 المساواة بقيمة مطلقة",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le cours mêle deux conventions : il écrit « موجب قطعًا » quand il veut > 0 (§ |x| < r, § حصر, piège « كلّما كان a موجبًا قطعًا »), donc « موجب / سالب » seuls y incluent 0, comme dans le manuel (a ∈ IR₊). Avec cette lecture, deux puces de la propriété sont fausses pour a = 0 : « a موجب ⟹ نقطتان » (une seule, 0) et « a سالب ⟹ لا حلّ » (|x| = 0 a la solution 0, que la puce précédente vient de donner). Même « a سالب » dans le retenir et dans resume.md ; 04-defi#7 écrit, lui, « سالبًا قطعًا ». Doute : avec la lecture stricte de « سالب », le texte est juste — d'où P1.",
+      "preuve": "a = 0 : |x| = 0 ⟺ x = 0, une solution ; contredit « نقطتان » (si 0 est موجب) ou « لا حلّ » (si 0 est سالب) — l'une des deux puces est fausse quelle que soit la convention.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- إذا كان a عددًا موجبًا: المساواة |x| = a تعني",
+          "apres": "- إذا كان a عددًا موجبًا قطعًا: المساواة |x| = a تعني"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- إذا كان a سالبًا: المساواة |x| = a **لا تقبل أيّ حلّ**",
+          "apres": "- إذا كان a سالبًا قطعًا: المساواة |x| = a **لا تقبل أيّ حلّ**"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "|x| = a (مع a > 0) لها **حلّان** متقابلان ؛ و |x| = 0 حلّ وحيد ؛ و a سالب: لا حلّ.",
+          "apres": "|x| = a (مع a > 0) لها **حلّان** متقابلان ؛ و |x| = 0 حلّ وحيد ؛ و a < 0: لا حلّ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "|x| = 0 حلّ وحيد ؛ و a سالب: لا حلّ.",
+          "apres": "|x| = 0 حلّ وحيد ؛ و a < 0: لا حلّ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "« ما العملية التي لا خاصيّة للقيمة المطلقة معها؟ » a deux réponses justes : l'addition ET la soustraction (|a − b| ≠ |a| − |b|, testé en quiz#4). La clé n'accepte que « الجمع » (et « الجمع والطرح ») : « الطرح » est refusé, comme « المجموع », le mot qu'emploie le cours (« لا للمجموع »).",
+      "preuve": "a = 1, b = 3 : |a − b| = 2, |a| − |b| = −2. Test normalize : « الطرح », « المجموع » → REFUSE.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"جمع عددين\", \"الجمع والطرح\", \"عملية الجمع\"]",
+        "apres": "[\"جمع عددين\", \"الجمع والطرح\", \"عملية الجمع\", \"المجموع\", \"الطرح\", \"الفرق\", \"الجمع أو الطرح\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Réponse courte : « العلامة » (le mot du manuel tunisien), « إشارتها », « علامتها » sont refusés.",
+      "preuve": "Test normalize contre {canonique, acceptedAnswers, Tier A} : REFUSE pour les trois.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الإشارة\", \"إشارة ما داخل القيمة المطلقة\", \"علامة العبارة\"]",
+        "apres": "[\"الإشارة\", \"إشارة ما داخل القيمة المطلقة\", \"علامة العبارة\", \"العلامة\", \"إشارتها\", \"علامتها\", \"إشارة ما بين الشريطين\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Réponse courte à « كم حلًّا … ؟ » : « صفر », « لا توجد حلول », « ليس لها حلّ » sont refusés (« 0 » et « لا يوجد حلّ » passent).",
+      "preuve": "Test normalize : REFUSE pour les trois ; aucune collision avec l'erreur attendue « حلّ وحيد ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"لا يوجد حلّ\", \"بدون حلول\", \"مستحيلة\", \"صفر حلّ\", \"0\"]",
+        "apres": "[\"لا يوجد حلّ\", \"بدون حلول\", \"مستحيلة\", \"صفر حلّ\", \"0\", \"صفر\", \"لا توجد حلول\", \"ليس لها حلّ\", \"لا يوجد أيّ حلّ\", \"ولا حلّ\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/07-serie-droite-graduee.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Réponse courte : « منتصف [AC] », « منتصفها », « منتصف القطعة [AC] » sont refusés.",
+      "preuve": "normalize(« منتصف [AC] ») = منتصفac ∉ {المنتصف, منتصف, منتصفالقطعه, مركزالتناظر}.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"منتصف القطعة\", \"مركز التناظر\"]",
+        "apres": "[\"منتصف القطعة\", \"مركز التناظر\", \"منتصف [AC]\", \"منتصف القطعة [AC]\", \"منتصفها\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "Réponse courte : « القيمة المطلقة لـ x » (la forme du manuel « القيمة المطلقة لـــ x ») est refusée ; seule « … للعدد x » est acceptée.",
+      "preuve": "normalize(« القيمة المطلقة لـ x ») = القيمهالمطلقهلx ≠ القيمهالمطلقهللعددx.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"القيمة المطلقة للعدد x\"]",
+        "apres": "[\"القيمة المطلقة للعدد x\", \"القيمة المطلقة لـ x\", \"قيمته المطلقة\", \"القيمة المطلقة لفاصلة M\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord : « عددان حقيقيان a و b مخالف للصفر » — le singulier « مخالف » ne s'accorde pas avec le duel (ou laisse entendre que seul b est non nul, sans le dire).",
+      "preuve": "Duel attendu : « مخالفان للصفر » ; ou bien la condition sur b seul, nécessaire au quotient.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "عددان حقيقيان a و b مخالف للصفر",
+        "apres": "عددان حقيقيان a و b مخالفان للصفر"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/07-serie-droite-graduee.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Explication : « من C إلى O وحدة نصف » — ordre des mots fautif ; on dit « نصف وحدة ».",
+      "preuve": "C(−1/2) → O : 1/2 unité.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "من C إلى O وحدة نصف",
+        "apres": "من C إلى O نصف وحدة"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'option 2 + √3 porte math.num.valeur-absolue-signe-du-contenu-non-teste (« enlever les barres sans tester le signe ») ; enlever les barres donne √3 − 2 (option a). 2 + √3 vient de la valeur absolue prise terme à terme (|√3| + |−2|) : c'est math.num.valeur-absolue-somme-additive. Le libellé actuel reste instructif, d'où P2.",
+      "preuve": "|√3| + |−2| = √3 + 2.",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.num.valeur-absolue-signe-du-contenu-non-teste",
+        "apres": "math.num.valeur-absolue-somme-additive"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Même cas que quiz#5 : l'option π + 3 (|3| + |−π|) porte l'étiquette « signe non testé » au lieu de « somme additive ».",
+      "preuve": "|3| + |−π| = 3 + π.",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.num.valeur-absolue-signe-du-contenu-non-teste",
+        "apres": "math.num.valeur-absolue-somme-additive"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'option √2 − 1 (soustraction de 1 au lieu de −1) porte « signe non testé » ; l'erreur nommée par l'explication (« طرح عدد سالب ») est math.int.signe-ignore-dans-somme, déjà utilisée en 06-defi-concours#6.",
+      "preuve": "√2 − (−1) = √2 + 1 ; en ignorant le signe : √2 − 1.",
+      "correction": {
+        "champ": "options.b.misconceptionTag",
+        "avant": "math.num.valeur-absolue-signe-du-contenu-non-teste",
+        "apres": "math.int.signe-ignore-dans-somme"
+      }
+    },
+    {
+      "lieu": "exercices/07-serie-droite-graduee.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'option 2 (5/2 − 1/2 : signe de −1/2 ignoré) porte « signe non testé » ; même remarque, math.int.signe-ignore-dans-somme décrit l'erreur.",
+      "preuve": "−1/2 − 5/2 = −3 ; en ignorant le signe : 5/2 − 1/2 = 2.",
+      "correction": {
+        "champ": "options.a.misconceptionTag",
+        "avant": "math.num.valeur-absolue-signe-du-contenu-non-teste",
+        "apres": "math.int.signe-ignore-dans-somme"
+      }
+    },
+    {
+      "lieu": "cours.md § 📐 البعد بين نقطتين على مستقيم مدرّج",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« نظير النقطة N بالنسبة إلى النقطة I هي النقطة P التي تجعل I منتصف [NP]، أي IN = IP » : IN = IP seul ne caractérise pas P (P = N le vérifie) ; il manque « de l'autre côté de I ».",
+      "preuve": "N(−3), I(1) : P = N donne IN = IP = 4.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أي IN = IP.",
+        "apres": "أي IN = IP و P في الجهة الأخرى من I."
+      }
+    },
+    {
+      "lieu": "cours.md § 🛡️ خاصيّتا الجذاء وخارج القسمة",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Clôture : « ستلازمك في التأطير » ; le cours et le manuel disent « الحصر ».",
+      "preuve": "—",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "ستلازمك في التأطير",
+        "apres": "ستلازمك في الحصر"
+      }
+    }
+  ],
+  "hors_programme": [],
+  "verdict": "Clés toutes justes (63/64, le désaccord levé), cours exact sur tous ses exemples et ses figures ; un diagnostic d'étiquette faux (07#4), deux règles au cas limite 0 et cinq réponses courtes trop étroites à corriger : fix-first léger."
+}

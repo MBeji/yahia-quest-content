@@ -14,7 +14,9 @@ Chapitres qui te sont confiés, l'un après l'autre (étapes 1-2-3 complètes po
 
 Points de vigilance de la vague 2 : recalcule au script CHAQUE diagnostic de distracteur (« l'erreur fréquente donne … ») —
 une explication qui attribue un distracteur à un calcul qui ne le donne pas, ou qui présente le calcul juste comme l'erreur,
-est un P0 ; quand une clé se trouve par énumération (plus petit/plus grand nombre, combinaisons, durées), énumère au script ;
+est un P0 ; cela vaut aussi pour les étiquettes `misconceptionTag` des options, affichées à l'élève (libellés dans
+`content/misconceptions.json`) — pour une étiquette fausse, propose de la retirer (`"apres": "(supprimer la clé)"`) ou une étiquette
+EXISTANTE (ajout de C3c) ; quand une clé se trouve par énumération (plus petit/plus grand nombre, combinaisons, durées), énumère au script ;
 repère les missions « défi » qui testent une notion jamais enseignée dans `cours.md` ; relis toute règle « toujours /
 jamais » et toute règle « prise à la lettre » ; vérifie définitions, terminologie officielle et étendue du programme contre la
 fiche (hors programme = P1) ; CHAQUE figure SVG est du fond : recalcule angles, côtés, parts coloriées, et compare à l'énoncé
@@ -32,3 +34,6 @@ ne lances aucun sous-agent. Ton message de retour : celui que décrit le brief (
 **Matière de langue** : ajouter « C'est une matière de langue : une faute de langue dans un énoncé ou une option est un P0 »
 et les vigilances propres (sons et lettres, formes des lettres et les six qui ne se lient pas, comptage des syllabes, accords,
 mots à double sens pour l'âge).
+
+**Ajout de C3c (9ᵉ)** : demander une clé `"hors_programme": [{"partie", "questions", "note"}]` dans chaque fichier de constats, et
+interdire toute suppression, tout déplacement et toute réécriture complète d'une question hors programme (décision du 2026-12-19).
