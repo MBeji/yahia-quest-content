@@ -1,0 +1,292 @@
+{
+ "matiere": "math",
+ "chapitre": "16-puissances",
+ "questions_auditees": 82,
+ "desaccords": 2,
+ "desaccords_leves": [
+  "exercices/06-defi-concours.json#7 : ma forme « قوّة قوّة » est acceptée — le Tier A (withMorphologicalVariants) retire l'article de tous les mots de la canonique « قوّة القوّة » ; aucun constat.",
+  "exercices/04-defi.json#7 : j'avais répondu « 81 » (le calcul demandé) ; la clé n'accepte que le signe. Pas d'erreur de ma part ni de clé fausse, mais un énoncé composé dont une moitié juste est refusée — constat P1 ci-dessous."
+ ],
+ "cours": {
+  "exactitude": "ok — toutes les règles, les six exemples, les pièges et les « vérifie » re-dérivés (2¹² = 4096, 7⁴ = 2401, (√2)¹⁰ = 32, (−2)⁵ = −32, 0,5 × 10² = 50, 3 × 10⁵, volumes 2√2, 6√2, 5√5) ; figure du pavé 3√2 × √2 × √2 et du cube √2 conforme (120 × 40 × profondeur ≈ 40).",
+  "teste_donc_enseigne": "ok — tout ce que testent quiz et missions 01-06 et 10 est dans cours.md ; les missions 07, 08, 09, 11 mobilisent la divisibilité par 6/12/15 et le dénombrement, enseignés au chapitre 15-numeration-et-calcul (displayOrder 1, avant celui-ci), et la division euclidienne des classes antérieures. Petite anticipation : l'exemple « (√5)⁶ en une ligne » (§ جسر) invoque « قاعدة قوّة القوّة », énoncée seulement deux sections plus loin (P2).",
+  "clarte_pour_l_age": "ok",
+  "fidelite_fiche": "ok sur les notions (définition n > 1, a¹, a⁰, a⁻ⁿ, √(aⁿ) = (√a)ⁿ pour a > 0, signe, six propriétés, puissances de 10, aires et volumes) ; un dépassement : la « الكتابة العلمية » (nom, définition par la mantisse dans [1 ; 10[) que la fiche déclare ABSENTE du chapitre et de la 9ᵉ — relevé dans hors_programme, sans proposition de suppression."
+ },
+ "constats": [
+  {
+   "lieu": "exercices/07-serie-divisibilite-puissances.json#7",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'explication attribue le distracteur 49²⁰¹ à « جمع الأساسين » ; additionner les bases 7 + 7 donne 14²⁰¹, pas 49²⁰¹. C'est la MULTIPLICATION des bases (7 × 7 = 49) qui donne 49²⁰¹ — d'ailleurs l'étiquette de l'option, math.num.puissances-base-multipliee, dit bien « تضرب الأساسَين ».",
+   "preuve": "E = 7 × 49¹⁰⁰ + 7²⁰¹ = 7²⁰¹ + 7²⁰¹. Erreur « additionner les bases » : (7 + 7)²⁰¹ = 14²⁰¹ ≠ 49²⁰¹. Erreur « multiplier les bases » : (7 × 7)²⁰¹ = 49²⁰¹ ✓. Le diagnostic nommé ne donne pas le distracteur.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "أو جمع الأساسين فيُكتب 49²⁰¹",
+    "apres": "أو ضرب الأساسين فيُكتب 49²⁰¹"
+   }
+  },
+  {
+   "lieu": "exercices/07-serie-divisibilite-puissances.json#7",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'option 7⁴⁰² porte l'étiquette math.num.puissances-produit-exposants-multiplies, affichée à l'élève : « تضرب الدليلَين في الجداء: aᵐ × aⁿ تساوي a^(m + n)، والدليلان يُجمعان ». Or 7⁴⁰² vient d'avoir ADDITIONNÉ les exposants (201 + 201) dans une SOMME — l'explication le dit elle-même. L'étiquette diagnostique une multiplication qui ne donne pas 402 et conseille d'additionner, c'est-à-dire de refaire précisément l'erreur commise.",
+   "preuve": "7²⁰¹ + 7²⁰¹ → erreur : 7^(201 + 201) = 7⁴⁰². Multiplier les exposants donnerait 7^(201 × 201) (ou 7^(1 × 200) = 7²⁰⁰ sur le premier terme) — jamais 7⁴⁰². Aucune étiquette du registre ne décrit « additionner les exposants dans une somme » : retirer l'étiquette (l'explication porte déjà le bon diagnostic).",
+   "correction": {
+    "champ": "options.b.misconceptionTag",
+    "avant": "math.num.puissances-produit-exposants-multiplies",
+    "apres": "(supprimer la clé misconceptionTag de l'option b)"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#1",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'option −7 porte l'étiquette math.num.puissance-confondue-avec-produit (« تضرب الأساس في الدليل: a³ تعني a × a × a لا a × 3 »). Multiplier la base par l'exposant donne −12 (c'est l'option c, correctement étiquetée), pas −7 ; −7 vient d'avoir ADDITIONNÉ base et exposant (−4 − 3).",
+   "preuve": "(−4) × 3 = −12 ; (−4) + (−3) = −7. Le calcul nommé par l'étiquette ne donne pas le distracteur. Aucune étiquette du registre ne décrit « additionner base et exposant » : retirer l'étiquette.",
+   "correction": {
+    "champ": "options.d.misconceptionTag",
+    "avant": "math.num.puissance-confondue-avec-produit",
+    "apres": "(supprimer la clé misconceptionTag de l'option d)"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#1",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'option (√3)⁻⁶ porte l'étiquette math.num.puissances-puissance-exposants-additionnes (« تجمع الدليلَين في قوّة القوّة »). Additionner les exposants donne 4 + (−2) = 2, soit (√3)² — c'est l'option c, correctement étiquetée ; (√3)⁻⁶ ne vient pas de là (il vient de −(4 + 2), somme des valeurs absolues affectée du signe moins).",
+   "preuve": "[(√3)⁴]⁻² : addition des exposants → (√3)^(4 + (−2)) = (√3)² ≠ (√3)⁻⁶. Le calcul nommé ne donne pas le distracteur. Retirer l'étiquette (aucune du registre ne décrit l'erreur réelle).",
+   "correction": {
+    "champ": "options.d.misconceptionTag",
+    "avant": "math.num.puissances-puissance-exposants-additionnes",
+    "apres": "(supprimer la clé misconceptionTag de l'option d)"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#2",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'option −8/25 porte l'étiquette math.num.puissance-fraction-numerateur-seul (« ترفع جزءًا من الكسر فقط »). N'élever que le numérateur donne −8/5 ; n'élever que le dénominateur donnerait −2/125. −8/25 vient d'avoir élevé le dénominateur au carré au lieu du cube (5² au lieu de 5³) : ce n'est pas l'erreur nommée.",
+   "preuve": "(−2)³/5 = −8/5 ; −2/5³ = −2/125 ; (−2)³/5² = −8/25. Le calcul nommé par l'étiquette ne donne pas le distracteur. Retirer l'étiquette (aucune du registre ne décrit « mauvais exposant au dénominateur »).",
+   "correction": {
+    "champ": "options.d.misconceptionTag",
+    "avant": "math.num.puissance-fraction-numerateur-seul",
+    "apres": "(supprimer la clé misconceptionTag de l'option d)"
+   }
+  },
+  {
+   "lieu": "exercices/05-entrainement.json#1",
+   "gravite": "P0",
+   "categorie": "explication-fausse",
+   "constat": "L'option 4⁻¹³ porte l'étiquette math.num.puissances-quotient-exposants-additionnes (« تجمع الدليلَين في القسمة »). Additionner les exposants de 4⁵/4⁸ donne 4¹³ (option b, correctement étiquetée), pas 4⁻¹³.",
+   "preuve": "4⁵/4⁸ : addition → 4^(5 + 8) = 4¹³ ≠ 4⁻¹³ (= 4^(−5 − 8)). Le calcul nommé ne donne pas le distracteur. Retirer l'étiquette.",
+   "correction": {
+    "champ": "options.c.misconceptionTag",
+    "avant": "math.num.puissances-quotient-exposants-additionnes",
+    "apres": "(supprimer la clé misconceptionTag de l'option c)"
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#7",
+   "gravite": "P1",
+   "categorie": "ambigue",
+   "constat": "Énoncé composé (« احسب (−3)⁴ وحدّد إشارة الناتج ») dont la clé ne retient que la moitié « signe » : un élève qui tape la valeur demandée « 81 », ou « 81 موجب », ou l'accord féminin naturel « موجبة » (إشارة الناتج موجبة) est refusé. La normalisation garde ة → ه : « موجبة » ≠ « موجب ».",
+   "preuve": "(−3)⁴ = 81 > 0. normalize(« موجبة ») = موجبه, normalize(« موجب ») = موجب ; le Tier A ne génère que « الموجب ». « 81 » n'est ni la canonique ni dans acceptedAnswers ; aucune de ces formes n'égale l'erreur attendue « سالب ».",
+   "correction": {
+    "champ": "acceptedAnswers",
+    "avant": "[\"الناتج موجب\", \"عدد موجب\", \"إشارة موجبة\"]",
+    "apres": "[\"الناتج موجب\", \"عدد موجب\", \"إشارة موجبة\", \"موجبة\", \"الإشارة موجبة\", \"81\", \"+81\", \"81 موجب\", \"81 عدد موجب\", \"81 وهو موجب\"]"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#7",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "Réponse courte : les formes verbales justes « نجمع » et « نجمعهما » (les plus naturelles après « ما العملية التي نُجريها ») sont refusées ; seuls « الجمع », « جمع », « نجمع الدليلين », « جمع الدليلين », « الإضافة » passent.",
+   "preuve": "normalize(« نجمع ») = نجمع ∉ {الجمع, جمع, نجمعالدليلين, جمعالدليلين, الاضافه}. Aucune collision avec l'erreur attendue « الضرب ».",
+   "correction": {
+    "champ": "acceptedAnswers",
+    "avant": "[\"نجمع الدليلين\", \"جمع الدليلين\", \"الإضافة\"]",
+    "apres": "[\"نجمع الدليلين\", \"جمع الدليلين\", \"الإضافة\", \"نجمع\", \"نجمعهما\", \"نجمع الدليلان\", \"الجمع بين الدليلين\"]"
+   }
+  },
+  {
+   "lieu": "exercices/05-entrainement.json#7",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "Réponse courte : « نطرح » et « نطرحهما » sont refusés (même défaut que 02-boss#7).",
+   "preuve": "normalize(« نطرح ») = نطرح ∉ {الطرح, طرح, نطرحالدليلين, طرحالدليلين, الفرقبينالدليلين}. Aucune collision avec « الجمع ».",
+   "correction": {
+    "champ": "acceptedAnswers",
+    "avant": "[\"نطرح الدليلين\", \"طرح الدليلين\", \"الفرق بين الدليلين\"]",
+    "apres": "[\"نطرح الدليلين\", \"طرح الدليلين\", \"الفرق بين الدليلين\", \"نطرح\", \"نطرحهما\", \"الفرق\"]"
+   }
+  },
+  {
+   "lieu": "exercices/01-pratique.json#7",
+   "gravite": "P1",
+   "categorie": "forme",
+   "constat": "Réponse courte : « أسّ » sans article (le Tier A ne dérive que de la canonique « الدليل ») et « دليلها » sont refusés alors que « الأسّ » est accepté.",
+   "preuve": "normalize(« أسّ ») = اس ≠ الاس ; le Tier A de « الدليل » ne produit que « دليل ».",
+   "correction": {
+    "champ": "acceptedAnswers",
+    "avant": "[\"الأسّ\", \"دليل القوّة\"]",
+    "apres": "[\"الأسّ\", \"دليل القوّة\", \"أسّ\", \"الأسّ أو الدليل\", \"دليلها\"]"
+   }
+  },
+  {
+   "lieu": "exercices/05-entrainement.json#4",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "L'option « موجبة لأنّ كلّ قوّة دليلها سالب تكون موجبة » porte math.num.exposant-negatif-donne-nombre-negatif, dont le libellé affiché (« الدليل السالب لا يجعل العدد سالبًا ») CONFORTE le raisonnement fautif de l'option au lieu de le corriger. L'erreur réelle est de faire dépendre le signe du signe de l'exposant au lieu de sa parité : c'est l'étiquette de parité. (P1 et non P0 : le libellé ne nomme pas un calcul ; il est hors sujet et trompeur.)",
+   "preuve": "(−7/2)⁻¹⁰¹ a un exposant négatif et est négatif : « toute puissance d'exposant négatif est positive » est faux, et le libellé actuel ne le dit pas.",
+   "correction": {
+    "champ": "options.d.misconceptionTag",
+    "avant": "math.num.exposant-negatif-donne-nombre-negatif",
+    "apres": "math.num.puissance-signe-parite-exposant"
+   }
+  },
+  {
+   "lieu": "exercices/02-boss.json#3",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "L'option (√7)⁻⁵ porte math.num.exposant-negatif-donne-nombre-negatif ; elle vient d'une soustraction inversée (4 − 9 = −5), que ce libellé (« le négatif donne l'inverse… ») ne décrit pas. Étiquette hors sujet affichée à l'élève.",
+   "preuve": "(√7)⁹/(√7)⁴ : 9 − 4 = 5 ; inversion des termes 4 − 9 = −5. Rien dans le libellé ne produit −5.",
+   "correction": {
+    "champ": "options.d.misconceptionTag",
+    "avant": "math.num.exposant-negatif-donne-nombre-negatif",
+    "apres": "(supprimer la clé misconceptionTag de l'option d)"
+   }
+  },
+  {
+   "lieu": "exercices/04-defi.json#5",
+   "gravite": "P1",
+   "categorie": "explication-fausse",
+   "constat": "L'option 36⁶ porte math.num.puissances-base-multipliee (« في aᵐ × aⁿ يبقى الأساس ») alors que l'énoncé ne contient aucun produit de puissances. 36⁶ = 6¹² : c'est la même erreur que l'option a (traiter √6 comme 6), que l'explication relève (« 36⁶ فيساوي 6¹² »). Doute P0/P1 : le libellé nomme un calcul (multiplier les bases) inapplicable ici plutôt qu'un calcul qui donnerait autre chose.",
+   "preuve": "(√6)¹² = 6⁶ ; en lisant √6 comme 6 : 6¹² = (6²)⁶ = 36⁶.",
+   "correction": {
+    "champ": "options.b.misconceptionTag",
+    "avant": "math.num.puissances-base-multipliee",
+    "apres": "math.num.racine-et-carre-confondus"
+   }
+  },
+  {
+   "lieu": "exercices/05-entrainement.json#7",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« الضرب يزيد الدليلين » se lit « la multiplication augmente les deux exposants » ; on veut dire qu'elle les additionne.",
+   "preuve": "Règle : aⁿ × aᵖ = a^(n + p).",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الضرب يزيد الدليلين، والقسمة تُنقص",
+    "apres": "الضرب يجمع الدليلين، والقسمة تطرحهما"
+   }
+  },
+  {
+   "lieu": "exercices/10-devoir-portee-de-l-exposant.json#6",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Pour décrire l'erreur, l'explication écrit une égalité fausse « (12/√3)³ = 1728/√3 » sans la marquer comme fausse.",
+   "preuve": "(12/√3)³ = 1728/(3√3) ≈ 332,6 ; 1728/√3 ≈ 997,7.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "كتب (12/√3)³ = 1728/√3 = 576√3",
+    "apres": "كتب 12³/√3 = 1728/√3 = 576√3 بدل (12/√3)³"
+   }
+  },
+  {
+   "lieu": "exercices/08-serie-damas-puissances.json#9",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'explication utilise k (« x + 17 = 15 × (k + 1) + 2 ») sans le définir dans cette question (k n'est posé que dans l'explication de la question 8, que l'élève peut ne pas avoir lue).",
+   "preuve": "—",
+   "correction": {
+    "champ": "explanation",
+    "avant": "ثمّ من الكتابة x + 17 = 15 × (k + 1) + 2 نرى أنّ الخارج هو k + 1",
+    "apres": "ثمّ نضع k = 2 × 3^(p − 1) فيكون x = 15k و x + 17 = 15 × (k + 1) + 2، ومنه الخارج هو k + 1"
+   }
+  },
+  {
+   "lieu": "exercices/06-defi-concours.json#6",
+   "gravite": "P2",
+   "categorie": "forme",
+   "constat": "Figure du pavé : la cote (√5)/2 ≈ 1,12 est portée par l'arête dessinée la plus longue (120 unités) et la cote 2√5 ≈ 4,47 par l'arête la plus courte (40 unités) — proportions inversées (le rapport réel 2√5 / (√5/2) = 4). Le calcul reste faisable, la figure induit en erreur sur la forme.",
+   "preuve": "Façade 40,70 → 160,110 : largeur 120, hauteur 40 ; libellés (√5)/2 en bas (x = 100), 2√5 à gauche (x = 26).",
+   "correction": {
+    "champ": "prompt (SVG)",
+    "avant": "<text x=\"100\" y=\"132\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"700\" direction=\"ltr\" unicode-bidi=\"isolate\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(√5)/2</text><text x=\"26\" y=\"95\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"700\" direction=\"ltr\" unicode-bidi=\"isolate\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2√5</text>",
+    "apres": "<text x=\"100\" y=\"132\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"700\" direction=\"ltr\" unicode-bidi=\"isolate\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2√5</text><text x=\"20\" y=\"95\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"700\" direction=\"ltr\" unicode-bidi=\"isolate\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(√5)/2</text>"
+   }
+  },
+  {
+   "lieu": "exercices/07-serie-divisibilite-puissances.json#1",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "L'option 8 porte math.num.critere-divisibilite-mal-choisi (« critère de 9 pour 12, dernier chiffre pour 3 ») ; l'erreur visée par l'explication est de lire le facteur 4 comme 8 (2² pris pour 2³). Étiquette approximative.",
+   "preuve": "A = 4 × 3¹⁵ ; 8 ∤ A.",
+   "correction": {
+    "champ": "options.a.misconceptionTag",
+    "avant": "math.num.critere-divisibilite-mal-choisi",
+    "apres": "(supprimer la clé, ou garder : le libellé reste vrai)"
+   }
+  },
+  {
+   "lieu": "cours.md § 🔮 جسر بين القوى والجذر التربيعي",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "L'exemple « نختصر (√5)⁶ في سطر » s'appuie sur « قاعدة قوّة القوّة », qui n'est énoncée que dans la section ⚡ خاصيّات القوى, deux sections plus loin.",
+   "preuve": "Ligne « 1. الدليل 6 زوجي، فنكتبه 2 × 3: (√5)⁶ = ((√5)²)³ — بقاعدة قوّة القوّة. »",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "(√5)⁶ = ((√5)²)³ — بقاعدة قوّة القوّة.",
+    "apres": "(√5)⁶ = (√5)² × (√5)² × (√5)² — نجمع العوامل الستّة مثنى مثنى."
+   }
+  },
+  {
+   "lieu": "resume.md",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "« √(aⁿ) = (√a)ⁿ لكلّ a موجب » perd la condition « مخالف للصفر » du cours et de la fiche, nécessaire puisque n est relatif (a = 0, n < 0).",
+   "preuve": "Cours : « إذا كان a عددًا حقيقيًّا موجبًا ومخالفًا للصفر ».",
+   "correction": {
+    "champ": "resume.md",
+    "avant": "√(aⁿ) = (√a)ⁿ لكلّ a موجب",
+    "apres": "√(aⁿ) = (√a)ⁿ لكلّ a موجب ومخالف للصفر"
+   }
+  },
+  {
+   "lieu": "cours.md § 📐 القوى في حساب الحجوم",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "« الحجم دليلُه 3 والمساحة دليلها 2 » (retenir, repris dans resume.md) est vrai pour le cube et le carré seulement ; pris à la lettre, faux pour un pavé quelconque (3√2 × √2 × √2 dans le même exemple).",
+   "preuve": "—",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "الحجم دليلُه 3 والمساحة دليلها 2 : اكتب القوّة قبل أن تحسب.",
+    "apres": "حجم المكعّب قوّةٌ دليلها 3 ومساحة المربّع قوّةٌ دليلها 2 : اكتب القوّة قبل أن تحسب."
+   }
+  },
+  {
+   "lieu": "exercices/11-devoir-denombrement-divisibilite-et-puissances-voisines.json#6",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "L'explication dit « الخلط بين الأسّين » alors que tout le chapitre dit « الدليل ».",
+   "preuve": "—",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الخلط بين الأسّين",
+    "apres": "الخلط بين الدليلين"
+   }
+  }
+ ],
+ "hors_programme": [
+  {
+   "partie": "cours.md § 🧮 قوى العدد 10 والكتابة العلمية — le nom « الكتابة العلمية » et sa définition (mantisse dans [1 ; 10[), le piège « 0,5 × 10² ليست كتابة علمية », le retenir et la puce correspondante de resume.md",
+   "questions": [
+    "exercices/03-revision.json#7"
+   ],
+   "note": "La fiche (chap. 04, § 6 ⛔) : « الكتابة العلمية n'est PAS traitée… aucun encadré posant a × 10^n avec 1 ≤ a < 10 ». La manipulation des puissances de 10 (0,0314 = 3,14 × 10⁻², quotients 10^p/10^q) est, elle, au programme : les questions 01-pratique#4, 05-entrainement#2, 03-revision#5, 04-defi#3, 06-defi-concours#3 restent dans le programme. Le libellé de l'étiquette math.num.notation-scientifique-exposant-decale (01#4, 05#2, 06#3) évoque aussi la mantisse dans [1 ; 10[."
+  }
+ ],
+ "verdict": "Clés toutes justes (80/82 accords, les 2 désaccords levés ou ramenés à des réponses courtes trop étroites) et cours exact ; mais six diagnostics de distracteurs faux (une explication, cinq étiquettes affichées) à corriger avant de clore : fix-first."
+}
