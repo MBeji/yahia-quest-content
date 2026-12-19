@@ -1,0 +1,165 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du centre de tri",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Le document du manuel attribue aux polyéthènes 29 % de la consommation de polymères. En supposant que cette part s'applique à la consommation de 1990, soit 90 millions de tonnes, quelle masse de polyéthènes a été consommée cette année-là ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,38 million de tonnes"
+        },
+        {
+          "id": "b",
+          "text": "2,61 millions de tonnes"
+        },
+        {
+          "id": "c",
+          "text": "26,1 millions de tonnes"
+        },
+        {
+          "id": "d",
+          "text": "29 millions de tonnes",
+          "misconceptionTag": "phys.plast.part-prise-pour-masse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une part devient une masse quand on la multiplie par la consommation totale de l'année choisie : 0,29 × 90 = 26,1 millions de tonnes ✓. L'erreur classique est d'écrire 29 millions de tonnes, en prenant le pourcentage pour une masse. 0,38 million de tonnes rapporte la part à la consommation de 1950 (0,29 × 1,3), et 2,61 vient d'une erreur d'un facteur 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un incinérateur brûle un lot où se mêlent des bouteilles en polyéthène et des tubes en PVC. Quels gaz trouve-t-on dans ses fumées, avant tout lavage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CO₂ et H₂O seulement",
+          "misconceptionTag": "phys.plast.combustion-toujours-propre"
+        },
+        {
+          "id": "b",
+          "text": "CO₂, H₂O et HCl"
+        },
+        {
+          "id": "c",
+          "text": "HCl seulement"
+        },
+        {
+          "id": "d",
+          "text": "CO₂, H₂O et Cl₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque élément des deux polymères se retrouve dans les fumées : le carbone dans CO₂, l'hydrogène dans H₂O, et le chlore du PVC dans le chlorure d'hydrogène HCl ✓. L'erreur classique est de généraliser le polyéthène, qui ne donne que CO₂ et H₂O, à tout le lot. Le PVC rejette aussi CO₂ et H₂O, donc pas seulement HCl, et son chlore part sous forme de HCl, pas de dichlore.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un tube de canalisation en PVC a servi des années sans rouiller, puis il est mis au rebut. Quel bilan de sa fin de vie est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il ne se dégradera pas seul ; brûlé, il rejetterait du HCl"
+        },
+        {
+          "id": "b",
+          "text": "Il se dégradera vite dans la nature : l'usage l'a déjà usé",
+          "misconceptionTag": "phys.plast.duree-de-vie-sans-revers"
+        },
+        {
+          "id": "c",
+          "text": "On peut le brûler sans risque : il ne rejettera que CO₂ et H₂O",
+          "misconceptionTag": "phys.plast.combustion-toujours-propre"
+        },
+        {
+          "id": "d",
+          "text": "Il ne pourra être que broyé en charge : un PVC ne se refond pas",
+          "misconceptionTag": "phys.plast.thermo-classes-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La résistance qui a fait durer le tube pendant son usage l'empêche aussi de se dégrader une fois jeté : c'est un déchet non dégradable naturellement. Et le PVC contient l'élément chlore : brûlé, il rejetterait du chlorure d'hydrogène HCl en plus de CO₂ et H₂O ✓. L'erreur classique est de croire qu'un objet usé se dégrade vite, ou qu'un plastique brûle sans risque comme le polyéthène. Enfin, le document range le PVC parmi les thermoplastiques : trié, il peut être refondu, il n'est pas réduit au broyage en charge, la voie des thermodurcissables.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois lots triés arrivent au recyclage : A se ramollit quand on le chauffe, B durcit à la chaleur de façon irréversible, C est fait de caoutchoucs de pneus. Quel plan de traitement est entièrement correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A refondu ; B refondu ; C en revêtements routiers",
+          "misconceptionTag": "phys.plast.thermodurcissable-refondu"
+        },
+        {
+          "id": "b",
+          "text": "A broyé en charge ; B refondu ; C en revêtements routiers",
+          "misconceptionTag": "phys.plast.thermo-classes-inversees"
+        },
+        {
+          "id": "c",
+          "text": "A refondu ; B broyé en charge ; C en revêtements routiers"
+        },
+        {
+          "id": "d",
+          "text": "A refondu ; B broyé en charge ; C refondu",
+          "misconceptionTag": "phys.plast.elastomere-defini-par-chaleur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A est un thermoplastique : il peut être fondu et remis en forme. B est un thermodurcissable : il ne se refond pas, on le broie pour en faire une charge. C, élastomère des pneus, va dans les revêtements routiers ✓. L'erreur classique est de refondre B comme A ; échanger les voies de A et de B revient à inverser les deux classes, et refondre C revient à le traiter d'après la chaleur alors qu'il se définit par sa déformation mécanique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On brûle un déchet plastique inconnu et l'on fait barboter ses fumées dans de l'eau. Cette eau, additionnée de nitrate d'argent, donne un précipité blanc qui noircit à la lumière. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plastique ne contient que du carbone et de l'hydrogène, comme le polyéthène"
+        },
+        {
+          "id": "b",
+          "text": "Le précipité vient de l'eau : un plastique ne rejette que CO₂ et H₂O en brûlant",
+          "misconceptionTag": "phys.plast.combustion-toujours-propre"
+        },
+        {
+          "id": "c",
+          "text": "Le précipité est du carbone : la combustion du plastique a été incomplète"
+        },
+        {
+          "id": "d",
+          "text": "Les fumées contenaient HCl : le plastique contient l'élément chlore"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le précipité blanc qui noircit à la lumière est le chlorure d'argent AgCl : l'eau contient des ions chlorure, apportés par le chlorure d'hydrogène des fumées. Les éléments se conservant, ce chlore vient du plastique, qui contient l'élément chlore, comme le PVC ✓. L'erreur classique est de croire que tout plastique ne rejette que CO₂ et H₂O ; un plastique fait seulement de carbone et d'hydrogène ne donnerait pas ce précipité, et le carbone d'une combustion incomplète ne se formerait pas dans l'eau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des gants chirurgicaux usagés en PVC souple, qui contiennent un plastifiant, sont incinérés. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chlorure d'hydrogène rejeté vient du polymère PVC, qui contient du chlore"
+        },
+        {
+          "id": "b",
+          "text": "Le chlorure d'hydrogène vient du plastifiant, la vraie matière plastique du gant",
+          "misconceptionTag": "phys.plast.charge-prise-pour-polymere"
+        },
+        {
+          "id": "c",
+          "text": "Souples, les gants sont des élastomères, qui ne rejettent aucun gaz acide"
+        },
+        {
+          "id": "d",
+          "text": "Le PVC souple ne contient que carbone et hydrogène : il rejette CO₂ et H₂O",
+          "misconceptionTag": "phys.plast.combustion-toujours-propre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La matière plastique du gant est le polymère PVC, polychlorure de vinyle, qui contient l'élément chlore : c'est lui qui donne le chlorure d'hydrogène des fumées ✓. Le plastifiant n'est qu'un produit ajouté pour rendre le gant souple, ce n'est pas la matière plastique. Être souple ne fait pas du gant un élastomère, et un PVC, souple ou rigide, contient toujours du chlore. L'erreur classique est de juger les fumées sur l'aspect de l'objet plutôt que sur les éléments de son polymère.",
+      "difficulty": 3
+    }
+  ]
+}
