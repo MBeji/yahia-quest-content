@@ -1,0 +1,157 @@
+{
+  "title": "⭐⭐ Exercice guidé du devoir : loi exponentielle lue sur sa répartition, mois et années, parc de lampes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "La durée de fonctionnement D, en années, d'une lampe solaire d'éclairage public suit une loi exponentielle de paramètre λ. La courbe ci-dessous représente sa fonction de répartition F, F(t) = p(D ≤ t) ; elle passe par le point A(2 ; 0,75). Quelle équation vérifie λ ?\n<svg viewBox=\"0 0 320 215\"><path d=\"M40 180 H305\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M50 192 V18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M305 180 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M50 18 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><g stroke=\"#0f172a\" stroke-width=\"1.4\"><line x1=\"95\" y1=\"177\" x2=\"95\" y2=\"183\"/><line x1=\"140\" y1=\"177\" x2=\"140\" y2=\"183\"/><line x1=\"185\" y1=\"177\" x2=\"185\" y2=\"183\"/><line x1=\"230\" y1=\"177\" x2=\"230\" y2=\"183\"/><line x1=\"275\" y1=\"177\" x2=\"275\" y2=\"183\"/><line x1=\"47\" y1=\"142.5\" x2=\"53\" y2=\"142.5\"/><line x1=\"47\" y1=\"105.0\" x2=\"53\" y2=\"105.0\"/><line x1=\"47\" y1=\"67.5\" x2=\"53\" y2=\"67.5\"/><line x1=\"47\" y1=\"30.0\" x2=\"53\" y2=\"30.0\"/></g><polyline points=\"50.0,180.0 54.5,170.0 59.0,160.6 63.5,151.8 68.0,143.7 72.5,136.1 77.0,129.0 81.5,122.3 86.0,116.2 90.5,110.4 95.0,105.0 99.5,100.0 104.0,95.3 108.5,90.9 113.0,86.8 117.5,83.0 122.0,79.5 126.5,76.2 131.0,73.1 135.5,70.2 140.0,67.5 144.5,65.0 149.0,62.6 153.5,60.5 158.0,58.4 162.5,56.5 167.0,54.7 171.5,53.1 176.0,51.5 180.5,50.1 185.0,48.8 189.5,47.5 194.0,46.3 198.5,45.2 203.0,44.2 207.5,43.3 212.0,42.4 216.5,41.5 221.0,40.8 225.5,40.0 230.0,39.4 234.5,38.7 239.0,38.2 243.5,37.6 248.0,37.1 252.5,36.6 257.0,36.2 261.5,35.8 266.0,35.4 270.5,35.0 275.0,34.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"67.5\" x2=\"140\" y2=\"67.5\" stroke=\"#b45309\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"140\" y1=\"67.5\" x2=\"140\" y2=\"180\" stroke=\"#b45309\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"140\" cy=\"67.5\" r=\"3.5\" fill=\"#b45309\"/><text x=\"146\" y=\"62\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">A</text><text x=\"95\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><text x=\"140\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><text x=\"185\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"230\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><text x=\"275\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><text x=\"44\" y=\"197\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0</text><text x=\"44\" y=\"71.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">0,75</text><text x=\"44\" y=\"34\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><text x=\"44\" y=\"146.5\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0,25</text><text x=\"44\" y=\"109\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0,5</text><text x=\"312\" y=\"172\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">t (années)</text><text x=\"58\" y=\"22\" font-size=\"11\" fill=\"#0f172a\">F(t)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−2λ) = 0,25"
+        },
+        {
+          "id": "b",
+          "text": "e^(−2λ) = 0,75"
+        },
+        {
+          "id": "c",
+          "text": "λe^(−2λ) = 0,75"
+        },
+        {
+          "id": "d",
+          "text": "2λ = 0,75"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour t ≥ 0, F(t) = 1 − e^(−λt). Le point A(2 ; 0,75) donne F(2) = 0,75, soit 1 − e^(−2λ) = 0,75, donc e^(−2λ) = 0,25 ✓. Le piège classique est de lire l'ordonnée 0,75 comme p(D ≥ 2) = e^(−2λ), alors que la fonction de répartition donne p(D ≤ 2). Écrire λe^(−2λ) confond la répartition avec la densité, et 2λ = 0,75 traite la courbe comme une droite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La durée de fonctionnement D, en années, d'une lampe solaire d'éclairage public suit une loi exponentielle de paramètre λ, et sa fonction de répartition vérifie F(2) = 0,75. Quelle est la valeur de λ, en années⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/2)ln(4/3)"
+        },
+        {
+          "id": "b",
+          "text": "ln 2"
+        },
+        {
+          "id": "c",
+          "text": "2 ln 2"
+        },
+        {
+          "id": "d",
+          "text": "0,375"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F(2) = 1 − e^(−2λ) = 0,75 donne e^(−2λ) = 1/4, donc −2λ = ln(1/4) = −2 ln 2 et λ = ln 2 ✓. Contrôle : 1 − e^(−2 ln 2) = 1 − 1/4 = 0,75 ✓. Le piège classique est de poser e^(−2λ) = 0,75 (on trouve (1/2)ln(4/3)) en confondant p(D ≤ 2) et p(D ≥ 2). Oublier de diviser par 2 donne 2 ln 2, et 0,375 = 0,75/2 traite la courbe comme une droite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La durée de fonctionnement D, en années, d'une lampe solaire d'éclairage public suit une loi exponentielle de paramètre λ = ln 2, le temps étant mesuré en années. Quelle est la probabilité qu'une lampe tombe en panne au cours de ses 6 premiers mois de fonctionnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − √2/2"
+        },
+        {
+          "id": "b",
+          "text": "√2/2"
+        },
+        {
+          "id": "c",
+          "text": "63/64",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "d",
+          "text": "(ln 2)/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le temps est en années : 6 mois = 0,5 an. On cherche p(D ≤ 0,5) = 1 − e^(−0,5 ln 2) = 1 − 2^(−1/2) = 1 − √2/2 ≈ 0,29 ✓. Le piège classique est d'utiliser 6 dans la formule sans convertir les mois en années : 1 − 2^(−6) = 63/64, une panne presque certaine, absurde pour six mois. √2/2 est la probabilité contraire (la lampe fonctionne encore), et (ln 2)/2 = λ × 0,5 remplace la probabilité par la densité multipliée par la durée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de fonctionnement D, en années, d'une lampe solaire d'éclairage public suit une loi exponentielle de paramètre λ = ln 2, le temps étant mesuré en années. On appelle durée médiane le réel m tel que p(D ≤ m) = p(D ≥ m). Que vaut m, exprimé en mois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 mois",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "environ 8,3 mois"
+        },
+        {
+          "id": "c",
+          "text": "12 mois"
+        },
+        {
+          "id": "d",
+          "text": "environ 17,3 mois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(D ≤ m) et p(D ≥ m) sont contraires et égales, donc chacune vaut 1/2 : e^(−m ln 2) = 1/2, soit m ln 2 = ln 2 et m = 1 an, c'est-à-dire 12 mois ✓. Contrôle : p(D ≥ 1) = 2^(−1) = 1/2 ✓. Le piège classique est de répondre « 1 » dans la mauvaise unité : le calcul donne des années, qu'il faut convertir en mois. Écrire m = 1/λ = 1/ln 2 ≈ 1,44 an (environ 17,3 mois) oublie le ln 2 du numérateur, et m = ln 2 an (environ 8,3 mois) confond la médiane avec le paramètre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de fonctionnement D, en années, d'une lampe solaire d'éclairage public suit une loi exponentielle de paramètre λ = ln 2, le temps étant mesuré en années. Une commune installe n lampes de ce type, qui fonctionnent indépendamment les unes des autres. Quelle est la probabilité qu'au bout de 36 mois au moins une des n lampes fonctionne encore ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − (7/8)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "1 − (1/8)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "(1/8)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "1 − (1 − 2^(−36))ⁿ",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "36 mois = 3 ans, et une lampe fonctionne encore au bout de 3 ans avec la probabilité p(D ≥ 3) = e^(−3 ln 2) = 1/8 ; elle est en panne avec la probabilité 7/8. L'événement « au moins une lampe fonctionne » a pour contraire « les n lampes sont en panne », de probabilité (7/8)ⁿ par indépendance. La probabilité cherchée vaut donc 1 − (7/8)ⁿ ✓. Le piège classique est de mal choisir le contraire : (1/8)ⁿ est la probabilité que toutes fonctionnent, et 1 − (1/8)ⁿ celle qu'au moins une soit en panne. Garder 36 sans convertir en années donne 2^(−36), une durée de 36 ans.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une commune installe n lampes solaires indépendantes ; chacune fonctionne encore au bout de 3 ans avec la probabilité 1/8. La probabilité qu'au moins une lampe fonctionne encore au bout de 3 ans vaut alors 1 − (7/8)ⁿ. Quel est le plus petit nombre n de lampes pour lequel cette probabilité est au moins égale à 0,95 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On résout 1 − (7/8)ⁿ ≥ 0,95, soit (7/8)ⁿ ≤ 0,05. En composant par ln, qui est croissante : n ln(7/8) ≤ ln 0,05, puis, comme ln(7/8) < 0, n ≥ ln 0,05 / ln(7/8) ≈ 22,4. Le plus petit entier convenable est n = 23 ✓. Contrôle : (7/8)²² ≈ 0,053 > 0,05 et (7/8)²³ ≈ 0,046 ≤ 0,05 ✓. Le piège classique est de ne pas changer le sens de l'inégalité en divisant par ln(7/8) < 0, ou d'arrondir 22,4 à l'entier inférieur 22. Additionner les probabilités (n/8 ≥ 0,95) donne 8, et remplacer 7/8 par 1/8 donne 2.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction ln(1 + x²)/x prolongée en 0, encadrement d'un logarithme et intégrale à borne variable",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = ln(1 + x²)/x si x > 0 et f(0) = 0, de courbe 𝒞. On rappelle que ln u ≤ u − 1 pour tout u > 0. Vers quel nombre tend f(x) quand x tend vers 0⁺, et qu'en conclut-on sur la continuité de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La limite vaut 1 : f n'est pas continue à droite en 0"
+        },
+        {
+          "id": "b",
+          "text": "La limite vaut 0 = f(0) : f est continue à droite en 0"
+        },
+        {
+          "id": "c",
+          "text": "La limite vaut +∞ : f n'est pas continue à droite en 0"
+        },
+        {
+          "id": "d",
+          "text": "Il n'y a pas de limite finie : ln(1 + x²) et x tendent tous deux vers 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x > 0, ln(1 + x²) ≥ 0 et, avec u = 1 + x², ln(1 + x²) ≤ x². En divisant par x > 0 : 0 ≤ f(x) ≤ x. Par les gendarmes, f(x) → 0 = f(0) quand x → 0⁺ : f est continue à droite en 0 ✓. Le piège courant : reconnaître la limite de référence ln(1 + u)/u → 1 alors que le dénominateur est x et non x², d'où la limite 1 ; ou voir un dénominateur nul et conclure +∞. Une forme « 0/0 » n'est pas une absence de limite : c'est une forme indéterminée qu'il faut lever.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, on définit la fonction f par f(x) = ln(1 + x²)/x si x > 0 et f(0) = 0 ; f est continue à droite en 0. On admet que, pour tout t ≥ 0, t/(1 + t) ≤ ln(1 + t) ≤ t. Quelle conclusion, avec sa justification, est correcte au sujet d'un nombre dérivé de f à droite en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable à droite en 0 et f′(0) = 0, puisqu'une fonction continue à droite en 0, nulle en 0, y est dérivable"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas dérivable à droite en 0, puisque la fonction x ↦ 1/x n'est pas dérivable en 0"
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable à droite en 0 et f′(0) = 1, car le taux (f(x) − f(0))/x = ln(1 + x²)/x² tend vers 1"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable à droite en 0 et f′(0) = 2, car la dérivée 2x/(1 + x²) du numérateur, divisée par x, tend vers 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On revient à la définition : pour x > 0, (f(x) − f(0))/(x − 0) = ln(1 + x²)/x². Avec t = x² dans l'encadrement admis : x²/(1 + x²) ≤ ln(1 + x²) ≤ x², donc 1/(1 + x²) ≤ ln(1 + x²)/x² ≤ 1. Les deux bornes tendent vers 1 : le taux tend vers 1, f est dérivable à droite en 0 et f′(0) = 1 ✓ ; 𝒞 admet en O une demi-tangente d'équation y = x. Le piège courant : conclure sans passer par le taux d'accroissement. La continuité n'entraîne pas la dérivabilité ; un facteur 1/x non dérivable en 0 ne prouve rien, car f n'est pas un simple produit ou quotient de fonctions dérivables en 0 ; et dériver le seul numérateur n'est pas une méthode.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour t ≥ 0, on pose g(t) = 2t/(1 + t) − ln(1 + t), de dérivée g′(t) = (1 − t)/(1 + t)². On donne ln 4 ≈ 1,386 et ln 5 ≈ 1,609. Que peut-on dire de l'équation g(t) = 0 sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle n'a aucune solution : g est strictement positive sur ]0 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Sa seule solution est t = 1, valeur où s'annule la dérivée g′"
+        },
+        {
+          "id": "c",
+          "text": "Elle a une unique solution α, avec 3 < α < 4"
+        },
+        {
+          "id": "d",
+          "text": "Elle a une unique solution α, avec 4 < α < 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′ est positive sur [0 ; 1] et négative sur [1 ; +∞[. Sur ]0 ; 1], g est strictement croissante à partir de g(0) = 0 : g > 0, pas de solution. Sur [1 ; +∞[, g est continue et strictement décroissante, de g(1) = 1 − ln 2 > 0 vers −∞ (2t/(1 + t) → 2 tandis que ln(1 + t) → +∞) : une unique solution α. Enfin g(3) = 3/2 − ln 4 ≈ 0,114 > 0 et g(4) = 8/5 − ln 5 ≈ −0,009 < 0, donc 3 < α < 4 ✓. Le piège courant : confondre le zéro de g′ (t = 1, où g est maximale) avec un zéro de g ; ou s'arrêter à « g(0) = 0 et g croissante » sans voir la décroissance qui suit. Comparer 8/5 = 1,600 à ln 5 ≈ 1,609 demande de l'attention : g(4) est bien négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, f(x) = ln(1 + x²)/x si x > 0 et f(0) = 0. On admet que f′(x) = g(x²)/x² pour x > 0, où g(t) = 2t/(1 + t) − ln(1 + t) vérifie g(t) > 0 sur ]0 ; α[ et g(t) < 0 sur ]α ; +∞[, pour un réel α > 1. Quelles sont les variations de f sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croissante sur [0 ; α], puis décroissante sur [α ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "f croissante sur [0 ; 1], puis décroissante sur [1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "f décroissante sur [0 ; √α], puis croissante sur [√α ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f croissante sur [0 ; √α], puis décroissante sur [√α ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x > 0, f′(x) a le signe de g(x²). Or g(x²) > 0 ⟺ 0 < x² < α ⟺ 0 < x < √α, et g(x²) < 0 ⟺ x > √α. Donc f est croissante sur [0 ; √α] et décroissante sur [√α ; +∞[ ✓ : elle atteint son maximum en √α. Le piège courant : lire directement le signe de g(t) en t = x, en oubliant que la variable de g est x² ; on obtient alors α au lieu de √α. Prendre 1, le zéro de g′, comme point de changement confond g et g′ ; et inverser les sens revient à lire le signe de f′ à l'envers.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, f(x) = ln(1 + x²)/x si x > 0 et f(0) = 0. f admet un maximum en √α, où α > 1 vérifie g(α) = 0 avec g(t) = 2t/(1 + t) − ln(1 + t). Quelle est la valeur de ce maximum, exprimée sans logarithme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2α/(1 + α)"
+        },
+        {
+          "id": "b",
+          "text": "2√α/(1 + α)"
+        },
+        {
+          "id": "c",
+          "text": "√α/(1 + α)"
+        },
+        {
+          "id": "d",
+          "text": "2α√α/(1 + α)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le maximum vaut f(√α) = ln(1 + (√α)²)/√α = ln(1 + α)/√α. Or g(α) = 0 donne ln(1 + α) = 2α/(1 + α). Donc f(√α) = 2α/((1 + α)√α) = 2√α/(1 + α) ✓, car α/√α = √α. Le piège courant : s'arrêter à ln(1 + α) = 2α/(1 + α) en oubliant de diviser par √α ; ou multiplier par √α au lieu de diviser, d'où 2α√α/(1 + α). Perdre le facteur 2 de g donne √α/(1 + α).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, f(x) = ln(1 + x²)/x si x > 0 et f(0) = 0 ; f est continue sur [0 ; +∞[. On pose F(x) = ∫ de 0 à x f(t) dt pour x ≥ 0, et on admet que, pour tout u ≥ 0, u/(1 + u) ≤ ln(1 + u) ≤ u. Quel encadrement de F(x) est valable pour tout x ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(1 + x²) ≤ F(x) ≤ x²/2"
+        },
+        {
+          "id": "b",
+          "text": "(1/2)ln(1 + x²) ≤ F(x) ≤ x²/2"
+        },
+        {
+          "id": "c",
+          "text": "x/(1 + x²) ≤ F(x) ≤ x²/2"
+        },
+        {
+          "id": "d",
+          "text": "(1/2)ln(1 + x²) ≤ F(x) ≤ x²/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec u = t² : t²/(1 + t²) ≤ ln(1 + t²) ≤ t², et en divisant par t > 0 : t/(1 + t²) ≤ f(t) ≤ t, encadrement encore vrai en t = 0. On intègre sur [0 ; x], bornes dans l'ordre croissant : ∫ de 0 à x de t/(1 + t²) dt = (1/2)ln(1 + x²), primitive de u′/(2u) avec u = 1 + t², et ∫ de 0 à x de t dt = x²/2. D'où (1/2)ln(1 + x²) ≤ F(x) ≤ x²/2 ✓. Le piège courant : oublier le facteur 1/2 en primitivant t/(1 + t²), d'où le minorant ln(1 + x²), qui dépasse x²/2 pour x petit. Garder la fonction minorante elle-même au lieu de l'intégrer donne x/(1 + x²) ; et x²/4 est une primitive fausse de t.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; +∞[, f(x) = ln(1 + x²)/x si x > 0 et f(0) = 0, et F(x) = ∫ de 0 à x f(t) dt vérifie (1/2)ln(1 + x²) ≤ F(x) ≤ x²/2 pour x ≥ 0. On admet que u/(1 + u) ≤ ln(1 + u) pour tout u ≥ 0. Vers quel réel tend le quotient F(x)/x² quand x tend vers 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > 0, on divise l'encadrement par x² > 0 : ln(1 + x²)/(2x²) ≤ F(x)/x² ≤ 1/2. Avec u = x², ln(1 + x²) ≥ x²/(1 + x²), donc le minorant est au moins 1/(2(1 + x²)), qui tend vers 1/2. Par les gendarmes, F(x)/x² → 1/2 ✓ : près de 0, F(x) se comporte comme x²/2. Le piège courant : conclure 0 parce que F(0) = 0, sans voir que le dénominateur tend lui aussi vers 0 ; ou conclure +∞ pour la même raison. Primitiver t en t²/4 au lieu de t²/2 fausse le majorant et mène à 1/4.",
+      "difficulty": 3
+    }
+  ]
+}

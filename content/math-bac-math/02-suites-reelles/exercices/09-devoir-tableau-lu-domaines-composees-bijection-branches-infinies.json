@@ -1,0 +1,205 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : tableau de variations lu, domaines de composées, suite définie par une bijection et branches infinies d'une racine",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Une fonction φ, continue sur ℝ, a pour tableau de variations : φ est strictement décroissante sur ]−∞ ; 1] et strictement croissante sur [1 ; +∞[ ; φ(x) tend vers +∞ quand x tend vers −∞ et vers 3 quand x tend vers +∞ ; enfin φ(−1) = 3, φ(0) = 0, φ(1) = −1 et φ(2) = 0. Quelles sont les limites de φ(1 − x²) quand x tend vers 0 et quand x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 0 : −1 ; en +∞ : −∞"
+        },
+        {
+          "id": "b",
+          "text": "En 0 : −1 ; en +∞ : +∞"
+        },
+        {
+          "id": "c",
+          "text": "En 0 : 0 ; en +∞ : +∞"
+        },
+        {
+          "id": "d",
+          "text": "En 0 : 0 ; en +∞ : −∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On pose t = 1 − x². Quand x tend vers 0, t tend vers 1 et φ est continue en 1 : φ(t) tend vers φ(1) = −1. Quand x tend vers +∞, t tend vers −∞ et φ(t) tend vers +∞ : φ(1 − x²) tend vers +∞ ✓. Le piège classique : s'arrêter à la limite de la fonction intérieure 1 − x² (qui tend vers −∞) au lieu d'appliquer φ, ou lire la valeur φ(0) parce que x tend vers 0 — une limite de composée se lit en suivant ce que devient 1 − x², puis ce que φ en fait.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction φ, continue sur ℝ, a pour tableau de variations : φ est strictement décroissante sur ]−∞ ; 1] et strictement croissante sur [1 ; +∞[ ; φ(x) tend vers +∞ quand x tend vers −∞ et vers 3 quand x tend vers +∞ ; enfin φ(−1) = 3, φ(0) = 0, φ(1) = −1 et φ(2) = 0. Quel est l'ensemble de définition de la fonction x ↦ √(φ(x)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℝ"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; 2]"
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; 0] ∪ [2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; 0[ ∪ ]2 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "√(φ(x)) existe si et seulement si φ(x) ≥ 0. Sur ]−∞ ; 1], φ décroît strictement et s'annule en 0 : φ(x) ≥ 0 exactement pour x ≤ 0. Sur [1 ; +∞[, φ croît strictement et s'annule en 2 : φ(x) ≥ 0 exactement pour x ≥ 2. L'ensemble de définition est ]−∞ ; 0] ∪ [2 ; +∞[ ✓. Le piège classique : recopier l'ensemble de définition de φ (ℝ) sans exiger que φ(x) soit dans le domaine de la racine ; prendre l'intervalle où φ est négative ; ou exclure les points où φ s'annule, alors que √0 existe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ]−∞ ; −2] ∪ [0 ; +∞[, on définit f par f(x) = √(x² + 2x), de courbe 𝒞. Quelle droite est asymptote à 𝒞 en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x + 1"
+        },
+        {
+          "id": "b",
+          "text": "y = x"
+        },
+        {
+          "id": "c",
+          "text": "y = x + 2"
+        },
+        {
+          "id": "d",
+          "text": "y = 2x + 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour x > 0, l'expression conjuguée donne f(x) − (x + 1) = (x² + 2x − (x + 1)²)/(√(x² + 2x) + x + 1) = −1/(√(x² + 2x) + x + 1), qui tend vers 0 quand x tend vers +∞ : la droite d'équation y = x + 1 est asymptote oblique à 𝒞 en +∞ ✓. Le piège classique : remplacer √(x² + 2x) par x, ce qui fait perdre la constante (on garde y = x) — on transforme l'expression entière avant de conclure ; ou, en calculant f(x) − x = 2x/(√(x² + 2x) + x), diviser par x au lieu de 2x au dénominateur (on trouve 2 au lieu de 1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction φ, continue sur ℝ, décroît strictement sur ]−∞ ; 1], où φ(−1) = 3 et φ(1) = −1, puis croît strictement sur [1 ; +∞[ en tendant vers 3 quand x tend vers +∞. Pour quels réels x l'expression G(x) = 1/√(3 − φ(x)) a-t-elle un sens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℝ"
+        },
+        {
+          "id": "b",
+          "text": "[−1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]−∞ ; −1["
+        },
+        {
+          "id": "d",
+          "text": "]−1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "G(x) existe si et seulement si 3 − φ(x) > 0 (une racine au dénominateur doit être strictement positive), soit φ(x) < 3. Sur ]−∞ ; 1], φ décroît strictement avec φ(−1) = 3 : φ(x) < 3 exactement pour −1 < x ≤ 1. Sur [1 ; +∞[, φ croît strictement vers sa limite 3 sans l'atteindre : φ(x) < 3 partout. L'ensemble de définition est ]−1 ; +∞[ ✓. Le piège classique : prendre pour domaine de la composée celui de φ (ℝ), sans exiger 3 − φ(x) > 0 ; garder x = −1, où le dénominateur s'annule ; ou retourner l'inégalité et garder la zone où φ(x) > 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction f : x ↦ √(x² + 2x) est définie, entre autres, sur ]−∞ ; −2]. Quand x tend vers −∞, vers quoi tend f(x) + x, et qu'en déduit-on pour la courbe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers −∞ ; la droite y = x + 1 est asymptote à la courbe",
+          "misconceptionTag": "math.num.racine-carre-sans-valeur-absolue"
+        },
+        {
+          "id": "b",
+          "text": "Vers −1 ; la droite y = −x − 1 est asymptote à la courbe"
+        },
+        {
+          "id": "c",
+          "text": "Vers 1 ; la droite y = −x + 1 est asymptote à la courbe"
+        },
+        {
+          "id": "d",
+          "text": "Vers 0 ; la droite y = −x est asymptote à la courbe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par l'expression conjuguée, f(x) + x = (x² + 2x − x²)/(f(x) − x) = 2x/(f(x) − x). Pour x < 0, √(x²) = |x| = −x, donc f(x) = −x√(1 + 2/x) et f(x) − x = −x(√(1 + 2/x) + 1) ; ainsi f(x) + x = 2x/(−x(√(1 + 2/x) + 1)) = −2/(√(1 + 2/x) + 1), qui tend vers −2/2 = −1. Alors f(x) − (−x − 1) = (f(x) + x) + 1 tend vers 0 : la droite d'équation y = −x − 1 est asymptote oblique en −∞ ✓. Le piège classique : écrire √(x²) = x pour x négatif (on obtient une droite qui descend, alors que f est positive) ; se tromper de signe sur la constante ; ou négliger la constante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]−∞ ; −2] ∪ [0 ; +∞[, on définit f par f(x) = √(x² + 2x). Pour tout entier n ≥ 1, l'équation f(x) = n admet une unique solution uₙ dans [0 ; +∞[. Quelle est l'expression de uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = n − 1"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = √(n² + 1) − 1 ou uₙ = −√(n² + 1) − 1",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = √(n² − 1) − 1"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = √(n² + 1) − 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; +∞[, f est continue et strictement croissante (x ↦ x² + 2x y est strictement croissante et positive, et la racine est strictement croissante), avec f(0) = 0 et f(x) qui tend vers +∞ : f réalise une bijection de [0 ; +∞[ sur [0 ; +∞[, d'où l'existence et l'unicité de uₙ. Ensuite f(uₙ) = n équivaut à uₙ² + 2uₙ = n², soit (uₙ + 1)² = n² + 1 ; comme uₙ + 1 > 0, uₙ + 1 = √(n² + 1) et uₙ = √(n² + 1) − 1 ✓. Le piège classique : garder la racine négative, exclue par la condition uₙ ≥ 0 ; mal compléter le carré (x² + 2x = (x + 1)² − 1) ; ou remplacer f(x) par une expression approchée au lieu de résoudre l'équation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur ]−∞ ; −2] ∪ [0 ; +∞[, on définit f par f(x) = √(x² + 2x). Pour tout entier n ≥ 1, on note uₙ l'unique solution dans [0 ; +∞[ de l'équation f(x) = n. Quelle est la limite de uₙ − n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De f(uₙ) = n on tire uₙ² + 2uₙ = n², avec uₙ > 0. D'une part n² > uₙ², d'autre part n² < uₙ² + 2uₙ + 1 = (uₙ + 1)² : donc n − 1 < uₙ < n. Ensuite n² − uₙ² = 2uₙ, soit (n − uₙ)(n + uₙ) = 2uₙ, d'où n − uₙ = 2uₙ/(n + uₙ). Avec n − 1 < uₙ < n, ce quotient est compris entre (2n − 2)/(2n) et 2n/(2n − 1), deux suites qui tendent vers 1 : par les gendarmes, n − uₙ tend vers 1, donc uₙ − n tend vers −1 ✓. Le piège classique : conclure que uₙ − n tend vers 0 parce que uₙ et n « se ressemblent » ; ou traiter la forme ∞ − ∞ comme un infini, alors qu'elle est indéterminée et doit être transformée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une fonction φ, continue sur ℝ, a pour tableau de variations : φ est strictement décroissante sur ]−∞ ; 1] et strictement croissante sur [1 ; +∞[ ; φ(x) tend vers +∞ quand x tend vers −∞ et vers 3 quand x tend vers +∞ ; enfin φ(−1) = 3, φ(0) = 0, φ(1) = −1 et φ(2) = 0. Pour tout entier n ≥ 1, uₙ désigne l'unique solution positive de l'équation √(x² + 2x) = n. Quelle est la limite de la suite Vₙ = φ(uₙ/n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De uₙ² + 2uₙ = n² avec uₙ > 0, on tire uₙ² < n² < (uₙ + 1)², donc n − 1 < uₙ < n, puis 1 − 1/n < uₙ/n < 1 : par les gendarmes, uₙ/n tend vers 1. Comme φ est continue en 1, la suite Vₙ = φ(uₙ/n) tend vers φ(1) = −1 ✓. Le piège classique : s'arrêter à la limite de uₙ/n, qui n'est qu'un résultat intermédiaire ; ou prendre la limite de φ en +∞ parce que n tend vers +∞, alors que c'est la limite de uₙ/n qui compte.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Restes modulo 3 et 4, différence de deux carrés et équation 3ˣ + 7 = 2ʸ",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Pour tout entier naturel n, quel est le reste de 2ⁿ dans la division euclidienne par 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 si n est pair, 2 si n est impair"
+        },
+        {
+          "id": "b",
+          "text": "2 si n est pair, 1 si n est impair"
+        },
+        {
+          "id": "c",
+          "text": "1 si n est multiple de 3, 2 sinon"
+        },
+        {
+          "id": "d",
+          "text": "0, 2 ou 1 selon que n est congru à 0, 1 ou 2 modulo 3",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On a 2 ≡ −1 (mod 3), donc 2ⁿ ≡ (−1)ⁿ (mod 3) : le reste vaut 1 si n est pair et −1 ≡ 2 si n est impair. Vérification : 2² = 4 = 3 + 1 et 2³ = 8 = 6 + 2 ✓. Le piège courant : réduire l'exposant modulo 3, comme si 2³ ≡ 2⁰ ; or 2³ ≡ 2, pas 1 — l'exposant se réduit modulo la période, ici 2. Autre erreur : calculer le reste de 2n au lieu de celui de 2ⁿ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (E) l'équation suivante, où les inconnues x et y désignent des entiers naturels :\n3ˣ + 7 = 2ʸ\nDans le cas x ≥ 1, quelle information la réduction de (E) modulo 3 apporte-t-elle sur l'exposant y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2ʸ ≡ 2 (mod 3), donc y est impair"
+        },
+        {
+          "id": "b",
+          "text": "2ʸ ≡ 1 (mod 3), donc y est pair"
+        },
+        {
+          "id": "c",
+          "text": "2ʸ ≡ 1 (mod 3), donc y est multiple de 3"
+        },
+        {
+          "id": "d",
+          "text": "2y ≡ 1 (mod 3), donc y ≡ 2 (mod 3)",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x ≥ 1, 3ˣ ≡ 0 (mod 3), et 7 = 6 + 1 ≡ 1 (mod 3). L'équation donne donc 2ʸ ≡ 1 (mod 3). Comme 2 ≡ −1 (mod 3), 2ʸ ≡ (−1)ʸ, qui vaut 1 exactement quand y est pair. Vérification : 2² = 4 ≡ 1 et 2³ = 8 ≡ 2 (mod 3) ✓. Le piège courant : écrire 3ˣ ≡ 1 (mod 3) par réflexe, ce qui donne 2ʸ ≡ 2 et la conclusion fausse « y impair ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (E) l'équation suivante, où les inconnues x et y désignent des entiers naturels :\n3ˣ + 7 = 2ʸ\nComme 3ˣ + 7 ≥ 8, l'exposant y vaut au moins 3. Que fournit la réduction de (E) modulo 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3ˣ ≡ 3 (mod 4), donc x est impair"
+        },
+        {
+          "id": "b",
+          "text": "3ˣ ≡ 1 (mod 4), donc x est multiple de 4"
+        },
+        {
+          "id": "c",
+          "text": "3ˣ ≡ 1 (mod 4), donc x est multiple de 3"
+        },
+        {
+          "id": "d",
+          "text": "3ˣ ≡ 1 (mod 4), donc x est pair"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour y ≥ 3, 2ʸ est divisible par 4, donc 3ˣ + 7 ≡ 0 (mod 4), soit 3ˣ ≡ −7 (mod 4). Or −7 = −8 + 1 ≡ 1 (mod 4). Comme 3 ≡ −1 (mod 4), 3ˣ ≡ (−1)ˣ, qui vaut 1 exactement quand x est pair. Vérification : 3² = 9 = 8 + 1 ≡ 1 et 3³ = 27 = 24 + 3 ≡ 3 (mod 4) ✓ — ce dernier calcul montre aussi qu'on ne peut pas appliquer Fermat avec 4, qui n'est pas premier. Le piège courant : faire passer 7 de l'autre côté sans changer son signe, d'où 3ˣ ≡ 3 et « x impair ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (E) l'équation suivante, où les inconnues x et y désignent des entiers naturels :\n3ˣ + 7 = 2ʸ\nDans le cas x ≥ 1, les réductions modulo 3 et modulo 4 ont montré que x et y sont pairs : x = 2k et y = 2m, avec k et m entiers naturels non nuls. Quel système vérifient alors k et m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2ᵐ − 3ᵏ = 7 et 2ᵐ + 3ᵏ = 1"
+        },
+        {
+          "id": "b",
+          "text": "2ᵐ − 3ᵏ = −1 et 2ᵐ + 3ᵏ = −7"
+        },
+        {
+          "id": "c",
+          "text": "2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7"
+        },
+        {
+          "id": "d",
+          "text": "2ᵏ − 3ᵐ = 1 et 2ᵏ + 3ᵐ = 7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation s'écrit 2²ᵐ − 3²ᵏ = 7, c'est-à-dire, par la différence de deux carrés, (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 7. Le facteur 2ᵐ + 3ᵏ est strictement positif, donc 2ᵐ − 3ᵏ l'est aussi ; et 7 est premier, ses seuls diviseurs positifs sont 1 et 7. Comme 2ᵐ + 3ᵏ > 2ᵐ − 3ᵏ, on obtient 2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7. Vérification : (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 2²ᵐ − 3²ᵏ ✓. Le piège courant : garder la paire de diviseurs négatifs, exclue par le signe du facteur 2ᵐ + 3ᵏ, ou associer 7 au plus petit facteur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec x = 2k et y = 2m, où k et m sont des entiers naturels non nuls, on est ramené au système suivant :\n2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7\nQuel couple (x, y) en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "(2, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2, 4)"
+        },
+        {
+          "id": "d",
+          "text": "(4, 2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En additionnant les deux équations, 2 × 2ᵐ = 8, donc 2ᵐ = 4 et m = 2 ; en les soustrayant, 2 × 3ᵏ = 6, donc 3ᵏ = 3 et k = 1. On revient aux inconnues : x = 2k = 2 et y = 2m = 4, d'où le couple (2, 4). Vérification : 3² + 7 = 9 + 7 = 16 = 2⁴ ✓. Le piège courant : s'arrêter au couple (k, m) = (1, 2) sans revenir à x = 2k et y = 2m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (E) l'équation suivante, où les inconnues x et y désignent des entiers naturels :\n3ˣ + 7 = 2ʸ\nLe raisonnement modulo 3, qui impose à y d'être pair, suppose x ≥ 1. Que donne (E) dans le cas exclu x = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2ʸ = 7, sans solution entière, car 3⁰ = 0",
+          "misconceptionTag": "math.num.puissance-zero-vaut-zero"
+        },
+        {
+          "id": "b",
+          "text": "2ʸ = 8, d'où y = 3 et le couple (0, 3)"
+        },
+        {
+          "id": "c",
+          "text": "2ʸ = 10, sans solution entière, car 3⁰ = 3"
+        },
+        {
+          "id": "d",
+          "text": "2ʸ = 8, mais y = 3 est impair : x = 0 ne donne aucun couple"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x = 0, 3⁰ = 1, donc (E) devient 1 + 7 = 2ʸ, soit 2ʸ = 8 = 2³ et y = 3 : le couple (0, 3) convient. Vérification : 3⁰ + 7 = 1 + 7 = 8 = 2³ ✓. Le piège courant : appliquer à ce cas la conclusion « y pair », alors qu'elle venait de 3ˣ ≡ 0 (mod 3), faux pour x = 0 puisque 3⁰ = 1 ≡ 1 (mod 3). Le cas exclu d'une réduction modulaire se traite toujours à part.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (E) l'équation suivante, où les inconnues x et y désignent des entiers naturels :\n3ˣ + 7 = 2ʸ\nQuel est l'ensemble S des solutions de (E) dans ℕ × ℕ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(2, 4)}"
+        },
+        {
+          "id": "b",
+          "text": "{(0, 3)}"
+        },
+        {
+          "id": "c",
+          "text": "{(0, 3) ; (2, 4)}"
+        },
+        {
+          "id": "d",
+          "text": "{(0, 3) ; (1, 2)}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si x = 0, (E) donne 2ʸ = 8, d'où le couple (0, 3). Si x ≥ 1, la réduction modulo 3 rend y pair et la réduction modulo 4 rend x pair ; avec x = 2k et y = 2m, (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 7 impose 2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7, d'où m = 2, k = 1 et le couple (2, 4). Vérification : 1 + 7 = 8 = 2³ et 9 + 7 = 16 = 2⁴ ✓. L'ensemble des solutions est {(0, 3) ; (2, 4)}. Le piège courant : oublier le cas x = 0, que la réduction modulo 3 laissait de côté, et ne garder que (2, 4).",
+      "difficulty": 3
+    }
+  ]
+}

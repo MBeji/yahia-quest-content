@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : famille xⁿe^(−x²), relation de récurrence, aire entre deux courbes et fonction définie par une intégrale",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Pour tout entier n ≥ 1, on considère la fonction fₙ définie sur [0 ; +∞[ par fₙ(x) = xⁿ e^(−x²), de courbe Cₙ. En quel réel fₙ atteint-elle son maximum sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = n/2"
+        },
+        {
+          "id": "b",
+          "text": "x = √n"
+        },
+        {
+          "id": "c",
+          "text": "x = √(2/n)"
+        },
+        {
+          "id": "d",
+          "text": "x = √(n/2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "fₙ′(x) = n xⁿ⁻¹ e^(−x²) + xⁿ × (−2x) e^(−x²) = xⁿ⁻¹ e^(−x²)(n − 2x²). Sur ]0 ; +∞[, xⁿ⁻¹ e^(−x²) > 0, donc fₙ′(x) a le signe de n − 2x² : positif pour x < √(n/2), négatif ensuite. fₙ est croissante puis décroissante : son maximum est atteint en x = √(n/2) ✓. Contrôle pour n = 2 : f₂′(x) = 2x e^(−x²)(1 − x²) s'annule en 1 = √(2/2). Le piège courant : oublier le facteur 2 de la dérivée de −x², d'où √n ; s'arrêter à x² = n/2 sans prendre la racine ; ou résoudre 2x² = n en x² = 2/n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, fₙ(x) = xⁿ e^(−x²) sur [0 ; +∞[, de courbe Cₙ. Quelle est la position relative des courbes Cₙ et Cₙ₊₁ sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cₙ₊₁ est au-dessus de Cₙ sur ]0 ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Cₙ₊₁ est au-dessous de Cₙ sur ]0 ; 1[ et au-dessus sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Cₙ₊₁ est au-dessous de Cₙ sur tout l'intervalle ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Cₙ₊₁ est au-dessous de Cₙ sur ]0 ; 1/√2[ et au-dessus sur ]1/√2 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On étudie le signe de la différence : fₙ₊₁(x) − fₙ(x) = xⁿ e^(−x²)(x − 1). Sur ]0 ; +∞[, xⁿ e^(−x²) > 0, donc la différence a le signe de x − 1 : négative sur ]0 ; 1[, positive sur ]1 ; +∞[. Cₙ₊₁ est au-dessous de Cₙ sur ]0 ; 1[ et au-dessus sur ]1 ; +∞[ ✓ ; toutes les courbes passent par le point (1 ; e^(−1)). Le piège courant : croire qu'une puissance plus grande donne toujours un nombre plus grand, alors que xⁿ⁺¹ < xⁿ pour 0 < x < 1 ; ou croire que le facteur e^(−x²) commun change la position. Le réel 1/√2 est l'abscisse du maximum de f₁, sans rapport avec la position des courbes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose Iₙ = ∫ de 0 à 1 de x^(2n+1) e^(−x²) dx. Pour relier Iₙ₊₁ à Iₙ, on intègre par parties avec u(x) = x^(2n+2) et v(x) = −e^(−x²)/2. Quelles hypothèses sur u et v le théorème d'intégration par parties exige-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u et v dérivables sur [0 ; 1], avec u et v bornées sur [0 ; 1]"
+        },
+        {
+          "id": "b",
+          "text": "u et v dérivables sur [0 ; 1], avec u′ et v′ continues sur [0 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "u et v continues sur [0 ; 1], avec u′ et v′ bornées sur [0 ; 1]"
+        },
+        {
+          "id": "d",
+          "text": "u et v dérivables sur [0 ; 1], avec u′ et v′ strictement positives"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le théorème s'énonce : si u et v sont dérivables sur [a ; b] et si leurs dérivées u′ et v′ sont continues sur [a ; b], alors ∫ de a à b de u v′ = [u v] de a à b − ∫ de a à b de u′ v. La continuité des dérivées est indispensable : la démonstration intègre (uv)′ = u′v + uv′, et l'intégrale n'est définie ici que pour des fonctions continues. Ici u′(x) = (2n + 2)x^(2n+1) et v′(x) = x e^(−x²) sont continues sur [0 ; 1] ✓. Le piège courant : se contenter de la dérivabilité de u et v, en oubliant de vérifier la continuité des dérivées avant de conclure. Le signe des dérivées n'intervient pas dans le théorème, et des fonctions continues à dérivées bornées ne suffisent pas non plus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose Iₙ = ∫ de 0 à 1 de x^(2n+1) e^(−x²) dx. En intégrant Iₙ₊₁ par parties avec u(x) = x^(2n+2) et v′(x) = x e^(−x²), quelle relation obtient-on pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iₙ₊₁ = (n + 1)Iₙ + 1/(2e)"
+        },
+        {
+          "id": "b",
+          "text": "Iₙ₊₁ = 2(n + 1)Iₙ − 1/e"
+        },
+        {
+          "id": "c",
+          "text": "Iₙ₊₁ = (n + 1)Iₙ − 1/(2e)"
+        },
+        {
+          "id": "d",
+          "text": "Iₙ₊₁ = (2n + 1)Iₙ − 1/(2e)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u et v sont dérivables, de dérivées continues sur [0 ; 1] : u′(x) = (2n + 2)x^(2n+1) et v(x) = −e^(−x²)/2. Alors Iₙ₊₁ = [−x^(2n+2) e^(−x²)/2] de 0 à 1 + ∫ de 0 à 1 de (2n + 2)x^(2n+1) e^(−x²)/2 dx = −1/(2e) + (n + 1)Iₙ ✓. Au crochet, la borne 0 donne 0 et la borne 1 donne −e^(−1)/2 = −1/(2e). Le piège courant : oublier le 1/2 de v, d'où 2(n + 1)Iₙ − 1/e ; se tromper de signe sur le crochet ; ou dériver x^(2n+2) en (2n + 1)x^(2n+1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, fₙ(x) = xⁿ e^(−x²) sur [0 ; +∞[, de courbe Cₙ dans un repère orthonormé. On admet que Iₖ = ∫ de 0 à 1 de x^(2k+1) e^(−x²) dx vérifie Iₖ₊₁ = (k + 1)Iₖ − 1/(2e) pour tout entier naturel k. Quelle est l'aire, en unités d'aire, du domaine limité par C₁, C₅ et les droites d'équations x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/e − 1"
+        },
+        {
+          "id": "b",
+          "text": "1/2 − 1/(2e)"
+        },
+        {
+          "id": "c",
+          "text": "3/2 − 3/e"
+        },
+        {
+          "id": "d",
+          "text": "2/e − 1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; 1], f₁(x) − f₅(x) = x(1 − x⁴)e^(−x²) ≥ 0 : C₁ est au-dessus de C₅ et l'aire vaut ∫ de 0 à 1 de (f₁ − f₅) = I₀ − I₂, car f₁(x) = x e^(−x²) et f₅(x) = x⁵ e^(−x²). D'abord I₀ = [−e^(−x²)/2] de 0 à 1 = 1/2 − 1/(2e). La relation avec k = 0 donne I₁ = I₀ − 1/(2e) = 1/2 − 1/e, puis avec k = 1, I₂ = 2I₁ − 1/(2e) = 1 − 5/(2e). L'aire vaut (1/2 − 1/(2e)) − (1 − 5/(2e)) = 2/e − 1/2 ≈ 0,24 u.a ✓. Le piège courant : appliquer la relation avec le mauvais indice (I₂ = 3I₁ − 1/(2e), d'où 3/e − 1) ; additionner les deux intégrales au lieu de les soustraire (3/2 − 3/e) ; ou oublier C₅ et ne garder que l'aire sous C₁ (1/2 − 1/(2e)).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, Iₙ = ∫ de 0 à 1 de x^(2n+1) e^(−x²) dx, et Iₙ₊₁ = (n + 1)Iₙ − 1/(2e). Quelle est la limite de la suite (n Iₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1/(2e)"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "1/(2e) − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [0 ; 1], 0 ≤ x^(2n+1) e^(−x²) ≤ x^(2n+1), donc 0 ≤ Iₙ ≤ 1/(2n + 2) : Iₙ → 0, et aussi Iₙ₊₁ → 0. La relation donne (n + 1)Iₙ = Iₙ₊₁ + 1/(2e), qui tend vers 1/(2e). Enfin n Iₙ = (n + 1)Iₙ − Iₙ tend vers 1/(2e) − 0 = 1/(2e) ✓. Le piège courant : conclure n Iₙ → 0 parce que Iₙ → 0, alors que n → +∞ (forme « ∞ × 0 ») ; ou passer à la limite dans l'encadrement e^(−1)/(2n + 2) ≤ Iₙ ≤ 1/(2n + 2), qui donne seulement 1/(2e) ≤ lim ≤ 1/2, et retenir le majorant 1/2. Écrire n Iₙ = (n + 1)Iₙ − 1, comme si l'écart entre (n + 1)Iₙ et n Iₙ valait 1 au lieu de Iₙ, mène à 1/(2e) − 1, un nombre négatif alors que n Iₙ ≥ 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout réel x, on pose Φ(x) = ∫ de x à x + 1 de e^(−t²) dt. Quelles sont les variations de Φ sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Φ décroissante sur ]−∞ ; −1/2], puis croissante sur [−1/2 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Φ croissante sur ]−∞ ; 0], puis décroissante sur [0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Φ croissante sur ]−∞ ; −1/2], puis décroissante sur [−1/2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Φ croissante sur ]−∞ ; 1/2], puis décroissante sur [1/2 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction t ↦ e^(−t²) est continue sur ℝ : c'est ce qui permet d'affirmer que G(x) = ∫ de 0 à x de e^(−t²) dt est dérivable, de dérivée G′(x) = e^(−x²). Comme Φ(x) = G(x + 1) − G(x), Φ′(x) = e^(−(x+1)²) − e^(−x²). Par stricte croissance de exp : Φ′(x) > 0 ⟺ (x + 1)² < x² ⟺ 2x + 1 < 0 ⟺ x < −1/2. Φ est croissante sur ]−∞ ; −1/2] et décroissante sur [−1/2 ; +∞[ ✓, avec un maximum en −1/2, où l'intervalle [−1/2 ; 1/2] est centré en 0. Le piège courant : écrire Φ′(x) = e^(−x²) − e^(−(x+1)²) en inversant les bornes, ce qui renverse les variations ; donner à Φ les variations de son intégrande t ↦ e^(−t²) ; ou résoudre 2x + 1 < 0 en x < 1/2.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : équations en puissances modulo un premier, petit théorème de Fermat et cas d'un premier quelconque",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Soit x un entier non multiple de 31 (31 est premier). À quoi x^61 est-il congru modulo 31 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        },
+        {
+          "id": "c",
+          "text": "x²"
+        },
+        {
+          "id": "d",
+          "text": "x³"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par le petit théorème de Fermat, x^30 ≡ 1 (mod 31) puisque 31 ne divise pas x. Or 61 = 2 × 30 + 1, donc x^61 = (x^30)² × x ≡ 1² × x = x (mod 31). Contrôle avec x = 2 : 2^5 = 32 ≡ 1, donc 2^60 ≡ 1 et 2^61 ≡ 2 ✓. Les pièges : réduire l'exposant modulo 31 (61 ≡ 30, d'où « 1 ») au lieu de modulo 30 ; confondre x^30 ≡ 1 avec x^31 ≡ x, ce qui donne (x)² × x = x³, ou x^31 × x^30 ≡ x × x = x².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sachant que 5³ = 125, quel entier r de {0, 1, …, 30} vérifie 5^2027 ≡ r (mod 31) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "125 = 4 × 31 + 1, donc 5³ ≡ 1 (mod 31) : les puissances de 5 se répètent tous les 3 crans. Comme 2027 = 3 × 675 + 2, 5^2027 = (5³)^675 × 5² ≡ 25 (mod 31). Le reste est 25. Contrôle : 25 = 31 − 6 et 0 ≤ 25 < 31 ✓. Les pièges : réduire l'exposant modulo 31 (2027 = 31 × 65 + 12), puis donner ce 12 comme reste ou calculer 5^12 ≡ 1 ; croire 5³ ≡ −1 (mod 31), ce qui donne −25 ≡ 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère dans ℤ l'équation x^61 ≡ 25 (mod 31), où 31 est premier. Quel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ensemble vide"
+        },
+        {
+          "id": "b",
+          "text": "{25 + 30k, k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{25 + 31k, k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{31k, k ∈ ℤ} ∪ {25 + 31k, k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si 31 divise x, alors x^61 ≡ 0, et 0 n'est pas congru à 25 : aucun multiple de 31 ne convient. Si 31 ne divise pas x, Fermat donne x^30 ≡ 1, donc x^61 = (x^30)² × x ≡ x, et l'équation devient x ≡ 25 (mod 31). Réciproquement, 25 n'est pas multiple de 31, donc 25^61 ≡ 25 ✓. Les solutions sont les 25 + 31k, k ∈ ℤ. Le piège classique est d'écrire x^61 ≡ 1, ce qui mène à 1 ≡ 25 et à un ensemble vide ; écrire le module 30 confond l'exposant de Fermat et le module ; garder les multiples de 31 sans les tester revient à oublier le cas 31 | x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit p un nombre premier. Pour quels entiers x a-t-on x^(2p−1) ≡ x (mod p) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les entiers x non multiples de p seulement"
+        },
+        {
+          "id": "b",
+          "text": "Tous les entiers x"
+        },
+        {
+          "id": "c",
+          "text": "Les multiples de p seulement"
+        },
+        {
+          "id": "d",
+          "text": "Les entiers x tels que x ≡ 1 ou x ≡ −1 (mod p)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si p divise x, les deux membres sont congrus à 0. Si p ne divise pas x, Fermat donne x^(p−1) ≡ 1, et 2p − 1 = 2(p − 1) + 1, donc x^(2p−1) = (x^(p−1))² × x ≡ x. La congruence est donc vraie pour tout entier x. Contrôle avec p = 5 : 2^9 = 512 = 5 × 102 + 2 ≡ 2 ✓ et 10^9 ≡ 0 ≡ 10 ✓. Le piège classique est d'oublier le cas p | x, qui marche aussi, et de restreindre la conclusion aux x premiers avec p ; ne garder que ±1 confond avec la congruence x² ≡ 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le module 9 n'est pas premier, et la formule de Fermat ne s'y applique pas. Quel entier r de {0, 1, …, 8} vérifie 2^17 ≡ r (mod 9) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On cherche la période : 2³ = 8 ≡ −1 (mod 9), donc 2⁶ ≡ 1. Comme 17 = 6 × 2 + 5, 2^17 ≡ 2⁵ = 32 = 3 × 9 + 5 ≡ 5 (mod 9). Contrôle direct : 2^17 = 131072, dont la somme des chiffres vaut 14, et 14 ≡ 5 (mod 9) ✓. Le piège classique est d'appliquer la formule x^(2p−1) ≡ x, valable pour p premier, au module 9 : on trouverait 2. Réduire l'exposant modulo 9 (17 ≡ 8, puis 2⁸ ≡ 4) est faux, et écrire 2^17 = (2³)⁵ × 2² ≡ −1 en oubliant le facteur 2² donne 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre 31 est premier. Pour quels entiers relatifs x le nombre x^61 − 25x est-il divisible par 31 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ensemble vide"
+        },
+        {
+          "id": "b",
+          "text": "{30k, k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{31k, k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "ℤ tout entier"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si 31 divise x, les deux membres sont congrus à 0 : x convient. Si 31 ne divise pas x, Fermat donne x^61 ≡ x, donc x ≡ 25x, soit 24x ≡ 0 (mod 31) ; comme 31 est premier et ne divise pas 24, le lemme de Gauss impose 31 | x, ce qui contredit l'hypothèse. Les solutions sont exactement les multiples de 31. Contrôle : x = 1 donne 1 ≢ 25 ✓ (exclu) et x = 31 donne 0 ≡ 0 ✓. Le piège classique est de simplifier par x sans vérifier que x est premier avec 31 : on obtient x^60 ≡ 25, puis 1 ≡ 25, et l'on conclut à tort à l'ensemble vide. Croire que 24x ≡ 0 est toujours vrai mène à ℤ, et le module 30 confond exposant et module.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit p un nombre premier et a un entier tel que a ≢ 1 (mod p). Quel est l'ensemble des solutions dans ℤ de l'équation x^(2p−1) ≡ ax (mod p) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ensemble vide"
+        },
+        {
+          "id": "b",
+          "text": "Les multiples de p"
+        },
+        {
+          "id": "c",
+          "text": "Les entiers non multiples de p"
+        },
+        {
+          "id": "d",
+          "text": "ℤ tout entier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les multiples de p conviennent : les deux membres sont congrus à 0. Si p ne divise pas x, x^(2p−1) ≡ x par Fermat, donc (a − 1)x ≡ 0 (mod p) ; p est premier et ne divise pas x, donc p ∧ x = 1, et le lemme de Gauss donne p | a − 1, ce qui contredit a ≢ 1 (mod p). Les solutions sont donc les multiples de p. Contrôle avec p = 3 et a = 2 : x⁵ ≡ 2x (mod 3) est vrai pour x = 0, faux pour x = 1 (1 ≢ 2) et pour x = 2 (32 ≡ 2 alors que 4 ≡ 1) ✓. Le piège classique est de diviser par x sans s'assurer que x est premier avec p, ce qui fait disparaître la solution x ≡ 0 et conduit à l'ensemble vide ; inverser les deux cas donne « les non-multiples de p ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit p un nombre premier impair. Pour quelles valeurs de l'entier a l'équation x^(2p−1) ≡ ax (mod p) est-elle vérifiée par tous les entiers x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour a ≡ 0 (mod p)"
+        },
+        {
+          "id": "b",
+          "text": "Pour a ≡ 1 (mod p)"
+        },
+        {
+          "id": "c",
+          "text": "Pour a ≡ −1 (mod p)"
+        },
+        {
+          "id": "d",
+          "text": "Pour a ≡ 1 (mod p − 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x = 1, l'équation impose 1 ≡ a (mod p) : la condition a ≡ 1 (mod p) est nécessaire. Elle est suffisante : si a ≡ 1, l'équation devient x^(2p−1) ≡ x, vraie pour tout x (si p | x les deux membres sont nuls, sinon Fermat donne x^(2p−2) ≡ 1). Contrôle avec p = 3 et a = 4 : x⁵ ≡ 4x ≡ x (mod 3) pour x = 0, 1, 2, car 2⁵ = 32 ≡ 2 ✓. Le piège classique est de confondre le module p, où vit a, avec l'exposant p − 1 de Fermat ; a ≡ 0 ne marche pas (x = 1 donne 1 ≡ 0), ni a ≡ −1 (1 ≡ −1 est faux modulo un premier impair).",
+      "difficulty": 3
+    }
+  ]
+}

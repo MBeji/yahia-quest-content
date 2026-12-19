@@ -1,0 +1,203 @@
+{
+  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : déplacement envoyant un segment sur un autre, centre, barycentre, composée et antidéplacement associé",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. Quelle est la nature de f ?\n\n<svg viewBox=\"0 0 300 220\"><path d=\"M30 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M70 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M110 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M150 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M190 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M230 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M270 200 V40\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M30 200 H270\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M30 160 H270\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M30 120 H270\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M30 80 H270\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M30 40 H270\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M30 160 H280\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M110 200 V30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M280 160 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M110 30 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><text x=\"147\" y=\"176\" font-size=\"11\" fill=\"#475569\">1</text><text x=\"98\" y=\"124\" font-size=\"11\" fill=\"#475569\">1</text><text x=\"98\" y=\"176\" font-size=\"11\" fill=\"#475569\">O</text><path d=\"M150 160 H230\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><path d=\"M70 80 V160\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/><g fill=\"#0f172a\"><circle cx=\"150\" cy=\"160\" r=\"4\"/><circle cx=\"230\" cy=\"160\" r=\"4\"/><circle cx=\"70\" cy=\"80\" r=\"4\"/><circle cx=\"70\" cy=\"160\" r=\"4\"/></g><text x=\"152\" y=\"152\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"232\" y=\"152\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"54\" y=\"76\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"54\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "une rotation d'angle π/2"
+        },
+        {
+          "id": "b",
+          "text": "une rotation d'angle −π/2"
+        },
+        {
+          "id": "c",
+          "text": "une rotation d'angle π"
+        },
+        {
+          "id": "d",
+          "text": "la translation de vecteur AC⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'angle d'un déplacement se lit entre un vecteur et son image : (AB⃗, CD⃗), avec AB⃗ = (2 ; 0) et CD⃗ = (0 ; −2). On passe de la direction de u⃗ à celle de −v⃗ par un quart de tour indirect : l'angle vaut −π/2 ✓. Comme −π/2 ≢ 0 [2π], f est une rotation d'angle −π/2. Piège classique : mesurer l'angle dans le mauvais sens, de CD⃗ vers AB⃗, ce qui donne π/2. Autres erreurs : lire l'angle entre AB⃗ et AD⃗, le vecteur qui joint A à l'image de B (on trouve π) ; conclure à une translation parce que f(A) = C, alors que AC⃗ et BD⃗ diffèrent : BD⃗ est horizontal, AC⃗ ne l'est pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. On sait que f est une rotation d'angle −π/2. Quelles sont les coordonnées de son centre Ω ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(−1 ; 0)"
+        },
+        {
+          "id": "c",
+          "text": "(−1 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(−2 ; 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le centre Ω est fixe par f, donc ΩA = ΩC et ΩB = ΩD. Il est sur la médiatrice de [BD], la droite d'équation x = 1 (le milieu de [BD] est (1 ; 0)), et sur la médiatrice de [AC], qui passe par le milieu (0 ; 1) de [AC] perpendiculairement à (AC), d'équation y = x + 1. D'où Ω(1 ; 2) ✓. Contrôle en complexes : f s'écrit z ↦ −iz + b, et f(1) = −1 + 2i donne b = −1 + 3i ; le centre a pour affixe b/(1 + i) = (−1 + 3i)(1 − i)/2 = 1 + 2i ✓. Piège classique : prendre l'angle +π/2 ; z ↦ iz + b avec f(A) = C conduit au centre (−1 ; 0). Autres erreurs : oublier de diviser b par 1 − a (on garde (−1 ; 3)) ; diviser par 1 − i au lieu de 1 + i (on trouve (−2 ; 1)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. Soit G le barycentre des points pondérés (A, 1) et (B, 3). Quelles sont les coordonnées du point f(G) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−1 ; 3/2)"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 7/2)"
+        },
+        {
+          "id": "c",
+          "text": "(−1 ; 1)"
+        },
+        {
+          "id": "d",
+          "text": "(−1 ; 1/2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une isométrie conserve le barycentre de deux points : f(G) est le barycentre de (f(A), 1) et (f(B), 3), c'est-à-dire de (C, 1) et (D, 3). Ses coordonnées sont ((−1) + 3 × (−1))/4 = −1 et (2 + 3 × 0)/4 = 1/2 : f(G) = (−1 ; 1/2) ✓. Contrôle par les distances : G((1 + 9)/4 ; 0) = (5/2 ; 0) est sur [AB] à la distance GB = 1/2 de B ; son image est sur [CD] à la distance 1/2 de D = f(B), et c'est bien le cas pour (−1 ; 1/2) ✓. Piège classique : échanger les coefficients, ce qui donne le barycentre de (C, 3) et (D, 1), (−1 ; 3/2). Autres erreurs : prendre le milieu de [CD], (−1 ; 1) ; faire tourner G dans le sens direct autour du centre de f, ce qui donne (3 ; 7/2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. On sait que f est une rotation d'angle −π/2. Soit ρ la rotation de centre A et d'angle θ, avec θ ∈ ]−π ; π] et θ ≠ 0. Pour quelle valeur de θ la composée f∘ρ est-elle une translation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2"
+        },
+        {
+          "id": "b",
+          "text": "−π/2"
+        },
+        {
+          "id": "c",
+          "text": "π"
+        },
+        {
+          "id": "d",
+          "text": "π/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f∘ρ est un déplacement d'angle −π/2 + θ. C'est une translation si et seulement si cet angle est nul modulo 2π : −π/2 + θ ≡ 0 [2π], soit θ ≡ π/2 [2π], donc θ = π/2 dans ]−π ; π] ✓. Contrôle : avec θ = π/2, l'angle total vaut −π/2 + π/2 = 0 ✓. Piège classique : recopier l'angle de f au lieu de le compenser ; avec θ = −π/2, l'angle total vaut −π et f∘ρ est une symétrie centrale. Autres erreurs : partir d'un angle de f mal lu, π, qui conduit à θ = π ; ou diviser l'angle par 2 comme pour une décomposition en symétries (π/4).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. Le déplacement f est une rotation d'angle −π/2, et ρ désigne la rotation de centre A et d'angle π/2, si bien que f∘ρ est une translation. Quel est le vecteur de cette translation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; −2)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+        },
+        {
+          "id": "c",
+          "text": "(−4 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(−1 ; 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un point et son image suffisent pour lire le vecteur d'une translation ; on choisit A, fixe par ρ : f∘ρ(A) = f(ρ(A)) = f(A) = C. Le vecteur est donc AC⃗ = (−1 − 1 ; 2 − 0) = (−2 ; 2) ✓. Contrôle : l'angle total vaut −π/2 + π/2 = 0, et le vecteur obtenu est non nul ✓. Piège classique : soustraire dans le mauvais ordre, les coordonnées de A moins celles de C, ce qui donne (2 ; −2). Autres erreurs : suivre B en oubliant ρ, car f(B) = D donne (−4 ; 0) alors que ρ déplace B ; diviser le vecteur par 2 comme pour une symétrie glissante (−1 ; 1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. On note g l'antidéplacement tel que g(A) = C et g(B) = D. Quelle est la nature de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une symétrie orthogonale"
+        },
+        {
+          "id": "b",
+          "text": "une rotation d'angle π/2"
+        },
+        {
+          "id": "c",
+          "text": "une translation"
+        },
+        {
+          "id": "d",
+          "text": "une symétrie glissante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un antidéplacement est une symétrie orthogonale s'il a un point fixe, une symétrie glissante sinon. Si g était la symétrie d'axe Δ, Δ serait à la fois la médiatrice de [AC] et celle de [BD] ; or la médiatrice de [BD] est verticale, puisque (BD) est horizontale, et celle de [AC] ne l'est pas, puisque (AC) n'est pas horizontale : ces deux droites sont distinctes, donc g n'est pas une symétrie orthogonale : c'est une symétrie glissante ✓. On peut aussi l'écrire g = f∘S_(AB), puisque S_(AB) fixe A et B. Piège classique : conclure à une symétrie orthogonale parce que AB = CD, sans vérifier qu'une même médiatrice convient aux deux couples. Autres erreurs : répondre « rotation » en prenant un antidéplacement pour un déplacement dont on changerait l'angle de signe ; répondre « translation », alors que seul un déplacement peut en être une.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. On note g l'antidéplacement tel que g(A) = C et g(B) = D. Quelle est la composée g∘g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "l'identité du plan"
+        },
+        {
+          "id": "b",
+          "text": "la translation de vecteur (4 ; −4)"
+        },
+        {
+          "id": "c",
+          "text": "une symétrie centrale"
+        },
+        {
+          "id": "d",
+          "text": "la translation de vecteur (−4 ; 4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un antidéplacement s'écrit z ↦ az̄ + b avec |a| = 1. De g(1) = −1 + 2i et g(3) = −1, on tire a + b = −1 + 2i et 3a + b = −1, d'où 2a = −2i, a = −i et b = −1 + 3i. Alors g∘g(z) = −i·conj(−iz̄ − 1 + 3i) − 1 + 3i = −i(iz − 1 − 3i) − 1 + 3i = z + i − 3 − 1 + 3i = z − 4 + 4i : g∘g est la translation de vecteur (−4 ; 4) ✓. Contrôle : g(C) = −i(−1 − 2i) − 1 + 3i = −3 + 4i, donc g∘g(A) = (−3 ; 4) = A + (−4 ; 4) ✓. Piège classique : croire g involutive, comme une symétrie orthogonale, et répondre l'identité. Autres erreurs : soustraire les coordonnées à l'envers ; confondre g∘g avec f∘f, qui est une rotation d'angle π.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; u⃗, v⃗) du plan, on considère les points A(1 ; 0), B(3 ; 0), C(−1 ; 2) et D(−1 ; 0), de sorte que AB = CD = 2, et l'on note f le déplacement tel que f(A) = C et f(B) = D. On note g l'antidéplacement tel que g(A) = C et g(B) = D. On admet que g est une symétrie glissante. Quel est son axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la médiatrice de [AC]"
+        },
+        {
+          "id": "b",
+          "text": "la droite (AC)"
+        },
+        {
+          "id": "c",
+          "text": "la droite (AB)"
+        },
+        {
+          "id": "d",
+          "text": "la droite joignant les milieux de [AB] et de [CD]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour une symétrie glissante, le milieu de [M g(M)] appartient toujours à l'axe. Le milieu de [A g(A)] = [AC] est (0 ; 1) ; celui de [B g(B)] = [BD] est (1 ; 0), c'est-à-dire A lui-même. L'axe passe donc par A et par le milieu de [AC] : c'est la droite (AC), d'équation x + y = 1 ✓. Contrôle : g(A) = C est encore sur cette droite, comme il se doit, puisque l'image d'un point de l'axe reste sur l'axe. Piège classique : associer A avec B et C avec D au lieu d'associer chaque point à son image (on obtient la droite des milieux de [AB] et de [CD]). Autres erreurs : prendre la médiatrice de [AC], axe d'une symétrie orthogonale qui enverrait A sur C ; garder l'axe (AB) de la symétrie S_(AB) qui intervient dans g = f∘S_(AB).",
+      "difficulty": 3
+    }
+  ]
+}

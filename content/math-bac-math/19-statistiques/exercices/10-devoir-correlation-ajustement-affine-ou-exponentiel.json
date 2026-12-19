@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Exercice de devoir ⭐⭐⭐ : Corrélation, droite de régression et ajustement par Z = ln Y — lequel retenir ?",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain ; X désigne le rang du jour de mesure. Les relevés sont :\nX = 1 : Y = 2 • X = 2 : Y = 4 • X = 3 : Y = 9 • X = 4 : Y = 12 • X = 5 : Y = 23.\n<svg viewBox=\"0 0 340 250\"><g stroke=\"#94a3b8\" stroke-width=\"1\" fill=\"none\"><path d=\"M50 177.5 H320 M50 140 H320 M50 102.5 H320 M50 65 H320\"/></g><path d=\"M50 215 H322\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M50 215 V30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><g stroke=\"#0f172a\" stroke-width=\"1.4\" fill=\"none\"><path d=\"M100 215 V220 M150 215 V220 M200 215 V220 M250 215 V220 M300 215 V220\"/></g><g fill=\"#0f172a\"><circle cx=\"100\" cy=\"200\" r=\"4.5\"/><circle cx=\"150\" cy=\"185\" r=\"4.5\"/><circle cx=\"200\" cy=\"147.5\" r=\"4.5\"/><circle cx=\"250\" cy=\"125\" r=\"4.5\"/><circle cx=\"300\" cy=\"42.5\" r=\"4.5\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"100\" y=\"233\" text-anchor=\"middle\" fill=\"#0f172a\">1</text><text x=\"150\" y=\"233\" text-anchor=\"middle\" fill=\"#0f172a\">2</text><text x=\"200\" y=\"233\" text-anchor=\"middle\" fill=\"#0f172a\">3</text><text x=\"250\" y=\"233\" text-anchor=\"middle\" fill=\"#0f172a\">4</text><text x=\"300\" y=\"233\" text-anchor=\"middle\" fill=\"#0f172a\">5</text><text x=\"34\" y=\"182.5\" text-anchor=\"middle\" fill=\"#0f172a\">5</text><text x=\"34\" y=\"145\" text-anchor=\"middle\" fill=\"#0f172a\">10</text><text x=\"34\" y=\"107.5\" text-anchor=\"middle\" fill=\"#0f172a\">15</text><text x=\"34\" y=\"70\" text-anchor=\"middle\" fill=\"#0f172a\">20</text><text x=\"330\" y=\"233\" text-anchor=\"middle\" fill=\"#0f172a\">x</text><text x=\"42\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\">y</text></g></svg>\nQuelle est la covariance cov(X, Y) de cette série double ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a X̄ = 15/5 = 3 et Ȳ = (2 + 4 + 9 + 12 + 23)/5 = 50/5 = 10. Puis Σxᵢyᵢ = 2 + 8 + 27 + 48 + 115 = 200, d'où cov(X, Y) = 200/5 − X̄·Ȳ = 40 − 3 × 10 = 10. Vérification par les écarts : les écarts de X valent −2 ; −1 ; 0 ; 1 ; 2 et ceux de Y valent −8 ; −6 ; −1 ; 2 ; 13, la somme des produits fait 16 + 6 + 0 + 2 + 26 = 50, et 50/5 = 10 ✓. Le piège courant : s'arrêter à la moyenne des produits, 40, sans retrancher X̄·Ȳ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain, X désignant le rang du jour de mesure, sur les jours 1 à 5. On admet que cov(X, Y) = 10, V(X) = 2 et V(Y) = 54,8. Que vaut le coefficient de corrélation linéaire ρ_XY, et que conclut-on sur un ajustement affine de Y en X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ρ_XY ≈ 0,912 : l'ajustement affine est justifié"
+        },
+        {
+          "id": "b",
+          "text": "ρ_XY ≈ 0,091 : l'ajustement affine n'est pas justifié"
+        },
+        {
+          "id": "c",
+          "text": "ρ_XY ≈ 0,955 : l'ajustement affine est justifié"
+        },
+        {
+          "id": "d",
+          "text": "ρ_XY ≈ 0,675 : l'ajustement affine n'est pas justifié"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par définition ρ_XY = cov(X, Y)/(σ_X σ_Y) = 10/√(2 × 54,8) = 10/√109,6 ≈ 10/10,469 ≈ 0,955. Comme 0,955 > √3/2 ≈ 0,866, l'ajustement affine de Y en X est justifié. Vérification par le carré : ρ² = 10²/(2 × 54,8) = 100/109,6 ≈ 0,912, et √0,912 ≈ 0,955 ✓. Le piège courant : s'arrêter à ce carré 0,912, ou diviser par le produit des variances au lieu du produit des écarts-types.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain, X désignant le rang du jour de mesure, sur les jours 1 à 5. On admet que X̄ = 3, Ȳ = 10, V(X) = 2 et cov(X, Y) = 10. Quelle est la droite de régression de Y en X obtenue par la méthode des moindres carrés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 5x + 5"
+        },
+        {
+          "id": "b",
+          "text": "y = 5x − 5"
+        },
+        {
+          "id": "c",
+          "text": "y = 7,07x − 11,21"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,182x + 9,45"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le coefficient directeur vaut a = cov(X, Y)/V(X) = 10/2 = 5, et b = Ȳ − aX̄ = 10 − 5 × 3 = −5 : la droite a pour équation y = 5x − 5. Vérification : elle passe par le point moyen G(3 ; 10), car 5 × 3 − 5 = 10 ✓. Le piège courant : diviser la covariance par σ_X ≈ 1,414 au lieu de σ_X² = V(X), ou par V(Y), qui sert à la droite de X en Y ; autre erreur, écrire b = aX̄ − Ȳ, ce qui change le signe de l'ordonnée à l'origine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain ; X désigne le rang du jour de mesure. On pose Z = ln Y ; les relevés, avec z = ln y arrondi à 10⁻³, sont :\nX = 1 : Y = 2, z = 0,693 • X = 2 : Y = 4, z = 1,386 • X = 3 : Y = 9, z = 2,197 • X = 4 : Y = 12, z = 2,485 • X = 5 : Y = 23, z = 3,135.\nOn donne Σxᵢzᵢ = 35,671, Z̄ = 1,9792, V(X) = 2 et V(Z) ≈ 0,7291. Que vaut le coefficient de corrélation linéaire ρ_XZ de la série (X, Z), arrondi à 10⁻³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,598"
+        },
+        {
+          "id": "b",
+          "text": "0,821"
+        },
+        {
+          "id": "c",
+          "text": "0,982"
+        },
+        {
+          "id": "d",
+          "text": "0,991"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "D'abord cov(X, Z) = Σxᵢzᵢ/5 − X̄·Z̄ = 35,671/5 − 3 × 1,9792 = 7,1342 − 5,9376 = 1,1966. Puis ρ_XZ = cov(X, Z)/(σ_X σ_Z) = 1,1966/√(2 × 0,7291) = 1,1966/√1,4582 ≈ 1,1966/1,2076 ≈ 0,991. Comme 0,991 > √3/2 ≈ 0,866, l'ajustement affine de Z en X est justifié. Vérification par le carré : 1,1966²/1,4582 ≈ 1,4319/1,4582 ≈ 0,982, et √0,982 ≈ 0,991 ✓. Le piège courant : rendre ce carré 0,982 comme coefficient, ou diviser par le produit des variances, ce qui donne 0,821.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain, X désignant le rang du jour de mesure, sur les jours 1 à 5. On pose Z = ln Y. On donne Σxᵢzᵢ = 35,671, Z̄ = 1,9792 et V(X) = 2, et l'on admet que l'ajustement affine de Z en X est justifié. On détermine la droite de régression de Z en X, coefficients arrondis à 10⁻³, puis on revient à Y. Quelle surface ce modèle prévoit-il au jour de rang 7, arrondie à l'unité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 cm²"
+        },
+        {
+          "id": "b",
+          "text": "12 cm²"
+        },
+        {
+          "id": "c",
+          "text": "66 cm²"
+        },
+        {
+          "id": "d",
+          "text": "79 cm²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On calcule cov(X, Z) = 35,671/5 − 3 × 1,9792 = 1,1966, puis a = 1,1966/2 ≈ 0,598 et b = 1,9792 − 0,5983 × 3 ≈ 0,184 : la droite est z = 0,598x + 0,184. Comme z = ln y, on revient à Y par l'exponentielle : y = e^(0,598x + 0,184). Pour x = 7, z = 4,186 + 0,184 = 4,370 et y = e^4,370 ≈ 79 cm². Vérification : la même formule au jour 5 donne e^3,174 ≈ 23,9, proche des 23 cm² observés ✓. Le piège courant : rendre z ≈ 4 sans revenir à Y, ou écrire e^(0,598x) + 0,184 au lieu de e^(0,598x + 0,184), ce qui donne environ 66.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain, X désignant le rang du jour de mesure. Deux ajustements sont possibles : un ajustement affine de Y en X, pour lequel ρ_XY ≈ 0,955, et un ajustement affine de Z = ln Y en X, pour lequel ρ_XZ ≈ 0,991, ramené ensuite à Y par l'exponentielle. Lequel faut-il retenir pour prévoir la surface, et sur quel critère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'un ou l'autre, car ρ_XY et ρ_XZ dépassent tous deux √3/2"
+        },
+        {
+          "id": "b",
+          "text": "L'ajustement affine, car la covariance de (X, Y) dépasse de loin celle de (X, Z)"
+        },
+        {
+          "id": "c",
+          "text": "L'ajustement exponentiel, car ρ_XZ est plus proche de 1 que ρ_XY"
+        },
+        {
+          "id": "d",
+          "text": "L'ajustement affine, car ρ_XY dépasse déjà √3/2 et la droite est plus simple"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le seuil √3/2 ≈ 0,866 dit seulement si un ajustement est acceptable ; il ne classe pas deux ajustements acceptables. Pour les départager, on compare les coefficients de corrélation des séries ajustées : ρ_XZ ≈ 0,991 est plus proche de 1 que ρ_XY ≈ 0,955, donc les points (xᵢ ; ln yᵢ) sont mieux alignés et l'ajustement exponentiel est le plus pertinent. Vérification : 1 − 0,991 = 0,009 < 1 − 0,955 = 0,045 ✓. Le piège courant : conclure « les deux se valent » parce que les deux coefficients franchissent le seuil, ou comparer les covariances, qui dépendent des unités et de l'échelle de Y.",
+      "difficulty": 3
+    }
+  ]
+}

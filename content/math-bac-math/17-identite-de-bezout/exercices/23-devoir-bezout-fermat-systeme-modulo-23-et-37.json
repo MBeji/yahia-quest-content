@@ -1,0 +1,178 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : identité de Bézout, petit théorème de Fermat et système de congruences modulo 23 et 37",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "Dans ℤ², on considère l'équation 23u − 37v = 1. On a 37 = 23 × 1 + 14, 23 = 14 × 1 + 9, 14 = 9 × 1 + 5, 9 = 5 × 1 + 4 et 5 = 4 × 1 + 1. Lequel de ces couples (u ; v) est solution de 23u − 37v = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−8 ; −5)"
+        },
+        {
+          "id": "b",
+          "text": "(−8 ; 5)"
+        },
+        {
+          "id": "c",
+          "text": "(−5 ; −8)"
+        },
+        {
+          "id": "d",
+          "text": "(8 ; 5)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le dernier reste non nul vaut 1, donc 23 ∧ 37 = 1 et l'équation a des solutions. En remontant les divisions, on obtient 23 × (−8) + 37 × 5 = 1, c'est-à-dire 23 × (−8) − 37 × (−5) = 1 : le couple (−8 ; −5) convient. Contrôle : 23 × (−8) = −184 et 37 × (−5) = −185, d'où −184 − (−185) = 1 ✓. Le piège classique est de s'arrêter à 23 × (−8) + 37 × 5 = 1 et de garder (−8 ; 5), qui résout 23u + 37v = 1 et donne ici 23 × (−8) − 37 × 5 = −369 ; le couple (8 ; 5) donne 184 − 185 = −1, et (−5 ; −8) échange les rôles de u et v.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Résoudre dans ℤ la congruence 5x ≡ 2 (mod 23).",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≡ 5 (mod 23)"
+        },
+        {
+          "id": "b",
+          "text": "x ≡ 10 (mod 23)"
+        },
+        {
+          "id": "c",
+          "text": "x ≡ 14 (mod 23)"
+        },
+        {
+          "id": "d",
+          "text": "x ≡ 18 (mod 23)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme 5 ∧ 23 = 1, 5 a un inverse modulo 23 : 5 × 14 = 70 = 3 × 23 + 1, donc 14 convient. En multipliant les deux membres par 14 : x ≡ 28 ≡ 5 (mod 23). Contrôle : 5 × 5 = 25 = 23 + 2 ✓. Les pièges : s'arrêter à l'inverse 14 sans multiplier par 2 ; multiplier par 5 au lieu de son inverse (on écrit x ≡ 2 × 5 = 10) ; prendre 9 pour inverse alors que 5 × 9 = 45 ≡ −1 (mod 23), ce qui donne x ≡ 18.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit x un entier. En utilisant le petit théorème de Fermat (37 est premier), à quelle condition sur x a-t-on x^37 + 4x ≡ 10 (mod 37) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≡ 2 (mod 37)"
+        },
+        {
+          "id": "b",
+          "text": "x ≡ 10 (mod 37)"
+        },
+        {
+          "id": "c",
+          "text": "x ≡ 30 (mod 37)"
+        },
+        {
+          "id": "d",
+          "text": "x ≡ 2 (mod 36)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour tout entier x, x^37 ≡ x (mod 37) : si 37 divise x, les deux membres sont nuls ; sinon x^36 ≡ 1 et x^37 = x^36 × x ≡ x. La congruence devient 5x ≡ 10 (mod 37), et comme 5 ∧ 37 = 1, on peut diviser par 5 (inverse de 5 : 15, car 75 = 2 × 37 + 1) : x ≡ 2 (mod 37). Contrôle : 2^37 + 8 ≡ 2 + 8 = 10 ✓. Le piège classique est d'écrire x^37 ≡ 1 en appliquant Fermat avec l'exposant p au lieu de p − 1 : on obtient 4x ≡ 9, soit x ≡ 30, faux. Écrire le module 36 confond l'exposant p − 1 et le module p.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche les entiers x tels que x ≡ 5 (mod 23) et x ≡ 2 (mod 37). On écrit x = 5 + 23u et x = 2 + 37v, avec u et v entiers. Quelle équation le couple (u ; v) vérifie-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "23u − 37v = −3"
+        },
+        {
+          "id": "b",
+          "text": "23u − 37v = 3"
+        },
+        {
+          "id": "c",
+          "text": "23u − 37v = 7"
+        },
+        {
+          "id": "d",
+          "text": "23u + 37v = −3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En égalant les deux écritures : 5 + 23u = 2 + 37v, donc 23u − 37v = 2 − 5 = −3. Contrôle : (5 + 23u) − (2 + 37v) = 3 + 23u − 37v, qui est nul exactement quand 23u − 37v = −3 ✓. Les pièges : faire passer 5 et 2 du mauvais côté (on trouve +3), additionner les restes (on trouve 7), ou perdre le signe de 37v en le changeant de membre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans ℤ², on considère l'équation 23u − 37v = −3, sachant que 23 × (−8) − 37 × (−5) = 1. Quel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(−8 + 37k ; −5 + 23k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(−13 + 23k ; −8 + 37k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(−13 + 37k ; −8 + 23k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(13 + 37k ; 8 + 23k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On multiplie l'identité par −3 : 23 × 24 − 37 × 15 = −3, donc (24 ; 15) est solution particulière ; (24 − 37 ; 15 − 23) = (−13 ; −8) l'est aussi. Si (u ; v) est solution, 23(u + 13) = 37(v + 8) ; comme 23 ∧ 37 = 1, Gauss donne 37 | u + 13, soit u = −13 + 37k, puis v = −8 + 23k. Contrôle avec k = 0 : 23 × (−13) − 37 × (−8) = −299 + 296 = −3 ✓. Le piège classique est d'oublier de multiplier le couple de Bézout par −3 : (−8 + 37k ; −5 + 23k) résout 23u − 37v = 1. Échanger les pas 23 et 37, ou perdre le signe (le couple (13 ; 8) donne +3), sont les deux autres erreurs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Résoudre dans ℤ le système { x ≡ 5 (mod 23) ; x ≡ 2 (mod 37) }, sachant qu'en écrivant x = 5 + 23u = 2 + 37v, les couples (u ; v) solutions sont les (24 + 37k ; 15 + 23k), k ∈ ℤ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ≡ 39 (mod 851)"
+        },
+        {
+          "id": "b",
+          "text": "x ≡ 511 (mod 851)"
+        },
+        {
+          "id": "c",
+          "text": "x ≡ 557 (mod 851)"
+        },
+        {
+          "id": "d",
+          "text": "x ≡ 672 (mod 851)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On remplace u dans x = 5 + 23u : x = 5 + 23(24 + 37k) = 557 + 851k, avec 851 = 23 × 37 (les modules sont premiers entre eux). Contrôle : 557 = 23 × 24 + 5 ✓ et 557 = 37 × 15 + 2 ✓. Le piège classique est de reporter la valeur de u dans l'autre écriture : 2 + 37 × 24 = 890 ≡ 39 (mod 851), qui ne laisse pas le reste 5 modulo 23. 672 vient du couple de Bézout non multiplié par −3 (u = −8), et 511 du système x ≡ 30 (mod 37) obtenu en écrivant x^37 ≡ 1 au lieu de x^37 ≡ x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Que peut-on dire du système { x ≡ 5 (mod 46) ; x ≡ 2 (mod 74) }, d'inconnue x ∈ ℤ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il admet des solutions, car 46 ∧ 74 = 1"
+        },
+        {
+          "id": "b",
+          "text": "Il admet des solutions modulo 1702, le PPCM de 46 et 74"
+        },
+        {
+          "id": "c",
+          "text": "Il n'a aucune solution : x serait impair et pair"
+        },
+        {
+          "id": "d",
+          "text": "Il admet des solutions, car 46u − 74v = −3 en admet dans ℤ²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici 46 ∧ 74 = 2 ≠ 1 : on ne peut plus appliquer la méthode des modules premiers entre eux. La première congruence donne x = 5 + 46t, impair ; la seconde x = 2 + 74s, pair : aucun entier n'est les deux à la fois. De même, 46u − 74v = −3 n'a pas de solution, car 2 ne divise pas −3. Contrôle : modulo 2, la première donne x ≡ 1 et la seconde x ≡ 0, ce qui est contradictoire ✓. Le piège classique est d'appliquer la méthode sans vérifier la condition de PGCD ou la compatibilité des restes : croire 46 ∧ 74 = 1, conclure modulo le PPCM sans test, ou résoudre 46u − 74v = −3 sans voir que 2 ne divise pas −3.",
+      "difficulty": 3
+    }
+  ]
+}

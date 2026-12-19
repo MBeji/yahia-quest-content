@@ -1,0 +1,202 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Équation à paramètre, angle orienté, transformation conjuguée et racines cubiques",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗) et θ est un réel de ]0 ; π[. On considère l'équation (E_θ) d'inconnue complexe z :\nz² − (2 + i√3)e^(iθ)z + (1 + i√3)e^(2iθ) = 0\nQuel est le discriminant Δ de (E_θ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = 3e^(2iθ)"
+        },
+        {
+          "id": "b",
+          "text": "Δ = −3e^(2iθ)"
+        },
+        {
+          "id": "c",
+          "text": "Δ = −3"
+        },
+        {
+          "id": "d",
+          "text": "Δ = 3i√3e^(2iθ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = b² − 4ac avec b = −(2 + i√3)e^(iθ), a = 1 et c = (1 + i√3)e^(2iθ). D'abord b² = (2 + i√3)²e^(2iθ) = (4 + 4i√3 − 3)e^(2iθ) = (1 + 4i√3)e^(2iθ), puis 4ac = (4 + 4i√3)e^(2iθ). Donc Δ = (1 + 4i√3 − 4 − 4i√3)e^(2iθ) = −3e^(2iθ) ✓. Le piège classique est d'écrire (i√3)² = +3 : on obtient (2 + i√3)² = 7 + 4i√3 et Δ = 3e^(2iθ). Oublier le facteur 4 de 4ac conduit à 3i√3e^(2iθ), et perdre le facteur commun e^(2iθ) donne −3, qui ne dépend plus de θ alors que les deux termes en dépendent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗) et θ est un réel de ]0 ; π[. On considère l'équation (E_θ) d'inconnue complexe z :\nz² − (2 + i√3)e^(iθ)z + (1 + i√3)e^(2iθ) = 0\nQuelles sont les solutions de (E_θ) dans ℂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{e^(iθ) ; (1 + i√3)e^(iθ)}"
+        },
+        {
+          "id": "b",
+          "text": "{2e^(iθ) ; (2 + 2i√3)e^(iθ)}"
+        },
+        {
+          "id": "c",
+          "text": "{−e^(iθ) ; −(1 + i√3)e^(iθ)}"
+        },
+        {
+          "id": "d",
+          "text": "{e^(iθ) ; (1 − i√3)e^(iθ)}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le discriminant vaut −3e^(2iθ), dont une racine carrée est δ = i√3e^(iθ) puisque (i√3)² = −3. Donc z = ((2 + i√3)e^(iθ) ± i√3e^(iθ))/2, soit e^(iθ) et (1 + i√3)e^(iθ). Contrôle par somme et produit : e^(iθ) + (1 + i√3)e^(iθ) = (2 + i√3)e^(iθ) ✓ et e^(iθ) × (1 + i√3)e^(iθ) = (1 + i√3)e^(2iθ) ✓. Pièges : diviser par a = 1 au lieu de 2a double les deux racines ; oublier le signe de −b donne les opposées ; changer le signe de la seule partie imaginaire de −b donne (1 − i√3)e^(iθ), dont la somme avec e^(iθ) ne vaut plus (2 + i√3)e^(iθ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗) et θ est un réel de ]0 ; π[. A et B sont les points d'affixes z_A = e^(iθ) et z_B = (1 + i√3)e^(iθ), solutions de l'équation z² − (2 + i√3)e^(iθ)z + (1 + i√3)e^(2iθ) = 0. Quelle est l'écriture exponentielle de z_B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2e^(i(θ + π/6))"
+        },
+        {
+          "id": "b",
+          "text": "4e^(i(θ + π/3))"
+        },
+        {
+          "id": "c",
+          "text": "2e^(i(θ + π/3))"
+        },
+        {
+          "id": "d",
+          "text": "(1 + √3)e^(i(θ + π/3))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|1 + i√3| = √(1 + 3) = 2 et 1 + i√3 = 2(1/2 + i√3/2) = 2e^(iπ/3). Les modules se multiplient et les arguments s'ajoutent, avec |e^(iθ)| = 1 : z_B = 2e^(iπ/3)·e^(iθ) = 2e^(i(θ + π/3)) ✓. Pièges : oublier la racine carrée dans le calcul du module donne 4 ; additionner partie réelle et partie imaginaire donne 1 + √3, qui n'est pas un module ; lire π/6, l'angle dont le cosinus vaut √3/2, alors qu'ici c'est le cosinus qui vaut 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗) et θ est un réel de ]0 ; π[. A et B sont les points d'affixes z_A = e^(iθ) et z_B = 2e^(i(θ + π/3)). Quelle est une mesure de l'angle orienté (OA⃗, OB⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/6"
+        },
+        {
+          "id": "b",
+          "text": "θ + π/3"
+        },
+        {
+          "id": "c",
+          "text": "−π/3"
+        },
+        {
+          "id": "d",
+          "text": "π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(OA⃗, OB⃗) ≡ arg(z_B/z_A) [2π], et z_B/z_A = 2e^(i(θ + π/3))/e^(iθ) = 2e^(iπ/3) : l'angle mesure π/3 ✓, quel que soit θ. Le piège principal est de confondre l'argument de l'affixe z_B, θ + π/3, qui mesure l'angle (u⃗, OB⃗) compté depuis l'axe des réels, avec l'angle entre les deux vecteurs OA⃗ et OB⃗. Prendre le quotient dans l'autre sens donne −π/3, mesure de (OB⃗, OA⃗) ; π/6 vient d'une erreur sur l'argument de 1 + i√3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗) et θ est un réel de ]0 ; π[. A et B sont les points d'affixes z_A = e^(iθ) et z_B = 2e^(i(θ + π/3)). La figure représente la situation pour une valeur particulière de θ. Quel ensemble décrit le point B lorsque θ décrit ]0 ; π[ ?<svg viewBox=\"0 0 300 300\"><circle cx=\"150\" cy=\"150\" r=\"50\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><circle cx=\"150\" cy=\"150\" r=\"100\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><path d=\"M20.0 150.0 L282.0 150.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M288.0 150.0 L279.7 153.5 L279.7 146.5 Z\" fill=\"#0f172a\"/><path d=\"M150.0 282.0 L150.0 18.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M150.0 12.0 L153.5 20.3 L146.5 20.3 Z\" fill=\"#0f172a\"/><path d=\"M150.0 150.0 L193.3 125.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M150.0 150.0 L150.0 50.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M200.0 146.0 L200.0 154.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M250.0 146.0 L250.0 154.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"150.0\" cy=\"150.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"193.3\" cy=\"125.0\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"150.0\" cy=\"50.0\" r=\"3.6\" fill=\"#0f6e56\"/><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"138.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\">O</text><text x=\"205.3\" y=\"119.0\" text-anchor=\"middle\" fill=\"#0f6e56\">A</text><text x=\"163.0\" y=\"44.0\" text-anchor=\"middle\" fill=\"#0f6e56\">B</text><text x=\"200.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#0f172a\">1</text><text x=\"250.0\" y=\"170.0\" text-anchor=\"middle\" fill=\"#0f172a\">2</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le demi-cercle de centre O et de rayon 2 formé des points d'argument strictement compris entre π/3 et 4π/3"
+        },
+        {
+          "id": "b",
+          "text": "Le demi-cercle de centre O et de rayon 2 formé des points d'argument strictement compris entre 0 et π"
+        },
+        {
+          "id": "c",
+          "text": "Le demi-cercle de centre O et de rayon 2 formé des points d'argument strictement compris entre −π/3 et 2π/3"
+        },
+        {
+          "id": "d",
+          "text": "Le demi-cercle de centre O et de rayon 4 formé des points d'argument strictement compris entre π/3 et 4π/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "OB = |z_B| = 2 pour tout θ : B reste sur le cercle centré en O de rayon 2. Son argument θ + π/3 décrit l'intervalle ]π/3 ; 4π/3[ lorsque θ décrit ]0 ; π[, intervalle de longueur π : B décrit le demi-cercle d'extrémités les points d'affixes 2e^(iπ/3) = 1 + i√3 et 2e^(i4π/3) = −1 − i√3, extrémités exclues ✓. Le piège est d'attribuer à B l'argument θ de z_A, ce qui donne le demi-cercle supérieur ; retrancher π/3 au lieu de l'ajouter décale l'arc vers le bas ; un rayon 4 vient du module calculé sans racine carrée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). S est la similitude directe de centre O d'écriture z′ = (1 + i√3)z, et σ est la symétrie orthogonale d'axe (O, u⃗), d'écriture z′ = z̄. On pose g = S∘σ∘S⁻¹. Quelle est l'écriture complexe de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = z̄"
+        },
+        {
+          "id": "b",
+          "text": "z′ = 4z̄"
+        },
+        {
+          "id": "c",
+          "text": "z′ = e^(−i2π/3)z̄"
+        },
+        {
+          "id": "d",
+          "text": "z′ = e^(i2π/3)z̄"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "S⁻¹ s'écrit z ↦ z/(1 + i√3). Alors σ(S⁻¹(z)) = z̄/(1 − i√3), puis g(z) = ((1 + i√3)/(1 − i√3))·z̄. Or (1 + i√3)/(1 − i√3) = 2e^(iπ/3)/(2e^(−iπ/3)) = e^(i2π/3) : g s'écrit z′ = e^(i2π/3)z̄ ✓. Contrôle sur z = 1 : S⁻¹(1) = (1 − i√3)/4, σ donne (1 + i√3)/4, S donne (1 + i√3)²/4 = (−1 + i√3)/2 = e^(i2π/3) ✓. Pièges : croire que S et S⁻¹ se compensent, comme si la composition était commutative, donne z̄ ; remplacer S⁻¹ par S multiplie les rapports au lieu de les compenser et donne 4z̄ ; renverser le quotient donne e^(−i2π/3)z̄.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). g est l'application qui, au point d'affixe z, associe le point d'affixe e^(i2π/3)z̄. Quelle est la nature de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La symétrie orthogonale d'axe la droite passant par O et par le point d'affixe 1 + i√3"
+        },
+        {
+          "id": "b",
+          "text": "La symétrie orthogonale d'axe la droite passant par O et par le point d'affixe −1 + i√3"
+        },
+        {
+          "id": "c",
+          "text": "La symétrie orthogonale d'axe la droite passant par O et par le point d'affixe 1"
+        },
+        {
+          "id": "d",
+          "text": "La rotation de centre O et d'angle 2π/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient e^(i2π/3) est de module 1 et la barre de conjugaison est présente : g est un antidéplacement, et il fixe O. Pour z = re^(iφ), r > 0, l'égalité re^(iφ) = e^(i2π/3)·re^(−iφ) équivaut à 2φ ≡ 2π/3 [2π], soit φ ≡ π/3 [π]. Les points fixes forment la droite passant par O dirigée par e^(iπ/3) : g est la symétrie orthogonale d'axe cette droite, qui passe par le point d'affixe 2e^(iπ/3) = 1 + i√3 ✓. Pièges : prendre l'argument 2π/3 du coefficient pour la direction de l'axe, alors que c'est sa moitié (droite passant par −1 + i√3) ; garder l'axe réel de z ↦ z̄ comme si le coefficient ne déplaçait rien ; oublier la barre et conclure à une rotation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On cherche les similitudes directes s de centre O, d'écriture z′ = az avec a ≠ 0, telles que s∘s∘s soit l'homothétie de centre O et de rapport −8. Quel est l'ensemble des valeurs de a qui conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−2}"
+        },
+        {
+          "id": "b",
+          "text": "{2 ; −1 + i√3 ; −1 − i√3}"
+        },
+        {
+          "id": "c",
+          "text": "{1 + i√3 ; −2 ; 1 − i√3}"
+        },
+        {
+          "id": "d",
+          "text": "{4 + 4i√3 ; −8 ; 4 − 4i√3}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "s∘s∘s s'écrit z ↦ a³z : il faut a³ = −8 = 8e^(iπ). Les racines cubiques de 8e^(iπ) sont 2e^(i(π/3 + 2kπ/3)) pour k ∈ {0 ; 1 ; 2}, soit 2e^(iπ/3) = 1 + i√3, 2e^(iπ) = −2 et 2e^(i5π/3) = 1 − i√3 ✓. Contrôle : (1 + i√3)³ = (2e^(iπ/3))³ = 8e^(iπ) = −8 ✓. La valeur a = −2 donne l'homothétie de centre O et de rapport −2, qui est elle aussi une similitude directe. Pièges : ne garder que la racine réelle −2, alors qu'il y a toujours trois racines cubiques ; ignorer le signe de −8 et prendre les racines cubiques de 8 ; oublier d'extraire la racine cubique du module, ce qui laisse 8 au lieu de 2.",
+      "difficulty": 3
+    }
+  ]
+}

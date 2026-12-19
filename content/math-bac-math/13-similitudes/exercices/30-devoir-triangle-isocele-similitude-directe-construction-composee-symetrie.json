@@ -1,0 +1,202 @@
+{
+  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Triangle isocèle d'angle 2π/3, similitude directe, construction et composée avec une symétrie",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 30,
+  "questions": [
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que AB = 2 et (AB⃗, AC⃗) ≡ 2π/3 [2π] ; I est le milieu de [BC], A′ le symétrique de A par rapport à I, et J le point d'intersection de la droite (BC) avec la médiatrice de [AC]. f est la similitude directe qui envoie B sur A et A sur J. Quel est le rapport de f ?<svg viewBox=\"0 0 340 250\"><path d=\"M170.0 50.0 L31.4 130.0 L308.6 130.0 Z\" fill=\"#0f6e56\" opacity=\"0.10\"/><path d=\"M170.0 50.0 L31.4 130.0 L308.6 130.0 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M170.0 50.0 L170.0 210.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M197.7 162.0 L264.7 46.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"31.4\" cy=\"130.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"308.6\" cy=\"130.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"170.0\" cy=\"130.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"216.2\" cy=\"130.0\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"170.0\" cy=\"210.0\" r=\"3.6\" fill=\"#0f172a\"/><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"158.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><text x=\"19.4\" y=\"134.0\" text-anchor=\"middle\" fill=\"#0f172a\">B</text><text x=\"322.6\" y=\"134.0\" text-anchor=\"middle\" fill=\"#0f172a\">C</text><text x=\"160.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#0f172a\">I</text><text x=\"212.2\" y=\"149.0\" text-anchor=\"middle\" fill=\"#0f6e56\">J</text><text x=\"185.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#0f172a\">A′</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3"
+        },
+        {
+          "id": "b",
+          "text": "√3/3"
+        },
+        {
+          "id": "c",
+          "text": "2√3/3"
+        },
+        {
+          "id": "d",
+          "text": "1/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme f(B) = A et f(A) = J, le rapport est k = AJ/BA. J est sur la médiatrice de [AC], donc JA = JC : le triangle AJC est isocèle en J, d'angles à la base égaux à l'angle ACB = (π − 2π/3)/2 = π/6. Le milieu de [AC] est à distance 1 de A, donc JA = 1/cos(π/6) = 2/√3 = 2√3/3. Ainsi k = (2√3/3)/2 = √3/3 ✓. Pièges : prendre BA/AJ donne √3, le rapport de f⁻¹ ; oublier de diviser par BA = 2 donne 2√3/3 ; élever le rapport au carré donne 1/3, qui est le rapport des aires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que AB = 2 et (AB⃗, AC⃗) ≡ 2π/3 [2π] ; I est le milieu de [BC], A′ le symétrique de A par rapport à I, et J le point d'intersection de la droite (BC) avec la médiatrice de [AC]. f est la similitude directe qui envoie B sur A et A sur J. Quelle est une mesure de l'angle de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/2"
+        },
+        {
+          "id": "b",
+          "text": "π/2"
+        },
+        {
+          "id": "c",
+          "text": "−π/6"
+        },
+        {
+          "id": "d",
+          "text": "2π/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'angle de f est (BA⃗, AJ⃗), car le vecteur BA⃗ a pour image f(B)f(A)⃗ = AJ⃗. Comme J est entre B et C, (AJ⃗, AC⃗) ≡ π/6 (angle JAC du triangle isocèle AJC), donc (AB⃗, AJ⃗) ≡ 2π/3 − π/6 = π/2. Alors (BA⃗, AJ⃗) ≡ (BA⃗, AB⃗) + (AB⃗, AJ⃗) ≡ π + π/2 ≡ −π/2 [2π] ✓. Pièges : mesurer (AB⃗, AJ⃗) en oubliant que le vecteur de départ est BA⃗, de sens opposé, donne π/2 ; mesurer (BA⃗, BJ⃗), angle issu de B au lieu de suivre l'image AJ⃗, donne −π/6 ; reprendre l'angle au sommet du triangle donne 2π/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que AB = 2 et (AB⃗, AC⃗) ≡ 2π/3 [2π] ; I est le milieu de [BC], A′ le symétrique de A par rapport à I, et J le point d'intersection de la droite (BC) avec la médiatrice de [AC]. f est la similitude directe de rapport √3/3 et d'angle −π/2 qui envoie B sur A et A sur J. Quel est son centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point A"
+        },
+        {
+          "id": "b",
+          "text": "Le point J"
+        },
+        {
+          "id": "c",
+          "text": "Le point I"
+        },
+        {
+          "id": "d",
+          "text": "Le point A′"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le centre Ω est l'unique point tel que ΩA = (√3/3)·ΩB et (ΩB⃗, ΩA⃗) ≡ −π/2. Le point I convient : ABC est isocèle en A et I est le milieu de [BC], donc (IA) ⊥ (BC), avec IB = AB·cos(π/6) = √3 et IA = AB·sin(π/6) = 1, d'où IA = (√3/3)·IB ✓ ; et (IB⃗, IA⃗) ≡ (IB⃗, IC⃗) + (IC⃗, IA⃗) ≡ π + π/2 ≡ −π/2 ✓. Contrôle sur le second couple : IJ = IC − JC = √3 − 2√3/3 = √3/3 = (√3/3)·IA ✓ et (IA⃗, IJ⃗) ≡ −π/2 ✓. Pièges : A est le point commun à [BA] et [AJ], mais f(A) = J ≠ A ; pour J, JA/JB = (2√3/3)/(4√3/3) = 1/2 ; pour A′, A′A/A′B = 2/2 = 1 : aucun des deux ne vérifie la relation de rapport.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que AB = 2 et (AB⃗, AC⃗) ≡ 2π/3 [2π] ; I est le milieu de [BC], A′ le symétrique de A par rapport à I, et J le point d'intersection de la droite (BC) avec la médiatrice de [AC]. f est la similitude directe de rapport √3/3, d’angle −π/2 et de centre I. Quelle est l'image du point C par f ?<svg viewBox=\"0 0 340 250\"><path d=\"M170.0 50.0 L31.4 130.0 L308.6 130.0 Z\" fill=\"#0f6e56\" opacity=\"0.10\"/><path d=\"M170.0 50.0 L31.4 130.0 L308.6 130.0 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M170.0 50.0 L170.0 210.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M197.7 162.0 L264.7 46.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"31.4\" cy=\"130.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"308.6\" cy=\"130.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"170.0\" cy=\"130.0\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"216.2\" cy=\"130.0\" r=\"3.6\" fill=\"#0f6e56\"/><circle cx=\"170.0\" cy=\"210.0\" r=\"3.6\" fill=\"#0f172a\"/><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"158.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><text x=\"19.4\" y=\"134.0\" text-anchor=\"middle\" fill=\"#0f172a\">B</text><text x=\"322.6\" y=\"134.0\" text-anchor=\"middle\" fill=\"#0f172a\">C</text><text x=\"160.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#0f172a\">I</text><text x=\"212.2\" y=\"149.0\" text-anchor=\"middle\" fill=\"#0f6e56\">J</text><text x=\"185.0\" y=\"216.0\" text-anchor=\"middle\" fill=\"#0f172a\">A′</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point A"
+        },
+        {
+          "id": "b",
+          "text": "Le point E tel que IE⃗ = −3IA⃗"
+        },
+        {
+          "id": "c",
+          "text": "Le point F tel que IF⃗ = −(√3/3)IA⃗"
+        },
+        {
+          "id": "d",
+          "text": "Le point A′"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "IC = √3, donc la distance de I à f(C) vaut (√3/3) × √3 = 1 = IA, et l'angle (IC⃗, If(C)⃗) mesure −π/2. Or (IC⃗, IA⃗) ≡ π/2, donc le vecteur d'origine I et d'extrémité f(C) est −IA⃗ = IA′⃗ : f(C) = A′ ✓. Pièges : tourner de +π/2 au lieu de −π/2 ramène sur A ; utiliser le rapport inverse √3 donne une distance 3, d'où le point E ; appliquer le rapport à IA au lieu de IC donne le point F.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, f est une similitude directe de rapport √3/3, d’angle −π/2 et de centre I, et S_(BC) est la symétrie orthogonale d'axe une droite (BC) passant par I. Quelle est la nature de g = f∘S_(BC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une similitude directe de rapport √3/3 et d'angle π/2"
+        },
+        {
+          "id": "b",
+          "text": "Une similitude indirecte de rapport √3/3"
+        },
+        {
+          "id": "c",
+          "text": "Une similitude directe de rapport √3/3 et d'angle −π/2"
+        },
+        {
+          "id": "d",
+          "text": "Une similitude indirecte de rapport √3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S_(BC) est un antidéplacement, donc une similitude indirecte de rapport 1, et f est une similitude directe de rapport √3/3. Par la règle des signes, directe ∘ indirecte = indirecte, et les rapports se multiplient : 1 × √3/3. Donc g est une similitude indirecte de rapport √3/3 ✓, et elle n'a pas d'angle. Le piège est de traiter la symétrie comme si elle ne faisait que changer le signe de l'angle de f (π/2), ou de l'ignorer (−π/2) : une composée qui contient une seule symétrie renverse les angles orientés et ne peut pas être directe. Inverser le rapport donne √3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que AB = 2 et (AB⃗, AC⃗) ≡ 2π/3 [2π] ; I est le milieu de [BC], A′ le symétrique de A par rapport à I, et J le point d'intersection de la droite (BC) avec la médiatrice de [AC]. f est la similitude directe de rapport √3/3, d’angle −π/2 et de centre I, et S_(BC) est la symétrie orthogonale d'axe (BC). g = f∘S_(BC) est une similitude indirecte de centre I. Quel est son axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite (BC)"
+        },
+        {
+          "id": "b",
+          "text": "La perpendiculaire à (BC) en I"
+        },
+        {
+          "id": "c",
+          "text": "La bissectrice de l'angle CIA"
+        },
+        {
+          "id": "d",
+          "text": "La bissectrice de l'angle CIA′"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C est sur (BC), donc g(C) = f(S_(BC)(C)) = f(C) = A′, et IA′ = 1 = (√3/3)·IC. Pour une similitude indirecte de centre I, l'axe porte la bissectrice intérieure de l'angle formé par IM⃗ et Ig(M)⃗ pour tout point M ≠ I : avec M = C, c'est la bissectrice de l'angle droit CIA′ ✓. Contrôle dans le repère (I ; IC⃗/√3, IA⃗) : f s'écrit z′ = −(√3/3)iz et S_(BC) z′ = z̄, donc g s'écrit z′ = −(√3/3)iz̄ ; pour z = 1 − i, point de cette bissectrice, g(z) = −(√3/3)i(1 + i) = (√3/3)(1 − i) ✓, conformément à la caractérisation de l'axe. Pièges : (BC) est l'axe de S_(BC), pas celui de g ; la perpendiculaire à (BC) en I est (AA′), image de (BC) par f ; la bissectrice de l'angle CIA suppose g(C) = A, en tournant de +π/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, g est une similitude indirecte de centre I et de rapport √3/3. Quelle est la nature de g∘g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'homothétie de centre I et de rapport 1/3"
+        },
+        {
+          "id": "b",
+          "text": "L'homothétie de centre I et de rapport −1/3"
+        },
+        {
+          "id": "c",
+          "text": "L'homothétie de centre I et de rapport 2√3/3"
+        },
+        {
+          "id": "d",
+          "text": "L'homothétie de centre I et de rapport 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour une similitude indirecte de centre I et de rapport k, g∘g est l'homothétie de centre I et de rapport k² : ici (√3/3)² = 1/3 ✓. Justification : g∘g est la composée de deux similitudes indirectes, donc une similitude directe, de rapport (√3/3)² = 1/3 et qui fixe I ; pour un point M de l'axe de g, g(M) est sur la demi-droite [IM) avec IM′ = (√3/3)·IM, donc g∘g(M) est sur [IM) à la distance (1/3)·IM : g∘g fixe la direction de IM⃗ sans la retourner, c'est l'homothétie de rapport positif 1/3 ✓. Pièges : traiter g comme une similitude directe d'angle −π/2, ce qui donne un angle −π, donc le rapport −1/3 ; doubler le rapport au lieu de l'élever au carré donne 2√3/3 ; inverser donne 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que AB = 2 et (AB⃗, AC⃗) ≡ 2π/3 [2π] ; I est le milieu de [BC], A′ le symétrique de A par rapport à I, et J le point d'intersection de la droite (BC) avec la médiatrice de [AC]. f est la similitude directe de rapport √3/3, d’angle −π/2 et de centre I, et S_(BC) est la symétrie orthogonale d'axe (BC). Pour quelle droite Δ a-t-on f∘S_(BC) = S_Δ∘f, où S_Δ est la symétrie orthogonale d'axe Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite (BC)"
+        },
+        {
+          "id": "b",
+          "text": "La droite (AJ)"
+        },
+        {
+          "id": "c",
+          "text": "La droite (AA′)"
+        },
+        {
+          "id": "d",
+          "text": "La bissectrice de l'angle CIA′"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'égalité équivaut à S_Δ = f∘S_(BC)∘f⁻¹. Cette composée contient une seule symétrie et son rapport vaut (√3/3) × 1 × √3 = 1 : c'est un antidéplacement. Pour tout point P de (BC), elle fixe f(P), car f∘S_(BC)∘f⁻¹(f(P)) = f(S_(BC)(P)) = f(P). Elle fixe donc chaque point de la droite f((BC)) : c'est la symétrie orthogonale d'axe f((BC)). Or f(I) = I et f(C) = A′, d'où f((BC)) = (IA′) = (AA′) ✓. Pièges : croire que f et S_(BC) commutent donne (BC) ; prendre l'image par f de la droite (BA), qui est (AJ) ; confondre avec l'axe de la similitude indirecte f∘S_(BC), qui n'est pas une symétrie.",
+      "difficulty": 3
+    }
+  ]
+}
