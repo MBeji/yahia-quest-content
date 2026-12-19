@@ -171,6 +171,7 @@ Lecture des colonnes :
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ❌ 0/18 | — pas d'examen national | écrire la matière (18 chapitres) |
+| chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ❌ 0/9 | — pas d'examen national | écrire la matière (9 chapitres) ; 3 énoncés à reformuler (§6 de la fiche) |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
 
 ### 3ᵉ année secondaire (6 sections)
