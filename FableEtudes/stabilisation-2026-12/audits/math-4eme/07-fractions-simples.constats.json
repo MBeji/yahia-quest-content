@@ -1,155 +1,161 @@
 {
- "matiere": "math-4eme",
- "chapitre": "07-fractions-simples",
- "questions_auditees": 43,
- "desaccords": 0,
- "desaccords_leves": [],
- "cours": {
-  "exactitude": "une figure fausse : § الكسر من كمية, l'illustration de « 1/4 de 12 » montre 3 jetons coloriés sur 6 (= 1/2 de 6) ; le reste (règles, exemples 1/4 de 12 = 3, 1/3 de 15 = 5, 3/5 > 2/5, figures des disques et bandes) re-dérivé juste",
-  "teste_donc_enseigne": "la « partie qui reste » (fraction non coloriée, quantité restante) est testée par 6 questions et n'est jamais enseignée ; la fraction d'une quantité à numérateur ≠ 1 (3/4 de 12, 2/5 de 35, 5/6 de 42) n'a que la règle, sans exemple",
-  "clarte_pour_l_age": "ok (une phrase fautive « وَمِنْ قسّم نَفْسِهِ »)",
-  "fidelite_fiche": "ok — sens part-de-tout, a/b, fractions de référence et dixièmes, fraction d'une quantité, comparaison à même dénominateur ; rien d'exclu (pas d'opérations, pas d'équivalence formalisée)"
- },
- "constats": [
-  {
-   "lieu": "cours.md § 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
-   "gravite": "P0",
-   "categorie": "cours-faux",
-   "constat": "La figure placée sous l'exemple « 1/4 de 12 pommes = 3 » montre 6 jetons dont 3 coloriés : elle représente 3/6 = 1/2 de 6, pas 1/4 de 12. Elle contredit l'exemple qu'elle illustre et peut faire croire que le quart se lit « 3 sur 6 ».",
-   "preuve": "Le SVG contient 6 cercles (cx = 14, 32, 50, 68, 86, 104) ; les 3 premiers ont fill=#d1d5db, les 3 autres fill=none. 3/6 = 1/2. L'exemple : 12 ÷ 4 = 3, il faut 12 objets en 4 groupes de 3, un groupe colorié. La figure proposée : 12 cercles (4 groupes de 3 séparés par un espace), les 3 premiers coloriés → 3 = 1/4 de 12 ✓.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "<svg viewBox=\"0 0 120 40\"><circle cx=\"14\" cy=\"20\" r=\"7\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"20\" r=\"7\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"20\" r=\"7\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"68\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
-    "apres": "<svg viewBox=\"0 0 210 40\"><circle cx=\"10\" cy=\"20\" r=\"6\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"20\" r=\"6\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"20\" r=\"6\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"63\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"93\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"131\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"169\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"184\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"199\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
-   }
+  "matiere": "math-4eme",
+  "chapitre": "07-fractions-simples",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une figure fausse : § الكسر من كمية, l'illustration de « 1/4 de 12 » montre 3 jetons coloriés sur 6 (= 1/2 de 6) ; le reste (règles, exemples 1/4 de 12 = 3, 1/3 de 15 = 5, 3/5 > 2/5, figures des disques et bandes) re-dérivé juste",
+    "teste_donc_enseigne": "la « partie qui reste » (fraction non coloriée, quantité restante) est testée par 6 questions et n'est jamais enseignée ; la fraction d'une quantité à numérateur ≠ 1 (3/4 de 12, 2/5 de 35, 5/6 de 42) n'a que la règle, sans exemple",
+    "clarte_pour_l_age": "ok (une phrase fautive « وَمِنْ قسّم نَفْسِهِ »)",
+    "fidelite_fiche": "ok — sens part-de-tout, a/b, fractions de référence et dixièmes, fraction d'une quantité, comparaison à même dénominateur ; rien d'exclu (pas d'opérations, pas d'équivalence formalisée)"
   },
-  {
-   "lieu": "cours.md § 🍕 مَا هُوَ الْكَسْرُ؟ تَجْزِئَةُ الْوَحْدَةِ",
-   "gravite": "P1",
-   "categorie": "non-enseigne",
-   "constat": "Six questions demandent « ce qui reste » (fraction non coloriée ou quantité restante) : 02-boss#6, 04-defi#4, 04-defi#6, 05-entrainement#5, 05-entrainement#6, 06-hisab-dhihni#5. Le cours ne dit jamais que la partie non prise s'écrit avec le même dénominateur et le nombre de parts restantes (ni que la quantité restante = total − part calculée). Doute : la notion se déduit de la définition, mais c'est elle que le défi et le boss vérifient.",
-   "preuve": "Lecture intégrale de cours.md et resume.md : aucune occurrence de « الباقي », « يبقى », « غير الملوّن ». Les explications des 6 questions appliquent « 6 − 4 = 2 → 2/6 », « 30 − 10 = 20 », règle absente du cours.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "> 🗡️ الْأَجْزَاءُ يَجِبُ أَنْ تَكُونَ مُتَسَاوِيَةً! إِنْ قَسَمْتَ الْوَحْدَةَ إِلَى قِطَعٍ مُخْتَلِفَةِ الْمِسَاحَةِ، فَلَا يَصِحُّ أَنْ تُسَمِّيَ الْقِطْعَةَ كَسْرًا.",
-    "apres": "> 🗡️ الْأَجْزَاءُ يَجِبُ أَنْ تَكُونَ مُتَسَاوِيَةً! إِنْ قَسَمْتَ الْوَحْدَةَ إِلَى قِطَعٍ مُخْتَلِفَةِ الْمِسَاحَةِ، فَلَا يَصِحُّ أَنْ تُسَمِّيَ الْقِطْعَةَ كَسْرًا.\n\n**وَمَا يَبْقَى؟** إِذَا لَوَّنَّا 1 مِنْ 4 أَجْزَاءٍ، تَبْقَى 4 − 1 = 3 أَجْزَاءٍ غَيْرَ مُلَوَّنَةٍ، فَالْبَاقِي **3/4**: نَفْسُ الْمَقَامِ، وَالْبَسْطُ هُوَ عَدَدُ الْأَجْزَاءِ الْبَاقِيَةِ."
-   }
-  },
-  {
-   "lieu": "cours.md § ⚖️ مُقَارَنَةُ كَسْرَيْنِ لَهُمَا نَفْسُ الْمَقَامِ",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "« وَمِنْ قسّم نَفْسِهِ » ne veut rien dire (mot « قسّم » non vocalisé, sans article, sans sens ici) ; il faut « مِنَ الْحَجْمِ نَفْسِهِ », comme dit la phrase de règle juste au-dessus.",
-   "preuve": "« قسّم » est un verbe (il a partagé) ; « من قسّم نفسه » est agrammatical. La règle du § dit « فَالْأَجْزَاءُ مِنْ نَفْسِ الْحَجْمِ ».",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "انْظُرْ، الْأَجْزَاءُ كُلُّهَا مُتَسَاوِيَةٌ وَمِنْ قسّم نَفْسِهِ:",
-    "apres": "انْظُرْ، الْأَجْزَاءُ كُلُّهَا مُتَسَاوِيَةٌ وَمِنَ الْحَجْمِ نَفْسِهِ:"
-   }
-  },
-  {
-   "lieu": "quiz.json#5",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "Duel « أَيُّ الْمُقَارَنَتَيْنِ » alors que la question propose quatre comparaisons : le duel ne s'emploie qu'avec exactement deux référents.",
-   "preuve": "4 options (a, b, c, d), chacune une comparaison.",
-   "correction": {
-    "champ": "prompt",
-    "avant": "أَيُّ الْمُقَارَنَتَيْنِ صَحِيحَةٌ بَيْنَ كَسْرَيْنِ لَهُمَا نَفْسُ الْمَقَامِ؟",
-    "apres": "أَيُّ الْمُقَارَنَاتِ صَحِيحَةٌ بَيْنَ كَسْرَيْنِ لَهُمَا نَفْسُ الْمَقَامِ؟"
-   }
-  },
-  {
-   "lieu": "exercices/02-boss.json#6",
-   "gravite": "P1",
-   "categorie": "langue",
-   "constat": "« الْبَاقِي 6 − 4 = 2 جُزْءًا » : après 2, on emploie le duel, pas un tamyīz accusatif singulier.",
-   "preuve": "Le nombre 2 ne prend pas de tamyīz : « جُزْآنِ ». « جُزْءًا » au singulier accusatif va avec 11 à 99.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "الْبَسْطُ عَدَدُ الْأَجْزَاءِ الْمَأْخُوذَةِ (4) وَالْمَقَامُ عَدَدُ الْأَجْزَاءِ كُلِّهَا (6)، فَأَكَلَ 4/6. الْبَاقِي 6 − 4 = 2 جُزْءًا، أَيْ 2/6. الْخَطَأُ الشَّائِعُ: قَلْبُ الْكَسْرِ إِلَى 6/4 أَوْ خَلْطُ الْمَأْكُولِ بِالْبَاقِي.",
-    "apres": "الْبَسْطُ عَدَدُ الْأَجْزَاءِ الْمَأْخُوذَةِ (4) وَالْمَقَامُ عَدَدُ الْأَجْزَاءِ كُلِّهَا (6)، فَأَكَلَ 4/6. الْبَاقِي 6 − 4 = جُزْآنِ (2)، أَيْ 2/6. الْخَطَأُ الشَّائِعُ: قَلْبُ الْكَسْرِ إِلَى 6/4 أَوْ خَلْطُ الْمَأْكُولِ بِالْبَاقِي."
-   }
-  },
-  {
-   "lieu": "cours.md § 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "La règle « diviser par le dénominateur, puis multiplier par le numérateur » n'a que des exemples à numérateur 1 (1/4 de 12, 1/3 de 15). Or 06-hisab-dhihni#4, #6, #7, #8 testent 3/4, 2/5, 3/10, 5/6 d'une quantité : la seconde étape n'est jamais montrée.",
-   "preuve": "Exemples du § : 12 ÷ 4 = 3 (× 1), 15 ÷ 3 = 5 (× 1).",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "*مِثَالٌ آخَرُ:* مَا هُوَ **1/3 مِنْ 15**؟ نَقْسِمُ 15 ÷ 3 = 5، فَالْجَوَابُ **5**.",
-    "apres": "*مِثَالٌ آخَرُ:* مَا هُوَ **1/3 مِنْ 15**؟ نَقْسِمُ 15 ÷ 3 = 5، فَالْجَوَابُ **5**.\n\n*وَإِذَا كَانَ الْبَسْطُ أَكْبَرَ مِنْ 1:* مَا هُوَ **3/4 مِنْ 12**؟ رُبُعٌ وَاحِدٌ هُوَ 12 ÷ 4 = 3، وَنَحْنُ نَأْخُذُ 3 أَرْبَاعٍ: 3 × 3 = **9**."
-   }
-  },
-  {
-   "lieu": "cours.md § 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
-   "gravite": "P2",
-   "categorie": "langue",
-   "constat": "« كَمِّيَةٍ » sans chadda sur le yā’ (titre du §, introduction, encadré 🏆, resume.md) alors que le cours écrit ailleurs « كَمِّيَّةٍ ». Doute P1/P2 : la chadda manque, mais la fatha posée sur ي fait lire « kammiya ».",
-   "preuve": "كمّيّة : ياء النسبة مشدّدة.",
-   "correction": {
-    "champ": "cours.md",
-    "avant": "## 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
-    "apres": "## 🍎 الْكَسْرُ مِنْ كَمِّيَّةٍ"
-   }
-  },
-  {
-   "lieu": "exercices/02-boss.json#3",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "L'erreur nommée, « قسمة 12 على البسط », donne 12, qui n'est pas parmi les options. Les distracteurs viennent de 12 × 4 = 48 et de 12 − 4 = 8 ; l'explication ne les relie à rien. Même chose en 04-defi#2 (24 ÷ 1 = 24 n'est pas une option ; distracteurs 24 − 4 = 20, 24 ÷ 3 = 8).",
-   "preuve": "12 ÷ 1 = 12 ∉ {4, 3, 48, 8} ; 24 ÷ 1 = 24 ∉ {4, 8, 6, 20}.",
-   "correction": {
-    "champ": "explanation",
-    "avant": "نَقْسِمُ عَلَى الْمَقَامِ: 12 ÷ 4 = 3، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 3 أَقْلَامٍ. الْخَطَأُ الشَّائِعُ: قِسْمَةُ 12 عَلَى الْبَسْطِ أَوْ إِعْطَاءُ الْمَقَامِ 4 مُبَاشَرَةً؛ الْقَاعِدَةُ تَبْدَأُ بِالْقِسْمَةِ عَلَى الْمَقَامِ.",
-    "apres": "نَقْسِمُ عَلَى الْمَقَامِ: 12 ÷ 4 = 3، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 3 أَقْلَامٍ. الْخَطَأُ الشَّائِعُ: الضَّرْبُ 12 × 4 = 48 بَدَلَ الْقِسْمَةِ، أَوْ إِعْطَاءُ الْمَقَامِ 4 مُبَاشَرَةً؛ الْقَاعِدَةُ تَبْدَأُ بِالْقِسْمَةِ عَلَى الْمَقَامِ."
-   }
-  },
-  {
-   "lieu": "exercices/02-boss.json#5",
-   "gravite": "P2",
-   "categorie": "niveau",
-   "constat": "Le dirham n'est pas la monnaie tunisienne ; le chapitre 11-monnaie enseigne le dinar et le millime.",
-   "preuve": "Fiche § النقود : الدينار والمليم.",
-   "correction": [
+  "constats": [
     {
-     "champ": "prompt",
-     "avant": "مَا هُوَ 1/5 مِنْ 20 دِرْهَمًا؟",
-     "apres": "مَا هُوَ 1/5 مِنْ 20 دِينَارًا؟"
+      "lieu": "cours.md § 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La figure placée sous l'exemple « 1/4 de 12 pommes = 3 » montre 6 jetons dont 3 coloriés : elle représente 3/6 = 1/2 de 6, pas 1/4 de 12. Elle contredit l'exemple qu'elle illustre et peut faire croire que le quart se lit « 3 sur 6 ».",
+      "preuve": "Le SVG contient 6 cercles (cx = 14, 32, 50, 68, 86, 104) ; les 3 premiers ont fill=#d1d5db, les 3 autres fill=none. 3/6 = 1/2. L'exemple : 12 ÷ 4 = 3, il faut 12 objets en 4 groupes de 3, un groupe colorié. La figure proposée : 12 cercles (4 groupes de 3 séparés par un espace), les 3 premiers coloriés → 3 = 1/4 de 12 ✓.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<svg viewBox=\"0 0 120 40\"><circle cx=\"14\" cy=\"20\" r=\"7\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"20\" r=\"7\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"20\" r=\"7\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"68\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"20\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+        "apres": "<svg viewBox=\"0 0 210 40\"><circle cx=\"10\" cy=\"20\" r=\"6\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"20\" r=\"6\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"20\" r=\"6\" fill=\"#d1d5db\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"63\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"93\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"131\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"169\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"184\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"199\" cy=\"20\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+      },
+      "arbitrage": "confirmé par la session : la figure compte 6 disques dont 3 coloriés (1/2 de 6) ; remplacée par 12 disques en 4 groupes de 3, un groupe colorié ; viewBox élargi (120 → 210) pour loger 12 disques",
+      "suite": "corrigé"
     },
     {
-     "champ": "explanation",
-     "avant": "نَقْسِمُ الْكَمِّيَّةَ عَلَى الْمَقَامِ: 20 ÷ 5 = 4، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 4 دَرَاهِمَ. تَحَقَّقْ: 5 مَجْمُوعَاتٍ مِنْ 4 تُسَاوِي 20 ✓.",
-     "apres": "نَقْسِمُ الْكَمِّيَّةَ عَلَى الْمَقَامِ: 20 ÷ 5 = 4، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 4 دَنَانِيرَ. تَحَقَّقْ: 5 مَجْمُوعَاتٍ مِنْ 4 تُسَاوِي 20 ✓."
+      "lieu": "cours.md § 🍕 مَا هُوَ الْكَسْرُ؟ تَجْزِئَةُ الْوَحْدَةِ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Six questions demandent « ce qui reste » (fraction non coloriée ou quantité restante) : 02-boss#6, 04-defi#4, 04-defi#6, 05-entrainement#5, 05-entrainement#6, 06-hisab-dhihni#5. Le cours ne dit jamais que la partie non prise s'écrit avec le même dénominateur et le nombre de parts restantes (ni que la quantité restante = total − part calculée). Doute : la notion se déduit de la définition, mais c'est elle que le défi et le boss vérifient.",
+      "preuve": "Lecture intégrale de cours.md et resume.md : aucune occurrence de « الباقي », « يبقى », « غير الملوّن ». Les explications des 6 questions appliquent « 6 − 4 = 2 → 2/6 », « 30 − 10 = 20 », règle absente du cours.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ الْأَجْزَاءُ يَجِبُ أَنْ تَكُونَ مُتَسَاوِيَةً! إِنْ قَسَمْتَ الْوَحْدَةَ إِلَى قِطَعٍ مُخْتَلِفَةِ الْمِسَاحَةِ، فَلَا يَصِحُّ أَنْ تُسَمِّيَ الْقِطْعَةَ كَسْرًا.",
+        "apres": "> 🗡️ الْأَجْزَاءُ يَجِبُ أَنْ تَكُونَ مُتَسَاوِيَةً! إِنْ قَسَمْتَ الْوَحْدَةَ إِلَى قِطَعٍ مُخْتَلِفَةِ الْمِسَاحَةِ، فَلَا يَصِحُّ أَنْ تُسَمِّيَ الْقِطْعَةَ كَسْرًا.\n\n**وَمَا يَبْقَى؟** إِذَا لَوَّنَّا 1 مِنْ 4 أَجْزَاءٍ، تَبْقَى 4 − 1 = 3 أَجْزَاءٍ غَيْرَ مُلَوَّنَةٍ، فَالْبَاقِي **3/4**: نَفْسُ الْمَقَامِ، وَالْبَسْطُ هُوَ عَدَدُ الْأَجْزَاءِ الْبَاقِيَةِ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚖️ مُقَارَنَةُ كَسْرَيْنِ لَهُمَا نَفْسُ الْمَقَامِ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« وَمِنْ قسّم نَفْسِهِ » ne veut rien dire (mot « قسّم » non vocalisé, sans article, sans sens ici) ; il faut « مِنَ الْحَجْمِ نَفْسِهِ », comme dit la phrase de règle juste au-dessus.",
+      "preuve": "« قسّم » est un verbe (il a partagé) ; « من قسّم نفسه » est agrammatical. La règle du § dit « فَالْأَجْزَاءُ مِنْ نَفْسِ الْحَجْمِ ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "انْظُرْ، الْأَجْزَاءُ كُلُّهَا مُتَسَاوِيَةٌ وَمِنْ قسّم نَفْسِهِ:",
+        "apres": "انْظُرْ، الْأَجْزَاءُ كُلُّهَا مُتَسَاوِيَةٌ وَمِنَ الْحَجْمِ نَفْسِهِ:"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Duel « أَيُّ الْمُقَارَنَتَيْنِ » alors que la question propose quatre comparaisons : le duel ne s'emploie qu'avec exactement deux référents.",
+      "preuve": "4 options (a, b, c, d), chacune une comparaison.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَيُّ الْمُقَارَنَتَيْنِ صَحِيحَةٌ بَيْنَ كَسْرَيْنِ لَهُمَا نَفْسُ الْمَقَامِ؟",
+        "apres": "أَيُّ الْمُقَارَنَاتِ صَحِيحَةٌ بَيْنَ كَسْرَيْنِ لَهُمَا نَفْسُ الْمَقَامِ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« الْبَاقِي 6 − 4 = 2 جُزْءًا » : après 2, on emploie le duel, pas un tamyīz accusatif singulier.",
+      "preuve": "Le nombre 2 ne prend pas de tamyīz : « جُزْآنِ ». « جُزْءًا » au singulier accusatif va avec 11 à 99.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْبَسْطُ عَدَدُ الْأَجْزَاءِ الْمَأْخُوذَةِ (4) وَالْمَقَامُ عَدَدُ الْأَجْزَاءِ كُلِّهَا (6)، فَأَكَلَ 4/6. الْبَاقِي 6 − 4 = 2 جُزْءًا، أَيْ 2/6. الْخَطَأُ الشَّائِعُ: قَلْبُ الْكَسْرِ إِلَى 6/4 أَوْ خَلْطُ الْمَأْكُولِ بِالْبَاقِي.",
+        "apres": "الْبَسْطُ عَدَدُ الْأَجْزَاءِ الْمَأْخُوذَةِ (4) وَالْمَقَامُ عَدَدُ الْأَجْزَاءِ كُلِّهَا (6)، فَأَكَلَ 4/6. الْبَاقِي 6 − 4 = جُزْآنِ (2)، أَيْ 2/6. الْخَطَأُ الشَّائِعُ: قَلْبُ الْكَسْرِ إِلَى 6/4 أَوْ خَلْطُ الْمَأْكُولِ بِالْبَاقِي."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La règle « diviser par le dénominateur, puis multiplier par le numérateur » n'a que des exemples à numérateur 1 (1/4 de 12, 1/3 de 15). Or 06-hisab-dhihni#4, #6, #7, #8 testent 3/4, 2/5, 3/10, 5/6 d'une quantité : la seconde étape n'est jamais montrée.",
+      "preuve": "Exemples du § : 12 ÷ 4 = 3 (× 1), 15 ÷ 3 = 5 (× 1).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "*مِثَالٌ آخَرُ:* مَا هُوَ **1/3 مِنْ 15**؟ نَقْسِمُ 15 ÷ 3 = 5، فَالْجَوَابُ **5**.",
+        "apres": "*مِثَالٌ آخَرُ:* مَا هُوَ **1/3 مِنْ 15**؟ نَقْسِمُ 15 ÷ 3 = 5، فَالْجَوَابُ **5**.\n\n*وَإِذَا كَانَ الْبَسْطُ أَكْبَرَ مِنْ 1:* مَا هُوَ **3/4 مِنْ 12**؟ رُبُعٌ وَاحِدٌ هُوَ 12 ÷ 4 = 3، وَنَحْنُ نَأْخُذُ 3 أَرْبَاعٍ: 3 × 3 = **9**."
+      }
+    },
+    {
+      "lieu": "cours.md § 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« كَمِّيَةٍ » sans chadda sur le yā’ (titre du §, introduction, encadré 🏆, resume.md) alors que le cours écrit ailleurs « كَمِّيَّةٍ ». Doute P1/P2 : la chadda manque, mais la fatha posée sur ي fait lire « kammiya ».",
+      "preuve": "كمّيّة : ياء النسبة مشدّدة.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "## 🍎 الْكَسْرُ مِنْ كَمِّيَةٍ",
+        "apres": "## 🍎 الْكَسْرُ مِنْ كَمِّيَّةٍ"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'erreur nommée, « قسمة 12 على البسط », donne 12, qui n'est pas parmi les options. Les distracteurs viennent de 12 × 4 = 48 et de 12 − 4 = 8 ; l'explication ne les relie à rien. Même chose en 04-defi#2 (24 ÷ 1 = 24 n'est pas une option ; distracteurs 24 − 4 = 20, 24 ÷ 3 = 8).",
+      "preuve": "12 ÷ 1 = 12 ∉ {4, 3, 48, 8} ; 24 ÷ 1 = 24 ∉ {4, 8, 6, 20}.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نَقْسِمُ عَلَى الْمَقَامِ: 12 ÷ 4 = 3، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 3 أَقْلَامٍ. الْخَطَأُ الشَّائِعُ: قِسْمَةُ 12 عَلَى الْبَسْطِ أَوْ إِعْطَاءُ الْمَقَامِ 4 مُبَاشَرَةً؛ الْقَاعِدَةُ تَبْدَأُ بِالْقِسْمَةِ عَلَى الْمَقَامِ.",
+        "apres": "نَقْسِمُ عَلَى الْمَقَامِ: 12 ÷ 4 = 3، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 3 أَقْلَامٍ. الْخَطَأُ الشَّائِعُ: الضَّرْبُ 12 × 4 = 48 بَدَلَ الْقِسْمَةِ، أَوْ إِعْطَاءُ الْمَقَامِ 4 مُبَاشَرَةً؛ الْقَاعِدَةُ تَبْدَأُ بِالْقِسْمَةِ عَلَى الْمَقَامِ."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P2",
+      "categorie": "niveau",
+      "constat": "Le dirham n'est pas la monnaie tunisienne ; le chapitre 11-monnaie enseigne le dinar et le millime.",
+      "preuve": "Fiche § النقود : الدينار والمليم.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "مَا هُوَ 1/5 مِنْ 20 دِرْهَمًا؟",
+          "apres": "مَا هُوَ 1/5 مِنْ 20 دِينَارًا؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَقْسِمُ الْكَمِّيَّةَ عَلَى الْمَقَامِ: 20 ÷ 5 = 4، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 4 دَرَاهِمَ. تَحَقَّقْ: 5 مَجْمُوعَاتٍ مِنْ 4 تُسَاوِي 20 ✓.",
+          "apres": "نَقْسِمُ الْكَمِّيَّةَ عَلَى الْمَقَامِ: 20 ÷ 5 = 4، ثُمَّ نَضْرِبُ فِي الْبَسْطِ 1، فَالْجَوَابُ 4 دَنَانِيرَ. تَحَقَّقْ: 5 مَجْمُوعَاتٍ مِنْ 4 تُسَاوِي 20 ✓."
+        }
+      ]
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Quasi-doublons : quiz#1, 01-pratique#6 et 05-entrainement#1 sont le même disque en quatre quarts, un quart colorié (seule la position change), et quiz#1 reprend la figure du cours.",
+      "preuve": "Trois SVG de même structure, réponse 1/4 chaque fois.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/03-revision.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est l'option la plus longue, et la seule avec une justification en plus (« وَيُسَاوِي رُبْعَ الْوَحْدَةِ ») ; même indice en 01-pratique#3 (seule option avec une parenthèse) et en 05-entrainement#4.",
+      "preuve": "Comparaison des longueurs d'options.",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § 🏆 (clôture)",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Le cours annonce que le chapitre suivant mesure « par moitiés et quarts de mètre » ; 08-mesure-longueurs ne contient ni moitié ni quart de mètre.",
+      "preuve": "grep de « نصف / أرباع / 1/2 » dans 08-mesure-longueurs/cours.md : aucune occurrence.",
+      "correction": null
     }
-   ]
-  },
-  {
-   "lieu": "quiz.json#1",
-   "gravite": "P2",
-   "categorie": "formulation",
-   "constat": "Quasi-doublons : quiz#1, 01-pratique#6 et 05-entrainement#1 sont le même disque en quatre quarts, un quart colorié (seule la position change), et quiz#1 reprend la figure du cours.",
-   "preuve": "Trois SVG de même structure, réponse 1/4 chaque fois.",
-   "correction": null
-  },
-  {
-   "lieu": "exercices/03-revision.json#6",
-   "gravite": "P2",
-   "categorie": "forme",
-   "constat": "La clé est l'option la plus longue, et la seule avec une justification en plus (« وَيُسَاوِي رُبْعَ الْوَحْدَةِ ») ; même indice en 01-pratique#3 (seule option avec une parenthèse) et en 05-entrainement#4.",
-   "preuve": "Comparaison des longueurs d'options.",
-   "correction": null
-  },
-  {
-   "lieu": "cours.md § 🏆 (clôture)",
-   "gravite": "P3",
-   "categorie": "style",
-   "constat": "Le cours annonce que le chapitre suivant mesure « par moitiés et quarts de mètre » ; 08-mesure-longueurs ne contient ni moitié ni quart de mètre.",
-   "preuve": "grep de « نصف / أرباع / 1/2 » dans 08-mesure-longueurs/cours.md : aucune occurrence.",
-   "correction": null
-  }
- ],
- "verdict": "Clés toutes justes (43/43) ; à corriger d'abord la figure « 1/4 de 12 » qui montre 1/2 de 6, puis enseigner « ce qui reste » et fixer trois fautes de langue."
+  ],
+  "verdict": "Clés toutes justes (43/43) ; à corriger d'abord la figure « 1/4 de 12 » qui montre 1/2 de 6, puis enseigner « ce qui reste » et fixer trois fautes de langue."
 }

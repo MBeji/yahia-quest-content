@@ -1,0 +1,127 @@
+{
+ "matiere": "math-4eme",
+ "chapitre": "11-monnaie",
+ "questions_auditees": 43,
+ "desaccords": 0,
+ "desaccords_leves": [],
+ "cours": {
+  "exactitude": "ok pour les règles et exemples (tous recalculés : 3 × 1000 + 500 = 3500, 1000 − 650 = 350, 1000 − 800 = 200, 500 + 200 = 700) ; la liste des pièces en circulation omet les pièces de 2 د et de 5 د (P1) ; la règle « نبدأ دائمًا بالقطعة الكبيرة » demande une précision (P2).",
+  "teste_donc_enseigne": "globalement ok ; la comparaison de deux montants (05-entrainement#2) n'est pas enseignée explicitement (P2) ; multiplication/division d'un prix (05#4, 04#3, 06#5, 06#8) s'appuient sur les ch. 05-06, acceptable.",
+  "clarte_pour_l_age": "ok, phrases courtes et contextes familiers (pain, cahier, jouet) ; le cours n'a aucun bloc ::: exemple / ::: verifie (patron des sept temps absent), hors de l'axe justesse.",
+  "fidelite_fiche": "ok (fiche § النقود : dinar/millime, payer, rendre la monnaie) ; la notion de « ربح » (6 questions) n'est pas dans la fiche (P2, doute)."
+ },
+ "constats": [
+  {
+   "lieu": "cours.md § 💵 الْقِطَعُ وَالْأَوْرَاقُ الْمُتَدَاوَلَةُ",
+   "gravite": "P1",
+   "categorie": "cours-faux",
+   "constat": "La liste des pièces « المتداولة » s'arrête à « دينار واحد » : elle omet les pièces de 2 د (en circulation depuis le 26/12/2013) et de 5 د (bimétallique, depuis 2002). Présentée comme la liste de ce qu'on a « في جيبك », elle est incomplète ; le résumé reprend la même borne. Doute P0/P1 : rien d'énoncé n'est faux, c'est une omission.",
+   "preuve": "Pièces tunisiennes en circulation : 5, 10, 20, 50, 100, 200 مليم, ½ د (500 مليم), 1 د, 2 د, 5 د ; billets : 5, 10, 20, 50 د (Wikipedia « Tunisian dinar », Numista). Le cours liste 5…500 مليم et 1 د seulement.",
+   "correction": [
+    {
+     "champ": "cours.md",
+     "avant": "- **قِطَعٌ مَعْدِنِيَّةٌ** (صَغِيرَةٌ): 5 مِلِّيمٍ، 10 مِلِّيمٍ، 20 مِلِّيمٍ، 50 مِلِّيمٍ، 100 مِلِّيمٍ، 200 مِلِّيمٍ، 500 مِلِّيمٍ، وَدِينَارٌ وَاحِدٌ.",
+     "apres": "- **قِطَعٌ مَعْدِنِيَّةٌ** (صَغِيرَةٌ): 5 مِلِّيمٍ، 10 مِلِّيمٍ، 20 مِلِّيمٍ، 50 مِلِّيمٍ، 100 مِلِّيمٍ، 200 مِلِّيمٍ، 500 مِلِّيمٍ، 1 د، 2 د، 5 د."
+    },
+    {
+     "champ": "resume.md",
+     "avant": "قِطَعٌ مَعْدِنِيَّةٌ (5 مِلِّيمٍ … 500 مِلِّيمٍ وَ 1 د)",
+     "apres": "قِطَعٌ مَعْدِنِيَّةٌ (5 مِلِّيمٍ … 500 مِلِّيمٍ، 1 د، 2 د، 5 د)"
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/02-boss.json#5",
+   "gravite": "P1",
+   "categorie": "langue",
+   "constat": "Option « 2 قِطْعَةٍ » (aussi 03-revision#5 option a, 04-defi#5 option a) : après 2, l'arabe emploie le duel, et un tamyīz génitif singulier après « اثنتان » est fautif (même faute que « 2 طفلين » relevée au ch. 06). Le tashkeel posé (kasratayn) rend la faute visible. L'explication de 03-revision#5 écrit d'ailleurs correctement « قِطْعَتَانِ ».",
+   "preuve": "Les nombres 1 et 2 ne prennent pas de tamyīz : on dit « قِطْعَتَانِ » (ou « قِطْعَتَانِ اثْنَتَانِ »), jamais « اثنتا قطعةٍ ».",
+   "correction": [
+    {
+     "champ": "exercices/02-boss.json#5 options.a.text",
+     "avant": "2 قِطْعَةٍ",
+     "apres": "قِطْعَتَانِ"
+    },
+    {
+     "champ": "exercices/03-revision.json#5 options.a.text",
+     "avant": "2 قِطْعَةٍ",
+     "apres": "قِطْعَتَانِ"
+    },
+    {
+     "champ": "exercices/04-defi.json#5 options.a.text",
+     "avant": "2 قِطْعَةٍ",
+     "apres": "قِطْعَتَانِ"
+    }
+   ]
+  },
+  {
+   "lieu": "exercices/04-defi.json#6",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Diagnostics d'erreur qui ne mènent à aucune option : 04-defi#6 et 05-entrainement#6 « جمع الثمنين بدل طرحهما » donnent 9 850 et 7 400 mليم, absents des options ; 04-defi#2 « حساب باقي سلعة واحدة » donne 4 650 ou 3 850, absents ; 02-boss#3 « طرح المليم وحده ونسيان تحويل الدينار » ne correspond à aucun calcul identifiable donnant 600, 800 ou 1 800. Le piège nommé est plausible mais les distracteurs réels restent inexpliqués. Pas de P0 : aucun distracteur n'est faussement attribué.",
+   "preuve": "5250 + 4600 = 9850 ; 4000 + 3400 = 7400 ; 5000 − 350 = 4650 ; 5000 − 1150 = 3850 (script). Options de 04#6 : 250/450/550/650 ; de 05#6 : 300/400/500/600 ; de 04#2 : 1 د 500 / 3 د 200 / 3 د 500 / 4 د 500.",
+   "correction": {
+    "champ": "explanation",
+    "avant": "الْخَطَأُ الشَّائِعُ: جَمْعُ الثَّمَنَيْنِ بَدَلَ طَرْحِهِمَا.",
+    "apres": "انْتَبِهْ: نَطْرَحُ ثَمَنَ الشِّرَاءِ مِنْ ثَمَنِ الْبَيْعِ بَعْدَ تَحْوِيلِ الْمَبْلَغَيْنِ إِلَى الْمِلِّيمِ، وَلَا نَجْمَعُهُمَا."
+   }
+  },
+  {
+   "lieu": "cours.md § 🧮 تَأْدِيَةُ مَبْلَغٍ بِقِطَعٍ مُخْتَلِفَةٍ",
+   "gravite": "P2",
+   "categorie": "formulation",
+   "constat": "Règle « toujours » : « نَبْدَأُ دَائِمًا بِالْقِطْعَةِ الْكَبِيرَةِ » prise à la lettre fait commencer par la plus grande pièce disponible même si elle dépasse le montant (un billet de 5 د pour 700 مليم). Il faut « la plus grande pièce qui ne dépasse pas ce qui reste à payer ». Avec les dénominations tunisiennes (système 1-2-5) la méthode gloutonne donne bien le minimum ; vérifié par énumération pour les quatre questions (1 د 700 → 3 ; 1 د 500 → 2 ; 1 د 700 avec 100 → 3 ; 2 د 600 → 4).",
+   "preuve": "Programmation dynamique sur les jeux de pièces des énoncés : 3, 2, 3, 4 pièces — clés justes.",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "نَبْدَأُ دَائِمًا بِالْقِطْعَةِ الْكَبِيرَةِ:",
+    "apres": "نَأْخُذُ كُلَّ مَرَّةٍ أَكْبَرَ قِطْعَةٍ لَا تَتَجَاوَزُ مَا بَقِيَ مِنَ الْمَبْلَغِ:"
+   }
+  },
+  {
+   "lieu": "exercices/05-entrainement.json#2",
+   "gravite": "P2",
+   "categorie": "non-enseigne",
+   "constat": "Comparer deux montants écrits dans des unités différentes (2 د 300 مليم / 2 500 مليم) n'est pas enseigné : le cours convertit mais ne montre jamais une comparaison. La méthode (convertir puis comparer) est dans l'explication ; une ligne d'exemple dans § قراءة وكتابة المبالغ suffirait.",
+   "preuve": "Aucune occurrence de « أكبر / نقارن » dans cours.md hors de l'astuce « الدينار أكبر بكثير من المليم ».",
+   "correction": {
+    "champ": "cours.md",
+    "avant": "- نُحَوِّلُهُ كُلَّهُ إِلَى مِلِّيمٍ: 3 × 1000 + 500 = 3000 + 500 = 3500 مِلِّيمٍ.",
+    "apres": "- نُحَوِّلُهُ كُلَّهُ إِلَى مِلِّيمٍ: 3 × 1000 + 500 = 3000 + 500 = 3500 مِلِّيمٍ.\n- لِنُقَارِنَ مَبْلَغَيْنِ نُحَوِّلُهُمَا إِلَى الْمِلِّيمِ أَوَّلًا: 3 د 500 مِلِّيمٍ = 3500 مِلِّيمٍ، وَهُوَ أَكْبَرُ مِنْ 3200 مِلِّيمٍ."
+   }
+  },
+  {
+   "lieu": "cours.md § 🏪 مَسَائِلُ الشِّرَاءِ وَالْبَيْعِ وَالرِّبْحِ",
+   "gravite": "P2",
+   "categorie": "hors-programme",
+   "constat": "La fiche (§ النقود) borne le thème à dinar/millime, payer et rendre la monnaie ; « الربح = ثمن البيع − ثمن الشراء » n'y figure pas, alors que six questions le testent (02-boss#4, 03#6, 04#3, 04#6, 05#6 et le cours). Le calcul n'est qu'une soustraction, accessible à 9-10 ans ; doute : la fiche ne transcrit pas la grille séquentielle p.77 cellule par cellule. À confirmer sur le manuel.",
+   "preuve": "maths.md l.84-88 : « Concepts : الدينار والمليم، 1 د = 1000 مليم ; تأدية المبلغ وحساب الباقي ».",
+   "correction": null
+  },
+  {
+   "lieu": "quiz.json + exercices/* (montants)",
+   "gravite": "P2",
+   "categorie": "langue",
+   "constat": "Tamyīz des nombres composés vocalisé au génitif : « 250 مِلِّيمٍ », « 450 مِلِّيمٍ », « 1 د 50 مِلِّيمٍ », « 3 050 مِلِّيمٍ », « 20 مِلِّيمٍ », « 10 مِلِّيمٍ », « 403 مِلِّيمٍ »… Lu en toutes lettres, le tamyīz suit le dernier élément : 11-99 → accusatif singulier (« مِئَتَانِ وَخَمْسُونَ مِلِّيمًا »), 3-10 → génitif pluriel (« عَشَرَةُ مِلِّيمَاتٍ »). Doute P1/P2 : l'usage fige l'unité après un nombre écrit en chiffres, et la convention est uniforme dans tout le corpus (probablement plusieurs niveaux) ; je le signale sans proposer de réécriture massive.",
+   "preuve": "Règle du تمييز العدد : المئة والألف → مفرد مجرور ; 11-99 → مفرد منصوب ; 3-10 → جمع مجرور ; dans un nombre composé, le tamyīz suit le dernier nombre prononcé.",
+   "correction": null
+  },
+  {
+   "lieu": "exercices/01-pratique.json#2",
+   "gravite": "P3",
+   "categorie": "style",
+   "constat": "Distracteur « 2 د فَقَطْ » (et quiz#2 « نَطْرَحُ 1000 ») : peu plausibles, n'encodent pas une erreur réelle.",
+   "preuve": "—",
+   "correction": null
+  },
+  {
+   "lieu": "exercices/06-hisab-dhihni.json#5",
+   "gravite": "P3",
+   "categorie": "forme",
+   "constat": "Option « 1200 مِلِّيمٍ » sans espace de groupement alors que l'option voisine écrit « 12 000 » : la clé se distingue par sa graphie.",
+   "preuve": "—",
+   "correction": null
+  }
+ ],
+ "verdict": "43/43 clés justes, chaque diagnostic recalculé (aucun ne charge un mauvais calcul) ; à corriger : la liste incomplète des pièces (2 د et 5 د manquent) et le tamyīz fautif « 2 قِطْعَةٍ » dans trois options."
+}
