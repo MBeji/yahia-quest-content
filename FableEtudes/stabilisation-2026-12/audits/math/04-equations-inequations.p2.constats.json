@@ -1,0 +1,108 @@
+{
+  "matiere": "math",
+  "chapitre": "04-equations-inequations (tranche 2/2 : exercices 18 à 35)",
+  "questions_auditees": 126,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "non audité ici (tranche 1) — lu pour « testé donc enseigné » seulement",
+    "teste_donc_enseigne": "ok sauf la réunion d'intervalles ∪ / « au moins une des deux inéquations » (31-devoir#7), jamais enseignée ; le reste (calcul littéral ch.03, radicaux et √(a²) = |a| ch.02, valeur absolue ch.19, inverses et encadrements ch.17, puissances ch.16, solution admissible, double inéquation, droite graduée) est enseigné dans ce chapitre ou un chapitre antérieur",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "missions d'examen conformes aux transcriptions officielles (2002, 2003, 2005–2009, 2011, 2013, 2016, 2017, 2022, 2024 lues et comparées : énoncés, valeurs et enchaînement fidèles ; adaptations QCM sans altération) ; deux items des devoirs à la limite du programme : encadrement d'un produit à bornes négatives (32#8) et combinaison de deux inéquations (31#7)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/31-devoir-comparaison-de-inverses-et-reunion-d-intervalles.json#7",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question demande l'ensemble des x vérifiant « إحدى المتراجحتين على الأقلّ » et attend la réunion ]−∞ ; −2] ∪ ]3 ; +∞[. Ni la notion de réunion de deux ensembles de solutions, ni l'écriture d'intervalles avec ∪ ne sont enseignées dans cours.md (le cours ne traite que l'intersection de deux conditions, § ⚖️ المتراجحة المزدوجة, 🗡️) ; ch. 19 enseigne « أو » pour |x| > r mais sans le symbole ∪ ni la réunion d'intervalles. La fiche (maths.md, ch. 7) inscrit la réunion ∪ d'intervalles au programme (p.102) mais précise « Systèmes d'inéquations / intersection de deux ensembles de solutions d'inéquations : absents en tant que notion » : la combinaison de deux inéquations est donc à la limite du programme (signalé, aucune suppression proposée). La clé est juste.",
+      "preuve": "3x + 2 ≤ −4 ⟺ x ≤ −2 ; −2x + 1 < −5 ⟺ −2x < −6 ⟺ x > 3 ; « au moins une » = réunion ]−∞ ; −2] ∪ ]3 ; +∞[ (clé c, exacte). grep « ∪ » et « اتّحاد » dans content/math/*/cours.md : seules occurrences ℝ = ℚ ∪ I et ℝ = ℝ+ ∪ ℝ− (ch. 01).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ إذا أُعطيت شرطَين منفصلَين (مثل x > 1 و x < 6) فالحلّ هو **تقاطع الشرطين**: 1 < x < 6؛ والحلول الصحيحة (الأعداد الطبيعية الممكنة) هنا هي 2 و3 و4 و5.",
+        "apres": "> 🗡️ إذا أُعطيت شرطَين منفصلَين (مثل x > 1 و x < 6) فالحلّ هو **تقاطع الشرطين**: 1 < x < 6؛ والحلول الصحيحة (الأعداد الطبيعية الممكنة) هنا هي 2 و3 و4 و5.\n\n> 🗡️ وإذا طُلبت الأعداد التي تحقّق **أحد** الشرطين على الأقلّ (مثل x < −1 أو x ≥ 4) فالحلّ هو **اتّحاد** المجموعتين، ويُكتب بالرمز ∪: ]−∞ ; −1[ ∪ [4 ; +∞[ — منطقتان منفصلتان على المستقيم المدرّج، والحلول الصحيحة بينهما (من −1 إلى 3) مستبعدة."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/32-devoir-trinome-produit-nul-et-encadrement-de-produit.json#8",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "L'énoncé impose la méthode des « quatre produits » pour encadrer un produit dont un facteur a des bornes négatives. La fiche (maths.md, ch. 7, § ❌) range « Encadrement avec bornes négatives dans un produit » hors du champ de la règle du manuel (produit de bornes positives uniquement). La méthode est enseignée au ch. 17 (🗡️ « الجداءات الأربعة »), d'où le doute : P1 et non plus. La clé (−42 ≤ T ≤ −12) est juste ; on peut l'atteindre dans le programme en passant par l'opposé positif 6 − x — correction proposée, même clé, mêmes options.",
+      "preuve": "−6 ≤ x − 6 ≤ −3 et 4 ≤ x + 4 ≤ 7 ; produits −24, −42, −12, −21 → [−42 ; −12]. Voie du programme : 3 ≤ 6 − x ≤ 6 et 4 ≤ x + 4 ≤ 7 (bornes positives) → 12 ≤ (6 − x)(x + 4) ≤ 42 → −42 ≤ T ≤ −12. Contrôle : T(0) = −24, T(1) = −25, T(3) = −21, tous dans [−42 ; −12] ; −24 ≤ T ≤ −21 est faux (T(1) = −25).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "نفترض أنّ x يحقّق 0 ≤ x ≤ 3. نحسب الجداءات الأربعة لحدّي حصر x − 6 وحدّي حصر x + 4، ثمّ نستنتج حصرًا للعدد T(x) = (x − 6)(x + 4).\nما هذا الحصر؟",
+          "apres": "نفترض أنّ x يحقّق 0 ≤ x ≤ 3. نحصر العددين الموجبين 6 − x و x + 4، ثمّ نضرب الحصرين طرفًا بطرف لنستنتج حصرًا للعدد T(x) = (x − 6)(x + 4) = −(6 − x)(x + 4).\nما هذا الحصر؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "لدينا −6 ≤ x − 6 ≤ −3 و 4 ≤ x + 4 ≤ 7. الجداءات الأربعة لحدودهما: (−6) × 4 = −24، و (−6) × 7 = −42، و (−3) × 4 = −12، و (−3) × 7 = −21. أصغرها −42 وأكبرها −12، إذن −42 ≤ T(x) ≤ −12 ✓. الخطأ الشائع: ضرب الحدّين الأصغرين معًا والأكبرين معًا طرفًا بطرف، (−6) × 4 = −24 و (−3) × 7 = −21، فيخرج −24 ≤ T(x) ≤ −21 وهو خاطئ لأنّ T(1) = −25. هذا الضرب لا يصحّ إلّا إذا كانت كلّ الحدود موجبة. ومن نسي الإشارة السالبة للعامل الأوّل وجد 12 ≤ T(x) ≤ 42.",
+          "apres": "من 0 ≤ x ≤ 3 نضرب في −1 فينقلب الترتيب: −3 ≤ −x ≤ 0، ثمّ نضيف 6: 3 ≤ 6 − x ≤ 6 ؛ ونضيف 4 إلى الحصر المعطى: 4 ≤ x + 4 ≤ 7. الحدود كلّها موجبة، فنضرب الحصرين طرفًا بطرف: 3 × 4 ≤ (6 − x)(x + 4) ≤ 6 × 7، أي 12 ≤ (6 − x)(x + 4) ≤ 42. وبما أنّ T(x) = −(6 − x)(x + 4) نضرب في −1 فينقلب الترتيب: −42 ≤ T(x) ≤ −12 ✓. الخطأ الشائع: ضرب حصرَي x − 6 و x + 4 طرفًا بطرف مع أنّ حدود الأوّل سالبة، (−6) × 4 = −24 و (−3) × 7 = −21، فيخرج −24 ≤ T(x) ≤ −21 وهو خاطئ لأنّ T(1) = −25: الضرب طرفًا بطرف لا يصحّ إلّا إذا كانت كلّ الحدود موجبة. ومن نسي الضرب الأخير في −1 أبقى 12 ≤ T(x) ≤ 42."
+        }
+      ],
+      "suite": "reporté au propriétaire : la méthode des quatre produits (bornes négatives) est hors fiche mais enseignée au chapitre 17 — décision de périmètre à l'échelle de deux chapitres ; question laissée telle quelle (clé juste)."
+    },
+    {
+      "lieu": "exercices/35-examen-2024-generale-ex3-developper-produit-nul-encadrement-valeur-absolue-intervalle-carre-parfait-inequation.json#7",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "L'explication donne comme erreur courante « إدخال 0 لأنّ المتراجحة صارمة » : c'est précisément parce que l'inégalité T < −9 est stricte que 0 est exclu ; la cause énoncée est inversée (l'élève inclut 0 en NÉGLIGEANT la stricte). Le diagnostic du distracteur {−1 ; 0} (inclure 0) est juste, sa justification est fausse. Dans le doute P0/P1 (le calcul nommé — inclure 0 — donne bien le distracteur), P1.",
+      "preuve": "T(0) = (1/√2)² − 19/2 = 1/2 − 19/2 = −9, et −9 < −9 est faux : 0 exclu à cause de la stricte ; T(−1) = 1 − √2 − 9 = −8 − √2 ≈ −9,41 < −9 ✓.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع: إدخال 0 لأنّ المتراجحة صارمة ؛",
+        "apres": "الخطأ الشائع: إدخال 0 بإهمال صرامة المتراجحة ؛"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : la raison donnée à l'erreur est inversée (la stricte exclut 0) — une explication fausse sur le diagnostic d'un distracteur.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/35-examen-2024-generale-ex3-developper-produit-nul-encadrement-valeur-absolue-intervalle-carre-parfait-inequation.json#8",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Tashkeel posé faux : « فحلاّها » porte la shadda sur l'alif ; elle appartient au lām (حلّاها، مثنّى حلّ مضاف).",
+      "preuve": "حلّ (shadda sur اللام) + ا (alif du duel) + ها : la forme juste est « فحلّاها ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فحلاّها",
+        "apres": "فحلّاها"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/28-examen-2016-generale-ex3-radicaux-inverses-puissance-trinome-equation.json#8",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Terminologie : l'explication dit « المتباينة » (deux fois : « اتجاه المتباينة »), terme absent du manuel tunisien et du cours, qui disent « لا مساواة » / « التراجح » (cf. fiche, vocabulaire p.103). Juste mais hors terminologie officielle.",
+      "preuve": "cours.md : « إشارة التراجح », « لا مساواة » ; fiche § 3 : لا مساواة (p.103).",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "فالإضافة لا تغيّر اتجاه المتباينة",
+          "apres": "فالإضافة لا تغيّر اتّجاه التراجح"
+        },
+        {
+          "champ": "explanation",
+          "avant": "عكس اتجاه المتباينة عند نقل",
+          "apres": "عكس اتّجاه التراجح عند نقل"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/22-examen-2007-ex1-reduire-inequation-facteur-commun-produit-nul.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La figure ne montre que la droite graduée avec la graduation 2 (ni cercle ni flèche), mais l'énoncé demande « أيّ وصف صحيح لهذا التمثيل » comme si la représentation était dessinée. Univoque une fois relu (on décrit la représentation à faire), mais le démonstratif renvoie à un objet absent.",
+      "preuve": "SVG : un axe, graduations −3…5, un trait rouge vertical et l'étiquette 2 en x = 208,8 ; aucun cercle, aucune flèche de solution.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أيّ وصف صحيح لهذا التمثيل ؟",
+        "apres": "أيّ وصف صحيح للتمثيل الذي نرسمه ؟"
+      }
+    }
+  ],
+  "verdict": "Tranche saine : 126/126 clés justes, chaque diagnostic de distracteur recalculé (aucun ne nomme un calcul qui ne le donne pas), figures exactes ; 4 P1 (réunion d'intervalles non enseignée, encadrement à bornes négatives hors fiche, une justification d'erreur inversée, une shadda mal placée) et 2 P2."
+}
