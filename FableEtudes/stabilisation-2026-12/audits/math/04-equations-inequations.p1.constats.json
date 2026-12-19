@@ -1,0 +1,180 @@
+{
+  "matiere": "math",
+  "chapitre": "04-equations-inequations (tranche 1/2)",
+  "questions_auditees": 115,
+  "desaccords": 3,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un P0 : la règle « جذر العامل = مقابل ما في القوس / اقلب الإشارة دائمًا » est fausse hors facteur x + c ; tous les exemples, pièges et verifie re-dérivés (sympy) sont justes ; deux figures vraies (bassin 6 × 3 à l'échelle ; demi-droites x < 5 et x ≥ −3).",
+    "teste_donc_enseigne": "ok dans l'ensemble (valeur absolue, conjugué, rationalisation, encadrement viennent des chapitres 19, 02, 17 de displayOrder antérieur ; 15#2 et 15#4-6 rappellent la règle dans l'énoncé) ; exception : 06-defi-concours#4 résolu par un système (chapitre 05, ultérieur).",
+    "clarte_pour_l_age": "ok ; méthode « أربع حالات » incomplète (x ≤ a absent, P2).",
+    "fidelite_fiche": "ok — définitions de l'équation (ax = b, a ≠ 0) et de l'inéquation (لا مساواة, ax + b ≤ 0…) conformes aux encadrés p.95 et p.103 ; le bloc B du manuel (encadrement, intervalles, |x| ≤ a) est porté par les chapitres 17 et 19 de l'app ; rien d'hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🛡️ مبدأ الجداء المعدوم",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La règle généralisée du piège (« اقلب الإشارة دائمًا ») et du ::: retenir (« جذر العامل هو مقابل ما تراه في القوس ») est fausse prise à la lettre dès que le coefficient de x n'est pas 1 : elle n'est vraie que pour un facteur x + c. Le cours lui-même la contredit dans son ::: verifie (2x − 1 → 1/2) et dans l'exemple 2x(3x − 6) = 0 (→ 2), et les questions testent des facteurs où elle donne le distracteur.",
+      "preuve": "Facteur (3 − x) (exercices/02-boss.json#5) : « مقابل ما تراه » = −3, or 3 − x = 0 ⟺ x = 3 ; la règle produit exactement le distracteur {−7 ; −3}. Facteur (2x − 1) (verifie du cours) : opposé de −1 = 1, or 2x − 1 = 0 ⟺ x = 1/2. Facteur (3x + 5) (exercices/13#5) : opposé = −5, racine −5/3 (c'est le distracteur {1 ; −5}). La règle n'est juste que pour un facteur de la forme x + c.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "> x = **−5**: الجذر هو **مقابل** العدد الظاهر في القوس. اقلب الإشارة دائمًا.",
+          "apres": "> x = **−5**: حين يكون معامل x هو 1، فالجذر هو **مقابل** العدد الظاهر في القوس. وفي غير ذلك نحلّ معادلة العامل: 3 − x = 0 تعطي x = 3، و 2x − 1 = 0 تعطي x = 1/2."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "جداء معدوم ⟹ أحد عامليه معدوم ؛ وجذر العامل هو **مقابل** ما تراه في القوس.",
+          "apres": "جداء معدوم ⟹ أحد عامليه معدوم ؛ وجذر كلّ عامل نجده بحلّ «العامل = 0»: جذر (x + 5) هو **−5**، وجذر (2x − 1) هو 1/2."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur 17 (« خطأ إشارة عند الجمع فيخرج 17 ») ne produit pas 17. En outre l'explication résout par un système à deux inconnues (somme des deux équations), notion du chapitre 05-systemes (displayOrder 15), non encore enseignée au chapitre 04 (displayOrder 8) — P1 non-enseigné réglé par la même réécriture, à une inconnue.",
+      "preuve": "Une erreur de signe à la somme des équations x + y = 25 et 2x − y = 8 donne 3x = 25 − 8 = 17, soit x = 17/3, pas 17 (sympy, les 16 combinaisons de signes : x = 17 n'apparaît qu'avec deux erreurs simultanées, y = −42). 17 s'obtient en revanche par 25 − 8 (prendre 8 pour le second nombre). Clé c = 11 juste : x + (2x − 8) = 25 ⟹ x = 11.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نضع x الأوّل وy الثاني: x + y = 25 و2x − y = 8. بجمع المعادلتين (يُحذف y): 3x = 33، ومنه x = 11 (ثمّ y = 14). ✓ (تحقّق: 11 + 14 = 25 و2×11 − 14 = 22 − 14 = 8). الخطأ الشائع: إعطاء قيمة الثاني 14 بدل الأوّل؛ أو خطأ إشارة عند الجمع فيخرج 17.",
+        "apres": "نسمّي العدد الأوّل x، فالعدد الثاني 25 − x. «ضعف الأوّل يفوق الثاني بـ 8» تُكتب 2x − (25 − x) = 8، أي 2x − 25 + x = 8، ومنه 3x = 33 و x = 11 (والثاني 14). ✓ (تحقّق: 11 + 14 = 25 و2×11 − 14 = 22 − 14 = 8). الخطأ الشائع: إعطاء قيمة الثاني 14 بدل الأوّل؛ ومن ظنّ أنّ العدد الثاني هو 8 نفسه طرحه من المجموع فوجد 25 − 8 = 17."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : « مبدأ الجداء المعدوم », titre exact de la section du cours (## 🛡️ مبدأ الجداء المعدوم) et terme employé par quiz.json#2 et 01-pratique#3, est refusée (après normalisation « مبداالجداءالمعدوم » ≠ toutes les formes acceptées).",
+      "preuve": "normalizeRecallText : clé « قاعدهالجداءالمعدوم », acceptées « الجداءالمعدوم », « قاعدهانعدامالجداء », « خاصيهالجداءالمعدوم » ; aucune n'égale « مبداالجداءالمعدوم ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الجداء المعدوم\", \"قاعدة انعدام الجداء\", \"خاصيّة الجداء المعدوم\"]",
+        "apres": "[\"الجداء المعدوم\", \"قاعدة انعدام الجداء\", \"خاصيّة الجداء المعدوم\", \"مبدأ الجداء المعدوم\", \"مبدأ انعدام الجداء\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : la formulation même du cours (« قلب إشارة التراجح », retenir « اقلب إشارة التراجح ») et celle de l'énoncé (« علامة التراجح ») sont refusées ; seules « قلب الإشارة », « قلب التراجح », « قلب/عكس اتّجاه التراجح » passent.",
+      "preuve": "Normalisé : « قلباشارهالتراجح », « عكساشارهالتراجح », « قلبعلامهالتراجح », « نقلبالاشاره » n'égalent aucune forme acceptée (comparaison exacte après normalisation, free-answer.ts).",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"عكس اتّجاه التراجح\", \"قلب الإشارة\", \"قلب التراجح\", \"عكس الإشارة\"]",
+        "apres": "[\"عكس اتّجاه التراجح\", \"قلب الإشارة\", \"قلب التراجح\", \"عكس الإشارة\", \"قلب إشارة التراجح\", \"عكس إشارة التراجح\", \"قلب علامة التراجح\", \"عكس علامة التراجح\", \"نقلب الإشارة\", \"نقلب إشارة التراجح\", \"نعكس اتّجاه التراجح\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : le terme officiel du manuel et du cours, « معادلة من الدرجة الأولى ذات مجهول واحد » (encadré p.95, définition du cours), est refusé ; seule la variante « بمجهول واحد » est acceptée.",
+      "preuve": "Normalisé « معادلهمنالدرجهالاوليذاتمجهولواحد » ≠ « معادلهمنالدرجهالاوليبمجهولواحد » ; aucune autre forme acceptée ne coïncide.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"معادلة\", \"المعادلة من الدرجة الأولى\", \"معادلة من الدرجة الأولى بمجهول واحد\"]",
+        "apres": "[\"معادلة\", \"المعادلة من الدرجة الأولى\", \"معادلة من الدرجة الأولى بمجهول واحد\", \"معادلة من الدرجة الأولى ذات مجهول واحد\", \"المعادلة من الدرجة الأولى ذات مجهول واحد\"]"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte à question ouverte (« ماذا تقول هذه الدائرة المملوءة عن العدد 4؟ ») : les réponses justes les plus naturelles — « 4 حلّ للمتراجحة », « 4 من الحلول », « 4 مشمول » — sont refusées (le chiffre 4 ou le mot « حلّ » suffit à faire échouer la comparaison exacte).",
+      "preuve": "Normalisé « 4مشمول », « العدد4مشمول », « 4حلللمتراجحه », « منالحلول » ≠ « مشمول », « الطرفمشمول », « ينتمياليمجموعهالحلول », « محسوبضمنالحلول ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الطرف مشمول\", \"ينتمي إلى مجموعة الحلول\", \"محسوب ضمن الحلول\"]",
+        "apres": "[\"الطرف مشمول\", \"ينتمي إلى مجموعة الحلول\", \"محسوب ضمن الحلول\", \"4 مشمول\", \"العدد 4 مشمول\", \"مشمول في الحلول\", \"4 حلّ\", \"العدد 4 حلّ للمتراجحة\", \"حلّ للمتراجحة\", \"من الحلول\", \"ينتمي إلى الحلول\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord fautif dans l'explication : « لتكن عرض المستطيل » — « عرض » est masculin.",
+      "preuve": "عَرْض اسم مذكّر ؛ يُقال «ليكن عرض المستطيل x».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لتكن عرض المستطيل x سم، فطوله (x + 9) سم. المحيط = 2(الطول + العرض) = 54، إذن: 2(x + 9 + x) = 54. نبسّط: 2(2x + 9) = 54، أي 4x + 18 = 54. نطرح 18: 4x = 36، نقسم على 4: x = 9 سم (العرض). الطول = 9 + 9 = 18 سم. التحقّق: 2(18 + 9) = 2 × 27 = 54 سم ✓",
+        "apres": "ليكن عرض المستطيل x سم، فطوله (x + 9) سم. المحيط = 2(الطول + العرض) = 54، إذن: 2(x + 9 + x) = 54. نبسّط: 2(2x + 9) = 54، أي 4x + 18 = 54. نطرح 18: 4x = 36، نقسم على 4: x = 9 سم (العرض). الطول = 9 + 9 = 18 سم. التحقّق: 2(18 + 9) = 2 × 27 = 54 سم ✓"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📐 تمثيل حلول المتراجحة على المستقيم",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La ::: methode « أربع حالات » omet le cas x ≤ a (sert pour ]−∞ ; 2] du verifie et pour 05#4, 02#4) alors qu'elle traite x < a ; l'élève doit le déduire.",
+      "preuve": "Liste : x > a, x ≥ a, x < a, a ≤ x ≤ b.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **x < a**: سهم إلى اليسار من a مع دائرة مفتوحة.",
+        "apres": "- **x < a**: سهم إلى اليسار من a مع دائرة مفتوحة ؛ و **x ≤ a**: السهم نفسه مع دائرة **مملوءة**."
+      }
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé et l'explication donnent la forme générale ax + b = 0, alors que le cours (et l'encadré du manuel p.95) définit l'équation du premier degré par la forme ax = b ; équivalent, mais l'élève ne retrouve pas la forme apprise.",
+      "preuve": "cours.md § 🏰 : « تؤول كتابتها إلى الشكل ax = b ».",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication ne dit jamais la réponse attendue (« نقلب اتّجاه التراجح ») : elle commence par un fragment (« الضرب أو القسمة بعدد سالب فقط… »).",
+      "preuve": "الضرب أو القسمة بعدد سالب فقط، لا الجمع ولا الطرح. هنا −2x < 6 تعطي x > −3. تحقّق بقيمة: x = 0 يحقّق المتراجحة الأصلية (0 < 6) ويحقّق x > −3، بينما لو أبقينا الإشارة لحصلنا على x < −3 التي يستثنيها 0.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الضرب أو القسمة بعدد سالب فقط، لا الجمع ولا الطرح. هنا −2x < 6 تعطي x > −3. تحقّق بقيمة: x = 0 يحقّق المتراجحة الأصلية (0 < 6) ويحقّق x > −3، بينما لو أبقينا الإشارة لحصلنا على x < −3 التي يستثنيها 0.",
+        "apres": "نقلب اتّجاه التراجح، لأنّ الضرب أو القسمة بعدد سالب يقلب الترتيب، أمّا الجمع والطرح فلا. هنا −2x < 6 تعطي x > −3. تحقّق بقيمة: x = 0 يحقّق المتراجحة الأصلية (0 < 6) ويحقّق x > −3، بينما لو أبقينا الإشارة لحصلنا على x < −3 التي يستثنيها 0."
+      }
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est la seule option longue portant une précision entre parenthèses « (مجال) » ; de plus l'explication écrit l'intervalle avec le point-virgule arabe « ]−∞ ؛ 5[ » (U+061B, même risque bidi que la virgule arabe dans une notation) — idem quiz.json#5 « [−3 ؛ +∞[ ».",
+      "preuve": "Options a/c/d sans parenthèse ; U+061B présent dans les deux explications.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "المعادلة تُعطي عددًا واحدًا (أو عددًا محدودًا من الحلول)، بينما المتراجحة تُعطي مجموعةً من الأعداد تُمثَّل بمجال على المستقيم العددي، مثل x ∈ ]−∞ ؛ 5[.",
+          "apres": "المعادلة تُعطي عددًا واحدًا (أو عددًا محدودًا من الحلول)، بينما المتراجحة تُعطي مجموعةً من الأعداد تُمثَّل بمجال على المستقيم العددي، مثل x ∈ ]−∞ ; 5[."
+        },
+        {
+          "champ": "quiz.json#5 explanation",
+          "avant": "x ≥ −3 يعني أنّ −3 مشمول (دائرة مملوءة) والحلول تمتدّ نحو اليمين نحو +∞. الحلّ بالمجال: x ∈ [−3 ؛ +∞[.",
+          "apres": "x ≥ −3 يعني أنّ −3 مشمول (دائرة مملوءة) والحلول تمتدّ نحو اليمين نحو +∞. الحلّ بالمجال: x ∈ [−3 ; +∞[."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#6",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indice de forme : la clé est la seule option qui porte une justification (« القسمة على سالب تعكس الاتّجاه »), les distracteurs ne donnent qu'un résultat.",
+      "preuve": "a : « نعم، القسمة على سالب تعكس الاتّجاه، الصواب x < −3 » vs b/c : « نعم، الصواب … ».",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/02-boss.json, 03-revision.json, 06-defi-concours.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampe de difficulté non monotone (02 : 2,2,3,3,2,3,3 ; 03 : 3,2,2,3,… ; 06 : 2,3,3,3,3,2,3) : le tri par difficulté réordonne silencieusement ces questions indépendantes ; et les graduations de la figure du cours § 🧪 utilisent le tiret « -4 » au lieu du signe moins « −4 ».",
+      "preuve": "Champs difficulty ; texte SVG « -4 », « -3 »…",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés toutes justes (112/115 en accord ; les 3 désaccords sont des formes justes refusées en réponse courte) et diagnostics de distracteurs vérifiés au script ; à corriger : la règle du cours sur la racine d'un facteur (P0), le diagnostic faux de 06#4 (P0), et quatre listes acceptedAnswers trop étroites (P1)."
+}
