@@ -178,6 +178,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-3eme-sec-sciences-exp`) | ✅ validée R-7 | 14/14 | — pas d'examen national | — |
+| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ❌ 0/12 | — pas d'examen national | écrire la matière (12 chapitres) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
