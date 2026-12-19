@@ -170,6 +170,7 @@ Lecture des colonnes :
 | anglais (`english-…` × 4 sections) | ✅ complète (2026-12-19) | 11/11 | — pas d'examen national | — (les 20 leçons Arts/Économie sont transcrites au §4 quater de la fiche ; en faire du contenu est à décider) |
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
+| chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ❌ 0/18 | — pas d'examen national | écrire la matière (18 chapitres) |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
 
 ### 3ᵉ année secondaire (6 sections)
