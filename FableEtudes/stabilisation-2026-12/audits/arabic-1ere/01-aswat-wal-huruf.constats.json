@@ -1,0 +1,120 @@
+{
+  "matiere": "arabic-1ere",
+  "chapitre": "01-aswat-wal-huruf",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — chaque son initial cité (م، ت، ش، س، د، ب) et chaque règle de points (ب، ت، ث، د/ذ) re-vérifiés, justes",
+    "teste_donc_enseigne": "P1 — les questions testent ل (identification, ليمون, « ل sans point »), ر/ز (رمّان، زهرة), ق (قمر) ; aucune de ces lettres n'est enseignée dans cours.md (voir constat cours.md § 🌞)",
+    "clarte_pour_l_age": "ok — phrases courtes, mots concrets, figures colorées ; pas de blocs ::: verifie ni d'exemple résolu (patron des sept temps non suivi, hors axe justesse)",
+    "fidelite_fiche": "ok — fiche 1ere-base/arabe.md § 4 (slug 01, تعرّف الحرف, unités 1→7) ; pas de contradiction"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🌞 أَصْوَاتٌ فِي أَوَّلِ الْكَلِمَةِ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les lettres ل، ر، ز، ق sont testées (01-pratique#2 « ما هذا الحرف » = ل ; 03-revision#2 ليمون ← ل ; 03-revision#6 « ل sans point » ; 02-boss#5 رمّان/زهرة ← ر puis ز ; 04-defi#3 قمر ← ق ; 04-defi#5 ز et ل) mais le cours n'en enseigne aucune : il ne montre que م، ت، ش، س، د، ب، ث، ذ. La différence ر/ز (un point) n'est dite que dans une explication.",
+      "preuve": "Relevé exhaustif des lettres de cours.md : م (§ 🔤), ت (§ 🍎), ش، س، د، ب (§ 🌞), ب، ت، ث (tableau), د، ذ (piège). ل، ر، ز، ق : absents. Le résumé ne les porte pas non plus.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **بَطَّةٌ** تَبْدَأُ بِصَوْتِ **ب**.",
+          "apres": "- **بَطَّةٌ** تَبْدَأُ بِصَوْتِ **ب**.\n- **لَيْمُونٌ** تَبْدَأُ بِصَوْتِ **ل**.\n- **قَمَرٌ** تَبْدَأُ بِصَوْتِ **ق**.\n- **رُمَّانٌ** تَبْدَأُ بِصَوْتِ **ر**، وَ**زَهْرَةٌ** تَبْدَأُ بِصَوْتِ **ز**. الْحَرْفُ **ز** مِثْلُ **ر**، لَكِنْ فَوْقَهُ نُقْطَةٌ وَاحِدَةٌ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "شَمْسٌ ← **ش**، سَمَكَةٌ ← **س**، دَارٌ ← **د**، بَطَّةٌ ← **ب**.",
+          "apres": "شَمْسٌ ← **ش**، سَمَكَةٌ ← **س**، دَارٌ ← **د**، بَطَّةٌ ← **ب**، لَيْمُونٌ ← **ل**، قَمَرٌ ← **ق**، رُمَّانٌ ← **ر**، زَهْرَةٌ ← **ز** (**ز** مِثْلُ **ر** مَعَ نُقْطَةٍ فَوْقَهُ)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "La figure censée être une بطّة n'a ni bec sur la tête ni pattes : corps ovale jaune, tête ronde, deux traits orange obliques qui partent du haut de la tête (lus comme des oreilles) et une bosse orange sur le flanc. Un enfant de 6 ans peut y voir un poussin (فلّوس/كتكوت), un chat (قطّ/قطّوس, et « مشّ » dans l'usage tunisien, initiale م — qui est une option) ou un hibou. La réponse ne se déduit alors que par élimination.",
+      "preuve": "Géométrie du SVG : tête = cercle (60,40) r20 ; traits orange (44,34)→(32,24) et (76,34)→(88,24), donc vers le haut et l'extérieur, symétriques = oreilles/aigrettes, pas un bec ; seule forme saillante restante (86,70)→(100,76)→(86,84) sur le corps. Doute : je n'ai pas pu rendre l'image (pas de moteur SVG dans la session) ; P1 et non P0, la clé ب reste juste si l'image est lue « بطّة ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<path d=\"M44 34 l-12 -10\" stroke=\"#f59e0b\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M76 34 l12 -10\" stroke=\"#f59e0b\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+        "apres": "<path d=\"M78 38 l18 4 l-18 6 z\" fill=\"#f97316\" stroke=\"#1f2937\" stroke-width=\"2\"/><path d=\"M40 118 l-8 6 h16 z M72 118 l-8 6 h16 z\" fill=\"#f97316\" stroke=\"#1f2937\" stroke-width=\"2\"/>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« أَيُّ الْحَرْفَيْنِ تَبْدَآنِ بِهِمَا » : « أيُّ الحرفين » demande « lequel des deux lettres » (un seul), alors que la question attend une paire et que le verbe et le pronom sont au duel. La construction se contredit. Doute : P0 possible (énoncé d'une matière de langue) ; je le classe P1 parce que le sens reste devinable par les options. Le chapitre a la bonne tournure en 02-boss#5.",
+      "preuve": "أيّ + مثنّى معرّف = choix d'UN élément parmi deux (أيُّ الرجلين جاء؟). Ici on veut identifier deux lettres : «ما الحرفان اللّذان…» (forme utilisée en 02-boss#5).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَيُّ الْحَرْفَيْنِ تَبْدَآنِ بِهِمَا عَلَى التَّرْتِيبِ؟",
+        "apres": "مَا الْحَرْفَانِ اللَّذَانِ تَبْدَآنِ بِهِمَا عَلَى التَّرْتِيبِ؟"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : faute de langue dans un énoncé d'une matière de langue (grille) ; « أيّ الحرفين » appelle un seul élément, la question attend la paire",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "niveau",
+      "constat": "Le distracteur « بَارٌ » (sans شدّة) désigne un bar / débit de boissons : mot à écarter pour des enfants de 6 ans (et sans sens concret pour eux). Doute : on peut le lire « بارٌّ » (pieux), mais sans شدّة c'est « bar » que lira un parent tunisien.",
+      "preuve": "بَارٌ (sans تضعيف) = emprunt « bar ». Remplacer par un nom réel de même gabarit, de trois lettres finissant par ـار, ne commençant pas par د : « غَارٌ » (grotte).",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "بَارٌ",
+        "apres": "غَارٌ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "ن apparaît en distracteur (et en 02-boss#2 avec « نقطة فوقه ») sans être enseigné ; un élève ne peut l'écarter qu'en connaissant déjà ب. Sans effet sur la clé.",
+      "preuve": "cours.md ne mentionne pas ن.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "الْحَرْفُ ن",
+        "apres": "الْحَرْفُ د"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Deux distracteurs de remplissage (« أنّه ملوّن », « أنّه أكبر حجمًا ») n'encodent aucune confusion réelle ; seul « مقلوب » est un piège plausible.",
+      "preuve": "La couleur et la taille ne distinguent aucune lettre ; un enfant les écarte sans connaître د/ذ.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "أَنَّهُ مُلَوَّنٌ",
+        "apres": "أَنَّ تَحْتَهُ نُقْطَةً وَاحِدَةً"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de fait de 01-pratique#6 (même énoncé « بأيّ حرف تبدأ كلمة «موز»؟ », trois options identiques, même clé) ; de même 05-entrainement#4 reprend 01-pratique#3 (même soleil, même clé ش).",
+      "preuve": "Comparaison des deux paires d'items.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَوْزٌ»؟",
+          "apres": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مِشْمِشٌ»؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "أَوَّلُ صَوْتٍ فِي كَلِمَةِ مَوْزٍ هُوَ «مـْ»، فَهِيَ تَبْدَأُ بِالْحَرْفِ م.",
+          "apres": "أَوَّلُ صَوْتٍ فِي كَلِمَةِ مِشْمِشٍ هُوَ «مـْ»، فَهِيَ تَبْدَأُ بِالْحَرْفِ م."
+        }
+      ]
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35 en accord) ; à reprendre : quatre lettres testées sans être enseignées, une figure « canard » non reconnaissable, une tournure fautive (أيّ الحرفين) et un distracteur « بار » inadapté à l'âge."
+}

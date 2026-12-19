@@ -1,0 +1,205 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "03-addition-soustraction",
+  "questions_auditees": 51,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "partiel — exemples re-dérivés justes (245 + 132, 586 − 241, 367 + 158 = 525, 524 − 168 = 356, 62 − 58 = 4, 100 − 65 = 35, 345 + 241 = 586, ? = 320 ; figures conformes) ; mais « الطرح بالزيادة » est défini comme le complément, contre la fiche (P1)",
+    "teste_donc_enseigne": "partiel — « المطروح منه / المطروح » jamais définis (P1) ; l'emprunt à travers un zéro, testé 5 fois, n'est pas montré (P1) ; terme inconnu dans une soustraction et stratégies de calcul mental non écrites (P2)",
+    "clarte_pour_l_age": "ok — sauf « الْفَرْقُ سَالِبًا » (nombres négatifs, inconnus en 3ᵉ), traité avec le constat sur le vocabulaire",
+    "fidelite_fiche": "écart — la technique officielle de l'année « الطرح بالزيادة » (équi-addition) n'est pas enseignée, et son nom est donné au complément (P1)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication dit qu'oublier la retenue des dizaines donne 415. Le calcul ne donne pas ce résultat : oublier la retenue des dizaines donne 425, qui n'est pas proposé. 415 vient de l'oubli des DEUX retenues.",
+      "preuve": "367 + 158 : unités 7 + 8 = 15 → 5, retenue 1 ; dizaines 6 + 5 + 1 = 12 → 2, retenue 1 ; centaines 3 + 1 + 1 = 5 → 525 (clé c, juste). Si l'on oublie seulement la retenue des dizaines vers les centaines : 3 + 1 = 4 → 425. Si l'on oublie seulement celle des unités : dizaines 6 + 5 = 11 → 1, centaines 3 + 1 + 1 = 5 → 515 (option b). Si l'on oublie les deux : dizaines 11 → 1, centaines 3 + 1 = 4 → 415 (option a). Vérifié au script.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْفَخُّ: نِسْيَانُ احْتِفَاظِ الْعَشَرَاتِ يُعْطِي 415 الْخَاطِئَ.",
+        "apres": "الْفَخُّ: نِسْيَانُ الِاحْتِفَاظَيْنِ مَعًا يُعْطِي 415، وَنِسْيَانُ احْتِفَاظِ الْآحَادِ وَحْدَهُ يُعْطِي 515."
+      },
+      "arbitrage": "confirmé par la session, calcul refait au script",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication dit qu'oublier la retenue des dizaines donne 715. Elle donne en réalité 725, qui est l'option b. 715 vient de l'oubli des deux retenues. L'élève qui a répondu 725 en oubliant la retenue des dizaines lit donc un diagnostic qui désigne un autre nombre.",
+      "preuve": "458 + 367 : unités 8 + 7 = 15 → 5, retenue 1 ; dizaines 5 + 6 + 1 = 12 → 2, retenue 1 ; centaines 4 + 3 + 1 = 8 → 825 (clé d, juste). Sans la retenue des dizaines : centaines 4 + 3 = 7 → 725 (option b). Sans les deux retenues : dizaines 5 + 6 = 11 → 1, centaines 4 + 3 = 7 → 715 (option a). Sans la retenue des unités seulement : dizaines 11 → 1, centaines 4 + 3 + 1 = 8 → 815. Vérifié au script.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْفَخُّ: نِسْيَانُ احْتِفَاظِ الْعَشَرَاتِ يُعْطِي 715.",
+        "apres": "الْفَخُّ: نِسْيَانُ احْتِفَاظِ الْعَشَرَاتِ يُعْطِي 725، وَنِسْيَانُ الِاحْتِفَاظَيْنِ مَعًا يُعْطِي 715."
+      },
+      "arbitrage": "confirmé par la session, calcul refait au script",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🪜 الطَّرْحُ بِالزِّيَادَةِ (الْإِكْمَالُ)",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le cours donne le nom officiel « الطَّرْحُ بِالزِّيَادَةِ » au calcul d'un écart en comptant vers le haut (le complément). Dans le programme CNP, « الطرح بالزيادة » est la technique posée de la soustraction par équi-addition : on ajoute 10 unités au premier terme et 1 dizaine au second. Cette technique est l'exigence de l'année (« إنجاز … الطرح بالزيادة »). Le cours enseigne à sa place l'emprunt (« الاستلاف », la technique « بالتفكيك »), puis donne le nom officiel à une autre méthode. Le terme officiel est donc défini à tort, et la technique officielle n'est enseignée nulle part. Quiz #4, 03-revision #1 et 06-hisab-dhihni #8 reprennent ce faux sens. Doute P0/P1 : définition fausse d'un terme du manuel, mais elle contredit la fiche plus qu'elle n'affirme une erreur de calcul ; je retiens P1.",
+      "preuve": "Fiche 3eme-base/maths.md l.37-38 et l.126 : « الطرح بالزيادة » = « soustraction par équi-addition (avec emprunt) », leçons « أطرح بالزيادة (1) » puis « أطرح بالزيادة » ; la fiche note elle-même que « le contenu publié l'exprime par الاستلاف ». Fiche 2eme-base/maths.md l.50 : le guide distingue « الطرح بالتفكيك (décomposition d'une dizaine en unités) » et « الطرح بالزيادة (équi-addition : +10 aux آحاد du premier terme et +10 aux عشرات du second) ». Le cours, lui, définit « الطرح بالزيادة » par « نَبْحَثُ عَنِ الْعَدَدِ الَّذِي نُضِيفُهُ إِلَى الْمَطْرُوحِ حَتَّى نَبْلُغَ الْمَطْرُوحَ مِنْهُ ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "## 🪜 الطَّرْحُ بِالزِّيَادَةِ (الْإِكْمَالُ)",
+          "apres": "## 🪜 الطَّرْحُ بِالْإِكْمَالِ (الْعَدُّ التَّصَاعُدِيُّ)"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ الطَّرْحُ بِالزِّيَادَةِ مُفِيدٌ جِدًّا",
+          "apres": "> 🗡️ الطَّرْحُ بِالْإِكْمَالِ مُفِيدٌ جِدًّا"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الطَّرْحُ بِالزِّيَادَةِ (الْإِكْمَالُ):**",
+          "apres": "- **الطَّرْحُ بِالْإِكْمَالِ:**"
+        },
+        {
+          "champ": "quiz.json#4 prompt",
+          "avant": "بِالطَّرْحِ بِالزِّيَادَةِ (الْإِكْمَالِ)، كَمْ نُضِيفُ إِلَى 58 لِنَبْلُغَ 62؟ أَيْ 62 − 58 = ؟",
+          "apres": "بِالطَّرْحِ بِالْإِكْمَالِ، كَمْ نُضِيفُ إِلَى 58 لِنَبْلُغَ 62؟ أَيْ 62 − 58 = ؟"
+        },
+        {
+          "champ": "quiz.json#4 explanation",
+          "avant": "فِي الطَّرْحِ بِالزِّيَادَةِ نَعُدُّ تَصَاعُدِيًّا",
+          "apres": "فِي الطَّرْحِ بِالْإِكْمَالِ نَعُدُّ تَصَاعُدِيًّا"
+        },
+        {
+          "champ": "exercices/03-revision.json#1 prompt",
+          "avant": "بِالطَّرْحِ بِالزِّيَادَةِ، كَمْ بَاقِيكَ؟",
+          "apres": "بِالطَّرْحِ بِالْإِكْمَالِ، كَمْ بَاقِيكَ؟"
+        },
+        {
+          "champ": "exercices/03-revision.json#1 explanation",
+          "avant": "فِي الطَّرْحِ بِالزِّيَادَةِ نَعُدُّ مِنْ 65 إِلَى 100",
+          "apres": "فِي الطَّرْحِ بِالْإِكْمَالِ نَعُدُّ مِنْ 65 إِلَى 100"
+        },
+        {
+          "champ": "exercices/06-hisab-dhihni.json#8 prompt",
+          "avant": "احْسُبْ ذِهْنِيًّا بِالطَّرْحِ بِالزِّيَادَةِ: 2005 − 1998",
+          "apres": "احْسُبْ ذِهْنِيًّا بِالطَّرْحِ بِالْإِكْمَالِ: 2005 − 1998"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "(à ajouter — hors de portée d'une correction en place)",
+          "apres": "Une section sur la technique officielle « الطرح بالزيادة » (équi-addition), écrite par le skill content-cours. Ce point demande une décision du propriétaire : enseigner les deux techniques, ou seulement l'officielle. Les renommages ci-dessus suppriment déjà le sens faux."
+        }
+      ],
+      "suite": "reporté au propriétaire : le nom « الطرح بالزيادة » et la technique officielle (équi-addition) relèvent d'un écart avec la fiche — rien tranché en session"
+    },
+    {
+      "lieu": "cours.md § ➖ مَعْنَى الطَّرْحِ وَمُفْرَدَاتُهُ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les termes « الْمَطْرُوحُ مِنْهُ » et « الْمَطْرُوحُ » (vocabulaire officiel de la fiche) ne sont jamais définis. Le cours (§ الإكمال) et le résumé les emploient pourtant, et des questions les testent : quiz #5, dont les options reposent sur eux, ainsi que les explications de 02-boss #6, 03-revision #5, 04-defi #6 et 05-entrainement #5. Dans la même section, « فَلَا يَكُونُ الْفَرْقُ سَالِبًا أَبَدًا » parle de nombres négatifs, notion inconnue en 3ᵉ (niveau).",
+      "preuve": "grep : « الْمَطْرُوحُ مِنْهُ » apparaît dans cours.md seulement à la l.49 (section du complément), sans définition ; la section « مَعْنَى الطَّرْحِ وَمُفْرَدَاتُهُ » ne nomme que « الْفَرْقَ » / « الْبَاقِيَ ». Fiche l.38 : « مفردات الطرح (المطروح منه، المطروح، الفرق) ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "الْعَدَدُ الْأَكْبَرُ دَائِمًا فِي الْأَعْلَى؛ نَطْرَحُ الْأَصْغَرَ مِنَ الْأَكْبَرِ، فَلَا يَكُونُ الْفَرْقُ سَالِبًا أَبَدًا.",
+          "apres": "هُنَا 586 هُوَ **الْمَطْرُوحُ مِنْهُ** (الْعَدَدُ الَّذِي نَطْرَحُ مِنْهُ)، وَ 241 هُوَ **الْمَطْرُوحُ** (الْعَدَدُ الَّذِي نَطْرَحُهُ)، وَ 345 هُوَ **الْفَرْقُ**. الْمَطْرُوحُ مِنْهُ هُوَ الْأَكْبَرُ، وَنَضَعُهُ فِي الْأَعْلَى."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "وَفِي الطَّرْحِ نَقُولُ الْفَرْقُ هُوَ نَتِيجَةُ الطَّرْحِ.",
+          "apres": "وَفِي الطَّرْحِ نَقُولُ الْمَطْرُوحُ مِنْهُ − الْمَطْرُوحُ = الْفَرْقُ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔁 الطَّرْحُ الْعَمُودِيُّ وَالِاسْتِلَافُ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Cinq questions demandent d'emprunter à travers un zéro : 02-boss #4 (4 002 − 1 567), 03-revision #4 (503 − 247), 04-defi #3 (3 000 − 1 426), 05-entrainement #2 (700 − 256) et #4 (5 204 − 2 376). Le cours n'en donne aucun exemple. Sa règle (« وَتَنْقُصُ الرُّتْبَةُ الْمُجَاوِرَةُ بِـ 1 ») est inapplicable quand le rang voisin vaut 0. Les explications parlent de « سِلْسِلَةِ الِاسْتِلَافِ » sans que le cours l'ait montrée.",
+      "preuve": "503 − 247 : unités 3 < 7, mais le rang voisin (dizaines) vaut 0, on ne peut pas « le diminuer de 1 » ; il faut prendre 1 centaine (5 → 4), en faire 10 dizaines, puis en prendre 1 (10 → 9) pour faire 13 unités : 13 − 7 = 6, 9 − 4 = 5, 4 − 2 = 2 → 256. Le seul exemple du cours (524 − 168) n'a pas de zéro.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "$$524 − 168 = 356$$",
+        "apres": "$$524 − 168 = 356$$\n\n_مِثَالٌ (الِاسْتِلَافُ عَبْرَ الصِّفْرِ):_ 602 − 375. الْآحَادُ: 2 أَصْغَرُ مِنْ 5، وَالْعَشَرَاتُ 0 فَلَا نَسْتَلِفُ مِنْهَا مُبَاشَرَةً؛ نَسْتَلِفُ مِنَ الْمِئَاتِ: 6 تَصِيرُ 5، وَالْعَشَرَاتُ تَصِيرُ 10، ثُمَّ نَسْتَلِفُ مِنْهَا لِلْآحَادِ فَتَصِيرُ 9 وَتَصِيرُ الْآحَادُ 12. 12 − 5 = 7، 9 − 7 = 2، 5 − 3 = 2. إِذَنْ 602 − 375 = 227 ✓ (227 + 375 = 602)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Vocalisation fausse : « مِنَ احْتِفَاظَيْنِ ». Devant une hamza de liaison sans article (احْتِفَاظ, maṣdar de افتعل), مِنْ prend une kasra : « مِنِ احْتِفَاظَيْنِ ». La fatha (« مِنَ ») ne se met que devant l'article ال.",
+      "preuve": "Règle : مِنْ + همزة وصل → مِنَ seulement devant « ال » (مِنَ الْيَمِينِ), sinon مِنِ (مِنِ اسْمِهِ، مِنِ احْتِفَاظٍ).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْفَخُّ: نِسْيَانُ احْتِفَاظٍ مِنَ احْتِفَاظَيْنِ مُتَتَالِيَيْنِ.",
+        "apres": "الْفَخُّ: نِسْيَانُ احْتِفَاظٍ مِنِ احْتِفَاظَيْنِ مُتَتَالِيَيْنِ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« كَيْفَ نَتَحَقَّقُ مِنْ صِحَّةِ الطَّرْحِ 399 = 264 − 135 الْخَاطِئِ؟ » : l'énoncé annonce que la soustraction est fausse, puis demande comment vérifier qu'elle est juste. De plus, l'égalité s'écrit le résultat à gauche, ce qui la rend plus difficile à lire pour un enfant de 8 ans. La clé (c) et l'explication (264 − 135 = 129 ; 129 + 135 = 264) sont justes.",
+      "preuve": "264 − 135 = 129 ≠ 399 (399 = 264 + 135 : l'élève fictif a additionné).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كَيْفَ نَتَحَقَّقُ مِنْ صِحَّةِ الطَّرْحِ 399 = 264 − 135 الْخَاطِئِ؟",
+        "apres": "كَتَبَ تِلْمِيذٌ 264 − 135 = 399. كَيْفَ نَتَحَقَّقُ مِنْ نَتِيجَتِهِ؟"
+      }
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Des stratégies de calcul mental sont testées sans être enseignées dans cours.md. Il s'agit d'ajouter 9 comme +10 − 1 (06 #4), de soustraire 99 comme −100 + 1 (07 #6), de passer par la dizaine ou le millier (06 #2, #6 ; 07 #2), et de compléter à 100 ou à 1000 (06 #3 ; 07 #4). Les explications enseignent la méthode, et le calcul posé permet aussi de répondre. Je retiens donc P2, comme l'audit du chapitre 01.",
+      "preuve": "Aucune occurrence de « 10 − 1 », « 99 » ni « نَمُرُّ بِالْعَشَرَةِ » dans cours.md ; les clés sont justes (265, 368, 56, 4 900, 66, 55, 320).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(néant)",
+        "apres": "Ajouter une courte section « الْحِسَابُ الذِّهْنِيُّ » : +9 = +10 − 1 ; −99 = −100 + 1 ; passer par la dizaine (63 − 7 = 63 − 3 − 4)."
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le cours n'enseigne la recherche du terme inconnu que dans une ADDITION. Trouver le terme dont on soustrait (« ? − 120 = 380 », et 05-entrainement #5) se déduit de la vérification « الْفَرْقُ + الْمَطْرُوحُ = الْمَطْرُوحُ مِنْهُ », mais cette déduction n'est pas écrite.",
+      "preuve": "? = 380 + 120 = 500 ; 600 = 255 + 345 (clés justes). cours.md § ↔️ : « وَلِإِيجَادِ حَدٍّ مَجْهُولٍ فِي جَمْعٍ … » seulement.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "$$? + 130 = 450 ⟸ ? = 450 − 130 = 320$$",
+        "apres": "$$? + 130 = 450 ⟸ ? = 450 − 130 = 320$$\n\nوَإِذَا كَانَ الْمَجْهُولُ هُوَ الْمَطْرُوحَ مِنْهُ، نَجْمَعُ الْفَرْقَ وَالْمَطْرُوحَ: ? − 120 = 300، إِذَنْ ? = 300 + 120 = 420."
+      }
+    },
+    {
+      "lieu": "cours.md § 🤝 الْعَلَاقَةُ بَيْنَ الْجَمْعِ وَالطَّرْحِ",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Deux formules en bloc $$ risquent d'être mal lues. « $$الْمَجْمُوعُ − حَدٌّ = الْحَدُّ الْآخَرُ$$ » met des mots arabes dans un bloc mathématique LTR : lu de droite à gauche, il peut donner « الحد الآخر = حد − المجموع ». La flèche « ⟸ » de « ? + 130 = 450 ⟸ ? = … » signifie en mathématiques « est impliqué par », pas « donc ». Doute : je n'ai pas vu le rendu.",
+      "preuve": "Lecture des deux blocs ; rendu non vérifié.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "$$الْمَجْمُوعُ − حَدٌّ = الْحَدُّ الْآخَرُ$$",
+        "apres": "إِذَا طَرَحْنَا حَدًّا مِنَ الْمَجْمُوعِ، وَجَدْنَا الْحَدَّ الْآخَرَ: 377 − 132 = 245."
+      }
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#1",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "06-hisab-dhihni et 07-hisab-dhihni-sprint écrivent les nombres de quatre chiffres sans l'espace des milliers (4572, 2005, 5000), contrairement au cours et aux missions 02-05.",
+      "preuve": "Constat de lecture.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "احْسُبْ ذِهْنِيًّا: 4572 + 100",
+        "apres": "احْسُبْ ذِهْنِيًّا: 4 572 + 100"
+      }
+    }
+  ],
+  "verdict": "Les 51 clés sont justes. Deux explications attribuent un distracteur à un oubli de retenue qui donne un autre nombre (02-boss #1 et 05-entrainement #1, P0). Le cours donne le nom officiel « الطرح بالزيادة » à la mauvaise méthode, ne définit ni le terme dont on soustrait ni le terme soustrait, et ne montre pas l'emprunt à travers un zéro."
+}

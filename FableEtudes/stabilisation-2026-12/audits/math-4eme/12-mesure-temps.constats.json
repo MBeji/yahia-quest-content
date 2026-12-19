@@ -1,0 +1,221 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "12-mesure-temps",
+  "questions_auditees": 43,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "exemples recalculés justes (3 h = 180 min, 9 h 55 − 9 h 10 = 45, 8 h 40 → 9 h 20 = 40, 920 − 840 = 80 pour le piège) ; mais « فيفري 28 يومًا » et « السنة = 365 يومًا » sont énoncés sans l'année bissextile (P1), et la figure de l'horloge montre un quart d'heure sous l'étiquette « نصف الساعة ثلاثون دقيقة » (P1).",
+    "teste_donc_enseigne": "calculer l'heure de fin (ou de début) connaissant la durée, en passant l'heure, n'est jamais montré (5 questions, P1) ; passage d'un mois à l'autre dans le calendrier seulement évoqué par un ⚠️.",
+    "clarte_pour_l_age": "bonne dans l'ensemble ; le calque « على حصان الساعة » (« à cheval sur l'heure ») est incompréhensible en arabe (P1) ; aucun bloc ::: exemple / ::: verifie.",
+    "fidelite_fiche": "ok sur le périmètre (unités, lecture de l'heure, conversions) ; la fiche cite année commune / bissextile, absente du cours."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic « الخطأ الشائع جمع 45 و 30 لتصير 85 » attribue le distracteur 85 à une addition qui ne le donne pas : 45 + 30 = 75. Le 85 vient de la soustraction décimale 1730 − 1645 = 85 (même confusion que le 80 du cours).",
+      "preuve": "45 + 30 = 75 ≠ 85 ; 1730 − 1645 = 85 ; durée juste : 16 h 45 → 17 h 00 = 15 min, + 30 = 45 min (clé b juste).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ جَمْعُ 45 وَ 30 لِتَصِيرَ 85؛ وَالصَّحِيحُ 45 min.",
+        "apres": "الْخَطَأُ الشَّائِعُ طَرْحُ 1645 مِنْ 1730 كَأَنَّهُمَا عَدَدَانِ عَادِيَّانِ فَنَجِدُ 85، وَالسَّاعَةُ 60 دَقِيقَةً لَا 100؛ وَالصَّحِيحُ 45 min."
+      },
+      "arbitrage": "confirmé par la session : 45 + 30 = 75 et 40 + 20 = 60 ; 85 = 1730 − 1645 et 80 = 920 − 840",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "« … أو جمعها لتصير 80 » : additionner les nombres de l'énoncé ne donne pas 80 (40 + 20 = 60, qui est l'option d, d'ailleurs laissée sans diagnostic). Le 80 vient de 920 − 840, comme le dit le cours.",
+      "preuve": "40 + 20 = 60 ; 9 + 8 + 40 + 20 ≠ 80 ; 920 − 840 = 80. Durée juste : 20 + 20 = 40 min (clé a juste).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ طَرْحُ الْأَرْقَامِ مُبَاشَرَةً (20 − 40) أَوْ جَمْعُهَا لِتَصِيرَ 80؛ وَالصَّحِيحُ 40 min.",
+        "apres": "الْخَطَأُ الشَّائِعُ طَرْحُ 840 مِنْ 920 كَأَنَّهُمَا عَدَدَانِ عَادِيَّانِ فَنَجِدُ 80، أَوْ جَمْعُ 40 وَ 20 فَنَجِدُ 60؛ وَالصَّحِيحُ 40 min."
+      },
+      "arbitrage": "confirmé par la session : 45 + 30 = 75 et 40 + 20 = 60 ; 85 = 1730 − 1645 et 80 = 920 − 840",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Désaccord (auditeur : null ; clé : d « 2 ماي »). « بدأ يوم سفر في 25 أفريل ودام 7 أيام، ففي أي يوم ينتهي؟ » : un voyage qui occupe 7 jours en commençant le 25 se termine le 1er mai (25, 26, 27, 28, 29, 30 avril, 1er mai), option b présente ; la clé compte 25 + 7 = 32 → 2 mai, c'est-à-dire le lendemain du 7ᵉ jour. L'explication mêle les deux comptes (« من 25 إلى 30 = 5 أيام » est un compte exclusif, alors que 25…30 font 6 jours de voyage). « بدأ يوم سفر … ودام 7 أيام » (un jour qui dure 7 jours) est en outre incohérent. Le cours n'enseigne aucune convention. L'explication écrit aussi « 2 يَوْمٍ » (duel attendu : « يَوْمَانِ »).",
+      "preuve": "Seconde résolution par énumération : jours occupés = [25,26,27,28,29,30 avril, 1 mai] → fin le 1 mai ; 'date + durée' = 25 + 7 = 32 = 30 + 2 → 2 mai. Deux options défendables.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "شَهْرُ أَفْرِيل فِيهِ 30 يَوْمًا. إِذَا بَدَأَ يَوْمُ سَفَرٍ فِي 25 أَفْرِيل وَدَامَ 7 أَيَّامٍ، فَفِي أَيِّ يَوْمٍ يَنْتَهِي؟",
+          "apres": "شَهْرُ أَفْرِيل فِيهِ 30 يَوْمًا. سَافَرَتِ الْعَائِلَةُ يَوْمَ 25 أَفْرِيل وَعَادَتْ بَعْدَ 7 أَيَّامٍ. فِي أَيِّ يَوْمٍ عَادَتْ؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "مِنْ 25 أَفْرِيل إِلَى نِهَايَةِ الشَّهْرِ (30 أَفْرِيل) = 5 أَيَّامٍ، يَبْقَى 7 − 5 = 2 يَوْمٍ فِي مَاي. إِذَنْ يَنْتَهِي فِي 2 مَاي. الْخَطَأُ الشَّائِعُ كِتَابَةُ 32 أَفْرِيل، وَالشَّهْرُ لَا يَتَجَاوَزُ 30 يَوْمًا.",
+          "apres": "25 + 7 = 32، وَشَهْرُ أَفْرِيل 30 يَوْمًا فَقَطْ: 32 − 30 = 2. إِذَنْ عَادَتْ يَوْمَ 2 مَاي. الْخَطَأُ الشَّائِعُ كِتَابَةُ 32 أَفْرِيل، وَالشَّهْرُ لَا يَتَجَاوَزُ 30 يَوْمًا."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📅 الْيَوْمُ وَالْأُسْبُوعُ وَالشَّهْرُ وَالسَّنَةُ (التَّقْوِيمُ)",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle prise à la lettre : « وَفِيفْرِي 28 يَوْمًا » et « السَّنَةُ فِيهَا 12 شَهْرًا = 365 يَوْمًا » (cours, tableau, ⚠️, résumé) sont fausses une année sur quatre (février 29 jours, année de 366 jours). La fiche (§ الزمن) cite l'année commune / bissextile. Aucune clé n'en dépend (03-revision#2 n'offre pas 366).",
+      "preuve": "Calendrier grégorien : 2024, 2028 bissextiles, février 29 jours, 366 jours.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **الشَّهْرُ** فِيهِ **30 أَوْ 31 يَوْمًا** (وَفِيفْرِي 28 يَوْمًا).",
+          "apres": "- **الشَّهْرُ** فِيهِ **30 أَوْ 31 يَوْمًا** (وَفِيفْرِي 28 يَوْمًا، أَوْ 29 يَوْمًا فِي السَّنَةِ الْكَبِيسَةِ)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **السَّنَةُ** فِيهَا 12 شَهْرًا = **365 يَوْمًا**.",
+          "apres": "- **السَّنَةُ** فِيهَا 12 شَهْرًا = **365 يَوْمًا** (وَالسَّنَةُ الْكَبِيسَةُ 366 يَوْمًا، تَأْتِي مَرَّةً كُلَّ 4 سَنَوَاتٍ)."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "الشَّهْرُ 30 أَوْ 31 يَوْمًا (فِيفْرِي 28)، السَّنَةُ 12 شَهْرًا = 365 يَوْمًا.",
+          "apres": "الشَّهْرُ 30 أَوْ 31 يَوْمًا (فِيفْرِي 28، أَوْ 29 فِي السَّنَةِ الْكَبِيسَةِ)، السَّنَةُ 12 شَهْرًا = 365 يَوْمًا (366 فِي السَّنَةِ الْكَبِيسَةِ)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⏳ الْعَلَاقَاتُ الْأَسَاسِيَّةُ بَيْنَ الْوَحَدَاتِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La figure place sous l'horloge l'inscription « نصف الساعة ثلاثون دقيقة », alors que l'horloge montre le grand aiguille (rouge, la plus longue) sur 3 et la petite sur 12 : elle affiche un QUART d'heure (12 h 15), pas une demi-heure. L'enfant qui lit l'étiquette comme la légende de l'horloge apprend que l'aiguille sur 3 = 30 min, contraire au § قراءة الساعة. Doute P0/P1 : l'inscription peut se lire comme un rappel général.",
+      "preuve": "Aiguille noire : M88 84 V50 (longueur 34, vers 12) ; aiguille rouge : M88 84 H130 (longueur 42, vers 3) ; 3 graduations × 5 = 15 min.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": ">نصف الساعة ثلاثون دقيقة</text>",
+        "apres": ">ربع الساعة خمس عشرة دقيقة</text>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⏱️ حِسَابُ الْمُدَّةِ بَيْنَ لَحْظَتَيْنِ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le cours n'enseigne que la durée entre deux instants. Trouver l'heure de FIN connaissant le début et la durée en passant l'heure (02-boss#6, 04-defi#3, 05-entrainement#4, 06-hisab-dhihni#8) et l'heure de DÉBUT en remontant (04-defi#6) n'est montré nulle part, ni le refus de « 9 h 65 » qui sert de distracteur dans trois questions.",
+      "preuve": "cours.md § ⏱️ : deux exemples, tous deux « من … إلى … كم دامت » ; aucune addition heure + durée.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ احْذَرِ الْفَخَّ الشَّائِعَ! لَا تَطْرَحِ الْأَرْقَامَ مُبَاشَرَةً",
+        "apres": "_مِثَالٌ:_ بَدَأَتْ حِصَّةٌ فِي 10 h 40 وَدَامَتْ 35 min. مَتَى انْتَهَتْ؟ مِنْ 10 h 40 إِلَى 11 h 00 = 20 min، يَبْقَى 35 − 20 = 15 min، فَتَنْتَهِي فِي **11 h 15** (وَلَيْسَ 10 h 75، لِأَنَّ السَّاعَةَ 60 دَقِيقَةً). ✓\n\n> ⚠️ احْذَرِ الْفَخَّ الشَّائِعَ! لَا تَطْرَحِ الْأَرْقَامَ مُبَاشَرَةً"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⏱️ حِسَابُ الْمُدَّةِ بَيْنَ لَحْظَتَيْنِ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« عَلَى حِصَانِ السَّاعَةِ » est un calque du français « à cheval sur l'heure » : en arabe, « sur le cheval de l'heure » n'a aucun sens pour un enfant. Occurrences : cours (§ ⏱️ et 🏆), resume.md, explications de 02-boss#4, 04-defi#2, 05-entrainement#6.",
+      "preuve": "حصان = cheval ; l'expression n'existe pas en arabe. La parenthèse du cours (« تعبر من ساعة إلى أخرى ») donne le sens voulu.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "أَمَّا إِذَا كَانَتِ الْمُدَّةُ **عَلَى حِصَانِ السَّاعَةِ** (تَعْبُرُ مِنْ سَاعَةٍ إِلَى أُخْرَى)",
+          "apres": "أَمَّا إِذَا كَانَتِ الْمُدَّةُ **تَعْبُرُ تَمَامَ السَّاعَةِ** (تَمُرُّ مِنْ سَاعَةٍ إِلَى أُخْرَى)"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "وَتَحْسُبُ الْمُدَّةَ حَتَّى عَلَى حِصَانِ السَّاعَةِ",
+          "apres": "وَتَحْسُبُ الْمُدَّةَ حَتَّى حِينَ تَعْبُرُ تَمَامَ السَّاعَةِ"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "وَعَلَى حِصَانِ السَّاعَةِ عَلَى مَرْحَلَتَيْنِ",
+          "apres": "وَحِينَ تَعْبُرُ تَمَامَ السَّاعَةِ عَلَى مَرْحَلَتَيْنِ"
+        },
+        {
+          "champ": "exercices/02-boss.json#4 explanation",
+          "avant": "الْمُدَّةُ عَلَى حِصَانِ السَّاعَةِ:",
+          "apres": "الْمُدَّةُ تَعْبُرُ تَمَامَ السَّاعَةِ:"
+        },
+        {
+          "champ": "exercices/04-defi.json#2 explanation",
+          "avant": "الْمُدَّةُ عَلَى حِصَانِ السَّاعَةِ:",
+          "apres": "الْمُدَّةُ تَعْبُرُ تَمَامَ السَّاعَةِ:"
+        },
+        {
+          "champ": "exercices/05-entrainement.json#6 explanation",
+          "avant": "الْمُدَّةُ عَلَى حِصَانِ السَّاعَةِ:",
+          "apres": "الْمُدَّةُ تَعْبُرُ تَمَامَ السَّاعَةِ:"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🕐 قِرَاءَةُ السَّاعَةِ: الْعَقَارِبُ وَالصِّيغَةُ الرَّقْمِيَّةُ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« الرُّبُعُ سَاعَةٍ = 15 min …، النِّصْفُ سَاعَةٍ = 30 min » : l'article sur le premier terme d'une annexion (إضافة) est fautif ; le même encadré écrit correctement « وَثُلُثُ السَّاعَةِ ».",
+      "preuve": "المضاف لا تدخله «ال» : رُبُعُ السَّاعَةِ / رُبُعُ سَاعَةٍ.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "الرُّبُعُ سَاعَةٍ = 15 min (60 ÷ 4)، النِّصْفُ سَاعَةٍ = 30 min (60 ÷ 2)",
+        "apres": "رُبُعُ السَّاعَةِ = 15 min (60 ÷ 4)، نِصْفُ السَّاعَةِ = 30 min (60 ÷ 2)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord : « كَمْ تُسَاوِي نِصْفُ سَاعَةٍ » — نِصْف est masculin, le verbe doit être « يُسَاوِي ». Même accord fautif dans l'explication (« وَلَيْسَتْ 50 min ») et dans celle de 05-entrainement#1.",
+      "preuve": "نِصْفٌ اسم مذكّر : « نِصْفُ السَّاعَةِ يُسَاوِي 30 دقيقة ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "كَمْ تُسَاوِي نِصْفُ سَاعَةٍ بِالدَّقَائِقِ؟",
+          "apres": "كَمْ يُسَاوِي نِصْفُ سَاعَةٍ بِالدَّقَائِقِ؟"
+        },
+        {
+          "champ": "quiz.json#4 explanation + exercices/05-entrainement.json#1 explanation",
+          "avant": "وَلَيْسَتْ 50 min",
+          "apres": "وَلَيْسَ 50 min"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Option « 2 دَقِيقَةٍ » : après 2, duel obligatoire (« دَقِيقَتَانِ ») ; le tamyīz génitif posé est fautif.",
+      "preuve": "Les nombres 1 et 2 n'ont pas de tamyīz.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "2 دَقِيقَةٍ",
+        "apres": "دَقِيقَتَانِ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📅 الْيَوْمُ وَالْأُسْبُوعُ وَالشَّهْرُ وَالسَّنَةُ (التَّقْوِيمُ)",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Dans la liste au nominatif « السَّبْتُ، الْأَحَدُ، الِاثْنَيْنِ، الثُّلَاثَاءُ… », « الِاثْنَيْنِ » porte la forme du génitif/accusatif ; au nominatif : « الِاثْنَانِ ». Doute : l'usage courant fige « الاثنين » ; je ne le classe pas plus haut.",
+      "preuve": "اسم اليوم ملحق بالمثنى : الاثنانِ رفعًا.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "الْأَحَدُ، الِاثْنَيْنِ، الثُّلَاثَاءُ",
+        "apres": "الْأَحَدُ، الِاثْنَانِ، الثُّلَاثَاءُ"
+      }
+    },
+    {
+      "lieu": "cours.md § 🏰 وَحَدَاتُ الزَّمَنِ",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« الثَّانِيَةُ (s): أَصْغَرُ وَحْدَةٍ » : vrai seulement parmi les unités du chapitre ; « أَصْغَرُ وَحْدَةٍ نَدْرُسُهَا » serait exact.",
+      "preuve": "—",
+      "correction": null
+    }
+  ],
+  "verdict": "Clés justes sauf une question ambiguë (04-defi#4, deux dates défendables) ; deux P0 : diagnostics de distracteurs « 85 = 45 + 30 » et « 80 par addition » faux ; à corriger aussi la figure (quart d'heure légendé demi-heure), l'année bissextile, le calque « على حصان الساعة » et l'heure de fin jamais enseignée."
+}

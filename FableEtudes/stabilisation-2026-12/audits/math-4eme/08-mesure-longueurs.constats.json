@@ -1,0 +1,128 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "08-mesure-longueurs",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — tableau, relations (1 km = 1 000 m ; 1 m = 10 dm = 100 cm = 1 000 mm), escalier figuré (×1000 puis ×10 ×10 ×10), exemples 5 m = 500 cm, 3 000 m = 3 km, 4 km = 4 000 m, 15+20+25 = 60, 200 − 40 = 160 re-dérivés justes",
+    "teste_donc_enseigne": "une longueur écrite en deux unités (« 2 m وَ 4 cm ») n'est convertie que dans un sens implicite ; la décomposition inverse (204 cm → 2 m et 4 cm, 05-entrainement#6) n'est pas enseignée",
+    "clarte_pour_l_age": "ok ; deux fautes de langue dans le cours",
+    "fidelite_fiche": "doute : la fiche borne le chapitre à m/km/dm/cm/mm ; le cours enseigne aussi hm et dam, et 05-entrainement#1 teste hm"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La question teste l'hectomètre (1 hm = 100 m). La fiche 4eme-base/maths.md § الأطوال borne le chapitre : « ✅ unités de longueur m/km/dm/cm/mm ». Le tableau du cours ajoute aussi hm et dam (ils servent de distracteurs en 01-pratique#2 et 03-revision#2). Doute : la fiche transcrit le contenu publié et non le manuel 102407 ; à trancher sur le manuel. En attendant, la question est réécrite sur une conversion du programme.",
+      "preuve": "Fiche, l. « Bornes : ✅ unités de longueur m/km/dm/cm/mm + conversions entières ». Réécriture : 1 m = 10 dm = 100 cm, donc 1 dm = 100 ÷ 10 = 10 cm.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "كَمْ مِتْرًا يُسَاوِي 1 hm؟",
+          "apres": "كَمْ صَنْتِيمِتْرًا يُسَاوِي 1 dm؟"
+        },
+        {
+          "champ": "options",
+          "avant": "[{\"id\": \"a\", \"text\": \"10 m\"}, {\"id\": \"b\", \"text\": \"1 000 m\"}, {\"id\": \"c\", \"text\": \"10 000 m\"}, {\"id\": \"d\", \"text\": \"100 m\"}]",
+          "apres": "[{\"id\": \"a\", \"text\": \"1 cm\"}, {\"id\": \"b\", \"text\": \"100 cm\"}, {\"id\": \"c\", \"text\": \"1 000 cm\"}, {\"id\": \"d\", \"text\": \"10 cm\"}]"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْهِكْتُومِتْرُ أَكْبَرُ مِنَ الْمِتْرِ بِدَرَجَتَيْنِ، فَـ 1 hm = 100 m. الْهِكْتُومِتْرُ الْوَاحِدُ يُسَاوِي 100 m.",
+          "apres": "الصَّنْتِيمِتْرُ أَصْغَرُ مِنَ الدِّيسِيمِتْرِ بِدَرَجَةٍ وَاحِدَةٍ، فَنَضْرِبُ فِي 10: 1 × 10 = 10. إِذَنْ 1 dm = 10 cm."
+        }
+      ],
+      "suite": "reporté au propriétaire : hectomètre au programme de 4ᵉ ? la fiche dit m/km/dm/cm/mm mais transcrit le contenu publié, pas le manuel 102407 — à vérifier manuel en main ; question laissée telle quelle"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Exprimer 204 cm « en mètres et centimètres » (décomposer 204 = 200 + 4, puis 200 cm = 2 m) n'est jamais montré dans le cours. Le cours ne fait que le sens inverse, et seulement en creux (2 m − 40 cm). Doute : la question est unique, mais c'est la seule où la réponse est une écriture en deux unités.",
+      "preuve": "cours.md : 5 exemples calculés, aucun avec un résultat « … m وَ … cm ». 204 = 200 + 4 ; 200 ÷ 100 = 2 → 2 m وَ 4 cm ✓ (clé d).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "_مِثَالٌ مَحْسُوبٌ 3:_ حَوِّلْ 4 km إِلَى m: 4 × 1 000 = 4 000 → **4 km = 4 000 m**.",
+        "apres": "_مِثَالٌ مَحْسُوبٌ 3:_ حَوِّلْ 4 km إِلَى m: 4 × 1 000 = 4 000 → **4 km = 4 000 m**.\n\n**طُولٌ بِوَحْدَتَيْنِ:** 3 m وَ 25 cm تَعْنِي 300 cm + 25 cm = **325 cm**. وَبِالْعَكْسِ: 325 cm = 300 cm + 25 cm = **3 m وَ 25 cm**."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 الْعَلَاقَاتُ الْعُشْرِيَّةُ بَيْنَ الْوَحَدَاتِ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« مِنْ mm إِلَى m: ثَلَاثِ دَرَجَاتٍ » : le nombre est ici sujet/prédicat (nominatif), comme « دَرَجَتَانِ » à la ligne au-dessus ; le kasra est faux.",
+      "preuve": "Parallèle exact avec la puce précédente : « مِنْ m إِلَى cm: دَرَجَتَانِ نَحْوَ الْأَسْفَلِ ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- _مِنْ mm إِلَى m:_ ثَلَاثِ دَرَجَاتٍ نَحْوَ الْأَعْلَى ← نَقْسِمُ عَلَى 1 000.",
+        "apres": "- _مِنْ mm إِلَى m:_ ثَلَاثُ دَرَجَاتٍ نَحْوَ الْأَعْلَى ← نَقْسِمُ عَلَى 1 000."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ اخْتِيَارُ الْوَحْدَةِ الْمُنَاسِبَةِ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« وَحْدَةٌ يُنَاسِبُ قَيْسُهَا بِهِ » inverse les pronoms : on mesure la chose (هـ) avec l'unité (ها), il faut « يُنَاسِبُ قَيْسُهُ بِهَا ».",
+      "preuve": "Le sens voulu : chaque chose a une unité avec laquelle il convient de la mesurer.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "لِكُلِّ شَيْءٍ وَحْدَةٌ يُنَاسِبُ قَيْسُهَا بِهِ،",
+        "apres": "لِكُلِّ شَيْءٍ وَحْدَةٌ يُنَاسِبُ قَيْسُهُ بِهَا،"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé affiche le piège entre parenthèses, sous la forme d'une égalité fausse « (الْخَطَأُ الشَّائِعُ: 5 m = 50 cm) » : un élève de 9 ans qui lit vite y voit une égalité. Même procédé en 02-boss#5 et 04-defi#2 : le piège appartient à l'explication, pas à l'énoncé.",
+      "preuve": "5 m = 500 cm ; l'égalité affichée est fausse.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "طُولٌ يُسَاوِي 5 m وَ 8 cm. كَمْ يُسَاوِي بِالصَّنْتِيمِتْرَاتِ؟ (الْخَطَأُ الشَّائِعُ: 5 m = 50 cm)",
+          "apres": "طُولٌ يُسَاوِي 5 m وَ 8 cm. كَمْ يُسَاوِي بِالصَّنْتِيمِتْرَاتِ؟"
+        },
+        {
+          "champ": "prompt (02-boss#5)",
+          "avant": "كَمْ مِتْرًا يُسَاوِي 4 000 mm؟ (الْخَطَأُ الشَّائِعُ: الْقِسْمَةُ عَلَى 100 بَدَلَ 1 000)",
+          "apres": "كَمْ مِتْرًا يُسَاوِي 4 000 mm؟ (الْخَطَأُ الشَّائِعُ: الْقِسْمَةُ عَلَى 100 بَدَلَ 1 000)"
+        },
+        {
+          "champ": "prompt (04-defi#2)",
+          "avant": "شَرِيطٌ طُولُهُ 3 m، قُطِعَ مِنْهُ 75 cm. كَمْ بَقِيَ مِنْهُ بِالصَّنْتِيمِتْرَاتِ؟ (الْخَطَأُ الشَّائِعُ: الطَّرْحُ قَبْلَ التَّوْحِيدِ)",
+          "apres": "شَرِيطٌ طُولُهُ 3 m، قُطِعَ مِنْهُ 75 cm. كَمْ بَقِيَ مِنْهُ بِالصَّنْتِيمِتْرَاتِ؟"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Conversions quasi identiques répétées : m → cm (01-pratique#5 4 m, 03-revision#3 7 m, 05-entrainement#2 6 m, mêmes formes d'options x0 / x00 / x0x / x000) ; km → m (01-pratique#6, 02-boss#1, 06#1) ; m → km (03-revision#4, 05-entrainement#3).",
+      "preuve": "Comparaison des énoncés et options.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#5",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "« 8000 mm », « 1000 km », « 7000 m » sans espace de groupement, alors que le reste du chapitre écrit « 1 000 ».",
+      "preuve": "—",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § 📏 الْمِتْرُ: الْوَحْدَةُ الْمَرْجِعِيَّةُ",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« طُولُ مُعَلِّمِكَ حَوَالَى 2 m » : un adulte mesure le plus souvent entre 1,60 m et 1,80 m ; un repère plus juste serait la hauteur d'une porte.",
+      "preuve": "—",
+      "correction": null
+    }
+  ],
+  "verdict": "Les 43 clés sont justes et les explications aussi. À trancher sur le manuel : l'hectomètre et le décamètre, absents de la fiche. Deux fautes de langue dans le cours ; la décomposition « m et cm » n'est pas enseignée."
+}

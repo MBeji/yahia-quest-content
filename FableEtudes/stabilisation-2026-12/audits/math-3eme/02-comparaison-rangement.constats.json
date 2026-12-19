@@ -1,0 +1,181 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "02-comparaison-rangement",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "un défaut — exemples re-dérivés justes (2 504/2 540, 3 248/3 261, 45 < 1 209 < 3 080, 999/1 000, 4 560, 375–377, 300–400, 248–250, 1 305–1 309 → 3) ; la règle « لِكُلِّ عَدَدٍ … سَابِقٌ » est fausse pour 0 (P1) ; l'en-tête de la figure est inversé (P2 forme)",
+    "teste_donc_enseigne": "partiel — l'écart « بِكَمْ يَزِيدُ » (06 #4, #7) et le plus petit nombre formé de chiffres donnés avec le zéro (04-defi #6) ne sont pas enseignés (P1) ; le comptage des centaines entières dans un intervalle (06 #8) et l'encadrement entre milliers (06 #3) se déduisent de la section حصر/إقحام",
+    "clarte_pour_l_age": "ok — sections courtes, tableau des symboles, figure, exemples résolus",
+    "fidelite_fiche": "ok — fiche 3eme-base/maths.md : <, >, = ; سابق/تالي ; حصر وإقحام ; nombres ≤ 9999"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur est faux : l'explication dit que l'erreur fréquente est de croire 4 067 plus grand « à cause du chiffre 7 des unités » ; or 4 607 a AUSSI 7 aux unités. Regarder les unités ne départage rien et ne donne pas le distracteur « 4 067 > 4 607 ». Ce qui le donne, c'est de comparer en partant de la droite : unités égales (7 = 7), puis dizaines 6 > 0.",
+      "preuve": "4 067 = 4|0|6|7 ; 4 607 = 4|6|0|7. Unités : 7 et 7 (égales). Par la droite, la première différence est aux dizaines : 6 (de 4 067) > 0 (de 4 607), d'où la conclusion erronée 4 067 > 4 607. Par la gauche (la bonne méthode), la première différence est aux centaines : 0 < 6, donc 4 067 < 4 607 (clé a, juste). Le « 7 des unités » ne permet de privilégier aucun des deux nombres.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نُقَارِنُ مِنَ الْيَسَارِ: الْآلَافُ مُتَسَاوِيَةٌ (4 = 4)، ثُمَّ الْمِئَاتُ: 0 < 6. إِذَنْ 4 067 < 4 607. الْخَطَأُ الشَّائِعُ هُوَ الظَّنُّ أَنَّ 4 067 أَكْبَرُ بِسَبَبِ الرَّقْمِ 7 فِي الْآحَادِ.",
+        "apres": "نُقَارِنُ مِنَ الْيَسَارِ: الْآلَافُ مُتَسَاوِيَةٌ (4 = 4)، ثُمَّ الْمِئَاتُ: 0 < 6. إِذَنْ 4 067 < 4 607. الْخَطَأُ الشَّائِعُ هُوَ الْمُقَارَنَةُ مِنَ الْيَمِينِ: الْآحَادُ مُتَسَاوِيَةٌ (7 = 7) ثُمَّ الْعَشَرَاتُ 6 > 0، فَيُظَنُّ خَطَأً أَنَّ 4 067 أَكْبَرُ."
+      },
+      "arbitrage": "confirmé par la session, calcul refait au script",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ السَّابِقُ وَالتَّالِي",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle universelle fausse au bord : « لِكُلِّ عَدَدٍ … سَابِقٌ … هُوَ الْعَدَدُ نَاقِصَ 1 ». Le nombre 0 (que le chapitre 01 présente comme « أَصْغَرُ عَدَدٍ طَبِيعِيٍّ ») n'a pas de précédent. Doute P0/P1 : l'énoncé est faux tel quel, mais aucun exercice n'exploite le cas 0 ; je retiens P1.",
+      "preuve": "0 − 1 n'est pas un nombre entier naturel ; le cours du chapitre 01 (ligne 13) affirme que 0 est le plus petit nombre entier naturel, donc 0 n'a pas de précédent. Avec « لِكُلِّ عَدَدٍ », la règle est fausse pour 0.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "لِكُلِّ عَدَدٍ **تَالٍ** (يَلِيهِ) هُوَ الْعَدَدُ زَائِدَ 1، وَ**سَابِقٌ** (يَسْبِقُهُ) هُوَ الْعَدَدُ نَاقِصَ 1:",
+        "apres": "لِكُلِّ عَدَدٍ **تَالٍ** (يَلِيهِ) هُوَ الْعَدَدُ زَائِدَ 1، وَلِكُلِّ عَدَدٍ غَيْرِ 0 **سَابِقٌ** (يَسْبِقُهُ) هُوَ الْعَدَدُ نَاقِصَ 1 (أَمَّا 0 فَلَا سَابِقَ لَهُ):"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La mission défi teste une notion que cours.md n'enseigne pas : former le plus petit nombre de quatre chiffres avec des chiffres donnés, sans mettre le 0 aux milliers. Le chapitre 01 ne l'enseigne pas non plus (l'audit du chapitre 01 le note). Le distracteur « 0 257 » vise précisément cette règle absente. Doute P1/P2 : un bon élève peut la deviner ; je retiens P1 parce que la règle du zéro de tête n'est écrite nulle part.",
+      "preuve": "Rangement croissant 0, 2, 5, 7 → « 0257 », qui n'est pas un nombre de quatre chiffres ; on met donc le plus petit chiffre non nul (2) aux milliers, puis 0, 5, 7 → 2 057 (clé c, juste). Ni la règle « un nombre de quatre chiffres ne commence pas par 0 » ni la méthode n'apparaissent dans 02/cours.md ou 01/cours.md.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "الْحِيلَةُ: ابْدَأْ بِإِبْرَازِ **الْأَقَلِّ أَرْقَامًا** فَهُوَ الْأَصْغَرُ، ثُمَّ رَتِّبِ الْبَاقِيَ رُتْبَةً بِرُتْبَةٍ.",
+        "apres": "الْحِيلَةُ: ابْدَأْ بِإِبْرَازِ **الْأَقَلِّ أَرْقَامًا** فَهُوَ الْأَصْغَرُ، ثُمَّ رَتِّبِ الْبَاقِيَ رُتْبَةً بِرُتْبَةٍ.\n\n> 🗡️ لِتَكْوِينِ **أَصْغَرِ** عَدَدٍ مِنْ أَرْبَعَةِ أَرْقَامٍ بِأَرْقَامٍ مُعْطَاةٍ، نَضَعُ الْأَرْقَامَ مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ بَدْءًا مِنَ الْآلَافِ، لَكِنَّ الصِّفْرَ لَا يَكُونُ رَقْمَ الْآلَافِ: بِالْأَرْقَامِ 3 وَ 0 وَ 8 وَ 1 نُكَوِّنُ 1 038، لَا 0 138 (فَهَذَا عَدَدٌ مِنْ ثَلَاثَةِ أَرْقَامٍ فَقَطْ)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#7",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "« بِكَمْ يَزِيدُ الْعَدَدُ … عَلَى … ؟ » (l'écart entre deux nombres, trouvé en comptant de 1 en 1 ou de 100 en 100) est testé ici et en #4, mais ni ce chapitre ni le 01 ne l'enseignent ; la soustraction n'arrive qu'au chapitre 03. Les deux explications enseignent la méthode après coup, le cours non.",
+      "preuve": "#4 : 4 996 → 4 997, 4 998, 4 999, 5 000 = 4 pas → 4 (clé juste). #7 : 2 700 → 2 800, 2 900, 3 000 = 3 pas de 100 → 300 (clé c juste ; diagnostics des distracteurs vérifiés : 3 = le nombre de pas seul ; 400 = compter 2 700 avec, soit 4 centaines ; 30 = confondre centaines et dizaines). Aucune section de cours.md ne parle de « يَزِيدُ عَلَى » ni de compter par pas pour trouver un écart.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- تَالِي 4 560 هُوَ 4 561، وَسَابِقُهُ هُوَ 4 559.",
+        "apres": "- تَالِي 4 560 هُوَ 4 561، وَسَابِقُهُ هُوَ 4 559.\n- _بِكَمْ يَزِيدُ عَدَدٌ عَلَى آخَرَ؟_ نَعُدُّ مِنَ الْأَصْغَرِ حَتَّى نَصِلَ إِلَى الْأَكْبَرِ: مِنْ 2 996 نَعُدُّ 2 997، 2 998، 2 999، 3 000، أَيْ 4 خُطُوَاتٍ، فَـ 3 000 يَزِيدُ عَلَى 2 996 بِـ 4. وَمَعَ الْمِئَاتِ الْكَامِلَةِ نَعُدُّ بِخُطْوَةِ 100: مِنْ 1 600 إِلَى 2 000 نَعُدُّ 1 700، 1 800، 1 900، 2 000، أَيْ 4 مِئَاتٍ، فَالزِّيَادَةُ 400."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« أَيُّ الرَّمْزَيْنِ » (duel : « lequel des DEUX symboles ») alors que l'élève choisit entre trois symboles (<, >, =) plus une quatrième option : le duel ne renvoie à rien et la question ne se lit pas proprement. La quatrième option « لَا شَيْءَ مِمَّا سَبَقَ » est en outre une méta-option (« aucune des réponses précédentes »), proscrite par la barre de qualité ; les options étant mélangées à l'affichage, « مِمَّا سَبَقَ » peut même apparaître en premier.",
+      "preuve": "Quatre options affichées (<, >, =, لا شيء مما سبق) : « الرمزين » suppose exactement deux référents. La clé (a, <) reste juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ الرَّمْزَيْنِ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 999 … 1 000؟",
+          "apres": "أَيُّ رَمْزٍ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 999 … 1 000؟"
+        }
+      ],
+      "arbitrage": "corrigé autrement : énoncé seul corrigé (أيّ رمز) ; option d gardée (« لا شيء مما سبق » reste un distracteur valable, aucune option retirée)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« أَيُّ الرَّمْزَيْنِ » (duel : « lequel des DEUX symboles ») alors que l'élève choisit entre trois symboles (<, >, =) plus une quatrième option : le duel ne renvoie à rien et la question ne se lit pas proprement. La quatrième option « لَا شَيْءَ مِمَّا سَبَقَ » est en outre une méta-option (« aucune des réponses précédentes »), proscrite par la barre de qualité ; les options étant mélangées à l'affichage, « مِمَّا سَبَقَ » peut même apparaître en premier.",
+      "preuve": "Quatre options affichées (<, >, =, لا شيء مما سبق) : « الرمزين » suppose exactement deux référents. La clé (a, <) reste juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ الرَّمْزَيْنِ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 1 350 … 1 530؟",
+          "apres": "أَيُّ رَمْزٍ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 1 350 … 1 530؟"
+        }
+      ],
+      "arbitrage": "corrigé autrement : énoncé seul corrigé (أيّ رمز) ; option d gardée (« لا شيء مما سبق » reste un distracteur valable, aucune option retirée)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« أَيُّ الرَّمْزَيْنِ » (duel : « lequel des DEUX symboles ») alors que l'élève choisit entre trois symboles (<, >, =) plus une quatrième option : le duel ne renvoie à rien et la question ne se lit pas proprement. La quatrième option « لَا شَيْءَ مِمَّا سَبَقَ » est en outre une méta-option (« aucune des réponses précédentes »), proscrite par la barre de qualité ; les options étant mélangées à l'affichage, « مِمَّا سَبَقَ » peut même apparaître en premier.",
+      "preuve": "Quatre options affichées (<, >, =, لا شيء مما سبق) : « الرمزين » suppose exactement deux référents. La clé (b, >) reste juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ الرَّمْزَيْنِ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 2 640 … 2 460؟",
+          "apres": "أَيُّ رَمْزٍ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 2 640 … 2 460؟"
+        }
+      ],
+      "arbitrage": "corrigé autrement : énoncé seul corrigé (أيّ رمز) ; option d gardée (« لا شيء مما سبق » reste un distracteur valable, aucune option retirée)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« أَيُّ الرَّمْزَيْنِ » (duel : « lequel des DEUX symboles ») alors que l'élève choisit entre trois symboles (<, >, =) plus une quatrième option : le duel ne renvoie à rien et la question ne se lit pas proprement. La quatrième option « لَا شَيْءَ مِمَّا سَبَقَ » est en outre une méta-option (« aucune des réponses précédentes »), proscrite par la barre de qualité ; les options étant mélangées à l'affichage, « مِمَّا سَبَقَ » peut même apparaître en premier.",
+      "preuve": "Quatre options affichées (<, >, =, لا شيء مما سبق) : « الرمزين » suppose exactement deux référents. La clé (c, >) reste juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ الرَّمْزَيْنِ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 9 000 … 990؟",
+          "apres": "أَيُّ رَمْزٍ يَجْعَلُ الْعِبَارَةَ صَحِيحَةً: 9 000 … 990؟"
+        }
+      ],
+      "arbitrage": "corrigé autrement : énoncé seul corrigé (أيّ رمز) ; option d gardée (« لا شيء مما سبق » reste un distracteur valable, aucune option retirée)",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ السَّابِقُ وَالتَّالِي",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« يَجِبُ تَغْيِيرُ الرُّتْبَةِ كُلِّهَا » (« changer tout le rang ») : quand on ajoute 1 à 999, ce sont les trois rangs qui changent (et un quatrième apparaît) ; il faudrait le pluriel.",
+      "preuve": "999 + 1 = 1 000 : unités, dizaines et centaines passent à 0 et un chiffre des milliers apparaît, donc plusieurs rangs changent.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "عِنْدَ التَّالِي لِلْعَدَدِ 999 يَجِبُ تَغْيِيرُ الرُّتْبَةِ كُلِّهَا:",
+        "apres": "عِنْدَ التَّالِي لِلْعَدَدِ 999 تَتَغَيَّرُ الرُّتَبُ كُلُّهَا:"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« بَيْنَ أَقْرَبِ مِئَتَيْنِ » : « مِئَتَيْنِ » se lit d'abord « deux cents » (200) ; la formulation du #3 de 06-hisab-dhihni (« أَلْفَيْنِ كَامِلَيْنِ مُتَتَالِيَيْنِ ») est plus claire.",
+      "preuve": "Clé c (4 300 < 4 387 < 4 400) juste ; seule la lecture du mot est en cause.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَيُّ حَصْرٍ صَحِيحٍ لِلْعَدَدِ 4 387 بَيْنَ أَقْرَبِ مِئَتَيْنِ؟",
+        "apres": "أَيُّ حَصْرٍ صَحِيحٍ لِلْعَدَدِ 4 387 بَيْنَ مِئَتَيْنِ كَامِلَتَيْنِ مُتَتَالِيَتَيْنِ؟"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 كَيْفَ نُقَارِنُ عَدَدَيْنِ؟",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Dans la figure, l'en-tête « آلاف · مئات · عشرات · آحاد » est une seule chaîne arabe. Elle s'affiche de droite à gauche, donc « آلاف » tombe au-dessus de la colonne des unités et « آحاد » au-dessus des milliers. C'est l'inverse des colonnes dessinées (2, 5, 0/4, 4/0 de gauche à droite).",
+      "preuve": "Boîtes des milliers à x = 108, des unités à x = 246 ; le texte est centré à x = 178 et rendu RTL, donc le premier mot (آلاف) est le plus à droite.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "آلاف · مئات · عشرات · آحاد</text>",
+        "apres": "(remplacer cette chaîne par quatre <text> centrés sur chaque colonne : « آلاف » x=108, « مئات » x=154, « عشرات » x=200, « آحاد » x=246)</text>"
+      }
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#1",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Le fichier 06-hisab-dhihni écrit les nombres de quatre chiffres sans l'espace des milliers (2899, 4996, 5480), contrairement au cours et aux autres missions (2 899).",
+      "preuve": "Constat de lecture ; même remarque que pour le chapitre 01.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "مَا تَالِي الْعَدَدِ 2899؟",
+        "apres": "مَا تَالِي الْعَدَدِ 2 899؟"
+      }
+    }
+  ],
+  "verdict": "Les 43 clés sont justes. Une explication attribue son distracteur à un calcul qui ne le donne pas (02-boss #1, P0). Une règle du cours est fausse pour 0. Deux notions testées ne sont pas enseignées. Le duel « الرَّمْزَيْنِ » et la méta-option reviennent dans quatre questions."
+}

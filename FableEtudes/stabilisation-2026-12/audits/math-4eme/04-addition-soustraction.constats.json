@@ -1,0 +1,200 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "04-addition-soustraction",
+  "questions_auditees": 51,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "résultats justes (4578 + 2867 = 7445, 45 678 + 312 540 = 358 218, 5243 − 2867 = 2376, 6004 − 2768 = 3236, 30 050 − 12 473 = 17 577, 700 − 250 = 450, 12 500 − 7430 = 5070, figure 6004 − 2768 conforme à sa légende) ; mais technique de soustraction par décomposition au lieu de la technique officielle الطرح بالزيادة (P1), règle « jamais » du piège mal formulée (P1).",
+    "teste_donc_enseigne": "ok pour l'écrit ; les stratégies de calcul mental (+99 = +100 − 1, −19 = −20 + 1, passage par la centaine/le millier, compter en avançant) ne sont pas enseignées ici mais relèvent du calcul mental en continu et de math-3eme ; les réponses numériques restent calculables par la technique posée.",
+    "clarte_pour_l_age": "ok — pas de blocs ::: exemple / verifie (hors axe justesse).",
+    "fidelite_fiche": "écart : la fiche maths 4eme-base impose الطرح بالزيادة (équi-addition) comme technique officielle ; le cours enseigne la décomposition (P1). Propriétés du +, terme manquant, vérification par l'addition, nombres ≤ 999 999 : conformes ; aucune propriété prêtée à la soustraction."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔮 الطَّرْحُ الْعَمُودِيُّ مَعَ الِاسْتِلَافِ",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "La technique de soustraction enseignée est la soustraction PAR DÉCOMPOSITION (on « emprunte » au chiffre du haut du rang suivant, qui diminue de 1 ; un zéro traversé devient 9). La fiche officielle (maths 4eme-base, § الجمع والطرح, guide p.49) précise que la technique ADOPTÉE par les programmes est الطرح بالزيادة (équi-addition : +10 au chiffre du haut, +1 au chiffre du BAS du rang suivant), déjà exigée en 3ème. L'élève apprend donc en classe une technique et dans l'app une autre ; la section « الاستلاف عبر الصفر » (zéros → 9), la figure et 9 explications reposent sur la technique non officielle. Résultats numériques tous justes. Doute : la fiche note « le contenu publié l'exprime par الاستلاف », et math-3eme suit la même ligne — l'arbitrage est curriculaire (à aligner sur 3ème/5ème) ; je classe P1 et non P0.",
+      "preuve": "Fiche 4eme-base/maths.md § عملية الجمع وعملية الطرح : « la technique adoptée est الطرح بالزيادة … p.49 : « الحلّ 2 : الطرح بالزيادة (المعتمد في آلية الطرح بالبرامج الرسمية) » (zéro du haut → +10 ; report +1 sur le rang suivant du bas) ». cours.md l. 47 : « تَنْقُصُ الرُّتْبَةُ الْمُجَاوِرَةُ بِـ 1 » ; l. 78 : « كُلُّ صِفْرٍ … يَصِيرُ 9 ». Réécriture vérifiée au script (équi-addition rang par rang) : 5243 − 2867 = 2376 ; 6004 − 2768 = 3236 ; et les 9 soustractions des exercices (353, 2745, 22 655, 44 326, 21 244, 154 322, 365 433, 45 433, 47 200) retombent sur la clé. Nouvelle figure : 6 0 0 4 avec « 1 » rouge devant les trois derniers chiffres (→ 10, 10, 14), « +1 » bleu sur 2, 7, 6 (→ 3, 8, 7), résultat 3 2 3 6.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "## 🔮 الطَّرْحُ الْعَمُودِيُّ مَعَ الِاسْتِلَافِ",
+          "apres": "## 🔮 الطَّرْحُ الْعَمُودِيُّ بِالزِّيَادَةِ"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "نَكْتُبُ الْعَدَدَيْنِ رُتْبَةً تَحْتَ رُتْبَةٍ وَنَطْرَحُ مِنَ **الْيَمِينِ**. إِذَا كَانَ الرَّقْمُ فِي الْأَعْلَى **أَصْغَرَ** مِنَ الرَّقْمِ الَّذِي تَحْتَهُ، **نَسْتَلِفُ** عَشَرَةً وَاحِدَةً مِنَ الرُّتْبَةِ الْمُجَاوِرَةِ عَلَى الْيَسَارِ: يَكْبُرُ الرَّقْمُ الْأَعْلَى بِـ 10، وَتَنْقُصُ الرُّتْبَةُ الْمُجَاوِرَةُ بِـ 1.",
+          "apres": "نَكْتُبُ الْعَدَدَيْنِ رُتْبَةً تَحْتَ رُتْبَةٍ وَنَطْرَحُ مِنَ **الْيَمِينِ**. إِذَا كَانَ الرَّقْمُ فِي الْأَعْلَى **أَصْغَرَ** مِنَ الرَّقْمِ الَّذِي تَحْتَهُ، نَطْرَحُ **بِالزِّيَادَةِ**: **نُضِيفُ 10** إِلَى الرَّقْمِ الْأَعْلَى، ثُمَّ **نَرُدُّ 1** بِإِضَافَتِهِ إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ عَلَى الْيَسَارِ. زِدْنَا الْعَدَدَيْنِ بِالْمِقْدَارِ نَفْسِهِ (10 آحَادٍ فَوْقُ، وَعَشَرَةً وَاحِدَةً تَحْتُ)، فَلَا يَتَغَيَّرُ الْفَرْقُ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- الْآحَادُ: 3 أَصْغَرُ مِنْ 7 ← نَسْتَلِفُ: 13 − 7 = 6 (وَالْعَشَرَاتُ تَنْقُصُ مِنْ 4 إِلَى 3)\n- الْعَشَرَاتُ: 3 أَصْغَرُ مِنْ 6 ← نَسْتَلِفُ: 13 − 6 = 7 (وَالْمِئَاتُ تَنْقُصُ مِنْ 2 إِلَى 1)\n- الْمِئَاتُ: 1 أَصْغَرُ مِنْ 8 ← نَسْتَلِفُ: 11 − 8 = 3 (وَالْآلَافُ تَنْقُصُ مِنْ 5 إِلَى 4)\n- الْآلَافُ: 4 − 2 = 2",
+          "apres": "- الْآحَادُ: 3 أَصْغَرُ مِنْ 7 ← نُضِيفُ 10: 13 − 7 = 6، وَنَرُدُّ 1 إِلَى عَشَرَاتِ الْمَطْرُوحِ (6 تَصِيرُ 7)\n- الْعَشَرَاتُ: 4 أَصْغَرُ مِنْ 7 ← نُضِيفُ 10: 14 − 7 = 7، وَنَرُدُّ 1 إِلَى مِئَاتِ الْمَطْرُوحِ (8 تَصِيرُ 9)\n- الْمِئَاتُ: 2 أَصْغَرُ مِنْ 9 ← نُضِيفُ 10: 12 − 9 = 3، وَنَرُدُّ 1 إِلَى آلَافِ الْمَطْرُوحِ (2 تَصِيرُ 3)\n- الْآلَافُ: 5 − 3 = 2"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "## 🧮 الِاسْتِلَافُ عَبْرَ الصِّفْرِ",
+          "apres": "## 🧮 الطَّرْحُ مِنْ عَدَدٍ فِيهِ أَصْفَارٌ"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "::: figure الصِّفْرُ لَا يَمْلِكُ مَا يُعْطِيهِ: فَيَسْتَلِفُ هُوَ أَوَّلًا مِنْ جَارِهِ، ثُمَّ يُعْطِي بِدَوْرِهِ\n<svg viewBox=\"0 0 330 190\"><text x=\"96.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><path d=\"M86 82 l20 -16\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"136.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><path d=\"M126 82 l20 -16\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"176.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><path d=\"M166 82 l20 -16\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"216.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><path d=\"M206 82 l20 -16\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"96.0\" y=\"44.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"136.0\" y=\"44.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><text x=\"176.0\" y=\"44.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><text x=\"216.0\" y=\"44.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">14</text><text x=\"58.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"96.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"136.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><text x=\"176.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"216.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><path d=\"M62 132 H252\" stroke=\"#1f2937\" stroke-width=\"2.5\"/><text x=\"96.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"136.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"176.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"216.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"292.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">الصفر</text><text x=\"292.0\" y=\"78.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">لا يملك</text><text x=\"292.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ما يُعطيه :</text><text x=\"292.0\" y=\"116.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">يستلف</text><text x=\"292.0\" y=\"134.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">هو أوّلًا</text></svg>",
+          "apres": "::: figure لَا نَأْخُذُ شَيْئًا مِنَ الصِّفْرِ: نُضِيفُ 10 فَوْقُ وَنَرُدُّ 1 تَحْتُ فِي الرُّتْبَةِ الْمُوَالِيَةِ\n<svg viewBox=\"0 0 330 190\"><text x=\"96.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"136.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"176.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"216.0\" y=\"76.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"122.0\" y=\"62.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"162.0\" y=\"62.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"202.0\" y=\"62.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"58.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"96.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"136.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><text x=\"176.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"216.0\" y=\"118.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f2937\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><text x=\"96.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" direction=\"ltr\" unicode-bidi=\"isolate\">+1</text><text x=\"136.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" direction=\"ltr\" unicode-bidi=\"isolate\">+1</text><text x=\"176.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\" direction=\"ltr\" unicode-bidi=\"isolate\">+1</text><path d=\"M62 132 H252\" stroke=\"#1f2937\" stroke-width=\"2.5\"/><text x=\"96.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"136.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"176.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"216.0\" y=\"164.0\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"292.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">نضيف 10</text><text x=\"292.0\" y=\"78.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">فوق</text><text x=\"292.0\" y=\"104.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ونردّ 1</text><text x=\"292.0\" y=\"122.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">تحت</text></svg>"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "أَصْعَبُ حَالَةٍ: نَحْتَاجُ الِاسْتِلَافَ مِنْ رُتْبَةٍ فِيهَا **0**. الصِّفْرُ لَا يَمْلِكُ مَا يُعْطِيهِ، فَيَسْتَلِفُ هُوَ أَوَّلًا مِنَ الرُّتْبَةِ الَّتِي عَلَى يَسَارِهِ، يَصِيرُ **9** بَعْدَ أَنْ يُعْطِيَ، ثُمَّ يُعْطِي بِدَوْرِهِ الرُّتْبَةَ الَّتِي عَلَى يَمِينِهِ.",
+          "apres": "حَالَةٌ تَبْدُو صَعْبَةً: فِي الْمَطْرُوحِ مِنْهُ أَصْفَارٌ. بِالزِّيَادَةِ لَا نَأْخُذُ شَيْئًا مِنَ الصِّفْرِ: نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى (فَيَصِيرُ الصِّفْرُ **10**)، وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ، كَمَا فِي كُلِّ رُتْبَةٍ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- الْآحَادُ: 4 أَصْغَرُ مِنْ 8، وَنَحْتَاجُ الِاسْتِلَافَ. الْعَشَرَاتُ 0 وَالْمِئَاتُ 0، فَنَسْتَلِفُ مِنَ الْآلَافِ.\n- يَصِيرُ 6004 كَأَنَّهُ: الْآلَافُ 5، الْمِئَاتُ 9، الْعَشَرَاتُ 9، وَالْآحَادُ 14.\n- الْآحَادُ: 14 − 8 = 6 ؛ الْعَشَرَاتُ: 9 − 6 = 3 ؛ الْمِئَاتُ: 9 − 7 = 2 ؛ الْآلَافُ: 5 − 2 = 3",
+          "apres": "- الْآحَادُ: 4 أَصْغَرُ مِنْ 8 ← 14 − 8 = 6، وَنَرُدُّ 1 إِلَى عَشَرَاتِ الْمَطْرُوحِ (6 تَصِيرُ 7)\n- الْعَشَرَاتُ: 0 أَصْغَرُ مِنْ 7 ← 10 − 7 = 3، وَنَرُدُّ 1 إِلَى مِئَاتِ الْمَطْرُوحِ (7 تَصِيرُ 8)\n- الْمِئَاتُ: 0 أَصْغَرُ مِنْ 8 ← 10 − 8 = 2، وَنَرُدُّ 1 إِلَى آلَافِ الْمَطْرُوحِ (2 تَصِيرُ 3)\n- الْآلَافُ: 6 − 3 = 3"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ الْقَاعِدَةُ: كُلُّ صِفْرٍ يَقَعُ فِي طَرِيقِ الِاسْتِلَافِ يَصِيرُ **9** وَيُمَرِّرُ الِاسْتِلَافَ إِلَى الرُّتْبَةِ الْمُوَالِيَةِ عَلَى يَسَارِهِ.",
+          "apres": "> 🗡️ الْقَاعِدَةُ: الصِّفْرُ فِي الْأَعْلَى رَقْمٌ كَغَيْرِهِ: إِذَا كَانَ أَصْغَرَ مِمَّا تَحْتَهُ صَارَ **10**، وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ عَلَى يَسَارِهِ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الطَّرْحُ مَعَ الِاسْتِلَافِ:** إِذَا كَانَ الرَّقْمُ الْأَعْلَى أَصْغَرَ نَسْتَلِفُ عَشَرَةً مِنَ الرُّتْبَةِ الْمُجَاوِرَةِ عَلَى الْيَسَارِ، مِثْلَ 5243 − 2867 = 2376.",
+          "apres": "- **الطَّرْحُ بِالزِّيَادَةِ:** إِذَا كَانَ الرَّقْمُ الْأَعْلَى أَصْغَرَ نُضِيفُ إِلَيْهِ 10 وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ، مِثْلَ 5243 − 2867 = 2376."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الِاسْتِلَافُ عَبْرَ الصِّفْرِ:** كُلُّ صِفْرٍ فِي طَرِيقِ الِاسْتِلَافِ يَصِيرُ 9 وَيُمَرِّرُ الِاسْتِلَافَ يَسَارًا، مِثْلَ 6004 − 2768 = 3236.",
+          "apres": "- **الْأَصْفَارُ فِي الْمَطْرُوحِ مِنْهُ:** الصِّفْرُ يَصِيرُ 10 وَنَرُدُّ 1 إِلَى الرُّتْبَةِ الْمُوَالِيَةِ مِنَ الْمَطْرُوحِ، مِثْلَ 6004 − 2768 = 3236."
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَسْتَلِفُ عَبْرَ الصِّفْرَيْنِ: 600 يَصِيرُ 5 مِئَاتٍ وَ 9 عَشَرَاتٍ وَ 10 آحَادٍ. الْآحَادُ 10 − 7 = 3، الْعَشَرَاتُ 9 − 4 = 5، الْمِئَاتُ 5 − 2 = 3، فَيَكُونُ الْفَرْقُ 353.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 10 − 7 = 3، الْعَشَرَاتُ 10 − (4 + 1) = 5، الْمِئَاتُ 6 − (2 + 1) = 3، فَيَكُونُ الْفَرْقُ 353.",
+          "lieu": "quiz.json#5"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَطْرَحُ مَعَ الِاسْتِلَافِ: 13 − 8 = 5، ثُمَّ 11 − 7 = 4، ثُمَّ 13 − 6 = 7، ثُمَّ 7 − 5 = 2، فَيَكُونُ الْفَرْقُ 2745. تَثَبَّتْ: 2745 + 5678 = 8423 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 13 − 8 = 5، الْعَشَرَاتُ 12 − (7 + 1) = 4، الْمِئَاتُ 14 − (6 + 1) = 7، الْآلَافُ 8 − (5 + 1) = 2، فَيَكُونُ الْفَرْقُ 2745. تَثَبَّتْ: 2745 + 5678 = 8423 ✓.",
+          "lieu": "exercices/01-pratique.json#6"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَطْرَحُ مَعَ الِاسْتِلَافِ عَبْرَ الصِّفْرِ: الْآحَادُ 10 − 5 = 5 (الْعَشَرَاتُ 0 تَصِيرُ 9)؛ الْعَشَرَاتُ 9 − 4 = 5؛ الْمِئَاتُ 3 صَارَتْ 2 ثُمَّ نَسْتَلِفُ 12 − 6 = 6 (الْآلَافُ 0 تَصِيرُ 9)؛ الْآلَافُ 9 − 7 = 2؛ عَشَرَاتُ الْآلَافِ 5 صَارَتْ 4 ثُمَّ 4 − 2 = 2، فَيَكُونُ الْفَرْقُ 22 655. تَثَبَّتْ: 22 655 + 27 645 = 50 300 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 10 − 5 = 5، الْعَشَرَاتُ 10 − (4 + 1) = 5، الْمِئَاتُ 13 − (6 + 1) = 6، الْآلَافُ 10 − (7 + 1) = 2، عَشَرَاتُ الْآلَافِ 5 − (2 + 1) = 2، فَيَكُونُ الْفَرْقُ 22 655. تَثَبَّتْ: 22 655 + 27 645 = 50 300 ✓.",
+          "lieu": "exercices/02-boss.json#3"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَحْتَاجُ الِاسْتِلَافَ وَالْأَصْفَارُ الثَّلَاثَةُ فِي الطَّرِيقِ تَصِيرُ 9: الْآحَادُ 14 − 8 = 6، الْعَشَرَاتُ 9 − 7 = 2، الْمِئَاتُ 9 − 6 = 3، الْآلَافُ 9 − 5 = 4، عَشَرَاتُ الْآلَافِ 6 − 2 = 4، فَيَكُونُ الْفَرْقُ 44 326. تَثَبَّتْ: 44 326 + 25 678 = 70 004 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 14 − 8 = 6، الْعَشَرَاتُ 10 − (7 + 1) = 2، الْمِئَاتُ 10 − (6 + 1) = 3، الْآلَافُ 10 − (5 + 1) = 4، عَشَرَاتُ الْآلَافِ 7 − (2 + 1) = 4، فَيَكُونُ الْفَرْقُ 44 326. تَثَبَّتْ: 44 326 + 25 678 = 70 004 ✓.",
+          "lieu": "exercices/02-boss.json#5"
+        },
+        {
+          "champ": "explanation",
+          "avant": "كُلُّ الْأَصْفَارِ فِي طَرِيقِ الِاسْتِلَافِ تَصِيرُ 9: الْآحَادُ 10 − 6 = 4، الْعَشَرَاتُ 9 − 5 = 4، الْمِئَاتُ 9 − 7 = 2، الْآلَافُ 9 − 8 = 1، عَشَرَاتُ الْآلَافِ 3 − 1 = 2، فَيَكُونُ الْفَرْقُ 21 244. تَثَبَّتْ: 21 244 + 18 756 = 40 000 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 10 − 6 = 4، الْعَشَرَاتُ 10 − (5 + 1) = 4، الْمِئَاتُ 10 − (7 + 1) = 2، الْآلَافُ 10 − (8 + 1) = 1، عَشَرَاتُ الْآلَافِ 4 − (1 + 1) = 2، فَيَكُونُ الْفَرْقُ 21 244. تَثَبَّتْ: 21 244 + 18 756 = 40 000 ✓.",
+          "lieu": "exercices/03-revision.json#4"
+        },
+        {
+          "champ": "explanation",
+          "avant": "كُلُّ الْأَصْفَارِ فِي طَرِيقِ الِاسْتِلَافِ تَصِيرُ 9: 10 − 8 = 2، 9 − 7 = 2، 9 − 6 = 3، 9 − 5 = 4، 9 − 4 = 5، مِئَاتُ الْآلَافِ 2 − 1 = 1، فَيَكُونُ الْفَرْقُ 154 322. تَثَبَّتْ: 154 322 + 145 678 = 300 000 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 10 − 8 = 2، الْعَشَرَاتُ 10 − (7 + 1) = 2، الْمِئَاتُ 10 − (6 + 1) = 3، الْآلَافُ 10 − (5 + 1) = 4، عَشَرَاتُ الْآلَافِ 10 − (4 + 1) = 5، مِئَاتُ الْآلَافِ 3 − (1 + 1) = 1، فَيَكُونُ الْفَرْقُ 154 322. تَثَبَّتْ: 154 322 + 145 678 = 300 000 ✓.",
+          "lieu": "exercices/04-defi.json#3"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَسْتَلِفُ عَبْرَ خَمْسَةِ أَصْفَارٍ: 10 − 7 = 3، 9 − 6 = 3، 9 − 5 = 4، 9 − 4 = 5، 9 − 3 = 6، مِئَاتُ الْآلَافِ 5 − 2 = 3، فَيَكُونُ الْفَرْقُ 365 433. تَثَبَّتْ: 365 433 + 234 567 = 600 000 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 10 − 7 = 3، الْعَشَرَاتُ 10 − (6 + 1) = 3، الْمِئَاتُ 10 − (5 + 1) = 4، الْآلَافُ 10 − (4 + 1) = 5، عَشَرَاتُ الْآلَافِ 10 − (3 + 1) = 6، مِئَاتُ الْآلَافِ 6 − (2 + 1) = 3، فَيَكُونُ الْفَرْقُ 365 433. تَثَبَّتْ: 365 433 + 234 567 = 600 000 ✓.",
+          "lieu": "exercices/04-defi.json#4"
+        },
+        {
+          "champ": "explanation",
+          "avant": "نَسْتَلِفُ عَبْرَ الْأَصْفَارِ الْأَرْبَعَةِ فَتَصِيرُ 9: 10 − 7 = 3، 9 − 6 = 3، 9 − 5 = 4، 9 − 4 = 5، عَشَرَاتُ الْآلَافِ 7 − 3 = 4، فَيَكُونُ الْفَرْقُ 45 433. تَثَبَّتْ: 45 433 + 34 567 = 80 000 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 10 − 7 = 3، الْعَشَرَاتُ 10 − (6 + 1) = 3، الْمِئَاتُ 10 − (5 + 1) = 4، الْآلَافُ 10 − (4 + 1) = 5، عَشَرَاتُ الْآلَافِ 8 − (3 + 1) = 4، فَيَكُونُ الْفَرْقُ 45 433. تَثَبَّتْ: 45 433 + 34 567 = 80 000 ✓.",
+          "lieu": "exercices/05-entrainement.json#4"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الْآحَادُ 0 − 0 = 0، الْعَشَرَاتُ 0 − 0 = 0؛ الْمِئَاتُ 0 − 8 نَسْتَلِفُ 10 − 8 = 2 (الْآلَافُ 5 تَصِيرُ 4)؛ الْآلَافُ 4 − 7 نَسْتَلِفُ 14 − 7 = 7 (عَشَرَاتُ الْآلَافِ 9 تَصِيرُ 8)؛ عَشَرَاتُ الْآلَافِ 8 − 4 = 4، فَيَكُونُ الْفَرْقُ 47 200. تَثَبَّتْ: 47 200 + 47 800 = 95 000 ✓.",
+          "apres": "نَطْرَحُ بِالزِّيَادَةِ (نُضِيفُ 10 إِلَى الرَّقْمِ الْأَعْلَى وَنَرُدُّ 1 إِلَى الرَّقْمِ الْأَسْفَلِ فِي الرُّتْبَةِ الْمُوَالِيَةِ): الْآحَادُ 0 − 0 = 0، الْعَشَرَاتُ 0 − 0 = 0، الْمِئَاتُ 10 − 8 = 2، الْآلَافُ 15 − (7 + 1) = 7، عَشَرَاتُ الْآلَافِ 9 − (4 + 1) = 4، فَيَكُونُ الْفَرْقُ 47 200. تَثَبَّتْ: 47 200 + 47 800 = 95 000 ✓.",
+          "lieu": "exercices/05-entrainement.json#5"
+        }
+      ],
+      "suite": "reporté au propriétaire : technique de soustraction posée (décomposition dans le corpus, « الطرح بالزيادة » / équi-addition dans la fiche) — même écart en math-3eme/03 ; décision de programme sur deux niveaux, rien réécrit en session"
+    },
+    {
+      "lieu": "cours.md § 🔮 الطَّرْحُ الْعَمُودِيُّ مَعَ الِاسْتِلَافِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle « jamais » mal formulée : « لا تطرح أبدًا الأصغر من الأكبر داخل الرتبة » interdit, lu à la lettre, exactement ce qu'on fait dans toute rang sans retenue (8 − 5 : on soustrait le plus petit du plus grand). L'erreur visée est d'inverser la soustraction (chiffre du bas − chiffre du haut quand celui du haut est plus petit) ; l'exemple « ليست 7 − 3 » le montre, la règle ne le dit pas. Doute P0/P1 : l'exemple corrige l'intention, d'où P1.",
+      "preuve": "Dans 5243 − 2867, rang des mille (cours l. 54) : 4 − 2 = 2 — on soustrait bien le plus petit chiffre du plus grand, ce que « لَا تَطْرَحْ أَبَدًا الْأَصْغَرَ مِنَ الْأَكْبَرِ دَاخِلَ الرُّتْبَةِ » interdit à la lettre. L'erreur réellement visée (calculer 7 − 3 au lieu de 13 − 7 aux unités) est une inversion.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ الْفَخُّ الْخَطِيرُ: لَا تَطْرَحْ أَبَدًا **الْأَصْغَرَ مِنَ الْأَكْبَرِ دَاخِلَ الرُّتْبَةِ** هَرَبًا مِنَ الِاسْتِلَافِ. فِي الْآحَادِ لَيْسَتْ 7 − 3، بَلْ نَسْتَلِفُ: 13 − 7 = 6.",
+        "apres": "> ⚠️ الْفَخُّ الْخَطِيرُ: لَا تَقْلِبِ الطَّرْحَ أَبَدًا دَاخِلَ الرُّتْبَةِ. إِذَا كَانَ الرَّقْمُ فِي الْأَعْلَى أَصْغَرَ، فَلَا تَطْرَحْهُ مِنَ الرَّقْمِ الَّذِي تَحْتَهُ هَرَبًا مِنَ الِاسْتِلَافِ: فِي الْآحَادِ لَيْسَتْ 7 − 3، بَلْ 13 − 7 = 6."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Énoncé composé : « أيّ نتيجة هي الصحيحة، وما الخطأ الشائع الذي يقع فيه كثيرون؟ ». La clé (« 212 000 ») ne répond qu'à la première moitié, tandis que le distracteur « 211 900 (نسي احتفاظًا) » est le seul à répondre à la seconde (il nomme le piège) : un élève qui lit la question entière peut défendre ce distracteur. C'est aussi un indice de forme (seule option avec parenthèse).",
+      "preuve": "123 456 + 88 544 = 212 000 (python). En oubliant la retenue qui passe des dizaines aux centaines : centaines 4 + 5 = 9, mille 3 + 8 = 11 → 1 retenue 1, dizaines de mille 2 + 8 + 1 = 11 → 1 retenue 1, centaines de mille 1 + 1 = 2 → 211 900 : le libellé « نسي احتفاظًا » de ce distracteur est exact, donc il répond juste à la seconde question.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَرَادَ تِلْمِيذٌ أَنْ يَحْسُبَ 123 456 + 88 544. أَيُّ نَتِيجَةٍ هِيَ الصَّحِيحَةُ، وَمَا الْخَطَأُ الشَّائِعُ الَّذِي يَقَعُ فِيهِ كَثِيرُونَ؟",
+          "apres": "أَرَادَ تِلْمِيذٌ أَنْ يَحْسُبَ 123 456 + 88 544. مَا النَّتِيجَةُ الصَّحِيحَةُ؟"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "211 900 (نَسِيَ احْتِفَاظًا)",
+          "apres": "211 900"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ الْجَمْعُ الْعَمُودِيُّ مَعَ الِاحْتِفَاظِ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute de vocalisation : « الرُّتَبَّ » porte une chadda fautive sur le ب (le mot est الرُّتَبَ, pluriel de رُتْبَة, sans gémination).",
+      "preuve": "رُتْبَة → جمع رُتَب ; aucune gémination du ب ; partout ailleurs le cours écrit « الرُّتَبَ / رُتَبٍ ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "نَجْمَعُ الرُّتَبَّ وَاحِدَةً وَاحِدَةً",
+        "apres": "نَجْمَعُ الرُّتَبَ وَاحِدَةً وَاحِدَةً"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#8",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La consigne impose « بالطرح بالزيادة » au sens de « compter en avançant » (sens retenu par math-3eme, ch. 03), alors que dans le programme officiel الطرح بالزيادة désigne la technique écrite d'équi-addition, et que ce chapitre ne nomme ni ne définit l'expression. L'explication dit d'ailleurs « نعدّ تصاعديًّا ». Clé juste.",
+      "preuve": "40 000 − 39 850 = 150 ; 7004 − 6997 = 7 (python). « بالزيادة » : 0 occurrence dans cours.md / resume.md de ce chapitre.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "احْسُبْ ذِهْنِيًّا بِالطَّرْحِ بِالزِّيَادَةِ: 40 000 − 39 850",
+        "apres": "احْسُبْ ذِهْنِيًّا بِالْعَدِّ تَصَاعُدِيًّا: 40 000 − 39 850"
+      }
+    },
+    {
+      "lieu": "exercices/07-hisab-dhihni.json#8",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La consigne impose « بالطرح بالزيادة » au sens de « compter en avançant » (sens retenu par math-3eme, ch. 03), alors que dans le programme officiel الطرح بالزيادة désigne la technique écrite d'équi-addition, et que ce chapitre ne nomme ni ne définit l'expression. L'explication dit d'ailleurs « نعدّ تصاعديًّا ». Clé juste.",
+      "preuve": "40 000 − 39 850 = 150 ; 7004 − 6997 = 7 (python). « بالزيادة » : 0 occurrence dans cours.md / resume.md de ce chapitre.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "احْسُبْ ذِهْنِيًّا بِالطَّرْحِ بِالزِّيَادَةِ: 7004 − 6997",
+        "apres": "احْسُبْ ذِهْنِيًّا بِالْعَدِّ تَصَاعُدِيًّا: 7004 − 6997"
+      }
+    }
+  ],
+  "verdict": "51/51 clés justes, diagnostics recalculés exacts ; quatre P1 : technique de soustraction non conforme à la fiche (décomposition au lieu de l'équi-addition officielle), règle « لا تطرح أبدًا الأصغر من الأكبر » littéralement fausse, énoncé composé en défi #6, faute de chadda dans le cours."
+}

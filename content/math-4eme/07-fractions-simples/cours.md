@@ -16,6 +16,8 @@
 
 > 🗡️ الْأَجْزَاءُ يَجِبُ أَنْ تَكُونَ مُتَسَاوِيَةً! إِنْ قَسَمْتَ الْوَحْدَةَ إِلَى قِطَعٍ مُخْتَلِفَةِ الْمِسَاحَةِ، فَلَا يَصِحُّ أَنْ تُسَمِّيَ الْقِطْعَةَ كَسْرًا.
 
+**وَمَا يَبْقَى؟** إِذَا لَوَّنَّا 1 مِنْ 4 أَجْزَاءٍ، تَبْقَى 4 − 1 = 3 أَجْزَاءٍ غَيْرَ مُلَوَّنَةٍ، فَالْبَاقِي **3/4**: نَفْسُ الْمَقَامِ، وَالْبَسْطُ هُوَ عَدَدُ الْأَجْزَاءِ الْبَاقِيَةِ.
+
 ## 🔢 الْبَسْطُ وَالْمَقَامُ: عَدَدَانِ لِكُلٍّ مَعْنًى
 
 نَكْتُبُ الْكَسْرَ بِصِيغَةِ **a/b** (عَدَدَانِ يَفْصِلُ بَيْنَهُمَا خَطٌّ). لِكُلِّ عَدَدٍ اسْمٌ وَمَعْنًى:
@@ -53,7 +55,7 @@
 
 *مِثَالٌ مَحْسُوبٌ:* مَا هُوَ **1/4 مِنْ 12** تُفَّاحَةً؟ الْمَقَامُ 4، فَنَقْسِمُ: 12 ÷ 4 = 3. وَالْبَسْطُ 1، فَالْجَوَابُ **3** تُفَّاحَاتٍ. تَحَقَّقْ: 4 مَجْمُوعَاتٍ مِنْ 3 تُسَاوِي 12 ✓.
 
-<svg viewBox="0 0 120 40"><circle cx="14" cy="20" r="7" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="20" r="7" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="20" r="7" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><circle cx="68" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="86" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="104" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+<svg viewBox="0 0 210 40"><circle cx="10" cy="20" r="6" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><circle cx="25" cy="20" r="6" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="20" r="6" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><circle cx="63" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="78" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="93" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="116" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="131" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="146" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="169" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="184" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="199" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
 
 *مِثَالٌ آخَرُ:* مَا هُوَ **1/3 مِنْ 15**؟ نَقْسِمُ 15 ÷ 3 = 5، فَالْجَوَابُ **5**.
 
@@ -67,7 +69,7 @@
 
 3/5 > 2/5
 
-انْظُرْ، الْأَجْزَاءُ كُلُّهَا مُتَسَاوِيَةٌ وَمِنْ قسّم نَفْسِهِ:
+انْظُرْ، الْأَجْزَاءُ كُلُّهَا مُتَسَاوِيَةٌ وَمِنَ الْحَجْمِ نَفْسِهِ:
 
 <svg viewBox="0 0 100 70"><rect x="10" y="8" width="80" height="22" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="10" y="8" width="48" height="22" fill="#d1d5db" stroke="currentColor" stroke-width="1.5"/><line x1="26" y1="8" x2="26" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="42" y1="8" x2="42" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="8" x2="58" y2="30" stroke="currentColor" stroke-width="1.5"/><line x1="74" y1="8" x2="74" y2="30" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="40" width="80" height="22" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="10" y="40" width="32" height="22" fill="#d1d5db" stroke="currentColor" stroke-width="1.5"/><line x1="26" y1="40" x2="26" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="42" y1="40" x2="42" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="40" x2="58" y2="62" stroke="currentColor" stroke-width="1.5"/><line x1="74" y1="40" x2="74" y2="62" stroke="currentColor" stroke-width="1.5"/></svg>
 

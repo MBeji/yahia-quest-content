@@ -1,0 +1,135 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "06-angles",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "FAUX sur une figure : dans § الحادة والمنفرجة, la figure présentée comme « مُنْفَرِجَةٌ (فَتْحَةٌ وَاسِعَةٌ) » trace une angle de 70,7° (aiguë). Le reste est juste (définitions, règle « la longueur des côtés ne change pas l'angle » avec deux figures à 41,8° / 41,7°, aiguille de 5 h = 150° obtuse, table).",
+    "teste_donc_enseigne": "presque : 02-boss#4 et 05-entrainement#6 testent « les angles du carré / du rectangle sont droits », que ce chapitre n'énonce pas (le carré et le rectangle sont au chapitre 07, qui suit)",
+    "clarte_pour_l_age": "ok — sans mesure en degrés, comparaison au coin de la feuille et à l'équerre, conforme à l'âge",
+    "fidelite_fiche": "ok — concepts et vocabulaire de la fiche (§11 p.60) : رأس، ضلعا الزاوية، قائمة/حادة/منفرجة، الكوس"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🔮 الزَّاوِيَةُ الْحَادَّةُ وَالزَّاوِيَةُ الْمُنْفَرِجَةُ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La figure censée montrer une angle obtuse (« وَالثَّانِيَةُ مُنْفَرِجَةٌ (فَتْحَةٌ وَاسِعَةٌ) ») est en fait aiguë : sommet (130,75), côté 1 vers (205,75), côté 2 vers (150,18). L'élève apprend à reconnaître l'obtus sur une figure aiguë.",
+      "preuve": "Vecteurs (75,0) et (20,−57) en coordonnées SVG (y vers le bas) : angle = atan2(57,20) = 70,7° < 90° ⇒ aiguë. Comparaison : la figure « حادة » voisine fait atan2(37,60) = 31,7°. Proposition : sommet (160,75), côté 1 vers (215,75), côté 2 vers (115,25) : vecteurs (55,0) et (−45,−50) ⇒ 180° − atan2(50,45) = 132,0° > 90° ⇒ obtuse ; aucun recouvrement avec la première figure (son x max est 95 ; le côté oblique est à x ≈ 127 à y = 38).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "<line x1=\"130\" y1=\"75\" x2=\"205\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"130\" y1=\"75\" x2=\"150\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"75\" r=\"3\" fill=\"currentColor\"/>",
+        "apres": "<line x1=\"160\" y1=\"75\" x2=\"215\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"75\" x2=\"115\" y2=\"25\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"75\" r=\"3\" fill=\"currentColor\"/>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question (et 05-entrainement#6, option clé « أَرْكَانُ الْمُرَبَّعِ وَأَرْكَانُ الْمُسْتَطِيلِ ») exige de savoir que les quatre angles du carré (et du rectangle) sont droits. Le cours de ce chapitre ne le dit nulle part : il cite les coins de la porte, de la fenêtre, du livre, du carreau, et renvoie le rectangle et le carré au chapitre suivant. Correction minimale : l'énoncer dans le cours.",
+      "preuve": "grep « مُرَبَّع » dans cours.md : seulement « مُرَبَّعًا صَغِيرًا » (le codage de l'angle droit) et la phrase de clôture « سَنَسْتَعْمِلُ الزَّوَايَا الْقَائِمَةَ لِنَبْنِيَ الْمُسْتَطِيلَ وَالْمُرَبَّعَ ». La fiche place « خاصيّات المستطيل والمربّع (أضلاع، زوايا قائمة) » au chapitre 07.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **زَوَايَا قَائِمَةٌ**: أَرْكَانُ الْبَابِ، النَّافِذَةِ، الْكِتَابِ، الْبَلَاطَةِ (كُلُّهَا قَوَائِمُ).",
+        "apres": "- **زَوَايَا قَائِمَةٌ**: أَرْكَانُ الْبَابِ، النَّافِذَةِ، الْكِتَابِ، الْبَلَاطَةِ (كُلُّهَا قَوَائِمُ). وَكَذَلِكَ الزَّوَايَا الْأَرْبَعُ لِلْمُرَبَّعِ وَلِلْمُسْتَطِيلِ: كُلُّهَا قَائِمَةٌ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Accord fautif de l'adjectif (اسم التفضيل المعرَّف بأل) avec un duel : « ذَاتُ الضِّلْعَيْنِ الْأَطْوَلِ » / « ذَاتُ الضِّلْعَيْنِ الْأَقْصَرِ » ; le nom d'élatif défini par l'article s'accorde en nombre : « الضِّلْعَيْنِ الْأَطْوَلَيْنِ »، « الضِّلْعَيْنِ الْأَقْصَرَيْنِ ». Dans des options d'une matière non linguistique : P1.",
+      "preuve": "Règle : أفعل التفضيل المقترن بـ«أل» يطابق موصوفه إفرادًا وتثنيةً وجمعًا (الرجلان الأفضلان).",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "الْأُولَى (ذَاتُ الضِّلْعَيْنِ الْأَطْوَلِ)",
+          "apres": "الْأُولَى (ذَاتُ الضِّلْعَيْنِ الْأَطْوَلَيْنِ)"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "الثَّانِيَةُ (ذَاتُ الضِّلْعَيْنِ الْأَقْصَرِ)",
+          "apres": "الثَّانِيَةُ (ذَاتُ الضِّلْعَيْنِ الْأَقْصَرَيْنِ)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 الزَّاوِيَةُ الْحَادَّةُ وَالزَّاوِيَةُ الْمُنْفَرِجَةُ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« قَلَمِ الرَّصَاصِ الْمُبْرَى » : le participe passif de بَرَى يَبْرِي (tailler) est « مَبْرِيّ » — forme d'ailleurs employée partout ailleurs dans le chapitre (« رَأْسُ قَلَمٍ مَبْرِيٍّ ») ; « مُبْرًى » supposerait un verbe أَبْرَى.",
+      "preuve": "بَرَى القلمَ يبريه بَرْيًا فهو مَبْرِيّ (اسم مفعول من الثلاثي الناقص على مَفْعُول ← مَبْرِيّ).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "مِثْلُ رَأْسِ قَلَمِ الرَّصَاصِ الْمُبْرَى.",
+        "apres": "مِثْلُ رَأْسِ قَلَمِ الرَّصَاصِ الْمَبْرِيِّ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 الزَّاوِيَةُ الْحَادَّةُ وَالزَّاوِيَةُ الْمُنْفَرِجَةُ",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Vocalisation incohérente du même mot : « مَسْنَدِ الْكُرْسِيِّ » (cours l.42, table l.58, resume.md) contre « مِسْنَدُ كُرْسِيٍّ » (04-defi#6, 05-entrainement#6). La forme des dictionnaires pour « ce sur quoi on s'appuie » est « مِسْنَد » ; je classe P2 car « مَسْنَد » est très répandu à l'oral — à unifier sur « مِسْنَد ».",
+      "preuve": "المعجم الوسيط : «المِسْنَد : ما يُستنَد إليه».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "مِثْلُ مَسْنَدِ الْكُرْسِيِّ",
+          "apres": "مِثْلُ مِسْنَدِ الْكُرْسِيِّ"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| مَسْنَدُ كُرْسِيٍّ مَائِلٍ |",
+          "apres": "| مِسْنَدُ كُرْسِيٍّ مَائِلٍ |"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "مِثْلُ مَسْنَدِ كُرْسِيٍّ مَائِلٍ.",
+          "apres": "مِثْلُ مِسْنَدِ كُرْسِيٍّ مَائِلٍ."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Description physiquement impossible : quand on pose le coin de l'équerre sur le sommet, un côté de l'angle est aligné sur un bord de l'équerre ; on ne peut pas avoir « ضِلْعَا الزَّاوِيَةِ دَاخِلَ الْكُوسِ وَلَمْ يَبْلُغَا حَافَّتَيْهِ ». La parenthèse sauve le sens.",
+      "preuve": "Méthode du cours : « نُطَابِقُ رُكْنَ الْكُوسِ عَلَى رَأْسِ الزَّاوِيَةِ وَضِلْعَيْهَا ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "طَابَقْنَا رُكْنَ الْكُوسِ عَلَى زَاوِيَةٍ فَدَخَلَ ضِلْعَا الزَّاوِيَةِ دَاخِلَ الْكُوسِ وَلَمْ يَبْلُغَا حَافَّتَيْهِ (الْفَتْحَةُ أَضْيَقُ مِنَ الْكُوسِ). مَا نَوْعُهَا؟",
+        "apres": "وَضَعْنَا رُكْنَ الْكُوسِ عَلَى رَأْسِ زَاوِيَةٍ وَحَافَّتَهُ عَلَى أَحَدِ ضِلْعَيْهَا، فَوَقَعَ الضِّلْعُ الْآخَرُ دَاخِلَ الْكُوسِ (الْفَتْحَةُ أَضْيَقُ مِنْ رُكْنِ الْكُوسِ). مَا نَوْعُهَا؟"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le diagnostic « الْخَطَأُ الشَّائِعُ: عَدُّ كُلِّ رُكْنٍ زَاوِيَةً قَائِمَةً دُونَ النَّظَرِ إِلَى نَوْعِ الزَّاوِيَةِ الْأُخْرَى » ne mène à aucun distracteur précis : chaque distracteur associe un « ركن » droit à un « رأس » ou à un « مسند », pas à un autre « ركن ». Juste mais vague.",
+      "preuve": "b = ركن النافذة (droit) + رأس بيتزا (aigu) ; c = رأس قلم (aigu) + ركن كتاب (droit) ; d = مسند (obtus) + ركن طاولة (droit).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ: عَدُّ كُلِّ رُكْنٍ زَاوِيَةً قَائِمَةً دُونَ النَّظَرِ إِلَى نَوْعِ الزَّاوِيَةِ الْأُخْرَى.",
+        "apres": "الْخَطَأُ الشَّائِعُ: الِاكْتِفَاءُ بِأَنَّ أَحَدَ الشَّيْئَيْنِ قَائِمٌ دُونَ النَّظَرِ إِلَى نَوْعِ الزَّاوِيَةِ فِي الشَّيْءِ الْآخَرِ."
+      }
+    },
+    {
+      "lieu": "quiz.json#4",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Distracteurs de remplissage hors catégorie (« دَائِرَةٌ » ici, « مُدَوَّرَةٌ » en 01-pratique#6 et 03-revision#4) : éliminés d'emblée.",
+      "preuve": "Une angle n'est ni un cercle ni « arrondie » ; aucun raisonnement ne mène à ces options.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "دَائِرَةٌ",
+        "apres": "لَيْسَتْ زَاوِيَةً"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) ; un P0 dans le cours (la figure « obtuse » est aiguë, 70,7°), une notion testée non enseignée (angles du carré), deux fautes de langue."
+}

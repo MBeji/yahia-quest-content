@@ -1,0 +1,94 @@
+{
+  "matiere": "arabic-1ere",
+  "chapitre": "02-sawt-awwal",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — sons initiaux نجمة/جزر/عنب/كرة/فراشة/وردة/هلال/حوت re-vérifiés ; tableau des points (ح، ج، ع، ن) juste",
+    "teste_donc_enseigne": "ok — toutes les lettres testées (ن، ج، ح، ع، ك، ف، و، ه) sont dans le cours ; ح via « حوت » dans l'astuce et le tableau",
+    "clarte_pour_l_age": "ok — mots concrets, figures ; astuce « الصّوت الأطول في البداية » un peu abstraite ; pas de ::: verifie (patron des sept temps non suivi, hors axe justesse)",
+    "fidelite_fiche": "ok — fiche § 4 slug 02 (التمييز السمعيّ, cahier ص 13 ex. 4) ; la fiche ancre aussi le son au milieu / en fin de mot, que ce chapitre ne traite pas (le titre le borne au premier son : manque assumé, pas une erreur)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Même tournure fautive qu'au chapitre 01 : « أَيُّ الْحَرْفَيْنِ تَبْدَآنِ بِهِمَا » demande lequel des deux lettres (un seul) alors qu'on attend la paire, avec verbe et pronom au duel. Doute : P0 possible (énoncé d'une matière de langue) ; P1 parce que les options lèvent le sens. 02-boss#5 du même chapitre a la forme juste.",
+      "preuve": "أيّ + مثنّى = choix d'un élément sur deux. Pour demander deux lettres : «ما الحرفان اللّذان…».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أَيُّ الْحَرْفَيْنِ تَبْدَآنِ بِهِمَا عَلَى التَّرْتِيبِ؟",
+        "apres": "مَا الْحَرْفَانِ اللَّذَانِ تَبْدَآنِ بِهِمَا عَلَى التَّرْتِيبِ؟"
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : faute de langue dans un énoncé d'une matière de langue (grille) ; « أيّ الحرفين » appelle un seul élément, la question attend la paire",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "niveau",
+      "constat": "Distracteur « بَارٌ » (sans شدّة) = un bar, débit de boissons : à écarter pour des enfants de 6 ans. Doute : lecture « بارٌّ » possible, mais pas sans تضعيف.",
+      "preuve": "Remplacement par un nom réel de trois lettres en ـار ne commençant pas par ن : « غَارٌ ».",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "بَارٌ",
+        "apres": "غَارٌ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de fait de 01-pratique#6 (« بأيّ حرف تبدأ كلمة «هلال»؟ », clé ه, deux options communes) ; 05-entrainement#4 reprend le même carotte et la même clé que 01-pratique#3.",
+      "preuve": "Comparaison des paires.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «هِلَالٌ»؟",
+          "apres": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «هَاتِفٌ»؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "أَوَّلُ صَوْتٍ فِي كَلِمَةِ هِلَالٍ هُوَ «هـْ»، فَهِيَ تَبْدَأُ بِالْحَرْفِ ه.",
+          "apres": "أَوَّلُ صَوْتٍ فِي كَلِمَةِ هَاتِفٍ هُوَ «هـْ»، فَهِيَ تَبْدَأُ بِالْحَرْفِ ه."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Deux distracteurs de remplissage (« أنّه أكبر حجمًا », « أنّه ملوّن ») ; et la fin de l'explication « وَكِلَاهُمَا يُشْبِهُ الْآخَرَ » est redondante et maladroite.",
+      "preuve": "Ni la taille ni la couleur ne distinguent des lettres.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "أَنَّهُ مُلَوَّنٌ",
+          "apres": "أَنَّ تَحْتَهُ نُقْطَتَيْنِ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "هَذَا هُوَ الْفَرْقُ الْوَحِيدُ بَيْنَهُمَا فِي الشَّكْلِ، وَكِلَاهُمَا يُشْبِهُ الْآخَرَ.",
+          "apres": "هَذَا هُوَ الْفَرْقُ الْوَحِيدُ بَيْنَهُمَا فِي الشَّكْلِ."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/02-boss.json#5",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Les explications accordent le verbe au féminin avec un nom masculin (« جَزَرٌ تَبْدَأُ », 04-defi#5 « عِنَبٌ تَبْدَأُ … وَحُوتٌ تَبْدَأُ », 04-defi#6, 05-entrainement#5) en sous-entendant « كلمة », alors que le cours écrit « جَزَرٌ يَبْدَأُ », « عِنَبٌ يَبْدَأُ ». Acceptable, mais incohérent dans une matière de langue.",
+      "preuve": "cours.md § 🆕 : « جَزَرٌ يَبْدَأُ », « عِنَبٌ يَبْدَأُ », « هِلَالٌ يَبْدَأُ ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "جَزَرٌ تَبْدَأُ بِصَوْتِ «جـْ» (الْحَرْفُ ج)، وَحُوتٌ تَبْدَأُ بِصَوْتِ «حْ» (الْحَرْفُ ح).",
+        "apres": "جَزَرٌ يَبْدَأُ بِصَوْتِ «جـْ» (الْحَرْفُ ج)، وَحُوتٌ يَبْدَأُ بِصَوْتِ «حْ» (الْحَرْفُ ح)."
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) et cours exact ; deux P1 hérités du gabarit du chapitre 01 (tournure « أيّ الحرفين », distracteur « بار »), le reste est de la finition."
+}

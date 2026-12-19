@@ -1,0 +1,160 @@
+{
+  "matiere": "arabic-1ere",
+  "chapitre": "04-ashkal-al-harf",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "P0 — la règle « كُلُّ حَرْفٍ لَهُ ثَلَاثَةُ أَشْكَالٍ » est fausse : les six lettres non liantes (ا د ذ ر ز و) n'ont que deux formes, la lettre qui les suit prend la forme initiale (au milieu) ou isolée (à la fin), et le manuel officiel affiche une 4ᵉ forme « آخر الكلمة منفصلا » ; les exemples du cours (عَلَم، مَوْز، قَمَر، سَمَك، مِسْطَرَة، شَمْس) sont, eux, justes",
+    "teste_donc_enseigne": "ok — position (أوّل/وسط/آخر) et trois formes liées enseignées ; la forme isolée (ع، م) figure dans les options sans être enseignée — voir les P1",
+    "clarte_pour_l_age": "ok — phrases courtes, figures colorées, tableau ; « فِي النِّصْفِ » pour le milieu est imprécis (P2) ; pas de blocs ::: verifie (patron des sept temps non suivi)",
+    "fidelite_fiche": "contredit la fiche 1ere-base/arabe.md § 2 bis (bandeau « ب ـب ـبـ بـ » ; « د ـد » seul pour une lettre non liante — « la distinction est systématique ») et § 3.8 (tableau de tracé : أوّل · وسط · آخر متّصلا · آخر منفصلا) — repris dans le P0 du cours"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🗂️ جَدْوَلُ الْأَشْكَالِ الثَّلَاثَةِ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Règle « toujours » fausse : « كُلُّ حَرْفٍ لَهُ ثَلَاثَةُ أَشْكَالٍ » (et l'intro : « يَلْبَسُ الْحَرْفُ الْوَاحِدُ ثَلَاثَةَ أَشْكَالٍ »). Les lettres ا د ذ ر ز و ne se lient pas à la suivante et n'ont pas de forme ـدـ / دـ ; la lettre qui les suit change aussi de forme. Le chapitre l'ignore alors que ses propres questions emploient دَار، قَمَر، رَمْل، وَلَد — et l'explication de 03-revision#3 en tire une erreur (P0 ci-dessous).",
+      "preuve": "د : formes د / ـد seulement (fiche § 2 bis : « د ـد » seul pour une lettre non liante, manuel 101110 ص 16). Lettre après une non liante : رَمْل = ر + مـ + ـل (م au milieu en forme INITIALE) ; نَوْم = نـ + ـو + م (م à la fin en forme ISOLÉE). Le guide du maître p.169–171 range les tracés en quatre lignes : أوّل · وسط · آخر متّصلا · آخر منفصلا. Donc « chaque lettre a trois formes » est faux dans les deux sens (deux pour six lettres, quatre pour les autres).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "كُلُّ حَرْفٍ لَهُ ثَلَاثَةُ أَشْكَالٍ. أَنْظُرُ إِلَى الْحَرْفِ **م** مِثَالًا:",
+          "apres": "أَغْلَبُ الْحُرُوفِ لَهَا ثَلَاثَةُ أَشْكَالٍ مُتَّصِلَةٍ. أَنْظُرُ إِلَى الْحَرْفِ **م** مِثَالًا:"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| **آخِرُ الْكَلِمَةِ**  | **ـم**  | عَلَمٌ |",
+          "apres": "| **آخِرُ الْكَلِمَةِ**  | **ـم**  | عَلَمٌ |\n\n> ⚠️ انْتَبِهْ: سِتَّةُ حُرُوفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا: **ا د ذ ر ز و**. الْحَرْفُ الَّذِي يَأْتِي بَعْدَهَا يُكْتَبُ كَشَكْلِ الْأَوَّلِ إِنْ كَانَ فِي الْوَسَطِ (فِي **رَمْلٍ** يُكْتَبُ م هَكَذَا: **مـ**)، وَيُكْتَبُ وَحْدَهُ إِنْ كَانَ فِي الْآخِرِ (فِي **نَوْمٍ** يُكْتَبُ م هَكَذَا: **م**)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "فِي الْكَلِمَةِ، يَلْبَسُ الْحَرْفُ الْوَاحِدُ **ثَلَاثَةَ أَشْكَالٍ** حَسَبَ **مَوْقِعِهِ**: أَوَّلِ الْكَلِمَةِ، وَوَسَطِهَا، وَآخِرِهَا.",
+          "apres": "فِي الْكَلِمَةِ، يَلْبَسُ الْحَرْفُ الْوَاحِدُ **أَشْكَالًا مُخْتَلِفَةً** حَسَبَ **مَوْقِعِهِ**: أَوَّلِ الْكَلِمَةِ، وَوَسَطِهَا، وَآخِرِهَا."
+        }
+      ],
+      "arbitrage": "confirmé par la session : ا د ذ ر ز و ne se lient pas à la suivante (fiche : « د ـد ») ; dans رَمْلٌ, م suit ر et s'écrit مـ",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication affirme que م, dans «رَمْلٌ», s'écrit ـمـ. Faux : ر ne se lie pas à la lettre suivante, donc م s'écrit مـ (forme initiale) bien qu'il soit au milieu du mot. La clé (وَسَطُ الْكَلِمَةِ) est juste ; c'est l'affirmation sur la forme — la notion même du chapitre — qui est fausse.",
+      "preuve": "رَمْل = ر (non liante, forme isolée) + مـ (lié seulement à la suivante) + ـل (final lié). Une forme ـمـ exigerait une liaison avec ر, impossible (ا د ذ ر ز و ne se lient jamais à gauche). Position : 2ᵉ lettre sur 3 ⇒ milieu, clé b juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "فِي كَلِمَةِ رَمْلٍ يَأْتِي الْحَرْفُ م بَيْنَ ر وَ ل، فَهُوَ فِي وَسَطِ الْكَلِمَةِ، وَشَكْلُهُ فِيهَا ـمـ.",
+        "apres": "فِي كَلِمَةِ رَمْلٍ يَأْتِي الْحَرْفُ م بَيْنَ ر وَ ل، فَهُوَ فِي وَسَطِ الْكَلِمَةِ. وَلِأَنَّ ر لَا يَتَّصِلُ بِمَا بَعْدَهُ، يُكْتَبُ م هُنَا مـ."
+      },
+      "arbitrage": "confirmé par la session : ا د ذ ر ز و ne se lient pas à la suivante (fiche : « د ـد ») ; dans رَمْلٌ, م suit ر et s'écrit مـ",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#5",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« أَيُّ شَكْلٍ لِلْحَرْفِ م حِينَ يَكُونُ فِي آخِرِ الْكَلِمَةِ؟ » : le distracteur « م » (isolé) est aussi une forme de م en fin de mot (après une lettre non liante : نَوْمٌ، يَوْمٌ، دَمٌ) — c'est la ligne « آخر الكلمة منفصلا » du guide officiel. Deux réponses défendables ; l'explication ne diagnostique pas « م ». Doute : le cours n'enseigne que trois formes, l'élève guidé par le cours répondra ـم — mais c'est le cours qui est faux (P0).",
+      "preuve": "يَوْم = يـ + ـو + م : م final, forme isolée car و ne se lie pas à gauche. عَلَم = عـ + ـلـ + ـم : forme liée. Les deux sont « في آخر الكلمة ». Ancrer la question sur un mot rend la réponse unique.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ شَكْلٍ لِلْحَرْفِ م حِينَ يَكُونُ فِي آخِرِ الْكَلِمَةِ؟",
+          "apres": "فِي كَلِمَةِ «عَلَمٌ»، أَيُّ شَكْلٍ لِلْحَرْفِ م؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "فِي آخِرِ الْكَلِمَةِ يَتَّصِلُ الْحَرْفُ م بِمَا قَبْلَهُ فَقَطْ، فَيُكْتَبُ ـم كَمَا فِي كَلِمَةِ عَلَمٍ.",
+          "apres": "فِي كَلِمَةِ عَلَمٍ يَقَعُ م فِي الْآخِرِ، يَتَّصِلُ بِـ ل قَبْلَهُ فَقَطْ، فَيُكْتَبُ ـم. أَمَّا مـ فَلِلْأَوَّلِ، وَ ـمـ فَلِلْوَسَطِ، وَ م وَحْدَهُ لَا يَتَّصِلُ بِشَيْءٍ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#2",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« أَيُّ شَكْلٍ لِلْحَرْفِ ع حِينَ يَكُونُ فِي وَسَطِ الْكَلِمَةِ؟ » : le distracteur « عـ » est aussi une forme de ع au milieu d'un mot, après une lettre non liante (دُعَاءٌ، مَرْعًى، زَعْتَرٌ) ; l'explication le désigne même comme « الفخ الشائع ». Deux réponses défendables.",
+      "preuve": "دُعَاء = د + عـ + ـا + ء : ع est 2ᵉ lettre sur 4 (milieu) et s'écrit عـ, car د ne se lie pas à gauche. شَمْعَة = شـ + ـمـ + ـعـ + ـة : ـعـ. Ancrer sur «شَمْعَةٌ» (mot déjà employé au chapitre, 04-defi#4) rend ـعـ seule juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ شَكْلٍ لِلْحَرْفِ ع حِينَ يَكُونُ فِي وَسَطِ الْكَلِمَةِ؟",
+          "apres": "فِي كَلِمَةِ «شَمْعَةٌ»، أَيُّ شَكْلٍ لِلْحَرْفِ ع؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "فِي وَسَطِ الْكَلِمَةِ يَتَّصِلُ الْحَرْفُ ع بِمَا قَبْلَهُ وَبِمَا بَعْدَهُ، فَيُكْتَبُ ـعـ. الْفَخُّ الشَّائِعُ هُوَ اخْتِيَارُ عـ (شَكْلِ الْأَوَّلِ) بَدَلَ شَكْلِ الْوَسَطِ.",
+          "apres": "فِي كَلِمَةِ شَمْعَةٍ يَقَعُ ع فِي الْوَسَطِ، يَتَّصِلُ بِـ م قَبْلَهُ وَبِـ ة بَعْدَهُ، فَيُكْتَبُ ـعـ. الْفَخُّ الشَّائِعُ هُوَ اخْتِيَارُ عـ (شَكْلِ الْأَوَّلِ)، وَ ـع لِلْآخِرِ، وَ ع وَحْدَهُ لَا يَتَّصِلُ بِشَيْءٍ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« أَيُّ بِطَاقَةٍ تُظْهِرُ الْحَرْفَ م فِي آخِرِ الْكَلِمَةِ؟ » : la carte « م » (isolé) montre aussi م en fin de mot (يَوْمٌ، نَوْمٌ). Deux cartes défendables ; l'explication ne dit rien de la carte « م ».",
+      "preuve": "Cf. 01-pratique#5 : يَوْم se termine par م isolé. Cartes : a مـ, b ـمـ, c م, d ـم ⇒ c et d défendables sans ancrage.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ بِطَاقَةٍ تُظْهِرُ الْحَرْفَ م فِي آخِرِ الْكَلِمَةِ؟",
+          "apres": "أَيُّ بِطَاقَةٍ تُظْهِرُ الْحَرْفَ م كَمَا يُكْتَبُ فِي آخِرِ كَلِمَةِ «عَلَمٌ»؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "أَمَّا مـ فَفِي الْأَوَّلِ، وَ ـمـ فَفِي الْوَسَطِ.",
+          "apres": "أَمَّا مـ فَفِي الْأَوَّلِ، وَ ـمـ فَفِي الْوَسَطِ، وَ م وَحْدَهُ لَا يَتَّصِلُ بِـ ل الَّتِي قَبْلَهُ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#3",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "« أَيُّ شَكْلٍ لِلْحَرْفِ ع حِينَ يَكُونُ فِي آخِرِ الْكَلِمَةِ؟ » : le distracteur « ع » (isolé) est aussi une forme de ع en fin de mot (زَرْعٌ، شَارِعٌ، ذِرَاعٌ). Deux réponses défendables ; l'explication ne diagnostique pas « ع ».",
+      "preuve": "شَارِع = شـ + ـا + ر + ع : ع final isolé (ر non liante). رَبِيع = ر + بـ + ـيـ + ـع : ـع lié. Ancrer sur «رَبِيعٌ» rend ـع seule juste.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "أَيُّ شَكْلٍ لِلْحَرْفِ ع حِينَ يَكُونُ فِي آخِرِ الْكَلِمَةِ؟",
+          "apres": "فِي كَلِمَةِ «رَبِيعٌ»، أَيُّ شَكْلٍ لِلْحَرْفِ ع؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "فِي آخِرِ الْكَلِمَةِ يَتَّصِلُ الْحَرْفُ ع بِمَا قَبْلَهُ فَقَطْ، فَيُكْتَبُ ـع. أَمَّا عـ فَفِي الْأَوَّلِ، وَ ـعـ فَفِي الْوَسَطِ.",
+          "apres": "فِي كَلِمَةِ رَبِيعٍ يَقَعُ ع فِي الْآخِرِ، يَتَّصِلُ بِـ ي قَبْلَهُ فَقَطْ، فَيُكْتَبُ ـع. أَمَّا عـ فَفِي الْأَوَّلِ، وَ ـعـ فَفِي الْوَسَطِ، وَ ع وَحْدَهُ لَا يَتَّصِلُ بِشَيْءٍ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 📍 أَيْنَ يَقَعُ الْحَرْفُ؟",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« إِنْ كَانَ فِي النِّصْفِ » suggère la moitié exacte du mot ; dans مِسْطَرَة (س 2ᵉ sur 5) ou شَمْعَة, la lettre « du milieu » n'est pas à la moitié. Le milieu = entre la première et la dernière lettre.",
+      "preuve": "مِسْطَرَة : م س ط ر ة — س en position 2/5, compté « وسط » par le cours lui-même.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- إِنْ كَانَ فِي **النِّصْفِ** فَهُوَ فِي **وَسَطِ الْكَلِمَةِ**.",
+        "apres": "- إِنْ كَانَ **بَيْنَ الْأَوَّلِ وَالْآخِرِ** فَهُوَ فِي **وَسَطِ الْكَلِمَةِ**."
+      }
+    },
+    {
+      "lieu": "cours.md § 🎭 حَرْفٌ وَاحِدٌ بِثَلَاثَةِ أَشْكَالٍ",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La première figure place la case « أوّل » (عـ) à GAUCHE (x=8) et « آخر » (ـع) à droite (x=208), à l'inverse du sens de lecture arabe et de la seconde figure du cours (أوّل à droite, x=206). Les étiquettes restent justes, mais l'ordre visuel contredit le sens d'écriture (chap. 05). Même disposition gauche→droite dans les six figures « مَا هَذَا الْحَرْفُ فِي أَشْكَالِهِ الثَّلَاثَةِ؟ » (quiz#1, 01-pratique#1 et #4, 02-boss#1, 03-revision#1, 05-entrainement#1), sans étiquette.",
+      "preuve": "SVG 1 : rect x=8 / texte « عـ » + « أوّل » ; rect x=208 / « ـع » + « آخر ». SVG 2 : rect x=206 « عَـ أوّل », rect x=10 « ـم آخر ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "échanger les abscisses des cases 1 et 3 de la première figure (rect x=8 ↔ x=208, textes x=50 ↔ x=250)",
+        "apres": "case « عـ / أوّل » à x=208/250, case « ـع / آخر » à x=8/50"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35), mais le cours enseigne une règle fausse (« chaque lettre a trois formes ») qui ignore les six lettres non liantes : une explication en tire une forme fausse (رَمْل → ـمـ) et quatre questions « quelle forme en fin / au milieu ? » ont une seconde réponse défendable (forme isolée ou initiale) ; à corriger avant de sceller."
+}
