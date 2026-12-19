@@ -107,3 +107,23 @@ signatures neuves ; les séries ensuite, seulement si la dernière vague a encor
   enseignée ; contre-vérification ciblée des questions reprises.
 - **Vague 2** : la vague 1 a apporté 100 % de signatures neuves (≥ 30 %) : une vague 2 est
   justifiée, à lancer sur demande ; les séries thématiques ensuite.
+
+### Échantillon, vague 2 — fixé le 2026-12-19, avant la lecture de tout document
+
+Lancée sur demande du propriétaire, la vague 1 ayant apporté 100 % de signatures neuves. Mêmes
+règles : un devoir par créneau, le plus récent d'abord, au plus deux par établissement sur les deux
+vagues, lycées pilotes et ordinaires en alternance (5 + 4). Le seul DC4 du dossier étant déjà lu, sa
+place va à un second DC1. Fichiers pris dans notre copie du Drive (`devoirs/`), tailles vérifiées
+contre la liste du dossier.
+
+| id | créneau | lycée | année | établissement (tel que le fichier le nomme) | pages | SHA-256 (16 premiers) |
+| --- | --- | --- | --- | --- | --- | --- |
+| D10 | DC1 | pilote | 2024 | lycée pilote d'El Menzah 8 | 3 | `4b8c9952d3623ec6…` |
+| D11 | DC1 | ordinaire | 2022 | lycée Nabheni | 5 | `ee7e0b23e29982b5…` |
+| D12 | DC2 | pilote | 2024 | « LPA » (corrigé joint, tiers) | 12 | `bda885924ffa4034…` |
+| D13 | DC3 | pilote | 2023 | lycée pilote de Médenine (corrigé joint, tiers) | 10 | `b56bfbd80fbede12…` |
+| D14 | DS1 | ordinaire | 2022 | devoir commun régional, Tunis | 4 | `52622900f29cba15…` |
+| D15 | DS2 | ordinaire | 2024 | devoir commun régional, Tunis (corrigé joint, tiers) | 14 | `7ae6b053d0bb4e81…` |
+| D16 | DS3 | ordinaire | 2024 | lycée Carthage Byrsa | 4 | `86373ecfa9cfb2af…` |
+| D17 | DS3 | pilote | 2023 | lycées pilotes de l'Ariana et « LPK » (commun ; corrigé joint, tiers) | 15 | `ee1b23d72563338f…` |
+| D18 | révision | pilote | — | « LPTn », sujet de révision (corrigé joint, tiers) | 8 | `5aecad2efd2fb51c…` |
