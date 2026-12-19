@@ -1,0 +1,141 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître du dosage",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On dose 10 cm³ d'une solution (S_A) d'acide chlorhydrique par une solution (S_B) de potasse, en présence de BBT. On verse ensuite 10 cm³ de (S_A) sur du carbonate de calcium, 10 cm³ de (S_B) dans une solution de sulfate de zinc, et 10 cm³ du mélange obtenu à l'équivalence dans une solution de nitrate d'argent. Coche toutes les observations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec le carbonate de calcium, un gaz se dégage et trouble l'eau de chaux"
+        },
+        {
+          "id": "b",
+          "text": "Avec le sulfate de zinc, un précipité blanc d'hydroxyde de zinc apparaît"
+        },
+        {
+          "id": "c",
+          "text": "Avec le nitrate d'argent, un précipité blanc de chlorure d'argent apparaît"
+        },
+        {
+          "id": "d",
+          "text": "Avec le nitrate d'argent, rien n'apparaît : les ions Cl⁻ ont réagi pendant le dosage"
+        },
+        {
+          "id": "e",
+          "text": "Avec le sulfate de zinc, un dégagement de dioxyde de carbone se produit"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Les ions H₃O⁺ de (S_A) attaquent le carbonate de calcium en dégageant du dioxyde de carbone, qui trouble l'eau de chaux. Les ions OH⁻ de (S_B) précipitent les ions Zn²⁺ en hydroxyde de zinc blanc, sans dégagement gazeux. Les ions Cl⁻, spectateurs du dosage, sont toujours dans le mélange à l'équivalence : ils précipitent avec les ions Ag⁺ en chlorure d'argent blanc. Croire qu'ils ont réagi pendant le dosage, c'est oublier que seuls H₃O⁺ et OH⁻ réagissent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève mélange 10 cm³ d'acide chlorhydrique à 10⁻² mol·L⁻¹ et 10 cm³ de soude à 10⁻² mol·L⁻¹. Il écrit : « Chaque solution est diluée deux fois, donc [H₃O⁺] = [OH⁻] = 5 × 10⁻³ mol·L⁻¹ dans le mélange. » Quelle est l'erreur de son raisonnement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le produit [H₃O⁺] × [OH⁻] vaudrait 2,5 × 10⁻⁵ au lieu de 10⁻¹⁴ : les ions réagissent jusqu'à 10⁻⁷ mol·L⁻¹ chacun"
+        },
+        {
+          "id": "b",
+          "text": "Le volume du mélange vaut 20 cm³, mais chaque ion reste dans le volume de sa solution : les molarités restent 10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Les ions Na⁺ et Cl⁻ réagissent entre eux, et [H₃O⁺] et [OH⁻] restent bien égales à 5 × 10⁻³ mol·L⁻¹ chacune",
+          "misconceptionTag": "phys.dos.anion-cation-reagissent"
+        },
+        {
+          "id": "d",
+          "text": "Les molarités sont justes, et le pH vaut 7 parce que les effets des ions H₃O⁺ et OH⁻ se compensent sans réagir",
+          "misconceptionTag": "phys.dos.dilution-prise-pour-reaction"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans toute solution aqueuse à 25 °C, [H₃O⁺] × [OH⁻] = 10⁻¹⁴. Avec 5 × 10⁻³ mol·L⁻¹ chacun, le produit vaudrait 2,5 × 10⁻⁵ : c'est impossible. Les ions H₃O⁺ et OH⁻ réagissent selon H₃O⁺ + OH⁻ → 2 H₂O, réaction pratiquement totale, inverse de l'ionisation propre de l'eau, jusqu'à [H₃O⁺] = [OH⁻] = 10⁻⁷ mol·L⁻¹ ✓. Les ions Na⁺ et Cl⁻, eux, sont spectateurs ; et il n'y a pas de « compensation » sans réaction : les ions disparaissent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 25 cm³ d'une solution (S_A) d'acide nitrique par de la potasse à 0,05 mol·L⁻¹, en présence de BBT : le virage au vert se produit pour V_BE = 10 cm³. Quel est le pH de (S_A), à 25 °C ? On donne 10⁰·³ ≈ 2. Arrondir au dixième.",
+      "answerKey": {
+        "value": 1.7,
+        "tolerance": 0.05
+      },
+      "explanation": "C_A = C_B × V_BE / V_A = 0,05 × 10 / 25 = 0,02 mol·L⁻¹. L'acide nitrique est totalement ionisé : [H₃O⁺] = 2 × 10⁻² mol·L⁻¹ = 10⁰·³ × 10⁻² = 10⁻¹·⁷ mol·L⁻¹, d'où pH = 1,7 ✓, et la concentration 0,02 mol·L⁻¹ est bien dans le domaine de validité de la relation. Le piège : échanger les volumes donne C_A = 0,125 mol·L⁻¹, hors de ce domaine ; lire pH = 2 en oubliant le facteur 2 donne un pH trop grand.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume de soude à 0,06 mol·L⁻¹, en cm³, faut-il verser dans 50 cm³ d'acide chlorhydrique à 0,02 mol·L⁻¹ pour obtenir un mélange de pH 12, à 25 °C ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "cm³"
+      },
+      "explanation": "pH 12 donne [H₃O⁺] = 10⁻¹² mol·L⁻¹, donc [OH⁻] = 10⁻² mol·L⁻¹ : il faut un excès d'ions OH⁻. L'acide contient 0,02 × 0,050 = 1,0 × 10⁻³ mol d'ions H₃O⁺. Pour un volume V de soude, en L, l'excès vaut 0,06 V − 1,0 × 10⁻³ et se répartit dans 0,050 + V : 0,06 V − 1,0 × 10⁻³ = 10⁻² × (0,050 + V), soit 0,05 V = 1,5 × 10⁻³ et V = 0,030 L = 30 cm³ ✓. Vérification : 1,8 × 10⁻³ − 1,0 × 10⁻³ = 8,0 × 10⁻⁴ mol dans 0,080 L, soit 10⁻² mol·L⁻¹. Le piège : oublier les 50 cm³ d'acide dans le volume total donne 20 cm³, oublier la réaction donne 10 cm³.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On verse de la soude à 0,05 mol·L⁻¹ dans 20 cm³ d'acide chlorhydrique de concentration C_A inconnue, sans indicateur, en relevant le pH à 25 °C :\nV_B (cm³) : 0 ; 5,0 ; 7,5 ; 8,5 ; 12,0\npH : 1,7 ; 2,2 ; 3,0 ; 10,9 ; 11,8\nQuelle est la valeur la plus probable de C_A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,019 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,020 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,030 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.virage-depasse"
+        },
+        {
+          "id": "d",
+          "text": "0,050 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.equivalence-concentrations-egales"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le saut de pH, de 3,0 à 10,9, se produit entre 7,5 et 8,5 cm³ : l'équivalence est au milieu, vers V_BE = 8,0 cm³. C_A = 0,05 × 8,0 / 20 = 0,020 mol·L⁻¹ ✓. Contrôle : le pH initial de 1,7 correspond à [H₃O⁺] = 10⁻¹·⁷ ≈ 2 × 10⁻² mol·L⁻¹, la même valeur. Prendre le dernier volume relevé (12,0 cm³), situé après le saut, donne 0,030 ; prendre le dernier point acide (7,5 cm³) donne 0,019 ; supposer C_A = C_B donne 0,050.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 20 cm³ d'un mélange d'acide chlorhydrique et de soude exactement à l'équivalence (BBT vert), on ajoute une goutte, soit 0,05 cm³, d'acide chlorhydrique à 0,1 mol·L⁻¹. Quelle est environ la nouvelle molarité des ions H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0 × 10⁻⁶ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "10⁻⁷ mol·L⁻¹",
+          "misconceptionTag": "phys.dos.ph-varie-regulierement"
+        },
+        {
+          "id": "c",
+          "text": "2,5 × 10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,1 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La goutte apporte 0,1 × 0,05 × 10⁻³ = 5,0 × 10⁻⁶ mol d'ions H₃O⁺, que plus rien ne consomme à l'équivalence. Répartis dans environ 20 cm³ : [H₃O⁺] ≈ 5,0 × 10⁻⁶ / 0,020 = 2,5 × 10⁻⁴ mol·L⁻¹ ✓, 2500 fois plus qu'à l'équivalence : le BBT vire au jaune. 5,0 × 10⁻⁶ est une quantité en mol, pas une molarité ; 0,1 mol·L⁻¹ oublie que la goutte se dilue dans le mélange ; et une seule goutte ne laisse pas [H₃O⁺] à 10⁻⁷ mol·L⁻¹, c'est tout le saut de pH.",
+      "difficulty": 3
+    }
+  ]
+}

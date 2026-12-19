@@ -1,0 +1,188 @@
+{
+  "title": "⭐⭐ Révision (type examen) : forts, faibles, et comment le prouver",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Pour savoir si une monobase de concentration C connue est forte ou faible, on dispose du pH de sa solution à 25 °C. Remets dans l'ordre les étapes du raisonnement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparer [OH⁻] à la concentration C de la base"
+        },
+        {
+          "id": "b",
+          "text": "Calculer [H₃O⁺] = 10⁻ᵖᴴ à partir du pH mesuré"
+        },
+        {
+          "id": "c",
+          "text": "Écrire l'équation d'ionisation avec la flèche qui convient, → ou ⇄"
+        },
+        {
+          "id": "d",
+          "text": "Calculer [OH⁻] = 10⁻¹⁴ / [H₃O⁺]"
+        },
+        {
+          "id": "e",
+          "text": "Conclure : base forte si [OH⁻] = C, base faible si [OH⁻] < C"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "e",
+          "c"
+        ]
+      },
+      "explanation": "Le pH-mètre ne donne que [H₃O⁺] : on la calcule d'abord par 10⁻ᵖᴴ, puis on en tire [OH⁻] grâce au produit 10⁻¹⁴, car c'est cet ion que forme une base. On compare ensuite [OH⁻] à C, ce qui permet de conclure sur la force ; la flèche de l'équation ne peut être choisie qu'une fois la conclusion acquise.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque solution, de concentration C, à la relation que vérifient les molarités de ses ions à 25 °C.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Solution d'un monoacide fort"
+        },
+        {
+          "id": "l2",
+          "text": "Solution d'un monoacide faible"
+        },
+        {
+          "id": "l3",
+          "text": "Solution d'une monobase forte"
+        },
+        {
+          "id": "l4",
+          "text": "Solution d'une monobase faible"
+        },
+        {
+          "id": "r1",
+          "text": "[OH⁻] < C"
+        },
+        {
+          "id": "r2",
+          "text": "[H₃O⁺] = C"
+        },
+        {
+          "id": "r3",
+          "text": "[OH⁻] = C"
+        },
+        {
+          "id": "r4",
+          "text": "[H₃O⁺] < C"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Un acide forme des ions H₃O⁺, une base des ions OH⁻, et une molécule ne donne qu'un ion. Ionisation totale : la molarité de cet ion égale C, d'où [H₃O⁺] = C pour le monoacide fort et [OH⁻] = C pour la monobase forte. Ionisation partielle : elle reste plus petite que C, d'où [H₃O⁺] < C pour le monoacide faible et [OH⁻] < C pour la monobase faible.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un élève écrit l'ionisation de l'acide éthanoïque dans l'eau : « CH₃COOH + H₂O → H₃O⁺ + CH₃COO⁻, donc la solution ne contient plus de molécules CH₃COOH. » Que faut-il corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rien : l'ionisation d'un acide dans l'eau est toujours totale",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "La flèche : l'ionisation est partielle (⇄), des molécules CH₃COOH restent"
+        },
+        {
+          "id": "c",
+          "text": "L'eau : elle ne réagit pas avec l'acide, il faut écrire CH₃COOH → H₃O⁺ + CH₃COO⁻",
+          "misconceptionTag": "phys.acba.hydronium-sans-eau"
+        },
+        {
+          "id": "d",
+          "text": "Les ions : l'acide éthanoïque forme des ions OH⁻ et non des ions H₃O⁺",
+          "misconceptionTag": "phys.base.acide-base-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'acide éthanoïque est un acide faible : à concentration égale, sa solution contient bien moins d'ions H₃O⁺ que celle de HCl, [H₃O⁺] < C. Son ionisation est partielle et aboutit à un équilibre dynamique : CH₃COOH + H₂O ⇄ H₃O⁺ + CH₃COO⁻, et des molécules CH₃COOH restent en solution ✓. Seuls les acides forts s'ionisent totalement ; sans la molécule d'eau, l'ion H₃O⁺ ne peut pas se former ; et un acide forme des ions H₃O⁺, pas des ions OH⁻.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment qualifie-t-on, d'après sa force, un monoacide AH dont la solution vérifie [H₃O⁺] < C ?",
+      "answerKey": {
+        "text": "acide faible"
+      },
+      "acceptedAnswers": [
+        "faible",
+        "monoacide faible"
+      ],
+      "expectedMistakes": [
+        {
+          "text": "acide fort",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        }
+      ],
+      "explanation": "Chaque molécule AH ionisée ne donne qu'un ion H₃O⁺ : [H₃O⁺] < C montre que toutes n'ont pas réagi avec l'eau. L'ionisation est partielle, elle aboutit à un équilibre dynamique et s'écrit AH + H₂O ⇄ H₃O⁺ + A⁻, comme pour l'acide éthanoïque. Un acide dont l'ionisation est totale vérifierait [H₃O⁺] = C.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour juger une monobase B de concentration 4 × 10⁻³ mol·L⁻¹, on calcule d'abord le pH qu'aurait sa solution si B était une base forte. On donne 10⁰·⁶ ≈ 4. Quel est ce pH à 25 °C, au dixième ?",
+      "answerKey": {
+        "value": 11.6,
+        "tolerance": 0.05
+      },
+      "explanation": "Si B était forte, sa dissociation serait totale : [OH⁻] = C = 4 × 10⁻³ = 10⁰·⁶ × 10⁻³ = 10⁻²·⁴ mol·L⁻¹. Alors 10⁻ᵖᴴ = [H₃O⁺] = 10⁻¹⁴ / 10⁻²·⁴ = 10⁻¹¹·⁶, soit pH = 11,6 ✓. Un pH mesuré plus petit que 11,6 signerait [OH⁻] < C, donc une base faible. Le piège : écrire 10⁻ᵖᴴ = C comme pour un acide et trouver 2,4, ou garder −3 comme exposant et trouver 11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre monobases B₁, B₂, B₃ et B₄ ont, à 25 °C, des solutions de même concentration, de pH respectifs 11,2 ; 12 ; 10,6 et 11,8. Laquelle est la plus faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁, dont la solution a un pH de 11,2"
+        },
+        {
+          "id": "b",
+          "text": "B₂, dont la solution a un pH de 12",
+          "misconceptionTag": "phys.ff.base-plus-forte-ph-plus-petit"
+        },
+        {
+          "id": "c",
+          "text": "B₃, dont la solution a un pH de 10,6"
+        },
+        {
+          "id": "d",
+          "text": "B₄, dont la solution a un pH de 11,8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À concentrations égales, la base la plus forte est celle dont la solution a le pH le plus grand, car c'est la plus riche en ions OH⁻ ; la plus faible a donc le pH le plus petit : B₃, avec 10,6 ✓. Choisir B₂, de pH 12, c'est appliquer aux bases la règle des acides : B₂ est au contraire la plus forte des quatre.",
+      "difficulty": 2
+    }
+  ]
+}

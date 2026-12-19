@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des liaisons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Le butane H₃C–CH₂–CH₂–CH₃ subit une monochloration à la lumière. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle ne donne qu'un dérivé, puisque la chaîne du butane est linéaire",
+          "misconceptionTag": "phys.hcr.hydrogenes-equivalents-ignores"
+        },
+        {
+          "id": "b",
+          "text": "Elle peut donner plusieurs dérivés, ses H n'étant pas tous équivalents"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne donne aucun dérivé, puisque le butane est un hydrocarbure saturé"
+        },
+        {
+          "id": "d",
+          "text": "Elle donne C₄H₁₀Cl₂, par fixation de la molécule Cl₂ entière",
+          "misconceptionTag": "phys.hcr.addition-sur-alcane"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le butane porte deux sortes d'hydrogènes : ceux des CH₃ d'extrémité et ceux des CH₂ intérieurs. Le chlore peut remplacer l'un ou l'autre, d'où ClH₂C–CH₂–CH₂–CH₃ ou H₃C–CHCl–CH₂–CH₃ : plus d'un dérivé ✓. Un dérivé unique exige des H tous équivalents, ce qu'une chaîne linéaire ne garantit pas. Saturé ne veut pas dire inerte : l'alcane réagit par substitution, et une addition de Cl₂ lui est impossible.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'addition du dibrome sur un éthène gazeux (A) de formule CₙH₂ₙ donne un composé (B) de masse molaire 202 g·mol⁻¹. Combien d'atomes de carbone la molécule de (A) contient-elle ? Données : M(H) = 1 g·mol⁻¹ ; M(C) = 12 g·mol⁻¹ ; M(Br) = 80 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3,
+        "unit": "atomes de carbone"
+      },
+      "explanation": "(B) s'écrit CₙH₂ₙBr₂, donc M(B) = 12n + 2n + 2 × 80 = 14n + 160. 14n + 160 = 202 donne 14n = 42 et n = 3 ✓ : (A) est C₃H₆, le propène, et (B) le 1,2-dibromopropane. Le piège : ne compter qu'un Br (14n + 80 = 202), ce qui ne donne pas un nombre entier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut décolorer complètement 20 cm³ d'une solution de dibrome à 0,20 mol·L⁻¹ en y faisant barboter du propène. Quel volume minimal de propène faut-il ? Donnée : V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,6 cm³"
+        },
+        {
+          "id": "b",
+          "text": "48 cm³"
+        },
+        {
+          "id": "c",
+          "text": "96 cm³"
+        },
+        {
+          "id": "d",
+          "text": "192 cm³",
+          "misconceptionTag": "phys.hcr.un-seul-atome-fixe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Br₂) = 0,20 × 0,020 = 4,0 × 10⁻³ mol. Une molécule de propène fixe une molécule Br₂ entière (un Br sur chaque carbone de la double liaison) : n(propène) = 4,0 × 10⁻³ mol, soit V = 4,0 × 10⁻³ × 24 = 0,096 L = 96 cm³ ✓. 192 cm³ supposerait qu'une molécule de propène ne fixe qu'un atome de brome, 48 cm³ qu'elle en fixe deux molécules, et 9,6 cm³ vient d'un volume de 20 cm³ mal converti en litres.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un mélange gazeux contient 9,6 cm³ de propane C₃H₈ et 14,4 cm³ de propène C₃H₆. On le fait réagir sur du dibrome, à l'obscurité. Quelle masse de dérivé bromé obtient-on ? Données : V_M = 24 L·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(C) = 12 g·mol⁻¹ ; M(Br) = 80 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,2020 g",
+          "misconceptionTag": "phys.hcr.addition-sur-alcane"
+        },
+        {
+          "id": "b",
+          "text": "0,1212 g"
+        },
+        {
+          "id": "c",
+          "text": "0,0808 g"
+        },
+        {
+          "id": "d",
+          "text": "0,0738 g",
+          "misconceptionTag": "phys.hcr.substitution-addition-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'obscurité, le propane ne réagit pas ; seul le propène additionne le dibrome. n(C₃H₆) = 14,4 × 10⁻³ / 24 = 6,0 × 10⁻⁴ mol, qui donnent autant de C₃H₆Br₂, de masse molaire 36 + 6 + 160 = 202 g·mol⁻¹ : m = 6,0 × 10⁻⁴ × 202 = 0,1212 g ✓. 0,2020 g ferait réagir aussi le propane, 0,0808 g prend le volume du propane, et 0,0738 g est la masse d'un dérivé monobromé C₃H₇Br, produit d'une substitution.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le but-1-ène H₂C=CH–CH₂–CH₃ réagit avec la vapeur d'eau, vers 300 °C, en présence d'acide sulfurique. Quel est l'alcool majoritaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HO–CH₂–CH₂–CH₂–CH₃",
+          "misconceptionTag": "phys.hcr.oh-carbone-plus-hydrogene"
+        },
+        {
+          "id": "b",
+          "text": "H₂C=CH–CH(OH)–CH₃",
+          "misconceptionTag": "phys.hcr.substitution-addition-confondues"
+        },
+        {
+          "id": "c",
+          "text": "HO–CH₂–CH(OH)–CH₂–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "H₃C–CH(OH)–CH₂–CH₃"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'eau s'additionne sur la double liaison : H sur un de ses carbones, OH sur l'autre. Le carbone 1 (CH₂) porte 2 H, le carbone 2 (CH) n'en porte qu'un : l'alcool majoritaire a OH sur ce carbone 2, le moins hydrogéné, d'où H₃C–CH(OH)–CH₂–CH₃ ✓. HO–CH₂–CH₂–CH₂–CH₃ est le minoritaire. Une addition fait disparaître la double liaison et ne fixe qu'un seul OH.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tous les éthènes qui donnent le 2-méthylbutane H₃C–CH(CH₃)–CH₂–CH₃ par addition de dihydrogène.",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂C=C(CH₃)–CH₂–CH₃"
+        },
+        {
+          "id": "b",
+          "text": "H₂C=CH–CH₂–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "H₃C–C(CH₃)=CH–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "H₃C–CH=CH–CH₂–CH₃"
+        },
+        {
+          "id": "e",
+          "text": "H₂C=CH–CH(CH₃)–CH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "L'addition du dihydrogène conserve la chaîne carbonée : il faut un éthène qui ait le squelette du 2-méthylbutane, une chaîne de quatre carbones portant un CH₃ sur le carbone 2. C'est le cas de H₂C=C(CH₃)–CH₂–CH₃ ✓, de H₃C–C(CH₃)=CH–CH₃ ✓ et de H₂C=CH–CH(CH₃)–CH₃ ✓, qui ne diffèrent que par la place de la double liaison. H₂C=CH–CH₂–CH₂–CH₃ et H₃C–CH=CH–CH₂–CH₃ ont une chaîne linéaire de cinq carbones : ils donnent le pentane.",
+      "difficulty": 3
+    }
+  ]
+}

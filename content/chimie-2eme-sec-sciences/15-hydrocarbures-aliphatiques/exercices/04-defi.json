@@ -1,0 +1,161 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître de la nomenclature",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Quel est le nom de cet alcane ?\nH₃C–CH₂–C(CH₃)₂–CH(CH₃)–CH₂–CH₃",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,3,4-méthylhexane",
+          "misconceptionTag": "phys.hc.prefixe-multiplicatif-oublie"
+        },
+        {
+          "id": "b",
+          "text": "3,3,4-triméthylheptane",
+          "misconceptionTag": "phys.hc.prefixe-nombre-carbones"
+        },
+        {
+          "id": "c",
+          "text": "3,4,4-triméthylhexane",
+          "misconceptionTag": "phys.hc.indices-ramifications-pas-minimaux"
+        },
+        {
+          "id": "d",
+          "text": "3,3,4-triméthylhexane"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La chaîne la plus longue compte 6 carbones : hexane. Depuis la gauche, les trois méthyles sont sur les carbones 3, 3 et 4 ; depuis la droite, sur 3, 4 et 4 : la première numérotation donne les indices les plus faibles. Trois groupements identiques demandent le préfixe tri- : 3,3,4-triméthylhexane ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un éthyne à chaîne linéaire, qui ne compte qu'une triple liaison, a pour masse molaire 82 g·mol⁻¹. Combien de composés différents répondent à cette description ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Pour un éthyne, M = 14n − 2 : 14n − 2 = 82 donne n = 6, soit C₆H₁₀. Sur une chaîne linéaire de 6 carbones, la triple liaison relie les carbones 1 et 2, 2 et 3, ou 3 et 4 : hex-1-yne, hex-2-yne et hex-3-yne, soit 3 composés ✓, isomères de position. Les places 4-5 et 5-6 redonnent hex-2-yne et hex-1-yne, lus dans l'autre sens, et une triple liaison n'a pas d'isomères Z et E.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Combien de composés différents, isomères Z et E compris, ont pour formule brute C₄H₈ et une chaîne ouverte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3",
+          "misconceptionTag": "phys.hc.rotation-liaison-multiple"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5",
+          "misconceptionTag": "phys.hc.z-e-sans-objet"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une chaîne ouverte C₄H₈ porte une double liaison : H₂C=CH–CH₂–CH₃, H₃C–CH=CH–CH₃ et H₂C=C(CH₃)–CH₃. Seul H₃C–CH=CH–CH₃ a un H et un CH₃ sur chaque carbone de la double liaison : il existe en Z et en E. Total : 4 composés ✓. En compter 3, c'est croire que Z et E passent de l'un à l'autre par rotation ; en compter 5, c'est donner des isomères Z et E à H₂C=CH–CH₂–CH₃, dont un carbone porte deux H.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le nom de cet éthyne ?\nHC≡C–CH(CH₂–CH₂–CH₃)–CH₃",
+      "options": [
+        {
+          "id": "a",
+          "text": "3-propylbut-1-yne",
+          "misconceptionTag": "phys.hc.chaine-principale-pas-la-plus-longue"
+        },
+        {
+          "id": "b",
+          "text": "3-méthylpent-1-yne",
+          "misconceptionTag": "phys.hc.prefixe-nombre-carbones"
+        },
+        {
+          "id": "c",
+          "text": "4-méthylhex-5-yne",
+          "misconceptionTag": "phys.hc.indice-liaison-multiple-pas-minimal"
+        },
+        {
+          "id": "d",
+          "text": "3-méthylhex-1-yne"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La chaîne la plus longue contenant la triple liaison passe par le propyle : HC≡C–CH–CH₂–CH₂–CH₃, soit 6 carbones. Numérotée depuis HC≡, la triple liaison a l'indice 1 et le CH₃ écrit en fin de ligne devient le groupement greffé, sur le carbone 3 : 3-méthylhex-1-yne ✓. « 3-propylbut-1-yne » garde la chaîne écrite en ligne, qui n'est pas la plus longue.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tous les composés qui sont des isomères du 2-méthylbut-1-ène H₂C=C(CH₃)–CH₂–CH₃.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pent-1-ène"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylbutane"
+        },
+        {
+          "id": "c",
+          "text": "2-méthylbut-2-ène"
+        },
+        {
+          "id": "d",
+          "text": "2-méthylprop-1-ène"
+        },
+        {
+          "id": "e",
+          "text": "3-méthylbut-1-ène"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le 2-méthylbut-1-ène a pour formule brute C₅H₁₀. Le pent-1-ène H₂C=CH–CH₂–CH₂–CH₃, le 2-méthylbut-2-ène H₃C–C(CH₃)=CH–CH₃ et le 3-méthylbut-1-ène H₂C=CH–CH(CH₃)–CH₃ ont aussi la formule C₅H₁₀ : ce sont ses isomères. Le 2-méthylbutane H₃C–CH(CH₃)–CH₂–CH₃ est un alcane C₅H₁₂, et le 2-méthylprop-1-ène H₂C=C(CH₃)–CH₃ ne compte que 4 carbones (C₄H₈).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève a nommé un alcane « 2-éthyl-3-méthylbutane ». Ce nom ne respecte pas les règles de nomenclature. Quel est le nom correct de ce composé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,3-diméthylpentane"
+        },
+        {
+          "id": "b",
+          "text": "2,3-diméthylhexane",
+          "misconceptionTag": "phys.hc.prefixe-nombre-carbones"
+        },
+        {
+          "id": "c",
+          "text": "3,4-diméthylpentane",
+          "misconceptionTag": "phys.hc.indices-ramifications-pas-minimaux"
+        },
+        {
+          "id": "d",
+          "text": "3-éthyl-2-méthylbutane",
+          "misconceptionTag": "phys.hc.chaine-principale-pas-la-plus-longue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nom de l'élève décrit H₃C–CH(C₂H₅)–CH(CH₃)–CH₃. En passant par l'éthyle, la chaîne la plus longue compte 5 carbones : pentane, avec deux méthyles. Numérotée depuis le CH₃ de droite, ils sont sur les carbones 2 et 3, contre 3 et 4 dans l'autre sens : 2,3-diméthylpentane ✓. Remettre éthyl et méthyl dans l'ordre alphabétique ne corrige pas la chaîne principale, qui reste trop courte.",
+      "difficulty": 3
+    }
+  ]
+}

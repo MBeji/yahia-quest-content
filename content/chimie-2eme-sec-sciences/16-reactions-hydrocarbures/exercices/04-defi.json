@@ -1,0 +1,155 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des réactions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le composé C₂H₄Cl₂ peut s'obtenir par addition du dichlore sur l'éthène, ou par substitutions successives de l'éthane. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'addition donne seulement ClH₂C–CH₂Cl ; la substitution peut donner aussi H₃C–CHCl₂"
+        },
+        {
+          "id": "b",
+          "text": "L'addition peut donner aussi H₃C–CHCl₂ ; la substitution donne seulement ClH₂C–CH₂Cl",
+          "misconceptionTag": "phys.hcr.atomes-sur-meme-carbone"
+        },
+        {
+          "id": "c",
+          "text": "Les deux voies donnent toujours un seul et même composé, ClH₂C–CH₂Cl",
+          "misconceptionTag": "phys.hcr.substitution-produit-unique"
+        },
+        {
+          "id": "d",
+          "text": "Seule l'addition libère du chlorure d'hydrogène ; la substitution n'en libère pas",
+          "misconceptionTag": "phys.hcr.hydracide-dans-addition"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans l'addition, un Cl se fixe sur chacun des deux carbones de la double liaison : on n'obtient que le 1,2-dichloroéthane ClH₂C–CH₂Cl. Dans la substitution, le second Cl peut remplacer un H du carbone qui porte déjà le premier, ou un H de l'autre carbone : H₃C–CHCl₂ (1,1-dichloroéthane) est aussi possible ✓. C'est la substitution qui libère HCl à chaque étape ; l'addition n'en libère aucun.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange de 40 cm³ d'éthane et d'éthène traverse, à l'obscurité, de l'eau de brome en excès ; il en ressort 16 cm³ d'un gaz qui n'a pas réagi. Quelle masse de 1,2-dibromoéthane s'est formée, en g, arrondie au millième ? Données : V_M = 24 L·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(C) = 12 g·mol⁻¹ ; M(Br) = 80 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.188,
+        "tolerance": 0.002,
+        "unit": "g"
+      },
+      "explanation": "À l'obscurité, l'éthane ne réagit pas : les 16 cm³ qui ressortent sont de l'éthane, et l'éthène retenu occupe 40 − 16 = 24 cm³. n(C₂H₄) = 24 × 10⁻³ / 24 = 1,0 × 10⁻³ mol, qui donnent autant de C₂H₄Br₂, de masse molaire 24 + 4 + 160 = 188 g·mol⁻¹ : m = 1,0 × 10⁻³ × 188 = 0,188 g ✓. Le piège : calculer avec les 40 cm³ du mélange, comme si l'éthane réagissait aussi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On hydrogène 2,6 g d'éthyne en présence de nickel divisé, vers 180 °C, jusqu'à obtenir de l'éthane. Quel volume de dihydrogène est consommé ? Données : M(H) = 1 g·mol⁻¹ ; M(C) = 12 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 L"
+        },
+        {
+          "id": "b",
+          "text": "2,4 L",
+          "misconceptionTag": "phys.hcr.triple-liaison-une-molecule"
+        },
+        {
+          "id": "c",
+          "text": "4,8 L"
+        },
+        {
+          "id": "d",
+          "text": "9,6 L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M(C₂H₂) = 2 × 12 + 2 × 1 = 26 g·mol⁻¹, donc n = 2,6 / 26 = 0,10 mol. Avec le nickel divisé, l'éthyne va jusqu'à l'éthane : C₂H₂ + 2 H₂ → C₂H₆, soit n(H₂) = 2 × 0,10 = 0,20 mol et V = 0,20 × 24 = 4,8 L ✓. 2,4 L ne compte qu'une molécule H₂, ce qui s'arrêterait à l'éthène ; 1,2 L divise la quantité d'éthyne par 2 au lieu de la multiplier, et 9,6 L vient d'une masse molaire de l'éthyne prise égale à 13 g·mol⁻¹, celle de CH.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans le montage de l'addition de l'eau sur l'éthyne, coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'éthyne est produit par l'action de l'eau sur le carbure de calcium"
+        },
+        {
+          "id": "b",
+          "text": "La solution de sulfate de cuivre (II) est le flacon où l'éthyne réagit avec l'eau"
+        },
+        {
+          "id": "c",
+          "text": "Le gaz traverse de l'eau froide avant le test, car le réactif de Schiff rosit par simple chauffage"
+        },
+        {
+          "id": "d",
+          "text": "Le rose du réactif de Schiff signale la formation d'un aldéhyde, l'éthanal"
+        },
+        {
+          "id": "e",
+          "text": "Le gaz dégagé à l'odeur de pomme est de l'éthanol"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "L'éthyne naît de l'eau versée sur le carbure de calcium ✓. Le gaz passe par de l'eau froide avant le réactif de Schiff, qui rosirait aussi sous l'effet de la chaleur ✓ ; ce rose signale alors l'éthanal, un aldéhyde ✓. La solution de sulfate de cuivre (II) ne sert qu'à purifier l'éthyne : la réaction a lieu dans le flacon chauffé vers 80 °C qui contient l'acide sulfurique et le sulfate de mercure (II). Le gaz à l'odeur de pomme est l'éthanal, et non l'éthanol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un hydrocarbure (A) décolore l'eau de brome à l'obscurité ; l'addition de dihydrogène, en présence de nickel, le transforme en butane ; l'addition de l'eau ne lui donne qu'un seul alcool. Quel est (A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le butane H₃C–CH₂–CH₂–CH₃",
+          "misconceptionTag": "phys.hcr.addition-sur-alcane"
+        },
+        {
+          "id": "b",
+          "text": "Le but-1-ène H₂C=CH–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "Le 2-méthylpropène H₂C=C(CH₃)–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "Le but-2-ène H₃C–CH=CH–CH₃"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La décoloration à l'obscurité signale une liaison multiple, ce qui écarte le butane, qui ne réagit qu'à la lumière et par substitution. L'hydrogénation conserve la chaîne : obtenir le butane exige une chaîne linéaire de quatre carbones, ce qui écarte le 2-méthylpropène, qui donnerait le 2-méthylpropane. Enfin, un seul alcool exige un éthène symétrique : le but-1-ène, dissymétrique, en donnerait deux, alors que le but-2-ène H₃C–CH=CH–CH₃ n'en donne qu'un ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On additionne le dichlore sur 0,56 g d'un éthène (A) et l'on obtient 1,27 g de dérivé dichloré. Quelle est la formule brute de (A) ? Données : M(H) = 1 g·mol⁻¹ ; M(C) = 12 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂H₄",
+          "misconceptionTag": "phys.hcr.masse-halogenes-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₈"
+        },
+        {
+          "id": "c",
+          "text": "C₄H₁₀",
+          "misconceptionTag": "phys.hc.formule-famille-confondue"
+        },
+        {
+          "id": "d",
+          "text": "C₈H₁₆"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse fixée est celle du dichlore : 1,27 − 0,56 = 0,71 g, soit n(Cl₂) = 0,71 / 71 = 0,010 mol. Une molécule d'éthène fixe une molécule Cl₂, donc n(A) = 0,010 mol et M(A) = 0,56 / 0,010 = 56 g·mol⁻¹ ; 14n = 56 donne n = 4, d'où C₄H₈ ✓. C₂H₄ vient de M(Cl₂) prise égale à 35,5 ; C₄H₁₀ garde n = 4 mais prend la formule d'un alcane, qui ne subit pas d'addition ; C₈H₁₆ suppose deux molécules Cl₂ par éthène.",
+      "difficulty": 3
+    }
+  ]
+}

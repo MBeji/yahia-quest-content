@@ -1,0 +1,153 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de l'équivalence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans 10 cm³ de potasse à 0,02 mol·L⁻¹, on verse de l'acide chlorhydrique à 0,02 mol·L⁻¹ en suivant le pH. Il vaut 12,3 au départ et 11,0 après 9 cm³ d'acide. Quelle valeur le pH-mètre affiche-t-il le plus probablement après 11 cm³ d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0"
+        },
+        {
+          "id": "b",
+          "text": "7,0"
+        },
+        {
+          "id": "c",
+          "text": "10,7",
+          "misconceptionTag": "phys.dos.ph-varie-regulierement"
+        },
+        {
+          "id": "d",
+          "text": "12,6",
+          "misconceptionTag": "phys.ph.consommation-ions-sens-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La potasse contient 0,02 × 0,010 = 2,0 × 10⁻⁴ mol d'ions OH⁻ : l'équivalence est atteinte pour 10 cm³ d'acide. Après 11 cm³, l'acide a apporté 2,2 × 10⁻⁴ mol d'ions H₃O⁺ : 2,0 × 10⁻⁵ mol restent en excès dans 21 cm³, soit [H₃O⁺] ≈ 9,5 × 10⁻⁴ ≈ 10⁻³ mol·L⁻¹, donc pH ≈ 3,0 ✓. Le piège : prolonger la descente lente du début (10,7), alors que le pH saute autour de l'équivalence ; le pH ne remonte pas, puisque l'acide consomme les ions OH⁻, et il ne reste pas à 7 une fois l'équivalence dépassée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans 50 cm³ de potasse à 0,4 mol·L⁻¹, on fait barboter du chlorure d'hydrogène gazeux jusqu'à ce que le pH atteigne 7, sans variation de volume. Quel volume de gaz a-t-on dissous, en L ? On donne V_M = 24 L·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 0.48,
+        "tolerance": 0.005,
+        "unit": "L"
+      },
+      "explanation": "Le pH 7 signale l'équivalence : n(HCl) = n(OH⁻) = 0,4 × 0,050 = 0,020 mol, car chaque molécule HCl dissoute donne un ion H₃O⁺. V = n × V_M = 0,020 × 24 = 0,48 L ✓. Le piège : garder 50 au lieu de 0,050 L donne une quantité mille fois trop grande, et 480 L de gaz.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On verse 50 cm³ de soude à 0,2 mol·L⁻¹ dans 20 cm³ d'acide chlorhydrique à 0,25 mol·L⁻¹. Quelle est la molarité des ions OH⁻ dans le mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,14 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.bilan-sans-reaction"
+        },
+        {
+          "id": "b",
+          "text": "0,10 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,071 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,050 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(OH⁻) = 0,2 × 0,050 = 1,0 × 10⁻² mol et n(H₃O⁺) = 0,25 × 0,020 = 5,0 × 10⁻³ mol : malgré sa concentration plus faible, la soude apporte plus d'ions. Il reste 5,0 × 10⁻³ mol d'ions OH⁻ dans 70 cm³, soit [OH⁻] = 5,0 × 10⁻³ / 0,070 ≈ 0,071 mol·L⁻¹ ✓. Diviser par les seuls 50 cm³ de soude donne 0,10 ; oublier la réaction donne 0,14 ; soustraire les concentrations (0,25 − 0,2 = 0,050) n'a pas de sens.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 20 cm³ d'acide chlorhydrique à 0,1 mol·L⁻¹ et 10 cm³ d'acide nitrique à 0,15 mol·L⁻¹, puis on ajoute 50 cm³ de soude à 0,05 mol·L⁻¹. Quelle est la nature du mélange final ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acide : il reste 1,0 × 10⁻³ mol d'ions H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "Acide : il reste 3,5 × 10⁻³ mol d'ions H₃O⁺",
+          "misconceptionTag": "phys.acba.bilan-sans-reaction"
+        },
+        {
+          "id": "c",
+          "text": "Basique : il reste 5,0 × 10⁻⁴ mol d'ions OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "Basique : 50 cm³ de soude dépassent 30 cm³ d'acides",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux acides forts apportent leurs ions H₃O⁺ : 0,1 × 0,020 + 0,15 × 0,010 = 2,0 × 10⁻³ + 1,5 × 10⁻³ = 3,5 × 10⁻³ mol. La soude apporte 0,05 × 0,050 = 2,5 × 10⁻³ mol d'ions OH⁻, tous consommés : il reste 1,0 × 10⁻³ mol d'ions H₃O⁺, le mélange est acide ✓. Oublier l'acide nitrique conduirait à un excès de 5,0 × 10⁻⁴ mol d'ions OH⁻ ; comparer les volumes ne dit rien des quantités.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève dose 10,0 cm³ d'acide chlorhydrique par de la soude à 0,10 mol·L⁻¹. Son camarade note le premier passage du jaune au vert à 12,0 cm³ ; l'élève poursuit jusqu'au bleu franc, atteint à 13,0 cm³. Quelle concentration d'acide faut-il retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,083 mol·L⁻¹, car C_A = C_B × V_A / V_BE",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "0,12 mol·L⁻¹, car au bleu la soude est déjà en excès"
+        },
+        {
+          "id": "c",
+          "text": "0,125 mol·L⁻¹, la moyenne des deux volumes lus"
+        },
+        {
+          "id": "d",
+          "text": "0,13 mol·L⁻¹, car le virage n'est complet qu'au bleu",
+          "misconceptionTag": "phys.dos.virage-depasse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'équivalence est repérée au premier passage au vert : V_BE = 12,0 cm³ et C_A = 0,10 × 12,0 / 10,0 = 0,12 mol·L⁻¹ ✓. Au bleu franc, la soude est déjà en excès : 13,0 cm³ surestime le volume. La moyenne ne vaut que pour des essais répétés qui repèrent tous le même virage, pas pour mêler une bonne et une mauvaise lecture ; et échanger les volumes donne 0,083.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève a rincé la burette à l'eau distillée : l'eau restée dilue la soude, prévue à 0,10 mol·L⁻¹, jusqu'à 0,08 mol·L⁻¹. Il dose 10 cm³ d'un acide chlorhydrique à 0,12 mol·L⁻¹ et calcule C_A avec C_B = 0,10 mol·L⁻¹. Quel résultat obtient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,067 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "0,096 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.burette-rincee-eau"
+        },
+        {
+          "id": "c",
+          "text": "0,12 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.burette-rincee-eau"
+        },
+        {
+          "id": "d",
+          "text": "0,15 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La soude réellement versée est à 0,08 mol·L⁻¹ : l'équivalence demande V_BE = 0,12 × 10 / 0,08 = 15 cm³. L'élève calcule C_A = 0,10 × 15 / 10 = 0,15 mol·L⁻¹ ✓, une valeur trop grande : la soude diluée a demandé plus de volume. Le piège : croire que le rinçage à l'eau ne change rien (0,12), ou qu'une soude plus diluée donne un résultat trop petit (0,096) ; échanger les volumes donne 0,067.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "title": "⭐ Exercice : verser, repérer, calculer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "On dose une solution d'acide nitrique par de la potasse, en présence de BBT. On a versé la moitié du volume nécessaire pour atteindre l'équivalence. Quelle est la teinte du mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bleue, car on y a déjà versé de la potasse",
+          "misconceptionTag": "phys.dos.avant-equivalence-base-en-exces"
+        },
+        {
+          "id": "b",
+          "text": "Bleue, car les ions K⁺ s'accumulent dans le bécher",
+          "misconceptionTag": "phys.base.cation-responsable-basicite"
+        },
+        {
+          "id": "c",
+          "text": "Verte, car la moitié de l'acide est neutralisée"
+        },
+        {
+          "id": "d",
+          "text": "Jaune, car l'acide y est encore en excès"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque ion OH⁻ versé est aussitôt consommé par un ion H₃O⁺ : à mi-chemin de l'équivalence, la moitié des ions H₃O⁺ restent en excès, le mélange est acide et le BBT jaune ✓. Il ne vire au vert qu'à l'équivalence, quand tous les ions H₃O⁺ de l'acide ont réagi ; les ions K⁺, spectateurs, ne changent pas la teinte.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut doser 20 cm³ d'acide chlorhydrique à 0,05 mol·L⁻¹ par de la soude à 0,1 mol·L⁻¹. Quel volume de soude faudra-t-il verser pour atteindre l'équivalence, en cm³ ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "cm³"
+      },
+      "explanation": "À l'équivalence, C_A × V_A = C_B × V_BE, donc V_BE = C_A × V_A / C_B = 0,05 × 20 / 0,1 = 10 cm³ ✓. Cohérence : la soude est deux fois plus concentrée que l'acide, il en faut deux fois moins en volume. Le piège : V_BE = C_B × V_A / C_A donnerait 40 cm³.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avant de remplir la burette de soude pour un dosage, on la rince avec un peu de cette soude. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour que les gouttes restées dans la burette ne diluent pas la soude"
+        },
+        {
+          "id": "b",
+          "text": "Pour mesurer avec précision le volume de la prise d'essai d'acide",
+          "misconceptionTag": "phys.dos.verrerie-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Pour éliminer l'eau, qui fausserait la teinte du BBT dans le bécher"
+        },
+        {
+          "id": "d",
+          "text": "Pour la nettoyer : un rinçage à l'eau distillée conviendrait aussi bien",
+          "misconceptionTag": "phys.dos.burette-rincee-eau"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Des gouttes d'eau restées dans la burette diluent la soude : sa concentration devient inférieure à C_B, il faut en verser davantage et la concentration calculée pour l'acide est trop grande. On rince donc la burette avec la soude elle-même ✓. Ce n'est donc pas un simple nettoyage, qu'un rinçage à l'eau distillée remplacerait. La prise d'essai, elle, se mesure à la pipette jaugée, et un peu d'eau ne change pas la teinte du BBT.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On mélange de l'acide chlorhydrique et de la soude. Coche toutes les observations qui montrent qu'une réaction chimique s'est produite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La température du mélange monte de quelques degrés"
+        },
+        {
+          "id": "b",
+          "text": "[H₃O⁺] tombe bien plus bas qu'une dilution par 2 ne le ferait"
+        },
+        {
+          "id": "c",
+          "text": "Le volume du mélange est la somme des deux volumes versés"
+        },
+        {
+          "id": "d",
+          "text": "Le mélange reste un liquide incolore et limpide"
+        },
+        {
+          "id": "e",
+          "text": "Le mélange conduit le courant électrique"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "La hausse de température signale une réaction exothermique, et une molarité des ions H₃O⁺ divisée par bien plus que 2 montre qu'ils ont été consommés : ce sont deux preuves de la réaction H₃O⁺ + OH⁻ → 2 H₂O. Des volumes qui s'additionnent ne prouvent rien, l'absence de couleur non plus, et la conduction ne distingue rien : l'acide et la soude conduisaient déjà le courant avant d'être mélangés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un premier dosage de 10 cm³ d'acide chlorhydrique demande V_BE = 12 cm³ de soude. On recommence avec une prise d'essai identique, mais on ajoute d'abord 20 cm³ d'eau distillée dans le bécher. Quel volume de soude faudra-t-il cette fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 cm³",
+          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
+        },
+        {
+          "id": "b",
+          "text": "12 cm³"
+        },
+        {
+          "id": "c",
+          "text": "24 cm³",
+          "misconceptionTag": "phys.dos.eau-ajoutee-change-equivalence"
+        },
+        {
+          "id": "d",
+          "text": "32 cm³"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'eau distillée n'apporte ni n'enlève aucun ion H₃O⁺ : la prise d'essai en contient toujours la même quantité, et il faut la même quantité d'ions OH⁻ pour l'équivalence, donc le même volume de soude, 12 cm³ ✓. La dilution change les concentrations dans le bécher, pas les quantités ; ajouter les 20 cm³ d'eau au volume versé n'a pas de sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange 20 cm³ d'acide chlorhydrique à 0,1 mol·L⁻¹ et 20 cm³ de soude à 0,05 mol·L⁻¹. Quelle quantité d'ions H₃O⁺ reste-t-il après la réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0 × 10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "2,0 × 10⁻³ mol",
+          "misconceptionTag": "phys.acba.bilan-sans-reaction"
+        },
+        {
+          "id": "c",
+          "text": "1,0 × 10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "0 mol",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(H₃O⁺) = 0,1 × 0,020 = 2,0 × 10⁻³ mol et n(OH⁻) = 0,05 × 0,020 = 1,0 × 10⁻³ mol. Les ions OH⁻, moins nombreux, sont tous consommés avec autant d'ions H₃O⁺ : il en reste 2,0 × 10⁻³ − 1,0 × 10⁻³ = 1,0 × 10⁻³ mol ✓. Des volumes égaux ne suffisent pas à neutraliser : ce sont les quantités qui comptent. Garder 2,0 × 10⁻³ mol, c'est oublier la réaction.",
+      "difficulty": 2
+    }
+  ]
+}
