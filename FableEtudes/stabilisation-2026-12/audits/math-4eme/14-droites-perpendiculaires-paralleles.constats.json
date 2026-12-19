@@ -1,0 +1,113 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "14-droites-perpendiculaires-paralleles",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok : définitions justes ; figures recalculées (points A, B, C sur la droite y = 20 + 0,1818(x − 10) ; D, E, F non alignés ; droites sécantes à 62,9° ; carré d'angle droit dans le bon quadrant ; équerre à angle droit en (20 ; 75) ; parallèles horizontales).",
+    "teste_donc_enseigne": "deux propriétés testées ne sont pas enseignées : deux perpendiculaires à une même droite sont parallèles / une perpendiculaire à l'une de deux parallèles l'est à l'autre (04-defi#3, 05-entrainement#5, P1) ; deux perpendiculaires forment 4 angles droits (02-boss#6, 04-defi#1, P1).",
+    "clarte_pour_l_age": "ok, phrases courtes ; procédure de tracé du parallèle (équerre glissée le long de la règle) un peu vague ; pas de bloc ::: exemple / ::: verifie.",
+    "fidelite_fiche": "périmètre conforme (alignement, ⊥, ∥, règle, équerre) ; la fiche cite le travail sur la grille / اللوحة المسماريّة et le prolongement des côtés pour faire apparaître l'intersection, absents (P2) ; les deux propriétés d'04-defi#3 / 05#5 dépassent les bornes de la fiche (« reconnaître/tracer »)."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "04-defi#3 (d1 ⊥ d2 et d2 ⊥ d3 ⇒ d1 ∥ d3) et 05-entrainement#5 (d1 ∥ d2 et d3 ⊥ d1 ⇒ d3 ⊥ d2) testent deux propriétés que ni cours.md ni resume.md n'énoncent ; l'élève ne peut que deviner. Elles dépassent aussi les bornes de la fiche (« reconnaître / tracer droites parallèles et perpendiculaires »). Soit on les enseigne (proposition ci-dessous, sans titre ##), soit on remplace les deux questions.",
+      "preuve": "Recherche dans cours.md / resume.md : aucune phrase reliant deux perpendiculaires à une même droite, ni une perpendiculaire à deux parallèles. Les clés (a ; d) sont justes en géométrie plane.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "لِنَرْسُمَ مُسْتَقِيمًا ثَانِيًا عَلَى بُعْدٍ ثَابِتٍ — فَيَكُونَ مُوَازِيًا لِلْأَوَّلِ.",
+        "apres": "لِنَرْسُمَ مُسْتَقِيمًا ثَانِيًا عَلَى بُعْدٍ ثَابِتٍ — فَيَكُونَ مُوَازِيًا لِلْأَوَّلِ.\n\n**مُلَاحَظَةٌ:** إِذَا كَانَ مُسْتَقِيمَانِ عَمُودِيَّيْنِ عَلَى الْمُسْتَقِيمِ نَفْسِهِ فَهُمَا مُتَوَازِيَانِ (وَهَذَا مَا نَفْعَلُهُ بِالْكُوسِ)، وَالْمُسْتَقِيمُ الْعَمُودِيُّ عَلَى أَحَدِ مُسْتَقِيمَيْنِ مُتَوَازِيَيْنِ يَكُونُ عَمُودِيًّا عَلَى الْآخَرِ أَيْضًا."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "« Deux perpendiculaires forment 4 angles droits » est testé (02-boss#6 ; 04-defi#1 « يُكَوِّنَانِ أَرْبَعَ زَوَايَا قَائِمَةٍ ») mais le cours dit seulement « كَوَّنَا زَاوِيَةً قَائِمَةً » (une). En 02-boss#6, seule la parenthèse « الزوايا الأربع متساوية » permet de trouver la réponse — elle la donne. L'énoncé est aussi mal formé : « وَمُسْتَقِيمٌ d1 نَفْسُهُ » ne veut rien dire.",
+      "preuve": "cours.md § 🛡️ : « مستقيمان متعامدان إذا تقاطعا وكوّنا زاوية قائمة » ; aucun dénombrement des angles.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "فَالْمُسْتَقِيمَانِ **مُتَعَامِدَانِ**: نَكْتُبُ d1 ⊥ d2.",
+          "apres": "فَالْمُسْتَقِيمَانِ **مُتَعَامِدَانِ**: نَكْتُبُ d1 ⊥ d2. وَحَوْلَ نُقْطَةِ التَّقَاطُعِ تَتَكَوَّنُ **4 زَوَايَا قَائِمَةٍ**، وَنَكْتَفِي بِرَسْمِ مُرَبَّعٍ وَاحِدٍ."
+        },
+        {
+          "champ": "exercices/02-boss.json#6 prompt",
+          "avant": "مُسْتَقِيمٌ d3 عَمُودِيٌّ عَلَى d1، وَمُسْتَقِيمٌ d1 نَفْسُهُ. كَمْ زَاوِيَةً قَائِمَةً تَتَكَوَّنُ عِنْدَ تَقَاطُعِ d3 مَعَ d1 (الزَّوَايَا الْأَرْبَعُ مُتَسَاوِيَةٌ)؟",
+          "apres": "الْمُسْتَقِيمُ d3 عَمُودِيٌّ عَلَى الْمُسْتَقِيمِ d1. كَمْ زَاوِيَةً قَائِمَةً تَتَكَوَّنُ حَوْلَ نُقْطَةِ تَقَاطُعِهِمَا؟"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication conclut « pas de petit carré ⇒ pas perpendiculaires » : prise à la lettre, la règle est fausse (un angle droit non codé reste droit) ; c'est l'équerre qui tranche. Ici la clé est juste : l'angle de la figure vaut 62,9°. La clé est en outre la seule option avec une parenthèse (« (دُونَ مُرَبَّعِ زَاوِيَةٍ قَائِمَةٍ) »), indice de forme.",
+      "preuve": "Pentes ±55/90 ; angle = 2·atan(55/90) = 62,9° (script), non droit.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لَكِنْ لَا يُوجَدُ مُرَبَّعٌ صَغِيرٌ يَدُلُّ عَلَى زَاوِيَةٍ قَائِمَةٍ، فَهُمَا مُتَقَاطِعَانِ فَقَطْ وَلَيْسَا مُتَعَامِدَيْنِ.",
+        "apres": "لَكِنَّ الزَّاوِيَةَ بَيْنَهُمَا لَيْسَتْ قَائِمَةً (نَتَحَقَّقُ بِالْكُوسِ، وَلَا يُوجَدُ مُرَبَّعٌ صَغِيرٌ)، فَهُمَا مُتَقَاطِعَانِ فَقَطْ وَلَيْسَا مُتَعَامِدَيْنِ."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« من الأصغر إلى الأكبر امتدادًا » et l'explication « المستقيم … (الأطول) » comparent la « longueur » d'une demi-droite et d'une droite, deux objets illimités ; seul « une direction / deux directions » les distingue. Mieux : « أَيُّ تَرْتِيبٍ يَبْدَأُ بِمَا لَهُ طَرَفَانِ، ثُمَّ مَا لَهُ طَرَفٌ وَاحِدٌ، ثُمَّ مَا لَا طَرَفَ لَهُ؟ ».",
+      "preuve": "Segment : 2 extrémités ; demi-droite : 1 ; droite : 0. Les deux dernières n'ont pas de longueur.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "Indices de forme : en 04-defi#3, les distracteurs b « متعامدان (d1 ⊥ d3) » et d « يتقاطعان بزاوية قائمة » disent la même chose (l'un ne peut être faux sans l'autre) ; en 04-defi#5 la clé est la plus longue et la seule avec une justification entre parenthèses ; en 04-defi#2 les options nomment d1 et d2, absents de la figure.",
+      "preuve": "Lecture des options ; SVG de 04-defi#2 sans aucun <text>.",
+      "correction": null
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Quasi-doublons : le sens de ⊥ / ∥ est redemandé sous des formes très proches dans quiz#3, 03-revision#3, 02-boss#4, 02-boss#5, 04-defi#1, 04-defi#4, 05-entrainement#6 ; la figure de quiz#4 est reprise telle quelle en 04-defi#2 et dans le cours.",
+      "preuve": "Comparaison des énoncés et des SVG (chaîne identique).",
+      "correction": null
+    },
+    {
+      "lieu": "resume.md",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "« تَوَازِي » (resume.md « ≠ ∥ (تَوَازِي، … » ; explications 02-boss#4, 05-entrainement#6) : nom منقوص indéfini, au nominatif il s'écrit « تَوَازٍ » ; la forme voisine « تَعَامُدٌ » porte bien le tanwīn. Doute P1/P2 (faute de vocalisation posée, hors énoncé).",
+      "preuve": "Règle du منقوص : تَوَازٍ / التَّوَازِي.",
+      "correction": {
+        "champ": "resume.md",
+        "avant": "∥ (تَوَازِي، لَا يَتَقَاطَعَانِ أَبَدًا)",
+        "apres": "∥ (تَوَازٍ، لَا يَتَقَاطَعَانِ أَبَدًا)"
+      }
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P2",
+      "categorie": "hors-programme",
+      "constat": "Fidélité à la fiche (§ الاستقامة والتعامد والتوازي, p.64) : le travail officiel sur la grille / اللوحة المسماريّة et le prolongement des côtés pour faire apparaître l'intersection n'apparaissent pas ; le cours ne travaille qu'en figure libre.",
+      "preuve": "maths.md, thème 14 : « التوازي et التعامد sur la grille/اللوحة المسماريّة ; tracé … بتمديد الأضلاع قليلاً ».",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § 🏰 النُّقْطَةُ وَالْمُسْتَقِيمُ وَنِصْفُ الْمُسْتَقِيمِ وَالْقِطْعَةُ",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Dans la figure, la « droite » est dessinée comme un trait fini, sans flèches ni pointillés, et ne se distingue du segment que par l'épaisseur ; aucune demi-droite n'est dessinée.",
+      "preuve": "<line x1=\"10\" … x2=\"120\"> vs <line x1=\"150\" … x2=\"210\" stroke-width=\"3\">.",
+      "correction": null
+    }
+  ],
+  "verdict": "35/35 clés justes, figures recalculées et vraies ; à corriger : deux propriétés (perpendiculaires / parallèles) et les 4 angles droits testés sans être enseignés, l'énoncé mal formé de 02-boss#6 ; aucun P0."
+}
