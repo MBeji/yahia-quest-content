@@ -19,7 +19,12 @@
       "categorie": "hors-programme",
       "constat": "Le chapitre entier (systèmes de deux équations à deux inconnues) est hors du programme officiel de 9ème : aucune occurrence de « جملة / بمجهولين » dans le manuel CNP, les encadrés du ch. 7 disent « ذات مجهول واحد ». Le chapitre le déclare déjà (description + domain « خارج البرنامج الرسمي »), conservé par décision du 2026-08-17.",
       "preuve": "content/programmes-officiels/programme/9eme-base/maths.md l.4510-4512 et tableau l.10963 (« 05-systemes ⛔ hors programme »).",
-      "correction": {"champ": "aucun", "avant": "", "apres": "Aucune correction proposée (pas de suppression de périmètre) : décision de maintien à réexaminer par le propriétaire, déjà tracée dans chapter.json sources[]."}
+      "correction": {
+        "champ": "aucun",
+        "avant": "",
+        "apres": "Aucune correction proposée (pas de suppression de périmètre) : décision de maintien à réexaminer par le propriétaire, déjà tracée dans chapter.json sources[]."
+      },
+      "suite": "reporté au propriétaire : chapitre entier hors programme de 9ᵉ (déclaré, maintenu par décision provisoire du 2026-08-17) — même point que la trigonométrie et le chapitre 10 ; rien retiré."
     },
     {
       "lieu": "cours.md § 🏰 مفهوم جملة معادلتَين بمجهولَين",
@@ -28,9 +33,18 @@
       "constat": "Dans l'exemple et dans le « vérifie », le cours écrit « الثنائيتان محقّقتان معًا » (« les deux couples sont vérifiés ») alors qu'il n'y a qu'UN couple et que ce sont les DEUX ÉQUATIONS qui sont vérifiées. Le mot inverse précisément la notion que la section enseigne (une ثنائية, deux معادلتان).",
       "preuve": "Ligne 30 : « 3. الثنائيتان محقّقتان معًا، إذن (3 ; 2) **حلّ** للجملة. » — seul le couple (3 ; 2) est testé, dans deux équations (étapes 1 et 2). Ligne 48 : même phrase pour (2 ; 1).",
       "correction": [
-        {"champ": "cours.md", "avant": "3. الثنائيتان محقّقتان معًا، إذن (3 ; 2) **حلّ** للجملة.", "apres": "3. المعادلتان محقّقتان معًا، إذن (3 ; 2) **حلّ** للجملة."},
-        {"champ": "cours.md", "avant": "الثنائيتان محقّقتان معًا، إذن **نعم**، (2 ; 1) حلّ للجملة.", "apres": "المعادلتان محقّقتان معًا، إذن **نعم**، (2 ; 1) حلّ للجملة."}
-      ]
+        {
+          "champ": "cours.md",
+          "avant": "3. الثنائيتان محقّقتان معًا، إذن (3 ; 2) **حلّ** للجملة.",
+          "apres": "3. المعادلتان محقّقتان معًا، إذن (3 ; 2) **حلّ** للجملة."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "الثنائيتان محقّقتان معًا، إذن **نعم**، (2 ; 1) حلّ للجملة.",
+          "apres": "المعادلتان محقّقتان معًا، إذن **نعم**، (2 ; 1) حلّ للجملة."
+        }
+      ],
+      "suite": "corrigé"
     },
     {
       "lieu": "cours.md § ⚡ طريقة التعويض",
@@ -38,7 +52,12 @@
       "categorie": "cours-faux",
       "constat": "Règle « prise à la lettre » fausse : « اعزل المجهول الذي معامله 1 أو −1: هو الطريق الوحيد الذي لا يورّطك في الكسور ». Ce n'est pas le SEUL moyen d'éviter les fractions : isoler x dans 2x + 4y = 6 donne x = 3 − 2y, sans fraction ; et la combinaison les évite aussi. P1 et non P0 : c'est une astuce, le conseil (préférer le coefficient 1) reste bon ; seul « الوحيد » est faux.",
       "preuve": "2x + 4y = 6 ⟺ x = (6 − 4y)/2 = 3 − 2y : coefficients entiers, aucun coefficient 1 ou −1 dans l'équation de départ.",
-      "correction": {"champ": "cours.md", "avant": "> 🗡️ اعزل المجهول الذي **معامله 1 أو −1**: هو الطريق الوحيد الذي لا يورّطك في الكسور.", "apres": "> 🗡️ اعزل المجهول الذي **معامله 1 أو −1**: هو أضمن طريق لتجنّب الكسور."}
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ اعزل المجهول الذي **معامله 1 أو −1**: هو الطريق الوحيد الذي لا يورّطك في الكسور.",
+        "apres": "> 🗡️ اعزل المجهول الذي **معامله 1 أو −1**: هو أضمن طريق لتجنّب الكسور."
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/04-defi.json#6",
@@ -46,7 +65,12 @@
       "categorie": "langue",
       "constat": "Énoncé agrammatical : « إذا خرج من الفصل 2 بنون وانضمّ إليه 2 بنات » — « بنون » est au nominatif hors de toute construction correcte avec le chiffre 2, et le nombre 2 ne se construit pas avec un pluriel (on dit « ولدان / اثنان من البنين » et « بنتان »). Clé (22) juste.",
       "preuve": "b + g = 40 ; 3(b − 2) = 2(g + 2) ⇒ b = 18, g = 22 (sympy) ; 16/24 = 2/3 ✓.",
-      "correction": {"champ": "prompt", "avant": "في فصل دراسيّ، مجموع عدد البنين والبنات 40 تلميذًا. إذا خرج من الفصل 2 بنون وانضمّ إليه 2 بنات، أصبحت نسبة البنين إلى البنات 2 : 3. ما عدد البنات في الأصل؟", "apres": "في فصل دراسيّ، مجموع عدد البنين والبنات 40 تلميذًا. إذا خرج من الفصل اثنان من البنين وانضمّت إليه بنتان، أصبحت نسبة البنين إلى البنات 2 : 3. ما عدد البنات في الأصل؟"}
+      "correction": {
+        "champ": "prompt",
+        "avant": "في فصل دراسيّ، مجموع عدد البنين والبنات 40 تلميذًا. إذا خرج من الفصل 2 بنون وانضمّ إليه 2 بنات، أصبحت نسبة البنين إلى البنات 2 : 3. ما عدد البنات في الأصل؟",
+        "apres": "في فصل دراسيّ، مجموع عدد البنين والبنات 40 تلميذًا. إذا خرج من الفصل اثنان من البنين وانضمّت إليه بنتان، أصبحت نسبة البنين إلى البنات 2 : 3. ما عدد البنات في الأصل؟"
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/03-revision.json#5",
@@ -54,7 +78,12 @@
       "categorie": "langue",
       "constat": "Explication : « ثمن قلم الرصاص 2 دنانير » — le nombre 2 ne se construit pas avec le pluriel (« ديناران »). Clé (6 د و 2 د) juste.",
       "preuve": "x + 3x = 8 ⇒ x = 2, y = 6.",
-      "correction": {"champ": "explanation", "avant": "إذن ثمن قلم الرصاص 2 دنانير وثمن قلم الحبر y = 3(2) = 6 دنانير.", "apres": "إذن ثمن قلم الرصاص ديناران وثمن قلم الحبر y = 3(2) = 6 دنانير."}
+      "correction": {
+        "champ": "explanation",
+        "avant": "إذن ثمن قلم الرصاص 2 دنانير وثمن قلم الحبر y = 3(2) = 6 دنانير.",
+        "apres": "إذن ثمن قلم الرصاص ديناران وثمن قلم الحبر y = 3(2) = 6 دنانير."
+      },
+      "suite": "corrigé"
     },
     {
       "lieu": "exercices/06-defi-concours.json#7",
@@ -63,10 +92,23 @@
       "constat": "La réponse canonique `answerKey.text` vaut « المسألة في معادلات » : un fragment tronqué (le nom de l'étape est « وضع المسألة في معادلات », qui figure dans acceptedAnswers). C'est le texte affiché comme réponse attendue. De plus, l'explication ne nomme jamais l'étape demandée.",
       "preuve": "Ligne 94 du fichier : \"answerKey\": { \"text\": \"المسألة في معادلات\" } ; acceptedAnswers : [\"وضع المسألة في معادلات\", …].",
       "correction": [
-        {"champ": "answerKey.text", "avant": "المسألة في معادلات", "apres": "وضع المسألة في معادلات"},
-        {"champ": "acceptedAnswers", "avant": "[\"وضع المسألة في معادلات\", \"الترجمة إلى معادلات\", \"ترجمة المسألة\"]", "apres": "[\"المسألة في معادلات\", \"الترجمة إلى معادلات\", \"ترجمة المسألة\"]"},
-        {"champ": "explanation", "avant": "ثلاث خطوات لا تُختصر:", "apres": "هذه الخطوة هي وضع المسألة في معادلات، وفيها ثلاث مراحل لا تُختصر:"}
-      ]
+        {
+          "champ": "answerKey.text",
+          "avant": "المسألة في معادلات",
+          "apres": "وضع المسألة في معادلات"
+        },
+        {
+          "champ": "acceptedAnswers",
+          "avant": "[\"وضع المسألة في معادلات\", \"الترجمة إلى معادلات\", \"ترجمة المسألة\"]",
+          "apres": "[\"المسألة في معادلات\", \"الترجمة إلى معادلات\", \"ترجمة المسألة\"]"
+        },
+        {
+          "champ": "explanation",
+          "avant": "ثلاث خطوات لا تُختصر:",
+          "apres": "هذه الخطوة هي وضع المسألة في معادلات، وفيها ثلاث مراحل لا تُختصر:"
+        }
+      ],
+      "suite": "corrigé (à la main : answerKey.text)"
     },
     {
       "lieu": "exercices/05-entrainement.json#5",
@@ -74,7 +116,11 @@
       "categorie": "formulation",
       "constat": "« المعادلة الثانية = ضِعف الطرف الأيسر للأولى » : c'est le membre de gauche de la seconde qui vaut le double du membre de gauche de la première. Le calcul qui suit est juste (24 ≠ 18 ⇒ impossible), la clé aussi.",
       "preuve": "4x + 6y = 2(2x + 3y) = 24 si la première est vraie, or la seconde impose 18.",
-      "correction": {"champ": "explanation", "avant": "المعادلة الثانية = ضِعف الطرف الأيسر للأولى:", "apres": "الطرف الأيسر للمعادلة الثانية = ضِعف الطرف الأيسر للأولى:"}
+      "correction": {
+        "champ": "explanation",
+        "avant": "المعادلة الثانية = ضِعف الطرف الأيسر للأولى:",
+        "apres": "الطرف الأيسر للمعادلة الثانية = ضِعف الطرف الأيسر للأولى:"
+      }
     },
     {
       "lieu": "exercices/05-entrainement.json#7",
@@ -82,7 +128,11 @@
       "categorie": "formulation",
       "constat": "L'énoncé donne la réponse : il demande « ماذا نسمّي هذا الزوج المرتّب » et « زوج مرتّب » est dans acceptedAnswers. Reformuler sans nommer l'objet.",
       "preuve": "Énoncé : « … ماذا نسمّي هذا الزوج المرتّب من الأعداد؟ » ; acceptedAnswers : [\"الثنائية\", \"زوج مرتّب\", \"ثنائية الحلّ\"].",
-      "correction": {"champ": "prompt", "avant": "حلّ جملة معادلتين بمجهولَين ليس عددًا واحدًا: نكتبه على الشكل (x ; y). ماذا نسمّي هذا الزوج المرتّب من الأعداد؟", "apres": "حلّ جملة معادلتين بمجهولَين ليس عددًا واحدًا: نكتبه على الشكل (x ; y). ماذا نسمّي هذا الحلّ المكتوب بعددَين مرتّبَين؟"}
+      "correction": {
+        "champ": "prompt",
+        "avant": "حلّ جملة معادلتين بمجهولَين ليس عددًا واحدًا: نكتبه على الشكل (x ; y). ماذا نسمّي هذا الزوج المرتّب من الأعداد؟",
+        "apres": "حلّ جملة معادلتين بمجهولَين ليس عددًا واحدًا: نكتبه على الشكل (x ; y). ماذا نسمّي هذا الحلّ المكتوب بعددَين مرتّبَين؟"
+      }
     },
     {
       "lieu": "exercices/02-boss.json#7",
@@ -90,7 +140,11 @@
       "categorie": "formulation",
       "constat": "Variante juste non acceptée : « التأليف الخطّي » / « طريقة التأليف الخطّي » (terme d'usage dans les manuels tunisiens, et le cours glose « combinaison linéaire »).",
       "preuve": "acceptedAnswers : [\"التأليف\", \"الجمع الجبري\", \"طريقة الجمع\"] ; canonique « طريقة التأليف ».",
-      "correction": {"champ": "acceptedAnswers", "avant": "[\"التأليف\", \"الجمع الجبري\", \"طريقة الجمع\"]", "apres": "[\"التأليف\", \"الجمع الجبري\", \"طريقة الجمع\", \"التأليف الخطي\", \"طريقة التأليف الخطي\"]"}
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"التأليف\", \"الجمع الجبري\", \"طريقة الجمع\"]",
+        "apres": "[\"التأليف\", \"الجمع الجبري\", \"طريقة الجمع\", \"التأليف الخطي\", \"طريقة التأليف الخطي\"]"
+      }
     },
     {
       "lieu": "cours.md § 📐 حالات خاصّة",
@@ -98,7 +152,11 @@
       "categorie": "formulation",
       "constat": "Terminologie flottante dans la même section : « مستقيمان متطابقان » (exemple 2) alors que la méthode, l'encadré ⚠️, le vérifie et le résumé disent « منطبقان ».",
       "preuve": "Ligne 215 vs lignes de la méthode et du résumé.",
-      "correction": {"champ": "cours.md", "avant": "3. → مستقيمان **متطابقان**: كلّ ثنائية تحقّق إحداهما تحقّق الأخرى، فالحلول **لا نهائية**.", "apres": "3. → مستقيمان **منطبقان**: كلّ ثنائية تحقّق إحداهما تحقّق الأخرى، فالحلول **لا نهائية**."}
+      "correction": {
+        "champ": "cours.md",
+        "avant": "3. → مستقيمان **متطابقان**: كلّ ثنائية تحقّق إحداهما تحقّق الأخرى، فالحلول **لا نهائية**.",
+        "apres": "3. → مستقيمان **منطبقان**: كلّ ثنائية تحقّق إحداهما تحقّق الأخرى، فالحلول **لا نهائية**."
+      }
     },
     {
       "lieu": "exercices/*.json (rampes)",
@@ -106,7 +164,11 @@
       "categorie": "forme",
       "constat": "Rampes de difficulté non croissantes dans les six missions (ex. 01-pratique d2,d1,d2,d2,d3,d1,d3 ; 06-defi-concours d2,d3,d3,d3,d3,d2,d3). Questions indépendantes : le réordonnancement par difficulté ne casse aucune chaîne.",
       "preuve": "Champ difficulty de chaque question.",
-      "correction": {"champ": "difficulty", "avant": "", "apres": "Hors axe : à traiter par la passe mécanique si souhaité."}
+      "correction": {
+        "champ": "difficulty",
+        "avant": "",
+        "apres": "Hors axe : à traiter par la passe mécanique si souhaité."
+      }
     }
   ],
   "verdict": "Aucune clé fausse ni explication fausse sur 47 questions (tous les systèmes et problèmes re-résolus au script, tous les diagnostics de distracteurs recalculés justes) ; cours exact et figure juste ; à corriger : deux fautes de langue du cours, une astuce « الوحيد » fausse à la lettre, un énoncé agrammatical, une canonique tronquée — chapitre hors programme signalé."
