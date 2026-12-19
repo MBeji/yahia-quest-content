@@ -688,21 +688,26 @@ vague 2.
 Coût mesuré : ~1 700 jetons par question en audit opus (200 000 par lot de 120), arbitrage et corrections compris
 ~1,5 fois plus d'horloge. Un audit complet couvre **toutes** les questions de la matière, chapitre par chapitre.
 
+**Ordre révisé le 2026-12-19** (orchestratrice du chantier ; base de connaissances du moteur § 6, PR moteur #1482). L'ordre
+initial ouvrait sur « le Bac d'abord », qui venait d'une priorité de contenu que le propriétaire a supprimée le 2026-12-12
+(`STATUS.md` § 2 du moteur : aucune priorité, aucune file d'attente). Une correction ne sert que si un élève voit la
+question : la règle est désormais **l'usage mesuré en production sur les 30 derniers jours, croisé avec le taux de défauts du
+§ 3**. Mesure du 2026-12-19 : les matières du Bac n'ont reçu **aucune** tentative ; les plus jouées sont la 9ᵉ (`arabic`,
+`french`, déjà 🟢) et le primaire (`math-3eme` : 15 tentatives, 3ᵉ matière la plus jouée).
+
 | Rang | Matières | Questions | Coût estimé | Pourquoi là |
 |---|---|---|---|---|
-| 1 | Bac, matières principales : `math-bac-math` (2,7 %), `gestion-bac-eco-gestion` (3,2 %, les `ordering` d'abord), `french-bac` (4,3 %), `philosophie-bac` (Durkheim sur l'original) | 2 911 | ~5 M | priorité du propriétaire (PILOTAGE § 0) ; enjeu d'examen ; la plus grosse matière |
-| 2 | Collège : `math-7eme` (7,3 %), `math-8eme` (6,7 %), `arabic-8eme` (9,5 %, avec le manuel 101808 lisible) | 1 902 | ~3,2 M | 2ᵉ et 7ᵉ matières les plus jouées, jamais auditées avant C2 ; `arabic-8eme` porte deux libellés en suspens |
-| 3 | Primaire le plus joué : `math-5eme` (11,6 %), `math-4eme` (9,1 %), `math-3eme` (6,2 %), `arabic-4eme` (14,3 %), `arabic-3eme` (11,4 %), `arabic-1ere` (9,5 %), `eveil-scientifique-2eme` (11,4 %, deux clés fausses) | 2 816 | ~4,8 M | public le plus jeune, taux les plus hauts ; commencer par les diagnostics de distracteurs (au script) et les définitions contre les fiches |
-| 4 | Pistes libres : `iq-training-*` (17 à 30 %), `anglais-b2`, `-c1`, `-c2`, `-donjon` (10 à 20 %), `fr-mastery` (16,7 %), `francais-a1`, `francais-donjon` (10 %) | 1 815 | ~3,1 M | taux les plus hauts du corpus, mais hors programme scolaire ; `iq-training` est petit (384 questions) : le faire en premier dans ce rang |
-| 5 | Le reste des 🟠, par taux décroissant (tableau du § 3) ; `culture-generale-*` : report des constats entre les trois langues puis ajout au cours des faits testés | — | — | moins joués ou plus près du seuil |
+| 1 | Primaire le plus joué : `math-3eme` (6,2 %), `math-4eme` (9,1 %), `arabic-1ere` (9,5 %) — **C3a** | 1 382 | ~2,3 M | les plus jouées après les deux matières 🟢 de 9ᵉ ; chemins équivalents de C2e relus en 3ᵉ et 4ᵉ ensemble |
+| 2 | `math` 9ᵉ (2,5 %), en deux sessions | 2 698 | ~4,6 M | la matière la plus grosse et l'une des plus jouées ; trigonométrie et chapitre 10 restent au propriétaire |
+| 3 | `sciences-vie-terre` (5,1 %, surtout des accords en arabe) : passe de **langue** ciblée, pas un audit complet | 1 234 | ~1 M | jouée ; ses défauts sont de langue, pas de clé |
+| 4 | Le reste du classement — primaire (`math-5eme`, `arabic-3eme`, `arabic-4eme`, `eveil-scientifique-2eme`…), collège (`math-7eme`, `math-8eme`, `arabic-8eme`), Bac, pistes libres — **relu contre l'usage du mois** au lancement de chaque session | — | — | l'ordre se recalcule à chaque session : usage du mois × taux du § 3 |
 
 **Consignes propres à la vague 2** : relire toute règle « toujours / jamais » contre une grammaire de référence ; rechercher
 par script les énoncés à trou dont l'option répète un mot voisin ou casse une élision ; recalculer chaque « l'erreur
 fréquente donne … » ; pour un cours faux, chercher le même terme dans les classes voisines (C2e : chemins équivalents en 3ᵉ et
 4ᵉ) ; les traductions (`culture-generale-*`, `iq-training-*`) se corrigent dans toutes leurs langues à la fois.
 
-**Hors vague 2, au propriétaire** : les écarts de placement et les points religieux du § 4 ; `sciences-vie-terre` (5,1 %,
-surtout des accords en arabe) relève d'une passe de langue ciblée plutôt que d'un audit complet.
+**Hors vague 2, au propriétaire** : les écarts de placement et les points religieux du § 4.
 
 ## 7. Routines de run (proposition)
 
