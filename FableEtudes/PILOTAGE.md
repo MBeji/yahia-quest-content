@@ -167,7 +167,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 16 % | 5/13 | — pas d'examen national | compléter la fiche ; écrire 8 chapitre(s) |
-| anglais (`english-…` × 4 sections) | ⚠️ partielle 68 % | 11/11 | — pas d'examen national | compléter la fiche |
+| anglais (`english-…` × 4 sections) | ✅ complète (2026-12-19) | 11/11 | — pas d'examen national | — (les 20 leçons Arts/Économie sont transcrites au §4 quater de la fiche ; en faire du contenu est à décider) |
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
@@ -254,7 +254,7 @@ place ne sont pas adossés au manuel page par page)
 - 6ᵉ : arabe (lue à 100 %, pas à la profondeur R-5), éducation islamique.
 - 7ᵉ et 8ᵉ : arabe, anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
-- 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres), anglais.
+- 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
 - Bac : anglais (92 %), philosophie des sections scientifiques (75 %).
 
 **D. Sujets à rattacher à leur fiche** (étape A5.4, 22 sujets) : français et mathématiques
