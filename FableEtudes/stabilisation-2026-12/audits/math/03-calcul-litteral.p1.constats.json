@@ -1,0 +1,261 @@
+{
+  "matiere": "math",
+  "chapitre": "03-calcul-litteral (tranche 1/2)",
+  "questions_auditees": 116,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/05-entrainement.json#7 : j'avais répondu « الحدّ المزدوج », terme qui n'est ni dans le cours ni dans le manuel ; les réponses acceptées (« الحدّ الأوسط » = mot du cours, « الجداء المضاعف » ≈ mot du manuel) sont justes — erreur de ma part."
+  ],
+  "cours": {
+    "exactitude": "ok — tous les exemples, pièges et « vérifie » re-dérivés au script (sympy) : justes ; seul défaut de fond : le vérifie de § التعميل laisse un facteur commun 4 (P2)",
+    "teste_donc_enseigne": "lacune P1 : reconnaître p − q√r comme carré et en extraire la racine (09, 13) ; produit nul non enseigné (06#4) ; a² + b² = (a + b)² − 2ab utilisé dans 4 missions sans être montré (dérivable de l'identité, non signalé) ; le reste (radicaux, valeur absolue, puissances, ordre, divisibilité) est enseigné dans les chapitres de displayOrder 1–6",
+    "clarte_pour_l_age": "ok — sections courtes, exemples à étapes justifiées ; deux fautes de langue (ثلاث مساواة ; duel manquant)",
+    "fidelite_fiche": "écart de terminologie à l'échelle du corpus (الجذاءات المعتبرة / التفكيك إلى جذاء عوامل / الجذاء المضاعف absents) — P1 signalé sans réécriture ; aucune notion hors programme ; l'application des identités aux réels (objectif du manuel p.79-82) manque au cours"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § ⚔️ التعميل بالمتطابقات الشهيرة",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le cours n'applique les identités qu'à des expressions en x ; il n'enseigne jamais à reconnaître un nombre de la forme p − q√r comme un carré (a − b)² puis à en extraire la racine (√((a − b)²) = |a − b|). C'est pourtant un objectif explicite du manuel (fiche, chap. 6 : « Reconnaître une identité remarquable derrière une écriture numérique du type 4 + 2√3 pour la ramener à un carré… p.81–82 ») et le cœur de plusieurs missions de la tranche : 09-devoir#3 (9 − 4√5 = (2 − √5)²), 09#5, 13-devoir#2, #3, #5, #6. Aucun autre chapitre (02-racines-carrees compris) ne l'enseigne.",
+      "preuve": "grep de cours.md : aucun radical dans les sections d'identités ; 02-racines-carrees/cours.md enseigne √(a²)=|a| et le conjugué, mais pas la reconnaissance p − q√r = (a − b)². Re-dérivé : 2 × 2 × √5 = 4√5, 2² + (√5)² = 9 ⇒ 9 − 4√5 = (2 − √5)², √5 ≈ 2,236 > 2 ⇒ √(9 − 4√5) = √5 − 2 ≈ 0,236 ; 0,236² ≈ 0,0557 = 9 − 4 × 2,236 ✓.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "::: retenir\nالعامل المشترك أوّلًا، ثمّ المتطابقة — وافحص الحدّ الأوسط قبل أن تعلن مربّعًا.\n:::",
+        "apres": "::: exemple عددٌ فيه جذر يُكتب على شكل مربّع\n\n1. نريد كتابة 9 − 4√5 على شكل مربّع. نقرأ الحدّ 4√5 على أنّه الحدّ الأوسط 2ab: 2 × 2 × √5 = 4√5، فنجرّب a = 2 و b = √5.\n2. نتحقّق من الحدّين الآخرين: a² + b² = 4 + 5 = 9 ✓، إذن 9 − 4√5 = (2 − √5)².\n3. ومنه √(9 − 4√5) = |2 − √5| = √5 − 2، لأنّ √5 > 2 والجذر التربيعي لا يكون سالبًا.\n\n:::\n\n::: retenir\nالعامل المشترك أوّلًا، ثمّ المتطابقة — وافحص الحدّ الأوسط قبل أن تعلن مربّعًا.\n:::"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 المتطابقات الشهيرة الثلاث",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« هي ثلاث مساواة » : après le nombre 3 (ثلاث) le معدود doit être un pluriel au génitif ; « مساواة » est un singulier (nom d'action). Il faut « ثلاث متساويات » (terme que le corpus emploie ailleurs : « المتساوية »). La même phrase est l'endroit naturel pour donner le nom officiel du manuel (voir le constat de terminologie).",
+      "preuve": "Règle العدد والمعدود : 3–10 + جمع مجرور (ثلاث متساويات). Le manuel nomme ces égalités « الجذاءات المعتبرة » (fiche chap. 6, § 3, p.78-79).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "المتطابقات الشهيرة (identités remarquables) هي ثلاث مساواة تُغني عن النشر.",
+        "apres": "المتطابقات الشهيرة (identités remarquables)، ويسمّيها الكتاب المدرسي «الجذاءات المعتبرة»، هي ثلاث متساويات تُغني عن النشر."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 العبارات الحرفية والمصطلحات الأساسية",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« 4x و −3x حدود متشابهة » : deux termes ⇒ duel obligatoire « حدّان متشابهان » (le corpus l'emploie lui-même : 06-defi-concours#7, answerKey « حدّان متشابهان » ; cours § المتطابقة الأولى « الحدّان ab و ba متشابهان »).",
+      "preuve": "Deux référents ⇒ المثنّى.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "مثال: 4x و −3x حدود متشابهة.",
+        "apres": "مثال: 4x و −3x حدّان متشابهان."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md (chapitre entier) + plusieurs chapitres",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Écart de terminologie avec le manuel officiel, à l'échelle du chapitre et du corpus math 9ᵉ : le manuel dit « الجذاءات المعتبرة » (identités remarquables), « فكّك إلى جذاء عوامل / التفكيك » (factoriser), « الجذاء المضاعف » (le terme 2ab), « جذاء » (produit) ; l'app dit partout « المتطابقات الشهيرة », « التعميل », « الحدّ الأوسط / ضعف الجداء », « جداء ». Un élève qui lit l'énoncé du concours (« فكّك إلى جذاء عوامل ») ne retrouve pas le mot du cours, et les short_answer refusent le terme officiel (03-revision#7 n'accepte pas « جذاء معتبر »). Signalé sans réécriture massive : donner une fois le nom officiel à la première occurrence (celle des identités est dans le constat de langue ci-dessus) et élargir les acceptedAnswers.",
+      "preuve": "fiche content/programmes-officiels/programme/9eme-base/maths.md, Chapitre 6 § 3 (Vocabulaire) : الجذاءات المعتبرة p.78-79, فكّك إلى جذاء عوامل p.80-91, الجذاء المضاعف p.81 ; ch. 3 § 3 : الجذاء, تفكيك. grep cours.md : 0 occurrence de « جذاء », « تفكيك », « المعتبرة ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "**التعميل** (factorisation) هو كتابة مجموع على شكل **جداء**. وهو العملية العكسية للنشر.",
+          "apres": "**التعميل** (factorisation)، ويسمّيه الكتاب المدرسي «التفكيك إلى جذاء عوامل»، هو كتابة مجموع على شكل **جداء**. وهو العملية العكسية للنشر."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "> والطرف الأيمن 9 + 16 = 25. **الحدّ الأوسط 2ab هو الفارق**، ولا يسقط أبدًا.",
+          "apres": "> والطرف الأيمن 9 + 16 = 25. **الحدّ الأوسط 2ab هو الفارق** (ويسمّيه الكتاب المدرسي «الجذاء المضاعف»)، ولا يسقط أبدًا."
+        },
+        {
+          "champ": "exercices/03-revision.json#7 acceptedAnswers",
+          "avant": [
+            "المتطابقات الشهيرة",
+            "متطابقة",
+            "الهويّة الشهيرة"
+          ],
+          "apres": [
+            "المتطابقات الشهيرة",
+            "متطابقة",
+            "الهويّة الشهيرة",
+            "جذاء معتبر",
+            "الجذاءات المعتبرة",
+            "جداء معتبر"
+          ]
+        },
+        {
+          "champ": "exercices/01-pratique.json#7 acceptedAnswers",
+          "avant": [
+            "التفكيك",
+            "تفكيك إلى عوامل",
+            "التحليل إلى عوامل"
+          ],
+          "apres": [
+            "التفكيك",
+            "تفكيك إلى عوامل",
+            "التحليل إلى عوامل",
+            "التفكيك إلى جذاء عوامل",
+            "التفكيك إلى جداء عوامل"
+          ]
+        },
+        {
+          "champ": "exercices/05-entrainement.json#7 acceptedAnswers",
+          "avant": [
+            "الجداء المضاعف",
+            "الحدّ الأوسط",
+            "ضعف جداء الحدّين"
+          ],
+          "apres": [
+            "الجداء المضاعف",
+            "الحدّ الأوسط",
+            "ضعف جداء الحدّين",
+            "الجذاء المضاعف"
+          ]
+        }
+      ],
+      "arbitrage": "glose et réponses acceptées appliquées (rien retiré) ; l'alignement de la terminologie sur tout le corpus 9ᵉ (جذاء / جداء, التفكيك / التعميل) est reporté au propriétaire.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Mission défi : résoudre x³ = 4x exige la propriété du produit nul (« جداء منعدم ⟺ أحد العوامل منعدم »), que cours.md ne fait que mentionner (« لأنّ الجداء المعدوم وحده يعطي الحلول ») sans l'énoncer ; elle n'est enseignée qu'en 04-equations-inequations (displayOrder 8, après ce chapitre de displayOrder 7) et dans aucun chapitre antérieur. Clé juste ({−2 ; 0 ; 2}, vérifiée).",
+      "preuve": "x³ − 4x = x(x − 2)(x + 2) ; racines 0, 2, −2 (f(−2) = f(0) = f(2) = 0). grep « جداء معدوم/منعدم » : absent des cours de displayOrder 1-7 hormis la mention de la ligne 281.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "ما مجموعة حلول المعادلة x³ = 4x في ℝ؟",
+        "apres": "ما مجموعة حلول المعادلة x³ = 4x في ℝ؟ (تذكير: يكون الجداء معدومًا إذا انعدم أحد عوامله.)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Énoncé agrammatical : « أيّ العبارتين التاليتين متساويتان لـ (a + b)² ؟ » — duel « العبارتين » pour quatre options et une seule réponse attendue (qcm), accord « متساويتان » incohérent, et « متساوٍ لـ » n'est pas la construction de « يساوي ». L'élève peut croire qu'il doit choisir deux options.",
+      "preuve": "4 options, correctOption unique b ; a² + 2ab + b² est la seule égale à (a + b)².",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أيّ العبارتين التاليتين متساويتان لـ (a + b)² ؟",
+        "apres": "أيّ العبارات التالية تساوي (a + b)² ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« عمِّل (فلِّل) » : « فلِّل » n'est pas un mot arabe pour factoriser (coquille probable pour « حلِّل ») ; le terme du manuel est « فكِّك إلى جذاء عوامل ».",
+      "preuve": "Aucune racine ف-ل-ل n'a ce sens ; fiche chap. 6 § 3 : فكّك إلى جذاء عوامل.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "عمِّل (فلِّل) العبارة التالية تعميلًا تامًّا: 5x³ − 20x",
+        "apres": "عمِّل (فكِّك إلى جذاء عوامل) العبارة التالية تعميلًا تامًّا: 5x³ − 20x"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/11-devoir-conjugues-et-signe-des-puissances.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Diagnostic du distracteur 93 mal nommé : « ومن ربّع العدد 7 وحده دون المعامل 4 » — élever 7 au carré donne 49 (121 − 49 = 72, 121 − 4 × 49 = −75), pas 28. Le calcul qui donne 93 est 4 × (√7)² = 28 : élever √7 au carré sans élever le coefficient 4. Le calcul affiché (121 − 28 = 93) est juste, c'est la description qui ne le donne pas. Doute P0/P1 (règle « distracteur attribué à un calcul qui ne le donne pas ») : P1, car l'arithmétique écrite à côté rétablit le sens.",
+      "preuve": "Script : (4√7)² = 112 → 121 − 112 = 9 (clé) ; 4 × (√7)² = 28 → 121 − 28 = 93 ✓ ; 7² = 49 → 72 ou −75 ≠ 93.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "ومن ربّع العدد 7 وحده دون المعامل 4 وجد 121 − 28 = 93.",
+        "apres": "ومن ربّع √7 وحده دون المعامل 4 وجد 121 − 4 × 7 = 121 − 28 = 93."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : « ربّع العدد 7 » donne 49 et ni 121 − 49 = 72 ni 121 − 4 × 49 = −75 ; 93 = 121 − 4 × (√7)² (script). Explication fausse sur le diagnostic d'un distracteur.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'erreur fréquente nommée (« نسيان تغيير إشارات (2x + 1) عند الطرح ») ne produit aucune option (elle donne (x − 3)(4 − x) = −2 en x = 5, ou −62 / 38 en développé) ; les distracteurs 6 et −16 restent sans diagnostic. Seul 16 est expliqué.",
+      "preuve": "Script : E = (x − 3)(2 − x) → −6 en 5 ✓ ; (x − 3)(4 − x) → −2 ; (x − 3)(x − 2) → 6 (option) ; x² − 9 → 16 (option).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع: نسيان تغيير إشارات (2x + 1) عند الطرح، أو الاكتفاء بـ x² − 9 = 16.",
+        "apres": "الخطأ الشائع: خطأ إشارة في العامل الثاني فيُكتب (x − 3)(x − 2) ويخرج 2 × 3 = 6، أو الاكتفاء بـ x² − 9 = 16."
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Indice de forme : la clé est la seule option à porter une justification (« — فرق مربّعين ») et la plus longue ; on la choisit sans calcul.",
+      "preuve": "Longueurs : a 44 car., b 21, c 28, d 20.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "نعم، الصواب (2x − 5)(2x + 5) — فرق مربّعين",
+        "apres": "نعم، الصواب (2x − 5)(2x + 5)"
+      }
+    },
+    {
+      "lieu": "quiz.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Clé la plus longue et seule à porter une précision technique (« بإخراج القاسم المشترك الأكبر ») ; de plus le cours dit « العامل المشترك » et non « القاسم المشترك ».",
+      "preuve": "Mesure stricte : b est l'unique option la plus longue.",
+      "correction": {
+        "champ": "options.b.text",
+        "avant": "تحويل المجموع إلى جداء بإخراج القاسم المشترك الأكبر",
+        "apres": "تحويل المجموع إلى جداء"
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 التعميل — إخراج عامل مشترك",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le « vérifie » s'arrête à (x − 2)(4x + 4), alors que la méthode de la section demande le facteur commun « الأكبر » : 4x + 4 contient encore le facteur 4. Un élève qui écrit 4(x − 2)(x + 1) se croira faux ; et 01-pratique#4 sanctionne justement une factorisation qui laisse un facteur commun.",
+      "preuve": "(x − 2)(4x + 4) = 4(x − 2)(x + 1) ; développé : 4x² − 4x − 8 des deux côtés.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(x − 2)(x + 4) + (x − 2)(3x) = (x − 2)[(x + 4) + 3x] = **(x − 2)(4x + 4)**.",
+        "apres": "(x − 2)(x + 4) + (x − 2)(3x) = (x − 2)[(x + 4) + 3x] = (x − 2)(4x + 4) = **4(x − 2)(x + 1)** — والعدد 4 مشترك أيضًا بين حدّي القوس الثاني."
+      }
+    },
+    {
+      "lieu": "cours.md § 🔮 المتطابقات الشهيرة الثلاث / § ➕ المتطابقة الأولى",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'ancre de la section 🔮 décrit le découpage du carré de côté (a + b) en deux carrés et deux rectangles, mais la seule figure, placée juste dessous, illustre a² − b² ; la section ➕ qui reprend ce découpage n'a pas de figure, ni la section 🛡️ (rectangle (a + b)(c + d)). Figure vraie (carré a, coin b², aire restante a² − b²) mais à contre-temps du texte.",
+      "preuve": "SVG : grand carré 100×100 « a », petit carré 40×40 « b² » au coin, étiquette a² − b² dans la zone restante — cohérent avec sa légende, pas avec le paragraphe qui le précède.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/04-defi.json#1 · 06-defi-concours.json#1 #5 · titres 04/06 · 03-revision.json#5",
+      "gravite": "P2",
+      "categorie": "langue",
+      "constat": "Calques du français dans les explications et titres : « نطوّر » (développer) pour « ننشر », « نوسّع » (03#5) pour « ننشر », « الهويّة / الهويّات الجبرية » (identité) pour « المتطابقة / الجذاءات المعتبرة ». Corrects en sens, non conformes au vocabulaire du cours et du manuel.",
+      "preuve": "fiche chap. 6 § 3 : أنشر / النشر ; الجذاءات المعتبرة.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/07-devoir-conjugue-et-racine-de-carre.json#2",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le terme « مرافق المقام » figure dans l'énoncé mais n'est défini dans aucun cours (02-racines-carrees enseigne la méthode « نضرب في √a − b » sans nommer le conjugué) ni dans la fiche. Méthode enseignée, mot non.",
+      "preuve": "grep « مرافق » : 0 occurrence dans les cours de displayOrder ≤ 7 et dans maths.md.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "العدد x يساوي 2 + √3. بضرب البسط والمقام في مرافق المقام، ما الكتابة المبسّطة للعدد 1/x ؟",
+        "apres": "العدد x يساوي 2 + √3. بضرب البسط والمقام في 2 − √3، ما الكتابة المبسّطة للعدد 1/x ؟"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json · exercices/06-defi-concours.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampe de difficulté non croissante : 02-boss 2,2,3,2,3,1,3 (la d1 #6 passera en tête à l'émission) ; 06-defi 2,3,3,3,3,2,3. Questions indépendantes, donc sans chaîne cassée.",
+      "preuve": "Lecture des champs difficulty.",
+      "correction": null
+    }
+  ],
+  "verdict": "Aucune clé fausse sur 116 questions (115 accords, 1 désaccord levé) et tous les diagnostics de distracteurs recalculés ; à corriger avant scellement : une lacune d'enseignement (racine d'un carré p − q√r), une mission défi sur le produit nul, la terminologie officielle, quatre fautes de langue et un diagnostic de distracteur mal nommé."
+}
