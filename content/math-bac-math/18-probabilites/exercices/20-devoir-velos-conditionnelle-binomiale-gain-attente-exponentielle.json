@@ -1,0 +1,203 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : arbre pondéré, loi binomiale, espérance de gain et temps d'attente exponentiel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Une station loue des vélos électriques (40 % du parc) et des vélos classiques (60 %). Lors d'une location, un incident survient avec la probabilité 0,04 pour un vélo électrique et 0,14 pour un vélo classique. On choisit une location au hasard ; E est l'événement « le vélo est électrique » et I l'événement « un incident survient ». Que vaut p(E ∩ I) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,016"
+        },
+        {
+          "id": "b",
+          "text": "0,04"
+        },
+        {
+          "id": "c",
+          "text": "0,084"
+        },
+        {
+          "id": "d",
+          "text": "0,44"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par la formule des probabilités composées, p(E ∩ I) = p(E) × p(I/E) = 0,4 × 0,04 = 0,016 ✓ : on multiplie le long du chemin de l'arbre. Le piège classique est de donner p(I/E) = 0,04, la probabilité portée par la seule seconde branche, ou d'additionner 0,4 + 0,04 = 0,44 au lieu de multiplier. Le produit 0,6 × 0,14 = 0,084 suit l'autre chemin, celui des vélos classiques.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une station loue des vélos électriques (40 % du parc) et des vélos classiques (60 %). Lors d'une location, un incident survient avec la probabilité 0,04 pour un vélo électrique et 0,14 pour un vélo classique. On choisit une location au hasard ; E est l'événement « le vélo est électrique » et I l'événement « un incident survient ». Quelle est la probabilité p(I) qu'un incident survienne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,09",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "b",
+          "text": "0,1"
+        },
+        {
+          "id": "c",
+          "text": "0,18"
+        },
+        {
+          "id": "d",
+          "text": "0,532"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E et son contraire forment une partition ; par la formule des probabilités totales, p(I) = 0,4 × 0,04 + 0,6 × 0,14 = 0,1 ✓. Le piège classique est de faire la moyenne simple (0,04 + 0,14)/2 = 0,09, comme si les deux types de vélos étaient également représentés, ou d'additionner les deux probabilités conditionnelles (0,18) sans les pondérer. Prendre 0,86 au lieu de 0,14 sur la seconde branche donne 0,532.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une station loue des vélos électriques (40 % du parc) et des vélos classiques ; une location de vélo électrique connaît un incident avec la probabilité 0,04. On admet qu'une location prise au hasard connaît un incident avec la probabilité 0,1. Sachant qu'un incident est survenu lors d'une location, quelle est la probabilité que le vélo soit électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,04"
+        },
+        {
+          "id": "b",
+          "text": "0,16"
+        },
+        {
+          "id": "c",
+          "text": "0,4"
+        },
+        {
+          "id": "d",
+          "text": "0,84"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On remonte de l'effet à la cause : p(E/I) = p(E ∩ I)/p(I) = (0,4 × 0,04)/0,1 = 0,16 ✓. Contrôle : 0,16 × 0,1 = 0,4 × 0,04 ✓. Le piège classique est de confondre p(E/I) avec p(I/E) = 0,04. Répondre 0,4 revient à ignorer l'information « un incident est survenu », et 0,84 = 1 − 0,16 est la probabilité que le vélo soit classique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une station de vélos, chaque location donne lieu à un incident avec la probabilité 0,1, indépendamment des autres. Un abonné effectue 5 locations ; X est le nombre de locations avec incident. Que vaut p(X = 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,00729"
+        },
+        {
+          "id": "b",
+          "text": "0,03645"
+        },
+        {
+          "id": "c",
+          "text": "0,0729"
+        },
+        {
+          "id": "d",
+          "text": "0,081"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "X compte les succès de 5 épreuves identiques et indépendantes de probabilité 0,1 : X suit B(5 ; 0,1). Donc p(X = 2) = C_5^2 × 0,1² × 0,9³ = 10 × 0,01 × 0,729 = 0,0729 ✓. Le piège classique est d'oublier le coefficient C_5^2 = 10, qui compte les places possibles des deux incidents (on trouve 0,00729), ou de le remplacer par C_5^1 = 5 (on trouve 0,03645). Écrire 0,9² au lieu de 0,9³ oublie qu'il reste 5 − 2 = 3 échecs (on trouve 0,081).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une station de vélos, chaque location donne lieu à un incident avec la probabilité 0,1, indépendamment des autres. Un abonné effectue 5 locations. Quelle est la probabilité qu'au moins une de ses locations connaisse un incident ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,32805"
+        },
+        {
+          "id": "b",
+          "text": "0,40951"
+        },
+        {
+          "id": "c",
+          "text": "0,59049"
+        },
+        {
+          "id": "d",
+          "text": "0,99999"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le contraire de « au moins un incident » est « aucun incident sur les 5 locations », de probabilité 0,9⁵ = 0,59049 par indépendance. La probabilité cherchée vaut 1 − 0,59049 = 0,40951 ✓. Le piège classique est de mal traduire « au moins un » : 0,59049 est la probabilité de n'avoir aucun incident, 5 × 0,1 × 0,9⁴ = 0,32805 celle d'en avoir exactement un, et 1 − 0,1⁵ = 0,99999 prend pour contraire « les 5 locations ont un incident » au lieu de « aucune n'en a ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un abonné effectue 5 locations de vélo ; le nombre X de locations avec incident suit la loi binomiale B(5 ; 0,1). La station encaisse 4 dinars pour chaque location, et chaque incident lui coûte 15 dinars de réparation : son gain sur ces 5 locations est G = 20 − 15X. Quelle est l'espérance de G, en dinars ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5"
+        },
+        {
+          "id": "b",
+          "text": "10,5"
+        },
+        {
+          "id": "c",
+          "text": "12,5"
+        },
+        {
+          "id": "d",
+          "text": "18,5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par la loi binomiale, E(X) = np = 5 × 0,1 = 0,5. Par linéarité, E(G) = 20 − 15E(X) = 20 − 15 × 0,5 = 12,5 dinars ✓. Contrôle par location : le gain moyen d'une location vaut 4 − 15 × 0,1 = 2,5 dinars, et 5 × 2,5 = 12,5 ✓. Le piège classique est de remplacer E(X) par la probabilité p = 0,1 (on trouve 18,5), ou de s'arrêter au gain d'une seule location (2,5). Retirer en plus le prix de la location pour chaque incident compte la perte deux fois (on trouve 10,5).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À la station, le temps d'attente T, en minutes, avant qu'un vélo soit rapporté suit une loi exponentielle de paramètre λ. On observe que la probabilité d'attendre plus de 10 minutes vaut 0,25. Quelle est la valeur de λ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ln 4)/10"
+        },
+        {
+          "id": "b",
+          "text": "ln 4"
+        },
+        {
+          "id": "c",
+          "text": "(ln(4/3))/10"
+        },
+        {
+          "id": "d",
+          "text": "ln(4/3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(T > 10) = e^(−10λ) = 0,25, donc −10λ = ln 0,25 = −ln 4 et λ = (ln 4)/10 ≈ 0,139 ✓. Contrôle : e^(−10 × (ln 4)/10) = e^(−ln 4) = 1/4 ✓. Le piège classique est d'écrire 1 − e^(−10λ) = 0,25, c'est-à-dire de prendre 0,25 pour p(T ≤ 10) (on trouve (ln(4/3))/10), ou d'oublier de diviser par 10 (on trouve ln 4, ou ln(4/3) si l'on cumule les deux erreurs).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À la station, le temps d'attente T, en minutes, avant qu'un vélo soit rapporté suit la loi exponentielle de paramètre λ = (ln 4)/10. Quelle est la probabilité que l'attente dure entre 10 et 20 minutes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/64"
+        },
+        {
+          "id": "b",
+          "text": "3/16"
+        },
+        {
+          "id": "c",
+          "text": "5/16"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p(10 ≤ T ≤ 20) = e^(−10λ) − e^(−20λ). Ici e^(−10λ) = e^(−ln 4) = 1/4 et e^(−20λ) = e^(−2 ln 4) = 1/16, donc la probabilité vaut 1/4 − 1/16 = 3/16 ✓. Le piège classique est de raisonner comme pour la loi uniforme, où seule la longueur 10 de l'intervalle compterait : p(T ≤ 10) = 3/4 n'est pas p(10 ≤ T ≤ 20). Additionner les deux exponentielles donne 5/16, et les multiplier donne 1/64.",
+      "difficulty": 3
+    }
+  ]
+}

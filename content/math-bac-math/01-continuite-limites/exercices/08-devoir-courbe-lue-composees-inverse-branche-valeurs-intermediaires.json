@@ -1,0 +1,180 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : courbe lue d'une fonction croissante, composées, inverse prolongé, branche infinie et valeurs intermédiaires",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. On pose g(x) = f(1/x) pour x > 0. Quelles sont les limites de g en 0⁺ et en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 0⁺ : −∞ ; en +∞ : 2"
+        },
+        {
+          "id": "b",
+          "text": "En 0⁺ : 2 ; en +∞ : −∞"
+        },
+        {
+          "id": "c",
+          "text": "En 0⁺ : +∞ ; en +∞ : −∞"
+        },
+        {
+          "id": "d",
+          "text": "En 0⁺ : 2 ; en +∞ : 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On pose t = 1/x. Quand x tend vers 0⁺, t tend vers +∞ et f(t) tend vers 2 : g(x) tend vers 2. Quand x tend vers +∞, t tend vers 0 par valeurs positives (t → 0⁺) et f(t) tend vers −∞ : g(x) tend vers −∞ ✓. Le piège classique : recopier les limites de f aux mêmes bornes sans composer (la borne 0⁺ de x devient +∞ pour t), reporter la limite de 1/x comme si c'était celle de g, ou s'arrêter à la limite intermédiaire 0 de 1/x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. Pour quelles valeurs du réel m l'équation f(x) = m admet-elle une solution dans ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ≤ 2"
+        },
+        {
+          "id": "b",
+          "text": "−2 ≤ m ≤ 0"
+        },
+        {
+          "id": "c",
+          "text": "−2 ≤ m < 2"
+        },
+        {
+          "id": "d",
+          "text": "m < 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour m < 2, les limites de f en 0⁺ (−∞) et en +∞ (2) donnent deux réels a < b de ]0 ; +∞[ tels que f(a) < m < f(b) ; f étant continue sur [a ; b], le théorème des valeurs intermédiaires fournit une solution, unique par stricte monotonie. La valeur 2 n'est jamais prise, puisque la courbe reste au-dessous de la droite y = 2, et aucune valeur supérieure non plus : l'image de ]0 ; +∞[ par f est ]−∞ ; 2[, d'où la condition m < 2 ✓. Le piège classique : traiter la limite 2 comme une valeur atteinte, ou prendre le point A pour un minimum alors que f tend vers −∞ en 0⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. On pose φ(x) = 1/f(x) pour 0 < x < 1. Peut-on prolonger φ par continuité en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, en posant φ(0) = 1/2"
+        },
+        {
+          "id": "b",
+          "text": "Non, car f n'est pas définie en 0"
+        },
+        {
+          "id": "c",
+          "text": "Oui, en posant φ(0) = 0"
+        },
+        {
+          "id": "d",
+          "text": "Non, car φ(x) tend vers −∞ en 0⁺"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur ]0 ; 1[, f(x) < f(1) = 0, donc φ est bien définie. Quand x tend vers 0⁺, f(x) tend vers −∞, donc φ(x) = 1/f(x) tend vers 0 (l'inverse d'une quantité qui tend vers l'infini tend vers 0). Cette limite est finie : on prolonge φ par continuité en 0 en posant φ(0) = 0 ✓. Le piège classique : attribuer à φ la limite −∞ de f, prendre l'inverse de la limite de f en +∞ au lieu de celle en 0⁺, ou croire qu'une fonction non définie en un point ne se prolonge jamais — c'est justement le rôle du prolongement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. On pose h(x) = x + f(x) pour x > 0, de courbe 𝒞. Quelle description de la branche infinie de 𝒞 en +∞ est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Asymptote y = x + 2, avec 𝒞 au-dessus de cette droite"
+        },
+        {
+          "id": "b",
+          "text": "Asymptote y = x + 2, avec 𝒞 au-dessous de cette droite"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote y = 2, avec 𝒞 au-dessous de cette droite"
+        },
+        {
+          "id": "d",
+          "text": "Asymptote y = x, avec 𝒞 située au-dessus de cette droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "h(x) − (x + 2) = f(x) − 2, qui tend vers 0 quand x tend vers +∞ : la droite d'équation y = x + 2 est asymptote oblique à 𝒞 en +∞. De plus f(x) − 2 < 0 pour tout x > 0, puisque la courbe de f reste au-dessous de la droite y = 2 : 𝒞 est au-dessous de cette asymptote ✓. Le piège classique : négliger f(x) parce qu'elle reste bornée (on perd la constante 2 et l'on garde y = x), lire le signe de f(x) − 2 à l'envers, ou reprendre pour h l'asymptote horizontale de f alors que h(x) tend vers +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. On pose ψ(x) = 1/f(1 − 1/x) pour x > 1. Quelle est la limite de ψ(x) quand x tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "0",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Posons t = 1 − 1/x. Quand x tend vers +∞, t tend vers 1 par valeurs inférieures (t → 1⁻), car 1/x > 0. Comme f est continue en 1, f(t) tend vers f(1) = 0 ; et pour 0 < t < 1, f(t) < f(1) = 0 par stricte croissance : f(t) tend vers 0 par valeurs négatives. Donc ψ(x) = 1/f(t) tend vers −∞ ✓. Le piège classique : composer sans regarder de quel côté t approche 1 (en croyant f(t) positive, on trouve +∞) ; s'arrêter à la limite intermédiaire 0 de f(t) ; ou reprendre la limite de 1/f en +∞ parce que x tend vers +∞.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. On pose h(x) = x + f(x) pour x > 0. Que peut-on affirmer de l'équation h(x) = 0 sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle admet une unique solution α, et 0 < α < 1/2"
+        },
+        {
+          "id": "b",
+          "text": "Elle n'admet aucune solution, car h(1/2) et h(1) sont de même signe"
+        },
+        {
+          "id": "c",
+          "text": "Elle admet une unique solution α, et 1/2 < α < 1"
+        },
+        {
+          "id": "d",
+          "text": "Elle admet une unique solution α, à savoir α = 1, car f(1) = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h est continue et strictement croissante sur ]0 ; +∞[, comme somme de x ↦ x et de f, toutes deux strictement croissantes. Avec les points lus, h(1/2) = 1/2 + (−2) = −3/2 < 0 et h(1) = 1 + 0 = 1 > 0 : par le corollaire du théorème des valeurs intermédiaires, l'équation h(x) = 0 admet une unique solution α dans ]1/2 ; 1[, et aucune ailleurs puisque h est strictement croissante ✓. Le piège classique : lire l'ordonnée de A avec le mauvais signe (h(1/2) paraît alors positif, et la solution glisse vers ]0 ; 1/2[, ou disparaît si l'on oublie que h tend vers −∞ en 0⁺), ou confondre l'équation h(x) = 0 avec f(x) = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur ]0 ; +∞[. Sa courbe montre que f(x) tend vers −∞ quand x tend vers 0⁺, qu'elle passe par les points A(1/2 ; −2) et B(1 ; 0), et que f(x) tend vers 2 quand x tend vers +∞, la courbe restant au-dessous de la droite d'équation y = 2. On note α l'unique solution dans ]0 ; +∞[ de l'équation x + f(x) = 0, et l'on admet que 0 < α < 1. Pour x ≠ 1, on pose φ(x) = 1/f(x). Quelle affirmation sur φ(α) est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ(α) = 1/α, et φ(α) > 1"
+        },
+        {
+          "id": "b",
+          "text": "φ(α) = −1/α, et −1 < φ(α) < 0",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "c",
+          "text": "φ(α) = −α, et −1 < φ(α) < 0"
+        },
+        {
+          "id": "d",
+          "text": "φ(α) = −1/α, et φ(α) < −1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Comme α + f(α) = 0, on a f(α) = −α, d'où φ(α) = 1/f(α) = −1/α. Puisque 0 < α < 1, le passage à l'inverse de deux nombres strictement positifs renverse l'ordre : 1/α > 1, donc −1/α < −1, soit φ(α) < −1 ✓. Le piège classique : garder l'ordre en passant à l'inverse (on croit 1/α < 1 et l'on place φ(α) entre −1 et 0), perdre le signe moins de f(α), ou oublier d'inverser.",
+      "difficulty": 3
+    }
+  ]
+}

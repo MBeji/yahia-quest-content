@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : réciproque de la cotangente, fonction à radical et somme encadrée par les accroissements finis",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Sur I = ]0 ; π[, on définit la fonction cotangente c par c(x) = cos x/sin x. Quel est le sens de variation de c sur I, et sur quel intervalle c réalise-t-elle une bijection de I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c est strictement décroissante sur I et réalise une bijection de I sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "c est strictement croissante sur I et réalise une bijection de I sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "c est strictement décroissante sur I et réalise une bijection de I sur ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "c est strictement décroissante sur I et réalise une bijection de I sur ]−1 ; 1["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "c′(x) = (−sin x × sin x − cos x × cos x)/sin²x = −1/sin²x < 0 sur I : c est continue et strictement décroissante. Quand x → 0⁺, cos x → 1 et sin x → 0⁺, donc c(x) → +∞ ; quand x → π⁻, cos x → −1 et sin x → 0⁺, donc c(x) → −∞. Ainsi c(I) = ]−∞ ; +∞[ = ℝ ✓. Piège classique : se tromper de signe dans la dérivée du quotient (on croit c croissante), oublier que cos x est négatif près de π (on trouve ]0 ; +∞[), ou prêter à c les valeurs bornées du cosinus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[. Quelle est une équation de la tangente à la courbe de ψ au point d'abscisse √3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −(1/4)(x − √3) + π/6"
+        },
+        {
+          "id": "b",
+          "text": "y = −4(x − √3) + π/6"
+        },
+        {
+          "id": "c",
+          "text": "y = −(1/4)(x − √3) + π/3"
+        },
+        {
+          "id": "d",
+          "text": "y = (1/4)(x − √3) + π/6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "c(π/6) = (√3/2)/(1/2) = √3 avec π/6 ∈ ]0 ; π[, donc ψ(√3) = π/6. Comme c′(x) = −1/sin²x, c′(π/6) = −1/(1/4) = −4 ≠ 0 : ψ est dérivable en √3 et ψ′(√3) = 1/c′(π/6) = −1/4. La tangente a pour équation y = −(1/4)(x − √3) + π/6 ✓. Piège classique : prendre la pente de c au lieu de son inverse (−4), confondre cotangente et tangente (tan(π/3) = √3 conduirait à π/3), ou perdre le signe de la pente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[ ; on admet que ψ′(x) = −1/(1 + x²) pour tout réel x. On pose K(x) = ψ(x) + ψ(1/x) pour x > 0. Que vaut K(x) pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K(x) = 0"
+        },
+        {
+          "id": "b",
+          "text": "K(x) = π/4"
+        },
+        {
+          "id": "c",
+          "text": "K(x) = π/2"
+        },
+        {
+          "id": "d",
+          "text": "K(x) = π"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > 0, K′(x) = ψ′(x) + (−1/x²) × ψ′(1/x) = −1/(1 + x²) + (1/x²) × 1/(1 + 1/x²) = −1/(1 + x²) + 1/(x² + 1) = 0. Sur l'intervalle ]0 ; +∞[, le théorème des accroissements finis donne K(b) − K(a) = K′(γ)(b − a) = 0 : K est constante. Comme c(π/4) = 1, ψ(1) = π/4, et K(1) = 2ψ(1) = π/2 ✓. Piège classique : confondre « dérivée nulle » et « fonction nulle » (on répond 0), ou oublier que K(1) compte deux fois ψ(1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[ ; on admet que ψ′(x) = −1/(1 + x²) pour tout réel x. On pose F(x) = ψ(√x) pour x ≥ 0. Que vaut F′(x) pour x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F′(x) = −1/(2√x(1 + x))"
+        },
+        {
+          "id": "b",
+          "text": "F′(x) = −1/(1 + x)"
+        },
+        {
+          "id": "c",
+          "text": "F′(x) = −1/(2√x(1 + x²))"
+        },
+        {
+          "id": "d",
+          "text": "F′(x) = 1/(2√x(1 + x))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur ]0 ; +∞[, x ↦ √x est dérivable de dérivée 1/(2√x), et ψ est dérivable sur ℝ. Par la dérivée d'une composée, F′(x) = (1/(2√x)) × ψ′(√x) = (1/(2√x)) × (−1/(1 + (√x)²)) = −1/(2√x(1 + x)) ✓. Piège classique : oublier la dérivée intérieure 1/(2√x), écrire (√x)² = x² au lieu de x, ou perdre le signe de ψ′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La cotangente c : x ↦ cos x/sin x réalise une bijection de ]0 ; π[ sur ℝ ; sa réciproque ψ prend donc ses valeurs dans ]0 ; π[, et l'on admet que ψ′(t) = −1/(1 + t²) pour tout réel t. En étudiant la fonction x ↦ ψ(x) + ψ(1/x) sur l'intervalle ]−∞ ; 0[, que vaut la somme ψ(−2) + ψ(−1/2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/2"
+        },
+        {
+          "id": "b",
+          "text": "π/2"
+        },
+        {
+          "id": "c",
+          "text": "π"
+        },
+        {
+          "id": "d",
+          "text": "3π/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Posons K(x) = ψ(x) + ψ(1/x) pour x < 0. Alors K′(x) = −1/(1 + x²) + (−1/x²) × (−1/(1 + 1/x²)) = −1/(1 + x²) + 1/(x² + 1) = 0 : K est constante sur l'intervalle ]−∞ ; 0[ (accroissements finis), mais rien ne dit que cette constante soit celle de ]0 ; +∞[, car ℝ* n'est pas un intervalle. Comme c(3π/4) = (−√2/2)/(√2/2) = −1, ψ(−1) = 3π/4, donc ψ(−2) + ψ(−1/2) = K(−2) = K(−1) = 2ψ(−1) = 3π/2 ✓. Piège classique : reprendre la constante obtenue pour x > 0 en croyant qu'une dérivée nulle sur ℝ* suffit ; ou croire la somme impaire en x et changer son signe, alors que ψ prend ses valeurs dans ]0 ; π[, ce qui rend la somme positive.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[ ; on admet que ψ(0) = π/2 et que ψ′(x) = −1/(1 + x²) pour tout réel x. On pose F(x) = ψ(√x) pour x ≥ 0. La fonction F est-elle dérivable à droite en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : F est la composée de x ↦ √x et de ψ, deux fonctions continues et dérivables, donc F est dérivable à droite en 0"
+        },
+        {
+          "id": "b",
+          "text": "Non : le taux (F(x) − F(0))/x tend vers −∞ quand x → 0⁺, et la courbe de F a en (0 ; π/2) une demi-tangente verticale"
+        },
+        {
+          "id": "c",
+          "text": "Oui : le taux (F(x) − F(0))/x tend vers ψ′(0) = −1 quand x → 0⁺, et la courbe de F a en (0 ; π/2) une demi-tangente de pente −1"
+        },
+        {
+          "id": "d",
+          "text": "Non : F n'est pas continue à droite en 0, puisque la fonction x ↦ √x n'est pas dérivable à droite en 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour x > 0, (F(x) − F(0))/x = [(ψ(√x) − ψ(0))/(√x − 0)] × 1/√x. Quand x → 0⁺, t = √x → 0⁺ et le premier facteur, (ψ(t) − ψ(0))/t, tend vers ψ′(0) = −1 (définition du nombre dérivé de ψ en 0), tandis que 1/√x → +∞. Le produit tend vers −∞ : F n'est pas dérivable à droite en 0, et sa courbe admet en (0 ; π/2) une demi-tangente verticale ✓. F y est pourtant continue (composée de fonctions continues). Piège classique : conclure « composée de fonctions dérivables » sans examiner le point 0, où x ↦ √x n'est pas dérivable ; ou oublier le facteur 1/√x en écrivant le taux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[ ; on admet que ψ′(x) = −1/(1 + x²) pour tout réel x. Pour deux réels a et b tels que 0 ≤ a < b, quel encadrement l'inégalité des accroissements finis appliquée à ψ sur [a ; b] donne-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(b − a)/(1 + b²) ≤ ψ(a) − ψ(b) ≤ (b − a)/(1 + a²)"
+        },
+        {
+          "id": "b",
+          "text": "(b − a)/(1 + a²) ≤ ψ(a) − ψ(b) ≤ (b − a)/(1 + b²)"
+        },
+        {
+          "id": "c",
+          "text": "(b − a)/(1 + b²) ≤ ψ(b) − ψ(a) ≤ (b − a)/(1 + a²)"
+        },
+        {
+          "id": "d",
+          "text": "(b − a)(1 + a²) ≤ ψ(a) − ψ(b) ≤ (b − a)(1 + b²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour t ∈ [a ; b] ⊂ [0 ; +∞[, on a a² ≤ t² ≤ b², donc 1/(1 + b²) ≤ 1/(1 + t²) ≤ 1/(1 + a²), soit −1/(1 + a²) ≤ ψ′(t) ≤ −1/(1 + b²). L'inégalité des accroissements finis sur [a ; b] donne −(b − a)/(1 + a²) ≤ ψ(b) − ψ(a) ≤ −(b − a)/(1 + b²), et en multipliant par −1 : (b − a)/(1 + b²) ≤ ψ(a) − ψ(b) ≤ (b − a)/(1 + a²) ✓. Piège classique : oublier que ψ′ est négative (ψ(b) − ψ(a) est négatif), échanger les bornes en oubliant que t ↦ 1/(1 + t²) décroît sur [0 ; +∞[, ou utiliser la dérivée de c, −(1 + c²), au lieu de celle de ψ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[ ; on admet que ψ(0) = π/2, ψ(1) = π/4 et ψ′(x) = −1/(1 + x²) pour tout réel x. Pour n ≥ 1, on pose Sₙ = n/(n² + 1²) + n/(n² + 2²) + … + n/(n² + n²). En appliquant l'inégalité des accroissements finis à ψ sur chaque intervalle [(k − 1)/n ; k/n], pour k de 1 à n, quelle est la limite de la suite (Sₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "π/4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "π/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec a = (k − 1)/n et b = k/n, on a b − a = 1/n et (1/n)/(1 + k²/n²) = n/(n² + k²) ; l'encadrement des accroissements finis donne n/(n² + k²) ≤ ψ((k − 1)/n) − ψ(k/n) ≤ n/(n² + (k − 1)²). En sommant de k = 1 à n, les termes en ψ se télescopent : Sₙ ≤ ψ(0) − ψ(1) = π/2 − π/4 = π/4, et π/4 ≤ n/(n² + 0²) + … + n/(n² + (n − 1)²) = Sₙ + 1/n − 1/(2n) = Sₙ + 1/(2n). Ainsi π/4 − 1/(2n) ≤ Sₙ ≤ π/4, et par le théorème des gendarmes, lim Sₙ = π/4 ✓. Piège classique : croire que Sₙ tend vers 0 parce que chaque terme tend vers 0 (il y en a n), conclure 1 parce que chaque terme est au plus 1/n, ou ne garder que ψ(0) = π/2 en oubliant ψ(1).",
+      "difficulty": 3
+    }
+  ]
+}

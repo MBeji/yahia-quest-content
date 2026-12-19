@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : lecture d'une courbe, fonction de dérivée donnée et suite définie par une équation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur [0 ; +∞[ ; sa courbe C_f coupe l'axe des ordonnées au point (0 ; −4), coupe l'axe des abscisses au seul point (1 ; 0) et monte vers +∞ quand x tend vers +∞. On considère la fonction F, dérivable sur [0 ; +∞[, telle que F′ = f et F(0) = 0. Quel est le sens de variation de F sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F est strictement décroissante sur [0 ; 1], puis strictement croissante sur [1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "F est strictement croissante sur [0 ; +∞[, car f est strictement croissante sur [0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "F est strictement croissante sur [0 ; 1], puis strictement décroissante sur [1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "F est strictement décroissante sur [0 ; +∞[, car f(0) = −4 est un nombre négatif"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le sens de variation de F se lit sur le signe de F′ = f, pas sur les variations de f. Sur la courbe : C_f est au-dessous de l'axe des abscisses pour 0 ≤ x < 1, donc f(x) < 0 ; f(1) = 0 ; C_f est au-dessus pour x > 1, donc f(x) > 0. Comme f ne s'annule qu'en 1, F est strictement décroissante sur [0 ; 1] puis strictement croissante sur [1 ; +∞[ ✓. Piège classique : recopier le sens de variation de f (« f croît, donc F croît ») au lieu de lire son signe ; ou ne regarder que le signe de f en 0, qui ne vaut que sur [0 ; 1[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est continue et strictement croissante sur [0 ; +∞[ ; sa courbe C_f coupe l'axe des ordonnées au point (0 ; −4), coupe l'axe des abscisses au seul point (1 ; 0) et monte vers +∞ quand x tend vers +∞. On considère la fonction F, dérivable sur [0 ; +∞[, telle que F′ = f et F(0) = 0. Quelle est une équation de la tangente à la courbe de F au point d'abscisse 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −4x"
+        },
+        {
+          "id": "b",
+          "text": "y = −4"
+        },
+        {
+          "id": "c",
+          "text": "y = −4x − 4"
+        },
+        {
+          "id": "d",
+          "text": "y = 4x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tangente à la courbe de F au point d'abscisse 0 a pour équation y = F′(0)(x − 0) + F(0). Ici F′(0) = f(0) = −4, lu à l'intersection de C_f avec l'axe des ordonnées, et F(0) = 0 : d'où y = −4x ✓. Piège classique : prendre f(0) = −4 pour l'ordonnée du point de contact (on écrit y = −4 ou y = −4x − 4), alors que −4 est la pente de la tangente et que F(0) vaut 0 ; ou perdre le signe de la pente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. Quelle est la plus petite valeur prise par F lorsque x parcourt [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4"
+        },
+        {
+          "id": "b",
+          "text": "−9/4"
+        },
+        {
+          "id": "c",
+          "text": "−3/4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction x ↦ x⁴/4 + 3x²/2 − 4x a pour dérivée x³ + 3x − 4 = f(x) et vaut 0 en 0 : c'est F. Comme f est négative sur [0 ; 1[ et positive sur ]1 ; +∞[, F atteint son minimum en 1 : F(1) = 1/4 + 3/2 − 4 = −9/4 ✓. Piège classique : donner le minimum de f, f(0) = −4, au lieu de celui de F ; ou se tromper en cherchant F (x⁴/4 + 3x² − 4x donne −3/4 en 1, x⁴ + 3x² − 4x donne 0) — dériver la fonction trouvée permet de la contrôler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On admet que l'équation F(x) = 0 admet une unique solution α dans ]0 ; +∞[. Quel encadrement de α est exact ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,6 < α < 1,7"
+        },
+        {
+          "id": "b",
+          "text": "1,7 < α < 1,8"
+        },
+        {
+          "id": "c",
+          "text": "1,8 < α < 1,9"
+        },
+        {
+          "id": "d",
+          "text": "2,1 < α < 2,2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a F(x) = x⁴/4 + 3x²/2 − 4x = (x/4)(x³ + 6x − 16) ; pour x > 0, F(x) a le signe de x³ + 6x − 16, expression strictement croissante. Or 1,7³ + 6 × 1,7 − 16 = 4,913 + 10,2 − 16 = −0,887 < 0 et 1,8³ + 6 × 1,8 − 16 = 5,832 + 10,8 − 16 = 0,632 > 0. Donc F(1,7) < 0 < F(1,8), et 1,7 < α < 1,8 ✓. Piège classique : mal factoriser par x/4 (écrire x³ + 3x − 16, qui change de signe entre 2,1 et 2,2), ou se tromper de signe en évaluant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. Pour un entier n ≥ 1, combien de solutions l'équation F(x) = −9/4 + 1/n admet-elle dans [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule, située dans l'intervalle ouvert ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "Deux, l'une dans ]0 ; 1[ et l'autre dans ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "Une seule, dans ]0 ; 1[, où F est décroissante"
+        },
+        {
+          "id": "d",
+          "text": "Aucune, car −9/4 + 1/n est strictement négatif"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Posons c = −9/4 + 1/n ; pour n ≥ 1, on a −9/4 < c ≤ −5/4 < 0. Sur [0 ; 1], F est continue et strictement décroissante de F(0) = 0 à F(1) = −9/4 : comme c ∈ ]−9/4 ; 0[, l'équation F(x) = c y a une unique solution, dans ]0 ; 1[. Sur [1 ; +∞[, F est continue et strictement croissante de −9/4 à +∞ (le terme x⁴/4 l'emporte) : une unique solution, dans ]1 ; +∞[. Au total, deux solutions ✓. Piège classique : n'étudier qu'une des deux branches de la courbe de F ; ou croire qu'une valeur négative ne peut pas être atteinte, alors que F prend toutes les valeurs de [−9/4 ; 0] sur [0 ; 1].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. Pour n ≥ 1, on note uₙ l'unique solution dans [1 ; +∞[ de l'équation F(x) = −9/4 + 1/n. Quel est le sens de variation de la suite (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) est strictement décroissante, car F(uₙ₊₁) < F(uₙ) et F est strictement croissante sur [1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) est strictement croissante, car F(uₙ₊₁) < F(uₙ) et F est strictement croissante sur [1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) est strictement croissante, car son indice n augmente et le second membre −9/4 + 1/n varie avec n"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) est strictement décroissante, car F est strictement décroissante sur l'intervalle [0 ; 1]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme 1/(n + 1) < 1/n, on a F(uₙ₊₁) = −9/4 + 1/(n + 1) < −9/4 + 1/n = F(uₙ). Sur [1 ; +∞[, F est strictement croissante : elle range les antécédents dans le même ordre que les images, donc uₙ₊₁ < uₙ, et (uₙ) est strictement décroissante ✓. Piège classique : inverser l'ordre en oubliant le sens de variation de F sur [1 ; +∞[, ou conclure « croissante » parce que n augmente ; quant à la décroissance de F sur [0 ; 1], elle ne dit rien des uₙ, qui sont tous dans [1 ; +∞[.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On note α l'unique solution de F(x) = 0 dans ]0 ; +∞[ et, pour n ≥ 1, uₙ l'unique solution dans [1 ; +∞[ de F(x) = −9/4 + 1/n. Où se situe uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ ∈ ]1 ; α[ pour tout n ≥ 1"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ∈ ]α ; +∞[ pour tout n ≥ 1"
+        },
+        {
+          "id": "c",
+          "text": "uₙ ∈ ]1 ; α[ pour n ≥ 3, et uₙ ∈ ]α ; +∞[ pour n = 1 et n = 2"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = 1 pour tout n ≥ 1, car F atteint son minimum en 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour n ≥ 1, 0 < 1/n ≤ 1 < 9/4, donc F(1) = −9/4 < F(uₙ) = −9/4 + 1/n < 0 = F(α). Les nombres 1, uₙ et α sont dans [1 ; +∞[, où F est strictement croissante : l'ordre des images est celui des antécédents, d'où 1 < uₙ < α ✓. Piège classique : oublier que −9/4 + 1/n est négatif et placer uₙ après α ; résoudre de travers 1/n < 9/4 (on croit qu'il faut n ≥ 3) ; ou confondre le point où F est minimale avec les solutions de l'équation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On note α l'unique solution de F(x) = 0 dans ]0 ; +∞[ et, pour n ≥ 1, uₙ l'unique solution dans [1 ; +∞[ de l'équation F(x) = −9/4 + 1/n. On admet que (uₙ) converge vers un réel ℓ. Que vaut ℓ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ = −9/4"
+        },
+        {
+          "id": "b",
+          "text": "ℓ = 0"
+        },
+        {
+          "id": "c",
+          "text": "ℓ = 1"
+        },
+        {
+          "id": "d",
+          "text": "ℓ = α"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les uₙ sont dans [1 ; +∞[, donc ℓ ≥ 1. F est continue en ℓ, donc F(uₙ) tend vers F(ℓ) ; or F(uₙ) = −9/4 + 1/n tend vers −9/4. Donc F(ℓ) = −9/4 = F(1), et comme F est strictement croissante sur [1 ; +∞[, ℓ = 1 ✓. Piège classique : faire tendre 1/n vers 0 et croire que uₙ fait de même (ℓ = 0), oublier le terme −9/4 et résoudre F(ℓ) = 0 (ℓ = α), ou confondre la limite du second membre, −9/4, avec celle de la suite.",
+      "difficulty": 3
+    }
+  ]
+}

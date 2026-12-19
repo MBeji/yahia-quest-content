@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : nombres de Fermat, derniers chiffres et forme de leurs diviseurs premiers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. Quelle relation relie F_(n+1) − 1 à F_n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F_(n+1) − 1 = 2(F_n − 1)"
+        },
+        {
+          "id": "b",
+          "text": "F_(n+1) − 1 = (F_n − 1)²"
+        },
+        {
+          "id": "c",
+          "text": "F_(n+1) − 1 = F_n² − 1"
+        },
+        {
+          "id": "d",
+          "text": "F_(n+1) − 1 = (F_n − 1)^(n+1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a 2^(n+1) = 2 × 2ⁿ, donc 2^(2^(n+1)) = 2^(2 × 2ⁿ) = (2^(2ⁿ))². Ainsi F_(n+1) − 1 = (F_n − 1)². Contrôle avec n = 1 : F₁ = 5 et F₂ = 17, et 17 − 1 = 16 = (5 − 1)² ✓. Les pièges : doubler la puissance au lieu de doubler l'exposant (on obtient 2(F_n − 1)) ; élever F_n au carré en oubliant de retrancher 1 avant (F_n² − 1 = 24 pour n = 1, et non 16) ; confondre l'exposant 2^(n+1) avec n + 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. Quel est le chiffre des unités de F_n pour tout entier n ≥ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le chiffre des unités est le reste modulo 10. Pour n = 2, 2^(2²) = 16 ≡ 6 (mod 10). Si 2^(2ⁿ) ≡ 6 (mod 10), alors 2^(2^(n+1)) = (2^(2ⁿ))² ≡ 36 ≡ 6 (mod 10) : par récurrence, 2^(2ⁿ) se termine par 6 pour tout n ≥ 2, et F_n se termine par 7. Contrôle : F₂ = 17, F₃ = 257, F₄ = 65537 ✓. Les pièges : oublier le + 1 (on répond 6) ; lire la période 2, 4, 8, 6 des puissances de 2 en partant du mauvais rang, ce qui donne 2^(2ⁿ) ≡ 2 puis 3, ou ≡ 1 puis 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. On admet que, modulo 100, les nombres 2^(2ⁿ) valent 16, 56, 36, 96 pour n = 2, 3, 4, 5, puis que cette liste se répète avec la période 4 (car 96² ≡ 16). Quels sont les deux derniers chiffres de F_2027 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "37"
+        },
+        {
+          "id": "c",
+          "text": "57"
+        },
+        {
+          "id": "d",
+          "text": "97"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La liste commence à n = 2 : n ≡ 2 (mod 4) donne 16, n ≡ 3 donne 56, n ≡ 0 donne 36 et n ≡ 1 donne 96. Or 2027 = 4 × 506 + 3, donc 2027 ≡ 3 (mod 4) et 2^(2^2027) ≡ 56 (mod 100). Les deux derniers chiffres de F_2027 sont 57. Contrôle sur un petit rang de même classe : n = 3 donne F₃ = 257, qui se termine bien par 57 ✓. Le piège classique est d'indexer la liste à partir de 1 au lieu de n = 2 : le reste 3 désigne alors le troisième terme, 36, d'où 37 ; 97 vient d'une indexation à partir de 0 (le reste 3 désigne alors le quatrième terme, 96), et 17 d'un reste mal calculé (2027 ≡ 2 au lieu de 3 modulo 4).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. Soit p un nombre premier qui divise F_n, avec n ≥ 1. Pourquoi a-t-on 2^(p−1) ≡ 1 (mod p) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Car p est premier, et Fermat s'applique sans autre condition à la base 2"
+        },
+        {
+          "id": "b",
+          "text": "Car F_n est impair, donc p ≠ 2 et p ne divise pas 2 : Fermat s'applique"
+        },
+        {
+          "id": "c",
+          "text": "Car 2^(2ⁿ) ≡ −1 (mod p), donc 2^(p−1) ≡ (−1)^(p−1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "Car p ≡ 1 (mod 4), comme tout nombre premier qui divise un F_n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le théorème de Fermat exige que p soit premier ET ne divise pas la base 2, c'est-à-dire p ≠ 2. Or 2^(2ⁿ) est pair, donc F_n est impair, et 2 ne divise pas F_n : son diviseur premier p est impair, donc 2^(p−1) ≡ 1 (mod p). Contrôle avec n = 1 : p = 5 divise F₁ = 5, et 2⁴ = 16 ≡ 1 (mod 5) ✓. Le piège classique est d'oublier que p doit être impair, en appliquant Fermat sans vérifier que p ne divise pas 2. Remplacer 2 par −1 dans 2^(p−1) confond la base et la puissance 2^(2ⁿ), et invoquer p ≡ 1 (mod 4) utilise ce qu'on veut démontrer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. Soit p un nombre premier qui divise F_n. À quoi 2^(2^(n+1)) est-il congru modulo p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Comme p divise F_n, 2^(2ⁿ) ≡ −1 (mod p). Or 2^(2^(n+1)) = (2^(2ⁿ))², donc 2^(2^(n+1)) ≡ (−1)² = 1 (mod p). Contrôle avec n = 1 et p = 5 : 2^(2²) = 16 = 3 × 5 + 1 ≡ 1 (mod 5) ✓. Les pièges : oublier d'élever au carré (on garde −1) ; confondre « p divise 2^(2ⁿ) + 1 » avec « p divise 2^(2ⁿ) » (on répond 0) ; doubler la puissance au lieu de l'élever au carré, ce qui donne 2 × (−1) = −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. Soit p un nombre premier qui divise F_n, de sorte que 2^(2ⁿ) ≡ −1, 2^(2^(n+1)) ≡ 1 et 2^(p−1) ≡ 1 modulo p. On pose d = 2^(n+1) ∧ (p − 1) et l'on admet, grâce à une identité de Bézout, que 2^d ≡ 1 (mod p). Pourquoi d = 2^(n+1) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "d divise p − 1, qui est pair : d est donc pair, et il vaut alors 2^(n+1)"
+        },
+        {
+          "id": "b",
+          "text": "Sinon d = 2^k, k ≤ n, d'où 2^(2ⁿ) ≡ 1 ≡ −1 : absurde, p étant impair"
+        },
+        {
+          "id": "c",
+          "text": "Car 2^(n+1) et p − 1 sont premiers entre eux, d'où d = 2^(n+1)"
+        },
+        {
+          "id": "d",
+          "text": "d ≤ 2^(n+1), car d divise 2^(n+1) ; et d ≥ 2^(n+1), car 2^(n+1) ≡ 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "d divise 2^(n+1), donc d = 2^k avec 0 ≤ k ≤ n + 1. Si k ≤ n, d divise 2ⁿ et 2^(2ⁿ) = (2^d)^(2ⁿ/d) ≡ 1 (mod p) ; or 2^(2ⁿ) ≡ −1, donc p diviserait 2, impossible car p est impair. Ainsi k = n + 1 et d = 2^(n+1). Contrôle avec n = 1 et p = 5 : d = 4 ∧ 4 = 4 = 2² ✓. Le piège classique est d'oublier que p est impair : sans cela, 1 ≡ −1 n'est pas contradictoire (c'est vrai modulo 2). « d pair » ne suffit pas à le fixer, 2^(n+1) ∧ (p − 1) = 1 est faux (les deux sont pairs), et 2^(n+1) ≡ 1 confond l'exposant 2^(n+1) avec la puissance 2^(2^(n+1)).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. On admet que tout diviseur premier p de F_n vérifie p ≡ 1 (mod 2^(n+1)). D'après ce résultat, combien de nombres premiers p vérifiant p² ≤ 257 peuvent diviser F₃ = 257 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ici n = 3 : un diviseur premier de F₃ vérifie p ≡ 1 (mod 16). Les nombres premiers p tels que p² ≤ 257 sont 2, 3, 5, 7, 11 et 13, car 17² = 289 > 257 ; aucun n'est congru à 1 modulo 16. Il y en a donc 0, et 257, sans diviseur premier p avec p² ≤ 257, est premier. Contrôle : 17 = 16 + 1 est le plus petit premier ≡ 1 (mod 16), et 17² = 289 > 257 ✓. Les pièges : garder 17 en oubliant la borne p² ≤ 257 (réponse 1) ; ignorer le résultat et compter les premiers impairs 3, 5, 7, 11, 13 (réponse 5), ou tous les premiers jusqu'à 13, 2 compris, en oubliant qu'un diviseur de F₃ est impair (réponse 6).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. On admet que tout diviseur premier p de F_n vérifie p ≡ 1 (mod 2^(n+1)). Pour décider si F₄ = 65537 est premier, il suffit d'étudier ses diviseurs premiers p tels que p² ≤ 65537, c'est-à-dire p ≤ 256. Quels sont, d'après ce résultat, les seuls nombres premiers p ≤ 256 qui peuvent diviser F₄ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "97 et 193"
+        },
+        {
+          "id": "b",
+          "text": "2, 97 et 193"
+        },
+        {
+          "id": "c",
+          "text": "17, 97, 113, 193 et 241"
+        },
+        {
+          "id": "d",
+          "text": "33, 65, 97, 129, 161, 193 et 225"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ici n = 4 : il faut p ≡ 1 (mod 32). Les entiers ≡ 1 (mod 32) entre 2 et 256 sont 33, 65, 97, 129, 161, 193 et 225 ; parmi eux, 33 = 3 × 11, 65 = 5 × 13, 129 = 3 × 43, 161 = 7 × 23 et 225 = 15² ne sont pas premiers. Il ne reste que 97 et 193. Contrôle : 97 = 3 × 32 + 1 et 193 = 6 × 32 + 1 ✓, et tous deux sont premiers. Le piège classique est d'oublier qu'un diviseur de F₄ est impair et d'ajouter 2 ; prendre le module 2ⁿ = 16 au lieu de 2^(n+1) = 32 ajoute 17, 113 et 241 ; garder les entiers ≡ 1 (mod 32) sans tester leur primalité ajoute des nombres composés.",
+      "difficulty": 3
+    }
+  ]
+}

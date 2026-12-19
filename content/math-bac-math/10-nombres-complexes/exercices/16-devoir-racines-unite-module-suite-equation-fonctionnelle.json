@@ -1,0 +1,202 @@
+{
+  "title": "⚔️ Boss de devoir ⭐⭐⭐ : quatre questions indépendantes — racines de l'unité, module, suite complexe et équation fonctionnelle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit j = e^(i2π/3). Pour tout entier naturel n ≥ 1, on pose S_n = 1 + jⁿ + j²ⁿ. Que vaut S_n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S_n = 0 pour tout entier n ≥ 1"
+        },
+        {
+          "id": "b",
+          "text": "S_n = 3 si n est un multiple de 3, et S_n = 0 sinon"
+        },
+        {
+          "id": "c",
+          "text": "S_n = 3 si n est pair, et S_n = 0 sinon"
+        },
+        {
+          "id": "d",
+          "text": "S_n = 0 si n est un multiple de 3, et S_n = 3 dans les autres cas"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme j³ = e^(i2π) = 1, les puissances de j se répètent de 3 en 3 : jⁿ ne dépend que du reste de n dans la division par 3. Si n = 3p, jⁿ = (j³)ᵖ = 1 et j²ⁿ = 1, donc S_n = 3. Si n = 3p + 1, S_n = 1 + j + j² = 0. Si n = 3p + 2, jⁿ = j² et j²ⁿ = j⁴ = j, donc S_n = 1 + j² + j = 0. Ainsi S_n = 3 quand n est un multiple de 3, et S_n = 0 sinon ✓ (contrôle : S₃ = 1 + 1 + 1 = 3). Piège courant : appliquer 1 + j + j² = 0 à tous les n sans regarder le reste de n modulo 3 ; ou raisonner sur la parité de n, alors que la période des puissances de j est 3, et non 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit z un nombre complexe de module 1 et Z = (z − 1)²/z. Que peut-on affirmer de Z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Z est un réel positif ou nul"
+        },
+        {
+          "id": "b",
+          "text": "Z est un imaginaire pur"
+        },
+        {
+          "id": "c",
+          "text": "Z est un réel négatif ou nul"
+        },
+        {
+          "id": "d",
+          "text": "Z est un réel strictement négatif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On développe : Z = (z² − 2z + 1)/z = z − 2 + 1/z. Comme |z| = 1, z z̄ = 1, donc 1/z = z̄ et Z = z + z̄ − 2 = 2Re(z) − 2. C'est un réel, et Re(z) ≤ |z| = 1 donne Z ≤ 0 : Z est un réel négatif ou nul ✓, nul exactement pour z = 1. Contrôle : z = −1 donne Z = 4/(−1) = −4 = 2 × (−1) − 2. Pièges courants : développer (z − 1)² en z² + 2z + 1 (on trouve 2Re(z) + 2, positif) ; oublier le cas z = 1, où Z = 0 ; ou écrire (z − 1)² = z² − 1, ce qui donne z − z̄ = 2i Im(z), un imaginaire pur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On définit la suite de nombres complexes (z_n) par z₀ = 8 et, pour tout entier naturel n, z_(n+1) = ((1 + i)/2) × z_n. Quelle est l'expression de |z_n| en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|z_n| = 8 × n × √2/2"
+        },
+        {
+          "id": "b",
+          "text": "|z_n| = 8 × (1/2)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "|z_n| = 8 × (√2)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "|z_n| = 8 × (√2/2)ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le module d'un produit est le produit des modules : |z_(n+1)| = |(1 + i)/2| × |z_n|, avec |(1 + i)/2| = |1 + i|/2 = √2/2. La suite réelle (|z_n|) est donc géométrique, de raison √2/2 et de premier terme |z₀| = 8 : |z_n| = 8 × (√2/2)ⁿ ✓. Contrôle : z₁ = 4 + 4i, de module 4√2 = 8 × √2/2. Pièges courants : prendre 1/2 pour module de (1 + i)/2, en oubliant que |1 + i| = √2 ; oublier de diviser par 2 (on trouve 8 × (√2)ⁿ) ; ou croire que le module d'une puissance se multiplie par l'exposant (on trouve 8 × n × √2/2 = 4n√2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g une fonction définie sur [0 ; +∞[ telle que, pour tout nombre complexe z, g(|z²|) = g(|z|). Laquelle de ces égalités est vraie pour tout réel t > 0 et tout entier n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(t) = g(t^(1/2ⁿ))"
+        },
+        {
+          "id": "b",
+          "text": "g(t) = g(t/2ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "g(t) = g(t^(1/(2n)))"
+        },
+        {
+          "id": "d",
+          "text": "g(t) = g(t^(2n))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour tout réel s ≥ 0, on choisit z = s : |z²| = |z|² = s², donc g(s²) = g(s). Le carré de t^(1/2^(k+1)) est t^(1/2^k) ; l'égalité appliquée à s = t^(1/2^(k+1)) donne donc g(t^(1/2^k)) = g(t^(1/2^(k+1))). De proche en proche (récurrence sur n) : g(t) = g(t^(1/2)) = g(t^(1/4)) = … = g(t^(1/2ⁿ)) ✓. Pièges courants : écrire |z²| = 2|z| (on obtient g(2s) = g(s), puis g(t) = g(t/2ⁿ)) ; ou confondre 2ⁿ et 2n : pour n = 3, l'exposant 1/6 n'est pas une puissance de 1/2 et rien ne relie g(t) à g(t^(1/6)) ; de même, t⁶ ne s'obtient pas à partir de t par des élévations au carré successives.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit j = e^(i2π/3) et n un entier naturel. Que vaut (1 + j)^(3n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "(−1)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "iⁿ"
+        },
+        {
+          "id": "d",
+          "text": "(−8)ⁿ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On calcule 1 + j = 1 − 1/2 + i√3/2 = 1/2 + i√3/2 = e^(iπ/3) : module 1, argument π/3. Donc (1 + j)^(3n) = e^(i3nπ/3) = e^(inπ) = (−1)ⁿ ✓. Contrôle pour n = 1 : (1 + j)³ = e^(iπ) = −1. Pièges courants : additionner les modules (|1 + j| = 2 au lieu de 1, d'où 8ⁿ(−1)ⁿ = (−8)ⁿ) ; écrire 1 + j = j² en perdant le signe de −j² (on trouve 1) ; ou diviser l'argument une fois de trop par 2 (argument π/6, d'où e^(inπ/2) = iⁿ).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des nombres complexes z non nuls qui vérifient |z| = |1/z| = |1 − z| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{e^(iπ/6) ; e^(i5π/6)}"
+        },
+        {
+          "id": "b",
+          "text": "{e^(i2π/3) ; e^(−i2π/3)}"
+        },
+        {
+          "id": "c",
+          "text": "{e^(iπ/3)}"
+        },
+        {
+          "id": "d",
+          "text": "{e^(iπ/3) ; e^(−iπ/3)}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De |z| = |1/z| = 1/|z| on tire |z|² = 1, soit |z| = 1. La condition restante s'écrit |1 − z| = 1, et |1 − z|² = (1 − z)(1 − z̄) = 1 − (z + z̄) + z z̄ = 2 − 2Re(z). Donc 2 − 2Re(z) = 1 et Re(z) = 1/2. Avec z = e^(iθ), cos θ = 1/2, d'où θ ≡ π/3 ou θ ≡ −π/3 [2π] : l'ensemble est {e^(iπ/3) ; e^(−iπ/3)} ✓. Contrôle : 1 − e^(iπ/3) = 1/2 − i√3/2, de module 1. Pièges courants : ne garder que la solution de partie imaginaire positive ; lire |1 − z| comme la distance au point d'affixe −1 (on trouve Re(z) = −1/2) ; ou résoudre sin θ = 1/2 au lieu de cos θ = 1/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose w_n = ((3 + 4i)/6)ⁿ et x_n = Re(w_n). On note θ un argument de 3 + 4i. Quelle est la nature de la suite réelle (x_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Divergente, car cos(nθ) n'a pas de limite"
+        },
+        {
+          "id": "b",
+          "text": "Convergente vers 0, car |x_n| ≤ |w_n| → 0"
+        },
+        {
+          "id": "c",
+          "text": "Convergente vers 0, car géométrique de raison 1/2"
+        },
+        {
+          "id": "d",
+          "text": "Divergente, car x_n change de signe sans fin"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a |(3 + 4i)/6| = 5/6, donc |w_n| = (5/6)ⁿ : suite géométrique de raison 5/6, comprise entre 0 et 1, qui tend vers 0. Une partie réelle est majorée en valeur absolue par le module : −|w_n| ≤ x_n ≤ |w_n|. Les deux bornes tendent vers 0, donc (x_n) converge vers 0 par encadrement ✓. Précisément, x_n = (5/6)ⁿ cos(nθ) : le facteur cos(nθ) n'a pas de limite, mais il reste compris entre −1 et 1 et il est multiplié par une suite qui tend vers 0. Pièges courants : conclure à la divergence parce qu'un facteur oscille, ou parce que la suite change de signe (une suite peut changer de signe et tendre vers 0) ; ou croire que Re(wⁿ) = (Re w)ⁿ : x₂ = Re((−7 + 24i)/36) = −7/36, et non (1/2)² = 1/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g une fonction définie sur [0 ; +∞[ telle que g(t²) = g(t) pour tout réel t ≥ 0. Parmi ces hypothèses supplémentaires, laquelle permet de conclure que g est constante sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est continue en 0"
+        },
+        {
+          "id": "b",
+          "text": "g est bornée sur ]0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "g est continue en 1"
+        },
+        {
+          "id": "d",
+          "text": "g(0) = g(1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Soit t > 0. On définit s₀ = t et s_(k+1) = √(s_k) : l'égalité de l'énoncé appliquée à s_(k+1) donne g(s_k) = g(s_(k+1)), donc la suite (g(s_k)) est constante, égale à g(t). Or s_k = e^((ln t)/2^k) tend vers e⁰ = 1. Si g est continue en 1, on peut passer à la limite : g(s_k) tend vers g(1), d'où g(t) = g(1) ✓ — g est constante sur ]0 ; +∞[. Sans continuité au point limite 1, ce passage est interdit, et les trois autres hypothèses ne suffisent pas : la fonction égale à 0 sur [0 ; 1] et à 1 sur ]1 ; +∞[ vérifie g(t²) = g(t) (t et t² sont du même côté de 1), elle est continue en 0, bornée, vérifie g(0) = g(1), et n'est pas constante. Piège courant : écrire « s_k tend vers 1, donc g(s_k) tend vers g(1) » sans invoquer la continuité de g en 1 — et c'est bien en 1, la limite de (s_k), qu'elle est nécessaire, pas en 0.",
+      "difficulty": 3
+    }
+  ]
+}

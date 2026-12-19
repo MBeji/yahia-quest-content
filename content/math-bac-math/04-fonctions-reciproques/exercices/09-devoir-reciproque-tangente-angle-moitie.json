@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : réciproque de la tangente, sinus de l'angle double et dérivabilité aux bornes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Soit t la restriction de la fonction tangente à l'intervalle I = ]−π/2 ; π/2[. Sur quel intervalle J la fonction t réalise-t-elle une bijection de I sur J ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J = ]−1 ; 1["
+        },
+        {
+          "id": "b",
+          "text": "J = ]0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "J = ℝ"
+        },
+        {
+          "id": "d",
+          "text": "J = ]−π/2 ; π/2["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "t est dérivable sur I, de dérivée t′(x) = 1 + tan²x > 0 : elle est continue et strictement croissante, donc bijective de I sur t(I). Aux bornes, tan x tend vers −∞ quand x → −π/2⁺ et vers +∞ quand x → π/2⁻, donc t(I) = ]−∞ ; +∞[ = ℝ ✓. Piège classique : confondre l'intervalle de départ ]−π/2 ; π/2[ avec l'intervalle image, ou prêter à la tangente les valeurs bornées du sinus et du cosinus (]−1 ; 1[).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On note φ la réciproque de la restriction de la fonction tangente à ]−π/2 ; π/2[ ; φ est définie sur ℝ. Pour tout réel x, que vaut φ′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ′(x) = 1/(1 + x²)"
+        },
+        {
+          "id": "b",
+          "text": "φ′(x) = 1 + x²"
+        },
+        {
+          "id": "c",
+          "text": "φ′(x) = 1/(1 + tan²x)"
+        },
+        {
+          "id": "d",
+          "text": "φ′(x) = 1 + tan²x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dérivée de tan, 1 + tan², ne s'annule jamais : φ est dérivable sur ℝ et φ′(x) = 1/tan′(φ(x)) = 1/(1 + tan²(φ(x))). Comme tan(φ(x)) = x, on obtient φ′(x) = 1/(1 + x²) ✓. Piège classique : évaluer la dérivée de tan en x au lieu de l'évaluer en φ(x) (on écrit 1/(1 + tan²x)), ou oublier d'inverser (on écrit 1 + x²).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit φ la réciproque de la restriction de tan à ]−π/2 ; π/2[. Pour tout réel x, on pose h(x) = sin(2φ(x)). On rappelle que sin(2θ) = 2 sin θ cos θ. Quelle est l'expression de h(x) en fonction de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h(x) = 2x/(1 + x²)"
+        },
+        {
+          "id": "b",
+          "text": "h(x) = x/(1 + x²)"
+        },
+        {
+          "id": "c",
+          "text": "h(x) = 2x/(1 − x²)"
+        },
+        {
+          "id": "d",
+          "text": "h(x) = (1 − x²)/(1 + x²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Posons θ = φ(x) ∈ ]−π/2 ; π/2[, de sorte que tan θ = x et cos θ > 0. Alors sin(2θ) = 2 sin θ cos θ = 2 tan θ cos²θ, et cos²θ = 1/(1 + tan²θ). D'où h(x) = 2x/(1 + x²) ✓ : c'est l'expression du sinus d'un angle à l'aide de la tangente de sa moitié. Vérification en x = 1 : φ(1) = π/4 et sin(π/2) = 1 = 2/(1 + 1) ✓. Piège classique : perdre le facteur 2, ou confondre avec l'expression de tan(2θ), 2x/(1 − x²), ou de cos(2θ), (1 − x²)/(1 + x²).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit h la fonction définie sur ℝ par h(x) = 2x/(1 + x²). Quel est le sens de variation de h sur [−1 ; 1], et quelle est l'image h([−1 ; 1]) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h est strictement croissante sur [−1 ; 1], et h([−1 ; 1]) = [−1 ; 1]"
+        },
+        {
+          "id": "b",
+          "text": "h est strictement décroissante sur [−1 ; 1], et h([−1 ; 1]) = [−1 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "h est strictement croissante sur [−1 ; 1], et h([−1 ; 1]) = [−1/2 ; 1/2]"
+        },
+        {
+          "id": "d",
+          "text": "h est strictement croissante sur [−1 ; 1], et h([−1 ; 1]) = ]−1 ; 1["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h′(x) = (2(1 + x²) − 2x × 2x)/(1 + x²)² = 2(1 − x²)/(1 + x²)². Sur ]−1 ; 1[, 1 − x² > 0, donc h′ > 0 ; h′ ne s'annule qu'en −1 et en 1, extrémités de l'intervalle : h est strictement croissante sur [−1 ; 1]. Comme h est continue, h([−1 ; 1]) = [h(−1) ; h(1)] = [−1 ; 1] ✓, bornes atteintes. Piège classique : lire le signe de 1 − x² à l'envers, oublier le facteur 2 (bornes ±1/2), ou ouvrir l'intervalle alors que −1 et 1 sont des images.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose h(x) = 2x/(1 + x²) pour tout réel x ; h⁻¹ désigne la réciproque de la restriction de h à [−1 ; 1]. Que vaut (h⁻¹)′(4/5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−25/6"
+        },
+        {
+          "id": "b",
+          "text": "25/56"
+        },
+        {
+          "id": "c",
+          "text": "24/25"
+        },
+        {
+          "id": "d",
+          "text": "25/24"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche a ∈ [−1 ; 1] tel que h(a) = 4/5 : 2a/(1 + a²) = 4/5 donne 2a² − 5a + 2 = 0, de racines 2 et 1/2 ; seule a = 1/2 est dans [−1 ; 1]. Ensuite h′(x) = 2(1 − x²)/(1 + x²)², donc h′(1/2) = 2 × (3/4)/(25/16) = 24/25 ≠ 0, et h⁻¹ est dérivable en 4/5 avec (h⁻¹)′(4/5) = 1/h′(1/2) = 25/24 ✓. Piège classique : garder l'antécédent 2, hors de [−1 ; 1] (on trouve −25/6), oublier d'inverser h′(1/2), ou dériver le quotient avec un signe + au numérateur (on trouve 25/56).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose h(x) = 2x/(1 + x²) pour tout réel x ; h⁻¹ désigne la réciproque de la restriction de h à [−1 ; 1]. On rappelle que la réciproque s de la restriction de sin à [−π/2 ; π/2] vérifie s(√3/2) = π/3. Que vaut h⁻¹(√3/2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h⁻¹(√3/2) = √3/2"
+        },
+        {
+          "id": "b",
+          "text": "h⁻¹(√3/2) = √3/3"
+        },
+        {
+          "id": "c",
+          "text": "h⁻¹(√3/2) = π/6"
+        },
+        {
+          "id": "d",
+          "text": "h⁻¹(√3/2) = √3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On cherche x ∈ [−1 ; 1] tel que 2x/(1 + x²) = √3/2, soit √3x² − 4x + √3 = 0. Le discriminant vaut 16 − 12 = 4, d'où x = (4 ± 2)/(2√3) : x = √3 ou x = 1/√3 = √3/3. Seule √3/3 appartient à [−1 ; 1] ✓. Vérification : h(√3/3) = (2√3/3)/(4/3) = √3/2 ✓. Piège classique : garder √3, qui a la même image mais sort de [−1 ; 1] ; répondre par l'angle π/6 au lieu d'un antécédent ; ou croire que h laisse √3/2 inchangé, alors que h(√3/2) = √3/(7/4) = 4√3/7.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose h(x) = 2x/(1 + x²) pour tout réel x ; h⁻¹ désigne la réciproque de la restriction de h à [−1 ; 1]. La fonction h⁻¹ est définie sur [−1 ; 1]. Que peut-on dire de la dérivabilité de h⁻¹ à gauche en 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h⁻¹ n'est pas dérivable à gauche en 1 : h′(1) = 0, et sa courbe a au point (1 ; 1) une demi-tangente verticale"
+        },
+        {
+          "id": "b",
+          "text": "h⁻¹ est dérivable à gauche en 1, avec (h⁻¹)′(1) = 1/h′(1) = 1/2, puisque la dérivée h′(1) vaut 2"
+        },
+        {
+          "id": "c",
+          "text": "h⁻¹ est dérivable à gauche en 1, avec (h⁻¹)′(1) = 0 : sa courbe a au point (1 ; 1) une demi-tangente horizontale"
+        },
+        {
+          "id": "d",
+          "text": "h⁻¹ n'est pas dérivable à gauche en 1, car elle n'est pas continue en 1, extrémité de son intervalle de définition"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h(1) = 2/2 = 1, donc h⁻¹(1) = 1. Le théorème de dérivation d'une réciproque exige h′(1) ≠ 0 ; or h′(x) = 2(1 − x²)/(1 + x²)² donne h′(1) = 0 : la tangente à la courbe de h en (1 ; 1) est horizontale, et sa symétrique par rapport à la droite Δ : y = x est verticale. Le taux d'accroissement de h⁻¹ en 1 tend vers +∞ : h⁻¹ n'est pas dérivable à gauche en 1 ✓, bien qu'elle y soit continue (réciproque d'une fonction continue strictement monotone). Piège classique : appliquer la formule 1/h′ en un point où h′ s'annule — avec une erreur de signe dans la dérivée du quotient, on trouve h′(1) = 2 et une pente 1/2 —, ou recopier la tangente horizontale de h sans faire la symétrie.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit φ la réciproque de la restriction de tan à ]−π/2 ; π/2[, s la réciproque de la restriction de sin à [−π/2 ; π/2], et h(x) = sin(2φ(x)) = 2x/(1 + x²) pour tout réel x. On note h⁻¹ la réciproque de la restriction de h à [−1 ; 1]. Pour tout y de [−1 ; 1], que vaut h⁻¹(y) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h⁻¹(y) = tan(s(y)/2)"
+        },
+        {
+          "id": "b",
+          "text": "h⁻¹(y) = tan(2s(y))"
+        },
+        {
+          "id": "c",
+          "text": "h⁻¹(y) = s(y)/2"
+        },
+        {
+          "id": "d",
+          "text": "h⁻¹(y) = tan(s(y))/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Soit y ∈ [−1 ; 1] et x = h⁻¹(y), qui est dans [−1 ; 1]. Comme φ est croissante, φ(x) ∈ [φ(−1) ; φ(1)] = [−π/4 ; π/4], donc 2φ(x) ∈ [−π/2 ; π/2]. L'égalité y = sin(2φ(x)), avec 2φ(x) dans [−π/2 ; π/2], donne alors s(y) = 2φ(x) ; d'où φ(x) = s(y)/2 et x = tan(s(y)/2) ✓. Piège classique : appliquer s sans vérifier que 2φ(x) est dans [−π/2 ; π/2] — c'est ce qui impose de restreindre h à [−1 ; 1] —, doubler l'angle au lieu de le diviser, ou oublier de reprendre la tangente.",
+      "difficulty": 3
+    }
+  ]
+}

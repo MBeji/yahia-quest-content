@@ -1,0 +1,178 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : réciproque du cosinus, primitive impaire et somme encadrée",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit g la réciproque de la restriction de la fonction cosinus à [0 ; π], définie sur [−1 ; 1]. Que vaut g(−1/2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(−1/2) = −π/3"
+        },
+        {
+          "id": "b",
+          "text": "g(−1/2) = −π/6"
+        },
+        {
+          "id": "c",
+          "text": "g(−1/2) = 2π/3"
+        },
+        {
+          "id": "d",
+          "text": "g(−1/2) = 4π/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos est continue et strictement décroissante sur [0 ; π] (sa dérivée −sin est négative sur ]0 ; π[), donc bijective de [0 ; π] sur [cos π ; cos 0] = [−1 ; 1]. g(−1/2) est l'unique x de [0 ; π] tel que cos x = −1/2 : x = 2π/3 ✓, car cos(2π/3) = −cos(π/3) = −1/2. Piège classique : raisonner comme pour la réciproque du sinus et changer simplement le signe (on trouve −π/3, ou −π/6 avec le sinus), ou prendre une autre solution de cos x = −1/2, comme 4π/3, qui n'est pas dans [0 ; π].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la réciproque de la restriction de la fonction cosinus à [0 ; π], définie sur [−1 ; 1]. Sur quel ensemble g est-elle dérivable, et que vaut sa dérivée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est dérivable sur ]−1 ; 1[, avec g′(y) = −1/√(1 − y²)"
+        },
+        {
+          "id": "b",
+          "text": "g est dérivable sur [−1 ; 1], avec g′(y) = −1/√(1 − y²)"
+        },
+        {
+          "id": "c",
+          "text": "g est dérivable sur ]−1 ; 1[, avec g′(y) = 1/√(1 − y²)"
+        },
+        {
+          "id": "d",
+          "text": "g est dérivable sur ]−1 ; 1[, avec g′(y) = −1/sin y"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dérivée de cos, −sin, ne s'annule pas sur ]0 ; π[ ; elle s'annule en 0 et en π, dont les images sont 1 et −1. Le théorème de dérivation d'une réciproque s'applique donc en tout y de ]−1 ; 1[, et pas en ±1 : g′(y) = 1/cos′(g(y)) = −1/sin(g(y)). Comme g(y) ∈ [0 ; π], sin(g(y)) ≥ 0, donc sin(g(y)) = √(1 − cos²(g(y))) = √(1 − y²). D'où g′(y) = −1/√(1 − y²) sur ]−1 ; 1[ ✓ ; en ±1, la courbe de g a des demi-tangentes verticales. Piège classique : écrire la formule sans justifier la dérivabilité, donc l'étendre à tort à [−1 ; 1] ; évaluer sin en y au lieu de g(y) ; ou perdre le signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la réciproque de la restriction de la fonction cosinus à [0 ; π], définie sur [−1 ; 1], et h la fonction définie sur ]−1 ; 1[ par h(x) = 1/√(1 − x²). Quelle est la primitive G de h sur ]−1 ; 1[ qui s'annule en 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G(x) = π/2 − g(x)"
+        },
+        {
+          "id": "b",
+          "text": "G(x) = g(x) − π/2"
+        },
+        {
+          "id": "c",
+          "text": "G(x) = π − g(x)"
+        },
+        {
+          "id": "d",
+          "text": "G(x) = −g(x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur ]−1 ; 1[, g′(x) = −1/√(1 − x²) = −h(x) : −g est une primitive de h, et les primitives de h sur l'intervalle ]−1 ; 1[ sont les fonctions x ↦ −g(x) + k, k réel. La condition G(0) = 0 impose k = g(0) = π/2, car cos(π/2) = 0. D'où G(x) = π/2 − g(x) ✓. Piège classique : oublier le signe de g′ (g − π/2 a pour dérivée −h), ou se tromper de constante (−g vaut −π/2 en 0, π − g vaut π/2 en 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la réciproque de la restriction de la fonction cosinus à [0 ; π], définie sur [−1 ; 1], h(x) = 1/√(1 − x²) sur ]−1 ; 1[ et G(x) = π/2 − g(x), primitive de h sur ]−1 ; 1[ qui s'annule en 0. La fonction h est paire. En étudiant la fonction H : x ↦ −G(−x), quelle relation obtient-on pour tout x de ]−1 ; 1[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(−x) = −g(x)"
+        },
+        {
+          "id": "b",
+          "text": "g(−x) = g(x)"
+        },
+        {
+          "id": "c",
+          "text": "g(−x) = π − g(x)"
+        },
+        {
+          "id": "d",
+          "text": "g(−x) = π/2 + g(x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "H est dérivable sur ]−1 ; 1[ et H′(x) = G′(−x) = h(−x) = h(x) : H est une primitive de h, et H(0) = −G(0) = 0. Comme la primitive de h qui s'annule en 0 est unique, H = G, c'est-à-dire G(−x) = −G(x) : G est impaire. Ainsi π/2 − g(−x) = −(π/2 − g(x)), soit g(−x) = π − g(x) ✓. Vérification : g(1/2) = π/3 et g(−1/2) = 2π/3 = π − π/3 ✓. Piège classique : transporter la parité de h sur g (g paire ou impaire), ou croire que toute primitive d'une fonction paire est impaire ; seule celle qui s'annule en 0 l'est, et g = π/2 − G ne l'est pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit h la fonction définie sur ]−1 ; 1[ par h(x) = 1/√(1 − x²), et G une primitive de h sur ]−1 ; 1[. Pour deux réels a et b tels que 0 ≤ a < b < 1, quel encadrement de G(b) − G(a) est vrai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(b − a)/√(1 − a²) ≤ G(b) − G(a) ≤ (b − a)/√(1 − b²)"
+        },
+        {
+          "id": "b",
+          "text": "(b − a)/√(1 − b²) ≤ G(b) − G(a) ≤ (b − a)/√(1 − a²)"
+        },
+        {
+          "id": "c",
+          "text": "(b − a)√(1 − b²) ≤ G(b) − G(a) ≤ (b − a)√(1 − a²)"
+        },
+        {
+          "id": "d",
+          "text": "−(b − a)/√(1 − a²) ≤ G(b) − G(a) ≤ −(b − a)/√(1 − b²)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "h = 1/√(1 − x²) a pour dérivée h′(x) = x/((1 − x²)√(1 − x²)) ≥ 0 sur [0 ; 1[ : h est croissante, donc h(a) ≤ h(t) ≤ h(b) pour t ∈ [a ; b]. G est dérivable sur [a ; b], de dérivée h ; l'inégalité des accroissements finis donne h(a)(b − a) ≤ G(b) − G(a) ≤ h(b)(b − a), soit (b − a)/√(1 − a²) ≤ G(b) − G(a) ≤ (b − a)/√(1 − b²) ✓. Piège classique : ranger les bornes dans le mauvais ordre en oubliant que h croît sur [0 ; 1[, inverser h (on écrit √(1 − x²) au lieu de 1/√(1 − x²)), ou donner à G′ le signe négatif de la dérivée de la réciproque du cosinus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la réciproque de la restriction de la fonction cosinus à [0 ; π], définie sur [−1 ; 1], h(x) = 1/√(1 − x²) sur ]−1 ; 1[ et G(x) = π/2 − g(x), primitive de h sur ]−1 ; 1[, continue sur [−1 ; 1]. Pour n ≥ 2, on pose Sₙ = 1/√(n² − 0²) + 1/√(n² − 1²) + … + 1/√(n² − (n − 1)²). En appliquant le théorème des accroissements finis à G sur chaque intervalle [k/n ; (k + 1)/n], pour k de 0 à n − 1, laquelle de ces inégalités est vraie pour tout n ≥ 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ ≤ 1"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ ≤ π/4"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ ≤ π/2"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ ≤ π/2 − 1/√(2n − 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a 1/√(n² − k²) = (1/n) × 1/√(1 − (k/n)²) = (1/n)h(k/n). Pour k de 0 à n − 1, G est continue sur [k/n ; (k + 1)/n] et dérivable à l'intérieur : il existe γ dans ]k/n ; (k + 1)/n[ tel que G((k + 1)/n) − G(k/n) = h(γ)/n ≥ h(k/n)/n, puisque h croît sur [0 ; 1[. Cela vaut aussi pour k = n − 1, où l'intervalle [1 − 1/n ; 1] touche 1 : seule la continuité de G en 1 est requise, pas sa dérivabilité. En sommant, les termes en G se télescopent : Sₙ ≤ G(1) − G(0) = π/2 − g(1) = π/2 ✓, car g(1) = 0. Piège classique : écarter à tort le dernier intervalle parce que h n'est pas définie en 1 (et retrancher son terme), ou majorer chaque terme par 1/n, alors que 1/n est le plus petit des termes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la réciproque de la restriction de la fonction cosinus à [0 ; π], définie sur [−1 ; 1] et G(x) = π/2 − g(x), continue sur [−1 ; 1]. Pour n ≥ 2, on pose Sₙ = 1/√(n² − 0²) + 1/√(n² − 1²) + … + 1/√(n² − (n − 1)²). On admet que G(1 − 1/n) + 1/n ≤ Sₙ ≤ G(1) pour tout n ≥ 2. Quelle est la limite de la suite (Sₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "π/6 + 1/2"
+        },
+        {
+          "id": "c",
+          "text": "π/2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Majorant : G(1) = π/2 − g(1) = π/2 − 0 = π/2. Minorant : G est continue en 1, donc G(1 − 1/n) tend vers G(1) = π/2, et 1/n tend vers 0 : le minorant tend aussi vers π/2. Par le théorème des gendarmes, lim Sₙ = π/2 ✓. Piège classique : croire que Sₙ tend vers +∞ parce que les termes proches de k = n « explosent » (le dernier vaut 1/√(2n − 1), qui tend vers 0) ; croire que Sₙ tend vers 0 parce que chaque terme tend vers 0, alors qu'il y en a n ; ou prendre pour limite la valeur du minorant pour n = 2, G(1/2) + 1/2 = π/6 + 1/2, qui ne fait que borner S₂.",
+      "difficulty": 3
+    }
+  ]
+}

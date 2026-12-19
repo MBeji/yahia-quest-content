@@ -1,0 +1,106 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction définie par une intégrale, bornes variables, symétries, réciproque, aires et suite d'intégrales",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "On pose f(t) = 1/((1 + t²)√(1 + t²)) pour tout réel t ; φ est la fonction définie sur ℝ par φ(x) = ∫ de 0 à x f(t) dt, de courbe C dans un repère orthonormé. Quelle propriété de symétrie possède φ ?",
+      "options": [
+        { "id": "a", "text": "φ est paire : C est symétrique par rapport à l'axe des ordonnées" },
+        { "id": "b", "text": "φ est impaire : C est symétrique par rapport à l'origine O" },
+        { "id": "c", "text": "C est symétrique par rapport à la droite d'équation y = x" },
+        { "id": "d", "text": "φ est impaire : C est symétrique par rapport à l'axe des abscisses" }
+      ],
+      "correctOption": "b",
+      "explanation": "f est continue et paire sur ℝ, car f(−t) = f(t). Posons ψ(x) = φ(x) + φ(−x) : ψ est dérivable et ψ′(x) = f(x) − f(−x) = 0, avec ψ(0) = 0 ; donc ψ est nulle et φ(−x) = −φ(x) pour tout x. φ est impaire et C est symétrique par rapport à l'origine O ✓. Le piège courant : croire que « f paire » donne « φ paire ». La primitive qui s'annule en 0 d'une fonction paire est impaire (pense à t² et t³/3). Une fonction impaire a une courbe symétrique par rapport à O, pas par rapport à un axe ; et la symétrie par rapport à y = x concerne une fonction et sa réciproque, pas la parité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose f(t) = 1/((1 + t²)√(1 + t²)) pour tout réel t ; φ est la fonction définie sur ℝ par φ(x) = ∫ de 0 à x f(t) dt. Laquelle de ces fonctions est égale à φ sur ℝ ?",
+      "options": [
+        { "id": "a", "text": "x ↦ 1 − 1/√(1 + x²)" },
+        { "id": "b", "text": "x ↦ 2 − 2/√(1 + x²)" },
+        { "id": "c", "text": "x ↦ x/√(1 + x²)" },
+        { "id": "d", "text": "x ↦ x/(1 + x²)" }
+      ],
+      "correctOption": "c",
+      "explanation": "φ est la primitive de f qui s'annule en 0 ; il suffit de tester chaque candidate. Pour g(x) = x/√(1 + x²) : g′(x) = [√(1 + x²) − x · x/√(1 + x²)]/(1 + x²) = (1 + x² − x²)/((1 + x²)√(1 + x²)) = f(x), et g(0) = 0 ✓. Donc φ(x) = x/√(1 + x²). Le piège courant : primitiver comme une forme composée en oubliant le facteur u′(t) = 2t ; on obtient 2 − 2/√(1 + x²), dont la dérivée vaut 2x/((1 + x²)√(1 + x²)) ≠ f(x). La fonction 1 − 1/√(1 + x²) est une primitive de t/((1 + t²)√(1 + t²)), pas de f ; et la dérivée de x/(1 + x²) est (1 − x²)/(1 + x²)².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ par φ(x) = x/√(1 + x²), primitive de f(t) = 1/((1 + t²)√(1 + t²)) qui s'annule en 0. Comme f > 0, φ est strictement croissante sur ℝ. Sur quel intervalle φ réalise-t-elle une bijection de ℝ ?",
+      "options": [
+        { "id": "a", "text": "ℝ" },
+        { "id": "b", "text": "]0 ; 1[" },
+        { "id": "c", "text": "]−1 ; 1[" },
+        { "id": "d", "text": "[−1 ; 1]" }
+      ],
+      "correctOption": "c",
+      "explanation": "φ est continue et strictement croissante sur ℝ : elle réalise une bijection de ℝ sur l'intervalle ouvert délimité par ses limites. Pour x ≠ 0, √(1 + x²) = √(x²) · √(1 + 1/x²) = |x|√(1 + 1/x²), donc φ(x) = (x/|x|) · 1/√(1 + 1/x²). En +∞, x/|x| = 1 et φ(x) → 1 ; en −∞, x/|x| = −1 et φ(x) → −1. L'image est ]−1 ; 1[ ✓. Le piège courant : croire qu'une fonction strictement croissante sur ℝ prend toutes les valeurs réelles (elle peut être bornée), ou inclure les bornes −1 et 1, qui sont des limites jamais atteintes. L'intervalle ]0 ; 1[ oublie les x négatifs, où φ(x) < 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit φ la fonction définie sur ℝ par φ(x) = x/√(1 + x²), de courbe C dans un repère orthonormé. Quelle est l'aire, en unités d'aire, du domaine limité par C, les droites d’équations x = 0, x = √3 et l’axe des abscisses ?",
+      "options": [
+        { "id": "a", "text": "1/2" },
+        { "id": "b", "text": "√3/2" },
+        { "id": "c", "text": "1" },
+        { "id": "d", "text": "2" }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur [0 ; √3], φ(x) ≥ 0, donc l'aire vaut ∫ de 0 à √3 de φ(x) dx. Avec u(x) = 1 + x² et u′(x) = 2x, on a φ = u′/(2√u), dont une primitive est √u = √(1 + x²) (sa dérivée est 2x/(2√(1 + x²)) ✓). L'aire vaut √(1 + 3) − √1 = 2 − 1 = 1 u.a ✓. Le piège courant : oublier le facteur 1/2 de u′/(2√u) et prendre 2√(1 + x²), d'où 2 ; ou le compter deux fois, d'où 1/2. La valeur √3/2 est φ(√3), une ordonnée et non une aire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction φ définie sur ℝ par φ(x) = x/√(1 + x²) est continue, strictement croissante, et réalise une bijection de ℝ sur ]−1 ; 1[. Quelle est l'expression de sa réciproque φ⁻¹(y) pour y ∈ ]−1 ; 1[ ?",
+      "options": [
+        { "id": "a", "text": "φ⁻¹(y) = |y|/√(1 − y²)", "misconceptionTag": "math.num.racine-carree-negative-oubliee" },
+        { "id": "b", "text": "φ⁻¹(y) = y/√(1 − y²)" },
+        { "id": "c", "text": "φ⁻¹(y) = y/(1 − y²)" },
+        { "id": "d", "text": "φ⁻¹(y) = y/√(1 + y²)" }
+      ],
+      "correctOption": "b",
+      "explanation": "On résout y = x/√(1 + x²). En élevant au carré : y²(1 + x²) = x², donc x²(1 − y²) = y² et x² = y²/(1 − y²). Ce carré a deux racines opposées ; or φ(x) a le signe de x, donc x a le signe de y : x = y/√(1 − y²) ✓. Contrôle : φ(√3) = √3/2 et (√3/2)/√(1 − 3/4) = (√3/2)/(1/2) = √3. Le piège courant : ne garder que la racine positive, x = √(y²/(1 − y²)) = |y|/√(1 − y²), faux pour y < 0 (l'image de −√3/2 doit être −√3). Oublier la racine au dénominateur donne y/(1 − y²) ; et φ n'est pas sa propre réciproque : y/√(1 + y²), c'est φ elle-même.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(t) = 1/((1 + t²)√(1 + t²)) sur ℝ, dont la primitive qui s'annule en 0 est φ(x) = x/√(1 + x²). Pour x ≠ 0, on pose H(x) = ∫ de 1/x à x f(t) dt. Quelle est l'expression de H(x) ?",
+      "options": [
+        { "id": "a", "text": "H(x) = (x − 1)/√(1 + x²) pour tout x ≠ 0", "misconceptionTag": "math.num.racine-carre-sans-valeur-absolue" },
+        { "id": "b", "text": "H(x) = (x − 1)/√(1 + x²) si x > 0, et H(x) = (x + 1)/√(1 + x²) si x < 0" },
+        { "id": "c", "text": "H(x) = (1 − x)/√(1 + x²) si x > 0, et H(x) = −(x + 1)/√(1 + x²) si x < 0" },
+        { "id": "d", "text": "H(x) = (x² − 1)/(x√(1 + x²)) pour tout x ≠ 0" }
+      ],
+      "correctOption": "b",
+      "explanation": "Par définition, H(x) = φ(x) − φ(1/x). Or φ(1/x) = (1/x)/√(1 + 1/x²) = (1/x)/(√(x² + 1)/√(x²)), et √(x²) = |x| : φ(1/x) = |x|/(x√(1 + x²)). Pour x > 0, φ(1/x) = 1/√(1 + x²) et H(x) = (x − 1)/√(1 + x²) ; pour x < 0, φ(1/x) = −1/√(1 + x²) et H(x) = (x + 1)/√(1 + x²) ✓. Contrôle : H(−1) = ∫ de −1 à −1 = 0, et (−1 + 1)/√2 = 0. Le piège courant : écrire √(x²) = x, ce qui donne (x − 1)/√(1 + x²) pour tout x, d'où H(−1) = −√2 ≠ 0. Échanger les bornes change le signe de tout le résultat ; et oublier le facteur √(x²) mène à (x² − 1)/(x√(1 + x²)).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit φ(x) = x/√(1 + x²), bijection continue et strictement croissante de ℝ sur ]−1 ; 1[, de courbe C, et C′ la courbe de sa réciproque φ⁻¹ dans le même repère orthonormé, avec φ(1) = √2/2. Quelle est l'aire, en unités d'aire, du domaine limité par C′, les droites d’équations x = 0, x = √2/2 et l’axe des abscisses ?\n\n<svg viewBox=\"0 0 300 270\"><polygon points=\"40.0,250.0 45.1,244.9 50.1,239.8 55.2,234.7 60.2,229.4 65.3,223.9 70.3,218.2 75.4,212.2 80.4,205.8 85.5,199.0 90.5,191.5 95.6,183.2 100.6,173.8 105.7,162.9 110.7,150.0 110.7,250.0\" fill=\"#0f6e56\" fill-opacity=\"0.18\"/><path d=\"M30 250 H290\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M40 262 V12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M290 250 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M40 12 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"250\" x2=\"262\" y2=\"28\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"110.7\" y1=\"250\" x2=\"110.7\" y2=\"150\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><polyline points=\"40.0,250.0 50.0,240.0 60.0,230.4 70.0,221.3 80.0,212.9 90.0,205.3 100.0,198.6 110.0,192.7 120.0,187.5 130.0,183.1 140.0,179.3 150.0,176.0 160.0,173.2 170.0,170.7 180.0,168.6 190.0,166.8 200.0,165.2 210.0,163.8 220.0,162.6 230.0,161.5 240.0,160.6 250.0,159.7 260.0,159.0\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"40.0,250.0 45.0,245.0 50.0,239.9 55.0,234.8 60.0,229.6 65.0,224.2 70.0,218.6 75.0,212.6 80.0,206.4 85.0,199.6 90.0,192.3 95.0,184.1 100.0,175.0 105.0,164.5 110.0,152.0 115.0,136.6 120.0,116.7 125.0,88.6 130.0,43.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"248\" y=\"152\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">C</text><text x=\"134\" y=\"52\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">C′</text><text x=\"244\" y=\"36\" font-size=\"12\" font-weight=\"700\" fill=\"#64748b\">Δ : y = x</text><text x=\"110.7\" y=\"265\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">√2/2</text><text x=\"30\" y=\"264\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text></svg>",
+      "options": [
+        { "id": "a", "text": "√2 − 1" },
+        { "id": "b", "text": "2 − √2" },
+        { "id": "c", "text": "1 − √2/2" },
+        { "id": "d", "text": "√6/2 − 1" }
+      ],
+      "correctOption": "c",
+      "explanation": "Par la symétrie d'axe Δ : y = x, le domaine cherché est l'image du domaine compris entre C, l'axe des ordonnées et la droite y = √2/2, pour 0 ≤ x ≤ 1. Ce dernier est le rectangle [0 ; 1] × [0 ; √2/2] privé du domaine sous C entre x = 0 et x = 1. Or ∫ de 0 à 1 de φ(x) dx = [√(1 + x²)] de 0 à 1 = √2 − 1. L'aire vaut donc 1 × √2/2 − (√2 − 1) = 1 − √2/2 u.a ✓. Second chemin : ∫ de 0 à √2/2 de y/√(1 − y²) dy = [−√(1 − y²)] de 0 à √2/2 = −√2/2 + 1, même valeur. Le piège courant : croire que la symétrie conserve l'aire « sous la courbe » et répondre √2 − 1 ; ou prendre le rectangle de hauteur 1, la limite de φ, au lieu de φ(1) = √2/2, d'où 2 − √2. Intégrer φ au lieu de φ⁻¹ entre 0 et √2/2 donne √(3/2) − 1 = √6/2 − 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(t) = 1/((1 + t²)√(1 + t²)). Pour tout entier naturel n, on pose Iₙ = ∫ de 0 à 1 de tⁿ f(t) dt. Quel encadrement de Iₙ est valable pour tout entier naturel n ?",
+      "options": [
+        { "id": "a", "text": "1/(n + 1) ≤ Iₙ ≤ 2√2/(n + 1)", "misconceptionTag": "math.num.inverse-conserve-l-ordre" },
+        { "id": "b", "text": "1/(√2(n + 1)) ≤ Iₙ ≤ 1/(n + 1)" },
+        { "id": "c", "text": "1/(2√2(n + 2)) ≤ Iₙ ≤ 1/(n + 2)" },
+        { "id": "d", "text": "1/(2√2(n + 1)) ≤ Iₙ ≤ 1/(n + 1)" }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; 1], t ↦ (1 + t²)√(1 + t²) est croissante, de 1 (en t = 0) à 2√2 (en t = 1). Ces nombres étant positifs, le passage aux inverses renverse l'ordre : 1/(2√2) ≤ f(t) ≤ 1. En multipliant par tⁿ ≥ 0 puis en intégrant sur [0 ; 1] (bornes dans l'ordre croissant), avec ∫ de 0 à 1 de tⁿ dt = 1/(n + 1) : 1/(2√2(n + 1)) ≤ Iₙ ≤ 1/(n + 1) ✓, d'où lim Iₙ = 0. Le piège courant : garder l'ordre en passant aux inverses, d'où 1 ≤ f(t) ≤ 2√2, faux puisque f(1) = 1/(2√2). Évaluer (1 + t²)√(1 + t²) en t = 1 comme √2 donne un minorant 1/(√2(n + 1)), déjà faux pour n = 1 (I₁ = 1 − √2/2 ≈ 0,29 < 1/(2√2) ≈ 0,35) ; et une primitive tⁿ⁺¹/(n + 2) de tⁿ décale l'indice.",
+      "difficulty": 3
+    }
+  ]
+}
