@@ -1,0 +1,192 @@
+{
+  "matiere": "arabic-1ere",
+  "chapitre": "07-at-tabir-ash-shafawi",
+  "questions_auditees": 35,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — les formules (صَبَاحُ الْخَيْرِ، تُصْبِحُ عَلَى خَيْرٍ، شُكْرًا، مَعَ السَّلَامَةِ) et les associations sujet → action (تَمُوءُ، يَطِيرُ، تَسْبَحُ، يَقْرَأُ) sont justes ; tashkeel juste",
+    "teste_donc_enseigne": "P1 : « آسِفٌ » (clé de 02-boss#6) n'est pas enseigné ; P2 : remercier pour une aide (01-pratique#6, 05-entrainement#6) et les couleurs autres que أَحْمَر (أَصْفَر، أَزْرَق — clés de quiz#4, 03-revision#4, 05-entrainement#4) ne figurent pas au cours",
+    "clarte_pour_l_age": "ok — phrases courtes, tableau des formules, figures colorées reconnaissables (chat, poisson, fleur, soleil, pomme, goutte) ; pas de blocs ::: verifie",
+    "fidelite_fiche": "ok — fiche 1ere-base/arabe.md § 2 bis : التعبير الشفويّ/التحدّث au programme de 1ʳᵉ ; le programme syntaxique propre à chaque unité (النداء، الاستفهام، أسماء الإشارة…, § 2 ter-2) n'est pas traité : manque assumable, pas une erreur"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La clé « آسِفٌ » (s'excuser après avoir fait tomber un camarade) n'est enseignée nulle part : le tableau des formules du cours n'a que صَبَاحُ الْخَيْرِ / السَّلَامُ عَلَيْكُمْ، تُصْبِحُ عَلَى خَيْرٍ، شُكْرًا، مَعَ السَّلَامَةِ. « آسِفٌ » sert aussi de distracteur dans six autres questions. La clé est juste ; la notion manque au cours et au résumé.",
+      "preuve": "grep « آسِف » dans cours.md et resume.md : 0 occurrence. Dans les questions : quiz#5, 01-pratique#3, 02-boss#6 (clé), 03-revision#2 et #5, 04-defi#5, 05-entrainement#2 et #6.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| حِينَ أُغَادِرُ             | **مَعَ السَّلَامَةِ**                     |",
+          "apres": "| حِينَ أُغَادِرُ             | **مَعَ السَّلَامَةِ**                     |\n| حِينَ أُخْطِئُ فِي حَقِّ أَحَدٍ  | **آسِفٌ** (وَالْبِنْتُ تَقُولُ: **آسِفَةٌ**) |"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "**مَعَ السَّلَامَةِ** عِنْدَ الْمُغَادَرَةِ.",
+          "apres": "**مَعَ السَّلَامَةِ** عِنْدَ الْمُغَادَرَةِ، **آسِفٌ** عِنْدَ الْخَطَإِ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "« مَا لَوْنُ قَطْرَةِ الْمَاءِ؟ » → « أَزْرَقُ » : la question porte sur l'eau en général, et l'eau n'a pas de couleur (« الْمَاءُ لَا لَوْنَ لَهُ », notion de l'éveil scientifique du primaire). La clé n'est juste que pour le dessin ; la question installe une idée fausse. Même défaut, mot pour mot, en 05-entrainement#4 (doublon exact). Doute : en 1ʳᵉ l'enfant répond d'après l'image, d'où P1 et non P0.",
+      "preuve": "L'eau pure est incolore ; la goutte n'est bleue que par convention de dessin (fill #38bdf8). Ancrer l'énoncé sur la goutte DESSINÉE rend la clé vraie sans rien changer aux options.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "مَا لَوْنُ قَطْرَةِ الْمَاءِ؟",
+          "apres": "بِأَيِّ لَوْنٍ رُسِمَتْ هَذِهِ الْقَطْرَةُ؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "قَطْرَةُ الْمَاءِ فِي الصُّورَةِ زَرْقَاءُ، فَلَوْنُهَا «أَزْرَقُ». هَذِهِ كَلِمَةٌ تَصِفُ لَوْنَ الشَّيْءِ.",
+          "apres": "رُسِمَتِ الْقَطْرَةُ فِي الصُّورَةِ بِاللَّوْنِ الْأَزْرَقِ، فَلَوْنُهَا هُنَا «أَزْرَقُ». هَذِهِ كَلِمَةٌ تَصِفُ لَوْنَ الشَّيْءِ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Même énoncé que 03-revision#4 (« مَا لَوْنُ قَطْرَةِ الْمَاءِ؟ » → أَزْرَقُ) : l'eau est incolore ; voir ce constat.",
+      "preuve": "Cf. 03-revision#4.",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "مَا لَوْنُ قَطْرَةِ الْمَاءِ؟",
+          "apres": "بِأَيِّ لَوْنٍ رُسِمَتْ هَذِهِ الْقَطْرَةُ؟"
+        },
+        {
+          "champ": "explanation",
+          "avant": "قَطْرَةُ الْمَاءِ فِي الصُّورَةِ زَرْقَاءُ، فَلَوْنُهَا «أَزْرَقُ». الْكَلِمَةُ الَّتِي تَصِفُ الشَّيْءَ قَدْ تَدُلُّ عَلَى لَوْنِهِ.",
+          "apres": "رُسِمَتِ الْقَطْرَةُ فِي الصُّورَةِ بِاللَّوْنِ الْأَزْرَقِ، فَلَوْنُهَا هُنَا «أَزْرَقُ». الْكَلِمَةُ الَّتِي تَصِفُ الشَّيْءَ قَدْ تَدُلُّ عَلَى لَوْنِهِ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« الْفِيلُ ضَخْمٌ وَالنَّمْلَةُ دَقِيقَةٌ. أَيُّ زَوْجٍ مِنَ الْكَلِمَاتِ يَصِفُهُمَا عَلَى التَّرْتِيبِ؟ » : la clé « كَبِيرٌ ثُمَّ صَغِيرٌ » donne à النَّمْلَة (féminin) un adjectif masculin ; l'explication elle-même rétablit « فَهِيَ صَغِيرَةٌ », ce qui contredit la lettre de l'option. Le cours enseigne l'accord (« وَرْدَةٌ حَمْرَاءُ »). Doute : « صَغِيرٌ » peut se lire comme forme de citation, d'où P1 et non P0.",
+      "preuve": "Accord de l'adjectif : النَّمْلَةُ صَغِيرَةٌ (et non *النَّمْلَةُ صَغِيرٌ). L'explication : « وَالنَّمْلَةُ دَقِيقَةٌ فَهِيَ «صَغِيرَةٌ» ». Accorder les quatre options garde la structure et les pièges (inversion, couleur, doublon).",
+      "correction": [
+        {
+          "champ": "options.a.text",
+          "avant": "صَغِيرٌ ثُمَّ كَبِيرٌ",
+          "apres": "صَغِيرٌ ثُمَّ كَبِيرَةٌ"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "كَبِيرٌ ثُمَّ صَغِيرٌ",
+          "apres": "كَبِيرٌ ثُمَّ صَغِيرَةٌ"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "أَحْمَرُ ثُمَّ أَزْرَقُ",
+          "apres": "أَحْمَرُ ثُمَّ زَرْقَاءُ"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "كَبِيرٌ ثُمَّ كَبِيرٌ",
+          "apres": "كَبِيرٌ ثُمَّ كَبِيرَةٌ"
+        },
+        {
+          "champ": "explanation",
+          "avant": "فَالتَّرْتِيبُ «كَبِيرٌ ثُمَّ صَغِيرٌ».",
+          "apres": "فَالتَّرْتِيبُ «كَبِيرٌ ثُمَّ صَغِيرَةٌ»."
+        }
+      ],
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session : accord fautif dans les options d'une matière de langue (النَّمْلَةُ → صَغِيرَةٌ, comme l'explication) ; clé inchangée",
+      "suite": "corrigé (remplacement borné au bloc de la question)"
+    },
+    {
+      "lieu": "cours.md § 🌸 الْكَلِمَةُ الَّتِي تَصِفُ الشَّيْءَ",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Seule la couleur « أَحْمَر » est enseignée ; « أَصْفَر » (quiz#4) et « أَزْرَق » (03-revision#4, 05-entrainement#4) sont des clés jamais vues au cours. Vocabulaire courant, mais à ajouter d'une phrase.",
+      "preuve": "grep أصفر / أزرق / صفراء / زرقاء dans cours.md : 0.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وَالْفِيلُ **كَبِيرٌ**، وَالْفَأْرُ **صَغِيرٌ**.",
+        "apres": "وَالشَّمْسُ **صَفْرَاءُ** فَلَوْنُهَا **أَصْفَرُ**، وَالسَّمَاءُ **زَرْقَاءُ** فَلَوْنُهَا **أَزْرَقُ**. وَالْفِيلُ **كَبِيرٌ**، وَالْفَأْرُ **صَغِيرٌ**."
+      }
+    },
+    {
+      "lieu": "cours.md § 🤝 أُحَيِّي وَأَشْكُرُ",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le cours ne lie « شُكْرًا » qu'au don d'un objet (« حِينَ أَعْطَانِي أَحَدٌ شَيْئًا ») ; deux questions l'exigent pour une aide (01-pratique#6, 05-entrainement#6).",
+      "preuve": "Ligne du tableau citée ; les deux énoncés : « سَاعَدَكَ صَدِيقُكَ… », « سَاعَدَكَ زَمِيلُكَ فِي حَمْلِ حَقِيبَتِكَ… ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| حِينَ أَعْطَانِي أَحَدٌ شَيْئًا | **شُكْرًا**                          |",
+        "apres": "| حِينَ يُعْطِينِي أَحَدٌ شَيْئًا أَوْ يُسَاعِدُنِي | **شُكْرًا**                          |"
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Deux distracteurs ne sont pas des formules et s'éliminent sans la notion (« تَمُوءُ », « نَمْ ») ; la clé est la seule option en deux parties (« شُكْرًا، مَعَ السَّلَامَةِ ») : indice de forme.",
+      "preuve": "Options : صَبَاحُ الْخَيْرِ | تَمُوءُ | نَمْ | شُكْرًا، مَعَ السَّلَامَةِ.",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "تَمُوءُ",
+          "apres": "شُكْرًا، صَبَاحُ الْخَيْرِ"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "نَمْ",
+          "apres": "آسِفٌ، مَعَ السَّلَامَةِ"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le critère donné contre l'oiseau (« الذَّيْلُ وَغِيَابُ الْجَنَاحِ عَلَامَةُ السَّمَكَةِ ») ne distingue pas les dessins du chapitre : l'oiseau dessiné (02-boss#1, cours) a lui aussi une queue et aucune aile tracée. Ce qui le distingue : bec et pattes.",
+      "preuve": "SVG oiseau : ellipse + cercle (tête) + bec (path M94 46) + queue (path M34 60 …) + pattes (M50 78 / M66 78) — pas d'aile. SVG poisson : corps + nageoire caudale + œil.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لَكِنَّ الذَّيْلَ وَغِيَابَ الْجَنَاحِ عَلَامَةُ السَّمَكَةِ.",
+        "apres": "لَكِنَّ السَّمَكَةَ لَا مِنْقَارَ لَهَا وَلَا رِجْلَيْنِ."
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "L'explication cite « جَنَاحٌ » parmi les traits visibles de l'oiseau, mais le dessin n'a pas d'aile (seulement bec, queue, pattes).",
+      "preuve": "Cf. SVG de 05-entrainement#5.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لَهُ جَنَاحٌ وَمِنْقَارٌ وَذَيْلٌ",
+        "apres": "لَهُ مِنْقَارٌ وَذَيْلٌ وَرِجْلَانِ"
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons : #3 = 01-pratique#4 (même énoncé « الْعُصْفُورُ ... », mêmes options, même clé) ; #4 = 03-revision#4 (identique) ; #5 ≈ 01-pratique#1 (même poisson, mêmes quatre options) ; #1 ≈ 01-pratique#2 (même fleur) ; et 03-revision#6 ≈ quiz#1 (même chat). La mission « مُرَاجَعَةٌ شَامِلَةٌ » repose à moitié sur des questions déjà posées.",
+      "preuve": "Comparaison des énoncés et options extraits (aveugle.json).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(05-entrainement#3) أَيُّ كَلِمَةٍ تُكْمِلُ الْجُمْلَةَ: «الْعُصْفُورُ ...»؟",
+        "apres": "à réécrire par l'auteur (ex. un autre sujet : «الْكَلْبُ ...» → يَنْبَحُ, à enseigner au cours) — hors correction mécanique"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (35/35) et formules bien enseignées ; à corriger : « آسِفٌ » testé sans être enseigné, une goutte d'eau déclarée bleue (deux fois, doublon exact), un accord masculin sur النَّمْلَة dans une option, et des doublons dans la mission d'entraînement."
+}
