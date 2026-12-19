@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision (type examen) : formules, familles et noms",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes qui donnent le nom d'un alcane ramifié.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire à la fin le nom de l'alcane linéaire qui a la même chaîne principale"
+        },
+        {
+          "id": "b",
+          "text": "Repérer la chaîne linéaire la plus longue : c'est la chaîne principale"
+        },
+        {
+          "id": "c",
+          "text": "Numéroter la chaîne principale pour donner aux ramifications les indices les plus faibles"
+        },
+        {
+          "id": "d",
+          "text": "Nommer les groupements greffés par ordre alphabétique, chacun précédé de son indice"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "On ne peut numéroter qu'une chaîne déjà choisie : on repère d'abord la chaîne la plus longue, puis on la numérote pour des indices minimaux. Les indices obtenus servent à nommer les groupements greffés, par ordre alphabétique, et le nom se termine par celui de l'alcane linéaire de la chaîne principale.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque molécule à sa géométrie.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Méthane CH₄"
+        },
+        {
+          "id": "l2",
+          "text": "Éthène H₂C=CH₂"
+        },
+        {
+          "id": "l3",
+          "text": "Éthyne HC≡CH"
+        },
+        {
+          "id": "r1",
+          "text": "Tétraédrique, angles proches de 109°"
+        },
+        {
+          "id": "r2",
+          "text": "Plane, angles proches de 120°"
+        },
+        {
+          "id": "r3",
+          "text": "Linéaire, angles proches de 180°"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le carbone du méthane, à quatre liaisons simples, est au centre d'un tétraèdre, à 109°. Les carbones doublement liés de l'éthène ont des angles de 120°, et ses six atomes sont dans un même plan. Les carbones triplement liés de l'éthyne ont des angles de 180° : ses quatre atomes sont alignés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le nom de cet alcane ?\nH₃C–CH(CH₃)–CH₂–CH(C₂H₅)–CH₂–CH₃",
+      "options": [
+        {
+          "id": "a",
+          "text": "2-méthyl-4-éthylhexane",
+          "misconceptionTag": "phys.hc.ordre-alphabetique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "3-éthyl-5-méthylhexane",
+          "misconceptionTag": "phys.hc.indices-ramifications-pas-minimaux"
+        },
+        {
+          "id": "c",
+          "text": "4-éthyl-2-méthylhexane"
+        },
+        {
+          "id": "d",
+          "text": "4-éthyl-2-méthylheptane",
+          "misconceptionTag": "phys.hc.prefixe-nombre-carbones"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La chaîne la plus longue compte 6 carbones : hexane. Depuis la gauche, les ramifications sont sur les carbones 2 (méthyle) et 4 (éthyle), contre 3 et 5 depuis la droite : on garde 2 et 4. Les groupements s'écrivent par ordre alphabétique, éthyl avant méthyl : 4-éthyl-2-méthylhexane ✓. Ranger les groupements par indice donne un nom incorrect.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la masse molaire du 2,2,4-triméthylpentane, en g·mol⁻¹ ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 114,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "La chaîne principale du pentane compte 5 carbones et les trois méthyles en ajoutent 3 : n = 8. C'est un alcane, de formule C₈H₁₈, d'où M = 14 × 8 + 2 = 114 g·mol⁻¹ ✓, soit 8 × 12 + 18 × 1 = 114. Le piège : ne compter que les 5 carbones de la chaîne principale, ce qui donne 72 g·mol⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les formules semi-développées qui ont pour formule brute C₅H₁₀.",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃C–CH₂–C≡C–CH₃"
+        },
+        {
+          "id": "b",
+          "text": "H₂C=CH–CH₂–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "H₃C–CH(CH₃)–CH₂–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "H₃C–CH=CH–CH₂–CH₃"
+        },
+        {
+          "id": "e",
+          "text": "H₂C=CH–CH(CH₃)–CH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "H₂C=CH–CH₂–CH₂–CH₃, H₃C–CH=CH–CH₂–CH₃ et H₂C=CH–CH(CH₃)–CH₃ comptent 5 carbones et 10 hydrogènes : ce sont des éthènes C₅H₁₀, linéaires ou ramifiés. H₃C–CH₂–C≡C–CH₃ n'a que 8 hydrogènes (éthyne C₅H₈) et H₃C–CH(CH₃)–CH₂–CH₃ en a 12 (alcane C₅H₁₂).",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on des composés qui ont la même formule brute mais des formules semi-développées différentes ?",
+      "answerKey": {
+        "text": "isomères"
+      },
+      "acceptedAnswers": [
+        "des isomères",
+        "isomère"
+      ],
+      "explanation": "Même formule brute, enchaînements d'atomes différents : c'est le cas du butane et de la molécule C₄H₁₀ ramifiée, ou du but-1-ène et du but-2-ène. Ils peuvent différer par leur chaîne carbonée ou par la place de la liaison multiple.",
+      "difficulty": 2
+    }
+  ]
+}

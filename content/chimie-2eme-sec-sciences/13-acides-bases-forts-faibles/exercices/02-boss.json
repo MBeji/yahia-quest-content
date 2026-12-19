@@ -1,0 +1,162 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le juge des forces",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La solution d'une monobase faible B a pour concentration C = 10⁻² mol·L⁻¹. Quel pH peut-elle avoir à 25 °C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,6",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "b",
+          "text": "10,9"
+        },
+        {
+          "id": "c",
+          "text": "12,0",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        },
+        {
+          "id": "d",
+          "text": "12,5",
+          "misconceptionTag": "phys.ff.base-plus-forte-ph-plus-petit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une monobase forte de concentration 10⁻² mol·L⁻¹ donnerait [OH⁻] = C, soit pH = 14 − 2 = 12. Une base faible donne moins d'ions OH⁻, [OH⁻] < C, donc un pH plus petit que 12 mais supérieur à 7 : 10,9 ✓. Le pH 12,0 est celui d'une base forte ; 12,5 vient de la règle des acides appliquée à une base (« plus faible, pH plus grand ») et supposerait plus d'ions OH⁻ que de molécules dissoutes ; 6,6 serait le pH d'une solution acide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une solution d'ammoniac de concentration C, on trouve, à 25 °C, [OH⁻] < C. Pourquoi peut-on en déduire que la solution contient encore des molécules NH₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que NH₃ n'a pas de groupement OH, et ne peut donc pas s'ioniser entièrement",
+          "misconceptionTag": "phys.base.groupement-oh-critere"
+        },
+        {
+          "id": "b",
+          "text": "Parce que [H₃O⁺] < C montre qu'une partie seulement des molécules NH₃ a réagi",
+          "misconceptionTag": "phys.ff.base-jugee-par-h3o"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les ions NH₄⁺ formés redeviennent tous des molécules NH₃ aussitôt"
+        },
+        {
+          "id": "d",
+          "text": "Parce qu'une ionisation totale donnerait [OH⁻] = C, un ion OH⁻ par molécule NH₃"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une molécule NH₃ ionisée donne un seul ion OH⁻ : si toutes avaient réagi, on aurait [OH⁻] = C. Comme [OH⁻] < C, une partie seulement a réagi et des molécules NH₃ restent ✓. L'absence de groupement OH n'est pas un critère de force : c'est la mesure [OH⁻] < C qui prouve l'ionisation partielle. [H₃O⁺] est plus petite que C dans toute solution basique, même de soude, et ne prouve rien ; et si tous les ions NH₄⁺ redevenaient NH₃, la solution ne contiendrait aucun ion OH⁻ venu de l'ammoniac.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La solution d'une monobase faible B, de concentration C = 5 × 10⁻³ mol·L⁻¹, a un pH de 10,6 à 25 °C. On donne 10⁰·⁴ ≈ 2,5. Quelle est la molarité des ions OH⁻ de cette solution, en mmol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.02,
+        "unit": "mmol·L⁻¹"
+      },
+      "explanation": "[H₃O⁺] = 10⁻¹⁰·⁶ = 10⁰·⁴ × 10⁻¹¹ ≈ 2,5 × 10⁻¹¹ mol·L⁻¹, puis [OH⁻] = 10⁻¹⁴ / (2,5 × 10⁻¹¹) = 0,4 × 10⁻³ mol·L⁻¹, soit 0,4 mmol·L⁻¹ ✓. C'est bien plus petit que C = 5 mmol·L⁻¹ : l'ionisation est partielle, ce qui confirme une base faible. Le piège : répondre 5, comme si [OH⁻] valait C, ce qui ne vaut que pour une base forte.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève étudie une solution de potasse KOH de concentration C = 2 × 10⁻³ mol·L⁻¹, de pH 11,3 à 25 °C, et écrit : « [H₃O⁺] = 10⁻¹¹·³ = 5 × 10⁻¹² mol·L⁻¹, bien plus petite que C : KOH est une base faible. » On donne 10⁰·⁷ ≈ 5. Où est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son calcul est faux : 10⁻¹¹·³ = 10⁰·⁷ × 10⁻¹¹ = 5 × 10⁻¹¹ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Il n'y en a pas : une base est faible dès que [H₃O⁺] est plus petite que C",
+          "misconceptionTag": "phys.ff.base-jugee-par-h3o"
+        },
+        {
+          "id": "c",
+          "text": "Il devait comparer [OH⁻] = 2 × 10⁻³ mol·L⁻¹ à C : elles sont égales, KOH est forte"
+        },
+        {
+          "id": "d",
+          "text": "Il devait comparer [OH⁻] = 10⁻¹¹·³ mol·L⁻¹ à C : elle est plus petite, KOH est faible",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Son calcul est juste : 10⁻¹¹·³ = 10⁰·⁷ × 10⁻¹² ≈ 5 × 10⁻¹² mol·L⁻¹. L'erreur est de juger la base sur [H₃O⁺] : il faut [OH⁻] = 10⁻¹⁴ / (5 × 10⁻¹²) = 2 × 10⁻³ mol·L⁻¹, égale à C, donc la dissociation est totale et KOH est forte ✓. Dans toute solution basique [H₃O⁺] est très inférieure à C ; écrire [OH⁻] = 10⁻ᵖᴴ applique aux ions OH⁻ une relation qui donne [H₃O⁺] ; et −11,3 se décompose en 0,7 − 12, non en 0,7 − 11.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois monoacides A₁H, A₂H et A₃H ont, à 25 °C, des solutions de même concentration C = 10⁻³ mol·L⁻¹, de pH respectifs 3 ; 3,9 et 4,5. Lesquels sont des acides faibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₂H et A₃H, car leurs solutions vérifient 10⁻ᵖᴴ < C"
+        },
+        {
+          "id": "b",
+          "text": "A₃H seul, car c'est le moins fort des trois",
+          "misconceptionTag": "phys.ff.plus-fort-pris-pour-fort"
+        },
+        {
+          "id": "c",
+          "text": "A₁H et A₂H, car leurs solutions ont les pH les plus petits",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Aucun, puisque les trois solutions ont un pH inférieur à 7",
+          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour C = 10⁻³ mol·L⁻¹, un monoacide fort donne pH = 3 : c'est A₁H, avec [H₃O⁺] = 10⁻³ mol·L⁻¹ = C. Pour A₂H et A₃H, [H₃O⁺] = 10⁻³·⁹ et 10⁻⁴·⁵ mol·L⁻¹, plus petites que C : leur ionisation est partielle, ce sont deux acides faibles ✓, A₂H étant le plus fort des deux. Être plus fort que A₃H ne rend pas A₂H fort ; un petit pH, à concentration égale, signe l'acide le plus fort ; et un pH inférieur à 7 dit seulement que la solution est acide.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Trois monobases B₁, B₂ et B₃ ont, à 25 °C, des solutions (S₁), (S₂) et (S₃) de même concentration 10⁻² mol·L⁻¹, de pH respectifs 12 ; 11 et 10,5. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁ est une base forte"
+        },
+        {
+          "id": "b",
+          "text": "B₂ est une base forte, puisque sa solution a un pH supérieur à 7"
+        },
+        {
+          "id": "c",
+          "text": "Dans (S₂), [OH⁻] = 10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "B₃ est une base plus forte que B₂"
+        },
+        {
+          "id": "e",
+          "text": "Quelques gouttes de (S₃) versées dans une solution d'ions Cu²⁺ y font apparaître un précipité bleu"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Pour (S₁), [H₃O⁺] = 10⁻¹² donc [OH⁻] = 10⁻² mol·L⁻¹ = C : B₁ est forte ✓. Pour (S₂), [H₃O⁺] = 10⁻¹¹ donc [OH⁻] = 10⁻³ mol·L⁻¹ ✓, plus petite que C : B₂ est faible, et un pH supérieur à 7 dit seulement que la solution est basique. À concentration égale, B₃ (pH 10,5) est plus faible que B₂ (pH 11). Enfin une base faible fournit quand même des ions OH⁻ : (S₃) précipite les ions Cu²⁺ en Cu(OH)₂ bleu ✓.",
+      "difficulty": 3
+    }
+  ]
+}

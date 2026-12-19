@@ -1,0 +1,164 @@
+{
+  "title": "⭐ Exercice : tout ou partie ?",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Valeurs d'illustration : dans deux électrolyseurs identiques soumis à la même tension, une solution d'acide nitrique HNO₃ et une solution d'acide éthanoïque CH₃COOH, toutes deux à 10⁻² mol·L⁻¹, donnent des intensités de 40 mA et de 2 mA ; l'eau pure, dans le même montage, ne donne qu'un courant presque nul. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux acides ont la même force, puisque leurs solutions ont la même concentration",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
+        },
+        {
+          "id": "b",
+          "text": "CH₃COOH n'est pas un électrolyte, puisque sa solution conduit très peu le courant",
+          "misconceptionTag": "phys.chim.conducteur-faible-pris-pour-isolant"
+        },
+        {
+          "id": "c",
+          "text": "HNO₃ est un acide plus fort que CH₃COOH, car sa solution contient plus d'ions"
+        },
+        {
+          "id": "d",
+          "text": "CH₃COOH est plus fort que HNO₃, car sa molécule porte plus d'atomes H"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Même concentration, même montage : la solution d'acide nitrique conduit vingt fois mieux, elle contient donc beaucoup plus d'ions, et HNO₃ est un acide plus fort que CH₃COOH ✓. Une même concentration n'impose pas une même force ; l'acide éthanoïque reste un électrolyte, puisque sa solution conduit mieux que l'eau pure ; et le nombre d'atomes d'hydrogène de la molécule ne dit rien de sa force.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une solution d'acide nitrique HNO₃, acide fort, a pour concentration 10⁻³ mol·L⁻¹. Quelle est la molarité des molécules HNO₃ non ionisées dans cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "10⁻¹¹ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "5 × 10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "10⁻³ mol·L⁻¹",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'ionisation d'un acide fort est totale, HNO₃ + H₂O → H₃O⁺ + NO₃⁻ : toutes les molécules dissoutes ont réagi avec l'eau et [HNO₃] = 0 mol·L⁻¹ ✓. La valeur 10⁻³ mol·L⁻¹ supposerait qu'aucune n'a réagi, la moitié de C supposerait une ionisation partielle, et 10⁻¹¹ mol·L⁻¹ est la molarité des ions OH⁻ de cette solution, pas celle de l'acide.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour la solution d'une monobase forte de concentration C, quelle relation donne le pH à 25 °C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10⁻ᵖᴴ = C",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "10⁻ᵖᴴ = 10⁻¹⁴ × C"
+        },
+        {
+          "id": "c",
+          "text": "10⁻ᵖᴴ > 10⁻¹⁴ / C",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "d",
+          "text": "10⁻ᵖᴴ = 10⁻¹⁴ / C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour une monobase forte, [OH⁻] = C ; or 10⁻ᵖᴴ donne [H₃O⁺], qui vaut 10⁻¹⁴ / [OH⁻] à 25 °C, d'où 10⁻ᵖᴴ = 10⁻¹⁴ / C ✓. La relation 10⁻ᵖᴴ = C est celle d'un monoacide fort, l'inégalité 10⁻ᵖᴴ > 10⁻¹⁴ / C est celle d'une base faible, et le produit 10⁻¹⁴ × C n'a pas de sens ici.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La solution d'une monobase B, de concentration C = 10⁻³ mol·L⁻¹, a un pH de 11 à 25 °C. B est-elle forte ou faible ? Choisis la réponse dont la justification est exacte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faible : [H₃O⁺] = 10⁻¹¹ mol·L⁻¹ est plus petite que C",
+          "misconceptionTag": "phys.ff.base-jugee-par-h3o"
+        },
+        {
+          "id": "b",
+          "text": "Forte : [OH⁻] = 10⁻¹⁴ / 10⁻¹¹ = 10⁻³ mol·L⁻¹, égale à C"
+        },
+        {
+          "id": "c",
+          "text": "Faible : [OH⁻] = 10⁻¹¹ mol·L⁻¹ est plus petite que C",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "d",
+          "text": "Forte : sa solution est basique, avec un pH supérieur à 7",
+          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[H₃O⁺] = 10⁻¹¹ mol·L⁻¹, donc [OH⁻] = 10⁻¹⁴ / 10⁻¹¹ = 10⁻³ mol·L⁻¹ = C : chaque unité de base a donné son ion OH⁻, B est forte ✓ (raccourci : pH = 14 − 3 = 11). Pour une base, comparer [H₃O⁺] à C ne prouve rien ; 10⁻¹¹ est [H₃O⁺], pas [OH⁻] ; et un pH supérieur à 7 dit seulement que la solution est basique.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les équations correctement écrites.",
+      "options": [
+        {
+          "id": "a",
+          "text": "HNO₃ + H₂O → H₃O⁺ + NO₃⁻"
+        },
+        {
+          "id": "b",
+          "text": "CH₃COOH + H₂O → H₃O⁺ + CH₃COO⁻"
+        },
+        {
+          "id": "c",
+          "text": "KOH → K⁺ + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "NH₃ + H₂O → NH₄⁺ + OH⁻"
+        },
+        {
+          "id": "e",
+          "text": "HBr + H₂O ⇄ H₃O⁺ + Br⁻"
+        },
+        {
+          "id": "f",
+          "text": "CH₃NH₂ + H₂O ⇄ CH₃NH₃⁺ + OH⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "Un acide fort ou une base forte s'écrit avec une flèche simple, un acide faible ou une base faible avec une double flèche. HNO₃ est un acide fort (→) ✓, KOH une base forte qui se dissocie (→) ✓, la méthylamine CH₃NH₂ une base faible (⇄) ✓. L'acide éthanoïque et l'ammoniac sont faibles : leurs équations demandent ⇄. HBr est un acide fort : son ionisation est totale et s'écrit →.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de potasse KOH, base forte, a un pH de 12,4 à 25 °C. On donne 10⁰·⁶ ≈ 4. Quelle est la concentration C de cette solution, en mmol·L⁻¹ ?",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 0.5,
+        "unit": "mmol·L⁻¹"
+      },
+      "explanation": "[H₃O⁺] = 10⁻¹²·⁴ = 10⁰·⁶ × 10⁻¹³ ≈ 4 × 10⁻¹³ mol·L⁻¹, donc [OH⁻] = 10⁻¹⁴ / (4 × 10⁻¹³) = 0,25 × 10⁻¹ = 2,5 × 10⁻² mol·L⁻¹. KOH étant une base forte, sa dissociation est totale et C = [OH⁻] = 2,5 × 10⁻² mol·L⁻¹, soit 25 mmol·L⁻¹ ✓. Le piège : écrire C = 10⁻ᵖᴴ, ce qui donne la molarité des ions H₃O⁺ (4 × 10⁻¹³ mol·L⁻¹), et non la concentration de la base.",
+      "difficulty": 2
+    }
+  ]
+}
