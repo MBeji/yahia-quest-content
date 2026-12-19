@@ -1,0 +1,179 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le forgeron des liaisons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quelle description de la représentation de Lewis de l'eau oxygénée H₂O₂ est exacte ? (H : Z = 1 ; O : Z = 8)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une liaison simple O–O et 2 doublets non liants sur chaque oxygène"
+        },
+        {
+          "id": "b",
+          "text": "Une double liaison O=O et 1 doublet non liant sur chaque oxygène",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        },
+        {
+          "id": "c",
+          "text": "Une liaison simple O–O et aucun doublet non liant sur les oxygènes",
+          "misconceptionTag": "phys.edif.doublets-non-liants-oublies"
+        },
+        {
+          "id": "d",
+          "text": "Une liaison simple O–O et 3 doublets non liants sur chaque oxygène",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "nₜ = 2 × 1 + 2 × 6 = 14 électrons, soit 7 doublets. Chaque oxygène forme 2 liaisons et chaque hydrogène une : H–O–O–H utilise 3 doublets liants, et les 4 restants vont par deux sur chaque oxygène, entouré alors de 2 + 2 + 4 = 8 électrons ✓. Avec une double liaison O=O, chaque oxygène formerait 3 liaisons et le schéma ne compterait que 6 doublets ; sans doublet non liant, chaque oxygène n'aurait que 4 électrons ; avec 3 doublets non liants, il en aurait 10 et le schéma 9 doublets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le propène C₃H₆ est formé d'une chaîne ouverte de trois atomes de carbone, auxquels sont liés les six atomes d'hydrogène. Combien de doublets liants et non liants compte sa représentation de Lewis ? (H : Z = 1 ; C : Z = 6)",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 doublets liants et 1 doublet non liant",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        },
+        {
+          "id": "b",
+          "text": "8 doublets liants et aucun doublet non liant",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "9 doublets liants et aucun doublet non liant"
+        },
+        {
+          "id": "d",
+          "text": "18 doublets liants et aucun doublet non liant",
+          "misconceptionTag": "phys.edif.electrons-comptes-comme-doublets"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "nₜ = 3 × 4 + 6 × 1 = 18 électrons, soit 9 doublets. Chaque carbone forme 4 liaisons et chaque hydrogène une : 6 liaisons C–H, une liaison simple C–C et une double liaison C=C, qui compte 2 doublets, soit 6 + 1 + 2 = 9 doublets liants et aucun non liant ✓. Avec deux liaisons simples C–C, le doublet restant irait en non liant et au moins un carbone n'aurait pas son octet ; compter la double liaison comme un seul doublet en oublie un ; 18 est le nombre d'électrons, pas de doublets.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les molécules qui portent forcément un électron célibataire. (H : Z = 1 ; C : Z = 6 ; N : Z = 7 ; O : Z = 8 ; Cl : Z = 17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le dioxyde d'azote NO₂"
+        },
+        {
+          "id": "b",
+          "text": "Le dioxyde de chlore ClO₂"
+        },
+        {
+          "id": "c",
+          "text": "Le monoxyde de diazote N₂O"
+        },
+        {
+          "id": "d",
+          "text": "L'ozone O₃"
+        },
+        {
+          "id": "e",
+          "text": "Le cyanure d'hydrogène HCN"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Un électron reste forcément célibataire quand le nombre total d'électrons externes est impair. NO₂ : 5 + 2 × 6 = 17 ✓ ; ClO₂ : 7 + 2 × 6 = 19 ✓. N₂O : 2 × 5 + 6 = 16, O₃ : 3 × 6 = 18 et HCN : 1 + 4 + 5 = 10 sont pairs : tous leurs électrons peuvent former des doublets, et l'ozone a d'ailleurs une représentation qui vérifie l'octet, O=O–O.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle molécule ne porte aucun doublet non liant ? (H : Z = 1 ; C : Z = 6 ; N : Z = 7 ; O : Z = 8 ; P : Z = 15 ; Cl : Z = 17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La méthylamine CH₅N",
+          "misconceptionTag": "phys.edif.doublets-non-liants-oublies"
+        },
+        {
+          "id": "b",
+          "text": "L'éthane C₂H₆"
+        },
+        {
+          "id": "c",
+          "text": "Le trichlorure de phosphore PCl₃",
+          "misconceptionTag": "phys.edif.doublets-non-liants-oublies"
+        },
+        {
+          "id": "d",
+          "text": "L'éthanol CH₃–CH₂–OH",
+          "misconceptionTag": "phys.edif.doublets-non-liants-oublies"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un atome garde (p − n) / 2 doublets non liants. Le carbone (p = 4, n = 4) et l'hydrogène n'en gardent aucun : dans C₂H₆ (nₜ = 14, soit 7 doublets : 1 liaison C–C et 6 liaisons C–H), tous les doublets sont liants ✓. L'azote de CH₅N garde 1 doublet non liant, le phosphore de PCl₃ 1 et chaque chlore 3, l'oxygène de l'éthanol 2 : ne compter que les liaisons fait oublier ces doublets.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le magnésium Mg (Z = 12) et l'azote N (Z = 7) forment un composé ionique, le nitrure de magnésium. Quelle est sa formule statistique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MgN",
+          "misconceptionTag": "phys.edif.formule-ionique-non-neutre"
+        },
+        {
+          "id": "b",
+          "text": "Mg₃N₂"
+        },
+        {
+          "id": "c",
+          "text": "Mg₂N₃",
+          "misconceptionTag": "phys.edif.formule-ionique-non-neutre"
+        },
+        {
+          "id": "d",
+          "text": "Mg₅N₂",
+          "misconceptionTag": "phys.edif.charge-egale-electrons-externes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Mg, (K)²(L)⁸(M)², perd 2 électrons : Mg²⁺. N, (K)²(L)⁵, gagne 3 électrons : N³⁻. La neutralité impose 3 ions Mg²⁺ pour 2 ions N³⁻ : 3 × (+2) + 2 × (−3) = 0, d'où Mg₃N₂ ✓. MgN et Mg₂N₃ ne sont pas neutres (+2 − 3 = −1 ; +4 − 9 = −5) ; Mg₅N₂ supposerait un ion N⁵⁻, qui gagnerait autant d'électrons que l'azote en a sur sa couche externe et dépasserait l'octet.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle molécule contient à la fois une liaison covalente symétrique et des liaisons covalentes dissymétriques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau H–O–H",
+          "misconceptionTag": "phys.edif.symetrie-mal-jugee"
+        },
+        {
+          "id": "b",
+          "text": "Le dioxyde de carbone O=C=O",
+          "misconceptionTag": "phys.edif.symetrie-mal-jugee"
+        },
+        {
+          "id": "c",
+          "text": "Le méthane CH₄",
+          "misconceptionTag": "phys.edif.symetrie-mal-jugee"
+        },
+        {
+          "id": "d",
+          "text": "L'eau oxygénée H–O–O–H"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une liaison est symétrique entre deux atomes identiques (type A–A), dissymétrique entre deux atomes différents. Dans H–O–O–H, la liaison O–O est symétrique et les deux liaisons O–H dissymétriques ✓. H₂O, CO₂ et CH₄ ont une forme régulière, mais chacune de leurs liaisons unit deux atomes différents : elles sont toutes dissymétriques. La symétrie se juge sur la liaison, pas sur la forme de la molécule.",
+      "difficulty": 3
+    }
+  ]
+}

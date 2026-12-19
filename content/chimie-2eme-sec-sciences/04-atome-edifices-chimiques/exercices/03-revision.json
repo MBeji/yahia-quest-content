@@ -1,0 +1,186 @@
+{
+  "title": "⭐⭐ Révision (type examen) : liaisons, ions et représentations de Lewis",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes qui conduisent à la représentation de Lewis d'une molécule.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Contrôler que chaque H a 2 électrons et chaque autre atome 8"
+        },
+        {
+          "id": "b",
+          "text": "Calculer le nombre total nₜ d'électrons externes des atomes"
+        },
+        {
+          "id": "c",
+          "text": "Placer les doublets liants selon le nombre de liaisons de chaque atome"
+        },
+        {
+          "id": "d",
+          "text": "Diviser nₜ par deux pour obtenir le nombre de doublets"
+        },
+        {
+          "id": "e",
+          "text": "Placer les doublets restants en doublets non liants"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "e",
+          "a"
+        ]
+      },
+      "explanation": "On compte d'abord les électrons externes de tous les atomes, ce qui donne, divisé par deux, le nombre de doublets à placer. On place ensuite les doublets liants, puisque le nombre de liaisons de chaque atome est fixé (n = 8 − p, une seule pour H), et seulement après les doublets restants en non liants. Le contrôle du duet et de l'octet vient en dernier, une fois tous les doublets placés.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque atome au nombre de doublets non liants qu'il porte dans la molécule indiquée.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le carbone de CH₄"
+        },
+        {
+          "id": "l2",
+          "text": "L'azote de NH₃"
+        },
+        {
+          "id": "l3",
+          "text": "L'oxygène de H₂O"
+        },
+        {
+          "id": "l4",
+          "text": "Un atome de chlore de Cl₂"
+        },
+        {
+          "id": "r1",
+          "text": "Aucun doublet non liant"
+        },
+        {
+          "id": "r2",
+          "text": "1 doublet non liant"
+        },
+        {
+          "id": "r3",
+          "text": "2 doublets non liants"
+        },
+        {
+          "id": "r4",
+          "text": "3 doublets non liants"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Un atome à p électrons de valence forme n = 8 − p liaisons et garde (p − n) / 2 doublets non liants. Carbone : p = 4, n = 4, aucun doublet non liant. Azote : p = 5, n = 3, 1 doublet. Oxygène : p = 6, n = 2, 2 doublets. Chlore : p = 7, n = 1, 3 doublets.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La méthylamine a pour formule brute CH₅N, et sa représentation de Lewis enchaîne CH₃–NH₂. Combien de doublets liants compte-t-elle ? (H : Z = 1 ; C : Z = 6 ; N : Z = 7) Répondre par un nombre entier.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "nₜ = 4 + 5 × 1 + 5 = 14 électrons, soit 7 doublets. Le carbone forme 4 liaisons (C–N et 3 C–H), l'azote 3 (N–C et 2 N–H) : 1 + 3 + 2 = 6 doublets liants ✓. Le septième doublet est le doublet non liant de l'azote ; le compter parmi les liants donnerait 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le chlorure de sodium solide ne conduit pas le courant électrique ; fondu, il le conduit. Quelle interprétation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le solide est fait d'ions fixes ; dans le sel fondu, ces ions deviennent mobiles"
+        },
+        {
+          "id": "b",
+          "text": "Le solide est fait de molécules NaCl qui se brisent en ions à la fusion",
+          "misconceptionTag": "phys.edif.compose-ionique-pris-pour-molecule"
+        },
+        {
+          "id": "c",
+          "text": "Le solide ne contient aucun ion ; la chaleur les crée en arrachant des électrons",
+          "misconceptionTag": "phys.edif.compose-ionique-pris-pour-molecule"
+        },
+        {
+          "id": "d",
+          "text": "Le solide est fait d'atomes Na et Cl unis par des doublets liants",
+          "misconceptionTag": "phys.edif.ionique-covalente-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans le cristal, les ions Na⁺ et Cl⁻ occupent des places fixes, retenus par la liaison ionique : ils ne peuvent pas se déplacer, et le solide ne conduit pas. Fondu, le sel garde ses ions, qui deviennent mobiles et assurent le passage du courant ✓. Le cristal ne contient ni molécules NaCl ni atomes unis par des doublets : il est fait d'ions dès l'état solide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'ion hydronium H₃O⁺ se forme par fixation d'un ion H⁺ sur une molécule d'eau. Combien de liaisons et de doublets non liants l'oxygène porte-t-il dans cet ion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 liaisons et 2 doublets non liants",
+          "misconceptionTag": "phys.edif.fixation-h-plus-mal-decrite"
+        },
+        {
+          "id": "b",
+          "text": "3 liaisons et aucun doublet non liant",
+          "misconceptionTag": "phys.edif.fixation-h-plus-mal-decrite"
+        },
+        {
+          "id": "c",
+          "text": "3 liaisons et 2 doublets non liants",
+          "misconceptionTag": "phys.edif.fixation-h-plus-mal-decrite"
+        },
+        {
+          "id": "d",
+          "text": "3 liaisons et 1 doublet non liant"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans H₂O, l'oxygène a 2 liaisons et 2 doublets non liants. H⁺ n'apporte aucun électron : il se fixe sur l'un de ces doublets, qui devient liant. L'oxygène a donc 3 liaisons O–H et garde 1 doublet non liant, soit 3 × 2 + 2 = 8 électrons ✓. Garder 2 doublets non liants lui donnerait 10 électrons, n'en garder aucun seulement 6 ; et rester à 2 liaisons reviendrait à laisser H⁺ non lié.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment nomme-t-on une paire d'électrons externes qui appartient en propre à un atome et ne participe à aucune liaison ?",
+      "answerKey": {
+        "text": "doublet non liant"
+      },
+      "acceptedAnswers": [
+        "doublets non liants",
+        "paire non liante",
+        "paires non liantes",
+        "doublet libre",
+        "paire libre"
+      ],
+      "explanation": "Une telle paire reste sur son atome sans être partagée : elle ne lie rien, d'où son nom, l'opposé du doublet liant mis en commun entre deux atomes. Le chlore de Cl₂ en porte trois, l'oxygène de H₂O deux, l'azote de NH₃ un seul.",
+      "difficulty": 2
+    }
+  ]
+}
