@@ -1,0 +1,234 @@
+{
+  "matiere": "math",
+  "chapitre": "18-quadrilateres",
+  "tranche": "1/3",
+  "questions_auditees": 111,
+  "desaccords": 2,
+  "desaccords_leves": [
+    "exercices/01-pratique.json#7 : j'avais lu « قطراه متقايسان » ; l'énoncé dit « أضلاعه الأربعة متقايسة وقطراه متعامدان » → معيّن, la clé a raison."
+  ],
+  "cours": {
+    "exactitude": "Tous les exemples, pièges et « vérifie » re-dérivés au calcul (DE = 5, BC = 5, h = 3, h = 12, IJ = 9, 14, IA = 5, 7, MA = 13, 24/20, 120/52, D(0;−1), D(5;−1), x = 2,4, ]0;2,4[, racine ∈ ]2;3[) : justes. Toutes les figures recalculées (milieux, rapports, angles droits, échelles) : justes. Deux énoncés incomplets pris à la lettre : critères 3–4 du parallélogramme sans « non croisé », formule de distance sans « orthonormé » (P1).",
+    "teste_donc_enseigne": "ok sauf changement d'origine (11#6, P1) et nom de la propriété des milieux (04#7, P1) ; centre de gravité (13#4–8) enseigné en 08-thales, encadrements (15) en 17-ordre-et-comparaison, concourance des hauteurs rappelée dans l'énoncé (14#7).",
+    "clarte_pour_l_age": "ok ; la section « أدوات البرهان الثلاث » regroupe trois notions (P2).",
+    "fidelite_fiche": "ok — le manuel (ch.12 p.189–200) est un recueil d'activités sans cours ; le chapitre couvre toutes les compétences relevées par la fiche (droite des milieux, médiane relative à l'hypoténuse et réciproque, médiatrice, trapèzes rectangle/isocèle, repère orthonormé, aires en fonction de x, mur à peindre). Résumé fidèle au cours."
+  },
+  "constats": [
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « أضلاعه الأربعة متقايسة » porte l'étiquette math.geo.diagonales-proprietes-mal-attribuees (« tu attribues à un quadrilatère les diagonales d'un autre »), affichée à l'élève. Cette option parle des CÔTÉS, pas des diagonales : l'erreur nommée ne produit pas ce distracteur.",
+      "preuve": "Choisir « quatre côtés égaux » pour distinguer le rectangle, c'est confondre rectangle et losange par les côtés (critère angles droits / côtés égaux), non attribuer des diagonales. Le libellé fr du registre : « Tu attribues à un quadrilatère les diagonales d'un autre : même milieu…, égales pour le rectangle, perpendiculaires pour le losange » — sans rapport avec l'option. L'étiquette existante math.geo.quadrilatere-mal-identifie (« Reprends les deux critères : les angles sont-ils droits ? les quatre côtés sont-ils égaux ? ») décrit exactement l'erreur.",
+      "correction": {
+        "champ": "options.d.misconceptionTag",
+        "avant": "math.geo.diagonales-proprietes-mal-attribuees",
+        "apres": "math.geo.quadrilatere-mal-identifie"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'option « BH = 2 CK » porte l'étiquette math.geo.droite-des-milieux-facteur-deux (« le segment qui joint deux milieux vaut la MOITIÉ du troisième côté »). Il n'y a aucun segment joignant deux milieux dans cette configuration (M seul milieu, H et K projetés) : l'erreur nommée ne produit pas le distracteur, et l'étiquette affichée oriente l'élève vers une règle étrangère à la question.",
+      "preuve": "BH et CK sont les côtés de deux triangles rectangles isométriques BHM et CKM (BM = CM, angles en M opposés par le sommet) ; aucun « droite des milieux » n'intervient. Aucune étiquette existante du registre ne décrit « un facteur 2 inventé entre deux longueurs égales » : la retirer.",
+      "correction": {
+        "champ": "options.a.misconceptionTag",
+        "avant": "math.geo.droite-des-milieux-facteur-deux",
+        "apres": "(supprimer la clé misconceptionTag de l'option a)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚔️ كيف نُثبت أنّ رباعيًا متوازي أضلاع؟",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Les critères 3 (« ضلعان متقابلان متوازيان ومتقايسان ») et 4 (« أضلاعه المتقابلة متقايسة مثنى مثنى ») sont énoncés pour un quadrilatère quelconque, sans l'hypothèse « non croisé ». Pris à la lettre ils sont faux, et le cours lui-même parle juste après de « رباعي متقاطع الأضلاع ». Le résumé reprend la même formulation. (Doute P0/P1 : la convention implicite du collège est que « رباعي » = non croisé ; P1 retenu.)",
+      "preuve": "Contre-exemple au critère 3 : A(0;0), B(1;0), C(0;1), D(1;1) : (AB) ∥ (DC) et AB = DC = 1, mais ABCD (contour A→B→C→D) est croisé, ce n'est pas un parallélogramme (le parallélogramme est ABDC ; les milieux de [AC] (0;0,5) et [BD] (1;0,5) diffèrent). Contre-exemple au critère 4 : antiparallélogramme (quadrilatère croisé AB = CD, BC = DA). Les critères 1 et 2 n'ont pas besoin de l'hypothèse.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "3. له **ضلعان متقابلان متوازيان ومتقايسان** ؛\n4. أضلاعه المتقابلة **متقايسة** مثنى مثنى.",
+          "apres": "3. له **ضلعان متقابلان متوازيان ومتقايسان**، وهو غير متقاطع الأضلاع ؛\n4. أضلاعه المتقابلة **متقايسة** مثنى مثنى، وهو غير متقاطع الأضلاع."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "ضلعان متقابلان متوازيان ومتقايسان ؛ أضلاع متقابلة متقايسة.",
+          "apres": "ضلعان متقابلان متوازيان ومتقايسان ؛ أضلاع متقابلة متقايسة — والأخيرتان لرباعي غير متقاطع الأضلاع."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧭 في المعلّم: نُثبت الطبيعة بالإحداثيات",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La formule de la distance est donnée « في المعلّم » sans l'hypothèse « متعامد ومتجانس », alors que le chapitre 12-repere-plan enseigne explicitement qu'un repère peut être orthogonal sans être normé, et que deux exercices de cette tranche (05#5, 06#4) calculent des longueurs dans un « معلّم متعامد » seulement.",
+      "preuve": "Dans un repère orthogonal d'unités 1 sur (OI) et 2 sur (OJ), A(0;0), B(1;0) : la formule donne AB = 1 ; A(0;0), D(0;1) : la formule donne 1, mais AD vaut 2 fois l'unité de (OI). La formule n'est vraie qu'en repère orthonormé (fiche 9ᵉ : « Distance entre deux points d'un repère orthonormé »).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **المسافة** AB = √((xB − xA)² + (yB − yA)²) ؛",
+        "apres": "- **المسافة**، في معلّم متعامد ومتجانس فقط: AB = √((xB − xA)² + (yB − yA)²) ؛"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "L'énoncé dit « في معلّم متعامد » (orthogonal, non précisé normé) puis la clé « معيّن » repose sur AB = AD = √20, calcul qui n'est valable qu'en repère orthonormé. Avec la seule donnée de l'énoncé, seul « متوازي أضلاع » est démontrable.",
+      "preuve": "Milieux de [AC] et [BD] : (4;4) tous deux → parallélogramme (vrai dans tout repère). AB = (4;2), AD = (2;4) : si l'unité de (OJ) vaut k fois celle de (OI), AB² = 16 + 4k², AD² = 4 + 16k² ; égaux seulement si k = 1. Avec k = 2 : AB² = 32, AD² = 68 → pas un losange. La figure dessine des carreaux carrés, mais l'énoncé ne le dit pas et le chapitre 12 enseigne la distinction.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في معلّم متعامد، A(1 ; 1) و B(5 ; 3) و C(7 ; 7) و D(3 ; 5).",
+        "apres": "في معلّم متعامد ومتجانس، A(1 ; 1) و B(5 ; 3) و C(7 ; 7) و D(3 ; 5)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Même défaut : « في معلّم متعامد » seulement, alors que la clé 25 suppose des longueurs AB = 5, AC = √50 calculées par la formule de la distance (repère orthonormé). Dans un repère orthogonal non normé, l'aire n'est pas 25 unités d'aire.",
+      "preuve": "Avec unité k sur (OJ) : AB² = 16 + 9k², AD² = 9 + 16k² ; égalité seulement pour k = 1. Le carré de côté 5 et l'aire 25 n'existent qu'en repère orthonormé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "في معلّم متعامد، A(−3 ; 1) و B(1 ; 4) و C(4 ; 0) و D(0 ; −3).",
+        "apres": "في معلّم متعامد ومتجانس، A(−3 ; 1) و B(1 ; 4) و C(4 ; 0) و D(0 ; −3)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#5",
+      "gravite": "P1",
+      "categorie": "distracteur-juste",
+      "constat": "La figure dessine ABC rectangle ET isocèle en B (AB = BC = 120 px). Dans ce cas particulier, AEC est rectangle en C : le distracteur « قائم الزاوية في C » est vrai sur la figure que l'élève regarde. La figure n'est pas fausse, mais elle illustre le seul cas qui rend un distracteur juste.",
+      "preuve": "A(60;80), B(180;80), C(180;200), E(300;80). CA = (−120;−120), CE = (120;−120) : produit scalaire −14400 + 14400 = 0 → angle droit en C ; CA² + CE² = 28800 + 28800 = 57600 = AE² (240²). En déplaçant C en (180;170) : CA = (−120;−90), CE = (120;−90), produit −14400 + 8100 = −6300 ≠ 0, et CA = CE = 150 reste vrai (isocèle, clé inchangée).",
+      "correction": {
+        "champ": "prompt (svg)",
+        "avant": "<svg viewBox=\"0 0 340 235\"><path d=\"M60 80 L180 80 L180 200 Z\" fill=\"#0f6e56\" opacity=\"0.10\"/><path d=\"M60 80 L180 80 L180 200 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M162 80 L162 98 L180 98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M180 80 L300 80 M180 200 L300 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><g stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M120 74 L120 86\"/><path d=\"M240 74 L240 86\"/></g><g fill=\"#0f172a\"><circle cx=\"60\" cy=\"80\" r=\"4\"/><circle cx=\"180\" cy=\"80\" r=\"4\"/><circle cx=\"180\" cy=\"200\" r=\"4\"/></g><circle cx=\"300\" cy=\"80\" r=\"4.5\" fill=\"#0f6e56\"/><g font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"50\" y=\"72\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><text x=\"178\" y=\"68\" text-anchor=\"middle\" fill=\"#0f172a\">B</text><text x=\"180\" y=\"220\" text-anchor=\"middle\" fill=\"#0f172a\">C</text><text x=\"310\" y=\"70\" text-anchor=\"middle\" fill=\"#0f6e56\">E</text></g></svg>",
+        "apres": "<svg viewBox=\"0 0 340 235\"><path d=\"M60 80 L180 80 L180 170 Z\" fill=\"#0f6e56\" opacity=\"0.10\"/><path d=\"M60 80 L180 80 L180 170 Z\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M162 80 L162 98 L180 98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M180 80 L300 80 M180 170 L300 80\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><g stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M120 74 L120 86\"/><path d=\"M240 74 L240 86\"/></g><g fill=\"#0f172a\"><circle cx=\"60\" cy=\"80\" r=\"4\"/><circle cx=\"180\" cy=\"80\" r=\"4\"/><circle cx=\"180\" cy=\"170\" r=\"4\"/></g><circle cx=\"300\" cy=\"80\" r=\"4.5\" fill=\"#0f6e56\"/><g font-size=\"15\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"50\" y=\"72\" text-anchor=\"middle\" fill=\"#0f172a\">A</text><text x=\"178\" y=\"68\" text-anchor=\"middle\" fill=\"#0f172a\">B</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" fill=\"#0f172a\">C</text><text x=\"310\" y=\"70\" text-anchor=\"middle\" fill=\"#0f6e56\">E</text></g></svg>"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "« ما اسم هذه الخاصيّة؟ » : le cours ne donne aucun nom à la propriété (il dit « الأداة الأولى تخصّ المنتصفين », « القاعدة »), le résumé l'appelle « رابط المنتصفين », les explications du chapitre disent « خاصيّة المنتصفات » (05#2, 12#1). Or ni « رابط المنتصفين » (le nom du résumé !) ni « خاصيّة المنتصفات » ni les noms usuels (« مبرهنة المنتصفين », « مستقيم المنتصفات ») ne sont acceptés : des réponses justes sont refusées.",
+      "preuve": "answerKey « الرابط بين المنتصفين » ; acceptedAnswers [« خاصيّة المنتصفين », « الرابط بين منتصفي ضلعين », « مستقيم المنتصفين »]. Le pliage Tier A ne traite que l'article et la vocalisation : « رابط المنتصفين » ≠ « الرابط بين المنتصفين » (mot « بين » en plus). Aucune collision avec un élément déclaré faux (pas d'expectedMistakes).",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"خاصيّة المنتصفين\", \"الرابط بين منتصفي ضلعين\", \"مستقيم المنتصفين\"]",
+        "apres": "[\"خاصيّة المنتصفين\", \"الرابط بين منتصفي ضلعين\", \"مستقيم المنتصفين\", \"رابط المنتصفين\", \"خاصيّة المنتصفات\", \"مستقيم المنتصفات\", \"مبرهنة المنتصفين\", \"خاصيّة منتصفي ضلعي مثلّث\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/11-devoir-demi-droite-et-autre-repere.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La question teste le changement d'origine (coordonnées d'un point dans un nouveau repère d'origine K, axes parallèles). Cette notion n'est enseignée ni dans ce cours.md ni dans 12-repere-plan/cours.md (recherche « معلّم جديد / أصل » : rien). Elle est au programme de 9ᵉ (manuel p.146, ex.13 « changement de repère »), donc pas hors programme : il manque la règle.",
+      "preuve": "Nouvelles coordonnées = (xF − xK ; yF − yK) = (0 − 3 ; 2 − 3) = (−3 ; −1) : clé juste, mais la règle n'apparaît dans aucun cours du sujet.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **مناظر A بالنسبة إلى محور الفواصل** = (xA ; −yA)، وبالنسبة إلى محور الترتيبات = (−xA ; yA).",
+        "apres": "- **مناظر A بالنسبة إلى محور الفواصل** = (xA ; −yA)، وبالنسبة إلى محور الترتيبات = (−xA ; yA) ؛\n- **في معلّم جديد** أصله K ومحوراه يوازيان المحورين في الاتّجاه نفسه وبالوحدة نفسها، إحداثيّتا M هما (xM − xK ; yM − yK)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ✍️ مساحات بدلالة x",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le « vérifie » final aboutit à x² + 3x − 15 = 0, équation non factorisable que l'élève de 9ᵉ ne sait pas résoudre ; la correction se contente d'un encadrement par essais. Un check qui débouche sur une notion non enseignée. Calcul juste : racine (−3 + √69)/2 ≈ 2,65 ∈ ]2 ; 3[.",
+      "preuve": "À x = 2 : 4 contre 9 ; à x = 3 : 9 contre 6 → changement de signe entre 2 et 3 ✓.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "مربّع ضلعه x ومستطيل بعداه 5 − x و 3. متى تتساوى مساحتاهما؟",
+        "apres": "(au choix de l'auteur) remplacer par une situation où x² s'élimine, comme dans l'exemple : مربّع ضلعه x ومستطيل بعداه x + 2 و x − 1 …"
+      }
+    },
+    {
+      "lieu": "exercices/03-revision.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication met en garde contre « المتوسّط » (médiane), terme que le cours n'emploie pas : le chapitre dit « الموسط/الموسّط المتعلّق بالوتر » pour la médiane. C'est précisément la paire « الموسّط » / « الموسّط العمودي » qu'il faut distinguer.",
+      "preuve": "cours.md : « الموسط المتعلّق بالوتر (médiane relative à l'hypoténuse) » ; 13#3 : « الموسّط [BO] ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "⚠️ لا يُخلط بالمتوسّط الذي يصل رأس مثلّث بمنتصف الضلع المقابل.",
+        "apres": "⚠️ لا يُخلط بالموسّط (دون «العمودي») الذي يصل رأس مثلّث بمنتصف الضلع المقابل."
+      }
+    },
+    {
+      "lieu": "quiz.json#5 / exercices/06-defi-concours.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublon de fait : même question (nature du quadrilatère des milieux d'un quadrilatère convexe quelconque → parallélogramme), en QCM dans le quiz et en réponse courte dans un défi ⭐⭐⭐⭐ où elle est d'ailleurs trop facile pour le palier.",
+      "preuve": "Les deux énoncés demandent la nature de IJKL « مهما كان » / « دائمًا » ABCD ; même clé.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "منتصفات أضلاع أيّ رباعي محدّب تكوّن دائمًا رباعيًّا من نوع واحد. ما طبيعة رباعي المنتصفات؟",
+        "apres": "(au choix de l'auteur) demander plutôt la nature du quadrilatère des milieux d'un losange (réponse : مستطيل)."
+      }
+    },
+    {
+      "lieu": "exercices/07-devoir-repere-milieu-et-lieu.json#4 ; exercices/11-devoir-demi-droite-et-autre-repere.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Réponse courte à double consigne (« احسب طولَي القطرين … ثمّ اكتب أدقّ وصف ») alors que seule la nature est notée : un élève qui tape les longueurs avec la nature est refusé.",
+      "preuve": "answerKey « معيّن » / « مستطيل » seuls.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "احسب طولَي القطرين [AD] و [BC]، ثمّ اكتب أدقّ وصف للرباعي ABDC.",
+        "apres": "احسب طولَي القطرين [AD] و [BC]، ثمّ اكتب في الجواب أدقّ وصف للرباعي ABDC فقط."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧰 أدوات البرهان الثلاث",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Une seule section ## porte trois notions (droite des milieux, médiane relative à l'hypoténuse, médiatrice), chacune avec propriété, figure, exemple, vérifie : la règle « une notion par section » n'est pas tenue et la section dépasse largement 60 lignes. Contenu exact (tous les exemples et checks re-dérivés : 9, 14, 10/5, 7, 13, 9).",
+      "preuve": "Lignes 290–418 de cours.md.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "(structure)",
+        "apres": "(pas de réécriture proposée ici : découpage à décider par l'auteur, sans nouveau titre ## imposé par l'audit)"
+      }
+    },
+    {
+      "lieu": "exercices/14-devoir-trapeze-rectangle-et-hauteurs.json#7",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Mission défi qui mobilise la concourance des hauteurs (orthocentre), jamais enseignée dans les cours de math 9ᵉ ; l'énoncé la rappelle (« تذكير »), ce qui rend la question équitable. Signalé pour mémoire.",
+      "preuve": "Triangle BCD : (CA) ⊥ (BD), (BH) ⊥ (DC) → K orthocentre → (DK) ⊥ (BC) ; vérif. : D(0;0), K(9;5,25), B(9;12), C(16;0) : DK·BC = 63 − 63 = 0.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "(aucune)",
+        "apres": "(aucune)"
+      }
+    },
+    {
+      "lieu": "cours.md § 📏 المساحات والمحيطات",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Première occurrence de « جذاء » dans le chapitre (terminologie du manuel, point ouvert du propriétaire) : une glose aiderait.",
+      "preuve": "—",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "| المعيّن | القاعدة × الارتفاع = (جذاء القطرين)/2 | 4 × الضلع |",
+        "apres": "| المعيّن | القاعدة × الارتفاع = (جذاء القطرين، أي حاصل ضربهما)/2 | 4 × الضلع |"
+      }
+    }
+  ],
+  "hors_programme": [
+    {
+      "partie": "cours.md § ✍️ مساحات بدلالة x — encadré « verifie » final",
+      "questions": [],
+      "note": "Débouche sur x² + 3x − 15 = 0, équation du second degré non factorisable (résolution hors programme de 9ᵉ) ; elle est seulement nommée et encadrée par essais, aucune question ne la teste."
+    }
+  ],
+  "verdict": "Tranche solide : 109/111 clés confirmées à l'aveugle, aucun diagnostic de distracteur faux dans les explications (tous recalculés), toutes les figures justes ; à corriger : deux étiquettes misconceptionTag qui nomment une erreur ne produisant pas le distracteur (P0), deux hypothèses manquantes dans le cours (non croisé, orthonormé) et leurs deux exercices en repère seulement orthogonal, une figure qui rend un distracteur juste, une notion non enseignée, une réponse courte trop fermée."
+}
