@@ -1,0 +1,111 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "03-nombres-jusqu-999999",
+  "questions_auditees": 43,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "une inexactitude : l. 12 donne au chiffre de gauche la valeur du rang (P1) ; exemples re-dérivés justes (99 999+1, 268 543, 374 152, 463 218 → 60 000, 352 716, 409 050, 618 000 / 304 050 / 700 005, 546 300 > 546 030, 89 999 < 100 000) ; figure des six rangs conforme.",
+    "teste_donc_enseigne": "partiel — plus grand / plus petit nombre formé avec des chiffres donnés (02-boss#6, 04-defi#2, #4) non enseigné.",
+    "clarte_pour_l_age": "ok — réserves : consigne « قل ألف » (P2), exemple 268 543 vidé de son sens (P2) ; pas de blocs ::: exemple / verifie (hors axe justesse).",
+    "fidelite_fiche": "ok — conforme à la fiche maths 4eme-base (nombres à 6 chiffres, plafond 999 999) ; un distracteur à 7 chiffres (« 1250000 », 03-revision#3) reste un distracteur."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P0",
+      "categorie": "cle-fausse",
+      "constat": "Clé fausse : le plus petit nombre de six chiffres formé avec 6, 0, 3, 1, 0, 5 est 100 356 (option b), pas 103 056 (option d). L'explication énonce la bonne méthode (« 1 puis le reste en ordre croissant 0, 0, 3, 5, 6 ») mais écrit un résultat qui ne la suit pas : 1-0-0-3-5-6 donne 100 356 ; 103 056 a les chiffres 1-0-3-0-5-6, le second 0 ayant glissé après le 3.",
+      "preuve": "Ordre croissant des chiffres restants après le 1 de tête : 0, 0, 3, 5, 6 → 100 356. Énumération python de toutes les permutations de « 603105 » sans 0 en tête : min = 100 356 ; 100 356 < 103 056 (différence aux dizaines de mille : 0 < 3). Les deux options sont formables avec les chiffres donnés, seule b est minimale.",
+      "correction": [
+        {
+          "champ": "correctOption",
+          "avant": "d",
+          "apres": "b"
+        },
+        {
+          "champ": "explanation",
+          "avant": "لَا يَجُوزُ أَنْ يَبْدَأَ الْعَدَدُ بِالصِّفْرِ، فَنَضَعُ أَصْغَرَ رَقْمٍ غَيْرِ الصِّفْرِ (1) فِي مِئَاتِ الْآلَافِ، ثُمَّ نُرَتِّبُ الْبَاقِيَ تَصَاعُدِيًّا 0 ثُمَّ 0 ثُمَّ 3 ثُمَّ 5 ثُمَّ 6: 103 056. الْخَطَأُ الشَّائِعُ الْبَدْءُ بِالصِّفْرِ فَيَصِيرُ الْعَدَدُ مِنْ خَمْسَةِ أَرْقَامٍ.",
+          "apres": "لَا يَجُوزُ أَنْ يَبْدَأَ الْعَدَدُ بِالصِّفْرِ، فَنَضَعُ أَصْغَرَ رَقْمٍ غَيْرِ الصِّفْرِ (1) فِي مِئَاتِ الْآلَافِ، ثُمَّ نُرَتِّبُ الْبَاقِيَ تَصَاعُدِيًّا 0 ثُمَّ 0 ثُمَّ 3 ثُمَّ 5 ثُمَّ 6: 100 356. الْخَطَأُ الشَّائِعُ الْبَدْءُ بِالصِّفْرِ فَيَصِيرُ الْعَدَدُ مِنْ خَمْسَةِ أَرْقَامٍ، أَوْ وَضْعُ أَحَدِ الصِّفْرَيْنِ بَعْدَ الرَّقْمِ 3 فَنَجِدُ 103 056، وَهُوَ أَكْبَرُ مِنْ 100 356."
+        }
+      ],
+      "arbitrage": "confirmé par la session : énumération au script des 720 permutations (premier chiffre non nul) → minimum 100 356 ; seconde résolution indépendante concordante (auditeur à l'aveugle : b)",
+      "suite": "corrigé à la main : clé changée d → b, re-résolue au script ; explication rendue cohérente (103 056 devient le diagnostic du distracteur)"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Former le plus grand / le plus petit nombre avec des chiffres donnés (02-boss#6, 04-defi#2, 04-defi#4) n'est enseigné ni dans cours.md ni dans resume.md : ni la méthode (ranger les chiffres du plus grand au plus petit depuis le rang le plus haut ; pour le plus petit, un chiffre non nul en tête puis l'ordre croissant), ni la règle « un nombre ne commence pas par 0 » sur laquelle reposent le distracteur « 013 560 » et l'explication de defi#2. Même lacune qu'au chapitre 02.",
+      "preuve": "Recherche dans cours.md/resume.md de « أكبر عدد »/« أصغر عدد » avec des chiffres donnés, « لا يبدأ بالصفر » : aucune occurrence (seuls 100 000 / 999 999 sont donnés). Exemple proposé vérifié par permutations python : chiffres 8, 0, 2, 7, 0, 4 → plus grand 874 200, plus petit 200 478.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **التَّرْتِيبُ التَّصَاعُدِيُّ** مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ، وَ**التَّنَازُلِيُّ** مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ.",
+        "apres": "- **التَّرْتِيبُ التَّصَاعُدِيُّ** مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ، وَ**التَّنَازُلِيُّ** مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ.\n- **أَكْبَرُ عَدَدٍ وَأَصْغَرُ عَدَدٍ بِأَرْقَامٍ مُعْطَاةٍ** (8 وَ 0 وَ 2 وَ 7 وَ 0 وَ 4): لِأَكْبَرِ عَدَدٍ نَضَعُ الْأَرْقَامَ مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ ابْتِدَاءً مِنْ أَعْلَى رُتْبَةٍ: 874 200. وَلِأَصْغَرِ عَدَدٍ نَضَعُ فِي مِئَاتِ الْآلَافِ أَصْغَرَ رَقْمٍ **غَيْرِ الصِّفْرِ** (فَالْعَدَدُ لَا يَبْدَأُ بِصِفْرٍ، وَإِلَّا صَارَ مِنْ خَمْسَةِ أَرْقَامٍ)، ثُمَّ نُرَتِّبُ الْبَاقِيَ مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ: 200 478."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 رُتْبَةٌ جَدِيدَةٌ: مِئَاتُ الْآلَافِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "« الرقم الأقصى على اليسار هو رقم مئات الآلاف، وقيمته 100 000 » attribue au CHIFFRE la valeur du RANG : lu littéralement, c'est faux dès que ce chiffre n'est pas 1 (dans 700 000, le même cours dit trois sections plus loin que la valeur du 7 est 700 000), et cela contredit le piège « لا تخلط بين الرقم وقيمته » que le chapitre enseigne. Doute P0/P1 : l'intention (valeur du rang) est claire pour un adulte, d'où P1.",
+      "preuve": "cours.md l. 12 vs l. 47 (« في العدد 700 000، الرقم 7 قيمته 700 000 ») : selon l. 12, ce 7, chiffre de gauche d'un nombre de six chiffres, vaudrait 100 000. Le tableau l. 25 donne bien 100 000 comme « قيمتها » du rang.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- الرَّقْمُ الْأَقْصَى عَلَى الْيَسَارِ هُوَ رَقْمُ **مِئَاتِ الْآلَافِ**، وَقِيمَتُهُ 100 000.",
+        "apres": "- الرَّقْمُ الْأَقْصَى عَلَى الْيَسَارِ هُوَ رَقْمُ **مِئَاتِ الْآلَافِ**، وَقِيمَةُ هَذِهِ الرُّتْبَةِ 100 000: فِي 300 000 قِيمَةُ الرَّقْمِ 3 هِيَ 300 000."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 قِرَاءَةُ الْأَعْدَادِ وَكِتَابَتُهَا بِالْحُرُوفِ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La règle de lecture dit de faire suivre la classe des mille de « ألف » (l. 34 « بكلمة «ألف» », astuce l. 39 « ثم قل «ألفٌ» », résumé « نقول «ألفٌ» »), alors que les exemples du même cours disent « ألفًا » (374 152, 618 000), « آلافٍ » (304 050) ou « ألفٍ » (500 000). Appliquée à la lettre (« ثلاثمئة وأربعة وسبعون ألفٌ »), la consigne produit une faute. Le chapitre 02 écrit correctement « ألفًا/آلافٍ ».",
+      "preuve": "Arabe : 3-10 → آلافٍ (أربعة آلاف) ; 11-99 et composés → ألفًا (تمييز منصوب) ; 100, 200… → ألفٍ (مضاف إليه). Exemples du cours : l. 36 « … وسبعون ألفًا … », l. 66 « … عشر ألفًا », l. 67 « … أربعة آلاف … ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "لِقِرَاءَةِ عَدَدٍ مِنْ سِتَّةِ أَرْقَامٍ نَقْرَأُ **صِنْفَ الْآلَافِ** أَوَّلًا مَتْبُوعًا بِكَلِمَةِ «أَلْفٍ»، ثُمَّ نَقْرَأُ **صِنْفَ الْوَحَدَاتِ**.",
+          "apres": "لِقِرَاءَةِ عَدَدٍ مِنْ سِتَّةِ أَرْقَامٍ نَقْرَأُ **صِنْفَ الْآلَافِ** أَوَّلًا مَتْبُوعًا بِكَلِمَةِ «أَلْفٍ» أَوْ «أَلْفًا» أَوْ «آلَافٍ» حَسَبَ الْعَدَدِ، ثُمَّ نَقْرَأُ **صِنْفَ الْوَحَدَاتِ**."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ اقْرَأْ صِنْفَ الْآلَافِ كَأَنَّهُ عَدَدٌ مُسْتَقِلٌّ، ثُمَّ قُلْ «أَلْفٌ»، ثُمَّ اقْرَأْ صِنْفَ الْوَحَدَاتِ. هَكَذَا لَا تَتَشَوَّشُ مَهْمَا كَبُرَ الْعَدَدُ.",
+          "apres": "> 🗡️ اقْرَأْ صِنْفَ الْآلَافِ كَأَنَّهُ عَدَدٌ مُسْتَقِلٌّ، ثُمَّ قُلْ كَلِمَةَ الْأَلْفِ («أَلْفًا» أَوْ «آلَافٍ» أَوْ «أَلْفٍ»)، ثُمَّ اقْرَأْ صِنْفَ الْوَحَدَاتِ. هَكَذَا لَا تَتَشَوَّشُ مَهْمَا كَبُرَ الْعَدَدُ."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "نَقْرَأُ صِنْفَ الْآلَافِ ثُمَّ نَقُولُ «أَلْفٌ» ثُمَّ نَقْرَأُ صِنْفَ الْوَحَدَاتِ",
+          "apres": "نَقْرَأُ صِنْفَ الْآلَافِ ثُمَّ نَقُولُ «أَلْفًا» أَوْ «آلَافٍ» أَوْ «أَلْفٍ» ثُمَّ نَقْرَأُ صِنْفَ الْوَحَدَاتِ"
+        }
+      ]
+    },
+    {
+      "lieu": "cours.md § 🧮 الرُّتَبُ السِّتُّ وَصِنْفَاهَا",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« نكتب 268 543 هكذا 268 543 لتسهيل القراءة » : les deux écritures sont identiques (l'espace a sans doute été inséré par une normalisation), la phrase ne montre plus rien.",
+      "preuve": "cours.md l. 28 : les deux occurrences sont « 268 543 ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- لِقِرَاءَةِ عَدَدٍ كَبِيرٍ نَفْصِلُ بَيْنَ الصِّنْفَيْنِ بِفَرَاغٍ صَغِيرٍ: نَكْتُبُ 268 543 هَكَذَا 268 543 لِتَسْهِيلِ الْقِرَاءَةِ.",
+        "apres": "- لِقِرَاءَةِ عَدَدٍ كَبِيرٍ نَفْصِلُ بَيْنَ الصِّنْفَيْنِ بِفَرَاغٍ صَغِيرٍ: نَكْتُبُ 268 543 وَلَا نَكْتُبُ الْأَرْقَامَ السِّتَّةَ مُلْتَصِقَةً، لِتَسْهِيلِ الْقِرَاءَةِ."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'énoncé écrit « 040 000 » puis se corrige entre parenthèses (« نعني العدد 40 000 ») : un nombre n'a pas de 0 en tête, l'écriture est fautive et la parenthèse alourdit. Clé juste.",
+      "preuve": "400 000 − 40 000 = 360 000 (python). « 040 000 » n'est pas une écriture d'un nombre.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كَمْ تَزِيدُ قِيمَةُ الرَّقْمِ 4 فِي الْعَدَدِ 400 000 عَنْهَا فِي الْعَدَدِ 040 000؟ (نَعْنِي الْعَدَدَ 40 000)",
+        "apres": "كَمْ تَزِيدُ قِيمَةُ الرَّقْمِ 4 فِي الْعَدَدِ 400 000 عَنْ قِيمَتِهِ فِي الْعَدَدِ 40 000؟"
+      }
+    }
+  ],
+  "verdict": "Un P0 (04-defi#2 : clé 103 056 au lieu de 100 356) et deux P1 (méthode « chiffres donnés » non enseignée, valeur du chiffre confondue avec celle du rang dans le cours) ; le reste est juste, diagnostics de distracteurs recalculés."
+}
