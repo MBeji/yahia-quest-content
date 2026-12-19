@@ -1,0 +1,193 @@
+{
+  "matiere": "math",
+  "chapitre": "02-racines-carrees",
+  "questions_auditees": 58,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/06-defi-concours.json#7 : ma réponse « 1، عدد صحيح طبيعي » répondait aux deux moitiés de l'énoncé composé ; la clé n'en garde qu'une → constat P1 (énoncé composé + terme officiel non accepté), pas une erreur de calcul de ma part."
+  ],
+  "cours": {
+    "exactitude": "ok — définition, √(a²)=|a|, propriétés, simplification, conjugué et sommes de radicaux re-dérivés ; tous les exemples, pièges et vérifications justes ; un piège « أحدهما يُبطل الآخر » faux pris à la lettre (P1) ; figure d'ouverture pas à l'échelle (P2)",
+    "teste_donc_enseigne": "ok — ∩ défini dans les énoncés de 07 et 08, |a| vu au chapitre valeur absolue (displayOrder 3), double distributivité acquise",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — ch.03 § IV du manuel couvert ; rationalisation mobilisée comme dans les ex. 16-17 du manuel ; manque l'encadré (√a = √b) ⟺ (a = b) (P2)"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/06-defi-concours.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Énoncé composé (« احسب الجداء … ثمّ حدّد طبيعة الناتج ») dont la clé ne garde que la seconde moitié : l'élève qui tape le résultat demandé en premier (« 1 ») ou les deux (« 1، عدد صحيح طبيعي ») est refusé. De plus le terme officiel du cours et du manuel, « عدد صحيح طبيعي », n'est pas dans les réponses acceptées (seulement عدد صحيح / عدد طبيعي / عدد ناطق / العدد الصحيح).",
+      "preuve": "(√5 + 2)(√5 − 2) = 5 − 2√5 + 2√5 − 4 = 1 ∈ ℕ. Réponse à l'aveugle « 1، عدد صحيح طبيعي » refusée par comparer.py. Les ajouts proposés n'égalent pas l'erreur attendue « عدد أصمّ ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "احسب الجداء (√5 + 2)(√5 − 2) ثمّ حدّد طبيعة الناتج.",
+          "apres": "ننشر الجداء (√5 + 2)(√5 − 2) بتوزيع الضرب. ما طبيعة العدد الناتج؟"
+        },
+        {
+          "champ": "acceptedAnswers",
+          "avant": "[\"عدد طبيعي\", \"عدد ناطق\", \"العدد الصحيح\"]",
+          "apres": "[\"عدد طبيعي\", \"عدد ناطق\", \"العدد الصحيح\", \"عدد صحيح طبيعي\", \"صحيح طبيعي\", \"عدد كسري\"]"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Deux diagnostics de distracteurs ne donnent pas le distracteur qu'ils expliquent : « √2 + 1 خلط بين √6/√2 و√2/√2 » (intervertir les deux quotients redonne √3 + 1) et « 2√3 ضاعف بدلًا من القسمة » (doubler ou multiplier par √2 donne 2√3 + 2, pas 2√3). Doute P0/P1 (diagnostics vagues plutôt que calculs posés) → P1.",
+      "preuve": "(√6 + √2)/√2 = √3 + 1 (clé c juste). 2 × (√3 + 1) = 2√3 + 2 ; (√6 + √2) × √2 = √12 + 2 = 2√3 + 2. On n'obtient 2√3 qu'en multipliant le seul premier terme : √6 × √2 = √12 = 2√3. √2 + 1 s'obtient en écrivant √6/√2 = √2 (par ex. en divisant par √3 au lieu de √2).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أمّا √3 فقد نسي الحدّ الثاني (+1)، و√2 + 1 خلط بين √6/√2 و√2/√2، و2√3 ضاعف بدلًا من القسمة.",
+        "apres": "أمّا √3 فقد نسي الحدّ الثاني (+1)، و√2 + 1 أخطأ في قسمة √6 على √2 فكتبها √2 بدل √(6/2) = √3، و2√3 ضرب √6 في √2 بدل أن يقسمه عليه (√6 × √2 = √12 = 2√3) ونسي الحدّ الثاني."
+      },
+      "arbitrage_gravite": "P0",
+      "arbitrage": "reclassé P0 par la session (script) : intervertir les quotients donne √3 + 1 (la clé) et √2/√2 = 1 ; doubler donne 2√3 + 2 — aucun des deux calculs nommés ne donne le distracteur.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 تعريف الجذر التربيعي — من المساحة إلى الضلع",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Le piège affirme « الجذر والمربّع — أحدهما يُبطل الآخر » et le résumé « الجذر يُبطل المربّع » : pris à la lettre, c'est faux pour un nombre négatif (√((−5)²) = 5), et c'est exactement la justification que le chapitre marque comme FAUSSE dans quiz#2 (« a، لأنّ الجذر يلغي المربّع ») et 04-defi#3 (« √(x²) = x لأنّ الجذر يلغي المربّع »). Le cours se contredit avec ses propres distracteurs ; la section suivante nuance, d'où P1 plutôt que P0.",
+      "preuve": "√((−5)²) = √25 = 5 ≠ −5 (cours.md § علاقة أساسية). La règle n'est vraie que pour a ≥ 0.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "منه: الخلط بين الجذر والمربّع — أحدهما يُبطل الآخر، فـ √9 = 3 بينما 9² = 81.",
+          "apres": "منه: الخلط بين الجذر والمربّع — وهما عمليّتان متعاكستان على الأعداد الموجبة، فـ √9 = 3 بينما 9² = 81."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "والجذر يُبطل المربّع، فـ √9 = 3 بينما 9² = 81.",
+          "apres": "والجذر يعاكس المربّع على الأعداد الموجبة، فـ √9 = 3 بينما 9² = 81."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 تعريف الجذر التربيعي — من المساحة إلى الضلع",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Figure : les deux carrés ne sont pas à la même échelle. Côté 3 dessiné 90 px, côté √2 dessiné 62 px (au lieu de 42,4 px) : l'aire du petit carré paraît ≈ 47 % de la grande au lieu de 2/9 ≈ 22 %, alors que la figure sert précisément à lier aire et côté.",
+      "preuve": "Échelle 90/3 = 30 px par unité ⇒ √2 × 30 = 42,4 px ; (62/90)² = 0,47 vs 2/9 = 0,22.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "<rect x=\"210\" y=\"62\" width=\"62\" height=\"62\" rx=\"0\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"2\"/>",
+          "apres": "<rect x=\"220\" y=\"82\" width=\"42\" height=\"42\" rx=\"0\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"2\"/>"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "<text x=\"241.0\" y=\"54.0\"",
+          "apres": "<text x=\"241.0\" y=\"74.0\""
+        },
+        {
+          "champ": "cours.md",
+          "avant": "<text x=\"241.0\" y=\"96.0\" text-anchor=\"middle\" font-size=\"11\"",
+          "apres": "<text x=\"241.0\" y=\"107.0\" text-anchor=\"middle\" font-size=\"8\""
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Second diagnostic « أو حساب (√5)² = 25 بدل 5 » ne donne aucune option (9 − 25 = −16) ; les distracteurs 6 et 9 + √5 restent sans diagnostic.",
+      "preuve": "9 − 3√5 + 3√5 − 25 = −16, absent des options. 9 + √5 : on garde 9 et un seul terme ; 6 = 3 + 3.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "؛ أو حساب (√5)² = 25 بدل 5.",
+        "apres": "؛ أو الاكتفاء بجداء الحدّين الأوّلين 3 × 3 = 9 وإبقاء √5 فيُكتب 9 + √5 ؛ أو جمع 3 + 3 = 6 بدل ضربهما."
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le distracteur √7 − 2 est rattaché à « الضرب في (√7 − 2) فيبقى الجذر في المقام », qui ne le produit pas (l'explication le reconnaît : le radical reste au dénominateur).",
+      "preuve": "3(√7 − 2)/(√7 − 2)² = 3(√7 − 2)/(11 − 4√7) ≠ √7 − 2. √7 − 2 = conjugué recopié sans changer le signe.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو الضرب في (√7 − 2) فيبقى الجذر في المقام.",
+        "apres": "أو نسيان تغيير الإشارة في المرافق فيُكتب √7 − 2."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« أمّا 4 فخطأ شائع من نسيان الطرح … و6 من عدم الطرح أصلًا » : deux libellés quasi synonymes pour deux erreurs différentes (4 = oubli du terme √12 ; 6 = addition au lieu de soustraction) ; « √3 من خطأ في التبسيط » est vide.",
+      "preuve": "√48/√3 = 4 ; (4√3 + 2√3)/√3 = 6 ; clé 2 juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أمّا 4 فخطأ شائع من نسيان الطرح، و√3 من خطأ في التبسيط، و6 من عدم الطرح أصلًا.",
+        "apres": "أمّا 4 فمن إهمال الحدّ √12 كلّه (√48/√3 = 4)، و6 من جمع الحدّين بدل طرحهما ((4√3 + 2√3)/√3 = 6)، أمّا √3 فلا يصل إليه حساب صحيح للبسط."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "short_answer dont l'explication ne nomme jamais la réponse (« جذران متشابهان ») ; même défaut dans 01-pratique#6 (« الجذر التربيعي ») et 04-defi#7 (« القيمة المطلقة »).",
+      "preuve": "Lecture des trois explications.",
+      "correction": [
+        {
+          "champ": "explanation",
+          "avant": "الجمع لا يمرّ إلّا بينهما،",
+          "apres": "نسمّيهما جذرين متشابهين، والجمع لا يمرّ إلّا بينهما،"
+        },
+        {
+          "champ": "explanation (exercices/01-pratique.json#6)",
+          "avant": "ولا وجود لعدد سالب يُقبل هنا في ℝ.",
+          "apres": "ولا وجود لعدد سالب يُقبل هنا في ℝ. هذا العدد هو الجذر التربيعي للعدد a، ونرمز له بـ √a."
+        },
+        {
+          "champ": "explanation (exercices/04-defi.json#7)",
+          "avant": "الكتابة √(a²) = a ليست قاعدة،",
+          "apres": "إذن √(a²) = |a|، أي القيمة المطلقة للعدد a. الكتابة √(a²) = a ليست قاعدة،"
+        }
+      ]
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Énoncé négatif (« غير صحيحة ») non mis en évidence.",
+      "preuve": "quality-bar : « Negative stems are rare and bolded ».",
+      "correction": {
+        "champ": "prompt",
+        "avant": "أيّ من الخصائص التالية غير صحيحة بخصوص الجذور التربيعية؟",
+        "apres": "أيّ من الخصائص التالية **غير صحيحة** بخصوص الجذور التربيعية؟"
+      }
+    },
+    {
+      "lieu": "cours.md § 🛡️ خصائص الجذور: الضرب والقسمة",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Complétude manuel : l'encadré p.39 « (√a = √b) يعني (a = b) » (fiche ch.03 § IV) n'est pas enseigné ; aucune question ne le teste.",
+      "preuve": "Fiche maths.md 9eme-base, ch.03 § 2-IV et § 4 (encadré p.39).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "ولا توجد قاعدة مماثلة للجمع ولا للطرح.",
+        "apres": "ولا توجد قاعدة مماثلة للجمع ولا للطرح. ولعددين موجبين a وb: (√a = √b) يعني (a = b)."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« التحقّق: 2√5 = 2√5 » : vérification tautologique avant la vraie vérification par les carrés.",
+      "preuve": "—",
+      "correction": {
+        "champ": "explanation",
+        "avant": "التحقّق: 2√5 = 2√5، ومربّعه",
+        "apres": "التحقّق: مربّع 2√5 هو"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes et cours exact ; aucun P0, deux P1 de question (énoncé composé de 06#7, diagnostics de distracteurs faux dans 04#2) et un P1 de cours (« le radical annule le carré » contredit par les distracteurs du chapitre)."
+}

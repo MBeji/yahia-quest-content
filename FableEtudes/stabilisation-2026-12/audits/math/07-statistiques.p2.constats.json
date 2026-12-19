@@ -1,0 +1,109 @@
+{
+  "matiere": "math",
+  "chapitre": "07-statistiques (tranche 2/2)",
+  "questions_auditees": 91,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "non audité ici (tranche 1) ; rien de faux relevé dans les sections relues pour cette tranche (mode, moyenne par centres, médiane discrète — convention n/2 et n/2+1, cohérente avec 16#4–#5 et la fiche p.114).",
+    "teste_donc_enseigne": "NON pour la statistique en classes : étendue (مدى), série منقطعة/مسترسلة, الفئة المنوال, effectif cumulé croissant d'une classe (défini sur les bornes), fréquence cumulée, polygone des effectifs cumulés croissants et médiane (الموسّط) lue sur le polygone par interpolation — testés dans la plupart des questions de la tranche (fichiers 13 à 25), jamais enseignés dans cours.md ; les énoncés redonnent la définition, d'où P1 (voir constat cours.md).",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "questions fidèles à la fiche (maths.md ch.08 p.115–119) et, pour les 13 missions d'examen, aux transcriptions officielles (examens-nationaux/9eme-base/math : 2010–2019, 2024) — données recopiées sans écart ; le cours, lui, s'arrête avant la section I.2–I.3 de la fiche."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/21-examen-2015-technique-ex2-voitures-carburant-mediane-polygone.json#9",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur 8,00 attribue à la moyenne une propriété fausse : « المعدّل الحسابي الذي يقسم مجموع الاستهلاك … إلى نصفين ». La moyenne ne partage pas la somme des valeurs en deux moitiés.",
+      "preuve": "Ici x̄ = 1600 ÷ 200 = 8. Consommation (par centres) des voitures sous 8 L : 5 × 70 + 7 × 20 = 490, soit 490 ÷ 1600 = 30,6 % du total, pas 50 %. Contre-exemple général : série 1, 1, 1, 9 → x̄ = 3 ; les valeurs inférieures à 3 totalisent 3 sur 12 = 25 %. L'identification « 8,00 = la moyenne » est juste ; c'est la raison donnée qui est fausse et enseigne une erreur.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "و8,00 هو المعدّل الحسابي الذي يقسم مجموع الاستهلاك لا عدد السيّارات إلى نصفين.",
+        "apres": "و8,00 هو المعدّل الحسابي، أي مجموع الاستهلاك مقسومًا على عدد السيّارات، لا القيمة التي تقسم السيّارات إلى نصفين."
+      },
+      "arbitrage": "P0 confirmé par la session : la moyenne ne partage pas le total en deux moitiés (1, 1, 1, 9 : moyenne 3, 25 % du total sous 3).",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/24-examen-2018-technique-ex2-ordinateur-eleves-polygone-mediane.json#9",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Même erreur : « 3,05 هو المعدّل الحسابي الذي يقسم مجموع الساعات لا عدد التلاميذ إلى نصفين » — la moyenne ne partage pas la somme des heures en deux moitiés.",
+      "preuve": "x̄ = 1340 ÷ 440 ≈ 3,05. Rien dans la définition (Σ xᵢnᵢ ÷ n) ne place la moitié du total des heures sous x̄ ; contre-exemple : 1, 1, 1, 9 → x̄ = 3, part des valeurs < 3 dans le total = 3 ÷ 12 = 25 %. La propriété « partage en deux moitiés » est celle de la médiane pour l'EFFECTIF, la phrase la transpose faussement à la moyenne.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "و3,05 هو المعدّل الحسابي الذي يقسم مجموع الساعات لا عدد التلاميذ إلى نصفين.",
+        "apres": "و3,05 هو المعدّل الحسابي، أي مجموع الساعات مقسومًا على عدد التلاميذ، لا القيمة التي تقسم التلاميذ إلى نصفين."
+      },
+      "arbitrage": "P0 confirmé par la session : la moyenne ne partage pas le total en deux moitiés (1, 1, 1, 9 : moyenne 3, 25 % du total sous 3).",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏆 المنوال والوسيط — مؤشّران غير المعدّل",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "DOUBLON CONNU de la tranche 1 (07-statistiques.p1.constats.json, deux P1 en cours.md § 🏆 et § 📈) — ne compter et n'appliquer qu'une fois ; ce constat ajoute la liste des questions de la tranche 2 concernées et une correction alternative en un seul bloc. La statistique en classes, qui porte toute la tranche (13 missions d'examen national), n'est pas enseignée : étendue, série منقطعة/مسترسلة (21#1), الفئة المنوال (14#1, 15#1, 18#5, 19#3, 20#3, 21#3, 22#1, 23#1, 24#1, 25#4), effectif cumulé croissant d'une classe et fréquence cumulée (13#2, 13#6, 14#3, 15#3, 18#4, 21#5, 22#3, 23#4, 24#5, 25#5), polygone des effectifs cumulés (14#4, 15#4, 21#7, 22#5–#6, 23#6, 24#7) et médiane par interpolation sur le polygone (14#5, 15#5, 21#8–#9, 22#7–#8, 23#7, 24#8–#9, 25#8). Le cours ne définit l'effectif cumulé que pour une série discrète et ne connaît que la médiane par rang. Les énoncés redonnent chaque définition — d'où P1 et non plus. La fiche (maths.md ch.08, notions 6–17, p.115–119) met tout cela au programme et nomme la médiane الموسّط.",
+      "preuve": "grep dans cours.md : aucune occurrence de « مدى », « مسترسل », « منقطع », « الفئة المنوال », « مضلّع », « الصاعد », « الموسّط » ; seule définition de « التكرار المجمّع » : « مجموع تكرارات القيم من الأصغر حتّى القيمة المعنيّة » (série discrète). Exemple proposé recalculé : cumulés 5, 13, 20 ; n/2 = 10 sur [(10 ; 5), (20 ; 13)] → 10 + 5 × 10 ÷ 8 = 16,25 ; moyenne (25 + 120 + 175) ÷ 20 = 16 (différente, à dessein).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "n فردي ⟹ قيمة الرتبة (n+1)/2 ؛ n زوجي ⟹ **معدّل** القيمتين الوسطيّتين.\n:::",
+        "apres": "n فردي ⟹ قيمة الرتبة (n+1)/2 ؛ n زوجي ⟹ **معدّل** القيمتين الوسطيّتين.\n:::\n\n::: methode سلسلة مجمّعة في فئات (مسترسلة): المدى والفئة المنوال والتكرار المجمّع الصاعد والموسّط\n\n- السلسلة **منقطعة** إذا أُعطيت كلّ قيمة مع تكرارها، و**مسترسلة** إذا جُمّعت قيمها في فئات [a ; b[.\n- **المدى** = أكبر قيمة − أصغر قيمة ؛ وفي سلسلة مسترسلة: الطرف الأكبر للفئة الأخيرة − الطرف الأصغر للفئة الأولى.\n- **الفئة المنوال** هي الفئة ذات أكبر تكرار (والفئات لها الطول نفسه).\n- **التكرار المجمّع الصاعد** لفئة [a ; b[ هو عدد الأفراد الذين تقلّ قيمتهم قطعًا عن b ؛ وقسمته على n تعطي **التواتر المجمّع الصاعد**.\n- **مضلّع التكرارات المجمّعة الصاعدة**: نقطة أولى ترتيبتها 0 عند الطرف الأصغر للفئة الأولى، ثمّ لكلّ فئة نقطة فاصلتها طرفها الأكبر وترتيبتها تكرارها المجمّع الصاعد، ونصل بينها بقطع مستقيمة.\n- **الموسّط** (وهو الوسيط) لسلسلة مسترسلة هو فاصلة نقطة المضلّع التي ترتيبتها n/2. إذا وقعت على القطعة الواصلة بين (a ; N₁) و(b ; N₂)، نعتبر التزايد منتظمًا عليها:\n  $$ الموسّط = a + (n/2 − N₁) × (b − a) ÷ (N₂ − N₁) $$\n\n:::\n\n::: exemple الفئات [0 ; 10[ و [10 ; 20[ و [20 ; 30[ بتكرارات 5 و 8 و 7 (n = 20)\n\n1. المدى = 30 − 0 = **30**، والفئة المنوال هي **[10 ; 20[** (تكرارها 8).\n2. التكرارات المجمّعة الصاعدة: 5 ثمّ 5 + 8 = 13 ثمّ 13 + 7 = **20** ؛ ونقاط المضلّع (0 ; 0) و(10 ; 5) و(20 ; 13) و(30 ; 20).\n3. n/2 = 10 تقع بين الترتيبتين 5 و 13، أي على القطعة الواصلة بين (10 ; 5) و(20 ; 13).\n4. الموسّط = 10 + (10 − 5) × 10 ÷ (13 − 5) = 10 + 6,25 = **16,25** — وهو بين 10 و 20 كما يجب ✓.\n5. ولاحظ أنّه ليس المعدّل: (5 × 5 + 15 × 8 + 25 × 7) ÷ 20 = **16**.\n\n:::"
+      },
+      "suite": "doublon de la tranche 1 : corrigé par les ajouts de cours de 07-statistiques.p1 (étendue, الموسّط, cumulés, polygone, médiane interpolée, classe modale) ; non compté une seconde fois.",
+      "arbitrage": "rejete"
+    },
+    {
+      "lieu": "exercices/25-examen-2019-technique-ex3-usine-salaires-mediane-polygone-moyenne-classes.json#8",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« فاصلة النقطة من المضلّع التي ترتيبها نصف التكرار الكلّي » : ترتيب (rang) au lieu de ترتيبة (ordonnée). Dans une question de médiane, « rang » renvoie justement à la méthode discrète par rang : confusion de terme.",
+      "preuve": "Partout ailleurs dans la tranche (21#8, 22#7, 23#6, 24#8…) et dans la fiche, l'ordonnée d'un point est ترتيبة ; le rang d'une valeur est رتبة/ترتيب.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "التي ترتيبها نصف التكرار الكلّي",
+        "apres": "التي ترتيبتها نصف التكرار الكلّي"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/25-examen-2019-technique-ex3-usine-salaires-mediane-polygone-moyenne-classes.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« = 200 عاملًا » : après مئتان, le تمييز est un singulier au génitif (مئتا عامل), pas un accusatif.",
+      "preuve": "Règle du tamyīz : 100, 200, 1000 → مفرد مجرور ; l'accusatif ne vaut que pour 11–99 (et le dernier terme d'un composé qui s'y termine). Le même fichier écrit d'ailleurs « 200 عامل » dans les énoncés.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "= 200 عاملًا ✓",
+        "apres": "= 200 عامل ✓"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/24-examen-2018-technique-ex2-ordinateur-eleves-polygone-mediane.json#8",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« 330 − 120 = 210 تلميذًا » : 210 se lit مئتان وعشرة ; après عشرة (dernier terme), le تمييز est un pluriel au génitif : 210 تلاميذ.",
+      "preuve": "Le tamyīz d'un nombre composé suit son dernier élément : …وعشرة تلاميذ (3–10 → جمع مجرور), comme « 110 تلاميذ » écrit correctement en 24#6.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أي بـ 330 − 120 = 210 تلميذًا",
+        "apres": "أي بـ 330 − 120 = 210 تلاميذ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/21-examen-2015-technique-ex2-voitures-carburant-mediane-polygone.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "La clé « مسترسلة، لأنّ قيمها مجمّعة في فئات » recopie presque mot pour mot la définition de l'énoncé (« تُجمَّع قيمها في فئات ») : indice de forme, la question se résout par appariement de mots. Clé juste, distracteurs pertinents.",
+      "preuve": "Seule option qui reprend le verbe et le complément de la définition donnée.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "مسترسلة، لأنّ قيمها مجمّعة في فئات",
+        "apres": "مسترسلة، لأنّ الاستهلاك أُعطي بمجالات لا بقيم مفردة"
+      }
+    }
+  ],
+  "verdict": "Tranche 2 juste : 91/91 clés confirmées, données fidèles aux sujets officiels, tous les SVG et diagnostics de distracteurs recalculés exacts sauf deux explications qui prêtent à la moyenne la propriété de « partager le total en deux moitiés » (P0) ; le vrai manque est le cours, qui n'enseigne pas la statistique en classes que ces 13 missions testent."
+}

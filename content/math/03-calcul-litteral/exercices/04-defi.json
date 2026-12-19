@@ -20,15 +20,15 @@
       "competencies": ["math.alg.identites-remarquables", "math.alg.developpement"]
     },
     {
-      "prompt": "عمِّل (فلِّل) العبارة التالية تعميلًا تامًّا: 5x³ − 20x",
+      "prompt": "عمِّل (فكِّك إلى جذاء عوامل) العبارة التالية تعميلًا تامًّا: 5x³ − 20x",
       "options": [
         { "id": "a", "text": "5x(x² − 4)", "misconceptionTag": "math.alg.factorisation-partielle" },
         { "id": "b", "text": "5x(x − 2)(x + 2)" },
-        { "id": "c", "text": "(5x − 4)(x + 5)" },
+        { "id": "c", "text": "5x(x − 4)(x + 4)" },
         { "id": "d", "text": "x(5x² − 20)", "misconceptionTag": "math.alg.factorisation-partielle" }
       ],
       "correctOption": "b",
-      "explanation": "الخطوة 1 — نُخرج العامل المشترك الأكبر: 5x³ − 20x = 5x(x² − 4).\nالخطوة 2 — نلاحظ أنّ x² − 4 = x² − 2² وهو فرق مربّعين، فنعمِّله: x² − 4 = (x − 2)(x + 2).\nإذن 5x³ − 20x = 5x(x − 2)(x + 2).\nأمّا 5x(x² − 4) فتعميل جزئي فقط (لم نعمِّل x² − 4)، والصيغتان (5x − 4)(x + 5) وx(5x² − 20) خاطئتان.",
+      "explanation": "الخطوة 1 — نُخرج العامل المشترك الأكبر: 5x³ − 20x = 5x(x² − 4).\nالخطوة 2 — نلاحظ أنّ x² − 4 = x² − 2² وهو فرق مربّعين، فنعمِّله: x² − 4 = (x − 2)(x + 2).\nإذن 5x³ − 20x = 5x(x − 2)(x + 2).\nأمّا 5x(x² − 4) فتعميل جزئي فقط (لم نعمِّل x² − 4)، والصيغة 5x(x − 4)(x + 4) تنسى أنّ 4 = 2² (نشرها يعطي 5x³ − 80x)، أمّا x(5x² − 20) فتعميل ناقص: العامل المشترك الأكبر هو 5x لا x.",
       "difficulty": 3,
       "competencies": ["math.alg.factorisation", "math.alg.identites-remarquables"]
     },

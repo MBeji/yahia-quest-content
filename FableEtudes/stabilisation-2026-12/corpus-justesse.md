@@ -7,18 +7,24 @@
 > français, `math-2eme`, `svt-3eme-sec-sciences-exp`).** Empreinte du corpus sondé : `main@494bc30a` pour C2,
 > `main@23fbbe8a` pour C2b, `main@4bcfb43e` pour C2c, `main@49bdda06` pour C2d, `main@98cb9650` pour C2e,
 > `main@d6fb4f2c` pour C2f. Ce qui reste est la **vague 2** (§ 6) : des audits complets, matière par matière — **C3a
-> (2026-12-19) a fait le rang 1** : `math-3eme`, `math-4eme`, `arabic-1ere` audités en entier (`main@e3abd614`).
+> (2026-12-19) a fait le rang 1** : `math-3eme`, `math-4eme`, `arabic-1ere` audités en entier (`main@e3abd614`) ; **C3b
+> (2026-12-19) a fait la première moitié du rang 2** : `math` 9ᵉ, chapitres 01 à 07 audités en entier (`main@8bee6fc0`).
 
 ## 0. Reprise — pour la session qui continue
 
-**Où on en est (2026-12-19, après C3a)** : le sondage est clos (98 lots, 9 935 questions). La **vague 2** (§ 6) a commencé :
-C3a a audité **en entier** `math-3eme`, `math-4eme` et `arabic-1ere` (1 382 questions, dont 1 027 re-résolues en C3a — les 9
-chapitres sondés ne l'ont pas été une seconde fois), 1 clé fausse, 18 P0 et 96 P1 ; 103 corrigés, 11 reportés au propriétaire
-(§ 4, C3a). **Prochain rang du § 6 : `math` 9ᵉ en deux sessions** (2 698 questions ; trigonométrie et chapitre 10 restent au
-propriétaire), puis une passe de langue sur `sciences-vie-terre`, puis le reste relu contre l'usage du mois.
+**Où on en est (2026-12-19, après C3b)** : le sondage est clos (98 lots, 9 935 questions). La **vague 2** (§ 6) avance :
+C3a a audité en entier `math-3eme`, `math-4eme` et `arabic-1ere` (1 382 questions) ; **C3b a fait la première moitié de
+`math` 9ᵉ** : chapitres 01 à 07 (857 questions, toutes re-résolues), 0 clé fausse, 11 P0 et 45 P1 ; 53 corrigés, 3 reportés au
+propriétaire (§ 4, C3b). Les chapitres 08 et 09 avaient déjà été audités **en entier** au sondage (156 et 425 questions,
+corrigés et publiés) : ils ne sont pas repris, comme `10-angles-cercle` (47).
+
+**Prochaine session (C3c) : `math` 9ᵉ, chapitres 11 à 20** (le 10 est déjà audité en entier au sondage) — 11 (47), 12 (152),
+13 (47), 14 (36), 15 (106), 16 (82), 17 (120), 18 (380), 19 (64), 20 (179) : **1 213 questions** (857 + 628 + 1 213 = 2 698). Découpage conseillé
+(≤ 150 par auditeur) : 11+13+14 · 12 · 15 · 16+19 · 17 · `PART=1/2`, `2/2` pour 20 · `PART=1/3`, `2/3`, `3/3` pour 18. **Rien à relire de C3b** : ses
+constats sont dans `audits/math/0[1-7]*`, tous marqués `suite`. Après C3c, § 6 rang 3 (`sciences-vie-terre`, passe de langue).
 
 **État de production** : le sondage est publié (C2f : PR #1038, run 48976284202) ; C3a : PR #1095, publiée par `apply-content`
-avec `subjects="math-3eme math-4eme arabic-1ere"` (run noté au § 4).
+avec `subjects="math-3eme math-4eme arabic-1ere"` ; C3b : PR #1105, à publier avec `subjects="math"` (run noté au § 4).
 
 **Lancer un audit complet** : un chapitre = une consigne. `consigne.py` ne connaît que les lots du sondage ; pour la vague
 2, donner à l'auditeur opus le brief et la liste des chapitres (`python3 -I outils/aveugle.py <matière> <chapitre>`,
@@ -35,7 +41,8 @@ sauvegarde poussé tous les 5 chapitres.
 **Ce qui attend le propriétaire** (à ne pas trancher en session) : § 4, listes « reportés au propriétaire » de C2c à C2f
 et de C3a (technique de soustraction en 3ᵉ-4ᵉ, degrés et classement des triangles en 4ᵉ, hectomètre)
 — dix écarts de placement, les comptes de versets et la riwāya de l'éducation islamique, `arabic-8eme/23` (manuel
-101808 illisible en session), trigonométrie et chapitre 10 de 9ᵉ.
+101808 illisible en session), trigonométrie et chapitres 05, 06 et 10 de 9ᵉ (hors programme déclarés), encadrement par
+les « quatre produits » (9ᵉ, chapitres 04 et 17), terminologie جذاء / التفكيك du manuel sur tout `math` 9ᵉ (C3b).
 
 **Pièges rencontrés**
 - *Quota* : les auditeurs opus consomment ~200 000 jetons par lot de 120 questions ; à la coupure
@@ -145,6 +152,16 @@ et de C3a (technique de soustraction en 3ᵉ-4ᵉ, degrés et classement des tri
   texte déjà corrigé. Un texte répété dans une question (option = explication) se remplace borné au bloc de la question.
 - *Écarts de fiche à l'échelle d'un chapitre (C3a)* : degrés en 4ᵉ, triangles par les côtés, technique de soustraction — les
   auditeurs proposent 10 à 19 corrections ; elles vont au propriétaire (`suite` « reporté … ») avant `appliquer.py`.
+- *Cliquet « clé la plus longue » sur un énoncé retouché (C3b)* : changer le seul `prompt` d'une question dont la clé est
+  naturellement la plus longue (factorisation complète, ensemble à trois solutions) fait rougir la CI (4 questions sur 8). Raccourcir
+  la clé ou étoffer UN distracteur par une erreur réelle (`(x − 4)(x + 4)` pour x² − 4) et l'expliquer ; relancer
+  `content:tranche -- --changed --fresh --strict-longest --strict-lessons` en local AVANT de pousser.
+- *`appliquer.py` ne lit pas les tranches `.pK` ni les `acceptedAnswers` (C3b)* : un applicateur de repli a servi — fichier
+  pris dans `champ` ou `lieu`, remplacement borné au bloc de la question, listes `acceptedAnswers` remplacées en ligne ; une liste
+  écrite sur plusieurs lignes reste à la main. `answerKey.text` toujours à la main.
+- *Diagnostics « P1 dans le doute » (C3b)* : malgré la consigne, trois auditeurs sur huit ont classé P1 un distracteur attribué à
+  un calcul qui ne le donne pas ; la session les a reclassés P0 après calcul. Le dire en toutes lettres dans la consigne
+  (« si le calcul nommé ne donne pas le distracteur, c'est P0 ») a suffi pour les lots suivants.
 - *Rendu bidi des flèches (C2f)* : « → » en prose arabe n'est pas mis en miroir par le moteur ; un auditeur propose de
   réécrire les flèches une à une. C'est de la forme : axe lisibilité, d'un bloc.
 
@@ -192,6 +209,11 @@ et de C3a (technique de soustraction en 3ᵉ-4ᵉ, degrés et classement des tri
 > questions) ; leurs lignes donnent le taux mesuré sur la matière complète, pas sur l'échantillon. Chaque P0 et P1 est corrigé ou
 > reporté au propriétaire (§ 4, C3a). L'audit complet trouve plus que le sondage (`math-3eme` : 6,2 % → 11,9 %) : le
 > sondage sous-estimait les défauts du primaire, mais pas ses clés (2 fausses sur 1 382 questions, une au sondage, une en C3a).
+>
+> **C3b (2026-12-19)** : `math` 9ᵉ, chapitres 01 à 07 audités en entier (857 questions) ; la ligne `math` agrège ces 857 et
+> les 628 du sondage (08, 09, 10, déjà complets). **Sur la seule moitié auditée par C3b, le taux mesuré est 6,5 % [5,1 ; 8,4]**
+> (56 défauts majeurs), contre 2,5 % au sondage sur 08-10 : 0 clé fausse, mais des cours et des diagnostics faux que
+> l'échantillon n'avait pas tirés. Chapitres 11 à 20 non encore audités en entier (C3c).
 
 | Matière | Couv. | Questions (total) | Auditées (chap.) | Clés fausses | Expl. fausses | Cours faux | Ambiguës | Langue (P0+P1) | P0 | P1 | P2 | Défauts majeurs (IC 95 %) | Clés fausses, borne haute 95 % | Classe |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -202,7 +224,7 @@ et de C3a (technique de soustraction en 3ᵉ-4ᵉ, degrés et classement des tri
 | `french` | A | 816 | 178 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 5 | 1.1 % [0.3 ; 4.0] | 2.1 % | 🟢 |
 | `french-4eme` | D | 138 | 92 (4) | 0 | 1 | 1 | 1 | 0 | 2 | 4 | 15 | 6.5 % [3.0 ; 13.5] | 4.0 % | 🟠 |
 | `french-5eme` | D | 184 | 92 (4) | 0 | 1 | 0 | 2 | 0 | 1 | 2 | 9 | 3.3 % [1.1 ; 9.2] | 4.0 % | 🟠 |
-| `math` | A | 2698 | 628 (4) | 0 | 1 | 1 | 1 | 7 | 2 | 14 | 18 | 2.5 % [1.6 ; 4.1] | 0.6 % | 🟠 |
+| `math` | A | 2698 | **1 485 — 01-07 audit complet C3b, 08-10 au sondage** | 0 | 9 | 7 | 9 | 26 | 13 | 59 | 67 | 4.8 % [3.9 ; 6.1] | 0.2 % | 🟠 |
 | `math-1ere` | A | 317 | 77 (3) | 0 | 0 | 0 | 0 | 3 | 0 | 6 | 8 | 7.8 % [3.6 ; 16.0] | 4.8 % | 🟠 |
 | `math-3eme` | B | 344 | **344 (8) — audit complet C3a** | 0 | 9 | 4 | 1 | 10 | 13 | 28 | 19 | 11.9 % [8.9 ; 15.8] | 1.1 % | 🟠 |
 | `math-4eme` | B | 758 | **758 (18) — audit complet C3a** | 2 | 7 | 2 | 9 | 23 | 11 | 64 | 70 | 9.9 % [8.0 ; 12.2] | 1.0 % | 🟠 |
@@ -753,6 +775,73 @@ d'items dans `arabic-1ere/03` (« قَ + مَر » posé six fois) et `/07` (P2,
 script fait bien. Le reste tient au **programme** : des notions testées sans être enseignées, et des écarts avec la fiche
 (division en 3ᵉ, degrés et triangles en 4ᵉ) qu'une session ne tranche pas.
 
+### C3b (2026-12-19) — vague 2 : audit complet de `math` 9ᵉ, chapitres 01 à 07 — 0 clé fausse, 11 P0 et 45 P1 ; 53 corrigés, 3 reportés au propriétaire (PR #1105)
+
+Périmètre : les **sept premiers chapitres** de `math` 9ᵉ (857 questions, toutes re-résolues) ; `08-thales` (156) et
+`09-triangle-rectangle-trigo` (425) avaient été audités **en entier** au sondage, corrigés et publiés — passés, comme
+`10-angles-cercle`. Huit auditeurs opus à l'aveugle (≤ 126 questions chacun, deux en parallèle ; 03, 04 et 07 en deux tranches
+`PART`), `comparer.py`, jugement fichiers ouverts ; **chaque P0 arbitré par la session**, calcul refait au script (sympy).
+Empreinte du corpus : `main@8bee6fc0`.
+
+| Chapitre | Questions | Désaccords | Clés fausses | P0 | P1 | P2 | Corrigés | Reportés |
+|---|---|---|---|---|---|---|---|---|
+| `01-nombres-reels` | 62 | 1 | 0 | 2 | 5 | 8 | 7 | 0 |
+| `02-racines-carrees` | 58 | 1 | 0 | 1 | 2 | 7 | 3 | 0 |
+| `03-calcul-litteral` (2 tranches) | 223 | 1 | 0 | 1 | 7 | 10 | 8 | 0 |
+| `04-equations-inequations` (2 tranches) | 241 | 3 | 0 | 3 | 8 | 7 | 10 | 1 |
+| `05-systemes` | 47 | 1 | 0 | 0 | 6 | 4 | 5 | 1 |
+| `06-fonctions-lineaires-affines` | 47 | 1 | 0 | 1 | 6 | 7 | 6 | 1 |
+| `07-statistiques` (2 tranches) | 179 | 2 | 0 | 3 | 11 | 6 | 14 | 0 |
+| **Total** | **857** | 10 | **0** | **11** | **45** | 49 | **53** | **3** |
+
+Les 10 désaccords sont tous levés sans toucher une clé : réponses courtes justes refusées (7, devenues des P1 « formes
+acceptées »), une erreur de l'auditeur, deux normalisations du moteur (chadda, article). **Taux mesuré sur cette moitié :
+6,5 % [5,1 ; 8,4]** de défauts majeurs, contre 2,5 % au sondage sur 08-10.
+
+**P0 (11), par famille**
+- *Diagnostics de distracteurs faux* (6, dont 3 reclassés P1 → P0 par la session) : 1000/121 attribué au « produit par 100 »
+  (`01/07#1`, `#4` : ce calcul donne 1000/12,1 ; l'erreur réelle est 0,121 = 121/100) ; 93 attribué au carré de 7
+  (`03/11#2` : c'est 4 × (√7)²) ; deux diagnostics de `02/04-defi#2` qui redonnent la clé ou 2√3 + 2 ; 17 attribué à « une erreur
+  de signe » (`04/06#4` : elle donne 17/3) ; « inclure 0 parce que l'inégalité est stricte » (`04/35#7`, raison inversée).
+- *Propriété fausse de la moyenne* (2) : « la moyenne partage le total en deux moitiés » (`07/21#9`, `07/24#9` ; 1, 1, 1, 9 :
+  moyenne 3, 25 % du total sous 3).
+- *Cours et résumés faux* (3) : « la racine du facteur est l'opposé du nombre dans la parenthèse, toujours » (`04` cours, faux
+  dès que le coefficient de x n'est pas 1 : 3 − x, 2x − 1) ; « si a < 0, les images sont négatives » (`06` cours : f(−3) = 6) ;
+  « la fréquence n'égale jamais la probabilité » (`07` résumé).
+
+**P1 (45), par famille** : langue (19 : « ثلاث مساواة », « حدود متشابهة » pour deux termes, « فلِّل », « الثنائيتان محقّقتان » pour
+les équations, « تراتيب » pour « ترتيبة », « بياناتها », « 2 دنانير / 2 دينارًا / 2 بنون », « لتكن عرض », « فحلاّها », تمييز après 200 et
+210) ; notions testées jamais enseignées (10 : extraction de √(p − q√r), produit nul avant le chapitre 04, « ناطق », ∩, réunion
+d'intervalles, reste 0 de la période, étendue, الموسّط, cumulés croissants et décroissants, polygone cumulé et médiane
+interpolée — ajoutés au cours **sans titre neuf**, encadrés `exemple` / `methode` / `definition`) ; réponses courtes trop
+étroites (8) ; règles « prises à la lettre » (« الطريق الوحيد », « أحدهما يُبطل الآخر », dénombrement « toujours un produit ») ;
+hors programme (4, dont 3 reportés).
+
+**Corrections qui s'écartent de l'auditeur** : terminologie du manuel (جذاء, التفكيك إلى جذاء عوامل, الجذاء المضاعف, الموسّط) —
+donnée **une fois en glose** dans le cours et ajoutée aux réponses acceptées, sans réécrire le corpus (l'alignement global va au
+propriétaire) ; `32-devoir#8` laissé tel quel (reporté) ; quatre questions retouchées une seconde fois pour le cliquet « clé la
+plus longue » (`01/07#8` clé raccourcie ; `03/04-defi#2` distracteur `5x(x − 4)(x + 4)`, `03/06#4` distracteur {−4 ; 0 ; 4},
+expliqués ; `06/quiz#3` clé raccourcie) ; l'exemple d'étendue de `07` rattaché explicitement au premier tableau.
+
+**Reportés au propriétaire (3 + 1)** — rien tranché :
+1. **`05-systemes` et `06-fonctions-lineaires-affines` hors programme de 9ᵉ** (absents du manuel 102905), déjà déclarés hors
+   programme et conservés par la décision provisoire du 2026-08-17 — même question que la trigonométrie et le chapitre 10.
+2. **Encadrement d'un produit à bornes négatives par les « quatre produits »** (`04/32-devoir#8`, enseigné au chapitre 17) : la
+   fiche le range hors du manuel ; clé juste, question laissée telle quelle.
+3. **Terminologie officielle sur tout `math` 9ᵉ** : le manuel dit جذاء, التفكيك إلى جذاء عوامل, الجذاءات المعتبرة, الموسّط ; le corpus
+   dit جداء, التعميل, المتطابقات الشهيرة, الوسيط. Glosé dans `03` et `07` ; l'alignement de tout le corpus est une décision
+   d'auteur.
+
+**Non traité, signalé (P2)** : le mot « المرافق » employé sans définition et la rationalisation d'un dénominateur à deux radicaux
+jamais montrée (`03`, 4 questions d'examen) ; pourcentages et transposition utilisés avant d'être revus (acquis du collège) ;
+séries discrètes / continues (منقطعة / مسترسلة) non nommées dans `07`.
+
+**Ce que la vague apprend.** Les clés de 9ᵉ restent sûres (0 sur 857, 0 sur 1 485 avec le sondage). Mais l'audit complet
+triple le taux du sondage (6,5 % contre 2,5 %) : l'échantillon avait tiré les chapitres les plus propres (Thalès, missions
+d'examen). Les P0 sont les mêmes familles qu'en C3a — **diagnostics de distracteurs** et **règles générales fausses prises à la
+lettre** — et un trou de cours propre à la 9ᵉ : la **statistique en classes** (cumulés, polygone, médiane graphique), que
+13 missions du concours testent et que le cours n'enseignait pas.
+
 ## 5. Critères de sortie de l'axe — état et verdict du sondage complet
 
 | Critère | État |
@@ -786,7 +875,7 @@ question : la règle est désormais **l'usage mesuré en production sur les 30 d
 | Rang | Matières | Questions | Coût estimé | Pourquoi là |
 |---|---|---|---|---|
 | 1 | Primaire le plus joué : `math-3eme` (6,2 %), `math-4eme` (9,1 %), `arabic-1ere` (9,5 %) — ✅ **fait par C3a** (2026-12-19 : 11,9 %, 9,9 %, 9,6 % sur l'audit complet ; § 4) | 1 382 | ~2,3 M mesurés ~2,1 M | les plus jouées après les deux matières 🟢 de 9ᵉ ; chemins équivalents de C2e relus en 3ᵉ et 4ᵉ ensemble |
-| 2 | `math` 9ᵉ (2,5 %), en deux sessions | 2 698 | ~4,6 M | la matière la plus grosse et l'une des plus jouées ; trigonométrie et chapitre 10 restent au propriétaire |
+| 2 | `math` 9ᵉ (2,5 %), en deux sessions — **en cours** : moitié 1 (chapitres 01-07, 857 questions) ✅ **faite par C3b** (6,5 % sur l'audit complet ; § 4) ; 08-10 déjà complets au sondage ; **moitié 2 : chapitres 11-20 (C3c)** | 2 698 | ~4,6 M (C3b : ~2,2 M mesurés pour 857) | la matière la plus grosse et l'une des plus jouées ; trigonométrie, chapitres 05, 06 et 10 restent au propriétaire |
 | 3 | `sciences-vie-terre` (5,1 %, surtout des accords en arabe) : passe de **langue** ciblée, pas un audit complet | 1 234 | ~1 M | jouée ; ses défauts sont de langue, pas de clé |
 | 4 | Le reste du classement — primaire (`math-5eme`, `arabic-3eme`, `arabic-4eme`, `eveil-scientifique-2eme`…), collège (`math-7eme`, `math-8eme`, `arabic-8eme`), Bac, pistes libres — **relu contre l'usage du mois** au lancement de chaque session | — | — | l'ordre se recalcule à chaque session : usage du mois × taux du § 3 |
 
