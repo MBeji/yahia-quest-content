@@ -6,23 +6,25 @@
 > (2026-12-11, éducation islamique, éveil scientifique, pistes libres de français, `iq-training`, culture générale en
 > français, `math-2eme`, `svt-3eme-sec-sciences-exp`).** Empreinte du corpus sondé : `main@494bc30a` pour C2,
 > `main@23fbbe8a` pour C2b, `main@4bcfb43e` pour C2c, `main@49bdda06` pour C2d, `main@98cb9650` pour C2e,
-> `main@d6fb4f2c` pour C2f. Ce qui reste est la **vague 2** (§ 6) : des audits complets, matière par matière.
+> `main@d6fb4f2c` pour C2f. Ce qui reste est la **vague 2** (§ 6) : des audits complets, matière par matière — **C3a
+> (2026-12-19) a fait le rang 1** : `math-3eme`, `math-4eme`, `arabic-1ere` audités en entier (`main@e3abd614`).
 
 ## 0. Reprise — pour la session qui continue
 
-**Le sondage est clos** : 98 lots sur 98, 9 935 questions re-résolues à l'aveugle, corrigées, preuves dans `audits/`.
-`file-de-reprise.json` et `lots-restants.json` sont vides. Ne rien re-sonder : la suite est la **vague 2** du § 6 —
-des audits **complets** (toutes les questions d'une matière, pas un échantillon), avec la même méthode et les mêmes outils
-(`aveugle.py`, `comparer.py`, `appliquer.py`, `BRIEF-AUDITEUR.md`, `BRIEF-CORRECTEUR.md`).
+**Où on en est (2026-12-19, après C3a)** : le sondage est clos (98 lots, 9 935 questions). La **vague 2** (§ 6) a commencé :
+C3a a audité **en entier** `math-3eme`, `math-4eme` et `arabic-1ere` (1 382 questions, dont 1 027 re-résolues en C3a — les 9
+chapitres sondés ne l'ont pas été une seconde fois), 1 clé fausse, 18 P0 et 96 P1 ; 103 corrigés, 11 reportés au propriétaire
+(§ 4, C3a). **Prochain rang du § 6 : `math` 9ᵉ en deux sessions** (2 698 questions ; trigonométrie et chapitre 10 restent au
+propriétaire), puis une passe de langue sur `sciences-vie-terre`, puis le reste relu contre l'usage du mois.
 
-**État de production** : tout le sondage est publié (C2f : PR #1038, `apply-content` run 48976284202 du 2026-12-12, 28
-matières). Actions a été bloqué par la facturation du compte du 2026-12-11 17:12 UTC au 2026-12-12 au matin (voir le
-piège « facturation »).
+**État de production** : le sondage est publié (C2f : PR #1038, run 48976284202) ; C3a : PR #1095, publiée par `apply-content`
+avec `subjects="math-3eme math-4eme arabic-1ere"` (run noté au § 4).
 
 **Lancer un audit complet** : un chapitre = une consigne. `consigne.py` ne connaît que les lots du sondage ; pour la vague
 2, donner à l'auditeur opus le brief et la liste des chapitres (`python3 -I outils/aveugle.py <matière> <chapitre>`,
 puis `comparer.py`, puis jugement fichiers ouverts), **un chapitre de ≤ 150 questions par auditeur**, deux auditeurs au
-plus en parallèle (~200 000 jetons par 120 questions, ~4 à 6 min).
+plus en parallèle (~200 000 jetons par 120 questions, ~4 à 6 min). C3a : 2 à 4 chapitres par auditeur (94 à 148 questions),
+220 000 à 320 000 jetons et 5 à 11 min chacun. La consigne de C3a est dans **`CONSIGNE-VAGUE2.md`** ; la reprendre telle quelle. Avant de lancer : aucune PR ouverte ne doit toucher la matière.
 
 **Règles** (inchangées) : résolution à l'aveugle AVANT d'ouvrir le chapitre · tout désaccord = seconde résolution ·
 **tout P0 arbitré par la session, calcul refait au script** ; aucune clé changée sur un seul avis · une explication
@@ -31,6 +33,7 @@ tashkeel du primaire (1ʳᵉ-4ᵉ) jamais retiré · éducation islamique : un d
 sauvegarde poussé tous les 5 chapitres.
 
 **Ce qui attend le propriétaire** (à ne pas trancher en session) : § 4, listes « reportés au propriétaire » de C2c à C2f
+et de C3a (technique de soustraction en 3ᵉ-4ᵉ, degrés et classement des triangles en 4ᵉ, hectomètre)
 — dix écarts de placement, les comptes de versets et la riwāya de l'éducation islamique, `arabic-8eme/23` (manuel
 101808 illisible en session), trigonométrie et chapitre 10 de 9ᵉ.
 
@@ -132,6 +135,16 @@ sauvegarde poussé tous les 5 chapitres.
 - *Riwāya et compte des versets (C2f)* : la fiche impose Qālūn ; le corpus suit souvent Ḥafṣ (compte kūfī, lectures). Une
   lecture de Nāfiʿ bien attestée se corrige (al-Ghāšiya 11) ; un **compte de versets** ne se tranche pas en session (les
   auditeurs eux-mêmes s'y trompent : al-Qāriʿa vaut 8 en ḥijāzī, pas 10) — au propriétaire, muṣḥaf tunisien en main.
+- *Deux auditeurs au plus (C3a)* : lancer le suivant dès qu'un rapport arrive, mais compter ceux qui tournent — un troisième
+  lancé par erreur a été arrêté avant d'écrire et relancé par `SendMessage` (il reprend avec sa consigne).
+- *Nombres groupés en arabe (C3a)* : une correction qui écrit « 6 100 » avec une espace ordinaire fait rougir `qa:strict`
+  (« 3 758 renders 758 3 ») ; les auditeurs proposent souvent l'espace ordinaire, et un `avant` copié avec U+00A0 ne se
+  retrouve pas si l'on tape l'espace. Lancer `content:qa -- --subject <matière>` après chaque application.
+- *Constats sur le même passage (C3a)* : deux constats qui réécrivent la même ligne (`math-4eme/05` : règle des zéros et
+  « عِقْد ») — `appliquer.py --sauf` les saute tous deux (même `lieu`) ; appliquer ensuite champ par champ, le second sur le
+  texte déjà corrigé. Un texte répété dans une question (option = explication) se remplace borné au bloc de la question.
+- *Écarts de fiche à l'échelle d'un chapitre (C3a)* : degrés en 4ᵉ, triangles par les côtés, technique de soustraction — les
+  auditeurs proposent 10 à 19 corrections ; elles vont au propriétaire (`suite` « reporté … ») avant `appliquer.py`.
 - *Rendu bidi des flèches (C2f)* : « → » en prose arabe n'est pas mis en miroir par le moteur ; un auditeur propose de
   réécrire les flèches une à une. C'est de la forme : axe lisibilité, d'un bloc.
 
@@ -175,10 +188,15 @@ sauvegarde poussé tous les 5 chapitres.
 
 ## 3. Résultats par matière (sondage complet : 111 matières sur 111)
 
+> **Vague 2 (C3a, 2026-12-19)** : `math-3eme`, `math-4eme` et `arabic-1ere` sont audités **en entier** (toutes leurs
+> questions) ; leurs lignes donnent le taux mesuré sur la matière complète, pas sur l'échantillon. Chaque P0 et P1 est corrigé ou
+> reporté au propriétaire (§ 4, C3a). L'audit complet trouve plus que le sondage (`math-3eme` : 6,2 % → 11,9 %) : le
+> sondage sous-estimait les défauts du primaire, mais pas ses clés (2 fausses sur 1 382 questions, une au sondage, une en C3a).
+
 | Matière | Couv. | Questions (total) | Auditées (chap.) | Clés fausses | Expl. fausses | Cours faux | Ambiguës | Langue (P0+P1) | P0 | P1 | P2 | Défauts majeurs (IC 95 %) | Clés fausses, borne haute 95 % | Classe |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `arabic` | A | 1041 | 117 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0.0 % [0.0 ; 3.2] | 3.2 % | 🟢 |
-| `arabic-1ere` | B | 280 | 105 (3) | 0 | 1 | 0 | 3 | 3 | 2 | 8 | 8 | 9.5 % [5.3 ; 16.6] | 3.5 % | 🟠 |
+| `arabic-1ere` | B | 280 | **280 (8) — audit complet C3a** | 0 | 2 | 1 | 11 | 6 | 7 | 20 | 23 | 9.6 % [6.7 ; 13.7] | 1.4 % | 🟠 |
 | `english` | A | 545 | 132 (3) | 0 | 0 | 0 | 1 | 1 | 0 | 3 | 6 | 2.3 % [0.8 ; 6.5] | 2.8 % | 🟠 |
 | `english-8eme` | D | 205 | 164 (4) | 0 | 4 | 1 | 1 | 3 | 8 | 4 | 8 | 7.3 % [4.2 ; 12.4] | 2.3 % | 🟠 |
 | `french` | A | 816 | 178 (3) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 5 | 1.1 % [0.3 ; 4.0] | 2.1 % | 🟢 |
@@ -186,8 +204,8 @@ sauvegarde poussé tous les 5 chapitres.
 | `french-5eme` | D | 184 | 92 (4) | 0 | 1 | 0 | 2 | 0 | 1 | 2 | 9 | 3.3 % [1.1 ; 9.2] | 4.0 % | 🟠 |
 | `math` | A | 2698 | 628 (4) | 0 | 1 | 1 | 1 | 7 | 2 | 14 | 18 | 2.5 % [1.6 ; 4.1] | 0.6 % | 🟠 |
 | `math-1ere` | A | 317 | 77 (3) | 0 | 0 | 0 | 0 | 3 | 0 | 6 | 8 | 7.8 % [3.6 ; 16.0] | 4.8 % | 🟠 |
-| `math-3eme` | B | 344 | 129 (3) | 0 | 5 | 2 | 0 | 1 | 7 | 1 | 9 | 6.2 % [3.2 ; 11.8] | 2.9 % | 🟠 |
-| `math-4eme` | B | 758 | 121 (3) | 1 | 2 | 1 | 2 | 2 | 4 | 7 | 8 | 9.1 % [5.2 ; 15.5] | 4.5 % | 🟠 |
+| `math-3eme` | B | 344 | **344 (8) — audit complet C3a** | 0 | 9 | 4 | 1 | 10 | 13 | 28 | 19 | 11.9 % [8.9 ; 15.8] | 1.1 % | 🟠 |
+| `math-4eme` | B | 758 | **758 (18) — audit complet C3a** | 2 | 7 | 2 | 9 | 23 | 11 | 64 | 70 | 9.9 % [8.0 ; 12.2] | 1.0 % | 🟠 |
 | `math-5eme` | B | 524 | 129 (3) | 0 | 3 | 3 | 2 | 3 | 6 | 9 | 3 | 11.6 % [7.2 ; 18.3] | 2.9 % | 🟠 |
 | `math-6eme` | A | 1649 | 204 (3) | 0 | 0 | 0 | 7 | 2 | 0 | 9 | 6 | 4.4 % [2.3 ; 8.2] | 1.8 % | 🟠 |
 | `math-7eme` | D | 533 | 164 (4) | 0 | 2 | 0 | 3 | 3 | 2 | 10 | 12 | 7.3 % [4.2 ; 12.4] | 2.3 % | 🟠 |
@@ -665,6 +683,76 @@ lettre à lettre) ; ce qui reste est une question de riwāya et de compte des ve
 tunisien en main, peut trancher. Sortent 🟢 : `eveil-scientifique-4eme` (0 %), `-5eme` (1,4 %), `education-islamique-4eme`
 (1,4 %). Aucune matière 🔴. P2 non traités : 147.
 
+### C3a (2026-12-19) — vague 2 : audits complets de `math-3eme`, `math-4eme`, `arabic-1ere` — 1 clé fausse, 18 P0 et 96 P1 ; 103 corrigés, 11 reportés au propriétaire (PR #1095)
+
+Périmètre : les **26 chapitres non sondés** des trois matières (1 027 questions) ; les 9 chapitres sondés (C2e, 355 questions)
+avaient déjà été audités en entier, corrigés et publiés — ils n'ont pas été re-résolus. Huit auditeurs opus à l'aveugle (≤ 151
+questions chacun, deux en parallèle), `comparer.py`, jugement fichiers ouverts ; **chaque P0 arbitré par la session**, calcul,
+énumération ou géométrie de figure refaits au script. Empreinte du corpus : `main@e3abd614`.
+
+| Matière | Chapitres audités en C3a | Questions | Désaccords | Clés fausses | P0 | P1 | P2 | Corrigés | Reportés |
+|---|---|---|---|---|---|---|---|---|---|
+| `math-3eme` | 02, 03, 06, 07, 08 | 215 | 1 | 0 | 6 | 27 | 10 | 32 | 1 |
+| `math-4eme` | 02-08, 10-12, 14-18 | 637 | 3 | 1 | 7 | 57 | 62 | 54 | 10 |
+| `arabic-1ere` | 01, 02, 03, 04, 07 | 175 | 0 | 0 | 5 | 12 | 15 | 17 | 0 |
+| **Total** | 26 | **1 027** | 4 | **1** | **18** | **96** | 87 | **103** | **11** |
+
+**Réponse fausse (1)** — `math-4eme/03-nombres-jusqu-999999/exercices/04-defi.json#2` : plus petit nombre de six chiffres
+avec 6, 0, 3, 1, 0, 5 → clé « 103 056 ». L'énumération des permutations au script donne **100 356** (option b) ; l'auditeur à
+l'aveugle aussi. L'explication énonçait la bonne méthode et écrivait un autre nombre. Clé d → b, 103 056 devient le diagnostic
+du distracteur.
+
+**P0 (17 autres), par famille**
+- *Diagnostics de distracteurs faux* (9) — la famille dominante, comme au sondage : 415 et 715 attribués à « l'oubli de la
+  retenue des dizaines » (`math-3eme/03`, il donne 425 et 725), 4 067 > 4 607 « à cause du 7 des unités » (les deux en ont un,
+  `math-3eme/02`), le calcul juste 100 − 35 présenté comme l'erreur (`math-3eme/08`), 3000 ÷ 6 → 5 « en divisant les chiffres
+  non nuls » (`math-4eme/06`), 85 et 80 « par addition » (soustractions décimales 1730 − 1645 et 920 − 840, `math-4eme/12`),
+  « ÷ 4 » qui ne donne aucune option (`math-4eme/17`, reclassé), un angle « proche de 90° » tracé à 49,9° (`math-4eme/15`,
+  reclassé).
+- *Figures et cours faux* (5) : l'angle « obtus » du cours tracé à 70,7° (`math-3eme/06`) ; « 1/4 de 12 » illustré par 6
+  jetons dont 3 coloriés (`math-4eme/07`) ; « le mois a 30 ou 31 jours, l'année 365 » (`math-3eme/08`, février et l'année
+  bissextile de la fiche) ; « chaque lettre a trois formes » (`arabic-1ere/04`, les six lettres ا د ذ ر ز و n'en ont que deux) et
+  le م de « رَمْلٌ » écrit ـمـ au lieu de مـ.
+- *Langue dans un énoncé ou une option d'une matière de langue* (3, reclassés P0 par la session) : « أَيُّ الْحَرْفَيْنِ تَبْدَآنِ
+  بِهِمَا » (`arabic-1ere/01` et `/02`, une paire attendue) ; « النَّمْلَةُ … صَغِيرٌ » (`arabic-1ere/07`, accord).
+
+**P1 (96), par famille** : notions testées jamais enseignées (≈ 25 : problème inverse du périmètre, plus grand / plus petit
+nombre formé avec des chiffres, emprunt à travers un zéro, durée qui franchit l'heure, propriétés des perpendiculaires, lettres
+ل ر ز ق, « آسِفٌ ») — ajoutées au cours **sans titre neuf** ; opérations hors programme dans les explications (division en 3ᵉ, 12
+lieux : réécrites par la table de multiplication, le double ou la décomposition) ; distracteurs justes (carré ⊂ rectangle
+contradictoire, triangle rectangle isocèle, formes isolée/initiale des lettres) ; quatre figures redessinées et recalculées
+(triangles, quadrillage) ; langue (duel après 2 : « 2 طِفْلَيْنِ », « 2 قِطْعَةٍ », « 2 مِحْوَرَيْنِ » ; « عِقْد » → « عَقْد » ;
+« عَلَى حِصَانِ السَّاعَةِ », calque du français, remplacé par « تَعْبُرُ تَمَامَ السَّاعَةِ » ; « مَبْرِيّ », « أَرْبَعَةُ أَسْلِحَةٍ »…) ;
+deux questions ambiguës levées (pièce + billet introuvable, date de fin d'un voyage de 7 jours).
+
+**Corrections qui s'écartent de l'auditeur** : `math-3eme/02` « أَيُّ الرَّمْزَيْنِ » (4 questions) — énoncé seul corrigé (« أَيُّ
+رَمْزٍ »), l'option « لَا شَيْءَ مِمَّا سَبَقَ » gardée (aucune option retirée) ; `math-3eme/07` — l'encadré « مِنَ الْمُحِيطِ إِلَى
+الضِّلْعِ » proposé en `##` gardé en ligne grasse ; la figure du quart (`math-4eme/07`) a un `viewBox` élargi (120 → 210) pour
+loger 12 jetons.
+
+**Reportés au propriétaire (11)** — écarts avec la fiche, rien tranché :
+1. **Technique de la soustraction posée** (`math-3eme/03`, `math-4eme/04`) : le corpus enseigne l'emprunt par décomposition et
+   appelle « الطرح بالزيادة » le comptage vers le haut ; la fiche nomme « الطرح بالزيادة » l'équi-addition (+10 en haut, +1 en
+   bas), technique officielle jamais enseignée. Décision sur deux niveaux à la fois.
+2. **Mesure des angles en degrés** (`math-4eme/15` cours et 4 questions, `math-4eme/18` 2 questions) : la fiche 4ᵉ dit
+   « ⛔ mesure d'angle en degrés » ; le chapitre enseigne 90° et 180°.
+3. **Classement des triangles par leurs côtés** (`math-4eme/16`) : programme de 5ᵉ, terminologie non officielle (متساوي الساقين /
+   كيفي au lieu de متقايس الضلعين / عامّ).
+4. **Hectomètre** (`math-4eme/08/05-entrainement#1`) : absent de la fiche, qui transcrit le contenu publié et non le manuel
+   102407 — à vérifier manuel en main.
+**À confirmer par le propriétaire** (corrigé, hors des 11) : `arabic-1ere/03` compte les syllabes en lecture pausale (« مَوْزْ » = 1) ; la
+   convention est désormais écrite dans le cours.
+
+**Non traité, signalé** : après un nombre écrit en chiffres, le تمييز est souvent vocalisé au génitif (« 250 مِلِّيمٍ ») là où la
+règle veut l'accusatif (11-99) — P2 transversal, probablement sur plusieurs niveaux, pour une passe de langue ; doublons
+d'items dans `arabic-1ere/03` (« قَ + مَر » posé six fois) et `/07` (P2, réécriture d'auteur).
+
+**Ce que la vague apprend.** L'audit complet confirme le sondage sur les clés (1 fausse sur 1 027) mais pas sur la finition :
+11 % de défauts majeurs en moyenne sur ces 1 027 questions, contre 6 à 10 % estimés. Les deux tiers des P0 sont des
+**diagnostics de distracteurs** jamais recalculés et des **figures** qui contredisent leur exemple — deux contrôles que seul un
+script fait bien. Le reste tient au **programme** : des notions testées sans être enseignées, et des écarts avec la fiche
+(division en 3ᵉ, degrés et triangles en 4ᵉ) qu'une session ne tranche pas.
+
 ## 5. Critères de sortie de l'axe — état et verdict du sondage complet
 
 | Critère | État |
@@ -697,7 +785,7 @@ question : la règle est désormais **l'usage mesuré en production sur les 30 d
 
 | Rang | Matières | Questions | Coût estimé | Pourquoi là |
 |---|---|---|---|---|
-| 1 | Primaire le plus joué : `math-3eme` (6,2 %), `math-4eme` (9,1 %), `arabic-1ere` (9,5 %) — **C3a** | 1 382 | ~2,3 M | les plus jouées après les deux matières 🟢 de 9ᵉ ; chemins équivalents de C2e relus en 3ᵉ et 4ᵉ ensemble |
+| 1 | Primaire le plus joué : `math-3eme` (6,2 %), `math-4eme` (9,1 %), `arabic-1ere` (9,5 %) — ✅ **fait par C3a** (2026-12-19 : 11,9 %, 9,9 %, 9,6 % sur l'audit complet ; § 4) | 1 382 | ~2,3 M mesurés ~2,1 M | les plus jouées après les deux matières 🟢 de 9ᵉ ; chemins équivalents de C2e relus en 3ᵉ et 4ᵉ ensemble |
 | 2 | `math` 9ᵉ (2,5 %), en deux sessions | 2 698 | ~4,6 M | la matière la plus grosse et l'une des plus jouées ; trigonométrie et chapitre 10 restent au propriétaire |
 | 3 | `sciences-vie-terre` (5,1 %, surtout des accords en arabe) : passe de **langue** ciblée, pas un audit complet | 1 234 | ~1 M | jouée ; ses défauts sont de langue, pas de clé |
 | 4 | Le reste du classement — primaire (`math-5eme`, `arabic-3eme`, `arabic-4eme`, `eveil-scientifique-2eme`…), collège (`math-7eme`, `math-8eme`, `arabic-8eme`), Bac, pistes libres — **relu contre l'usage du mois** au lancement de chaque session | — | — | l'ordre se recalcule à chaque session : usage du mois × taux du § 3 |
