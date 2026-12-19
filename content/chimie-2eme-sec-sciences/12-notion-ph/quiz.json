@@ -1,0 +1,161 @@
+{
+  "title": "Test de compréhension ⭐ : Notion de pH",
+  "questions": [
+    {
+      "prompt": "Quelle relation définit le pH d'une solution aqueuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[OH⁻] = 10⁻ᵖᴴ",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "[H₃O⁺] = 10ᵖᴴ",
+          "misconceptionTag": "phys.ph.exposant-signe-inverse"
+        },
+        {
+          "id": "c",
+          "text": "[H₃O⁺] × pH = 10⁻¹⁴"
+        },
+        {
+          "id": "d",
+          "text": "[H₃O⁺] = 10⁻ᵖᴴ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le pH est lié à la molarité des ions hydronium par [H₃O⁺] = 10⁻ᵖᴴ ✓ : c'est l'exposant de 10 changé de signe. La relation ne concerne pas les ions OH⁻, dont la molarité se déduit ensuite du produit [H₃O⁺] × [OH⁻] = 10⁻¹⁴. Sans le signe moins, une solution de pH 2 aurait 100 mol·L⁻¹ d'ions H₃O⁺, ce qui n'existe pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, une solution a un pH de 9. Que peut-on en dire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est basique : [OH⁻] > [H₃O⁺]"
+        },
+        {
+          "id": "b",
+          "text": "Elle est acide : [H₃O⁺] > [OH⁻]",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Elle est neutre : [H₃O⁺] = [OH⁻]"
+        },
+        {
+          "id": "d",
+          "text": "Elle est basique : [OH⁻] = 10⁻⁹ mol·L⁻¹",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À 25 °C, un pH supérieur à 7 place la solution dans le domaine basique, où [OH⁻] > [H₃O⁺] ✓ : ici [H₃O⁺] = 10⁻⁹ et [OH⁻] = 10⁻⁵ mol·L⁻¹. Croire qu'un grand pH signale une solution acide, c'est lire l'échelle à l'envers. La neutralité correspond à pH = 7 exactement, et écrire [OH⁻] = 10⁻⁹ mol·L⁻¹, c'est appliquer aux ions OH⁻ la relation 10⁻ᵖᴴ, réservée aux ions H₃O⁺.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour connaître le pH d'une solution à 0,01 unité près, quel instrument utilise-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un papier pH et sa palette de teintes",
+          "misconceptionTag": "phys.chim.papier-ph-trop-precis"
+        },
+        {
+          "id": "b",
+          "text": "Le bleu de bromothymol et ses couleurs"
+        },
+        {
+          "id": "c",
+          "text": "Un pH-mètre jamais étalonné"
+        },
+        {
+          "id": "d",
+          "text": "Un pH-mètre préalablement étalonné"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le pH-mètre, étalonné avant chaque utilisation, donne le pH à 0,1 ou 0,01 unité près ✓. Le papier pH est rapide mais ne donne qu'une valeur approchée, par comparaison de teintes. Le bleu de bromothymol indique seulement par sa couleur si le milieu est acide, neutre ou basique, et un pH-mètre jamais étalonné affiche bien un nombre au centième, mais ce nombre n'est pas fiable.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On ajoute de l'eau distillée à une solution d'hydroxyde de sodium de pH 12. Comment évolue son pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il augmente et dépasse 12",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        },
+        {
+          "id": "b",
+          "text": "Il reste 12 : la soude dissoute ne change pas"
+        },
+        {
+          "id": "c",
+          "text": "Il diminue et finit par passer sous 7",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        },
+        {
+          "id": "d",
+          "text": "Il diminue en se rapprochant de 7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'eau ajoutée fait diminuer [OH⁻] ; comme [H₃O⁺] × [OH⁻] reste égal à 10⁻¹⁴, [H₃O⁺] augmente et le pH diminue en se rapprochant de 7 ✓. Il ne franchit jamais 7 : une base diluée reste basique. Appliquer à la base la règle de l'acide fait croire que le pH monte, et la quantité de soude inchangée ne suffit pas à garder le pH, puisque le volume augmente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution a un pH de 4 à 25 °C. Quelle est sa molarité en ions OH⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10⁻⁴ mol·L⁻¹",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "10⁻⁷ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "10⁻¹⁰ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "10⁻¹⁸ mol·L⁻¹",
+          "misconceptionTag": "phys.ph.quotient-exposants-mal-calcule"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "[H₃O⁺] = 10⁻⁴ mol·L⁻¹, puis [OH⁻] = 10⁻¹⁴ / 10⁻⁴ = 10⁻¹⁰ mol·L⁻¹ ✓. Donner 10⁻⁴, c'est appliquer la relation 10⁻ᵖᴴ aux ions OH⁻ ; trouver 10⁻¹⁸, c'est additionner les exposants au lieu de soustraire celui du dénominateur. La valeur 10⁻⁷ est celle de l'eau pure, que l'acide a modifiée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boisson A a un pH de 3, une boisson B un pH de 5. Comment se comparent leurs molarités en ions H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A en contient 100 fois plus que B"
+        },
+        {
+          "id": "b",
+          "text": "A en contient 2 fois plus que B",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        },
+        {
+          "id": "c",
+          "text": "B en contient 100 fois plus que A",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "A en contient environ 1,7 fois plus que B",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "[H₃O⁺] vaut 10⁻³ mol·L⁻¹ dans A et 10⁻⁵ mol·L⁻¹ dans B : le rapport est 10⁻³ / 10⁻⁵ = 10² = 100, A en contient 100 fois plus ✓. Deux unités de pH d'écart font un facteur 10 × 10, pas un rapport 5 / 3 ni une différence de 2. La plus grande molarité va au plus petit pH, donc à A.",
+      "difficulty": 2
+    }
+  ]
+}

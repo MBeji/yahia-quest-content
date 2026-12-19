@@ -1,0 +1,136 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître du pH",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une solution d'acide chlorhydrique a pour concentration 10⁻⁸ mol·L⁻¹. Que peut-on dire de son pH, à 25 °C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH < 7, car un acide dilué reste acide"
+        },
+        {
+          "id": "b",
+          "text": "pH = 8, car [H₃O⁺] = C = 10⁻⁸ mol·L⁻¹",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        },
+        {
+          "id": "c",
+          "text": "pH = −8, l'exposant de la concentration",
+          "misconceptionTag": "phys.ph.exposant-signe-inverse"
+        },
+        {
+          "id": "d",
+          "text": "pH > 7, car l'eau ajoutée a rendu la solution basique",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La relation [H₃O⁺] = 10⁻ᵖᴴ, avec [H₃O⁺] = C, ne vaut que pour une concentration C comprise entre 10⁻⁶ et 5 × 10⁻² mol·L⁻¹ : à 10⁻⁸ mol·L⁻¹, elle ne s'applique plus, et l'on ne peut pas en tirer pH = 8. Une solution d'acide, même très diluée, reste acide : son pH se rapproche de 7 sans le franchir, il reste inférieur à 7 ✓. Le piège courant est d'écrire pH = 8, ce qui ferait d'un acide une solution basique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution aqueuse contient, à 25 °C, 1000 fois plus d'ions H₃O⁺ que d'ions OH⁻. Quel est son pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5,5"
+        },
+        {
+          "id": "c",
+          "text": "8,5"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[H₃O⁺] = 10³ × [OH⁻] et [H₃O⁺] × [OH⁻] = 10⁻¹⁴, donc [H₃O⁺]² = 10³ × 10⁻¹⁴ = 10⁻¹¹ et [H₃O⁺] = 10⁻⁵·⁵ mol·L⁻¹ : pH = 5,5 ✓. Vérification : [OH⁻] = 10⁻⁸·⁵ mol·L⁻¹, et 10⁻⁵·⁵ / 10⁻⁸·⁵ = 10³. Le piège courant est de prendre le facteur 1000 = 10³ pour la molarité et de répondre 3 ; 8,5 serait le pH d'une solution contenant 1000 fois plus d'ions OH⁻ ; et 11 vient de 14 − 3, comme si [OH⁻] valait 10⁻³ mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 50 mL d'une solution d'acide nitrique de pH 2 et 100 mL d'une solution d'acide chlorhydrique de pH 3, à 25 °C. Quel est le pH du mélange ? On donne 10⁰·⁶ = 4. Donner le pH avec un chiffre après la virgule.",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05
+      },
+      "explanation": "Les molarités en ions H₃O⁺ sont 10⁻² et 10⁻³ mol·L⁻¹. n(H₃O⁺) = 10⁻² × 0,050 + 10⁻³ × 0,100 = 5,0 × 10⁻⁴ + 1,0 × 10⁻⁴ = 6,0 × 10⁻⁴ mol, dans 0,150 L : [H₃O⁺] = 4,0 × 10⁻³ mol·L⁻¹ = 10⁰·⁶ × 10⁻³ = 10⁻²·⁴, donc pH = 2,4 ✓. Le piège : faire la moyenne des pH (2,5) ou diviser par le volume d'une seule solution ; on additionne les quantités d'ions et on divise par le volume total.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On dispose de 100 mL d'une solution de soude de pH 12, à 25 °C. Coche toutes les opérations qui amènent son pH à 11.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La compléter à 1 L avec de l'eau distillée"
+        },
+        {
+          "id": "b",
+          "text": "La compléter à 200 mL avec de l'eau distillée"
+        },
+        {
+          "id": "c",
+          "text": "Y dissoudre 3,0 × 10⁻⁴ mol d'ions Fe³⁺, sans variation de volume"
+        },
+        {
+          "id": "d",
+          "text": "Y ajouter 100 mL d'une solution de soude de pH 10"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La solution contient n(OH⁻) = 10⁻² × 0,100 = 1,0 × 10⁻³ mol ; pour un pH de 11, il faut [OH⁻] = 10⁻³ mol·L⁻¹. Compléter à 1 L dilue 10 fois : [OH⁻] = 10⁻³ mol·L⁻¹, pH 11. Fe³⁺ + 3 OH⁻ → Fe(OH)₃ consomme 9,0 × 10⁻⁴ mol d'ions OH⁻ : il en reste 1,0 × 10⁻⁴ mol dans 0,100 L, soit 10⁻³ mol·L⁻¹, pH 11. Compléter à 200 mL ne dilue que 2 fois ([OH⁻] = 5 × 10⁻³ mol·L⁻¹), et le mélange avec la soude de pH 10 donne [OH⁻] = (1,0 × 10⁻³ + 1,0 × 10⁻⁵) / 0,200 ≈ 5 × 10⁻³ mol·L⁻¹ : le pH reste au-dessus de 11 dans ces deux cas, la moyenne des pH ne compte pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 60 °C, [H₃O⁺] × [OH⁻] = 10⁻¹³. Quel est le pH, à 60 °C, d'une solution d'hydroxyde de sodium de concentration 10⁻³ mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "NaOH est totalement dissocié : [OH⁻] = 10⁻³ mol·L⁻¹. À 60 °C, [H₃O⁺] = 10⁻¹³ / 10⁻³ = 10⁻¹⁰ mol·L⁻¹, donc pH = 10 ✓. Le piège : utiliser le produit 10⁻¹⁴, valable à 25 °C, et répondre 11 ; la valeur du produit dépend de la température.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout du chlorure d'hydrogène gazeux HCl dans l'eau pour obtenir 250 mL d'une solution de pH 2, à 25 °C ; HCl est totalement ionisé. Quel volume de gaz a-t-on dissous ? On donne le volume molaire gazeux V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "60 L",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "240 mL",
+          "misconceptionTag": "phys.av.concentration-prise-pour-quantite"
+        },
+        {
+          "id": "c",
+          "text": "60 mL"
+        },
+        {
+          "id": "d",
+          "text": "0,10 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "[H₃O⁺] = 10⁻² mol·L⁻¹ et HCl est totalement ionisé, donc C = 10⁻² mol·L⁻¹ et n(HCl) = C × V = 10⁻² × 0,250 = 2,5 × 10⁻³ mol. Le volume de gaz est V = n × V_M = 2,5 × 10⁻³ × 24 = 0,060 L, soit 60 mL ✓. Prendre la concentration pour la quantité de matière donne 240 mL ; utiliser 250 au lieu de 0,250 L donne 60 L ; diviser par V_M au lieu de multiplier donne 0,10 mL.",
+      "difficulty": 3
+    }
+  ]
+}

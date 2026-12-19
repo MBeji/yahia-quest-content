@@ -1,0 +1,140 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des bases",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Dans trois bêchers contenant des solutions de potasse KOH, de méthylamine CH₃NH₂ et d'ammoniac NH₃, additionnées de BBT et munies d'un thermomètre, on verse goutte à goutte de l'acide chlorhydrique, en s'arrêtant dans chaque bêcher au premier changement de teinte du BBT. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans les trois, le BBT passe du bleu au vert et la température monte"
+        },
+        {
+          "id": "b",
+          "text": "Dans les trois, le BBT passe du bleu au vert et la température baisse",
+          "misconceptionTag": "phys.base.exothermique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "Seul le bêcher de potasse change de teinte : NH₃ et CH₃NH₂ n'ont pas de groupement OH",
+          "misconceptionTag": "phys.base.groupement-oh-critere"
+        },
+        {
+          "id": "d",
+          "text": "Dans les trois, le BBT passe du jaune au vert et la température baisse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les trois solutés sont des bases : leurs solutions contiennent des ions OH⁻, qui colorent le BBT en bleu. Les ions H₃O⁺ de l'acide les font disparaître, OH⁻ + H₃O⁺ → 2 H₂O : le BBT passe du bleu au vert et, la réaction étant exothermique, la température monte, dans les trois bêchers ✓. NH₃ et CH₃NH₂ n'ont pas de groupement OH, mais ils forment des ions OH⁻ au contact de l'eau : ils ont les mêmes propriétés que la potasse. Le BBT ne part pas du jaune, couleur d'une solution acide, et une réaction exothermique ne refroidit pas la solution.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur une solution aqueuse de méthylamine CH₃NH₂.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle contient des ions OH⁻ formés à partir des molécules d'eau"
+        },
+        {
+          "id": "b",
+          "text": "Elle précipite les ions Fe³⁺ en hydroxyde de fer (III) rouille"
+        },
+        {
+          "id": "c",
+          "text": "Elle contient des ions méthylammonium CH₃NH₃⁺"
+        },
+        {
+          "id": "d",
+          "text": "Ses ions OH⁻ existaient déjà dans la molécule CH₃NH₂ avant sa mise en solution"
+        },
+        {
+          "id": "e",
+          "text": "Elle ne conduit pas le courant, car la méthylamine est formée de molécules"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "CH₃NH₂ + H₂O ⇄ CH₃NH₃⁺ + OH⁻ : l'ion OH⁻ vient de l'eau ✓, et la solution contient des ions CH₃NH₃⁺ ✓. Ses ions OH⁻ précipitent Fe³⁺ en Fe(OH)₃ ✓. La molécule CH₃NH₂ ne contient pas de groupement OH : ses ions OH⁻ ne préexistent pas, ils naissent de l'ionisation. Et, comme toute base, la méthylamine est un électrolyte : sa solution conduit le courant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle masse d'hydroxyde de baryum Ba(OH)₂, hydroxyde métallique et électrolyte fort, faut-il dissoudre pour obtenir 500 mL d'une solution qui renferme autant d'ions OH⁻ par litre qu'une solution de potasse KOH à 0,2 mol·L⁻¹ ? Répondre en g. Données : M(Ba) = 137 g·mol⁻¹ ; M(O) = 16 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 8.55,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "Pour la potasse, KOH(sd) → K⁺ + OH⁻ donne [OH⁻] = C = 0,2 mol·L⁻¹. Pour l'hydroxyde de baryum, Ba(OH)₂(sd) → Ba²⁺ + 2 OH⁻ donne [OH⁻] = 2C : il suffit de C = 0,1 mol·L⁻¹. Dans 500 mL, n = 0,1 × 0,500 = 0,05 mol ; M(Ba(OH)₂) = 137 + 2 × 17 = 171 g·mol⁻¹ ; m = 0,05 × 171 = 8,55 g ✓. Le piège : prendre C = 0,2 mol·L⁻¹ comme pour la potasse, sans écrire l'équation, donne 17,1 g, deux fois trop.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 16,8 g d'un hydroxyde métallique dans l'eau pour obtenir 500 mL de solution. On ajoute un excès de chlorure de fer (III) à 20 mL de cette solution : le précipité rouille, lavé et séché, pèse 0,428 g. Quel est cet hydroxyde ? Données : M(Fe(OH)₃) = 107 g·mol⁻¹ ; M(NaOH) = 40 ; M(KOH) = 56 ; M(Ca(OH)₂) = 74 ; M(Ba(OH)₂) = 171 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'hydroxyde de sodium NaOH"
+        },
+        {
+          "id": "b",
+          "text": "L'hydroxyde de calcium Ca(OH)₂"
+        },
+        {
+          "id": "c",
+          "text": "L'hydroxyde de baryum Ba(OH)₂",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "d",
+          "text": "L'hydroxyde de potassium KOH"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(Fe(OH)₃) = 0,428 / 107 = 4,0 × 10⁻³ mol ; trois ions OH⁻ par Fe(OH)₃ : n(OH⁻) = 1,2 × 10⁻² mol dans 20 mL, soit [OH⁻] = 0,60 mol·L⁻¹. Pour MOH, C = 0,60 mol·L⁻¹, n = 0,30 mol dans 500 mL et M = 16,8 / 0,30 = 56 g·mol⁻¹ : c'est KOH ✓. Pour M(OH)₂, C = 0,30 mol·L⁻¹, n = 0,15 mol et M = 112 g·mol⁻¹, qui ne correspond à aucun des hydroxydes proposés. Oublier le coefficient 3 donne [OH⁻] = 0,20 mol·L⁻¹ et M = 168 g·mol⁻¹, ce qui fait croire à Ba(OH)₂ ; NaOH aurait demandé 12 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 200 cm³ d'une solution de potasse KOH à 1 mol·L⁻¹ et 100 cm³ d'une solution de potasse à 0,2 mol·L⁻¹, puis on évapore toute l'eau du mélange. Quelle masse de KOH solide recueille-t-on, en g ? Donnée : M(KOH) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 12.32,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "On additionne les quantités : n = 1 × 0,200 + 0,2 × 0,100 = 0,20 + 0,02 = 0,22 mol de KOH, donc 0,22 mol d'ions K⁺ et 0,22 mol d'ions OH⁻, qui redonnent 0,22 mol de KOH à l'évaporation. m = 0,22 × 56 = 12,32 g ✓. Le piège : additionner les molarités (1,2 mol·L⁻¹) et multiplier par 0,300 L donne 0,36 mol, soit 20,16 g ; en prendre la moyenne (0,6 mol·L⁻¹) donne 10,08 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un flacon de pastilles de soude est resté ouvert plusieurs jours. On dissout 4,0 g de ces pastilles dans l'eau pour obtenir 100 mL de solution. Par précipitation avec un excès de chlorure de fer (III), on trouve [OH⁻] = 0,80 mol·L⁻¹, au lieu de 1,0 mol·L⁻¹ attendu avec de la soude pure (M(NaOH) = 40 g·mol⁻¹). Comment expliquer cet écart ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les pastilles ont perdu une partie de leur eau à l'air : 4,0 g contenaient plus de 4,0 g de NaOH pur",
+          "misconceptionTag": "phys.base.deliquescence-mal-comprise"
+        },
+        {
+          "id": "b",
+          "text": "Une partie de la soude n'est pas dissociée : elle reste en solution sous forme d'entités NaOH",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "c",
+          "text": "Les pastilles ont fixé de l'eau à l'air : 4,0 g ne contenaient que 3,2 g de NaOH"
+        },
+        {
+          "id": "d",
+          "text": "La dissolution exothermique a évaporé une partie de l'eau de la solution"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "[OH⁻] = 0,80 mol·L⁻¹ dans 100 mL donne n(OH⁻) = 0,080 mol, donc 0,080 mol de NaOH, soit 0,080 × 40 = 3,2 g. Les 4,0 g pesés contenaient 0,8 g d'eau : la soude, déliquescente, a fixé la vapeur d'eau de l'air ✓. Perdre de l'eau aurait augmenté la proportion de NaOH, et donc [OH⁻]. La soude est un électrolyte fort, sans entités NaOH non dissociées. Et une évaporation concentrerait la solution au lieu de la diluer.",
+      "difficulty": 3
+    }
+  ]
+}

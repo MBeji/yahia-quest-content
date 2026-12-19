@@ -1,0 +1,163 @@
+{
+  "title": "⭐⭐ Révision (type examen) : bases, ions et propriétés",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque mot du cours à sa signification.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Déliquescent"
+        },
+        {
+          "id": "l2",
+          "text": "Caustique"
+        },
+        {
+          "id": "l3",
+          "text": "Exothermique"
+        },
+        {
+          "id": "l4",
+          "text": "Témoin"
+        },
+        {
+          "id": "r1",
+          "text": "Qui libère de la chaleur"
+        },
+        {
+          "id": "r2",
+          "text": "Qui fixe l'humidité de l'air et s'y dissout"
+        },
+        {
+          "id": "r3",
+          "text": "Tube qui donne la couleur de référence de l'indicateur"
+        },
+        {
+          "id": "r4",
+          "text": "Qui attaque la peau et détruit les tissus vivants"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "La soude est déliquescente, car elle fixe l'humidité de l'air et s'y dissout, et caustique, car elle attaque la peau. Sa dissolution est exothermique : elle libère de la chaleur et la température monte. Le tube d'eau distillée additionnée de BBT est le témoin : il donne la couleur de départ de l'indicateur.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on une base, comme NaOH ou KOH, dont la formule réunit un cation métallique et l'anion OH⁻ ?",
+      "answerKey": {
+        "text": "hydroxyde métallique"
+      },
+      "acceptedAnswers": ["un hydroxyde métallique", "hydroxydes métalliques"],
+      "explanation": "Ces bases portent dans leur nom et dans leur formule l'anion OH⁻ associé à un cation métallique (Na⁺, K⁺). Dans l'eau, elles se dissocient : leurs ions OH⁻ existaient déjà dans le solide, à la différence de NH₃ ou de CH₃NH₂, qui s'ionisent au contact de l'eau.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 6,0 g d'hydroxyde de sodium NaOH (M = 40 g·mol⁻¹) dans l'eau pour obtenir 500 mL de solution. Quelle quantité d'ions OH⁻, en mmol, contient un prélèvement de 25 mL de cette solution ?",
+      "answerKey": {
+        "value": 7.5,
+        "tolerance": 0.1,
+        "unit": "mmol"
+      },
+      "explanation": "NaOH(sd) → Na⁺ + OH⁻ ; n = 6,0 / 40 = 0,15 mol, C = 0,15 / 0,500 = 0,30 mol·L⁻¹, donc [OH⁻] = 0,30 mol·L⁻¹. Dans 25 mL : n(OH⁻) = 0,30 × 0,025 = 7,5 × 10⁻³ mol, soit 7,5 mmol ✓. Le piège : garder 0,15 mol, la quantité dissoute dans les 500 mL, alors que le prélèvement n'en contient qu'un vingtième.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On verse de l'acide chlorhydrique dans une solution de potasse KOH jusqu'au virage du BBT. Quelle équation traduit la réaction en écrivant tous les ions apportés par les deux solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K⁺ + OH⁻ + H₃O⁺ + Cl⁻ → K⁺ + Cl⁻ + 2 H₂O"
+        },
+        {
+          "id": "b",
+          "text": "K⁺ + OH⁻ + H₃O⁺ + Cl⁻ → KCl(sd) + 2 H₂O",
+          "misconceptionTag": "phys.ident.ion-reactif-mal-attribue"
+        },
+        {
+          "id": "c",
+          "text": "K⁺ + OH⁻ + H₃O⁺ + Cl⁻ → K⁺ + Cl⁻ + H₂O",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
+        },
+        {
+          "id": "d",
+          "text": "K⁺ + OH⁻ + H₃O⁺ + Cl⁻ → K⁺ + Cl⁻ + OH⁻ + H⁺ + H₂O",
+          "misconceptionTag": "phys.acba.proton-libre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les ions OH⁻ de la potasse réagissent avec les ions H₃O⁺ de l'acide : OH⁻ + H₃O⁺ → 2 H₂O. Les ions K⁺ et Cl⁻ restent dissous, inchangés de part et d'autre : K⁺ + OH⁻ + H₃O⁺ + Cl⁻ → K⁺ + Cl⁻ + 2 H₂O ✓, avec 4 H et 2 O de chaque côté. Le chlorure de potassium est très soluble et n'apparaît qu'après évaporation ; une seule molécule d'eau laisse 2 H et 1 O manquants ; et l'écriture qui garde OH⁻ à droite décrit une réaction qui n'a pas eu lieu, avec un ion H⁺ qui n'existe pas seul.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur une solution aqueuse d'hydroxyde de sodium.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle conduit le courant électrique"
+        },
+        {
+          "id": "b",
+          "text": "Elle contient autant d'ions Na⁺ que d'ions OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "Elle contient des entités NaOH non dissociées"
+        },
+        {
+          "id": "d",
+          "text": "Elle fait virer le BBT au jaune"
+        },
+        {
+          "id": "e",
+          "text": "Ses ions sont entourés de molécules d'eau"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "La solution contient des ions, elle conduit le courant ✓. NaOH(sd) → Na⁺ + OH⁻ libère un ion de chaque, d'où autant de Na⁺ que de OH⁻ ✓, et ces ions sont hydratés ✓. La dissociation est pratiquement totale : il ne reste aucune entité NaOH. Enfin, les ions OH⁻ font virer le BBT au bleu ; c'est en solution acide qu'il vire au jaune.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un bêcher contenant de la soude et du BBT, on verse goutte à goutte de l'acide chlorhydrique. Le BBT passe du bleu au vert. Si l'on continue d'ajouter de l'acide bien au-delà de ce virage, que devient le BBT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il revient au bleu, car l'acide ajouté apporte de nouveaux ions OH⁻",
+          "misconceptionTag": "phys.base.acide-base-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Il reste vert, car le sel formé fixe la couleur de l'indicateur"
+        },
+        {
+          "id": "c",
+          "text": "Il vire au jaune, car les ions OH⁻ ajoutés en trop le colorent",
+          "misconceptionTag": "phys.base.acide-base-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Il vire au jaune, car les ions H₃O⁺ ajoutés en trop le colorent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au virage au vert, les ions OH⁻ de la soude ont disparu. L'acide versé ensuite n'a plus d'ions OH⁻ avec qui réagir : ses ions H₃O⁺ restent en solution et font virer le BBT au jaune ✓. Un acide n'apporte pas d'ions OH⁻, et les ions OH⁻ colorent le BBT en bleu, pas en jaune. Le sel dissous, lui, ne fige pas la couleur.",
+      "difficulty": 2
+    }
+  ]
+}
