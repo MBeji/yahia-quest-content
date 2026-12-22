@@ -1,0 +1,113 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Du jet d'encre au tube cathodique",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une imprimante à jet d'encre dévie des gouttelettes de masse 1,2·10⁻¹⁰ kg, lancées à 20 m·s⁻¹ entre des plaques de longueur 1,5 cm où le champ, perpendiculaire à leur vitesse, vaut 8,0·10⁵ V·m⁻¹. Le papier est à 2,0 cm du milieu des plaques. Quelle charge |q|, en 10⁻¹³ C, faut-il pour un point à 1,2 mm de la trajectoire directe ? (poids et air négligés)",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05,
+        "unit": "10⁻¹³ C"
+      },
+      "explanation": "La gouttelette sort en ligne droite depuis le milieu des plaques : tan β = 1,2 / 20 = 0,060. Or tan β = |q| E ℓ / (m v²), donc |q| = 0,060 × 1,2·10⁻¹⁰ × 400 / (8,0·10⁵ × 0,015) = 2,4·10⁻¹³ C.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron entre au point O, à 1,0 cm sous la plaque supérieure de deux plaques distantes de 2,0 cm, avec v₀ = 1,0·10⁷ m·s⁻¹ à 30° au-dessus de l'horizontale. La plaque supérieure le repousse. Quelle est la plus petite tension |U|, en volts, pour qu'il ne la touche pas ? (masse de l'électron m = 9,1·10⁻³¹ kg ; e = 1,6·10⁻¹⁹ C ; sin 30° = 0,50)",
+      "answerKey": {
+        "value": 142,
+        "tolerance": 2,
+        "unit": "V"
+      },
+      "explanation": "Le sommet doit être au plus à h = 1,0 cm de O : (v₀ sin α)² = 2 a h, donc a = (5,0·10⁶)² / 0,020 = 1,25·10¹⁵ m·s⁻². E = m a / e = 7,1·10³ V·m⁻¹, et U = E d = 7,1·10³ × 0,020 ≈ 142 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un proton entre par le trou d'une plaque à 5,0·10³ m·s⁻¹. Un champ s'oppose à sa vitesse, sous 0,50 V entre deux plaques distantes de 4,0 cm. Au bout de combien de temps, en µs au dixième, ressort-il par le trou d'entrée ? (masse du proton m = 1,67·10⁻²⁷ kg ; e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": 8.4,
+        "tolerance": 0.1,
+        "unit": "µs"
+      },
+      "explanation": "E = 0,50 / 0,040 = 12,5 V·m⁻¹ et a = eE / m = 1,198·10⁹ m·s⁻². Il avance de v₀² / (2a) ≈ 1,0 cm, moins que 4,0 cm, s'arrête, puis revient : t = 2 v₀ / a = 1,0·10⁴ / 1,198·10⁹ = 8,35·10⁻⁶ s, soit environ 8,4 µs.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des électrons partis du repos sont accélérés sous 1 200 V puis passent entre deux plaques de longueur 6,0 cm, distantes de 1,5 cm, sous 100 V, à vitesse parallèle aux plaques. L'écran est à 20 cm du milieu des plaques. Quelle est la déflexion, en cm au dixième ?",
+      "answerKey": {
+        "value": 3.3,
+        "tolerance": 0.05,
+        "unit": "cm"
+      },
+      "explanation": "v₀² = 2 e U₀ / m, donc tan β = e U ℓ / (m d v₀²) = U ℓ / (2 d U₀) = 100 × 6,0 / (2 × 1,5 × 1 200) = 0,167. Y = L tan β = 20 × 0,167 = 3,3 cm, sans connaître e ni m.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un proton part de O à v₀ = 2,0·10⁵ m·s⁻¹, à 60° au-dessus de l'axe Ox. Son accélération, constante, vaut 2,0·10¹² m·s⁻², dirigée vers les y négatifs. Coche les affirmations exactes (sin 60° = 0,866).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au sommet de la trajectoire, sa vitesse vaut 1,0·10⁵ m·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Il repasse sur l'axe Ox à la date 1,7·10⁻⁷ s"
+        },
+        {
+          "id": "c",
+          "text": "Au sommet de la trajectoire, son accélération est nulle"
+        },
+        {
+          "id": "d",
+          "text": "Le sommet de la trajectoire a pour abscisse 17 mm"
+        },
+        {
+          "id": "e",
+          "text": "Il repasse sur l'axe Ox avec la vitesse 2,0·10⁵ m·s⁻¹"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Au sommet v_y = 0, il reste v₀ cos 60° = 1,0·10⁵ m·s⁻¹. Retour : t = 2 v₀ sin α / a = 1,7·10⁻⁷ s, avec v_y = −v₀ sin α, donc la même valeur v₀. L'accélération ne s'annule jamais. Le sommet est atteint à la moitié du temps, en x = 1,0·10⁵ × 8,7·10⁻⁸ ≈ 8,7 mm : 17 mm est l'abscisse du retour.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un électron entre à mi-distance de deux plaques distantes de 2,0 cm, sous une tension de 80 V, avec une vitesse parallèle aux plaques. Il en sort écarté de 0,50 cm de sa direction d'entrée. Quel travail, en électron-volts, la force électrique a-t-elle fourni pendant la traversée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 eV"
+        },
+        {
+          "id": "b",
+          "text": "20 eV"
+        },
+        {
+          "id": "c",
+          "text": "40 eV"
+        },
+        {
+          "id": "d",
+          "text": "80 eV"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Seul le déplacement suivant le champ compte : 0,50 cm sur les 2,0 cm qui séparent les plaques, soit une tension de 80 × 0,50 / 2,0 = 20 V entre l'entrée et la sortie. L'électron, dévié vers la plaque positive, reçoit 20 eV. Le travail serait nul s'il restait sur une équipotentielle ; 40 V séparent le milieu d'une plaque, 80 V les deux plaques : il ne franchit ni l'un ni l'autre de ces écarts.",
+      "difficulty": 3
+    }
+  ]
+}
