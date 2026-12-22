@@ -7,29 +7,29 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "On prépare un tube avec 10 mL d'eau. On ajoute un sel Y gramme par gramme, en agitant, à température constante (données d'exercice) :\n- 1 g, 2 g puis 3 g au total : tout est dissous ;\n- 4 g au total : un dépôt reste.\nQue peut-on dire de la solubilité de Y ?",
+      "prompt": "On prépare un tube avec 25 mL d'eau. On ajoute un sel Y par portions de 2 g, en agitant, à température constante (données d'exercice) :\n- 2 g, 4 g puis 6 g au total : tout est dissous ;\n- 8 g au total : un dépôt reste.\nQue peut-on dire de la solubilité de Y ? On néglige la variation de volume.",
       "options": [
         {
           "id": "a",
-          "text": "Elle est comprise entre 3 g·L⁻¹ et 4 g·L⁻¹",
+          "text": "Elle est comprise entre 6 g·L⁻¹ et 8 g·L⁻¹",
           "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
         },
         {
           "id": "b",
-          "text": "Elle est comprise entre 30 g·L⁻¹ et 40 g·L⁻¹"
+          "text": "Elle est comprise entre 24 g·L⁻¹ et 32 g·L⁻¹"
         },
         {
           "id": "c",
-          "text": "Elle est comprise entre 300 g·L⁻¹ et 400 g·L⁻¹"
+          "text": "Elle est comprise entre 240 g·L⁻¹ et 320 g·L⁻¹"
         },
         {
           "id": "d",
-          "text": "Elle est supérieure à 400 g·L⁻¹, sans autre limite",
+          "text": "Elle est supérieure à 320 g·L⁻¹, sans autre limite",
           "misconceptionTag": "phys.sol.dissolution-crue-illimitee"
         }
       ],
       "correctOption": "c",
-      "explanation": "Entre 3 g et 4 g saturent 10 mL. Un litre contient 100 fois plus : la solubilité est comprise entre 300 et 400 g·L⁻¹ ✓. Les valeurs 3 et 4 sont des masses pour 10 mL, pas pour un litre.",
+      "explanation": "Entre 6 g et 8 g saturent 25 mL. Un litre contient 40 fois plus : 6 × 40 = 240 et 8 × 40 = 320, donc la solubilité est comprise entre 240 et 320 g·L⁻¹ ✓. Les valeurs 6 et 8 sont des masses pour 25 mL, pas pour un litre.",
       "difficulty": 1
     },
     {
@@ -66,16 +66,16 @@
     },
     {
       "type": "short_answer",
-      "prompt": "Une solution est saturée. Quel nom donne-t-on au solide en excès resté au fond du récipient ? Répondre en un mot.",
+      "prompt": "À 20 °C, une solution a une concentration C inférieure à la solubilité s de son soluté. Comment qualifie-t-on cette solution, par rapport à la saturation ?",
       "answerKey": {
-        "text": "dépôt"
+        "text": "non saturée"
       },
       "acceptedAnswers": [
-        "résidu",
-        "résidu solide",
-        "dépôt solide"
+        "insaturée",
+        "solution non saturée",
+        "pas saturée"
       ],
-      "explanation": "Une solution saturée ne dissout plus de soluté : la masse en trop reste à l'état solide, sous forme de cristaux que l'agitation ne fait pas disparaître.",
+      "explanation": "Tant que C < s, la solution peut encore dissoudre du soluté. La saturation n'est atteinte que lorsque C est égale à s.",
       "difficulty": 1
     },
     {
@@ -120,27 +120,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans les salines, l'eau de mer reste dans des bassins peu profonds et du sel solide finit par se déposer. Quelle est la cause principale ?",
+      "prompt": "Un bécher ouvert contient 100 mL d'une solution limpide d'un sel à 3,0 mol·L⁻¹. L'eau s'évapore lentement, à température constante. La solubilité du sel est 4,0 mol·L⁻¹. Pour quel volume la solution devient-elle tout juste saturée ?",
       "options": [
         {
           "id": "a",
-          "text": "Le volume d'eau augmente, donc la concentration devient plus faible"
+          "text": "25 mL"
         },
         {
           "id": "b",
-          "text": "L'eau s'évapore, donc la concentration monte jusqu'à la solubilité"
+          "text": "75 mL"
         },
         {
           "id": "c",
-          "text": "Le soleil transforme les ions dissous en un sel nouveau, insoluble"
+          "text": "100 mL",
+          "misconceptionTag": "phys.sol.saturee-prise-pour-concentree"
         },
         {
           "id": "d",
-          "text": "Le vent apporte dans les bassins la masse de sel que l'on récolte"
+          "text": "133 mL"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'eau s'évapore : la même quantité de sel occupe un volume plus petit. La concentration atteint la solubilité, puis le sel en excès se dépose ✓. Le sel récolté était déjà dans l'eau sous forme d'ions.",
+      "explanation": "La quantité de sel ne change pas : n = 3,0 × 0,100 = 0,30 mol. La solution est tout juste saturée quand C = s, soit V = 0,30 / 4,0 = 0,075 L = 75 mL ✓. Les 25 mL sont le volume d'eau évaporé, pas celui qui reste.",
       "difficulty": 2
     }
   ]

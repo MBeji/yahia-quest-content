@@ -286,7 +286,7 @@ Comment dissoudre le dépôt du premier, ou faire apparaître des cristaux dans 
 
 ::: methode Agir sur le volume
 
-1. Ajouter de l'eau augmente le volume : on peut dissoudre davantage, et la concentration d'une solution sans dépôt diminue.
+1. Ajouter de l'eau augmente le volume, donc la masse qui peut se dissoudre. Tant qu'il reste du dépôt, la concentration reste égale à s ; une fois tout dissous, elle diminue.
 2. Évaporer de l'eau diminue le volume : la concentration monte jusqu'à s, puis le soluté en excès se dépose.
 3. Mélanger deux solutions du même soluté : additionner les quantités, additionner les volumes, puis comparer C à s.
 
@@ -314,7 +314,7 @@ L'eau s'évapore : le volume diminue et la concentration en sel augmente. Quand 
 :::
 
 ::: retenir
-Ajouter de l'eau éloigne de la saturation ; évaporer en rapproche, puis fait déposer le soluté.
+Ajouter de l'eau dissout d'abord le dépôt, puis éloigne de la saturation ; évaporer en rapproche, puis fait déposer le soluté.
 :::
 
 > 🏆 Saturation, solubilité, ions et température : tu sais maintenant prévoir ce qui se dissout et ce qui reste au fond.

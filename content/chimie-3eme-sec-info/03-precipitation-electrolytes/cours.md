@@ -126,7 +126,7 @@ Qu'est-ce qui décide qu'un solide se forme ?
 | Fe³⁺ et OH⁻         | Fe(OH)₃   | rouille                            |
 | Zn²⁺ et OH⁻         | Zn(OH)₂   | blanc                              |
 
-Chaque ligne du tableau donne une équation simplifiée : ses deux ions à gauche, le solide à droite.
+Chaque ligne du tableau donne une équation simplifiée : ses deux ions à gauche, avec leurs coefficients, et le solide à droite.
 
 ::: figure Quatre précipités au fond de leur tube : la couleur change avec les ions réunis
 <svg viewBox="0 0 340 200"><title>Couleurs de quatre précipités</title>
@@ -184,7 +184,7 @@ On mélange 1 cm³ de NaCl à 0,1 mol·L⁻¹ avec 1 cm³ de nitrate de plomb Pb
 Les mêmes ions sont pourtant là. Qu'est-ce qui a changé ?
 
 ::: propriete
-**La concentration décide** — La précipitation ne dépend pas des quantités de matière des ions mais de leurs **concentrations**. Trop dilués, des ions qui peuvent précipiter restent en solution.
+**La concentration décide** — L'apparition d'un précipité ne dépend pas des quantités de matière des ions mais de leurs **concentrations**. Trop dilués, des ions qui peuvent précipiter restent en solution.
 :::
 
 ::: figure Les mêmes quantités d'ions dans 2 mL (à gauche, avec dépôt) puis dans 100 mL (à droite, limpide)
@@ -229,22 +229,13 @@ Le volume diminue alors que les quantités d'ions restent les mêmes. Les concen
 :::
 
 ::: retenir
-La précipitation dépend des concentrations des ions, pas seulement de leurs quantités.
+Ce sont les concentrations des ions, et non leurs quantités de matière, qui décident si un précipité apparaît.
 :::
 
 ## ⚖️ Réactif en défaut et masse de précipité
 
 On mélange 40 mL de chlorure de fer (III) FeCl₃ à 0,10 mol·L⁻¹ et 60 mL de soude NaOH à 0,10 mol·L⁻¹. Un précipité rouille apparaît.
 Quelle masse de solide peut-on recueillir ?
-
-::: methode Trouver la masse (précipitation supposée totale)
-
-1. Écrire l'équation simplifiée.
-2. Calculer la quantité de chaque ion réactif : n = C × V, avec V en litres.
-3. Diviser chaque quantité par son coefficient : le plus petit résultat désigne le **réactif en défaut**.
-4. Calculer la quantité de précipité à partir de ce réactif, puis m = n × M.
-
-:::
 
 ::: exemple Le précipité rouille
 
@@ -257,6 +248,15 @@ Quelle masse de solide peut-on recueillir ?
 
 ::: piege
 **Erreur : choisir comme réactif en défaut celui dont la quantité est la plus petite.** Ici n(Fe³⁺) est plus petit que n(OH⁻), mais il faut trois ions OH⁻ pour un ion Fe³⁺. Comparer les quantités divisées par les coefficients évite ce piège.
+:::
+
+::: methode Trouver la masse (précipitation supposée totale)
+
+1. Écrire l'équation simplifiée.
+2. Calculer la quantité de chaque ion réactif : n = C × V, avec V en litres.
+3. Diviser chaque quantité par son coefficient : le plus petit résultat désigne le **réactif en défaut**.
+4. Calculer la quantité de précipité à partir de ce réactif, puis m = n × M.
+
 :::
 
 Pour précipiter **tous** les ions d'une sorte, il faut apporter au moins la quantité exigée par l'équation. On en déduit le volume minimal de réactif : V = n / C.
@@ -285,7 +285,7 @@ Lesquels, et à quelles concentrations ?
 ::: exemple Le filtrat du précipité rouille
 
 1. Le volume total vaut 40 + 60 = 100 mL, soit 0,100 L.
-2. Fe³⁺ en excès : il en restait 4·10⁻³ − 2·10⁻³ = 2·10⁻³ mol, donc [Fe³⁺] = 0,020 mol·L⁻¹.
+2. Fe³⁺ en excès : il en reste 4·10⁻³ − 2·10⁻³ = 2·10⁻³ mol, donc [Fe³⁺] = 0,020 mol·L⁻¹.
 3. Cl⁻ spectateur : FeCl₃ en apporte 3 × 4·10⁻³ = 12·10⁻³ mol, donc [Cl⁻] = 0,12 mol·L⁻¹.
 4. Na⁺ spectateur : 6·10⁻³ mol, donc [Na⁺] = 0,060 mol·L⁻¹.
 5. Contrôle de la neutralité : 3 × 0,020 + 0,060 = 0,12 = [Cl⁻].
@@ -296,7 +296,7 @@ Lesquels, et à quelles concentrations ?
 **Erreur : diviser par le volume d'une seule solution.** Les ions Na⁺ venaient des 60 mL de soude, on est tenté de diviser par 0,060 L. Après le mélange, ils occupent les 100 mL : il faut diviser par 0,100 L.
 :::
 
-::: verifie À toi : le mélange inverse
+::: verifie À toi : le sulfate de baryum
 On mélange 10 mL de Na₂SO₄ à 0,20 mol·L⁻¹ et 10 mL de BaCl₂ à 0,20 mol·L⁻¹. Que valent [Na⁺] et [Cl⁻] après la précipitation de BaSO₄ ?
 
 ---
@@ -313,15 +313,6 @@ Concentration finale = quantité restante divisée par le volume total du mélan
 Un flacon contient une solution de chlorure de calcium CaCl₂ de concentration inconnue. On en prélève 50 mL, on ajoute du nitrate d'argent en excès, puis on filtre, on sèche et on pèse : 1,434 g de solide.
 Comment retrouver la concentration du flacon ?
 
-::: methode Exploiter la pesée
-
-1. Ajouter le réactif **en excès** pour précipiter tout l'ion cherché.
-2. Calculer la quantité de précipité : n = m / M.
-3. En déduire la quantité de l'ion avec l'équation, puis sa concentration dans la prise d'essai.
-4. Remonter au soluté avec sa dissociation, et contrôler la neutralité électrique.
-
-:::
-
 ::: exemple Le chlorure de calcium
 
 1. Équation : Ag⁺ + Cl⁻ → AgCl (sd). Donnée : M(AgCl) = 143,4 g·mol⁻¹.
@@ -334,6 +325,15 @@ Comment retrouver la concentration du flacon ?
 
 ::: piege
 **Erreur : prendre [Cl⁻] pour la concentration du flacon.** La pesée donne la quantité d'ions Cl⁻. Or chaque CaCl₂ en libère deux : il faut diviser par 2 pour obtenir C.
+:::
+
+::: methode Exploiter la pesée
+
+1. Ajouter le réactif **en excès** pour précipiter tout l'ion cherché.
+2. Calculer la quantité de précipité : n = m / M.
+3. En déduire la quantité de l'ion avec l'équation, puis sa concentration dans la prise d'essai.
+4. Remonter au soluté avec sa dissociation, et contrôler la neutralité électrique.
+
 :::
 
 ::: verifie À toi : des ions sulfate
