@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Au centre d'un solénoïde long, un teslamètre indique 2,4 mT quand I = 1,6 A. Combien de spires par mètre compte-t-il ? Arrondis à la dizaine. On donne μ₀ = 4π·10⁻⁷ S.I.",
+      "prompt": "Au centre d'un solénoïde long de 300 spires sur 20 cm, un teslamètre indique 2,4 mT. Quelle est l'intensité du courant, en ampères à 0,1 près ? On donne μ₀ = 4π·10⁻⁷ S.I.",
       "answerKey": {
-        "value": 1194,
-        "tolerance": 6,
-        "unit": "m⁻¹"
+        "value": 1.3,
+        "tolerance": 0.05,
+        "unit": "A"
       },
-      "explanation": "n = B / (μ₀ I) = 2,4·10⁻³ / (4π·10⁻⁷ × 1,6) ≈ 1194 m⁻¹, soit environ 1190. La mesure du champ permet de compter les spires sans les voir.",
+      "explanation": "n = 300 / 0,20 = 1500 m⁻¹, puis I = B / (μ₀ n) = 2,4·10⁻³ / (4π·10⁻⁷ × 1500) ≈ 1,3 A.",
       "difficulty": 2
     },
     {
@@ -99,12 +99,12 @@
         {
           "id": "c",
           "text": "En P vers la gauche ; en Q vers la gauche",
-          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+          "misconceptionTag": "phys.mag.solenoide-lignes-meme-sens"
         },
         {
           "id": "d",
           "text": "En P vers la droite ; en Q vers la droite",
-          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+          "misconceptionTag": "phys.mag.solenoide-lignes-meme-sens"
         }
       ],
       "correctOption": "a",

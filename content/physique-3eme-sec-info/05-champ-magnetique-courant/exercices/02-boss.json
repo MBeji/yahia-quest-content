@@ -16,7 +16,8 @@
         },
         {
           "id": "b",
-          "text": "3,0·10⁻⁵ T, vers le haut de la page"
+          "text": "6,0·10⁻⁵ T, vers la droite de la page",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
         },
         {
           "id": "c",
@@ -97,30 +98,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un fil de 62,8 m est entièrement bobiné sur un tube de diamètre 4,0 cm et de longueur 40 cm. Quelle est la valeur du champ au centre pour I = 0,50 A ? On donne μ₀ = 4π·10⁻⁷ S.I.",
+      "prompt": "Un fil de 62,8 m, entièrement bobiné sur un tube, forme un solénoïde long de 40 cm de longueur. Pour I = 0,50 A, le champ au centre vaut 1,0 mT. Quel est le diamètre du tube ? On donne μ₀ = 4π·10⁻⁷ S.I.",
       "options": [
         {
           "id": "a",
-          "text": "3,1·10⁻⁴ T",
-          "misconceptionTag": "phys.mag.solenoide-n-total"
+          "text": "9,9 cm",
+          "misconceptionTag": "phys.mag.solenoide-nombre-spires-mal-calcule"
         },
         {
           "id": "b",
-          "text": "7,9·10⁻⁴ T"
+          "text": "3,1 cm"
         },
         {
           "id": "c",
-          "text": "1,6·10⁻³ T",
+          "text": "1,6 cm",
           "misconceptionTag": "phys.mag.solenoide-nombre-spires-mal-calcule"
         },
         {
           "id": "d",
-          "text": "2,5·10⁻³ T",
-          "misconceptionTag": "phys.mag.solenoide-nombre-spires-mal-calcule"
+          "text": "1,3 cm"
         }
       ],
       "correctOption": "b",
-      "explanation": "Chaque spire consomme π D = 0,126 m de fil : N = 62,8 / 0,126 ≈ 500. Puis n = N / L = 500 / 0,40 = 1250 m⁻¹ et B = 4π·10⁻⁷ × 1250 × 0,50 ≈ 7,9·10⁻⁴ T. La longueur à diviser est celle de la bobine, pas celle du fil.",
+      "explanation": "On remonte la chaîne : n = B / (μ₀ I) = 1,0·10⁻³ / (4π·10⁻⁷ × 0,50) ≈ 1590 m⁻¹, puis N = n L = 1590 × 0,40 ≈ 637 spires. Chaque spire consomme 62,8 / 637 ≈ 0,0986 m de fil, soit π D : D ≈ 0,0314 m, environ 3,1 cm. Diviser par n au lieu de N donnerait 1,3 cm.",
       "difficulty": 3
     },
     {

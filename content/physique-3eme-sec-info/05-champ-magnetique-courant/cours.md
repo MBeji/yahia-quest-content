@@ -1,6 +1,6 @@
 # 🔌 Le champ magnétique créé par un courant — du fil au solénoïde
 
-> 💡 «Dans une casse, une grue soulève une carcasse de voiture puis la lâche d'un simple clic : son aimant s'allume et s'éteint avec le courant.»
+> 💡 «Dans une casse, une grue soulève une carcasse de voiture puis la lâche d'un simple clic : son **électroaimant** s'allume et s'éteint avec le courant.»
 
 Au chapitre précédent, les aimants et la Terre créaient des champs. Ici, c'est le **courant électrique** qui est la source. On dit comment s'oriente B⃗ autour d'un fil, puis à l'intérieur d'une longue bobine, et l'on calcule enfin sa valeur dans ce dernier cas. Prérequis : le vecteur B⃗ (direction, sens, valeur en tesla), la somme de deux champs, B⃗H, la composante horizontale du champ terrestre, et la tangente d'un angle.
 
@@ -34,7 +34,7 @@ Dans la figure, le point dans le petit rond signifie que le courant vient vers l
 **Erreur : dessiner B⃗f parallèle au fil, ou le long de la droite OM.** Cela tente parce que le fil et le rayon sont les deux droites que l'on voit. Mais le champ est tangent au cercle : au pas 2, il n'est ni vertical comme le fil, ni nord-sud comme OM.
 :::
 
-::: verifie À toi : l'aiguille qui ne bouge pas
+::: verifie À toi : le métal ou le courant ?
 Une aiguille sur pivot, sous un fil parallèle à elle, dévie quand on ferme le circuit. Qu'est-ce qui prouve que cette déviation vient du courant et non du métal du fil ?
 
 ---
@@ -48,7 +48,7 @@ Un courant rectiligne crée des lignes de champ circulaires centrées sur le fil
 
 ## ✋ Le sens du champ : l'observateur d'Ampère
 
-On inverse les bornes du générateur sans toucher au montage : les aiguilles autour du fil font toutes demi-tour.
+On inverse les bornes du générateur sans toucher au montage : si le courant est assez intense pour que le champ terrestre soit négligeable, les aiguilles autour du fil font toutes demi-tour.
 Comment prévoir le sens de B⃗f à partir de celui du courant ?
 
 ::: propriete
@@ -113,7 +113,7 @@ La flèche orange de la figure est la diagonale du rectangle construit sur B⃗H
 1. Pour I = 1,0 A, on lit α = 27° : Bf = 2·10⁻⁵ × tan 27° ≈ 1,0·10⁻⁵ T.
 2. Pour I = 3,0 A, on lit α = 56° : Bf = 2·10⁻⁵ × tan 56° ≈ 3,0·10⁻⁵ T.
 3. Le courant a triplé, l'angle n'a que doublé environ (27° → 56°).
-4. Sur ces mesures, c'est Bf, et non α, qui suit l'intensité.
+4. Sur ces deux mesures, Bf a triplé comme I ; l'angle α, lui, ne l'a pas fait.
 
 :::
 
@@ -161,12 +161,12 @@ Les traits gris obliques de la figure sont les spires vues de devant ; la flèch
 **Erreur : arrêter les lignes aux faces.** Cela tente parce qu'on voit la limaille surtout dehors. Or les lignes sont fermées : à l'intérieur elles vont de la face sud vers la face nord, à l'inverse de leur trajet extérieur.
 :::
 
-::: verifie À toi : au-dessus de la bobine
-Au-dessus du milieu du solénoïde de la figure, à l'extérieur, vers où pointe le pôle nord d'une aiguille ?
+::: verifie À toi : retrouver les faces
+Au-dessus d'un autre solénoïde, à l'extérieur, une ligne de champ est fléchée de la gauche vers la droite. Où est sa face nord ?
 
 ---
 
-Dehors, les lignes vont de la face nord (droite) vers la face sud (gauche) : le pôle nord pointe vers la gauche.
+Dehors, les lignes vont de la face nord vers la face sud : la ligne part donc de la gauche. La face nord est à gauche.
 :::
 
 ::: retenir
@@ -223,7 +223,7 @@ On place la sonde d'un teslamètre au centre d'un solénoïde et l'on fait varie
 De quoi dépend la pente de cette droite ?
 
 ::: definition
-**Valeur du champ intérieur** — Au centre d'un solénoïde long (L supérieure à environ 6 fois son diamètre D), dans le vide ou l'air : **B = μ₀ n I**, avec μ₀ = 4π·10⁻⁷ S.I. (perméabilité du vide), I en ampères et **n = N / L** le nombre de spires **par mètre** (en m⁻¹).
+**Valeur du champ intérieur** — Au centre d'un solénoïde long (L supérieure à 6 fois son diamètre D), dans le vide ou l'air : **B = μ₀ n I**, avec μ₀ = 4π·10⁻⁷ S.I. (perméabilité du vide), I en ampères et **n = N / L** le nombre de spires **par mètre** (en m⁻¹).
 :::
 
 La valeur B est alors la même partout à l'intérieur, loin des extrémités. Elle est proportionnelle à I et à n, et ne contient ni le diamètre ni la longueur du fil.
@@ -243,6 +243,14 @@ La valeur B est alors la même partout à l'intérieur, loin des extrémités. E
 
 ::: propriete
 **Compter les spires** — Un fil de longueur ℓ enroulé sur un cylindre de diamètre D fait N = ℓ / (π D) spires. Des spires **jointives** d'un fil de diamètre d occupent d chacune : n = 1 / d pour une couche, et deux couches bobinées dans le même sens doublent n.
+:::
+
+::: exemple Un fil de 31,4 m enroulé sur un tube (D = 5,0 cm, bobine de 40 cm)
+
+1. Une spire est un cercle : elle consomme π D = 3,14 × 0,050 = 0,157 m de fil.
+2. Le fil fait donc N = 31,4 / 0,157 = 200 spires.
+3. On divise par la longueur de la **bobine**, pas du fil : n = 200 / 0,40 = 500 m⁻¹.
+
 :::
 
 ::: piege

@@ -63,8 +63,7 @@
       "options": [
         {
           "id": "a",
-          "text": "30°",
-          "misconceptionTag": "phys.mag.deviation-proportionnelle-intensite"
+          "text": "30°"
         },
         {
           "id": "b",
@@ -113,13 +112,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Axe est-ouest, BH = 20 µT. Le solénoïde long (n = 1000 m⁻¹, I = 8,0 mA) crée au centre un champ vers l'est. Un aimant ajoute un champ vers l'ouest, et la boussole dévie de 20° vers l'ouest. Quelle valeur a le champ de l'aimant, en µT à 0,1 près ? On donne μ₀ = 4π·10⁻⁷ S.I.",
+      "prompt": "Un solénoïde long (n = 1000 m⁻¹) est placé dans un champ uniforme de 3,0 mT, perpendiculaire à son axe. Quelle intensité, en ampères à 0,1 près, donne au centre un champ total de 5,0 mT ? Champ terrestre négligeable. On donne μ₀ = 4π·10⁻⁷ S.I.",
       "answerKey": {
-        "value": 17.3,
-        "tolerance": 0.2,
-        "unit": "µT"
+        "value": 3.2,
+        "tolerance": 0.05,
+        "unit": "A"
       },
-      "explanation": "Bs = 4π·10⁻⁷ × 1000 × 0,0080 ≈ 10,1 µT vers l'est. Le champ suivant l'axe vaut 20 × tan 20° ≈ 7,3 µT vers l'ouest. L'aimant compense Bs puis ajoute 7,3 µT : 10,1 + 7,3 ≈ 17,3 µT.",
+      "explanation": "Les champs sont perpendiculaires : Bs² = 5,0² − 3,0² = 16, donc Bs = 4,0 mT. Puis I = Bs / (μ₀ n) = 4,0·10⁻³ / (4π·10⁻⁷ × 1000) ≈ 3,2 A. Soustraire les valeurs (5,0 − 3,0 = 2,0 mT) serait faux : ces champs n'ont pas la même direction.",
       "difficulty": 3
     },
     {

@@ -2,7 +2,7 @@
   "title": "Test de compréhension ⭐ : Le champ créé par un courant",
   "questions": [
     {
-      "prompt": "Une aiguille sur pivot est au repos, suivant la direction nord-sud. Un fil orienté est-ouest passe juste au-dessus d'elle. On ferme le circuit : l'aiguille ne bouge pas. Quelle explication est compatible avec le cours ?",
+      "prompt": "Une aiguille sur pivot est au repos, suivant la direction nord-sud. Un fil orienté est-ouest passe juste au-dessus d'elle. On ferme le circuit : l'aiguille ne bouge pas. Pourquoi ?",
       "options": [
         {
           "id": "a",
@@ -19,7 +19,7 @@
         },
         {
           "id": "d",
-          "text": "La composante B⃗H ne peut pas être modifiée par le champ d'un courant"
+          "text": "Le champ terrestre empêche tout courant de faire tourner une aiguille"
         }
       ],
       "correctOption": "a",
@@ -62,7 +62,8 @@
         },
         {
           "id": "b",
-          "text": "Vers le lecteur, hors de la page"
+          "text": "Vers le haut, à l'opposé du fil",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
         },
         {
           "id": "c",
@@ -71,11 +72,10 @@
         },
         {
           "id": "d",
-          "text": "Vers le haut, à l'opposé du fil",
-          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+          "text": "Vers le lecteur, hors de la page"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "L'observateur d'Ampère est couché sur le fil, la tête vers la droite, et regarde M, vers le haut de la page. Son bras gauche tendu pointe vers le lecteur : B⃗(M) sort de la page.",
       "difficulty": 2
     },
@@ -89,13 +89,11 @@
         },
         {
           "id": "b",
-          "text": "Une valeur forte sur l'axe et nulle près des spires",
-          "misconceptionTag": "phys.mag.uniforme-valeur-seule"
+          "text": "Une valeur forte sur l'axe et nulle près des spires"
         },
         {
           "id": "c",
-          "text": "Une valeur qui change de signe au milieu de la bobine",
-          "misconceptionTag": "phys.mag.face-bobine-regle-inversee"
+          "text": "Une valeur qui change de signe au milieu de la bobine"
         },
         {
           "id": "d",
@@ -133,33 +131,34 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un solénoïde long crée en son centre un champ de valeur B. On le remplace par un autre, long lui aussi, ayant 2 fois plus de spires et 4 fois plus de longueur, avec le même courant. Que devient la valeur du champ ?",
+      "prompt": "À courant fixé, quelle modification d'un solénoïde long double la valeur du champ en son centre ?",
       "options": [
         {
           "id": "a",
-          "text": "B / 4",
+          "text": "Doubler N et L en même temps",
           "misconceptionTag": "phys.mag.solenoide-rapport-n-sur-l"
         },
         {
           "id": "b",
-          "text": "B / 2"
+          "text": "Doubler N en gardant la même L"
         },
         {
           "id": "c",
-          "text": "2 B",
+          "text": "Doubler L en gardant le même N",
           "misconceptionTag": "phys.mag.solenoide-rapport-n-sur-l"
         },
         {
           "id": "d",
-          "text": "8 B"
+          "text": "Doubler D en gardant N et L",
+          "misconceptionTag": "phys.mag.solenoide-diametre-intervient"
         }
       ],
       "correctOption": "b",
-      "explanation": "n = N / L devient 2N / 4L = n / 2, et B = μ₀ n I est divisée par 2 : B / 2. Regarder N seul ou L seule conduit à une réponse fausse.",
+      "explanation": "À courant fixé, B suit n = N / L. Doubler N à longueur égale double n, donc B. Doubler N et L ensemble laisse n inchangé, doubler L seule le divise par 2, et le diamètre D n'intervient pas.",
       "difficulty": 2
     },
     {
-      "prompt": "La droite de la figure donne le champ au centre d'un solénoïde en fonction du courant. Quelle valeur prévoit-on pour I = 2,8 A ?\n<svg viewBox=\"0 0 340 225\"><title>Droite donnant le champ au centre d'un solénoïde en fonction de l'intensité, passant par l'origine et par le point d'abscisse 2 ampères et d'ordonnée 5 millitesla</title><line x1=\"138.3\" y1=\"185\" x2=\"138.3\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"138.3\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"221.7\" y1=\"185\" x2=\"221.7\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"221.7\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"305\" y1=\"185\" x2=\"305\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"305\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"55\" y1=\"146.2\" x2=\"305\" y2=\"146.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"150.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"55\" y1=\"107.5\" x2=\"305\" y2=\"107.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"111.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"55\" y1=\"68.8\" x2=\"305\" y2=\"68.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"72.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"55\" y1=\"30\" x2=\"305\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"34\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"55\" y1=\"185\" x2=\"316\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"323,185 314,189 314,181\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,16 59,25 51,25\" fill=\"#0f172a\"/><text x=\"307\" y=\"217\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (A)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B (mT)</text><line x1=\"55\" y1=\"185\" x2=\"288.3\" y2=\"49.4\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"221.7\" cy=\"88.1\" r=\"4\" fill=\"#c2410c\"/><line x1=\"221.7\" y1=\"88.1\" x2=\"221.7\" y2=\"185\" stroke=\"#c2410c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"88.1\" x2=\"221.7\" y2=\"88.1\" stroke=\"#c2410c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"47\" y=\"92.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text></svg>",
+      "prompt": "La droite de la figure donne le champ au centre d'un solénoïde en fonction du courant. Quelle valeur prévoit-on pour I = 2,8 A ?\n<svg viewBox=\"0 0 340 225\"><title>Droite donnant le champ au centre d'un solénoïde en fonction de l'intensité, passant par l'origine et par le point d'abscisse 2 ampères et d'ordonnée 5 millitesla</title><line x1=\"138.3\" y1=\"185\" x2=\"138.3\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"138.3\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"221.7\" y1=\"185\" x2=\"221.7\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"221.7\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"305\" y1=\"185\" x2=\"305\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"305\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"55\" y1=\"146.2\" x2=\"305\" y2=\"146.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"150.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"55\" y1=\"107.5\" x2=\"305\" y2=\"107.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"111.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"55\" y1=\"68.8\" x2=\"305\" y2=\"68.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"72.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"55\" y1=\"30\" x2=\"305\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"34\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"55\" y1=\"185\" x2=\"316\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"323,185 314,189 314,181\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,16 59,25 51,25\" fill=\"#0f172a\"/><text x=\"307\" y=\"217\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (A)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B (mT)</text><line x1=\"55\" y1=\"185\" x2=\"255\" y2=\"68.8\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"221.7\" cy=\"88.1\" r=\"4\" fill=\"#c2410c\"/><line x1=\"221.7\" y1=\"88.1\" x2=\"221.7\" y2=\"185\" stroke=\"#c2410c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"88.1\" x2=\"221.7\" y2=\"88.1\" stroke=\"#c2410c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"47\" y=\"92.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text></svg>",
       "options": [
         {
           "id": "a",
