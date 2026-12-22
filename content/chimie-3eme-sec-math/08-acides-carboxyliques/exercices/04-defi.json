@@ -1,0 +1,131 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'enquêteur des carboxyles",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On mélange 20 mL d'acide éthanoïque pur (d = 1,05) et 16 mL de butan-1-ol pur (d = 0,81). Quelle masse d'éthanoate de butyle, en g, ne peut-on jamais dépasser ? Arrondir au dixième. M : acide 60 ; butan-1-ol 74 ; ester 116 g·mol⁻¹ ; eau : 1,0 g·mL⁻¹.",
+      "answerKey": {
+        "value": 20.3,
+        "tolerance": 0.2,
+        "unit": "g"
+      },
+      "explanation": "n(acide) = 20 × 1,05 / 60 = 0,350 mol et n(alcool) = 16 × 0,81 / 74 = 0,175 mol. L'alcool limite : au plus 0,175 mol d'ester, soit 0,175 × 116 = 20,3 g. La réaction étant limitée, la masse réellement obtenue reste inférieure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un acide de formule C₆H₁₂O₂ a une chaîne principale de 4 carbones, et son carbone 2 porte deux atomes d'hydrogène. Quel est cet acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "acide 3,3-diméthylbutanoïque"
+        },
+        {
+          "id": "b",
+          "text": "acide 2,3-diméthylbutanoïque"
+        },
+        {
+          "id": "c",
+          "text": "acide 2-éthylbutanoïque"
+        },
+        {
+          "id": "d",
+          "text": "acide 2,2-diméthylbutanoïque"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le carbone 2 avec deux H ne porte aucune ramification : les deux carbones restants sont sur le carbone 3, sous forme de deux méthyles (un éthyle allongerait la chaîne), d'où l'acide 3,3-diméthylbutanoïque. Les autres ont au moins un groupe sur le carbone 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un acide carboxylique saturé porte, dans son nom systématique, une ramification propyle –CH₂–CH₂–CH₃. Combien d'atomes de carbone sa molécule compte-t-elle au minimum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7",
+          "misconceptionTag": "phys.acar.chaine-principale-trop-courte"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le propyle se greffe au plus tôt sur le carbone 2. Pour que la chaîne principale ne passe pas par lui, il faut au moins 3 carbones après le carbone 2 : elle en compte 5, et 5 + 3 = 8. C'est l'acide 2-propylpentanoïque. Avec 7, la vraie chaîne passerait par le propyle : acide 2-éthylpentanoïque.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des tubes identiques d'un mélange d'estérification sont dosés par la même soude à 1,0 mol·L⁻¹. Il en faut 11,2 mL à 10 min et 8,4 mL à 30 min. Quelle quantité d'ester s'est formée dans un tube entre ces deux dates ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,4 mmol"
+        },
+        {
+          "id": "b",
+          "text": "2,8 mmol"
+        },
+        {
+          "id": "c",
+          "text": "5,1 mmol"
+        },
+        {
+          "id": "d",
+          "text": "8,4 mmol",
+          "misconceptionTag": "phys.acar.dosage-acide-restant-pris-pour-ester"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'acide restant diminue de 11,2 − 8,4 = 2,8 mmol, car la part du catalyseur est la même dans les deux dosages et s'élimine dans la différence : il s'est formé 2,8 mmol d'ester. La valeur 8,4 mmol est celle du dosage à 30 min, qui mesure surtout l'acide qui reste.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange d'acide méthanoïque (M = 46 g·mol⁻¹) et d'acide propanoïque (M = 74 g·mol⁻¹) pèse 6,28 g. Avec du zinc en excès, il dégage au total 1,20 L de dihydrogène (V_M = 24 L·mol⁻¹). Quelle quantité d'acide méthanoïque contient-il, en mmol ?",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "mmol"
+      },
+      "explanation": "n(H₂) = 0,0500 mol, donc 0,100 mol d'acides en tout. S'il n'y avait que de l'acide propanoïque, la masse serait 7,40 g. Il manque 1,12 g ; chaque mole d'acide méthanoïque à la place d'une mole d'acide propanoïque retire 28 g : 1,12 / 28 = 0,040 mol, soit 40 mmol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution d'acide chlorhydrique et une solution d'acide éthanoïque ont le même volume et, au départ, la même concentration en ions H₃O⁺. On ajoute du zinc en excès à chacune et on attend la fin. Laquelle dégage le plus de dihydrogène ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune : leurs ions H₃O⁺ sont en même quantité",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "L'acide chlorhydrique, car il est totalement ionisé"
+        },
+        {
+          "id": "c",
+          "text": "L'acide éthanoïque, car ses molécules s'ionisent à leur tour"
+        },
+        {
+          "id": "d",
+          "text": "L'acide éthanoïque, car sa molécule a quatre atomes d'hydrogène"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'acide chlorhydrique n'a pas d'autre réserve que ses ions H₃O⁺. L'acide éthanoïque contient en plus beaucoup de molécules intactes : quand le zinc consomme les ions H₃O⁺, elles en fournissent d'autres. Seul l'hydrogène du carboxyle est cédé, pas les trois du groupe CH₃.",
+      "difficulty": 3
+    }
+  ]
+}
