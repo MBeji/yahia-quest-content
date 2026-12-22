@@ -1,0 +1,112 @@
+{
+  "title": "Boss ⭐⭐⭐ : Trier, dévier, compter",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un proton tourne dans une chambre à champ uniforme sur un cercle de rayon 15 cm avec une énergie cinétique de 30 keV. Quelle est la valeur de la force de Lorentz, en 10⁻¹⁴ N (au dixième) ? Donnée : 1 eV = 1,6·10⁻¹⁹ J.",
+      "answerKey": {
+        "value": 6.4,
+        "tolerance": 0.05,
+        "unit": "10⁻¹⁴ N"
+      },
+      "explanation": "F = m v² / R et m v² = 2 Ec : F = 2 × 30·10³ × 1,6·10⁻¹⁹ / 0,15 = 6,4·10⁻¹⁴ N. Ni la masse ni le champ ne sont nécessaires. Oublier le facteur 2 donne 3,2.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Des ions partis du repos sont accélérés sous la même tension puis déviés par le même champ. Coche les couples d'ions que l'appareil NE sépare PAS (masses proportionnelles aux nombres de masse).",
+      "options": [
+        {
+          "id": "a",
+          "text": "¹²C⁺ et ²⁴Mg²⁺"
+        },
+        {
+          "id": "b",
+          "text": "¹⁴N⁺ et ²⁸Si²⁺"
+        },
+        {
+          "id": "c",
+          "text": "¹²C⁺ et ²⁴Mg⁺"
+        },
+        {
+          "id": "d",
+          "text": "¹⁶O⁺ et ¹⁶O²⁺"
+        },
+        {
+          "id": "e",
+          "text": "⁷Li⁺ et ¹⁴N⁺"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Le rayon est proportionnel à √(m / |q|) : deux ions de même rapport masse sur charge arrivent au même point. 12/1 = 24/2 et 14/1 = 28/2. Les autres couples ont des rapports différents : 12 et 24, 16 et 8, 7 et 14.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron tourne dans un champ uniforme de 1,2·10⁻³ T, sa vitesse étant perpendiculaire au champ. Combien de tours COMPLETS effectue-t-il en 1,0 µs ? Données : e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg.",
+      "answerKey": {
+        "value": 33,
+        "tolerance": 0,
+        "unit": "tours"
+      },
+      "explanation": "T = 2π m / (e B) = 2,98·10⁻⁸ s. Le rapport 1,0·10⁻⁶ / 2,98·10⁻⁸ vaut 33,6 : 33 tours sont achevés, le 34ᵉ ne l'est pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un filtre de vitesse, E pointe vers le bas, B entre dans la page et les ions arrivent de la gauche. Le filtre laisse passer tout droit la vitesse v₀. Un ion NÉGATIF arrive moins vite que v₀. De quel côté est-il dévié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le haut de la page"
+        },
+        {
+          "id": "b",
+          "text": "Vers le bas de la page"
+        },
+        {
+          "id": "c",
+          "text": "Il reste sur sa ligne droite"
+        },
+        {
+          "id": "d",
+          "text": "Vers l'intérieur de la page"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur une charge négative, la force électrique est opposée à E, donc vers le haut, et la force magnétique vers le bas. Celle-ci vaut |q| v B, plus petite que |q| E quand v est inférieure à v₀ = E / B : la force électrique l'emporte, vers le haut. Répondre vers le bas, c'est raisonner comme pour un ion positif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un spectrographe, des ions accélérés sous 4 000 V frappent le centre d'une fente collectrice située à 40,0 cm de la fente d'entrée. Le collecteur reçoit les ions qui arrivent entre 39,8 cm et 40,2 cm. Jusqu'à quelle tension, en volts (à l'unité près), ces mêmes ions sont-ils encore recueillis, le champ magnétique restant fixe ?",
+      "answerKey": {
+        "value": 4040,
+        "tolerance": 1,
+        "unit": "V"
+      },
+      "explanation": "d = 2R est proportionnelle à √U, donc U est proportionnelle à d². La tension limite vaut 4 000 × (40,2 / 40,0)² = 4040 V. Prendre U proportionnelle à d donne 4 020 V, deux fois trop peu d'écart.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des ions ¹²C⁺ et ¹⁴C⁺ entrent au même instant par la même fente, perpendiculairement à un champ de 0,25 T, et font chacun un demi-tour avant de frapper la plaque. Combien de temps après le premier impact le second se produit-il, en nanosecondes (à l'unité près) ? Données : e = 1,6·10⁻¹⁹ C ; nucléon 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 262,
+        "tolerance": 2,
+        "unit": "ns"
+      },
+      "explanation": "La durée d'un demi-tour est π m / (e B), quelle que soit la vitesse. L'écart vaut π × 2 × 1,67·10⁻²⁷ / (1,6·10⁻¹⁹ × 0,25) = 2,62·10⁻⁷ s, soit 262 ns. L'ion le plus lourd arrive en second.",
+      "difficulty": 3
+    }
+  ]
+}

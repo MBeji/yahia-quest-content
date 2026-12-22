@@ -1,0 +1,131 @@
+{
+  "title": "⭐⭐ Révision : Reconnaître et exploiter les montages",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un montage inverseur à AO idéal en régime linéaire, u_e est positive et le courant qui traverse R₁, dirigé vers E⁻, vaut 0,25 mA. On a R₂ = 24 kΩ. Calcule u_s, en volts (avec son signe), à 0,1 près.",
+      "answerKey": {
+        "value": -6.0,
+        "tolerance": 0.05,
+        "unit": "V"
+      },
+      "explanation": "i⁻ = 0, donc le même courant traverse R₂. E⁻ étant à 0 V, u_s = −R₂ i = −24 000 × 0,25·10⁻³ = −6 V. Aucune valeur de R₁ n'est nécessaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sommateur inverseur à AO idéal reçoit deux sinusoïdes en phase. Sans changer leurs amplitudes, on fait passer leur fréquence commune de 100 Hz à 170 Hz. Que devient u_s, sans saturation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son amplitude augmente et sa période diminue"
+        },
+        {
+          "id": "b",
+          "text": "Son amplitude reste la même et sa période diminue"
+        },
+        {
+          "id": "c",
+          "text": "Son amplitude diminue et sa période diminue"
+        },
+        {
+          "id": "d",
+          "text": "Son amplitude reste la même et sa période ne change pas"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La relation u_s = −R₃ (u₁/R₁ + u₂/R₂) ne contient pas la fréquence : les coefficients sont inchangés. u_s suit les entrées à chaque instant, donc sa période passe, comme la leur, de 10 ms à environ 5,9 ms.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au banc d'essai, un voltmètre lit 0,50 V efficace à l'entrée d'un amplificateur non inverseur, et l'oscilloscope montre 4,24 V de tension maximale en sortie (sinusoïdale, non écrêtée). Sachant que R₁ = 1,0 kΩ, calcule R₂ en kΩ, à 0,1 près.",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.1,
+        "unit": "kΩ"
+      },
+      "explanation": "Il faut comparer deux valeurs de même nature : U_e,max = 0,50 × √2 = 0,707 V. L'amplification vaut 4,24 / 0,707 = 6,0, donc R₂ = (6,0 − 1) × 1,0 = 5 kΩ. Diviser 4,24 par 0,50 mêle maximale et efficace.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sommateur inverseur a R₂ = 5,0 kΩ et R₃ = 10 kΩ en contre-réaction ; R₁ est inconnue. Il reçoit une sinusoïde u₁ (à travers R₁) et une tension continue u₂ (à travers R₂). Les courbes de u₁ et de u_s sont données ci-dessous, sans saturation. Que valent R₁ et u₂ ?\n<svg viewBox=\"0 0 340 200\"><title>Tensions u1 et u_s en fonction du temps, graduées en volts</title><line x1=\"50.0\" y1=\"170.0\" x2=\"310.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"174.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"50.0\" y1=\"148.0\" x2=\"310.0\" y2=\"148.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"152.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"50.0\" y1=\"126.0\" x2=\"310.0\" y2=\"126.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"130.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"50.0\" y1=\"104.0\" x2=\"310.0\" y2=\"104.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"108.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"50.0\" y1=\"82.0\" x2=\"310.0\" y2=\"82.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"86.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"50.0\" y1=\"60.0\" x2=\"310.0\" y2=\"60.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"64.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"50.0\" y1=\"38.0\" x2=\"310.0\" y2=\"38.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"42.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"50.0\" y1=\"16.0\" x2=\"310.0\" y2=\"16.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"44.0\" y=\"20.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"50.0\" y1=\"60.0\" x2=\"317.0\" y2=\"60.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"325.0,60.0 317.0,63.6 317.0,56.4\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"185.0\" x2=\"50.0\" y2=\"14.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"50.0,6.0 53.6,14.0 46.4,14.0\" fill=\"#0f172a\"/><text x=\"58.0\" y=\"12.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">u (V)</text><text x=\"330.0\" y=\"76.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><polyline points=\"50.0,60.0 52.2,55.4 54.3,50.9 56.5,46.4 58.7,42.1 60.8,38.0 63.0,34.1 65.2,30.6 67.3,27.3 69.5,24.4 71.7,21.9 73.8,19.8 76.0,18.2 78.2,17.0 80.3,16.2 82.5,16.0 84.7,16.2 86.8,17.0 89.0,18.2 91.2,19.8 93.3,21.9 95.5,24.4 97.7,27.3 99.8,30.6 102.0,34.1 104.2,38.0 106.3,42.1 108.5,46.4 110.7,50.9 112.8,55.4 115.0,60.0 117.2,64.6 119.3,69.1 121.5,73.6 123.7,77.9 125.8,82.0 128.0,85.9 130.2,89.4 132.3,92.7 134.5,95.6 136.7,98.1 138.8,100.2 141.0,101.8 143.2,103.0 145.3,103.8 147.5,104.0 149.7,103.8 151.8,103.0 154.0,101.8 156.2,100.2 158.3,98.1 160.5,95.6 162.7,92.7 164.8,89.4 167.0,85.9 169.2,82.0 171.3,77.9 173.5,73.6 175.7,69.1 177.8,64.6 180.0,60.0 182.2,55.4 184.3,50.9 186.5,46.4 188.7,42.1 190.8,38.0 193.0,34.1 195.2,30.6 197.3,27.3 199.5,24.4 201.7,21.9 203.8,19.8 206.0,18.2 208.2,17.0 210.3,16.2 212.5,16.0 214.7,16.2 216.8,17.0 219.0,18.2 221.2,19.8 223.3,21.9 225.5,24.4 227.7,27.3 229.8,30.6 232.0,34.1 234.2,38.0 236.3,42.1 238.5,46.4 240.7,50.9 242.8,55.4 245.0,60.0 247.2,64.6 249.3,69.1 251.5,73.6 253.7,77.9 255.8,82.0 258.0,85.9 260.2,89.4 262.3,92.7 264.5,95.6 266.7,98.1 268.8,100.2 271.0,101.8 273.2,103.0 275.3,103.8 277.5,104.0 279.7,103.8 281.8,103.0 284.0,101.8 286.2,100.2 288.3,98.1 290.5,95.6 292.7,92.7 294.8,89.4 297.0,85.9 299.2,82.0 301.3,77.9 303.5,73.6 305.7,69.1 307.8,64.6 310.0,60.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><polyline points=\"50.0,126.0 52.2,130.6 54.3,135.1 56.5,139.6 58.7,143.9 60.8,148.0 63.0,151.9 65.2,155.4 67.3,158.7 69.5,161.6 71.7,164.1 73.8,166.2 76.0,167.8 78.2,169.0 80.3,169.8 82.5,170.0 84.7,169.8 86.8,169.0 89.0,167.8 91.2,166.2 93.3,164.1 95.5,161.6 97.7,158.7 99.8,155.4 102.0,151.9 104.2,148.0 106.3,143.9 108.5,139.6 110.7,135.1 112.8,130.6 115.0,126.0 117.2,121.4 119.3,116.9 121.5,112.4 123.7,108.1 125.8,104.0 128.0,100.1 130.2,96.6 132.3,93.3 134.5,90.4 136.7,87.9 138.8,85.8 141.0,84.2 143.2,83.0 145.3,82.2 147.5,82.0 149.7,82.2 151.8,83.0 154.0,84.2 156.2,85.8 158.3,87.9 160.5,90.4 162.7,93.3 164.8,96.6 167.0,100.1 169.2,104.0 171.3,108.1 173.5,112.4 175.7,116.9 177.8,121.4 180.0,126.0 182.2,130.6 184.3,135.1 186.5,139.6 188.7,143.9 190.8,148.0 193.0,151.9 195.2,155.4 197.3,158.7 199.5,161.6 201.7,164.1 203.8,166.2 206.0,167.8 208.2,169.0 210.3,169.8 212.5,170.0 214.7,169.8 216.8,169.0 219.0,167.8 221.2,166.2 223.3,164.1 225.5,161.6 227.7,158.7 229.8,155.4 232.0,151.9 234.2,148.0 236.3,143.9 238.5,139.6 240.7,135.1 242.8,130.6 245.0,126.0 247.2,121.4 249.3,116.9 251.5,112.4 253.7,108.1 255.8,104.0 258.0,100.1 260.2,96.6 262.3,93.3 264.5,90.4 266.7,87.9 268.8,85.8 271.0,84.2 273.2,83.0 275.3,82.2 277.5,82.0 279.7,82.2 281.8,83.0 284.0,84.2 286.2,85.8 288.3,87.9 290.5,90.4 292.7,93.3 294.8,96.6 297.0,100.1 299.2,104.0 301.3,108.1 303.5,112.4 305.7,116.9 307.8,121.4 310.0,126.0\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.6\"/><line x1=\"210.0\" y1=\"190.0\" x2=\"232.0\" y2=\"190.0\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"238.0\" y=\"194.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">u₁</text><line x1=\"265.0\" y1=\"190.0\" x2=\"287.0\" y2=\"190.0\" stroke=\"#b91c1c\" stroke-width=\"3\"/><text x=\"293.0\" y=\"194.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">u_s</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "R₁ = 5,0 kΩ ; u₂ = +1,5 V"
+        },
+        {
+          "id": "b",
+          "text": "R₁ = 10 kΩ ; u₂ = −1,5 V",
+          "misconceptionTag": "phys.ao.signe-sortie-inverse"
+        },
+        {
+          "id": "c",
+          "text": "R₁ = 10 kΩ ; u₂ = +1,5 V"
+        },
+        {
+          "id": "d",
+          "text": "R₁ = 5,0 kΩ ; u₂ = +3,0 V",
+          "misconceptionTag": "phys.ao.sommateur-coefficients-oublies"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u_s oscille entre −5 V et −1 V : amplitude 2 V autour de −3 V. L'amplitude de u₁ est aussi 2 V, donc R₃/R₁ = 1 et R₁ = 10 kΩ. La partie constante vaut −(R₃/R₂) u₂ = −2 u₂ = −3 V, d'où u₂ = +1,5 V. Trouver 5,0 kΩ compare la valeur crête à crête de u_s (4 V) à l'amplitude de u₁ ; +3,0 V oublie le coefficient 2 ; −1,5 V oublie l'inversion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le même générateur (u_e = 2,0 V) alimente tour à tour un inverseur et un non inverseur, chacun avec R₁ = 10 kΩ et un AO idéal non saturé. Quel courant débite-t-il dans chaque cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inverseur : 0,20 mA ; non inverseur : 0"
+        },
+        {
+          "id": "b",
+          "text": "Inverseur : 0 ; non inverseur : 0,20 mA"
+        },
+        {
+          "id": "c",
+          "text": "Inverseur : 0 ; non inverseur : 0",
+          "misconceptionTag": "phys.ao.courant-entree-nul-mal-applique"
+        },
+        {
+          "id": "d",
+          "text": "Inverseur : 0,20 mA ; non inverseur : 0,20 mA"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans l'inverseur, le générateur alimente R₁ reliée à la masse virtuelle : i = 2,0/10 000 = 0,20 mA. Dans le non inverseur, il est relié à E⁺ seule, et i⁺ = 0. Le « courant d'entrée nul » concerne l'AO, pas la source de l'inverseur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On alimente un montage non inverseur en ±12 V au lieu de ±15 V, la saturation valant l'alimentation. Comment change sa caractéristique u_s = f(u_e) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Même pente, paliers plus bas atteints pour |u_e| plus grand"
+        },
+        {
+          "id": "b",
+          "text": "Pente plus faible, paliers plus bas aux mêmes valeurs de u_e"
+        },
+        {
+          "id": "c",
+          "text": "Pente plus forte, paliers plus bas atteints pour |u_e| plus petit"
+        },
+        {
+          "id": "d",
+          "text": "Même pente, paliers plus bas atteints pour |u_e| plus petit"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La pente 1 + R₂/R₁ est fixée par les résistances, pas par l'alimentation. La saturation passe de 15 V à 12 V : |u_e| = V_sat/|G| diminue. Réduire la pente confondrait l'alimentation avec l'amplification.",
+      "difficulty": 2
+    }
+  ]
+}
