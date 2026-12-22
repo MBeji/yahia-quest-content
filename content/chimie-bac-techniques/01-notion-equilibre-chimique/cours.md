@@ -95,7 +95,7 @@ Pour étudier la réaction entre l'acide éthanoïque et l'éthanol, on réparti
 Comment mesurer x à une date donnée, alors que le mélange continue de réagir ?
 
 ::: definition
-**Trempe et dosage** — À la date t, on sort un tube et on le refroidit dans l'eau glacée : la trempe ralentit fortement la réaction. On dose alors les acides présents par la soude de concentration C_B (volume V_B). Le tube témoin, non chauffé, demande V_B0. L'acide disparu, donc x, vaut (V_B0 − V_B)·C_B.
+**Trempe et dosage** — À la date t, on sort un tube et on le refroidit dans l'eau glacée : la trempe ralentit fortement la réaction. On dose alors les acides présents par la soude de concentration C_B, avec un indicateur coloré (la phénolphtaléine) : son changement de couleur signale l'équivalence, atteinte pour le volume V_B. Le tube témoin, non chauffé, demande V_B0. L'acide disparu, donc x, vaut (V_B0 − V_B)·C_B.
 :::
 
 | élément du montage  | rôle                                                  |
@@ -244,7 +244,7 @@ Comment nommer cet état où rien ne bouge sans qu'aucun réactif ait disparu ?
 Cas limite : un mélange froid, sans catalyseur, peut sembler constant sur quelques minutes parce que la réaction est très lente ; il n'est pas pour autant à l'équilibre.
 :::
 
-::: verifie À toi : juger trois relevés
+::: verifie À toi : juger deux relevés
 Un mélange contient, à 30 min, des quantités d'ester et d'eau de 3,0 mmol, et à 50 min de 4,1 mmol, avec de l'acide et de l'alcool restants. Est-il à l'équilibre à 30 min ?
 
 ---
