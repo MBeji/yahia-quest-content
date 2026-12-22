@@ -129,7 +129,7 @@ En composantes, F⃗·AB⃗ = F_x Δx + F_y Δy. Il est moteur si W > 0, résist
 <svg viewBox="0 0 340 195"><title>Deux chemins différents de A à B : l'un horizontal puis vertical, l'autre sinueux, même dénivelée entre zA et zB</title><line x1="30" y1="185" x2="30" y2="29" stroke="#0f172a" stroke-width="1.8"/><polygon points="30,20 26,29 34,29" fill="#0f172a"/><text x="18" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">z</text><line x1="30" y1="160" x2="330" y2="160" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="30" y1="60" x2="330" y2="60" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><text x="20" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">zA</text><text x="20" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">zB</text><polyline points="60,160 270,160 270,60" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linejoin="round"/><polyline points="60,160 80,120 120,135 150,80 200,95 230,45 270,60" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round"/><circle cx="60" cy="160" r="4" fill="#0f172a" stroke="#0f172a" stroke-width="1.6"/><circle cx="270" cy="60" r="4" fill="#0f172a" stroke="#0f172a" stroke-width="1.6"/><text x="56" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="284" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><line x1="300" y1="70" x2="300" y2="111" stroke="#b91c1c" stroke-width="2.4"/><polygon points="300,120 304,111 296,111" fill="#b91c1c"/><text x="314" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">g⃗</text><text x="170" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">chemin 1</text><text x="125" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">chemin 2</text></svg>
 :::
 
-Sur la figure, seules les altitudes zA et zB comptent pour le poids. Avec un axe Oz vertical vers le haut : W(P⃗) = m g (z_A − z_B) ; avec un axe vers le bas, les termes s'échangent : W(P⃗) = m g (z_B − z_A).
+Sur la figure, seules les altitudes zA et zB comptent pour le poids. Avec un axe Oz vertical vers le haut : W(P⃗) = m g (z_A − z_B), axe vers le haut ; avec un axe vers le bas, les termes s'échangent : W(P⃗) = m g (z_B − z_A).
 
 ::: exemple La caisse et la manivelle
 
@@ -156,7 +156,7 @@ W = m g (z_A − z_B) = 4,0 × 9,8 × (2,0 − 3,5) = −58,8 J : résistant, et
 :::
 
 ::: retenir
-W = F⃗·AB⃗ pour une force constante ; W(P⃗) = m g (z_A − z_B) ; couple constant : W = ℳ Δθ.
+W = F⃗·AB⃗ pour une force constante ; W(P⃗) = m g (z_A − z_B), axe vers le haut ; couple constant : W = ℳ Δθ.
 :::
 
 ## ⚖️ Le théorème de l'énergie cinétique

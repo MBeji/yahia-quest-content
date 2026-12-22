@@ -2,7 +2,7 @@
 
 - **Point, système, translation** : Ec = ½ m v² (v² = vx² + vy²) ; système : Σ ½ m_i v_i² ; solide en translation : ½ M v_G² ; Ec dépend du référentiel.
 - **Rotation autour d'un axe fixe** : Ec = ½ J θ'² ; jante m R², disque ½ m R², sphère (2/5) m R², barre m l²/12 (milieu) ou m l²/3 (extrémité) ; les énergies des parties s'ajoutent.
-- **Travail** : W = F⃗·AB⃗ = F AB cos α ; poids : m g (z_A − z_B), indépendant du chemin ; couple constant : ℳ Δθ, en radians.
+- **Travail** : W = F⃗·AB⃗ = F AB cos α ; poids : m g (z_A − z_B) avec un axe vers le haut, indépendant du chemin ; couple constant : ℳ Δθ, en radians.
 - **Théorème** : dans un référentiel galiléen, ΔEc = ΣW de toutes les forces, extérieures et intérieures ; dEc/dt = F⃗·v⃗ pour un solide en translation.
 - **Méthode** : système, référentiel, deux états, bilan des travaux, théorème en lettres ; droite expérimentale comparée à la relation théorique.
 - **Forces intérieures** : travail total nul pour un solide rigide, pas forcément pour un système déformable ; frottement intérieur : dissipatif.
