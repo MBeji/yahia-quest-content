@@ -1,0 +1,125 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le chimiste du laboratoire de contrôle",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Cocher les noms correctement construits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4-méthylpentan-4-ol"
+        },
+        {
+          "id": "b",
+          "text": "3-méthylbutan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "2-éthylpropan-2-ol"
+        },
+        {
+          "id": "d",
+          "text": "2-propylhexan-1-ol"
+        },
+        {
+          "id": "e",
+          "text": "3-propylbutan-1-ol"
+        }
+      ],
+      "explanation": "3-méthylbutan-2-ol et 2-propylhexan-1-ol respectent les règles ✓. Les autres se corrigent en 2-méthylpentan-2-ol, 2-méthylbutan-2-ol et 3-méthylhexan-1-ol.",
+      "difficulty": 2,
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      }
+    },
+    {
+      "prompt": "(A), de formule C₅H₁₂O et de chaîne ramifiée, s'oxyde en (B) qui précipite avec la DNPH et ne rosit pas le Schiff. (C), de même chaîne que (A), résiste à l'oxydation ménagée. Quel est le couple (A ; C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pentan-2-ol ; 2-méthylbutan-2-ol"
+        },
+        {
+          "id": "b",
+          "text": "3-méthylbutan-2-ol ; 2-méthylbutan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "3-méthylbutan-2-ol ; 2,2-diméthylpropan-1-ol",
+          "misconceptionTag": "phys.alc.classe-par-ramification"
+        },
+        {
+          "id": "d",
+          "text": "3-méthylbutan-1-ol ; 2-méthylbutan-2-ol"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B est une cétone, donc A est secondaire et ramifié : 3-méthylbutan-2-ol. C a la même chaîne (méthylbutane) et ne s'oxyde pas, il est tertiaire : 2-méthylbutan-2-ol ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sérum contient au plus 4,6 g·L⁻¹ d'éthanol. On en dose 10 mL par excès de KMnO₄ acidifié à 0,050 mol·L⁻¹, l'éthanol donnant l'acide éthanoïque. Quel volume de cette solution faut-il au minimum, en mL, pour que l'oxydant ne manque pas ? M(C₂H₆O) = 46 g·mol⁻¹.",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "Au plus m = 4,6 × 0,010 = 0,046 g, soit n = 1,0 × 10⁻³ mol d'éthanol. Il faut 4/5 × 1,0 × 10⁻³ = 8,0 × 10⁻⁴ mol de MnO₄⁻, soit V = 8,0 × 10⁻⁴ / 0,050 = 0,016 L = 16 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon de 0,440 g d'un alcool primaire saturé est entièrement oxydé en acide carboxylique. Cet acide, isolé, est dosé : il faut 10,0 mL de soude à 0,500 mol·L⁻¹ (une mole d'acide consomme une mole de OH⁻). Combien d'atomes de carbone compte l'alcool ? M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "n(acide) = n(OH⁻) = 0,500 × 0,0100 = 5,0 × 10⁻³ mol = n(alcool), la chaîne étant conservée. M = 0,440 / 0,0050 = 88 g·mol⁻¹, donc 14n + 18 = 88 et n = 5 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange de 0,100 mol d'éthanol et de propan-1-ol donne par combustion complète 0,240 mol de CO₂. Quelle masse d'éthanol, en g, contenait-il ? M(C₂H₆O) = 46 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2.76,
+        "tolerance": 0.03,
+        "unit": "g"
+      },
+      "explanation": "Si x mol d'éthanol : 2x + 3 × (0,100 − x) = 0,240, soit x = 0,060 mol. La masse est 0,060 × 46 = 2,76 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un médicament empêche, dans le foie, l'enzyme qui transforme l'éthanal en acide éthanoïque, mais pas celle qui transforme l'éthanol en éthanal. Après avoir bu de l'alcool, quel composé s'accumule, et quel réactif le révélerait sans répondre à l'éthanol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide éthanoïque, révélé par le papier pH"
+        },
+        {
+          "id": "b",
+          "text": "L'acide éthanoïque, révélé par la DNPH"
+        },
+        {
+          "id": "c",
+          "text": "L'éthanal, révélé par le réactif de Schiff"
+        },
+        {
+          "id": "d",
+          "text": "L'éthanal, révélé par le permanganate acidifié"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La seconde étape étant bloquée, l'éthanal s'accumule, avec ses maux de tête. Le réactif de Schiff rosit avec lui et pas avec l'éthanol, alors que le permanganate réagirait avec les deux ✓.",
+      "difficulty": 2
+    }
+  ]
+}
