@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : équation du second degré à paramètre réel, construction des racines et triangle équilatéral direct",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Soit a un réel et (E_a) l'équation, dans ℂ :\nz² − (1 + a)(1 + i)z + i(1 + a²) = 0\nQuel est son discriminant Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Δ = 2i(a − 1)²"
+        },
+        {
+          "id": "b",
+          "text": "Δ = −2i(a² + 1)"
+        },
+        {
+          "id": "c",
+          "text": "Δ = −2i(a − 1)²"
+        },
+        {
+          "id": "d",
+          "text": "Δ = 2i(3a² + 2a + 3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coefficient de z² vaut 1, donc Δ = b² − 4c avec b = −(1 + a)(1 + i) et c = i(1 + a²). Comme (1 + i)² = 1 + 2i − 1 = 2i, b² = 2i(1 + a)². Donc Δ = 2i(1 + a)² − 4i(1 + a²) = 2i(1 + 2a + a² − 2 − 2a²) = 2i(−a² + 2a − 1) = −2i(a − 1)² ✓. Contrôle pour a = 1 : b² = 8i et 4c = 8i, donc Δ = 0, comme −2i(1 − 1)². Pièges courants : se tromper de signe dans la parenthèse (on trouve 2i(a − 1)²) ; oublier le double produit de (1 + a)² (on trouve −2i(a² + 1)) ; ou ajouter 4c au lieu de le retrancher (on trouve 2i(3a² + 2a + 3)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a un réel et (E_a) l'équation, dans ℂ :\nz² − (1 + a)(1 + i)z + i(1 + a²) = 0\nQuel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{1 + ia ; 1 − ia}"
+        },
+        {
+          "id": "b",
+          "text": "{1 + ia ; a + i}"
+        },
+        {
+          "id": "c",
+          "text": "{a + i ; a − i}"
+        },
+        {
+          "id": "d",
+          "text": "{a(1 + i) ; 1 + i}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a Δ = 2i(1 + a)² − 4i(1 + a²) = −2i(a − 1)². Une racine carrée de −2i est 1 − i, car (1 − i)² = 1 − 2i − 1 = −2i ; donc δ = (1 − i)(a − 1) est une racine carrée de Δ. Les solutions sont ((1 + a)(1 + i) ± (1 − i)(a − 1))/2. Avec le signe + : (1 + a + i + ia + a − 1 − ia + i)/2 = (2a + 2i)/2 = a + i ; avec le signe − : (2 + 2ia)/2 = 1 + ia. L'ensemble est {1 + ia ; a + i} ✓. Contrôle par somme et produit : (1 + ia) + (a + i) = (1 + a)(1 + i) et (1 + ia)(a + i) = a + i + ia² − a = i(1 + a²). Piège courant : croire les racines conjuguées — ce n'est garanti que si tous les coefficients sont réels, et ici ils ne le sont pas ; la somme de deux conjugués serait d'ailleurs réelle, alors que (1 + a)(1 + i) ne l'est pas dès que a ≠ −1. Autre piège : prendre 1 + i pour racine carrée de −2i (c'est une racine carrée de 2i), ce qui donne a(1 + i) et 1 + i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel a, on pose z₁ = 1 + ia et z₂ = a + i. Quelle relation lie z₂ à z₁, quel que soit a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z₂ = i z₁"
+        },
+        {
+          "id": "b",
+          "text": "z₂ = −i z₁"
+        },
+        {
+          "id": "c",
+          "text": "z₂ = z̄₁"
+        },
+        {
+          "id": "d",
+          "text": "z₂ = i z̄₁"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "z̄₁ = 1 − ia, donc i z̄₁ = i − i²a = a + i = z₂ ✓. On en déduit |z₂| = |i| × |z̄₁| = |z₁| = √(1 + a²). Pièges courants : croire z₂ = z̄₁, réflexe des équations à coefficients réels (or 1 − ia ≠ a + i en général) ; oublier la conjugaison (i z₁ = i − a) ; ou oublier la conjugaison et se tromper de signe (−i z₁ = a − i).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On travaille dans un repère orthonormé direct (O, u⃗, v⃗) du plan. Pour un réel a, A et B sont les points d'affixes z_A = 1 + ia et z_B = a + i. Lorsque a décrit ℝ, où se trouvent les points A et B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A est sur la droite d'équation x = 1 et B sur la droite d'équation y = 1"
+        },
+        {
+          "id": "b",
+          "text": "A et B sont tous deux sur la droite d'équation x = 1"
+        },
+        {
+          "id": "c",
+          "text": "A est sur la droite d'équation y = 1 et B sur la droite d'équation x = 1"
+        },
+        {
+          "id": "d",
+          "text": "A et B sont tous deux sur la droite d'équation y = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A a pour coordonnées (1 ; a) : son abscisse vaut toujours 1, il décrit la droite d'équation x = 1. B a pour coordonnées (a ; 1) : c'est son ordonnée qui vaut toujours 1, il décrit la droite d'équation y = 1 ✓. Pour construire A et B à partir de a, on reporte a en ordonnée sur la droite x = 1 et en abscisse sur la droite y = 1 ; les deux points sont alors symétriques par rapport à la droite d'équation y = x. Pièges courants : lire le terme constant 1 comme l'abscisse des deux points (B n'est sur la droite x = 1 que pour a = 1), ou comme leur ordonnée à tous deux (A n'est sur la droite y = 1 que pour a = 1) ; ou échanger abscisse et ordonnée, en prenant la partie réelle pour l'ordonnée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a un réel, et A, B les points d'affixes z_A = 1 + ia et z_B = a + i dans un repère orthonormé direct d'origine O. Quel est l'ensemble des réels a pour lesquels les points O, A et B sont distincts et alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{0}"
+        },
+        {
+          "id": "b",
+          "text": "{1}"
+        },
+        {
+          "id": "c",
+          "text": "{−1}"
+        },
+        {
+          "id": "d",
+          "text": "{−1 ; 1}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A ≠ O car Re(z_A) = 1. Les points O, A, B sont alignés si et seulement si z_B/z_A est réel. Or z_B/z_A = (a + i)(1 − ia)/(1 + a²) = (2a + i(1 − a²))/(1 + a²) : ce quotient est réel si et seulement si 1 − a² = 0, soit a = 1 ou a = −1. Pour a = 1, z_A = z_B = 1 + i : A et B sont confondus, ce qui est exclu. Il reste {−1} ✓ : z_A = 1 − i et z_B = −1 + i = −z_A, et O est le milieu de [AB]. Pièges courants : garder a = 1 sans vérifier que A et B sont distincts ; annuler la partie réelle 2a au lieu de la partie imaginaire (pour a = 0, z_B/z_A = i : les droites (OA) et (OB) sont perpendiculaires, pas confondues) ; ou ne garder que a = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit a un réel, et A, B les points d'affixes z_A = 1 + ia et z_B = a + i dans un repère orthonormé direct d'origine O ; on a OA = OB. Quel est l'ensemble des réels a pour lesquels le triangle OAB est équilatéral direct, c'est-à-dire tel que (OA⃗, OB⃗) ≡ π/3 [2π] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{2 + √3}"
+        },
+        {
+          "id": "b",
+          "text": "{2 − √3}"
+        },
+        {
+          "id": "c",
+          "text": "{√3 − 2}"
+        },
+        {
+          "id": "d",
+          "text": "{2 − √3 ; 2 + √3}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme OA = OB, OAB est équilatéral direct si et seulement si z_B/z_A = e^(iπ/3) = 1/2 + i√3/2. Or z_B/z_A = (a + i)(1 − ia)/(1 + a²) = (2a + i(1 − a²))/(1 + a²). La partie réelle impose 2a/(1 + a²) = 1/2, soit a² − 4a + 1 = 0, donc a = 2 − √3 ou a = 2 + √3. La partie imaginaire (1 − a²)/(1 + a²) doit valoir √3/2, qui est positif : cela impose a² < 1, et seul a = 2 − √3 convient ✓. Contrôle : pour a = 2 − √3, a² = 7 − 4√3 et (1 − a²)/(1 + a²) = (4√3 − 6)/(8 − 4√3) = √3/2. Pour a = 2 + √3, la partie imaginaire vaut −√3/2 : le quotient est e^(−iπ/3) et le triangle est équilatéral mais indirect. Pièges courants : ne résoudre que l'équation de la partie réelle et garder les deux valeurs ; oublier l'orientation (on garde 2 + √3) ; ou une erreur de signe qui conduit à a² + 4a + 1 = 0 et à √3 − 2.",
+      "difficulty": 3
+    }
+  ]
+}

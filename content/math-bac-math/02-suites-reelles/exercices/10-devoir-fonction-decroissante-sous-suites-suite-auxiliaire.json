@@ -1,0 +1,205 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite récurrente par une fonction décroissante, sous-suites paire et impaire, écart géométrique et suite auxiliaire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = f(uₙ), où f(x) = 6/(x + 1) pour x ≥ 0. Quelles sont les solutions dans [0 ; +∞[ de l'équation f(x) = x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "−3 et 2",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x ≥ 0, 6/(x + 1) = x équivaut à x² + x − 6 = 0, soit (x + 3)(x − 2) = 0 : x = −3 ou x = 2. Seule la valeur 2 appartient à [0 ; +∞[ ✓ (vérification : f(2) = 6/3 = 2). Le piège classique : garder −3, qui est hors de l'intervalle ; lire les racines avec le signe apparent des facteurs (x + 3 semble donner 3) ; ou égaler 6 à x en oubliant le dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = f(uₙ), où f(x) = 6/(x + 1) pour x ≥ 0. Quelle est l'expression de uₙ₊₂ en fonction de uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6(uₙ + 1)/(uₙ + 7)"
+        },
+        {
+          "id": "b",
+          "text": "36/(uₙ + 1)²"
+        },
+        {
+          "id": "c",
+          "text": "6(uₙ + 1)/(uₙ + 6)"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ + 1)/(uₙ + 6)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ₊₂ = f(uₙ₊₁) = 6/(6/(uₙ + 1) + 1) = 6/((6 + uₙ + 1)/(uₙ + 1)) = 6(uₙ + 1)/(uₙ + 7) ✓. Le piège classique : confondre la composée f ∘ f avec le produit f × f (on obtient 36/(uₙ + 1)²), oublier le 1 du dénominateur en réduisant 6/(uₙ + 1) + 1 au même dénominateur, ou perdre le facteur 6 en divisant — ces deux dernières erreurs réunies donnent (uₙ + 1)/(uₙ + 6).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = 6/(uₙ + 1), avec uₙ ≥ 0. On pose vₙ = (uₙ − 2)/(uₙ + 3). Quelle est la nature de la suite (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Géométrique de raison 2/3"
+        },
+        {
+          "id": "b",
+          "text": "Arithmétique de raison 2/3"
+        },
+        {
+          "id": "c",
+          "text": "Arithmétique de raison −2/3"
+        },
+        {
+          "id": "d",
+          "text": "Géométrique de raison −2/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − 2 = (6 − 2uₙ − 2)/(uₙ + 1) = −2(uₙ − 2)/(uₙ + 1) et uₙ₊₁ + 3 = (6 + 3uₙ + 3)/(uₙ + 1) = 3(uₙ + 3)/(uₙ + 1). En divisant, vₙ₊₁ = (−2/3) × (uₙ − 2)/(uₙ + 3) = (−2/3) vₙ : (vₙ) est géométrique de raison −2/3 ✓. Le piège classique : perdre le signe moins en factorisant 4 − 2uₙ (on trouve 2/3), confondre un rapport constant entre deux termes avec une différence constante (suite arithmétique), ou commettre les deux erreurs à la fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = f(uₙ), où f(x) = 6/(x + 1) est décroissante sur [0 ; +∞[. On note g = f ∘ f et l'on admet que g est croissante sur [0 ; +∞[. Quel est le sens de variation des suites (u₂ₙ) et (u₂ₙ₊₁) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(u₂ₙ) est décroissante et (u₂ₙ₊₁) est croissante"
+        },
+        {
+          "id": "b",
+          "text": "(u₂ₙ) est croissante et (u₂ₙ₊₁) est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "Toutes deux décroissantes, comme la fonction f"
+        },
+        {
+          "id": "d",
+          "text": "Toutes deux croissantes, comme la fonction g"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On calcule u₁ = 6/(5/2) = 12/5, u₂ = 6/(17/5) = 30/17 et u₃ = 6/(47/17) = 102/47. On a u₂ > u₀ (car 60 > 51) ; comme g est croissante et u₂ₙ₊₂ = g(u₂ₙ), une récurrence donne u₂ₙ₊₂ ≥ u₂ₙ pour tout n : (u₂ₙ) est croissante. De même u₃ < u₁ (car 510 < 564) entraîne u₂ₙ₊₃ ≤ u₂ₙ₊₁ : (u₂ₙ₊₁) est décroissante ✓. Le piège classique : attribuer aux sous-suites le sens de variation de f, ou celui de g — la croissance de g ne fait que transmettre, d'un rang au suivant, la comparaison des deux premiers termes de chaque sous-suite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = f(uₙ), où f(x) = 6/(x + 1) pour x ≥ 0. On admet que 3/2 ≤ uₙ ≤ 3 pour tout n, que les suites (u₂ₙ) et (u₂ₙ₊₁) sont monotones, et que l'équation f(f(x)) = x a pour solutions réelles −3 et 2. Quelle conclusion est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles convergent vers 2 et vers −3, donc (uₙ) n'a pas de limite",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "b",
+          "text": "Elles convergent vers 3/2 et vers 3, donc (uₙ) n'a pas de limite"
+        },
+        {
+          "id": "c",
+          "text": "Elles convergent toutes deux vers 2, donc (uₙ) converge vers 2"
+        },
+        {
+          "id": "d",
+          "text": "(u₂ₙ) converge vers 2, et cela suffit pour que (uₙ) converge vers 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Monotones et bornées (entre 3/2 et 3), les deux sous-suites convergent, vers des limites a et b de [3/2 ; 3]. Comme u₂ₙ₊₂ = f(f(u₂ₙ)) avec f ∘ f continue, a est solution de f(f(x)) = x ; de même pour b. Des deux solutions −3 et 2, seule 2 est dans [3/2 ; 3] : a = b = 2. Les sous-suites paire et impaire ont la même limite, donc (uₙ) converge vers 2 ✓. Le piège classique : garder −3, hors de [3/2 ; 3] ; prendre les bornes de l'encadrement pour des limites ; ou conclure avec la seule sous-suite paire — le théorème exige les deux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = 6/(uₙ + 1). On admet que 3/2 ≤ uₙ ≤ 3 pour tout n. Quelle inégalité est vraie pour tout n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|uₙ − 2| ≤ (1/2)(4/5)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "|uₙ − 2| ≤ (1/2)(4/5)^(n+1)"
+        },
+        {
+          "id": "c",
+          "text": "|uₙ − 2| ≤ (1/2)(2/3)ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "|uₙ − 2| ≤ (1/2)(2/3)^(n+1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "|uₙ₊₁ − 2| = |6 − 2uₙ − 2|/(uₙ + 1) = 2|uₙ − 2|/(uₙ + 1). Comme uₙ ≥ 3/2, uₙ + 1 ≥ 5/2, donc |uₙ₊₁ − 2| ≤ (4/5)|uₙ − 2|. Avec |u₀ − 2| = 1/2, une récurrence donne |uₙ − 2| ≤ (1/2)(4/5)ⁿ ✓ (contrôle : |u₁ − 2| = 2/5, égal à la borne). Le piège classique : minorer uₙ + 1 par 3, comme si uₙ valait déjà sa limite 2 — une fraction se majore en minorant son dénominateur par un minorant vrai ; décaler l'exposant, ce qui rend l'inégalité fausse dès n = 0 ; ou cumuler ces deux erreurs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = 6/(uₙ + 1), avec uₙ ≥ 0. On pose vₙ = (uₙ − 2)/(uₙ + 3) et l'on admet que (vₙ) est géométrique de raison −2/3. Pour quels entiers n a-t-on uₙ > 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exactement pour les entiers n pairs"
+        },
+        {
+          "id": "b",
+          "text": "Pour aucun n, car (uₙ) croît vers 2 sans l'atteindre"
+        },
+        {
+          "id": "c",
+          "text": "Pour tout n ≥ 1, car u₁ > 2 et (uₙ) décroît ensuite"
+        },
+        {
+          "id": "d",
+          "text": "Exactement pour les entiers n impairs"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v₀ = (3/2 − 2)/(3/2 + 3) = (−1/2)/(9/2) = −1/9, donc vₙ = −(1/9)(−2/3)ⁿ. Comme uₙ + 3 > 0, uₙ − 2 a le signe de vₙ. Or (−2/3)ⁿ est positif pour n pair et négatif pour n impair : vₙ > 0, c'est-à-dire uₙ > 2, exactement pour n impair ✓. Le piège classique : croire (uₙ) monotone, comme si une suite récurrente suivait le sens de la fonction qui la définit — avec une fonction décroissante, ce raisonnement ne tient pas ; ou oublier le signe moins de v₀, ce qui inverse la parité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 3/2 et, pour tout n ≥ 0, uₙ₊₁ = 6/(uₙ + 1), avec uₙ ≥ 0. On pose vₙ = (uₙ − 2)/(uₙ + 3) et l'on admet que (vₙ) est géométrique de raison −2/3. Quelle est la limite de la somme v₀ − v₁ + v₂ − … + (−1)ⁿ vₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/15"
+        },
+        {
+          "id": "b",
+          "text": "−1/3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "v₀ = (3/2 − 2)/(3/2 + 3) = (−1/2)/(9/2) = −1/9 et vₖ = v₀(−2/3)ᵏ, donc (−1)ᵏ vₖ = v₀(2/3)ᵏ : les signes alternés se compensent et la somme est géométrique de raison 2/3. Elle vaut v₀ × (1 − (2/3)^(n+1))/(1 − 2/3) = (−1/9) × 3 × (1 − (2/3)^(n+1)). Comme 0 < 2/3 < 1, (2/3)^(n+1) tend vers 0, d'où la limite (−1/9) × 3 = −1/3 ✓. Le piège classique : ignorer le facteur (−1)ᵏ et sommer avec la raison −2/3 (on trouve −1/15), oublier le premier terme v₀ (on trouve 3), ou croire que la somme tend vers 0 parce que ses termes y tendent.",
+      "difficulty": 3
+    }
+  ]
+}
