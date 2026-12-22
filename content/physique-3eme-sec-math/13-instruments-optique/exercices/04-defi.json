@@ -1,0 +1,119 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter à l'œil et à la lunette",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un myope voit net une pièce de monnaie à 10 cm de son œil, sans verre ; une personne à la vue normale ne peut l'approcher qu'à 25 cm. Chacun la place au plus près. Par quel nombre le diamètre apparent vu par le myope dépasse-t-il l'autre ?",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.05
+      },
+      "explanation": "θ ≈ AB/d, avec le même AB : le rapport vaut 25/10 = 2,5. Le myope voit ainsi de plus petits détails à l'œil nu.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lunette afocale a un objectif de 50 mm de diamètre. Sur un calque, on trouve le cercle oculaire à 2,1 cm de l'oculaire, avec un diamètre de 2,5 mm. Quelle est la distance O₁O₂ entre les lentilles, en cm ?",
+      "answerKey": {
+        "value": 42,
+        "unit": "cm",
+        "tolerance": 0.3
+      },
+      "explanation": "G = Φ/Φ_c = 50/2,5 = 20. Puis d_c = (f₂/f₁)(f₁ + f₂) = O₁O₂/G, donc O₁O₂ = 20 × 2,1 = 42 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un observateur myope a son P.P à 16 cm et son P.R à 80 cm ; son œil est contre un oculaire de f₂ = 4,0 cm, et il vise un astre. De quelle longueur, en mm (au dixième), peut-il déplacer l'oculaire en voyant toujours net ?",
+      "answerKey": {
+        "value": 6.1,
+        "unit": "mm",
+        "tolerance": 0.2
+      },
+      "explanation": "|O₂A₁| vérifie 1/|O₂A₁| = 1/f₂ + 1/D, D distance de l'image. Au P.R : 25 + 1,25 = 26,25 m⁻¹, soit 3,81 cm. Au P.P : 25 + 6,25 = 31,25 m⁻¹, soit 3,20 cm. La course vaut 6,1 mm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une lunette astronomique afocale a une longueur L et un grossissement G. On remplace son oculaire par un autre, convergent, de distance focale deux fois plus petite, puis on règle en afocal. De combien le tube raccourcit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De L/(G + 1)"
+        },
+        {
+          "id": "b",
+          "text": "De L/(2(G − 1))"
+        },
+        {
+          "id": "c",
+          "text": "De L/(2G)"
+        },
+        {
+          "id": "d",
+          "text": "De L/(2(G + 1))"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L = f₁ + f₂ et f₁ = G f₂ donnent f₂ = L/(G + 1). La longueur passe de f₁ + f₂ à f₁ + f₂/2 : elle perd f₂/2 = L/(2(G + 1)). Prendre f₂ = L/G revient à confondre L avec f₁.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une personne âgée, myope, a son P.R à 50 cm et une amplitude d'accommodation réduite à 1,0 δ. Sans verres, dans quel intervalle de distances voit-elle net ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 1,0 m à l'infini"
+        },
+        {
+          "id": "b",
+          "text": "De 50 cm à 1,0 m",
+          "misconceptionTag": "phys.oeil.pp-pr-confondus"
+        },
+        {
+          "id": "c",
+          "text": "De 33 cm à 50 cm"
+        },
+        {
+          "id": "d",
+          "text": "De 33 cm à l'infini",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le P.R est à 50 cm. Au P.P, 1/PP = 1/0,50 + 1,0 = 3,0 m⁻¹, donc PP = 33 cm. Cette personne peut lire sans verres, mais ne voit pas de loin.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au repos, un œil a une vergence de 56,2 δ ; sa rétine est à 17 mm de la lentille. Où est son P.R, et quel verre de contact le corrige ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "38 cm derrière l'œil ; verre de +2,6 δ"
+        },
+        {
+          "id": "b",
+          "text": "38 cm devant l'œil ; verre de −2,6 δ",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "c",
+          "text": "38 cm derrière l'œil ; verre de −2,6 δ",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "d",
+          "text": "38 cm devant l'œil ; verre de +2,6 δ",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1/OA = 1/ℓ − C = 58,8 − 56,2 = +2,6 m⁻¹ : OA = +0,38 m, le P.R est virtuel. Il manque 2,6 δ, apportés par un verre convergent.",
+      "difficulty": 3
+    }
+  ]
+}
