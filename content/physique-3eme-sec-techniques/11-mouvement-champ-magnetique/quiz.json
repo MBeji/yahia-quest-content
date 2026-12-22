@@ -1,0 +1,214 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvement dans un champ magnétique uniforme",
+  "questions": [
+    {
+      "prompt": "Dans un tube de Crookes, la tache lumineuse se déplace quand on approche un aimant. Que montre cette observation sur le faisceau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est formé de particules chargées en mouvement"
+        },
+        {
+          "id": "b",
+          "text": "Il est formé de lumière, qu'un aimant sait courber"
+        },
+        {
+          "id": "c",
+          "text": "Il est formé de particules neutres attirées par l'aimant"
+        },
+        {
+          "id": "d",
+          "text": "Il est formé de rayons X, sensibles aux aimants"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un champ magnétique agit sur une charge en mouvement : le faisceau est fait d'électrons, les rayons cathodiques. La lumière, les particules neutres et les rayons X ne sont pas déviés par l'aimant.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un échantillon est analysé dans un spectrographe de masse. Remets dans l'ordre ce que subit un de ses atomes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est freiné et recueilli dans un collecteur"
+        },
+        {
+          "id": "b",
+          "text": "Il est transformé en ion dans la chambre d'ionisation"
+        },
+        {
+          "id": "c",
+          "text": "Il est dévié en demi-cercle par le champ magnétique"
+        },
+        {
+          "id": "d",
+          "text": "Il est accéléré par la tension entre deux plaques"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "Sans charge, pas d'action des champs : l'ionisation vient d'abord. La tension donne ensuite sa vitesse à l'ion, le champ magnétique le trie selon sa masse, et le collecteur le reçoit à la fin.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un champ magnétique uniforme est vertical. Des particules chargées le traversent dans des directions variées, jamais parallèles au champ. Que peut-on dire des forces de Lorentz qu'elles subissent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont toutes horizontales"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont toutes verticales",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont toutes parallèles à la vitesse",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        },
+        {
+          "id": "d",
+          "text": "Elles prennent toutes les directions possibles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La force est perpendiculaire à B, quelle que soit la direction de la vitesse : B étant vertical, elle est horizontale. Elle est aussi perpendiculaire à la vitesse. Des forces verticales seraient dirigées comme le champ. La direction de la vitesse change celle de la force, mais seulement dans le plan horizontal.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le même champ, un proton va à la vitesse v à 30° des lignes de champ et un électron va à la même vitesse v à angle droit. Quel est le rapport de la force sur l'électron à la force sur le proton ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "phys.lor.sin-alpha-oublie"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1 840"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les charges ont la même valeur absolue et la masse n'intervient pas. Le rapport est sin 90° / sin 30° = 1 / 0,5 = 2. La valeur 1 oublie l'angle, 0,5 renverse le rapport et 1 840 est le rapport des masses.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton d'énergie cinétique 5 keV est accéléré par une tension de 3 kV, puis traverse un champ magnétique uniforme de 0,20 T, où il décrit un quart de cercle. Quelle est son énergie cinétique à la sortie du champ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 keV"
+        },
+        {
+          "id": "b",
+          "text": "5 keV"
+        },
+        {
+          "id": "c",
+          "text": "8 keV"
+        },
+        {
+          "id": "d",
+          "text": "Plus de 8 keV",
+          "misconceptionTag": "phys.lor.force-augmente-vitesse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La tension fournit e U = 3 keV, qui s'ajoutent aux 5 keV de départ : 8 keV. Dans le champ magnétique, la force est perpendiculaire à la vitesse : son travail est nul et l'énergie ne change plus. Répondre 3 keV oublie l'énergie de départ ; 5 keV oublie l'accélération.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois électrons de vitesses différentes partent au même instant d'un point O, perpendiculairement à un champ uniforme. Lequel repasse en O le premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plus rapide des trois",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Le plus lent des trois",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Aucun : ils y repassent ensemble"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : ils n'y repassent jamais"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La période T = 2π m / (e B) ne dépend pas de la vitesse : le plus rapide décrit un cercle plus grand, dans la même durée. Chaque cercle passe par O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les ions de deux isotopes, de même charge et partis du repos, sont accélérés sous la même tension. Comment arrivent-ils à la sortie des plaques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Même énergie cinétique, le plus léger étant le plus rapide"
+        },
+        {
+          "id": "b",
+          "text": "Même vitesse, le plus lourd ayant le plus d'énergie cinétique",
+          "misconceptionTag": "phys.chel.vitesse-independante-masse"
+        },
+        {
+          "id": "c",
+          "text": "Même énergie cinétique et même vitesse pour les deux",
+          "misconceptionTag": "phys.chel.vitesse-independante-masse"
+        },
+        {
+          "id": "d",
+          "text": "Même énergie cinétique, le plus lourd étant le plus rapide"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le travail |q| U est le même : les énergies cinétiques sont égales. Comme ½ m v² est la même, la plus petite masse a la plus grande vitesse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une chambre à bulles où le champ est uniforme, une trace a un rayon de courbure qui diminue d'un bout à l'autre. Quelle explication retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La particule ralentit en heurtant les molécules"
+        },
+        {
+          "id": "b",
+          "text": "La force de Lorentz freine peu à peu la particule",
+          "misconceptionTag": "phys.lor.force-augmente-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "La particule gagne de la vitesse en s'enroulant"
+        },
+        {
+          "id": "d",
+          "text": "La particule change le signe de sa charge à chaque tour"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R = m v / (|q| B) : R diminue quand v diminue. Les chocs avec les molécules prennent de l'énergie ; la force de Lorentz, sans travail, ne peut pas freiner.",
+      "difficulty": 2
+    }
+  ]
+}

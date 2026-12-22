@@ -1,0 +1,168 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Freiner, accélérer, dévier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un électron part sans vitesse d'une plaque et atteint l'autre, à 3,0 cm, au bout de 2,0 ns. Quelle tension est appliquée entre les plaques, en volts (à 10 V près ; e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg) ?",
+      "answerKey": {
+        "value": 2559,
+        "tolerance": 10,
+        "unit": "V"
+      },
+      "explanation": "Mouvement uniformément accéléré depuis le repos : d = ½ a t², donc a = 2 × 0,030 / (2,0·10⁻⁹)² = 1,5·10¹⁶ m/s². Puis a = e U / (m d) donne U = m a d / e = 9,1·10⁻³¹ × 1,5·10¹⁶ × 0,030 / 1,6·10⁻¹⁹ ≈ 2559 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un électron, lancé à travers l'orifice d'une plaque vers la plaque négative, s'arrête avant de l'atteindre. Le champ reste appliqué et le poids est négligé. Que se passe-t-il ensuite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il revient vers l'orifice et le retraverse à une vitesse plus faible"
+        },
+        {
+          "id": "b",
+          "text": "Il revient vers l'orifice et le retraverse à sa vitesse d'entrée"
+        },
+        {
+          "id": "c",
+          "text": "Il reste immobile au point d'arrêt, sa vitesse étant nulle"
+        },
+        {
+          "id": "d",
+          "text": "Il repart vers la plaque négative, à la vitesse qu'il avait à l'entrée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force électrique reste la même après l'arrêt : l'électron repart en sens inverse. Au retour, le travail moteur compense exactement le travail résistant de l'aller, donc il repasse à l'orifice avec la même valeur de vitesse. Une vitesse nulle n'implique pas une force nulle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton part du repos et traverse un champ accélérateur uniforme ; il sort à 6,0·10⁵ m/s. Quelle vitesse avait-il au quart du trajet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5·10⁵ m/s",
+          "misconceptionTag": "phys.chel.vitesse-proportionnelle-a-u"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁵ m/s"
+        },
+        {
+          "id": "c",
+          "text": "4,2·10⁵ m/s"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁵ m/s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le travail, donc ½ m v², est proportionnel à la distance parcourue : au quart du trajet v² vaut le quart, donc v vaut la moitié, 3,0·10⁵ m/s. 1,5·10⁵ suppose v proportionnelle à la distance, 4,2·10⁵ correspond au milieu du trajet.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une particule part du repos entre deux plaques sous une tension U. On double l'écartement des plaques en gardant U. Que devient la durée de la traversée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste inchangée"
+        },
+        {
+          "id": "b",
+          "text": "Elle est multipliée par √2"
+        },
+        {
+          "id": "c",
+          "text": "Elle est doublée"
+        },
+        {
+          "id": "d",
+          "text": "Elle est multipliée par 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La vitesse de sortie v = √(2|q|U/m) ne dépend pas de d. La vitesse moyenne du mouvement uniformément accéléré est v/2, donc t = 2d/v : la durée double. « Inchangée » confond vitesse finale et durée, √2 garde l'accélération fixe (d double mais a est divisée par 2). Le facteur 4 est celui de t², pas de t.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une gouttelette chargée est immobile entre deux plaques horizontales. On inverse brusquement les bornes du générateur, sans changer la valeur de la tension. Quelle est alors son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nulle, la gouttelette restant en équilibre"
+        },
+        {
+          "id": "b",
+          "text": "De valeur g, dirigée vers le bas"
+        },
+        {
+          "id": "c",
+          "text": "De valeur 2g, dirigée vers le bas"
+        },
+        {
+          "id": "d",
+          "text": "De valeur 2g, dirigée vers le haut"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'équilibre, la force électrique compense le poids : |q| E = m g, vers le haut. Après inversion elle vaut toujours m g mais vers le bas, et s'ajoute au poids : a = 2 m g / m = 2g vers le bas. La valeur g oublie l'une des deux forces.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Balayage coupé, on applique la même tension sinusoïdale aux deux paires de plaques d'un oscilloscope, de sensibilités égales. La fréquence est élevée. Que voit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un cercle centré sur l'écran"
+        },
+        {
+          "id": "b",
+          "text": "Un segment incliné à 45° sur l'horizontale"
+        },
+        {
+          "id": "c",
+          "text": "Une sinusoïde horizontale"
+        },
+        {
+          "id": "d",
+          "text": "Deux segments perpendiculaires qui se croisent au centre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À chaque instant les deux tensions sont égales et les sensibilités aussi : l'abscisse du spot est égale à son ordonnée. Le spot parcourt donc la droite y = x, entre deux positions extrêmes : un segment à 45°. Un cercle exigerait des tensions différentes à chaque instant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des électrons entrent parallèlement à deux plaques de déviation. On double la longueur ℓ des plaques, sans changer U, d, v₀, ni la distance D du milieu des plaques à l'écran ; le faisceau sort toujours. Que deviennent l'ordonnée de sortie y_A et la déflexion Y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y_A et Y sont toutes deux doublées",
+          "misconceptionTag": "phys.chel.deflexion-confondue-ordonnee-sortie"
+        },
+        {
+          "id": "b",
+          "text": "y_A est doublée et Y est quadruplée"
+        },
+        {
+          "id": "c",
+          "text": "y_A est quadruplée et Y est doublée"
+        },
+        {
+          "id": "d",
+          "text": "y_A et Y sont toutes deux quadruplées",
+          "misconceptionTag": "phys.chel.deflexion-confondue-ordonnee-sortie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "y_A = e U ℓ² / (2 m d v₀²) est proportionnelle à ℓ² : elle est multipliée par 4. Y = D e ℓ U / (m d v₀²) est proportionnelle à ℓ : elle est doublée. Donner le même facteur aux deux confond l'ordonnée de sortie et la déflexion ; doubler y_A et quadrupler Y échange les deux lois.",
+      "difficulty": 3
+    }
+  ]
+}

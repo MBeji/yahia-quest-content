@@ -1,0 +1,267 @@
+{
+  "title": "⭐⭐ Révision : Du canon à l'écran",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque grandeur, pour une particule chargée dans un champ uniforme entre deux plaques, à son expression.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Travail de la force électrique de A à B"
+        },
+        {
+          "id": "l2",
+          "text": "Valeur du champ entre les plaques"
+        },
+        {
+          "id": "l3",
+          "text": "Vitesse de sortie après accélération depuis le repos"
+        },
+        {
+          "id": "l4",
+          "text": "Accélération dans les plaques"
+        },
+        {
+          "id": "r1",
+          "text": "q (V_A − V_B)"
+        },
+        {
+          "id": "r2",
+          "text": "|U| / d"
+        },
+        {
+          "id": "r3",
+          "text": "√(2 |q| |U| / m)"
+        },
+        {
+          "id": "r4",
+          "text": "|q| E / m"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le travail s'écrit q (V_A − V_B), le champ |U|/d, la vitesse de sortie vient de ½ m v² = |q| |U|, et l'accélération de la deuxième loi de Newton a = |q| E / m.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range dans l'ordre les étapes qui mènent à l'équation de la trajectoire d'une particule dans des plaques de déviation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire la deuxième loi de Newton pour la particule"
+        },
+        {
+          "id": "b",
+          "text": "Projeter pour obtenir les composantes de l'accélération"
+        },
+        {
+          "id": "c",
+          "text": "En déduire les composantes de la vitesse avec les conditions initiales"
+        },
+        {
+          "id": "d",
+          "text": "En déduire les coordonnées x(t) et y(t)"
+        },
+        {
+          "id": "e",
+          "text": "Éliminer le temps entre x et y"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La loi de Newton donne a⃗, dont on projette les composantes ; on passe à la vitesse puis à la position, chaque fois avec les conditions initiales, et l'élimination de t fournit y en fonction de x.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on la petite tache lumineuse que l'impact du faisceau produit sur l'écran d'un oscilloscope ?",
+      "answerKey": {
+        "text": "spot"
+      },
+      "acceptedAnswers": [
+        "le spot",
+        "un spot",
+        "spot lumineux"
+      ],
+      "explanation": "Les électrons excitent la substance fluorescente à l'endroit précis où ils frappent l'écran : c'est la tache qui dessine ensuite la courbe.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une expérience, deux plaques de cuivre distantes de 10 cm trempent dans une solution et sont reliées à 6,0 V. Une sonde placée à la distance x de la plaque négative relève U = 1,2 V à x = 2,0 cm, 2,4 V à 4,0 cm et 3,6 V à 6,0 cm. Quelle est la valeur du champ, en V/m ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "V/m"
+      },
+      "explanation": "Le rapport U/x est constant : 1,2 / 0,020 = 2,4 / 0,040 = 60 V/m, ce qui montre que le champ est uniforme. On retrouve 6,0 V / 0,10 m = 60 V/m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des électrons sortent de deux plaques de déviation avec y = 8,0 mm en x = ℓ, après être entrés parallèlement aux plaques. Quelle était leur ordonnée à mi-longueur (x = ℓ/2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0 mm"
+        },
+        {
+          "id": "b",
+          "text": "2,0 mm"
+        },
+        {
+          "id": "c",
+          "text": "4,0 mm"
+        },
+        {
+          "id": "d",
+          "text": "6,0 mm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "y est proportionnelle à x² : à x = ℓ/2, y = 8,0 / 4 = 2,0 mm. 4,0 mm suppose une trajectoire rectiligne (y proportionnelle à x), 1,0 mm utilise le cube, 6,0 mm retranche le quart au lieu de le garder.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électron entre horizontalement entre deux plaques horizontales ; l'axe (Oy) est dirigé vers la plaque négative. La tension entre les plaques, distantes de d, a pour valeur absolue U. Quelles sont les composantes de son accélération entre les plaques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a_x = 0 et a_y = −e U / (m d)"
+        },
+        {
+          "id": "b",
+          "text": "a_x = 0 et a_y = +e U / (m d)",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "c",
+          "text": "a_x = −e U / (m d) et a_y = 0"
+        },
+        {
+          "id": "d",
+          "text": "a_x = 0 et a_y = −e U d / m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'électron, négatif, est attiré vers la plaque positive, donc à l'opposé de (Oy) : a_y = −e U / (m d) et a_x = 0. Le signe + correspondrait à une charge positive, la composante sur x à un champ horizontal, et e U d / m n'a pas l'unité d'une accélération.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une charge q > 0 va de A à B dans un champ uniforme, avec V_A supérieur à V_B. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le travail de la force électrique de A à B est positif"
+        },
+        {
+          "id": "b",
+          "text": "Sur le trajet de B vers A, le travail est l'opposé de celui de A vers B"
+        },
+        {
+          "id": "c",
+          "text": "Un trajet plus long de A à B donnerait un travail plus grand"
+        },
+        {
+          "id": "d",
+          "text": "Le champ a une composante dirigée de A vers B"
+        },
+        {
+          "id": "e",
+          "text": "Le travail de A à B vaut q (V_B − V_A)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "W = q (V_A − V_B) > 0, et l'échange de A et B change le signe. E⃗ · AB⃗ = V_A − V_B > 0 : le champ a une composante de A vers B. La longueur du trajet n'intervient pas, et q (V_B − V_A) est l'opposé du travail.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un ion négatif est lâché sans vitesse dans un champ électrique uniforme. Vers quels potentiels se déplace-t-il, et quel est le signe du travail de la force électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers les potentiels croissants, avec un travail négatif",
+          "misconceptionTag": "phys.chel.ddp-signe-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Vers les potentiels décroissants, avec un travail positif"
+        },
+        {
+          "id": "c",
+          "text": "Vers les potentiels décroissants, avec un travail négatif"
+        },
+        {
+          "id": "d",
+          "text": "Vers les potentiels croissants, avec un travail positif"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La force q E⃗ est opposée au champ, donc dirigée vers les potentiels croissants. L'ion part du repos dans le sens de la force : le travail q (V_A − V_B) est le produit de deux facteurs négatifs, donc positif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des électrons entrent parallèlement aux plaques avec la vitesse v₀. On double la tension de déviation, le faisceau sortant toujours. Que deviennent les composantes de la vitesse à la sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v_x et v_y sont toutes deux doublées",
+          "misconceptionTag": "phys.chel.vx-varie-sous-champ"
+        },
+        {
+          "id": "b",
+          "text": "v_x reste égale à v₀ et v_y est doublée"
+        },
+        {
+          "id": "c",
+          "text": "v_x reste égale à v₀ et v_y est quadruplée"
+        },
+        {
+          "id": "d",
+          "text": "v_x est diminuée et v_y est doublée",
+          "misconceptionTag": "phys.chel.vx-varie-sous-champ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force est perpendiculaire à v⃗₀ : v_x = v₀ ne change pas, et la durée ℓ / v₀ non plus. v_y = (e U / (m d)) t est proportionnelle à U, donc doublée. v_y quadruplée confondrait avec un carré, et v_x n'est modifiée par aucune force.",
+      "difficulty": 2
+    }
+  ]
+}

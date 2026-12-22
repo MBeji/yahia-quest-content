@@ -1,0 +1,104 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Dimensionner et surveiller la saturation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un montage non inverseur a une amplification de 3,0. On garde R₁ et on veut une amplification de 5,0. Par combien faut-il multiplier R₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par 1,7",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Par 2,0"
+        },
+        {
+          "id": "c",
+          "text": "Par 2,5"
+        },
+        {
+          "id": "d",
+          "text": "Par 4,0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 + R₂/R₁ = 3 donne R₂ = 2 R₁ ; pour 5, il faut R₂ = 4 R₁ : R₂ est multipliée par 2,0. 1,7 = 5/3 oublie le 1 ; 2,5 = 5/2 ne le retire que pour la première amplification ; 4,0 est le nouveau rapport R₂/R₁, pas le facteur demandé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un montage non inverseur reçoit une tension continue u_e = 2,5 V ; R₁ = 1,0 kΩ et R₂ est un rhéostat. La sortie sature à 14 V. Quelle est la plus grande valeur de R₂ qui évite la saturation ? Réponds en kΩ, à 0,1 près.",
+      "answerKey": {
+        "value": 4.6,
+        "tolerance": 0.05,
+        "unit": "kΩ"
+      },
+      "explanation": "La limite est atteinte quand (1 + R₂/R₁) × 2,5 = 14, soit 1 + R₂/R₁ = 5,6 et R₂ = 4,6 kΩ. Sans le 1, on trouverait 5,6 kΩ, qui ferait saturer la sortie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut un montage inverseur d'amplification −12 dont la résistance vue par le générateur vaut au moins 5,0 kΩ. Quel couple convient, R₁ à l'entrée et R₂ en contre-réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R₁ = 1,0 kΩ ; R₂ = 12 kΩ"
+        },
+        {
+          "id": "b",
+          "text": "R₁ = 5,0 kΩ ; R₂ = 55 kΩ",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "R₁ = 5,0 kΩ ; R₂ = 60 kΩ"
+        },
+        {
+          "id": "d",
+          "text": "R₁ = 60 kΩ ; R₂ = 5,0 kΩ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La résistance d'entrée de l'inverseur est R₁ ≥ 5,0 kΩ, et R₂/R₁ = 12, d'où R₂ = 60 kΩ pour R₁ = 5,0 kΩ. Avec 1,0 kΩ, l'entrée est trop faible ; 55 kΩ applique 1 + R₂/R₁ ; 60 kΩ en entrée inverse le rapport.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sommateur inverseur a R₁ = R₂ = 10 kΩ, avec u₁ = 0,80 V et u₂ = 1,2 V continues. L'AO sature à ±14 V. Jusqu'à quelle valeur de la résistance de contre-réaction R₃ la sortie reste-t-elle non saturée ? Réponds en kΩ, à l'unité.",
+      "answerKey": {
+        "value": 70,
+        "tolerance": 0.5,
+        "unit": "kΩ"
+      },
+      "explanation": "u_s = −(R₃/10 kΩ) × (0,80 + 1,2) = −2,0 × R₃/10 kΩ. La limite |u_s| = 14 V donne R₃/10 kΩ = 7,0, soit R₃ = 70 kΩ.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un diviseur (R₂ = 4,0 kΩ côté alimentation, R₁ = 4,0 kΩ côté masse, U_e = 12 V) alimente directement, sans suiveur, une charge branchée aux bornes de R₁. On mesure 3,0 V sur la charge. Quelle est la résistance de la charge, en kΩ, à 0,1 près ?",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.1,
+        "unit": "kΩ"
+      },
+      "explanation": "R₁ // R_ch = R_p vérifie 3,0 = 12 × R_p / (R_p + 4,0), soit R_p = 1,33 kΩ. Puis 1/R_ch = 1/1,33 − 1/4,0 = 0,50 : R_ch = 2 kΩ. 1,33 kΩ n'est que la résistance équivalente.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un montage inverseur d'amplification −5, à AO idéal saturant à ±10 V, reçoit u_e = 4,0 sin(2πt/T), en volts, avec T = 12 ms. À quel instant après t = 0 la sortie atteint-elle la saturation pour la première fois ? Réponds en ms, à 0,1 près.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.05,
+        "unit": "ms"
+      },
+      "explanation": "La sortie atteint −10 V quand 5 u_e = 10, soit u_e = 2,0 V, donc sin(2πt/T) = 0,5. Le premier angle qui convient est 30°, soit un douzième de période : t = 12/12 = 1 ms.",
+      "difficulty": 3
+    }
+  ]
+}

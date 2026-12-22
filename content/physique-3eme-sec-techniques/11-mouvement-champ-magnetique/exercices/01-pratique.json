@@ -1,0 +1,137 @@
+{
+  "title": "Pratique ⭐⭐ : Orienter, calculer, repérer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un électron est lancé dans le plan de la page, comme sur la figure, à 45° des lignes de champ. À la même vitesse, mais perpendiculaire au champ, il subirait une force de valeur F₀. Quelle force subit-il ?\n<svg viewBox=\"0 0 340 185\"><title>Lignes de champ horizontales vers la droite ; un électron est lancé vers la droite et vers le bas, à 45 degrés des lignes</title><line x1=\"30\" y1=\"40\" x2=\"302\" y2=\"40\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><polygon points=\"310,40 302,44 302,36\" fill=\"#0f6e56\"/><line x1=\"30\" y1=\"100\" x2=\"302\" y2=\"100\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><polygon points=\"310,100 302,104 302,96\" fill=\"#0f6e56\"/><line x1=\"30\" y1=\"160\" x2=\"302\" y2=\"160\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><polygon points=\"310,160 302,164 302,156\" fill=\"#0f6e56\"/><text x=\"308\" y=\"32\" text-anchor=\"end\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><line x1=\"150\" y1=\"100\" x2=\"188.6\" y2=\"138.6\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><polygon points=\"195,145 185.8,141.5 191.5,135.8\" fill=\"#1d4ed8\"/><circle cx=\"150\" cy=\"100\" r=\"5\" fill=\"#0f172a\"/><path d=\"M178 100 A28 28 0 0 1 169.8 119.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"184\" y=\"118\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">45°</text><text x=\"202\" y=\"150\" text-anchor=\"start\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text><text x=\"142\" y=\"92\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">électron</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers l'intérieur de la page, de valeur 0,71 F₀"
+        },
+        {
+          "id": "b",
+          "text": "Hors de la page, vers le lecteur, de valeur 0,71 F₀",
+          "misconceptionTag": "phys.lor.pouce-sur-v-charge-negative"
+        },
+        {
+          "id": "c",
+          "text": "Vers l'intérieur de la page, de valeur F₀",
+          "misconceptionTag": "phys.lor.sin-alpha-oublie"
+        },
+        {
+          "id": "d",
+          "text": "Dans le sens de la vitesse, de valeur 0,71 F₀",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La charge est négative : q v est dirigé vers la gauche et vers le haut. Pouce selon q v, index selon B vers la droite : le majeur pointe vers l'intérieur de la page. La valeur est F₀ sin 45° = 0,71 F₀. Une force sortante oublie le signe de la charge ; F₀ oublie l'angle. La force n'est jamais dirigée comme la vitesse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une particule subit une force de 4,8·10⁻¹⁵ N quand sa vitesse est perpendiculaire au champ. Avec la même vitesse dans le même champ, mais à 150° des lignes de champ, quelle force subit-elle, en 10⁻¹⁵ N (au dixième) ?",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05,
+        "unit": "10⁻¹⁵ N"
+      },
+      "explanation": "La force est proportionnelle à |sin α| et sin 150° = 0,50 : F = 4,8·10⁻¹⁵ × 0,50 = 2,4·10⁻¹⁵ N. Garder 4,8 oublie l'angle.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Quatre électrons traversent le même champ. Range-les de la force la plus faible à la plus forte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vitesse v, à 90° du champ"
+        },
+        {
+          "id": "b",
+          "text": "Vitesse 3 v, à 30° du champ"
+        },
+        {
+          "id": "c",
+          "text": "Vitesse 4 v, parallèle au champ"
+        },
+        {
+          "id": "d",
+          "text": "Vitesse 4 v, à 45° du champ"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La force est proportionnelle à v |sin α| : 4 v × 0 = 0, puis v × 1 = v, puis 3 v × 0,5 = 1,5 v, enfin 4 v × 0,71 = 2,8 v.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ion décrit, dans un champ magnétique uniforme, un cercle de rayon 12 cm à la vitesse 3,0·10⁶ m/s. Combien de temps met-il pour parcourir un quart de ce cercle, en nanosecondes (à l'unité) ?",
+      "answerKey": {
+        "value": 63,
+        "tolerance": 1,
+        "unit": "ns"
+      },
+      "explanation": "La vitesse garde sa valeur. L'arc vaut 2πR / 4 = 0,188 m, parcouru en 0,188 / 3,0·10⁶ = 6,3·10⁻⁸ s, soit 63 ns.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ion ²³Na⁺ (23 nucléons) entre à 2,0·10⁵ m/s, perpendiculairement à un champ de 0,40 T, par une fente percée dans une plaque. À quelle distance de la fente revient-il frapper la plaque, en cm (à l'unité) ? Données : e = 1,6·10⁻¹⁹ C ; nucléon 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 24,
+        "tolerance": 0.3,
+        "unit": "cm"
+      },
+      "explanation": "R = m v / (e B) = 23 × 1,67·10⁻²⁷ × 2,0·10⁵ / (1,6·10⁻¹⁹ × 0,40) = 0,120 m. Après un demi-tour, l'ion est à un diamètre de la fente : 2R = 24 cm. Répondre 12 donne le rayon.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une particule chargée se trouve dans un champ magnétique uniforme, sa vitesse initiale ayant une direction quelconque. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa trajectoire peut être une droite"
+        },
+        {
+          "id": "b",
+          "text": "Son accélération peut être nulle"
+        },
+        {
+          "id": "c",
+          "text": "La valeur de sa vitesse reste constante"
+        },
+        {
+          "id": "d",
+          "text": "Sa trajectoire est toujours un cercle"
+        },
+        {
+          "id": "e",
+          "text": "Sa trajectoire peut être un arc de parabole"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Si v est parallèle à B (ou nulle), la force et l'accélération sont nulles : une vitesse parallèle donne une droite. La force ne travaille jamais, donc v est constante. Le cercle exige v perpendiculaire à B (sinon droite ou hélice), et la parabole correspond à une force constante, comme dans un champ électrique.",
+      "difficulty": 2
+    }
+  ]
+}
