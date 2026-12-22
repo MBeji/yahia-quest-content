@@ -84,30 +84,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Deux charges q_A = +9,0 nC et q_B = −4,0 nC sont fixées en A et B, avec AB = 10 cm. Où le champ électrique résultant est-il nul ?",
+      "prompt": "Deux charges q_A = +2,0 nC en A et q_B en B sont fixées, avec AB = 20 cm. Le champ résultant est nul en un point M de la droite (AB), à 10 cm de A, du côté opposé à B. Que vaut q_B ?",
       "options": [
         {
           "id": "a",
-          "text": "Sur le segment [AB], à 6,0 cm de A",
-          "misconceptionTag": "phys.elec.champ-nul-mauvaise-region"
+          "text": "−18 nC"
         },
         {
           "id": "b",
-          "text": "Au-delà de B, à 8,0 cm de B",
-          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+          "text": "−8,0 nC"
         },
         {
           "id": "c",
-          "text": "Au-delà de B, à 20 cm de B"
+          "text": "−6,0 nC",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
         },
         {
           "id": "d",
-          "text": "Au-delà de A, à 20 cm de A",
+          "text": "+18 nC",
           "misconceptionTag": "phys.elec.champ-nul-mauvaise-region"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Charges de signes contraires : entre A et B les champs ont le même sens, ils ne s'annulent pas. À l'extérieur, les valeurs ne peuvent être égales que près de la plus petite charge, donc au-delà de B. 9,0 / (10 + x)² = 4,0 / x² donne 3·x = 2·(10 + x), soit x = 20 cm. Sans le carré, on trouverait 8,0 cm.",
+      "correctOption": "a",
+      "explanation": "M est hors du segment [AB] : pour que les champs y soient de sens contraires, les charges doivent être de signes contraires, donc q_B < 0. Les distances sont MA = 10 cm et MB = 10 + 20 = 30 cm. L'égalité des valeurs donne |q_B| / 30² = 2,0 / 10², donc |q_B| = 2,0 × 9 = 18 nC et q_B = −18 nC. Sans le carré, on trouverait 6,0 nC ; en prenant AB au lieu de MB, 8,0 nC.",
       "difficulty": 3
     },
     {
