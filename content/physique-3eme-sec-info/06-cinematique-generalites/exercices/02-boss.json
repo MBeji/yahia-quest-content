@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐⭐ Boss : Le virage et la primitive",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un mobile a pour vitesse v⃗ = 2 i⃗ + (6t − 12) j⃗ (en m·s⁻¹, t en s). Il y a deux dates où v⃗ fait un angle de 45° (au-dessus ou au-dessous) avec l'axe (O, i⃗). Quelle durée sépare ces deux dates, en s (à 0,01 près) ?",
+      "answerKey": {
+        "value": 0.67,
+        "tolerance": 0.01,
+        "unit": "s"
+      },
+      "explanation": "45° avec l'axe signifie |v_y| = |v_x|, soit |6t − 12| = 2. On a donc 6t − 12 = −2 (t = 1,67 s) ou +2 (t = 2,33 s) : l'écart est 2/3 ≈ 0,67 s. Ne garder que v_y = v_x fait perdre la date où v⃗ pointe vers le bas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un drone a pour accélération a⃗ = −5 i⃗ (en m·s⁻²). À t = 0, v⃗ = 10 i⃗ + 5 j⃗ (en m·s⁻¹). À quelle date, en s, sa composante tangentielle d'accélération s'annule-t-elle ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.02,
+        "unit": "s"
+      },
+      "explanation": "a_t = (v_x a_x + v_y a_y)/v : elle s'annule quand a⃗ est perpendiculaire à v⃗. Comme a_y = 0, il faut v_x = 0. Or v_x = 10 − 5t, donc t = 2 s. Alors v⃗ = 5 j⃗, perpendiculaire à a⃗ : le drone est au point le plus avancé suivant x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En un point M, v⃗ (vert) et a⃗ (rouge) sont tracés sur un quadrillage : un carreau vaut 1 m·s⁻¹ pour v⃗ et 1 m·s⁻² pour a⃗. De combien la valeur de la vitesse augmente-t-elle par seconde à cet instant ?\n<svg viewBox=\"0 0 300 210\"><title>Vecteurs vitesse et accélération au point M, tracés sur un quadrillage</title><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"100\" y1=\"200\" x2=\"100\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"130\" y1=\"200\" x2=\"130\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"160\" y1=\"200\" x2=\"160\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"190\" y1=\"200\" x2=\"190\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"220\" y1=\"200\" x2=\"220\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"250\" y1=\"200\" x2=\"250\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"200\" x2=\"250\" y2=\"200\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"140\" x2=\"250\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"80\" x2=\"250\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"40\" y1=\"20\" x2=\"250\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"70\" y1=\"170\" x2=\"153.4\" y2=\"58.8\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"160,50 157.1,61.6 149.7,56\" fill=\"#0f6e56\"/><line x1=\"70\" y1=\"170\" x2=\"209\" y2=\"170\" stroke=\"#c2410c\" stroke-width=\"2.8\"/><polygon points=\"220,170 209,174.6 209,165.4\" fill=\"#c2410c\"/><circle cx=\"70\" cy=\"170\" r=\"4.2\" fill=\"#0f172a\"/><text x=\"59\" y=\"185\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"173\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text><text x=\"224\" y=\"188\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0 m·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "4,0 m·s⁻¹",
+          "misconceptionTag": "phys.cin.composantes-tangentielle-normale-confondues"
+        },
+        {
+          "id": "c",
+          "text": "5,0 m·s⁻¹",
+          "misconceptionTag": "phys.cin.composantes-tangentielle-normale-confondues"
+        },
+        {
+          "id": "d",
+          "text": "15 m·s⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La valeur de la vitesse varie au rythme a_t = dv/dt, projection de a⃗ sur v⃗ : a_t = (3 × 5 + 4 × 0)/5 = 3,0 m·s⁻². La valeur 4,0 est a_n (changement de direction), 5,0 est ‖a⃗‖ entier et 15 oublie de diviser par la valeur de v⃗.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur un virage de rayon 50 m, une voiture roule à 10 m·s⁻¹ à un instant où la valeur de son accélération est 2,5 m·s⁻². Quelle est la valeur absolue de son accélération tangentielle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5 m·s⁻²",
+          "misconceptionTag": "phys.cin.composantes-acceleration-additionnees"
+        },
+        {
+          "id": "b",
+          "text": "1,5 m·s⁻²"
+        },
+        {
+          "id": "c",
+          "text": "2,0 m·s⁻²",
+          "misconceptionTag": "phys.cin.composantes-tangentielle-normale-confondues"
+        },
+        {
+          "id": "d",
+          "text": "4,5 m·s⁻²",
+          "misconceptionTag": "phys.cin.composantes-acceleration-additionnees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "a_n = v²/R = 100/50 = 2,0 m·s⁻². Les composantes sont perpendiculaires : |a_t| = √(a² − a_n²) = √(6,25 − 4) = 1,5 m·s⁻². 0,5 et 4,5 viennent d'une soustraction ou d'une addition des valeurs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un robot part de l'origine O avec la vitesse 3 i⃗ (en m·s⁻¹) et l'accélération constante 2 j⃗ (en m·s⁻²). Quelle est l'équation de sa trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x²/9"
+        },
+        {
+          "id": "b",
+          "text": "y = 2x²/9"
+        },
+        {
+          "id": "c",
+          "text": "y = 2x/3"
+        },
+        {
+          "id": "d",
+          "text": "y = x²/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Primitives avec les conditions initiales : v_x = 3, v_y = 2t, puis x = 3t et y = t². On élimine t = x/3 : y = x²/9. Écrire y = 2t² oublie le facteur ½ de la primitive de 2t ; y = 2x/3 prend v_y constante égale à 2 ; y = x²/3 oublie d'élever 3 au carré.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mobile a pour lois horaires x = 2t³ + 4t + 2 et y = t³ + 2t (en m, t en s). Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa trajectoire est portée par la droite x = 2y + 2"
+        },
+        {
+          "id": "b",
+          "text": "Sa composante normale d'accélération est toujours nulle"
+        },
+        {
+          "id": "c",
+          "text": "Sa vitesse a une valeur constante"
+        },
+        {
+          "id": "d",
+          "text": "Pour t > 0, a⃗ est colinéaire à v⃗ et de même sens"
+        },
+        {
+          "id": "e",
+          "text": "Son vecteur accélération est constant"
+        },
+        {
+          "id": "f",
+          "text": "À t = 1 s, la valeur de a⃗ est voisine de 13,4 m·s⁻²"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d",
+          "f"
+        ]
+      },
+      "explanation": "x = 2(t³ + 2t) + 2 = 2y + 2 : droite, donc a_n = 0. v⃗ = (3t² + 2)(2 i⃗ + j⃗) et a⃗ = 6t (2 i⃗ + j⃗) : même direction et même sens pour t > 0. La valeur de v⃗ croît, a⃗ dépend de t ; à t = 1 s, a = √(12² + 6²) ≈ 13,4 m·s⁻².",
+      "difficulty": 3
+    }
+  ]
+}

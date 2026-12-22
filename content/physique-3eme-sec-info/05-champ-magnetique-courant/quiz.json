@@ -1,0 +1,210 @@
+{
+  "title": "Test de compréhension ⭐ : Le champ créé par un courant",
+  "questions": [
+    {
+      "prompt": "Une aiguille sur pivot est au repos, suivant la direction nord-sud. Un fil orienté est-ouest passe juste au-dessus d'elle. On ferme le circuit : l'aiguille ne bouge pas. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au niveau de l'aiguille, B⃗f est porté par la direction nord-sud"
+        },
+        {
+          "id": "b",
+          "text": "Un fil perpendiculaire à l'aiguille ne crée aucun champ à son niveau"
+        },
+        {
+          "id": "c",
+          "text": "Au niveau de l'aiguille, B⃗f est vertical, dirigé du fil vers l'aiguille",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+        },
+        {
+          "id": "d",
+          "text": "Le champ terrestre empêche tout courant de faire tourner une aiguille"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B⃗f est perpendiculaire au fil : sous un fil est-ouest, il est donc nord-sud, comme B⃗H. La somme B⃗H + B⃗f reste sur cette droite, et si B⃗f ne renverse pas le total, l'aiguille garde sa position.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil horizontal est tendu du sud vers le nord. Le point M est à côté de lui, à la même hauteur, du côté est. Quelle est la direction du champ du fil en M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Est-ouest",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+        },
+        {
+          "id": "b",
+          "text": "Nord-sud",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+        },
+        {
+          "id": "c",
+          "text": "Verticale"
+        },
+        {
+          "id": "d",
+          "text": "Oblique, à 45° de la verticale"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le fil et le point M définissent un plan horizontal. B⃗f est perpendiculaire à ce plan : il est vertical. Est-ouest serait la droite joignant le fil à M, nord-sud celle du fil.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fil de la figure est dans le plan de la page et le point M est au-dessus de lui. Quel est le sens du champ du fil en M ?\n<svg viewBox=\"0 0 340 150\"><title>Fil horizontal dans le plan de la page, courant vers la droite, et point M au-dessus du fil</title><line x1=\"30\" y1=\"115\" x2=\"310\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"275,115 261,122 261,108\" fill=\"#c2410c\"/><text x=\"272\" y=\"138\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text><text x=\"40\" y=\"138\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fil</text><circle cx=\"170\" cy=\"50\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"185\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le fond, à travers la page",
+          "misconceptionTag": "phys.mag.ampere-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Vers le haut, à l'opposé du fil",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+        },
+        {
+          "id": "c",
+          "text": "Vers la droite, comme le courant",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+        },
+        {
+          "id": "d",
+          "text": "Vers le lecteur, hors de la page"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'observateur d'Ampère est couché sur le fil, la tête vers la droite, et regarde M, vers le haut de la page. Son bras gauche tendu pointe vers le lecteur : B⃗(M) sort de la page.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On promène la sonde d'un teslamètre à l'intérieur d'un solénoïde long, loin de ses extrémités, en la gardant parallèle à l'axe. Que lit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une valeur qui croît quand on va vers la face nord",
+          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+        },
+        {
+          "id": "b",
+          "text": "Une valeur forte sur l'axe et nulle près des spires"
+        },
+        {
+          "id": "c",
+          "text": "Une valeur qui change de signe au milieu de la bobine"
+        },
+        {
+          "id": "d",
+          "text": "Une valeur identique en tous les points visités"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Loin des extrémités, les lignes sont des droites parallèles à l'axe : le champ est uniforme. Direction, sens et valeur sont les mêmes en tout point de cette région.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fiche d'un solénoïde indique « 2000 spires, longueur 50 cm ». Quelle valeur de n faut-il utiliser dans B = μ₀ n I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 m⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "1000 m⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2000 m⁻¹",
+          "misconceptionTag": "phys.mag.solenoide-n-total"
+        },
+        {
+          "id": "d",
+          "text": "4000 m⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n est le nombre de spires par mètre : n = N / L = 2000 / 0,50 = 4000 m⁻¹. La longueur doit être en mètres.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À courant fixé, quelle modification d'un solénoïde long double la valeur du champ en son centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler N et L en même temps",
+          "misconceptionTag": "phys.mag.solenoide-rapport-n-sur-l"
+        },
+        {
+          "id": "b",
+          "text": "Doubler N en gardant la même L"
+        },
+        {
+          "id": "c",
+          "text": "Doubler L en gardant le même N",
+          "misconceptionTag": "phys.mag.solenoide-rapport-n-sur-l"
+        },
+        {
+          "id": "d",
+          "text": "Doubler D en gardant N et L",
+          "misconceptionTag": "phys.mag.solenoide-diametre-intervient"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À courant fixé, B suit n = N / L. Doubler N à longueur égale double n, donc B. Doubler N et L ensemble laisse n inchangé, doubler L seule le divise par 2, et le diamètre D n'intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La droite de la figure donne le champ au centre d'un solénoïde en fonction du courant. Quelle valeur prévoit-on pour I = 2,8 A ?\n<svg viewBox=\"0 0 340 225\"><title>Droite donnant le champ au centre d'un solénoïde en fonction de l'intensité, passant par l'origine et par le point d'abscisse 2 ampères et d'ordonnée 5 millitesla</title><line x1=\"138.3\" y1=\"185\" x2=\"138.3\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"138.3\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"221.7\" y1=\"185\" x2=\"221.7\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"221.7\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"305\" y1=\"185\" x2=\"305\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"305\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"55\" y1=\"146.2\" x2=\"305\" y2=\"146.2\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"150.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"55\" y1=\"107.5\" x2=\"305\" y2=\"107.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"111.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"55\" y1=\"68.8\" x2=\"305\" y2=\"68.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"72.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"55\" y1=\"30\" x2=\"305\" y2=\"30\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"47\" y=\"34\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"55\" y1=\"185\" x2=\"316\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"323,185 314,189 314,181\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,16 59,25 51,25\" fill=\"#0f172a\"/><text x=\"307\" y=\"217\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (A)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B (mT)</text><line x1=\"55\" y1=\"185\" x2=\"255\" y2=\"68.8\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"221.7\" cy=\"88.1\" r=\"4\" fill=\"#c2410c\"/><line x1=\"221.7\" y1=\"88.1\" x2=\"221.7\" y2=\"185\" stroke=\"#c2410c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"88.1\" x2=\"221.7\" y2=\"88.1\" stroke=\"#c2410c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"47\" y=\"92.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,6 mT"
+        },
+        {
+          "id": "b",
+          "text": "5,8 mT"
+        },
+        {
+          "id": "c",
+          "text": "7,0 mT"
+        },
+        {
+          "id": "d",
+          "text": "14 mT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite passe par l'origine : B est proportionnelle à I. La pente vaut 5,0 / 2,0 = 2,5 mT par ampère, donc B = 2,5 × 2,8 = 7,0 mT.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'axe d'un solénoïde est nord-sud. Le courant crée en son centre un champ dirigé vers le nord, de même valeur que B⃗H. Que fait l'aiguille sur pivot placée là, d'abord au repos ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste dans sa position initiale"
+        },
+        {
+          "id": "b",
+          "text": "Elle tourne de 45° vers un des côtés",
+          "misconceptionTag": "phys.mag.tangente-hors-perpendiculaire"
+        },
+        {
+          "id": "c",
+          "text": "Elle tourne de 90° vers un des côtés"
+        },
+        {
+          "id": "d",
+          "text": "Elle fait un demi-tour sur elle-même"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B⃗s et B⃗H ont même direction et même sens : le champ total est deux fois plus intense mais toujours dirigé vers le nord. L'aiguille ne tourne pas ; la relation tan α = Bs / BH ne vaut que pour des champs perpendiculaires.",
+      "difficulty": 2
+    }
+  ]
+}
