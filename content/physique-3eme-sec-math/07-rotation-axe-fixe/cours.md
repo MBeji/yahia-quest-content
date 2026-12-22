@@ -227,7 +227,7 @@ R est le rayon réellement décrit par le point.
 4. Vérification : allongement 10 cm, F = 8,0 N, et m ℓ θ'² = 0,20 × 0,40 × 100 = 8,0 N.
 :::
 
-::: exemple Deux billes en file sur la table (O, A, B alignés ; fils OA et AB ; θ' = 6,0 rad/s)
+::: exemple Deux billes en file sur une table horizontale sans frottement (O, A, B alignés ; fils OA et AB ; θ' = 6,0 rad/s)
 
 1. A (0,10 kg) est à 0,30 m de l'axe et B (0,20 kg) à 0,50 m : chacune a son propre rayon, mesuré depuis O.
 2. Bille B : seul le fil AB la tire, vers O. F₂ = m_B × OB × θ'² = 0,20 × 0,50 × 36 = 3,6 N.
