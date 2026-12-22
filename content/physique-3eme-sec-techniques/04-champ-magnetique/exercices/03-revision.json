@@ -1,0 +1,190 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Boussoles et bobines",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Quelles modifications augmentent la valeur du champ au centre d'un solénoïde long parcouru par un courant ? Chacune est faite seule.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter des spires sans changer la longueur"
+        },
+        {
+          "id": "b",
+          "text": "Étirer le solénoïde sans changer le nombre de spires"
+        },
+        {
+          "id": "c",
+          "text": "Augmenter l'intensité du courant"
+        },
+        {
+          "id": "d",
+          "text": "Inverser le sens du courant"
+        },
+        {
+          "id": "e",
+          "text": "Tripler le nombre de spires et doubler la longueur"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "‖B⃗‖ = μ₀ (N / L) I. Ajouter des spires ou augmenter I augmente B ; tripler N en doublant L multiplie N/L par 1,5 : B augmente. Étirer à N constant diminue N/L, et inverser le courant ne change que le sens de B⃗.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque observation à la notion qu'elle illustre.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Une aiguille libre en tous sens pointe à 60° sous l'horizontale"
+        },
+        {
+          "id": "l2",
+          "text": "La boussole vise à 2° à l'ouest du nord des cartes"
+        },
+        {
+          "id": "l3",
+          "text": "Plan vertical qui contient l'aiguille d'une boussole"
+        },
+        {
+          "id": "l4",
+          "text": "Direction suivie par une aiguille sur pivot vertical"
+        },
+        {
+          "id": "r1",
+          "text": "Méridien magnétique"
+        },
+        {
+          "id": "r2",
+          "text": "Composante horizontale B⃗h"
+        },
+        {
+          "id": "r3",
+          "text": "Inclinaison magnétique"
+        },
+        {
+          "id": "r4",
+          "text": "Déclinaison magnétique"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "La pente de B⃗ sur l'horizontale est l'inclinaison ; l'écart horizontal entre nords magnétique et géographique est la déclinaison ; le plan vertical contenant B⃗ (et donc l'aiguille) est le méridien magnétique ; une aiguille sur pivot vertical s'oriente suivant B⃗h.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un lieu de l'hémisphère Nord, où Î = 50°, une aiguille ne peut tourner que dans le plan vertical perpendiculaire au méridien magnétique. Comment s'immobilise-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verticale, le pôle nord vers le bas"
+        },
+        {
+          "id": "b",
+          "text": "Verticale, le pôle nord vers le haut"
+        },
+        {
+          "id": "c",
+          "text": "Horizontale, le pôle nord vers l'est"
+        },
+        {
+          "id": "d",
+          "text": "À 50° sous l'horizontale, pôle nord en bas"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B⃗h est perpendiculaire à ce plan : il ne peut pas orienter l'aiguille. Seule B⃗v, contenue dans le plan, agit ; dans l'hémisphère Nord elle est vers le bas, donc l'aiguille est verticale, pôle nord en bas ✓. La pente de 50° n'existe que dans le plan méridien ; horizontale et vers le haut ne suivent pas B⃗v.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On inverse le courant d'un solénoïde long et on double en même temps son intensité. Que devient B⃗ au centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Même axe, même sens, valeur double",
+          "misconceptionTag": "phys.mag.faces-bobine-inchangees"
+        },
+        {
+          "id": "b",
+          "text": "Même axe, sens opposé, valeur inchangée"
+        },
+        {
+          "id": "c",
+          "text": "Même axe, sens opposé, valeur double"
+        },
+        {
+          "id": "d",
+          "text": "Axe perpendiculaire, valeur double"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le champ reste porté par l'axe ; inverser le courant échange les faces, donc le sens de B⃗ ; ‖B⃗‖ est proportionnelle à I, donc double. Garder le même sens suppose des faces fixes ; une valeur inchangée oublie le doublement ; le courant ne fait pas tourner l'axe du champ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au-dessus d'une aiguille orientée nord-sud, on tend côte à côte, presque confondus, deux fils parallèles à elle, parcourus par des courants de même intensité et de sens opposés (aller et retour). Que fait l'aiguille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle dévie deux fois plus qu'avec un seul fil",
+          "misconceptionTag": "phys.mag.champs-additionnes-en-valeurs"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste pratiquement vers le nord"
+        },
+        {
+          "id": "c",
+          "text": "Elle dévie comme avec un seul des deux fils"
+        },
+        {
+          "id": "d",
+          "text": "Elle se retourne, pôle nord vers le sud"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux courants créent au niveau de l'aiguille des champs presque égaux et de sens contraires : leur somme est pratiquement nulle, seul B⃗h agit. Additionner leurs valeurs donnerait une déviation accrue ; ne garder qu'un fil oublie l'autre ; aucun champ opposé à B⃗h ne permet un retournement.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Loin de toute source, un teslamètre mal réglé indique +0,05 mT. Sans changer l'orientation de la sonde, on la place au centre d'un solénoïde, l'axe de la pastille aligné sur B⃗ : il indique 1,30 mT. Quelle est la valeur du champ du solénoïde, en mT ?",
+      "answerKey": {
+        "value": 1.25,
+        "tolerance": 0.005,
+        "unit": "mT"
+      },
+      "explanation": "L'affichage initial (+0,05 mT) s'ajoute à toutes les mesures tant que la sonde n'est pas déplacée en orientation : champ du solénoïde = 1,30 − 0,05 = 1,25 mT ✓. D'où l'importance de régler le zéro avant.",
+      "difficulty": 2
+    }
+  ]
+}
