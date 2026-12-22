@@ -10,7 +10,7 @@ En démontant un vieil ordinateur, on remarque que la pointe d'un tournevis reti
 Qu'est-ce qu'un aimant, et toutes ses parties attirent-elles le fer de la même façon ?
 
 ::: definition
-**Aimant, magnétisme, pôles** — Un **aimant** est un corps qui attire les objets en fer : ce phénomène est le **magnétisme**. La magnétite (oxyde de fer Fe₃O₄) est un aimant **naturel** ; les barreaux droits, les aimants en U et les aiguilles aimantées sont des aimants **artificiels**. Les **pôles** sont les deux régions où l'attraction se concentre.
+**Aimant, magnétisme, pôles** — Un **aimant** est un corps qui attire les objets en fer : ce phénomène est le **magnétisme**. La magnétite (oxyde de fer Fe₃O₄) est un aimant **naturel** ; les barreaux droits, les aimants en U et les aiguilles aimantées sont des aimants **artificiels**. Les **pôles** sont les deux régions où l'attraction se concentre ; on les nomme nord (N) et sud (S), et la section suivante dit comment les reconnaître.
 :::
 
 ::: figure La limaille de fer s'accroche aux deux extrémités du barreau, presque pas au milieu : les pôles sont aux extrémités
@@ -27,7 +27,7 @@ Les aimants artificiels équipent la boussole, le moteur électrique, le haut-pa
 
 :::
 
-> ⚠️ Piège classique : « le pôle nord attire le fer, le pôle sud le repousse ». Non : la limaille s'accroche aux **deux** pôles. Un objet en fer non aimanté est attiré par l'un comme par l'autre.
+> ⚠️ Piège classique : « le pôle nord attire le fer, le pôle sud le repousse ». Non : la limaille s'accroche aux **deux** pôles. Un objet en fer non aimanté est attiré par l'un comme par l'autre, et cela en n'importe quel endroit de l'objet : le fer non aimanté n'a pas de pôles.
 
 ::: verifie À toi : l'aimant en U
 On plonge un aimant en U dans la limaille. Où s'attend-on à la voir s'accumuler ?
@@ -102,7 +102,7 @@ Chaque flèche est attachée à l'aimant qui **subit** la force.
 :::
 
 ::: piege
-**Erreur : « il est attiré, donc c'est un aimant ».** Ce réflexe tente, car deux aimants peuvent s'attirer. Mais un clou en fer non aimanté est attiré, lui aussi, par chacun des deux pôles. Seule une **répulsion** prouve que les deux objets sont aimantés.
+**Erreur : « il est attiré, donc c'est un aimant ».** Ce réflexe tente, car deux aimants peuvent s'attirer. Mais un clou en fer non aimanté est attiré, lui aussi, par chacun des deux pôles. Entre deux objets **sans courant**, seule une **répulsion** prouve que les deux sont des aimants.
 :::
 
 ::: verifie À toi : la force du petit aimant
@@ -114,7 +114,7 @@ Non : l'interaction est réciproque, les deux forces ont la même valeur et des 
 :::
 
 ::: retenir
-Même nom : répulsion ; noms différents : attraction ; les forces sont réciproques, et seule la répulsion prouve deux aimants.
+Même nom : répulsion ; noms différents : attraction ; les forces sont réciproques. Sans courant, seule la répulsion prouve deux aimants.
 :::
 
 ## ✂️ L'expérience de l'aimant brisé
@@ -164,7 +164,7 @@ Que fait l'aiguille quand on ferme K ?
 **Expérience d'Oersted** — Un courant électrique produit un **effet magnétique** : il dévie une aiguille aimantée voisine. Le sens de la déviation dépend du sens du courant.
 :::
 
-::: figure Vue de dessus : K ouvert, l'aiguille est parallèle au fil ; K fermé, elle tourne et tend à se mettre en travers
+::: figure Vue de dessus, fil au-dessus de l'aiguille : K ouvert, l'aiguille est parallèle au fil ; K fermé, elle tourne et tend à se mettre en travers
 <svg viewBox="0 0 320 195"><title>Vue de dessus de l'expérience d'Oersted : à gauche l'aiguille est parallèle au fil, à droite le courant passe et l'aiguille a tourné</title><polygon points="70,58 77,100 63,100" fill="#dc2626" stroke="#0f172a" stroke-width="1"/><polygon points="70,142 77,100 63,100" fill="#e2e8f0" stroke="#0f172a" stroke-width="1"/><circle cx="70" cy="100" r="3" fill="#0f172a"/><text x="70" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">n</text><line x1="70" y1="30" x2="70" y2="185" stroke="#d97706" stroke-width="5" opacity="0.45"/><polygon points="185.3,70.3 219.9,95.1 210.1,104.9" fill="#dc2626" stroke="#0f172a" stroke-width="1"/><polygon points="244.7,129.7 219.9,95.1 210.1,104.9" fill="#e2e8f0" stroke="#0f172a" stroke-width="1"/><circle cx="215" cy="100" r="3" fill="#0f172a"/><text x="177.5" y="66.5" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">n</text><line x1="215" y1="30" x2="215" y2="185" stroke="#d97706" stroke-width="5" opacity="0.45"/><line x1="231" y1="165" x2="231" y2="137" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/><polygon points="231,130 235.5,139 226.5,139" fill="#0f172a"/><text x="242" y="150" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">I</text><text x="70" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">K ouvert</text><text x="215" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">K fermé</text><text x="78" y="180" text-anchor="start" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">fil</text><line x1="293" y1="75" x2="293" y2="47" stroke="#0f6e56" stroke-width="2" stroke-linecap="round"/><polygon points="293,40 297.5,49 288.5,49" fill="#0f6e56"/><text x="293" y="90" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">N géo.</text></svg>
 :::
 
@@ -257,7 +257,7 @@ Les deux flèches montrent que chaque bobine est tirée vers l'autre.
 > ⚠️ Deux pièges : « pas d'aimant, pas d'interaction magnétique » (deux courants suffisent), et « une seule bobine alimentée suffit » (une bobine de cuivre sans courant ne réagit pas).
 
 ::: verifie À toi : inverser les deux courants
-Deux bobines alimentées se repoussent. On inverse le courant dans les deux à la fois. Que se passe-t-il ?
+Deux bobines alimentées, qui ne peuvent pas pivoter, se repoussent. On inverse le courant dans les deux à la fois. Que se passe-t-il ?
 
 ---
 
