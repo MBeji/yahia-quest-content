@@ -6,7 +6,7 @@ Un déboucheur contient de la soude, un détartrant contient de l'acide chlorhyd
 
 ## 🔥 La réaction de neutralisation
 
-On mélange 200 mL d'acide chlorhydrique à 10⁻² mol·L⁻¹ et 200 mL de soude à 10⁻² mol·L⁻¹. La température monte un peu et le pH-mètre affiche une valeur voisine de 7.
+On mélange 200 mL d'acide chlorhydrique à 10⁻² mol·L⁻¹ et 200 mL de soude à 10⁻² mol·L⁻¹. Un thermomètre très sensible montre une légère hausse de température, et le pH-mètre affiche une valeur voisine de 7.
 Où sont passés les ions H₃O⁺ de l'acide ?
 
 ::: definition
@@ -28,7 +28,7 @@ La figure montre un ion de chaque sorte : seuls ceux qui sont colorés en rouge 
 1. Avec la seule dilution, le volume doublerait : [H₃O⁺] passerait de 10⁻² à 5 × 10⁻³ mol·L⁻¹, car aucun ion ne disparaîtrait.
 2. Le pH voisin de 7 donne [H₃O⁺] ≈ 10⁻⁷ mol·L⁻¹ : c'est bien plus petit. Les ions H₃O⁺ ont donc réagi avec les ions OH⁻.
 3. L'équation complète montre tous les ions : H₃O⁺ + Cl⁻ + Na⁺ + OH⁻ → 2 H₂O + Na⁺ + Cl⁻.
-4. La température a augmenté : la réaction est **exothermique** (l'effet est faible ici, car les solutions sont diluées).
+4. La température a augmenté : la réaction est **exothermique**. L'effet est ici de moins de 0,1 °C, car les solutions sont très diluées ; il est bien plus net avec des solutions concentrées.
 
 :::
 
@@ -37,11 +37,11 @@ La figure montre un ion de chaque sorte : seuls ceux qui sont colorés en rouge 
 :::
 
 ::: verifie
-On mélange des volumes égaux d'acide nitrique et de potasse à 4 × 10⁻³ mol·L⁻¹ : le pH final est 7. Quelle valeur de [H₃O⁺] donnerait la dilution seule ? Que conclure ?
+On mélange 30 mL d'acide nitrique à 4 × 10⁻³ mol·L⁻¹ et 10 mL de potasse à 1,2 × 10⁻² mol·L⁻¹ : le pH final est 7. Quelle valeur de [H₃O⁺] donnerait la dilution seule ? Que conclure ?
 
 ---
 
-Le volume double, la dilution seule donnerait 4 × 10⁻³ / 2 = 2 × 10⁻³ mol·L⁻¹. Le pH 7 donne 10⁻⁷ mol·L⁻¹ : les ions H₃O⁺ ont réagi avec les ions OH⁻.
+La dilution seule donnerait 4 × 10⁻³ × 30 / 40 = 3 × 10⁻³ mol·L⁻¹. Le pH 7 donne 10⁻⁷ mol·L⁻¹ : les ions H₃O⁺ ont réagi avec les ions OH⁻.
 :::
 
 ::: retenir
@@ -53,16 +53,6 @@ Acide fort + base forte : H₃O⁺ + OH⁻ → 2 H₂O, réaction exothermique ;
 On chauffe dans un creuset un peu du mélange précédent, jusqu'à évaporation complète de l'eau. Des cristaux blancs apparaissent au fond.
 D'où viennent-ils, et quelle masse peut-on en obtenir ?
 
-::: propriete
-L'évaporation totale de l'eau laisse un **sel** solide, formé du cation de la base et de l'anion de l'acide : NaCl, KCl, NaNO₃ ou KNO₃. À l'équivalence (notion suivante), il est seul, et sa quantité est égale à celle de l'acide, donc à celle de la base.
-:::
-
-| Acide + base  | HCl + NaOH | HCl + KOH | HNO₃ + NaOH | HNO₃ + KOH |
-| ------------- | ---------- | --------- | ----------- | ---------- |
-| sel recueilli | NaCl       | KCl       | NaNO₃       | KNO₃       |
-
-Chaque colonne assemble le cation de la base et l'anion de l'acide : ce sont les ions spectateurs.
-
 ::: exemple La masse de sel des 400 mL de mélange (M(NaCl) = 58,5 g·mol⁻¹)
 
 1. L'acide apportait n(H₃O⁺) = 10⁻² × 0,200 = 2 × 10⁻³ mol, et autant d'ions Cl⁻.
@@ -73,6 +63,16 @@ Chaque colonne assemble le cation de la base et l'anion de l'acide : ce sont les
 
 Les cristaux redissous dans l'eau donnent une flamme jaune (ions Na⁺) et un précipité blanc avec le nitrate d'argent (ions Cl⁻) : ces deux ions étaient bien restés en solution.
 
+::: propriete
+L'évaporation totale de l'eau laisse un **sel** solide, formé du cation de la base et de l'anion de l'acide : NaCl, KCl, NaNO₃ ou KNO₃. Quand l'acide et la base ont réagi exactement, sans excès, il est seul, et sa quantité est égale à celle de l'acide, donc à celle de la base.
+:::
+
+| Acide + base  | HCl + NaOH | HCl + KOH | HNO₃ + NaOH | HNO₃ + KOH |
+| ------------- | ---------- | --------- | ----------- | ---------- |
+| sel recueilli | NaCl       | KCl       | NaNO₃       | KNO₃       |
+
+Chaque colonne assemble le cation de la base et l'anion de l'acide : ce sont les ions spectateurs.
+
 ::: verifie
 On neutralise exactement 50 mL d'acide chlorhydrique à 0,1 mol·L⁻¹ par de la potasse, puis on évapore. Quelle masse de KCl recueille-t-on ? (M = 74,5 g·mol⁻¹)
 
@@ -82,7 +82,7 @@ n(KCl) = n(H₃O⁺) = 0,1 × 0,050 = 5 × 10⁻³ mol, car chaque ion Cl⁻ de 
 :::
 
 ::: retenir
-Après évaporation, on recueille le sel formé par les ions spectateurs : n(sel) = n(acide) à l'équivalence.
+Après évaporation, on recueille le sel formé par les ions spectateurs : n(sel) = n(acide) si l'acide et la base ont réagi sans excès.
 :::
 
 ## 📈 Le pH quand on verse la base
@@ -160,11 +160,11 @@ Le volume de base versé pour l'atteindre se note V_BE.
 :::
 
 ::: verifie
-On mélange 30 mL d'acide chlorhydrique à 0,1 mol·L⁻¹ et 20 mL de potasse à 0,1 mol·L⁻¹. Le mélange est-il acide, neutre ou basique ?
+On mélange 10 mL d'acide chlorhydrique à 0,08 mol·L⁻¹ et 30 mL de potasse à 0,04 mol·L⁻¹. Le mélange est-il acide, neutre ou basique ?
 
 ---
 
-n(H₃O⁺) = 3 × 10⁻³ mol et n(OH⁻) = 2 × 10⁻³ mol : il reste des ions H₃O⁺ après la réaction, le mélange est acide.
+n(H₃O⁺) = 8 × 10⁻⁴ mol et n(OH⁻) = 1,2 × 10⁻³ mol : il reste des ions OH⁻ après la réaction, le mélange est basique, alors que l'acide était le plus concentré.
 :::
 
 ::: retenir
@@ -224,7 +224,8 @@ Que vaut C_A ?
 
 $$ C_A × V_A = C_B × V_BE $$
 
-Cette relation vaut pour un **monoacide** fort et une **monobase** forte, qui libèrent un seul ion par entité (HCl, HNO₃ ; NaOH, KOH).
+Cette relation vaut pour un **monoacide** fort et une **monobase** forte : chaque entité dissoute donne un seul ion H₃O⁺ (HCl, HNO₃) ou un seul ion OH⁻ (NaOH, KOH).
+Si l'acide est apporté par du gaz HCl dissous directement dans la base, l'équivalence s'écrit V(HCl) / V_M = C_B × V_B, où V_M est le volume molaire du gaz.
 
 ::: exemple Calculer C_A
 
@@ -257,7 +258,7 @@ Deux élèves dosent le même acide et trouvent des résultats différents : l'u
 Quels gestes garantissent un résultat fiable ?
 
 ::: figure La burette contient la soude, le bécher contient la prise d'essai d'acide
-<svg viewBox="0 0 340 260"><title>Montage de dosage : burette sur un support au-dessus d un bécher posé sur un agitateur magnétique</title><path d="M70 232 V15 M40 232 H110 M70 55 H155" stroke="#0f172a" stroke-width="3" fill="none"/><rect x="156" y="30" width="16" height="92" fill="#bfdbfe"/><path d="M156 15 V122 L162 134 V150 H166 V134 L172 122 V15" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M150 132 H178" stroke="#0f172a" stroke-width="3"/><circle cx="164" cy="158" r="3" fill="#2563eb"/><rect x="134" y="182" width="60" height="30" fill="#fde047"/><path d="M134 156 V212 H194 V156" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="152" y="203" width="24" height="6" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><rect x="120" y="214" width="90" height="24" rx="4" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.6"/><text x="192" y="50" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">burette : soude</text><text x="192" y="66" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">concentration connue</text><text x="188" y="136" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">robinet</text><text x="202" y="176" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">prise d’essai</text><text x="202" y="192" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">d’acide + BBT</text><text x="165" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">agitateur magnétique</text></svg>
+<svg viewBox="0 0 340 260"><title>Montage de dosage : burette sur un support au-dessus d un bécher posé sur un agitateur magnétique</title><path d="M70 232 V15 M40 232 H110 M70 55 H155" stroke="#0f172a" stroke-width="3" fill="none"/><rect x="156" y="30" width="16" height="92" fill="#bfdbfe"/><path d="M156 15 V122 L162 134 V150 H166 V134 L172 122 V15" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M150 132 H178" stroke="#0f172a" stroke-width="3"/><path d="M156 40 H162 M156 55 H162 M156 70 H162 M156 85 H162 M156 100 H162 M156 115 H162" stroke="#0f172a" stroke-width="1.2" fill="none"/><circle cx="164" cy="158" r="3" fill="#2563eb"/><rect x="134" y="182" width="60" height="30" fill="#fde047"/><path d="M134 156 V212 H194 V156" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="152" y="203" width="24" height="6" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/><rect x="120" y="214" width="90" height="24" rx="4" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.6"/><text x="192" y="50" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">burette : soude</text><text x="192" y="66" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">concentration connue</text><text x="188" y="136" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">robinet</text><text x="202" y="176" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">prise d’essai</text><text x="202" y="192" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">d’acide + BBT</text><text x="165" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">agitateur magnétique</text></svg>
 :::
 
 Sur le montage, V_A est mesuré à la pipette avant le dosage, et V_BE se lit sur la burette.
@@ -309,15 +310,15 @@ Comment vérifier l'annonce ?
 <svg viewBox="0 0 340 185"><title>5 mL de déboucheur complétés à 250 mL, puis 20 mL de la solution diluée prélevés pour le dosage</title><rect x="14" y="65" width="48" height="55" fill="#c4b5fd"/><path d="M14 45 V120 H62 V45" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="126" y="54" width="80" height="66" fill="#ede9fe"/><path d="M126 30 V120 H206 V30" fill="none" stroke="#0f172a" stroke-width="1.8"/><rect x="272" y="98" width="54" height="22" fill="#ede9fe"/><path d="M272 75 V120 H326 V75" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M70 95 H108" stroke="#0f172a" stroke-width="2.5"/><polygon points="116,95 104,88 104,102" fill="#0f172a"/><path d="M214 95 H254" stroke="#0f172a" stroke-width="2.5"/><polygon points="262,95 250,88 250,102" fill="#0f172a"/><text x="93" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">5 mL</text><text x="238" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">20 mL</text><text x="38" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">commerciale</text><text x="38" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">C₀</text><text x="166" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">diluée : 250 mL</text><text x="166" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">C₁</text><text x="299" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">bécher</text><text x="299" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">C₁</text></svg>
 :::
 
-La prise d'essai a la même concentration C₁ que la solution diluée ; C₀ est celle du produit du commerce.
+La dilution se fait dans une fiole jaugée de 250 mL, représentée ici par un simple récipient. La prise d'essai a la même concentration C₁ que la solution diluée ; C₀ est celle du produit du commerce.
 
 ::: methode
 **Remonter jusqu'au pourcentage massique.**
 
 1. Doser la solution diluée : on obtient C₁.
 2. Multiplier par le facteur de dilution F = V diluée / V prélevé : C₀ = F × C₁.
-3. Concentration massique : ρ = C₀ × M, en g·L⁻¹.
-4. Un litre de solution de densité d pèse d × 1000 g : pourcentage = 100 × ρ / (d × 1000).
+3. Concentration massique : C_m = C₀ × M, en g·L⁻¹.
+4. Un litre de solution de densité d pèse d × 1000 g : pourcentage = 100 × C_m / (d × 1000).
 
 :::
 
@@ -325,7 +326,7 @@ La prise d'essai a la même concentration C₁ que la solution diluée ; C₀ es
 
 1. 20 mL de la solution diluée demandent 16 mL d'acide chlorhydrique à 0,15 mol·L⁻¹ : C₁ = 0,15 × 16 / 20 = 0,12 mol·L⁻¹.
 2. F = 250 / 5 = 50, donc C₀ = 50 × 0,12 = 6 mol·L⁻¹.
-3. ρ = 6 × 40 = 240 g·L⁻¹.
+3. C_m = 6 × 40 = 240 g·L⁻¹.
 4. Un litre pèse 1200 g : 100 × 240 / 1200 = 20 %. L'étiquette est confirmée.
 
 :::
@@ -339,11 +340,11 @@ Un détartrant (d = 1,022) est dilué 10 fois. 10 mL de la solution diluée dema
 
 ---
 
-C₁ = 0,1 × 14 / 10 = 0,14 mol·L⁻¹, puis C₀ = 10 × 0,14 = 1,4 mol·L⁻¹. ρ = 1,4 × 36,5 = 51,1 g·L⁻¹ ; un litre pèse 1022 g, donc 100 × 51,1 / 1022 = 5 %.
+C₁ = 0,1 × 14 / 10 = 0,14 mol·L⁻¹, puis C₀ = 10 × 0,14 = 1,4 mol·L⁻¹. C_m = 1,4 × 36,5 = 51,1 g·L⁻¹ ; un litre pèse 1022 g, donc 100 × 51,1 / 1022 = 5 %.
 :::
 
 ::: retenir
-C₀ = F × C₁, puis ρ = C₀ × M et pourcentage = 100 × ρ / masse d'un litre.
+C₀ = F × C₁, puis C_m = C₀ × M et pourcentage = 100 × C_m / masse d'un litre.
 :::
 
 > 🏆 Tu sais maintenant mesurer ce que contient un flacon : la réaction, l'équivalence, la couleur du BBT et un calcul suffisent.

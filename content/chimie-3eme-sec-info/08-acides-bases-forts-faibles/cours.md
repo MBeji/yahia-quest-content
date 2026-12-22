@@ -2,7 +2,7 @@
 
 > 💡 « L'acide chlorhydrique et l'acide éthanoïque sont deux acides ; la soude et l'ammoniac, deux bases. Qu'est-ce qui les différencie ? »
 
-La réponse se lit sur un pH-mètre. Tu sais déjà qu'à 25 °C [H₃O⁺] × [OH⁻] = 10⁻¹⁴ et que [H₃O⁺] = 10⁻ᵖᴴ, pour une solution de concentration entre 10⁻⁶ et 10⁻² mol·L⁻¹. Dans tout le chapitre, la température est de 25 °C et les solutions sont dans ce domaine.
+La réponse se lit sur un pH-mètre. Tu sais déjà qu'à 25 °C [H₃O⁺] × [OH⁻] = 10⁻¹⁴ et que [H₃O⁺] = 10⁻ᵖᴴ, pour une solution de concentration entre 10⁻⁶ et 10⁻² mol·L⁻¹. Dans tout le chapitre, la température est de 25 °C et les solutions sont dans ce domaine. Les pH donnés pour les solutés faibles sont des valeurs d'exercice, proches des mesures réelles.
 
 ## 💥 L'acide fort : une ionisation totale
 
@@ -287,8 +287,8 @@ Qu'y a-t-il exactement dans le flacon, et en quelle quantité par litre ?
 1. Toujours : l'eau H₂O, les ions H₃O⁺ et les ions OH⁻.
 2. Ajouter les ions venus du soluté (Cl⁻, Na⁺, A⁻ ou BH⁺).
 3. Si le soluté est faible, ajouter ses molécules non ionisées (AH ou B).
-4. Pour un acide faible : [A⁻] = [H₃O⁺], en négligeant les ions venus de l'eau.
-5. Les molécules restantes : [AH] = C − [A⁻].
+4. Relier les ions, en négligeant ceux de l'eau : acide faible, [A⁻] = [H₃O⁺] ; base faible, [BH⁺] = [OH⁻].
+5. Les molécules restantes : [AH] = C − [A⁻] ou [B] = C − [BH⁺].
 
 :::
 
@@ -361,22 +361,22 @@ Calculer C, déduire [H₃O⁺] (ou [OH⁻]) du pH, puis comparer.
 On prélève 2,0 mL d'une solution de potasse KOH de pH 11 et on complète à 200 mL avec de l'eau distillée.
 Quel pH va-t-on lire ?
 
-::: propriete
-Pour C = 10⁻ⁿ mol·L⁻¹ : un monoacide **fort** a **pH = n** ; une monobase **forte** a **pH = 14 − n**.
-Une dilution divise C par le facteur F = V(final) / V(prélevé). Si F = 10, le pH d'un acide fort augmente de 1, celui d'une base forte diminue de 1.
-:::
-
 ::: exemple La potasse de pH 11 diluée
 
-1. Avant : pH = 11 = 14 − 3, donc C = 10⁻³ mol·L⁻¹.
-2. Facteur de dilution : F = 200 / 2,0 = 100.
+1. Avant : [H₃O⁺] = 10⁻¹¹, donc [OH⁻] = 10⁻³ mol·L⁻¹ = C, car la potasse est forte.
+2. Facteur de dilution : F = V(final) / V(prélevé) = 200 / 2,0 = 100.
 3. Après : C' = 10⁻³ / 100 = 10⁻⁵ mol·L⁻¹.
-4. pH = 14 − 5 = 9 : le pH s'est rapproché de 7 de deux unités.
+4. [OH⁻] = 10⁻⁵, donc [H₃O⁺] = 10⁻⁹ mol·L⁻¹ : pH = 9. Le pH s'est rapproché de 7 de deux unités.
 
 :::
 
 ::: piege
 **Erreur : prendre le volume d'eau ajoutée pour le volume final.** Si l'on ajoute 18 mL d'eau à 2 mL de solution, le volume final est 20 mL et F = 10, pas 9.
+:::
+
+::: propriete
+Pour C = 10⁻ⁿ mol·L⁻¹ : un monoacide **fort** a **pH = n** ; une monobase **forte** a **pH = 14 − n**.
+Une dilution divise C par le facteur F = V(final) / V(prélevé). Si F = 10, le pH d'un acide fort augmente de 1, celui d'une base forte diminue de 1.
 :::
 
 Ces règles s'arrêtent au domaine d'utilisation (C entre 10⁻⁶ et 10⁻² mol·L⁻¹). Une base diluée garde un pH supérieur à 7, un acide dilué un pH inférieur à 7. Elles ne s'appliquent pas à un soluté faible.

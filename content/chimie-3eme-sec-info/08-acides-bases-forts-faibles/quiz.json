@@ -77,53 +77,51 @@
       "difficulty": 1
     },
     {
-      "prompt": "Laquelle de ces espèces est absente d'une solution aqueuse de soude ?",
+      "prompt": "On connaît le pH de la solution d'une monobase à 25 °C. Quelle donnée faut-il en plus pour savoir si cette base est forte ?",
       "options": [
         {
           "id": "a",
-          "text": "L'ion H₃O⁺"
+          "text": "Le volume de la solution"
         },
         {
           "id": "b",
-          "text": "L'ion Na⁺"
+          "text": "La masse molaire de la base"
         },
         {
           "id": "c",
-          "text": "La molécule H₂O"
+          "text": "La concentration de la base"
         },
         {
           "id": "d",
-          "text": "La molécule NaOH"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La soude est une base forte, totalement dissociée en Na⁺ et OH⁻ : il ne reste pas de NaOH. L'eau et quelques ions H₃O⁺ sont bien présents.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Une solution d'une monobase B, de concentration 10⁻⁴ mol·L⁻¹, a un pH de 10 à 25 °C. Quelle conclusion est bien justifiée ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "B est faible, car [H₃O⁺] est plus petite que C",
-          "misconceptionTag": "phys.ff.base-jugee-par-h3o"
-        },
-        {
-          "id": "b",
-          "text": "B est faible, car le pH est loin de 14",
-          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
-        },
-        {
-          "id": "c",
-          "text": "B est forte, car [OH⁻] est égale à C"
-        },
-        {
-          "id": "d",
-          "text": "B est forte, car [OH⁻] dépasse [H₃O⁺]"
+          "text": "La molarité des ions H₃O⁺"
         }
       ],
       "correctOption": "c",
-      "explanation": "[H₃O⁺] = 10⁻¹⁰ mol·L⁻¹ donne [OH⁻] = 10⁻⁴ mol·L⁻¹ = C : B est forte. Avoir [OH⁻] > [H₃O⁺] montre seulement que la solution est basique.",
+      "explanation": "Le pH donne [H₃O⁺], puis [OH⁻]. Pour conclure, il faut comparer [OH⁻] à la concentration C : égalité pour une base forte, valeur plus petite pour une base faible.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces espèces est ABSENTE d'une solution aqueuse de soude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "Na⁺"
+        },
+        {
+          "id": "c",
+          "text": "H₂O"
+        },
+        {
+          "id": "d",
+          "text": "NaOH"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La soude est une base forte, totalement dissociée en Na⁺ et OH⁻ : il ne reste pas de NaOH non dissocié. L'eau et quelques ions H₃O⁺ sont bien présents.",
       "difficulty": 2
     },
     {
@@ -140,11 +138,11 @@
         },
         {
           "id": "c",
-          "text": "Dans les deux flacons"
+          "text": "Impossible à dire : les deux pH dépassent 7"
         },
         {
           "id": "d",
-          "text": "Impossible à dire sans dilution"
+          "text": "Impossible à dire : les pH sont trop proches"
         }
       ],
       "correctOption": "a",

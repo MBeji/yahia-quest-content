@@ -11,7 +11,7 @@
       "prompt": "Une solution d'acide méthanoïque HCO₂H, acide faible, a C = 10⁻² mol·L⁻¹ et un pH de 2,9 à 25 °C. Combien de fois les molécules HCO₂H restantes sont-elles plus nombreuses que les ions HCO₂⁻ ? Donnée : 10^(0,1) = 1,25.",
       "answerKey": {
         "value": 7,
-        "tolerance": 0.05
+        "tolerance": 0.1
       },
       "explanation": "[HCO₂⁻] = [H₃O⁺] = 10^(0,1) × 10⁻³ = 1,25 × 10⁻³ mol·L⁻¹. [HCO₂H] = 10⁻² − 1,25 × 10⁻³ = 8,75 × 10⁻³ mol·L⁻¹. Le rapport est 8,75 / 1,25 = 7.",
       "difficulty": 2
@@ -45,7 +45,7 @@
       "options": [
         {
           "id": "a",
-          "text": "P est le plus riche en H₃O⁺, car HBr est fort",
+          "text": "P est plus riche en H₃O⁺ que Q, car HBr est fort",
           "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
         },
         {
@@ -55,11 +55,12 @@
         },
         {
           "id": "c",
-          "text": "Q est le plus riche en H₃O⁺, avec un acide faible"
+          "text": "Q est plus riche en H₃O⁺, malgré un acide faible"
         },
         {
           "id": "d",
-          "text": "P contient un acide faible, car il est dilué"
+          "text": "P contient un acide faible, car il est dilué",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
         }
       ],
       "correctOption": "c",
@@ -68,7 +69,7 @@
     },
     {
       "type": "matching",
-      "prompt": "Quatre flacons sans étiquette contiennent, chacun à 10⁻³ mol·L⁻¹, l'un des solutés suivants. Associer chaque pH mesuré à 25 °C au soluté.",
+      "prompt": "Quatre flacons sans étiquette contiennent, chacun à 10⁻³ mol·L⁻¹, l'un des solutés suivants. Associer chaque pH mesuré à 25 °C (valeurs d'exercice) au soluté.",
       "options": [
         {
           "id": "l1",
