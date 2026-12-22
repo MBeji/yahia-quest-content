@@ -1,0 +1,128 @@
+{
+  "title": "Test de compréhension ⭐ : L'amplificateur opérationnel",
+  "questions": [
+    {
+      "prompt": "Sur un schéma, l'alimentation d'un AO n'est pas dessinée. Que faut-il pourtant relier à ses broches 7 et 4 pour qu'il fonctionne avec une alimentation symétrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+15 V et la masse du montage"
+        },
+        {
+          "id": "b",
+          "text": "Le signal d'entrée et la masse du montage"
+        },
+        {
+          "id": "c",
+          "text": "+15 V et −15 V par rapport à la masse"
+        },
+        {
+          "id": "d",
+          "text": "La sortie du montage et la masse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La broche 7 reçoit +V_cc et la broche 4 −V_cc, deux tensions continues opposées définies par rapport à la masse. Avec +15 V et la masse, l'alimentation ne serait pas symétrique. Le signal va sur les entrées, et la sortie est la broche 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un AO idéal est bouclé sur E⁻ et sa sortie n'est pas saturée. Pourquoi peut-on écrire ε = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que E⁺ et E⁻ sont reliées par un fil intérieur"
+        },
+        {
+          "id": "b",
+          "text": "Parce que les courants i⁺ et i⁻ sont tous deux nuls",
+          "misconceptionTag": "phys.ao.courant-entree-nul-mal-applique"
+        },
+        {
+          "id": "c",
+          "text": "Parce que la sortie impose sa tension aux deux entrées"
+        },
+        {
+          "id": "d",
+          "text": "Parce que A_d est infini alors que v_S reste finie"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ε = v_S / A_d : une sortie finie divisée par un coefficient infini donne 0. Les entrées ne sont pas reliées entre elles. Des courants nuls n'imposent pas des potentiels égaux (un comparateur a aussi i⁺ = i⁻ = 0), et la sortie ne recopie pas sa tension sur E⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un montage inverseur à AO idéal en régime linéaire, que signifie « E⁻ est une masse virtuelle » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E⁻ est à 0 V et le courant de R₁ s'écoule par E⁻ vers la masse",
+          "misconceptionTag": "phys.ao.courant-entree-nul-mal-applique"
+        },
+        {
+          "id": "b",
+          "text": "E⁻ est à 0 V et le courant de R₁ passe tout entier dans R₂"
+        },
+        {
+          "id": "c",
+          "text": "E⁻ est reliée à la masse à l'intérieur même de l'AO"
+        },
+        {
+          "id": "d",
+          "text": "E⁻ est au potentiel u_e car aucun courant n'entre par E⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E⁺ est à la masse et ε = 0, donc E⁻ est à 0 V sans y être reliée. Comme i⁻ = 0, aucun courant ne part par E⁻ : tout le courant de R₁ continue dans R₂. Entre u_e et E⁻, c'est R₁ qui porte la tension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un montage non inverseur à AO idéal, on double à la fois R₁ et R₂. La sortie n'est pas saturée. Que devient l'amplification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est doublée"
+        },
+        {
+          "id": "b",
+          "text": "Elle est divisée par 2"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne change pas"
+        },
+        {
+          "id": "d",
+          "text": "Elle est quadruplée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "G = 1 + R₂/R₁ ne dépend que du rapport des deux résistances, qui reste le même. La multiplier ou la diviser reviendrait à faire dépendre G d'une seule des deux résistances.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La caractéristique u_s = f(u_e) d'un montage à AO, hors saturation, est une droite descendante qui passe par l'origine. Quel montage convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un montage non inverseur",
+          "misconceptionTag": "phys.ao.inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Un montage suiveur"
+        },
+        {
+          "id": "c",
+          "text": "Un comparateur"
+        },
+        {
+          "id": "d",
+          "text": "Un montage inverseur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une pente négative signifie une sortie de signe opposé à l'entrée : c'est l'inverseur, de pente −R₂/R₁. Le non inverseur et le suiveur ont une pente positive, et un comparateur ne donne pas de droite mais deux paliers.",
+      "difficulty": 1
+    }
+  ]
+}

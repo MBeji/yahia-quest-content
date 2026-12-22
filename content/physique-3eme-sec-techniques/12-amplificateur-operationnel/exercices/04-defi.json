@@ -1,0 +1,141 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Courbes, cascades et mesures",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "La caractéristique ci-dessous est celle d'un montage à AO idéal : u_e attaque E⁻ à travers R₁, R₂ est en contre-réaction. On double R₁ sans toucher à R₂. Jusqu'à quelle valeur de |u_e| la sortie reste-t-elle alors linéaire ?\n<svg viewBox=\"0 0 340 200\"><title>Caractéristique u_s en fonction de u_e : palier à plus 12 volts, droite descendante, palier à moins 12 volts</title><line x1=\"20.0\" y1=\"100.0\" x2=\"322.0\" y2=\"100.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"330.0,100.0 322.0,103.6 322.0,96.4\" fill=\"#0f172a\"/><line x1=\"170.0\" y1=\"190.0\" x2=\"170.0\" y2=\"16.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"170.0,8.0 173.6,16.0 166.4,16.0\" fill=\"#0f172a\"/><text x=\"330.0\" y=\"118.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">u_e (V)</text><text x=\"178.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">u_s (V)</text><polyline points=\"27.0,28 87.5,28 252.5,172 313.0,172\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><line x1=\"87.5\" y1=\"100.0\" x2=\"87.5\" y2=\"28.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"252.5\" y1=\"100.0\" x2=\"252.5\" y2=\"172.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"87.5\" y=\"115.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1,5</text><text x=\"252.5\" y=\"94.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">+1,5</text><text x=\"178.0\" y=\"32.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">+12</text><text x=\"162.0\" y=\"176.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−12</text><line x1=\"167.0\" y1=\"28.0\" x2=\"173.0\" y2=\"28.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"167.0\" y1=\"172.0\" x2=\"173.0\" y2=\"172.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,75 V"
+        },
+        {
+          "id": "b",
+          "text": "1,5 V"
+        },
+        {
+          "id": "c",
+          "text": "3,0 V"
+        },
+        {
+          "id": "d",
+          "text": "6,0 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On lit V_sat = 12 V et une limite de 1,5 V, donc |G| = 8. Doubler R₁ divise |G| = R₂/R₁ par 2 : |G| = 4 et la limite devient 12/4 = 3,0 V. 0,75 V suppose que |G| double ; 1,5 V, que la limite ne dépend pas de R₁ ; 6,0 V, que |G| est divisée par 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un montage non inverseur donne les mesures suivantes, en volts (u_e → u_s) : 0,50 → 1,75 ; 1,0 → 3,5 ; 2,0 → 7,0 ; 5,0 → 13,5 ; 6,0 → 13,5. À partir de quelle tension d'entrée positive la sortie sature-t-elle ? Réponds en volts, au centième.",
+      "answerKey": {
+        "value": 3.86,
+        "tolerance": 0.01,
+        "unit": "V"
+      },
+      "explanation": "Les trois premières mesures donnent une amplification de 3,5 ; les deux dernières montrent la saturation à 13,5 V. La limite vaut 13,5 / 3,5 ≈ 3,86 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un montage inverseur à résistances égales reçoit u₁ = 5,0 V. Sa sortie et la tension u₂ = 3,0 V attaquent les deux entrées d'un sommateur inverseur à trois résistances égales. AO idéaux, sans saturation : que vaut la sortie finale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−8,0 V"
+        },
+        {
+          "id": "b",
+          "text": "−2,0 V",
+          "misconceptionTag": "phys.ao.inversion-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "+2,0 V"
+        },
+        {
+          "id": "d",
+          "text": "+8,0 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le premier étage donne −u₁ = −5,0 V. Le sommateur fournit −(−5,0 + 3,0) = +2,0 V, soit u₁ − u₂. Oublier l'inversion du premier étage donne −8,0 V, celle du sommateur −2,0 V, les deux +8,0 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sommateur inverseur (R₁ = 10 kΩ, R₂ = 5,0 kΩ, R₃ = 20 kΩ) reçoit u₁ = 2,0 sin(ωt) et u₂ = 1,5 sin(ωt + π), en volts. Sans saturation, que vaut la sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amplitude 2,0 V, en opposition avec u₁",
+          "misconceptionTag": "phys.ao.inversion-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Amplitude 10 V, en phase avec u₁"
+        },
+        {
+          "id": "c",
+          "text": "Amplitude 2,0 V, en phase avec u₁"
+        },
+        {
+          "id": "d",
+          "text": "Amplitude 10 V, en opposition avec u₁"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u_s = −(2 u₁ + 4 u₂). Comme u₂ = −1,5 sin(ωt), u_s = −(4,0 − 6,0) sin(ωt) = +2,0 sin(ωt). Additionner les amplitudes 4,0 et 6,0 donne 10 V ; oublier l'inversion met la sortie de 2,0 V en opposition.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un sommateur inverseur à R₃ = 30 kΩ, sans saturation, deux essais : avec u₁ = 1,0 V et u₂ = 0, on lit u_s = −3,0 V ; avec u₁ = 1,0 V et u₂ = 2,0 V, on lit u_s = −4,0 V. Calcule R₂, résistance de l'entrée u₂, en kΩ, à l'unité.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "kΩ"
+      },
+      "explanation": "Passer de u₂ = 0 à 2,0 V change u_s de −1,0 V, donc R₃/R₂ = 1,0 / 2,0 = 0,50 et R₂ = 30/0,50 = 60 kΩ. Le premier essai ne fixe que R₁ = 10 kΩ.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour mesurer une résistance R_x, on la place en contre-réaction d'un montage inverseur : la résistance d'entrée vaut R₀ = 10 kΩ, u_e = 1,0 V, et l'AO idéal sature à ±15 V. Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sans saturation, |u_s| est proportionnelle à R_x"
+        },
+        {
+          "id": "b",
+          "text": "Sans saturation, le courant dans R_x ne dépend pas de R_x"
+        },
+        {
+          "id": "c",
+          "text": "Pour R_x = 47 kΩ, la sortie vaut −4,7 V"
+        },
+        {
+          "id": "d",
+          "text": "Pour R_x = 200 kΩ, la sortie vaut −20 V"
+        },
+        {
+          "id": "e",
+          "text": "Avec R₀ doublée, |u_s| double pour la même R_x"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "u_s = −(R_x/R₀) u_e : proportionnelle à R_x. Le courant u_e/R₀ = 0,10 mA est imposé par l'entrée. 47 kΩ donne −4,7 V. 200 kΩ donnerait −20 V, au-delà de la saturation : la sortie reste à −15 V. Doubler R₀ divise |u_s| par 2.",
+      "difficulty": 3
+    }
+  ]
+}

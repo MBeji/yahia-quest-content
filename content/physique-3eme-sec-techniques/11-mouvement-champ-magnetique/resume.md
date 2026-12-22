@@ -5,4 +5,4 @@
 - **Cercle** : si v⃗ ⊥ B⃗, mouvement circulaire uniforme, R = m v / (|q| B) et T = 2π m / (|q| B), indépendante de v. Si v⃗ est oblique, hélice ; si v⃗ est parallèle à B⃗, droite.
 - **Spectrographe de masse** : accélération ½ m v² = |q| U, puis demi-cercle ; distance d'impact 2R = (2 / B) √(2 m U / |q|).
 - **Filtre de vitesse** : champs E⃗ et B⃗ croisés, forces opposées ; seuls les ions de vitesse v = E / B vont tout droit.
-- **Traces** : la courbure donne le signe de q ; un rayon qui diminue indique une particule qui ralentit dans la matière.
+- **Traces** : connaissant le sens du mouvement et celui de B⃗, la courbure donne le signe de q ; un rayon qui diminue indique une particule qui ralentit dans la matière.
