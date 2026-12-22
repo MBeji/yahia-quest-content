@@ -1,0 +1,166 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des pôles cachés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Trois aimants A, B et C ont leurs extrémités numérotées 1 et 2. A₁ est un pôle nord. On observe que A₁ repousse B₂, puis que B₁ repousse C₂. Laquelle de ces paires se repousse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁ et C₁"
+        },
+        {
+          "id": "b",
+          "text": "A₁ et C₂",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "B₁ et C₁",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "B₂ et C₂",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A₁ (nord) repousse B₂ : B₂ est nord, donc B₁ est sud. B₁ (sud) repousse C₂ : C₂ est sud, donc C₁ est nord. A₁ et C₁ sont deux pôles nord : ils se repoussent. Les trois autres paires réunissent un nord et un sud.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'expérience d'Oersted, un élève relève les mesures suivantes, avec le même montage.\nI (A)    : 0   0,50   1,0   2,0   4,0\nα (degrés) : 0   17     32    51    68\nQuelle valeur de α est plausible pour I = 8,0 A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "64°"
+        },
+        {
+          "id": "b",
+          "text": "96°"
+        },
+        {
+          "id": "c",
+          "text": "136°",
+          "misconceptionTag": "phys.mag.deviation-proportionnelle-intensite"
+        },
+        {
+          "id": "d",
+          "text": "79°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "α augmente avec I, mais de moins en moins vite (32°, 51°, 68° quand I double) et reste inférieur à 90°. À 8,0 A il dépasse 68° sans atteindre 90° : 79° convient. 136° supposerait une proportionnalité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois barreaux métalliques identiques d'aspect, X, Y et Z, ont chacun des extrémités 1 et 2. On observe : X₁ repousse Y₁ ; X₁ attire Z₁ ; X₂ attire aussi Z₁. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X, Y et Z sont trois aimants",
+          "misconceptionTag": "phys.mag.attraction-prise-pour-preuve-aimant"
+        },
+        {
+          "id": "b",
+          "text": "X et Y sont des aimants, Z est en fer non aimanté"
+        },
+        {
+          "id": "c",
+          "text": "X et Z sont des aimants, Y est en fer"
+        },
+        {
+          "id": "d",
+          "text": "Y et Z sont des aimants, X est en fer"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La répulsion entre X₁ et Y₁ prouve que X et Y sont des aimants. X₁ et X₂ ont donc des noms différents. Si Z₁ était un pôle, l'un des deux le repousserait ; les deux l'attirent : Z est du fer non aimanté.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une bobine alimentée, suspendue, repousse le pôle nord d'un aimant présenté à sa droite. Laquelle de ces actions la laisse encore repoussée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inverser le courant en gardant le pôle nord à droite",
+          "misconceptionTag": "phys.mag.sens-courant-sans-effet"
+        },
+        {
+          "id": "b",
+          "text": "Présenter le pôle sud à droite, sans toucher au courant",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Inverser le courant et présenter le pôle sud à droite"
+        },
+        {
+          "id": "d",
+          "text": "Porter le pôle nord à gauche, sans toucher au courant"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La face droite est nord. Inverser le courant la rend sud ; en présentant aussi un pôle sud, les noms restent identiques : répulsion. Les deux premiers changements seuls donnent une attraction, et à gauche se trouve la face sud, qui attire le pôle nord.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux bobines alimentées, B₁ à gauche et B₂ à droite, se repoussent. On approche ensuite le pôle sud d'un aimant de la face gauche de B₁ (côté opposé à B₂) : cette face l'attire. Quelles sont les faces des deux bobines en regard ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux faces sud"
+        },
+        {
+          "id": "b",
+          "text": "Deux faces nord",
+          "misconceptionTag": "phys.mag.face-bobine-regle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "B₁ nord et B₂ sud",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "B₁ sud et B₂ nord",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La face gauche de B₁ attire un pôle sud : elle est nord. L'autre face de B₁, tournée vers B₂, est donc sud. Les bobines se repoussent, les faces en regard sont de même nom : la face de B₂ est sud aussi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le barreau ci-dessous est coupé en son milieu, puis le morceau de droite D est retourné de 180° avant d'être rapproché du morceau G. Que se passe-t-il entre les faces qui se regardent ?\n<svg viewBox=\"0 0 300 140\"><title>Un barreau N à gauche, S à droite, coupé en deux morceaux G et D ; D est retourné de 180 degrés</title><rect x=\"90\" y=\"10\" width=\"60\" height=\"26\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"120\" y=\"28\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><rect x=\"150\" y=\"10\" width=\"60\" height=\"26\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"180\" y=\"28\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><line x1=\"150\" y1=\"5\" x2=\"150\" y2=\"42\" stroke=\"#b45309\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"150\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">coupe au milieu, puis D retourné</text><rect x=\"56\" y=\"75\" width=\"80\" height=\"26\" fill=\"#e5e7eb\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"164\" y=\"75\" width=\"80\" height=\"26\" fill=\"#e5e7eb\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"96\" y=\"93\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text><text x=\"204\" y=\"93\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><line x1=\"230\" y1=\"112\" x2=\"187\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"180,112 189,107.5 189,116.5\" fill=\"#0f172a\"/><text x=\"204\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">retourné</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles se repoussent : deux pôles nord"
+        },
+        {
+          "id": "b",
+          "text": "Elles se repoussent : deux pôles sud"
+        },
+        {
+          "id": "c",
+          "text": "Elles s'attirent : une coupure se recolle toujours",
+          "misconceptionTag": "phys.mag.poles-regle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Rien : G n'a plus qu'un pôle nord",
+          "misconceptionTag": "phys.mag.pole-isole-par-cassure"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "G a son pôle N à gauche, donc un pôle S sur sa face droite. D avait N sur sa face coupée et S à droite ; retourné, il présente à G son ancien bout droit, un pôle S. Deux pôles sud : répulsion.",
+      "difficulty": 3
+    }
+  ]
+}
