@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le juge des transferts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "À 25 °C, pKₐ(HSO₄⁻/SO₄²⁻) = 1,94 et pKₐ(HCO₂H/HCO₂⁻) = 3,75. Un système contient [HSO₄⁻] = 2,0·10⁻², [SO₄²⁻] = 4,0·10⁻³, [HCO₂H] = 0,50 et [HCO₂⁻] = 5,0·10⁻⁴ mol·L⁻¹. Quelle évolution suit HSO₄⁻ + HCO₂⁻ ⇄ SO₄²⁻ + HCO₂H ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens direct, car Π = 5,0·10⁻³ est inférieure à K = 65",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Sens inverse, car Π = 200 est supérieure à K = 1,5·10⁻²"
+        },
+        {
+          "id": "c",
+          "text": "Sens inverse, car Π = 200 est supérieure à K = 65"
+        },
+        {
+          "id": "d",
+          "text": "Sens direct, car K = 65 est supérieure à 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "K = 10^(3,75 − 1,94) ≈ 65. Π = [SO₄²⁻][HCO₂H] / ([HSO₄⁻][HCO₂⁻]) = (4,0·10⁻³ × 0,50) / (2,0·10⁻² × 5,0·10⁻⁴) = 200. Π dépasse K : la réaction inverse se produit, même si K est supérieure à 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "À 25 °C, pKₐ(HNO₃/NO₃⁻) = −2 et pKₐ(NH₃/NH₂⁻) = 23. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion NO₃⁻ ne réagit pratiquement pas avec l'eau"
+        },
+        {
+          "id": "b",
+          "text": "L'ion NH₂⁻ réagit pratiquement totalement avec l'eau"
+        },
+        {
+          "id": "c",
+          "text": "L'ammoniac cède totalement un ion H⁺ à l'eau"
+        },
+        {
+          "id": "d",
+          "text": "Le pK_b de l'ion NO₃⁻ vaut 16"
+        },
+        {
+          "id": "e",
+          "text": "En solution, HNO₃ reste surtout sous forme de molécules"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "HNO₃ est plus fort que H₃O⁺ : sa réaction avec l'eau est totale et NO₃⁻ est inerte, avec pK_b = 14 − (−2) = 16. NH₃, moins fort que H₂O comme acide, ne cède pas H⁺ à l'eau ; sa base NH₂⁻ est forte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 448 mL de gaz ammoniac (volume molaire 22,4 L·mol⁻¹) dans de l'eau pour obtenir 200 mL de solution, de pH 11,1 à 25 °C. Calculer le taux d'avancement final τ_f de la réaction de NH₃ avec l'eau, en pourcentage, à 0,1 près.",
+      "answerKey": {
+        "value": 1.26,
+        "tolerance": 0.06
+      },
+      "explanation": "n(NH₃) = 0,448 / 22,4 = 0,020 mol, donc C = 0,020 / 0,200 = 0,10 mol·L⁻¹. [OH⁻] = 10⁻¹⁴ / 10⁻¹¹·¹ = 1,26·10⁻³ mol·L⁻¹ et τ_f = 1,26·10⁻³ / 0,10 = 1,26·10⁻², soit environ 1,3 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La réaction HF + CH₃NH₂ ⇄ F⁻ + CH₃NH₃⁺ a pour constante K = 3,16·10⁷ à 25 °C, et pK_b(HF/F⁻) = 10,8. Calculer le pKₐ du couple CH₃NH₃⁺/CH₃NH₂, à 0,1 près.",
+      "answerKey": {
+        "value": 10.7,
+        "tolerance": 0.05
+      },
+      "explanation": "pKₐ(HF) = 14 − 10,8 = 3,2. K = 10^(pKₐ(CH₃NH₃⁺) − pKₐ(HF)), donc pKₐ(CH₃NH₃⁺) = 3,2 + log(3,16·10⁷) = 3,2 + 7,5 = 10,7.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Acide HA : solution à 8,0·10⁻² mol·L⁻¹, pH 2,24. Acide HB : solution à 5,0·10⁻⁴ mol·L⁻¹, pH 3,79. Lequel des deux acides est le plus fort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HB, car son taux d'avancement final est le plus grand"
+        },
+        {
+          "id": "b",
+          "text": "HA, car sa constante d'acidité est la plus grande"
+        },
+        {
+          "id": "c",
+          "text": "HA, car son taux d'avancement final est le plus grand"
+        },
+        {
+          "id": "d",
+          "text": "HB, car sa constante d'acidité est la plus grande"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour HA : [H₃O⁺] = 5,8·10⁻³ mol·L⁻¹ et Kₐ = (5,8·10⁻³)² / (8,0·10⁻² − 5,8·10⁻³) ≈ 4,4·10⁻⁴. Pour HB : [H₃O⁺] = 1,6·10⁻⁴ mol·L⁻¹ et Kₐ ≈ 7,8·10⁻⁵. HA est le plus fort, alors que τ_f vaut 0,07 pour HA et 0,32 pour HB : à concentrations différentes, τ_f ne compare pas les forces.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour CH₃CO₂⁻ + HClO ⇄ CH₃CO₂H + ClO⁻, K = 1,78·10⁻³. On mélange CH₃CO₂⁻ et HClO de sorte que chacun soit à 0,10 mol·L⁻¹, sans produits au départ. Calculer le taux d'avancement final τ_f de cette réaction, à 0,001 près.",
+      "answerKey": {
+        "value": 0.04,
+        "tolerance": 0.0015
+      },
+      "explanation": "Les deux produits se forment en quantités égales : K = τ_f² / (1 − τ_f)², donc τ_f / (1 − τ_f) = √K = 0,0422 et τ_f = 0,0422 / 1,0422, soit environ 0,04.",
+      "difficulty": 3
+    }
+  ]
+}
