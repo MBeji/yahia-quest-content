@@ -1,0 +1,158 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Sous le capot des montages",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On câble ce multiplexeur avec deux signaux a et b. Quelle fonction de a et b la sortie S réalise-t-elle ?\n<svg viewBox=\"0 0 340 168\"><title>Multiplexeur : E0 reçoit le signal a, E1 reçoit a après une porte NON, et l’entrée d’adresse reçoit b</title><path d=\"M66 28 L98 44 L66 60 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"102.5\" cy=\"44\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M190 36 L210 36 A18 18 0 0 1 210 72 L190 72 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 116 L210 116 A18 18 0 0 1 210 152 L190 152 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M120 128 L152 144 L120 160 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"156.5\" cy=\"144\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M266 76 Q292 76 306 94 Q292 112 266 112 Q277 94 266 76 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"22\" y=\"48\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text><line x1=\"28\" y1=\"44\" x2=\"66\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"107,44 190,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"146\" y=\"37\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E1</text><polyline points=\"48,44 48,124 190,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"44\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"146\" y=\"117\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E0</text><text x=\"22\" y=\"148\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">b</text><line x1=\"28\" y1=\"144\" x2=\"120\" y2=\"144\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"161,144 190,144\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"100,144 100,64 190,64\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"144\" r=\"3.2\" fill=\"#0f172a\"/><polyline points=\"228,54 250,54 250,84 269.8,84\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"228,134 250,134 250,104 269.8,104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"306\" y1=\"94\" x2=\"320\" y2=\"94\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"324\" y=\"98\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "S = a + b",
+          "misconceptionTag": "phys.logic.logigramme-mal-suivi"
+        },
+        {
+          "id": "b",
+          "text": "S = a ⊕ b"
+        },
+        {
+          "id": "c",
+          "text": "S = a · b",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "d",
+          "text": "S = non(a ⊕ b)",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'adresse est b. Si b = 0, S recopie E0 = a. Si b = 1, S recopie E1 = non a. D'où la table (a ; b) → S : (0 ; 0) → 0, (0 ; 1) → 1, (1 ; 0) → 1, (1 ; 1) → 0. C'est le OU exclusif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ne dispose que de portes NON-OU à deux entrées. Combien en faut-il, au minimum, pour fabriquer une fonction NON-ET des deux signaux a et b ?",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0
+      },
+      "explanation": "Une NON-OU aux entrées reliées est un NON. Deux portes donnent non a et non b ; une troisième calcule non((non a) + (non b)), qui vaut 1 seulement si a = b = 1 : c'est a · b. Il faut enfin une quatrième porte pour complémenter ce ET. Aucun montage à trois portes ne donne la table du NON-ET : le minimum est 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On cherche à simplifier ce montage. Quelle écriture donne la même sortie s pour toutes les valeurs de a et b ?\n<svg viewBox=\"0 0 340 152\"><title>Logigramme : une porte OU reçoit a et b, une autre porte OU reçoit a et le complément de b, leurs sorties entrent dans une porte ET</title><path d=\"M150 26 Q176 26 190 44 Q176 62 150 62 Q161 44 150 26 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M150 102 Q176 102 190 120 Q176 138 150 138 Q161 120 150 102 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M78 114 L110 130 L78 146 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"114.5\" cy=\"130\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M250 64 L270 64 A18 18 0 0 1 270 100 L250 100 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"28\" y=\"38\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text><line x1=\"34\" y1=\"34\" x2=\"153.8\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"60,34 60,110 153.8,110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"34\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"28\" y=\"134\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">b</text><line x1=\"34\" y1=\"130\" x2=\"78\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"119\" y1=\"130\" x2=\"153.8\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"68,130 68,54 153.8,54\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"68\" cy=\"130\" r=\"3.2\" fill=\"#0f172a\"/><polyline points=\"190,44 225,44 225,72 250,72\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"190,120 225,120 225,92 250,92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"288\" y1=\"82\" x2=\"302\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"306\" y=\"86\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">s</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "s = a"
+        },
+        {
+          "id": "b",
+          "text": "s = b",
+          "misconceptionTag": "phys.logic.logigramme-mal-suivi"
+        },
+        {
+          "id": "c",
+          "text": "s = a + b",
+          "misconceptionTag": "phys.logic.logigramme-mal-suivi"
+        },
+        {
+          "id": "d",
+          "text": "s = a · b",
+          "misconceptionTag": "phys.logic.inversion-mal-placee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On calcule p = a + b et q = a + (non b). Si a = 1, p et q valent 1 : s = 1. Si a = 0, p = b et q = non b : l'un des deux vaut 0, donc s = 0. La sortie recopie a, quel que soit b ; trois portes et un inverseur se remplacent par un simple fil.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un montage inconnu reçoit a et b et délivre s ; il se compose d'une porte à deux entrées et d'un inverseur. Lequel est compatible avec l'ensemble de ces chronogrammes ?\n<svg viewBox=\"0 0 340 152\"><title>Chronogrammes des entrées a et b et de la sortie s</title><line x1=\"56\" y1=\"10\" x2=\"56\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"102\" y1=\"10\" x2=\"102\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"148\" y1=\"10\" x2=\"148\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"194\" y1=\"10\" x2=\"194\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"240\" y1=\"10\" x2=\"240\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"286\" y1=\"10\" x2=\"286\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"332\" y1=\"10\" x2=\"332\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"56\" y1=\"44\" x2=\"340\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"37\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text><text x=\"50\" y=\"48\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"26\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,44 102,44 102,44 148,44 148,22 194,22 194,22 240,22 240,22 286,22 286,44 332,44\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"88\" x2=\"340\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"81\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">b</text><text x=\"50\" y=\"92\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"70\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,88 102,88 102,66 148,66 148,66 194,66 194,88 240,88 240,66 286,66 286,88 332,88\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"132\" x2=\"340\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"125\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">s</text><text x=\"50\" y=\"136\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"114\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,110 102,110 102,110 148,110 148,110 194,110 194,132 240,132 240,110 286,110 286,110 332,110\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un ET, inverseur placé sur b",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Un ET, inverseur placé sur a",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un OU, inverseur placé sur b",
+          "misconceptionTag": "phys.logic.inversion-mal-placee"
+        },
+        {
+          "id": "d",
+          "text": "Un OU, inverseur placé sur a"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On lit s intervalle par intervalle : s vaut 0 seulement sur le quatrième, où a = 1 et b = 0. Une sortie nulle dans un seul cas signe un OU : ses deux entrées doivent alors valoir 0, soit non a = 0 et b = 0. L'inverseur est donc sur a. Avec un ET, s serait le plus souvent nulle ; avec l'inverseur sur b, le zéro tomberait quand a = 0 et b = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La porte NON-ET est alimentée sous 5 V. Pour quelles entrées la LED de ce montage s'allume-t-elle ?\n<svg viewBox=\"0 0 300 130\"><title>Une LED en série avec un résistor de 330 ohms est branchée entre la borne plus 5 volts et la sortie s d’une porte NON-ET</title><line x1=\"40\" y1=\"100\" x2=\"90\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"34\" y=\"104\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">e2</text><line x1=\"40\" y1=\"80\" x2=\"90\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"34\" y=\"84\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">e1</text><path d=\"M90 72 L110 72 A18 18 0 0 1 110 108 L90 108 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"132.5\" cy=\"90\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"137\" y1=\"90\" x2=\"190\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"176\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">s</text><circle cx=\"190\" cy=\"20\" r=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"200\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+ 5 V</text><line x1=\"190\" y1=\"24\" x2=\"190\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"183\" y=\"32\" width=\"14\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"204\" y=\"48\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R = 330 Ω</text><line x1=\"190\" y1=\"56\" x2=\"190\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"181,62 199,62 190,77\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"181\" y1=\"77\" x2=\"199\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"190\" y1=\"77\" x2=\"190\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"201\" y1=\"66\" x2=\"212\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"215,76 208,74.5 211,70.5\" fill=\"#0f172a\"/><text x=\"222\" y=\"72\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">LED</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seulement si e1 = 1 et e2 = 1"
+        },
+        {
+          "id": "b",
+          "text": "Seulement si e1 = 0 et e2 = 0",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Dès qu'une entrée est à 0",
+          "misconceptionTag": "phys.logic.led-allumee-sans-regarder-branchement"
+        },
+        {
+          "id": "d",
+          "text": "Dès qu'une entrée est à 1",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La LED est reliée entre + 5 V et la sortie : elle n'est passante que si la sortie est à 0 V, ce qui crée une tension à ses bornes. Si s = 5 V, les deux extrémités sont au même potentiel et aucun courant ne passe. Une NON-ET donne 0 seulement pour e1 = e2 = 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un signal e arrive sur un montage à une seule porte. Coche les montages dont la sortie vaut non e.",
+      "options": [
+        {
+          "id": "a",
+          "text": "NON-OU : e sur une entrée, 0 sur l'autre"
+        },
+        {
+          "id": "b",
+          "text": "NON-ET : e sur une entrée, 0 sur l'autre"
+        },
+        {
+          "id": "c",
+          "text": "OU exclusif : e sur une entrée, 1 sur l'autre"
+        },
+        {
+          "id": "d",
+          "text": "ET : e sur les deux entrées reliées"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On teste e = 0 puis e = 1. NON-OU avec 0 : non(e + 0) = non e. OU exclusif avec 1 : la sortie vaut 1 quand e = 0 et 0 quand e = 1, soit non e. NON-ET avec 0 : le ET vaut toujours 0, la sortie reste à 1. ET aux entrées reliées : e · e = e, on obtient un OUI.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -16557,7 +16557,7 @@
     "labels": {
       "fr": "Tu calcules mal ε : c'est ε = u⁺ − u⁻, le potentiel de E⁺ moins celui de E⁻, avec leurs signes",
       "en": "You compute ε wrongly: ε = u⁺ − u⁻, the potential of E⁺ minus that of E⁻, signs included",
-      "ar": "تحسب ε خطأً: ε = u⁺ − u⁻، أي جهد E⁺ ناقص جهد E⁻ مع احترام الإشارات"
+      "ar": "تحسب ε خطأً: ε = u⁺ − u⁻، أي كمون E⁺ ناقص كمون E⁻ مع احترام الإشارات"
     }
   },
   "phys.ao.saturation-ignoree": {
@@ -16597,7 +16597,7 @@
     "labels": {
       "fr": "Tu inverses le rôle des résistances : vérifie laquelle est au numérateur et à quelle entrée elle est reliée",
       "en": "You swap the roles of the resistors: check which one is in the numerator and which input it is connected to",
-      "ar": "تعكس دور المقاومتين: تحقّق من المقاومة الموجودة في البسط ومن المدخل المرتبطة به"
+      "ar": "تعكس دور المقاومين: تحقّق من المقاومة الموجودة في البسط ومن المدخل الموصول بكل مقاوم"
     }
   },
   "phys.ao.signe-sortie-inverse": {
@@ -16613,7 +16613,7 @@
     "labels": {
       "fr": "Tu te trompes de cas au comparateur : u_s = +U_sat quand E⁺ est à un potentiel plus élevé que E⁻, et −U_sat sinon",
       "en": "You pick the wrong comparator case: the output is +U_sat when E⁺ is at a higher potential than E⁻, −U_sat otherwise",
-      "ar": "تخطئ حالة المقارن: u_s = +U_sat عندما يكون جهد E⁺ أعلى من جهد E⁻ وإلا −U_sat"
+      "ar": "تخطئ حالة المقارن: u_s = +U_sat عندما يكون كمون E⁺ أعلى من كمون E⁻ وإلا −U_sat"
     }
   },
   "phys.ao.reaction-mal-reconnue": {
@@ -16637,7 +16637,7 @@
     "labels": {
       "fr": "Tu comprends mal le suiveur : il recopie la tension sans l'amplifier, sans demander de courant à la source",
       "en": "You misread the voltage follower: it copies the voltage without amplifying it, drawing no current from the source",
-      "ar": "تفهم خطأً دور التابع: ينسخ التوتر دون تضخيمه ودون أخذ تيار من المصدر"
+      "ar": "تفهم خطأً دور التابع: ينسخ التوتر دون تضخيمه ودون أخذ تيار من المنبع"
     }
   },
   "phys.ao.brochage-mal-lu": {
@@ -16646,6 +16646,102 @@
       "fr": "Tu numérotes mal les broches : vu de dessus, encoche à gauche, la broche 1 est en bas à gauche et on tourne en sens inverse des aiguilles",
       "en": "You number the pins wrongly: seen from above with the notch on the left, pin 1 is bottom left and you count anticlockwise",
       "ar": "ترقّم الأرجل خطأً: من الأعلى والثلمة على اليسار، الرجل 1 أسفل اليسار ثم نعدّ عكس عقارب الساعة"
+    }
+  },
+  "phys.logic.et-ou-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les fonctions ET et OU : ET exige que toutes les entrées soient à 1, OU se contente d'au moins une entrée à 1",
+      "en": "You mix up AND and OR: AND needs every input at 1, OR only needs at least one input at 1",
+      "ar": "تخلط بين الدالتين ET و OU: تشترط ET أن تكون كل المداخل عند 1، بينما يكفي في OU مدخل واحد على الأقل عند 1"
+    }
+  },
+  "phys.logic.inversion-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies une inversion (ou tu en ajoutes une) : le petit rond d'un symbole et le « NON » d'un nom changent 0 en 1 et 1 en 0",
+      "en": "You drop an inversion (or add one): the small circle of a symbol and the NOT in a name turn 0 into 1 and 1 into 0",
+      "ar": "تنسى عملية النفي (أو تضيفها): الدائرة الصغيرة في الرمز وكلمة NON في الاسم تحوّل 0 إلى 1 و 1 إلى 0"
+    }
+  },
+  "phys.logic.inversion-mal-placee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu déplaces l'inversion entre les entrées et la sortie : non(e1 · e2) n'est pas (non e1) · (non e2), et non(e1 + e2) n'est pas (non e1) + (non e2)",
+      "en": "You move the inversion between inputs and output: not(e1 · e2) is not (not e1) · (not e2), and not(e1 + e2) is not (not e1) + (not e2)",
+      "ar": "تنقل النفي بين المداخل والمخرج: non(e1 · e2) ليست (non e1) · (non e2)، و non(e1 + e2) ليست (non e1) + (non e2)"
+    }
+  },
+  "phys.logic.ou-exclusif-confondu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds OU et OU exclusif : quand les deux entrées valent 1, le OU donne 1 et le OU exclusif donne 0",
+      "en": "You mix up OR and exclusive OR: when both inputs are 1, OR gives 1 while exclusive OR gives 0",
+      "ar": "تخلط بين OU و OU الحصري: عندما يكون المدخلان عند 1 تعطي OU القيمة 1 ويعطي OU الحصري القيمة 0"
+    }
+  },
+  "phys.logic.niveau-tension-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds le niveau logique (0 ou 1) avec la tension en volts : on obtient le niveau en comparant la tension à la tension de basculement",
+      "en": "You mix up the logic level (0 or 1) with the voltage in volts: the level comes from comparing the voltage with the switching voltage",
+      "ar": "تخلط بين المستوى المنطقي (0 أو 1) والتوتر بالفولط: نحصل على المستوى بمقارنة التوتر بتوتر الانقلاب"
+    }
+  },
+  "phys.logic.sortie-suit-la-tension": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu fais varier la sortie d'une porte comme un signal analogique : elle ne prend que 0 V ou la tension d'alimentation, selon le côté du seuil où se trouve l'entrée",
+      "en": "You make a gate output vary like an analog signal: it only takes 0 V or the supply voltage, depending on which side of the threshold the input is",
+      "ar": "تجعل مخرج البوابة يتغيّر كإشارة تماثلية: لا يأخذ إلا 0 V أو توتر التغذية حسب موضع المدخل من العتبة"
+    }
+  },
+  "phys.logic.entree-fixe-mal-exploitee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes sur l'effet d'une entrée maintenue fixe : un 0 impose la sortie d'une ET ou NON-ET, un 1 celle d'une OU ou NON-OU ; sinon la sortie dépend de l'autre entrée",
+      "en": "You misjudge the effect of an input held fixed: a 0 forces the output of an AND or NAND, a 1 that of an OR or NOR; otherwise the output depends on the other input",
+      "ar": "تخطئ في أثر مدخل ثابت: القيمة 0 تفرض مخرج ET أو NON-ET والقيمة 1 تفرض مخرج OU أو NON-OU، وإلا فإن المخرج يتبع المدخل الآخر"
+    }
+  },
+  "phys.logic.logigramme-mal-suivi": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu sautes une porte du logigramme ou tu relies une entrée au mauvais signal : suis chaque fil et calcule les sorties intermédiaires une par une",
+      "en": "You skip a gate of the logic diagram or connect an input to the wrong signal: follow each wire and compute the intermediate outputs one by one",
+      "ar": "تتجاوز بوابة في المخطط المنطقي أو تربط مدخلا بالإشارة الخطأ: تتبّع كل سلك واحسب المخارج الوسيطة واحدا واحدا"
+    }
+  },
+  "phys.logic.broches-mal-comptees": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu lis mal les broches d'un circuit intégré : deux servent à l'alimentation, et chaque porte prend une broche par entrée plus une pour sa sortie",
+      "en": "You misread the pins of an integrated circuit: two are used for the supply, and each gate takes one pin per input plus one for its output",
+      "ar": "تخطئ في قراءة أطراف الدارة المندمجة: طرفان للتغذية، وكل بوابة تأخذ طرفا لكل مدخل وطرفا لمخرجها"
+    }
+  },
+  "phys.logic.led-allumee-sans-regarder-branchement": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu allumes la LED dès que la sortie est à 1 sans regarder son branchement : reliée entre +E et la sortie, elle ne s'allume que lorsque la sortie est à 0",
+      "en": "You light the LED whenever the output is 1 without checking the wiring: connected between +E and the output, it lights only when the output is 0",
+      "ar": "تعتبر أن الصمام يضيء كلما كان المخرج عند 1 دون النظر إلى ربطه: إذا رُبط بين +E والمخرج فلا يضيء إلا عندما يكون المخرج عند 0"
+    }
+  },
+  "phys.logic.familles-ttl-cmos-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les familles TTL et CMOS : la TTL (série 74) s'alimente en 5 V, la CMOS (série 4000) de 3 V à 18 V",
+      "en": "You mix up the TTL and CMOS families: TTL (74 series) is supplied with 5 V, CMOS (4000 series) with 3 V to 18 V",
+      "ar": "تخلط بين عائلتي TTL و CMOS: تتغذى TTL (السلسلة 74) بتوتر 5 V، وتتغذى CMOS (السلسلة 4000) بتوتر من 3 V إلى 18 V"
+    }
+  },
+  "phys.logic.ou-exclusif-cascade-mal-generalise": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu appliques telle quelle la règle à deux entrées (« une seule à 1 » ou « entrées différentes ») à deux OU exclusifs en cascade : calcule étage par étage",
+      "en": "You apply the two-input rule (\"only one at 1\" or \"different inputs\") unchanged to two cascaded exclusive ORs: compute stage by stage",
+      "ar": "تطبّق قاعدة المدخلين كما هي («مدخل واحد فقط عند 1» أو «مدخلان مختلفان») على بوابتي OU حصري متتاليتين: احسب مرحلة بمرحلة"
     }
   }
 }

@@ -1,0 +1,219 @@
+{
+  "title": "Test de compréhension ⭐ : Les portes logiques",
+  "questions": [
+    {
+      "prompt": "Une porte est alimentée sous 9 V. Sa sortie est au niveau logique 1. Dans le modèle idéal, quelle tension mesure-t-on entre la sortie et la masse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 V",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1 V",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+        },
+        {
+          "id": "c",
+          "text": "4,5 V",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+        },
+        {
+          "id": "d",
+          "text": "9 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le niveau 1 est un état, pas une valeur en volts : en sortie, il correspond à la tension d'alimentation, ici 9 V. La moitié, 4,5 V, est l'ordre de grandeur du seuil de basculement en entrée, et 0 V correspond au niveau 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour quelles valeurs de (e1 ; e2) la sortie de la porte dessinée vaut-elle 1 ?\n<svg viewBox=\"0 0 220 70\"><title>Symbole d’une porte à deux entrées e1 et e2 et une sortie s</title><path d=\"M90 17 Q116 17 130 35 Q116 53 90 53 Q101 35 90 17 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"134.5\" cy=\"35\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"66\" y1=\"25\" x2=\"93.8\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"62\" y=\"29\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">e1</text><line x1=\"66\" y1=\"45\" x2=\"93.8\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"62\" y=\"49\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">e2</text><line x1=\"139\" y1=\"35\" x2=\"163\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"167\" y=\"39\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">s</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; 1) seulement",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 0) seulement"
+        },
+        {
+          "id": "c",
+          "text": "(0 ; 1), (1 ; 0) et (1 ; 1)",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; 0), (0 ; 1) et (1 ; 0)",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La forme en ogive est celle du OU et le rond en sortie le complémente : c'est une porte NON-OU. Le OU vaut 0 pour (0 ; 0) seulement, donc son complément vaut 1 dans ce seul cas. Oublier le rond donne les trois combinaisons qui contiennent un 1 ; (1 ; 1) seul serait la porte ET.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux fenêtres portent chacune un capteur qui vaut 1 quand la fenêtre est ouverte. L'alarme (s = 1) doit sonner dès qu'une fenêtre est ouverte, y compris quand les deux le sont. Quelle porte choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une porte ET",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une porte NON-OU",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "Une porte OU"
+        },
+        {
+          "id": "d",
+          "text": "Une porte OU exclusif",
+          "misconceptionTag": "phys.logic.ou-exclusif-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On veut s = 1 dès qu'au moins une entrée vaut 1 : c'est le OU. Le ET attendrait les deux fenêtres ouvertes, le OU exclusif se tairait quand les deux le sont, et le NON-OU sonnerait seulement fenêtres fermées.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'entrée d'une porte NON est à 0 de t = 0 à 2 ms, à 1 de 2 à 7 ms, puis à 0 de 7 à 8 ms. Pendant quelle durée totale la sortie est-elle à 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ms"
+        },
+        {
+          "id": "b",
+          "text": "3 ms"
+        },
+        {
+          "id": "c",
+          "text": "5 ms",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "8 ms"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La sortie est à 1 quand l'entrée est à 0 : de 0 à 2 ms puis de 7 à 8 ms, soit 2 + 1 = 3 ms. La durée de 5 ms est celle du niveau 1 à l'entrée ; 2 ms oublie le dernier intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une porte inconnue, on relève : pour e1 = 1 et e2 = 1, s = 0 ; pour e1 = 0 et e2 = 1, s = 1. Parmi les portes proposées, laquelle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "XOR"
+        },
+        {
+          "id": "b",
+          "text": "OR",
+          "misconceptionTag": "phys.logic.ou-exclusif-confondu"
+        },
+        {
+          "id": "c",
+          "text": "AND",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "NOR",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut vérifier les deux relevés. Le OU donne 1 pour (1 ; 1), le ET donne 0 pour (0 ; 1), le NON-OU donne aussi 0 pour (0 ; 1). Seul le OU exclusif (XOR) donne 0 puis 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une porte NON est alimentée sous E = 6,0 V et bascule à Ur = E/2. On applique à son entrée ue = 1,8 V. Que vaut la tension de sortie us ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 V",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1,8 V",
+          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
+        },
+        {
+          "id": "c",
+          "text": "4,2 V",
+          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
+        },
+        {
+          "id": "d",
+          "text": "6,0 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ur = 3,0 V et ue = 1,8 V est au-dessous : l'entrée est au niveau 0, la sortie au niveau 1, soit us = 6,0 V. La sortie ne se calcule ni en recopiant ue ni en retranchant ue de E : elle n'a que deux paliers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'entrée e2 d'une porte ET est reliée en permanence à la masse. L'entrée e1 change sans cesse de niveau. Que fait la sortie s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste à 0"
+        },
+        {
+          "id": "b",
+          "text": "Elle recopie e1",
+          "misconceptionTag": "phys.logic.entree-fixe-mal-exploitee"
+        },
+        {
+          "id": "c",
+          "text": "Elle donne non e1",
+          "misconceptionTag": "phys.logic.entree-fixe-mal-exploitee"
+        },
+        {
+          "id": "d",
+          "text": "Elle reste à 1",
+          "misconceptionTag": "phys.logic.entree-fixe-mal-exploitee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La masse impose e2 = 0. Or le ET ne vaut 1 que si les deux entrées valent 1 : la sortie reste à 0 quel que soit e1. Elle recopierait e1 si e2 était à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit intégré de 16 broches, dont 2 pour l'alimentation, contient uniquement des portes NON. Toutes les autres broches sont utilisées. Combien de portes contient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "phys.logic.broches-mal-comptees"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "misconceptionTag": "phys.logic.broches-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "14",
+          "misconceptionTag": "phys.logic.broches-mal-comptees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il reste 16 − 2 = 14 broches. Une porte NON en prend deux (une entrée, une sortie), d'où 14 / 2 = 7 portes. 8 oublie l'alimentation, 14 compte une porte par broche, et 6 est le nombre du 7404, qui n'a que 14 broches.",
+      "difficulty": 2
+    }
+  ]
+}
