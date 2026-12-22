@@ -1,0 +1,107 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les secrets de la force électrique",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour deux charges ponctuelles données, on relève les valeurs suivantes (données d'exercice) : à 3,0 cm, F = 16 mN ; à 4,0 cm, F = 9,0 mN ; à 6,0 cm, F = 4,0 mN. À quelle distance, en cm, la force vaudrait-elle 1,0 mN ?",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "Le produit F·d² est le même pour les trois mesures : 16 × 9 = 9 × 16 = 4 × 36 = 144 (mN·cm²). La force suit donc la loi en 1/d². Pour F = 1,0 mN : d² = 144 cm², d = 12 cm ✓. Supposer F·d constant conduirait à une autre distance, incompatible avec les trois mesures.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une charge positive q est en M. En A, à 20 cm, on place +2,0 µC ; en B, à 10 cm, une charge positive q(B). (MA) et (MB) sont perpendiculaires. Quelle valeur de q(B) donne une force totale faisant 45° avec (MA) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,00 µC",
+          "misconceptionTag": "phys.elec.coulomb-distance-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1,00 µC",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "0,50 µC"
+        },
+        {
+          "id": "d",
+          "text": "8,00 µC",
+          "misconceptionTag": "phys.elec.coulomb-rapport-distances-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un angle de 45° entre deux forces perpendiculaires impose qu'elles aient la même valeur. Donc q(B) / 10² = 2,0 / 20², d'où q(B) = 2,0 / 4 = 0,50 µC ✓. La réponse 1,00 oublie le carré, 2,00 oublie la distance, 8,00 inverse le rapport.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux boules identiques portent la même charge. On mesure leur répulsion F à différentes distances d, puis on trace F en fonction de 1/d² (courbe ci-dessous, point P : 1/d² = 250 m⁻², F = 90 mN). Quelle est la valeur absolue de la charge de chaque boule ? (K = 9·10⁹ N·m²·C⁻²)\n<svg viewBox=\"0 0 370 220\"><title>Droite passant par l'origine : force en millinewtons en fonction de l'inverse du carré de la distance, passant par le point P d'abscisse 250 et d'ordonnée 90</title><line x1=\"55.0\" y1=\"180.0\" x2=\"342.0\" y2=\"180.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"350.0,180.0 342.0,184.0 342.0,176.0\" fill=\"#0f172a\"/><line x1=\"55.0\" y1=\"180.0\" x2=\"55.0\" y2=\"20.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55.0,12.0 59.0,20.0 51.0,20.0\" fill=\"#0f172a\"/><line x1=\"110.0\" y1=\"180.0\" x2=\"110.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"110\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><line x1=\"165.0\" y1=\"180.0\" x2=\"165.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"165\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">200</text><line x1=\"220.0\" y1=\"180.0\" x2=\"220.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"220\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">300</text><line x1=\"275.0\" y1=\"180.0\" x2=\"275.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"275\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">400</text><line x1=\"330.0\" y1=\"180.0\" x2=\"330.0\" y2=\"22.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"330\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">500</text><line x1=\"55.0\" y1=\"154.5\" x2=\"330.0\" y2=\"154.5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48\" y=\"158.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><line x1=\"55.0\" y1=\"129.0\" x2=\"330.0\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48\" y=\"133\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"55.0\" y1=\"103.5\" x2=\"330.0\" y2=\"103.5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48\" y=\"107.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">90</text><line x1=\"55.0\" y1=\"78.0\" x2=\"330.0\" y2=\"78.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48\" y=\"82\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">120</text><line x1=\"55.0\" y1=\"52.5\" x2=\"330.0\" y2=\"52.5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48\" y=\"56.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">150</text><line x1=\"55.0\" y1=\"27.0\" x2=\"330.0\" y2=\"27.0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48\" y=\"31\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">180</text><line x1=\"55.0\" y1=\"180.0\" x2=\"330.0\" y2=\"27.0\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><circle cx=\"192.5\" cy=\"103.5\" r=\"4\" fill=\"#0f172a\"/><text x=\"182.5\" y=\"95.5\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><text x=\"62\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F (mN)</text><text x=\"300\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1/d² (m⁻²)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻⁸ µC",
+          "misconceptionTag": "phys.elec.coulomb-racine-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "0,20 µC"
+        },
+        {
+          "id": "c",
+          "text": "6,3 µC",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "50 µC"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F = K·q² × (1/d²) : la droite a pour coefficient K·q² = 0,090 / 250 = 3,6·10⁻⁴ N·m². Alors q² = 3,6·10⁻⁴ / 9·10⁹ = 4,0·10⁻¹⁴ C², donc |q| = 2,0·10⁻⁷ C, soit 0,20 µC ✓. S'arrêter à q² donne 4,0·10⁻¹⁴, laisser F en mN donne 6,3 µC, et multiplier par 250 au lieu de diviser donne 50 µC.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux charges ponctuelles positives, distantes de 30 cm, se repoussent avec une force de 0,60 N. La somme des deux charges vaut 5,0 µC. Quelle est la plus grande des deux, en µC ? (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0.05,
+        "unit": "µC"
+      },
+      "explanation": "Produit des charges : F·d² / K = 0,60 × (0,30)² / 9·10⁹ = 6,0·10⁻¹² C², soit 6,0 µC². Deux nombres de somme 5,0 et de produit 6,0 : solutions de x² − 5x + 6 = 0, soit 2,0 et 3,0. La plus grande vaut 3,0 µC ✓ (on écrit 3).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boule A de masse 0,50 g pend à un fil. Une boule fixe B, placée à sa hauteur, la repousse : le fil fait 30° avec la verticale. A et B portent chacune +40 nC. Quelle est la distance entre leurs centres, en cm, arrondie au dixième ? (g = 9,8 N·kg⁻¹, K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 7.1,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "F = m·g·tan 30° = 5,0·10⁻⁴ × 9,8 × 0,577 = 2,83·10⁻³ N. Puis d² = K·q² / F = 9·10⁹ × (40·10⁻⁹)² / 2,83·10⁻³ = 5,09·10⁻³ m², soit d ≈ 0,071 m = 7,1 cm ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux boules identiques de masse 0,30 g sont suspendues au même point par des fils de 30 cm. Chargées de la même façon, elles s'écartent : chaque fil fait 10° avec la verticale. Quelle est la valeur absolue de la charge de chaque boule, en nC, arrondie à l'unité ? (g = 9,8 N·kg⁻¹, K = 9·10⁹ N·m²·C⁻²)\n<svg viewBox=\"0 0 300 195\"><title>Deux pendules identiques accrochés au même point, portant des charges égales, écartés chacun de l'angle alpha, leurs centres séparés de d</title><line x1=\"120.0\" y1=\"15.0\" x2=\"180.0\" y2=\"15.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"127.4\" y2=\"143.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"172.6\" y2=\"143.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"150.0\" y1=\"15.0\" x2=\"150.0\" y2=\"155.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"127.4\" cy=\"143.0\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"127.4\" y=\"147.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"172.6\" cy=\"143.0\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"172.6\" y=\"147.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><path d=\"M150 59 A44 44 0 0 0 157.6 58.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"162\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><line x1=\"127.4\" y1=\"171.0\" x2=\"172.6\" y2=\"171.0\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"127.4\" y1=\"165.0\" x2=\"127.4\" y2=\"177.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"172.6\" y1=\"165.0\" x2=\"172.6\" y2=\"177.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"150\" y=\"189.025\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d</text></svg>",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 1,
+        "unit": "nC"
+      },
+      "explanation": "Les centres sont distants de d = 2 × 30 × sin 10° = 10,4 cm. Pour une boule, F = m·g·tan 10° = 3,0·10⁻⁴ × 9,8 × 0,176 = 5,18·10⁻⁴ N. Alors |q| = d·√(F / K) = 0,104 × √(5,76·10⁻¹⁴) = 2,5·10⁻⁸ C, soit 25 nC ✓. Le piège : prendre 30 cm (longueur du fil) pour la distance entre les boules.",
+      "difficulty": 3
+    }
+  ]
+}
