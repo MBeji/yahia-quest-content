@@ -22,7 +22,7 @@ Le métal M₁ est **plus réducteur** que M₂ s'il réduit les ions de M₂.
 <rect x="76" y="108" width="6" height="58" fill="#334155" stroke="none" stroke-width="1.4"/>
 <rect x="98" y="108" width="6" height="58" fill="#334155" stroke="none" stroke-width="1.4"/>
 <text x="90" y="34" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">lame de fer</text>
-<text x="52" y="178" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Ag⁺</text>
+<text x="90" y="184" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Ag⁺, Fe²⁺</text>
 <text x="90" y="212" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">dépôt d’argent</text>
 <rect x="190" y="90" width="120" height="100" fill="#dcfce7" stroke="none" stroke-width="1.4"/>
 <path d="M189 58 V190 H311 V58" stroke="#0f172a" stroke-width="1.6" fill="none"/>
@@ -36,9 +36,9 @@ Le métal M₁ est **plus réducteur** que M₂ s'il réduit les ions de M₂.
 Sur la figure, l'essai et son **essai réciproque** (on échange le métal et l'ion) ne donnent pas le même résultat.
 
 ::: exemple Comparer le fer et l'argent
-1. L'argent apparaît : des ions Ag⁺ ont gagné des électrons, Ag⁺ + e⁻ → Ag (un dépôt métallique est un ion réduit).
-2. Le fer les a fournis : Fe → Fe²⁺ + 2 e⁻ (le réducteur cède).
-3. On double la première demi-équation pour échanger 2 électrons : 2 Ag⁺ + Fe → 2 Ag + Fe²⁺.
+1. L'argent apparaît : des ions Ag⁺ ont gagné des électrons, Ag⁺ + e⁻ → Ag (sd) (un dépôt métallique est un ion réduit).
+2. Le fer les a fournis : Fe (sd) → Fe²⁺ + 2 e⁻ (le réducteur cède).
+3. On double la première demi-équation pour échanger 2 électrons : 2 Ag⁺ + Fe (sd) → 2 Ag (sd) + Fe²⁺.
 4. L'essai réciproque ne donne rien : l'argent ne réduit pas Fe²⁺. Le fer est plus réducteur que l'argent.
 :::
 
@@ -56,7 +56,7 @@ Une lame de zinc se couvre de plomb dans une solution d'ions Pb²⁺. Quel méta
 
 ---
 
-Le zinc réduit Pb²⁺ : il est plus réducteur que le plomb. Zn cède 2 électrons et Pb²⁺ en capte 2 : Zn + Pb²⁺ → Zn²⁺ + Pb.
+Le zinc réduit Pb²⁺ : il est plus réducteur que le plomb. Zn cède 2 électrons et Pb²⁺ en capte 2 : Zn (sd) + Pb²⁺ → Zn²⁺ + Pb (sd).
 :::
 
 ::: retenir
@@ -102,7 +102,7 @@ Sur la figure, « essai » se lit « réduit les ions de » : le métal de dépa
 :::
 
 ::: piege
-**Erreur : lire l'axe à l'envers, comme un podium où le dernier gagne.** La tentation vient de la flèche qui pointe à droite. Elle indique le sens dans lequel le pouvoir réducteur **diminue** : ici Zn est le plus réducteur, Ag le moins.
+**Erreur : croire que la flèche pointe vers le métal le plus réducteur.** Sur un axe gradué, les valeurs augmentent dans le sens de la flèche, d'où la confusion. Elle indique le sens dans lequel le pouvoir réducteur **diminue** : ici Zn est le plus réducteur, Ag le moins.
 :::
 
 ::: propriete
@@ -110,12 +110,12 @@ Sur la figure, « essai » se lit « réduit les ions de » : le métal de dépa
 Cas limite : deux métaux qui réduisent les mêmes ions sont tous deux plus réducteurs que le métal de ces ions. Cela ne dit pas lequel des deux l'emporte : il faut alors un essai entre eux.
 :::
 
-::: verifie À toi : aluminium, étain, plomb
-L'étain se couvre de plomb dans une solution d'ions Pb²⁺, et l'aluminium se couvre d'étain dans une solution d'ions Sn²⁺. Classe les trois métaux.
+::: verifie À toi : cuivre, argent, mercure, palladium
+On constate que Cu réduit Ag⁺, que Cu réduit Hg²⁺, que Ag réduit Hg²⁺ et que Hg réduit Pd²⁺. Classe les quatre métaux, puis dis quel essai était inutile.
 
 ---
 
-Sn réduit Pb²⁺ : Sn est avant Pb. Al réduit Sn²⁺ : Al est avant Sn. L'étain raccorde les deux résultats : Al, Sn, Pb, par pouvoir réducteur décroissant.
+Cu est avant Ag, Ag avant Hg, Hg avant Pd : Cu, Ag, Hg, Pd, par pouvoir réducteur décroissant. L’essai entre Cu et Hg²⁺ était inutile : il se déduit des essais Cu/Ag et Ag/Hg.
 :::
 
 ::: retenir
@@ -155,8 +155,8 @@ Un métal qui réduit H₃O⁺ est **plus réducteur que H₂**.
 Sur la figure, les bulles signalent le passage de H₃O⁺ à H₂ : le dihydrogène est le réducteur du couple H₃O⁺/H₂.
 
 ::: exemple Encadrer le dihydrogène
-1. Avec le plomb : Pb → Pb²⁺ + 2 e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O (les bulles prouvent la réduction).
-2. Somme : Pb + 2 H₃O⁺ → Pb²⁺ + H₂ + 2 H₂O. Le plomb est donc à gauche de H₂.
+1. Avec le plomb : Pb (sd) → Pb²⁺ + 2 e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ (g) + 2 H₂O (les bulles prouvent la réduction).
+2. Somme : Pb (sd) + 2 H₃O⁺ → Pb²⁺ + H₂ (g) + 2 H₂O. Le plomb est donc à gauche de H₂.
 3. Avec le cuivre, aucune réaction : le cuivre est à droite de H₂.
 4. Ordre obtenu : Pb, H₂, Cu. Sans mettre le plomb et le cuivre en contact, on sait que Pb est plus réducteur que Cu.
 :::
@@ -166,7 +166,7 @@ Sur la figure, les bulles signalent le passage de H₃O⁺ à H₂ : le dihydrog
 :::
 
 ::: propriete
-**Place de H₂.** Les métaux qui dégagent H₂ avec un acide à anion non oxydant sont à sa gauche, les autres à sa droite.
+**Place de H₂.** Un métal qui dégage H₂ avec un acide à anion non oxydant est à sa gauche. Un métal décapé qui n’en dégage pas, même après un long moment, est à sa droite.
 Cas limite : cette règle ne concerne que ces acides. Les acides à anion oxydant ne sont pas étudiés ici.
 :::
 
@@ -184,7 +184,7 @@ H₂ sépare les métaux qui réduisent H₃O⁺ de ceux qui ne le réduisent pa
 
 ## 🗂️ Prévoir : un métal face à un cation
 
-Voici la classification des métaux usuels, dressée avec de nombreux essais. L'étain et le plomb se placent aussi à gauche de H₂, l'étain avant le plomb.
+Voici la classification des métaux usuels, dressée avec de nombreux essais. L'étain et le plomb se placent entre Ni et H₂, l'étain avant le plomb.
 Comment savoir, sans essai, si une lame d'aluminium va se couvrir de cuivre ?
 
 ::: figure Les métaux usuels et le dihydrogène : un métal réduit les ions de ceux qui sont placés après lui
@@ -226,13 +226,13 @@ Sur la figure, la flèche part du zinc vers la droite : les ions Fe²⁺, Ni²�
 
 ::: exemple Aluminium et sulfate de cuivre
 1. Al est placé avant Cu : l'aluminium peut réduire Cu²⁺ (règle de l'axe).
-2. Demi-équations : Al → Al³⁺ + 3 e⁻ et Cu²⁺ + 2 e⁻ → Cu.
+2. Demi-équations : Al (sd) → Al³⁺ + 3 e⁻ et Cu²⁺ + 2 e⁻ → Cu (sd).
 3. On échange 6 électrons : on multiplie la première par 2 et la seconde par 3.
-4. Bilan : 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu. Charges : +6 de chaque côté. On attend un dépôt rouge et une solution qui se décolore.
+4. Bilan : 2 Al (sd) + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu (sd). Charges : +6 de chaque côté. On attend un dépôt rouge et une solution qui se décolore.
 :::
 
 ::: piege
-**Erreur : additionner les demi-équations sans égaliser les électrons, Al + Cu²⁺ → Al³⁺ + Cu.** Les atomes sont équilibrés, ce qui rassure. Mais les charges valent +2 à gauche et +3 à droite : il faut 2 Al pour 3 Cu²⁺.
+**Erreur : additionner les demi-équations sans égaliser les électrons, Al (sd) + Cu²⁺ → Al³⁺ + Cu (sd).** Les atomes sont équilibrés, ce qui rassure. Mais les charges valent +2 à gauche et +3 à droite : il faut 2 Al pour 3 Cu²⁺.
 :::
 
 ::: methode
@@ -240,12 +240,12 @@ Sur la figure, la flèche part du zinc vers la droite : les ions Fe²⁺, Ni²�
 Cas limite : le sodium et le calcium réagissent avec l'eau elle-même. On n'utilise pas ces deux métaux pour déplacer un cation en solution.
 :::
 
-::: verifie À toi : cuivre et mercure (II)
-Un fil de cuivre est plongé dans une solution d'ions Hg²⁺. Que prévois-tu ?
+::: verifie À toi : magnésium et fer (II)
+Un ruban de magnésium est plongé dans une solution d'ions Fe²⁺. Que prévois-tu ?
 
 ---
 
-Cu est avant Hg : le cuivre réduit Hg²⁺. Les deux couples échangent 2 électrons : Cu + Hg²⁺ → Cu²⁺ + Hg.
+Mg est avant Fe : le magnésium réduit Fe²⁺. Les deux couples échangent 2 électrons : Mg (sd) + Fe²⁺ → Mg²⁺ + Fe (sd).
 :::
 
 ::: retenir
@@ -264,8 +264,8 @@ Que prévoit la classification, et pourquoi ce retard ?
 ::: exemple L'aluminium dans l'acide sulfurique
 1. Al est avant H₂ : la réaction est possible (lecture de l'axe).
 2. Le retard vient de la couche d'oxyde qui sépare d'abord le métal de la solution.
-3. Demi-équations : Al → Al³⁺ + 3 e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O.
-4. Avec 6 électrons : 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O. Les ions SO₄²⁻ ne réagissent pas.
+3. Demi-équations : Al (sd) → Al³⁺ + 3 e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ (g) + 2 H₂O.
+4. Avec 6 électrons : 2 Al (sd) + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ (g) + 6 H₂O. Les ions SO₄²⁻ ne réagissent pas.
 5. Pour 0,040 mol d'aluminium : n(H₂) = 0,040 × 3 / 2 = 0,060 mol.
 :::
 
@@ -278,7 +278,7 @@ Que prévoit la classification, et pourquoi ce retard ?
 :::
 
 ::: methode
-**Métal + acide.** (1) Métal après H₂ : aucune équation. (2) Métal avant H₂ : écrire M → Mⁿ⁺ + n e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. (3) Égaliser les électrons.
+**Métal + acide.** (1) Métal après H₂ : aucune équation. (2) Métal avant H₂ : écrire M → Mⁿ⁺ + n e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ (g) + 2 H₂O. (3) Égaliser les électrons.
 Cas limite : une réaction permise peut rester bloquée par passivation.
 :::
 
@@ -287,7 +287,7 @@ Cas limite : une réaction permise peut rester bloquée par passivation.
 
 ---
 
-Mn est avant H₂. Il cède 2 électrons, exactement ceux captés par 2 H₃O⁺ : Mn + 2 H₃O⁺ → Mn²⁺ + H₂ + 2 H₂O.
+Mn est avant H₂. Il cède 2 électrons, exactement ceux captés par 2 H₃O⁺ : Mn (sd) + 2 H₃O⁺ → Mn²⁺ + H₂ (g) + 2 H₂O.
 :::
 
 ::: retenir
@@ -324,7 +324,7 @@ Quel métal ajouter pour retirer l'argent sans introduire un nouvel ion ?
 <text x="75.0" y="207" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Ag et Cu en excès</text>
 <rect x="200" y="174" width="130" height="42" fill="#bae6fd" stroke="#0f172a" stroke-width="1.4"/>
 <text x="265.0" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">filtrat</text>
-<text x="265.0" y="207" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Cu²⁺ seul cation métal</text>
+<text x="265.0" y="207" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">seul cation : Cu²⁺</text>
 </svg>
 :::
 
@@ -333,7 +333,7 @@ Sur la figure, les ions Ag⁺ deviennent un solide, que le filtre retient.
 ::: exemple Retirer les ions argent
 1. Le métal doit réduire Ag⁺ : il doit être avant Ag.
 2. Pour ne pas ajouter un nouvel ion, on prend le métal de l'autre cation : le cuivre.
-3. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag, avec du cuivre en excès pour consommer tous les Ag⁺.
+3. Cu (sd) + 2 Ag⁺ → Cu²⁺ + 2 Ag (sd), avec du cuivre en excès pour consommer tous les Ag⁺.
 4. Après filtration, Cu²⁺ est le seul cation métallique ; à la soude, un précipité bleu.
 :::
 
@@ -342,7 +342,7 @@ Sur la figure, les ions Ag⁺ deviennent un solide, que le filtre retient.
 :::
 
 ::: methode
-**Garder un seul cation.** (1) Ajouter le métal de l'ion à conserver, en excès. (2) Vérifier qu'il est avant le métal à retirer. (3) Filtrer. (4) Contrôler par un test.
+**Garder un seul cation.** (1) Prendre le métal de l'ion à conserver. (2) Vérifier qu'il est avant le métal à retirer. (3) L'ajouter en excès, puis filtrer. (4) Contrôler par un test.
 Cas limite : ajouter le métal le moins réducteur des deux ne retire rien.
 :::
 
@@ -351,7 +351,7 @@ Une solution contient Zn²⁺ et Cu²⁺. Quel métal ajoutes-tu pour n'y laisse
 
 ---
 
-Du zinc en excès : il est avant le cuivre et réduit Cu²⁺ selon Zn + Cu²⁺ → Zn²⁺ + Cu. Après filtration, il reste les ions Zn²⁺.
+Du zinc en excès : il est avant le cuivre et réduit Cu²⁺ selon Zn (sd) + Cu²⁺ → Zn²⁺ + Cu (sd). Après filtration, il reste les ions Zn²⁺.
 :::
 
 ::: retenir
@@ -370,7 +370,7 @@ La lame sèche sera-t-elle plus lourde ou plus légère ?
 <rect x="75" y="34" width="20" height="126" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4"/>
 <text x="85" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">avant</text>
 <text x="85" y="24" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">lame de fer</text>
-<rect x="190" y="80" width="130" height="100" fill="#dbeafe" stroke="none" stroke-width="1.4"/>
+<rect x="190" y="80" width="130" height="100" fill="#dcfce7" stroke="none" stroke-width="1.4"/>
 <path d="M189 50 V180 H321 V50" stroke="#0f172a" stroke-width="1.6" fill="none"/>
 <rect x="245" y="34" width="20" height="126" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4"/>
 <rect x="238" y="100" width="7" height="60" fill="#c2410c" stroke="none" stroke-width="1.4"/>
@@ -389,7 +389,7 @@ Sur la figure, les deux effets ont lieu sur la même lame : un métal part, un a
 M(Fe) = 56 g·mol⁻¹, M(Cu) = 63,5 g·mol⁻¹.
 
 1. n(Cu²⁺) = 0,25 × 0,200 = 0,050 mol (c'est le réactif limitant).
-2. Fe + Cu²⁺ → Fe²⁺ + Cu : n(Cu) = n(Fe disparu) = 0,050 mol.
+2. Fe (sd) + Cu²⁺ → Fe²⁺ + Cu (sd) : n(Cu) = n(Fe disparu) = 0,050 mol.
 3. Cuivre déposé : 0,050 × 63,5 = 3,175 g. Fer disparu : 0,050 × 56 = 2,8 g.
 4. Variation : 3,175 − 2,8 = +0,375 g. La lame est un peu plus lourde.
 :::
@@ -403,12 +403,12 @@ M(Fe) = 56 g·mol⁻¹, M(Cu) = 63,5 g·mol⁻¹.
 Cas limite : si le métal solide est en défaut, c'est lui qui fixe le dépôt et une partie des ions reste en solution.
 :::
 
-::: verifie À toi : zinc et sulfate de cuivre
-Une lame de zinc réduit 0,020 mol d'ions Cu²⁺. Calcule la variation de masse. M(Zn) = 65,4 g·mol⁻¹.
+::: verifie À toi : zinc et sulfate de nickel
+Une lame de zinc réduit 0,020 mol d'ions Ni²⁺, et le nickel reste sur la lame. Calcule la variation de masse. M(Zn) = 65,4 g·mol⁻¹ ; M(Ni) = 58,7 g·mol⁻¹.
 
 ---
 
-Zn + Cu²⁺ → Zn²⁺ + Cu : 0,020 mol de chaque. Dépôt 0,020 × 63,5 = 1,270 g, disparition 0,020 × 65,4 = 1,308 g. La lame perd 0,038 g.
+Zn (sd) + Ni²⁺ → Zn²⁺ + Ni (sd) : 0,020 mol de chaque. Dépôt 0,020 × 58,7 = 1,174 g, disparition 0,020 × 65,4 = 1,308 g. La lame perd 0,134 g.
 :::
 
 ::: retenir
@@ -448,11 +448,12 @@ Sur la figure, x et y sont les quantités de Mg et de Al : le gaz total vaut x +
 ::: exemple Magnésium et aluminium
 M(Mg) = 24 g·mol⁻¹, M(Al) = 27 g·mol⁻¹.
 
-1. Masse : 24 x + 27 y = 3,9.
-2. Gaz : n(H₂) = 4,48 / 22,4 = 0,200 mol, donc x + 1,5 y = 0,200.
-3. De la seconde, x = 0,200 − 1,5 y. Dans la première : 4,8 − 36 y + 27 y = 3,9, soit y = 0,100 et x = 0,050.
-4. Masses : Mg 1,2 g et Al 2,7 g (somme 3,9 g).
-5. Pourcentages : 1,2 / 3,9 = 30,8 % de Mg et 2,7 / 3,9 = 69,2 % d'Al.
+1. Mg (sd) + 2 H₃O⁺ → Mg²⁺ + H₂ (g) + 2 H₂O et 2 Al (sd) + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ (g) + 6 H₂O : x mol de Mg et y mol d'Al donnent x + 1,5 y mol de H₂.
+2. Masse : 24 x + 27 y = 3,9.
+3. Gaz : n(H₂) = 4,48 / 22,4 = 0,200 mol, donc x + 1,5 y = 0,200.
+4. De la seconde, x = 0,200 − 1,5 y. Dans la première : 4,8 − 36 y + 27 y = 3,9, soit y = 0,100 et x = 0,050.
+5. Masses : Mg 1,2 g et Al 2,7 g (somme 3,9 g).
+6. Pourcentages : 1,2 / 3,9 = 30,8 % de Mg et 2,7 / 3,9 = 69,2 % d'Al.
 :::
 
 ::: piege
@@ -464,12 +465,12 @@ M(Mg) = 24 g·mol⁻¹, M(Al) = 27 g·mol⁻¹.
 Cas limite : ce calcul suppose l'acide en excès, sinon une partie des métaux reste.
 :::
 
-::: verifie À toi : un alliage zinc-argent
-Un alliage de 5,0 g de zinc et d'argent donne 0,030 mol de H₂ avec un excès d'acide. Quelle masse d'argent reste ? M(Zn) = 65,4 g·mol⁻¹.
+::: verifie À toi : un alliage aluminium-cuivre
+Un alliage de 5,0 g d’aluminium et de cuivre laisse 2,3 g de résidu dans un excès d’acide chlorhydrique dilué. Quel volume de H₂ recueille-t-on, et quel est le pourcentage d’aluminium ? M(Al) = 27 g·mol⁻¹ ; V_M = 22,4 L·mol⁻¹.
 
 ---
 
-L'argent est après H₂ : seul le zinc réagit, à raison d'un H₂ par Zn. m(Zn) = 0,030 × 65,4 = 1,96 g, donc il reste 5,0 − 1,96 = 3,04 g d'argent, soit environ 3,0 g.
+Le résidu est le cuivre, après H₂. m(Al) = 5,0 − 2,3 = 2,7 g, soit 0,10 mol. n(H₂) = 0,10 × 3 / 2 = 0,15 mol, donc V = 0,15 × 22,4 = 3,36 L. % Al = 2,7 / 5,0 × 100 = 54 %.
 :::
 
 ::: retenir

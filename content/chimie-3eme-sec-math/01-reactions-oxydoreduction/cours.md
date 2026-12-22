@@ -2,7 +2,7 @@
 
 > 💡 «Un métal qui s'use, un gaz qui s'échappe, une solution qui change de couleur : chaque fois, demande-toi qui a donné des électrons et qui les a reçus.»
 
-Comment un négatif se forme-t-il dans un appareil photographique classique ? Pourquoi une sauce acide décape-t-elle une cocotte en acier ? Ces situations relèvent d'un même mécanisme. Huit notions permettent de le décrire et de le chiffrer. On suppose acquis : l'atome (noyau, électrons), l'ion, le pH et l'équation chimique équilibrée.
+Comment une bouillie de chlorure d'argent peut-elle argenter un objet en cuivre ? Pourquoi une sauce acide décape-t-elle une cocotte en acier ? Ces situations relèvent d'un même mécanisme. Huit notions permettent de le décrire et de le chiffrer. On suppose acquis : l'atome (noyau, électrons), l'ion, le pH et l'équation chimique équilibrée.
 
 ## 🪙 Métaux et cations métalliques
 
@@ -43,12 +43,12 @@ On rencontre aussi Ni²⁺, Na⁺, K⁺ et Mg²⁺.
 Cas limite : le fer et le cuivre ont chacun deux cations. La réaction étudiée, et elle seule, dit lequel se forme.
 :::
 
-::: verifie À toi : le magnésium
-Écrire la transformation d'un atome de magnésium en son ion, et préciser le nombre d'électrons cédés.
+::: verifie À toi : corriger une écriture
+Un élève écrit Mg (sd) + 2 e⁻ → Mg²⁺. Montrer avec les charges que c'est faux, puis corriger.
 
 ---
 
-L'ion est Mg²⁺ : il porte deux charges positives, donc l'atome a cédé deux électrons. Mg (sd) → Mg²⁺ + 2 e⁻, avec une charge totale nulle des deux côtés.
+La charge vaut −2 à gauche et +2 à droite : elle n'est pas conservée. L'atome cède ses deux électrons, ils passent donc à droite : Mg (sd) → Mg²⁺ + 2 e⁻, avec une charge nulle des deux côtés.
 :::
 
 ::: retenir
@@ -79,20 +79,22 @@ Au laboratoire, on reproduit ce type d'action : de la grenaille de zinc est plac
 <path d="M20 150 H320" fill="none" stroke="#0f172a" stroke-width="2"/>
 <circle cx="85" cy="90" r="24" fill="#0f6e56" opacity="0.14"/>
 <circle cx="85" cy="90" r="24" fill="none" stroke="#0f6e56" stroke-width="2"/>
-<circle cx="180" cy="62" r="24" fill="#7dd3fc" opacity="0.55"/>
-<circle cx="256" cy="94" r="24" fill="#7dd3fc" opacity="0.55"/>
+<circle cx="190" cy="125" r="24" fill="#7dd3fc" opacity="0.55"/>
+<circle cx="256" cy="125" r="24" fill="#7dd3fc" opacity="0.55"/>
 <path d="M85 148 V122" fill="none" stroke="#0f172a" stroke-width="2"/>
 <path d="M79 126 L85 115 L91 126 Z" fill="#0f172a"/>
-<path d="M140 150 Q150 110 166 88 M175 165 Q230 155 248 124" fill="none" stroke="#0f6e56" stroke-width="2.5" stroke-dasharray="6 4"/>
-<path d="M157 91 L170 81 L171 97 Z M240 127 L253 116 L255 132 Z" fill="#0f6e56"/>
+<path d="M190 186 V160 M256 186 V160" fill="none" stroke="#0f6e56" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M183 162 L190 150 L197 162 Z M249 162 L256 150 L263 162 Z" fill="#0f6e56"/>
+<path d="M223 96 V58" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M217 61 L223 50 L229 61 Z" fill="#0f172a"/>
 <g font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">
 <text x="85" y="95" fill="#0f6e56">Zn²⁺</text>
-<text x="180" y="67" fill="#0f172a">H₃O⁺</text>
-<text x="256" y="99" fill="#0f172a">H₃O⁺</text>
-<text x="130" y="128" fill="#0f6e56">e⁻</text>
-<text x="212" y="146" fill="#0f6e56">e⁻</text>
+<text x="190" y="130" fill="#0f172a">H₃O⁺</text>
+<text x="256" y="130" fill="#0f172a">H₃O⁺</text>
+<text x="172" y="184" fill="#0f6e56">e⁻</text>
+<text x="274" y="184" fill="#0f6e56">e⁻</text>
 <text x="60" y="190" fill="#0f172a">Zn (sd)</text>
-<text x="240" y="30" fill="#0f172a">→ H₂ (g)</text>
+<text x="223" y="40" fill="#0f172a">H₂ (g)</text>
 </g>
 </svg>
 :::
@@ -186,11 +188,11 @@ Le bleu disparaît en route : les ions Cu²⁺ sont restés dans la colonne, sou
 :::
 
 ::: verifie À toi : le zinc et les ions étain (II)
-Une lame de zinc plongée dans une solution contenant des ions Sn²⁺ se couvre d'un dépôt d'étain, et des ions Zn²⁺ passent en solution. Écrire les demi-équations et le bilan.
+Le bilan de la réaction d'une lame de zinc avec une solution d'ions Sn²⁺ est Zn (sd) + Sn²⁺ → Zn²⁺ + Sn (sd). Retrouver les deux demi-équations et dire quel métal se dépose.
 
 ---
 
-Sn²⁺ + 2 e⁻ → Sn (sd) et Zn (sd) → Zn²⁺ + 2 e⁻. Les nombres d'électrons sont égaux : Zn (sd) + Sn²⁺ → Zn²⁺ + Sn (sd). Un atome de chaque élément et une charge +2 de chaque côté.
+Zn devient Zn²⁺ : il cède, Zn (sd) → Zn²⁺ + 2 e⁻. Sn²⁺ devient Sn : il capte, Sn²⁺ + 2 e⁻ → Sn (sd). L'étain se dépose sur la lame. Deux électrons cédés, deux captés : leur somme redonne bien le bilan.
 :::
 
 ::: retenir
@@ -300,6 +302,17 @@ Comment écrire une équation formelle qui les retrouve ?
 **Couple complexe** — Son équation formelle fait intervenir, en plus de Ox et de Red, des ions H₃O⁺ et des molécules d'eau : a Ox + c H₃O⁺ + n e⁻ ⇆ b Red + d H₂O. H₃O⁺/H₂ en est un : 2 H₃O⁺ + 2 e⁻ ⇆ H₂ (g) + 2 H₂O.
 :::
 
+::: exemple Le couple MnO₄⁻/Mn²⁺
+
+1. On place Ox et Red : MnO₄⁻ + … ⇆ Mn²⁺ + …
+2. Le manganèse est déjà conservé : un atome de chaque côté.
+3. Quatre O à gauche : MnO₄⁻ + … ⇆ Mn²⁺ + 4 H₂O.
+4. Huit H à droite : MnO₄⁻ + 8 H⁺ + … ⇆ Mn²⁺ + 4 H₂O.
+5. Charges : −1 + 8 = +7 à gauche, +2 à droite, donc 5 électrons à gauche.
+6. Conversion en H₃O⁺ : MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ ⇆ Mn²⁺ + 12 H₂O.
+
+:::
+
 ::: methode
 **Six étapes, dans cet ordre** —
 
@@ -312,23 +325,13 @@ Comment écrire une équation formelle qui les retrouve ?
 
 :::
 
-::: exemple Le couple MnO₄⁻/Mn²⁺
-
-1. MnO₄⁻ + … ⇆ Mn²⁺ + … : le manganèse est déjà conservé, un atome de chaque côté.
-2. Quatre O à gauche : MnO₄⁻ + … ⇆ Mn²⁺ + 4 H₂O.
-3. Huit H à droite : MnO₄⁻ + 8 H⁺ + … ⇆ Mn²⁺ + 4 H₂O.
-4. Charges : −1 + 8 = +7 à gauche, +2 à droite, donc 5 électrons à gauche.
-5. Conversion en H₃O⁺ : MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ ⇆ Mn²⁺ + 12 H₂O.
-
-:::
-
 ::: piege
 **Erreur : s'arrêter avec des ions H⁺.** L'écriture en H⁺ est équilibrée, elle paraît donc terminée. Or en solution aqueuse on écrit H₃O⁺ : chaque H⁺ devient H₃O⁺ et il faut **ajouter une eau de l'autre côté** pour chacun, soit 4 + 8 = 12.
 :::
 
 ::: propriete
-**Quand l'oxygène est déjà conservé** — Les étapes 3, 4 et 6 n'ajoutent alors rien.
-Cas : S₄O₆²⁻ + 2 e⁻ ⇆ 2 S₂O₃²⁻ (six atomes O de chaque côté).
+**Quand O et H sont déjà conservés** — Les étapes 3, 4 et 6 n'ajoutent alors rien.
+Cas : S₄O₆²⁻ + 2 e⁻ ⇆ 2 S₂O₃²⁻ (six atomes O de chaque côté, aucun atome H).
 :::
 
 ::: verifie À toi : compléter le couple Cr₂O₇²⁻/Cr³⁺
@@ -377,12 +380,12 @@ Combien d'ions chlorure un ion permanganate oxyde-t-il ?
 Cas limite : H₃O⁺ ou H₂O présents des deux côtés après la somme se simplifient.
 :::
 
-::: verifie À toi : le dichlore et les ions thiosulfate
-Le dichlore oxyde S₂O₃²⁻ en S₄O₆²⁻ et se transforme en Cl⁻. Écrire le bilan.
+::: verifie À toi : le diiode et les ions thiosulfate
+Le diiode oxyde S₂O₃²⁻ en S₄O₆²⁻ et se transforme en I⁻. Écrire le bilan.
 
 ---
 
-Cl₂ (g) + 2 e⁻ → 2 Cl⁻ et 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻. Deux électrons de chaque côté : Cl₂ (g) + 2 S₂O₃²⁻ → 2 Cl⁻ + S₄O₆²⁻. La charge vaut −4 à gauche et à droite.
+I₂ + 2 e⁻ → 2 I⁻ et 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻. Deux électrons de chaque côté : I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻. La charge vaut −4 à gauche et à droite.
 :::
 
 ::: retenir
@@ -391,8 +394,8 @@ Le bilan additionne les deux demi-équations, orientées et ajustées pour élim
 
 ## 📏 Les quantités de matière
 
-L'acier est un alliage de fer et de carbone. On attaque 2,00 g d'un acier par un excès d'acide chlorhydrique et l'on recueille 840 cm³ de dihydrogène (V_M = 24 L·mol⁻¹, M(Fe) = 56 g·mol⁻¹).
-Quelle part de la masse de cet acier est du fer, le carbone ne réagissant pas ?
+L'acier est un alliage de fer et de carbone. On attaque par un excès d'acide chlorhydrique 2,00 g d'un acier contenant 98 % de fer en masse (V_M = 24 L·mol⁻¹, M(Fe) = 56 g·mol⁻¹).
+Quel volume de dihydrogène faut-il prévoir de recueillir, le carbone ne réagissant pas ?
 
 ::: definition
 **Outils de calcul** — Solide : n = m/M. Gaz : n = V/V_M, où V_M est le volume molaire dans les conditions de l'expérience. Espèce dissoute : n = C × V, avec V en litres.
@@ -402,23 +405,23 @@ $$ p = (m'/m) × 100 $$
 
 :::
 
-::: exemple La teneur en fer d'un acier
+::: exemple Le gaz dégagé par un acier
 
-1. Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O : les coefficients de Fe et de H₂ sont égaux, donc n(Fe) = n(H₂).
-2. 840 cm³ = 0,840 L, puisque V_M est en litres par mole.
-3. n(H₂) = 0,840 / 24 = 0,035 mol.
-4. Masse de fer : m' = 0,035 × 56 = 1,96 g.
-5. p = (1,96 / 2,00) × 100 = 98 %.
+1. Seul le fer réagit : m' = p × m / 100 = 98 × 2,00 / 100 = 1,96 g.
+2. n(Fe) = 1,96 / 56 = 0,035 mol.
+3. Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O : les coefficients de Fe et de H₂ sont égaux, donc n(H₂) = 0,035 mol.
+4. V = n × V_M = 0,035 × 24 = 0,84 L, puisque V_M est en litres par mole.
+5. 0,84 L = 840 cm³ : il faut une éprouvette d'au moins un litre.
 
 :::
 
 ::: piege
-**Erreur : diviser des cm³ par V_M en L·mol⁻¹.** On trouverait 840 / 24 = 35 mol de gaz, soit près de 2 kg de fer dans un échantillon de 2 g. On convertit d'abord : 1 cm³ = 1 mL = 10⁻³ L.
+**Erreur : oublier que V_M en L·mol⁻¹ donne un volume en litres.** On lit 0,84 et l'on écrit 0,84 cm³, le volume de quelques gouttes, parce que l'éprouvette est graduée en cm³. Or 0,84 est en litres. On convertit : 1 cm³ = 1 mL = 10⁻³ L, donc 0,84 L = 840 cm³.
 :::
 
 ::: propriete
 **Rapports des coefficients** — Pour a A + b B → produits, les quantités consommées vérifient n(A)/a = n(B)/b.
-Cas limite : si l'un des réactifs est en excès, seul l'autre fixe les quantités formées.
+Cas limite : si les réactifs ne sont pas dans ces proportions, on calcule n(A)/a et n(B)/b avec les quantités de départ. La plus petite valeur désigne le **réactif limitant**, qui fixe seul les quantités formées.
 :::
 
 ::: verifie À toi : une solution de sulfate de cuivre (II)

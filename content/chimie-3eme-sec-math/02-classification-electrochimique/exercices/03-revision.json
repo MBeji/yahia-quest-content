@@ -7,45 +7,68 @@
   "displayOrder": 3,
   "questions": [
     {
-      "type": "ordering",
-      "prompt": "Ranger par pouvoir réducteur CROISSANT (du moins réducteur au plus réducteur).",
+      "type": "matching",
+      "prompt": "Une solution contient des ions Zn²⁺, Fe²⁺, Cu²⁺ et Ag⁺. Associer chaque lame au nombre de sortes d'ions qu'elle peut réduire.",
       "options": [
         {
-          "id": "a",
-          "text": "Fe"
+          "id": "l1",
+          "text": "Magnésium"
         },
         {
-          "id": "b",
-          "text": "Hg"
+          "id": "l2",
+          "text": "Zinc"
         },
         {
-          "id": "c",
-          "text": "Al"
+          "id": "l3",
+          "text": "Nickel"
         },
         {
-          "id": "d",
-          "text": "H₂"
+          "id": "l4",
+          "text": "Cuivre"
         },
         {
-          "id": "e",
-          "text": "Cu"
+          "id": "r1",
+          "text": "1 sorte"
+        },
+        {
+          "id": "r2",
+          "text": "2 sortes"
+        },
+        {
+          "id": "r3",
+          "text": "3 sortes"
+        },
+        {
+          "id": "r4",
+          "text": "4 sortes"
         }
       ],
       "answerKey": {
-        "order": [
-          "b",
-          "e",
-          "d",
-          "a",
-          "c"
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
         ]
       },
-      "explanation": "La classification donne Al, Fe, H₂, Cu, Hg par pouvoir réducteur décroissant. En ordre croissant on la lit à l'envers : Hg, Cu, H₂, Fe, Al.",
+      "explanation": "Chaque métal réduit les ions des métaux placés après lui. Mg : les quatre ; Zn : Fe²⁺, Cu²⁺, Ag⁺ ; Ni : Cu²⁺, Ag⁺ ; Cu : Ag⁺.",
       "difficulty": 1
     },
     {
       "type": "matching",
-      "prompt": "Chaque métal (1 mol) est placé dans un excès d'acide chlorhydrique dilué. Associer à la quantité de dihydrogène obtenue.",
+      "prompt": "Chaque métal décapé (1 mol) est placé dans un excès d'acide chlorhydrique dilué. Associer à la quantité de dihydrogène obtenue.",
       "options": [
         {
           "id": "l1",
@@ -92,7 +115,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle quantité de dihydrogène donnent 0,20 mol d'aluminium avec un excès d'acide sulfurique dilué ?",
+      "prompt": "Quelle quantité de zinc libère, avec un excès d'acide sulfurique dilué, autant de dihydrogène que 0,20 mol d'aluminium ?",
       "options": [
         {
           "id": "a",
@@ -114,7 +137,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O : n(H₂) = 3 × 0,20 / 2 = 0,30 mol. L'acide est en excès et les ions SO₄²⁻ ne réagissent pas.",
+      "explanation": "2 Al donnent 3 H₂ : 0,20 mol d'Al libèrent 0,30 mol de H₂. Un Zn donne un H₂ : il faut 0,30 mol de zinc. Répondre 0,20 mol, c'est oublier que l'aluminium cède 3 électrons et le zinc 2.",
       "difficulty": 2
     },
     {
@@ -125,7 +148,7 @@
         "tolerance": 0.005,
         "unit": "mol·L⁻¹"
       },
-      "explanation": "Zn + Cu²⁺ → Zn²⁺ + Cu. n(Cu) = 1,27 / 63,5 = 0,020 mol, égal à n(Cu²⁺) initial. C = 0,020 / 0,100 = 0,20, soit 0,2 mol·L⁻¹.",
+      "explanation": "Zn (sd) + Cu²⁺ → Zn²⁺ + Cu (sd). n(Cu) = 1,27 / 63,5 = 0,020 mol, égal à n(Cu²⁺) initial. C = 0,020 / 0,100 = 0,20, soit 0,2 mol·L⁻¹.",
       "difficulty": 2
     },
     {
@@ -157,27 +180,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Cocher tous les essais qui donnent un dégagement de dihydrogène (on suppose les surfaces décapées).",
+      "prompt": "Chaque mélange de poudres est traité par un excès d'acide chlorhydrique dilué. Cocher tous ceux qui disparaissent entièrement, sans résidu métallique.",
       "options": [
         {
           "id": "a",
-          "text": "Plomb et acide chlorhydrique dilué"
+          "text": "Magnésium et zinc"
         },
         {
           "id": "b",
-          "text": "Cuivre et acide sulfurique dilué"
+          "text": "Fer et cuivre"
         },
         {
           "id": "c",
-          "text": "Aluminium et acide chlorhydrique dilué"
+          "text": "Aluminium et manganèse"
         },
         {
           "id": "d",
-          "text": "Argent et acide chlorhydrique dilué"
+          "text": "Zinc et argent"
         },
         {
           "id": "e",
-          "text": "Manganèse et acide sulfurique dilué"
+          "text": "Fer et nickel"
         }
       ],
       "answerKey": {
@@ -187,7 +210,7 @@
           "e"
         ]
       },
-      "explanation": "Pb, Al et Mn sont avant H₂ : ils réduisent H₃O⁺. Cu et Ag sont après H₂ et ne réagissent pas avec ces acides.",
+      "explanation": "Un mélange disparaît si ses deux métaux sont avant H₂. Le cuivre et l'argent, après H₂, restent en résidu.",
       "difficulty": 2
     }
   ]

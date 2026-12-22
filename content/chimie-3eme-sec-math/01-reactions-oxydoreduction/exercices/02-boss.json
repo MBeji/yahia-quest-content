@@ -39,19 +39,19 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Remplacer 4 H⁺ par 4 H₃O⁺ ajoute 4 molécules d'eau à gauche : on en ajoute autant à droite, 2 + 4 = 6 H₂O. On vérifie alors les H : 12 de chaque côté, et les O : 6 de chaque côté. Les 2 électrons sont justes, et l'ion H⁺ ne doit pas rester dans l'écriture finale.",
+      "explanation": "Remplacer 4 H⁺ par 4 H₃O⁺ ajoute 4 molécules d'eau à gauche : on en ajoute autant à droite, 2 + 4 = 6 H₂O. On vérifie alors les H : 12 de chaque côté, et les O : 6 de chaque côté. Les 2 électrons sont justes, et l'ion H⁺ ne doit pas rester dans l'écriture finale. Écrire 4 H₂O, c'est oublier les 2 molécules déjà présentes.",
       "difficulty": 2
     },
     {
-      "prompt": "En photographie, deux transformations se succèdent :\n(a) Ag⁺ + Br⁻ → Ag (sd) + Br\n(c) AgBr (sd) + 2 S₂O₃²⁻ → Ag(S₂O₃)₂³⁻ + Br⁻\nDans (c), l'argent reste à l'état d'ion Ag⁺ au sein de Ag(S₂O₃)₂³⁻. Lesquelles sont des oxydoréductions ?",
+      "prompt": "En photographie, deux transformations se succèdent :\n(a) Ag⁺ + Br⁻ → Ag (sd) + Br\n(b) AgBr (sd) + 2 S₂O₃²⁻ → Ag(S₂O₃)₂³⁻ + Br⁻\nDans (b), l'argent reste à l'état d'ion Ag⁺ au sein de Ag(S₂O₃)₂³⁻. Lesquelles sont des oxydoréductions ?",
       "options": [
         {
           "id": "a",
-          "text": "La transformation (c) seulement"
+          "text": "La transformation (b) seulement"
         },
         {
           "id": "b",
-          "text": "Les transformations (a) et (c)"
+          "text": "Les transformations (a) et (b)"
         },
         {
           "id": "c",
@@ -59,11 +59,11 @@
         },
         {
           "id": "d",
-          "text": "Ni (a) ni (c) : des ions seuls changent"
+          "text": "Ni (a) ni (b)"
         }
       ],
       "correctOption": "c",
-      "explanation": "Dans (a), l'ion Br⁻ cède un électron et l'ion Ag⁺ le capte : il y a transfert, c'est une oxydoréduction. Dans (c), l'argent est Ag⁺ avant et après, le brome est Br⁻ avant et après et les ions thiosulfate ne sont pas transformés en S₄O₆²⁻ : aucun électron n'est échangé.",
+      "explanation": "Dans (a), l'ion Br⁻ cède un électron et l'ion Ag⁺ le capte : il y a transfert, c'est une oxydoréduction. Dans (b), l'argent est Ag⁺ avant et après, le brome est Br⁻ avant et après et les ions thiosulfate ne sont pas transformés en S₄O₆²⁻ : aucun électron n'est échangé.",
       "difficulty": 2
     },
     {
@@ -78,28 +78,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "En milieu acide, les ions dichromate Cr₂O₇²⁻ oxydent les ions iodure I⁻ en diiode et se transforment en ions Cr³⁺. Quelle est l'équation bilan ?",
+      "prompt": "En milieu acide, les ions dichromate Cr₂O₇²⁻ oxydent les ions iodure I⁻ en diiode et donnent des ions Cr³⁺. Un élève propose :\nCr₂O₇²⁻ + 2 I⁻ + 14 H₃O⁺ → 2 Cr³⁺ + I₂ + 21 H₂O\nQuel est le défaut de cette équation ?",
       "options": [
         {
           "id": "a",
-          "text": "Cr₂O₇²⁻ + 2 I⁻ + 14 H₃O⁺ → 2 Cr³⁺ + I₂ + 21 H₂O",
-          "misconceptionTag": "phys.clas.electrons-non-egalises"
+          "text": "Les atomes d'oxygène ne sont pas conservés"
         },
         {
           "id": "b",
-          "text": "Cr₂O₇²⁻ + 6 I⁻ + 14 H₃O⁺ → 2 Cr³⁺ + 3 I₂ + 21 H₂O"
+          "text": "Les électrons ne sont pas égalisés"
         },
         {
           "id": "c",
-          "text": "Cr₂O₇²⁻ + 6 I⁻ + 14 H₃O⁺ → 2 Cr³⁺ + 6 I₂ + 21 H₂O"
+          "text": "Les ions H₃O⁺ auraient dû rester des ions H⁺",
+          "misconceptionTag": "phys.no.h-plus-non-converti"
         },
         {
           "id": "d",
-          "text": "Cr₂O₇²⁻ + 3 I⁻ + 14 H₃O⁺ → 2 Cr³⁺ + 3 I₂ + 21 H₂O"
+          "text": "Les ions iodure auraient dû figurer à droite"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le dichromate capte 6 électrons, deux ions I⁻ n'en cèdent que 2 : on multiplie 2 I⁻ → I₂ + 2 e⁻ par 3, d'où 6 I⁻ et 3 I₂. La charge vaut −2 − 6 + 14 = +6 de chaque côté. Avec 6 I₂, l'iode n'est pas conservé ; avec seulement 2 I⁻, les électrons ne sont pas égalisés.",
+      "explanation": "Tous les atomes sont conservés (O : 7 + 14 = 21), mais la charge vaut −2 − 2 + 14 = +10 à gauche et +6 à droite. Le dichromate capte 6 électrons, deux ions I⁻ n'en cèdent que 2 : il faut 6 I⁻, d'où Cr₂O₇²⁻ + 6 I⁻ + 14 H₃O⁺ → 2 Cr³⁺ + 3 I₂ + 21 H₂O. Les ions I⁻ sont des réactifs, et en solution aqueuse on écrit bien H₃O⁺.",
       "difficulty": 3
     },
     {

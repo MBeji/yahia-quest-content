@@ -34,7 +34,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Parmi ces métaux, lequel ne dégage pas de dihydrogène avec l'acide sulfurique dilué ?",
+      "prompt": "Quel métal se couvre de zinc quand on le plonge dans une solution d'ions Zn²⁺ ?",
       "options": [
         {
           "id": "a",
@@ -42,19 +42,22 @@
         },
         {
           "id": "b",
-          "text": "Le mercure"
+          "text": "Le fer",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
         },
         {
           "id": "c",
-          "text": "Le fer"
+          "text": "Le nickel",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
         },
         {
           "id": "d",
-          "text": "Le zinc"
+          "text": "Le cuivre",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le mercure est placé après H₂ : il ne réduit pas H₃O⁺. Le magnésium, le zinc et le fer sont avant H₂.",
+      "correctOption": "a",
+      "explanation": "Il faut un métal placé avant le zinc : le magnésium. Le fer, le nickel et le cuivre sont après lui et ne réduisent pas Zn²⁺.",
       "difficulty": 1
     },
     {
@@ -63,11 +66,11 @@
       "options": [
         {
           "id": "l1",
-          "text": "Soude versée sur des ions Fe²⁺"
+          "text": "Zinc dans du sulfate de cuivre"
         },
         {
           "id": "l2",
-          "text": "Soude versée sur des ions Cu²⁺"
+          "text": "Cuivre dans du nitrate d'argent"
         },
         {
           "id": "l3",
@@ -79,11 +82,11 @@
         },
         {
           "id": "r1",
-          "text": "Précipité bleu"
+          "text": "Solution qui bleuit"
         },
         {
           "id": "r2",
-          "text": "Précipité vert"
+          "text": "Dépôt rouge"
         },
         {
           "id": "r3",
@@ -114,44 +117,44 @@
           ]
         ]
       },
-      "explanation": "Fe(OH)₂ est vert et Cu(OH)₂ est bleu. Le fer, avant H₂, dégage du dihydrogène. L'argent, après H₂, ne réagit pas.",
+      "explanation": "Le zinc réduit Cu²⁺ : dépôt de cuivre. Le cuivre réduit Ag⁺ et passe à l'état Cu²⁺, bleu. Le fer, avant H₂, dégage du dihydrogène. L'argent, après H₂, ne réagit pas.",
       "difficulty": 1
     },
     {
-      "prompt": "Une lame d'aluminium est plongée dans du nitrate d'argent. Quelle équation convient ?",
+      "prompt": "Une lame de nickel plonge dans une solution de nitrate d'argent, avec des ions Ag⁺ en excès. Quelle quantité d'argent se dépose quand 0,030 mol de nickel a disparu (ion formé : Ni²⁺) ?",
       "options": [
         {
           "id": "a",
-          "text": "Al + Ag⁺ → Al³⁺ + Ag",
-          "misconceptionTag": "phys.clas.electrons-non-egalises"
+          "text": "0,015 mol"
         },
         {
           "id": "b",
-          "text": "3 Al + Ag⁺ → 3 Al³⁺ + Ag"
+          "text": "0,030 mol",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
         },
         {
           "id": "c",
-          "text": "Al + 3 Ag⁺ → Al³⁺ + 3 Ag"
+          "text": "0,060 mol"
         },
         {
           "id": "d",
-          "text": "Al³⁺ + 3 Ag → Al + 3 Ag⁺",
-          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+          "text": "0,090 mol",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'aluminium est avant l'argent. Il cède 3 électrons et chaque Ag⁺ n'en capte qu'un : Al + 3 Ag⁺ → Al³⁺ + 3 Ag, avec +3 de chaque côté.",
+      "explanation": "Le nickel est avant l'argent. Il cède 2 électrons et Ag⁺ n'en capte qu'un : Ni (sd) + 2 Ag⁺ → Ni²⁺ + 2 Ag (sd), donc n(Ag) = 2 × 0,030 = 0,060 mol. Compter 3 Ag⁺ par atome, comme pour l'aluminium, donne 0,090 mol.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "On attaque 2,8 g de fer par un excès d'acide chlorhydrique dilué. Calculer le volume de dihydrogène dégagé, en L (au centième). M(Fe) = 56 g·mol⁻¹ ; V_M = 22,4 L·mol⁻¹.",
+      "prompt": "Un mélange de 2,8 g de limaille de fer et de 5,4 g de poudre d'argent est traité par un excès d'acide chlorhydrique dilué. Calculer le volume de dihydrogène dégagé, en L (au centième). M(Fe) = 56 g·mol⁻¹ ; M(Ag) = 108 g·mol⁻¹ ; V_M = 22,4 L·mol⁻¹.",
       "answerKey": {
         "value": 1.12,
         "tolerance": 0.01,
         "unit": "L"
       },
-      "explanation": "Fe + 2 H₃O⁺ → Fe²⁺ + H₂ + 2 H₂O. n(Fe) = 2,8 / 56 = 0,050 mol, donc n(H₂) = 0,050 mol et V = 0,050 × 22,4 = 1,12 L.",
+      "explanation": "L'argent est placé après H₂ : il ne réagit pas. Seul le fer est attaqué : Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O. n(Fe) = 2,8 / 56 = 0,050 mol = n(H₂), donc V = 0,050 × 22,4 = 1,12 L. Trouver 1,68 L revient à compter aussi l'argent (5,4 / 108 = 0,050 mol, avec 2 Ag pour un H₂).",
       "difficulty": 2
     },
     {

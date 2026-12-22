@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un alliage de magnésium et d'aluminium de 5,1 g, attaqué par un excès d'acide chlorhydrique dilué, donne 5,6 L de dihydrogène (V_M = 22,4 L·mol⁻¹). Quelle masse d'aluminium contient-il, en g (au dixième) ? M(Mg) = 24 g·mol⁻¹ ; M(Al) = 27 g·mol⁻¹.",
+      "prompt": "Un alliage contient, en masse, 40 % de zinc et 60 % d'étain. Quelle masse de cet alliage, en g, peut être attaquée par 50 mL d'acide chlorhydrique à 2,0 mol·L⁻¹ (au dixième) ? Les ions formés sont Zn²⁺ et Sn²⁺. M(Zn) = 65,4 g·mol⁻¹ ; M(Sn) = 118,7 g·mol⁻¹.",
       "answerKey": {
-        "value": 2.7,
+        "value": 4.5,
         "tolerance": 0.05,
         "unit": "g"
       },
-      "explanation": "Avec x mol de Mg et y mol d'Al : 24 x + 27 y = 5,1 et x + 1,5 y = 5,6 / 22,4 = 0,25. Alors 6 − 36 y + 27 y = 5,1, donc y = 0,10 mol et m(Al) = 2,7 g (et 2,4 g de Mg). Le piège courant est d'écrire un seul H₂ par atome d'aluminium.",
+      "explanation": "n(H₃O⁺) = 2,0 × 0,050 = 0,10 mol. Chaque métal consomme 2 H₃O⁺ par atome : n(Zn) + n(Sn) = 0,050 mol. Donc m × (0,40 / 65,4 + 0,60 / 118,7) = 0,050, soit m = 4,5 g. L'erreur courante, un seul H₃O⁺ par atome, double la masse.",
       "difficulty": 3
     },
     {
@@ -25,7 +25,7 @@
         "tolerance": 2,
         "unit": "mL"
       },
-      "explanation": "n(H₂) = 0,25 mol. Quel que soit le métal, 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O : n(H₃O⁺) = 0,50 mol. V = 0,50 / 2,0 = 0,25 L = 250 mL. L'erreur courante, n(H₃O⁺) = n(H₂), donne la moitié.",
+      "explanation": "n(H₂) = 0,25 mol. Quel que soit le métal, 2 H₃O⁺ + 2 e⁻ → H₂ (g) + 2 H₂O : n(H₃O⁺) = 0,50 mol. V = 0,50 / 2,0 = 0,25 L = 250 mL. L'erreur courante, n(H₃O⁺) = n(H₂), donne la moitié.",
       "difficulty": 3
     },
     {
@@ -36,18 +36,18 @@
         "tolerance": 0.02,
         "unit": "g"
       },
-      "explanation": "Le fer est après le zinc : il ne réduit pas Zn²⁺. Il réduit seulement Cu²⁺ : n = 0,30 × 0,200 = 0,060 mol, et Fe + Cu²⁺ → Fe²⁺ + Cu donne 0,060 × 56 = 3,36 g. Compter aussi les ions Zn²⁺ est le piège.",
+      "explanation": "Le fer est après le zinc : il ne réduit pas Zn²⁺. Il réduit seulement Cu²⁺ : n = 0,30 × 0,200 = 0,060 mol, et Fe (sd) + Cu²⁺ → Fe²⁺ + Cu donne 0,060 × 56 = 3,36 g. Compter aussi les ions Zn²⁺ est le piège.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "L'étiquette d'une poudre métallique est effacée. On sait que ce métal pur forme des cations M²⁺ et que 3,27 g de poudre disparaissent entièrement dans l'acide en libérant 0,050 mol de gaz. Retrouver la masse molaire de M, en g·mol⁻¹ (au dixième).",
+      "prompt": "L'étiquette d'une poudre métallique est effacée. On sait que ce métal pur forme des cations M²⁺ et que 3,27 g de poudre disparaissent entièrement dans l'acide chlorhydrique dilué en libérant 0,050 mol de dihydrogène. Retrouver la masse molaire de M, en g·mol⁻¹ (au dixième).",
       "answerKey": {
         "value": 65.4,
         "tolerance": 0.2,
         "unit": "g·mol⁻¹"
       },
-      "explanation": "M + 2 H₃O⁺ → M²⁺ + H₂ + 2 H₂O : n(M) = n(H₂) = 0,050 mol. M = 3,27 / 0,050 = 65,4 g·mol⁻¹ : c'est le zinc.",
+      "explanation": "M + 2 H₃O⁺ → M²⁺ + H₂ (g) + 2 H₂O : n(M) = n(H₂) = 0,050 mol. M(M) = 3,27 / 0,050 = 65,4 g·mol⁻¹ : c'est le zinc.",
       "difficulty": 3
     },
     {
@@ -58,31 +58,31 @@
         "tolerance": 0.0005,
         "unit": "mol"
       },
-      "explanation": "2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu. Pour 3 mol de Cu²⁺ : dépôt 190,5 g, disparition 54 g, gain 136,5 g. Donc n(Cu²⁺) = 3 × 1,365 / 136,5 = 0,030 mol, soit 0,03 mol. L'erreur courante est de prendre le gain pour la masse de cuivre déposée.",
+      "explanation": "2 Al (sd) + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu (sd). Pour 3 mol de Cu²⁺ : dépôt 190,5 g, disparition 54 g, gain 136,5 g. Donc n(Cu²⁺) = 3 × 1,365 / 136,5 = 0,030 mol, soit 0,03 mol. L'erreur courante est de prendre le gain pour la masse de cuivre déposée.",
       "difficulty": 3
     },
     {
-      "prompt": "Le nickel et le plomb dégagent tous deux du dihydrogène avec l'acide chlorhydrique dilué. Quel essai supplémentaire permet de les classer l'un par rapport à l'autre ?",
+      "prompt": "On sait que le fer réduit Ni²⁺ et Pb²⁺, et que le nickel et le plomb sont tous deux placés avant H₂. Quel essai achève le classement de Fe, Ni, Pb et H₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "Peser le gaz dégagé par 1 g de chacun dans l'acide"
+          "text": "Une lame de fer dans l'acide chlorhydrique dilué"
         },
         {
           "id": "b",
-          "text": "Plonger une lame de nickel dans une solution d'ions Pb²⁺"
+          "text": "Une lame de nickel dans une solution d'ions Pb²⁺"
         },
         {
           "id": "c",
-          "text": "Plonger les deux lames dans de l'acide sulfurique dilué"
+          "text": "Une lame de nickel dans une solution d'ions Fe²⁺"
         },
         {
           "id": "d",
-          "text": "Plonger une lame de nickel dans une solution d'ions Ni²⁺"
+          "text": "Une lame de plomb dans une solution d'ions Fe²⁺"
         }
       ],
       "correctOption": "b",
-      "explanation": "Si le nickel se couvre de plomb, il est plus réducteur que le plomb. Le volume de gaz dépend des quantités de métal, pas du rang. L'acide sulfurique replace seulement les deux métaux avant H₂. Un métal dans ses propres ions ne compare rien.",
+      "explanation": "Le fer est avant Ni et Pb, eux-mêmes avant H₂ : seul l'ordre de Ni et Pb manque. Si le nickel se couvre de plomb, l'ordre est Fe, Ni, Pb, H₂. Le fer est déjà avant H₂ par enchaînement, et ni Ni ni Pb ne réduit Fe²⁺.",
       "difficulty": 3
     }
   ]
