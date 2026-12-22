@@ -77,12 +77,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pile E.N.H. à gauche, lame de cuivre dans des ions Cu²⁺ à 1,0·10⁻⁴ mol·L⁻¹ à droite. On donne E°(Cu²⁺/Cu) = +0,34 V. Calculer sa f.é.m. E à 25 °C, en volts, au centième.",
+      "prompt": "Pile formée d'une lame de cuivre dans des ions Cu²⁺ à 1,0·10⁻⁴ mol·L⁻¹ à gauche et de l'E.N.H. à droite. On donne E°(Cu²⁺/Cu) = +0,34 V. Calculer sa f.é.m. E à 25 °C, en volts, au centième.",
       "answerKey": {
-        "value": 0.22,
+        "value": -0.22,
         "tolerance": 0.005
       },
-      "explanation": "Équation associée H₂ + Cu²⁺ + 2 H₂O ⇄ 2 H₃O⁺ + Cu, avec [H₃O⁺] = 1 mol·L⁻¹ : Π = 1 / [Cu²⁺] = 10⁴ et E = 0,34 − 0,03 × 4 = 0,22 V.",
+      "explanation": "E° = 0 − 0,34 = −0,34 V. L'ion Cu²⁺ est à gauche et [H₃O⁺] = 1 mol·L⁻¹ : Π = [Cu²⁺] = 10⁻⁴, donc E = −0,34 + 0,03 × 4 = −0,22 V.",
       "difficulty": 3
     },
     {
@@ -90,7 +90,8 @@
       "options": [
         {
           "id": "a",
-          "text": "+0,12 V"
+          "text": "+0,12 V",
+          "misconceptionTag": "phys.pile.e0-gauche-moins-droite"
         },
         {
           "id": "b",

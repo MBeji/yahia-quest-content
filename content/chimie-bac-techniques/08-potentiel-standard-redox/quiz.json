@@ -99,12 +99,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "La pile Zn | Zn²⁺ (0,50 mol·L⁻¹) || Cu²⁺ (0,0050 mol·L⁻¹) | Cu a pour f.é.m. standard E° = 1,10 V à 25 °C. Calculer sa f.é.m. E, en volts, au centième.",
+      "prompt": "La pile Al | Al³⁺ (0,010 mol·L⁻¹) || Cr³⁺ (1,0 mol·L⁻¹) | Cr a pour f.é.m. standard E° = 0,92 V à 25 °C. Calculer sa f.é.m. E, en volts, au centième.",
       "answerKey": {
-        "value": 1.04,
+        "value": 0.96,
         "tolerance": 0.005
       },
-      "explanation": "Π = 0,50 / 0,0050 = 1,0·10², n = 2 : E = 1,10 − 0,03 × 2 = 1,04 V.",
+      "explanation": "Π = 0,010 / 1,0 = 10⁻² et n = 3, donc 0,06/n = 0,02 : E = 0,92 + 0,02 × 2 = 0,96 V.",
       "difficulty": 2
     },
     {
@@ -112,7 +112,8 @@
       "options": [
         {
           "id": "a",
-          "text": "K = 10⁸"
+          "text": "K = 10⁸",
+          "misconceptionTag": "phys.pile.k-sans-n"
         },
         {
           "id": "b",

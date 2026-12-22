@@ -7,13 +7,47 @@
   "displayOrder": 4,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "La pile A | A²⁺ (C) || B²⁺ (C) | B (métaux A et B, K = 3,0) débite jusqu'à être usée, les deux solutions ayant le même volume. On trouve alors [B²⁺] = 0,050 mol·L⁻¹. Calculer C, en mol·L⁻¹, au centième.",
+      "type": "multi",
+      "prompt": "La pile Ni | Ni²⁺ (0,010 mol·L⁻¹) || Sn²⁺ (1,0 mol·L⁻¹) | Sn sert de modèle. Parmi les piles nickel-étain suivantes (concentrations [Ni²⁺] puis [Sn²⁺], en mol·L⁻¹), cocher toutes celles qui ont la même f.é.m. qu'elle à 25 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0020 puis 0,20"
+        },
+        {
+          "id": "b",
+          "text": "0,10 puis 0,010"
+        },
+        {
+          "id": "c",
+          "text": "0,0050 puis 0,50"
+        },
+        {
+          "id": "d",
+          "text": "1,0 puis 0,010"
+        },
+        {
+          "id": "e",
+          "text": "0,020 puis 1,0"
+        }
+      ],
       "answerKey": {
-        "value": 0.1,
-        "tolerance": 0.005
+        "correct": [
+          "a",
+          "c"
+        ]
       },
-      "explanation": "À l'usure [A²⁺] = K·[B²⁺] = 0,15 mol·L⁻¹. La somme se conserve : 2C = 0,15 + 0,050, donc C = 0,1 mol·L⁻¹.",
+      "explanation": "La f.é.m. ne dépend que de Π = [Ni²⁺] / [Sn²⁺], ici 0,010. Les rapports proposés sont 0,010 ; 10 ; 0,010 ; 100 et 0,020.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile A | A²⁺ (C) || B²⁺ (C) | B (métaux A et B) débite jusqu'à être usée, les deux solutions ayant le même volume. [A²⁺] a alors augmenté de 50 %. Calculer la constante d'équilibre K de son équation associée.",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0.05
+      },
+      "explanation": "[A²⁺] = 1,5 C ; B²⁺ perd ce que A²⁺ gagne : [B²⁺] = 0,5 C. À l'usure K = Π = 1,5 / 0,5 = 3, quelle que soit la valeur de C.",
       "difficulty": 3
     },
     {
@@ -51,40 +85,6 @@
       "difficulty": 3
     },
     {
-      "type": "multi",
-      "prompt": "La pile Ni | Ni²⁺ (0,010 mol·L⁻¹) || Sn²⁺ (1,0 mol·L⁻¹) | Sn sert de modèle. Parmi les piles nickel-étain suivantes (concentrations [Ni²⁺] puis [Sn²⁺], en mol·L⁻¹), cocher toutes celles qui ont la même f.é.m. qu'elle à 25 °C.",
-      "options": [
-        {
-          "id": "a",
-          "text": "0,0020 puis 0,20"
-        },
-        {
-          "id": "b",
-          "text": "0,10 puis 0,010"
-        },
-        {
-          "id": "c",
-          "text": "0,0050 puis 0,50"
-        },
-        {
-          "id": "d",
-          "text": "1,0 puis 0,010"
-        },
-        {
-          "id": "e",
-          "text": "0,020 puis 1,0"
-        }
-      ],
-      "answerKey": {
-        "correct": [
-          "a",
-          "c"
-        ]
-      },
-      "explanation": "La f.é.m. ne dépend que de Π = [Ni²⁺] / [Sn²⁺], ici 0,010. Les rapports proposés sont 0,010 ; 10 ; 0,010 ; 100 et 0,020.",
-      "difficulty": 3
-    },
-    {
       "prompt": "La pile Pt | H₂ (1 atm) | H₃O⁺ (1 mol·L⁻¹) || M²⁺ (0,010 mol·L⁻¹) | M (métal M) a une f.é.m. E = −0,50 V à 25 °C. Sachant que les potentiels standards (en volts) sont Zn²⁺/Zn −0,76 ; Fe²⁺/Fe −0,44 ; Ni²⁺/Ni −0,26 ; Cu²⁺/Cu +0,34, quel est le métal M ?",
       "options": [
         {
@@ -109,16 +109,16 @@
       "difficulty": 3
     },
     {
-      "prompt": "On plonge une lame de plomb dans un bécher contenant des ions Sn²⁺ à 1,0 mol·L⁻¹ et Pb²⁺ à 0,10 mol·L⁻¹. La réaction Pb + Sn²⁺ ⇄ Pb²⁺ + Sn a pour constante K = 0,46. Que peut-on prévoir ?",
+      "prompt": "On plonge une lame de plomb et une lame d'étain dans un même bécher contenant des ions Sn²⁺ à 1,0 mol·L⁻¹ et Pb²⁺ à 0,60 mol·L⁻¹. La réaction Pb + Sn²⁺ ⇄ Pb²⁺ + Sn a pour constante K = 0,46. Que peut-on prévoir ?",
       "options": [
         {
           "id": "a",
-          "text": "Un dépôt d'étain se forme, car Π = 0,10 est inférieure à K"
+          "text": "De l'étain se dépose, car les ions Sn²⁺ sont les plus abondants",
+          "misconceptionTag": "phys.eq.sens-par-quantites"
         },
         {
           "id": "b",
-          "text": "Du plomb se dépose, car Π = 10 dépasse K",
-          "misconceptionTag": "phys.eq.pi-inverse"
+          "text": "Du plomb se dépose, car Π = 0,60 dépasse K"
         },
         {
           "id": "c",
@@ -126,12 +126,11 @@
         },
         {
           "id": "d",
-          "text": "Du plomb se dépose, car les ions Sn²⁺ sont les plus abondants",
-          "misconceptionTag": "phys.eq.sens-par-quantites"
+          "text": "De l'étain se dépose, car Π = 0,60 est inférieure à 1"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Π = [Pb²⁺] / [Sn²⁺] = 0,10 < K : la réaction directe se produit et de l'étain se dépose, bien que K < 1.",
+      "correctOption": "b",
+      "explanation": "Π = [Pb²⁺] / [Sn²⁺] = 0,60 > K : la réaction inverse Sn + Pb²⁺ → Sn²⁺ + Pb se produit, bien que Sn²⁺ soit l'ion le plus abondant. On compare Π à K, pas à 1.",
       "difficulty": 3
     }
   ]

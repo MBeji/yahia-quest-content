@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "Trouver le sens spontané par le signe de E initiale"
+          "text": "Comparer Π initiale à K pour trouver le sens spontané"
         },
         {
           "id": "c",
@@ -40,7 +40,7 @@
           "e"
         ]
       },
-      "explanation": "K vient de E° ; le signe de E dit quel ion gagne y et lequel le perd ; l'équation Π = K donne y, puis les concentrations.",
+      "explanation": "K vient de E° ; la comparaison de Π à K dit quel ion gagne y et lequel le perd ; l'équation Π = K donne y, puis les concentrations.",
       "difficulty": 1
     },
     {
@@ -117,47 +117,46 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une pile à ions 2+ est usée. Dans la demi-pile de gauche, l'ion est à 0,40 mol·L⁻¹ ; dans celle de droite, à 0,020 mol·L⁻¹. Calculer sa f.é.m. standard E° à 25 °C, en volts, au millième.",
+      "prompt": "Une pile à ions 2+ est usée, à 25 °C. On dilue dix fois la seule solution de gauche. Calculer la nouvelle f.é.m. E, en volts, au centième.",
       "answerKey": {
-        "value": 0.039,
-        "tolerance": 0.001
+        "value": 0.03,
+        "tolerance": 0.002
       },
-      "explanation": "À l'usure K = Π = 0,40 / 0,020 = 20, donc E° = 0,03 log 20 ≈ 0,039 V.",
+      "explanation": "L'ion de gauche est au numérateur : Π passe de K à K/10, et log Π baisse de 1. E passe donc de 0 à +0,03 V, quelle que soit la valeur de E°.",
       "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "On donne E°(Cd²⁺/Cd) = −0,40 V. Pour la pile E.N.H. à gauche, lame de cadmium dans Cd²⁺ à 1 mol·L⁻¹ à droite, cocher toutes les affirmations exactes.",
+      "prompt": "On donne E°(Al³⁺/Al) = −1,66 V. Pour la pile lame d'aluminium dans Al³⁺ à 1 mol·L⁻¹ à gauche, E.N.H. à droite, cocher toutes les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "La borne positive est le platine"
+          "text": "Sa f.é.m. vaut +1,66 V"
         },
         {
           "id": "b",
-          "text": "Le cadmium est oxydé quand la pile débite"
+          "text": "La borne positive est la lame d'aluminium"
         },
         {
           "id": "c",
-          "text": "Sa f.é.m. vaut +0,40 V"
+          "text": "Du dihydrogène se dégage quand la pile débite"
         },
         {
           "id": "d",
-          "text": "H₃O⁺ est un oxydant plus fort que Cd²⁺"
+          "text": "Dans ce montage, E°(Al³⁺/Al) devient +1,66 V"
         },
         {
           "id": "e",
-          "text": "Le platine est consommé peu à peu"
+          "text": "Al³⁺ est un oxydant plus fort que H₃O⁺"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
-          "d"
+          "c"
         ]
       },
-      "explanation": "E = −0,40 V : la borne + est à gauche. Le cadmium cède les électrons, H₃O⁺ les capte, il est donc l'oxydant le plus fort. Le platine ne réagit pas.",
+      "explanation": "E = 0 − (−1,66) = +1,66 V : la borne + est le platine, à droite. L'aluminium est oxydé et H₃O⁺ est réduit en H₂. Le potentiel standard se définit avec l'E.N.H. à gauche : il reste égal à −1,66 V.",
       "difficulty": 2
     },
     {
