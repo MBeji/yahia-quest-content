@@ -15,7 +15,7 @@ Comment ces neuf atomes sont-ils liés entre eux ?
 
 La **chimie organique** étudie les composés du carbone. Les oxydes de carbone (CO, CO₂) et les carbonates contiennent aussi du carbone, mais on les range en **chimie inorganique**. Le pétrole et le gaz naturel sont les grandes sources d'hydrocarbures.
 
-L'atome de carbone est **tétravalent** : il forme toujours quatre liaisons.
+Dans un hydrocarbure, l'atome de carbone est **tétravalent** : il forme quatre liaisons.
 
 | Liaisons d'un carbone     | Total     | Exemple        |
 | ------------------------- | --------- | -------------- |
@@ -46,12 +46,12 @@ Sur chaque carbone : nombre d'hydrogènes = 4 − nombre de liaisons avec des ca
 Cas limite : un carbone lié à quatre carbones ne porte aucun hydrogène.
 :::
 
-::: verifie À toi : l'éthyne
-La formule brute de l'éthyne est C₂H₂. Quelle liaison unit ses deux carbones ?
+::: verifie À toi : le propyne
+Le propyne C₃H₄ a une chaîne ouverte et une seule liaison multiple. Est-elle double ou triple ?
 
 ---
 
-Chaque carbone porte un hydrogène : il lui reste 4 − 1 = 3 liaisons, toutes vers l'autre carbone. La liaison est triple : HC≡CH.
+Avec des liaisons simples partout, il y aurait 8 places pour des hydrogènes. Il y en a 4 de moins, soit deux liaisons de plus entre les mêmes carbones : la liaison est triple, HC≡C–CH₃.
 :::
 
 ::: retenir
@@ -96,11 +96,11 @@ Cas limite : le méthane CH₄ n'a aucune liaison entre carbones ; on le classe 
 :::
 
 ::: verifie À toi : compléter un squelette
-Squelette : C–C=C–C, avec un carbone greffé sur le quatrième. Écrire la formule semi-développée.
+Squelette : C=C–C–C–C, avec un carbone greffé sur le deuxième. Écrire la formule semi-développée.
 
 ---
 
-On complète chaque carbone à quatre liaisons : H₃C–CH=CH–CH(CH₃)–CH₃. La chaîne est ramifiée et insaturée.
+Le deuxième carbone a une liaison double et deux simples, soit 4 : il ne porte aucun hydrogène. On complète les autres à quatre liaisons : H₂C=C(CH₃)–CH₂–CH₂–CH₃. La chaîne est ramifiée et insaturée.
 :::
 
 ::: retenir
@@ -187,7 +187,7 @@ Sur la figure, les carbones sont dessinés sans leurs hydrogènes : seuls le squ
 ::: methode
 1. Prendre la chaîne la plus longue.
 2. La numéroter pour donner les plus petits indices aux branches.
-3. Citer les groupes par ordre alphabétique (éthyl avant méthyl), avec « di » ou « tri » si besoin.
+3. Citer les groupes par ordre alphabétique (éthyl avant méthyl), avec « di » ou « tri » si besoin. Exemple : H₃C–CH(CH₃)–CH₂–CH₂–CH(C₂H₅)–CH₂–CH₃ est le 5-éthyl-2-méthylheptane : éthyl passe avant méthyl, même avec un indice plus grand.
 4. Terminer par le nom de l'alcane de la chaîne principale.
 
 Cas limite : un CH₃ au bout de la chaîne n'est jamais une branche ; un « 1-méthyl » n'existe pas.
@@ -240,19 +240,19 @@ De même, HC≡C–CH(CH₃)–CH₃ est le **3-méthylbut-1-yne** : la triple l
 
 ::: methode
 1. Chaîne principale : la plus longue **qui contient** la liaison multiple.
-2. Numéroter pour que cette liaison ait le plus petit indice.
+2. Numéroter pour que cette liaison ait le plus petit indice. S'il est le même dans les deux sens, donner les plus petits indices aux branches.
 3. Placer les branches avec les indices obtenus.
 4. Terminer par « -indice-ène » ou « -indice-yne ».
 
-Cas limite : la chaîne principale garde la liaison multiple, même si une autre chaîne est plus longue.
+Cas limite : la chaîne principale garde la liaison multiple, même si une autre chaîne est plus longue. Dans H₂C=C(C₃H₇)–CH₂–CH₂–CH₃, où C₃H₇ est un groupe propyle, la plus longue chaîne a 7 carbones, mais celle qui contient la double liaison n'en a que 5 : c'est le 2-propylpent-1-ène.
 :::
 
 ::: verifie À toi : un alcyne ramifié
-Nommer H₃C–C≡C–C(CH₃)₂–CH₃.
+Nommer H₃C–C≡C–CH(C₂H₅)–CH₂–CH₃.
 
 ---
 
-La chaîne contenant la triple liaison compte 5 carbones. Depuis la gauche, la triple liaison a l'indice 2, et les deux méthyles sont en 4 : 4,4-diméthylpent-2-yne.
+La chaîne contenant la triple liaison compte 6 carbones. Depuis la gauche, la triple liaison a l'indice 2 et l'éthyle est en 4 : 4-éthylhex-2-yne.
 :::
 
 ::: retenir
@@ -311,14 +311,14 @@ Avec un modèle moléculaire, on construit le but-2-ène. On obtient deux montag
 Sont-ils la même molécule ?
 
 ::: definition
-**Isomères Z et E** — Ils ont la même formule semi-développée, mais leurs groupes sont placés différemment autour d'une double liaison. **Z** (zusammen, ensemble) : les deux hydrogènes sont du même côté. **E** (entgegen, opposé) : ils sont de part et d'autre.
+**Isomères Z et E** — Cas particulier d'isomères : même formule semi-développée, mais groupes placés différemment autour d'une double liaison. Quand chaque carbone de cette liaison porte un H et un groupe carboné : **Z** (zusammen, ensemble), les deux H sont du même côté ; **E** (entgegen, opposé), ils sont de part et d'autre.
 :::
 
 ::: figure Le but-2-ène : à gauche les deux CH₃ sont du même côté, à droite ils sont opposés
 <svg viewBox="0 0 380 135"><title>Les deux isomères géométriques du but-2-ène</title><g stroke="#0f172a" stroke-width="2" fill="none"><path d="M68 56 H112"/><path d="M68 64 H112"/><path d="M46 51 L34 36"/><path d="M46 69 L34 84"/><path d="M134 51 L146 36"/><path d="M134 69 L146 84"/></g><text x="55" y="65" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">C</text><text x="125" y="65" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">C</text><text x="30" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H₃C</text><text x="150" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">CH₃</text><text x="30" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H</text><text x="150" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H</text><g stroke="#0f172a" stroke-width="2" fill="none"><path d="M268 56 H312"/><path d="M268 64 H312"/><path d="M246 51 L234 36"/><path d="M246 69 L234 84"/><path d="M334 51 L346 36"/><path d="M334 69 L346 84"/></g><text x="255" y="65" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">C</text><text x="325" y="65" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">C</text><text x="230" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H₃C</text><text x="350" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H</text><text x="230" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H</text><text x="350" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">CH₃</text><text x="90" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(Z)</text><text x="290" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">(E)</text></svg>
 :::
 
-La rotation n'est pas libre autour de la double liaison : on ne passe pas d'un montage à l'autre sans casser une liaison. La définition ci-dessus vaut quand chaque carbone de la double liaison porte un H et un groupe carboné. Alors les deux groupes carbonés sont du même côté dans Z.
+La rotation n'est pas libre autour de la double liaison : on ne passe pas d'un montage à l'autre sans casser une liaison. Quand les deux H sont du même côté, les deux groupes carbonés le sont aussi : c'est l'isomère Z.
 
 ::: exemple Comparer l'hept-1-ène et l'hept-3-ène
 1. Hept-1-ène, H₂C=CH–C₅H₁₁ : le premier carbone porte deux H (groupes identiques).
@@ -338,11 +338,11 @@ Cas limite : avec trois ou quatre groupes carbonés, les deux formes peuvent exi
 :::
 
 ::: verifie À toi : un alcène ramifié
-H₃C–C(CH₃)=CH–CH₃ existe-t-il en Z et en E ?
+H₃C–CH₂–CH=CH–CH(CH₃)–CH₃ existe-t-il en Z et en E ?
 
 ---
 
-Non : le carbone de gauche porte deux CH₃, deux groupes identiques. Il n'existe qu'un seul composé, le 2-méthylbut-2-ène.
+Oui : chaque carbone de la double liaison porte un H et un groupe carboné, donc deux groupes différents. Les deux CH₃ de droite sont sur un carbone voisin, pas sur la double liaison : ils n'empêchent rien. Il existe un (Z)- et un (E)-2-méthylhex-3-ène.
 :::
 
 ::: retenir
