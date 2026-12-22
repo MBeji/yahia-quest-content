@@ -61,7 +61,7 @@
         },
         {
           "id": "d",
-          "text": "Éteinte, une source de courant idéale se remplace par un fil"
+          "text": "Un générateur de courant réel est presque idéal si r ≪ Ru"
         },
         {
           "id": "e",
@@ -75,7 +75,7 @@
           "e"
         ]
       },
-      "explanation": "Source de tension idéale : r = 0, U = E quel que soit I, donc une droite horizontale. Une pile réelle n’en est proche que si r ≪ Ru. Source de courant idéale : I = I0 imposé ; éteinte, elle devient un circuit ouvert.",
+      "explanation": "Source de tension idéale : r = 0, U = E quel que soit I, donc une droite horizontale. Une pile réelle n’en est proche que si r ≪ Ru. Source de courant idéale : I = I0 quelle que soit la charge ; une source réelle s’en approche si r ≫ Ru, et non l’inverse.",
       "difficulty": 1
     },
     {
@@ -133,11 +133,11 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quelle est la résistance R0 du modèle de Thévenin vu entre A et B ?\n<svg viewBox=\"0 0 360 176\"><title>Source de courant de 0,20 A, 30 Ω en dérivation puis 20 Ω en série jusqu’à la borne A</title><line x1=\"85\" y1=\"45\" x2=\"270\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"45\" x2=\"85\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"85\" cy=\"97\" r=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"71\" y1=\"97\" x2=\"99\" y2=\"97\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"63\" y1=\"110\" x2=\"63\" y2=\"90\" stroke=\"#b91c1c\" stroke-width=\"2\"/><polygon points=\"63,84 66.6,92 59.4,92\" fill=\"#b91c1c\"/><text x=\"56\" y=\"101\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,20 A</text><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"172\" y=\"76\" width=\"16\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"193\" y=\"101\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30 Ω</text><circle cx=\"180\" cy=\"45\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"180\" cy=\"150\" r=\"3.2\" fill=\"#0f172a\"/><rect x=\"204\" y=\"37\" width=\"42\" height=\"16\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"225\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20 Ω</text><line x1=\"270\" y1=\"136\" x2=\"270\" y2=\"65\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"270,59 273.6,67 266.4,67\" fill=\"#1d4ed8\"/><text x=\"280\" y=\"101\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U</text><circle cx=\"270\" cy=\"45\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"270\" cy=\"150\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"270\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"270\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "prompt": "Quelle est la résistance R0 du modèle de Thévenin vu entre A et B ?\n<svg viewBox=\"0 0 360 176\"><title>Source de courant de 0,15 A, 60 Ω en dérivation puis 20 Ω en série jusqu’à la borne A</title><line x1=\"85\" y1=\"45\" x2=\"270\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"45\" x2=\"85\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"85\" cy=\"97\" r=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"71\" y1=\"97\" x2=\"99\" y2=\"97\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"63\" y1=\"110\" x2=\"63\" y2=\"90\" stroke=\"#b91c1c\" stroke-width=\"2\"/><polygon points=\"63,84 66.6,92 59.4,92\" fill=\"#b91c1c\"/><text x=\"56\" y=\"101\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,15 A</text><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"172\" y=\"76\" width=\"16\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"193\" y=\"101\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60 Ω</text><circle cx=\"180\" cy=\"45\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"180\" cy=\"150\" r=\"3.2\" fill=\"#0f172a\"/><rect x=\"204\" y=\"37\" width=\"42\" height=\"16\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"225\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20 Ω</text><line x1=\"270\" y1=\"136\" x2=\"270\" y2=\"65\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"270,59 273.6,67 266.4,67\" fill=\"#1d4ed8\"/><text x=\"280\" y=\"101\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U</text><circle cx=\"270\" cy=\"45\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"270\" cy=\"150\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"270\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"270\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "12 Ω",
+          "text": "15 Ω",
           "misconceptionTag": "phys.gen.association-resistances-inversee"
         },
         {
@@ -147,15 +147,15 @@
         },
         {
           "id": "c",
-          "text": "30 Ω"
+          "text": "60 Ω"
         },
         {
           "id": "d",
-          "text": "50 Ω"
+          "text": "80 Ω"
         }
       ],
       "correctOption": "d",
-      "explanation": "Source de courant éteinte = circuit ouvert : entre A et B il reste 20 Ω en série avec 30 Ω, soit R0 = 50 Ω. Remplacer la source par un fil court-circuiterait le 30 Ω et donnerait 20 Ω ; 12 Ω les croit en dérivation.",
+      "explanation": "Source de courant éteinte = circuit ouvert : entre A et B il reste 20 Ω en série avec 60 Ω, soit R0 = 80 Ω. Remplacer la source par un fil court-circuiterait le 60 Ω et donnerait 20 Ω ; 60 Ω oublie le résistor de 20 Ω ; 15 Ω les croit en dérivation.",
       "difficulty": 1
     }
   ]

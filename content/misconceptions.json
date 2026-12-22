@@ -16467,7 +16467,7 @@
   "phys.gen.resistance-interne-oubliee": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu oublies la résistance interne du générateur : une partie de la f.é.m. est perdue à ses bornes dès qu'il débite",
+      "fr": "Tu oublies la résistance interne du générateur : dès qu'il débite, une partie de la f.é.m. (R0·I) est perdue à l'intérieur, et la tension à ses bornes est plus petite que E0",
       "en": "You forget the generator's internal resistance: part of the e.m.f. is lost inside it as soon as it delivers current",
       "ar": "تنسى المقاومة الداخلية للمولّد: يضيع جزء من القوة المحرّكة الكهربائية داخله بمجرّد أن يعطي تيارا"
     }
@@ -16477,7 +16477,7 @@
     "labels": {
       "fr": "Tu composes mal les résistances : en série elles s'additionnent, en parallèle ce sont leurs inverses (les conductances) qui s'additionnent",
       "en": "You combine resistances wrongly: in series they add, in parallel their inverses (conductances) add",
-      "ar": "تركّب المقاومات خطأ: على التوالي تُجمع المقاومات، وعلى التوازي تُجمع مقلوباتها (النواقل)"
+      "ar": "تخطئ في تركيب المقاومات: على التوالي تُجمع المقاومات، وعلى التوازي تُجمع مقلوباتها (الموصليات)"
     }
   },
   "phys.gen.fem-association-mal-composee": {
@@ -16485,7 +16485,7 @@
     "labels": {
       "fr": "Tu composes mal les f.é.m. : en série elles s'additionnent ; en parallèle ce sont les courants E/r et les conductances 1/r qui s'additionnent",
       "en": "You combine e.m.f.s wrongly: in series they add; in parallel the currents E/r and the conductances 1/r add",
-      "ar": "تركّب القوى المحرّكة خطأ: على التوالي تُجمع، وعلى التوازي تُجمع التيارات E/r والنواقل 1/r"
+      "ar": "تخطئ في تركيب القوى المحرّكة: على التوالي تُجمع، وعلى التوازي تُجمع التيارات E/r والموصليات 1/r"
     }
   },
   "phys.gen.source-eteinte-mal-remplacee": {
@@ -16493,7 +16493,7 @@
     "labels": {
       "fr": "Tu éteins mal une source : une source de tension idéale devient un fil, une source de courant idéale un circuit ouvert",
       "en": "You switch off a source wrongly: an ideal voltage source becomes a wire, an ideal current source an open circuit",
-      "ar": "تطفئ المنبع خطأ: منبع التوتر المثالي يصبح سلكا، ومنبع التيار المثالي يصبح دارة مفتوحة"
+      "ar": "تخطئ في إطفاء المنبع: منبع التوتر المثالي يصبح سلكا، ومنبع التيار المثالي يصبح دارة مفتوحة"
     }
   },
   "phys.gen.fem-thevenin-source-recopiee": {
@@ -16512,7 +16512,7 @@
       "ar": "تترك الحمولة موصولة عند تحديد النموذج: افصلها أوّلا، فالنموذج يصف باقي الدارة فقط"
     }
   },
-  "phys.gen.ideal-conditions-inversees": {
+  "phys.gen.ideal-suppose-sans-verifier": {
     "subject": "phys",
     "labels": {
       "fr": "Tu traites un générateur réel comme idéal sans vérifier : tension presque idéale si r ≪ Ru, courant presque idéal si r ≫ Ru",
@@ -16533,7 +16533,7 @@
     "labels": {
       "fr": "Tu partages mal entre deux résistors : en tension la part suit la résistance mesurée, en courant elle suit la résistance de l'autre branche",
       "en": "You split wrongly between two resistors: a voltage share follows the resistance measured, a current share follows the other branch's resistance",
-      "ar": "توزّع خطأ بين مقاومتين: حصّة التوتر تتبع المقاومة المقيسة، وحصّة التيار تتبع مقاومة الفرع الآخر"
+      "ar": "تخطئ في التوزيع بين مقاومين: حصّة التوتر تتبع مقاومة المقاوم الذي نقيس بين طرفيه، وحصّة التيار تتبع مقاومة الفرع الآخر"
     }
   },
   "phys.gen.diviseur-rapport-sans-r0": {
@@ -16550,6 +16550,102 @@
       "fr": "Tu juges mal la linéarité : un dipôle est linéaire sur un domaine si sa caractéristique y est une seule droite, qu'elle passe ou non par O",
       "en": "You misjudge linearity: a dipole is linear over a range if its characteristic is a single straight line there, whether or not it passes through O",
       "ar": "تخطئ في الحكم على الخطية: يكون ثنائي القطب خطيا في مجال إذا كانت مميزته فيه مستقيما واحدا، سواء مر بالأصل أم لا"
+    }
+  },
+  "phys.ao.difference-entrees-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu calcules mal ε : c'est ε = u⁺ − u⁻, le potentiel de E⁺ moins celui de E⁻, avec leurs signes",
+      "en": "You compute ε wrongly: ε = u⁺ − u⁻, the potential of E⁺ minus that of E⁻, signs included",
+      "ar": "تحسب ε خطأً: ε = u⁺ − u⁻، أي جهد E⁺ ناقص جهد E⁻ مع احترام الإشارات"
+    }
+  },
+  "phys.ao.saturation-ignoree": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la saturation : u_s reste entre −U_sat et +U_sat, et la relation linéaire ne vaut plus au-delà",
+      "en": "You forget saturation: the output stays between −U_sat and +U_sat, and the linear relation no longer holds beyond",
+      "ar": "تنسى التشبّع: يبقى u_s بين −U_sat و +U_sat، ولا تصلح العلاقة الخطية خارج ذلك"
+    }
+  },
+  "phys.ao.epsilon-nul-en-saturation": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends ε = 0 sans vérifier le régime : c'est vrai pour un A.O. idéal en régime linéaire, pas quand la sortie est saturée",
+      "en": "You take ε = 0 without checking the regime: it holds for an ideal op-amp in linear mode, not when the output is saturated",
+      "ar": "تعتبر ε = 0 دون التحقق من النظام: هذا صحيح لمضخم مثالي في النظام الخطي لا عند التشبّع"
+    }
+  },
+  "phys.ao.entrees-sortie-courants-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds le côté entrée et le côté sortie : presque rien n'entre dans E⁺ et E⁻ (rien si l'A.O. est idéal), mais S débite ou absorbe du courant",
+      "en": "You mix up input and output sides: almost nothing enters E⁺ and E⁻ (nothing if ideal), but S does supply or sink current",
+      "ar": "تخلط بين جهة الدخول وجهة الخروج: لا يكاد يدخل تيار إلى E⁺ و E⁻، أما المخرج S فيعطي تيارا أو يمتصه"
+    }
+  },
+  "phys.ao.gain-inverseur-non-inverseur-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les deux amplifications : −R2/R1 pour l'inverseur, 1 + R2/R1 pour le non inverseur",
+      "en": "You mix up the two gains: −R2/R1 for the inverting amplifier, 1 + R2/R1 for the non-inverting one",
+      "ar": "تخلط بين معاملي التضخيم: −R2/R1 للمضخم العاكس و 1 + R2/R1 للمضخم غير العاكس"
+    }
+  },
+  "phys.ao.rapport-resistances-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu inverses le rôle des résistances : vérifie laquelle est au numérateur et à quelle entrée elle est reliée",
+      "en": "You swap the roles of the resistors: check which one is in the numerator and which input it is connected to",
+      "ar": "تعكس دور المقاومتين: تحقّق من المقاومة الموجودة في البسط ومن المدخل المرتبطة به"
+    }
+  },
+  "phys.ao.signe-sortie-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de signe : un montage inverseur change le signe de ce qu'il reçoit, un montage non inverseur le conserve",
+      "en": "You get the sign wrong: an inverting circuit flips the sign of its input, a non-inverting one keeps it",
+      "ar": "تخطئ في الإشارة: التركيب العاكس يغيّر إشارة الدخول وغير العاكس يحافظ عليها"
+    }
+  },
+  "phys.ao.comparateur-regle-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de cas au comparateur : u_s = +U_sat quand E⁺ est à un potentiel plus élevé que E⁻, et −U_sat sinon",
+      "en": "You pick the wrong comparator case: the output is +U_sat when E⁺ is at a higher potential than E⁻, −U_sat otherwise",
+      "ar": "تخطئ حالة المقارن: u_s = +U_sat عندما يكون جهد E⁺ أعلى من جهد E⁻ وإلا −U_sat"
+    }
+  },
+  "phys.ao.reaction-mal-reconnue": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges mal le bouclage : le régime linéaire demande une réaction de la sortie sur l'entrée inverseuse E⁻",
+      "en": "You misjudge the feedback: linear operation requires the output to be fed back to the inverting input E⁻",
+      "ar": "تخطئ في تحديد التغذية الراجعة: النظام الخطي يتطلب ربط المخرج بالمدخل العاكس E⁻"
+    }
+  },
+  "phys.ao.sommateur-coefficients-oublies": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu additionnes les entrées sans leur coefficient : chaque tension est multipliée par un facteur fixé par les résistances",
+      "en": "You add the inputs without their coefficients: each voltage is multiplied by a factor set by the resistors",
+      "ar": "تجمع توترات الدخول دون معاملاتها: كل توتر يُضرب في معامل تحدده المقاومات"
+    }
+  },
+  "phys.ao.suiveur-role-mal-compris": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu comprends mal le suiveur : il recopie la tension sans l'amplifier, sans demander de courant à la source",
+      "en": "You misread the voltage follower: it copies the voltage without amplifying it, drawing no current from the source",
+      "ar": "تفهم خطأً دور التابع: ينسخ التوتر دون تضخيمه ودون أخذ تيار من المصدر"
+    }
+  },
+  "phys.ao.brochage-mal-lu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu numérotes mal les broches : vu de dessus, encoche à gauche, la broche 1 est en bas à gauche et on tourne en sens inverse des aiguilles",
+      "en": "You number the pins wrongly: seen from above with the notch on the left, pin 1 is bottom left and you count anticlockwise",
+      "ar": "ترقّم الأرجل خطأً: من الأعلى والثلمة على اليسار، الرجل 1 أسفل اليسار ثم نعدّ عكس عقارب الساعة"
     }
   }
 }
