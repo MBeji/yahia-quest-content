@@ -1,0 +1,398 @@
+{
+  "matiere": "math",
+  "chapitre": "12-repere-plan",
+  "questions_auditees": 152,
+  "desaccords": 2,
+  "desaccords_leves": [
+    "Aucune erreur de l'auditeur. Les deux désaccords (02-boss#7, 04-defi#7) sont des formes justes refusées par acceptedAnswers (« إحداثيّتا الشعاع », « منتصف القطعة [AB] ») : constats P1, avec en plus, pour 02-boss#7, la réponse donnée par l'énoncé."
+  ],
+  "cours": {
+    "exactitude": "P0 : règle « صيغ المسافة والمنتصف تحتاج الاثنين » (encadré, retenir, résumé) fausse pour le milieu ; tous les exemples, pièges et vérifie re-dérivés justes (AB(4 ; −4), MN(5 ; −3), D(3 ; 6), D(3 ; 2), M'(4 ; 2), N(2 ; 2), P'(1 ; 7), Q(1 ; −4), I(5 ; 4), C(6 ; −3), (2 ; −1), AB = 5 ×2, 6-5-5, CI = 4, 3-4-5), figures SVG vérifiées (M(3 ; 2), A(2 ; 1), B(6 ; 5), I(4 ; 3), unités égales). Une faute d'accord (لا يقع إحداهما).",
+    "teste_donc_enseigne": "Non enseignés mais testés : symétriques par rapport à (OI), (OJ) (P1), parallèles aux axes (P1), repère quelconque / معيّن / points unités / changement d'origine (P1), alignement par vecteurs (06#3, P1). Acquis d'autres chapitres : divisibilité, puissances, valeur absolue, racines, équations, statistiques, probabilité (chapitres de displayOrder < 10, sans constat) ; pourcentages et critère des diagonales (P2).",
+    "clarte_pour_l_age": "ok — sections courtes, exemples posés pas à pas, adaptés à 14-15 ans.",
+    "fidelite_fiche": "Écart : le cours enseigne vecteurs, égalité de vecteurs et translation (hors programme) et omet le cœur du ch.9 du manuel (معيّن quelconque, projeté مسقط, symétries par rapport aux axes, parallèles aux axes, changement de repère) ; terminologie معلّم/متجانس au lieu de معيّن (fiche : « terme à corriger »). Distance dans le plan : absente du ch.9, mais établie au ch.11 du manuel (ex. 22 p.188) — au programme."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 المعلّم المتعامد والمتجانس",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Règle fausse, répétée dans l'encadré ⚠️, le ::: retenir et resume.md : « صيغ المسافة والمنتصف تحتاج الاثنين معًا » / « الصيغ تحتاج الاثنين ». La formule du milieu (et celle des coordonnées d'un symétrique par rapport à un point) vaut dans TOUT repère (O, I, J), même ni orthogonal ni normé : c'est ainsi que le manuel l'énonce (أحوصل p.142 : « إذا كان (O,I,J) معينا في المستوي … x_I = (x_A+x_B)/2 »). Seule la formule de la distance exige un repère orthonormé — et l'encadré ::: propriete de la distance, lui, ne le dit pas. La règle fausse contredit le chapitre : 12-examen-2011#5, 23-examen-2023#5 et 25-examen-2025#2 calculent des milieux dans des repères (C, A, D), (C, F, D), (O, B, C) construits sur une figure.",
+      "preuve": "Script (numpy) : C(0,0), A(3,1), D(1,2) cartésiens ; repère (C, A, D) : CA·CD = 5 ≠ 0 (non orthogonal), |CA| = √10 ≠ |CD| = √5 (non normé). I milieu de [AC] a pour coordonnées (1/2 ; 0) dans (C, A, D) = moyenne de C(0 ; 0) et A(1 ; 0). Autre couple P(2,5), Q(−1,4) : coordonnées du milieu (−0,7 ; 2,6) = moyenne des coordonnées ✓. La distance, elle, échoue : PQ réel = √10 ≈ 3,16, formule appliquée aux coordonnées obliques = 1.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "> ⚠️ **الخطأ الشائع**: الخلط بين الكلمتين، أو الظنّ أنّ إحداهما تستلزم الأخرى. **متعامد** يخصّ\n> الزاوية، و**متجانس** يخصّ الوحدة — وصيغ المسافة والمنتصف (milieu) تحتاج **الاثنين معًا**.",
+          "apres": "> ⚠️ **الخطأ الشائع**: الخلط بين الكلمتين، أو الظنّ أنّ إحداهما تستلزم الأخرى. **متعامد** يخصّ\n> الزاوية، و**متجانس** يخصّ الوحدة — وصيغة المسافة وحدها تحتاج **الاثنين معًا**، أمّا صيغة المنتصف (milieu) فتصحّ في كلّ معلّم."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "متعامد = الزاوية ؛ متجانس = الوحدة. الصيغ تحتاج الاثنين.",
+          "apres": "متعامد = الزاوية ؛ متجانس = الوحدة. صيغة المسافة تحتاج الاثنين، وصيغة المنتصف تصحّ في كلّ معلّم."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "::: propriete\nإذا كانت A(xA ; yA) و B(xB ; yB)، فإنّ:\n$$ AB = √((xB − xA)² + (yB − yA)²) $$",
+          "apres": "::: propriete\nفي معلّم **متعامد ومتجانس**، إذا كانت A(xA ; yA) و B(xB ; yB)، فإنّ:\n$$ AB = √((xB − xA)² + (yB − yA)²) $$"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **متعامد** = المحوران عموديّان ؛ **متجانس** = الوحدة نفسها عليهما. ⚠️ الصيغ تحتاج **الاثنين**.",
+          "apres": "- **متعامد** = المحوران عموديّان ؛ **متجانس** = الوحدة نفسها عليهما. ⚠️ صيغة **المسافة** تحتاج **الاثنين** ؛ صيغة المنتصف تصحّ في كلّ معلّم."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du piège présente la règle juste comme l'erreur : « الخطأ الشائع: نسبة القائمة إلى الرأس المقابل للوتر بدل الرأس الذي تلتقي عنده الساقان ». Le sommet opposé à l'hypoténuse [AC] EST le sommet où se rejoignent les côtés de l'angle droit : c'est B, la clé. Les deux termes opposés désignent le même point ; l'élève lit que la bonne méthode est fautive. Les distracteurs réels (angle droit en A ou en C) attribuent l'angle droit à une extrémité de l'hypoténuse.",
+      "preuve": "A(2 ; −1), B(6 ; −1), C(6 ; 4) : AB = 4, BC = 5, AC = √41 ; AB² + BC² = 16 + 25 = 41 = AC² ⟹ hypoténuse [AC], angle droit au sommet opposé à [AC], soit B, où se rejoignent [AB] et [BC]. « Sommet opposé à l'hypoténuse » = « sommet commun aux deux côtés de l'angle droit » = B : le diagnostic oppose deux descriptions du même sommet. Distracteurs : a (angle en A, AB² + AC² = BC² : 16 + 41 ≠ 25), d (angle en C, AC² + BC² = AB² : 41 + 25 ≠ 16) — chacun place l'angle droit à une extrémité de [AC].",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع: نسبة القائمة إلى الرأس المقابل للوتر بدل الرأس الذي تلتقي عنده الساقان.",
+        "apres": "الخطأ الشائع: نسبة القائمة إلى أحد طرفي الوتر [AC]، أي A أو C، بدل الرأس المقابل له B حيث تلتقي الساقان [AB] و [BC]."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🔮 إحداثيّات منتصف قطعة",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les symétriques par rapport à (OI), (OJ) et O — notion INCLUSE de la fiche (manuel p.137-138, encadré) — ne sont enseignés dans aucune section : ils n'apparaissent que dans le tableau final « بطاقة البطل », sans exemple ni explication. Ils sont testés en 21-examen-2002#5 (sans rappel dans l'énoncé), 06-defi-concours#5, et, avec rappel, 13#3, 18#2, 21#2, 21#4, 21#6, 21#7, 22#4, 24#5 ; ils fondent aussi les explications de 07#5 et 20#4.",
+      "preuve": "grep « مناظر » dans cours.md : une seule occurrence, ligne du tableau final. Le 🗡️ « مماثل نقطة بالنسبة إلى نقطة » donne le cas d'un point quelconque (donc O), jamais les axes. 21#5 : « Q مناظرة M بالنسبة إلى المستقيم (OI) » sans la règle (x ; −y).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🗡️ **مماثل نقطة بالنسبة إلى نقطة**: مماثل A بالنسبة إلى B هو M حيث B منتصف [AM] — أي\n> xM = 2xB − xA و yM = 2yB − yA، وهي الصيغة نفسها.",
+        "apres": "> 🗡️ **مماثل نقطة بالنسبة إلى نقطة**: مماثل A بالنسبة إلى B هو M حيث B منتصف [AM] — أي\n> xM = 2xB − xA و yM = 2yB − yA، وهي الصيغة نفسها.\n\n> 🗡️ **مماثلات نقطة في معلّم متعامد**: مماثل M(x ; y) بالنسبة إلى محور الفواصل (OI) هي (x ; −y)،\n> وبالنسبة إلى محور الترتيبات (OJ) هي (−x ; y)، وبالنسبة إلى الأصل O هي (−x ; −y). مثال: مماثلات\n> A(3 ; 5) هي (3 ; −5) ثمّ (−3 ; 5) ثمّ (−3 ; −5). والحالة الأخيرة هي القاعدة السابقة مع B = O."
+      },
+      "suite": "corrigé (terme du cours « مماثل » au lieu de « مناظرة »)"
+    },
+    {
+      "lieu": "cours.md § ⚡ إحداثيّات نقطة",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La caractérisation « deux points de même abscisse ⟺ droite parallèle à (OJ) ; même ordonnée ⟺ parallèle à (OI) » (fiche INCLUS, encadrés p.139-140) n'est enseignée nulle part. Testée sans rappel en 10-examen-2010#2 (clé « (AB) ∥ (OJ) ») ; mobilisée dans les explications de 09#5, 22#4, 21#3, et rappelée dans l'énoncé de 21#7.",
+      "preuve": "Aucune occurrence de « يوازي / موازٍ » dans cours.md. 10#2 : A(2 ; 3), B(2 ; −3) ⟹ (AB) ∥ (OJ), règle requise et absente du cours.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> ⚠️ **وخطأ الأرباع**: حفظ ترتيب الإشارات دون معناها. استنتجها من الرسم في كلّ مرّة: سالب في\n> الفاصلة ⟹ يسار ؛ سالب في الترتيبة ⟹ تحت.",
+        "apres": "> ⚠️ **وخطأ الأرباع**: حفظ ترتيب الإشارات دون معناها. استنتجها من الرسم في كلّ مرّة: سالب في\n> الفاصلة ⟹ يسار ؛ سالب في الترتيبة ⟹ تحت.\n\n> 🗡️ **نقطتان لهما الفاصلة نفسها** تحدّدان مستقيمًا موازيًا لمحور الترتيبات (OJ)، و**نقطتان لهما\n> الترتيبة نفسها** تحدّدان مستقيمًا موازيًا لمحور الفواصل (OI) — والعكس صحيح. مثال: A(2 ; 3) و\n> B(2 ; −3) لهما الفاصلة 2، إذن (AB) ∥ (OJ)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🏰 المعلّم المتعامد والمتجانس",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Écart de méthode et de terminologie avec la fiche, à l'échelle du chapitre (signalé sans réécriture massive) : le manuel dit « معيّن (O, I, J) », avec I et J points unités (« النقطة الواحديّة »), repère défini par trois points non alignés, éventuellement oblique, coordonnées construites par projection « مسقط … وفقا لمنحى » ; il n'emploie jamais « معلّم », « متجانس » ni (O ; i ; j). Le cours n'enseigne que l'orthonormé (O ; i ; j). Or les missions d'examen parlent le langage du manuel : « معيّن » en 10, 12, 13, 14, 15, 23, 24, 25, 26 ; repère construit sur une figure en 12#5 (C, A, D), 23#5 (C, F, D), 25#2 (O, B, C) ; changement d'origine en 08#5-#6 ; points unités I, J en 19#1. Aucun n'est enseigné ; le projeté (notion entière du manuel p.134-135, 141) est absent.",
+      "preuve": "grep « معيّن » / « الواحديّة » / « مسقط » dans cours.md et resume.md : 0. Fiche § 6 INCLUS : « Repère quelconque (éventuellement oblique) par défaut », « Projeté selon une direction », « Changement de repère (p.143, 144, 146) ». 12#5 et 23#5 exigent de lire A(1 ; 0), D(0 ; 1) dans un repère oblique.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **محور الترتيبات** (axe des ordonnées): المستقيم العمودي، اتّجاهه الشعاع j.\n\n:::",
+        "apres": "- **محور الترتيبات** (axe des ordonnées): المستقيم العمودي، اتّجاهه الشعاع j.\n\n:::\n\n> 💡 **في الكتاب المدرسي وفي المناظرة** يُسمّى المعلّم **معيّنًا** ويُكتب (O, I, J): I النقطة الواحديّة على\n> محور الفواصل، و J النقطة الواحديّة على محور الترتيبات. وكلّ ثلاث نقاط ليست على استقامة واحدة تكوّن\n> معيّنًا، ولو لم يكن متعامدًا: فاصلة M هي فاصلة مسقطها على (OI) وفقًا لمنحى (OJ)، وترتيبتها ترتيبة\n> مسقطها على (OJ) وفقًا لمنحى (OI). مثال: في متوازي الأضلاع ABCD، في المعيّن (C, A, D) لدينا C(0 ; 0)\n> و A(1 ; 0) و D(0 ; 1). وإذا نقلنا الأصل إلى Ω(a ; b) وأبقينا المحورين موازيين بالوحدة نفسها، صارت\n> إحداثيّتا M(x ; y) في المعلّم الجديد (x − a ; y − b)."
+      },
+      "suite": "reporté au propriétaire : terminologie et méthode du manuel (معيّن, points unités, projection) à l’échelle du chapitre — signalé, sans réécriture"
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#3",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Mission défi testant une notion jamais enseignée et hors programme : l'alignement par proportionnalité des coordonnées de deux vecteurs (AB(2 ; 3), AC(6 ; k − 2), « التناسب »). cours.md n'enseigne aucun critère d'alignement par le calcul ; la fiche le dit absent du programme (« Pas d'alignement par le calcul »). Correction proposée : même scène, condition « B milieu de [AC] », enseignée (méthode « المسألة العكسية »).",
+      "preuve": "Clé actuelle juste (k = 11 : AC(6 ; 9) = 3·AB(2 ; 3)) mais inaccessible depuis le cours. Réécriture vérifiée : A(1 ; 2), B(3 ; 5), C(5 ; k) ; B milieu de [AC] ⟺ (1 + 5)/2 = 3 ✓ et (2 + k)/2 = 5 ⟺ k = 8. Distracteurs : 2 × 5 = 10 (oubli de − yA), 5 + 2 = 7 (somme au lieu de 2yB − yA), (2 + 5)/2 = 3,5 (ordonnée du milieu de [AB]).",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "A(1 ; 2) وB(3 ; 5) وC(7 ; k). ما قيمة k حتّى تكون النقاط A وB وC على استقامة واحدة؟",
+          "apres": "A(1 ; 2) وB(3 ; 5) وC(5 ; k). ما قيمة k حتّى تكون B منتصف القطعة [AC]؟"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "9",
+          "apres": "3,5"
+        },
+        {
+          "champ": "options.b.text",
+          "avant": "8",
+          "apres": "7"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "13",
+          "apres": "8"
+        },
+        {
+          "champ": "options.d.text",
+          "avant": "11",
+          "apres": "10"
+        },
+        {
+          "champ": "correctOption",
+          "avant": "d",
+          "apres": "c"
+        },
+        {
+          "champ": "explanation",
+          "avant": "الاستقامية تعني تناسب الشعاعَين AB وAC. AB(2 ; 3) وAC(6 ; k − 2). التناسب: 6/2 = (k − 2)/3، أي 3 = (k − 2)/3، ومنه k − 2 = 9 وk = 11. ✓ (تحقّق: AC(6 ; 9) = 3 × AB(2 ; 3)). الخطأ الشائع: نسيان طرح yA فيُكتب k = 9 (بدل k − 2 = 9)؛ أو خطأ في الضرب التقاطعي.",
+          "apres": "B منتصف [AC] يعني أنّ إحداثيّتي B هما معدّلا إحداثيّتي A و C. الفاصلة: (1 + 5)/2 = 3 = xB ✓. الترتيبة: (2 + k)/2 = 5، ومنه k = 2 × 5 − 2 = 8 ✓. تحقّق: منتصف [AC] هو ((1 + 5)/2 ; (2 + 8)/2) = (3 ; 5) = B ✓، فتقع النقاط الثلاث على استقامة واحدة. الخطأ الشائع: الوقوف عند 2 × 5 = 10 ونسيان طرح ترتيبة A؛ أو جمع الترتيبتين 5 + 2 = 7 بدل 2yB − yA؛ أو حساب ترتيبة منتصف [AB]، (2 + 5)/2 = 3,5."
+        }
+      ],
+      "suite": "hors programme relevé (alignement par le calcul), laissé tel quel : rangement de la section optionnelle par la session suivante"
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : (1) l'énoncé donne la réponse — il nomme les deux nombres « إحداثيّا الشعاع AB » puis demande comment on les appelle, et « إحداثيّات الشعاع » est accepté ; (2) des formes justes sont refusées : « إحداثيّتا الشعاع » (forme du manuel, celle de l'auditeur), « إحداثيّا الشعاع » (le mot même de l'énoncé), « مركّبتا الشعاع AB » (le « ab » survit à la normalisation).",
+      "preuve": "normalizeRecallText (moteur, free-answer.ts) : « إحداثيّتا الشعاع » → « احداثيتاالشعاع », absent de {مركبتاالشعاع, المركبتان, احداثياتالشعاع, مركباتالشعاع} ; « مركّبتا الشعاع AB » → « مركبتاالشعاعab », absent aussi. Aucune variante ne touche l'erreur attendue « مجموع الإحداثيّات ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "إحداثيّا الشعاع AB تُحسبان بالفرق (xB − xA ; yB − yA)، أي طرف ناقص منشأ. ماذا نسمّي العددين (xB − xA) و (yB − yA) ؟",
+          "apres": "للشعاع AB عددان يُحسبان بالفرق (xB − xA ; yB − yA)، أي طرف ناقص منشأ. ماذا نسمّي هذين العددين؟"
+        },
+        {
+          "champ": "acceptedAnswers",
+          "avant": [
+            "المركّبتان",
+            "إحداثيّات الشعاع",
+            "مركّبات الشعاع"
+          ],
+          "apres": [
+            "المركّبتان",
+            "إحداثيّات الشعاع",
+            "مركّبات الشعاع",
+            "إحداثيّتا الشعاع",
+            "إحداثيّا الشعاع",
+            "مركّبتا الشعاع AB",
+            "إحداثيّتا الشعاع AB",
+            "إحداثيّات الشعاع AB"
+          ]
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : « منتصف القطعة [AB] » (réponse de l'auditeur, la plus complète) est refusée, ainsi que « منتصفها ».",
+      "preuve": "normalizeRecallText : « منتصف القطعة [AB] » → « منتصفالقطعهab » ; ensemble accepté normalisé : {المنتصف, منتصفالقطعه, منتصفab, نقطهالمنتصف} → refus. Pas de collision avec l'erreur attendue « مجموع الإحداثيّات ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "منتصف القطعة",
+          "منتصف [AB]",
+          "نقطة المنتصف"
+        ],
+        "apres": [
+          "منتصف القطعة",
+          "منتصف [AB]",
+          "نقطة المنتصف",
+          "منتصف القطعة [AB]",
+          "منتصفها"
+        ]
+      },
+      "suite": "corrigé (à la main)"
+    },
+    {
+      "lieu": "exercices/03-revision.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : le manuel tunisien de 9ᵉ écrit « نظريّة بيتاغور » (fiche ch.11, titres des sections II à IV) ; cette graphie officielle, et « بيتاغور » seul, sont refusées.",
+      "preuve": "Ensemble accepté normalisé : {نظريهفيثاغورس, فيثاغورس, مبرهنهفيثاغورس, نظريهفيتاغورس} ; « نظرية بيتاغور » → « نظريهبيتاغور » absent.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "فيثاغورس",
+          "مبرهنة فيثاغورس",
+          "نظرية فيتاغورس"
+        ],
+        "apres": [
+          "فيثاغورس",
+          "مبرهنة فيثاغورس",
+          "نظرية فيتاغورس",
+          "نظرية بيتاغور",
+          "مبرهنة بيتاغور",
+          "بيتاغور"
+        ]
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : « فاصلة M » / « فاصلة النقطة M » (l'énoncé parle du point M) et « فاصلتها » sont justes et refusés.",
+      "preuve": "Normalisés : « فاصلهm », « فاصلهالنقطهm », « فاصلتها » ; ensemble accepté : {الفاصله, فاصلهالنقطه, الاحداثيالاول}. Pas de collision avec l'erreur attendue « الترتيبة ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "فاصلة النقطة",
+          "الإحداثي الأوّل"
+        ],
+        "apres": [
+          "فاصلة النقطة",
+          "الإحداثي الأوّل",
+          "فاصلة M",
+          "فاصلة النقطة M",
+          "فاصلتها"
+        ]
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#7",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "Réponse courte : la réponse plus précise « متساوي الساقين رأسه A » (AB = AC ⟹ sommet principal A), juste, est refusée.",
+      "preuve": "« متساوي الساقين رأسه A » → « متساويالساقينراسهa » ; absent de l'ensemble accepté.",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": [
+          "مثلّث متساوي الساقين",
+          "متقايس الضلعين",
+          "مثلّث متقايس الضلعين"
+        ],
+        "apres": [
+          "مثلّث متساوي الساقين",
+          "متقايس الضلعين",
+          "مثلّث متقايس الضلعين",
+          "متساوي الساقين رأسه A",
+          "متقايس الضلعين رأسه A",
+          "مثلّث متساوي الساقين رأسه A"
+        ]
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧪 المسافة بين نقطتين",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Faute d'accord : « لا يقع إحداهما » — « إحدى » est féminin, le verbe s'accorde : « لا تقع إحداهما ».",
+      "preuve": "إحداهما (féminin de أحدهما, renvoie à « نقطتين », féminin) ⟹ تقع.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "بين نقطتين لا يقع إحداهما فوق الأخرى",
+        "apres": "بين نقطتين لا تقع إحداهما فوق الأخرى"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ إحداثيّات نقطة",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Définition imprécise : « الفاصلة x: الإسقاط على محور الفاصلات » — l'abscisse est un nombre, le projeté est un point ; le manuel dit « فاصلة مسقطها ».",
+      "preuve": "Manuel p.135-136 (نشاط 5) : x = abscisse de M' (projeté de M sur (OI) selon (OJ)) dans le repère (O, I).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **الفاصلة** (abscisse) x: الإسقاط على محور الفاصلات.\n- **الترتيبة** (ordonnée) y: الإسقاط على محور الترتيبات.",
+        "apres": "- **الفاصلة** (abscisse) x: العدد الذي نقرؤه على محور الفاصلات عند مسقط M عليه.\n- **الترتيبة** (ordonnée) y: العدد الذي نقرؤه على محور الترتيبات عند مسقط M عليه."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧭 تساوي شعاعين — إيجاد الرأس الرابع",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« عرفنا في فصل الأشعّة » renvoie à 11-vecteurs-translation, placé APRÈS ce chapitre (displayOrder 18 contre 10) et hors programme : l'élève n'a rien « appris » de tel à ce stade.",
+      "preuve": "chapter.json : 12-repere-plan displayOrder 10 ; 11-vecteurs-translation displayOrder 18 (« ⚠️ خارج البرنامج الرسمي »).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "عرفنا في فصل الأشعّة أنّ ABCD متوازي أضلاع إذا وفقط إذا AB = DC.",
+        "apres": "نقبل هنا أنّ ABCD متوازي أضلاع إذا وفقط إذا كان الشعاعان AB و DC متساويين (يعود إليه فصل الأشعّة بالتفصيل)."
+      }
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le piège nommé (« الجمع دون القسمة على 2، أو الخلط بين الإحداثيّتين ») ne produit aucun des distracteurs : somme sans division = (2 ; 7), inversion = (3,5 ; 1), absents des options. Les distracteurs (2 ; 3,5) et (1 ; 7) viennent d'un oubli de la division sur UNE coordonnée. Pas un P0 : aucune valeur n'est attribuée à tort à un distracteur.",
+      "preuve": "A(−1 ; 2), B(3 ; 5) : (−1 + 3 ; 2 + 5) = (2 ; 7) ∉ options ; (2 ; 3,5) = (−1 + 3 ; (2 + 5)/2) ; (1 ; 7) = ((−1 + 3)/2 ; 2 + 5).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الخطأ الشائع: الجمع دون القسمة على 2، أو الخلط بين الإحداثيّتين.",
+        "apres": "الخطأ الشائع: نسيان القسمة على 2 في إحدى الإحداثيّتين، فنجد (2 ; 3,5) أو (1 ; 7)."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Distracteur incohérent : « C(3 ; 5) والمسافة AC = √20 » — avec C(3 ; 5) on trouve AC = √32, et √20 ne correspond à aucune erreur nommée.",
+      "preuve": "A(−1 ; 1), C(3 ; 5) : √(4² + 4²) = √32.",
+      "correction": {
+        "champ": "options.c.text",
+        "avant": "C(3 ; 5) والمسافة AC = √20",
+        "apres": "C(3 ; 5) والمسافة AC = √32"
+      }
+    },
+    {
+      "lieu": "exercices/16-examen-2013-technique-…#4 ; 18-examen-2016-technique-…#4 ; 19-examen-2018-technique-…#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Pourcentage de réduction (« نسبة التخفيض », prix après réduction) : enseigné dans aucun cours de displayOrder ≤ 10 (07-statistiques n'emploie % que pour les fréquences). Acquis du collège et question du concours, d'où P2 (même traitement qu'en 03-calcul-litteral.p2).",
+      "preuve": "grep « تخفيض » dans content/math/*/cours.md : 0."
+    },
+    {
+      "lieu": "cours.md § 🧭 تساوي شعاعين — إيجاد الرأس الرابع",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "Le critère « قطران متناصفان ⟺ متوازي أضلاع » / centre de symétrie = milieu des diagonales (seule méthode du manuel pour le 4ᵉ sommet) n'est pas énoncé ici ; il est enseigné en 18-quadrilateres (displayOrder 13, après) et acquis de 7ᵉ. Mobilisé par 04-defi#5, 06-defi-concours#7, 09#4, 12#5, 14#4, 21#7.",
+      "preuve": "grep « قطر » dans cours.md : 0."
+    },
+    {
+      "lieu": "cours.md (chapitre)",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Variantes de terminologie dans le chapitre : « محور الترتيبات » / « محور التراتيب » (tableau final, 01#7, 22#2) ; « إحداثيّا » / « إحداثيّتا » ; « مماثل » (cours) / « مناظرة » (manuel et missions). Aucune n'est fautive.",
+      "preuve": "Lecture."
+    },
+    {
+      "lieu": "quiz.json ; exercices/01-pratique.json ; 03-revision.json ; 06-defi-concours.json",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampes de difficulté qui redescendent (quiz [1,1,2,2,1], 01 [..,2,1,2], 03 [..,3,2,2,3], 06 [..,3,2,3]) : réordonnées à l'émission ; aucune chaîne décomposée concernée.",
+      "preuve": "Script sur les champs difficulty."
+    }
+  ],
+  "hors_programme": [
+    {
+      "partie": "cours.md § 🛡️ إحداثيّات شعاع من نقطتين ; § 🧭 تساوي شعاعين ; § 🌀 الانسحاب في المعلّم (+ lignes correspondantes de resume.md et du tableau final)",
+      "questions": [
+        "quiz.json#2",
+        "exercices/01-pratique.json#1",
+        "exercices/02-boss.json#6",
+        "exercices/02-boss.json#7",
+        "exercices/03-revision.json#1",
+        "exercices/04-defi.json#1",
+        "exercices/05-entrainement.json#3",
+        "exercices/05-entrainement.json#6"
+      ],
+      "note": "Vecteurs et translation : absents du manuel de 9ᵉ (fiche ch.9 § 6 ⛔ « Aucun vecteur … aucune translation » ; chapitre 11-vecteurs-translation déjà classé hors programme). Les questions du 4ᵉ sommet (02-boss#3, 03-revision#4, 04-defi#5, 05-entrainement#4, 06-defi-concours#4) sont au programme (milieu des diagonales) mais leurs explications passent par l'égalité de vecteurs ; 23-examen-2023#5 aussi (translation de vecteur CD)."
+    },
+    {
+      "partie": "Alignement par le calcul (proportionnalité de coordonnées de vecteurs)",
+      "questions": [
+        "exercices/06-defi-concours.json#3"
+      ],
+      "note": "Fiche ch.9 § 6 ⛔ « pas d'alignement par le calcul » ; non enseigné dans cours.md (constat P1 avec réécriture)."
+    },
+    {
+      "partie": "cours.md § ⚡ إحداثيّات نقطة — les quatre quadrants (الربع الأوّل … الرابع)",
+      "questions": [
+        "quiz.json#5",
+        "exercices/01-pratique.json#6"
+      ],
+      "note": "Vocabulaire absent de la fiche ch.9 (aucun « ربع ») ; notion légère, simple lecture de signes."
+    },
+    {
+      "partie": "Terminologie « المعلّم المتعامد والمتجانس (O ; i ; j) »",
+      "questions": [
+        "quiz.json#1"
+      ],
+      "note": "Le manuel ne dit jamais « معلّم » ni « متجانس » (fiche § 6 ⛔) ; il dit « معيّن متعامد … حيث OI = OJ ». Notion au programme, mot non."
+    }
+  ],
+  "verdict": "Clés toutes justes (152/152 en accord hors deux formes de réponse courte), mais deux P0 à corriger d'abord (règle fausse « les formules exigent l'orthonormé » répétée au résumé ; piège incohérent en 02-boss#4) et un cours décalé de la fiche : il enseigne les vecteurs hors programme et n'enseigne pas les symétries, parallèles aux axes et repères quelconques que testent les missions d'examen."
+}

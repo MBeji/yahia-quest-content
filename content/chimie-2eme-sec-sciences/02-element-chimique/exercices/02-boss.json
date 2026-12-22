@@ -1,0 +1,147 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des noyaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Le cuivre chauffé dans le dioxygène donne de l'oxyde de cuivre (II), selon 2 Cu + O₂ → 2 CuO. Chauffé avec du carbone, cet oxyde redonne du cuivre et un gaz qui trouble l'eau de chaux, selon 2 CuO + C → 2 Cu + CO₂. Cocher toutes les entités de ces deux réactions qui contiennent l'élément oxygène.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu"
+        },
+        {
+          "id": "b",
+          "text": "O₂"
+        },
+        {
+          "id": "c",
+          "text": "CuO"
+        },
+        {
+          "id": "d",
+          "text": "C"
+        },
+        {
+          "id": "e",
+          "text": "CO₂"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c", "e"]
+      },
+      "explanation": "L'élément oxygène est dans le dioxygène O₂, réactif de la première réaction, puis dans l'oxyde CuO, produit de la première et réactif de la seconde, enfin dans le dioxyde de carbone CO₂, produit de la seconde ✓ : il passe d'une entité à l'autre sans jamais disparaître. Cu et C ne contiennent que le cuivre et le carbone.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les entités qui appartiennent à l'élément fer, de numéro atomique Z = 26.",
+      "options": [
+        {
+          "id": "a",
+          "text": "26 protons, 30 neutrons, 26 électrons"
+        },
+        {
+          "id": "b",
+          "text": "27 protons, 32 neutrons, 26 électrons"
+        },
+        {
+          "id": "c",
+          "text": "26 protons, 28 neutrons, 24 électrons"
+        },
+        {
+          "id": "d",
+          "text": "24 protons, 26 neutrons, 24 électrons"
+        },
+        {
+          "id": "e",
+          "text": "26 protons, 31 neutrons, 23 électrons"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Seul le nombre de protons désigne l'élément : les trois entités à 26 protons sont du fer ✓, l'atome à 26 électrons comme les ions Fe²⁺ (24 électrons) et Fe³⁺ (23 électrons), quel que soit leur nombre de neutrons. L'entité à 27 protons n'est pas du fer malgré ses 26 électrons, et celle à 24 protons non plus malgré ses 26 neutrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le fer (Z = 26) possède quatre isotopes naturels, dont les noyaux contiennent 28, 30, 31 et 32 neutrons, avec les proportions respectives 5,8 % ; 91,8 % ; 2,1 % et 0,3 %. En prenant pour masse molaire de chaque isotope son nombre de masse, quelle est la masse molaire atomique du fer, en g·mol⁻¹, arrondie au centième ?",
+      "answerKey": {
+        "value": 55.91,
+        "tolerance": 0.01,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Nombres de masse A = 26 + N : 54, 56, 57 et 58. Moyenne pondérée : (5,8 × 54 + 91,8 × 56 + 2,1 × 57 + 0,3 × 58) / 100 = (313,2 + 5140,8 + 119,7 + 17,4) / 100 = 55,911, soit 55,91 g·mol⁻¹ ✓, très près de 56, le fer 56 étant de loin le plus abondant. Le piège est de pondérer les nombres de neutrons au lieu des nombres de masse, ce qui donne 29,91.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le bore (Z = 5) possède deux isotopes naturels, ¹⁰₅B et ¹¹₅B. Sa masse molaire atomique, calculée avec les nombres de masse, vaut 10,8 g·mol⁻¹. Quel est le pourcentage d'atomes de bore 10 dans le bore naturel ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "On pose x pour le bore 10 et y pour le bore 11 : x + y = 100 et 10x + 11y = 1080. En remplaçant y par 100 − x : 1100 − x = 1080, donc x = 20 % de bore 10 et y = 80 % de bore 11 ✓. Contrôle : 10,8 est plus près de 11 que de 10, le bore 11 est donc bien le plus abondant ; répondre 80 reviendrait à échanger les deux proportions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le chlore naturel est un mélange de chlore 35 (75,77 %) et de chlore 37 (24,23 %). On le fait réagir avec du sodium. Que contient le chlorure de sodium obtenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du chlore 35 et du chlore 37, à parts égales, car ils réagissent de la même façon"
+        },
+        {
+          "id": "b",
+          "text": "Du chlore 35 seulement, car le chlore 37, plus lourd, réagit moins bien",
+          "misconceptionTag": "phys.elem.isotopes-chimie-differente"
+        },
+        {
+          "id": "c",
+          "text": "Du chlore 35 et du chlore 37, dans les proportions du chlore de départ"
+        },
+        {
+          "id": "d",
+          "text": "Du chlore 35 et un autre élément, de Z = 18, venu du chlore 37",
+          "misconceptionTag": "phys.elem.isotopes-difference-mal-placee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux isotopes ont les mêmes électrons, donc les mêmes propriétés chimiques : ils réagissent de la même façon avec le sodium, et le chlorure obtenu les contient dans les proportions du chlore de départ ✓. Réagir de la même façon ne rend pas les proportions égales : rien ne change le mélange initial, 75,77 % et 24,23 %. Et les deux isotopes ont le même Z = 17 : c'est un seul élément.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un clou de fer plongé dans une solution bleue de sulfate de cuivre (II) se couvre d'un dépôt rouge, et la solution pâlit. La solution finale donne un précipité vert avec la soude. Quelle interprétation est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fer du clou s'est changé en cuivre, d'où le dépôt rouge à sa surface",
+          "misconceptionTag": "phys.elem.element-non-conserve"
+        },
+        {
+          "id": "b",
+          "text": "L'élément cuivre a quitté le bécher, puisque la couleur bleue s'efface",
+          "misconceptionTag": "phys.elem.forme-confondue-avec-element"
+        },
+        {
+          "id": "c",
+          "text": "Le dépôt rouge est un autre élément que Cu²⁺, ayant 2 électrons de plus",
+          "misconceptionTag": "phys.elem.element-identifie-par-electrons"
+        },
+        {
+          "id": "d",
+          "text": "Le dépôt est du cuivre venu des ions Cu²⁺ ; le fer est passé en Fe²⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les noyaux ne changent pas : le cuivre du dépôt rouge vient des ions Cu²⁺ de la solution, qui pâlit parce qu'ils disparaissent, et le fer du clou est passé en solution à l'état d'ions Fe²⁺, révélés par le précipité vert de Fe(OH)₂ ✓. Le fer ne devient jamais du cuivre ; l'élément cuivre n'a pas quitté le bécher, il est dans le dépôt ; et un atome Cu reste du cuivre bien qu'il ait 2 électrons de plus que l'ion Cu²⁺.",
+      "difficulty": 3
+    }
+  ]
+}

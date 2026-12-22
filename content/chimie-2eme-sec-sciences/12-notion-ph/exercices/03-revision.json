@@ -1,0 +1,218 @@
+{
+  "title": "⭐⭐ Révision (type examen) : du pH à la solution",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Range ces solutions par basicité croissante, à 25 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boisson gazeuse (pH 2,5)"
+        },
+        {
+          "id": "b",
+          "text": "Jus de tomate (pH 4,0)"
+        },
+        {
+          "id": "c",
+          "text": "Solution de chlorure de sodium (pH 7)"
+        },
+        {
+          "id": "d",
+          "text": "Eau de Javel (pH 10,8)"
+        },
+        {
+          "id": "e",
+          "text": "Soude à 0,01 mol·L⁻¹ (pH 12)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La basicité croît quand le pH augmente : on range donc les solutions par pH croissant. La boisson gazeuse (2,5) vient en premier, puis le jus de tomate (4,0), la solution neutre de chlorure de sodium (7), l'eau de Javel (10,8) et enfin la soude (12), la plus basique.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque solution, à 25 °C, à son pH. Les acides et les bases cités sont totalement ionisés dans l'eau.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Acide nitrique à 10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "l2",
+          "text": "Soude à 10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "l3",
+          "text": "Acide chlorhydrique à 10⁻⁵ mol·L⁻¹"
+        },
+        {
+          "id": "l4",
+          "text": "Hydroxyde de potassium à 10⁻⁵ mol·L⁻¹"
+        },
+        {
+          "id": "r1",
+          "text": "pH 3"
+        },
+        {
+          "id": "r2",
+          "text": "pH 11"
+        },
+        {
+          "id": "r3",
+          "text": "pH 5"
+        },
+        {
+          "id": "r4",
+          "text": "pH 9"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Pour un acide totalement ionisé, [H₃O⁺] = C : 10⁻³ donne pH 3 et 10⁻⁵ donne pH 5. Pour une base, [OH⁻] = C et l'on passe par [H₃O⁺] = 10⁻¹⁴ / C : la soude à 10⁻³ a [H₃O⁺] = 10⁻¹¹, pH 11 ; l'hydroxyde de potassium à 10⁻⁵ a [H₃O⁺] = 10⁻⁹, pH 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'ammoniac a un pH de 11 à 25 °C. Comment se comparent ses molarités en ions OH⁻ et H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[OH⁻] et [H₃O⁺] valent toutes deux 10⁻¹¹ mol·L⁻¹",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "[H₃O⁺] est 10⁸ fois plus grande que [OH⁻]",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "[OH⁻] est 8 fois plus grande que [H₃O⁺]",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        },
+        {
+          "id": "d",
+          "text": "[OH⁻] est 10⁸ fois plus grande que [H₃O⁺]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "[H₃O⁺] = 10⁻¹¹ mol·L⁻¹ et [OH⁻] = 10⁻¹⁴ / 10⁻¹¹ = 10⁻³ mol·L⁻¹ : le rapport [OH⁻] / [H₃O⁺] vaut 10⁻³ / 10⁻¹¹ = 10⁸ ✓, ce qu'on attend d'une solution basique. La relation 10⁻ᵖᴴ ne donne que [H₃O⁺], pas [OH⁻] ; une solution de pH 11 a plus d'ions OH⁻ que d'ions H₃O⁺ ; et un écart de 8 entre les exposants correspond à un facteur 10⁸, pas 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On ajoute à une solution de soude de pH 12 un peu de chlorure de fer (III) : un précipité rouille d'hydroxyde de fer (III) se forme selon Fe³⁺ + 3 OH⁻ → Fe(OH)₃ (sd), et le milieu demeure basique. Que devient le pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il baisse : le précipité retire des ions OH⁻ du milieu"
+        },
+        {
+          "id": "b",
+          "text": "Il monte : le précipité retire des ions OH⁻ du milieu",
+          "misconceptionTag": "phys.ph.consommation-ions-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Il ne change pas : le milieu demeure basique"
+        },
+        {
+          "id": "d",
+          "text": "Il monte : l'hydroxyde de fer (III) formé est une base"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'équation montre que le précipité retire des ions OH⁻ du milieu : [OH⁻] diminue et, comme le produit [H₃O⁺] × [OH⁻] reste égal à 10⁻¹⁴, [H₃O⁺] augmente, donc le pH baisse ✓, tout en restant supérieur à 7 puisque le milieu demeure basique. Retirer des ions OH⁻ ne peut pas faire monter le pH ; l'hydroxyde de fer (III) est un solide qui capte des ions OH⁻ au lieu d'en libérer ; et un milieu peut demeurer basique tout en changeant de pH.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 500 mL d'une solution de soude de pH 11 à partir d'une solution de soude de pH 12, à 25 °C. Quel volume de la solution de départ faut-il prélever, en mL, avant de compléter à 500 mL avec de l'eau distillée ?",
+      "answerKey": {
+        "value": 50,
+        "unit": "mL"
+      },
+      "explanation": "Passer de pH 12 à pH 11, c'est diviser [OH⁻] par 10, de 10⁻² à 10⁻³ mol·L⁻¹ : il faut diluer 10 fois. Le volume à prélever est donc 500 / 10 = 50 mL ✓, que l'on complète à 500 mL dans une fiole jaugée. Le piège : ajouter 500 mL d'eau à 50 mL donnerait 550 mL, une dilution de 11 fois et non de 10.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations exactes, à 25 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus le pH d'une solution est grand, plus elle est acide"
+        },
+        {
+          "id": "b",
+          "text": "Une solution acide a un pH inférieur à 7"
+        },
+        {
+          "id": "c",
+          "text": "Une solution neutre a un pH égal à 7"
+        },
+        {
+          "id": "d",
+          "text": "La relation [H₃O⁺] = 10⁻ᵖᴴ vaut pour toute concentration"
+        },
+        {
+          "id": "e",
+          "text": "Diluer une solution basique fait diminuer son pH"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "À 25 °C, une solution acide a un pH inférieur à 7, une solution neutre un pH de 7, et diluer une base fait baisser son pH vers 7 : ces trois affirmations sont exactes. Plus le pH est grand, plus la solution est basique, pas acide ; et la relation [H₃O⁺] = 10⁻ᵖᴴ n'est valable qu'entre 10⁻⁶ et 5 × 10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Avant chaque utilisation, on règle le pH-mètre pour que ses lectures soient justes. Quel nom porte ce réglage ?",
+      "answerKey": {
+        "text": "étalonnage"
+      },
+      "acceptedAnswers": [
+        "étalonner",
+        "un étalonnage",
+        "étalonnage du pH mètre"
+      ],
+      "explanation": "Le manuel indique qu'avant chaque utilisation du pH-mètre on procède à son réglage, qui porte un nom précis ; sans lui, une lecture au centième n'a pas de sens. Le rinçage de la sonde à l'eau distillée est une autre opération, faite avant chaque mesure.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des polymères",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On compare l'addition du dibrome sur l'éthène, vue au chapitre précédent, et la polymérisation de l'éthène. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux ouvrent une liaison de la double liaison, mais seule la polymérisation enchaîne des milliers d'éthènes"
+        },
+        {
+          "id": "b",
+          "text": "La polymérisation fixe une seule molécule d'éthène sur une autre, comme une molécule de dibrome se fixe sur l'éthène",
+          "misconceptionTag": "phys.poly.polymerisation-deux-molecules"
+        },
+        {
+          "id": "c",
+          "text": "Dans les deux cas un gaz se dégage : le bromure d'hydrogène pour l'une, le dihydrogène pour l'autre",
+          "misconceptionTag": "phys.hcr.hydracide-dans-addition"
+        },
+        {
+          "id": "d",
+          "text": "Seule l'addition du dibrome ouvre la double liaison : chaque motif du polymère la conserve",
+          "misconceptionTag": "phys.poly.double-liaison-dans-motif"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux réactions sont des additions : une liaison de la double liaison s'ouvre et des atomes se fixent sur les deux carbones. Dans la polymérisation, ce qui se fixe est une autre molécule d'éthène, et cela se répète des milliers de fois ✓. Aucune des deux ne dégage de gaz, et le motif –CH₂–CH₂– du polymère n'a plus de double liaison.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un polyéthène et un polypropène ont la même masse molaire moyenne, 84 000 g·mol⁻¹. Quelle affirmation est exacte ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils comptent tous deux 3 000 motifs, puisque leurs masses molaires sont égales"
+        },
+        {
+          "id": "b",
+          "text": "Le polyéthène compte 2 000 motifs, et le polypropène 3 000"
+        },
+        {
+          "id": "c",
+          "text": "Le polyéthène compte 3 000 motifs, et le polypropène 2 000"
+        },
+        {
+          "id": "d",
+          "text": "Le polyéthène compte 6 000 motifs, et le polypropène 2 000",
+          "misconceptionTag": "phys.poly.indice-masse-motif-fausse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque indice se calcule avec la masse de son propre monomère : n(PE) = 84 000 / 28 = 3 000 et n(PP) = 84 000 / 42 = 2 000 ✓. Le motif du polypropène est plus lourd, il en faut donc moins pour la même masse. Des masses molaires égales ne donnent pas le même nombre de motifs, et diviser par 14 pour le polyéthène compte des groupes CH₂, pas des motifs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut fabriquer 7,0 kg de polyéthène par polymérisation totale de l'éthène gazeux. Quel volume d'éthène faut-il, en m³, dans des conditions où le volume molaire vaut 24 L·mol⁻¹ ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "m³"
+      },
+      "explanation": "La polymérisation ne fait perdre aucun atome : la masse d'éthène consommée est égale à la masse de polyéthène, 7,0 kg = 7 000 g. Quantité d'éthène : 7 000 / 28 = 250 mol, d'où V = 250 × 24 = 6 000 L = 6,0 m³ ✓. Le piège courant est de diviser la masse du polymère par sa masse molaire, ce qui compte des macromolécules et non des molécules d'éthène.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un polymère (A) est obtenu par polyaddition d'un monomère (B) qui ne contient que les éléments carbone, hydrogène et chlore. (A) a pour masse molaire 156 250 g·mol⁻¹ et pour indice de polymérisation 2 500. Quel est le motif de (A) ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "–[CH₂–CCl₂]ₙ–"
+        },
+        {
+          "id": "b",
+          "text": "–[CH₂=CHCl]ₙ–",
+          "misconceptionTag": "phys.poly.double-liaison-dans-motif"
+        },
+        {
+          "id": "c",
+          "text": "–[CH₂–CH₂–Cl]ₙ–",
+          "misconceptionTag": "phys.poly.substituant-dans-chaine"
+        },
+        {
+          "id": "d",
+          "text": "–[CH₂–CHCl]ₙ–"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(B) = 156 250 / 2 500 = 62,5 g·mol⁻¹. Deux atomes de chlore pèseraient déjà 71 g·mol⁻¹, plus que 62,5 : (B) n'en a qu'un, et il reste 62,5 − 35,5 = 27 g·mol⁻¹, soit C₂H₃. (B) est le chlorure de vinyle H₂C=CHCl, et le motif de (A) est –[CH₂–CHCl]ₙ– ✓. Le motif –CH₂–CCl₂– aurait une masse de 97 g·mol⁻¹, il ne garde pas la double liaison, et le chlore, qui ne forme qu'une liaison, ne peut pas être dans la chaîne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une macromolécule de polypropène –[CH₂–CH(CH₃)]ₙ– contient 9 600 atomes de carbone. Quelle est sa masse molaire, en g·mol⁻¹ ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "115 200"
+        },
+        {
+          "id": "b",
+          "text": "134 400"
+        },
+        {
+          "id": "c",
+          "text": "201 600"
+        },
+        {
+          "id": "d",
+          "text": "403 200"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque motif –CH₂–CH(CH₃)– contient trois carbones, le CH₃ compris : n = 9 600 / 3 = 3 200 motifs. Un motif pèse autant que le propène C₃H₆, 42 g·mol⁻¹, donc M = 3 200 × 42 = 134 400 g·mol⁻¹ ✓. Ne compter que les deux carbones de la chaîne donne 201 600, compter un motif par carbone donne 403 200, et 115 200 oublie la masse des hydrogènes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un échantillon de 31,5 g de polypropène a pour indice de polymérisation 1 500. Quelle quantité de matière de macromolécules contient-il ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,50 mmol"
+        },
+        {
+          "id": "b",
+          "text": "0,75 mmol"
+        },
+        {
+          "id": "c",
+          "text": "1,5 mmol",
+          "misconceptionTag": "phys.poly.indice-masse-motif-fausse"
+        },
+        {
+          "id": "d",
+          "text": "750 mmol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Masse molaire d'une macromolécule : M = 1 500 × 42 = 63 000 g·mol⁻¹. Quantité de macromolécules : 31,5 / 63 000 = 5,0 × 10⁻⁴ mol = 0,50 mmol ✓. Le piège courant est de répondre 750 mmol, la quantité de propène consommée (31,5 / 42 = 0,75 mol) : chaque macromolécule en contient 1 500. Prendre 28 ou 14 g·mol⁻¹ pour le motif donne 0,75 ou 1,5 mmol.",
+      "difficulty": 3
+    }
+  ]
+}

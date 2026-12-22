@@ -1,0 +1,133 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "07-rectangle-carre-perimetre",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — définitions du rectangle et du carré, relation (le carré est un rectangle particulier), périmètre = somme des côtés, formules ×4 et (L+l)×2, exemples 3+4+5 = 12, 5×4 = 20, (8+4)×2 = 24 tous re-calculés justes ; figures proportionnées",
+    "teste_donc_enseigne": "non pour le problème inverse (côté ou largeur à partir du périmètre) : 7 questions, démarche absente du cours et résolue par la division, hors programme (P1)",
+    "clarte_pour_l_age": "ok — fourmi qui fait le tour, clôture, cadre ; nombres ≤ 36 sauf calcul mental (25 m, 30 m, 24+16)",
+    "fidelite_fiche": "ok pour les notions (P5 : rectangle/carré, périmètre ; pas d'aire) ; écart : division utilisée dans 7 explications alors que la fiche l'exclut de la 3ᵉ"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 📐 مُحِيطُ الْمُرَبَّعِ وَمُحِيطُ الْمُسْتَطِيلِ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Sept questions (02-boss#4, #6 ; 04-defi#1, #4, #6 ; 05-entrainement#4, #6) demandent le problème inverse : retrouver le côté d'un carré, ou la largeur/longueur d'un rectangle, à partir du périmètre. Le cours n'enseigne que le sens direct (côté → périmètre) ; aucune démarche inverse, aucun exemple. De plus leurs explications passent par la division (« 20 ÷ 4 », « 24 ÷ 2 »), que la fiche déclare hors programme de 3ᵉ. Correction proposée : une courte section dans le cours qui fait l'inverse avec les outils du programme (table de multiplication, « ضِعْف »), plus les sept explications réécrites sans « ÷ » (constats suivants).",
+      "preuve": "Fiche 3eme-base/maths.md l.55 : « ⚠️ Division (القسمة) — HORS programme de 3ème » ; l.59 : « تحديد ضعف عدد » au programme du calcul mental. grep « ÷ » dans cours.md : 0 occurrence ; aucune phrase du cours ne part du périmètre. Les sept clés sont justes (re-calculées : 20/4 = 5, 24/2 − 8 = 4, 24/2 − 4 = 8, 36/4 = 9, 26/2 − 8 = 5, 32/4 = 8, 30/2 − 11 = 4) : c'est la démarche qui n'est pas enseignée.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "> 🏆 أَحْسَنْتَ أَيُّهَا الْبَطَلُ!",
+        "apres": "## 🔁 مِنَ الْمُحِيطِ إِلَى الضِّلْعِ\n\nأَحْيَانًا نَعْرِفُ **الْمُحِيطَ** وَنَبْحَثُ عَنْ **ضِلْعٍ**. نَسْتَعْمِلُ جَدْوَلَ الضَّرْبِ وَالضِّعْفَ:\n\n- **مُرَبَّعٌ مُحِيطُهُ 20 cm**: نَبْحَثُ عَنِ الْعَدَدِ الَّذِي إِذَا ضَرَبْنَاهُ فِي 4 أَعْطَى 20. مِنْ جَدْوَلِ الضَّرْبِ: 5 × 4 = 20، فَالضِّلْعُ **5 cm**. ✓ (5 + 5 + 5 + 5 = 20)\n- **مُسْتَطِيلٌ مُحِيطُهُ 24 cm وَطُولُهُ 8 cm**: الطُّولُ + الْعَرْضُ هُوَ الْعَدَدُ الَّذِي ضِعْفُهُ 24، أَيْ 12 (12 + 12 = 24). ثُمَّ الْعَرْضُ = 12 − 8 = **4 cm**. ✓ (8 + 4 + 8 + 4 = 24)\n\n> ⚠️ الْفَخُّ: لَا تَطْرَحِ الطُّولَ مِنَ الْمُحِيطِ مُبَاشَرَةً (24 − 8 = 16 خَطَأٌ)، فَالْمُحِيطُ فِيهِ طُولَانِ وَعَرْضَانِ.\n\n> 🏆 أَحْسَنْتَ أَيُّهَا الْبَطَلُ!"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#4",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مُحِيطُ الْمُرَبَّعِ = الضِّلْعُ × 4، فَالضِّلْعُ = 20 ÷ 4 = 5 cm. تَحَقَّقْ: 5 × 4 = 20 cm. ✓ الْخَطَأُ الشَّائِعُ: طَرْحُ 4 بَدَلَ الْقِسْمَةِ عَلَيْهَا.",
+        "apres": "مُحِيطُ الْمُرَبَّعِ = الضِّلْعُ × 4، فَنَبْحَثُ عَنِ الْعَدَدِ الَّذِي إِذَا ضَرَبْنَاهُ فِي 4 أَعْطَى 20: مِنْ جَدْوَلِ الضَّرْبِ 5 × 4 = 20، فَالضِّلْعُ 5 cm. (أَوْ 5 + 5 + 5 + 5 = 20.) ✓ الْخَطَأُ الشَّائِعُ: طَرْحُ 4 مِنَ 20 فَنَجِدُ 16."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-boss.json#6",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْمُحِيطُ = (الطُّولُ + الْعَرْضُ) × 2. فَمَجْمُوعُ الطُّولِ وَالْعَرْضِ = 24 ÷ 2 = 12، وَالْعَرْضُ = 12 − 8 = 4 cm. تَحَقَّقْ: (8 + 4) × 2 = 24 cm. ✓",
+        "apres": "الْمُحِيطُ = (الطُّولُ + الْعَرْضُ) × 2. فَمَجْمُوعُ الطُّولِ وَالْعَرْضِ هُوَ الْعَدَدُ الَّذِي ضِعْفُهُ 24، أَيْ 12 (لِأَنَّ 12 + 12 = 24)، وَالْعَرْضُ = 12 − 8 = 4 cm. تَحَقَّقْ: (8 + 4) × 2 = 24 cm. ✓"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مُحِيطُ الْمُرَبَّعِ = 6 × 4 = 24 cm، فَهُوَ مُحِيطُ الْمُسْتَطِيلِ أَيْضًا. مَجْمُوعُ الطُّولِ وَالْعَرْضِ = 24 ÷ 2 = 12، وَالطُّولُ = 12 − 4 = 8 cm. تَحَقَّقْ: (8 + 4) × 2 = 24 cm. ✓",
+        "apres": "مُحِيطُ الْمُرَبَّعِ = 6 × 4 = 24 cm، فَهُوَ مُحِيطُ الْمُسْتَطِيلِ أَيْضًا. مَجْمُوعُ الطُّولِ وَالْعَرْضِ هُوَ الْعَدَدُ الَّذِي ضِعْفُهُ 24، أَيْ 12 (لِأَنَّ 12 + 12 = 24)، وَالطُّولُ = 12 − 4 = 8 cm. تَحَقَّقْ: (8 + 4) × 2 = 24 cm. ✓"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée. En outre, le « خطأ شائع » cité (« قِسْمَةُ 36 عَلَى 2 » → 18) ne correspond à aucune option (6, 4, 9, 12) ; la réécriture nomme l'erreur qui donne le distracteur 12 (36 réparti sur 3 côtés : 12 × 3 = 36).",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste. 36 ÷ 2 = 18 ∉ {6, 4, 9, 12} ; 12 × 3 = 36.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "طُولُ السِّلْكِ هُوَ مُحِيطُ الْمُرَبَّعِ = 36 cm. الضِّلْعُ = 36 ÷ 4 = 9 cm. تَحَقَّقْ: 9 × 4 = 36 cm. ✓ الْخَطَأُ الشَّائِعُ: قِسْمَةُ 36 عَلَى 2 بَدَلَ 4.",
+        "apres": "طُولُ السِّلْكِ هُوَ مُحِيطُ الْمُرَبَّعِ = 36 cm، فَنَبْحَثُ عَنِ الْعَدَدِ الَّذِي إِذَا ضَرَبْنَاهُ فِي 4 أَعْطَى 36: مِنْ جَدْوَلِ الضَّرْبِ 9 × 4 = 36، فَالضِّلْعُ 9 cm. ✓ الْخَطَأُ الشَّائِعُ: تَوْزِيعُ السِّلْكِ عَلَى 3 أَضْلَاعٍ فَقَطْ (12 × 3 = 36) فَنَجِدُ 12 cm."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مَجْمُوعُ الطُّولِ وَالْعَرْضِ = 26 ÷ 2 = 13، وَالْعَرْضُ = 13 − 8 = 5 cm. تَحَقَّقْ: (8 + 5) × 2 = 26 cm. ✓ الْخَطَأُ الشَّائِعُ: طَرْحُ 8 مِنْ 26 مُبَاشَرَةً دُونَ قِسْمَةِ الْمُحِيطِ عَلَى 2 أَوَّلًا.",
+        "apres": "مَجْمُوعُ الطُّولِ وَالْعَرْضِ هُوَ الْعَدَدُ الَّذِي ضِعْفُهُ 26، أَيْ 13 (لِأَنَّ 13 + 13 = 26)، وَالْعَرْضُ = 13 − 8 = 5 cm. تَحَقَّقْ: (8 + 5) × 2 = 26 cm. ✓ الْخَطَأُ الشَّائِعُ: طَرْحُ 8 مِنْ 26 مُبَاشَرَةً (فَنَجِدُ 18) دُونَ أَخْذِ نِصْفِ الْمُحِيطِ أَوَّلًا."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الضِّلْعُ = الْمُحِيطُ ÷ 4 = 32 ÷ 4 = 8 cm. تَحَقَّقْ: 8 × 4 = 32 cm. ✓ الْخَطَأُ الشَّائِعُ: طَرْحُ 4 مِنْ 32 بَدَلَ الْقِسْمَةِ عَلَيْهَا.",
+        "apres": "مُحِيطُ الْمُرَبَّعِ = الضِّلْعُ × 4، فَنَبْحَثُ عَنِ الْعَدَدِ الَّذِي إِذَا ضَرَبْنَاهُ فِي 4 أَعْطَى 32: مِنْ جَدْوَلِ الضَّرْبِ 8 × 4 = 32، فَالضِّلْعُ 8 cm. ✓ الْخَطَأُ الشَّائِعُ: طَرْحُ 4 مِنْ 32 فَنَجِدُ 28."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#6",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Explication qui résout par la division (« ÷ »), hors programme de 3ᵉ ; réécrite avec la table de multiplication / le double, comme la section de cours proposée.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 (division hors programme). Clé inchangée, recalculée juste.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مَجْمُوعُ الطُّولِ وَالْعَرْضِ = 30 ÷ 2 = 15، وَالْعَرْضُ = 15 − 11 = 4 cm. تَحَقَّقْ: (11 + 4) × 2 = 30 cm. ✓",
+        "apres": "مَجْمُوعُ الطُّولِ وَالْعَرْضِ هُوَ الْعَدَدُ الَّذِي ضِعْفُهُ 30، أَيْ 15 (لِأَنَّ 15 + 15 = 30)، وَالْعَرْضُ = 15 − 11 = 4 cm. تَحَقَّقْ: (11 + 4) × 2 = 30 cm. ✓"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Figure non proportionnelle : le côté marqué 6 cm est tracé le plus long (108 px) et celui marqué 7 cm plus court (103 px). Sans incidence sur la réponse (on additionne les nombres).",
+      "preuve": "Côtés tracés : (30,92)-(138,92) = 108 ; (138,92)-(104,20) = 79,6 ; (30,92)-(104,20) = 103,2.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "<text x=\"84\" y=\"108\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\">6 cm</text>",
+        "apres": "<text x=\"84\" y=\"108\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\">7 cm</text>"
+      },
+      "note": "si l'on corrige l'étiquette du bas en 7, mettre celle de gauche à 6 (« <text x=\"57\" y=\"56\" … >7 cm</text> » → 6 cm) ; somme inchangée (18)."
+    }
+  ],
+  "verdict": "Clés toutes justes (43/43), distracteurs bien diagnostiqués ; seul défaut de fond : le problème inverse (périmètre → côté) testé 7 fois sans être enseigné et résolu par une division hors programme."
+}

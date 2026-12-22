@@ -1,0 +1,138 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître du fléau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le graphe donne la valeur de la force de Laplace sur une portion de fil de 5,0 cm, perpendiculaire à un champ uniforme, en fonction de l'intensité I. Détermine ‖B⃗‖ à partir de la pente, en milliteslas.\n<svg viewBox=\"0 0 320 200\"><title>Graphe de la valeur de la force en fonction de l intensité : droite passant par l origine et par les points repérés</title><line x1=\"50\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"170\" x2=\"120\" y2=\"125.2\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"125.2\" x2=\"120\" y2=\"125.2\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"188\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"42\" y=\"130.2\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">14</text><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"80.4\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"80.4\" x2=\"190\" y2=\"80.4\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"190\" y=\"188\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"42\" y=\"85.4\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">28</text><line x1=\"260\" y1=\"170\" x2=\"260\" y2=\"35.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"35.6\" x2=\"260\" y2=\"35.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"260\" y=\"188\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"42\" y=\"40.6\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">42</text><line x1=\"50\" y1=\"170\" x2=\"277.5\" y2=\"24.4\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><text x=\"305\" y=\"164\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (A)</text><text x=\"56\" y=\"22\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F (mN)</text><circle cx=\"120\" cy=\"125.2\" r=\"4\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><circle cx=\"190\" cy=\"80.4\" r=\"4\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/><circle cx=\"260\" cy=\"35.6\" r=\"4\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"1\"/></svg>",
+      "answerKey": {
+        "value": 140,
+        "tolerance": 3,
+        "unit": "mT"
+      },
+      "explanation": "La droite passe par (6,0 A ; 42 mN) : pente 7,0 mN·A⁻¹ = 7,0·10⁻³ N·A⁻¹. Or F = (ℓ·B)·I, donc B = 7,0·10⁻³ / 0,050 = 0,14 T = 140 mT.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le courant fait un angle de 30° avec un champ uniforme. Une seule grandeur est modifiée à la fois. Quelles modifications doublent exactement la force de Laplace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler l'intensité du courant"
+        },
+        {
+          "id": "b",
+          "text": "Doubler la valeur du champ"
+        },
+        {
+          "id": "c",
+          "text": "Porter l'angle α à 60°"
+        },
+        {
+          "id": "d",
+          "text": "Porter l'angle α à 90°"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "F est proportionnelle à I et à B, et à sin α : passer de 30° à 90° fait passer le sinus de 0,50 à 1. À 60°, il vaut 0,87 : la force n'est multipliée que par 1,7, l'angle doublé ne suffit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une balance de Cotton, un brin de 2,0 cm parcouru par 4,0 A est perpendiculaire au champ. Il faut 1,2 g sur le plateau pour rétablir l'équilibre, avec d = 20 cm (brin) et d′ = 25 cm (plateau). Que vaut ‖B⃗‖ ? (‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "18,8 mT",
+          "misconceptionTag": "phys.mag.force-egale-masse"
+        },
+        {
+          "id": "b",
+          "text": "118 mT",
+          "misconceptionTag": "phys.mag.bras-de-levier-mal-pris"
+        },
+        {
+          "id": "c",
+          "text": "147 mT",
+          "misconceptionTag": "phys.mag.bras-de-levier-mal-pris"
+        },
+        {
+          "id": "d",
+          "text": "184 mT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I·ℓ·B·d = m·g·d′ donne B = 1,2·10⁻³ × 9,8 × 0,25 / (4,0 × 0,020 × 0,20) = 0,184 T, soit 184 mT. 118 mT échange les bras, 147 mT les croit égaux, 18,8 mT oublie g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une barre est posée sur des rails horizontaux distants de 14 cm, dans un champ vertical uniforme, et parcourue par 7,0 A. Un fil horizontal passant sur une poulie la relie à une masse M et la tire à l'opposé de la force de Laplace. À cause du frottement, la barre reste immobile pour toutes les masses M de 25 g à 55 g, et seulement pour celles-là. Que vaut ‖B⃗‖ ? (‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,15 T"
+        },
+        {
+          "id": "b",
+          "text": "0,25 T"
+        },
+        {
+          "id": "c",
+          "text": "0,40 T"
+        },
+        {
+          "id": "d",
+          "text": "0,55 T"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aux deux limites, M₁·g = F − f_max et M₂·g = F + f_max. En ajoutant : F = (M₁ + M₂)·g/2 = 0,040 × 9,8 = 0,392 N, puis B = F/(I·ℓ) = 0,392/(7,0 × 0,14) = 0,40 T. 0,25 T et 0,55 T oublient le frottement à l'une des limites ; 0,15 T prend la demi-différence, qui donne f_max.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tige horizontale de 8,0 g est suspendue à deux fils souples de masse négligeable ; 4,0 cm de sa longueur baignent dans un champ vertical de 0,15 T, perpendiculaire à elle. Les fils s'immobilisent à 18° de la verticale. Quelle intensité traverse la tige, en ampères ? (‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "answerKey": {
+        "value": 4.25,
+        "tolerance": 0.07,
+        "unit": "A"
+      },
+      "explanation": "F horizontale vérifie tan θ = F/P, donc F = m·g·tan 18° = 0,0255 N. Puis I = F/(D·B) = 0,0255/(0,040 × 0,15) ≈ 4,2 A (4,25 A).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La figure montre la boucle d'un moteur dont le plan est exactement perpendiculaire à B⃗, un courant la traversant encore (entrant en AB, sortant en DE). Que peut-on dire des forces sur AB et DE ?\n<svg viewBox=\"0 0 260 200\"><title>Moteur vu selon l axe : champ vers la droite, côté AB en haut avec courant entrant, côté DE en bas avec courant sortant</title><line x1=\"20\" y1=\"100\" x2=\"80\" y2=\"100\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"80,100 71,95.7 71,104.3\" fill=\"#0f6e56\"/><text x=\"40\" y=\"90\" text-anchor=\"middle\" fill=\"#0f6e56\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"150\" cy=\"100\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"40\" r=\"10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"33\" x2=\"157\" y2=\"47\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"47\" x2=\"157\" y2=\"33\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"160\" r=\"10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"160\" r=\"3.2\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"172\" y=\"45\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">AB</text><text x=\"172\" y=\"165\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">DE</text><text x=\"162\" y=\"105\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">axe</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nulles, les côtés étant parallèles à B⃗"
+        },
+        {
+          "id": "b",
+          "text": "Un couple de moment maximal"
+        },
+        {
+          "id": "c",
+          "text": "Opposées et alignées, de moment nul"
+        },
+        {
+          "id": "d",
+          "text": "De même sens, elles décalent la boucle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB et DE restent perpendiculaires à B⃗ : chacun subit une force, vers le bas sur AB et vers le haut sur DE. Les deux forces sont sur la même droite passant par l'axe : leur moment est nul, et la rotation se poursuit par l'élan.",
+      "difficulty": 3
+    }
+  ]
+}

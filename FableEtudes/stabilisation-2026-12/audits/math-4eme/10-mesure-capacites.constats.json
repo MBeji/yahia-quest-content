@@ -1,0 +1,115 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "10-mesure-capacites",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour les relations (1 L = 10 dL = 100 cL = 1000 mL ; 1 cL = 10 mL ; 1/2 L = 50 cL = 500 mL ; 1/4 L = 25 cL = 250 mL) et les exemples (3 L = 3 000 mL, 2 L = 200 cL, 5 000 mL = 5 L, 400 cL = 4 L, 1 500 mL = 1 L et 500 mL, 1 000 − 400 = 600, 500 − 200 = 300, 1 000 + 200 = 1 200), tous re-calculés ; un terme mal défini : « مضاعفات اللتر » glosé « عدد كبير من اللترات »",
+    "teste_donc_enseigne": "ok",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok — litre, ses sous-multiples, conversions entières ; aucune mesure décimale"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🛡️ اخْتِيَارُ الْوَحْدَةِ الْمُنَاسِبَةِ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Les « مُضَاعَفَاتُ اللِّتْرِ » sont glosés « (عَدَدٌ كَبِيرٌ مِنَ اللِّتْرَاتِ) ». Or le § 1 les définit comme des unités plus grandes que le litre (« وَحَدَاتٌ أَكْبَرُ مِنْهُ »), et 1 000 L n'est pas un multiple du litre, c'est une mesure en litres. Le résumé répète l'amalgame. La clé de 03-revision#4 (citerne → L) est juste, mais elle contredit la consigne « multiples pour les citernes ». Doute P0/P1 : c'est une définition fausse, mais elle reste incidente.",
+      "preuve": "Les multiples du litre sont des unités (daL, hL) ; « 1 000 L » est un nombre de litres. Le cours ne nomme aucun multiple.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "- **مُضَاعَفَاتُ اللِّتْرِ** (عَدَدٌ كَبِيرٌ مِنَ اللِّتْرَاتِ) لِلصَّهَارِيجِ وَالْخَزَّانَاتِ: صِهْرِيجٌ فِيهِ 1 000 L مَثَلًا.",
+          "apres": "- **L** أَيْضًا، بِعَدَدٍ كَبِيرٍ مِنَ اللِّتْرَاتِ، لِلصَّهَارِيجِ وَالْخَزَّانَاتِ: صِهْرِيجٌ فِيهِ 1 000 L مَثَلًا."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **اخْتِيَارُ الْوَحْدَةِ**: mL لِلْمِلْعَقَةِ، cL/dL لِلْكُوبِ، L لِلْقَارُورَةِ، مُضَاعَفَاتُ اللِّتْرِ لِلصِّهْرِيجِ.",
+          "apres": "- **اخْتِيَارُ الْوَحْدَةِ**: mL لِلْمِلْعَقَةِ، cL/dL لِلْكُوبِ، L لِلْقَارُورَةِ وَلِلصِّهْرِيجِ (بِعَدَدٍ كَبِيرٍ مِنَ اللِّتْرَاتِ)."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "L'option « 2 عُلْبَةٍ » est agrammaticale : après 2, on emploie le duel (« عُلْبَتَانِ »), comme le fait 04-defi#2 avec « كُوبَانِ ».",
+      "preuve": "Le nombre 2 ne prend pas de tamyīz au génitif singulier ; seuls 100 et 1000 le prennent.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "2 عُلْبَةٍ",
+        "apres": "عُلْبَتَانِ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "L'option « الْغْرَامُ » porte deux sukūn de suite (lām puis ghayn), ce qui ne se prononce pas ; le chapitre écrit lui-même « الْغِرَامِ » dans son introduction.",
+      "preuve": "cours.md, introduction : « بِالْكِيلُوغْرَامِ وَالْغِرَامِ ».",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "الْغْرَامُ (g)",
+        "apres": "الْغِرَامُ (g)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« يُسَاوِي 10 دِيسِيلِتْرٍ » : de 3 à 10, le tamyīz se met au pluriel génitif (« دِيسِيلِتْرَاتٍ ») ; 08-mesure-longueurs écrit bien « 10 دِيسِيمِتْرَاتٍ ».",
+      "preuve": "Règle du nombre de 3 à 10 : « عَشَرَةُ دِيسِيلِتْرَاتٍ ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مِنَ الْعَلَاقَاتِ الْعُشَرِيَّةِ: 1 L = 10 dL. فَاللِّتْرُ الْوَاحِدُ يُسَاوِي 10 دِيسِيلِتْرٍ.",
+        "apres": "مِنَ الْعَلَاقَاتِ الْعُشَرِيَّةِ: 1 L = 10 dL. فَاللِّتْرُ الْوَاحِدُ يُسَاوِي 10 دِيسِيلِتْرَاتٍ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'erreur nommée, « la division par 1000 au lieu de 100 », donne 300 ÷ 1000 = 0,3 L. Ce n'est aucune des options (30, 300, 3000 L), et c'est un décimal hors programme. Les distracteurs viennent de : rien diviser (300 L), diviser par 10 (30 L), multiplier par 10 (3000 L).",
+      "preuve": "300 ÷ 1000 = 0,3 ∉ {3, 30, 300, 3000} ; 300 ÷ 10 = 30 ; 300 × 10 = 3000.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نَقْسِمُ عَلَى 100 لِلتَّحْوِيلِ مِنْ cL إِلَى L: 300 ÷ 100 = 3. إِذَنْ 300 cL = 3 L. الْخَطَأُ الشَّائِعُ هُوَ الْقِسْمَةُ عَلَى 1000 بَدَلَ 100 (وَحْدَةُ cL لَا mL).",
+        "apres": "نَقْسِمُ عَلَى 100 لِلتَّحْوِيلِ مِنْ cL إِلَى L: 300 ÷ 100 = 3. إِذَنْ 300 cL = 3 L. الْخَطَأُ الشَّائِعُ هُوَ الْقِسْمَةُ عَلَى 10 بَدَلَ 100 فَنَجِدُ 30 L، أَوْ نِسْيَانُ التَّحْوِيلِ فَنَكْتُبُ 300 L."
+      }
+    },
+    {
+      "lieu": "exercices/05-entrainement.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« مُلِئَ مِنْهُ 1 L وَ 500 mL » se lit « on en a rempli… » ; le sens voulu est qu'on y a versé 1 L et 500 mL.",
+      "preuve": "—",
+      "correction": {
+        "champ": "prompt",
+        "avant": "دَلْوٌ سَعَتُهُ 4 L، مُلِئَ مِنْهُ 1 L وَ 500 mL. كَمْ بَقِيَ لِيَمْتَلِئَ، بِالْمِلِيلِتْرِ؟",
+        "apres": "دَلْوٌ سَعَتُهُ 4 L، صُبَّ فِيهِ 1 L وَ 500 mL. كَمْ بَقِيَ لِيَمْتَلِئَ، بِالْمِلِيلِتْرِ؟"
+      }
+    },
+    {
+      "lieu": "exercices/02-boss.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Conversions L → mL quasi identiques répétées : quiz#5 (2 L), 01-pratique#5 (3 L), 02-boss#1 (4 L), 05-entrainement#2 (6 L), mêmes formes d'options (x0, x00, x000, 100x) ; et mL → L (02-boss#2, 04-defi#1, 06#3).",
+      "preuve": "Comparaison des énoncés.",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md § 🔮 أَجْزَاءُ اللِّتْرِ: dL وَ cL وَ mL",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Le bloc « مِثَالٌ مَحْسُوبٌ » ne calcule rien : il cite trois récipients. « مِثَالٌ » suffirait.",
+      "preuve": "—",
+      "correction": null
+    }
+  ],
+  "verdict": "Les 43 clés sont justes, les explications aussi, le cours est exact. À corriger : la glose fausse des « multiples du litre » et trois fautes de langue, dont deux dans des options."
+}

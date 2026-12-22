@@ -1,0 +1,93 @@
+{
+  "matiere": "math",
+  "chapitre": "18-quadrilateres",
+  "tranche": "3/3",
+  "questions_auditees": 146,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "Non jugé en entier (autre auditeur) ; relu en entier pour ce que testent les missions : les outils mobilisés (droite des milieux et réciproque, médiane relative à l'hypoténuse et réciproque, médiatrice, critères du parallélogramme / rectangle / losange / carré, aire du losange et du trapèze, repère) sont énoncés juste. Le § « فخّان في مساحة المعيّن » (OA × OB = moitié de l'aire) est juste — c'est l'explication 33#8 qui le contredit.",
+    "teste_donc_enseigne": "ok dans l'ensemble : centre de gravité enseigné en 08-thales, relations métriques et trigonométrie en 09-triangle-rectangle-trigo, repère gradué en 01-nombres-reels ; concourance des hauteurs / centre orthocentre rappelée dans les énoncés (32#10-11, 34#7, 37#11-12, 41#8), tangente ⊥ rayon rappelée dans les énoncés (33#2, 33#5, 38#2, 38#4), projeté selon une direction défini dans les énoncés (43#7-8). Seul trou : critère « trois angles droits ⇒ rectangle » / somme 360° (38#4, P2, acquis antérieur).",
+    "clarte_pour_l_age": "ok — missions décomposées pas à pas, nombres et contextes d'examen national adaptés à 14-15 ans.",
+    "fidelite_fiche": "ok — toutes les notions mobilisées figurent dans la fiche 9ᵉ (ch. 9 projeté selon une direction, ch. 10 centre de gravité, ch. 11 relations métriques et trigonométrie, ch. 12 tangente, cercle circonscrit, repère ; orthocentre cité au ch. 13). Les angles en degrés et la trigonométrie sont absents du ch. 12 du manuel mais présents dans les sujets officiels et ailleurs au programme."
+  },
+  "hors_programme": [],
+  "constats": [
+    {
+      "lieu": "exercices/33-examen-2009-generale-ex5-cercle-tangente-triangle-equilateral-losange-aire.json#8",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication présente le distracteur 3√3 (produit des demi-diagonales) comme « le quart de l'aire » ; il en est la MOITIÉ. Le cours lui-même (§ المساحات والمحيطات, « فخّان في مساحة المعيّن ») dit que OA × OB est la moitié de l'aire : l'explication contredit le cours.",
+      "preuve": "Losange CIBJ : BC = 6, IJ = 2√3 (OI = √3, recalculé : (BD) : y = −(√3/3)(x+3), en x = 0 → y = −√3). Aire = (6 × 2√3)/2 = 6√3. Demi-diagonales : OC = 3, OI = √3 → 3 × √3 = 3√3 = (6√3)/2, soit la moitié de l'aire (= d₁d₂/4 = 12√3/4). Le quart serait 6√3/4 = 3√3/2, qui n'est pas une option.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو ضرب نصفَي القطرين فقط 3 × √3 = 3√3، وهو ربع المساحة.",
+        "apres": "أو ضرب نصفَي القطرين فقط 3 × √3 = 3√3، وهو نصف المساحة لا غير."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/45-examen-2023-generale-ex5-triangle-rectangle-symetriques-milieux-losange-gravite-alignement.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "En réfutant le distracteur « G au tiers de la médiane [BA] à partir du sommet B », l'explication énonce la règle inversée : « والثلث يُحسب من الرأس لا من منتصف الضلع » (le tiers se compte depuis le sommet, non depuis le milieu du côté). C'est exactement l'erreur que le distracteur encode (étiquette math.geo.centre-gravite-tiers-inverse) ; prise à la lettre, la phrase enseigne le faux.",
+      "preuve": "Centre de gravité : BG = (2/3) × BA à partir du sommet B, AG = (1/3) × BA à partir du milieu A de [JK]. Vérifié en coordonnées (A origine, B(0 ; −6), C(8 ; 0), D(−8 ; 0)) : G = centre de gravité de DBC = (0 ; −2), BG = 4 = (2/3) × 6, AG = 2 = (1/3) × 6. Le tiers se compte donc depuis le milieu du côté, les deux tiers depuis le sommet.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "والثلث يُحسب من الرأس لا من منتصف الضلع",
+        "apres": "والثلثان يُحسبان من الرأس، أمّا الثلث فمن منتصف الضلع"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/46-examen-2025-generale-ex4-triangle-angle-60-symetrique-thales-milieux-nature-aire.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Pour réfuter « angle droit en E car [AE] est le plus long côté », l'explication écrit « وليست الزاوية القائمة في الرأس المقابل للضلع الأطول بل هي المقابلة له » : la première moitié affirme que l'angle droit n'est PAS au sommet opposé au plus long côté — ce qui est faux (l'angle droit est toujours opposé à l'hypoténuse, ici en F) — et la seconde moitié contredit la première. Prise à la lettre, la phrase nie la règle qu'elle veut enseigner.",
+      "preuve": "A(0 ; 0), B(2 ; 2√3), E(4 ; 4√3), F(4 ; 0) : FA·FE = (−4 ; 0)·(0 ; 4√3) = 0 → angle droit en F, sommet opposé au plus long côté [AE] = 8. L'erreur du distracteur est de placer l'angle droit en E, une EXTRÉMITÉ du plus long côté.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "وليست الزاوية القائمة في الرأس المقابل للضلع الأطول بل هي المقابلة له",
+        "apres": "والزاوية القائمة ليست في أحد طرفَي الضلع الأطول [AE] بل في الرأس F المقابل له"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/38-examen-2018-generale-ex4-cercle-tangente-relations-metriques-rectangle-gravite.json#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "La clé repose sur le critère « رباعي له ثلاث زوايا قائمة فهو مستطيل », et l'explication sur « مجموع زوايا الرباعي 360° ». Ni l'un ni l'autre n'apparaît dans cours.md (le cours ne donne que « متوازي أضلاع له زاوية قائمة » et « قطران متقايسان ») ni dans aucun cours de la matière. Acquis des années antérieures (7ᵉ), donc pas P1 ; mais une phrase dans le cours (§ من متوازي الأضلاع إلى المستطيل…) fermerait le trou.",
+      "preuve": "grep « ثلاث زوايا قائمة » sur content/math/*/cours.md : 0 occurrence. La fiche (ch. 12, ⛔ ABSENT) note aussi qu'aucune somme des angles d'un quadrilatère n'est énoncée dans le manuel.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- وإن اجتمع الشرطان (قطران متقايسان **و** متعامدان) فهو **مربّع**.",
+        "apres": "- وإن اجتمع الشرطان (قطران متقايسان **و** متعامدان) فهو **مربّع**.\n\nوتذكّر من السنوات السابقة: كلّ رباعي له **ثلاث زوايا قائمة** هو مستطيل (فزاويته الرابعة قائمة أيضًا لأنّ مجموع زوايا الرباعي 360°)."
+      }
+    },
+    {
+      "lieu": "exercices/38-examen-2018-generale-ex4-cercle-tangente-relations-metriques-rectangle-gravite.json#6",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« أو وضع الموضع المقطوع عند ثلث الضلع » : tournure maladroite (« placer la position coupée »).",
+      "preuve": "Lecture native.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو وضع الموضع المقطوع عند ثلث الضلع بدل منتصفه",
+        "apres": "أو وضع نقطة التقاطع عند ثلث الضلع بدل منتصفه"
+      }
+    },
+    {
+      "lieu": "exercices/41-examen-2020-generale-ex5-rectangle-pythagore-thales-papillon-hauteurs-aire.json#10 ; exercices/44-examen-2022-generale-ex5-cercle-diametre-relations-metriques-mediane-gravite-rectangle-alignement-aire.json#9 ; exercices/46-examen-2025-generale-ex4-triangle-angle-60-symetrique-thales-milieux-nature-aire.json#9",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "Graphie « بالسنتمتر المربّع » dans trois énoncés alors que les 80 autres occurrences de la tranche (et le manuel) écrivent « صنتمتر ». Les deux graphies sont correctes ; harmoniser.",
+      "preuve": "grep sur les fichiers 32–46.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "بالسنتمتر المربّع",
+        "apres": "بالصنتمتر المربّع"
+      }
+    }
+  ],
+  "verdict": "Tranche très solide : 146/146 clés confirmées à l'aveugle (aucun désaccord), toutes les figures recalculées justes et sans cas particulier trompeur, tous les diagnostics de distracteurs et toutes les étiquettes misconceptionTag recalculés cohérents ; trois phrases d'explication énoncent une règle fausse en réfutant un distracteur (P0, une ligne chacune), plus un critère d'acquis antérieur non rappelé (P2) et deux retouches de style."
+}

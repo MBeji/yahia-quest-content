@@ -1,0 +1,114 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Contacts, pentes et limites",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On pousse une caisse de 10 kg vers le haut d'un plan incliné de 30° avec une force F⃗ HORIZONTALE, à vitesse constante. Le frottement vaut 12 N, parallèle à la pente (cos 30° = 0,866 ; g = 9,8 m/s²). Quelle est la valeur de la réaction normale du plan, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 185\"><title>Solide sur un plan incliné d'angle α, poussé vers le haut de la pente par une force F horizontale</title><polygon points=\"45,52.5 248.5,170 45,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M210.5 170 A38 38 0 0 1 215.6 151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"198.5\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><polygon points=\"127.7,100.2 165.8,122.2 178.8,99.7 140.7,77.7\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"238.3\" y1=\"100\" x2=\"162.3\" y2=\"100\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"153.3,100 162.3,96.2 162.3,103.8\" fill=\"#1d4ed8\"/><text x=\"248.3\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><circle cx=\"153.3\" cy=\"100\" r=\"4\" fill=\"#0f172a\"/></svg>",
+      "answerKey": {
+        "value": 120,
+        "unit": "N",
+        "tolerance": 0.6
+      },
+      "explanation": "Vitesse constante : la somme des forces est nulle. Le long de la pente : F cos 30° = m g sin 30° + f = 49 + 12 = 61 N, donc F = 61/0,866 ≈ 70,4 N. Sur la normale, F⃗ appuie la caisse sur le plan : R_N = m g cos 30° + F sin 30° = 84,9 + 35,2 ≈ 120 N. Le piège : écrire R_N = m g cos α = 85 N oublie que F⃗ appuie.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une caisse de 8,0 kg est tirée sur un sol horizontal par un câble incliné de 40° vers le haut. On admet que les frottements gardent la valeur 16 N jusqu'à la limite du décollage. Quelle est la plus grande accélération possible sans que la caisse quitte le sol, en m/s², arrondie au dixième (tan 40° = 0,839 ; g = 9,8 m/s²) ?",
+      "answerKey": {
+        "value": 9.7,
+        "unit": "m/s²",
+        "tolerance": 0.15
+      },
+      "explanation": "La caisse est à la limite du décollage quand R_N = 0, soit T sin 40° = m g. Sur l'horizontale : T cos 40° − f = m a, donc a = g/tan 40° − f/m = 11,68 − 2,0 ≈ 9,7 m/s².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide de 1,0 kg est lancé vers le haut d'un plan incliné de 30° avec un frottement constant de 2,94 N ; il s'arrête, puis redescend jusqu'à son point de départ (g = 9,8 m/s²). Que vaut le rapport durée de descente / durée de montée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,50"
+        },
+        {
+          "id": "b",
+          "text": "1,0",
+          "misconceptionTag": "phys.dyn.frottement-sens-inchange"
+        },
+        {
+          "id": "c",
+          "text": "2,0"
+        },
+        {
+          "id": "d",
+          "text": "4,0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En montée |a| = 4,9 + 2,94 = 7,84 m/s² ; en descente a = 4,9 − 2,94 = 1,96 m/s². Sur la même distance, avec vitesse nulle au sommet, d = ½ |a| t² : le rapport des durées vaut √(7,84/1,96) = 2,0. Un frottement de même sens aux deux phases donnerait 1,0. La valeur 4,0 oublie la racine carrée, 0,50 inverse le rapport.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un plan incliné de 30°, le bloc A (2,0 kg, frottement 6,0 N) glisse devant le bloc B (3,0 kg, frottement 3,0 N), qui reste en contact avec lui (g = 9,8 m/s²). Quelle est la valeur de la force de contact entre les deux blocs, en N ?\n<svg viewBox=\"0 0 340 190\"><title>Deux blocs en contact sur un plan incliné d'angle α : B en amont, A en aval</title><polygon points=\"45,52.5 265.8,180 45,180\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M227.8 180 A38 38 0 0 1 232.9 161\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"215.8\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><polygon points=\"149.1,112.6 183.8,132.6 195.8,111.8 161.1,91.8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"114.5,92.6 149.1,112.6 161.1,91.8 126.5,71.8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"135.8\" y=\"95.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"170.5\" y=\"115.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text></svg>",
+      "answerKey": {
+        "value": 2.4,
+        "unit": "N",
+        "tolerance": 0.05
+      },
+      "explanation": "Système {A + B} : 5,0 a = 5,0 × 4,9 − 9,0, donc a = 3,1 m/s². Bloc B seul : 3,0 a = 14,7 − 3,0 − R, soit R = 11,7 − 9,3 = 2,4 N. Vérification sur A : 2,0 × 3,1 = 9,8 − 6,0 + 2,4 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mobile de 0,40 kg a pour position OM⃗ = (t² − 4t) i⃗ + 1,5 t² j⃗ (en m, t en s), dans un référentiel galiléen. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme des forces est un vecteur constant"
+        },
+        {
+          "id": "b",
+          "text": "À t = 1 s, la somme des forces est colinéaire à la vitesse"
+        },
+        {
+          "id": "c",
+          "text": "La somme des forces vaut environ 1,4 N"
+        },
+        {
+          "id": "d",
+          "text": "À t = 0, la valeur de la vitesse est en train de diminuer"
+        },
+        {
+          "id": "e",
+          "text": "À t = 0, la somme des forces est opposée à la vitesse"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "a⃗ = 2 i⃗ + 3 j⃗ est constante, donc ΣF⃗ = 0,80 i⃗ + 1,2 j⃗, de valeur 1,44 N. À t = 1 s, v⃗ = −2 i⃗ + 3 j⃗ n'est pas colinéaire à a⃗. À t = 0, v⃗ = −4 i⃗ : a⃗·v⃗ = −8 < 0, la vitesse diminue, mais ΣF⃗ a une composante selon j⃗ et n'est pas opposée à v⃗.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une luge part du repos sur un sol horizontal, tirée par une force horizontale F sur 2,0 m ; on lâche alors la corde et elle s'arrête 3,0 m plus loin. Le frottement vaut 12 N pendant tout le trajet. Quelle était la valeur de F, en N ?",
+      "answerKey": {
+        "value": 30,
+        "unit": "N",
+        "tolerance": 0.3
+      },
+      "explanation": "Les deux phases ont la même vitesse maximale v : v² = 2 a₁ × 2,0 = 2 |a₂| × 3,0, donc a₁ = 1,5 |a₂|. Or m a₁ = F − 12 et m |a₂| = 12. Ainsi F − 12 = 1,5 × 12, soit F = 30 N ; la masse n'intervient pas.",
+      "difficulty": 3
+    }
+  ]
+}

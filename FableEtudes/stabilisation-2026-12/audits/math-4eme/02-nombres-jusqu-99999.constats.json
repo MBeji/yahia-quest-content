@@ -1,0 +1,84 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "02-nombres-jusqu-99999",
+  "questions_auditees": 43,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok — exemples re-dérivés justes (84 561 décomposé, 32 500 / 70 008 / 15 000 lus, 30 000+2 000+7 = 32 007, 50 003 = 50 000+3, 84 561 < 84 612) ; figure 47 305 conforme (47 | 305).",
+    "teste_donc_enseigne": "partiel — formation du plus grand / plus petit nombre avec des chiffres donnés (04-defi#2-#3) non enseignée ; le reste (rang, valeur, lecture, écriture, décomposition, comparaison, ±1 000/±10 000 mental avec passage de rang via « 10 آلاف = عشرة آلاف ») est couvert.",
+    "clarte_pour_l_age": "ok — réserve : « كلّ منهما ثلاث رتب » contredit le tableau à 2 rangs (P2) ; pas de blocs ::: exemple / verifie (patron des sept temps absent, hors axe justesse).",
+    "fidelite_fiche": "ok — conforme à la fiche maths 4eme-base (تكوين الأعداد ذات 5 أرقام, مذكرة 1) ; la question hisab#7 fait apparaître 213 000 en distracteur (6 chiffres, dans le programme de la 4ᵉ)."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Les missions défi #2 et #3 demandent de former le plus grand / le plus petit nombre de cinq chiffres avec des chiffres donnés (8, 3, 0, 5, 1). La méthode (ranger les chiffres du plus grand au plus petit depuis le rang le plus haut ; pour le plus petit, ne jamais mettre 0 en tête car le nombre n'aurait plus que quatre chiffres) n'est enseignée nulle part dans cours.md ni resume.md : le cours ne donne que « le plus petit nombre de 5 chiffres = 10 000, le plus grand = 99 999 ». Le piège du 0 en tête (option « 01 358 ») n'y est pas non plus.",
+      "preuve": "Recherche dans cours.md/resume.md de « أكبر عدد … بالأرقام », « لا يبدأ بالصفر », « تكوين أكبر » : aucune occurrence. Clés justes : max = 85 310 ; min = 10 358 (1 en tête, puis 0,3,5,8). Exemple proposé vérifié : chiffres 7, 2, 0, 9, 4 → plus grand 97 420, plus petit 20 479 (2 en tête, puis 0,4,7,9).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- **التَّرْتِيبُ التَّصَاعُدِيُّ**: مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ. **التَّرْتِيبُ التَّنَازُلِيُّ**: مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ.",
+        "apres": "- **التَّرْتِيبُ التَّصَاعُدِيُّ**: مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ. **التَّرْتِيبُ التَّنَازُلِيُّ**: مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ.\n- **تَكْوِينُ أَكْبَرِ عَدَدٍ وَأَصْغَرِهِ بِأَرْقَامٍ مُعْطَاةٍ**: بِالْأَرْقَامِ 7 وَ 2 وَ 0 وَ 9 وَ 4، نَضَعُ لِأَكْبَرِ عَدَدٍ الْأَرْقَامَ مِنَ الْأَكْبَرِ إِلَى الْأَصْغَرِ ابْتِدَاءً مِنْ أَعْلَى رُتْبَةٍ: 97 420. وَلِأَصْغَرِ عَدَدٍ نَضَعُ فِي عَشَرَاتِ الْآلَافِ أَصْغَرَ رَقْمٍ **غَيْرِ الصِّفْرِ**، لِأَنَّ الْعَدَدَ الَّذِي يَبْدَأُ بِصِفْرٍ لَيْسَ لَهُ خَمْسَةُ أَرْقَامٍ، ثُمَّ نُرَتِّبُ الْبَاقِيَ مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ: 20 479."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« كم قيمة الرقم 6 في العدد 60 040 أكبر منها في العدد 40 060؟ » se lit mal (tournure « كم … أكبر » calquée) et présuppose la réponse « plus grande », ce qui rend l'option « متساويتان » hors sujet (elle ne répond pas à « كم »). Clé juste. Même défaut que 01-nombres-jusqu-9999/04-defi#4.",
+      "preuve": "60 040 : 6 aux dizaines de mille → 60 000 ; 40 060 : 6 aux dizaines → 60 ; 60 000 − 60 = 59 940 (python). Le diagnostic « طرح الرقمين بدل قيمتيهما » donne 6 − 6 = 0, soit « متساويتان » : il correspond bien à un distracteur.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "كَمْ قِيمَةُ الرَّقْمِ 6 فِي الْعَدَدِ 60 040 أَكْبَرُ مِنْهَا فِي الْعَدَدِ 40 060؟",
+        "apres": "قَارِنْ قِيمَةَ الرَّقْمِ 6 فِي الْعَدَدِ 60 040 بِقِيمَتِهِ فِي الْعَدَدِ 40 060."
+      }
+    },
+    {
+      "lieu": "cours.md § 🛡️ الصِّنْفَانِ: صِنْفُ الْآلَافِ وَصِنْفُ الْوَحَدَاتِ",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le cours (et le résumé) affirme que chacune des deux classes a trois rangs, puis le tableau juste en dessous (et la parenthèse du résumé) n'en montre que deux pour la classe des mille (عشرات الآلاف · آلاف). C'est vrai en général (le 3ᵉ rang, مئات الآلاف, vient au chapitre suivant), mais un élève de 9 ans lit une contradiction. J'hésite avec P1 ; rien n'est faux, d'où P2.",
+      "preuve": "cours.md l. 24 « كُلٌّ مِنْهُمَا ثَلَاثُ رُتَبٍ » vs tableau l. 28 : صنف الآلاف = عشرات الآلاف · آلاف (2 rangs). resume.md l. 4 : même phrase après une parenthèse de 2 rangs.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "نَجْمَعُ الرُّتَبَ فِي **صِنْفَيْنِ**، كُلٌّ مِنْهُمَا ثَلَاثُ رُتَبٍ، لِنَقْرَأَ الْعَدَدَ بِسُهُولَةٍ:",
+          "apres": "نَجْمَعُ الرُّتَبَ فِي **صِنْفَيْنِ** لِنَقْرَأَ الْعَدَدَ بِسُهُولَةٍ: لِصِنْفِ الْوَحَدَاتِ ثَلَاثُ رُتَبٍ، وَلِصِنْفِ الْآلَافِ هُنَا رُتْبَتَانِ (وَسَتُضَافُ إِلَيْهِ رُتْبَةٌ ثَالِثَةٌ فِي الْفَصْلِ الْقَادِمِ):"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الصِّنْفَانِ:** صِنْفُ الْآلَافِ (عَشَرَاتُ الْآلَافِ · آلَافٌ) وَصِنْفُ الْوَحَدَاتِ (مِئَاتٌ · عَشَرَاتٌ · آحَادٌ)، كُلٌّ مِنْهُمَا ثَلَاثُ رُتَبٍ.",
+          "apres": "- **الصِّنْفَانِ:** صِنْفُ الْآلَافِ (عَشَرَاتُ الْآلَافِ · آلَافٌ) وَصِنْفُ الْوَحَدَاتِ (مِئَاتٌ · عَشَرَاتٌ · آحَادٌ)."
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/02-boss.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Le diagnostic « نطق الأصفار الوسطى عشرات فيقال «ثمانون» » décrit mal l'erreur qui donne « سبعون ألفًا وثمانون » : ce ne sont pas les zéros qu'on prononce, c'est le 8 qu'on place au rang des dizaines (on lit 008 comme 080). Clé juste.",
+      "preuve": "« سبعون ألفًا وثمانون » = 70 080 : le 8 y est au rang des dizaines, alors que dans 70 008 il est au rang des unités.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "الْخَطَأُ الشَّائِعُ هُوَ نُطْقُ الْأَصْفَارِ الْوُسْطَى عَشَرَاتٍ فَيُقَالُ «ثَمَانُونَ».",
+        "apres": "الْخَطَأُ الشَّائِعُ هُوَ وَضْعُ الرَّقْمِ 8 فِي رُتْبَةِ الْعَشَرَاتِ فَيُقَالُ «ثَمَانُونَ» (أَيْ 70 080)."
+      }
+    },
+    {
+      "lieu": "cours.md § 🏰 رُتْبَةٌ جَدِيدَةٌ: عَشَرَاتُ الْآلَافِ",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "« كُلُّ 10 آلَافٍ تُسَاوِي عَشَرَةَ آلَافٍ وَاحِدَةً » est tautologique à l'oreille (« dix mille = une dizaine de mille » dit avec le même mot) ; la parenthèse sauve le sens.",
+      "preuve": "Lecture à voix haute : « كلّ عشرة آلاف تساوي عشرة آلاف واحدة ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "- كُلُّ **10 آلَافٍ** تُسَاوِي **عَشَرَةَ آلَافٍ وَاحِدَةً** (وَحْدَةً وَاحِدَةً مِنَ الرُّتْبَةِ الْجَدِيدَةِ).",
+        "apres": "- كُلُّ **10 آلَافٍ** تُكَوِّنُ **وَحْدَةً وَاحِدَةً مِنْ رُتْبَةِ عَشَرَاتِ الْآلَافِ**: 10 × 1 000 = 10 000."
+      }
+    }
+  ],
+  "verdict": "Clés et explications justes (43/43, chaque diagnostic de distracteur recalculé) ; un P1 : la méthode du plus grand / plus petit nombre formé avec des chiffres donnés, testée en défi, n'est pas enseignée."
+}

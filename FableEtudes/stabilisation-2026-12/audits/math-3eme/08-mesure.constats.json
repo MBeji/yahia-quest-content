@@ -1,0 +1,152 @@
+{
+  "matiere": "math-3eme",
+  "chapitre": "08-mesure",
+  "questions_auditees": 43,
+  "desaccords": 1,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "FAUX : « الشَّهْرُ = 30 أَوْ 31 يَوْمًا » (février) et année à 365 jours sans la bissextile (P0) ; « la seconde est la plus petite unité » (P1). Justes : 1 د = 1000 مليم, exemple du rendu 7 − 6 = 1, table des longueurs, 5 cm = 50 mm, 3 m = 300 cm, 250 cm = 2 m 50 cm, 2 km = 2000 m, ساعة وربع = 75 min, ordre des jours.",
+    "teste_donc_enseigne": "ok — les questions de montant mixte (06#8 : 6 د 500 مليم) et de demi-dinar s'appuient sur 1 د = 1000 مليم, enseigné",
+    "clarte_pour_l_age": "ok — exemples de la vie courante (achat, ruban, bouteilles, horaires de classe)",
+    "fidelite_fiche": "écarts : nombre de jours des mois (28/29-30-31) et année bissextile exigés par la fiche et faux/absents (P0) ; division utilisée pour les conversions alors qu'elle est hors programme (P1) ; les masses (« الكتل : lecture simple ») de la fiche ne sont pas traitées (lacune de couverture, hors de mon axe)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🗓️ الْيَوْمُ وَالْأُسْبُوعُ وَالشَّهْرُ وَالسَّنَةُ",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "La table affirme « الشَّهْرُ = 30 أَوْ 31 يَوْمًا » : faux pour février (28 ou 29 jours). Elle affirme aussi « السَّنَةُ = 12 شَهْرًا = 365 يَوْمًا » sans l'année bissextile (366 jours). La fiche officielle demande précisément « عدد أيّام كلّ شهر : 28/29-30-31 » et « السنة الكبيسة ». Le résumé reprend l'année à 365 jours.",
+      "preuve": "Calendrier : فيفري = 28 jours (29 les années bissextiles) ; 7 mois de 31, 4 de 30, 1 de 28/29 ⇒ 365 ou 366 jours. Fiche 3eme-base/maths.md, thème الزّمن : « الشّهر (أسماء الأشهر، عدد أيّام كلّ شهر : 28/29-30-31) و السّنة (عدد أيّامها ; السنة الكبيسة « 29 يومًا مرّة كلّ 4 سنوات », p.243) ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| الشَّهْرُ   | 30 أَوْ 31 يَوْمًا (تَقْرِيبًا 4 أَسَابِيعَ) |",
+          "apres": "| الشَّهْرُ   | 30 أَوْ 31 يَوْمًا، وَشَهْرُ فِيفْرِي 28 أَوْ 29 يَوْمًا (تَقْرِيبًا 4 أَسَابِيعَ) |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "| السَّنَةُ   | 12 شَهْرًا = 365 يَوْمًا              |",
+          "apres": "| السَّنَةُ   | 12 شَهْرًا = 365 يَوْمًا (وَ 366 يَوْمًا فِي السَّنَةِ الْكَبِيسَةِ، مَرَّةً كُلَّ 4 سَنَوَاتٍ) |"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "السَّنَةُ = 12 شَهْرًا = 365 يَوْمًا.",
+          "apres": "السَّنَةُ = 12 شَهْرًا = 365 يَوْمًا (366 فِي السَّنَةِ الْكَبِيسَةِ)؛ الشَّهْرُ 30 أَوْ 31 يَوْمًا، وَفِيفْرِي 28 أَوْ 29."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic « الْخَطَأُ الشَّائِعُ: الطَّرْحُ 100 − 35 دُونَ تَحْوِيلِ الْمِتْرِ إِلَى 100 cm » désigne comme erreur le calcul juste (100 − 35 = 65 = la clé) ; il ne produit aucun distracteur. L'élève lit que la bonne démarche est fautive.",
+      "preuve": "100 − 35 = 65 = clé a. Distracteurs : 35 = la partie coupée ; 135 = 100 + 35 (addition au lieu de soustraction) ; 95 = 100 − 5 (on ne retire que les unités). Aucun ne vient de « 100 − 35 ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نُحَوِّلُ أَوَّلًا: 1 m = 100 cm، ثُمَّ 100 − 35 = 65. إِذَنِ الْبَقِيَّةُ 65 cm. ✓ الْخَطَأُ الشَّائِعُ: الطَّرْحُ 100 − 35 دُونَ تَحْوِيلِ الْمِتْرِ إِلَى 100 cm.",
+        "apres": "نُحَوِّلُ أَوَّلًا: 1 m = 100 cm، ثُمَّ 100 − 35 = 65. إِذَنِ الْبَقِيَّةُ 65 cm. ✓ الْخَطَأُ الشَّائِعُ: جَمْعُ 100 وَ 35 (فَنَجِدُ 135 cm) بَدَلَ الطَّرْحِ، أَوِ الْخَلْطُ بَيْنَ الْبَاقِي وَالْجُزْءِ الْمَقْطُوعِ (35 cm)."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#2",
+      "gravite": "P1",
+      "categorie": "ambigue",
+      "constat": "« كَيْفَ نُؤَدِّيهِ بِقِطْعَةٍ وَوَرَقَةٍ؟ » impose une pièce et un billet, soit deux éléments. Aucune option ne convient : a (10 د), b (4 d) et c (7 d) ne font pas 8 d ; la clé d (5 د + 2 د + 1 د) fait bien 8 d mais avec trois éléments ; et une pièce plus un billet de 5 d ne peuvent faire 8 d qu'avec une pièce de 3 d, qui n'existe pas (le cours cite 1, 2 et 5 d). L'explication ignore la contrainte. Doute P0/P1 : la clé contredit l'énoncé, mais c'est l'énoncé qu'il faut corriger.",
+      "preuve": "Sommes : a = 10, b = 4, c = 7, d = 8. Nombre d'éléments de d = 3 ≠ 2. Cours : « الْقِطَعِ النَّقْدِيَّةِ (1 د، 2 د، 5 د) وَ… الْوَرَقَةِ الْمَالِيَّةِ (5 د) » ⇒ billet 5 d + pièce x = 8 ⇒ x = 3 d, inexistant. Auditeur à l'aveugle : null.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "ثَمَنُ لُعْبَةٍ 8 د. كَيْفَ نُؤَدِّيهِ بِقِطْعَةٍ وَوَرَقَةٍ؟",
+        "apres": "ثَمَنُ لُعْبَةٍ 8 د. كَيْفَ نُؤَدِّيهِ بِالضَّبْطِ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⏰ الزَّمَنُ: السَّاعَةُ وَالدَّقِيقَةُ وَالثَّانِيَةُ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "Règle absolue fausse : « وَالثَّانِيَةُ هِيَ أَصْغَرُ وَحْدَةٍ نَقِيسُ بِهَا الزَّمَنَ » — il existe des unités plus petites (dixième, centième de seconde, utilisés au chronomètre sportif). Simplification que l'élève retiendra comme vraie. Doute P0/P1 : rien ne la teste.",
+      "preuve": "Le chronométrage sportif affiche couramment les centièmes de seconde ; la seconde n'est pas la plus petite unité de temps.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وَالثَّانِيَةُ هِيَ أَصْغَرُ وَحْدَةٍ نَقِيسُ بِهَا الزَّمَنَ الْقَصِيرَ.",
+        "apres": "وَالثَّانِيَةُ وَحْدَةٌ صَغِيرَةٌ نَقِيسُ بِهَا الْأَزْمِنَةَ الْقَصِيرَةَ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧮 كَيْفَ نُحَوِّلُ بَيْنَ الْوَحَدَاتِ؟",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le cours et trois explications convertissent « du petit au grand » par la division (« نَقْسِمُ »، « 250 ÷ 100 »، « 400 ÷ 100 »، « 60 ÷ 2 »، « 1000 ÷ 2 »), que la fiche exclut de la 3ᵉ. Le chapitre lui-même montre la voie du programme : 02-boss#4 et 04-defi#4 décomposent (« 250 cm = 200 cm + 50 cm، وَ 200 cm = 2 m »). Correction : remplacer la règle de division par la décomposition / la table de multiplication. Doute : la règle « on divise » est usuelle ; je classe P1 et non P0.",
+      "preuve": "Fiche 3eme-base/maths.md l.55 : « Division (القسمة) — HORS programme de 3ème … aucune leçon de القسمة ». 400 = 4 × 100 ⇒ 400 cm = 4 m ; 30 + 30 = 60 ; 500 + 500 = 1000 : tout se fait sans division.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "الْقَاعِدَةُ الذَّهَبِيَّةُ: **مِنَ الْكَبِيرِ إِلَى الصَّغِيرِ نَضْرِبُ، وَمِنَ الصَّغِيرِ إِلَى الْكَبِيرِ نَقْسِمُ.**",
+          "apres": "الْقَاعِدَةُ الذَّهَبِيَّةُ: **مِنَ الْكَبِيرِ إِلَى الصَّغِيرِ نَضْرِبُ، وَمِنَ الصَّغِيرِ إِلَى الْكَبِيرِ نَبْحَثُ كَمْ مَرَّةً تُوجَدُ الْوَحْدَةُ الْكَبِيرَةُ فِي الْعَدَدِ.**"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- 250 cm = 250 ÷ 100 = **2 m وَ 50 cm** (مِنْ cm إِلَى m نَقْسِمُ عَلَى 100).",
+          "apres": "- 250 cm = 200 cm + 50 cm، وَ 200 cm = 2 m، إِذَنْ 250 cm = **2 m وَ 50 cm** (فِي 250 cm نَجِدُ 100 cm مَرَّتَيْنِ)."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "وَكُلَّمَا صَعِدْنَا دَرَجَةً **نَقْسِمُ عَلَى 10**.",
+          "apres": "وَكُلَّمَا صَعِدْنَا دَرَجَةً نَجْمَعُ كُلَّ **10** وَحَدَاتٍ فِي وَحْدَةٍ وَاحِدَةٍ (10 mm = 1 cm)."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "وَمِنَ الصَّغِيرِ إِلَى الْكَبِيرِ **نَقْسِمُ**",
+          "apres": "وَمِنَ الصَّغِيرِ إِلَى الْكَبِيرِ **نُفَكِّكُ** (كَمْ مَرَّةً 100 cm فِي الْعَدَدِ؟)"
+        },
+        {
+          "champ": "exercices/02-boss.json#1 explanation",
+          "avant": "مِنْ cm إِلَى m نَقْسِمُ عَلَى 100: 400 ÷ 100 = 4. إِذَنْ 400 cm = 4 m.",
+          "apres": "1 m = 100 cm، وَ 400 = 4 × 100، فَفِي 400 cm نَجِدُ 100 cm أَرْبَعَ مَرَّاتٍ. إِذَنْ 400 cm = 4 m."
+        },
+        {
+          "champ": "exercices/03-revision.json#6 explanation",
+          "avant": "السَّاعَةُ = 60 دَقِيقَةً، وَنِصْفُهَا 60 ÷ 2 = 30. إِذَنْ نِصْفُ السَّاعَةِ = 30 دَقِيقَةً.",
+          "apres": "السَّاعَةُ = 60 دَقِيقَةً، وَنِصْفُهَا 30 دَقِيقَةً لِأَنَّ 30 + 30 = 60. وَعَلَى السَّاعَةِ: الْعَقْرَبُ الْكَبِيرُ عَلَى 6."
+        },
+        {
+          "champ": "exercices/05-entrainement.json#2 explanation",
+          "avant": "الدِّينَارُ 1000 مِلِّيمٍ، وَنِصْفُهُ 1000 ÷ 2 = 500 مِلِّيمٍ. إِذَنْ نِصْفُ الدِّينَارِ = 500 مِلِّيمٍ.",
+          "apres": "الدِّينَارُ 1000 مِلِّيمٍ، وَنِصْفُهُ 500 مِلِّيمٍ لِأَنَّ 500 + 500 = 1000. إِذَنْ نِصْفُ الدِّينَارِ = 500 مِلِّيمٍ."
+        }
+      ],
+      "note": "la figure « سُلَّمُ الْأَطْوَالِ » porte aussi « نصعد ⟸ نقسم » : à aligner sur la règle retenue.",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § introduction",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« نَجْمَعُ أَرْبَعَةَ سِلَاحٍ » : le nombre 3-10 se construit avec un pluriel au génitif (« أَرْبَعَةَ أَسْلِحَةٍ ») ; « سِلَاح » est un singulier.",
+      "preuve": "العدد من 3 إلى 10 يُضاف إلى جمعٍ مجرور : أربعةُ كتبٍ، أربعةُ أسلحةٍ.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "نَجْمَعُ أَرْبَعَةَ سِلَاحٍ نَسْتَعْمِلُهَا كُلَّ يَوْمٍ",
+        "apres": "نَجْمَعُ أَرْبَعَةَ أَسْلِحَةٍ نَسْتَعْمِلُهَا كُلَّ يَوْمٍ"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#7",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Dans l'explication, « يَجِدُ 2 L وَنِصْفٌ » : complément d'objet de يَجِدُ, coordonné à un nombre à l'accusatif ⇒ « وَنِصْفًا » (comme le dit l'énoncé : « 1 L وَنِصْفًا »). L'option, autonome, peut rester au nominatif.",
+      "preuve": "مفعول به لـ«يجد» ← منصوب، والمعطوف عليه منصوب : وجدَ لترين ونصفًا.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "وَمَنْ يُضِيفُ نِصْفًا زَائِدًا يَجِدُ 2 L وَنِصْفٌ.",
+        "apres": "وَمَنْ يُضِيفُ نِصْفًا زَائِدًا يَجِدُ 2 L وَنِصْفًا."
+      },
+      "suite": "corrigé"
+    }
+  ],
+  "verdict": "42/43 clés justes, une question sans réponse conforme à son énoncé (03-revision#2) ; deux P0 : le cours donne 30 ou 31 jours à tous les mois, et une explication (04-defi#1) appelle erreur le calcul juste."
+}

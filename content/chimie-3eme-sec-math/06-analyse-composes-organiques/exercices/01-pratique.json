@@ -1,0 +1,116 @@
+{
+  "title": "⭐ Exercice : premiers relevés du laboratoire",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Deux hydrocarbures différents ont chacun 5 atomes de carbone par molécule. On brûle complètement une mole de chacun. Que peut-on affirmer à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils sont isomères, car ils ont autant d'atomes de carbone",
+          "misconceptionTag": "phys.anorg.isomeres-meme-nombre-carbone"
+        },
+        {
+          "id": "b",
+          "text": "Ils donnent la même masse de dioxyde de carbone"
+        },
+        {
+          "id": "c",
+          "text": "Ils donnent la même masse de vapeur d'eau"
+        },
+        {
+          "id": "d",
+          "text": "Ils consomment le même volume de dioxygène"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cinq carbones par molécule donnent 5 mol de CO₂ par mole dans les deux cas. L'eau et le dioxygène dépendent aussi du nombre d'atomes H : C₅H₁₂ et C₅H₁₀ en donnent des quantités différentes, et ne sont pas isomères.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On verse de l'acide chlorhydrique sur une poudre blanche : le gaz qui se dégage trouble l'eau de chaux. Que peut-on affirmer de cette poudre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est un composé organique, puisqu'elle contient du carbone",
+          "misconceptionTag": "phys.anorg.carbone-suffit"
+        },
+        {
+          "id": "b",
+          "text": "Elle ne contient pas de carbone, puisque rien n'a brûlé"
+        },
+        {
+          "id": "c",
+          "text": "Elle contient du carbone, mais peut être minérale"
+        },
+        {
+          "id": "d",
+          "text": "Elle renferme du dioxyde de carbone déjà formé",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le trouble signale CO₂, donc l'élément carbone, qui vient de la poudre : HCl n'en contient pas. Cela ne la rend pas organique : un carbonate, minéral, réagit ainsi. Le CO₂ se forme pendant la réaction ; il n'était pas dans la poudre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La combustion complète d'une molécule de formule C₃HᵧO consomme exactement 4 molécules O₂. Que vaut y ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "x + y/4 − z/2 = 3 + y/4 − 0,5 = 4, donc y = 6 : le composé est C₃H₆O. Vérification : 1 + 8 = 9 atomes O à gauche, 6 + 3 à droite.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un composé organique contient 18,7 % d'azote en masse, et chacune de ses molécules renferme au moins un atome d'azote. Quelle est la plus petite masse molaire possible, en g·mol⁻¹ ? Donnée : M(N) = 14 g·mol⁻¹. Arrondir à l'unité.",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0.5,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Une mole contient au moins 14 g d'azote, qui représentent 18,7 % de M : M ≥ 14 × 100 / 18,7 = 75 g·mol⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pendant la pyrolyse de la sciure de bois, le gaz sorti du tube effilé produit une détonation au contact d'une allumette. Quel gaz l'explique, et quel élément du bois révèle-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le dioxyde de carbone, qui révèle le carbone",
+          "misconceptionTag": "phys.anorg.pyrolyse-combustion-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Le diazote, qui révèle l'azote"
+        },
+        {
+          "id": "c",
+          "text": "Le dioxygène, qui révèle l'oxygène",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
+        },
+        {
+          "id": "d",
+          "text": "Le dihydrogène, qui révèle l'hydrogène"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le dihydrogène détone quand on l'enflamme : la pyrolyse l'a libéré du bois, qui contient donc l'élément hydrogène. Ni CO₂ ni N₂ ne s'enflamment ; O₂ entretient une flamme, mais n'est pas le gaz inflammable que libère le bois.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le modèle moléculaire de CH₃–CH=CH–C≡CH, combien d'atomes de carbone ont une géométrie plane ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Seuls les deux carbones de la double liaison sont plans. Le carbone de CH₃ est tétraédrique, les deux carbones de la triple liaison sont linéaires. Il y en a donc 2.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le pH ne ment pas, il faut savoir le lire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "La solution d'un monoacide a pour concentration C = 10⁻³ mol·L⁻¹ à 25 °C. Lequel de ces pH est IMPOSSIBLE pour cette solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5"
+        },
+        {
+          "id": "b",
+          "text": "3,0"
+        },
+        {
+          "id": "c",
+          "text": "3,7"
+        },
+        {
+          "id": "d",
+          "text": "4,4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une molécule de monoacide donne au plus un ion H₃O⁺, donc [H₃O⁺] ≤ C = 10⁻³ mol·L⁻¹, soit pH ≥ 3. Un pH de 2,5 donnerait [H₃O⁺] = 10⁻²·⁵ mol·L⁻¹, plus grande que C : c'est impossible ✓. Le pH 3,0 est celui d'un acide fort ([H₃O⁺] = C) ; 3,7 et 4,4 sont ceux d'acides faibles, plus ou moins ionisés ([H₃O⁺] < C).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 1,62 g d'un gaz HX, monoacide fort, dans l'eau pour obtenir 5,0 L de solution. Le pH de cette solution vaut 2,4 à 25 °C. On donne 10⁰·⁶ ≈ 4. Quelle est la masse molaire de HX, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 81,
+        "tolerance": 1,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "[H₃O⁺] = 10⁻²·⁴ = 10⁰·⁶ × 10⁻³ ≈ 4 × 10⁻³ mol·L⁻¹. HX étant un acide fort, son ionisation est totale : C = [H₃O⁺] = 4 × 10⁻³ mol·L⁻¹. Alors n = C × V = 4 × 10⁻³ × 5,0 = 2,0 × 10⁻² mol, et M = m / n = 1,62 / 0,020 = 81 g·mol⁻¹ ✓ : c'est le bromure d'hydrogène HBr (1 + 80). Le piège : arrondir 10⁻²·⁴ à 10⁻², ce qui donne n = 5,0 × 10⁻² mol et une masse molaire de 32,4 g·mol⁻¹, sans aucun acide connu derrière.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque solution, à 25 °C, à la nature de son soluté.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Monoacide, C = 10⁻³ mol·L⁻¹, pH = 3"
+        },
+        {
+          "id": "l2",
+          "text": "Monoacide, C = 10⁻² mol·L⁻¹, pH = 3"
+        },
+        {
+          "id": "l3",
+          "text": "Monobase, C = 10⁻⁵ mol·L⁻¹, pH = 9"
+        },
+        {
+          "id": "l4",
+          "text": "Monobase, C = 10⁻² mol·L⁻¹, pH = 9"
+        },
+        {
+          "id": "r1",
+          "text": "acide faible"
+        },
+        {
+          "id": "r2",
+          "text": "base forte"
+        },
+        {
+          "id": "r3",
+          "text": "acide fort"
+        },
+        {
+          "id": "r4",
+          "text": "base faible"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le même pH ne dit pas la même chose selon la concentration. Acides : pH 3 donne [H₃O⁺] = 10⁻³ mol·L⁻¹, égale à C = 10⁻³ (acide fort) mais plus petite que C = 10⁻² (acide faible). Bases : pH 9 donne [H₃O⁺] = 10⁻⁹, donc [OH⁻] = 10⁻⁵ mol·L⁻¹, égale à C = 10⁻⁵ (base forte) mais plus petite que C = 10⁻² (base faible).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations exactes, à 25 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une solution de soude à 10⁻² mol·L⁻¹ contient des ions H₃O⁺, à 10⁻¹² mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Une solution d'acide éthanoïque à 10⁻² mol·L⁻¹ a un pH de 2"
+        },
+        {
+          "id": "c",
+          "text": "Une solution d'ammoniac ne contient aucun ion H₃O⁺, puisqu'elle est basique"
+        },
+        {
+          "id": "d",
+          "text": "Une monobase dont la solution à 10⁻² mol·L⁻¹ a un pH de 11,6 est une base faible"
+        },
+        {
+          "id": "e",
+          "text": "Dans une solution d'acide faible à l'équilibre, l'ionisation de l'acide s'est arrêtée"
+        },
+        {
+          "id": "f",
+          "text": "Les solutions d'acide nitrique et d'acide bromhydrique à 10⁻³ mol·L⁻¹ ont le même pH"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d",
+          "f"
+        ]
+      },
+      "explanation": "Soude forte à 10⁻² : [OH⁻] = 10⁻², donc [H₃O⁺] = 10⁻¹⁴ / 10⁻² = 10⁻¹² mol·L⁻¹ ✓, et toute solution basique contient des ions H₃O⁺, ammoniac compris. Une base forte à 10⁻² donnerait pH 12 : un pH de 11,6 signe [OH⁻] < C, base faible ✓. HNO₃ et HBr sont deux acides forts : à 10⁻³, [H₃O⁺] = C pour chacun et pH = 3 ✓. L'acide éthanoïque est faible : à 10⁻², [H₃O⁺] < C et son pH dépasse 2 (3,4). À l'équilibre, l'ionisation et la réaction inverse continuent avec la même rapidité : l'équilibre est dynamique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, une solution d'acide éthanoïque à 5 × 10⁻² mol·L⁻¹ a un pH de 3,0, et une solution d'acide nitrique à 5 × 10⁻⁴ mol·L⁻¹ un pH de 3,3. On donne 10⁰·⁷ ≈ 5. Lequel de ces deux acides est le plus fort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide éthanoïque, car sa solution a le pH le plus petit",
+          "misconceptionTag": "phys.elyt.force-comparee-concentrations-differentes"
+        },
+        {
+          "id": "b",
+          "text": "L'acide éthanoïque, car sa solution est la plus concentrée",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
+        },
+        {
+          "id": "c",
+          "text": "Aucun des deux : on ne compare deux acides qu'à concentrations égales"
+        },
+        {
+          "id": "d",
+          "text": "L'acide nitrique, car il est fort et l'acide éthanoïque faible"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les concentrations diffèrent : on classe donc chaque acide par le critère. Acide nitrique : [H₃O⁺] = 10⁻³·³ = 10⁰·⁷ × 10⁻⁴ ≈ 5 × 10⁻⁴ mol·L⁻¹ = C, ionisation totale, acide fort. Acide éthanoïque : [H₃O⁺] = 10⁻³ mol·L⁻¹, plus petite que C = 5 × 10⁻² mol·L⁻¹, ionisation partielle, acide faible. Un acide fort est plus fort que tout acide faible : c'est l'acide nitrique ✓. Le pH plus petit de l'acide éthanoïque vient de sa concentration cent fois plus grande, pas de sa force ; la règle « concentrations égales » ne vaut que pour comparer les pH.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La solution d'un monoacide faible AH, de concentration 10⁻² mol·L⁻¹, a un pH de 3,1 à 25 °C. Quelle concentration, en mmol·L⁻¹, doit avoir une solution d'acide chlorhydrique pour avoir le même pH ? On donne 10⁰·⁹ ≈ 8.",
+      "answerKey": {
+        "value": 0.8,
+        "tolerance": 0.03,
+        "unit": "mmol·L⁻¹"
+      },
+      "explanation": "Même pH, même molarité en ions H₃O⁺ : [H₃O⁺] = 10⁻³·¹ = 10⁰·⁹ × 10⁻⁴ ≈ 8 × 10⁻⁴ mol·L⁻¹. HCl étant un acide fort, sa concentration est égale à cette molarité : C = 8 × 10⁻⁴ mol·L⁻¹, soit 0,8 mmol·L⁻¹ ✓, plus de dix fois moins que la solution d'acide faible. Le piège : répondre 10 mmol·L⁻¹, comme si deux solutions de même pH avaient forcément la même concentration ; c'est oublier que AH ne s'ionise qu'en partie.",
+      "difficulty": 3
+    }
+  ]
+}

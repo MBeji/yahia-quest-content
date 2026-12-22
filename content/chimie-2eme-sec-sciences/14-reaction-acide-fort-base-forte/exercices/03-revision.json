@@ -1,0 +1,184 @@
+{
+  "title": "⭐⭐ Révision (type examen) : du mélange au dosage",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un élève affirme : « Quand on verse de la potasse dans de l'acide nitrique, ce sont les ions NO₃⁻ de l'acide et les ions K⁺ de la potasse qui réagissent. » Qu'en penses-tu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : NO₃⁻ et K⁺ sont spectateurs, ce sont H₃O⁺ et OH⁻ qui réagissent"
+        },
+        {
+          "id": "b",
+          "text": "Faux : ce sont les ions NO₃⁻ et les ions OH⁻ qui réagissent ensemble",
+          "misconceptionTag": "phys.acid.anion-responsable-acidite"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : ces deux ions forment le nitrate de potassium dans la solution",
+          "misconceptionTag": "phys.dos.anion-cation-reagissent"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : sans cette réaction, la température du mélange ne monterait pas",
+          "misconceptionTag": "phys.dos.anion-cation-reagissent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La réaction d'un acide fort avec une base forte s'écrit H₃O⁺ + OH⁻ → 2 H₂O ✓ ; c'est elle qui est exothermique. Les ions NO₃⁻ et K⁺ restent en solution sans changement : ce sont des ions spectateurs, et le nitrate de potassium solide n'apparaît qu'après évaporation de l'eau. L'ion NO₃⁻ ne réagit pas non plus avec OH⁻.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dose une solution de soude en y versant de l'acide chlorhydrique. Comment varie le pH du mélange pendant l'ajout d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il augmente, car les ions OH⁻ de la soude sont consommés",
+          "misconceptionTag": "phys.ph.consommation-ions-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il augmente, car on ajoute des ions Cl⁻ dans le mélange"
+        },
+        {
+          "id": "c",
+          "text": "Il diminue, car les ions OH⁻ de la soude sont consommés"
+        },
+        {
+          "id": "d",
+          "text": "Il reste voisin de 7, car chaque goutte d'acide est neutralisée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les ions H₃O⁺ versés consomment les ions OH⁻ de la soude : [OH⁻] diminue, [H₃O⁺] augmente puisque leur produit reste 10⁻¹⁴, et le pH diminue ✓, lentement d'abord, puis brusquement autour de l'équivalence. Les ions Cl⁻ sont spectateurs, et le pH ne reste pas voisin de 7 : la soude reste en excès jusqu'à l'équivalence, le mélange est basique.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque mélange à sa nature, à 25 °C.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "10 cm³ d'acide chlorhydrique à 0,1 mol·L⁻¹ et 20 cm³ de soude à 0,05 mol·L⁻¹"
+        },
+        {
+          "id": "l2",
+          "text": "20 cm³ d'acide chlorhydrique à 0,05 mol·L⁻¹ et 10 cm³ de soude à 0,05 mol·L⁻¹"
+        },
+        {
+          "id": "l3",
+          "text": "10 cm³ d'acide chlorhydrique à 0,2 mol·L⁻¹ et 30 cm³ de soude à 0,1 mol·L⁻¹"
+        },
+        {
+          "id": "r1",
+          "text": "Mélange acide"
+        },
+        {
+          "id": "r2",
+          "text": "Mélange neutre"
+        },
+        {
+          "id": "r3",
+          "text": "Mélange basique"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r1"],
+          ["l3", "r3"]
+        ]
+      },
+      "explanation": "On compare les quantités d'ions. Premier mélange : 1,0 × 10⁻³ mol d'ions H₃O⁺ et 1,0 × 10⁻³ mol d'ions OH⁻, c'est l'équivalence, mélange neutre, malgré des concentrations différentes. Deuxième : 1,0 × 10⁻³ mol contre 5,0 × 10⁻⁴ mol, les ions H₃O⁺ sont en excès, mélange acide. Troisième : 2,0 × 10⁻³ mol contre 3,0 × 10⁻³ mol, les ions OH⁻ sont en excès, mélange basique, bien que l'acide soit le plus concentré.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 25 cm³ d'une solution de soude par de l'acide nitrique à 0,04 mol·L⁻¹ : l'équivalence est atteinte pour V_AE = 15 cm³. Quelle masse d'hydroxyde de sodium la prise d'essai contenait-elle, en mg ? On donne M(NaOH) = 40 g·mol⁻¹.",
+      "answerKey": {
+        "value": 24,
+        "tolerance": 0.5,
+        "unit": "mg"
+      },
+      "explanation": "L'acide versé a apporté n(H₃O⁺) = 0,04 × 0,015 = 6,0 × 10⁻⁴ mol ; à l'équivalence, la prise d'essai contenait autant d'ions OH⁻, donc 6,0 × 10⁻⁴ mol de NaOH, totalement dissocié. m = n × M = 6,0 × 10⁻⁴ × 40 = 0,024 g = 24 mg ✓. Le piège : multiplier la concentration de l'acide par les 25 cm³ de la prise d'essai, au lieu du volume d'acide versé.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les affirmations exactes sur le dosage d'une solution d'acide chlorhydrique par une solution de soude, en présence de BBT.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une goutte de soude en excès suffit à faire passer le mélange du vert au bleu"
+        },
+        {
+          "id": "b",
+          "text": "La relation C_A × V_A = C_B × V_BE ne s'applique qu'à un monoacide et une monobase"
+        },
+        {
+          "id": "c",
+          "text": "La température du mélange baisse pendant l'ajout de la soude"
+        },
+        {
+          "id": "d",
+          "text": "Le mélange obtenu à l'équivalence est de l'eau pure"
+        },
+        {
+          "id": "e",
+          "text": "Un acide se dose par une base, mais une base ne peut pas se doser par un acide"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Autour de l'équivalence, plus rien ne consomme les ions OH⁻ d'une goutte en excès : le mélange devient basique et vire au bleu. La relation C_A × V_A = C_B × V_BE suppose un ion H₃O⁺ ou OH⁻ par entité dissoute, donc un monoacide et une monobase. En revanche la réaction est exothermique, la température monte ; le mélange à l'équivalence contient les ions spectateurs Na⁺ et Cl⁻ ; et une base se dose très bien par un acide, avec C_B × V_B = C_A × V_AE.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose deux fois la même prise d'essai d'acide chlorhydrique. Avec de la soude à 0,1 mol·L⁻¹, l'équivalence est atteinte pour V_BE = 16 cm³. Quel volume faudra-t-il avec une soude à 0,2 mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32 cm³",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "16 cm³"
+        },
+        {
+          "id": "c",
+          "text": "8 cm³"
+        },
+        {
+          "id": "d",
+          "text": "1,6 cm³"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La prise d'essai contient toujours la même quantité d'ions H₃O⁺, qu'il faut neutraliser par la même quantité d'ions OH⁻ : C_B × V_BE reste égal à 0,1 × 16 × 10⁻³ = 1,6 × 10⁻³ mol. Avec une soude deux fois plus concentrée, il faut deux fois moins de volume : V_BE = 1,6 × 10⁻³ / 0,2 = 8 × 10⁻³ L = 8 cm³ ✓. Le piège : croire qu'une soude plus concentrée demande plus de volume (32 cm³), que le volume ne dépend que de l'acide (16 cm³), ou s'arrêter à 0,1 × 16 = 1,6, qui n'est pas un volume.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Au cours d'un dosage, comment appelle-t-on le moment où les ions OH⁻ versés ont exactement consommé tous les ions H₃O⁺ apportés par l'acide ?",
+      "answerKey": {
+        "text": "équivalence"
+      },
+      "acceptedAnswers": [
+        "point d'équivalence",
+        "équivalence acido-basique",
+        "équivalence acide base",
+        "point d'équivalence acido-basique",
+        "point d'équivalence acide base"
+      ],
+      "explanation": "C'est le nom donné au point où n(H₃O⁺) fournis par l'acide est égal à n(OH⁻) fournis par la base ; pour un acide fort et une base forte, le mélange y est neutre, de pH 7 à 25 °C. Le virage, lui, est le changement de teinte de l'indicateur qui permet de le repérer.",
+      "difficulty": 2
+    }
+  ]
+}

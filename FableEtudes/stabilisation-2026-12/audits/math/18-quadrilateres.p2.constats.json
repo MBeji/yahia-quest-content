@@ -1,0 +1,68 @@
+{
+  "matiere": "math",
+  "chapitre": "18-quadrilateres",
+  "tranche": "2/3 (exercices/16 à 31)",
+  "questions_auditees": 123,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok pour ce que testent les questions de la tranche (méthodes de preuve du parallélogramme, promotion rectangle / losange / carré, rapport des milieux et sa réciproque, médiane relative à l'hypoténuse et sa réciproque, médiatrice, quadrilatère des milieux, aires, calculs dans un repère : milieu, distance, symétrique par rapport à un point et à un axe). Le cours entier est jugé par un autre auditeur.",
+    "teste_donc_enseigne": "ok, avec une réserve P2. Les devoirs et examens de la tranche mobilisent aussi des notions d'autres chapitres, toutes enseignées plus tôt dans la matière : encadrements (17-ordre-et-comparaison), valeur absolue et |x| ≤ a (19-valeur-absolue), inéquations (04), Thalès et centre de gravité (08-thales), relations métriques AH × BC = AB × AC et AH² = BH × CH (09-triangle-rectangle-trigo), angles de 30°, 45° et 60° (09). Seule exception : la projection d'un point « وفق منحى » (exercices/19#4 et #5). Elle est au programme (fiche, ch. 9, p.134), mais aucun cours.md ne l'enseigne. L'énoncé la définit et admet la conservation du milieu, donc la question se résout sans elle (voir constat P2).",
+    "clarte_pour_l_age": "ok",
+    "fidelite_fiche": "ok. Tout ce que teste la tranche est dans la fiche de 9ᵉ : ch. 12 (symétries centrale et axiale, repère, aires, médiane relative à l'hypoténuse, médiatrice, cercle, Pythagore), ch. 9 (projection selon une direction), ch. 10 (Thalès, centre de gravité), ch. 11 (relations métriques), ch. 3, 5 et 7 (valeur absolue, encadrements, inéquations). Les angles en degrés (exercices/29#2 et #9) sont absents des pages 189-200 du manuel, mais ils viennent de l'examen national 2001 et du programme antérieur : rien n'est hors programme."
+  },
+  "constats": [
+    {
+      "lieu": "exercices/19-devoir-pythagore-projection-parallele-et-losange.json#4",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "La projection d'un point sur une droite selon la direction d'une autre (« مسقط … وفق منحى ») est testée en #4 et #5. Elle n'est enseignée dans aucun cours.md de la matière : grep « مسقط » et « منحى » ne trouve rien dans 12-repere-plan, 08-thales, ni ailleurs. Elle est pourtant au programme (fiche ch. 9 « التعيين في المستوي », p.134). L'énoncé donne la définition (« تذكير ») et admet la conservation du milieu (« نقبل »), donc la question reste soluble. P2 et non P1 pour cette raison : l'élève n'a pas besoin d'un savoir absent.",
+      "preuve": "grep -n 'مسقط\\|منحى' content/math/*/cours.md : aucune définition de la projection selon une direction. Les seules occurrences de « منحى » (11-vecteurs) désignent le sens d'un vecteur. La fiche 9eme-base/maths.md l.5716 : « Projeté d'un point sur une droite selon une direction — مسقط النقطة M على المستقيم D₁ وفقا لمنحى D₂ (p.134) ».",
+      "correction": {
+        "champ": "cours.md (chapitre 12-repere-plan, hors de cette tranche)",
+        "avant": "(aucune section sur la projection selon une direction)",
+        "apres": "Signalé pour la session qui reprendra 12-repere-plan : ajouter la définition du manuel (p.134) et la conservation du milieu. Rien à changer dans les questions."
+      }
+    },
+    {
+      "lieu": "exercices/16-devoir-symetries-centrales-et-aires.json#5",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'étiquette math.geo.paires-de-cotes-paralleles-mal-comptees est affichée à l'élève (ar : « عُدَّ الأزواجَ المتوازية: شبهُ المنحرف له زوجٌ واحد، ومتوازي الأضلاع له زوجان »). Elle porte sur 16#5 d, 17#5 a, 20#1 b et 22#6 d. Elle présente le trapèze comme ayant UNE seule paire de côtés parallèles. Or cours.md définit le trapèze de façon inclusive : « ضلعان متقابلان متوازيان على الأقلّ » et « وكلّ متوازي أضلاع هو **شبه منحرف** ». Pour ces quatre questions, l'erreur visée (se contenter d'une paire pour conclure au parallélogramme) est bien celle de l'étiquette. Le défaut est une incohérence de définition entre le libellé et le cours, que l'élève voit côte à côte. P2, avec un doute : la définition exclusive est la plus courante dans les manuels tunisiens. C'est l'auditeur du cours qui doit trancher.",
+      "preuve": "cours.md § 🗝️ (exemple « قراءة جدول الاحتواء », point 2) : « وكلّ متوازي أضلاع هو **شبه منحرف** » ; § 📐 définition : « رباعي له ضلعان متقابلان متوازيان على الأقلّ ». content/misconceptions.json, math.geo.paires-de-cotes-paralleles-mal-comptees, labels.ar : « شبهُ المنحرف له زوجٌ واحد ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "وكلّ متوازي أضلاع هو **شبه منحرف**",
+        "apres": "(à arbitrer par l'auditeur du cours) soit aligner le cours sur la définition exclusive (un trapèze a exactement une paire de côtés parallèles), soit garder la définition inclusive et adoucir le libellé de l'étiquette. Rien à changer dans les questions de la tranche."
+      }
+    },
+    {
+      "lieu": "exercices/20-devoir-parallelogramme-inscrit-perimetre-et-aire-maximale.json#3",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'option a (10, le demi-périmètre) porte l'étiquette math.mes.perimetre-rectangle-somme-non-doublee, dont le libellé affiché parle du rectangle (« للمستطيل طولان وعرضان »), alors que ANMP est un parallélogramme non rectangle. Le diagnostic est juste : 10 = AN + NM, la somme de deux côtés consécutifs sans doubler. Seul le mot « rectangle » est décalé. Aucune étiquette existante ne convient mieux, donc on la garde.",
+      "preuve": "AN + NM = (10 − 5x/6) + 5x/6 = 10 ; périmètre = 2 × 10 = 20 ; 10 correspond bien à l'oubli du doublement.",
+      "correction": {
+        "champ": "options.a.misconceptionTag",
+        "avant": "math.mes.perimetre-rectangle-somme-non-doublee",
+        "apres": "math.mes.perimetre-rectangle-somme-non-doublee (conservée ; à généraliser au parallélogramme si le registre accueille un jour une étiquette « deux côtés consécutifs non doublés »)"
+      }
+    },
+    {
+      "lieu": "exercices/30-examen-2005-ex4-equilateral-cercle-thales-symetrie-nature-quadrilatere.json#11",
+      "gravite": "P3",
+      "categorie": "style",
+      "constat": "L'explication appelle [CK] « القطر » et [AK] « الضلع », alors que la question ne nomme aucun quadrilatère (ACBK n'apparaît qu'en #12).",
+      "preuve": "Énoncé #11 : seuls le triangle ABC et les points E, D, I, K sont définis ; CK = 2 × CE = 6√3, ce qui confirme le distracteur 6√3.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "أو أخذ القطر [CK] = 6√3 بدل الضلع [AK].",
+        "apres": "أو أخذ القطعة [CK] = 6√3 بدل القطعة [AK]."
+      }
+    }
+  ],
+  "hors_programme": [],
+  "verification_figures": "Les 108 SVG de la tranche ont été recalculés : échelles, coordonnées, milieux, pieds de hauteurs, points d'intersection, alignements, angles droits. Toutes les figures sont conformes à leur énoncé. Exemples : 16#1 (échelle 6 px par unité, 20/21), 17 (repère à 14 px par unité, A(−2;5) → (118,34)…), 21 (26 px par unité, B(2;√6) → (118;36,3)), 25#3 (H, pied de la hauteur, en (104,88;86,16)), 30#9 (H = (CE) ∩ (BD) en (77,25;202)), 30#11 (K = 2E − C, AK = 6 cm), 31 (K(9;−3), B milieu de [CK]).",
+  "verification_distracteurs": "Chaque diagnostic « الخطأ الشائع » a été recalculé au script, ainsi que chaque étiquette misconceptionTag (libellés lus dans content/misconceptions.json). Tous les calculs nommés redonnent le distracteur annoncé, par exemple 20#5 (144 − 12x + x² → 4x − 2x²/3 ; 144 − 24x − x² → 8x), 20#6 (les trois écritures développées), 21#6 (√30, 5√6/3), 25#8 et 26#6 (conversions d'aires), 29#7 et 30#10 (rapport inversé, différences, position relative). Aucune étiquette fausse.",
+  "verdict": "Tranche saine : 123 questions résolues à l'aveugle, toutes d'accord avec la clé, aucun P0 ni P1. Les explications, les distracteurs, les étiquettes et les figures sont justes. Restent deux réserves P2 (une notion définie dans l'énoncé mais jamais enseignée dans un cours, une incohérence entre la définition du trapèze du cours et un libellé d'étiquette) et deux P3."
+}

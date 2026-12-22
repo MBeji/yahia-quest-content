@@ -1,0 +1,126 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Mouvements à plusieurs temps",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une navette part du repos d'une station avec a = 0,50 m·s⁻², puis, sans palier, freine avec a = −1,0 m·s⁻² jusqu'à s'arrêter à la station suivante, située à 600 m. Quelle est la durée du trajet, en s ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "s"
+      },
+      "explanation": "Soit V la vitesse maximale. Démarrage : V² = 2 × 0,50 × d₁, donc d₁ = V². Freinage : d₂ = V²/2. d₁ + d₂ = 600 donne V² = 400, V = 20 m·s⁻¹. Durées : 20/0,50 = 40 s et 20/1,0 = 20 s, soit 60 s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une voiture passe devant un motard arrêté, à 12 m·s⁻¹ constants. Le motard démarre 4,5 s plus tard avec a = 4,0 m·s⁻². À quelle distance de son point de départ, en m, rejoint-il la voiture ?",
+      "answerKey": {
+        "value": 162,
+        "tolerance": 1,
+        "unit": "m"
+      },
+      "explanation": "Origine des dates au passage : x_V = 12t et, pour t ≥ 4,5 s, x_M = 2 (t − 4,5)². En posant τ = t − 4,5 : 2τ² = 12τ + 54, soit τ² − 6τ − 27 = 0, donc τ = 9,0 s. La distance est 2 × 9,0² = 162 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mobile part de l'origine O à t = 0 sur un axe. Le graphe donne sa vitesse. Coche les affirmations exactes.\n<svg viewBox=\"0 0 340 160\"><title>Graphe v(t) : de 6 m/s a la date 0 jusqu a -3 m/s a 6 s, palier jusqu a 8 s, puis retour a zero a 10 s</title><line x1=\"49\" y1=\"95\" x2=\"322\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"330,95 322,98.4 322,91.6\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"151\" x2=\"55\" y2=\"15\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,7 58.4,15 51.6,15\" fill=\"#0f172a\"/><text x=\"330\" y=\"111\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"61\" y=\"11\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v (m/s)</text><line x1=\"52\" y1=\"23\" x2=\"58\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"27\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"52\" y1=\"131\" x2=\"58\" y2=\"131\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"135\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−3</text><line x1=\"155\" y1=\"92\" x2=\"155\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"155\" y=\"87\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"205\" y1=\"92\" x2=\"205\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"205\" y=\"87\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"255\" y1=\"92\" x2=\"255\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"255\" y=\"87\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"305\" y1=\"92\" x2=\"305\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"305\" y=\"87\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"205\" y1=\"95\" x2=\"205\" y2=\"131\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"255\" y1=\"95\" x2=\"255\" y2=\"131\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"131\" x2=\"205\" y2=\"131\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"55,23 205,131 255,131 305,95\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il rebrousse chemin à la date t = 4 s"
+        },
+        {
+          "id": "b",
+          "text": "Entre 4 et 6 s, le mouvement est accéléré"
+        },
+        {
+          "id": "c",
+          "text": "À t = 6 s, il est revenu à son point de départ"
+        },
+        {
+          "id": "d",
+          "text": "Entre 8 et 10 s, le mouvement est retardé"
+        },
+        {
+          "id": "e",
+          "text": "À t = 4 s, son accélération est nulle"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "v change de signe à t = 4 s : rebroussement, mais la pente reste −1,5 m·s⁻², donc a n'est pas nulle. De 4 à 6 s, v et a sont négatives (accéléré) ; de 8 à 10 s, v < 0 et a > 0 (retardé). À t = 6 s : x = 6 × 6 − 0,75 × 36 = 9 m, il n'est pas revenu en O.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux billes sont lâchées sans vitesse initiale de la même hauteur 19,6 m, la seconde 0,50 s après la première. L'action de l'air est négligeable et g = 9,8 m·s⁻². À quelle hauteur du sol est la seconde quand la première touche le sol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 m"
+        },
+        {
+          "id": "b",
+          "text": "8,6 m"
+        },
+        {
+          "id": "c",
+          "text": "11 m"
+        },
+        {
+          "id": "d",
+          "text": "18 m"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Première bille : 4,9 t² = 19,6 donne t = 2,0 s. La seconde tombe alors depuis 1,5 s et a descendu 4,9 × 1,5² ≈ 11,0 m : elle est à 19,6 − 11,0 = 8,6 m du sol. L'écart entre les deux billes n'est pas constant.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile en mouvement uniformément varié est à x = 4,0 m à t = 0 et à x = 16 m à t = 2,0 s. Il rebrousse chemin à t = 5,0 s. Quelle est la valeur algébrique de son accélération, en m·s⁻² ?",
+      "answerKey": {
+        "value": -1.5,
+        "tolerance": 0.02,
+        "unit": "m·s⁻²"
+      },
+      "explanation": "Rebrousser chemin à 5,0 s : v = a × 5,0 + v₀ = 0, donc v₀ = −5a. Puis x(2) = 2a + 2v₀ + 4 = 16, soit 2a − 10a = 12 et a = −1,5 m·s⁻² (v₀ = 7,5 m·s⁻¹).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur une route droite, deux voitures roulent l'une derrière l'autre à 20 m·s⁻¹. Celle de devant freine avec a = −5,0 m·s⁻². Celle de derrière freine 1,0 s plus tard, avec a = −4,0 m·s⁻². Quel écart initial minimal évite le choc ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m"
+        },
+        {
+          "id": "b",
+          "text": "20 m"
+        },
+        {
+          "id": "c",
+          "text": "30 m"
+        },
+        {
+          "id": "d",
+          "text": "70 m"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Voiture de devant : distance d'arrêt 20²/(2 × 5,0) = 40 m. Celle de derrière : 20 × 1,0 = 20 m à vitesse constante, puis 20²/(2 × 4,0) = 50 m, soit 70 m. Comme elle reste la plus rapide jusqu'à l'arrêt, l'écart minimal est 70 − 40 = 30 m.",
+      "difficulty": 3
+    }
+  ]
+}

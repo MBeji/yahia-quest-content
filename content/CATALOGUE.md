@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**112 subjects · 1157 chapters · 6268 exercises · 6 themes · 0 stub(s)**
+**121 subjects · 1227 chapters · 6560 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -64,15 +64,23 @@
 | `math-2eme` | الرياضيات | 2eme-base | ar | 9 | 49 | 9 |
 | `eveil-scientifique-2eme` | الإيقاظ العلمي | 2eme-base | ar | 10 | 50 | 10 |
 | `education-islamique-2eme` | التربية الإسلامية | 2eme-base | ar | 8 | 40 | 8 |
+| `chimie-2eme-sec-info` | Chimie | 2eme-sec-info | fr | 9 | 36 | 9 |
 | `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 5 | 15 | 5 |
+| `chimie-2eme-sec-sciences` | Chimie | 2eme-sec-sciences | fr | 18 | 72 | 18 |
 | `math-3eme` | الرياضيات | 3eme-base | ar | 8 | 48 | 8 |
 | `eveil-scientifique-3eme` | الإيقاظ العلمي | 3eme-base | ar | 8 | 40 | 8 |
 | `arabic-3eme` | اللغة العربية | 3eme-base | ar | 8 | 40 | 8 |
 | `education-islamique-3eme` | التربية الإسلامية | 3eme-base | ar | 8 | 40 | 8 |
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
+| `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 9 | 36 | 9 |
+| `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 3 | 12 | 3 |
+| `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 9 | 36 | 9 |
+| `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 7 | 28 | 7 |
 | `svt-3eme-sec-sciences-exp` | Sciences de la Vie et de la Terre | 3eme-sec-sciences-exp | fr | 17 | 68 | 17 |
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |
+| `physique-3eme-sec-techniques` | Physique | 3eme-sec-techniques | fr | 3 | 12 | 3 |
+| `chimie-3eme-sec-techniques` | Chimie | 3eme-sec-techniques | fr | 9 | 36 | 9 |
 | `arabic-4eme` | اللغة العربية | 4eme-base | ar | 8 | 40 | 8 |
 | `math-4eme` | الرياضيات | 4eme-base | ar | 18 | 106 | 18 |
 | `eveil-scientifique-4eme` | الإيقاظ العلمي | 4eme-base | ar | 8 | 40 | 8 |
@@ -120,6 +128,7 @@
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 52 | 13 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 36 | 9 |
+| `chimie-bac-techniques` | Chimie | bac-techniques | fr | 3 | 24 | 3 |
 | `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 100 | 25 |
 
 ## education-islamique

@@ -1,0 +1,139 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le tisseur de macromolécules",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le manuel écrit aussi la polymérisation de l'éthène avec les bouts de la chaîne :\nn H₂C=CH₂ → H₃C–CH₂–(CH₂–CH₂)ₙ₋₂–CH=CH₂\nPour n = 1 000, combien d'atomes d'hydrogène compte cette macromolécule ?",
+      "answerKey": {
+        "value": 4000,
+        "unit": "atomes"
+      },
+      "explanation": "La parenthèse contient n − 2 = 998 motifs de 4 H, soit 3 992 H ; le bout H₃C–CH₂– en apporte 5 et le bout –CH=CH₂ en apporte 3. Total : 5 + 3992 + 3 = 4000 atomes d'hydrogène ✓, autant que dans 1 000 molécules C₂H₄ (4 × 1 000). Le piège courant est d'oublier les bouts de chaîne et de répondre 3 992 : l'équation ne serait plus équilibrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les pots de yaourt en polystyrène sont faits de macromolécules de masse molaire moyenne 208 kg·mol⁻¹. Combien de molécules de styrène C₆H₅–CH=CH₂ se sont additionnées, en moyenne, pour former l'une d'elles ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "1 962"
+        },
+        {
+          "id": "c",
+          "text": "2 000"
+        },
+        {
+          "id": "d",
+          "text": "16 000",
+          "misconceptionTag": "phys.poly.indice-masse-motif-fausse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On convertit d'abord : 208 kg·mol⁻¹ = 208 000 g·mol⁻¹. Le styrène C₆H₅–CH=CH₂ a pour formule brute C₈H₈ : M = 8 × 12 + 8 × 1 = 104 g·mol⁻¹. Donc n = 208 000 / 104 = 2 000 ✓. Le piège courant est de diviser 208 par 104 sans convertir, ce qui donne 2 ; compter C₈H₁₀ (106 g·mol⁻¹) donne environ 1 962, et diviser par la masse d'un groupe CH (13 g·mol⁻¹) donne 16 000.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un polymère (A) est obtenu par polymérisation d'un éthène (B). Sa masse molaire vaut 140 000 g·mol⁻¹ et son degré de polymérisation 2 500. Quelle est la formule brute de (B) ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂H₄"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₆",
+          "misconceptionTag": "phys.hc.formule-famille-confondue"
+        },
+        {
+          "id": "c",
+          "text": "C₄H₈"
+        },
+        {
+          "id": "d",
+          "text": "C₄H₁₀",
+          "misconceptionTag": "phys.hc.formule-famille-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M(B) = 140 000 / 2 500 = 56 g·mol⁻¹. (B) est un éthène CₓH₂ₓ, de masse molaire 14x : 14x = 56, donc x = 4 et (B) est C₄H₈ ✓. C₄H₁₀ est la formule d'un alcane, qui ne peut pas se polymériser, et C₄H₆ celle d'un éthyne ; C₂H₄, de masse 28 g·mol⁻¹, donnerait un indice de 5 000 et non de 2 500.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On polymérise du chlorure de vinyle H₂C=CHCl ; le polymère obtenu a pour indice de polymérisation 1 400. Quelle est sa masse molaire, en kg·mol⁻¹ ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 87.5,
+        "tolerance": 0.1,
+        "unit": "kg·mol⁻¹"
+      },
+      "explanation": "Le motif –CH₂–CHCl– pèse autant que le monomère C₂H₃Cl : M = 2 × 12 + 3 × 1 + 35,5 = 62,5 g·mol⁻¹. Donc M(PVC) = 1 400 × 62,5 = 87 500 g·mol⁻¹ = 87,5 kg·mol⁻¹ ✓. Le piège courant est d'oublier la conversion finale et de répondre 87 500, ou de compter le chlore comme 71 g·mol⁻¹, alors que le monomère n'en porte qu'un atome.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un polymère d'addition a pour motif –CH₂–CCl₂–. Quel est son monomère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂C=CCl₂"
+        },
+        {
+          "id": "b",
+          "text": "ClHC=CHCl"
+        },
+        {
+          "id": "c",
+          "text": "H₂C=CHCl"
+        },
+        {
+          "id": "d",
+          "text": "H₃C–CHCl₂",
+          "misconceptionTag": "phys.poly.monomere-sature"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour retrouver le monomère, on reforme la double liaison entre les deux carbones de la chaîne du motif, chacun gardant ses atomes : le carbone qui porte deux H et celui qui porte deux Cl donnent H₂C=CCl₂ ✓. Déplacer un chlore sur l'autre carbone donne un autre monomère, H₂C=CHCl n'a qu'un chlore, et H₃C–CHCl₂, saturé, ne peut pas se polymériser.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On polymérise du propène H₂C=CH–CH₃. Coche toutes les affirmations exactes sur le polymère obtenu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque motif contient trois atomes de carbone."
+        },
+        {
+          "id": "b",
+          "text": "La chaîne principale compte trois atomes de carbone par motif."
+        },
+        {
+          "id": "c",
+          "text": "Sa masse molaire vaut n × 42 g·mol⁻¹, n étant l'indice de polymérisation."
+        },
+        {
+          "id": "d",
+          "text": "Chaque motif contient encore une double liaison C=C."
+        },
+        {
+          "id": "e",
+          "text": "Un motif a la même formule brute que le monomère, C₃H₆."
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Le motif est –CH₂–CH(CH₃)– : il contient trois carbones et la formule brute C₃H₆ du propène, donc chaque motif pèse 42 g·mol⁻¹ et M = n × 42 g·mol⁻¹ ✓. Mais seuls deux de ces carbones sont dans la chaîne principale, le troisième étant le CH₃ en branchement, et la double liaison s'est ouverte : le motif n'en contient plus.",
+      "difficulty": 3
+    }
+  ]
+}

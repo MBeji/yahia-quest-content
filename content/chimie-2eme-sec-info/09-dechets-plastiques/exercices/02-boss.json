@@ -1,0 +1,195 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de la décharge",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Dans une décharge non contrôlée, remettre ces faits dans l'ordre où ils s'enchaînent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du méthane reste piégé et forme une poche"
+        },
+        {
+          "id": "b",
+          "text": "Des films plastiques imperméables recouvrent des ordures"
+        },
+        {
+          "id": "c",
+          "text": "Des gaz toxiques venus des plastiques se répandent"
+        },
+        {
+          "id": "d",
+          "text": "Les plastiques brûlent sans aucun contrôle"
+        },
+        {
+          "id": "e",
+          "text": "La poche de méthane prend feu"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "a", "e", "d", "c"]
+      },
+      "explanation": "La couche imperméable retient le gaz, qui s'accumule puis peut s'enflammer. Le feu atteint les plastiques, et leur combustion répand des produits toxiques : on passe de la pollution directe à la pollution secondaire.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un tas mêlant des mousses en polyuréthane et des tuyaux en PVC brûle à l'air libre. Cocher ce qui peut se produire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un poison très violent dans les fumées"
+        },
+        {
+          "id": "b",
+          "text": "Des affections des voies respiratoires"
+        },
+        {
+          "id": "c",
+          "text": "La formation de pluies acides"
+        },
+        {
+          "id": "d",
+          "text": "Du fluorure d'hydrogène, formé par le PVC"
+        },
+        {
+          "id": "e",
+          "text": "La régénération d'une matière première"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Le polyuréthane donne du cyanure d'hydrogène, poison violent, et le PVC du chlorure d'hydrogène, lié à l'asthme et aux pluies acides. Le PVC contient du chlore, pas de fluor, et brûler ne régénère aucune matière.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque installation au traitement qu'elle réalise.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Des bidons sont rincés et remplis du même vinaigre"
+        },
+        {
+          "id": "l2",
+          "text": "Des flacons sont broyés, séchés puis granulés"
+        },
+        {
+          "id": "l3",
+          "text": "Un chauffage sans air donne des hydrocarbures"
+        },
+        {
+          "id": "l4",
+          "text": "Un four à air fait tourner une turbine"
+        },
+        {
+          "id": "r1",
+          "text": "Recyclage chimique"
+        },
+        {
+          "id": "r2",
+          "text": "Incinération"
+        },
+        {
+          "id": "r3",
+          "text": "Réutilisation"
+        },
+        {
+          "id": "r4",
+          "text": "Recyclage mécanique"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Bidons intacts au même usage : réutilisation. Granulés de plastique : recyclage mécanique. Hydrocarbures : recyclage chimique. Énergie tirée de la combustion : incinération.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine de craquage thermique récupère soudain moins d'hydrocarbures et voit sortir davantage de fumées. Quelle panne explique ces deux observations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le four a refroidi, et la matière n'a pas été décomposée"
+        },
+        {
+          "id": "b",
+          "text": "De l'air est entré, et une partie de la matière a brûlé"
+        },
+        {
+          "id": "c",
+          "text": "Le lot était mieux trié, et le traitement a ralenti"
+        },
+        {
+          "id": "d",
+          "text": "La matière a été granulée, et elle est restée du plastique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le craquage se fait sans air et donne des hydrocarbures. Si de l'air entre, une partie de la matière brûle : elle part en fumées au lieu de fournir des hydrocarbures. Un four refroidi ou une simple granulation donneraient moins d'hydrocarbures, mais pas davantage de fumées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un film agricole contient des composés qui rompent ses macromolécules à la lumière. Un morceau reste enfoui sous une épaisse couche de terre. Que prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le procédé prévu n'agit pas sur ce morceau"
+        },
+        {
+          "id": "b",
+          "text": "Les bactéries du sol le photodégradent",
+          "misconceptionTag": "phys.plast.photodegradation-biodegradation-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Il s'émiette comme le film resté au soleil"
+        },
+        {
+          "id": "d",
+          "text": "Il disparaît entièrement, comme de l'amidon"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La rupture des macromolécules est déclenchée par la lumière : sous la terre, le morceau n'en reçoit pas. La photodégradation n'est pas l'œuvre des bactéries, et même au soleil le film est seulement émietté.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On enfouit deux morceaux du même plastique dans des boîtes fermées et opaques : l'un dans une terre vivante, l'autre dans la même terre privée de ses bactéries. Des mois plus tard, seul le premier est attaqué. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lumière a rompu les macromolécules du premier",
+          "misconceptionTag": "phys.plast.photodegradation-biodegradation-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Le premier finira par disparaître sans laisser de reste",
+          "misconceptionTag": "phys.plast.biodegradable-disparait-entierement"
+        },
+        {
+          "id": "c",
+          "text": "Des bactéries participent à la dégradation du premier"
+        },
+        {
+          "id": "d",
+          "text": "L'humidité de la terre suffit à dégrader ce plastique"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux boîtes ne diffèrent que par les bactéries : ce sont donc elles qui expliquent l'écart. La lumière n'entre pas dans une boîte opaque, et l'humidité est la même des deux côtés. L'essai montre une biodégradation, mais ne dit pas qu'elle ira jusqu'au bout.",
+      "difficulty": 3
+    }
+  ]
+}

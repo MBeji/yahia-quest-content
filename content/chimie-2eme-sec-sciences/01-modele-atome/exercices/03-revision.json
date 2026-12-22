@@ -1,0 +1,184 @@
+{
+  "title": "⭐⭐ Révision (type examen) : lire et écrire un noyau",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On connaît le nombre d'électrons d'un atome et le nombre de neutrons de son noyau. Remettre dans l'ordre les étapes qui mènent au symbole de ce noyau.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire A en exposant et Z en indice, à gauche du symbole X"
+        },
+        {
+          "id": "b",
+          "text": "Relever le nombre d'électrons de l'atome"
+        },
+        {
+          "id": "c",
+          "text": "Obtenir Z, égal au nombre d'électrons de l'atome neutre"
+        },
+        {
+          "id": "d",
+          "text": "Calculer A = Z + N"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "c", "d", "a"]
+      },
+      "explanation": "Le nombre d'électrons donne Z, parce que l'atome neutre a autant de protons que d'électrons ; A = Z + N ne se calcule qu'une fois Z connu ; le symbole s'écrit en dernier, quand A et Z sont tous deux trouvés ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque grandeur à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Charge du proton"
+        },
+        {
+          "id": "l2",
+          "text": "Charge de l'électron"
+        },
+        {
+          "id": "l3",
+          "text": "Masse du neutron"
+        },
+        {
+          "id": "l4",
+          "text": "Masse de l'électron"
+        },
+        {
+          "id": "r1",
+          "text": "9,1·10⁻³¹ kg"
+        },
+        {
+          "id": "r2",
+          "text": "1,6·10⁻¹⁹ C"
+        },
+        {
+          "id": "r3",
+          "text": "1,6749·10⁻²⁷ kg"
+        },
+        {
+          "id": "r4",
+          "text": "−1,6·10⁻¹⁹ C"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Le proton porte la charge élémentaire e = 1,6·10⁻¹⁹ C et l'électron la charge opposée, −1,6·10⁻¹⁹ C. Le neutron pèse 1,6749·10⁻²⁷ kg, un peu plus que le proton ; l'électron ne pèse que 9,1·10⁻³¹ kg, environ 1836 fois moins ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Protons et neutrons portent un nom commun, qui désigne toutes les particules du noyau. Quel est ce nom ?",
+      "answerKey": {
+        "text": "nucléons"
+      },
+      "acceptedAnswers": ["nucléon"],
+      "expectedMistakes": [
+        {
+          "text": "électrons",
+          "misconceptionTag": "phys.atome.electrons-dans-noyau"
+        }
+      ],
+      "explanation": "Protons et neutrons sont désignés ensemble par un seul mot, les nucléons ✓ : ce sont eux que compte le nombre de masse A. Les électrons n'en font pas partie, ils sont en mouvement autour du noyau.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur le noyau ²⁴₁₂Mg et l'atome correspondant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le noyau contient 12 protons"
+        },
+        {
+          "id": "b",
+          "text": "Le noyau contient 12 neutrons"
+        },
+        {
+          "id": "c",
+          "text": "L'atome possède 24 électrons"
+        },
+        {
+          "id": "d",
+          "text": "La charge du noyau vaut 12 × 1,6·10⁻¹⁹ C"
+        },
+        {
+          "id": "e",
+          "text": "Le noyau contient 12 électrons"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Z = 12 donne 12 protons et une charge de noyau 12 × 1,6·10⁻¹⁹ = 1,92·10⁻¹⁸ C ; N = 24 − 12 = 12 neutrons. L'atome neutre a 12 électrons, autant que de protons, et non 24, qui est le nombre de nucléons ; ces électrons sont autour du noyau, jamais dedans.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la masse approchée d'un atome de titane ⁴⁸₂₂Ti ? On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,67·10⁻²⁶ kg",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "b",
+          "text": "4,34·10⁻²⁶ kg"
+        },
+        {
+          "id": "c",
+          "text": "8,02·10⁻²⁶ kg"
+        },
+        {
+          "id": "d",
+          "text": "8,02·10⁻²³ kg",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La masse de l'atome est pratiquement celle de ses 48 nucléons : m ≈ 48 × 1,67·10⁻²⁷ = 8,02·10⁻²⁶ kg ✓. Avec Z = 22 on ne compte que les protons (3,67·10⁻²⁶ kg), avec N = 26 que les neutrons (4,34·10⁻²⁶ kg). 8,02·10⁻²³ est la bonne masse exprimée en grammes, mais écrite avec l'unité kg.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est, approximativement, la masse d'une mole d'atomes de sodium ²³₁₁Na ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,8·10⁻²⁶ kg",
+          "misconceptionTag": "phys.atome.masse-atome-masse-molaire-confondues"
+        },
+        {
+          "id": "b",
+          "text": "11 g",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "c",
+          "text": "12 g"
+        },
+        {
+          "id": "d",
+          "text": "23 g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La masse molaire atomique vaut environ A g·mol⁻¹ : une mole d'atomes de sodium pèse environ 23 g ✓. 3,8·10⁻²⁶ kg (23 × 1,67·10⁻²⁷) est la masse d'un seul atome, pas d'une mole. 11 est le nombre de protons et 12 celui des neutrons : ni l'un ni l'autre ne compte tous les nucléons.",
+      "difficulty": 2
+    }
+  ]
+}

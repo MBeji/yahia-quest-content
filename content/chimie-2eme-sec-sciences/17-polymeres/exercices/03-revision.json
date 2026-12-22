@@ -1,0 +1,161 @@
+{
+  "title": "⭐⭐ Révision (type examen) : écrire, nommer, calculer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre les étapes qui permettent d'écrire l'équation de la polymérisation d'un monomère.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire le motif, en laissant les substituants en branchement"
+        },
+        {
+          "id": "b",
+          "text": "Repérer la double liaison C=C du monomère"
+        },
+        {
+          "id": "c",
+          "text": "Vérifier que chaque élément compte autant d'atomes des deux côtés"
+        },
+        {
+          "id": "d",
+          "text": "Ouvrir l'une des deux liaisons de la double liaison"
+        },
+        {
+          "id": "e",
+          "text": "Placer le motif entre crochets, affecté de l'indice n"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "On ne peut ouvrir la double liaison qu'après l'avoir repérée ; c'est son ouverture qui fixe la forme du motif, les substituants restant sur leur carbone ; le motif écrit, on l'entoure de crochets avec l'indice n pour dire qu'il se répète ; enfin on vérifie que n monomères et le polymère contiennent les mêmes atomes, car la polymérisation n'en perd aucun.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque polymère à l'un de ses usages.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Polytétrafluoroéthène (téflon)"
+        },
+        {
+          "id": "l2",
+          "text": "Polystyrène"
+        },
+        {
+          "id": "l3",
+          "text": "Polychlorure de vinyle"
+        },
+        {
+          "id": "l4",
+          "text": "Polyéthène"
+        },
+        {
+          "id": "r1",
+          "text": "Sacs poubelles"
+        },
+        {
+          "id": "r2",
+          "text": "Pots de yaourt"
+        },
+        {
+          "id": "r3",
+          "text": "Revêtement des poêles antiadhésives"
+        },
+        {
+          "id": "r4",
+          "text": "Vêtements imperméables"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r2"],
+          ["l3", "r4"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Le téflon (PTFE) revêt les poêles antiadhésives et les ustensiles ; le polystyrène sert aux pots de yaourt et aux boîtiers d'appareils ; le polychlorure de vinyle (PVC) aux vêtements imperméables et aux tuyaux ; le polyéthène, bon marché et facile à usiner, aux sacs d'emballage et aux sacs poubelles.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment appelle-t-on le nombre moyen de motifs que comporte une macromolécule d'un polymère ?",
+      "answerKey": {
+        "text": "indice de polymérisation"
+      },
+      "acceptedAnswers": ["degré de polymérisation", "indice", "degré"],
+      "explanation": "Ce nombre, noté n, est l'indice (ou degré) de polymérisation ✓ : le manuel emploie les deux noms. Il se calcule par n = M(polymère) / M(monomère) ; pour un polyéthène de 61 600 g·mol⁻¹, il vaut 61 600 / 28 = 2 200 motifs en moyenne.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une macromolécule de téflon, le polytétrafluoroéthène –[CF₂–CF₂]ₙ–, contient 12 000 atomes de fluor. Quel est son indice de polymérisation ?",
+      "answerKey": {
+        "value": 3000,
+        "unit": "motifs"
+      },
+      "explanation": "Chaque motif –CF₂–CF₂– provient d'une molécule F₂C=CF₂ et porte ses quatre atomes de fluor, deux sur chaque carbone. Le nombre de motifs est donc 12000 / 4 = 3000 ✓. Le piège courant est de diviser par 2, en ne comptant que les fluors d'un seul carbone du motif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'amylase, une enzyme présente dans la salive, agit sur l'amidon du pain. Quel est son rôle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle assemble des molécules de glucose pour former l'amidon"
+        },
+        {
+          "id": "b",
+          "text": "Elle transforme l'amidon en glycogène, la réserve des végétaux",
+          "misconceptionTag": "phys.poly.glycogene-amidon-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Elle transforme l'amidon en glucose, que le corps assimile"
+        },
+        {
+          "id": "d",
+          "text": "Elle met l'amidon en réserve dans le foie et les muscles",
+          "misconceptionTag": "phys.poly.glycogene-amidon-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'amylase de la salive transforme l'amidon en glucose, que le corps assimile en cas de besoins énergétiques ✓ : c'est pourquoi l'amidon est rangé parmi les sucres dits « lents ». Elle ne fabrique pas d'amidon, et ce n'est pas l'amidon qui est stocké dans le foie et les muscles des animaux, mais le glycogène, qui n'est pas la réserve des végétaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'acétate de vinyle H₂C=CH–O–CO–CH₃ sert à préparer un polymère utilisé dans les peintures et les colles. Quelle est la formule de ce polymère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "–[CH₂–CH₂]ₙ–"
+        },
+        {
+          "id": "b",
+          "text": "–[CH₂=CH(O–CO–CH₃)]ₙ–",
+          "misconceptionTag": "phys.poly.double-liaison-dans-motif"
+        },
+        {
+          "id": "c",
+          "text": "–[CH₂–CH₂–O–CO–CH₃]ₙ–",
+          "misconceptionTag": "phys.poly.substituant-dans-chaine"
+        },
+        {
+          "id": "d",
+          "text": "–[CH₂–CH(O–CO–CH₃)]ₙ–"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La double liaison relie le groupe CH₂ au carbone qui porte le groupement O–CO–CH₃. Elle s'ouvre, et le groupement reste en branchement sur son carbone : –[CH₂–CH(O–CO–CH₃)]ₙ–, le polyacétate de vinyle ✓. Le motif ne garde pas la double liaison, le groupement n'entre pas dans la chaîne principale, et il ne disparaît pas : sans lui, on aurait le polyéthène.",
+      "difficulty": 2
+    }
+  ]
+}

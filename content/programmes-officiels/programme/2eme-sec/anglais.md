@@ -4,8 +4,8 @@
 
 > **Sources** (combinées — voir README) :
 > - **Guide enseignant** (programme) : `641203P00.pdf` (`cnp-officiel/manuels/secondaire/c2/enseignant/`) — page de titre imprimée : **« Perform to Learn — Second Year Secondary Education — Teacher's Book »** (Republic of Tunisia · Ministry of Education · **National Pedagogic Centre**). **Authors** : Ezzeddine Ammar (Inspector), M'hammed Merdessi (Inspector), Ali Omrane (Advisor), M<sup>ed</sup> Habib Raddaoui (Senior teacher). **Evaluators** : Jaouida Ben Afia (General Inspector), Abdennour Khemiri (Inspector). **96 pages.** **Pages lues** : intégralement (1→96).
-> - **Manuel élève** (contenu/exemples/exercices) : `241203P00.pdf` (`…/eleve/`) — « **Perform to Learn — Second Year Secondary Education — Student's Book** » (mêmes auteurs/évaluateurs, National Pedagogic Centre). **184 pages.** **Pages lues** : couverture, remerciements, préface, **Table of Contents intégrale** (p.4–5, avec pagination précise de chaque leçon) ; puis **125 pages à profondeur de génération** : le **2026-08-04**, les thèmes I à III — **p.20–27** (leçons 1–2), **p.33–41** (leçons 3–5), **p.45–54** (leçons 6–8) ; le **2026-08-28**, les thèmes IV à VI — **p.60–68** (leçons 9–11), **p.73–81** (leçons 12–14), **p.86–95** (leçons 15–17) — **et l'APPENDICE INTÉGRAL p.166–184** (Grammar summary, lexique par leçon, verbes irréguliers, table phonétique) ; le **2026-08-30**, les thèmes VII à XI — **p.100–107** (leçons 18–19), **p.112–120** (leçons 20–22), **p.125–132** (leçons 23–24), **p.138–144** (leçons 25–26), **p.147–154 et p.160–165** (leçons 27–30). **Le tronc commun est intégralement transcrit.** Voir **§4 bis**. La pagination du manuel élève **est directement exploitable** (voir §4 — table des matières recopiée telle quelle, PDF page = page imprimée, vérifié p.20 et p.25).
-> **Transcrit le** : 2026-07-07 (guide enseignant) · **2026-08-04** (manuel élève, tranche 1 — chapitres 01 à 03) · **2026-08-28** (tranche 2 — chapitres 04 à 06 + appendice) · **2026-08-30** (tranche 3 — chapitres 07 à 11, le solde du tronc commun) · **2026-08-30** (§4 ter — **la couche du GUIDE ENSEIGNANT sur les thèmes VII à XI** : ses corrigés imprimés, les **transcriptions intégrales des deux documents sonores** des L21 et L26, et sept divergences corrigé ↔ énoncé. Le §4 bis transcrit le manuel élève et a raison d’écrire « corrigé : réponse non imprimée » — le manuel n’en imprime pas ; le corrigé, quand il existe, est au **guide**, et c’est ce que §4 ter apporte). **Statut** : `partielle` / profondeur `generation` — *partielle* parce que 59 pages du manuel restent volontairement non lues (les 20 leçons Arts/Économie, supplément optionnel par filière hors tronc commun, et le diagnostic test / review module p.6–19) ; *generation* parce que **tout ce qui est couvert l'est à profondeur de génération**. Les onze chapitres du programme codifié sont générables — transcription fidèle du guide (cadre méthodologique complet + **Book Map** — grilles Functions/Grammar/Vocabulary — des **11 thèmes / 30 leçons + 20 leçons supplémentaires (Arts/Économie)**, lus intégralement p.12–73 + référentiel **« Communicative Functions and Exponents »** p.88–93 + **Timeline** p.94–95), et du manuel élève **pour les ONZE chapitres du tronc commun + l'appendice** (§4 bis). **Aucun chapitre ne reste non transcrit** : les 11 sont générables (R-5 lu au chapitre — la liste opposable est `chapitresGeneration` dans `suivi/2eme-sec.json`). Le détail « Suggested Procedure »/« Answer key » de chaque leçon du guide (méthode pas-à-pas, corrigés) n'est **pas** recopié exhaustivement — non nécessaire au scope (voir §6).
+> - **Manuel élève** (contenu/exemples/exercices) : `241203P00.pdf` (`…/eleve/`) — « **Perform to Learn — Second Year Secondary Education — Student's Book** » (mêmes auteurs/évaluateurs, National Pedagogic Centre). **184 pages.** **Pages lues** : couverture, remerciements, préface, **Table of Contents intégrale** (p.4–5, avec pagination précise de chaque leçon) ; puis **125 pages à profondeur de génération** : le **2026-08-04**, les thèmes I à III — **p.20–27** (leçons 1–2), **p.33–41** (leçons 3–5), **p.45–54** (leçons 6–8) ; le **2026-08-28**, les thèmes IV à VI — **p.60–68** (leçons 9–11), **p.73–81** (leçons 12–14), **p.86–95** (leçons 15–17) — **et l'APPENDICE INTÉGRAL p.166–184** (Grammar summary, lexique par leçon, verbes irréguliers, table phonétique) ; le **2026-08-30**, les thèmes VII à XI — **p.100–107** (leçons 18–19), **p.112–120** (leçons 20–22), **p.125–132** (leçons 23–24), **p.138–144** (leçons 25–26), **p.147–154 et p.160–165** (leçons 27–30) ; le **2026-12-19**, les **59 pages restantes** — Book Map du manuel élève, Diagnostic test, Self-reflection et Review module (p.6–19) et les **20 leçons supplémentaires Arts/Économie** (p.28–32, 42–44, 55–59, 69–72, 82–85, 96–99, 108–111, 121–124, 133–137, 145–146, 155–159), voir **§4 quater**. **Le manuel élève est intégralement transcrit (184/184).** Voir **§4 bis**. La pagination du manuel élève **est directement exploitable** (voir §4 — table des matières recopiée telle quelle, PDF page = page imprimée, vérifié p.20 et p.25).
+> **Transcrit le** : 2026-07-07 (guide enseignant) · **2026-08-04** (manuel élève, tranche 1 — chapitres 01 à 03) · **2026-08-28** (tranche 2 — chapitres 04 à 06 + appendice) · **2026-08-30** (tranche 3 — chapitres 07 à 11, le solde du tronc commun) · **2026-08-30** (§4 ter — **la couche du GUIDE ENSEIGNANT sur les thèmes VII à XI** : ses corrigés imprimés, les **transcriptions intégrales des deux documents sonores** des L21 et L26, et sept divergences corrigé ↔ énoncé. Le §4 bis transcrit le manuel élève et a raison d’écrire « corrigé : réponse non imprimée » — le manuel n’en imprime pas ; le corrigé, quand il existe, est au **guide**, et c’est ce que §4 ter apporte). **Statut** : `complete` / profondeur `generation` depuis le **2026-12-19** (jusque-là `partielle` : les 59 pages du §4 quater n'étaient pas lues) — les deux sources sont lues à 100 %, et le §4 quater a reçu sa relecture R-7 (60 pages, 13 corrections) ; les chapitres 01–06 n'ont pas encore la leur, d'où `complete` et non `validee-r7` ; *generation* parce que **tout ce qui est couvert l'est à profondeur de génération**. Les onze chapitres du programme codifié sont générables — transcription fidèle du guide (cadre méthodologique complet + **Book Map** — grilles Functions/Grammar/Vocabulary — des **11 thèmes / 30 leçons + 20 leçons supplémentaires (Arts/Économie)**, lus intégralement p.12–73 + référentiel **« Communicative Functions and Exponents »** p.88–93 + **Timeline** p.94–95), et du manuel élève **pour les ONZE chapitres du tronc commun + l'appendice** (§4 bis). **Aucun chapitre ne reste non transcrit** : les 11 sont générables (R-5 lu au chapitre — la liste opposable est `chapitresGeneration` dans `suivi/2eme-sec.json`). Le détail « Suggested Procedure »/« Answer key » de chaque leçon du guide (méthode pas-à-pas, corrigés) n'est **pas** recopié exhaustivement — non nécessaire au scope (voir §6).
 > **Langue d'enseignement** : `en` (monolingue — le guide et le programme sont **en anglais**, langue cible). **gradeSlug** : `2eme-sec`. **subject id** attendu : `english-2eme-sec` (aucun subject `english-*` existant pour le secondaire dans `content/` au moment de la transcription — id choisi par analogie avec la convention primaire `<matière>-<niveau>`, cf. README « Convention d'identifiants » ; à confirmer/ajuster si une convention secondaire différente émerge). **La 2ème année secondaire est la 2ème année du lycée** : elle **suit la 1ère année secondaire** (post-9ème/collège, transition A2→B1) et **précède la 3ème année secondaire** (spécialisation par section) et le **Bac**. Manuel/matériel : **« Perform to Learn » — Second Year Secondary Education** (Student's Book + Teacher's Book). Le Student's Book sert **toutes les sections** (tronc commun) avec **20 leçons supplémentaires optionnelles** pour les sections **Arts** (10) et **Économie & Services/Gestion** (10) — cf. §2 note sur les branches.
 
 ## 1. Cadre & compétences (les objectifs généraux / theoretical framework)
@@ -56,7 +56,7 @@ Chaque leçon suit un schéma en **3 stages**, flexible :
 | **X** | Science and Technology | L25 *Internet addiction* · L26 *What will man be like?* | — · E10 *Selling a business* | p.63–67 |
 | **XI** | Ecology | L27 *Our world, our environment* · L28 *Water scarcity* · L29 *Annie's song* · **L30 Progress Check 3** | A10 *Save the lofty trees* | p.68–73 |
 
-> **Note sur les branches (Arts/Économie)** : les leçons `Ax`/`Ex` sont un **supplément propre aux sections** Arts et Économie & Services/Gestion (préface manuel élève p.3 : « 30 lessons and the progress check… the common core of the book, there are 20 additional lessons for the Arts and for the Economics and Services branches »). Elles **prolongent thématiquement** le thème du tronc commun (ex. thème I *Family life* → A1 *Hard to decide* / E1 *The financial market*) mais visent un lexique et des genres textuels **spécifiques à la filière** (ex. lettres commerciales pour Économie, textes littéraires/contes pour Arts). **Pour un contenu générique 2ème secondaire (toutes sections)**, le tronc commun (30 leçons) suffit et fait autorité ; les leçons Ax/Ex sont un **enrichissement optionnel** (non obligatoire au scope générique).
+> **Note sur les branches (Arts/Économie)** : les leçons `Ax`/`Ex` sont un **supplément propre aux sections** Arts et Économie & Services/Gestion (préface manuel élève p.3, VERBATIM : « The book consists of a preface, a book map, a diagnostic test, a review module, a series of 30 lessons, 10 supplementary lessons for Arts and 10 for Economics branches and an appendix. » — citation corrigée le 2026-12-19 : la version antérieure de cette note ne correspondait pas au texte imprimé). Elles **prolongent thématiquement** le thème du tronc commun (ex. thème I *Family life* → A1 *Hard to decide* / E1 *The financial market*) mais visent un lexique et des genres textuels **spécifiques à la filière** (ex. lettres commerciales pour Économie, textes littéraires/contes pour Arts). **Pour un contenu générique 2ème secondaire (toutes sections)**, le tronc commun (30 leçons) suffit et fait autorité ; les leçons Ax/Ex sont un **enrichissement optionnel** (non obligatoire au scope générique).
 
 ### Détail par leçon (Functions / Grammar / Vocabulary — transcription fidèle des grilles « Book Map »)
 
@@ -9204,6 +9204,2674 @@ L22 : la liste opposable est leur **union**.
   réponse du guide est hors tableau pour l'une, contestable pour l'autre ;
 - toute question s'appuyant sur **« Emma »**, **« Terry »**, **« Chunk »**, ou sur les paragraphes
   **E** et **F** de la L28 : ces cinq objets n'existent pas dans le manuel de l'élève.
+
+---
+
+## 4 quater. Le manuel élève hors tronc commun — pages préliminaires (p.6–19) et les 20 leçons Arts / Économie (lecture du 2026-12-19)
+
+> **Ce que cette section apporte.** Les 59 pages du manuel élève `241203P00` que les trois premières
+> tranches avaient laissées de côté : le **Book Map imprimé du manuel élève** (p.6–10), le
+> **Diagnostic test** (p.11–12), la **Self-reflection** (p.13–14), le **Review module** (p.15–19), et
+> les **20 leçons supplémentaires** — 10 « Arts » (A1–A10) et 10 « Economics » (E1–E10) — placées
+> dans le bloc de leur thème (p.28–32, 42–44, 55–59, 69–72, 82–85, 96–99, 108–111, 121–124,
+> 133–137, 145–146, 155–159). Le manuel élève est désormais lu **en entier** (184/184).
+>
+> **Ce qu'elle ne change pas.** Le chapitrage (§4) reste celui du tronc commun : onze chapitres, un
+> par thème. Les leçons Ax/Ex restent un **supplément optionnel par filière**, non reflété comme
+> chapitres. En faire du contenu (par exemple un approfondissement pour les sections Lettres et
+> Économie et services) est une décision à prendre, pas une conséquence de cette lecture.
+>
+> **Méthode.** Couche texte (`pdftotext -layout`, barreau L1) et image (110 dpi, zooms 200–300 dpi,
+> barreau L3) pour chacune des 59 pages ; le Book Map (p.6–10), à l'italienne et en tableau, est lu
+> entièrement à l'image. Sondage image : au moins une page sur dix parmi les plus denses de chaque
+> lot (détail en fin de chaque bloc). Quatre lecteurs, un par lot, en parallèle.
+>
+> **Correspondance des sections.** Le manuel écrit « Arts » et « Economics branches », jamais
+> « Lettres » ni « Services ». La correspondance Arts → `english-2eme-sec-lettres` et Economics →
+> `english-2eme-sec-eco-services` est celle de la fiche (§2, §4), pas une mention de la source.
+>
+> **Écarts transversaux avec le §2 (Book Map du guide)** : le Book Map du manuel élève diffère de
+> celui du guide sur plusieurs lignes (titres de L13 « Song of Santana » et L14 « My boss paid me to
+> lie », grammaire de L14 = past progressive, étapes du Project Work en L24/L25, place des Progress
+> Checks 1 et 2 après E3 et E6, lexiques et fonctions de plusieurs leçons A/E). Le détail est dans
+> « Écarts constatés » de chaque bloc. Ces écarts sont **constatés, pas tranchés** : R-3 fait gagner
+> le programme officiel (le guide) pour le scope ; le manuel élève fait foi pour ce qui est imprimé
+> dans les leçons.
+
+### Pages préliminaires du manuel élève — Book Map, Diagnostic test, Self-reflection, Review module (`241203P00`, p.6–19)
+
+Source : « Perform to Learn — Second Year Secondary Education — Student's Book », CNP tunisien, code `241203P00` (PDF page = page imprimée).
+Bornes vérifiées sur les pages mêmes : la table imprimée en tête de la p.6 donne `PREFACE 3` · `DIAGNOSTIC TEST 11` · `SELF-REFLECTION 13` · `REVIEW MODULE 15` ; le Book Map court de la p.6 à la p.10 ; « Diagnostic Test » occupe les p.11–12, « Self-Reflection » les p.13–14, les trois « Review Session » les p.15–19 ; la p.20 commence par `LESSON 1 — The Image of Who I Am` (contrôle de borne seulement, page non transcrite).
+Lecture : couche texte (L1) + image (L3) pour toutes les pages ; le Book Map (imprimé à l'italienne, pivoté de 90°) a été re-rendu à 200 dpi, redressé et lu entièrement à l'image.
+
+---
+
+#### Book Map (manuel p.6–10)
+
+**Titre imprimé** : **Book Map** (p.6, en rose, centré).
+
+**Structure de la double grille** :
+- **Encadré de tête** (p.6) — tableau à deux colonnes (intitulé / `PAGE`), VERBATIM :
+
+  | | PAGE |
+  |---|---|
+  | PREFACE | 3 |
+  | DIAGNOSTIC TEST | 11 |
+  | SELF-REFLECTION | 13 |
+  | REVIEW MODULE | 15 |
+
+- **Grille principale** (p.6–10), 8 colonnes, en-têtes imprimés en rose : `Themes` · `Pages` · `Lessons` · `Skills / Subskills` · `Functions` · `Grammar` · `Vocabulary` · `Pronunciation`. Colonne `Themes` sur fond rose (étiquette du thème en rose, cellule fusionnée sur toutes les lignes du thème) ; autres cellules sur fond bleu clair ; noms de leçon et skills en gras.
+- Les Progress Checks sont des **bandeaux pleine largeur** en rose, sans page ni contenu : `8 -PROGRESS CHECK ONE` (p.7), `17 - PROGRESS CHECK TWO` (p.8), `30- PROGRESS CHECK THREE` (p.10).
+- **Bloc final** (p.10) : bandeau rose `APPENDIX`, puis 4 lignes sans numéro de page : `GRAMMAR SUMMARY` · `LIST OF ACTIVE VOCABULARY` · `PHONETIC TRANSCRIPTION CHART` · `INDEX OF IRREGULAR VERBS` (la dernière cellule bleue se prolonge, vide, jusqu'au bas de la page).
+
+**Transcription des grilles** (ordre imprimé ; cellules vides = « — » ; graphies de la source conservées, coquilles marquées [sic] ; les tirets/étoiles de liste imprimés dans les cellules sont rendus par « ; » sauf mention).
+
+##### Thème I — `I/ Family life` (p.6)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 20 | 1-The image of who I am | Speaking · Reading | \*Expressing want / desire. \*Talking about oneself and one's family. | I want to + verb/ I'd like to + verb. | appreciation – path - be willing to – yell – accomplish – protection –guidance – trouble – comment – | — |
+| 23 | 2- The stepmum | Speaking · Reading · Writing | - Narrating past events. - Talking about oneself and about one's family | - The irregular verbs - The present perfect | - delight - grin - shriek - stare | — |
+| 28 | A1- Hard to Decide | Speaking · Reading · Writing | Expressing one's opinion | On the one hand/on the other hand/ all things considered | Financial/ intention/ lifestyle/ level-headed/ open-minded/ judicious | — |
+| 31 | E1 The Final Market Speaking *(« Speaking » imprimé dans la cellule Lessons, voir Écarts)* | Reading | Defining | — | Economist/ stocks / bond / corporation / invest / firm | — |
+
+##### Thème II — `II/ Communi-cating with others` (p.6–7)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 33 | 3- Friendship | Speaking · Reading · Writing | - Talking about oneself and about friends. - Expressing intention | - Be going to + verb. | - keep in touch - lose touch - website | — |
+| 36 | 4- Bridge Over Troubled Water | Listening · Speaking | Express feelings / Express future intention. | I'll +verb (infinitive) | Weary / tears / bridge / comfort / pain / dream / ease | Vowels / diphtongs [sic] — `[ au ]` `[ i: ]` `[ ei ]` `[ iə ]` `[ ai ]` |
+| 39 | 5-The E-mailer Versus the Texter | Reading · Writing as a process | Describing and analyzing behaviours. | Cause/ Result relation | Message / evidence / smiley / code / inbox / confess / discreet / anonimity [sic] / insecure / concise / deal with / conflict / handle(v.) | — |
+| 42 | A2 - Fairy Tales | Reading/Writing | React to specific content | — | Extraordinary / wicked / crafty / conflict / resolve / evil | — |
+| 44 | E2 Advertising | Speaking/Writing | Advertising / persuading | — | Arise / promote / brand/ to hire | — |
+
+*(p.7 : la cellule rose du thème II se poursuit en haut de la page, sans étiquette ; L5, A2 et E2 appartiennent donc au thème II.)*
+
+##### Thème III — `III/ Social life` (p.7)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 45 | 6-Travel is fun | Reading · Writing | Advising about traveling. / Advising others to do something | Either in end position | Broaden / brochure / leaflet / galleries / sail / windsurf / aquatic / canoe. | — |
+| 49 | 7- An Interview with a Footballer | Listening · Writing as a process | — | The present perfect progressive. | League / miss / teammates / coach / eager / career / cheer. | Syllables / Stress |
+| 55 | A3- Criss-crossed lovers | Reading · Writing | Narrating past events/ talking about one's life | The present perfect | To propose to sb. / to miss / heartbroken / impulsive / weary | — |
+| 58 | E3 Business letters Inguiry/Reply [sic] | Reading | Enquiring / replying | — | Catalogue / sample / trade / negotiate / authorize | — |
+
+Bandeau pleine largeur : **`8 -PROGRESS CHECK ONE`** (sans page, sans contenu).
+
+##### Thème IV — `IV/ Social Problems` (p.7)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 60 | 9- Violence | Speaking · Writing as a process | — | Countable / uncountable nouns | Insult / compromise / hostility / flexibility / fair play / quarrels | Stress patterns |
+| 63 | 10- Child Labour | Reading · Writing as a process · Speaking | Expressing one's opinion | The superlative : - the + adjective + est. - the most + adjective. | Estimate / manufacture / endure / contribute | Stress patterns: "tion" words. |
+| 66 | 11- Life without Parents | Reading · Speaking | Describing people : living condition | Let / Make sb. do sth. / have | Drop out / consent / step-brother / siblings / belongings / dependant upon | — |
+| 69 | A4 : The Colour of Nutrition | Reading · Writing | Advising about health. | — | Nutrition / diet / consumption / fat(n.) / loaded with / chemicals / decline / fountain / peel(v.) / benefits / promoting. | — |
+| 71 | E4 Business letters Complaint/ Reply | Reading/ writing | Complaining / replying complaint | — | Complaint / apology / delivery /dispatch / | — |
+
+##### Thème V — **étiquette non imprimée** (p.8)
+
+*(La cellule rose de la colonne `Themes` est vide sur les cinq premières lignes de la p.8 : aucun « V/ Attitudes and Values » n'est imprimé. Les leçons 12 à E5 occupent pourtant un bloc distinct du thème IV, qui s'arrête p.7, et du thème VI.)*
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 73 | 12- Money and Evil | Speaking · Reading · Writing | Expressing opinion. | Linkers : therefore/ as a result / That's why. | Corruption tyranny / dignity / anarchy / revenge / moral decline / haunt / decent *(pas de « / » entre Corruption et tyranny)* | — |
+| 76 | 13- Song of Santana | Listening | — | — | Freedom / peace / rights / forgive / duties / community | — |
+| 78 | 14- My boss paid me to lie *(suivi d'un « 0 » isolé dans la cellule)* | Reading · Speaking | Natting [sic] past events. / Talking about past experience | Past progressive : Be (past) + V + Ing | Lie / faithful / accuse / deceit / honest / honest [sic, doublon] / shameful / suspicious / reliable / messy. | — |
+| 82 | A5- The Fox and the Crow | Reading · Speaking | Developing / demonstrating critical thinking | — | Trust / flatter / threaten / to trick / to grab / to bet | — |
+| 84 | E5 Business letters Notification Warning | Reading / Writing | warning | — | Persuade / overdue / to exhaust | — |
+
+##### Thème VI — `VI/ Rights and Duties` (p.8)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 86 | 15- Human Rights | Reading · Speaking · Writing as a process | Talking about one's life (autobiography) | The passive voice | Master / property / slave/ whipping / burial / hadship [sic] / penalty / restless / evidence. | — |
+| 90 | 16- Equality | Listening | — | A little / A few / A lot | Promotion / fear / Oppression / gender / Declaration / Commitment millennium | `{ i }` `{ i:}` `{ ai }` `{ iə }` `{ ʃ }` *(le ə est imprimé en exposant au-dessus du i)* |
+| 96 | A6- Men and Women | Speaking · Writing | Expressing opinion | — | Career / household / ensure / law | — |
+| 98 | E6 Job Hunting | Reading / Writing | Advertising | — | — *(cellule vide)* | — |
+
+Bandeau pleine largeur : **`17 - PROGRESS CHECK TWO`** (sans page, sans contenu), imprimé **après E6**.
+
+##### Thème VII — `VII/ Education` (p.8)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 100 | 18- School Uniforms | Reading · Speaking · Writing as a process | Expressing one's opinion | Reflexive pronouns | Training / vacation / application · Uniform / suppress / to conform / tidy / distinghuish [sic] *(deux lignes dans la même cellule)* | — |
+| 104 | 19- Coping with exams | Reading · Writing as a process | Giving advice | Ought to / needn't / had better · Should have · Shouldn't have | To cope / to panic / to check / to work out / to bother | — |
+| 108 | A7- Pushy Parents | Reading · Writing | Inviting / urging others to do something | — | Pushy / GCSE / involvement / to determine / shift / concern / to break free. | — |
+| 111 | E7-Inflation | Reading / Writing | Defining | — | Inflation / pension / cost of living | — |
+
+##### Thème VIII — `VIII/ Professional Life` (p.9)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 112 | 20- I had no Choice | Reading · Writing | Talking about one's life. | Should + perfect infinitive | Guilty / relieve / fond of / look after / settle down / self-sufficient / pick up. | — |
+| 115 | 21-What's Your Dream Job ? | Speaking · Listening | Talking about one's plans for the future | To + verb · In order to + verb · So that + clause of purpuse [sic] | Physician / diplomat / to earn / training / embassy / stitches | Final plurals `{ S }` `{ Z }` `{ IZ }` |
+| 118 | 22- A Success Story | Reading · Writing: Project Work (1) | Talking about one's life expirience [sic] | Used to + infinitive (habit in the past.) | Fed up / pitch / scholarship / concert / deafness / hearing aid / handicap | — |
+| 121 | A8- Students' Part-time Jobs | Reading · writing | Expressing opinion | — | Part-time / unfortunate / deliver / financial / assistance / income / fair | — |
+| 123 | E8-The Budget Dollar | Reading/writing | Analyzing graphs | — | Income / fund / fiscal / insurance | — |
+
+##### Thème IX — `IX- Media and Arts` (p.9)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 125 | 23- The Importance of Libraries | Reading · Speaking · Writing: Project Work(2) | Informing others | The more ... the more | In depth / lifeblood : to ensure / pay tribute / | — |
+| 129 | 24- Death of the Single | Speaking · Reading · Writing: Project Work(3) | Talking about one's life experience: past events | Some / Any | Casualty / passion / to blame / a single / an album | — |
+| 133 | A9- Keeping a Diary | Reading · Writing | Interpreting a graph | — | Diary / entry / surgeon / ballet | — |
+| 136 | E9 Economic Changes | Reading/ Writing | expressing one's opinion | Prepositions: to / by | Rise / offer / profit / staff / item / file /fill up / springtime / drown | — |
+
+##### Thème X — `X - Science and Technology` (p.9)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 138 | 25- Internet Addiction | Reading · Writing: Project Work (4) | Talking about future events | Reported speech | Addiction /escape / survive / guilt | — |
+| 142 | 26- What will Man BeLike ? [sic] | Listening | — | gradual change | Assume / bold / brains / futuristic | — |
+| 145 | E10 Selling a Business | Reading · Speaking | — | — | Asset / retirement / partnership stagnate | — |
+
+*(Aucune leçon A dans le thème X.)*
+
+##### Thème XI — `XI - Ecology` (p.10)
+
+| Pages | Lessons | Skills / Subskills | Functions | Grammar | Vocabulary | Pronunciation |
+|---|---|---|---|---|---|---|
+| 147 | 27- Our World Our Environment | Reading / Speaking | Sensitizing people | Adverbs of degree | ban / damage / drought / deforestation | — |
+| 152 | 28- Water Scarcity | Reading · Speaking | Sensitizing people | Not only ... but also | endanger / extinct / rainfall wildlife *(pas de « / » entre rainfall et wildlife, renvoi à la ligne)* | — |
+| 155 | A-10 Save the Lofty Trees | Reading | expressing attitudes | — | chop / timber / shade / greed / ugliness | — |
+| 160 | 29- Time for a Song | Listening · Writing | Appreciating poetry | — | Sail / sleepy / storm / drown | — |
+
+Bandeau pleine largeur : **`30- PROGRESS CHECK THREE`**, suivi d'une **ligne de grille entièrement vide** (cellule rose + cellules bleues sans texte), puis le bloc `APPENDIX`.
+
+##### Écarts constatés — Book Map élève vs Book Map du guide (fiche §2, « Détail par leçon »)
+
+*Principe : la fiche §2 transcrit le Book Map du **guide** (p.12–73). Le Book Map du **manuel élève** (p.6–10) en diffère souvent. Les numéros de page des leçons, eux, concordent tous (p.20 → p.160, y compris A/E). Les écarts ci-dessous ne disent pas laquelle des deux sources a raison sur le contenu réel des leçons.*
+
+**Écarts de structure**
+1. **Thème V sans étiquette** dans le manuel élève (p.8) : la fiche le nomme « Attitudes and Values » d'après le guide ; le Book Map élève ne l'imprime pas.
+2. **Position des Progress Checks** : le manuel élève place `8 -PROGRESS CHECK ONE` **après E3** (p.58) et `17 - PROGRESS CHECK TWO` **après E6** (p.98), alors que la fiche (guide) les situe p.52 (avant A3) et p.93 (avant A6). Le Book Map élève n'imprime aucune page pour les Progress Checks.
+3. **Project Work** : le manuel élève numérote `Project Work (1)` = L22, `(2)` = L23, `(3)` = **L24**, `(4)` = **L25**. La fiche dit « career research project » étape 3 = L25 et étape 4 = L27 (L24 et L27 sans mention de projet dans la fiche, alors que le Book Map élève ne dit rien de projet pour L27).
+4. **Appendice** : le Book Map élève annonce `GRAMMAR SUMMARY`, `LIST OF ACTIVE VOCABULARY`, `PHONETIC TRANSCRIPTION CHART`, `INDEX OF IRREGULAR VERBS`, dans cet ordre et sans pages. La fiche (appendice transcrit) a les titres « Grammar summary » (p.166–178), « New words per lesson » (p.179–180), « Irregular verbs » (p.181–183), « Phonetic symbols chart » (p.184) : intitulés différents et ordre phonétique/verbes inversé.
+5. **Colonne Pronunciation** : le manuel élève renseigne L4 (vowels/diphthongs `[au] [i:] [ei] [iə] [ai]`), L9 (Stress patterns), L10 (Stress patterns: "tion" words), L16 (`{i} {i:} {ai} {iə} {ʃ}`) et L21 (Final plurals `{S} {Z} {IZ}`), en plus de L7 (Syllables / Stress). La fiche ne signale une prononciation que pour L7.
+
+**Écarts de titres**
+6. L2 « The stepmum » (élève) vs « The step mum » (fiche §2) — déjà relevé au chapitre 01.
+7. E1 « The **Final** Market » (élève, + mot « Speaking » égaré dans la cellule Lessons) vs « The financial market » (fiche).
+8. L6 « Travel is fun » (élève) vs « Travel is fun and broadens the mind » (fiche).
+9. E3 « Business letters Inguiry/Reply » [sic], E4 « Business letters Complaint/ Reply », E5 « Business letters Notification Warning » (élève) vs « Letters of enquiry / of complaint / of notification and warning » (fiche).
+10. **L13 « Song of Santana »** (élève) vs « Songs of freedom » (fiche).
+11. **L14 « My boss paid me to lie »** (élève) vs « Why I had to leave my job » (fiche).
+12. L16 « Equality » (élève) vs « Equality offers prosperity » (fiche).
+13. E9 « Economic Changes » (élève) : concorde avec le titre du guide ; la fiche (§2) donne « Talking about changes », titre de la **table des matières p.5** ; la page de leçon p.136 imprime, comme le Book Map, « Economic Changes » (vérifié à l'image, R-7) — divergence interne au manuel entre la table des matières et la page/Book Map.
+14. L29 « Time for a Song » (élève) vs « Annie's song / Time for a song » (fiche) ; L27 « Our World Our Environment » (sans virgule).
+
+**Écarts de skills** (élève → fiche)
+15. L2 Speaking · Reading · **Writing** (fiche : Reading · Speaking) ; L3 **Speaking** · Reading · Writing (fiche : Reading · Writing) ; L12 + **Writing** ; L16 **Listening seul** (fiche : Speaking · Listening · Writing) ; L20 + **Writing** ; L21 **Speaking** · Listening (fiche : Listening) ; L26 **Listening seul** (fiche : + Speaking) ; L28 Reading · Speaking (fiche : + Writing). « Writing as a process » est imprimé pour L5, L7, L9, L10, L15, L18, L19.
+
+**Écarts de functions** (élève → fiche)
+16. L4 « Express feelings / Express future intention » (fiche : intellectual attitudes and feelings) ; L6 « Advising about traveling » (fiche : Expressing possibility) ; **L7, L9, L13, L16, L26, E10 : cellule vide** (fiche : satisfaction/dissatisfaction pour L7 ; Instructing pour L13 ; Expressing intention pour L16 ; judgement pour L26 ; Advising pour E10) ; L10 « Expressing one's opinion » (fiche : Reporting ; Describing) ; L11 « Describing people : living condition » ; A4 « Advising about health » (fiche : aucune) ; L14 « Natting [sic] past events / Talking about past experience » (fiche : life experience ; agreement/disagreement) ; L15 sans « displeasure » ; L19 sans « fear and worry » ; A7 « Inviting / urging others to do something » (fiche : Expressing opinion) ; L21 « Talking about one's plans for the future » (fiche : Enquiring about intention) ; L23 « Informing others » (fiche : opinion / sensitizing) ; L24 « Talking about one's life experience: past events » (fiche : feelings/liking) ; **A9 « Interpreting a graph » et E9 « expressing one's opinion »** (fiche : l'inverse — interversion apparente dans l'une des deux sources) ; L25 « Talking about future events » (fiche : opinion ; agreement/disagreement) ; L27 « Sensitizing people » (fiche : interacting with peers) ; A10 « expressing attitudes » ; L29 « Appreciating poetry » (fiche : liking/pleasure ; comparing) ; E8 sans « Defining » ; E6 « Advertising » seul.
+
+**Écarts de grammaire** (élève → fiche)
+17. L3 « Be going to + verb » seul (fiche : + simple past with ago) ; L4 « I'll +verb (infinitive) » ; L10 **superlative seul** (fiche : + irregular verbs, present perfect, countable/uncountable) ; L12 « Linkers : therefore/ as a result / That's why » ; **L13 vide** (fiche : imperatives) ; **L14 « Past progressive : Be (past) + V + Ing »** (fiche : **the question tag**) — écart majeur de scope ; A3 « The present perfect » (fiche : aucune grammaire) ; L16 « A little / A few / A lot » (sans « + noun ») ; L20 « Should + perfect infinitive » ; L24 « Some / Any » (fiche : any / some / no / nobody) ; L26 « gradual change » ; L11 « Let / Make sb. do sth. / have ».
+
+**Écarts de vocabulaire** (listes élève nettement différentes ; principaux points)
+18. L1 : « **yell** » à la place de « car(e) – security – support » (fiche). L2 : 4 mots seulement (delight, grin, shriek, stare) ; fiche : + melt, clutch, bunch, astonished, weigh sb. up. L3 : 3 mots (fiche : 8). L4 : Weary/tears/bridge/comfort/pain/dream/ease (fiche : liste différente — to feel small, hopeless, depressed, sail, shine…). L5 : Message, evidence, code, insecure, deal with en plus ; needy, appeal, desperate, hooked, shy absents. E2 : « Arise » (fiche : arouse), « purchase » absent. L6 : sail/windsurf/aquatic/canoe (fiche : jewellery/flight/excursion/voyage/amaze). L7 : sans look forward to/grateful. L9 : compromise, fair play, quarrels (fiche : yell, apologize, threaten, fight, conflict, peace…). L10 : Estimate/manufacture/endure/contribute (fiche : non listé). L11 : step-brother, belongings, dependant upon (fiche : foster home, come to a head). A4 : fat, decline, fountain, benefits (fiche : colorize, spectrum). E4 : sans consignment. L12 : moral decline, haunt (fiche : root, evil, appeal, cheating, calamity). L13 : Freedom/peace/rights/forgive/duties/community (fiche : reprise de L2). L14 : liste différente (lie, accuse, deceit, messy…). A5 : + threaten. E5 : 3 mots (fiche : + to consult, attorney, threatening). L15 : sans trader, hire. L16 : fear, Declaration ; sans empowerment. **E6 : cellule vide** — « Training / vacation / application » (vocabulaire E6 dans la fiche) est imprimé dans la cellule de **L18**, décalage probable de la source. L18, L19, A7, E7 : listes imprimées (la fiche n'en donnait pas). L21 : + embassy ; sans degree, surgery, check-up, competitive, internship. L23 : In depth, to ensure (fiche : 11 mots différents). L24 : passion, a single, an album (fiche : performance, plunge…). E9 : + fill up, springtime, drown (mots qui relèvent plutôt d'une chanson). L25 : Addiction/escape/survive/guilt. L26 : « bold » (fiche : bald). E10 : retirement, partnership, stagnate (fiche : principal, short-term crisis, owner, marketing). L27 : ban/damage/drought/deforestation. L28 : endanger/extinct/rainfall/wildlife (la fiche les range sous L27). A10 : timber, greed (fiche : lofty, disarray, choke, nasty). L29 : Sail/sleepy/storm/drown (fiche : album, lyrics, tunes, simile, metaphor…).
+
+---
+
+#### Diagnostic Test (manuel p.11–12)
+
+**Titre imprimé** : **Diagnostic Test** (bandeau rose, en tête des p.11 et p.12).
+**Structure** : 6 exercices numérotés 1 à 6 (1–3 p.11, 4–6 p.12). Aucune consigne d'ensemble, aucun barème, aucun corrigé.
+
+##### Exercices (p.11)
+
+- **Exercice 1** (p.11) — consigne : « **Complete the missing letters of the words in bold type. (Every dot stands for one letter).** »
+  **Matériel** : paragraphe (≈ 80 mots) ; les 8 mots tronqués sont imprimés en gras rose. Texte VERBATIM :
+  > In recent years, scientists have proved that before being born, babies **enj..** listening to music. Their heart -beats dance on the **rhyt..** of the drums and sleep when they are **expo…** to the sound of the piano or **class….** music. Another research concerning plants says that flowers **spec…** express their sadness and **sorr..** if they listen to the blues and show their **excite….** by closing and opening their leaves. Could plants understand and **fe..** lyrics ? Nature remains forever a wonder !
+
+  Nombre de points vérifié à 220 dpi : enj.. (2) · rhyt.. (2) · expo… (3) · class…. (4) · spec… (3) · sorr.. (2) · excite…. (4) · fe.. (2).
+  **Réponses non imprimées.**
+
+- **Exercice 2** (p.11) — consigne : « **Fill in the blanks with 9 words from the box below. (There's one extra word)** »
+  **Matériel** : encadré gris, 10 mots dans l'ordre imprimé : `appointment – service – close – rent – share – advance – flat – decorating – home – advertisement`.
+  Texte à trous VERBATIM (numéros en gras rose) :
+  > The first thing I had to do when I went to university was to find somewhere to live. I didn't want to … **(1)** with anyone, so I hoped to find a small one-bedroom … **(2)** somewhere. One day I saw an … **(3)** for a small flat in the local newspaper. It sounded really nice. So I made an …**(4)** to see it. I met the landlord outside and he showed me around. It was a nice place and the … **(5)** wasn't too high, especially for that area. I had to pay a deposit in …. **(6)** but that's normal. I like it because it is situated very … **(7)** to the shops and also because it has a very good bus … **(8)** to and from the university. The only thing I didn't like was the … **(9)**. I hate painting.
+
+  **Réponses non imprimées.**
+
+- **Exercice 3** (p.11) — consigne : « **Fill in each numbered gap with the suitable alternative in the margin.** »
+  **Matériel** : encadré bleu à deux colonnes — texte à gauche, options numérotées à droite.
+  Texte VERBATIM :
+  > There seems to be one British export that people just can't get enough of_ the English language. It is (1) … widely spoken language in Europe. Statistics show that there are (2)… . English speakers on mainland Europe than in UK. About 45% of the European Union's 350 million citizens know the language (3) … enough to hold at least a simple conversation. The Brussels report showed that two thirds of today's students (4) … . English as their second language. Recent global estimations suggested that 337 million people speak the language as their first language (5)… over 350 million people use it as a second. The United States has (6)… number of English speakers. Over 226 million people use it as their mother tongue.
+
+  Options (marge, ordre imprimé) :
+  1. more – the most – much
+  2. many – most – more
+  3. well – good – better
+  4. learned – are learning – were learning.
+  5. while – yet – since.
+  6. largely – the largest – greatly
+
+  **Réponses non imprimées.** *(fidélité : « enough of_ the English language » — trait de soulignement à la place d'un deux-points ou d'un tiret [sic] ; « than in UK » sans article [sic].)*
+
+##### Exercices (p.12)
+
+- **Exercice 4** (p.12) — consigne : « **Match the sentence parts in A with their corresponding parts in B to get a coherent paragraph. (There's one extra item in B).** »
+  **Matériel** : tableau à deux colonnes (en-têtes `A` / `B`), sans bande de réponse.
+
+  | A | B |
+  |---|---|
+  | **1-** There are two essential reasons | **a-** or lack of desire to learn. |
+  | **2-** These are the lack of ability to learn | **b-** the ability to do well. |
+  | **3-** Most students who fail have, in fact, | **c-** does not encourage them. |
+  | **4-** But, they choose not to do so because their school experience | **d-** why students fail in school. |
+  | | **e-** they do part-time jobs. |
+
+  **Réponses non imprimées.**
+
+- **Exercice 5** (p.12) — consigne : « **The following sentences are scrambled. Rearrange them to get a coherent paragraph. Write the corresponding letters in the spaces provided.** »
+  **Matériel** : 6 phrases dans l'ordre imprimé :
+  - a- In 1995 nearly 140 million compact discs (CDs) were bought.
+  - b- Britain's most common leisure activities take place in the home.
+  - c- Other popular leisure activities include visits to the theatre and cinema.
+  - d- The average person spends about 20 hours a week staring at that magic box.
+  - e- Watching television is the most popular pastime.
+  - f- Listening to music is also very popular.
+
+  Ligne de réponse imprimée : `1: …… ; 2: ……; 3: …… ; 4: …… ; 5: …… ; 6: ……`
+  **Réponse non imprimée.**
+
+- **Exercice 6** (p.12) — consigne : « **Read the paragraph below and correct the underlined mistakes in the space provided.** »
+  **Matériel** : paragraphe à gauche (8 erreurs soulignées, en gras italique, numérotées en rose), colonne de 8 lignes pointillées `1- ……` à `8- ……` à droite. Texte VERBATIM (erreurs volontaires de la source) :
+  > Sandwiches are commonly **(1) eating** in all parts of Britain. **(2) Childs** take them to school as part of their packed lunch. Adults eat them in **(3) her** lunch breaks. At lunchtime parks in most major cities are full **(4) with** people eating different kinds of sandwiches. You can buy some **(5) bred** and make them yourself but it's just as easy to buy them ready made.**(6) Much** of the big supermarket chains provide a wide range of **(7) fresh** made sandwiches. Even a **(8) cemist's** shop now sells them.
+
+  **Réponses non imprimées.**
+
+---
+
+#### Self-Reflection (manuel p.13–14)
+
+**Titre imprimé** : **Self-Reflection** (bandeau bleu, p.13), sous-titre en orange : « **what type of Student are you ?** »
+**Illustration** : six vignettes clipart encadrées de bleu (2 rangées de 3) : profil de tête stylisé avec une silhouette à l'intérieur ; pile de livres avec l'inscription « we're talking books » ; élève souriante écrivant à sa table ; élève écrivant sous une horloge ; enfant s'étirant à son bureau devant une fenêtre de nuit (lune) ; deux élèves à leurs pupitres, l'un levant la main (filigrane « edHelper »).
+**Structure** : un questionnaire (p.13) + une grille d'interprétation (p.14). Source imprimée en fin de p.14 : *The Internet TESL Journal* / **Gerard Counihan**.
+
+##### Questionnaire (p.13)
+
+- **Activité unique** — intertitre rose « **Questionnaire :** », consigne : « **Put True (T) or False (F) after each statement. (If you hesitate between T and F put both.)** »
+  **Matériel** : tableau de 19 affirmations lettrées A à S, chacune suivie d'une case pointillée (colonne bleue à droite). VERBATIM, ordre imprimé :
+  - A I often study English, at home, in a library…
+  - B I learn English to pass my exam, to get a good job…
+  - C I don't like making mistakes when I speak English.
+  - D I have to work hard to learn English because my parents feel it is necessary for my future.
+  - E I love speaking English with other learners of the same level.
+  - F I feel that attending English classes is enjoyable because I simply want to, not because I have to.
+  - G I think my teachers should force me to speak more in class.
+  - H I would love to go on a year-long world tour, even if I had a little money.
+  - I If I don't speak in class, it's because the topic/task is not interesting.
+  - J I watch English-language TV and films even though I understand nothing.
+  - K I hate it when one person does all the talking in class.
+  - L Quite often, I'm happy just to listen to the teacher.
+  - M I often feel a little embarrassed when I talk in class.
+  - N I think the teacher is what motivates a student most.
+  - O I prefer learning grammar, vocabulary, etc to speaking activities.
+  - P I wish I could go to an English class everyday instead of just twice or three times a week.
+  - Q Basically, I think that a speaking activity should be for practising the grammar I have just learnt.
+  - R I regularly ask the other students questions and comment on what they say in class.
+  - S I am a girl.
+
+  **Réponses individuelles : sans objet** (auto-évaluation) ; la grille d'interprétation p.14 en tient lieu.
+
+##### Encadré « Interpretation » (p.14) — VERBATIM
+
+Intertitre rose « **Interpretation :** » (lettres et signe « = » en bleu gras, « True » en rose dans la source) :
+
+> **A, E, F, H, J, P, R = True.** This basically indicates you are a self-motivated, hard-working learner. It also indicates your desire to socialise, to meet other races and cultures. This is what language is for. The perfect student. A talker and a walker.
+> **B, D, G, I, K, N = True.** You strongly feel you are obliged to learn, which is not self-motivation. Don't worry, but remember that a good learner must want to achieve for himself and must not blame his/her poor performance on others/external factors.
+> **C, O = True.** This can mean that you are a perfectionist. You pay attention to formal details. This can be good, but it can also be an obstacle to communication. An anxious talker.
+> **G, I, K, L, N = True.** This means you are not active enough. You are just an occasional talker.
+> **M = True.** It happens to everybody at the beginning, but don't worry you'll feel better after a few classes.
+> **Q = True.** This is a big issue. But how can you talk about the world with a few phrases? You may be a traditional learner. Remember, the ultimate aim of English is to communicate.
+> **S = True.** Bingo! It is said that girls work harder at languages than boys.
+>
+> Some of the above statements may apply to several interpretations.
+
+Le reste de la p.14 est blanc.
+
+---
+
+#### Review Module (manuel p.15–19)
+
+**Intitulé** : la table de la p.6 dit « REVIEW MODULE » ; ce mot n'est imprimé sur aucune des p.15–19. Les pages portent trois bandeaux roses :
+- **Review Session one** (p.15–16) — trois blocs `READING 1`, `READING 2`, `READING 3` ;
+- **Review Session Two : Practise Your Language** (p.17–18) — 7 exercices ;
+- **Review Session Three : Practise Writing** (p.19) — 6 exercices.
+
+##### Review Session one — READING 1 (p.15)
+
+- **Consigne d'ensemble** : « **Read the text, then answer the questions.** »
+- **Texte** (sans titre) :
+  - **Source imprimée** : `www.pacificnet.net` (aligné à droite ; ni auteur ni date).
+  - **Genre** : texte informatif/argumentatif court illustré par une anecdote.
+  - **Longueur** : environ 165 mots, 5 paragraphes. Pas d'illustration.
+  - **Résumé fidèle** : (§1) les amis des animaux préfèrent la compagnie de leurs bêtes à celle d'un humain ; posséder un animal a même sauvé des vies. (§2) On prête aux animaux une forte intuition que les humains n'ont pas ; certains ont pressenti un suicide imminent et sauvé la personne. (§3) Selon Sheldrake, une femme en difficulté conjugale veut en finir en avalant des comprimés ; son épagneul de 15 ans, qui dormait, accourt et, pour la première fois de sa vie, gronde et aboie contre elle. (§4) Choquée, elle pose le flacon et s'assoit sur le canapé ; le chien saute à côté d'elle, lui lèche le visage en remuant tout le corps. (§5) Les animaux réduisent aussi la solitude et l'isolement des « residents », qui sourient, parlent et se sentent mieux.
+  - **Extrait verbatim** : « Besides providing companionship, owning a pet has actually saved lives! »
+  - *Fidélité : « barking at her » sans point final ; « saved human's life » ; « reach out people » [sic].*
+- Intertitre rose « **Questions** » :
+  - **Q1** — « **What is the text type ?** » — options : a) descriptive · b) narrative · c) argumentative · d) expository. **Réponse non imprimée.**
+  - **Q2** — « **Choose the most suitable title for the text.** » — options : a) dangerous pets · b) benefits of pets. · c) saving pets. **Réponse non imprimée.**
+  - **Q3** — « **Choose from the box below the adjectives that best describe the dog mentioned in the text.** » — encadré gris : `faithful – courageous – dangerous – friendly – intelligent – ferocious – intuitive`. **Réponse non imprimée.**
+
+##### Review Session one — READING 2 (p.15–16)
+
+- **Q1** (p.15) — « **a- In your opinion, what is the best gift a father can offer his son or daughter ?** » / « **b- Read the text and find out what gift the writer was given.** » **Réponses non imprimées.**
+- **Texte** : **The Gifts My Father Gave Me** (titre en rose gras, p.15–16).
+  - **Source imprimée** : aucune.
+  - **Genre** : témoignage à la première personne (fils sur son père), finale en anaphore « I'll give my son… ».
+  - **Longueur** : environ 115 mots ; 2 paragraphes (p.15) puis 6 lignes (p.16).
+  - **Résumé fidèle** : le père est naturel, franc, refuse de faire semblant, aimable avec les inconnus, aventureux et curieux ; il a donné au narrateur « the gift of open doors » : le goût de l'aventure, du défi des découvertes et du recommencement sans peur. Le narrateur veut transmettre à son tour : un miroir (pour se voir tel qu'il est, pas par orgueil), un bâton (pour soutenir, pas pour frapper), le savoir (pour ouvrir son esprit, pas pour impressionner), l'amour (pour le connaître, le donner et le recevoir) ; puis il l'enverra dans la vie, bien équipé.
+  - **Extrait verbatim** : « My father gave me the gift of open doors. » · « I'll give my son a stick: not to beat others, but to give support. »
+  - *Fidélité : « He is friendly to strangers adventurous and inquisitive » (virgule manquante) ; « equiped » [sic].*
+- **Q2** (p.16) — « **Complete the table with the necessary information.** » — tableau à 2 colonnes, en-têtes : `The gifts his father gave him.` | `The gifts he will give to his son.` ; une seule ligne vide. **Réponse non imprimée.**
+- **Q3** (p.16) — « **Do you think the gifts are material or moral ? Which ones do you think are more valuable ?** » **Réponse non imprimée.**
+- **Q4** (p.16) — « **Circle the adjectives that best describe a good father according to the writer.** » — encadré gris : `reliable – honest – straightforward – selfish – frank – arrogant – encouraging – proud – authoritarian – truthful – adventurous – friendly.` **Réponse non imprimée.**
+
+##### Review Session one — READING 3 (p.16)
+
+- **Consigne d'ensemble** : « **Read the following text and then do the activities below.** »
+- **Matériel** : 6 phrases désordonnées, VERBATIM :
+  - a- NASA believes that we can learn about ourselves, our origins, and even answer the question as to whether or not life exists on other planets.
+  - b- The billions of dollars could be used to feed the earth's poor and provide much needed housing, not to mention a better quality of life here on earth.
+  - c- Satellites help discover new water resources on our planet.
+  - d- The recent decision by the National Aeronautics and Space Administration (NASA) to explore the planet Mars has caused contradictory reactions.
+  - e- One side of the argument holds that space exploration is essential to the future of mankind.
+  - f- The other side of the argument believes that the money thrown away on space exploration could be better used to help solve immediate problems here on earth.
+  Source : aucune.
+- **Q1** — « **Cross out the irrelevant sentence (the sentence that does not deal with the same topic).** » **Réponse non imprimée.**
+- **Q2** — « **Identify the topic sentence (the sentence containing the main idea).** » **Réponse non imprimée.**
+- **Q3** — « **Reorder the five remaining sentences to get a coherent text.** » **Réponse non imprimée.**
+- **Q4** — « **Do you think the writer is :** » — options : – objective ? · – biased ? · – indifferent ? **Réponse non imprimée.**
+- **Q5** — « **The text is taken from :** » — options : – a diary. · – a history book. · – a scientific magazine. **Réponse non imprimée.**
+
+##### Review Session Two : Practise Your Language (p.17–18)
+
+- **Exercice 1** (p.17) — consigne : « **Fill in the blanks with words from the margin on the right.** »
+  **Matériel** : encadré bleu, texte + dialogue à gauche, colonne de mots en rose à droite (ordre imprimé) : `often` · `sweets` · `hardly` · `sells` · `only` · `lucky` · `boring` · `fashionable` (8 mots pour 7 trous ; le mot en trop n'est pas annoncé par la consigne). Texte VERBATIM :
+  > Sarah always gets her pocket money on Saturdays, but she (1) ----saves any. As soon as she gets the money , she spends it on (2) ----, chocolates and junk food. Today, on her way to school, she came across Kim, her brother's former girlfriend. Kim has just got her first job. She (3) ----clothes in a jeans shop.
+  > Sarah : Hi Kim ! I like your skirt. It's smashing.
+  > Kim : Thanks Sarah. It's from the jeans shop.
+  > Sarah : You're (4) -----,you've got a part- time job. I wish I could quit school and start working. School is so (5) -----.
+  > Kim : Come on Sarah. You're too young for work. You're (6)----- 14.
+  > Sarah : It has nothing to do with age. I need money to buy (7) ------ clothes and new CDs.
+
+  **Réponses non imprimées.**
+
+- **Exercice 2** (p.17) — consigne : « **Choose the correct alternative.** »
+  **Matériel** : texte de 2 paragraphes, 6 choix entre parenthèses en gras. Source imprimée : `http://www.Basic Paragraph Structure.htm` [sic]. Texte VERBATIM :
+  > My hometown is famous for several amazing natural features. First, it is well **(know - known - knowing)** for the Wheaton River, which is very wide and beautiful. On either side of this river, which is 175 feet wide, are many willow trees which have long branches that can move **(grace - gracefully - graceful)** in the wind. In autumn the leaves of these trees fall and cover the riverbanks like golden snow. Also, **(at - on - in )** the other side of the town is Wheaton Hill**, (who - which- whose)** is unusual because it is very steep. Even though it is steep, climbing this hill is not dangerous because there are some firm rocks along the sides that can be used as stairs. There are no trees around this hill, so it stands clearly against the sky and can be **(see - seen - saw)** from many miles away.
+  > The third amazing feature is the Big Old Tree. This tree stands two hundred feet tall and is probably about **(six hundred years old - six hundreds years old - six hundreds year old)**. These three landmarks are amazing and make my hometown a famous place.
+
+  **Réponses non imprimées.**
+
+- **Exercice 3** (p.17) — consigne : « **Supply the right tense/form of the bracketed verbs.** »
+  **Matériel** : texte VERBATIM (verbes en gras, numéros en rose) :
+  > Eventually I arrived in London after a long journey, I **(exhaust)** 1…. and miserable since it was the first time I **(leave)** 2…. my family. I did not **(know)** 3... the way to my hotel, so I got **(lose)** 4…. .In spite of my English which was fluent, the porter couldn't understand me, and I couldn't understand him either. "I am a foreigner", I said,"**(speak)** 5…. slowly please!" My teachers at school never spoke that way.
+
+  **Réponses non imprimées.** *(fidélité : « I did not (know) 3... » — le verbe est déjà précédé de « did not », la forme attendue est donc l'infinitif.)*
+
+- **Exercice 4** (p.17) — consigne : « **Cross the odd man out.** »
+  **Matériel** : tableau de 4 lignes, ordre imprimé :
+  - sight / attack / criminals / murder
+  - work / job / employment / environment
+  - strict / open-minded / lenient / tolerant
+  - want / like / enjoy / rescue
+
+  **Réponses non imprimées.**
+
+- **Exercice 5** (p.18) — consigne : « **Match the situations in column A with the advice in column B. (There is one extra item in B ).** »
+  **Matériel** : tableau à 3 colonnes `Column A` | `Answer` | `Column B` ; colonne Answer : `1---------` à `5---------`.
+
+  | Column A | Answer | Column B |
+  |---|---|---|
+  | **1/** I was very rude to my best friend | 1--------- | **a/** You'd better visit your friends and relatives. |
+  | **2/** I love a girl, but I am too shy to tell her so. | 2--------- | **b/** What about sending a message to her ? |
+  | **3/** I'd love to drive my father's car but I'm afraid he won't let me. | 3--------- | **c/** Why don't you ask him for permission ? |
+  | **4/** I feel lonely and awful. | 4--------- | **d/** If I were you I'd apologize right away. |
+  | **5/** I've been feeling dizzy and exhausted these last days. | 5--------- | **e/** You 'd better stay away. |
+  | | | **f/** I think you should see a doctor. |
+
+  **Réponses non imprimées.** *(fidélité : « You 'd better » avec espace [sic].)*
+
+- **Exercice 6** (p.18) — consigne : « **Put the following words under the corresponding heading. (There should be four words in each column).** »
+  **Matériel** : encadré gris, 12 mots dans l'ordre imprimé : `trumpet / litter / rainforest / warming / diploma / subject / guitar / drop-out / melody / atmosphere / blues / college.` ; tableau à 3 colonnes vides : `Music` | `Environment` | `Education`.
+  **Réponses non imprimées.**
+
+- **Exercice 7** (p.18) — consigne : « **Match the utterances in column A with the corresponding functions in column B. There is one extra function.** »
+  **Matériel** : tableau `Column A` | `Column B` | `Answers`.
+  - Column A (dialogue, numéros en rose) : Customer : Good morning (1) · Receptionist : Can I help you ? (2) · Customer : I'd like to book a single room. (3) · Receptionist : How about the first floor ? (4) · Customer : That's fine. (5) How much is a single room ? (6) · Receptionist : £ 100.
+  - Column B : a-Inquiring about price · b-Making a suggestion · c-Expressing agreement · d-Greeting · e-Offering help · f-Making a polite request · g-Giving order
+  - Answers : `1…` à `6…` (pointillés).
+
+  **Réponses non imprimées.**
+
+##### Review Session Three : Practise Writing (p.19)
+
+- **Exercice 1** — consigne : « **Punctuate and capitalize the following paragraph.** »
+  **Matériel** (VERBATIM, ponctuation et majuscules volontairement absentes) :
+  > i've had lots of jobs in my life I worked in leeds as a part-time shop assistant when I was at school then when I went to university I was employed as a nurse for the elderly it was so enjoyable that I didn't like to leave it.
+
+  **Réponse non imprimée.**
+
+- **Exercice 2** — consigne : « **Reorder these jumbled words to get meaningful sentences.** »
+  - a- left / has / already / friends / any/ of your / school / ? /
+  - b- can / what / illiterate / face / difficulties / people / ? /
+  - c- 2050 / the climate / will / by / change / dramatically. /
+  - d- by / do / it / you / yourself / may /.
+
+  **Réponses non imprimées.**
+
+- **Exercice 3** — consigne : « **Correct the underlined mistakes.** »
+  **Matériel** (erreurs soulignées en gras, numéros en rose) :
+  > When I was young, I used to **going** (1) to the stadium with my father every weekend. **Unfortunatly** (2), one day on the way home, my father was **attaked** (3) by an angry supporter. Since **this** (4) day, we never **go** (5) to the stadium together. It seemed that my father **any longer** (6) likes football.
+
+  **Réponses non imprimées.**
+
+- **Exercice 4** — consigne : « **Match the sentence parts in column A with their corresponding parts in column B, to get meaningful sentences. (There is an extra item in B).** »
+
+  | Column A | Column B |
+  |---|---|
+  | **1-** He crashed into a lorry | **a-** yet, poachers still kill them for their ivory. |
+  | **2-** They didn't have a nice holiday | **b-** so they went to see a film. |
+  | **3-** There are rules to protect the African elephant. | **c-** because he was driving quickly. |
+  | **4-** They couldn't get tickets for the game | **d-** because of the bad weather conditions. |
+  | | **e-** although it was raining. |
+
+  Pas de bande de réponse. **Réponses non imprimées.**
+
+- **Exercice 5** — consigne : « **Reinsert the statements below in the paragraph.** »
+  **Matériel** : encadré bleu, 4 segments :
+  - a- they are both located in rural areas.
+  - b- which is used to raise sheep and cows.
+  - c- of only 10 000 people.
+  - d- when the college students are attending classes.
+  Paragraphe à 4 trous (pointillés) VERBATIM :
+  > My hometown and my college town have several things in common. First, both are small rural communities. For example, my hometown, Gridlock, has a population ………….. Similarly, my college town, Subnormal, consists of about 11,000 local residents. This population reaches 15,000 people …………… A second way in which these two towns are similar is that……… Gridlock is surrounded by many acres of farmland which is devoted mainly to growing corn and soybeans. In the same way, Subnormal lies in the centre of farmland …………
+
+  **Réponses non imprimées.**
+
+- **Exercice 6** — consigne : « **Rearrange the following scrambled sentences to get a coherent paragraph.** »
+  - a- They have to look after them till they become old enough to take care of themselves.
+  - b- The parents' role consists in protecting their children and providing them with the best education they can.
+  - c- They must also try to please them by working hard at school.
+  - d- But it is important not to forget that children must respect their parents.
+  Aucune ligne de réponse imprimée. **Réponse non imprimée.** La p.19 s'arrête là ; la p.20 commence la leçon 1.
+
+---
+
+#### Vocabulaire imprimé — p.6–19
+
+- **Book Map** : listes « Vocabulary » par leçon (voir les tableaux ci-dessus, ordre imprimé). C'est la seule liste lexicale officielle de la tranche.
+- **Diagnostic test** : encadré de l'ex.2 (`appointment – service – close – rent – share – advance – flat – decorating – home – advertisement`).
+- **Review module** : encadrés d'adjectifs (READING 1 Q3 : `faithful – courageous – dangerous – friendly – intelligent – ferocious – intuitive` ; READING 2 Q4 : `reliable – honest – straightforward – selfish – frank – arrogant – encouraging – proud – authoritarian – truthful – adventurous – friendly.`) ; marge de Session Two ex.1 (`often` · `sweets` · `hardly` · `sells` · `only` · `lucky` · `boring` · `fashionable`) ; ex.4 et ex.6 de Session Two (listes ci-dessus).
+
+#### Encadrés de règle / grammaire — p.6–19
+
+**Aucun encadré de règle n'est imprimé.** La grammaire n'apparaît que comme intitulés dans la colonne « Grammar » du Book Map. Le seul encadré de texte suivi est l'« Interpretation » de la Self-Reflection (p.14), transcrit plus haut.
+
+#### Corrigés — p.6–19
+
+- **Diagnostic test (6 ex.) et Review module (25 activités)** : **aucun corrigé imprimé**.
+- **Self-Reflection** : la grille « Interpretation » (p.14) est la seule clé imprimée. Elle interprète des profils de réponses, ce n'est pas un corrigé.
+
+#### Écarts constatés — p.11–19
+
+1. **« REVIEW MODULE » n'est imprimé qu'à la p.6** ; les pages portent « Review Session one / Two : Practise Your Language / Three : Practise Writing ». La Session one n'a pas de sous-titre, contrairement aux deux autres.
+2. **Session Two ex.1** : 8 mots en marge pour 7 trous ; la consigne n'annonce pas de mot en trop (alors que Diagnostic ex.2, Session Two ex.5 et ex.7, Session Three ex.4 l'annoncent).
+3. **Absence de bande de réponse** pour Diagnostic ex.4, Session Three ex.4 et ex.6 ; présente pour Session Two ex.5 et ex.7 ; ligne de réponse pour Diagnostic ex.5.
+4. Les textes de READING 2 et READING 3 n'ont **aucune source imprimée** ; READING 1 cite `www.pacificnet.net` ; Session Two ex.2 cite une pseudo-URL `http://www.Basic Paragraph Structure.htm` [sic].
+5. **Self-Reflection, item S** (« I am a girl. ») et son interprétation (« It is said that girls work harder at languages than boys. ») sont imprimés tels quels — donnée de la source, transcrite sans modification.
+6. Les erreurs des paragraphes « correct the mistakes » (Diagnostic ex.6 ; Session Three ex.3) sont **volontaires** : elles ne sont pas marquées [sic].
+
+---
+
+#### Sondage image — p.6–19
+
+14 pages → seuil = 2 pages (arrondi supérieur de 1,4, minimum 2). Pages sondées mot à mot (couche texte L1 entière confrontée à l'image) :
+- **p.8** (Book Map, page la plus dense) — image redressée à 200 dpi. **2 écarts substantiels** dans la cellule Pronunciation de L16 : (1) le symbole `{ iə }` est éclaté par la couche texte en `{i }` + un « e » isolé sur une autre ligne ; (2) `{ ʃ }` est rendu `{ƒ}`. De plus, la couche texte entrelace les cellules multi-lignes (ex. « Expressing one's opinion / Reflexive pronouns » avant « 100 Uniforms », « Reading » de A5 sur la ligne de la page 82), sans mot faux à l'intérieur des cellules. Le même défaut `[iə]` → `[i ]` + « e » existe p.6 (L4). **Conséquence** : tout le Book Map (p.6–10) a été lu et transcrit à l'image (L3) ; la couche texte n'a servi qu'au contrôle croisé.
+- **p.17** (Review Session Two, la plus dense des p.11–19) — image 110 dpi + recadrage à 220 dpi pour les ex.1–2. **0 écart substantiel** (seule perte : le gras, que la couche texte ne marque pas). Conséquence : aucune ; les autres p.11–19 ont quand même toutes été lues à l'image.
+- Contrôle complémentaire, non obligatoire : p.11 ex.1 à 220 dpi (compte des points des mots tronqués). Concordance avec la couche texte, sauf que celle-ci note « … » (un caractère) là où l'image montre trois points distincts.
+
+#### Pages réellement lues — p.6–19
+
+| Page | Contenu | Barreau |
+|---|---|---|
+| p.6 | Table PAGE + Book Map thèmes I–II (début) | L1 + **L3** (200 dpi, redressée) |
+| p.7 | Book Map thèmes II (fin)–IV | L1 + **L3** (200 dpi, redressée) |
+| p.8 | Book Map thèmes V–VII | L1 + **L3** (200 dpi, redressée) — sondée |
+| p.9 | Book Map thèmes VIII–X | L1 + **L3** (200 dpi, redressée) |
+| p.10 | Book Map thème XI + Appendix | L1 + **L3** (200 dpi, redressée) |
+| p.11 | Diagnostic Test ex.1–3 | L1 + L3 (110 dpi ; ex.1 à 220 dpi) |
+| p.12 | Diagnostic Test ex.4–6 | L1 + L3 (110 dpi) |
+| p.13 | Self-Reflection — questionnaire | L1 + L3 (110 dpi ; vignettes à 220 dpi) |
+| p.14 | Self-Reflection — interpretation | L1 + L3 (110 dpi) |
+| p.15 | Review Session one — READING 1, début READING 2 | L1 + L3 (110 dpi) |
+| p.16 | READING 2 (fin), READING 3 | L1 + L3 (110 dpi) |
+| p.17 | Review Session Two ex.1–4 | L1 + L3 (110 dpi ; haut de page à 220 dpi) — sondée |
+| p.18 | Review Session Two ex.5–7 | L1 + L3 (110 dpi) |
+| p.19 | Review Session Three ex.1–6 | L1 + L3 (110 dpi) |
+
+Hors périmètre, contrôle de borne seulement : en-tête de la p.20 (`LESSON 1 — The Image of Who I Am`), non transcrite.
+
+#### Incertitudes — p.6–19
+
+- **Book Map, thème V** : l'absence d'étiquette est certaine à l'image ; rattacher L12–E5 au thème « Attitudes and Values » repose sur le guide, pas sur le manuel élève.
+- **L14, « 0 » isolé** sous le titre dans la cellule Lessons : caractère imprimé, de sens inconnu (résidu de mise en page probable).
+- **L18, vocabulaire** : « Training / vacation / application » est imprimé dans la cellule de L18 (ligne au-dessus de « Uniform / suppress… »), alors que la cellule d'E6 est vide. L'attribution à E6 est une hypothèse, pas une lecture.
+- **L16 pronunciation** : le cinquième symbole est lu `ʃ` (esh) à 200 dpi ; le quatrième est un `i` surmonté d'un `ə` en exposant, interprété `iə`.
+- **L4 pronunciation** : `[ iə ]` lu à 200 dpi (la couche texte le brise en `[i ]` + « e »).
+- **E1** : « Speaking » est imprimé sous le titre dans la cellule Lessons, pas dans Skills. On ne sait pas s'il s'agit d'un skill déplacé ou d'un reste de titre.
+- **E9 vs A9 (functions)** : l'interversion apparente par rapport au guide est constatée, pas tranchée ; il faut le vérifier sur les pages de leçon p.133 et p.136. *(R-7 : les pages de leçon montrent un A9 d'écriture de journal intime et d'opinions, et un E9 de description de graphiques ; voir « Écarts constatés — A9, E9, E10, A10 », point 2.)*
+
+
+---
+
+### Leçons supplémentaires Arts / Économie — thèmes I à IV (`241203P00`, p.28–32, 42–44, 55–59, 69–72)
+
+Source : « Perform to Learn — Second Year Secondary Education — Student's Book », CNP tunisien, code `241203P00`.
+Pages lues : couche texte L1 (`pdftotext -layout`) **et** image L3 (110 dpi) pour **chacune** des 17 pages ; zooms 220 dpi sur p.55, p.69 et p.72.
+Contrôles hors périmètre, pour les bornes et le rattachement uniquement : préface p.3 et table des matières p.4 (L1 + L3), Book Map p.6–7 (L1 + L3), premières et dernières lignes de p.27, 33, 41, 45, 54, 60, 68, 73 (L1 seulement).
+
+
+---
+
+#### Rattachement et section visée — ce que disent le manuel et la fiche
+
+**Ce que le manuel imprime :**
+- **Préface (p.3), VERBATIM** : « *The book consists of a preface, a book map, a diagnostic test, a review module, a series of 30 lessons, 10 supplementary lessons for Arts and 10 for Economics branches and an appendix.* »
+- **Table des matières (p.4)** : les leçons sont étiquetées « **Arts 1 : … Arts 4** » (en rose, italique) et « **Economics 1 : … Economics 4** » (en bleu ciel, italique). Chacune est placée **dans le bloc de son thème**, après les leçons du tronc commun et avant la ligne blanche qui ouvre le thème suivant. Exception : Arts 3 / Economics 3 suivent le Progress Check 1 (Lesson 8), dont une ligne blanche les sépare.
+- **Code couleur des pages** : l'onglet `LESSON Ax` est **rose** (même rose que le tronc commun) ; l'onglet `LESSON Ex` est **bleu ciel**.
+- **Book Map (p.6–7)** : chaque ligne Ax/Ex est rangée dans la cellule rose du thème. A1/E1 → « **I/ Family life** » ; A2/E2 → suite du bloc « **II/ Communicating with others** » (haut de p.7, cellule rose sans étiquette, continuation de p.6) ; A3/E3 → « **III/ Social life** » ; A4/E4 → « **IV/ Social Problems** ».
+
+**Ce que dit la fiche (§2, « Note sur les branches »)** : les leçons `Ax`/`Ex` sont un « supplément propre aux sections **Arts** et **Économie & Services/Gestion** », optionnel, hors tronc commun. Elles prolongent le thème du tronc commun avec un lexique et des genres propres à la filière. Le §4 de la fiche prévoit 4 sujets compilés, dont `-lettres` et `-eco-services`.
+
+**Correspondance retenue (consigne de mission)** : « Arts » = **section Lettres** ; « Economics » = **section Économie et services**. ⚠️ Le manuel n'imprime **ni** « Lettres » **ni** « Services » : il dit « Arts » et « Economics branches ». L'équivalence vient de la mission et de la fiche, pas de la source.
+
+| Leçon | Titre imprimé (en-tête de leçon) | Pages | Thème du tronc commun | Section visée |
+|---|---|---|---|---|
+| A1 | Hard to Decide | 28–30 | I — Family life | Lettres (manuel : « Arts 1 ») |
+| E1 | The Financial Market | 31–32 | I — Family life | Économie et services (manuel : « Economics 1 ») |
+| A2 | Fairy Tales | 42–43 | II — Communicating with others | Lettres (« Arts 2 ») |
+| E2 | Advertising | 44 | II — Communicating with others | Économie et services (« Economics 2 ») |
+| A3 | Criss-Crossed Lovers | 55–57 | III — Social life | Lettres (« Arts 3 ») |
+| E3 | Business Letters : Enquiry / Reply | 58–59 | III — Social life | Économie et services (« Economics 3 ») |
+| A4 | The Color of Nutrition | 69–70 | IV — Social Problems | Lettres (« Arts 4 ») |
+| E4 | Business Letters : Complaint/Reply | 71–72 | IV — Social Problems | Économie et services (« Economics 4 ») |
+
+**Bornes vérifiées sur les pages** :
+- p.27 se termine par l'encadré d'auto-évaluation de L2 ; A1 ouvre p.28 et finit p.30 avec « The Lighter Side ».
+- E1 ouvre p.31 et finit p.32 (bas de page blanc) ; p.33 ouvre `LESSON 3`.
+- p.41 finit L5 (« Stage Three : On your own ») ; A2 ouvre p.42 et finit p.43.
+- E2 tient sur la seule p.44 ; p.45 ouvre `LESSON 6`.
+- p.54 finit le Progress Check 1 (Self-Evaluation) ; A3 ouvre p.55 et finit p.57 avec « The Lighter Side ».
+- E3 tient sur p.58–59 ; p.60 ouvre `LESSON 9`.
+- p.68 finit L11 (Grammar Summary « CAUSATIVE VERBS ») ; A4 tient sur p.69–70.
+- E4 tient sur p.71–72, p.72 finissant par « The Lighter Side » ; p.73 ouvre `LESSON 12`.
+
+---
+
+#### A1 — Hard to Decide (manuel p.28–30) · Thème I *Family life* · section Lettres (Arts)
+
+**Titre imprimé** : `LESSON A1` (onglet rose) — **Hard to Decide** (p.28). TOC p.4 : « Arts 1 : Hard to decide ». Book Map p.6 : « A1- Hard to Decide ».
+
+**Compétences annoncées dans le manuel** :
+- Stage One → **Speaking** (p.28)
+- Stage Two → **Reading** (p.28–29)
+- Stage Three (p.29–30) → **aucune étiquette de compétence imprimée** sous le bandeau. Le contenu est une question de langue (1), puis l'activité « 2 WRITING ».
+- Book Map p.6 : Skills « Speaking / Reading / Writing » ; Functions « Expressing one's opinion » ; Grammar « On the one hand/on the other hand/ all things considered » ; Vocabulary « Financial/ intention/ lifestyle/ level-headed/ open-minded/ judicious ».
+- Aucun encadré de règle n'est imprimé dans la leçon.
+
+**Structure** :
+- Stage One : Speaking (p.28) — 1 activité.
+- Stage Two : Reading (p.28–29) — 6 activités (1 à 6), texte « Hard to decide » p.28.
+- Stage Three (p.29–30) — 2 activités (1, 2 WRITING).
+- Encadré d'auto-évaluation (p.30), puis « The Lighter Side » (p.30).
+
+##### Stage One : Speaking (p.28)
+
+- **Activité 1** (p.28) — consigne : « **Study the following statements. Share your feelings and opinions with your partner.** »
+  **Matériel** : trois affirmations (lettres a-/b-/c- en rose) :
+  - a- Parents are needed mostly for financial support.
+  - b- When they are eighteen (18), teenagers must be given total freedom and responsibility.
+  - c- Parents often can't manage to understand their children.
+  **Illustration** : photographie d'une jeune femme au bandeau coloré, la tête entre les mains, l'air perplexe. Légende en italique : « *I find it hard to decide* ».
+  **Réponse non imprimée.**
+
+##### Stage Two : Reading (p.28–29)
+
+- **Activité 1** (p.28) — deux sous-parties, imprimées **avant** le texte :
+  - « **a- Read the first sentence of each paragraph and find out whether the text is :** » — trois options sur une ligne, puces roses : `• narrative` `• descriptive` `• argumentative`
+  - « **b- Justify your choice.** »
+  **Réponses non imprimées** (rien n'est coché).
+
+- **Activité 2** (p.29) — consigne : « **Read the text and complete the table with the corresponding information related to the advantages of :** »
+  **Matériel** : tableau à en-tête chapeau « Advantages of », deux colonnes, une ligne vide (fond bleu clair).
+
+  | Advantages of — leaving the family | Advantages of — staying at home |
+  |---|---|
+  | *(vide)* | *(vide)* |
+
+  **Réponse non imprimée.**
+
+- **Activité 3** (p.29) — consigne : « **Which argument does the writer favour ? Justify your answer with details from the text.** » — **Réponse non imprimée.**
+
+- **Activité 4** (p.29) — consigne : « **Match the words and expressions in column A with words and expressions having nearly the same meaning in column B. The words in column A are taken from the text.** »
+  **Matériel** : tableau à deux colonnes (fond bleu clair). ⚠️ Les **deux** en-têtes sont imprimés « **A** » [sic], alors que la consigne parle d'une colonne B. Pas de bande ANSWERS.
+
+  | A | A [sic — colonne B] |
+  |---|---|
+  | **1/** To be on my own. | **a)** To get by / to handle a situation. |
+  | **2/** To manage. | **b)** Willing to accept new ideas. |
+  | **3/** Level-headed. | **c)** To be alone. |
+  | **4/** Open-minded. | **d)** Reasonable. |
+  | **5/** To feel at ease. | **e)** Without worry. |
+  |  | **f)** Upset. |
+
+  *(5 items pour 6 propositions : un distracteur. Les 5 expressions de la colonne de gauche sont **en gras dans le texte** p.28.)*
+  **Réponses non imprimées.**
+
+- **Activité 5** (p.29) — consigne : « **Do you think the writer is :** » — trois options empilées à droite : `a) an adult` / `b) a child` / `or c) a teenager ?` (le mot « or » précède c).
+  **Réponse non imprimée.**
+
+- **Activité 6** (p.29) — deux sous-parties :
+  - « **a- Choose adjectives that best describe the writer and his parents.** »
+    **Matériel** : encadré gris, liste dans l'ordre imprimé :
+    > adventurous / ambitious / sensible / permissive / selfish / old-fashioned / authoritarian / wise.
+    Puis un tableau à deux colonnes vides : « **Parents** » | « **Writer** ».
+  - « **b- Go back to the text justify your choice with precise details.** » [sic — virgule absente après « text »]
+  *(fidélité : la consigne dit « **his** parents » — le manuel fait du narrateur un garçon ; le texte, lui, ne le précise pas.)*
+  **Réponses non imprimées.**
+
+##### Stage Three (p.29–30) — aucune compétence imprimée
+
+- **Activité 1** (p.29) — consigne : « **Answer the 2 questions** »
+  - « a- The writer has two choices. Which expressions does he use to reflect them ? »
+  - « b- The writer finally ends the argument and takes a decision. Which expression does he use for that ? »
+  **Réponses non imprimées.** *(Les expressions visées sont celles que le Book Map annonce en Grammar : « On the one hand / on the other hand / all things considered ». Le manuel ne les nomme pas ici, mais l'activité 2 les donne comme amorces.)*
+
+- **Activité 2 — « WRITING »** (p.30) — consigne VERBATIM :
+  > « Once you finish secondary school education, would you prefer to have your higher education in your home country or abroad ?
+  > Express your opinion and support it with arguments. Follow the framework below. »
+
+  **Matériel — cadre imprimé (framework)**, amorces en gras italique, chacune suivie de lignes de pointillés :
+  > « Leaving the home and living on one's own in a foreign country is a difficult decision.
+  > ***On the one hand,*** ………… *(5 lignes)*
+  > ***On the other hand,*** ………… *(5 lignes)*
+  > ***All things considered,*** ………… *(3 lignes)* »
+
+  **Réponse non imprimée.**
+
+##### Encadré de fin de leçon (p.30) — VERBATIM
+
+> **What I liked most in this lesson :** ..........................................
+> **What I liked least in this lesson :** ..........................................
+
+*(encadré bleu clair, identique à celui du tronc commun.)*
+
+##### The Lighter Side (p.30)
+
+Rubrique de détente, sans consigne ni activité. Titre de rubrique « **The Lighter Side** », puis poème-devinette titré en rose « **The Silent Bee** ». Illustration : photographie d'une abeille butinant une fleur blanche en boule.
+Texte, 5 strophes d'une phrase, VERBATIM :
+> The bee in DEBT is silent because it owes the flowers a lot of pollen and it cannot pay.
+> The bee in DOUBT is silent because it is not sure if it can fly across the desert.
+> The bee in WOMB is silent because it does not want to disturb the child in its blissful slumber.
+> The bee in TOMB IS silent because it does not want to wake the dead.
+> And th bee in PLUMBING is silent because it is afraid it may drown in a pool of water.
+
+Signature : « WENCESLAUS J. N. KOMBA / Dar es Salaam, Tanzania ».
+*(fidélité : « TOMB **IS** silent » en capitales [sic] ; « And **th** bee » [sic] pour « the ». Le jeu porte sur le « b » muet de debt, doubt, womb, tomb, plumbing.)*
+
+##### Texte de lecture (p.28)
+
+- **Titre** : **Hard to decide** (en rose, centré ; le titre de leçon prend la majuscule à « Decide », pas le titre du texte).
+- **Source imprimée** : « **Daily Mail** *(Adapted)* » — ni date ni auteur.
+- **Genre** : texte argumentatif à la première personne (l'activité 1a propose narrative / descriptive / argumentative). Registre standard, plan « pour / contre / conclusion ».
+- **Longueur approximative** : environ 330 mots, 4 paragraphes.
+- **Illustration** : aucune dans le texte (la photo de la page se rattache au Stage One).
+- **Mise en relief** : 5 expressions en gras — « to be on my own », « manage », « level-headed », « felt at ease », « open-minded ». Elles alimentent l'activité 4.
+- **Résumé structuré fidèle** :
+  - **§1 — le dilemme** : le narrateur ne compte pas quitter l'école bientôt, car il faut de hautes qualifications pour trouver un emploi attirant. Il se demande s'il doit continuer à vivre chez ses parents après l'université ou partir vivre seul.
+  - **§2 — « On the one hand » : vivre seul** : la tentation de louer son propre appartement, voir qui il veut, sortir quand il veut, sans que les parents critiquent son mode de vie. Ce serait aussi l'occasion de voir s'il se débrouille sans l'aide financière ni les conseils avisés des parents, donc s'il est vraiment adulte. Mais il devrait alors devenir plus pondéré et mieux organisé.
+  - **§3 — « On the other hand » : rester** : ses parents n'y verraient aucun inconvénient. Ce serait plus sûr que de partir à l'aventure. Il se sent à l'aise avec eux : ils sont plutôt ouverts pour leur âge et il peut compter sur eux dans les difficultés. Il semble logique de profiter de ce cadre confortable.
+  - **§4 — « All things considered » : conclusion** : le bon moment pour s'installer seul ne coïncide pas forcément avec la fin des études. Pourquoi partir s'il est encore heureux chez ses parents ?
+- **Extraits verbatim courts** (≤ 40 mots) :
+  > « On the one hand, it would be terribly tempting to live by myself, rent my own flat, see whoever I want, and go out whenever I please. »
+  > « All things considered, it seems to me that the best time to settle down on one's own doesn't necessarily coincide with the time when one leaves school. »
+- **Détail typographique** : « On the other hand I may choose… » est imprimé **sans virgule** (alors que « On the one hand, » en a une) ; « …than I am now ! » avec espace avant « ! ».
+
+---
+
+#### E1 — The Financial Market (manuel p.31–32) · Thème I *Family life* · section Économie et services (Economics)
+
+**Titre imprimé** : `LESSON E1` (onglet bleu ciel) — **The Financial Market** (p.31). TOC p.4 : « Economics 1 : The financial market ». Book Map p.6 : « E1 The Final Market » [sic], avec « Speaking » imprimé sous le titre dans la colonne Lessons.
+
+**Compétences annoncées dans le manuel** :
+- Stage One → **Vocabulary** (p.31)
+- Stage Two → **Reading comprehension** (p.31–32)
+- Book Map p.6 : Skills « Reading » ; Functions « Defining » ; Grammar (vide) ; Vocabulary « Economist/ stocks / bond / corporation / invest / firm ».
+- Aucun encadré de règle, aucun Stage Three, **aucun encadré d'auto-évaluation**.
+
+**Structure** :
+- Stage One : Vocabulary (p.31) — 2 activités.
+- Stage Two : Reading comprehension (p.31–32) — texte « Financial Markets » avec glossaire, puis 2 activités (p.32, numérotées 1 et 2, sans nouveau bandeau).
+
+##### Stage One : Vocabulary (p.31)
+
+- **Activité 1** (p.31) — consigne : « **Complete with the right forms of the word in the box.** »
+  **Matériel** : schéma en étoile. Au centre, un encadré rose cerné de noir : `Economy`. Cinq bulles bleu ciel en partent, chacune avec une étiquette de nature grammaticale suivie de pointillés :
+  - haut gauche : `(Noun)................`
+  - haut droite : `(Noun)................`
+  - droite : `(Adj)....................`
+  - bas centre : `(Vb)....................`
+  - gauche : `(Adj).....................`
+  **Réponses non imprimées.**
+
+- **Activité 2** (p.31) — consigne : « **Complete the following definitions with the appropriate words you used to complete the bubbles above.** »
+  **Matériel** : 5 définitions à trou (lettres en rose), dans l'ordre imprimé :
+  - a- …………….. : when something makes good use of resources without any waste, or when it does not cost a lot of money to use or operate.
+  - b-…………….: it is the study of how a nation's trade is organized and its money managed.
+  - c-…………….. : to spend less money or use resources more efficiently. *(trou et deux-points imprimés en gras dans l'image)*
+  - d-…………….. means concerned with the finances and trade of a nation or other area.
+  - e-An …………….: is an expert in economics.
+  **Réponses non imprimées.**
+  *(Les cinq définitions correspondent aux cinq bulles. Le manuel ne donne pas les mots.)*
+
+##### Stage Two : Reading comprehension (p.31–32)
+
+*(Texte : voir « Texte de lecture » ci-dessous.)*
+
+- **Activité 1** (p.32) — consigne : « **Answer the following questions :** »
+  - « – Can you say in your own words what a financial market is? »
+  - « – What is the main principle that governs all activities in the financial market? »
+  - « – Why do people prefer to invest in financial markets rather than in banks? »
+  **Réponses non imprimées.**
+
+- **Activité 2** (p.32) — consigne : « **Cross the odd man out.** »
+  **Matériel** : trois encadrés gris (bord bleu), 4 items chacun, ordre imprimé :
+  1. `A firm / a company / an enterprise / a factory`
+  2. `Merchandise / goods / products / bonds`
+  3. `To gain / to profit / to benefit / to invest`
+  **Réponses non imprimées** (rien n'est barré).
+
+Le bas de la p.32 est blanc : pas d'encadré d'auto-évaluation, pas de Lighter Side.
+
+##### Texte de lecture (p.31)
+
+- **Titre** : **Financial Markets** (en rose ; le titre de leçon est au singulier, « The Financial Market »).
+- **Source imprimée** : « *Eastern Michigan University* » (italique, sans date).
+- **Genre** : texte expositif / définitionnel (registre informatif, vocabulaire économique).
+- **Longueur approximative** : environ 110 mots, 2 paragraphes.
+- **Illustration** : aucune.
+- **Mise en relief** : « **stock** » et « **bond** » en rose gras dans le §1.
+- **Glossaire en marge** (colonne de droite, filet bleu, titre « Glossary : » en bleu), VERBATIM :
+  > **Stock :** number of shares issued by a company or the government or an individual shareholder.
+  > **Bond :** a certificate showing you lent someone money, on which it promises to pay you a fixed rate of interest.
+- **Résumé structuré fidèle** :
+  - **§1 — définition** : un marché financier est un lieu où entreprises et particuliers concluent des contrats ou achètent un produit précis, comme une action ou une obligation. Les acheteurs cherchent le prix le plus bas, les vendeurs le plus haut.
+  - **§2 — motivation** : l'intérêt personnel (« economic self-interest ») pousse beaucoup de gens à investir en actions et obligations. Dans les années 1990, environ deux personnes sur cinq aux États-Unis possédaient des actions. On investit parce qu'on pense gagner davantage qu'avec un simple compte d'épargne bancaire.
+- **Extrait verbatim court** :
+  > « Buyers seek to buy at the lowest available price and sellers seek to sell at the highest available price. »
+- **Détail typographique** : « enter into **contacts** » [sic — probablement « contracts »] ; « the U.S.A own stock » (sans point final après U.S.A).
+
+---
+
+#### Vocabulaire imprimé — A1 / E1
+
+- **Book Map p.6** (ordre imprimé) — A1 : `Financial`, `intention`, `lifestyle`, `level-headed`, `open-minded`, `judicious` ; E1 : `Economist`, `stocks`, `bond`, `corporation`, `invest`, `firm`.
+- **A1 p.29, activité 4** : `To be on my own`, `To manage`, `Level-headed`, `Open-minded`, `To feel at ease` / `To get by / to handle a situation`, `Willing to accept new ideas`, `To be alone`, `Reasonable`, `Without worry`, `Upset`.
+- **A1 p.29, activité 6a** : `adventurous`, `ambitious`, `sensible`, `permissive`, `selfish`, `old-fashioned`, `authoritarian`, `wise`.
+- **E1 p.31, glossaire** : `Stock`, `Bond` (définitions verbatim ci-dessus).
+- **E1 p.31, activité 1** : mot-centre `Economy` ; formes attendues non imprimées.
+- **E1 p.32, activité 2** : `firm`, `company`, `enterprise`, `factory`, `Merchandise`, `goods`, `products`, `bonds`, `To gain`, `to profit`, `to benefit`, `to invest`.
+
+#### Encadrés de règle — A1 / E1
+
+Aucun. Les connecteurs « On the one hand / On the other hand / All things considered » apparaissent seulement comme **amorces** du cadre d'écriture (p.30) et en Grammar dans le Book Map (p.6). Aucune règle n'est énoncée.
+
+#### Corrigés — A1 / E1
+
+Aucun corrigé imprimé. Tableaux vides (p.29), options non cochées (p.28, p.29), bulles et définitions à pointillés (p.31), items non barrés (p.32).
+
+---
+
+#### A2 — Fairy Tales (manuel p.42–43) · Thème II *Communicating with others* · section Lettres (Arts)
+
+**Titre imprimé** : `LESSON A2` (onglet rose) — **Fairy Tales** (p.42). TOC : « Arts 2 : Fairy tales ». Book Map p.7 : « A2 - Fairy Tales ».
+
+**Compétences annoncées dans le manuel** :
+- **Aucun bandeau « Stage »** dans toute la leçon. Seules deux étiquettes de compétence en rose : « **Reading** » (sous l'onglet, p.42) et « **Writing** » (milieu de p.42).
+- Book Map p.7 : Skills « Reading/Writing » ; Functions « React to specific content » ; Grammar (vide) ; Vocabulary « Extraordinary / wicked / crafty / conflict / resolve / evil ».
+- Aucun encadré de règle, **aucun encadré d'auto-évaluation**.
+
+**Structure** :
+- « Reading » (p.42) — activités 1 et 2.
+- « Writing » (p.42–43) — une activité non numérotée (p.42), puis activités 3 et 4 (p.43, la numérotation reprend celle de Reading), puis un bloc « ACROSTIC POETRY » (p.43).
+- Illustrations : en haut de p.42, deux dessins (une fée en tutu rose avec baguette étoilée ; un livre ouvert d'où sort un chevalier en armure tenant une lance). En bas de p.43, un photomontage (un chevalier et une jeune femme en robe bleue médiévale, devant un tableau paysager avec château sur une colline).
+
+##### Reading (p.42)
+
+- **Activité 1** (p.42) — consigne-exposé VERBATIM (en gras) :
+  > « **Fairy tales or stories are stories about small imaginary people, accounts often hard to believe about magical places and extraordinary events. Fairy tales have special story starters such as the following :** »
+
+  **Matériel** : liste de 10 amorces, ordre imprimé :
+  - – Once upon a time……….
+  - – Long, long ago…………
+  - – On a distant land…………
+  - – Many years ago in a small village…..
+  - – There once was a……………
+  - – In a faraway land…………
+  - – The princess was sad this day because…..
+  - – Once there was a prince who……
+  - – The magical kingdom of……
+  - – It was the summer of………
+
+  *(Aucune tâche explicite n'est demandée : c'est un apport de connaissances, sans question.)*
+
+- **Activité 2** (p.42) — consigne VERBATIM (en gras ; « good versus evil plot » en rose) :
+  > « **Fairy tales usually have a good versus evil plot. Sometimes it is the prince against the evil monster or the princess against a wicked witch. Sometimes it is a young girl or boy against a hungry wolf or a mean wizard (magician).**
+  > **Think about the fairy tales you have read. Select 2 and describe them as indicated in the table below.** »
+
+  **Matériel** : tableau à 3 colonnes, une ligne vide :
+
+  | Fairy tale title | Names of GOOD characters | Names of EVIL characters |
+  |---|---|---|
+  | *(vide)* | *(vide)* | *(vide)* |
+
+  **Réponse non imprimée.**
+
+##### Writing (p.42–43)
+
+- **Activité non numérotée** (p.42) — consigne (en gras ; « a conflict between the good and evil characters » en rose) : « **Each of these 2 fairy tales is built around a conflict between the good and evil characters. Take one of them and explain the conflict in the story.** » — 3 lignes de pointillés. **Réponse non imprimée.**
+
+- **Activité 3** (p.43) — consigne (en gras ; « happy endings » en rose) : « **Fairy tales usually have happy endings. They end with the characters resolving their problems, being rewarded and living happily ever after. How did the fairy tale you selected end ?** » — 3 lignes de pointillés. **Réponse non imprimée.**
+
+- **Activité 4** (p.43) — consigne : « **Now write a summary of the fairy tale you selected** » (sans point final) — 3 lignes de pointillés. **Réponse non imprimée.**
+
+- **Bloc « ACROSTIC POETRY »** (p.43, titre en capitales grasses, non numéroté) :
+  - Définition VERBATIM : « An acrostic poem is one where you choose a word or name and use each letter in the name as the beginning of a word or line that tells something about that person or topic. »
+  - Exemple, VERBATIM : « ***Example :*** *An acrostic poem using the word* ***"SUN."*** » (« "SUN." » en rose), suivi de trois lignes dont l'initiale est en rose :
+    > **S**ometimes when we go to the beach, we get sun burnt.
+    > **U**sually if we put Sun block on our skin, we will not burn.
+    > **N**oon is when we really risk burning.
+  - Consigne (en gras) : « **Now write your acrostic poem using the word "school".** »
+  - **Matériel** : colonne de droite, 6 lignes à pointillés amorcées par les lettres en rose, dans l'ordre : `S…` `C…` `H…` `O…` `O…` `L…`.
+  **Réponse non imprimée.**
+  *(fidélité : la couche texte L1 range ces six lettres à côté de l'exemple SUN. L'image montre qu'elles forment une colonne autonome, à droite, réservée au poème « school ».)*
+
+##### Texte de lecture — A2
+
+**Aucun texte de lecture** : la leçon s'appuie sur les contes que l'élève connaît déjà. Les seuls textes imprimés sont les consignes-exposés des activités 1 à 3 et l'exemple d'acrostiche.
+
+---
+
+#### E2 — Advertising (manuel p.44) · Thème II *Communicating with others* · section Économie et services (Economics)
+
+**Titre imprimé** : `LESSON E2` (onglet bleu ciel) — **Advertising** (p.44). TOC : « Economics 2 : Advertising ». Book Map p.7 : « E2 Advertising ».
+
+**Compétences annoncées dans le manuel** :
+- Stage One → **Speaking** (p.44)
+- Stage Two → **Writing** (p.44)
+- Book Map p.7 : Skills « Speaking/Writing » ; Functions « Advertising / persuading » ; Grammar (vide) ; Vocabulary « Arise / promote / brand/ to hire ».
+- Aucun encadré de règle, **aucun encadré d'auto-évaluation** (la leçon tient sur une page).
+
+**Structure** : Stage One (1 activité non numérotée) ; Stage Two (activités 1, 2, 3).
+
+##### Stage One : Speaking (p.44)
+
+- **Activité non numérotée** (p.44) — consigne : « **Group work : Join a group to discuss one of the statements below, then inform the others about the functions and benefits of advertising.** »
+  **Matériel** : 6 slogans dans des bandeaux bleu clair (texte gras), disposés en quinconce. Ordre de lecture de haut en bas, de gauche à droite :
+  1. « When advertising does its job, millions of people keep theirs. » (centré)
+  2. « Good advertising doesn't just inform. It sells. » (gauche)
+  3. « Advertising helps people find new jobs » (droite, sans point)
+  4. « A good advert arouses a customer's interest enough to result in a purchase. » (centré)
+  5. « Advertising keeps a company going strong » (gauche, sans point)
+  6. « Advertising promotes the company's image » (droite, sans point)
+  **Réponse non imprimée.**
+
+##### Stage Two : Writing (p.44)
+
+- **Activité 1** (p.44) — consigne : « **Study this poster and find out the most important components.** »
+  **Matériel** : une affiche publicitaire en couleur pour une marque d'aliments pour chats, « **kitekat** » (logo dans une bulle blanche à droite). Un chat roux de dessin animé, souriant, tient deux boîtes vertes du produit. Sur les boîtes on lit la mention promotionnelle « WIN A FREE ODEON KID'S TICKET » (texte petit ; lisible à 170 dpi, R-7). Fond vert.
+  **Réponse non imprimée.**
+
+- **Activité 2** (p.44) — consigne VERBATIM :
+  > « **A Tunisian company is producing soon a new brand of computers. You have been hired by the company in order to choose a name for the new product and to design an ad.**
+  > **Produce a poster, bearing in mind that the name you are going to choose should attract the consumers and that the poster should contain the necessary information.** »
+  **Réponse non imprimée.**
+
+- **Activité 3** (p.44) — consigne : « **Exchange your poster with a partner.** » — pas de réponse attendue.
+
+##### Texte de lecture — E2
+
+**Aucun texte de lecture.** Supports : les 6 slogans et l'affiche Kitekat.
+
+---
+
+#### Vocabulaire imprimé — A2 / E2
+
+- **Book Map p.7** — A2 : `Extraordinary`, `wicked`, `crafty`, `conflict`, `resolve`, `evil` ; E2 : `Arise`, `promote`, `brand`, `to hire`.
+- **A2, consignes** (mots du Book Map effectivement employés) : `extraordinary` (act.1), `wicked` (act.2), `evil` (act.2, Writing), `conflict` (Writing), `resolving` (act.3). `crafty` n'apparaît pas dans les p.42–43.
+- **A2, lexique du conte** : `fairy tales`, `story starters`, `good versus evil plot`, `prince`, `princess`, `monster`, `witch`, `wolf`, `wizard (magician)`, `happy endings`, `living happily ever after`, `acrostic poem`.
+- **E2, slogans** : `inform`, `sells`, `advert`, `arouses`, `customer's interest`, `purchase`, `promotes`, `company's image` ; consigne 2 : `brand`, `hired`, `product`, `ad`, `poster`, `consumers`.
+  *(Book Map « Arise » vs page « arouses » : voir Écarts.)*
+
+#### Encadrés de règle — A2 / E2
+
+Aucun. La définition de l'acrostiche (p.43) est un encadré de méthode, recopié verbatim ci-dessus.
+
+#### Corrigés — A2 / E2
+
+Aucun corrigé imprimé.
+
+---
+
+#### A3 — Criss-Crossed Lovers (manuel p.55–57) · Thème III *Social life* · section Lettres (Arts)
+
+**Titre imprimé** : `LESSON A3` (onglet rose) — **Criss-Crossed Lovers** (p.55). TOC : « Arts 3 : Criss-crossed lovers ». Book Map p.7 : « A3- Criss-crossed lovers ».
+
+**Compétences annoncées dans le manuel** :
+- **Aucun bandeau « Stage » ni étiquette de compétence.** Seule une consigne d'en-tête : « **Read the text and then do the activities.** » (p.55). L'activité 4 porte le mot « **WRITING** ».
+- Book Map p.7 : Skills « Reading / Writing » ; Functions « Narrating past events/ talking about one's life » ; Grammar « **The present perfect** » ; Vocabulary « To propose to sb. / to miss / heartbroken / impulsive / weary ».
+- Aucun encadré de règle, **aucun encadré d'auto-évaluation**.
+
+**Structure** : texte (p.55) → activités 1, 2, 3 (p.56) → 4 WRITING (p.57) → « The Lighter Side » (p.57).
+
+##### Activités (p.56–57)
+
+- **Activité 1** (p.56) — consigne : « **Read the following statements and say whether they are true, false or not mentioned in the text.** »
+  **Matériel** : 8 affirmations (lettres roses), ordre imprimé :
+  - a- Johnstone and Dolby are from Britain.
+  - b- They met in Britain.
+  - c- Johnstone decided to take a year off from work to travel around Australia.
+  - d- Johnstone got a job in Sydney so he could start saving money for a surprise flight to Britain.
+  - e- Dolby is older than Johnstone.
+  - f- It took Dolby 24 hours to get to Sydney from London.
+  - g- Johnstone was met at Dolby's apartment door by her roommate.
+  - h- Johnstone stayed longer in Britain than Dolby stayed in Sydney.
+  Pas de colonnes T/F/NM ni de bande ANSWERS. **Réponses non imprimées.**
+
+- **Activité 2** (p.56) — consigne en deux temps :
+  - « **Guessing the meaning through context : The word "miss" is used in the article five times but with 3 different meanings which are :** » (« "miss" » en rose)
+    - a- do not notice something or someone.
+    - b- something is not in its usual place.
+    - c- feel sad because the person is not with you.
+  - « **Look at the following excerpts from the passage and choose the best option (a, b or c) for each usage of "miss".** »
+    **Matériel** : 5 extraits, VERBATIM :
+    - « – Par. 1: Ian Johnstone missed his girlfriend so much he flew back to Britain from Australia to propose to her. 'Missed' means: »
+    - « – Par. 2: He and Amy Dolby even managed to miss each other in the airport lounge in Singapore. 'Miss' means: »
+    - « – Par. 6: Ian's rucksack and most of his clothes were missing.' Missing' means: » [sic — apostrophe et espace mal placés]
+    - « – Par. 7: But he was missing Dolby so much he got a job on a Sydney building site and started saving for a surprise. 'Missing' means: »
+    - « – Par. 9: "I really missed Amy and I'd been thinking about her all the time." 'Missed' means: »
+  **Réponses non imprimées.**
+  *(fidélité : l'extrait « Par. 2 » est **abrégé** par rapport au texte p.55, qui dit « …miss each other when they sat in the same airport lounge in Singapore at the same time to wait for connecting flights ».)*
+
+- **Activité 3** (p.56) — consigne : « **Read the text and reorder the following events. Use numbers from 1 to 12. (Some of the events happened at the same time!)** »
+  **Matériel** : 12 événements (puces roses), dans l'**ordre imprimé** (désordonné) :
+  1. Johnstone proposed to Dolby over the phone.
+  2. He started working at a Sydney building site.
+  3. Dolby returned to Britain.
+  4. Ian Johnstone flew to Britain.
+  5. Johnstone flew to Britain to propose to his girlfriend Amy Dolby.
+  6. She waited for her connecting flight in the airport lounge in Singapore.
+  7. Amy Dolby flew from London to see Ian Johnstone.
+  8. He waited for his connecting flight in the airport lounge in Singapore.
+  9. Johnstone went to Amy's apartment in Britain but she wasn't there.
+  10. Dolby called Johnstone from Australia.
+  11. Dolby was greeted at Ian's flat by Ian's flatmate.
+  12. Johnstone returned to Australia.
+  *(numéros ajoutés ici pour repérer l'ordre imprimé ; le manuel n'imprime que des puces. Remarque : « Ian Johnstone flew to Britain » et « Johnstone flew to Britain to propose… » décrivent le même vol. Le dernier item, « Johnstone returned to Australia », n'est pas raconté explicitement : le texte dit seulement qu'il dut rester deux semaines en Grande-Bretagne.)*
+  **Réponse non imprimée.**
+
+- **Activité 4 — « WRITING »** (p.57) — consigne VERBATIM : « **Amy is at Ian's apartment in Sydney. Ian is at Amy's apartment in Britain. Amy phones her apartment in Britain. Below is the start of the telephone conversation. Imagine the rest.** »
+  **Matériel — amorce de dialogue imprimée**, VERBATIM :
+  > *(ring, ring, ring, ring, ring….)*
+  > **Ian:** Hello?
+  > **Amy:** Ian, is that YOU?
+  > **Ian:** Yeah, it's me! Where are YOU?
+  > **Amy:** I'm afraid I'm at your flat in Sydney.
+  > **Ian:** Are you winding me up?
+  > **Amy:** No, I'm really here. I'm so sorry.
+  > **Ian:** No, I'M sorry........................................
+  > *(3 lignes de pointillés)*
+
+  **Illustration** : photographie d'un homme à lunettes, au téléphone (combiné noir).
+  **Réponse non imprimée.**
+
+##### The Lighter Side (p.57)
+
+Rubrique sans consigne ni activité. Titre de rubrique « **The Lighter Side** », puis texte titré en rose « **A Happy Accident** ». Illustration : dessin d'un masque de théâtre jaune souriant sur fond violet et rouge.
+- **Genre** : court récit anecdotique à la première personne (une mère s'adresse à son enfant : « your father and me »). Environ 130 mots, 1 paragraphe.
+- **Résumé fidèle** : la narratrice devait commencer un emploi dans un cabinet d'avocats un lundi. La veille, au parc, un garçon blond timide qui avait le béguin pour elle lui lança un trognon de pomme dans l'œil. Gênée par son œil au beurre noir, elle se fit porter malade ; on la rappela pour lui dire que le poste était pourvu. L'emploi suivant fut celui où elle rencontra le père de l'enfant. Elle se demande souvent ce que serait sa vie sans ce trognon de pomme.
+- **Extrait verbatim** : « I often think of that apple core and wonder what my life would be like if it had never been thrown. »
+- **Détail typographique** : « I had passed all the interviews. And had been notified… » ; « …walking in the park. When a blond boy… » — phrases fragmentées par un point [sic].
+
+##### Texte de lecture (p.55)
+
+- **Titre** : celui de la leçon, **Criss-Crossed Lovers** (pas de titre propre au texte).
+- **Source imprimée** : « **www.english-to-go.com** » (gras). Le texte s'ouvre sur une dateline d'agence : « LONDON Thursday July 26 (Reuters)- ». Pas d'année.
+- **Genre** : article de presse (dépêche Reuters adaptée), récit au passé avec citations au discours direct. Registre journalistique, avec quelques expressions familières britanniques (« winding me up », « cried my eyes out », « flat mate »).
+- **Longueur approximative** : environ 370 mots, en **11 paragraphes numérotés** (numéros en rose gras), sur deux colonnes : §1–6 à gauche, §7–11 à droite.
+- **Illustration** : photographie d'un couple face à face (la femme brune tend la main, l'homme tient un petit objet sous globe de verre), sous la source, colonne de droite.
+- **Résumé structuré fidèle** :
+  - **§1** — Ian Johnstone, à qui sa petite amie manquait tant, rentre d'Australie en Grande-Bretagne pour la demander en mariage. Elle a fait la même chose en sens inverse.
+  - **§2** — Lui et Amy Dolby se ratent même dans la même salle d'aéroport à Singapour, en attendant leurs correspondances.
+  - **§3** — Dolby, effondrée en découvrant qu'il est parti pour Londres, déclare au *Times* que c'était comme une mauvaise plaisanterie.
+  - **§4** — Elle le décrit comme la personne la plus romantique qu'elle connaisse ; leur problème : ils sont tous deux impulsifs et cherchent toujours à se surprendre.
+  - **§5** — Après un vol de 11 000 miles, elle est accueillie par le colocataire stupéfait de Johnstone.
+  - **§6** — Elle comprend en voyant que le sac à dos et la plupart des vêtements d'Ian ont disparu ; elle pleure sur le bord de son lit.
+  - **§7** — Retour en arrière : Johnstone, maçon de 27 ans, avait pris un an pour parcourir l'Australie. Dolby, secrétaire de 26 ans, lui manquait tant qu'il a pris un emploi sur un chantier de Sydney pour économiser en vue d'une surprise.
+  - **§8** — Il s'est envolé pour la Grande-Bretagne et s'est présenté chez elle avec une bague de fiançailles, du champagne et des fleurs.
+  - **§9** — Citation de Johnstone : elle lui manquait ; il croyait qu'elle se moquait de lui quand elle l'a appelé d'Australie.
+  - **§10** — Il la demande en mariage au téléphone ; elle accepte, sans savoir s'il fallait rire ou pleurer.
+  - **§11** — Les amis de Johnstone font visiter Sydney à Dolby avant qu'elle rentre, épuisée. Johnstone doit rester deux semaines en Grande-Bretagne faute de pouvoir changer son billet.
+- **Extraits verbatim courts** :
+  > « Ian Johnstone missed his girlfriend so much he flew back to Britain from Australia to propose to her. The problem is she did the same in the opposite direction. »
+  > « I think our problem is that we are both quite impulsive people. »
+- **Détails typographiques** : §11 « a tour of **Sidney** » [sic] (partout ailleurs « Sydney ») et finale « ticket**;** » (point-virgule au lieu d'un point) ; §3 « told Times: » (sans article) ; §5 « flat mate » en deux mots, mais « flatmate » en un mot dans l'activité 3 ; §3 ouvre des guillemets qui se ferment seulement à la fin du §4.
+
+---
+
+#### E3 — Business Letters : Enquiry / Reply (manuel p.58–59) · Thème III *Social life* · section Économie et services (Economics)
+
+**Titre imprimé** : `LESSON E3` (onglet bleu ciel) — **Business Letters : Enquiry / Reply** (p.58). TOC p.4 : « Economics 3 : Business letters : **Inquiry**/Reply ». Book Map p.7 : « E3 Business letters **Inguiry**/Reply » [sic].
+
+**Compétences annoncées dans le manuel** :
+- **Aucun bandeau « Stage »** ; une seule étiquette de compétence : « **Reading** » (p.58).
+- Book Map p.7 : Skills « Reading » ; Functions « Enquiring / replying » ; Grammar (vide) ; Vocabulary « Catalogue / sample / trade / negotiate / authorize ».
+- Aucun encadré de règle, **aucun encadré d'auto-évaluation**, pas de Lighter Side.
+
+**Structure** : activité 1 (p.58) → lettre (1) (p.58) → lettre de réponse (p.59) → activités 2, 3, 4 (p.59).
+
+##### Activités (p.58–59)
+
+- **Activité 1** (p.58) — consigne : « **Survey the two letters and say which was written first.** » — **Réponse non imprimée.**
+  *(fidélité : la première lettre est annoncée par une légende qui donne déjà la réponse : « (1)Letter from a French importer of fashion goods to a British exporter. » La seconde lettre n'a **aucune** légende « (2) ». Les dates 16 et 19 February, 2005 tranchent aussi la question.)*
+
+- **Activité 2** (p.59) — consigne : « **Read and find out the purpose of the two letters.** » — **Réponse non imprimée.**
+
+- **Activité 3** (p.59) — consigne : « **Answer the following questions :** »
+  - « a- What does FOURNIER ET CIE trade in? »
+  - « b- What request have they made? »
+  - « c- What arrangements has the Western Shoe Co. made? »
+  **Réponses non imprimées.**
+
+- **Activité 4** (p.59) — consigne : « **Find words/expressions in the 2 letters having nearly the same meaning as the following :** »
+  **Matériel** : 5 définitions (lettres roses) ; entre parenthèses, la ou les lettres où chercher :
+  - a- A book containing pictures and informations about goods that you can buy. (letters 1, 2) *[« informations » sic]*
+  - b- The activity of buying and selling or exchanging goods. (letter 2)
+  - c- A small part or amount of something that is examined in order to find out something about the whole. (letters 1, 2)
+  - d- To discuss something in order to reach an agreement, especially in business. (letter 2)
+  - e-To give official or legal permission for something. (letter 2)
+  **Réponses non imprimées.** *(Ces 5 définitions recouvrent les 5 mots du Book Map : catalogue, trade, sample, negotiate, authorize. Le manuel ne donne pas les mots.)*
+
+##### Textes de lecture (p.58–59) — deux lettres commerciales encadrées (filet bleu)
+
+**Lettre (1) — demande de renseignements (p.58)**, mise en page VERBATIM :
+> FOURNIER ET CIE
+> Importers of Fashion Goods
+> PARIS *(à gauche)* — Avenue Ravigny 14 / Paris XV *(à droite)*
+> 16 February, 2005. *(à droite)*
+> The Western Shoe Co. Ltd
+> Dear Sirs,
+> *[4 paragraphes]*
+> Yours faithfully
+> FOURNIER ET CIE SA
+> J. du Pont
+> Managing Director
+
+- **Corps** (environ 90 mots, 4 paragraphes), résumé fidèle :
+  - §1 : l'ambassade britannique à Paris leur a appris que la société produit pour l'export des chaussures et gants faits main, en matières naturelles.
+  - §2 : la demande en France pour ce type de produits de qualité est régulière ; les ventes ne sont pas élevées, mais les modèles à la mode se vendent bon prix.
+  - §3 : demande du catalogue, des prix export et conditions de paiement, d'échantillons des cuirs et, si possible, de spécimens d'articles.
+  - §4 : formule de clôture.
+- **Extrait verbatim** : « Will you please send us your catalogue and full details of your export prices and terms of payment, together with samples of leathers used in your articles… »
+- **Clôture** : « We're looking forward to hearing from you. » (forme contractée dans une lettre formelle).
+
+**Lettre de réponse (p.59)** — sans légende —, mise en page VERBATIM :
+> W S C *(gras)*
+> Western Shoe  Company Ltd .
+> YEOVIL, SOMERSET S19 3AF
+> ENGLAND
+> 19 February, 2005
+> Fournier et Cie SA
+> Avenue Ravigny L4 *[sic — « 14 » dans la lettre 1]*
+> Paris XV
+> FRANCE
+> Dear Sirs *(sans virgule)*
+> *[4 paragraphes]*
+> Yours faithfully
+> WESTERN SHOE COMPANY LTD
+> S. Granville
+> Export sales manager
+
+- **Corps** (environ 120 mots, 4 paragraphes), résumé fidèle :
+  - §1 : remerciements pour la demande du 16 février et pour l'intérêt porté aux produits.
+  - §2 : prix export et conditions de paiement joints ; un catalogue est expédié le jour même.
+  - §3 : le représentant pour l'Europe, Mr. J. Needham, sera à Paris du 24 au 28 du mois. Il prendra rendez-vous, aura avec lui une gamme complète d'échantillons et est habilité à discuter des conditions d'une commande et à négocier un contrat.
+  - §4 : la société pense que ses articles conviendront à leur clientèle et espère faire affaire avec eux.
+- **Extrait verbatim** : « He will have with him a full range of samples of our hand-made lines, and is authorized to discuss the terms of an order with you to negotiate a contract » — **sans point final** [sic].
+- **Genre** : correspondance commerciale formelle (registre « business English » britannique) ; paire *enquiry* / *reply*.
+
+---
+
+#### A4 — The Color of Nutrition (manuel p.69–70) · Thème IV *Social Problems* · section Lettres (Arts)
+
+**Titre imprimé** : `LESSON A4` (onglet rose) — **The Color of Nutrition** (p.69, orthographe américaine). Titre du texte : **The Colour of Nutrition** (britannique). TOC : « Arts 4 : The colour of nutrition ». Book Map p.7 : « A4 : The Colour of Nutrition ».
+
+**Compétences annoncées dans le manuel** :
+- Stage One → **Pre-reading** (p.69)
+- Stage Two → **Reading** (p.69–70)
+- Stage Three → **Writing** (p.70)
+- Book Map p.7 : Skills « Reading / Writing » ; Functions « Advising about health. » ; Grammar (vide) ; Vocabulary « Nutrition / diet / consumption / fat(n.) / loaded with / chemicals / decline / fountain / peel(v.) / benefits / promoting. »
+- Aucun encadré de règle. **Encadré d'auto-évaluation présent** (p.70).
+
+**Structure** : Stage One (3 activités) ; Stage Two (texte + activités 1 à 5) ; Stage Three (1 activité) ; encadré de fin.
+
+##### Stage One : Pre-reading (p.69)
+
+- **Activité 1** — consigne : « **Look at the picture, read the caption and guess the topic of the lesson.** »
+  **Matériel** : photographie d'un assortiment de fruits coupés (pastèque, papaye, agrumes, pomme verte, ananas…). Légende en gras : « **fountain of youth** ».
+  **Réponse non imprimée.**
+- **Activité 2** — consigne : « **Most people like to eat fruits and vegetables. Do you know why?** » — **Réponse non imprimée.**
+- **Activité 3** — consigne : « **Complete the proverb: Each dash stands for a word.** »
+  **Matériel** : « **"An ___a day ___the doctor___"** » (3 tirets = 3 mots manquants).
+  **Réponse non imprimée.** *(Le proverbe visé est « An apple a day keeps the doctor away », mais il n'est pas imprimé.)*
+
+##### Stage Two : Reading (p.69–70)
+
+- **Activité 1** (p.69) — consigne : « **Read the introduction and check your guesses and answers.** » — **Réponse non imprimée.**
+  *(fidélité : la consigne dit « the introduction », mais c'est le texte entier, 5 paragraphes, qui suit.)*
+
+- **Activité 2** (p.70) — consigne : « **Read the text and complete the table about fruits and vegetables.** »
+  **Matériel** : tableau à 2 colonnes, une ligne vide :
+
+  | Natural Characteristics | Health Benefits |
+  |---|---|
+  | *(vide)* | *(vide)* |
+
+  **Illustration** : photographie d'une jeune femme buvant un verre de jus d'orange.
+  **Réponse non imprimée.**
+
+- **Activité 3** (p.70) — consigne : « **The following statements are false. Justify with details from the text.** »
+  - a-Nutrition experts suggest we decrease the amount of fruits and vegetables we consume.
+  - b-Only very colourful fruits and vegetables are recommended for their health-promoting virtues.
+  - c- All fruits and vegetables share the same health-promoting virtues.
+  **Réponses non imprimées.**
+
+- **Activité 4** (p.70) — consigne : « **Which do you think is better, to eat an apple with or without the skin ? Justify with details from the text.** »
+  **Illustration** : photographie d'une jeune femme croquant une pomme.
+  **Réponse non imprimée.**
+
+- **Activité 5** (p.70) — consigne : « **Find out what the following sentence parts mean?** » [sic — point d'interrogation après une injonction]
+  **Matériel** : 4 expressions (repérées dans le texte en rose gras), chacune avec 3 options à puces, ordre imprimé :
+  - **a- Vast spectrum: (par.1)** — • Large range. / •great species. / • mixed choice.
+  - **b- age-related cognitive decline: (par.3)** — • nervous breakdowns related to old age. / • mental deterioration caused by aging. / • physical weakening caused by old age.
+  - **c- A detailed account: (par.3)** — • An original story. / • A brief summary. / • A complete report.
+  - **d- Pigment power: (par.5)** — • The power of colours / • the power of chemicals / • The power of fibres
+  *(fidélité : majuscules irrégulières à l'initiale des options [sic] — « great species », « the power of chemicals ».)*
+  **Réponses non imprimées** (aucune puce cochée).
+
+##### Stage Three : Writing (p.70)
+
+- **Activité non numérotée** — consigne VERBATIM : « **You have decided to participate in a campaign organised by your school to sensitise students to the importance of healthy food. Write an article to your school magazine . The following hints may help you.** » [sic — espace avant le point]
+  **Matériel — pistes**, verbe en rose gras, VERBATIM :
+  > **Avoid** junk food ; fat ; artificial ingredients ; canned food.
+  > **Consume** fruit and vegetables , healthy food
+  > **Have** a balanced diet
+  **Réponse non imprimée.**
+
+##### Encadré de fin de leçon (p.70) — VERBATIM
+
+> **What I liked most in this lesson :** ............................................
+> **What I liked least in this lesson :** ............................................
+
+##### Texte de lecture (p.69)
+
+- **Titre** : **The Colour of Nutrition** (rose, centré).
+- **Source imprimée** : « **New York Times** *(adapted)* » — pas de date ni d'auteur.
+- **Genre** : article de vulgarisation santé/nutrition, à visée de conseil. Registre journalistique informatif.
+- **Longueur approximative** : environ 340 mots, 5 paragraphes numérotés (numéros roses).
+- **Mise en relief** (rose gras) : « vast spectrum » (§1), « age-related » (§3), « detailed account » (§3), « Pigment Power » (§5). Elles alimentent l'activité 5.
+- **Résumé structuré fidèle** :
+  - **§1** — « Colorize your diet » : c'est le dernier conseil des nutritionnistes qui ont étudié les vertus santé du vaste éventail de fruits et légumes colorés disponibles.
+  - **§2** — Deux livres récents, « What Color Is Your Diet ? » et « The Color Code », insistent sur la nécessité de consommer davantage de fruits et légumes et de varier les couleurs. Le bénéfice en santé et en poids peut être considérable.
+  - **§3** — Presque tous les fruits et légumes sont pauvres en graisses, riches en fibres et en substances chimiques naturelles protectrices (maladies cardiaques, cancer, déclin cognitif lié à l'âge, cataracte). Même les plus pâles (ail, oignons, chou, céleri) ont des vertus notables. « The Colour Code » détaille les substances protectrices et leurs effets sur les organes.
+  - **§4** — Fruits et légumes sont ce qui ressemble le plus à une fontaine de jouvence. Mais ils ne se valent pas tous : les auteurs de « The Colour Code » les répartissent en quatre groupes de couleur (rouge, orange-jaune, vert, bleu-violet), chacun avec ses vertus propres.
+  - **§5** — Message commun : « Pigment Power ». Il faut inclure le plus de couleurs végétales possible dans l'alimentation quotidienne, donc souvent manger la peau, source la plus riche en nutriments protecteurs. Il faut éviter d'éplucher pommes, pêches et aubergines.
+- **Extraits verbatim courts** :
+  > « Colorize your diet. »
+  > « So try to avoid peeling foods like apples, peaches and eggplant or you will lose their most concentrated source of beneficial chemicals. »
+- **Détails typographiques** : orthographes américaine et britannique mêlées (« Color / Colour », « colored / colourful », « fiber / fibres ») ; incise « this community_garlic, onions, cabbage, celery and the like_ have… » avec des **tirets bas** au lieu de tirets [sic] ; « virtues.The Colour Code " gives » — espace manquante et **guillemet ouvrant absent** [sic] ; titres de livres entre guillemets droits espacés (« " What Color Is Your Diet ? " »).
+
+---
+
+#### E4 — Business Letters : Complaint/Reply (manuel p.71–72) · Thème IV *Social Problems* · section Économie et services (Economics)
+
+**Titre imprimé** : `LESSON E4` (onglet bleu ciel) — **Business Letters : Complaint/Reply** (p.71). TOC : « Economics 4 : Business letters : Complaint / Reply ». Book Map p.7 : « E4 Business letters Complaint/ Reply ».
+
+**Compétences annoncées dans le manuel** :
+- **Aucun bandeau « Stage »** ; une seule étiquette : « **Reading** » (p.71).
+- Book Map p.7 : Skills « Reading/ writing » ; Functions « Complaining / replying complaint » ; Grammar (vide) ; Vocabulary « Complaint / apology / delivery /dispatch / ».
+- Aucun encadré de règle, **aucun encadré d'auto-évaluation**. « The Lighter Side » en fin de p.72.
+
+**Structure** : activité 1 + deux lettres encadrées (p.71) → activités 2, 3, 4 (p.72) → The Lighter Side (p.72).
+
+##### Activités (p.71–72)
+
+- **Activité 1** (p.71) — consigne : « **Read the two letters and say which is the letter of complaint and which is the reply to the complaint? Justify with precise details from the letters.** » — **Réponse non imprimée.**
+  *(Les deux lettres ne sont ni numérotées ni légendées ; aucune n'a d'en-tête, d'adresse ni de date.)*
+
+- **Activité 2** (p.72) — consigne : « **Choose the correct alternative and justify your choice.** »
+  **Matériel** : 3 amorces, 3 options chacune (tirets), ordre imprimé :
+  - **a-** Mr. Grandchild is complaining because — the goods arrived behind schedule. / — they received wrong goods. / — the goods were of inferior quality.
+  - **b-** According to Mr. Breitner, the incident was due to — confusion in numbers. / — machine breakdown. / — a worker's negligence.
+  - **c-** Through his reply, Mr. Breitner was — angry and upset. / — regretful and apologetic. / — Irresponsible and careless.
+  **Réponses non imprimées.**
+
+- **Activité 3** (p.72) — consigne VERBATIM : « **Mr. Grandchild made a few arrangements to put things right. Go through the letter of reply and find them out.** »
+  **Réponse non imprimée.**
+  *(⚠️ incohérence probable de la source : c'est l'auteur de la **réponse**, Mr. Breitner, qui prend les dispositions (réexpédition, documents, télégramme, enlèvement de la caisse) ; Mr. Grandchild ne fait que garder la caisse à disposition. Transcrit tel quel, voir Écarts.)*
+
+- **Activité 4** (p.72) — consigne : « **Complete the table below.** »
+  **Matériel** : tableau Verb / Noun, 6 lignes, une case donnée par ligne :
+
+  | Verb | Noun |
+  |---|---|
+  | *(vide)* | consignment |
+  | to dispatch | *(vide)* |
+  | *(vide)* | apology |
+  | to execute | *(vide)* |
+  | *(vide)* | delivery |
+  | *(vide)* | replacement |
+
+  **Réponses non imprimées.**
+
+##### The Lighter Side (p.72)
+
+Titre de rubrique « **The Lighter Side** », puis une image de jeu (coupure de magazine) : bandeau orange titré « **RING THE CHANGES** » et la question imprimée dans l'image « **Can you find eight differences between the pictures?** ». Dessous, deux photos presque identiques côte à côte d'un homme en costume noir et d'une jeune femme blonde en robe rose, devant une voiture rose, dans une rue animée. Une différence visible : sur la photo de droite, l'homme porte une moustache. Aucune solution imprimée.
+
+##### Textes de lecture (p.71) — deux lettres commerciales encadrées (filet bleu)
+
+**Première lettre — réclamation** (environ 160 mots, 4 paragraphes), VERBATIM pour l'en-tête et la clôture :
+> Dear  Sirs *(centré)*
+> Our order no. J733
+> *[4 paragraphes]*
+> Yours faithfully.
+> Adam Grandchild
+
+- Résumé fidèle :
+  - §1 : documents reçus et livraison prise des marchandises arrivées la veille à Port Elizabeth sur le S.S. Castle.
+  - §2 : remerciements pour l'exécution rapide de la commande ; tout semble correct et en bon état, sauf la caisse n° 14.
+  - §3 : à l'ouverture, cette caisse contenait des articles complètement différents ; ils supposent une erreur et pensent qu'elle appartient à une autre commande.
+  - §4 : ils ont besoin des articles pour livrer leurs clients et demandent l'envoi immédiat de remplacements. Ils joignent la liste du contenu de la caisse 14, demandent de la comparer à la commande et à la facture, et tiennent la caisse à disposition en attendant des instructions.
+- **Extrait verbatim** : « As we need the articles we ordered to complete deliveries to our customers, we must ask you to arrange for replacements to be dispatched at once. »
+
+**Seconde lettre — réponse** (environ 150 mots, 5 paragraphes) :
+> Dear  Sirs *(centré)*
+> Your order no. J733. Your letter OG/MR of  20 January 2005
+> *[5 paragraphes]*
+> Yours faithfully
+> Paul Breitner
+
+- Résumé fidèle :
+  - §1 : remerciements ; plaisir d'apprendre la livraison rapide, regret que la caisse n° 14 ne contienne pas les bons articles.
+  - §2 : enquête faite, une erreur d'emballage due à une confusion de numéros ; les bonnes marchandises sont expédiées immédiatement, et les documents suivront sous 48 heures.
+  - §3 : un câble a déjà été envoyé ; copie du télégramme jointe.
+  - §4 : prière de garder la caisse n° 14 et son contenu jusqu'à leur enlèvement par les représentants locaux de World Transport Ltd., transitaires déjà prévenus.
+  - §5 : excuses pour le désagrément.
+- **Extrait verbatim** : « Please accept our many apologies for the trouble caused to you by the error. »
+- **Genre** : correspondance commerciale formelle, paire *complaint* / *reply*.
+- **Détails typographiques** : « a mistake was **done** » [sic — usuellement « made »] ; « who we have already instructed » ; « Yours faithfully**.** » (avec point) dans la 1re lettre, sans point dans la 2de ; double espace dans « Dear  Sirs ».
+
+---
+
+#### Vocabulaire imprimé — A3 / E3 / A4 / E4
+
+- **Book Map p.7** (ordre imprimé) :
+  - A3 : `To propose to sb.`, `to miss`, `heartbroken`, `impulsive`, `weary`.
+  - E3 : `Catalogue`, `sample`, `trade`, `negotiate`, `authorize`.
+  - A4 : `Nutrition`, `diet`, `consumption`, `fat(n.)`, `loaded with`, `chemicals`, `decline`, `fountain`, `peel(v.)`, `benefits`, `promoting`.
+  - E4 : `Complaint`, `apology`, `delivery`, `dispatch`.
+- **A3 p.56, activité 2** : trois sens de `miss` — a- do not notice something or someone / b- something is not in its usual place / c- feel sad because the person is not with you.
+- **A3, texte** : `engagement ring` (§8), `flat mate` (§5) / `flatmate` (act.3), `winding me up` (§9, et dialogue p.57), `rucksack` (§6), `bricklayer` (§7).
+- **E3 p.59, activité 4** : 5 définitions (catalogue, trade, sample, negotiate, authorize — mots non imprimés dans l'activité).
+- **A4 p.70, activité 5** : `Vast spectrum`, `age-related cognitive decline`, `A detailed account`, `Pigment power` + leurs options. Pistes d'écriture : `junk food`, `fat`, `artificial ingredients`, `canned food`, `healthy food`, `balanced diet`.
+- **E4 p.72, activité 4** : `consignment`, `to dispatch`, `apology`, `to execute`, `delivery`, `replacement`.
+
+#### Encadrés de règle — A3 / E3 / A4 / E4
+
+Aucun. Le Book Map annonce « The present perfect » en Grammar pour A3, mais la leçon (p.55–57) ne contient **aucune** activité de grammaire ni règle (voir Écarts). E3, A4 et E4 n'annoncent aucune grammaire.
+
+#### Corrigés — A3 / E3 / A4 / E4
+
+Aucun corrigé imprimé.
+
+---
+
+#### Écarts constatés — A1–A4 / E1–E4
+
+1. **Citation de la préface dans la fiche (§2) ≠ manuel p.3.** La fiche cite « 30 lessons and the progress check… the common core of the book, there are 20 additional lessons for the Arts and for the Economics and Services branches ». Le manuel p.3 imprime : « a series of 30 lessons, 10 supplementary lessons for Arts and 10 for Economics branches and an appendix ». Le mot « Services » n'apparaît ni en p.3 ni en p.4. À corriger dans la fiche, ou à attribuer au guide si la phrase vient de lui. Non modifié ici. *(Résolu : la note du §2 cite désormais le texte imprimé p.3, vérifié à l'image en R-7.)*
+2. **Comptage « 10 + 10 » de la préface vs table des matières.** La TOC (p.4–5) liste Arts 1–10, mais il n'y a pas d'A10 au thème X ; « Arts 10 : Save the lofty trees » est au thème XI. Hors périmètre, simple constat de cohérence avec la fiche §2.
+3. **Book Map du manuel (p.6–7) vs Book Map transcrit dans la fiche §2** (la fiche suit le guide) — divergences sur mes 8 leçons :
+   - **E1** : Book Map manuel « E1 The **Final** Market » [sic], avec « Speaking » glissé sous le titre ; Skills = Reading.
+   - **E2** : Vocabulary manuel « **Arise** / promote / brand/ to hire » ; fiche « arouse – purchase – promote – brand – hire ». La page 44 emploie « arouses » et « purchase » : « Arise » est très probablement une coquille du Book Map.
+   - **A3** : le manuel annonce Grammar « **The present perfect** » et Functions « Narrating past events/ talking about one's life » ; la fiche ne donne pas de grammaire. La fiche ajoute « engagement ring » au vocabulaire, absent du Book Map manuel (le mot est dans le texte, §8).
+   - **E3** : titre fiche « Letters of enquiry » vs manuel « Business Letters : Enquiry / Reply » (page), « Inquiry/Reply » (TOC), « Inguiry/Reply » [sic] (Book Map).
+   - **A4** : manuel Functions « **Advising about health.** » (fiche : aucune fonction) ; vocabulaire manuel `fat(n.)`, `decline`, `fountain`, `benefits` absents de la fiche, et vocabulaire fiche `colorize`, `spectrum` absents du Book Map manuel. Titre fiche « The colour of nutrition » vs en-tête de page « The **Color** of Nutrition ».
+   - **E4** : titre fiche « Letters of complaint » vs « Business Letters : Complaint/Reply » ; fiche ajoute `consignment` (présent p.72, act.4, mais pas au Book Map manuel) ; Book Map manuel Skills « Reading/ writing », alors que la leçon n'a aucune activité d'écriture.
+4. **Structure hétérogène des leçons supplémentaires** : A1, E1, E2 et A4 ont des bandeaux « Stage » ; A2, A3, E3 et E4 n'en ont aucun (étiquette de compétence seule, ou rien du tout pour A3). Seules **A1 et A4** ont l'encadré d'auto-évaluation « What I liked most / least ». Les six autres n'en ont pas.
+5. **A1, Stage Three sans étiquette de compétence** (p.29) — même omission que L2 Stage One (chapitre 01).
+6. **A1, tableau de l'activité 4 : deux en-têtes « A »** (p.29), alors que la consigne annonce une colonne B.
+7. **A3 : grammaire annoncée, non travaillée.** Le Book Map annonce le present perfect ; les p.55–57 n'ont ni activité de langue ni bloc Language Practice. Le texte emploie surtout le prétérit et le plus-que-parfait (« had taken », « had flown », « I'd been thinking »). Pour un cours A3 sur le present perfect, il faudrait citer le Book Map, pas la leçon.
+8. **E2 : aucune grammaire et aucun texte** ; la leçon tient sur une page.
+9. **E4, activité 3 : sujet incohérent** — « Mr. Grandchild made a few arrangements… Go through the letter of reply » : c'est Mr. Breitner, auteur de la réponse, qui prend les dispositions. Transcrit tel quel.
+10. **E3 : la légende de la lettre (1) donne la réponse à l'activité 1** (« Letter from a French importer… »). La seconde lettre n'a pas de légende (2).
+11. **Coquilles de la source** relevées et laissées [sic] : « th bee » et « TOMB IS » (p.30) ; « contacts » pour contracts (p.31) ; « Sidney » et « ticket; » (p.55) ; « Missing' » (p.56) ; « Avenue Ravigny L4 » vs « 14 » (p.58–59) ; « informations » (p.59) ; phrase sans point final (p.59, lettre 2 §3) ; « community_garlic… like_ » et guillemet ouvrant absent (p.69) ; « mean? » après une injonction et « magazine . » (p.70) ; « a mistake was done » (p.71) ; « Go back to the text justify » (p.29).
+
+---
+
+#### Sondage image — p.28–32, 42–44, 55–59, 69–72
+
+17 pages → seuil = 2 pages (1/10 arrondi au supérieur, minimum 2). **4 pages sondées**, parmi les plus denses, couche texte L1 confrontée mot à mot à l'image L3 :
+
+| Page | Contenu | Écarts substantiels | Détail |
+|---|---|---|---|
+| **p.28** | texte A1 (≈ 330 mots) + Stage One/Two | **0** | Mots, chiffres et ponctuation identiques. Seules pertes L1 : gras (5 expressions) et couleur, ce qui est de la mise en forme. |
+| **p.55** | texte A3, deux colonnes, 11 § | **0** | Contenu complet et identique, vérifié à 220 dpi sur §11 (« Sidney », « ticket; »). L1 entrelace les lignes des deux colonnes ; dans chaque colonne, l'ordre est conservé et les numéros de § permettent de reconstituer. Ce n'est pas un écart de contenu. |
+| **p.69** | texte A4 (≈ 340 mots) + Stage One | **0** | Identique, proverbe compris (vérifié à 220 dpi). Mises en relief roses perdues en L1. |
+| **p.71** | deux lettres E4 (≈ 310 mots) | **0** | Identique (« Yours faithfully. », « a mistake was done », « OG/MR of  20 January 2005 »). |
+
+**Conséquence** : aucun écart, donc pas de sondage étendu requis. Par ailleurs, **les 17 pages ont toutes été lues aussi en L3** (obligatoire ici : tableaux, schémas, encadrés, mises en page en colonnes, illustrations sur chaque page). Une seule différence d'**agencement** L1/L3 a compté pour la transcription : p.43, les lettres de l'acrostiche « school » sont rangées en L1 à côté de l'exemple SUN, alors que l'image montre une colonne séparée. Corrigé d'après l'image.
+
+---
+
+#### Pages réellement lues — p.28–32, 42–44, 55–59, 69–72
+
+| Page | Barreau(x) |
+|---|---|
+| 28 | L1 + L3 (110 dpi) — sondée |
+| 29 | L1 + L3 |
+| 30 | L1 + L3 |
+| 31 | L1 + L3 |
+| 32 | L1 + L3 |
+| 42 | L1 + L3 |
+| 43 | L1 + L3 |
+| 44 | L1 + L3 |
+| 55 | L1 + L3 (110 dpi) + zoom 220 dpi (§11, illustration) — sondée |
+| 56 | L1 + L3 |
+| 57 | L1 + L3 |
+| 58 | L1 + L3 |
+| 59 | L1 + L3 |
+| 69 | L1 + L3 (110 dpi) + zoom 220 dpi (Stage One) — sondée |
+| 70 | L1 + L3 |
+| 71 | L1 + L3 — sondée |
+| 72 | L1 + L3 + zoom 220 dpi (« Ring the Changes ») |
+
+**Hors périmètre, pour bornes et rattachement** : p.3 et p.4 (L1 + L3, rendus 110 dpi créés dans `png/` sous les noms `aux-p-003.png`, `aux-p-004.png`) ; p.6 et p.7 (L1 + L3) ; p.27, 33, 41, 45, 54, 60, 68, 73 (L1, premières et dernières lignes seulement).
+**Rien ne reste à lire dans le périmètre.**
+
+---
+
+#### Incertitudes — p.28–32, 42–44, 55–59, 69–72
+
+- **Section visée** : l'équivalence « Arts » = section **Lettres** et « Economics » = section **Économie et services** vient de la mission et de la fiche (§2, §4). Le manuel imprime seulement « Arts » et « Economics branches » (p.3, p.4).
+- **p.44 — texte sur les boîtes de l'affiche Kitekat** : lu approximativement « WIN A FREE ODEON KID'S TICKET » [?] à 110 dpi ; pas de zoom fait. *(R-7 : confirmé à 170 dpi.)* Sans incidence sur la consigne (étudier les composants de l'affiche).
+- **p.44 — ordre de lecture des 6 slogans** : disposés en quinconce ; l'ordre donné (haut→bas, gauche→droite) est une convention de transcription, pas un ordre numéroté par la source.
+- **p.59 — « Avenue Ravigny L4 »** : la couche texte et l'image donnent « L4 ». Coquille probable pour « 14 » (lettre 1), conservée [sic].
+- **p.72 — « Ring the Changes »** : seule une différence (moustache) est décrite ; les sept autres ne sont pas relevées, et le manuel ne donne pas de solution.
+- **Longueurs de texte** (« environ N mots ») : estimées, pas comptées au mot près.
+- **p.30 — « The Silent Bee »** : rubrique de détente ; son rattachement pédagogique (lettres muettes) est une lecture de la fiche, pas une consigne imprimée.
+
+
+---
+
+### Leçons supplémentaires Arts / Économie — thèmes V à VIII (`241203P00`, p.82–85, 96–99, 108–111, 121–124)
+
+Source : « Perform to Learn — Second Year Secondary Education — Student's Book », CNP tunisien, code `241203P00`. PDF page = page imprimée (vérifié sur les 16 pages : le folio imprimé en pied de page correspond à chaque fois).
+Barreaux utilisés : couche texte `pdftotext -layout` (L1) **et** image 110 dpi (L3) pour **les 16 pages** — chaque page a été vue à l'image ; les pages du Book Map (p.8–9) ont été vues sur les rendus haute résolution déjà présents dans le cache.
+
+
+**Rattachement et public — vue d'ensemble** (d'après la fiche §2, la table des matières p.4–5 et le Book Map p.8–9 du manuel) :
+
+| Leçon | Titre imprimé (en-tête de leçon) | Pages réelles | Thème du tronc commun | S'adresse à |
+|---|---|---|---|---|
+| A5 | The Fox and the Crow | p.82–83 | **V — Attitudes and Values** (après L12–L14) | section **Lettres** (« Arts ») |
+| E5 | Business letters : Notification and Warning | p.84–85 | **V — Attitudes and Values** | section **Économie et services** (« Economics ») |
+| A6 | Men and Women | p.96–97 | **VI — Rights and Duties** (après L15–L17) | section **Lettres** (« Arts ») |
+| E6 | Job Hunting | p.98–99 | **VI — Rights and Duties** | section **Économie et services** (« Economics ») |
+| A7 | Pushy Parents | p.108–110 | **VII — Education** (après L18–L19) | section **Lettres** (« Arts ») |
+| E7 | Inflation | p.111 (une seule page) | **VII — Education** | section **Économie et services** (« Economics ») |
+| A8 | Part-Time Jobs | p.121–122 | **VIII — Professional Life** (après L20–L22) | section **Lettres** (« Arts ») |
+| E8 | The Budget Dollar | p.123–124 | **VIII — Professional Life** | section **Économie et services** (« Economics ») |
+
+> **Ce que disent les sources sur le public visé** :
+> - **Manuel, préface p.3** (L1) — VERBATIM : « The book consists of a preface, a book map, a diagnostic test, a review module, a series of 30 lessons, 10 supplementary lessons for Arts and 10 for Economics branches and an appendix. »
+> - **Manuel, table des matières p.4–5** : les leçons sont étiquetées « **Arts 5** : The fox and the crow », « **Economics 5** : Business letters : Notification and warning », … « **Arts 8** : Students' part-time jobs », « **Economics 8** : The budget dollar ». Les en-têtes de leçon disent « LESSON A5 » / « LESSON E5 », etc. ; le bandeau est **rose (magenta)** pour les leçons A et **bleu cyan** pour les leçons E.
+> - **Fiche §2** : « supplément propre aux sections Arts et Économie & Services/Gestion », « enrichissement optionnel (non obligatoire au scope générique) ».
+> - **Équivalence Arts = section Lettres** : ni le manuel ni la fiche n'écrivent le mot « Lettres » pour ces leçons ; le manuel dit « Arts », la fiche dit « sections Arts ». L'équivalence Arts → **Lettres** et Economics → **Économie et services** est celle de la mission ; elle est cohérente avec les sujets compilés `english-2eme-sec-lettres` et `english-2eme-sec-eco-services` du §4 de la fiche, qui eux-mêmes ne disent rien des leçons A/E.
+> - **Rattachement thématique** : la table des matières place chaque paire Ax/Ex **juste après les leçons du tronc commun du thème** et avant la première leçon du thème suivant ; le Book Map (p.8–9, colonne rose « Themes ») range A6/E6 dans le bloc « VI/ Rights and Duties », A7/E7 dans « VII/ Education », A8/E8 dans « VIII/ Professional Life ». Pour A5/E5, le bloc L12–L14–A5–E5 de la p.8 **ne porte pas d'étiquette de thème visible** sur cette page (la cellule rose est vide) ; le rattachement au thème V vient de la fiche §2 (Book Map du guide) et de la position dans la table des matières.
+
+---
+
+#### A5 — The Fox and the Crow (manuel p.82–83) — thème V *Attitudes and Values* · section Lettres (« Arts »)
+
+**Titre imprimé** : `LESSON A5` — **The Fox and the Crow** (p.82, bandeau magenta). Table des matières : « Arts 5 : The fox and the crow ……… 82 ».
+
+**Bornes vérifiées** : la p.81 se termine sur le Stage Three (Speaking, pair work) de la leçon 14 ; la p.82 ouvre A5 ; la p.83 (« Humour : ») n'a pas d'en-tête de leçon et précède l'en-tête « LESSON E5 » de la p.84 → elle appartient à A5.
+
+**Annonce du Book Map du manuel (p.8, ligne « 82 · A5- The Fox and the Crow »)** : Skills **Reading / Speaking** · Functions **Developing / demonstrating critical thinking** · Grammar *(cellule vide)* · Vocabulary **Trust / flatter / threaten / to trick / to grab / to bet**.
+
+**Compétences annoncées dans la leçon** : **aucun bandeau de stage** n'est imprimé (ni Stage One/Two/Three, ni étiquette de compétence). Aucun encadré Functions / Grammar / Vocabulary.
+
+**Structure de la leçon** :
+- p.82 — 3 activités numérotées 1 à 3 (le texte de la fable est intégré à l'activité 1, sous forme de texte à trous).
+- p.83 — page « **Humour :** » (encadré informatif + une question), sans numéro d'activité.
+- Pas d'encadré d'auto-évaluation « What I liked most… ».
+
+##### Activités (p.82)
+
+- **Activité 1** (p.82) — consigne : « **Complete the following text with the words in the box below.** »
+  **Matériel** : un encadré gris contenant, dans cet ordre : `a / it / so / that / the / Who` (6 mots, `Who` avec majuscule [sic]), puis le texte de la fable avec **27 trous numérotés** `1` à `27` (numéros en magenta gras, sauf 10, 12, 22 et 26 imprimés en rose clair non gras). Les mots de l'encadré sont donc à réutiliser plusieurs fois (6 mots pour 27 trous) ; la consigne ne le dit pas.
+  **Réponses non imprimées.**
+
+- **Activité 2** (p.82) — consigne : « **Match the words in column A with their closest meaning in column B. There is one extra item in B.** »
+  **Matériel** : tableau à 3 colonnes (en-têtes « Column A », « Column B », « Answers » en magenta ; colonne « Answers » vide) :
+
+  | Column A | Column B | Answers |
+  |---|---|---|
+  | 1.to trust | a. to praise and compliment | |
+  | 2.to flatter | b .to have confidence in someone | |
+  | 3.to threaten | c. to  fool and deceive | |
+  | 4.to trick | d. to menace | |
+  | 5.to grab | e. to disbelieve | |
+  | | f. to take quickly and violently/ to snatch | |
+
+  *(fidélité : « 1.to trust » sans espace, « b .to have » avec l'espace avant le point, double espace dans « to  fool » — [sic].)*
+  **Réponses non imprimées.**
+
+- **Activité 3** (p.82) — consigne : « **Answer the following questions.** » — 6 questions à puce, dans l'ordre imprimé :
+  - « Does the fox believe all of the complimentary things he says about the crow? How do you know that? »
+  - « Do you think the fox will be successful if he threatens the crow? Justify your answer. »
+  - « Can you think of any other way the fox can have the cheese? »
+  - « If you were the crow what would you do? »
+  - « How do you think the crow felt after losing the piece of cheese to the fox? »
+  - « Have you ever been tricked? How did you feel? How did you react? »
+  **Réponses non imprimées.**
+
+##### Texte de lecture (p.82) — intégré à l'activité 1
+
+- **Titre** : aucun titre propre au-dessus du texte ; seul le titre de la leçon, « The Fox and the Crow ».
+- **Source imprimée** : **aucune** (ni auteur, ni recueil ; le nom d'Ésope n'apparaît pas).
+- **Genre** : fable animalière avec morale explicite, au passé, dialogue au discours direct.
+- **Longueur approximative** : environ 200 mots, un seul bloc, troué de 27 blancs.
+- **Illustration** : aucune.
+- **Résumé structuré fidèle** :
+  1. Un renard voit un corbeau s'envoler avec un morceau de fromage dans le bec et se poser sur une branche ; « Master Reynard » se dit que ce fromage est pour lui, parce qu'il est un renard.
+  2. Il s'approche de l'arbre et salue « Mistress Crow » avec un sourire, puis la flatte : beauté, plumes attirantes, yeux brillants, voix sans doute merveilleuse, silhouette supérieure à celle des autres oiseaux ; il parie que sa voix l'est aussi et promet de l'appeler « Queen of Birds » si elle lui chante une chanson.
+  3. Le corbeau lève la tête et se met à chanter ; dès qu'il ouvre le bec, le fromage tombe et le renard s'en empare.
+  4. Le renard conclut et donne, « en échange du fromage », un conseil pour l'avenir : ne pas trop faire confiance aux flatteurs.
+- **Extraits verbatim courts** (≤ 40 mots, trous conservés) :
+  > « Your feathers are very attractive. Your eyes are 8________bright. »
+  > « Don't trust people 26_____flatter you 27 _________much. Don't trust flatterers”. »
+- **Coquilles relevées** : « said Master Reynard .He walked » (point détaché) ; « for _25_________future:Don't » (pas d'espace après les deux-points) ; guillemet fermant **avant** le point final (« flatterers”. ») [sic]. *(R-7 : ce guillemet est courbe à l'image à 300 dpi et dans la couche texte, comme les autres — la mention antérieure d'un guillemet droit est retirée.)*
+- **Vocabulaire du Book Map présent dans le texte ou les tâches** : `trust` (moral + act. 2), `flatter` / `flatterers` (moral + act. 2), `threaten` (act. 2 et 3 — absent du texte), `trick` (act. 2 et 3), `grab` (« grabbed », texte + act. 2), `bet` (« I'll bet », texte).
+
+##### Page « Humour : » (p.83) — encadré informatif VERBATIM
+
+Titre en magenta, police décorative : **Humour :** — illustration : masque de théâtre jaune souriant sur fond violet et rouge (le même visuel réapparaît p.97, rubrique « The Lighter Side »).
+
+> **Humour :**
+> Humour is the quality of being amusing, to appreciate things, situations or people that are comic. Often, humour can be very difficult to understand. It sometimes means that in order to understand the humour we have to know the history surrounding it. Over the years, humour has come to be expressed in a wide variety of ways. Below is a partial list of the different aspects of humour.
+>
+> **Can you think of a few examples of the list below ?**
+>
+> **PUN :** The humorous use of a word or group of words in such way as to suggest different meanings or applications.
+> ***Example :*** *7 days without water make one weak (= week)*
+>
+> **JOKE :** Something said or done to provoke laughter. It is the humorous or ridiculous element in something.
+> ***Example :*** *Client: Waiter! Waiter! There is a fly in my soup.*
+> *Waiter: Don't worry, it can swim.*
+>
+> **IRONY :** The humorous or sardonic use of words to express the opposite of what one really means (as when words of praise are given and blame is in reality intended.)
+> ***Example :*** *calling a fat person"tiny"or when someone makes a stupid mistake and you say to him "that was intelligent".*
+>
+> **SATIRE :** A literary work holding up human vices and follies to ridicule or scorn.
+> ***Example :*** *Molière's plays; Aljahidh's "Albukhala".*
+>
+> **PARODY :** A literary or musical work in which the style of an author or work is closely imitated for comic effect or in ridicule.
+> ***Example :*** *imitations by Jalloul Jlassi*
+
+*(fidélité : « in such way as » [sic, article manquant] ; « person"tiny"or » sans espaces autour des guillemets [sic] ; les cinq termes PUN/JOKE/IRONY/SATIRE/PARODY sont en magenta gras, les exemples en italique avec « Example : » en gras italique.)*
+- **Activité implicite** : « Can you think of a few examples of the list below ? » — **réponse non imprimée**.
+- **Lien avec la leçon** : non explicité par le manuel ; l'ironie (« words of praise are given and blame is in reality intended ») rejoint les flatteries du renard, mais le manuel ne fait pas ce lien.
+
+---
+
+#### E5 — Business letters : Notification and Warning (manuel p.84–85) — thème V *Attitudes and Values* · section Économie et services (« Economics »)
+
+**Titre imprimé** : `LESSON E5` — **Business letters : Notification and Warning** (p.84, bandeau cyan). Table des matières : « Economics 5 : Business letters : Notification and warning ……… 84 ». La fiche §2 (Book Map du guide) l'appelle « Letters of notification and warning ».
+
+**Bornes vérifiées** : p.84 ouvre E5 ; p.85 est sa suite (pas d'en-tête) ; p.86 ouvre « LESSON 15 — Human rights ».
+
+**Annonce du Book Map du manuel (p.8, ligne « 84 · E5 Business letters Notification Warning »)** : Skills **Reading / Writing** · Functions **warning** · Grammar *(vide)* · Vocabulary **Persuade / overdue / to exhaust** (trois mots seulement).
+
+**Compétences annoncées dans la leçon** :
+- **Stage One : Pre-reading** (p.84)
+- **Stage Two : Reading** (p.84–85)
+- **Aucun Stage Three** et **aucune tâche d'écriture** imprimée, alors que le Book Map annonce « Reading / Writing ».
+
+**Structure** : Stage One — activité 1 ; Stage Two — activité 2 (la lettre) suivie de 4 sous-questions a- à d- (p.85) ; photographie légendée en bas de p.85.
+
+##### Stage One : Pre-reading (p.84)
+
+- **Activité 1** (p.84) — « **Pair work** » — consigne : « **With your partner, complete the spidergram below.** »
+  **Matériel** : au centre, une ellipse contenant l'étiquette « **Banking** » (cadre rose) ; huit flèches vers huit cases bleu clair portant des amorces en gras :
+  - en haut à gauche : `ch . . .`
+  - en haut à droite : `pay . . . .`
+  - à gauche : `dep . . . .`
+  - à droite : `acc . . . .`
+  - en bas à gauche : `ca . .`
+  - en bas à droite : `len . . .`
+  - en bas, centre-gauche : `cr . . . .`
+  - en bas, centre-droit : `lo . .`
+  **Réponses non imprimées.** *(le nombre de points ne correspond pas forcément au nombre de lettres manquantes — ne pas l'utiliser comme indice.)*
+
+##### Stage Two : Reading (p.84–85)
+
+- **Activité 2** (p.84) — le numéro `2` est imprimé en marge de la lettre encadrée ; **aucune consigne** n'accompagne la lettre elle-même. Les questions suivent p.85 :
+  - « **a- Complete the table below.** » — tableau à 4 colonnes, en-têtes en magenta, une ligne vide :
+
+    | Sender | Receiver | Object of the letter | Tone of the letter |
+    |---|---|---|---|
+    | | | | |
+
+  - « **b- What was Samsung  Corporation final decision?** » *(sic : génitif manquant, double espace)*
+  - « **c- What may happen to Charles if he doesn't execute that decision?** »
+  - « **d- Choose the best adjective(s) to describe the corporation's attitude towards Charles. Justify with details from the text.** » — encadré gris, ordre imprimé :
+    > friendly – threatening – unfriendly – flexible – firm- indifferent – permissive.
+    *(sic : « firm- » collé au tiret.)*
+  **Réponses non imprimées** (tableau vide, aucune option marquée).
+
+##### Texte de lecture (p.84) — lettre commerciale
+
+- **Titre** : aucun ; lettre encadrée.
+- **Source imprimée** : `http://members.aol.com/collectletters/` (en bas à gauche du cadre).
+- **Genre** : lettre commerciale de relance / mise en demeure pour impayé (« notification and warning »), registre formel.
+- **Longueur approximative** : environ 150 mots, 4 paragraphes.
+- **Mise en page** : date à droite « February 4, 2005 » ; bloc d'adresse à gauche « Samsung Corporation / High Street / Norwich,  U.K » ; appel « Dear  Charles » (sans virgule) ; formule finale « Sincerely, » ; signature « David Goldstein / Financial Advisor ». **Un seul bloc d'adresse est imprimé** : rien n'indique s'il s'agit de l'adresse de l'expéditeur ou du destinataire (la question b- présuppose que Samsung Corporation est l'expéditeur).
+- **Résumé structuré fidèle** :
+  1. L'auteur demande comment persuader Charles de régler son compte impayé depuis longtemps ; il rappelle les solutions déjà proposées : allonger le délai de paiement, réduire les mensualités, recourir à des prêteurs, ou au moins en discuter.
+  2. Ses propres ressources sont épuisées ; l'entreprise doit chercher de l'aide à l'extérieur ; son avocat (« attorney ») lui a indiqué plusieurs solutions pour recouvrer l'argent.
+  3. L'entreprise n'aime pas l'idée d'aller en justice et a donc décidé de prolonger le crédit de quinze jours.
+  4. Ultimatum : un chèque de 15 000 livres au plus tard le 19 février 2005 pour éviter une action en justice.
+- **Extrait verbatim court** (≤ 40 mots) :
+  > « To avoid legal action, we must have your check for £15.000 on or before February 19, 2005. »
+  *(sic : point comme séparateur de milliers ; orthographe américaine « check » avec une somme en livres.)*
+- **Vocabulaire du Book Map présent** : `persuade`, `overdue`, `exhausted` (« we have exhausted our own resources »). Les mots supplémentaires de la fiche §2 (guide) sont aussi dans la page : `consulted`, `attorney` (texte), `threatening` (encadré d'adjectifs de d-).
+
+##### Illustration (p.85)
+
+Grande photographie couleur : un jeune garçon en blouson bleu, de dos, poussant un vélo dans un pré fleuri, face à un port de plaisance/pêche rempli de bateaux, forêt de conifères au fond. Légende imprimée : « **waterways for trade** ». Aucun lien avec la lettre n'est fait par le manuel.
+
+---
+
+#### A6 — Men and Women (manuel p.96–97) — thème VI *Rights and Duties* · section Lettres (« Arts »)
+
+**Titre imprimé** : `LESSON A6` — **Men and Women** (p.96). Table des matières : « Arts 6 : Men and women ……… 96 ».
+
+**Bornes vérifiées** : la p.95 est la grille « Self-evaluation » de la leçon 17 (Progress Check 2) ; p.96 ouvre A6 ; p.97 est sa suite ; p.98 ouvre « LESSON E6 ».
+
+**Annonce du Book Map du manuel (p.8)** : Skills **Speaking / Writing** · Functions **Expressing opinion** · Grammar *(vide)* · Vocabulary **Career / household / ensure / law**.
+
+**Compétences annoncées dans la leçon** :
+- **Stage One : Pre-Speaking** (p.96)
+- **Stage Two : Speaking** (p.97)
+- Rubrique **The Lighter Side — Writing Poetry** (p.97), sans bandeau de stage.
+- Pas de Stage Three.
+
+**Structure** : Stage One — 2 activités ; Stage Two — 1 activité de pair work avec 3 listes d'expressions ; The Lighter Side — 1 activité d'écriture de haïku.
+
+##### Stage One : Pre-Speaking (p.96)
+
+**Illustrations** (4, en haut de page) : (1) en haut à gauche, photo de cinq employés, hommes et femmes, penchés ensemble sur un ordinateur portable ; (2) en bas à gauche, photo d'un groupe autour d'une table, au premier plan un homme en costume et une femme blonde face à face, mains jointes dans un bras de fer, entourés de spectateurs (confirmé à 170 dpi, R-7) ; (3) au centre, dessin d'une **balance** (symbole de la justice/égalité) sur fond vert ; (4) à droite, photo d'une femme courbée qui ramasse des herbes dans un champ sec, un enfant sur le dos, un homme debout en tenue blanche et turban derrière elle.
+
+- **Activité 1** (p.96) — consigne : « **Look at the pictures and try to relate them to a common idea or theme.** » — **Réponse non imprimée.**
+
+- **Activité 2** (p.96) — consigne : « **Go through the following statements and place them in the table below.** »
+  **Matériel** : 10 affirmations à tiret, dans l'ordre imprimé :
+  1. « Many governments have both male and female representatives. »
+  2. « Women still earn less than men in many work situations. »
+  3. « Many companies are now owned or managed by women. »
+  4. « Television series now portray women as successful career makers. »
+  5. « Women are still portrayed in a superficial manner in many television shows. »
+  6. « Most governments still are made up in their majority of men. »
+  7. « Men now share in the raising of children and household responsibilities. »
+  8. « Women are often not given enough responsibility based on the possibility that they might get pregnant. »
+  9. « Women are still portrayed through mass media as mere sex symbols and pretty dolls. »
+  10. « Many important laws have been passed to ensure equality in the working place. »
+
+  Tableau à 2 colonnes (en-têtes en magenta), une ligne vide :
+
+  | Men and women are now equal | Men and women are not equal |
+  |---|---|
+  | | |
+
+  **Réponses non imprimées.**
+
+##### Stage Two : Speaking (p.97)
+
+- **Activité (non numérotée)** — « **Pair work :** » — consigne VERBATIM :
+  > « Do you think men and women are equal now or do you believe there is still a long way to go? The table in stage one may give you ideas for your view point.
+  > The following phrases and expressions are used to express opinions, disagreement, and to offer explanations.
+  > Use them to discuss the topic with a classmate who doesn't share your views. »
+  *(sic : « view point » en deux mots.)*
+
+  **Encadrés d'expressions — VERBATIM, dans l'ordre imprimé** :
+  > **Opinions :**
+  > I think….., In my opinion…., I'm convinced that…, I honestly feel that…, I strongly believe that….
+  >
+  > **Disagreeing :**
+  > I don't think that…, I don't agree that…, I'm afraid I don't agree…, The truth of the matter is…. I totally disagree………..
+  >
+  > **Giving reasons and offering explanations:**
+  > To start with…, For this reason…, Many people think…, When you consider that…, That's the reason why… .
+
+  **Réponse non imprimée** (production orale libre).
+
+##### The Lighter Side — Writing Poetry (p.97)
+
+Illustration : le même masque de théâtre jaune que p.83.
+
+- **Encadré d'explication — VERBATIM** :
+  > **The Lighter Side**
+  > **Writing Poetry :**
+  > If you can count syllables, you can write a haiku (a form of poetry.)It doesn't rhyme, and doesn't have a title. The Haiku is made up of three lines only, and there are seventeen syllables. The pattern of syllables is as follows :
+  > 5 syllables
+  > 7 syllables
+  > 5 syllables
+  >
+  > Now let's try to write a Haiku together. All you need to do is follow the instructions.
+
+  *(sic : « poetry.)It » sans espace ; « haiku » minuscule puis « Haiku » majuscule.)*
+
+- **Activité** — consigne : « **Fill in the blanks as indicated.** » — gabarit imprimé, ligne par ligne :
+  - **Vers 1** : `………………. ………………. Dark mountains` — sous la ligne : « (2 words with one syllable or 1 word with two syllables) » — « Example 1:  big  big » / « Example 2 :  admire ».
+  - **Vers 2** : `rushing waters………………………. …………………….` suivi, à droite, de « (verb + adverb) » et, en dessous, « (adverb verb) » ; sous la ligne : « (three syllables) » — « Example 1: strongly flow » / « Example 2: splash always ».
+  - **Vers 3** : `over solid rocks` (imprimé, sans blanc).
+  - Phrase finale en gras : « **Once you complete the gaps as indicated you will have your first Haiku.** »
+  *(remarque : les étiquettes « (verb + adverb) » / « (adverb verb) » sont imprimées dans l'ordre inverse des exemples : l'exemple 1 « strongly flow » est adverbe + verbe, l'exemple 2 « splash always » verbe + adverbe. Constat de mise en page, sans correction.)*
+  **Réponse non imprimée.**
+
+---
+
+#### E6 — Job Hunting (manuel p.98–99) — thème VI *Rights and Duties* · section Économie et services (« Economics »)
+
+**Titre imprimé** : `LESSON E6` — **Job Hunting** (p.98). Table des matières : « Economics 6 : Job Hunting ……… 98 ».
+
+**Bornes vérifiées** : p.98–99 ; la p.100 ouvre « LESSON 18 — School Uniforms ».
+
+**Annonce du Book Map du manuel (p.8)** : Skills **Reading / Writing** · Functions **Advertising** · Grammar *(vide)* · Vocabulary ***(cellule vide)*** — les mots « Training / vacation / application » sont imprimés en tête de la cellule Vocabulary de la **ligne suivante** (Lesson 18 School Uniforms), décalage manifeste (voir Écarts).
+
+**Compétences annoncées dans la leçon** :
+- **Stage One : Pre-reading** (p.98, **sous** les annonces)
+- **Stage Two : Reading** (p.99)
+- **Stage Three : Writing** (p.99)
+
+**Structure** : document de lecture (page d'annonces) en haut de p.98 ; Stage One — 2 questions ; Stage Two — 1 activité vrai/faux/non mentionné (8 items) ; Stage Three — 1 tâche d'écriture.
+
+##### Texte de lecture (p.98) — page d'annonces d'emploi
+
+- **Titre** : encadré bleu clair « **THE HOUSTON TIMES / WANT ADS** ».
+- **Source imprimée** : aucune autre que ce titre de journal (vraisemblablement fictif — non dit par le manuel).
+- **Genre** : petites annonces d'offres d'emploi, style télégraphique.
+- **Longueur approximative** : environ 230 mots, 8 annonces sur 3 colonnes (l'annonce BUYER passant de la colonne 2 à la colonne 3), entre deux filets cyan.
+- **Illustration** : aucune.
+- **Contenu, annonce par annonce, dans l'ordre de lecture des colonnes** (chaque annonce ≤ 40 mots, citée VERBATIM) :
+
+  | # | Colonne | Annonce (VERBATIM) |
+  |---|---|---|
+  | 1 | 1 | « **GUIDANCE COUNSELOR NEEDED FOR LARGE SCHOOL** — Training and experience Necessary. Excellent job, High salary. Send resume to: Mr. Joseph Wiley, Principal Henley High School, Houston » |
+  | 2 | 1 | « **DEMGO MECHANIC** — Good Salary Paid Vacations Applicants should have 2 years Experience. Qualified mechanics Preferred. Call 445-89652374 For an appointment. » |
+  | 3 | 1 | « **NATIONAL OIL COMPANY** — Needs Oil Engineers. Send resume to Box 25413 » |
+  | 4 | 2 | « **YOUR TELEPHONE COMPANY NEEDS YOU!** — Good jobs for men and women now available: Installers/Engineers/Long distance Operators/ Accountants/Personnel Managers. Write to: Mrs Roberts Box 548712 » |
+  | 5 | 2 | « **ARE YOU GOOD ENOUGH?** — Are you good enough to be part of an excellent team? Are you responsible? Do you like to work hard? Do you have 6 months experience in the fast food business? If you do call 745-5124875 Harry's HAMBURGER PLACE » |
+  | 6 | 2 → 3 | « **BUYER** — Experienced senior buyer needed for small » … (haut de la colonne 3) « Creative shop. Good appearance and nice personality necessary. High salary for the best candidate. Apply to: Mr. Lang 54128 Main Street. » |
+  | 7 | 3 | « **LAMAR'S DEPARTMENT STORE** — Full-time salespersons wanted in: Women's, Men's, Children's Clothing Sports, Shoes,Toys Experience required Apply in person » |
+  | 8 | 3 | « **RECEPTIONIST** — $ 5000 Month Doctor's office Excellent job. You don't even have to use your typing! Call 741-5216845 » |
+
+  *(fidélité : l'annonce 6 se termine en bas de colonne 2 sur « needed for small » et la colonne 3 commence par « Creative shop. … » sans titre : lecture la plus probable = une seule annonce coupée d'une colonne à l'autre [?]. Les titres d'annonce sont en capitales grasses, de deux tailles ; « Necessary. », « Preferred. », « Experience. » ont des majuscules en début de ligne [sic] ; « Shoes,Toys » sans espace [sic]. Huit annonces au total si l'annonce 6 est unique.)*
+- **Vocabulaire de la fiche §2 présent** : `Training` (ann. 1), `Paid Vacations` (ann. 2), `Qualified` (ann. 2), `appointment` (ann. 2), `available` (ann. 4), `application` (Stage Three).
+
+##### Stage One : Pre-reading (p.98)
+
+- **Activité (non numérotée)** — 2 questions à puce magenta, en gras :
+  - « **Where can you find information about jobs?** »
+  - « **If you are looking for information about jobs in a newspaper which section will you read ?** »
+  **Réponses non imprimées.**
+
+##### Stage Two : Reading (p.99)
+
+- **Activité (non numérotée)** — consignes : « **Read the Ads and then do the activity below** » puis « **Say whether the following statements are true or false or not mentioned.** »
+  **Matériel** : 8 affirmations à tiret, ordre imprimé :
+  1. « You have to apply in person at Lamar's Department Store. »
+  2. « You can apply by telephone to the National Oil Company. »
+  3. « You have to write to the telephone company. »
+  4. « Harry's Hamburger Place needs cooks. »
+  5. « The doctor's receptionist will have to talk to people. »
+  6. « The telephone company has paid vacations. »
+  7. « If you want the job as a mechanic, you should telephone for an appointment. »
+  8. « If you want the high school job, you should write to the principal. »
+  **Réponses non imprimées** (pas de grille T/F/NM).
+
+##### Stage Three : Writing (p.99)
+
+- **Activité (non numérotée)** — consigne VERBATIM :
+  > « **Choose one of the jobs advertised in the reading selection and write a letter of application. You will need to describe your education and training, your work experience if applicable and to explain the reason why you would like this job in particular.**
+  > **Remember that a letter of application has a special Layout and must be formal.** »
+  Aucun modèle de lettre ni plan de mise en page n'est imprimé ; le reste de la p.99 est blanc.
+  **Réponse non imprimée.**
+
+---
+
+#### A7 — Pushy Parents (manuel p.108–110) — thème VII *Education* · section Lettres (« Arts »)
+
+**Titre imprimé** : `LESSON A7` — **Pushy Parents** (p.108). Table des matières : « Arts 7 : Pushy parents ……… 108 ».
+
+**Bornes vérifiées** : la p.107 contient la fin de la leçon 19 (activité c- avec tableau « What the sentences express ») ; A7 couvre p.108–110 ; la p.110 se termine sur le dialogue (le bas de page est blanc) ; la p.111 ouvre « LESSON E7 ».
+
+**Annonce du Book Map du manuel (p.8)** : Skills **Reading / Writing** · Functions **Inviting / urging others to do something** · Grammar *(vide)* · Vocabulary **Pushy / GCSE / involvement / to determine / shift / concern / to break free.**
+
+**Compétences annoncées dans la leçon** :
+- **Stage One : Speaking** (p.108)
+- **Stage Two : Reading Comprehension** (p.108–110)
+- **Stage Three : Language Practice** (p.110)
+- Aucune tâche d'écriture libre, alors que le Book Map annonce « Writing ».
+
+**Structure** : Stage One — 2 activités ; Stage Two — activités 1 (a, texte, b), 2 (a, b), 3 (a, b), 4 (deux QCM) ; Stage Three — 1 dialogue à compléter.
+
+##### Stage One : Speaking (p.108)
+
+- **Activité 1** — consigne : « **Select the statements that best reflect your own opinions.** »
+  - « a- Secondary school students are old enough to choose the subjects they like to study when given a choice. »
+  - « b- Going to university is the time when parents must leave their children on their own. »
+  - « c- The growing involvement of parents in a child's education is a positive social change. »
+  - « d- In their school life,  children must not depend too much on their parents. »
+  **Réponse non imprimée** (opinion personnelle).
+
+- **Activité 2** — consigne : « **Report your choice to the rest of the class and be ready to stand for your opinions.** » — **Réponse non imprimée.**
+
+##### Stage Two : Reading Comprehension (p.108–110)
+
+- **Activité 1** :
+  - « **a- Read the title and guess what the text is about.** » (p.108, avant le texte)
+  - « **b- Read the introduction and check your guesses.** » (p.109, après le texte)
+  **Réponses non imprimées.**
+
+- **Activité 2** (p.109) :
+  - « **a- Focus on paragraph two and match the utterances in column A with the appropriate   functions in column B. (more than one utterance can have the same function.)** »
+    **Matériel** : tableau à 2 colonnes + bande « ANSWERS » :
+
+    | A | B |
+    |---|---|
+    | 1) Not French, that's a waste of time. | a/ expressing surprise |
+    | 2) Music is to be dropped. | b/ making a suggestion |
+    | 3) Let's get over to the economics teacher. | c/ giving an order |
+    | 4) I've told you, you're not taking any useless subject like Latin. | d/ giving  advice |
+    | | e/ expressing agreement. |
+
+    Bande imprimée : `ANSWERS | 1------------- | 2------------ | 3------------- | 4-------------`
+    **Réponses non imprimées.**
+  - « **b- With reference to the above answers, what can you say about the attitudes of the parents?** » — **Réponse non imprimée.**
+
+- **Activité 3** (p.109) :
+  - « **a- Read the last paragraph and fill in the gaps with the words in the box below.** » — encadré gris, ordre imprimé : `to stand /  to wake up /   affects /   to increase` ; les 4 blancs sont dans le paragraphe 4 et la ligne finale du texte (voir ci-dessous).
+  - « **b- How did you select the answers? What clues / strategies did you use?** »
+  **Réponses non imprimées.**
+
+- **Activité 4** (p.109–110) — consigne : « **Tick the best choice :** »
+  - « The writer's intention is to: » — a- criticize and evaluate · b- narrate and report · c- sensitize and inform
+  - « The writer is addressing: » (p.110) — a- public opinion · b- parents and teachers · c- politicians and universities
+  **Réponses non imprimées.**
+
+##### Texte de lecture (p.108–109)
+
+- **Titre** : **Pushy Parents are here to stay** (magenta, centré).
+- **Source imprimée** : « **Susan Bassnet** » / « *"The Independent"*  23 September 2004 » (à droite, fin de texte, p.109).
+- **Genre** : article d'opinion de presse britannique (chronique), première personne.
+- **Longueur approximative** : environ 390 mots ; 4 paragraphes numérotés 1 à 4 (chiffres magenta) + une ligne finale non numérotée, en retrait (« Parental involvement is going ___ … »).
+- **Illustration** (p.108) : photographie d'un père lisant un livre avec deux jeunes garçons sur un canapé, lampe allumée, bibliothèque.
+- **Résumé structuré fidèle** :
+  - **§1** (fait office d'introduction, cf. act. 1b) : chaque automne, quand les étudiants choisissent une université, les médias parlent de parents « pushy » qui veulent donner leur avis sur l'endroit où leurs enfants doivent aller.
+  - **§2** : depuis vingt ans, les parents s'impliquent de plus en plus à toutes les étapes de la scolarité. L'auteure a entendu, dans des files d'attente à l'école, des parents dicter les choix d'options pour le GCSE ; elle cite quatre propos (repris en act. 2a). Les enseignants confirment que les parents pèsent lourd dans le choix des matières, jusqu'au A-level ; au moment du choix de l'université, « Mum and Dad (more often Mum, apparently) are major players ».
+  - **§3** : cette implication fait partie d'un changement de la culture britannique de la parentalité : batailles pour les places en crèche, choix de l'école primaire dès la naissance ; de plus en plus d'enfants grandissent sous la surveillance continue des adultes, sans pouvoir sortir seuls.
+  - **§4** (à trous) : cette inquiétude pour le bien-être des enfants ___ jusqu'à la manière de percevoir l'université. Autrefois, l'université était le moment où l'enfant s'affranchissait du dernier contrôle parental et apprenait ___ sur ses propres pieds ; aucun parent de la génération d'étudiants de l'auteure n'aurait réclamé une belle chambre pour son enfant ni écrit aux autorités pour se plaindre des enseignants.
+  - **Ligne finale** (à trous) : l'implication parentale va ___ ; politiques et universités doivent ___ et regarder ce qui se passe autour d'eux.
+- **Extrait verbatim court** (≤ 40 mots) :
+  > « Today more and more children grow up continuously shepherded about by adults, unable to walk the streets alone or to disappear out to play. »
+- **Coquilles relevées** : ponctuation des citations du §2 : « “Not French, that's a waste of time";" music is to be dropped";"let's get over to the economics teacher”; and," I've told you, … Latin.” » — mélange de guillemets droits et courbes, espaces mal placés [sic] ; « Susan Bassnet » (un seul *t*) [sic ?, voir Incertitudes].
+
+##### Stage Three : Language Practice (p.110)
+
+- **Activité (non numérotée)** — consigne : « **Complete the conversation between a secondary school student and his pushy father. The phrases in the box may help you.** »
+  **Encadré** (ordre imprimé, 10 éléments) :
+  > waste of time / to be dropped / Should  / Shouldn't  / I have told you  /  as soon as / by the time / welfare / useless / fail
+
+  **Dialogue imprimé** (locuteurs en magenta gras ; 9 blancs) — VERBATIM :
+  > **Student:** Dad I don't like medical studies.
+  > **Father:** Yes, I know you don't, but you ………………………think it over again.
+  > **Student:** Dad please, try to understand me. I am fond of foreign languages, and I ……………… so, many times.
+  > **Father:** Foreign languages are a …………………. . Forget about it. The whole world will soon speak English, and there will be no need for foreign languages. The whole idea is ……….
+  > **Student:** Daddy but it's my life.
+  > **Father:** Absolutely, but you still don't know what's good for you and this argument is ……………….
+  > **Student:** What if I ………… my medical studies?
+  > **Father:** I'm sure you won't. ……………………….. you start the courses you'll change your mind. You ………………have any doubt about that. I am your father, and I'm simply worried about your …………………. .
+
+  *(10 éléments dans l'encadré pour 9 blancs : la consigne dit « may help you », donc pas d'obligation d'utiliser chaque élément.)*
+  **Réponses non imprimées.**
+
+---
+
+#### E7 — Inflation (manuel p.111) — thème VII *Education* · section Économie et services (« Economics »)
+
+**Titre imprimé** : `LESSON E7` — **Inflation** (p.111). Table des matières : « Economics 7 : Inflation ……… 111 ».
+
+**Bornes vérifiées** : **leçon d'une seule page** ; la p.112 ouvre « LESSON 20 — I had no choice ».
+
+**Annonce du Book Map du manuel (p.8)** : Skills **Reading / Writing** · Functions **Defining** · Grammar *(vide)* · Vocabulary **Inflation /  pension / cost of living**.
+
+**Compétences annoncées dans la leçon** : **aucun bandeau « Stage »** ; seule l'étiquette magenta « **Reading Comprehension** » sous le titre, puis une rubrique « **LANGUAGE PRACTICE :** » (activité 4). L'écriture annoncée par le Book Map se réduit à la réécriture de l'activité 4.
+
+**Structure** : texte court ; 4 activités numérotées 1 à 4.
+
+##### Texte de lecture (p.111)
+
+- **Titre** : aucun (titre de leçon seulement).
+- **Source imprimée** : aucune.
+- **Genre** : paragraphe expositif (effets d'un phénomène économique sur différentes catégories de personnes).
+- **Longueur approximative** : environ 85 mots, 1 paragraphe, 6 phrases.
+- **Illustration** : aucune.
+- **Résumé structuré fidèle, phrase par phrase** : (1) l'inflation oblige les gens à changer de mode de vie ; (2) les travailleurs perdent leur emploi et deviennent souvent en colère et déprimés ; (3) les parents ont du mal à acheter toute la nourriture nécessaire à leur famille ; (4) les jeunes ne trouvent pas d'emploi et se découragent vite ; (5) les personnes âgées souffrent le plus : leur pension mensuelle ne suffit pas pour la nourriture, le loyer, les vêtements et les frais médicaux ; (6) elles deviennent malheureuses car elles ne peuvent faire face au coût élevé de la vie.
+- **Extrait verbatim court** (≤ 40 mots) :
+  > « Inflation causes people to change their lifestyles. Workers lose their jobs and often become angry and depressed. »
+  > « They become miserable because they can't face up to the high cost of living. »
+
+##### Activités (p.111)
+
+- **Activité 1** — consigne : « **The table below is about the effects of inflation on people. Match the items in column A with the corresponding ones in column B.** »
+
+  | Column A/ People | Column B/ Effects |
+  |---|---|
+  | 1. Workers: | a. They can't buy things for their families. |
+  | 2. Parents: | b. They can no longer make ends meet. |
+  | 3. Young people: | c. They lose their jobs. |
+  | 4. Old people: | d. They can't find jobs. |
+  | | e. They stop working. |
+
+  Pas de bande ANSWERS. La consigne ne signale pas l'item en trop. **Réponses non imprimées.**
+
+- **Activité 2** — consigne : « **With reference to the text, complete the sentence below to get a definition of inflation.** »
+  Phrase à trous VERBATIM : « Inflation is an……………..in the usual price of ………………….and services which results in a decline in the …………………of money. » — **Réponses non imprimées** (aucun des mots attendus n'est dans le texte : la consigne « With reference to the text » ne suffit pas à les fournir — constat, sans correction).
+
+- **Activité 3** — consigne : « **Fill in the blanks with words from the box below to get meaningful sentences.** » — encadré : `Depressed  /  pension  /  cost of living  /  lifestyles  /  expenses.` (« Depressed » avec majuscule [sic]) ; 5 phrases, ordre imprimé :
+  - « – The roommates decided to share all the household……………….. . »
+  - « – The ……………………….rose 2% in the last year. »
+  - « – The population is gradually ageing. We already have 13% living on old age ………… »
+  - « – Fashion often affects young people's ……………….. . »
+  - « – Failing the final exam, Roberto was feeling rather………… . »
+  **Réponses non imprimées.**
+
+- **Activité 4** — « **LANGUAGE PRACTICE :** » — consigne : « **Rewrite the paragraph using "a person" instead of "people". (Start as shown).** »
+  **Encadré de règle (tableau) — VERBATIM** :
+
+  | Plural | Singular |
+  |---|---|
+  | People | a person |
+  | Workers | a worker |
+  | Parents | a parent |
+  | They | he/she |
+
+  Amorce imprimée : « Inflation causes a person to change his/her lifestyle …… » suivie de trois lignes de pointillés.
+  **Réponse non imprimée.**
+
+---
+
+#### A8 — Part-Time Jobs (manuel p.121–122) — thème VIII *Professional Life* · section Lettres (« Arts »)
+
+**Titre imprimé** : `LESSON A8` — **Part-Time Jobs** (p.121). Table des matières : « Arts 8 : Students' part-time jobs ……… 121 » ; Book Map : « A8- Students' Part-time Jobs ».
+
+**Bornes vérifiées** : la p.120 contient la fin de la leçon 22 (activités e- et f-) ; A8 = p.121–122 (bas de p.122 blanc) ; p.123 ouvre « LESSON E8 ».
+
+**Annonce du Book Map du manuel (p.9)** : Skills **Reading / writing** · Functions **Expressing opinion** · Grammar *(vide)* · Vocabulary **Part-time / unfortunate / deliver / financial / assistance / income / fair**.
+
+**Compétences annoncées dans la leçon** : **aucun bandeau de stage** ; consigne d'ouverture en gras « **Read the text and then do the activities below.** » ; l'activité 4 porte l'étiquette « **WRITING** ».
+
+**Structure** : texte (p.121) ; 4 activités numérotées 1 à 4 (p.122).
+
+##### Texte de lecture (p.121)
+
+- **Titre** : aucun (lettre).
+- **Source imprimée** : signature « Yours faithfully, / **Margaret Williams (Mrs)** » puis « **www.miguelmllop.com** ».
+- **Genre** : lettre de lecteur à un journal (réponse à un éditorial), argumentative, registre formel (« Dear Sir, » / « Yours faithfully, »).
+- **Longueur approximative** : environ 330 mots, 5 paragraphes.
+- **Illustration** : photographie d'une jeune femme aux longs cheveux roux bouclés, lunettes, surlignant un livre à une table de bibliothèque.
+- **Résumé structuré fidèle** :
+  - **§1** : la signataire est surprise par un récent éditorial sur les emplois à temps partiel des élèves ; il généralise à partir d'un seul incident malheureux — tous les jeunes livreurs de journaux ne sont pas aussi « foolish and dishonest » que les deux jeunes de l'article.
+  - **§2 (premier argument)** : beaucoup d'emplois donnent aux adolescents une expérience utile du monde du travail — contact avec des personnes variées, souvent plus âgées, pratique de l'expression claire ; exemples : guides touristiques, vendeurs.
+  - **§3 (deuxième argument)** : de nombreux parents ont besoin de cette aide financière ; exemple d'une famille au père chômeur ou d'une famille monoparentale à faible revenu, où il est « logical and fair » qu'un enfant rapporte de l'argent.
+  - **§4 (troisième argument)** : beaucoup de ces emplois sont agréables et utiles à la collectivité (aide dans les écoles, les hôpitaux, auprès des personnes âgées) et apportent plaisir et satisfaction.
+  - **§5 (conclusion)** : quand elle était jeune fille, son père disait que l'adolescence était le temps des livres, des loisirs et des études ; avec le recul, elle pense qu'elle aurait davantage appris s'il l'avait laissée travailler un peu ; elle encouragera sa propre fille à le faire plutôt que de perdre son temps devant les feuilletons, les jeux vidéo et en discothèque.
+- **Extrait verbatim court** (≤ 40 mots) :
+  > « The first point I would like to make is that there are many jobs teenagers can do which give them useful experience of the working world. »
+- **Connecteurs d'argumentation imprimés** (structure exploitable pour l'activité 4) : « The first point I would like to make is that… » · « Another argument for… is that… » · « One further thing I want to say is that… » · « In conclusion, I would add that… ».
+- **Coquilles relevées** : « much more-about myself, other people and life in general-if he had allowed me » — traits d'union collés à la place de tirets [sic].
+
+##### Activités (p.122)
+
+- **Activité 1** — consigne : « **Say whether the following statements are true or false. Justify with details from the text.** » — 4 puces :
+  - « This letter was written to a newspaper. »
+  - « All young people who work are intelligent and honest. »
+  - « Children in one-parent families should not work. »
+  - « The authoress worked when she was at school. »
+  **Réponses non imprimées.**
+
+- **Activité 2** — consigne : « **Fill in the blanks with words from the list below. There is one extra item.** » — encadré : `Unfortunate  /  income  /  assistance  /  fair  /  job` ; 4 phrases :
+  - « I had a good ………………….at the car factory. »
+  - « Boys should also do housework. If only girls do household chores, it isn't………. . »
+  - « Daisy was really………to have been sick the day of the exam. »
+  - « Life on a single……..is becoming very difficult today. »
+  **Réponses non imprimées.**
+
+- **Activité 3** —
+  - « **a- Give two advantages of working while still at school.** »
+  - « **b- Give two situations in which financial assistance would be helpful.** »
+  **Réponses non imprimées.**
+
+- **Activité 4** — « **WRITING** » — consigne VERBATIM :
+  > « **In the last paragraph the writer is clearly in favour of part-time jobs for students.**
+  > **Do you agree with her or not ? Write a paragraph to express your opinion. Support your ideas with sound arguments.** »
+  **Réponse non imprimée.**
+
+---
+
+#### E8 — The Budget Dollar (manuel p.123–124) — thème VIII *Professional Life* · section Économie et services (« Economics »)
+
+**Titre imprimé** : `LESSON E8` — **The Budget Dollar** (p.123). Table des matières : « Economics 8 : The budget dollar ……… 123 ».
+
+**Bornes vérifiées** : p.123–124 ; la p.125 ouvre « LESSON 23 — The importance of libraries ».
+
+**Annonce du Book Map du manuel (p.9)** : Skills **Reading/writing** · Functions **Analyzing graphs** · Grammar *(vide)* · Vocabulary **Income / fund / fiscal  / insurance**.
+
+**Compétences annoncées dans la leçon** :
+- **Stage One : Pre-Reading** (p.123)
+- **Stage Two : Reading Comprehension** (p.123–124)
+- **Stage Three : Language Practice** (p.124)
+
+**Structure** : Stage One — 1 activité ; Stage Two — 2 diagrammes circulaires + 3 activités numérotées ; Stage Three — 1 activité.
+
+##### Stage One : Pre-Reading (p.123)
+
+- **Activité (non numérotée)** — consigne : « **Cross the odd man out.** »
+
+  | | Mot-titre | Option 1 | Option 2 | Option 3 |
+  |---|---|---|---|---|
+  | a- | Income: | earnings | salary | savings |
+  | b- | Fund: | capital | treasury | investment |
+  | c- | Aid: | donation | assistance | debt |
+  | d- | Fiscal: | budgetary | financial | banking |
+  | e- | Insurance: | guarantee | warrant | loan |
+
+  *(imprimé en lignes, options séparées par « / » ; lettres a- à e- en magenta.)*
+  **Réponses non imprimées.**
+
+##### Stage Two : Reading Comprehension (p.123–124) — document : deux diagrammes circulaires
+
+- Consigne d'ouverture : « **Study the following circle graphs carefully then do the activities below them.** »
+- Titre centré (gras) : « **The Budget Dollar** » / « **Fiscal Year 2004 Estimate** ». Aucune source, aucun pays n'est nommé.
+- **Diagramme 1 (p.123)** — titre dans l'image : « **Where it comes from** » ; camembert en 3D, légende à droite (ordre imprimé) :
+
+  | Poste | % |
+  |---|---|
+  | Individual income taxes | 46% |
+  | Other | 4% |
+  | Corporation income taxes | 19% |
+  | Social insurance taxes and contributions | 23% |
+  | Excise taxes | 8% |
+
+  *(total imprimé : 100 %.)*
+- **Diagramme 2 (p.124)** — titre : « **Where it goes** » ; camembert plat, légende à droite (ordre imprimé) :
+
+  | Poste | % |
+  |---|---|
+  | Veterans | 4 % |
+  | War | 13 % |
+  | National Defense | 41 % |
+  | Interest | 6 % |
+  | International Aid | 2 % |
+  | Other | 11 % |
+  | Debt reduction | 2 % |
+  | Education & other social programs | 12 % |
+  | Insurance & Trust funds | 22 % |
+
+  *(⚠️ total imprimé : **113 %** — voir Écarts.)*
+- Illustration (p.124) : tirelire-cochon décorée, deux pièces dorées dans la fente.
+
+- **Activité 1** (p.124) — consigne : « **Fill-in the gaps with the correct information to complete the sentences.** » — 4 puces :
+  - « The largest single source of income for this country in fiscal year 2004 is from ……………… »
+  - « ……………. percent came from individual  income taxes. »
+  - « Income taxes from corporations accounted for ………....….. percent of the total government income. »
+  - « Income from social insurance taxes and contributions were exactly half as much as the income from ……………………. . »
+  **Réponses non imprimées.**
+
+- **Activité 2** (p.124) — consigne : « **Answer the following questions.** » — 4 puces :
+  - « What percent of the budget was spent on national defence? »
+  - « How much of each tax dollar was spent on war? »
+  - « How much of each tax dollar was spent to reduce the national debt? »
+  - « Has the government spent more or less of each tax dollar on education and other major social programs than on war? »
+  **Réponses non imprimées.**
+
+- **Activité 3** (p.124) — consigne : « **Answer the following questions.** » — mais les 4 puces sont des **affirmations** (pas des questions), à évaluer vraisemblablement en vrai/faux (non dit) :
+  - « Income from excise taxes was sufficient to cover the cost of education and other social programs. »
+  - « Income from individual income taxes was enough for national defence. »
+  - « The income from other sources was more than enough to pay for other expenses. »
+  - « The income from other sources was exactly enough to pay the cost of veteran expenses. »
+  **Réponses non imprimées.**
+
+##### Stage Three : Language Practice (p.124)
+
+- **Activité (non numérotée)** — consigne : « **Use the words in the box to get a coherent definition of a circle graph.** » — encadré : `Circle   /   proportion   /   information`
+  Texte à trous VERBATIM :
+  > « A circle graph is a ………………………representing the total of some specific………………. .
+  > A pie-shaped piece of the circle represents a …………………….. of the total. »
+  **Réponses non imprimées.**
+
+---
+
+#### Vocabulaire imprimé — A5 à A8, E5 à E8
+
+Aucune leçon de cette tranche n'imprime d'encadré « Vocabulary ». Le vocabulaire **officiel** est celui de la colonne Vocabulary du **Book Map du manuel** (p.8–9), relevé VERBATIM dans l'ordre imprimé ; la fiche §2 (Book Map du guide) est rappelée quand elle diffère :
+
+| Leçon | Book Map manuel (p.8–9) | Fiche §2 (guide) |
+|---|---|---|
+| A5 | Trust / flatter / threaten / to trick / to grab / to bet | trust – flatter – to trick – to grab – to bet (*threaten* absent) |
+| E5 | Persuade / overdue / to exhaust | persuade – overdue – to exhaust – to consult – attorney – threatening |
+| A6 | Career / household / ensure / law | identique |
+| E6 | *(cellule vide ; « Training / vacation / application » imprimés dans la ligne de la Lesson 18)* | training – vacation – application – qualify – appointment – available |
+| A7 | Pushy / GCSE / involvement / to determine / shift / concern / to break free. | *(aucun vocabulaire listé)* |
+| E7 | Inflation / pension / cost of living | *(aucun vocabulaire listé)* |
+| A8 | Part-time / unfortunate / deliver / financial / assistance / income / fair | identique |
+| E8 | Income / fund / fiscal / insurance | identique |
+
+Ensembles lexicaux imprimés dans les leçons (ordre imprimé) :
+- **A5** p.82 encadré : `a / it / so / that / the / Who` ; p.83 termes : `PUN`, `JOKE`, `IRONY`, `SATIRE`, `PARODY`.
+- **E5** p.84 spidergram « Banking » : `ch…`, `pay…`, `dep…`, `acc…`, `ca..`, `len…`, `cr…`, `lo..` ; p.85 adjectifs : `friendly – threatening – unfriendly – flexible – firm – indifferent – permissive`.
+- **A6** p.97 : expressions d'opinion / de désaccord / de justification (voir Stage Two).
+- **A7** p.109 : `to stand / to wake up / affects / to increase` ; p.110 : `waste of time / to be dropped / Should / Shouldn't / I have told you / as soon as / by the time / welfare / useless / fail`.
+- **E7** p.111 : `Depressed / pension / cost of living / lifestyles / expenses`.
+- **A8** p.122 : `Unfortunate / income / assistance / fair / job`.
+- **E8** p.123 : `earnings, salary, savings, capital, treasury, investment, donation, assistance, debt, budgetary, financial, banking, guarantee, warrant, loan` ; p.124 : `Circle / proportion / information`.
+
+#### Encadrés de règle / grammaire — A5 à A8, E5 à E8
+
+- Le Book Map du manuel laisse **vide** la colonne Grammar pour les huit leçons.
+- Seuls encadrés à valeur de règle :
+  - **E7 p.111** — tableau Plural / Singular (People → a person ; Workers → a worker ; Parents → a parent ; They → he/she), transcrit ci-dessus.
+  - **A6 p.97** — règle du haïku (3 vers, 17 syllabes, schéma 5/7/5, pas de rime, pas de titre), transcrite ci-dessus.
+  - **A5 p.83** — définitions de PUN / JOKE / IRONY / SATIRE / PARODY, transcrites ci-dessus.
+  - **A6 p.97** — listes d'exposants fonctionnels (Opinions / Disagreeing / Giving reasons and offering explanations), transcrites ci-dessus.
+
+#### Corrigés — A5 à A8, E5 à E8
+
+**Aucun corrigé n'est imprimé** dans le manuel élève pour ces huit leçons : colonnes « Answers » vides (A5), bande ANSWERS vide (A7), tableaux vides (E5, A6), aucune option cochée (A7 act. 4), trous non remplis partout. Pour chaque activité : **réponse non imprimée**. Les éventuels corrigés relèvent du guide enseignant, non lu ici.
+
+#### Écarts constatés — A5 à A8, E5 à E8
+
+1. **Citation de la préface dans la fiche §2** : la fiche cite « 30 lessons and the progress check… the common core of the book, there are 20 additional lessons for the Arts and for the Economics and Services branches ». La préface du manuel élève (p.3, lue en L1) dit : « a series of 30 lessons, 10 supplementary lessons for Arts and 10 for Economics branches ». Ni « Services » ni « common core » ne figurent dans la préface du manuel élève ; la citation de la fiche vient peut-être d'une autre source (guide ?) — à vérifier. *(Résolu : la note du §2 cite désormais le texte imprimé p.3, vérifié à l'image en R-7.)*
+2. **Titres** : E5 imprimé « Business letters : Notification and Warning » (fiche §2 : « Letters of notification and warning ») ; A8 imprimé « Part-Time Jobs » (table des matières et Book Map : « Students' part-time jobs » ; fiche §2 : « Students' part-time jobs »).
+3. **Fonctions — manuel vs fiche §2** : A7 = « Inviting / urging others to do something » au Book Map du manuel, « Expressing opinion » dans la fiche §2 ; E8 = « Analyzing graphs » au manuel, « Analyzing graphs ; Defining » dans la fiche.
+4. **Vocabulaire — manuel vs fiche §2** : voir le tableau Vocabulaire (A5 : *threaten* absent de la fiche ; E5 et E6 plus longs dans la fiche ; A7 et E7 sans vocabulaire dans la fiche alors que le manuel en donne).
+5. **Book Map p.8 — décalage d'une ligne** : la cellule Vocabulary de E6 est vide et « Training / vacation / application » est imprimé en tête de la cellule de la Lesson 18 (où il ne correspond pas au thème des uniformes). Ces trois mots sont bien ceux de la page d'annonces E6.
+6. **Compétences annoncées non réalisées** : E5 annonce « Reading / Writing » mais n'imprime aucune tâche d'écriture ni Stage Three ; A7 annonce « Reading / Writing » mais n'a pas de tâche d'écriture libre (Stage One est « Speaking », Stage Three « Language Practice »).
+7. **Leçons sans bandeaux de stage** : A5 et A8 n'ont aucun bandeau ; E7 n'a qu'une étiquette « Reading Comprehension » sans « Stage ». Les autres (E5, A6, E6, A7, E8) ont des bandeaux Stage One/Two(/Three).
+8. **E8 — diagramme « Where it goes » : total 113 %** (4 + 13 + 41 + 6 + 2 + 11 + 2 + 12 + 22). Le diagramme « Where it comes from » totalise 100 %. Incohérence de la source ; ne pas corriger les chiffres — les activités 2 et 3 s'appuient sur eux.
+9. **E8 — consigne de l'activité 3** : « Answer the following questions. » est suivie de quatre affirmations, pas de questions (doublon probable de la consigne de l'activité 2). Orthographe interne divergente : « National Defense » (légende) / « national defence » (questions).
+10. **E8 — couleurs de légende** : la case de légende de « Social insurance taxes and contributions » est orange alors que le secteur correspondant paraît rose saumon ; celle d'« Insurance & Trust funds » est brune pour un secteur rouge foncé [?]. Sans incidence sur les pourcentages, imprimés en clair.
+11. **E7 — activité 2** : la définition à compléter (« an …… in the usual price of …… and services … decline in the …… of money ») demande des mots qui ne sont ni dans le texte ni dans un encadré, malgré « With reference to the text ».
+12. **E7 — activité 1** : 5 effets pour 4 personnes ; l'item en trop n'est pas annoncé (contrairement à A5 act. 2 et A8 act. 2).
+13. **E5 — un seul bloc d'adresse** dans la lettre (« Samsung Corporation / High Street / Norwich, U.K ») ; la question b- présuppose que Samsung Corporation est l'expéditeur, sans que la mise en page le montre. Somme « £15.000 » avec point de milliers et « check » en orthographe américaine.
+14. **E5 — photographie p.85** « waterways for trade » sans rapport avec la lettre de relance.
+15. **A7 — activité 3a** dit « the last paragraph », mais les quatre blancs se répartissent entre le §4 numéroté (2 blancs) et une ligne finale non numérotée en retrait (2 blancs).
+16. **A7 — activité 1b** « Read the introduction » : aucun passage n'est intitulé « introduction » ; le §1 (une phrase) en tient lieu.
+17. **A6 — gabarit du haïku** : étiquettes « (verb + adverb) » / « (adverb verb) » dans l'ordre inverse des exemples 1 et 2.
+18. **A5 — encadré** : « Who » avec majuscule parmi des mots en minuscule ; 6 mots pour 27 trous sans indication de réemploi.
+19. **Visuel réutilisé** : le masque de théâtre de la p.83 (« Humour ») réapparaît p.97 (« The Lighter Side ») — même image.
+
+#### Sondage image — p.82–85, 96–99, 108–111, 121–124
+
+16 pages → minimum 2 pages (1 sur 10 arrondi au supérieur). **Pages sondées mot à mot (couche texte L1 confrontée à l'image L3)** :
+- **p.82** (texte à 27 trous + tableau + 6 questions, la plus dense en verbatim) : **0 écart substantiel**. Seules différences : typographiques non textuelles (couleur et graisse des numéros 10, 12, 22, 26 ; espacements).
+- **p.98** (page d'annonces en 3 colonnes, numéros de téléphone et de boîtes postales) : **0 écart substantiel** — ordre des colonnes, chiffres (445-89652374, 745-5124875, 741-5216845, Box 548712, Box 25413, 54128 Main Street, $ 5000) et mots identiques.
+- **p.124** (légende chiffrée du diagramme + 3 activités + Stage Three) : **0 écart substantiel** — les 9 pourcentages et les libellés concordent.
+
+**Conséquence** : aucun écart ⇒ pas de sondage supplémentaire exigé par la règle. De toute façon, **les 16 pages ont été lues à l'image** (L3) en plus de la couche texte.
+Constat hors échantillon (relevé lors de la lecture L3) : **p.123 — la couche texte omet le titre « Where it comes from »**, imprimé dans l'image du diagramme (1 ligne manquante, sans conséquence puisque la page a été entièrement lue à l'image). Sur p.97, la couche texte rend correctement les lignes du gabarit du haïku mais pas leur alignement ; transcription faite d'après l'image.
+
+#### Pages réellement lues — p.82–85, 96–99, 108–111, 121–124
+
+- **p.82, 83, 84, 85** : L1 + **L3** (image 110 dpi), intégralement.
+- **p.96, 97, 98, 99** : L1 + **L3**, intégralement.
+- **p.108, 109, 110, 111** : L1 + **L3**, intégralement.
+- **p.121, 122, 123, 124** : L1 + **L3**, intégralement.
+- **Pages de contrôle hors périmètre** (bornes et rattachement), lues partiellement : p.81, 86, 95, 100, 107, 112, 120, 125 (L1, premières lignes seulement, pour vérifier la fin de la leçon précédente / le début de la suivante) ; p.3 (préface) et p.4–5 (table des matières) en L1 intégralement ; p.6–10 (Book Map) en L1 ; **p.8 et p.9 en L3** sur les rendus haute résolution déjà présents dans le cache (`hd-rot-p8.png`, `hd-rot-p9.png`).
+- Fiche existante lue pour le format et le §2 : `content/programmes-officiels/programme/2eme-sec/anglais.md` (lignes 1–240, 981–1062 survolées, 1461–1836). Non modifiée.
+
+#### Incertitudes — p.82–85, 96–99, 108–111, 121–124
+
+- **Thème V pour A5/E5** : le Book Map du manuel (p.8) n'imprime pas d'étiquette de thème sur le bloc L12–L14–A5–E5 ; le rattachement au thème V repose sur la fiche §2 (guide) et sur l'ordre de la table des matières. Fiable mais non lu en toutes lettres dans le manuel.
+- **Arts = section Lettres** : équivalence donnée par la mission, ni écrite par le manuel ni par la fiche (voir encadré initial).
+- **A6 p.96, photo en bas à gauche** : scène lue comme un bras de fer homme-femme entouré de spectateurs, à 110 dpi seulement [?]. *(R-7 : confirmé à 170 dpi.)*
+- **E6 p.98, annonce « BUYER »** : la continuation « Creative shop. … » en haut de la colonne 3 est interprétée comme la suite de « needed for small » — lecture la plus probable, non garantie [?].
+- **A7 p.109, nom de l'auteure** : imprimé « **Susan Bassnet** » (un seul *t*) ; la graphie usuelle de cette chroniqueuse est « Bassnett » — reproduire la graphie imprimée avec [sic] si le nom est réutilisé.
+- **E8 p.123–124, couleurs des secteurs** : correspondance secteur ↔ légende partiellement incertaine à 110 dpi (voir Écarts 10) ; les pourcentages, eux, sont imprimés en clair et sûrs.
+- **Nombre de points de suspension** dans les amorces (spidergram E5) et les blancs (A7, E7, A8, E8) : reproduits approximativement, sans incidence pédagogique.
+- **Préface p.3** lue en L1 seulement (hors périmètre) : la citation verbatim utilisée pour l'Écart 1 n'a pas été confrontée à l'image. *(R-7 : confrontée à l'image à 200 dpi, conforme.)*
+
+
+---
+
+### Leçons supplémentaires Arts / Économie — thèmes IX à XI (`241203P00`, p.133–137, 145–146, 155–159)
+
+Source : « Perform to Learn — Second Year Secondary Education — Student's Book », CNP tunisien, code `241203P00`.
+Pages lues : p.133 à p.137, p.145 à p.146, p.155 à p.159, toutes en couche texte (L1) **et** à l'image (L3, 110 dpi). La grille de la p.155 a été relue à 220 dpi, la rubrique « The Lighter Side » de la p.159 à 300 dpi. Pour situer les leçons, j'ai aussi consulté la préface (p.3), la Table of Contents (p.4–5, L1) et le Book Map du manuel élève (p.9–10, rendus pivotés déjà présents dans le cache). Ces pages ne sont pas transcrites ici.
+
+> **Rattachement et public visé — ce que disent la fiche et le manuel.**
+> - **Manuel** : la Table of Contents (p.5) range ces leçons sous les intitulés « **Arts 9** », « **Economics 9** », « **Economics 10** » et « **Arts 10** ». Chacune est placée après les leçons du tronc commun de son thème. La préface (p.3) écrit : « The book consists of a preface, a book map, a diagnostic test, a review module, a series of 30 lessons, **10 supplementary lessons for Arts and 10 for Economics branches** and an appendix. » Le Book Map (p.9–10) range A9 et E9 dans la bande « **IX- Media and Arts** », E10 dans « **X - Science and Technology** » et A-10 dans « **XI - Ecology** ».
+> - **Fiche, §2** : les leçons `Ax`/`Ex` sont « un supplément propre aux sections Arts et Économie & Services/Gestion », un **enrichissement optionnel** hors du tronc commun. La fiche ne parle pas de « section Lettres » pour les leçons A. L'équivalence **Arts → section Lettres** vient de la mission et correspond au sujet compilé `english-2eme-sec-lettres` du §4. **Économie → section Économie et services** correspond à `english-2eme-sec-eco-services`. Ni la fiche ni le manuel n'écrivent « Lettres ».
+> - **Le manuel ne marque aucune section sur les pages des leçons elles-mêmes.** On y trouve seulement le cartouche `LESSON A9` / `E9` / `E10` / `A10`, rose pour A9 et A10, bleu pour E9 et E10.
+
+---
+
+#### A9 — Keeping a Diary (manuel p.133–135)
+
+**Rattachement** : **Thème IX — *Media and Arts*** (tronc commun L23 *The importance of libraries*, L24 *Death of the single*). Ce rattachement s'appuie sur le Book Map p.9 (bande IX), la Table of Contents p.5 (« Arts 9 : Keeping a diary … 133 ») et la fiche §2 (thème IX).
+**Section visée** : **Arts** (manuel : « Arts 9 », cartouche rose) → section **Lettres** selon la correspondance donnée par la mission.
+
+**Titre imprimé** : `LESSON A9` (cartouche rose) — **Keeping a Diary** (p.133).
+
+**Bornes vérifiées** : la leçon commence en haut de la p.133. La p.132 se termine sur la fin de L24 (« Sincerely, / Sabry Surgeon … »). Elle s'achève en p.135 : la p.136 s'ouvre sur `LESSON E9`.
+
+**Compétences annoncées** :
+- **Dans la leçon** : aucun bandeau « Stage » ni aucune compétence n'est imprimé. La leçon est découpée en « Activity 1 / 2 / 3 ».
+- **Book Map du manuel, p.9, ligne « A9- Keeping a Diary »** : Skills « Reading / Writing » ; Functions « Interpreting a graph » ; Grammar vide ; Vocabulary « Diary / entry / surgeon / ballet ». *(La fonction imprimée sur cette ligne correspond visiblement à E9 : voir Écarts.)*
+- **Fiche §2 (guide)** : Functions « Talking about one's life experience (past events/personal opinions/hopes and dreams) » ; Vocabulary « diary – entry – surgeon – ballet ».
+
+**Structure de la leçon** :
+- Introduction en deux paragraphes et une phrase-consigne générale (p.133).
+- **Activity 1 : Writing about past events** (p.133), sous-parties a et b.
+- Paragraphe explicatif sur le temps verbal de l'entrée de journal et sur l'expression de l'opinion (p.133).
+- **Activity 2 : Writing about personal opinions** (p.133–134).
+- Bloc **non numéroté** sur les souhaits (p.134), sous-parties a et b.
+- **Activity 3 : Writing about hopes and dreams** (p.135) : 4 questions.
+- Phrase de clôture, illustration (p.135).
+
+##### Introduction (p.133) — VERBATIM
+
+> At the end of each day, some people like to sit and write down the things that happened during that day. Sometimes they describe events, and sometimes they include their own feelings about those events.
+>
+> Very often, these people write in a special book called a diary. Each time they write, the section of the diary that they write is called an entry. An entry usually begins with the time of writing: Thursday, March 17 or Thursday evening or Thursday, March 17, 8:00p.m.
+
+Consigne générale, en gras : « **You are going to write an entry in a diary.** »
+
+##### Activités (p.133–135)
+
+- **Activity 1 : Writing about past events.** (p.133)
+  - « **a-Think of a particular day you would like to describe. Try to remember the events of that day. Then write about the day and the things that happened. Begin your diary entry with the day and date on which you are writing. Follow the example below, but use your own day and date, and of course your own events.** »
+    **Modèle imprimé**, inachevé et terminé par des points de suspension :
+    > Tuesday, Nov.10- Yesterday was a wonderful day for me. I got a nice long letter from my Swedish pen friend. I felt very happy when I ……………
+    **Réponse non imprimée** (production libre).
+  - « **b-Now write a diary entry of your own. It does not have to be a long one. Here are some questions that may help you decide what to write.** »
+    **Questions d'aide**, imprimées dans cet ordre :
+    1. How did the day begin?
+    2. What was the first thing that happened that day?
+    3. How did you feel at the beginning of the day?
+    4. Did any thing [sic] important happen that day? Interesting? Amusing? Good? Bad?
+    5. Were there any surprises for you that day?
+    6. All in all, was it a good day? A bad day? An ordinary day?
+    **Réponse non imprimée** (production libre).
+
+- **Activity 2 : Writing about personal opinions.** (p.133–134)
+  Consigne (corps normal, non gras) : « In this activity there is a list of five topics. After each topic, write some opinion about that topic using one of the words and phrases from the list below. If you have no opinion about a particular topic, state the opinion of another person or other people (My friend believes……or In the opinion of some people………). »
+  **Matériel 1** : liste de mots et d'expressions en haut de la p.134, **sans cadre et sans titre**, sur deux colonnes. Je la relève groupe par groupe, dans l'ordre imprimé :
+  - colonne gauche : `think` / `believe` / `feel` — `in my opinion` / `if you ask me,` / `as far as I am concerned,` — `it seems to me that`
+  - colonne droite : `should` / `too much` / `too many` — `not enough` / `enough`
+  **Matériel 2** : cinq thèmes imprimés en gras. Chacun est suivi d'environ deux lignes et demie de pointillés : **Olive oil** · **Friendship** · **Part-time jobs** · **Travelling** · **English classes**.
+  **Réponse non imprimée.**
+
+- **Bloc de transition non numéroté** (p.134). Texte d'introduction, verbatim :
+  > In activity 1, you wrote about past events; in activity 2, you wrote about present opinions. Now you're going to write about hopes and dreams for the future. Perhaps there are some things that you want and some things that you don't want. There are different ways to describe those things.
+  - « **a- Study the following examples :** »
+    > I want to be fluent in English. (expresses ambition)
+    > I would like to be fluent in English. (expresses desire)
+    > I wish I were fluent in English. (expresses desire but it is not the situation now)
+  - « **b- Now use the following hints to produce similar sentence patterns.** »
+    **Matériel** : bandeau gris encadré de bleu, avec cinq amorces : `A famous footballer / a teacher of English / a pop singer / a heart surgeon / a ballet dancer.`
+    **Réponse non imprimée.**
+  *(Ce bloc a/b est imprimé **avant** le titre « Activity 3 ». Le manuel ne dit pas s'il fait partie d'Activity 2 ou d'Activity 3 : voir Incertitudes.)*
+
+- **Activity 3 : Writing about hopes and dreams.** (p.135)
+  Sous-consigne en gras : « **Answer the following questions.** ». Chaque puce rose est suivie d'environ deux lignes à remplir.
+  1. « Where do you want to be next summer? (Begin with next summer.) »
+  2. « What country would you like to visit someday? (Begin with I and finish with some day). » *(le manuel écrit « someday » dans la question et « some day » dans la parenthèse)*
+  3. « What is the one thing that you wish you had? (Begin with I wish.) »
+  4. « What is the one thing that you hope it will happen [sic] in the future? (Be sure to use hope and the present tense.) »
+  **Réponses non imprimées.**
+
+- **Clôture** (p.135, gras) : « **Once you finish these three activities you will be able to start your own diary.** »
+- **Illustration** (p.135) : photographie dans un médaillon ovale d'une figurine en porcelaine. Une jeune fille en robe jaune et tablier blanc, assise sur un petit coffre à tiroirs, écrit sur une feuille posée sur ses genoux.
+
+##### Vocabulaire imprimé — A9
+
+- Aucun encadré de vocabulaire dans la leçon.
+- Listes lexicales imprimées dans les activités : la liste des marqueurs d'opinion de l'Activity 2 (ci-dessus) ; les amorces `A famous footballer / a teacher of English / a pop singer / a heart surgeon / a ballet dancer`.
+- Lexique officiel du **Book Map du manuel (p.9)**, dans l'ordre imprimé : **Diary / entry / surgeon / ballet**. Il est identique à celui de la fiche §2.
+
+##### Encadrés de règle — A9
+
+Aucun encadré titré. Le seul énoncé de règle est le **paragraphe explicatif** de la p.133, placé entre Activity 1 et Activity 2. Je le reproduis VERBATIM :
+
+> Sometimes a diary entry is in the past tense, sometimes in the present, and sometimes in the future. When the entry is in the present tense, it is usually because the person is describing how he or she feels at the moment and what he or she is thinking about. Very often such an entry includes opinions or beliefs about certain things.
+> How do we express our opinions? We use verbs like think, believe, and feel. We begin with phrases like in my opinion, if you ask me, as far as I'm concerned or it seems to me that. And we use auxiliaries like should and modifiers like too (too much, too many) and enough (enough, not enough).
+
+Les trois phrases-modèles `want / would like / wish + were` de la p.134 (bloc a, ci-dessus) servent aussi de règle implicite pour les souhaits. Le manuel ne donne aucune règle sur `I wish I were` au-delà de la glose « expresses desire but it is not the situation now ».
+
+##### Corrigés — A9
+Aucun corrigé imprimé. Toutes les activités sont des productions libres.
+
+---
+
+#### E9 — Economic Changes (manuel p.136–137)
+
+**Rattachement** : **Thème IX — *Media and Arts*** (tronc commun L23, L24). Ce rattachement s'appuie sur le Book Map p.9 (bande IX), la Table of Contents p.5 (placée entre « Arts 9 » et « Lesson 25 ») et la fiche §2 (thème IX). Le contenu (graphiques de profits, tourisme, chômage, inflation) n'a pas de lien thématique avec « Media and Arts ». Le Book Map le range quand même dans ce thème, et je le constate sans l'interpréter.
+**Section visée** : **Économie** (manuel : « Economics 9 », cartouche bleu) → section **Économie et services**.
+
+**Titre imprimé** : `LESSON E9` (cartouche bleu) — **Economic Changes** (p.136).
+*(La Table of Contents p.5 l'intitule « Economics 9 : **Talking about changes** ». La page de la leçon et le Book Map p.9 impriment « Economic Changes ». Voir Écarts.)*
+
+**Bornes vérifiées** : la leçon va de la p.136 (haut) à la p.137, dont le tiers inférieur est blanc. La p.138 s'ouvre sur `LESSON 25 Internet Addiction`.
+
+**Compétences annoncées** :
+- **Dans la leçon** : `Stage One :` / sous-titre « Vocabulary » ; `Stage Two :` / « Describing graphs » ; `Stage Three :` / « LANGUAGE PRACTICE ».
+- **Book Map du manuel, p.9, ligne « E9 Economic Changes »** : Skills « Reading/ Writing » ; Functions « expressing one's opinion » ; Grammar « Prepositions: to / by » ; Vocabulary « Rise / offer / profit / staff / item / file /fill up / springtime / drown ». *(La fonction et les trois derniers mots semblent décalés depuis d'autres lignes : voir Écarts.)*
+- **Fiche §2 (guide)** : Functions « Interpreting a graph » ; Grammar « prepositions `to / by` » ; Vocabulary « rise – offer – profit – staff – item – file ».
+
+**Structure** : Stage One (2 activités a, b) · Stage Two (1 activité, 5 graphiques) · Stage Three (2 activités a, b).
+
+##### Stage One : Vocabulary (p.136)
+
+- « **a- In column B write two more verbs having nearly the same meaning as those in column A.** »
+  **Matériel** : tableau, en-têtes en rose sur fond bleu ; deux cases pointillées par ligne en colonne B.
+
+  | Column A | Column B | |
+  |---|---|---|
+  | Go up | ………… | ………… |
+  | Go down | ………… | ………… |
+
+  **Réponse non imprimée.**
+
+- « **b- Circle the words in column B having nearly the same meaning as those in column A.** »
+  **Matériel** : tableau. Colonne A sur fond bleu, colonne B (3 propositions) sur fond rose. Ordre imprimé :
+
+  | Column A | Column B | | |
+  |---|---|---|---|
+  | a) goods | ground | produce | substance |
+  | b) pay (N.) | salary | money | price |
+  | c) offer (N.) | admire | refuse | proposal |
+  | d) benefit (N.) | correct | profit | payment |
+  | e) personnel | leaders | employers | staff |
+  | f) item | issue | unit | gain |
+  | g) impact | agreement | effect | perfect |
+  | h) persuade | convince | follow | witness |
+  | i) file | document | load | thread |
+
+  **Réponse non imprimée** (rien n'est entouré).
+
+##### Stage Two : Describing graphs (p.136–137)
+
+- Consigne (gras) : « **Look at the graphs below showing business profits for different companies. Write a sentence under each graph, using the past tense of the verbs introduced in stage one, activity a. Use the adverbs 'slightly, sharply' when necessary.** »
+  **Matériel** : cinq petits graphiques schématiques, sans graduation ni valeur chiffrée. Chacun a un axe vertical à double trait et un axe horizontal à double trait, et porte une flèche noire. Légendes, en gras :
+  1. (p.136) axe étiqueté « Profits ». Flèche montant fortement, en diagonale d'environ 45°, du bas-gauche vers le haut-droit. Légende : `1/ Profits……………………`
+  2. (p.136) axe étiqueté « Profits ». Flèche **horizontale** à mi-hauteur. Légende **pré-remplie, servant de modèle** : `2/ Profits remained constant.`
+  3. (p.137) axe étiqueté « Profits ». Flèche descendant nettement, du haut-gauche vers le bas-droit. Légende : `3/ Profits……………………`
+  4. (p.137) axe étiqueté « Profits ». Flèche descendant **légèrement**, faible pente. Légende : `4/ Profits……………………`
+  5. (p.137, centré) **sans étiquette « Profits » sur l'axe**. Flèche montant **légèrement** depuis le bas. Légende : `5/ Profits……………………`
+  **Réponses non imprimées.** Seul l'exemple 2 est rempli.
+
+##### Stage Three : LANGUAGE PRACTICE (p.137)
+
+- « **a- Fill in the blanks with either 'to' or 'by'.** »
+  - « Last year, profits were $200 m. Now they are £250 m. Therefore profits rose…………..$50m. » *(le manuel passe du dollar `$` à la livre `£` [sic])*
+  - « Last year, we sold 5000 units. This year we sold 8000 units. Therefore, sales rose ………… 8000 units » *(sans point final [sic])*
+  **Réponses non imprimées.**
+
+- « **b- Study the table below and use the previous activity as a model to write similar sentences.** »
+  **Matériel** : tableau, en-têtes roses sur fond bleu.
+
+  | Date/year | 2003 | 2004 |
+  |---|---|---|
+  | Number of tourists | 1 Million | 1.7 Million |
+  | Population | 10.Million [sic] | 10.1 Million |
+  | Unemployment | 17% | 8% |
+  | Inflation | 4% | 3.5% |
+
+  **Réponse non imprimée.**
+
+##### Vocabulaire imprimé — E9
+
+- Aucun encadré de vocabulaire. Le lexique travaillé est celui des tableaux du Stage One (ci-dessus, dans l'ordre imprimé) : `Go up`, `Go down` ; `goods, pay (N.), offer (N.), benefit (N.), personnel, item, impact, persuade, file` et leurs 27 propositions. Il faut y ajouter les adverbes imposés `slightly, sharply` et l'expression modèle `remained constant`.
+- **Book Map p.9**, tel qu'imprimé : **Rise / offer / profit / staff / item / file /fill up / springtime / drown**.
+
+##### Encadrés de règle — E9
+Aucun. La distinction `rise to` / `rise by` n'est énoncée nulle part. Elle est seulement suggérée par les deux phrases de l'activité a. D'après la transcription de l'appendice dans la fiche (p.166–178), le Grammar summary ne couvre que les leçons numérotées et n'a pas d'entrée pour E9.
+
+##### Corrigés — E9
+Aucun, à part la légende-modèle du graphique 2 (« Profits remained constant. »).
+
+---
+
+#### E10 — Selling a business (manuel p.145–146)
+
+**Rattachement** : **Thème X — *Science and Technology*** (tronc commun L25 *Internet addiction*, L26 *What will man be like?*). Ce rattachement s'appuie sur le Book Map p.9 (bande X), la Table of Contents p.5 (« Economics 10 : Selling a business … 145 ») et la fiche §2 (thème X, « pas de A10 dans ce thème »). Le thème X n'a **aucune leçon Arts**, d'après la Table of Contents comme d'après le Book Map. Le contenu (vente d'entreprise) n'a pas de lien thématique avec « Science and Technology ».
+**Section visée** : **Économie** (manuel : « Economics 10 », cartouche bleu) → section **Économie et services**.
+
+**Titre imprimé** : `LESSON E10` (cartouche bleu) — **Selling a business** (p.145 ; double espace entre « Selling » et « a » dans l'image).
+
+**Bornes vérifiées** : la p.144 se termine sur la fin de L26 (encadré « Adjective + er + and + Adjective + er »). La p.146 s'arrête après l'activité 5, et la moitié inférieure de la page est blanche. La p.147 s'ouvre sur `LESSON 27 Our World, Our Environment`.
+
+**Compétences annoncées** :
+- **Dans la leçon** : aucun bandeau « Stage ». Consigne d'ouverture : « **Read the text and then do the activities below.** » Activités numérotées 1 à 5, la 5 en travail de groupe.
+- **Book Map p.9, ligne « E10 Selling a Business »** : Skills « Reading / Speaking » ; Functions vide ; Grammar vide ; Vocabulary « Asset / retirement / partnership stagnate ».
+- **Fiche §2 (guide)** : Functions « Advising » ; Vocabulary « business – principal – an asset – short-term crisis – owner – marketing ».
+
+##### Texte de lecture (p.145)
+
+- **Titre** : aucun titre propre. Le texte suit directement le titre de la leçon.
+- **Source imprimée** : **aucune** (ni auteur, ni publication, ni date).
+- **Genre** : texte informatif ou explicatif à visée de conseil, registre commercial standard. Il comporte deux listes à puces.
+- **Longueur approximative** : environ 285 mots, en **3 paragraphes numérotés** (chiffres roses 1, 2, 3).
+- **Illustration** : aucune.
+- **Résumé structuré fidèle** :
+  - **§1** : les propriétaires vendent pour des raisons variées, listées en 6 puces dans cet ordre : `Retirement.` · `Partnership dispute.` · `Diminished interest in the business due to boredom or frustration.` · `Illness or death of one of the principals.` · `Sales and earnings have stagnated because the company lacks the working capital or management resources to grow.` · `Losing money.` Vendre une entreprise diffère de la vente de tout autre bien, car c'est plus qu'un actif qui rapporte un revenu : c'est aussi un mode de vie. La décision est donc difficile. Il faut peser les ambitions personnelles face aux conséquences économiques.
+  - **§2** : « timing is everything ». Les propriétaires avisés planifient la vente et ne vendent qu'après une préparation adéquate, jamais à cause de problèmes personnels soudains ou d'une crise de court terme.
+  - **§3** : une bonne préparation suppose que l'entreprise soit propre, l'inventaire à jour et l'équipement en état de marche. Il faut aussi préparer un rapport d'évaluation (valuation report), qui supprime les conjectures et donne la valeur exacte du bien, et un dossier de présentation (business presentation package) couvrant toutes les facettes de l'entreprise. Ce dossier comprend 7 puces, dans cet ordre : `A history of the business.` · `A description of how the business operates.` · `A description of the facilities.` · `A discussion of suppliers.` · `A review of marketing practices.` · `A description of the competition.` · `A review of personnel including an organizational chart, description of job responsibilities, rates of pay, and willingness of key employees to stay on after the sale.`
+- **Extraits verbatim courts** :
+  > « Selling a business is different from selling any other asset one owns, because a business is more than an income earning asset. It is a lifestyle as well. »
+  > « Therefore, the decision to sell it can be difficult. » *[sic — « it » redondant]*
+  > « It is said that timing is everything, and certainly that old saying is true when we sell a business. »
+
+##### Activités (p.145–146) — consignes VERBATIM
+
+- **1** « **Answer the following questions.** » (p.145)
+  - « **a- Why is selling a business different from selling other possessions? (par. 1)** »
+  - « **b- What must intelligent business owners avoid when selling an asset? (par.2)** »
+  - « **c- Why is a valuation report necessary? (par.3)** »
+  **Réponses non imprimées.**
+
+- **2** « **The table below is about the preparations needed before selling an asset. With reference to the text complete it with the right information.** » (p.146)
+  **Matériel** : malgré le mot « table », c'est une **liste à puces roses**, sans tableau, sous le chapeau gras « **Good preparation means :** » :
+  - Good timing. *(seule ligne pré-remplie)*
+  - Clean…………………………..
+  - ………………………..inventory.
+  - Working……………………..
+  - Preparation of……………………..
+  - Preparation of…………………….
+  **Réponse non imprimée.**
+
+- **3** « **Match the items in column A with those closest in meaning in column B.** » (p.146)
+  **Matériel** : tableau, en-têtes roses sur fond bleu. La colonne B compte **6 entrées pour 5 en A**, donc un distracteur. Aucune bande ANSWERS.
+
+  | Column A | Column B |
+  |---|---|
+  | a. Stagnate | 1.Something that has value |
+  | b. An asset | 2.Updated and recent |
+  | c. A principal | 3. Stop growing. |
+  | d. Valuation | 4. Calculating how much something is worth. |
+  | e. Current | 5. A major shareholder |
+  | | 6. An exchange rate |
+
+  **Réponse non imprimée.**
+
+- **4** « **In your own words paraphrase the following as given:** » (p.146)
+  - An income earning asset is an asset that ……………………………………… .
+  - A business presentation package is a package that ………………………. . .
+  **Réponse non imprimée.**
+
+- **5** « **Group Work.** » (p.146)
+  > The decision to buy an asset is as important as the decision to sell. Think of the necessary preparation and the aspects to consider before buying a business.
+  **Réponse non imprimée** (production orale ou collective).
+
+##### Vocabulaire imprimé — E10
+- Aucun encadré de vocabulaire. Lexique travaillé dans l'activité 3 : `Stagnate · An asset · A principal · Valuation · Current`.
+- **Book Map p.9** : **Asset / retirement / partnership / stagnate** (imprimé « partnership » en fin de ligne et « stagnate » à la ligne, sans barre entre les deux).
+
+##### Encadrés de règle — E10
+Aucun. Pas de point de grammaire imprimé, ni dans la leçon ni sur la ligne du Book Map.
+
+##### Corrigés — E10
+Aucun. Seule la première puce de l'activité 2 (« Good timing. ») est pré-remplie, à titre d'exemple.
+
+---
+
+#### A10 — Save The Lofty Trees (manuel p.155–159)
+
+**Rattachement** : **Thème XI — *Ecology*** (tronc commun L27 *Our world, our environment*, L28 *Water scarcity*, L29 *Time for a song*, L30 *Progress Check 3*). Ce rattachement s'appuie sur le Book Map p.10 (bande « XI - Ecology »), la Table of Contents p.5 (« Arts 10 » placé **entre** Lesson 28 et Lesson 29) et la fiche §2. Le thème XI n'a **aucune leçon Économie** (E10 appartient au thème X).
+**Section visée** : **Arts** (manuel : « Arts 10 », cartouche rose) → section **Lettres** selon la correspondance donnée par la mission.
+
+**Titre imprimé** : `LESSON A10` (cartouche rose) — **Save The Lofty Trees** (p.155). La Table of Contents écrit « Save the lofty trees » et le Book Map « A-10 Save the Lofty Trees ».
+
+**Bornes vérifiées** : la p.154 se termine sur la fin de L28 (« Victims of drought »). La leçon va de la p.155 à la p.159 et comprend la rubrique « **The Lighter Side** » de la p.159, après le Stage Three. La moitié inférieure de la p.159 est blanche. La p.160 s'ouvre sur `LESSON 29 Time for a Song`.
+
+**Compétences annoncées** :
+- **Dans la leçon** : `Stage One :` « Pre-Reading » (p.155) ; `Stage Two :` « Reading Comprehension » (p.156–159) ; `Stage Three :` « Speaking » (p.159).
+- **Book Map p.10, ligne « A-10 Save the Lofty Trees »** : Skills « Reading » ; Functions « expressing attitudes » ; Grammar vide ; Vocabulary « chop / timber / shade / greed / ugliness ».
+- **Fiche §2 (guide)** : Functions « Expressing various feelings and attitudes (displeasure/dissatisfaction/indifference/warning/apology) » ; Vocabulary « lofty – disarray – shade – chop – choke – ugliness – nasty ».
+
+**Structure** : Stage One (1 activité) · Stage Two (texte + 3 activités) · Stage Three (1 activité) · The Lighter Side (1 jeu).
+
+##### Stage One : Pre-Reading (p.155)
+
+- **Activité unique** : « **Pair Work : Hidden Words Puzzle.** » / « **With a partner try to find the hidden words in the grid.** »
+  Précision (corps normal) : « They read vertically, horizontally, diagonally, and even overlapping and reversed. »
+  **Matériel 1** : liste de 30 mots, encadré rose, deux colonnes, dans l'ordre imprimé :
+  - colonne 1 : AIR · ANIMALS · BOTTLES · CANS · CARE · CLEAN · CONSERVATION · EARTH · ENERGY · FUEL · HABITAT · HELP · LITTER · OXYGEN · PEOPLE
+  - colonne 2 : PLANET · PLANT · PLANTS · POLLUTE · POLLUTION · RAINFOREST · RECYCLE · REDUCE · RESOURCE · REUSE · RIVER · SOIL · SPECIES · WATER · WORLD
+  **Matériel 2** : grille de **15 × 15** lettres capitales, fond bleu clair. Je l'ai relue lettre à lettre à 220 dpi :
+
+  ```
+   1  T R R S N A N E V S I N E N E
+   2  P N I A G O A A L T O E C H T
+   3  L E E A I R I A E I E L R S U
+   4  A O A M T N M T T L E P U E L
+   5  N P X H N I F A U S C O O I L
+   6  E L H Y N O V O U L R E S C O
+   7  T A E A G R R F R D L P E E P
+   8  S N L U E E E I C E L O R P T
+   9  O T P S F R N H V A S R P S B
+  10  I E N P L A N T S N N T O G I
+  11  L O T A T I B A H N E S S W E
+  12  C E L C Y C E R B O T T L E S
+  13  W C A R E D U C E N E R G Y U
+  14  I L I T T E R I V E R T H Y E
+  15  O U W A T E R T R E E S P N R
+  ```
+  **Réponse non imprimée** (aucun mot n'est entouré). *Contrôle de transcription, pas un corrigé imprimé* : une recherche automatique dans les 8 directions retrouve les **30 mots** de la liste dans cette grille. La transcription est donc cohérente. La ligne 15 contient aussi « TREES », qui n'est pas dans la liste.
+
+##### Texte de lecture (p.156–158)
+
+- Consigne d'introduction (gras, p.156) : « **This is an extract from a play about the environment. Read it and do the activities.** »
+- **Titre** : **Save The Lofty Trees** ; sous-titre **(An environmental Play)**, tous deux en rose.
+- **Source imprimée** : signé « **Leslie Mills** », aligné à droite à la fin, p.158. Aucune autre référence.
+- **Genre** : pièce de théâtre pour enfants, en **vers rimés**. Elle comporte des didascalies en italique entre parenthèses et un refrain chanté. Registre simple, enfantin, parfois familier (« meanie », « on the double »).
+- **Longueur approximative** : environ 600 mots, didascalies et noms des personnages compris, sur 3 pages.
+- **Personnages**, dans l'ordre d'apparition : Child 1 · Child 2 · Child 3 · (Whole group) · Child 4 · Child 5 · Factory owner · Woodcutter · Conservationist · All the children · Happy kid · Whole group. Le manuel écrit tantôt « Factory owner », tantôt « Factory Owner » (p.158), et tantôt « All the children », tantôt « All children » (p.158).
+- **Illustrations** (p.156) : deux photographies à droite du texte. La première, en haut, montre une forêt dévastée : troncs abattus au sol et fûts brisés encore debout sous un ciel bleu nuageux. La seconde, en bas, montre un paysage de canyon boisé, avec des arbres aux feuillages verts et jaunes, des falaises et une rivière caillouteuse.
+- **Résumé structuré fidèle, scène par scène** :
+  1. **Prologue** (p.156) : didascalie « (Whole class on stage, sitting. First three children step up.) ». Child 1 annonce l'histoire de l'Arbre Lofty, qui un jour cessa d'exister. Child 2 dit qu'il faut apprendre à laisser vivre et grandir les choses. Child 3 dit qu'on va écouter comment on a laissé la terre tomber dans le désordre (« disarray »).
+  2. **Refrain**, « (Whole group sings) », verbatim : « Save the lovely Lofty Trees. / Lofty Trees, Lofty Trees. / Save the lovely Lofty Trees. / Save them if you please. »
+  3. **Éloge des arbres** (p.156), « (Two more children step up.) ». Child 4 parle de l'ombre (« shade ») et de la beauté, ainsi que des oiseaux, écureuils, lapins et cerfs qui y vivent. Child 5 parle des fleurs pour les abeilles et de la joie de se reposer sous l'arbre.
+  4. **Les destructeurs** (p.156), « (Enter factory owner and woodcutter.) ». Le propriétaire d'usine veut construire ses usines et faire fortune en abattant les Lofties « for miles and miles ». Le bûcheron : « Chop, Chop, Chop, / T I M B E R! »
+  5. **L'opposition** (p.157), « (Enter conservationist.) ». Le défenseur de l'environnement crie « STOP! » et demande s'ils comprennent ce qui arrivera aux animaux et à la terre. Le propriétaire refuse : il veut la gloire et la renommée. Le défenseur appelle à l'aide : « Won't anyone join me and be my friend? »
+  6. **Conséquences** (p.157). Child 1 : les animaux et les plantes doivent partir, et il n'y a plus assez de nourriture. Child 2 : la fumée des usines noircit le ciel et fait suffoquer (« choke »). Tous les enfants disent qu'ils regretteront les arbres et la brise. Le propriétaire persiste : il fait fouiller la campagne pour trouver d'autres Lofties. Tous les enfants constatent qu'il n'y a plus d'arbres, plus de fleurs ni de noix, que les animaux ont fui et que le lieu de jeu est perdu : « Mr Factory Owner, how mean of you! »
+  7. **Repentir** (p.158). Le propriétaire s'excuse de son avidité (« greed ») et de la laideur (« ugliness ») qu'il a causée : « I'm sorry for the nasty things I did. »
+  8. **Dénouement** (p.158). Les enfants voient arriver un « happy kid », qui apporte des arbres à planter pour une nouvelle forêt : « It's not too late… ». Le groupe conclut sur la protection de la Terre, « our home ».
+- **Extraits verbatim courts** :
+  > « The lofty trees are a sight to see, / they give shade and beauty to you and me. »
+  > « I'm sorry for my acts of greed. / I didn't think of our earth's need. »
+  > « The Earth is our home. Be very kind. / Protect things in nature. Keep that in your mind. »
+- **Particularités typographiques relevées** :
+  - « So listen to how once upon a day, » (p.156), tel quel.
+  - « Not a lofty inside; how grim, how sad. » (p.157) : « inside » est imprimé ; une coquille pour « in sight » est possible [sic ?]. Je ne corrige pas.
+  - « My Lofties will bring me fame and glory » (p.157), sans ponctuation finale.
+  - « STOP!  STOP!  STOP! ... STOP! » (p.157).
+
+##### Stage Two : Reading Comprehension — activités (p.158–159) — consignes VERBATIM
+
+- **1** « **Answer the questions below.** » (p.158)
+  1. What are the benefits of Lofty Trees?
+  2. What's happening to the Lofty Trees?
+  3. What's happening to the animals living there?
+  4. There are two contrasting attitudes towards Lofty Trees.
+     – What are these attitudes?
+     – Whose attitudes are they?
+  5. Do you think the writer is optimistic or pessimistic about Lofty Trees? Justify with details from the play.
+  6. In your opinion, which is more important factories and modernization or the preservation of Nature? *(sans virgule après « important » [sic])*
+  **Réponses non imprimées.**
+
+- **2** « **Match words/expressions in column A with their definitions in column B.** » / « **( there's one extra item in B)** » (p.158)
+  **Matériel** : tableau, en-têtes A/B roses sur fond bleu ; 6 entrées en A, 7 en B. Aucune bande ANSWERS.
+
+  | A | B |
+  |---|---|
+  | 1- disarray | a- to be unable to breathe. |
+  | 2- shade | b- make clean |
+  | 3- chop | c- state of being unpleasant to look at. |
+  | 4- choke | d- disorder/disorganization. |
+  | 5- greed | e- to cut into pieces. |
+  | 6- ugliness | f- excessive desire for food/wealth/power… |
+  | | g- darker and cooler area under a tree. |
+
+  **Réponse non imprimée.**
+
+- **3** « **Focus on the rhyme and say:** » (p.159)
+  - « **– how the poem rhyme** » *[sic — « rhymes »]*
+  - « **– whether the rhyme is regular or irregular. Justify.** »
+  **Réponse non imprimée.** La consigne parle de « the poem » alors que le texte est présenté comme une pièce (« play »).
+
+##### Stage Three : Speaking (p.159)
+
+- Consigne (gras) : « **As you see, we've dealt with a play. And a play is meant to be acted on stage. So, with the help of your teacher try to enact this play.** »
+  **Réponse non imprimée** (mise en scène en classe).
+
+##### Rubrique « The Lighter Side » (p.159)
+
+- Titre en gras noir, à gauche : « **The Lighter Side** » (sans deux-points). Le reste de la rubrique est une **image** sur fond vert pâle dégradé, **absente de la couche texte**. Je l'ai lue à 300 dpi.
+- **Consigne, VERBATIM** (texte aligné à droite, mots en gras reproduits) :
+  > How many times can you find the word **TREE?** Only the letters that spell **TREE** are in the puzzle. Start with any **T**. Move to **R**, to **E**, and to another **E**. You can move up and down, backwards and forwards, diagonally and at an angle. Do not skip or jump over any letters.
+- **Matériel** : un losange de **36 cases** (une grille 6 × 6 tournée de 45°), avec une lettre par case. Je le transcris par rangées horizontales, de la pointe haute à la pointe basse, de gauche à droite :
+  ```
+            T
+           R E
+          E T R
+         E E T R
+        E E T R E
+       E T R E E T
+        R E E T R
+         E E T R
+          E E T
+           R E
+            E
+  ```
+  Remis à plat en grille 6 × 6 (la rangée i va du bord haut-gauche vers le bord haut-droit) :
+  ```
+  T E R R E T
+  R T T R E R
+  E E T E T R
+  E E R E T T
+  E T E E E E
+  E R E E R E
+  ```
+- **Réponse non imprimée.** *Calcul de contrôle, à ne pas recopier comme corrigé* : en admettant que « up and down, backwards and forwards, diagonally and at an angle » désigne les 8 cases voisines de la grille 6 × 6, on compte **102** chemins T→R→E→E. Un générateur devra refaire ce calcul et préciser son hypothèse sur les déplacements.
+
+##### Vocabulaire imprimé — A10
+- Liste des 30 mots du puzzle (Stage One, ordre imprimé ci-dessus).
+- Mots de l'activité 2, dans l'ordre imprimé : **disarray · shade · chop · choke · greed · ugliness**.
+- **Book Map p.10** : **chop / timber / shade / greed / ugliness**.
+
+##### Encadrés de règle — A10
+Aucun. Aucun point de grammaire n'est imprimé, ni dans la leçon ni sur la ligne du Book Map.
+
+##### Corrigés — A10
+Aucun corrigé imprimé, ni pour le puzzle, ni pour les activités 1 à 3, ni pour « The Lighter Side ».
+
+---
+
+#### Écarts constatés — A9, E9, E10, A10
+
+1. **Titre d'E9** : la Table of Contents p.5 imprime « **Talking about changes** » ; la page de la leçon (p.136) et le Book Map p.9 impriment « **Economic Changes** ». La fiche §2 suit la Table of Contents (« E9 — Talking about changes (guide : « Economic changes ») »). Le titre imprimé sur la leçon est « Economic Changes ».
+2. **Book Map du manuel (p.9), lignes A9 et E9 : décalage apparent des cellules.** La ligne A9 (*Keeping a Diary*) porte la fonction « Interpreting a graph », qui correspond au contenu d'E9. La ligne E9 porte « expressing one's opinion », qui correspond à A9 (Activity 2). La ligne L24 porte « Talking about one's life experience: past events », qui correspond à A9. Le vocabulaire d'E9 se termine par « /fill up / springtime / drown », trois mots étrangers à E9. *Drown* figure au vocabulaire de L29 (Book Map p.10 et appendice). Je transcris ces lignes telles qu'imprimées, sans les redistribuer. La fiche §2, établie d'après le **guide**, attribue à A9 « Talking about one's life experience » et à E9 « Interpreting a graph », ce qui est cohérent avec le contenu des leçons.
+3. **Book Map manuel vs fiche §2 (guide) : vocabulaire différent.** E10 : manuel « Asset / retirement / partnership stagnate » (sans « / » avant stagnate) ; fiche « business – principal – an asset – short-term crisis – owner – marketing ». A10 : manuel « chop / timber / shade / greed / ugliness » ; fiche « lofty – disarray – shade – chop – choke – ugliness – nasty ». *Timber* n'apparaît dans le texte que sous la forme « T I M B E R! ». E10 : le Book Map du manuel n'imprime **aucune fonction**, la fiche donne « Advising ».
+4. **Préface citée par la fiche §2** : la fiche cite la préface p.3 sous la forme « 30 lessons and the progress check… the common core of the book, there are 20 additional lessons for the Arts and for the Economics and Services branches ». Le texte réellement imprimé p.3 (L1) est : « a series of 30 lessons, 10 supplementary lessons for Arts and 10 for Economics branches and an appendix ». Le décompte de 20 leçons est le même, mais la formulation citée ne se retrouve pas en p.3. Je le signale sans modifier la fiche. *(Résolu : la note du §2 cite désormais le texte imprimé p.3, vérifié à l'image en R-7.)*
+5. **E10, activité 2** : la consigne annonce « The table below », alors que le matériel est une liste à puces.
+6. **A9** : la clôture parle de « these three activities », alors que le bloc a/b de la p.134 n'est pas numéroté et s'ajoute aux Activities 1–3.
+7. **A10, activité 3** : « the poem » pour une pièce, et « how the poem rhyme » [sic].
+8. **Coquilles de la source** (reproduites [sic]) : « Did any thing important » (p.133) ; « you hope it will happen » (p.135) ; « someday » / « some day » (p.135) ; « $200 m … £250 m » (p.137) ; « 10.Million » (p.137) ; « the decision to sell it can be difficult » (p.145) ; « which is more important factories… » (p.158).
+
+#### Sondage image — p.133–137, 145–146, 155–159
+
+12 pages, soit au moins 2 pages à sonder. **Les 12 pages ont toutes été lues à l'image**, et 4 d'entre elles ont été confrontées mot à mot à leur couche texte :
+
+| Page sondée | Contenu | Écarts substantiels L1 ↔ L3 | Conséquence |
+|---|---|---|---|
+| p.133 | A9, page de texte la plus dense | **0** | aucune |
+| p.145 | E10, texte de lecture complet | **0** | aucune |
+| p.157 | A10, 38 vers de la pièce | **0** | aucune |
+| p.155 | A10, grille 15 × 15 (225 lettres) + liste de 30 mots | **0** (relue à 220 dpi ; les 30 mots sont retrouvés dans la grille transcrite) | aucune |
+| p.159 *(contrôle complémentaire)* | A10, fin + « The Lighter Side » | **1 écart majeur** : tout le contenu de « The Lighter Side » (consigne + losange de 36 lettres) **manque** dans L1, qui ne garde que le titre | règle « un écart ⇒ sonder toute la leçon » : **toute la leçon A10 (p.155–159) a été lue en L3**, et la rubrique transcrite depuis un rendu à 300 dpi |
+
+Pour les autres pages (p.134, 135, 136, 137, 146, 156, 158), la relecture à l'image n'a révélé aucun mot différent ni aucune ligne manquante. Seuls les graphiques (p.136–137), l'illustration (p.135) et les photographies (p.156) ne figurent pas dans L1, ce qui est attendu pour des figures. Ils sont décrits d'après l'image.
+
+#### Pages réellement lues — p.133–137, 145–146, 155–159
+
+| Page | Leçon | Barreau |
+|---|---|---|
+| p.133 | A9 | L1 + L3 (sondée mot à mot) |
+| p.134 | A9 | L1 + L3 |
+| p.135 | A9 | L1 + L3 (illustration) |
+| p.136 | E9 | L1 + L3 (tableaux, graphiques 1–2) |
+| p.137 | E9 | L1 + L3 (graphiques 3–5, tableau) |
+| p.145 | E10 | L1 + L3 (sondée mot à mot) |
+| p.146 | E10 | L1 + L3 (liste, tableau) |
+| p.155 | A10 | L1 + L3, grille relue à 220 dpi (sondée) |
+| p.156 | A10 | L1 + L3 (photographies) |
+| p.157 | A10 | L1 + L3 (sondée mot à mot) |
+| p.158 | A10 | L1 + L3 (tableau) |
+| p.159 | A10 | L1 + L3, « The Lighter Side » lu à 300 dpi (L1 vide pour cette rubrique) |
+
+Pages consultées hors périmètre, pour le rattachement et les bornes uniquement (non transcrites) : p.3 (préface, L1), p.4–5 (Table of Contents, L1), p.9–10 (Book Map, L3 via les rendus pivotés existants), et les débuts et fins des p.132, 138, 144, 147, 154, 160 (L1).
+
+#### Incertitudes — p.133–137, 145–146, 155–159
+
+1. **Équivalence Arts → section Lettres** : elle vient de la mission et du sujet compilé `-lettres` (§4). Ni la fiche (§2 : « sections Arts ») ni le manuel (« Arts branches ») n'emploient le mot « Lettres ». De même, le manuel dit « Economics branches », la fiche « Économie & Services/Gestion ».
+2. **A9, bloc a/b de la p.134** (souhaits : `want / would like / wish`) : il est imprimé avant le titre « Activity 3 », sans numéro. Le manuel ne dit pas s'il clôt Activity 2 ou introduit Activity 3.
+3. **E9, graphiques** : ils ne portent ni graduation ni valeur. Je décris les pentes d'après l'image (1 : forte hausse, 3 : nette baisse, 4 : légère baisse, 5 : légère hausse) ; c'est une lecture visuelle, pas une donnée imprimée. Le graphique 5 n'a pas d'étiquette « Profits ».
+4. **A10, « Not a lofty inside »** (p.157) : coquille probable pour « in sight ». Je laisse le texte tel qu'imprimé.
+5. **The Lighter Side, nombre de « TREE »** : aucune réponse imprimée. Le chiffre de 102 dépend d'une hypothèse sur les déplacements autorisés (8 voisins dans la grille 6 × 6) et doit être revérifié, pas recopié.
+6. **Book Map p.9, lignes L24/A9/E9** : je constate un décalage de cellules sans pouvoir établir ce que le manuel voulait imprimer. Je ne fais aucune réattribution.
+7. **Grammar summary et New words per lesson** : d'après la transcription de l'appendice dans la fiche, ils ne couvrent que les leçons 1–30. Aucune des quatre leçons n'y a d'entrée. Je ne l'ai pas revérifié sur les p.166–180, qui sont hors de mon périmètre.
 
 ---
 

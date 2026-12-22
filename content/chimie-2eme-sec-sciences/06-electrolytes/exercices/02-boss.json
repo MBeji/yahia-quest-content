@@ -1,0 +1,157 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des ions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une solution d'un électrolyte fort ne contient, comme ions issus du soluté, que des ions cuivre (II) Cu²⁺ à 0,1 mol·L⁻¹ et des ions nitrate NO₃⁻ à 0,2 mol·L⁻¹. Quelle est la formule statistique du soluté, et quelle est la concentration C de la solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CuNO₃, de concentration C = 0,1 mol·L⁻¹",
+          "misconceptionTag": "phys.edif.formule-ionique-non-neutre"
+        },
+        {
+          "id": "b",
+          "text": "Cu(NO₃)₂, de concentration C = 0,3 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Cu(NO₃)₂, de concentration C = 0,1 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Cu(NO₃)₂, de concentration C = 0,2 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a deux fois plus d'ions NO₃⁻ que d'ions Cu²⁺, ce qui rend nulle la somme des charges : 0,1 × (+2) + 0,2 × (−1) = 0. Le soluté est Cu(NO₃)₂, et Cu(NO₃)₂(sd) → Cu²⁺ + 2NO₃⁻ donne [Cu²⁺] = C, donc C = 0,1 mol·L⁻¹ ✓. CuNO₃ ne serait pas neutre ; prendre C = [NO₃⁻] = 0,2 oublie le coefficient 2, et additionner les deux molarités (0,3) compte les ions au lieu des unités de soluté.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout 6,5 g de chlorure de fer (III) FeCl₃, électrolyte fort, de façon à obtenir 50 mL de solution (S), puis on partage (S) en deux tubes A et B de même volume. Quelle est la molarité des ions Cl⁻ dans le tube B ? Données : M(Fe) = 56 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,4 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,8 mol·L⁻¹",
+          "misconceptionTag": "phys.ident.concentration-ion-egale-solute"
+        },
+        {
+          "id": "c",
+          "text": "1,2 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "2,4 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(FeCl₃) = 56 + 3 × 35,5 = 162,5 g·mol⁻¹, n = 6,5 / 162,5 = 0,04 mol et C = 0,04 / 0,05 = 0,8 mol·L⁻¹. FeCl₃(sd) → Fe³⁺ + 3Cl⁻ donne [Cl⁻] = 3C = 2,4 mol·L⁻¹, et le partage ne change aucune molarité : 2,4 mol·L⁻¹ dans B ✓. Le piège : 0,8 mol·L⁻¹ oublie le coefficient 3, 1,2 mol·L⁻¹ divise à tort par deux lors du partage, et 0,4 mol·L⁻¹ cumule les deux erreurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On prépare une solution de chlorure de sodium NaCl, électrolyte fort, et une solution d'acide éthanoïque CH₃COOH, électrolyte faible, toutes deux à 0,01 mol·L⁻¹. Quelle affirmation sur les molarités de leurs ions est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Cl⁻] = 0,01 mol·L⁻¹ et [CH₃COO⁻] = 0,01 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "[Cl⁻] = 0,01 mol·L⁻¹ et [CH₃COO⁻] < 0,01 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "[Cl⁻] < 0,01 mol·L⁻¹ et [CH₃COO⁻] < 0,01 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "d",
+          "text": "[Cl⁻] = 0,01 mol·L⁻¹ et [CH₃COO⁻] = 0 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "NaCl, électrolyte fort, est totalement dissocié : NaCl(sd) → Na⁺ + Cl⁻ donne [Cl⁻] = C = 0,01 mol·L⁻¹. L'acide éthanoïque ne s'ionise qu'en partie, CH₃COOH + H₂O ⇄ H₃O⁺ + CH₃COO⁻ : [CH₃COO⁻] reste inférieure à 0,01 mol·L⁻¹ ✓, sans être nulle, puisque sa solution conduit mieux que l'eau pure. Le piège : traiter l'acide faible comme totalement ionisé, croire qu'un électrolyte faible ne forme aucun ion, ou laisser des entités NaCl dans la solution d'un électrolyte fort.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange 300 cm³ d'une solution (S₁) obtenue en dissolvant 6,35 g de chlorure de fer (II) FeCl₂ et 200 cm³ d'une solution (S₂) obtenue en dissolvant 23,4 g de chlorure de sodium NaCl, deux électrolytes forts. Quelle est la molarité des ions Cl⁻ dans le mélange ? Données : M(Fe) = 56 g·mol⁻¹ ; M(Na) = 23 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,00 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "1,67 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "c",
+          "text": "2,33 mol·L⁻¹",
+          "misconceptionTag": "phys.elyt.molarites-additionnees"
+        },
+        {
+          "id": "d",
+          "text": "2,50 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(FeCl₂) = 6,35 / 127 = 0,05 mol, qui libèrent 0,10 mol de Cl⁻ ; n(NaCl) = 23,4 / 58,5 = 0,40 mol, qui libèrent 0,40 mol de Cl⁻. Au total 0,50 mol de Cl⁻ dans 300 + 200 = 500 cm³ = 0,5 L : [Cl⁻] = 1,00 mol·L⁻¹ ✓. Le piège : additionner les molarités de départ, 0,33 + 2,00, donne 2,33 ; diviser par le volume d'une seule solution donne 1,67 ou 2,50.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un litre de solution est préparé en dissolvant 16,7 g de cristaux de chlorure de magnésium hydraté (MgCl₂, xH₂O), où x est le nombre de molécules d'eau par unité MgCl₂. Le chlorure de magnésium est un électrolyte fort et [Mg²⁺] = 0,1 mol·L⁻¹. Quelle est la valeur de x ? Données : M(Mg) = 24 ; M(Cl) = 35,5 ; M(O) = 16 ; M(H) = 1 g·mol⁻¹. Répondre par un nombre entier.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "MgCl₂(sd) → Mg²⁺ + 2Cl⁻ donne [Mg²⁺] = C, donc C = 0,1 mol·L⁻¹ et n = 0,1 mol dans 1 L. Masse molaire du cristal : M = 16,7 / 0,1 = 167 g·mol⁻¹. Or M = 24 + 2 × 35,5 + 18x = 95 + 18x, d'où 18x = 72 et x = 4 : MgCl₂,4H₂O ✓. Le piège : oublier l'eau du cristal dans la masse molaire, ou compter M(MgCl) = 59,5 au lieu de 95.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "A et B sont deux électrolytes, A étant plus fort que B. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À concentration égale, une solution de A conduit mieux le courant qu'une solution de B"
+        },
+        {
+          "id": "b",
+          "text": "L'ionisation de A dans l'eau est forcément totale"
+        },
+        {
+          "id": "c",
+          "text": "À concentration égale, une solution de A contient plus d'ions qu'une solution de B"
+        },
+        {
+          "id": "d",
+          "text": "Une solution de A conduit mieux qu'une solution de B, quelles que soient leurs concentrations"
+        },
+        {
+          "id": "e",
+          "text": "À concentration égale, une solution de B conduit mieux le courant qu'une solution de A"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Plus fort signifie plus ionisé : à concentration égale, A libère plus d'ions ✓ et sa solution conduit mieux ✓. Mais « plus fort » ne veut pas dire « fort » : A peut être un électrolyte faible, moins faible que B, donc son ionisation n'est pas forcément totale. Et à concentrations différentes, une solution concentrée de B peut conduire mieux qu'une solution diluée de A : la comparaison n'a de sens qu'à concentration égale.",
+      "difficulty": 3
+    }
+  ]
+}

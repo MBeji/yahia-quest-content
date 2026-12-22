@@ -1,0 +1,134 @@
+{
+  "title": "Test de compréhension ⭐ : La loi de Coulomb",
+  "questions": [
+    {
+      "prompt": "Un bâton frotté a gagné des électrons. On l'approche d'une boule qui porte une charge positive. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bâton et la boule s'attirent"
+        },
+        {
+          "id": "b",
+          "text": "Le bâton et la boule se repoussent",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Le bâton attire la boule, qui n'agit pas sur lui"
+        },
+        {
+          "id": "d",
+          "text": "Aucun des deux n'agit sur l'autre sans contact"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un excès d'électrons donne une charge négative. La boule est positive : signes contraires, donc attraction ✓. L'interaction est mutuelle, chacun attire l'autre, et elle s'exerce à distance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux charges de signes contraires sont placées en A (à gauche) et en B (à droite). Comment représenter la force exercée par B sur A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Appliquée en B, dirigée vers A"
+        },
+        {
+          "id": "b",
+          "text": "Appliquée en A, dirigée à l'opposé de B",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Appliquée en A, dirigée vers B"
+        },
+        {
+          "id": "d",
+          "text": "Appliquée en B, dirigée à l'opposé de A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La force exercée par B sur A est appliquée en A, l'objet qui la subit. Les signes sont contraires : A est attiré, donc la flèche pointe vers B ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On éloigne peu à peu deux charges ponctuelles sans modifier leurs valeurs, et on relève à chaque position la distance d et la force F. Quel calcul doit donner le même résultat à toutes les positions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F × d",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "F × d²"
+        },
+        {
+          "id": "c",
+          "text": "F / d²"
+        },
+        {
+          "id": "d",
+          "text": "F / d"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La loi de Coulomb donne F = K·|q(A)|·|q(B)| / d². Les charges ne changent pas, donc F × d² = K·|q(A)|·|q(B)| reste constant ✓. Le produit F × d supposerait une force en 1/d, et les deux quotients une force qui grandit avec la distance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux perles portent +40 nC et +10 nC, à 3,0 cm l'une de l'autre dans l'air. Quelle écriture donne la valeur de la force en newtons ? (K = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "9·10⁹ × 40·10⁻⁹ × 10·10⁻⁹ / 3,0²",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "9·10⁹ × 40·10⁻⁹ × 10·10⁻⁹ / 0,030",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "9·10⁹ × (40·10⁻⁹ + 10·10⁻⁹) / 0,030²",
+          "misconceptionTag": "phys.elec.coulomb-somme-des-charges"
+        },
+        {
+          "id": "d",
+          "text": "9·10⁹ × 40·10⁻⁹ × 10·10⁻⁹ / 0,030²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La loi de Coulomb multiplie les charges, en coulombs, et divise par le carré de la distance en mètres : 9·10⁹ × 40·10⁻⁹ × 10·10⁻⁹ / 0,030² ✓, soit 4,0·10⁻³ N. Les autres écritures oublient le carré, additionnent les charges ou laissent la distance en centimètres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On écrit F⃗(B/A) = +0,50·u⃗ (N), avec u⃗ unitaire dirigé de A vers B. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les charges sont de signes contraires et A est attiré vers B"
+        },
+        {
+          "id": "b",
+          "text": "Les charges sont de même signe et A est repoussé loin de B",
+          "misconceptionTag": "phys.elec.force-valeur-negative"
+        },
+        {
+          "id": "c",
+          "text": "Les charges sont toutes deux positives et A est attiré vers B",
+          "misconceptionTag": "phys.elec.force-valeur-negative"
+        },
+        {
+          "id": "d",
+          "text": "Les charges sont de signes contraires et A est repoussé loin de B",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "F⃗(B/A) s'exerce sur A et a le sens de u⃗, de A vers B : A est attiré vers B, les signes sont contraires ✓. Le signe + vient ici de ce que u⃗ part de l'objet qui subit ; il n'indique pas une répulsion.",
+      "difficulty": 2
+    }
+  ]
+}

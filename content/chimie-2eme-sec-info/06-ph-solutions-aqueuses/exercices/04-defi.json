@@ -1,0 +1,167 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les flacons sans étiquette",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un flacon sans étiquette contient une solution. Après un ajout d'eau, à 25 °C, son pH a augmenté. Cocher tout ce qu'on peut affirmer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution de départ était acide"
+        },
+        {
+          "id": "b",
+          "text": "Après l'ajout, son pH est encore inférieur à 7"
+        },
+        {
+          "id": "c",
+          "text": "Avec beaucoup d'eau, elle finirait par devenir basique"
+        },
+        {
+          "id": "d",
+          "text": "La solution de départ était neutre"
+        },
+        {
+          "id": "e",
+          "text": "Un nouvel ajout d'eau ferait encore augmenter son pH"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "Seule une solution acide voit son pH augmenter par dilution ; il reste inférieur à 7, et chaque nouvel ajout d'eau le fait encore monter. Aucune quantité d'eau ne la rend basique, et une solution neutre aurait gardé le même pH.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "À 25 °C, ranger les flacons P, Q et R du plus petit pH au plus grand. P : son pH diminue quand on le dilue. Q : son pH ne change pas quand on le dilue. R : son pH augmente quand on le dilue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flacon P"
+        },
+        {
+          "id": "b",
+          "text": "Flacon Q"
+        },
+        {
+          "id": "c",
+          "text": "Flacon R"
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "b", "a"]
+      },
+      "explanation": "R est acide, donc son pH est inférieur à 7 ; Q est neutre, son pH vaut 7 ; P est basique, son pH est supérieur à 7. On obtient R, puis Q, puis P.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un pH-mètre non étalonné affiche 7,4 pour de l'eau pure à 25 °C, maintenue à l'abri de l'air, puis 7,2 pour une solution inconnue à la même température. Que faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conclure que la solution est basique, car 7,2 dépasse 7"
+        },
+        {
+          "id": "b",
+          "text": "Conclure que la solution est neutre, car 7,2 est proche de 7"
+        },
+        {
+          "id": "c",
+          "text": "Étalonner l'appareil, puis mesurer de nouveau la solution"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter de l'eau à la solution jusqu'à voir afficher 7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'eau pure a un pH de 7 à 25 °C : l'affichage 7,4 montre que l'appareil ne lit pas juste. La valeur 7,2 n'est donc pas exploitable : on étalonne, puis on remesure.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après un ajout d'eau, on mesure pH 6,2 pour une solution, à 25 °C. Quel pouvait être son pH avant cet ajout ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,6",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "b",
+          "text": "5,1"
+        },
+        {
+          "id": "c",
+          "text": "7,0"
+        },
+        {
+          "id": "d",
+          "text": "7,8",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec un pH de 6,2 après l'ajout, la solution est acide, et elle l'était déjà. La dilution a fait augmenter son pH : la valeur de départ était plus petite que 6,2, ici 5,1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on dispose d'une solution de pH 4 et d'une solution de pH 10. En leur ajoutant uniquement de l'eau, chacune de son côté, peut-on obtenir deux solutions de même pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, vers 13, car l'eau fait monter les deux pH",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        },
+        {
+          "id": "b",
+          "text": "Oui, vers 1, car l'eau fait baisser les deux pH",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "c",
+          "text": "Oui, vers 9, car le pH de l'acide finit par dépasser 7",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        },
+        {
+          "id": "d",
+          "text": "Non, car chacune reste de son côté du repère 7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dilution fait monter le pH de l'acide, qui reste inférieur à 7, et descendre celui de la base, qui reste supérieur à 7. Les deux valeurs ne peuvent donc pas se rejoindre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, un papier pH précis à 1 unité près donne 7 pour une solution. Peut-on affirmer qu'elle est neutre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, son pH réel peut être un peu sous 7 ou au-dessus"
+        },
+        {
+          "id": "b",
+          "text": "Oui, la case 7 de la gamme signifie un pH égal à 7,00",
+          "misconceptionTag": "phys.chim.papier-ph-trop-precis"
+        },
+        {
+          "id": "c",
+          "text": "Oui, un papier pH ne peut jamais afficher 7 pour un acide",
+          "misconceptionTag": "phys.chim.papier-ph-trop-precis"
+        },
+        {
+          "id": "d",
+          "text": "Non, le papier pH donne toujours une valeur trop grande"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec une précision de 1 unité, le pH réel peut être un peu au-dessous ou un peu au-dessus de 7. Pour trancher, il faut un pH-mètre étalonné, précis à 0,1 unité près ou mieux.",
+      "difficulty": 3
+    }
+  ]
+}

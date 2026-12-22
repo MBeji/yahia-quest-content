@@ -1,0 +1,145 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des ions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans ce montage, E₁ contient une solution de nitrate de potassium KNO₃. La lampe L₁ brille vivement, la lampe L₂ faiblement. Les lampes, les électrolyseurs, les volumes et les concentrations sont identiques. Que peut contenir E₂ ?\n<svg viewBox=\"0 0 320 200\"><title>Deux branches en parallèle, chacune avec un électrolyseur et une lampe</title><path d=\"M40 85 V25 H240 V175 H40 V119 M130 25 V175\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"26\" y=\"85\" width=\"28\" height=\"34\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"108\" y=\"55\" width=\"44\" height=\"32\" fill=\"#e0f2fe\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"218\" y=\"55\" width=\"44\" height=\"32\" fill=\"#e0f2fe\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"130\" r=\"15\" fill=\"#fde047\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"130\" r=\"15\" fill=\"#fef9c3\" stroke=\"#0f172a\" stroke-width=\"2\"/><g font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"40\" y=\"107\">G</text><text x=\"130\" y=\"76\">E₁</text><text x=\"240\" y=\"76\">E₂</text><text x=\"166\" y=\"135\">L₁</text><text x=\"276\" y=\"135\">L₂</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une solution de chlorure de sodium NaCl",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "Une solution de nitrate d'argent AgNO₃"
+        },
+        {
+          "id": "c",
+          "text": "Une solution d'ammoniac NH₃"
+        },
+        {
+          "id": "d",
+          "text": "Une solution de sulfate de sodium Na₂SO₄"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L₂ brille moins : la solution de E₂ offre moins d'ions que celle de KNO₃ à la même concentration. L'ammoniac est un électrolyte faible, qui s'ionise partiellement. NaCl, AgNO₃ et Na₂SO₄ sont des sels, électrolytes forts : ils ne donneraient pas une lampe nettement plus faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un flacon d'acide chlorhydrique commercial porte : densité d = 1,2 et pourcentage massique 36,5 %. Quelle est sa concentration molaire ? Donnée : M(HCl) = 36,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,012 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "12 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "33 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.masse-solution-prise-pour-masse-solute"
+        },
+        {
+          "id": "d",
+          "text": "438 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 L pèse 1,2×1000 = 1200 g, dont 36,5 %, soit 438 g de HCl. Alors C = 438 / 36,5 = 12 mol·L⁻¹ ✓. Oublier le pourcentage donne 1200 / 36,5 ≈ 33. 438 est la concentration massique en g·L⁻¹. Oublier le facteur 1000 de la densité donne 0,012.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'acide éthanoïque a une concentration C = 0,100 mol·L⁻¹. On mesure [H₃O⁺] = 1,3×10⁻³ mol·L⁻¹, ces ions venant tous de l'acide. Quelle concentration de molécules CH₃CO₂H reste-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "0,0974 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,0987 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,100 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "D'après CH₃CO₂H + H₂O ⇆ H₃O⁺ + CH₃CO₂⁻, chaque ion H₃O⁺ formé vient d'une seule molécule d'acide ionisée. Il reste 0,100 − 0,0013 = 0,0987 mol·L⁻¹ ✓. Le piège courant : 0 supposerait un électrolyte fort, 0,100 ignore l'ionisation, et 0,0974 retranche deux fois la même molécule (une fois par ion).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 9,5 g d'un chlorure MCl₂, électrolyte fort, pour obtenir 500 mL de solution. On mesure [Cl⁻] = 0,40 mol·L⁻¹. Quel est le métal M ? Données : M(Cl) = 35,5 ; Mg = 24 ; Ca = 40 ; Cu = 63,5 ; Zn = 65 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mg"
+        },
+        {
+          "id": "b",
+          "text": "Ca"
+        },
+        {
+          "id": "c",
+          "text": "Cu"
+        },
+        {
+          "id": "d",
+          "text": "Zn"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "[Cl⁻] = 2C, donc C = 0,20 mol·L⁻¹ et n = 0,20 × 0,500 = 0,10 mol. La masse molaire vaut 9,5 / 0,10 = 95 g·mol⁻¹, puis M = 95 − 2×35,5 = 24 g·mol⁻¹ : le magnésium ✓. Le piège courant est de prendre C = [Cl⁻] : on obtient alors une masse molaire de 47,5 g·mol⁻¹, incompatible avec deux chlores.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une analyse d'eau donne : [Na⁺] = 0,050 mol·L⁻¹, [Ca²⁺] = 0,020 mol·L⁻¹, [Cl⁻] = 0,030 mol·L⁻¹. Les seuls autres ions sont les ions sulfate SO₄²⁻. Quelle est leur concentration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,020 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,030 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,040 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,060 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La solution est neutre en charges : positives = 0,050 + 2×0,020 = 0,090 ; négatives = 0,030 + 2×[SO₄²⁻]. Donc 2×[SO₄²⁻] = 0,060 et [SO₄²⁻] = 0,030 mol·L⁻¹ ✓. Oublier la charge 2− du sulfate donne 0,060 ; compter Ca²⁺ avec une seule charge donne 0,020 ; compter les ions au lieu des charges donne 0,040.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dispose d'une solution mère de sulfate de potassium K₂SO₄, électrolyte fort, à 0,80 mol·L⁻¹. Quel volume, en mL, faut-il prélever pour préparer 200 mL d'une solution dont la concentration des ions K⁺ vaut 0,40 mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 50,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "K₂SO₄(sd) → 2 K⁺ + SO₄²⁻, donc [K⁺] = 2 × C₂ et C₂ = 0,40 / 2 = 0,20 mol·L⁻¹. Alors V₁ = C₂×V₂ / C₁ = 0,20×200 / 0,80 = 50 mL ✓, à compléter à 200 mL dans une fiole jaugée. Le piège courant est de prendre C₂ = [K⁺] : on trouve alors 100 mL.",
+      "difficulty": 3
+    }
+  ]
+}

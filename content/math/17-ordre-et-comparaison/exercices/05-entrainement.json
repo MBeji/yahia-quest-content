@@ -22,8 +22,8 @@
     {
       "prompt": "ليكن y عددًا حقيقيًا حيث:\n√3 ≤ y ≤ 4\nما مدى هذا الحصر؟",
       "options": [
-        { "id": "a", "text": "4 + √3", "misconceptionTag": "math.int.signe-ignore-dans-somme" },
-        { "id": "b", "text": "√3 − 4", "misconceptionTag": "math.int.signe-ignore-dans-somme" },
+        { "id": "a", "text": "4 + √3", "misconceptionTag": "math.num.operation-inverse-appliquee" },
+        { "id": "b", "text": "√3 − 4" },
         { "id": "c", "text": "4 × √3" },
         { "id": "d", "text": "4 − √3" }
       ],
@@ -63,11 +63,11 @@
       "options": [
         { "id": "a", "text": "−8 < −4√3 < −2√5 < −√10" },
         { "id": "b", "text": "−√10 < −2√5 < −4√3 < −8", "misconceptionTag": "math.num.ordre-des-negatifs-inverse" },
-        { "id": "c", "text": "−8 < −2√5 < −4√3 < −√10", "misconceptionTag": "math.num.ordre-des-negatifs-inverse" },
+        { "id": "c", "text": "−8 < −2√5 < −4√3 < −√10", "misconceptionTag": "math.num.facteur-racine-sans-carre" },
         { "id": "d", "text": "−8 < −√10 < −2√5 < −4√3", "misconceptionTag": "math.num.ordre-des-negatifs-inverse" }
       ],
       "correctOption": "a",
-      "explanation": "نقارن أوّلًا الأعداد الموجبة المقابلة بمربّعاتها: 8² = 64 و (4√3)² = 16 × 3 = 48 و (2√5)² = 4 × 5 = 20 و (√10)² = 10 . ومن 10 < 20 < 48 < 64 نستنتج √10 < 2√5 < 4√3 < 8 . ثمّ الضرب في −1 وهو سالب يقلب الترتيب كلّه: −8 < −4√3 < −2√5 < −√10 . والخطأ الأوّل هو ترتيب السوالب كما لو كانت موجبة، والثاني هو إدخال العامل تحت الجذر دون تربيعه فتُكتب 4√3 في صورة √12 و 2√5 في صورة √20 ، فيتبادل العددان الأوسطان موقعهما.",
+      "explanation": "نقارن أوّلًا الأعداد الموجبة المقابلة بمربّعاتها: 8² = 64 و (4√3)² = 16 × 3 = 48 و (2√5)² = 4 × 5 = 20 و (√10)² = 10 . ومن 10 < 20 < 48 < 64 نستنتج √10 < 2√5 < 4√3 < 8 . ثمّ الضرب في −1 وهو سالب يقلب الترتيب كلّه: −8 < −4√3 < −2√5 < −√10 . والخطأ الأوّل هو ترتيب السوالب كما لو كانت موجبة، والثاني هو إدخال العامل 4 تحت الجذر دون تربيعه فتُكتب 4√3 في صورة √12 بدل √48 ، فيبدو أصغر من 2√5 = √20 ويتبادل العددان الأوسطان موقعهما.",
       "difficulty": 3,
       "competencies": ["math.num.ordre-encadrement", "math.num.racines-calcul"]
     },
@@ -89,7 +89,7 @@
       "options": [
         { "id": "a", "text": "3 × 10⁻⁴ < 4 × 10⁻⁵ < 25 × 10⁻⁵", "misconceptionTag": "math.num.notation-scientifique-exposant-decale" },
         { "id": "b", "text": "4 × 10⁻⁵ < 25 × 10⁻⁵ < 3 × 10⁻⁴" },
-        { "id": "c", "text": "3 × 10⁻⁴ < 25 × 10⁻⁵ < 4 × 10⁻⁵", "misconceptionTag": "math.num.notation-scientifique-exposant-decale" },
+        { "id": "c", "text": "3 × 10⁻⁴ < 25 × 10⁻⁵ < 4 × 10⁻⁵", "misconceptionTag": "math.num.ordre-croissant-decroissant-confondus" },
         { "id": "d", "text": "4 × 10⁻⁵ < 3 × 10⁻⁴ < 25 × 10⁻⁵", "misconceptionTag": "math.num.notation-scientifique-exposant-decale" }
       ],
       "correctOption": "b",
@@ -101,7 +101,7 @@
       "type": "short_answer",
       "prompt": "لمقارنة 2√5 و3√2 حسبنا (2√5)² = 20 و (3√2)² = 18 ثمّ استنتجنا. ما العملية التي سمحت بالمقارنة دون آلة حاسبة؟",
       "answerKey": { "text": "التربيع" },
-      "acceptedAnswers": ["تربيع العددين", "المقارنة بالتربيع", "رفع إلى المربّع"],
+      "acceptedAnswers": ["تربيع العددين", "المقارنة بالتربيع", "رفع إلى المربّع", "الترفيع إلى المربّع", "مقارنة المربّعين", "مقارنة مربّعي العددين", "تربيع الطرفين", "المقارنة بالمربّعات"],
       "expectedMistakes": [
         { "text": "الجذر التربيعي", "misconceptionTag": "math.num.racine-et-carre-confondus" }
       ],

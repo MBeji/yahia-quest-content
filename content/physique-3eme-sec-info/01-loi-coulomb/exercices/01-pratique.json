@@ -1,0 +1,137 @@
+{
+  "title": "⭐ Exercice : Premiers calculs avec Coulomb",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Deux boules chargées, suspendues côte à côte, s'écartent l'une de l'autre. La boule (A) a gagné des électrons. Que peut-on dire de la boule (B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle a gagné des électrons : sa charge est négative"
+        },
+        {
+          "id": "b",
+          "text": "Elle a gagné des électrons : sa charge est positive",
+          "misconceptionTag": "phys.elec.exces-defaut-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Elle a perdu des électrons : sa charge est positive",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "d",
+          "text": "Elle a perdu des électrons : sa charge est négative",
+          "misconceptionTag": "phys.elec.exces-defaut-inverses"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A a gagné des électrons : elle est négative. Les boules s'écartent, donc elles se repoussent et portent des charges de même signe : B est négative aussi, elle a donc un excès d'électrons.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux charges ponctuelles de +1,0 µC et +2,0 µC sont placées dans l'air à 10 cm l'une de l'autre. Calcule, en newtons, la valeur de la force entre elles. (k = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.05,
+        "unit": "N"
+      },
+      "explanation": "On convertit : 1,0·10⁻⁶ C, 2,0·10⁻⁶ C et r = 0,10 m. F = 9·10⁹ × 1,0·10⁻⁶ × 2,0·10⁻⁶ / (0,10)² = 1,8 N ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avec quel appareil Coulomb a-t-il établi la loi de la force électrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un pendule électrique"
+        },
+        {
+          "id": "b",
+          "text": "Un dynamomètre à ressort"
+        },
+        {
+          "id": "c",
+          "text": "Une balance de torsion"
+        },
+        {
+          "id": "d",
+          "text": "Une balance Roberval"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Coulomb a mesuré la force entre deux petites boules chargées avec une balance de torsion : la torsion du fil traduit la force. Le pendule électrique met en évidence l'interaction, il ne la mesure pas avec précision.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux petits objets portent +2,0 nC et +8,0 nC et se repoussent avec une force de 9,0·10⁻⁵ N. Quelle distance les sépare, en centimètres ? (k = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "r² = k·|q₁·q₂| / F = 9·10⁹ × 1,6·10⁻¹⁷ / 9,0·10⁻⁵ = 1,6·10⁻³ m². On prend la racine carrée : r = 0,040 m, soit 4 cm ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux boules identiques portent la même charge q. À 10 cm l'une de l'autre, elles se repoussent avec 3,6·10⁻² N. Quelle est la valeur absolue de q ? (k = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0·10⁻¹⁴ C",
+          "misconceptionTag": "phys.elec.coulomb-racine-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻⁷ C"
+        },
+        {
+          "id": "c",
+          "text": "6,3·10⁻⁷ C",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "2,0·10⁻⁵ C",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F = k·q² / r² donne q² = F·r² / k = 3,6·10⁻² × (0,10)² / 9·10⁹ = 4,0·10⁻¹⁴ C². La racine carrée donne |q| = 2,0·10⁻⁷ C ✓. Il faut r en mètres, au carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois charges ponctuelles sont alignées (figure). OA = OB = 3,0 cm. Quelle est la force totale sur la charge placée en O ? (k = 9·10⁹ N·m²·C⁻²)\n<svg viewBox=\"0 0 300 80\"><title>Trois charges alignées</title><line x1=\"20\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"50\" cy=\"40\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"50\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">+</text><text x=\"50\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A : +4,0 nC</text><circle cx=\"150\" cy=\"40\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"150\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">+</text><text x=\"150\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O : +1,0 nC</text><circle cx=\"250\" cy=\"40\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"250\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">+</text><text x=\"250\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B : +2,0 nC</text><text x=\"100\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,0 cm</text><text x=\"200\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,0 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻⁵ N vers B"
+        },
+        {
+          "id": "b",
+          "text": "2,0·10⁻⁵ N vers A",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "c",
+          "text": "6,0·10⁻⁵ N vers A",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁻⁵ N vers B",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A repousse la charge en O vers B : 9·10⁹ × 4,0·10⁻¹⁸ / 9,0·10⁻⁴ = 4,0·10⁻⁵ N. B la repousse vers A : 2,0·10⁻⁵ N. Sens contraires : on retranche, 2,0·10⁻⁵ N vers B ✓.",
+      "difficulty": 2
+    }
+  ]
+}

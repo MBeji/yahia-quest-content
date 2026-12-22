@@ -1,0 +1,126 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "05-multiplication",
+  "questions_auditees": 51,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "exemples résolus re-dérivés justes (24, 120, 3 000, 6 000, 762, 864, 30 246, 4 000 ; la figure de 254 × 3 place correctement les retenues) ; la règle des zéros est mal formulée (P1)",
+    "teste_donc_enseigne": "ok, sauf la décomposition d'un facteur en produit (25 × 16, 25 × 24) et la table de multiplication, seulement supposées (P2)",
+    "clarte_pour_l_age": "ok ; tashkeel « عِقْد » à corriger",
+    "fidelite_fiche": "périmètre conforme (×1/×2/×3 chiffres, produits ≤ 999 999, propriétés avant la technique) ; جدول بيتاغور absent (P2)"
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🛡️ الضَّرْبُ فِي عِقْدٍ وَمِئَةٍ كَامِلَةٍ",
+      "gravite": "P1",
+      "categorie": "cours-faux",
+      "constat": "La règle « نَضْرِبُ الْأَرْقَامَ غَيْرَ الصِّفْرِيَّةِ ثُمَّ نُضِيفُ كُلَّ الْأَصْفَارِ » et l'astuce « عُدَّ كُلَّ الْأَصْفَارِ فِي الْعَامِلَيْنِ » ne sont justes que si chaque facteur n'a de zéros qu'à sa fin et que les « chiffres non nuls » se réduisent à un nombre d'un chiffre par facteur. Prises à la lettre, elles sont fausses : pour 15 × 20 (testé, 03-revision#6) « multiplier les chiffres non nuls » donnerait 1 × 5 × 2 ; pour 305 × 20, « compter tous les zéros des deux facteurs » donne 2 zéros → 35 × 2 = 70 → 7 000 au lieu de 6 100. Le chapitre teste 73 × 60, 12 × 30, 15 × 20, 20 × 45 et 305 × 10 (zéro intérieur) : c'est bien le cas général que la règle doit couvrir. Doute P0/P1 : le contexte de la section (multiplier par 30, 600, 2000) limite le dégât, d'où P1.",
+      "preuve": "305 × 20 = 6 100 (python : 305*20 = 6100) ; règle « tous les zéros » : 305 et 20 contiennent 2 zéros, chiffres non nuls 3,5 et 2 → 35 × 2 = 70, + 2 zéros = 7 000 ≠ 6 100. 15 × 20 = 300 = (15 × 2) suivi d'un 0, et non le produit des chiffres non nuls 1 × 5 × 2 = 10 suivi d'un 0 = 100.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "لِلضَّرْبِ فِي عَدَدٍ مِثْلِ 30 أَوْ 600 أَوْ 2000، نَضْرِبُ الْأَرْقَامَ **غَيْرَ الصِّفْرِيَّةِ** ثُمَّ نُضِيفُ كُلَّ الْأَصْفَارِ فِي النِّهَايَةِ.",
+          "apres": "لِلضَّرْبِ فِي عَدَدٍ مِثْلِ 30 أَوْ 600 أَوْ 2000، نَضْرِبُ الْعَامِلَيْنِ **دُونَ الْأَصْفَارِ الَّتِي فِي آخِرِهِمَا**، ثُمَّ نُضِيفُ تِلْكَ الْأَصْفَارَ إِلَى يَمِينِ الْجُدَاءِ."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "> 🗡️ عُدَّ كُلَّ الْأَصْفَارِ فِي الْعَامِلَيْنِ وَأَضِفْهَا كَامِلَةً فِي آخِرِ الْجُدَاءِ: 20 × 300 = (2 × 3) ثُمَّ ثَلَاثَةُ أَصْفَارٍ = 6 000.",
+          "apres": "> 🗡️ عُدَّ الْأَصْفَارَ الَّتِي فِي **آخِرِ** الْعَامِلَيْنِ وَأَضِفْهَا فِي آخِرِ الْجُدَاءِ: 20 × 300 = (2 × 3) ثُمَّ ثَلَاثَةُ أَصْفَارٍ = 6 000. أَمَّا الصِّفْرُ الَّذِي فِي وَسَطِ عَدَدٍ فَلَا يُعَدُّ: 305 × 20 = (305 × 2) ثُمَّ صِفْرٌ = 6 100."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الضَّرْبُ فِي عِقْدٍ وَمِئَةٍ كَامِلَةٍ:** نَضْرِبُ الْأَرْقَامَ غَيْرَ الصِّفْرِيَّةِ ثُمَّ نُضِيفُ كُلَّ الْأَصْفَارِ: 5 × 600 = 3 000.",
+          "apres": "- **الضَّرْبُ فِي عَقْدٍ وَمِئَةٍ كَامِلَةٍ:** نَضْرِبُ الْعَامِلَيْنِ دُونَ أَصْفَارِ آخِرِهِمَا ثُمَّ نُضِيفُ تِلْكَ الْأَصْفَارَ: 5 × 600 = 3 000."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#4",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Le diagnostic du distracteur 2 852 nomme mal l'erreur : « حَذْفِ رُتْبَةِ الْمِئَاتِ » (supprimer le rang des centaines). Passer de 203 à 23, c'est supprimer le 0 des dizaines ; l'élève a décalé le produit partiel des centaines d'un seul rang au lieu de deux. Le calcul cité (× 23) donne bien 2 852, mais le rang nommé est faux. Un élève qui supprime vraiment le rang des centaines multiplie par 3 et obtient 372.",
+      "preuve": "124 × 23 = 2 852 (python) ; 124 × 3 = 372 ; 203 privé de son chiffre des centaines = 3, privé de son chiffre des dizaines (0) = 23.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "124 × 3 = 372؛ رَقْمُ الْعَشَرَاتِ 0 فَجُدَاؤُهُ 0؛ 124 × 2 = 248 بِإِزَاحَتَيْنِ → 24 800. الْمَجْمُوعُ 372 + 24 800 = 25 172. الْخَطَأُ الشَّائِعُ 2 852 مِنْ حَذْفِ رُتْبَةِ الْمِئَاتِ وَالضَّرْبِ فِي 23 بَدَلَ 203.",
+        "apres": "124 × 3 = 372؛ رَقْمُ الْعَشَرَاتِ 0 فَجُدَاؤُهُ 0؛ 124 × 2 = 248 بِإِزَاحَتَيْنِ → 24 800. الْمَجْمُوعُ 372 + 24 800 = 25 172. الْخَطَأُ الشَّائِعُ 2 852 مِنْ إِهْمَالِ صِفْرِ الْعَشَرَاتِ وَالضَّرْبِ فِي 23 بَدَلَ 203، أَيْ إِزَاحَةِ جُدَاءِ الْمِئَاتِ خَانَةً وَاحِدَةً بَدَلَ خَانَتَيْنِ."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ الضَّرْبُ فِي عِقْدٍ وَمِئَةٍ كَامِلَةٍ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Tashkeel : le mot désignant une dizaine ronde (30, 90…) est « عَقْد » (pl. عُقُود, cf. « ألفاظ العُقود » : عشرون… تسعون), avec fatha ; « عِقْد » avec kasra est le collier. La faute est répétée dans le titre de section du cours, le résumé, la description du chapitre et deux explications. Confiance élevée mais pas absolue sur l'usage du manuel tunisien (qui dit plutôt « عشرات كاملة ») : à confirmer par le correcteur ; le remplacement par « عَقْد » est sûr dans tous les cas.",
+      "preuve": "Lisān al-ʿArab, ʿ-q-d : « العَقْد » en calcul = les dizaines ; « العِقْد » = القلادة.",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "## 🛡️ الضَّرْبُ فِي عِقْدٍ وَمِئَةٍ كَامِلَةٍ",
+          "apres": "## 🛡️ الضَّرْبُ فِي عَقْدٍ وَمِئَةٍ كَامِلَةٍ"
+        },
+        {
+          "champ": "resume.md",
+          "avant": "- **الضَّرْبُ فِي عِقْدٍ وَمِئَةٍ كَامِلَةٍ:** نَضْرِبُ الْأَرْقَامَ غَيْرَ الصِّفْرِيَّةِ ثُمَّ نُضِيفُ كُلَّ الْأَصْفَارِ: 5 × 600 = 3 000.",
+          "apres": "- **الضَّرْبُ فِي عَقْدٍ وَمِئَةٍ كَامِلَةٍ:** نَضْرِبُ الْأَرْقَامَ غَيْرَ الصِّفْرِيَّةِ ثُمَّ نُضِيفُ كُلَّ الْأَصْفَارِ: 5 × 600 = 3 000.",
+          "note": "si la correction P1 précédente du résumé est appliquée, n'y remplacer que عِقْدٍ → عَقْدٍ (déjà fait dans son « apres »)"
+        },
+        {
+          "champ": "chapter.json description",
+          "avant": "وَفِي عِقْدٍ وَمِئَاتٍ",
+          "apres": "وَفِي عُقُودٍ وَمِئَاتٍ"
+        },
+        {
+          "champ": "exercices/06-hisab-dhihni.json#7 explanation",
+          "avant": "30 عِقْدٌ كَامِلٌ، فَنَضْرِبُ فِي 3 ثُمَّ نُضِيفُ صِفْرًا: 12 × 3 = 36، ثُمَّ نُضِيفُ الصِّفْرَ فَنَجِدُ 360. مَنْ يَنْسَى الصِّفْرَ يَجِدُ 36، وَمَنْ يُضِيفُ صِفْرَيْنِ يَجِدُ 3600، وَمَنْ يَجْمَعُ بَدَلَ أَنْ يَضْرِبَ يَجِدُ 42.",
+          "apres": "30 عَقْدٌ كَامِلٌ، فَنَضْرِبُ فِي 3 ثُمَّ نُضِيفُ صِفْرًا: 12 × 3 = 36، ثُمَّ نُضِيفُ الصِّفْرَ فَنَجِدُ 360. مَنْ يَنْسَى الصِّفْرَ يَجِدُ 36، وَمَنْ يُضِيفُ صِفْرَيْنِ يَجِدُ 3600، وَمَنْ يَجْمَعُ بَدَلَ أَنْ يَضْرِبَ يَجِدُ 42."
+        },
+        {
+          "champ": "exercices/07-hisab-dhihni.json#2 explanation",
+          "avant": "90 عِقْدٌ كَامِلٌ: نَضْرِبُ 9 × 6 = 54 ثُمَّ نُضِيفُ الصِّفْرَ فَنَجِدُ 540. إِذَنْ 90 × 6 = 540.",
+          "apres": "90 عَقْدٌ كَامِلٌ: نَضْرِبُ 9 × 6 = 54 ثُمَّ نُضِيفُ الصِّفْرَ فَنَجِدُ 540. إِذَنْ 90 × 6 = 540."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Les missions défi #1 (125 rayons × 32 livres = 4 000) et #3 (213 × 142 = 30 246) reprennent mot pour mot les deux exemples résolus du cours (§ حَلُّ الْمَسَائِلِ et § الضَّرْبُ الْمَنْصُوبُ فِي عَدَدٍ ذِي ثَلَاثَةِ أَرْقَامٍ) : la réponse est connue d'avance, le défi ne teste que la mémoire. Changer les nombres (ex. 135 × 32 = 4 320 ; 231 × 142 = 32 802), en gardant des distracteurs issus des mêmes erreurs.",
+      "preuve": "cours.md l.95-102 et l.110 ; 135*32 = 4320, 231*142 = 32802.",
+      "correction": null
+    },
+    {
+      "lieu": "exercices/07-hisab-dhihni.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« وَنَحْتَفِظُ بِالصِّفْرِ الَّذِي فِي وَسَطِهِ » : le verbe احتفظ est, dans ce chapitre même, le terme technique de la retenue (الِاحْتِفَاظُ). Un enfant de 9 ans peut lire « on retient le zéro ». Préférer « وَنُبْقِي الصِّفْرَ الَّذِي فِي وَسَطِهِ فِي مَكَانِهِ ».",
+      "preuve": "cours.md l.65-75 : « مَعَ الِاحْتِفَاظِ », « نَحْتَفِظُ بِـ 1 ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "لِلضَّرْبِ فِي 10 نُضِيفُ صِفْرًا وَاحِدًا عَلَى يَمِينِ الْعَدَدِ، وَنَحْتَفِظُ بِالصِّفْرِ الَّذِي فِي وَسَطِهِ: 305 يَصِيرُ 3050. إِذَنْ 305 × 10 = 3050.",
+        "apres": "لِلضَّرْبِ فِي 10 نُضِيفُ صِفْرًا وَاحِدًا عَلَى يَمِينِ الْعَدَدِ، وَنُبْقِي الصِّفْرَ الَّذِي فِي وَسَطِهِ فِي مَكَانِهِ: 305 يَصِيرُ 3050. إِذَنْ 305 × 10 = 3050."
+      }
+    },
+    {
+      "lieu": "exercices/06-hisab-dhihni.json#8",
+      "gravite": "P2",
+      "categorie": "non-enseigne",
+      "constat": "06#6, 06#8 et 07#8 reposent sur l'astuce « 25 × 4 = 100 » et sur l'écriture d'un facteur en produit (16 = 4 × 4, 24 = 4 × 6). Le cours donne l'associativité dans un tableau, sans montrer qu'on peut décomposer un facteur en produit pour regrouper. Ces items restent solubles autrement (posé, distributivité : 25 × 24 = 500 + 100), d'où P2. Ajouter au § خَاصِّيَّاتُ الضَّرْبِ une ligne en gras : « **مِثَالٌ:** 25 × 16 = 25 × 4 × 4 = 100 × 4 = 400 ».",
+      "preuve": "cours.md l.17-31 : l'associativité n'est illustrée que par (2 × 5) × 3.",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P2",
+      "categorie": "hors-programme",
+      "constat": "Fidélité à la fiche : le guide (§10 p.50-51) met « جدول بيتاغور » et « بناء جداول جزئيّة للضرب » au programme, ainsi que les arbres de produit. Le cours n'en parle pas (07-hisab-dhihni#1 invoque « جَدْوَلِ ضَرْبِ 8 »). C'est un manque, pas une erreur.",
+      "preuve": "content/programmes-officiels/programme/4eme-base/maths.md l.50.",
+      "correction": null
+    }
+  ],
+  "verdict": "Les clés et les diagnostics de distracteurs sont justes (51/51, chaque erreur recalculée). Deux P1 : la règle des zéros qui, prise à la lettre, est fausse, et un rang mal nommé dans une explication ; plus la faute de tashkeel « عِقْد »."
+}

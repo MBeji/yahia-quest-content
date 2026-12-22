@@ -1,0 +1,119 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des nucléons",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un atome d'argon Ar possède 18 électrons, et son noyau renferme 40 nucléons. Quel est le symbole de ce noyau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "⁴⁰₁₈Ar"
+        },
+        {
+          "id": "b",
+          "text": "¹⁸₄₀Ar",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "c",
+          "text": "²²₁₈Ar",
+          "misconceptionTag": "phys.atome.a-pris-pour-neutrons"
+        },
+        {
+          "id": "d",
+          "text": "⁵⁸₁₈Ar",
+          "misconceptionTag": "phys.atome.a-pris-pour-neutrons"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Atome neutre : Z = 18 ; 40 nucléons : A = 40, d'où ⁴⁰₁₈Ar, avec N = 40 − 18 = 22 neutrons ✓. Écrire 22 en haut, c'est mettre le nombre de neutrons à la place de A ; ⁵⁸₁₈Ar prend les 40 nucléons pour des neutrons et leur ajoute les protons. ¹⁸₄₀Ar inverse les places, avec un nombre du haut plus petit que celui du bas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le manuel estime à environ 10²¹ le nombre d'étoiles de l'univers. Le nombre d'électrons qui forment une masse de 1 g est combien de fois plus grand ? On donne me = 9,1·10⁻³¹ kg.",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,1·10⁻⁷"
+        },
+        {
+          "id": "b",
+          "text": "6,0·10²",
+          "misconceptionTag": "phys.atome.masse-electron-non-negligeable"
+        },
+        {
+          "id": "c",
+          "text": "1,1·10⁶"
+        },
+        {
+          "id": "d",
+          "text": "1,1·10⁹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 g = 1,0·10⁻³ kg contient 1,0·10⁻³ / 9,1·10⁻³¹ ≈ 1,1·10²⁷ électrons, soit 1,1·10²⁷ / 10²¹ = 1,1·10⁶ fois le nombre d'étoiles ✓. Diviser 1 sans convertir donne 1,1·10³⁰ électrons, d'où 1,1·10⁹. Prendre pour l'électron la masse d'un proton donne 6,0·10²³ particules et 6,0·10² : c'est oublier que l'électron est environ 1836 fois plus léger. 9,1·10⁻⁷ est le rapport inverse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la charge totale de tous les noyaux contenus dans 1,0 g de carbone ¹²₆C ? Donner la réponse en kilocoulombs (kC), arrondie à l'unité. On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg et e = 1,6·10⁻¹⁹ C.",
+      "answerKey": {
+        "value": 48,
+        "tolerance": 1,
+        "unit": "kC"
+      },
+      "explanation": "Un atome pèse 12 × 1,67·10⁻²⁷ = 2,004·10⁻²⁶ kg, donc 1,0·10⁻³ kg en contient 1,0·10⁻³ / 2,004·10⁻²⁶ ≈ 4,99·10²² atomes. Chaque noyau porte Z·e = 6 × 1,6·10⁻¹⁹ = 9,6·10⁻¹⁹ C : la charge totale vaut 4,99·10²² × 9,6·10⁻¹⁹ ≈ 4,79·10⁴ C, soit 48 kC ✓. Le piège : utiliser A au lieu de Z pour la charge, ce qui double le résultat (96 kC). Les électrons portent exactement l'opposé : l'échantillon reste neutre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon de 4,0 g d'un corps formé d'atomes identiques contient 6,0·10²² atomes. On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg. Quel est le nombre de masse A de ces atomes ?",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "Un atome pèse m = 4,0·10⁻³ / 6,0·10²² ≈ 6,67·10⁻²⁶ kg, la masse de l'échantillon étant convertie en kg. Cette masse est celle de ses nucléons : A = 6,67·10⁻²⁶ / 1,67·10⁻²⁷ ≈ 40 ✓. Sans la conversion des grammes, on trouverait une masse d'atome mille fois trop grande et un A de 40 000, impossible.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève écrit : « ¹⁴₆C et ¹⁴₇N ont le même nombre de masse, donc leurs noyaux ont la même composition. » Quelle est la correction juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leurs noyaux ont chacun 14 neutrons, mais pas le même nombre de protons",
+          "misconceptionTag": "phys.atome.a-pris-pour-neutrons"
+        },
+        {
+          "id": "b",
+          "text": "Ils ont autant de nucléons, mais pas autant de protons : 6 et 7"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : un même A impose les mêmes nombres de protons et de neutrons"
+        },
+        {
+          "id": "d",
+          "text": "Ils n'ont pas autant de nucléons : 14 + 6 = 20 pour l'un, 21 pour l'autre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A = 14 pour les deux noyaux, mais Z diffère : ¹⁴₆C a 6 protons et 14 − 6 = 8 neutrons, ¹⁴₇N a 7 protons et 7 neutrons ✓. Le même nombre de nucléons se partage autrement. A n'est pas le nombre de neutrons, et il compte déjà les protons : on ne lui ajoute pas Z.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle masse d'aluminium ²⁷₁₃Al contient autant d'atomes que 5,6 g de fer ⁵⁶₂₆Fe ? Donner la réponse en grammes, arrondie au dixième. On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 2.7,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "5,6 g de fer contiennent 5,6·10⁻³ / (56 × 1,67·10⁻²⁷) ≈ 6,0·10²² atomes. Le même nombre d'atomes d'aluminium pèse 6,0·10²² × 27 × 1,67·10⁻²⁷ ≈ 2,7·10⁻³ kg, soit 2,7 g ✓. Plus vite : la masse d'un atome est proportionnelle à A, donc m = 5,6 × 27 / 56 = 2,7 g. Le piège : faire le rapport des Z (13 / 26), qui donne 2,8 g.",
+      "difficulty": 3
+    }
+  ]
+}

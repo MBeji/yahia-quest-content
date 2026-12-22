@@ -1,0 +1,133 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du noyau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le noyau de l'atome d'iode I porte une charge électrique q = 8,48·10⁻¹⁸ C. On donne e = 1,6·10⁻¹⁹ C. Combien d'électrons possède l'atome d'iode ?",
+      "answerKey": {
+        "value": 53
+      },
+      "explanation": "Chaque proton porte e : le noyau contient Z = q / e = 8,48·10⁻¹⁸ / 1,6·10⁻¹⁹ = 53 protons. L'atome étant électriquement neutre, il a autant d'électrons que de protons : 53 électrons ✓, dont la charge totale −8,48·10⁻¹⁸ C compense celle du noyau. Le piège : croire qu'un atome neutre n'a pas de charges, ou chercher les électrons dans le noyau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un noyau d'uranium U contient 143 neutrons ; son nombre de protons est inférieur de 51 au nombre de neutrons. Quel est le symbole de ce noyau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "⁹²₂₃₅U",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "b",
+          "text": "¹⁴³₉₂U",
+          "misconceptionTag": "phys.atome.a-pris-pour-neutrons"
+        },
+        {
+          "id": "c",
+          "text": "²³⁵₉₂U"
+        },
+        {
+          "id": "d",
+          "text": "³³⁷₁₉₄U"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Inférieur de 51 » donne Z = N − 51 = 143 − 51 = 92 protons, puis A = Z + N = 92 + 143 = 235 ✓, d'où ²³⁵₉₂U. Ajouter 51 au lieu de le retrancher donne Z = 194 et A = 337. Écrire 143 en haut, c'est prendre le nombre de neutrons pour A ; ⁹²₂₃₅U inverse A et Z, avec un nombre du haut plus petit que celui du bas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien d'atomes d'iode ¹²⁷₅₃I contient un échantillon de masse 20 g ? On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,7·10²¹"
+        },
+        {
+          "id": "b",
+          "text": "9,4·10²²"
+        },
+        {
+          "id": "c",
+          "text": "2,3·10²³",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "d",
+          "text": "9,4·10²⁵",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un atome pèse environ A × 1,67·10⁻²⁷ = 127 × 1,67·10⁻²⁷ = 2,12·10⁻²⁵ kg. Avec m = 20 g = 2,0·10⁻² kg, le nombre d'atomes vaut 2,0·10⁻² / 2,12·10⁻²⁵ ≈ 9,4·10²² ✓. Diviser 20 sans convertir en kg donne 9,4·10²⁵, mille fois trop ; calculer la masse de l'atome avec Z = 53 donne 2,3·10²³ ; 4,7·10²¹ correspond à 1 g seulement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une mole d'atomes de potassium K a une masse d'environ 39 g, et le noyau de l'atome de potassium porte une charge de 3,04·10⁻¹⁸ C. On donne e = 1,6·10⁻¹⁹ C. Combien de neutrons contient ce noyau ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "La masse molaire atomique vaut environ A g·mol⁻¹ : 39 g par mole donne A ≈ 39 nucléons. La charge donne Z = 3,04·10⁻¹⁸ / 1,6·10⁻¹⁹ = 19 protons. Les neutrons sont les nucléons restants : N = A − Z = 39 − 19 = 20 ✓. Le piège : lire 39 g comme la masse d'un atome, alors que c'est celle d'une mole, soit 6,02·10²³ atomes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève affirme : « Le nombre de masse de ⁶³₂₉Cu est 63, donc un atome de cuivre a une masse de 63 g. » Quelle correction est juste ? On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'atome a ses 29 électrons en plus : il pèse nettement plus que 63 g",
+          "misconceptionTag": "phys.atome.masse-electron-non-negligeable"
+        },
+        {
+          "id": "b",
+          "text": "La masse se calcule avec Z : un atome pèse environ 4,84·10⁻²⁶ kg",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : A est la masse d'un seul atome de cuivre, exprimée en g",
+          "misconceptionTag": "phys.atome.masse-atome-masse-molaire-confondues"
+        },
+        {
+          "id": "d",
+          "text": "63 g est la masse d'une mole d'atomes ; un atome pèse 1,05·10⁻²⁵ kg"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M ≈ A g·mol⁻¹ : 63 g est la masse d'une mole, soit 6,02·10²³ atomes. Un seul atome pèse environ 63 × 1,67·10⁻²⁷ = 1,05·10⁻²⁵ kg ✓. Calculer avec Z = 29 donne 4,84·10⁻²⁶ kg, la masse qu'auraient 29 nucléons seulement ; et les électrons, de masse négligeable, ne changent pas ce résultat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un noyau a une masse approchée de 2,0·10⁻²⁶ kg et porte une charge de 9,6·10⁻¹⁹ C. C'est un noyau de carbone C. On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg et e = 1,6·10⁻¹⁹ C. Quel est son symbole ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "¹²₆C"
+        },
+        {
+          "id": "b",
+          "text": "⁶₁₂C",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "c",
+          "text": "¹⁸₆C",
+          "misconceptionTag": "phys.atome.a-pris-pour-neutrons"
+        },
+        {
+          "id": "d",
+          "text": "²⁰₆C"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La charge donne Z = 9,6·10⁻¹⁹ / 1,6·10⁻¹⁹ = 6 protons ; la masse donne A = 2,0·10⁻²⁶ / 1,67·10⁻²⁷ ≈ 12 nucléons ✓, d'où ¹²₆C, avec 12 − 6 = 6 neutrons. Les 12 nucléons sont protons compris : les prendre pour des neutrons donne A = 18. Diviser 2,0·10⁻²⁶ par 10⁻²⁷ en oubliant le facteur 1,67 donne A = 20. ⁶₁₂C inverse les places de A et Z.",
+      "difficulty": 3
+    }
+  ]
+}

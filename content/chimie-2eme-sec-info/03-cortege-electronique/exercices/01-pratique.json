@@ -1,0 +1,185 @@
+{
+  "title": "⭐ Exercice : premiers pas sur les couches",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Classer ces trois électrons d'un atome d'aluminium, du plus lié au noyau au moins lié.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un électron de la couche L"
+        },
+        {
+          "id": "b",
+          "text": "Un électron de la couche M"
+        },
+        {
+          "id": "c",
+          "text": "Un électron de la couche K"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La liaison dépend de la proximité au noyau : K est la couche la plus proche, puis L, puis M. L'électron de K est donc le plus lié et celui de M le moins lié.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien d'électrons la couche M peut-elle contenir au maximum ?",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "D'après la première règle, la couche M contient au maximum 18 électrons, contre 2 pour K et 8 pour L.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque atome à sa formule électronique.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Hélium, Z = 2"
+        },
+        {
+          "id": "l2",
+          "text": "Lithium, Z = 3"
+        },
+        {
+          "id": "l3",
+          "text": "Azote, Z = 7"
+        },
+        {
+          "id": "l4",
+          "text": "Sodium, Z = 11"
+        },
+        {
+          "id": "r1",
+          "text": "(K)²(L)⁸(M)¹"
+        },
+        {
+          "id": "r2",
+          "text": "(K)²(L)¹"
+        },
+        {
+          "id": "r3",
+          "text": "(K)²"
+        },
+        {
+          "id": "r4",
+          "text": "(K)²(L)⁵"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La somme des exposants vaut Z : hélium (K)² ; lithium (K)²(L)¹ ; azote (K)²(L)⁵ ; sodium (K)²(L)⁸(M)¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle formule électronique traduit ce schéma des couches d'un atome ?<svg viewBox=\"0 0 200 128\"><title>Schéma des couches d'un atome</title><path d=\"M36 104 H188\" stroke=\"#0f172a\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"18\" y=\"109\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">K</text><circle cx=\"107.5\" cy=\"95\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"116.5\" cy=\"95\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M36 60 H188\" stroke=\"#0f172a\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"18\" y=\"65\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">L</text><circle cx=\"69.5\" cy=\"51\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"78.5\" cy=\"51\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"150\" cy=\"51\" r=\"3.6\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)²(L)³"
+        },
+        {
+          "id": "b",
+          "text": "(K)²(L)⁵"
+        },
+        {
+          "id": "c",
+          "text": "(K)³(L)²"
+        },
+        {
+          "id": "d",
+          "text": "(K)⁵",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le trait du bas est K : il porte 2 points. Le trait L, au-dessus, en porte 3. La formule est (K)²(L)³. Les 5 électrons ne peuvent pas tenir sur K, et les exposants ne s'échangent pas entre les traits.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La formule électronique du soufre est (K)²(L)⁸(M)⁶. Quelles sont ses couches internes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La couche M seule",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "La couche K seule",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "c",
+          "text": "Les couches K et L"
+        },
+        {
+          "id": "d",
+          "text": "Les couches K, L et M",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La couche externe est M, la dernière occupée. Toutes les autres couches occupées, K et L, sont internes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle formule représente l'atome de béryllium (Z = 4) dans son état fondamental ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)¹(L)³",
+          "misconceptionTag": "phys.couche.ordre-remplissage-ignore"
+        },
+        {
+          "id": "b",
+          "text": "(K)⁴",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        },
+        {
+          "id": "c",
+          "text": "(K)²(M)²",
+          "misconceptionTag": "phys.couche.ordre-remplissage-ignore"
+        },
+        {
+          "id": "d",
+          "text": "(K)²(L)²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On sature K avec 2 électrons, puis les 2 restants vont sur L : (K)²(L)². K ne peut pas en porter 4, on ne remplit pas L avec K incomplète, et on ne saute pas la couche L.",
+      "difficulty": 2
+    }
+  ]
+}

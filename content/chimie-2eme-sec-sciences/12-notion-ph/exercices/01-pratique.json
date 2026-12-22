@@ -1,0 +1,160 @@
+{
+  "title": "⭐ Exercice : lire, mesurer, diluer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "L'acide nitrique HNO₃ est totalement ionisé dans l'eau. Quel est le pH, à 25 °C, d'une solution d'acide nitrique de concentration 10⁻⁴ mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "HNO₃ + H₂O → H₃O⁺ + NO₃⁻ est totale : chaque HNO₃ donne un ion H₃O⁺, donc [H₃O⁺] = C = 10⁻⁴ mol·L⁻¹. Comme [H₃O⁺] = 10⁻ᵖᴴ, le pH vaut 4 ✓. La concentration 10⁻⁴ mol·L⁻¹ est bien dans le domaine de validité, entre 10⁻⁶ et 5 × 10⁻² mol·L⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une solution d'acide nitrique de pH 2, on verse quelques gouttes de soude ; la réaction H₃O⁺ + OH⁻ → 2 H₂O se produit et la solution reste acide. Comment varie son pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il diminue, car des ions H₃O⁺ sont consommés",
+          "misconceptionTag": "phys.ph.consommation-ions-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Il diminue, car l'eau formée dilue l'acide",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "c",
+          "text": "Il reste égal à 2, car la solution reste acide"
+        },
+        {
+          "id": "d",
+          "text": "Il augmente, car des ions H₃O⁺ sont consommés"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La réaction consomme des ions H₃O⁺ : [H₃O⁺] diminue, donc le pH augmente ✓, tout en restant inférieur à 7 puisque la solution reste acide. Consommer des ions H₃O⁺ ne peut pas faire baisser le pH, et une dilution ferait elle aussi monter le pH d'un acide. Une solution peut rester acide tout en changeant de pH.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Entre deux mesures au pH-mètre, que fait-on de la sonde ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On la rince à l'eau distillée"
+        },
+        {
+          "id": "b",
+          "text": "On la rince à l'eau du robinet"
+        },
+        {
+          "id": "c",
+          "text": "On la plonge aussitôt dans la solution suivante",
+          "misconceptionTag": "phys.chim.sonde-non-rincee"
+        },
+        {
+          "id": "d",
+          "text": "On l'essuie sans la rincer",
+          "misconceptionTag": "phys.chim.sonde-non-rincee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avant chaque mesure, on rince la sonde à l'eau distillée ✓, pour qu'aucune goutte de la solution précédente ne fausse la mesure suivante. L'eau du robinet contient elle-même des ions et a son propre pH, et une sonde passée directement ou seulement essuyée garde des traces de la solution précédente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dilue 10 fois une solution d'acide chlorhydrique de pH 2. Quel est le pH de la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,2",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "[H₃O⁺] passe de 10⁻² à 10⁻³ mol·L⁻¹ : diluer 10 fois fait gagner une unité de pH, qui vaut donc 3 ✓. Diluer un acide fait monter son pH, pas descendre à 1 ; une dilution ne divise pas le pH par 10 ; et l'acide dilué reste acide, il ne peut pas atteindre 12.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les solutions acides à 25 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un jus d'orange de pH 3,5"
+        },
+        {
+          "id": "b",
+          "text": "Un lait de pH 6,6"
+        },
+        {
+          "id": "c",
+          "text": "Une eau de Javel de pH 10,8"
+        },
+        {
+          "id": "d",
+          "text": "Une boisson gazeuse de pH 2,5"
+        },
+        {
+          "id": "e",
+          "text": "Une eau minérale de pH 7,5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "À 25 °C, une solution est acide si son pH est inférieur à 7 : le jus d'orange (3,5), le lait (6,6) et la boisson gazeuse (2,5) le sont ✓, le lait légèrement. L'eau de Javel (10,8) et l'eau minérale (7,5) ont un pH supérieur à 7 : elles sont basiques, même si l'eau minérale n'est que légèrement basique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une solution d'hydroxyde de potassium, totalement dissocié (KOH → K⁺ + OH⁻), on a [OH⁻] = 10⁻³ mol·L⁻¹ à 25 °C. Que vaut le pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17",
+          "misconceptionTag": "phys.ph.quotient-exposants-mal-calcule"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "d",
+          "text": "−11",
+          "misconceptionTag": "phys.ph.exposant-signe-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On connaît [OH⁻] = 10⁻³ mol·L⁻¹ ; on passe par H₃O⁺ : [H₃O⁺] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ mol·L⁻¹, donc pH = 11 ✓. Répondre 3, c'est appliquer 10⁻ᵖᴴ aux ions OH⁻ ; 17 vient d'un quotient où l'on a ajouté les exposants ; et −11 recopie l'exposant avec son signe, alors que le pH est positif.",
+      "difficulty": 2
+    }
+  ]
+}

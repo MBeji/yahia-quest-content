@@ -1,0 +1,160 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de l'équilibre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une solution aqueuse d'acide chlorhydrique, à 25 °C, contient-elle des ions hydroxyde OH⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : ils viennent de l'ionisation propre de l'eau, et [OH⁻] < 10⁻⁷ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Non : les ions H₃O⁺ de l'acide ont fait disparaître tous les ions OH⁻",
+          "misconceptionTag": "phys.eau.acide-sans-hydroxyde"
+        },
+        {
+          "id": "c",
+          "text": "Oui : ils viennent de l'acide, et [OH⁻] = [H₃O⁺]",
+          "misconceptionTag": "phys.eau.egalite-generalisee"
+        },
+        {
+          "id": "d",
+          "text": "Oui : ils viennent de l'ionisation propre de l'eau, et [OH⁻] = 10⁻⁷ mol·L⁻¹",
+          "misconceptionTag": "phys.eau.molarites-fixees-a-1e-7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Toute solution aqueuse contient les ions de l'ionisation propre de l'eau : la solution d'acide chlorhydrique contient donc des ions OH⁻ ✓. L'acide apporte des ions H₃O⁺, si bien que [H₃O⁺] > 10⁻⁷ mol·L⁻¹ ; comme [H₃O⁺]·[OH⁻] reste égal à 10⁻¹⁴, [OH⁻] < 10⁻⁷ mol·L⁻¹. Les ions OH⁻ ne viennent pas de HCl, ils ne sont pas aussi nombreux que les ions H₃O⁺, et leur molarité n'est plus celle de l'eau pure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une eau pure est portée de 25 °C à 60 °C. Que peut-on affirmer à 60 °C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste neutre, et [H₃O⁺] = [OH⁻] = 10⁻⁷ mol·L⁻¹, comme à 25 °C",
+          "misconceptionTag": "phys.eau.valeur-25c-generalisee"
+        },
+        {
+          "id": "b",
+          "text": "Elle devient acide, car [H₃O⁺] n'y est plus égale à 10⁻⁷ mol·L⁻¹",
+          "misconceptionTag": "phys.eau.valeur-25c-generalisee"
+        },
+        {
+          "id": "c",
+          "text": "Elle reste neutre, [H₃O⁺] = [OH⁻], mais leur produit n'est plus 10⁻¹⁴"
+        },
+        {
+          "id": "d",
+          "text": "Elle devient basique, car à 60 °C son ionisation forme plus d'ions OH⁻ que d'ions H₃O⁺"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ionisation de l'eau pure forme toujours autant d'ions H₃O⁺ que d'ions OH⁻ : à 60 °C, [H₃O⁺] = [OH⁻] et l'eau reste neutre ✓. Mais le produit [H₃O⁺]·[OH⁻] n'est constant qu'à température donnée : il vaut 10⁻¹⁴ à 25 °C et prend une autre valeur à 60 °C, de sorte que 10⁻⁷ mol·L⁻¹ n'est plus la molarité de chaque ion. Comparer à 10⁻⁷ mol·L⁻¹ ne vaut qu'à 25 °C ; et, à aucune température, l'ionisation ne forme plus d'ions OH⁻ que d'ions H₃O⁺, puisque chaque molécule qui cède H⁺ en donne un de chaque.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout 0,16 g de soude NaOH, électrolyte fort, dans de l'eau pour obtenir 1,0 L de solution à 25 °C. Quelle est la molarité des ions H₃O⁺ de cette solution ? Donnée : M(NaOH) = 40 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,25·10⁻¹⁴ mol·L⁻¹",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        },
+        {
+          "id": "b",
+          "text": "2,5·10⁻¹² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2,5·10⁻¹¹ mol·L⁻¹",
+          "misconceptionTag": "phys.eau.quotient-puissances-mal-calcule"
+        },
+        {
+          "id": "d",
+          "text": "4·10⁻¹¹ mol·L⁻¹",
+          "misconceptionTag": "phys.eau.quotient-puissances-mal-calcule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = m / M = 0,16 / 40 = 4·10⁻³ mol, donc C = 4·10⁻³ mol·L⁻¹ ; NaOH étant un électrolyte fort, [OH⁻] = C = 4·10⁻³ mol·L⁻¹. Alors [H₃O⁺] = 10⁻¹⁴ / (4·10⁻³) = 0,25·10⁻¹¹ = 2,5·10⁻¹² mol·L⁻¹ ✓ (vérification : 2,5·10⁻¹² × 4·10⁻³ = 10·10⁻¹⁵ = 10⁻¹⁴). Le piège courant : diviser 10⁻¹⁴ par la masse 0,16 au lieu de la concentration molaire donne 6,25·10⁻¹⁴ ; écrire 0,25·10⁻¹¹ sous la forme 2,5·10⁻¹¹ oublie de décaler l'exposant ; 4·10⁻¹¹ multiplie par 4 au lieu de diviser.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 0,24 L de chlorure d'hydrogène gazeux HCl, électrolyte fort, dans de l'eau pour obtenir 2,0 L de solution à 25 °C (volume molaire des gaz : V_M = 24 L·mol⁻¹). On écrit la molarité des ions hydroxyde sous la forme [OH⁻] = x·10⁻¹² mol·L⁻¹. Quelle est la valeur de x ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.05
+      },
+      "explanation": "n(HCl) = V / V_M = 0,24 / 24 = 0,01 mol, donc C = 0,01 / 2,0 = 5·10⁻³ mol·L⁻¹. L'ionisation de HCl est totale : [H₃O⁺] = C = 5·10⁻³ mol·L⁻¹. Alors [OH⁻] = 10⁻¹⁴ / (5·10⁻³) = 0,2·10⁻¹¹ = 2·10⁻¹² mol·L⁻¹, soit x = 2 ✓. Le piège courant : oublier de diviser par le volume de solution, ce qui donne [H₃O⁺] = 0,01 mol·L⁻¹ et x = 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution d'acide nitrique HNO₃ de concentration C = 2·10⁻² mol·L⁻¹ a, à 25 °C, une molarité en ions hydroxyde [OH⁻] = 5·10⁻¹³ mol·L⁻¹. Cocher toutes les conclusions exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[H₃O⁺] = 2·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "l'ionisation de HNO₃ dans l'eau est totale"
+        },
+        {
+          "id": "c",
+          "text": "[NO₃⁻] = 2·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "[H₃O⁺] = 2·10⁻¹² mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "l'ionisation de HNO₃ dans l'eau est partielle"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "[H₃O⁺] = 10⁻¹⁴ / (5·10⁻¹³) = 0,2·10⁻¹ = 2·10⁻² mol·L⁻¹ ✓, valeur égale à C : chaque molécule HNO₃ a cédé son proton, l'ionisation est totale ✓. L'équation HNO₃ + H₂O → H₃O⁺ + NO₃⁻ forme autant d'ions NO₃⁻ que d'ions H₃O⁺ : [NO₃⁻] = 2·10⁻² mol·L⁻¹ ✓. La valeur 2·10⁻¹² vient d'une erreur sur les exposants, et une ionisation partielle donnerait [H₃O⁺] < C.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On prélève 10 mL d'une solution d'acide chlorhydrique de concentration 10⁻² mol·L⁻¹ (ionisation totale de HCl) et on complète à 100 mL avec de l'eau pure, à 25 °C. Quelle est la molarité des ions OH⁻ dans la solution diluée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10⁻¹³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "10⁻¹² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "10⁻¹¹ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "10⁻³ mol·L⁻¹",
+          "misconceptionTag": "phys.eau.egalite-generalisee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dilution divise la concentration par 100 / 10 = 10 : C' = 10⁻³ mol·L⁻¹, et l'ionisation totale donne [H₃O⁺] = 10⁻³ mol·L⁻¹. Alors [OH⁻] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ mol·L⁻¹ ✓ : en diluant l'acide, [OH⁻] augmente (elle valait 10⁻¹² mol·L⁻¹ avant dilution). Le piège courant : diviser aussi [OH⁻] par 10, ce qui donne 10⁻¹³, ou garder la valeur d'avant la dilution ; [OH⁻] n'est pas non plus égale à [H₃O⁺].",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "matiere": "math",
+  "chapitre": "14-annales-sujets-types",
+  "questions_auditees": 36,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/02-sujet.json#7 : j'avais répondu « مبرهنة طالس » (graphie et terme du manuel) ; même réponse de fond que la clé « نظرية طاليس », mais le moteur la REFUSE — c'est le constat P1 ci-dessous, pas une erreur de ma part."
+  ],
+  "cours": {
+    "exactitude": "Tous les exemples et « vérifie » re-dérivés justes : 100 min et 5 min/point ; 75 min, 3,75 min/point, 6 × 3,75 = 22,5 ≈ 22 ; BC = 10 puis MN = 5 ; 5² + 12² = 13² ; f(4) = 10, f(x) = 13 ⟹ x = 5 ; f(3) = 16, antécédent de 26 = 5 ; 2x + 7 = 15 ⟹ 2x = 8, x = 4 ; 1,41² = 1,9881 ; table des valeurs remarquables exacte (sin 30° = cos 60° = 1/2, tan 45° = 1, cos 30° = sin 60° = √3/2, tan 60° = √3, tan 30° = √3/3).",
+    "teste_donc_enseigne": "ok par renvoi : le chapitre est un palier de révision ; chaque notion testée est enseignée dans un chapitre antérieur (displayOrder) — divisibilité en 15-numeration-et-calcul, symétries dans le repère en 12-repere-plan (tableau ligne 403), Thalès 08, Pythagore et trigonométrie 09, équations 04, systèmes 05, fonctions 06, moyenne 07.",
+    "clarte_pour_l_age": "ok — conseils de méthode concrets et chiffrés ; « جا / جتا » (abréviations du Machrek) mêlées à « sin / cos » et « جيب التمام » ailleurs dans le chapitre (P2).",
+    "fidelite_fiche": "P1 : la fiche (§4) pose que ce palier « n'introduit aucune notion hors programme », or il en mobilise trois : la trigonométrie (absente du manuel 9ème, fiche ch.11 « RÉPONSE DIRECTE … trigonométrie : NON »), les systèmes de deux équations (`05-systemes`, hors programme) et les fonctions affines (`06-fonctions-lineaires-affines`, hors programme) — dans le cours (§ استراتيجيّة المسألة الهندسيّة, § الحسابيّة والجبريّة) et dans 13 questions. Relevé dans hors_programme sans suppression ; à arbitrer avec le rangement de la section optionnelle."
+  },
+  "hors_programme": [
+    {
+      "partie": "trigonométrie — cours.md § 📐 استراتيجيّة المسألة الهندسيّة (توقيع « النسب المثلّثيّة », تذكرة القيم المشهورة) et § 🚫 (قلب النسبة المثلّثيّة)",
+      "questions": [
+        "quiz.json#6",
+        "exercices/02-sujet.json#3",
+        "exercices/02-sujet.json#7",
+        "exercices/03-defi.json#2",
+        "exercices/03-defi.json#7"
+      ],
+      "note": "Fiche ch.11 : aucune trigonométrie dans le manuel 9ème. Déjà inventorié dans trigonometrie-9eme.json sauf 03-defi.json#7 (réponse attendue « النسب المثلثية »), à y ajouter ; 02-sujet#7 n'en relève que par son explication."
+    },
+    {
+      "partie": "systèmes de deux équations à deux inconnues — cours.md § 🧮 (points 3 et 4 : « جملة »، « بالتعويض أو بالتأليف »)",
+      "questions": [
+        "exercices/01-sujet.json#4",
+        "exercices/01-sujet.json#5",
+        "exercices/01-sujet.json#6",
+        "exercices/02-sujet.json#4",
+        "exercices/02-sujet.json#5",
+        "exercices/03-defi.json#4",
+        "exercices/03-defi.json#5"
+      ],
+      "note": "Fiche ch.07 : « Les systèmes de deux équations … ni encadré, ni méthode, ni le mot جملة » ; 05-systemes hors programme. 03-defi#4-5 se résout aussi par une seule équation en s (f = 3s substitué), dans le programme ; les autres exigent la méthode des systèmes."
+    },
+    {
+      "partie": "fonctions affines — cours.md § 🧮 point 5 et exemple « دالّة، في الاتّجاهين »",
+      "questions": [
+        "quiz.json#7",
+        "exercices/03-defi.json#6"
+      ],
+      "note": "Fiche : `دالة`/`تآلفية` 0 occurrence sur 221 p. ; 06-fonctions-lineaires-affines hors programme. Les deux items se résolvent comme une substitution ou une équation du 1er degré (au programme), seul le vocabulaire « دالّة / صورة / سابقة » est hors programme."
+    }
+  ],
+  "constats": [
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue le distracteur « 4x² − 9 » à l'oubli du terme du milieu. Oublier le double produit donne 4x² + 9 (l'autre distracteur) ; 4x² − 9 vient de la confusion avec (a − b)(a + b) — ce que dit d'ailleurs le tag de l'option (math.alg.difference-carres-confondue).",
+      "preuve": "(2x − 3)² sans −2ab : (2x)² + 3² = 4x² + 9. (2x − 3)(2x + 3) = 4x² − 9. Développement juste : 4x² − 12x + 9 (clé).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "متطابقة شهيرة: (a − b)² = a² − 2ab + b² مع a = 2x وb = 3. إذن (2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9. الخطأ الشائع «4x² − 9»: نسيان الحدّ الأوسط −12x.",
+        "apres": "متطابقة شهيرة: (a − b)² = a² − 2ab + b² مع a = 2x وb = 3. إذن (2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9. الخطأ الشائع «4x² + 9»: نسيان الحدّ الأوسط −12x ؛ و«4x² − 9»: الخلط مع المتطابقة (a − b)(a + b) = a² − b²."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#6",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication donne pour « erreur » du distracteur 30° une valeur JUSTE (« cos 30° = √3/2 »), qui ne mène pas à 30° ; ce qui mène à 30° est la confusion sinus/cosinus (sin 30° = 1/2) — ce que dit le tag de l'option (math.geo.cosinus-sinus-confondus).",
+      "preuve": "cos x = 5/10 = 1/2 ⟹ x = 60°. cos 30° = √3/2 ≈ 0,866 ≠ 1/2 (vrai, donc rejette 30°) ; sin 30° = 1/2 : qui lit la table du sinus conclut 30°.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "نستعمل جيب التمام (المجاور على الوتر): cos x = AB/AC = 5/10 = 1/2. ومن القيم المشهورة cos 60° = 1/2، إذن x = 60°. الخطأ الشائع «30°»: استعمال cos 30° = √3/2.",
+        "apres": "نستعمل جيب التمام (المجاور على الوتر): cos x = AB/AC = 5/10 = 1/2. ومن القيم المشهورة cos 60° = 1/2، إذن x = 60°. الخطأ الشائع «30°»: الخلط بين الجيب وجيب التمام، لأنّ sin 30° = 1/2 بينما cos 30° = √3/2."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-sujet.json#3",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "Le distracteur 4/3 porte le tag math.geo.trigo-rapport-inverse, affiché à l'élève (« تعكس النسبة المثلّثية: في الجيب وجيب التمام يكون الوتر في المقام »). Inverser cos A donne 5/3 (option b, bien taguée), inverser sin A donne 5/4 ; 4/3 = BC/AB ne contient pas l'hypoténuse : c'est tan A, pris pour cos A.",
+      "preuve": "cos A = 9/15 = 3/5 ; 1/cos A = 15/9 = 5/3 ; sin A = 12/15 = 4/5, 1/sin A = 5/4 ; tan A = 12/9 = 4/3.",
+      "correction": {
+        "champ": "options.a.misconceptionTag",
+        "avant": "math.geo.trigo-rapport-inverse",
+        "apres": "(supprimer la clé misconceptionTag de l'option a)"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-sujet.json#7",
+      "gravite": "P1",
+      "categorie": "forme",
+      "constat": "La réponse dans les termes exacts du manuel, « مبرهنة طالس » (titre du ch.10 du manuel : « مبرهنة طالس وتطبيقاتها »), est REFUSÉE, ainsi que « طالس » et « نظرية طالس » : l'ensemble ne connaît que la graphie « طاليس ». Écart de terminologie qui touche aussi 08-thales (15 « طاليس », 0 « طالس » dans son cours) : signalé, sans réécriture des cours.",
+      "preuve": "withMorphologicalVariants : [\"طاليس\",\"مبرهنة طاليس\",\"نظرية طاليس المباشرة\",\"النظرية طاليس\"] + canonique « نظرية طاليس » ; « مبرهنة طالس », « طالس », « نظرية طالس » → REFUSE. Fiche ch.10 : « مبرهنة طالس في المثلث ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"طاليس\", \"مبرهنة طاليس\", \"نظرية طاليس المباشرة\"]",
+        "apres": "[\"طاليس\", \"مبرهنة طاليس\", \"نظرية طاليس المباشرة\", \"مبرهنة طالس\", \"نظرية طالس\", \"طالس\"]"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-sujet-divisibilite-et-repere.json#4",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Phrase de l'explication altérée : « وفاصلتاهما متقابلتان: √5 و −√2 مقابلها −√5 » — « −√2 » (l'ordonnée) s'est glissé à la place de « ومقابلها » ; telle quelle, la phrase dit que l'opposé de −√2 est −√5.",
+      "preuve": "Abscisses de P et Q : √5 et −√5 ; ordonnée commune −√2.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "للنقطتين نفس الترتيبة −√2، وفاصلتاهما متقابلتان: √5 و −√2 مقابلها −√5. والتناظر المحوري الذي يُبقي الترتيبة ويقلب الفاصلة هو التناظر بالنسبة إلى محور التراتيب، أي المستقيم (OJ). ولو كان التناظر بالنسبة إلى محور الفواصل (OI) لبقيت الفاصلة وانقلبت الترتيبة، فكانت صورة P هي النقطة (√5 ; √2). ولو كان بالنسبة إلى المبدأ O لانقلبت الإحداثيّتان معًا، فكانت الصورة (−√5 ; √2). الخطأ الشائع: مبادلة دورَي المحورين — (OI) هو محور الفواصل و(OJ) هو محور التراتيب، والمحور الذي يقلب الفاصلة هو العمودي عليها.",
+        "apres": "للنقطتين نفس الترتيبة −√2، وفاصلتاهما متقابلتان: √5 ومقابلها −√5. والتناظر المحوري الذي يُبقي الترتيبة ويقلب الفاصلة هو التناظر بالنسبة إلى محور التراتيب، أي المستقيم (OJ). ولو كان التناظر بالنسبة إلى محور الفواصل (OI) لبقيت الفاصلة وانقلبت الترتيبة، فكانت صورة P هي النقطة (√5 ; √2). ولو كان بالنسبة إلى المبدأ O لانقلبت الإحداثيّتان معًا، فكانت الصورة (−√5 ; √2). الخطأ الشائع: مبادلة دورَي المحورين — (OI) هو محور الفواصل و(OJ) هو محور التراتيب، والمحور الذي يقلب الفاصلة هو العمودي عليها."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/02-sujet.json#2",
+      "gravite": "P1",
+      "categorie": "explication-fausse",
+      "constat": "Trois tags d'erreur affichés à l'élève ne décrivent pas le distracteur (diagnostic non calculé, d'où P1) : 02-sujet#2 a « نعم، لأنّ M وN تقعان على الضلعين » porte « تقارن الأطوال أو فروقها بدل النسب » (aucune longueur n'est comparée) ; 02-sujet#6 d « x² + 25 » porte « تخلط بين فرق مربّعَين والمربّع » (x² + 25 vient de (x + 5)(x − 5) = x², oubli de −25 ; confondre avec (x − 5)² donnerait x² − 10x + 50) ; 04-sujet#3 b « 9 » porte « تضرب قاسمَين دون التأكّد من عدم اشتراكهما في عامل » (l'erreur, que l'explication nomme justement, est de passer de 3 à 9 avec un seul facteur 3).",
+      "preuve": "(x + 5)(x − 5) = x² − 25 ; (x − 5)² + 25 = x² − 10x + 50 ; 139425 ≡ 6 (mod 9) (script) : un seul facteur 3.",
+      "correction": [
+        {
+          "champ": "exercices/02-sujet.json#2 options.a.misconceptionTag",
+          "avant": "math.geo.thales-longueurs-au-lieu-de-rapports",
+          "apres": "(supprimer la clé)"
+        },
+        {
+          "champ": "exercices/02-sujet.json#6 options.d.misconceptionTag",
+          "avant": "math.alg.difference-carres-confondue",
+          "apres": "(supprimer la clé)"
+        },
+        {
+          "champ": "exercices/04-sujet-divisibilite-et-repere.json#3 options.b.misconceptionTag",
+          "avant": "math.num.divisibilite-composee-facteurs-non-premiers",
+          "apres": "(supprimer la clé)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "chapter.json",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le palier se veut sans notion hors programme (fiche §4) mais mobilise trigonométrie, systèmes et fonctions affines (voir hors_programme). Constat de cadrage, aucune suppression proposée (décision du propriétaire) ; à traiter avec le rangement de la section optionnelle.",
+      "preuve": "Fiche §4 (ligne du ch.14 et note « n'introduit aucune notion hors programme »), ch.07 (systèmes), ch.11 (trigonométrie : NON), §6.2 (06-fonctions : 0 occurrence).",
+      "correction": {
+        "champ": "(arbitrage du propriétaire)",
+        "avant": "—",
+        "apres": "—"
+      },
+      "suite": "reporté au propriétaire / session de rangement : trigonométrie, systèmes et fonctions affines dans le palier de révision (hors programme relevé)"
+    },
+    {
+      "lieu": "cours.md § 📐 استراتيجيّة المسألة الهندسيّة",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« جا / جتا » (abréviations du Machrek) en trois endroits, alors que le reste du chapitre écrit « sin / cos » et « جيب التمام » ; l'élève tunisien lit sin / cos.",
+      "preuve": "cours.md l.111 et l.187 ; resume.md l.9 ; quiz#6 et 02-sujet#3 : « جيب التمام », « cos », « sin ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "   وهي جا لأنّ [BC] مقابل و [AC] وتر.",
+          "apres": "   وهي الجيب sin لأنّ [BC] مقابل و [AC] وتر."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **قلب النسبة المثلّثيّة** (جا مكان جتا): راجِع «المقابل/الوتر» مقابل «المجاور/الوتر».",
+          "apres": "- **قلب النسبة المثلّثيّة** (sin مكان cos): راجِع «المقابل/الوتر» مقابل «المجاور/الوتر»."
+        },
+        {
+          "champ": "resume.md",
+          "avant": "قلب جا وجتا",
+          "apres": "قلب sin و cos"
+        }
+      ]
+    },
+    {
+      "lieu": "quiz.json#1",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication nomme comme erreur courante (−2 + 3) × (−4), qui donne −4 — absent des options (−14, −20, −10, 4) : aucun distracteur n'encode l'erreur nommée.",
+      "preuve": "(−2 + 3) × (−4) = −4 ; options : −14 (clé), −20, −10, 4.",
+      "correction": {
+        "champ": "options.d.text",
+        "avant": "4",
+        "apres": "−4"
+      }
+    },
+    {
+      "lieu": "exercices/02-sujet.json#1",
+      "gravite": "P2",
+      "categorie": "forme",
+      "constat": "La clé est la seule option qui porte un calcul justificatif chiffré « (أي 225 = 81 + 144) » : indice de forme.",
+      "preuve": "Options b, c, d sans calcul numérique.",
+      "correction": {
+        "champ": "options.a.text",
+        "avant": "قائم في B لأنّ AC² = AB² + BC² (أي 225 = 81 + 144)",
+        "apres": "قائم في B لأنّ AC² = AB² + BC²"
+      }
+    }
+  ],
+  "verdict": "Clés toutes justes (36/36 au fond, énumérations vérifiées au script) et cours exact ; à corriger : deux explications du quiz qui attribuent un distracteur à un calcul qui ne le donne pas (dont une présente une valeur juste comme l'erreur), un tag de rapport trigonométrique faux, la graphie officielle « مبرهنة طالس » refusée, et une phrase altérée ; le palier mobilise trois notions hors programme (trigonométrie, systèmes, fonctions affines)."
+}

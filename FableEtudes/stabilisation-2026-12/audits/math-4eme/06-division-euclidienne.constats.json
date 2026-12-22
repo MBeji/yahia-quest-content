@@ -1,0 +1,121 @@
+{
+  "matiere": "math-4eme",
+  "chapitre": "06-division-euclidienne",
+  "questions_auditees": 51,
+  "desaccords": 0,
+  "desaccords_leves": [],
+  "cours": {
+    "exactitude": "ok : 12 ÷ 3, 13 ÷ 4, 75 ÷ 5, 98 ÷ 4 et 30 ÷ 4 re-dérivés justes, reste < diviseur vérifié partout ; les deux figures sont vraies (4 × 3 + 1 = 13 ; 1 < 4 et 5 ≥ 4)",
+    "teste_donc_enseigne": "la division posée quand le premier chiffre est plus petit que le diviseur, et sur 3-4 chiffres, n'est pas enseignée (P1) ; l'encadrement entre deux multiples est seulement supposé (P2)",
+    "clarte_pour_l_age": "ok ; la terminologie officielle (القاسم, مستوفاة) manque",
+    "fidelite_fiche": "périmètre conforme (diviseur à un chiffre, divisions exactes et avec reste, dividende ≤ 4 chiffres) ; termes et méthodes officielles en partie absents"
+  },
+  "constats": [
+    {
+      "lieu": "exercices/07-hisab-dhihni.json#8",
+      "gravite": "P0",
+      "categorie": "explication-fausse",
+      "constat": "L'explication attribue le distracteur 5 à « قَسَمَ الْأَرْقَامَ غَيْرَ الصِّفْرِيَّةِ وَنَسِيَ الْأَصْفَارَ كُلَّهَا ». Le seul chiffre non nul de 3000 est 3, et 3 ÷ 6 ne donne pas 5 (en 4ᵉ, 3 ÷ 6 est même impossible). On obtient 5 en calculant 30 ÷ 6 (30 centaines) puis en oubliant que ce sont des centaines, donc en perdant les deux zéros. Le calcul qu'on prête à l'élève ne donne pas le distracteur (règle de la vague 2 : P0).",
+      "preuve": "3000 ÷ 6 = 500 (divmod(3000,6) = (500,0)). Chiffres non nuls de 3000 : {3} ; 3 ÷ 6 → quotient 0, reste 3 ≠ 5. 30 ÷ 6 = 5 : on retrouve 5 en divisant 30 centaines par 6 puis en oubliant le rang (les deux zéros de 500).",
+      "correction": {
+        "champ": "explanation",
+        "avant": "3000 هِيَ 30 مِئَةً. نَقْسِمُ الْمِئَاتِ: 30 ÷ 6 = 5، فَنَجِدُ 5 مِئَاتٍ أَيْ 500. نَتَحَقَّقُ: 6 × 500 = 3000. مَنْ يَكْتُبُ 50 أَضَاعَ صِفْرًا، وَمَنْ يَكْتُبُ 5000 أَضَافَ صِفْرًا، وَمَنْ يَكْتُبُ 5 قَسَمَ الْأَرْقَامَ غَيْرَ الصِّفْرِيَّةِ وَنَسِيَ الْأَصْفَارَ كُلَّهَا.",
+        "apres": "3000 هِيَ 30 مِئَةً. نَقْسِمُ الْمِئَاتِ: 30 ÷ 6 = 5، فَنَجِدُ 5 مِئَاتٍ أَيْ 500. نَتَحَقَّقُ: 6 × 500 = 3000. مَنْ يَكْتُبُ 50 أَضَاعَ صِفْرًا، وَمَنْ يَكْتُبُ 5000 أَضَافَ صِفْرًا، وَمَنْ يَكْتُبُ 5 قَسَمَ 30 ÷ 6 = 5 وَنَسِيَ أَنَّهَا مِئَاتٌ، فَأَضَاعَ الصِّفْرَيْنِ."
+      },
+      "arbitrage": "confirmé par la session : 3 ÷ 6 ne donne pas 5 ; 30 ÷ 6 = 5",
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🛡️ الْقِسْمَةُ الْمَنْصُوبَةُ عَلَى عَدَدٍ ذِي رَقْمٍ وَاحِدٍ",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "Le cours ne montre la division posée que sur deux dividendes à 2 chiffres dont le premier chiffre est ≥ au diviseur (75 ÷ 5, 98 ÷ 4). Les missions demandent pourtant le cas où le premier chiffre est plus petit que le diviseur, et où l'on prend alors deux chiffres d'un coup : 125 ÷ 4 (04-defi#2, « 12 ÷ 4 »), 365 ÷ 5 (04-defi#6, « 3 ÷ 5 لَا يُمْكِنُ فَنَأْخُذُ 36 »), 100 ÷ 8 (05-entrainement#5, « 10 ÷ 8 »). Elles demandent aussi des dividendes à 3 et 4 chiffres (7488 ÷ 6). Cette étape n'est enseignée nulle part. Proposition : ajouter un troisième exemple résolu, sans titre ##.",
+      "preuve": "divmod(365,5) = (73,0) : 3 < 5, donc on commence par 36 ÷ 5 = 7, reste 1 ; on descend le 5 → 15 ÷ 5 = 3, reste 0. cours.md l.57-71 : seuls 75 ÷ 5 et 98 ÷ 4.",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "إِذَنْ 98 ÷ 4 = 24 وَالْبَاقِي 2. نَتَحَقَّقُ: (4 × 24) + 2 = 96 + 2 = 98 ✓.",
+        "apres": "إِذَنْ 98 ÷ 4 = 24 وَالْبَاقِي 2. نَتَحَقَّقُ: (4 × 24) + 2 = 96 + 2 = 98 ✓.\n\n**وَإِذَا كَانَ الرَّقْمُ الْأَوَّلُ أَصْغَرَ مِنَ الْمَقْسُومِ عَلَيْهِ**، نَأْخُذُ رَقْمَيْنِ مَعًا. مِثَالٌ: 365 ÷ 5. الرَّقْمُ 3 أَصْغَرُ مِنْ 5، فَنَأْخُذُ 36: 36 ÷ 5 يُعْطِي 7، وَالْبَاقِي 36 − 35 = 1. نُنَزِّلُ 5 فَنَحْصُلُ عَلَى 15، وَ 15 ÷ 5 يُعْطِي 3، وَالْبَاقِي 0. إِذَنْ 365 ÷ 5 = 73 وَالْبَاقِي 0. نَتَحَقَّقُ: 5 × 73 = 365 ✓."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § 🧮 مُصْطَلَحَاتُ الْقِسْمَةِ",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Terminologie des manuels tunisiens : la fiche (guide §12 p.65-73) donne « القاسم (المقسوم عليه) » et « قسمة مستوفاة / غير مستوفاة ». Le cours n'emploie jamais « الْقَاسِمُ », « مُسْتَوْفَاةٌ » ni « غَيْرُ مُسْتَوْفَاةٍ » : un élève qui lit ces mots dans son manuel ou dans une évaluation ne les reconnaîtra pas. Il suffit d'ajouter les termes officiels entre parenthèses, sans rien retirer.",
+      "preuve": "content/programmes-officiels/programme/4eme-base/maths.md l.58-61 (vocabulaire officiel).",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "| **الْمَقْسُومُ عَلَيْهِ** | عَدَدُ الْمَجْمُوعَاتِ (أَوْ نَصِيبُ الْمَجْمُوعَةِ)     | 4         |",
+          "apres": "| **الْمَقْسُومُ عَلَيْهِ** (الْقَاسِمُ) | عَدَدُ الْمَجْمُوعَاتِ (أَوْ نَصِيبُ الْمَجْمُوعَةِ)     | 4         |"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **قِسْمَةٌ تَامَّةٌ:** الْبَاقِي = 0، أَيْ أَنَّ التَّوْزِيعَ تَمَّ بِالْكَامِلِ دُونَ فَائِضٍ. مِثْلُ 12 ÷ 3 = 4 (الْبَاقِي 0). نَقُولُ إِنَّ 12 **مُضَاعَفٌ** لِلْعَدَدِ 3.",
+          "apres": "- **قِسْمَةٌ تَامَّةٌ (مُسْتَوْفَاةٌ):** الْبَاقِي = 0، أَيْ أَنَّ التَّوْزِيعَ تَمَّ بِالْكَامِلِ دُونَ فَائِضٍ. مِثْلُ 12 ÷ 3 = 4 (الْبَاقِي 0). نَقُولُ إِنَّ 12 **مُضَاعَفٌ** لِلْعَدَدِ 3."
+        },
+        {
+          "champ": "cours.md",
+          "avant": "- **قِسْمَةٌ بِبَاقٍ:** الْبَاقِي ≠ 0، أَيْ يَتَبَقَّى فَائِضٌ لَا يَكْفِي لِتَوْزِيعٍ جَدِيدٍ. مِثْلُ 13 ÷ 4 = 3 وَالْبَاقِي 1.",
+          "apres": "- **قِسْمَةٌ بِبَاقٍ (غَيْرُ مُسْتَوْفَاةٍ):** الْبَاقِي ≠ 0، أَيْ يَتَبَقَّى فَائِضٌ لَا يَكْفِي لِتَوْزِيعٍ جَدِيدٍ. مِثْلُ 13 ÷ 4 = 3 وَالْبَاقِي 1."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#1",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« عَلَى 2 طِفْلَيْنِ » dans l'énoncé : le duel porte déjà le nombre deux, et le chiffre 2 placé devant le duel est une redondance fautive (on écrit « عَلَى طِفْلَيْنِ »). La même faute revient dans deux explications : « 2 مِئَتَيْنِ » (07-hisab-dhihni#3) et « 2 بَيْضَتَانِ » (04-defi#3).",
+      "preuve": "Règle du nombre en arabe : le duel n'est pas précédé de « اثنان / 2 » ; cf. quiz#1 du même chapitre, juste : « عَلَى صُنْدُوقَيْنِ ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "نُوَزِّعُ 8 تُفَّاحَاتٍ عَلَى 2 طِفْلَيْنِ بِالتَّسَاوِي. كَمْ تُفَّاحَةً لِكُلِّ طِفْلٍ؟",
+          "apres": "نُوَزِّعُ 8 تُفَّاحَاتٍ عَلَى طِفْلَيْنِ بِالتَّسَاوِي. كَمْ تُفَّاحَةً لِكُلِّ طِفْلٍ؟"
+        },
+        {
+          "champ": "exercices/07-hisab-dhihni.json#3 explanation",
+          "avant": "600 هِيَ 6 مِئَاتٍ. نَقْسِمُ الْمِئَاتِ: 6 ÷ 3 = 2، فَنَجِدُ 2 مِئَتَيْنِ أَيْ 200. نَتَحَقَّقُ: 3 × 200 = 600.",
+          "apres": "600 هِيَ 6 مِئَاتٍ. نَقْسِمُ الْمِئَاتِ: 6 ÷ 3 = 2، فَنَجِدُ مِئَتَيْنِ أَيْ 200. نَتَحَقَّقُ: 3 × 200 = 600."
+        },
+        {
+          "champ": "exercices/04-defi.json#3 explanation",
+          "avant": "تَجْمِيعٌ: 50 ÷ 6 = 8 وَالْبَاقِي 2 لِأَنَّ (6 × 8) + 2 = 50. يَمْلَأُ 8 عُلَبٍ كَامِلَةٍ وَتَبْقَى 2 بَيْضَتَانِ لَا تَكْفِيَانِ لِعُلْبَةٍ جَدِيدَةٍ.",
+          "apres": "تَجْمِيعٌ: 50 ÷ 6 = 8 وَالْبَاقِي 2 لِأَنَّ (6 × 8) + 2 = 50. يَمْلَأُ 8 عُلَبٍ كَامِلَةٍ وَتَبْقَى بَيْضَتَانِ لَا تَكْفِيَانِ لِعُلْبَةٍ جَدِيدَةٍ."
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/04-defi.json#6",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« 36 ÷ 5 = 7 ب 1 » et « 15 ÷ 5 = 3 ب 0 » : l'abréviation « ب » pour الباقي n'est définie nulle part, et un enfant de 9 ans ne la décode pas. Écrire « وَالْبَاقِي 1 », « وَالْبَاقِي 0 ».",
+      "preuve": "cours.md : aucune abréviation de الباقي.",
+      "correction": {
+        "champ": "explanation",
+        "avant": "مَنْصُوبًا: 3 ÷ 5 لَا يُمْكِنُ فَنَأْخُذُ 36 ÷ 5 = 7 ب 1، نُنَزِّلُ 5 فَنَحْصُلُ 15، وَ 15 ÷ 5 = 3 ب 0. الْخَارِجُ 73 وَالْبَاقِي 0. نَتَحَقَّقُ: 5 × 73 = 365 ✓. الْخَطَأُ الشَّائِعُ «الْبَاقِي 10» أَوْ 5: كِلَاهُمَا لَيْسَ أَصْغَرَ مِنْ 5.",
+        "apres": "مَنْصُوبًا: 3 ÷ 5 لَا يُمْكِنُ فَنَأْخُذُ 36 ÷ 5 = 7 وَالْبَاقِي 1، نُنَزِّلُ 5 فَنَحْصُلُ 15، وَ 15 ÷ 5 = 3 وَالْبَاقِي 0. الْخَارِجُ 73 وَالْبَاقِي 0. نَتَحَقَّقُ: 5 × 73 = 365 ✓. الْخَطَأُ الشَّائِعُ «الْبَاقِي 10» أَوْ 5: كِلَاهُمَا لَيْسَ أَصْغَرَ مِنْ 5."
+      }
+    },
+    {
+      "lieu": "cours.md § 🏰 مَا مَعْنَى الْقِسْمَةِ؟",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« الْقِسْمَةُ إِذَنْ هِيَ الْبَحْثُ عَنِ الْعَدَدِ الَّذِي إِذَا ضَرَبْنَاهُ فِي الْمَقْسُومِ عَلَيْهِ أَعْطَانَا الْمَقْسُومَ » n'est vrai que pour une division exacte. Pour 13 ÷ 4 (l'exemple de la section suivante), aucun entier multiplié par 4 ne donne 13. Préciser « فِي الْقِسْمَةِ التَّامَّةِ » ou renvoyer à la relation fondamentale. Dans le § 🛡️ (l.73), l dit aussi « إِنْ كَانَ أَكْبَرَ » là où il faut « أَكْبَرَ أَوْ مُسَاوِيًا » (un reste partiel égal au diviseur est lui aussi une erreur, cf. l.45).",
+      "preuve": "13 = 4 × 3 + 1, et 13 n'est pas un multiple de 4.",
+      "correction": null
+    },
+    {
+      "lieu": "cours.md",
+      "gravite": "P2",
+      "categorie": "hors-programme",
+      "constat": "Fidélité à la fiche (guide p.66-71) : la méthode officielle « حَصْرُ الْمَقْسُومِ بَيْنَ مُضَاعَفَيْنِ مُتَتَالِيَيْنِ لِلْقَاسِمِ » (24 < 25 < 28) et l'écriture horizontale « a : b » ne figurent pas dans le cours. Le cours écrit ÷, alors que l'explication de 06-hisab-dhihni#5 emploie l'encadrement (35 < 38 < 40) sans qu'il ait été enseigné. La « الطَّرْحُ الْمُتَتَالِي » est absente elle aussi.",
+      "preuve": "maths.md l.59-60.",
+      "correction": null
+    }
+  ],
+  "verdict": "Les clés sont justes (51/51) et chaque énoncé respecte reste < diviseur et dividende = diviseur × quotient + reste. Un P0 : le diagnostic du distracteur 5 de 3000 ÷ 6 invoque un calcul qui ne le donne pas. Trois P1 : l'étape « premier chiffre plus petit que le diviseur » n'est pas enseignée, la terminologie officielle manque, et le duel « 2 طفلين » est fautif."
+}

@@ -1,0 +1,187 @@
+{
+  "title": "⭐⭐ Révision (type examen) : des solutés aux ions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Une masse m d'un électrolyte fort est dissoute de façon à obtenir un volume V de solution. Remettre dans l'ordre les étapes qui donnent la molarité d'un de ses ions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer la masse molaire M du soluté à partir de sa formule"
+        },
+        {
+          "id": "b",
+          "text": "Calculer la quantité de soluté dissoute n = m / M"
+        },
+        {
+          "id": "c",
+          "text": "Calculer la concentration du soluté C = n / V, V en litres"
+        },
+        {
+          "id": "d",
+          "text": "Multiplier C par le coefficient de l'ion dans l'équation de dissociation"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La quantité n = m / M exige la masse molaire, qu'on calcule donc d'abord. La concentration C = n / V exige n. Enfin la molarité de l'ion se déduit de C par son coefficient, [i] = k × C, puisque l'électrolyte fort est totalement dissocié : chaque étape utilise le résultat de la précédente.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque description au mot qui lui correspond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Ion qui migre vers l'électrode reliée au pôle −"
+        },
+        {
+          "id": "l2",
+          "text": "Ion qui migre vers l'électrode reliée au pôle +"
+        },
+        {
+          "id": "l3",
+          "text": "Électrode reliée au pôle − du générateur"
+        },
+        {
+          "id": "l4",
+          "text": "Électrode reliée au pôle + du générateur"
+        },
+        {
+          "id": "r1",
+          "text": "cation"
+        },
+        {
+          "id": "r2",
+          "text": "anion"
+        },
+        {
+          "id": "r3",
+          "text": "cathode"
+        },
+        {
+          "id": "r4",
+          "text": "anode"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La cathode est l'électrode reliée au pôle − ; elle attire les ions positifs, les cations. L'anode est reliée au pôle + ; elle attire les ions négatifs, les anions. Des charges de signes opposés s'attirent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de sulfate de cuivre (II) anhydre CuSO₄ est notée « CuSO₄ 0,2 M ». Quelle est sa concentration massique, en g·L⁻¹ ? Données : M(Cu) = 63,5 ; M(S) = 32 ; M(O) = 16 g·mol⁻¹.",
+      "answerKey": {
+        "value": 31.9,
+        "tolerance": 0.1,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "« 0,2 M » signifie C = 0,2 mol·L⁻¹. M(CuSO₄) = 63,5 + 32 + 4 × 16 = 159,5 g·mol⁻¹, donc Cm = C × M = 0,2 × 159,5 = 31,9 g·L⁻¹ ✓. Le piège : lire 0,2 comme des grammes par litre, alors que c'est une concentration molaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Valeurs d'illustration : dans le même montage, une solution (A) de nitrate de potassium KNO₃ à 0,001 mol·L⁻¹ donne 1 mA et une solution (B) d'acide éthanoïque à 0,1 mol·L⁻¹ donne 5 mA. Un élève en conclut que l'acide éthanoïque est un électrolyte plus fort que KNO₃. Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a raison : la solution (B) conduit le mieux, c'est donc son soluté qui est le plus fort",
+          "misconceptionTag": "phys.elyt.force-comparee-concentrations-differentes"
+        },
+        {
+          "id": "b",
+          "text": "Il a tort : KNO₃ ne conduit pas mieux que l'eau pure, ce n'est pas un électrolyte"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut pas conclure : il faudrait comparer des solutions de même volume"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas conclure : il faudrait comparer des solutions de même concentration"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La solution (B) est cent fois plus concentrée que la solution (A) : elle peut contenir plus d'ions même si son soluté s'ionise peu. On ne compare la force de deux électrolytes qu'à concentration égale ✓. Le volume ne joue pas, et KNO₃ est bien un électrolyte : sa solution conduit mieux que l'eau pure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On ajoute 400 mL d'eau à 100 mL d'une solution de chlorure de sodium à 0,5 mol·L⁻¹. Quelle est la molarité des ions Na⁺ dans la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,1 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,125 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "c",
+          "text": "0,5 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "2,5 mol·L⁻¹",
+          "misconceptionTag": "phys.qm.dilution-concentration-multipliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'eau n'apporte aucun ion : n(Na⁺) = 0,5 × 0,1 = 0,05 mol, dans un volume final de 100 + 400 = 500 mL = 0,5 L. Donc [Na⁺] = 0,05 / 0,5 = 0,1 mol·L⁻¹ ✓. Diviser par les 400 mL d'eau ajoutés donne 0,125 ; garder 0,5 ignore la dilution, et 2,5 multiplie au lieu de diviser.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment qualifie-t-on un électrolyte dont l'ionisation dans l'eau n'est que partielle, sa solution gardant des molécules non ionisées ?",
+      "answerKey": {
+        "text": "électrolyte faible"
+      },
+      "acceptedAnswers": [
+        "faible",
+        "un électrolyte faible"
+      ],
+      "expectedMistakes": [
+        {
+          "text": "électrolyte fort",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "text": "fort",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        }
+      ],
+      "explanation": "Une ionisation partielle s'écrit avec la double flèche, AB ⇄ A⁺ + B⁻ : c'est le cas de l'acide éthanoïque, CH₃COOH + H₂O ⇄ H₃O⁺ + CH₃COO⁻, dont la solution garde des molécules CH₃COOH. Un électrolyte fort, au contraire, s'ionise totalement et ne laisse aucune entité AB.",
+      "difficulty": 2
+    }
+  ]
+}

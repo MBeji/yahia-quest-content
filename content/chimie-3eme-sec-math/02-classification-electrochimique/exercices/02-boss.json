@@ -1,0 +1,161 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le tribunal des lames",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Trois métaux X, Y et Z sont testés. Avec l'acide chlorhydrique dilué, Z dégage du dihydrogène mais Y, même décapé, n'en dégage pas. Une lame de X se couvre de Z dans une solution d'ions de Z. Ranger X, Y, Z et H₂ du plus réducteur au moins réducteur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂"
+        },
+        {
+          "id": "b",
+          "text": "Y"
+        },
+        {
+          "id": "c",
+          "text": "X"
+        },
+        {
+          "id": "d",
+          "text": "Z"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Z dégage H₂ : Z est avant H₂. Y n'en dégage pas : Y est après H₂. X réduit les ions de Z : X est avant Z. D'où X, Z, H₂, Y.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une lame de fer est plongée dans une solution contenant à la fois des ions Mg²⁺, Zn²⁺, Cu²⁺ et Ag⁺. Cocher tous les métaux qui peuvent se déposer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "b",
+          "text": "Le zinc"
+        },
+        {
+          "id": "c",
+          "text": "L'argent"
+        },
+        {
+          "id": "d",
+          "text": "Le magnésium"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le fer réduit les ions des métaux placés après lui : Cu²⁺ et Ag⁺. Le magnésium et le zinc sont avant le fer, leurs ions restent en solution.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lame d'un métal inconnu décolore une solution de sulfate de cuivre et se couvre d'un dépôt rouge. À la soude, la solution finale donne un précipité vert. Quelle entité a été le réducteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le métal cuivre"
+        },
+        {
+          "id": "b",
+          "text": "L'ion Fe²⁺",
+          "misconceptionTag": "phys.clas.reducteur-confondu-avec-ion"
+        },
+        {
+          "id": "c",
+          "text": "L'ion Cu²⁺",
+          "misconceptionTag": "phys.clas.reducteur-confondu-avec-ion"
+        },
+        {
+          "id": "d",
+          "text": "Le métal fer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le précipité vert, Fe(OH)₂, révèle des ions Fe²⁺ : la lame était en fer. Fe (sd) + Cu²⁺ → Fe²⁺ + Cu (sd) : le fer cède les électrons, c'est le réducteur. Cu²⁺ est l'oxydant ; Fe²⁺ et Cu sont les produits.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux lames de zinc réduisent chacune 0,040 mol de cations : la première des ions Cu²⁺, la seconde des ions Ag⁺. Tout le métal formé reste sur les lames. Comment leurs masses évoluent-elles ? M(Zn) = 65,4 g·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹ ; M(Ag) = 108 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La première diminue, la seconde augmente"
+        },
+        {
+          "id": "b",
+          "text": "La première augmente, la seconde diminue"
+        },
+        {
+          "id": "c",
+          "text": "Les deux augmentent",
+          "misconceptionTag": "phys.clas.variation-masse-lame-mal-comptee"
+        },
+        {
+          "id": "d",
+          "text": "Les deux diminuent",
+          "misconceptionTag": "phys.clas.variation-masse-lame-mal-comptee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Première : 0,040 × 63,5 − 0,040 × 65,4 = −0,08 g. Seconde : Zn (sd) + 2 Ag⁺ → Zn²⁺ + 2 Ag (sd), donc 0,040 × 108 − 0,020 × 65,4 = +3,01 g. Ne compter que le dépôt fait croire à deux gains ; ne compter que le zinc parti, à deux pertes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On verse 2,7 g de poudre d'aluminium dans 120 mL de sulfate de cuivre à 0,50 mol·L⁻¹. Après réaction totale, quelle masse de solide (métaux mélangés), en g, recueille-t-on (au centième) ? M(Al) = 27 g·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 5.43,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "n(Al) = 0,10 mol ; n(Cu²⁺) = 0,060 mol. 2 Al (sd) + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu (sd) : pour tout le cuivre il faut 0,040 mol d'Al, donc Cu²⁺ limite. Restent 0,060 mol d'Al, soit 1,62 g, plus 0,060 × 63,5 = 3,81 g de cuivre : 5,43 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alliage de fer et de cuivre est traité par un excès d'acide sulfurique dilué. On filtre, puis on verse de la soude dans le filtrat jusqu'à obtenir un précipité. Quel résultat attend-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun résidu sur le filtre, précipités vert et bleu",
+          "misconceptionTag": "phys.clas.tout-metal-attaque-par-acide"
+        },
+        {
+          "id": "b",
+          "text": "Résidu de fer sur le filtre, précipité bleu",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        },
+        {
+          "id": "c",
+          "text": "Résidu de cuivre sur le filtre, précipité bleu"
+        },
+        {
+          "id": "d",
+          "text": "Résidu de cuivre sur le filtre, précipité vert"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seul le fer, avant H₂, est attaqué : Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O. Le cuivre reste sur le filtre. La soude neutralise d'abord l'acide restant, puis précipite Fe²⁺ en Fe(OH)₂ vert.",
+      "difficulty": 3
+    }
+  ]
+}

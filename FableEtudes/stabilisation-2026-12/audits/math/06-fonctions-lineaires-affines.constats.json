@@ -1,0 +1,250 @@
+{
+  "matiere": "math",
+  "chapitre": "06-fonctions-lineaires-affines",
+  "questions_auditees": 47,
+  "desaccords": 1,
+  "desaccords_leves": [
+    "exercices/04-defi.json#7 : j'avais écrit « سابقة » ; la canonique est « السابقة » et le moteur (free-answer.ts, expandArabic) accepte la forme sans article. Désaccord de forme, aucun constat."
+  ],
+  "cours": {
+    "exactitude": "un P0 — la « حالة حدّية » « إذا كان a سالبًا فالصور سالبة » est fausse (f(−3) = 6 pour f(x) = −2x) et contredite par le chapitre lui-même (06-defi-concours#1 : f(−6) = 15). Tout le reste re-dérivé juste : tableau 1/2/5 → 3/6/15, antécédent de 12 = 4, robinet f(7) = 28 et 30/4 = 7,5 ; taxi f(10) = 10 et 0,8x + 2 = 6 → 5 ; salle de sport 39 et 5 ; 2x + 1 → (0 ; 1), (1 ; 3) ; g(x) = −x + 4 → (0 ; 4), (1 ; 3), décroissante ; 3x − 2 : f(4) = 10, antécédent de 7 = 3, de 0 = 2/3 ; 5x + 3 : f(−2) = −7, antécédent de 18 = 3 ; A(1 ; 3), B(3 ; 9) → 3x ; piège somme (12/4 = 3 par hasard, 16/4 = 4 ≠ 3) ; C(0 ; 4), D(2 ; 10) → 3x + 4 ; intersections (3 ; 3) et (3 ; 7). Figure : droite « خطية » passant par O(44 ; 150), droite « تآلفية » coupant l'axe des ordonnées en b > 0 (44 ; 108), pentes positives, étiquettes à leur place ; pas de graduations (figure qualitative, cohérente avec sa légende).",
+    "teste_donc_enseigne": "partiel — le terme canonique de 02-boss#7 « الترتيبة عند المبدأ » n'est jamais enseigné (le cours dit « القطع (مع محور التراتيب) ») et la réponse courte enseignée « القطع » est refusée (P1). Les missions emploient aussi « المعامل الزاوي », « أفصول », « الترتيب في المبدأ », jamais introduits (P2). Tout le reste (images, antécédents, coefficient par deux points, parallélisme, intersection, sens de variation) est enseigné.",
+    "clarte_pour_l_age": "ok — sections au patron, ancrages concrets (taxi, salle de sport), adaptées à 14-15 ans ; l'ancrage de la section graphique annonce deux offres téléphoniques que la figure ne montre pas (P2).",
+    "fidelite_fiche": "hors programme — la fiche (programme/9eme-base/maths.md §6.2-6.3, l.3086, 8344) établit que fonctions linéaires et affines sont absentes du manuel CNP de 9ème ; le chapitre l'annonce lui-même (chapter.json « خارج البرنامج الرسمي », décision du 2026-08-17). Signalé une fois (P1), sans proposition de suppression."
+  },
+  "constats": [
+    {
+      "lieu": "cours.md § 🏰 الدالة الخطية — حين يكون الثمن متناسبًا مع الكمية",
+      "gravite": "P0",
+      "categorie": "cours-faux",
+      "constat": "Règle fausse dans un bloc ::: propriete : « حالة حدّية مفيدة: إذا كان a سالبًا فالصور سالبة ». Avec a < 0, l'image d'un x NÉGATIF est POSITIVE ; seule l'image d'un x positif est négative. La règle, prise à la lettre, est contredite par le chapitre lui-même (06-defi-concours#1 : f linéaire de coefficient −2,5, f(−6) = 15).",
+      "preuve": "f(x) = −2x : f(3) = −6 < 0 mais f(−3) = (−2) × (−3) = 6 > 0. 06-defi-concours#1 : a = −10/4 = −2,5 ; f(−6) = −2,5 × (−6) = 15 > 0 (clé du corpus).",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "حالة حدّية مفيدة: إذا كان a سالبًا فالصور سالبة، مثل f(x) = −2x حيث f(3) = −6.",
+        "apres": "حالة حدّية مفيدة: إذا كان a سالبًا فصورة كلّ عدد موجب سالبة وصورة كلّ عدد سالب موجبة، مثل f(x) = −2x حيث f(3) = −6 و f(−3) = 6."
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "chapter.json",
+      "gravite": "P1",
+      "categorie": "hors-programme",
+      "constat": "Le chapitre entier (fonctions linéaires et affines) est hors du programme officiel de 9ème : absent du manuel CNP 102905. Le chapitre le déclare déjà (description + domain « خارج البرنامج الرسمي », maintien décidé le 2026-08-17).",
+      "preuve": "content/programmes-officiels/programme/9eme-base/maths.md l.3086 et l.8344 (« ⛔ … fonctions linéaires / affines »), §6.2-6.3.",
+      "correction": {
+        "champ": "aucun",
+        "avant": "",
+        "apres": "Aucune correction proposée (pas de suppression de périmètre) : décision de maintien à réexaminer par le propriétaire, déjà tracée dans chapter.json sources[]."
+      },
+      "suite": "reporté au propriétaire : chapitre entier hors programme de 9ᵉ (déclaré, maintenu par décision provisoire du 2026-08-17) — même point que la trigonométrie et le chapitre 10 ; rien retiré."
+    },
+    {
+      "lieu": "exercices/02-boss.json#7",
+      "gravite": "P1",
+      "categorie": "non-enseigne",
+      "constat": "La canonique « الترتيبة عند المبدأ » n'est enseignée nulle part : le cours nomme b « القطع مع محور التراتيب » puis « القطع » partout (définition, propriété, méthodes, résumé). Un élève qui répond le terme du cours, « القطع » (ou « القطع b »), est compté faux : seules « القطع مع محور التراتيب » et des formes en « ترتيبة » sont acceptées. Le terme tunisien « الترتيبة عند المبدأ » mérite d'être enseigné, en glose de la définition.",
+      "preuve": "grep « ترتيبة عند المبدأ » dans cours.md et resume.md : 0 occurrence. acceptedAnswers : [\"الترتيبة في المبدأ\", \"ترتيبة المبدأ\", \"القطع مع محور التراتيب\"] ; expandArabic n'ajoute que des variantes d'article, pas « القطع » seul.",
+      "correction": [
+        {
+          "champ": "acceptedAnswers",
+          "avant": "[\"الترتيبة في المبدأ\", \"ترتيبة المبدأ\", \"القطع مع محور التراتيب\"]",
+          "apres": "[\"الترتيبة في المبدأ\", \"ترتيبة المبدأ\", \"القطع مع محور التراتيب\", \"القطع\", \"القطع b\"]"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "**معامل التوجيه** (coefficient directeur) و b يُسمّى **القطع مع محور التراتيب**. نكتبها:",
+          "apres": "**معامل التوجيه** (coefficient directeur) و b يُسمّى **القطع مع محور التراتيب** أو **الترتيبة عند المبدأ** (ordonnée à l'origine). نكتبها:"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#2",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "Deux fautes dans l'énoncé et une option : « ماذا يُعبّر معامل التوجيه a؟ » (le verbe عبّر se construit avec عن : « عمَّ يُعبِّر ») ; option a « تراتيب نقطة » — « تراتيب » est le pluriel de « ترتيبة », employé ici pour le singulier.",
+      "preuve": "Une seule ordonnée pour un point : « ترتيبة النقطة ». Usage du cours : « ترتيبة » / « الترتيب ».",
+      "correction": [
+        {
+          "champ": "prompt",
+          "avant": "في الدالة التآلفية المعرّفة بـ:\nf(x) = ax + b\nماذا يُعبّر معامل التوجيه a؟",
+          "apres": "في الدالة التآلفية المعرّفة بـ:\nf(x) = ax + b\nعمَّ يُعبّر معامل التوجيه a؟"
+        },
+        {
+          "champ": "options.a.text",
+          "avant": "يُعبّر عن تراتيب نقطة تقاطع المستقيم مع محور التراتيب؛ أي القيمة التي تساوي f(0)",
+          "apres": "يُعبّر عن ترتيبة نقطة تقاطع المستقيم مع محور التراتيب؛ أي القيمة التي تساوي f(0)"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "quiz.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« تراتيب النقطة » (pluriel pour une seule ordonnée) dans l'option-clé c, l'option b et l'explication. Clé juste (b = f(0)).",
+      "preuve": "Même règle que quiz.json#2 : ordonnée d'un point = « ترتيبة ».",
+      "correction": [
+        {
+          "champ": "options.b.text",
+          "avant": "b = f(1)، وهو تراتيب النقطة التي يقطع فيها المستقيم محور الفواصل",
+          "apres": "b = f(1)، وهو ترتيبة النقطة التي يقطع فيها المستقيم محور الفواصل"
+        },
+        {
+          "champ": "options.c.text",
+          "avant": "b = f(0)، وهو تراتيب النقطة التي يقطع فيها المستقيم محور التراتيب",
+          "apres": "b = f(0)، وهو ترتيبة النقطة التي يقطع فيها المستقيم محور التراتيب"
+        },
+        {
+          "champ": "explanation",
+          "avant": "بيانيًّا هو تراتيب النقطة التي يقطع فيها المستقيم محور التراتيب",
+          "apres": "بيانيًّا هو ترتيبة النقطة التي يقطع فيها المستقيم محور التراتيب"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/01-pratique.json#3",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« وتمرّ بياناتها بالنقطة » : « بيانات » (données, pluriel) au lieu de « بيانها » (sa représentation graphique), et accord du verbe. Clé (a = 4) juste.",
+      "preuve": "2a = 8 ⇒ a = 4.",
+      "correction": {
+        "champ": "prompt",
+        "avant": "الدالة الخطية f تُعرَّف بـ f(x) = ax وتمرّ بياناتها بالنقطة (2 ; 8). ما قيمة a ؟",
+        "apres": "الدالة الخطية f تُعرَّف بـ f(x) = ax ويمرّ بيانها بالنقطة (2 ; 8). ما قيمة a ؟"
+      },
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "cours.md § ⚡ الدالة التآلفية — حين يُضاف مبلغ ثابت",
+      "gravite": "P1",
+      "categorie": "langue",
+      "constat": "« 2 دينارًا » : le nombre 2 ne prend pas de tamyīz à l'accusatif singulier (réservé à 11-99) ; on écrit « ديناران » / « ديناران اثنان ». Même faute deux fois dans § 🧮 تقاطع مستقيمَين.",
+      "preuve": "Ligne 59 : « تتقاضى 2 دينارًا » ; ligne 249 : « تطلب 2 دينارًا انطلاقًا و 2 دينارًا للكيلومتر ».",
+      "correction": [
+        {
+          "champ": "cours.md",
+          "avant": "سيّارة أجرة تتقاضى 2 دينارًا بمجرّد الانطلاق،",
+          "apres": "سيّارة أجرة تتقاضى دينارين بمجرّد الانطلاق،"
+        },
+        {
+          "champ": "cours.md",
+          "avant": "الأولى تطلب 2 دينارًا انطلاقًا و 2 دينارًا للكيلومتر،",
+          "apres": "الأولى تطلب دينارين انطلاقًا ودينارين للكيلومتر،"
+        }
+      ],
+      "suite": "corrigé"
+    },
+    {
+      "lieu": "exercices/03-revision.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Variantes justes refusées : « المعامل التوجيهي » (le terme même de chapter.json description) et « المعامل الزاوي » (employé dans les explications de 06-defi-concours#2 et #4).",
+      "preuve": "acceptedAnswers : [\"الميل\", \"معامل توجيه المستقيم\"] + canonique « معامل التوجيه ».",
+      "correction": {
+        "champ": "acceptedAnswers",
+        "avant": "[\"الميل\", \"معامل توجيه المستقيم\"]",
+        "apres": "[\"الميل\", \"معامل توجيه المستقيم\", \"المعامل التوجيهي\", \"المعامل الزاوي\"]"
+      }
+    },
+    {
+      "lieu": "exercices/06-defi-concours.json#2, #3, #4, #5 ; 05-entrainement.json#7",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Terminologie non introduite par le cours : « المعامل الزاوي » (06#2, #4) au lieu de « معامل التوجيه » ; « أفصول » (06#3, #5) au lieu de « فاصلة » ; « الترتيب في المبدأ » (06#4), « ترتيبتان … عند المبدأ » (05#7). L'élève rencontre trois noms pour la même notion.",
+      "preuve": "cours.md n'emploie que « معامل التوجيه », « فاصلة », « القطع ».",
+      "correction": [
+        {
+          "champ": "explanation (06-defi-concours#2)",
+          "avant": "المعامل الزاوي a = (f(4) − f(1))/(4 − 1)",
+          "apres": "معامل التوجيه a = (f(4) − f(1))/(4 − 1)"
+        },
+        {
+          "champ": "explanation (06-defi-concours#4)",
+          "avant": "التوازي يعني المعامل الزاوي نفسه",
+          "apres": "التوازي يعني معامل التوجيه نفسه"
+        },
+        {
+          "champ": "prompt (06-defi-concours#3)",
+          "avant": "ما أفصول نقطة تقاطع بيانَيهما؟",
+          "apres": "ما فاصلة نقطة تقاطع بيانَيهما؟"
+        }
+      ]
+    },
+    {
+      "lieu": "exercices/01-pratique.json#4",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'explication dit que la antécédent du zéro est « نقطة تقاطع المستقيم مع محور الفواصل » : c'est la ABSCISSE de ce point (un nombre), pas le point — précisément la distinction que le cours fait.",
+      "preuve": "Cours § 🔮 : « سابقة الصفر هي فاصلة نقطة تقاطع المستقيم مع محور الفواصل ».",
+      "correction": {
+        "champ": "explanation",
+        "avant": "هذه هي سابقة الصفر، أي نقطة تقاطع المستقيم مع محور الفواصل.",
+        "apres": "هذه هي سابقة الصفر، أي فاصلة نقطة تقاطع المستقيم مع محور الفواصل."
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#2",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "« ما إحداثيّ x لنقطة تقاطع » : tournure calquée ; le terme du cours est « فاصلة ».",
+      "preuve": "f(x) = −4x, g(x) = −3x + 4 ⇒ x = −4 (clé juste).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "ما إحداثيّ x لنقطة تقاطع بياني f و g ؟",
+        "apres": "ما فاصلة نقطة تقاطع بيانَي f و g ؟"
+      }
+    },
+    {
+      "lieu": "exercices/04-defi.json#3",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Énoncé circulaire : « g … بيانها يمرّ بنقطة التقاطع P مع بيان f عند x = 1 » définit P par l'intersection qu'on cherche à imposer. Solvable (P = point de f d'abscisse 1), mais à relire deux fois.",
+      "preuve": "b = 4, f(1) = 6, g(1) = a − 3 = 6 ⇒ a = 9, a + b = 13 (clé juste).",
+      "correction": {
+        "champ": "prompt",
+        "avant": "بيانها يمرّ بنقطة التقاطع P مع بيان f عند x = 1. ما قيمة a + b ؟",
+        "apres": "وبيانها يمرّ بالنقطة P من بيان f التي فاصلتها 1. ما قيمة a + b ؟"
+      }
+    },
+    {
+      "lieu": "cours.md § 🛡️ التمثيل البياني — قراءة a و b على المستقيم",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "L'ancrage annonce « عرضان لاشتراك هاتفي، كلّ واحد ممثّل بمستقيم … يُقرأ مباشرةً على الرسم », mais la figure qui suit montre une droite « خطية » et une droite « تآلفية », sans offres téléphoniques : le lien n'est jamais fait.",
+      "preuve": "Figure de la section : étiquettes « خطية », « تآلفية », « b », « O ».",
+      "correction": {
+        "champ": "cours.md",
+        "avant": "أمامك عرضان لاشتراك هاتفي، كلّ واحد ممثّل بمستقيم.",
+        "apres": "أمامك عرضان لاشتراك هاتفي، كلّ واحد ممثّل بمستقيم: الأوّل بلا اشتراك ثابت (المستقيم الأخضر)، والثاني باشتراك ثابت b (المستقيم الأزرق)."
+      }
+    },
+    {
+      "lieu": "cours.md § 🧮 / § 🧪 vs exercices",
+      "gravite": "P2",
+      "categorie": "formulation",
+      "constat": "Doublons cours ↔ missions : le « vérifie » de § 🧮 (4x − 5 = −x + 10 → (3 ; 7)) est exactement 02-boss#3 ; l'exemple de § 🧮 (2x − 3 = −x + 6 → x = 3) est exactement 06-defi-concours#3 ; le contre-exemple du piège de § 🧪 (A(1 ; 5), B(3 ; 11) → a = 3) est exactement 02-boss#2. La question ne teste plus que la mémoire.",
+      "preuve": "Comparaison des énoncés.",
+      "correction": {
+        "champ": "prompt (02-boss#3)",
+        "avant": "مستقيمان: f(x) = 4x − 5 و g(x) = −x + 10. ما إحداثيّا نقطة تقاطعهما؟",
+        "apres": "مستقيمان: f(x) = 4x − 7 و g(x) = −x + 8. ما إحداثيّا نقطة تقاطعهما؟ (options et explication à recalculer : (3 ; 5) ; distracteur du transfert de signe 3x = 15 → x = 5 → (5 ; 13))"
+      }
+    },
+    {
+      "lieu": "exercices/*.json (rampes)",
+      "gravite": "P3",
+      "categorie": "forme",
+      "constat": "Rampes de difficulté non croissantes dans plusieurs missions (ex. 01-pratique d1,d1,d2,d2,d3,d2,d3 ; 06-defi-concours d2,d3,d3,d3,d3,d2,d3). Questions indépendantes : aucun enchaînement cassé par le tri.",
+      "preuve": "Champ difficulty.",
+      "correction": {
+        "champ": "difficulty",
+        "avant": "",
+        "apres": "Hors axe : passe mécanique si souhaité."
+      }
+    }
+  ],
+  "verdict": "Aucune clé fausse sur 47 questions (coefficients, images, antécédents, intersections et tous les diagnostics de distracteurs recalculés au script, tous justes) ; un P0 de cours (« a < 0 ⇒ images négatives ») à corriger, une canonique de réponse courte non enseignée qui refuse le terme du cours, quelques fautes de langue ; chapitre hors programme signalé."
+}
