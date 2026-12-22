@@ -1,0 +1,186 @@
+{
+  "title": "⭐ Exercice : Lire et composer un champ",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Trois de ces affirmations sur les lignes de champ sont exactes. Laquelle est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B⃗ est tangent à la ligne en chacun de ses points",
+          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+        },
+        {
+          "id": "b",
+          "text": "Des lignes serrées signalent un champ intense",
+          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+        },
+        {
+          "id": "c",
+          "text": "Deux lignes peuvent se couper près d'un pôle"
+        },
+        {
+          "id": "d",
+          "text": "Hors de l'aimant, elles vont du pôle N au pôle S",
+          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux lignes de champ ne se coupent jamais : au point d'intersection, B⃗ aurait deux directions à la fois. Près d'un pôle elles sont très serrées, mais restent distinctes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au point P, deux champs magnétiques perpendiculaires se superposent. Le champ total vaut 7,5 mT et le premier vaut 4,5 mT. Quelle est la valeur du second, en mT ?",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "mT"
+      },
+      "explanation": "Les champs sont perpendiculaires : B² = B1² + B2², donc B2 = √(7,5² − 4,5²) = √(56,25 − 20,25) = √36 = 6 mT.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque élément de la description du champ à ce qui le fournit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "La direction de B⃗ en un point"
+        },
+        {
+          "id": "l2",
+          "text": "Le sens de B⃗ en un point"
+        },
+        {
+          "id": "l3",
+          "text": "La valeur de B⃗ en un point"
+        },
+        {
+          "id": "l4",
+          "text": "L'allure du champ dans un plan"
+        },
+        {
+          "id": "r1",
+          "text": "L'axe d'une aiguille à l'équilibre"
+        },
+        {
+          "id": "r2",
+          "text": "Le côté où pointe son pôle nord"
+        },
+        {
+          "id": "r3",
+          "text": "Un teslamètre"
+        },
+        {
+          "id": "r4",
+          "text": "La limaille de fer saupoudrée"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "L'aiguille à l'équilibre donne la direction par son axe et le sens par son pôle nord. Le teslamètre donne la valeur en un point, et la limaille dessine le spectre, c'est-à-dire l'allure d'ensemble.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une petite aiguille est placée au point M, entre les branches de l'aimant en U. Vers où se dirige son pôle nord ?\n<svg viewBox=\"0 0 340 215\"><title>Aimant en U ouvert vers le bas, branche nord à gauche et branche sud à droite ; une aiguille est placée en M entre les deux branches</title><path d=\"M80 190 L80 70 Q80 20 170 20 Q260 20 260 70 L260 190 L222 190 L222 80 Q222 58 170 58 Q118 58 118 80 L118 190 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"80\" y=\"140\" width=\"38\" height=\"50\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"222\" y=\"140\" width=\"38\" height=\"50\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"99\" y=\"170\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><text x=\"241\" y=\"170\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><circle cx=\"170\" cy=\"165\" r=\"22\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"170\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">?</text><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la gauche",
+          "misconceptionTag": "phys.mag.sens-b-pole-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Vers la droite"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut"
+        },
+        {
+          "id": "d",
+          "text": "Vers le bas"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre les branches, B⃗ va du pôle N de l'aimant vers son pôle S, ici vers la droite. Le pôle nord de l'aiguille indique le sens de B⃗ : il pointe vers la droite, vers la branche sud.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un randonneur lit sur sa carte : déclinaison 6° orientale. Sa boussole lui donne le nord magnétique. Où est le nord géographique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 6° à l'est du pôle nord de l'aiguille",
+          "misconceptionTag": "phys.mag.declinaison-mal-orientee"
+        },
+        {
+          "id": "b",
+          "text": "Exactement dans la direction de l'aiguille",
+          "misconceptionTag": "phys.mag.declinaison-mal-orientee"
+        },
+        {
+          "id": "c",
+          "text": "À 6° au-dessous du plan de la boussole",
+          "misconceptionTag": "phys.mag.declinaison-inclinaison-confondues"
+        },
+        {
+          "id": "d",
+          "text": "À 6° à l'ouest du pôle nord de l'aiguille"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Déclinaison orientale : le pôle nord de l'aiguille est à 6° à l'est du nord géographique. Vu depuis l'aiguille, le nord géographique est donc à 6° à l'ouest.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En quel lieu une aiguille suspendue à un étrier reste-t-elle horizontale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Là où l'inclinaison magnétique est nulle"
+        },
+        {
+          "id": "b",
+          "text": "Là où la déclinaison est nulle",
+          "misconceptionTag": "phys.mag.declinaison-inclinaison-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Là où la composante horizontale est nulle",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        },
+        {
+          "id": "d",
+          "text": "Là où l'inclinaison vaut 90°"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'aiguille à étrier suit B⃗. Elle est horizontale quand B⃗ l'est, donc quand Î = 0° : la composante verticale est alors nulle. Avec Î = 90° elle serait au contraire verticale.",
+      "difficulty": 1
+    }
+  ]
+}

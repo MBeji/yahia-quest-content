@@ -1,0 +1,89 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'analyste des métaux",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un alliage contient, en masse, 40 % de zinc et 60 % d'étain. Quelle masse de cet alliage, en g, peut être attaquée par 50 mL d'acide chlorhydrique à 2,0 mol·L⁻¹ (au dixième) ? Les ions formés sont Zn²⁺ et Sn²⁺. M(Zn) = 65,4 g·mol⁻¹ ; M(Sn) = 118,7 g·mol⁻¹.",
+      "answerKey": {
+        "value": 4.5,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(H₃O⁺) = 2,0 × 0,050 = 0,10 mol. Chaque métal consomme 2 H₃O⁺ par atome : n(Zn) + n(Sn) = 0,050 mol. Donc m × (0,40 / 65,4 + 0,60 / 118,7) = 0,050, soit m = 4,5 g. L'erreur courante, un seul H₃O⁺ par atome, double la masse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une attaque par un excès d'acide chlorhydrique a produit 5,6 L de dihydrogène (V_M = 22,4 L·mol⁻¹). Quel volume minimal d'acide à 2,0 mol·L⁻¹, en mL, fallait-il pour fournir les ions H₃O⁺ consommés ?",
+      "answerKey": {
+        "value": 250,
+        "tolerance": 2,
+        "unit": "mL"
+      },
+      "explanation": "n(H₂) = 0,25 mol. Quel que soit le métal, 2 H₃O⁺ + 2 e⁻ → H₂ (g) + 2 H₂O : n(H₃O⁺) = 0,50 mol. V = 0,50 / 2,0 = 0,25 L = 250 mL. L'erreur courante, n(H₃O⁺) = n(H₂), donne la moitié.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame de fer, en excès, trempe dans 200 mL d'une solution contenant des ions Zn²⁺ à 0,20 mol·L⁻¹ et des ions Cu²⁺ à 0,30 mol·L⁻¹. Quelle masse de fer, en g, passe en solution (au centième) ? M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3.36,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "Le fer est après le zinc : il ne réduit pas Zn²⁺. Il réduit seulement Cu²⁺ : n = 0,30 × 0,200 = 0,060 mol, et Fe (sd) + Cu²⁺ → Fe²⁺ + Cu donne 0,060 × 56 = 3,36 g. Compter aussi les ions Zn²⁺ est le piège.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'étiquette d'une poudre métallique est effacée. On sait que ce métal pur forme des cations M²⁺ et que 3,27 g de poudre disparaissent entièrement dans l'acide chlorhydrique dilué en libérant 0,050 mol de dihydrogène. Retrouver la masse molaire de M, en g·mol⁻¹ (au dixième).",
+      "answerKey": {
+        "value": 65.4,
+        "tolerance": 0.2,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "M + 2 H₃O⁺ → M²⁺ + H₂ (g) + 2 H₂O : n(M) = n(H₂) = 0,050 mol. M(M) = 3,27 / 0,050 = 65,4 g·mol⁻¹ : c'est le zinc.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame d'aluminium en excès plonge dans du sulfate de cuivre jusqu'à décoloration. Tout le cuivre reste sur la lame, qui a pris 1,365 g. Quelle quantité d'ions Cu²⁺, en mol (au millième), contenait la solution ? M(Al) = 27 g·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.03,
+        "tolerance": 0.0005,
+        "unit": "mol"
+      },
+      "explanation": "2 Al (sd) + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu (sd). Pour 3 mol de Cu²⁺ : dépôt 190,5 g, disparition 54 g, gain 136,5 g. Donc n(Cu²⁺) = 3 × 1,365 / 136,5 = 0,030 mol, soit 0,03 mol. L'erreur courante est de prendre le gain pour la masse de cuivre déposée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On sait que le fer réduit Ni²⁺ et Pb²⁺, et que le nickel et le plomb sont tous deux placés avant H₂. Quel essai achève le classement de Fe, Ni, Pb et H₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une lame de fer dans l'acide chlorhydrique dilué"
+        },
+        {
+          "id": "b",
+          "text": "Une lame de nickel dans une solution d'ions Pb²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Une lame de nickel dans une solution d'ions Fe²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Une lame de plomb dans une solution d'ions Fe²⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le fer est avant Ni et Pb, eux-mêmes avant H₂ : seul l'ordre de Ni et Pb manque. Si le nickel se couvre de plomb, l'ordre est Fe, Ni, Pb, H₂. Le fer est déjà avant H₂ par enchaînement, et ni Ni ni Pb ne réduit Fe²⁺.",
+      "difficulty": 3
+    }
+  ]
+}

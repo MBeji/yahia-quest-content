@@ -1,0 +1,107 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquête des ions H⁺",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On dissout totalement 360 mL de chlorure d'hydrogène gazeux dans de l'eau, puis on ajoute un excès de solution de nitrate d'argent. Quelle masse de précipité AgCl obtient-on, en g ? Arrondir au centième. Données : V_M = 24 L·mol⁻¹ ; M(AgCl) = 143,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2.15,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(HCl) = 0,360 / 24 = 0,015 mol. HCl est fort : n(Cl⁻) = 0,015 mol. Ag⁺ + Cl⁻ → AgCl, donc n(AgCl) = 0,015 mol et m = 0,015 × 143,5 = 2,15 g ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détartrant contient de l'acide sulfamique NH₂SO₃H (M = 97 g·mol⁻¹), qui cède un seul H⁺. Quelle masse de NaOH (M = 40 g·mol⁻¹), en g, faut-il pour réagir exactement avec 1,94 g de cet acide ? Arrondir au centième.",
+      "answerKey": {
+        "value": 0.8,
+        "tolerance": 0.005,
+        "unit": "g"
+      },
+      "explanation": "NH₂SO₃H + OH⁻ → NH₂SO₃⁻ + H₂O : une mole d'acide consomme une mole d'ions hydroxyde, donc de NaOH. n = 1,94 / 97 = 0,020 mol, d'où m = 0,020 × 40 = 0,8 g (soit 0,80 g) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout dans l'eau de l'éthanolate de sodium C₂H₅ONa, formé d'ions Na⁺ et C₂H₅O⁻. Le BBT vire au bleu. Quelle interprétation est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau capte H⁺ de C₂H₅O⁻ : des ions OH⁻ apparaissent",
+          "misconceptionTag": "phys.acba.eau-role-fige"
+        },
+        {
+          "id": "b",
+          "text": "Na⁺ capte H⁺ de l'eau et libère les ions OH⁻",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "c",
+          "text": "La formule C₂H₅ONa libère directement des ions OH⁻",
+          "misconceptionTag": "phys.acba.base-definie-par-hydroxyde"
+        },
+        {
+          "id": "d",
+          "text": "C₂H₅O⁻ capte H⁺ de l'eau : des ions OH⁻ apparaissent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C₂H₅O⁻ + H₂O → C₂H₅OH + OH⁻ : l'ion éthanolate est la base et l'eau l'acide ✓. Sa formule ne contient pas OH : c'est un transfert de H⁺ qui crée les ions OH⁻. Na⁺ est spectateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'ammoniac liquide, sans eau, les ions ammonium et amidure réagissent :\nNH₄⁺ + NH₂⁻ → 2 NH₃\nQuelle lecture est correcte selon Brønsted ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NH₂⁻ cède H⁺ à NH₄⁺ : chacun devient NH₃",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "b",
+          "text": "NH₄⁺ cède H⁺ à NH₂⁻ : chacun devient NH₃"
+        },
+        {
+          "id": "c",
+          "text": "Sans eau, aucune réaction acide base n'est possible"
+        },
+        {
+          "id": "d",
+          "text": "Aucun des deux n'est un acide : ce sont des ions",
+          "misconceptionTag": "phys.acba.acide-neutre-seulement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "NH₄⁺ perd un H⁺ et devient NH₃ ; NH₂⁻ le capte et devient NH₃ ✓. La théorie de Brønsted ne dépend pas du solvant, et un ion peut très bien être un acide : NH₄⁺ en est un.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Données d'illustration : une solution commerciale d'acide sulfurique a d = 1,83 et 95 % de H₂SO₄ en masse (M = 98 g·mol⁻¹). Quel volume, en mL, apporte exactement assez d'acide pour réagir avec 0,50 mol d'ions OH⁻, les deux H⁺ de chaque H₂SO₄ étant captés ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 14.1,
+        "tolerance": 0.05,
+        "unit": "mL"
+      },
+      "explanation": "H₂SO₄ + 2 OH⁻ → SO₄²⁻ + 2 H₂O : il faut 0,25 mol d'acide. 1 L pèse 1830 g, dont 95 % d'acide, soit 1738,5 g, donc 17,74 mol·L⁻¹. V = 0,25 / 17,74 = 0,0141 L = 14,1 mL ✓. L'erreur courante, un seul H⁺ par molécule, double le volume.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 250 mL d'une solution d'acide chlorhydrique à 0,40 mol·L⁻¹ avec le gaz produit par\nNaCl + H₂SO₄ → NaHSO₄ + HCl\nTout le gaz est dissous. Le sel utilisé contient 90 % de NaCl en masse. Quelle masse de ce sel faut-il, en g ? Arrondir au centième. Donnée : M(NaCl) = 58,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 6.5,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "n(HCl) = 0,40 × 0,250 = 0,10 mol. L'équation donne une mole de HCl par mole de NaCl : n(NaCl) = 0,10 mol, soit 5,85 g de NaCl. Le sel n'en contient que 90 % : m = 5,85 / 0,90 = 6,50 g (6,5 g) ✓. Multiplier par 0,90 donnerait trop peu de sel.",
+      "difficulty": 3
+    }
+  ]
+}
