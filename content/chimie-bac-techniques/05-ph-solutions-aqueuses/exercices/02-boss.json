@@ -1,0 +1,112 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'enquêteur du pH",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide chlorhydrique très diluée a un pH de 6,60 à 25 °C. En tenant compte des ions de l'eau, calculer sa concentration C en 10⁻⁷ mol·L⁻¹, à 0,1 près.",
+      "answerKey": {
+        "value": 2.1,
+        "tolerance": 0.06
+      },
+      "explanation": "C = 10⁻ᵖᴴ − 10^(pH − 14) = 2,51·10⁻⁷ − 0,40·10⁻⁷ = 2,1·10⁻⁷ mol·L⁻¹. Poser C = 10⁻ᵖᴴ ferait une erreur d'environ 19 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Trois acides AH₁, AH₂ et AH₃ sont dissous à la même concentration C = 5,0·10⁻² mol·L⁻¹ à 25 °C. Les pH valent 2,75 pour AH₁, 1,30 pour AH₂ et 5,25 pour AH₃. Ranger leurs bases conjuguées, de la moins forte à la plus forte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₃⁻, base de AH₃"
+        },
+        {
+          "id": "b",
+          "text": "A₂⁻, base de AH₂"
+        },
+        {
+          "id": "c",
+          "text": "A₁⁻, base de AH₁"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "−log C = 1,30 : AH₂ est fort, sa base est inerte. AH₁ et AH₃ sont faibles, AH₃ (pH le plus haut) étant le plus faible : sa base est la plus forte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux solutions de même concentration, inconnue, sont faiblement ionisées : l'acide éthanoïque (pKₐ = 4,8), de pH 2,90, et l'acide hypochloreux HClO, de pH 4,25. Calculer le pKₐ de HClO/ClO⁻, à 0,1 près.",
+      "answerKey": {
+        "value": 7.5,
+        "tolerance": 0.06
+      },
+      "explanation": "La première solution donne C = 10^(4,8 − 5,8) = 0,10 mol·L⁻¹. Pour la seconde, pKₐ = 2pH + log C = 8,5 − 1 = 7,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'ammoniac (pKₐ = 9,25) et une solution de soude ont le même pH, 10,60, à 25 °C. Combien de fois la solution d'ammoniac est-elle plus concentrée que la soude ? Répondre à 1 près.",
+      "answerKey": {
+        "value": 22,
+        "tolerance": 1
+      },
+      "explanation": "Soude : C₁ = 10^(10,6 − 14) = 4,0·10⁻⁴ mol·L⁻¹. Ammoniac : C₂ = 10^(21,2 − 23,25) = 8,9·10⁻³ mol·L⁻¹. Le rapport C₂ / C₁ est d'environ 22.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution de soude à 2,0·10⁻³ mol·L⁻¹ est portée de 25 °C à 60 °C (pKₑ = 13 à 60 °C) sans évaporation ni variation notable de volume. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[OH⁻] garde pratiquement la même valeur"
+        },
+        {
+          "id": "b",
+          "text": "Le pH passe de 11,30 à 10,30"
+        },
+        {
+          "id": "c",
+          "text": "[H₃O⁺] garde pratiquement la même valeur"
+        },
+        {
+          "id": "d",
+          "text": "[H₃O⁺] est multipliée par 10"
+        },
+        {
+          "id": "e",
+          "text": "La solution devient neutre"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La base est forte : [OH⁻] = C. Comme Kₑ est multiplié par 10, [H₃O⁺] = Kₑ / C l'est aussi et le pH baisse de 1. La solution reste basique, 10,30 dépassant 6,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour une base forte, les ions de l'eau sont négligés si le rapport 10⁻ᵖᴴ / 10^(pH − pKₑ) ne dépasse pas 0,05. À 60 °C (pKₑ = 13), à partir de quel pH est-ce le cas ? Répondre à 0,01 près.",
+      "answerKey": {
+        "value": 7.15,
+        "tolerance": 0.011
+      },
+      "explanation": "10^(13 − 2pH) ≤ 0,05 donne 13 − 2pH ≤ −1,30, soit pH ≥ 7,15.",
+      "difficulty": 3
+    }
+  ]
+}
