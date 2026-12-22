@@ -1,0 +1,152 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le métal mystère",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Une poudre métallique inconnue est attaquée par l'acide chlorhydrique. Remettre dans l'ordre les étapes qui identifient l'ion métallique formé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Filtrer le mélange pour recueillir un liquide limpide"
+        },
+        {
+          "id": "b",
+          "text": "Verser l'acide chlorhydrique sur la poudre"
+        },
+        {
+          "id": "c",
+          "text": "Noter la couleur du précipité obtenu"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter quelques gouttes de soude au filtrat"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "On fait d'abord réagir le métal avec l'acide, on filtre pour écarter le métal restant, puis on ajoute la soude au filtrat et l'on observe la couleur du précipité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Six essais : (fer, soude concentrée) ; (aluminium, soude concentrée) ; (zinc, acide chlorhydrique) ; (cuivre, acide chlorhydrique) ; (zinc, potasse concentrée) ; (cuivre, soude concentrée). Dans combien de ces essais se dégage-t-il du dihydrogène ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "L'aluminium avec la soude, le zinc avec l'acide et le zinc avec la potasse dégagent H₂, soit 3 essais sur 6. La soude n'agit pas sur le fer ni sur le cuivre, et l'acide chlorhydrique n'attaque pas le cuivre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Du marbre est attaqué par un excès d'acide chlorhydrique. On filtre, puis on ajoute du nitrate d'argent au filtrat. Qu'attend-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun précipité, car les ions Cl⁻ ont été consommés par le marbre"
+        },
+        {
+          "id": "b",
+          "text": "Un précipité blanc qui noircit à la lumière"
+        },
+        {
+          "id": "c",
+          "text": "Un précipité rouille, dû aux ions Ca²⁺ formés"
+        },
+        {
+          "id": "d",
+          "text": "Un dégagement de dioxyde de carbone"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les ions Cl⁻ ne participent pas à l'attaque du calcaire : ils sont encore dans le filtrat et donnent le précipité de chlorure d'argent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un métal X dégage un gaz avec l'acide chlorhydrique, mais aucun avec une solution concentrée de soude. Lequel de ces métaux peut être X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le zinc"
+        },
+        {
+          "id": "b",
+          "text": "L'aluminium"
+        },
+        {
+          "id": "c",
+          "text": "Le fer"
+        },
+        {
+          "id": "d",
+          "text": "Le cuivre",
+          "misconceptionTag": "phys.chim.tout-metal-attaque"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'acide attaque le zinc, l'aluminium et le fer, pas le cuivre. Parmi les trois premiers, la soude concentrée attaque le zinc et l'aluminium : il reste le fer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'aluminium est attaqué par l'acide chlorhydrique et donne des ions Al³⁺. Quelle est l'équation simplifiée équilibrée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6H₃O⁺ + 6Cl⁻ + 2Al → 3H₂ + 2Al³⁺ + 6Cl⁻ + 6H₂O",
+          "misconceptionTag": "phys.redox.ions-spectateurs-ecrits"
+        },
+        {
+          "id": "b",
+          "text": "6H₃O⁺ + 2Al → 6H₂ + 2Al³⁺ + 6H₂O",
+          "misconceptionTag": "phys.chim.equilibrage-incomplet"
+        },
+        {
+          "id": "c",
+          "text": "6H₃O⁺ + 2Al → 3H₂ + 2Al³⁺ + 6H₂O"
+        },
+        {
+          "id": "d",
+          "text": "2H₃O⁺ + Al → H₂ + Al³⁺ + 2H₂O"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La bonne écriture a 18 H, 6 O et 2 Al de chaque côté, et la charge +6 de part et d'autre, sans les ions Cl⁻ indifférents. Avec 6H₂ on compte trop d'hydrogène à droite, et 2H₃O⁺ donne une charge +2 face à +3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après l'attaque du zinc par un acide, Ali verse d'un coup beaucoup de soude dans le filtrat, ne voit aucun précipité et conclut : « il n'y a pas d'ions Zn²⁺ ». Que lui conseiller ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recommencer en ajoutant la soude goutte à goutte"
+        },
+        {
+          "id": "b",
+          "text": "Admettre que l'élément zinc a disparu pendant l'attaque",
+          "misconceptionTag": "phys.elem.element-non-conserve"
+        },
+        {
+          "id": "c",
+          "text": "Chercher plutôt les ions Zn²⁺ avec le nitrate d'argent",
+          "misconceptionTag": "phys.ident.test-cation-anion-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer la soude par de la potasse, versée en grande quantité"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'hydroxyde de zinc est soluble dans un excès de soude : un large excès empêche de voir le précipité. Quelques gouttes suffisent à le faire apparaître.",
+      "difficulty": 3
+    }
+  ]
+}

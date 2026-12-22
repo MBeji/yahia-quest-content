@@ -1,0 +1,109 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des chaînes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un polymère, fait uniquement de carbone et d'hydrogène, a pour masse molaire 84 kg·mol⁻¹ et pour indice de polymérisation 3 000. Quelle est la masse molaire de son motif, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 28,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "M(motif) = M / n = 84 000 / 3 000 = 28 g·mol⁻¹. C'est la masse de C₂H₄ : il s'agit du polyéthène.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un échantillon compact se ramollit à chaud, coule dans l'eau, ne verdit pas la flamme, ne se dissout pas dans l'acétone, et ses vapeurs bleuissent le papier pH. Qu'est-ce que c'est ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Du PVC"
+        },
+        {
+          "id": "b",
+          "text": "Du polystyrène"
+        },
+        {
+          "id": "c",
+          "text": "Du polyéthène"
+        },
+        {
+          "id": "d",
+          "text": "Un polyamide"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le ramollissement indique un thermoplastique ; il coule, donc ni PE ni PP ; la flamme exclut le PVC, l'acétone le PS. Le papier pH qui bleuit désigne un polyamide.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un polymère, fait uniquement de carbone et d'hydrogène, a pour masse molaire 312 kg·mol⁻¹ et pour indice 3 000. Lequel est-ce ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le polyéthène"
+        },
+        {
+          "id": "b",
+          "text": "Le polypropène"
+        },
+        {
+          "id": "c",
+          "text": "Le polystyrène"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M(motif) = 312 000 / 3 000 = 104 g·mol⁻¹. L'éthène pèse 28 et le propène 42, alors que le styrène C₈H₈ pèse 8 × 12 + 8 = 104 : polystyrène.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un copolymère, choisi pour cet exercice, a la chaîne ···–CH₂–CH(CH₃)–CH₂–CHCl–CH₂–CH(CH₃)–CH₂–CHCl–··· et ses deux monomères alternent. Quels sont-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH₂–CH₃ et CH₃–CH₂Cl",
+          "misconceptionTag": "phys.poly.monomere-sature"
+        },
+        {
+          "id": "b",
+          "text": "CH₂=CH₂ et CH₃–CH=CHCl"
+        },
+        {
+          "id": "c",
+          "text": "CH₂=CH–CH₃ et CH₂=CHCl"
+        },
+        {
+          "id": "d",
+          "text": "CH₂=CH–CH₃ et CHCl=CHCl"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le motif se coupe en –CH₂–CH(CH₃)– et –CH₂–CHCl–. En rétablissant une double liaison dans chaque paire, on obtient le propène et le chlorure de vinyle, chaque groupe restant sur son carbone. Les composés saturés n'ont pas de double liaison à ouvrir.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une photo grossie 50 fois, un grain de polyéthène a un diamètre de 20 mm. En modélisant une molécule étirée par une longueur de 10 000 nm, combien de molécules placées bout à bout couvrent le diamètre réel du grain ? (1 nm = 10⁻⁹ m)",
+      "answerKey": {
+        "value": 40
+      },
+      "explanation": "Diamètre réel : 20 / 50 = 0,40 mm = 4,0·10⁻⁴ m. Une molécule : 10 000 × 10⁻⁹ = 1,0·10⁻⁵ m. Nombre : 4,0·10⁻⁴ / 1,0·10⁻⁵ = 40.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 300 g de PVC pur avec un plastifiant. On veut que le plastifiant représente 30 % de la masse du mélange obtenu. Quelle masse de plastifiant ajouter, en grammes (au dixième) ?",
+      "answerKey": {
+        "value": 128.6,
+        "tolerance": 0.2,
+        "unit": "g"
+      },
+      "explanation": "Si m est la masse ajoutée, m = 0,30 × (300 + m), donc 0,70 m = 90 et m ≈ 128,6 g. Les 90 g (30 % de 300) oublient que le mélange est devenu plus lourd.",
+      "difficulty": 3
+    }
+  ]
+}

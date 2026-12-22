@@ -1,0 +1,199 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquête du laboratoire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une pluie acide tombe longtemps sur une ville. Cocher tous les ouvrages que ses ions H₃O⁺ peuvent dégrader.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une statue en marbre"
+        },
+        {
+          "id": "b",
+          "text": "Une toiture en zinc"
+        },
+        {
+          "id": "c",
+          "text": "Une vitre en verre"
+        },
+        {
+          "id": "d",
+          "text": "Une charpente de pont en fer"
+        },
+        {
+          "id": "e",
+          "text": "Une gouttière en PVC"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le marbre est du calcaire ; le zinc et le fer sont attaqués par les acides. Le verre et le PVC ne réagissent pas, en général, avec les solutions acides.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Quatre flacons : acide chlorhydrique, acide sulfurique, soude et potasse (les deux dernières concentrées). Associer chaque couple d'observations au flacon.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Attaque le fer ; précipité noircissant avec le nitrate d'argent"
+        },
+        {
+          "id": "l2",
+          "text": "Attaque le fer ; précipité dense avec le chlorure de baryum"
+        },
+        {
+          "id": "l3",
+          "text": "Attaque l'aluminium, pas le fer ; flamme jaune"
+        },
+        {
+          "id": "l4",
+          "text": "Attaque l'aluminium, pas le fer ; flamme lilas"
+        },
+        {
+          "id": "r1",
+          "text": "Potasse"
+        },
+        {
+          "id": "r2",
+          "text": "Acide sulfurique"
+        },
+        {
+          "id": "r3",
+          "text": "Acide chlorhydrique"
+        },
+        {
+          "id": "r4",
+          "text": "Soude"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Attaquer le fer désigne ici un acide : le nitrate d'argent reconnaît alors Cl⁻ et le chlorure de baryum SO₄²⁻. Les deux bases se séparent à la flamme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Tube 1 : cuivre dans l'acide chlorhydrique. Tube 2 : cuivre dans l'acide nitrique. Tube 3 : zinc dans l'acide chlorhydrique. On approche une flamme de chaque tube : où attend-on la détonation du dihydrogène ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans le tube 3 seulement"
+        },
+        {
+          "id": "b",
+          "text": "Dans les tubes 2 et 3"
+        },
+        {
+          "id": "c",
+          "text": "Dans les trois tubes",
+          "misconceptionTag": "phys.chim.tout-metal-attaque"
+        },
+        {
+          "id": "d",
+          "text": "Dans le tube 2 seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seul le tube 3 convient : le zinc dégage H₂ avec l'acide chlorhydrique. Le cuivre ne réagit pas avec cet acide, et son attaque par l'acide nitrique donne du monoxyde d'azote, pas du dihydrogène.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution est un mélange d'acide chlorhydrique et d'acide sulfurique. On y néglige les ions venant de l'eau. Pour 5 ions Cl⁻, elle contient 2 ions SO₄²⁻. Combien d'ions H₃O⁺ contient-elle pour ces 5 ions Cl⁻ ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "La solution est électriquement neutre : les charges négatives valent 5 × 1 + 2 × 2 = 9. Il faut donc 9 ions H₃O⁺.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Du zinc plongé dans une solution (S) dégage du dihydrogène. On filtre, puis on ajoute de la soude au filtrat, goutte à goutte, jusqu'à un large excès : à aucun moment un précipité n'apparaît. Que peut-on dire de (S) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(S) est acide : seule une solution acide peut attaquer le zinc"
+        },
+        {
+          "id": "b",
+          "text": "(S) est basique : elle a transformé le zinc en ions Zn²⁺",
+          "misconceptionTag": "phys.chim.zinc-ion-selon-milieu"
+        },
+        {
+          "id": "c",
+          "text": "(S) est acide : elle a transformé le zinc en ions Zn²⁺"
+        },
+        {
+          "id": "d",
+          "text": "(S) est basique : elle a transformé le zinc en ions ZnO₂²⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Des ions Zn²⁺ donneraient d'abord un précipité blanc gélatineux, avant l'excès de soude. Il n'apparaît jamais : le zinc est donc sous forme d'ions ZnO₂²⁻, et (S) est basique. Le dégagement de dihydrogène ne suffit pas pour conclure, car le zinc en donne avec un acide comme avec une base concentrée.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mélange de poudres de fer, d'aluminium et de cuivre reçoit un excès de soude concentrée ; on filtre (filtrat 1). Le solide restant reçoit un excès d'acide chlorhydrique ; on filtre (filtrat 2). Cocher tout ce qui est exact.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le filtrat 1 contient des ions aluminate AlO₂⁻"
+        },
+        {
+          "id": "b",
+          "text": "Le solide restant à la fin est du cuivre"
+        },
+        {
+          "id": "c",
+          "text": "Le filtrat 2 contient des ions Fe²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Le filtrat 1 contient des ions Fe²⁺"
+        },
+        {
+          "id": "e",
+          "text": "Le filtrat 2 contient des ions Cu²⁺"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La soude n'attaque que l'aluminium, qui passe dans le filtrat 1. L'acide attaque ensuite le fer, qui passe dans le filtrat 2 sous forme de Fe²⁺. Le cuivre résiste aux deux et reste solide.",
+      "difficulty": 3
+    }
+  ]
+}
