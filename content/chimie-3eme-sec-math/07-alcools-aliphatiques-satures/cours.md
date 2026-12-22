@@ -201,7 +201,7 @@ Données (valeurs d'illustration) : 2,3 g d'éthanol (M = 46 g·mol⁻¹) et 2,3
 :::
 
 ::: piege
-**Erreur : oublier l'oxygène de l'alcool.** Pour l'éthanol, on compte 7 atomes d'oxygène à droite et l'on écrit 7/2 O₂. Mais C₂H₆O en apporte déjà 1 : le dioxygène n'en fournit que 6, soit 3 O₂.
+**Erreur : oublier l'oxygène de l'alcool.** Pour le méthanol, on compte 4 atomes d'oxygène à droite et l'on écrit 2 O₂. Mais CH₄O en apporte déjà 1 : le dioxygène n'en fournit que 3, soit 3/2 O₂.
 :::
 
 ::: methode
