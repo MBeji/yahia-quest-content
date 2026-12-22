@@ -1,0 +1,168 @@
+{
+  "title": "⭐ Exercice : Premiers bilans de forces",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un robot de livraison de 12 kg démarre en ligne droite avec une accélération de 0,50 m·s⁻². Quelle est la valeur de la somme des forces qu'il subit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,042 N",
+          "misconceptionTag": "phys.dyn.rfd-grandeurs-mal-combinees"
+        },
+        {
+          "id": "b",
+          "text": "6,0 N"
+        },
+        {
+          "id": "c",
+          "text": "24 N",
+          "misconceptionTag": "phys.dyn.rfd-grandeurs-mal-combinees"
+        },
+        {
+          "id": "d",
+          "text": "118 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D'après la RFD, F = m a = 12 × 0,50 = 6,0 N.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On étudie le système {robot + colis posé dessus} qui roule sur le sol. Laquelle de ces forces est intérieure à ce système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le poids du colis"
+        },
+        {
+          "id": "b",
+          "text": "La réaction exercée par le sol sur les roues du robot"
+        },
+        {
+          "id": "c",
+          "text": "Le poids du robot"
+        },
+        {
+          "id": "d",
+          "text": "La force exercée par le colis sur le robot"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une force intérieure s'exerce entre deux parties du système : ici le colis sur le robot. Les poids viennent de la Terre et la réaction vient du sol, qui sont hors du système.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux wagonnets roulent dans le même sens. Celui de 2,0 kg va à 3,0 m·s⁻¹ et le centre d'inertie de l'ensemble va à 4,0 m·s⁻¹. Quelle est la vitesse de l'autre wagonnet, de 1,0 kg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,5 m·s⁻¹",
+          "misconceptionTag": "phys.dyn.barycentre-cote-inverse"
+        },
+        {
+          "id": "b",
+          "text": "5,0 m·s⁻¹",
+          "misconceptionTag": "phys.dyn.barycentre-moyenne-simple"
+        },
+        {
+          "id": "c",
+          "text": "6,0 m·s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "12 m·s⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(2,0 + 1,0) × 4,0 = 2,0 × 3,0 + 1,0 × v, donc v = 12 − 6,0 = 6,0 m·s⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pousse une caisse de 15 kg sur un sol horizontal avec une force de 60 N inclinée de 30° vers le bas par rapport à l'horizontale (g = 9,8 N/kg ; sin 30° = 0,50 ; cos 30° = 0,866). Quelle est la valeur de la réaction normale du sol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "117 N",
+          "misconceptionTag": "phys.dyn.composante-verticale-signe"
+        },
+        {
+          "id": "b",
+          "text": "147 N",
+          "misconceptionTag": "phys.dyn.normale-egale-poids"
+        },
+        {
+          "id": "c",
+          "text": "177 N"
+        },
+        {
+          "id": "d",
+          "text": "199 N",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Axe vertical vers le haut : R_n − m g − F sin 30° = 0. Donc R_n = 147 + 30 = 177 N : la poussée vers le bas appuie la caisse sur le sol.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quatre solides sont posés sans vitesse initiale sur des plans inclinés (g = 9,8 N/kg). Pour chacun, f est la valeur qu'aurait le frottement pendant le glissement. Coche ceux qui peuvent se mettre à glisser. On donne sin 10° = 0,174 ; sin 15° = 0,259 ; sin 20° = 0,342 ; sin 30° = 0,50.",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 2,0 kg ; α = 20° ; f = 5,0 N"
+        },
+        {
+          "id": "b",
+          "text": "m = 1,0 kg ; α = 30° ; f = 6,0 N"
+        },
+        {
+          "id": "c",
+          "text": "m = 5,0 kg ; α = 10° ; f = 8,0 N"
+        },
+        {
+          "id": "d",
+          "text": "m = 3,0 kg ; α = 15° ; f = 9,0 N"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On compare f à m g sin α. Pour 2,0 kg à 20° : 6,7 N > 5,0 N, glissement ; 1,0 kg à 30° : 4,9 N < 6,0 N, repos ; 5,0 kg à 10° : 8,5 N > 8,0 N, glissement ; 3,0 kg à 15° : 7,6 N < 9,0 N, repos.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un colis de 5,0 kg descend un toboggan droit incliné de 30°, à vitesse constante (g = 9,8 N/kg). Quelle est la valeur de la force de frottement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 N"
+        },
+        {
+          "id": "b",
+          "text": "25 N"
+        },
+        {
+          "id": "c",
+          "text": "42 N",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "d",
+          "text": "49 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Vitesse constante en ligne droite : la somme des forces est nulle. Le long de la pente, f = m g sin 30° = 5,0 × 9,8 × 0,50 ≈ 25 N.",
+      "difficulty": 1
+    }
+  ]
+}
