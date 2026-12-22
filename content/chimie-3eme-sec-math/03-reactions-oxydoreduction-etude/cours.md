@@ -103,6 +103,7 @@ Les trois nombres écrits au-dessus des atomes sont les charges fictives ; leur 
 
 ::: propriete
 **Corps simple et ion monoatomique** — Dans un corps simple (H₂, Cl₂, Fe), n.o. = 0. Dans un ion monoatomique, n.o. = charge de l'ion (Al³⁺ : +III).
+Le n.o. sert à nommer le cation : Fe²⁺ est l'ion fer (II), Fe³⁺ l'ion fer (III).
 Cas limite : le n.o. n'est pas une charge réelle dans une molécule ; CO₂ ne contient pas d'ion C⁴⁺.
 :::
 
@@ -123,6 +124,15 @@ n.o. : charge fictive après coupure au profit du plus électronégatif ; 0 pour
 Un conservateur du vin apporte des ions hydrogénosulfite HSO₃⁻, qui protègent la boisson en s'oxydant à sa place.
 Dessiner leur formule développée serait long : quel est le n.o. du soufre, sans aucun schéma ?
 
+::: exemple Le soufre dans HSO₃⁻
+
+1. On pose x = n.o.(S). H et O ont les valeurs trouvées dans HClO : H à +I, chaque O à −II.
+2. On multiplie par le nombre d'atomes : (+I) pour l'unique H, 3 × (−II) pour les trois O.
+3. La somme doit valoir la charge de l'ion, −1 : (+I) + x + 3 × (−II) = −1.
+4. On résout : x = −1 − 1 + 6 = +4, soit +IV.
+
+:::
+
 ::: propriete
 **Règles pratiques** — Dans la plupart des composés, n.o.(O) = −II et n.o.(H) = +I. La somme des n.o., chacun multiplié par le nombre d'atomes, est égale à la charge de l'édifice.
 :::
@@ -134,15 +144,6 @@ Dessiner leur formule développée serait long : quel est le n.o. du soufre, san
 | hydrure de métal (LiH, CaH₂) | —       | −I        |
 
 Le tableau donne les valeurs à poser avant de chercher l'inconnue.
-
-::: exemple Le soufre dans HSO₃⁻
-
-1. On pose x = n.o.(S), et les valeurs connues : H à +I, chaque O à −II.
-2. La charge de l'ion est −1 : la somme doit valoir −1.
-3. (+I) + x + 3 × (−II) = −1.
-4. x = −1 − 1 + 6 = +4, soit +IV.
-
-:::
 
 ::: piege
 **Erreur : écrire une somme nulle pour un ion.** On trouve x = +V dans HSO₃⁻ au lieu de +IV. La somme vaut la charge : 0 seulement pour une molécule.
@@ -176,19 +177,20 @@ Ces molécules n'ont pas d'ions. Peut-on dire qui est oxydé ?
 :::
 
 ::: figure Sur l'axe des n.o., monter est une oxydation (N, de +II à +IV), descendre une réduction (O, de 0 à −II)
-<svg viewBox="0 0 320 250"><title>Variations du nombre d'oxydation sur un axe vertical</title>
-<path d="M70 230 V20" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M70 12 L64 24 H76 Z" fill="#0f172a"/>
-<path d="M65 40 H75 M65 75 H75 M65 110 H75 M65 145 H75 M65 180 H75 M65 215 H75" fill="none" stroke="#0f172a" stroke-width="2"/>
+<svg viewBox="0 0 320 285"><title>Variations du nombre d'oxydation sur un axe vertical</title>
+<path d="M70 265 V20" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M70 12 L64 24 H76 Z" fill="#0f172a"/>
+<path d="M65 40 H75 M65 75 H75 M65 110 H75 M65 145 H75 M65 180 H75 M65 215 H75 M65 250 H75" fill="none" stroke="#0f172a" stroke-width="2"/>
 <text x="55" y="45" text-anchor="end" font-size="13" fill="#0f172a">+IV</text>
 <text x="55" y="80" text-anchor="end" font-size="13" fill="#0f172a">+III</text>
 <text x="55" y="115" text-anchor="end" font-size="13" fill="#0f172a">+II</text>
-<text x="55" y="150" text-anchor="end" font-size="13" fill="#0f172a">0</text>
-<text x="55" y="185" text-anchor="end" font-size="13" fill="#0f172a">−I</text>
-<text x="55" y="220" text-anchor="end" font-size="13" fill="#0f172a">−II</text>
+<text x="55" y="150" text-anchor="end" font-size="13" fill="#0f172a">+I</text>
+<text x="55" y="185" text-anchor="end" font-size="13" fill="#0f172a">0</text>
+<text x="55" y="220" text-anchor="end" font-size="13" fill="#0f172a">−I</text>
+<text x="55" y="255" text-anchor="end" font-size="13" fill="#0f172a">−II</text>
 <path d="M130 110 V48" fill="none" stroke="#b91c1c" stroke-width="4"/><path d="M130 40 L123 52 H137 Z" fill="#b91c1c"/>
 <text x="142" y="80" font-size="13" fill="#b91c1c">N : oxydation</text>
-<path d="M235 145 V207" fill="none" stroke="#1d4ed8" stroke-width="4"/><path d="M235 215 L228 203 H242 Z" fill="#1d4ed8"/>
-<text x="228" y="135" text-anchor="middle" font-size="13" fill="#1d4ed8">O : réduction</text>
+<path d="M235 180 V242" fill="none" stroke="#1d4ed8" stroke-width="4"/><path d="M235 250 L228 238 H242 Z" fill="#1d4ed8"/>
+<text x="228" y="170" text-anchor="middle" font-size="13" fill="#1d4ed8">O : réduction</text>
 </svg>
 :::
 
@@ -212,12 +214,12 @@ Chaque flèche relie le n.o. de départ au n.o. d'arrivée du même élément.
 Cas limite : sans variation d'aucun n.o. (un précipité, un échange de H⁺), la réaction n'est pas redox.
 :::
 
-::: verifie À toi : le gaz à l'eau
-C (sd) + H₂O (g) → CO (g) + H₂ (g). Qui est l'oxydant ? le réducteur ?
+::: verifie À toi : le magnésium dans le dioxyde de carbone
+Un ruban de magnésium continue de brûler dans CO₂ : 2 Mg (sd) + CO₂ (g) → 2 MgO (sd) + C (sd). Écrire les symboles des deux couples mis en jeu.
 
 ---
 
-C passe de 0 à +II : le carbone est oxydé, c'est le réducteur. H passe de +I (dans H₂O) à 0 (dans H₂) : H₂O est réduite, c'est l'oxydant. O reste à −II.
+Mg passe de 0 à +II et C de +IV à 0. La forme oxydée, où le n.o. est le plus élevé, s'écrit en premier : MgO/Mg et CO₂/C.
 :::
 
 ::: retenir
@@ -229,17 +231,17 @@ Oxydation : le n.o. monte ; réduction : il descend ; un couple partage un élé
 On peut oxyder le chlorure d'hydrogène gazeux par le dioxygène : il se forme du dichlore et de l'eau. L'équation n'a pas d'ions, donc pas de demi-équations à additionner.
 Comment trouver les coefficients ?
 
-::: methode
-**La règle des n.o.** (1) Calculer les n.o. qui changent. (2) Compter la montée et la descente par molécule de réactif. (3) Choisir des coefficients pour que le total monté égale le total descendu. (4) Ajuster les autres éléments.
-:::
-
 ::: exemple HCl (g) + O₂ (g) → Cl₂ (g) + H₂O (g)
 
-1. Cl monte de −I à 0 : +1 par HCl. O descend de 0 à −II : chaque O₂, avec ses deux O, descend de 4.
-2. Pour compenser une descente de 4, il faut 4 HCl qui montent chacun de 1.
-3. Les 4 Cl donnent 2 Cl₂.
-4. Les 4 H et les 2 O donnent 2 H₂O : 4 HCl + O₂ → 2 Cl₂ + 2 H₂O.
+1. Les n.o. qui changent : Cl passe de −I à 0, O de 0 à −II. H reste à +I.
+2. Par molécule : HCl monte de 1 ; O₂, avec ses deux O, descend de 4.
+3. Pour compenser une descente de 4, il faut 4 HCl pour 1 O₂ ; les 4 Cl donnent 2 Cl₂.
+4. On ajuste le reste : 4 H et 2 O donnent 2 H₂O, soit 4 HCl + O₂ → 2 Cl₂ + 2 H₂O.
 
+:::
+
+::: methode
+**La règle des n.o.** (1) Calculer les n.o. qui changent. (2) Compter la montée et la descente par molécule de réactif. (3) Choisir des coefficients pour que le total monté égale le total descendu. (4) Ajuster les autres éléments.
 :::
 
 ::: piege
@@ -301,15 +303,16 @@ La couche grise du bas est le fer, plus dense, et celle du dessus l'oxyde d'alum
 
 ::: propriete
 **Oxyde + réducteur** — Le métal de l'oxyde est réduit (jusqu'à 0), le réducteur (Al, C, CO) est oxydé, l'oxygène garde −II.
+Ainsi C (sd) + 2 CuO (sd) → CO₂ (g) + 2 Cu (sd) et, dans le haut fourneau, 3 CO (g) + Fe₂O₃ (sd) → 2 Fe (sd) + 3 CO₂ (g).
 Cas limite : avec une quantité de réducteur trop faible, une partie de l'oxyde reste ; on compare n / coefficient.
 :::
 
-::: verifie À toi : le haut fourneau
-Dans 3 CO (g) + Fe₂O₃ (sd) → 2 Fe (sd) + 3 CO₂ (g), montrer que les électrons s'équilibrent.
+::: verifie À toi : quel oxyde économise l'aluminium ?
+Pour obtenir 1 mol de fer par aluminothermie, vaut-il mieux partir de FeO ou de Fe₂O₃ si l'on veut dépenser le moins d'aluminium ?
 
 ---
 
-C monte de +II à +IV : +2 par CO, soit +6 pour 3 CO. Fe descend de +III à 0 : −3 par Fe, soit −6 pour 2 Fe. Les deux totaux sont égaux.
+Chaque Al fournit 3 électrons. Un Fe en capte 2 dans FeO (+II vers 0) et 3 dans Fe₂O₃ (+III vers 0). Il faut donc 2/3 mol d'Al avec FeO contre 1 mol avec Fe₂O₃ : FeO est le plus économe.
 :::
 
 ::: retenir
@@ -321,18 +324,19 @@ Réduire un oxyde : le métal descend à 0, le réducteur monte, l'oxygène rest
 On verse de l'eau oxygénée H₂O₂ dans une solution incolore d'iodure de potassium acidifiée par l'acide sulfurique : le mélange brunit peu à peu, du diiode apparaît.
 Quelles sont les deux demi-équations ?
 
-::: methode
-**Quatre étapes en milieu acide** (1) Électrons : variation du n.o. × nombre d'atomes. (2) Oxygène : ajouter H₂O. (3) Hydrogène : ajouter H⁺. (4) Remplacer chaque H⁺ par H₃O⁺, avec autant de H₂O de l'autre côté. La charge doit alors se conserver.
-:::
-
 ::: exemple Le couple H₂O₂/H₂O, puis le bilan
 
 1. O passe de −I à −II : 1 électron par O, soit 2 pour H₂O₂ : H₂O₂ + 2 e⁻ + … ⇆ H₂O.
 2. Deux O à gauche : H₂O₂ + 2 e⁻ + … ⇆ 2 H₂O.
 3. Quatre H à droite : H₂O₂ + 2 e⁻ + 2 H⁺ ⇆ 2 H₂O.
 4. Avec H₃O⁺ : H₂O₂ + 2 e⁻ + 2 H₃O⁺ ⇆ 4 H₂O (charges : 0 à gauche, 0 à droite).
-5. Pour I⁻ : 2 I⁻ ⇆ I₂ + 2 e⁻. La somme des deux donne H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O.
 
+Pour I⁻ : 2 I⁻ ⇆ I₂ + 2 e⁻. La somme des deux donne H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O.
+
+:::
+
+::: methode
+**Quatre étapes en milieu acide** (1) Électrons : variation du n.o. × nombre d'atomes. (2) Oxygène : ajouter H₂O. (3) Hydrogène : ajouter H⁺. (4) Remplacer chaque H⁺ par H₃O⁺, avec autant de H₂O de l'autre côté. La charge doit alors se conserver.
 :::
 
 ::: piege
@@ -383,7 +387,7 @@ La flèche montante est l'oxydation, la flèche descendante la réduction.
 
 ::: exemple Concentration d'une eau à 10 volumes
 
-1. Décomposition : 2 H₂O₂ → 2 H₂O + O₂ ; H₂O₂ est oxydant (couple H₂O₂/H₂O) et réducteur (couple O₂/H₂O₂).
+1. Décomposition : 2 H₂O₂ → 2 H₂O + O₂ ; H₂O₂ est oxydant (couple H₂O₂/H₂O) et réducteur (couple O₂/H₂O₂). Pour ce second couple : H₂O₂ + 2 H₂O ⇆ O₂ + 2 H₃O⁺ + 2 e⁻.
 2. Pour 1 L : n(O₂) = 10 / 22,4 = 0,446 mol.
 3. D'après l'équation, n(H₂O₂) = 2 × 0,446 = 0,893 mol, donc c = 0,893 mol·L⁻¹.
 4. Masse : 0,893 × 34 = 30,4 g par litre, environ 3 % de la masse d'un litre (1010 g avec ρ = 1,01 g·cm⁻³).
@@ -397,14 +401,15 @@ La flèche montante est l'oxydation, la flèche descendante la réduction.
 ::: propriete
 **Titre et concentration** — c = 2 N / V_M, en mol·L⁻¹.
 Cas limite : après une dilution, c est divisée par le facteur de dilution, et le titre aussi.
+L'eau de Javel vient aussi d'une dismutation : Cl₂ + 2 OH⁻ → ClO⁻ + Cl⁻ + H₂O, où Cl passe de 0 à +I et à −I.
 :::
 
-::: verifie À toi : le dichlore dans la soude
-Montrer que Cl₂ + 2 OH⁻ → ClO⁻ + Cl⁻ + H₂O est une dismutation.
+::: verifie À toi : le monoxyde de carbone tout seul
+Dans les zones les moins chaudes du haut fourneau, 2 CO (g) → C (sd) + CO₂ (g). Quelle fraction du carbone est oxydée ? Est-ce une dismutation ?
 
 ---
 
-Cl vaut 0 dans Cl₂, +I dans ClO⁻ et −I dans Cl⁻ : le même élément, issu de la même molécule, monte et descend. Une moitié est oxydée, l'autre réduite.
+Dans CO, C vaut +II. Il monte à +IV dans CO₂ et descend à 0 dans C : une moitié est oxydée, l'autre réduite. Le même élément de la même entité fait les deux : c'est une dismutation.
 :::
 
 ::: retenir

@@ -27,105 +27,103 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quel est le nombre d'oxydation du chlore dans l'ion chlorate ClO₃⁻ ?",
+      "prompt": "Une entité est formée d'un atome de manganèse, de n.o. +VI, et de quatre atomes d'oxygène, chacun de n.o. −II. Quelle est sa charge, en charges élémentaires ?",
       "options": [
         {
           "id": "a",
-          "text": "+III"
+          "text": "−2"
         },
         {
           "id": "b",
-          "text": "+V"
+          "text": "−1"
         },
         {
           "id": "c",
-          "text": "+VI",
+          "text": "0",
           "misconceptionTag": "phys.no.somme-nulle-pour-un-ion"
         },
         {
           "id": "d",
-          "text": "+VII"
+          "text": "+2"
         }
       ],
-      "correctOption": "b",
-      "explanation": "x + 3 × (−II) = −1 (la charge de l'ion), donc x = +V. La valeur +VI écrit une somme nulle ; la valeur +VII ajoute la charge au lieu de la retrancher ; +III compte un oxygène de moins.",
+      "correctOption": "a",
+      "explanation": "La charge est la somme des n.o. : +6 + 4 × (−2) = −2. C'est l'ion MnO₄²⁻. Répondre 0, c'est croire la somme toujours nulle ; +2 inverse le signe ; −1 est la charge de MnO₄⁻, où le manganèse est à +VII.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans le peroxyde de sodium Na₂O₂, le sodium a le n.o. +I. Quel est celui de l'oxygène ?",
+      "prompt": "Dans lequel de ces composés l'hydrogène a-t-il le n.o. −I ?",
       "options": [
         {
           "id": "a",
-          "text": "−II",
-          "misconceptionTag": "phys.no.oxygene-toujours-moins-ii"
+          "text": "HCl"
         },
         {
           "id": "b",
+          "text": "NaOH"
+        },
+        {
+          "id": "c",
+          "text": "NaH"
+        },
+        {
+          "id": "d",
+          "text": "NH₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans NaH, hydrure de métal, l'hydrogène est plus électronégatif que le sodium : il garde le doublet, n.o.(H) = −I et n.o.(Na) = +I. Dans HCl, NaOH et NH₃, il est lié à Cl, O ou N, plus électronégatifs que lui : +I.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Avec les entités H₂S, HS⁻ et SO₂, combien de couples redox différents peut-on former ?",
+      "options": [
+        {
+          "id": "a",
           "text": "0"
         },
         {
-          "id": "c",
-          "text": "+I"
-        },
-        {
-          "id": "d",
-          "text": "−I"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La somme est nulle : 2 × (+I) + 2x = 0, donc x = −I, comme dans tout peroxyde. La valeur −II applique la règle générale sans vérifier la somme, qui vaudrait alors −2 au lieu de 0.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Un élève affirme que HPO₄²⁻ et PO₄³⁻ forment un couple redox. Qu'en penser ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Il a raison : les deux entités ne portent pas la même charge électrique",
-          "misconceptionTag": "phys.no.couple-acide-base-pris-pour-redox"
-        },
-        {
           "id": "b",
-          "text": "Il a tort : le n.o. du phosphore est le même dans les deux"
+          "text": "1"
         },
         {
           "id": "c",
-          "text": "Il a raison : les deux entités diffèrent d'un hydrogène",
-          "misconceptionTag": "phys.no.couple-acide-base-pris-pour-redox"
+          "text": "2"
         },
         {
           "id": "d",
-          "text": "Il a tort : aucune des deux entités ne contient un métal"
+          "text": "3",
+          "misconceptionTag": "phys.no.couple-acide-base-pris-pour-redox"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Dans HPO₄²⁻ : (+I) + x + 4 × (−II) = −2, soit x = +V ; dans PO₄³⁻ : x + 4 × (−II) = −3, soit x = +V. Aucun électron n'est échangé : ce n'est pas un couple redox. Une différence de charge ou d'hydrogène ne suffit pas, et un couple redox n'exige aucun métal.",
+      "correctOption": "c",
+      "explanation": "Le soufre vaut −II dans H₂S et dans HS⁻, +IV dans SO₂. Il y a 2 couples : SO₂/H₂S et SO₂/HS⁻. Compter 3 couples, c'est ajouter H₂S/HS⁻, où aucun n.o. ne change.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans l'épuration des fumées, une réaction s'écrit SO₂ (g) + 2 CO (g) → S (sd) + 2 CO₂ (g). Quelle entité est l'oxydant ?",
+      "prompt": "Dans laquelle de ces réactions SO₂ joue-t-il le rôle de réducteur ?",
       "options": [
         {
           "id": "a",
-          "text": "SO₂, car le soufre y descend de +IV à 0"
+          "text": "SO₂ (g) + 2 CO (g) → S (sd) + 2 CO₂ (g)",
+          "misconceptionTag": "phys.no.oxydation-reduction-inversees"
         },
         {
           "id": "b",
-          "text": "CO₂, car c'est l'espèce la plus riche en oxygène",
-          "misconceptionTag": "phys.no.oxygene-spectateur-pris-pour-oxydant"
+          "text": "2 SO₂ (g) + O₂ (g) → 2 SO₃ (g)"
         },
         {
           "id": "c",
-          "text": "CO, car le carbone y monte de +II à +IV",
+          "text": "SO₂ (g) + 2 H₂ (g) → S (sd) + 2 H₂O (g)",
           "misconceptionTag": "phys.no.oxydation-reduction-inversees"
         },
         {
           "id": "d",
-          "text": "S, car c'est un corps simple"
+          "text": "SO₂ (g) + CaO (sd) → CaSO₃ (sd)"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Le soufre de SO₂ descend de +IV à 0 : SO₂ capte des électrons, c'est l'oxydant. CO, dont le carbone monte, est le réducteur. L'oxygène garde −II partout, et un produit n'est pas l'oxydant de la réaction écrite.",
+      "correctOption": "b",
+      "explanation": "Un réducteur contient l'élément dont le n.o. monte. Dans 2 SO₂ + O₂ → 2 SO₃, le soufre passe de +IV à +VI : SO₂ est réducteur. Avec CO ou H₂, il descend de +IV à 0 : SO₂ est oxydant. Avec CaO, il reste à +IV : ce n'est pas une oxydoréduction.",
       "difficulty": 2
     }
   ]
