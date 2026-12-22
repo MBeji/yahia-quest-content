@@ -1,0 +1,114 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquêteur des flacons",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un alcool secondaire de formule C₅H₁₂O ne peut donner, sur alumine chauffée, qu'un seul alcène (sans tenir compte de la disposition dans l'espace). Lequel est-ce ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pentan-3-ol"
+        },
+        {
+          "id": "b",
+          "text": "Le pentan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "Le 3-méthylbutan-2-ol"
+        },
+        {
+          "id": "d",
+          "text": "Le 2-méthylbutan-2-ol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans le pentan-3-ol, les deux carbones voisins sont identiques : un seul alcène, le pent-2-ène. Le pentan-2-ol et le 3-méthylbutan-2-ol ont deux voisins différents, donc deux alcènes. Le 2-méthylbutan-2-ol est tertiaire.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien existe-t-il d'alcools tertiaires de formule brute C₆H₁₄O ? Répondre par un entier.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Le carbone fonctionnel porte trois groupes alkyles totalisant 5 carbones. Avec deux méthyles, le troisième groupe a 3 carbones, linéaire ou ramifié (2 alcools) ; avec un méthyle, il reste deux éthyles (1 alcool). Total : 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un excès de MnO₄⁻ acidifié transforme entièrement 3,0 g d'un alcool primaire saturé en 3,7 g d'acide carboxylique. Quel est l'alcool ? (M(C) = 12, M(H) = 1, M(O) = 16 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'éthanol"
+        },
+        {
+          "id": "b",
+          "text": "Le propan-1-ol"
+        },
+        {
+          "id": "c",
+          "text": "Le butan-1-ol"
+        },
+        {
+          "id": "d",
+          "text": "Le pentan-1-ol"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une mole d'alcool CₙH₂ₙ₊₂O (14n + 18) donne une mole d'acide CₙH₂ₙO₂ (14n + 32) : 3,0/(14n + 18) = 3,7/(14n + 32). On trouve 9,8 n = 29,4, donc n = 3 : le propan-1-ol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux molécules d'un alcool primaire saturé (A) donnent un éther de masse molaire 102 g·mol⁻¹. Quel acide obtient-on en oxydant (A) par un excès de MnO₄⁻ ? (M(C) = 12, M(H) = 1, M(O) = 16 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide propanoïque"
+        },
+        {
+          "id": "b",
+          "text": "L'acide 2-méthylpropanoïque"
+        },
+        {
+          "id": "c",
+          "text": "L'acide butanoïque"
+        },
+        {
+          "id": "d",
+          "text": "L'acide hexanoïque",
+          "misconceptionTag": "phys.alc.deshydratation-inter-intra-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'éther (CₙH₂ₙ₊₁)₂O a pour masse molaire 28n + 18 = 102, donc n = 3 : (A) est le propan-1-ol, qui donne l'acide propanoïque. Attribuer les 6 carbones de l'éther à un seul alcool conduit à tort à l'acide hexanoïque.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mélange de butan-2-ol et de 2-méthylpropan-2-ol pèse 14,8 g. Son oxydation ménagée complète par MnO₄⁻ en milieu acide consomme 0,030 mol d'ions permanganate. Quelle masse de 2-méthylpropan-2-ol contient-il, en g ? (M(C₄H₁₀O) = 74 g·mol⁻¹) Arrondir au centième.",
+      "answerKey": {
+        "value": 9.25,
+        "tolerance": 0.03,
+        "unit": "g"
+      },
+      "explanation": "Seul le butan-2-ol s'oxyde : n = 5/2 × 0,030 = 0,075 mol, soit 0,075 × 74 = 5,55 g. L'alcool tertiaire pèse 14,8 − 5,55 = 9,25 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On chauffe 12,0 g de propan-1-ol vers 140 °C avec de l'acide sulfurique concentré : la seule réaction est la formation de l'éther, et elle donne 1,35 g d'eau. Quel pourcentage de l'alcool a réagi ? (M(alcool) = 60 g·mol⁻¹ ; M(eau) = 18 g·mol⁻¹) Arrondir à l'unité.",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "n(eau) = 1,35 / 18 = 0,075 mol. Deux molécules d'alcool forment une molécule d'eau : 0,15 mol d'alcool a réagi sur 12,0 / 60 = 0,20 mol, soit 75 %.",
+      "difficulty": 3
+    }
+  ]
+}

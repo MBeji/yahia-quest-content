@@ -1,0 +1,151 @@
+{
+  "title": "⭐⭐ Révision (type examen) : mesurer et déduire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On brûle complètement 1 g de chacun de ces hydrocarbures. Les ranger par masse d'eau formée croissante.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₄"
+        },
+        {
+          "id": "b",
+          "text": "C₂H₂"
+        },
+        {
+          "id": "c",
+          "text": "C₂H₆"
+        },
+        {
+          "id": "d",
+          "text": "C₂H₄"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "À masse égale, l'eau formée croît avec %H : C₂H₂ (7,7 %), puis C₂H₄ (14,3 %), C₂H₆ (20 %) et CH₄ (25 %).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ballon vide de tout gaz pèse 80,000 g ; rempli d'air, 80,645 g ; rempli d'un gaz inconnu dans les mêmes conditions, 80,978 g. Quelle est la masse molaire de ce gaz, en g·mol⁻¹ ? Donnée : M(air) = 29 g·mol⁻¹. Arrondir à l'unité.",
+      "answerKey": {
+        "value": 44,
+        "tolerance": 0.5,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Les contenus pèsent 0,645 g (air) et 0,978 g (gaz), à volume égal : d = 0,978 / 0,645 = 1,52, puis M = 29 × d = 44 g·mol⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mélange d'amidon et d'oxyde de cuivre (II) est chauffé : le gaz formé trouble l'eau de chaux et des grains rouges de cuivre apparaissent. Quel rôle joue l'oxyde de cuivre (II) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il apporte le carbone qui se retrouve dans le gaz",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
+        },
+        {
+          "id": "b",
+          "text": "Il retient la vapeur d'eau formée dans le tube"
+        },
+        {
+          "id": "c",
+          "text": "Il fournit de l'oxygène au carbone de l'amidon"
+        },
+        {
+          "id": "d",
+          "text": "Il reçoit l'oxygène que contient l'amidon"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "CuO devient du cuivre : il a cédé son oxygène, qui sert à oxyder le carbone de l'amidon en CO₂. Il ne contient pas de carbone. S'il recevait de l'oxygène, il ne deviendrait pas du cuivre : il en perd.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel pourcentage massique d'oxygène l'analyse du glycérol pur, C₃H₈O₃, doit-elle donner ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(O) = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "17,4 %"
+        },
+        {
+          "id": "b",
+          "text": "52,2 %"
+        },
+        {
+          "id": "c",
+          "text": "39,1 %"
+        },
+        {
+          "id": "d",
+          "text": "48,0 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "M = 36 + 8 + 48 = 92 g·mol⁻¹ et %O = 100 × 48 / 92 = 52,2. La valeur 39,1 est %C, et 48 est la masse d'oxygène d'une mole, pas un pourcentage. 17,4 ne compte qu'un seul atome O sur trois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un montage d'analyse, un élève fait passer les produits de combustion d'abord dans le flacon d'eau de chaux, puis dans le flacon d'acide sulfurique concentré. Quelle erreur en résulte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le premier flacon gagne aussi de l'eau : m(CO₂) lue est trop grande"
+        },
+        {
+          "id": "b",
+          "text": "Le premier flacon ne retient plus rien : m(CO₂) lue est nulle"
+        },
+        {
+          "id": "c",
+          "text": "Le second flacon retient le CO₂ : m(H₂O) lue est trop grande"
+        },
+        {
+          "id": "d",
+          "text": "Aucune : chaque flacon ne retient que son produit, quel que soit l'ordre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'eau de chaux est une solution aqueuse froide : la vapeur d'eau s'y condense aussi. Sa prise de masse mêle CO₂ et eau, et l'acide placé après ne retrouve pas cette eau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On brûle une masse m d'un composé de masse molaire M et l'on recueille une masse m(CO₂). Les masses molaires étant en g·mol⁻¹, quelle expression donne directement le nombre x d'atomes de carbone par molécule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = M × m / (44 × m(CO₂))"
+        },
+        {
+          "id": "b",
+          "text": "x = M × m(CO₂) / (12 × m)",
+          "misconceptionTag": "phys.anorg.masse-produit-prise-pour-element"
+        },
+        {
+          "id": "c",
+          "text": "x = M × m(CO₂) / (44 × m)"
+        },
+        {
+          "id": "d",
+          "text": "x = 12 × m(CO₂) / (44 × m)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x = n(C) / n(composé) = (m(CO₂)/44) / (m/M). Le résultat est sans unité ; l'expression avec 12 au dénominateur traite toute la masse de CO₂ comme du carbone. L'expression sans M donne la fraction de carbone, pas un nombre d'atomes ; celle qui place m(CO₂) au dénominateur inverse le rapport.",
+      "difficulty": 3
+    }
+  ]
+}

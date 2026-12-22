@@ -1,0 +1,94 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Exercice 2 ⭐⭐⭐ : synthèse du trioxyde de soufre, bilan et température",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "La synthèse 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) est exothermique. Un système fermé contient au départ 4 mol de SO₂ et 2 mol de O₂. Sous P = 1 bar et à la température θ₁, il reste 0,6 mol de SO₂ à la fin. Quelle est la composition finale (SO₂ ; O₂ ; SO₃), en mol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,6 ; 0,3 ; 3,4"
+        },
+        {
+          "id": "b",
+          "text": "0,6 ; 1,7 ; 3,4"
+        },
+        {
+          "id": "c",
+          "text": "0,6 ; 0,3 ; 1,7",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "0,6 ; 0,6 ; 3,4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "4 − 2x = 0,6 donne x = 1,7 mol. Il reste 2 − 1,7 = 0,3 mol de O₂ et il se forme 2 × 1,7 = 3,4 mol de SO₃.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) est exothermique. Un système fermé contient au départ 4 mol de SO₂ et 2 mol de O₂. Sous P = 1 bar et à la température θ₁, il reste 0,6 mol de SO₂ à la fin. Que vaut le taux d'avancement final τ_f1 de la synthèse (sans unité, à 0,01 près) ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.85,
+        "tolerance": 0.006
+      },
+      "explanation": "x_f = (4 − 0,6)/2 = 1,7 mol. SO₂ et O₂ sont en proportions stœchiométriques : x_max = 2 mol, donc τ_f1 = 1,7/2 = 0,85.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) est exothermique. Un système fermé contient au départ 4 mol de SO₂ et 2 mol de O₂. Sous P = 1 bar et à la température θ₁, il reste 0,6 mol de SO₂ à la fin. Cette réaction est-elle totale ou limitée, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Totale, car le taux τ_f1 est très proche de 1"
+        },
+        {
+          "id": "b",
+          "text": "Totale, car SO₂ est presque consommé"
+        },
+        {
+          "id": "c",
+          "text": "Limitée, car il reste des réactifs à la fin"
+        },
+        {
+          "id": "d",
+          "text": "Limitée, car elle est exothermique"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il reste 0,6 mol de SO₂ (et de l'oxygène) alors que la composition n'évolue plus : τ_f1 = 0,85 < 1. Une réaction avancée n'est pas pour autant totale, et le caractère exothermique n'en dit rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse 2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) est exothermique. Un système fermé contient au départ 4 mol de SO₂ et 2 mol de O₂. Sous P = 1 bar et à la température θ₁, il reste 0,6 mol de SO₂ à la fin. À P constante, on porte le système à θ₂ > θ₁. Comment le nouveau taux d'avancement final τ_f2 se compare-t-il à τ_f1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f2 > τ_f1, car chauffer favorise le sens exothermique",
+          "misconceptionTag": "phys.eq.endo-exo-inverse"
+        },
+        {
+          "id": "b",
+          "text": "τ_f2 < τ_f1, car chauffer favorise le sens endothermique"
+        },
+        {
+          "id": "c",
+          "text": "τ_f2 > τ_f1, car chauffer rend la réaction plus rapide"
+        },
+        {
+          "id": "d",
+          "text": "τ_f2 = τ_f1, car seule la pression agit sur les systèmes gazeux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D'après la loi de modération, une hausse de température fait se produire la réaction endothermique, ici la décomposition de SO₃ : τ_f2 < τ_f1. La vitesse, elle, ne change pas la composition d'équilibre.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -179,9 +179,9 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-3eme-sec-sciences-exp`) | ✅ validée R-7 | 14/14 | — pas d'examen national | — |
-| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/12 (01–03, non publiés) | — pas d'examen national | publier 01–03 ; écrire les chapitres 04–12 |
+| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 6/12 (01–03 publiés le 2026-12-22 ; 04–06 non publiés) | — pas d'examen national | publier 04–06 ; écrire les chapitres 07–12 |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 3/15 (ch.01-03) | — pas d'examen national | écrire les ch.04-15 (campagne en cours) ; réponses imprimées fausses listées au §6 de la fiche |
-| chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 🟡 4/12 | — pas d'examen national | écrire les ch. 05-12 ; réponses imprimées fausses listées au §6 de la fiche |
+| chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 🟡 7/12 | — pas d'examen national | écrire les ch. 08-12 ; réponses imprimées fausses listées au §6 de la fiche |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/13 (ch.01–03) | — pas d'examen national | écrire les ch.04–13 (campagne en cours) ; p.277 du manuel = doublon de p.276 |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 6/16 (ch.01-06) | — pas d'examen national | publier les ch.01-06 en production ; écrire les ch.07-16 (campagne en cours) |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 6/13 | — pas d'examen national | écrire la matière (7 chapitres) |
@@ -204,7 +204,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | ❌ à faire | missions d'examen ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
 | mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 35 missions de devoirs (salle blanche, vague 1, PR privé#1089) | sessions 2009-2014 non exploitées ; devoirs : vague 2 justifiée (100 % de signatures neuves), sur demande |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
-| chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ❌ 0/10 | ❌ à faire (épreuve de sciences physiques, partie chimie) | écrire la matière (10 chapitres) ; missions d'examen |
+| chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/10 | 🟡 22 sujets 2009-2019 transcrits (partie chimie) · 12 missions sur 43 | écrire les ch. 04-10 et leurs 31 missions d'examen ; réponses imprimées fausses listées au §6 de la fiche |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
