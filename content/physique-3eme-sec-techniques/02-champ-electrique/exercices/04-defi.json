@@ -1,0 +1,119 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les énigmes du champ",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une cuve à champ uniforme, un élève relève la tension entre deux sondes placées sur une même ligne de champ :\nAB = 2,0 cm → 0,90 V ; AB = 4,0 cm → 1,80 V ; AB = 6,0 cm → 2,40 V ; AB = 8,0 cm → 3,60 V\nUne seule de ces tensions a été mal notée. Quelle valeur, en volts, aurait-il dû noter à sa place ?",
+      "answerKey": {
+        "value": 2.7,
+        "tolerance": 0.02,
+        "unit": "V"
+      },
+      "explanation": "Le quotient U/AB vaut 45 V·m⁻¹ pour 2,0, 4,0 et 8,0 cm, mais 2,40/0,060 = 40 V·m⁻¹ pour 6,0 cm : c’est cette lecture qui est fausse. Il fallait noter U = 45 × 0,060 = 2,7 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Entre deux plaques P₁ et P₂, une boule chargée négativement s’écarte vers P₂ (figure).\n<svg viewBox=\"0 0 320 200\"><title>Pendule chargé entre deux plaques verticales, le fil incliné vers la plaque de droite</title><rect x=\"51\" y=\"20\" width=\"9\" height=\"164\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"260\" y=\"20\" width=\"9\" height=\"164\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"55\" y=\"13\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"></text><text x=\"265\" y=\"13\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"></text><text x=\"55\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P₁</text><text x=\"265\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P₂</text><line x1=\"130\" y1=\"26\" x2=\"190\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"26\" x2=\"207\" y2=\"136\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><circle cx=\"207\" cy=\"136\" r=\"8\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"207\" y=\"140.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text></svg>\nQuelle conclusion est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P₁ est positive et le champ va de P₁ vers P₂",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "b",
+          "text": "P₂ est positive et le champ va de P₁ vers P₂",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "c",
+          "text": "P₁ est positive et le champ va de P₂ vers P₁",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "d",
+          "text": "P₂ est positive et le champ va de P₂ vers P₁"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La boule subit une force vers P₂. Sa charge est négative : le champ est de sens contraire à la force, de P₂ vers P₁. Or il va de la plaque positive vers la plaque négative : P₂ est positive. Conclure que P₁ est positive revient à donner à la force le sens du champ, ce qui n’est vrai que pour une charge positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe donne la tension entre deux sondes en fonction de leur distance, sur une ligne de champ, dans deux cuves 1 et 2.\n<svg viewBox=\"0 0 340 220\"><title>Deux droites donnant la tension en fonction de la distance entre sondes dans deux cuves notées 1 et 2</title><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"102\" y1=\"180\" x2=\"102\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"102\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"154\" y1=\"180\" x2=\"154\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"206\" y1=\"180\" x2=\"206\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"206\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"258\" y1=\"180\" x2=\"258\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"258\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"310\" y1=\"180\" x2=\"310\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"310\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"50\" y1=\"180\" x2=\"310\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"184\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"50\" y1=\"155\" x2=\"310\" y2=\"155\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"159\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,8</text><line x1=\"50\" y1=\"130\" x2=\"310\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"134\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,6</text><line x1=\"50\" y1=\"105\" x2=\"310\" y2=\"105\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"109\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,4</text><line x1=\"50\" y1=\"80\" x2=\"310\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"84\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,2</text><line x1=\"50\" y1=\"55\" x2=\"310\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"59\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"50\" y1=\"30\" x2=\"310\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"42\" y=\"34\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,8</text><line x1=\"50\" y1=\"180\" x2=\"317\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"324,180 315,184 315,176\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,16 54,25 46,25\" fill=\"#0f172a\"/><text x=\"304\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">AB (cm)</text><text x=\"58\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U (V)</text><line x1=\"50\" y1=\"180\" x2=\"206\" y2=\"30\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><circle cx=\"154\" cy=\"80\" r=\"3.5\" fill=\"#0f6e56\"/><text x=\"216\" y=\"34\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"50\" y1=\"180\" x2=\"310\" y2=\"55\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><circle cx=\"258\" cy=\"80\" r=\"3.5\" fill=\"#c2410c\"/><text x=\"320\" y=\"59\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text></svg>\nUne même charge est placée dans la cuve 1 puis dans la cuve 2. Que vaut le rapport F₁/F₂ des forces qu’elle subit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,50"
+        },
+        {
+          "id": "b",
+          "text": "1,0"
+        },
+        {
+          "id": "c",
+          "text": "2,0"
+        },
+        {
+          "id": "d",
+          "text": "4,0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pente donne le champ : E₁ = 3,2/0,040 = 80 V·m⁻¹ et E₂ = 3,2/0,080 = 40 V·m⁻¹. F = |q|·E, donc F₁/F₂ = 2,0. La même tension 3,2 V est atteinte à des distances différentes : elle ne suffit pas à comparer les champs. 0,50 inverse le rapport ; 4,0 élève à tort le rapport des champs au carré.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En M, les droites (MA) et (MC) sont perpendiculaires et MA = MC. Une charge q_A = +4,0 nC est en A et une charge inconnue q_C est en C. Le champ résultant en M est dessiné sur la figure : il fait 37° avec le prolongement de [AM] (tan 37° ≈ 0,75).\n<svg viewBox=\"0 0 300 210\"><title>Charge A à gauche de M, charge C sous M, et champ résultant en M dirigé vers la droite et vers le bas</title><line x1=\"40\" y1=\"60\" x2=\"270\" y2=\"60\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"40\" x2=\"130\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><path d=\"M166 60 A36 36 0 0 1 158.8 81.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"184\" y=\"76\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">37°</text><line x1=\"130\" y1=\"60\" x2=\"204.4\" y2=\"115.8\" stroke=\"#0f6e56\" stroke-width=\"3\"/><polygon points=\"210,120 200.4,117.8 205.2,111.4\" fill=\"#0f6e56\"/><text x=\"220\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><circle cx=\"40\" cy=\"60\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"40\" y=\"64.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"130\" cy=\"150\" r=\"9\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"60\" r=\"3\" fill=\"#0f172a\"/><text x=\"40\" y=\"86\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"148\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"118\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text></svg>\nQuelle est la charge q_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5,3 nC"
+        },
+        {
+          "id": "b",
+          "text": "−3,0 nC"
+        },
+        {
+          "id": "c",
+          "text": "−2,4 nC"
+        },
+        {
+          "id": "d",
+          "text": "+3,0 nC",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La composante le long de (AM) est le champ de q_A ; la composante dirigée vers C est celui de q_C : le champ va vers C, donc q_C est négative. Les distances étant égales, |q_C|/q_A = E_C/E_A = tan 37° = 0,75, soit q_C = −3,0 nC. Diviser par 0,75 inverse le rapport ; multiplier par sin 37° confond le champ de q_A avec le champ résultant.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux charges de +5,0 nC chacune sont placées en A et en B, avec AB = 16 cm. M est un point de la médiatrice de [AB], à 6,0 cm du milieu I. On place en M une charge de −20 nC. Calculer, en micronewtons (µN), la valeur de la force électrique qu’elle subit. (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 108,
+        "tolerance": 1,
+        "unit": "µN"
+      },
+      "explanation": "AM = √(8,0² + 6,0²) = 10 cm, donc E₁ = E₂ = 9·10⁹ × 5,0·10⁻⁹/0,10² = 4500 V·m⁻¹. Les composantes parallèles à (AB) se compensent ; sur la médiatrice, E = 2 × 4500 × (6,0/10) = 5400 V·m⁻¹. F = |q|·E = 20·10⁻⁹ × 5400 = 1,08·10⁻⁴ N = 108 µN, dirigée vers I car la charge est négative. Additionner les valeurs (9000 V·m⁻¹) oublie l’angle entre les deux champs.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boule de masse 0,40 g et de charge −50 nC pend entre deux plaques verticales distantes de 5,0 cm. À l’équilibre, le fil fait 20° avec la verticale. Calculer la tension entre les plaques, en kV, au centième. (‖g⃗‖ = 9,8 N·kg⁻¹ ; tan 20° = 0,364)",
+      "answerKey": {
+        "value": 1.43,
+        "tolerance": 0.02,
+        "unit": "kV"
+      },
+      "explanation": "F = m·‖g⃗‖·tan α = 0,40·10⁻³ × 9,8 × 0,364 = 1,43·10⁻³ N ; E = F/|q| = 1,43·10⁻³/50·10⁻⁹ = 2,85·10⁴ V·m⁻¹ ; U = E·d = 2,85·10⁴ × 0,050 = 1,43·10³ V = 1,43 kV.",
+      "difficulty": 3
+    }
+  ]
+}
