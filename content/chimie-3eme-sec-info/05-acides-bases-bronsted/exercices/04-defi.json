@@ -1,0 +1,113 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les maîtres des solutions acides et basiques",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève dissout 4,8 L d'ammoniac dans l'eau pour obtenir 500 mL de solution (V_M = 24 L·mol⁻¹). Il écrit :\nÉtape 1 : n(NH₃) = 4,8 / 24 = 0,20 mol\nÉtape 2 : C = 0,20 / 0,500 = 0,40 mol·L⁻¹\nÉtape 3 : NH₃ (g) + H₂O → NH₄⁺ + OH⁻\nÉtape 4 : [OH⁻] = C = 0,40 mol·L⁻¹\nQuelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 3"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les étapes 1 et 2 sont justes. L'étape 3 est la première fausse : NH₃ est un électrolyte faible, sa réaction avec l'eau s'écrit avec ⇆. L'étape 4 en découle : l'élève croit l'ionisation totale et prend [OH⁻] = C, alors que [OH⁻] est inférieure à 0,40 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On prélève 40 mL d'acide nitrique à 0,50 mol·L⁻¹. Quel volume d'eau, en mL, faut-il ajouter pour obtenir [H₃O⁺] = 0,080 mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 210,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "n(H₃O⁺) = 0,50 × 0,040 = 0,020 mol, quantité conservée par la dilution. Le volume final est 0,020 / 0,080 = 0,25 L = 250 mL. Il faut donc ajouter 250 − 40 = 210 mL d'eau.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On fait réagir 7,2 L de chlorure d'hydrogène avec 4,8 L d'ammoniac (V_M = 24 L·mol⁻¹) ; la réaction entre ces gaz est totale. On dissout tout le solide et le gaz restant dans l'eau pour obtenir 500 mL. Que vaut [Cl⁻], en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.01,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(HCl) = 7,2 / 24 = 0,30 mol et n(NH₃) = 0,20 mol. Il se forme 0,20 mol de NH₄Cl et il reste 0,10 mol de HCl. NH₄Cl apporte 0,20 mol de Cl⁻ et HCl restant 0,10 mol : [Cl⁻] = 0,30 / 0,500 = 0,60 mol·L⁻¹, soit 0,6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détartrant contient de l'acide sulfamique NH₂SO₃H (M = 97 g·mol⁻¹), solide qui libère un seul H⁺. Quelle masse de ce solide, en g, faut-il pour éliminer 2,5 g de calcaire CaCO₃ (M = 100 g·mol⁻¹), sachant que 2 H₃O⁺ + CO₃²⁻ → CO₂ + 3 H₂O et que tout l'acide réagit ? Arrondir au centième.",
+      "answerKey": {
+        "value": 4.85,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "n(CaCO₃) = 2,5 / 100 = 0,025 mol, soit 0,025 mol de CO₃²⁻. Il faut deux fois plus de H₃O⁺, soit 0,050 mol, donc 0,050 mol d'acide. La masse est 0,050 × 97 = 4,85 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Trois solutions de même concentration 0,20 mol·L⁻¹ donnent ces mesures (données d'exercice) :\n\n| Solution | [H₃O⁺] (mol·L⁻¹) |\n| --- | --- |\n| X | 0,40 |\n| Y | 0,20 |\n| Z | 1,9·10⁻³ |\n\nCocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X peut être une solution d'acide sulfurique"
+        },
+        {
+          "id": "b",
+          "text": "Y peut être une solution d'acide nitrique"
+        },
+        {
+          "id": "c",
+          "text": "Le soluté de Z est un électrolyte faible"
+        },
+        {
+          "id": "d",
+          "text": "Z contient presque 0,20 mol·L⁻¹ de molécules non ionisées"
+        },
+        {
+          "id": "e",
+          "text": "Y contient autant de molécules du soluté que d'ions"
+        },
+        {
+          "id": "f",
+          "text": "X contient deux fois plus d'anions que d'ions H₃O⁺"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c", "d"]
+      },
+      "explanation": "X donne deux H₃O⁺ par molécule, comme H₂SO₄ ; Y en donne un, avec une ionisation totale comme HNO₃. Z n'est que très peu ionisé : environ 0,198 mol·L⁻¹ de molécules restent. Y n'a plus de molécules de soluté, et dans X il y a deux H₃O⁺ pour un anion.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une cuve, 100 L d'eau de pluie ont dissous 8,0 g de trioxyde de soufre SO₃ (M = 80 g·mol⁻¹), selon SO₃ + H₂O → H₂SO₄, puis H₂SO₄ s'ionise totalement. Que vaut [H₃O⁺], en mmol·L⁻¹ ? On néglige les autres ions.",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.02,
+        "unit": "mmol·L⁻¹"
+      },
+      "explanation": "n(SO₃) = 8,0 / 80 = 0,10 mol, qui donne 0,10 mol de H₂SO₄. Chaque molécule cède deux H⁺ : 0,20 mol de H₃O⁺ dans 100 L, soit 2,0·10⁻³ mol·L⁻¹ = 2,0 mmol·L⁻¹, soit 2 mmol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

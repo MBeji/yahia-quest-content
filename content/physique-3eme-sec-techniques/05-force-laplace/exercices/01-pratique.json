@@ -1,0 +1,192 @@
+{
+  "title": "⭐ Exercice : Trouver la force et la chiffrer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La figure montre en coupe un fil dans l'entrefer d'un aimant en U, courant sortant de la page : le fil est poussé vers la droite. On fait tourner l'aimant d'un quart de tour autour du fil, dans le sens des aiguilles d'une montre. Vers où le fil est-il alors poussé ?\n<svg viewBox=\"0 0 260 170\"><title>Aimant en U vu en coupe : branche N en haut, branche S en bas, fil perpendiculaire à la page avec courant sortant</title><rect x=\"60\" y=\"15\" width=\"140\" height=\"30\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"130\" y=\"35\" text-anchor=\"middle\" fill=\"#b91c1c\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><rect x=\"60\" y=\"125\" width=\"140\" height=\"30\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"130\" y=\"145\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><circle cx=\"130\" cy=\"85\" r=\"11\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"85\" r=\"3.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"152\" y=\"90\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la gauche",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "b",
+          "text": "Vers la droite"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut de la page",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Vers le bas de la page"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B⃗, d'abord vers le bas (de N vers S), pointe vers la gauche après le quart de tour. Pouce vers toi, index vers la gauche : le majeur pointe vers le bas. « Vers la gauche » est la direction de B⃗, et « vers la droite » suppose la force inchangée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil parcouru par 2,5 A traverse sur 20 cm un champ uniforme de 60 mT. On mesure sur lui une force de 12 mN. Quel angle aigu fait-il avec B⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24°"
+        },
+        {
+          "id": "b",
+          "text": "36°"
+        },
+        {
+          "id": "c",
+          "text": "66°",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+        },
+        {
+          "id": "d",
+          "text": "90°"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "sin α = F/(I·ℓ·B) = 0,012 / (2,5 × 0,20 × 0,060) = 0,40, donc α ≈ 24°. 66° vient du cosinus, 36° suppose F proportionnelle à α (0,40 × 90°), et 90° donnerait la force maximale, 30 mN.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Pour donner le sens de la force sur une tige placée entre les branches d'un aimant en U, remets la démarche dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placer le pouce selon I et l'index selon le vecteur B⃗ tracé"
+        },
+        {
+          "id": "b",
+          "text": "Repérer quelle branche de l'aimant est le pôle nord"
+        },
+        {
+          "id": "c",
+          "text": "Lire le sens de F⃗ sur le majeur"
+        },
+        {
+          "id": "d",
+          "text": "Tracer B⃗ dans l'entrefer, en partant de ce pôle vers l'autre"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Il faut le pôle nord pour orienter B⃗, puis B⃗ pour placer l'index, et les deux doigts placés pour lire le majeur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une portion de fil dans un champ subit 24 mN. On triple l'intensité et on réduit de moitié la longueur plongée dans le champ, sans changer B ni l'angle. Quelle est la nouvelle force ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 mN"
+        },
+        {
+          "id": "b",
+          "text": "36 mN"
+        },
+        {
+          "id": "c",
+          "text": "72 mN"
+        },
+        {
+          "id": "d",
+          "text": "144 mN"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F est proportionnelle à I et à ℓ : elle est multipliée par 3 × 1/2 = 1,5, soit 36 mN. 16 mN inverse le rapport, 72 mN oublie la longueur, 144 mN double la longueur au lieu de la diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil de 25 cm traverse, à angle droit, un aimant dont le champ couvre 5,0 cm de fil. On le remplace par un aimant de même champ qui en couvre 10 cm, le courant étant inchangé. Que devient la force ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa valeur ne change pas",
+          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+        },
+        {
+          "id": "b",
+          "text": "Sa valeur est multipliée par deux"
+        },
+        {
+          "id": "c",
+          "text": "Sa valeur est divisée par deux"
+        },
+        {
+          "id": "d",
+          "text": "Sa valeur est multipliée par quatre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ℓ est la portion plongée dans le champ, pas la longueur du fil : elle double, donc F double aussi. La longueur du fil, 25 cm, n'intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un observateur d'Ampère est couché sur un conducteur, le courant entrant par ses pieds et sortant par sa tête. Il constate que la force de Laplace pointe vers sa droite. Qu'en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il regarde à l'opposé du vecteur B⃗"
+        },
+        {
+          "id": "b",
+          "text": "Il regarde bien dans le sens de B⃗",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Le champ B⃗ est dirigé vers sa gauche"
+        },
+        {
+          "id": "d",
+          "text": "Le champ B⃗ est parallèle au conducteur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "S'il regardait selon B⃗, F⃗ serait à sa gauche. La trouver à droite montre qu'il regarde à l'opposé. Un champ dirigé vers sa gauche donnerait une force perpendiculaire à cette direction, et un champ parallèle au conducteur, une force nulle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tige pivote autour de son extrémité haute. On descend l'aimant le long de la tige : même champ, même longueur couverte, même courant, tige presque verticale. Qu'arrive-t-il à la force et à son moment par rapport à l'axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La force garde sa valeur et son moment augmente"
+        },
+        {
+          "id": "b",
+          "text": "La force et son moment gardent les mêmes valeurs",
+          "misconceptionTag": "phys.mag.point-application-mal-place"
+        },
+        {
+          "id": "c",
+          "text": "La force augmente et son moment augmente aussi"
+        },
+        {
+          "id": "d",
+          "text": "La force diminue et son moment reste le même"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "I, ℓ, B et l'angle sont inchangés : F aussi. Son point d'application, milieu de la portion dans le champ, descend : le bras de levier grandit, donc le moment augmente. Le moment inchangé supposerait la force fixée au milieu de la tige.",
+      "difficulty": 2
+    }
+  ]
+}

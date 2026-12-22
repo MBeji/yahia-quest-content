@@ -1,0 +1,135 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Enquêtes sur les forces",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur une table horizontale, un chariot de 0,80 kg est relié à un solide de 0,20 kg suspendu à la hauteur h = 0,50 m du sol (fil et poulie idéaux). Le frottement sur le chariot vaut 0,40 N pendant tout le mouvement, g = 9,8 N/kg. Lâché sans vitesse initiale, le système se met en mouvement ; le solide touche le sol et y reste. Quelle distance totale, en m, le chariot parcourt-il avant de s'arrêter (au centième) ? La table est assez longue.\n<svg viewBox=\"0 0 340 215\"><title>Solide sur une table relié par un fil passant sur une poulie à un solide suspendu</title><line x1=\"20\" y1=\"100\" x2=\"235\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><line x1=\"222\" y1=\"100\" x2=\"222\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"70\" y=\"64\" width=\"70\" height=\"36\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"140\" y1=\"82\" x2=\"240\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"240\" cy=\"94\" r=\"12\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"240\" cy=\"94\" r=\"2.5\" fill=\"#0f172a\"/><line x1=\"229\" y1=\"97\" x2=\"240\" y2=\"94\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"252\" y1=\"94\" x2=\"252\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"236\" y=\"140\" width=\"32\" height=\"32\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"105\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,80 kg</text><text x=\"276\" y=\"162\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,20 kg</text><line x1=\"200\" y1=\"205\" x2=\"300\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"284\" y1=\"172\" x2=\"284\" y2=\"205\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><line x1=\"278\" y1=\"172\" x2=\"290\" y2=\"172\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><text x=\"292\" y=\"193\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">h</text></svg>",
+      "answerKey": {
+        "value": 2.06,
+        "tolerance": 0.02,
+        "unit": "m"
+      },
+      "explanation": "Phase 1 : a₁ = (0,20 × 9,8 − 0,40)/1,0 = 1,56 m·s⁻², et v² = 2 × 1,56 × 0,50 = 1,56 m²·s⁻². Phase 2, fil détendu : a₂ = −0,40/0,80 = −0,50 m·s⁻², d₂ = 1,56/1,0 = 1,56 m. Total : 0,50 + 1,56 = 2,06 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur hisse une charge de 50 kg le long d'un plan incliné de 20° avec un câble parallèle au plan, et une accélération de 1,0 m·s⁻² vers le haut. La composante tangentielle de la réaction vaut 0,2 fois la composante normale (g = 9,8 N/kg ; sin 20° = 0,342 ; cos 20° = 0,940). Quelle est la tension du câble, en N (à l'unité) ?",
+      "answerKey": {
+        "value": 310,
+        "tolerance": 1,
+        "unit": "N"
+      },
+      "explanation": "R_n = 50 × 9,8 × 0,940 ≈ 461 N, donc f = 0,2 × 461 ≈ 92 N, vers le bas. Le long de la pente : F − m g sin α − f = m a, soit F ≈ 168 + 92 + 50 = 310 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un palet de 0,60 kg est lancé vers le haut d'un plan incliné rugueux puis redescend. La valeur de son accélération est 6,4 m·s⁻² à la montée et 3,4 m·s⁻² à la descente, avec le même frottement f. Quelle est la valeur de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,90 N"
+        },
+        {
+          "id": "b",
+          "text": "1,80 N"
+        },
+        {
+          "id": "c",
+          "text": "2,04 N",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "2,94 N"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Montée : g sin α + f/m = 6,4. Descente : g sin α − f/m = 3,4. En soustrayant : 2 f/m = 3,0, donc f = 0,60 × 1,5 = 0,90 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide de 4,0 kg est tiré sur un sol horizontal rugueux par une force de 20 N inclinée de 30° vers le haut. Sa loi horaire est x = 1,5 t² + 2,0 t (unités SI), et cos 30° = 0,866. Quelle est la valeur du frottement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,3 N"
+        },
+        {
+          "id": "b",
+          "text": "8,0 N",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
+        },
+        {
+          "id": "c",
+          "text": "11 N",
+          "misconceptionTag": "phys.cin.coefficient-t2-pris-pour-acceleration"
+        },
+        {
+          "id": "d",
+          "text": "29 N"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient de t² vaut a/2, donc a = 3,0 m·s⁻². Sur l'axe : F cos 30° − f = m a, soit f = 17,3 − 4,0 × 3,0 ≈ 5,3 N.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux luges, de masses 20 kg et 40 kg, sont lâchées sur la même pente. Le frottement a la même valeur pour les deux, et les deux glissent. Laquelle a la plus grande accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La luge de 20 kg"
+        },
+        {
+          "id": "b",
+          "text": "La luge de 40 kg"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : la masse se simplifie toujours sur une pente",
+          "misconceptionTag": "phys.dyn.masse-simplifiee-avec-frottement"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas le savoir sans la valeur de l'angle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "a = g sin α − f/m : à frottement égal, le terme retranché f/m est deux fois plus petit pour la luge de 40 kg, qui accélère donc davantage.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide S de 2,0 kg monte à vitesse constante le long d'un plan incliné de 30°. Il est tiré par un fil parallèle à la pente, qui passe sur une poulie et porte un solide suspendu (fil et poulie idéaux). Le frottement sur S vaut 2,0 N ; g = 9,8 N/kg ; sin 30° = 0,50 ; cos 30° = 0,866. Quelle est la masse du solide suspendu ?\n<svg viewBox=\"0 0 340 200\"><title>Solide S sur un plan incliné de 30 degrés, relié par un fil passant sur une poulie au sommet à un solide suspendu</title><polygon points=\"40,180 200,87.6 200,180\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"156.7,112.6 122.1,132.6 108.1,108.4 142.7,88.4\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"148.7\" y1=\"98.7\" x2=\"209.3\" y2=\"63.7\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"87.6\" x2=\"213.3\" y2=\"70.7\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"213.3\" cy=\"70.7\" r=\"8\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"221.3\" y1=\"70.7\" x2=\"221.3\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"207.3\" y=\"122\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"118\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"86\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80 kg",
+          "misconceptionTag": "phys.dyn.frottement-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "1,0 kg",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "c",
+          "text": "1,2 kg"
+        },
+        {
+          "id": "d",
+          "text": "1,9 kg",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Vitesse constante : la somme des forces est nulle sur chaque solide. Solide suspendu : T = m₁ g. Solide S, qui monte : T = m g sin 30° + f = 9,8 + 2,0 = 11,8 N, car le frottement est dirigé vers le bas de la pente. Donc m₁ = 11,8/9,8 ≈ 1,2 kg.",
+      "difficulty": 3
+    }
+  ]
+}

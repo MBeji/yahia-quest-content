@@ -1,0 +1,110 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : virages, diagrammes et poursuites",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "À une date donnée, un mobile sur une trajectoire courbe a une vitesse de 8,0 m/s et une accélération de 4,0 m/s² dont le vecteur fait un angle de 60° avec le vecteur vitesse. Quel est le rayon de courbure de la trajectoire en ce point, en m, arrondi au dixième ?",
+      "answerKey": {
+        "value": 18.5,
+        "tolerance": 0.1,
+        "unit": "m"
+      },
+      "explanation": "L'accélération normale est la composante perpendiculaire à v⃗ : a_N = a sin 60° = 3,46 m/s². Puis r = v²/a_N = 64/3,46 = 18,5 m. L'angle aigu indique aussi que a_T = a cos 60° est positive : le mobile accélère.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un solide suspendu oscille d'un mouvement rectiligne sinusoïdal sur un segment AB de milieu O. Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'accélération et l'élongation sont en opposition de phase"
+        },
+        {
+          "id": "b",
+          "text": "En allant de B vers O, le mobile a un mouvement accéléré"
+        },
+        {
+          "id": "c",
+          "text": "En allant de O vers A, le mobile a un mouvement accéléré"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse est en avance de phase de π/2 sur l'élongation"
+        },
+        {
+          "id": "e",
+          "text": "L'accélération garde la même valeur de A jusqu'à B"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "a = −ω²x est de signe opposé à x : opposition de phase. De B vers O, a⃗ dirigée vers O a le sens de v⃗ : le mouvement est accéléré. La dérivation de x avance la phase de π/2 pour v. De O vers A, a⃗ est dirigée vers O, à l'opposé de v⃗ : le mouvement est retardé. L'accélération, proportionnelle à x, varie au cours du trajet.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile part de l'origine au repos sur un axe, à t = 0, avec l'accélération a = 4 − 2t (en m/s², t en s). Quelle distance a-t-il parcourue quand sa vitesse s'annule de nouveau, en m, arrondie au centième ?",
+      "answerKey": {
+        "value": 10.67,
+        "tolerance": 0.02,
+        "unit": "m"
+      },
+      "explanation": "a varie : on cherche des primitives. v = 4t − t² (nulle à t = 0), puis x = 2t² − t³/3 (nulle à t = 0). La vitesse s'annule de nouveau à t = 4 s, sans avoir changé de signe auparavant : la distance vaut x(4) = 32 − 64/3 = 10,67 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le diagramme ci-dessous donne la vitesse d'un bus, en ligne droite, entre deux arrêts. Quelle est sa vitesse moyenne sur l'ensemble du trajet, en m/s, arrondie au centième ?\n\n<svg viewBox=\"0 0 340 174\"><title>Diagramme des vitesses d'un bus entre deux arrêts : montée, palier, descente</title><line x1=\"46.0\" y1=\"150.0\" x2=\"318.0\" y2=\"150.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"326.0,150.0 318.0,153.4 318.0,146.6\" fill=\"#0f172a\"/><line x1=\"46.0\" y1=\"150.0\" x2=\"46.0\" y2=\"26.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"46.0,18.0 49.4,26.0 42.6,26.0\" fill=\"#0f172a\"/><text x=\"322.0\" y=\"138.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"74.0\" y=\"16.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v (m/s)</text><polyline points=\"46.0,150.0 105.2,40.0 268.0,40.0 305.0,150.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"40.0\" x2=\"105.2\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"105.2\" y1=\"150.0\" x2=\"105.2\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"268.0\" y1=\"150.0\" x2=\"268.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"40.0\" y=\"44.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><text x=\"46.0\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"105.2\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><text x=\"268.0\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><text x=\"305.0\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">35</text></svg>",
+      "answerKey": {
+        "value": 8.14,
+        "tolerance": 0.02,
+        "unit": "m/s"
+      },
+      "explanation": "Montée : a = 10/8 = 1,25 m/s² et d = ½ × 1,25 × 8² = 40 m. Palier : 10 × 22 = 220 m. Freinage : a = −2 m/s² et 0 − 100 = 2 × (−2) × d donne 25 m. La distance totale vaut 285 m, la vitesse moyenne 285/35 = 8,14 m/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chariot en mouvement rectiligne uniformément accéléré porte un carton de 2,0 cm. Devant un premier capteur, le faisceau est masqué pendant 40 ms ; devant un second, placé 52,5 cm plus loin, pendant 16 ms. Quelle est son accélération, en m/s², arrondie au centième ?",
+      "answerKey": {
+        "value": 1.25,
+        "tolerance": 0.02,
+        "unit": "m/s²"
+      },
+      "explanation": "Les vitesses de passage valent v₁ = 0,020/0,040 = 0,50 m/s et v₂ = 0,020/0,016 = 1,25 m/s. La relation v₂² − v₁² = 2a d donne a = (1,5625 − 0,25)/(2 × 0,525) = 1,25 m/s².",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une voiture roule à 20 m/s constants sur une route droite. Au moment où elle passe devant un motard à l'arrêt, celui-ci démarre dans le même sens avec une accélération constante de 4,0 m/s². Quelle est la vitesse du motard, en m/s, quand il rejoint la voiture ?",
+      "answerKey": {
+        "value": 40,
+        "unit": "m/s"
+      },
+      "explanation": "On prend l'origine au point de départ du motard : x_voiture = 20t et x_moto = 2,0t². Il la rejoint quand 2,0t² = 20t, soit t = 10 s (t = 0 est le départ). Sa vitesse vaut alors v = 4,0 × 10 = 40 m/s, le double de celle de la voiture.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile est en mouvement rectiligne sinusoïdal de période 0,90 s sur un segment AB de milieu O, long de 12 cm ; l'axe est orienté de O vers B. À t = 0, il passe à mi-distance entre O et B en s'éloignant de O. Quelle est sa vitesse algébrique à la date 0,30 s, en m/s, arrondie au centième ?",
+      "answerKey": {
+        "value": -0.36,
+        "tolerance": 0.01,
+        "unit": "m/s"
+      },
+      "explanation": "L'amplitude est 0,060 m et ω = 2π/0,90 = 6,98 rad/s. À t = 0, sin φ_x = 0,5 et v positive : φ_x = π/6. À 0,30 s, la phase vaut 2π/3 + π/6 = 5π/6, donc v = ωX_m cos(5π/6) = 0,419 × (−0,866) = −0,36 m/s. Le piège courant est d'oublier la phase initiale, ce qui donne −0,21 m/s.",
+      "difficulty": 3
+    }
+  ]
+}

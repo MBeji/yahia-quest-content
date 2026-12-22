@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : transformation z ↦ z²/z̄ — invariants, antécédents et construction",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Si z = re^(iθ), avec r > 0 et θ réel, quelle est l'écriture exponentielle de z′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z′ = r e^(iθ)"
+        },
+        {
+          "id": "b",
+          "text": "z′ = r³ e^(iθ)"
+        },
+        {
+          "id": "c",
+          "text": "z′ = r e^(3iθ)"
+        },
+        {
+          "id": "d",
+          "text": "z′ = r³ e^(3iθ)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "z² = r² e^(2iθ) et z̄ = r e^(−iθ). Pour un quotient, les modules se divisent et les arguments se retranchent : z′ = (r²/r) e^(i(2θ − (−θ))) = r e^(3iθ) ✓. Ainsi OM′ = OM, et M′ a pour argument le triple de celui de M. Pièges courants : diviser par z au lieu de z̄ (on retrouve z = r e^(iθ)) ; multiplier par z̄ au lieu de diviser (z² z̄ = r³ e^(iθ)) ; ou confondre 1/z̄ avec z, ce qui donne z³ = r³ e^(3iθ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Quel est l'ensemble des points M distincts de O qui sont invariants, c'est-à-dire tels que M′ = M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'axe (O, v⃗)"
+        },
+        {
+          "id": "b",
+          "text": "L'axe (O, u⃗)"
+        },
+        {
+          "id": "c",
+          "text": "Les points d'affixe réelle strictement positive"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle trigonométrique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour z ≠ 0 : z′ = z ⟺ z²/z̄ = z ⟺ z = z̄ (on divise par z, non nul) ⟺ z est réel. Les points M distincts de O invariants sont donc les points de l'axe (O, u⃗) ✓. Par la forme exponentielle : r e^(3iθ) = r e^(iθ) ⟺ e^(2iθ) = 1 ⟺ θ ≡ 0 [π]. Pièges courants : confondre z = z̄ (z réel) avec z = −z̄ (z imaginaire pur), ce qui donne l'axe (O, v⃗) — or pour z = i, z′ = −1/(−i) = −i ≠ i ; résoudre θ ≡ 0 [2π] seulement, en perdant les réels négatifs (z = −2 donne z′ = 4/(−2) = −2) ; ou confondre OM′ = OM, vrai pour tout M, avec M′ = M, et croire que les points invariants sont ceux du cercle trigonométrique — or pour z = i, de module 1, z′ = −i ≠ i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Quel est l'ensemble des points M distincts de O tels que les droites (OM) et (OM′) sont perpendiculaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les quatre droites passant par O et par les points d'affixes e^(iπ/8), e^(i3π/8), e^(i5π/8) et e^(i7π/8)"
+        },
+        {
+          "id": "b",
+          "text": "La droite d'équation y = x"
+        },
+        {
+          "id": "c",
+          "text": "La réunion des axes (O, u⃗) et (O, v⃗)"
+        },
+        {
+          "id": "d",
+          "text": "Les droites d'équations y = x et y = −x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si θ est un argument de z, z′/z = z/z̄ = e^(2iθ). (OM) ⊥ (OM′) ⟺ z′/z est imaginaire pur ⟺ 2θ ≡ π/2 [π] ⟺ θ ≡ π/4 [π/2] : M est sur l'une des droites d'équations y = x et y = −x ✓. Contrôle avec z = 1 − i : z′ = −2i/(1 + i) = −1 − i, et (1 ; −1)·(−1 ; −1) = −1 + 1 = 0. Pièges courants : remplacer z′/z par z′/z̄ = e^(4iθ), ce qui conduit à 4θ ≡ π/2 [π] et à quatre droites d'angles π/8 + kπ/4 ; résoudre θ ≡ π/4 [π] seulement, en perdant la droite y = −x ; ou confondre « quotient imaginaire » et « quotient réel », ce qui donne les axes, où O, M et M′ sont alignés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Quels sont les antécédents du point N d'affixe −2i, c'est-à-dire les points M tels que M′ = N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "∛2 e^(−iπ/6), ∛2 e^(iπ/2) et ∛2 e^(−i5π/6)"
+        },
+        {
+          "id": "b",
+          "text": "2e^(−iπ/2), 2e^(iπ/6) et 2e^(i5π/6)"
+        },
+        {
+          "id": "c",
+          "text": "8e^(−iπ/2), 8e^(iπ/6) et 8e^(i5π/6)"
+        },
+        {
+          "id": "d",
+          "text": "2e^(−iπ/6), 2e^(iπ/2) et 2e^(−i5π/6)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M′ = N ⟺ z²/z̄ = w ⟺ z² = w z̄, avec w = −2i. En passant aux modules, |z|² = |w||z|, donc |z| = |w| = 2 ; en multipliant par z, z³ = w z z̄ = w|z|² = −2i × 4 = −8i = 8e^(−iπ/2). Réciproquement, une solution de z³ = −8i a pour module 2 et vérifie z³ = −2i z z̄, d'où z² = −2i z̄. Les solutions ont pour module 2 (car 2³ = 8) et pour arguments −π/6 + 2kπ/3, k ∈ {0 ; 1 ; 2} : −π/6, π/2 et 7π/6 ≡ −5π/6 [2π] ✓. Contrôle avec z = 2i : z² = −4 et z̄ = −2i, donc z′ = −4/(−2i) = 2/i = −2i. Pièges courants : résoudre z³ = −2i en oubliant le facteur |z|² (module ∛2) ; ne pas diviser l'argument −π/2 par 3 (on obtient les antécédents de 2i) ; ou, en plus, prendre 8 pour module au lieu de sa racine cubique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Quelle est la distance MM′ en fonction de z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2|Re(z)|"
+        },
+        {
+          "id": "b",
+          "text": "2|z|"
+        },
+        {
+          "id": "c",
+          "text": "2|Im(z)|"
+        },
+        {
+          "id": "d",
+          "text": "2|Im(z)|/|z|"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "z′ − z = (z² − z z̄)/z̄ = z(z − z̄)/z̄. Or z − z̄ = 2i Im(z) et |z/z̄| = |z|/|z̄| = 1, donc MM′ = |z′ − z| = |2i Im(z)| = 2|Im(z)| ✓. Contrôle avec z = 1 + i : z′ = 2i/(1 − i) = −1 + i, et MM′ = |−2| = 2 = 2 × 1. Pièges courants : écrire z − z̄ = 2Re(z) ; transformer l'inégalité triangulaire |z′ − z| ≤ |z′| + |z| = 2|z| en égalité ; ou oublier le facteur z au numérateur, ce qui fait apparaître une division par |z|.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. On admet que MM′ = 2|Im(z)|. Quel est l'ensemble Γ des points M tels que MM′ = 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une seule droite, d'équation y = 1, tangente au cercle trigonométrique"
+        },
+        {
+          "id": "b",
+          "text": "Deux droites, d'équations y = 1 et y = −1, tangentes au cercle trigonométrique"
+        },
+        {
+          "id": "c",
+          "text": "Deux droites, d'équations x = 1 et x = −1, tangentes au cercle trigonométrique"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle trigonométrique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "MM′ = 2 ⟺ |Im(z)| = 1 ⟺ Im(z) = 1 ou Im(z) = −1 : Γ est la réunion des droites d'équations y = 1 et y = −1, qui ne passent pas par O. Chacune est à la distance 1 de O : elle est donc tangente au cercle trigonométrique, aux points d'affixes i et −i ✓. Pièges courants : oublier la valeur absolue (on ne garde que y = 1) ; confondre partie imaginaire et partie réelle (droites x = ±1) ; ou remplacer MM′ par 2|z|, ce qui mène au cercle trigonométrique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Sur la figure, M est un point d'affixe z = re^(iθ), r > 0, et M₁ est son symétrique par rapport à l'axe (O, u⃗). Quelle construction donne le point M′ ?\n<svg viewBox=\"0 0 300 260\"><path d=\"M20 130 H290\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M150 248 V12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M290 130 l-8 -4 l0 8 z\" fill=\"#0f172a\"/><path d=\"M150 12 l-4 8 l8 0 z\" fill=\"#0f172a\"/><circle cx=\"150\" cy=\"130\" r=\"90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M150 130 L231.6 92\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><path d=\"M150 130 L231.6 168\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M180 130 A30 30 0 0 0 177.2 117.3\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f172a\"><circle cx=\"231.6\" cy=\"92\" r=\"4\"/><circle cx=\"231.6\" cy=\"168\" r=\"4\"/></g><g font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\"><text x=\"141\" y=\"146\" text-anchor=\"end\" fill=\"#0f172a\">O</text><text x=\"240\" y=\"86\" fill=\"#0f172a\">M</text><text x=\"240\" y=\"182\" fill=\"#b45309\">M₁</text><text x=\"190\" y=\"122\" fill=\"#0f6e56\">θ</text><text x=\"282\" y=\"146\" text-anchor=\"end\" fill=\"#0f172a\">u</text><text x=\"140\" y=\"24\" text-anchor=\"end\" fill=\"#0f172a\">v</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "M′ est le symétrique de M₁ par rapport au point O"
+        },
+        {
+          "id": "b",
+          "text": "M′ est le symétrique de M₁ par rapport à l'axe (O, v⃗)"
+        },
+        {
+          "id": "c",
+          "text": "M′ est sur le cercle de centre O passant par M, avec (OM⃗, OM′⃗) ≡ 3θ [2π]"
+        },
+        {
+          "id": "d",
+          "text": "M′ est le symétrique de M₁ par rapport à la droite (OM)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M₁ a pour affixe z̄ = re^(−iθ) et M′ a pour affixe z′ = re^(3iθ). Les points M₁, M et M′ sont sur le cercle centré en O de rayon r. De plus (OM₁⃗, OM⃗) ≡ θ − (−θ) = 2θ et (OM⃗, OM′⃗) ≡ 3θ − θ = 2θ [2π] : la demi-droite [OM) partage l'angle M₁OM′ en deux angles égaux et OM₁ = OM′, donc M′ est le symétrique de M₁ par rapport à la droite (OM) ✓. Pièges courants : prendre le symétrique de M₁ par rapport à O (affixe −z̄) ou par rapport à l'axe (O, v⃗) (affixe −z) ; ou reporter l'angle 3θ à partir de la demi-droite [OM) au lieu du vecteur u⃗, ce qui donne un point d'argument 4θ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), on associe à tout point M d'affixe z ≠ 0 le point M′ d'affixe z′ = z²/z̄. Quel est l'ensemble des points M distincts de O tels que M′ appartient à l'axe (O, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les trois droites passant par O et par les points d'affixes e^(iπ/6), i et e^(i5π/6)"
+        },
+        {
+          "id": "b",
+          "text": "La droite passant par O et par le point d'affixe e^(iπ/6)"
+        },
+        {
+          "id": "c",
+          "text": "Les trois demi-droites d'origine O passant par les points d'affixes e^(iπ/6), e^(i5π/6) et −i"
+        },
+        {
+          "id": "d",
+          "text": "La droite (O, v⃗)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z′ = r e^(3iθ) n'est jamais nul, et M′ ∈ (O, v⃗) ⟺ z′ est imaginaire pur ⟺ 3θ ≡ π/2 [π] ⟺ θ ≡ π/6 [π/3]. Les arguments π/6, π/2, 5π/6, 7π/6, 3π/2 et 11π/6 décrivent trois droites passant par O : celles qui passent par les points d'affixes e^(iπ/6), i et e^(i5π/6) ✓. Contrôle : z = e^(iπ/6) donne z′ = e^(iπ/2) = i. Pièges courants : ne pas diviser la période par 3 (θ ≡ π/6 [π], une seule droite) ; résoudre e^(3iθ) = i seulement (3θ ≡ π/2 [2π]), ce qui ne donne que trois demi-droites et oublie les images de partie imaginaire négative ; ou croire que M′ est sur (O, v⃗) seulement si M y est déjà — le contrôle ci-dessus montre le contraire.",
+      "difficulty": 3
+    }
+  ]
+}

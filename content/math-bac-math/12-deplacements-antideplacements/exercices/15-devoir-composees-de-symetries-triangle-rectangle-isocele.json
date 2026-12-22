@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : composées de symétries orthogonales et de déplacements dans un triangle rectangle isocèle",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). Quel est le déplacement f tel que f(A) = C et f(B) = A ?\n\n<svg viewBox=\"0 0 260 220\"><path d=\"M30 180 H245\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><path d=\"M50 205 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><path d=\"M245 180 l-7 -3.5 l0 7 z\" fill=\"#94a3b8\"/><path d=\"M50 20 l-3.5 7 l7 0 z\" fill=\"#94a3b8\"/><polygon points=\"50,180 170,180 50,60\" fill=\"#0f6e56\" opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M50 168 H62 V180\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g fill=\"#0f172a\"><circle cx=\"50\" cy=\"180\" r=\"4\"/><circle cx=\"170\" cy=\"180\" r=\"4\"/><circle cx=\"50\" cy=\"60\" r=\"4\"/><circle cx=\"110\" cy=\"120\" r=\"4\"/><circle cx=\"50\" cy=\"120\" r=\"4\"/></g><text x=\"34\" y=\"198\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"174\" y=\"198\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"34\" y=\"56\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"116\" y=\"116\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">I</text><text x=\"34\" y=\"124\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">K</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "la rotation de centre I et d'angle +π/2"
+        },
+        {
+          "id": "b",
+          "text": "la translation de vecteur AC⃗"
+        },
+        {
+          "id": "c",
+          "text": "la rotation de centre I et d'angle −π/2"
+        },
+        {
+          "id": "d",
+          "text": "la rotation de centre A et d'angle +π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB = CA = 2 ≠ 0, donc ce déplacement existe et il est unique. Son angle se lit entre un vecteur et son image : (AB⃗, CA⃗), avec AB⃗ = (2 ; 0) et CA⃗ = (0 ; −2), soit un quart de tour indirect, −π/2. Comme −π/2 ≢ 0 [2π], f est une rotation d'angle −π/2. Son centre Ω vérifie ΩA = ΩC et ΩB = ΩA : il est sur la médiatrice de [AC], d'équation y = 1, et sur celle de [AB], d'équation x = 1, donc Ω = I(1 ; 1). Contrôle : la rotation de centre I et d'angle −π/2 envoie (x ; y) sur (y ; 2 − x), donc A(0 ; 0) sur (0 ; 2) = C et B(2 ; 0) sur (0 ; 0) = A ✓. Piège classique : lire l'angle dans le sens direct ; la rotation de centre I et d'angle +π/2 envoie A sur B, pas sur C. Autres erreurs : prendre la rotation de centre A et d'angle +π/2, c'est-à-dire lire l'angle (AB⃗, AC⃗) du triangle en A au lieu de l'angle (AB⃗, CA⃗) entre un vecteur et son image, et centrer la rotation au sommet de l'angle droit, alors que A n'est pas fixe puisque f(A) = C ; se contenter de f(A) = C, que vérifie aussi la translation de vecteur AC⃗, mais celle-ci envoie B sur (2 ; 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). On cherche une droite Δ telle que S_Δ∘S_(AB) soit la translation de vecteur AC⃗. Quelle est cette droite Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la droite (KI)"
+        },
+        {
+          "id": "b",
+          "text": "la parallèle à (AB) passant par C"
+        },
+        {
+          "id": "c",
+          "text": "la droite (AC)"
+        },
+        {
+          "id": "d",
+          "text": "la symétrique de (KI) par rapport à (AB)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une translation de vecteur non nul est la composée de deux symétries d'axes parallèles, perpendiculaires à son vecteur : Δ doit donc être parallèle à (AB). D'après le cours, t_u⃗ = S_Δ∘S_(AB) lorsque Δ passe par le point K′ tel que AK′⃗ = ½u⃗, A étant un point de (AB). Ici ½AC⃗ = AK⃗ : Δ est la parallèle à (AB) passant par K, c'est-à-dire la droite des milieux (KI), d'équation y = 1 ✓. Contrôle : M(x ; y) ↦ (x ; −y) par S_(AB), puis ↦ (x ; 2 + y) par S_Δ, et (x ; 2 + y) = M + AC⃗ ✓. Piège classique : oublier le facteur ½ ; la parallèle à (AB) passant par C donne la translation de vecteur 2AC⃗. Autres erreurs : placer l'axe de l'autre côté de (AB), ce qui donne la translation de vecteur CA⃗ ; choisir une droite sécante à (AB), comme (AC) : la composée est alors une rotation, pas une translation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). Quelle est la nature de la composée S_(BC)∘S_(AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la rotation de centre B et d'angle π/2"
+        },
+        {
+          "id": "b",
+          "text": "la rotation de centre B et d'angle −π/2"
+        },
+        {
+          "id": "c",
+          "text": "la rotation de centre B et d'angle −π/4"
+        },
+        {
+          "id": "d",
+          "text": "la symétrie centrale de centre B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les droites (AB) et (BC) se coupent en B : la composée est une rotation de centre B, d'angle 2(D₁, D₂), où D₁ = (AB) est l'axe appliqué en premier et D₂ = (BC). Un vecteur directeur de (AB) est (1 ; 0), un vecteur directeur de (BC) est (−1 ; 1) : l'angle orienté de ces droites vaut 3π/4, c'est-à-dire −π/4 modulo π. L'angle de la rotation vaut donc 2 × (−π/4) = −π/2 ✓. Contrôle : S_(AB) envoie (x ; y) sur (x ; −y), puis S_(BC), d'axe x + y = 2, envoie (X ; Y) sur (2 − Y ; 2 − X) ; au total (x ; y) ↦ (2 + y ; 2 − x), qui fixe B(2 ; 0) et envoie A sur (2 ; 2), image de A par le quart de tour indirect de centre B ✓. Piège classique : inverser l'ordre des axes, ce qui change le signe de l'angle (+π/2). Autres erreurs : oublier de doubler l'angle des axes (−π/4) ; doubler l'angle droit en A au lieu de l'angle des axes en B (on obtient π, une symétrie centrale).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). On note r la rotation de centre I et d'angle −π/2, et t la translation de vecteur CA⃗. Quelle est la nature de r∘t ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la rotation de centre I et d'angle −π/2"
+        },
+        {
+          "id": "b",
+          "text": "la translation de vecteur BA⃗"
+        },
+        {
+          "id": "c",
+          "text": "la rotation de centre C et d'angle −π/2"
+        },
+        {
+          "id": "d",
+          "text": "la rotation de centre A et d'angle −π/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La composée d'une translation et d'une rotation d'angle −π/2 est une rotation de même angle −π/2. En écriture complexe, t : z ↦ z − 2i et r : z ↦ −i(z − 1 − i) + 1 + i = −iz + 2i. Donc r∘t : z ↦ −i(z − 2i) + 2i = −iz − 2 + 2i. Son centre a pour affixe (−2 + 2i)/(1 + i) = (−2 + 2i)(1 − i)/2 = 2i : c'est le point C ✓. Contrôle : t(C) = A, puis r(A) = C, donc C est bien fixe ✓. Piège classique : composer dans l'ordre inverse ; r∘t signifie « t d'abord », et t∘r : z ↦ −iz a pour centre A. Autres erreurs : croire que la translation laisse le centre I inchangé ; conclure à une translation, alors que les angles s'ajoutent : 0 + (−π/2) ≢ 0 [2π].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). La rotation ρ de centre C et d'angle −π/2 se décompose en ρ = S_(BC)∘S_Δ, où Δ est une droite passant par C. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la droite (AC)"
+        },
+        {
+          "id": "b",
+          "text": "la parallèle à (AB) passant par C"
+        },
+        {
+          "id": "c",
+          "text": "la parallèle à (AI) passant par C"
+        },
+        {
+          "id": "d",
+          "text": "la droite (BC)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une rotation de centre C et d'angle θ s'écrit S_(D′)∘S_D avec D et D′ passant par C et 2(D, D′) ≡ θ [2π]. Ici D′ = (BC) est imposée : il faut 2(Δ, (BC)) ≡ −π/2 [2π], soit (Δ, (BC)) ≡ −π/4 [π]. Un vecteur directeur de (BC), (−1 ; 1), fait l'angle 3π/4 avec u⃗ ; Δ fait donc l'angle 3π/4 + π/4 = π ≡ 0 [π] avec u⃗ : c'est la parallèle à (AB) passant par C, d'équation y = 2 ✓. Contrôle : S_Δ envoie (x ; y) sur (x ; 4 − y), puis S_(BC) sur (y − 2 ; 2 − x) ; ce point fixe C(0 ; 2) et envoie A(0 ; 0) sur (−2 ; 2), image de A par le quart de tour indirect de centre C ✓. Piège classique : se tromper de signe ; avec Δ = (AC), l'angle des axes vaut π/4 et la composée est la rotation d'angle +π/2. Autres erreurs : oublier le facteur 2, ce qui conduit à la parallèle à (AI) (la composée serait d'angle π) ; prendre Δ = (BC), ce qui donne l'identité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). Quelle est la nature de la composée h = S_(BC)∘S_(AB)∘S_(AC) ?\n\n<svg viewBox=\"0 0 260 220\"><path d=\"M30 180 H245\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><path d=\"M50 205 V20\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><path d=\"M245 180 l-7 -3.5 l0 7 z\" fill=\"#94a3b8\"/><path d=\"M50 20 l-3.5 7 l7 0 z\" fill=\"#94a3b8\"/><polygon points=\"50,180 170,180 50,60\" fill=\"#0f6e56\" opacity=\"0.12\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M50 168 H62 V180\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><g fill=\"#0f172a\"><circle cx=\"50\" cy=\"180\" r=\"4\"/><circle cx=\"170\" cy=\"180\" r=\"4\"/><circle cx=\"50\" cy=\"60\" r=\"4\"/><circle cx=\"110\" cy=\"120\" r=\"4\"/><circle cx=\"50\" cy=\"120\" r=\"4\"/></g><text x=\"34\" y=\"198\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"174\" y=\"198\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"34\" y=\"56\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text><text x=\"116\" y=\"116\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">I</text><text x=\"34\" y=\"124\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">K</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "une symétrie orthogonale"
+        },
+        {
+          "id": "b",
+          "text": "une rotation d'angle −π/2"
+        },
+        {
+          "id": "c",
+          "text": "une translation"
+        },
+        {
+          "id": "d",
+          "text": "une symétrie glissante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "h est la composée de trois symétries orthogonales : c'est un antidéplacement, donc ni une rotation ni une translation. Reste à savoir s'il a un point fixe. Les axes (AB) et (AC) sont perpendiculaires en A, donc S_(AB)∘S_(AC) est la symétrie centrale S_A, et h = S_(BC)∘S_A. Si h(M) = M, alors S_A(M) = S_(BC)(M) ; notons P ce point. A est le milieu de [MP], et (BC) est la médiatrice de [MP] (ou contient M si P = M, auquel cas M = A) : dans les deux cas A serait sur (BC), ce qui est faux. h n'a aucun point fixe, c'est donc une symétrie glissante ✓. Piège classique : croire que A, commun à (AB) et (AC), reste fixe ; S_(AB)∘S_(AC) fixe bien A, mais S_(BC) le déplace ensuite, puisque A n'est pas sur (BC), donc h n'est pas une symétrie orthogonale. Autre erreur : compter trois symétries et répondre par un déplacement (rotation ou translation), alors qu'un nombre impair de symétries renverse l'orientation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). On admet que h = S_(BC)∘S_(AB)∘S_(AC) est une symétrie glissante. Quel est son vecteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2AB⃗ + 2AC⃗"
+        },
+        {
+          "id": "b",
+          "text": "AI⃗"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ + AC⃗"
+        },
+        {
+          "id": "d",
+          "text": "BC⃗"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le vecteur u⃗ d'une symétrie glissante se lit sur h∘h, qui est la translation de vecteur 2u⃗. En coordonnées, h envoie (x ; y) sur (2 + y ; 2 + x), donc h∘h envoie (x ; y) sur (2 + (2 + x) ; 2 + (2 + y)) = (x + 4 ; y + 4) : 2u⃗ = (4 ; 4) et u⃗ = (2 ; 2) = AB⃗ + AC⃗ ✓. Piège classique : prendre le vecteur de h∘h pour celui de h, sans diviser par 2 (on trouve 2AB⃗ + 2AC⃗). Autres erreurs : diviser deux fois par 2 (on trouve AI⃗, puisque AI⃗ = ½(AB⃗ + AC⃗)) ; prendre la direction de (BC), axe de la dernière symétrie appliquée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABC est un triangle rectangle et isocèle en A, de sens direct, avec AB = AC = 2 ; I est le milieu de [BC] et K celui de [AC]. Dans le repère orthonormé direct (A ; u⃗, v⃗) tel que AB⃗ = 2u⃗ et AC⃗ = 2v⃗, on a A(0 ; 0), B(2 ; 0), C(0 ; 2), I(1 ; 1) et K(0 ; 1). La composée h = S_(BC)∘S_(AB)∘S_(AC) n'a aucun point fixe ; pour tout point M, le milieu de [M h(M)] se trouve sur une même droite, l'axe de h. Quelle est cette droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la droite (BC)"
+        },
+        {
+          "id": "b",
+          "text": "la droite (KI)"
+        },
+        {
+          "id": "c",
+          "text": "la parallèle à (BC) passant par A"
+        },
+        {
+          "id": "d",
+          "text": "la droite (AI)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour toute symétrie glissante, le milieu de [M h(M)] appartient à l'axe. En coordonnées, h envoie (x ; y) sur (2 + y ; 2 + x). Pour B(2 ; 0), h(B) = (2 ; 4) et le milieu de [B h(B)] est (2 ; 2). Pour K(0 ; 1), h(K) = (3 ; 2) et le milieu de [K h(K)] est (3/2 ; 3/2). L'axe passe par ces deux points : c'est la droite d'équation y = x, qui passe par A(0 ; 0) et I(1 ; 1), c'est-à-dire la droite (AI) ✓. Piège classique : prendre pour axe celui de la dernière symétrie appliquée, (BC), alors que la composée de trois symétries n'en garde aucun. Autres erreurs : se tromper de direction (parallèle à (BC)) ; confondre avec la droite des milieux (KI).",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des réactifs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Une solution incolore contient un seul cation parmi Pb²⁺, Zn²⁺ et Al³⁺. Associer chaque case de l'organigramme à son ion.\n\n<svg viewBox=\"0 0 340 250\"><title>Organigramme à compléter pour un cation incolore</title><g fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"><rect x=\"95\" y=\"8\" width=\"150\" height=\"30\" rx=\"6\"/><rect x=\"20\" y=\"92\" width=\"70\" height=\"30\" rx=\"6\"/><rect x=\"140\" y=\"92\" width=\"190\" height=\"30\" rx=\"6\"/><rect x=\"120\" y=\"190\" width=\"70\" height=\"30\" rx=\"6\"/><rect x=\"250\" y=\"190\" width=\"70\" height=\"30\" rx=\"6\"/></g><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M130 38 L55 92\"/><path d=\"M210 38 L235 92\"/><path d=\"M200 122 L155 190\"/><path d=\"M270 122 L285 190\"/></g><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"170\" y=\"28\">ajouter KI</text><text x=\"55\" y=\"112\">①</text><text x=\"235\" y=\"112\">soude, puis ammoniac</text><text x=\"155\" y=\"210\">②</text><text x=\"285\" y=\"210\">③</text></g><g font-size=\"12\" fill=\"#0f172a\"><text x=\"30\" y=\"65\">jaune</text><text x=\"230\" y=\"68\">rien</text><text x=\"160\" y=\"152\" text-anchor=\"end\">disparaît</text><text x=\"292\" y=\"152\">reste</text></g></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Case ①"
+        },
+        {
+          "id": "l2",
+          "text": "Case ②"
+        },
+        {
+          "id": "l3",
+          "text": "Case ③"
+        },
+        {
+          "id": "r1",
+          "text": "Al³⁺"
+        },
+        {
+          "id": "r2",
+          "text": "Pb²⁺"
+        },
+        {
+          "id": "r3",
+          "text": "Zn²⁺"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Un précipité jaune avec KI désigne Pb²⁺. Sinon, on forme le solide blanc avec la soude : il disparaît dans l'ammoniac pour Zn²⁺ et reste pour Al³⁺.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève verse d'un coup beaucoup de soude dans une solution de sulfate de zinc. Il ne voit aucun solide et écrit « pas de cation métallique ». Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La soude ne précipite jamais les ions Zn²⁺"
+        },
+        {
+          "id": "b",
+          "text": "Le solide s'est redissous dans l'excès : verser goutte à goutte"
+        },
+        {
+          "id": "c",
+          "text": "Les ions sulfate ont empêché la réaction : il faut les retirer d'abord"
+        },
+        {
+          "id": "d",
+          "text": "Le solide est invisible car la solution de zinc est incolore",
+          "misconceptionTag": "phys.ident.couleur-solution-suffit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Zn(OH)₂ se forme avec peu de soude, puis disparaît en ions zincate quand la soude est en excès. En versant goutte à goutte, on voit d'abord le précipité blanc.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution contient FeCl₃ et AlCl₃. On ajoute un large excès de soude, puis on filtre. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le solide retenu sur le filtre est Fe(OH)₃"
+        },
+        {
+          "id": "b",
+          "text": "Le liquide filtré contient des ions aluminate AlO₂⁻"
+        },
+        {
+          "id": "c",
+          "text": "Le solide retenu contient aussi Al(OH)₃"
+        },
+        {
+          "id": "d",
+          "text": "Le liquide filtré contient encore les ions Cl⁻"
+        },
+        {
+          "id": "e",
+          "text": "Le liquide filtré est jaune rouille"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Fe(OH)₃ ne se dissout pas dans l'excès de soude, alors que Al(OH)₃ donne l'ion aluminate dissous. Les ions Cl⁻ n'ont pas réagi. Les ions Fe³⁺ étant dans le solide, le liquide n'est plus jaune rouille.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur 20 mL d'une solution de chlorure d'aluminium, un excès de nitrate d'argent donne 0,4302 g de AgCl. Sur 20 mL de la même solution, on ajoute de la soude juste pour précipiter tout l'aluminium. Quelle masse de Al(OH)₃ obtient-on, en g ? Données : M(AgCl) = 143,4 ; M(Al(OH)₃) = 78 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.078,
+        "tolerance": 0.001,
+        "unit": "g"
+      },
+      "explanation": "n(Cl⁻) = 0,4302 / 143,4 = 3,0·10⁻³ mol. AlCl₃ contient trois Cl⁻ pour un Al³⁺ : n(Al³⁺) = 1,0·10⁻³ mol, donc m = 1,0·10⁻³ × 78 = 0,078 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ajoute peu à peu de la soude à 1,0 mol·L⁻¹ à 20 mL de chlorure d'aluminium à 0,10 mol·L⁻¹. Un précipité se forme, puis disparaît. Quel volume total de soude faut-il au minimum pour qu'il ait entièrement disparu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 mL",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "b",
+          "text": "6 mL"
+        },
+        {
+          "id": "c",
+          "text": "8 mL"
+        },
+        {
+          "id": "d",
+          "text": "12 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Al³⁺) = 0,10 × 0,020 = 2,0·10⁻³ mol. La précipitation demande 3 OH⁻ par ion (6,0·10⁻³ mol), puis la dissolution 1 OH⁻ de plus (2,0·10⁻³ mol). Total : 8,0·10⁻³ mol, soit 8 mL. À 6 mL, le solide est à son maximum.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 20 mL de nitrate de plomb à 0,10 mol·L⁻¹ et 30 mL d'iodure de potassium à 0,10 mol·L⁻¹, puis on filtre. Lequel des ions Pb²⁺ ou I⁻ reste dans le liquide, et quel essai le montre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pb²⁺ : l'iodure de potassium donne un solide jaune"
+        },
+        {
+          "id": "b",
+          "text": "I⁻ : le nitrate de plomb (II) donne un solide jaune",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Pb²⁺ : le nitrate de plomb (II) donne un solide jaune",
+          "misconceptionTag": "phys.ident.ion-reactif-mal-attribue"
+        },
+        {
+          "id": "d",
+          "text": "I⁻ : l'iodure de potassium donne un solide jaune",
+          "misconceptionTag": "phys.ident.ion-reactif-mal-attribue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(Pb²⁺) = 2,0·10⁻³ mol demande 4,0·10⁻³ mol d'iodure, or on n'en a que 3,0·10⁻³ mol : les iodures s'épuisent et il reste du plomb. On le révèle en apportant de nouveaux ions I⁻.",
+      "difficulty": 3
+    }
+  ]
+}

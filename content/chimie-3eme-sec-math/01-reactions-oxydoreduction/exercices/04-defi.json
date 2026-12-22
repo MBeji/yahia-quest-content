@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "On attaque 0,54 g d'aluminium par un excès d'acide chlorhydrique (M(Al) = 27 g·mol⁻¹, V_M = 24 L·mol⁻¹). Un élève écrit :\nLigne 1 : 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O\nLigne 2 : n(Al) = 0,54 / 27 = 0,020 mol\nLigne 3 : n(H₂) = (2/3) × 0,020 ≈ 0,013 mol\nLigne 4 : V(H₂) = 0,013 × 24 ≈ 0,31 L\nQuelle est la première ligne fausse ?",
+      "prompt": "En milieu acide, MnO₄⁻ oxyde Fe²⁺. Un élève écrit :\nLigne 1 : MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O\nLigne 2 : Fe²⁺ → Fe³⁺ + e⁻\nLigne 3 : 5 Fe²⁺ → 5 Fe³⁺ + e⁻\nLigne 4 : MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ + 4 e⁻ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O\nQuelle est la première ligne fausse ?",
       "options": [
         {
           "id": "a",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "L'équation de la ligne 1 est équilibrée et la ligne 2 est juste. D'après les coefficients, 2 mol d'Al donnent 3 mol de H₂ : n(H₂) = (3/2) × 0,020 = 0,030 mol, et non (2/3) × 0,020. La ligne 4 applique correctement V = n × V_M à une valeur déjà fausse ; le volume juste est 0,72 L.",
+      "explanation": "Les lignes 1 et 2 conservent les atomes et les charges. À la ligne 3, l'élève multiplie les ions par 5 mais oublie l'électron : la charge vaut +10 à gauche et +14 à droite. Il faut 5 Fe²⁺ → 5 Fe³⁺ + 5 e⁻. La ligne 4 additionne sans autre erreur, mais les 4 e⁻ qui restent signalent la faute : un bilan ne contient pas d'électrons.",
       "difficulty": 2
     },
     {
@@ -55,14 +55,38 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "On introduit 0,65 g de zinc dans 50 mL d'une solution d'acide chlorhydrique où [H₃O⁺] = 0,20 mol·L⁻¹. La réaction se poursuit jusqu'à disparition de l'un des réactifs. Quel volume de dihydrogène, en mL, se dégage-t-il ? On donne M(Zn) = 65 g·mol⁻¹ et V_M = 24 L·mol⁻¹.",
+      "type": "multi",
+      "prompt": "On mélange de la poudre d'aluminium et une solution d'ions Ag⁺ ; la réaction Al (sd) + 3 Ag⁺ → Al³⁺ + 3 Ag (sd) est totale. Cocher tous les mélanges de départ pour lesquels il reste de l'aluminium à la fin.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 mol d'Al et 0,20 mol d'Ag⁺"
+        },
+        {
+          "id": "b",
+          "text": "0,10 mol d'Al et 0,30 mol d'Ag⁺"
+        },
+        {
+          "id": "c",
+          "text": "0,10 mol d'Al et 0,40 mol d'Ag⁺"
+        },
+        {
+          "id": "d",
+          "text": "0,20 mol d'Al et 0,50 mol d'Ag⁺"
+        },
+        {
+          "id": "e",
+          "text": "0,050 mol d'Al et 0,12 mol d'Ag⁺"
+        }
+      ],
       "answerKey": {
-        "value": 120,
-        "tolerance": 1,
-        "unit": "mL"
+        "correct": [
+          "a",
+          "d",
+          "e"
+        ]
       },
-      "explanation": "Zn (sd) + 2 H₃O⁺ → Zn²⁺ + H₂ (g) + 2 H₂O. n(Zn) = 0,65 / 65 = 0,010 mol et n(H₃O⁺) = 0,20 × 0,050 = 0,010 mol. On compare 0,010 / 1 et 0,010 / 2 : H₃O⁺ est limitant. n(H₂) = 0,010 / 2 = 0,0050 mol, donc V = 0,0050 × 24 = 0,120 L = 120 mL. Trouver 240 mL revient à croire que tout le zinc a réagi.",
+      "explanation": "On compare n(Al) / 1 et n(Ag⁺) / 3. Avec 0,20 mol d'Ag⁺, 0,20 / 3 ≈ 0,067 < 0,10 : Ag⁺ est limitant, il reste de l'aluminium. De même 0,50 / 3 ≈ 0,17 < 0,20 et 0,12 / 3 = 0,040 < 0,050. Avec 0,30 mol, 0,30 / 3 = 0,10 : les deux réactifs s'épuisent ensemble. Avec 0,40 mol, 0,40 / 3 ≈ 0,13 > 0,10 : l'aluminium est limitant. Comparer directement les quantités, sans diviser par les coefficients, ferait croire qu'il n'en reste jamais.",
       "difficulty": 3
     },
     {
@@ -88,28 +112,12 @@
       "difficulty": 3
     },
     {
-      "prompt": "En milieu acide, on admet que le zinc réduit les ions nitrate NO₃⁻ en ions ammonium NH₄⁺ en passant à l'état Zn²⁺. Quelle est l'équation bilan de cette réaction ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "NO₃⁻ + Zn (sd) + 10 H₃O⁺ → NH₄⁺ + Zn²⁺ + 13 H₂O",
-          "misconceptionTag": "phys.clas.electrons-non-egalises"
-        },
-        {
-          "id": "b",
-          "text": "NO₃⁻ + 8 Zn (sd) + 10 H₃O⁺ → NH₄⁺ + 8 Zn²⁺ + 13 H₂O"
-        },
-        {
-          "id": "c",
-          "text": "NO₃⁻ + 4 Zn (sd) + 10 H₃O⁺ → NH₄⁺ + 4 Zn²⁺ + 13 H₂O"
-        },
-        {
-          "id": "d",
-          "text": "NO₃⁻ + 4 Zn (sd) + 10 H₃O⁺ → NH₄⁺ + 4 Zn²⁺ + 10 H₂O"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "L'équation formelle est NO₃⁻ + 10 H₃O⁺ + 8 e⁻ ⇆ NH₄⁺ + 13 H₂O. Chaque atome de zinc cède 2 électrons : il en faut 4 pour 8 électrons. La charge vaut +9 de chaque côté et les 13 molécules d'eau assurent la conservation de O et de H.",
+      "type": "numeric",
+      "prompt": "En milieu acide, 4,0×10⁻³ mol d'ions dichromate Cr₂O₇²⁻, réduits en Cr³⁺, oxydent exactement 1,2×10⁻² mol d'un ion réducteur X. Combien d'électrons chaque ion X a-t-il cédés ? Donner un nombre entier.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Chaque ion Cr₂O₇²⁻ capte 6 électrons, car ses 2 atomes de chrome finissent en 2 ions Cr³⁺ : Cr₂O₇²⁻ + 14 H₃O⁺ + 6 e⁻ ⇆ 2 Cr³⁺ + 21 H₂O. La quantité d'électrons captés est 6 × 4,0×10⁻³ = 2,4×10⁻² mol. Ils viennent tous de X : 2,4×10⁻² / 1,2×10⁻² = 2 électrons par ion.",
       "difficulty": 3
     }
   ]

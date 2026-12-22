@@ -1,0 +1,162 @@
+{
+  "title": "Test de compréhension ⭐ : décrire un mouvement",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un chronomètre est déclenché quand une balle franchit une porte ; la balle avait été lancée 3 s plus tôt. L'origine des temps est le déclenchement. Quelle est la date de l'instant du lancement, en s ?",
+      "answerKey": {
+        "value": -3,
+        "unit": "s"
+      },
+      "explanation": "La date est un nombre algébrique compté à partir de l'origine des temps. Le lancement est antérieur de 3 s à cette origine : sa date est t = −3 s.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur quelle équation horaire reconnaît-on un mouvement rectiligne uniformément varié (axe unique, unités SI) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 3t + 2"
+        },
+        {
+          "id": "b",
+          "text": "x = 5 − 2t²"
+        },
+        {
+          "id": "c",
+          "text": "x = t³ + 1"
+        },
+        {
+          "id": "d",
+          "text": "x = 4 sin(2t)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le mouvement est uniformément varié quand l'accélération est constante et non nulle. Pour x = 5 − 2t², a = −4 m/s². Pour x = 3t + 2, a est nulle ; pour x = t³ + 1, a = 6t varie ; pour le sinus, a varie aussi.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une nacelle de grande roue est en translation. A et B sont deux de ses points, de part et d'autre de son centre d'inertie. Comment sont leurs vecteurs vitesse à une même date ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Opposés, car A et B encadrent le centre d'inertie"
+        },
+        {
+          "id": "b",
+          "text": "De même valeur, mais de directions différentes"
+        },
+        {
+          "id": "c",
+          "text": "De même direction, le point le plus haut allant plus vite"
+        },
+        {
+          "id": "d",
+          "text": "Égaux : même direction, même sens et même valeur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En translation, tous les points du solide ont le même mouvement : leurs vecteurs vitesse sont égaux à chaque date, et égaux à celui de G. Des vecteurs de directions, de valeurs ou de sens différents traduiraient une rotation du solide, dont les segments ne garderaient pas leur direction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une piste, l'abscisse curviligne est comptée à partir d'un point A, positivement dans le sens de la course. Un coureur se trouve en M, 30 m avant A le long de la piste ; la distance en ligne droite AM vaut 22 m. Que vaut son abscisse curviligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−30 m"
+        },
+        {
+          "id": "b",
+          "text": "−22 m"
+        },
+        {
+          "id": "c",
+          "text": "+22 m"
+        },
+        {
+          "id": "d",
+          "text": "+30 m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'abscisse curviligne est la valeur algébrique de l'arc AM, mesuré le long de la piste et non en ligne droite. M est avant A, du côté négatif : s = −30 m. Les valeurs de 22 m prennent la corde pour l'arc, et +30 m oublie le signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile décrit un cercle en ralentissant. Que peut-on dire des composantes a⃗_T et a⃗_N de son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a⃗_T est nulle, a⃗_N est dirigée vers le centre du cercle",
+          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
+        },
+        {
+          "id": "b",
+          "text": "a⃗_T est dans le sens de la vitesse, a⃗_N est dirigée vers le centre"
+        },
+        {
+          "id": "c",
+          "text": "a⃗_T est opposée à la vitesse, a⃗_N est dirigée vers le centre"
+        },
+        {
+          "id": "d",
+          "text": "a⃗_T est nulle, a⃗_N est dirigée vers l'extérieur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La valeur de la vitesse diminue : a_T = dv/dt est négative, donc a⃗_T est opposée à v⃗. La direction de v⃗ change : a⃗_N, de valeur v²/r, est dirigée vers le centre, jamais vers l'extérieur. a⃗_T n'est nulle que si la valeur de la vitesse reste constante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile en mouvement rectiligne sinusoïdal va et vient entre deux points distants de 12 cm. Quelle distance parcourt-il pendant une période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 cm"
+        },
+        {
+          "id": "b",
+          "text": "12 cm"
+        },
+        {
+          "id": "c",
+          "text": "24 cm"
+        },
+        {
+          "id": "d",
+          "text": "48 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pendant une période, le mobile fait un aller et un retour sur le segment : 2 × 12 = 24 cm, soit quatre fois l'amplitude de 6 cm. La valeur 6 cm est l'amplitude, 12 cm n'est qu'un aller, et 48 cm prend 12 cm pour l'amplitude.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux mobiles étudiés dans le même repère ont tous deux pour équation de trajectoire y = 2x. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils ont à chaque date la même vitesse, fixée par le coefficient 2 de l'équation"
+        },
+        {
+          "id": "b",
+          "text": "Ils occupent à chaque date la même position, celle que donne l'équation commune",
+          "misconceptionTag": "phys.cin.equation-trajectoire-prise-pour-horaire"
+        },
+        {
+          "id": "c",
+          "text": "Ils ont les mêmes équations horaires, puisque leurs coordonnées sont liées de même",
+          "misconceptionTag": "phys.cin.equation-trajectoire-prise-pour-horaire"
+        },
+        {
+          "id": "d",
+          "text": "Ils suivent la même droite, sans que l'on sache à quelles dates ils la parcourent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation de la trajectoire ne contient pas la date : elle donne seulement le chemin. L'un peut avoir x = t et l'autre x = 5t² : positions, dates de passage et vitesses diffèrent alors. Le coefficient 2 est la pente de la droite, pas une vitesse.",
+      "difficulty": 2
+    }
+  ]
+}

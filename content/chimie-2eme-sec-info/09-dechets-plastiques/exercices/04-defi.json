@@ -1,0 +1,169 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conseil de la ville",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On compare un feu de plastiques dans un terrain vague et une incinération en usine. Cocher ce qui est vrai pour les deux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La combustion a besoin d'air"
+        },
+        {
+          "id": "b",
+          "text": "Des produits polluants peuvent se former"
+        },
+        {
+          "id": "c",
+          "text": "La chaleur sert à produire de l'électricité"
+        },
+        {
+          "id": "d",
+          "text": "Les fumées sont filtrées avant de partir"
+        },
+        {
+          "id": "e",
+          "text": "La matière plastique est détruite"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "Dans les deux cas, la matière brûle dans l'air et peut former des polluants. Seule l'usine récupère la chaleur et filtre les fumées.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger ces traitements, de celui qui transforme le moins le déchet à celui qui ne garde rien de la matière plastique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recyclage chimique"
+        },
+        {
+          "id": "b",
+          "text": "Réutilisation"
+        },
+        {
+          "id": "c",
+          "text": "Incinération"
+        },
+        {
+          "id": "d",
+          "text": "Recyclage mécanique"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "La réutilisation garde l'objet entier. Le recyclage mécanique garde la matière plastique. Le recyclage chimique la ramène à des produits de base. L'incinération la brûle et n'en tire que de l'énergie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les fumées d'un feu contiennent du chlorure d'hydrogène et du fluorure d'hydrogène, mais pas de cyanure d'hydrogène. Quels objets ont été pris dans ce feu ?\nMotifs : polyéthène –CH₂–CH₂– ; PVC –CH₂–CHCl– ; PTFE –CF₂–CF₂–.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des canalisations en PVC et des revêtements en PTFE"
+        },
+        {
+          "id": "b",
+          "text": "Des canalisations en PVC et des mousses en polyuréthane"
+        },
+        {
+          "id": "c",
+          "text": "Des films en polyéthène et des revêtements en PTFE"
+        },
+        {
+          "id": "d",
+          "text": "Des mousses en polyuréthane et des films en polyéthène"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les éléments se conservent : le chlore du chlorure d'hydrogène vient du PVC, et le fluor du fluorure d'hydrogène vient du PTFE. Le polyéthène ne contient ni chlore ni fluor. Une mousse en polyuréthane aurait dégagé du cyanure d'hydrogène, absent ici. Le PTFE ne contient pas d'hydrogène : celui du fluorure d'hydrogène vient d'autres corps présents dans le feu, comme la vapeur d'eau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Lot X : fûts intacts qu'une usine remplit chaque semaine du même produit. Lot Y : bouteilles abîmées et triées, à changer en tubes pour câbles. Lot Z : mélange impossible à trier, à côté d'un four à filtres. Quel plan convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X réutilisation ; Y recyclage chimique ; Z incinération"
+        },
+        {
+          "id": "b",
+          "text": "X recyclage mécanique ; Y réutilisation ; Z incinération"
+        },
+        {
+          "id": "c",
+          "text": "X réutilisation ; Y recyclage mécanique ; Z recyclage chimique"
+        },
+        {
+          "id": "d",
+          "text": "X réutilisation ; Y recyclage mécanique ; Z incinération"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les fûts intacts gardent leur usage. Les bouteilles abîmées donnent une matière à remodeler en tubes. Le mélange non trié ne convient pas au recyclage chimique, mais le four à filtres en tire de la chaleur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un sac contenant de l'amidon de maïs est enfoui dans un sol riche en bactéries. Sa masse diminue pendant quelques mois, puis ne change plus pendant des années. Comment interpréter ces pesées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sac entier continue de disparaître, mais plus lentement",
+          "misconceptionTag": "phys.plast.biodegradable-disparait-entierement"
+        },
+        {
+          "id": "b",
+          "text": "L'amidon a été dégradé, et le reste du plastique demeure"
+        },
+        {
+          "id": "c",
+          "text": "La lumière a dégradé l'amidon, puis la terre l'a protégé",
+          "misconceptionTag": "phys.plast.photodegradation-biodegradation-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Des bactéries ont dégradé le plastique, pas l'amidon"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse perdue est celle de l'amidon, que les bactéries savent dégrader. Une masse qui ne change plus montre que la dégradation s'est arrêtée : le reste du plastique est toujours là, même en morceaux. Sous la terre, la lumière n'agit pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un fabricant remplace un sachet par un autre de même taille, plus épais et donc plus lourd, fait de la même matière, aussi stable et aussi imperméable. Cocher les inconvénients du sachet jeté que ce changement ne réduit pas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une gêne qui se prolonge pendant des années"
+        },
+        {
+          "id": "b",
+          "text": "Des poches de gaz retenues dans une décharge"
+        },
+        {
+          "id": "c",
+          "text": "Un envol facile au moindre coup de vent"
+        },
+        {
+          "id": "d",
+          "text": "Des fumées polluantes si on le brûle"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Le sachet n'a changé que par son épaisseur et sa masse : le vent emporte moins facilement un sachet plus lourd. La stabilité fait toujours durer la gêne, l'imperméabilité retient toujours les gaz, et la même matière donne les mêmes produits en brûlant.",
+      "difficulty": 3
+    }
+  ]
+}
