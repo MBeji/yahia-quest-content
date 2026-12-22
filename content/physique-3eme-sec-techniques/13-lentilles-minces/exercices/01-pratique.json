@@ -78,27 +78,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Sur la figure, trois rayons issus de B traversent une lentille convergente. Lequel est mal tracé ?\n<svg viewBox=\"0 0 340 190\"><title>Objet AB, lentille convergente, foyers F et F prime et trois rayons numérotés issus de B</title><line x1=\"8.5\" y1=\"85\" x2=\"333.4\" y2=\"85\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"170\" y1=\"16.6\" x2=\"170\" y2=\"153.4\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><polygon points=\"170,14.6 164.5,24.6 175.5,24.6\" fill=\"#0f172a\"/><polygon points=\"170,155.4 164.5,145.4 175.5,145.4\" fill=\"#0f172a\"/><line x1=\"56\" y1=\"85\" x2=\"56\" y2=\"47\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><polygon points=\"56,47 51.5,55 60.5,55\" fill=\"#0f172a\"/><line x1=\"56\" y1=\"47\" x2=\"170\" y2=\"47\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><polygon points=\"116.5,47 109.5,50.5 109.5,43.5\" fill=\"#1d4ed8\"/><line x1=\"170\" y1=\"47\" x2=\"329.6\" y2=\"153.4\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><polygon points=\"228.8,86.2 221,85.2 224.9,79.4\" fill=\"#1d4ed8\"/><line x1=\"56\" y1=\"47\" x2=\"170\" y2=\"85\" stroke=\"#b91c1c\" stroke-width=\"1.6\"/><polygon points=\"116.3,67.1 108.6,68.2 110.8,61.6\" fill=\"#b91c1c\"/><line x1=\"170\" y1=\"85\" x2=\"329.6\" y2=\"138.2\" stroke=\"#b91c1c\" stroke-width=\"1.6\"/><polygon points=\"269.1,118 261.3,119.1 263.5,112.5\" fill=\"#b91c1c\"/><line x1=\"56\" y1=\"47\" x2=\"170\" y2=\"123\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><polygon points=\"115.9,86.9 108.1,86 112,80.1\" fill=\"#0f6e56\"/><line x1=\"170\" y1=\"123\" x2=\"329.6\" y2=\"16.6\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><polygon points=\"212.8,94.5 208.9,101.3 205,95.4\" fill=\"#0f6e56\"/><text x=\"75\" y=\"41\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"94\" y=\"53.7\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"135.8\" y=\"94.2\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"56\" cy=\"85\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"56\" y=\"101\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"46\" y=\"47\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"227\" cy=\"85\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"227\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F'</text><circle cx=\"113\" cy=\"85\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"111\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"161\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>",
+      "prompt": "Objet AB perpendiculaire à l'axe, A sur l'axe. Deux rayons issus de B ont donné le point image B' à travers une lentille convergente. Comment place-t-on A' ?",
       "options": [
         {
           "id": "a",
-          "text": "Le rayon 1"
+          "text": "Au foyer image F' de la lentille"
         },
         {
           "id": "b",
-          "text": "Le rayon 2"
+          "text": "Au pied de la perpendiculaire à l'axe menée de B'"
         },
         {
           "id": "c",
-          "text": "Le rayon 3"
+          "text": "Au point symétrique de A par rapport au centre optique O"
         },
         {
           "id": "d",
-          "text": "Aucun des trois"
+          "text": "Au point où la droite (BB') coupe la lentille"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Le rayon 3 passe par F avant la lentille : il doit ressortir parallèle à l'axe principal. Le rayon 1, parallèle à l'entrée, passe bien par F', et le rayon 2, par O, reste droit ; leur croisement donne B'.",
+      "correctOption": "b",
+      "explanation": "Pour un objet perpendiculaire à l'axe, l'image l'est aussi : A' est la projection de B' sur l'axe. F' n'est l'image de A que pour un objet à l'infini, et la droite (BB') passe par O, pas par A'.",
       "difficulty": 1
     },
     {
@@ -159,41 +159,27 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Un objet frontal est placé à 48 cm devant une lentille convergente de distance focale 16 cm. Quelle distance sépare l'objet de son image ? Réponds en cm.",
-      "answerKey": {
-        "value": 72,
-        "tolerance": 0.5,
-        "unit": "cm"
-      },
-      "explanation": "1 / OA' = 1/16 − 1/48 = 1/24, donc OA' = +24 cm. L'image est de l'autre côté de la lentille : AA' = 48 + 24 = 72 cm.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Le calcul d'une image donne γ = +3,0. Que peut-on en dire ?",
+      "prompt": "Dans un rétroprojecteur, quel est le rôle de la lentille de Fresnel, placée sous le document ?",
       "options": [
         {
           "id": "a",
-          "text": "Renversée et trois fois plus grande que l'objet",
-          "misconceptionTag": "phys.lent.grandissement-mal-lu"
+          "text": "Former à elle seule, sur l'écran, l'image entière du document"
         },
         {
           "id": "b",
-          "text": "Droite et trois fois plus petite que l'objet",
-          "misconceptionTag": "phys.lent.grandissement-mal-lu"
+          "text": "Rabattre la lumière de la lampe vers la tête de projection"
         },
         {
           "id": "c",
-          "text": "Droite et trois fois plus grande que l'objet"
+          "text": "Retourner l'image pour qu'elle se lise à l'endroit"
         },
         {
           "id": "d",
-          "text": "Renversée et trois fois plus petite que l'objet",
-          "misconceptionTag": "phys.lent.grandissement-mal-lu"
+          "text": "Disperser la lumière pour éclairer toute la salle"
         }
       ],
-      "correctOption": "c",
-      "explanation": "γ positif : même sens que l'objet, donc droite. |γ| = 3 > 1 : trois fois plus grande. Un γ négatif indiquerait une image renversée, et |γ| < 1 une image réduite.",
+      "correctOption": "b",
+      "explanation": "La lentille de Fresnel est convergente : elle fait converger la lumière de la lampe vers la tête de projection. L'image sur l'écran est formée par la lentille de la tête, le miroir la renvoie, et rien ne sert à disperser la lumière dans la salle.",
       "difficulty": 1
     }
   ]
