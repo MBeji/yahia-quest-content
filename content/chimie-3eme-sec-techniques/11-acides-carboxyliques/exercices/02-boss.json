@@ -1,0 +1,125 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : l'enquêteur du laboratoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Parmi les acides carboxyliques de formule C₆H₁₂O₂, combien ont pour chaîne principale un squelette butanoïque (4 carbones) ? Répondre par un entier.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Il reste 2 carbones à greffer sur les carbones 2 ou 3. Avec deux méthyles : 2,2- ; 3,3- ; 2,3-diméthylbutanoïque. Avec un éthyle sur le carbone 2 : 2-éthylbutanoïque. Un éthyle sur le carbone 3 allongerait la chaîne à 5 carbones (3-méthylpentanoïque). Il y en a donc 4 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des volumes égaux d'acide chlorhydrique et d'acide éthanoïque, à la même concentration, reçoivent chacun du zinc en excès. Que dire des volumes de H₂ recueillis à la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide chlorhydrique en donne davantage, car il est totalement ionisé"
+        },
+        {
+          "id": "b",
+          "text": "L'acide éthanoïque en donne davantage, car il contient des molécules"
+        },
+        {
+          "id": "c",
+          "text": "L'acide éthanoïque n'en donne pas, car il s'ionise trop peu"
+        },
+        {
+          "id": "d",
+          "text": "Les deux en donnent le même volume, car tout l'acide finit par réagir"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les H₃O⁺ consommés par le zinc sont remplacés par l'ionisation d'autres molécules d'acide : à la fin, toute la quantité introduite a réagi, et les deux quantités sont égales, donc les volumes aussi ✓. La force de l'acide influe sur le nombre d'ions au départ, pas sur la quantité totale disponible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un ester est laissé très longtemps avec de l'eau, en présence d'acide sulfurique. À quoi reconnaît-on que l'équilibre est atteint ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité d'ester est devenue nulle"
+        },
+        {
+          "id": "b",
+          "text": "Les quantités des quatre espèces ne varient plus"
+        },
+        {
+          "id": "c",
+          "text": "L'hydrolyse et l'estérification ont cessé"
+        },
+        {
+          "id": "d",
+          "text": "Les quantités d'ester et d'acide sont devenues égales"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'équilibre, l'ester, l'eau, l'acide et l'alcool coexistent en quantités constantes ✓. L'ester ne disparaît pas, car l'hydrolyse est limitée. Les deux réactions inverses continuent de se produire : l'équilibre est dynamique. Constantes ne veut pas dire égales entre elles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un métallurgiste verse 100 mL d'acide éthanoïque à 0,20 mol·L⁻¹ sur 1,95 g de poudre de zinc. Quel volume de H₂ obtient-on à la fin ? Données : M(Zn) = 65 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,24 L"
+        },
+        {
+          "id": "b",
+          "text": "0,48 L",
+          "misconceptionTag": "phys.acar.stoechiometrie-h2-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "0,72 L"
+        },
+        {
+          "id": "d",
+          "text": "0,96 L"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(acide) = 0,20 × 0,100 = 0,020 mol ; n(Zn) = 1,95 / 65 = 0,030 mol. Il faut 2 acides par Zn : 0,030 mol de zinc exigeraient 0,060 mol d'acide, donc l'acide limite la réaction. n(H₂) = 0,020 / 2 = 0,010 mol et V = 0,24 L ✓. Poser n(H₂) = n(acide) donne 0,48 L ; prendre le zinc comme limitant donne 0,72 L ; inverser le rapport, n(H₂) = 2 n(acide), donne 0,96 L.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un ester, de masse molaire 102 g·mol⁻¹, vient de l'acide éthanoïque (M = 60) et d'un alcool A dont l'oxydation ménagée donne une cétone. Quelle est sa formule ? M(H₂O) = 18 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–COO–CH(CH₃)₂"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–COO–CH₂–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "(CH₃)₂CH–COO–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH₂–COO–CH₂–CH₃"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M(A) = 102 + 18 − 60 = 60 g·mol⁻¹ : A est C₃H₈O. Une cétone vient d'un alcool secondaire, le propan-2-ol, et l'ester est CH₃–COO–CH(CH₃)₂ ✓. Le propan-1-ol donnerait un aldéhyde. (CH₃)₂CH–COO–CH₃ place les chaînes du mauvais côté et vient du méthanol ; C₂H₅–COO–C₂H₅ vient de l'éthanol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide carboxylique saturé contient 24,6 % d'oxygène en masse. Combien d'atomes de carbone compte sa molécule ? Données : M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Deux atomes d'oxygène pèsent 32 g par mole : M = 32 × 100 / 24,6 = 130 g·mol⁻¹. Puis 14x + 32 = 130 donne x = 98 / 14 = 7 ✓ : C₇H₁₄O₂. Ne compter qu'un oxygène conduirait à M = 65 g·mol⁻¹, qui ne donne pas de x entier.",
+      "difficulty": 3
+    }
+  ]
+}
