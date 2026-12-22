@@ -15,13 +15,12 @@
         },
         {
           "id": "b",
-          "text": "11,3 mT",
-          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+          "text": "11,3 mT"
         },
         {
           "id": "c",
           "text": "14,5 mT",
-          "misconceptionTag": "phys.mag.pole-nord-mal-identifie"
+          "misconceptionTag": "phys.mag.sens-b-autour-aimant-inverse"
         },
         {
           "id": "d",
@@ -50,8 +49,7 @@
         },
         {
           "id": "d",
-          "text": "Il garde sa direction mais sa valeur diminue",
-          "misconceptionTag": "phys.mag.sens-courant-sans-effet"
+          "text": "Il garde sa direction mais sa valeur diminue"
         }
       ],
       "correctOption": "c",
@@ -99,7 +97,8 @@
         },
         {
           "id": "c",
-          "text": "51 µT"
+          "text": "51 µT",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
         },
         {
           "id": "d",
@@ -109,7 +108,7 @@
       ],
       "correctOption": "b",
       "explanation": "BV = BH tan Î, donc BH = BV / tan Î = 42 / 1,428 ≈ 29 µT. La valeur 51 µT serait celle du champ total, BV / sin Î.",
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -123,29 +122,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un aimant crée, au niveau d'une aiguille de boussole au repos, un champ opposé à B⃗H et de valeur 3 BH. Comment se comporte l'aiguille ?",
+      "prompt": "Vue de dessus, l'aiguille d'une boussole dévie de 35° vers l'ouest quand on pose un aimant droit à l'est de la boussole, son axe suivant est-ouest. Le champ de l'aimant au niveau de l'aiguille vaut 21 µT. Quel pôle de l'aimant est tourné vers la boussole, et que vaut BH en ce lieu ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle reste au nord : le champ terrestre la retient toujours",
-          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+          "text": "Le pôle sud, et 30 µT",
+          "misconceptionTag": "phys.mag.sens-b-autour-aimant-inverse"
         },
         {
           "id": "b",
-          "text": "Elle dévie d'environ 72° par rapport au nord",
-          "misconceptionTag": "phys.mag.tangente-hors-perpendiculaire"
+          "text": "Le pôle nord, et 15 µT",
+          "misconceptionTag": "phys.mag.boussole-rapport-inverse"
         },
         {
           "id": "c",
-          "text": "Elle se place à 90° de sa direction de repos"
+          "text": "Le pôle sud, et 15 µT"
         },
         {
           "id": "d",
-          "text": "Elle se retourne : son pôle nord pointe vers le sud"
+          "text": "Le pôle nord, et 30 µT"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les champs sont de sens contraires : le total vaut 3 BH − BH = 2 BH, dans le sens du champ de l'aimant, vers le sud. L'aiguille suit ce total et fait demi-tour. La relation tan α ne s'applique qu'à des champs perpendiculaires.",
+      "explanation": "L'aiguille dévie vers l'ouest : B⃗a est dirigé vers l'ouest. L'aimant est à l'est, donc son champ s'éloigne de lui, ce qui signale un pôle nord face à la boussole. B⃗a est perpendiculaire à B⃗H : tan 35° = Ba / BH, donc BH = 21 / 0,700 ≈ 30 µT. La valeur 15 µT vient du rapport inversé.",
       "difficulty": 3
     }
   ]

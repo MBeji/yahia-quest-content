@@ -25,7 +25,7 @@ L'aiguille sert de **détecteur** : on note son orientation sans la source, puis
 :::
 
 ::: piege
-**Erreur : « l'aiguille n'a pas bougé, donc il n'y a aucune source ».** Cela tente parce que le mouvement est le signe visible. Mais une source dont l'action est alignée avec la direction de repos ne fait pas tourner l'aiguille. On change la position ou l'orientation de la source avant de conclure.
+**Erreur : « l'aiguille n'a pas bougé, donc il n'y a aucune source ».** Cela tente parce que le mouvement est le signe visible. Mais une source dont le champ, au niveau de l'aiguille, a la même direction et le même sens que celui qui l'oriente déjà ne la fait pas tourner. On change la position ou l'orientation de la source avant de conclure.
 :::
 
 ::: verifie À toi : le bon coupable
@@ -97,6 +97,8 @@ Que racontent ces courbes sur B⃗ ?
 
 Chaque flèche de la figure donne le sens de B⃗ sur la ligne qu'elle porte.
 
+Une ligne particulière, non tracée ici, est confondue avec l'axe de l'aimant : P et Q sont dessus.
+
 ::: exemple Comparer le champ en P et en Q de la figure
 
 1. P est près du pôle N : les lignes y sont resserrées. Q est loin : elles sont écartées.
@@ -151,11 +153,11 @@ Les traits verticaux de la figure ont tous la flèche vers le bas : c'est le sen
 :::
 
 ::: verifie À toi : un centimètre plus haut
-En un point de la zone uniforme d'un aimant en U, le teslamètre indique 40 mT. On déplace la sonde d'un centimètre, sans sortir de la zone et sans la tourner. Que lit-on, et pourquoi ?
+En un point de la zone uniforme d'un aimant en U, le teslamètre indique 40 mT. On déplace la sonde d'un centimètre, sans sortir de la zone. Que lit-on, et pourquoi ?
 
 ---
 
-On lit encore 40 mT : dans la zone uniforme, B⃗ a partout la même valeur, la même direction et le même sens, donc la sonde orientée de la même façon mesure la même chose.
+On lit encore 40 mT : dans la zone uniforme, B⃗ a partout la même valeur, la même direction et le même sens : la valeur mesurée ne change pas.
 :::
 
 ::: retenir
@@ -191,6 +193,14 @@ L'aiguille placée en P se range suivant B⃗, la flèche orange.
 1. Les deux vecteurs sont perpendiculaires : la somme est la diagonale d'un rectangle.
 2. ‖B⃗‖ = √(6,0² + 8,0²) = √100 = 10 mT.
 3. tan α = B2 / B1 = 8,0 / 6,0 ≈ 1,33, donc α ≈ 53° par rapport à B⃗1.
+
+:::
+
+::: exemple Deux champs de même valeur, 5,0 mT, qui font un angle de 40°
+
+1. Les valeurs sont égales : B⃗ est porté par la bissectrice, à 20° de chaque vecteur.
+2. ‖B⃗‖ = 2 × 5,0 × cos 20° = 10 × 0,940 ≈ 9,4 mT.
+3. θ se lit entre les **vecteurs**, pas entre les axes des aimants : on trace d'abord B⃗1 et B⃗2, qui s'éloignent d'un pôle nord et vont vers un pôle sud.
 
 :::
 
@@ -264,6 +274,8 @@ Comment décrire un vecteur B⃗ qui n'est pas horizontal ?
 **Inclinaison, composantes** — L'**inclinaison** Î est l'angle entre B⃗ et le plan horizontal ; elle est **positive** si B⃗ pointe vers le sol, **négative** s'il pointe vers le ciel. On écrit B⃗ = B⃗H + B⃗V, avec B⃗H **horizontale** (dans le méridien magnétique) et B⃗V **verticale**.
 :::
 
+Dans l'hémisphère Nord, B⃗ est dirigé vers le sol.
+
 ::: figure Plan méridien magnétique en un lieu A, avec Î = 60° : B⃗H et B⃗V sont les côtés d'un rectangle dont B⃗ est la diagonale
 <svg viewBox="0 0 340 200"><title>Plan méridien magnétique : B pointe sous l'horizontale de 60 degrés ; sa composante horizontale BH et sa composante verticale BV forment un rectangle avec lui</title><line x1="20" y1="35" x2="300" y2="35" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="70" y1="10" x2="70" y2="190" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="145" y1="35" x2="145" y2="164.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="70" y1="164.9" x2="145" y2="164.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="70" y1="35" x2="138" y2="35" stroke="#0f6e56" stroke-width="2.8"/><polygon points="145,35 136,39 136,31" fill="#0f6e56"/><line x1="70" y1="35" x2="70" y2="157.9" stroke="#0f6e56" stroke-width="2.8"/><polygon points="70,164.9 66,155.9 74,155.9" fill="#0f6e56"/><line x1="70" y1="35" x2="141.5" y2="158.8" stroke="#c2410c" stroke-width="3"/><polygon points="145,164.9 137,159.1 144,155.1" fill="#c2410c"/><path d="M96 35 A26 26 0 0 1 83 57.5" fill="none" stroke="#0f172a" stroke-width="1.5"/><text x="106" y="59" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Î</text><circle cx="70" cy="35" r="3" fill="#0f172a"/><text x="58" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="149" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">BH</text><text x="52" y="134.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">BV</text><text x="159" y="160.9" text-anchor="middle" font-size="14" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="270" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">horizontale</text><text x="230" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">sol en bas ↓</text></svg>
 :::
@@ -293,7 +305,7 @@ En un lieu, BH = 25 µT et Î = 50°. Calcule ‖B⃗‖.
 
 ---
 
-‖B⃗‖ = BH / cos 50° = 25 / 0,643 ≈ 39 µT : la valeur totale dépasse toujours la composante horizontale.
+‖B⃗‖ = BH / cos 50° = 25 / 0,643 ≈ 39 µT : dès que B⃗ n'est pas horizontal, la valeur totale dépasse la composante horizontale.
 :::
 
 ::: retenir
