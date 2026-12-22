@@ -1,0 +1,116 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 1 ⭐⭐⭐ : un document sur les esters, déplacer l'équilibre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "D'après J. Metzger (Encyclopédie Universalis) : « En pratique, on déplace l'équilibre soit en mettant en réaction un grand excès d'alcool, soit en éliminant l'eau par distillation. » (estérification RCOOH + R'OH ⇄ RCOOR' + H₂O)\n\nQuels sont les deux procédés cités par le texte pour obtenir un taux d'avancement final plus grand ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chauffer à 100 °C et utiliser un grand excès d'alcool"
+        },
+        {
+          "id": "b",
+          "text": "Utiliser un grand excès d'alcool et éliminer l'eau"
+        },
+        {
+          "id": "c",
+          "text": "Éliminer l'eau et chauffer le mélange à 100 °C"
+        },
+        {
+          "id": "d",
+          "text": "Choisir un alcool tertiaire et éliminer l'eau"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le texte cite le grand excès d'alcool et la distillation de l'eau. Chauffer à 100 °C ne fait qu'accélérer, et un alcool tertiaire donne un taux très faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "D'après J. Metzger (Encyclopédie Universalis) : « À température ambiante, un mélange équimolaire d'acide et d'alcool met plusieurs mois pour atteindre l'équilibre ; à 100 °C, il faut plusieurs jours. »\n\n Que change le chauffage pour l'estérification, athermique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse augmente et τ_f augmente aussi"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse augmente et τ_f reste le même"
+        },
+        {
+          "id": "c",
+          "text": "La vitesse reste la même et τ_f augmente"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse diminue et τ_f reste le même"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La température est un facteur cinétique ; pour une réaction athermique ce n'est pas un facteur d'équilibre : on atteint plus vite le même état final.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "D'après J. Metzger (Encyclopédie Universalis) : le taux d'avancement final d'un mélange équimolaire dépend de la classe de l'alcool (primaire, secondaire ou tertiaire : des catégories d'alcools).\n\nPour un alcool secondaire, la constante d'estérification vaut K = 2,25. Quelle valeur de τ_f obtient-on pour un mélange équimolaire (sans unité, à 0,01 près) ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.006
+      },
+      "explanation": "K = (τ_f/(1 − τ_f))² = 2,25 donne τ_f/(1 − τ_f) = 1,5, soit τ_f = 1,5/2,5 = 0,6, comme dans le texte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "D'après J. Metzger (Encyclopédie Universalis) : « On déplace l'équilibre en éliminant l'eau par distillation. »\n\nUn mélange d'acide, d'alcool, d'ester et d'eau est à l'équilibre : RCOOH + R'OH ⇄ RCOOR' + H₂O. Comment justifier, avec Π et K, que la distillation de l'eau augmente la quantité d'ester ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π devient inférieure à K : le sens direct se produit"
+        },
+        {
+          "id": "b",
+          "text": "Π devient supérieure à K : le sens direct se produit"
+        },
+        {
+          "id": "c",
+          "text": "K augmente au-delà de Π : le sens direct se produit"
+        },
+        {
+          "id": "d",
+          "text": "K diminue en dessous de Π : le sens inverse se produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = [ester][eau]/([acide][alcool]) : retirer de l'eau diminue le numérateur, donc Π < K. K ne dépend que de la température. La réaction directe reforme de l'eau et de l'ester.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "D'après J. Metzger (Encyclopédie Universalis) : « Le taux d'avancement final reste inférieur à 0,10 pour les alcools tertiaires » (mélange équimolaire d'acide et d'alcool).\n\n Que peut-on en déduire pour la constante d'équilibre K ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K est inférieure à 1,2·10⁻²"
+        },
+        {
+          "id": "b",
+          "text": "K est inférieure à 1,0·10⁻²"
+        },
+        {
+          "id": "c",
+          "text": "K est inférieure à 1,1·10⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "K est supérieure à 8,1·10¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "K = (τ_f/(1 − τ_f))² croît avec τ_f. Pour τ_f < 0,10 : K < (0,10/0,90)² ≈ 1,2·10⁻². La valeur 0,11 oublie le carré.",
+      "difficulty": 3
+    }
+  ]
+}

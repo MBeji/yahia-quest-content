@@ -1,0 +1,122 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Modérer ou calculer",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Pour Cu²⁺ + 4 NH₃ ⇄ Cu(NH₃)₄²⁺ en solution, on triple le volume avec de l'eau distillée, à température constante, sur un système à l'équilibre. Par quel facteur Π est-elle multipliée juste après la dilution ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 81,
+        "tolerance": 0.5
+      },
+      "explanation": "Π = [Cu(NH₃)₄²⁺]/([Cu²⁺][NH₃]⁴). Le numérateur est divisé par 3, le dénominateur par 3 × 3⁴ = 243 : Π est multipliée par 243/3 = 81, donc Π > K et le sens inverse se produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mélange à l'équilibre 2 NO₂(g) ⇄ N₂O₄(g) a [NO₂] = [N₂O₄] = 0,020 mol·L⁻¹ et K = 50 (valeurs d'illustration). On divise le volume par 2 à température constante. Quelle est [NO₂] au nouvel équilibre, en mol·L⁻¹ (à 0,001 près) ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.03,
+        "tolerance": 0.0006,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Juste après : [NO₂] = [N₂O₄] = 0,040, Π = 0,040/0,040² = 25 < 50 : sens direct. (0,040 + x)/(0,040 − 2x)² = 50 donne 200x² − 9x + 0,04 = 0, x = 0,005. Donc [NO₂] = 0,03 mol·L⁻¹, au-dessus de la valeur initiale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La synthèse N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g) part de 1 mol de N₂ et 3 mol de H₂. À 200 °C et 100 atm, on obtient 1,785 mol de NH₃ à l'équilibre. Quelle quantité de H₂ reste-t-il, en mol (à 0,01 près) ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.32,
+        "tolerance": 0.006,
+        "unit": "mol"
+      },
+      "explanation": "n(NH₃) = 2x = 1,785, donc x = 0,8925 mol. Le dihydrogène restant vaut 3 − 3x = 3 − 2,678 = 0,32 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On a Cl₂(g) ⇄ 2 Cl(g) avec K = 4,5·10⁻⁴ à 1327 °C. On enferme 1,00 mol de Cl₂ dans un récipient de 69,3 L maintenu à cette température. Quelle quantité de chlore atomique Cl trouve-t-on à l'équilibre, en mol (à 0,01 près) ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.17,
+        "tolerance": 0.006,
+        "unit": "mol"
+      },
+      "explanation": "[Cl] = 2x/V et [Cl₂] = (1 − x)/V : K = 4x²/(V (1 − x)). Avec K × V = 4,5·10⁻⁴ × 69,3 = 0,0312 : 4x² + 0,0312x − 0,0312 = 0, x ≈ 0,084 mol, soit n(Cl) = 2x ≈ 0,17 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un mélange à l'équilibre PCl₅(g) ⇄ PCl₃(g) + Cl₂(g) est comprimé à température constante (volume divisé par 2). Quelles évolutions, du début à la fin, sont exactes ? (Plusieurs réponses.)",
+      "type": "multi",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité de PCl₅ augmente"
+        },
+        {
+          "id": "b",
+          "text": "La concentration de PCl₅ augmente"
+        },
+        {
+          "id": "c",
+          "text": "La quantité de Cl₂ diminue"
+        },
+        {
+          "id": "d",
+          "text": "La concentration finale de Cl₂ passe sous sa valeur initiale"
+        },
+        {
+          "id": "e",
+          "text": "La constante K augmente"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La compression fait se produire la réaction inverse (2 mol → 1 mol) : n(PCl₅) augmente et n(Cl₂) diminue. Les concentrations doublent d'abord ; la réaction ne fait que modérer : [Cl₂] baisse ensuite mais reste au-dessus de sa valeur initiale, [PCl₅] dépasse le double. K ne change pas à température constante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans lesquels de ces cas faut-il comparer Π à K, la loi de modération ne s'appliquant pas ? (Plusieurs réponses.)",
+      "type": "multi",
+      "options": [
+        {
+          "id": "a",
+          "text": "On verse un grand volume d'eau sur l'équilibre entre Cu²⁺, NH₃ et Cu(NH₃)₄²⁺"
+        },
+        {
+          "id": "b",
+          "text": "On verse un volume notable d'eau dans un mélange d'estérification à l'équilibre"
+        },
+        {
+          "id": "c",
+          "text": "On comprime un mélange gazeux fermé à l'équilibre, à température constante"
+        },
+        {
+          "id": "d",
+          "text": "On ajoute quelques cristaux de KSCN à l'équilibre entre Fe³⁺ et SCN⁻"
+        },
+        {
+          "id": "e",
+          "text": "On chauffe un mélange gazeux fermé à l'équilibre, à pression constante"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La dilution et l'ajout d'un volume notable de liquide modifient à la fois toutes les concentrations. La compression et le chauffage relèvent de la loi, comme l'ajout de quelques cristaux qui ne modifie qu'une concentration.",
+      "difficulty": 3
+    }
+  ]
+}

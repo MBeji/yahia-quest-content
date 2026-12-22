@@ -1,0 +1,151 @@
+{
+  "title": "⭐ Exercice : Lire la loi de modération",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La réaction CH₄(g) + 2 H₂S(g) ⇄ CS₂(g) + 4 H₂(g) est endothermique. On augmente la température à pression constante. Quel sens est favorisé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sens direct"
+        },
+        {
+          "id": "b",
+          "text": "Le sens inverse"
+        },
+        {
+          "id": "c",
+          "text": "L'équilibre reste en place"
+        },
+        {
+          "id": "d",
+          "text": "Les deux sens, également"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chauffer fait se produire la réaction endothermique, qui est ici la réaction directe : il se forme davantage de CS₂ et de H₂.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour CH₄(g) + 2 H₂S(g) ⇄ CS₂(g) + 4 H₂(g), on ajoute du CS₂(g) à température et volume constants. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il se forme plus de CS₂ et de H₂"
+        },
+        {
+          "id": "b",
+          "text": "Il se consomme du CS₂ et du H₂"
+        },
+        {
+          "id": "c",
+          "text": "Il se consomme du CH₄ et du H₂S"
+        },
+        {
+          "id": "d",
+          "text": "Rien, car CS₂ est un produit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[CS₂] augmente : la réaction qui diminue [CS₂] se produit, la réaction inverse. Elle consomme CS₂ et H₂ et reforme CH₄ et H₂S.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La synthèse CO(g) + 2 H₂(g) ⇄ CH₃OH(g) est utilisée pour fabriquer le méthanol. On comprime le système à température constante. Comment varie la quantité de méthanol à l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue"
+        },
+        {
+          "id": "b",
+          "text": "Elle augmente"
+        },
+        {
+          "id": "c",
+          "text": "Elle reste la même"
+        },
+        {
+          "id": "d",
+          "text": "Elle double"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a 3 mol de gaz à gauche et 1 à droite. La compression fait se produire la réaction qui diminue n_g, la réaction directe : la quantité de méthanol augmente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On plonge un fil de zinc dans une solution rouge à l'équilibre Fe³⁺ + SCN⁻ ⇄ FeSCN²⁺. Le zinc réduit des ions Fe³⁺ en ions Fe²⁺. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La teinte rouge fonce, le sens direct est favorisé"
+        },
+        {
+          "id": "b",
+          "text": "La teinte rouge pâlit, le sens direct est favorisé"
+        },
+        {
+          "id": "c",
+          "text": "La teinte rouge pâlit, le sens inverse est favorisé"
+        },
+        {
+          "id": "d",
+          "text": "La teinte rouge reste, le zinc n'est pas dans l'équation"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La réduction par le zinc fait baisser [Fe³⁺] : la réaction qui reforme Fe³⁺, la réaction inverse, se produit. FeSCN²⁺ se dissocie et le rouge pâlit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une mole de Cl₂ est placée dans un récipient de volume fixe, à 1327 °C : Cl₂(g) ⇄ 2 Cl(g), avec un taux d'avancement final τ_f = 0,117. Quelle quantité de chlore atomique Cl obtient-on à l'équilibre, en mol ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.234,
+        "tolerance": 0.002,
+        "unit": "mol"
+      },
+      "explanation": "x_max = 1,00 mol (Cl₂ seul), donc x_f = 0,117 mol. Comme n(Cl) = 2 x_f, on obtient 0,234 mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À température constante, pour lesquels de ces équilibres la compression favorise-t-elle le sens direct ? (Plusieurs réponses.)",
+      "type": "multi",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g)"
+        },
+        {
+          "id": "b",
+          "text": "N₂O₄(g) ⇄ 2 NO₂(g)"
+        },
+        {
+          "id": "c",
+          "text": "CO(g) + 3 H₂(g) ⇄ CH₄(g) + H₂O(g)"
+        },
+        {
+          "id": "d",
+          "text": "H₂(g) + I₂(g) ⇄ 2 HI(g)"
+        },
+        {
+          "id": "e",
+          "text": "C(s) + CO₂(g) ⇄ 2 CO(g)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La compression favorise le sens qui diminue n_g : 3 mol → 2 mol pour SO₃ et 4 mol → 2 mol pour le méthane. Pour N₂O₄ et pour le carbone, le sens direct augmente n_g ; pour HI, n_g ne change pas.",
+      "difficulty": 2
+    }
+  ]
+}
