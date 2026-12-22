@@ -1,0 +1,121 @@
+{
+  "title": "Test de compréhension ⭐ : Énergie cinétique",
+  "questions": [
+    {
+      "prompt": "Un palet de 0,40 kg rebondit sur une bande : sa vitesse passe de v⃗ = 3,0 i⃗ − 4,0 j⃗ à v⃗' = 3,0 i⃗ + 4,0 j⃗ (en m/s ; i⃗ et j⃗ unitaires perpendiculaires). De combien varie son énergie cinétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 J"
+        },
+        {
+          "id": "b",
+          "text": "+6,4 J"
+        },
+        {
+          "id": "c",
+          "text": "+9,6 J",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "+12,8 J"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avant comme après, v² = 3,0² + 4,0² = 25 m²/s² : Ec vaut 5,0 J dans les deux cas et la variation vaut 0 J ✓. Le signe d'une composante disparaît dans son carré : la vitesse change de direction, pas de valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une jante et un disque plein, de même masse et de même rayon, tournent autour de leur axe de symétrie à la même vitesse angulaire. Compare leurs énergies cinétiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de la jante est égale à celle du disque",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Celle de la jante est la moitié de celle du disque",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "Celle de la jante est le double de celle du disque"
+        },
+        {
+          "id": "d",
+          "text": "Celle de la jante est le quadruple de celle du disque"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ec = ½ J θ'², avec J = m R² pour la jante et J = ½ m R² pour le disque. À θ' égale, la jante a donc une énergie cinétique double ✓ : sa masse est tout entière loin de l'axe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour quel système la somme des travaux des forces intérieures est-elle nulle quel que soit son mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un volant rigide qui tourne autour de son axe"
+        },
+        {
+          "id": "b",
+          "text": "Deux palets reliés par un ressort qui oscille",
+          "misconceptionTag": "phys.ec.travaux-interieurs-toujours-nuls"
+        },
+        {
+          "id": "c",
+          "text": "Deux planeurs qui s'accrochent en se heurtant",
+          "misconceptionTag": "phys.ec.travaux-interieurs-toujours-nuls"
+        },
+        {
+          "id": "d",
+          "text": "Un arc qui se détend en lançant sa flèche",
+          "misconceptionTag": "phys.ec.travaux-interieurs-toujours-nuls"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans un solide indéformable, les distances entre les points ne changent pas : les travaux des forces intérieures se compensent deux à deux, ce qui est le cas du volant rigide ✓. Un ressort, un arc ou un choc mou déforment le système, et ces travaux ne se compensent plus.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur exerce un couple de moment constant ℳ = 4,0 N·m sur un arbre qui tourne à la vitesse constante de 300 tours par minute. Quel travail fournit-il en 2,0 s ? Réponse en joules.",
+      "answerKey": {
+        "value": 251,
+        "tolerance": 2,
+        "unit": "J"
+      },
+      "explanation": "300 tours par minute font 5,0 tours par seconde, soit 10 tours en 2,0 s : Δθ = 20π rad. W = ℳ Δθ = 4,0 × 20π ≈ 251 J ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un banc sans frottement, le chariot A (0,20 kg), lancé à 3,0 m/s, heurte le chariot B (0,40 kg) au repos. Après le choc, A recule à 1,0 m/s et B avance à 2,0 m/s. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choc élastique : Ec du système vaut 0,90 J avant et après"
+        },
+        {
+          "id": "b",
+          "text": "Choc inélastique : Ec de A tombe de 0,90 J à 0,10 J",
+          "misconceptionTag": "phys.ec.choc-bilan-partiel"
+        },
+        {
+          "id": "c",
+          "text": "Choc inélastique : la somme des vitesses passe de 3,0 à 1,0 m/s",
+          "misconceptionTag": "phys.ec.choc-bilan-partiel"
+        },
+        {
+          "id": "d",
+          "text": "Choc élastique : les deux chariots repartent séparés",
+          "misconceptionTag": "phys.ec.choc-bilan-partiel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On compare l'énergie cinétique du système entier. Avant : ½ × 0,20 × 3,0² = 0,90 J. Après : ½ × 0,20 × 1,0² + ½ × 0,40 × 2,0² = 0,10 + 0,80 = 0,90 J ✓. Le fait de repartir séparés ne suffit pas à prouver qu'un choc est élastique, et les vitesses ne s'additionnent pas pour ce bilan.",
+      "difficulty": 2
+    }
+  ]
+}
