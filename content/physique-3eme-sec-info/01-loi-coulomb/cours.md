@@ -23,11 +23,11 @@ Les deux forces ont la même direction (la droite joignant les boules), des sens
 
 ::: exemple Lire la charge des boules
 
-Valeur d'illustration : chaque boule porte q = −4,0·10⁻⁹ C après avoir touché la borne.
+Valeur d'illustration : chaque boule porte q = +4,0·10⁻⁹ C après avoir touché la borne.
 
 1. Le signe est le même pour les deux boules, car elles ont touché la même borne : elles se repoussent.
-2. q < 0 : chaque boule a **gagné** des électrons.
-3. n = |q| / e = 4,0·10⁻⁹ / 1,6·10⁻¹⁹ = 2,5·10¹⁰ électrons en excès.
+2. q > 0 : chaque boule a **perdu** des électrons.
+3. n = |q| / e = 4,0·10⁻⁹ / 1,6·10⁻¹⁹ = 2,5·10¹⁰ électrons perdus.
 
 :::
 
@@ -48,7 +48,7 @@ Même signe : répulsion ; signes contraires : attraction. Les deux forces sont 
 ## 📏 Ce dont dépend la force
 
 Une tige, suspendue par son milieu à un fil vertical, porte une petite boule B₁ à un bout et un contrepoids à l'autre.
-On approche une boule B₂ posée sur un support isolant : la tige tourne. Que change-t-on quand l'angle de rotation θ change ?
+On approche une boule B₂, posée sur un support isolant et chargée du même signe que B₁ : la tige tourne. Que change-t-on quand l'angle de rotation θ change ?
 
 ::: propriete
 **Les deux facteurs** — La valeur de la force entre les deux boules augmente quand la valeur absolue de l'une ou de l'autre charge augmente, et diminue quand la distance entre elles augmente.
@@ -68,7 +68,7 @@ L'angle θ sert d'indicateur : θ grand signale une force grande. On compare des
 
 :::
 
-> ⚠️ Une charge négative n'est pas « plus faible » qu'une charge positive : c'est la **valeur absolue** qui compte. Une boule de −8 nC agit plus fort qu'une boule de +3 nC à la même distance.
+> ⚠️ Une charge négative n'est pas « plus faible » qu'une charge positive : c'est la **valeur absolue** qui compte. Sur une même troisième charge, à la même distance, une boule de −8 nC exerce une force plus grande qu'une boule de +3 nC.
 
 La mesure précise montre ensuite une loi : la force est proportionnelle au produit des valeurs absolues des deux charges et inversement proportionnelle au carré de la distance qui les sépare.
 
@@ -121,11 +121,11 @@ Deux boules portent q₁ = +2,0·10⁻⁸ C et q₂ = +5,0·10⁻⁸ C, à r = 1
 La valeur F est toujours positive : les signes des charges ne servent qu'à dire s'il y a attraction ou répulsion.
 
 ::: verifie À toi : retrouver une distance
-Deux charges telles que |q₁·q₂| = 4,0·10⁻¹⁶ C² se repoussent avec F = 3,6·10⁻³ N. À quelle distance sont-elles ?
+À 4,0 cm, la force entre deux charges vaut 1,8 mN. À quelle distance vaut-elle 0,20 mN ?
 
 ---
 
-r² = k·|q₁·q₂| / F = 9·10⁹ × 4,0·10⁻¹⁶ / 3,6·10⁻³ = 1,0·10⁻³ m², donc r = √(1,0·10⁻³) ≈ 3,2·10⁻² m, soit 3,2 cm.
+La force est divisée par 1,8 / 0,20 = 9. Comme F varie en 1/r², la distance est multipliée par √9 = 3 : r = 12 cm.
 :::
 
 ::: retenir
@@ -184,11 +184,11 @@ Un bâton chargé agit sur une boule pendant qu'un second bâton agit aussi sur 
 Comment combiner plusieurs actions ?
 
 ::: propriete
-**Principe de superposition** — La force entre deux charges ne dépend pas de la présence des autres. La force subie par une charge q est la somme **vectorielle** des forces que chaque autre charge exercerait seule sur elle : F⃗ = F⃗(2/1) + F⃗(3/1) + …
+**Principe de superposition** — La force entre deux charges ne dépend pas de la présence des autres. La force subie par une charge q est la somme **vectorielle** des forces que chaque autre charge exercerait seule sur elle : F⃗ = F⃗(2/1) + F⃗(3/1) + … Cette somme s'appelle la **force équivalente** (ou résultante).
 :::
 
 ::: figure A et B se repoussent, C attire la charge placée en B : les deux forces sur q₂ ont le même sens
-<svg viewBox="0 0 340 130"><title>Trois charges alignées : sur la charge du milieu les deux forces ont le même sens</title><line x1="25" y1="60" x2="315" y2="60" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="182" y1="52" x2="231" y2="52" stroke="#c2410c" stroke-width="2.4"/><polygon points="240,52 231,56.2 231,47.8" fill="#c2410c"/><line x1="182" y1="68" x2="213" y2="68" stroke="#7c3aed" stroke-width="2.4"/><polygon points="222,68 213,72.2 213,63.8" fill="#7c3aed"/><circle cx="50" cy="60" r="10" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/><text x="50" y="64.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">+</text><circle cx="170" cy="60" r="10" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/><text x="170" y="64.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">+</text><circle cx="290" cy="60" r="10" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.6"/><text x="290" y="64.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">−</text><text x="50" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A : q₁</text><text x="170" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B : q₂</text><text x="290" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C : q₃</text><text x="212" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F(1/2)</text><text x="205" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F(3/2)</text><text x="170" y="118" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">AB = BC = 4 cm</text></svg>
+<svg viewBox="0 0 340 130"><title>Trois charges alignées : sur la charge du milieu les deux forces ont le même sens</title><line x1="25" y1="60" x2="315" y2="60" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="182" y1="52" x2="217" y2="52" stroke="#c2410c" stroke-width="2.4"/><polygon points="226,52 217,56.2 217,47.8" fill="#c2410c"/><line x1="182" y1="68" x2="231" y2="68" stroke="#7c3aed" stroke-width="2.4"/><polygon points="240,68 231,72.2 231,63.8" fill="#7c3aed"/><circle cx="50" cy="60" r="10" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/><text x="50" y="64.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">+</text><circle cx="170" cy="60" r="10" fill="#fed7aa" stroke="#0f172a" stroke-width="1.6"/><text x="170" y="64.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">+</text><circle cx="290" cy="60" r="10" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.6"/><text x="290" y="64.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">−</text><text x="50" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A : q₁</text><text x="170" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B : q₂</text><text x="290" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C : q₃</text><text x="204" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F(1/2)</text><text x="212" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F(3/2)</text><text x="170" y="118" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">AB = BC = 4 cm</text></svg>
 :::
 
 Quand les forces sont portées par la même droite, on choisit un sens positif : les valeurs s'ajoutent si les forces ont le même sens, se retranchent sinon.
@@ -205,7 +205,7 @@ q₁ = +3,0 nC en A, q₂ = +2,0 nC en B, q₃ = −4,0 nC en C, AB = BC = 4,0 c
 
 Pour trouver où la force totale sur une charge q est nulle, on égale les deux valeurs : k·|q₁|·|q| / x² = k·|q₂|·|q| / y², où x et y sont les distances à q₁ et q₂. Il vient y / x = √(|q₂| / |q₁|) : la position ne dépend pas de q.
 
-Pour deux charges de **même signe**, ce point est entre elles. Pour deux charges de **signes contraires**, il est sur la droite, à l'extérieur. Dans les deux cas, il est plus près de la charge de plus petite valeur absolue. Si les deux charges extrêmes sont aussi libres, l'équilibre exige en plus que la force sur chacune soit nulle.
+Pour deux charges de **même signe**, ce point est entre elles. Pour deux charges de **signes contraires**, il est sur la droite, à l'extérieur. Dans les deux cas, il est plus près de la charge de plus petite valeur absolue. Si |q₁| = |q₂|, il est au milieu pour deux charges de même signe, et il n'existe pas pour deux charges opposées. Si les deux charges extrêmes sont aussi libres, l'équilibre exige en plus que la force sur chacune soit nulle.
 
 > ⚠️ Piège : croire qu'une troisième charge « bloque » ou « affaiblit » la force entre deux autres. Chaque force se calcule comme si les deux charges étaient seules.
 
@@ -246,7 +246,7 @@ Sur la figure, A agit sur la charge en M avec 3,0 mN (vers la droite) et B avec 
 
 :::
 
-Sur une figure symétrique (carré, triangle, médiatrice), les composantes perpendiculaires à l'axe de symétrie s'annulent : il reste la somme des composantes le long de l'axe. Dans un carré de côté a, la diagonale vaut a·√2, donc sa distance au carré vaut 2a².
+Si deux charges **égales** sont placées symétriquement par rapport à un axe, et la charge étudiée sur cet axe, les composantes perpendiculaires à l'axe s'annulent : il reste la somme des composantes le long de l'axe. Si elles sont **opposées** (+q et −q), c'est l'inverse : la somme est perpendiculaire à l'axe. Dans un carré de côté a, la diagonale vaut a·√2, donc sa distance au carré vaut 2a².
 
 > ⚠️ Piège : additionner 3,0 et 4,0 pour obtenir 7,0 mN. Une somme de forces est vectorielle : les valeurs ne s'ajoutent que si les forces ont même direction et même sens.
 
