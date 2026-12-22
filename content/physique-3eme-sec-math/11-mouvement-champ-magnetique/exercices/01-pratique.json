@@ -1,0 +1,184 @@
+{
+  "title": "⭐ Exercice : Orienter, mesurer, décrire",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Sur la figure, un champ B⃗ est dirigé vers la gauche de la page et la vitesse d'un électron sort de la page. Vers où la force de Lorentz est-elle dirigée ?\n<svg viewBox=\"0 0 300 160\"><title>Champ vers la gauche de la page et électron dont la vitesse sort de la page</title><rect x=\"10\" y=\"10\" width=\"280\" height=\"140\" fill=\"#ecfdf5\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"265\" y1=\"30\" x2=\"41.4\" y2=\"30\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"35,30 43,34 43,26\" fill=\"#0f6e56\"/><line x1=\"265\" y1=\"52\" x2=\"41.4\" y2=\"52\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"35,52 43,56 43,48\" fill=\"#0f6e56\"/><line x1=\"265\" y1=\"122\" x2=\"41.4\" y2=\"122\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"35,122 43,126 43,118\" fill=\"#0f6e56\"/><line x1=\"265\" y1=\"140\" x2=\"41.4\" y2=\"140\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><polygon points=\"35,140 43,144 43,136\" fill=\"#0f6e56\"/><text x=\"276\" y=\"34\" text-anchor=\"middle\" fill=\"#0f6e56\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><circle cx=\"150\" cy=\"80\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"80\" r=\"2\" fill=\"#2563eb\"/><text x=\"150\" y=\"104\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v (sortant)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le bas de la page",
+          "misconceptionTag": "phys.lor.pouce-sur-v-charge-negative"
+        },
+        {
+          "id": "b",
+          "text": "Vers le haut de la page"
+        },
+        {
+          "id": "c",
+          "text": "Vers la gauche de la page",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        },
+        {
+          "id": "d",
+          "text": "Vers la droite de la page",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La charge est négative : le pouce suit q v⃗, qui entre dans la page. L'index pointe vers la gauche et le majeur donne alors le haut de la page. La force est perpendiculaire au champ : elle ne peut être ni vers la gauche ni vers la droite.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron à 6,0·10⁵ m/s traverse un champ de 0,050 T et subit une force de 2,4·10⁻¹⁵ N. Quel est l'angle aigu entre sa vitesse et le champ, en degrés ? Données : e = 1,6·10⁻¹⁹ C.",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 1,
+        "unit": "°"
+      },
+      "explanation": "sin θ = F / (|q| v B) = 2,4·10⁻¹⁵ / (1,6·10⁻¹⁹ × 6,0·10⁵ × 0,050) = 2,4 / 4,8 = 0,50, donc θ = 30°.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Le champ est B⃗ = B j⃗ (B > 0) dans un repère direct (O, i⃗, j⃗, k⃗). Associe chaque particule, avec sa vitesse, au vecteur unitaire qui donne le sens de la force de Lorentz.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Proton, vitesse selon + i⃗"
+        },
+        {
+          "id": "l2",
+          "text": "Électron, vitesse selon + i⃗"
+        },
+        {
+          "id": "l3",
+          "text": "Proton, vitesse selon + k⃗"
+        },
+        {
+          "id": "l4",
+          "text": "Électron, vitesse selon + k⃗"
+        },
+        {
+          "id": "r1",
+          "text": "+ k⃗"
+        },
+        {
+          "id": "r2",
+          "text": "− k⃗"
+        },
+        {
+          "id": "r3",
+          "text": "− i⃗"
+        },
+        {
+          "id": "r4",
+          "text": "+ i⃗"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Pour le proton, pouce selon v⃗ et index selon j⃗ : le majeur donne + k⃗ pour v⃗ selon i⃗, et − i⃗ pour v⃗ selon k⃗. Pour l'électron, le pouce est retourné et chaque force change de sens.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un proton à 3,0·10⁶ m/s effectue un demi-tour dans un champ perpendiculaire à sa vitesse. Quelle est la norme de la variation de son vecteur vitesse, ‖Δv⃗‖, entre le début et la fin de ce demi-tour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 m/s"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁶ m/s"
+        },
+        {
+          "id": "c",
+          "text": "4,2·10⁶ m/s"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁶ m/s"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur de la vitesse ne change pas, mais après un demi-tour le vecteur est retourné : Δv⃗ = − v⃗₁ − v⃗₁ = − 2 v⃗₁, de norme 6,0·10⁶ m/s. La valeur 4,2·10⁶ m/s est celle d'un quart de tour.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre particules tournent dans le même champ uniforme, leurs vitesses étant perpendiculaires à B⃗. Laquelle effectue le plus de tours par seconde ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un proton à 9,0·10⁶ m/s",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Une particule α (⁴He²⁺) à 2,0·10⁶ m/s"
+        },
+        {
+          "id": "c",
+          "text": "Un deuton (²H⁺) à 4,0·10⁶ m/s"
+        },
+        {
+          "id": "d",
+          "text": "Un électron à 1,0·10⁶ m/s"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nombre de tours par seconde vaut |q| B / (2π m) : il ne dépend pas de la vitesse et il est le plus grand pour le plus grand rapport |q| / m, celui de l'électron, bien plus léger que les trois autres : il l'emporte malgré sa vitesse de 1,0·10⁶ m/s seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton passe en O avec la vitesse v⃗₀ = v₀ i⃗ dans le champ B⃗ = B k⃗ (B > 0, repère direct). Avec R le rayon, quelle est l'équation de sa trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² + (y − R)² = R²",
+          "misconceptionTag": "phys.lor.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "b",
+          "text": "x² + (y + R)² = R²"
+        },
+        {
+          "id": "c",
+          "text": "(x − R)² + y² = R²",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        },
+        {
+          "id": "d",
+          "text": "(x + R)² + y² = R²",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'entrée, le pouce selon + i⃗ et l'index selon + k⃗ donnent une force selon − j⃗ : le centre est C (0 ; − R). Le cercle de centre C passant par O a pour équation x² + (y + R)² = R².",
+      "difficulty": 2
+    }
+  ]
+}

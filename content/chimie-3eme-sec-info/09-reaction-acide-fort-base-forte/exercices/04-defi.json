@@ -1,0 +1,113 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : raisonner à rebours",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une étiquette annonce 16 % en masse de NaOH et une densité de 1,2. On dilue 10 mL à 200 mL, puis on dose 10 mL de la solution diluée par de l'acide chlorhydrique à 0,2 mol·L⁻¹. Si l'étiquette est exacte, quel volume d'acide, en mL, faudra-t-il ? Donnée : M(NaOH) = 40 g·mol⁻¹.",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "Un litre pèse 1200 g et contient 192 g de NaOH, soit C₀ = 192 / 40 = 4,8 mol·L⁻¹. F = 20, donc C₁ = 0,24 mol·L⁻¹. V_A = 0,24 × 10 / 0,2 = 12 mL.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève analyse un détartrant de densité 1,095 (M(HCl) = 36,5 g·mol⁻¹). Il dilue 5 mL à 200 mL, puis dose 20 mL par 15 mL de soude à 0,2 mol·L⁻¹ :\n(1) C₁ = 0,2 × 15 / 20 = 0,15 mol·L⁻¹\n(2) C₀ = 0,15 × 200 / 5 = 6 mol·L⁻¹\n(3) C_m = 6 × 36,5 = 219 g·L⁻¹\n(4) pourcentage = 100 × 219 / 1000 = 21,9 %\nQuelle ligne est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1)"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2)"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3)"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un litre de solution de densité 1,095 pèse 1095 g, pas 1000 g : la ligne (4) est fausse. Le pourcentage vaut 100 × 219 / 1095 = 20 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution contient de l'acide chlorhydrique et de l'acide nitrique. 20 mL sont neutralisés par 18 mL de soude à 0,1 mol·L⁻¹. 20 mL de la même solution, traités par un excès de nitrate d'argent, donnent 0,1435 g de AgCl (M = 143,5 g·mol⁻¹). Quelle est la concentration de l'acide nitrique, en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.04,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "La soude dose les deux acides : n(H₃O⁺) = 0,1 × 0,018 = 1,8 × 10⁻³ mol. AgCl donne n(Cl⁻) = n(HCl) = 0,1435 / 143,5 = 10⁻³ mol. Reste n(HNO₃) = 8 × 10⁻⁴ mol, soit 8 × 10⁻⁴ / 0,020 = 0,04 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 10 mL d'acide chlorhydrique de concentration inconnue, on ajoute 15 mL de soude à 0,1 mol·L⁻¹ : le BBT devient bleu. On verse alors de l'acide nitrique à 0,05 mol·L⁻¹ : le mélange devient vert après 8 mL. Quelle est la concentration de l'acide chlorhydrique, en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.11,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "La soude apporte 1,5 × 10⁻³ mol d'ions OH⁻. L'acide nitrique consomme l'excès : 0,05 × 0,008 = 4 × 10⁻⁴ mol. L'acide chlorhydrique en a donc neutralisé 1,1 × 10⁻³ mol, soit C = 1,1 × 10⁻³ / 0,010 = 0,11 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mélange des volumes égaux d'acide chlorhydrique et de soude. Dans le mélange, [Cl⁻] = 0,03 mol·L⁻¹ et [Na⁺] = 0,05 mol·L⁻¹. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le mélange est basique"
+        },
+        {
+          "id": "b",
+          "text": "Dans le mélange, [OH⁻] = 0,02 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "La soude de départ était à 0,1 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "L'acide de départ était à 0,03 mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "Il faut encore ajouter de la soude pour atteindre l'équivalence"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le volume double, donc les solutions de départ étaient à 0,06 mol·L⁻¹ (acide) et 0,1 mol·L⁻¹ (soude). Il y a plus de Na⁺ que de Cl⁻ : [OH⁻] = 0,05 − 0,03 = 0,02 mol·L⁻¹. Pour l'équivalence, il faut ajouter de l'acide.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 50 mL d'acide chlorhydrique à 0,2 mol·L⁻¹ et 50 mL de soude à 0,3 mol·L⁻¹, puis on évapore toute l'eau. Quelle masse de solide sec recueille-t-on, en g ? Données : M(NaCl) = 58,5 g·mol⁻¹ ; M(NaOH) = 40 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.785,
+        "tolerance": 0.005,
+        "unit": "g"
+      },
+      "explanation": "n(H₃O⁺) = 10⁻² mol et n(OH⁻) = 1,5 × 10⁻² mol. Il se forme 10⁻² mol de NaCl, soit 0,585 g, et il reste 5 × 10⁻³ mol de NaOH, soit 0,2 g. Total : 0,785 g.",
+      "difficulty": 3
+    }
+  ]
+}

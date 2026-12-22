@@ -310,12 +310,12 @@ Le but-1-ène donne deux alcools, le **butan-2-ol** (majoritaire) et le butan-1-
 Cas limite : avec une liaison double placée au milieu d'une chaîne symétrique, comme le but-2-ène, un seul alcool est possible.
 :::
 
-::: verifie À toi : même chaîne, même eau
-On hydrate le prop-1-yne et le prop-1-ène. Les produits obtenus sont-ils des isomères ?
+::: verifie À toi : une ou deux cétones ?
+Combien de cétones différentes peut donner l'hydratation du but-2-yne ? Et celle du pent-2-yne ?
 
 ---
 
-**Non** : le prop-1-yne donne C₃H₆O (propan-2-one), le prop-1-ène donne C₃H₈O (des alcools). Leurs formules brutes diffèrent.
+Le C=O se forme sur l'un des deux carbones de la triple liaison. But-2-yne, symétrique : **une seule**, CH₃–CO–CH₂–CH₃. Pent-2-yne, CH₃–C≡C–CH₂–CH₃ : **deux**, la pentan-2-one et la pentan-3-one.
 :::
 
 ::: retenir
@@ -397,11 +397,12 @@ Comment choisir la bonne transformation ?
 
 Sur la figure, la flèche courbe de gauche ne vaut que pour l'acétylène. Vers la cétone, l'alcool est secondaire ; vers l'aldéhyde, il est primaire. La flèche de l'alcool vers l'ester se complète par celle de l'acide : il faut les deux réactifs, l'acide et l'alcool.
 
-::: exemple Préparer le propanoate d'éthyle avec du propan-1-ol et de l'éthanol
+::: exemple Un ester à partir de deux gaz
+On veut CH₃–COO–CH(CH₃)₂ ; on dispose d'éthyne, de prop-1-ène, d'eau et d'un oxydant.
 
-1. Le produit voulu est un ester : la flèche qui y arrive demande un acide (propanoïque) et un alcool (l'éthanol).
-2. L'acide propanoïque manque : on remonte à l'alcool primaire de même chaîne, le propan-1-ol.
-3. Dans le sens des flèches : CH₃–CH₂–CH₂–OH + 2 [O] → CH₃–CH₂–COOH + H₂O, puis CH₃–CH₂–COOH + CH₃–CH₂–OH ⇆ CH₃–CH₂–COO–CH₂–CH₃ + H₂O.
+1. Le produit voulu est un ester : il demande un acide et un alcool, ici l'acide éthanoïque et le propan-2-ol.
+2. On remonte jusqu'aux gaz : le propan-2-ol vient du prop-1-ène ; l'acide vient de l'éthanal, et l'éthanal de l'éthyne.
+3. Dans le sens des flèches : CH₃–CH=CH₂ + H₂O → CH₃–CH(OH)–CH₃ (majoritaire) ; C₂H₂ + H₂O → CH₃–CHO, puis CH₃–CHO + [O] → CH₃–COOH ; enfin CH₃–COOH + CH₃–CH(OH)–CH₃ ⇆ CH₃–COO–CH(CH₃)₂ + H₂O.
 
 :::
 

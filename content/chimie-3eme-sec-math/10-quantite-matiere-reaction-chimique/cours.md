@@ -169,7 +169,7 @@ Pipette pour la prise d'essai, burette rincée et sans bulle pour le titrant, pu
 
 ## 💧 Diluer avant de doser
 
-Un déboucheur contient environ 20 % de soude en masse. Le doser tel quel avec un acide à 0,10 mol·L⁻¹ demanderait plusieurs centaines de millilitres par prise d'essai.
+Un déboucheur contient environ 30 % de soude en masse. Le doser tel quel avec un acide à 0,10 mol·L⁻¹ demanderait près d'un litre par prise d'essai.
 Comment ramener le volume à la taille d'une burette ?
 
 ::: definition
@@ -183,16 +183,16 @@ Comment ramener le volume à la taille d'une burette ?
 Sur la figure, les 5,0 mL prélevés gardent tous leurs ions : ils sont seulement répartis dans 250 mL.
 
 ::: exemple Prévoir le volume avant de doser
-Données d'illustration : 1 L de déboucheur pèse 1 220 g, dont 20 % de soude ; M(NaOH) = 40 g·mol⁻¹ ; acide à 0,10 mol·L⁻¹ ; prises d'essai de 10,0 mL.
+Données d'illustration : 1 L de déboucheur pèse 1 330 g, dont 30 % de soude ; M(NaOH) = 40 g·mol⁻¹ ; acide à 0,10 mol·L⁻¹ ; prises d'essai de 10,0 mL.
 
-1. D'après l'étiquette, un litre contient 0,20 × 1 220 = 244 g de soude, soit C₀ = 244 / 40 = 6,1 mol·L⁻¹.
-2. Sans dilution, il faudrait V_AE = 6,1 × 10,0 / 0,10 = 610 mL d'acide : impossible à la burette.
-3. On complète 5,0 mL à 250 mL : F = 250 / 5,0 = 50, donc C₁ = 6,1 / 50 = 0,122 mol·L⁻¹ et on attend V_AE = 12,2 mL.
-4. Le dosage donne en réalité 12,4 mL : C₁ = 0,124 mol·L⁻¹, donc C₀ = 50 × 0,124 = 6,2 mol·L⁻¹, un peu plus que l'étiquette.
+1. D'après l'étiquette, un litre contient 0,30 × 1 330 = 399 g de soude, soit C₀ = 399 / 40 ≈ 10,0 mol·L⁻¹.
+2. Sans dilution, il faudrait V_AE = 10,0 × 10,0 / 0,10 = 1 000 mL d'acide : impossible à la burette.
+3. On complète 5,0 mL à 250 mL : F = 250 / 5,0 = 50, donc C₁ = 10,0 / 50 = 0,200 mol·L⁻¹ et on attend V_AE = 20,0 mL.
+4. Le dosage donne en réalité 19,4 mL : C₁ = 0,194 mol·L⁻¹, donc C₀ = 50 × 0,194 = 9,7 mol·L⁻¹, un peu moins que l'étiquette.
 :::
 
 ::: piege
-**Erreur : diviser par F au lieu de multiplier.** On le fait parce que « diluer, c'est diviser ». C'est vrai à l'aller. Au retour, la solution mère est la plus concentrée : on multiplie. Ici, diviser donnerait 0,0025 mol·L⁻¹ pour un déboucheur, plus faible que sa propre dilution.
+**Erreur : diviser par F au lieu de multiplier.** On le fait parce que « diluer, c'est diviser ». C'est vrai à l'aller. Au retour, la solution mère est la plus concentrée : on multiplie. Ici, diviser donnerait 0,0039 mol·L⁻¹ pour un déboucheur, plus faible que sa propre dilution.
 :::
 
 ::: propriete
@@ -205,7 +205,7 @@ On complète les 5,0 mL à 500 mL au lieu de 250 mL. Avec la même prise d'essai
 
 ---
 
-F double : C₁ est divisée par 2, soit 0,062 mol·L⁻¹. Il faut 6,2 mL d'acide au lieu de 12,4 mL. La concentration C₀ calculée reste la même.
+F double : C₁ est divisée par 2, soit 0,097 mol·L⁻¹. Il faut 9,7 mL d'acide au lieu de 19,4 mL. La concentration C₀ calculée reste la même.
 :::
 
 ::: retenir
