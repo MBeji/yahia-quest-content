@@ -6,5 +6,5 @@
 - **Théorème** : dans un référentiel galiléen, ΔEc = ΣW de toutes les forces, extérieures et intérieures ; dEc/dt = F⃗·v⃗ pour un solide en translation.
 - **Méthode** : système, référentiel, deux états, bilan des travaux, théorème en lettres ; droite expérimentale comparée à la relation théorique.
 - **Forces intérieures** : travail total nul pour un solide rigide, pas forcément pour un système déformable ; frottement intérieur : dissipatif.
-- **Force de liaison** : théorème pour v², puis deuxième loi sur N⃗ ; quart de cercle lâché du sommet : R = m g (3 cos θ − 2) ; tour complet au fil : v_H² ≥ g l, à la tige : v_H² ≥ 0.
+- **Force de liaison** : théorème pour v², puis deuxième loi sur N⃗ ; quart de cercle lisse, lâché du sommet, tant que le contact dure : R = m g (3 cos θ − 2) ; tour complet au fil : v_H² ≥ g l, à la tige : v_H² ≥ 0.
 - **Chocs** : élastique si l'Ec du système est conservée, inélastique sinon ; choc mou : les corps restent accrochés.

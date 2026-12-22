@@ -27,7 +27,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "La comète de la figure parcourt son ellipse autour du Soleil S. En quel point sa vitesse a-t-elle la plus grande valeur ?\n<svg viewBox=\"0 0 340 220\"><title>Orbite elliptique d'une comète autour du Soleil S placé à un foyer ; P est le point le plus proche de S, R le plus éloigné, Q une extrémité du petit axe</title><ellipse cx=\"180\" cy=\"110\" rx=\"120\" ry=\"96\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><circle cx=\"108\" cy=\"110\" r=\"7\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"110\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"46\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"180\" cy=\"14\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"180\" y=\"5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"314\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text></svg>",
+      "prompt": "La comète de la figure parcourt son ellipse autour du Soleil S. En quel point sa vitesse a-t-elle la plus grande valeur ?\n<svg viewBox=\"0 0 340 230\"><title>Orbite elliptique d'une comète autour du Soleil S placé à un foyer ; P est le point le plus proche de S, R le plus éloigné, Q une extrémité du petit axe</title><ellipse cx=\"180\" cy=\"120\" rx=\"120\" ry=\"96\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><circle cx=\"108\" cy=\"120\" r=\"7\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"110\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><circle cx=\"60\" cy=\"120\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"46\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"180\" cy=\"24\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"180\" y=\"15\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text><circle cx=\"300\" cy=\"120\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"314\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text></svg>",
       "options": [
         {
           "id": "a",
@@ -35,7 +35,8 @@
         },
         {
           "id": "b",
-          "text": "Au point Q"
+          "text": "Au point Q",
+          "misconceptionTag": "phys.sat.soleil-au-centre-ellipse"
         },
         {
           "id": "c",
@@ -48,34 +49,34 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Les aires balayées en des durées égales sont égales : près du Soleil, le rayon SM est court, donc l'arc parcouru doit être long. La vitesse est maximale en P et minimale en R ; elle ne reste constante que sur une orbite circulaire.",
+      "explanation": "Les aires balayées en des durées égales sont égales : près du Soleil, le rayon SM est court, donc l'arc parcouru doit être long. La vitesse est maximale en P et minimale en R ; elle ne reste constante que sur une orbite circulaire. Q serait le plus proche du centre de l'ellipse, mais le Soleil est à un foyer.",
       "difficulty": 1
     },
     {
-      "prompt": "Deux satellites, l'un de 100 kg, l'autre de 2 000 kg, décrivent la même orbite circulaire autour de la Terre. Que peut-on dire de leurs vitesses ?",
+      "prompt": "Un ballon quitte le sol avec v⃗₀ = 6,0 i⃗ + 8,0 k⃗ (en m/s ; k⃗ vertical vers le haut ; air négligé ; g = 9,8 m/s²). Que valent sa vitesse et son accélération au sommet de la trajectoire ?",
       "options": [
         {
           "id": "a",
-          "text": "Le plus lourd va plus vite, car il est attiré plus fort",
-          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+          "text": "v⃗ = 0⃗ et a⃗ = −9,8 k⃗",
+          "misconceptionTag": "phys.proj.vitesse-nulle-au-sommet"
         },
         {
           "id": "b",
-          "text": "Le plus léger va plus vite, car son inertie est plus faible",
-          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+          "text": "v⃗ = 6,0 i⃗ et a⃗ = −9,8 k⃗"
         },
         {
           "id": "c",
-          "text": "Elles sont égales en valeur"
+          "text": "v⃗ = 6,0 i⃗ et a⃗ = 0⃗",
+          "misconceptionTag": "phys.proj.sommet-acceleration-nulle"
         },
         {
           "id": "d",
-          "text": "Le plus lourd va vingt fois plus vite",
-          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+          "text": "v⃗ = 14,0 i⃗ et a⃗ = −9,8 k⃗",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
         }
       ],
-      "correctOption": "c",
-      "explanation": "F = G M m/r² et F = m v²/r : la masse m du satellite se simplifie, donc v = √(G M/r) est la même pour les deux. La force est plus grande sur le plus lourd, mais son inertie l'est aussi.",
+      "correctOption": "b",
+      "explanation": "Au sommet, seule la composante verticale de la vitesse s'annule : il reste v⃗ = 6,0 i⃗, car rien n'agit horizontalement. Le poids agit toujours, donc a⃗ = g⃗ = −9,8 k⃗. Les composantes ne s'ajoutent pas en une vitesse horizontale de 14,0 m/s.",
       "difficulty": 1
     },
     {
@@ -93,7 +94,7 @@
         },
         {
           "id": "c",
-          "text": "La Lune et un satellite météo, tous deux autour de la Terre"
+          "text": "La Lune et un satellite météo autour de la Terre"
         },
         {
           "id": "d",

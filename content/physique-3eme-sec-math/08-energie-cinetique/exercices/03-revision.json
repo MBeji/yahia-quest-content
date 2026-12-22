@@ -11,55 +11,55 @@
       "prompt": "Associe chaque solide homogène à l'expression de son énergie cinétique (m : masse ; R : rayon ; l : longueur ; θ' : vitesse angulaire autour de l'axe de symétrie).",
       "options": [
         {
-          "id": "a",
+          "id": "l1",
           "text": "Jante de rayon R en rotation"
         },
         {
-          "id": "b",
+          "id": "l2",
           "text": "Disque plein de rayon R en rotation"
         },
         {
-          "id": "c",
+          "id": "l3",
           "text": "Barre de longueur l tournant autour de son milieu"
         },
         {
-          "id": "d",
+          "id": "l4",
           "text": "Solide en translation à la vitesse v"
         },
         {
-          "id": "w",
+          "id": "r1",
           "text": "½ m R² θ'²"
         },
         {
-          "id": "x",
+          "id": "r2",
           "text": "¼ m R² θ'²"
         },
         {
-          "id": "y",
+          "id": "r3",
           "text": "m l² θ'²/24"
         },
         {
-          "id": "z",
+          "id": "r4",
           "text": "½ m v²"
         }
       ],
       "answerKey": {
         "pairs": [
           [
-            "a",
-            "w"
+            "l1",
+            "r1"
           ],
           [
-            "b",
-            "x"
+            "l2",
+            "r2"
           ],
           [
-            "c",
-            "y"
+            "l3",
+            "r3"
           ],
           [
-            "d",
-            "z"
+            "l4",
+            "r4"
           ]
         ]
       },
@@ -94,51 +94,51 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une tige de masse négligeable tourne à 10 rad/s autour d'un axe perpendiculaire passant par une extrémité. Elle porte deux masses ponctuelles : 0,10 kg à 20 cm de l'axe et 0,30 kg à 40 cm. Quelle est l'énergie cinétique de l'ensemble, en joules ?",
+      "prompt": "Une tige de masse négligeable tourne à 10 rad/s autour d'un axe perpendiculaire passant par une extrémité. Elle porte une masse ponctuelle de 0,10 kg à 20 cm de l'axe et une seconde, de masse m inconnue, à 40 cm. L'énergie cinétique de l'ensemble vaut 2,6 J. Que vaut m, en kg ?",
       "answerKey": {
-        "value": 2.6,
-        "tolerance": 0.05,
-        "unit": "J"
+        "value": 0.3,
+        "tolerance": 0.005,
+        "unit": "kg"
       },
-      "explanation": "Chaque masse a sa propre vitesse v = R θ' : 2,0 m/s et 4,0 m/s. Ec = ½ × 0,10 × 2,0² + ½ × 0,30 × 4,0² = 0,20 + 2,4 = 2,6 J ✓.",
+      "explanation": "La première masse a la vitesse 2,0 m/s, soit 0,20 J. La seconde, à 4,0 m/s, porte donc 2,6 − 0,20 = 2,4 J = ½ m × 4,0², d'où m = 0,3 kg ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "Une barre homogène OA de longueur l = 0,60 m tourne sans frottement autour de O dans un plan vertical. Lâchée horizontale sans vitesse, avec quelle vitesse angulaire passe-t-elle à la verticale (J = m l²/3 ; g = 9,8 m/s²) ?\n<svg viewBox=\"0 0 340 230\"><title>Barre OA mobile autour de O dans un plan vertical, lâchée horizontale ; en gris la position verticale OA' où A est sous O</title><circle cx=\"80\" cy=\"45\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"45\" x2=\"250\" y2=\"45\" stroke=\"#0f6e56\" stroke-width=\"7\"/><text x=\"66\" y=\"49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"264\" y=\"49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"7\"/><text x=\"64\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A'</text><polyline points=\"250,45 249.8,53.9 249.1,62.8 247.9,71.6 246.3,80.3 244.2,89 241.7,97.5 238.7,105.9 235.3,114.1 231.5,122.2 227.2,130 222.6,137.6 217.5,144.9 212.1,152 206.3,158.8 200.2,165.2 193.8,171.3 187,177.1 179.9,182.5 172.6,187.6 165,192.2 157.2,196.5 149.1,200.3 140.9,203.7 132.5,206.7 124,209.2 115.3,211.3 106.6,212.9 97.8,214.1 88.9,214.8 80,215\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"/><circle cx=\"80\" cy=\"45\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"165\" cy=\"45\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"165\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">G</text></svg>",
+      "prompt": "Une tige de masse négligeable, mobile sans frottement autour de l'axe horizontal O, porte une masse ponctuelle m en A (OA = l) et une masse 2m en B (OB = 2 l), de l'autre côté. Avec l = 0,60 m, on la lâche horizontale sans vitesse. Quelle est sa vitesse angulaire au passage par la verticale (g = 9,8 m/s²) ?\n<svg viewBox=\"0 0 340 140\"><title>Tige horizontale mobile autour de O : masse m en A à la distance l, masse 2m en B à la distance 2l de l'autre côté</title><line x1=\"70\" y1=\"60\" x2=\"250\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"60\" r=\"9\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"250\" cy=\"60\" r=\"13\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"60\" r=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"130\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"70\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A (m)</text><text x=\"250\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B (2m)</text><text x=\"100\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">l</text><text x=\"190\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2l</text><line x1=\"300\" y1=\"80\" x2=\"300\" y2=\"121\" stroke=\"#b91c1c\" stroke-width=\"2.4\"/><polygon points=\"300,130 304,121 296,121\" fill=\"#b91c1c\"/><text x=\"314\" y=\"112\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">g⃗</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "4,9 rad/s",
+          "text": "2,3 rad/s",
           "misconceptionTag": "phys.ec.facteur-demi-oublie"
         },
         {
           "id": "b",
-          "text": "7,0 rad/s"
+          "text": "3,3 rad/s"
         },
         {
           "id": "c",
-          "text": "8,1 rad/s",
-          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+          "text": "3,8 rad/s",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
         },
         {
           "id": "d",
-          "text": "9,9 rad/s",
-          "misconceptionTag": "phys.ec.hauteur-hors-centre-inertie"
+          "text": "5,7 rad/s",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
         }
       ],
       "correctOption": "b",
-      "explanation": "Seul le poids travaille, et son point d'application G descend de l/2 : ½ (m l²/3) θ'² = m g l/2, donc θ' = √(3 g/l) = √49 = 7,0 rad/s ✓. La réaction en O ne travaille pas, car O est immobile.",
+      "explanation": "J = m l² + 2m (2 l)² = 9 m l². La masse B descend de 2 l tandis que A monte de l : le travail des poids vaut 2 m g × 2 l − m g l = 3 m g l. Alors ½ × 9 m l² θ'² = 3 m g l, soit θ' = √(2 g/(3 l)) ≈ 3,3 rad/s ✓.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Une balle de 10 g entre à 300 m/s dans une planche de 5,0 cm d'épaisseur et en ressort à 100 m/s, en ligne droite horizontale. Quelle est la valeur moyenne, supposée constante, de la force de résistance exercée par le bois, en kN (poids négligé) ?",
+      "prompt": "Une balle de 10 g entre à 300 m/s dans une planche de 5,0 cm d'épaisseur, qu'elle traverse en ligne droite horizontale. Le bois oppose une force supposée constante de 8,0 kN (poids négligé). Avec quelle vitesse ressort-elle, en m/s ?",
       "answerKey": {
-        "value": 8.0,
-        "tolerance": 0.1,
-        "unit": "kN"
+        "value": 100,
+        "tolerance": 3,
+        "unit": "m/s"
       },
-      "explanation": "½ m v₂² − ½ m v₁² = −F d, soit F = m (v₁² − v₂²)/(2 d) = 0,010 × (300² − 100²)/(2 × 0,050) = 8,0·10³ N = 8,0 kN ✓.",
+      "explanation": "½ m v₂² − ½ m v₁² = −F d, soit v₂² = 300² − 2 × 8000 × 0,050/0,010 = 90 000 − 80 000 = 10 000, donc v₂ = 100 m/s ✓.",
       "difficulty": 2
     },
     {

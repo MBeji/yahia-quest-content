@@ -8,49 +8,35 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un disque plein homogène de masse 2,0 kg et de rayon 20 cm tourne autour de son axe à 30 rad/s. Calcule son énergie cinétique, en joules (J = ½ M R² pour ce disque).",
+      "prompt": "Un disque plein homogène de masse 2,0 kg et de rayon 20 cm, en rotation autour de son axe, possède une énergie cinétique de 18 J. À combien de tours par minute tourne-t-il (J = ½ M R² pour ce disque) ?",
       "answerKey": {
-        "value": 18,
-        "tolerance": 0.3,
-        "unit": "J"
+        "value": 286,
+        "tolerance": 4,
+        "unit": "tr/min"
       },
-      "explanation": "J = ½ × 2,0 × 0,20² = 0,040 kg·m². Ec = ½ J θ'² = ½ × 0,040 × 30² = 18 J ✓.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Une force constante F⃗ = 2,0 i⃗ + 6,0 j⃗ (en N) agit sur un mobile qui se déplace en ligne droite, avec AB⃗ = 5,0 i⃗ − 1,0 j⃗ (en m). Quel est le travail de F⃗ de A à B ? (i⃗ et j⃗ unitaires perpendiculaires.)",
-      "options": [
-        {
-          "id": "a",
-          "text": "4,0 J"
-        },
-        {
-          "id": "b",
-          "text": "16 J"
-        },
-        {
-          "id": "c",
-          "text": "28 J"
-        },
-        {
-          "id": "d",
-          "text": "32 J",
-          "misconceptionTag": "phys.ec.travail-cos-oublie"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le travail est le produit scalaire : W = F⃗·AB⃗ = 2,0 × 5,0 + 6,0 × (−1,0) = 4,0 J ✓. Le produit des deux normes (environ 32 J) ignore l'angle entre les vecteurs.",
+      "explanation": "J = ½ × 2,0 × 0,20² = 0,040 kg·m². De Ec = ½ J θ'², on tire θ' = √(2 × 18/0,040) = 30 rad/s, soit 30 × 60/(2π) ≈ 286 tours par minute ✓.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Un sac de 3,0 kg suit une glissière courbe de A à B. L'axe Oz est vertical et orienté vers le haut ; les altitudes sont z_A = 4,0 m et z_B = 1,5 m, et B est à 6,0 m de A horizontalement. Calcule le travail du poids de A à B, en joules (g = 9,8 m/s²).",
+      "prompt": "Une force constante F⃗ = 2,0 i⃗ + 6,0 j⃗ (en N) agit sur un mobile en ligne droite, avec AB⃗ = 5,0 i⃗ − 1,0 j⃗ (en m ; i⃗ et j⃗ unitaires perpendiculaires). Quel angle, en degrés, la force fait-elle avec le déplacement ?",
       "answerKey": {
-        "value": 73.5,
-        "tolerance": 0.6,
-        "unit": "J"
+        "value": 82.9,
+        "tolerance": 0.5,
+        "unit": "°"
       },
-      "explanation": "Le travail du poids ne dépend que des altitudes : W(P⃗) = m g (z_A − z_B) = 3,0 × 9,8 × 2,5 = 73,5 J ✓. La distance horizontale et la forme de la glissière n'interviennent pas.",
+      "explanation": "Le travail vaut W = F⃗·AB⃗ = 2,0 × 5,0 + 6,0 × (−1,0) = 4,0 J. Les normes sont √40 et √26, donc cos α = 4,0/(√40 × √26) = 0,124 et α ≈ 82,9° ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sac de 3,0 kg suit une glissière courbe de A vers B. L'axe Oz est vertical, orienté vers le haut, et z_A = 1,5 m. Entre A et B, le travail du poids vaut −73,5 J. Quelle est l'altitude z_B, en mètres (g = 9,8 m/s²) ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "m"
+      },
+      "explanation": "W(P⃗) = m g (z_A − z_B) donne −73,5 = 3,0 × 9,8 × (1,5 − z_B), d'où 1,5 − z_B = −2,5 et z_B = 4 m ✓. Un travail résistant correspond à une montée ; la forme de la glissière n'intervient pas.",
       "difficulty": 1
     },
     {
@@ -122,13 +108,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un disque de rayon 20 cm et de moment d'inertie 0,50 kg·m², immobile, est entraîné par une force constante de 10 N toujours tangente à son bord (frottements négligés). Quelle est sa vitesse angulaire après 5,0 tours, en rad/s ?",
+      "prompt": "Un disque de rayon 20 cm et de moment d'inertie 0,50 kg·m², immobile, est entraîné par une force constante de 10 N toujours tangente à son bord (frottements négligés). Combien de tours doit-il faire pour atteindre 20 rad/s ?",
       "answerKey": {
-        "value": 15.9,
-        "tolerance": 0.2,
-        "unit": "rad/s"
+        "value": 8.0,
+        "tolerance": 0.1,
+        "unit": "tours"
       },
-      "explanation": "La force, tangente, a un moment ℳ = F R = 2,0 N·m ; 5,0 tours font 10π rad, donc W = 20π ≈ 62,8 J. Le théorème donne ½ × 0,50 × θ'² = 62,8, soit θ' ≈ 15,9 rad/s ✓. Le poids et la réaction de l'axe ne travaillent pas.",
+      "explanation": "Le théorème donne ½ × 0,50 × 20² = 100 J = ℳ Δθ, avec ℳ = F R = 2,0 N·m. Donc Δθ = 50 rad, soit 50/(2π) ≈ 8 tours ✓. Le poids et la réaction de l'axe ne travaillent pas.",
       "difficulty": 2
     }
   ]
