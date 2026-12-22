@@ -1,0 +1,118 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquête des macromolécules",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le polyméthacrylate de méthyle a pour motif –CH₂–C(CH₃)(COOCH₃)–. Quel est son monomère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH(CH₃)–COOCH₃",
+          "misconceptionTag": "phys.poly.monomere-sature"
+        },
+        {
+          "id": "b",
+          "text": "CH₂=CH–COOCH₃"
+        },
+        {
+          "id": "c",
+          "text": "CH₂=C(CH₃)–COOCH₃"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH=CH–COOCH₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On reforme la double liaison entre les deux carbones de chaîne, sans toucher aux groupes : CH₂=C(CH₃)–COOCH₃. La molécule saturée ne se polymérise pas ; les autres formules perdent ou déplacent le CH₃.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un objet de 400 g contient, en masse, 55 % de PVC, 35 % de plastifiant, 8 % de charge et 2 % de stabilisant. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il contient 220 g de PVC"
+        },
+        {
+          "id": "b",
+          "text": "La masse des adjuvants est 180 g"
+        },
+        {
+          "id": "c",
+          "text": "La part du stabilisant est celle d'un adjuvant mineur"
+        },
+        {
+          "id": "d",
+          "text": "Sa matière plastique est constituée des 32 g de charge"
+        },
+        {
+          "id": "e",
+          "text": "La charge est là pour augmenter la souplesse"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "PVC : 0,55 × 400 = 220 g ; le reste, 180 g, est formé d'adjuvants ; 2 % est bien entre 1 et 3 %. La matière plastique est tout le mélange à base de PVC, et c'est le plastifiant qui assouplit.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un polyéthène compte en moyenne 7 800 motifs par macromolécule. Combien en compte un polystyrène de même masse molaire ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2100
+      },
+      "explanation": "M = 7 800 × 28 = 218 400 g·mol⁻¹. Le motif C₈H₈ pèse 104 g·mol⁻¹ : n = 218 400 / 104 = 2100.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un polymère a la chaîne ···–CH₂–CF₂–CF₂–CF(CF₃)–CH₂–CF₂–CF₂–CF(CF₃)–··· ; ses monomères A et B alternent. A contient 2 atomes de fluor et B en contient 6. Quels sont A et B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CF₂=CF₂ et CH₂=CF–CF₃"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CHF₂ et CHF₂–CHF–CF₃",
+          "misconceptionTag": "phys.poly.monomere-sature"
+        },
+        {
+          "id": "c",
+          "text": "CH₂=CF₂ et CF₂=CF–CF₃"
+        },
+        {
+          "id": "d",
+          "text": "CH₂=CF₂ et CF₂=CF₂"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le motif se coupe en CH₂–CF₂ et CF₂–CF(CF₃) : A = CH₂=CF₂ (2 F) et B = CF₂=CF–CF₃ (6 F). L'autre découpage donne deux monomères à 4 F chacun, exclus par les données.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon compact se ramollit à chaud, coule dans l'eau, ne verdit pas la flamme et se dissout dans l'acétone. Sa masse molaire est 260 kg·mol⁻¹. Quel est son indice de polymérisation ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2500
+      },
+      "explanation": "Les essais désignent le polystyrène (PS), de motif C₈H₈ soit 104 g·mol⁻¹ : n = 260 000 / 104 = 2500.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un copolymère alterné éthène / chlorure de vinyle, de motif –CH₂–CH₂–CH₂–CHCl–, a une masse molaire de 181 kg·mol⁻¹. Combien d'atomes de chlore contient en moyenne une macromolécule ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(Cl) = 35,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2000
+      },
+      "explanation": "Le motif est C₄H₇Cl : 4 × 12 + 7 + 35,5 = 90,5 g·mol⁻¹. n = 181 000 / 90,5 = 2000 motifs, avec un chlore chacun : 2000 atomes.",
+      "difficulty": 3
+    }
+  ]
+}
