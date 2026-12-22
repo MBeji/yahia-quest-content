@@ -11,7 +11,7 @@ Comment faire « compter » les ions OH⁻ d'un échantillon par une réaction ?
 
 ::: definition
 **Doser** — Trouver la quantité de matière (ou la concentration) d'une entité dissoute en la faisant réagir avec une autre, de quantité connue. La transformation utilisée est la **réaction de dosage**.
-L'échantillon de volume connu est la **prise d'essai** ; la solution de concentration connue que l'on ajoute est le **réactif titrant**.
+Le volume mesuré d'échantillon que l'on analyse est la **prise d'essai** ; on lui ajoute un **réactif titrant**, solution dont la concentration est déjà connue.
 :::
 
 ::: figure Les deux solutions d'un dosage : l'une a une concentration connue, l'autre une concentration à trouver
@@ -48,7 +48,7 @@ Données : prise d'essai de soude, réactif titrant : acide chlorhydrique de con
 
 ::: propriete
 **Ce qu'on exige d'une réaction de dosage** : elle est **rapide** et **totale**, et c'est la seule que subisse le réactif titrant.
-Cas limite : une estérification, lente et limitée, ne convient pas.
+Cas limite : l'oxydation du fer à l'air humide est bien trop lente ; elle ne peut pas servir au dosage.
 :::
 
 ::: verifie À toi : détartrant et potasse
@@ -75,9 +75,9 @@ Le **bleu de bromothymol** (BBT), un indicateur coloré, est jaune en milieu aci
 
 ::: figure Ce que montrent le BBT et le pH-mètre quand on verse la soude dans 10 mL d'acide, toutes deux à 0,010 mol·L⁻¹
 <svg viewBox="0 0 360 150"><title>Teinte du BBT selon le volume de soude versé</title>
-<rect x="20" y="50" width="148" height="34" rx="0" fill="#fde047" stroke="#0f172a" stroke-width="1.4"/>
-<rect x="168" y="50" width="24" height="34" rx="0" fill="#86efac" stroke="#0f172a" stroke-width="1.4"/>
-<rect x="192" y="50" width="148" height="34" rx="0" fill="#93c5fd" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="20" y="50" width="158" height="34" rx="0" fill="#fde047" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="178" y="50" width="4" height="34" rx="0" fill="#86efac" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="182" y="50" width="158" height="34" rx="0" fill="#93c5fd" stroke="#0f172a" stroke-width="1.4"/>
 <text x="94" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">jaune : H₃O⁺ en excès</text>
 <text x="266" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">bleu : OH⁻ en excès</text>
 <path d="M180 26 V41" stroke="#0f172a" stroke-width="1.6" fill="none"/><polygon points="180,48 175,39 185,39" fill="#0f172a"/>
@@ -94,10 +94,10 @@ Le **bleu de bromothymol** (BBT), un indicateur coloré, est jaune en milieu aci
 </svg>
 :::
 
-La figure montre un **saut de pH** : entre 9 et 11 mL de soude versés, le pH passe brusquement de 3,3 à 10,7, et la teinte vire.
+La figure montre un **saut de pH** : entre 9 et 11 mL de soude versés, le pH passe brusquement de 3,3 à 10,7, et la teinte vire. Un pH = 7 signifie [H₃O⁺] = [OH⁻] = 10⁻⁷ mol·L⁻¹ à 25 °C.
 
-::: exemple Le bac est-il neutre ?
-Données : 30,0 mL de potasse à 0,040 mol·L⁻¹ et 8,0 mL d'acide chlorhydrique à 0,20 mol·L⁻¹, avec du BBT.
+::: exemple L'échantillon est-il neutre ?
+Données : essai sur un échantillon, 30,0 mL de potasse à 0,040 mol·L⁻¹ et 8,0 mL d'acide chlorhydrique à 0,20 mol·L⁻¹, avec du BBT.
 
 1. n(OH⁻) = 0,040 × 30,0 × 10⁻³ = 1,2 × 10⁻³ mol, car n = C × V avec V en litres.
 2. n(H₃O⁺) = 0,20 × 8,0 × 10⁻³ = 1,6 × 10⁻³ mol.
@@ -107,11 +107,12 @@ Données : 30,0 mL de potasse à 0,040 mol·L⁻¹ et 8,0 mL d'acide chlorhydriq
 :::
 
 ::: piege
-**Erreur : juger le mélange sur les volumes.** « On a mis bien plus de potasse que d'acide, donc c'est basique » : le volume saute aux yeux. Seules les quantités de matière comptent ; ici les 30,0 mL de potasse apportent moins d'ions que les 8,0 mL d'acide.
+**Erreur : juger le mélange sur les volumes.** « On a mis bien plus de potasse que d'acide, donc c'est basique » : le volume saute aux yeux. Seules les quantités de matière comptent ; ici les 30,0 mL de potasse apportent moins d'ions OH⁻ que les 8,0 mL d'acide n'apportent d'ions H₃O⁺.
 :::
 
 ::: propriete
 **Trois situations.** Acide en excès : BBT jaune. Équivalence : BBT vert, pH = 7 à 25 °C pour un acide fort et une base forte. Base en excès : BBT bleu.
+À l'équivalence, il ne reste dans l'eau que les ions spectateurs : avec la potasse et l'acide chlorhydrique, c'est une solution de chlorure de potassium. Si l'on évapore l'eau, on recueille ce sel, KCl.
 Cas limite : quand la base est dans le récipient et l'acide est versé, les teintes se succèdent dans l'autre sens, bleu, vert, puis jaune.
 :::
 
@@ -155,7 +156,7 @@ C_A × V_A = C_B × V_BE
 :::
 
 ::: piege
-**Erreur : échanger les volumes, C_A = C_B × V_A / V_BE.** Les deux volumes se ressemblent sur le brouillon. La règle : chaque concentration se multiplie par le volume de **sa** solution. L'erreur donnerait ici 0,368 mol·L⁻¹, plus que la soude, alors qu'on a versé moins de soude que la prise d'essai.
+**Erreur : échanger les volumes, C_A = C_B × V_A / V_BE.** Les deux volumes se ressemblent sur le brouillon. La règle : chaque concentration se multiplie par le volume de **sa** solution. L'erreur donnerait ici 0,368 mol·L⁻¹, plus que la soude, alors qu'on a versé moins de soude que la prise d'essai. Autre erreur : écrire C_A = C_B ; ce sont les quantités qui sont égales.
 :::
 
 ::: propriete
@@ -181,7 +182,7 @@ Deux techniciens dosent le même échantillon et trouvent des volumes différent
 Quels gestes rendent le volume à l'équivalence fiable ?
 
 ::: definition
-**Verrerie de dosage** — La **pipette** (avec propipette) mesure la prise d'essai ; la **burette graduée** contient le réactif titrant et permet de lire le volume versé ; l'**erlenmeyer** reçoit la prise d'essai et l'indicateur.
+**Verrerie de dosage** — La **pipette**, munie d'une propipette, prélève un volume précis d'échantillon ; l'**erlenmeyer** le contient avec quelques gouttes d'indicateur ; la **burette graduée** délivre le réactif goutte à goutte et indique le volume écoulé.
 :::
 
 ::: figure Le montage d'un dosage
@@ -210,24 +211,24 @@ Quels gestes rendent le volume à l'équivalence fiable ?
 Sur la figure, la burette fournit V_BE, lu à la base du ménisque ; l'agitation mélange chaque goutte aussitôt.
 
 ::: exemple Exploiter une série d'essais
-Données : 10,0 mL d'acide chlorhydrique, soude à 0,100 mol·L⁻¹ ; essai rapide : virage vers 17 mL ; essais précis : 16,2 mL puis 16,4 mL.
+Données : 20,0 mL d'acide chlorhydrique, soude à 0,0400 mol·L⁻¹ ; essai rapide : virage vers 23 mL ; essais précis : 21,6 mL, 21,8 mL et 21,7 mL.
 
 1. L'essai rapide, par grosses portions, situe seulement le virage : on ne l'utilise pas dans le calcul.
-2. Aux essais précis, on verse d'un coup environ 15 mL, puis goutte à goutte, car le virage ne peut plus être dépassé que d'une goutte.
-3. On prend la moyenne des essais précis : V_BE = (16,2 + 16,4) / 2 = 16,3 mL.
-4. C_A = 0,100 × 16,3 / 10,0 = 0,163 mol·L⁻¹.
+2. Aux essais précis, on verse d'un coup environ 21 mL, puis goutte à goutte, car le virage ne peut plus être dépassé que d'une goutte.
+3. On prend la moyenne des essais précis : V_BE = (21,6 + 21,8 + 21,7) / 3 = 21,7 mL.
+4. C_A = 0,0400 × 21,7 / 20,0 = 0,0434 mol·L⁻¹.
 
 :::
 
 ::: piege
-**Erreur : faire la moyenne de tous les volumes, essai rapide compris.** Plus il y a de mesures, plus la moyenne paraît sûre. Mais l'essai rapide dépasse presque toujours le virage : ici il donnerait (17 + 16,2 + 16,4) / 3 = 16,5 mL au lieu de 16,3 mL.
+**Erreur : faire la moyenne de tous les volumes, essai rapide compris.** Plus il y a de mesures, plus la moyenne paraît sûre. Mais l'essai rapide dépasse presque toujours le virage : ici on trouverait (23 + 21,6 + 21,8 + 21,7) / 4 = 22,0 mL au lieu de 21,7 mL.
 :::
 
 ::: methode
 **Préparer et mener le dosage.**
 1. Rincer la burette à l'eau distillée, puis avec un peu de réactif titrant.
 2. La remplir au-dessus du zéro, puis ajuster le zéro en ouvrant le robinet.
-3. Rincer la pipette avec la solution à doser, prélever la prise d'essai, ajouter l'indicateur, agiter.
+3. Rincer la pipette avec la solution à doser, prélever la prise d'essai, ajouter l'indicateur, agiter. L'erlenmeyer, lui, se rince à l'eau distillée seulement : rincé avec la solution à doser, il garderait des ions en trop.
 4. Faire un essai rapide, puis des essais précis dont on fait la moyenne.
 Cas limite : de l'eau distillée ajoutée dans l'erlenmeyer ne change rien, la quantité d'ions de la prise d'essai reste la même.
 :::
@@ -344,17 +345,17 @@ Données : 10,0 mL du bain, acidifiés par de l'acide sulfurique ; KMnO₄ à 0,
 
 1. n(MnO₄⁻) = 0,0200 × 17,2 × 10⁻³ = 3,44 × 10⁻⁴ mol.
 2. L'équation impose 5 Fe²⁺ pour 1 MnO₄⁻ : n(Fe²⁺) = 5 × 3,44 × 10⁻⁴ = 1,72 × 10⁻³ mol.
-3. C(Fe²⁺) = 1,72 × 10⁻³ / 10,0 × 10⁻³ = 0,172 mol·L⁻¹.
+3. C(Fe²⁺) = 1,72 × 10⁻³ / (10,0 × 10⁻³) = 0,172 mol·L⁻¹.
 4. Concentration massique : 0,172 × 56 = 9,63 g·L⁻¹ de fer.
 
 :::
 
 ::: piege
-**Erreur : oublier d'acidifier.** Le permanganate semble suffire, puisqu'il est l'oxydant. Or la réaction consomme 8 H₃O⁺ par MnO₄⁻ : on ajoute à la prise d'essai un large excès d'acide sulfurique, sinon la réaction écrite n'a pas lieu correctement.
+**Erreur : écrire n(Fe²⁺) = n(MnO₄⁻).** Le dosage acide base a habitué au rapport 1 pour 1. Ici un ion MnO₄⁻ consomme cinq ions Fe²⁺ : sans le facteur 5, le bain n'aurait que 0,0344 mol·L⁻¹ au lieu de 0,172.
 :::
 
 ::: propriete
-**À l'équivalence** : n(Fe²⁺) = 5 × n(MnO₄⁻). On repère le volume V_E à la première teinte rose qui persiste.
+**À l'équivalence** : n(Fe²⁺) = 5 × n(MnO₄⁻). On repère le volume V_E à la première teinte rose qui persiste. On acidifie la prise d'essai par un excès d'acide sulfurique, car la réaction consomme 8 H₃O⁺ par MnO₄⁻.
 Cas limite : un sel tel que le sel de Mohr, Fe(NH₄)₂(SO₄)₂,6 H₂O, libère un seul Fe²⁺ par formule ; NH₄⁺ et SO₄²⁻ ne sont pas dosés ici.
 :::
 
@@ -372,7 +373,7 @@ MnO₄⁻ en milieu acide dose Fe²⁺ : n(Fe²⁺) = 5 n(MnO₄⁻), à la prem
 
 ## ⚖️ Lire les proportions de toute équation : le soufre d'un fioul
 
-La loi limite la teneur en soufre du fioul à 0,3 % en masse. Le soufre brûle en dioxyde de soufre SO₂, qui se dissout dans l'eau et qu'on peut doser au permanganate.
+Le manuel retient comme teneur maximale en soufre d'un fioul 0,3 % en masse ; la limite réglementaire peut changer selon l'époque et le pays. Le soufre brûle en dioxyde de soufre SO₂, qui se dissout dans l'eau et qu'on peut doser au permanganate.
 Quelle relation écrire quand les coefficients ne sont plus 1 et 5 ?
 
 ::: definition
@@ -388,20 +389,21 @@ n(A) / a = n(B) / b
 <rect x="132" y="20" width="96" height="56" rx="6" fill="#e5e7eb" stroke="#0f172a" stroke-width="1.4"/>
 <text x="180" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">fumées</text>
 <text x="180" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">SO₂ (et CO₂)</text>
-<rect x="256" y="20" width="96" height="56" rx="6" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/>
-<text x="304" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">eau : solution S</text>
-<text x="304" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">SO₂ dissous</text>
+<rect x="246" y="20" width="110" height="56" rx="6" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/>
+<text x="301" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">eau : solution (S)</text>
+<text x="301" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">SO₂ dissous</text>
 <path d="M104 48 H125" stroke="#0f172a" stroke-width="1.6" fill="none"/><polygon points="132,48 123,43 123,53" fill="#0f172a"/>
-<path d="M228 48 H249" stroke="#0f172a" stroke-width="1.6" fill="none"/><polygon points="256,48 247,43 247,53" fill="#0f172a"/>
+<path d="M228 48 H239" stroke="#0f172a" stroke-width="1.6" fill="none"/><polygon points="246,48 237,43 237,53" fill="#0f172a"/>
 <text x="118" y="94" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">on brûle</text>
 <text x="242" y="94" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">on barbote</text>
 <path d="M304 78 V115" stroke="#0f172a" stroke-width="1.6" fill="none"/><polygon points="304,122 299,113 309,113" fill="#0f172a"/>
 <rect x="206" y="124" width="146" height="46" rx="6" fill="#fae8ff" stroke="#0f172a" stroke-width="1.4"/>
 <text x="279" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">prélèvement V₁</text>
 <text x="279" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">dosé par MnO₄⁻</text>
-<rect x="8" y="124" width="176" height="46" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
-<text x="96" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">tout le soufre passe en SO₂ :</text>
-<text x="96" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">n(S) = n(SO₂ dans S)</text>
+<rect x="8" y="120" width="184" height="62" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+<text x="100" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">tout le soufre passe en SO₂ :</text>
+<text x="100" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">n(S) = n(SO₂) dans</text>
+<text x="100" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412">toute la solution</text>
 </svg>
 :::
 
@@ -410,16 +412,16 @@ Sur le schéma, la conservation de l'élément soufre relie la masse de fioul br
 ::: exemple La teneur en soufre
 Données : 80,0 g de fioul brûlés, fumées barbotées dans 400 mL d'eau ; 20,0 mL de la solution dosés par KMnO₄ à 4,00 × 10⁻³ mol·L⁻¹ ; V_E = 12,0 mL ; M(S) = 32 g·mol⁻¹. On admet que SO₂ est seul dosé.
 
-1. Couples MnO₄⁻/Mn²⁺ et SO₄²⁻/SO₂ : 2 MnO₄⁻ + 5 SO₂ + 6 H₂O → 2 Mn²⁺ + 5 SO₄²⁻ + 4 H₃O⁺. SO₂ cède des électrons : c'est le réducteur.
+1. 2 × (MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O) et 5 × (SO₂ + 6 H₂O → SO₄²⁻ + 4 H₃O⁺ + 2 e⁻), car les 10 électrons cédés doivent être captés. Somme simplifiée : 2 MnO₄⁻ + 5 SO₂ + 6 H₂O → 2 Mn²⁺ + 5 SO₄²⁻ + 4 H₃O⁺. SO₂ cède des électrons : c'est le réducteur.
 2. n(MnO₄⁻) = 4,00 × 10⁻³ × 12,0 × 10⁻³ = 4,80 × 10⁻⁵ mol.
 3. n(SO₂) / 5 = n(MnO₄⁻) / 2, donc n(SO₂) = 1,20 × 10⁻⁴ mol dans 20,0 mL.
 4. Dans les 400 mL, vingt fois plus : 2,40 × 10⁻³ mol, égale à n(S) du fioul.
-5. m(S) = 2,40 × 10⁻³ × 32 = 7,68 × 10⁻² g, soit 100 × 7,68 × 10⁻² / 80,0 = 0,096 % : conforme ✓.
+5. m(S) = 2,40 × 10⁻³ × 32 = 7,68 × 10⁻² g, soit 100 × 7,68 × 10⁻² / 80,0 = 0,096 % : sous la limite de 0,3 % ✓.
 
 :::
 
 ::: piege
-**Erreur : s'arrêter à la quantité contenue dans le prélèvement.** Les calculs de dosage portent sur les 20,0 mL, et l'on prend ce résultat pour tout le fioul. Il faut revenir au volume total de la solution avant de calculer la masse de soufre.
+**Erreur : renverser le rapport, n(SO₂) = (2/5) × n(MnO₄⁻).** On recopie les coefficients dans l'ordre de l'équation. Mais 5 SO₂ réagissent avec 2 MnO₄⁻ : SO₂ est le plus abondant, n(SO₂) = (5/2) × n(MnO₄⁻).
 :::
 
 ::: propriete
@@ -432,11 +434,11 @@ Cas limite : H₃O⁺ + OH⁻ → 2 H₂O donne le rapport 1 pour 1.
 
 ---
 
-n(MnO₄⁻) = 8,0 × 10⁻⁵ mol ; n(SO₂) = 5 / 2 × 8,0 × 10⁻⁵ = 2,0 × 10⁻⁴ mol ; C = 2,0 × 10⁻⁴ / 25,0 × 10⁻³ = 8,0 × 10⁻³ mol·L⁻¹.
+n(MnO₄⁻) = 8,0 × 10⁻⁵ mol ; n(SO₂) = 5 / 2 × 8,0 × 10⁻⁵ = 2,0 × 10⁻⁴ mol ; C = 2,0 × 10⁻⁴ / (25,0 × 10⁻³) = 8,0 × 10⁻³ mol·L⁻¹.
 :::
 
 ::: retenir
 À l'équivalence, n(A) / a = n(B) / b : lire a et b dans l'équation équilibrée.
 :::
 
-> 🏆 Tu sais vérifier une étiquette et une norme par un dosage. Le chapitre suivant mesure une quantité de matière autrement, par une grandeur physique.
+> 🏆 Tu sais vérifier une étiquette et une norme par un dosage. Place ensuite aux méthodes qui mesurent une grandeur physique, sans réaction de dosage.

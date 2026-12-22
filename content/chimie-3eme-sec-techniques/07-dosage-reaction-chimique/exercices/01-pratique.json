@@ -71,42 +71,6 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Un dosage montre que 10,0 mL d'un bain de décapage contiennent 1,50 × 10⁻³ mol d'ions Fe²⁺. La cuve en contient 200 L. Quelle masse de fer dissous renferme-t-elle, en kg ? M(Fe) = 56 g·mol⁻¹.",
-      "answerKey": {
-        "value": 1.68,
-        "tolerance": 0.01,
-        "unit": "kg"
-      },
-      "explanation": "La cuve contient 200 / 0,0100 = 20 000 fois le prélèvement : n = 20 000 × 1,50 × 10⁻³ = 30,0 mol, soit m = 30,0 × 56 = 1680 g = 1,68 kg ✓.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Après l'ajout d'une goutte de réactif titrant, la teinte continue d'évoluer pendant plusieurs minutes. Que faut-il en conclure ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "La réaction est trop lente pour servir au dosage"
-        },
-        {
-          "id": "b",
-          "text": "On peut continuer : la réaction finira de toute façon",
-          "misconceptionTag": "phys.dos.reaction-lente-acceptee"
-        },
-        {
-          "id": "c",
-          "text": "L'indicateur est usé, il suffit d'en rajouter"
-        },
-        {
-          "id": "d",
-          "text": "La prise d'essai est trop petite pour ce dosage"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "On lit la fin du dosage goutte après goutte : la transformation doit être instantanée. Si elle traîne, on verse trop de titrant avant que la teinte réponde ✓.",
-      "difficulty": 2
-    },
-    {
       "type": "ordering",
       "prompt": "Ranger les opérations de préparation de la burette, avant le dosage.",
       "options": [
@@ -136,6 +100,42 @@
         ]
       },
       "explanation": "On lave d'abord à l'eau, puis on chasse l'eau avec le réactif lui-même, pour qu'il ne soit pas dilué. On remplit au-dessus du zéro, puis on ajuste le zéro en ouvrant le robinet.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un dosage montre que 10,0 mL d'un bain de décapage contiennent 1,50 × 10⁻³ mol d'ions Fe²⁺. La cuve en contient 200 L. Quelle masse de fer dissous renferme-t-elle, en kg ? M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.68,
+        "tolerance": 0.01,
+        "unit": "kg"
+      },
+      "explanation": "La cuve contient 200 / 0,0100 = 20 000 fois le prélèvement : n = 20 000 × 1,50 × 10⁻³ = 30,0 mol, soit m = 30,0 × 56 = 1680 g = 1,68 kg ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après l'ajout d'une goutte de réactif titrant, la teinte continue d'évoluer pendant plusieurs minutes. Que faut-il en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réaction est trop lente pour servir au dosage"
+        },
+        {
+          "id": "b",
+          "text": "On peut continuer : la réaction finira de toute façon",
+          "misconceptionTag": "phys.dos.reaction-lente-acceptee"
+        },
+        {
+          "id": "c",
+          "text": "L'indicateur est usé, il suffit d'en rajouter"
+        },
+        {
+          "id": "d",
+          "text": "La prise d'essai est trop petite pour ce dosage"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On lit la fin du dosage goutte après goutte : la transformation doit être instantanée. Si elle traîne, on verse trop de titrant avant que la teinte réponde ✓.",
       "difficulty": 2
     },
     {

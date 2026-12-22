@@ -32,27 +32,25 @@
       "difficulty": 2
     },
     {
-      "prompt": "On dissout 0,252 g d'une monobase forte solide, puis on la dose entièrement : il faut 18,0 mL d'acide chlorhydrique à 0,250 mol·L⁻¹. Quelle est cette base ? M en g·mol⁻¹ : LiOH 24 ; NaOH 40 ; KOH 56 ; CsOH 150.",
-      "options": [
-        {
-          "id": "a",
-          "text": "NaOH"
-        },
-        {
-          "id": "b",
-          "text": "KOH"
-        },
-        {
-          "id": "c",
-          "text": "LiOH"
-        },
-        {
-          "id": "d",
-          "text": "CsOH"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "n = 0,250 × 18,0 × 10⁻³ = 4,50 × 10⁻³ mol, un OH⁻ par formule. M = 0,252 / 4,50 × 10⁻³ = 56 g·mol⁻¹ : c'est la potasse ✓.",
+      "type": "numeric",
+      "prompt": "On détermine d'abord la concentration d'une soude : 10,0 mL demandent 16,0 mL d'acide chlorhydrique à 0,100 mol·L⁻¹. Puis 20,0 mL d'un acide nitrique inconnu sont neutralisés par 14,0 mL de cette soude. Concentration de l'acide nitrique, en mol·L⁻¹, au millième ?",
+      "answerKey": {
+        "value": 0.112,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Première étape : C(soude) = 0,100 × 16,0 / 10,0 = 0,160 mol·L⁻¹. Seconde étape : C(HNO₃) = 0,160 × 14,0 / 20,0 = 0,112 mol·L⁻¹ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 0,252 g d'une monobase forte solide ; la doser entièrement demande 18,0 mL d'acide chlorhydrique à 0,250 mol·L⁻¹. Quelle est sa masse molaire, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 56,
+        "tolerance": 0.5,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "n = 0,250 × 18,0 × 10⁻³ = 4,50 × 10⁻³ mol, un OH⁻ par formule. M = 0,252 / (4,50 × 10⁻³) = 56 g·mol⁻¹ : c'est la masse molaire de la potasse KOH ✓.",
       "difficulty": 3
     },
     {
@@ -90,17 +88,6 @@
         "unit": "%"
       },
       "explanation": "n(MnO₄⁻) = 1,68 × 10⁻⁴ mol, donc n(Fe²⁺) restant = 8,40 × 10⁻⁴ mol dans 10,0 mL, soit 0,0840 mol·L⁻¹. La perte est de 0,100 − 0,0840 = 0,016 mol·L⁻¹, soit 16 % ✓.",
-      "difficulty": 3
-    },
-    {
-      "type": "numeric",
-      "prompt": "Une soude est d'abord étalonnée : 10,0 mL demandent 12,5 mL d'acide chlorhydrique à 0,100 mol·L⁻¹. Puis 20,0 mL d'un acide nitrique inconnu sont neutralisés par 14,4 mL de cette soude. Concentration de l'acide nitrique, en mol·L⁻¹, au millième ?",
-      "answerKey": {
-        "value": 0.09,
-        "tolerance": 0.001,
-        "unit": "mol·L⁻¹"
-      },
-      "explanation": "Étalonnage : C(soude) = 0,100 × 12,5 / 10,0 = 0,125 mol·L⁻¹. Puis C(HNO₃) = 0,125 × 14,4 / 20,0 = 0,09 mol·L⁻¹ ✓.",
       "difficulty": 3
     },
     {
