@@ -1,0 +1,149 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le chantier rouillé",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Ranger dans l'ordre les transformations que subit un atome de fer d'une tôle mouillée, du métal jusqu'à l'oxyde hydraté.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Précipitation en hydroxyde de fer (II)"
+        },
+        {
+          "id": "b",
+          "text": "Passage du métal à l'état d'ion Fe²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Transformation en oxyde de fer (III) hydraté"
+        },
+        {
+          "id": "d",
+          "text": "Oxydation en hydroxyde de fer (III)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "Le fer s'oxyde d'abord en Fe²⁺, qui précipite avec OH⁻ en Fe(OH)₂. Le dioxygène l'oxyde en Fe(OH)₃, qui donne ensuite Fe₂O₃.3H₂O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux tôles de fer identiques sont assemblées par des rivets : des rivets en nickel sur la première, en aluminium sur la seconde. Sous la pluie, que prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tôle aux rivets en nickel rouille, et l'autre est épargnée grâce à l'aluminium"
+        },
+        {
+          "id": "b",
+          "text": "Les deux tôles restent intactes, les rivets protégeant le métal qu'ils traversent"
+        },
+        {
+          "id": "c",
+          "text": "La tôle aux rivets en aluminium rouille la première, l'aluminium étant le plus réducteur",
+          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+        },
+        {
+          "id": "d",
+          "text": "Les deux tôles rouillent de même, la nature des rivets ne jouant aucun rôle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur la classification, Al est avant Fe et Ni après. Le plus réducteur des métaux en contact s'oxyde : avec le nickel, c'est le fer de la tôle ; avec l'aluminium, c'est le rivet, qui s'use en protégeant la tôle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pièce perd 5,60 g de fer qui se transforme entièrement en hydroxyde selon 4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃. Quel volume de dioxygène, en L, a été consommé ? Données : M(Fe) = 56 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.02,
+        "unit": "L"
+      },
+      "explanation": "n(Fe) = 5,60 / 56 = 0,100 mol. D'après les coefficients, n(O₂) = 3 × 0,100 / 4 = 0,0750 mol, soit V = 0,0750 × 24 = 1,8 L ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les revêtements qui protègent encore le fer là où une rayure le met à nu, en milieu humide. On donne : le magnésium et le zinc sont plus réducteurs que le fer ; l'étain et le nickel le sont moins.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une couche de zinc"
+        },
+        {
+          "id": "b",
+          "text": "Une couche d'étain"
+        },
+        {
+          "id": "c",
+          "text": "Une couche de magnésium"
+        },
+        {
+          "id": "d",
+          "text": "Une couche de nickel"
+        },
+        {
+          "id": "e",
+          "text": "Une couche de peinture"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Seul un métal plus réducteur que le fer s'oxyde à sa place : le zinc et le magnésium. L'étain et le nickel, moins réducteurs, comme la peinture, n'agissent que tant que la couche est continue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne les couples Cr³⁺/Cr et Fe²⁺/Fe d'un pare-chocs en fer chromé ; le chrome est plus réducteur que le fer. Quelle équation traduit la réaction spontanée entre ces deux couples ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 Cr³⁺ + 3 Fe → 2 Cr + 3 Fe²⁺",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+        },
+        {
+          "id": "b",
+          "text": "2 Cr + 3 Fe²⁺ → 2 Cr³⁺ + 3 Fe"
+        },
+        {
+          "id": "c",
+          "text": "Cr + Fe²⁺ → Cr³⁺ + Fe",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "d",
+          "text": "3 Cr + 2 Fe²⁺ → 3 Cr³⁺ + 2 Fe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le chrome cède 3 e⁻ et Fe²⁺ en capte 2 : pour 6 e⁻, 2 Cr + 3 Fe²⁺ → 2 Cr³⁺ + 3 Fe. Les charges valent +6 de chaque côté ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une grille a perdu 6,72 g de fer, changés entièrement en Fe₂O₃.3H₂O. Quelle masse totale, en g, de dioxygène et d'eau s'est fixée sur ce fer ? Données : M(Fe) = 56 ; M(Fe₂O₃.3H₂O) = 214 g·mol⁻¹.",
+      "answerKey": {
+        "value": 6.12,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(Fe) = 6,72 / 56 = 0,120 mol, d'où 0,0600 mol d'oxyde hydraté, soit 0,0600 × 214 = 12,84 g. La masse se conserve : 12,84 − 6,72 = 6,12 g ✓.",
+      "difficulty": 3
+    }
+  ]
+}

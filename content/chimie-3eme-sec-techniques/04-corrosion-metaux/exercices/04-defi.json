@@ -1,0 +1,150 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'expert anticorrosion",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Dans trois béchers d'eau salée aérée, une lame de fer est reliée à un métal. Avec le métal X, le fer rouille alors que X reste intact. Avec Y, le fer reste intact et Y s'use. Reliée au fer, une lame de Z reste intacte et le fer rouille ; reliée à X, Z s'use. Ranger ces métaux du plus réducteur au moins réducteur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fer"
+        },
+        {
+          "id": "b",
+          "text": "Le métal X"
+        },
+        {
+          "id": "c",
+          "text": "Le métal Y"
+        },
+        {
+          "id": "d",
+          "text": "Le métal Z"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Le métal qui s'use est le plus réducteur des deux. Y > Fe, puis Fe > X et Fe > Z. Enfin Z > X puisque Z s'use face à X. D'où Y, Fe, Z, X ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On gratte sur une tôle 2,14 g de rouille, assimilée à Fe₂O₃.3H₂O. Quelle masse de fer la tôle a-t-elle perdue ? Données : M(H) = 1 ; M(O) = 16 ; M(Fe) = 56 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,56 g",
+          "misconceptionTag": "phys.corr.deux-fer-oxyde-oublies"
+        },
+        {
+          "id": "b",
+          "text": "2,14 g",
+          "misconceptionTag": "phys.corr.masse-rouille-egale-fer"
+        },
+        {
+          "id": "c",
+          "text": "1,50 g",
+          "misconceptionTag": "phys.corr.eau-hydratation-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "1,12 g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(Fe₂O₃.3H₂O) = 160 + 54 = 214 g·mol⁻¹, donc n = 2,14 / 214 = 0,0100 mol. Chaque formule contient 2 Fe : n(Fe) = 0,0200 mol et m = 0,0200 × 56 = 1,12 g ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pièce de fer de 10,00 g a rouillé en partie. Toute la rouille, supposée être Fe(OH)₃ sèche, y adhère, et la pièce pèse 11,02 g. Quel pourcentage de la masse initiale de fer a été oxydé ? Répondre à 0,1 % près. Données : M(Fe) = 56 ; M(Fe(OH)₃) = 107 g·mol⁻¹.",
+      "answerKey": {
+        "value": 11.2,
+        "tolerance": 0.15,
+        "unit": "%"
+      },
+      "explanation": "Chaque mole de fer oxydé gagne 107 − 56 = 51 g. n(Fe oxydé) = 1,02 / 51 = 0,0200 mol, soit 0,0200 × 56 = 1,12 g, c'est-à-dire 11,2 % des 10,00 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève justifie la formation de Fe(OH)₂ en quatre lignes : (1) Fe → Fe²⁺ + 2 e⁻ ; (2) O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻ ; (3) Fe + O₂ + 2 H₂O → Fe²⁺ + 4 OH⁻ ; (4) Fe²⁺ + 2 OH⁻ → Fe(OH)₂. Quelle ligne est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (3)"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2)"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (1)"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La ligne (3) additionne les demi-équations sans égaliser les électrons : les charges valent 0 à gauche et −2 à droite. Il faut 2 Fe + O₂ + 2 H₂O → 2 Fe²⁺ + 4 OH⁻.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un bac en acier galvanisé, le zinc s'oxyde seul (Zn → Zn²⁺ + 2 e⁻) tandis que 0,600 L de dioxygène sont réduits (O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻). Quelle masse de zinc, en g, a disparu ? Données : M(Zn) = 65,4 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 3.27,
+        "tolerance": 0.03,
+        "unit": "g"
+      },
+      "explanation": "n(O₂) = 0,600 / 24 = 0,0250 mol, qui capte 4 × 0,0250 = 0,100 mol d'électrons. Il faut 0,0500 mol de zinc, soit 0,0500 × 65,4 = 3,27 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une cuve en acier étamé est posée dehors. Son étain est fendu en un endroit, où l'eau de pluie stagne. L'étain est moins réducteur que le fer. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fer mis à nu cède des électrons et passe à l'état d'ion"
+        },
+        {
+          "id": "b",
+          "text": "L'étain s'oxyde à la place du fer et protège la fente"
+        },
+        {
+          "id": "c",
+          "text": "Des ions OH⁻ se forment à la fente, par réduction du dioxygène"
+        },
+        {
+          "id": "d",
+          "text": "Loin de la fente, le fer couvert reste isolé de l'eau"
+        },
+        {
+          "id": "e",
+          "text": "Reboucher la fente ne changerait rien à la corrosion"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "À la fente, le fer, plus réducteur que l'étain, s'oxyde et le dioxygène est réduit en OH⁻ ; ailleurs la couche isole le métal. L'étain ne se sacrifie pas, et reboucher la fente prive le fer d'eau et de dioxygène.",
+      "difficulty": 3
+    }
+  ]
+}
