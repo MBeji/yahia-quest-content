@@ -48,7 +48,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Les deux pastilles ont la même vitesse angulaire, mais v = r θ' : la vitesse de la seconde est double et son énergie quadruple. Répondre 1 leur donne la même vitesse ; répondre 2 croit Ec proportionnelle à v.",
+      "explanation": "Les deux pastilles ont la même vitesse angulaire, mais v = r θ' : la vitesse de la seconde est double et son énergie quadruple : le rapport vaut 4. Répondre 1 leur donne la même vitesse ; répondre 2 croit Ec proportionnelle à v.",
       "difficulty": 2
     },
     {
@@ -117,11 +117,12 @@
         },
         {
           "id": "d",
-          "text": "Du travail de la poussée exercée par l'air"
+          "text": "Du seul travail des forces extérieures au corps",
+          "misconceptionTag": "phys.ec.travaux-interieurs-toujours-nuls"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le sol pousse, mais son point d'application, sous les pieds, ne se déplace pas : sa réaction ne travaille pas. Le poids est résistant pendant la montée. L'énergie vient des forces intérieures d'un système déformable.",
+      "explanation": "Le sol pousse, mais son point d'application, sous les pieds, ne se déplace pas : sa réaction ne travaille pas. Le poids est résistant pendant la montée. L'énergie vient des forces intérieures d'un système déformable, qu'on ne peut pas écarter du bilan.",
       "difficulty": 3
     },
     {
@@ -129,23 +130,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Le choc est inélastique"
+          "text": "Inélastique : le système a perdu de l'énergie cinétique"
         },
         {
           "id": "b",
-          "text": "Le choc est élastique"
+          "text": "Élastique : la première s'arrête et la seconde repart",
+          "misconceptionTag": "phys.ec.choc-bilan-partiel"
         },
         {
           "id": "c",
-          "text": "Le choc est mou"
+          "text": "Mou : la seconde monte moins haut que la première"
         },
         {
           "id": "d",
-          "text": "La première boule garde son énergie"
+          "text": "Élastique : les deux boules ont la même masse",
+          "misconceptionTag": "phys.ec.choc-bilan-partiel"
         }
       ],
       "correctOption": "a",
-      "explanation": "Juste avant le choc Ec = m g l (1 − cos 40°), juste après E'c = m g l (1 − cos 35°), plus petite : l'énergie cinétique du système diminue. Le choc n'est pas mou, car les boules ne restent pas accrochées.",
+      "explanation": "Juste avant le choc Ec = m g l (1 − cos 40°), juste après E'c = m g l (1 − cos 35°), plus petite : l'énergie cinétique du système diminue. L'arrêt de la première ou l'égalité des masses ne prouvent rien ; le choc n'est pas mou, car les boules ne restent pas accrochées.",
       "difficulty": 2
     },
     {
@@ -160,30 +163,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un volant lancé à θ'₀ est freiné par un couple de frottement constant et s'arrête après N tours. On double θ'₀ et on double aussi le moment du frottement. Combien de tours fait-il alors avant l'arrêt ?",
+      "prompt": "Un volant de J = 0,40 kg·m² tourne à 20 rad/s. Un frein lui applique un couple de moment constant, de valeur 2,0 N·m, pendant qu'il fait 3 tours. Quelle est alors sa vitesse angulaire ?",
       "options": [
         {
           "id": "a",
-          "text": "N",
-          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+          "text": "14 rad/s"
         },
         {
           "id": "b",
-          "text": "2 N"
+          "text": "17 rad/s",
+          "misconceptionTag": "phys.ec.facteur-demi-oublie"
         },
         {
           "id": "c",
-          "text": "4 N",
-          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+          "text": "19 rad/s",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
         },
         {
           "id": "d",
-          "text": "8 N"
+          "text": "24 rad/s",
+          "misconceptionTag": "phys.ec.travail-frottement-positif"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le théorème donne ½ J θ'₀² = |ℳ| Δθ, soit Δθ = J θ'₀²/(2|ℳ|). Doubler θ'₀ multiplie par 4, doubler le moment divise par 2 : au total × 2. Répondre N suppose Ec proportionnelle à θ'₀ ; répondre 4 N oublie le moment.",
-      "difficulty": 3
+      "correctOption": "a",
+      "explanation": "Ec initiale : ½ × 0,40 × 20² = 80 J. Travail du frein : −2,0 × 3 × 2π = −37,7 J. Il reste 42,3 J, soit θ' ≈ 14 rad/s. 17 oublie le ½ de Ec, 19 laisse l'angle en tours, 24 prend un travail positif.",
+      "difficulty": 2
     }
   ]
 }
