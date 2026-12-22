@@ -67,19 +67,19 @@
     },
     {
       "type": "matching",
-      "prompt": "Associer chaque entité à son comportement dans l'eau (pKₐ à 25 °C : HCl/Cl⁻ −7 ; NH₄⁺/NH₃ 9,25 ; CH₃OH/CH₃O⁻ 15,9).",
+      "prompt": "Associer chaque entité à son comportement dans l'eau (pKₐ à 25 °C : HI/I⁻ −10 ; HClO/ClO⁻ 7,50 ; CH₃OH/CH₃O⁻ 15,9).",
       "options": [
         {
           "id": "l1",
-          "text": "HCl"
+          "text": "HI"
         },
         {
           "id": "l2",
-          "text": "Cl⁻"
+          "text": "I⁻"
         },
         {
           "id": "l3",
-          "text": "NH₃"
+          "text": "ClO⁻"
         },
         {
           "id": "l4",
@@ -122,7 +122,7 @@
           ]
         ]
       },
-      "explanation": "HCl, de pKₐ inférieur à −1,74, est fort et Cl⁻ inerte. NH₃ appartient à un couple situé entre les deux bornes : base faible. Le pKₐ de CH₃OH dépasse 15,74 : CH₃O⁻ est une base forte.",
+      "explanation": "HI, de pKₐ inférieur à −1,74, est fort et I⁻ inerte. ClO⁻ appartient à un couple situé entre les deux bornes : base faible. Le pKₐ de CH₃OH dépasse 15,74 : CH₃O⁻ est une base forte.",
       "difficulty": 2
     },
     {
@@ -130,23 +130,25 @@
       "options": [
         {
           "id": "a",
-          "text": "F⁻, car son pK_b, égal à 10,80, est le plus grand"
+          "text": "F⁻, car HCN est plus fort que HF",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
         },
         {
           "id": "b",
-          "text": "F⁻, car HF est le plus fort des deux acides"
+          "text": "F⁻, car HF est plus fort que HCN",
+          "misconceptionTag": "phys.ab.conjuguee-meme-force"
         },
         {
           "id": "c",
-          "text": "CN⁻, car HCN est le plus fort des deux acides"
+          "text": "CN⁻, car HCN est plus fort que HF"
         },
         {
           "id": "d",
-          "text": "CN⁻, car son pK_b, égal à 4,70, est le plus petit"
+          "text": "CN⁻, car HF est plus fort que HCN"
         }
       ],
       "correctOption": "d",
-      "explanation": "pK_b = 14 − pKₐ donne 10,80 pour F⁻ et 4,70 pour CN⁻. La base la plus forte a le plus petit pK_b : c'est CN⁻, conjuguée de l'acide le plus faible, HCN.",
+      "explanation": "HF (pKₐ = 3,2) est plus fort que HCN (pKₐ = 9,30) : sa base conjuguée F⁻ est donc la plus faible des deux, et CN⁻ la plus forte. On le vérifie par pK_b = 14 − pKₐ : 10,80 pour F⁻ et 4,70 pour CN⁻.",
       "difficulty": 2
     },
     {

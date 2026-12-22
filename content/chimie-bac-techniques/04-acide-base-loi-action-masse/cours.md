@@ -318,6 +318,8 @@ Sans faire d'expérience, jusqu'où ira cette réaction ?
 
 La seconde ligne est l'inverse de la réaction d'acidité du second couple.
 
+Cas limite : quand l'eau solvant figure dans l'équation, elle n'apparaît pas dans Π, et l'on n'emploie ni 55,5 ni 1,8·10⁻¹⁶. Ainsi Base + H₃O⁺ ⇄ Acide + H₂O a pour constante 1 / Kₐ, et Acide + OH⁻ ⇄ Base + H₂O a pour constante Kₐ / Kₑ.
+
 ::: exemple Les deux systèmes de l'exercice résolu
 
 1. K = 10⁻¹⁰·⁸ / 10⁻³·⁸ = 10⁻⁷ : la réaction directe est très limitée.
