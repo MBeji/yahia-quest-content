@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : équation y′ − y = 2xe^x, réciproque d'une restriction, aire et suite d'intégrales Iₙ = ∫₀¹ xⁿe^x dx",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "On considère l'équation différentielle (E) : y′ − y = 2xe^x, d'inconnue y dérivable sur ℝ. On admet que la fonction x ↦ x²e^x est une solution particulière de (E). Quelles sont toutes les solutions de (E) sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ kx²e^x, k réel"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (x² + k)e^x, k réel"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ ke^(−x) + x²e^x, k réel"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ x²e^x + k, k réel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'équation homogène y′ − y = 0, c'est-à-dire y′ = y, a pour solutions les fonctions x ↦ ke^x. Avec g(x) = x²e^x, une fonction f est solution de (E) si et seulement si (f − g)′ − (f − g) = 2xe^x − 2xe^x = 0, c'est-à-dire f − g = ke^x. Les solutions sont donc x ↦ x²e^x + ke^x = (x² + k)e^x ✓. Contrôle : si f(x) = (x² + k)e^x, alors f′(x) = (x² + 2x + k)e^x et f′(x) − f(x) = 2xe^x ✓. Piège classique : multiplier la solution particulière par k (kx²e^x n'est solution que pour k = 1). Autres erreurs : résoudre l'homogène comme si c'était y′ = −y, ou ajouter une constante comme pour y′ = f(x), alors qu'une constante non nulle ne vérifie pas y′ − y = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ℝ, on définit f par f(x) = x²e^x, et h sa restriction à l'intervalle [−2 ; 0]. La fonction h réalise une bijection de [−2 ; 0] sur un intervalle J. Quel est J ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 4e²]"
+        },
+        {
+          "id": "b",
+          "text": "]0 ; 4e^(−2)["
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 4e^(−2)]"
+        },
+        {
+          "id": "d",
+          "text": "]0 ; 4e²["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On dérive : f′(x) = 2xe^x + x²e^x = x(x + 2)e^x. Sur ]−2 ; 0[, x < 0 et x + 2 > 0, donc f′(x) < 0 : h est continue et strictement décroissante sur [−2 ; 0]. Elle réalise donc une bijection de [−2 ; 0] sur [h(0) ; h(−2)], avec h(0) = 0 et h(−2) = (−2)²e^(−2) = 4e^(−2), soit J = [0 ; 4e^(−2)] ✓. Les deux bornes sont atteintes, car −2 et 0 appartiennent à l'intervalle de départ : J est fermé. Piège classique : perdre le signe de l'exposant en calculant h(−2) (on écrit 4e² au lieu de 4e^(−2)). Autre erreur : ouvrir les crochets, comme si les bornes n'étaient que des limites.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x²e^x et h la restriction de f à [−2 ; 0], qui réalise une bijection strictement décroissante de [−2 ; 0] sur [0 ; 4e^(−2)]. On note g la fonction réciproque de h. Sachant que h(−1) = 1/e, quelle est la valeur de g′(1/e) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "−1/e"
+        },
+        {
+          "id": "c",
+          "text": "1/e"
+        },
+        {
+          "id": "d",
+          "text": "−e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Comme h(−1) = 1/e, on a g(1/e) = −1. De plus h′(x) = x(x + 2)e^x, donc h′(−1) = (−1) × 1 × e^(−1) = −1/e, qui n'est pas nul : g est dérivable en 1/e et g′(1/e) = 1/h′(g(1/e)) = 1/h′(−1) = 1/(−1/e) = −e ✓. Contrôle de signe : g est décroissante comme h, sa dérivée doit être négative. Piège classique : oublier d'inverser et garder h′(−1) = −1/e. Autres erreurs : perdre le signe moins (on trouve e), ou cumuler les deux oublis (on trouve 1/e).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose fₙ(x) = xⁿe^x et Iₙ = ∫₀¹ xⁿe^x dx, et l'on pose I₀ = ∫₀¹ e^x dx. Chaque fonction fₙ est solution de l'équation différentielle y′ − y = n x^(n−1) e^x. En intégrant cette égalité entre 0 et 1, que vaut nIₙ₋₁ pour tout n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e − 1 − Iₙ"
+        },
+        {
+          "id": "b",
+          "text": "e + Iₙ"
+        },
+        {
+          "id": "c",
+          "text": "e − Iₙ"
+        },
+        {
+          "id": "d",
+          "text": "e − 1 + Iₙ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On intègre fₙ′(x) − fₙ(x) = n x^(n−1) e^x sur [0 ; 1] : ∫₀¹ fₙ′(x) dx − Iₙ = nIₙ₋₁. Or ∫₀¹ fₙ′(x) dx = fₙ(1) − fₙ(0) = e − 0 = e, car fₙ(0) = 0ⁿ × e⁰ = 0 pour n ≥ 1. Donc nIₙ₋₁ = e − Iₙ ✓. Contrôle pour n = 1 : I₀ = e − 1, et la relation donne I₁ = e − I₀ = 1, valeur que confirme une intégration par parties de xe^x. Piège classique : prendre fₙ(0) = 1, comme si 0ⁿ valait 1 (on trouve e − 1 − Iₙ). Autre erreur : ajouter Iₙ au lieu de le retrancher, en intégrant fₙ′ + fₙ au lieu de fₙ′ − fₙ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit 𝒞 la courbe de la fonction x ↦ x²e^x et 𝒞′ celle de la fonction x ↦ xe^x. On admet que ∫₀¹ xe^x dx = 1 et que ∫₀¹ x²e^x dx = e − 2. Quelle est l'aire, en unités d'aire, du domaine limité par 𝒞, 𝒞′ et les droites d'équations x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/6"
+        },
+        {
+          "id": "b",
+          "text": "3 − e"
+        },
+        {
+          "id": "c",
+          "text": "e/6"
+        },
+        {
+          "id": "d",
+          "text": "e − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On étudie d'abord le signe de l'écart : xe^x − x²e^x = x(1 − x)e^x ≥ 0 sur [0 ; 1], donc 𝒞′ est au-dessus de 𝒞 sur cet intervalle. L'aire vaut ∫₀¹ (xe^x − x²e^x) dx = 1 − (e − 2) = 3 − e ✓, nombre bien positif puisque e < 3. Piège classique : traiter le facteur e^x comme une constante. Si on le supprime, on calcule ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6 ; si on le remplace par sa valeur e^1 et qu'on le sort de l'intégrale, on obtient e/6. Or e^x varie de 1 à e sur [0 ; 1] : il ne sort pas de l'intégrale. Autre erreur : additionner les deux intégrales (on trouve e − 1), alors que l'aire entre deux courbes est l'intégrale de leur écart.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 1, on pose Iₙ = ∫₀¹ xⁿe^x dx. Quelle justification établit correctement que la suite (Iₙ) converge vers 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour x dans [0 ; 1], 0 ≤ xⁿe^x ≤ exⁿ ; en intégrant, 0 ≤ Iₙ ≤ e/(n + 1), et le théorème des gendarmes donne lim Iₙ = 0"
+        },
+        {
+          "id": "b",
+          "text": "Pour x dans [0 ; 1[, xⁿ tend vers 0 quand n tend vers +∞ ; l'intégrande xⁿe^x tend donc vers 0, et par conséquent Iₙ tend vers 0"
+        },
+        {
+          "id": "c",
+          "text": "Comme xⁿ⁺¹e^x ≤ xⁿe^x sur [0 ; 1], la suite (Iₙ) est décroissante ; elle est minorée par 0, elle converge, donc sa limite vaut 0"
+        },
+        {
+          "id": "d",
+          "text": "Pour x dans [0 ; 1], xⁿe^x ≤ exⁿ ; en intégrant, Iₙ ≤ e/(n + 1), et comme e/(n + 1) tend vers 0, on en déduit que lim Iₙ = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [0 ; 1], on a xⁿ ≥ 0 et 1 ≤ e^x ≤ e, donc 0 ≤ xⁿe^x ≤ exⁿ. L'intégrale, prise avec des bornes dans le bon sens, conserve l'ordre : 0 ≤ Iₙ ≤ e∫₀¹ xⁿ dx = e/(n + 1). Les deux bornes tendent vers 0 : lim Iₙ = 0 par les gendarmes ✓. Piège classique : majorer sans minorer. Une suite majorée par une quantité qui tend vers 0 peut très bien tendre vers −∞ ; c'est le signe de l'intégrande qui fournit la minoration indispensable. Autres erreurs : passer à la limite sous l'intégrale, ce qu'aucun théorème du programme ne permet ; ou conclure de « décroissante et minorée par 0 » que la limite vaut 0, alors qu'on sait seulement qu'elle existe et qu'elle est positive ou nulle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 0, on pose Iₙ = ∫₀¹ xⁿe^x dx, et l'on admet que Iₖ + kIₖ₋₁ = e pour tout entier k ≥ 1. On pose aₙ = (−1)ⁿIₙ/n! et Sₙ = Σ_{k=0}^{n} (−1)ᵏ/k!. En sommant les différences aₖ − aₖ₋₁ de k = 1 à k = n, quelle expression de aₙ obtient-on pour tout n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aₙ = eSₙ − e"
+        },
+        {
+          "id": "b",
+          "text": "aₙ = 2e − 1 − eSₙ"
+        },
+        {
+          "id": "c",
+          "text": "aₙ = e − eSₙ"
+        },
+        {
+          "id": "d",
+          "text": "aₙ = eSₙ − 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On divise la relation par k! : Iₖ/k! + Iₖ₋₁/(k − 1)! = e/k!, puis on multiplie par (−1)ᵏ : aₖ − aₖ₋₁ = (−1)ᵏe/k!. La somme est télescopique : aₙ − a₀ = e Σ_{k=1}^{n} (−1)ᵏ/k! = e(Sₙ − 1). Or a₀ = I₀ = ∫₀¹ e^x dx = e − 1, d'où aₙ = e − 1 + eSₙ − e = eSₙ − 1 ✓. Contrôle pour n = 1 : a₁ = −I₁ = −(e − I₀) = −1, et eS₁ − 1 = e(1 − 1) − 1 = −1 ✓. Piège classique : oublier le premier terme a₀ de la somme télescopique (on trouve eSₙ − e). Autre erreur : écrire les différences à l'envers, aₖ₋₁ − aₖ, ce qui change le signe de toute la somme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 0, on pose Iₙ = ∫₀¹ xⁿe^x dx et Sₙ = Σ_{k=0}^{n} (−1)ᵏ/k!. On a établi que 0 ≤ Iₙ ≤ e/(n + 1) et que (−1)ⁿIₙ/n! = eSₙ − 1 pour tout n ≥ 1. Quelle est la limite de Sₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2 − 1/e"
+        },
+        {
+          "id": "c",
+          "text": "1/e"
+        },
+        {
+          "id": "d",
+          "text": "e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme n! ≥ 1 et Iₙ ≥ 0, on a 0 ≤ |(−1)ⁿIₙ/n!| = Iₙ/n! ≤ Iₙ ≤ e/(n + 1), qui tend vers 0 : par les gendarmes, (−1)ⁿIₙ/n! tend vers 0. Donc eSₙ − 1 tend vers 0, et Sₙ tend vers 1/e ✓. Piège classique : passer à la limite dans le terme alternant sans l'avoir encadré en valeur absolue ; son signe change à chaque rang, et seul l'encadrement de |(−1)ⁿIₙ/n!| permet de conclure. Autres erreurs : résoudre eS − 1 = 0 en S = e ; repartir d'une somme télescopique fausse, sans le terme a₀ (eSₙ − e → 0 donnerait 1) ou parcourue à l'envers (on trouverait 2 − 1/e).",
+      "difficulty": 3
+    }
+  ]
+}

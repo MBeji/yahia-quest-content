@@ -1,0 +1,119 @@
+{
+  "title": "⭐⭐⭐ Boss : Freiner, dépasser, rebrousser chemin",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une voiture roule à 90 km·h⁻¹ quand son conducteur voit un obstacle. Pendant 1,0 s (temps de réaction) la vitesse ne change pas, puis le freinage impose a = −5,0 m·s⁻² jusqu'à l'arrêt. Quelle distance totale, en m, parcourt-elle depuis le moment où l'obstacle est vu ?",
+      "answerKey": {
+        "value": 87.5,
+        "tolerance": 0.5,
+        "unit": "m"
+      },
+      "explanation": "90 km·h⁻¹ = 25 m·s⁻¹. Réaction, mouvement uniforme : 25 × 1,0 = 25 m. Freinage : 0 − 25² = 2 × (−5,0) × d donne d = 62,5 m. Total : 25 + 62,5 = 87,5 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une voiture et un camion roulent côte à côte à 15 m·s⁻¹. La voiture accélère alors avec a = 2,0 m·s⁻², le camion garde sa vitesse. Quelle distance la voiture aura-t-elle parcourue sur la route quand elle aura pris 36 m d'avance sur le camion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "36 m",
+          "misconceptionTag": "phys.cin.vitesse-initiale-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "90 m"
+        },
+        {
+          "id": "c",
+          "text": "126 m"
+        },
+        {
+          "id": "d",
+          "text": "162 m"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'avance est la différence des abscisses : (15t + t²) − 15t = t². Elle vaut 36 m à t = 6,0 s. La voiture a alors parcouru 15 × 6,0 + 36 = 126 m ; 90 m est la distance du camion.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un mobile en mouvement uniformément accéléré passe en A, d'abscisse 2,0 m, à 3,0 m·s⁻¹, puis en B, d'abscisse 10 m, à 7,0 m·s⁻¹. Quelle est sa vitesse au milieu C de [AB] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,4 m·s⁻¹",
+          "misconceptionTag": "phys.cin.facteur-deux-oublie-v2"
+        },
+        {
+          "id": "b",
+          "text": "5,0 m·s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "5,4 m·s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "6,2 m·s⁻¹",
+          "misconceptionTag": "phys.cin.abscisse-prise-pour-distance"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "De A à B : 49 − 9 = 2a × 8, donc a = 2,5 m·s⁻². De A à C, distance 4,0 m : v_C² = 9 + 2 × 2,5 × 4,0 = 29, soit v_C ≈ 5,4 m·s⁻¹. La moyenne 5,0 m·s⁻¹ est la vitesse au milieu de la durée, pas au milieu du trajet.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille lâchée sans vitesse initiale roule sur une gouttière inclinée avec l'accélération constante a = 2,5 m·s⁻² (axe orienté vers le bas). Le chronomètre est déclenché en cours de route : à t = 0, elle est à l'abscisse 2,0 m et sa vitesse est 3,0 m·s⁻¹. À quelle abscisse, en m, a-t-elle été lâchée ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.01,
+        "unit": "m"
+      },
+      "explanation": "Au lâcher la vitesse est nulle. v² − v₀² = 2a (x − x₀) donne 0 − 9,0 = 2 × 2,5 × (x − 2,0), soit x − 2,0 = −1,8 et x = 0,2 m. La date correspondante, t = −1,2 s, est négative : elle précède l'origine des dates.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le graphe donne les abscisses de deux mobiles partis de O à t = 0 : A est représenté par une droite, B par un arc de parabole avec une tangente horizontale en O. Avant que B rattrape A, quel est le plus grand écart, en m, entre les deux mobiles ?\n<svg viewBox=\"0 0 330 205\"><title>Graphes x(t) : A est une droite issue de O, B un arc de parabole de tangente horizontale en O ; ils se coupent a t = 8 s, x = 48 m</title><line x1=\"49\" y1=\"180\" x2=\"307\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"315,180 307,183.4 307,176.6\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"186\" x2=\"55\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,10 58.4,18 51.6,18\" fill=\"#0f172a\"/><text x=\"315\" y=\"196\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><line x1=\"263\" y1=\"177\" x2=\"263\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"263\" y=\"195\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"52\" y1=\"36\" x2=\"58\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"40\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">48</text><line x1=\"263\" y1=\"180\" x2=\"263\" y2=\"36\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"36\" x2=\"263\" y2=\"36\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"180\" x2=\"296.8\" y2=\"12.6\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polyline points=\"55,180 61.5,179.9 68,179.4 74.5,178.7 81,177.8 87.5,176.5 94,174.9 100.5,173.1 107,171 113.5,168.6 120,165.9 126.5,163 133,159.8 139.5,156.2 146,152.4 152.5,148.4 159,144 165.5,139.4 172,134.4 178.5,129.2 185,123.8 191.5,118 198,111.9 204.5,105.6 211,99 217.5,92.1 224,84.9 230.5,77.5 237,69.8 243.5,61.7 250,53.4 256.5,44.9 263,36 269.5,26.9 276,17.4 282.5,7.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"263\" cy=\"36\" r=\"4.6\" fill=\"#c2410c\"/><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"195\" y=\"135.8\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.2,
+        "unit": "m"
+      },
+      "explanation": "Droite : x_A = 6,0 t. Arc de parabole, départ du repos : x_B = k t² avec k = 48/64 = 0,75. L'écart croît tant que A va plus vite que B ; il est maximal quand v_B = 1,5 t vaut 6,0 m·s⁻¹, à t = 4,0 s : 24 − 12 = 12 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Depuis un balcon, une balle est lancée verticalement vers le haut à 8,0 m·s⁻¹ ; les frottements de l'air sont négligés et g = 10 m·s⁻². L'axe est orienté vers le haut, d'origine au point de lancer. Quelle distance parcourt-elle entre t = 0 et t = 1,8 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,8 m",
+          "misconceptionTag": "phys.cin.abscisse-prise-pour-distance"
+        },
+        {
+          "id": "b",
+          "text": "3,2 m"
+        },
+        {
+          "id": "c",
+          "text": "5,0 m"
+        },
+        {
+          "id": "d",
+          "text": "8,2 m"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x = 8t − 5t² et v = 8 − 10t. La balle rebrousse chemin à t = 0,80 s, en x = 3,2 m. À t = 1,8 s, x = −1,8 m. Elle monte de 3,2 m puis descend de 5,0 m : 8,2 m au total.",
+      "difficulty": 3
+    }
+  ]
+}

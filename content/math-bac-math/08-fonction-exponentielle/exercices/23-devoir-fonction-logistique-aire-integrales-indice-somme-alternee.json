@@ -1,0 +1,154 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : fonction 1/(1 + e^(−x)), aires, point fixe, intégrales à indice et somme alternée",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "On pose f(x) = 1/(1 + e^(−x)) pour tout réel x ; C est sa courbe dans un repère orthogonal. Que vaut, en unités d'aire, l'aire du domaine limité par C, les droites d'équations x = 0, x = 1 et l'axe des abscisses ?\n\n<svg viewBox=\"0 0 300 220\"><polygon points=\"150.0,200.0 150.0,125.0 155.0,120.3 160.0,115.7 165.0,111.1 170.0,106.6 175.0,102.3 180.0,98.1 185.0,94.1 190.0,90.3 190.0,200.0\" fill=\"#0f6e56\" fill-opacity=\"0.18\"/><path d=\"M5 200 H292\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M150 212 V18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M292 200 l-7 -3.5 l0 7 z\" fill=\"#0f172a\"/><path d=\"M150 18 l-3.5 7 l7 0 z\" fill=\"#0f172a\"/><line x1=\"5\" y1=\"50\" x2=\"292\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"200\" x2=\"190\" y2=\"90.3\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><polyline points=\"10.0,195.6 20.0,194.4 30.0,192.9 40.0,191.0 50.0,188.6 60.0,185.7 70.0,182.1 80.0,177.8 90.0,172.6 100.0,166.6 110.0,159.7 120.0,151.9 130.0,143.4 140.0,134.3 150.0,125.0 160.0,115.7 170.0,106.6 180.0,98.1 190.0,90.3 200.0,83.4 210.0,77.4 220.0,72.2 230.0,67.9 240.0,64.3 250.0,61.4 260.0,59.0 270.0,57.1 280.0,55.6 290.0,54.4\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"262\" y=\"74\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">C</text><text x=\"10\" y=\"44\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">y = 1</text><text x=\"190\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1</text><text x=\"140\" y=\"214\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln(1 + e)/2"
+        },
+        {
+          "id": "b",
+          "text": "e/(1 + e)"
+        },
+        {
+          "id": "c",
+          "text": "(1 + 3e)/(4(1 + e))"
+        },
+        {
+          "id": "d",
+          "text": "ln((1 + e)/2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f est positive, donc l'aire vaut ∫ de 0 à 1 de f(x) dx. On multiplie numérateur et dénominateur par e^x : f(x) = e^x/(e^x + 1), de la forme u′/u avec u(x) = 1 + e^x > 0. Une primitive est ln(1 + e^x), d'où l'aire ln(1 + e) − ln 2 = ln((1 + e)/2) ≈ 0,62 u.a ✓. Le piège courant : diviser ln(1 + e) par 2 au lieu de soustraire ln 2, d'où ln(1 + e)/2 ≈ 0,66 ; confondre l'aire avec la valeur f(1) = e/(1 + e) ≈ 0,73 ; ou remplacer l'aire par la moyenne de f(0) = 1/2 et f(1), c'est-à-dire l'aire du trapèze, (1 + 3e)/(4(1 + e)) ≈ 0,616, qui n'est qu'une approximation : la courbe n'est pas un segment.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose f(x) = 1/(1 + e^(−x)) pour tout réel x. Pour a > 0, on note A(a) l'aire, en unités d'aire, du domaine limité par la courbe de f, les droites d'équations x = 0, x = a et l'axe des abscisses. Pour quelle valeur de a cette aire vaut-elle 1 u.a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = ln(e − 1)"
+        },
+        {
+          "id": "b",
+          "text": "a = 1 + ln 2"
+        },
+        {
+          "id": "c",
+          "text": "a = ln(2e − 1)"
+        },
+        {
+          "id": "d",
+          "text": "a = ln(2e + 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec f(x) = e^x/(e^x + 1), de la forme u′/u où u(x) = 1 + e^x, on obtient A(a) = ln(1 + e^a) − ln 2 = ln((1 + e^a)/2). A est continue et strictement croissante sur ]0 ; +∞[, de limite 0 en 0⁺ et +∞ en +∞ : la valeur 1 est atteinte une seule fois. ln((1 + e^a)/2) = 1 ⟺ (1 + e^a)/2 = e ⟺ e^a = 2e − 1 ⟺ a = ln(2e − 1) ≈ 1,49 ✓ (2e − 1 > 1, donc a > 0). Contrôle : (1 + 2e − 1)/2 = e et ln e = 1. Le piège courant : oublier la division par 2, d'où ln(1 + e^a) = 1 et a = ln(e − 1), valeur pour laquelle l'aire vaut en réalité ln(e/2) ; ou se tromper de signe en isolant e^a (ln(2e + 1)). Négliger le 1 devant e^a donne e^a = 2e, soit a = 1 + ln 2, qui n'est qu'une approximation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1/(1 + e^(−x)), de dérivée f′(x) = e^(−x)/(1 + e^(−x))², qui vérifie 0 < f′(x) ≤ 1/4. On étudie l'équation f(x) = x sur [0 ; 1]. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'équation f(x) = x a une unique solution β, et 0 < β < 1/2"
+        },
+        {
+          "id": "b",
+          "text": "L'équation f(x) = x a une unique solution β, et 1/2 < β < 1"
+        },
+        {
+          "id": "c",
+          "text": "L'équation f(x) = x a pour seule solution x = 1/2, car f(0) = 1/2"
+        },
+        {
+          "id": "d",
+          "text": "L'équation f(x) = x a une unique solution β, et e/(1 + e) < β < 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Posons h(x) = f(x) − x sur [0 ; 1] : h′(x) = f′(x) − 1 ≤ 1/4 − 1 < 0, donc h est continue et strictement décroissante. h(0) = 1/2 > 0 et h(1) = e/(1 + e) − 1 = −1/(1 + e) < 0 : par le théorème des valeurs intermédiaires, h s'annule en un unique β de ]0 ; 1[. De plus, e^(−1/2) < 1 donne f(1/2) > 1/2, soit h(1/2) > 0, d'où 1/2 < β < 1 ✓. Le piège courant : se tromper de signe dans l'exposant et écrire f(1/2) = 1/(1 + e^(1/2)) < 1/2, ce qui place β avant 1/2. Confondre f(0) = 1/2 avec une solution revient à résoudre f(x) = 1/2. Enfin, f étant croissante, β = f(β) < f(1) = e/(1 + e) : β ne peut pas dépasser e/(1 + e).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose Iₙ = ∫ de 0 à 1 de e^(−nx)/(1 + e^(−x)) dx. Que vaut Iₙ + Iₙ₊₁ pour tout entier n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iₙ + Iₙ₊₁ = (e^(−n) − 1)/n"
+        },
+        {
+          "id": "b",
+          "text": "Iₙ + Iₙ₊₁ = (1 − e^(−n))/n"
+        },
+        {
+          "id": "c",
+          "text": "Iₙ + Iₙ₊₁ = 1/n"
+        },
+        {
+          "id": "d",
+          "text": "Iₙ + Iₙ₊₁ = (1 − e^(−n−1))/(n + 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par linéarité, Iₙ + Iₙ₊₁ = ∫ de 0 à 1 de [e^(−nx) + e^(−(n+1)x)]/(1 + e^(−x)) dx. On factorise le numérateur : e^(−nx)(1 + e^(−x)), et la fraction se simplifie en e^(−nx). Donc Iₙ + Iₙ₊₁ = ∫ de 0 à 1 de e^(−nx) dx = [−e^(−nx)/n] de 0 à 1 = (1 − e^(−n))/n ✓. Contrôle : la quantité est positive, comme une somme d'intégrales de fonctions positives. Le piège courant : primitiver e^(−nx) en e^(−nx)/n sans le signe moins, d'où un résultat négatif ; oublier le terme e^(−n) en majorant e^(−nx) par 1 ; ou intégrer e^(−(n+1)x) au lieu de e^(−nx) après la simplification.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout entier naturel n, Iₙ = ∫ de 0 à 1 de e^(−nx)/(1 + e^(−x)) dx, et pour tout k ≥ 1, Iₖ + Iₖ₊₁ = (1 − e^(−k))/k. On pose, pour n ≥ 1, Sₙ = Σ de k = 1 à n de (−1)^(k−1) (1 − e^(−k))/k. Quelle égalité est vraie pour tout n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ = I₁ + (−1)ⁿ Iₙ₊₁"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ = I₀ + (−1)ⁿ Iₙ₊₁"
+        },
+        {
+          "id": "c",
+          "text": "Sₙ = I₀ + (−1)^(n+1) Iₙ₊₁"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ = I₁ + (−1)^(n+1) Iₙ₊₁"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On écrit chaque terme comme une différence : (−1)^(k−1)(Iₖ + Iₖ₊₁) = (−1)^(k−1) Iₖ − (−1)^k Iₖ₊₁. La somme de k = 1 à n est télescopique : il reste le premier terme (−1)⁰ I₁ = I₁ et le dernier −(−1)ⁿ Iₙ₊₁ = (−1)^(n+1) Iₙ₊₁. Donc Sₙ = I₁ + (−1)^(n+1) Iₙ₊₁ ✓. Contrôle pour n = 1 : S₁ = 1 − e^(−1) = I₁ + I₂, ce que donne bien la formule. Le piège courant : se tromper d'un cran dans le signe du dernier terme (−1)ⁿ ; ou faire démarrer la somme à I₀ alors que k commence à 1, seul ou en plus de ce décalage de signe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, Iₙ = ∫ de 0 à 1 de e^(−nx)/(1 + e^(−x)) dx, et pour n ≥ 1, Sₙ = Σ de k = 1 à n de (−1)^(k−1) (1 − e^(−k))/k vérifie Sₙ = I₁ + (−1)^(n+1) Iₙ₊₁. Quelle est la limite de (Sₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln 2"
+        },
+        {
+          "id": "b",
+          "text": "ln((1 + e)/2)"
+        },
+        {
+          "id": "c",
+          "text": "ln(2e/(1 + e))"
+        },
+        {
+          "id": "d",
+          "text": "ln 2/ln(1 + e^(−1))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur [0 ; 1], 0 ≤ e^(−nx)/(1 + e^(−x)) ≤ e^(−nx), donc 0 ≤ Iₙ ≤ (1 − e^(−n))/n ≤ 1/n : Iₙ → 0, et (−1)^(n+1) Iₙ₊₁ → 0. La limite est I₁ = ∫ de 0 à 1 de e^(−x)/(1 + e^(−x)) dx. Avec u(x) = 1 + e^(−x), u′(x) = −e^(−x) : une primitive est −ln(1 + e^(−x)), et I₁ = ln 2 − ln(1 + e^(−1)) = ln(2e/(1 + e)) ≈ 0,38 ✓. Le piège courant : transformer ln 2 − ln(1 + e^(−1)) en ln 2/ln(1 + e^(−1)), comme si la différence de deux logarithmes était leur quotient (c'est le logarithme du quotient). Prendre pour limite I₀ au lieu de I₁, comme si la somme démarrait à k = 0, ne convient pas non plus ; et remplacer chaque 1 − e^(−k) par 1 ramène à la série harmonique alternée, de limite ln 2.",
+      "difficulty": 3
+    }
+  ]
+}

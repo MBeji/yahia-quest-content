@@ -1,0 +1,101 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : les enquêtes du laboratoire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On dilue un détartrant 20 fois ; 10,0 mL de la solution diluée sont dosés par 6,6 mL de soude à 0,100 mol·L⁻¹. Quel volume d'un déboucheur à 6,0 mol·L⁻¹ de soude neutralise exactement 50,0 mL de détartrant non dilué ? Répondre en mL. (Calcul seulement : ce mélange est dangereux.)",
+      "answerKey": {
+        "value": 11,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "Diluée : C₁ = 0,100 × 6,6 / 10,0 = 0,066 mol·L⁻¹, donc détartrant : 20 × 0,066 = 1,32 mol·L⁻¹. Ses 50,0 mL contiennent 0,066 mol de H₃O⁺. Il faut 0,066 mol d'OH⁻, soit 0,066 / 6,0 = 0,011 L = 11 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution contient des ions Fe²⁺ et Fe³⁺. 10,0 mL exigent 12,0 mL de KMnO₄ à 0,020 mol·L⁻¹. On réduit alors, sur 10,0 mL neufs, tout Fe³⁺ en Fe²⁺ (réducteur en excès éliminé ensuite) : il faut 20,0 mL. Quelle est [Fe³⁺] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,016 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "b",
+          "text": "0,080 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,12 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,20 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Premier dosage : [Fe²⁺] = 5 × 0,020 × 12,0 / 10,0 = 0,12 mol·L⁻¹. Second : fer total = 5 × 0,020 × 20,0 / 10,0 = 0,20 mol·L⁻¹. Par différence, [Fe³⁺] = 0,080 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une huile a pour indice d'iode 85. On en pèse 0,250 g ; l'essai à blanc demande V₀ = 45,0 mL de thiosulfate à 0,100 mol·L⁻¹. Quel volume V₁, en mL, prévoir avec l'huile ? M(I₂) = 254 g·mol⁻¹. Arrondir au dixième.",
+      "answerKey": {
+        "value": 28.3,
+        "tolerance": 0.15,
+        "unit": "mL"
+      },
+      "explanation": "Masse fixée : 85 × 0,250 / 100 = 0,2125 g, soit n = 0,2125 / 254 = 8,37 × 10⁻⁴ mol. V₀ − V₁ = 2n / C = 16,7 mL, donc V₁ = 45,0 − 16,7 = 28,3 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution contient de l'acide chlorhydrique et de l'acide nitrique. 20,0 mL sont neutralisés par 18,0 mL de soude à 0,100 mol·L⁻¹. Un excès de nitrate d'argent, versé dans 20,0 mL neufs, donne 0,1435 g de AgCl. Quelle est la concentration de l'acide nitrique, en mol·L⁻¹ ? M(AgCl) = 143,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.04,
+        "tolerance": 0.0005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "La soude dose les H₃O⁺ des deux acides : 0,100 × 18,0 = 1,80 mmol. Le précipité ne compte que les ions Cl⁻, donc l'acide chlorhydrique : 0,1435 / 143,5 = 1,00 mmol. Il reste 0,80 mmol d'acide nitrique dans 20,0 mL, soit 0,04 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un indice d'iode, le blanc est fait avec 25,0 mL de réactif mais l'essai avec l'huile n'en reçoit que 20,0 mL, par erreur. Que vaut l'indice d'iode calculé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exact : l'huile fixe la même quantité de diiode dans tous les cas"
+        },
+        {
+          "id": "b",
+          "text": "Trop petit : moins de réactif, donc moins de diiode fixé"
+        },
+        {
+          "id": "c",
+          "text": "Trop grand : V₀ − V₁ compte aussi le réactif non versé"
+        },
+        {
+          "id": "d",
+          "text": "Exact : l'erreur se retranche entre V₀ et V₁ dans la différence"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec moins de réactif, il reste moins de diiode en excès : V₁ est plus petit. Or V₀ correspond à 25,0 mL : la différence V₀ − V₁ attribue à l'huile les 5,0 mL manquants, et l'indice est surestimé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 10,0 mL d'une solution d'un ion métallique M²⁺ à 0,030 mol·L⁻¹, en milieu acide, par du permanganate à 0,020 mol·L⁻¹. L'équivalence est à 6,0 mL (MnO₄⁻ devient Mn²⁺). Combien d'électrons chaque ion M²⁺ cède-t-il ? Répondre par un entier.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "n(MnO₄⁻) = 0,020 × 6,0 × 10⁻³ = 1,2 × 10⁻⁴ mol, qui captent 5 × 1,2 × 10⁻⁴ = 6,0 × 10⁻⁴ mol d'électrons. n(M²⁺) = 3,0 × 10⁻⁴ mol : chaque ion en cède 6,0 / 3,0 = 2.",
+      "difficulty": 3
+    }
+  ]
+}

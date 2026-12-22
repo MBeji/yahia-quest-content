@@ -1,0 +1,206 @@
+{
+  "title": "Test de compréhension ⭐ : Dynamique de translation",
+  "questions": [
+    {
+      "prompt": "Dans un repère galiléen, un palet se déplace vers l'est. La seule force non compensée qu'il subit à cet instant est dirigée vers le nord. Vers où son accélération est-elle dirigée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers l'est",
+          "misconceptionTag": "phys.dyn.acceleration-suit-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Vers le nord-est"
+        },
+        {
+          "id": "c",
+          "text": "Elle est nulle à cet instant"
+        },
+        {
+          "id": "d",
+          "text": "Vers le nord"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La RFD donne F⃗ = m a⃗ avec m positive : a⃗ a la direction et le sens de la force, ici le nord, quelle que soit la vitesse du palet.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une bille de 20 g est en chute libre (g = 9,8 N/kg). Quelle est la valeur de son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,196 m·s⁻²",
+          "misconceptionTag": "phys.dyn.poids-pris-pour-acceleration"
+        },
+        {
+          "id": "b",
+          "text": "9,8 m·s⁻²"
+        },
+        {
+          "id": "c",
+          "text": "196 m·s⁻²",
+          "misconceptionTag": "phys.dyn.poids-pris-pour-acceleration"
+        },
+        {
+          "id": "d",
+          "text": "490 m·s⁻²",
+          "misconceptionTag": "phys.dyn.rfd-grandeurs-mal-combinees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En chute libre, seul le poids agit : m a⃗ = m g⃗, donc a = g = 9,8 m·s⁻². La masse de la bille n'intervient pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un repère R avance en ligne droite, à vitesse constante, par rapport au repère de Copernic. Que peut-on dire de R ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est galiléen, et un point y a la même accélération que dans Copernic"
+        },
+        {
+          "id": "b",
+          "text": "Il n'est pas galiléen, puisque son origine se déplace"
+        },
+        {
+          "id": "c",
+          "text": "Il n'est pas galiléen, puisqu'un seul repère peut l'être"
+        },
+        {
+          "id": "d",
+          "text": "Il est galiléen, mais un point y a une autre accélération que dans Copernic"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une translation rectiligne uniforme par rapport à Copernic donne un repère galiléen. Les vitesses diffèrent d'un vecteur constant, dont la dérivée est nulle : les accélérations sont les mêmes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tige de masse négligeable porte une bille de 100 g en G₁ et une autre bille en G₂, avec G₁G₂ = 40 cm. Le centre d'inertie G est sur la tige, à 30 cm de G₁. Quelle est la masse de la bille placée en G₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "33 g",
+          "misconceptionTag": "phys.dyn.barycentre-cote-inverse"
+        },
+        {
+          "id": "b",
+          "text": "100 g"
+        },
+        {
+          "id": "c",
+          "text": "300 g"
+        },
+        {
+          "id": "d",
+          "text": "400 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le barycentre vérifie m₁ × G₁G = m₂ × GG₂, avec GG₂ = 40 − 30 = 10 cm : m₂ = 100 × 30/10 = 300 g. G est plus près de la bille la plus lourde.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un livre glisse sur une table rugueuse. Que représente la composante tangentielle de la réaction de la table sur le livre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La force de frottement, de même sens que la vitesse",
+          "misconceptionTag": "phys.dyn.frottement-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "La réaction normale, qui compense le poids du livre"
+        },
+        {
+          "id": "c",
+          "text": "La force de frottement, opposée à la vitesse du livre"
+        },
+        {
+          "id": "d",
+          "text": "La somme de toutes les forces qui s'appliquent au livre qui glisse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La réaction du support se décompose en une partie perpendiculaire (la réaction normale) et une partie parallèle : le frottement, qui s'oppose au glissement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide de 2,0 kg est posé sur un plan incliné de 35° ; seuls son poids et la réaction du plan agissent sur lui (g = 9,8 N/kg ; sin 35° = 0,574 ; cos 35° = 0,819). Quelle est la valeur de la réaction normale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11 N",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "b",
+          "text": "16 N"
+        },
+        {
+          "id": "c",
+          "text": "20 N",
+          "misconceptionTag": "phys.dyn.normale-egale-poids"
+        },
+        {
+          "id": "d",
+          "text": "24 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il n'y a pas d'accélération perpendiculaire au plan : R_n = m g cos α = 2,0 × 9,8 × 0,819 ≈ 16 N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux solides sont reliés par un fil passant sur une poulie. Quelle hypothèse permet d'affirmer que leurs accélérations ont la même valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La poulie a une masse négligeable"
+        },
+        {
+          "id": "b",
+          "text": "Le fil a une masse négligeable"
+        },
+        {
+          "id": "c",
+          "text": "Le support est parfaitement lisse"
+        },
+        {
+          "id": "d",
+          "text": "Le fil est inextensible"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un fil inextensible garde sa longueur : les deux solides parcourent la même distance pendant la même durée, donc ont même vitesse et même accélération en valeur. Les masses négligeables servent à l'égalité des tensions.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans lequel de ces cas le système étudié, dans le repère terrestre, est-il pseudo-isolé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un enfant assis au bord d'un manège qui tourne à allure constante",
+          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
+        },
+        {
+          "id": "b",
+          "text": "Une bille en chute libre verticale, sans action de l'air"
+        },
+        {
+          "id": "c",
+          "text": "Une voiture qui freine en ligne droite sur une route horizontale"
+        },
+        {
+          "id": "d",
+          "text": "Un téléphérique qui monte en ligne droite à vitesse constante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pseudo-isolé signifie somme des forces nulle, donc a⃗_G = 0⃗. Le téléphérique garde un vecteur vitesse constant, même s'il monte. L'enfant du manège change de direction, la bille accélère et la voiture ralentit.",
+      "difficulty": 2
+    }
+  ]
+}
