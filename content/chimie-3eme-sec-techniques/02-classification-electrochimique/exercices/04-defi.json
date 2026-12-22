@@ -1,0 +1,103 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le laboratoire des alliages",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Trois échantillons de soudure étain-plomb de même masse sont attaqués totalement par un excès d'acide : A contient 20 % d'étain, B 60 % et C 40 %. Données : M(Sn) = 118,7 ; M(Pb) = 207,2 g·mol⁻¹. Dans quel ordre croissant se rangent les volumes de H₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B < C < A"
+        },
+        {
+          "id": "b",
+          "text": "Les trois volumes sont égaux"
+        },
+        {
+          "id": "c",
+          "text": "C < A < B"
+        },
+        {
+          "id": "d",
+          "text": "A < C < B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sn et Pb donnent chacun 1 H₂ par atome, mais l'étain est plus léger : à masse égale, plus il y a d'étain, plus il y a d'atomes métalliques et de H₂. A (20 %) < C (40 %) < B (60 %) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après l'attaque d'un alliage Al-Zn-Cu par un excès d'acide chlorhydrique, on filtre puis on plonge une lame de fer dans le filtrat. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un dépôt de zinc sur la lame",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+        },
+        {
+          "id": "b",
+          "text": "Des bulles de gaz, sans aucun dépôt"
+        },
+        {
+          "id": "c",
+          "text": "Un dépôt de cuivre sur la lame"
+        },
+        {
+          "id": "d",
+          "text": "Ni bulle, ni dépôt, ni attaque de la lame"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le filtrat contient Al³⁺, Zn²⁺ et l'excès d'ions H₃O⁺ ; le cuivre est resté dans le résidu. Le fer, après Al et Zn, ne réduit pas leurs ions, mais il réduit H₃O⁺ : des bulles de H₂ apparaissent sans dépôt ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une poudre de zinc et de fer de 10,00 g est agitée dans un excès de sulfate de cuivre (II) jusqu'à disparition des deux métaux. Le cuivre recueilli, sec, pèse 10,69 g. Calculer le pourcentage massique de fer, à l'unité près (garder quatre chiffres significatifs pour les quantités de matière). Données : M(Fe) = 56 ; M(Cu) = 63,5 ; M(Zn) = 65,4 g·mol⁻¹.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 1,
+        "unit": "%"
+      },
+      "explanation": "Chaque atome de Zn ou de Fe qui disparaît donne un atome de Cu. n(Cu) = 10,69 / 63,5 = 0,1683 mol, donc x / 56 + (10,00 − x) / 65,4 = 0,1683, où x est la masse de fer. On trouve x ≈ 6,0 g, soit 60 % de fer ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution contient 0,010 mol d'ions Ag⁺ et 0,010 mol d'ions Cu²⁺. On y agite 0,56 g de poudre de fer jusqu'à disparition du fer. Quelle masse de cuivre métallique, en g, contient le solide final ? Données : M(Fe) = 56 ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.32,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "Tout cuivre formé tant qu'il reste des ions Ag⁺ les réduirait : Ag⁺ disparaît donc d'abord, en consommant 0,005 mol de fer sur les 0,010 mol. Les 0,005 mol restantes réduisent 0,005 mol de Cu²⁺, soit 0,005 × 63,5 ≈ 0,32 g de cuivre ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'attaque d'un échantillon d'alliage aluminium-zinc-cuivre par l'acide chlorhydrique en excès a donné 2,58 L de H₂ (V_M = 22,4 L·mol⁻¹). Quel volume d'acide à 1,00 mol·L⁻¹, en mL, aurait suffi exactement ?",
+      "answerKey": {
+        "value": 230,
+        "tolerance": 3,
+        "unit": "mL"
+      },
+      "explanation": "Chaque H₂ formé consomme 2 ions H₃O⁺, avec Al (6 H₃O⁺ pour 3 H₂) comme avec Zn. n(H₃O⁺) = 2 × 2,58 / 22,4 = 0,230 mol, soit V = 0,230 / 1,00 = 0,230 L = 230 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une poudre fine de soudure de 10,0 g, à 40,0 % d'étain, est agitée dans un excès de nitrate de plomb (II) ; on admet que tout l'étain réagit et que le plomb formé reste dans la poudre. Quelle est la masse finale du solide, en g ? Données : M(Sn) = 118,7 ; M(Pb) = 207,2 g·mol⁻¹.",
+      "answerKey": {
+        "value": 12.98,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "L'étain est avant le plomb : Sn + Pb²⁺ → Sn²⁺ + Pb ; le plomb de l'alliage ne réagit pas avec ses propres ions. n(Sn) = 4,00 / 118,7 = 0,0337 mol, qui laisse place à 0,0337 × 207,2 = 6,98 g de plomb. Masse finale : 6,00 + 6,98 = 12,98 g ✓.",
+      "difficulty": 3
+    }
+  ]
+}

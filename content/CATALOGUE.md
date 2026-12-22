@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**116 subjects · 1184 chapters · 6342 exercises · 6 themes · 0 stub(s)**
+**118 subjects · 1191 chapters · 6370 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -73,10 +73,12 @@
 | `education-islamique-3eme` | التربية الإسلامية | 3eme-base | ar | 8 | 40 | 8 |
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
 | `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 3 | 12 | 3 |
-| `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 3 | 12 | 3 |
+| `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 3 | 12 | 3 |
+| `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 4 | 16 | 4 |
 | `svt-3eme-sec-sciences-exp` | Sciences de la Vie et de la Terre | 3eme-sec-sciences-exp | fr | 17 | 68 | 17 |
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |
+| `chimie-3eme-sec-techniques` | Chimie | 3eme-sec-techniques | fr | 3 | 12 | 3 |
 | `arabic-4eme` | اللغة العربية | 4eme-base | ar | 8 | 40 | 8 |
 | `math-4eme` | الرياضيات | 4eme-base | ar | 18 | 106 | 18 |
 | `eveil-scientifique-4eme` | الإيقاظ العلمي | 4eme-base | ar | 8 | 40 | 8 |
