@@ -1,0 +1,235 @@
+{
+  "title": "Test de compréhension ⭐ : Force de Laplace",
+  "questions": [
+    {
+      "prompt": "L'interrupteur est fermé et l'aimant en U entoure le bas d'une tige suspendue. Quelle modification ramène la tige à la verticale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placer l'aimant pour que B⃗ longe la tige"
+        },
+        {
+          "id": "b",
+          "text": "Permuter les deux pôles de l'aimant en U"
+        },
+        {
+          "id": "c",
+          "text": "Diminuer l'intensité de moitié avec le rhéostat"
+        },
+        {
+          "id": "d",
+          "text": "Augmenter l'intensité à l'aide du rhéostat"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La force est nulle quand le conducteur est parallèle à B⃗. Permuter les pôles inverse seulement le sens de la déviation, augmenter I l'accentue, et réduire I de moitié la diminue sans l'annuler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tige verticale parcourue par un courant est plongée dans un champ uniforme horizontal, dirigé vers le nord. Quelle est la direction de la force de Laplace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verticale",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "b",
+          "text": "Horizontale, nord-sud",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "c",
+          "text": "Horizontale, est-ouest"
+        },
+        {
+          "id": "d",
+          "text": "Oblique, à 45° de la tige"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F⃗ est perpendiculaire au plan formé par la tige (verticale) et B⃗ (nord-sud) : elle est horizontale, est-ouest. La verticale serait la direction de la tige, et nord-sud celle du champ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une force de Laplace pousse un barreau vers la droite. On inverse ensuite trois fois le courant et on permute deux fois les pôles de l'aimant. Vers où est-elle dirigée à la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la droite, comme au départ"
+        },
+        {
+          "id": "b",
+          "text": "Vers la gauche, à l'opposé du départ"
+        },
+        {
+          "id": "c",
+          "text": "Nulle part : la force s'est annulée"
+        },
+        {
+          "id": "d",
+          "text": "Perpendiculairement à sa direction initiale"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque inversion, du courant ou du champ, inverse F⃗ une fois. Trois plus deux font cinq inversions, un nombre impair : la force est dirigée vers la gauche.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil coudé à angle droit a une branche horizontale orientée vers l'est, puis une branche verticale où le courant monte. Un champ uniforme horizontal, dirigé vers l'est, couvre tout le fil. Quelle branche est poussée, et vers où ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La branche verticale, vers le nord"
+        },
+        {
+          "id": "b",
+          "text": "La branche verticale, vers le sud",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "c",
+          "text": "La branche horizontale, vers le nord",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+        },
+        {
+          "id": "d",
+          "text": "La branche horizontale, vers le haut",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La branche horizontale est parallèle à B⃗ : aucune force. Sur la branche verticale, pouce vers le haut et index vers l'est : le majeur pointe vers le nord.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fil droit parcouru par 2,0 A traverse deux aimants identiques placés côte à côte. Chacun couvre 5,0 cm du fil d'un champ uniforme de 0,15 T, perpendiculaire au fil, et les deux champs ont le même sens. Calcule la valeur de la force totale exercée sur le fil, en millinewtons.",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "mN"
+      },
+      "explanation": "Les deux forces ont la même direction et le même sens : elles s'ajoutent. La longueur totale dans le champ est ℓ = 2 × 5,0 = 10 cm, donc F = I·ℓ·B = 2,0 × 0,10 × 0,15 = 0,030 N = 30 mN. Répondre 15 mN ne compte qu'un seul aimant.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un même fil, dans un même champ avec un même courant, est placé sous quatre angles α avec B⃗ : 80°, 150°, 180° et 10°. Range ces angles de la force la plus faible à la plus forte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = 80°"
+        },
+        {
+          "id": "b",
+          "text": "α = 150°"
+        },
+        {
+          "id": "c",
+          "text": "α = 10°"
+        },
+        {
+          "id": "d",
+          "text": "α = 180°"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "c",
+          "b",
+          "a"
+        ]
+      },
+      "explanation": "La force suit sin α : sin 180° = 0, sin 10° ≈ 0,17, sin 150° = 0,50 et sin 80° ≈ 0,98. Elle ne croît pas avec l'angle lui-même.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque partie d'un moteur à courant continu à son rôle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Stator"
+        },
+        {
+          "id": "l2",
+          "text": "Rotor"
+        },
+        {
+          "id": "l3",
+          "text": "Collecteur"
+        },
+        {
+          "id": "l4",
+          "text": "Balais"
+        },
+        {
+          "id": "r1",
+          "text": "Demi-cylindres qui tournent avec les spires"
+        },
+        {
+          "id": "r2",
+          "text": "Crée le champ magnétique et reste fixe"
+        },
+        {
+          "id": "r3",
+          "text": "Contacts fixes qui amènent le courant en frottant"
+        },
+        {
+          "id": "r4",
+          "text": "Porte les spires et tourne autour de l'axe"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le stator (inducteur) crée le champ ; le rotor (induit) porte les spires ; le collecteur est fait de demi-cylindres solidaires des spires ; les balais, fixes, frottent sur lui.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un barreau de 15 cm repose en travers de deux rails distants de 8,0 cm, à 4,0 cm d'un bout et 3,0 cm de l'autre. Le champ couvre tout le barreau. Quelle longueur ℓ faut-il mettre dans F = I·ℓ·B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7,0 cm, les deux bouts hors des rails"
+        },
+        {
+          "id": "b",
+          "text": "8,0 cm, la portion comprise entre les rails"
+        },
+        {
+          "id": "c",
+          "text": "11 cm, le barreau diminué d'un des deux bouts",
+          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+        },
+        {
+          "id": "d",
+          "text": "15 cm, la longueur totale du barreau",
+          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Seule la partie entre les rails est parcourue par le courant : ℓ = 8,0 cm. Les bouts, sans courant, ne subissent rien (15 − 8 = 7 cm), même s'ils sont dans le champ.",
+      "difficulty": 2
+    }
+  ]
+}

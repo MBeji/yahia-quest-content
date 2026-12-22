@@ -1,0 +1,133 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'arpenteur des champs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une sonde a deux pastilles, axiale et tangentielle. Dans un entrefer, B⃗ vertical, la tige est horizontale : l'axe de la pastille tangentielle est vertical, elle lit 48 mT. On incline la tige de 30° dans le plan vertical. Quelles sont les valeurs absolues lues (tangentielle ; axiale), arrondies au mT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 mT ; 42 mT"
+        },
+        {
+          "id": "b",
+          "text": "48 mT ; 0 mT",
+          "misconceptionTag": "phys.mag.teslametre-orientation-indifferente"
+        },
+        {
+          "id": "c",
+          "text": "42 mT ; 42 mT"
+        },
+        {
+          "id": "d",
+          "text": "42 mT ; 24 mT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux axes sont perpendiculaires et tournent ensemble de 30°. La tangentielle fait 30° avec B⃗ : 48 × cos 30° = 42 mT. L'axe axial fait 60° avec la verticale : 48 × cos 60° = 24 mT ✓. « 24 ; 42 » échange les deux pastilles ; « 48 ; 0 » ignore l'inclinaison ; « 42 ; 42 » donne le même angle aux deux axes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solénoïde long de 1200 spires par mètre, de résistance 4,0 Ω, est branché sur un générateur idéal de 6,0 V. Calculer le champ en son centre, en mT, arrondi au dixième. On donne μ₀ = 4π·10⁻⁷ S.I.",
+      "answerKey": {
+        "value": 2.3,
+        "tolerance": 0.05,
+        "unit": "mT"
+      },
+      "explanation": "L'intensité vaut I = U / R = 6,0 / 4,0 = 1,5 A. Puis ‖B⃗‖ = μ₀ n I = 4π·10⁻⁷ × 1200 × 1,5 = 2,3·10⁻³ T = 2,3 mT ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solénoïde long de 1000 spires par mètre porte 2,0 A. On y glisse une sonde axiale dont la tige fait 30° avec l'axe, près du centre. Quelle valeur lit-on, en mT, arrondie au centième ? μ₀ = 4π·10⁻⁷ S.I.",
+      "answerKey": {
+        "value": 2.18,
+        "tolerance": 0.006,
+        "unit": "mT"
+      },
+      "explanation": "À l'intérieur, B⃗ est parallèle à l'axe : ‖B⃗‖ = 4π·10⁻⁷ × 1000 × 2,0 = 2,51 mT. La sonde lit la projection : 2,51 × cos 30° = 2,18 mT ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil est tendu est-ouest juste au-dessus d'une aiguille orientée vers le nord. Le courant, vers l'ouest, crée au niveau de l'aiguille un champ de 3,0·10⁻⁵ T ; ‖B⃗h‖ = 2,0·10⁻⁵ T. Que fait l'aiguille ?\n<svg viewBox=\"0 0 260 170\"><title>Vue de dessus : aiguille orientée vers le nord et fil horizontal est-ouest tendu au-dessus, courant vers l'ouest</title><polygon points=\"138,90 130,54 122,90\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"138,90 130,126 122,90\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"25\" y1=\"90\" x2=\"235\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"55,90 69,83 69,97\" fill=\"#b45309\"/><text x=\"55\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text><text x=\"130\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">nord</text><text x=\"235\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">est</text><text x=\"30\" y=\"120\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ouest</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste vers le nord, le champ total étant renforcé"
+        },
+        {
+          "id": "b",
+          "text": "Elle tourne de 56° environ, vers le nord-est"
+        },
+        {
+          "id": "c",
+          "text": "Elle fait demi-tour, son pôle nord vers le sud"
+        },
+        {
+          "id": "d",
+          "text": "Elle s'aligne sur le fil, son pôle nord vers l'ouest",
+          "misconceptionTag": "phys.mag.champ-le-long-du-fil"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Observateur d'Ampère, tête vers l'ouest, regardant vers le bas : son bras gauche pointe vers le sud. B⃗f est donc opposé à B⃗h ; comme 3,0 > 2,0, le total (1,0·10⁻⁵ T) est dirigé vers le sud et le pôle nord se retourne. Ajouter les deux champs vers le nord se trompe sur le sens ; 56° (tan α = 1,5) suppose les champs perpendiculaires ; s'aligner sur le fil met B⃗ parallèle au courant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un aimant crée au centre d'un solénoïde horizontal de 800 spires par mètre un champ de 4,0 mT dirigé vers la droite, suivant l'axe. Quel courant, et quelle face à gauche, annulent le champ total (Terre négligée) ? μ₀ = 4π·10⁻⁷ S.I.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0 A ; face nord à gauche"
+        },
+        {
+          "id": "b",
+          "text": "4,0 A ; face sud à gauche"
+        },
+        {
+          "id": "c",
+          "text": "4000 A ; face nord à gauche",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "4000 A ; face sud à gauche",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut un champ de 4,0 mT vers la gauche à l'intérieur : les lignes sortent alors à gauche, qui est la face nord. I = 4,0·10⁻³ / (4π·10⁻⁷ × 800) = 4,0 A ✓. 4000 A oublie de convertir les mT en T ; une face sud à gauche donne un champ vers la droite, qui s'ajoute à celui de l'aimant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au centre d'un solénoïde d'axe perpendiculaire au méridien magnétique, l'aiguille dévie de 40°. Avec ‖B⃗h‖ = 2,0·10⁻⁵ T, que vaut le champ horizontal total au centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,7·10⁻⁵ T"
+        },
+        {
+          "id": "b",
+          "text": "2,6·10⁻⁵ T"
+        },
+        {
+          "id": "c",
+          "text": "3,1·10⁻⁵ T"
+        },
+        {
+          "id": "d",
+          "text": "3,7·10⁻⁵ T",
+          "misconceptionTag": "phys.mag.champs-additionnes-en-valeurs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B⃗h est le côté adjacent à l'angle de 40° et B⃗t l'hypoténuse : ‖B⃗t‖ = 2,0·10⁻⁵ / cos 40° = 2,6·10⁻⁵ T ✓. 1,7·10⁻⁵ T est le champ du solénoïde seul (2,0 × tan 40°) ; 3,1·10⁻⁵ T divise par le sinus ; 3,7·10⁻⁵ T additionne les valeurs 2,0 et 1,7.",
+      "difficulty": 3
+    }
+  ]
+}

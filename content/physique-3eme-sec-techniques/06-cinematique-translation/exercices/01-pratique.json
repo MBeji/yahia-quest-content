@@ -1,0 +1,305 @@
+{
+  "title": "⭐ Exercice : repères, chronophotographies et équations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un mobile a pour équations horaires x = 2t et y = t². Associe chaque écriture à ce qu'elle représente.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "2t i⃗ + t² j⃗"
+        },
+        {
+          "id": "l2",
+          "text": "x = 2t"
+        },
+        {
+          "id": "l3",
+          "text": "y = x²/4"
+        },
+        {
+          "id": "l4",
+          "text": "2 i⃗ + 2t j⃗"
+        },
+        {
+          "id": "r1",
+          "text": "Le vecteur vitesse"
+        },
+        {
+          "id": "r2",
+          "text": "Le vecteur position"
+        },
+        {
+          "id": "r3",
+          "text": "Une équation horaire"
+        },
+        {
+          "id": "r4",
+          "text": "L'équation de la trajectoire"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "2t i⃗ + t² j⃗ rassemble les coordonnées : c'est OM⃗. x = 2t donne une coordonnée en fonction de la date : équation horaire. y = x²/4 relie les coordonnées sans la date : trajectoire. 2 i⃗ + 2t j⃗ est la dérivée de OM⃗ : la vitesse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un capteur mesureur de temps, à un seul faisceau, est placé au bord d'un rail. Un chariot portant un carton passe devant lui. À quoi correspond la durée Δt affichée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la durée séparant deux passages successifs du chariot"
+        },
+        {
+          "id": "b",
+          "text": "À la durée du trajet du chariot depuis son départ"
+        },
+        {
+          "id": "c",
+          "text": "À la durée du passage du carton devant le faisceau"
+        },
+        {
+          "id": "d",
+          "text": "À la durée du trajet entre le capteur et le bout du rail"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le comptage démarre quand le bord avant du carton coupe le faisceau et s'arrête quand le bord arrière le libère. Δt est donc la durée du passage du carton, ce qui permet de calculer la vitesse à cet endroit à partir de la largeur du carton.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide suspendu à un ressort oscille entre le point haut A et le point bas B, de part et d'autre de sa position d'équilibre O. On veut relever sa vitesse maximale avec un capteur mesureur de vitesse. Où le placer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au niveau du point A",
+          "misconceptionTag": "phys.cin.sinusoidal-vitesse-max-aux-extremites"
+        },
+        {
+          "id": "b",
+          "text": "Au niveau du point B",
+          "misconceptionTag": "phys.cin.sinusoidal-vitesse-max-aux-extremites"
+        },
+        {
+          "id": "c",
+          "text": "Au niveau du point O"
+        },
+        {
+          "id": "d",
+          "text": "À mi-distance de O et B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La valeur de la vitesse est maximale au passage par O, milieu du segment, où l'accélération est nulle. En A et en B le solide s'arrête avant de repartir : sa vitesse y est nulle. Entre O et B elle est déjà plus petite qu'en O.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Quatre mobiles se déplacent sur le même axe (x en m, t en s). Associe chaque équation horaire à la description de son mouvement pour t ≥ 0.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "x = −5"
+        },
+        {
+          "id": "l2",
+          "text": "x = 3t"
+        },
+        {
+          "id": "l3",
+          "text": "x = 5 − 2t"
+        },
+        {
+          "id": "l4",
+          "text": "x = −3t − 5"
+        },
+        {
+          "id": "r1",
+          "text": "Il part de O et avance dans le sens de i⃗"
+        },
+        {
+          "id": "r2",
+          "text": "Il se rapproche d'abord de O, depuis l'abscisse +5 m"
+        },
+        {
+          "id": "r3",
+          "text": "Il reste immobile, à 5 m de O"
+        },
+        {
+          "id": "r4",
+          "text": "Il s'éloigne toujours de O, depuis l'abscisse −5 m"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "x = −5 est constante : mobile au repos. x = 3t vérifie x₀ = 0 et v positive. x = 5 − 2t part de +5 m avec une vitesse négative : il se rapproche de O, qu'il atteint à 2,5 s. x = −3t − 5 part de −5 m avec une vitesse négative : il s'en éloigne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre les positions d'un mobile à intervalles de temps égaux ; l'axe x est orienté vers la droite. Quels sont les signes de v et de a ?\n\n<svg viewBox=\"0 0 340 100\"><title>Positions d'un mobile à intervalles de temps égaux, sur un axe x orienté vers la droite</title><line x1=\"20.0\" y1=\"70.0\" x2=\"317.0\" y2=\"70.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"325.0,70.0 317.0,73.4 317.0,66.6\" fill=\"#0f172a\"/><text x=\"322.0\" y=\"88.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><circle cx=\"310.0\" cy=\"70.0\" r=\"4.4\" fill=\"#1d4ed8\"/><circle cx=\"246.0\" cy=\"70.0\" r=\"4.4\" fill=\"#1d4ed8\"/><circle cx=\"193.0\" cy=\"70.0\" r=\"4.4\" fill=\"#1d4ed8\"/><circle cx=\"151.0\" cy=\"70.0\" r=\"4.4\" fill=\"#1d4ed8\"/><circle cx=\"120.0\" cy=\"70.0\" r=\"4.4\" fill=\"#1d4ed8\"/><circle cx=\"100.0\" cy=\"70.0\" r=\"4.4\" fill=\"#1d4ed8\"/><text x=\"310.0\" y=\"54.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">départ</text><line x1=\"250.0\" y1=\"28.0\" x2=\"128.0\" y2=\"28.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"120.0,28.0 128.0,24.6 128.0,31.4\" fill=\"#0f172a\"/><text x=\"185.0\" y=\"20.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sens du mouvement</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "v positive et a négative"
+        },
+        {
+          "id": "b",
+          "text": "v positive et a positive"
+        },
+        {
+          "id": "c",
+          "text": "v négative et a négative",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "d",
+          "text": "v négative et a positive"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le mobile va vers la gauche, en sens contraire de l'axe : v est négative. Les écarts entre positions diminuent : le mouvement est retardé, donc a est de sens contraire à v, c'est-à-dire positive. Retarder un mouvement n'impose pas une accélération négative.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un point a pour équations horaires x = t − 1 et y = t² − 4 (en m, t en s). À quelle distance de l'origine O se trouve-t-il à la date t = 3 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0 m"
+        },
+        {
+          "id": "b",
+          "text": "5,4 m"
+        },
+        {
+          "id": "c",
+          "text": "7,0 m",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "29 m"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t = 3 s, x = 2 m et y = 5 m. La distance OM est la norme du vecteur position : √(2² + 5²) = √29 = 5,4 m. La valeur 7,0 additionne les coordonnées, 29 oublie la racine carrée et 3,0 les soustrait.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour élongation x = 4,0 sin(5πt + π/2) (x en cm, t en s). Quelle est son élongation à la date t = 0,60 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4,0 cm"
+        },
+        {
+          "id": "b",
+          "text": "0 cm"
+        },
+        {
+          "id": "c",
+          "text": "0,76 cm"
+        },
+        {
+          "id": "d",
+          "text": "4,0 cm"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La phase vaut 5π × 0,60 + π/2 = 7π/2 rad, et sin(7π/2) = −1 : x = −4,0 cm. La valeur 0 oublie la phase initiale, 0,76 cm vient d'une calculatrice laissée en degrés, et 4,0 cm est l'élongation à la date 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un satellite géostationnaire reste à la verticale d'un même point de l'équateur. Comment décrire son état dans le référentiel terrestre et dans le référentiel géocentrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repos dans le terrestre, mouvement circulaire dans le géocentrique"
+        },
+        {
+          "id": "b",
+          "text": "Repos dans le terrestre, repos aussi dans le référentiel géocentrique",
+          "misconceptionTag": "phys.cin.mouvement-independant-du-referentiel"
+        },
+        {
+          "id": "c",
+          "text": "Mouvement circulaire dans le terrestre, repos dans le géocentrique"
+        },
+        {
+          "id": "d",
+          "text": "Mouvement circulaire dans le terrestre comme dans le géocentrique",
+          "misconceptionTag": "phys.cin.mouvement-independant-du-referentiel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par rapport au sol, le satellite garde la même position : il est au repos. Les axes géocentriques sont dirigés vers des étoiles lointaines et ne tournent pas avec la Terre : le satellite y décrit un cercle en un jour. Le repos dépend du référentiel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un palet en mouvement rectiligne uniforme a une vitesse v = −0,40 m/s. À la date t = 5,0 s, son abscisse est x = 1,0 m. Quelle était son abscisse à la date t = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2,0 m",
+          "misconceptionTag": "phys.cin.abscisse-initiale-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "−1,0 m"
+        },
+        {
+          "id": "c",
+          "text": "1,0 m"
+        },
+        {
+          "id": "d",
+          "text": "3,0 m"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x = vt + x₀, donc x₀ = x − vt = 1,0 − (−0,40 × 5,0) = 3,0 m. La valeur −2,0 calcule vt en oubliant l'abscisse initiale, −1,0 ajoute vt au lieu de le retrancher, et 1,0 recopie la position à la date 5,0 s.",
+      "difficulty": 2
+    }
+  ]
+}
