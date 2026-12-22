@@ -1,0 +1,187 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvement dans un champ électrique uniforme",
+  "questions": [
+    {
+      "prompt": "Dans le champ uniforme E⃗ de la figure, une charge part de M. Vers lequel de ces points son déplacement s'effectue-t-il sans aucun travail de la force électrique ?\n<svg viewBox=\"0 0 320 195\"><title>Champ uniforme horizontal E ; M, N, R, P sont les sommets d'un rectangle : N à droite de M, P au-dessus de M, R au-dessus de N</title><line x1=\"60\" y1=\"175\" x2=\"272\" y2=\"175\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"280,175 272,178.6 272,171.4\" fill=\"#c2410c\"/><text x=\"292\" y=\"180\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><circle cx=\"90\" cy=\"130\" r=\"4.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"76\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><circle cx=\"200\" cy=\"130\" r=\"4.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"214\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><circle cx=\"90\" cy=\"50\" r=\"4.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"76\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"200\" cy=\"50\" r=\"4.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"214\" y=\"55\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"90\" y1=\"130\" x2=\"200\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"130\" x2=\"90\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"200\" y1=\"130\" x2=\"200\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"50\" x2=\"200\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers R",
+          "misconceptionTag": "phys.chel.deplacement-non-projete"
+        },
+        {
+          "id": "b",
+          "text": "Vers P"
+        },
+        {
+          "id": "c",
+          "text": "Vers N",
+          "misconceptionTag": "phys.chel.deplacement-non-projete"
+        },
+        {
+          "id": "d",
+          "text": "Vers aucun des trois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "MP⃗ est perpendiculaire à E⃗ : E⃗ · MP⃗ = 0, donc W = 0, alors que la charge s'est bien déplacée. Vers N et vers R, la projection du déplacement sur le champ vaut la longueur MN, non nulle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux points M et N d'une même ligne de champ uniforme sont aux potentiels V_M = −20 V et V_N = −80 V. Quel est le sens du champ E⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De M vers N"
+        },
+        {
+          "id": "b",
+          "text": "De N vers M, car 80 dépasse 20",
+          "misconceptionTag": "phys.chel.sens-champ-potentiels-croissants"
+        },
+        {
+          "id": "c",
+          "text": "Perpendiculaire à la droite (MN)",
+          "misconceptionTag": "phys.elec.uniforme-lignes-paralleles-aux-plaques"
+        },
+        {
+          "id": "d",
+          "text": "Indéfini : les deux potentiels sont négatifs",
+          "misconceptionTag": "phys.elec.potentiel-cru-absolu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le champ descend les potentiels. −20 V est plus élevé que −80 V : E⃗ va de M vers N. Le signe de chaque potentiel dépend de l'origine choisie ; seule leur différence compte.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un électron va d'un point A à un point B avec V_B − V_A = +200 V, sous la seule action de la force électrique. Que devient son énergie cinétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue de 200 eV",
+          "misconceptionTag": "phys.chel.ddp-signe-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Elle augmente de 3,2·10⁻¹⁷ eV",
+          "misconceptionTag": "phys.chel.ev-conversion-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Elle varie selon la forme du trajet suivi",
+          "misconceptionTag": "phys.chel.travail-depend-du-chemin"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente de 200 eV"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ(énergie cinétique) = q (V_A − V_B) = (−e)(−200 V) = +200 eV, soit 3,2·10⁻¹⁷ J. Un électron gagne de la vitesse quand il va vers les hauts potentiels.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les trois particules de la figure sont entrées au même point, parallèlement aux plaques. L'une est un proton. Laquelle de ces traces peut-il avoir suivie ?\n<svg viewBox=\"0 0 320 200\"><title>Trois trajectoires issues du même point entre deux plaques, celle du haut positive : la 1 se courbe vers le haut, la 2 est droite, la 3 se courbe vers le bas</title><line x1=\"60\" y1=\"40\" x2=\"250\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"60\" y1=\"180\" x2=\"250\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"5\"/><text x=\"274\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+ + +</text><text x=\"274\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">− − −</text><polyline points=\"60,110 65.9,110 71.9,109.8 77.8,109.6 83.8,109.3 89.7,108.9 95.6,108.4 101.6,107.8 107.5,107.2 113.4,106.4 119.4,105.6 125.3,104.7 131.2,103.7 137.2,102.6 143.1,101.4 149.1,100.1 155,98.8 160.9,97.3 166.9,95.8 172.8,94.1 178.8,92.4 184.7,90.6 190.6,88.7 196.6,86.8 202.5,84.7 208.4,82.5 214.4,80.3 220.3,78 226.2,75.5 232.2,73 238.1,70.4 244.1,67.8 250,65\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"60,110 250,110\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"60,110 65.9,110 71.9,110.2 77.8,110.4 83.8,110.7 89.7,111.1 95.6,111.6 101.6,112.2 107.5,112.8 113.4,113.6 119.4,114.4 125.3,115.3 131.2,116.3 137.2,117.4 143.1,118.6 149.1,119.9 155,121.2 160.9,122.7 166.9,124.2 172.8,125.9 178.8,127.6 184.7,129.4 190.6,131.3 196.6,133.2 202.5,135.3 208.4,137.5 214.4,139.7 220.3,142 226.2,144.5 232.2,147 238.1,149.6 244.1,152.2 250,155\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"15\" y1=\"110\" x2=\"52\" y2=\"110\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"60,110 52,113.6 52,106.4\" fill=\"#1d4ed8\"/><text x=\"30\" y=\"101\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><text x=\"264\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"264\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"264\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La trace 1",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "b",
+          "text": "La trace 2"
+        },
+        {
+          "id": "c",
+          "text": "La trace 3"
+        },
+        {
+          "id": "d",
+          "text": "Une trace quelconque des trois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le proton est positif : il est repoussé par la plaque positive et attiré par la plaque négative, donc dévié vers le bas. La trace 3 est donc la bonne ; la trace droite serait celle d'une particule neutre, la trace 1 celle d'une particule négative.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Partis du repos, un proton (charge e) et une particule α (charge 2e, masse environ quadruple) sont accélérés sous la même tension. Comment se comparent leurs énergies cinétiques de sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de α est le double de celle du proton"
+        },
+        {
+          "id": "b",
+          "text": "Les deux énergies cinétiques sont égales",
+          "misconceptionTag": "phys.elec.energie-independante-de-la-charge"
+        },
+        {
+          "id": "c",
+          "text": "Celle de α est la moitié de celle du proton",
+          "misconceptionTag": "phys.elec.energie-independante-de-la-charge"
+        },
+        {
+          "id": "d",
+          "text": "Celle de α est le quadruple de celle du proton",
+          "misconceptionTag": "phys.elec.energie-independante-de-la-charge"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'énergie cinétique acquise est |q U| : elle est proportionnelle à la charge et ne dépend pas de la masse. La charge de α est double. La masse intervient ensuite, dans la vitesse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après des plaques de déflexion de longueur ℓ, on prolonge vers l'arrière la trajectoire rectiligne d'un électron. En quelle abscisse, comptée depuis l'entrée, coupe-t-elle l'axe initial ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 0, à l'entrée des plaques"
+        },
+        {
+          "id": "b",
+          "text": "x = ℓ, à la sortie des plaques",
+          "misconceptionTag": "phys.chel.distance-ecran-depuis-la-sortie"
+        },
+        {
+          "id": "c",
+          "text": "x = ℓ/4, au quart des plaques"
+        },
+        {
+          "id": "d",
+          "text": "x = ℓ/2, au milieu des plaques"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite de sortie est la tangente à la parabole en x = ℓ ; une parabole de sommet O a sa tangente qui coupe l'axe à la moitié de l'abscisse, soit ℓ/2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur l'écran d'un oscilloscope, on attend la courbe d'une tension alternative u(t). On ne voit qu'un trait horizontal passant par le centre. Quelle panne l'explique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le balayage des plaques verticales s'est arrêté",
+          "misconceptionTag": "phys.elec.courbe-sans-balayage"
+        },
+        {
+          "id": "b",
+          "text": "La tension u n'arrive plus aux plaques horizontales"
+        },
+        {
+          "id": "c",
+          "text": "Le canon n'envoie plus aucun électron vers l'écran"
+        },
+        {
+          "id": "d",
+          "text": "Les deux paires de plaques sont débranchées à la fois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le trait horizontal prouve que le balayage fonctionne. Il manque la déviation verticale, produite par les plaques horizontales, qui reçoivent u. Sans balayage, on verrait un trait vertical ; sans aucune tension, un point au centre ; sans électrons, rien.",
+      "difficulty": 2
+    }
+  ]
+}

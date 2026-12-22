@@ -1,0 +1,116 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : enquêtes de laboratoire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une feuille d'aluminium de 30 cm sur 20 cm contient 0,060 mol d'aluminium. Quelle est son épaisseur, en µm ? (ρ = 2,70 g·cm⁻³ ; M = 27 g·mol⁻¹)",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1,
+        "unit": "µm"
+      },
+      "explanation": "m = 0,060 × 27 = 1,62 g ; V = m / ρ = 0,60 cm³ ; e = V / aire = 0,60 / 600 = 1,0 × 10⁻³ cm, soit 10 µm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour connaître le volume d'un bassin rempli d'eau déminéralisée, on y dissout 117 g de chlorure de sodium (M = 58,5 g·mol⁻¹). L'eau bien mélangée donne G = 0,60 mS, dans les conditions et le domaine d'une gamme où G = 0,12 × C (G en mS, C en mmol·L⁻¹). Quel est le volume du bassin, en L ? On néglige la conductance de l'eau déminéralisée.",
+      "answerKey": {
+        "value": 400,
+        "tolerance": 2,
+        "unit": "L"
+      },
+      "explanation": "n = 117 / 58,5 = 2,00 mol. La droite donne C = 0,60 / 0,12 = 5,0 mmol·L⁻¹ = 5,0 × 10⁻³ mol·L⁻¹. Alors V = n / C = 2,00 / 5,0 × 10⁻³ = 400 L. Garder C en mmol·L⁻¹ sans convertir n donnerait 0,40, mille fois trop peu.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 2,30 g d'un mélange de chlorure de sodium et de saccharose dans 250 mL. Diluée 10 fois, la solution donne 0,48 mS, dans les conditions et le domaine d'une gamme de NaCl où G = 0,12 × C (mS, mmol·L⁻¹) ; le sucre ne conduit pas. Quelle quantité de saccharose contient le mélange ? (M : NaCl 58,5 ; saccharose 342 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0 × 10⁻³ mol"
+        },
+        {
+          "id": "b",
+          "text": "6,7 × 10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "1,0 × 10⁻² mol"
+        },
+        {
+          "id": "d",
+          "text": "3,9 × 10⁻² mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C_d = 0,48 / 0,12 = 4,0 mmol·L⁻¹, C = 0,040 mol·L⁻¹ et n(NaCl) = 0,040 × 0,250 = 1,0 × 10⁻² mol, soit 0,585 g. Reste 2,30 − 0,585 = 1,715 g de sucre : n = 1,715 / 342 ≈ 5,0 × 10⁻³ mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un cristal de sulfate de potassium de 1,0 cm³ (ρ = 2,66 g·cm⁻³ ; M = 174 g·mol⁻¹) est entièrement dissous : K₂SO₄ → 2 K⁺ + SO₄²⁻. Quel volume de solution faut-il préparer pour que [K⁺] = 0,10 mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,31 L"
+        },
+        {
+          "id": "b",
+          "text": "0,15 L",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,076 L"
+        },
+        {
+          "id": "d",
+          "text": "0,043 L"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m = 2,66 × 1,0 = 2,66 g et n = 2,66 / 174 ≈ 1,53 × 10⁻² mol de K₂SO₄, soit 3,06 × 10⁻² mol de K⁺. V = 3,06 × 10⁻² / 0,10 ≈ 0,31 L. Oublier le coefficient 2 donne 0,15 L ; diviser par 2 au lieu de multiplier donne 0,076 L ; diviser le volume du cristal par ρ donne 0,043 L.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ballon de 1,20 L à 25 °C (V_M = 24 L·mol⁻¹) contient un mélange de dihydrogène et de dioxyde de carbone, sans réaction, pesant 1,36 g. Quelle quantité de dioxyde de carbone, en mol, renferme-t-il ? (H = 1 ; C = 12 ; O = 16 g·mol⁻¹)",
+      "answerKey": {
+        "value": 0.03,
+        "tolerance": 0.0005,
+        "unit": "mol"
+      },
+      "explanation": "n totale = 1,20 / 24 = 0,050 mol. Si y = n(CO₂) : 44y + 2(0,050 − y) = 1,36, soit 42y = 1,26 et y = 0,030 mol, soit 0,03 mol de CO₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour diluer 10 fois une solution, un élève verse 100 mL d'eau sur 10,0 mL de solution mère, au lieu de compléter à 100 mL. Quel volume de solution mère doit-il encore ajouter au mélange pour que le facteur de dilution soit exactement 10 ? (volumes additifs)",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0 mL"
+        },
+        {
+          "id": "b",
+          "text": "1,1 mL"
+        },
+        {
+          "id": "c",
+          "text": "10,0 mL"
+        },
+        {
+          "id": "d",
+          "text": "11,0 mL"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On ajoute x mL : la solution mère occupe 10,0 + x sur un total de 110 + x. On veut 110 + x = 10 × (10,0 + x), d'où 9 x = 10 et x ≈ 1,1 mL. Répondre 1,0 mL oublie que l'ajout augmente aussi le volume total ; 11,0 mL est le volume total de mère pour 110 mL, dont 10,0 mL sont déjà versés.",
+      "difficulty": 3
+    }
+  ]
+}

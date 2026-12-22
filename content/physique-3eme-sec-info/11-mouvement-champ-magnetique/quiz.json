@@ -1,0 +1,198 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvement dans un champ magnétique",
+  "questions": [
+    {
+      "prompt": "Sur un oscilloscope sans balayage, on approche du spot le pôle nord d'un aimant droit : le spot monte. On présente ensuite le pôle sud, au même endroit et de la même façon. Que fait le spot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il monte encore, comme avec le pôle nord",
+          "misconceptionTag": "phys.lor.sens-b-sans-effet"
+        },
+        {
+          "id": "b",
+          "text": "Il descend, à l'opposé du premier cas"
+        },
+        {
+          "id": "c",
+          "text": "Il reste au centre de l'écran"
+        },
+        {
+          "id": "d",
+          "text": "Il se déplace horizontalement",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Changer de pôle inverse le sens de B⃗ au niveau du faisceau, sans changer la vitesse ni la charge des électrons : la force magnétique s'inverse, le spot descend. Les deux pôles agissent, et la force reste perpendiculaire à B⃗.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces particules subit une force magnétique dans un champ magnétique uniforme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un ion He²⁺ immobile",
+          "misconceptionTag": "phys.lor.champ-agit-sur-charge-au-repos"
+        },
+        {
+          "id": "b",
+          "text": "Un électron allant parallèlement à B⃗",
+          "misconceptionTag": "phys.lor.champ-devie-vitesse-parallele"
+        },
+        {
+          "id": "c",
+          "text": "Un neutron traversant perpendiculairement à B⃗"
+        },
+        {
+          "id": "d",
+          "text": "Un ion Cl⁻ traversant à 30° de B⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut trois conditions réunies : une particule chargée, en mouvement, dont la vitesse n'est pas parallèle à B⃗. L'ion immobile a une vitesse nulle, l'électron parallèle au champ a sin α = 0 et le neutron n'a pas de charge. L'ion Cl⁻ à 30° les remplit toutes : la force n'exige pas que v⃗ soit perpendiculaire à B⃗.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un électron se déplace vers la gauche dans un champ uniforme perpendiculaire à sa vitesse ; la force magnétique est dirigée vers le haut de la page. Quel est le sens de B⃗ ?\n<svg viewBox=\"0 0 340 175\"><title>Un électron se déplace vers la gauche et subit une force dirigée vers le haut</title><text x=\"170\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">électron</text><circle cx=\"200\" cy=\"100\" r=\"6\" fill=\"#0f172a\"/><text x=\"214\" y=\"106\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><line x1=\"200\" y1=\"100\" x2=\"117\" y2=\"100\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"110,100 119,96 119,104\" fill=\"#1d4ed8\"/><text x=\"100\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text><line x1=\"200\" y1=\"100\" x2=\"200\" y2=\"42\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"200,35 204.1,44 195.9,44\" fill=\"#c2410c\"/><text x=\"214\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><line x1=\"60\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"180\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B : perpendiculaire à v et à F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entrant dans la page"
+        },
+        {
+          "id": "b",
+          "text": "Sortant de la page",
+          "misconceptionTag": "phys.lor.pouce-sur-v-charge-negative"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut de la page",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        },
+        {
+          "id": "d",
+          "text": "Vers la gauche",
+          "misconceptionTag": "phys.lor.force-selon-v-ou-b"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La charge est négative : q v⃗ est dirigé vers la droite. Pouce vers la droite, majeur vers le haut (la force) : l'index, donc B⃗, pointe vers le fond de la page. B⃗ ne peut ni être parallèle à F⃗ (la force est perpendiculaire au champ), ni parallèle à v⃗ (la force serait nulle).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un proton de vitesse 8,0·10⁵ m·s⁻¹ traverse un champ de 0,25 T et subit une force magnétique de 1,6·10⁻¹⁴ N. Quel est l'angle aigu entre v⃗ et B⃗, en degrés ? (e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "F = |q| v B sin α, donc sin α = F / (e v B) = 1,6·10⁻¹⁴ / (1,6·10⁻¹⁹ × 8,0·10⁵ × 0,25) = 1,6·10⁻¹⁴ / 3,2·10⁻¹⁴ = 0,50. L'angle aigu vaut 30°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton décrit un cercle dans un champ magnétique uniforme perpendiculaire à sa vitesse (poids négligé). Qu'est-ce qui reste constant au cours du mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vecteur vitesse v⃗",
+          "misconceptionTag": "phys.lor.vecteur-confondu-avec-valeur"
+        },
+        {
+          "id": "b",
+          "text": "Le vecteur accélération a⃗",
+          "misconceptionTag": "phys.lor.vecteur-confondu-avec-valeur"
+        },
+        {
+          "id": "c",
+          "text": "La direction de la force F⃗",
+          "misconceptionTag": "phys.lor.vecteur-confondu-avec-valeur"
+        },
+        {
+          "id": "d",
+          "text": "La valeur de la force F⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v garde la même valeur, donc F = e v B aussi. Mais v⃗ (tangent au cercle), a⃗ et F⃗ (dirigés vers le centre) changent de direction à chaque instant : la direction de F⃗ n'est pas fixe, et les vecteurs v⃗ et a⃗ ne sont pas constants.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une ampoule à bobines de Helmholtz, un courant I = 1,2 A donne aux électrons un cercle de rayon 6,0 cm. La vitesse des électrons ne change pas. Quel courant donne un rayon de 4,0 cm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80 A",
+          "misconceptionTag": "phys.lor.rayon-proportionnel-a-b"
+        },
+        {
+          "id": "b",
+          "text": "1,8 A"
+        },
+        {
+          "id": "c",
+          "text": "2,7 A"
+        },
+        {
+          "id": "d",
+          "text": "3,2 A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B est proportionnel à I, et R = m v / (|q| B) est inversement proportionnel à B : le produit R × I reste constant. I = 1,2 × 6,0 / 4,0 = 1,8 A. Un rayon plus petit demande un champ plus fort, donc un courant plus grand, mais pas n'importe lequel : 1,5 fois plus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un cyclotron, à quel endroit et par quoi la valeur de la vitesse des ions est-elle augmentée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre les deux dees, par le champ électrique"
+        },
+        {
+          "id": "b",
+          "text": "Dans les dees, par le champ magnétique",
+          "misconceptionTag": "phys.lor.force-augmente-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Entre les deux dees, par le champ magnétique",
+          "misconceptionTag": "phys.lor.force-augmente-vitesse"
+        },
+        {
+          "id": "d",
+          "text": "Dans les dees, par le champ électrique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tension alternative crée un champ électrique entre les deux dees : c'est là, et seulement là, que les ions gagnent de la vitesse. Dans les dees règne le champ magnétique, qui courbe la trajectoire sans changer la valeur de la vitesse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un tube à déflexion magnétique, un courant I = +0,30 A dans les bobines donne une petite déflexion de 1,2 cm vers le haut. On impose I = −0,45 A. Où est le spot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 0,80 cm vers le bas"
+        },
+        {
+          "id": "b",
+          "text": "À 0,80 cm vers le haut"
+        },
+        {
+          "id": "c",
+          "text": "À 1,8 cm vers le bas"
+        },
+        {
+          "id": "d",
+          "text": "À 1,8 cm vers le haut",
+          "misconceptionTag": "phys.lor.sens-b-sans-effet"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La déflexion est proportionnelle à I, signe compris : le rapport des courants vaut −0,45 / 0,30 = −1,5. La déflexion vaut 1,2 × 1,5 = 1,8 cm, de l'autre côté (vers le bas). Une déflexion de 0,80 cm supposerait D inversement proportionnelle à I.",
+      "difficulty": 2
+    }
+  ]
+}

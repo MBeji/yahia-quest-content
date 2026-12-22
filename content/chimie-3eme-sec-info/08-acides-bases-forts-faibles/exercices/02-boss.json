@@ -1,0 +1,139 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'enquêteur des flacons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide méthanoïque HCO₂H, acide faible, a C = 10⁻² mol·L⁻¹ et un pH de 2,9 à 25 °C. Combien de fois les molécules HCO₂H restantes sont-elles plus nombreuses que les ions HCO₂⁻ ? Donnée : 10^(0,1) = 1,25.",
+      "answerKey": {
+        "value": 7,
+        "tolerance": 0.1
+      },
+      "explanation": "[HCO₂⁻] = [H₃O⁺] = 10^(0,1) × 10⁻³ = 1,25 × 10⁻³ mol·L⁻¹. [HCO₂H] = 10⁻² − 1,25 × 10⁻³ = 8,75 × 10⁻³ mol·L⁻¹. Le rapport est 8,75 / 1,25 = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici un relevé à 25 °C. Ligne 1 : HNO₃, 10⁻⁴ mol·L⁻¹, pH 4. Ligne 2 : HF, 10⁻³ mol·L⁻¹, pH 3. Ligne 3 : NaOH, 10⁻² mol·L⁻¹, pH 12. Ligne 4 : C₂H₅NH₂, 10⁻³ mol·L⁻¹, pH 10,7. Quelle ligne contredit la force du soluté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À la ligne 2, [H₃O⁺] = 10⁻³ mol·L⁻¹ = C : ce serait une ionisation totale, alors que HF est un acide faible. Les autres lignes sont cohérentes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le flacon P contient de l'acide bromhydrique HBr à 10⁻⁵ mol·L⁻¹ (pH 5) ; le flacon Q, de l'acide éthanoïque à 10⁻² mol·L⁻¹ (pH 3,4). Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P est plus riche en H₃O⁺ que Q, car HBr est fort",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
+        },
+        {
+          "id": "b",
+          "text": "Q contient l'acide le plus fort, au vu des pH",
+          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
+        },
+        {
+          "id": "c",
+          "text": "Q est plus riche en H₃O⁺, malgré un acide faible"
+        },
+        {
+          "id": "d",
+          "text": "P contient un acide faible, car il est dilué",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le pH de Q est plus petit : Q est plus riche en ions H₃O⁺. Pourtant son acide est faible ; il est simplement 1000 fois plus concentré que HBr.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Quatre flacons sans étiquette contiennent, chacun à 10⁻³ mol·L⁻¹, l'un des solutés suivants. Associer chaque pH mesuré à 25 °C (valeurs d'exercice) au soluté.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "pH = 3"
+        },
+        {
+          "id": "l2",
+          "text": "pH = 3,9"
+        },
+        {
+          "id": "l3",
+          "text": "pH = 10,1"
+        },
+        {
+          "id": "l4",
+          "text": "pH = 11"
+        },
+        {
+          "id": "r1",
+          "text": "Ammoniac NH₃"
+        },
+        {
+          "id": "r2",
+          "text": "Acide chlorhydrique HCl"
+        },
+        {
+          "id": "r3",
+          "text": "Potasse KOH"
+        },
+        {
+          "id": "r4",
+          "text": "Acide éthanoïque CH₃CO₂H"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "À 10⁻³ mol·L⁻¹, un acide fort donne pH 3 (HCl) et un acide faible un pH plus grand (3,9). Une base forte donne pH 11 (KOH) et une base faible un pH plus petit (10,1).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 4,0 mg de soude NaOH (M = 40 g·mol⁻¹) pour obtenir 100 mL d'une solution S. On prélève 10 mL de S et on complète à 1,0 L. Quel est le pH de la solution finale à 25 °C ?",
+      "answerKey": {
+        "value": 9,
+        "tolerance": 0.05
+      },
+      "explanation": "n = 4,0 × 10⁻³ / 40 = 10⁻⁴ mol, donc C = 10⁻³ mol·L⁻¹. Dilution d'un facteur 1000 / 10 = 100 : C' = 10⁻⁵ mol·L⁻¹. Base forte : pH = 14 − 5 = 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 30 mg d'une monobase B (M = 150 g·mol⁻¹) pour obtenir 100 mL de solution, de pH 10,3 à 25 °C. Par combien faudrait-il multiplier [OH⁻] pour obtenir la valeur qu'aurait une base forte ? Donnée : 10^(0,7) = 5.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1
+      },
+      "explanation": "C = 0,030 / (150 × 0,100) = 2 × 10⁻³ mol·L⁻¹. [H₃O⁺] = 10^(0,7) × 10⁻¹¹ = 5 × 10⁻¹¹ mol·L⁻¹, donc [OH⁻] = 2 × 10⁻⁴ mol·L⁻¹. Une base forte aurait [OH⁻] = C : il faut multiplier par 10.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -179,12 +179,12 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-3eme-sec-sciences-exp`) | ✅ validée R-7 | 14/14 | — pas d'examen national | — |
-| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 12/12 (01–09 publiés le 2026-12-22 ; 10–12 non publiés) | — pas d'examen national | publier 10–12 |
-| chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 6/15 (ch.01-06) | — pas d'examen national | écrire les ch.07-15 (campagne en cours) ; réponses imprimées fausses listées au §6 de la fiche |
-| chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 🟡 7/12 | — pas d'examen national | écrire les ch. 08-12 ; réponses imprimées fausses listées au §6 de la fiche |
-| physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 6/13 (ch.01–06, non publiés) | — pas d'examen national | publier 01–06 ; écrire les ch.07–13 (campagne en cours) ; p.277 du manuel = doublon de p.276 |
-| physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 9/16 (ch.01-09) | — pas d'examen national | publier les ch.01-09 en production ; écrire les ch.10-16 (campagne en cours) |
-| physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 9/13 | — pas d'examen national | écrire la matière (4 chapitres) |
+| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 (publiés le 2026-12-22) | — pas d'examen national | — |
+| chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 9/15 (ch.01-09) | — pas d'examen national | écrire les ch.10-15 (campagne en cours) ; réponses imprimées fausses listées au §6 de la fiche |
+| chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
+| physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 9/13 (ch.01–09, non publiés) | — pas d'examen national | publier 01–09 ; écrire les ch.10–13 (campagne en cours) ; p.277 du manuel = doublon de p.276 |
+| physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 15/16 (ch.01-15) | — pas d'examen national | publier les ch.01-15 en production ; écrire le ch.16 (campagne en cours) |
+| physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 13/13 | — pas d'examen national | — |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |

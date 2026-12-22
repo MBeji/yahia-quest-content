@@ -1,0 +1,207 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvement dans un champ électrique",
+  "questions": [
+    {
+      "prompt": "La figure montre une cuve à deux plaques parallèles sous tension. Quel point est au même potentiel que M ?\n<svg viewBox=\"0 0 340 180\"><title>Cuve vue de dessus avec deux plaques parallèles (P) et (N) verticales sur le dessin, et cinq points M, R, S, T et W</title><rect x=\"60\" y=\"30\" width=\"220\" height=\"140\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"1\"/><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"280\" y1=\"30\" x2=\"280\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"5\"/><text x=\"60\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(P)</text><text x=\"280\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(N)</text><circle cx=\"140\" cy=\"65\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"150\" y=\"69\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><circle cx=\"200\" cy=\"65\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"210\" y=\"69\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><circle cx=\"200\" cy=\"135\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"210\" y=\"139\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><circle cx=\"140\" cy=\"140\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"150\" y=\"144\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><circle cx=\"105\" cy=\"110\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"115\" y=\"114\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">W</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point R"
+        },
+        {
+          "id": "b",
+          "text": "Le point S"
+        },
+        {
+          "id": "c",
+          "text": "Le point T"
+        },
+        {
+          "id": "d",
+          "text": "Le point W"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les équipotentielles sont des plans parallèles aux plaques, donc ici des droites verticales : T est à la même distance de (P) que M. R, S et W sont à d'autres distances des plaques.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un ion est lancé entre deux plaques dans le sens contraire au champ. On constate que sa vitesse augmente. Que peut-on dire de sa charge (poids négligé) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est positive"
+        },
+        {
+          "id": "b",
+          "text": "Elle est nulle"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut rien dire sans sa masse",
+          "misconceptionTag": "phys.elec.force-electrique-depend-de-la-masse"
+        },
+        {
+          "id": "d",
+          "text": "Elle est négative"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sa vitesse augmente : la force a le sens de sa vitesse, donc le sens contraire à E⃗. Comme F⃗ = qE⃗, cela impose q < 0. La masse change la valeur de l'accélération, pas son sens ; une charge nulle ne subirait aucune force.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pourquoi l'air est-il pompé hors du tube d'un oscilloscope ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour que le poids des électrons disparaisse"
+        },
+        {
+          "id": "b",
+          "text": "Pour que les électrons ne heurtent pas des molécules de gaz"
+        },
+        {
+          "id": "c",
+          "text": "Pour que le champ entre les plaques devienne uniforme"
+        },
+        {
+          "id": "d",
+          "text": "Pour que la cathode émette des électrons sans être chauffée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Des chocs avec les molécules d'un gaz dévieraient et freineraient les électrons avant l'écran. Le vide n'agit ni sur le poids ni sur la forme du champ, et la cathode doit toujours être chauffée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une charge q = −2,0·10⁻⁷ C va d'un point A à un point B. La force électrique fournit alors un travail W = +4,8·10⁻⁶ J. Que vaut la tension V_A − V_B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−24 V"
+        },
+        {
+          "id": "b",
+          "text": "−0,042 V"
+        },
+        {
+          "id": "c",
+          "text": "−9,6·10⁻¹³ V"
+        },
+        {
+          "id": "d",
+          "text": "+24 V",
+          "misconceptionTag": "phys.chel.ddp-signe-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De W = q (V_A − V_B) on tire V_A − V_B = W / q = 4,8·10⁻⁶ / (−2,0·10⁻⁷) = −24 V. Le signe de q compte, et la tension s'obtient par une division, W par q.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un canon à électrons a trois anodes, aux tensions 300 V, 600 V et 900 V par rapport à la cathode. On porte la première à 450 V sans toucher aux autres. Que devient la vitesse des électrons à la sortie de la troisième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle augmente d'environ 22 %",
+          "misconceptionTag": "phys.elec.canon-anodes-intermediaires"
+        },
+        {
+          "id": "b",
+          "text": "Elle augmente d'environ 8 %",
+          "misconceptionTag": "phys.elec.canon-anodes-intermediaires"
+        },
+        {
+          "id": "c",
+          "text": "Elle garde la même valeur qu'avant"
+        },
+        {
+          "id": "d",
+          "text": "Elle diminue, le deuxième intervalle n'ayant plus que 150 V",
+          "misconceptionTag": "phys.elec.canon-anodes-intermediaires"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Des électrons émis sans vitesse sortent avec v = √(2eU/m), où U est la tension entre la cathode et la dernière anode : 900 V dans les deux réglages. Seule la vitesse au passage de la première anode change.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton est lancé de O, obliquement vers le bas, entre une plaque négative en haut et une plaque positive en bas. Il ne touche aucune plaque. Quelle courbe suit-il ?\n<svg viewBox=\"0 0 340 200\"><title>Proton lancé obliquement depuis O entre une plaque négative en haut et une plaque positive en bas ; quatre trajectoires numérotées 1 à 4</title><line x1=\"50\" y1=\"20\" x2=\"300\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"50\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"5\"/><text x=\"36\" y=\"25\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"36\" y=\"195\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><polyline points=\"60,95 65,97.8 70,100.4 75,102.9 80,105.1 85,107.2 90,109.2 95,110.9 100,112.5 105,113.9 110,115.1 115,116.2 120,117 125,117.7 130,118.3 135,118.6 140,118.8 145,118.8 150,118.6 155,118.3 160,117.7 165,117 170,116.2 175,115.1 180,113.9 185,112.5 190,110.9 195,109.2 200,107.2 205,105.1 210,102.9 215,100.4 220,97.8 225,95 230,92 235,88.8 240,85.5 245,82 250,78.3 255,74.5 260,70.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"271\" y=\"74.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"60,95 65,98 70,101.2 75,104.6 80,108.1 85,111.9 90,115.9 95,120.1 100,124.5 105,129.1 110,133.9 115,138.9 120,144 125,149.4 130,155 135,160.8 140,166.8 145,173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"156\" y=\"177\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><polyline points=\"60,95 198,174.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"209\" y=\"178.7\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><polyline points=\"60,95 65,97.8 70,100.4 75,102.9 80,105.1 85,107.2 90,109.2 95,110.9 100,112.5 105,113.9 110,115.1 115,116.2 120,117 125,117.7 130,118.3 135,118.6 140,118.8 142.5,118.8 260,118.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"271\" y=\"122.8\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><circle cx=\"60\" cy=\"95\" r=\"4\" fill=\"#0f172a\"/><text x=\"62\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><line x1=\"20\" y1=\"72\" x2=\"48.1\" y2=\"88.1\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><polygon points=\"55,92.1 46.4,91.1 49.8,85.2\" fill=\"#0f172a\"/><text x=\"42\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><line x1=\"60\" y1=\"95\" x2=\"180\" y2=\"95\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La courbe 1"
+        },
+        {
+          "id": "b",
+          "text": "La courbe 2",
+          "misconceptionTag": "phys.chel.sens-champ-potentiels-croissants"
+        },
+        {
+          "id": "c",
+          "text": "La courbe 3"
+        },
+        {
+          "id": "d",
+          "text": "La courbe 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le champ va de la plaque positive (en bas) vers la plaque négative (en haut) : la force sur le proton est vers le haut. Il descend d'abord, ralentit verticalement, puis remonte : arc de parabole 1. La courbe 2 supposerait une force vers le bas, la 3 aucune force, la 4 une force qui cesserait d'agir une fois le proton revenu à l'horizontale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton part du repos entre deux plaques sous la tension U. On double la distance entre les plaques sans changer U. Qu'arrive-t-il au proton arrivant sur la seconde plaque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accélération inchangée, vitesse multipliée par √2"
+        },
+        {
+          "id": "b",
+          "text": "Accélération et vitesse toutes deux divisées par 2",
+          "misconceptionTag": "phys.elec.sortie-depend-de-la-distance"
+        },
+        {
+          "id": "c",
+          "text": "Accélération divisée par 2, vitesse divisée par √2",
+          "misconceptionTag": "phys.elec.sortie-depend-de-la-distance"
+        },
+        {
+          "id": "d",
+          "text": "Accélération divisée par 2, vitesse inchangée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = U / d est divisé par 2, donc a = eE / m aussi. Mais v² = 2 a d : a est divisée par 2 et d multipliée par 2, leur produit ne change pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un oscilloscope, une tension U = +12 V déplace le spot de Y = +1,5 cm. Quelle tension le place à Y = −2,5 cm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−20 V"
+        },
+        {
+          "id": "b",
+          "text": "−13 V",
+          "misconceptionTag": "phys.elec.deflexion-non-proportionnelle"
+        },
+        {
+          "id": "c",
+          "text": "−7,2 V",
+          "misconceptionTag": "phys.elec.deflexion-non-proportionnelle"
+        },
+        {
+          "id": "d",
+          "text": "+20 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La déflexion est proportionnelle à la tension, signe compris : U = 12 × (−2,5 / 1,5) = −20 V.",
+      "difficulty": 2
+    }
+  ]
+}

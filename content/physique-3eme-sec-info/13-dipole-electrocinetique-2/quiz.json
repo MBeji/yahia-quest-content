@@ -1,0 +1,204 @@
+{
+  "title": "Test de compréhension ⭐ : Dipôles électrocinétiques (2)",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La figure donne la caractéristique d’un générateur. Que vaut sa résistance interne R0, en ohms ?\n<svg viewBox=\"0 0 340 196\"><title>Caractéristique U = f(I) d’un générateur : droite de (0 A ; 9,0 V) à (1,5 A ; 0 V)</title><line x1=\"112.5\" y1=\"160\" x2=\"112.5\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"175\" y1=\"160\" x2=\"175\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"237.5\" y1=\"160\" x2=\"237.5\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"122.5\" x2=\"300\" y2=\"122.5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"85\" x2=\"300\" y2=\"85\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"47.5\" x2=\"300\" y2=\"47.5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"160\" x2=\"310\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"316,160 308,163.6 308,156.4\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"160\" x2=\"50\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,17 53.6,25 46.4,25\" fill=\"#0f172a\"/><line x1=\"112.5\" y1=\"157\" x2=\"112.5\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"112.5\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,5</text><line x1=\"175\" y1=\"157\" x2=\"175\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"175\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,0</text><line x1=\"237.5\" y1=\"157\" x2=\"237.5\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"237.5\" y=\"175\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,5</text><line x1=\"47\" y1=\"122.5\" x2=\"53\" y2=\"122.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"126.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,0</text><line x1=\"47\" y1=\"85\" x2=\"53\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"89\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6,0</text><line x1=\"47\" y1=\"47.5\" x2=\"53\" y2=\"47.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"51.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9,0</text><text x=\"42\" y=\"174\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"314\" y=\"188\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (A)</text><text x=\"58\" y=\"22\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U (V)</text><polyline points=\"50,47.5 237.5,160\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"47.5\" r=\"3.8\" fill=\"#0f172a\"/><circle cx=\"237.5\" cy=\"160\" r=\"3.8\" fill=\"#0f172a\"/></svg>",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "Ω"
+      },
+      "explanation": "La droite coupe l’axe des tensions à E0 = 9,0 V et l’axe des courants à I0 = 1,5 A. R0 = E0 / I0 = 9,0 / 1,5 = 6,0 Ω, soit 6 Ω.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un panneau a pour modèle de Norton I0 = 0,60 A et G0 = 0,050 S. Quelle est la f.é.m. E0 de son modèle de Thévenin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,030 V",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "b",
+          "text": "0,083 V",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "c",
+          "text": "12 V"
+        },
+        {
+          "id": "d",
+          "text": "20 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "R0 = 1 / G0 = 20 Ω, puis E0 = R0 · I0 = 20 × 0,60 = 12 V. 20 est la résistance R0 ; 0,030 multiplie I0 par la conductance au lieu de diviser, et 0,083 divise la conductance par I0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pile (f.é.m. 4,5 V, résistance interne 1,5 Ω) alimente un résistor de 30 Ω. Quelle tension mesure-t-on aux bornes de la pile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,21 V",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        },
+        {
+          "id": "b",
+          "text": "4,3 V"
+        },
+        {
+          "id": "c",
+          "text": "4,5 V",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "4,7 V",
+          "misconceptionTag": "phys.gen.loi-generateur-signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I = E / (r + Ru) = 4,5 / 31,5 = 0,143 A, donc U = Ru · I = 30 × 0,143 ≈ 4,3 V. 4,5 V ne vaudrait qu’à vide ; 4,7 V ajoute r·I ; 0,21 V est la tension perdue dans la pile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois piles identiques (1,5 V ; 0,40 Ω) sont associées en série, borne + à borne −. Quelle est l’intensité de court-circuit de l’ensemble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,3 A",
+          "misconceptionTag": "phys.gen.fem-association-mal-composee"
+        },
+        {
+          "id": "b",
+          "text": "3,8 A"
+        },
+        {
+          "id": "c",
+          "text": "11 A",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
+        },
+        {
+          "id": "d",
+          "text": "34 A",
+          "misconceptionTag": "phys.gen.association-resistances-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En série, E = 3 × 1,5 = 4,5 V et r = 3 × 0,40 = 1,2 Ω, donc I0 = 4,5 / 1,2 ≈ 3,8 A. 11 A garde une seule résistance interne, 34 A les met en dérivation, 1,3 A garde une seule f.é.m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une alimentation stabilisée est réglée sur 10 V et 0,40 A. Avec laquelle de ces charges maintient-elle 10 V à ses bornes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un résistor de 6,0 Ω",
+          "misconceptionTag": "phys.gen.alim-regime-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "Un résistor de 12 Ω",
+          "misconceptionTag": "phys.gen.alim-regime-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "Un résistor de 20 Ω",
+          "misconceptionTag": "phys.gen.alim-regime-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "Un résistor de 40 Ω"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La résistance limite est U0 / I0 = 10 / 0,40 = 25 Ω. Seule une charge plus grande que 25 Ω laisse la tension à 10 V : avec 40 Ω, I = 0,25 A. Les trois autres demanderaient plus de 0,40 A : le courant est alors limité et la tension chute.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La portion de circuit de la figure alimente une charge entre A et B. Comment mesurer directement la f.é.m. E0 de son modèle de Thévenin ?\n<svg viewBox=\"0 0 360 176\"><title>Source de 10 V, résistors R1 en série et R2 en dérivation, charge Ru entre A et B</title><line x1=\"85\" y1=\"45\" x2=\"270\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"45\" x2=\"85\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"85\" cy=\"97\" r=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"83\" x2=\"85\" y2=\"111\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"104\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><text x=\"104\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"66\" y=\"101\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10 V</text><rect x=\"111\" y=\"37\" width=\"42\" height=\"16\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"132\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R₁</text><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"172\" y=\"76\" width=\"16\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"193\" y=\"101\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R₂</text><circle cx=\"180\" cy=\"45\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"180\" cy=\"150\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"270\" y1=\"45\" x2=\"310\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"310\" y1=\"45\" x2=\"310\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"310\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"302\" y=\"76\" width=\"16\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"322\" y=\"101\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Rᵤ</text><circle cx=\"270\" cy=\"45\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"270\" cy=\"150\" r=\"3.6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"270\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"270\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Brancher un voltmètre aux bornes de la source de 10 V",
+          "misconceptionTag": "phys.gen.fem-thevenin-source-recopiee"
+        },
+        {
+          "id": "b",
+          "text": "Laisser Ru branché et brancher un voltmètre à ses bornes",
+          "misconceptionTag": "phys.gen.charge-comptee-dans-modele"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer Ru par un ampèremètre entre A et B",
+          "misconceptionTag": "phys.gen.vide-court-circuit-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Débrancher Ru et brancher un voltmètre entre A et B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E0 est la tension à vide : on enlève la charge et on mesure entre A et B. Avec Ru, on lit une tension plus faible ; la source seule donne sa propre f.é.m. ; un ampèremètre mesure le courant de court-circuit, pas une tension.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux résistors sont en dérivation, avec R1 = 3·R2. Quelle fraction du courant total traverse R1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1/3",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        },
+        {
+          "id": "c",
+          "text": "1/2",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        },
+        {
+          "id": "d",
+          "text": "3/4",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "I1 / I = R2 / (R1 + R2) = R2 / (4 R2) = 1/4. Le résistor trois fois plus résistant reçoit trois fois moins de courant que l’autre. 3/4 est la part de R2, 1/3 le rapport R2/R1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lampe est alimentée par un générateur de modèle (E0 = 6,0 V ; R0 = 20 Ω). Laquelle de ces droites est la droite de charge ?\n<svg viewBox=\"0 0 340 206\"><title>Quatre droites D1 à D4 dans un repère U en fonction de I</title><line x1=\"126.7\" y1=\"170\" x2=\"126.7\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"203.3\" y1=\"170\" x2=\"203.3\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"280\" y1=\"170\" x2=\"280\" y2=\"35\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"138.8\" x2=\"280\" y2=\"138.8\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"107.7\" x2=\"280\" y2=\"107.7\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"76.5\" x2=\"280\" y2=\"76.5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"45.4\" x2=\"280\" y2=\"45.4\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"170\" x2=\"290\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"296,170 288,173.6 288,166.4\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,17 53.6,25 46.4,25\" fill=\"#0f172a\"/><line x1=\"126.7\" y1=\"167\" x2=\"126.7\" y2=\"173\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"126.7\" y=\"185\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,10</text><line x1=\"203.3\" y1=\"167\" x2=\"203.3\" y2=\"173\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"203.3\" y=\"185\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,20</text><line x1=\"280\" y1=\"167\" x2=\"280\" y2=\"173\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"280\" y=\"185\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,30</text><line x1=\"47\" y1=\"138.8\" x2=\"53\" y2=\"138.8\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"142.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"47\" y1=\"107.7\" x2=\"53\" y2=\"107.7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"111.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"47\" y1=\"76.5\" x2=\"53\" y2=\"76.5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"80.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><line x1=\"47\" y1=\"45.4\" x2=\"53\" y2=\"45.4\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"43\" y=\"49.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><text x=\"42\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"294\" y=\"198\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (A)</text><text x=\"58\" y=\"22\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U (V)</text><polyline points=\"50,107.7 280,45.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"288\" y=\"49.4\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₁</text><polyline points=\"50,107.7 280,107.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"288\" y=\"111.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₂</text><polyline points=\"50,107.7 280,170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"258.9\" y=\"156.7\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₃</text><polyline points=\"50,170 280,76.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"288\" y=\"80.5\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₄</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite D1",
+          "misconceptionTag": "phys.gen.loi-generateur-signe"
+        },
+        {
+          "id": "b",
+          "text": "La droite D2",
+          "misconceptionTag": "phys.gen.resistance-interne-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "La droite D3"
+        },
+        {
+          "id": "d",
+          "text": "La droite D4",
+          "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite de charge est U = 6,0 − 20·I : elle part de 6,0 V et descend jusqu’à I = E0/R0 = 0,30 A. D3 est la seule à le faire ; D1 monte (signe inversé), D2 oublie R0, D4 est la droite d’un résistor, qui passe par l’origine.",
+      "difficulty": 2
+    }
+  ]
+}
