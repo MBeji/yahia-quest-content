@@ -1,0 +1,151 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des vecteurs B",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Sur la figure, chacun des deux aimants crée seul en M un champ de 8,0 mT. Quelle est la valeur du champ total en M ?\n<svg viewBox=\"0 0 340 220\"><title>Point M sur l'axe de deux aimants : A1 horizontal à gauche, pôle nord vers M ; A2 en bas à gauche, pôle sud vers M ; les deux axes font 50 degrés</title><rect x=\"40\" y=\"56\" width=\"50\" height=\"28\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"90\" y=\"56\" width=\"50\" height=\"28\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"65\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"115\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><line x1=\"230\" y1=\"70\" x2=\"152.9\" y2=\"161.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"70\" x2=\"300\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><g transform=\"rotate(-50 152.9 161.9)\"><rect x=\"112.9\" y=\"148.9\" width=\"40\" height=\"26\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"152.9\" y=\"148.9\" width=\"40\" height=\"26\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></g><text x=\"140\" y=\"182.2\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><text x=\"165.7\" y=\"151.6\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><path d=\"M200 70 A30 30 0 0 0 210.7 93\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"184\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">50°</text><circle cx=\"230\" cy=\"70\" r=\"4\" fill=\"#c2410c\"/><text x=\"234\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"90\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A1</text><text x=\"194.9\" y=\"193.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,8 mT"
+        },
+        {
+          "id": "b",
+          "text": "11,3 mT"
+        },
+        {
+          "id": "c",
+          "text": "14,5 mT",
+          "misconceptionTag": "phys.mag.sens-b-autour-aimant-inverse"
+        },
+        {
+          "id": "d",
+          "text": "16,0 mT",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B⃗1 s'éloigne du pôle N de A1 : vers la droite. B⃗2 va vers le pôle S de A2 : vers le bas à gauche. L'angle entre ces vecteurs est 180° − 50° = 130°, donc B = 2 × 8,0 × cos 65° ≈ 6,8 mT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En un point, deux aimants créent des champs de même valeur, l'un vers l'est, l'autre vers le nord. On retourne le second aimant bout pour bout, au même endroit. Que devient le champ total ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il devient nul : les deux champs se compensent"
+        },
+        {
+          "id": "b",
+          "text": "Il tourne de 180° en gardant la même valeur"
+        },
+        {
+          "id": "c",
+          "text": "Il tourne de 90° en gardant la même valeur"
+        },
+        {
+          "id": "d",
+          "text": "Il garde sa direction mais sa valeur diminue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Retourner le second aimant inverse seulement B⃗2, qui pointe vers le sud. La somme passe du nord-est au sud-est : un quart de tour, avec la même valeur, puisque les champs restent perpendiculaires et de même valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux lieux A et B ont un champ terrestre de même valeur, avec Î = 30° en A et Î = 65° en B. La composante horizontale en B vaut combien de fois celle de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "× 0,49"
+        },
+        {
+          "id": "b",
+          "text": "× 1,00",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        },
+        {
+          "id": "c",
+          "text": "× 1,81",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        },
+        {
+          "id": "d",
+          "text": "× 3,71",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "BH = B cos Î. À valeur B égale, le rapport est cos 65° / cos 30° = 0,423 / 0,866 ≈ 0,49. Plus l'inclinaison est forte, plus B⃗ plonge et plus sa composante horizontale est faible.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une mesure donne en un lieu une composante verticale BV = 42 µT, et l'inclinaison vaut Î = 55°. Que vaut la composante horizontale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 µT",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        },
+        {
+          "id": "b",
+          "text": "29 µT"
+        },
+        {
+          "id": "c",
+          "text": "51 µT",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        },
+        {
+          "id": "d",
+          "text": "60 µT",
+          "misconceptionTag": "phys.mag.composantes-terrestres-mal-placees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "BV = BH tan Î, donc BH = BV / tan Î = 42 / 1,428 ≈ 29 µT. La valeur 51 µT serait celle du champ total, BV / sin Î.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boussole est déviée de 50° vers l'est par un aimant A placé avec son champ perpendiculaire à B⃗H. Un second aimant B, ajouté sur le même axe, crée un champ opposé : la déviation tombe à 20° vers l'est. BH = 20 µT. Quelle valeur, en µT à 0,1 près, a le champ de B ?",
+      "answerKey": {
+        "value": 16.6,
+        "tolerance": 0.2,
+        "unit": "µT"
+      },
+      "explanation": "Le champ transversal net vaut BH tan α. Avec A seul : 20 × tan 50° = 23,84 µT. Avec A et B : 20 × tan 20° = 7,28 µT. B est opposé à A, donc son champ vaut 23,84 − 7,28 ≈ 16,6 µT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Vue de dessus, l'aiguille d'une boussole dévie de 35° vers l'ouest quand on pose un aimant droit à l'est de la boussole, son axe suivant est-ouest. Le champ de l'aimant au niveau de l'aiguille vaut 21 µT. Quel pôle de l'aimant est tourné vers la boussole, et que vaut BH en ce lieu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pôle sud, et 30 µT",
+          "misconceptionTag": "phys.mag.sens-b-autour-aimant-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le pôle nord, et 15 µT",
+          "misconceptionTag": "phys.mag.boussole-rapport-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Le pôle sud, et 15 µT"
+        },
+        {
+          "id": "d",
+          "text": "Le pôle nord, et 30 µT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'aiguille dévie vers l'ouest : B⃗a est dirigé vers l'ouest. L'aimant est à l'est, donc son champ s'éloigne de lui, ce qui signale un pôle nord face à la boussole. B⃗a est perpendiculaire à B⃗H : tan 35° = Ba / BH, donc BH = 21 / 0,700 ≈ 30 µT. La valeur 15 µT vient du rapport inversé.",
+      "difficulty": 3
+    }
+  ]
+}

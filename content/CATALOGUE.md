@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**121 subjects · 1203 chapters · 6430 exercises · 6 themes · 0 stub(s)**
+**121 subjects · 1209 chapters · 6454 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -64,7 +64,7 @@
 | `math-2eme` | الرياضيات | 2eme-base | ar | 9 | 49 | 9 |
 | `eveil-scientifique-2eme` | الإيقاظ العلمي | 2eme-base | ar | 10 | 50 | 10 |
 | `education-islamique-2eme` | التربية الإسلامية | 2eme-base | ar | 8 | 40 | 8 |
-| `chimie-2eme-sec-info` | Chimie | 2eme-sec-info | fr | 3 | 12 | 3 |
+| `chimie-2eme-sec-info` | Chimie | 2eme-sec-info | fr | 6 | 24 | 6 |
 | `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 5 | 15 | 5 |
 | `chimie-2eme-sec-sciences` | Chimie | 2eme-sec-sciences | fr | 18 | 72 | 18 |
 | `math-3eme` | الرياضيات | 3eme-base | ar | 8 | 48 | 8 |
@@ -72,7 +72,7 @@
 | `arabic-3eme` | اللغة العربية | 3eme-base | ar | 8 | 40 | 8 |
 | `education-islamique-3eme` | التربية الإسلامية | 3eme-base | ar | 8 | 40 | 8 |
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
-| `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 3 | 12 | 3 |
+| `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 6 | 24 | 6 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 3 | 12 | 3 |
 | `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 6 | 24 | 6 |
 | `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 4 | 16 | 4 |

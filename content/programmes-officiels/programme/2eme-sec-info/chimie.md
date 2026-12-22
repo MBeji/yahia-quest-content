@@ -1539,6 +1539,9 @@ célibataire ; électrons externes ; nombre total de doublets ; formule brute.
 - p.55 : NO « a été utilisé comme matière de base à la fabrication d'engrais azotés » — affirmation
   approximative (NO est un intermédiaire de la synthèse de l'acide nitrique) ; à ne pas reprendre comme
   fait.
+- p.51 (texte et légende de la photo) : l'hélium servirait à gonfler « les montgolfières » ; une montgolfière
+  vole à l'air chaud, c'est un ballon à gaz ou un dirigeable qui se gonfle à l'hélium. À ne pas reprendre
+  (relevé à l'écriture du ch.04, 2026-12-22).
 
 ### Incertitudes
 

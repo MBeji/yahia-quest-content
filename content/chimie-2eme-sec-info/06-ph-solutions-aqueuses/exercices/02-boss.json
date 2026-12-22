@@ -1,0 +1,148 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des bandelettes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes d'une mesure avec un pH-mètre qui n'est pas encore étalonné.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rincer la sonde, puis utiliser des solutions de pH 9 et 4 avec le deuxième bouton"
+        },
+        {
+          "id": "b",
+          "text": "Rincer la sonde, puis la plonger dans la solution inconnue"
+        },
+        {
+          "id": "c",
+          "text": "Plonger la sonde dans une solution de pH 7 et régler le premier bouton"
+        },
+        {
+          "id": "d",
+          "text": "Lire le pH de la solution inconnue"
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "a", "b", "d"]
+      },
+      "explanation": "On commence l'étalonnage par la solution de pH 7 (premier bouton), on le poursuit avec d'autres solutions de pH connu (deuxième bouton), puis seulement on mesure la solution inconnue et on lit.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute de l'eau à chacune de ces solutions, dont voici les pH à 25 °C : 1,8 ; 7,0 ; 12,3 ; 5,6 ; 8,1 ; 3,0 ; 6,4. Pour combien d'entre elles le pH augmente-t-il ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Seules les solutions acides, de pH inférieur à 7, voient leur pH augmenter : 1,8 ; 5,6 ; 3,0 et 6,4, soit 4. Le pH 7,0 ne change pas, ceux de 12,3 et 8,1 diminuent.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Chaque flèche va du pH d'une solution avant ajout d'eau à son pH après, à 25 °C. Cocher toutes les flèches qui peuvent représenter une dilution.<svg viewBox=\"0 0 340 196\"><title>Axe de pH de 0 à 14 avec quatre flèches numérotées, chacune allant du pH avant au pH après ajout d'eau</title><path d=\"M20 164 H320\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 156 V172 M170 24 V172 M320 156 V172\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><g stroke=\"#0f6e56\" stroke-width=\"3\" fill=\"none\"><path d=\"M84.3 40 H118\"/><path d=\"M148.6 72 H183\"/><path d=\"M212.9 104 H247\"/><path d=\"M277.1 136 H243\"/></g><g fill=\"#0f6e56\"><circle cx=\"84.3\" cy=\"40\" r=\"4\"/><path d=\"M116 34 L127 40 L116 46 Z\"/><circle cx=\"148.6\" cy=\"72\" r=\"4\"/><path d=\"M181 66 L192 72 L181 78 Z\"/><circle cx=\"212.9\" cy=\"104\" r=\"4\"/><path d=\"M245 98 L256 104 L245 110 Z\"/><circle cx=\"277.1\" cy=\"136\" r=\"4\"/><path d=\"M245 130 L234 136 L245 142 Z\"/></g><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"84\" y=\"30\">3</text><text x=\"127\" y=\"30\">5</text><text x=\"149\" y=\"62\">6</text><text x=\"192\" y=\"62\">8</text><text x=\"213\" y=\"94\">9</text><text x=\"256\" y=\"94\">11</text><text x=\"277\" y=\"126\">12</text><text x=\"234\" y=\"126\">10</text><text x=\"56\" y=\"45\">(1)</text><text x=\"120\" y=\"77\">(2)</text><text x=\"185\" y=\"109\">(3)</text><text x=\"305\" y=\"141\">(4)</text><text x=\"20\" y=\"188\">0</text><text x=\"170\" y=\"188\">7</text><text x=\"320\" y=\"188\">14</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La flèche (1)"
+        },
+        {
+          "id": "b",
+          "text": "La flèche (2)"
+        },
+        {
+          "id": "c",
+          "text": "La flèche (3)"
+        },
+        {
+          "id": "d",
+          "text": "La flèche (4)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d"]
+      },
+      "explanation": "La flèche (1) va de 3 à 5 : un acide dilué voit son pH monter sous 7. La flèche (4) va de 12 à 10 : une base diluée voit son pH descendre au-dessus de 7. La (2) franchit 7, et la (3) fait monter le pH d'une base.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ajoute de l'eau, plusieurs fois de suite, à une même solution. À 25 °C, on note dans l'ordre : 2,4 ; 2,9 ; 2,1 ; 3,5. Un seul relevé est faux. Lequel faut-il refaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le premier, pH 2,4"
+        },
+        {
+          "id": "b",
+          "text": "Le deuxième, pH 2,9"
+        },
+        {
+          "id": "c",
+          "text": "Le troisième, pH 2,1"
+        },
+        {
+          "id": "d",
+          "text": "Le quatrième, pH 3,5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La solution est acide : chaque ajout d'eau doit faire augmenter son pH. Or 2,1 est inférieur aux deux valeurs notées avant lui. Sans ce relevé, la suite 2,4 ; 2,9 ; 3,5 augmente bien : c'est 2,1 qu'il faut refaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un vinaigre est testé à 25 °C : le papier pH indique environ 3 et le pH-mètre 2,9. Après un petit ajout d'eau, le papier indique toujours environ 3, mais le pH-mètre affiche 3,2. Comment l'expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pH n'a pas varié, car le papier est le plus fiable des deux",
+          "misconceptionTag": "phys.chim.papier-ph-trop-precis"
+        },
+        {
+          "id": "b",
+          "text": "La variation est trop petite pour la précision du papier pH"
+        },
+        {
+          "id": "c",
+          "text": "L'eau ajoutée a rendu la solution davantage acide que le vinaigre",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Le pH-mètre n'est pas fait pour mesurer les solutions acides"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dilution a bien fait augmenter le pH, de 2,9 à 3,2. Cet écart de 0,3 est plus petit que la précision du papier, 0,5 ou 1 unité : sa teinte ne permet pas de le voir.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux solutions basiques ont, à 25 °C, des pH de 11,5 (flacon M) et 10,2 (flacon N). On veut qu'elles aient le même pH en n'ajoutant que de l'eau, dans un seul flacon. Comment faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter de l'eau dans M, jusqu'à lire 10,2"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter de l'eau dans N, jusqu'à lire 11,5",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter de l'eau dans M, jusqu'à lire 7,0"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter de l'eau dans N, jusqu'à lire 7,0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dilution d'une solution basique fait diminuer son pH. Il faut donc diluer celle qui a le plus grand pH, M, jusqu'à ce que son pH descende à 10,2.",
+      "difficulty": 3
+    }
+  ]
+}
