@@ -1,0 +1,137 @@
+{
+  "title": "Test de compréhension ⭐ : Des atomes aux molécules",
+  "questions": [
+    {
+      "prompt": "Pourquoi les atomes des gaz rares sont-ils très peu réactifs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leurs atomes sont unis deux à deux par un doublet liant"
+        },
+        {
+          "id": "b",
+          "text": "Leur couche externe porte 8 électrons, chez l'hélium aussi",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        },
+        {
+          "id": "c",
+          "text": "Leur couche externe est saturée, à 2 ou à 8 électrons"
+        },
+        {
+          "id": "d",
+          "text": "Leur couche externe ne porte plus aucun électron externe",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La stabilité des gaz rares vient de leur couche externe saturée : un duet pour l'hélium, un octet pour le néon et l'argon. L'hélium n'a que 2 électrons, et ces gaz sont monoatomiques : leurs atomes ne sont pas liés entre eux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Qu'est-ce qu'un doublet liant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux électrons externes mis en commun par deux atomes"
+        },
+        {
+          "id": "b",
+          "text": "Deux électrons externes qui restent sur un seul atome"
+        },
+        {
+          "id": "c",
+          "text": "Un seul électron externe mis en commun par deux atomes",
+          "misconceptionTag": "phys.edif.electrons-comptes-comme-doublets"
+        },
+        {
+          "id": "d",
+          "text": "Deux électrons internes mis en commun par deux atomes",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un doublet est une paire d'électrons de la couche externe ; il est liant lorsqu'il est partagé par deux atomes. La paire qui reste sur un seul atome est un doublet non liant, et les couches internes ne participent pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien de doublets faut-il répartir pour représenter la molécule de méthane CH₄ ? (H : Z = 1 ; C : Z = 6)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 doublets"
+        },
+        {
+          "id": "b",
+          "text": "4 doublets"
+        },
+        {
+          "id": "c",
+          "text": "5 doublets",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "8 doublets",
+          "misconceptionTag": "phys.edif.electrons-comptes-comme-doublets"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le carbone, (K)²(L)⁴, apporte 4 électrons externes et les quatre hydrogènes 4 : nₜ = 8, soit 8 / 2 = 4 doublets. Compter les 6 électrons du carbone donne 5, et répondre 8 confond électrons et doublets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la phosphine PH₃, un élève propose le dessin ci-dessous. Que manque-t-il ? (H : Z = 1 ; P : Z = 15) <svg viewBox=\"0 0 180 130\"><title>Représentation proposée</title><path d=\"M51 45 L74 45 M106 45 L129 45 M90 61 L90 84\" stroke=\"#0f172a\" stroke-width=\"2.4\" fill=\"none\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"35\" y=\"52\" text-anchor=\"middle\">H</text><text x=\"90\" y=\"52\" text-anchor=\"middle\">P</text><text x=\"145\" y=\"52\" text-anchor=\"middle\">H</text><text x=\"90\" y=\"107\" text-anchor=\"middle\">H</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un doublet non liant sur chaque atome d'hydrogène",
+          "misconceptionTag": "phys.edif.hydrogene-octet"
+        },
+        {
+          "id": "b",
+          "text": "Rien, car les trois hydrogènes sont déjà bien reliés",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        },
+        {
+          "id": "c",
+          "text": "Une liaison entre deux des atomes d'hydrogène",
+          "misconceptionTag": "phys.edif.hydrogene-octet"
+        },
+        {
+          "id": "d",
+          "text": "Un doublet non liant sur l'atome de phosphore"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "nₜ = 5 + 3 × 1 = 8, donc 4 doublets. Le dessin n'en montre que 3 : le quatrième reste sur le phosphore, qui atteint ainsi 8 électrons. Chaque hydrogène a déjà son duet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une molécule réunit au total 13 électrons externes. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque atome y vérifie l'octet, comme dans toute molécule",
+          "misconceptionTag": "phys.edif.octet-toujours-verifie"
+        },
+        {
+          "id": "b",
+          "text": "Un au moins de ses électrons externes reste célibataire"
+        },
+        {
+          "id": "c",
+          "text": "On ajoute un électron pour obtenir exactement 7 doublets",
+          "misconceptionTag": "phys.edif.octet-toujours-verifie"
+        },
+        {
+          "id": "d",
+          "text": "On en retire un pour n'avoir que des doublets à répartir",
+          "misconceptionTag": "phys.edif.octet-toujours-verifie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "13 est impair : les électrons ne peuvent pas tous être groupés par paires, un au moins reste seul, et l'atome qui le porte est entouré d'un nombre impair d'électrons. Ajouter ou retirer un électron reviendrait à changer d'espèce chimique.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "title": "⭐ Exercice : premières mesures de pH",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque objet à ce à quoi il sert lors d'une mesure de pH.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Baguette de verre"
+        },
+        {
+          "id": "l2",
+          "text": "Gamme témoin"
+        },
+        {
+          "id": "l3",
+          "text": "Sonde"
+        },
+        {
+          "id": "l4",
+          "text": "Thermomètre"
+        },
+        {
+          "id": "r1",
+          "text": "Comparer la teinte prise par le papier"
+        },
+        {
+          "id": "r2",
+          "text": "Être plongée dans la solution étudiée"
+        },
+        {
+          "id": "r3",
+          "text": "Connaître la température pour régler l'appareil"
+        },
+        {
+          "id": "r4",
+          "text": "Déposer une goutte sur le papier"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r4"],
+          ["l2", "r1"],
+          ["l3", "r2"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "La baguette de verre dépose la goutte ; la gamme témoin sert à comparer la teinte ; la sonde du pH-mètre est plongée dans la solution ; le thermomètre donne la température sur laquelle on règle le pH-mètre.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Les valeurs suivantes ont été mesurées à 25 °C. Cocher toutes les solutions basiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Solution de pH 8,9"
+        },
+        {
+          "id": "b",
+          "text": "Solution de pH 6,8"
+        },
+        {
+          "id": "c",
+          "text": "Solution de pH 12,1"
+        },
+        {
+          "id": "d",
+          "text": "Solution de pH 7,0"
+        },
+        {
+          "id": "e",
+          "text": "Solution de pH 3,3"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "À 25 °C, une solution basique a un pH supérieur à 7 : 8,9 et 12,1. Les valeurs 6,8 et 3,3 sont acides, et 7,0 est neutre.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Avant et après chaque utilisation, avec quel liquide rince-t-on la sonde d'un pH-mètre ?",
+      "answerKey": {
+        "text": "eau distillée"
+      },
+      "acceptedAnswers": [
+        "de l'eau distillée",
+        "à l'eau distillée",
+        "avec de l'eau distillée",
+        "eau distillé",
+        "l'eau distillée",
+        "avec l'eau distillée"
+      ],
+      "explanation": "On utilise une eau débarrassée des substances dissoutes par distillation : elle emporte les gouttes de la solution précédente sans apporter d'autre soluté.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici les pH de six solutions, mesurés à 25 °C : 5,4 ; 7,0 ; 9,8 ; 2,1 ; 7,6 ; 6,2. Combien de ces solutions sont acides ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Une solution est acide à 25 °C si son pH est inférieur à 7 : 5,4, 2,1 et 6,2. Il y en a donc 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur cet axe, quel repère peut représenter une eau savonneuse, mesurée à 25 °C ?<svg viewBox=\"0 0 340 90\"><title>Axe de pH de 0 à 14 portant quatre repères R, S, T et U</title><path d=\"M20 50 H320\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 42 V58 M170 42 V58 M320 42 V58\" stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"/><g fill=\"#0f6e56\"><circle cx=\"55\" cy=\"50\" r=\"5\"/><circle cx=\"127.1\" cy=\"50\" r=\"5\"/><circle cx=\"170\" cy=\"50\" r=\"5\"/><circle cx=\"255.7\" cy=\"50\" r=\"5\"/></g><g font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"55\" y=\"32\">R</text><text x=\"127\" y=\"32\">S</text><text x=\"170\" y=\"32\">T</text><text x=\"256\" y=\"32\">U</text><text x=\"20\" y=\"78\">0</text><text x=\"170\" y=\"78\">7</text><text x=\"320\" y=\"78\">14</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le repère R",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Le repère S",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Le repère T"
+        },
+        {
+          "id": "d",
+          "text": "Le repère U"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une eau savonneuse est une solution basique : son pH est supérieur à 7, donc à droite du repère 7. Seul U s'y trouve ; T est au niveau de la neutralité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange un peu de vinaigre avec beaucoup d'eau. À 25 °C, qu'observe-t-on par rapport au vinaigre de départ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution reste acide et son pH a diminué",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        },
+        {
+          "id": "b",
+          "text": "La solution reste acide et son pH a augmenté"
+        },
+        {
+          "id": "c",
+          "text": "La solution devient basique et son pH dépasse 7",
+          "misconceptionTag": "phys.ph.dilution-franchit-7"
+        },
+        {
+          "id": "d",
+          "text": "La solution reste acide et son pH n'a pas varié"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est la dilution d'une solution acide : son pH augmente tout en restant inférieur à 7. La solution obtenue est encore acide.",
+      "difficulty": 2
+    }
+  ]
+}

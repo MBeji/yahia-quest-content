@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les enquêtes de Lewis",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Cocher tous les cas où l'atome ou l'ion cité est entouré d'exactement 8 électrons externes, électrons de liaison compris.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un atome de chlore isolé"
+        },
+        {
+          "id": "b",
+          "text": "L'ion chlorure Cl⁻"
+        },
+        {
+          "id": "c",
+          "text": "Le soufre dans la molécule H₂S"
+        },
+        {
+          "id": "d",
+          "text": "Un hydrogène dans la molécule H₂S"
+        },
+        {
+          "id": "e",
+          "text": "Un chlore lié à 3 atomes F, avec 2 doublets non liants"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c"]
+      },
+      "explanation": "Cl⁻ a gagné un électron : 7 + 1 = 8. Dans H₂S, le soufre touche 2 liaisons et garde 2 doublets non liants, soit 8, tandis que chaque hydrogène n'a que 2 électrons. Le chlore isolé en a 7, et celui qui forme 3 liaisons en a 3 × 2 + 2 × 2 = 10 : il dépasse l'octet.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une molécule YCl₄, où Y est lié aux quatre chlores par des liaisons simples, compte 16 doublets. L'atome Y occupe trois couches et ne porte aucun doublet non liant. Quel est son nombre de charge Z ? (Cl : Z = 17)",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "16 doublets représentent nₜ = 32 électrons externes. Les quatre chlores en apportent 4 × 7 = 28, donc Y en apporte 4. Avec trois couches, sa formule est (K)²(L)⁸(M)⁴ et Z = 14, le silicium.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le phosgène COCl₂ a le carbone au centre, lié à l'oxygène et aux deux chlores. Tous les atomes vérifient l'octet. Combien de doublets non liants la molécule compte-t-elle ? (C : Z = 6 ; O : Z = 8 ; Cl : Z = 17)",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "nₜ = 4 + 6 + 2 × 7 = 24, soit 12 doublets. Pour que le carbone ait 8 électrons avec trois voisins, il faut une liaison double C=O : 4 doublets liants. Il reste 12 − 4 = 8 non liants, 2 sur O et 3 sur chaque Cl ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La formule C₂H₆O correspond à deux enchaînements : CH₃–CH₂–O–H et CH₃–O–CH₃ (CH₃ : un carbone lié à trois H ; CH₂ : à deux H). Quelle affirmation est exacte ? (H : Z = 1 ; C : Z = 6 ; O : Z = 8)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le second compte un doublet de plus, son O étant au centre"
+        },
+        {
+          "id": "b",
+          "text": "Tous deux ont 10 doublets, dont 2 non liants portés par O"
+        },
+        {
+          "id": "c",
+          "text": "Tous deux ont 20 doublets à répartir entre leurs atomes",
+          "misconceptionTag": "phys.edif.electrons-comptes-comme-doublets"
+        },
+        {
+          "id": "d",
+          "text": "Seul le second a des doublets non liants sur l'oxygène",
+          "misconceptionTag": "phys.edif.doublets-non-liants-oublies"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux ont les mêmes atomes, donc nₜ = 2 × 4 + 6 × 1 + 6 = 20, soit 10 doublets. Chacun compte 8 liaisons simples, et les 2 doublets restants vont sur l'oxygène. Déplacer l'oxygène change l'enchaînement, pas le total.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La molécule HNO, où H est lié à l'azote, peut-elle vérifier le duet et l'octet ? (H : Z = 1 ; N : Z = 7 ; O : Z = 8)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : comme NO, elle garde un électron célibataire sur N"
+        },
+        {
+          "id": "b",
+          "text": "Oui : avec N–O simple et trois doublets non liants sur O",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        },
+        {
+          "id": "c",
+          "text": "Oui : avec N=O double et un doublet non liant sur N"
+        },
+        {
+          "id": "d",
+          "text": "Oui : avec N≡O triple et un doublet non liant sur O",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "nₜ = 1 + 5 + 6 = 12, nombre pair : 6 doublets. Avec H–N=O, un doublet non liant sur N et deux sur O, l'azote et l'oxygène ont chacun 8 électrons ✓. Avec N–O simple, l'azote n'aurait que 6 électrons, même en recevant le sixième doublet ; avec N≡O, le dessin ne compterait que 5 doublets.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans SF₆, le soufre est lié à six atomes de fluor par des liaisons simples, et chaque fluor vérifie l'octet. Que peut-on en dire ? (F : Z = 9 ; S : Z = 16)",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 doublets non liants, et S entouré de 12 électrons"
+        },
+        {
+          "id": "b",
+          "text": "18 doublets non liants, et S entouré de 6 électrons",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "24 doublets non liants, et S entouré de 12 électrons"
+        },
+        {
+          "id": "d",
+          "text": "16 doublets non liants, et S entouré de 8 électrons",
+          "misconceptionTag": "phys.edif.octet-toujours-verifie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "nₜ = 6 + 6 × 7 = 48, soit 24 doublets : 6 liants et 24 − 6 = 18 non liants, 3 sur chaque fluor. Le soufre touche 6 liaisons, soit 12 électrons : il fait exception à la règle de l'octet, comme le phosphore de PCl₅.",
+      "difficulty": 3
+    }
+  ]
+}

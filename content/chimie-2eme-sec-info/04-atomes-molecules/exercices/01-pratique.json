@@ -1,0 +1,158 @@
+{
+  "title": "⭐ Exercice : premiers doublets",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Parmi ces formules électroniques d'atomes, lesquelles sont celles d'un gaz rare ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)²"
+        },
+        {
+          "id": "b",
+          "text": "(K)²(L)²"
+        },
+        {
+          "id": "c",
+          "text": "(K)²(L)⁸"
+        },
+        {
+          "id": "d",
+          "text": "(K)²(L)⁷"
+        },
+        {
+          "id": "e",
+          "text": "(K)²(L)⁸(M)⁸"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Un gaz rare a une couche externe saturée : (K)² est l'hélium (duet), (K)²(L)⁸ le néon et (K)²(L)⁸(M)⁸ l'argon (octets). Avec 2 électrons sur L ou 7 sur L, la couche externe n'est pas saturée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dit que le néon est un gaz monoatomique. Que signifie ce mot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chacun de ses atomes porte un seul électron externe",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "Il est formé d'atomes isolés, non liés entre eux"
+        },
+        {
+          "id": "c",
+          "text": "Ses atomes sont unis deux à deux par une liaison"
+        },
+        {
+          "id": "d",
+          "text": "Le noyau de chacun de ses atomes a un seul proton"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Monoatomique veut dire qu'une « molécule » de ce gaz est constituée d'un seul atome. Le néon, (K)²(L)⁸, porte 8 électrons externes et 10 protons : son octet explique qu'il reste isolé.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque expression à sa description.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Doublet liant"
+        },
+        {
+          "id": "l2",
+          "text": "Doublet non liant"
+        },
+        {
+          "id": "l3",
+          "text": "Duet"
+        },
+        {
+          "id": "l4",
+          "text": "Électron célibataire"
+        },
+        {
+          "id": "r1",
+          "text": "Une paire partagée entre deux atomes"
+        },
+        {
+          "id": "r2",
+          "text": "Une paire qui reste sur un seul atome"
+        },
+        {
+          "id": "r3",
+          "text": "Une couche externe saturée à 2 électrons"
+        },
+        {
+          "id": "r4",
+          "text": "Un électron externe qui reste sans partenaire"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Le doublet liant est partagé, le doublet non liant appartient à un seul atome. Le duet désigne les 2 électrons d'une couche externe saturée, comme celle de l'hélium, et un électron célibataire n'est apparié à aucun autre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'atome de béryllium (Z = 4) a pour formule (K)²(L)². Que tend-il à faire pour devenir plus stable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perdre ses 2 électrons externes et garder un duet sur K"
+        },
+        {
+          "id": "b",
+          "text": "Gagner 6 électrons pour porter un octet sur la couche L",
+          "misconceptionTag": "phys.edif.gaz-rare-pas-le-plus-proche"
+        },
+        {
+          "id": "c",
+          "text": "Perdre ses 4 électrons pour vider les deux couches",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "Gagner 2 électrons pour n'avoir que 4 électrons sur L"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le gaz rare le plus proche est l'hélium, (K)². En perdant les 2 électrons de la couche L, le béryllium donne Be²⁺ et imite l'hélium : il suit la règle du duet. Atteindre l'octet demanderait trois fois plus d'électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici la représentation de Lewis du trichlorure d'azote NCl₃. Combien de doublets non liants compte la molécule entière ? <svg viewBox=\"0 0 200 135\"><title>Le trichlorure d'azote</title><path d=\"M56 50 L84 50 M116 50 L144 50 M100 66 L100 89 M33 33 L47 33 M23 57 L23 43 M47 67 L33 67 M93 33 L107 33 M153 33 L167 33 M177 43 L177 57 M167 67 L153 67 M83 112 L83 98 M107 122 L93 122 M117 98 L117 112\" stroke=\"#0f172a\" stroke-width=\"2.4\" fill=\"none\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"40\" y=\"57\" text-anchor=\"middle\">Cl</text><text x=\"100\" y=\"57\" text-anchor=\"middle\">N</text><text x=\"160\" y=\"57\" text-anchor=\"middle\">Cl</text><text x=\"100\" y=\"112\" text-anchor=\"middle\">Cl</text></g></svg>",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Chaque chlore porte 3 doublets non liants, soit 3 × 3 = 9, et l'azote en porte 1 : 9 + 1 = 10. Les 3 traits entre l'azote et les chlores sont des doublets liants.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calculer le nombre total nₜ d'électrons externes de la molécule d'acide hypochloreux HOCl. (H : Z = 1 ; O : Z = 8 ; Cl : Z = 17)",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "L'hydrogène apporte 1 électron externe, l'oxygène, (K)²(L)⁶, 6 et le chlore, (K)²(L)⁸(M)⁷, 7 : nₜ = 1 + 6 + 7 = 14. Les électrons des couches internes ne comptent pas.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "title": "⭐⭐ Révision (type examen) : mesurer, classer, diluer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "À 25 °C, ranger ces quatre liquides du plus petit pH au plus grand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La même solution d'acide chlorhydrique après deux ajouts d'eau successifs"
+        },
+        {
+          "id": "b",
+          "text": "De l'eau distillée"
+        },
+        {
+          "id": "c",
+          "text": "Une solution d'acide chlorhydrique de pH 2"
+        },
+        {
+          "id": "d",
+          "text": "La même solution d'acide chlorhydrique après un seul ajout d'eau"
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "d", "a", "b"]
+      },
+      "explanation": "Chaque ajout d'eau fait augmenter le pH de la solution acide : départ, puis un ajout, puis deux. Elle reste pourtant sous 7, pH de l'eau distillée à 25 °C, qui vient donc en dernier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le pH-mètre affiche 6,7 pour une solution à 60 °C. Un camarade dit : « 6,7 est inférieur à 7, donc elle est acide. » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a raison : une solution neutre affiche 7 à toute température",
+          "misconceptionTag": "phys.chim.neutre-toujours-ph-7"
+        },
+        {
+          "id": "b",
+          "text": "Il a raison : tout pH inférieur à 7 désigne un acide, même chauffé",
+          "misconceptionTag": "phys.chim.neutre-toujours-ph-7"
+        },
+        {
+          "id": "c",
+          "text": "Il a tort : le repère 7 est donné à 25 °C, pas à 60 °C"
+        },
+        {
+          "id": "d",
+          "text": "Il a tort : un pH inférieur à 7 désigne une solution basique",
+          "misconceptionTag": "phys.chim.ph-echelle-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le pH dépend de la température et le repère 7 est énoncé à 25 °C. À 60 °C, on ne peut pas comparer la valeur lue à 7 pour conclure.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le papier pH change de couleur selon le pH"
+        },
+        {
+          "id": "b",
+          "text": "Le pH-mètre doit être étalonné avant de servir"
+        },
+        {
+          "id": "c",
+          "text": "Le papier pH est plus précis que le pH-mètre"
+        },
+        {
+          "id": "d",
+          "text": "Le pH s'exprime en mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "La température réglée sur le pH-mètre est celle des solutions"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "Le papier change de teinte ; le pH-mètre s'étalonne avec des solutions de pH connu et sa température est réglée sur celle des solutions. En revanche, le papier est moins précis que le pH-mètre, et le pH n'a pas d'unité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec le même volume d'une lessive liquide basique, on prépare trois solutions en ajoutant de l'eau. À 25 °C, on mesure : X, pH 10,8 ; Y, pH 10,1 ; Z, pH 9,5. Laquelle a reçu le plus d'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution Z"
+        },
+        {
+          "id": "b",
+          "text": "La solution X",
+          "misconceptionTag": "phys.chim.dilution-basique-ph-monte"
+        },
+        {
+          "id": "c",
+          "text": "La solution Y"
+        },
+        {
+          "id": "d",
+          "text": "Elles en ont reçu autant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dilution d'une solution basique fait diminuer son pH. À volume de lessive égal, la solution qui a reçu le plus d'eau a le plus petit pH : Z, à 9,5.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Trois solutions sont diluées à 25 °C. Associer chaque évolution du pH à la solution qui la présente.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "De 3,1 à 3,9"
+        },
+        {
+          "id": "l2",
+          "text": "De 7,0 à 7,0"
+        },
+        {
+          "id": "l3",
+          "text": "De 11,6 à 10,8"
+        },
+        {
+          "id": "r1",
+          "text": "Solution de soude"
+        },
+        {
+          "id": "r2",
+          "text": "Solution d'acide chlorhydrique"
+        },
+        {
+          "id": "r3",
+          "text": "Solution de chlorure de sodium"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r3"],
+          ["l3", "r1"]
+        ]
+      },
+      "explanation": "La dilution fait monter le pH de l'acide chlorhydrique, laisse à 7 celui du chlorure de sodium, neutre, et fait descendre celui de la soude, basique.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Quand on ajoute de l'eau à une certaine solution, à 25 °C, son pH diminue. Quel est le caractère de cette solution ?",
+      "answerKey": {
+        "text": "basique"
+      },
+      "acceptedAnswers": [
+        "caractère basique",
+        "solution basique",
+        "une solution basique",
+        "une base",
+        "base",
+        "elle est basique",
+        "c'est une base",
+        "c'est une solution basique",
+        "la solution est basique"
+      ],
+      "expectedMistakes": [
+        {
+          "text": "acide",
+          "misconceptionTag": "phys.chim.dilution-acide-ph-baisse"
+        }
+      ],
+      "explanation": "La dilution fait augmenter le pH d'une solution acide et ne change pas celui d'une solution neutre. Une baisse signale donc le troisième cas : le pH était supérieur à 7 et le reste.",
+      "difficulty": 2
+    }
+  ]
+}

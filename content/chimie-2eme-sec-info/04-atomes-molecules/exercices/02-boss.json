@@ -1,0 +1,137 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le juge des structures",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Pour le méthanal CH₂O, un élève propose ce dessin. Quel défaut présente-t-il ? (H : Z = 1 ; C : Z = 6 ; O : Z = 8) <svg viewBox=\"0 0 180 130\"><title>Représentation proposée</title><path d=\"M46 45 L69 45 M101 45 L124 45 M85 61 L85 84 M133 28 L147 28 M157 38 L157 52 M147 62 L133 62\" stroke=\"#0f172a\" stroke-width=\"2.4\" fill=\"none\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"30\" y=\"52\" text-anchor=\"middle\">H</text><text x=\"85\" y=\"52\" text-anchor=\"middle\">C</text><text x=\"140\" y=\"52\" text-anchor=\"middle\">O</text><text x=\"85\" y=\"107\" text-anchor=\"middle\">H</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le total des doublets dessinés dépasse nₜ / 2"
+        },
+        {
+          "id": "b",
+          "text": "L'oxygène est entouré de plus de 8 électrons",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "Le carbone n'est entouré que de 6 électrons"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : les six doublets sont tous placés",
+          "misconceptionTag": "phys.edif.lewis-non-controle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "nₜ = 4 + 2 + 6 = 12, soit 6 doublets : le total est juste. L'oxygène a bien 8 électrons, mais le carbone ne touche que 3 traits, soit 6 électrons. Il faut déplacer un doublet non liant de O pour former une liaison double C=O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici la représentation de Lewis du diazène N₂H₂. Combien d'électrons entourent chaque atome d'azote ? <svg viewBox=\"0 0 200 110\"><title>Le diazène</title><path d=\"M43.3 66.1 L61.7 53.9 M91 41.5 L109 41.5 M91 48.5 L109 48.5 M138.3 53.9 L156.7 66.1 M68 28 L82 28 M118 28 L132 28\" stroke=\"#0f172a\" stroke-width=\"2.4\" fill=\"none\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"30\" y=\"82\" text-anchor=\"middle\">H</text><text x=\"75\" y=\"52\" text-anchor=\"middle\">N</text><text x=\"125\" y=\"52\" text-anchor=\"middle\">N</text><text x=\"170\" y=\"82\" text-anchor=\"middle\">H</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 électrons",
+          "misconceptionTag": "phys.edif.electrons-comptes-comme-doublets"
+        },
+        {
+          "id": "b",
+          "text": "8 électrons"
+        },
+        {
+          "id": "c",
+          "text": "10 électrons"
+        },
+        {
+          "id": "d",
+          "text": "5 électrons",
+          "misconceptionTag": "phys.edif.electrons-liaison-mal-comptes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque azote touche 1 liaison simple (2 électrons), 1 liaison double (4 électrons) et 1 doublet non liant (2) : 2 + 4 + 2 = 8. Les électrons partagés comptent en entier pour chacun des deux atomes liés.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le méthanol CH₄O a la représentation de Lewis ci-dessous. Cocher les affirmations exactes. <svg viewBox=\"0 0 220 160\"><title>Le méthanol</title><path d=\"M46 75 L69 75 M101 75 L124 75 M156 75 L179 75 M85 59 L85 41 M85 91 L85 109 M133 58 L147 58 M147 92 L133 92\" stroke=\"#0f172a\" stroke-width=\"2.4\" fill=\"none\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"30\" y=\"82\" text-anchor=\"middle\">H</text><text x=\"85\" y=\"82\" text-anchor=\"middle\">C</text><text x=\"140\" y=\"82\" text-anchor=\"middle\">O</text><text x=\"195\" y=\"82\" text-anchor=\"middle\">H</text><text x=\"85\" y=\"32\" text-anchor=\"middle\">H</text><text x=\"85\" y=\"132\" text-anchor=\"middle\">H</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La molécule compte 7 doublets en tout"
+        },
+        {
+          "id": "b",
+          "text": "Le carbone garde un doublet non liant"
+        },
+        {
+          "id": "c",
+          "text": "L'oxygène est entouré de 8 électrons"
+        },
+        {
+          "id": "d",
+          "text": "Chaque hydrogène est entouré de 8 électrons"
+        },
+        {
+          "id": "e",
+          "text": "La molécule compte 5 doublets liants"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Il y a 5 liaisons et 2 doublets non liants, soit 7 doublets, comme (4 + 4 + 6) / 2 = 7. L'oxygène touche 4 traits, donc 8 électrons. Les 4 traits du carbone sont tous des liaisons, et chaque hydrogène n'a que 2 électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans la molécule HCN, l'hydrogène est lié au carbone seulement, et le carbone et l'azote vérifient l'octet. Combien de doublets le carbone et l'azote doivent-ils mettre en commun entre eux ? (H : Z = 1 ; C : Z = 6 ; N : Z = 7)",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "nₜ = 1 + 4 + 5 = 10, soit 5 doublets, dont 1 pour la liaison C–H. Des 4 restants, le carbone doit en toucher 3 pour atteindre l'octet : ils sont partagés avec l'azote, et le dernier reste non liant sur N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La molécule XH₂ a la représentation ci-dessous, et l'atome X occupe trois couches électroniques. Quel est le nombre de charge Z de X ? <svg viewBox=\"0 0 180 130\"><title>La molécule XH₂</title><path d=\"M51 65 L74 65 M106 65 L129 65 M83 48 L97 48 M97 82 L83 82\" stroke=\"#0f172a\" stroke-width=\"2.4\" fill=\"none\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"35\" y=\"72\" text-anchor=\"middle\">H</text><text x=\"90\" y=\"72\" text-anchor=\"middle\">X</text><text x=\"145\" y=\"72\" text-anchor=\"middle\">H</text></g></svg>",
+      "answerKey": {
+        "value": 16
+      },
+      "explanation": "X a mis 2 électrons dans ses 2 liaisons et en garde 4 dans ses 2 doublets non liants : il a 6 électrons externes, sur la couche M. Sa formule est (K)²(L)⁸(M)⁶, donc Z = 2 + 8 + 6 = 16, le soufre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle description convient à la chloramine NH₂Cl, où les deux H et le Cl sont liés à l'azote ? (H : Z = 1 ; N : Z = 7 ; Cl : Z = 17)",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 doublets liants et 4 doublets non liants"
+        },
+        {
+          "id": "b",
+          "text": "3 doublets liants et 3 doublets non liants",
+          "misconceptionTag": "phys.edif.doublets-non-liants-oublies"
+        },
+        {
+          "id": "c",
+          "text": "6 doublets liants et 8 doublets non liants",
+          "misconceptionTag": "phys.edif.electrons-comptes-comme-doublets"
+        },
+        {
+          "id": "d",
+          "text": "4 doublets liants et 3 doublets non liants"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "nₜ = 5 + 2 × 1 + 7 = 14, soit 7 doublets. L'azote forme 3 liaisons et garde 1 doublet, le chlore en garde 3 : 3 liants et 1 + 3 = 4 non liants ✓. L'erreur classique est d'oublier le doublet de l'azote.",
+      "difficulty": 3
+    }
+  ]
+}
