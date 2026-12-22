@@ -194,7 +194,7 @@ Lecture des colonnes :
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ❌ à faire | missions d'examen |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | ❌ à faire | missions d'examen ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
-| mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#PRNUM) | sessions 2009-2014 non exploitées ; séries thématiques de la collection, sur demande |
+| mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 19 sujets 2015-2024 · 77 missions ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | sessions 2009-2014 non exploitées ; séries thématiques de la collection, sur demande |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
