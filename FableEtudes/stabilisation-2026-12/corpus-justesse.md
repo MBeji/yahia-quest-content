@@ -26,14 +26,11 @@ chaque fichier de constats). Rien à relire de C3c : ses constats sont dans `aud
 attendu : ~0,7 M jetons, ~10 $. **Puis le rang 3** : `sciences-vie-terre`, passe de **langue** ciblée (accords en arabe), pas un
 audit complet de justesse (§ 6). Les deux peuvent tenir dans une même session.
 
-**Session de rangement du hors programme (après la PR de C3c, avant ou après C3d — elle seule touche à l'organisation de
-`content/math/`)** : décision du propriétaire du 2026-12-19, « les chapitres hors programme, ne les supprime pas, mets-les dans une
-section optionnelle ». La liste question par question est au § 4 C3c (« Parties hors programme relevées ») et dans la clé
-`hors_programme` des constats ; `trigonometrie-9eme.json` pour le chapitre 09 (y ajouter `14/03-defi#7`). Ne pas lancer C3d sur
-`content/math/` pendant qu'une PR de rangement est ouverte.
+**Rangement du hors programme : fait le 2026-12-22** (décision du propriétaire du 2026-12-19 : rien supprimé, « une section
+optionnelle »). Le détail et ce qui reste en place sont au § 4, « Rangement ». Le chapitre 20 peut être audité.
 
 **État de production** : le sondage est publié (C2f : PR #1038, run 48976284202) ; C3a : PR #1095, publiée avec
-`subjects="math-3eme math-4eme arabic-1ere"` ; C3b : PR #1105 ; C3c : PR #1111, à publier avec `subjects="math"` (run noté au § 4).
+`subjects="math-3eme math-4eme arabic-1ere"` ; C3b : PR #1105, run 50531722257 ; C3c : PR #1111, run 50988689808 (2026-12-22).
 
 **Lancer un audit complet** : un chapitre = une consigne. `consigne.py` ne connaît que les lots du sondage ; pour la vague
 2, donner à l'auditeur opus le brief et la liste des chapitres (`python3 -I outils/aveugle.py <matière> <chapitre>`,
@@ -53,7 +50,7 @@ et de C3a (technique de soustraction en 3ᵉ-4ᵉ, degrés et classement des tri
 101808 illisible en session), trigonométrie et chapitres 05, 06 et 10 de 9ᵉ (hors programme déclarés), encadrement par
 les « quatre produits » (9ᵉ, chapitres 04 et 17), terminologie جذاء / التفكيك du manuel sur tout `math` 9ᵉ (C3b),
 repère « معيّن (O, I, J) » du manuel contre « معلّم متعامد ومتجانس » et graphie « طالس » contre « طاليس » (C3c). *Le périmètre est
-tranché* (2026-12-19 : hors programme gardé dans une section optionnelle) ; reste à faire le rangement (ci-dessus).
+tranché* (2026-12-19 : hors programme gardé dans une section optionnelle) ; rangement fait le 2026-12-22 (ci-dessus).
 
 **Pièges rencontrés**
 - *Quota* : les auditeurs opus consomment ~200 000 jetons par lot de 120 questions ; à la coupure
@@ -867,6 +864,22 @@ triple le taux du sondage (6,5 % contre 2,5 %) : l'échantillon avait tiré les 
 d'examen). Les P0 sont les mêmes familles qu'en C3a — **diagnostics de distracteurs** et **règles générales fausses prises à la
 lettre** — et un trou de cours propre à la 9ᵉ : la **statistique en classes** (cumulés, polygone, médiane graphique), que
 13 missions du concours testent et que le cours n'enseignait pas.
+
+### Rangement du hors programme (2026-12-22) — section optionnelle, rien supprimé, rien déplacé
+
+**Pourquoi marquer en place et ne pas déplacer.** L'identifiant d'un exercice et d'une question est calculé sur
+`matière/chapitre/exercice/rang` (`sql-builder.ts`), la publication efface ce qui n'est plus dans l'arbre, et les tentatives
+suivent en cascade (`ON DELETE CASCADE`). Déplacer la trigonométrie dans un chapitre neuf effacerait donc l'historique des élèves.
+
+- **Section optionnelle** : le domaine « خارج البرنامج الرسمي » devient « اختياري — خارج البرنامج الرسمي », affiché à part dans la page
+  de la matière — `math` 05, 06, 10, 11, 13 et `sciences-vie-terre` 02 à 06 ; leurs descriptions disent « فصل اختياري ».
+- **Parties mêlées à un chapitre du programme**, marquées « اختياري » dans le cours et le résumé : trigonométrie (`math/09`, cinq
+  sections ; rappels de `14`), vecteurs et translation dans le repère (`12`, trois sections), fonctions (`14`, résumé), critère
+  de 8, PPCM et division euclidienne (`15`), écriture scientifique (`16`), « quatre produits » (`17`) ; degrés (`math-4eme/15`) et
+  classement des triangles par les côtés (`math-4eme/16`).
+- **Laissé en place, non marqué** : les **questions** qui testent ces parties (listes `hors_programme` des constats). Elles comptent
+  dans le score de leur mission ; les dire optionnelles serait faux tant que le moteur ne sait pas les en sortir. L'hectomètre
+  (`math-4eme/08`) attend la lecture du manuel 102407.
 
 ### C3c (2026-12-19) — vague 2 : audit complet de `math` 9ᵉ, chapitres 11 à 19 — 0 clé fausse, 44 P0 et 65 P1 ; 105 corrigés, 4 reportés ; chapitre 20 non fait (budget) (PR #1111)
 
