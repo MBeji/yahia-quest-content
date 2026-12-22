@@ -67,14 +67,40 @@
       "difficulty": 1
     },
     {
+      "prompt": "Un mobile part de O et suit les lois horaires x = 3t et y = 4t (en m, t en s), t ≥ 0. On repère M sur sa trajectoire par son abscisse s comptée depuis O, dans le sens du mouvement. Quelle est la loi s(t) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "s = 3,5t"
+        },
+        {
+          "id": "b",
+          "text": "s = 5t"
+        },
+        {
+          "id": "c",
+          "text": "s = 7t",
+          "misconceptionTag": "phys.vec.norme-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "s = 25t",
+          "misconceptionTag": "phys.vec.racine-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La trajectoire est la droite y = 4x/3. s est la distance algébrique OM : s = √((3t)² + (4t)²) = 5t. On retrouve ds/dt = 5 m·s⁻¹ = √(3² + 4²), la valeur de la vitesse. 7t additionne les coordonnées, 25t oublie la racine, 3,5t en fait la moyenne.",
+      "difficulty": 1
+    },
+    {
       "type": "numeric",
-      "prompt": "Un mobile a pour vitesse v⃗ = 5 i⃗ + (3t² − 5) j⃗ (en m·s⁻¹). À t = 0, il passe par le point A(2 ; 3) (en m). Quelle est son ordonnée y, en m, à l'instant où son abscisse vaut 17 m ?",
+      "prompt": "Un mobile a pour vitesse v⃗ = 5 i⃗ + (3t² − 5) j⃗ (en m·s⁻¹). À t = 0, il passe par le point A(2 ; 3) (en m). Quelle est son ordonnée y, en m, à l'instant où son abscisse vaut 12 m ?",
       "answerKey": {
-        "value": 15,
-        "tolerance": 0.1,
+        "value": 1,
+        "tolerance": 0.05,
         "unit": "m"
       },
-      "explanation": "Primitives : x = 5t + C et y = t³ − 5t + C' ; le point A à t = 0 donne x = 5t + 2 et y = t³ − 5t + 3. x = 17 donne t = 3 s, puis y = 27 − 15 + 3 = 15 m.",
+      "explanation": "Primitives : x = 5t + C et y = t³ − 5t + C' ; le point A à t = 0 donne x = 5t + 2 et y = t³ − 5t + 3. x = 12 donne t = 2 s, puis y = 8 − 10 + 3 = 1 m.",
       "difficulty": 2
     },
     {
@@ -98,7 +124,7 @@
         },
         {
           "id": "b",
-          "text": "Virage de rayon 50 m à 15 m·s⁻¹ constants"
+          "text": "Virage de rayon 200 m à 30 m·s⁻¹ constants"
         },
         {
           "id": "c",
@@ -117,7 +143,7 @@
           "a"
         ]
       },
-      "explanation": "Ligne droite : a = |a_t| = 5,5 m·s⁻². Virage à 15 m·s⁻¹ : a = 225/50 = 4,5. Virage à 10 m·s⁻¹ : a_t = 3 et a_n = 4, donc a = 5,0. Virage à 20 m·s⁻¹ : a = 400/100 = 4,0. La plus grande vitesse ne donne pas la plus grande accélération.",
+      "explanation": "Ligne droite : a = |a_t| = 5,5 m·s⁻². Virage à 30 m·s⁻¹ : a = 900/200 = 4,5. Virage à 10 m·s⁻¹ : a_t = 3 et a_n = 4, donc a = 5,0. Virage à 20 m·s⁻¹ : a = 400/100 = 4,0. La plus grande vitesse ne donne pas la plus grande accélération.",
       "difficulty": 2
     },
     {
@@ -130,47 +156,22 @@
         },
         {
           "id": "b",
-          "text": "2,8 m·s⁻²"
-        },
-        {
-          "id": "c",
-          "text": "4,0 m·s⁻²",
+          "text": "2,0 m·s⁻²",
           "misconceptionTag": "phys.cin.variation-vitesse-sur-les-valeurs"
         },
         {
-          "id": "d",
-          "text": "14 m·s⁻²"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "a⃗ moyenne = (v⃗' − v⃗)/Δt. La différence de deux vitesses perpendiculaires de 10 m·s⁻¹ vaut √(10² + 10²) ≈ 14,1 m·s⁻¹ ; divisée par 5,0 s : 2,8 m·s⁻². La direction a changé, même si la valeur est restée égale.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Un mobile part de O et suit les lois horaires x = 3t et y = 4t (en m, t en s), t ≥ 0. On repère M sur sa trajectoire par son abscisse s comptée depuis O, dans le sens du mouvement. Quelle est la loi s(t) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "s = 3,5t"
-        },
-        {
-          "id": "b",
-          "text": "s = 5t"
-        },
-        {
           "id": "c",
-          "text": "s = 7t",
-          "misconceptionTag": "phys.vec.norme-somme-des-composantes"
+          "text": "2,8 m·s⁻²"
         },
         {
           "id": "d",
-          "text": "s = 25t",
-          "misconceptionTag": "phys.vec.racine-oubliee"
+          "text": "4,0 m·s⁻²",
+          "misconceptionTag": "phys.cin.variation-vitesse-sur-les-valeurs"
         }
       ],
-      "correctOption": "b",
-      "explanation": "La trajectoire est la droite y = 4x/3. s est la distance algébrique OM : s = √((3t)² + (4t)²) = 5t. On retrouve ds/dt = 5 m·s⁻¹ = √(3² + 4²), la valeur de la vitesse.",
-      "difficulty": 1
+      "correctOption": "c",
+      "explanation": "a⃗ moyenne = (v⃗' − v⃗)/Δt. La différence de deux vitesses perpendiculaires de 10 m·s⁻¹ vaut √(10² + 10²) ≈ 14,1 m·s⁻¹ ; divisée par 5,0 s : 2,8 m·s⁻². La direction a changé, même si la valeur est restée égale. 2,0 = 10/5 ne compte que la vitesse finale ; 4,0 ajoute les deux valeurs.",
+      "difficulty": 2
     }
   ]
 }

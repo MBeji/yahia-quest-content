@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Pour v⃗ = 2 i⃗ − 5t j⃗ (SI), un élève écrit à t = 1 s :\nligne 1 : ‖a⃗‖ = 5 ;\nligne 2 : v = √29 ≈ 5,39 ;\nligne 3 : a_t = 25/√29 ≈ 4,52 ;\nligne 4 : a_n = √(5² − 4,52²) ≈ 2,14.\nQuelle est la première ligne fausse ?",
+      "prompt": "Pour v⃗ = t³ i⃗ + 6 j⃗ (en m·s⁻¹, t en s), un élève écrit à t = 2 s :\nligne 1 : v = √(8² + 6²) = 10 m·s⁻¹ et ‖a⃗‖ = 12 m·s⁻² ;\nligne 2 : a_t = 9,6 m·s⁻² ;\nligne 3 : a_n = √(12² − 9,6²) = 7,2 m·s⁻² ;\nligne 4 : rayon de courbure R = 10²/12 ≈ 8,3 m.\nQuelle est la première ligne fausse ?",
       "options": [
         {
           "id": "a",
@@ -26,8 +26,8 @@
           "text": "La ligne 4"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La ligne 3 est la première fausse : a⃗ = −5 j⃗ (ligne 1 juste) et v = √(4 + 25) = √29 (ligne 2 juste). La formule a_t = 25/√29 est juste mais son calcul vaut 4,64 et non 4,52. La ligne 4 en hérite : avec 4,64, a_n ≈ 1,86 m·s⁻².",
+      "correctOption": "d",
+      "explanation": "a⃗ = 3t² i⃗ = 12 i⃗ à t = 2 s et v⃗ = 8 i⃗ + 6 j⃗, de valeur 10 : ligne 1 juste. a_t = (8 × 12 + 6 × 0)/10 = 9,6 puis a_n = 7,2 : lignes 2 et 3 justes. La ligne 4 est fausse : R se tire de a_n = v²/R, pas de ‖a⃗‖, soit R = 100/7,2 ≈ 13,9 m. L'élève a divisé par l'accélération totale.",
       "difficulty": 3
     },
     {
@@ -113,7 +113,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Les deux points ont la même vitesse angulaire θ̇, mais v = R θ̇ double pour B. Alors a_n = v²/R = R θ̇² est proportionnelle à R : le rapport vaut 2. La relation v²/R avec la même vitesse donnerait 0,5, et doubler v sans doubler R donnerait 4.",
+      "explanation": "Les deux points ont la même vitesse angulaire θ̇, mais v = R θ̇ double pour B. Alors a_n = v²/R = R θ̇² est proportionnelle à R : le rapport vaut 2. La relation v²/R avec la même vitesse donnerait 0,5, et doubler v sans doubler R donnerait 4. Même vitesse angulaire ne veut pas dire même accélération : le rapport 1 oublie R.",
       "difficulty": 3
     },
     {

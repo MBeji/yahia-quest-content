@@ -122,7 +122,7 @@ Valeurs d'illustration : un piéton suit un rond-point de rayon R = 20 m ; θ au
 
 1. Au départ : s1 = R θ1 = 20 × π/6 ≈ 10,5 m.
 2. À l'arrivée : s2 = 20 × 3π/4 ≈ 47,1 m.
-3. L'arc parcouru vaut s2 − s1 ≈ 36,7 m ; il est positif car le piéton avance dans le sens positif.
+3. L'arc parcouru vaut s2 − s1 = 20 × (3π/4 − π/6) ≈ 36,7 m ; il est positif car le piéton avance dans le sens positif.
 
 :::
 
@@ -131,7 +131,7 @@ Valeurs d'illustration : un piéton suit un rond-point de rayon R = 20 m ; θ au
 :::
 
 ::: propriete
-**Ce que dit le signe** — s repère une position, pas une distance parcourue : si le mobile fait demi-tour, s diminue. Cas limite : en O0, s = 0.
+**Ce que dit le signe** — s repère une position, pas une distance parcourue : si le mobile repart dans le sens négatif, s diminue. Cas limite : en O0, s = 0.
 :::
 
 ::: verifie À toi : retrouver l'angle
@@ -199,7 +199,7 @@ Comment obtenir la vitesse à un instant précis ?
 
 $$ v⃗ = dOM⃗/dt = (dx/dt) i⃗ + (dy/dt) j⃗ $$
 
-Sa valeur est ‖v⃗‖ = √(v_x² + v_y²), en m·s⁻¹. Il est **tangent** à la trajectoire, dans le **sens du mouvement**. Avec l'abscisse curviligne : v⃗ = v u⃗, où u⃗ est le vecteur unitaire tangent dans le sens positif et v = ds/dt est une valeur **algébrique**.
+Sa valeur est ‖v⃗‖ = √(v_x² + v_y²), en m·s⁻¹. Il est **tangent** à la trajectoire, dans le **sens du mouvement**. Avec l'abscisse curviligne : v⃗ = v u⃗, où u⃗ est le vecteur unitaire tangent dans le sens positif et v = ds/dt est une valeur **algébrique**. Sur un cercle, θ̇ = dθ/dt est la **vitesse angulaire**, en rad·s⁻¹.
 :::
 
 ::: figure Trois cas : (a) valeur constante, direction variable ; (b) direction constante, valeur variable ; (c) sur un cercle, v⃗ est perpendiculaire au rayon
@@ -224,6 +224,10 @@ Valeurs d'illustration : un disque tourne à 7 200 tours par minute ; un point e
 
 ::: propriete
 **Trois mouvements particuliers** — **Uniforme** : ‖v⃗‖ constante. **Rectiligne** : v⃗ garde la même direction ; son sens et sa valeur peuvent changer. **Circulaire** : v⃗ est perpendiculaire au rayon et ‖v⃗‖ = R |θ̇|. Cas limite : v⃗ est constant si le mouvement est à la fois uniforme et rectiligne (sans demi-tour).
+:::
+
+::: propriete
+**Direction et graphe** — L'angle α de v⃗ avec i⃗ vérifie tan α = v_y/v_x (v_x ≠ 0) ; v⃗ fait 45° avec l'axe, au-dessus ou au-dessous, quand |v_y| = |v_x|. Sur le graphe de s(t), v = ds/dt est la pente de la tangente.
 :::
 
 ::: verifie À toi : des lois horaires à la vitesse
@@ -293,7 +297,7 @@ Une voiture freine dans un virage : sa vitesse diminue et sa direction change en
 Peut-on séparer ces deux effets dans a⃗ ?
 
 ::: definition
-**Base (t⃗, n⃗)** — En M, t⃗ est unitaire, tangent à la trajectoire, dans le sens positif ; n⃗ est unitaire, perpendiculaire à t⃗, dirigé **vers la concavité** (l'intérieur du virage). Alors :
+**Base (t⃗, n⃗)** — En M, t⃗ (noté u⃗ plus haut) est unitaire, tangent à la trajectoire, dans le sens positif ; n⃗ est unitaire, perpendiculaire à t⃗, dirigé **vers la concavité** (l'intérieur du virage). Alors :
 
 $$ a⃗ = a_t t⃗ + a_n n⃗ avec a_t = dv/dt et a_n = v²/R $$
 
@@ -310,8 +314,8 @@ Sur la figure, a_n⃗ pointe vers la concavité et a_t⃗, ici, est dans le sens
 
 On a v⃗ = 3 i⃗ + 2 j⃗ et a⃗ = 6 i⃗ − 2 j⃗ ; le sens positif est celui du mouvement.
 
-1. La valeur de la vitesse est v = √(9t⁴ + (4 − 2t)²), soit √13 m·s⁻¹ à t = 1 s.
-2. En la dérivant : a_t = (v_x a_x + v_y a_y)/v = (18 − 4)/√13 ≈ 3,88 m·s⁻².
+1. La valeur de la vitesse est v = √(3² + 2²) = √13 m·s⁻¹, et le vecteur unitaire tangent est t⃗ = v⃗/v.
+2. a_t est la **projection de a⃗ sur la tangente** : a_t = (v_x a_x + v_y a_y)/v = (3 × 6 − 2 × 2)/√13 = 14/√13 ≈ 3,88 m·s⁻². Dériver v = √(v_x² + v_y²) donne la même expression.
 3. Les deux composantes sont perpendiculaires : a² = a_t² + a_n², donc a_n = √(40 − 196/13) ≈ 4,99 m·s⁻².
 4. Enfin R = v²/a_n = 13 / 4,99 ≈ 2,6 m.
 
@@ -322,7 +326,7 @@ On a v⃗ = 3 i⃗ + 2 j⃗ et a⃗ = 6 i⃗ − 2 j⃗ ; le sens positif est ce
 :::
 
 ::: methode
-**Accélération et mouvement** — 1. a_n = 0 à tout instant où le mobile se déplace : la trajectoire est rectiligne. 2. a_t = 0 à tout instant : le mouvement est uniforme ; il est circulaire uniforme si, de plus, R reste constant (et fini) dans le plan. 3. Sur un virage, a⃗ n'est jamais dirigé vers l'extérieur, car a_n = v²/R est positive ou nulle. 4. Si a_t et v ont le même signe, ‖v⃗‖ augmente ; sinon elle diminue.
+**Accélération et mouvement** — 1. a_n = 0 à tout instant où le mobile se déplace : la trajectoire est rectiligne. 2. a_t = 0 à tout instant : le mouvement est uniforme ; il est circulaire uniforme si, de plus, R reste constant (et fini) dans le plan. 3. Sur un virage, a⃗ n'est jamais dirigé vers l'extérieur, car a_n = v²/R est positive ou nulle. 4. Si a_t et v ont le même signe, ‖v⃗‖ augmente ; sinon elle diminue. 5. a_t = (v_x a_x + v_y a_y)/v si le sens positif est celui du mouvement ; a_t = 0 à un instant où v⃗ ≠ 0⃗ si a⃗ y est perpendiculaire à v⃗.
 :::
 
 ::: verifie À toi : ralentit-il ?

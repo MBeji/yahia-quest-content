@@ -82,28 +82,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "La cabine d'une grande roue est en translation circulaire. A et B sont deux points de la cabine. Quelle affirmation est vraie ?",
+      "prompt": "Une grande roue tourne à 0,015 rad·s⁻¹. Quand sa cabine, qui reste toujours droite, passe au plus bas, un passager est à 21,5 m de l'axe de la roue, soit 1,5 m plus bas que le point d'attache de la cabine. Quelle est la valeur de sa vitesse à cet instant ?",
       "options": [
         {
           "id": "a",
-          "text": "A et B ont à chaque instant le même vecteur vitesse"
+          "text": "0,30 m·s⁻¹"
         },
         {
           "id": "b",
-          "text": "A et B décrivent le même cercle, l'un derrière l'autre"
+          "text": "0,32 m·s⁻¹"
         },
         {
           "id": "c",
-          "text": "La cabine n'est pas en translation, car A décrit un cercle",
-          "misconceptionTag": "phys.cin.translation-crue-rectiligne"
+          "text": "0,60 m·s⁻¹"
         },
         {
           "id": "d",
-          "text": "Le segment AB tourne en même temps que la grande roue"
+          "text": "1,9 m·s⁻¹"
         }
       ],
       "correctOption": "a",
-      "explanation": "En translation, AB⃗ reste constant : en dérivant OB⃗ = OA⃗ + AB⃗, on obtient la même vitesse pour A et B. Leurs cercles ont le même rayon mais des centres décalés, et AB garde sa direction.",
+      "explanation": "La cabine est en translation : le passager a la même vitesse que le point d'attache, qui décrit un cercle de rayon 21,5 − 1,5 = 20 m. ‖v⃗‖ = R·|θ̇| = 20 × 0,015 = 0,30 m·s⁻¹. Prendre 21,5 m donne 0,32 et suppose que la cabine tourne avec la roue ; prendre le diamètre donne 0,60 ; compter des tours au lieu de radians donne 1,9.",
       "difficulty": 2
     },
     {
@@ -140,16 +139,16 @@
           "misconceptionTag": "phys.cin.trajectoire-domaine-ignore"
         },
         {
-          "id": "d",
-          "text": "La demi-droite y = 1 − 2x partant de (0 ; 1)"
-        },
-        {
           "id": "b",
           "text": "Un arc de parabole, car t² figure dans les deux lois"
         },
         {
           "id": "c",
           "text": "Le segment de droite reliant (0 ; 1) à (0,5 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "La demi-droite y = 1 − 2x partant de (0 ; 1)"
         }
       ],
       "correctOption": "d",
