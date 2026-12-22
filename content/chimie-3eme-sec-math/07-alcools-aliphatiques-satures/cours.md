@@ -190,18 +190,18 @@ Quels produits se forment, et combien de dioxygène faut-il ?
 
 La buée signale l'eau, le trouble (précipité de CaCO₃) signale CO₂. Une combustion incomplète, faute de dioxygène, donne du carbone et de l'eau, souvent avec d'autres produits.
 
-::: exemple Assez de dioxygène pour 1,6 g de méthanol ?
-Données (valeurs d'illustration) : M(CH₄O) = 32 g·mol⁻¹, V_M = 24 L·mol⁻¹ ; le flacon fermé contient 1,2 L de dioxygène.
+::: exemple À masse égale, quel alcool demande le plus de dioxygène ?
+Données (valeurs d'illustration) : 2,3 g d'éthanol (M = 46 g·mol⁻¹) et 2,3 g de propan-1-ol (M = 60 g·mol⁻¹) ; V_M = 24 L·mol⁻¹.
 
-1. Carbone : 1 C donne 1 CO₂.
-2. Hydrogène : 4 H donnent 2 H₂O.
-3. Oxygène : 4 atomes à droite, dont 1 vient de l'alcool, il en reste 3 : CH₄O + 3/2 O₂ → CO₂ + 2 H₂O.
-4. Quantités : n(méthanol) = 1,6 / 32 = 0,050 mol ; il faut 1,5 × 0,050 = 0,075 mol de O₂, soit 1,8 L. Le flacon n'en contient que 1,2 / 24 = 0,050 mol : le dioxygène manque, tout le méthanol ne peut pas brûler complètement.
+1. Carbones : l'éthanol C₂H₆O donne 2 CO₂, le propan-1-ol C₃H₈O en donne 3.
+2. Hydrogènes : les 6 H de l'éthanol donnent 3 H₂O, les 8 H du propan-1-ol 4 H₂O.
+3. Oxygène, celui de l'alcool déduit : C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O et C₃H₈O + 9/2 O₂ → 3 CO₂ + 4 H₂O.
+4. Quantités : 2,3 / 46 = 0,050 mol d'éthanol, donc 0,150 mol de O₂ (3,6 L) ; 2,3 / 60 = 0,0383 mol de propan-1-ol, donc 0,1725 mol de O₂ (4,1 L). Le propan-1-ol en demande plus, avec moins de molécules : chacune consomme 4,5 O₂ au lieu de 3.
 
 :::
 
 ::: piege
-**Erreur : oublier l'oxygène de l'alcool.** Pour le méthanol, on compte 4 atomes d'oxygène à droite et l'on écrit 2 O₂, soit 2,4 L au lieu de 1,8 L. Mais CH₄O en apporte déjà 1 : le dioxygène n'en fournit que 3, soit 3/2 O₂.
+**Erreur : oublier l'oxygène de l'alcool.** Pour le méthanol, on compte 4 atomes d'oxygène à droite et l'on écrit 2 O₂. Mais CH₄O en apporte déjà 1 : le dioxygène n'en fournit que 3, soit 3/2 O₂.
 :::
 
 ::: methode
@@ -264,12 +264,13 @@ Sur la figure, la spirale reste chaude car la réaction est exothermique. Au som
 | Fehling, à chaud | précipité rouge brique | rien |
 | Tollens | miroir d'argent | rien |
 
-::: exemple Prévoir les observations pour le pentan-2-ol
+::: exemple Le violet persiste : l'alcool est-il tertiaire ?
+Observation : le permanganate acidifié reste violet dans deux tubes. Le tube 1 contient du 2-méthylpropan-1-ol et beaucoup de permanganate ; le tube 2, du 2-méthylpropan-2-ol et quelques gouttes.
 
-1. Son carbone fonctionnel porte 1 H : il est secondaire.
-2. Il donne la pentan-2-one, en une seule étape.
-3. La D.N.P.H. précipite, car il y a un groupe C=O.
-4. Schiff, Fehling et Tollens restent négatifs, car ce n'est pas un aldéhyde.
+1. Tube 2 : l'alcool est tertiaire, il n'est pas oxydé ; rien ne consomme le permanganate.
+2. Tube 1 : l'alcool est primaire, il est oxydé ; mais l'oxydant est en excès, et le violet est celui du reste.
+3. On recommence avec quelques gouttes dans chaque tube : le tube 1 se décolore, le tube 2 reste violet.
+4. Le violet ne prouve la classe tertiaire que si l'oxydant est en défaut.
 
 :::
 

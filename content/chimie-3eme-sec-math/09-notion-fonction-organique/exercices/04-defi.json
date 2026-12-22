@@ -1,0 +1,127 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : De la famille au flacon",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On hydrate totalement 5,20 g d'éthyne, puis on oxyde entièrement le produit avec un excès d'oxydant. Quelle masse d'acide éthanoïque recueille-t-on, en g ? Arrondir au dixième. M : éthyne 26 ; acide éthanoïque 60 g·mol⁻¹.",
+      "answerKey": {
+        "value": 12.0,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(C₂H₂) = 5,20/26 = 0,200 mol. L'hydratation donne 0,200 mol d'éthanal, un aldéhyde, que l'excès d'oxydant transforme en 0,200 mol d'acide : m = 0,200 × 60 = 12,0 g (soit 12 g).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un dérivé chloré du méthane contient 89,1 % de chlore en masse. Combien d'atomes d'hydrogène du méthane ont été remplacés ? M(C) = 12 ; M(H) = 1 ; M(Cl) = 35,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Avec x atomes remplacés, M = 16 + 34,5x et %Cl = 3550x / (16 + 34,5x). Pour x = 2 : 83,5 % ; pour x = 3 : 106,5 / 119,5 = 89,1 % ; pour x = 4 : 92,2 %. C'est CHCl₃.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ne dispose, comme matière organique, que d'éthyne, avec de l'eau et un oxydant. Avec les seuls passages de la carte du cours, peut-on préparer l'éthanoate d'éthyle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : on obtient l'acide, mais aucun alcool"
+        },
+        {
+          "id": "b",
+          "text": "Oui : l'éthyne hydraté donne directement l'éthanol"
+        },
+        {
+          "id": "c",
+          "text": "Oui : l'acide obtenu s'estérifie avec l'éthanal"
+        },
+        {
+          "id": "d",
+          "text": "Non : on obtient une cétone, qui ne s'oxyde pas",
+          "misconceptionTag": "phys.fonc.ethyne-lui-meme-cetone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'éthyne donne l'éthanal, puis l'acide éthanoïque. Il manque l'éthanol : sur la carte, aucune flèche ne va de l'aldéhyde à l'alcool, et c'est l'éthène, non l'éthyne, qui donne un alcool par hydratation.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On déshydrate entièrement 0,50 mol d'éthanol : une partie donne l'éther-oxyde, le reste l'éthène. On recueille 0,35 mol d'eau. Quelle quantité d'éthène s'est formée, en mol ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "mol"
+      },
+      "explanation": "Soit x l'éther et y l'éthène : 2x + y = 0,50 pour l'alcool, x + y = 0,35 pour l'eau. On soustrait : x = 0,15, donc y = 0,2 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux alcools isomères A et B, de formule C₃H₈O, donnent le même éthène par déshydratation intramoléculaire. A, oxydé par un excès d'oxydant, donne un acide carboxylique. Que donne l'oxydation ménagée de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le propanal",
+          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+        },
+        {
+          "id": "b",
+          "text": "La propan-2-one"
+        },
+        {
+          "id": "c",
+          "text": "L'acide propanoïque"
+        },
+        {
+          "id": "d",
+          "text": "Aucun produit : B n'est pas oxydé"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A donne un acide : il est primaire, c'est le propan-1-ol. B est l'autre alcool C₃H₈O, le propan-2-ol, secondaire : il donne une cétone. Tous deux perdent de l'eau en donnant le prop-1-ène.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur les acides et les esters de formule C₃H₆O₂.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il existe un acide et deux esters"
+        },
+        {
+          "id": "b",
+          "text": "L'acide propanoïque est isomère de fonction de l'éthanoate de méthyle"
+        },
+        {
+          "id": "c",
+          "text": "Les deux esters sont des isomères de fonction"
+        },
+        {
+          "id": "d",
+          "text": "Le propanal compte parmi les isomères de ces composés"
+        },
+        {
+          "id": "e",
+          "text": "Chacun a une masse molaire de 74 g·mol⁻¹"
+        }
+      ],
+      "explanation": "Acide propanoïque, éthanoate de méthyle et méthanoate d'éthyle : M = 36 + 6 + 32 = 74 g·mol⁻¹. L'acide et un ester sont isomères de fonction. Les deux esters portent le même groupe : pas de fonction différente. Le propanal, C₃H₆O, n'est pas leur isomère.",
+      "difficulty": 3,
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      }
+    }
+  ]
+}
