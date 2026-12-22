@@ -262,12 +262,12 @@ Que font les acides carboxyliques à l'indicateur et aux métaux ?
 Sur la figure, les bulles du tube de gauche détonent près d'une flamme : c'est du dihydrogène. Le précipité de droite, Zn(OH)₂, révèle les ions Zn²⁺. Avec le fer, le précipité Fe(OH)₂ est vert.
 
 ::: exemple Ce qui reste dans le filtrat du fer
-Données d'illustration : 1,12 g de fer dans 100 mL d'acide éthanoïque à 0,50 mol·L⁻¹ ; M(Fe) = 56 g·mol⁻¹ ; volume supposé inchangé.
+Données d'illustration : 0,84 g de fer dans 100 mL d'acide éthanoïque à 0,50 mol·L⁻¹ ; M(Fe) = 56 g·mol⁻¹ ; volume supposé inchangé.
 
 1. Les ions H₃O⁺ sont réduits et le fer oxydé : Fe + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O, soit Fe + 2 CH₃COOH → Fe²⁺ + 2 CH₃COO⁻ + H₂ (g).
-2. n(Fe) = 1,12 / 56 = 0,020 mol et n(acide) = 0,50 × 0,100 = 0,050 mol. Il faudrait 0,040 mol d'acide : le fer est limitant.
-3. Il se forme 0,020 mol de Fe²⁺, et il reste 0,050 − 0,040 = 0,010 mol d'acide.
-4. Dans 0,100 L : [Fe²⁺] = 0,20 mol·L⁻¹ et l'acide restant est à 0,10 mol·L⁻¹.
+2. n(Fe) = 0,84 / 56 = 0,015 mol et n(acide) = 0,50 × 0,100 = 0,050 mol. Il faudrait 0,030 mol d'acide : le fer est limitant.
+3. Il se forme 0,015 mol de Fe²⁺, et il reste 0,050 − 0,030 = 0,020 mol d'acide.
+4. Dans 0,100 L : [Fe²⁺] = 0,15 mol·L⁻¹ et l'acide restant est à 0,20 mol·L⁻¹.
 
 :::
 

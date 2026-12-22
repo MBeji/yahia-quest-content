@@ -7,88 +7,53 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Combien d'esters différents répondent à la formule brute C₄H₈O₂ ?",
+      "prompt": "Quel composé peut fixer de l'eau par addition et, dissous dans l'eau, faire virer le BBT au jaune ?",
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "CH₃–CH=CH–COO–CH₃",
+          "misconceptionTag": "phys.fonc.ester-acide-confondus"
         },
         {
           "id": "b",
-          "text": "3"
+          "text": "CH₃–CH₂–CH₂–COOH"
         },
         {
           "id": "c",
-          "text": "4"
+          "text": "HC≡C–CH₂–COOH"
         },
         {
           "id": "d",
-          "text": "6",
-          "misconceptionTag": "phys.fonc.ester-acide-confondus"
+          "text": "CH₂=CH–CH₂–CHO"
         }
       ],
       "correctOption": "c",
-      "explanation": "On répartit les carbones entre l'acide et l'alcool : méthanoate de propyle et de 1-méthyléthyle, éthanoate d'éthyle, propanoate de méthyle, soit 4 esters. Les 2 acides butanoïques ont aussi cette formule, mais ne sont pas des esters : 6 les compte.",
+      "explanation": "L'addition demande une liaison multiple entre carbones, et le BBT jaune un groupe –COOH : seul HC≡C–CH₂–COOH a les deux. Le premier est un ester, sans H acide ; le deuxième est saturé ; le dernier est un aldéhyde.",
       "difficulty": 2
     },
     {
-      "prompt": "Le produit d'hydratation d'un éthyne X rosit le réactif de Schiff. Quel est X ?",
+      "prompt": "Un composé X, C₃H₆O, ne précipite pas avec la D.N.P.H. et fixe une molécule d'eau par addition. Quelle peut être sa formule ?",
       "options": [
         {
           "id": "a",
-          "text": "Le prop-1-yne"
+          "text": "CH₃–CH₂–CHO"
         },
         {
           "id": "b",
-          "text": "Le but-1-yne"
+          "text": "CH₃–CO–CH₃"
         },
         {
           "id": "c",
-          "text": "Aucun : tout éthyne donne une cétone",
-          "misconceptionTag": "phys.fonc.ethyne-lui-meme-cetone"
+          "text": "CH₃–CH₂–CH₂–OH"
         },
         {
           "id": "d",
-          "text": "L'éthyne (acétylène)"
+          "text": "CH₂=CH–CH₂–OH"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le réactif de Schiff révèle un aldéhyde. Seul l'acétylène HC≡CH en donne un, l'éthanal. Le prop-1-yne donne la propan-2-one et le but-1-yne la butan-2-one, des cétones qui ne rosissent pas ce réactif.",
+      "explanation": "Sans précipité, X n'a pas de groupe C=O : ni aldéhyde ni cétone. L'addition d'eau révèle une liaison C=C, et l'oxygène est ici celui d'un alcool. Le propan-1-ol, saturé, a pour formule C₃H₈O.",
       "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "Parmi tous les composés de formule brute C₄H₁₀O (alcools et éthers-oxydes), combien donnent, par oxydation ménagée avec un oxydant en défaut, un composé qui précipite avec la D.N.P.H. ? Répondre par un entier.",
-      "answerKey": {
-        "value": 3,
-        "tolerance": 0
-      },
-      "explanation": "Il y a 4 alcools et 3 éthers-oxydes. Le butan-1-ol et le 2-méthylpropan-1-ol (aldéhydes, l'oxydant étant en défaut) et le butan-2-ol (cétone) conviennent : 3. Le 2-méthylpropan-2-ol, tertiaire, et les éthers-oxydes ne s'oxydent pas ainsi.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "La combustion complète d'une mole d'un ester saturé consomme 5 mol de dioxygène. Quelle est sa formule brute ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "C₃H₆O₂"
-        },
-        {
-          "id": "b",
-          "text": "C₄H₈O₂"
-        },
-        {
-          "id": "c",
-          "text": "C₅H₁₀O₂"
-        },
-        {
-          "id": "d",
-          "text": "C₆H₁₂O₂"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Pour CₙH₂ₙO₂ : CₙH₂ₙO₂ + (3n − 2)/2 O₂ → n CO₂ + n H₂O. Avec (3n − 2)/2 = 5, on a n = 4 : C₄H₈O₂. La molécule apporte elle-même 2 atomes O, qu'il faut retrancher.",
-      "difficulty": 3
     },
     {
       "prompt": "On déshydrate totalement 0,60 mol d'éthanol en éthène seul, puis 0,60 mol en éther-oxyde seul. Combien de moles d'eau le premier essai donne-t-il de plus que le second ?",
@@ -116,6 +81,55 @@
       "difficulty": 2
     },
     {
+      "prompt": "On hydrate entièrement un mélange d'éthyne et de prop-1-yne, puis on ajoute un excès d'oxydant. Quels composés organiques obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide éthanoïque et la propan-2-one"
+        },
+        {
+          "id": "b",
+          "text": "L'éthanal et la propan-2-one"
+        },
+        {
+          "id": "c",
+          "text": "Deux cétones, que l'oxydant laisse intactes",
+          "misconceptionTag": "phys.fonc.ethyne-lui-meme-cetone"
+        },
+        {
+          "id": "d",
+          "text": "L'acide éthanoïque et l'acide propanoïque"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'éthyne donne l'éthanal, un aldéhyde, que l'excès d'oxydant change en acide éthanoïque. Le prop-1-yne donne la propan-2-one : une cétone ne subit pas d'oxydation ménagée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion complète d'une mole d'un ester saturé consomme 5 mol de dioxygène. Quelle est sa formule brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₃H₆O₂"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₈O₂"
+        },
+        {
+          "id": "c",
+          "text": "C₅H₁₀O₂"
+        },
+        {
+          "id": "d",
+          "text": "C₆H₁₂O₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour CₙH₂ₙO₂ : CₙH₂ₙO₂ + (3n − 2)/2 O₂ → n CO₂ + n H₂O. Avec (3n − 2)/2 = 5, on a n = 4 : C₄H₈O₂. La molécule apporte elle-même 2 atomes O, qu'il faut retrancher.",
+      "difficulty": 3
+    },
+    {
       "prompt": "On réalise la déshydratation intramoléculaire du propan-1-ol, puis on hydrate le produit organique obtenu. Quel composé recueille-t-on majoritairement ?",
       "options": [
         {
@@ -124,7 +138,7 @@
         },
         {
           "id": "b",
-          "text": "Le propan-2-ol"
+          "text": "Le propanal"
         },
         {
           "id": "c",
@@ -133,10 +147,10 @@
         },
         {
           "id": "d",
-          "text": "Le propanal"
+          "text": "Le propan-2-ol"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "La déshydratation intramoléculaire donne le prop-1-ène. Son hydratation donne surtout le propan-2-ol : l'aller-retour déplace le groupe –OH. Le dipropyléther viendrait de la déshydratation entre deux molécules ; le propanal demanderait une oxydation.",
       "difficulty": 3
     }

@@ -19,74 +19,73 @@
     },
     {
       "type": "numeric",
-      "prompt": "On transforme 3,2 g de méthane en dichlorométhane CH₂Cl₂, seul dérivé chloré supposé formé. Quelle masse de dichlore, en g, est consommée ? Arrondir au dixième. M : CH₄ 16 ; Cl₂ 71 g·mol⁻¹.",
+      "prompt": "Un dérivé chloré du méthane contient 89,1 % de chlore en masse. Combien d'atomes d'hydrogène du méthane ont été remplacés ? M(C) = 12 ; M(H) = 1 ; M(Cl) = 35,5 g·mol⁻¹.",
       "answerKey": {
-        "value": 28.4,
-        "tolerance": 0.1,
-        "unit": "g"
+        "value": 3,
+        "tolerance": 0
       },
-      "explanation": "n(CH₄) = 3,2/16 = 0,20 mol. CH₄ + 2 Cl₂ → CH₂Cl₂ + 2 HCl : il faut 0,40 mol de Cl₂, soit 0,40 × 71 = 28,4 g. La moitié du chlore part dans HCl.",
+      "explanation": "Avec x atomes remplacés, M = 16 + 34,5x et %Cl = 3550x / (16 + 34,5x). Pour x = 2 : 83,5 % ; pour x = 3 : 106,5 / 119,5 = 89,1 % ; pour x = 4 : 92,2 %. C'est CHCl₃.",
       "difficulty": 3
     },
     {
-      "prompt": "On ne dispose, comme matière organique, que de prop-1-yne, avec de l'eau et un oxydant. Peut-on préparer l'acide propanoïque par hydratation puis oxydation ménagée ?",
+      "prompt": "On ne dispose, comme matière organique, que d'éthyne, avec de l'eau et un oxydant. Avec les seuls passages de la carte du cours, peut-on préparer l'éthanoate d'éthyle ?",
       "options": [
         {
           "id": "a",
-          "text": "Oui : on obtient le propanal, que l'on oxyde en acide",
-          "misconceptionTag": "phys.fonc.aldehyde-cetone-confondus"
+          "text": "Non : on obtient l'acide, mais aucun alcool"
         },
         {
           "id": "b",
-          "text": "Oui : on obtient la propan-2-one, que l'excès d'oxydant change en acide"
+          "text": "Oui : l'éthyne hydraté donne directement l'éthanol"
         },
         {
           "id": "c",
-          "text": "Non : on obtient le propan-2-ol, que l'on ne peut oxyder"
+          "text": "Oui : l'acide obtenu s'estérifie avec l'éthanal"
         },
         {
           "id": "d",
-          "text": "Non : on obtient la propan-2-one, que l'on ne peut oxyder ainsi"
+          "text": "Non : on obtient une cétone, qui ne s'oxyde pas",
+          "misconceptionTag": "phys.fonc.aldehyde-cetone-confondus"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Le prop-1-yne n'est pas l'acétylène : son hydratation donne la cétone CH₃–CO–CH₃. Une cétone ne subit pas d'oxydation ménagée ; seul un aldéhyde mènerait à l'acide.",
+      "correctOption": "a",
+      "explanation": "L'éthyne donne l'éthanal, puis l'acide éthanoïque. Il manque l'éthanol : sur la carte, aucune flèche ne va de l'aldéhyde à l'alcool, et c'est l'éthène, non l'éthyne, qui donne un alcool par hydratation.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "On part de 9,2 g d'éthanol. Une partie est oxydée en acide éthanoïque, le reste estérifie tout cet acide. En supposant toutes les réactions totales, quelle masse maximale d'ester peut-on obtenir, en g ? Arrondir au dixième. M : éthanol 46 ; ester 88 g·mol⁻¹.",
+      "prompt": "On déshydrate entièrement 0,50 mol d'éthanol : une partie donne l'éther-oxyde, le reste l'éthène. On recueille 0,35 mol d'eau. Quelle quantité d'éthène s'est formée, en mol ?",
       "answerKey": {
-        "value": 8.8,
-        "tolerance": 0.05,
-        "unit": "g"
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "mol"
       },
-      "explanation": "n(éthanol) = 9,2/46 = 0,200 mol. Une mole d'ester demande une mole d'alcool et une mole d'acide, issu d'une autre mole d'alcool : il faut 2 mol d'éthanol par mole d'ester, d'où 0,100 mol, soit 8,8 g.",
+      "explanation": "Soit x l'éther et y l'éthène : 2x + y = 0,50 pour l'alcool, x + y = 0,35 pour l'eau. On soustrait : x = 0,15, donc y = 0,20 mol.",
       "difficulty": 3
     },
     {
-      "prompt": "L'hydrolyse d'un ester C₅H₁₀O₂ libère un acide et un alcool de même masse molaire. L'alcool peut donner un aldéhyde par oxydation ménagée. Quel est cet ester ? M(H) = 1 ; M(C) = 12 ; M(O) = 16 g·mol⁻¹.",
+      "prompt": "Deux alcools isomères A et B, de formule C₃H₈O, donnent le même éthène par déshydratation intramoléculaire. A, oxydé par un excès d'oxydant, donne un acide carboxylique. Que donne l'oxydation ménagée de B ?",
       "options": [
         {
           "id": "a",
-          "text": "CH₃–COO–CH(CH₃)₂",
+          "text": "Le propanal",
           "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
         },
         {
           "id": "b",
-          "text": "CH₃–CH₂–COO–CH₂–CH₃"
+          "text": "La propan-2-one"
         },
         {
           "id": "c",
-          "text": "CH₃–COO–CH₂–CH₂–CH₃"
+          "text": "L'acide propanoïque"
         },
         {
           "id": "d",
-          "text": "H–COO–CH₂–CH₂–CH₂–CH₃"
+          "text": "Aucun produit : B n'est pas oxydé"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Les masses molaires sont égales pour l'acide éthanoïque et un alcool C₃H₈O : 60 g·mol⁻¹ chacun. L'aldéhyde impose un alcool primaire, le propan-1-ol : c'est CH₃–COO–CH₂–CH₂–CH₃. L'ester ramifié libère le propan-2-ol, qui donne une cétone. Le propanoate d'éthyle libère 74 et 46 g·mol⁻¹, le méthanoate de butyle 46 et 74 g·mol⁻¹.",
+      "correctOption": "b",
+      "explanation": "A donne un acide : il est primaire, c'est le propan-1-ol. B est l'autre alcool C₃H₈O, le propan-2-ol, secondaire : il donne une cétone. Tous deux perdent de l'eau en donnant le prop-1-ène.",
       "difficulty": 3
     },
     {
