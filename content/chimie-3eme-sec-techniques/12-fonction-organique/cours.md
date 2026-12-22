@@ -472,7 +472,7 @@ Aucune réaction ne relie directement ces deux familles : par où passer ?
 </svg>
 :::
 
-La figure montre qu'un alcool intervient deux fois : on l'oxyde pour obtenir l'acide, puis on l'emploie pour obtenir l'ester. La figure le montre pour un alcool primaire ; un alcool secondaire peut aussi s'estérifier.
+La figure montre qu'un alcool intervient deux fois : on l'oxyde pour obtenir l'acide, puis on l'emploie pour obtenir l'ester. Le schéma part d'un alcool primaire ; un alcool secondaire peut aussi s'estérifier.
 
 ::: exemple De l'hex-3-ène à l'hexan-3-one
 1. On remonte depuis le but : une cétone vient d'un alcool secondaire.
