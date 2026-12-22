@@ -1,0 +1,166 @@
+{
+  "title": "⭐⭐ Révision : Courants et champs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Au centre d'un solénoïde long, un teslamètre indique 2,4 mT quand I = 1,6 A. Combien de spires par mètre compte-t-il ? Arrondis à la dizaine. On donne μ₀ = 4π·10⁻⁷ S.I.",
+      "answerKey": {
+        "value": 1194,
+        "tolerance": 6,
+        "unit": "m⁻¹"
+      },
+      "explanation": "n = B / (μ₀ I) = 2,4·10⁻³ / (4π·10⁻⁷ × 1,6) ≈ 1194 m⁻¹, soit environ 1190. La mesure du champ permet de compter les spires sans les voir.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Classe ces quatre solénoïdes longs par valeur croissante du champ au centre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 500 m⁻¹ et I = 2,0 A"
+        },
+        {
+          "id": "b",
+          "text": "n = 4000 m⁻¹ et I = 0,10 A"
+        },
+        {
+          "id": "c",
+          "text": "n = 1000 m⁻¹ et I = 1,5 A"
+        },
+        {
+          "id": "d",
+          "text": "n = 2000 m⁻¹ et I = 1,0 A"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "B est proportionnelle au produit n I : 400, 1000, 1500 et 2000 A par mètre. Ni n seul ni I seul ne permet de classer.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les affirmations exactes sur un solénoïde long parcouru par un courant continu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler l'intensité double la valeur du champ au centre"
+        },
+        {
+          "id": "b",
+          "text": "Inverser le courant change le sens de B⃗, pas sa valeur"
+        },
+        {
+          "id": "c",
+          "text": "À n et I fixés, un diamètre double donne un champ double"
+        },
+        {
+          "id": "d",
+          "text": "À n et I fixés, l'allonger change à peine le champ au centre"
+        },
+        {
+          "id": "e",
+          "text": "À l'extérieur de la bobine, aucun champ n'est créé"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "B = μ₀ n I est proportionnelle à I et ne contient ni le diamètre ni, à n fixé, la longueur d'une bobine déjà longue. À l'extérieur, le spectre ressemble à celui d'un aimant droit : le champ n'y est pas absent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la figure, le point P est à l'intérieur du solénoïde et le point Q au-dessus, à l'extérieur. Vers où pointe le pôle nord d'une aiguille en P, puis en Q ?\n<svg viewBox=\"0 0 340 150\"><title>Solénoïde horizontal, courant montant dans les fils de devant, point P à l'intérieur sur l'axe et point Q à l'extérieur au-dessus du milieu</title><rect x=\"90\" y=\"70\" width=\"160\" height=\"60\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"99.3\" y1=\"70\" x2=\"107.3\" y2=\"130\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"126\" y1=\"70\" x2=\"134\" y2=\"130\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"152.7\" y1=\"70\" x2=\"160.7\" y2=\"130\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"179.3\" y1=\"70\" x2=\"187.3\" y2=\"130\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"206\" y1=\"70\" x2=\"214\" y2=\"130\" stroke=\"#475569\" stroke-width=\"2.2\"/><line x1=\"232.7\" y1=\"70\" x2=\"240.7\" y2=\"130\" stroke=\"#475569\" stroke-width=\"2.2\"/><polygon points=\"181.5,88 189.7,100 176.8,101.7\" fill=\"#c2410c\"/><text x=\"197.3\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text><line x1=\"40\" y1=\"100\" x2=\"90\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"250\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"122\" cy=\"100\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"122\" y=\"88\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"170\" cy=\"34\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"188\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "En P vers la gauche ; en Q vers la droite"
+        },
+        {
+          "id": "b",
+          "text": "En P vers la droite ; en Q vers la gauche",
+          "misconceptionTag": "phys.mag.face-bobine-regle-inversee"
+        },
+        {
+          "id": "c",
+          "text": "En P vers la gauche ; en Q vers la gauche",
+          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+        },
+        {
+          "id": "d",
+          "text": "En P vers la droite ; en Q vers la droite",
+          "misconceptionTag": "phys.mag.lignes-champ-mal-lues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le courant monte dans les fils de devant : main droite, B⃗ intérieur va vers la gauche. La face gauche est nord ; dehors les lignes repartent de la face gauche vers la face droite, donc vers la droite au-dessus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un aimant crée au centre d'un solénoïde (n = 1500 m⁻¹) un champ de 4,0 mT perpendiculaire à l'axe. Courant établi, une aiguille placée là fait 53° avec l'axe. Champ terrestre négligeable. Quelle est l'intensité I ? On donne μ₀ = 4π·10⁻⁷ S.I.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,3 A"
+        },
+        {
+          "id": "b",
+          "text": "1,6 A"
+        },
+        {
+          "id": "c",
+          "text": "2,1 A"
+        },
+        {
+          "id": "d",
+          "text": "2,8 A",
+          "misconceptionTag": "phys.mag.angle-axe-meridien-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec l'axe, l'angle β vérifie tan β = B aimant / Bs : Bs = 4,0 / tan 53° ≈ 3,0 mT. Puis I = Bs / (μ₀ n) = 3,0·10⁻³ / (4π·10⁻⁷ × 1500) ≈ 1,6 A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "M et N sont diamétralement opposés sur une même ligne de champ d'un fil rectiligne. Un teslamètre y lit la même valeur. Que dire de B⃗(M) et B⃗(N) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux vecteurs sont égaux",
+          "misconceptionTag": "phys.mag.uniforme-valeur-seule"
+        },
+        {
+          "id": "b",
+          "text": "Leurs directions sont perpendiculaires"
+        },
+        {
+          "id": "c",
+          "text": "Chacun est dirigé vers le fil",
+          "misconceptionTag": "phys.mag.champ-fil-mal-dirige"
+        },
+        {
+          "id": "d",
+          "text": "Même direction, mais sens contraires"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux points sont aux bouts d'un diamètre : les tangentes au cercle y sont parallèles. En tournant sur le cercle, B⃗ garde le même sens de parcours, ce qui donne des sens opposés à ces deux endroits. Une même valeur ne fait pas des vecteurs égaux.",
+      "difficulty": 3
+    }
+  ]
+}
