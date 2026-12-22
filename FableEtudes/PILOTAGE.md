@@ -184,7 +184,7 @@ Lecture des colonnes :
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 🟡 4/12 | — pas d'examen national | écrire les ch. 05-12 ; réponses imprimées fausses listées au §6 de la fiche |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/13 (ch.01–03) | — pas d'examen national | écrire les ch.04–13 (campagne en cours) ; p.277 du manuel = doublon de p.276 |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 3/16 (ch.01-03) | — pas d'examen national | écrire les ch.04-16 (campagne en cours) |
-| physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 3/13 | — pas d'examen national | écrire la matière (10 chapitres) |
+| physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 6/13 | — pas d'examen national | écrire la matière (7 chapitres) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |

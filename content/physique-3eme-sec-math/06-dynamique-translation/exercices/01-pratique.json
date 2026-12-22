@@ -1,0 +1,196 @@
+{
+  "title": "⭐ Exercice : Les premiers bilans de forces",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un mobile se déplace sur un axe (O, i⃗) avec x = 4,0 t² − 3,0 t (en m, t en s), dans un référentiel galiléen. La somme des forces qu'il subit a pour coordonnée ΣF_x = 6,0 N. Quelle est sa masse, en kg ?",
+      "answerKey": {
+        "value": 0.75,
+        "unit": "kg",
+        "tolerance": 0.01
+      },
+      "explanation": "On dérive deux fois : v_x = 8,0 t − 3,0 puis a_x = 8,0 m/s², constante. La deuxième loi donne m = ΣF_x/a_x = 6,0/8,0 = 0,75 kg. Prendre 4,0 pour l'accélération oublie que x contient ½ a t².",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range les étapes de la démarche qui permet de trouver l'accélération d'un solide à partir des forces qu'il subit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Projeter la relation vectorielle sur les axes du repère"
+        },
+        {
+          "id": "b",
+          "text": "Préciser le référentiel galiléen et le système étudié"
+        },
+        {
+          "id": "c",
+          "text": "Écrire ΣF⃗_ext = m a⃗_G"
+        },
+        {
+          "id": "d",
+          "text": "Recenser et représenter les forces extérieures"
+        },
+        {
+          "id": "e",
+          "text": "Résoudre les équations et contrôler les unités"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "On dit d'abord quoi et par rapport à quoi on étudie ; le bilan des forces dépend de ce choix. La relation vectorielle vient ensuite, puis sa projection, enfin la résolution et le contrôle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une table horizontale sans frottement, un palet de 6,5 kg subit deux forces horizontales perpendiculaires, de 12 N et 5,0 N. Quelle est la valeur de son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,1 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "2,0 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "2,6 m/s²",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        },
+        {
+          "id": "d",
+          "text": "13 m/s²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les forces sont perpendiculaires : ΣF = √(12² + 5,0²) = 13 N, donc a = 13/6,5 = 2,0 m/s². Additionner les valeurs (17 N) donne 2,6 ; les soustraire donne 1,1 ; 13 est la force en newtons.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide de 5,0 kg glisse sur un plan incliné de 20° (sin 20° = 0,342 ; cos 20° = 0,940 ; g = 9,8 m/s²). Quelle est la valeur de la réaction normale du plan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17 N",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "b",
+          "text": "46 N"
+        },
+        {
+          "id": "c",
+          "text": "49 N",
+          "misconceptionTag": "phys.dyn.reaction-egale-au-poids"
+        },
+        {
+          "id": "d",
+          "text": "52 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur la normale, l'accélération est nulle : R_N = m g cos α = 49 × 0,940 ≈ 46 N. La valeur 49 N est le poids entier, 17 N sa composante le long de la pente, et 52 N vient d'une division par le cosinus.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un solide en translation est étudié sur un axe orienté dans le sens de son mouvement. Le frottement, quand il existe, vaut f. Associe chaque situation à son accélération algébrique.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Il descend une pente lisse"
+        },
+        {
+          "id": "l2",
+          "text": "Il descend une pente rugueuse"
+        },
+        {
+          "id": "l3",
+          "text": "Il monte une pente rugueuse, lancé vers le haut"
+        },
+        {
+          "id": "l4",
+          "text": "Il glisse sur un sol horizontal rugueux, sans traction"
+        },
+        {
+          "id": "r1",
+          "text": "g sin α"
+        },
+        {
+          "id": "r2",
+          "text": "g sin α − f/m"
+        },
+        {
+          "id": "r3",
+          "text": "−g sin α − f/m"
+        },
+        {
+          "id": "r4",
+          "text": "−f/m"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "La composante du poids vaut +m g sin α en descendant et −m g sin α en montant ; sur l'horizontale elle est nulle. Le frottement, opposé au mouvement, est toujours compté négativement sur cet axe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une personne de 60 kg est debout sur un pèse-personne dans un ascenseur qui monte en ralentissant à 1,0 m/s² (g = 9,8 m/s²). Quelle force le plateau exerce-t-il sur elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "60 N",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "b",
+          "text": "528 N"
+        },
+        {
+          "id": "c",
+          "text": "588 N",
+          "misconceptionTag": "phys.dyn.reaction-egale-au-poids"
+        },
+        {
+          "id": "d",
+          "text": "648 N",
+          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'ascenseur monte en ralentissant : a⃗ est vers le bas. Sur un axe vers le bas, m g − R = m a, donc R = 60 × (9,8 − 1,0) = 528 N. La valeur 60 N oublie le poids, 588 N suppose R = m g, et 648 N oriente a⃗ comme la vitesse.",
+      "difficulty": 2
+    }
+  ]
+}
