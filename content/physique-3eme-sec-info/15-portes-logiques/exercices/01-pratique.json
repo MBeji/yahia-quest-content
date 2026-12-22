@@ -1,0 +1,172 @@
+{
+  "title": "⭐ Pratique : Niveaux, portes et boîtiers",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "On applique la même tension de 4,0 V à l'entrée de trois portes CMOS, alimentées sous 5 V, 9 V et 12 V. Chacune bascule à la moitié de sa tension d'alimentation. Quels niveaux lisent-elles, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ; 0 ; 0",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+        },
+        {
+          "id": "b",
+          "text": "0 ; 1 ; 1",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "1 ; 0 ; 0"
+        },
+        {
+          "id": "d",
+          "text": "1 ; 1 ; 1",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les seuils valent 2,5 V, 4,5 V et 6 V. 4,0 V dépasse seulement le premier : 1 ; 0 ; 0. La même tension peut donc être un niveau 1 pour une porte et un niveau 0 pour une autre. Il ne suffit pas qu'elle soit non nulle pour valoir 1, et elle n'a pas besoin d'atteindre l'alimentation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un interrupteur fermé vaut 1, une lampe allumée donne s = 1. K1, K2 et K3 correspondent à a, b et c. Quelle écriture décrit ce montage ?\n<svg viewBox=\"0 0 340 154\"><title>Une pile alimente une lampe à travers K1 et K2 montés en dérivation, l’ensemble étant en série avec K3</title><line x1=\"30\" y1=\"50\" x2=\"30\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"21\" y=\"86\" width=\"18\" height=\"18\" fill=\"#ffffff\" stroke=\"none\"/><line x1=\"18\" y1=\"91\" x2=\"42\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"24\" y1=\"99\" x2=\"36\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"3.2\"/><text x=\"48\" y=\"99\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><line x1=\"30\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"140\" x2=\"300\" y2=\"110\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"300\" cy=\"96\" r=\"13\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"291\" y1=\"87\" x2=\"309\" y2=\"105\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"309\" y1=\"87\" x2=\"291\" y2=\"105\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"280\" y=\"101\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">L</text><line x1=\"30\" y1=\"50\" x2=\"70\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"70\" cy=\"50\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"70\" y1=\"28\" x2=\"70\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"28\" x2=\"92\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"72\" x2=\"92\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"28\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"114\" cy=\"28\" r=\"3\" fill=\"#0f172a\"/><line x1=\"92\" y1=\"28\" x2=\"112\" y2=\"17\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"103\" y=\"13\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">K1</text><circle cx=\"92\" cy=\"72\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"114\" cy=\"72\" r=\"3\" fill=\"#0f172a\"/><line x1=\"92\" y1=\"72\" x2=\"112\" y2=\"61\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"103\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">K2</text><line x1=\"114\" y1=\"28\" x2=\"136\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"114\" y1=\"72\" x2=\"136\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"136\" y1=\"28\" x2=\"136\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"136\" cy=\"50\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"136\" y1=\"50\" x2=\"190\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"190\" cy=\"50\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"50\" r=\"3\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"50\" x2=\"210\" y2=\"39\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"201\" y=\"35\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">K3</text><line x1=\"212\" y1=\"50\" x2=\"300\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "s = (a + b) · c"
+        },
+        {
+          "id": "b",
+          "text": "s = a + b + c",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "c",
+          "text": "s = (a · b) + c",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "d",
+          "text": "s = a · b · c",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "K1 et K2 en dérivation donnent a + b. Cet ensemble est en série avec K3, ce qui ajoute un ET avec c : s = (a + b) · c. Fermer K1 et K3 suffit à allumer la lampe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En norme européenne, que représente un rectangle marqué « ≥1 » dont la sortie porte un petit rond ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une porte NON-ET",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une porte ET",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Une porte OU",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Une porte NON-OU"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "« ≥1 » signifie « au moins une entrée à 1 » : c'est le OU. Le petit rond en sortie ajoute l'inversion, d'où la porte NON-OU. Le manuel dessine la même porte avec une ogive suivie d'un rond.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut alimenter avec la même source un circuit TTL de la série 74 et un circuit CMOS de la série 4000. Quelle tension convient aux deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 V",
+          "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
+        },
+        {
+          "id": "b",
+          "text": "5 V"
+        },
+        {
+          "id": "c",
+          "text": "12 V",
+          "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
+        },
+        {
+          "id": "d",
+          "text": "18 V",
+          "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La TTL de la série 74 s'alimente sous 5 V. La CMOS de la série 4000 accepte de 3 V à 18 V, donc aussi 5 V. Les trois autres tensions conviennent à la CMOS seule.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un 7400 est alimenté sous 5 V. On relie ses broches 9 et 10 à la masse. Quelle tension idéale mesure-t-on sur la broche 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 V",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1 V",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+        },
+        {
+          "id": "c",
+          "text": "2,5 V",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+        },
+        {
+          "id": "d",
+          "text": "5 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les broches 9 et 10 sont les entrées d'une porte NON-ET de sortie 8. Avec deux entrées à 0, le ET vaut 0 et son complément 1 : la broche 8 est à 5 V. 2,5 V est l'ordre de grandeur du seuil d'entrée, pas une tension de sortie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les entrées e1 et e2 sont appliquées à une porte ET. Quel chronogramme représente sa sortie ?\n<svg viewBox=\"0 0 340 286\"><title>Chronogrammes des entrées e1 et e2, puis quatre chronogrammes de sortie numérotés</title><line x1=\"56\" y1=\"10\" x2=\"56\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"102\" y1=\"10\" x2=\"102\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"148\" y1=\"10\" x2=\"148\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"194\" y1=\"10\" x2=\"194\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"240\" y1=\"10\" x2=\"240\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"286\" y1=\"10\" x2=\"286\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"332\" y1=\"10\" x2=\"332\" y2=\"272\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"56\" y1=\"44\" x2=\"340\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"37\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">e1</text><text x=\"50\" y=\"48\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"26\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,22 102,22 102,22 148,22 148,44 194,44 194,44 240,44 240,22 286,22 286,44 332,44\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"88\" x2=\"340\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"81\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">e2</text><text x=\"50\" y=\"92\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"70\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,88 102,88 102,66 148,66 148,66 194,66 194,88 240,88 240,66 286,66 286,66 332,66\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"132\" x2=\"340\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"125\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">①</text><text x=\"50\" y=\"136\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"114\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,110 102,110 102,110 148,110 148,110 194,110 194,132 240,132 240,110 286,110 286,110 332,110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"176\" x2=\"340\" y2=\"176\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"169\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">②</text><text x=\"50\" y=\"180\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"158\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,154 102,154 102,176 148,176 148,154 194,154 194,154 240,154 240,176 286,176 286,154 332,154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"220\" x2=\"340\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"213\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">③</text><text x=\"50\" y=\"224\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"202\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,220 102,220 102,198 148,198 148,220 194,220 194,220 240,220 240,198 286,198 286,220 332,220\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"264\" x2=\"340\" y2=\"264\" stroke=\"#0f172a\" stroke-width=\"0.9\"/><text x=\"34\" y=\"257\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">④</text><text x=\"50\" y=\"268\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"50\" y=\"246\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><polyline points=\"56,242 102,242 102,264 148,264 148,242 194,242 194,264 240,264 240,264 286,264 286,242 332,242\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chronogramme ①",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Chronogramme ②",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "Chronogramme ③"
+        },
+        {
+          "id": "d",
+          "text": "Chronogramme ④",
+          "misconceptionTag": "phys.logic.ou-exclusif-confondu"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La sortie d'un ET est à 1 seulement sur les intervalles où e1 et e2 sont tous deux à 1, ici le deuxième et le cinquième. Les autres tracés correspondent au OU, au NON-ET et au OU exclusif des mêmes entrées.",
+      "difficulty": 2
+    }
+  ]
+}
