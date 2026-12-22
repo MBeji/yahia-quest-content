@@ -10,7 +10,7 @@ Un atelier reçoit une pièce de laiton de 250 g, alliage contenant en masse 70 
 Combien de moles de chaque métal la pièce renferme-t-elle ?
 
 ::: definition
-**Masse molaire** — La masse molaire M d'une espèce chimique est la masse d'une mole de cette espèce, en g·mol⁻¹. Un échantillon de masse m contient la quantité de matière :
+**Masse molaire** — C'est ce que pèse une mole d'une espèce chimique ; on la note M, en g·mol⁻¹. Un échantillon de masse m contient alors la quantité de matière :
 $$ n = m / M $$
 :::
 
@@ -231,7 +231,7 @@ Le tableau lit la relation de deux façons : il faut assez de moles (C₀ · V�
 1. Il faut n = C · V = 0,020 × 0,250 = 5,0·10⁻³ mol.
 2. A n'en contient pas assez ; B est moins concentrée que la solution voulue, et l'eau ne peut que l'appauvrir.
 3. Avec C : V₀ = n / C₀ = 5,0·10⁻³ / 0,080 = 0,0625 L, soit 62,5 mL.
-4. On verse ces 62,5 mL (burette graduée) dans une fiole jaugée de 250 mL, on complète au trait et on agite.
+4. On verse ces 62,5 mL (burette graduée de 50 mL, en deux fois) dans une fiole jaugée de 250 mL, on complète au trait et on agite.
 
 :::
 
@@ -278,7 +278,7 @@ $$ G = 1 / R = I / U $$
 <path d="M155 30 H230 V95" stroke="#0f172a" stroke-width="1.6" fill="none"/>
 <circle cx="40" cy="105" r="15" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
 <text x="40" y="110" text-anchor="middle" font-size="16" fill="#0f172a">~</text>
-<text x="40" y="138" text-anchor="middle" font-size="12" fill="#0f172a">GBF</text>
+<text x="48" y="138" text-anchor="start" font-size="12" fill="#0f172a">GBF</text>
 <path d="M40 120 V165 H105 V70 H180 V95" stroke="#0f172a" stroke-width="1.6" fill="none"/>
 <rect x="151" y="126" width="108" height="59" fill="#e0f2fe" stroke="none" stroke-width="1.4"/>
 <path d="M150 110 V185 H260 V110" stroke="#0f172a" stroke-width="1.6" fill="none"/>
@@ -326,7 +326,7 @@ Conductance : G = 1 / R = I / U, en siemens.
 
 ## 📈 La courbe d'étalonnage
 
-Une eau contient du nitrate de potassium en quantité inconnue. Sa conductance, 0,725 mS, ne dit rien tant qu'on ne la compare pas à des solutions connues.
+Une eau contient du nitrate de potassium, seul électrolyte dissous, en quantité inconnue. Sa conductance, 0,725 mS, ne dit rien tant qu'on ne la compare pas à des solutions connues.
 Comment passer de ce nombre à une concentration ?
 
 ::: definition
@@ -376,7 +376,7 @@ Gamme (C en mmol·L⁻¹ ; G en mS) : (1 ; 0,145), (2 ; 0,290), (4 ; 0,580), (6 
 :::
 
 ::: piege
-**Erreur : prolonger la droite au-delà du dernier étalon.** Pour une solution de G = 3,0 mS, on serait tenté de calculer 3,0 / 0,145. Or rien n'a été vérifié au-delà de 8 mmol·L⁻¹, où la proportionnalité peut cesser : la droite ne vaut que dans le domaine de la gamme.
+**Erreur : prolonger la droite au-delà du dernier étalon.** Pour une solution de G = 3,0 mS, on serait tenté de calculer 3,0 / 0,145. Or rien n'a été vérifié au-delà de 8 mmol·L⁻¹, où la proportionnalité peut cesser : la droite ne vaut que dans le domaine de la gamme. De même, sous le premier étalon, on complète la gamme par des solutions plus diluées.
 :::
 
 ::: methode
@@ -402,7 +402,7 @@ Dans le domaine étalonné, G = k · C : la courbe convertit une conductance en 
 
 ## 💉 Solution trop concentrée : diluer avant de mesurer
 
-Contre une carence en potassium (hypokaliémie), on injecte une solution de chlorure de potassium. Une ampoule de 20,0 mL annonce 1,50 g de KCl ; la gamme étalon disponible va de 0,40 à 2,4 mmol·L⁻¹.
+Contre une carence en potassium (hypokaliémie), on administre du chlorure de potassium, dilué dans une perfusion. Une ampoule de 10,0 mL annonce 0,75 g de KCl ; la gamme étalon disponible va de 0,40 à 2,4 mmol·L⁻¹.
 Comment vérifier l'étiquette ?
 
 ::: definition
@@ -420,15 +420,15 @@ L'étiquette sert seulement à prévoir un F convenable ; c'est la mesure qui ju
 ::: exemple Contrôler l'ampoule
 Droite de la gamme : G = 0,150 × C (G en mS, C en mmol·L⁻¹). M(KCl) = 74,6 g·mol⁻¹.
 
-1. C attendue = 1,50 / (74,6 × 0,0200) ≈ 1,0 mol·L⁻¹, environ 400 fois le plus grand étalon : on choisit F = 500 (1,0 mL complété à 500 mL).
+1. C attendue = 0,75 / (74,6 × 0,0100) ≈ 1,0 mol·L⁻¹, environ 400 fois le plus grand étalon : on choisit F = 500 (1,0 mL complété à 500 mL).
 2. La solution diluée donne G_d = 0,297 mS, d'où C_d = 0,297 / 0,150 = 1,98 mmol·L⁻¹, dans la gamme.
 3. C = F · C_d = 500 × 1,98 = 990 mmol·L⁻¹ = 0,990 mol·L⁻¹.
-4. m = C · V · M = 0,990 × 0,0200 × 74,6 ≈ 1,48 g : à 2 % près, l'étiquette est confirmée.
+4. m = C · V · M = 0,990 × 0,0100 × 74,6 ≈ 0,74 g : à 2 % près, l'étiquette est confirmée.
 
 :::
 
 ::: piege
-**Erreur : s'arrêter à la concentration de la solution diluée.** La courbe donne 1,98 mmol·L⁻¹, soit seulement 3 mg de KCl dans 20 mL. Ce nombre décrit la solution mesurée : on multiplie par F pour revenir à l'ampoule.
+**Erreur : s'arrêter à la concentration de la solution diluée.** La courbe donne 1,98 mmol·L⁻¹, soit seulement 1,5 mg de KCl dans 10 mL. Ce nombre décrit la solution mesurée : on multiplie par F pour revenir à l'ampoule.
 :::
 
 ::: methode
@@ -440,12 +440,12 @@ Droite de la gamme : G = 0,150 × C (G en mS, C en mmol·L⁻¹). M(KCl) = 74,6 
 
 :::
 
-::: verifie À toi : quel facteur ?
-Une solution est estimée à 0,60 mol·L⁻¹ et la gamme couvre 0,50 à 5,0 mmol·L⁻¹. Parmi F = 50, 200 et 2 000, lequel convient ?
+::: verifie À toi : encore trop concentrée
+Une solution déjà diluée 20 fois donne G = 3,9 mS, alors que le dernier étalon est à 1,2 mS. On la dilue encore 4 fois. La nouvelle mesure devrait-elle entrer dans la gamme, et par quel facteur total faudra-t-il multiplier la concentration lue ?
 
 ---
 
-C / F vaut 12, 3,0 puis 0,30 mmol·L⁻¹. Seul F = 200 place la solution diluée entre 0,50 et 5,0 mmol·L⁻¹.
+G devrait être divisée par 4 environ : 3,9 / 4 ≈ 1,0 mS, sous 1,2 mS, donc dans la gamme. Les facteurs se multiplient : F = 20 × 4 = 80.
 :::
 
 ::: retenir
