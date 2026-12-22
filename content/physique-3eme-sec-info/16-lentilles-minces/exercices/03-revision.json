@@ -82,8 +82,7 @@
       "options": [
         {
           "id": "a",
-          "text": "5,0 cm après la lentille",
-          "misconceptionTag": "phys.lent.divergente-image-reelle"
+          "text": "10 cm avant la lentille, en F'"
         },
         {
           "id": "b",
@@ -91,8 +90,7 @@
         },
         {
           "id": "c",
-          "text": "10 cm avant la lentille, en F'",
-          "misconceptionTag": "phys.lent.foyer-secondaire-oublie"
+          "text": "20 cm avant la lentille"
         },
         {
           "id": "d",
@@ -116,72 +114,60 @@
       "difficulty": 2
     },
     {
-      "prompt": "On accole à une lentille convergente de vergence + 6,0 δ une seconde lentille. Un faisceau parallèle traverse alors l'ensemble sans changer de direction. Quelle est la seconde lentille ?",
+      "prompt": "On accole à une lentille convergente de vergence + 6,0 δ une seconde lentille. Un faisceau parallèle traverse alors l'ensemble sans changer de direction. Que vaut OF' pour cette seconde lentille ?",
       "options": [
         {
           "id": "a",
-          "text": "Divergente, |OF'| = 16,7 cm"
+          "text": "− 16,7 cm"
         },
         {
           "id": "b",
-          "text": "Convergente, |OF'| = 16,7 cm",
-          "misconceptionTag": "phys.lent.accolement-mal-juge"
+          "text": "− 6,0 cm",
+          "misconceptionTag": "phys.lent.focale-mal-deduite"
         },
         {
           "id": "c",
-          "text": "Divergente, |OF'| = 6,0 cm",
+          "text": "− 1,7 cm",
           "misconceptionTag": "phys.lent.focale-mal-deduite"
         },
         {
           "id": "d",
-          "text": "Divergente, |OF'| = 1,7 cm",
+          "text": "− 0,17 cm",
           "misconceptionTag": "phys.lent.focale-mal-deduite"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un ensemble qui ne dévie pas la lumière a une vergence nulle : C₂ = − 6,0 δ, lentille divergente. |OF'| = 1 / 6,0 ≈ 0,167 m, soit 16,7 cm. La vergence n'est pas une longueur, et le résultat obtenu est en mètres.",
+      "explanation": "Un ensemble qui ne dévie pas la lumière a une vergence nulle : C₂ = − 6,0 δ. OF' = 1 / (− 6,0) ≈ − 0,167 m, soit − 16,7 cm : la lentille est divergente. La vergence n'est pas une longueur, et le résultat obtenu est en mètres.",
       "difficulty": 2
     },
     {
-      "type": "ordering",
-      "prompt": "Range les éléments dans l'ordre où la lumière, puis le signal, les atteignent dans un lecteur de CD.",
+      "type": "multi",
+      "prompt": "Une lentille convergente de distance focale 12 cm donne d'un objet réel une image renversée, deux fois plus petite que lui. Sans déplacer l'objet, on la remplace par une lentille divergente de même distance focale. Coche les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Capteur"
+          "text": "L'objet est à 36 cm de la lentille"
         },
         {
           "id": "b",
-          "text": "Circuits qui produisent le son"
+          "text": "La nouvelle image est à 9,0 cm de la lentille, du côté de l'objet"
         },
         {
           "id": "c",
-          "text": "Diode laser"
+          "text": "La nouvelle image est plus grande que la première"
         },
         {
           "id": "d",
-          "text": "Surface du disque"
-        },
-        {
-          "id": "e",
-          "text": "Lentille, au premier passage"
-        },
-        {
-          "id": "f",
-          "text": "Prisme, au premier passage"
+          "text": "Un écran placé 18 cm après la lentille recueille la nouvelle image"
         }
       ],
       "answerKey": {
-        "order": [
-          "c",
-          "f",
-          "e",
-          "d",
+        "correct": [
           "a",
           "b"
         ]
       },
-      "explanation": "La diode émet le faisceau, le prisme le dirige vers le disque et la lentille le focalise sur la piste. La lumière renvoyée va ensuite au capteur, qui la convertit en tension, exploitée par les circuits électroniques.",
+      "explanation": "Avec la convergente, γ = − 0,5 donc OA' = − 0,5 × OA ; la relation donne − 3 / OA = 1 / 12, soit OA = − 36 cm. Avec la divergente, OF' = − 12 cm : 1 / OA' = − 1 / 12 − 1 / 36 = − 1 / 9, donc OA' = − 9,0 cm : l'image est virtuelle, aucun écran ne la recueille. Son grandissement vaut (− 9,0) / (− 36) = 0,25 : elle est plus petite que la première. Les 18 cm étaient la position de la première image.",
       "difficulty": 2
     }
   ]

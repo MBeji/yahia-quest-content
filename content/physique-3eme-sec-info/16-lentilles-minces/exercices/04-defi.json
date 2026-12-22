@@ -15,11 +15,11 @@
         "unit": "cm"
       },
       "explanation": "On pose |OA| = x, d'où OA' = 90 − x. La relation 1 / x + 1 / (90 − x) = 1 / 20 donne x (90 − x) = 1800, soit x = 30 cm ou 60 cm. La plus grande image correspond à x = 30 : γ = OA' / OA = 60 / (− 30) = − 2, donc A'B' = − 2,0 cm.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une lentille convergente donne d'un objet une image de grandissement γ = − 3. On éloigne l'objet de 16 cm de la lentille : le grandissement devient γ = − 1. Calcule la distance focale, en centimètres.",
+      "prompt": "Une lentille convergente donne d'un objet réel une image de grandissement γ = − 3. On recule l'objet de 16 cm, la lentille restant fixe : le grandissement devient γ = − 1. Calcule la distance focale, en centimètres.",
       "answerKey": {
         "value": 24,
         "tolerance": 0.3,
@@ -40,30 +40,14 @@
       "difficulty": 3
     },
     {
-      "prompt": "On accole une lentille L, inconnue, à une lentille de + 10 δ. L'ensemble donne d'un objet réel placé à 30 cm une image réelle, deux fois plus grande que l'objet. Quelle est la vergence de L ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "− 11,7 δ",
-          "misconceptionTag": "phys.lent.oa-objet-reel-positif"
-        },
-        {
-          "id": "b",
-          "text": "− 8,3 δ",
-          "misconceptionTag": "phys.lent.grandissement-mal-lu"
-        },
-        {
-          "id": "c",
-          "text": "− 5,0 δ"
-        },
-        {
-          "id": "d",
-          "text": "+ 5,0 δ",
-          "misconceptionTag": "phys.lent.accolement-mal-juge"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Image réelle d'un objet réel : elle est renversée, γ = − 2, et OA' = γ × OA = + 0,60 m avec OA = − 0,30 m. L'ensemble vaut C = 1 / 0,60 + 1 / 0,30 = 5,0 δ. Donc C(L) = 5,0 − 10 = − 5,0 δ : L est divergente.",
+      "type": "numeric",
+      "prompt": "Avec une lentille de + 10 δ, l'image d'un objet réel est nette sur un écran placé à 15 cm de la lentille. Sans déplacer l'objet, on accole à cette lentille une seconde lentille de − 5,0 δ. À quelle distance des lentilles, en centimètres, faut-il placer l'écran ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "Première image : 1 / OA = 1 / OA' − C = 1 / 0,15 − 10 = − 3,33 m⁻¹, donc OA = − 0,30 m. L'ensemble accolé a pour vergence 10 − 5,0 = + 5,0 δ. Alors 1 / OA' = 5,0 − 3,33 = 1,67 m⁻¹, soit OA' = + 0,60 m : l'écran doit être à 60 cm. Prendre 1 / 5,0 = 20 cm serait oublier que l'objet n'est pas à l'infini.",
       "difficulty": 3
     },
     {
