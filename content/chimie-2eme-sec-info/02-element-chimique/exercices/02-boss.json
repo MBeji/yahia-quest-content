@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le détective des éléments",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un airbag, l'azoture de sodium se décompose lors d'un choc :\n2 NaN₃ → 2 Na + x N₂\nQuelle valeur de x assure que tout l'élément azote du réactif se retrouve dans le gaz ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Deux entités NaN₃ renferment 2 × 3 = 6 atomes d'azote. Chaque molécule N₂ en contient 2, donc x = 6 / 2 = 3 ✓. Le sodium est lui aussi conservé : 2 atomes de part et d'autre.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On chauffe fortement de l'oxyde de fer (III) avec du carbone :\n2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂\nCocher toutes les conclusions exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le carbone du solide se retrouve dans le gaz formé"
+        },
+        {
+          "id": "b",
+          "text": "Le métal obtenu vient de l'élément fer de l'oxyde"
+        },
+        {
+          "id": "c",
+          "text": "Le chauffage a créé du fer qui n'existait pas"
+        },
+        {
+          "id": "d",
+          "text": "L'oxygène du CO₂ vient de l'oxyde de fer (III)"
+        },
+        {
+          "id": "e",
+          "text": "L'élément oxygène a disparu avec l'oxyde"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les éléments se conservent : le carbone passe dans le CO₂, le fer du métal était dans l'oxyde Fe₂O₃, et l'oxygène de ce même oxyde se retrouve dans le CO₂ ✓. Aucun élément n'est créé ni ne disparaît.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On verse de la soude dans une solution de chlorure de fer (III), puis on filtre. On obtient un solide rouille et un liquide limpide. Où se trouvent les éléments fer et sodium ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fer dans le solide, sodium dans le liquide"
+        },
+        {
+          "id": "b",
+          "text": "Sodium dans le solide, fer dans le liquide"
+        },
+        {
+          "id": "c",
+          "text": "Les deux éléments dans le solide rouille"
+        },
+        {
+          "id": "d",
+          "text": "Fer dans le solide, sodium disparu",
+          "misconceptionTag": "phys.elem.element-non-conserve"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le solide rouille est l'hydroxyde de fer (III) Fe(OH)₃ : il renferme le fer. Les ions Na⁺ apportés par la soude restent dissous dans le liquide, ils figurent des deux côtés de l'équation ✓. Aucun élément ne disparaît au cours d'une réaction.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On connaît quatre noyaux, P, Q, R et U.\nP : 7 protons, 7 neutrons\nQ : Z = 6, A = 14\nR : A = 15, 8 neutrons\nU : 6 protons, 6 neutrons\nCocher tous les couples d'isotopes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "P et Q"
+        },
+        {
+          "id": "b",
+          "text": "P et R"
+        },
+        {
+          "id": "c",
+          "text": "Q et R"
+        },
+        {
+          "id": "d",
+          "text": "Q et U"
+        },
+        {
+          "id": "e",
+          "text": "R et U"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "On calcule Z pour chaque noyau : P a Z = 7 ; Q a Z = 6 et 8 neutrons ; R a Z = 15 − 8 = 7 ; U a Z = 6. Les couples de même Z et de neutrons différents sont P et R (azote) et Q et U (carbone) ✓. P et Q ont le même A, Q et R le même nombre de neutrons : ce ne sont pas des isotopes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'argent (Z = 47) est ici supposé formé de deux isotopes : 52 % de ¹⁰⁷₄₇Ag et 48 % d'un isotope inconnu (proportions arrondies). En prenant pour masse molaire de chaque isotope son nombre de masse, la masse molaire de l'argent vaut 107,96 g·mol⁻¹. Combien de neutrons contient le noyau de l'isotope inconnu ?",
+      "answerKey": {
+        "value": 62
+      },
+      "explanation": "On écrit (52 × 107 + 48 × A) / 100 = 107,96, soit 5564 + 48 A = 10796 et A = 109. Le nombre de neutrons vaut alors N = A − Z = 109 − 47 = 62 ✓. Le nombre 109 compte tous les nucléons, pas les seuls neutrons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur le schéma, les lettres A à D repèrent les transformations du cycle de l'azote. Un sol épuisé manque d'ions nitrate. L'agriculteur y cultive de la luzerne, puis enfouit les plants. Quelle suite de transformations mène l'azote de l'air jusqu'aux ions nitrate du sol ?\n<svg viewBox=\"0 0 360 230\"><title>Cycle de l'azote avec quatre flèches repérées A, B, C et D</title><g stroke=\"#0f172a\" stroke-width=\"2\" fill=\"none\"><path d=\"M125 45 L215 45\"/><path d=\"M285 70 L285 150\"/><path d=\"M225 180 L135 180\"/><path d=\"M70 155 L70 75\"/></g><g fill=\"#0f172a\"><polygon points=\"218,45 205,39 205,51\"/><polygon points=\"285,153 279,140 291,140\"/><polygon points=\"132,180 145,174 145,186\"/><polygon points=\"70,72 64,85 76,85\"/></g><g font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"70\" y=\"50\">N₂</text><text x=\"290\" y=\"42\">Produits</text><text x=\"290\" y=\"58\">organiques</text><text x=\"285\" y=\"185\">NH₄⁺</text><text x=\"70\" y=\"185\">NO₃⁻</text><text x=\"170\" y=\"30\">A</text><text x=\"305\" y=\"115\">B</text><text x=\"180\" y=\"205\">C</text><text x=\"50\" y=\"120\">D</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, puis B, puis C"
+        },
+        {
+          "id": "b",
+          "text": "C, puis B, puis A"
+        },
+        {
+          "id": "c",
+          "text": "A, puis D"
+        },
+        {
+          "id": "d",
+          "text": "D seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La luzerne est une légumineuse : ses bactéries fixent le diazote, c'est la flèche A, la fixation. Les plants enfouis sont décomposés en ions ammonium, flèche B, la décomposition, que la flèche C, la nitrification, change en ions nitrate ✓. La flèche D, la dénitrification, fait le trajet contraire, des nitrates vers l'air.",
+      "difficulty": 3
+    }
+  ]
+}

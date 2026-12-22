@@ -1,0 +1,135 @@
+{
+  "title": "⭐⭐ Révision : Force de Laplace",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un fil de 25 cm est parcouru par 4,0 A. Un champ de 0,20 T, perpendiculaire à lui, n'en couvre qu'une partie, et la force mesurée est de 48 mN. Quelle longueur de ce fil reste hors du champ, en centimètres ?",
+      "answerKey": {
+        "value": 19,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "La partie dans le champ mesure ℓ = F/(I·B) = 0,048/(4,0 × 0,20) = 0,060 m, soit 6 cm. Hors du champ : 25 − 6 = 19 cm.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un fil dans un champ uniforme subit au maximum 30 mN quand on fait varier son orientation. Pour quels angles α entre le courant et B⃗ la force vaut-elle 15 mN ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15° ou 165°"
+        },
+        {
+          "id": "b",
+          "text": "30° ou 150°"
+        },
+        {
+          "id": "c",
+          "text": "45° ou 135°"
+        },
+        {
+          "id": "d",
+          "text": "60° ou 120°",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F/F_max = sin α = 0,50, donc α = 30° ou 150°. 60° confond sinus et cosinus ; 45° suppose la force proportionnelle à l'angle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un moteur, le stator est un électroaimant alimenté par le même générateur que le rotor. On permute les deux bornes du générateur. Qu'observe-t-on sur le sens de rotation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il s'inverse, car le courant du rotor change de sens",
+          "misconceptionTag": "phys.mag.inversion-double-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Il est conservé, car courant et champ s'inversent"
+        },
+        {
+          "id": "c",
+          "text": "Il s'inverse, car le champ du stator change de sens",
+          "misconceptionTag": "phys.mag.inversion-double-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "Il change à chaque demi-tour, faute de collecteur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux bornes permutées inversent à la fois le courant du rotor et le champ du stator : la force de Laplace, donc le couple, garde son sens. Le collecteur est toujours là.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au centre d'un solénoïde long (1500 spires par mètre, courant 3,0 A), un brin de 2,0 cm perpendiculaire à l'axe porte un courant de 5,0 A. Calcule la force de Laplace sur ce brin, en millinewtons, au centième. (μ₀ = 4π·10⁻⁷ T·m·A⁻¹)",
+      "answerKey": {
+        "value": 0.57,
+        "tolerance": 0.01,
+        "unit": "mN"
+      },
+      "explanation": "B = μ₀·n·I_s = 4π·10⁻⁷ × 1500 × 3,0 = 5,65·10⁻³ T, puis F = 5,0 × 0,020 × 5,65·10⁻³ = 5,7·10⁻⁴ N = 0,57 mN.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le cadre rectangulaire AMNC, dessiné en perspective, pivote autour de l'axe AC, dans un champ vertical. Le courant parcourt AM, MN puis NC. Que peut-on dire des forces de Laplace sur les côtés AM et NC lorsque le cadre est incliné ?\n<svg viewBox=\"0 0 280 190\"><title>Cadre AMNC suspendu à l axe horizontal AC et incliné, dans un champ vertical vers le haut</title><line x1=\"30\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"35\" x2=\"110\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"110\" y1=\"135\" x2=\"230\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"230\" y1=\"135\" x2=\"190\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"3\"/><text x=\"70\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"190\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"102\" y=\"152\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"236\" y=\"152\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><line x1=\"150\" y1=\"137\" x2=\"200\" y2=\"137\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><polygon points=\"200,137 191,132.7 191,141.3\" fill=\"#2563eb\"/><text x=\"175\" y=\"157\" text-anchor=\"middle\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text><line x1=\"30\" y1=\"160\" x2=\"30\" y2=\"95\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"30,95 25.7,104 34.3,104\" fill=\"#0f6e56\"/><text x=\"44\" y=\"105\" text-anchor=\"start\" fill=\"#0f6e56\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parallèles à l'axe et opposées, sans moment"
+        },
+        {
+          "id": "b",
+          "text": "Nulles, ces côtés étant parallèles à B⃗"
+        },
+        {
+          "id": "c",
+          "text": "Perpendiculaires à l'axe, elles ajoutent un moment"
+        },
+        {
+          "id": "d",
+          "text": "Verticales, elles soulèvent le cadre",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AM est dans un plan vertical perpendiculaire à l'axe et B⃗ est vertical : la force, perpendiculaire à ce plan, est parallèle à l'axe. Sur NC le courant est de sens contraire : forces opposées. Une force parallèle à l'axe a un moment nul. Inclinés, ces côtés ne sont pas parallèles à B⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le rayon OQ d'une roue de Barlow mesure 6,0 cm. Le courant de 12 A le parcourt en entier, mais le champ de 0,15 T, perpendiculaire au disque, ne couvre que les 4,0 cm du bas (figure). Quelle force subit ce rayon, et à quelle distance de O ?\n<svg viewBox=\"0 0 260 200\"><title>Rayon vertical OQ de la roue de Barlow : le champ sortant ne couvre que sa partie basse</title><circle cx=\"110\" cy=\"90\" r=\"75\" fill=\"#fdba74\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"70\" y=\"115\" width=\"80\" height=\"60\" fill=\"#ecfdf5\" stroke=\"#0f6e56\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"85\" cy=\"130\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"130\" r=\"1.9\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"135\" cy=\"130\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"135\" cy=\"130\" r=\"1.9\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"85\" cy=\"162\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"162\" r=\"1.9\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><circle cx=\"135\" cy=\"162\" r=\"6\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"135\" cy=\"162\" r=\"1.9\" fill=\"#0f6e56\" stroke=\"#0f6e56\" stroke-width=\"1\"/><line x1=\"110\" y1=\"90\" x2=\"110\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"4\"/><circle cx=\"110\" cy=\"90\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"96\" y=\"86\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"105\" y=\"168\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text><line x1=\"195\" y1=\"90\" x2=\"195\" y2=\"165\" stroke=\"#b45309\" stroke-width=\"1.4\"/><line x1=\"189\" y1=\"90\" x2=\"201\" y2=\"90\" stroke=\"#b45309\" stroke-width=\"1.4\"/><line x1=\"189\" y1=\"115\" x2=\"201\" y2=\"115\" stroke=\"#b45309\" stroke-width=\"1.4\"/><line x1=\"189\" y1=\"165\" x2=\"201\" y2=\"165\" stroke=\"#b45309\" stroke-width=\"1.4\"/><text x=\"206\" y=\"107\" text-anchor=\"start\" fill=\"#b45309\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,0 cm</text><text x=\"206\" y=\"145\" text-anchor=\"start\" fill=\"#b45309\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,0 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "72 mN, appliquée à 3,0 cm de O",
+          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+        },
+        {
+          "id": "b",
+          "text": "72 mN, appliquée à 4,0 cm de O"
+        },
+        {
+          "id": "c",
+          "text": "108 mN, appliquée à 3,0 cm de O",
+          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+        },
+        {
+          "id": "d",
+          "text": "108 mN, appliquée à 4,0 cm de O",
+          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La portion utile mesure 4,0 cm : F = 12 × 0,040 × 0,15 = 0,072 N = 72 mN, appliquée en son milieu, à 2,0 + 2,0 = 4,0 cm de O. 108 mN compte le rayon entier ; 3,0 cm est le milieu du rayon.",
+      "difficulty": 2
+    }
+  ]
+}

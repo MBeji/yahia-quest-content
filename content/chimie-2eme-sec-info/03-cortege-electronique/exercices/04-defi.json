@@ -1,0 +1,142 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les enquêtes du cortège",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un atome à l'état fondamental, la couche M est occupée et porte un électron de moins que la couche L. Quel est son nombre de charge Z ?",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "M est occupée, donc L est saturée avec 8 électrons et K avec 2. M porte 8 − 1 = 7 électrons. Z = 2 + 8 + 7 = 17 (chlore).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les ions X²⁺ et Y⁻ ont tous deux la formule électronique (K)²(L)⁸. Quels sont les nombres de charge de X et de Y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X : Z = 8 et Y : Z = 11",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "X : Z = 10 et Y : Z = 10",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "c",
+          "text": "X : Z = 12 et Y : Z = 11",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "d",
+          "text": "X : Z = 12 et Y : Z = 9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque ion a 10 électrons. X²⁺ en a perdu 2 : X avait Z = 10 + 2 = 12. Y⁻ en a gagné 1 : Y a Z = 10 − 1 = 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher tous les atomes qui obtiennent la formule (K)²(L)⁸ en GAGNANT des électrons.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Azote, Z = 7"
+        },
+        {
+          "id": "b",
+          "text": "Oxygène, Z = 8"
+        },
+        {
+          "id": "c",
+          "text": "Sodium, Z = 11"
+        },
+        {
+          "id": "d",
+          "text": "Aluminium, Z = 13"
+        },
+        {
+          "id": "e",
+          "text": "Soufre, Z = 16"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La formule visée compte 10 électrons. L'azote doit en gagner 3 et l'oxygène 2. Le sodium, l'aluminium et le soufre en ont plus de 10 : ils devraient en perdre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le noyau d'un atome X contient 5 neutrons et son nombre de masse vaut 9. Combien d'électrons l'ion X²⁺ porte-t-il sur sa couche externe ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Z = A − N = 9 − 5 = 4. L'ion X²⁺ a 4 − 2 = 2 électrons : (K)². La couche L est vide ; la couche externe est donc K, avec 2 électrons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève affirme : « Deux particules de même formule électronique appartiennent au même élément. » Quel jugement est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : Na⁺ et F⁻ le montrent, leurs noyaux diffèrent"
+        },
+        {
+          "id": "b",
+          "text": "Faux : Na⁺ et F⁻ n'ont pas le même nombre d'électrons",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : Na⁺ et Na le montrent, leur formule est la même",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : la formule électronique fixe le nombre de protons"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Na⁺ (11 − 1 = 10 électrons) et F⁻ (9 + 1 = 10 électrons) ont la formule (K)²(L)⁸, mais 11 et 9 protons : ce sont deux éléments. Le sodium et son ion n'ont d'ailleurs pas la même formule.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un atome occupe deux couches et porte 6 électrons externes. Il gagne des électrons jusqu'à avoir 8 électrons externes. Quel ion obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C²⁻",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "O²⁺",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "O²⁻"
+        },
+        {
+          "id": "d",
+          "text": "S²⁻",
+          "misconceptionTag": "phys.couche.meme-valence-meme-structure"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux couches et 6 électrons externes : (K)²(L)⁶, donc Z = 8, l'oxygène. Pour atteindre 8 sur L, il gagne 2 électrons et devient O²⁻. Le soufre a aussi 6 électrons externes, mais sur une troisième couche. Prendre 6 pour le nombre total d'électrons conduit à tort au carbone.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "⭐⭐ Révision (type examen) : bilan de l'atome",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien d'électrons possède l'atome neutre ⁴⁵₂₁Sc ?",
+      "answerKey": {
+        "value": 21
+      },
+      "explanation": "Le nombre du bas, Z = 21, compte les protons ; l'atome neutre possède autant d'électrons : 21.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "L'atome est constitué essentiellement de vide. Quel adjectif qualifie alors sa structure ?",
+      "answerKey": {
+        "text": "lacunaire"
+      },
+      "acceptedAnswers": ["structure lacunaire"],
+      "explanation": "Rutherford met en évidence que la matière de l'atome est presque toute vide : on parle d'une structure pleine de lacunes, c'est-à-dire de vides.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur l'électron.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est identique dans tous les atomes"
+        },
+        {
+          "id": "b",
+          "text": "Sa charge vaut −1,6·10⁻¹⁹ C environ"
+        },
+        {
+          "id": "c",
+          "text": "Sa masse est voisine de celle du neutron"
+        },
+        {
+          "id": "d",
+          "text": "Il est l'un des constituants du noyau"
+        },
+        {
+          "id": "e",
+          "text": "Il se déplace autour du noyau"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "L'électron est universel, de charge −e, et en mouvement autour du noyau. Sa masse est environ 1836 fois plus petite que celle d'un nucléon, et le noyau ne contient que protons et neutrons.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atome ᴬ_Z X a une masse m. On note mp, mn et me les masses du proton, du neutron et de l'électron. Quelle expression donne m comme somme des masses de tous ses constituants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Z(mp + me) + (A − Z)mn"
+        },
+        {
+          "id": "b",
+          "text": "Z·mp + A·mn + Z·me",
+          "misconceptionTag": "phys.atome.a-pris-pour-neutrons"
+        },
+        {
+          "id": "c",
+          "text": "A(mp + mn) + Z·me"
+        },
+        {
+          "id": "d",
+          "text": "Z(mp + mn) + (A − Z)me"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'atome a Z protons, Z électrons et A − Z neutrons : m = Z(mp + me) + (A − Z)mn. A·mn compte les protons une seconde fois, A(mp + mn) double les nucléons, et la dernière forme échange neutrons et électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atome pèse 1,15·10⁻²⁵ kg. Quel est son nombre de masse ? Répondre par un entier. On donne mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 69
+      },
+      "explanation": "A = m / m(nucléon) = 1,15·10⁻²⁵ / 1,67·10⁻²⁷ ≈ 68,9 : un nombre de nucléons est entier, donc A = 69.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour l'atome ⁴⁰₂₀Ca, quel couple donne la charge du noyau, puis la charge totale des électrons ? On prend e = 1,6·10⁻¹⁹ C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "+3,2·10⁻¹⁸ C et 0 C",
+          "misconceptionTag": "phys.chim.atome-neutre-sans-charge"
+        },
+        {
+          "id": "b",
+          "text": "+3,2·10⁻¹⁸ C et −3,2·10⁻¹⁸ C"
+        },
+        {
+          "id": "c",
+          "text": "+6,4·10⁻¹⁸ C et −6,4·10⁻¹⁸ C",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "d",
+          "text": "−3,2·10⁻¹⁸ C et +3,2·10⁻¹⁸ C",
+          "misconceptionTag": "phys.chim.signes-noyau-electrons-inverses"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Z = 20 : le noyau porte 20 × 1,6·10⁻¹⁹ = +3,2·10⁻¹⁸ C et les 20 électrons −3,2·10⁻¹⁸ C. Utiliser A = 40 donne ±6,4·10⁻¹⁸ C ; dire « 0 C » pour les électrons confond l'atome neutre avec son cortège.",
+      "difficulty": 2
+    }
+  ]
+}

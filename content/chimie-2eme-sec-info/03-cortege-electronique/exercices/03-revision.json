@@ -1,0 +1,147 @@
+{
+  "title": "⭐⭐ Révision (type examen) : répartitions et ions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Une couche électronique qui contient son nombre maximal d'électrons est pleine. Quel adjectif scientifique emploie-t-on pour le dire ? Répondre en un mot.",
+      "answerKey": {
+        "text": "saturée"
+      },
+      "acceptedAnswers": [
+        "saturé",
+        "couche saturée"
+      ],
+      "explanation": "C'est la première règle : une couche n'accueille qu'un nombre limité d'électrons. K atteint son maximum avec 2 électrons, L avec 8 et M avec 18.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le noyau d'un atome de soufre est noté ³²₁₆S. Combien d'électrons internes cet atome possède-t-il ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Z = 16, la formule est (K)²(L)⁸(M)⁶. Les couches internes sont K et L : 2 + 8 = 10 électrons internes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour l'atome ²³₁₁Na, un élève écrit (K)²(L)⁸(M)¹³. Quelle est l'erreur de départ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a réparti 23 électrons au lieu des 11 de l'atome"
+        },
+        {
+          "id": "b",
+          "text": "Il a oublié que la couche L peut recevoir 21 électrons",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        },
+        {
+          "id": "c",
+          "text": "Il a rempli la couche L avant de saturer la couche M",
+          "misconceptionTag": "phys.couche.ordre-remplissage-ignore"
+        },
+        {
+          "id": "d",
+          "text": "Il a dépassé les 8 électrons permis sur la couche M",
+          "misconceptionTag": "phys.couche.capacite-fausse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un atome de sodium possède Z = 11 électrons, soit (K)²(L)⁸(M)¹. L'élève a réparti A = 23, le nombre de masse. L reçoit au maximum 8 électrons, M au maximum 18, et L se remplit bien avant M.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les formules qui respectent les deux règles de remplissage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(K)¹(L)²"
+        },
+        {
+          "id": "b",
+          "text": "(K)²(L)⁷"
+        },
+        {
+          "id": "c",
+          "text": "(K)²(L)¹⁰"
+        },
+        {
+          "id": "d",
+          "text": "(K)²(L)⁵(M)³"
+        },
+        {
+          "id": "e",
+          "text": "(K)²(L)⁸(M)⁵"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "(K)²(L)⁷ et (K)²(L)⁸(M)⁵ respectent les capacités et l'ordre. (K)¹(L)² remplit L avec K incomplète ; (K)²(L)¹⁰ dépasse les 8 places de L ; (K)²(L)⁵(M)³ occupe M avec L incomplète.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fluor a Z = 9 et le chlore Z = 17. Qu'ont en commun les structures électroniques de leurs atomes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La même couche externe, avec 7 électrons",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "La même formule, car ils ont 7 électrons externes",
+          "misconceptionTag": "phys.couche.meme-valence-meme-structure"
+        },
+        {
+          "id": "c",
+          "text": "8 électrons sur la dernière couche interne",
+          "misconceptionTag": "phys.couche.couche-externe-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "7 électrons externes, sur des couches différentes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F : (K)²(L)⁷ ; Cl : (K)²(L)⁸(M)⁷. Chacun a 7 électrons externes, sur L pour le fluor et sur M pour le chlore. Les formules diffèrent, et la couche interne du fluor, K, ne porte que 2 électrons.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'oxygène a Z = 8 et l'aluminium Z = 13. Que peut-on dire des ions O²⁻ et Al³⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O²⁻ a 6 électrons externes et Al³⁺ en a 3",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "b",
+          "text": "Al³⁺ occupe une couche de plus que O²⁻",
+          "misconceptionTag": "phys.couche.ion-structure-atome"
+        },
+        {
+          "id": "c",
+          "text": "Ils ont la même formule électronique"
+        },
+        {
+          "id": "d",
+          "text": "Al³⁺ a 16 électrons et O²⁻ en a 6",
+          "misconceptionTag": "phys.couche.ion-electrons-mal-comptes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "O²⁻ a 8 + 2 = 10 électrons et Al³⁺ en a 13 − 3 = 10 : les deux ions ont la formule (K)²(L)⁸. Leurs noyaux restent différents.",
+      "difficulty": 2
+    }
+  ]
+}

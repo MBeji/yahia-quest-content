@@ -171,7 +171,7 @@ Lecture des colonnes :
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ✅ 18/18 (publiés le 2026-12-20) | — pas d'examen national | — |
-| chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ❌ 0/9 | — pas d'examen national | écrire la matière (9 chapitres) ; 3 énoncés à reformuler (§6 de la fiche) |
+| chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | 3/9 (ch.01-03, 2026-12-22) | — pas d'examen national | écrire les ch.04-09 ; 2 énoncés à reformuler (V/F 5 ch.6, Ex.2 ch.8 ; §6 de la fiche) |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
 
 ### 3ᵉ année secondaire (6 sections)
@@ -179,12 +179,12 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-3eme-sec-sciences-exp`) | ✅ validée R-7 | 14/14 | — pas d'examen national | — |
-| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ❌ 0/12 | — pas d'examen national | écrire la matière (12 chapitres) |
+| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/12 (01–03, non publiés) | — pas d'examen national | publier 01–03 ; écrire les chapitres 04–12 |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ❌ 0/15 | — pas d'examen national | écrire la matière (15 chapitres) ; réponses imprimées fausses listées au §6 de la fiche |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ❌ 0/12 | — pas d'examen national | écrire la matière (12 chapitres) ; réponses imprimées fausses listées au §6 de la fiche |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ❌ 0/13 | — pas d'examen national | écrire la matière (13 chapitres) ; p.277 du manuel = doublon de p.276 |
-| physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ❌ 0/16 | — pas d'examen national | écrire la matière (16 chapitres) |
-| physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ❌ 0/13 | — pas d'examen national | écrire la matière (13 chapitres) |
+| physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 3/16 (ch.01-03) | — pas d'examen national | écrire les ch.04-16 (campagne en cours) |
+| physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 3/13 | — pas d'examen national | écrire la matière (10 chapitres) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
