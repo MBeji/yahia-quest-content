@@ -62,7 +62,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "À 37 °C, pKₑ = 13,6 (valeur d'illustration). Une solution contient quatre fois plus d'ions OH⁻ que d'ions H₃O⁺. Quel est son pH, à 0,01 près ?",
+      "prompt": "À 37 °C, pKₑ = 13,6. Une solution contient quatre fois plus d'ions OH⁻ que d'ions H₃O⁺. Quel est son pH, à 0,01 près ?",
       "answerKey": {
         "value": 7.1,
         "tolerance": 0.011
@@ -71,27 +71,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux jus de fruits ont des pH voisins, 3,20 et 3,45. Avec quel matériel peut-on les départager de façon fiable ?",
+      "prompt": "Un papier indicateur universel prend la même teinte dans deux jus de fruits. Que peut-on en conclure ?",
       "options": [
         {
           "id": "a",
-          "text": "Un papier indicateur universel de pH"
+          "text": "Les deux jus ont exactement le même pH, au centième près",
+          "misconceptionTag": "phys.chim.papier-ph-trop-precis"
         },
         {
           "id": "b",
-          "text": "Un pH-mètre préalablement étalonné"
+          "text": "Leurs pH sont voisins, mais peuvent différer un peu"
         },
         {
           "id": "c",
-          "text": "Un thermomètre plongé dans les jus"
+          "text": "Les deux jus contiennent le même acide, à la même concentration"
         },
         {
           "id": "d",
-          "text": "Une fiole jaugée remplie de chaque jus"
+          "text": "Les deux jus sont neutres, puisque la teinte ne change pas"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le papier indicateur ne donne qu'une valeur approchée ; le pH-mètre étalonné affiche le pH au centième et sépare 3,20 de 3,45.",
+      "explanation": "Le papier indicateur ne donne qu'une valeur approchée : deux pH comme 3,20 et 3,45 peuvent y donner la même teinte. Seul un pH-mètre étalonné, qui affiche le centième, les départage.",
       "difficulty": 1
     },
     {
@@ -123,7 +124,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Oui : 6,60 est inférieur à 7, la solution est acide"
+          "text": "Oui : 6,60 est inférieur à 7, la solution est acide",
+          "misconceptionTag": "phys.ab.validite-relation-ignoree"
         },
         {
           "id": "b",
@@ -131,7 +133,8 @@
         },
         {
           "id": "c",
-          "text": "Oui : [OH⁻] = 4,0·10⁻⁸ est très petite devant 1"
+          "text": "Oui : [OH⁻] = 4,0·10⁻⁸ est très petite devant 1",
+          "misconceptionTag": "phys.ab.validite-relation-ignoree"
         },
         {
           "id": "d",
@@ -140,7 +143,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "[H₃O⁺] = 2,5·10⁻⁷ et [OH⁻] = 4,0·10⁻⁸ mol·L⁻¹ : leur rapport 0,16 dépasse 0,05, les ions de l'eau ne sont pas négligeables. HCl reste un acide fort.",
+      "explanation": "[H₃O⁺] = 2,5·10⁻⁷ et [OH⁻] = 4,0·10⁻⁸ mol·L⁻¹ : leur rapport 0,16 dépasse 0,05, les ions de l'eau ne sont pas négligeables. HCl reste un acide fort. On compare [OH⁻] à [H₃O⁺], pas à 1.",
       "difficulty": 2
     },
     {
@@ -148,11 +151,13 @@
       "options": [
         {
           "id": "a",
-          "text": "2,00"
+          "text": "2,00",
+          "misconceptionTag": "phys.ab.formule-acide-pour-base"
         },
         {
           "id": "b",
-          "text": "12,00"
+          "text": "12,00",
+          "misconceptionTag": "phys.eau.valeur-25c-generalisee"
         },
         {
           "id": "c",

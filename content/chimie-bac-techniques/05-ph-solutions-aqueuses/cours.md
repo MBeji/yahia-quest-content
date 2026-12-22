@@ -50,7 +50,7 @@ pH = −log [H₃O⁺] ; [H₃O⁺] = 10⁻ᵖᴴ et [OH⁻] = 10^(pH − pKₑ)
 
 ## ⚖️ Acide, neutre ou basique
 
-On chauffe de l'eau pure à 60 °C : le pH-mètre affiche 6,5.
+Un pH-mètre plongé dans de l'eau pure maintenue à 60 °C indique 6,5.
 Cette eau, qui ne contient rien d'autre que de l'eau, est-elle devenue acide ?
 
 ::: definition
@@ -278,12 +278,12 @@ Comment calculer ce pH ?
 **Erreur : reprendre la relation de l'acide faible.** Pour l'ammoniac à 10⁻² mol·L⁻¹, ½ (9,25 + 2) = 5,6 annonce une solution acide. C'est tentant car le même pKₐ figure dans les deux relations ; mais celle de la base ajoute pKₑ et prend +log C.
 :::
 
-::: verifie À toi : l'ion cyanure
-pKₐ(HCN/CN⁻) = 9,3. Quel est le pH d'une solution de base CN⁻ à 2·10⁻² mol·L⁻¹, à 25 °C ?
+::: verifie À toi : l'ion hypochlorite
+pKₐ(HClO/ClO⁻) = 7,5. Quel est le pH d'une solution de base ClO⁻ à 2·10⁻² mol·L⁻¹, à 25 °C ?
 
 ---
 
-pH = ½ (14 + 9,3 − 1,70) = 10,80. Contrôle : τ_f = 10^(9,3 − 10,8) = 0,03 < 0,05 et pH > 8, la relation est utilisable.
+pH = ½ (14 + 7,5 − 1,70) = 9,90. Contrôle : τ_f = 10^(7,5 − 9,9) = 0,004 < 0,05 et pH > 8, la relation est utilisable.
 :::
 
 ::: retenir

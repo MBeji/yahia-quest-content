@@ -19,11 +19,13 @@
         },
         {
           "id": "c",
-          "text": "B₁, car sa solution est la plus concentrée des deux"
+          "text": "B₁, car sa solution est la plus concentrée des deux",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
         },
         {
           "id": "d",
-          "text": "B₂, car sa solution a le pH le plus faible des deux"
+          "text": "B₂, car sa solution a le pH le plus faible des deux",
+          "misconceptionTag": "phys.ff.base-plus-forte-ph-plus-petit"
         }
       ],
       "correctOption": "b",
@@ -32,12 +34,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une eau de piscine passe de pH 7,8 à pH 7,2 après traitement. Par combien la concentration [H₃O⁺] a-t-elle été multipliée ? Répondre à 0,1 près.",
+      "prompt": "L'acide éthanoïque a un pKₐ de 4,8. La relation pH = ½ (pKₐ − log C) est utilisable tant que τ_f = 10^(pH − pKₐ) ne dépasse pas 0,05. Quelle est la plus petite concentration, en 10⁻³ mol·L⁻¹, qui respecte cette condition ? Répondre à 0,2 près.",
       "answerKey": {
-        "value": 4.0,
-        "tolerance": 0.11
+        "value": 6.3,
+        "tolerance": 0.2
       },
-      "explanation": "[H₃O⁺] final / [H₃O⁺] initial = 10^(7,8 − 7,2) = 10^0,6 = 4,0. Un écart de 0,6 unité n'est pas un écart de 60 %.",
+      "explanation": "τ_f = 0,05 donne pH = 4,8 + log 0,05 = 4,8 − 1,30 = 3,50. Alors C = 10^(pKₐ − 2pH) = 10^(4,8 − 7,0) = 10^(−2,2) = 6,3·10⁻³ mol·L⁻¹. En dessous, l'acide est trop ionisé pour cette relation.",
       "difficulty": 3
     },
     {
@@ -55,11 +57,13 @@
       "options": [
         {
           "id": "a",
-          "text": "Elle est juste : diluer 100 fois ajoute toujours 1 au pH d'un acide faible"
+          "text": "Elle est juste : diluer 100 fois ajoute toujours 1 au pH d'un acide faible",
+          "misconceptionTag": "phys.ab.validite-relation-ignoree"
         },
         {
           "id": "b",
-          "text": "Elle est fausse : un acide faible dilué 100 fois gagne 2 unités de pH"
+          "text": "Elle est fausse : un acide faible dilué 100 fois gagne 2 unités de pH",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
         },
         {
           "id": "c",
@@ -67,7 +71,8 @@
         },
         {
           "id": "d",
-          "text": "Elle est juste : à pH 3,40, les ions de l'eau restent négligeables"
+          "text": "Elle est juste : à pH 3,40, les ions de l'eau restent négligeables",
+          "misconceptionTag": "phys.ab.validite-relation-ignoree"
         }
       ],
       "correctOption": "c",
