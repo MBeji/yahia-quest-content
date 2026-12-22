@@ -1,0 +1,126 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les enquêteurs du précipité",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une solution (S) contient les ions Cu²⁺, Na⁺ et Cl⁻ seulement. Sur 100 mL, la soude en excès donne 0,975 g de Cu(OH)₂. Sur 100 mL, AgNO₃ en excès donne 4,302 g de AgCl. Que vaut [Na⁺] ?\nDonnées : M(Cu(OH)₂) = 97,5 ; M(AgCl) = 143,4 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,20 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,30 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,40 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(Cu²⁺) = 0,975 / 97,5 = 0,010 mol, soit 0,10 mol·L⁻¹. n(Cl⁻) = 4,302 / 143,4 = 0,030 mol, soit 0,30 mol·L⁻¹. Neutralité : 2 × 0,10 + [Na⁺] = 0,30, donc [Na⁺] = 0,10 mol·L⁻¹ ✓. Oublier la charge de Cu²⁺ donne 0,20.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de 100 mL contient FeCl₂ à 0,10 mol·L⁻¹ et FeCl₃ à 0,10 mol·L⁻¹. Quel volume minimal de soude à 1,0 mol·L⁻¹ précipite tous les ions du fer ? Répondre en mL.",
+      "answerKey": {
+        "value": 50
+      },
+      "explanation": "Fe²⁺ : 0,010 mol, il faut 0,020 mol d'ions OH⁻. Fe³⁺ : 0,010 mol, il faut 0,030 mol. Au total 0,050 mol, donc V = 0,050 / 1,0 = 0,050 L = 50 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 3,19 g d'un sulfate MSO₄. Un excès de chlorure de baryum donne ensuite 4,66 g de BaSO₄. Quel est le métal M ?\nDonnées : M(BaSO₄) = 233 ; M(SO₄²⁻) = 96 g·mol⁻¹ ; Mg = 24 ; Fe = 56 ; Cu = 63,5 ; Zn = 65,4.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le magnésium"
+        },
+        {
+          "id": "b",
+          "text": "Le fer"
+        },
+        {
+          "id": "c",
+          "text": "Le zinc"
+        },
+        {
+          "id": "d",
+          "text": "Le cuivre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(BaSO₄) = 4,66 / 233 = 0,020 mol, donc n(MSO₄) = 0,020 mol. M(MSO₄) = 3,19 / 0,020 = 159,5 g·mol⁻¹, puis M = 159,5 − 96 = 63,5 g·mol⁻¹ : le cuivre ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 50 mL de Ba(NO₃)₂ à 0,10 mol·L⁻¹ et 50 mL de K₂SO₄ à 0,060 mol·L⁻¹. BaSO₄ précipite totalement. Quelles sont les concentrations à la fin, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Ba²⁺] = 0,040 ; [K⁺] = 0,12 ; [NO₃⁻] = 0,20",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "b",
+          "text": "[Ba²⁺] = 0,020 ; [K⁺] = 0,060 ; [NO₃⁻] = 0,10"
+        },
+        {
+          "id": "c",
+          "text": "[Ba²⁺] = 0,020 ; [K⁺] = 0,030 ; [NO₃⁻] = 0,050",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "d",
+          "text": "[Ba²⁺] = 0,050 ; [K⁺] = 0,060 ; [NO₃⁻] = 0,10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Ba²⁺) = 5·10⁻³ mol, n(SO₄²⁻) = 3·10⁻³ mol, n(NO₃⁻) = 0,010 mol, n(K⁺) = 6·10⁻³ mol. Il reste 2·10⁻³ mol de Ba²⁺. Dans 100 mL : 0,020 ; 0,060 ; 0,10. Neutralité : 2 × 0,020 + 0,060 = 0,10 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour adoucir 500 L d'eau avec [Ca²⁺] = 2,0·10⁻³ mol·L⁻¹ et [Mg²⁺] = 1,0·10⁻³ mol·L⁻¹, on précipite les deux ions en carbonates avec Na₂CO₃. Quelle masse minimale de Na₂CO₃ faut-il, en g ? Donnée : M(Na₂CO₃) = 106 g·mol⁻¹.",
+      "answerKey": {
+        "value": 159
+      },
+      "explanation": "n(Ca²⁺) = 1,0 mol et n(Mg²⁺) = 0,50 mol. Chaque ion demande un ion CO₃²⁻, soit 1,5 mol, apportée par 1,5 mol de Na₂CO₃ : m = 1,5 × 106 = 159 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 20 mL de NaCl à 0,30 mol·L⁻¹ et 10 mL de AgNO₃ à 0,30 mol·L⁻¹. Un élève écrit :\nÉtape 1 : n(Cl⁻) = 6·10⁻³ mol et n(Ag⁺) = 3·10⁻³ mol.\nÉtape 2 : les ions Ag⁺ sont en défaut.\nÉtape 3 : il reste 3·10⁻³ mol d'ions Cl⁻.\nÉtape 4 : [Cl⁻] = 3·10⁻³ / 0,020 = 0,15 mol·L⁻¹.\nQuelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 4"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les quantités, le réactif en défaut et le reste sont justes : la faute est à l'étape 4. En effet les ions Cl⁻ occupent le volume total, 30 mL : [Cl⁻] = 3·10⁻³ / 0,030 = 0,10 mol·L⁻¹ ✓.",
+      "difficulty": 3
+    }
+  ]
+}

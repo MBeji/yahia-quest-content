@@ -15,7 +15,7 @@ Sa solution est une **solution électrolytique**.
 :::
 
 ::: figure Le montage : générateur G, interrupteur K, milliampèremètre (mA) et électrolyseur en série
-<svg viewBox="0 0 340 250"><title>Électrolyseur monté en série avec un générateur, un interrupteur et un milliampèremètre</title>
+<svg viewBox="0 0 340 256"><title>Électrolyseur monté en série avec un générateur, un interrupteur et un milliampèremètre</title>
 <path d="M140 140 V100 H40 V40 H300 V100 H200 V140" stroke="#0f172a" stroke-width="2" fill="none"/>
 <rect x="111" y="170" width="118" height="61" fill="#e0f2fe"/>
 <path d="M110 145 V232 H230 V145" stroke="#0f172a" stroke-width="1.8" fill="none"/>
@@ -195,7 +195,7 @@ Sur la figure, les ronds sont les ions et les formes allongées les molécules n
 :::
 
 ::: propriete
-**Deux écritures.** Électrolyte fort : AB → A⁺ + B⁻, et il ne reste pas d'entité AB en solution. Électrolyte faible : AB ⇆ A⁺ + B⁻, et l'entité AB subsiste.
+**Deux écritures.** Électrolyte fort : AB → A⁺ + B⁻, et il ne reste pas d'entité AB en solution. Électrolyte faible : AB ⇆ A⁺ + B⁻, et l'entité AB subsiste. S'il s'est formé x mol·L⁻¹ de A⁺, il reste C − x mol·L⁻¹ de AB.
 Exemples forts : HCl, NaOH, KNO₃, AgNO₃, Na₂SO₄. La plupart des sels sont forts. Exemples faibles : CH₃CO₂H, l'acide méthanoïque HCOOH, NH₃ et H₃PO₄. Ainsi NH₃ + H₂O ⇆ NH₄⁺ + OH⁻.
 Cas limite : on ne compare la force de deux électrolytes qu'à concentration égale.
 :::
@@ -214,7 +214,7 @@ Fort : ionisation totale, flèche →. Faible : ionisation partielle, double fl�
 
 ## 🧪 Concentrations massique et molaire
 
-Une poche de sérum physiologique indique « 0,9 g de chlorure de sodium pour 100 mL ». Une ordonnance, elle, parle souvent de moles.
+Une poche de sérum physiologique indique « 0,9 g de chlorure de sodium pour 100 mL ». Une analyse de sang, elle, donne souvent ses résultats en millimoles par litre.
 Comment exprimer la même richesse en sel de deux façons ?
 
 ::: definition
@@ -235,7 +235,7 @@ La concentration **molaire** (molarité) est la quantité de matière de soluté
 :::
 
 ::: propriete
-**Solution commerciale.** Sur un flacon, on lit la densité d et le pourcentage massique P. Un litre de solution a une masse de 1000 × d grammes, dont P % de soluté. Exemple : soude avec d = 1,5 et P = 40 % : 1 L pèse 1500 g et contient 600 g de NaOH (M = 40 g·mol⁻¹), soit 15 mol·L⁻¹.
+**Solution commerciale.** Sur un flacon, on lit la densité d et le pourcentage massique P. Un litre de solution a une masse de 1000 × d grammes, dont P % de soluté. Exemple : soude avec d = 1,43 et P = 40 % : 1 L pèse 1430 g et contient 572 g de NaOH (M = 40 g·mol⁻¹), soit 14,3 mol·L⁻¹.
 Cas limite : pour un **hydrate**, la masse molaire compte aussi l'eau. Pour CuSO₄,5H₂O : 160 + 5 × 18 = 250 g·mol⁻¹.
 :::
 
@@ -288,7 +288,7 @@ Sur la figure, le trait rouge est le trait de jauge : le volume final est celui 
 :::
 
 ::: methode
-**Choisir la bonne voie.** Solide disponible : m = C × V × M, puis fiole jaugée. Solution mère disponible : V₁ = C₂ × V₂ / C₁, puis fiole de volume V₂.
+**Choisir la bonne voie.** Solide disponible : peser m = C × V × M, introduire le solide dans la fiole contenant un peu d'eau, compléter au trait, agiter jusqu'à dissolution complète, puis réajuster au trait. Solution mère disponible : V₁ = C₂ × V₂ / C₁, puis fiole de volume V₂.
 Sécurité : avec un acide concentré, porter lunettes et gants, et verser l'acide dans l'eau, jamais l'inverse.
 :::
 
@@ -329,7 +329,7 @@ L'équation est FeCl₃(sd) → Fe³⁺ + 3 Cl⁻. Pour 1 L de solution :
 
 ::: propriete
 **Coefficients et neutralité.** Pour un électrolyte fort qui donne a ions A et b ions B : [A] = a × C et [B] = b × C. La solution est électriquement neutre : autant de charges positives que de charges négatives, et non autant d'ions.
-Si l'on mélange des solutions sans réaction entre les ions : on additionne les quantités d'un même ion, puis on divise par le volume total.
+Si l'on mélange des solutions sans réaction entre les ions : on additionne les quantités d'un même ion, puis on divise par le volume total. Exemple : 100 mL de CaCl₂ à 0,10 mol·L⁻¹ et 300 mL de NaCl à 0,20 mol·L⁻¹ apportent 0,020 + 0,060 = 0,080 mol de Cl⁻ dans 0,400 L, soit 0,20 mol·L⁻¹.
 Cas limite : pour un électrolyte faible, ces relations ne s'appliquent pas, et [ion] est inférieure à a × C.
 :::
 

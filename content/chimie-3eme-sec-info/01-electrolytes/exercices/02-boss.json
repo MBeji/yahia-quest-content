@@ -58,7 +58,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une solution d'acide éthanoïque a une concentration C = 0,10 mol·L⁻¹. On mesure [H₃O⁺] = 1,3×10⁻³ mol·L⁻¹, ces ions venant tous de l'acide. Quelle concentration de molécules CH₃CO₂H reste-t-il ?",
+      "prompt": "Une solution d'acide éthanoïque a une concentration C = 0,100 mol·L⁻¹. On mesure [H₃O⁺] = 1,3×10⁻³ mol·L⁻¹, ces ions venant tous de l'acide. Quelle concentration de molécules CH₃CO₂H reste-t-il ?",
       "options": [
         {
           "id": "a",
@@ -71,15 +71,15 @@
         },
         {
           "id": "c",
-          "text": "0,10 mol·L⁻¹"
+          "text": "0,0987 mol·L⁻¹"
         },
         {
           "id": "d",
-          "text": "0,0987 mol·L⁻¹"
+          "text": "0,100 mol·L⁻¹"
         }
       ],
-      "correctOption": "d",
-      "explanation": "D'après CH₃CO₂H + H₂O ⇆ H₃O⁺ + CH₃CO₂⁻, chaque ion H₃O⁺ formé vient d'une seule molécule d'acide ionisée. Il reste 0,10 − 0,0013 = 0,0987 mol·L⁻¹ ✓. Le piège courant : 0 supposerait un acide fort, 0,10 ignore l'ionisation, et 0,0974 retranche deux fois la même molécule (une fois par ion).",
+      "correctOption": "c",
+      "explanation": "D'après CH₃CO₂H + H₂O ⇆ H₃O⁺ + CH₃CO₂⁻, chaque ion H₃O⁺ formé vient d'une seule molécule d'acide ionisée. Il reste 0,100 − 0,0013 = 0,0987 mol·L⁻¹ ✓. Le piège courant : 0 supposerait un électrolyte fort, 0,100 ignore l'ionisation, et 0,0974 retranche deux fois la même molécule (une fois par ion).",
       "difficulty": 3
     },
     {
@@ -115,30 +115,30 @@
         },
         {
           "id": "b",
-          "text": "0,040 mol·L⁻¹"
+          "text": "0,030 mol·L⁻¹"
         },
         {
           "id": "c",
-          "text": "0,030 mol·L⁻¹"
+          "text": "0,040 mol·L⁻¹"
         },
         {
           "id": "d",
           "text": "0,060 mol·L⁻¹"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "b",
       "explanation": "La solution est neutre en charges : positives = 0,050 + 2×0,020 = 0,090 ; négatives = 0,030 + 2×[SO₄²⁻]. Donc 2×[SO₄²⁻] = 0,060 et [SO₄²⁻] = 0,030 mol·L⁻¹ ✓. Oublier la charge 2− du sulfate donne 0,060 ; compter Ca²⁺ avec une seule charge donne 0,020 ; compter les ions au lieu des charges donne 0,040.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "On dispose d'une solution mère de chlorure de potassium à 0,80 mol·L⁻¹. Quel volume, en mL, faut-il prélever pour préparer 200 mL d'une solution dont la concentration des ions K⁺ vaut 0,10 mol·L⁻¹ ?",
+      "prompt": "On dispose d'une solution mère de sulfate de potassium K₂SO₄, électrolyte fort, à 0,80 mol·L⁻¹. Quel volume, en mL, faut-il prélever pour préparer 200 mL d'une solution dont la concentration des ions K⁺ vaut 0,40 mol·L⁻¹ ?",
       "answerKey": {
-        "value": 25,
+        "value": 50,
         "tolerance": 0.1,
         "unit": "mL"
       },
-      "explanation": "KCl(sd) → K⁺ + Cl⁻, donc la solution voulue a C₂ = [K⁺] = 0,10 mol·L⁻¹. Alors V₁ = C₂×V₂ / C₁ = 0,10×200 / 0,80 = 25 mL ✓, à compléter à 200 mL dans une fiole jaugée.",
+      "explanation": "K₂SO₄(sd) → 2 K⁺ + SO₄²⁻, donc [K⁺] = 2 × C₂ et C₂ = 0,40 / 2 = 0,20 mol·L⁻¹. Alors V₁ = C₂×V₂ / C₁ = 0,20×200 / 0,80 = 50 mL ✓, à compléter à 200 mL dans une fiole jaugée. Le piège courant est de prendre C₂ = [K⁺] : on trouve alors 100 mL.",
       "difficulty": 3
     }
   ]

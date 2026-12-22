@@ -12,7 +12,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Compléter avec de l'eau distillée jusqu'au trait de jauge"
+          "text": "Compléter une première fois avec de l'eau distillée jusqu'au trait de jauge"
         },
         {
           "id": "b",
@@ -20,7 +20,7 @@
         },
         {
           "id": "c",
-          "text": "Agiter jusqu'à dissolution complète, puis ajuster au trait"
+          "text": "Agiter jusqu'à dissolution complète, puis réajuster le niveau au trait"
         },
         {
           "id": "d",
@@ -36,6 +36,17 @@
         ]
       },
       "explanation": "On pèse, puis on verse le solide dans la fiole qui contient un peu d'eau, on complète jusqu'au trait, enfin on agite jusqu'à dissolution et on réajuste le niveau. Compléter avant d'avoir mis le solide ferait dépasser le trait.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une poche de 500 mL de sérum contient 0,9 g de chlorure de sodium pour 100 mL de solution. Quelle masse de NaCl contient la poche entière, en g ?",
+      "answerKey": {
+        "value": 4.5,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "La concentration est la même partout dans la poche : 500 mL représentent 5 fois 100 mL, donc m = 5 × 0,9 = 4,5 g ✓.",
       "difficulty": 1
     },
     {
@@ -99,7 +110,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Trois solutions de même concentration sont testées dans le même montage. On obtient les intensités représentées. Que sont les solutés de A, B et C ?\n<svg viewBox=\"0 0 320 200\"><title>Intensités mesurées pour trois solutions A, B et C</title><path d=\"M50 20 V160 H300\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"75\" y=\"40\" width=\"40\" height=\"120\" fill=\"#0f6e56\"/><rect x=\"155\" y=\"140\" width=\"40\" height=\"20\" fill=\"#0f6e56\"/><rect x=\"235\" y=\"159\" width=\"40\" height=\"1\" fill=\"#0f6e56\"/><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"95\" y=\"32\">12 mA</text><text x=\"175\" y=\"132\">2 mA</text><text x=\"255\" y=\"150\">0,01 mA</text><text x=\"95\" y=\"180\">A</text><text x=\"175\" y=\"180\">B</text><text x=\"255\" y=\"180\">C</text></g></svg>",
+      "prompt": "Trois solutions de même concentration sont testées dans le même montage, où l'eau distillée donne 0,02 mA. On obtient les intensités représentées. Que sont les solutés de A, B et C ?\n<svg viewBox=\"0 0 320 200\"><title>Intensités mesurées pour trois solutions A, B et C</title><path d=\"M50 20 V160 H300\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"75\" y=\"140\" width=\"40\" height=\"20\" fill=\"#0f6e56\"/><rect x=\"155\" y=\"159\" width=\"40\" height=\"1\" fill=\"#0f6e56\"/><rect x=\"235\" y=\"40\" width=\"40\" height=\"120\" fill=\"#0f6e56\"/><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"95\" y=\"132\">3 mA</text><text x=\"175\" y=\"150\">0,02 mA</text><text x=\"255\" y=\"32\">18 mA</text><text x=\"95\" y=\"180\">A</text><text x=\"175\" y=\"180\">B</text><text x=\"255\" y=\"180\">C</text></g></svg>",
       "options": [
         {
           "id": "a",
@@ -107,7 +118,7 @@
         },
         {
           "id": "b",
-          "text": "A fort, B faible, C non électrolyte"
+          "text": "A faible, B non électrolyte, C fort"
         },
         {
           "id": "c",
@@ -119,7 +130,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "À concentration égale, A donne la plus grande intensité : électrolyte fort. B conduit moins bien mais nettement mieux que l'eau : électrolyte faible. C conduit à peine, comme l'eau pure : ce n'est pas un électrolyte. Inverser A et B reviendrait à attribuer moins d'ions à la solution qui conduit le mieux.",
+      "explanation": "À concentration égale, C donne la plus grande intensité : électrolyte fort. A conduit moins bien que C, mais nettement mieux que l'eau distillée : électrolyte faible. B donne la même intensité que l'eau distillée : ce n'est pas un électrolyte.",
       "difficulty": 2
     },
     {
@@ -148,17 +159,6 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une poche de 500 mL de sérum contient 0,9 g de chlorure de sodium pour 100 mL de solution. Quelle masse de NaCl contient la poche entière, en g ?",
-      "answerKey": {
-        "value": 4.5,
-        "tolerance": 0.01,
-        "unit": "g"
-      },
-      "explanation": "La concentration est la même partout dans la poche : 500 mL représentent 5 fois 100 mL, donc m = 5 × 0,9 = 4,5 g ✓.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
       "prompt": "Une solution de chlorure de baryum BaCl₂, électrolyte fort, a une concentration C = 0,20 mol·L⁻¹. Combien de moles d'ions Cl⁻ contient un prélèvement de 50 mL ?",
       "answerKey": {
         "value": 0.02,
@@ -166,7 +166,7 @@
         "unit": "mol"
       },
       "explanation": "[Cl⁻] = 2 × 0,20 = 0,40 mol·L⁻¹. Dans 50 mL, soit 0,050 L : n = 0,40 × 0,050 = 0,02 mol ✓. Le prélèvement garde la concentration, seule la quantité diminue.",
-      "difficulty": 3
+      "difficulty": 2
     }
   ]
 }

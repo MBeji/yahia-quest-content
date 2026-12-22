@@ -1,0 +1,152 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien du précipité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On verse peu à peu de la soude à 0,50 mol·L⁻¹ dans 20 mL d'une solution de sulfate de cuivre (II). La courbe donne la masse de Cu(OH)₂ formée. Quelle est la concentration des ions Cu²⁺ au départ ?\n\n<svg viewBox=\"0 0 340 220\"><title>Masse de précipité selon le volume de soude</title><path d=\"M50 15 V180 H325\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M50 60 H242 M242 60 V180\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><path d=\"M50 180 L242 60 H314\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"3\"/><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"58\" y=\"24\">m (g)</text><text x=\"44\" y=\"64\" text-anchor=\"end\">0,39</text><text x=\"242\" y=\"198\" text-anchor=\"middle\">16</text><text x=\"50\" y=\"198\" text-anchor=\"middle\">0</text><text x=\"325\" y=\"214\" text-anchor=\"end\">V (mL)</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,20 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,40 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "d",
+          "text": "0,80 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse ne monte plus à partir de 16 mL : tous les ions Cu²⁺ ont précipité. n(OH⁻) = 0,50 × 0,016 = 8·10⁻³ mol, donc n(Cu²⁺) = 4·10⁻³ mol et [Cu²⁺] = 4·10⁻³ / 0,020 = 0,20 mol·L⁻¹ ✓. Oublier le coefficient 2 donne 0,40.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour précipiter tout juste les ions Mⁿ⁺ de 10 mL d'une solution à 0,10 mol·L⁻¹, il faut 30 mL de soude à 0,10 mol·L⁻¹. Quelle est la formule du précipité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MOH"
+        },
+        {
+          "id": "b",
+          "text": "M(OH)₂"
+        },
+        {
+          "id": "c",
+          "text": "M(OH)₃"
+        },
+        {
+          "id": "d",
+          "text": "M(OH)₄"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Mⁿ⁺) = 0,10 × 0,010 = 1·10⁻³ mol et n(OH⁻) = 0,10 × 0,030 = 3·10⁻³ mol. Il faut trois ions OH⁻ par ion métallique : M(OH)₃ ✓, donc n = 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute un excès de soude à 50 mL d'une solution de sulfate de fer (III) Fe₂(SO₄)₃ à 0,050 mol·L⁻¹. Quelle masse de Fe(OH)₃ se forme, en g ? Donnée : M(Fe(OH)₃) = 107 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.535
+      },
+      "explanation": "Chaque Fe₂(SO₄)₃ libère 2 ions Fe³⁺ : n(Fe³⁺) = 2 × 0,050 × 0,050 = 5·10⁻³ mol. Il se forme autant de Fe(OH)₃ : m = 5·10⁻³ × 107 = 0,535 g ✓. Oublier le 2 donne la moitié.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 100 mL de AgNO₃ à 0,30 mol·L⁻¹ et 50 mL de CaCl₂ à 0,15 mol·L⁻¹. Que vaut [Ag⁺] après la précipitation de AgCl, supposée totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,050 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,15 mol·L⁻¹",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,20 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,10 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(Ag⁺) = 0,030 mol et n(Cl⁻) = 2 × 0,15 × 0,050 = 0,015 mol. Il reste 0,015 mol d'ions Ag⁺ dans 150 mL : [Ag⁺] = 0,10 mol·L⁻¹ ✓. Diviser par 100 mL donne 0,15 ; ignorer la réaction donne 0,20.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quatre mélanges à volumes égaux de Pb(NO₃)₂ et de NaCl (données d'exercice) :\n\n| Essai | Volume de chaque solution | Concentration de chacune | Résultat |\n| --- | --- | --- | --- |\n| A | 10 mL | 0,20 mol·L⁻¹ | précipité |\n| B | 100 mL | 0,020 mol·L⁻¹ | limpide |\n| C | 5 mL | 0,20 mol·L⁻¹ | précipité |\n| D | 100 mL | 0,20 mol·L⁻¹ | précipité |\n\nQuels essais montrent qu'à mêmes quantités d'ions, le résultat peut changer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B et C"
+        },
+        {
+          "id": "b",
+          "text": "A et D"
+        },
+        {
+          "id": "c",
+          "text": "A et C"
+        },
+        {
+          "id": "d",
+          "text": "A et B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A et B apportent les mêmes quantités : 0,20 × 0,010 = 0,020 × 0,100 = 2·10⁻³ mol de chaque soluté. Seul le volume, donc la concentration, change, et le résultat aussi ✓. Les autres paires n'ont pas les mêmes quantités.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mélange 10 mL de BaCl₂ à 0,10 mol·L⁻¹ et 30 mL de Na₂SO₄ à 0,10 mol·L⁻¹. La précipitation de BaSO₄ est totale. Cocher toutes les affirmations exactes. Donnée : M(BaSO₄) = 233 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions Ba²⁺ sont en défaut"
+        },
+        {
+          "id": "b",
+          "text": "La masse de BaSO₄ formée vaut 0,233 g"
+        },
+        {
+          "id": "c",
+          "text": "[Na⁺] = 0,15 mol·L⁻¹ à la fin"
+        },
+        {
+          "id": "d",
+          "text": "[SO₄²⁻] = 0,075 mol·L⁻¹ à la fin"
+        },
+        {
+          "id": "e",
+          "text": "Les ions Cl⁻ passent dans le précipité"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "n(Ba²⁺) = 1·10⁻³ mol et n(SO₄²⁻) = 3·10⁻³ mol : Ba²⁺ est en défaut et m = 10⁻³ × 233 = 0,233 g. n(Na⁺) = 6·10⁻³ mol dans 40 mL, soit 0,15 mol·L⁻¹. Il reste 2·10⁻³ mol d'ions sulfate, soit 0,050 mol·L⁻¹ et non 0,075. Les ions Cl⁻ restent en solution.",
+      "difficulty": 3
+    }
+  ]
+}
