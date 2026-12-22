@@ -1,0 +1,129 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'arbitre des électrons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Quelle est l'équation formelle du couple PbO₂/Pb²⁺ en milieu acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PbO₂ + 4 H₃O⁺ + 2 e⁻ ⇆ Pb²⁺ + 2 H₂O"
+        },
+        {
+          "id": "b",
+          "text": "PbO₂ + 4 H₃O⁺ + 4 e⁻ ⇆ Pb²⁺ + 6 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "PbO₂ + 4 H₃O⁺ + 2 e⁻ ⇆ Pb²⁺ + 6 H₂O"
+        },
+        {
+          "id": "d",
+          "text": "PbO₂ + 4 H₃O⁺ ⇆ Pb²⁺ + 6 H₂O + 2 e⁻",
+          "misconceptionTag": "phys.redox.charges-avant-hydrogene"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "O : 2 H₂O. H : 4 H⁺. Charges : +4 à gauche, +2 à droite, donc 2 e⁻. Puis H⁺ devient H₃O⁺ et l'on ajoute 4 H₂O à droite : 6 H₂O.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour extraire l'or d'un minerai, on utilise la réaction\n4 Au (sd) + 16 CN⁻ + 3 O₂ + 6 H₂O → 4 [Au(CN)₄]⁻ + 12 OH⁻.\nDans [Au(CN)₄]⁻, l'or est à l'état d'ion Au³⁺. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'or est le réducteur"
+        },
+        {
+          "id": "b",
+          "text": "Le dioxygène capte des électrons"
+        },
+        {
+          "id": "c",
+          "text": "L'or subit une réduction"
+        },
+        {
+          "id": "d",
+          "text": "Les 4 atomes d'or cèdent 12 électrons"
+        },
+        {
+          "id": "e",
+          "text": "Les ions CN⁻ sont le réducteur"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Au devient Au³⁺ : il cède 3 électrons, soit 12 pour 4 atomes. Il est donc réducteur et oxydé. O₂ est l'oxydant. Les ions CN⁻ entourent l'ion Au³⁺ sans échanger d'électrons.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En milieu acide, les ions MnO₄⁻ oxydent l'eau oxygénée. On donne :\nMnO₄⁻ + 8 H₃O⁺ + 5 e⁻ ⇆ Mn²⁺ + 12 H₂O\nO₂ + 2 H₃O⁺ + 2 e⁻ ⇆ H₂O₂ + 2 H₂O\nQuelle est l'équation de la réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 MnO₄⁻ + 5 H₂O₂ + 16 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 24 H₂O"
+        },
+        {
+          "id": "b",
+          "text": "5 MnO₄⁻ + 2 H₂O₂ + 36 H₃O⁺ → 5 Mn²⁺ + 2 O₂ + 56 H₂O",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "c",
+          "text": "MnO₄⁻ + H₂O₂ + 6 H₃O⁺ → Mn²⁺ + O₂ + 10 H₂O",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "d",
+          "text": "2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On multiplie par 2 la réduction et par 5 l'oxydation (10 électrons). Les 10 H₃O⁺ produits se retranchent des 16 : il reste 6, et 24 − 10 = 14 H₂O. Charges : +4 de chaque côté.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On met 0,54 g d'aluminium dans 100 mL de sulfate de cuivre (II) à 0,20 mol·L⁻¹ : 2 Al (sd) + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu (sd). Quelle masse de cuivre, en g, se dépose à la fin ? M(Al) = 27 ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.27,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(Al) = 0,020 mol et n(Cu²⁺) = 0,020 mol. Quotients : 0,020/2 = 0,010 et 0,020/3 ≈ 0,0067 : Cu²⁺ est en défaut. Donc n(Cu) = 0,020 mol et m = 0,020 × 63,5 = 1,27 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans 100 mL de nitrate d'argent à 0,20 mol·L⁻¹, on veut abaisser [Ag⁺] à 0,050 mol·L⁻¹ avec du zinc : Zn (sd) + 2 Ag⁺ → Zn²⁺ + 2 Ag (sd). Quelle masse de zinc doit réagir, en g ? M(Zn) = 65 g·mol⁻¹. Le volume ne change pas.",
+      "answerKey": {
+        "value": 0.4875,
+        "tolerance": 0.005,
+        "unit": "g"
+      },
+      "explanation": "Ions Ag⁺ consommés : (0,20 − 0,050) × 0,100 = 0,015 mol. n(Zn) = 0,015/2 = 0,0075 mol, soit m = 0,0075 × 65 = 0,4875 g (environ 0,49 g).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un morceau de zinc impur de 5,0 g est mis dans 200 mL d'acide chlorhydrique à 0,80 mol·L⁻¹. Seul le zinc réagit, entièrement, et il reste 0,060 mol d'ions H₃O⁺. Quel est le pourcentage massique de zinc ? M(Zn) = 65 g·mol⁻¹.",
+      "answerKey": {
+        "value": 65,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "n(H₃O⁺ initial) = 0,80 × 0,200 = 0,16 mol ; consommé : 0,16 − 0,060 = 0,10 mol. Zn (sd) + 2 H₃O⁺ → … donne n(Zn) = 0,050 mol, soit 3,25 g. Pourcentage : 100 × 3,25/5,0 = 65 %.",
+      "difficulty": 3
+    }
+  ]
+}

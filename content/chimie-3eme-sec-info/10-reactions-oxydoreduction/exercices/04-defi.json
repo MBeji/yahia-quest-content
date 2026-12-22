@@ -1,0 +1,118 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Des masses qui parlent",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une lame de fer plonge dans du sulfate de cuivre (II) ; le cuivre formé reste collé sur elle. Comment varie la masse de la lame, avec M(Fe) = 56 et M(Cu) = 63,5 g·mol⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue, car des atomes de fer passent en solution"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste égale, car un atome remplace un atome"
+        },
+        {
+          "id": "c",
+          "text": "Elle augmente, car chaque atome de cuivre pèse plus"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente, car les ions sulfate s'y fixent"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Fe (sd) + Cu²⁺ → Fe²⁺ + Cu (sd) : une mole de fer part (56 g), une mole de cuivre se dépose (63,5 g). La lame gagne 7,5 g par mole.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame de cuivre plongée dans du nitrate d'argent gagne 4,575 g, tout l'argent déposé restant collé : Cu (sd) + 2 Ag⁺ → Cu²⁺ + 2 Ag (sd). Quelle masse de cuivre, en g, a disparu ? M(Cu) = 63,5 ; M(Ag) = 108 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.905,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "Pour 1 mol de Cu, la lame gagne 2 × 108 − 63,5 = 152,5 g. Ici n(Cu) = 4,575/152,5 = 0,030 mol, soit 0,030 × 63,5 = 1,905 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On met 1,19 g d'un métal M dans un excès de nitrate d'argent. M donne M²⁺ et il se dépose 2,16 g d'argent (M(Ag) = 108 g·mol⁻¹). Quel est ce métal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nickel (M = 59 g·mol⁻¹)",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "Cadmium (M = 112 g·mol⁻¹)"
+        },
+        {
+          "id": "c",
+          "text": "Étain (M = 119 g·mol⁻¹)"
+        },
+        {
+          "id": "d",
+          "text": "Plomb (M = 207 g·mol⁻¹)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M (sd) + 2 Ag⁺ → M²⁺ + 2 Ag (sd). n(Ag) = 2,16/108 = 0,020 mol, donc n(M) = 0,010 mol et M = 1,19/0,010 = 119 g·mol⁻¹ : l'étain. Oublier le coefficient 2 mène au nickel.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 10 mL d'eau oxygénée à 0,50 mol·L⁻¹ et 40 mL d'iodure de potassium à 0,20 mol·L⁻¹, avec un excès d'acide : H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O. Quelle quantité de I₂ se forme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5 mmol"
+        },
+        {
+          "id": "b",
+          "text": "4,0 mmol"
+        },
+        {
+          "id": "c",
+          "text": "5,0 mmol",
+          "misconceptionTag": "phys.av.limitant-plus-petite-quantite"
+        },
+        {
+          "id": "d",
+          "text": "8,0 mmol",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(H₂O₂) = 5,0 mmol et n(I⁻) = 8,0 mmol. Quotients : 5,0 et 8,0/2 = 4,0 : I⁻ est en défaut et n(I₂) = 4,0 mmol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Extraction de l'or : 4 Au (sd) + 16 CN⁻ + 3 O₂ + 6 H₂O → 4 [Au(CN)₄]⁻ + 12 OH⁻, puis 3 Zn (sd) + 2 Au³⁺ → 3 Zn²⁺ + 2 Au (sd). La première étape consomme 360 mL de O₂. Quelle masse de zinc faut-il au minimum pour récupérer tout l'or, en g ? V_m = 24 L·mol⁻¹ ; M(Zn) = 65 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.95,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(O₂) = 0,360/24 = 0,015 mol, donc n(Au) = (4/3) × 0,015 = 0,020 mol. Puis n(Zn) = (3/2) × 0,020 = 0,030 mol, soit 0,030 × 65 = 1,95 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "2,49 g d'un mélange d'aluminium et de zinc réagissent entièrement avec un acide dilué et dégagent 1,44 L de H₂ (V_m = 24 L·mol⁻¹). Quelle masse d'aluminium, en g, contenait le mélange ? Al donne Al³⁺, Zn donne Zn²⁺. M(Al) = 27 ; M(Zn) = 65 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.54,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n(H₂) = 0,060 mol. Avec x mol de Al et y mol de Zn : 1,5x + y = 0,060 et 27x + 65y = 2,49. Alors y = 0,060 − 1,5x, d'où 3,9 − 70,5x = 2,49, x = 0,020 mol et m(Al) = 0,54 g.",
+      "difficulty": 3
+    }
+  ]
+}
