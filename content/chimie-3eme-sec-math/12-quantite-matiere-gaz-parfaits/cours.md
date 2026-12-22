@@ -329,7 +329,7 @@ Il dépend de T et de P, pas de la nature du gaz parfait.
 
 Tableau calculé avec T = θ + 273,15 ; avec 273, on lit 24,4 à 25 °C, ce qui convient aussi.
 
-**La règle :** 24,0 L·mol⁻¹ est la valeur à 20 °C sous la pression atmosphérique normale, 1,013 × 10⁵ Pa. À d'autres conditions, on calcule V_M. Le 24 employé à 25 °C au chapitre précédent n'était qu'une valeur approchée.
+**La règle :** 24,0 L·mol⁻¹ est la valeur à 20 °C sous la pression atmosphérique normale, 1,013 × 10⁵ Pa. À d'autres conditions, on calcule V_M, sauf si l'énoncé donne sa valeur. Le 24 employé à 25 °C au chapitre précédent n'était qu'une valeur approchée.
 
 ::: exemple Un gaz sortant d'une étuve
 Conditions : 100 °C et 1,013 × 10⁵ Pa.
