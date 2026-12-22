@@ -1,0 +1,182 @@
+{
+  "title": "⭐ Exercice : premières investigations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "On verse de la soude dans quatre solutions, d'abord quelques gouttes, puis un excès. Associer chaque solution à ce qu'on observe.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "FeCl₃"
+        },
+        {
+          "id": "l2",
+          "text": "ZnCl₂"
+        },
+        {
+          "id": "l3",
+          "text": "CuSO₄"
+        },
+        {
+          "id": "l4",
+          "text": "FeSO₄"
+        },
+        {
+          "id": "r1",
+          "text": "solide bleu qui reste"
+        },
+        {
+          "id": "r2",
+          "text": "solide rouille qui reste"
+        },
+        {
+          "id": "r3",
+          "text": "solide vert qui reste"
+        },
+        {
+          "id": "r4",
+          "text": "solide blanc qui disparaît"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Fe³⁺ donne un solide rouille, Cu²⁺ un solide bleu et Fe²⁺ un solide vert, que l'excès de soude ne dissout pas ici. Seul le solide blanc formé avec Zn²⁺ disparaît, en ions zincate.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces quatre équations de précipitation est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu²⁺ + 2 OH⁻ → Cu(OH)₂ (sd)"
+        },
+        {
+          "id": "b",
+          "text": "Ag⁺ + Cl⁻ → AgCl (sd)"
+        },
+        {
+          "id": "c",
+          "text": "Ba²⁺ + SO₄²⁻ → BaSO₄ (sd)"
+        },
+        {
+          "id": "d",
+          "text": "Pb²⁺ + I⁻ → PbI (sd)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'ion plomb porte deux charges positives et l'iodure une seule négative : il faut Pb²⁺ + 2 I⁻ → PbI₂ (sd). Les trois autres équations sont équilibrées en atomes et en charges.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On verse de l'iodure de potassium dans une solution incolore : rien n'apparaît. Quelle conclusion est raisonnable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution ne contient aucun ion"
+        },
+        {
+          "id": "b",
+          "text": "La solution ne contient sans doute pas de Pb²⁺"
+        },
+        {
+          "id": "c",
+          "text": "La solution contient forcément des ions Zn²⁺",
+          "misconceptionTag": "phys.ident.couleur-solution-suffit"
+        },
+        {
+          "id": "d",
+          "text": "La solution ne contient sans doute pas d'ions Cl⁻",
+          "misconceptionTag": "phys.ident.test-cation-anion-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'iodure sert à chercher les ions plomb. Sans précipité jaune, on écarte Pb²⁺, sauf solution très diluée. Le test ne dit rien des autres cations ni des chlorures.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une solution contient 1,0·10⁻³ mol d'ions Cl⁻ et 1,0·10⁻³ mol d'ions PO₄³⁻. Quelle quantité minimale d'ions Ag⁺ précipite les deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0·10⁻³ mol",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "4,0·10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "6,0·10⁻³ mol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les chlorures demandent un Ag⁺ par ion : 1,0·10⁻³ mol. Les phosphates en demandent trois : 3,0·10⁻³ mol. En tout, 4,0·10⁻³ mol.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution vert pâle contient un seul électrolyte. Le chlorure de baryum y donne un solide blanc ; sur un autre échantillon, le nitrate d'argent ne donne ni solide jaune, ni solide qui noircit. Quel est le soluté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FeSO₄"
+        },
+        {
+          "id": "b",
+          "text": "FeCl₂",
+          "misconceptionTag": "phys.ident.precipite-blanc-conclusion-hative"
+        },
+        {
+          "id": "c",
+          "text": "Fe₂(SO₄)₃",
+          "misconceptionTag": "phys.ident.fer-ii-fer-iii-confondus"
+        },
+        {
+          "id": "d",
+          "text": "CuSO₄"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le vert pâle indique Fe²⁺. Le solide blanc avec Ba²⁺ est BaSO₄ : sans solide jaune à l'argent, les phosphates sont écartés, et sans noircissement, les chlorures aussi. Fe²⁺ et SO₄²⁻ se compensent un pour un : FeSO₄.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut précipiter tous les ions Cl⁻ de 20 mL d'une solution de chlorure d'aluminium AlCl₃ à 0,050 mol·L⁻¹. Quel volume minimal de nitrate d'argent à 0,10 mol·L⁻¹ faut-il verser, en mL ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "AlCl₃ libère trois ions Cl⁻ : n(Cl⁻) = 3 × 0,050 × 0,020 = 3,0·10⁻³ mol. Il faut autant d'ions Ag⁺ : V = 3,0·10⁻³ / 0,10 = 0,030 L, soit 30 mL.",
+      "difficulty": 2
+    }
+  ]
+}

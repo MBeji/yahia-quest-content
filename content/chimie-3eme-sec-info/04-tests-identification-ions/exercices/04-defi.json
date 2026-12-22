@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les enquêteurs de l'invisible",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Quatre flacons contiennent ZnSO₄, ZnCl₂, Al₂(SO₄)₃ et AlCl₃. Quelle série de tests, sur des échantillons séparés, les identifie tous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excès de soude, puis chlorure de baryum",
+          "misconceptionTag": "phys.ident.zinc-aluminium-mal-distingues"
+        },
+        {
+          "id": "b",
+          "text": "Chlorure de baryum, puis iodure de potassium",
+          "misconceptionTag": "phys.ident.test-cation-anion-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Nitrate d'argent, puis chlorure de baryum",
+          "misconceptionTag": "phys.ident.test-cation-anion-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Soude et ammoniac, puis chlorure de baryum"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La soude suivie de l'ammoniac sépare le zinc de l'aluminium, et le baryum sépare les sulfates des chlorures. L'excès de soude dissout les deux solides. Les tests d'anions seuls ne disent rien du cation.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution contient FeCl₃ et AlCl₃. Sur 20 mL, on ajoute de la soude juste pour précipiter les deux cations : le solide pèse 0,448 g. Avec un large excès de soude, il n'en reste que 0,214 g. Quelle est la concentration des ions Al³⁺, en mol·L⁻¹ ? Donnée : M(Al(OH)₃) = 78 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.15,
+        "tolerance": 0.002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "L'excès de soude dissout Al(OH)₃ et laisse Fe(OH)₃. La masse disparue est celle de Al(OH)₃ : 0,448 − 0,214 = 0,234 g. n(Al³⁺) = 0,234 / 78 = 3,0·10⁻³ mol, soit [Al³⁺] = 3,0·10⁻³ / 0,020 = 0,15 mol·L⁻¹. Le piège : diviser les 0,448 g par 78, alors qu'ils contiennent aussi Fe(OH)₃.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 0,325 g d'un chlorure de fer, FeCl₂ ou FeCl₃, puis un excès de nitrate d'argent donne 0,8604 g de AgCl. Sur une même masse dissoute, quelle masse d'hydroxyde la soude en excès donnerait-elle ?\nDonnées en g·mol⁻¹ : FeCl₂ : 127 ; FeCl₃ : 162,5 ; AgCl : 143,4 ; Fe(OH)₂ : 90 ; Fe(OH)₃ : 107.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,180 g",
+          "misconceptionTag": "phys.ident.fer-ii-fer-iii-confondus"
+        },
+        {
+          "id": "b",
+          "text": "0,214 g"
+        },
+        {
+          "id": "c",
+          "text": "0,321 g"
+        },
+        {
+          "id": "d",
+          "text": "0,642 g",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Cl⁻) = 0,8604 / 143,4 = 6,0·10⁻³ mol. Pour FeCl₃, 0,325 / 162,5 = 2,0·10⁻³ mol, soit 6,0·10⁻³ mol de Cl⁻ : c'est lui. Avec FeCl₂, 0,325 / 127 ≈ 2,56·10⁻³ mol ne donnerait que 5,1·10⁻³ mol de Cl⁻. FeCl₃ donne 2,0·10⁻³ mol de Fe(OH)₃, donc 2,0·10⁻³ × 107 = 0,214 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sans autre réactif, on mélange deux à deux trois solutions incolores A, B et C : ce sont, dans le désordre, Pb(NO₃)₂, KI et Na₂SO₄. A avec B donne un solide jaune, A avec C un solide blanc, B avec C rien. Qui est qui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : KI ; B : Pb(NO₃)₂ ; C : Na₂SO₄"
+        },
+        {
+          "id": "b",
+          "text": "A : Pb(NO₃)₂ ; B : KI ; C : Na₂SO₄"
+        },
+        {
+          "id": "c",
+          "text": "A : Pb(NO₃)₂ ; B : Na₂SO₄ ; C : KI",
+          "misconceptionTag": "phys.ident.couleur-precipite-confondue"
+        },
+        {
+          "id": "d",
+          "text": "A : Na₂SO₄ ; B : KI ; C : Pb(NO₃)₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A réagit avec les deux autres : c'est le nitrate de plomb. Le solide jaune est PbI₂, donc B est l'iodure de potassium. C est le sulfate de sodium, qui donne avec Pb²⁺ le solide blanc PbSO₄.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution incolore donne avec la soude un solide blanc intact dans l'ammoniac. Sur d'autres échantillons, BaCl₂ donne un solide blanc et AgNO₃ un solide blanc qui noircit. Il n'y a pas de phosphate. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le soluté unique est AlCl₃, le baryum confirmant les chlorures",
+          "misconceptionTag": "phys.ident.ion-reactif-mal-attribue"
+        },
+        {
+          "id": "b",
+          "text": "La solution contient au moins deux électrolytes"
+        },
+        {
+          "id": "c",
+          "text": "Le soluté unique est Al₂(SO₄)₃, le solide à l'argent étant Ag₂SO₄",
+          "misconceptionTag": "phys.ident.precipite-blanc-conclusion-hative"
+        },
+        {
+          "id": "d",
+          "text": "Le soluté unique est ZnSO₄, le solide à la soude étant Zn(OH)₂",
+          "misconceptionTag": "phys.ident.zinc-aluminium-mal-distingues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le solide intact dans l'ammoniac signale Al³⁺. Le baryum révèle SO₄²⁻, et le noircissement révèle Cl⁻. Deux anions différents avec un seul cation : il faut au moins deux électrolytes, par exemple Al₂(SO₄)₃ et AlCl₃.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur 20 mL d'une solution de nitrate de plomb, un excès d'iodure de potassium donne 0,922 g de PbI₂. Quelle masse de Pb(NO₃)₂ contient un litre de cette solution, en g ? Données : M(PbI₂) = 461 ; M(Pb(NO₃)₂) = 331 g·mol⁻¹.",
+      "answerKey": {
+        "value": 33.1,
+        "tolerance": 0.2,
+        "unit": "g"
+      },
+      "explanation": "n(PbI₂) = 0,922 / 461 = 2,0·10⁻³ mol = n(Pb²⁺). La concentration du soluté vaut 2,0·10⁻³ / 0,020 = 0,10 mol·L⁻¹. Par litre : 0,10 × 331 = 33,1 g.",
+      "difficulty": 3
+    }
+  ]
+}
