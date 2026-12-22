@@ -1,0 +1,150 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'ingénieur anticorrosion",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On dispose de 1 kg de magnésium ou de 1 kg de zinc pour protéger de l'acier. Lequel épargne le plus de fer, s'il est entièrement consommé ? M(Mg) = 24 ; M(Zn) = 65 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le magnésium : environ 1,4 fois plus"
+        },
+        {
+          "id": "b",
+          "text": "Le magnésium : environ 2,7 fois plus"
+        },
+        {
+          "id": "c",
+          "text": "Le zinc : environ 1,4 fois plus"
+        },
+        {
+          "id": "d",
+          "text": "Le zinc : environ 2,7 fois plus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux métaux cèdent 2 électrons par atome : il faut comparer les quantités de matière. 1000/24 ≈ 41,7 mol contre 1000/65 ≈ 15,4 mol, soit environ 2,7 fois plus pour le magnésium.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une électrode en aluminium, qui donne Al³⁺, a perdu 5,4 g en protégeant de l'acier. Quelle masse de fer a-t-elle épargnée, sachant que le fer aurait donné Fe²⁺ ? M(Al) = 27 ; M(Fe) = 56 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,40 g"
+        },
+        {
+          "id": "b",
+          "text": "7,47 g"
+        },
+        {
+          "id": "c",
+          "text": "11,2 g",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "d",
+          "text": "16,8 g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(Al) = 0,20 mol, soit 0,60 mol d'électrons. Le fer en cède 2 par atome : n(Fe) = 0,30 mol, soit 16,8 g. Le piège est de compter une mole de fer par mole d'aluminium (11,2 g).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une conduite d'acier est reliée par un fil à un barreau de magnésium, dans un sol humide et aéré. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les électrons vont de la conduite vers le magnésium par le fil"
+        },
+        {
+          "id": "b",
+          "text": "Les anions du sol migrent vers le magnésium"
+        },
+        {
+          "id": "c",
+          "text": "Au contact de l'acier, le dioxygène est réduit en ions OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "Des ions Fe²⁺ quittent la conduite pour le sol"
+        },
+        {
+          "id": "e",
+          "text": "La masse du barreau de magnésium diminue"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c", "e"]
+      },
+      "explanation": "Le magnésium s'oxyde et perd de la masse ; ses électrons vont vers l'acier, où le dioxygène les capte. Les anions migrent vers le magnésium. Le fer protégé ne passe pas en ions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La cuve A, épaisse de 2 mm, perd 0,4 g par heure et par m². La cuve B, du même acier, épaisse de 3 mm, perd 0,9 g par heure et par m². Laquelle est percée la première ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B, au bout des 2/3 de la durée de A"
+        },
+        {
+          "id": "b",
+          "text": "A, au bout des 2/3 de la durée de B"
+        },
+        {
+          "id": "c",
+          "text": "B, au bout des 4/9 de la durée de A"
+        },
+        {
+          "id": "d",
+          "text": "A et B, au bout de la même durée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La durée est proportionnelle à l'épaisseur et inversement proportionnelle à la perte. t(B)/t(A) = (3/2) × (0,4/0,9) = 2/3 : B est percée la première, malgré sa paroi plus épaisse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sans protection, un réservoir de 5,0 m² perdrait 0,56 kg de fer par m² et par an (en Fe²⁺). Quelle masse de magnésium, en kg, une électrode consomme-t-elle en 3 ans pour le protéger ? M(Fe) = 56 ; M(Mg) = 24 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3.6,
+        "tolerance": 0.05,
+        "unit": "kg"
+      },
+      "explanation": "Fer épargné : 0,56 × 5,0 × 3 = 8,4 kg, soit 8 400 / 56 = 150 mol. Mg et Fe cèdent 2 électrons : 150 mol de magnésium, soit 150 × 24 = 3 600 g = 3,6 kg.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après un an en mer, le bloc de zinc vissé sur un support d'une coque est presque intact, mais l'acier voisin est très rouillé. Quelle cause est la plus plausible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le zinc est moins réducteur que le fer de la coque",
+          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+        },
+        {
+          "id": "b",
+          "text": "Les ions de la mer empêchent tout métal de s'oxyder"
+        },
+        {
+          "id": "c",
+          "text": "Le bloc n'est plus relié électriquement à la coque"
+        },
+        {
+          "id": "d",
+          "text": "La rouille de la coque protège maintenant le zinc"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un bloc qui protège doit s'user. S'il reste intact pendant que la coque rouille, les électrons ne circulent plus : le support isole sans doute le zinc de la coque. Le zinc est bien plus réducteur que le fer.",
+      "difficulty": 3
+    }
+  ]
+}

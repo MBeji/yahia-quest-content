@@ -1,0 +1,177 @@
+{
+  "title": "⭐ Exercice (Facile) : les mots de la corrosion",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque terme à la description qui lui convient.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Piqûre profonde"
+        },
+        {
+          "id": "l2",
+          "text": "Piqûre superficielle"
+        },
+        {
+          "id": "l3",
+          "text": "Corrosion galvanique"
+        },
+        {
+          "id": "l4",
+          "text": "Galvanisation"
+        },
+        {
+          "id": "r1",
+          "text": "Attaque d'une petite surface qui s'enfonce"
+        },
+        {
+          "id": "r2",
+          "text": "Attaque d'une surface étendue et peu creusée"
+        },
+        {
+          "id": "r3",
+          "text": "Attaque due au contact de deux métaux mouillés"
+        },
+        {
+          "id": "r4",
+          "text": "Dépôt de zinc qui recouvre un métal"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Les piqûres profondes touchent une petite surface, les superficielles une surface plus grande. La corrosion galvanique demande deux métaux reliés dans un électrolyte ; galvaniser, c'est zinguer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un barreau de magnésium est relié à une conduite d'acier dans un sol humide. Quel est le comportement du magnésium ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il cède des électrons : c'est le réducteur"
+        },
+        {
+          "id": "b",
+          "text": "Il capte des électrons : c'est l'oxydant"
+        },
+        {
+          "id": "c",
+          "text": "Il cède des électrons : c'est l'oxydant",
+          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Il capte des électrons : c'est le réducteur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le magnésium s'oxyde : Mg → Mg²⁺ + 2 e⁻. Une espèce qui cède des électrons est un réducteur.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Une clôture en fer doit être protégée par électrode sacrifiée. Cocher les métaux qui conviennent.\nPouvoir réducteur décroissant : Mg, Al, Zn, Fe, Ni, Pb, H₂, Cu, Ag.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "b",
+          "text": "Le zinc"
+        },
+        {
+          "id": "c",
+          "text": "L'argent"
+        },
+        {
+          "id": "d",
+          "text": "Le magnésium"
+        },
+        {
+          "id": "e",
+          "text": "Le nickel"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "d"]
+      },
+      "explanation": "L'électrode sacrifiée doit être plus réductrice que le fer : le zinc et le magnésium sont placés avant lui. Cuivre, argent et nickel sont placés après.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Des barres de fer sont vendues enduites d'un produit huileux. À quoi sert cette couche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À s'oxyder à la place du fer",
+          "misconceptionTag": "phys.corr.peinture-crue-sacrificielle"
+        },
+        {
+          "id": "b",
+          "text": "À dissoudre la rouille du métal"
+        },
+        {
+          "id": "c",
+          "text": "À rendre le fer moins réducteur"
+        },
+        {
+          "id": "d",
+          "text": "À isoler le fer de l'air humide"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'huile joue le rôle d'un revêtement : elle empêche l'eau et le dioxygène de toucher le métal. Elle ne réagit pas à sa place.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une piqûre se forme sur une pièce en aluminium au bord de la mer. Remettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'aluminium mis à nu cède des électrons"
+        },
+        {
+          "id": "b",
+          "text": "Un film d'alumine recouvre toute la pièce"
+        },
+        {
+          "id": "c",
+          "text": "L'hydroxyde d'aluminium précipite"
+        },
+        {
+          "id": "d",
+          "text": "Les ions Cl⁻ percent le film en un point"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "L'alumine protège d'abord la pièce. Les ions chlorure la perforent, l'aluminium nu s'oxyde en Al³⁺, puis ces ions précipitent avec OH⁻ en Al(OH)₃.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tôle de 4,0 m² perd 0,50 g par heure et par mètre carré. Quelle masse, en g, perd-elle en 30 heures ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "g"
+      },
+      "explanation": "En une heure, les 4,0 m² perdent 0,50 × 4,0 = 2,0 g. En 30 heures : 2,0 × 30 = 60 g.",
+      "difficulty": 2
+    }
+  ]
+}
