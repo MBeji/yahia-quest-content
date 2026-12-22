@@ -68,23 +68,23 @@
     },
     {
       "type": "multi",
-      "prompt": "Coche les cas où la sortie de la porte est au niveau 1.",
+      "prompt": "Ces portes ont trois entrées. Coche celles dont la sortie est au niveau 1.",
       "options": [
         {
           "id": "a",
-          "text": "NON-ET avec e1 = 1 et e2 = 0"
+          "text": "NON-ET recevant 0, 1 et 1"
         },
         {
           "id": "b",
-          "text": "NON-OU avec e1 = 1 et e2 = 0"
+          "text": "NON-OU recevant 0, 0 et 1"
         },
         {
           "id": "c",
-          "text": "OU exclusif avec e1 = 1 et e2 = 1"
+          "text": "ET recevant 1, 1 et 0"
         },
         {
           "id": "d",
-          "text": "OU avec e1 = 1 et e2 = 1"
+          "text": "OU recevant 1, 1 et 1"
         }
       ],
       "answerKey": {
@@ -93,18 +93,18 @@
           "d"
         ]
       },
-      "explanation": "NON-ET : 1 · 0 = 0, complémenté en 1. OU : 1 + 1 = 1. NON-OU : 1 + 0 = 1, complémenté en 0. OU exclusif : entrées égales, donc 0.",
+      "explanation": "NON-ET : une entrée est à 0, donc le ET vaut 0 et son complément 1. OU : au moins une entrée est à 1, la sortie vaut 1 (et non 3 : c'est une somme logique). NON-OU : le OU vaut 1 à cause de la troisième entrée, son complément 0. ET : une seule entrée à 0 suffit à donner 0.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Une porte NON est alimentée sous 6,0 V et bascule à Ur = 3,0 V. Un résistor R = 1,5 kΩ relie sa sortie à la masse. On applique ue = 1,2 V à l'entrée. Calcule, en mA, l'intensité dans R (modèle idéal de la porte).",
+      "prompt": "Une porte NON-OU est alimentée sous 9,0 V et bascule à Ur = 4,5 V. Un résistor R = 1,5 kΩ relie sa sortie à la masse. On applique 1,2 V à chacune de ses deux entrées. Calcule, en mA, l'intensité dans R (modèle idéal de la porte).",
       "answerKey": {
-        "value": 4.0,
+        "value": 6.0,
         "tolerance": 0.05,
         "unit": "mA"
       },
-      "explanation": "ue = 1,2 V est sous Ur : l'entrée est à 0, la sortie à 1, soit us = 6,0 V. D'où I = us / R = 6,0 / 1500 = 0,0040 A, soit 4 mA.",
+      "explanation": "1,2 V est sous Ur : les deux entrées sont à 0, le OU vaut 0 et la sortie est à 1, soit us = 9,0 V. D'où I = us / R = 9,0 / 1500 = 0,0060 A, soit 6 mA.",
       "difficulty": 2
     },
     {
@@ -135,7 +135,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Voici la table qu'un élève propose pour une porte NON-OU, sous la forme (e1 ; e2) → s :\n(0 ; 0) → 1\n(0 ; 1) → 0\n(1 ; 0) → 1\n(1 ; 1) → 0\nQuelle ligne est fausse ?",
+      "prompt": "Un OU exclusif est suivi d'une porte NON. Voici la table qu'un élève propose pour l'ensemble, sous la forme (e1 ; e2) → s :\n(0 ; 0) → 1\n(0 ; 1) → 0\n(1 ; 0) → 0\n(1 ; 1) → 0\nQuelle ligne est fausse ?",
       "options": [
         {
           "id": "a",
@@ -145,20 +145,20 @@
         {
           "id": "b",
           "text": "(0 ; 1)",
-          "misconceptionTag": "phys.logic.et-ou-confondus"
+          "misconceptionTag": "phys.logic.inversion-oubliee"
         },
         {
           "id": "c",
-          "text": "(1 ; 0)"
+          "text": "(1 ; 0)",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
         },
         {
           "id": "d",
-          "text": "(1 ; 1)",
-          "misconceptionTag": "phys.logic.inversion-oubliee"
+          "text": "(1 ; 1)"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La NON-OU donne 1 seulement quand les deux entrées valent 0. Pour (1 ; 0), le OU vaut 1 et son complément 0 : c'est la ligne fausse. Les lignes (0 ; 1) et (1 ; 0) doivent d'ailleurs donner le même résultat, l'ordre des entrées ne changeant rien à un OU.",
+      "correctOption": "d",
+      "explanation": "Pour (1 ; 1), les entrées sont égales : le OU exclusif vaut 0 et la porte NON donne 1. La ligne fausse est donc (1 ; 1). Pour (0 ; 0), le même calcul donne bien 1 ; pour (0 ; 1) et (1 ; 0), le OU exclusif vaut 1 et son complément 0. L'élève a dressé la table d'un NON-OU : il a pris le OU exclusif pour un OU.",
       "difficulty": 2
     },
     {

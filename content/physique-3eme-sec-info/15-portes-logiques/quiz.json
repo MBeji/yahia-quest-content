@@ -56,31 +56,31 @@
       "difficulty": 1
     },
     {
-      "prompt": "Deux fenêtres portent chacune un capteur qui vaut 1 quand la fenêtre est ouverte. L'alarme (s = 1) doit sonner dès qu'une fenêtre est ouverte, y compris quand les deux le sont. Quelle porte choisir ?",
+      "prompt": "Dans une voiture, le capteur de chaque siège avant vaut 1 quand la ceinture est bouclée. Le voyant rouge (s = 1) doit s'allumer dès qu'au moins une des deux ceintures n'est pas bouclée. Quelle porte choisir ?",
       "options": [
         {
           "id": "a",
           "text": "Une porte ET",
-          "misconceptionTag": "phys.logic.et-ou-confondus"
+          "misconceptionTag": "phys.logic.inversion-oubliee"
         },
         {
           "id": "b",
-          "text": "Une porte NON-OU",
+          "text": "Une porte OU",
           "misconceptionTag": "phys.logic.inversion-oubliee"
         },
         {
           "id": "c",
-          "text": "Une porte OU"
+          "text": "Une porte NON-ET"
         },
         {
           "id": "d",
-          "text": "Une porte OU exclusif",
-          "misconceptionTag": "phys.logic.ou-exclusif-confondu"
+          "text": "Une porte NON-OU",
+          "misconceptionTag": "phys.logic.et-ou-confondus"
         }
       ],
       "correctOption": "c",
-      "explanation": "On veut s = 1 dès qu'au moins une entrée vaut 1 : c'est le OU. Le ET attendrait les deux fenêtres ouvertes, le OU exclusif se tairait quand les deux le sont, et le NON-OU sonnerait seulement fenêtres fermées.",
-      "difficulty": 1
+      "explanation": "Le voyant est éteint dans un seul cas, les deux capteurs à 1. Une sortie nulle seulement pour (1 ; 1) est celle du NON-ET. Le ET ferait le contraire. Le NON-OU attendrait que les deux ceintures soient débouclées. Le OU s'allumerait dès qu'une ceinture est bouclée : il oublie que le capteur vaut 1 pour une ceinture bouclée.",
+      "difficulty": 2
     },
     {
       "prompt": "L'entrée d'une porte NON est à 0 de t = 0 à 2 ms, à 1 de 2 à 7 ms, puis à 0 de 7 à 8 ms. Pendant quelle durée totale la sortie est-elle à 1 ?",
@@ -104,7 +104,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La sortie est à 1 quand l'entrée est à 0 : de 0 à 2 ms puis de 7 à 8 ms, soit 2 + 1 = 3 ms. La durée de 5 ms est celle du niveau 1 à l'entrée ; 2 ms oublie le dernier intervalle.",
+      "explanation": "La sortie est à 1 quand l'entrée est à 0 : de 0 à 2 ms puis de 7 à 8 ms, soit 2 + 1 = 3 ms. La durée de 5 ms est celle du niveau 1 à l'entrée ; 2 ms oublie le dernier intervalle ; 8 ms est la durée totale de l'enregistrement.",
       "difficulty": 2
     },
     {
@@ -135,30 +135,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une porte NON est alimentée sous E = 6,0 V et bascule à Ur = E/2. On applique à son entrée ue = 1,8 V. Que vaut la tension de sortie us ?",
+      "prompt": "Une porte NON est alimentée sous 6,0 V et bascule à Ur = 3,0 V. On mesure us = 0 V en sortie. Que peut-on affirmer avec certitude sur la tension d'entrée ue ?",
       "options": [
         {
           "id": "a",
-          "text": "0 V",
-          "misconceptionTag": "phys.logic.inversion-oubliee"
+          "text": "ue = 0 V",
+          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
         },
         {
           "id": "b",
-          "text": "1,8 V",
-          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
+          "text": "ue < 3,0 V",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
         },
         {
           "id": "c",
-          "text": "4,2 V",
-          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
+          "text": "ue > 3,0 V"
         },
         {
           "id": "d",
-          "text": "6,0 V"
+          "text": "ue = 6,0 V",
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Ur = 3,0 V et ue = 1,8 V est au-dessous : l'entrée est au niveau 0, la sortie au niveau 1, soit us = 6,0 V. La sortie ne se calcule ni en recopiant ue ni en retranchant ue de E : elle n'a que deux paliers.",
+      "correctOption": "c",
+      "explanation": "La sortie est au niveau 0, donc l'entrée de cette porte NON est au niveau 1 : ue est au-dessus de Ur = 3,0 V. Elle peut valoir 6,0 V, mais 4 V donnerait le même résultat : la sortie n'indique que le côté du seuil. Une entrée sous 3,0 V, donc aussi 0 V, donnerait us = 6,0 V.",
       "difficulty": 2
     },
     {

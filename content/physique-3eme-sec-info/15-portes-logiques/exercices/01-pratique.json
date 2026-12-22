@@ -7,30 +7,30 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Une porte est alimentée sous 5,0 V, avec Ur = 2,5 V. On applique successivement à une entrée : 0,4 V ; 4,6 V ; 3,1 V ; 1,9 V. Quelle suite de niveaux logiques reçoit-elle ?",
+      "prompt": "On applique la même tension de 4,0 V à l'entrée de trois portes CMOS, alimentées sous 5 V, 9 V et 12 V. Chacune bascule à la moitié de sa tension d'alimentation. Quels niveaux lisent-elles, dans cet ordre ?",
       "options": [
         {
           "id": "a",
-          "text": "0 ; 1 ; 0 ; 0",
+          "text": "0 ; 0 ; 0",
           "misconceptionTag": "phys.logic.niveau-tension-confondus"
         },
         {
           "id": "b",
-          "text": "0 ; 1 ; 1 ; 0"
+          "text": "0 ; 1 ; 1",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
         },
         {
           "id": "c",
-          "text": "0 ; 1 ; 1 ; 1",
-          "misconceptionTag": "phys.logic.niveau-tension-confondus"
+          "text": "1 ; 0 ; 0"
         },
         {
           "id": "d",
-          "text": "0 ; 5 ; 3 ; 2",
+          "text": "1 ; 1 ; 1",
           "misconceptionTag": "phys.logic.niveau-tension-confondus"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Chaque tension se compare à Ur = 2,5 V : 0,4 V et 1,9 V donnent 0 ; 4,6 V et 3,1 V donnent 1. Une tension n'a pas besoin de valoir exactement 0 V ou 5 V, et un niveau ne s'exprime pas en volts.",
+      "correctOption": "c",
+      "explanation": "Les seuils valent 2,5 V, 4,5 V et 6 V. 4,0 V dépasse seulement le premier : 1 ; 0 ; 0. La même tension peut donc être un niveau 1 pour une porte et un niveau 0 pour une autre. Il ne suffit pas qu'elle soit non nulle pour valoir 1, et elle n'a pas besoin d'atteindre l'alimentation.",
       "difficulty": 1
     },
     {
@@ -88,34 +88,34 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un montage logique doit fonctionner sous une alimentation de 12 V. Quelle famille de circuits intégrés convient ?",
+      "prompt": "On veut alimenter avec la même source un circuit TTL de la série 74 et un circuit CMOS de la série 4000. Quelle tension convient aux deux ?",
       "options": [
         {
           "id": "a",
-          "text": "TTL, série 7400",
+          "text": "3 V",
           "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
         },
         {
           "id": "b",
-          "text": "CMOS, série 7400",
-          "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
+          "text": "5 V"
         },
         {
           "id": "c",
-          "text": "CMOS, série 4000"
+          "text": "12 V",
+          "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
         },
         {
           "id": "d",
-          "text": "TTL, série 4000",
+          "text": "18 V",
           "misconceptionTag": "phys.logic.familles-ttl-cmos-confondues"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Les circuits CMOS de la série 4000 acceptent de 3 V à 18 V, donc 12 V. Les circuits TTL, comme le 7400, sont prévus pour 5 V.",
+      "correctOption": "b",
+      "explanation": "La TTL de la série 74 s'alimente sous 5 V. La CMOS de la série 4000 accepte de 3 V à 18 V, donc aussi 5 V. Les trois autres tensions conviennent à la CMOS seule.",
       "difficulty": 1
     },
     {
-      "prompt": "Un 7400 est alimenté sous 5 V. On porte sa broche 1 à 5 V et sa broche 2 à 0 V. Quelle tension idéale mesure-t-on sur la broche 3 ?",
+      "prompt": "Un 7400 est alimenté sous 5 V. On relie ses broches 9 et 10 à la masse. Quelle tension idéale mesure-t-on sur la broche 8 ?",
       "options": [
         {
           "id": "a",
@@ -130,7 +130,7 @@
         {
           "id": "c",
           "text": "2,5 V",
-          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
+          "misconceptionTag": "phys.logic.niveau-tension-confondus"
         },
         {
           "id": "d",
@@ -138,7 +138,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Les broches 1 et 2 sont les entrées d'une porte NON-ET de sortie 3. Avec e1 = 1 et e2 = 0, le ET vaut 0 et son complément 1 : la broche 3 est à 5 V. La tension de sortie n'est pas une moyenne des entrées.",
+      "explanation": "Les broches 9 et 10 sont les entrées d'une porte NON-ET de sortie 8. Avec deux entrées à 0, le ET vaut 0 et son complément 1 : la broche 8 est à 5 V. 2,5 V est l'ordre de grandeur du seuil d'entrée, pas une tension de sortie.",
       "difficulty": 2
     },
     {
