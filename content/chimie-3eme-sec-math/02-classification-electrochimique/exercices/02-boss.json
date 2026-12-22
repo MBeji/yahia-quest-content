@@ -1,0 +1,162 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le tribunal des lames",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Trois métaux X, Y et Z sont testés. Seul Z parmi Y et Z dégage du dihydrogène avec l'acide chlorhydrique dilué. Une lame de X se couvre de Z dans une solution d'ions de Z. Ranger X, Y, Z et H₂ du plus réducteur au moins réducteur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂"
+        },
+        {
+          "id": "b",
+          "text": "Y"
+        },
+        {
+          "id": "c",
+          "text": "X"
+        },
+        {
+          "id": "d",
+          "text": "Z"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Z dégage H₂ : Z est avant H₂. Y n'en dégage pas : Y est après H₂. X réduit les ions de Z : X est avant Z. D'où X, Z, H₂, Y.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une lame de fer est plongée dans une solution contenant à la fois des ions Mg²⁺, Zn²⁺, Cu²⁺ et Ag⁺. Cocher tous les métaux qui peuvent se déposer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "b",
+          "text": "Le zinc"
+        },
+        {
+          "id": "c",
+          "text": "L'argent"
+        },
+        {
+          "id": "d",
+          "text": "Le magnésium"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le fer réduit les ions des métaux placés après lui : Cu²⁺ et Ag⁺. Le magnésium et le zinc sont avant le fer, leurs ions restent en solution.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un bécher de nitrate d'argent, un fil de cuivre se couvre d'argent et la solution incolore bleuit. Que traduit ce bleuissement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions Ag⁺ cèdent des électrons au cuivre",
+          "misconceptionTag": "phys.clas.reducteur-confondu-avec-ion"
+        },
+        {
+          "id": "b",
+          "text": "Des ions Cu²⁺ passent en solution : le cuivre a cédé des électrons"
+        },
+        {
+          "id": "c",
+          "text": "L'argent déposé se redissout en ions Ag⁺ de couleur bleue"
+        },
+        {
+          "id": "d",
+          "text": "Des ions Cu²⁺ disparaissent : ils se déposent sous forme de métal",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag. La couleur bleue est celle des ions Cu²⁺ formés. Le réducteur est le cuivre ; les ions Ag⁺, qui gagnent des électrons, sont l'oxydant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil de cuivre reste dans 150 mL de nitrate d'argent à 0,20 mol·L⁻¹ jusqu'à réduction de tous les ions Ag⁺. Tout l'argent reste sur le fil. De combien sa masse varie-t-elle ? M(Cu) = 63,5 g·mol⁻¹ ; M(Ag) = 108 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "− 0,95 g",
+          "misconceptionTag": "phys.clas.variation-masse-lame-mal-comptee"
+        },
+        {
+          "id": "b",
+          "text": "+ 1,34 g",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "c",
+          "text": "+ 2,29 g"
+        },
+        {
+          "id": "d",
+          "text": "+ 3,24 g",
+          "misconceptionTag": "phys.clas.variation-masse-lame-mal-comptee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(Ag⁺) = 0,20 × 0,150 = 0,030 mol. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag : 0,015 mol de cuivre disparaît (0,95 g) et 0,030 mol d'argent se dépose (3,24 g). Variation : 3,24 − 0,95 = +2,29 g. Une variation égale au seul dépôt oublie le cuivre parti ; prendre autant de Cu que d'Ag⁺ donne +1,34 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On verse 2,7 g de poudre d'aluminium dans 120 mL de sulfate de cuivre à 0,50 mol·L⁻¹. Après réaction totale, quelle masse de solide (métaux mélangés), en g, recueille-t-on (au centième) ? M(Al) = 27 g·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 5.43,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "n(Al) = 0,10 mol ; n(Cu²⁺) = 0,060 mol. 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu : pour tout le cuivre il faut 0,040 mol d'Al, donc Cu²⁺ limite. Restent 0,060 mol d'Al, soit 1,62 g, plus 0,060 × 63,5 = 3,81 g de cuivre : 5,43 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alliage de fer et de cuivre est traité par un excès d'acide sulfurique dilué. On filtre, puis on verse de la soude dans le filtrat jusqu'à obtenir un précipité. Quel résultat attend-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun résidu sur le filtre, précipités vert et bleu",
+          "misconceptionTag": "phys.clas.tout-metal-attaque-par-acide"
+        },
+        {
+          "id": "b",
+          "text": "Résidu de fer sur le filtre, précipité bleu",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
+        },
+        {
+          "id": "c",
+          "text": "Résidu de cuivre sur le filtre, précipité bleu"
+        },
+        {
+          "id": "d",
+          "text": "Résidu de cuivre sur le filtre, précipité vert"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seul le fer, avant H₂, est attaqué : Fe + 2 H₃O⁺ → Fe²⁺ + H₂ + 2 H₂O. Le cuivre reste sur le filtre. La soude neutralise d'abord l'acide restant, puis précipite Fe²⁺ en Fe(OH)₂ vert.",
+      "difficulty": 3
+    }
+  ]
+}

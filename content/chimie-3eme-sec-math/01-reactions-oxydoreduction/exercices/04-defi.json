@@ -1,0 +1,116 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : enquêtes sur les électrons",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On attaque 0,54 g d'aluminium par un excès d'acide chlorhydrique (M(Al) = 27 g·mol⁻¹, V_M = 24 L·mol⁻¹). Un élève écrit :\nLigne 1 : 2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O\nLigne 2 : n(Al) = 0,54 / 27 = 0,020 mol\nLigne 3 : n(H₂) = (2/3) × 0,020 ≈ 0,013 mol\nLigne 4 : V(H₂) = 0,013 × 24 ≈ 0,32 L\nQuelle est la première ligne fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation de la ligne 1 est équilibrée et la ligne 2 est juste. D'après les coefficients, 2 mol d'Al donnent 3 mol de H₂ : n(H₂) = (3/2) × 0,020 = 0,030 mol, et non (2/3) × 0,020. La ligne 4 applique correctement V = n × V_M à une valeur déjà fausse ; le volume juste est 0,72 L.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour faire apparaître du diiode, on mélange de l'eau de Javel (ions ClO⁻) et une solution d'iodure de potassium, puis on ajoute de l'acide sulfurique. Les couples sont ClO⁻/Cl⁻ et I₂/I⁻. Pourquoi cet ajout d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions sulfate servent d'oxydant à la place de ClO⁻"
+        },
+        {
+          "id": "b",
+          "text": "La réduction de ClO⁻ en Cl⁻ consomme des ions H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "L'oxydation de I⁻ en I₂ consomme des ions H₃O⁺"
+        },
+        {
+          "id": "d",
+          "text": "Les ions H₃O⁺ apportent les électrons captés par ClO⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'équation formelle ClO⁻ + 2 H₃O⁺ + 2 e⁻ ⇆ Cl⁻ + 3 H₂O montre que ClO⁻ ne se réduit qu'en présence d'ions H₃O⁺. L'oxydation 2 I⁻ → I₂ + 2 e⁻ n'en consomme pas. Les électrons viennent de I⁻, et les ions sulfate sont spectateurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame de zinc est plongée dans 100 mL d'une solution de nitrate d'argent où [Ag⁺] = 0,20 mol·L⁻¹. On attend la disparition des ions Ag⁺ ; tout l'argent formé adhère à la lame. De combien de grammes la masse de la lame a-t-elle augmenté ? On donne M(Zn) = 65 g·mol⁻¹ et M(Ag) = 108 g·mol⁻¹ ; arrondir au centième.",
+      "answerKey": {
+        "value": 1.51,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "Zn (sd) + 2 Ag⁺ → Zn²⁺ + 2 Ag (sd). n(Ag⁺) = 0,20 × 0,100 = 0,020 mol. Il se dépose 0,020 mol d'Ag, soit 2,16 g, et il disparaît 0,010 mol de Zn, soit 0,65 g. La lame gagne 2,16 − 0,65 = 1,51 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On introduit 0,54 g d'aluminium dans 100 mL d'une solution où [Cu²⁺] = 0,50 mol·L⁻¹. L'aluminium disparaît entièrement, en donnant Al³⁺ et du cuivre ; le volume reste 100 mL. Quelle est la concentration finale [Cu²⁺], en mol·L⁻¹ ? On donne M(Al) = 27 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "2 Al (sd) + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu (sd). n(Al) = 0,54 / 27 = 0,020 mol consomme (3/2) × 0,020 = 0,030 mol de Cu²⁺. Il y en avait 0,50 × 0,100 = 0,050 mol : il en reste 0,020 mol, soit [Cu²⁺] = 0,020 / 0,100 = 0,2 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut oxyder entièrement les ions Fe²⁺ de 30 mL d'une solution où [Fe²⁺] = 0,10 mol·L⁻¹, avec une solution acidifiée de dichromate où [Cr₂O₇²⁻] = 0,025 mol·L⁻¹. Les couples sont Cr₂O₇²⁻/Cr³⁺ et Fe³⁺/Fe²⁺. Quel volume minimal de cette seconde solution, en mL, faut-il verser ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.1,
+        "unit": "mL"
+      },
+      "explanation": "Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H₃O⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 21 H₂O. n(Fe²⁺) = 0,10 × 0,030 = 3,0×10⁻³ mol, donc n(Cr₂O₇²⁻) = 3,0×10⁻³ / 6 = 5,0×10⁻⁴ mol. V = 5,0×10⁻⁴ / 0,025 = 0,020 L = 20 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En milieu acide, on admet que le zinc réduit les ions nitrate NO₃⁻ en ions ammonium NH₄⁺ en passant à l'état Zn²⁺. Quelle est l'équation bilan de cette réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NO₃⁻ + Zn (sd) + 10 H₃O⁺ → NH₄⁺ + Zn²⁺ + 13 H₂O",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "b",
+          "text": "NO₃⁻ + 8 Zn (sd) + 10 H₃O⁺ → NH₄⁺ + 8 Zn²⁺ + 13 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "NO₃⁻ + 4 Zn (sd) + 10 H₃O⁺ → NH₄⁺ + 4 Zn²⁺ + 13 H₂O"
+        },
+        {
+          "id": "d",
+          "text": "NO₃⁻ + 4 Zn (sd) + 10 H₃O⁺ → NH₄⁺ + 4 Zn²⁺ + 10 H₂O"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'équation formelle est NO₃⁻ + 10 H₃O⁺ + 8 e⁻ ⇆ NH₄⁺ + 13 H₂O. Chaque atome de zinc cède 2 électrons : il en faut 4 pour 8 électrons. La charge vaut +9 de chaque côté et les 13 molécules d'eau assurent la conservation de O et de H.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'analyste des métaux",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un alliage de magnésium et d'aluminium de 5,1 g, attaqué par un excès d'acide chlorhydrique dilué, donne 5,6 L de dihydrogène (V_M = 22,4 L·mol⁻¹). Quelle masse d'aluminium contient-il, en g (au dixième) ? M(Mg) = 24 g·mol⁻¹ ; M(Al) = 27 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2.7,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "Avec x mol de Mg et y mol d'Al : 24 x + 27 y = 5,1 et x + 1,5 y = 5,6 / 22,4 = 0,25. Alors 6 − 36 y + 27 y = 5,1, donc y = 0,10 mol et m(Al) = 2,7 g (et 2,4 g de Mg). Le piège courant est d'écrire un seul H₂ par atome d'aluminium.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une attaque par un excès d'acide chlorhydrique a produit 5,6 L de dihydrogène (V_M = 22,4 L·mol⁻¹). Quel volume minimal d'acide à 2,0 mol·L⁻¹, en mL, fallait-il pour fournir les ions H₃O⁺ consommés ?",
+      "answerKey": {
+        "value": 250,
+        "tolerance": 2,
+        "unit": "mL"
+      },
+      "explanation": "n(H₂) = 0,25 mol. Quel que soit le métal, 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O : n(H₃O⁺) = 0,50 mol. V = 0,50 / 2,0 = 0,25 L = 250 mL. L'erreur courante, n(H₃O⁺) = n(H₂), donne la moitié.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame de fer, en excès, trempe dans 200 mL d'une solution contenant des ions Zn²⁺ à 0,20 mol·L⁻¹ et des ions Cu²⁺ à 0,30 mol·L⁻¹. Quelle masse de fer, en g, passe en solution (au centième) ? M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3.36,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "Le fer est après le zinc : il ne réduit pas Zn²⁺. Il réduit seulement Cu²⁺ : n = 0,30 × 0,200 = 0,060 mol, et Fe + Cu²⁺ → Fe²⁺ + Cu donne 0,060 × 56 = 3,36 g. Compter aussi les ions Zn²⁺ est le piège.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'étiquette d'une poudre métallique est effacée. On sait que ce métal pur forme des cations M²⁺ et que 3,27 g de poudre disparaissent entièrement dans l'acide en libérant 0,050 mol de gaz. Retrouver la masse molaire de M, en g·mol⁻¹ (au dixième).",
+      "answerKey": {
+        "value": 65.4,
+        "tolerance": 0.2,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "M + 2 H₃O⁺ → M²⁺ + H₂ + 2 H₂O : n(M) = n(H₂) = 0,050 mol. M = 3,27 / 0,050 = 65,4 g·mol⁻¹ : c'est le zinc.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame d'aluminium en excès plonge dans du sulfate de cuivre jusqu'à décoloration. Tout le cuivre reste sur la lame, qui a pris 1,365 g. Quelle quantité d'ions Cu²⁺, en mol (au millième), contenait la solution ? M(Al) = 27 g·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.03,
+        "tolerance": 0.0005,
+        "unit": "mol"
+      },
+      "explanation": "2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu. Pour 3 mol de Cu²⁺ : dépôt 190,5 g, disparition 54 g, gain 136,5 g. Donc n(Cu²⁺) = 3 × 1,365 / 136,5 = 0,030 mol, soit 0,03 mol. L'erreur courante est de prendre le gain pour la masse de cuivre déposée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le nickel et le plomb dégagent tous deux du dihydrogène avec l'acide chlorhydrique dilué. Quel essai supplémentaire permet de les classer l'un par rapport à l'autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peser le gaz dégagé par 1 g de chacun dans l'acide"
+        },
+        {
+          "id": "b",
+          "text": "Plonger une lame de nickel dans une solution d'ions Pb²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Plonger les deux lames dans de l'acide sulfurique dilué"
+        },
+        {
+          "id": "d",
+          "text": "Plonger une lame de nickel dans une solution d'ions Ni²⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si le nickel se couvre de plomb, il est plus réducteur que le plomb. Le volume de gaz dépend des quantités de métal, pas du rang. L'acide sulfurique replace seulement les deux métaux avant H₂. Un métal dans ses propres ions ne compare rien.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "⭐⭐ Révision : prévoir et mesurer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Ranger par pouvoir réducteur CROISSANT (du moins réducteur au plus réducteur).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fe"
+        },
+        {
+          "id": "b",
+          "text": "Hg"
+        },
+        {
+          "id": "c",
+          "text": "Al"
+        },
+        {
+          "id": "d",
+          "text": "H₂"
+        },
+        {
+          "id": "e",
+          "text": "Cu"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La classification donne Al, Fe, H₂, Cu, Hg par pouvoir réducteur décroissant. En ordre croissant on la lit à l'envers : Hg, Cu, H₂, Fe, Al.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Chaque métal (1 mol) est placé dans un excès d'acide chlorhydrique dilué. Associer à la quantité de dihydrogène obtenue.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Magnésium"
+        },
+        {
+          "id": "l2",
+          "text": "Aluminium"
+        },
+        {
+          "id": "l3",
+          "text": "Argent"
+        },
+        {
+          "id": "r1",
+          "text": "1,5 mol"
+        },
+        {
+          "id": "r2",
+          "text": "0 mol"
+        },
+        {
+          "id": "r3",
+          "text": "1 mol"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Mg cède 2 électrons : un H₂. Al en cède 3 : 1,5 H₂. L'argent, après H₂, ne réagit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle quantité de dihydrogène donnent 0,20 mol d'aluminium avec un excès d'acide sulfurique dilué ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,13 mol"
+        },
+        {
+          "id": "b",
+          "text": "0,20 mol",
+          "misconceptionTag": "phys.clas.al-dihydrogene-coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "0,30 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,60 mol",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O : n(H₂) = 3 × 0,20 / 2 = 0,30 mol. L'acide est en excès et les ions SO₄²⁻ ne réagissent pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lame de zinc, en excès, décolore entièrement 100 mL de sulfate de cuivre. On recueille 1,27 g de cuivre. Quelle était la concentration des ions Cu²⁺, en mol·L⁻¹ (au centième) ? M(Cu) = 63,5 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Zn + Cu²⁺ → Zn²⁺ + Cu. n(Cu) = 1,27 / 63,5 = 0,020 mol, égal à n(Cu²⁺) initial. C = 0,020 / 0,100 = 0,20, soit 0,2 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Du fer se couvre de nickel dans une solution d'ions Ni²⁺, et du nickel se couvre de cuivre dans une solution d'ions Cu²⁺. Qu'observe-t-on en plongeant du cuivre dans une solution d'ions Fe²⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un dépôt de fer sur le cuivre",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+        },
+        {
+          "id": "b",
+          "text": "Un dégagement de dihydrogène",
+          "misconceptionTag": "phys.clas.tout-metal-attaque-par-acide"
+        },
+        {
+          "id": "c",
+          "text": "Une solution qui bleuit",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+        },
+        {
+          "id": "d",
+          "text": "Aucun changement"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Fe réduit Ni²⁺ et Ni réduit Cu²⁺ : l'ordre est Fe, Ni, Cu. Le cuivre, après le fer, ne peut pas réduire Fe²⁺.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher tous les essais qui donnent un dégagement de dihydrogène (on suppose les surfaces décapées).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plomb et acide chlorhydrique dilué"
+        },
+        {
+          "id": "b",
+          "text": "Cuivre et acide sulfurique dilué"
+        },
+        {
+          "id": "c",
+          "text": "Aluminium et acide chlorhydrique dilué"
+        },
+        {
+          "id": "d",
+          "text": "Argent et acide chlorhydrique dilué"
+        },
+        {
+          "id": "e",
+          "text": "Manganèse et acide sulfurique dilué"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Pb, Al et Mn sont avant H₂ : ils réduisent H₃O⁺. Cu et Ag sont après H₂ et ne réagissent pas avec ces acides.",
+      "difficulty": 2
+    }
+  ]
+}
