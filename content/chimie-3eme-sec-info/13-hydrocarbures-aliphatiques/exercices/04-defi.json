@@ -1,0 +1,152 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'enquête sur les chaînes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève nomme HC≡C–CH(CH₃)–CH(CH₃)–CH₃ « 3,4-méthylpent-1-yne ». Que faut-il corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter le préfixe « di » devant « méthyl »"
+        },
+        {
+          "id": "b",
+          "text": "Placer la triple liaison à l'indice 4",
+          "misconceptionTag": "phys.hc.indice-liaison-multiple-pas-minimal"
+        },
+        {
+          "id": "c",
+          "text": "Prendre une chaîne principale de 7 carbones"
+        },
+        {
+          "id": "d",
+          "text": "Placer les branches aux indices 2 et 3",
+          "misconceptionTag": "phys.hc.indice-liaison-multiple-pas-minimal"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux groupes identiques s'écrivent avec « di » et un indice chacun : 3,4-diméthylpent-1-yne. La numérotation part de la triple liaison, qui passe avant les branches.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lequel de ces noms ne peut correspondre à aucune molécule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2-méthylhex-2-ène"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylpent-2-yne"
+        },
+        {
+          "id": "c",
+          "text": "3-méthylhex-1-yne"
+        },
+        {
+          "id": "d",
+          "text": "2,2-diméthylpentane"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans « 2-méthylpent-2-yne », le carbone 2 aurait une triple liaison, une liaison vers le carbone 1 et un méthyle : cinq liaisons, ce qui est impossible.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Parmi les alcènes de formule C₆H₁₂, combien ont une chaîne principale de 4 carbones ? (Chaîne principale : la plus longue contenant la double liaison. On ne distingue pas Z et E.)",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Ce sont le 2-éthylbut-1-ène, le 2,3-diméthylbut-1-ène, le 3,3-diméthylbut-1-ène et le 2,3-diméthylbut-2-ène, soit 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alcyne A, de masse molaire 82 g·mol⁻¹, possède un carbone lié à quatre carbones. Quel est son nom ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,3-diméthylbut-1-ène",
+          "misconceptionTag": "phys.hc.formule-famille-confondue"
+        },
+        {
+          "id": "b",
+          "text": "3,3-diméthylbut-1-yne"
+        },
+        {
+          "id": "c",
+          "text": "4-méthylpent-2-yne"
+        },
+        {
+          "id": "d",
+          "text": "4,4-diméthylpent-2-yne"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "14n − 2 = 82 donne n = 6. Le carbone lié à quatre carbones porte deux méthyles sur un butyne : 3,3-diméthylbut-1-yne. Le 4-méthylpent-2-yne n'en possède pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alcane de formule C₆H₁₄ possède deux groupes CH et aucun groupe CH₂. Quel est son nom ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2-méthylpentane"
+        },
+        {
+          "id": "b",
+          "text": "3-méthylpentane"
+        },
+        {
+          "id": "c",
+          "text": "2,2-diméthylbutane"
+        },
+        {
+          "id": "d",
+          "text": "2,3-diméthylbutane"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le 2,3-diméthylbutane s'écrit H₃C–CH(CH₃)–CH(CH₃)–CH₃ : deux CH, quatre CH₃ et aucun CH₂. Les trois autres ont au moins un CH₂.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tous les alcènes qui existent sous deux formes géométriques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hex-1-ène"
+        },
+        {
+          "id": "b",
+          "text": "Hex-2-ène"
+        },
+        {
+          "id": "c",
+          "text": "2-méthylpent-2-ène"
+        },
+        {
+          "id": "d",
+          "text": "3-méthylpent-2-ène"
+        },
+        {
+          "id": "e",
+          "text": "2,3-diméthylbut-2-ène"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Dans l'hex-2-ène et le 3-méthylpent-2-ène, chaque carbone de la double liaison porte deux groupes différents. Les trois autres ont un carbone avec deux H ou deux CH₃.",
+      "difficulty": 3
+    }
+  ]
+}
