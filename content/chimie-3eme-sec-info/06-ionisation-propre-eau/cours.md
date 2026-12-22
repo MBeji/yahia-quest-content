@@ -214,7 +214,7 @@ Contient-elle aussi des ions H₃O⁺ et OH⁻ ?
 **Toutes les solutions aqueuses** d'électrolytes contiennent, en plus des ions du soluté, les ions H₃O⁺ et OH⁻ venus de l'eau. Leur produit vaut 10⁻¹⁴ à 25 °C.
 :::
 
-Pour KNO₃, deux équations comptent : KNO₃ → K⁺ + NO₃⁻ et H₂O + H₂O ⇆ H₃O⁺ + OH⁻.
+Pour KNO₃, deux équations comptent : KNO₃ → K⁺ + NO₃⁻ et H₂O + H₂O ⇆ H₃O⁺ + OH⁻. Les ions K⁺ et NO₃⁻ ne cèdent ni ne captent H⁺ : cette solution garde [H₃O⁺] = [OH⁻].
 
 ::: exemple Trouver la molarité manquante à 25 °C
 Solution 1 : [H₃O⁺] = 4·10⁻³ mol·L⁻¹. Solution 2 : [OH⁻] = 2·10⁻⁵ mol·L⁻¹.
@@ -287,12 +287,12 @@ Citron : [H₃O⁺] = 10⁻² mol·L⁻¹. Eau savonneuse : [OH⁻] = 10⁻⁴ m
 Cas limite : la comparaison de [H₃O⁺] et [OH⁻] vaut à toute température ; le repère 10⁻⁷ vaut à 25 °C seulement.
 :::
 
-::: verifie À toi
-Une solution a [OH⁻] = 4·10⁻⁹ mol·L⁻¹ à 25 °C. Quel est son caractère ?
+::: verifie À toi : on ajoute un acide
+On verse un peu d'acide dans de l'eau pure à 25 °C. Comment changent [H₃O⁺] et [OH⁻] ?
 
 ---
 
-[H₃O⁺] = 10⁻¹⁴ / (4·10⁻⁹) = 2,5·10⁻⁶ mol·L⁻¹. Comme [H₃O⁺] > [OH⁻], la solution est acide.
+L'acide apporte des ions H₃O⁺ : [H₃O⁺] augmente. Le produit reste 10⁻¹⁴, donc [OH⁻] diminue. Ainsi [H₃O⁺] > [OH⁻] : la solution est acide.
 :::
 
 ::: retenir

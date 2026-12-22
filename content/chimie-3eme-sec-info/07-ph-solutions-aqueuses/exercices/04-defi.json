@@ -1,0 +1,140 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les énigmes du pH",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On prélève 10 mL d'acide sulfurique à 5 × 10⁻³ mol·L⁻¹, électrolyte fort libérant deux H₃O⁺, et on complète à 1 L avec de l'eau distillée. Quel est le pH obtenu ?",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.01
+      },
+      "explanation": "Le volume est multiplié par 100 : C = 5 × 10⁻⁵ mol·L⁻¹. H₂SO₄ donne deux ions H₃O⁺ : [H₃O⁺] = 10⁻⁴ mol·L⁻¹, donc pH = 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève cherche le pH d'une solution de Ca(OH)₂ (électrolyte fort) à 2,5 × 10⁻³ mol·L⁻¹, diluée 10 fois. Étape 1 : [OH⁻] = 2 × 2,5 × 10⁻³ = 5 × 10⁻³. Étape 2 : après dilution, [OH⁻] = 5 × 10⁻⁴. Étape 3 : [H₃O⁺] = 10⁻¹⁴ / (5 × 10⁻⁴) = 2 × 10⁻¹¹. Étape 4 : avec 10^(0,3) = 2, pH = 11,3. Quelle étape est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 3"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2 × 10⁻¹¹ = 10⁰·³ × 10⁻¹¹ = 10⁻¹⁰·⁷ : le pH vaut 10,7 et non 11,3. Les trois premières étapes sont justes. La faute est à l'étape 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On prélève 20 mL d'une solution mère de soude NaOH (électrolyte fort) et on complète à 100 mL avec de l'eau distillée : la solution obtenue a un pH de 11 à 25 °C. Quelle masse de NaOH, en mg, a-t-on dissoute pour préparer 500 mL de solution mère ? Donnée : M(NaOH) = 40 g·mol⁻¹.",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 1,
+        "unit": "mg"
+      },
+      "explanation": "Solution diluée : [OH⁻] = 10⁻¹⁴ / 10⁻¹¹ = 10⁻³ mol·L⁻¹. Elle est diluée 5 fois, la mère est à 5 × 10⁻³ mol·L⁻¹. Dans 500 mL : n = 2,5 × 10⁻³ mol, m = 2,5 × 10⁻³ × 40 = 0,100 g, soit 100 mg.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange 50 mL d'une solution de Ca(OH)₂ à 10⁻³ mol·L⁻¹ et 150 mL de potasse KOH de pH 12, à 25 °C ; les deux sont des électrolytes forts. Quel est le pH du mélange ? Donnée : 10^(−11,9) = 1,25 × 10⁻¹².",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,1",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "11,7",
+          "misconceptionTag": "phys.ph.moyenne-des-ph"
+        },
+        {
+          "id": "c",
+          "text": "11,9"
+        },
+        {
+          "id": "d",
+          "text": "12,0",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ca(OH)₂ libère 2 OH⁻ : n₁ = 2 × 10⁻³ × 0,050 = 10⁻⁴ mol. KOH : n₂ = 10⁻² × 0,150 = 1,5 × 10⁻³ mol. [OH⁻] = 1,6 × 10⁻³ / 0,200 = 8 × 10⁻³ ; [H₃O⁺] = 1,25 × 10⁻¹², donc pH = 11,9. La moyenne des deux pH ne donne pas ce résultat.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 20 mL d'acide chlorhydrique de pH 2 et 80 mL d'acide nitrique de pH inconnu : le mélange a un pH de 2,4. Quel est le pH de l'acide nitrique ? Données : 10^(−2,4) = 4 × 10⁻³ ; 10^(−2,6) = 2,5 × 10⁻³.",
+      "answerKey": {
+        "value": 2.6,
+        "tolerance": 0.05
+      },
+      "explanation": "n total = 4 × 10⁻³ × 0,100 = 4 × 10⁻⁴ mol ; l'acide chlorhydrique apporte 10⁻² × 0,020 = 2 × 10⁻⁴ mol. L'acide nitrique apporte 2 × 10⁻⁴ mol dans 80 mL, soit 2,5 × 10⁻³ mol·L⁻¹ : pH = 2,6.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "On part à chaque fois de 100 mL d'acide chlorhydrique de pH 3. Associer chaque ajout au pH obtenu. Données : 10^(−2,3) = 5 × 10⁻³ ; 10^(−2,4) = 4 × 10⁻³ ; 10^(−3,3) = 5 × 10⁻⁴.",
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r2"],
+          ["l3", "r1"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Eau : 100 mL de plus divisent [H₃O⁺] par 2 (5 × 10⁻⁴, pH 3,3), 900 mL la divisent par 10 (pH 4). Même acide : le pH reste 3. Avec l'acide de pH 2,3 : (10⁻⁴ + 1,5 × 10⁻³) / 0,400 = 4 × 10⁻³ mol·L⁻¹, soit pH 2,4.",
+      "difficulty": 3,
+      "options": [
+        {
+          "id": "l1",
+          "text": "+ 100 mL d'eau"
+        },
+        {
+          "id": "l2",
+          "text": "+ 100 mL d'acide de pH 3"
+        },
+        {
+          "id": "l3",
+          "text": "+ 300 mL d'acide de pH 2,3"
+        },
+        {
+          "id": "l4",
+          "text": "+ 900 mL d'eau"
+        },
+        {
+          "id": "r1",
+          "text": "pH = 2,4"
+        },
+        {
+          "id": "r2",
+          "text": "pH = 3"
+        },
+        {
+          "id": "r3",
+          "text": "pH = 3,3"
+        },
+        {
+          "id": "r4",
+          "text": "pH = 4"
+        }
+      ]
+    }
+  ]
+}

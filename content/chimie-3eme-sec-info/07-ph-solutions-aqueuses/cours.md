@@ -129,7 +129,7 @@ Comment trouver le pH sans risque, et avec quelle précision ?
 </svg>
 :::
 
-Dans la figure, la goutte apportée par la baguette colore le papier ; le nombre lu à côté de la teinte la plus proche est le pH estimé.
+Dans la figure, la goutte apportée par la baguette colore le papier ; le nombre lu à côté de la teinte la plus proche est le pH estimé. On pose un morceau de papier propre dans le verre de montre, et on rince puis essuie la baguette avant de passer à une autre solution.
 
 ::: exemple Mesurer le pH d'un jus d'orange au pH-mètre
 
@@ -224,11 +224,11 @@ Sur la figure, aller vers la gauche, c'est augmenter [H₃O⁺] ; aller vers la 
 :::
 
 ::: verifie
-Un café a un pH de 5 et une eau de mer un pH de 8. Donne la nature de chacun et dis lequel contient le plus d'ions H₃O⁺.
+Un vinaigre a un pH de 3 et un lait de magnésie un pH de 10. Donne la nature de chacun et dis lequel contient le plus d'ions H₃O⁺.
 
 ---
 
-Le café (pH < 7) est acide, l'eau de mer (pH > 7) est basique. Le café, de plus petit pH, contient le plus d'ions H₃O⁺.
+Le vinaigre (pH < 7) est acide, le lait de magnésie (pH > 7) est basique. Le vinaigre, de plus petit pH, contient le plus d'ions H₃O⁺.
 :::
 
 ::: retenir

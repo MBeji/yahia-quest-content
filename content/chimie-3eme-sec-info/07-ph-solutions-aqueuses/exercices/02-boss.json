@@ -1,0 +1,127 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître du laboratoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une eau savonneuse a [OH⁻] = 4 × 10⁻⁶ mol·L⁻¹ à 25 °C. Quel est son pH ? Donnée : 10^(0,4) = 2,5.",
+      "answerKey": {
+        "value": 8.6,
+        "tolerance": 0.05
+      },
+      "explanation": "[H₃O⁺] = 10⁻¹⁴ / (4 × 10⁻⁶) = 2,5 × 10⁻⁹ = 10⁰·⁴ × 10⁻⁹ = 10⁻⁸·⁶ mol·L⁻¹, donc pH = 8,6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'acide sulfurique, électrolyte fort, s'ionise selon H₂SO₄ + 2 H₂O → 2 H₃O⁺ + SO₄²⁻. Une de ses solutions a un pH de 2,7. Quelle est sa concentration, en mol·L⁻¹ ? Donnée : 10^(−2,7) = 2 × 10⁻³.",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 × 10⁻¹²",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "1 × 10⁻³"
+        },
+        {
+          "id": "c",
+          "text": "2 × 10⁻³",
+          "misconceptionTag": "phys.elyt.molarite-ion-egale-c"
+        },
+        {
+          "id": "d",
+          "text": "4 × 10⁻³",
+          "misconceptionTag": "phys.elyt.molarite-ion-egale-c"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[H₃O⁺] = 2 × 10⁻³ mol·L⁻¹. Chaque H₂SO₄ donne deux ions H₃O⁺, donc C = [H₃O⁺] / 2 = 1 × 10⁻³ mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On a 20 mL de soude de pH 11,7 à 25 °C. Quel volume d'eau distillée, en mL, faut-il ajouter pour obtenir un pH de 11 ? Donnée : 10^(−11,7) = 2 × 10⁻¹².",
+      "answerKey": {
+        "value": 80,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "Au départ [OH⁻] = 10⁻¹⁴ / (2 × 10⁻¹²) = 5 × 10⁻³ mol·L⁻¹ ; à pH 11, [OH⁻] = 10⁻³. La quantité d'ions se conserve : 5 × 10⁻³ × 20 = 10⁻³ × V, soit V = 100 mL. On ajoute 100 − 20 = 80 mL d'eau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut préparer 200 mL d'une solution de potasse KOH (électrolyte fort) de pH 10,4 à 25 °C. Quelle masse de KOH faut-il dissoudre ? Données : M = 56 g·mol⁻¹ ; 10^(−10,4) = 4 × 10⁻¹¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,48 × 10⁻⁷ mg",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "2,8 mg"
+        },
+        {
+          "id": "c",
+          "text": "14 mg",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2 800 mg",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "[OH⁻] = 10⁻¹⁴ / (4 × 10⁻¹¹) = 2,5 × 10⁻⁴ mol·L⁻¹, puis n = 2,5 × 10⁻⁴ × 0,200 = 5 × 10⁻⁵ mol et m = 5 × 10⁻⁵ × 56 = 0,0028 g, soit 2,8 mg.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Cinq solutions ont la même concentration, 5 × 10⁻⁴ mol·L⁻¹, à 25 °C ; les solutés sont des électrolytes forts. Les ranger par pH croissant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "NaOH"
+        },
+        {
+          "id": "b",
+          "text": "HCl"
+        },
+        {
+          "id": "c",
+          "text": "Ca(OH)₂"
+        },
+        {
+          "id": "d",
+          "text": "H₂SO₄"
+        },
+        {
+          "id": "e",
+          "text": "NaCl"
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "e", "a", "c"]
+      },
+      "explanation": "H₂SO₄ donne deux H₃O⁺ : [H₃O⁺] = 10⁻³ (pH 3), contre 5 × 10⁻⁴ pour HCl (pH entre 3 et 4). NaCl est neutre (pH 7). NaOH donne [OH⁻] = 5 × 10⁻⁴ ; Ca(OH)₂ en donne le double, 10⁻³, d'où le pH le plus haut (11).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume d'acide chlorhydrique de pH 2, en mL, faut-il verser dans 300 mL d'acide nitrique de pH 3 pour que le mélange ait un pH de 2,4 ? Donnée : 10^(−2,4) = 4 × 10⁻³.",
+      "answerKey": {
+        "value": 150,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "Les quantités d'ions H₃O⁺ s'ajoutent : 10⁻² × V + 10⁻³ × 300 = 4 × 10⁻³ × (V + 300). D'où 6 × 10⁻³ × V = 0,9, soit V = 150 mL.",
+      "difficulty": 3
+    }
+  ]
+}
