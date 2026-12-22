@@ -7,33 +7,6 @@
   "displayOrder": 3,
   "questions": [
     {
-      "type": "ordering",
-      "prompt": "Classer ces solutions de la plus faible à la plus forte concentration en ions H₃O⁺.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Acide chlorhydrique à 0,15 mol·L⁻¹"
-        },
-        {
-          "id": "b",
-          "text": "Acide éthanoïque à 0,10 mol·L⁻¹"
-        },
-        {
-          "id": "c",
-          "text": "Acide sulfurique à 0,10 mol·L⁻¹"
-        },
-        {
-          "id": "d",
-          "text": "Acide nitrique à 0,10 mol·L⁻¹"
-        }
-      ],
-      "answerKey": {
-        "order": ["b", "d", "a", "c"]
-      },
-      "explanation": "L'acide éthanoïque est faible : [H₃O⁺] est inférieure à 0,10 mol·L⁻¹. L'acide nitrique, fort, donne 0,10. L'acide chlorhydrique donne 0,15. L'acide sulfurique, fort, cède deux H⁺ : 0,20 mol·L⁻¹.",
-      "difficulty": 2
-    },
-    {
       "type": "multi",
       "prompt": "Cocher toutes les affirmations exactes selon la théorie de Brønsted.",
       "options": [
@@ -69,6 +42,83 @@
       "difficulty": 1
     },
     {
+      "prompt": "L'acide nitrique fait virer le BBT au jaune. Quelle espèce de cette solution en est responsable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion NO₃⁻",
+          "misconceptionTag": "phys.acid.anion-responsable-acidite"
+        },
+        {
+          "id": "b",
+          "text": "La molécule HNO₃",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "c",
+          "text": "La molécule H₂O"
+        },
+        {
+          "id": "d",
+          "text": "L'ion H₃O⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "HNO₃ cède H⁺ à l'eau et forme des ions H₃O⁺, qui donnent la teinte jaune. Une solution de nitrate de potassium contient aussi des ions NO₃⁻ et laisse le BBT vert. L'acide nitrique est un électrolyte fort : il ne reste pas de molécules HNO₃. L'eau seule laisse le BBT vert.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un flacon, on lit « acide sulfurique ». Pourquoi ce nom est-il impropre pour le liquide qu'il contient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il désigne le soluté H₂SO₄, non sa solution"
+        },
+        {
+          "id": "b",
+          "text": "Il désigne l'ion SO₄²⁻, non le soluté H₂SO₄"
+        },
+        {
+          "id": "c",
+          "text": "Il désigne un électrolyte faible, non fort"
+        },
+        {
+          "id": "d",
+          "text": "Il désigne la solution, non le soluté H₂SO₄"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "H₂SO₄ est le soluté ; le liquide du flacon est sa solution aqueuse, qui contient surtout de l'eau, des ions H₃O⁺ et SO₄²⁻. Nommer la solution comme le soluté confond les deux. L'ion sulfate s'appelle autrement, et H₂SO₄ est un électrolyte fort. Le nom est celui du soluté, pas celui de la solution : dire l'inverse échange les deux.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Classer ces solutions de la plus faible à la plus forte concentration en ions H₃O⁺.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acide chlorhydrique à 0,15 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Acide éthanoïque à 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Acide sulfurique à 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Acide nitrique à 0,10 mol·L⁻¹"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "L'acide éthanoïque est un électrolyte faible : [H₃O⁺] est inférieure à 0,10 mol·L⁻¹. L'acide nitrique, électrolyte fort, donne 0,10. L'acide chlorhydrique donne 0,15. L'acide sulfurique, électrolyte fort, cède deux H⁺ : 0,20 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Un détartrant à l'acide sulfamique, NH₂SO₃H + H₂O ⇆ H₃O⁺ + NH₂SO₃⁻, attaque le calcaire : 2 H₃O⁺ + CO₃²⁻ → CO₂ + 3 H₂O. Dans la seconde équation, qui est l'acide de Brønsted ?",
       "options": [
         {
@@ -94,79 +144,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "On dispose d'acide sulfurique à 2,0 mol·L⁻¹, électrolyte fort. Quel volume faut-il prélever pour préparer 250 mL d'une solution où [H₃O⁺] = 0,16 mol·L⁻¹ ?",
+      "prompt": "On prélève 10 mL d'acide sulfurique à 2,0 mol·L⁻¹, électrolyte fort, et on complète à 250 mL avec de l'eau. Que vaut [H₃O⁺] dans la solution obtenue ?",
       "options": [
         {
           "id": "a",
-          "text": "5,0 mL"
+          "text": "0,040 mol·L⁻¹"
         },
         {
           "id": "b",
-          "text": "10 mL"
-        },
-        {
-          "id": "c",
-          "text": "20 mL",
+          "text": "0,080 mol·L⁻¹",
           "misconceptionTag": "phys.elyt.molarite-ion-egale-c"
         },
         {
+          "id": "c",
+          "text": "0,16 mol·L⁻¹"
+        },
+        {
           "id": "d",
-          "text": "40 mL"
+          "text": "4,0 mol·L⁻¹"
         }
       ],
-      "correctOption": "b",
-      "explanation": "[H₃O⁺] = 2 C, donc il faut C = 0,080 mol·L⁻¹ en H₂SO₄. Alors V₀ = C × V / C₀ = 0,080 × 250 / 2,0 = 10 mL. Prendre C = 0,16 oublie que H₂SO₄ cède deux H⁺ et conduit à 20 mL.",
+      "correctOption": "c",
+      "explanation": "C = 2,0 × 10 / 250 = 0,080 mol·L⁻¹ en H₂SO₄. Chaque molécule cède deux H⁺ : [H₃O⁺] = 2 × 0,080 = 0,16 mol·L⁻¹. Répondre 0,080 oublie le coefficient 2 ; 0,040 divise par 2 au lieu de multiplier ; 4,0 oublie la dilution.",
       "difficulty": 2
-    },
-    {
-      "prompt": "L'acide chlorhydrique et l'acide nitrique font tous deux virer le BBT au jaune. Quelle espèce, commune aux deux solutions, en est responsable ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "L'ion Cl⁻",
-          "misconceptionTag": "phys.acid.anion-responsable-acidite"
-        },
-        {
-          "id": "b",
-          "text": "L'ion NO₃⁻",
-          "misconceptionTag": "phys.acid.anion-responsable-acidite"
-        },
-        {
-          "id": "c",
-          "text": "La molécule H₂O"
-        },
-        {
-          "id": "d",
-          "text": "L'ion H₃O⁺"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Les deux acides cèdent H⁺ à l'eau et forment des ions H₃O⁺, qui donnent la teinte jaune. Cl⁻ et NO₃⁻ ne sont pas communs aux deux solutions. L'eau seule laisse le BBT vert.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Sur un flacon, on lit « acide sulfurique ». Pourquoi ce nom est-il impropre pour le liquide qu'il contient ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Il désigne le soluté H₂SO₄, non sa solution"
-        },
-        {
-          "id": "b",
-          "text": "Il désigne l'ion SO₄²⁻, non le soluté H₂SO₄"
-        },
-        {
-          "id": "c",
-          "text": "Il désigne un électrolyte faible, non fort"
-        },
-        {
-          "id": "d",
-          "text": "Il désigne un gaz, alors que rien n'est dissous"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "H₂SO₄ est le soluté ; le liquide du flacon est sa solution aqueuse, qui contient surtout de l'eau, des ions H₃O⁺ et SO₄²⁻. Nommer la solution comme le soluté confond les deux. L'ion sulfate s'appelle autrement, et H₂SO₄ est un électrolyte fort.",
-      "difficulty": 1
     },
     {
       "prompt": "Une solution commerciale contient 36,5 % en masse de HCl. Quelle masse de cette solution faut-il peser pour disposer de 73 g de HCl ?",

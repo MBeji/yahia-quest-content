@@ -343,7 +343,7 @@ Le tableau montre pourquoi on préfère le baryum : son sulfate précipite même
 :::
 
 ::: propriete
-**Un précipité blanc avec Ba²⁺** — Il désigne SO₄²⁻ si l'on a écarté les phosphates. Cas limite : les ions PO₄³⁻ donnent aussi un solide blanc avec Ba²⁺ ; le nitrate d'argent les repère par sa couleur jaune.
+**Un précipité blanc avec Ba²⁺** — Parmi les anions du chapitre, il désigne SO₄²⁻ si l'on a écarté les phosphates. Cas limite : les ions PO₄³⁻ donnent aussi un solide blanc avec Ba²⁺ ; le nitrate d'argent les repère par sa couleur jaune.
 :::
 
 ::: verifie À toi : un faux ami
@@ -355,22 +355,13 @@ Non. Le baryum précipite aussi les phosphates. Le nitrate d'argent, qui donne i
 :::
 
 ::: retenir
-Ba²⁺ + SO₄²⁻ → BaSO₄ (sd) : test sûr des sulfates, une fois les phosphates écartés.
+Ba²⁺ + SO₄²⁻ → BaSO₄ (sd) : parmi Cl⁻, PO₄³⁻ et SO₄²⁻, test sûr des sulfates une fois les phosphates écartés.
 :::
 
 ## 🧩 Des observations à la formule
 
 Un flacon incolore porte la mention « un seul électrolyte ». La soude y donne un solide blanc que l'ammoniac laisse intact ; l'iodure de potassium ne donne rien.
 Quelle est la formule du soluté ?
-
-::: methode Mener l'enquête
-
-1. Noter la couleur de la solution.
-2. Identifier le cation : iodure de potassium pour Pb²⁺, soude (puis ammoniac si le solide est blanc) pour les autres.
-3. Identifier l'anion sur de **nouveaux** échantillons : nitrate d'argent pour Cl⁻ et PO₄³⁻, baryum pour SO₄²⁻.
-4. Écrire une formule neutre : les charges des cations compensent celles des anions.
-
-:::
 
 ::: exemple Le flacon démasqué
 
@@ -383,6 +374,15 @@ Quelle est la formule du soluté ?
 
 ::: piege
 **Erreur : coller un ion de chaque sans regarder les charges.** « AlSO₄ » semble naturel, comme ZnSO₄. Mais +3 et −2 ne s'annulent pas.
+:::
+
+::: methode Mener l'enquête
+
+1. Noter la couleur de la solution.
+2. Identifier le cation : iodure de potassium pour Pb²⁺, soude (puis ammoniac si le solide est blanc) pour les autres.
+3. Identifier l'anion sur de **nouveaux** échantillons : nitrate d'argent pour Cl⁻ et PO₄³⁻, baryum pour SO₄²⁻.
+4. Écrire une formule neutre : les charges des cations compensent celles des anions.
+
 :::
 
 ::: propriete

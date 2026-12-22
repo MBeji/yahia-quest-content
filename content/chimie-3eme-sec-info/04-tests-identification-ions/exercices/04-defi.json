@@ -35,13 +35,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une solution contient FeCl₃ et AlCl₃. Sur 20 mL, un large excès de soude laisse 0,214 g de Fe(OH)₃. Sur 20 mL, un excès de nitrate d'argent donne 1,7208 g de AgCl. Quelle est la concentration des ions Al³⁺, en mol·L⁻¹ ? Données : M(Fe(OH)₃) = 107 ; M(AgCl) = 143,4 g·mol⁻¹.",
+      "prompt": "Une solution contient FeCl₃ et AlCl₃. Sur 20 mL, on ajoute de la soude juste pour précipiter les deux cations : le solide pèse 0,448 g. Avec un large excès de soude, il n'en reste que 0,214 g. Quelle est la concentration des ions Al³⁺, en mol·L⁻¹ ? Donnée : M(Al(OH)₃) = 78 g·mol⁻¹.",
       "answerKey": {
-        "value": 0.1,
+        "value": 0.15,
         "tolerance": 0.002,
         "unit": "mol·L⁻¹"
       },
-      "explanation": "n(Fe³⁺) = 0,214 / 107 = 2,0·10⁻³ mol et n(Cl⁻) = 1,7208 / 143,4 = 1,2·10⁻² mol. Neutralité : 3 n(Fe³⁺) + 3 n(Al³⁺) = n(Cl⁻), donc n(Al³⁺) = 2,0·10⁻³ mol, soit [Al³⁺] = 0,1 mol·L⁻¹ dans 20 mL.",
+      "explanation": "L'excès de soude dissout Al(OH)₃ et laisse Fe(OH)₃. La masse disparue est celle de Al(OH)₃ : 0,448 − 0,214 = 0,234 g. n(Al³⁺) = 0,234 / 78 = 3,0·10⁻³ mol, soit [Al³⁺] = 3,0·10⁻³ / 0,020 = 0,15 mol·L⁻¹. Le piège : diviser les 0,448 g par 78, alors qu'ils contiennent aussi Fe(OH)₃.",
       "difficulty": 3
     },
     {
@@ -67,7 +67,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "n(Cl⁻) = 0,8604 / 143,4 = 6,0·10⁻³ mol. Pour FeCl₃, 0,325 / 162,5 = 2,0·10⁻³ mol, soit 6,0·10⁻³ mol de Cl⁻ : c'est lui. Il donne 2,0·10⁻³ mol de Fe(OH)₃, donc 2,0·10⁻³ × 107 = 0,214 g.",
+      "explanation": "n(Cl⁻) = 0,8604 / 143,4 = 6,0·10⁻³ mol. Pour FeCl₃, 0,325 / 162,5 = 2,0·10⁻³ mol, soit 6,0·10⁻³ mol de Cl⁻ : c'est lui. Avec FeCl₂, 0,325 / 127 ≈ 2,56·10⁻³ mol ne donnerait que 5,1·10⁻³ mol de Cl⁻. FeCl₃ donne 2,0·10⁻³ mol de Fe(OH)₃, donc 2,0·10⁻³ × 107 = 0,214 g.",
       "difficulty": 3
     },
     {

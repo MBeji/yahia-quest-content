@@ -174,12 +174,12 @@ Sur la figure, la flèche part toujours de l'acide et arrive à la base : c'est 
 Cas limite : une charge n'interdit aucun rôle. L'ion NH₄⁺ peut être un acide, l'ion CN⁻ une base.
 :::
 
-::: verifie À toi : l'ion hydrogénosulfure
-Dans HS⁻ + OH⁻ → S²⁻ + H₂O, quel est l'acide et quelle est la base ?
+::: verifie À toi : l'ion hydrogénocarbonate
+Dans HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O, quel est l'acide et quelle est la base ?
 
 ---
 
-HS⁻ devient S²⁻ : il perd un H et sa charge passe de −1 à −2, il a cédé H⁺, c'est l'acide. OH⁻ devient H₂O : il a capté H⁺, c'est la base.
+HCO₃⁻ devient CO₃²⁻ : il perd un H et sa charge passe de −1 à −2, il a cédé H⁺, c'est l'acide. OH⁻ devient H₂O : il a capté H⁺, c'est la base.
 :::
 
 ::: retenir
@@ -261,12 +261,13 @@ On écrit NH₃ (g) + H₂O ⇆ NH₄⁺ + OH⁻.
 :::
 
 ::: propriete
+En solution aqueuse, tous les acides et toutes les bases sont des électrolytes, forts ou faibles.
 Les mots « soude », « potasse » et « ammoniac » désignent les solutés NaOH, KOH et NH₃. Les employer pour leurs solutions aqueuses est impropre.
 Cas limite : l'ion OH⁻ est lui-même une base, puisqu'il capte H⁺ pour donner H₂O.
 :::
 
 ::: verifie À toi : la diméthylamine
-La diméthylamine (CH₃)₂NH est une base faible qui réagit avec l'eau comme NH₃. Écris l'équation et précise le rôle de l'eau.
+La diméthylamine (CH₃)₂NH est un électrolyte faible qui réagit avec l'eau comme NH₃. Écris l'équation et précise le rôle de l'eau.
 
 ---
 
@@ -274,7 +275,7 @@ La diméthylamine (CH₃)₂NH est une base faible qui réagit avec l'eau comme 
 :::
 
 ::: retenir
-NaOH et KOH sont des électrolytes forts ; NH₃ est une base faible qui prend un ion H⁺ à l'eau.
+NaOH et KOH sont des électrolytes forts ; NH₃ est un électrolyte faible, une base qui prend un ion H⁺ à l'eau.
 :::
 
 ## 🧮 Compter les ions après dissolution
@@ -328,17 +329,17 @@ On verse dans un même bécher une solution d'acide chlorhydrique et une solutio
 Les deux apportent des ions H₃O⁺. Quelle est leur concentration dans le mélange ?
 
 ::: propriete
-Dans un mélange sans réaction, les **quantités** d'un même ion s'ajoutent. Sa concentration est cette quantité totale divisée par le **volume total**. La solution reste électriquement neutre.
+Dans un mélange sans réaction, les **quantités** d'un même ion s'ajoutent. Sa concentration est cette quantité totale divisée par le **volume total**. On admet que les volumes s'ajoutent. La solution reste électriquement neutre.
 :::
 
 ::: figure Les quantités d'ions des deux béchers se retrouvent ensemble dans un volume de 100 mL
 <svg viewBox="0 0 340 185"><title>Mélange de 40 mL d'acide chlorhydrique et de 60 mL d'acide sulfurique</title>
 <g stroke="#0f172a" stroke-width="1.8" fill="none">
-<path d="M20 50 V130 H90 V50"/><path d="M130 50 V130 H200 V50"/><path d="M250 30 V130 H320 V30"/>
+<path d="M20 50 V130 H90 V50"/><path d="M130 50 V130 H200 V50"/><path d="M250 20 V130 H320 V20"/>
 </g>
 <rect x="21" y="90" width="68" height="39" fill="#fecaca"/>
 <rect x="131" y="70" width="68" height="59" fill="#fde68a"/>
-<rect x="251" y="40" width="68" height="89" fill="#fed7aa"/>
+<rect x="251" y="31" width="68" height="98" fill="#fed7aa"/>
 <g font-weight="700" fill="#0f172a" text-anchor="middle" font-size="13">
 <text x="55" y="114">40 mL</text><text x="165" y="105">60 mL</text><text x="285" y="92">100 mL</text>
 <text x="55" y="152">HCl</text><text x="165" y="152">H₂SO₄</text><text x="285" y="152">mélange</text>
