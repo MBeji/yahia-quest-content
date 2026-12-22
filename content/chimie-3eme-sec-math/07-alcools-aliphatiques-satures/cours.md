@@ -6,8 +6,8 @@ Dans certaines stations-service, au Brésil par exemple, la pompe délivre de l'
 
 ## 🧪 Reconnaître et nommer un alcool
 
-Deux élèves lisent le même dessin d'un alcool ramifié et proposent deux noms différents.
-Qu'est-ce exactement qu'un alcool, et quelle règle fixe un nom unique ?
+Une étiquette de flacon ne porte qu'une formule : (CH₃)₂C(OH)–CH₂–CH(CH₃)₂. Pour commander le même produit, il faut un nom que tout chimiste comprend.
+Qu'est-ce exactement qu'un alcool, et quelle règle fixe ce nom unique ?
 
 ::: definition
 **Alcool (alcohol)** — Composé organique oxygéné dont la molécule comporte le groupe **hydroxyle** –OH lié à un **carbone fonctionnel**, qui ne forme que des liaisons simples avec des atomes de carbone ou d'hydrogène. Alcool aliphatique saturé : CₙH₂ₙ₊₁–OH, de formule brute CₙH₂ₙ₊₂O.
@@ -15,17 +15,17 @@ Qu'est-ce exactement qu'un alcool, et quelle règle fixe un nom unique ?
 
 ::: figure Le groupe hydroxyle : le carbone fonctionnel est au centre d'un tétraèdre, et la liaison C–O est plus longue que la liaison O–H
 <svg viewBox="0 0 340 190"><title>Carbone fonctionnel tétraédrique lié à un groupe hydroxyle, avec longueurs de liaison et angles</title>
-<g stroke="#0f172a" stroke-width="2.5" fill="none"><path d="M110 100 L178 100"/><path d="M178 100 L222 64"/><path d="M110 100 L110 48"/></g>
+<g stroke="#0f172a" stroke-width="2.5" fill="none"><path d="M110 100 L178 100"/><path d="M178 100 L192 47"/><path d="M110 100 L93 50"/></g>
 <path d="M110 100 L62 134 L72 146 Z" fill="#0f172a"/>
 <path d="M110 100 L60 76" stroke="#0f172a" stroke-width="3" stroke-dasharray="3 3" fill="none"/>
-<g fill="#ffffff" stroke="#0f172a" stroke-width="2"><circle cx="110" cy="100" r="13"/><circle cx="178" cy="100" r="13"/><circle cx="222" cy="64" r="11"/></g>
-<g><text x="110" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text><text x="178" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">O</text><text x="222" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">H</text></g>
-<g><text x="144" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">1,43 Å</text><text x="244" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">0,96 Å</text><text x="137" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">109°</text><text x="180" y="74" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">105°</text></g>
-<g><text x="110" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">carbone fonctionnel</text><text x="258" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">groupe –OH</text></g>
+<g fill="#ffffff" stroke="#0f172a" stroke-width="2"><circle cx="110" cy="100" r="13"/><circle cx="178" cy="100" r="13"/><circle cx="192" cy="47" r="11"/></g>
+<g><text x="110" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C</text><text x="178" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">O</text><text x="192" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">H</text></g>
+<g><text x="144" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">1,43 Å</text><text x="212" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">0,96 Å</text><text x="125" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">109°</text><text x="162" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">105°</text></g>
+<g><text x="110" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">carbone fonctionnel</text><text x="248" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">groupe –OH</text></g>
 </svg>
 :::
 
-Sur la figure, les quatre voisins du carbone fonctionnel ne sont pas dans un même plan. À température ordinaire, ces alcools sont liquides jusqu'à 12 carbones, solides au-delà. Leur solubilité dans l'eau diminue quand la masse molaire augmente. Ce sont de bons solvants ; le méthanol est toxique et peut rendre aveugle.
+Sur la figure, les quatre voisins du carbone fonctionnel ne sont pas dans un même plan. À température ordinaire, les alcools à chaîne linéaire sont liquides jusqu'à 12 carbones, solides au-delà. Leur solubilité dans l'eau diminue quand la masse molaire augmente. Ce sont de bons solvants ; le méthanol est toxique et peut rendre aveugle.
 
 ::: exemple Nommer (CH₃)₂C(OH)–CH₂–CH(CH₃)₂
 
@@ -51,12 +51,12 @@ Sur la figure, les quatre voisins du carbone fonctionnel ne sont pas dans un mê
 Cas limite : méthanol et éthanol s'écrivent sans indice, faute de choix. Une molécule à plusieurs –OH, comme le glycérol, est un polyalcool : elle sort de ce chapitre.
 :::
 
-::: verifie À toi : un nom à trouver
-Nomme CH₃–CH₂–CH(CH₃)–CH₂–CH₂–OH.
+::: verifie À toi : compter sans dessiner
+Sans dessiner la molécule, donne la formule brute du 3-éthyl-2-méthylhexan-1-ol.
 
 ---
 
-La chaîne contenant le carbone fonctionnel compte 5 carbones. On numérote à partir du côté de –OH (indice 1) ; le méthyle est alors sur le carbone 3 : **3-méthylpentan-1-ol**.
+« hexan » : 6 carbones dans la chaîne ; « éthyl » en ajoute 2 et « méthyl » 1, soit 9 carbones. Avec CₙH₂ₙ₊₂O et n = 9, on obtient **C₉H₂₀O**. Les indices disent où sont les groupes, pas combien il y a d'atomes.
 :::
 
 ::: retenir
@@ -80,12 +80,12 @@ Que faut-il regarder pour les séparer en familles ?
 
 Dans le tableau, la ramification est présente partout : elle ne décide donc rien.
 
-::: exemple Classer le 3-méthylbutan-2-ol
+::: exemple Où greffer –OH sur le 3-éthylpentane ?
 
-1. On écrit la formule : CH₃–CH(OH)–CH(CH₃)–CH₃.
-2. On repère le carbone lié à –OH : c'est le carbone 2.
-3. Il est lié à un O et à deux carbones : il lui reste une liaison, donc 1 H.
-4. Un seul H : l'alcool est secondaire.
+1. On écrit la formule de l'alcane : CH₃–CH₂–CH(C₂H₅)–CH₂–CH₃. Ses trois branches sont identiques : il n'a que trois sortes de carbone, CH₃, CH₂ et CH.
+2. On repère le carbone choisi : –OH y remplace un H.
+3. On compte les H qui restent : 2 sur un CH₃, 1 sur un CH₂, 0 sur le CH.
+4. On conclut : 3-éthylpentan-1-ol primaire, 3-éthylpentan-2-ol secondaire, 3-éthylpentan-3-ol tertiaire.
 
 :::
 
@@ -104,12 +104,12 @@ Dans le tableau, la ramification est présente partout : elle ne décide donc ri
 Cas limite : le méthanol, dont le carbone porte 3 H, se range avec les primaires.
 :::
 
-::: verifie À toi : un nom suffit-il ?
-Donne la classe du 3-éthylhexan-3-ol.
+::: verifie À toi : le plus petit possible
+Quel est le plus petit nombre d'atomes de carbone que peut compter un alcool secondaire ? Un alcool tertiaire ?
 
 ---
 
-Le carbone 3 porte –OH, l'éthyle et deux bouts de la chaîne : trois liaisons vers des carbones, aucune vers H. L'alcool est tertiaire.
+Secondaire : le carbone fonctionnel est lié à deux autres carbones, donc 3 carbones au moins. Tertiaire : il est lié à trois autres carbones, donc 4 au moins. En dessous, il lui reste trop de H.
 :::
 
 ::: retenir
@@ -167,12 +167,12 @@ Sur la figure, deux places symétriques d'un même squelette donnent la même mo
 Cas limite : pentan-2-ol et 2-méthylbutan-1-ol diffèrent par la chaîne et par l'indice : isomères, mais ni de chaîne ni de position.
 :::
 
-::: verifie À toi : une paire
-Que sont l'un pour l'autre le pentan-1-ol et le 2,2-diméthylpropan-1-ol ?
+::: verifie À toi : un isomère qui n'existe pas
+Existe-t-il un isomère de position de l'hexan-1-ol qui soit, lui aussi, un alcool primaire ?
 
 ---
 
-Même formule C₅H₁₂O, même indice 1, chaînes différentes (linéaire et ramifiée) : ce sont des isomères de chaîne.
+Non. Un isomère de position garde la chaîne linéaire de 6 carbones. Aux indices 2 et 3, le carbone fonctionnel ne porte plus qu'un H : l'alcool est secondaire. Et –OH à l'autre bout redonne l'hexan-1-ol, lu à l'envers.
 :::
 
 ::: retenir
@@ -188,20 +188,20 @@ Quels produits se forment, et combien de dioxygène faut-il ?
 **Combustion complète** — Oxydation par le dioxygène, exothermique, qui détruit la chaîne carbonée et ne forme que du dioxyde de carbone et de l'eau.
 :::
 
-La buée signale l'eau, le trouble (précipité de CaCO₃) signale CO₂. Une combustion incomplète donne du carbone et de l'eau.
+La buée signale l'eau, le trouble (précipité de CaCO₃) signale CO₂. Une combustion incomplète, faute de dioxygène, donne du carbone et de l'eau, souvent avec d'autres produits.
 
-::: exemple Brûler 3,0 g de propan-2-ol
-Données (valeurs d'illustration) : M(C₃H₈O) = 60 g·mol⁻¹, V_M = 24 L·mol⁻¹.
+::: exemple Assez de dioxygène pour 1,6 g de méthanol ?
+Données (valeurs d'illustration) : M(CH₄O) = 32 g·mol⁻¹, V_M = 24 L·mol⁻¹ ; le flacon fermé contient 1,2 L de dioxygène.
 
-1. Carbones : C₃H₈O en contient 3, il se forme 3 CO₂.
-2. Hydrogènes : les 8 H donnent 4 H₂O.
-3. Oxygène : 10 atomes à droite, dont 1 vient de l'alcool, d'où C₃H₈O + 9/2 O₂ → 3 CO₂ + 4 H₂O.
-4. Quantités : n = 3,0 / 60 = 0,050 mol, donc V(O₂) = 4,5 × 0,050 × 24 = 5,4 L et V(CO₂) = 3 × 0,050 × 24 = 3,6 L.
+1. Carbone : 1 C donne 1 CO₂.
+2. Hydrogène : 4 H donnent 2 H₂O.
+3. Oxygène : 4 atomes à droite, dont 1 vient de l'alcool, il en reste 3 : CH₄O + 3/2 O₂ → CO₂ + 2 H₂O.
+4. Quantités : n(méthanol) = 1,6 / 32 = 0,050 mol ; il faut 1,5 × 0,050 = 0,075 mol de O₂, soit 1,8 L. Le flacon n'en contient que 1,2 / 24 = 0,050 mol : le dioxygène manque, tout le méthanol ne peut pas brûler complètement.
 
 :::
 
 ::: piege
-**Erreur : oublier l'oxygène de l'alcool.** À droite il y a 10 atomes d'oxygène, mais C₃H₈O en apporte déjà 1 : le dioxygène n'en fournit que 9, soit 9/2 O₂.
+**Erreur : oublier l'oxygène de l'alcool.** Pour le méthanol, on compte 4 atomes d'oxygène à droite et l'on écrit 2 O₂, soit 2,4 L au lieu de 1,8 L. Mais CH₄O en apporte déjà 1 : le dioxygène n'en fournit que 3, soit 3/2 O₂.
 :::
 
 ::: methode
@@ -219,12 +219,12 @@ $$ CₙH₂ₙ₊₂O + (3n/2) O₂ → n CO₂ + (n + 1) H₂O $$
 Cas limite : pour obtenir des entiers quand n est impair, on double toute l'équation.
 :::
 
-::: verifie À toi : du gaz recueilli
-Quel volume de CO₂ (V_M = 24 L·mol⁻¹) forme la combustion complète de 0,050 mol de butan-2-ol ?
+::: verifie À toi : deux isomères au feu
+On brûle complètement 0,050 mol de butan-2-ol, puis 0,050 mol de 2-méthylpropan-2-ol. Les deux combustions consomment-elles le même volume de dioxygène (V_M = 24 L·mol⁻¹) ?
 
 ---
 
-Chaque molécule C₄H₁₀O donne 4 CO₂ : n(CO₂) = 0,20 mol, soit V = 0,20 × 24 = 4,8 L.
+Oui. Ce sont deux isomères C₄H₁₀O : l'équation ne dépend que de la formule brute. Avec n = 4, il faut 3n/2 = 6 mol de O₂ par mole, soit 0,30 mol et 7,2 L dans les deux cas.
 :::
 
 ::: retenir
@@ -279,17 +279,17 @@ Sur la figure, la spirale reste chaude car la réaction est exothermique. Au som
 
 ::: propriete
 **Selon la classe.** Primaire : aldéhyde, puis acide si l'oxydant est en excès. Secondaire : cétone, une seule étape. Tertiaire : pas d'oxydation ménagée, le permanganate reste violet.
-Cas limite : en air, les deux étapes de l'éthanol se produisent en même temps, d'où le mélange d'aldéhyde et d'acide.
+Cas limite : dans l'air, les deux étapes de l'éthanol se produisent en même temps, d'où le mélange d'aldéhyde et d'acide.
 :::
 
 Pour connaître la classe, on peut traiter la phase organique : du cyclohexane extrait le produit, qu'on teste ensuite. Dans l'organisme, l'alcool déshydrogénase, avec la coenzyme NAD⁺, oxyde l'éthanol : CH₃CH₂OH + NAD⁺ → CH₃CHO + NADH + H⁺. L'éthanal provoque maux de tête et tachycardie, puis il est oxydé en acide éthanoïque. L'éthanol, lui, déprime le système nerveux, et l'alcool mêlé à des médicaments est dangereux.
 
-::: verifie À toi : une résistance
-On verse du permanganate acidifié dans du 2-méthylbutan-2-ol. Qu'observe-t-on ?
+::: verifie À toi : un seul test
+Le produit de l'oxydation ménagée d'un alcool inconnu précipite avec la D.N.P.H. ; on n'a fait aucun autre test. Quelle classe peut-on exclure ? Que faire pour trancher entre les deux autres ?
 
 ---
 
-Le violet persiste : son carbone fonctionnel ne porte aucun H, l'alcool est tertiaire et ne subit pas d'oxydation ménagée.
+Le précipité prouve un groupe C=O : l'alcool a été oxydé, il n'est donc pas tertiaire. Le produit peut être un aldéhyde (alcool primaire) ou une cétone (alcool secondaire). Le réactif de Schiff tranche : il ne rosit qu'avec l'aldéhyde.
 :::
 
 ::: retenir
@@ -338,12 +338,12 @@ Données (valeurs d'illustration) : 0,030 mol d'éthanol, 0,040 mol de MnO₄⁻
 Cas limite : avec un alcool secondaire, le produit reste une cétone même si l'oxydant est en excès. Le milieu acide est nécessaire, car H₃O⁺ est un réactif.
 :::
 
-::: verifie À toi : le violet reste-t-il ?
-On mélange 0,020 mol de propan-2-ol et 0,010 mol de MnO₄⁻ en milieu acide. La solution reste-t-elle colorée à la fin ?
+::: verifie À toi : le même permanganate pour deux alcools
+On dispose de 0,020 mol de MnO₄⁻ en milieu acide. Quelle quantité de pentan-3-ol peut-on oxyder ? Quelle quantité de pentan-1-ol, si on l'oxyde entièrement jusqu'à l'acide ?
 
 ---
 
-Le propan-2-ol cède 2 e⁻ : 5 alcool pour 2 MnO₄⁻. Il faut 2/5 × 0,020 = 0,0080 mol de MnO₄⁻. Il en reste 0,0020 mol : la solution reste violette.
+Le pentan-3-ol, secondaire, cède 2 e⁻ : 5 alcool pour 2 MnO₄⁻, soit 5/2 × 0,020 = 0,050 mol. Vers l'acide, le pentan-1-ol cède 4 e⁻ : 5 pour 4, soit 5/4 × 0,020 = 0,025 mol. Deux fois plus d'électrons cédés, deux fois moins d'alcool oxydé.
 :::
 
 ::: retenir
@@ -433,7 +433,7 @@ Dans le tableau, le produit organique est le chlorure d'éthyle (chloroéthane).
 3. L'hydracide HX apporte le même halogène.
 4. Écrire R–OH + HX → R–X + H₂O, et nommer le produit : halogéno + alcane, avec l'indice.
 
-Cas limite : le chlorure d'hydrogène est toxique, on travaille sous la hotte.
+Cas limite : le méthanol et l'éthanol donnent des produits nommés sans indice (chlorométhane, chloroéthane). Sécurité : le chlorure d'hydrogène est toxique, on travaille sous la hotte.
 :::
 
 ::: verifie À toi : avec l'iode
