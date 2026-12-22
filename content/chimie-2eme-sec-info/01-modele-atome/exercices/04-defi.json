@@ -1,0 +1,136 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquête des particules",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On compare le noyau ³¹₁₅P à un noyau de même nombre de masse contenant un proton de plus. Cocher toutes les grandeurs qui changent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nombre de masse A"
+        },
+        {
+          "id": "b",
+          "text": "Le nombre de neutrons N"
+        },
+        {
+          "id": "c",
+          "text": "La masse approchée du noyau"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre de charge Z"
+        },
+        {
+          "id": "e",
+          "text": "La charge du noyau"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "d", "e"]
+      },
+      "explanation": "Un proton de plus : Z passe de 15 à 16 et la charge de 15e à 16e. A reste 31, donc N = A − Z passe de 16 à 15. La masse approchée, A × 1,67·10⁻²⁷ kg, ne dépend que de A : elle ne change pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre élèves parlent de l'atome ¹⁹₉F. Qui a raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ines : ses 9 électrons pèsent à peu près autant que 9 neutrons",
+          "misconceptionTag": "phys.atome.masse-electron-non-negligeable"
+        },
+        {
+          "id": "b",
+          "text": "Sami : son noyau porte dix-neuf charges élémentaires positives",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Rim : il est neutre, et son noyau porte pourtant la charge +9e"
+        },
+        {
+          "id": "d",
+          "text": "Aziz : son noyau contient 9 protons, 10 neutrons et 9 électrons",
+          "misconceptionTag": "phys.atome.electrons-dans-noyau"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Rim a raison : la charge +9e du noyau est compensée par les 9 électrons. Un électron est environ 1836 fois plus léger qu'un nucléon, seuls les 9 protons sont chargés, et aucun électron n'est dans le noyau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atome pèse 1,34·10⁻²⁵ kg et son noyau contient 12 neutrons de plus que de protons. Quelle est la charge totale de ses électrons ? On donne e = 1,6·10⁻¹⁹ C et mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1,28·10⁻¹⁷ C",
+          "misconceptionTag": "phys.atome.z-a-inverses"
+        },
+        {
+          "id": "b",
+          "text": "−7,36·10⁻¹⁸ C"
+        },
+        {
+          "id": "c",
+          "text": "−5,44·10⁻¹⁸ C"
+        },
+        {
+          "id": "d",
+          "text": "+5,44·10⁻¹⁸ C",
+          "misconceptionTag": "phys.chim.signes-noyau-electrons-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A = 1,34·10⁻²⁵ / 1,67·10⁻²⁷ ≈ 80. A = 2Z + 12, donc Z = 34 et N = 46. Charge des électrons : −34 × 1,6·10⁻¹⁹ = −5,44·10⁻¹⁸ C. Avec A = 80 on trouve −1,28·10⁻¹⁷ C, avec N = 46 on trouve −7,36·10⁻¹⁸ C ; le signe + est celui du noyau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le diamètre d'un atome vaut environ 10⁻¹⁰ m et celui de son noyau 10⁻¹⁵ m. En les assimilant à des sphères, quelle fraction du volume de l'atome le noyau occupe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10⁻⁵"
+        },
+        {
+          "id": "b",
+          "text": "10⁻¹⁰"
+        },
+        {
+          "id": "c",
+          "text": "10⁻¹⁵"
+        },
+        {
+          "id": "d",
+          "text": "10⁻²⁵"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le rapport des diamètres vaut 10⁻¹⁵ / 10⁻¹⁰ = 10⁻⁵. Un volume varie comme le cube du diamètre : (10⁻⁵)³ = 10⁻¹⁵. Répondre 10⁻⁵ compare des longueurs et non des volumes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le noyau d'un atome est 4747 fois plus lourd que l'ensemble de ses 92 électrons. Combien de neutrons contient-il ? Garder au moins trois chiffres significatifs dans les calculs et arrondir le nombre de nucléons à l'entier. On donne me = 9,1·10⁻³¹ kg et mp ≈ mn ≈ 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 146
+      },
+      "explanation": "Électrons : 92 × 9,1·10⁻³¹ = 8,37·10⁻²⁹ kg. Noyau : 4747 × 8,37·10⁻²⁹ ≈ 3,97·10⁻²⁵ kg, d'où A = 3,97·10⁻²⁵ / 1,67·10⁻²⁷ ≈ 238. L'atome neutre a 92 protons : N = 238 − 92 = 146.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atome contient en tout 52 particules (protons, neutrons et électrons) et son noyau porte la charge 2,72·10⁻¹⁸ C. Quel est son nombre de masse A ? On donne e = 1,6·10⁻¹⁹ C.",
+      "answerKey": {
+        "value": 35
+      },
+      "explanation": "Z = 2,72·10⁻¹⁸ / 1,6·10⁻¹⁹ = 17, et l'atome neutre a aussi 17 électrons. Les nucléons sont donc 52 − 17 = 35 : A = 35, soit 18 neutrons.",
+      "difficulty": 3
+    }
+  ]
+}

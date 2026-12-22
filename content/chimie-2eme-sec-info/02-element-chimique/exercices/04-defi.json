@@ -1,0 +1,110 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Sur la piste d'un élément",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un ion X²⁺ possède 27 électrons et son noyau a pour nombre de masse 63. Combien de neutrons ce noyau contient-il ?",
+      "answerKey": {
+        "value": 34
+      },
+      "explanation": "La charge 2+ donne Z = 27 + 2 = 29 protons. Le nombre de neutrons vaut N = A − Z = 63 − 29 = 34 ✓. Prendre les électrons pour Z conduirait à 36.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une plante reçoit du CO₂ dont tout le carbone est du carbone 13. Son bois se fossilise, puis le charbon obtenu est brûlé. Que peut-on dire du gaz formé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il contient du carbone 12, redevenu la forme naturelle",
+          "misconceptionTag": "phys.elem.element-non-conserve"
+        },
+        {
+          "id": "b",
+          "text": "Il contient du carbone 13, celui du CO₂ de départ"
+        },
+        {
+          "id": "c",
+          "text": "Il ne contient plus de carbone, consommé par la plante",
+          "misconceptionTag": "phys.elem.element-non-conserve"
+        },
+        {
+          "id": "d",
+          "text": "Il est dépourvu de carbone 13, trop lourd pour réagir",
+          "misconceptionTag": "phys.elem.isotopes-chimie-differente"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le carbone 13 a les mêmes propriétés chimiques que le carbone 12 : la plante le fixe de la même façon. Les noyaux ne changent ni dans la photosynthèse, ni dans la fossilisation, ni dans la combustion : le CO₂ rendu contient du carbone 13 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le chlore naturel renferme les isotopes 35 et 37. Une molécule de dichlore Cl₂ contient deux atomes, chacun pouvant être l'un ou l'autre. Combien de masses moléculaires différentes peut-on rencontrer, en prenant pour chaque atome son nombre de masse ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les compositions possibles sont 35 + 35 = 70, 35 + 37 = 72 et 37 + 37 = 74 : 3 masses différentes ✓. Les molécules 35-37 et 37-35 sont identiques, on ne les compte qu'une fois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On réunit deux échantillons contenant le même nombre d'atomes de cuivre : du cuivre naturel, de masse molaire 63,6 g·mol⁻¹, et du cuivre formé du seul cuivre 65. En prenant 65 g·mol⁻¹ pour le cuivre 65, quelle est la masse molaire du cuivre du mélange, en g·mol⁻¹, arrondie au dixième ?",
+      "answerKey": {
+        "value": 64.3,
+        "tolerance": 0.05,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Les deux échantillons comptent autant d'atomes : chacun pèse 50 % dans la moyenne, M = (50 × 63,6 + 50 × 65) / 100 = 64,3 g·mol⁻¹ ✓. La valeur 64,0, moyenne de 63 et 65, oublie que le mélange est plus riche en cuivre 65.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un composé X brûle dans le dioxygène O₂. Les seuls produits sont le CO₂ et l'eau H₂O. Cocher toutes les conclusions certaines.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X renferme l'élément carbone"
+        },
+        {
+          "id": "b",
+          "text": "X renferme l'élément hydrogène"
+        },
+        {
+          "id": "c",
+          "text": "X renferme à coup sûr l'élément oxygène"
+        },
+        {
+          "id": "d",
+          "text": "X ne renferme pas l'élément azote"
+        },
+        {
+          "id": "e",
+          "text": "Le CO₂ existait tel quel dans X"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le dioxygène n'apporte que de l'oxygène : le carbone du CO₂ et l'hydrogène de l'eau viennent forcément de X. Un azote présent dans X devrait se retrouver dans un produit, or il n'y en a pas ✓. L'oxygène des produits peut venir du seul dioxygène, et CO₂ est une entité nouvelle formée par la réaction.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On prend 100 atomes de chlore, 75 de ³⁵₁₇Cl et 25 de ³⁷₁₇Cl (proportions arrondies). Combien de neutrons leurs noyaux contiennent-ils au total ?",
+      "answerKey": {
+        "value": 1850
+      },
+      "explanation": "Un noyau de chlore 35 a 35 − 17 = 18 neutrons et un noyau de chlore 37 en a 20. Total : 75 × 18 + 25 × 20 = 1350 + 500 = 1850 ✓. Additionner les nombres de masse compterait aussi les protons.",
+      "difficulty": 3
+    }
+  ]
+}
