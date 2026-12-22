@@ -1,0 +1,118 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des bains",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "En milieu acide, le zinc réduit les ions nitrate en ions ammonium. On donne :\nNO₃⁻ + 10 H₃O⁺ + 8 e⁻ ⇆ NH₄⁺ + 13 H₂O\nZn²⁺ + 2 e⁻ ⇆ Zn (sd)\nQuelle est l'équation bilan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zn (sd) + NO₃⁻ + 10 H₃O⁺ → Zn²⁺ + NH₄⁺ + 13 H₂O",
+          "misconceptionTag": "phys.clas.electrons-non-egalises"
+        },
+        {
+          "id": "b",
+          "text": "8 Zn (sd) + NO₃⁻ + 10 H₃O⁺ → 8 Zn²⁺ + NH₄⁺ + 13 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "4 Zn (sd) + NO₃⁻ + 10 H₃O⁺ → 4 Zn²⁺ + NH₄⁺ + 13 H₂O"
+        },
+        {
+          "id": "d",
+          "text": "4 Zn²⁺ + NH₄⁺ + 13 H₂O → 4 Zn (sd) + NO₃⁻ + 10 H₃O⁺",
+          "misconceptionTag": "phys.redox.sens-transfert-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ion nitrate capte 8 électrons et chaque atome de zinc en cède 2 : il faut 4 Zn. On obtient 4 Zn + NO₃⁻ + 10 H₃O⁺ → 4 Zn²⁺ + NH₄⁺ + 13 H₂O ✓ (charge +9 de chaque côté). Avec 1 ou 8 Zn, les électrons ne sont pas égaux ; l'écriture inversée ferait oxyder les ions ammonium.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un film reste très longtemps dans le révélateur avant d'être lavé. Qu'obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un film entièrement transparent, sans image"
+        },
+        {
+          "id": "b",
+          "text": "Un film uniformément noirci, sans contraste"
+        },
+        {
+          "id": "c",
+          "text": "Une image positive, à la place du négatif"
+        },
+        {
+          "id": "d",
+          "text": "Une image plus nette, avec plus de contraste"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le révélateur réduit d'abord les cristaux porteurs de germes. S'il agit trop longtemps, les autres cristaux sont eux aussi réduits en argent : le film devient noir partout ✓ et l'image disparaît. C'est pourquoi on l'en retire vite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon d'eau de Javel contient 2,5×10⁻² mol d'ions ClO⁻. On ajoute 3,0×10⁻² mol d'ions I⁻ et de l'acide en excès :\nClO⁻ + 2 I⁻ + 2 H₃O⁺ → Cl⁻ + I₂ + 3 H₂O\nQuelle quantité de diiode se forme, en mmol ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0.1,
+        "unit": "mmol"
+      },
+      "explanation": "Il faudrait 2 × 2,5×10⁻² = 5,0×10⁻² mol de I⁻ pour consommer ClO⁻ : on n'en a que 3,0×10⁻². Les iodures sont le réactif limitant, et n(I₂) = n(I⁻)/2 = 1,5×10⁻² mol, soit 15 mmol ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle est l'équation formelle du couple ClO⁻/Cl₂ en milieu acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ClO⁻ + 4 H₃O⁺ ⇆ Cl₂ (g) + 6 H₂O + 2 e⁻",
+          "misconceptionTag": "phys.redox.charges-avant-hydrogene"
+        },
+        {
+          "id": "b",
+          "text": "ClO⁻ + 2 H₃O⁺ + e⁻ ⇆ Cl₂ (g) + 3 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "2 ClO⁻ + 4 H₃O⁺ + 2 e⁻ ⇆ Cl₂ (g) + 6 H₂O"
+        },
+        {
+          "id": "d",
+          "text": "2 ClO⁻ + 2 H₃O⁺ + 2 e⁻ ⇆ Cl₂ (g) + 4 H₂O"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux ClO⁻ pour conserver le chlore, 2 H₂O pour l'oxygène, 4 H⁺ pour l'hydrogène, puis les charges : −2 + 4 = +2, donc 2 e⁻ à gauche. Après passage à H₃O⁺ : 2 ClO⁻ + 4 H₃O⁺ + 2 e⁻ ⇆ Cl₂ + 6 H₂O ✓. Compter les charges avant de placer les H⁺ met les électrons du mauvais côté.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le diiode formé dans un bécher (1,5×10⁻³ mol) est réduit par une solution de thiosulfate de concentration C = 0,10 mol·L⁻¹ :\nI₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻\nQuel volume minimal de solution, en mL, fait disparaître tout le diiode ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "Il faut 2 ions thiosulfate par molécule I₂ : n(S₂O₃²⁻) = 3,0×10⁻³ mol. V = n/C = 3,0×10⁻³/0,10 = 0,030 L = 30 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fil de cuivre plongé dans des ions Ag⁺ se couvre d'argent qui reste accroché :\nCu (sd) + 2 Ag⁺ → Cu²⁺ + 2 Ag (sd)\nDe combien de grammes la masse du fil a-t-elle augmenté quand 0,010 mol de cuivre a réagi ? M(Cu) = 63,5 g·mol⁻¹ ; M(Ag) = 108 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.525,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "Le fil perd 0,010 × 63,5 = 0,635 g de cuivre et gagne 2 × 0,010 × 108 = 2,16 g d'argent. La variation nette est 2,16 − 0,635 = 1,525 g ✓.",
+      "difficulty": 3
+    }
+  ]
+}

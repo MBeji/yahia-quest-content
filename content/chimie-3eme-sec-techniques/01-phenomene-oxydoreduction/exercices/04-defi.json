@@ -1,0 +1,125 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les traqueurs d'électrons",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Trois échantillons de cupronickel de 5,00 g chacun sont attaqués par un acide en excès (seul le nickel réagit, V_M = 24 L·mol⁻¹, M(Ni) = 58,7 g·mol⁻¹). Associer chaque volume de H₂ à l'alliage.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "102 mL de H₂"
+        },
+        {
+          "id": "l2",
+          "text": "511 mL de H₂"
+        },
+        {
+          "id": "l3",
+          "text": "409 mL de H₂"
+        },
+        {
+          "id": "r1",
+          "text": "CuNi 20"
+        },
+        {
+          "id": "r2",
+          "text": "CuNi 5"
+        },
+        {
+          "id": "r3",
+          "text": "CuNi 25"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "n(Ni) = n(H₂). Pour CuNi 5 : m(Ni) = 0,25 g, soit 4,26×10⁻³ mol et 102 mL ; pour CuNi 20 : 1,00 g et 409 mL ; pour CuNi 25 : 1,25 g et 511 mL.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un film contient 4,0×10⁻³ mol de AgBr. Le révélateur en réduit une partie et on recueille 0,162 g d'argent. Le fixateur dissout tout le reste :\nAgBr (sd) + 2 S₂O₃²⁻ → Ag(S₂O₃)₂³⁻ + Br⁻\nQuel volume minimal de thiosulfate à 0,50 mol·L⁻¹ faut-il, en mL ? M(Ag) = 108 g·mol⁻¹.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "n(Ag) = 0,162/108 = 1,5×10⁻³ mol, donc il reste 4,0×10⁻³ − 1,5×10⁻³ = 2,5×10⁻³ mol de AgBr. Il faut 2 × 2,5×10⁻³ = 5,0×10⁻³ mol de S₂O₃²⁻, soit V = 5,0×10⁻³/0,50 = 0,010 L = 10 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans 50 mL d'acide sulfurique où [H₃O⁺] = 1,0 mol·L⁻¹, on dissout entièrement 0,010 mol de nickel :\nNi (sd) + 2 H₃O⁺ → Ni²⁺ + H₂ (g) + 2 H₂O\nQuelle est la concentration finale en ions H₃O⁺, en mol·L⁻¹ ? (Le volume ne change pas.)",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.01,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Au départ n(H₃O⁺) = 1,0 × 0,050 = 0,050 mol. Le nickel en consomme 2 × 0,010 = 0,020 mol. Il reste 0,030 mol dans 0,050 L : [H₃O⁺] = 0,6 mol·L⁻¹ ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'aluminium réduit les ions permanganate. On donne :\nMnO₄⁻ + 8 H₃O⁺ + 5 e⁻ ⇆ Mn²⁺ + 12 H₂O\nAl³⁺ + 3 e⁻ ⇆ Al (sd)\nDans l'équation bilan écrite avec les plus petits coefficients entiers, quel est celui de H₃O⁺ ?",
+      "answerKey": {
+        "value": 24
+      },
+      "explanation": "Les électrons échangés sont 5 et 3 : on multiplie la première demi-équation par 3 et la seconde par 5 (15 électrons). On obtient 5 Al + 3 MnO₄⁻ + 24 H₃O⁺ → 5 Al³⁺ + 3 Mn²⁺ + 36 H₂O : le coefficient de H₃O⁺ est 24 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le thiosulfate réagit avec le diiode en donnant S₄O₆²⁻, et avec AgBr en donnant Ag(S₂O₃)₂³⁻. Quelle comparaison est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il cède des électrons à I₂ comme à Ag⁺ du bromure"
+        },
+        {
+          "id": "b",
+          "text": "Il capte des électrons de I₂, mais aucun de AgBr",
+          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Il cède des électrons à I₂, mais aucun à AgBr"
+        },
+        {
+          "id": "d",
+          "text": "Il n'échange aucun électron, ni avec I₂ ni avec AgBr"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec I₂ : 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻, et I₂ capte ces électrons : redox ✓. Avec AgBr, l'ion Ag⁺ reste Ag⁺ dans l'ion complexe et Br⁻ reste Br⁻ : aucun transfert.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une eau de Javel renferme 0,010 mol d'ions ClO⁻. Elle est versée sur un acide contenant des ions Cl⁻ en excès :\nClO⁻ + Cl⁻ + 2 H₃O⁺ → Cl₂ (g) + 3 H₂O\nQuel volume de dichlore, en mL, se forme ? V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 240,
+        "tolerance": 2,
+        "unit": "mL"
+      },
+      "explanation": "Les coefficients de ClO⁻ et de Cl₂ valent 1 : n(Cl₂) = 0,010 mol, d'où V = 0,010 × 24 = 0,24 L = 240 mL ✓, un volume de gaz toxique déjà dangereux dans une petite pièce.",
+      "difficulty": 3
+    }
+  ]
+}

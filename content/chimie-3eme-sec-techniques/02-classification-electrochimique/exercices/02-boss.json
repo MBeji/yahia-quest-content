@@ -1,0 +1,167 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le trieur de métaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On sait que l'aluminium réduit Fe²⁺ et Sn²⁺, et que le fer et l'étain dégagent tous deux du H₂ avec l'acide chlorhydrique. Quel essai supplémentaire permet de classer le fer et l'étain entre eux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plonger du fer dans de l'acide chlorhydrique plus concentré",
+          "misconceptionTag": "phys.clas.ordre-sans-comparaison"
+        },
+        {
+          "id": "b",
+          "text": "Plonger une lame d'étain dans une solution d'ions Al³⁺"
+        },
+        {
+          "id": "c",
+          "text": "Plonger une lame d'aluminium dans une solution d'ions Sn²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Plonger une lame de fer dans une solution d'ions Sn²⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut mettre le fer face aux ions de l'étain : un dépôt montrera que le fer est avant l'étain ✓. Les essais avec l'acide ne comparent chaque métal qu'à H₂, et ceux avec l'aluminium redisent ce qu'on sait.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution contient les ions Ag⁺, Cu²⁺ et Zn²⁺. On y verse de la poudre de fer en excès et on agite longuement. Quels cations métalliques contient le filtrat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zn²⁺ seulement"
+        },
+        {
+          "id": "b",
+          "text": "Zn²⁺ et Fe²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Ag⁺, Zn²⁺ et Fe²⁺",
+          "misconceptionTag": "phys.clas.sens-inverse-de-la-reaction"
+        },
+        {
+          "id": "d",
+          "text": "Cu²⁺, Zn²⁺ et Fe²⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le fer est avant Cu et Ag : il réduit Cu²⁺ et Ag⁺ en métaux et passe à l'état de Fe²⁺. Il est après Zn : Zn²⁺ reste. Le filtrat contient donc Zn²⁺ et Fe²⁺ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Quatre métaux notés P, Q, R et S sont étudiés. Q dégage du dihydrogène avec l'acide chlorhydrique, P non (surfaces décapées). R se couvre de Q dans une solution d'ions de Q. S se couvre de R dans une solution d'ions de R. Ranger P, Q, R, S et H₂ du plus réducteur au moins réducteur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q"
+        },
+        {
+          "id": "b",
+          "text": "P"
+        },
+        {
+          "id": "c",
+          "text": "S"
+        },
+        {
+          "id": "d",
+          "text": "H₂"
+        },
+        {
+          "id": "e",
+          "text": "R"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "e",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "S réduit les ions de R : S avant R. R réduit les ions de Q : R avant Q. Q réduit H₃O⁺ : Q avant H₂. P ne le réduit pas : P après H₂. D'où S, R, Q, H₂, P ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On agite 10,00 g de tournure de cuivre dans 250 mL de nitrate d'argent à 0,080 mol·L⁻¹ jusqu'à réduction de tous les ions Ag⁺. L'argent formé reste mêlé au cuivre restant. Quelle masse de solide, en g, récupère-t-on après filtration et séchage ? Données : M(Cu) = 63,5 ; M(Ag) = 108 g·mol⁻¹.",
+      "answerKey": {
+        "value": 11.52,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(Ag⁺) = 0,080 × 0,250 = 0,020 mol. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag : il se forme 0,020 mol d'argent (2,16 g) et 0,010 mol de cuivre se dissout (0,635 g). Masse de solide : 10,00 − 0,635 + 2,16 ≈ 11,52 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une plaque d'un métal divalent M, pris parmi Mg, Fe, Ni et Zn, est plongée dans du sulfate de cuivre (II). Quand 0,050 mol de cuivre s'y est déposé, sa masse a augmenté de 0,375 g. Identifier M. Données en g·mol⁻¹ : Mg 24,3 ; Fe 56 ; Ni 58,7 ; Zn 65,4 ; Cu 63,5.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fer"
+        },
+        {
+          "id": "b",
+          "text": "Le nickel"
+        },
+        {
+          "id": "c",
+          "text": "Le zinc"
+        },
+        {
+          "id": "d",
+          "text": "Le magnésium"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M + Cu²⁺ → M²⁺ + Cu : 0,050 mol de M se dissout. Δm = 0,050 × (63,5 − M) = 0,375, donc 63,5 − M = 7,5 et M = 56 g·mol⁻¹ : c'est le fer ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Classification : Ca, Na, Mg, Al, Mn, Zn, Fe, Ni, Pb, H₂, Cu, Ag, Hg. De la poudre de zinc est ajoutée en excès à une solution contenant Al³⁺, Ni²⁺ et Pb²⁺, puis on filtre après réaction complète. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le solide recueilli contient du nickel et du plomb"
+        },
+        {
+          "id": "b",
+          "text": "Le filtrat contient encore des ions Al³⁺"
+        },
+        {
+          "id": "c",
+          "text": "Le solide recueilli contient de l'aluminium métallique"
+        },
+        {
+          "id": "d",
+          "text": "Le filtrat contient des ions Zn²⁺"
+        },
+        {
+          "id": "e",
+          "text": "Le zinc joue le rôle d'oxydant"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Zn est avant Ni et Pb : il réduit leurs ions en métaux et passe à l'état de Zn²⁺ ✓. Al est avant Zn : Al³⁺ n'est pas réduit et reste en solution. Le zinc cède des électrons, il est le réducteur.",
+      "difficulty": 3
+    }
+  ]
+}
