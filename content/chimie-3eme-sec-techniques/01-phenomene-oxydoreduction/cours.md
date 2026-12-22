@@ -2,7 +2,7 @@
 
 > 💡 « Quand un métal disparaît dans une solution, ses électrons sont partis quelque part. »
 
-Un ruban de métal qui disparaît dans un acide, des cristaux d'étain qui poussent sur une tige de zinc, une image qui apparaît sur un film photo : ces scènes ont un mécanisme commun. Huit notions le décrivent, de l'attaque d'un métal au dosage de la composition d'un alliage. On suppose acquis : l'atome et l'ion, le pH, l'équation chimique équilibrée, la mole et les tests des ions à la soude.
+Un ruban de métal qui disparaît dans un acide, des cristaux d'étain qui poussent sur une tige de zinc, une image qui apparaît sur un film photo : ces scènes ont un mécanisme commun. Huit notions le décrivent, de l'attaque d'un métal jusqu'à la composition d'un alliage. On suppose acquis : l'atome et l'ion, le pH, l'équation chimique équilibrée, la mole et les tests des ions à la soude.
 
 ## 🔥 Un métal attaqué par un acide dilué
 
@@ -20,7 +20,7 @@ Un atome métallique qui cède des électrons devient un ion positif, un **catio
 <path d="M120 30 V185 Q120 230 160 230 Q200 230 200 185 V30" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
 <path d="M147 135 L167 152 L150 170 L170 188 L156 208" fill="none" stroke="#64748b" stroke-width="6" stroke-linejoin="round"/>
 <g fill="#ffffff" stroke="#0f172a" stroke-width="1.5"><circle cx="174" cy="145" r="5"/><circle cx="141" cy="162" r="4"/><circle cx="178" cy="178" r="4"/><circle cx="161" cy="112" r="6"/><circle cx="145" cy="102" r="4"/></g>
-<g fill="none" stroke="#0f6e56" stroke-width="1.5"><path d="M224 110 L170 112"/><path d="M224 195 L167 193"/></g>
+<g fill="none" stroke="#0f6e56" stroke-width="1.5"><path d="M224 110 L170 112"/><path d="M224 195 L167 193"/><path d="M114 130 L128 130"/></g>
 <g font-size="13" font-weight="700" fill="#0f172a">
 <text x="228" y="114">bulles de H₂</text>
 <text x="228" y="199">ruban de Mg</text>
@@ -46,7 +46,7 @@ Les bulles du dessin sont le H₂ de l'équation, le ruban est le Mg qui cède l
 
 ::: propriete
 **Du métal au cation** — Un atome qui donne un cation de charge n+ cède n électrons : M (sd) → Mⁿ⁺ + n e⁻.
-Cas : le nickel donne Ni²⁺ (n = 2), l'aluminium Al³⁺ (n = 3).
+Cas : Ag⁺, Na⁺, K⁺ (n = 1) ; Mg²⁺, Ca²⁺, Zn²⁺, Ni²⁺, Pb²⁺ (n = 2) ; Al³⁺, Au³⁺ (n = 3). Le cuivre donne Cu⁺ ou Cu²⁺, le fer Fe²⁺ ou Fe³⁺ ; avec un acide dilué, le fer donne Fe²⁺.
 Cas limite : un acide dilué n'attaque pas tous les métaux ; le cuivre et l'argent y restent intacts.
 :::
 
@@ -89,7 +89,7 @@ Chaque ligne se lit d'un trait : rôle et transformation vont toujours par paire
 :::
 
 ::: piege
-**Erreur : « le réducteur est réduit ».** Les deux mots se ressemblent, alors on les associe. Le réducteur est celui qui réduit l'autre : il cède des électrons et subit lui-même l'oxydation.
+**Erreur : « le réducteur est réduit ».** L'oreille rapproche réducteur et réduction. Le réducteur est celui qui réduit l'autre : il cède des électrons et subit lui-même l'oxydation.
 :::
 
 ::: verifie À toi : l'aluminium
@@ -110,7 +110,7 @@ Une tige de zinc trempée dans une solution incolore de chlorure d'étain (II) s
 D'où vient l'étain, et que devient le zinc ?
 
 ::: figure Tige de zinc dans une solution d'ions Sn²⁺ : des cristaux d'étain poussent sur la partie immergée
-<svg viewBox="0 0 340 240"><title>Cristaux d'étain sur une tige de zinc</title>
+<svg viewBox="0 0 356 240"><title>Cristaux d'étain sur une tige de zinc</title>
 <rect x="81" y="95" width="158" height="119" fill="#7dd3fc" opacity="0.35"/>
 <path d="M80 60 V215 H240 V60" fill="none" stroke="#0f172a" stroke-width="2"/>
 <rect x="152" y="30" width="16" height="160" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
@@ -143,7 +143,7 @@ Les rameaux du dessin sont des atomes Sn issus des ions Sn²⁺ de la solution.
 **Bilan d'un cation métallique sur un métal** —
 
 1. Repérer le dépôt (cation réduit) et le métal qui passe en solution.
-2. Écrire les deux demi-équations, électrons à gauche pour le cation, à droite pour le métal.
+2. Écrire les deux transformations (demi-équations), électrons à gauche pour le cation, à droite pour le métal.
 3. Multiplier pour égaliser les électrons, puis additionner.
 
 Cas : pour le zinc et Sn²⁺, les coefficients valent 1.
@@ -169,7 +169,7 @@ Comment réunir les deux sens en une seule écriture ?
 
 ::: definition
 **Couple redox** — Une forme oxydée Ox et une forme réduite Red d'un même élément forment un couple, noté **Ox/Red**.
-Son **équation formelle** (ou demi-équation) s'écrit a Ox + n e⁻ ⇆ b Red.
+Pour un **couple simple**, son **équation formelle** (ou demi-équation) s'écrit a Ox + n e⁻ ⇆ b Red ; d'autres entités peuvent s'y ajouter, comme Cl⁻ pour AgCl/Ag.
 :::
 
 | Couple         | Équation formelle             |
@@ -192,7 +192,7 @@ On frottait autrefois un objet en cuivre avec une bouillie de chlorure d'argent 
 :::
 
 ::: piege
-**Erreur : écrire le symbole à l'envers, Sn/Sn²⁺.** On cite d'abord le métal, qui est l'objet familier. La convention place la forme oxydée en premier : Sn²⁺/Sn.
+**Erreur : écrire le symbole à l'envers, Sn/Sn²⁺.** On suit l'ordre de l'expérience, où le métal est là au départ. Le symbole ne raconte pas l'expérience : il se lit toujours forme oxydée / forme réduite, donc Sn²⁺/Sn.
 :::
 
 ::: propriete
@@ -206,7 +206,7 @@ Cas limite : la forme oxydée peut être un solide, comme AgCl.
 
 ---
 
-Les deux entités sont de l'élément mercure ; Hg²⁺, qui peut capter des électrons, est la forme oxydée : Hg²⁺/Hg, avec Hg²⁺ + 2 e⁻ ⇆ Hg.
+Hg²⁺ a deux électrons de moins que Hg : c'est la forme oxydée, écrite en premier. Couple Hg²⁺/Hg ; Hg²⁺ + 2 e⁻ ⇆ Hg.
 :::
 
 ::: retenir
@@ -287,7 +287,7 @@ Comment passer de deux équations formelles à une seule équation ?
 
 1. Écrire chaque demi-équation dans son sens réel.
 2. Multiplier pour égaliser les électrons cédés et captés.
-3. Additionner, puis vérifier atomes et charges.
+3. Additionner, diviser tous les coefficients par leur facteur commun s'il y en a un, puis vérifier atomes et charges.
 
 Cas : Cr₂O₇²⁻ + 14 H₃O⁺ + 6 e⁻ → 2 Cr³⁺ + 21 H₂O, avec 6 fois Fe²⁺ → Fe³⁺ + e⁻, donne Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H₃O⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 21 H₂O.
 Cas limite : avec 5 e⁻ contre 2 e⁻, on multiplie les deux équations, par 2 et par 5.
@@ -334,7 +334,7 @@ Dans la case du révélateur, l'argent change de forme (Ag⁺ du solide, puis Ag
 
 ::: exemple Révélateur et fixateur
 
-1. Le révélateur agit selon AgBr (sd) + e⁻ ⇆ Ag (sd) + Br⁻ : l'argent capte un électron. Il y a transfert, et le révélateur est le réducteur.
+1. Le révélateur agit selon AgBr (sd) + e⁻ → Ag (sd) + Br⁻ : l'argent capte un électron. Il y a transfert, et le révélateur est le réducteur. Il réduit bien plus vite les cristaux porteurs de germes que les autres : on arrête donc son action à temps, par le lavage.
 2. Le fixateur, le thiosulfate de sodium Na₂S₂O₃, agit selon AgBr (sd) + 2 S₂O₃²⁻ → Ag(S₂O₃)₂³⁻ + Br⁻.
 3. L'argent reste à l'état Ag⁺, entouré de deux ions thiosulfate, et Br⁻ reste Br⁻ : aucun électron n'est échangé. Ce n'est pas une réaction redox.
 4. Les zones très éclairées reçoivent le plus de germes, donc le plus d'argent noir : l'image est un négatif.
@@ -388,6 +388,9 @@ Cas : 0,010 mol de Ni demande 0,020 mol de H₃O⁺ ; avec C = 0,50 mol·L⁻¹ 
 Cas limite : avec un métal qui donne Mⁿ⁺, chaque atome consomme n ions H₃O⁺.
 :::
 
+**Réactif limitant** — Quand les deux quantités sont données, on divise chacune par son coefficient : le plus petit quotient désigne le réactif épuisé, qui fixe la quantité formée.
+Cas : pour I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻ avec 0,010 mol de I₂ et 0,012 mol de S₂O₃²⁻, 0,012/2 = 0,006 < 0,010 : S₂O₃²⁻ est limitant.
+
 ::: verifie À toi : le fer
 0,020 mol de fer donne des ions Fe²⁺ avec de l'acide sulfurique de concentration 1,0 mol·L⁻¹. Quel volume minimal ?
 
@@ -400,4 +403,4 @@ Fe consomme 2 H₃O⁺, soit 0,040 mol ; [H₃O⁺] = 2 × 1,0 = 2,0 mol·L⁻¹
 La mesure du H₂ donne la masse du métal attaqué ; pour le volume d'acide sulfurique, chaque H₂SO₄ compte pour deux H₃O⁺.
 :::
 
-> 🏆 Vous savez maintenant suivre les électrons, du métal qui se dissout jusqu'à l'image qui apparaît.
+> 🏆 Tu sais maintenant suivre les électrons, du métal qui se dissout jusqu'à l'image qui apparaît.

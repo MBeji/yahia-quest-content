@@ -7,52 +7,15 @@
   "displayOrder": 4,
   "questions": [
     {
-      "type": "matching",
-      "prompt": "Trois échantillons de cupronickel de 5,00 g chacun sont attaqués par un acide en excès (seul le nickel réagit, V_M = 24 L·mol⁻¹, M(Ni) = 58,7 g·mol⁻¹). Associer chaque volume de H₂ à l'alliage.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "102 mL de H₂"
-        },
-        {
-          "id": "l2",
-          "text": "511 mL de H₂"
-        },
-        {
-          "id": "l3",
-          "text": "409 mL de H₂"
-        },
-        {
-          "id": "r1",
-          "text": "CuNi 20"
-        },
-        {
-          "id": "r2",
-          "text": "CuNi 5"
-        },
-        {
-          "id": "r3",
-          "text": "CuNi 25"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "Un métal M inconnu est attaqué par un acide dilué en excès et donne des ions M³⁺. La réaction de 0,90 g de M dégage 1,20 L de dihydrogène (V_M = 24 L·mol⁻¹). Quelle est la masse molaire de M, en g·mol⁻¹ ?",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r3"
-          ],
-          [
-            "l3",
-            "r1"
-          ]
-        ]
+        "value": 27,
+        "tolerance": 0.3,
+        "unit": "g·mol⁻¹"
       },
-      "explanation": "n(Ni) = n(H₂). Pour CuNi 5 : m(Ni) = 0,25 g, soit 4,26×10⁻³ mol et 102 mL ; pour CuNi 20 : 1,00 g et 409 mL ; pour CuNi 25 : 1,25 g et 511 mL.",
-      "difficulty": 2
+      "explanation": "2 M (sd) + 6 H₃O⁺ → 2 M³⁺ + 3 H₂ (g) + 6 H₂O. n(H₂) = 1,20/24 = 0,050 mol, donc n(M) = 2 × 0,050/3 = 0,0333 mol et M = 0,90/0,0333 = 27 g·mol⁻¹ ✓ : c'est l'aluminium.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
@@ -73,7 +36,7 @@
         "tolerance": 0.01,
         "unit": "mol·L⁻¹"
       },
-      "explanation": "Au départ n(H₃O⁺) = 1,0 × 0,050 = 0,050 mol. Le nickel en consomme 2 × 0,010 = 0,020 mol. Il reste 0,030 mol dans 0,050 L : [H₃O⁺] = 0,6 mol·L⁻¹ ✓.",
+      "explanation": "Au départ n(H₃O⁺) = 1,0 × 0,050 = 0,050 mol. Le nickel en consomme 2 × 0,010 = 0,020 mol. Il reste 0,030 mol dans 0,050 L : [H₃O⁺] = 0,60 mol·L⁻¹ (0,6 dans la case) ✓.",
       "difficulty": 3
     },
     {
@@ -86,39 +49,44 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le thiosulfate réagit avec le diiode en donnant S₄O₆²⁻, et avec AgBr en donnant Ag(S₂O₃)₂³⁻. Quelle comparaison est exacte ?",
+      "type": "multi",
+      "prompt": "Cocher les réactions où l'ion thiosulfate S₂O₃²⁻ joue le rôle de réducteur.",
       "options": [
         {
           "id": "a",
-          "text": "Il cède des électrons à I₂ comme à Ag⁺ du bromure"
+          "text": "I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻"
         },
         {
           "id": "b",
-          "text": "Il capte des électrons de I₂, mais aucun de AgBr",
-          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+          "text": "AgCl (sd) + 2 S₂O₃²⁻ → Ag(S₂O₃)₂³⁻ + Cl⁻"
         },
         {
           "id": "c",
-          "text": "Il cède des électrons à I₂, mais aucun à AgBr"
+          "text": "2 Fe³⁺ + 2 S₂O₃²⁻ → 2 Fe²⁺ + S₄O₆²⁻"
         },
         {
           "id": "d",
-          "text": "Il n'échange aucun électron, ni avec I₂ ni avec AgBr"
+          "text": "Ag⁺ + 2 S₂O₃²⁻ → Ag(S₂O₃)₂³⁻"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Avec I₂ : 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻, et I₂ capte ces électrons : redox ✓. Avec AgBr, l'ion Ag⁺ reste Ag⁺ dans l'ion complexe et Br⁻ reste Br⁻ : aucun transfert.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Avec I₂ comme avec Fe³⁺, 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻ : le thiosulfate cède des électrons, il est réducteur ✓. Avec AgCl ou Ag⁺, il se lie à l'ion argent, qui reste Ag⁺ : aucun électron n'est échangé.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une eau de Javel renferme 0,010 mol d'ions ClO⁻. Elle est versée sur un acide contenant des ions Cl⁻ en excès :\nClO⁻ + Cl⁻ + 2 H₃O⁺ → Cl₂ (g) + 3 H₂O\nQuel volume de dichlore, en mL, se forme ? V_M = 24 L·mol⁻¹.",
+      "prompt": "On mélange 20 mL d'eau de Javel ([ClO⁻] = 0,50 mol·L⁻¹) et 20 mL d'acide chlorhydrique ([H₃O⁺] = [Cl⁻] = 0,60 mol·L⁻¹). Il se forme du dichlore, à partir des couples ClO⁻/Cl₂ et Cl₂/Cl⁻. Quel volume maximal de dichlore, en mL, peut se dégager ? V_M = 24 L·mol⁻¹.",
       "answerKey": {
-        "value": 240,
-        "tolerance": 2,
+        "value": 144,
+        "tolerance": 1,
         "unit": "mL"
       },
-      "explanation": "Les coefficients de ClO⁻ et de Cl₂ valent 1 : n(Cl₂) = 0,010 mol, d'où V = 0,010 × 24 = 0,24 L = 240 mL ✓, un volume de gaz toxique déjà dangereux dans une petite pièce.",
+      "explanation": "ClO⁻ + Cl⁻ + 2 H₃O⁺ → Cl₂ (g) + 3 H₂O. n(ClO⁻) = 0,010 mol ; n(Cl⁻) = n(H₃O⁺) = 0,012 mol. Les quotients sont 0,010, 0,012 et 0,012/2 = 0,006 : H₃O⁺ est limitant, n(Cl₂) = 0,006 mol et V = 0,144 L = 144 mL ✓.",
       "difficulty": 3
     }
   ]
