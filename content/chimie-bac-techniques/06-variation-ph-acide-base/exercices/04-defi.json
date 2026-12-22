@@ -1,0 +1,101 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter du dosage à la solution",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 180,
+  "rewardCoins": 45,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On dose 20,0 mL d'acide chlorhydrique à 1,0·10⁻² mol·L⁻¹ par de la potasse à 1,0·10⁻² mol·L⁻¹. On recommence en diluant la solution de potasse n fois et la solution d'acide (n + 2) fois, avec la même prise d'essai de 20,0 mL : V_E = 12,0 mL. Que vaut n ?",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0.01
+      },
+      "explanation": "La quantité d'acide est divisée par n + 2 et la concentration de la base par n : V_E = 20,0 × n/(n + 2) = 12,0, d'où 20 n = 12 n + 24 et n = 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 20,0 mL d'acide lactique à 6,0·10⁻² mol·L⁻¹ (pKₐ = 3,8) par de la soude à 4,0·10⁻² mol·L⁻¹, après avoir ajouté 50,0 mL d'eau dans le bécher. Calculer le pH à l'équivalence, à 0,03 près.",
+      "answerKey": {
+        "value": 7.94,
+        "tolerance": 0.03
+      },
+      "explanation": "V_E = 30,0 mL. Le volume total est 20,0 + 30,0 + 50,0 = 100 mL et la base conjuguée, 1,2·10⁻³ mol, a C = 1,2·10⁻² mol·L⁻¹ : pH_E = ½ (14 + 3,8 + log C) = ½ (17,8 − 1,92) = 7,94.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution commerciale d'ammoniac de masse volumique 0,91 g·mL⁻¹ est diluée 200 fois. On dose 20,0 mL de la solution diluée par de l'acide chlorhydrique à 5,0·10⁻² mol·L⁻¹ : V_E = 26,4 mL. Calculer le pourcentage massique de NH₃ (M = 17 g·mol⁻¹) dans la solution commerciale, à 0,2 % près.",
+      "answerKey": {
+        "value": 24.7,
+        "tolerance": 0.2
+      },
+      "explanation": "C₁ = 5,0·10⁻² × 26,4/20,0 = 6,6·10⁻² mol·L⁻¹ ; C₀ = 200 × C₁ = 13,2 mol·L⁻¹. 1 L contient 13,2 × 17 = 224 g de NH₃ pour 910 g de solution : 24,7 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une poudre pour piscine contient 90 % en masse de NaHSO₄ (M = 120 g·mol⁻¹), seule espèce acide, dosée comme un monoacide (HSO₄⁻). On veut en dissoudre une masse m pour obtenir 100 mL de solution, puis doser 20,0 mL de celle-ci par de la soude à 5,0·10⁻² mol·L⁻¹ en trouvant V_E = 16,0 mL. Quelle masse m peser, en g, à 0,01 près ? (valeurs d'illustration)",
+      "answerKey": {
+        "value": 0.53,
+        "tolerance": 0.01
+      },
+      "explanation": "Dans la prise d'essai : n = 5,0·10⁻² × 16,0·10⁻³ = 8,0·10⁻⁴ mol ; dans les 100 mL, 5 fois plus : 4,0·10⁻³ mol, soit 0,480 g de NaHSO₄ pur. La poudre n'en contient que 90 % : m = 0,480/0,90 = 0,53 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Trois bases faibles B₁, B₂ et B₃, à la même concentration, sont dosées à volumes égaux par le même acide fort. Les pH à l'équivalence valent 5,6 ; 5,1 et 6,0 respectivement. Ranger les bases de la moins forte à la plus forte.",
+      "options": [
+        {
+          "id": "a",
+          "text": "la base B₁"
+        },
+        {
+          "id": "b",
+          "text": "la base B₂"
+        },
+        {
+          "id": "c",
+          "text": "la base B₃"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Ici les concentrations à l'équivalence sont identiques : pH_E = ½ (pKₐ − log C). Un pH_E plus grand correspond à un pKₐ plus grand, donc à une base plus forte : B₂, puis B₁, puis B₃.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose 20,0 mL d'acide éthanoïque à 0,10 mol·L⁻¹ avec une soude à 0,10 mol·L⁻¹, puis avec une soude à 0,20 mol·L⁻¹. Comment changent V_E, pH à la demi-équivalence et pH à l'équivalence dans le second cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V_E est divisé par deux, le pH de demi-équivalence est le même, pH_E augmente un peu"
+        },
+        {
+          "id": "b",
+          "text": "V_E est divisé par deux, le pH de demi-équivalence augmente, pH_E reste le même"
+        },
+        {
+          "id": "c",
+          "text": "V_E est le même, le pH de demi-équivalence baisse, pH_E augmente un peu"
+        },
+        {
+          "id": "d",
+          "text": "V_E est divisé par deux, le pH de la demi-équivalence diminue, et pH_E diminue légèrement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "V_E passe de 20,0 à 10,0 mL. À la demi-équivalence pH = pKₐ, inchangé. À l'équivalence, la base A⁻ est moins diluée (30 mL au lieu de 40 mL), donc pH_E augmente un peu.",
+      "difficulty": 3
+    }
+  ]
+}
