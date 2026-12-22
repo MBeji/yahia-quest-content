@@ -64,31 +64,15 @@
       "difficulty": 1
     },
     {
-      "prompt": "La loi horaire d'un rotor est θ = 157 t + 0,50 (rad, s). Quelle est la période de sa rotation, en secondes ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "0,0064",
-          "misconceptionTag": "phys.rot.tours-non-convertis"
-        },
-        {
-          "id": "b",
-          "text": "0,020",
-          "misconceptionTag": "phys.rot.tours-non-convertis"
-        },
-        {
-          "id": "c",
-          "text": "0,040"
-        },
-        {
-          "id": "d",
-          "text": "25",
-          "misconceptionTag": "phys.rot.tours-non-convertis"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Le coefficient de t est la vitesse angulaire : θ' = 157 rad/s. Un tour vaut 2π rad, donc T = 2π/157 ≈ 0,040 s ✓. La valeur 25 est la fréquence, en hertz.",
-      "difficulty": 1
+      "type": "numeric",
+      "prompt": "À midi, l'aiguille des heures et celle des minutes d'une horloge sont superposées. Leurs rotations sont supposées uniformes. Au bout de combien de minutes se superposent-elles de nouveau ? Donne le résultat au dixième.",
+      "answerKey": {
+        "value": 65.5,
+        "unit": "min",
+        "tolerance": 0.2
+      },
+      "explanation": "L'aiguille des minutes fait un tour en 60 min, celle des heures en 720 min : θ'₁ = 2π/60 et θ'₂ = 2π/720 (rad/min). Elles se retrouvent quand la première a balayé un tour de plus : θ'₁ t − θ'₂ t = 2π, d'où t = 1/(1/60 − 1/720) = 720/11 ≈ 65,5 min ✓.",
+      "difficulty": 2
     },
     {
       "prompt": "Un disque part du repos avec θ'' = 4,0 rad/s². Combien de tours effectue-t-il pendant les 5,0 premières secondes ?",

@@ -87,30 +87,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une roue (J = 0,040 kg·m²) tourne à 1200 tours par minute, sens pris positif. Débrayée, elle s'arrête après 50 tours. Quel est le moment ℳf des frottements, supposé constant, en N·m ?",
+      "prompt": "Lancé à la vitesse angulaire θ'₀ puis débrayé, un volant s'arrête après 50 tours sous l'effet d'un couple de frottement constant. On le lance à 2θ'₀, avec le même couple. Après combien de tours s'arrête-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "−6,3",
-          "misconceptionTag": "phys.rot.tours-non-convertis"
+          "text": "50"
         },
         {
           "id": "b",
-          "text": "−1,0"
+          "text": "71"
         },
         {
           "id": "c",
-          "text": "−0,025",
-          "misconceptionTag": "phys.rot.tours-non-convertis"
+          "text": "100",
+          "misconceptionTag": "phys.rot.carres-oublies"
         },
         {
           "id": "d",
-          "text": "+1,0",
-          "misconceptionTag": "phys.rot.signe-moment-frottement-ignore"
+          "text": "200"
         }
       ],
-      "correctOption": "b",
-      "explanation": "θ'₀ = 2π × 20 = 125,7 rad/s et Δθ = 100π = 314 rad. θ'' = −125,7²/(2 × 314) = −25,1 rad/s², d'où ℳf = J θ'' ≈ −1,0 N·m ✓.",
+      "correctOption": "d",
+      "explanation": "Même couple et même J, donc même θ'' = ℳf/J. La relation des carrés donne 0 − θ'₀² = 2 θ'' Δθ : Δθ est proportionnel à θ'₀². Vitesse doublée, angle quadruplé : 4 × 50 = 200 tours ✓. La valeur 100 suppose l'angle proportionnel à la vitesse.",
       "difficulty": 2
     },
     {

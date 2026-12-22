@@ -39,30 +39,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un point à 0,50 m de l'axe a, à un instant, θ' = 4,0 rad/s et θ'' = 12 rad/s². Quelle est la valeur de son accélération, en m/s² ?",
+      "prompt": "Un plateau part du repos avec une accélération angulaire θ'' constante et positive. Comment évoluent, pendant le démarrage, les composantes a_t et a_n de l'accélération d'un point du bord ?",
       "options": [
         {
           "id": "a",
-          "text": "6,0",
-          "misconceptionTag": "phys.rot.composante-normale-oubliee"
+          "text": "a_t est croissante et a_n est constante",
+          "misconceptionTag": "phys.rot.tangente-normale-inversees"
         },
         {
           "id": "b",
-          "text": "8,0",
-          "misconceptionTag": "phys.rot.composante-tangentielle-oubliee"
+          "text": "a_t est croissante et a_n est nulle",
+          "misconceptionTag": "phys.rot.composante-normale-oubliee"
         },
         {
           "id": "c",
-          "text": "10"
+          "text": "a_t est constante et a_n est croissante"
         },
         {
           "id": "d",
-          "text": "14",
-          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+          "text": "a_t est nulle et a_n est croissante",
+          "misconceptionTag": "phys.rot.composante-tangentielle-oubliee"
         }
       ],
       "correctOption": "c",
-      "explanation": "a_t = R θ'' = 6,0 m/s² et a_n = R θ'² = 8,0 m/s². Elles sont perpendiculaires : a = √(36 + 64) = 10 m/s² ✓.",
+      "explanation": "a_t = R θ'' garde la même valeur puisque θ'' est constante. a_n = R θ'² part de zéro et augmente avec θ' = θ'' t ✓. L'accélération, tangente au cercle au départ, penche donc de plus en plus vers l'axe.",
       "difficulty": 2
     },
     {
@@ -119,30 +119,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une bille attachée à un fil tourne à vitesse constante sur une table horizontale sans frottement. Quelle est la somme des forces qui agissent sur elle ?",
+      "prompt": "Un cheval de bois est fixé sur le plateau d'un manège en rotation uniforme. Que peut-on dire, dans le référentiel terrestre, de la somme des forces qui agissent sur lui ?",
       "options": [
         {
           "id": "a",
-          "text": "La tension du fil, dirigée vers le centre"
+          "text": "Elle est dirigée à chaque instant vers l'axe du manège"
         },
         {
           "id": "b",
-          "text": "Nulle : tension et force centrifuge s'opposent",
+          "text": "Elle est nulle : la force centrifuge compense les autres",
           "misconceptionTag": "phys.rot.force-centrifuge-ajoutee"
         },
         {
           "id": "c",
-          "text": "Nulle : la valeur de la vitesse est constante",
+          "text": "Elle est nulle : la valeur de la vitesse est constante",
           "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
         },
         {
           "id": "d",
-          "text": "Une force tangente, qui entretient le mouvement",
+          "text": "Elle est tangente au cercle et entretient le mouvement",
           "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le poids et la réaction de la table se compensent ; il reste la tension, qui crée l'accélération centripète a⃗ = R θ'² N⃗ ✓. Aucun corps n'exerce de force centrifuge ni de force tangente.",
+      "explanation": "ΣF⃗ = m a⃗ et, en rotation uniforme, a⃗ = R θ'² N⃗ est dirigée vers l'axe : la somme des forces l'est aussi ✓. Aucun corps n'exerce de force centrifuge, et une somme tangente changerait la valeur de la vitesse.",
       "difficulty": 1
     },
     {

@@ -15,15 +15,15 @@
         "tolerance": 0.5
       },
       "explanation": "tan β = a_t/a_n = θ''/θ'². Au départ du repos θ'² = 2 θ'' θ, donc tan β = 1/(2θ). Avec θ = π/2 : tan β = 1/π et β ≈ 17,7° ✓, indépendant de R et de θ''.",
-      "difficulty": 2
+      "difficulty": 3
     },
     {
-      "prompt": "Deux solides de masses m₁ < m₂ pendent de part et d'autre d'une poulie, disque de masse M et de rayon r. On lâche sans vitesse ; le fil ne glisse pas. Quelle est la vitesse de m₂ après une descente h ?",
+      "prompt": "Deux solides de masses m₁ < m₂ pendent de part et d'autre d'une poulie, disque de masse M et de rayon r. On lâche sans vitesse ; frottements négligés, fil sans masse, sans glissement. Quelle est la vitesse de m₂ après une descente h ?",
       "options": [
         {
           "id": "a",
           "text": "√(2(m₂ − m₁) g h/(m₁ + m₂))",
-          "misconceptionTag": "phys.rot.inertie-poulie-negligee"
+          "misconceptionTag": "phys.rot.inertie-partie-tournante-oubliee"
         },
         {
           "id": "b",
@@ -45,7 +45,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une tige de moment d'inertie propre 0,010 kg·m² porte deux masselottes de 0,10 kg, à d = 10 cm de l'axe. Un couple moteur constant la lance du repos. On porte d à 20 cm, le couple restant le même. Par combien la durée des 5 premiers tours est-elle multipliée ?",
+      "prompt": "Une tige de moment d'inertie propre 0,010 kg·m² porte deux masselottes de 0,10 kg, à d = 10 cm de l'axe. Un couple moteur constant la lance du repos, frottements négligés. On porte d à 20 cm, le couple restant le même. Par combien la durée des 5 premiers tours est-elle multipliée ?",
       "options": [
         {
           "id": "a",
@@ -59,12 +59,12 @@
         {
           "id": "c",
           "text": "2,0",
-          "misconceptionTag": "phys.rot.inertie-support-oubliee"
+          "misconceptionTag": "phys.rot.inertie-partie-tournante-oubliee"
         },
         {
           "id": "d",
           "text": "4,0",
-          "misconceptionTag": "phys.rot.inertie-support-oubliee"
+          "misconceptionTag": "phys.rot.inertie-partie-tournante-oubliee"
         }
       ],
       "correctOption": "a",
@@ -73,7 +73,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Aux deux brins d'une poulie (J = 5,0×10⁻⁴ kg·m², rayon 5,0 cm) pendent C₁ (500 g) et C₂ (450 g) chargé d'une surcharge de 150 g. On lâche sans vitesse. Après 40 cm de descente de C₂, un anneau retient la surcharge. Au bout de combien de temps, en secondes, depuis le départ, C₂ s'arrête-t-il ? Frottements négligés, fil sans masse.",
+      "prompt": "Aux deux brins d'une poulie (J = 5,0×10⁻⁴ kg·m², rayon 5,0 cm) pendent C₁ (500 g) et C₂ (450 g) chargé d'une surcharge de 150 g. On lâche sans vitesse. Après 40 cm de descente de C₂, un anneau retient la surcharge. Au bout de combien de temps, en secondes, depuis le départ, C₂ s'arrête-t-il ? Frottements négligés, fil sans masse, sans glissement (g = 9,8 m/s²).",
       "answerKey": {
         "value": 2.85,
         "unit": "s",
@@ -95,7 +95,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une tige horizontale tourne à θ' = 10 rad/s autour d'un axe vertical en O. Un ressort relie O au corps A, un second relie A au corps B (même k = 100 N/m, même longueur à vide 20 cm, m_A = m_B = 100 g). Frottements négligés. Quelle est la longueur du ressort OA, en cm ?\n<svg viewBox=\"0 0 340 150\"><title>Tige horizontale : axe en O, ressort puis corps A, second ressort puis corps B</title><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"30\" y1=\"75\" x2=\"330\" y2=\"75\" stroke=\"#94a3b8\" stroke-width=\"4\"/><polyline points=\"30,75 38,75 43.5,67 54.4,83 65.2,67 76.2,83 87.1,67 98,83 108.9,67 119.8,83 130.7,67 141.6,83 147,75 155,75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"155\" y=\"62\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"181,75 189,75 193.9,67 203.7,83 213.5,67 223.3,83 233.1,67 242.9,83 252.7,67 262.5,83 272.3,67 282.1,83 287,75 295,75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"295\" y=\"62\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"18\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"168\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"308\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"30\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(Δ)</text><polyline points=\"15.9,24.9 15.4,26.7 15.1,28.6 15,30.5 15.2,32.4 15.6,34.3 16.3,36.1 17.2,37.8 18.3,39.4 19.6,40.8 21,42 22.7,43.1 24.4,43.9 26.2,44.5 28.1,44.9 30,45 31.9,44.9 33.8,44.5 35.6,43.9 37.3,43.1 39,42 40.4,40.8 41.7,39.4 42.8,37.8 43.7,36.1 44.4,34.3 44.8,32.4 45,30.5 44.9,28.6 44.6,26.7 44.1,24.9\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"45\" y1=\"30.5\" x2=\"45.5\" y2=\"33.8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"44.1,24.9 49.5,33.1 41.6,34.4\" fill=\"#1d4ed8\"/><text x=\"62\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ'</text></svg>",
+      "prompt": "Une tige horizontale tourne à θ' = 10 rad/s autour d'un axe vertical en O. Un ressort relie O au corps A, un second relie A au corps B (corps supposés ponctuels, même k = 100 N/m, même longueur à vide 20 cm, m_A = m_B = 100 g). Frottements négligés. Quelle est la longueur du ressort OA, en cm ?\n<svg viewBox=\"0 0 340 150\"><title>Tige horizontale : axe en O, ressort puis corps A, second ressort puis corps B</title><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"30\" y1=\"75\" x2=\"330\" y2=\"75\" stroke=\"#94a3b8\" stroke-width=\"4\"/><polyline points=\"30,75 38,75 43.5,67 54.4,83 65.2,67 76.2,83 87.1,67 98,83 108.9,67 119.8,83 130.7,67 141.6,83 147,75 155,75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"155\" y=\"62\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"181,75 189,75 193.9,67 203.7,83 213.5,67 223.3,83 233.1,67 242.9,83 252.7,67 262.5,83 272.3,67 282.1,83 287,75 295,75\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"295\" y=\"62\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"18\" y=\"85\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"168\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"308\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"30\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(Δ)</text><polyline points=\"15.9,24.9 15.4,26.7 15.1,28.6 15,30.5 15.2,32.4 15.6,34.3 16.3,36.1 17.2,37.8 18.3,39.4 19.6,40.8 21,42 22.7,43.1 24.4,43.9 26.2,44.5 28.1,44.9 30,45 31.9,44.9 33.8,44.5 35.6,43.9 37.3,43.1 39,42 40.4,40.8 41.7,39.4 42.8,37.8 43.7,36.1 44.4,34.3 44.8,32.4 45,30.5 44.9,28.6 44.6,26.7 44.1,24.9\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"45\" y1=\"30.5\" x2=\"45.5\" y2=\"33.8\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"44.1,24.9 49.5,33.1 41.6,34.4\" fill=\"#1d4ed8\"/><text x=\"62\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ'</text></svg>",
       "answerKey": {
         "value": 28.2,
         "unit": "cm",

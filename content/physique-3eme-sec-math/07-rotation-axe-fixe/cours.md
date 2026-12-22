@@ -10,7 +10,7 @@ Sur un manège, deux chevaux sont fixés à 2,0 m et à 3,0 m de l'axe. En 3,0 s
 Les deux chevaux vont-ils à la même vitesse, et quelle grandeur ont-ils en commun ?
 
 ::: definition
-**Abscisses et vitesses** — Un point M décrit un cercle de centre O et de rayon R, orienté. Son **abscisse angulaire** θ = (Ox⃗, OM⃗) est un angle orienté, en radians. Son **abscisse curviligne** s = arc AM est la longueur algébrique de l'arc depuis l'origine A, en mètres. Sa **vitesse angulaire** θ' = dθ/dt s'exprime en rad/s.
+**Abscisses et vitesses** — Un point M décrit un cercle de centre O et de rayon R, orienté. Son **abscisse angulaire** θ = (Ox⃗, OM⃗) est un angle orienté, en radians. Son **abscisse curviligne** s = arc AM est la longueur algébrique de l'arc depuis l'origine A, prise sur l'axe Ox, en mètres. Sa **vitesse angulaire** θ' = dθ/dt s'exprime en rad/s.
 
 $$ s = R θ $$
 
@@ -87,7 +87,7 @@ Sur la figure, a⃗ penche à l'intérieur du cercle : l'angle β qu'elle fait a
 :::
 
 ::: piege
-**Erreur : écrire la composante normale R θ'' au lieu de R θ'².** L'erreur tente parce que les deux symboles ne diffèrent que d'une prime. L'unité la démasque : R θ'² est en m/s², et θ' y est au carré ; R θ'' est la composante tangentielle.
+**Erreur : écrire la composante normale R θ'' au lieu de R θ'².** L'erreur tente parce que les deux symboles se ressemblent et que les deux produits sont en m/s² : l'unité ne t'alerte pas. Teste une rotation à vitesse constante : R θ'' y est nulle, alors que la direction de v⃗ change. C'est donc R θ'², avec θ' au carré, qui est normale.
 :::
 
 ::: propriete
@@ -124,7 +124,7 @@ où θ₀ est l'abscisse angulaire à t = 0. La **fréquence** N est le nombre d
 1. 300 tours par minute font N = 5,0 Hz, donc T = 1/5,0 = 0,20 s et θ' = 2π N = 31,4 rad/s.
 2. θ'' = 0 entraîne a_t = 0 : la valeur de la vitesse ne change pas.
 3. La direction de v⃗ change sans cesse : a_n = R θ'² = 0,15 × 31,4² ≈ 148 m/s².
-4. Vérification : l'accélération est environ 15 g, ce qui explique que les grains mal collés soient éjectés.
+4. Vérification : l'accélération vaut environ 15 fois g, ce qui explique que les grains mal collés soient éjectés.
 
 :::
 
@@ -225,14 +225,21 @@ R est le rayon réellement décrit par le point.
 2. Le rayon du cercle est R = ℓ. Projection sur N⃗ : k (ℓ − ℓ₀) = m ℓ θ'².
 3. On isole ℓ : ℓ = k ℓ₀/(k − m θ'²) = 80 × 0,30/(80 − 20) = 0,40 m.
 4. Vérification : allongement 10 cm, F = 8,0 N, et m ℓ θ'² = 0,20 × 0,40 × 100 = 8,0 N.
+:::
 
-Avec deux ressorts en file (O, corps A, corps B), le corps A reçoit deux tensions opposées : celle du premier ressort vers l'axe, celle du second vers l'extérieur.
+::: exemple Deux billes en file sur la table (O, A, B alignés ; fils OA et AB ; θ' = 6,0 rad/s)
+
+1. A (0,10 kg) est à 0,30 m de l'axe et B (0,20 kg) à 0,50 m : chacune a son propre rayon, mesuré depuis O.
+2. Bille B : seul le fil AB la tire, vers O. F₂ = m_B × OB × θ'² = 0,20 × 0,50 × 36 = 3,6 N.
+3. Bille A : le fil OA la tire vers O, le fil AB vers l'extérieur. F₁ − F₂ = m_A × OA × θ'² = 0,10 × 0,30 × 36 = 1,08 N.
+4. Donc F₁ = 3,6 + 1,08 ≈ 4,7 N : le fil intérieur est le plus tendu. Avec des ressorts, on écrit les deux mêmes équations, chaque tension valant k (ℓ − ℓ₀).
+
 :::
 
 Même méthode pour le **pendule conique** : une bille au bout d'un fil de longueur L décrit un cercle horizontal, le fil faisant l'angle α avec la verticale.
 
-::: figure La bille B décrit un cercle horizontal de centre H et de rayon L sin α
-<svg viewBox="0 0 300 185"><title>Pendule conique : bille B au bout d'un fil SB de longueur L, cercle horizontal de centre H sous S, angle alpha avec la verticale</title><line x1="150" y1="10" x2="150" y2="170" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/><ellipse cx="150" cy="139.9" rx="96.4" ry="14" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="150" y1="25" x2="246.4" y2="139.9" stroke="#0f172a" stroke-width="2"/><polyline points="150,61 150.8,61 151.7,61 152.5,60.9 153.3,60.8 154.2,60.8 155,60.6 155.8,60.5 156.7,60.4 157.5,60.2 158.3,60 159.1,59.8 159.9,59.6 160.7,59.4 161.5,59.1 162.3,58.8 163.1,58.5 163.9,58.2 164.6,57.9 165.4,57.5 166.2,57.2 166.9,56.8 167.6,56.4 168.4,56 169.1,55.5 169.8,55.1 170.5,54.6 171.2,54.1 171.8,53.6 172.5,53.1 173.1,52.6" fill="none" stroke="#0f6e56" stroke-width="2"/><text x="167.8" y="73.9" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">α</text><circle cx="246.4" cy="139.9" r="7" fill="#c2410c" stroke="#0f172a" stroke-width="1.6"/><text x="138" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S</text><text x="262.4" y="143.9" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="212.2" y="82.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">L</text><text x="136" y="143.9" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text></svg>
+::: figure La bille B décrit un cercle horizontal de centre H et de rayon L sin α ; la somme du poids P⃗ et de la tension F⃗ est dirigée de B vers H
+<svg viewBox="0 0 300 235"><title>Pendule conique : bille B au bout du fil SB, cercle horizontal de centre H, poids P vertical et tension F dirigee de B vers S</title><line x1="110" y1="8" x2="110" y2="205" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/><ellipse cx="110" cy="167.2" rx="85" ry="13" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="110" y1="20" x2="195" y2="167.2" stroke="#0f172a" stroke-width="1.6"/><polyline points="110.0,56.0 111.3,56.0 112.5,55.9 113.8,55.8 115.0,55.6 116.3,55.5 117.5,55.2 118.7,54.9 119.9,54.6 121.1,54.2 122.3,53.8 123.5,53.4 124.6,52.9 125.8,52.4 126.9,51.8 128.0,51.2" fill="none" stroke="#0f6e56" stroke-width="2"/><line x1="195" y1="167.2" x2="173.5" y2="130" stroke="#1d4ed8" stroke-width="2.8"/><polygon points="169,122.2 177,128 170,132" fill="#1d4ed8"/><line x1="195" y1="167.2" x2="195" y2="203.2" stroke="#c2410c" stroke-width="2.4"/><polygon points="195,212.2 191,203.2 199,203.2" fill="#c2410c"/><circle cx="195" cy="167.2" r="6" fill="#0f172a"/><text x="98" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S</text><text x="122" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">α</text><text x="155" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">L</text><text x="190" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F</text><text x="210" y="208" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text><text x="212" y="171" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="98" y="171" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text></svg>
 :::
 
 ::: exemple Pendule conique de longueur 0,60 m, α = 30°
@@ -385,6 +392,17 @@ $$ a = r θ'' $$
 4. a = 0,50 × 9,8/(0,50 + 1,0) = 3,27 m/s², θ'' = a/r = 32,7 rad/s².
 5. Vérification : F = J a/r² = 3,27 N, plus petite que le poids 4,9 N.
 
+:::
+
+::: exemple Deux solides, un à chaque brin (m₁ = 0,30 kg, m₂ = 0,50 kg, J = 5,0×10⁻³ kg·m², r = 0,10 m)
+
+1. Sens + commun : S₂ descend, S₁ monte. Les deux ont la même accélération a = r θ''.
+2. S₂ : m₂ g − F₂ = m₂ a. S₁ : F₁ − m₁ g = m₁ a.
+3. Poulie : les deux tensions la font tourner en sens contraires, donc F₂ r − F₁ r = J θ'' = J a/r.
+4. On divise la ligne 3 par r et on additionne : (m₂ − m₁) g = (m₁ + m₂ + J/r²) a, soit a = 0,20 × 9,8/(0,80 + 0,50) = 1,51 m/s².
+5. Vérification : F₂ = 0,50 × (9,8 − 1,51) = 4,15 N et F₁ = 0,30 × (9,8 + 1,51) = 3,39 N. Elles diffèrent : c'est cet écart qui accélère la poulie.
+
+Si la poulie a deux gorges de rayons R₁ et R₂, θ'' reste commune, mais chaque solide a sa propre accélération, a₁ = R₁ θ'' et a₂ = R₂ θ'', et chaque tension son propre bras de levier. Le sens de rotation au départ est celui du plus grand des moments m₁ g R₁ et m₂ g R₂.
 :::
 
 ::: piege
