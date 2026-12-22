@@ -1,0 +1,183 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des forces",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Classe ces quatre situations de la plus petite force à la plus grande (q et d sont les mêmes partout).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Charges 3q et 2q, distance d"
+        },
+        {
+          "id": "b",
+          "text": "Charges q et q, distance d"
+        },
+        {
+          "id": "c",
+          "text": "Charges q et q, distance d/3"
+        },
+        {
+          "id": "d",
+          "text": "Charges 4q et 2q, distance 2d"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Avec F₀ pour q, q à la distance d : 4q, 2q à 2d donne 8/4 = 2F₀ ; 3q, 2q à d donne 6F₀ ; q, q à d/3 donne 9F₀. On obtient F₀ < 2F₀ < 6F₀ < 9F₀ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève place B à l'origine d'un axe (B ; i⃗) et A au point d'abscisse +0,30 m. A porte +1,0 µC et B porte −2,0 µC. Quelle est l'expression de la force subie par B ? (K = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,060·i⃗ (N)",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "−0,20·i⃗ (N)",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "c",
+          "text": "+0,060·i⃗ (N)",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "+0,20·i⃗ (N)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F = 9·10⁹ × 1,0·10⁻⁶ × 2,0·10⁻⁶ / (0,30)² = 0,20 N. Signes contraires : B est attiré vers A, placé du côté des abscisses positives, donc F⃗ = +0,20·i⃗ ✓. Ici le vecteur unitaire de A vers B vaut −i⃗. La valeur 0,060 oublie le carré de la distance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève calcule la force entre deux boules portant chacune 40 nC, à 2,0 cm l'une de l'autre :\n1) q = 40 nC = 4,0·10⁻⁸ C\n2) d = 2,0 cm = 2,0·10⁻² m\n3) d² = 4,0·10⁻² m²\n4) F = 9·10⁹ × (4,0·10⁻⁸)² / 4,0·10⁻² = 3,6·10⁻⁴ N\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne de la conversion de la charge"
+        },
+        {
+          "id": "b",
+          "text": "La ligne du carré de la distance"
+        },
+        {
+          "id": "c",
+          "text": "La ligne de la conversion de la distance"
+        },
+        {
+          "id": "d",
+          "text": "La ligne du calcul final de F"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(2,0·10⁻²)² = 4,0·10⁻⁴ m², et non 4,0·10⁻² : le carré porte aussi sur la puissance de dix. Le calcul final est mené correctement avec la valeur fausse de d². La bonne valeur est F = 1,44·10⁻⁵ / 4,0·10⁻⁴ = 3,6·10⁻² N ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule électrique de poids 3,0·10⁻³ N est en équilibre sous une force électrique horizontale de 4,0·10⁻³ N. Quelle est la valeur de la tension du fil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,0·10⁻³ N"
+        },
+        {
+          "id": "b",
+          "text": "3,0·10⁻³ N",
+          "misconceptionTag": "phys.elec.pendule-tension-egale-poids"
+        },
+        {
+          "id": "c",
+          "text": "7,0·10⁻³ N",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        },
+        {
+          "id": "d",
+          "text": "1,0·10⁻³ N",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tension compense à la fois le poids et la force électrique, perpendiculaires : T = √(3,0² + 4,0²)·10⁻³ = 5,0·10⁻³ N ✓. Prendre T égale au poids oublie la force électrique ; additionner ou soustraire les valeurs ignore que les deux forces sont perpendiculaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une droite, on place dans cet ordre A (+1,0 µC), B (−2,0 µC) et C (charge inconnue), avec AB = 10 cm et AC = 30 cm. Quelle charge faut-il en C pour que la force totale sur A soit nulle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+8,0 µC"
+        },
+        {
+          "id": "b",
+          "text": "+6,0 µC",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "+18 µC"
+        },
+        {
+          "id": "d",
+          "text": "−18 µC",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "B attire A vers la droite. C doit donc repousser A vers la gauche : C est positive. Égalité des valeurs : |q(C)| / 30² = 2,0 / 10², donc |q(C)| = 2,0 × 9 = 18 µC ✓. Le résultat +6,0 oublie le carré, +8,0 prend la distance BC au lieu de AC, et −18 donne le mauvais sens.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une charge de +2,0 µC est en M. En A, à 30 cm, se trouve +8,0 µC ; en B, à 15 cm, une charge positive inconnue. Les droites (MA) et (MB) sont perpendiculaires. La force totale sur la charge en M vaut 2,0 N. Quelle est la charge en B, en µC ? (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.03,
+        "unit": "µC"
+      },
+      "explanation": "F(A) = 9·10⁹ × 8,0·10⁻⁶ × 2,0·10⁻⁶ / (0,30)² = 1,6 N. Forces perpendiculaires : F(B) = √(2,0² − 1,6²) = 1,2 N. Puis q(B) = 1,2 × (0,15)² / (9·10⁹ × 2,0·10⁻⁶) = 1,5·10⁻⁶ C, soit 1,5 µC ✓. Écrire F(B) = 2,0 − 1,6 = 0,4 N traiterait les forces comme si elles avaient le même sens.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux pendules se repoussent. La boule A, de masse 2m, porte 3q ; la boule B, de masse m, porte q. Leurs centres sont à la même hauteur. Quelle relation lie les angles des fils avec la verticale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan α(B) = 2·tan α(A)"
+        },
+        {
+          "id": "b",
+          "text": "tan α(A) = 3·tan α(B)",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "c",
+          "text": "tan α(A) = 1,5·tan α(B)",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "d",
+          "text": "tan α(A) = tan α(B)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux forces d'interaction ont la même valeur F. Pour chaque boule, tan α = F / (masse × g) : la boule B, deux fois plus légère, a une tangente deux fois plus grande, soit tan α(B) = 2·tan α(A) ✓. Les rapports 3 et 1,5 supposent que A reçoit une force trois fois plus grande. L'égalité n'aurait lieu qu'à masses égales.",
+      "difficulty": 3
+    }
+  ]
+}

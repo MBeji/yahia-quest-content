@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐ Révision : la saturation sous contrôle",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "On mélange, à la même température, deux solutions non saturées du même électrolyte, sans évaporation. Que dire du mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est non saturé, car sa concentration reste entre les deux de départ"
+        },
+        {
+          "id": "b",
+          "text": "Il est saturé si la somme des deux concentrations dépasse la solubilité",
+          "misconceptionTag": "phys.elyt.molarites-additionnees"
+        },
+        {
+          "id": "c",
+          "text": "Il est saturé dès que la masse totale de soluté devient assez grande",
+          "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
+        },
+        {
+          "id": "d",
+          "text": "Il est non saturé, car sa concentration est toujours la moyenne des deux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La concentration du mélange est comprise entre C₁ et C₂. Les deux sont inférieures à s, donc elle l'est aussi ✓. Les concentrations ne s'additionnent pas, et la masse totale augmente en même temps que le volume. La concentration du mélange n'est égale à la moyenne simple que si les deux volumes sont égaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un électrolyte fort X et un électrolyte faible Y sont étudiés dans l'eau, à la même température. Sans autre donnée, que peut-on dire de leurs solubilités ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X est le plus soluble, car il se dissocie totalement",
+          "misconceptionTag": "phys.sol.soluble-pris-pour-fort"
+        },
+        {
+          "id": "b",
+          "text": "Y est le plus soluble, car il se dissocie très peu",
+          "misconceptionTag": "phys.sol.soluble-pris-pour-fort"
+        },
+        {
+          "id": "c",
+          "text": "Rien, car force et solubilité sont indépendantes"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont égales, car l'eau est le même solvant"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La force décrit la part du soluté dissous qui s'ionise ; la solubilité décrit la quantité qui peut se dissoudre. Les deux sont indépendantes ✓ : Ca(OH)₂ est fort mais peu soluble, NH₃ est faible mais très soluble.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On étudie la solubilité d'un sel. Cocher tous les changements qui peuvent modifier sa valeur.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer l'eau par de l'alcool"
+        },
+        {
+          "id": "b",
+          "text": "Doubler le volume d'eau"
+        },
+        {
+          "id": "c",
+          "text": "Chauffer la solution"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter davantage de sel solide"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La solubilité dépend de la nature du soluté, du solvant et de la température : changer de solvant ou chauffer la modifie ✓. Doubler le volume d'eau permet de dissoudre une masse double, mais la concentration à saturation reste la même. Du solide en plus se retrouve dans le dépôt.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, la solubilité du nitrate de baryum Ba(NO₃)₂, électrolyte fort, est 0,35 mol·L⁻¹. Une solution limpide de ce sel contient des ions nitrate à 0,50 mol·L⁻¹. Est-elle saturée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, car [NO₃⁻] dépasse la solubilité du sel",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Non, car le sel dissous est à 0,25 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Oui, car le sel dissous est à 1,0 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "d",
+          "text": "Non, car une solution limpide n'est jamais saturée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ba(NO₃)₂ (sd) → Ba²⁺ + 2 NO₃⁻ : le sel dissous a pour concentration [NO₃⁻] / 2 = 0,25 mol·L⁻¹, inférieure à 0,35 : la solution n'est pas saturée ✓. C'est le sel, et non un ion, qu'on compare à s. Une solution limpide peut être tout juste saturée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 20 °C, la solubilité du chlorure de potassium KCl est prise égale à 4,0 mol·L⁻¹ (M = 74,5 g·mol⁻¹). On a 40 mL de solution saturée et 2,98 g de KCl en dépôt. Quel volume minimal d'eau, en mL, faut-il ajouter pour dissoudre tout le dépôt ? On néglige le volume du solide.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "Le dépôt représente n = 2,98 / 74,5 = 0,040 mol. L'eau ajoutée doit former une solution saturée de ce sel : V = n / s = 0,040 / 4,0 = 0,010 L, soit 10 mL ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On évapore 50 mL d'eau d'une solution saturée de chlorure de sodium, à température constante. La solubilité est prise égale à 6,0 mol·L⁻¹ et M(NaCl) = 58,5 g·mol⁻¹. Quelle masse de sel se dépose, en g ? On admet que le volume de la solution diminue aussi de 50 mL.",
+      "answerKey": {
+        "value": 17.55,
+        "tolerance": 0.1,
+        "unit": "g"
+      },
+      "explanation": "La solution restante reste saturée à 6,0 mol·L⁻¹. Le sel contenu dans les 50 mL perdus se dépose : n = 6,0 × 0,050 = 0,30 mol, soit m = 0,30 × 58,5 = 17,55 g ✓.",
+      "difficulty": 2
+    }
+  ]
+}

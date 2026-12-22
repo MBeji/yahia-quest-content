@@ -1,0 +1,191 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Champs, forces et plaques",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une charge ponctuelle Q, placée en A, crée un champ en M. Cocher toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vecteur champ en M est porté par la droite (AM)"
+        },
+        {
+          "id": "b",
+          "text": "Si Q est négative, le champ en M s’éloigne de A"
+        },
+        {
+          "id": "c",
+          "text": "La valeur du champ est inversement proportionnelle à AM²"
+        },
+        {
+          "id": "d",
+          "text": "La valeur du champ double si on double la charge témoin placée en M"
+        },
+        {
+          "id": "e",
+          "text": "Si Q est négative, E⃗(M) est de sens contraire au vecteur unitaire dirigé de A vers M"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "La direction est (AM), la valeur K·|Q|/AM², et pour Q < 0 le champ est centripète, donc opposé au vecteur dirigé de A vers M. Il ne s’éloigne donc pas de A, et la charge témoin ne change pas le champ.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer à chaque situation le sens du champ créé au point M.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Charge positive placée au-dessus de M"
+        },
+        {
+          "id": "l2",
+          "text": "Charge négative placée au-dessus de M"
+        },
+        {
+          "id": "l3",
+          "text": "Charge positive placée à gauche de M"
+        },
+        {
+          "id": "l4",
+          "text": "Charge négative placée à gauche de M"
+        },
+        {
+          "id": "r1",
+          "text": "Vers le bas"
+        },
+        {
+          "id": "r2",
+          "text": "Vers le haut"
+        },
+        {
+          "id": "r3",
+          "text": "Vers la droite"
+        },
+        {
+          "id": "r4",
+          "text": "Vers la gauche"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Le champ d’une charge positive s’éloigne d’elle : vers le bas si elle est au-dessus, vers la droite si elle est à gauche. Celui d’une charge négative va vers elle : vers le haut, puis vers la gauche.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux charges de même valeur absolue sont en A et en B. En un point M de la médiatrice de [AB], distinct du milieu I, le champ résultant est porté par (IM) et dirigé vers I. Que peut-on dire des charges ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont positives toutes les deux"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont négatives toutes les deux"
+        },
+        {
+          "id": "c",
+          "text": "La charge en A est positive, celle en B négative"
+        },
+        {
+          "id": "d",
+          "text": "La charge en A est négative, celle en B positive"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un champ porté par la médiatrice, donc contenu dans le plan de symétrie, correspond à deux charges de même signe. Il est dirigé vers [AB] : le champ de chaque charge pointe vers elle, donc elles sont négatives. Des signes contraires donneraient un champ parallèle à (AB).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux charges, +4,0 nC en A et −16 nC en B, sont distantes de 30 cm. Un point M est placé sur le prolongement de [BA] au-delà de A, avec MA = 10 cm. Quelle est la valeur, en V·m⁻¹, du champ que les deux charges créent ensemble en ce point ? (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 2700,
+        "tolerance": 30,
+        "unit": "V·m⁻¹"
+      },
+      "explanation": "E_A = 9·10⁹ × 4,0·10⁻⁹/0,10² = 3600 V·m⁻¹, s’éloignant de A. E_B = 9·10⁹ × 16·10⁻⁹/0,40² = 900 V·m⁻¹, dirigé vers B, donc opposé au premier. E = 3600 − 900 = 2700 V·m⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Deux charges créent en M des champs non colinéaires. Remettre dans l’ordre la détermination du champ résultant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Additionner les composantes des deux vecteurs sur chaque axe"
+        },
+        {
+          "id": "b",
+          "text": "Calculer chaque valeur avec la valeur absolue de la charge et sa distance à M"
+        },
+        {
+          "id": "c",
+          "text": "En déduire la valeur et l’angle du champ résultant"
+        },
+        {
+          "id": "d",
+          "text": "Tracer en M chaque vecteur, à l’échelle des valeurs trouvées et dans le sens fixé par le signe de sa charge"
+        },
+        {
+          "id": "e",
+          "text": "Choisir un repère d’origine M et projeter les deux vecteurs tracés"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "e", "a", "c"]
+      },
+      "explanation": "On a besoin des valeurs puis des sens pour tracer les vecteurs ; la projection n’est possible qu’ensuite, et la somme des composantes précède le calcul de la valeur et de l’angle du résultat.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux plaques parallèles distantes de 6,0 cm sont sous une tension de 1,2 kV. Calculer, en micronewtons (µN), la valeur de la force subie par une charge de −8,0 nC placée entre elles, loin des bords.",
+      "answerKey": {
+        "value": 160,
+        "tolerance": 1,
+        "unit": "µN"
+      },
+      "explanation": "E = U/d = 1200/0,060 = 2,0·10⁴ V·m⁻¹, puis F = |q|·E = 8,0·10⁻⁹ × 2,0·10⁴ = 1,6·10⁻⁴ N = 160 µN.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pendule chargé est en équilibre entre deux plaques verticales. On augmente la tension entre les plaques. Comment évoluent l’angle α et la tension T du fil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α augmente et T augmente"
+        },
+        {
+          "id": "b",
+          "text": "α augmente et T reste égale au poids",
+          "misconceptionTag": "phys.elec.pendule-tension-egale-poids"
+        },
+        {
+          "id": "c",
+          "text": "α augmente et T diminue"
+        },
+        {
+          "id": "d",
+          "text": "α reste le même et T augmente"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le champ, donc la force horizontale F, augmente. tan α = F/P augmente et T = √(P² + F²) augmente aussi. La tension n’est égale au poids que lorsque F = 0.",
+      "difficulty": 2
+    }
+  ]
+}

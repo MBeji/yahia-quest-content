@@ -180,9 +180,9 @@ Lecture des colonnes :
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-3eme-sec-sciences-exp`) | ✅ validée R-7 | 14/14 | — pas d'examen national | — |
 | chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/12 (01–03, non publiés) | — pas d'examen national | publier 01–03 ; écrire les chapitres 04–12 |
-| chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ❌ 0/15 | — pas d'examen national | écrire la matière (15 chapitres) ; réponses imprimées fausses listées au §6 de la fiche |
+| chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 3/15 (ch.01-03) | — pas d'examen national | écrire les ch.04-15 (campagne en cours) ; réponses imprimées fausses listées au §6 de la fiche |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 🟡 4/12 | — pas d'examen national | écrire les ch. 05-12 ; réponses imprimées fausses listées au §6 de la fiche |
-| physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ❌ 0/13 | — pas d'examen national | écrire la matière (13 chapitres) ; p.277 du manuel = doublon de p.276 |
+| physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 3/13 (ch.01–03) | — pas d'examen national | écrire les ch.04–13 (campagne en cours) ; p.277 du manuel = doublon de p.276 |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 3/16 (ch.01-03) | — pas d'examen national | écrire les ch.04-16 (campagne en cours) |
 | physique (`physique-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 3/13 | — pas d'examen national | écrire la matière (10 chapitres) |
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |

@@ -1,0 +1,148 @@
+{
+  "title": "⭐ Exercice : aux portes de la saturation",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "On prépare un tube avec 25 mL d'eau. On ajoute un sel Y par portions de 2 g, en agitant, à température constante (données d'exercice) :\n- 2 g, 4 g puis 6 g au total : tout est dissous ;\n- 8 g au total : un dépôt reste.\nQue peut-on dire de la solubilité de Y ? On néglige la variation de volume.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est comprise entre 6 g·L⁻¹ et 8 g·L⁻¹",
+          "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
+        },
+        {
+          "id": "b",
+          "text": "Elle est comprise entre 24 g·L⁻¹ et 32 g·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Elle est comprise entre 240 g·L⁻¹ et 320 g·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Elle est supérieure à 320 g·L⁻¹, sans autre limite",
+          "misconceptionTag": "phys.sol.dissolution-crue-illimitee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Entre 6 g et 8 g saturent 25 mL. Un litre contient 40 fois plus : 6 × 40 = 240 et 8 × 40 = 320, donc la solubilité est comprise entre 240 et 320 g·L⁻¹ ✓. Les valeurs 6 et 8 sont des masses pour 25 mL, pas pour un litre.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Voici des solubilités à 25 °C. Classer ces électrolytes, du moins soluble au plus soluble.",
+      "options": [
+        {
+          "id": "a",
+          "text": "PbI₂ : 1,3·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "AgCl : 1,1·10⁻⁵ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "CaSO₄ : 5·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Mg(OH)₂ : 1,4·10⁻⁴ mol·L⁻¹"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On compare d'abord les puissances de dix : 10⁻⁵ < 10⁻⁴ < 10⁻³. Entre 1,3·10⁻³ et 5·10⁻³, c'est le second le plus grand. D'où AgCl, puis Mg(OH)₂, PbI₂ et CaSO₄.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "À 20 °C, une solution a une concentration C inférieure à la solubilité s de son soluté. Comment qualifie-t-on cette solution, par rapport à la saturation ?",
+      "answerKey": {
+        "text": "non saturée"
+      },
+      "acceptedAnswers": [
+        "insaturée",
+        "solution non saturée",
+        "pas saturée"
+      ],
+      "explanation": "Tant que C < s, la solution peut encore dissoudre du soluté. La saturation n'est atteinte que lorsque C est égale à s.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, la solubilité du sulfate d'argent Ag₂SO₄ est 1,6·10⁻² mol·L⁻¹ et M(Ag₂SO₄) = 312 g·mol⁻¹. Quelle est sa solubilité en g·L⁻¹ ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "On multiplie par la masse molaire : 1,6·10⁻² × 312 = 4,992, soit environ 5 g·L⁻¹ (5,0 au dixième) ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "À 20 °C, la solubilité d'un électrolyte Z est 2,0 mol·L⁻¹. Quatre tubes en contiennent. Cocher tous les tubes dont la solution est saturée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tube avec un dépôt de Z après une longue agitation"
+        },
+        {
+          "id": "b",
+          "text": "Tube limpide de concentration 1,5 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Tube limpide de concentration 2,0 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Tube limpide de concentration 0,20 mol·L⁻¹"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Un dépôt qui persiste après agitation prouve que la solution est saturée. Une solution à 2,0 mol·L⁻¹ a atteint C = s : elle est saturée, même sans dépôt ✓. À 1,5 et 0,20 mol·L⁻¹, C < s : ces solutions peuvent encore dissoudre Z.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un bécher ouvert contient 100 mL d'une solution limpide d'un sel à 3,0 mol·L⁻¹. L'eau s'évapore lentement, à température constante. La solubilité du sel est 4,0 mol·L⁻¹. Pour quel volume la solution devient-elle tout juste saturée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 mL"
+        },
+        {
+          "id": "b",
+          "text": "75 mL"
+        },
+        {
+          "id": "c",
+          "text": "100 mL",
+          "misconceptionTag": "phys.sol.saturee-prise-pour-concentree"
+        },
+        {
+          "id": "d",
+          "text": "133 mL"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La quantité de sel ne change pas : n = 3,0 × 0,100 = 0,30 mol. La solution est tout juste saturée quand C = s, soit V = 0,30 / 4,0 = 0,075 L = 75 mL ✓. Les 25 mL sont le volume d'eau évaporé, pas celui qui reste.",
+      "difficulty": 2
+    }
+  ]
+}

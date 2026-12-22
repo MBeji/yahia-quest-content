@@ -1,0 +1,171 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Autour de la loi de Coulomb",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "A porte +3,0 µC, B porte −4,0 µC et AB = 30 cm. Quelle relation lie les deux forces de l'interaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F⃗(A/B) = −(3/4)·F⃗(B/A)",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "b",
+          "text": "F⃗(A/B) = F⃗(B/A)"
+        },
+        {
+          "id": "c",
+          "text": "F⃗(A/B) = −F⃗(B/A)"
+        },
+        {
+          "id": "d",
+          "text": "F⃗(A/B) = −(4/3)·F⃗(B/A)",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux forces sont directement opposées, quelles que soient les valeurs des charges : F⃗(A/B) = −F⃗(B/A) ✓. L'égalité sans signe oublie les sens contraires ; les rapports 3/4 ou 4/3 feraient dépendre chaque force d'une seule charge.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec les mêmes charges (+3,0 µC en A, −4,0 µC en B, AB = 30 cm), quelle est la valeur commune des deux forces, en newtons ? (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 1.2,
+        "tolerance": 0.02,
+        "unit": "N"
+      },
+      "explanation": "F = 9·10⁹ × 3,0·10⁻⁶ × 4,0·10⁻⁶ / (0,30)² = 0,108 / 0,090 = 1,2 N ✓. La valeur utilise les valeurs absolues des charges.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On ajoute en C une charge de +2,0 µC, sur la droite (AB), au-delà de B, avec BC = 30 cm (donc AC = 60 cm). Les charges en A (+3,0 µC) et en B (−4,0 µC) ne bougent pas. Quelle est la force totale sur la charge en C ? (K = 9·10⁹ N·m²·C⁻²)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,95 N, dirigée vers B",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        },
+        {
+          "id": "b",
+          "text": "0,65 N, dirigée vers B"
+        },
+        {
+          "id": "c",
+          "text": "0,65 N, dirigée à l'opposé de B",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "d",
+          "text": "0,15 N, dirigée vers B",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A repousse C : 9·10⁹ × 3,0·10⁻⁶ × 2,0·10⁻⁶ / (0,60)² = 0,15 N, à l'opposé de A. B attire C : 9·10⁹ × 4,0·10⁻⁶ × 2,0·10⁻⁶ / (0,30)² = 0,80 N, vers B. Sens contraires : 0,80 − 0,15 = 0,65 N vers B ✓. La somme 0,95 ignore les sens et 0,15 vient du calcul sans carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On remplace la charge de B par une charge deux fois plus grande en valeur absolue, sans rien changer d'autre. Que deviennent les forces de l'interaction entre A et B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux forces quadruplent"
+        },
+        {
+          "id": "b",
+          "text": "Seule la force subie par A double",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "c",
+          "text": "Seule la force subie par B double",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "d",
+          "text": "Les deux forces doublent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La valeur commune K·|q(A)|·|q(B)| / AB² est proportionnelle à |q(B)| : elle double, pour la force sur A comme pour la force sur B ✓. Les deux restent directement opposées. Quadrupler supposerait que la force varie comme le carré de la charge.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux boules identiques, à 6,0 cm l'une de l'autre, portent chacune un excès de 1,25·10¹⁰ électrons. Quelle est la valeur de la force répulsive, en micronewtons (µN) ? (e = 1,6·10⁻¹⁹ C, K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "µN"
+      },
+      "explanation": "Chaque charge vaut n·e = 1,25·10¹⁰ × 1,6·10⁻¹⁹ = 2,0·10⁻⁹ C. F = 9·10⁹ × (2,0·10⁻⁹)² / (0,060)² = 3,6·10⁻⁸ / 3,6·10⁻³ = 1,0·10⁻⁵ N, soit 10 µN ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Une charge q est au point C. F désigne la valeur de la force qu'exercerait sur elle une charge q seule à la distance d. Associe chaque disposition à la force totale.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "C au milieu de [AB] ; A : +q, B : +q ; CA = CB = d"
+        },
+        {
+          "id": "l2",
+          "text": "C au milieu de [AB] ; A : +q, B : −q ; CA = CB = d"
+        },
+        {
+          "id": "l3",
+          "text": "C au milieu de [AB] ; A : +3q, B : −q ; CA = CB = d"
+        },
+        {
+          "id": "l4",
+          "text": "Angle ACB droit ; A : +q, B : +q ; CA = CB = d"
+        },
+        {
+          "id": "r1",
+          "text": "Force nulle"
+        },
+        {
+          "id": "r2",
+          "text": "2F"
+        },
+        {
+          "id": "r3",
+          "text": "4F"
+        },
+        {
+          "id": "r4",
+          "text": "√2·F"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Charges égales de même signe au milieu : forces opposées, somme nulle. Signes contraires : les deux forces ont le même sens, F + F = 2F. Avec +3q et −q : 3F + F = 4F, même sens. Angle droit : √(F² + F²) = √2·F.",
+      "difficulty": 2
+    }
+  ]
+}
