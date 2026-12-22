@@ -127,3 +127,33 @@ contre la liste du dossier.
 | D16 | DS3 | ordinaire | 2024 | lycée Carthage Byrsa | 4 | `86373ecfa9cfb2af…` |
 | D17 | DS3 | pilote | 2023 | lycées pilotes de l'Ariana et « LPK » (commun ; corrigé joint, tiers) | 15 | `ee1b23d72563338f…` |
 | D18 | révision | pilote | — | « LPTn », sujet de révision (corrigé joint, tiers) | 8 | `5aecad2efd2fb51c…` |
+
+### Carte et production, vague 2 — 2026-12-19
+
+- **Lecture** : 34 exercices, une ligne anonyme chacun (une ligne trop longue raccourcie, puis
+  0 fautive au contrôle des lignes) ; transcriptions intégrales gardées hors git. Lisibilité
+  partielle sur quatre documents (une question coupée au scan, symboles perdus par la couche
+  texte, corrigés manuscrits partiels) : sans effet sur les lignes, qui ne décrivent que les
+  énoncés.
+- **Plan** : 34 signatures, toutes neuves face aux 112 missions déjà publiées → 34 missions
+  `m036`–`m069`, dans 16 chapitres (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 12, 13, 16, 17, 18,
+  19). Les chapitres 01, 02 et 05, sans mission de devoir jusque-là, en reçoivent.
+- **Écriture** : neuf auteurs en salle blanche, sans accès aux devoirs ni aux lignes brutes ;
+  249 questions après reprise, étages d2 à d4 ; quelques étiquettes d'erreur posées là où le
+  registre nomme exactement l'erreur, les autres options muettes (manques relevés dans les
+  rapports d'auteurs).
+- **Contrôle local** : 32 textes partageaient une formule d'énoncé standard de 8 mots (formule de
+  repère ou d'orientation du plan, présentation d'une fonction, énoncé d'une similitude ou d'un
+  domaine d'aire), jamais une donnée ; reformulés. Résultat final : 0 plage ≥ 8 mots, 0 exercice
+  source dont trois données soient reprises.
+- **Audit** (trois auditeurs indépendants, re-résolution à l'aveugle) : 0 clé fausse, 0 figure
+  fausse sur 256 questions. Reprises faites : une quarantaine d’options en « vote terme à terme » remplacées par
+  un plan 2×2 ; options éliminables à vue (aire négative, encadrement vide, prémisse niée,
+  réunion ou intersection d'autres options) remplacées ; fuites d'une clé par l'explication
+  d'une autre question retirées ; doublons de chaîne supprimés (10/19, 17/24, 16/15) ou
+  réorientés (08/25 sur une autre suite d'intégrales, 02/09 q5 face à une annale) ; une mission
+  ramenée de 12 à 8 questions (10/18) ; une notion du chapitre 05 admise dans l'énoncé (03/09) ;
+  un critère non enseigné remplacé par le seuil du cours (19/10) ; contre-vérification ciblée
+  des questions reprises.
+- **Suite** : la vague 2 apporte encore 100 % de signatures neuves ; les séries thématiques du
+  dossier (analyse, arithmétique, complexes, suites…) restent à exploiter, sur demande.

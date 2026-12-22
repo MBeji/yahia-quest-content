@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : récurrence double sur des lancers consécutifs, suites géométriques et somme",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. On note R une réussite et É un échec. Quelles suites de trois premiers lancers réalisent l'événement « elle s'arrête exactement au troisième lancer » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la seule suite É R R"
+        },
+        {
+          "id": "b",
+          "text": "la seule suite R R É"
+        },
+        {
+          "id": "c",
+          "text": "les suites R É R et R R R"
+        },
+        {
+          "id": "d",
+          "text": "la seule suite R R R"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Elle s'arrête au troisième lancer si les lancers 2 et 3 sont réussis et si elle ne s'est pas arrêtée avant, c'est-à-dire si les lancers 1 et 2 ne sont pas tous deux réussis : le premier lancer est donc un échec, et seule la suite É R R convient ✓. Le piège classique est de ne regarder que les deux derniers lancers : avec R R R, elle s'est déjà arrêtée au deuxième lancer et ne lance jamais le troisième. R É R contient deux réussites, mais elles ne sont pas consécutives, et il n'est pas nécessaire de réussir trois lancers : R R R n'atteint même jamais le troisième lancer. Quant à R R É, les deux réussites consécutives tombent aux lancers 1 et 2 : elle s'arrête au deuxième lancer, et le troisième n'a pas lieu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. Quelle est la valeur de a₄ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/81"
+        },
+        {
+          "id": "b",
+          "text": "4/27"
+        },
+        {
+          "id": "c",
+          "text": "20/81"
+        },
+        {
+          "id": "d",
+          "text": "4/9"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Elle s'arrête au quatrième lancer si les lancers 3 et 4 sont réussis, si le lancer 2 est un échec (sinon elle se serait arrêtée au troisième), le premier lancer étant quelconque. La probabilité vaut donc 1 × (1/3) × (2/3) × (2/3) = 4/27 ✓. Contrôle en distinguant le premier lancer : É É R R donne (1/3)²(2/3)² = 4/81 et R É R R donne (2/3)(1/3)(2/3)² = 8/81, soit 12/81 = 4/27 ✓. Le piège classique est de mal distinguer les issues selon le premier lancer : garder la seule suite É É R R donne 4/81, et exclure seulement R R au début laisse passer É R R R, déjà arrêtée au troisième lancer (on trouve 20/81).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. Quelle est la probabilité qu'elle effectue au moins quatre lancers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7/27"
+        },
+        {
+          "id": "b",
+          "text": "11/27"
+        },
+        {
+          "id": "c",
+          "text": "5/9"
+        },
+        {
+          "id": "d",
+          "text": "16/27"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Elle effectue au moins quatre lancers exactement lorsque ses trois premiers lancers ne contiennent pas deux réussites consécutives. Les suites qui conviennent sont É É É (1/27), É É R, É R É, R É É (2/27 chacune) et R É R (4/27), soit 1/27 + 6/27 + 4/27 = 11/27 ✓. Le piège classique est de ne retirer que l'arrêt au deuxième lancer (1 − 4/9 = 5/9), en oubliant qu'elle peut aussi s'arrêter au troisième. Répondre 16/27 donne la probabilité de l'événement contraire, « au plus trois lancers », et un décalage d'indice dans les arrêts retirés donne 7/27.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. En distinguant l'issue des premiers lancers, quelle relation vérifie la suite (aₙ) pour tout n ≥ 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aₙ₊₂ = (1/3)aₙ₊₁ + (2/9)aₙ"
+        },
+        {
+          "id": "b",
+          "text": "aₙ₊₂ = (2/9)aₙ₊₁ + (1/3)aₙ"
+        },
+        {
+          "id": "c",
+          "text": "aₙ₊₂ = (1/3)aₙ₊₁ + (2/3)aₙ"
+        },
+        {
+          "id": "d",
+          "text": "aₙ₊₂ = (2/3)aₙ₊₁ + (1/3)aₙ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On distingue le début de la série. Premier lancer manqué (probabilité 1/3) : tout recommence, et il reste à s'arrêter exactement au (n + 1)-ième des lancers suivants, d'où (1/3)aₙ₊₁. Premier lancer réussi : le second doit être manqué, sinon elle s'arrête au deuxième lancer alors que n + 2 ≥ 3 ; ce début R É a la probabilité (2/3)(1/3) = 2/9, puis tout recommence avec n lancers restants, d'où (2/9)aₙ. Donc aₙ₊₂ = (1/3)aₙ₊₁ + (2/9)aₙ ✓. Le piège classique est d'oublier, après une première réussite, que le deuxième lancer doit être un échec (on écrit (2/3)aₙ au lieu de (2/9)aₙ), ou d'associer chaque début au mauvais décalage d'indice.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. On admet que, pour tout n ≥ 1, aₙ₊₂ = (1/3)aₙ₊₁ + (2/9)aₙ, avec a₁ = 0 et a₂ = 4/9. On pose, pour n ≥ 1, vₙ = aₙ₊₁ + (1/3)aₙ. Que peut-on dire de la suite (vₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "géométrique de raison 2/3, de premier terme v₁ = 4/9"
+        },
+        {
+          "id": "b",
+          "text": "géométrique de raison 2/3, de premier terme v₁ = 8/27"
+        },
+        {
+          "id": "c",
+          "text": "géométrique de raison 1/3, de premier terme v₁ = 4/9"
+        },
+        {
+          "id": "d",
+          "text": "géométrique de raison 1/3, de premier terme v₁ = 8/27"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "vₙ₊₁ = aₙ₊₂ + (1/3)aₙ₊₁ = (1/3)aₙ₊₁ + (2/9)aₙ + (1/3)aₙ₊₁ = (2/3)aₙ₊₁ + (2/9)aₙ = (2/3)(aₙ₊₁ + (1/3)aₙ) = (2/3)vₙ ✓. La suite (vₙ) est donc géométrique de raison 2/3, et v₁ = a₂ + (1/3)a₁ = 4/9 + 0 = 4/9 ✓. Le piège classique est de lire la raison sur la relation de départ (le coefficient 1/3 de aₙ₊₁) au lieu de factoriser, ou de décaler l'indice du premier terme (a₃ + (1/3)a₂ = 8/27 est v₂).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. On admet que, pour tout n ≥ 1, aₙ₊₁ + (1/3)aₙ = (4/9)(2/3)^(n−1) et aₙ₊₁ − (2/3)aₙ = (4/9)(−1/3)^(n−1). Quelle est l'expression de aₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aₙ = (4/9)[(2/3)^(n−1) − (−1/3)^(n−1)]"
+        },
+        {
+          "id": "b",
+          "text": "aₙ = (4/9)[(2/3)ⁿ + (−1/3)ⁿ]"
+        },
+        {
+          "id": "c",
+          "text": "aₙ = (4/3)[(2/3)ⁿ − (−1/3)ⁿ]"
+        },
+        {
+          "id": "d",
+          "text": "aₙ = (4/3)[(2/3)^(n−1) + (−1/3)^(n−1)]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On soustrait membre à membre : (aₙ₊₁ + (1/3)aₙ) − (aₙ₊₁ − (2/3)aₙ) = (1/3 + 2/3)aₙ = aₙ. Donc aₙ = (4/9)[(2/3)^(n−1) − (−1/3)^(n−1)] ✓. Contrôle : n = 1 donne (4/9)(1 − 1) = 0 = a₁ ✓ et n = 2 donne (4/9)(2/3 + 1/3) = 4/9 = a₂ ✓. Le piège classique combine trois erreurs : additionner les seconds membres au lieu de les soustraire (signe + entre les deux puissances), ne garder que le coefficient 1/3 de aₙ (facteur 4/3 au lieu de 4/9), ou décaler les exposants en n au lieu de n − 1. Chacune des trois autres expressions en commet deux, et le contrôle a₁ = 0 les écarte toutes : elles donnent a₁ = 4/27, 4/3 et 8/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une basketteuse s'entraîne aux lancers francs : chaque lancer est réussi avec la probabilité 2/3, indépendamment des autres, et elle s'arrête dès qu'elle a réussi deux lancers consécutifs. Pour n ≥ 1, aₙ est la probabilité qu'elle s'arrête exactement à l'issue du n-ième lancer. On admet que, pour tout n ≥ 1, aₙ = (4/9)[(2/3)^(n−1) − (−1/3)^(n−1)]. On pose Sₙ = a₁ + a₂ + … + aₙ. Quelle est la limite de Sₙ quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "4/3"
+        },
+        {
+          "id": "c",
+          "text": "5/3"
+        },
+        {
+          "id": "d",
+          "text": "9/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On somme deux suites géométriques : Sₙ = (4/9)[(1 − (2/3)ⁿ)/(1 − 2/3) − (1 − (−1/3)ⁿ)/(1 + 1/3)] = (4/9)[3(1 − (2/3)ⁿ) − (3/4)(1 − (−1/3)ⁿ)]. Comme |2/3| < 1 et |−1/3| < 1, (2/3)ⁿ et (−1/3)ⁿ tendent vers 0, donc Sₙ tend vers (4/9)(3 − 3/4) = (4/9)(9/4) = 1 ✓ : elle finit par s'arrêter avec la probabilité 1. Le piège classique est d'oublier la seconde suite (on trouve 4/3), de l'ajouter au lieu de la retrancher (5/3), ou d'oublier le facteur 4/9 (on trouve 3 − 3/4 = 9/4, une probabilité supérieure à 1).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une joueuse lance jusqu'à réussir deux lancers consécutifs ; on admet que la probabilité aₙ qu'elle s'arrête exactement au n-ième lancer vaut aₙ = (4/9)[(2/3)^(n−1) − (−1/3)^(n−1)] pour tout n ≥ 1. La probabilité qu'elle s'arrête à un lancer de rang pair est la limite, quand k tend vers +∞, de a₂ + a₄ + … + a₂ₖ. Que vaut-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/10"
+        },
+        {
+          "id": "b",
+          "text": "11/30"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "7/10"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour n = 2k, aₙ = (4/9)[(2/3)^(2k−1) + (1/3)^(2k−1)], car (−1/3)^(2k−1) = −(1/3)^(2k−1). Chacune est une suite géométrique de raison (2/3)² = 4/9 ou (1/3)² = 1/9, de premiers termes 2/3 et 1/3 : les sommes tendent vers (2/3)/(1 − 4/9) = 6/5 et (1/3)/(1 − 1/9) = 3/8. La limite vaut (4/9)(6/5 + 3/8) = (4/9)(63/40) = 7/10 ✓. Le piège classique est de se tromper de signe sur (−1/3)^(2k−1), dont l'exposant est impair (on trouve (4/9)(6/5 − 3/8) = 11/30), ou de décaler les exposants en 2k au lieu de 2k − 1 (on trouve 3/10). Répondre 1/2 suppose à tort que les rangs pairs et impairs se valent.",
+      "difficulty": 3
+    }
+  ]
+}

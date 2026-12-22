@@ -1,0 +1,204 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : suite homographique, écart géométrique au point fixe, somme des écarts et suites adjacentes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3), avec uₙ ≥ 0. Quelle est, pour tout n, l'expression de uₙ₊₁ − 2 en fonction de uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ − 2)/(uₙ + 3)"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ + 10)/(uₙ + 3)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "c",
+          "text": "(3uₙ + 2)/(uₙ + 3)"
+        },
+        {
+          "id": "d",
+          "text": "(2 − uₙ)/(uₙ + 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On réduit au même dénominateur : uₙ₊₁ − 2 = (3uₙ + 4)/(uₙ + 3) − 2(uₙ + 3)/(uₙ + 3) = (3uₙ + 4 − 2uₙ − 6)/(uₙ + 3) = (uₙ − 2)/(uₙ + 3) ✓. Le piège classique : n'appliquer le signe moins qu'au premier terme de 2uₙ + 6 (le numérateur devient uₙ + 10), retrancher 2 au seul numérateur sans réduire au même dénominateur, ou intervertir l'ordre de la soustraction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On admet que 0 ≤ uₙ < 2 pour tout n. Quelle étude du signe de uₙ₊₁ − uₙ est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = (uₙ² − 4)/(uₙ + 3) < 0 : la suite est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (4 − uₙ)/(uₙ + 3) > 0 : la suite est croissante"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = (4 − uₙ²)/(uₙ + 3) > 0 : la suite est croissante"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = (4 − uₙ²)/(uₙ + 3) < 0 : la suite est décroissante"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ − uₙ = (3uₙ + 4 − uₙ(uₙ + 3))/(uₙ + 3) = (4 − uₙ²)/(uₙ + 3) = (2 − uₙ)(2 + uₙ)/(uₙ + 3). Avec 0 ≤ uₙ < 2, les trois facteurs sont strictement positifs : uₙ₊₁ − uₙ > 0, la suite (uₙ) est croissante ✓. Le piège classique : inverser l'ordre de la soustraction (le numérateur devient uₙ² − 4), oublier le carré en développant uₙ(uₙ + 3), ou mal juger le signe de 4 − uₙ² quand 0 ≤ uₙ < 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On admet que (uₙ) est croissante et que 0 ≤ uₙ < 2 pour tout n. Quelle conclusion est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante et majorée, (uₙ) converge vers un réel ℓ tel que 0 ≤ ℓ < 2"
+        },
+        {
+          "id": "b",
+          "text": "Majorée par 2, (uₙ) converge, et sa limite est forcément ce majorant 2"
+        },
+        {
+          "id": "c",
+          "text": "Croissante et majorée, (uₙ) converge vers ℓ, et ℓ² = 4 : ℓ = 2 ou ℓ = −2",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "d",
+          "text": "Croissante et majorée, (uₙ) converge vers ℓ ≥ 0, et ℓ² = 4 : ℓ = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(uₙ) est croissante et majorée par 2 : elle converge vers un réel ℓ, et le passage à la limite dans 0 ≤ uₙ < 2 donne 0 ≤ ℓ ≤ 2. La fonction x ↦ (3x + 4)/(x + 3) est continue en ℓ, donc ℓ = (3ℓ + 4)/(ℓ + 3), soit ℓ² + 3ℓ = 3ℓ + 4, c'est-à-dire ℓ² = 4 ; comme ℓ ≥ 0, ℓ = 2 ✓. Le piège classique : conclure à la convergence avec la seule majoration (sans la monotonie, rien ne garantit une limite, et un majorant n'est pas forcément la limite) ; garder l'inégalité stricte à la limite ; ou garder la valeur −2, exclue puisque tous les termes sont positifs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On pose aₙ = (2 − u₀) + (2 − u₁) + … + (2 − uₙ) et bₙ = aₙ + (2 − uₙ)/2. Que vaut b₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "116/39"
+        },
+        {
+          "id": "b",
+          "text": "113/39"
+        },
+        {
+          "id": "c",
+          "text": "35/39"
+        },
+        {
+          "id": "d",
+          "text": "75/39"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u₁ = 4/3 et u₂ = (4 + 4)/(4/3 + 3) = 8/(13/3) = 24/13. Donc a₂ = 2 + 2/3 + 2/13 = (78 + 26 + 6)/39 = 110/39, puis b₂ = 110/39 + (2/13)/2 = 110/39 + 3/39 = 113/39 ✓. Le piège classique : oublier de diviser 2 − u₂ par 2 (on ajoute 6/39), oublier le premier écart 2 − u₀ = 2 dans la somme, ou partir de u₂ au lieu de la somme a₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On admet que 0 ≤ uₙ < 2 et que 2 − uₙ₊₁ = (2 − uₙ)/(uₙ + 3) pour tout n. Quel encadrement de 2 − uₙ en découle, pour tout n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 < 2 − uₙ ≤ 2/5ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "0 < 2 − uₙ ≤ 2/3^(n+1)"
+        },
+        {
+          "id": "c",
+          "text": "0 < 2 − uₙ ≤ 2/5^(n+1)"
+        },
+        {
+          "id": "d",
+          "text": "0 < 2 − uₙ ≤ 2/3ⁿ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Comme uₙ ≥ 0, on a uₙ + 3 ≥ 3, donc 0 < 2 − uₙ₊₁ ≤ (2 − uₙ)/3 : d'un rang au suivant, l'écart à 2 est au moins divisé par 3. Avec 2 − u₀ = 2, une récurrence donne 0 < 2 − uₙ ≤ 2 × (1/3)ⁿ = 2/3ⁿ ✓ (contrôle : 2 − u₁ = 2/3). Le piège classique : minorer uₙ + 3 par 5 comme si uₙ valait déjà 2, alors que uₙ < 2 ; décaler l'exposant d'un rang (l'inégalité tombe dès n = 0, puisque 2 − u₀ = 2) ; ou cumuler les deux erreurs, minoration par 5 et décalage.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On admet que 0 < 2 − uₖ ≤ 2/3ᵏ pour tout entier k, et l'on pose Sₙ = (2 − u₀) + (2 − u₁) + … + (2 − uₙ). Que peut-on affirmer de la suite (Sₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante et majorée par 3, elle converge vers une limite L ≤ 3"
+        },
+        {
+          "id": "b",
+          "text": "Majorée par 3, elle converge, et sa limite est alors ce majorant 3"
+        },
+        {
+          "id": "c",
+          "text": "Croissante, elle n'est pas majorée et tend donc vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "Elle converge vers 0, puisque le terme 2 − uₙ tend vers 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque terme ajouté 2 − uₙ₊₁ est strictement positif : (Sₙ) est croissante. Par l'encadrement admis et la somme géométrique, Sₙ ≤ 2(1 + 1/3 + … + 1/3ⁿ) = 3(1 − (1/3)^(n+1)) < 3 : (Sₙ) est majorée par 3. Croissante et majorée, elle converge vers une limite L ≤ 3 ✓. Le piège classique : conclure à la convergence avec la seule majoration, ou à la divergence avec la seule croissance — il faut les deux ; ou confondre la limite du terme ajouté, qui tend vers 0, avec celle de la somme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On admet que 0 < 2 − uₙ₊₁ ≤ (2 − uₙ)/3 pour tout n. On pose aₙ = (2 − u₀) + (2 − u₁) + … + (2 − uₙ) et bₙ = aₙ + (2 − uₙ)/2. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "bₙ − aₙ tend vers 0, ce qui suffit pour que (aₙ) et (bₙ) soient adjacentes"
+        },
+        {
+          "id": "b",
+          "text": "(bₙ) croît comme (aₙ), donc les deux suites ne peuvent pas être adjacentes"
+        },
+        {
+          "id": "c",
+          "text": "(bₙ) décroît et bₙ − aₙ tend vers 0 : les deux suites sont adjacentes"
+        },
+        {
+          "id": "d",
+          "text": "(bₙ) croît, et bₙ − aₙ tend vers 1 : les deux suites ne sont pas adjacentes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "bₙ₊₁ − bₙ = (2 − uₙ₊₁) + (2 − uₙ₊₁)/2 − (2 − uₙ)/2 = (3/2)(2 − uₙ₊₁) − (1/2)(2 − uₙ) ≤ (3/2) × (2 − uₙ)/3 − (1/2)(2 − uₙ) = 0 : (bₙ) est décroissante. (aₙ) est croissante, car on lui ajoute des termes positifs, et aₙ ≤ bₙ. Enfin bₙ − aₙ = (2 − uₙ)/2 : l'écart 2 − uₙ est positif et au moins divisé par 3 à chaque rang, il tend vers 0. Les deux suites sont adjacentes ✓. Le piège classique : déclarer deux suites adjacentes sur le seul écart qui tend vers 0, sans établir les sens de variation ; ou croire (bₙ) croissante parce qu'elle contient la somme croissante (aₙ), en oubliant le terme (2 − uₙ)/2 qui diminue ; ou calculer la limite de bₙ − aₙ = (2 − uₙ)/2 en faisant tendre uₙ vers 0 au lieu de 2, ce qui donne 1 (erreur qui, jointe à la croissance supposée de (bₙ), mène à la dernière affirmation).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite (uₙ) est définie par u₀ = 0 et, pour tout n ≥ 0, uₙ₊₁ = (3uₙ + 4)/(uₙ + 3). On note L la limite de la suite Sₙ = (2 − u₀) + (2 − u₁) + … + (2 − uₙ), et l'on pose Tₙ = u₀ + u₁ + … + uₙ. Quelle est la limite de Tₙ − 2n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L − 2"
+        },
+        {
+          "id": "b",
+          "text": "2 − L"
+        },
+        {
+          "id": "c",
+          "text": "−L"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque terme s'écrit uₖ = 2 − (2 − uₖ), et la somme Tₙ compte n + 1 termes (de k = 0 à k = n) : Tₙ = 2(n + 1) − Sₙ. Donc Tₙ − 2n = 2 − Sₙ, qui tend vers 2 − L ✓. Le piège classique : compter n termes au lieu de n + 1 (on trouve −L), inverser le signe de la différence, ou croire que Tₙ − 2n tend vers 0 parce que Tₙ « se comporte comme » 2n — deux suites de même ordre de grandeur peuvent garder un écart non nul.",
+      "difficulty": 3
+    }
+  ]
+}
