@@ -1,0 +1,117 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : enquêtes gazeuses",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On vide d'air un récipient rigide de 250 mL, puis on y injecte 0,80 g d'un gaz. À 27 °C, un manomètre relatif y indique 1,0 bar, l'air extérieur étant à 1,0 bar. Quelle est la masse molaire du gaz, en g·mol⁻¹, à l'unité ? (T = θ + 273 ; R = 8,31)",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0.5,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "La pression réelle est 1,0 + 1,0 = 2,0 bar, soit 2,0 × 10⁵ Pa. n = 2,0 × 10⁵ × 250 × 10⁻⁶ / (8,31 × 300) ≈ 0,0201 mol, puis M = 0,80 / 0,0201 ≈ 40 g·mol⁻¹, celle de l'argon. Prendre 1,0 bar pour la pression du gaz donnerait 80.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "0,50 g de craie impure (CaCO₃, M = 100 g·mol⁻¹) réagit avec un excès d'acide : tout le CO₂, soit 96 mL à 1,0 × 10⁵ Pa et 300 K, est recueilli. Quel est le pourcentage en masse de CaCO₃ ? (R = 8,31)",
+      "options": [
+        {
+          "id": "a",
+          "text": "80 %"
+        },
+        {
+          "id": "b",
+          "text": "77 %"
+        },
+        {
+          "id": "c",
+          "text": "39 %"
+        },
+        {
+          "id": "d",
+          "text": "34 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(CO₂) = 1,0 × 10⁵ × 96 × 10⁻⁶ / (8,31 × 300) ≈ 3,85 × 10⁻³ mol, égale à n(CaCO₃). m = 0,385 g, soit 77 % de 0,50 g. La valeur 24,0 L·mol⁻¹, celle de 20 °C sous 1,013 × 10⁵ Pa, ne vaut pas ici : elle donne 80 %. 39 % oublie de diviser par 0,50 g ; 34 % emploie la masse molaire du CO₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux ballons identiques reliés par un tube très fin contiennent un gaz à 300 K sous 1,00 × 10⁵ Pa. On porte l'un à 400 K, l'autre reste à 300 K. Quelle est la pression commune finale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,00 × 10⁵ Pa",
+          "misconceptionTag": "phys.gaz.grandeur-constante-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "1,14 × 10⁵ Pa"
+        },
+        {
+          "id": "c",
+          "text": "1,17 × 10⁵ Pa"
+        },
+        {
+          "id": "d",
+          "text": "1,33 × 10⁵ Pa",
+          "misconceptionTag": "phys.gaz.grandeur-constante-mal-identifiee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La quantité totale est conservée : 2 × P₀ / 300 = P / 400 + P / 300, d'où P ≈ 1,14 × 10⁵ Pa. Prendre la moyenne des températures ou chauffer les deux ballons fausse le résultat.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bouteille d'hélium de 20 L est à 9,0 × 10⁵ Pa. On gonfle des ballons de 5,0 L à 1,1 × 10⁵ Pa, à la même température, tant que la bouteille peut pousser le gaz. Combien de ballons entièrement gonflés obtient-on ?",
+      "answerKey": {
+        "value": 28,
+        "tolerance": 0,
+        "unit": "ballons"
+      },
+      "explanation": "La bouteille garde du gaz à 1,1 × 10⁵ Pa : seuls (9,0 − 1,1) × 20 / 1,1 ≈ 144 L sortent à la pression des ballons, soit 28 ballons entiers.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un récipient rigide à 300 K contient des quantités égales de H₂ et de O₂ sous 2,0 × 10⁵ Pa. Après étincelle (2 H₂ + O₂ → 2 H₂O) et retour à 300 K, l'eau est liquide, sa vapeur négligée. Quelle est la pression ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 Pa"
+        },
+        {
+          "id": "b",
+          "text": "5,0 × 10⁴ Pa"
+        },
+        {
+          "id": "c",
+          "text": "1,0 × 10⁵ Pa"
+        },
+        {
+          "id": "d",
+          "text": "1,5 × 10⁵ Pa"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec x mol de chacun, tout H₂ disparaît et consomme x/2 mol de O₂ ; il reste x/2 mol de gaz sur 2x. La pression est divisée par 4, soit 5,0 × 10⁴ Pa. L'eau liquide n'occupe pas le volume gazeux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À température constante, on réduit le volume d'un gaz de 20 mL et sa pression augmente de 25 %. Quel était le volume initial, en mL ?",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "P × V = 1,25 × P × (V − 20), donc V = 1,25 V − 25, d'où V = 100 mL.",
+      "difficulty": 3
+    }
+  ]
+}
