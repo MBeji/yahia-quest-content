@@ -7,55 +7,55 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "L'attelage d'une remorque de 800 kg supporte une traction de 2 000 N au plus. Les résistances à l'avancement de la remorque valent 400 N. Quelle accélération maximale le véhicule peut-il prendre sur route horizontale sans rompre l'attelage ?",
+      "prompt": "Une remorque de 800 kg, sans freins, est attelée à une voiture qui roule à 20 m/s sur une route droite horizontale. L'attelage supporte une force de 2 000 N au plus, en traction comme en poussée ; les résistances à l'avancement de la remorque valent 400 N. Sur quelle distance minimale la voiture peut-elle s'arrêter sans rompre l'attelage ?",
       "options": [
         {
           "id": "a",
-          "text": "0,50 m/s²"
+          "text": "67 m"
         },
         {
           "id": "b",
-          "text": "2,0 m/s²"
-        },
-        {
-          "id": "c",
-          "text": "2,5 m/s²",
+          "text": "80 m",
           "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         },
         {
+          "id": "c",
+          "text": "100 m"
+        },
+        {
           "id": "d",
-          "text": "3,0 m/s²"
+          "text": "133 m"
         }
       ],
-      "correctOption": "b",
-      "explanation": "La remorque seule : T − 400 = 800 a, avec T au plus égale à 2 000 N, donc a = 1 600/800 = 2,0 m/s². Avec 2,5 on oublie les résistances, avec 3,0 on les ajoute à la traction, avec 0,50 on ne garde que les résistances.",
-      "difficulty": 2
+      "correctOption": "a",
+      "explanation": "Au freinage, l'attelage retient la remorque vers l'arrière, et les résistances aussi : 2 000 + 400 = 800 a, donc une décélération de 3,0 m/s² au plus. La distance vaut 20²/(2 × 3,0) ≈ 67 m. Avec 80 m on oublie les résistances, avec 100 m on les retranche, avec 133 m on oublie le facteur 2 de v² = 2 a d.",
+      "difficulty": 3
     },
     {
-      "prompt": "Un tracteur de 2 000 kg tire deux remorques de 500 kg chacune sur route droite. La force motrice vaut 4 500 N, les résistances sur tout le convoi 900 N, et le premier attelage transmet 1 500 N aux remorques. Quelle est l'accélération du convoi ?",
+      "prompt": "Une locomotive de 40 tonnes exerce une force motrice de 40 000 N sur une voie droite horizontale ; les résistances sur elle valent 2 000 N. Chaque wagon a une masse de 20 tonnes et subit 1 000 N de résistances. Combien de wagons peut-elle tirer au plus pour que l'accélération au démarrage atteigne au moins 0,20 m/s² ?",
       "options": [
         {
           "id": "a",
-          "text": "0,70 m/s²",
-          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+          "text": "6"
         },
         {
           "id": "b",
-          "text": "1,2 m/s²"
+          "text": "7",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         },
         {
           "id": "c",
-          "text": "1,5 m/s²",
+          "text": "8",
           "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         },
         {
           "id": "d",
-          "text": "1,8 m/s²"
+          "text": "10"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Pour le convoi entier, la traction de l'attelage est intérieure : (4 500 − 900) = 3 000 a, donc a = 1,2 m/s². Avec 0,70 on a retranché les 1 500 N, avec 1,5 oublié les résistances, avec 1,8 gardé la masse du tracteur seul.",
-      "difficulty": 2
+      "correctOption": "a",
+      "explanation": "Pour le convoi de n wagons, les forces d'attelage sont intérieures : 40 000 − 2 000 − 1 000 n = (40 000 + 20 000 n) × 0,20, soit 30 000 = 5 000 n et n = 6. Avec 7 on oublie les résistances des wagons (n = 7,5), avec 8 toutes les résistances, avec 10 les résistances et la masse de la locomotive.",
+      "difficulty": 3
     },
     {
       "prompt": "Une personne de 60 kg se tient à l'arrière d'un chariot de 90 kg, immobile, qui roule sans frottement. Elle marche vers l'avant et parcourt 3,0 m par rapport au chariot. De combien le chariot recule-t-il par rapport au sol ?",
@@ -114,21 +114,21 @@
         },
         {
           "id": "b",
-          "text": "0,15 m/s²",
+          "text": "0,150 m/s²",
           "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
         },
         {
           "id": "c",
-          "text": "0,43 m/s²",
+          "text": "0,433 m/s²",
           "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         },
         {
           "id": "d",
-          "text": "0,50 m/s²"
+          "text": "0,500 m/s²"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les composantes transversales se compensent. Le long de la route : 2 × 500 × 0,866 = 866 N, puis 866 − 700 = 166 N et a = 166/2 000 ≈ 0,083 m/s². Avec 0,15 on a gardé les 500 N entiers, avec 0,43 oublié la résistance, avec 0,50 les deux à la fois.",
+      "explanation": "Les composantes transversales se compensent. Le long de la route : 2 × 500 × 0,866 = 866 N, puis 866 − 700 = 166 N et a = 166/2 000 ≈ 0,083 m/s². Avec 0,150 on a gardé les 500 N entiers, avec 0,433 oublié la résistance, avec 0,500 les deux à la fois.",
       "difficulty": 3
     },
     {

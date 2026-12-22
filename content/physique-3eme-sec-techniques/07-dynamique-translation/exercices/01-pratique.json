@@ -77,17 +77,18 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La main n'agit plus après le lâcher : seul le poids s'exerce, d'où une accélération g vers le bas pendant que la balle monte. La force du lancer ne se conserve pas avec la balle.",
+      "explanation": "La main n'agit plus après le lâcher : seul le poids s'exerce, d'où une accélération g vers le bas pendant que la balle monte. La force du lancer ne se conserve pas avec la balle. Sans aucune force, la balle garderait sa vitesse au lieu de ralentir.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Une bille de 150 g tombe dans l'air ; on mesure une accélération verticale de 9,2 m/s² vers le bas (g = 9,8 m/s²). Quelle est la valeur de la force que l'air exerce sur elle, vers le haut, en N, arrondie au centième ?",
+      "prompt": "Une bille de 150 g est lâchée sans vitesse dans l'air. Sur les premiers instants, son accélération est à peu près constante : elle atteint 4,6 m/s en 0,50 s (g = 9,8 m/s²). Quelle est la valeur de la force que l'air exerce sur elle, supposée constante et dirigée vers le haut, en N, arrondie au centième ?",
       "answerKey": {
         "value": 0.09,
-        "unit": "N"
+        "unit": "N",
+        "tolerance": 0.005
       },
-      "explanation": "Sur l'axe vers le bas : m g − F = m a, donc F = m (g − a) = 0,150 × (9,8 − 9,2) = 0,09 N. La masse se met en kilogrammes.",
+      "explanation": "a = 4,6/0,50 = 9,2 m/s². Sur l'axe vers le bas : m g − F = m a, donc F = 0,150 × (9,8 − 9,2) = 0,09 N. La masse se met en kilogrammes.",
       "difficulty": 2
     },
     {
@@ -95,7 +96,8 @@
       "prompt": "Un portail coulissant de 180 kg, immobile, est poussé par un moteur avec une force horizontale de 150 N. Les frottements équivalent à une force de 60 N. Quelle vitesse a le portail au bout de 4,0 s, en m/s ?",
       "answerKey": {
         "value": 2,
-        "unit": "m/s"
+        "unit": "m/s",
+        "tolerance": 0.02
       },
       "explanation": "a = (150 − 60)/180 = 0,50 m/s². Départ du repos : v = a t = 0,50 × 4,0 = 2 m/s.",
       "difficulty": 2

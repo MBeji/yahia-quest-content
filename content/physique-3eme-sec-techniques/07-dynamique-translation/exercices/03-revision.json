@@ -23,11 +23,11 @@
         },
         {
           "id": "d",
-          "text": "Un électron à 90 % de la célérité de la lumière"
+          "text": "Un électron accéléré à 2,7.10⁸ m/s"
         }
       ],
       "correctOption": "d",
-      "explanation": "La mécanique newtonienne vaut tant que les vitesses sont petites devant celle de la lumière, 3.10⁸ m/s. Seul l'électron à 90 % de cette célérité sort de ce domaine.",
+      "explanation": "La mécanique newtonienne vaut tant que les vitesses sont petites devant celle de la lumière, 3.10⁸ m/s. Seul l'électron, à 90 % de cette célérité, sort de ce domaine.",
       "difficulty": 1
     },
     {
@@ -126,29 +126,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un parachutiste de 90 kg, équipement compris, descend verticalement. Juste après l'ouverture, l'air exerce sur l'ensemble une force de 1 500 N vers le haut (g = 9,8 m/s²). Quelle est alors son accélération ?",
+      "prompt": "Un parachutiste descend verticalement à vitesse constante. Il ouvre son parachute : la force que l'air exerce sur l'ensemble devient aussitôt 1,5 fois plus grande (g = 9,8 m/s²). Quelle est alors son accélération ?",
       "options": [
         {
           "id": "a",
-          "text": "6,9 m/s², vers le bas",
+          "text": "4,9 m/s², vers le bas",
           "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
         },
         {
           "id": "b",
-          "text": "6,9 m/s², vers le haut"
+          "text": "4,9 m/s², vers le haut"
         },
         {
           "id": "c",
-          "text": "17 m/s², vers le haut",
+          "text": "14,7 m/s², vers le haut",
           "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         },
         {
           "id": "d",
-          "text": "26 m/s², vers le haut"
+          "text": "24,5 m/s², vers le haut"
         }
       ],
       "correctOption": "b",
-      "explanation": "Vers le haut : 1 500 − 90 × 9,8 = 618 N, donc a = 618/90 ≈ 6,9 m/s², vers le haut, alors qu'il descend : il ralentit. Le sens vers le bas confond l'accélération avec la vitesse ; avec 17 on oublie le poids, avec 26 on l'ajoute à la force de l'air.",
+      "explanation": "À vitesse constante, la force de l'air égale le poids m g. Elle passe à 1,5 m g : 1,5 m g − m g = m a, donc a = 0,5 g = 4,9 m/s², vers le haut, alors qu'il descend : il ralentit. Le sens vers le bas confond l'accélération avec la vitesse ; avec 14,7 on oublie le poids, avec 24,5 on l'ajoute à la force de l'air.",
       "difficulty": 2
     },
     {
@@ -181,7 +181,8 @@
       "prompt": "Une même force horizontale tire un chariot sur un rail lisse. Vide, il prend une accélération de 3,0 m/s² ; chargé d'une masse de 4,0 kg, elle n'est plus que de 2,0 m/s². Quelle est la masse du chariot vide, en kg ?",
       "answerKey": {
         "value": 8,
-        "unit": "kg"
+        "unit": "kg",
+        "tolerance": 0.05
       },
       "explanation": "La force est la même : m × 3,0 = (m + 4,0) × 2,0, donc 3m = 2m + 8 et m = 8 kg.",
       "difficulty": 2
