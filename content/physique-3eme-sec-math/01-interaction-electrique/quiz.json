@@ -1,0 +1,104 @@
+{
+  "title": "Test de compréhension ⭐ : Interaction électrique",
+  "questions": [
+    {
+      "prompt": "On écrit F⃗(A/B) = K·(q(A)·q(B) / AB²)·i⃗, avec i⃗ dirigé de A vers B. Quelle écriture donne F⃗(B/A), avec le même vecteur i⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K·(q(A)·q(B) / AB²)·i⃗"
+        },
+        {
+          "id": "b",
+          "text": "−K·(q(A)·q(B) / AB²)·i⃗"
+        },
+        {
+          "id": "c",
+          "text": "−K·(q(A)·q(B) / AB)·i⃗",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "−K·(|q(A)·q(B)| / AB²)·i⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux forces de l'interaction sont opposées : F⃗(B/A) = −F⃗(A/B), d'où le signe moins devant la même expression ✓. Sans ce signe, les deux charges seraient poussées du même côté. La distance intervient au carré. Avec la valeur absolue, on perd le signe des charges : l'écriture décrirait toujours une répulsion.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Après frottement, une baguette initialement neutre a gagné 3,0·10¹¹ électrons. Donner sa charge, avec son signe, en nanocoulombs. (e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": -48,
+        "tolerance": 0.5,
+        "unit": "nC"
+      },
+      "explanation": "Des électrons en excès donnent une charge négative : q = −n·e = −3,0·10¹¹ × 1,6·10⁻¹⁹ = −4,8·10⁻⁸ C, soit −48 nC ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Entre deux plaques parallèles chargées, où le champ E⃗ est uniforme, une charge q est déplacée d'un point à un autre. Que devient la force électrique qu'elle subit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle garde sa valeur mais change de direction d'un point à l'autre",
+          "misconceptionTag": "phys.elec.uniforme-valeur-seule"
+        },
+        {
+          "id": "b",
+          "text": "Elle diminue quand la charge s'éloigne d'une des plaques"
+        },
+        {
+          "id": "c",
+          "text": "Elle augmente quand la charge s'approche d'une des plaques"
+        },
+        {
+          "id": "d",
+          "text": "Elle garde la même direction, le même sens et la même valeur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Champ uniforme signifie vecteur E⃗ constant ; comme F⃗ = q·E⃗ et que q ne change pas, la force est un vecteur constant ✓. La distance aux plaques n'intervient pas, contrairement au cas d'une charge ponctuelle.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le graphique donne la valeur F de la force subie par une charge témoin en fonction de |q|, en deux points M et N. Quelle force subirait en N une charge de −10 nC ? Répondre en µN.\n<svg viewBox=\"0 0 290 225\"><title>Deux droites passant par l'origine : valeur F de la force en fonction de la valeur absolue de la charge témoin, aux points M et N</title><line x1=\"85\" y1=\"190\" x2=\"85\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"85\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"125\" y1=\"190\" x2=\"125\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"125\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"165\" y1=\"190\" x2=\"165\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"165\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"205\" y1=\"190\" x2=\"205\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"205\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"245\" y1=\"190\" x2=\"245\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"245\" y=\"205\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"45\" y1=\"170\" x2=\"245\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"174\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"45\" y1=\"150\" x2=\"245\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"154\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"45\" y1=\"130\" x2=\"245\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"134\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"45\" y1=\"110\" x2=\"245\" y2=\"110\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"114\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"45\" y1=\"90\" x2=\"245\" y2=\"90\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"94\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"45\" y1=\"70\" x2=\"245\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"74\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"45\" y1=\"50\" x2=\"245\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"0.6\"/><text x=\"36\" y=\"54\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">14</text><line x1=\"45\" y1=\"190\" x2=\"255\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"262,190 253,194.1 253,185.9\" fill=\"#0f172a\"/><line x1=\"45\" y1=\"190\" x2=\"45\" y2=\"37\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"45,30 49,39 41,39\" fill=\"#0f172a\"/><text x=\"262\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">|q| (nC)</text><text x=\"48\" y=\"22\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F (µN)</text><line x1=\"45\" y1=\"190\" x2=\"205\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"45\" y1=\"190\" x2=\"205\" y2=\"130\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"70\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"205\" cy=\"130\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"217\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"217\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text></svg>",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0.2,
+        "unit": "µN"
+      },
+      "explanation": "On lit sur la droite de N : 6,0 µN pour 4,0 nC. La pente de la droite de N est le champ : E = 6,0·10⁻⁶ / 4,0·10⁻⁹ = 1,5·10³ N·C⁻¹. Pour |q| = 10 nC : F = |q|·E = 1,0·10⁻⁸ × 1,5·10³ = 1,5·10⁻⁵ N, soit 15 µN ✓. Le signe de la charge change le sens de la force, pas sa valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici le spectre d'une charge ponctuelle Q placée en O, avec OP = 2·OM. Quelle proposition est correcte ?\n<svg viewBox=\"0 0 280 230\"><title>Droites issues de la charge placée en O, flèches dirigées vers O ; point M à la distance d de O, point P à la distance 2d</title><line x1=\"151\" y1=\"115\" x2=\"245\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"232,115 241,111 241,119\" fill=\"#0f172a\"/><line x1=\"147.8\" y1=\"107.2\" x2=\"214.2\" y2=\"40.8\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"205.1,49.9 208.6,40.7 214.3,46.4\" fill=\"#0f172a\"/><line x1=\"140\" y1=\"104\" x2=\"140\" y2=\"10\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"140,23 135.9,14 144.1,14\" fill=\"#0f172a\"/><line x1=\"132.2\" y1=\"107.2\" x2=\"65.8\" y2=\"40.8\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"74.9,49.9 65.7,46.4 71.4,40.7\" fill=\"#0f172a\"/><line x1=\"129\" y1=\"115\" x2=\"35\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"48,115 39,119 39,110.9\" fill=\"#0f172a\"/><line x1=\"132.2\" y1=\"122.8\" x2=\"65.8\" y2=\"189.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"74.9,180.1 71.4,189.3 65.7,183.6\" fill=\"#0f172a\"/><line x1=\"140\" y1=\"126\" x2=\"140\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"140,207 144,216 135.9,216\" fill=\"#0f172a\"/><line x1=\"147.8\" y1=\"122.8\" x2=\"214.2\" y2=\"189.2\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"205.1,180.1 214.3,183.6 208.6,189.3\" fill=\"#0f172a\"/><circle cx=\"175\" cy=\"115\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"175\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><circle cx=\"140\" cy=\"45\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"152\" y=\"49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"140\" cy=\"115\" r=\"10\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"140\" y=\"119.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">?</text><text x=\"140\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q < 0 et E(M) = 4·E(P)"
+        },
+        {
+          "id": "b",
+          "text": "Q < 0 et E(M) = 2·E(P)",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "Q > 0 et E(M) = 4·E(P)",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Q > 0 et E(M) = 2·E(P)",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les lignes sont orientées vers O : le champ est centripète, donc Q < 0. La valeur varie en 1/r² : P est deux fois plus loin que M, donc E(M) = 4·E(P) ✓. Un facteur 2 supposerait une variation en 1/r ; une charge positive donnerait des flèches sortantes.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "title": "⭐⭐ Révision : Interaction électrique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "On mesure le champ électrique en un point M à l'aide d'une charge témoin, puis on retire cette charge sans toucher au reste. Que devient le champ en M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il devient nul, car plus aucune charge n'y subit une force électrique",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
+        },
+        {
+          "id": "b",
+          "text": "Il reste le même, car il est créé par les autres charges du montage"
+        },
+        {
+          "id": "c",
+          "text": "Il change de sens, car la force exercée sur la charge témoin disparaît",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
+        },
+        {
+          "id": "d",
+          "text": "Il diminue, car une partie de ce champ venait de la charge témoin",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le champ E⃗(M) est créé par les charges qui entourent M, pas par la charge témoin. Celle-ci ne sert qu'à le mettre en évidence : une fois retirée, il n'y a plus de force, mais le champ est inchangé ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre la démonstration de l'expression du champ créé par une charge Q placée en O.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Placer en M une charge témoin q, soumise à la seule action de Q"
+        },
+        {
+          "id": "b",
+          "text": "Écrire la force de Coulomb : F⃗ = K·(Q·q / OM²)·u⃗"
+        },
+        {
+          "id": "c",
+          "text": "Écrire la même force à partir du champ : F⃗ = q·E⃗(M)"
+        },
+        {
+          "id": "d",
+          "text": "Égaler les deux expressions puis simplifier par q"
+        },
+        {
+          "id": "e",
+          "text": "Conclure que E⃗(M) = K·(Q / OM²)·u⃗ ne dépend pas de q"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On introduit d'abord la charge témoin, on exprime la force qu'elle subit par la loi de Coulomb, puis par la définition du champ ; l'égalité des deux écritures donne E⃗(M), et la charge témoin disparaît ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 5,0 cm d'une charge ponctuelle, le champ vaut 7,2·10³ N·C⁻¹. À quelle distance de cette charge, en centimètres, vaut-il 8,0·10² N·C⁻¹ ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0.3,
+        "unit": "cm"
+      },
+      "explanation": "E·r² = K·|Q| est constant : r² = 5,0² × 7200 / 800 = 225 cm², donc r = 15 cm ✓. Le champ est divisé par 9 quand la distance est multipliée par 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une seule charge ponctuelle, placée sur l'axe, crée en M et en N les champs représentés. Où est-elle et quel est son signe ?\n<svg viewBox=\"0 0 310 110\"><title>Sur un axe, les vecteurs champ en M et N sont dirigés vers la droite : 900 en M, 225 en N, avec MN = 10 cm</title><line x1=\"20\" y1=\"60\" x2=\"290\" y2=\"60\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"110\" cy=\"60\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"190\" cy=\"60\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"110\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"190\" y=\"80\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><line x1=\"110\" y1=\"60\" x2=\"163\" y2=\"60\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><polygon points=\"170,60 161,64 161,56\" fill=\"#0f6e56\"/><line x1=\"190\" y1=\"60\" x2=\"198\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><polygon points=\"205,60 196,64 196,56\" fill=\"#0f172a\"/><text x=\"140\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">900 N·C⁻¹</text><text x=\"228\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">225 N·C⁻¹</text><text x=\"150\" y=\"100\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">MN = 10 cm</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Positive, à 3,3 cm à gauche de M",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "b",
+          "text": "Négative, à 10 cm à gauche de M",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Positive, à 10 cm à gauche de M"
+        },
+        {
+          "id": "d",
+          "text": "Négative, à 20 cm à droite de N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le champ est divisé par 4 de M à N : la distance à la charge double. N est donc deux fois plus loin que M, et la charge est à 10 cm à gauche de M. Le champ s'en éloigne : elle est positive ✓. Une charge négative placée à droite de N donnerait un champ plus fort en N qu'en M.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une sphère de 1,5 g, de charge +60 nC, pend à un fil dans un champ uniforme horizontal de 1,0·10⁵ N·C⁻¹. Quel angle, en degrés, le fil fait-il avec la verticale à l'équilibre ? (g = 9,8 N·kg⁻¹)",
+      "answerKey": {
+        "value": 22.2,
+        "tolerance": 0.3,
+        "unit": "°"
+      },
+      "explanation": "F = q·E = 60·10⁻⁹ × 1,0·10⁵ = 6,0·10⁻³ N et m·g = 1,47·10⁻² N. tan α = F / (m·g) = 0,408, donc α = 22,2° ✓. On compare F au poids par la tangente, car les deux sont perpendiculaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux pendules de même masse et de même longueur, accrochés à la même hauteur, portent +100 nC (angle α) et +20 nC (angle α′). Ils se repoussent. Comment se comparent les angles à l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = 5·α′, car la charge la plus grande subit la plus grande force",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        },
+        {
+          "id": "b",
+          "text": "α′ = 5·α, car la petite charge est la plus fortement repoussée"
+        },
+        {
+          "id": "c",
+          "text": "α = α′, car les deux forces ont même valeur et les deux poids aussi"
+        },
+        {
+          "id": "d",
+          "text": "α > α′ sans rapport fixe, car les deux charges ont des valeurs différentes",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux forces de l'interaction ont la même valeur F, quelles que soient les charges. Les fils sont identiques, donc les boules sont à la même hauteur et les forces sont horizontales ; les masses sont égales : tan α = tan α′ = F / (m·g), donc α = α′ ✓.",
+      "difficulty": 2
+    }
+  ]
+}
