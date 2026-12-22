@@ -1,0 +1,194 @@
+{
+  "title": "🔁 Révision : choisir la bonne mesure",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque mesure à son écriture dans l'unité voulue.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "250 µS en siemens"
+        },
+        {
+          "id": "l2",
+          "text": "35 cm³ en litres"
+        },
+        {
+          "id": "l3",
+          "text": "750 mg en grammes"
+        },
+        {
+          "id": "l4",
+          "text": "4,0 mmol·L⁻¹ en mol·L⁻¹"
+        },
+        {
+          "id": "r1",
+          "text": "2,5 × 10⁻⁴"
+        },
+        {
+          "id": "r2",
+          "text": "3,5 × 10⁻²"
+        },
+        {
+          "id": "r3",
+          "text": "7,5 × 10⁻¹"
+        },
+        {
+          "id": "r4",
+          "text": "4,0 × 10⁻³"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "µ vaut 10⁻⁶, m vaut 10⁻³ et 1 cm³ = 10⁻³ L : 250 µS = 2,5 × 10⁻⁴ S ; 35 cm³ = 3,5 × 10⁻² L ; 750 mg = 7,5 × 10⁻¹ g ; 4,0 mmol·L⁻¹ = 4,0 × 10⁻³ mol·L⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On mesure exactement 1,000 L d'eau à 4 °C, puis 1,000 L d'eau à 25 °C (ρ = 1,00000 puis 0,99707 g·cm⁻³). Que peut-on dire des quantités d'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont égales, les volumes étant égaux"
+        },
+        {
+          "id": "b",
+          "text": "Il y en a un peu plus dans le litre pris à 25 °C"
+        },
+        {
+          "id": "c",
+          "text": "Il y en a un peu plus dans le litre pris à 4 °C"
+        },
+        {
+          "id": "d",
+          "text": "Il y en a deux fois plus dans le litre pris à 4 °C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "m = ρ × V : 1 000,00 g à 4 °C contre 997,07 g à 25 °C. Comme n = m / M, le litre froid contient environ 0,3 % de molécules en plus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut la quantité de chlorure de sodium dissoute dans 500 mL d'une saumure d'olives, faite d'eau et de ce sel. Quelle démarche convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser le volume de la saumure par le volume molaire V_M",
+          "misconceptionTag": "phys.qm.volume-molaire-tout-corps-pur"
+        },
+        {
+          "id": "b",
+          "text": "Peser les 500 mL de saumure, puis diviser la masse obtenue par M(NaCl)"
+        },
+        {
+          "id": "c",
+          "text": "Calculer ρ_eau × V / M(NaCl) avec le volume de la saumure"
+        },
+        {
+          "id": "d",
+          "text": "Diluer un échantillon, trouver C par étalonnage, puis n = C × V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La saumure est surtout de l'eau : sa masse ou son volume ne donnent pas la quantité de sel. L'étalonnage fournit C, et n = C × V avec V = 0,500 L.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À la même température et dans la même cellule : G = 0,12 × C pour le chlorure de sodium et G = 0,15 × C pour le chlorure de potassium (G en mS, C en mmol·L⁻¹). Une solution de chacun donne 0,72 mS. Laquelle est la plus concentrée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de chlorure de sodium"
+        },
+        {
+          "id": "b",
+          "text": "Celle de chlorure de potassium"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : elles ont la même concentration"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut rien dire sans le volume"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C = G / k : 0,72 / 0,12 = 6,0 mmol·L⁻¹ pour NaCl et 0,72 / 0,15 = 4,8 mmol·L⁻¹ pour KCl. Une conductance égale ne signifie pas une concentration égale entre deux électrolytes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La gamme a été faite plaques entièrement immergées. Pour l'inconnue, de même électrolyte, les plaques ne plongent qu'à moitié. Que vaut la concentration lue sur la droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ le double de la vraie, car le quotient ℓ / S a doublé",
+          "misconceptionTag": "phys.qm.conductance-augmente-avec-l-sur-s"
+        },
+        {
+          "id": "b",
+          "text": "Égale à la vraie, car la solution est la même",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "c",
+          "text": "Environ le quart de la vraie, car S diminue et ℓ / S augmente"
+        },
+        {
+          "id": "d",
+          "text": "Environ la moitié de la vraie, car S a diminué de moitié"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'aire immergée S est divisée par 2, donc G mesurée environ aussi. Reportée sur la droite tracée avec toute l'aire, elle donne une concentration environ deux fois trop faible. S et ℓ / S décrivent le même changement : on ne le compte pas deux fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au laboratoire, 0,25 mol d'un liquide de masse molaire 92 g·mol⁻¹ occupe 18,3 mL. Quelle est la densité de ce liquide ? (ρ_eau = 1 000 g·L⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,80"
+        },
+        {
+          "id": "b",
+          "text": "1,26"
+        },
+        {
+          "id": "c",
+          "text": "5,0"
+        },
+        {
+          "id": "d",
+          "text": "1,3 × 10³",
+          "misconceptionTag": "phys.qm.masse-volumique-eau-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "m = 0,25 × 92 = 23,0 g et ρ = 23,0 / 0,0183 ≈ 1,26 × 10³ g·L⁻¹ ; la densité est ρ / ρ_eau ≈ 1,26, sans unité.",
+      "difficulty": 2
+    }
+  ]
+}

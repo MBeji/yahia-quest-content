@@ -1,0 +1,191 @@
+{
+  "title": "⭐ Exercice : pressions, volumes et températures",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque pression à son écriture en pascals.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "250 hPa"
+        },
+        {
+          "id": "l2",
+          "text": "0,025 bar"
+        },
+        {
+          "id": "l3",
+          "text": "250 kPa"
+        },
+        {
+          "id": "l4",
+          "text": "25 bar"
+        },
+        {
+          "id": "r1",
+          "text": "2,5 × 10⁴ Pa"
+        },
+        {
+          "id": "r2",
+          "text": "2,5 × 10³ Pa"
+        },
+        {
+          "id": "r3",
+          "text": "2,5 × 10⁵ Pa"
+        },
+        {
+          "id": "r4",
+          "text": "2,5 × 10⁶ Pa"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "hecto = 10², kilo = 10³ et 1 bar = 10⁵ Pa : 250 × 10² = 2,5 × 10⁴ ; 0,025 × 10⁵ = 2,5 × 10³ ; 250 × 10³ = 2,5 × 10⁵ ; 25 × 10⁵ = 2,5 × 10⁶.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un gaz passe de 15 °C à 40 °C. De combien sa température absolue a-t-elle augmenté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 K"
+        },
+        {
+          "id": "b",
+          "text": "288 K"
+        },
+        {
+          "id": "c",
+          "text": "298 K",
+          "misconceptionTag": "phys.gaz.temperature-celsius-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "313 K"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux échelles ont le même pas : une variation de 25 °C est une variation de 25 K. On n'ajoute pas 273 à une différence.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On a relevé plusieurs couples (P, V) sur une même quantité d'air à température fixe. Quelle courbe doit être une droite passant par l'origine si la loi de Boyle-Mariotte est vérifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P en fonction de V",
+          "misconceptionTag": "phys.gaz.pression-volume-meme-sens"
+        },
+        {
+          "id": "b",
+          "text": "P en fonction de 1/V"
+        },
+        {
+          "id": "c",
+          "text": "P en fonction de V²"
+        },
+        {
+          "id": "d",
+          "text": "1/P en fonction de 1/V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "P × V = C s'écrit P = C × (1/V) : P est proportionnelle à l'inverse du volume. Contre V, on obtient une courbe décroissante, pas une droite par l'origine.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume, en litres, faut-il à 0,40 mol de gaz pour exercer 2,0 × 10⁵ Pa à 290 K ? (R = 8,31 J·mol⁻¹·K⁻¹ ; arrondi au dixième)",
+      "answerKey": {
+        "value": 4.8,
+        "tolerance": 0.05,
+        "unit": "L"
+      },
+      "explanation": "V = n × R × T / P = 0,40 × 8,31 × 290 / (2,0 × 10⁵) ≈ 4,8 × 10⁻³ m³, soit 4,8 L.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un aérosol rigide ne contient plus que du gaz, à 4,0 × 10⁵ Pa et 20 °C. Il peut éclater à 6,0 × 10⁵ Pa. Vers quelle température, avec T = θ + 273, atteint-il cette limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers 30 °C",
+          "misconceptionTag": "phys.gaz.temperature-celsius-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "Vers 147 °C"
+        },
+        {
+          "id": "c",
+          "text": "Vers 167 °C"
+        },
+        {
+          "id": "d",
+          "text": "Vers 440 °C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "V et n sont constants : T₂ = 293 × 6,0 / 4,0 ≈ 440 K, soit θ₂ ≈ 167 °C. La proportion sur les °C donnerait 30 °C ; oublier de revenir en °C donnerait 440.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont exactes pour les gaz étudiés avec le modèle du gaz parfait ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'air d'une salle, à la pression atmosphérique, peut être traité comme un gaz parfait"
+        },
+        {
+          "id": "b",
+          "text": "Un même gaz suit mieux P × V = n × R × T à 1 × 10⁵ Pa qu'à 2 × 10⁷ Pa"
+        },
+        {
+          "id": "c",
+          "text": "1 mol d'hélium et 1 mol de CO₂, dans des flacons identiques à même température, ont la même pression"
+        },
+        {
+          "id": "d",
+          "text": "Un mélange de plusieurs gaz ne peut pas être décrit par l'équation d'état"
+        },
+        {
+          "id": "e",
+          "text": "La constante R prend une valeur différente pour chaque gaz"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le modèle est bon aux faibles pressions, avec la même constante R quelle que soit la nature du gaz. Un mélange convient aussi : on additionne les quantités.",
+      "difficulty": 2
+    }
+  ]
+}
