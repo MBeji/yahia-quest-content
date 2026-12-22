@@ -1,0 +1,124 @@
+{
+  "title": "⭐⭐ Révision : Du potentiel à l'écran",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un champ uniforme, la force électrique fournit à une charge un travail de +60 µJ de A à B, et de −20 µJ de A à C. Quel travail fournit-elle de B à C, en µJ ?",
+      "answerKey": {
+        "value": -80,
+        "unit": "µJ",
+        "tolerance": 0.5
+      },
+      "explanation": "Le travail ne dépend pas du chemin : aller de A à C en passant par B donne W(A→B) + W(B→C) = W(A→C), d'où W(B→C) = −20 − 60 = −80 µJ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un champ uniforme, avec une première origine, V_A = 50 V et V_B = −30 V. On prend maintenant le point B comme origine des potentiels. Que valent V_A et U_AB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V_A = 80 V et U_AB = 80 V"
+        },
+        {
+          "id": "b",
+          "text": "V_A = 50 V et U_AB = 50 V",
+          "misconceptionTag": "phys.elec.potentiel-cru-absolu"
+        },
+        {
+          "id": "c",
+          "text": "V_A = 20 V et U_AB = 20 V"
+        },
+        {
+          "id": "d",
+          "text": "V_A = 80 V et U_AB = 110 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec B pour origine, V_B passe de −30 V à 0 : tous les potentiels augmentent de 30 V, donc V_A = 80 V. La tension garde sa valeur : 50 − (−30) = 80 − 0 = 80 V. Annuler V_B sans toucher à V_A changerait la tension, ce qui est impossible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une particule positive traverse des plaques horizontales en y entrant horizontalement, puis poursuit sa route hors du champ, poids négligé. L'axe y est orienté dans le sens du champ. Quel graphe représente v_y(t) ?\n<svg viewBox=\"0 0 340 262\"><title>Quatre graphes de la composante v_y en fonction du temps, t(A) étant la date de sortie : 1 croît en ligne droite sans rupture, 2 croît puis tombe à zéro, 3 croît en ligne droite puis reste constant, 4 croît en courbe puis reste constant</title><line x1=\"20\" y1=\"95\" x2=\"137\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"145,95 137,98.6 137,91.4\" fill=\"#0f172a\"/><line x1=\"20\" y1=\"95\" x2=\"20\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"20,20 23.6,28 16.4,28\" fill=\"#0f172a\"/><text x=\"150\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t</text><text x=\"34\" y=\"25\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v<tspan dy=\"3\" font-size=\"9\">y</tspan></text><line x1=\"75\" y1=\"95\" x2=\"75\" y2=\"30\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"75\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t(A)</text><text x=\"75\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Graphe 1</text><polyline points=\"20,95 75,55 120,22\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"190\" y1=\"95\" x2=\"307\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"315,95 307,98.6 307,91.4\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"95\" x2=\"190\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"190,20 193.6,28 186.4,28\" fill=\"#0f172a\"/><text x=\"320\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t</text><text x=\"204\" y=\"25\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v<tspan dy=\"3\" font-size=\"9\">y</tspan></text><line x1=\"245\" y1=\"95\" x2=\"245\" y2=\"30\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"245\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t(A)</text><text x=\"245\" y=\"125\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Graphe 2</text><polyline points=\"190,95 245,55 245,95 300,95\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"20\" y1=\"225\" x2=\"137\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"145,225 137,228.6 137,221.4\" fill=\"#0f172a\"/><line x1=\"20\" y1=\"225\" x2=\"20\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"20,150 23.6,158 16.4,158\" fill=\"#0f172a\"/><text x=\"150\" y=\"238\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t</text><text x=\"34\" y=\"155\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v<tspan dy=\"3\" font-size=\"9\">y</tspan></text><line x1=\"75\" y1=\"225\" x2=\"75\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"75\" y=\"239\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t(A)</text><text x=\"75\" y=\"255\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Graphe 3</text><polyline points=\"20,225 75,185 135,185\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><line x1=\"190\" y1=\"225\" x2=\"307\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"315,225 307,228.6 307,221.4\" fill=\"#0f172a\"/><line x1=\"190\" y1=\"225\" x2=\"190\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polygon points=\"190,150 193.6,158 186.4,158\" fill=\"#0f172a\"/><text x=\"320\" y=\"238\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t</text><text x=\"204\" y=\"155\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v<tspan dy=\"3\" font-size=\"9\">y</tspan></text><line x1=\"245\" y1=\"225\" x2=\"245\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"245\" y=\"239\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t(A)</text><text x=\"245\" y=\"255\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Graphe 4</text><polyline points=\"190,225 193.4,224.8 196.9,224.4 200.3,223.6 203.8,222.5 207.2,221.1 210.6,219.4 214.1,217.3 217.5,215 220.9,212.3 224.4,209.4 227.8,206.1 231.2,202.5 234.7,198.6 238.1,194.4 241.6,189.8 245,185 305,185\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le graphe 1",
+          "misconceptionTag": "phys.chel.parabole-hors-champ"
+        },
+        {
+          "id": "b",
+          "text": "Le graphe 2"
+        },
+        {
+          "id": "c",
+          "text": "Le graphe 3"
+        },
+        {
+          "id": "d",
+          "text": "Le graphe 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le graphe 3 convient. Dans le champ, a_y est constante : v_y croît en droite depuis zéro. Après la sortie, aucune force : v_y garde sa dernière valeur. Une chute à zéro ferait repartir la particule parallèlement à l'axe, sans force pour cela.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des électrons à 2,0·10⁷ m/s entrent entre des plaques de longueur 10 cm, parallèlement à elles. L'écran est à 25 cm du milieu des plaques. Combien de temps s'écoule entre la sortie des plaques et l'arrivée sur l'écran, en nanosecondes ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "ns",
+        "tolerance": 0.2
+      },
+      "explanation": "Le milieu est à 5 cm de la sortie : il reste 25 − 5 = 20 cm à parcourir suivant l'axe. La composante v_x vaut toujours 2,0·10⁷ m/s, donc t = 0,20 / 2,0·10⁷ = 1,0·10⁻⁸ s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un proton et un électron sont lâchés sans vitesse à mi-distance entre deux plaques sous tension, assez loin l'un de l'autre pour ne pas s'influencer. Que se passe-t-il quand chacun atteint sa plaque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arrivées simultanées, avec la même énergie cinétique"
+        },
+        {
+          "id": "b",
+          "text": "L'électron arrive d'abord, avec la même énergie cinétique"
+        },
+        {
+          "id": "c",
+          "text": "L'électron arrive d'abord, avec plus d'énergie cinétique",
+          "misconceptionTag": "phys.elec.energie-independante-de-la-charge"
+        },
+        {
+          "id": "d",
+          "text": "Le proton arrive après, avec plus d'énergie cinétique",
+          "misconceptionTag": "phys.elec.energie-independante-de-la-charge"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chacun parcourt d/2 vers sa plaque sous une d.d.p. de valeur U/2 : même énergie e U/2. L'électron, bien plus léger, a une accélération bien plus grande et arrive le premier.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Sur un oscilloscope, on veut que le spot balaie l'écran à vitesse constante puis revienne très vite. Quelle forme de tension applique-t-on aux plaques de déviation horizontale ? (réponds en quelques mots)",
+      "answerKey": {
+        "text": "tension en dents de scie"
+      },
+      "acceptedAnswers": [
+        "en dents de scie",
+        "dents de scie",
+        "une tension en dents de scie",
+        "tension en dent de scie",
+        "en dent de scie"
+      ],
+      "explanation": "Cette tension de balayage croît linéairement avec le temps, donc la déflexion horizontale aussi : le spot avance à vitesse constante, puis la chute brusque le ramène à son point de départ.",
+      "difficulty": 1
+    }
+  ]
+}
