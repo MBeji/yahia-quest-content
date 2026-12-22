@@ -1,0 +1,181 @@
+{
+  "title": "Test de compréhension ⭐ : Solide en mouvement de rotation",
+  "questions": [
+    {
+      "prompt": "Sur une grande roue en fonctionnement, quelle partie n'est PAS en rotation autour d'un axe fixe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un rayon métallique de la roue"
+        },
+        {
+          "id": "b",
+          "text": "La nacelle qui reste horizontale"
+        },
+        {
+          "id": "c",
+          "text": "La jante circulaire de la roue"
+        },
+        {
+          "id": "d",
+          "text": "L'arbre moteur au centre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La nacelle garde la direction de ses segments : elle est en translation, sur une trajectoire circulaire. Le rayon, la jante et l'arbre tournent autour de l'axe central : tous leurs points balaient le même angle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un moteur tourne à vitesse angulaire négative et l'on veut le freiner. Quel signe doit avoir θ'' ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négatif",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "b",
+          "text": "Nul"
+        },
+        {
+          "id": "c",
+          "text": "Positif"
+        },
+        {
+          "id": "d",
+          "text": "Sans importance, seule sa valeur agit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un freinage correspond à θ' θ'' < 0. Avec θ' < 0, il faut θ'' > 0. Une θ'' négative ferait au contraire accélérer la rotation dans le sens négatif ; une θ'' nulle la laisserait uniforme.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un disque freine tout en tournant encore. Comment est orientée l'accélération d'un point de son bord ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers l'intérieur et vers l'arrière"
+        },
+        {
+          "id": "b",
+          "text": "Vers l'intérieur et vers l'avant"
+        },
+        {
+          "id": "c",
+          "text": "Vers l'extérieur et vers l'arrière",
+          "misconceptionTag": "phys.rot.force-centrifuge-ajoutee"
+        },
+        {
+          "id": "d",
+          "text": "Le long de la tangente, vers l'arrière",
+          "misconceptionTag": "phys.rot.composante-normale-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La composante normale R θ'² pointe vers l'axe et la composante tangentielle R θ'' est opposée à la vitesse pendant un freinage : a⃗ penche vers l'intérieur et vers l'arrière. Une direction purement tangente oublie a_N ; une direction vers l'extérieur suppose une force centrifuge.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un ventilateur en rotation uniforme passe à une fréquence deux fois plus grande. Par combien l'accélération d'un point d'une pale est-elle multipliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "½"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a = R θ'² avec θ' = 2π N : doubler N double θ' et multiplie a par 4. Le facteur 2 correspond à la vitesse v = R θ', et non à l'accélération.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un disque plein et un long cylindre plein ont la même masse, le même rayon et tournent autour de leur axe de révolution. Comparer leurs moments d'inertie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cylindre a le plus grand J",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Ils ont le même J"
+        },
+        {
+          "id": "c",
+          "text": "Le disque a le plus grand J",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "La comparaison exige leurs longueurs",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour les deux, J = ½ m R² : la longueur le long de l'axe ne change pas les distances à l'axe. Croire qu'un objet plus long résiste davantage confond sa forme avec la répartition radiale de sa masse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un volant de rayon 20 cm (J = 0,30 kg·m²) subit trois forces appliquées sur son bord : F₁ = 10 N tangente dans le sens +, F₂ = 4,0 N tangente dans le sens −, F₃ = 15 N dirigée vers l'axe. Que vaut θ'', en rad/s² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0"
+        },
+        {
+          "id": "b",
+          "text": "9,3"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "F₃ coupe l'axe : son moment est nul. ΣM = (10 − 4,0) × 0,20 = 1,2 N·m et θ'' = 1,2/0,30 = 4,0 rad/s². Additionner les moments de F₁ et F₂ donne 9,3 ; compter F₃ donne 14 ; oublier le bras de levier donne 20.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance une poulie pour que le solide suspendu à son fil monte en ralentissant, sans moteur ni frottement. Pendant la montée, la tension du fil est :",
+      "options": [
+        {
+          "id": "a",
+          "text": "plus grande que le poids",
+          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "égale au poids",
+          "misconceptionTag": "phys.rot.tension-egale-poids"
+        },
+        {
+          "id": "c",
+          "text": "plus petite que le poids"
+        },
+        {
+          "id": "d",
+          "text": "nulle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le solide monte mais ralentit : son accélération est dirigée vers le bas, donc m g − T = m a avec a > 0 vers le bas, soit T < m g. La tension ne dépasse pas le poids parce que le mouvement est vers le haut : c'est le sens de a⃗ qui compte.",
+      "difficulty": 2
+    }
+  ]
+}

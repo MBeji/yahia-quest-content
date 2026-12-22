@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Horaires, frottements et diagrammes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une bille de 0,20 kg, au bout d'une tige légère de 0,50 m mobile autour de son autre extrémité, reçoit une force de 0,30 N perpendiculaire à la tige, dans le plan de rotation. Quelle est son accélération angulaire, en rad/s² ? Frottements négligés, poids compensé par le support.",
+      "answerKey": {
+        "value": 3.0,
+        "tolerance": 0.05,
+        "unit": "rad/s²"
+      },
+      "explanation": "Pour un point, ΣM = m R² θ'' : 0,30 × 0,50 = 0,20 × 0,50² × θ'', soit θ'' = 3,0 rad/s². On retrouve F_t = m R θ''.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La loi horaire d'un repère d'un volant est θ = 3,0 t² − 12 t + 5,0 (rad, s). Quelle est son abscisse angulaire, en rad, à la date où le volant rebrousse chemin ?",
+      "answerKey": {
+        "value": -7,
+        "tolerance": 0.01,
+        "unit": "rad"
+      },
+      "explanation": "θ' = 6,0 t − 12 s'annule à t = 2,0 s. Alors θ = 3,0 × 4 − 24 + 5,0 = −7,0 rad.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Après débrayage, on relève la vitesse angulaire d'un rotor (J = 0,045 kg·m²) : 30 rad/s à t = 0, 26 rad/s à 2,0 s, 22 rad/s à 4,0 s, 18 rad/s à 6,0 s. Quelle est la valeur absolue du moment de frottement, en N·m ?",
+      "answerKey": {
+        "value": 0.09,
+        "tolerance": 0.001,
+        "unit": "N·m"
+      },
+      "explanation": "θ' baisse de 4,0 rad/s toutes les 2,0 s : la variation est régulière, θ'' = −2,0 rad/s². |M_f| = J |θ''| = 0,045 × 2,0 = 0,090 N·m.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur débrayé à 1500 tours par minute a un rotor de J = 0,020 kg·m², soumis à un couple de frottement constant de valeur 0,050 N·m. Au bout de combien de secondes s'arrête-t-il ? Arrondis à l'unité.",
+      "answerKey": {
+        "value": 63,
+        "tolerance": 0.5,
+        "unit": "s"
+      },
+      "explanation": "θ'₀ = 2π × 1500/60 = 157 rad/s et θ'' = −0,050/0,020 = −2,5 rad/s². L'arrêt vient quand 157 − 2,5 t = 0, soit t ≈ 63 s.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le diagramme donne la vitesse angulaire d'un volant de J = 0,40 kg·m². Coche les affirmations exactes.\n<svg viewBox=\"0 0 340 190\"><title>Vitesse angulaire : montee de 0 a 20 rad/s en 5 s, palier jusqu'a 15 s, descente a zero a 17 s</title><line x1=\"50.0\" y1=\"160.0\" x2=\"317.0\" y2=\"160.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"326.0,160.0 317.0,164.0 317.0,156.0\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"50.0\" y2=\"31.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"50.0,22.0 54.0,31.0 46.0,31.0\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"40.0\" x2=\"125.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"125.0\" y1=\"40.0\" x2=\"125.0\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"275.0\" y1=\"40.0\" x2=\"275.0\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"50.0,160.0 125.0,40.0 275.0,40.0 305.0,160.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><text x=\"36.0\" y=\"44.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><text x=\"125.0\" y=\"175.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"275.0\" y=\"175.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">15</text><text x=\"305.0\" y=\"175.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">17</text><text x=\"328.0\" y=\"152.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"58.0\" y=\"21.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ' (rad/s)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme des moments est nulle entre 5 s et 15 s"
+        },
+        {
+          "id": "b",
+          "text": "Au démarrage, la somme des moments vaut 1,6 N·m"
+        },
+        {
+          "id": "c",
+          "text": "Au freinage, la somme des moments vaut +4,0 N·m"
+        },
+        {
+          "id": "d",
+          "text": "La valeur du moment résultant est plus grande au freinage qu'au démarrage"
+        },
+        {
+          "id": "e",
+          "text": "Entre 5 s et 15 s, aucune force n'agit sur le volant"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Démarrage : θ'' = 20/5 = 4,0 rad/s², ΣM = 0,40 × 4,0 = 1,6 N·m. Freinage : θ'' = −20/2 = −10 rad/s², ΣM = −4,0 N·m, de signe opposé à la rotation. Au palier, ΣM = 0 : des forces agissent (poids, réaction de l'axe au moins), mais leurs moments se compensent.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque situation (sens positif choisi) à la nature du mouvement.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "θ' > 0 et θ'' > 0"
+        },
+        {
+          "id": "l2",
+          "text": "θ' < 0 et θ'' < 0"
+        },
+        {
+          "id": "l3",
+          "text": "θ' > 0 et θ'' < 0"
+        },
+        {
+          "id": "l4",
+          "text": "θ' < 0 et θ'' = 0"
+        },
+        {
+          "id": "r1",
+          "text": "Retardé, sens positif"
+        },
+        {
+          "id": "r2",
+          "text": "Accéléré, sens négatif"
+        },
+        {
+          "id": "r3",
+          "text": "Accéléré, sens positif"
+        },
+        {
+          "id": "r4",
+          "text": "Uniforme, sens négatif"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le signe de θ' donne le sens ; le signe du produit θ' θ'' dit si le mouvement est accéléré (positif), retardé (négatif) ou uniforme (θ'' nulle).",
+      "difficulty": 2
+    }
+  ]
+}

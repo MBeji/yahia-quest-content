@@ -1,0 +1,165 @@
+{
+  "title": "⭐ Exercice : Repérer, convertir, classer",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un tambour effectue 7,5 tours. De quel angle, en radians, a-t-il tourné ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 47.1,
+        "tolerance": 0.15,
+        "unit": "rad"
+      },
+      "explanation": "Un tour vaut 2π rad : θ = 7,5 × 2π = 15π ≈ 47,1 rad.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque solide homogène à son moment d'inertie par rapport à l'axe indiqué (m : masse).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Jante de rayon R, axe de révolution"
+        },
+        {
+          "id": "l2",
+          "text": "Disque de rayon R, axe de révolution"
+        },
+        {
+          "id": "l3",
+          "text": "Barreau de longueur l, axe perpendiculaire au milieu"
+        },
+        {
+          "id": "l4",
+          "text": "Sphère de rayon R, autour d'un diamètre"
+        },
+        {
+          "id": "r1",
+          "text": "½ m R²"
+        },
+        {
+          "id": "r2",
+          "text": "(1/12) m l²"
+        },
+        {
+          "id": "r3",
+          "text": "m R²"
+        },
+        {
+          "id": "r4",
+          "text": "(2/5) m R²"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Toute la masse de la jante est à la distance R : m R². Le disque a une partie de sa masse plus près de l'axe : ½ m R². Le barreau vaut (1/12) m l² et la sphère (2/5) m R².",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'extrémité d'une pale d'éolienne, à 35 m de l'axe, a une vitesse de valeur constante 55 m/s. Quelle est la valeur de son accélération, en m/s² ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 86.4,
+        "tolerance": 0.15,
+        "unit": "m/s²"
+      },
+      "explanation": "La vitesse est constante en valeur : a_t = 0 et a = a_N = v²/R = 55²/35 = 86,4 m/s². Comme v = R θ', c'est aussi R θ'².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide tourne uniformément à la fréquence 0,50 Hz. À t = 0, son abscisse angulaire est 2,0 rad. Quelle est sa loi horaire (rad, s) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ = 0,50 t + 2,0",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "b",
+          "text": "θ = 2,0 t + 3,14"
+        },
+        {
+          "id": "c",
+          "text": "θ = 3,14 t + 2,0"
+        },
+        {
+          "id": "d",
+          "text": "θ = 6,28 t + 2,0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "θ' = 2π N = 2π × 0,50 = 3,14 rad/s et θ₀ = 2,0 rad. Prendre 0,50 comme vitesse angulaire oublie 2π ; 6,28 utilise la période 2,0 s à la place de N ; la loi 2,0 t + 3,14 échange θ' et θ₀.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une roue lancée à 6,0 rad/s dans le sens négatif, depuis θ₀ = 0, est freinée : sa vitesse angulaire change de 1,5 rad/s par seconde. Quelle loi θ(t) convient (rad, s), avant l'arrêt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ = −0,75 t² − 6,0 t",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "b",
+          "text": "θ = −0,75 t² + 6,0 t"
+        },
+        {
+          "id": "c",
+          "text": "θ = 0,75 t² − 6,0 t"
+        },
+        {
+          "id": "d",
+          "text": "θ = 1,5 t² − 6,0 t",
+          "misconceptionTag": "phys.rot.demi-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "θ'₀ = −6,0 rad/s et un freinage impose θ'' de signe opposé : θ'' = +1,5 rad/s². Donc θ = ½ θ'' t² + θ'₀ t = 0,75 t² − 6,0 t. Sans le ½, on écrit 1,5 t².",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un disque part du repos avec une accélération angulaire constante de 4,0 rad/s². À quelle date, en secondes, l'accélération d'un point de son bord fait-elle 45° avec le rayon ?",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.01,
+        "unit": "s"
+      },
+      "explanation": "À 45°, a_t = a_N, soit R θ'' = R θ'² : θ'² = θ'' = 4,0, donc θ' = 2,0 rad/s. Avec θ' = 4,0 t, on trouve t = 0,50 s. Le rayon se simplifie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un haltère est formé d'un barreau homogène de 0,60 kg et de longueur 0,80 m, avec une petite masse de 0,25 kg à chaque extrémité. Il tourne autour de l'axe perpendiculaire au barreau en son milieu. Quel est son moment d'inertie, en kg·m² ? Arrondis au millième.",
+      "answerKey": {
+        "value": 0.112,
+        "tolerance": 0.001,
+        "unit": "kg·m²"
+      },
+      "explanation": "Barreau : (1/12) × 0,60 × 0,80² = 0,032 kg·m². Chaque masse est à 0,40 m : 2 × 0,25 × 0,40² = 0,080 kg·m². Total : J = 0,112 kg·m².",
+      "difficulty": 2
+    }
+  ]
+}

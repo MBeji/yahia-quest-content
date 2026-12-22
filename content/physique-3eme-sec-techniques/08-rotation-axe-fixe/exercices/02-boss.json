@@ -1,0 +1,115 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Balourd, ressort et treuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un rotor de 2,0 kg, mal équilibré, a son centre d'inertie G à 1,5 mm de l'axe fixe. Il tourne uniformément à 3000 tours par minute. Quelle est la valeur de la somme des forces extérieures qui s'exercent sur lui, en N ? Arrondis à l'unité.",
+      "answerKey": {
+        "value": 296,
+        "tolerance": 3,
+        "unit": "N"
+      },
+      "explanation": "G décrit un cercle de rayon d = 1,5×10⁻³ m avec θ' = 2π × 3000/60 = 314 rad/s. Le théorème du centre d'inertie donne ΣF = m d θ'² = 2,0 × 0,0015 × 314² = 296 N. Croire que la somme est nulle en rotation uniforme ne vaut que si G est sur l'axe.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur fait tourner une tige verticale. Un ressort (k = 25 N/m, longueur à vide 18 cm), accroché en A, porte une bille de 50 g qui décrit un cercle horizontal ; l'axe du ressort fait α = 60° avec la tige (g = 9,8 m/s²).\n<svg viewBox=\"0 0 300 160\"><title>Tige verticale tournante ; au point A, un ressort porte la bille B qui decrit un cercle horizontal ; alpha est l'angle entre le ressort et la tige</title><line x1=\"150.0\" y1=\"8.0\" x2=\"150.0\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><ellipse cx=\"150\" cy=\"82.0\" rx=\"103.9\" ry=\"13\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><polyline points=\"150.0,22.0 162.1,29.0 168.9,24.9 168.6,40.8 182.2,32.5 181.9,48.5 195.5,40.2 195.1,56.1 208.8,47.9 208.4,63.8 222.1,55.5 221.7,71.5 235.3,63.2 235.0,79.1 241.8,75.0 253.9,82.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"150.0,52.0 150.8,52.0 151.6,52.0 152.4,51.9 153.1,51.8 153.9,51.7 154.7,51.6 155.5,51.5 156.2,51.3 157.0,51.2 157.8,51.0 158.5,50.8 159.3,50.5 160.0,50.3 160.8,50.0 161.5,49.7 162.2,49.4 162.9,49.1 163.6,48.7 164.3,48.4 165.0,48.0 165.7,47.6 166.3,47.2 167.0,46.7 167.6,46.3 168.3,45.8 168.9,45.3 169.5,44.8 170.1,44.3 170.7,43.8 171.2,43.2 171.8,42.7 172.3,42.1 172.8,41.5 173.3,40.9 173.8,40.3 174.3,39.6 174.7,39.0 175.2,38.3 175.6,37.7 176.0,37.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"253.9\" cy=\"82.0\" r=\"7.0\" fill=\"#c2410c\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"138.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"268.9\" y=\"86.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"171.5\" y=\"59.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><text x=\"150.0\" y=\"155.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(Δ)</text></svg>\nQuelle est la vitesse angulaire θ' du montage, en rad/s ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 9.5,
+        "tolerance": 0.1,
+        "unit": "rad/s"
+      },
+      "explanation": "Verticale : T cos 60° = m g, soit T = 0,050 × 9,8/0,50 = 0,98 N. Ressort : ℓ = 0,18 + 0,98/25 = 0,219 m. Vers l'axe : T sin α = m θ'² ℓ sin α, donc θ'² = T/(m ℓ) = 0,98/(0,050 × 0,219) et θ' = 9,5 rad/s. Le piège est de prendre 18 cm comme longueur du ressort en rotation.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Deux petites masses égales sont fixées à la même distance du milieu d'une tige légère, qu'un couple de moment constant fait tourner autour de ce milieu. Frottements négligés. Coche les modifications qui laissent θ'' inchangée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler la distance et diviser chaque masse par 4"
+        },
+        {
+          "id": "b",
+          "text": "Doubler la distance et diviser chaque masse par 2"
+        },
+        {
+          "id": "c",
+          "text": "Diviser la distance par 2 et doubler chaque masse"
+        },
+        {
+          "id": "d",
+          "text": "Doubler à la fois le moment du couple et chaque masse"
+        },
+        {
+          "id": "e",
+          "text": "Multiplier la distance par √2 et diviser chaque masse par 2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "θ'' = M/J avec J = 2 m l². Elle est inchangée si J est inchangé (l doublée et m/4 ; l × √2 et m/2) ou si M et J sont multipliés par le même facteur (couple et masses doublés). Avec l doublée et m/2, J double ; avec l/2 et m doublée, J est divisé par 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide de 0,20 kg, suspendu à un fil enroulé sur une poulie de rayon 4,0 cm, part du repos et descend de 1,5 m en 1,5 s avec une accélération constante (g = 9,8 m/s²). Que vaut le moment d'inertie de la poulie, en 10⁻³ kg·m² ? Frottements négligés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0"
+        },
+        {
+          "id": "b",
+          "text": "2,4",
+          "misconceptionTag": "phys.rot.tension-egale-poids"
+        },
+        {
+          "id": "c",
+          "text": "4,4",
+          "misconceptionTag": "phys.rot.demi-oublie"
+        },
+        {
+          "id": "d",
+          "text": "51"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = 2h/t² = 1,33 m/s², T = m(g − a) = 1,69 N et θ'' = a/r = 33,3 rad/s². J = T r/θ'' ≈ 2,0×10⁻³ kg·m². Avec T = m g on trouve 2,4 ; avec a = h/t², 4,4 ; en divisant par a au lieu de θ'', 51.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un volant (J = 0,050 kg·m², gorge de rayon 15 cm) tourne à 40 rad/s. Un frottement de moment 0,40 N·m agit sur l'axe. On veut l'arrêter en 6 tours en ajoutant une force constante tangente à la gorge. Quelle doit être sa valeur, en N ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 4.4,
+        "tolerance": 0.1,
+        "unit": "N"
+      },
+      "explanation": "θ'' = −40²/(2 × 6 × 2π) = −21,2 rad/s². La somme des moments vaut J θ'' = −1,06 N·m, dont −0,40 N·m pour le frottement : la force fournit −0,66 N·m, soit F = 0,66/0,15 = 4,4 N. Oublier le frottement donne 7,1 N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un treuil (rayon 10 cm, J = 0,30 kg·m²) élève, par un fil, une charge de 20 kg avec une accélération de 0,50 m/s². Frottements négligés, g = 9,8 m/s². Quel moment le moteur doit-il fournir, en N·m ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 22.1,
+        "tolerance": 0.1,
+        "unit": "N·m"
+      },
+      "explanation": "Charge : T = m(g + a) = 20 × 10,3 = 206 N. Treuil : M − T r = J θ'' avec θ'' = a/r = 5,0 rad/s². Donc M = 206 × 0,10 + 0,30 × 5,0 = 22,1 N·m. Avec T = m g, ou sans J θ'', on sous-estime le moteur.",
+      "difficulty": 3
+    }
+  ]
+}
