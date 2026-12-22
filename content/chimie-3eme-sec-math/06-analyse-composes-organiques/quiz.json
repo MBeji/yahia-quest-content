@@ -78,13 +78,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Quelle est la densité par rapport à l'air de la vapeur d'un composé de formule C₄H₁₀ ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(air) = 29 g·mol⁻¹. Arrondir au dixième.",
-      "answerKey": {
-        "value": 2.0,
-        "tolerance": 0.05
-      },
-      "explanation": "M = 4 × 12 + 10 = 58 g·mol⁻¹, puis d = M / 29 = 2,0, soit 2 au dixième près. La densité, quotient de deux masses molaires, n'a pas d'unité.",
+      "prompt": "Quelle est la densité par rapport à l'air de la vapeur d'un composé de formule C₄H₁₀ ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹ ; M(air) = 29 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "2,6"
+        },
+        {
+          "id": "c",
+          "text": "58",
+          "misconceptionTag": "phys.anorg.densite-prise-pour-masse-molaire"
+        },
+        {
+          "id": "d",
+          "text": "2,0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M = 4 × 12 + 10 = 58 g·mol⁻¹, puis d = 58 / 29 = 2,0, sans unité. 58 est la masse molaire, 0,5 le quotient inversé, 2,6 vient d'une division par 22,4, un volume molaire.",
       "difficulty": 2
     },
     {

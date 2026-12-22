@@ -7,41 +7,55 @@
   "displayOrder": 1,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "La combustion complète d'un échantillon azoté libère 36 mL de diazote, mesurés dans des conditions où V_M = 24 L·mol⁻¹. Quelle masse d'azote, en g, contenait l'échantillon ? Donnée : M(N) = 14 g·mol⁻¹. Arrondir au milligramme.",
-      "answerKey": {
-        "value": 0.042,
-        "tolerance": 0.0005,
-        "unit": "g"
-      },
-      "explanation": "n(N₂) = 0,036 / 24 = 1,5 × 10⁻³ mol, donc n(N) = 3,0 × 10⁻³ mol et m(N) = 3,0 × 10⁻³ × 14 = 0,042 g. Chaque molécule N₂ apporte deux atomes.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Laquelle de ces substances est un composé organique ?",
+      "prompt": "Deux hydrocarbures différents ont chacun 5 atomes de carbone par molécule. On brûle complètement une mole de chacun. Que peut-on affirmer à coup sûr ?",
       "options": [
         {
           "id": "a",
-          "text": "Le carbonate de calcium CaCO₃",
+          "text": "Ils sont isomères, car ils ont autant d'atomes de carbone",
+          "misconceptionTag": "phys.anorg.isomeres-meme-nombre-carbone"
+        },
+        {
+          "id": "b",
+          "text": "Ils donnent la même masse de dioxyde de carbone"
+        },
+        {
+          "id": "c",
+          "text": "Ils donnent la même masse de vapeur d'eau"
+        },
+        {
+          "id": "d",
+          "text": "Ils consomment le même volume de dioxygène"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cinq carbones par molécule donnent 5 mol de CO₂ par mole dans les deux cas. L'eau et le dioxygène dépendent aussi du nombre d'atomes H : C₅H₁₂ et C₅H₁₀ en donnent des quantités différentes, et ne sont pas isomères.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On verse de l'acide chlorhydrique sur une poudre blanche : le gaz qui se dégage trouble l'eau de chaux. Que peut-on affirmer de cette poudre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est un composé organique, puisqu'elle contient du carbone",
           "misconceptionTag": "phys.anorg.carbone-suffit"
         },
         {
           "id": "b",
-          "text": "Le monoxyde de carbone CO",
-          "misconceptionTag": "phys.anorg.carbone-suffit"
+          "text": "Elle ne contient pas de carbone, puisque rien n'a brûlé"
         },
         {
           "id": "c",
-          "text": "L'urée, de formule CH₄N₂O"
+          "text": "Elle contient du carbone, mais peut être minérale"
         },
         {
           "id": "d",
-          "text": "L'ammoniac, de formule NH₃"
+          "text": "Elle renferme du dioxyde de carbone déjà formé",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'urée est un composé organique : carbone lié à d'autres éléments. CaCO₃ et CO contiennent du carbone mais sont classés parmi les minéraux, et NH₃ n'a pas de carbone.",
-      "difficulty": 1
+      "explanation": "Le trouble signale CO₂, donc l'élément carbone, qui vient de la poudre : HCl n'en contient pas. Cela ne la rend pas organique : un carbonate, minéral, réagit ainsi. Le CO₂ se forme pendant la réaction ; il n'était pas dans la poudre.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -86,7 +100,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le dihydrogène détone quand on l'enflamme : la pyrolyse l'a libéré du bois, qui contient donc l'élément hydrogène. Ni CO₂ ni N₂ ne s'enflamment.",
+      "explanation": "Le dihydrogène détone quand on l'enflamme : la pyrolyse l'a libéré du bois, qui contient donc l'élément hydrogène. Ni CO₂ ni N₂ ne s'enflamment ; O₂ entretient une flamme, mais n'est pas le gaz inflammable que libère le bois.",
       "difficulty": 1
     },
     {

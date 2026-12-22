@@ -67,24 +67,55 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Un composé contient 91,3 % de carbone en masse. La combustion complète d'un échantillon forme 0,770 g de CO₂. Quelle était la masse de l'échantillon, en g ? Données : M(C) = 12 g·mol⁻¹ ; M(CO₂) = 44 g·mol⁻¹. Arrondir au centième.",
-      "answerKey": {
-        "value": 0.23,
-        "tolerance": 0.005,
-        "unit": "g"
-      },
-      "explanation": "m(C) = 12 × 0,770 / 44 = 0,210 g. Cette masse représente 91,3 % de l'échantillon : m = 0,210 × 100 / 91,3 = 0,23 g.",
+      "prompt": "Un composé contient 91,3 % de carbone en masse. La combustion complète d'un échantillon forme 0,770 g de CO₂. Quelle était la masse de l'échantillon, en g ? Données : M(C) = 12 g·mol⁻¹ ; M(CO₂) = 44 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,23 g"
+        },
+        {
+          "id": "b",
+          "text": "0,84 g",
+          "misconceptionTag": "phys.anorg.masse-produit-prise-pour-element"
+        },
+        {
+          "id": "c",
+          "text": "0,19 g"
+        },
+        {
+          "id": "d",
+          "text": "0,70 g",
+          "misconceptionTag": "phys.anorg.pourcentage-rapporte-au-produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m(C) = 12 × 0,770 / 44 = 0,210 g, soit 91,3 % de l'échantillon : m = 0,210 × 100 / 91,3 = 0,23 g. 0,70 g applique le pourcentage à la masse de CO₂ ; 0,84 g prend tout le CO₂ pour du carbone ; 0,19 g multiplie par 0,913 au lieu de diviser.",
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "La combustion complète d'un échantillon d'hydrocarbure CₓHᵧ, de masse non mesurée, forme 1,76 g de CO₂ et 0,900 g d'eau. Que vaut le rapport y/x ? Données : M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹.",
-      "answerKey": {
-        "value": 2.5,
-        "tolerance": 0.01
-      },
-      "explanation": "n(C) = 1,76 / 44 = 0,040 mol et n(H) = 2 × 0,900 / 18 = 0,100 mol, donc y/x = 0,100 / 0,040 = 2,5. La masse de l'échantillon est inutile pour un rapport.",
+      "prompt": "La combustion complète d'un échantillon d'hydrocarbure CₓHᵧ, de masse non mesurée, forme 1,76 g de CO₂ et 0,540 g d'eau. Qu'établissent ces deux seules mesures ? Données : M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rapport y/x, égal à 1,5, mais pas la valeur de x"
+        },
+        {
+          "id": "b",
+          "text": "La formule brute du composé, qui est C₂H₃",
+          "misconceptionTag": "phys.anorg.pourcentages-suffisent"
+        },
+        {
+          "id": "c",
+          "text": "Le rapport y/x, égal à 0,75, mais pas la valeur de x",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "d",
+          "text": "Aucun résultat, faute de la masse de l'échantillon"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(C) = 1,76 / 44 = 0,040 mol et n(H) = 2 × 0,540 / 18 = 0,060 mol : y/x = 1,5, sans avoir besoin de la masse brûlée. C₄H₆ et C₈H₁₂ conviennent tous deux : il faudrait la masse molaire pour choisir.",
       "difficulty": 2
     },
     {

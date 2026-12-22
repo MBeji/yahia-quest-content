@@ -2,7 +2,7 @@
 
 > 💡 «Ce qu'une flamme emporte n'est pas perdu : on peut le retenir et le peser.»
 
-Bouteille, brosse, ruban adhésif, tissu : brûle un petit morceau de ces objets et une fumée noire apparaît. Huit notions mènent de cette fumée à la formule d'une substance : les deux analyses, la pyrolyse et la combustion, les tests du carbone, de l'hydrogène et de l'azote, les masses des éléments, leurs pourcentages, la masse molaire, la formule brute, puis les isomères. On suppose acquis : la relation n = m / M, l'équation chimique équilibrée, les formules brute et semi-développée.
+Bouteille, brosse, ruban adhésif, tissu : quand un petit morceau de ces objets brûle, une fumée noire apparaît. Huit notions mènent de cette fumée à la formule d'une substance : les deux analyses, la pyrolyse et la combustion, les tests du carbone, de l'hydrogène et de l'azote, les masses des éléments, leurs pourcentages, la masse molaire, la formule brute, puis les isomères. On suppose acquis : la relation n = m / M, l'équation chimique équilibrée, les formules brute et semi-développée.
 
 ## 🧂 Composé organique : quels éléments, et combien
 
@@ -198,11 +198,11 @@ Comment retrouver la masse de chaque élément sans jamais les isoler ?
 <svg viewBox="0 0 340 150"><title>Combustion, puis flacon d'acide sulfurique, flacon d'eau de chaux et mesure du diazote</title>
 <g fill="#f1f5f9" stroke="#0f172a" stroke-width="1.6"><rect x="4" y="45" width="70" height="50" rx="6"/><rect x="92" y="45" width="70" height="50" rx="6"/><rect x="180" y="45" width="70" height="50" rx="6"/><rect x="268" y="45" width="68" height="50" rx="6"/></g>
 <path d="M74 70 H91 M85 65 L91 70 L85 75 M162 70 H179 M173 65 L179 70 L173 75 M250 70 H267 M261 65 L267 70 L261 75" stroke="#0f172a" stroke-width="2" fill="none"/>
-<g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="39" y="67">combustion</text><text x="39" y="83">+ O₂</text><text x="127" y="67">H₂SO₄</text><text x="127" y="83">conc.</text><text x="215" y="67">eau de</text><text x="215" y="83">chaux</text><text x="302" y="74">gaz N₂</text><text x="127" y="118">m(H₂O)</text><text x="215" y="118">m(CO₂)</text><text x="302" y="118">V(N₂)</text></g>
+<g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="39" y="67">four</text><text x="39" y="83">+ O₂</text><text x="127" y="67">H₂SO₄</text><text x="127" y="83">conc.</text><text x="215" y="67">eau de</text><text x="215" y="83">chaux</text><text x="302" y="74">gaz N₂</text><text x="127" y="118">m(H₂O)</text><text x="215" y="118">m(CO₂)</text><text x="302" y="118">V(N₂)</text></g>
 </svg>
 :::
 
-Sur la figure, chaque élément a sa propre mesure ; l'oxygène n'en a aucune.
+Sur la figure, chaque élément a sa propre mesure ; l'oxygène n'en a aucune. L'eau est arrêtée en premier, car l'eau de chaux est une solution aqueuse, qui peut elle aussi retenir de la vapeur d'eau.
 
 ::: exemple Les trois masses dans le liquide
 Observation : 0,290 g de liquide donnent 0,660 g de CO₂ et 0,270 g de H₂O ; M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹.
@@ -434,7 +434,7 @@ Se sont-ils trompés ?
 </svg>
 :::
 
-Sur la figure, un carbone à quatre liaisons simples est tétraédrique, un carbone portant une double liaison est plan, un carbone portant une triple liaison est linéaire. L'oxygène établit deux liaisons et l'azote trois.
+Sur la figure, un carbone à quatre liaisons simples est tétraédrique, un carbone portant une double liaison est plan, un carbone portant une triple liaison est linéaire. L'oxygène établit deux liaisons et l'azote trois. Deux isomères sont deux substances distinctes : leurs propriétés physiques peuvent différer.
 
 ::: exemple Trois couples de formule C₄H₁₀O
 Observation : on compare chaque fois CH₃–CH₂–CH₂–CH₂–OH à un autre modèle de formule C₄H₁₀O.
