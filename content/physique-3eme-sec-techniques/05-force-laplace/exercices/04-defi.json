@@ -1,0 +1,120 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les équilibristes du champ",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le même courant alimente en série un solénoïde et un brin de balance placé à l'intérieur, perpendiculaire à l'axe. La balance est équilibrée avec une masse m. On inverse les bornes du générateur et on double l'intensité. Que faut-il sur le plateau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La même masse m"
+        },
+        {
+          "id": "b",
+          "text": "Une masse 2m"
+        },
+        {
+          "id": "c",
+          "text": "Une masse 4m"
+        },
+        {
+          "id": "d",
+          "text": "Aucune masse : le brin est poussé vers le haut",
+          "misconceptionTag": "phys.mag.inversion-double-ignoree"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Inverser les bornes renverse I dans le brin et B⃗ du solénoïde : F⃗ garde son sens. B est proportionnel à I, donc F = I·ℓ·B est proportionnelle à I² : elle est quadruplée : il faut 4m. 2m oublie que B double aussi, et m suppose la force inchangée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tige horizontale est suspendue à deux fils verticaux, dans un champ horizontal perpendiculaire à elle. En fermant le circuit, la tension de chaque fil passe de 60 mN à 45 mN. On inverse ensuite le courant sans changer son intensité. Quelle est la tension de chaque fil, en millinewtons ?",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0.5,
+        "unit": "mN"
+      },
+      "explanation": "F⃗ est verticale. Sans courant, 2 × 60 = P = 120 mN. Avec courant, les fils sont soulagés de 30 mN : F = 30 mN vers le haut. Courant inversé, F⃗ pointe vers le bas : 2T = 120 + 30, soit T = 75 mN. Répondre 90 mN ajoute toute la force à chaque fil.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tige homogène de poids 100 mN pivote librement en O. Un champ perpendiculaire au plan de rotation couvre une petite portion centrée sur son milieu et y produit une force de 60 mN. Quelle est la valeur de la réaction de l'axe à l'équilibre, en millinewtons ?",
+      "answerKey": {
+        "value": 80,
+        "tolerance": 1,
+        "unit": "mN"
+      },
+      "explanation": "F⃗ et P⃗ s'appliquent au milieu : l'égalité des moments donne sin θ = F/P = 0,60. La somme P⃗ + F⃗ est alors portée par la tige et vaut P·cos θ = 80 mN, donc R = 80 mN. P − F donnerait 40 mN et √(P² + F²) environ 117 mN.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un barreau de rails sans frottement, retenu par un fil horizontal, porte 5,0 A ; les rails sont distants de 10 cm. B⃗, de 0,30 T, est perpendiculaire au barreau et incliné de 35° sur la verticale. Quelle est la tension du fil, en millinewtons ?",
+      "answerKey": {
+        "value": 123,
+        "tolerance": 1,
+        "unit": "mN"
+      },
+      "explanation": "B⃗ est perpendiculaire au barreau : F = I·ℓ·B = 150 mN, perpendiculaire à B⃗, donc inclinée de 35° sur l'horizontale. Seule sa composante horizontale est retenue par le fil : 150 × cos 35° ≈ 123 mN. Ignorer l'inclinaison donnerait 150 mN, prendre le sinus 86 mN.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des rails sont orientés est-ouest et le barreau, nord-sud. Le courant parcourt le barreau du nord au sud et le barreau part vers l'est. Comment les pôles de l'aimant, placés de part et d'autre des rails, sont-ils disposés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pôle nord au-dessus, pôle sud au-dessous"
+        },
+        {
+          "id": "b",
+          "text": "Pôle sud au-dessus, pôle nord au-dessous",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "c",
+          "text": "Pôle nord à l'est, pôle sud à l'ouest",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "d",
+          "text": "Pôle nord au nord, pôle sud au sud",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pouce vers le sud, majeur vers l'est : l'index pointe vers le bas. B⃗ allant du pôle nord vers le pôle sud, le nord est au-dessus. Un champ est-ouest ou nord-sud ne donnerait pas une force vers l'est.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La tige de la figure pend de O et reste verticale grâce à un fil horizontal attaché à son extrémité basse. F vaut 120 mN, d = 15 cm et L = 40 cm. Quelle est la tension du fil ?\n<svg viewBox=\"0 0 230 235\"><title>Tige verticale suspendue en O, force horizontale au point d application à la distance d, fil horizontal attaché en bas</title><line x1=\"80\" y1=\"25\" x2=\"160\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"4\"/><circle cx=\"120\" cy=\"25\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"105\" y=\"20\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><line x1=\"120\" y1=\"100\" x2=\"175\" y2=\"100\" stroke=\"#b91c1c\" stroke-width=\"2.8\"/><polygon points=\"185,100 175,95.5 175,104.5\" fill=\"#b91c1c\"/><text x=\"198\" y=\"105\" text-anchor=\"middle\" fill=\"#b91c1c\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><line x1=\"120\" y1=\"205\" x2=\"30\" y2=\"205\" stroke=\"#b45309\" stroke-width=\"2\"/><line x1=\"30\" y1=\"190\" x2=\"30\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"4\"/><text x=\"70\" y=\"196\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fil</text><line x1=\"205\" y1=\"25\" x2=\"205\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"25\" x2=\"212\" y2=\"25\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"205\" x2=\"212\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"218\" y=\"150\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">L</text><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"144\" y1=\"100\" x2=\"156\" y2=\"100\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"160\" y=\"65\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "45 mN"
+        },
+        {
+          "id": "b",
+          "text": "60 mN"
+        },
+        {
+          "id": "c",
+          "text": "75 mN"
+        },
+        {
+          "id": "d",
+          "text": "120 mN",
+          "misconceptionTag": "phys.mag.equilibre-fil-comme-point"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Moments par rapport à O (le poids, qui passe par l'axe, a un moment nul) : T·L = F·d, soit T = 120 × 15 / 40 = 45 mN. 120 mN égale les forces comme pour un point, 75 mN est la force que reprend l'axe, 60 mN partage F en deux.",
+      "difficulty": 3
+    }
+  ]
+}

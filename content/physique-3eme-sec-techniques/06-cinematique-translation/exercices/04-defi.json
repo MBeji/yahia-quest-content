@@ -1,0 +1,111 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : remonter aux grandeurs du mouvement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un chariot est lâché sans vitesse sur un rail incliné ; on prend O à sa position de départ. Le graphe ci-dessous représente son abscisse x en fonction de t². Quelle est sa vitesse à la date t = 0,60 s, en m/s ?\n\n<svg viewBox=\"0 0 340 184\"><title>Graphe de x en fonction de t² : droite passant par l'origine et par le point (0,50 s² ; 0,75 m)</title><line x1=\"50.0\" y1=\"160.0\" x2=\"318.0\" y2=\"160.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"326.0,160.0 318.0,163.4 318.0,156.6\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"50.0,18.0 53.4,26.0 46.6,26.0\" fill=\"#0f172a\"/><text x=\"320.0\" y=\"178.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t² (s²)</text><text x=\"76.0\" y=\"16.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><polyline points=\"50.0,160.0 290.0,47.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"290.0\" cy=\"47.5\" r=\"4.2\" fill=\"#0f6e56\"/><line x1=\"290.0\" y1=\"160.0\" x2=\"290.0\" y2=\"47.5\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"47.5\" x2=\"290.0\" y2=\"47.5\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"290.0\" y=\"176.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,50</text><text x=\"50.0\" y=\"176.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"44.0\" y=\"51.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,75</text></svg>",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.02,
+        "unit": "m/s"
+      },
+      "explanation": "La droite passant par l'origine montre que x = k t², de pente k = 0,75/0,50 = 1,5 m/s². Comme x = ½ a t², a = 2k = 3,0 m/s². La vitesse vaut v = a t = 3,0 × 0,60 = 1,8 m/s. Prendre la pente pour a donne 0,90 m/s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile en mouvement rectiligne sinusoïdal de période 2,4 s passe par O. Quelle durée minimale lui faut-il pour atteindre ensuite l'élongation égale à la moitié de l'amplitude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20 s"
+        },
+        {
+          "id": "b",
+          "text": "0,30 s"
+        },
+        {
+          "id": "c",
+          "text": "0,60 s"
+        },
+        {
+          "id": "d",
+          "text": "1,0 s"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En prenant t = 0 au passage par O vers les x positifs, x = X_m sin(2πt/T). On résout sin(2πt/T) = 1/2 : 2πt/T = π/6, soit t = T/12 = 0,20 s. La durée 0,30 s suppose un mouvement uniforme (un huitième de période), 0,60 s mène à l'extrémité et 1,0 s correspond au second passage.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile en mouvement rectiligne sinusoïdal atteint une vitesse maximale de 0,60 m/s et une accélération maximale de 3,0 m/s². Quelle est la longueur du segment qu'il parcourt, en cm ?",
+      "answerKey": {
+        "value": 24,
+        "unit": "cm"
+      },
+      "explanation": "On a V_m = ωX_m et A_m = ω²X_m, donc ω = A_m/V_m = 5,0 rad/s et X_m = V_m/ω = 0,12 m. Le segment a pour longueur 2X_m = 0,24 m, soit 24 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un train, en ligne droite, freine avec une accélération constante. Il parcourt 18 m pendant la première seconde du freinage, puis 14 m pendant la deuxième. Quelle distance totale parcourt-il depuis le début du freinage jusqu'à l'arrêt, en m ?",
+      "answerKey": {
+        "value": 50,
+        "unit": "m"
+      },
+      "explanation": "Avec v₀ la vitesse au début : la première seconde donne v₀ + a/2 = 18 ; la deuxième donne la distance en 2 s moins celle en 1 s, soit v₀ + 3a/2 = 14. On en tire a = −4,0 m/s² et v₀ = 20 m/s. Puis 0 − 400 = 2 × (−4,0) × d donne d = 50 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un point a pour équations horaires x = 3t et y = 4t − t² (en m, t en s). À la date où son vecteur vitesse fait un angle de 45° avec l'axe des x, en dessous de celui-ci, quelle est son accélération tangentielle, en m/s², arrondie au centième ?",
+      "answerKey": {
+        "value": 1.41,
+        "tolerance": 0.02,
+        "unit": "m/s²"
+      },
+      "explanation": "v_x = 3 et v_y = 4 − 2t. À 45° sous l'axe, v_y = −v_x = −3, donc t = 3,5 s. On a a⃗ = −2 j⃗ et a_T = (a_x v_x + a_y v_y)/v = (−2)(−3)/√18 = 1,41 m/s². Le signe positif montre qu'il accélère dans la descente.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mobile a pour équation horaire x = −2t² + 12t − 16 (en m, t en s), étudié de t = 0 à t = 5 s. Quelles affirmations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il passe par O aux dates 2 s et 4 s"
+        },
+        {
+          "id": "b",
+          "text": "Il rebrousse chemin à la date 3 s, à l'abscisse 2 m"
+        },
+        {
+          "id": "c",
+          "text": "La distance qu'il parcourt sur l'intervalle est 26 m"
+        },
+        {
+          "id": "d",
+          "text": "La distance qu'il parcourt sur l'intervalle est 10 m"
+        },
+        {
+          "id": "e",
+          "text": "Entre 0 et 3 s son mouvement est accéléré"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "x = −2(t − 2)(t − 4) : passages par O à 2 s et 4 s. v = 12 − 4t s'annule à 3 s, où x = 2 m. On a x(0) = −16 m et x(5) = −6 m : distance = 18 + 8 = 26 m. La valeur 10 m ne compare que les abscisses de départ et d'arrivée. Avant 3 s, v est positive et a négative : le mouvement est retardé.",
+      "difficulty": 3
+    }
+  ]
+}
