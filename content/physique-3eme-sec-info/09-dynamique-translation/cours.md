@@ -173,7 +173,7 @@ Données : m = 18 kg, F = 50 N à 40° au-dessus de l'horizontale, f = 20 N, g =
 
 :::
 
-Une force inclinée **vers le haut** soulage le support (R_n = m g − F sin α) ; inclinée **vers le bas**, elle l'appuie (R_n = m g + F sin α), ici sur un support horizontal.
+Une force inclinée **vers le haut** soulage le support (R_n = m g − F sin α) ; inclinée **vers le bas**, elle le charge davantage (R_n = m g + F sin α), ici sur un support horizontal.
 
 ::: piege
 **Erreur : écrire R_n = m g sans regarder.** La valise appuie avec 144 N et non 176 N, car la poignée la soulève en partie.

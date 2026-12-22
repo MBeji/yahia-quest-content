@@ -36,7 +36,7 @@
         "tolerance": 0.1,
         "unit": "µs"
       },
-      "explanation": "E = 0,50 / 0,040 = 12,5 V·m⁻¹ et a = eE / m = 1,2·10⁹ m·s⁻². Il recule de v₀² / (2a) ≈ 1,0 cm, moins que 4,0 cm, puis revient : t = 2 v₀ / a = 1,0·10⁴ / 1,2·10⁹ = 8,4·10⁻⁶ s, soit 8,4 µs.",
+      "explanation": "E = 0,50 / 0,040 = 12,5 V·m⁻¹ et a = eE / m = 1,198·10⁹ m·s⁻². Il avance de v₀² / (2a) ≈ 1,0 cm, moins que 4,0 cm, s'arrête, puis revient : t = 2 v₀ / a = 1,0·10⁴ / 1,198·10⁹ = 8,35·10⁻⁶ s, soit environ 8,4 µs.",
       "difficulty": 3
     },
     {
@@ -86,28 +86,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans un oscilloscope, on veut que la même tension de déviation déplace le spot deux fois plus. Quelle modification, seule, convient ?",
+      "prompt": "Un électron entre à mi-distance de deux plaques distantes de 2,0 cm, sous une tension de 80 V, avec une vitesse parallèle aux plaques. Il en sort écarté de 0,50 cm de sa direction d'entrée. Quel travail, en électron-volts, la force électrique a-t-elle fourni pendant la traversée ?",
       "options": [
         {
           "id": "a",
-          "text": "Diviser par 2 la vitesse des électrons à la sortie du canon",
-          "misconceptionTag": "phys.elec.deviation-vitesse-au-carre"
+          "text": "0 eV"
         },
         {
           "id": "b",
-          "text": "Diviser par 2 la tension d'accélération du canon"
+          "text": "20 eV"
         },
         {
           "id": "c",
-          "text": "Multiplier par 2 la distance entre les plaques de déviation"
+          "text": "40 eV"
         },
         {
           "id": "d",
-          "text": "Multiplier par 2 à la fois la longueur et l'écart des plaques"
+          "text": "80 eV"
         }
       ],
       "correctOption": "b",
-      "explanation": "Y = L U ℓ / (2 d U₀), car v₀² est proportionnelle à la tension U₀ du canon. Diviser U₀ par 2 double Y. Diviser v₀ par 2 le multiplie par 4, doubler d le divise par 2, et doubler ℓ et d ensemble ne change rien.",
+      "explanation": "Seul le déplacement suivant le champ compte : 0,50 cm sur les 2,0 cm qui séparent les plaques, soit une tension de 80 × 0,50 / 2,0 = 20 V entre l'entrée et la sortie. L'électron, dévié vers la plaque positive, reçoit 20 eV. Le travail serait nul s'il restait sur une équipotentielle ; 40 V séparent le milieu d'une plaque, 80 V les deux plaques : il ne franchit ni l'un ni l'autre de ces écarts.",
       "difficulty": 3
     }
   ]

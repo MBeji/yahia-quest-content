@@ -5,9 +5,9 @@
 - **Équipotentielles** : plans parallèles aux plaques, travail nul le long de l'une d'elles.
 - **Champ** : E = |U| / d, en V·m⁻¹, dirigé vers les potentiels décroissants.
 - **RFD** (poids négligé) : a⃗ = q E⃗ / m, constante.
-- **v⃗₀ parallèle à E⃗** : mouvement rectiligne uniformément varié ; v² = v₀² ± 2 |q| |U| / m.
+- **v⃗₀ parallèle à E⃗** : mouvement rectiligne uniformément varié ; v² = v₀² + 2 |q| |U| / m si la force a le sens de v⃗₀, avec − si elle s'y oppose.
 - **Canon** : v = √(2 e U / m), U entre la cathode et la dernière anode.
 - **v⃗₀ perpendiculaire à E⃗** : x = v₀ t, y = |q| E x² / (2 m v₀²), arc de parabole.
 - **v⃗₀ oblique** : x = v₀ cos α · t, y = ½ a_y t² + v₀ sin α · t ; au sommet, v = v₀ cos α.
-- **Sortie** : ligne droite tangente ; tan β = |q| |U| ℓ / (m d v₀²).
-- **Oscilloscope** : Y = L tan β, proportionnelle à U ; sensibilité verticale U / Y.
+- **Sortie** : ligne droite tangente ; tan β = |q| |U| ℓ / (m d v₀²), ℓ longueur des plaques, d leur écart.
+- **Oscilloscope** : Y = L tan β, L du milieu des plaques à l'écran ; Y est proportionnelle à U ; sensibilité verticale U / Y.
