@@ -76,28 +76,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une barre est posée sur des rails horizontaux distants de 12 cm, dans un champ vertical de 0,40 T, et parcourue par 8,0 A. Un fil horizontal passant sur une poulie la relie à une masse M et la tire à l'opposé de la force de Laplace ; le frottement maximal vaut 0,15 N. Pour quelles valeurs de M reste-t-elle immobile ? (‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "prompt": "Une barre est posée sur des rails horizontaux distants de 14 cm, dans un champ vertical uniforme, et parcourue par 7,0 A. Un fil horizontal passant sur une poulie la relie à une masse M et la tire à l'opposé de la force de Laplace. À cause du frottement, la barre reste immobile pour toutes les masses M de 25 g à 55 g, et seulement pour celles-là. Que vaut ‖B⃗‖ ? (‖g⃗‖ = 9,8 N·kg⁻¹)",
       "options": [
         {
           "id": "a",
-          "text": "De 23,9 g à 39,2 g"
+          "text": "0,15 T"
         },
         {
           "id": "b",
-          "text": "De 39,2 g à 54,5 g"
+          "text": "0,25 T"
         },
         {
           "id": "c",
-          "text": "De 23,9 g à 54,5 g"
+          "text": "0,40 T"
         },
         {
           "id": "d",
-          "text": "De 234 g à 534 g",
-          "misconceptionTag": "phys.mag.force-egale-masse"
+          "text": "0,55 T"
         }
       ],
       "correctOption": "c",
-      "explanation": "F = 8,0 × 0,12 × 0,40 = 0,384 N. L'équilibre exige F − 0,15 ≤ M·g ≤ F + 0,15, soit 0,234 N ≤ M·g ≤ 0,534 N : M de 23,9 g à 54,5 g. Ne retenir qu'un sens du frottement coupe l'intervalle à 39,2 g.",
+      "explanation": "Aux deux limites, M₁·g = F − f_max et M₂·g = F + f_max. En ajoutant : F = (M₁ + M₂)·g/2 = 0,040 × 9,8 = 0,392 N, puis B = F/(I·ℓ) = 0,392/(7,0 × 0,14) = 0,40 T. 0,25 T et 0,55 T oublient le frottement à l'une des limites ; 0,15 T prend la demi-différence, qui donne f_max.",
       "difficulty": 3
     },
     {
@@ -120,11 +119,11 @@
         },
         {
           "id": "b",
-          "text": "Un couple dont le moment est maximal"
+          "text": "Un couple de moment maximal"
         },
         {
           "id": "c",
-          "text": "Opposées, sur une même droite, moment nul"
+          "text": "Opposées et alignées, de moment nul"
         },
         {
           "id": "d",

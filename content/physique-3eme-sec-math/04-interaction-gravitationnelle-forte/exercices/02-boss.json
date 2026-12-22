@@ -1,0 +1,119 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Vecteurs, graphes et champs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On mesure le champ de gravitation d'une planète sphérique en différents points extérieurs et on porte 𝒢 en fonction de 1/r², r étant la distance au centre. En déduire la masse de la planète, en 10²³ kg, arrondie au dixième. (G = 6,67·10⁻¹¹ N·m²·kg⁻²)\n<svg viewBox=\"0 0 340 220\"><title>Valeur du champ de gravitation d'une planète en fonction de l'inverse du carré de la distance à son centre : droite passant par l'origine et trois points repérés</title><line x1=\"50\" y1=\"180\" x2=\"322\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"330,180 321,184.1 321,175.9\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,14 54,23 46,23\" fill=\"#0f172a\"/><line x1=\"126\" y1=\"180\" x2=\"126\" y2=\"136\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"136\" x2=\"126\" y2=\"136\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"126\" y=\"197\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"44\" y=\"140\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,8</text><line x1=\"202\" y1=\"180\" x2=\"202\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"92\" x2=\"202\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"202\" y=\"197\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"44\" y=\"96\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,6</text><line x1=\"278\" y1=\"180\" x2=\"278\" y2=\"48\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"48\" x2=\"278\" y2=\"48\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"278\" y=\"197\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"44\" y=\"52\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,4</text><line x1=\"50\" y1=\"180\" x2=\"300.8\" y2=\"34.8\" stroke=\"#1d4ed8\" stroke-width=\"2.8\"/><circle cx=\"126\" cy=\"136\" r=\"4\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"1\"/><circle cx=\"202\" cy=\"92\" r=\"4\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"1\"/><circle cx=\"278\" cy=\"48\" r=\"4\" fill=\"#1d4ed8\" stroke=\"#1d4ed8\" stroke-width=\"1\"/><text x=\"335\" y=\"214\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1/r² (10⁻¹⁴ m⁻²)</text><text x=\"58\" y=\"18\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">𝒢 (N·kg⁻¹)</text><text x=\"42\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text></svg>",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "× 10²³ kg"
+      },
+      "explanation": "𝒢 = G·M·(1/r²) : la pente de la droite vaut G·M. Elle est 2,4 / (6·10⁻¹⁴) = 4,0·10¹³ N·m²·kg⁻¹, d'où M = 4,0·10¹³ / 6,67·10⁻¹¹ = 6,0·10²³ kg ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois sphères identiques de masse m sont aux sommets A, B et C d'un triangle rectangle isocèle en A, avec AB = AC = a. Quelle est la force gravitationnelle totale exercée sur la sphère en A ?\n<svg viewBox=\"0 0 280 190\"><title>Trois sphères identiques aux sommets d'un triangle rectangle isocèle en A, avec AB = AC = a</title><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"150\" x2=\"190\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"50\" x2=\"190\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M90 138 L102 138 L102 150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><circle cx=\"90\" cy=\"150\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"50\" r=\"10\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"150\" r=\"10\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"70\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"70\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"210\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"72\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text><text x=\"140\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2·G·m²/a², vers le milieu de [BC]"
+        },
+        {
+          "id": "b",
+          "text": "2·G·m²/a², dirigée vers le milieu de [BC]",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        },
+        {
+          "id": "c",
+          "text": "√2·G·m²/a², à l'opposé de [BC]",
+          "misconceptionTag": "phys.grav.gravitation-peut-repousser"
+        },
+        {
+          "id": "d",
+          "text": "4·G·m²/a², vers le milieu de [BC]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque sphère B ou C attire A avec G·m²/a², vers elle ; les deux forces sont perpendiculaires, donc leur somme a pour valeur √2·G·m²/a² et suit la bissectrice, vers le milieu de [BC] ✓. Additionner les valeurs donne 2·G·m²/a². La valeur 4·G·m²/a² remplace les deux sphères par une masse 2m au milieu de [BC], ce qui n'est pas permis.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au sol, le poids d'un corps vaut P₀. On néglige la rotation de la Terre et on prend R = 6 390 km. À quelle altitude son poids n'est-il plus que 0,81·P₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 214 km"
+        },
+        {
+          "id": "b",
+          "text": "7 100 km",
+          "misconceptionTag": "phys.grav.altitude-sans-rayon"
+        },
+        {
+          "id": "c",
+          "text": "1 499 km",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "710 km"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "P/P₀ = R²/(R + h)² = 0,81, donc R/(R + h) = 0,90 et h = R/9 = 710 km ✓. 7 100 km est la distance au centre R + h, pas l'altitude ; 1 499 km suppose une variation en 1/(R + h) ; 1 214 km est 19 % de R, comme si la perte était proportionnelle à h.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux astres sphériques A et B ont leurs centres distants de D. Le champ de gravitation total est nul au point M du segment [AB] tel que AM = 3·D/4. Calcule le rapport M(A)/M(B) des masses.",
+      "answerKey": {
+        "value": 9,
+        "tolerance": 0.01,
+        "unit": "sans unité"
+      },
+      "explanation": "En M, les champs sont opposés et de même valeur : G·M(A)/AM² = G·M(B)/BM². Ainsi M(A)/M(B) = (AM/BM)² = ((3D/4)/(D/4))² = 3² = 9 ✓. Le point neutre est plus loin de l'astre le plus massif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une planète X a la même masse volumique moyenne que la Terre et un rayon double ; toutes deux sont des sphères homogènes, de volume (4/3)·π·R³. Comment le champ de gravitation au sol de X se compare-t-il à celui de la Terre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est multiplié par 8"
+        },
+        {
+          "id": "b",
+          "text": "Il est divisé par 4"
+        },
+        {
+          "id": "c",
+          "text": "Il est multiplié par 2"
+        },
+        {
+          "id": "d",
+          "text": "Il est inchangé"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M = ρ·(4/3)·π·R³, donc 𝒢₀ = G·M/R² = (4/3)·π·G·ρ·R : le champ au sol est proportionnel à R, il est multiplié par 2 ✓. Multiplier par 8 oublie le R² au dénominateur ; diviser par 4 oublie que la masse augmente ; le croire inchangé, c'est penser que la masse volumique fixe à elle seule le champ.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fil à plomb est placé près d'une montagne assimilée à une sphère de masse 2,0·10¹² kg dont le centre S est à la distance horizontale d = 1,0 km de la masse m. De quel angle le fil s'écarte-t-il de la verticale de la Terre, en microradians ? Arrondis à l'unité. (g = 9,8 N·kg⁻¹ ; G = 6,67·10⁻¹¹ N·m²·kg⁻²)\n<svg viewBox=\"0 0 340 180\"><title>Fil à plomb vertical près d'une montagne assimilée à une sphère dont le centre est à la distance horizontale d de la masse</title><path d=\"M14 165 L80 70 L146 165 Z\" fill=\"#d6d3d1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"14\" y1=\"165\" x2=\"330\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"150\" y1=\"30\" x2=\"210\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><circle cx=\"80\" cy=\"140\" r=\"24\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><circle cx=\"180\" cy=\"140\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"140\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"80\" y1=\"140\" x2=\"168\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><polygon points=\"170,140 161,144.1 161,135.9\" fill=\"#0f172a\"/><polygon points=\"80,140 89,135.9 89,144.1\" fill=\"#0f172a\"/><text x=\"124\" y=\"133\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d</text><text x=\"80\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"202\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">m</text></svg>",
+      "answerKey": {
+        "value": 14,
+        "tolerance": 0.5,
+        "unit": "µrad"
+      },
+      "explanation": "La montagne ajoute un champ horizontal 𝒢 = G·M/d² = 6,67·10⁻¹¹ × 2,0·10¹² / (1,0·10³)² = 1,33·10⁻⁴ N·kg⁻¹. Le fil s'aligne sur la somme g⃗ + 𝒢⃗ : tan θ = 𝒢/g = 1,36·10⁻⁵, soit θ ≈ 14 µrad ✓.",
+      "difficulty": 3
+    }
+  ]
+}

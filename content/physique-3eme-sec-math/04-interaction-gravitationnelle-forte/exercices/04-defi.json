@@ -1,0 +1,146 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Du laboratoire au noyau",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux sphères identiques de masse 1,0 kg portent la même charge q. Quelle valeur de |q|, en 10⁻¹¹ C, fait que la répulsion électrique compense exactement l'attraction gravitationnelle ? Arrondis au dixième. (G = 6,67·10⁻¹¹ N·m²·kg⁻² ; K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 8.6,
+        "tolerance": 0.05,
+        "unit": "× 10⁻¹¹ C"
+      },
+      "explanation": "K·q²/r² = G·m²/r² : r disparaît, et |q| = m·√(G/K) = 1,0 × √(6,67·10⁻¹¹ / 9·10⁹) = 8,6·10⁻¹¹ C ✓. L'équilibre des deux forces a lieu quelle que soit la distance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un pendule de torsion vu de dessus, la sphère de plomb P est à 6,0 cm de la sphère de platine A, et la sphère de plomb Q, de même masse, à 6,0 cm de B, de l'autre côté (tige AB de 8,0 cm). En A, quelle fraction du moment dû à P le moment dû à Q retranche-t-il ?\n<svg viewBox=\"0 0 320 240\"><title>Vue de dessus : tige AB de longueur 8,0 cm ; la sphère P est à 6,0 cm de A, perpendiculairement à la tige ; la sphère Q est à 6,0 cm de B, de l'autre côté</title><line x1=\"100\" y1=\"120\" x2=\"220\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"100\" y1=\"120\" x2=\"100\" y2=\"30\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"120\" x2=\"220\" y2=\"210\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"100\" y1=\"120\" x2=\"220\" y2=\"210\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><circle cx=\"100\" cy=\"30\" r=\"15\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"210\" r=\"15\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"120\" r=\"8\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"220\" cy=\"120\" r=\"8\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"120\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><path d=\"M100 108 L112 108 L112 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M220 132 L208 132 L208 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"82\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"238\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"74\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><text x=\"246\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text><text x=\"160\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8,0 cm</text><text x=\"92\" y=\"76\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6,0 cm</text><text x=\"228\" y=\"170\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6,0 cm</text><text x=\"160\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(Δ)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,36"
+        },
+        {
+          "id": "b",
+          "text": "0,60"
+        },
+        {
+          "id": "c",
+          "text": "0,22"
+        },
+        {
+          "id": "d",
+          "text": "0,29"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AQ = √(8,0² + 6,0²) = 10 cm, donc la force de Q sur A vaut (6/10)² = 0,36 fois celle de P. Seule sa composante perpendiculaire à la tige agit sur la rotation : on multiplie par 6/10, soit 0,22 ✓, et elle s'oppose à l'action de P. Oublier la projection donne 0,36 ; oublier la distance donne 0,60 ; projeter avec 8/10 donne 0,29.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une expérience de Cavendish donne : tige 2ℓ = 20 cm, sphères de platine m = 50 g, sphères de plomb M = 30 kg, distance d = 5,0 cm, constante de torsion C = 4,65·10⁻⁷ N·m·rad⁻¹ et torsion α = 59,2 minutes d'arc (1° = 60′). Quelle valeur de G en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,33·10⁻¹⁰ N·m²·kg⁻²",
+          "misconceptionTag": "phys.grav.cavendish-l-au-lieu-de-2l"
+        },
+        {
+          "id": "b",
+          "text": "6,67·10⁻¹¹ N·m²·kg⁻²"
+        },
+        {
+          "id": "c",
+          "text": "3,82·10⁻⁹ N·m²·kg⁻²",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "3,34·10⁻¹¹ N·m²·kg⁻²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "α = (59,2/60)° = 0,987°, soit 1,722·10⁻² rad. G = C·α·d²/(2ℓ·m·M) = 4,65·10⁻⁷ × 1,722·10⁻² × (0,050)² / (0,20 × 0,050 × 30) = 6,67·10⁻¹¹ ✓. Prendre ℓ = 10 cm au lieu de 2ℓ donne le double ; garder α en degrés donne 3,82·10⁻⁹ ; compter 2ℓ = 40 cm donne la moitié.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour une altitude h très petite devant le rayon R de la Terre, quelle expression approche la diminution relative (g₀ − g(h))/g₀ du champ de pesanteur ? On rappelle que 1/(1 + x)² ≈ 1 − 2x quand x est petit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "h / R"
+        },
+        {
+          "id": "b",
+          "text": "2h / R"
+        },
+        {
+          "id": "c",
+          "text": "h² / R²"
+        },
+        {
+          "id": "d",
+          "text": "R / (2h)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g/g₀ = R²/(R + h)² = 1/(1 + h/R)² ≈ 1 − 2h/R, donc (g₀ − g)/g₀ ≈ 2h/R ✓. Pour h = 5 km, on trouve environ 0,16 %, ce que confirme le calcul exact. h/R oublie que le champ varie comme le carré de la distance.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un modèle, trois protons A, B et C occupent les sommets d'un triangle équilatéral de côté d ; chaque couple de protons se repousse avec 40 N. Quelle est la valeur de la résultante des répulsions électriques sur le proton A ?\n<svg viewBox=\"0 0 320 190\"><title>Trois protons A, B et C aux sommets d'un triangle équilatéral de côté d</title><line x1=\"160\" y1=\"40\" x2=\"99.4\" y2=\"145\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"99.4\" y1=\"145\" x2=\"220.6\" y2=\"145\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"220.6\" y1=\"145\" x2=\"160\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><circle cx=\"160\" cy=\"40\" r=\"11\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"99.4\" cy=\"145\" r=\"11\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"220.6\" cy=\"145\" r=\"11\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"182\" y=\"42\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"77.4\" y=\"153\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"242.6\" y=\"153\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"160\" y=\"163\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "80 N",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        },
+        {
+          "id": "b",
+          "text": "40 N"
+        },
+        {
+          "id": "c",
+          "text": "69 N"
+        },
+        {
+          "id": "d",
+          "text": "0 N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux forces sur A, de 40 N chacune, font entre elles un angle de 60° : leur somme vaut 2 × 40 × cos 30° = 69 N, dirigée à l'opposé du triangle ✓. Additionner les valeurs donne 80 N ; une résultante nulle serait celle du système des trois protons, pas celle de A. La cohésion exige donc une attraction forte d'au moins 69 N sur A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un noyau passe de 40 à 80 protons. Quelle description compare correctement l'évolution des répulsions électriques et des attractions fortes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Couples répulsifs doublés, comme le nombre de protons du noyau"
+        },
+        {
+          "id": "b",
+          "text": "Attraction forte accrue autant : la stabilité est conservée",
+          "misconceptionTag": "phys.forte.plus-de-nucleons-plus-stable"
+        },
+        {
+          "id": "c",
+          "text": "Couples répulsifs quadruplés, compensés par la gravitation entre protons",
+          "misconceptionTag": "phys.forte.gravitation-explique-cohesion"
+        },
+        {
+          "id": "d",
+          "text": "Couples répulsifs quadruplés environ ; voisins à peu près constants"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le nombre de couples vaut Z(Z − 1)/2 : 780 pour Z = 40 et 3 160 pour Z = 80, soit environ 4 fois plus. L'interaction forte n'agit qu'entre voisins, dont le nombre par nucléon change peu ✓. La gravitation, environ 10³⁶ fois plus faible que la répulsion entre deux protons, ne compense rien.",
+      "difficulty": 3
+    }
+  ]
+}
