@@ -16211,9 +16211,9 @@
   "phys.dyn.barycentre-cote-inverse": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu donnes le plus grand poids à la partie la plus légère : le centre d'inertie est du côté de la masse la plus lourde",
-      "en": "You give the lighter part the larger weight: the centre of mass lies towards the heavier mass",
-      "ar": "تعطي الوزن الأكبر للجزء الأخفّ: مركز العطالة أقرب إلى الكتلة الأثقل"
+      "fr": "Tu inverses les masses dans la pondération : le centre d'inertie est du côté de la masse la plus lourde",
+      "en": "You swap the masses in the weighting: the centre of mass lies towards the heavier mass",
+      "ar": "تعكس الكتلتين في الترجيح: مركز العطالة أقرب إلى الكتلة الأثقل"
     }
   },
   "phys.dyn.barycentre-moyenne-simple": {
@@ -16221,7 +16221,7 @@
     "labels": {
       "fr": "Tu fais une moyenne simple sans pondérer par les masses : le centre d'inertie est un barycentre",
       "en": "You take a plain average without weighting by mass: the centre of mass is a weighted mean",
-      "ar": "تأخذ المعدّل البسيط دون ترجيح بالكتل، ومركز العطالة هو مركز الكتل"
+      "ar": "تأخذ المعدّل البسيط دون ترجيح بالكتل، ومركز العطالة هو المرجح المعتمد على الكتل"
     }
   },
   "phys.dyn.frottement-sens-inverse": {
@@ -16248,20 +16248,12 @@
       "ar": "تساوي توتّر الخيط بثقل الجسم المعلّق وهو يتسارع: محصّلة القوّتين تساوي m·a"
     }
   },
-  "phys.dyn.acceleration-freinage-sens": {
-    "subject": "phys",
-    "labels": {
-      "fr": "Tu donnes à l'accélération le sens du mouvement alors que le solide ralentit : elle est alors opposée à la vitesse",
-      "en": "You give the acceleration the direction of motion although the body slows down: it then opposes the velocity",
-      "ar": "تجعل التسارع في اتجاه الحركة والجسم يتباطأ: التسارع حينئذ معاكس للسرعة"
-    }
-  },
   "phys.dyn.composante-verticale-signe": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu te trompes de signe pour la composante verticale d'une force inclinée : vers le haut elle soulage le support, vers le bas elle l'appuie",
+      "fr": "Tu te trompes de signe pour la composante verticale d'une force inclinée : vers le haut elle soulage le support, vers le bas elle le charge davantage",
       "en": "You get the sign of the vertical component of an inclined force wrong: upwards it unloads the support, downwards it presses on it",
-      "ar": "تخطئ في إشارة المركّبة العمودية لقوّة مائلة: نحو الأعلى تخفّف على السطح ونحو الأسفل تزيد الضغط"
+      "ar": "تخطئ في إشارة المركّبة الشاقولية لقوّة مائلة: نحو الأعلى تخفّف الضغط على السطح ونحو الأسفل تزيده"
     }
   },
   "phys.dyn.masse-simplifiee-avec-frottement": {
@@ -16270,6 +16262,94 @@
       "fr": "Tu simplifies la masse alors qu'il y a un frottement : a = g·sin α − f/m dépend de la masse",
       "en": "You cancel the mass although there is friction: a = g·sin α − f/m depends on the mass",
       "ar": "تختزل الكتلة مع وجود احتكاك، والحال أنّ a = g·sin α − f/m يتعلّق بالكتلة"
+    }
+  },
+  "phys.elec.ddp-arrivee-moins-depart": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu inverses la différence de potentiel : le travail de A vers B vaut q (V_A − V_B), départ moins arrivée",
+      "en": "You reverse the potential difference: the work from A to B is q (V_A − V_B), start minus end",
+      "ar": "تعكس فرق الكمون: شغل القوة من A إلى B يساوي q (V_A − V_B)، أي كمون الانطلاق ناقص كمون الوصول"
+    }
+  },
+  "phys.elec.travail-mauvaise-composante": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Pour le travail ou la tension, tu ne prends pas la distance comptée suivant le champ : ni la longueur AB ni le décalage perpendiculaire ne conviennent",
+      "en": "For work or voltage you do not use the distance measured along the field: neither the length AB nor the perpendicular offset will do",
+      "ar": "في حساب الشغل أو التوتر لا تأخذ المسافة المقاسة في اتجاه الحقل: لا الطول AB ولا الانزياح العمودي يصلحان"
+    }
+  },
+  "phys.elec.vitesses-ajoutees-sans-carres": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ajoutes ou retranches les vitesses au lieu de leurs carrés : à accélération constante, v² = v₀² + 2 a x",
+      "en": "You add or subtract speeds instead of their squares: with constant acceleration, v² = v₀² + 2 a x",
+      "ar": "تجمع أو تطرح السرعات بدل مربعاتها: عند تسارع ثابت v² = v₀² + 2 a x"
+    }
+  },
+  "phys.elec.sortie-depend-de-la-distance": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que, sous la même tension, des plaques plus écartées changent la vitesse de sortie : l'accélération diminue mais le trajet s'allonge d'autant",
+      "en": "You think that, at the same voltage, wider plates change the exit speed: the acceleration drops but the path grows just as much",
+      "ar": "تظن أن إبعاد الصفيحتين تحت نفس التوتر يغيّر سرعة الخروج: التسارع ينقص لكن المسافة تزداد بنفس النسبة"
+    }
+  },
+  "phys.elec.demi-oublie-loi-horaire": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies le facteur ½ dans la loi horaire d'un mouvement à accélération constante : y = ½ a t², départ sans vitesse sur cet axe",
+      "en": "You forget the factor ½ in the position law for constant acceleration: y = ½ a t², no initial speed along that axis",
+      "ar": "تنسى العامل ½ في المعادلة الزمنية لحركة بتسارع ثابت: y = ½ a t² دون سرعة ابتدائية على هذا المحور"
+    }
+  },
+  "phys.elec.force-acceleration-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds force et accélération : a = F / m, à force égale la particule la plus légère a la plus grande accélération",
+      "en": "You confuse force and acceleration: a = F / m, so with equal forces the lighter particle has the larger acceleration",
+      "ar": "تخلط بين القوة والتسارع: a = F / m، وعند تساوي القوتين يكون تسارع الجسيم الأخف أكبر"
+    }
+  },
+  "phys.elec.canon-anodes-intermediaires": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu fais dépendre la vitesse à la sortie du canon des anodes intermédiaires : seule compte la tension entre la cathode et la dernière anode",
+      "en": "You make the gun exit speed depend on the intermediate anodes: only the voltage between the cathode and the last anode matters",
+      "ar": "تجعل سرعة الخروج من المدفع تتعلق بالمصاعد الوسيطة: وحده التوتر بين المهبط والمصعد الأخير يحددها"
+    }
+  },
+  "phys.elec.deflexion-non-proportionnelle": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ne traites pas la déflexion comme proportionnelle à la tension : Y = K U, U et Y changent dans le même rapport et de même signe",
+      "en": "You do not treat the deflection as proportional to the voltage: Y = K U, U and Y change by the same factor and share their sign",
+      "ar": "لا تعتبر الانحراف على الشاشة متناسبا مع التوتر: Y = K U، ويتغير U وY بنفس النسبة ولهما نفس الإشارة"
+    }
+  },
+  "phys.elec.deviation-vitesse-au-carre": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies que la déviation dépend du carré de la vitesse d'entrée : tan β = |q| E ℓ / (m v₀²)",
+      "en": "You forget that the deflection depends on the square of the entry speed: tan β = |q| E ℓ / (m v₀²)",
+      "ar": "تنسى أن الانحراف يتعلق بمربع سرعة الدخول: tan β = |q| E ℓ / (m v₀²)"
+    }
+  },
+  "phys.elec.deviation-apres-canon-selon-particule": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que des particules accélérées par la même tension puis déviées par le même champ se séparent selon leur charge ou leur masse : q et m se simplifient",
+      "en": "You think particles accelerated by one voltage then deflected by one field separate by charge or mass: q and m cancel out",
+      "ar": "تظن أن جسيمات مسرّعة بنفس التوتر ثم منحرفة بنفس الحقل تتفرق حسب شحنتها أو كتلتها: q وm يختزلان"
+    }
+  },
+  "phys.elec.champ-vers-potentiels-croissants": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu orientes le champ vers les potentiels croissants : E⃗ va de la plaque au potentiel le plus élevé vers l'autre",
+      "en": "You point the field toward increasing potential: E⃗ goes from the higher-potential plate to the lower one",
+      "ar": "توجّه الحقل نحو الكمون المتزايد: E⃗ يتجه من الصفيحة ذات الكمون الأعلى نحو الأخرى"
     }
   }
 }

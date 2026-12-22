@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ Révision : Repères, méthode et mesures",
+  "title": "⭐⭐ Révision : Tension, méthode et mesures",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -8,31 +8,31 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "Associe chaque mouvement au repère le mieux adapté pour l'étudier.",
+      "prompt": "Une cabine d'ascenseur de masse m est tirée par un câble vertical (frottements négligés). Associe chaque mouvement à la valeur T de la tension du câble.",
       "options": [
         {
           "id": "l1",
-          "text": "Un chariot sur un banc de laboratoire"
+          "text": "Elle monte de plus en plus vite"
         },
         {
           "id": "l2",
-          "text": "La planète Mars dans le système solaire"
+          "text": "Elle monte à vitesse constante"
         },
         {
           "id": "l3",
-          "text": "Un satellite de télécommunication autour de la Terre"
+          "text": "Elle monte de moins en moins vite"
         },
         {
           "id": "r1",
-          "text": "Repère de Copernic"
+          "text": "T = m g"
         },
         {
           "id": "r2",
-          "text": "Repère géocentrique"
+          "text": "T < m g"
         },
         {
           "id": "r3",
-          "text": "Repère terrestre"
+          "text": "T > m g"
         }
       ],
       "answerKey": {
@@ -51,32 +51,32 @@
           ]
         ]
       },
-      "explanation": "Au laboratoire, le repère lié au sol suffit. Mars tourne autour du Soleil : on prend Copernic. Un satellite tourne autour de la Terre : on prend le repère géocentrique, qui ne tourne pas avec elle.",
-      "difficulty": 1
+      "explanation": "Axe vers le haut : T − m g = m a. Si la cabine accélère en montant, a > 0 et T > m g ; à vitesse constante, a = 0 et T = m g ; si elle ralentit en montant, a⃗ est vers le bas et T < m g. Ce n'est pas le sens du mouvement qui décide, mais celui de a⃗.",
+      "difficulty": 2
     },
     {
       "type": "ordering",
-      "prompt": "Range les étapes de résolution d'un problème de dynamique.",
+      "prompt": "Une voiture de 1000 kg freine en ligne droite sur une route horizontale ; le frottement vaut 2500 N. Range les lignes de la solution qui donne son accélération.",
       "options": [
         {
           "id": "a",
-          "text": "Projeter la relation vectorielle sur les axes"
+          "text": "Sur l'axe du mouvement : −f = m a"
         },
         {
           "id": "b",
-          "text": "Représenter les forces extérieures appliquées au système"
+          "text": "Forces extérieures : P⃗, R⃗_n et f⃗"
         },
         {
           "id": "c",
-          "text": "Écrire la somme des forces égale à m a⃗"
+          "text": "P⃗ + R⃗_n + f⃗ = m a⃗"
         },
         {
           "id": "d",
-          "text": "Choisir le repère d'étude et le système"
+          "text": "Repère terrestre ; système : la voiture"
         },
         {
           "id": "e",
-          "text": "Calculer la valeur de l'inconnue"
+          "text": "a = −2500/1000 = −2,5 m·s⁻²"
         }
       ],
       "answerKey": {
@@ -88,18 +88,18 @@
           "e"
         ]
       },
-      "explanation": "On ne peut recenser les forces extérieures qu'après avoir défini le système ; la relation vectorielle porte sur ces forces ; on la projette ensuite, et le calcul vient en dernier.",
+      "explanation": "On définit le système avant de recenser les forces extérieures. La relation vectorielle porte sur ces forces ; sa projection donne −f = m a, car P⃗ et R⃗_n sont perpendiculaires à l'axe. Le calcul vient en dernier : a = −2,5 m·s⁻².",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Deux solides de 0,30 kg et 0,20 kg pendent de part et d'autre d'une poulie, reliés par un fil (fil et poulie idéaux, air négligé, g = 9,8 N/kg). On les lâche sans vitesse initiale. Quelle est la valeur de leur accélération, en m·s⁻² (au dixième) ?",
+      "prompt": "Deux solides de 0,35 kg et 0,15 kg pendent de part et d'autre d'une poulie, reliés par un fil (fil et poulie idéaux, air négligé, g = 9,8 N/kg). On les lâche sans vitesse initiale. Quelle est la valeur de leur accélération, en m·s⁻² (au dixième) ?",
       "answerKey": {
-        "value": 2.0,
+        "value": 3.9,
         "tolerance": 0.05,
         "unit": "m·s⁻²"
       },
-      "explanation": "Le plus lourd descend. Pour lui : 0,30 g − T = 0,30 a ; pour l'autre : T − 0,20 g = 0,20 a. En ajoutant : 0,10 × 9,8 = 0,50 a, donc a = 0,98/0,50 ≈ 2 m·s⁻² (soit 2,0 au dixième).",
+      "explanation": "Le plus lourd descend. Pour lui : 0,35 g − T = 0,35 a ; pour l'autre : T − 0,15 g = 0,15 a. En ajoutant : 0,20 × 9,8 = 0,50 a, donc a = 1,96/0,50 ≈ 3,9 m·s⁻².",
       "difficulty": 2
     },
     {

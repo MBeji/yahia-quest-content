@@ -60,7 +60,7 @@ Dans quels repères la RFD est-elle vraie ?
 **Repère galiléen** — Un repère en translation rectiligne et uniforme par rapport au repère de Copernic est galiléen. Le repère de Copernic, galiléen, a son origine au centre d'inertie du système solaire et ses axes dirigés vers des étoiles « fixes ».
 :::
 
-La RFD n'est rigoureusement valable que dans un repère galiléen.
+La RFD n'est rigoureusement valable que dans un repère galiléen. D'un repère galiléen à un autre, les vitesses d'un point diffèrent d'un vecteur constant, dont la dérivée est nulle : l'accélération du point est donc la même dans les deux.
 
 ::: figure Deux repères aux axes de directions fixes : Copernic et géocentrique
 <svg viewBox="0 0 340 195"><title>Deux repères aux axes parallèles : celui de Copernic, centré près du Soleil, et le repère géocentrique, centré sur la Terre</title><path d="M 92 45 Q 219.6 37.9 270 112" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/><circle cx="75" cy="120" r="11" fill="#f59e0b" stroke="#0f172a" stroke-width="1.8"/><circle cx="240" cy="80" r="8" fill="#1d4ed8" stroke="#0f172a" stroke-width="1.8"/><line x1="75" y1="120" x2="123" y2="120" stroke="#0f172a" stroke-width="1.8"/><polygon points="130,120 123,123.4 123,116.6" fill="#0f172a"/><line x1="75" y1="120" x2="75" y2="72" stroke="#0f172a" stroke-width="1.8"/><polygon points="75,65 78.4,72 71.6,72" fill="#0f172a"/><line x1="75" y1="120" x2="47.9" y2="147.1" stroke="#0f172a" stroke-width="1.8"/><polygon points="43,152 45.5,144.6 50.4,149.5" fill="#0f172a"/><line x1="240" y1="80" x2="288" y2="80" stroke="#1d4ed8" stroke-width="1.8"/><polygon points="295,80 288,83.4 288,76.6" fill="#1d4ed8"/><line x1="240" y1="80" x2="240" y2="32" stroke="#1d4ed8" stroke-width="1.8"/><polygon points="240,25 243.4,32 236.6,32" fill="#1d4ed8"/><line x1="240" y1="80" x2="212.9" y2="107.1" stroke="#1d4ed8" stroke-width="1.8"/><polygon points="208,112 210.5,104.6 215.4,109.5" fill="#1d4ed8"/><text x="75" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">Copernic : origine au centre</text><text x="75" y="186" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">du système solaire</text><text x="252" y="135" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">géocentrique : origine</text><text x="252" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">au centre de la Terre</text><text x="172" y="28" text-anchor="middle" font-size="10" font-weight="600" fill="#94a3b8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">trajectoire de la Terre</text></svg>
@@ -123,13 +123,15 @@ $$ ΣF⃗_ext = M a⃗_G $$
 Si le solide est en translation, tous ses points ont la même vitesse et la même accélération, celles de G.
 :::
 
-::: exemple Placer G
+::: exemple Placer G, puis prévoir son mouvement
 
 Boules de masses m₁ = 200 g et m₂ = 400 g, avec G₁G₂ = 60 cm (tige de masse négligeable).
 
 1. G est sur le segment G₁G₂ et vérifie m₁ G₁G = m₂ GG₂.
 2. Avec l'origine en G₁ : G₁G = m₂ × G₁G₂/(m₁ + m₂) = 400 × 60/600 = 40 cm.
 3. Il reste 20 cm jusqu'à G₂ : G est du côté lourd.
+4. On lance l'ensemble, air négligé. Système : les deux boules et la tige. Seule force extérieure : le poids M g⃗ ; les forces entre la tige et les boules sont intérieures, elles ne comptent pas.
+5. M a⃗_G = M g⃗, donc a⃗_G = g⃗ : G se déplace comme un point en chute libre, même si la tige tournoie.
 
 :::
 
@@ -154,16 +156,6 @@ G est le barycentre des masses, et ΣF⃗_ext = M a⃗_G ; les forces intérieur
 Tu tires une valise à roulettes par sa poignée inclinée : la traction ne suit pas la direction du déplacement.
 Comment ne rien oublier et projeter juste ?
 
-::: methode Résoudre un problème de dynamique
-
-1. Choisir le repère d'étude et préciser le système.
-2. Faire le schéma et représenter toutes les forces extérieures.
-3. Écrire ΣF⃗_ext = m a⃗_G.
-4. Projeter sur des axes annoncés, l'un selon le mouvement.
-5. Résoudre et vérifier l'unité.
-
-:::
-
 La réaction R⃗ d'un support a deux composantes : la **normale** R⃗_n, perpendiculaire au support, et la **tangentielle**, le frottement f⃗, opposé à la vitesse quand le solide glisse. Certains énoncés donnent leur rapport, par exemple f = 0,2 R_n.
 
 ::: figure Les forces sur la valise (les forces verticales et les autres ne sont pas à la même échelle)
@@ -185,6 +177,16 @@ Une force inclinée **vers le haut** soulage le support (R_n = m g − F sin α)
 
 ::: piege
 **Erreur : écrire R_n = m g sans regarder.** La valise appuie avec 144 N et non 176 N, car la poignée la soulève en partie.
+:::
+
+::: methode Résoudre un problème de dynamique
+
+1. Choisir le repère d'étude et préciser le système.
+2. Faire le schéma et représenter toutes les forces extérieures.
+3. Écrire ΣF⃗_ext = m a⃗_G.
+4. Projeter sur des axes annoncés, l'un selon le mouvement.
+5. Résoudre et vérifier l'unité.
+
 :::
 
 ::: verifie À toi : poignée horizontale
@@ -210,14 +212,6 @@ De quoi dépend son accélération ?
 
 Sur i⃗, le poids a pour composante m g sin α ; sur j⃗, −m g cos α. La perpendiculaire donne R_n = m g cos α quand seuls le poids et la réaction ont une composante sur j⃗.
 
-::: propriete
-**Accélération d'un solide qui descend** — Plan parfaitement lisse : a = g sin α. Plan rugueux, avec un frottement f supposé constant :
-
-$$ a = g sin α − f/m $$
-
-Parti du repos, le solide ne peut glisser que si f < m g sin α ; sinon il reste immobile et le frottement compense m g sin α. Lancé vers le **haut** de la pente, il a f⃗ dirigé vers le bas : la valeur de sa décélération est g sin α + f/m.
-:::
-
 ::: exemple La caisse sur la rampe
 
 Données : m = 3,0 kg, α = 30°, f = 4,5 N, g = 9,8 N/kg.
@@ -231,6 +225,14 @@ Données : m = 3,0 kg, α = 30°, f = 4,5 N, g = 9,8 N/kg.
 
 ::: piege
 **Erreur : échanger sinus et cosinus.** Teste α = 0° : rien ne doit entraîner le solide le long du plan, donc la composante motrice contient sin α.
+:::
+
+::: propriete
+**Accélération d'un solide qui descend** — Plan parfaitement lisse : a = g sin α. Plan rugueux, avec un frottement f supposé constant :
+
+$$ a = g sin α − f/m $$
+
+Parti du repos, le solide ne peut glisser que si f < m g sin α ; sinon il reste immobile et le frottement compense m g sin α. Lancé vers le **haut** de la pente, il a f⃗ dirigé vers le bas : la valeur de sa décélération est g sin α + f/m.
 :::
 
 ::: verifie À toi : pente douce
@@ -296,10 +298,6 @@ Que dit la RFD quand la vitesse ne change plus ?
 **Isolé, pseudo-isolé** — Un système **isolé** n'est soumis à aucune force extérieure. Un système **pseudo-isolé** est soumis à des forces extérieures dont la somme est nulle.
 :::
 
-::: propriete
-**Principe d'inertie** — Dans un repère galiléen, si à tout instant la somme des forces est nulle, le centre d'inertie est immobile ou en mouvement rectiligne uniforme. Réciproquement, un tel mouvement de G signifie que la somme des forces extérieures est nulle.
-:::
-
 ::: figure Deux forces opposées de même valeur
 <svg viewBox="0 0 340 215"><title>Parachutiste à vitesse constante : la résistance de l'air R compense le poids P</title><path d="M 110 55 Q 170 0 230 55 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><line x1="110" y1="55" x2="170" y2="120" stroke="#94a3b8" stroke-width="1.4"/><line x1="230" y1="55" x2="170" y2="120" stroke="#94a3b8" stroke-width="1.4"/><line x1="170" y1="120" x2="170" y2="53" stroke="#0f6e56" stroke-width="2.4"/><polygon points="170,45 173.4,53 166.6,53" fill="#0f6e56"/><line x1="170" y1="120" x2="170" y2="187" stroke="#0f172a" stroke-width="2.4"/><polygon points="170,195 166.6,187 173.4,187" fill="#0f172a"/><circle cx="170" cy="120" r="6" fill="#0f172a"/><text x="180" y="66" text-anchor="start" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">R</text><text x="180" y="192" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text><line x1="262" y1="90" x2="262" y2="132" stroke="#c2410c" stroke-width="2.4"/><polygon points="262,140 258.6,132 265.4,132" fill="#c2410c"/><text x="276" y="118" text-anchor="start" font-size="11" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v constante</text></svg>
 :::
@@ -316,6 +314,10 @@ Parachutiste et équipement : 80 kg, descente verticale à vitesse constante, g 
 
 ::: piege
 **Erreur : croire qu'une valeur de vitesse constante suffit.** Sur un rond-point parcouru à allure constante, v⃗ change de direction : a⃗ n'est pas nulle et la somme des forces non plus.
+:::
+
+::: propriete
+**Principe d'inertie** — Dans un repère galiléen, si à tout instant la somme des forces est nulle, le centre d'inertie est immobile ou en mouvement rectiligne uniforme. Réciproquement, un tel mouvement de G signifie que la somme des forces extérieures est nulle.
 :::
 
 ::: verifie À toi : le palet
@@ -341,15 +343,6 @@ Parti de l'origine sans vitesse, avec a constante : x = ½ a t². Le graphe de x
 <svg viewBox="0 0 340 210"><title>x en fonction de t² : cinq points alignés sur une droite passant par l'origine</title><line x1="55" y1="170" x2="311" y2="170" stroke="#0f172a" stroke-width="1.6"/><polygon points="318,170 311,173.4 311,166.6" fill="#0f172a"/><line x1="55" y1="170" x2="55" y2="25" stroke="#0f172a" stroke-width="1.6"/><polygon points="55,18 58.4,25 51.6,25" fill="#0f172a"/><text x="316" y="202" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">t² (s²)</text><text x="61" y="14" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x (m)</text><line x1="55" y1="170" x2="55" y2="175" stroke="#0f172a" stroke-width="1.4"/><text x="55" y="188" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0</text><line x1="103" y1="170" x2="103" y2="175" stroke="#0f172a" stroke-width="1.4"/><text x="103" y="188" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,20</text><line x1="151" y1="170" x2="151" y2="175" stroke="#0f172a" stroke-width="1.4"/><text x="151" y="188" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,40</text><line x1="199" y1="170" x2="199" y2="175" stroke="#0f172a" stroke-width="1.4"/><text x="199" y="188" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,60</text><line x1="247" y1="170" x2="247" y2="175" stroke="#0f172a" stroke-width="1.4"/><text x="247" y="188" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,80</text><line x1="295" y1="170" x2="295" y2="175" stroke="#0f172a" stroke-width="1.4"/><text x="295" y="188" text-anchor="middle" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1,0</text><line x1="50" y1="142" x2="55" y2="142" stroke="#0f172a" stroke-width="1.4"/><text x="46" y="146" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,14</text><line x1="50" y1="114" x2="55" y2="114" stroke="#0f172a" stroke-width="1.4"/><text x="46" y="118" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,28</text><line x1="50" y1="86" x2="55" y2="86" stroke="#0f172a" stroke-width="1.4"/><text x="46" y="90" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,42</text><line x1="50" y1="58" x2="55" y2="58" stroke="#0f172a" stroke-width="1.4"/><text x="46" y="62" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,56</text><line x1="50" y1="30" x2="55" y2="30" stroke="#0f172a" stroke-width="1.4"/><text x="46" y="34" text-anchor="end" font-size="10" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,70</text><line x1="55" y1="170" x2="295" y2="30" stroke="#0f6e56" stroke-width="2.2"/><circle cx="103" cy="142" r="3.8" fill="#1d4ed8"/><circle cx="151" cy="114" r="3.8" fill="#1d4ed8"/><circle cx="199" cy="86" r="3.8" fill="#1d4ed8"/><circle cx="247" cy="58" r="3.8" fill="#1d4ed8"/><circle cx="295" cy="30" r="3.8" fill="#1d4ed8"/></svg>
 :::
 
-::: methode Trouver f sur un banc incliné
-
-1. Calculer t² pour chaque position et tracer x = f(t²).
-2. Lire la pente k de la droite, puis a = 2k.
-3. Comparer à g sin α, l'accélération sans frottement.
-4. Calculer f = m (g sin α − a).
-
-:::
-
 ::: exemple Exploiter la droite
 
 Données : m = 0,50 kg, α = 10° (sin 10° = 0,174), g = 9,8 N/kg.
@@ -357,12 +350,21 @@ Données : m = 0,50 kg, α = 10° (sin 10° = 0,174), g = 9,8 N/kg.
 1. La droite passe par l'origine et par (1,0 s² ; 0,70 m) : k = 0,70 m·s⁻².
 2. a = 2k = 1,4 m·s⁻².
 3. g sin α ≈ 1,7 m·s⁻² est plus grand que a : il y a un frottement.
-4. f = 0,50 × (1,71 − 1,4) ≈ 0,15 N.
+4. Sur l'axe de la pente, m g sin α − f = m a, donc f = 0,50 × (1,71 − 1,4) ≈ 0,15 N.
 
 :::
 
 ::: piege
 **Erreur : prendre la pente pour l'accélération.** Ici a vaut le double de la pente : 1,4 et non 0,70 m·s⁻².
+:::
+
+::: methode Trouver f sur un banc incliné
+
+1. Calculer t² pour chaque position et tracer x = f(t²).
+2. Lire la pente k de la droite, puis a = 2k.
+3. Comparer à g sin α, l'accélération sans frottement.
+4. Calculer f = m (g sin α − a).
+
 :::
 
 ::: verifie À toi : un essai sur banc horizontal

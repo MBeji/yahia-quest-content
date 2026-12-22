@@ -2,7 +2,7 @@
 
 - **RFD** (repère galiléen) : F⃗ = m a⃗ ; a⃗ a la direction et le sens de la somme des forces.
 - **Chute libre** : le poids seul, a⃗ = g⃗ quelle que soit la masse.
-- **Repères galiléens** : Copernic (planètes), géocentrique (satellites), terrestre (au sol, approximativement) ; translation rectiligne uniforme par rapport à Copernic.
+- **Repères galiléens** : Copernic (planètes), géocentrique (satellites), terrestre (au sol, approximativement) ; translation rectiligne uniforme par rapport à Copernic. L'accélération d'un point est la même dans deux repères galiléens.
 - **Centre d'inertie** : OG⃗ = Σ mᵢ OGᵢ⃗ / Σ mᵢ ; G est du côté des masses lourdes.
 - **Théorème** : ΣF⃗_ext = M a⃗_G ; les forces intérieures ne comptent pas.
 - **Démarche** : repère, système, forces, RFD, projection.

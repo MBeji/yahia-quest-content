@@ -105,27 +105,30 @@
       "difficulty": 3
     },
     {
-      "prompt": "Sur un sol parfaitement lisse, une force horizontale de 30 N pousse un bloc de 6,0 kg, qui pousse à son tour devant lui un bloc de 4,0 kg en contact avec lui. Quelle est la valeur de la force que subit le bloc de 4,0 kg de la part de l'autre ?",
+      "prompt": "Un solide S de 2,0 kg monte à vitesse constante le long d'un plan incliné de 30°. Il est tiré par un fil parallèle à la pente, qui passe sur une poulie et porte un solide suspendu (fil et poulie idéaux). Le frottement sur S vaut 2,0 N ; g = 9,8 N/kg ; sin 30° = 0,50 ; cos 30° = 0,866. Quelle est la masse du solide suspendu ?\n<svg viewBox=\"0 0 340 200\"><title>Solide S sur un plan incliné de 30 degrés, relié par un fil passant sur une poulie au sommet à un solide suspendu</title><polygon points=\"40,180 200,87.6 200,180\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"156.7,112.6 122.1,132.6 108.1,108.4 142.7,88.4\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"148.7\" y1=\"98.7\" x2=\"209.3\" y2=\"63.7\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"87.6\" x2=\"213.3\" y2=\"70.7\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"213.3\" cy=\"70.7\" r=\"8\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"221.3\" y1=\"70.7\" x2=\"221.3\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"207.3\" y=\"122\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"118\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S</text><text x=\"86\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30°</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "12 N"
+          "text": "0,80 kg",
+          "misconceptionTag": "phys.dyn.frottement-sens-inverse"
         },
         {
           "id": "b",
-          "text": "15 N"
+          "text": "1,0 kg",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         },
         {
           "id": "c",
-          "text": "18 N"
+          "text": "1,2 kg"
         },
         {
           "id": "d",
-          "text": "30 N"
+          "text": "1,9 kg",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Les deux blocs ont la même accélération : a = 30/10 = 3,0 m·s⁻². Le bloc de 4,0 kg ne subit horizontalement que la poussée de l'autre : F = 4,0 × 3,0 = 12 N.",
+      "correctOption": "c",
+      "explanation": "Vitesse constante : la somme des forces est nulle sur chaque solide. Solide suspendu : T = m₁ g. Solide S, qui monte : T = m g sin 30° + f = 9,8 + 2,0 = 11,8 N, car le frottement est dirigé vers le bas de la pente. Donc m₁ = 11,8/9,8 ≈ 1,2 kg.",
       "difficulty": 3
     }
   ]

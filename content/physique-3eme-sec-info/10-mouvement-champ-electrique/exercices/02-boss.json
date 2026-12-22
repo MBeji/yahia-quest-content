@@ -1,0 +1,107 @@
+{
+  "title": "⭐⭐⭐ Boss : Accélérer, freiner, dévier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un proton de vitesse 4,0·10⁵ m·s⁻¹ entre par le trou d'une plaque, vers une seconde plaque située à 6,0 cm, dans un champ qui s'oppose à sa vitesse. Quelle est la plus petite valeur de la tension |U| entre les plaques qui l'empêche d'atteindre la seconde, en volts ? (masse du proton m = 1,67·10⁻²⁷ kg ; e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": 835,
+        "tolerance": 5,
+        "unit": "V"
+      },
+      "explanation": "À la limite, le proton arrive avec une vitesse nulle : 0 = v₀² − 2 e |U| / m. Donc |U| = m v₀² / (2e) = 1,67·10⁻²⁷ × 1,6·10¹¹ / 3,2·10⁻¹⁹ = 835 V. La distance de 6,0 cm ne sert pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un électron de vitesse 8,0·10⁶ m·s⁻¹ passe par le trou d'une plaque. Le champ, uniforme, a le sens de v⃗₀. La tension entre les deux plaques a pour valeur 100 V. Avec quelle vitesse atteint-il la seconde plaque ? (masse de l'électron m = 9,1·10⁻³¹ kg ; e = 1,6·10⁻¹⁹ C)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,1·10⁶ m·s⁻¹",
+          "misconceptionTag": "phys.elec.vitesses-ajoutees-sans-carres"
+        },
+        {
+          "id": "b",
+          "text": "5,4·10⁶ m·s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "6,8·10⁶ m·s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "1,0·10⁷ m·s⁻¹",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La charge est négative : la force est opposée à E⃗, donc à v⃗₀, et l'électron est freiné. v² = v₀² − 2eU/m = 6,4·10¹³ − 3,5·10¹³ = 2,9·10¹³, donc v = 5,4·10⁶ m·s⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un proton (3,0·10⁵ m·s⁻¹) part de O avec un angle de 30° au-dessus de l'axe Ox, dans un champ uniforme vertical dirigé vers le bas. Il revient sur l'axe Ox à 5,0 cm de O. Quelle est la valeur du champ, en kV·m⁻¹, au dixième ? (masse du proton m = 1,67·10⁻²⁷ kg ; e = 1,6·10⁻¹⁹ C ; sin 30° = 0,50 ; cos 30° = 0,866)",
+      "answerKey": {
+        "value": 16.3,
+        "tolerance": 0.2,
+        "unit": "kV·m⁻¹"
+      },
+      "explanation": "Retour sur l'axe : y = 0, soit x = 2 v₀² sin α cos α / a. Donc a = 2 × 9,0·10¹⁰ × 0,50 × 0,866 / 0,050 = 1,56·10¹² m·s⁻², puis E = m a / e = 16,3 kV·m⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des électrons entrent horizontalement entre deux plaques horizontales de longueur 4,0 cm, distantes de 1,5 cm, sous 90 V. Sur un écran situé à 25 cm du milieu des plaques, le spot se déplace de 4,0 cm. Quelle est leur vitesse d'entrée, en 10⁷ m·s⁻¹, au dixième ? (masse de l'électron m = 9,1·10⁻³¹ kg ; e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": 1.6,
+        "tolerance": 0.05,
+        "unit": "10⁷ m·s⁻¹"
+      },
+      "explanation": "tan β = Y / L = 4,0 / 25 = 0,16. Or tan β = e U ℓ / (m d v₀²), donc v₀² = 1,6·10⁻¹⁹ × 90 × 0,040 / (9,1·10⁻³¹ × 0,015 × 0,16) = 2,64·10¹⁴, soit v₀ = 1,6·10⁷ m·s⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron (vitesse 2,0·10⁷ m·s⁻¹) entre à mi-distance de deux plaques distantes de 1,0 cm, de longueur 5,0 cm, parallèlement à elles. Quelle tension maximale, en volts, le laisse sortir sans toucher une plaque ? (masse de l'électron m = 9,1·10⁻³¹ kg ; e = 1,6·10⁻¹⁹ C)",
+      "answerKey": {
+        "value": 91,
+        "tolerance": 1,
+        "unit": "V"
+      },
+      "explanation": "Il faut y ≤ d/2 à la sortie : e U ℓ² / (2 m d v₀²) = d / 2, soit U = m d² v₀² / (e ℓ²) = 9,1·10⁻³¹ × 1,0·10⁻⁴ × 4,0·10¹⁴ / (1,6·10⁻¹⁹ × 2,5·10⁻³) = 91 V.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un proton et une particule α (charge 2e, masse 4 fois plus grande), partis du repos, sont accélérés par la même tension, puis entrent au même point, perpendiculairement au champ, entre les mêmes plaques de déviation. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le proton dévie davantage, car il est quatre fois plus léger",
+          "misconceptionTag": "phys.elec.deviation-apres-canon-selon-particule"
+        },
+        {
+          "id": "b",
+          "text": "La particule α dévie davantage, car sa charge est double",
+          "misconceptionTag": "phys.elec.deviation-apres-canon-selon-particule"
+        },
+        {
+          "id": "c",
+          "text": "Le proton dévie moins, car il sort plus vite de l'accélérateur",
+          "misconceptionTag": "phys.elec.deviation-apres-canon-selon-particule"
+        },
+        {
+          "id": "d",
+          "text": "Elles suivent la même courbe, car q et m disparaissent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Après accélération, v₀² = 2 q U₀ / m. La déviation y = q E x² / (2 m v₀²) devient y = E x² / (4 U₀) : ni q ni m n'y figurent. Les deux particules suivent la même parabole, à des vitesses différentes.",
+      "difficulty": 3
+    }
+  ]
+}
