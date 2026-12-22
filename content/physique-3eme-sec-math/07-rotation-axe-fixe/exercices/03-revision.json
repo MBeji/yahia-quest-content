@@ -1,0 +1,152 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Horaires, graphes et frottements",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Pour mesurer le couple de frottement d'un volant de moment d'inertie J connu, on le lance au moteur puis on débraye. Range les étapes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relever la vitesse angulaire à l'instant du débrayage"
+        },
+        {
+          "id": "b",
+          "text": "Compter les tours jusqu'à l'arrêt complet"
+        },
+        {
+          "id": "c",
+          "text": "Calculer θ'' par la relation des carrés des vitesses"
+        },
+        {
+          "id": "d",
+          "text": "Appliquer ℳf = J θ'' pour obtenir le moment"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On mesure d'abord θ'₁ au débrayage, puis le nombre de tours jusqu'à l'arrêt. Avec θ'₂ = 0 et Δθ = 2π n, la relation θ'₂² − θ'₁² = 2 θ'' Δθ donne θ'', puis la relation fondamentale donne ℳf.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un point à 20 cm de l'axe appartient à un solide d'abscisse angulaire θ = 1,5 t² + 6t (rad, s). Quelle est sa vitesse linéaire à t = 2,0 s, en m/s ?",
+      "answerKey": {
+        "value": 2.4,
+        "unit": "m/s",
+        "tolerance": 0.05
+      },
+      "explanation": "θ' = 3t + 6 = 12 rad/s à t = 2,0 s. v = R θ' = 0,20 × 12 = 2,4 m/s ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un volant d'accélération angulaire constante θ'' = 5,0 rad/s² passe de 10 rad/s à 30 rad/s, sans changer de sens. Combien de tours effectue-t-il pendant cette phase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,32",
+          "misconceptionTag": "phys.rot.carres-oublies"
+        },
+        {
+          "id": "b",
+          "text": "6,4"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "80",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "θ'₂² − θ'₁² = 2 θ'' Δθ donne Δθ = (900 − 100)/(2 × 5,0) = 80 rad, soit 80/(2π) ≈ 13 tours ✓. La valeur 6,4 vient de (30 − 10)², qui n'est pas la différence des carrés.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le graphe donne la vitesse angulaire d'un rotor (sens de rotation positif). Combien de tours fait-il entre 0 et 20 s ?\n<svg viewBox=\"0 0 345 185\"><title>Vitesse angulaire : montee de 0 a 20 rad/s en 4 s, palier jusqu'a 10 s, descente a zero a 20 s</title><line x1=\"45\" y1=\"160\" x2=\"316\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"325,160 316,164 316,156\" fill=\"#0f172a\"/><line x1=\"45\" y1=\"160\" x2=\"45\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"45,14 49,23 41,23\" fill=\"#0f172a\"/><text x=\"330\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"55\" y=\"16\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">θ' (rad/s)</text><line x1=\"97\" y1=\"157\" x2=\"97\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"97\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"175\" y1=\"157\" x2=\"175\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"175\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"305\" y1=\"157\" x2=\"305\" y2=\"163\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"305\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"45\" y1=\"40\" x2=\"175\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"30\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"97\" y1=\"40\" x2=\"97\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"45,160 97,40 175,40 305,160\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/></svg>",
+      "answerKey": {
+        "value": 41.4,
+        "unit": "tours",
+        "tolerance": 0.5
+      },
+      "explanation": "L'angle balayé est l'aire sous la courbe : 4 × 20/2 + 6 × 20 + 10 × 20/2 = 40 + 120 + 100 = 260 rad. n = 260/(2π) ≈ 41,4 tours ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une roue (J = 0,040 kg·m²) tourne à 1200 tours par minute, sens pris positif. Débrayée, elle s'arrête après 50 tours. Quel est le moment ℳf des frottements, supposé constant, en N·m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6,3",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "b",
+          "text": "−1,0"
+        },
+        {
+          "id": "c",
+          "text": "−0,025",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "d",
+          "text": "+1,0",
+          "misconceptionTag": "phys.rot.signe-moment-frottement-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "θ'₀ = 2π × 20 = 125,7 rad/s et Δθ = 100π = 314 rad. θ'' = −125,7²/(2 × 314) = −25,1 rad/s², d'où ℳf = J θ'' ≈ −1,0 N·m ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un rotor tourne à vitesse angulaire constante autour d'un axe fixe passant par son centre d'inertie G. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme des moments des forces par rapport à l'axe est nulle"
+        },
+        {
+          "id": "b",
+          "text": "La somme des forces extérieures est nulle"
+        },
+        {
+          "id": "c",
+          "text": "Chaque point du rotor a une accélération nulle"
+        },
+        {
+          "id": "d",
+          "text": "Tous les points ont la même vitesse linéaire"
+        },
+        {
+          "id": "e",
+          "text": "Un frottement éventuel est compensé par un autre couple"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "θ'' = 0 impose Σℳ = J θ'' = 0, donc un frottement doit être compensé. G est sur l'axe, donc a⃗_G = 0⃗ et ΣF⃗ = 0⃗. Les points hors de l'axe gardent a⃗ = R θ'² N⃗ et des vitesses R θ' différentes.",
+      "difficulty": 2
+    }
+  ]
+}

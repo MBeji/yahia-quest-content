@@ -1,0 +1,202 @@
+{
+  "title": "Test de compréhension ⭐ : Solide en mouvement de rotation",
+  "questions": [
+    {
+      "prompt": "Sur un disque qui tourne autour de son axe, le point B est trois fois plus loin de l'axe que le point A. Compare leurs vitesses angulaires et linéaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ'_B = 3 θ'_A et v_B = 3 v_A",
+          "misconceptionTag": "phys.rot.vitesse-angulaire-selon-rayon"
+        },
+        {
+          "id": "b",
+          "text": "θ'_B = θ'_A et v_B = v_A",
+          "misconceptionTag": "phys.rot.meme-vitesse-lineaire"
+        },
+        {
+          "id": "c",
+          "text": "θ'_B = θ'_A et v_B = v_A/3"
+        },
+        {
+          "id": "d",
+          "text": "θ'_B = θ'_A et v_B = 3 v_A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Tous les points d'un solide ont la même vitesse angulaire, puisqu'ils balaient le même angle. La vitesse linéaire v = R θ' est proportionnelle au rayon : v_B = 3 v_A ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un tambour tourne à 900 tours par minute. Quelle est la vitesse linéaire, en m/s, d'un point situé à 25 cm de l'axe ?",
+      "answerKey": {
+        "value": 23.6,
+        "unit": "m/s",
+        "tolerance": 0.5
+      },
+      "explanation": "900 tours par minute font 15 tours par seconde, donc θ' = 2π × 15 = 94,2 rad/s. v = R θ' = 0,25 × 94,2 ≈ 23,6 m/s ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un point à 0,50 m de l'axe a, à un instant, θ' = 4,0 rad/s et θ'' = 12 rad/s². Quelle est la valeur de son accélération, en m/s² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0",
+          "misconceptionTag": "phys.rot.composante-normale-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "8,0",
+          "misconceptionTag": "phys.rot.composante-tangentielle-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "14",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a_t = R θ'' = 6,0 m/s² et a_n = R θ'² = 8,0 m/s². Elles sont perpendiculaires : a = √(36 + 64) = 10 m/s² ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une hélice tourne en mouvement uniforme. Que peut-on dire du vecteur accélération d'un point d'une pale, hors de l'axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est nul, car la vitesse angulaire reste constante",
+          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
+        },
+        {
+          "id": "b",
+          "text": "Il est tangent au cercle et de valeur constante",
+          "misconceptionTag": "phys.rot.tangente-normale-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Il est dirigé vers l'extérieur et de valeur constante",
+          "misconceptionTag": "phys.rot.force-centrifuge-ajoutee"
+        },
+        {
+          "id": "d",
+          "text": "Il est dirigé vers l'axe et de valeur constante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "θ'' = 0 donne a_t = 0, mais a_n = R θ'² ≠ 0 : le vecteur est dirigé vers l'axe, avec une valeur constante et une direction qui tourne avec le point ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'abscisse angulaire d'un solide est θ = −2t² + 8t + 1 (rad, s). Comment qualifier sa rotation à t = 3 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accélérée, dans le sens positif"
+        },
+        {
+          "id": "b",
+          "text": "Retardée, dans le sens positif",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "c",
+          "text": "Accélérée, dans le sens négatif"
+        },
+        {
+          "id": "d",
+          "text": "Retardée, dans le sens négatif",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "θ' = −4t + 8 = −4 rad/s et θ'' = −4 rad/s² à t = 3 s. Le solide tourne dans le sens négatif et θ' θ'' > 0 : la rotation est accélérée ✓. Le signe de θ'' seul ne suffit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une bille attachée à un fil tourne à vitesse constante sur une table horizontale sans frottement. Quelle est la somme des forces qui agissent sur elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tension du fil, dirigée vers le centre"
+        },
+        {
+          "id": "b",
+          "text": "Nulle : tension et force centrifuge s'opposent",
+          "misconceptionTag": "phys.rot.force-centrifuge-ajoutee"
+        },
+        {
+          "id": "c",
+          "text": "Nulle : la valeur de la vitesse est constante",
+          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
+        },
+        {
+          "id": "d",
+          "text": "Une force tangente, qui entretient le mouvement",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le poids et la réaction de la table se compensent ; il reste la tension, qui crée l'accélération centripète a⃗ = R θ'² N⃗ ✓. Aucun corps n'exerce de force centrifuge ni de force tangente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une jante, un disque plein et une sphère pleine ont la même masse et le même rayon. Lequel a le plus grand moment d'inertie par rapport à son axe de symétrie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sphère pleine",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Le disque plein",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "Les trois ont le même",
+          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "La jante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "J vaut m R² pour la jante, ½ m R² pour le disque et (2/5) m R² pour la sphère. La jante a toute sa masse à la distance R de l'axe ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un moteur de moment 6,0 N·m entraîne un solide (J = 0,90 kg·m²) freiné par un couple de frottement de moment 1,5 N·m en valeur absolue. Quelle est son accélération angulaire, en rad/s² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,1"
+        },
+        {
+          "id": "b",
+          "text": "5,0"
+        },
+        {
+          "id": "c",
+          "text": "6,7",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "8,3",
+          "misconceptionTag": "phys.rot.signe-moment-frottement-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le frottement s'oppose au moteur : Σℳ = 6,0 − 1,5 = 4,5 N·m et θ'' = Σℳ/J = 4,5/0,90 = 5,0 rad/s² ✓.",
+      "difficulty": 2
+    }
+  ]
+}

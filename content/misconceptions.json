@@ -12392,6 +12392,158 @@
       "ar": "تُبقي للاحتكاك الاتجاه نفسه صعودًا ونزولًا، بينما يعاكس الحركة دائمًا وينعكس اتجاهه عند الانقلاب"
     }
   },
+  "phys.rot.meme-vitesse-lineaire": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu donnes la même vitesse linéaire à tous les points d'un solide en rotation : seule la vitesse angulaire est commune, v = R θ'",
+      "en": "You give every point of a rotating solid the same linear speed: only the angular speed is shared, v = R θ'",
+      "ar": "تنسب إلى جميع نقاط الجسم الدائر السرعة الخطية نفسها: المشترك هو السرعة الزاوية فقط، v = R θ'"
+    }
+  },
+  "phys.rot.vitesse-angulaire-selon-rayon": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que la vitesse angulaire dépend de la distance à l'axe : elle est la même pour tous les points du solide",
+      "en": "You think angular speed depends on the distance to the axis: it is the same for every point of the solid",
+      "ar": "تظنّ أنّ السرعة الزاوية تتعلّق بالبعد عن المحور: هي نفسها لكلّ نقاط الجسم"
+    }
+  },
+  "phys.rot.tours-non-convertis": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu mélanges tours, tours par seconde, radians et rad/s : un tour vaut 2π radians",
+      "en": "You mix up turns, revolutions per second, radians and rad/s: one turn is 2π radians",
+      "ar": "تخلط بين الدورات والدورات في الثانية والراديان و rad/s: الدورة تساوي 2π راديان"
+    }
+  },
+  "phys.rot.composante-normale-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la composante normale R θ'² : elle existe dès que le point tourne",
+      "en": "You drop the normal component R θ'²: it exists as soon as the point moves round",
+      "ar": "تُهمل المركّبة الناظمية R θ'² وهي موجودة ما دامت النقطة تدور"
+    }
+  },
+  "phys.rot.composante-tangentielle-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la composante tangentielle R θ'' alors que la vitesse varie",
+      "en": "You drop the tangential component R θ'' although the speed is changing",
+      "ar": "تُهمل المركّبة المماسية R θ'' رغم أنّ قيمة السرعة تتغيّر"
+    }
+  },
+  "phys.rot.tangente-normale-inversees": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu places l'accélération sur la tangente : à vitesse angulaire constante, elle est normale, dirigée vers l'axe",
+      "en": "You put the acceleration along the tangent: at constant angular speed it is normal, towards the axis",
+      "ar": "تجعل التسارع على المماس: عند ثبوت السرعة الزاوية يكون ناظميّا نحو المحور"
+    }
+  },
+  "phys.rot.carres-oublies": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu écris la relation sans les carrés : θ'₂² − θ'₁² = 2 θ'' (θ₂ − θ₁)",
+      "en": "You write the relation without the squares: θ'₂² − θ'₁² = 2 θ'' (θ₂ − θ₁)",
+      "ar": "تكتب العلاقة دون المربّعين: θ'₂² − θ'₁² = 2 θ'' (θ₂ − θ₁)"
+    }
+  },
+  "phys.rot.angle-net-pour-angle-balaye": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends l'angle net pour l'angle total balayé alors que le solide rebrousse chemin",
+      "en": "You take the net angle for the total angle swept although the solid turns back",
+      "ar": "تأخذ الزاوية الصافية مكان الزاوية الجملية رغم انعكاس منحى الدوران"
+    }
+  },
+  "phys.rot.rayon-longueur-a-vide": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la longueur à vide comme rayon du cercle : le rayon est la longueur du ressort tendu",
+      "en": "You take the natural length as the circle's radius: the radius is the stretched length",
+      "ar": "تأخذ الطول الأصلي للنابض شعاعا للدائرة: الشعاع هو طوله وهو ممدود"
+    }
+  },
+  "phys.rot.longueur-prise-pour-allongement": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la longueur du ressort pour son allongement dans F = k (ℓ − ℓ₀)",
+      "en": "You use the spring's length instead of its extension in F = k (ℓ − ℓ₀)",
+      "ar": "تأخذ طول النابض مكان استطالته في F = k (ℓ − ℓ₀)"
+    }
+  },
+  "phys.rot.force-centrifuge-ajoutee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ajoutes une force centrifuge au bilan : dans le référentiel terrestre aucun corps ne l'exerce",
+      "en": "You add a centrifugal force to the free-body list: in the ground frame nothing exerts it",
+      "ar": "تضيف قوة طاردة إلى حصيلة القوى: لا يسلّطها أيّ جسم في المرجع الأرضي"
+    }
+  },
+  "phys.rot.forme-du-solide-ignoree": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ignores la forme du solide : J dépend de la répartition de la masse (m R² pour la jante, ½ m R² pour le disque)",
+      "en": "You ignore the solid's shape: J depends on how mass is spread (m R² for a rim, ½ m R² for a disc)",
+      "ar": "تتجاهل شكل الجسم: J يتعلّق بتوزّع الكتلة (m R² للإطار و ½ m R² للقرص)"
+    }
+  },
+  "phys.rot.signe-moment-frottement-ignore": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de signe pour le couple de frottement : il s'oppose à la rotation",
+      "en": "You get the sign of the friction couple wrong: it opposes the rotation",
+      "ar": "تخطئ في إشارة عزم الاحتكاك: هو يعاكس الدوران"
+    }
+  },
+  "phys.rot.tension-egale-poids": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la tension du fil égale au poids suspendu alors que le solide accélère",
+      "en": "You set the string tension equal to the hanging weight although the body accelerates",
+      "ar": "تأخذ توتّر الخيط مساويا للثقل المعلّق رغم أنّ الجسم متسارع"
+    }
+  },
+  "phys.rot.inertie-poulie-negligee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu négliges le moment d'inertie de la poulie",
+      "en": "You neglect the pulley's moment of inertia",
+      "ar": "تُهمل عزم قصور البكرة"
+    }
+  },
+  "phys.rot.demi-oublie": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies le facteur 2 ou ½ d'une loi horaire ou de v² = 2 a h",
+      "en": "You forget the factor 2 or ½ in a time law or in v² = 2 a h",
+      "ar": "تنسى العامل 2 أو ½ في المعادلة الزمنية أو في v² = 2 a h"
+    }
+  },
+  "phys.rot.inertie-support-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies le moment d'inertie du support devant celui des masses ajoutées",
+      "en": "You forget the carrier's moment of inertia next to that of the added masses",
+      "ar": "تنسى عزم قصور الحامل أمام عزم الكتل المضافة"
+    }
+  },
+  "phys.rot.duree-proportionnelle-a-j": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la durée proportionnelle à J : à angle et couple donnés, t est proportionnel à √J",
+      "en": "You take the duration as proportional to J: for a given angle and torque, t goes as √J",
+      "ar": "تجعل المدّة متناسبة مع J: لزاوية وعزم معيّنين تتناسب t مع √J"
+    }
+  },
+  "phys.rot.masse-prise-pour-moment": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges le sens de rotation par les masses seules : ce sont les moments m g R qui décident",
+      "en": "You decide the direction of rotation from the masses alone: the torques m g R decide",
+      "ar": "تحدّد منحى الدوران بالكتلتين فقط: العزمان m g R هما الفيصل"
+    }
+  },
   "phys.ec.proportionnelle-a-v": {
     "subject": "phys",
     "labels": {
