@@ -1,0 +1,156 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des réactions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un alcane A de masse molaire 72 g·mol⁻¹ peut donner exactement trois dérivés monochlorés. Quel est A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pentane"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylbutane",
+          "misconceptionTag": "phys.hcr.hydrogenes-equivalents-ignores"
+        },
+        {
+          "id": "c",
+          "text": "2,2-diméthylpropane",
+          "misconceptionTag": "phys.hcr.hydrogenes-equivalents-ignores"
+        },
+        {
+          "id": "d",
+          "text": "2-méthylpropane",
+          "misconceptionTag": "phys.hc.masse-molaire-mal-ecrite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "14n + 2 = 72 donne n = 5. Parmi les isomères C₅H₁₂, le pentane a trois places différentes (carbones 1, 2 et 3), le 2-méthylbutane quatre et le 2,2-diméthylpropane une seule. Le 2-méthylpropane n'a que quatre carbones.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un mélange de 1 mmol de propane et 1 mmol de propène reste longtemps à la lumière avec du dibrome en excès. Que vaut la masse de dibrome consommée ? Donnée : M(Br) = 80 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,16 g exactement, car seul le propène réagit",
+          "misconceptionTag": "phys.hcr.lumiere-condition-inversee"
+        },
+        {
+          "id": "b",
+          "text": "Moins de 0,16 g, car la lumière freine l'addition",
+          "misconceptionTag": "phys.hcr.lumiere-condition-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Plus de 0,16 g, car le propane réagit aussi"
+        },
+        {
+          "id": "d",
+          "text": "0 g, car les deux gaz empêchent toute réaction",
+          "misconceptionTag": "phys.hcr.substitution-addition-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le propène additionne 1 mmol de Br₂, soit 0,16 g. À la lumière, le propane subit en plus des substitutions, qui consomment aussi du dibrome.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échantillon de 0,30 mol, fait d'éthène et d'éthyne, fixe au maximum 0,50 mol de dibrome. Quelle quantité d'éthyne contient-il, en mol ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "mol"
+      },
+      "explanation": "Une mole d'éthène fixe 1 mol de Br₂, une mole d'éthyne en fixe 2. Avec x mol d'éthyne : 2x + (0,30 − x) = 0,50, donc x = 0,2 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec l'eau, lequel de ces alcènes donne un alcool majoritaire dont le OH est porté par un carbone lié à trois autres carbones ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "But-1-ène",
+          "misconceptionTag": "phys.hcr.oh-carbone-plus-hydrogene"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylpropène"
+        },
+        {
+          "id": "c",
+          "text": "But-2-ène",
+          "misconceptionTag": "phys.hcr.hydrogenes-equivalents-ignores"
+        },
+        {
+          "id": "d",
+          "text": "3-méthylbut-1-ène",
+          "misconceptionTag": "phys.hcr.oh-carbone-plus-hydrogene"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 2-méthylpropène donne surtout H₃C–C(OH)(CH₃)–CH₃ : OH va sur le carbone double sans H, lié à trois carbones. Les trois autres donnent surtout un OH sur un carbone lié à deux carbones seulement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut 1 mol de dérivé C₂H₄Cl₂. Combien de moles de dichlore consomme-t-on par addition sur l'éthène, puis par substitution sur l'éthane ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 par addition et 1 par substitution",
+          "misconceptionTag": "phys.hcr.hydracide-oublie"
+        },
+        {
+          "id": "b",
+          "text": "2 par addition et 1 par substitution",
+          "misconceptionTag": "phys.hcr.substitution-addition-confondues"
+        },
+        {
+          "id": "c",
+          "text": "2 par addition et 2 par substitution",
+          "misconceptionTag": "phys.hcr.un-seul-atome-fixe"
+        },
+        {
+          "id": "d",
+          "text": "1 par addition et 2 par substitution"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C₂H₄ + Cl₂ → C₂H₄Cl₂ : un seul Cl₂. C₂H₆ + 2 Cl₂ → C₂H₄Cl₂ + 2 HCl : deux Cl₂, dont la moitié des atomes part dans HCl.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les réactions au cours desquelles chaque carbone garde sa géométrie de départ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chloration du méthane à la lumière"
+        },
+        {
+          "id": "b",
+          "text": "Addition du dibrome sur l'éthène"
+        },
+        {
+          "id": "c",
+          "text": "Bromation du butane à la lumière"
+        },
+        {
+          "id": "d",
+          "text": "Addition de l'eau sur l'éthyne"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Les substitutions conservent les carbones tétraédriques. Une addition change la géométrie : les carbones plans de l'éthène, ou alignés de l'éthyne, sont modifiés.",
+      "difficulty": 3
+    }
+  ]
+}

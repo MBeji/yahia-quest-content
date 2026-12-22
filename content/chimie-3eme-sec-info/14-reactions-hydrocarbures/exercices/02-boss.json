@@ -1,0 +1,129 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien des liaisons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Combien de dérivés monochlorés différents peut donner le 2-méthylpentane H₃C–CH(CH₃)–CH₂–CH₂–CH₃ ? (On compte les formules semi-développées différentes.)",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les places différentes sont : un CH₃ porté du côté du carbone 2 (les deux sont équivalents), le carbone 2, le carbone 3, le carbone 4 et le carbone 5. Cela fait 5 dérivés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'addition du dibrome sur un alcène donne BrH₂C–CHBr–CH(CH₃)–CH₃. Quel est cet alcène ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2-méthylbut-2-ène",
+          "misconceptionTag": "phys.hc.indice-liaison-multiple-pas-minimal"
+        },
+        {
+          "id": "b",
+          "text": "2-méthylbut-1-ène",
+          "misconceptionTag": "phys.hc.meme-molecule-prise-pour-isomere"
+        },
+        {
+          "id": "c",
+          "text": "Pent-1-ène",
+          "misconceptionTag": "phys.hc.meme-molecule-prise-pour-isomere"
+        },
+        {
+          "id": "d",
+          "text": "3-méthylbut-1-ène"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On retire les deux Br et on remet la double liaison entre les carbones qui les portaient : H₂C=CH–CH(CH₃)–CH₃, le 3-méthylbut-1-ène. La chaîne carbonée reste la même.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La monochloration d'un alcane donne un dérivé contenant 38,4 % de chlore en masse. Combien d'atomes de carbone l'alcane possède-t-il ? Données : M(H) = 1 ; M(C) = 12 ; M(Cl) = 35,5 g·mol⁻¹ ; 35,5 / 0,384 ≈ 92,4.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Le dérivé s'écrit CₙH₂ₙ₊₁Cl, de masse molaire 14n + 36,5. 35,5 / M = 0,384 donne M ≈ 92,4 ; 14n ≈ 55,9, donc n = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À l'obscurité, un mélange de 48 cm³ de propane et de propène consomme 0,24 g de dibrome. Quel est le volume de propane, en cm³ ? Données : V_M = 24 L·mol⁻¹ ; M(Br) = 80 g·mol⁻¹.",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.5,
+        "unit": "cm³"
+      },
+      "explanation": "Seul le propène réagit. n(Br₂) = 0,24 / 160 = 1,5 × 10⁻³ mol, donc autant de propène, soit 36 cm³. Le propane occupe 48 − 36 = 12 cm³.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tous les alcènes dont l'alcool majoritaire, avec l'eau, est H₃C–C(OH)(CH₃)–CH₂–CH₃.",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂C=C(CH₃)–CH₂–CH₃"
+        },
+        {
+          "id": "b",
+          "text": "H₃C–C(CH₃)=CH–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "H₂C=CH–CH(CH₃)–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "H₂C=CH–CH₂–CH₂–CH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Les deux premiers ont le bon squelette, et le carbone qui porte la ramification a le moins de H : il reçoit OH. Avec H₂C=CH–CH(CH₃)–CH₃, OH va surtout sur le carbone 2, voisin de la ramification. La chaîne linéaire ne peut pas donner un alcool ramifié.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On additionne l'eau sur l'hex-2-ène H₃C–CH=CH–CH₂–CH₂–CH₃. Que peut-on affirmer avec la règle du cours ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La règle ne désigne ici aucun alcool majoritaire"
+        },
+        {
+          "id": "b",
+          "text": "L'alcool majoritaire a OH sur le carbone 1, au bout de la chaîne",
+          "misconceptionTag": "phys.hcr.oh-carbone-plus-hydrogene"
+        },
+        {
+          "id": "c",
+          "text": "Un seul alcool se forme, car chaque carbone double porte un H",
+          "misconceptionTag": "phys.hcr.hydrogenes-equivalents-ignores"
+        },
+        {
+          "id": "d",
+          "text": "L'eau remplace un H et la double liaison reste en place",
+          "misconceptionTag": "phys.hcr.substitution-addition-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les carbones 2 et 3 portent chacun un H, et la molécule n'est pas symétrique : OH sur le carbone 2 ou sur le carbone 3 donne deux alcools différents, que la règle ne départage pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la lumière, 0,10 mol d'éthane donne un seul dérivé chloré C₂H₆₋ₓClₓ et 0,30 mol de chlorure d'hydrogène. Combien vaut x ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Chaque H remplacé libère une molécule HCl. x = n(HCl) / n(C₂H₆) = 0,30 / 0,10 = 3 : le dérivé est C₂H₃Cl₃.",
+      "difficulty": 2
+    }
+  ]
+}
