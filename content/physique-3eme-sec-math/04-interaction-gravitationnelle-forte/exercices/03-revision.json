@@ -1,0 +1,181 @@
+{
+  "title": "⭐⭐ Révision : De la balance à l'orbite",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un dynamomètre gradué en newtons soutient un même corps à Tunis puis au pôle, au niveau de la mer. Que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'indication et la masse du corps augmentent toutes deux",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        },
+        {
+          "id": "b",
+          "text": "L'indication augmente et la masse du corps reste la même"
+        },
+        {
+          "id": "c",
+          "text": "L'indication est inchangée et la masse du corps augmente",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        },
+        {
+          "id": "d",
+          "text": "L'indication diminue et la masse du corps reste la même"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "‖g⃗₀‖ passe d'environ 9,80 N·kg⁻¹ à Tunis à 9,83 N·kg⁻¹ au pôle : le poids P = m·g, lu au dynamomètre, augmente, et la masse ne dépend pas du lieu ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un satellite de masse m est à l'altitude h au-dessus d'une planète sphérique de masse M et de rayon R. Quelle est la valeur de la force qu'il subit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G·M·m / h²",
+          "misconceptionTag": "phys.grav.altitude-sans-rayon"
+        },
+        {
+          "id": "b",
+          "text": "G·M·m / (R² + h²)"
+        },
+        {
+          "id": "c",
+          "text": "G·M·m / (R + h)²"
+        },
+        {
+          "id": "d",
+          "text": "G·M·m / (R + h)",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La planète sphérique agit comme un point placé en son centre : r = R + h, et F = G·M·m/(R + h)² ✓. La distance h seule est comptée depuis la surface ; R² + h² n'est pas le carré de R + h ; la loi est en 1/r², pas en 1/r.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre la démonstration de la relation g(h) = g₀·R²/(R + h)², la rotation de la Terre étant négligée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assimiler le poids d'un corps de masse m à la force de gravitation exercée par la Terre"
+        },
+        {
+          "id": "b",
+          "text": "Simplifier par m pour obtenir g(h) = G·M/(R + h)²"
+        },
+        {
+          "id": "c",
+          "text": "Appliquer ce résultat au cas h = 0 pour obtenir g₀ = G·M/R²"
+        },
+        {
+          "id": "d",
+          "text": "Diviser g(h) par g₀ : G et M disparaissent de l'expression"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On part de P⃗ = F⃗, ce qui donne m·g = G·M·m/(R + h)² ; la simplification par m fournit g(h) ; son cas h = 0 donne g₀ ; le quotient des deux élimine G et M.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au sol d'une planète sphérique de masse 4,9·10²⁴ kg, une boule d'acier de 50 kg pèse 443 N. On néglige la rotation de la planète. Calcule son rayon, en 10³ km, arrondi au dixième. (G = 6,67·10⁻¹¹ N·m²·kg⁻²)",
+      "answerKey": {
+        "value": 6.1,
+        "tolerance": 0.05,
+        "unit": "× 10³ km"
+      },
+      "explanation": "Au sol, P = G·M·m/R², donc R² = G·M·m/P = 6,67·10⁻¹¹ × 4,9·10²⁴ × 50 / 443 = 3,69·10¹³ m². D'où R = 6,07·10⁶ m, soit 6,1 en milliers de kilomètres ✓. Il ne faut pas oublier la racine carrée, puis la conversion des mètres en kilomètres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, les courbes 1 et 2 donnent l'allure des valeurs de deux forces entre deux protons : la répulsion électrique et l'attraction forte. Que conclure à la distance d = 8·10⁻¹⁵ m ?\n<svg viewBox=\"0 0 340 210\"><title>Deux courbes schématiques, 1 (trait plein) et 2 (tirets), des valeurs de deux forces entre deux protons en fonction de la distance d</title><line x1=\"40\" y1=\"170\" x2=\"327\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"335,170 326,174.1 326,165.9\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"40,12 44,21 36,21\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"40\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"96\" y1=\"170\" x2=\"96\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"96\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"152\" y1=\"170\" x2=\"152\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"152\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"208\" y1=\"170\" x2=\"208\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"208\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"264\" y1=\"170\" x2=\"264\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"264\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"320\" y1=\"170\" x2=\"320\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"320\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><text x=\"325\" y=\"204\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d (10⁻¹⁵ m)</text><text x=\"48\" y=\"18\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><polyline points=\"68,35 73.6,76.2 79.2,101.1 84.8,117.3 90.4,128.3 96,136.2 101.6,142.1 107.2,146.6 112.8,150 118.4,152.8 124,155 129.6,156.8 135.2,158.3 140.8,159.6 146.4,160.7 152,161.6 157.6,162.3 163.2,163 168.8,163.6 174.4,164.1 180,164.6 185.6,165 191.2,165.4 196.8,165.7 202.4,166 208,166.2 213.6,166.5 219.2,166.7 224.8,166.9 230.4,167.1 236,167.2 241.6,167.4 247.2,167.5 252.8,167.7 258.4,167.8 264,167.9 269.6,168 275.2,168.1 280.8,168.2 286.4,168.3 292,168.3 297.6,168.4 303.2,168.5 308.8,168.5 314.4,168.6 320,168.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polyline points=\"68,20 79.2,28 87.6,48 96,78 104.4,122 112.8,150 124,164 140.8,169 180,170 320,170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><text x=\"86.6\" y=\"20\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"152\" y=\"151.6\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La courbe 2 est électrique : à cette distance, seule la forte agit",
+          "misconceptionTag": "phys.forte.forte-longue-portee"
+        },
+        {
+          "id": "b",
+          "text": "La courbe 2 est la forte : à cette distance, la répulsion l'emporte"
+        },
+        {
+          "id": "c",
+          "text": "La courbe 1 est la forte : sa portée lui fait dominer à cette distance",
+          "misconceptionTag": "phys.forte.forte-longue-portee"
+        },
+        {
+          "id": "d",
+          "text": "La courbe 1 est électrique : la forte reste pourtant la plus grande",
+          "misconceptionTag": "phys.forte.forte-longue-portee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force électrique décroît en 1/d² sans s'annuler : c'est la courbe 1. La courbe 2 (tirets), qui s'effondre vers 3·10⁻¹⁵ m, est l'interaction forte, de courte portée. À 8·10⁻¹⁵ m, la répulsion électrique domine ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un pendule de torsion, on double la longueur 2ℓ de la tige en gardant C, m, M et la distance d. Que devient l'angle α à l'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est doublé, car le moment du couple gravitationnel est doublé"
+        },
+        {
+          "id": "b",
+          "text": "Il est inchangé, car la valeur de chacune des deux forces ne change pas"
+        },
+        {
+          "id": "c",
+          "text": "Il est quadruplé, car le moment varie comme le carré de 2ℓ"
+        },
+        {
+          "id": "d",
+          "text": "Il est divisé par deux, car la tige est devenue plus longue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque force vaut G·m·M/d², inchangée, mais le moment du couple est F·2ℓ : il double, et α = F·2ℓ/C double ✓. La force ne dépend pas de la longueur de la tige, mais son moment, si.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un satellite tourne autour de la Terre T, dans le sens marqué sur le cercle. Quand il est en M, on suppose que toute force disparaît. Quelle demi-droite de la figure suit-il ensuite ?\n<svg viewBox=\"0 0 320 240\"><title>Satellite en M au sommet d'une orbite circulaire, parcourue vers la gauche en M ; quatre demi-droites numérotées issues de M</title><circle cx=\"160\" cy=\"130\" r=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"130\" r=\"20\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"130\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><polygon points=\"94.2,106.1 95.2,96.2 102.2,100.3\" fill=\"#0f172a\"/><line x1=\"160\" y1=\"60\" x2=\"78\" y2=\"60\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"70,60 79,56 79,64\" fill=\"#1d4ed8\"/><line x1=\"160\" y1=\"60\" x2=\"242\" y2=\"60\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"250,60 241,64 241,56\" fill=\"#1d4ed8\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"18\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"160,10 164.1,19 155.9,19\" fill=\"#1d4ed8\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"97\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"160,105 155.9,96 164.1,96\" fill=\"#1d4ed8\"/><circle cx=\"160\" cy=\"60\" r=\"7\" fill=\"#e5e7eb\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"172\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><text x=\"174\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"174\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"146\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><text x=\"261\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La demi-droite 1"
+        },
+        {
+          "id": "b",
+          "text": "La demi-droite 2"
+        },
+        {
+          "id": "c",
+          "text": "La demi-droite 3",
+          "misconceptionTag": "phys.grav.orbite-attraction-compensee"
+        },
+        {
+          "id": "d",
+          "text": "La demi-droite 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans force, le principe d'inertie impose un mouvement rectiligne uniforme dans la direction de la vitesse au point M, tangente à l'orbite et dans le sens du mouvement : la demi-droite 1 ✓. La demi-droite 3, radiale vers l'extérieur, suppose une force qui repoussait le satellite et que l'attraction compensait.",
+      "difficulty": 2
+    }
+  ]
+}
