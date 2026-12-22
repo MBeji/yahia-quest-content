@@ -1,0 +1,125 @@
+{
+  "title": "Boss ⭐⭐⭐ : Trier, dévier, compter",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un proton tourne dans une chambre à champ uniforme sur un cercle de rayon 12 cm avec une énergie cinétique de 30 keV. Quelle est la valeur de la force de Lorentz, en 10⁻¹⁴ N (au dixième) ? Donnée : 1 eV = 1,6·10⁻¹⁹ J.",
+      "answerKey": {
+        "value": 8.0,
+        "tolerance": 0.1,
+        "unit": "10⁻¹⁴ N"
+      },
+      "explanation": "F = m v² / R et m v² = 2 Ec : F = 2 × 30·10³ × 1,6·10⁻¹⁹ / 0,12 = 8,0·10⁻¹⁴ N. Ni la masse ni le champ ne sont nécessaires. Oublier le facteur 2 donne 4,0.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Des ions partis du repos sont accélérés sous la même tension puis déviés par le même champ. Coche les couples d'ions que l'appareil NE sépare PAS (masses proportionnelles aux nombres de masse).",
+      "options": [
+        {
+          "id": "a",
+          "text": "¹²C⁺ et ²⁴Mg²⁺"
+        },
+        {
+          "id": "b",
+          "text": "¹⁴N⁺ et ²⁸Si²⁺"
+        },
+        {
+          "id": "c",
+          "text": "¹²C⁺ et ²⁴Mg⁺"
+        },
+        {
+          "id": "d",
+          "text": "¹⁶O⁺ et ¹⁶O²⁺"
+        },
+        {
+          "id": "e",
+          "text": "⁷Li⁺ et ¹⁴N⁺"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Le rayon est proportionnel à √(m / |q|) : deux ions de même rapport masse sur charge arrivent au même point. 12/1 = 24/2 et 14/1 = 28/2. Les autres couples ont des rapports différents : 12 et 24, 16 et 8, 7 et 14.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un électron tourne dans un champ uniforme de 1,2·10⁻³ T, sa vitesse étant perpendiculaire au champ. Combien de tours COMPLETS effectue-t-il en 1,0 µs ? Données : e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg.",
+      "answerKey": {
+        "value": 33,
+        "tolerance": 0,
+        "unit": "tours"
+      },
+      "explanation": "T = 2π m / (e B) = 2,98·10⁻⁸ s. Le rapport 1,0·10⁻⁶ / 2,98·10⁻⁸ vaut 33,6 : 33 tours sont achevés, le 34ᵉ ne l'est pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un filtre de vitesse, E pointe vers le bas, B entre dans la page et les ions arrivent de la gauche. Le filtre laisse passer tout droit la vitesse v₀. Un ion NÉGATIF arrive moins vite que v₀. De quel côté est-il dévié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le haut de la page"
+        },
+        {
+          "id": "b",
+          "text": "Vers le bas de la page"
+        },
+        {
+          "id": "c",
+          "text": "Il reste sur sa ligne droite"
+        },
+        {
+          "id": "d",
+          "text": "Vers l'intérieur de la page"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur une charge négative, la force électrique est opposée à E, donc vers le haut, et la force magnétique vers le bas. Celle-ci vaut |q| v B, plus petite que |q| E quand v est inférieure à v₀ = E / B : la force électrique l'emporte, vers le haut.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une ligne sépare deux régions. Le champ sort de la page des deux côtés : 0,20 T dans la région 1 et 0,50 T dans la région 2. Un proton à 2,0·10⁶ m/s part de M comme sur la figure et revient à la ligne en N après un demi-cercle dans chaque région. Quelle est la distance MN, en cm (au dixième) ? Données : e = 1,6·10⁻¹⁹ C ; m = 1,67·10⁻²⁷ kg.\n<svg viewBox=\"0 0 340 215\"><title>Deux régions à champs sortants : partant de M vers le haut, le proton décrit un grand demi-cercle dans la région 1 puis un petit dans la région 2 et revient à la frontière en N</title><circle cx=\"30\" cy=\"30\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"30\" cy=\"85\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"85\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"30\" cy=\"160\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"160\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"30\" cy=\"205\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"205\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"90\" cy=\"30\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"30\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"90\" cy=\"85\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"85\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"90\" cy=\"160\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"160\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"90\" cy=\"205\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"205\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"150\" cy=\"30\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"30\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"150\" cy=\"85\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"85\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"150\" cy=\"160\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"160\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"150\" cy=\"205\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"205\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"210\" cy=\"30\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"30\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"210\" cy=\"85\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"85\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"210\" cy=\"160\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"160\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"210\" cy=\"205\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"205\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"270\" cy=\"30\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"270\" cy=\"30\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"270\" cy=\"85\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"270\" cy=\"85\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"270\" cy=\"160\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"270\" cy=\"160\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"270\" cy=\"205\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"270\" cy=\"205\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"320\" cy=\"30\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"320\" cy=\"30\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"320\" cy=\"85\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"320\" cy=\"85\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"320\" cy=\"160\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"320\" cy=\"160\" r=\"2\" fill=\"#0f6e56\"/><circle cx=\"320\" cy=\"205\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#0f6e56\" stroke-width=\"1.6\"/><circle cx=\"320\" cy=\"205\" r=\"2\" fill=\"#0f6e56\"/><line x1=\"10.0\" y1=\"125.0\" x2=\"330.0\" y2=\"125.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><path d=\"M60 125 A93.9 93.9 0 0 1 247.9 125 A37.6 37.6 0 0 1 172.7 125\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.6\"/><line x1=\"60.0\" y1=\"125.0\" x2=\"60.0\" y2=\"100.0\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><polygon points=\"60.0,91.0 64.0,100.0 56.0,100.0\" fill=\"#1d4ed8\"/><text x=\"52.0\" y=\"103.0\" text-anchor=\"end\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text><circle cx=\"60.0\" cy=\"125.0\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"172.7\" cy=\"125.0\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"52.0\" y=\"141.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"164.7\" y=\"141.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">N</text><text x=\"18.0\" y=\"48.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">région 1</text><text x=\"18.0\" y=\"188.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">région 2</text></svg>",
+      "answerKey": {
+        "value": 12.5,
+        "tolerance": 0.2,
+        "unit": "cm"
+      },
+      "explanation": "R₁ = m v / (e B₁) = 10,4 cm et R₂ = m v / (e B₂) = 4,2 cm. Le premier demi-cercle avance de 2R₁, le second recule de 2R₂ : MN = 2 (R₁ − R₂) = 12,5 cm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des ions partis du repos sont accélérés sous la tension U puis décrivent un demi-cercle de rayon R dans le champ B. On double à la fois U et B. Que devient le rayon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est divisé par √2"
+        },
+        {
+          "id": "b",
+          "text": "Il est multiplié par √2"
+        },
+        {
+          "id": "c",
+          "text": "Il reste égal à R"
+        },
+        {
+          "id": "d",
+          "text": "Il est divisé par 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R = (1/B) √(2 m U / |q|) : doubler U multiplie R par √2, doubler B le divise par 2, soit une division par √2 au total. Croire à la compensation traite R comme proportionnel à U ; diviser par 2 oublie l'effet de U.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+- **Déviation d'un faisceau** : une particule chargée en mouvement dans B⃗ subit la force de Lorentz ; son poids est négligé. Les rayons cathodiques sont des électrons.
+- **Direction et sens** : F⃗ est perpendiculaire à v⃗ et à B⃗ ; règle des trois doigts de la main droite (pouce q v⃗, index B⃗, majeur F⃗).
+- **Valeur** : F = |q| v B |sin α|, α angle entre q v⃗ et B⃗ ; nulle si v = 0 ou v⃗ colinéaire à B⃗, maximale à angle droit.
+- **Vitesse** : le travail de F⃗ est nul, donc la valeur v reste constante ; l'accélération est perpendiculaire à v⃗.
+- **Cercle** : si v⃗ ⊥ B⃗, mouvement circulaire uniforme, R = m v / (|q| B) et T = 2π m / (|q| B), indépendante de v. Si v⃗ est oblique, hélice ; si v⃗ est parallèle à B⃗, droite.
+- **Spectrographe de masse** : accélération ½ m v² = |q| U, puis demi-cercle ; distance d'impact 2R = (2 / B) √(2 m U / |q|).
+- **Filtre de vitesse** : champs E⃗ et B⃗ croisés, forces opposées ; seuls les ions de vitesse v = E / B vont tout droit.
+- **Traces** : la courbure donne le signe de q ; un rayon qui diminue indique une particule qui ralentit dans la matière.

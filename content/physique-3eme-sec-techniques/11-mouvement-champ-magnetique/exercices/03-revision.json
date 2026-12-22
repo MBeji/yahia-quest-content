@@ -1,0 +1,180 @@
+{
+  "title": "Révision ⭐⭐ : Relier les grandeurs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Une particule tourne avec la période T. Associe chaque modification à la nouvelle période, les autres grandeurs restant inchangées.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "La vitesse est triplée"
+        },
+        {
+          "id": "l2",
+          "text": "Le champ est doublé"
+        },
+        {
+          "id": "l3",
+          "text": "La masse est quadruplée"
+        },
+        {
+          "id": "l4",
+          "text": "La charge et le champ sont doublés"
+        },
+        {
+          "id": "r1",
+          "text": "T / 4"
+        },
+        {
+          "id": "r2",
+          "text": "T / 2"
+        },
+        {
+          "id": "r3",
+          "text": "T"
+        },
+        {
+          "id": "r4",
+          "text": "4 T"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "T = 2π m / (|q| B) : la vitesse n'y figure pas, doubler B divise T par 2, quadrupler m la multiplie par 4, doubler q et B la divise par 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux protons de même vitesse en valeur traversent le même champ uniforme, l'un à 40° et l'autre à 140° des lignes de champ, les deux vitesses et le champ étant dans le plan de la page et les vitesses du même côté de la ligne de champ. Compare les forces.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Même valeur et même sens"
+        },
+        {
+          "id": "b",
+          "text": "Même valeur, mais sens opposés"
+        },
+        {
+          "id": "c",
+          "text": "Force plus grande à 140°"
+        },
+        {
+          "id": "d",
+          "text": "Force plus grande à 40°"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "sin 40° = sin 140°, et les deux vitesses ont la même composante perpendiculaire à B, qui fixe le sens de la force. Seule la composante parallèle change de signe, et elle ne produit aucune force.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On double à la fois le champ électrique E et le champ magnétique B d'un filtre de vitesse. Quels ions le traversent désormais en ligne droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ceux de la même vitesse qu'avant"
+        },
+        {
+          "id": "b",
+          "text": "Ceux d'une vitesse deux fois plus grande"
+        },
+        {
+          "id": "c",
+          "text": "Ceux d'une vitesse deux fois plus petite"
+        },
+        {
+          "id": "d",
+          "text": "Ceux d'une vitesse quatre fois plus grande"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition est v = E / B : le rapport ne change pas quand on double les deux champs. Les deux forces doublent ensemble et restent égales.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un faisceau d'électrons rapides traverse soit un champ électrique uniforme, soit un champ magnétique uniforme, chaque fois perpendiculaire à sa vitesse. Comment distinguer les deux cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans le champ électrique, la vitesse augmente ; dans le champ magnétique, elle garde sa valeur"
+        },
+        {
+          "id": "b",
+          "text": "Dans le champ électrique, elle garde sa valeur ; dans le champ magnétique, elle augmente",
+          "misconceptionTag": "phys.lor.force-augmente-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Dans le champ électrique, le faisceau reste droit ; dans le champ magnétique, il se courbe"
+        },
+        {
+          "id": "d",
+          "text": "Dans le champ électrique, il suit un cercle ; dans le champ magnétique, une parabole"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La force électrique, de direction fixe, travaille : la trajectoire est parabolique et la vitesse croît. La force de Lorentz est perpendiculaire à la vitesse : la trajectoire est un arc de cercle et v reste constante.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ion de charge e fait 10 tours en 52,5 µs dans un champ de 0,50 T, sa vitesse étant perpendiculaire au champ. Quel est son nombre de masse ? Données : e = 1,6·10⁻¹⁹ C ; nucléon 1,67·10⁻²⁷ kg.",
+      "answerKey": {
+        "value": 40,
+        "tolerance": 0,
+        "unit": ""
+      },
+      "explanation": "T = 5,25 µs et T = 2π m / (e B) donnent m = e B T / (2π) = 6,69·10⁻²⁶ kg, soit 6,69·10⁻²⁶ / 1,67·10⁻²⁷ = 40 nucléons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le même champ uniforme, deux électrons décrivent des cercles de rayons r et 3 r. Compare, pour le second, la force subie et la période à celles du premier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Force triple, période identique"
+        },
+        {
+          "id": "b",
+          "text": "Force identique, période triple",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Force triple, période triple",
+          "misconceptionTag": "phys.lor.periode-depend-vitesse"
+        },
+        {
+          "id": "d",
+          "text": "Force divisée par 3, période identique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R = m v / (e B) : le second va trois fois plus vite, donc subit une force e v B triple. La période 2π m / (e B) ne dépend pas de la vitesse.",
+      "difficulty": 2
+    }
+  ]
+}
