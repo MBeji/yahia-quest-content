@@ -1,0 +1,148 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les lames témoignent",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans la pile Zn | Zn²⁺ || M²⁺ | M, M est un métal inconnu. Après un temps de fonctionnement, la lame de zinc a perdu 0,327 g et la lame de M a gagné 0,5935 g. Quel est ce métal ? Masses molaires en g·mol⁻¹ : Zn 65,4 ; Ni 58,7 ; Cu 63,5 ; Sn 118,7 ; Pb 207,2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nickel"
+        },
+        {
+          "id": "b",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "c",
+          "text": "Le plomb"
+        },
+        {
+          "id": "d",
+          "text": "L'étain"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x = 0,327 / 65,4 = 5,00·10⁻³ mol, et les deux ions ont la charge 2+ : M(M) = 0,5935 / x = 118,7 g·mol⁻¹, l'étain.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile Fe | Fe²⁺ || Cu²⁺ | Cu (E > 0) ; le compartiment du fer contient 200 mL à 0,10 mol·L⁻¹. La somme des masses des deux lames a augmenté de 77 mg. Que vaut [Fe²⁺], en mol·L⁻¹ ? Données : M(Fe) = 55,8 g·mol⁻¹ ; M(Cu) = 63,5 g·mol⁻¹. Répondre à 0,01 près.",
+      "answerKey": {
+        "value": 0.15,
+        "tolerance": 0.005
+      },
+      "explanation": "Pour un avancement x, la somme des masses varie de x·(63,5 − 55,8) = 7,7x. Donc x = 0,077 / 7,7 = 0,010 mol et [Fe²⁺] = 0,10 + 0,010 / 0,200 = 0,15 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pile Ni | Ni²⁺ || Cu²⁺ | Cu (E > 0), deux compartiments de même volume, à 0,10 mol·L⁻¹ au départ. Après fonctionnement, une solution est à 0,16 mol·L⁻¹ et l'autre à 0,04 mol·L⁻¹. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La solution à 0,16 mol·L⁻¹ est celle des ions Ni²⁺"
+        },
+        {
+          "id": "b",
+          "text": "La solution à 0,16 mol·L⁻¹ est celle des ions Cu²⁺"
+        },
+        {
+          "id": "c",
+          "text": "La lame de cuivre est la cathode de la pile"
+        },
+        {
+          "id": "d",
+          "text": "La somme des deux concentrations est restée constante"
+        },
+        {
+          "id": "e",
+          "text": "Dans le pont, les cations vont vers la lame de nickel"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "E > 0 : Ni + Cu²⁺ → Ni²⁺ + Cu. [Ni²⁺] monte de 0,06 et [Cu²⁺] descend de 0,06, leur somme reste 0,20. Le cuivre est la cathode, et c'est vers lui que migrent les cations.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mesure E = −0,14 V pour la pile Sn | Sn²⁺ (0,10 mol·L⁻¹) || Co²⁺ (0,10 mol·L⁻¹) | Co. On réalise ensuite des expériences directes avec ces mêmes solutions. Que prévoit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une lame de cobalt dans la solution de Sn²⁺ se couvre d'étain"
+        },
+        {
+          "id": "b",
+          "text": "Une lame d'étain dans la solution de Co²⁺ se couvre de cobalt"
+        },
+        {
+          "id": "c",
+          "text": "La lame de cobalt, dans la solution de Sn²⁺, libère des ions Co²⁺"
+        },
+        {
+          "id": "d",
+          "text": "La lame d'étain, dans la solution de Co²⁺, libère des ions Sn²⁺"
+        },
+        {
+          "id": "e",
+          "text": "Le bilan de la première expérience est Co + Sn²⁺ → Co²⁺ + Sn"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "E < 0 : la réaction inverse de Sn + Co²⁺ ⇄ Sn²⁺ + Co est spontanée, soit Co + Sn²⁺ → Co²⁺ + Sn. Au contact direct, le même sens se produit ; l'étain n'agit pas sur Co²⁺.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève étudie Co | Co²⁺ || Pb²⁺ | Pb avec la borne COM sur le plomb ; il lit −0,15 V et rédige : (1) l'afficheur donne V_Co − V_Pb = −0,15 V ; (2) donc E = −0,15 V ; (3) donc la borne + est à gauche ; (4) donc la réaction inverse de Co + Pb²⁺ ⇄ Co²⁺ + Pb se produit. Quelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape (1)"
+        },
+        {
+          "id": "b",
+          "text": "L'étape (3)"
+        },
+        {
+          "id": "c",
+          "text": "L'étape (2)"
+        },
+        {
+          "id": "d",
+          "text": "L'étape (4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La première erreur est à l'étape (2). Avec COM à droite, l'afficheur donne V_G − V_D = −E. Donc E = +0,15 V : la borne + est le plomb et la réaction directe a lieu. Les étapes (3) et (4) suivent correctement d'une valeur fausse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une pile zinc-plomb dont le pont salin contient du nitrate de potassium, il se dépose 0,414 g de plomb. En admettant que seuls les ions du pont assurent la neutralité, quelle quantité d'ions NO₃⁻, en mmol, est passée dans le compartiment du zinc ? Donnée : M(Pb) = 207,2 g·mol⁻¹. Répondre à 0,1 près.",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05
+      },
+      "explanation": "n(Pb) = 0,414 / 207,2 = 2,0 mmol, donc 2,0 mmol d'ions Zn²⁺ se sont formés. Chacun porte deux charges : il faut 4 mmol d'ions NO₃⁻.",
+      "difficulty": 3
+    }
+  ]
+}

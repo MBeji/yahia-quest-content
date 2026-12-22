@@ -1,0 +1,168 @@
+{
+  "title": "🏛️ Bac 2013 controle · Exercice 2 ⭐⭐⭐⭐ : choisir C₂ pour fixer la polarité",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Cd | Cd²⁺ (C₁ = 10⁻³ mol·L⁻¹) || Fe²⁺ (C₂) | Fe. On donne E°(Fe²⁺/Fe) = −0,44 V et E°(Cd²⁺/Cd) = −0,40 V. Que valent la f.é.m. standard E₀ de (P) et son équation chimique associée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E₀ = +0,04 V ; Cd + Fe²⁺ ⇄ Cd²⁺ + Fe",
+          "misconceptionTag": "phys.pile.e0-gauche-moins-droite"
+        },
+        {
+          "id": "b",
+          "text": "E₀ = −0,04 V ; Fe + Cd²⁺ ⇄ Fe²⁺ + Cd"
+        },
+        {
+          "id": "c",
+          "text": "E₀ = −0,04 V ; Cd + Fe²⁺ ⇄ Cd²⁺ + Fe"
+        },
+        {
+          "id": "d",
+          "text": "E₀ = −0,84 V ; Cd + Fe²⁺ ⇄ Cd²⁺ + Fe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E₀ = E°(droite) − E°(gauche) = −0,44 − (−0,40) = −0,04 V ; le cadmium, à gauche, est le premier réactif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Cd | Cd²⁺ (C₁ = 10⁻³ mol·L⁻¹) || Fe²⁺ (C₂) | Fe. La f.é.m. standard vaut −0,04 V. Quelle expression donne la f.é.m. initiale E en volts, C₂ en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E = −0,13 − 0,03 log C₂",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "E = +0,05 + 0,03 log C₂"
+        },
+        {
+          "id": "c",
+          "text": "E = −0,04 + 0,03 log C₂"
+        },
+        {
+          "id": "d",
+          "text": "E = +0,05 − 0,03 log C₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E = −0,04 − 0,03 log(10⁻³ / C₂) = −0,04 + 0,09 + 0,03 log C₂ = 0,05 + 0,03 log C₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Cd | Cd²⁺ (C₁ = 10⁻³ mol·L⁻¹) || Fe²⁺ (C₂) | Fe. Sa f.é.m. initiale s'écrit E = 0,05 + 0,03 log C₂, en volts, C₂ en mol·L⁻¹. Quelle condition sur C₂ fait de la lame de fer la borne positive ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂ > 2,2·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "C₂ < 2,2·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "C₂ > 1,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "C₂ > 4,6·10¹ mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le fer est à droite : il faut E > 0, soit log C₂ > −5/3, donc C₂ > 2,2·10⁻² mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Cd | Cd²⁺ (C₁ = 10⁻³ mol·L⁻¹) || Fe²⁺ (C₂) | Fe. Sa f.é.m. initiale s'écrit E = 0,05 + 0,03 log C₂, en volts, C₂ en mol·L⁻¹. On prend C₂ = 0,1 mol·L⁻¹ et on laisse débiter. Quelle réaction se produit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fe + Cd²⁺ → Fe²⁺ + Cd, car E₀ < 0"
+        },
+        {
+          "id": "b",
+          "text": "Fe + Cd²⁺ → Fe²⁺ + Cd, car E < 0"
+        },
+        {
+          "id": "c",
+          "text": "Cd + Fe²⁺ → Cd²⁺ + Fe, car E > 0"
+        },
+        {
+          "id": "d",
+          "text": "Cd + Fe²⁺ → Cd²⁺ + Fe, car elle est l'équation associée",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E = 0,05 − 0,03 = +0,02 V > 0 : la réaction directe se produit, bien que E₀ soit négative.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile (P) Cd | Cd²⁺ (C₁ = 10⁻³ mol·L⁻¹) || Fe²⁺ (C₂) | Fe. Sa f.é.m. standard vaut −0,04 V. Calculer le rapport C₁' / C₂' des concentrations en Cd²⁺ et Fe²⁺ lorsque la pile est usée, au millième.",
+      "answerKey": {
+        "value": 0.046,
+        "tolerance": 0.0015
+      },
+      "explanation": "K = C₁' / C₂' = 10^(−0,04/0,03) ≈ 0,046.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Cd | Cd²⁺ (C₁ = 10⁻³ mol·L⁻¹) || Fe²⁺ (C₂) | Fe. On prend C₂ = 0,1 mol·L⁻¹. Les volumes des deux solutions sont constants et égaux. Pourquoi a-t-on C₁' + C₂' = 0,101 mol·L⁻¹ à l'usure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que la constante K vaut 0,101"
+        },
+        {
+          "id": "b",
+          "text": "Parce qu'un ion Cd²⁺ formé consomme un ion Fe²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les deux concentrations deviennent égales",
+          "misconceptionTag": "phys.pile.usee-fem-standard"
+        },
+        {
+          "id": "d",
+          "text": "Parce que E₀ reste constante pendant le débit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cd²⁺ gagne y et Fe²⁺ perd y : la somme garde sa valeur initiale, 0,001 + 0,1 = 0,101 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour une pile cadmium-fer usée, C₁' et C₂' désignent les concentrations en Cd²⁺ et Fe²⁺ : C₁' / C₂' = 0,0464 et C₁' + C₂' = 0,101 mol·L⁻¹. Que valent-elles, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁' = 9,7·10⁻² et C₂' = 4,5·10⁻³"
+        },
+        {
+          "id": "b",
+          "text": "C₁' = 4,6·10⁻³ et C₂' = 0,101"
+        },
+        {
+          "id": "c",
+          "text": "C₁' = 4,5·10⁻³ et C₂' = 9,7·10⁻²"
+        },
+        {
+          "id": "d",
+          "text": "C₁' = 5,1·10⁻² et C₂' = 5,0·10⁻²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C₂' = 0,101 / 1,0464 ≈ 9,7·10⁻² mol·L⁻¹ et C₁' = 0,0464 C₂' ≈ 4,5·10⁻³ mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}
