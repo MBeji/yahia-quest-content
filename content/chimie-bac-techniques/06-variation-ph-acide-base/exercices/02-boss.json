@@ -43,12 +43,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "On dissout un comprimé de 0,600 g contenant de l'aspirine (monoacide AH, M = 180 g·mol⁻¹) dans de l'eau pour obtenir 200 mL. On dose 10,0 mL de cette solution par de la soude à 1,0·10⁻² mol·L⁻¹ : V_E = 13,9 mL. Quel est le pourcentage massique d'aspirine dans le comprimé, à 0,5 % près ? (valeurs d'illustration ; seule l'aspirine réagit)",
+      "prompt": "Un comprimé porte la mention « aspirine 500 mg » (monoacide AH, M = 180 g·mol⁻¹). On le dissout pour obtenir 200 mL de solution et l'on dose 10,0 mL de celle-ci par de la soude à 1,0·10⁻² mol·L⁻¹. Quel volume V_E, en mL, doit-on trouver si la mention est exacte, à 0,2 mL près ? (valeurs d'illustration ; seule l'aspirine réagit)",
       "answerKey": {
-        "value": 83.4,
-        "tolerance": 0.6
+        "value": 13.9,
+        "tolerance": 0.2,
+        "unit": "mL"
       },
-      "explanation": "Dans la prise d'essai, n = 1,0·10⁻² × 13,9·10⁻³ = 1,39·10⁻⁴ mol ; dans les 200 mL, 20 fois plus : 2,78·10⁻³ mol, soit 0,500 g. Le pourcentage vaut 0,500/0,600 = 83,4 %.",
+      "explanation": "n = 0,500/180 = 2,78·10⁻³ mol dans 200 mL, soit 20 fois moins dans 10,0 mL : 1,39·10⁻⁴ mol ; V_E = 1,39·10⁻⁴/1,0·10⁻² = 13,9 mL.",
       "difficulty": 3
     },
     {
@@ -78,7 +79,7 @@
         },
         {
           "id": "d",
-          "text": "V lu entre V_E/2 et V_E, donc C_A un peu trop grande"
+          "text": "V lu entre V_E/2 et V_E, donc C_A un peu sous-estimée"
         }
       ],
       "correctOption": "a",

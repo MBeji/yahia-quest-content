@@ -7,28 +7,13 @@
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "(S₁) : fluorure d'hydrogène HF à 10⁻² mol·L⁻¹ ; (S₂) : acide méthanoïque HCOOH de concentration C₂ ; 25 °C. Le pH de (S₁) vaut 2,7. Quelle justification montre que HF est un acide faible ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "son pH, 2,7, n'est pas proche de 0 : un acide fort donne toujours un pH très petit",
-          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
-        },
-        {
-          "id": "b",
-          "text": "pH = 2,7 est inférieur à 7, la solution est acide : l'acide qui la forme est faible"
-        },
-        {
-          "id": "c",
-          "text": "[H₃O⁺] ≈ 2·10⁻³ mol·L⁻¹ est inférieur à 1 mol·L⁻¹ : l'ionisation est partielle"
-        },
-        {
-          "id": "d",
-          "text": "[H₃O⁺] ≈ 2·10⁻³ mol·L⁻¹ est inférieur à C₁ = 10⁻² mol·L⁻¹ : ionisation partielle"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Pour un acide fort de concentration 10⁻² mol·L⁻¹, on aurait pH = 2. Ici [H₃O⁺] = 10⁻²·⁷ ≈ 2,0·10⁻³ mol·L⁻¹ < C₁ : HF n'est ionisé que partiellement, il est faible.",
+      "type": "numeric",
+      "prompt": "(S₁) est une solution de fluorure d'hydrogène HF à 10⁻² mol·L⁻¹, à 25 °C, de pH mesuré 2,7. Quel pH aurait-elle si HF était un acide fort ?",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05
+      },
+      "explanation": "Un acide fort donnerait [H₃O⁺] = C₁, donc pH = −log 10⁻² = 2,0. Le pH mesuré, 2,7, est plus grand : [H₃O⁺] ≈ 2·10⁻³ mol·L⁻¹ < C₁, HF est faible.",
       "difficulty": 1
     },
     {
