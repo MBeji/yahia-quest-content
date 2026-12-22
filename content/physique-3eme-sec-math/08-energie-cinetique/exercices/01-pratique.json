@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un disque plein homogène de masse 2,0 kg et de rayon 20 cm, en rotation autour de son axe, possède une énergie cinétique de 18 J. À combien de tours par minute tourne-t-il (J = ½ M R² pour ce disque) ?",
+      "prompt": "Un volant possède une énergie cinétique de 500 J quand il tourne à 3000 tours par minute. Il ralentit jusqu'à 1200 tours par minute. Quelle énergie cinétique a-t-il perdue, en joules ?",
       "answerKey": {
-        "value": 286,
-        "tolerance": 4,
-        "unit": "tr/min"
+        "value": 420,
+        "tolerance": 2,
+        "unit": "J"
       },
-      "explanation": "J = ½ × 2,0 × 0,20² = 0,040 kg·m². De Ec = ½ J θ'², on tire θ' = √(2 × 18/0,040) = 30 rad/s, soit 30 × 60/(2π) ≈ 286 tours par minute ✓.",
+      "explanation": "J ne change pas, donc Ec est proportionnelle à θ'². La vitesse angulaire est multipliée par 1200/3000 = 0,40, et l'énergie par 0,40² = 0,16 : il reste 80 J, donc 420 J sont perdus ✓.",
       "difficulty": 1
     },
     {
@@ -30,13 +30,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un sac de 3,0 kg suit une glissière courbe de A vers B. L'axe Oz est vertical, orienté vers le haut, et z_A = 1,5 m. Entre A et B, le travail du poids vaut −73,5 J. Quelle est l'altitude z_B, en mètres (g = 9,8 m/s²) ?",
+      "prompt": "Un sac de 3,0 kg suit une glissière courbe de A vers B. L'axe Oz est vertical, orienté vers le BAS, avec z_A = 1,5 m et z_B = 4,0 m. Quel est le travail du poids entre A et B, en joules, avec son signe (g = 9,8 m/s²) ?",
       "answerKey": {
-        "value": 4.0,
-        "tolerance": 0.05,
-        "unit": "m"
+        "value": 73.5,
+        "tolerance": 0.5,
+        "unit": "J"
       },
-      "explanation": "W(P⃗) = m g (z_A − z_B) donne −73,5 = 3,0 × 9,8 × (1,5 − z_B), d'où 1,5 − z_B = −2,5 et z_B = 4 m ✓. Un travail résistant correspond à une montée ; la forme de la glissière n'intervient pas.",
+      "explanation": "L'axe pointe vers le bas : passer de z = 1,5 m à 4,0 m, c'est descendre de 2,5 m. Le poids est donc moteur : W = 3,0 × 9,8 × 2,5 = +73,5 J ✓. La relation m g (z_A − z_B) du cours suppose un axe vers le haut.",
       "difficulty": 1
     },
     {
@@ -108,13 +108,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un disque de rayon 20 cm et de moment d'inertie 0,50 kg·m², immobile, est entraîné par une force constante de 10 N toujours tangente à son bord (frottements négligés). Combien de tours doit-il faire pour atteindre 20 rad/s ?",
+      "prompt": "Un disque de rayon 20 cm et de moment d'inertie 0,50 kg·m² tourne à 20 rad/s. Un patin exerce à son bord un frottement tangentiel constant de 10 N (autres frottements négligés). Combien de tours fait-il avant de ne plus tourner qu'à 10 rad/s ?",
       "answerKey": {
-        "value": 8.0,
+        "value": 6.0,
         "tolerance": 0.1,
         "unit": "tours"
       },
-      "explanation": "Le théorème donne ½ × 0,50 × 20² = 100 J = ℳ Δθ, avec ℳ = F R = 2,0 N·m. Donc Δθ = 50 rad, soit 50/(2π) ≈ 8 tours ✓. Le poids et la réaction de l'axe ne travaillent pas.",
+      "explanation": "Le moment du frottement vaut −10 × 0,20 = −2,0 N·m. Théorème : ½ × 0,50 × (10² − 20²) = −75 J = −2,0 × Δθ, donc Δθ = 37,5 rad, soit 37,5/(2π) ≈ 6 tours ✓. On soustrait les carrés, pas le carré de la différence.",
       "difficulty": 2
     }
   ]
