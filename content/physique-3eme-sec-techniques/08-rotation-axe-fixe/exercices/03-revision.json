@@ -14,7 +14,7 @@
         "tolerance": 0.05,
         "unit": "rad/s²"
       },
-      "explanation": "Pour un point, ΣM = m R² θ'' : 0,30 × 0,50 = 0,20 × 0,50² × θ'', soit θ'' = 3,0 rad/s² (3 rad/s²). On retrouve F_t = m R θ''.",
+      "explanation": "Pour un point, ΣM = m R² θ'' : 0,30 × 0,50 = 0,20 × 0,50² × θ'', soit θ'' = 3,0 rad/s² (3 rad/s²). On retrouve F_T = m R θ''.",
       "difficulty": 1
     },
     {
@@ -29,14 +29,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Après débrayage, on relève la vitesse angulaire d'un rotor (J = 0,045 kg·m²) : 30 rad/s à t = 0, 26 rad/s à 2,0 s, 22 rad/s à 4,0 s, 18 rad/s à 6,0 s. Quelle est la valeur absolue du moment de frottement, en N·m ?",
-      "answerKey": {
-        "value": 0.09,
-        "tolerance": 0.001,
-        "unit": "N·m"
-      },
-      "explanation": "θ' baisse de 4,0 rad/s toutes les 2,0 s : la variation est régulière, θ'' = −2,0 rad/s². |M_f| = J |θ''| = 0,045 × 2,0 = 0,090 N·m (0,09 N·m).",
+      "prompt": "Après débrayage, on relève la vitesse angulaire d'un rotor (J = 0,045 kg·m²) : 30 rad/s à t = 0, 26 rad/s à 2,0 s, 22 rad/s à 4,0 s, 18 rad/s à 6,0 s. Le sens positif est celui de la rotation. Que vaut le moment de frottement, en N·m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,18"
+        },
+        {
+          "id": "b",
+          "text": "−0,090"
+        },
+        {
+          "id": "c",
+          "text": "+0,090",
+          "misconceptionTag": "phys.rot.signe-moment-frottement-ignore"
+        },
+        {
+          "id": "d",
+          "text": "+0,18"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "θ' baisse de 4,0 rad/s toutes les 2,0 s : θ'' = −2,0 rad/s² et M_f = J θ'' = 0,045 × (−2,0) = −0,090 N·m. Un moment positif ferait accélérer le rotor ; 0,18 vient d'une variation de 4,0 rad/s non divisée par 2,0 s.",
       "difficulty": 2
     },
     {
@@ -68,7 +82,7 @@
         },
         {
           "id": "d",
-          "text": "La valeur du moment résultant est plus grande au freinage qu'au démarrage"
+          "text": "|ΣM| est plus grand au freinage qu'au démarrage"
         },
         {
           "id": "e",

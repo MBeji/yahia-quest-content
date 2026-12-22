@@ -1,0 +1,189 @@
+{
+  "title": "Test de compréhension ⭐ : Énergie cinétique",
+  "questions": [
+    {
+      "prompt": "Pour lequel de ces solides l'expression Ec = ½ m v², avec v la vitesse de son centre d'inertie, donne-t-elle toute son énergie cinétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une cabine d'ascenseur qui monte"
+        },
+        {
+          "id": "b",
+          "text": "Un volant qui tourne sur son axe"
+        },
+        {
+          "id": "c",
+          "text": "Une roue de vélo soulevée qui tourne"
+        },
+        {
+          "id": "d",
+          "text": "Une porte qui pivote sur ses gonds"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seule la cabine est en translation : tous ses points ont la vitesse de G. Les trois autres tournent, et leurs points ont des vitesses différentes : il faut ½ J θ'², même quand G est immobile.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux pastilles identiques sont collées sur un disque qui tourne, l'une à la distance r de l'axe, l'autre à la distance 2r. Combien vaut le rapport Ec(extérieure) / Ec(intérieure) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "phys.rot.meme-vitesse-lineaire"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux pastilles ont la même vitesse angulaire, mais v = r θ' : la vitesse de la seconde est double et son énergie quadruple. Répondre 1 leur donne la même vitesse ; répondre 2 croit Ec proportionnelle à v.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une roue tourne dans le sens négatif. Un patin lui applique un couple de frottement. Que peut-on dire du travail de ce couple pendant que la roue tourne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Positif, car l'angle balayé par la roue est négatif"
+        },
+        {
+          "id": "b",
+          "text": "Négatif, car le couple s'oppose à la rotation"
+        },
+        {
+          "id": "c",
+          "text": "Positif, car le moment de ce couple est positif"
+        },
+        {
+          "id": "d",
+          "text": "Nul, car un couple n'a pas de force résultante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La roue tourne dans le sens négatif, donc Δθ < 0 ; le frottement s'oppose au mouvement, donc son moment est positif. Le produit ℳ Δθ est négatif : le frottement reste résistant quel que soit le sens de rotation. Regarder un seul des deux signes conduit à répondre positif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une cabine d'ascenseur monte à vitesse constante. Parmi les énoncés suivants sur les travaux des forces qu'elle subit, lequel est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque force fait un travail nul"
+        },
+        {
+          "id": "b",
+          "text": "La somme des travaux est positive"
+        },
+        {
+          "id": "c",
+          "text": "La somme des travaux est négative"
+        },
+        {
+          "id": "d",
+          "text": "La somme des travaux est nulle"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La vitesse est constante, donc ΔEc = 0 et la somme des travaux est nulle. La tension du câble fait pourtant un travail positif et le poids un travail négatif : ils se compensent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une personne accroupie se détend et quitte le sol d'un bond. Pour le système {personne}, d'où vient l'énergie cinétique acquise pendant la détente, avant le décollage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la réaction du sol, qui pousse vers le haut",
+          "misconceptionTag": "phys.ec.travail-normale-non-nul"
+        },
+        {
+          "id": "b",
+          "text": "Du travail des forces intérieures des muscles"
+        },
+        {
+          "id": "c",
+          "text": "Du travail du poids, qui accompagne la montée"
+        },
+        {
+          "id": "d",
+          "text": "Du travail de la poussée exercée par l'air"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sol pousse, mais son point d'application, sous les pieds, ne se déplace pas : sa réaction ne travaille pas. Le poids est résistant pendant la montée. L'énergie vient des forces intérieures d'un système déformable.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une boule pendue à un fil, lâchée à 40° de la verticale, en heurte une autre identique au repos. La première s'arrête net et la seconde monte jusqu'à 35°. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le choc est inélastique"
+        },
+        {
+          "id": "b",
+          "text": "Le choc est élastique"
+        },
+        {
+          "id": "c",
+          "text": "Le choc est mou"
+        },
+        {
+          "id": "d",
+          "text": "La première boule garde son énergie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Juste avant le choc Ec = m g l (1 − cos 40°), juste après E'c = m g l (1 − cos 35°), plus petite : l'énergie cinétique du système diminue. Le choc n'est pas mou, car les boules ne restent pas accrochées.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une trappe homogène de 2,0 kg et de longueur 1,0 m, articulée à un bord, passe de la position horizontale à la position verticale pendante. Quel est le travail de son poids, en J (g = 9,8 m/s² ; résultat à une décimale) ?",
+      "answerKey": {
+        "value": 9.8,
+        "unit": "J",
+        "tolerance": 0.1
+      },
+      "explanation": "Le poids s'applique au centre d'inertie G, au milieu de la trappe. G descend de h = l/2 = 0,50 m, donc W = +m g h = 2,0 × 9,8 × 0,50 = 9,8 J. Prendre h = 1,0 m donnerait le double.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un volant lancé à θ'₀ est freiné par un couple de frottement constant et s'arrête après N tours. On double θ'₀ et on double aussi le moment du frottement. Combien de tours fait-il alors avant l'arrêt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        },
+        {
+          "id": "b",
+          "text": "2 N"
+        },
+        {
+          "id": "c",
+          "text": "4 N",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+        },
+        {
+          "id": "d",
+          "text": "8 N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le théorème donne ½ J θ'₀² = |ℳ| Δθ, soit Δθ = J θ'₀²/(2|ℳ|). Doubler θ'₀ multiplie par 4, doubler le moment divise par 2 : au total × 2. Répondre N suppose Ec proportionnelle à θ'₀ ; répondre 4 N oublie le moment.",
+      "difficulty": 3
+    }
+  ]
+}

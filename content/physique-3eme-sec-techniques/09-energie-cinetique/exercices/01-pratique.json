@@ -1,0 +1,174 @@
+{
+  "title": "⭐ Exercice : Ec, travaux et ordres de grandeur",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le rotor d'un ventilateur, de moment d'inertie 0,020 kg·m², tourne à 900 tours par minute. Quelle est son énergie cinétique, en J (résultat à l'unité près) ?",
+      "answerKey": {
+        "value": 89,
+        "unit": "J",
+        "tolerance": 1
+      },
+      "explanation": "θ' = 2π × 900/60 = 94,2 rad/s, puis Ec = ½ × 0,020 × 94,2² ≈ 89 J. Sans conversion, avec 900, on obtient un résultat absurde de plus de 8 000 J.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces modifications laisse inchangée l'énergie cinétique d'un solide en translation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quadrupler la masse et diviser la vitesse par 2"
+        },
+        {
+          "id": "b",
+          "text": "Doubler la masse et diviser la vitesse par 2",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        },
+        {
+          "id": "c",
+          "text": "Doubler la masse et la vitesse en même temps"
+        },
+        {
+          "id": "d",
+          "text": "Doubler la vitesse et diviser la masse par 2",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ec = ½ m v² : quadrupler m multiplie par 4, diviser v par 2 divise par 4. Avec la masse doublée et la vitesse divisée par 2, Ec est divisée par 2 ; la vitesse doublée et la masse divisée par 2 la doublent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On serre un boulon avec une clé : la main exerce à 25 cm de l'axe une force de 40 N, toujours perpendiculaire au manche, pendant 1,5 tour. Quel travail fournit-elle, en J (à l'unité près) ?",
+      "answerKey": {
+        "value": 94,
+        "unit": "J",
+        "tolerance": 1
+      },
+      "explanation": "Le moment est constant : ℳ = 40 × 0,25 = 10 N·m. L'angle vaut 1,5 × 2π = 9,42 rad, donc W = ℳ Δθ = 94 J. Multiplier par 1,5 sans convertir les tours donne 15 J.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Une caisse glisse vers le bas d'une rampe lisse pendant qu'un ouvrier la retient avec une corde parallèle à la rampe. Associe chaque force au signe de son travail.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Poids de la caisse"
+        },
+        {
+          "id": "l2",
+          "text": "Réaction normale de la rampe"
+        },
+        {
+          "id": "l3",
+          "text": "Tension de la corde"
+        },
+        {
+          "id": "r1",
+          "text": "Travail nul"
+        },
+        {
+          "id": "r2",
+          "text": "Travail résistant"
+        },
+        {
+          "id": "r3",
+          "text": "Travail moteur"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le poids a une composante dans le sens du mouvement : moteur. La réaction normale est perpendiculaire au déplacement : nul. La corde tire vers le haut, à l'opposé du mouvement : résistant.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une grue descend une poutre de 200 kg de 12 m, à vitesse constante. Quel est le travail du poids de la poutre (g = 9,8 m/s²) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−23 520 J",
+          "misconceptionTag": "phys.ec.travail-poids-signe-inverse"
+        },
+        {
+          "id": "b",
+          "text": "−2 400 J"
+        },
+        {
+          "id": "c",
+          "text": "+2 400 J"
+        },
+        {
+          "id": "d",
+          "text": "+23 520 J"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La poutre descend : W = +m g h = 200 × 9,8 × 12 = 23 520 J. La valeur −23 520 inverse le signe ; les valeurs de 2 400 J oublient g.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un tapis roulant, quatre caisses identiques de 15 kg avancent à 0,80 m/s. Quelle est l'énergie cinétique du système formé par les quatre caisses, en J (à une décimale) ?",
+      "answerKey": {
+        "value": 19.2,
+        "unit": "J",
+        "tolerance": 0.1
+      },
+      "explanation": "Les énergies s'ajoutent : 4 × ½ × 15 × 0,80² = 19,2 J. Cela revient à ½ × 60 × 0,80², puisque toutes les caisses ont la même vitesse.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range ces quatre mobiles de l'énergie cinétique la plus petite à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une balle de tennis de 58 g à 50 m/s"
+        },
+        {
+          "id": "b",
+          "text": "Un disque de J = 0,010 kg·m² à 40 rad/s"
+        },
+        {
+          "id": "c",
+          "text": "Un enfant de 30 kg qui court à 3,0 m/s"
+        },
+        {
+          "id": "d",
+          "text": "Une boule de 0,70 kg à 10 m/s"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Disque : ½ × 0,010 × 40² = 8 J. Boule : ½ × 0,70 × 10² = 35 J. Balle : ½ × 0,058 × 50² = 72,5 J. Enfant : ½ × 30 × 3,0² = 135 J.",
+      "difficulty": 2
+    }
+  ]
+}

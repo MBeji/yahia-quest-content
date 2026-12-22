@@ -2,7 +2,7 @@
 
 > 💡 «En translation, on suit une distance ; en rotation, on suit un angle. Et ce qui résiste au changement n'est plus seulement la masse.»
 
-Après la translation, voici la rotation autour d'un axe fixe (Δ) : d'abord le mouvement, puis sa cause. Huit notions jalonnent le chapitre. On suppose acquis les vecteurs, la deuxième loi de Newton, le repère de Frenet et les mouvements rectilignes uniformément variés. Dans tous les calculs, g = 9,8 m/s² et le référentiel terrestre est supposé galiléen.
+Après la translation, voici la rotation autour d'un axe fixe (Δ) : d'abord le mouvement, puis sa cause. Huit notions jalonnent le chapitre. On suppose acquis les vecteurs, la deuxième loi de Newton, le repère de Frenet et les mouvements rectilignes uniformément variés. Dans tout le chapitre, les fils sont inextensibles, de masse négligeable et ne glissent pas. Dans tous les calculs, g = 9,8 m/s² et le référentiel terrestre est supposé galiléen.
 
 ## 🧭 Repérer une rotation
 
@@ -35,11 +35,11 @@ Un **solide en rotation** autour d'un axe fixe (Δ) a tous ses points, hors de l
 :::
 
 ::: piege
-**Erreur : donner la même vitesse à tous les points d'un solide qui tourne.** C'est tentant, car ils font un tour dans la même durée. Mais le point éloigné parcourt un cercle plus long : seuls l'angle et θ' sont communs, v = R θ' change avec R.
+**Erreur : donner la même vitesse à tous les points d'un solide qui tourne.** C'est tentant, car ils font un tour dans la même durée. Mais le point éloigné parcourt un cercle plus long : seuls l'angle balayé et θ' sont communs, v = R θ' change avec R.
 :::
 
 ::: propriete
-**Commun ou non** — θ, θ' : communs à tous les points. s, v : proportionnels à R. Cas limite : un point de l'axe (R = 0) reste immobile.
+**Commun ou non** — Angle balayé Δθ, vitesse angulaire θ' et accélération angulaire θ'' (notion suivante) : communs à tous les points. Chemin parcouru et v : proportionnels à R. Cas limite : un point de l'axe (R = 0) reste immobile.
 :::
 
 ::: verifie À toi : la molette
@@ -65,31 +65,40 @@ Vers où pointe son accélération, et que vaut-elle ?
 $$ a⃗ = R θ'' T⃗ + R θ'² N⃗ $$
 :::
 
-::: figure Pour θ' = 4 rad/s et θ'' = 6 rad/s², a⃗ est la somme de a_t (tangente) et de a_N (vers O), tracées à la même échelle
-<svg viewBox="0 0 340 240"><title>Point M d'un disque : acceleration tangentielle, acceleration normale vers O et leur somme, a la meme echelle</title><polyline points="304.9,118.6 300.6,113.7 296.1,108.9 291.3,104.4 286.4,100.1 281.3,96.0 276.0,92.1 270.6,88.5 265.0,85.1 259.3,81.9 253.4,79.1 247.4,76.4 241.3,74.0 235.1,71.9 228.8,70.1 222.5,68.6 216.0,67.3 209.6,66.3 203.1,65.6 196.5,65.1 190.0,65.0 183.5,65.1 176.9,65.6 170.4,66.3 164.0,67.3 157.5,68.6 151.2,70.1 144.9,71.9 138.7,74.0 132.6,76.4 126.6,79.1 120.7,81.9 115.0,85.1 109.4,88.5 104.0,92.1 98.7,96.0 93.6,100.1 88.7,104.4 83.9,108.9 79.4,113.7 75.1,118.6" fill="none" stroke="#94a3b8" stroke-width="1.6"/><line x1="151.0" y1="65.0" x2="151.0" y2="169.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="190.0" y1="169.0" x2="151.0" y2="169.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="190.0" y1="169.0" x2="190.0" y2="215.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="190.0" y1="65.0" x2="160.0" y2="65.0" stroke="#c2410c" stroke-width="2.4"/><polygon points="151.0,65.0 160.0,61.0 160.0,69.0" fill="#c2410c"/><line x1="190.0" y1="65.0" x2="190.0" y2="160.0" stroke="#1d4ed8" stroke-width="2.4"/><polygon points="190.0,169.0 186.0,160.0 194.0,160.0" fill="#1d4ed8"/><line x1="190.0" y1="65.0" x2="154.2" y2="160.6" stroke="#0f172a" stroke-width="2.4"/><polygon points="151.0,169.0 150.4,159.2 157.9,162.0" fill="#0f172a"/><circle cx="190.0" cy="215.0" r="3.0" fill="#0f172a" stroke="#0f172a" stroke-width="2"/><circle cx="190.0" cy="65.0" r="4.5" fill="#0f6e56" stroke="#0f172a" stroke-width="2"/><text x="203.0" y="220.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="194.0" y="55.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text><text x="139.0" y="61.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">a_t</text><text x="208.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">a_N</text><text x="141.0" y="175.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">a</text><polyline points="290.9,70.8 289.7,70.0 288.4,69.1 287.1,68.2 285.9,67.4 284.6,66.6 283.3,65.7 282.0,64.9 280.6,64.1 279.3,63.4 278.0,62.6 276.7,61.8 275.3,61.1 274.0,60.3 272.6,59.6 271.3,58.9 269.9,58.2 268.5,57.5 267.2,56.8 265.8,56.1 264.4,55.5 263.0,54.8 261.6,54.2 260.2,53.6 258.8,53.0 257.4,52.4 255.9,51.8 254.5,51.2 253.1,50.7 251.6,50.1 250.2,49.6 248.8,49.1 247.3,48.6 245.8,48.1 244.4,47.6 242.9,47.1 241.5,46.7 240.0,46.2 238.5,45.8 237.0,45.4 235.6,45.0" fill="none" stroke="#0f6e56" stroke-width="2"/><polygon points="233.6,44.5 244.3,43.3 242.2,51.0" fill="#0f6e56"/><text x="278.3" y="49.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">sens</text></svg>
+::: figure Pour θ' = 4 rad/s et θ'' = 6 rad/s², a⃗ est la somme de a_T (tangente) et de a_N (vers O), tracées à la même échelle
+<svg viewBox="0 0 340 240"><title>Point M d'un disque : acceleration tangentielle, acceleration normale vers O et leur somme, a la meme echelle</title><polyline points="304.9,118.6 300.6,113.7 296.1,108.9 291.3,104.4 286.4,100.1 281.3,96.0 276.0,92.1 270.6,88.5 265.0,85.1 259.3,81.9 253.4,79.1 247.4,76.4 241.3,74.0 235.1,71.9 228.8,70.1 222.5,68.6 216.0,67.3 209.6,66.3 203.1,65.6 196.5,65.1 190.0,65.0 183.5,65.1 176.9,65.6 170.4,66.3 164.0,67.3 157.5,68.6 151.2,70.1 144.9,71.9 138.7,74.0 132.6,76.4 126.6,79.1 120.7,81.9 115.0,85.1 109.4,88.5 104.0,92.1 98.7,96.0 93.6,100.1 88.7,104.4 83.9,108.9 79.4,113.7 75.1,118.6" fill="none" stroke="#94a3b8" stroke-width="1.6"/><line x1="151.0" y1="65.0" x2="151.0" y2="169.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="190.0" y1="169.0" x2="151.0" y2="169.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="190.0" y1="169.0" x2="190.0" y2="215.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="190.0" y1="65.0" x2="160.0" y2="65.0" stroke="#c2410c" stroke-width="2.4"/><polygon points="151.0,65.0 160.0,61.0 160.0,69.0" fill="#c2410c"/><line x1="190.0" y1="65.0" x2="190.0" y2="160.0" stroke="#1d4ed8" stroke-width="2.4"/><polygon points="190.0,169.0 186.0,160.0 194.0,160.0" fill="#1d4ed8"/><line x1="190.0" y1="65.0" x2="154.2" y2="160.6" stroke="#0f172a" stroke-width="2.4"/><polygon points="151.0,169.0 150.4,159.2 157.9,162.0" fill="#0f172a"/><circle cx="190.0" cy="215.0" r="3.0" fill="#0f172a" stroke="#0f172a" stroke-width="2"/><circle cx="190.0" cy="65.0" r="4.5" fill="#0f6e56" stroke="#0f172a" stroke-width="2"/><text x="203.0" y="220.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="194.0" y="55.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text><text x="139.0" y="61.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">a_T</text><text x="208.0" y="169.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">a_N</text><text x="141.0" y="175.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">a</text><polyline points="290.9,70.8 289.7,70.0 288.4,69.1 287.1,68.2 285.9,67.4 284.6,66.6 283.3,65.7 282.0,64.9 280.6,64.1 279.3,63.4 278.0,62.6 276.7,61.8 275.3,61.1 274.0,60.3 272.6,59.6 271.3,58.9 269.9,58.2 268.5,57.5 267.2,56.8 265.8,56.1 264.4,55.5 263.0,54.8 261.6,54.2 260.2,53.6 258.8,53.0 257.4,52.4 255.9,51.8 254.5,51.2 253.1,50.7 251.6,50.1 250.2,49.6 248.8,49.1 247.3,48.6 245.8,48.1 244.4,47.6 242.9,47.1 241.5,46.7 240.0,46.2 238.5,45.8 237.0,45.4 235.6,45.0" fill="none" stroke="#0f6e56" stroke-width="2"/><polygon points="233.6,44.5 244.3,43.3 242.2,51.0" fill="#0f6e56"/><text x="279.2" y="47.2" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">sens +</text></svg>
 :::
 
-Sur la figure, la flèche a_N est plus longue que a_t, dans le rapport 8 à 3 des valeurs calculées ci-dessous.
+Sur la figure, la flèche a_N est plus longue que a_T, dans le rapport 8 à 3 des valeurs calculées ci-dessous.
 
 ::: exemple Le point du disque
 
-1. Composante tangentielle : a_t = R θ'' = 0,50 × 6,0 = 3,0 m/s², elle fait varier la valeur de v.
+1. Composante tangentielle : a_T = R θ'' = 0,50 × 6,0 = 3,0 m/s², elle fait varier la valeur de v.
 2. Composante normale : a_N = R θ'² = 0,50 × 4,0² = 8,0 m/s², elle fait tourner le vecteur v⃗.
 3. Les composantes sont perpendiculaires : a = √(3,0² + 8,0²) = 8,5 m/s².
-4. Direction : tan β = a_t/a_N = 0,375, soit β ≈ 21° avec la direction du centre.
+4. Direction : tan β = a_T/a_N = 0,375, soit β ≈ 21° avec la direction du centre.
 
 :::
 
 ::: piege
-**Erreur : oublier a_N parce que la question parle d'accélération angulaire.** Seule a_t dépend de θ''. La composante R θ'² existe dès que le point tourne, même à θ' constante.
+**Erreur : oublier a_N parce que la question parle d'accélération angulaire.** Seule a_T dépend de θ''. La composante R θ'² existe dès que le point tourne, même à θ' constante.
 :::
 
 ::: methode
-**Étude dynamique d'un point** — On écrit ΣF⃗ = m a⃗, puis on projette : sur T⃗, ΣF_T = m R θ'' ; sur N⃗ (vers le centre), ΣF_N = m R θ'². Les forces du bilan sont celles exercées par des corps réels. Cas limite : sur un axe vertical, l'accélération est nulle et les composantes verticales se compensent.
+**Étude dynamique d'un point** — On écrit ΣF⃗ = m a⃗, puis on projette : sur T⃗, ΣF_T = m R θ'' ; sur N⃗ (vers le centre), ΣF_N = m R θ'². Les forces du bilan sont celles exercées par des corps réels. Cas limite : si le cercle est horizontal, l'accélération n'a pas de composante verticale : les composantes verticales des forces se compensent.
+:::
+
+::: exemple Une bille au bout d'un fil de 0,40 m, qui décrit un cercle horizontal, le fil faisant 45° avec la verticale
+
+1. Deux forces agissent sur la bille : son poids et la tension T du fil, dirigée le long du fil.
+2. Verticale : T cos 45° = m g, car l'accélération est horizontale.
+3. Vers le centre : T sin 45° = m R θ'², avec R = 0,40 × sin 45°, le rayon réellement décrit.
+4. On simplifie : T = m × 0,40 × θ'², puis θ'² = 9,8/(0,40 × cos 45°) = 34,6, soit θ' = 5,9 rad/s.
+
 :::
 
 ::: verifie À toi : le pignon
-Un point a, à un instant, a_t = 6,0 m/s² et a_N = 8,0 m/s². Que vaut a ?
+Un point a, à un instant, a_T = 6,0 m/s² et a_N = 8,0 m/s². Que vaut a ?
 
 ---
 
@@ -160,7 +169,7 @@ $$ θ'₂² − θ'₁² = 2 θ'' (θ₂ − θ₁) $$
 La troisième relation s'obtient en éliminant t : de θ' = θ'' t + θ'₀ on tire t = (θ' − θ'₀)/θ'', puis on reporte dans θ.
 
 ::: figure Sur le diagramme θ'(t), la pente est θ'' : la droite monte pendant le démarrage (accéléré), puis descend pendant le freinage (retardé)
-<svg viewBox="0 0 340 190"><title>Vitesse angulaire en fonction du temps : hausse de 10 a 20 rad/s entre 0 et 5 s, puis baisse jusqu'a zero a 9 s</title><line x1="50.0" y1="160.0" x2="329.0" y2="160.0" stroke="#0f172a" stroke-width="2.4"/><polygon points="338.0,160.0 329.0,164.0 329.0,156.0" fill="#0f172a"/><line x1="50.0" y1="160.0" x2="50.0" y2="31.0" stroke="#0f172a" stroke-width="2.4"/><polygon points="50.0,22.0 54.0,31.0 46.0,31.0" fill="#0f172a"/><line x1="50.0" y1="40.0" x2="190.0" y2="40.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="190.0" y1="40.0" x2="190.0" y2="160.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><polyline points="50.0,100.0 190.0,40.0" fill="none" stroke="#0f6e56" stroke-width="2.8"/><polyline points="190.0,40.0 302.0,160.0" fill="none" stroke="#c2410c" stroke-width="2.8"/><text x="36.0" y="104.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">10</text><text x="36.0" y="44.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">20</text><text x="50.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0</text><text x="190.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text><text x="302.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">9</text><text x="330.0" y="178.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">t (s)</text><text x="58.0" y="21.0" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">θ' (rad/s)</text><text x="111.6" y="46.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">accéléré</text><text x="282.4" y="88.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">retardé</text></svg>
+<svg viewBox="0 0 340 190"><title>Vitesse angulaire en fonction du temps : hausse de 10 a 20 rad/s entre 0 et 5 s, puis baisse jusqu'a zero a 9 s</title><line x1="50.0" y1="160.0" x2="329.0" y2="160.0" stroke="#0f172a" stroke-width="2.4"/><polygon points="338.0,160.0 329.0,164.0 329.0,156.0" fill="#0f172a"/><line x1="50.0" y1="160.0" x2="50.0" y2="31.0" stroke="#0f172a" stroke-width="2.4"/><polygon points="50.0,22.0 54.0,31.0 46.0,31.0" fill="#0f172a"/><line x1="50.0" y1="40.0" x2="190.0" y2="40.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="190.0" y1="40.0" x2="190.0" y2="160.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/><polyline points="50.0,100.0 190.0,40.0" fill="none" stroke="#0f6e56" stroke-width="2.8"/><polyline points="190.0,40.0 302.0,160.0" fill="none" stroke="#c2410c" stroke-width="2.8"/><text x="36.0" y="104.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">10</text><text x="36.0" y="44.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">20</text><text x="50.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0</text><text x="190.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5</text><text x="302.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">9</text><text x="330.0" y="178.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">t (s)</text><text x="58.0" y="21.0" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">θ' (rad/s)</text><text x="139.6" y="88.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">accéléré</text><text x="282.4" y="88.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">retardé</text></svg>
 :::
 
 Sur la figure, la première droite a pour pente (20 − 10)/5 = 2 rad/s², la valeur de θ'' dans l'exemple.
@@ -254,7 +263,7 @@ Un disque de 4,0 kg et de rayon 30 cm, immobile, est tiré tangentiellement par 
 Quelle accélération angulaire prend-il ?
 
 ::: definition
-**Moment d'une force** — Pour une force située dans un plan perpendiculaire à (Δ), la valeur du moment est F × d, d étant la distance de l'axe à la droite d'action (bras de levier). Son signe est + si elle tend à faire tourner dans le sens positif.
+**Moment d'une force** — Pour une force située dans un plan perpendiculaire à (Δ), la valeur du moment est F × d, d étant la distance de l'axe à la droite d'action (bras de levier). Son signe est + si elle tend à faire tourner dans le sens positif. Un **couple** est un ensemble de forces de somme nulle qui tend à faire tourner le solide ; on le caractérise par son moment, compté avec le même signe.
 :::
 
 ::: propriete
@@ -263,7 +272,7 @@ Quelle accélération angulaire prend-il ?
 $$ ΣM = J θ'' $$
 :::
 
-La démonstration additionne, sur tous les points, F_t × r = m r² θ'' : les forces intérieures ont, deux à deux, un moment total nul.
+La démonstration additionne, sur tous les points, F_T × r = m r² θ'' : les forces intérieures ont, deux à deux, un moment total nul.
 
 ::: figure La corde exerce F tangente au bord : son bras de levier est le rayon R
 <svg viewBox="0 0 300 200"><title>Disque d'axe O tire par une force F tangente a son bord ; le bras de levier est le rayon R</title><circle cx="130.0" cy="105.0" r="70.0" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><line x1="130.0" y1="105.0" x2="130.0" y2="35.0" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="130.0" y1="35.0" x2="206.0" y2="35.0" stroke="#c2410c" stroke-width="2.4"/><polygon points="215.0,35.0 206.0,39.0 206.0,31.0" fill="#c2410c"/><circle cx="130.0" cy="105.0" r="4.0" fill="#0f172a" stroke="#0f172a" stroke-width="2"/><circle cx="130.0" cy="35.0" r="4.0" fill="#0f172a" stroke="#0f172a" stroke-width="2"/><polyline points="172.0,32.3 173.4,33.1 174.8,34.0 176.2,34.9 177.6,35.8 178.9,36.7 180.3,37.7 181.6,38.7 182.9,39.7 184.1,40.8 185.4,41.8 186.6,42.9 187.8,44.1 189.0,45.2 190.2,46.4 191.3,47.6 192.4,48.8 193.5,50.0 194.6,51.3 195.6,52.6 196.6,53.9 197.6,55.2 198.6,56.5 199.5,57.9 200.4,59.3 201.3,60.6 202.2,62.1 203.0,63.5 203.8,64.9 204.6,66.4 205.3,67.8 206.1,69.3 206.7,70.8 207.4,72.3 208.0,73.9 208.6,75.4 209.2,77.0 209.7,78.5 210.2,80.1 210.7,81.7 211.1,83.3" fill="none" stroke="#0f6e56" stroke-width="2"/><polygon points="211.7,85.2 205.0,76.7 212.7,74.4" fill="#0f6e56"/><text x="117.0" y="110.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="140.0" y="74.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">R</text><text x="200.0" y="26.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F</text><text x="210.3" y="48.8" text-anchor="middle" font-size="15" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">+</text></svg>
@@ -345,7 +354,7 @@ Un solide de 0,60 kg pend à un fil enroulé sur une poulie de rayon 10 cm et de
 Tombe-t-il avec l'accélération g ?
 
 ::: definition
-**Liaison par un fil** — Un fil inextensible qui ne glisse pas sur la gorge de rayon r impose au solide suspendu le chemin, la vitesse et l'accélération d'un point de la gorge :
+**Liaison par un fil** — Un fil inextensible, de masse négligeable, qui ne glisse pas sur la gorge de rayon r impose au solide suspendu le chemin, la vitesse et l'accélération d'un point de la gorge ; sa tension a la même valeur du solide à la poulie :
 
 $$ a = r θ'' $$
 
@@ -353,7 +362,7 @@ De même x = r θ et v = r θ'.
 :::
 
 ::: figure Le fil tire S vers le haut avec la tension T ; S descend en accélérant, donc T est plus petite que le poids P
-<svg viewBox="0 0 300 230"><title>Poulie d'axe O ; le fil enroule porte le solide S : poids P vers le bas, tension T vers le haut, sens positif celui de la descente</title><circle cx="120.0" cy="60.0" r="42.0" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><circle cx="120.0" cy="60.0" r="4.0" fill="#0f172a" stroke="#0f172a" stroke-width="2"/><line x1="162.0" y1="60.0" x2="162.0" y2="148.0" stroke="#0f172a" stroke-width="2"/><rect x="143.0" y="148.0" width="38.0" height="30.0" rx="3" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><line x1="162.0" y1="163.0" x2="162.0" y2="206.0" stroke="#c2410c" stroke-width="2.4"/><polygon points="162.0,215.0 158.0,206.0 166.0,206.0" fill="#c2410c"/><line x1="162.0" y1="148.0" x2="162.0" y2="117.0" stroke="#1d4ed8" stroke-width="2.4"/><polygon points="162.0,108.0 166.0,117.0 158.0,117.0" fill="#1d4ed8"/><polyline points="86.6,20.2 87.9,19.1 89.3,18.1 90.6,17.1 92.1,16.1 93.5,15.3 95.0,14.4 96.5,13.6 98.0,12.9 99.6,12.2 101.2,11.5 102.7,10.9 104.4,10.4 106.0,9.9 107.6,9.5 109.3,9.1 111.0,8.8 112.7,8.5 114.3,8.3 116.0,8.2 117.7,8.0 119.4,8.0 121.1,8.0 122.8,8.1 124.5,8.2 126.2,8.4 127.9,8.6 129.6,8.9 131.3,9.2 132.9,9.6 134.6,10.1 136.2,10.6 137.8,11.1 139.4,11.7 140.9,12.4 142.5,13.1 144.0,13.9 145.5,14.7 147.0,15.5 148.4,16.5 149.8,17.4" fill="none" stroke="#0f6e56" stroke-width="2"/><polygon points="151.5,18.5 140.9,16.5 145.2,9.8" fill="#0f6e56"/><text x="176.0" y="212.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text><text x="176.0" y="112.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">T</text><text x="152.0" y="167.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S</text><text x="107.0" y="65.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="158.0" y="22.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">+</text></svg>
+<svg viewBox="0 0 300 230"><title>Poulie d'axe O ; le fil enroule porte le solide S : poids P vers le bas, tension T vers le haut, sens positif celui de la descente</title><circle cx="120.0" cy="60.0" r="42.0" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><circle cx="120.0" cy="60.0" r="4.0" fill="#0f172a" stroke="#0f172a" stroke-width="2"/><line x1="162.0" y1="60.0" x2="162.0" y2="148.0" stroke="#0f172a" stroke-width="2"/><rect x="143.0" y="148.0" width="38.0" height="30.0" rx="3" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><line x1="162.0" y1="163.0" x2="162.0" y2="218.0" stroke="#c2410c" stroke-width="2.4"/><polygon points="162.0,227.0 158.0,218.0 166.0,218.0" fill="#c2410c"/><line x1="162.0" y1="148.0" x2="162.0" y2="140.0" stroke="#1d4ed8" stroke-width="2.4"/><polygon points="162.0,132.0 166.0,140.0 158.0,140.0" fill="#1d4ed8"/><polyline points="86.6,20.2 87.9,19.1 89.3,18.1 90.6,17.1 92.1,16.1 93.5,15.3 95.0,14.4 96.5,13.6 98.0,12.9 99.6,12.2 101.2,11.5 102.7,10.9 104.4,10.4 106.0,9.9 107.6,9.5 109.3,9.1 111.0,8.8 112.7,8.5 114.3,8.3 116.0,8.2 117.7,8.0 119.4,8.0 121.1,8.0 122.8,8.1 124.5,8.2 126.2,8.4 127.9,8.6 129.6,8.9 131.3,9.2 132.9,9.6 134.6,10.1 136.2,10.6 137.8,11.1 139.4,11.7 140.9,12.4 142.5,13.1 144.0,13.9 145.5,14.7 147.0,15.5 148.4,16.5 149.8,17.4" fill="none" stroke="#0f6e56" stroke-width="2"/><polygon points="151.5,18.5 140.9,16.5 145.2,9.8" fill="#0f6e56"/><text x="176.0" y="224.0" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text><text x="176.0" y="138.0" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">T</text><text x="152.0" y="167.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S</text><text x="107.0" y="65.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="158.0" y="22.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">+</text></svg>
 :::
 
 Sur la figure, les deux forces verticales agissent sur S ; la même tension, de sens opposé, fait tourner la poulie.
@@ -368,8 +377,20 @@ Sur la figure, les deux forces verticales agissent sur S ; la même tension, de 
 
 :::
 
+::: exemple Deux solides, un à chaque brin (m₁ = 0,20 kg, m₂ = 0,30 kg, J = 1,0×10⁻³ kg·m², r = 10 cm)
+
+1. Sens positif : S₂ descend et S₁ monte, avec la même accélération a = r θ''.
+2. S₂ : m₂ g − T₂ = m₂ a. S₁ : T₁ − m₁ g = m₁ a.
+3. Poulie : les deux tensions ont des moments de signes contraires, donc T₂ r − T₁ r = J a/r.
+4. En additionnant : (m₂ − m₁) g = (m₁ + m₂ + J/r²) a, soit a = 0,98/0,60 = 1,63 m/s².
+5. Vérification : T₂ = 2,45 N et T₁ = 2,29 N ; leur écart, 0,16 N, vaut bien (J/r²) a.
+
+:::
+
+Si la poulie a deux gorges de rayons R₁ et R₂, θ'' reste commune, mais a₁ = R₁ θ'' et a₂ = R₂ θ'', et chaque tension a son propre bras de levier. Au départ, le côté qui descend est celui du plus grand des moments m₁ g R₁ et m₂ g R₂.
+
 ::: piege
-**Erreur : prendre la tension égale au poids suspendu.** C'est vrai à l'équilibre, ou à vitesse constante, mais pas quand le solide accélère : ici T vaut un quart du poids.
+**Erreur : prendre la tension égale au poids suspendu.** C'est vrai à l'équilibre, ou à vitesse constante, mais pas quand le solide accélère : dans le premier exemple, T vaut un quart du poids.
 :::
 
 ::: methode
