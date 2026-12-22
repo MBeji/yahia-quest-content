@@ -1,0 +1,169 @@
+{
+  "title": "⭐ Exercice : Lire une cuve d'électrolyse",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On électrolyse une solution de sulfate de zinc (II) acidifiée. Coche les espèces qui se dirigent vers la cathode, dans la solution.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions Zn²⁺"
+        },
+        {
+          "id": "b",
+          "text": "Les ions H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "Les ions SO₄²⁻"
+        },
+        {
+          "id": "d",
+          "text": "Les électrons"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La cathode attire les cations. Les sulfates, anions, vont vers l'anode ; les électrons ne voyagent que dans les fils.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On électrolyse une solution de nitrate d'argent AgNO₃. Quelle demi-équation a lieu à la cathode ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ag⁺ → Ag + e⁻",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        },
+        {
+          "id": "b",
+          "text": "Ag → Ag⁺ + e⁻"
+        },
+        {
+          "id": "c",
+          "text": "Ag + e⁻ → Ag⁺"
+        },
+        {
+          "id": "d",
+          "text": "Ag⁺ + e⁻ → Ag"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À la cathode a lieu une réduction : l'ion Ag⁺ capte un électron, écrit parmi les réactifs.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un courant constant de 150 mA traverse un électrolyseur pendant 2 h. Quelle quantité d'électricité, en coulombs, a circulé ?",
+      "answerKey": {
+        "value": 1080,
+        "tolerance": 1
+      },
+      "explanation": "I = 0,150 A et t = 7 200 s, donc Q = 0,150 × 7 200 = 1 080 C.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une électrode de graphite se dégage du dichlore (2 Cl⁻ → Cl₂ + 2 e⁻). Il a circulé 0,040 mol d'électrons. Quel volume de Cl₂, en L, obtient-on ? V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 0.48,
+        "tolerance": 0.005
+      },
+      "explanation": "n(Cl₂) = n(e⁻) / 2 = 0,020 mol, donc V = 0,020 × 24 = 0,48 L.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque terme à sa définition.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Anode soluble"
+        },
+        {
+          "id": "l2",
+          "text": "Boue anodique"
+        },
+        {
+          "id": "l3",
+          "text": "Sulfatation"
+        },
+        {
+          "id": "l4",
+          "text": "Galvanoplastie"
+        },
+        {
+          "id": "r1",
+          "text": "Électrode du métal des ions en solution, qui se ronge"
+        },
+        {
+          "id": "r2",
+          "text": "Métaux non oxydés tombés au fond de la cuve"
+        },
+        {
+          "id": "r3",
+          "text": "PbSO₄ détaché qui ne se retransforme plus"
+        },
+        {
+          "id": "r4",
+          "text": "Dépôt sur un moule, que l'on détache ensuite"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Ces quatre mots décrivent l'anode attaquable, l'affinage, l'usure de la batterie au plomb et la reproduction d'objets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une cuve à électrodes de graphite, on relève l'intensité I pour plusieurs tensions U (valeurs d'illustration) : U = 0,4 V, I = 0 ; U = 0,8 V, I = 0 ; U = 1,2 V, I = 0 ; U = 1,6 V, I = 18 mA ; U = 2,0 V, I = 55 mA. Entre quelles tensions se trouve la tension minimale d'électrolyse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre 0 et 0,4 V"
+        },
+        {
+          "id": "b",
+          "text": "Entre 0,8 et 1,2 V"
+        },
+        {
+          "id": "c",
+          "text": "Entre 1,2 et 1,6 V"
+        },
+        {
+          "id": "d",
+          "text": "Entre 1,6 et 2,0 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le courant est encore nul à 1,2 V et non nul à 1,6 V : le seuil est entre les deux.",
+      "difficulty": 2
+    }
+  ]
+}

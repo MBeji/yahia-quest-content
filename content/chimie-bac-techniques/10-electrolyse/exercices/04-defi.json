@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Compter les électrons jusqu'au bout",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On affine une anode de cuivre qui contient 2,0 % d'argent en masse (le reste est du cuivre). Elle perd 10,00 g de métal au total, sous un courant constant de 2,0 A. Combien d'heures a duré l'électrolyse, à 0,01 h près ? M(Cu) = 63,5 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 4.14,
+        "tolerance": 0.02
+      },
+      "explanation": "L'argent ne s'oxyde pas : seuls 9,80 g de cuivre passent en solution. n(Cu) = 0,1543 mol, Q = 2 × n × F = 29 790 C et t = 14 890 s ≈ 4,14 h.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux cuves sont en série : la première (nitrate d'argent) dépose 3,24 g d'argent (Ag⁺) ; la seconde, un bain de chromage, dépose 0,520 g de chrome. Quelle est la charge de l'ion chrome réduit ? M(Ag) = 108,0 g·mol⁻¹ ; M(Cr) = 52,0 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cr⁺"
+        },
+        {
+          "id": "b",
+          "text": "Cr²⁺"
+        },
+        {
+          "id": "c",
+          "text": "Cr⁶⁺"
+        },
+        {
+          "id": "d",
+          "text": "Cr³⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(e⁻) = n(Ag) = 0,0300 mol ; n(Cr) = 0,520/52,0 = 0,0100 mol. Il y a 3 électrons par atome de chrome : l'ion est Cr³⁺.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au démarrage, une batterie au plomb de 12 V (6 éléments en série) débite 150 A pendant 4,0 s. Quelle masse totale de PbSO₄, en g, se forme dans la batterie ? M(PbSO₄) = 303,3 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 11.3,
+        "tolerance": 0.1
+      },
+      "explanation": "Q = 600 C traverse chaque élément : n(e⁻) = 6,22·10⁻³ mol. Le bilan forme 2 PbSO₄ pour 2 e⁻, donc 6,22·10⁻³ mol par élément, 3,73·10⁻² mol en tout, soit 11,3 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "250 mL de CuSO₄ à 0,20 mol·L⁻¹ sont électrolysés sur graphite (cuivre et dioxygène) sous 1,0 A pendant 4 825 s. Coche les résultats exacts. M(Cu) = 63,5 g·mol⁻¹ ; V_M = 24 L·mol⁻¹ ; F = 96 500 C·mol⁻¹ ; volume constant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Cu²⁺] finale = 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "V(O₂) = 0,30 L"
+        },
+        {
+          "id": "c",
+          "text": "m(Cu) = 1,59 g"
+        },
+        {
+          "id": "d",
+          "text": "V(O₂) = 0,60 L"
+        },
+        {
+          "id": "e",
+          "text": "[Cu²⁺] finale = 0,15 mol·L⁻¹"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "n(e⁻) = 0,050 mol ; n(Cu) = 0,025 mol, soit 1,59 g ; il reste 0,050 − 0,025 = 0,025 mol dans 0,25 L ; n(O₂) = 0,050/4 = 0,0125 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une électrolyse à anode de nickel se fait sous 2,0 A pendant 10 min, puis sous 0,50 A pendant 20 min. Quelle masse de nickel s'est déposée ? M(Ni) = 58,7 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,547 g"
+        },
+        {
+          "id": "b",
+          "text": "1,09 g"
+        },
+        {
+          "id": "c",
+          "text": "0,365 g"
+        },
+        {
+          "id": "d",
+          "text": "0,684 g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les quantités d'électricité s'ajoutent : Q = 1 200 + 600 = 1 800 C, n(Ni) = Q/(2F) = 9,33·10⁻³ mol, soit 0,547 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour mesurer F, on électrolyse le sulfate de cuivre (II) à anode de cuivre sous 0,500 A pendant 30 min : la cathode gagne 0,296 g. Quelle valeur de F, en C·mol⁻¹, obtient-on ? M(Cu) = 63,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,83·10⁴"
+        },
+        {
+          "id": "b",
+          "text": "1,93·10⁵"
+        },
+        {
+          "id": "c",
+          "text": "9,65·10⁴"
+        },
+        {
+          "id": "d",
+          "text": "1,61·10³"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Q = 900 C ; n(Cu) = 0,296/63,5 = 4,66·10⁻³ mol, soit 9,32·10⁻³ mol d'électrons ; F = Q / n(e⁻) ≈ 9,65·10⁴ C·mol⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}
