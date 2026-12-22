@@ -1,0 +1,192 @@
+{
+  "title": "⭐⭐ Révision : Tables, montages et voies",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque porte à deux entrées à la phrase qui la décrit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "NON-ET"
+        },
+        {
+          "id": "l2",
+          "text": "OU exclusif"
+        },
+        {
+          "id": "l3",
+          "text": "OU"
+        },
+        {
+          "id": "l4",
+          "text": "NON-OU"
+        },
+        {
+          "id": "r1",
+          "text": "La sortie vaut 0 seulement si les deux entrées valent 0"
+        },
+        {
+          "id": "r2",
+          "text": "La sortie vaut 1 seulement si les deux entrées valent 0"
+        },
+        {
+          "id": "r3",
+          "text": "La sortie vaut 0 seulement si les deux entrées valent 1"
+        },
+        {
+          "id": "r4",
+          "text": "La sortie vaut 1 seulement si les entrées diffèrent"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "NON-ET : complément du ET, 0 seulement pour (1 ; 1). NON-OU : complément du OU, 1 seulement pour (0 ; 0). OU : 0 seulement pour (0 ; 0). OU exclusif : 1 quand les entrées sont différentes.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Ces portes ont trois entrées. Coche celles dont la sortie est au niveau 1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "NON-ET recevant 0, 1 et 1"
+        },
+        {
+          "id": "b",
+          "text": "NON-OU recevant 0, 0 et 1"
+        },
+        {
+          "id": "c",
+          "text": "ET recevant 1, 1 et 0"
+        },
+        {
+          "id": "d",
+          "text": "OU recevant 1, 1 et 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "NON-ET : une entrée est à 0, donc le ET vaut 0 et son complément 1. OU : au moins une entrée est à 1, la sortie vaut 1 (et non 3 : c'est une somme logique). NON-OU : le OU vaut 1 à cause de la troisième entrée, son complément 0. ET : une seule entrée à 0 suffit à donner 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une porte NON-OU est alimentée sous 9,0 V et bascule à Ur = 4,5 V. Un résistor R = 1,5 kΩ relie sa sortie à la masse. On applique 1,2 V à chacune de ses deux entrées. Calcule, en mA, l'intensité dans R (modèle idéal de la porte).",
+      "answerKey": {
+        "value": 6.0,
+        "tolerance": 0.05,
+        "unit": "mA"
+      },
+      "explanation": "1,2 V est sous Ur : les deux entrées sont à 0, le OU vaut 0 et la sortie est à 1, soit us = 9,0 V. D'où I = us / R = 9,0 / 1500 = 0,0060 A, soit 6 mA.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une porte OU a son entrée e2 reliée à la tension E. On fait monter ue1 de 0 à E. Quelle courbe obtient-on pour us ?\n<svg viewBox=\"0 0 340 216\"><title>Quatre caractéristiques numérotées donnant la sortie us en fonction de la tension ue1</title><line x1=\"34\" y1=\"80\" x2=\"146\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"34\" y1=\"80\" x2=\"34\" y2=\"12\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"150\" y=\"94\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ue1</text><text x=\"38\" y=\"8\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">us</text><text x=\"28\" y=\"30\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"28\" y=\"84\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"31\" y1=\"26\" x2=\"37\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"34,26 84,26 84,80 134,80\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"94\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">①</text><line x1=\"204\" y1=\"80\" x2=\"316\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"204\" y1=\"80\" x2=\"204\" y2=\"12\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"320\" y=\"94\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ue1</text><text x=\"208\" y=\"8\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">us</text><text x=\"198\" y=\"30\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"198\" y=\"84\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"201\" y1=\"26\" x2=\"207\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"204,80 254,80 254,26 304,26\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"264\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">②</text><line x1=\"34\" y1=\"185\" x2=\"146\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"34\" y1=\"185\" x2=\"34\" y2=\"117\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"150\" y=\"199\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ue1</text><text x=\"38\" y=\"113\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">us</text><text x=\"28\" y=\"135\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"28\" y=\"189\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"31\" y1=\"131\" x2=\"37\" y2=\"131\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"34,131 134,131\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"94\" y=\"203\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">③</text><line x1=\"204\" y1=\"185\" x2=\"316\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"204\" y1=\"185\" x2=\"204\" y2=\"117\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"320\" y=\"199\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ue1</text><text x=\"208\" y=\"113\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">us</text><text x=\"198\" y=\"135\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><text x=\"198\" y=\"189\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"201\" y1=\"131\" x2=\"207\" y2=\"131\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"204,185 304,131\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"264\" y=\"203\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">④</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courbe ①",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Courbe ②",
+          "misconceptionTag": "phys.logic.entree-fixe-mal-exploitee"
+        },
+        {
+          "id": "c",
+          "text": "Courbe ③"
+        },
+        {
+          "id": "d",
+          "text": "Courbe ④",
+          "misconceptionTag": "phys.logic.sortie-suit-la-tension"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "e2 est au niveau 1, et un seul 1 suffit à un OU : la sortie reste à E quelle que soit ue1, sans aucun saut. La marche montante serait obtenue avec e2 à 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un OU exclusif est suivi d'une porte NON. Voici la table qu'un élève propose pour l'ensemble, sous la forme (e1 ; e2) → s :\n(0 ; 0) → 1\n(0 ; 1) → 0\n(1 ; 0) → 0\n(1 ; 1) → 0\nQuelle ligne est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 ; 0)",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 1)",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 0)",
+          "misconceptionTag": "phys.logic.inversion-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour (1 ; 1), les entrées sont égales : le OU exclusif vaut 0 et la porte NON donne 1. La ligne fausse est donc (1 ; 1). Pour (0 ; 0), le même calcul donne bien 1 ; pour (0 ; 1) et (1 ; 0), le OU exclusif vaut 1 et son complément 0. L'élève a dressé la table d'un NON-OU : il a pris le OU exclusif pour un OU.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un multiplexeur donne S = A0 · E1 + (non A0) · E0. Sur quatre intervalles successifs : E0 = 0, 1, 1, 0 ; E1 = 1, 0, 0, 1 ; A0 = 0, 0, 1, 1. Quelle suite prend S ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ; 0 ; 1 ; 1",
+          "misconceptionTag": "phys.logic.logigramme-mal-suivi"
+        },
+        {
+          "id": "b",
+          "text": "1 ; 0 ; 1 ; 0",
+          "misconceptionTag": "phys.logic.logigramme-mal-suivi"
+        },
+        {
+          "id": "c",
+          "text": "0 ; 1 ; 1 ; 0",
+          "misconceptionTag": "phys.logic.logigramme-mal-suivi"
+        },
+        {
+          "id": "d",
+          "text": "0 ; 1 ; 0 ; 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand A0 = 0, S recopie E0 : ici 0 puis 1. Quand A0 = 1, S recopie E1 : ici 0 puis 1. La suite est 0 ; 1 ; 0 ; 1. Recopier A0 ou rester sur la seule voie E0 ignore le rôle de l'adresse, qui choisit la voie.",
+      "difficulty": 2
+    }
+  ]
+}
