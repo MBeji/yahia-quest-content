@@ -1,0 +1,132 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Retours, limites et identifications",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un électron entre par un orifice de la plaque (A) avec v₀ = 8,0·10⁶ m/s, perpendiculairement aux plaques. La plaque (B), distante de 4,0 cm, est à un potentiel inférieur de 400 V à celui de (A). Au bout de combien de temps repasse-t-il par l'orifice, en nanosecondes ? (e = 1,6·10⁻¹⁹ C ; m = 9,1·10⁻³¹ kg ; poids négligé)",
+      "answerKey": {
+        "value": 9.1,
+        "unit": "ns",
+        "tolerance": 0.1
+      },
+      "explanation": "La force repousse l'électron vers (A) : |a| = e U/(m d) = 1,76·10¹⁵ m/s². La vitesse s'annule à 1,8 cm de (A), avant (B). Aller et retour symétriques : t = 2 v₀/|a| = 9,1·10⁻⁹ s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des protons et des particules α, partis du repos, sont accélérés sous la même tension U₀, puis traversent les mêmes plaques de déflexion, parallèlement à elles. Que voit-on sur l'écran ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux taches : les α deux fois plus loin de O′ que les protons",
+          "misconceptionTag": "phys.elec.deviation-selon-charge-seule"
+        },
+        {
+          "id": "b",
+          "text": "Deux taches : les protons deux fois plus loin de O′ que les α"
+        },
+        {
+          "id": "c",
+          "text": "Deux taches : les protons quatre fois plus loin de O′ que les α"
+        },
+        {
+          "id": "d",
+          "text": "Une seule tache, au même endroit pour les deux sortes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tan α = |q| E ℓ/(m v₀²), et le canon donne m v₀² = 2 |q| U₀. Il reste tan α = E ℓ/(2 U₀) : ni la charge ni la masse ne subsistent. Les vitesses diffèrent, mais les trajectoires se superposent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau entre à mi-distance de deux plaques de longueur 6,0 cm, écartées de 1,5 cm, parallèlement à elles. L'écran est à 26 cm du milieu des plaques. Quelle est la plus grande déflexion Y, en cm, qu'on puisse obtenir sans que le faisceau touche une plaque ?",
+      "answerKey": {
+        "value": 6.5,
+        "unit": "cm",
+        "tolerance": 0.1
+      },
+      "explanation": "À la limite, le faisceau sort au ras d'une plaque : |y_A| = d/2. Alors tan α = 2 |y_A|/ℓ = d/ℓ = 0,25 et Y = D tan α = 26 × 0,25 = 6,5 cm, quelles que soient la particule et sa vitesse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La figure donne les traces de deux particules entrées avec la même vitesse. La trace 1 est celle d'un proton (charge e, masse m). Quelle particule peut avoir suivi la trace 2 ?\n<svg viewBox=\"0 0 320 180\"><title>Deux traces issues du même point, avec la même vitesse : à la sortie des plaques, la trace 1 est deux fois plus écartée de sa direction d'entrée que la trace 2</title><line x1=\"50\" y1=\"28\" x2=\"270\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"50\" y1=\"160\" x2=\"270\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"5\"/><text x=\"294\" y=\"32\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+ + +</text><text x=\"294\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">− − −</text><line x1=\"10\" y1=\"60\" x2=\"42\" y2=\"60\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"50,60 42,63.6 42,56.4\" fill=\"#1d4ed8\"/><text x=\"24\" y=\"50\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><polyline points=\"50,60 56.9,60.1 63.8,60.3 70.6,60.7 77.5,61.2 84.4,62 91.2,62.8 98.1,63.8 105,65 111.9,66.3 118.8,67.8 125.6,69.5 132.5,71.2 139.4,73.2 146.2,75.3 153.1,77.6 160,80 166.9,82.6 173.8,85.3 180.6,88.2 187.5,91.2 194.4,94.5 201.2,97.8 208.1,101.3 215,105 221.9,108.8 228.8,112.8 235.6,117 242.5,121.2 249.4,125.7 256.2,130.3 263.1,135.1 270,140\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"50,60 56.9,60 63.8,60.2 70.6,60.4 77.5,60.6 84.4,61 91.2,61.4 98.1,61.9 105,62.5 111.9,63.2 118.8,63.9 125.6,64.7 132.5,65.6 139.4,66.6 146.2,67.7 153.1,68.8 160,70 166.9,71.3 173.8,72.7 180.6,74.1 187.5,75.6 194.4,77.2 201.2,78.9 208.1,80.7 215,82.5 221.9,84.4 228.8,86.4 235.6,88.5 242.5,90.6 249.4,92.9 256.2,95.2 263.1,97.5 270,100\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-dasharray=\"5 4\"/><text x=\"284\" y=\"144\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"284\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Charge 2e et masse 2m",
+          "misconceptionTag": "phys.elec.deviation-selon-charge-seule"
+        },
+        {
+          "id": "b",
+          "text": "Charge 2e et masse 4m"
+        },
+        {
+          "id": "c",
+          "text": "Charge e et masse m/2"
+        },
+        {
+          "id": "d",
+          "text": "Charge 4e et masse 2m"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À vitesse, plaques et tension égales, la déviation est proportionnelle à q/m. La trace 2 exige q/m deux fois plus petit que celui du proton : 2e/(4m), une particule α. Avec 2e/(2m), les deux traces seraient confondues.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des protons entrent en O entre deux plaques horizontales, à mi-distance, avec une vitesse v⃗₀ inclinée de 30° au-dessus de l'axe. La tension entre les plaques les ramène sur l'axe en O′, encore entre les plaques. Quelle est leur vitesse en O′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valeur v₀, à 30° sous l'axe"
+        },
+        {
+          "id": "b",
+          "text": "Valeur v₀ cos 30°, suivant l'axe"
+        },
+        {
+          "id": "c",
+          "text": "Valeur supérieure à v₀, à plus de 30° sous l'axe",
+          "misconceptionTag": "phys.chel.travail-depend-du-chemin"
+        },
+        {
+          "id": "d",
+          "text": "Valeur v₀, à 30° au-dessus de l'axe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "O et O′ sont sur la même équipotentielle : W = 0, donc la valeur de la vitesse est inchangée. La composante parallèle aux plaques est constante : la composante perpendiculaire a la même valeur qu'au départ, de sens opposé : la vitesse est à 30° sous l'axe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des électrons sortis d'un canon sous U₀ sont déviés par la tension U, entre des plaques écartées de d. Quel changement, fait seul, double la déflexion obtenue pour 1 volt, le faisceau ne touchant pas les plaques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler la tension U₀ du canon",
+          "misconceptionTag": "phys.chel.deviation-augmente-avec-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Doubler l'écartement d des plaques"
+        },
+        {
+          "id": "c",
+          "text": "Diviser par deux la tension U₀"
+        },
+        {
+          "id": "d",
+          "text": "Doubler la tension de déviation U"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Y/U = e D ℓ/(m d v₀²) = D ℓ/(2 d U₀), puisque m v₀² = 2 e U₀. Diviser U₀ par deux double ce rapport. Doubler d le divise par deux ; doubler U double Y mais laisse Y/U inchangé.",
+      "difficulty": 3
+    }
+  ]
+}
