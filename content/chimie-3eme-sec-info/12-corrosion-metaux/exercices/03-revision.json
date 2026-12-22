@@ -7,14 +7,28 @@
   "displayOrder": 3,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Une solution contient 0,040 mol d'ions Fe³⁺. Quelle quantité d'ions OH⁻, en mol, faut-il pour les faire précipiter tous en Fe(OH)₃ ?",
-      "answerKey": {
-        "value": 0.12,
-        "tolerance": 0.001,
-        "unit": "mol"
-      },
-      "explanation": "Fe³⁺ + 3 OH⁻ → Fe(OH)₃ : il faut trois fois plus d'ions OH⁻, soit 3 × 0,040 = 0,12 mol.",
+      "prompt": "Dans une piqûre d'aluminium, en milieu salé, quel est le rôle du dioxygène dissous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il perce le film d'alumine"
+        },
+        {
+          "id": "b",
+          "text": "Il capte les électrons du métal"
+        },
+        {
+          "id": "c",
+          "text": "Il cède des électrons au métal",
+          "misconceptionTag": "phys.redox.oxydant-reducteur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Il précipite avec les ions Al³⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dioxygène est l'oxydant : il capte les électrons de l'aluminium et il est réduit en ions OH⁻. Ce sont les ions Cl⁻ qui percent le film d'alumine, et les ions OH⁻ qui précipitent avec Al³⁺.",
       "difficulty": 1
     },
     {
@@ -31,16 +45,16 @@
         },
         {
           "id": "c",
-          "text": "La brume marine élargit fortement les pores du métal"
+          "text": "La brume marine dissout la rouille déjà formée"
         },
         {
           "id": "d",
-          "text": "Les ions de la brume marine accélèrent l'attaque"
+          "text": "Les ions de la brume accélèrent l'attaque"
         }
       ],
       "correctOption": "d",
       "explanation": "Les ions, en particulier Cl⁻, accélèrent la corrosion. L'oxydant reste le dioxygène et l'eau reste nécessaire : le sel ne les remplace pas.",
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "type": "numeric",
@@ -65,27 +79,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un récipient en acier inoxydable est attaqué par de l'acide chlorhydrique dilué. Quel métal choisir pour un récipient que cet acide n'attaque pas ?\nPouvoir réducteur décroissant : Mg, Al, Zn, Fe, Ni, Pb, H₂, Cu, Ag.",
+      "prompt": "Dans une fouille, les outils en fer sont presque entièrement rongés, alors que les statuettes en bronze (alliage de cuivre et d'étain) sont bien conservées. Pourquoi ?",
       "options": [
         {
           "id": "a",
-          "text": "Le zinc"
+          "text": "Le fer, moins réducteur que le cuivre, s'est oxydé seul",
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
         },
         {
           "id": "b",
-          "text": "Le cuivre"
+          "text": "Le bronze, sans fer, ne donne pas de rouille poreuse"
         },
         {
           "id": "c",
-          "text": "Le nickel"
+          "text": "Le bronze ne réagit ni avec l'air ni avec le sol humide",
+          "misconceptionTag": "phys.corr.metal-sans-rouille-cru-inerte"
         },
         {
           "id": "d",
-          "text": "Le magnésium"
+          "text": "Le bronze s'est couvert de rouille, qui l'a protégé",
+          "misconceptionTag": "phys.corr.rouille-crue-protectrice"
         }
       ],
       "correctOption": "b",
-      "explanation": "Il faut un métal moins réducteur que H₂, qui ne cède pas ses électrons aux ions H₃O⁺ : le cuivre. Zinc, nickel et magnésium sont placés avant H₂.",
+      "explanation": "La rouille ne se forme que sur le fer et ses alliages ; poreuse, elle laisse l'attaque continuer jusqu'au cœur de l'outil. Le bronze se corrode aussi, mais il ne rouille pas et résiste bien mieux.",
       "difficulty": 2
     },
     {

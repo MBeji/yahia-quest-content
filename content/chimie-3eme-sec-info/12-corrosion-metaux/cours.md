@@ -6,14 +6,14 @@ Ce chapitre utilise ce qui précède : les demi-équations, les couples Ox/Red, 
 
 ## 🔍 La corrosion : un métal attaqué par son milieu
 
-Sur un port, la grille exposée à la brume, la cuve pleine d'eau salée et la gouttière en zinc perdent peu à peu leur bel aspect.
+Sur un port, la grille en acier exposée à la brume, la cuve en acier pleine d'eau salée et la gouttière en zinc perdent peu à peu leur bel aspect.
 Quel nom donner à ces dégâts, et sont-ils tous de la rouille ?
 
 ::: definition
 **Corrosion** — Processus chimique de dégradation d'un métal par les constituants du milieu qui l'entoure.
 :::
 
-Le fer et les alliages à base de fer (les **métaux ferreux**, comme l'acier) donnent la **rouille**, formée surtout de composés du fer (III) hydratés. Les métaux **non ferreux** (aluminium, zinc, cuivre) se corrodent, mais ne rouillent pas.
+Le fer et les alliages à base de fer (les **métaux ferreux**, comme l'acier) donnent la **rouille**, formée surtout de composés du fer (III) hydratés. La fonte (fer et carbone) rouille ; le bronze (cuivre et étain) et le laiton (cuivre et zinc) ne rouillent pas. Les métaux **non ferreux** (aluminium, zinc, cuivre) se corrodent, mais ne rouillent pas.
 
 | nom                         | le métal est en contact avec |
 | --------------------------- | ---------------------------- |
@@ -144,7 +144,7 @@ Une fenêtre en aluminium reste solide des années, mais près de la mer on y vo
 Comment un métal très réducteur peut-il résister, puis se percer ?
 
 ::: definition
-**Corrosion par piqûre** — Attaque localisée en certains points du métal, dus à de petites irrégularités (hétérogénéités).
+**Corrosion par piqûre** — Attaque localisée en certains points du métal, favorisée par de petites irrégularités (hétérogénéités).
 :::
 
 Au dioxygène de l'air sec, l'aluminium se couvre d'oxyde : 4 Al + 3 O₂ → 2 Al₂O₃. Cette pellicule est **étanche** : elle protège le métal. Les ions Cl⁻ peuvent toutefois la perforer.
@@ -234,13 +234,14 @@ Sur la figure, les électrons quittent le zinc par le fil ; le cuivre, lui, ne p
 
 :::
 
-::: propriete
-De deux métaux M₁ et M₂ reliés dans un électrolyte, si M₁ est le plus réducteur, M₁ s'oxyde en ions et M₂ n'est pas attaqué.
-Cas limite : sans solution électrolytique, ou sans contact entre les métaux, ce couple n'agit pas.
-:::
-
 ::: piege
 **Erreur : faire attaquer le métal le moins réducteur.** On pense que le métal « faible » s'abîme. Celui qui s'oxyde est celui qui cède le plus facilement ses électrons, donc le plus réducteur.
+:::
+
+::: propriete
+De deux métaux M₁ et M₂ reliés dans un électrolyte, si M₁ est le plus réducteur, M₁ s'oxyde en ions et M₂ n'est pas attaqué.
+Dans une eau aérée, M₁ est attaqué plus vite que s'il était seul, car le dioxygène capte aussi ses électrons à la surface de M₂.
+Cas limite : sans solution électrolytique, ou sans contact entre les métaux, ce couple n'agit pas.
 :::
 
 ::: verifie À toi : magnésium et aluminium
@@ -353,11 +354,11 @@ On sacrifie un métal plus réducteur, relié au métal à protéger, au contact
 
 ## ⚖️ Chiffrer la corrosion
 
-L'acier inoxydable (fer, nickel, chrome) lui-même peut être attaqué par l'acide chlorhydrique, qui donne Fe²⁺, Ni²⁺ et Cr³⁺.
+L'acide chlorhydrique peut attaquer même l'acier inoxydable (fer, nickel, chrome) : ces métaux passent à l'état d'ions Fe²⁺, Ni²⁺ et Cr³⁺.
 Au bout de combien de temps une paroi est-elle percée, et quelle masse de fer une électrode épargne-t-elle ?
 
 ::: definition
-**Perte de masse surfacique** — Masse de métal perdue par mètre carré de surface et par unité de temps.
+**Perte de masse surfacique** — Masse de métal perdue par mètre carré de surface et par unité de temps. Pour calculer une durée de perçage, on suppose l'attaque régulière sur une seule face.
 :::
 
 ::: exemple Durée avant perçage

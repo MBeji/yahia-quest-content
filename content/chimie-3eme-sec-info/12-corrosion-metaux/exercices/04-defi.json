@@ -57,33 +57,33 @@
     },
     {
       "type": "multi",
-      "prompt": "Une conduite d'acier est reliée par un fil à un barreau de magnésium, dans un sol humide et aéré. Cocher les affirmations exactes.",
+      "prompt": "Une cuve en acier est reliée à trois blocs, en magnésium, en zinc et en nickel, dans un sol humide. Les blocs restent reliés jusqu'à leur usure complète. Cocher les affirmations exactes.\nPouvoir réducteur décroissant : Mg, Al, Zn, Fe, Ni, Pb, H₂, Cu, Ag.",
       "options": [
         {
           "id": "a",
-          "text": "Les électrons vont de la conduite vers le magnésium par le fil"
+          "text": "Tant qu'il reste du magnésium, le zinc et l'acier sont préservés"
         },
         {
           "id": "b",
-          "text": "Les anions du sol migrent vers le magnésium"
+          "text": "Le magnésium épuisé, l'acier est attaqué avant le zinc"
         },
         {
           "id": "c",
-          "text": "Au contact de l'acier, le dioxygène est réduit en ions OH⁻"
+          "text": "Le magnésium épuisé, le zinc protège encore l'acier"
         },
         {
           "id": "d",
-          "text": "Des ions Fe²⁺ quittent la conduite pour le sol"
+          "text": "Le magnésium et le zinc épuisés, le nickel protège l'acier"
         },
         {
           "id": "e",
-          "text": "La masse du barreau de magnésium diminue"
+          "text": "Le magnésium et le zinc épuisés, l'acier est attaqué, pas le nickel"
         }
       ],
       "answerKey": {
-        "correct": ["b", "c", "e"]
+        "correct": ["a", "c", "e"]
       },
-      "explanation": "Le magnésium s'oxyde et perd de la masse ; ses électrons vont vers l'acier, où le dioxygène les capte. Les anions migrent vers le magnésium. Le fer protégé ne passe pas en ions.",
+      "explanation": "À chaque étape, seul le plus réducteur des métaux encore présents s'oxyde : d'abord le magnésium, puis le zinc. Il reste ensuite l'acier et le nickel : le fer, plus réducteur, est attaqué, et le nickel ne le protège pas.",
       "difficulty": 3
     },
     {
@@ -127,11 +127,12 @@
         {
           "id": "a",
           "text": "Le zinc est moins réducteur que le fer de la coque",
-          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+          "misconceptionTag": "phys.clas.axe-lu-a-l-envers"
         },
         {
           "id": "b",
-          "text": "Les ions de la mer empêchent tout métal de s'oxyder"
+          "text": "Le zinc ne protège que l'acier qu'il recouvre",
+          "misconceptionTag": "phys.corr.zinc-raye-cru-inefficace"
         },
         {
           "id": "c",
@@ -139,11 +140,11 @@
         },
         {
           "id": "d",
-          "text": "La rouille de la coque protège maintenant le zinc"
+          "text": "La coque et le bloc baignent dans la même eau salée"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un bloc qui protège doit s'user. S'il reste intact pendant que la coque rouille, les électrons ne circulent plus : le support isole sans doute le zinc de la coque. Le zinc est bien plus réducteur que le fer.",
+      "explanation": "Un bloc qui protège doit s'user. S'il reste intact pendant que la coque rouille, les électrons ne circulent plus : le support isole sans doute le zinc de la coque. Le zinc est bien plus réducteur que le fer. L'eau salée commune est une condition de la protection, pas un obstacle, et un bloc relié protège aussi l'acier qu'il ne recouvre pas.",
       "difficulty": 3
     }
   ]
