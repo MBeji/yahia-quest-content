@@ -1,0 +1,177 @@
+{
+  "title": "Test de compréhension ⭐ : forces et mouvement",
+  "questions": [
+    {
+      "prompt": "Pour laquelle de ces études le référentiel terrestre ne peut-il PAS être considéré comme galiléen ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La chute d'une bille pendant deux secondes"
+        },
+        {
+          "id": "b",
+          "text": "Le glissement d'un colis pendant une minute"
+        },
+        {
+          "id": "c",
+          "text": "Le freinage d'un car pendant dix secondes"
+        },
+        {
+          "id": "d",
+          "text": "La révolution de la Terre autour du Soleil"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le référentiel terrestre convient aux expériences à la surface de la Terre, de durée petite devant un jour. La révolution dure une année et concerne la Terre elle-même : on utilise le référentiel héliocentrique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une force F⃗ unique agit sur un corps ponctuel. On quadruple la masse du corps et l'on veut que l'accélération soit divisée par 2. Par quel nombre faut-il multiplier la valeur de la force ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F = m a : la nouvelle force vaut (4m) × (a/2) = 2 m a, soit 2 fois l'ancienne. Avec 0,5 on a oublié la masse (seule l'accélération est divisée par 2), avec 4 on a oublié l'accélération, avec 8 on a multiplié a par 2 au lieu de la diviser.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une table à coussin d'air horizontale, un palet retenu par un fil tourne autour d'un clou. Le fil casse. Quel est ensuite le mouvement du centre d'inertie du palet (frottements négligés) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il continue sur le même cercle à vitesse constante"
+        },
+        {
+          "id": "b",
+          "text": "Il s'éloigne du clou le long du rayon à vitesse constante"
+        },
+        {
+          "id": "c",
+          "text": "Il part en ligne droite, tangente au cercle, à vitesse constante"
+        },
+        {
+          "id": "d",
+          "text": "Il part en ligne droite, tangente au cercle, et ralentit peu à peu",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Fil cassé, le poids et la réaction de la table se compensent : le palet est pseudo-isolé. Son centre d'inertie garde la vitesse qu'il avait, tangente au cercle, en mouvement rectiligne uniforme. Il faut une force pour le faire tourner, aucune pour aller droit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Moteur éteint, une fusée de feu d'artifice monte encore verticalement puis éclate en plusieurs morceaux. L'action de l'air est négligée. Tant qu'aucun morceau n'a touché le sol, que devient le centre d'inertie de l'ensemble des morceaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il garde l'accélération g vers le bas, comme avant"
+        },
+        {
+          "id": "b",
+          "text": "Il reste immobile à l'endroit de l'explosion"
+        },
+        {
+          "id": "c",
+          "text": "Il prend une accélération plus grande, due à l'explosion",
+          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+        },
+        {
+          "id": "d",
+          "text": "Il monte à vitesse constante, les morceaux se compensant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les forces de l'explosion sont intérieures au système : elles ne changent pas le mouvement de G. La seule force extérieure reste le poids total, donc a⃗_G = g⃗ avant comme après. G n'est donc ni immobile ni à vitesse constante : il ralentit en montant, puis retombe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un colis lancé vers le haut d'une rampe lisse, inclinée d'un angle α, monte, s'arrête puis redescend. Que vaut son accélération au point le plus haut ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nulle, puisque la vitesse y est nulle"
+        },
+        {
+          "id": "b",
+          "text": "g sin α, vers le haut de la rampe"
+        },
+        {
+          "id": "c",
+          "text": "g, verticale et dirigée vers le bas"
+        },
+        {
+          "id": "d",
+          "text": "g sin α, vers le bas de la rampe"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les forces, le poids et la réaction normale, ne changent pas au point le plus haut : l'accélération y vaut toujours g sin α vers le bas de la rampe. Une vitesse nulle à un instant n'implique pas une accélération nulle. La valeur g serait celle d'une chute sans support. Dirigée vers le haut de la rampe, l'accélération empêcherait le colis de redescendre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide quelconque subit des forces dont la somme est constante, verticale et non nulle, dans un référentiel galiléen. Qu'est-ce qui est certain ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tous ses points ont la même accélération constante"
+        },
+        {
+          "id": "b",
+          "text": "Son centre d'inertie garde une vitesse de valeur constante"
+        },
+        {
+          "id": "c",
+          "text": "Son centre d'inertie a une accélération constante"
+        },
+        {
+          "id": "d",
+          "text": "Son centre d'inertie décrit forcément une droite verticale"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le théorème du centre d'inertie donne a⃗_G = ΣF⃗_ext/m : G a une accélération constante. Les autres points peuvent avoir des accélérations différentes si le solide tourne. La vitesse de G varie, et sa trajectoire dépend de sa vitesse initiale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un rail horizontal rugueux, un chariot file vers la droite, rebondit sur une butée et revient vers la gauche. L'axe i⃗ pointe vers la droite et f est la valeur du frottement. Quelle est la coordonnée du frottement sur i⃗ à l'aller puis au retour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−f à l'aller et +f au retour"
+        },
+        {
+          "id": "b",
+          "text": "−f à l'aller et −f au retour",
+          "misconceptionTag": "phys.dyn.frottement-sens-inchange"
+        },
+        {
+          "id": "c",
+          "text": "+f à l'aller et −f au retour"
+        },
+        {
+          "id": "d",
+          "text": "+f à l'aller et +f au retour",
+          "misconceptionTag": "phys.dyn.frottement-sens-inchange"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le frottement s'oppose au mouvement : dirigé vers la gauche quand le chariot va à droite (−f), vers la droite quand il revient (+f). Un frottement gardé dans le même sens aux deux trajets pousserait le chariot au retour.",
+      "difficulty": 1
+    }
+  ]
+}

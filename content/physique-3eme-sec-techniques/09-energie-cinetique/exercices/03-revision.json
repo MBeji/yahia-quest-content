@@ -1,0 +1,129 @@
+{
+  "title": "⭐⭐ Révision (type examen) : mesures, freinages et rotations",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur un plan incliné de 10° (sin 10° = 0,174), un logiciel relève pour un chariot de 135 g : Ec = 23,3 mJ à x = 0,20 m ; 43,0 mJ à x = 0,40 m ; 63,5 mJ à x = 0,60 m, x étant la distance descendue depuis un repère que le chariot franchit déjà en mouvement. Quelle est la valeur de la force de frottement, supposée constante, en N (g = 9,8 m/s², à 2 décimales) ?",
+      "answerKey": {
+        "value": 0.13,
+        "unit": "N",
+        "tolerance": 0.01
+      },
+      "explanation": "Ec n'est pas nulle en x = 0 : on compare donc deux positions. Ec augmente d'environ (63,5 − 23,3)/0,40 = 100 mJ par mètre, soit 0,10 N : c'est la somme m g sin α − f. Or m g sin α = 0,135 × 9,8 × 0,174 = 0,23 N, donc f ≈ 0,13 N.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une route horizontale sèche, les traces d'un freinage d'urgence mesurent 45 m. La force de freinage vaut 0,70 fois le poids de la voiture. Quelle était sa vitesse avant le freinage, en km/h (g = 9,8 m/s², à l'unité près) ?",
+      "answerKey": {
+        "value": 89,
+        "unit": "km/h",
+        "tolerance": 1
+      },
+      "explanation": "Le théorème donne ½ m v² = 0,70 m g d, soit v² = 2 × 0,70 × 9,8 × 45 = 617 m²/s² et v = 24,8 m/s ≈ 89 km/h. La masse s'élimine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un bras homogène de 1,5 kg et de longueur 0,80 m tourne autour d'une de ses extrémités à 60 tours par minute. Il porte à l'autre extrémité une charge ponctuelle de 0,50 kg. Quelle est l'énergie cinétique du système (bras : J = M L²/3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,32 J",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        },
+        {
+          "id": "b",
+          "text": "6,3 J",
+          "misconceptionTag": "phys.rot.inertie-partie-tournante-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "13 J"
+        },
+        {
+          "id": "d",
+          "text": "25 J",
+          "misconceptionTag": "phys.ec.facteur-demi-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "J = 1,5 × 0,80²/3 + 0,50 × 0,80² = 0,32 + 0,32 = 0,64 kg·m² et θ' = 2π = 6,28 rad/s : Ec = ½ J θ'² ≈ 13 J. 6,3 J oublie la charge ; 25 J oublie le ½ ; 0,32 J laisse la vitesse en tours par seconde.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux roues dentées, disques pleins de même épaisseur et de même matière, de rayons r et 2r, engrènent sans glisser. Combien vaut le rapport Ec(grande) / Ec(petite) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La grande a une masse 4 fois plus grande et la même vitesse au bord, donc θ' divisée par 2 ; J est multiplié par 16 et θ'² divisé par 4 : rapport 4. La valeur 16 oublie que les vitesses angulaires diffèrent ; 1 suppose des masses égales ; 2 prend une masse seulement double.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un banc à coussin d'air, A (0,30 kg, 2,0 m/s vers l'est) heurte B (0,20 kg, 1,0 m/s vers l'ouest). Les deux chariots restent accrochés et avancent à 0,80 m/s vers l'est. Quelle énergie cinétique est perdue au choc, en J (à 2 décimales) ?",
+      "answerKey": {
+        "value": 0.54,
+        "unit": "J",
+        "tolerance": 0.01
+      },
+      "explanation": "Avant : ½ × 0,30 × 2,0² + ½ × 0,20 × 1,0² = 0,70 J ; les énergies s'ajoutent quel que soit le sens. Après : ½ × 0,50 × 0,80² = 0,16 J. Perte : 0,54 J.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un disque plein de masse m et de rayon R, au repos, est mis en rotation par une force F tangente à son bord, constante, pendant qu'il tourne d'un angle Δθ (frottements négligés). Coche les modifications qui, chacune seule, doublent son énergie cinétique finale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler F"
+        },
+        {
+          "id": "b",
+          "text": "Doubler Δθ"
+        },
+        {
+          "id": "c",
+          "text": "Doubler R, à F et Δθ égaux"
+        },
+        {
+          "id": "d",
+          "text": "Doubler m, à F et Δθ égaux"
+        },
+        {
+          "id": "e",
+          "text": "Doubler Δθ et diviser F par 2"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le théorème donne Ec = travail = F R Δθ : doubler F, Δθ ou R la double. La masse n'intervient pas dans ce travail ; elle change la vitesse angulaire atteinte. La dernière modification laisse F Δθ inchangé.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : volant, boucle et transmission",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un volant est formé de deux disques identiques (M = 0,80 kg, R = 6,0 cm) et d'un petit cylindre central (m = 0,20 kg, r = 2,0 cm), coaxiaux et solidaires. Il part du repos ; un fil enroulé sur le petit cylindre est tiré avec F = 8,0 N constante, et lâché après 4 tours (frottements négligés). Quelle vitesse a alors un point du bord d'un grand disque, en m/s (à 2 décimales) ?",
+      "answerKey": {
+        "value": 3.15,
+        "unit": "m/s",
+        "tolerance": 0.02
+      },
+      "explanation": "J = 2 × ½ M R² + ½ m r² = 2,92·10⁻³ kg·m². Travail de F : F × 4 × 2π r = 4,02 J. Théorème : ½ J θ'² = 4,02, donc θ' = 52,5 rad/s. Au bord d'un grand disque, v = R θ' = 3,15 m/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un petit solide est lâché sans vitesse sur une pente lisse, puis parcourt une portion horizontale de 1,2 m où un frottement constant de 0,40 N agit, avant d'aborder une boucle verticale lisse de rayon 0,30 m. Le solide a une masse de 0,20 kg et g = 9,8 m/s². Quelle hauteur de départ minimale au-dessus de la portion horizontale permet de boucler, en m (à 2 décimales) ?",
+      "answerKey": {
+        "value": 0.99,
+        "unit": "m",
+        "tolerance": 0.01
+      },
+      "explanation": "Au sommet, v² ≥ g r. Le théorème entre le départ et le sommet : m g (h − 2r) − f d = ½ m v², d'où h = 5r/2 + f d/(m g) = 0,75 + 0,48/1,96 ≈ 0,99 m. Sans la perte par frottement, on trouverait 0,75 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un wagonnet de masse m part sans vitesse d'une hauteur h = 4r au-dessus du point bas d'une boucle lisse de rayon r. Quelle est la réaction du rail au point le plus bas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m g",
+          "misconceptionTag": "phys.ec.reaction-sans-terme-centripete"
+        },
+        {
+          "id": "b",
+          "text": "5 m g",
+          "misconceptionTag": "phys.ec.facteur-demi-oublie"
+        },
+        {
+          "id": "c",
+          "text": "8 m g",
+          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+        },
+        {
+          "id": "d",
+          "text": "9 m g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au point bas, v² = 2 g h = 8 g r. Sur la normale dirigée vers le haut : R − m g = m v²/r = 8 m g, donc R = 9 m g. La valeur m g ignore le mouvement circulaire, 8 m g oublie le poids, 5 m g vient de v² = g h.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une courroie sans glissement relie une poulie motrice (r₁ = 4,0 cm, J₁ = 1,0·10⁻³ kg·m²) à une poulie entraînée (r₂ = 12 cm, J₂ = 1,8·10⁻² kg·m²). Au repos au départ, on applique à la poulie motrice un couple de 0,60 N·m, et la poulie entraînée subit un couple résistant de 0,60 N·m. Quelle est la vitesse angulaire de la poulie motrice après 25 de ses tours, en rad/s (à l'unité près) ?",
+      "answerKey": {
+        "value": 205,
+        "unit": "rad/s",
+        "tolerance": 2
+      },
+      "explanation": "θ'₂ = θ'₁/3 et la poulie 2 tourne de 25/3 tours. Ec = ½ (J₁ + J₂/9) θ'₁² = ½ × 3,0·10⁻³ × θ'₁². Travaux : 0,60 × 157 − 0,60 × 52,4 = 62,8 J (la courroie ne fait aucun travail en tout). Donc θ'₁ = √(2 × 62,8/3,0·10⁻³) ≈ 205 rad/s.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une patineuse, d'abord immobile face à un mur, pousse ce mur et s'en éloigne en glissant (frottements négligés). Pour le système {patineuse}, pendant la poussée, coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La force du mur sur ses mains ne travaille pas"
+        },
+        {
+          "id": "b",
+          "text": "Son énergie cinétique augmente grâce à ses muscles"
+        },
+        {
+          "id": "c",
+          "text": "La force du mur accélère son centre d'inertie"
+        },
+        {
+          "id": "d",
+          "text": "La force du mur lui fournit son énergie cinétique"
+        },
+        {
+          "id": "e",
+          "text": "Les forces intérieures ne peuvent pas changer son Ec"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La main reste contre le mur, donc le point d'application de la force extérieure ne se déplace pas : W = 0. Cette force est pourtant la seule extérieure horizontale qui accélère G. L'énergie vient des muscles, forces intérieures d'un système déformable.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux pendules de même longueur portent des boules de 0,10 kg (B₁) et 0,20 kg (B₂). B₁, lâchée à 60° de la verticale, heurte B₂ au repos par un choc élastique, puis remonte à 19° de son côté. Jusqu'à quel angle B₂ monte-t-elle, en degrés (à l'unité près) ?",
+      "answerKey": {
+        "value": 39,
+        "unit": "°",
+        "tolerance": 1
+      },
+      "explanation": "L'énergie cinétique est conservée au choc, donc (théorème sur les montées) m₁ (1 − cos 60°) = m₁ (1 − cos 19°) + m₂ (1 − cos β). Avec 1 − cos 19° ≈ 0,054 : 1 − cos β = 0,10 × (0,50 − 0,054)/0,20 = 0,223, soit β ≈ 39°.",
+      "difficulty": 3
+    }
+  ]
+}
