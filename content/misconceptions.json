@@ -16387,9 +16387,9 @@
   "phys.dip.fleche-change-grandeur-reelle": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu crois que le choix d'une flèche change ce qui se passe dans le circuit : il ne change que les signes de u ou de i, pas le courant réel ni la puissance",
-      "en": "You think choosing an arrow changes what happens in the circuit: it only changes the signs of u or i, not the real current or the power",
-      "ar": "تظن أن اختيار السهم يغيّر ما يحدث في الدارة: هو لا يغيّر إلا إشارة u أو i، لا التيار الحقيقي ولا القدرة"
+      "fr": "Tu crois que retourner une flèche, ou les fils d'un appareil de mesure, change ce qui se passe dans le circuit : seuls les signes lus changent, pas le courant réel ni la puissance",
+      "en": "You think reversing an arrow, or a meter's leads, changes what happens in the circuit: only the signs you read change, not the real current or the power",
+      "ar": "تظن أن عكس السهم أو سلكي جهاز القيس يغيّر ما يحدث في الدارة: لا تتغير إلا الإشارات المقروءة، لا التيار الحقيقي ولا القدرة"
     }
   },
   "phys.dip.symetrie-caracteristique-mal-reconnue": {
@@ -16446,6 +16446,110 @@
       "fr": "Tu interprètes mal le signe de la puissance : p > 0 est une puissance reçue (récepteur), p < 0 une puissance cédée (générateur)",
       "en": "You misread the sign of the power: p > 0 is power received (receiver), p < 0 is power supplied (generator)",
       "ar": "تخطئ في تأويل إشارة القدرة: p > 0 قدرة مكتسبة (متقبل) و p < 0 قدرة مقدمة (مولد)"
+    }
+  },
+  "phys.gen.loi-generateur-signe": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ajoutes R0·I au lieu de le retrancher : en convention générateur, la tension baisse quand le générateur débite, U = E0 − R0·I",
+      "en": "You add R0·I instead of subtracting it: in generator convention the voltage drops as current is delivered, U = E0 − R0·I",
+      "ar": "تضيف R0·I بدل طرحه: في اصطلاح المولّد ينخفض التوتر عندما يعطي المولّد تيارا، U = E0 − R0·I"
+    }
+  },
+  "phys.gen.vide-court-circuit-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les deux points particuliers d'un générateur : à vide I = 0 et U = E0 ; en court-circuit U = 0 et I = I0",
+      "en": "You mix up a generator's two special points: open circuit I = 0 and U = E0; short circuit U = 0 and I = I0",
+      "ar": "تخلط بين النقطتين الخاصتين للمولّد: في الدارة المفتوحة I = 0 و U = E0، وفي الدارة القصيرة U = 0 و I = I0"
+    }
+  },
+  "phys.gen.resistance-interne-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la résistance interne du générateur : une partie de la f.é.m. est perdue à ses bornes dès qu'il débite",
+      "en": "You forget the generator's internal resistance: part of the e.m.f. is lost inside it as soon as it delivers current",
+      "ar": "تنسى المقاومة الداخلية للمولّد: يضيع جزء من القوة المحرّكة الكهربائية داخله بمجرّد أن يعطي تيارا"
+    }
+  },
+  "phys.gen.association-resistances-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu composes mal les résistances : en série elles s'additionnent, en parallèle ce sont leurs inverses (les conductances) qui s'additionnent",
+      "en": "You combine resistances wrongly: in series they add, in parallel their inverses (conductances) add",
+      "ar": "تركّب المقاومات خطأ: على التوالي تُجمع المقاومات، وعلى التوازي تُجمع مقلوباتها (النواقل)"
+    }
+  },
+  "phys.gen.fem-association-mal-composee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu composes mal les f.é.m. : en série elles s'additionnent ; en parallèle ce sont les courants E/r et les conductances 1/r qui s'additionnent",
+      "en": "You combine e.m.f.s wrongly: in series they add; in parallel the currents E/r and the conductances 1/r add",
+      "ar": "تركّب القوى المحرّكة خطأ: على التوالي تُجمع، وعلى التوازي تُجمع التيارات E/r والنواقل 1/r"
+    }
+  },
+  "phys.gen.source-eteinte-mal-remplacee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu éteins mal une source : une source de tension idéale devient un fil, une source de courant idéale un circuit ouvert",
+      "en": "You switch off a source wrongly: an ideal voltage source becomes a wire, an ideal current source an open circuit",
+      "ar": "تطفئ المنبع خطأ: منبع التوتر المثالي يصبح سلكا، ومنبع التيار المثالي يصبح دارة مفتوحة"
+    }
+  },
+  "phys.gen.fem-thevenin-source-recopiee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la f.é.m. d'une source du circuit pour E0 : E0 est la tension à vide entre A et B",
+      "en": "You take a circuit source's e.m.f. as E0: E0 is the open-circuit voltage between A and B",
+      "ar": "تعتبر القوة المحرّكة لمنبع في الدارة هي E0: E0 هو التوتر في الفراغ بين A و B"
+    }
+  },
+  "phys.gen.charge-comptee-dans-modele": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu laisses la charge branchée pour déterminer le modèle : on la débranche d'abord, le modèle ne décrit que le reste du circuit",
+      "en": "You leave the load connected while finding the model: disconnect it first, the model only describes the rest of the circuit",
+      "ar": "تترك الحمولة موصولة عند تحديد النموذج: افصلها أوّلا، فالنموذج يصف باقي الدارة فقط"
+    }
+  },
+  "phys.gen.ideal-conditions-inversees": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu traites un générateur réel comme idéal sans vérifier : tension presque idéale si r ≪ Ru, courant presque idéal si r ≫ Ru",
+      "en": "You treat a real generator as ideal without checking: near-ideal voltage if r ≪ Ru, near-ideal current if r ≫ Ru",
+      "ar": "تعتبر المولّد الحقيقي مثاليا دون تحقّق: توتر شبه مثالي إذا r ≪ Ru، وتيار شبه مثالي إذا r ≫ Ru"
+    }
+  },
+  "phys.gen.alim-regime-mal-choisi": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu choisis mal le régime de l'alimentation stabilisée : compare la charge à U0/I0 ; la tension ne dépasse pas U0 et le courant ne dépasse pas I0",
+      "en": "You pick the wrong regime of the regulated supply: compare the load with U0/I0; voltage never exceeds U0 and current never exceeds I0",
+      "ar": "تختار خطأ نظام اشتغال المزوّد المستقرّ: قارن الحمولة بـ U0/I0؛ التوتر لا يتجاوز U0 والتيار لا يتجاوز I0"
+    }
+  },
+  "phys.gen.diviseur-mal-applique": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu partages mal entre deux résistors : en tension la part suit la résistance mesurée, en courant elle suit la résistance de l'autre branche",
+      "en": "You split wrongly between two resistors: a voltage share follows the resistance measured, a current share follows the other branch's resistance",
+      "ar": "توزّع خطأ بين مقاومتين: حصّة التوتر تتبع المقاومة المقيسة، وحصّة التيار تتبع مقاومة الفرع الآخر"
+    }
+  },
+  "phys.gen.diviseur-rapport-sans-r0": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu règles seulement le rapport du diviseur pour obtenir E0, sans vérifier R0 = R1·R2 / (R1 + R2)",
+      "en": "You only set the divider ratio to get E0, without checking R0 = R1·R2 / (R1 + R2)",
+      "ar": "تضبط نسبة المقسّم فقط للحصول على E0 دون التحقّق من R0 = R1·R2 / (R1 + R2)"
+    }
+  },
+  "phys.dip.linearite-mal-jugee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges mal la linéarité : un dipôle est linéaire sur un domaine si sa caractéristique y est une seule droite, qu'elle passe ou non par O",
+      "en": "You misjudge linearity: a dipole is linear over a range if its characteristic is a single straight line there, whether or not it passes through O",
+      "ar": "تخطئ في الحكم على الخطية: يكون ثنائي القطب خطيا في مجال إذا كانت مميزته فيه مستقيما واحدا، سواء مر بالأصل أم لا"
     }
   }
 }

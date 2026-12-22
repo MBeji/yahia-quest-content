@@ -2,30 +2,28 @@
   "title": "Test de compréhension ⭐ : Dipôles électrocinétiques",
   "questions": [
     {
-      "prompt": "Sur un dipôle AB, la flèche du courant i va de B vers A. Pour travailler en convention récepteur, comment tracer la tension u ?",
+      "prompt": "Un dipôle CD est étudié en convention générateur. La pointe de la flèche de u est du côté de D. Comment s'écrit le courant i, et dans quel sens est-il fléché ?",
       "options": [
         {
           "id": "a",
-          "text": "Pointe du côté de A, et u = u_AB",
+          "text": "i = i_DC, fléché de D vers C",
           "misconceptionTag": "phys.dip.convention-confondue"
         },
         {
           "id": "b",
-          "text": "Pointe du côté de A, et u = u_BA",
-          "misconceptionTag": "phys.dip.tension-fleche-lue-a-l-envers"
+          "text": "i = i_CD, fléché de D vers C"
         },
         {
           "id": "c",
-          "text": "Pointe du côté de B, et u = u_BA"
+          "text": "i = i_CD, fléché de C vers D"
         },
         {
           "id": "d",
-          "text": "Pointe du côté de B, et u = u_AB",
-          "misconceptionTag": "phys.dip.tension-fleche-lue-a-l-envers"
+          "text": "i = i_DC, fléché de C vers D"
         }
       ],
       "correctOption": "c",
-      "explanation": "En convention récepteur la flèche de u est opposée à celle de i. Le courant fléché va vers A, donc la flèche de u va vers B. La pointe est alors du côté de B, ce qui représente u_BA = V_B − V_A.",
+      "explanation": "En convention générateur, i et u sont fléchés dans le même sens. La pointe de u est du côté de D, donc i est fléché vers D, c'est-à-dire de C vers D : c'est i_CD. La tension, elle, s'écrit u_DC, car sa pointe est du côté de la première lettre.",
       "difficulty": 1
     },
     {
@@ -101,7 +99,8 @@
         },
         {
           "id": "d",
-          "text": "La courbe ④"
+          "text": "La courbe ④",
+          "misconceptionTag": "phys.dip.linearite-mal-jugee"
         }
       ],
       "correctOption": "b",
@@ -136,7 +135,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un panneau est étudié en convention générateur : u = 4,5 V et i = 0,20 A. Que vaut sa puissance p, et quel est son rôle ?",
+      "prompt": "Un panneau est étudié en convention récepteur : u = − 4,5 V et i = 0,20 A. Que vaut sa puissance p, et quel est son rôle ?",
       "options": [
         {
           "id": "a",
@@ -159,7 +158,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En convention générateur p = − u·i = − 4,5 × 0,20 = − 0,90 W. Une puissance négative est cédée : le panneau est générateur. Écrire p = u·i donnerait le signe opposé, et une puissance positive désigne un récepteur.",
+      "explanation": "En convention récepteur p = u·i = − 4,5 × 0,20 = − 0,90 W. Une puissance négative est cédée : le panneau est générateur. Le nom de la convention ne dit que le choix des flèches, pas le rôle du dipôle.",
       "difficulty": 2
     },
     {
@@ -190,30 +189,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est l'allure de la caractéristique U = f(I) d'un électrolyseur, dans son domaine de fonctionnement ?",
+      "prompt": "Relevés d'un dipôle en convention récepteur : 2,3 V pour 0,10 A ; 2,6 V pour 0,20 A ; 3,2 V pour 0,40 A. De quel dipôle peut-il s'agir ?",
       "options": [
         {
           "id": "a",
-          "text": "Droite croissante passant par O",
+          "text": "Un conducteur ohmique",
           "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
         },
         {
           "id": "b",
-          "text": "Droite décroissante ne passant pas par O",
+          "text": "Une pile qui débite",
           "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
         },
         {
           "id": "c",
-          "text": "Droite croissante ne passant pas par O"
+          "text": "Une cuve à électrolyse"
         },
         {
           "id": "d",
-          "text": "Droite décroissante passant par O",
+          "text": "Une lampe à incandescence",
           "misconceptionTag": "phys.dip.caracteristiques-types-confondues"
         }
       ],
       "correctOption": "c",
-      "explanation": "La tension aux bornes d'un électrolyseur augmente avec l'intensité, sans être nulle pour l'origine de la droite : c'est un récepteur actif. La droite croissante par O est celle d'un résistor, la droite décroissante à ordonnée non nulle celle d'une pile.",
+      "explanation": "La tension gagne 0,30 V chaque fois que l'intensité gagne 0,10 A : les points sont sur une droite croissante. Prolongée jusqu'à I = 0, elle donne 2,0 V et non 0 : ce n'est pas un conducteur ohmique. Une pile qui débite céderait de l'énergie, alors qu'ici u·i est positif, et sa tension baisserait quand elle débite davantage. La caractéristique d'une lampe est une courbe qui passe par O. C'est l'allure d'un électrolyseur, la cuve où se fait une électrolyse.",
       "difficulty": 2
     }
   ]
