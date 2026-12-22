@@ -1,0 +1,130 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le maître de l'axe",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un compte rendu annonce : « X réduit les ions de Y, Y réduit les ions de Z, et Z réduit les ions de X », dans les mêmes conditions. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au moins une des trois observations est fausse"
+        },
+        {
+          "id": "b",
+          "text": "Les trois métaux ont le même pouvoir réducteur"
+        },
+        {
+          "id": "c",
+          "text": "X est à la fois le plus et le moins réducteur"
+        },
+        {
+          "id": "d",
+          "text": "La classification ne vaut que pour deux métaux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux premiers résultats placent X avant Z. Le métal Z ne peut donc pas réduire les ions de X : ces trois observations sont incompatibles avec un rangement unique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une poudre contient du cuivre et du zinc. On veut isoler puis peser exactement le cuivre qu'elle contenait. Quel réactif, versé en excès, convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une solution de nitrate d'argent"
+        },
+        {
+          "id": "b",
+          "text": "Une solution de sulfate de zinc"
+        },
+        {
+          "id": "c",
+          "text": "Une solution de sulfate de cuivre (II)"
+        },
+        {
+          "id": "d",
+          "text": "De l'acide chlorhydrique dilué"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'acide dissout le zinc et laisse le cuivre intact. Le sulfate de cuivre ajouterait du cuivre au résidu, le nitrate d'argent attaquerait aussi le cuivre, et le sulfate de zinc ne ferait rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dispose de lames d'aluminium, de fer et de cuivre, bien décapées, et de quatre liquides : solutions d'ions Al³⁺, Fe²⁺, Cu²⁺, et acide chlorhydrique dilué. Chaque lame est testée dans chaque liquide. Combien d'essais donnent une réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "misconceptionTag": "phys.clas.tout-metal-attaque-par-acide"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec les ions : Al réduit Fe²⁺ et Cu²⁺, Fe réduit Cu²⁺, soit 3 essais. Avec l'acide : Al et Fe réagissent, pas le cuivre, soit 2 essais. Total : 5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On met 2,8 g de fer dans 100 mL d'acide chlorhydrique contenant des ions H₃O⁺ à 1,5 mol·L⁻¹. Quand tout le fer a disparu, quelle est la concentration des ions H₃O⁺ restants, en mol·L⁻¹ ? Le volume ne change pas. Donnée : M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.01,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(Fe) = 2,8 / 56 = 0,050 mol. Fe + 2 H₃O⁺ → Fe²⁺ + H₂ + 2 H₂O consomme 0,10 mol de H₃O⁺ sur 0,15 mol. Il reste 0,050 mol, soit 0,050 / 0,100 = 0,5 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un photographe plonge des fils de cuivre en excès dans 500 mL d'un bain usé de nitrate d'argent. Une fois tout l'argent déposé, on trouve [Cu²⁺] = 0,020 mol·L⁻¹ ; le bain n'en contenait pas au départ. Quelle masse d'argent, en g, a-t-il récupérée ? M(Ag) = 108 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2.16,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "n(Cu²⁺) = 0,020 × 0,500 = 0,010 mol. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag : il s'est formé 0,020 mol d'argent, soit 0,020 × 108 = 2,16 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans 150 mL de nitrate d'argent à 0,30 mol·L⁻¹, on agite 0,54 g de poudre d'aluminium jusqu'à la fin de la réaction. Que contient alors le bécher ? Donnée : M(Al) = 27 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De l'argent seul, et encore des ions Ag⁺",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "De l'argent et de l'aluminium, sans ions Ag⁺"
+        },
+        {
+          "id": "c",
+          "text": "De l'argent et de l'aluminium, avec des ions Ag⁺"
+        },
+        {
+          "id": "d",
+          "text": "De l'argent seul, et plus aucun ion Ag⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Al) = 0,020 mol et n(Ag⁺) = 0,045 mol. Dans Al + 3 Ag⁺ → Al³⁺ + 3 Ag, 0,045 / 3 = 0,015 est plus petit que 0,020 : les ions Ag⁺ s'épuisent les premiers. Il reste 0,005 mol d'aluminium à côté de l'argent déposé.",
+      "difficulty": 3
+    }
+  ]
+}
