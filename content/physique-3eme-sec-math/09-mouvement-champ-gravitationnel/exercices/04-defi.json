@@ -1,0 +1,102 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter aux causes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un satellite terrestre décrit une orbite circulaire à 800 km d'altitude (R = 6 400 km ; g₀ = 9,8 m/s²). Combien de tours complets effectue-t-il en 24 h ?",
+      "answerKey": {
+        "value": 14,
+        "tolerance": 0
+      },
+      "explanation": "r = 7,2·10⁶ m et G M = g₀ R². T = (2π/R) √(r³/g₀) = 6 059 s. En 86 400 s : 86 400/6 059 = 14,3 tours, soit 14 tours complets.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour mesurer la vitesse d'un pistolet à fléchettes, on tire verticalement vers le haut depuis un point à 1,6 m du sol : la fléchette touche le sol 2,6 s plus tard. Avec la même vitesse, on tire ensuite horizontalement depuis une hauteur de 1,2 m. À quelle distance horizontale, en mètres, touche-t-elle le sol ? (air négligé, g = 9,8 m/s² ; arrondir au dixième)",
+      "answerKey": {
+        "value": 6.0,
+        "unit": "m",
+        "tolerance": 0.1
+      },
+      "explanation": "Tir vertical : 0 = −4,9 × 2,6² + v₀ × 2,6 + 1,6, soit v₀ = (33,12 − 1,6)/2,6 = 12,1 m/s. Tir horizontal : t = √(2 × 1,2/9,8) = 0,495 s, donc x = 12,1 × 0,495 = 6,0 m, soit 6 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut atteindre une cible située à 8,0 m horizontalement et 3,0 m au-dessus du point de lancement, avec un tir sous 45° (g = 9,8 m/s², air négligé). Quelle valeur, en m/s, doit avoir v₀ ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 11.2,
+        "unit": "m/s",
+        "tolerance": 0.1
+      },
+      "explanation": "Avec tan 45° = 1 et cos² 45° = 0,5, la trajectoire est z = x − g x²/v₀². En (8,0 ; 3,0) : 3,0 = 8,0 − 9,8 × 64/v₀², donc v₀² = 627,2/5,0 = 125,4 et v₀ = 11,2 m/s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le graphe donne T² en fonction de r³ pour les satellites de deux planètes A et B, dans les mêmes unités. Quel est le rapport M_A/M_B des masses des planètes ?\n<svg viewBox=\"0 0 340 205\"><title>Graphe de T au carré en fonction de r au cube pour les satellites des planètes A et B : la droite A passe par le point r au cube égale 2, T au carré égale 8 ; la droite B par r au cube égale 4, T au carré égale 4, unités identiques pour les deux</title><line x1=\"55\" y1=\"175\" x2=\"312\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"320,175 312,178.6 312,171.4\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"175\" x2=\"55\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,15 58.6,23 51.4,23\" fill=\"#0f172a\"/><text x=\"318\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">r³</text><text x=\"63\" y=\"14\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T²</text><text x=\"45\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><line x1=\"155\" y1=\"171\" x2=\"155\" y2=\"179\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"155\" y=\"193\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"255\" y1=\"171\" x2=\"255\" y2=\"179\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"255\" y=\"193\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"51\" y1=\"111\" x2=\"59\" y2=\"111\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"45\" y=\"115\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"51\" y1=\"47\" x2=\"59\" y2=\"47\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"45\" y=\"51\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"55\" y1=\"175\" x2=\"155\" y2=\"47\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"55\" y1=\"175\" x2=\"255\" y2=\"111\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><line x1=\"155\" y1=\"175\" x2=\"155\" y2=\"47\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"55\" y1=\"47\" x2=\"155\" y2=\"47\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"155\" cy=\"47\" r=\"4\" fill=\"#1d4ed8\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"255\" y1=\"175\" x2=\"255\" y2=\"111\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"55\" y1=\"111\" x2=\"255\" y2=\"111\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"255\" cy=\"111\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"169\" y=\"47\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"269\" y=\"111\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "phys.sat.constante-kepler-universelle"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La pente de T² = f(r³) vaut 4π²/(G M) : elle est inversement proportionnelle à la masse. Pente de A : 8/2 = 4 ; pente de B : 4/4 = 1. Donc M_A/M_B = 1/4 : la droite la plus raide correspond à l'astre le moins massif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une planète Y a une masse et un rayon doubles de ceux de la planète X. Les deux sont sans atmosphère, et un satellite rase la surface de chacune. Comment se comparent les périodes T et les vitesses v ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T_Y = T_X et v_Y = v_X"
+        },
+        {
+          "id": "b",
+          "text": "T_Y = 2 T_X et v_Y = v_X"
+        },
+        {
+          "id": "c",
+          "text": "T_Y = 2 T_X et v_Y = 2 v_X"
+        },
+        {
+          "id": "d",
+          "text": "T_Y = T_X/2 et v_Y = 2 v_X"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au ras du sol, r = R. v = √(G M/R) : M et R doublent, le rapport M/R ne change pas, donc v_Y = v_X. Alors T = 2πR/v double.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Depuis le sol horizontal, deux tirs de même vitesse v₀ mais d'angles différents retombent au même point du sol, à 30 m du départ. Le premier dure 1,5 s. Combien de temps dure le second, en secondes ? (air négligé, g = 9,8 m/s² ; arrondir au centième)",
+      "answerKey": {
+        "value": 4.08,
+        "unit": "s",
+        "tolerance": 0.03
+      },
+      "explanation": "Les angles sont complémentaires : t₁ = 2 v₀ sin α/g et t₂ = 2 v₀ cos α/g. Leur produit vaut 4 v₀² sin α cos α/g² = 2 d/g. Donc t₂ = 2 × 30/(9,8 × 1,5) = 4,08 s.",
+      "difficulty": 3
+    }
+  ]
+}

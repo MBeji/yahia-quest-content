@@ -1,0 +1,183 @@
+{
+  "title": "⭐⭐ Révision : Du ballon au satellite",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une capsule se détache d'un vaisseau en orbite circulaire, sans recevoir d'impulsion, moteurs éteints, loin de l'atmosphère. Comment évolue-t-elle par rapport au vaisseau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste juste à côté de lui, sur la même orbite"
+        },
+        {
+          "id": "b",
+          "text": "Elle tombe vers la planète, car elle est plus légère",
+          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+        },
+        {
+          "id": "c",
+          "text": "Elle prend du retard, car rien ne la propulse"
+        },
+        {
+          "id": "d",
+          "text": "Elle s'éloigne vers l'extérieur, car rien ne la retient",
+          "misconceptionTag": "phys.grav.orbite-attraction-compensee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La capsule a la même position et la même vitesse que le vaisseau, et la masse n'intervient pas dans a = G M/r² : elle suit la même orbite et reste à côté de lui.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une balle est lancée du point O, à 6 m du sol, avec une vitesse faisant 30° au-dessus de l'horizontale. Que peut-on dire de l'angle aigu que fait ensuite la vitesse avec l'horizontale, air négligé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il reste toujours inférieur à 30°"
+        },
+        {
+          "id": "b",
+          "text": "Il reste toujours supérieur à 30°"
+        },
+        {
+          "id": "c",
+          "text": "Il reste égal à 30°"
+        },
+        {
+          "id": "d",
+          "text": "Il dépasse 30° par endroits"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tan θ = |v_z|/v_x avec v_x constante. |v_z| diminue jusqu'à 0 au sommet, puis grandit et dépasse sa valeur initiale quand la balle descend sous le niveau de O : θ dépasse alors 30°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, z est compté vers le bas depuis le point de lancement pour deux tirs horizontaux, numérotés 1 et 2 (air négligé, même lieu). Comment comparer leurs vitesses initiales ?\n<svg viewBox=\"0 0 340 200\"><title>Deux droites issues de O dans le graphe de z en fonction de x au carré ; la droite 1 a une pente plus forte que la droite 2</title><line x1=\"50\" y1=\"170\" x2=\"292\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"300,170 292,173.6 292,166.4\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,20 53.6,28 46.4,28\" fill=\"#0f172a\"/><text x=\"292\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x² (m²)</text><text x=\"58\" y=\"18\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">z (m)</text><text x=\"40\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><line x1=\"50\" y1=\"170\" x2=\"250\" y2=\"50\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"50\" y1=\"170\" x2=\"280\" y2=\"120\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><text x=\"258\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"292\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tir 1 est le plus rapide, car sa droite monte plus vite"
+        },
+        {
+          "id": "b",
+          "text": "Le tir 2 est le plus rapide, car sa pente est plus faible"
+        },
+        {
+          "id": "c",
+          "text": "Les deux vitesses sont égales, car les droites partent de O"
+        },
+        {
+          "id": "d",
+          "text": "Elles ne se comparent pas sans connaître les masses"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z = g x²/(2 v₀²) : la pente vaut g/(2 v₀²). Une pente plus faible signifie une vitesse plus grande, donc le tir 2 est le plus rapide. La masse n'intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur son orbite circulaire autour de Jupiter, Europe va à 14 km/s. Ganymède, autre satellite de Jupiter en orbite circulaire, parcourt 660 km en une minute. Lequel est le plus éloigné de Jupiter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Europe, car il va plus vite",
+          "misconceptionTag": "phys.sat.vitesse-croit-avec-rayon"
+        },
+        {
+          "id": "b",
+          "text": "Ganymède, car il va moins vite"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut pas le dire sans leurs masses",
+          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+        },
+        {
+          "id": "d",
+          "text": "Ils sont à la même distance, car ils tournent autour du même astre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "660 km en 60 s font 11 km/s. Autour du même astre, v = √(G M/r) diminue quand r augmente : Ganymède, plus lent, est le plus éloigné.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un satellite décrit une orbite circulaire à l'altitude h autour d'une planète de rayon R, où le champ au sol vaut g₀. Quelle est sa période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T = (2π/R) √((R + h)³ / g₀)"
+        },
+        {
+          "id": "b",
+          "text": "T = (2π/R) √(h³ / g₀)",
+          "misconceptionTag": "phys.grav.altitude-sans-rayon"
+        },
+        {
+          "id": "c",
+          "text": "T = 2π √((R + h)³ / (g₀ R))"
+        },
+        {
+          "id": "d",
+          "text": "T = 2π √((R + h)³ / g₀)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T = 2π √(r³/(G M)) avec G M = g₀ R² et r = R + h, d'où T = (2π/R) √((R + h)³/g₀). Le contrôle des unités élimine les deux écritures qui ne donnent pas des secondes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les graphes donnent les composantes de la vitesse d'un projectile. Quelle est la valeur de sa vitesse à l'instant t = 2,45 s ?\n<svg viewBox=\"0 0 340 225\"><title>Graphes des composantes de la vitesse : vx constante à 9 m/s ; vz décroît régulièrement de 12 m/s à moins 12 m/s entre t = 0 et t = 2,45 s</title><line x1=\"60\" y1=\"120\" x2=\"317\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"325,120 317,123.6 317,116.4\" fill=\"#0f172a\"/><line x1=\"60\" y1=\"217.5\" x2=\"60\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"60,10 63.6,18 56.4,18\" fill=\"#0f172a\"/><text x=\"316\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"68\" y=\"14\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v (m/s)</text><line x1=\"56\" y1=\"42\" x2=\"64\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"52\" y=\"43\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"56\" y1=\"61.5\" x2=\"64\" y2=\"61.5\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"52\" y=\"68.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><line x1=\"56\" y1=\"198\" x2=\"64\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"52\" y=\"202\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−12</text><line x1=\"280.5\" y1=\"61.5\" x2=\"280.5\" y2=\"198\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"60\" y1=\"198\" x2=\"280.5\" y2=\"198\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"280.5\" y1=\"116\" x2=\"280.5\" y2=\"124\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"298.5\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,45</text><line x1=\"60\" y1=\"61.5\" x2=\"280.5\" y2=\"61.5\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"42\" x2=\"280.5\" y2=\"198\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><text x=\"294\" y=\"65.5\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v<tspan font-size=\"9\" dy=\"3\">x</tspan></text><text x=\"294\" y=\"202\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v<tspan font-size=\"9\" dy=\"3\">z</tspan></text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0 m/s",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "b",
+          "text": "9,0 m/s"
+        },
+        {
+          "id": "c",
+          "text": "15 m/s"
+        },
+        {
+          "id": "d",
+          "text": "21 m/s",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À t = 2,45 s, on lit v_x = 9,0 m/s et v_z = −12 m/s. Les composantes sont perpendiculaires : v = √(9,0² + 12²) = 15 m/s. Les ajouter (21) ou les soustraire (3,0) ne donne pas la valeur d'un vecteur, et 9,0 oublie la composante verticale.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Io décrit une orbite circulaire autour de Jupiter en 42,3 h. Un autre satellite, Thébé, décrit une orbite circulaire dont le rayon est la moitié de celui d'Io. Quelle est sa période, en heures ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 15.0,
+        "unit": "h",
+        "tolerance": 0.2
+      },
+      "explanation": "T²/r³ est le même pour les deux : T_Th = 42,3 × (1/2)^(3/2) = 42,3/2,83 = 15,0 h, soit 15 h.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Mars tourne sur elle-même en 24 h 37 min (masse 6,4·10²³ kg ; rayon 3,4·10⁶ m ; G = 6,67·10⁻¹¹ SI). À quelle altitude, en milliers de kilomètres, doit tourner un satellite « stationnaire » autour de Mars ? Arrondir à l'unité.",
+      "answerKey": {
+        "value": 17,
+        "unit": "10³ km",
+        "tolerance": 0.5
+      },
+      "explanation": "T = 88 620 s. r³ = G M T²/(4π²) donne r = 2,04·10⁷ m. L'altitude est h = r − R = 2,04·10⁷ − 0,34·10⁷ = 1,70·10⁷ m, soit 17 000 km.",
+      "difficulty": 3
+    }
+  ]
+}
