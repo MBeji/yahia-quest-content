@@ -52,7 +52,7 @@ Les potentiels standards d'électrode des couples redox mis en jeu sont :
 **1- a-** Ecrire l'équation chimique associée à la pile (**P**).
   **b-** Compléter le schéma de la pile (**P**), donné dans la **figure 1** de la **feuille annexe (page 5/5 : à rendre avec la copie)**, avec chacune des expressions suivantes : **électrode en Fe ; électrode en Cd ; solution en Fe²⁺ ; solution en Cd²⁺ ; pont salin.**
 
-[Annexe, figure 1 : schéma de deux béchers contenant chacun une solution et une électrode, reliés par un pont salin, avec des pointillés à compléter ; la disposition des légendes suit la représentation usuelle.]
+[Annexe, figure 1 (page 5/5) : deux béchers contenant chacun une solution et une électrode, reliés par un pont salin ; cinq légendes en pointillés, chacune avec une flèche : le pont (en haut, au centre), l'électrode de gauche, l'électrode de droite, la solution de gauche, la solution de droite. Aucune légende n'est préremplie.]
 
 **2- a-** Calculer la fem standard **E₀** de la pile (**P**).
   **b-** Exprimer la fem initiale **E** de la pile (**P**) en fonction de **C₂**.
