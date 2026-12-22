@@ -1,0 +1,176 @@
+{
+  "title": "⭐ Exercice : Les premiers pas dans le champ",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un solénoïde long compte 600 spires réparties sur 25 cm. Calculer le nombre de spires par mètre.",
+      "answerKey": {
+        "value": 2400,
+        "tolerance": 1,
+        "unit": "spires/m"
+      },
+      "explanation": "n = N / L avec L en mètres : n = 600 / 0,25 = 2400 spires par mètre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Aux pôles, le champ terrestre vaut environ 5,6·10⁻⁵ T. Quelle valeur est plausible à l'équateur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 T"
+        },
+        {
+          "id": "b",
+          "text": "2,8·10⁻⁵ T"
+        },
+        {
+          "id": "c",
+          "text": "5,6·10⁻⁵ T"
+        },
+        {
+          "id": "d",
+          "text": "1,1·10⁻⁴ T"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur à l'équateur est environ la moitié de celle des pôles : 2,8·10⁻⁵ T ✓. 0 T confond la composante verticale, faible à l'équateur, avec le champ entier ; 5,6·10⁻⁵ T suppose le champ identique partout ; 1,1·10⁻⁴ T double au lieu de diviser par deux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En travaux pratiques, on veut montrer que ‖B⃗‖ est proportionnelle au nombre de spires par mètre d'un solénoïde. Que doit-on garder fixe d'un essai à l'autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nombre de spires par mètre et la sonde au centre"
+        },
+        {
+          "id": "b",
+          "text": "L'intensité, la sonde allant d'un bout à l'autre"
+        },
+        {
+          "id": "c",
+          "text": "L'intensité et la sonde au centre"
+        },
+        {
+          "id": "d",
+          "text": "La sonde au centre, l'intensité variant à chaque essai"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour étudier l'effet de n seul, tout le reste est fixé : l'intensité, et la sonde au centre O. Fixer n supprime la grandeur étudiée ; déplacer la sonde vers un bout change la lecture pour une autre raison ; faire varier l'intensité mêle deux causes.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ordonne la mesure du champ créé en un point M près d'un aimant avec un teslamètre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Loin de tout aimant, vérifier l'affichage nul et le régler au besoin"
+        },
+        {
+          "id": "b",
+          "text": "Amener la pastille au point M, près de l'aimant"
+        },
+        {
+          "id": "c",
+          "text": "Tourner la sonde en M jusqu'à l'affichage maximal"
+        },
+        {
+          "id": "d",
+          "text": "Noter la valeur lue comme ‖B⃗‖ au point M"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le zéro se règle avant, loin de toute source. On place ensuite la pastille en M, on cherche l'orientation de lecture maximale (axe aligné sur B⃗), et seulement alors on note la valeur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En un lieu, ‖B⃗h‖ = 2,0·10⁻⁵ T et la déclinaison vaut 3° est. Quelle est la composante de B⃗h suivant l'axe est-ouest géographique ? On donne sin 3° = 0,052.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻⁶ T vers l'est"
+        },
+        {
+          "id": "b",
+          "text": "1,0·10⁻⁶ T vers l'ouest",
+          "misconceptionTag": "phys.mag.declinaison-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "2,0·10⁻⁵ T vers l'est"
+        },
+        {
+          "id": "d",
+          "text": "2,0·10⁻⁵ T vers l'ouest",
+          "misconceptionTag": "phys.mag.declinaison-sens-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une déclinaison est signifie que B⃗h, dirigé vers le nord magnétique, est tourné de 3° vers l'est par rapport au nord géographique. Sa composante est-ouest vaut 2,0·10⁻⁵ × 0,052 = 1,0·10⁻⁶ T, vers l'est ✓. « Vers l'ouest » inverse le sens de la déclinaison ; 2,0·10⁻⁵ T prend B⃗h tout entier au lieu de sa projection.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fil rectiligne est parcouru par un courant. Comment est dirigé, en un point M voisin, le champ créé par ce fil ?\n<svg viewBox=\"0 0 240 170\"><title>Fil vertical parcouru par un courant montant et point M à sa droite</title><line x1=\"70\" y1=\"155\" x2=\"70\" y2=\"15\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"70,45 77,59 63,59\" fill=\"#b45309\"/><text x=\"54\" y=\"48\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text><circle cx=\"175\" cy=\"90\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"191\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><line x1=\"70\" y1=\"90\" x2=\"175\" y2=\"90\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"92\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fil</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parallèlement au fil, dans le sens du courant",
+          "misconceptionTag": "phys.mag.champ-le-long-du-fil"
+        },
+        {
+          "id": "b",
+          "text": "Suivant la perpendiculaire au fil menée de M"
+        },
+        {
+          "id": "c",
+          "text": "Dans le plan du fil et de M, incliné à 45° sur le fil"
+        },
+        {
+          "id": "d",
+          "text": "Perpendiculairement au plan contenant le fil et M"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne de champ passant par M est un cercle centré sur le fil, dans un plan perpendiculaire au fil. B⃗ est tangent à ce cercle : perpendiculaire au fil et au rayon, donc au plan contenant le fil et M. Le parallèle au fil confond champ et courant ; la direction radiale est celle du rayon, non de la tangente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le solénoïde ci-dessous est parcouru par un courant ; sa face nord est à droite. Vers où pointent les pôles nord des aiguilles placées en A (intérieur) et en C (extérieur, au-dessus) ?\n<svg viewBox=\"0 0 270 135\"><title>Solénoïde horizontal, face nord à droite, point A au centre à l'intérieur et point C au-dessus du milieu à l'extérieur</title><rect x=\"70\" y=\"70\" width=\"130\" height=\"50\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"120\" x2=\"90\" y2=\"70\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"102\" y1=\"120\" x2=\"110\" y2=\"70\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"120\" x2=\"130\" y2=\"70\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"120\" x2=\"150\" y2=\"70\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"162\" y1=\"120\" x2=\"170\" y2=\"70\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"182\" y1=\"120\" x2=\"190\" y2=\"70\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"135\" cy=\"95\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"150\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"135\" cy=\"40\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"150\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"235\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">face N</text><text x=\"36\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">face S</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "A vers la droite, C vers la droite"
+        },
+        {
+          "id": "b",
+          "text": "A vers la droite, C vers la gauche"
+        },
+        {
+          "id": "c",
+          "text": "A vers la gauche, C vers la gauche"
+        },
+        {
+          "id": "d",
+          "text": "A vers la gauche, C vers la droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les lignes sortent par la face nord (à droite) et rentrent par la face sud : à l'intérieur elles vont de la gauche vers la droite, à l'extérieur de la droite vers la gauche. Supposer le même sens partout oublie que les lignes sont fermées.",
+      "difficulty": 2
+    }
+  ]
+}

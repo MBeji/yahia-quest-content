@@ -1,0 +1,171 @@
+{
+  "title": "⭐⭐ Révision : Force de Laplace",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans la roue de Barlow, le rayon traversé par le courant quitte la solution conductrice en tournant. Pourquoi la roue continue-t-elle à tourner dans le même sens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rayon suivant plonge à son tour et subit la même force"
+        },
+        {
+          "id": "b",
+          "text": "La force reste attachée au premier rayon hors de la solution"
+        },
+        {
+          "id": "c",
+          "text": "Le courant s'inverse dans la roue à chaque tour complet"
+        },
+        {
+          "id": "d",
+          "text": "L'aimant attire le rayon suivant, qu'un courant le parcoure ou non",
+          "misconceptionTag": "phys.mag.aimant-agit-sans-courant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le rayon qui plonge prend le relais : même sens du courant, même champ, donc même force. Un rayon sorti de la solution n'est plus parcouru par le courant, et ni le courant ni le champ ne changent. Sans courant, l'aimant n'attire pas le cuivre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La spire d'un moteur à courant continu tourne à 750 tours par minute. Combien de fois par seconde le courant change-t-il de sens dans la spire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 fois",
+          "misconceptionTag": "phys.mag.moteur-courant-garde-son-sens"
+        },
+        {
+          "id": "b",
+          "text": "12,5 fois"
+        },
+        {
+          "id": "c",
+          "text": "25 fois"
+        },
+        {
+          "id": "d",
+          "text": "1500 fois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "750/60 = 12,5 tours par seconde, et le collecteur inverse le courant deux fois par tour : 25 fois. 0 suppose que la spire garde le courant du générateur, 12,5 compte une inversion par tour, 1500 compte les inversions par minute.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un cadre rectangulaire parcouru par un courant est tout entier dans un champ uniforme perpendiculaire à son plan. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chacun des quatre côtés subit une force non nulle"
+        },
+        {
+          "id": "b",
+          "text": "Les forces sur deux côtés opposés sont opposées"
+        },
+        {
+          "id": "c",
+          "text": "Les quatre forces sont situées dans le plan du cadre"
+        },
+        {
+          "id": "d",
+          "text": "La somme des quatre forces pousse le cadre dans le champ"
+        },
+        {
+          "id": "e",
+          "text": "Les forces sur deux côtés opposés ont le même sens"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Chaque côté est perpendiculaire à B⃗, donc poussé, dans le plan du cadre. Sur deux côtés opposés les courants sont opposés : les forces le sont aussi, et la somme des quatre est nulle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une balance de Cotton est équilibrée avec une masse m. On inverse le courant dans le brin AC sans toucher à l'aimant. Comment retrouver l'équilibre avec cette balance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucune masse ne convient : AC est poussé vers le haut"
+        },
+        {
+          "id": "b",
+          "text": "La même masse m convient : F⃗ garde la même valeur",
+          "misconceptionTag": "phys.mag.sens-courant-sans-effet"
+        },
+        {
+          "id": "c",
+          "text": "Il faut poser 2m sur le plateau pour compenser la force"
+        },
+        {
+          "id": "d",
+          "text": "Il suffit d'enlever la masse, les moments s'annulant alors"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La force sur AC garde sa valeur mais change de sens : son moment et celui du plateau chargé font tourner le fléau dans le même sens. Il faudrait charger du côté du brin. Enlever la masse laisse F⃗ sans opposition.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur une balance de Cotton, on veut que la masse d'équilibrage soit la plus grande possible, sans changer ni le champ, ni le brin, ni le courant. Quel réglage des distances à l'axe convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Éloigner le brin de l'axe et rapprocher le plateau"
+        },
+        {
+          "id": "b",
+          "text": "Rapprocher le brin de l'axe et éloigner le plateau",
+          "misconceptionTag": "phys.mag.bras-de-levier-mal-pris"
+        },
+        {
+          "id": "c",
+          "text": "Doubler à la fois la distance du brin et celle du plateau"
+        },
+        {
+          "id": "d",
+          "text": "Réduire de moitié la distance du brin et celle du plateau"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'équilibre donne m = I·ℓ·B·d/(g·d′) : il faut d grand et d′ petit. L'inverse diminue m, et multiplier ou diviser d et d′ par le même nombre ne change pas leur rapport.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un cadre rectangulaire DEGF, parcouru par un courant, pend verticalement au bout d'un fléau horizontal. Son côté horizontal DE est au centre d'un solénoïde dont l'axe est parallèle au fléau ; le plan du cadre est perpendiculaire à cet axe. Pourquoi les forces sur les côtés verticaux FD et GE ne font-elles pas basculer le fléau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles sont parallèles à l'axe de rotation du fléau"
+        },
+        {
+          "id": "b",
+          "text": "Elles sont nulles, FD et GE étant parallèles à B⃗"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont verticales et compensées par le poids",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont horizontales et dirigées le long du fléau",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B⃗ est porté par l'axe du solénoïde, horizontal et parallèle au fléau. Sur un côté vertical, F⃗ est perpendiculaire à ce côté et à B⃗ : elle est horizontale et parallèle à l'axe de rotation, donc de moment nul. Ces côtés sont bien parcourus par le courant et perpendiculaires à B⃗ : les forces existent, mais ne font pas tourner le fléau.",
+      "difficulty": 2
+    }
+  ]
+}

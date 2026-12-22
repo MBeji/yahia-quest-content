@@ -1,0 +1,221 @@
+{
+  "title": "⭐⭐ Révision (type examen) : du vecteur à la sinusoïde",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un mobile a pour élongation x = X_m sin(ωt + π/6). Range ces événements dans l'ordre où ils se produisent pour la première fois après la date 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'élongation est maximale"
+        },
+        {
+          "id": "b",
+          "text": "La vitesse atteint sa plus petite valeur algébrique"
+        },
+        {
+          "id": "c",
+          "text": "L'accélération atteint sa plus grande valeur algébrique"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse atteint sa plus grande valeur algébrique"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La phase part de π/6 et croît. x est maximale à la phase π/2 ; v = ωX_m cos(phase) est minimale à la phase π ; a = −ω²x est maximale quand x = −X_m, à la phase 3π/2 ; v est maximale à la phase 2π.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "À un instant donné d'un mouvement rectiligne, on connaît les vecteurs vitesse et accélération (unités SI). Associe chaque couple à l'état du mouvement à cet instant.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "v⃗ = 0⃗ et a⃗ = 3 i⃗"
+        },
+        {
+          "id": "l2",
+          "text": "v⃗ = 3 i⃗ et a⃗ = 0⃗"
+        },
+        {
+          "id": "l3",
+          "text": "v⃗ = −3 i⃗ et a⃗ = −2 i⃗"
+        },
+        {
+          "id": "l4",
+          "text": "v⃗ = 3 i⃗ et a⃗ = −2 i⃗"
+        },
+        {
+          "id": "r1",
+          "text": "En marche et en train d'accélérer"
+        },
+        {
+          "id": "r2",
+          "text": "En marche et en train de ralentir"
+        },
+        {
+          "id": "r3",
+          "text": "Sur le point de se mettre en mouvement"
+        },
+        {
+          "id": "r4",
+          "text": "En marche avec une vitesse qui ne varie pas à cet instant"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Vitesse nulle avec accélération non nulle : le mobile se met en mouvement. Accélération nulle : la vitesse ne varie pas à cet instant. v⃗ et a⃗ de même sens : il accélère. Sens contraires : il ralentit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les coordonnées d'un mobile dans un plan varient selon x = 1,5t² et y = 2t² (en m, t en s). Quelle est la nature de son mouvement pour t ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rectiligne uniforme"
+        },
+        {
+          "id": "b",
+          "text": "Rectiligne uniformément accéléré"
+        },
+        {
+          "id": "c",
+          "text": "Parabolique à accélération constante"
+        },
+        {
+          "id": "d",
+          "text": "Circulaire à vitesse de valeur constante"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On élimine t : y = (4/3)x, la trajectoire est une droite. En dérivant deux fois, a_x = 3 et a_y = 4 m/s² : l'accélération est constante, de valeur 5 m/s², et le mobile part du repos. La présence de t² ne suffit pas à rendre la trajectoire parabolique : c'est la relation entre x et y qui en donne la forme. Le mouvement n'est pas uniforme, car la valeur de la vitesse, 5t, augmente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chariot en mouvement rectiligne uniformément accéléré passe à 3,0 m/s devant un repère, avec une accélération de 2,0 m/s². Quelle est sa vitesse 10 m plus loin, en m/s ?",
+      "answerKey": {
+        "value": 7,
+        "tolerance": 0.05,
+        "unit": "m/s"
+      },
+      "explanation": "La relation indépendante de la date donne v² = 3,0² + 2 × 2,0 × 10 = 49, soit v = 7 m/s. La durée du trajet n'a pas besoin d'être calculée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour élongation x = X_m sin(ωt + φ_x). À la date étudiée, la phase ωt + φ_x vaut 2π/3 rad. Quels sont les signes de x, de v et de a à cette date ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x positive, v positive, a négative"
+        },
+        {
+          "id": "b",
+          "text": "x positive, v négative, a positive"
+        },
+        {
+          "id": "c",
+          "text": "x positive, v négative, a négative"
+        },
+        {
+          "id": "d",
+          "text": "x négative, v positive, a positive"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "sin(2π/3) est positif, donc x est positive. v a le signe de cos(2π/3), négatif : le mobile revient vers O. a = −ω²x est de signe opposé à x, donc négative. v et a ont le même signe : le mouvement est accéléré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour élongation x = 2,0 sin(40t) (x en cm, t en s). Combien d'oscillations effectue-t-il en une minute, à l'unité près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "382"
+        },
+        {
+          "id": "c",
+          "text": "2400",
+          "misconceptionTag": "phys.cin.pulsation-prise-pour-frequence"
+        },
+        {
+          "id": "d",
+          "text": "15079"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pulsation est 40 rad/s, donc la fréquence vaut N = 40/(2π) = 6,37 Hz, soit environ 382 oscillations en 60 s. La valeur 2400 prend 40 pour la fréquence, 15079 multiplie par 2π au lieu de diviser, et 9 multiplie la période par 60.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le graphe représente l'élongation d'un mobile en mouvement rectiligne sinusoïdal, avec deux points P et Q de la courbe. Quelles affirmations sont correctes ?\n\n<svg viewBox=\"0 0 340 180\"><title>Graphe de x en fonction de t : sinusoïde portant un point P et un point Q</title><line x1=\"46.0\" y1=\"90.0\" x2=\"318.0\" y2=\"90.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"326.0,90.0 318.0,93.4 318.0,86.6\" fill=\"#0f172a\"/><line x1=\"46.0\" y1=\"170.0\" x2=\"46.0\" y2=\"20.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"46.0,12.0 49.4,20.0 42.6,20.0\" fill=\"#0f172a\"/><text x=\"322.0\" y=\"106.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"72.0\" y=\"12.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><polyline points=\"46.0,60.0 47.6,63.3 49.2,66.7 50.8,70.3 52.4,73.9 54.0,77.5 55.6,81.2 57.2,85.0 58.8,88.7 60.4,92.5 62.0,96.3 63.6,100.0 65.2,103.7 66.8,107.3 68.4,110.9 70.0,114.4 71.6,117.8 73.2,121.1 74.8,124.2 76.4,127.3 78.0,130.1 79.6,132.9 81.2,135.4 82.8,137.8 84.4,140.0 86.0,142.0 87.6,143.7 89.2,145.3 90.8,146.7 92.4,147.8 94.0,148.7 95.6,149.4 97.2,149.8 98.8,150.0 100.4,149.9 102.0,149.7 103.6,149.2 105.2,148.4 106.8,147.4 108.4,146.2 110.0,144.8 111.6,143.2 113.2,141.3 114.8,139.3 116.4,137.0 118.0,134.6 119.6,132.0 121.2,129.2 122.8,126.3 124.4,123.2 126.0,120.0 127.6,116.7 129.2,113.3 130.8,109.7 132.4,106.1 134.0,102.5 135.6,98.8 137.2,95.0 138.8,91.3 140.4,87.5 142.0,83.7 143.6,80.0 145.2,76.3 146.8,72.7 148.4,69.1 150.0,65.6 151.6,62.2 153.2,58.9 154.8,55.8 156.4,52.7 158.0,49.9 159.6,47.1 161.2,44.6 162.8,42.2 164.4,40.0 166.0,38.0 167.6,36.3 169.2,34.7 170.8,33.3 172.4,32.2 174.0,31.3 175.6,30.6 177.2,30.2 178.8,30.0 180.4,30.1 182.0,30.3 183.6,30.8 185.2,31.6 186.8,32.6 188.4,33.8 190.0,35.2 191.6,36.8 193.2,38.7 194.8,40.7 196.4,43.0 198.0,45.4 199.6,48.0 201.2,50.8 202.8,53.7 204.4,56.8 206.0,60.0 207.6,63.3 209.2,66.7 210.8,70.3 212.4,73.9 214.0,77.5 215.6,81.2 217.2,85.0 218.8,88.7 220.4,92.5 222.0,96.3 223.6,100.0 225.2,103.7 226.8,107.3 228.4,110.9 230.0,114.4 231.6,117.8 233.2,121.1 234.8,124.2 236.4,127.3 238.0,130.1 239.6,132.9 241.2,135.4 242.8,137.8 244.4,140.0 246.0,142.0 247.6,143.7 249.2,145.3 250.8,146.7 252.4,147.8 254.0,148.7 255.6,149.4 257.2,149.8 258.8,150.0 260.4,149.9 262.0,149.7 263.6,149.2 265.2,148.4 266.8,147.4 268.4,146.2 270.0,144.8 271.6,143.2 273.2,141.3 274.8,139.3 276.4,137.0 278.0,134.6 279.6,132.0 281.2,129.2 282.8,126.3 284.4,123.2 286.0,120.0 287.6,116.7 289.2,113.3 290.8,109.7 292.4,106.1 294.0,102.5 295.6,98.8 297.2,95.0 298.8,91.3 300.4,87.5 302.0,83.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+6</text><text x=\"40.0\" y=\"154.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−6</text><circle cx=\"86.0\" cy=\"142.0\" r=\"4.4\" fill=\"#c2410c\"/><text x=\"76.0\" y=\"146.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"166.0\" cy=\"38.0\" r=\"4.4\" fill=\"#c2410c\"/><text x=\"178.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la date de P, la vitesse est négative"
+        },
+        {
+          "id": "b",
+          "text": "À la date de P, l'accélération est positive"
+        },
+        {
+          "id": "c",
+          "text": "À la date de Q, la vitesse est positive"
+        },
+        {
+          "id": "d",
+          "text": "À la date de P, le mouvement est accéléré"
+        },
+        {
+          "id": "e",
+          "text": "À la date de Q, a⃗ et v⃗ sont de même sens"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La pente de la courbe donne le signe de v : négative en P, positive en Q. a = −ω²x est de signe opposé à x : positive en P, négative en Q. v et a sont donc de signes contraires aux deux points : le mouvement y est retardé, le mobile s'éloigne de O.",
+      "difficulty": 3
+    }
+  ]
+}
