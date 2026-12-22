@@ -1,0 +1,145 @@
+{
+  "title": "⭐ Exercice : Du pH aux concentrations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Dans une solution aqueuse d'acide bromhydrique HBr, acide fort, quelles équations décrivent les réactions à l'origine des ions H₃O⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂O + H₂O ⇄ H₃O⁺ + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "HBr + H₂O → H₃O⁺ + Br⁻"
+        },
+        {
+          "id": "c",
+          "text": "HBr + H₂O ⇄ H₃O⁺ + Br⁻"
+        },
+        {
+          "id": "d",
+          "text": "HBr → H⁺ + Br⁻, les ions H⁺ restant libres"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Deux sources : l'ionisation limitée de l'eau (flèche ⇄) et la réaction totale de HBr avec l'eau (flèche →). H⁺ n'existe pas libre dans l'eau.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une solution de KOH de concentration C, on tient compte des ions de l'eau. Quelle expression donne la concentration totale [OH⁻] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C − 10⁻ᵖᴴ"
+        },
+        {
+          "id": "b",
+          "text": "10⁻ᵖᴴ",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "c",
+          "text": "C × 10⁻ᵖᴴ"
+        },
+        {
+          "id": "d",
+          "text": "C + 10⁻ᵖᴴ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les ions OH⁻ viennent de la base (C) et de l'eau, qui en libère autant que de H₃O⁺, soit 10⁻ᵖᴴ : les deux apports s'ajoutent.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On dissout du chlorure d'hydrogène gazeux pour obtenir 200 mL de solution de pH 3,5 à 25 °C. Quelles valeurs sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Cl⁻] = 3,2·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "[OH⁻] = 3,2·10⁻¹¹ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "[HCl] restante = 3,2·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "n(HCl) dissous = 6,3·10⁻⁵ mol"
+        },
+        {
+          "id": "e",
+          "text": "n(HCl) dissous = 3,2·10⁻⁴ mol"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "[H₃O⁺] = [Cl⁻] = C = 10^(−3,5) = 3,2·10⁻⁴ mol·L⁻¹, sans HCl restant. [OH⁻] = 10^(3,5 − 14) = 3,2·10⁻¹¹ mol·L⁻¹ et n = C × 0,200 = 6,3·10⁻⁵ mol.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dispose d'acide chlorhydrique de pH 1,7. Quel volume, en mL, faut-il prélever pour préparer 500 mL de solution de pH 3,0 ? Répondre à 1 mL près.",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 1
+      },
+      "explanation": "Le pH doit monter de 1,3, donc log n = 1,3 et n ≈ 20. On prélève 500 / 20 = 25 mL, qu'on complète à 500 mL.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide cyanhydrique HCN (pKₐ = 9,2), faiblement ionisée, a un pH de 5,35. Calculer sa concentration, en 10⁻² mol·L⁻¹, à 0,1 près.",
+      "answerKey": {
+        "value": 3.2,
+        "tolerance": 0.11
+      },
+      "explanation": "C = 10^(pKₐ − 2pH) = 10^(9,2 − 10,7) = 10^(−1,5) = 3,2·10⁻² mol·L⁻¹. Contrôle : τ_f = 10^(5,35 − 9,2) = 1,4·10⁻⁴ < 0,05.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un vinaigre à 5° contient 5 g d'acide éthanoïque pour 100 mL. Comment préparer 250 mL de vinaigre à 2° ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prélever 100 mL de vinaigre à 5° et compléter à 250 mL"
+        },
+        {
+          "id": "b",
+          "text": "Prélever 100 mL de vinaigre à 5° et ajouter 250 mL d'eau",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "c",
+          "text": "Prélever 50 mL de vinaigre à 5° et compléter à 250 mL"
+        },
+        {
+          "id": "d",
+          "text": "Prélever 125 mL de vinaigre à 5° et compléter à 250 mL"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La masse d'acide se conserve : 2 g × 2,5 = 5 g d'acide, soit 100 mL de vinaigre à 5°. On complète alors à 250 mL, le volume total.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "title": "⭐⭐ Révision (type examen) : les exercices du manuel",
+  "difficulty": 2,
+  "mode": "challenge",
+  "xpReward": 90,
+  "rewardCoins": 20,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "On ajoute 20,0 mL de soude à 1,0·10⁻² mol·L⁻¹ à 30,0 mL d'acide chlorhydrique à 2,0·10⁻² mol·L⁻¹. Que peut-on dire de la réaction et du mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = 10⁻¹⁴ ; la réaction est très limitée et le mélange reste acide"
+        },
+        {
+          "id": "b",
+          "text": "K = 10¹⁴ ; l'équivalence n'est pas atteinte, le mélange est acide"
+        },
+        {
+          "id": "c",
+          "text": "K = 10¹⁴ ; l'équivalence est atteinte, le mélange est neutre"
+        },
+        {
+          "id": "d",
+          "text": "K = 10¹⁴ ; l'équivalence est dépassée, le mélange est basique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "K = 1/([H₃O⁺][OH⁻]) = 10¹⁴. Il y a 6,0·10⁻⁴ mol d'H₃O⁺ et 2,0·10⁻⁴ mol d'OH⁻ : tout l'OH⁻ réagit, il reste de l'acide.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 3,0 g de soude NaOH (M = 40 g·mol⁻¹) pour obtenir 500 mL de solution. Quel volume (en mL) de cette solution faut-il verser dans 30,0 mL d'une solution de chlorure d'ammonium à 0,10 mol·L⁻¹ pour atteindre l'équivalence ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.2,
+        "unit": "mL"
+      },
+      "explanation": "C(NaOH) = (3,0/40)/0,500 = 0,15 mol·L⁻¹. La réaction NH₄⁺ + OH⁻ → NH₃ + H₂O est mole à mole : 0,10 × 30,0 = 0,15 × V, d'où V = 20 mL.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le dosage de 10,0 mL d'une soude par de l'acide nitrique à 0,10 mol·L⁻¹ donne V_E = 18,0 mL. On prélève 10,0 mL de cette soude, on les complète à 100 mL, puis on dose 10,0 mL de la solution obtenue avec le même acide. Quel V_E attendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18,0 mL",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "1,8 mL"
+        },
+        {
+          "id": "c",
+          "text": "180 mL"
+        },
+        {
+          "id": "d",
+          "text": "9,0 mL"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La prise d'essai contient dix fois moins de soude : V_E est divisé par dix, soit 1,8 mL (trop petit pour être lu avec précision).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose une solution d'une amine B (20,0 mL) par de l'acide chlorhydrique à 0,10 mol·L⁻¹ : V_E = 17,2 mL, et le pH initial de la solution d'amine vaut 11,9. Quel argument prouve que B est une base faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "son pH initial, 11,9, est supérieur à 7",
+          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
+        },
+        {
+          "id": "b",
+          "text": "elle demande 17,2 mL d'acide, moins que sa prise d'essai"
+        },
+        {
+          "id": "c",
+          "text": "son pH initial, 11,9, est inférieur à 14 + log C, avec C = 8,6·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "sa courbe de dosage est décroissante quand on verse l'acide chlorhydrique dans le bécher"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C = 0,10 × 17,2/20,0 = 8,6·10⁻² mol·L⁻¹. Une base forte aurait pH = 14 + log C = 12,9 ; 11,9 < 12,9 signifie [OH⁻] < C.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Trois solutions de bases B₁, B₂, B₃ ont pour pH 12,30 ; 11,30 ; 11,10. Diluées dix fois, leurs pH deviennent 11,30 ; 10,80 ; 10,60. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁ est une base forte"
+        },
+        {
+          "id": "b",
+          "text": "B₂ est une base forte, car son pH initial est de 11,30"
+        },
+        {
+          "id": "c",
+          "text": "B₃ est une base faible"
+        },
+        {
+          "id": "d",
+          "text": "la solution de B₁ a une concentration de 2,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "B₂ est une base faible"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Une base forte diluée dix fois perd une unité de pH (B₁) ; B₂ et B₃ n'en perdent que 0,5 : elles sont faibles. Pour B₁, forte, C = 10^(12,30 − 14) = 2,0·10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour contrôler la fraîcheur d'un lait, on dose 20,0 mL de lait par une solution de potasse KOH à 4,0·10⁻² mol·L⁻¹ : l'équivalence est atteinte pour V_E = 9,0 mL. Quelle est la teneur du lait en acide lactique (monoacide, M = 90 g·mol⁻¹), en g·L⁻¹ ?",
+      "answerKey": {
+        "value": 1.62,
+        "tolerance": 0.02,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "C_A = 4,0·10⁻² × 9,0/20,0 = 1,8·10⁻² mol·L⁻¹, soit 1,8·10⁻² × 90 = 1,62 g·L⁻¹ : bien moins que 5 g·L⁻¹, le lait ne caille pas.",
+      "difficulty": 2
+    }
+  ]
+}
