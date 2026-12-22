@@ -1,0 +1,157 @@
+{
+  "title": "⭐⭐ Révision : fabriquer, choisir, calculer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Tu veux la quantité de macromolécules d'un objet en polymère d'addition, connaissant sa masse, le monomère et n. Remets les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multiplier par n la masse molaire du monomère"
+        },
+        {
+          "id": "b",
+          "text": "Diviser la masse de l'objet par la masse molaire du polymère"
+        },
+        {
+          "id": "c",
+          "text": "Écrire la formule brute du monomère"
+        },
+        {
+          "id": "d",
+          "text": "Calculer la masse molaire du monomère"
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "d", "a", "b"]
+      },
+      "explanation": "La formule brute donne la masse molaire du monomère ; multipliée par n, elle donne celle du polymère ; la masse divisée par cette dernière donne la quantité de chaînes.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque usage à la propriété du polymère qu'il exploite en premier.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Enseigne lumineuse"
+        },
+        {
+          "id": "l2",
+          "text": "Tuyau qui transporte l'eau"
+        },
+        {
+          "id": "l3",
+          "text": "Poêle antiadhésive chauffée"
+        },
+        {
+          "id": "l4",
+          "text": "Grosse bouée de sauvetage pleine de polymère expansé"
+        },
+        {
+          "id": "r1",
+          "text": "Légèreté"
+        },
+        {
+          "id": "r2",
+          "text": "Transparence"
+        },
+        {
+          "id": "r3",
+          "text": "Stabilité thermique"
+        },
+        {
+          "id": "r4",
+          "text": "Imperméabilité"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Une enseigne doit laisser passer la lumière, un tuyau retenir l'eau, une poêle résister à la chaleur (PTFE) et une bouée flotter grâce à une densité très faible.",
+      "difficulty": 1
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Quel nom donne-t-on aux molécules de structures différentes qui réagissent entre elles dans une polycondensation ?",
+      "answerKey": {
+        "text": "hétéromères"
+      },
+      "acceptedAnswers": ["hétéromère", "les hétéromères", "des hétéromères"],
+      "explanation": "Ce sont les hétéromères ✓, comme le diacide et la diamine du nylon. En polyaddition, les molécules identiques sont appelées monomères.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un industriel veut fabriquer des casiers à bouteilles rigides en polyéthène. Quels réglages choisir pour son réacteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "90 °C et 2 500 bars",
+          "misconceptionTag": "phys.poly.pehd-pebd-inverses"
+        },
+        {
+          "id": "b",
+          "text": "90 °C et 10 bars"
+        },
+        {
+          "id": "c",
+          "text": "200 °C et 10 bars",
+          "misconceptionTag": "phys.poly.pehd-pebd-inverses"
+        },
+        {
+          "id": "d",
+          "text": "200 °C et 2 500 bars",
+          "misconceptionTag": "phys.poly.pehd-pebd-inverses"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Des casiers rigides demandent du PEHD, fabriqué à 90 °C sous 10 bars ✓. La paire 200 °C et 2 500 bars donne le PEBD, souple.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un emballage en polystyrène expansé pèse 300 g et sa densité est 0,01. Quel volume occupe-t-il, en L ?",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "L"
+      },
+      "explanation": "Un litre de ce matériau pèse 0,01 kg, soit 10 g. Le volume est 300 / 10 = 30 L ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un polymère d'addition a une masse molaire de 150 000 g·mol⁻¹ et un degré de polymérisation de 1 500. Quel est son monomère ? Données : M(H) = 1 ; M(C) = 12 ; M(F) = 19 ; M(Cl) = 35,5 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le propène C₃H₆"
+        },
+        {
+          "id": "b",
+          "text": "Le chloroéthène, ou chlorure de vinyle, C₂H₃Cl"
+        },
+        {
+          "id": "c",
+          "text": "Le styrène C₈H₈"
+        },
+        {
+          "id": "d",
+          "text": "Le tétrafluoroéthène C₂F₄"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(monomère) = 150 000 / 1 500 = 100 g·mol⁻¹. C₂F₄ pèse 24 + 76 = 100 g·mol⁻¹ ✓, alors que le propène pèse 42, le chloroéthène 62,5 et le styrène 104.",
+      "difficulty": 2
+    }
+  ]
+}
