@@ -1,0 +1,221 @@
+{
+  "title": "Test de compréhension ⭐ : L’amplificateur opérationnel",
+  "questions": [
+    {
+      "prompt": "Par rapport à la masse, E⁺ est au potentiel −0,40 V et E⁻ au potentiel −0,90 V. Que vaut la tension différentielle ε ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+1,30 V",
+          "misconceptionTag": "phys.ao.difference-entrees-inversee"
+        },
+        {
+          "id": "b",
+          "text": "+0,50 V"
+        },
+        {
+          "id": "c",
+          "text": "−0,50 V",
+          "misconceptionTag": "phys.ao.difference-entrees-inversee"
+        },
+        {
+          "id": "d",
+          "text": "−1,30 V",
+          "misconceptionTag": "phys.ao.difference-entrees-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ε = u⁺ − u⁻ = (−0,40) − (−0,90) = +0,50 V : E⁺ est le moins négatif, donc au potentiel le plus élevé. Changer l’ordre donne −0,50 V ; ajouter les deux potentiels donne −1,30 V.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un A.O. idéal en boucle ouverte donne u_s = −13 V. Que peut-on affirmer sur les potentiels de ses entrées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u⁺ est supérieur à u⁻",
+          "misconceptionTag": "phys.ao.comparateur-regle-inversee"
+        },
+        {
+          "id": "b",
+          "text": "u⁻ est égal à −13 V",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "c",
+          "text": "u⁺ est égal à u⁻",
+          "misconceptionTag": "phys.ao.epsilon-nul-en-saturation"
+        },
+        {
+          "id": "d",
+          "text": "u⁺ est inférieur à u⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En boucle ouverte la sortie est saturée, et son signe est celui de ε = u⁺ − u⁻ : une sortie à −13 V impose ε < 0. L’égalité des potentiels n’a lieu qu’en régime linéaire, et u_s n’est pas la tension d’une entrée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est l’amplification différentielle A0 de l’A.O. dont voici la caractéristique ?\n<svg viewBox=\"0 0 345 200\"><title>Caractéristique de transfert relevée sur un amplificateur opérationnel</title><line x1=\"88.3\" y1=\"30\" x2=\"88.3\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"131.7\" y1=\"30\" x2=\"131.7\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"218.3\" y1=\"30\" x2=\"218.3\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"261.7\" y1=\"30\" x2=\"261.7\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"161.2\" x2=\"305\" y2=\"161.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"133.1\" x2=\"305\" y2=\"133.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"105\" x2=\"305\" y2=\"105\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"76.9\" x2=\"305\" y2=\"76.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"48.8\" x2=\"305\" y2=\"48.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"105\" x2=\"310\" y2=\"105\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"319,105 310,109 310,101\" fill=\"#0f172a\"/><line x1=\"175\" y1=\"180\" x2=\"175\" y2=\"27\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"175,18 179,27 171,27\" fill=\"#0f172a\"/><line x1=\"88.3\" y1=\"102\" x2=\"88.3\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"88.3\" y=\"119\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−0,3</text><line x1=\"131.7\" y1=\"102\" x2=\"131.7\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"119\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−0,15</text><line x1=\"218.3\" y1=\"102\" x2=\"218.3\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"218.3\" y=\"119\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,15</text><line x1=\"261.7\" y1=\"102\" x2=\"261.7\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"261.7\" y=\"119\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,3</text><line x1=\"172\" y1=\"161.2\" x2=\"178\" y2=\"161.2\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"170\" y=\"164.8\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−12</text><line x1=\"172\" y1=\"133.1\" x2=\"178\" y2=\"133.1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"170\" y=\"136.6\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−6</text><line x1=\"172\" y1=\"76.9\" x2=\"178\" y2=\"76.9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"170\" y=\"80.4\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"172\" y1=\"48.8\" x2=\"178\" y2=\"48.8\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"170\" y=\"52.2\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><text x=\"323\" y=\"98\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ε (mV)</text><text x=\"182\" y=\"24\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_s (V)</text><text x=\"170\" y=\"118\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><polyline points=\"53.7,161.2 131.7,161.2 218.3,48.8 296.3,48.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "80",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "4,0 × 10⁴",
+          "misconceptionTag": "phys.elec.crete-a-crete-pris-pour-um"
+        },
+        {
+          "id": "c",
+          "text": "8,0 × 10⁴"
+        },
+        {
+          "id": "d",
+          "text": "1,6 × 10⁵",
+          "misconceptionTag": "phys.elec.crete-a-crete-pris-pour-um"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A0 est la pente de la partie rectiligne : de O au début du palier, u_s monte de 12 V pour ε = 0,15 mV = 1,5 × 10⁻⁴ V. A0 = 12 / 1,5 × 10⁻⁴ = 8,0 × 10⁴. Il faut convertir les mV et prendre deux longueurs qui se correspondent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une source de 6,0 V, dont la borne − est à la masse, est reliée à l’entrée E⁺ d’un A.O. idéal à travers un résistor de 10 kΩ. Quel est le potentiel de E⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0 V"
+        },
+        {
+          "id": "b",
+          "text": "3,0 V",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "c",
+          "text": "0 V",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "d",
+          "text": "La tension de saturation",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La résistance d’entrée est infinie : aucun courant n’entre dans E⁺. Le résistor n’est donc traversé par rien, sa tension est nulle et E⁺ reste à 6,0 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un montage inverseur à A.O. idéal, en régime linéaire, donne u_s = +1,0 V quand u_e = −0,50 V. Sa résistance d’entrée de montage est R1 = 4,0 kΩ. Quelle est la résistance de réaction R2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 kΩ",
+          "misconceptionTag": "phys.ao.rapport-resistances-inverse"
+        },
+        {
+          "id": "b",
+          "text": "4,0 kΩ",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "8,0 kΩ"
+        },
+        {
+          "id": "d",
+          "text": "12 kΩ",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A_v = u_s / u_e = 1,0 / (−0,50) = −2, et A_v = −R2 / R1 : R2 = 2 × 4,0 = 8,0 kΩ. Avec 1 + R2/R1 on trouverait une autre valeur, propre au non inverseur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un capteur de résistance interne élevée doit commander une charge de faible résistance. Pourquoi placer un suiveur entre les deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La tension du capteur est amplifiée avant d’atteindre la charge",
+          "misconceptionTag": "phys.ao.suiveur-role-mal-compris"
+        },
+        {
+          "id": "b",
+          "text": "Le capteur fournit par E⁺ tout le courant demandé par la charge",
+          "misconceptionTag": "phys.ao.suiveur-role-mal-compris"
+        },
+        {
+          "id": "c",
+          "text": "La tension du capteur est inversée, ce qui compense sa chute",
+          "misconceptionTag": "phys.ao.suiveur-role-mal-compris"
+        },
+        {
+          "id": "d",
+          "text": "La charge reçoit cette tension sans que le capteur débite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le suiveur a A_v = 1 et une résistance d’entrée infinie : le capteur ne débite rien, il ne perd donc rien dans sa résistance interne. Le courant de la charge est fourni par la sortie de l’A.O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ci-dessous, U_sat = 13 V, u_e = 3,5 V et u_ref = 2,0 V. Que vaut u_s ?\n<svg viewBox=\"0 0 340 184\"><title>Amplificateur opérationnel en boucle ouverte</title><line x1=\"45\" y1=\"72\" x2=\"170\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"45\" cy=\"72\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"108\" x2=\"170\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"115\" cy=\"108\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"235\" y1=\"90\" x2=\"295\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"295\" cy=\"90\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"170,56 170,124 235,90\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"181\" y=\"77\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"181\" y=\"113\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><line x1=\"35\" y1=\"170\" x2=\"55\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"39\" y1=\"174\" x2=\"51\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42.5\" y1=\"178\" x2=\"47.5\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"105\" y1=\"170\" x2=\"125\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"109\" y1=\"174\" x2=\"121\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"112.5\" y1=\"178\" x2=\"117.5\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"285\" y1=\"170\" x2=\"305\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"289\" y1=\"174\" x2=\"301\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"292.5\" y1=\"178\" x2=\"297.5\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"167\" x2=\"45\" y2=\"85\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"45,76 49,85 41,85\" fill=\"#b45309\"/><text x=\"52\" y=\"125\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e</text><line x1=\"115\" y1=\"167\" x2=\"115\" y2=\"121\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"115,112 119,121 111,121\" fill=\"#b45309\"/><text x=\"122\" y=\"143\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_ref</text><line x1=\"295\" y1=\"167\" x2=\"295\" y2=\"103\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"295,94 299,103 291,103\" fill=\"#b45309\"/><text x=\"302\" y=\"134\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_s</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "−13 V"
+        },
+        {
+          "id": "b",
+          "text": "−1,5 V",
+          "misconceptionTag": "phys.ao.saturation-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "+1,5 V",
+          "misconceptionTag": "phys.ao.saturation-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "+13 V",
+          "misconceptionTag": "phys.ao.comparateur-regle-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On lit les signes : u_e est ici sur E⁻ et la référence sur E⁺. Donc ε = 2,0 − 3,5 = −1,5 V, négative, et l’A.O. en boucle ouverte sature à −13 V. La différence elle-même ne sort pas telle quelle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un résistor relie la sortie d’un A.O. à son entrée E⁺, et rien ne la relie à E⁻. Comment se comporte le montage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réaction négative : la sortie suit linéairement l’entrée",
+          "misconceptionTag": "phys.ao.reaction-mal-reconnue"
+        },
+        {
+          "id": "b",
+          "text": "Réaction positive : la sortie va à +U_sat ou à −U_sat"
+        },
+        {
+          "id": "c",
+          "text": "Boucle ouverte : la sortie reste nulle",
+          "misconceptionTag": "phys.ao.reaction-mal-reconnue"
+        },
+        {
+          "id": "d",
+          "text": "Réaction positive : la sortie reste entre les deux saturations",
+          "misconceptionTag": "phys.ao.reaction-mal-reconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le retour se fait sur l’entrée non inverseuse : c’est une réaction positive. Tout écart est amplifié dans le même sens, le fonctionnement est instable et la sortie prend une des deux valeurs de saturation.",
+      "difficulty": 2
+    }
+  ]
+}

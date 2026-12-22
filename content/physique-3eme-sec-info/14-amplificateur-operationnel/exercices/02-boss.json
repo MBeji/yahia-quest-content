@@ -1,0 +1,172 @@
+{
+  "title": "⭐⭐⭐ Boss : Calculer un montage complet",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux montages à A.O. idéaux (U_sat = 13 V) se suivent. Le premier, non inverseur, a R1 = 2,0 kΩ et R2 = 6,0 kΩ. Sa sortie attaque un inverseur de résistance d’entrée 5,0 kΩ et de réaction 10 kΩ. Pour u_e = 0,80 V, que vaut la sortie finale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6,4 V"
+        },
+        {
+          "id": "b",
+          "text": "−4,8 V",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "+6,4 V",
+          "misconceptionTag": "phys.ao.signe-sortie-inverse"
+        },
+        {
+          "id": "d",
+          "text": "+9,6 V",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Premier étage : A_v = 1 + 6,0 / 2,0 = 4, soit 3,2 V. Second étage : A_v = −10 / 5,0 = −2, soit u_s = −6,4 V, dans les limites de saturation. Le piège courant est d’appliquer à un étage l’amplification de l’autre type.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Ce montage idéal a R1 = 1,5 kΩ, R2 = 15 kΩ et u_e = +0,60 V ; une charge de 2,0 kΩ relie S à la masse. Quelle est l’intensité du courant à la borne S de l’A.O. ?\n<svg viewBox=\"0 0 345 192\"><title>Montage à amplificateur opérationnel</title><line x1=\"30\" y1=\"82\" x2=\"68\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"68\" y=\"75\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"90\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R1</text><line x1=\"112\" y1=\"82\" x2=\"170\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"30\" cy=\"82\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"82\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"140\" y1=\"82\" x2=\"140\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"32\" x2=\"178\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"178\" y=\"25\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"200\" y=\"20\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R2</text><line x1=\"222\" y1=\"32\" x2=\"262\" y2=\"32\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"262\" y1=\"32\" x2=\"262\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"262\" cy=\"100\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"235\" y1=\"100\" x2=\"305\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"305\" cy=\"100\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"118\" x2=\"150\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"150\" y1=\"118\" x2=\"150\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"170,66 170,134 235,100\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"181\" y=\"87\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"181\" y=\"123\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><line x1=\"20\" y1=\"175\" x2=\"40\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"24\" y1=\"179\" x2=\"36\" y2=\"179\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"27.5\" y1=\"183\" x2=\"32.5\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"175\" x2=\"160\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"144\" y1=\"179\" x2=\"156\" y2=\"179\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"147.5\" y1=\"183\" x2=\"152.5\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"295\" y1=\"175\" x2=\"315\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"299\" y1=\"179\" x2=\"311\" y2=\"179\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"302.5\" y1=\"183\" x2=\"307.5\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"172\" x2=\"30\" y2=\"95\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"30,86 34,95 26,95\" fill=\"#b45309\"/><text x=\"37\" y=\"132.5\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e</text><line x1=\"305\" y1=\"172\" x2=\"305\" y2=\"113\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"305,104 309,113 301,113\" fill=\"#b45309\"/><text x=\"312\" y=\"141.5\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_s</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,40 mA",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2,6 mA",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "c",
+          "text": "3,0 mA",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "d",
+          "text": "3,4 mA"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u_s = −(15 / 1,5) × 0,60 = −6,0 V. La charge est traversée par 6,0 / 2,0 kΩ = 3,0 mA, de la masse vers S. R2, entre E⁻ (0 V) et S, l’est par 6,0 / 15 kΩ = 0,40 mA, aussi vers S. La borne S absorbe la somme, 3,4 mA.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec ce montage et R = 12 kΩ, on veut obtenir u_s = −(4·u_e1 + 0,5·u_e2). Quelles résistances choisir ?\n<svg viewBox=\"0 0 350 214\"><title>Montage sommateur inverseur</title><line x1=\"62\" y1=\"102\" x2=\"88\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"88\" y=\"95\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"110\" y=\"122\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R1</text><line x1=\"132\" y1=\"102\" x2=\"200\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"58\" x2=\"88\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"88\" y=\"51\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"110\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R2</text><line x1=\"132\" y1=\"58\" x2=\"166\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"166\" y1=\"58\" x2=\"166\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"166\" cy=\"102\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"62\" cy=\"102\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"58\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"166\" y1=\"58\" x2=\"166\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"166\" y1=\"40\" x2=\"208\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"208\" y=\"33\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"230\" y=\"28\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"252\" y1=\"40\" x2=\"292\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"292\" y1=\"40\" x2=\"292\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"292\" cy=\"120\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"166\" cy=\"58\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"265\" y1=\"120\" x2=\"328\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"328\" cy=\"120\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"138\" x2=\"180\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"138\" x2=\"180\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"200,86 200,154 265,120\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"211\" y=\"107\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"211\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><line x1=\"52\" y1=\"200\" x2=\"72\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"56\" y1=\"204\" x2=\"68\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"59.5\" y1=\"208\" x2=\"64.5\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"200\" x2=\"40\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"24\" y1=\"204\" x2=\"36\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"27.5\" y1=\"208\" x2=\"32.5\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"200\" x2=\"190\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"174\" y1=\"204\" x2=\"186\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"177.5\" y1=\"208\" x2=\"182.5\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"318\" y1=\"200\" x2=\"338\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"322\" y1=\"204\" x2=\"334\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"325.5\" y1=\"208\" x2=\"330.5\" y2=\"208\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"197\" x2=\"62\" y2=\"115\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"62,106 66,115 58,115\" fill=\"#b45309\"/><text x=\"69\" y=\"155\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e1</text><line x1=\"30\" y1=\"197\" x2=\"30\" y2=\"71\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"30,62 34,71 26,71\" fill=\"#b45309\"/><text x=\"33\" y=\"150\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e2</text><line x1=\"328\" y1=\"197\" x2=\"328\" y2=\"133\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"328,124 332,133 324,133\" fill=\"#b45309\"/><text x=\"321\" y=\"164\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_s</text><polygon points=\"84,102 74,97 74,107\" fill=\"#1d4ed8\"/><text x=\"78\" y=\"93\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i1</text><polygon points=\"68,58 58,53 58,63\" fill=\"#1d4ed8\"/><text x=\"62\" y=\"49\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i2</text><polygon points=\"190,40 180,35 180,45\" fill=\"#1d4ed8\"/><text x=\"184\" y=\"31\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i</text><text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "R1 = 3,0 kΩ et R2 = 6,0 kΩ",
+          "misconceptionTag": "phys.ao.rapport-resistances-inverse"
+        },
+        {
+          "id": "b",
+          "text": "R1 = 3,0 kΩ et R2 = 24 kΩ"
+        },
+        {
+          "id": "c",
+          "text": "R1 = 24 kΩ et R2 = 3,0 kΩ",
+          "misconceptionTag": "phys.ao.rapport-resistances-inverse"
+        },
+        {
+          "id": "d",
+          "text": "R1 = 48 kΩ et R2 = 6,0 kΩ",
+          "misconceptionTag": "phys.ao.rapport-resistances-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u_s = −(R/R1)·u_e1 − (R/R2)·u_e2. Il faut R / R1 = 4, soit R1 = 3,0 kΩ, et R / R2 = 0,5, soit R2 = 24 kΩ. Plus le coefficient voulu est grand, plus la résistance d’entrée est petite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans ce montage idéal, R1 = R2 = 10 kΩ, R = 30 kΩ et R0 = 10 kΩ. On applique u_e1 = 1,2 V et u_e2 = 0,60 V. Que vaut u_s ?\n<svg viewBox=\"0 0 345 240\"><title>Montage sommateur non inverseur</title><line x1=\"62\" y1=\"77\" x2=\"82\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"82\" y=\"70\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"104\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R1</text><line x1=\"126\" y1=\"77\" x2=\"190\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"35\" x2=\"82\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"82\" y=\"28\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"104\" y=\"23\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R2</text><line x1=\"126\" y1=\"35\" x2=\"158\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"35\" x2=\"158\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"158\" cy=\"77\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"62\" cy=\"77\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"35\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"113\" x2=\"170\" y2=\"113\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"113\" x2=\"170\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"170\" cy=\"155\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"170\" y1=\"155\" x2=\"198\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"198\" y=\"148\" width=\"44\" height=\"14\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"220\" y=\"175\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"242\" y1=\"155\" x2=\"282\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"282\" y1=\"155\" x2=\"282\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"282\" cy=\"95\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"170\" y1=\"155\" x2=\"170\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"163\" y=\"166\" width=\"14\" height=\"38\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"182\" y=\"189\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R0</text><line x1=\"170\" y1=\"204\" x2=\"170\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"255\" y1=\"95\" x2=\"322\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"322\" cy=\"95\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"190,61 190,129 255,95\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"201\" y=\"82\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><text x=\"201\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><line x1=\"52\" y1=\"225\" x2=\"72\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"56\" y1=\"229\" x2=\"68\" y2=\"229\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"59.5\" y1=\"233\" x2=\"64.5\" y2=\"233\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"225\" x2=\"40\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"24\" y1=\"229\" x2=\"36\" y2=\"229\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"27.5\" y1=\"233\" x2=\"32.5\" y2=\"233\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"225\" x2=\"180\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"164\" y1=\"229\" x2=\"176\" y2=\"229\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"167.5\" y1=\"233\" x2=\"172.5\" y2=\"233\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"312\" y1=\"225\" x2=\"332\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"316\" y1=\"229\" x2=\"328\" y2=\"229\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"319.5\" y1=\"233\" x2=\"324.5\" y2=\"233\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"62\" y1=\"222\" x2=\"62\" y2=\"90\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"62,81 66,90 58,90\" fill=\"#b45309\"/><text x=\"69\" y=\"155\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e1</text><line x1=\"30\" y1=\"222\" x2=\"30\" y2=\"48\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"30,39 34,48 26,48\" fill=\"#b45309\"/><text x=\"33\" y=\"150\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e2</text><line x1=\"322\" y1=\"222\" x2=\"322\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"322,99 326,108 318,108\" fill=\"#b45309\"/><text x=\"315\" y=\"164\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_s</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"162\" y=\"151\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,8 V",
+          "misconceptionTag": "phys.ao.sommateur-coefficients-oublies"
+        },
+        {
+          "id": "b",
+          "text": "2,7 V",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "3,6 V"
+        },
+        {
+          "id": "d",
+          "text": "7,2 V",
+          "misconceptionTag": "phys.ao.sommateur-coefficients-oublies"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "R1 = R2 : u⁺ est la moyenne (1,2 + 0,60) / 2 = 0,90 V. Puis u_s = (1 + 30 / 10) × 0,90 = 3,6 V. Le piège courant est de prendre u⁺ = u_e1 + u_e2, ou d’oublier le 1 dans l’amplification.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La tension d’un capteur vaut u_e = 0,10 × θ (u_e en V, θ en °C). La référence est prise sur un diviseur : +15 V, puis 20 kΩ, puis 10 kΩ à la masse ; u_ref est la tension aux bornes du 10 kΩ. À partir de quelle température u_s passe-t-elle à +U_sat ?\n<svg viewBox=\"0 0 340 184\"><title>Amplificateur opérationnel en boucle ouverte</title><line x1=\"45\" y1=\"72\" x2=\"170\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"45\" cy=\"72\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"108\" x2=\"170\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"115\" cy=\"108\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"235\" y1=\"90\" x2=\"295\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"295\" cy=\"90\" r=\"3.2\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"170,56 170,124 235,90\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"181\" y=\"77\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><text x=\"181\" y=\"113\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><line x1=\"35\" y1=\"170\" x2=\"55\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"39\" y1=\"174\" x2=\"51\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42.5\" y1=\"178\" x2=\"47.5\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"105\" y1=\"170\" x2=\"125\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"109\" y1=\"174\" x2=\"121\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"112.5\" y1=\"178\" x2=\"117.5\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"285\" y1=\"170\" x2=\"305\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"289\" y1=\"174\" x2=\"301\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"292.5\" y1=\"178\" x2=\"297.5\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"167\" x2=\"45\" y2=\"85\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"45,76 49,85 41,85\" fill=\"#b45309\"/><text x=\"52\" y=\"125\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_ref</text><line x1=\"115\" y1=\"167\" x2=\"115\" y2=\"121\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"115,112 119,121 111,121\" fill=\"#b45309\"/><text x=\"122\" y=\"143\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_e</text><line x1=\"295\" y1=\"167\" x2=\"295\" y2=\"103\" stroke=\"#b45309\" stroke-width=\"2.2\"/><polygon points=\"295,94 299,103 291,103\" fill=\"#b45309\"/><text x=\"302\" y=\"134\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_s</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 °C"
+        },
+        {
+          "id": "b",
+          "text": "75 °C",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        },
+        {
+          "id": "c",
+          "text": "100 °C",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        },
+        {
+          "id": "d",
+          "text": "150 °C",
+          "misconceptionTag": "phys.gen.diviseur-mal-applique"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les entrées ne prennent aucun courant, le diviseur donne donc u_ref = 15 × 10 / (20 + 10) = 5,0 V. u_e est sur E⁺ : la sortie bascule à +U_sat quand u_e dépasse 5,0 V, soit θ > 50 °C.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un μA741 (A0 = 1,0 × 10⁵, Re = 2,0 MΩ, Rs = 75 Ω) fonctionne en régime linéaire avec u_s = 7,5 V, la f.é.m. e de son modèle valant pratiquement u_s. Quelle intensité circule dans Re ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,10 A",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "b",
+          "text": "3,75 µA",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "c",
+          "text": "1,0 µA",
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
+        },
+        {
+          "id": "d",
+          "text": "37,5 pA"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ε = u_s / A0 = 7,5 / 10⁵ = 75 µV, puis i = ε / Re = 75 × 10⁻⁶ / 2,0 × 10⁶ = 3,75 × 10⁻¹¹ A, soit 37,5 pA. Ce courant infime justifie i⁺ = i⁻ = 0 dans le modèle idéal.",
+      "difficulty": 3
+    }
+  ]
+}
