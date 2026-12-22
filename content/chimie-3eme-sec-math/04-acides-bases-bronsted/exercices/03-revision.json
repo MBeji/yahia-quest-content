@@ -8,46 +8,46 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "Associer chaque base à l'entité obtenue quand elle capte un ion H⁺.",
+      "prompt": "Associer chaque nom à la formule qu'il désigne.",
       "options": [
         {
           "id": "l1",
-          "text": "L'ion nitrate NO₃⁻"
+          "text": "La soude"
         },
         {
           "id": "l2",
-          "text": "L'ion sulfite SO₃²⁻"
+          "text": "La potasse"
         },
         {
           "id": "l3",
-          "text": "L'éthylamine C₂H₅NH₂"
+          "text": "L'ion hydronium"
         },
         {
           "id": "l4",
-          "text": "L'ion fluorure F⁻"
+          "text": "L'ion ammonium"
         },
         {
           "id": "r1",
-          "text": "C₂H₅NH₃⁺"
+          "text": "H₃O⁺"
         },
         {
           "id": "r2",
-          "text": "HNO₃"
+          "text": "NH₄⁺"
         },
         {
           "id": "r3",
-          "text": "HF"
+          "text": "NaOH"
         },
         {
           "id": "r4",
-          "text": "HSO₃⁻"
+          "text": "KOH"
         }
       ],
       "answerKey": {
         "pairs": [
           [
             "l1",
-            "r2"
+            "r3"
           ],
           [
             "l2",
@@ -59,47 +59,47 @@
           ],
           [
             "l4",
-            "r3"
+            "r2"
           ]
         ]
       },
-      "explanation": "Capter H⁺ ajoute un atome H et une charge +1 : NO₃⁻ donne HNO₃, SO₃²⁻ donne HSO₃⁻, C₂H₅NH₂ donne C₂H₅NH₃⁺ et F⁻ donne HF ✓.",
+      "explanation": "La soude est l'hydroxyde de sodium NaOH, la potasse l'hydroxyde de potassium KOH. L'ion hydronium H₃O⁺ est H⁺ fixé sur une molécule d'eau, et l'ion ammonium NH₄⁺ est H⁺ fixé sur une molécule d'ammoniac ✓.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Certaines lessives contiennent l'ion tripolyphosphate P₃O₁₀⁵⁻, qui est une base. Quelle est la charge de l'ion obtenu quand il capte un ion H⁺ ? Répondre par un entier relatif, en charges élémentaires.",
+      "prompt": "Certaines lessives contiennent l'ion tripolyphosphate P₃O₁₀⁵⁻, qui est une base. Combien d'ions H⁺ doit-il capter, au total, pour donner une molécule neutre ? Répondre par un entier.",
       "answerKey": {
-        "value": -4
+        "value": 5
       },
-      "explanation": "P₃O₁₀⁵⁻ + H⁺ → HP₃O₁₀⁴⁻ : on ajoute une charge +1 à −5, ce qui donne −4 ✓.",
+      "explanation": "Chaque ion H⁺ capté ajoute une charge +1. Pour passer de −5 à 0, il en faut 5 : P₃O₁₀⁵⁻ + 5 H⁺ → H₅P₃O₁₀ ✓.",
       "difficulty": 1
     },
     {
-      "prompt": "L'ion anilinium réagit avec l'ion phénolate :\nC₆H₅NH₃⁺ + C₆H₅O⁻ → C₆H₅NH₂ + C₆H₅OH\nQuelle analyse est correcte ?",
+      "prompt": "L'ion anilinium C₆H₅NH₃⁺ réagit avec une base X :\nC₆H₅NH₃⁺ + X → C₆H₅NH₂ + C₆H₅OH\nQuelle est la formule de X ?",
       "options": [
         {
           "id": "a",
-          "text": "Aucun acide ici : seul un corps neutre peut céder H⁺",
-          "misconceptionTag": "phys.acba.acide-neutre-seulement"
+          "text": "C₆H₅O",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
         },
         {
           "id": "b",
-          "text": "C₆H₅NH₃⁺ est l'acide et C₆H₅O⁻ est la base"
+          "text": "C₆H₅O⁻"
         },
         {
           "id": "c",
-          "text": "C₆H₅O⁻ est l'acide et C₆H₅NH₃⁺ est la base",
+          "text": "C₆H₅OH₂⁺",
           "misconceptionTag": "phys.acba.roles-inverses"
         },
         {
           "id": "d",
-          "text": "C₆H₅O⁻ donne un électron à l'ion anilinium",
-          "misconceptionTag": "phys.acba.redox-pris-pour-acide-base"
+          "text": "OH⁻",
+          "misconceptionTag": "phys.acba.base-definie-par-hydroxyde"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'ion anilinium cède H⁺ et devient l'aniline C₆H₅NH₂ ; l'ion phénolate le capte et devient le phénol ✓. La charge n'empêche pas d'être un acide, et aucun électron n'est échangé.",
+      "explanation": "L'ion anilinium cède H⁺ et devient C₆H₅NH₂ ; X le capte et devient C₆H₅OH. X a donc un H et une charge + de moins que C₆H₅OH : c'est l'ion phénolate C₆H₅O⁻ ✓. Avec OH⁻, on obtiendrait de l'eau.",
       "difficulty": 2
     },
     {
@@ -118,13 +118,13 @@
       "options": [
         {
           "id": "a",
-          "text": "15 mL",
-          "misconceptionTag": "phys.acba.masse-solution-prise-pour-masse-solute"
+          "text": "5 mL",
+          "misconceptionTag": "phys.acba.pourcentage-mal-applique"
         },
         {
           "id": "b",
-          "text": "89 mL",
-          "misconceptionTag": "phys.acba.pourcentage-mal-applique"
+          "text": "15 mL",
+          "misconceptionTag": "phys.acba.masse-solution-prise-pour-masse-solute"
         },
         {
           "id": "c",
@@ -132,7 +132,7 @@
         },
         {
           "id": "d",
-          "text": "5 mL",
+          "text": "89 mL",
           "misconceptionTag": "phys.acba.pourcentage-mal-applique"
         }
       ],

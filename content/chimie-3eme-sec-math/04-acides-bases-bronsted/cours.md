@@ -91,12 +91,12 @@ Question : l'ion NH₄⁺ cède H⁺ ; l'ion hydroxyde OH⁻ le capte.
 Cas limite : si l'acide est déjà un ion positif, comme NH₄⁺, ce qui reste est neutre (NH₃). La charge se calcule toujours en retirant ou en ajoutant +1.
 :::
 
-::: verifie À toi : l'acide nitreux et l'ion sulfure
-L'acide nitreux HNO₂ cède H⁺. L'ion sulfure S²⁻ capte un H⁺. Écris les deux demi-équations.
+::: verifie À toi : une demi-équation à corriger
+Pour montrer que l'ion méthanoate HCO₂⁻ est une base, un élève écrit HCO₂⁻ → H⁺ + HCO₂H. Trouve son erreur et corrige.
 
 ---
 
-HNO₂ → H⁺ + NO₂⁻. S²⁻ + H⁺ → HS⁻ : la charge passe de −2 à −1, car on ajoute +1.
+On compte 1 H à gauche et 3 à droite, et la charge passe de −1 à +1. Une base capte H⁺ : il se place à gauche. HCO₂⁻ + H⁺ → HCO₂H, avec 2 H et une charge nulle de chaque côté.
 :::
 
 ::: retenir
@@ -105,7 +105,7 @@ Brønsted : l'acide cède H⁺, la base le capte, qu'ils soient neutres ou charg
 
 ## 🔁 La réaction acide base : un transfert
 
-Sous une hotte, deux agitateurs, l'un trempé dans l'acide chlorhydrique concentré, l'autre dans l'ammoniac concentré, sont rapprochés. Une fumée blanche de chlorure d'ammonium NH₄Cl apparaît.
+Sous une hotte, deux agitateurs, l'un trempé dans l'acide chlorhydrique concentré, l'autre dans une solution concentrée d'ammoniac, sont rapprochés. Une fumée blanche de chlorure d'ammonium NH₄Cl apparaît.
 Que s'est-il passé entre les deux gaz ?
 
 ::: definition
@@ -120,11 +120,11 @@ L'ion H⁺ n'existe pas à l'état libre : l'acide ne le cède que si une base e
 
 La figure montre une seconde expérience : le chlorure d'ammonium et la soude, solides, chauffés ensemble.
 
-::: exemple Deux transferts, de la demi-équation au bilan
-1. Fumée blanche : HCl → H⁺ + Cl⁻ et NH₃ + H⁺ → NH₄⁺. La somme est NH₃ (g) + HCl (g) → NH₄Cl (sd), solide ionique formé de NH₄⁺ et Cl⁻.
-2. Tube chauffé : l'ion NH₄⁺ cède H⁺ à l'ion OH⁻ de la soude : NH₄⁺ → H⁺ + NH₃ et OH⁻ + H⁺ → H₂O.
-3. La somme est NH₄⁺ + OH⁻ → NH₃ (g) + H₂O (g).
-4. En rajoutant les ions spectateurs Cl⁻ et Na⁺ : NH₄Cl (sd) + NaOH (sd) → NH₃ (g) + NaCl (sd) + H₂O (g).
+::: exemple Le tube chauffé, en quatre étapes
+1. Qui cède, qui capte : l'ion NH₄⁺ cède H⁺ (acide), l'ion OH⁻ de la soude le capte (base).
+2. Demi-équations : NH₄⁺ → H⁺ + NH₃ et OH⁻ + H⁺ → H₂O.
+3. Somme : H⁺ disparaît, NH₄⁺ + OH⁻ → NH₃ (g) + H₂O (g). Avec les ions spectateurs Cl⁻ et Na⁺ : NH₄Cl (sd) + NaOH (sd) → NH₃ (g) + NaCl (sd) + H₂O (g).
+4. Contrôle : 5 atomes H de chaque côté et une charge nulle. Dans la fumée blanche, HCl cède H⁺ à NH₃ : NH₃ (g) + HCl (g) → NH₄Cl (sd), solide formé d'ions NH₄⁺ et Cl⁻.
 
 :::
 
@@ -140,15 +140,15 @@ La figure montre une seconde expérience : le chlorure d'ammonium et la soude, s
 3. Les additionner : H⁺ disparaît.
 4. Contrôler chaque élément et la charge totale.
 
-Cas limite : l'équation doit aussi être neutre ou porter la même charge des deux côtés, pas seulement les mêmes atomes.
+Cas limite : avoir les mêmes atomes des deux côtés ne suffit pas, la charge totale doit aussi être la même.
 :::
 
-::: verifie À toi : l'ion hydrogénosulfate et l'ammoniac
-HSO₄⁻ cède H⁺ à NH₃. Écris l'équation de la réaction.
+::: verifie À toi : du bilan aux demi-équations
+Le bilan d'une réaction est HNO₃ + F⁻ → NO₃⁻ + HF. Retrouve les deux demi-équations et dis qui est la base.
 
 ---
 
-HSO₄⁻ → H⁺ + SO₄²⁻ et NH₃ + H⁺ → NH₄⁺. Somme : HSO₄⁻ + NH₃ → SO₄²⁻ + NH₄⁺. La charge vaut −1 de chaque côté.
+HNO₃ devient NO₃⁻ : il cède, HNO₃ → H⁺ + NO₃⁻. F⁻ devient HF : il capte, F⁻ + H⁺ → HF, c'est la base. Leur somme redonne le bilan, sans H⁺, avec une charge −1 de chaque côté.
 :::
 
 ::: retenir
@@ -161,7 +161,7 @@ Une équation contient des atomes d'hydrogène, des ions et des gaz. Cela ne suf
 Quel test permet de trancher ?
 
 ::: definition
-**Test de Brønsted** — Une réaction est acide base si un ion H⁺ passe d'une entité à une autre : la première le perd, la seconde le gagne.
+**Critère de reconnaissance** — Une réaction est acide base si un ion H⁺ passe d'une entité à une autre : la première le perd, la seconde le gagne.
 :::
 
 | Équation | Ce qui passe | Nature |
@@ -172,10 +172,12 @@ Quel test permet de trancher ?
 
 La colonne du milieu est la seule qui compte : elle cherche un H⁺ donné et reçu.
 
-::: exemple Un piège avec des atomes d'hydrogène, puis des ions spectateurs
-1. 4 HCl (g) + O₂ (g) → 2 Cl₂ (g) + 2 H₂O (g) : le chlore passe du nombre d'oxydation −I à 0 et l'oxygène de 0 à −II. Des électrons changent de mains : c'est une oxydoréduction, pas un transfert de H⁺ vers une base.
-2. H₃O⁺ + Cl⁻ + Na⁺ + OH⁻ → Cl⁻ + Na⁺ + 2 H₂O : Cl⁻ et Na⁺ sont identiques des deux côtés. Ce sont des ions spectateurs.
-3. En les retirant, il reste H₃O⁺ + OH⁻ → 2 H₂O : H⁺ passe de H₃O⁺ à OH⁻. C'est une réaction acide base.
+::: exemple Des ions spectateurs, puis un piège avec des H
+On classe H₃O⁺ + Cl⁻ + Na⁺ + OH⁻ → Cl⁻ + Na⁺ + 2 H₂O, puis 4 HCl (g) + O₂ (g) → 2 Cl₂ (g) + 2 H₂O (g).
+
+1. Spectateurs : dans la première, Cl⁻ et Na⁺ sont identiques des deux côtés. Il reste H₃O⁺ + OH⁻ → 2 H₂O.
+2. Transfert : H₃O⁺ perd H⁺ et OH⁻ le gagne. C'est une réaction acide base.
+3. Sinon : dans la seconde, aucune base ne capte H⁺ ; le chlore passe de −I à 0 et l'oxygène de 0 à −II. C'est une oxydoréduction.
 
 :::
 
@@ -184,16 +186,21 @@ La colonne du milieu est la seule qui compte : elle cherche un H⁺ donné et re
 :::
 
 ::: methode
-**Classer une équation.** Retirer d'abord les ions spectateurs. Chercher ensuite une entité qui perd H⁺ et une autre qui le gagne. S'il n'y en a pas, regarder les nombres d'oxydation (oxydoréduction) ou la formation d'un solide à partir d'ions (précipitation).
+**Classer une équation.**
+
+1. Retirer les ions spectateurs.
+2. Chercher une entité qui perd H⁺ et une autre qui le gagne : si elles existent, la réaction est acide base.
+3. Sinon, regarder les nombres d'oxydation (oxydoréduction) ou la formation d'un solide à partir d'ions (précipitation).
+
 Cas limite : un solide qui se forme n'exclut pas un transfert. NH₃ (g) + HCl (g) → NH₄Cl (sd) est bien acide base.
 :::
 
-::: verifie À toi : deux équations
-Classer C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O et CH₃CO₂H + NH₃ → CH₃CO₂⁻ + NH₄⁺.
+::: verifie À toi : un solide qui disparaît
+L'hydroxyde de calcium solide disparaît dans une solution acide : Ca(OH)₂ (sd) + 2 H₃O⁺ → Ca²⁺ + 4 H₂O. Est-ce une réaction acide base ? Justifie.
 
 ---
 
-La première est une combustion, donc une oxydoréduction : les nombres d'oxydation du carbone et de l'oxygène changent. La seconde est acide base : CH₃CO₂H perd H⁺, NH₃ le gagne.
+Le solide est formé d'ions Ca²⁺ et OH⁻. Ca²⁺ se retrouve inchangé : il est spectateur. Il reste 2 OH⁻ + 2 H₃O⁺ → 4 H₂O : chaque H₃O⁺ cède un H⁺ à un ion OH⁻. C'est une réaction acide base.
 :::
 
 ::: retenir
@@ -210,7 +217,7 @@ Qui a reçu l'ion H⁺ de HCl ?
 :::
 
 ::: figure Le gaz sort du ballon et barbote dans l'eau : la solution obtenue est l'acide chlorhydrique
-<svg viewBox="0 0 340 225"><title>Chlorure d'hydrogène d'un ballon barbotant dans l'eau d'un verre à pied par un tube effilé</title><circle cx="80" cy="62" r="42" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/><rect x="72" y="100" width="16" height="12" fill="#475569" stroke="#0f172a" stroke-width="1"/><path d="M80 112 V140 Q80 154 96 154 H150 Q168 154 168 140 V40 Q168 24 188 24 H232 Q250 24 250 44 V176" stroke="#0f172a" stroke-width="5" fill="none"/><path d="M80 112 V140 Q80 154 96 154 H150 Q168 154 168 140 V40 Q168 24 188 24 H232 Q250 24 250 44 V176" stroke="#ffffff" stroke-width="2" fill="none"/><path d="M208 108 L214 190 Q250 206 286 190 L292 108" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M210 130 L215 189 Q250 204 285 189 L290 130 Z" fill="#bfdbfe" opacity="0.6"/><path d="M250 199 V214 M228 214 H272" stroke="#0f172a" stroke-width="1.8" fill="none"/><circle cx="244" cy="180" r="3" fill="none" stroke="#0f172a" stroke-width="1"/><circle cx="258" cy="170" r="3" fill="none" stroke="#0f172a" stroke-width="1"/><circle cx="240" cy="164" r="2.5" fill="none" stroke="#0f172a" stroke-width="1"/><text x="80" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">HCl (g)</text><text x="126" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">tuyau</text><text x="305" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">tube effilé</text><text x="305" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">eau</text></svg>
+<svg viewBox="0 0 340 225"><title>Chlorure d'hydrogène d'un ballon barbotant dans l'eau d'un verre à pied par un tube</title><circle cx="80" cy="62" r="42" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/><rect x="72" y="100" width="16" height="12" fill="#475569" stroke="#0f172a" stroke-width="1"/><path d="M80 112 V140 Q80 154 96 154 H150 Q168 154 168 140 V40 Q168 24 188 24 H232 Q250 24 250 44 V176" stroke="#0f172a" stroke-width="5" fill="none"/><path d="M80 112 V140 Q80 154 96 154 H150 Q168 154 168 140 V40 Q168 24 188 24 H232 Q250 24 250 44 V176" stroke="#ffffff" stroke-width="2" fill="none"/><path d="M208 108 L214 190 Q250 206 286 190 L292 108" fill="none" stroke="#0f172a" stroke-width="1.8"/><path d="M210 130 L215 189 Q250 204 285 189 L290 130 Z" fill="#bfdbfe" opacity="0.6"/><path d="M250 199 V214 M228 214 H272" stroke="#0f172a" stroke-width="1.8" fill="none"/><circle cx="244" cy="180" r="3" fill="none" stroke="#0f172a" stroke-width="1"/><circle cx="258" cy="170" r="3" fill="none" stroke="#0f172a" stroke-width="1"/><circle cx="240" cy="164" r="2.5" fill="none" stroke="#0f172a" stroke-width="1"/><text x="80" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">HCl (g)</text><text x="126" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">tuyau</text><text x="262" y="66" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">tube</text><text x="305" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">eau</text></svg>
 :::
 
 Sur la figure, l'eau est à la fois le solvant et un réactif : elle capte H⁺.
@@ -232,12 +239,12 @@ Sur la figure, l'eau est à la fois le solvant et un réactif : elle capte H⁺.
 Cas limite : écrit dans un bilan, H⁺ cédé à l'eau se note H₃O⁺, et l'équation doit montrer H₂O à gauche.
 :::
 
-::: verifie À toi : l'ion hydrogénosulfate dans l'eau
-HSO₄⁻ cède en partie son H⁺ à l'eau. Écris l'équation et le rôle de l'eau.
+::: verifie À toi : deux molécules d'eau
+Une toute petite partie des molécules d'eau réagit selon H₂O + H₂O ⇆ H₃O⁺ + OH⁻. Quel est le rôle de chacune des deux molécules ?
 
 ---
 
-HSO₄⁻ + H₂O ⇆ SO₄²⁻ + H₃O⁺. L'eau capte H⁺ : elle est la base.
+Celle qui devient OH⁻ a cédé H⁺ : elle est l'acide. Celle qui devient H₃O⁺ l'a capté : elle est la base. Le rôle dépend bien du partenaire, même entre deux molécules identiques.
 :::
 
 ::: retenir
@@ -261,12 +268,12 @@ Comment décrire cette différence ?
 
 S'y ajoutent les molécules d'eau et des ions OH⁻ venant de l'eau elle-même.
 
-::: exemple Ce que contient 1 L de solution à 0,10 mol·L⁻¹ d'acide nitrique
-Données d'illustration : 0,10 mol de HNO₃ dissous.
+::: exemple Retrouver l'acide à partir d'une mesure
+Données d'illustration : deux solutions de 1 L contiennent chacune 0,050 mol d'acide dissous, l'une HNO₃, l'autre CH₃CO₂H. On mesure 0,050 mol de H₃O⁺ dans la première et 0,00094 mol dans la seconde.
 
-1. HNO₃ est un électrolyte fort : la réaction avec l'eau est totale.
-2. Il se forme 0,10 mol de H₃O⁺ et 0,10 mol de NO₃⁻, et il ne reste aucune molécule HNO₃.
-3. Avec 0,10 mol de CH₃CO₂H, on obtiendrait moins de 0,10 mol de chaque ion : le reste demeure moléculaire.
+1. Dans la première, il y a autant de H₃O⁺ que d'acide dissous : toutes les molécules ont cédé H⁺. C'est HNO₃, électrolyte fort.
+2. Dans la seconde, il y a bien moins de H₃O⁺ que d'acide dissous : la réaction n'est pas totale. C'est CH₃CO₂H, électrolyte faible.
+3. Les équations le traduisent : flèche simple pour HNO₃, double flèche ⇆ pour CH₃CO₂H.
 
 :::
 
@@ -279,12 +286,12 @@ Données d'illustration : 0,10 mol de HNO₃ dissous.
 Cas limite : le vinaigre contient de l'acide éthanoïque ; certains détartrants contiennent de l'acide chlorhydrique, phosphorique H₃PO₄ ou sulfamique NH₂SO₃H.
 :::
 
-::: verifie À toi : lire une solution inconnue
-Une solution d'un acide HA contient H₃O⁺, A⁻ et aussi des molécules HA. HA est-il fort ou faible ?
+::: verifie À toi : l'iodure d'hydrogène
+On dissout 0,020 mol d'iodure d'hydrogène HI et on trouve 0,020 mol d'ions I⁻ dans la solution. HI est-il fort ou faible ? Écris sa réaction avec l'eau.
 
 ---
 
-Faible : des molécules HA n'ont pas cédé leur H⁺, la réaction avec l'eau n'est pas totale (⇆).
+Chaque molécule dissoute a donné un ion I⁻ : il ne reste aucune molécule HI, c'est un électrolyte fort. La flèche est simple : HI + H₂O → H₃O⁺ + I⁻.
 :::
 
 ::: retenir
@@ -297,7 +304,7 @@ Les pastilles blanches d'un déboucheur deviennent humides à l'air libre : la s
 Que trouve-t-on dans leurs solutions ?
 
 ::: definition
-**Soude, potasse, ammoniac** — NaOH (soude) et KOH (potasse) sont des solides ioniques, électrolytes forts. NH₃ est un gaz, électrolyte faible, base de Brønsted.
+**Soude, potasse, ammoniac** — NaOH (soude) et KOH (potasse) sont des solides ioniques, déliquescents (ils fixent l'humidité de l'air), électrolytes forts. NH₃ est un gaz, électrolyte faible, base de Brønsted.
 :::
 
 | Soluté | Réaction avec l'eau | Entités issues du soluté |
@@ -306,12 +313,13 @@ Que trouve-t-on dans leurs solutions ?
 | KOH | KOH (sd) → K⁺ + OH⁻ | K⁺, OH⁻ |
 | NH₃ | NH₃ (g) + H₂O ⇆ NH₄⁺ + OH⁻ | NH₄⁺, OH⁻, NH₃ |
 
-::: exemple Comparer deux solutions de même concentration
-Données d'illustration : 0,10 mol de soluté dans 1,0 L.
+::: exemple Distinguer deux flacons sans étiquette
+L'un contient une solution de soude, l'autre une solution d'ammoniac.
 
-1. Soude : 0,10 mol de Na⁺ et 0,10 mol de OH⁻, aucune entité NaOH non dissociée.
-2. Ammoniac : bien moins de 0,10 mol de NH₄⁺ et de OH⁻ ; la plupart des molécules NH₃ restent.
-3. Dans la seconde solution, c'est l'eau qui a cédé H⁺ à NH₃.
+1. Le BBT est bleu dans les deux : elles contiennent toutes deux des ions OH⁻. Cet essai ne les distingue pas.
+2. Un papier pH humide tenu au-dessus de la solution d'ammoniac bleuit : des molécules NH₃, restées dans la solution, s'en échappent.
+3. Au-dessus de la solution de soude, il ne bleuit pas : il n'y a que des ions Na⁺ et OH⁻, qui restent dans l'eau.
+4. Les équations le disaient : flèche double pour NH₃, flèche simple pour NaOH.
 
 :::
 
@@ -324,12 +332,12 @@ Données d'illustration : 0,10 mol de soluté dans 1,0 L.
 Cas limite : « soude » ou « ammoniac » désignent le soluté ; les employer pour la solution est impropre. Les solutions concentrées sont corrosives : blouse et lunettes, et gants au-delà de 1 mol·L⁻¹.
 :::
 
-::: verifie À toi : la potasse
-Quelles entités issues du soluté trouve-t-on dans une solution de potasse ? Reste-t-il du KOH ?
+::: verifie À toi : le flacon de potasse
+On tient un papier pH humide au-dessus d'un flacon ouvert de solution de potasse, sans toucher le liquide. Bleuit-il ? Pourquoi ?
 
 ---
 
-Des ions K⁺ et OH⁻. La potasse est un électrolyte fort : il ne reste pas d'entité KOH.
+Non. KOH est un électrolyte fort : la solution ne contient que des ions K⁺ et OH⁻, qui restent dans l'eau. Aucun gaz basique ne s'en échappe, contrairement à la solution d'ammoniac.
 :::
 
 ::: retenir
@@ -342,7 +350,7 @@ Un flacon d'ammoniaque porte « 25 % ; d = 0,903 » : 25 g de NH₃ pour 100 g d
 Combien de moles de NH₃ renferme un litre ?
 
 ::: definition
-**Densité et pourcentage en masse** — La densité d d'une solution donne sa masse volumique : ρ = d × 1000 g·L⁻¹. Le pourcentage en masse P dit que 100 g de solution contiennent P g de soluté.
+**Densité et pourcentage en masse** — La densité d est le rapport, sans unité, de la masse volumique de la solution à celle de l'eau (1000 g·L⁻¹) : ρ = d × 1000 g·L⁻¹. Le pourcentage en masse P dit que 100 g de solution contiennent P g de soluté.
 :::
 
 ::: figure La masse de la solution n'est pas celle du soluté : le pourcentage fait la différence
@@ -366,16 +374,21 @@ Données : d = 0,903 ; 25 % de NH₃ ; M(NH₃) = 17 g·mol⁻¹.
 :::
 
 ::: methode
-**Quantité de soluté dans un volume V de solution commerciale.** Masse de solution = d × 1000 × V (V en L, masse en g) ; puis × P / 100 ; puis ÷ M.
-Cas limite : pour retrouver P à partir de la concentration C, on remonte la chaîne : P = 100 × C × M / (d × 1000).
+**Quantité de soluté dans un volume V de solution commerciale** (V en L, masses en g).
+
+1. Masse de solution = d × 1000 × V.
+2. Masse de soluté = masse de solution × P / 100.
+3. n = masse de soluté / M.
+
+Cas limite : si le soluté est un gaz, n × V_M donne en plus le volume de gaz qu'il a fallu dissoudre.
 :::
 
-::: verifie À toi : une solution d'acide chlorhydrique
-Un flacon porte d = 1,12 ; 25 % de HCl ; M(HCl) = 36,5 g·mol⁻¹. Quelle quantité de HCl contient 1 L ?
+::: verifie À toi : l'eau d'une solution de potasse
+Un flacon de solution de potasse porte d = 1,46 ; 45 % de KOH. Quelle masse d'eau contient 1 L de cette solution ?
 
 ---
 
-1 L pèse 1120 g, dont 25 % de HCl, soit 280 g. n = 280 / 36,5 = 7,67 mol.
+1 L pèse 1,46 × 1000 = 1460 g. Le pourcentage porte sur la solution : 45 % de cette masse est du KOH, le reste, 55 %, est de l'eau. m(eau) = 1460 × 55 / 100 = 803 g.
 :::
 
 ::: retenir

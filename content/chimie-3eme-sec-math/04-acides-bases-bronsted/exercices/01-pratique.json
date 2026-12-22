@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "Le bromure d'hydrogène HBr"
+          "text": "L'ion méthylammonium CH₃NH₃⁺"
         },
         {
           "id": "c",
@@ -24,7 +24,7 @@
         },
         {
           "id": "d",
-          "text": "L'ion carbonate CO₃²⁻"
+          "text": "Le carbonate de sodium Na₂CO₃"
         },
         {
           "id": "e",
@@ -38,140 +38,151 @@
           "c"
         ]
       },
-      "explanation": "H₂S, HBr et NH₂SO₃H peuvent libérer H⁺ (H₂S → H⁺ + HS⁻, HBr → H⁺ + Br⁻) ✓. CO₃²⁻ et SO₄²⁻ n'ont pas d'hydrogène à céder : ils captent au contraire H⁺.",
+      "explanation": "H₂S, CH₃NH₃⁺ et NH₂SO₃H peuvent libérer H⁺, par exemple CH₃NH₃⁺ → H⁺ + CH₃NH₂ : la charge n'y change rien ✓. Na₂CO₃ et SO₄²⁻ n'ont pas d'hydrogène à céder.",
       "difficulty": 1
     },
     {
-      "prompt": "Compléter la demi-équation\n… → H⁺ + HPO₄²⁻",
+      "prompt": "Compléter la demi-équation\n… → H⁺ + C₂O₄²⁻",
       "options": [
         {
           "id": "a",
-          "text": "H₂PO₄²⁻",
+          "text": "HC₂O₄²⁻",
           "misconceptionTag": "phys.acba.equation-non-equilibree"
         },
         {
           "id": "b",
-          "text": "PO₄³⁻",
-          "misconceptionTag": "phys.acba.roles-inverses"
+          "text": "HC₂O₄³⁻",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
         },
         {
           "id": "c",
-          "text": "H₂PO₄⁻"
+          "text": "HC₂O₄⁻"
         },
         {
           "id": "d",
-          "text": "H₂PO₄",
+          "text": "HC₂O₄",
           "misconceptionTag": "phys.acba.equation-non-equilibree"
         }
       ],
       "correctOption": "c",
-      "explanation": "À droite, la charge totale vaut +1 − 2 = −1 et on compte 2 H, 1 P, 4 O. L'entité de départ est donc H₂PO₄⁻ ✓. L'entité PO₄³⁻ est ce qu'on obtiendrait en retirant encore H⁺.",
+      "explanation": "À droite, la charge totale vaut +1 − 2 = −1 et on compte 1 H, 2 C, 4 O. L'entité de départ est donc HC₂O₄⁻ ✓. Garder la charge −2, c'est oublier celle de H⁺ ; écrire −3, c'est la compter dans le mauvais sens.",
       "difficulty": 1
     },
     {
-      "prompt": "Le fluorure d'hydrogène réagit avec l'ammoniac :\nHF (g) + NH₃ (g) → NH₄⁺ + F⁻\nQuel réactif est l'acide ?",
+      "prompt": "Le fluorure d'hydrogène réagit avec l'ammoniac :\nHF (g) + NH₃ (g) → NH₄⁺ + F⁻\nQuel réactif est l'acide, et pourquoi ?",
       "options": [
         {
           "id": "a",
-          "text": "NH₃, qui contient trois H",
+          "text": "NH₃, car il contient le plus d'atomes H",
           "misconceptionTag": "phys.acba.roles-inverses"
         },
         {
           "id": "b",
-          "text": "NH₄⁺, qui porte la charge +",
+          "text": "NH₃, car il se transforme en ion positif",
           "misconceptionTag": "phys.acba.roles-inverses"
         },
         {
           "id": "c",
-          "text": "F⁻, qui sort de la réaction",
+          "text": "HF, car il prend un H⁺",
           "misconceptionTag": "phys.acba.roles-inverses"
         },
         {
           "id": "d",
-          "text": "HF, qui cède un ion H⁺"
+          "text": "HF, car il cède un ion H⁺"
         }
       ],
       "correctOption": "d",
-      "explanation": "HF perd H⁺ et devient F⁻, NH₃ le capte et devient NH₄⁺ : HF est l'acide ✓. Compter les atomes H ne suffit pas, il faut suivre celui qui se déplace.",
+      "explanation": "HF perd H⁺ et devient F⁻ : il le cède, c'est l'acide ✓. NH₃ le capte et devient NH₄⁺ : sa charge + vient de l'ion reçu, il est la base. Compter les atomes H ne suffit pas, il faut suivre celui qui se déplace.",
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Selon Arrhenius, on dissout totalement 5,0 × 10⁻³ mol d'hydroxyde de calcium Ca(OH)₂ dans de l'eau. Quelle quantité d'ions OH⁻ apporte-t-il, en mmol ? Répondre par un entier.",
-      "answerKey": {
-        "value": 10,
-        "unit": "mmol"
-      },
-      "explanation": "Ca(OH)₂ → Ca²⁺ + 2 OH⁻ : chaque mole donne deux moles d'ions hydroxyde. n(OH⁻) = 2 × 5,0 × 10⁻³ = 0,010 mol = 10 mmol ✓.",
+      "prompt": "On pèse une pastille de soude, on la laisse dix minutes à l'air libre, puis on la pèse de nouveau. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masse augmente : la soude fixe l'humidité de l'air"
+        },
+        {
+          "id": "b",
+          "text": "La masse diminue : la soude s'évapore peu à peu"
+        },
+        {
+          "id": "c",
+          "text": "La masse reste égale : un solide ionique ne fixe rien"
+        },
+        {
+          "id": "d",
+          "text": "La masse diminue : des ions OH⁻ partent dans l'air"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La soude est déliquescente : elle fixe l'eau contenue dans l'air, sa masse augmente et sa surface devient humide ✓. C'est pourquoi on la garde dans un flacon bien fermé.",
       "difficulty": 1
     },
     {
       "type": "multi",
-      "prompt": "Cocher les affirmations exactes sur l'ion hydrogène H⁺.",
+      "prompt": "Cocher les écritures qui peuvent être l'équation d'une réaction réelle.",
       "options": [
         {
           "id": "a",
-          "text": "Il n'existe pas à l'état libre dans les systèmes étudiés"
+          "text": "HClO₄ + NH₃ → NH₄⁺ + ClO₄⁻"
         },
         {
           "id": "b",
-          "text": "Un acide ne le cède que si une base peut le capter"
+          "text": "HClO₄ → H⁺ + ClO₄⁻"
         },
         {
           "id": "c",
-          "text": "Il figure dans l'équation bilan d'une réaction acide base"
+          "text": "HClO₄ + H₂O → H₃O⁺ + ClO₄⁻"
         },
         {
           "id": "d",
-          "text": "Dans l'eau, on le représente par l'ion H₃O⁺"
+          "text": "NH₃ + H⁺ → NH₄⁺"
         },
         {
           "id": "e",
-          "text": "Une demi-équation décrit à elle seule une réaction réelle"
+          "text": "HClO₄ + NH₃ → NH₄⁺ + ClO₄⁻ + H⁺"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
-          "d"
+          "c"
         ]
       },
-      "explanation": "H⁺ n'existe pas seul : l'acide le cède à une base, et dans l'eau on le retrouve sous la forme H₃O⁺ ✓. Il disparaît du bilan, et une demi-équation n'est qu'une écriture commode.",
+      "explanation": "Une réaction réelle a un acide et une base, et H⁺ n'y reste pas seul : c'est le cas avec NH₃ et avec l'eau ✓. HClO₄ → H⁺ + ClO₄⁻ et NH₃ + H⁺ → NH₄⁺ sont des demi-équations. La dernière écriture garde un H⁺ en trop.",
       "difficulty": 2
     },
     {
-      "type": "multi",
-      "prompt": "Cocher les solutés dont la solution aqueuse contient encore des molécules de ce soluté.",
+      "type": "ordering",
+      "prompt": "On prépare quatre solutions de 1 L. Les ranger de la plus pauvre à la plus riche en ions OH⁻.",
       "options": [
         {
           "id": "a",
-          "text": "Acide éthanoïque CH₃CO₂H"
+          "text": "0,015 mol de NaOH"
         },
         {
           "id": "b",
-          "text": "Ammoniac NH₃"
+          "text": "0,010 mol de Ca(OH)₂"
         },
         {
           "id": "c",
-          "text": "Chlorure d'hydrogène HCl"
+          "text": "0,010 mol de NH₃"
         },
         {
           "id": "d",
-          "text": "Acide nitrique HNO₃"
-        },
-        {
-          "id": "e",
-          "text": "Hydroxyde de potassium KOH"
+          "text": "0,010 mol de KOH"
         }
       ],
       "answerKey": {
-        "correct": [
+        "order": [
+          "c",
+          "d",
           "a",
           "b"
         ]
       },
-      "explanation": "CH₃CO₂H et NH₃ sont des électrolytes faibles : leur réaction avec l'eau est partielle, des molécules subsistent ✓. HCl, HNO₃ et KOH sont forts : ils ne laissent que des ions.",
+      "explanation": "NH₃ est faible : il donne moins de 0,010 mol de OH⁻. KOH et NaOH sont forts : 0,010 mol et 0,015 mol. Chaque Ca(OH)₂ libère deux ions OH⁻ : 0,020 mol ✓. Le soluté le plus abondant n'est donc pas celui qui donne le plus de OH⁻.",
       "difficulty": 2
     }
   ]
