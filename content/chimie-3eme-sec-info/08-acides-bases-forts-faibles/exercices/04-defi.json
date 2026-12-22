@@ -1,0 +1,164 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les maîtres de la force",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Pour une monobase B à 10⁻³ mol·L⁻¹ et de pH 10, un élève écrit : (1) [H₃O⁺] = 10⁻¹⁰ mol·L⁻¹ ; (2) [OH⁻] = 10⁻⁴ mol·L⁻¹ ; (3) [BH⁺] = 10⁻⁴ mol·L⁻¹ ; (4) [B] = 10⁻³ mol·L⁻¹. Quelle ligne est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1)"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2)"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3)"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne (4) oublie qu'une partie de B est devenue BH⁺ : [B] = C − [BH⁺] = 10⁻³ − 10⁻⁴ = 9 × 10⁻⁴ mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout 96 mL d'un gaz HX dans l'eau pour obtenir 1,0 L de solution, de pH 2,4 (V_M = 24 L·mol⁻¹ ; 10^(0,6) = 4). Quelle équation convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HX + H₂O ⇆ H₃O⁺ + X⁻",
+          "misconceptionTag": "phys.acba.fort-pris-pour-partiellement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "HX + H₂O → H₃O⁺ + X⁻"
+        },
+        {
+          "id": "c",
+          "text": "HX + H₂O → H₂X⁺ + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "HX + H₂O ⇆ H₂X⁺ + OH⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C = 0,096 / 24 = 4 × 10⁻³ mol·L⁻¹ et [H₃O⁺] = 10^(0,6) × 10⁻³ = 4 × 10⁻³ mol·L⁻¹ = C : HX est un acide fort, la flèche est simple.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 100 mg de fluorure d'hydrogène HF (M = 20 g·mol⁻¹) pour obtenir 1,0 L de solution, de pH 2,8 à 25 °C. Quel pourcentage des molécules HF reste non ionisé ? Donnée : 10^(0,2) = 1,6.",
+      "answerKey": {
+        "value": 68,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "C = 0,100 / 20 = 5 × 10⁻³ mol·L⁻¹. [F⁻] = [H₃O⁺] = 10^(0,2) × 10⁻³ = 1,6 × 10⁻³ mol·L⁻¹. Il reste 3,4 × 10⁻³ mol·L⁻¹ de HF, soit 3,4 / 5 = 68 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque préparation au pH obtenu à 25 °C (V_M = 24 L·mol⁻¹).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "24 mL de HCl gazeux, solution de 1,0 L"
+        },
+        {
+          "id": "l2",
+          "text": "5,6 mg de KOH (M = 56 g·mol⁻¹), solution de 1,0 L"
+        },
+        {
+          "id": "l3",
+          "text": "10 mL de HNO₃ à 10⁻² mol·L⁻¹, complétés à 1,0 L"
+        },
+        {
+          "id": "l4",
+          "text": "Soude de pH 12 diluée 10 fois"
+        },
+        {
+          "id": "r1",
+          "text": "pH = 4"
+        },
+        {
+          "id": "r2",
+          "text": "pH = 11"
+        },
+        {
+          "id": "r3",
+          "text": "pH = 3"
+        },
+        {
+          "id": "r4",
+          "text": "pH = 10"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "HCl : C = 10⁻³, pH 3. KOH : C = 10⁻⁴, base forte, pH 10. HNO₃ : C = 10⁻⁴, pH 4. Soude diluée 10 fois : le pH passe de 12 à 11.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume, en mL, d'une potasse KOH de pH 12 faut-il prélever puis compléter à 250 mL pour obtenir un pH de 11,3 à 25 °C ? Donnée : 10^(0,7) = 5.",
+      "answerKey": {
+        "value": 50,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "Base forte : C₁ = 10⁻² mol·L⁻¹. Au pH 11,3, [H₃O⁺] = 10^(0,7) × 10⁻¹² = 5 × 10⁻¹² mol·L⁻¹, donc C₂ = 2 × 10⁻³ mol·L⁻¹. V₁ = C₂ × 250 / C₁ = 50 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "À 25 °C, la solution X de potasse KOH et la solution Y de méthylamine CH₃NH₂ (base faible) ont toutes deux un pH de 11. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans X et Y, [OH⁻] = 10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "La concentration de X vaut 10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Y est plus concentrée que X"
+        },
+        {
+          "id": "d",
+          "text": "Y contient des molécules CH₃NH₂"
+        },
+        {
+          "id": "e",
+          "text": "X et Y ont la même concentration"
+        },
+        {
+          "id": "f",
+          "text": "X contient des molécules KOH"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c", "d"]
+      },
+      "explanation": "Même pH, donc même [OH⁻] = 10⁻³ mol·L⁻¹. X est une base forte : C = 10⁻³ mol·L⁻¹, sans molécules KOH. Y est faible : il a fallu plus de soluté, et il en reste sous forme de molécules.",
+      "difficulty": 3
+    }
+  ]
+}

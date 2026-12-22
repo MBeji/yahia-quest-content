@@ -1,0 +1,139 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'enquête au laboratoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "On dissout 1,12 g d'un hydroxyde XOH, monobase forte, pour obtenir 200 mL de solution. 10 mL de celle-ci sont dosés par 10 mL d'acide chlorhydrique à 0,1 mol·L⁻¹. Quel est cet hydroxyde ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "LiOH (M = 24 g·mol⁻¹)"
+        },
+        {
+          "id": "b",
+          "text": "NaOH (M = 40 g·mol⁻¹)"
+        },
+        {
+          "id": "c",
+          "text": "KOH (M = 56 g·mol⁻¹)"
+        },
+        {
+          "id": "d",
+          "text": "CsOH (M = 150 g·mol⁻¹)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "C = 0,1 × 10 / 10 = 0,1 mol·L⁻¹, soit n = 0,1 × 0,200 = 0,02 mol dans le flacon. M = 1,12 / 0,02 = 56 g·mol⁻¹ : c'est KOH.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide chlorhydrique a un pH de 2. On en dose 20 mL par de la soude à 8 × 10⁻³ mol·L⁻¹. Quel volume de soude faut-il pour l'équivalence, en mL ?",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "pH = 2 donne [H₃O⁺] = 10⁻² mol·L⁻¹ = C_A. n = 10⁻² × 0,020 = 2 × 10⁻⁴ mol, puis V_BE = 2 × 10⁻⁴ / (8 × 10⁻³) = 0,025 L, soit 25 mL.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lina rince sa pipette à l'eau distillée, sans la rincer ensuite avec l'acide. Sami rince son bécher avec l'acide à doser avant d'y verser la prise. Chacun calcule C_A normalement. Qu'obtiennent-ils par rapport à la vraie valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lina : trop petite ; Sami : trop grande"
+        },
+        {
+          "id": "b",
+          "text": "Lina : trop grande ; Sami : trop petite"
+        },
+        {
+          "id": "c",
+          "text": "Lina : trop petite ; Sami : trop petite"
+        },
+        {
+          "id": "d",
+          "text": "Lina : trop grande ; Sami : trop grande"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'eau restée dans la pipette dilue la prise de Lina : moins d'ions H₃O⁺, donc moins de soude. L'acide resté dans le bécher de Sami ajoute des ions : plus de soude.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute 30 mL de soude de concentration C_B inconnue à 20 mL d'acide chlorhydrique à 0,1 mol·L⁻¹. Dans le mélange, [OH⁻] = 2 × 10⁻² mol·L⁻¹. Que vaut C_B, en mol·L⁻¹ ? Les volumes s'ajoutent.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Il reste n(OH⁻) = 2 × 10⁻² × 0,050 = 10⁻³ mol. La réaction en a consommé autant que n(H₃O⁺) = 0,1 × 0,020 = 2 × 10⁻³ mol. La soude en apportait 3 × 10⁻³ mol, donc C_B = 3 × 10⁻³ / 0,030 = 0,1 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un acide chlorhydrique du commerce est à 12 mol·L⁻¹ environ. On en dilue un échantillon, puis on dose 10 mL de la solution diluée par de la soude à 0,1 mol·L⁻¹. La burette contient 25 mL et on veut V_BE d'au moins 10 mL. Quel facteur de dilution convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "1000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut C₁ = 0,1 × V_BE / 10 avec V_BE entre 10 et 25 mL, soit C₁ entre 0,1 et 0,25 mol·L⁻¹. F = 100 donne 0,12 mol·L⁻¹ et V_BE = 12 mL. Avec 10, V_BE = 120 mL ; avec 1000, seulement 1,2 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On mélange exactement 20 mL d'acide nitrique à 0,1 mol·L⁻¹ et 10 mL de soude à 0,2 mol·L⁻¹. Cocher les affirmations exactes. Donnée : M(NaNO₃) = 85 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions Na⁺ et NO₃⁻ ont la même concentration"
+        },
+        {
+          "id": "b",
+          "text": "L'évaporation totale laisse 0,17 g de nitrate de sodium"
+        },
+        {
+          "id": "c",
+          "text": "Dans le mélange, [H₃O⁺] = [OH⁻] à 25 °C"
+        },
+        {
+          "id": "d",
+          "text": "Dans le mélange, [NO₃⁻] reste égale à 0,1 mol·L⁻¹"
+        },
+        {
+          "id": "e",
+          "text": "Le mélange obtenu est de l'eau pure"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Chaque solution apporte 2 × 10⁻³ mol : on est à l'équivalence. Na⁺ et NO₃⁻ sont en même quantité, soit 2 × 10⁻³ × 85 = 0,17 g de sel. [NO₃⁻] = 2 × 10⁻³ / 0,030 ≈ 0,067 mol·L⁻¹, et une solution de sel n'est pas de l'eau pure.",
+      "difficulty": 3
+    }
+  ]
+}
