@@ -1,0 +1,186 @@
+{
+  "title": "⭐ Exercice : Vocabulaire, foyers et premiers calculs",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque description au point qu'elle désigne (par rapport à une lentille).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Les rayons incidents partent de ce point"
+        },
+        {
+          "id": "l2",
+          "text": "Les rayons incidents se resserrent vers lui sans l'avoir atteint"
+        },
+        {
+          "id": "l3",
+          "text": "Les rayons émergents s'y croisent"
+        },
+        {
+          "id": "l4",
+          "text": "Les émergents s'écartent comme s'ils en venaient"
+        },
+        {
+          "id": "r1",
+          "text": "Point image réel"
+        },
+        {
+          "id": "r2",
+          "text": "Point objet réel"
+        },
+        {
+          "id": "r3",
+          "text": "Point image virtuel"
+        },
+        {
+          "id": "r4",
+          "text": "Point objet virtuel"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Les rayons incidents désignent l'objet, les rayons émergents désignent l'image. Réel : les rayons eux-mêmes passent par le point ; virtuel : seuls leurs prolongements y passent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une lentille convergente a une vergence de +4,0 δ. Quelle distance sépare ses deux foyers principaux F et F' ? Réponds en cm.",
+      "answerKey": {
+        "value": 50,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "f = 1 / 4,0 = 0,25 m. F et F' sont symétriques par rapport à O, chacun à 25 cm : FF' = 50 cm.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Objet AB perpendiculaire à l'axe, A sur l'axe. Deux rayons issus de B ont donné le point image B' à travers une lentille convergente. Comment place-t-on A' ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au foyer image F' de la lentille"
+        },
+        {
+          "id": "b",
+          "text": "Au pied de la perpendiculaire à l'axe menée de B'"
+        },
+        {
+          "id": "c",
+          "text": "Au point symétrique de A par rapport au centre optique O"
+        },
+        {
+          "id": "d",
+          "text": "Au point où la droite (BB') coupe la lentille"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un objet perpendiculaire à l'axe, l'image l'est aussi : A' est la projection de B' sur l'axe. F' n'est l'image de A que pour un objet à l'infini, et la droite (BB') passe par O, pas par A'.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un rayon quelconque arrive en I sur une lentille convergente. Remets dans l'ordre la construction du rayon émergent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tracer la demi-droite qui part de I et passe par F'1"
+        },
+        {
+          "id": "b",
+          "text": "Tracer par O la parallèle au rayon incident"
+        },
+        {
+          "id": "c",
+          "text": "Relever le point où cet émergent coupe l'axe principal"
+        },
+        {
+          "id": "d",
+          "text": "Marquer F'1, où cette parallèle coupe le plan focal image"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La parallèle par O est un axe secondaire, non dévié. Il fixe F'1 dans le plan focal image ; l'émergent va de I vers F'1, et on ne peut lire son intersection avec l'axe qu'une fois tracé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un gardien de phare veut obtenir, avec une lentille convergente, un faisceau émergent parallèle à l'axe. Où place-t-il la lampe, supposée ponctuelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au foyer principal image F'",
+          "misconceptionTag": "phys.lent.rayons-particuliers-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Au centre optique O"
+        },
+        {
+          "id": "c",
+          "text": "Au foyer principal objet F"
+        },
+        {
+          "id": "d",
+          "text": "Au double de la distance OF"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par retour inverse, la lumière issue de F ressort parallèle à l'axe. F' est le point où converge un faisceau parallèle venant de l'autre côté : il n'est pas du côté de la lampe. En O la lumière n'est pas redressée, et à 2f l'image de la lampe se forme à distance finie.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un rétroprojecteur, quel est le rôle de la lentille de Fresnel, placée sous le document ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Former à elle seule, sur l'écran, l'image entière du document"
+        },
+        {
+          "id": "b",
+          "text": "Rabattre la lumière de la lampe vers la tête de projection"
+        },
+        {
+          "id": "c",
+          "text": "Retourner l'image pour qu'elle se lise à l'endroit"
+        },
+        {
+          "id": "d",
+          "text": "Disperser la lumière pour éclairer toute la salle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La lentille de Fresnel est convergente : elle fait converger la lumière de la lampe vers la tête de projection. L'image sur l'écran est formée par la lentille de la tête, le miroir la renvoie, et rien ne sert à disperser la lumière dans la salle.",
+      "difficulty": 1
+    }
+  ]
+}
