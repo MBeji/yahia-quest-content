@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une cartouche perd 1,16 g en libérant un gaz que l'on recueille sur l'eau : 480 mL à 1,013 × 10⁵ Pa et 20 °C (T = θ + 273 ; vapeur d'eau négligée). Quelle est la masse molaire du gaz, en g·mol⁻¹, à l'unité ? (R = 8,31)",
+      "prompt": "On vide d'air un récipient rigide de 250 mL, puis on y injecte 0,80 g d'un gaz. À 27 °C, un manomètre relatif y indique 1,0 bar, l'air extérieur étant à 1,0 bar. Quelle est la masse molaire du gaz, en g·mol⁻¹, à l'unité ? (T = θ + 273 ; R = 8,31)",
       "answerKey": {
-        "value": 58,
+        "value": 40,
         "tolerance": 0.5,
         "unit": "g·mol⁻¹"
       },
-      "explanation": "n = 1,013 × 10⁵ × 480 × 10⁻⁶ / (8,31 × 293) ≈ 2,00 × 10⁻² mol, puis M = m / n = 1,16 / 0,0200 ≈ 58 g·mol⁻¹, celle du butane.",
+      "explanation": "La pression réelle est 1,0 + 1,0 = 2,0 bar, soit 2,0 × 10⁵ Pa. n = 2,0 × 10⁵ × 250 × 10⁻⁶ / (8,31 × 300) ≈ 0,0201 mol, puis M = 0,80 / 0,0201 ≈ 40 g·mol⁻¹, celle de l'argon. Prendre 1,0 bar pour la pression du gaz donnerait 80.",
       "difficulty": 3
     },
     {
@@ -22,24 +22,23 @@
       "options": [
         {
           "id": "a",
-          "text": "34 %"
+          "text": "80 %"
         },
         {
           "id": "b",
-          "text": "39 %"
+          "text": "77 %"
         },
         {
           "id": "c",
-          "text": "80 %",
-          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+          "text": "39 %"
         },
         {
           "id": "d",
-          "text": "77 %"
+          "text": "34 %"
         }
       ],
-      "correctOption": "d",
-      "explanation": "n(CO₂) = 1,0 × 10⁵ × 96 × 10⁻⁶ / (8,31 × 300) ≈ 3,85 × 10⁻³ mol, égale à n(CaCO₃). m = 0,385 g, soit 77 % de 0,50 g. Le volume molaire de 24 L·mol⁻¹ ne vaut pas ici.",
+      "correctOption": "b",
+      "explanation": "n(CO₂) = 1,0 × 10⁵ × 96 × 10⁻⁶ / (8,31 × 300) ≈ 3,85 × 10⁻³ mol, égale à n(CaCO₃). m = 0,385 g, soit 77 % de 0,50 g. La valeur 24,0 L·mol⁻¹, celle de 20 °C sous 1,013 × 10⁵ Pa, ne vaut pas ici : elle donne 80 %. 39 % oublie de diviser par 0,50 g ; 34 % emploie la masse molaire du CO₂.",
       "difficulty": 3
     },
     {
