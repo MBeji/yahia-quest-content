@@ -56,7 +56,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Cinq composés à trois atomes de carbone, à chaîne ouverte, appartiennent à cinq familles. Les ranger par masse molaire croissante.",
+      "prompt": "Cinq composés à trois atomes de carbone, à chaîne ouverte, appartiennent à cinq familles. Les ranger par masse molaire croissante. Données : M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
           "c"
         ]
       },
-      "explanation": "Les formules sont C₃H₄ (40 g·mol⁻¹), C₃H₈ (44), C₃H₆O (58), C₃H₈O (60) et C₃H₆O₂ (74), avec M(C) = 12, M(H) = 1 et M(O) = 16 ✓.",
+      "explanation": "Les formules sont C₃H₄ (40 g·mol⁻¹), C₃H₈ (44), C₃H₆O (58), C₃H₈O (60) et C₃H₆O₂ (74) ✓.",
       "difficulty": 2
     },
     {
@@ -96,8 +96,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le but-2-yne",
-          "misconceptionTag": "phys.fonc.ethyne-hydratation-alcool"
+          "text": "Le but-2-ène"
         },
         {
           "id": "b",
@@ -109,12 +108,13 @@
         },
         {
           "id": "d",
-          "text": "Le but-2-ène"
+          "text": "Le but-2-yne",
+          "misconceptionTag": "phys.fonc.ethyne-hydratation-alcool"
         }
       ],
-      "correctOption": "d",
+      "correctOption": "a",
       "explanation": "On remonte la route : la butanone vient du butan-2-ol, qui vient de l'hydratation du but-2-ène ✓. Le but-2-yne donnerait la cétone dès la première étape ; le butane ne fixe pas l'eau ; le propène n'a que trois carbones.",
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "prompt": "Un site n'a pour seule matière première organique que l'éthène CH₂=CH₂ ; il dispose aussi d'eau et d'un oxydant. Quelle masse maximale d'éthanoate d'éthyle peut-il fabriquer avec 5,6 kg d'éthène, en supposant tout l'ester récupéré ? M(éthène) = 28 ; M(éthanoate d'éthyle) = 88 g·mol⁻¹.",
@@ -142,28 +142,37 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un éthyne ramifié, HC≡C–CH(CH₃)₂, subit une addition d'eau. Quel composé obtient-on ?",
+      "type": "multi",
+      "prompt": "Cocher les composés qui peuvent donner de la pentan-2-one CH₃–CO–CH₂–CH₂–CH₃ en une seule étape, avec les transformations du chapitre.",
       "options": [
         {
           "id": "a",
-          "text": "CH₃–CO–CH(CH₃)₂"
+          "text": "Le pent-1-yne"
         },
         {
           "id": "b",
-          "text": "OHC–CH₂–CH(CH₃)₂"
+          "text": "Le pent-1-ène"
         },
         {
           "id": "c",
-          "text": "CH₃–CH(OH)–CH(CH₃)₂",
-          "misconceptionTag": "phys.fonc.ethyne-hydratation-alcool"
+          "text": "Le pentan-2-ol"
         },
         {
           "id": "d",
-          "text": "CH₃–CO–CH₂–CH₂–CH₃"
+          "text": "Le pentan-1-ol"
+        },
+        {
+          "id": "e",
+          "text": "Le pentanal"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Ce n'est pas l'éthyne : on obtient une cétone, et la chaîne carbonée ne se réarrange pas. C'est la 3-méthylbutan-2-one CH₃–CO–CH(CH₃)₂ ✓. L'addition d'eau sur un éthyne ne donne ni alcool ni, ici, aldéhyde.",
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le pent-1-yne fixe l'eau et donne directement la cétone ; le pentan-2-ol, secondaire, la donne par oxydation ménagée ✓. Le pent-1-ène donne d'abord un alcool : il faut deux étapes. Le pentan-1-ol donne le pentanal, et le pentanal donne l'acide pentanoïque.",
       "difficulty": 3
     }
   ]

@@ -69,7 +69,7 @@ Sur la figure, un carbone garde toujours quatre liaisons : ce qu'il donne à son
 :::
 
 ::: piege
-**Erreur : échanger les formules de l'éthène et de l'éthyne.** « Triple » évoque un nombre plus grand, et l'on attribue à l'éthyne la formule la plus riche, CₙH₂ₙ. C'est l'inverse : la liaison triple mobilise plus de valences entre carbones, donc il reste moins d'hydrogènes, CₙH₂ₙ₋₂.
+**Erreur : donner CₙH₂ₙ à l'éthyne et CₙH₂ₙ₋₂ à l'éthène.** « Triple » évoque un nombre plus grand, et l'on attribue à l'éthyne la formule la plus riche, CₙH₂ₙ. C'est l'inverse : la liaison triple mobilise plus de valences entre carbones, donc il reste moins d'hydrogènes, CₙH₂ₙ₋₂.
 :::
 
 ::: propriete
@@ -154,7 +154,7 @@ CH₂Cl₂ + Cl₂ → CHCl₃ + HCl : un H remplacé, une molécule de HCl lib�
 :::
 
 ::: retenir
-La combustion détruit la chaîne ; la substitution la conserve et libère un hydracide.
+La combustion détruit la chaîne ; la substitution la conserve et libère HCl.
 :::
 
 ## 💧 L'eau s'ajoute sur les liaisons multiples
@@ -163,7 +163,7 @@ Le but-1-ène CH₃–CH₂–CH=CH₂, additionné d'eau, donne surtout du buta
 Que devient la molécule d'eau dans chaque cas ?
 
 ::: definition
-**Addition d'eau (hydratation)** — Les atomes de H₂O se fixent sur les deux carbones de la liaison multiple. Rien d'autre ne se forme.
+**Addition d'eau (hydratation)** — Les atomes de H₂O se fixent sur les deux carbones de la liaison multiple. Aucune autre molécule n'est libérée.
 :::
 
 ::: figure Le produit de l'hydratation dépend de l'hydrocarbure de départ, et l'éthyne fait exception
@@ -223,7 +223,7 @@ Sur un fût, on lit CH₂=CH–CH₂–COOH. Cette molécule fixe-t-elle l'eau c
 Quelle partie de la formule commande ces comportements ?
 
 ::: definition
-**Groupe fonctionnel** (ou caractéristique) — Ensemble d'atomes qui confère à des molécules différentes des propriétés chimiques communes. Les composés qui portent le même groupe forment une **famille organique**.
+**Groupe fonctionnel** (ou caractéristique) — Ensemble d'atomes qui confère à des molécules différentes des propriétés chimiques communes. Une **famille organique** réunit tous les composés qui ont ce groupe en commun.
 :::
 
 | Famille         | Groupe                      | Suffixe | Exemple                   |
@@ -377,7 +377,7 @@ Le pentan-1-ol, un liquide à odeur forte, peut servir à préparer un aldéhyde
 Quelle transformation mène à chacun ?
 
 ::: definition
-**Oxydation ménagée** — Elle conserve la chaîne carbonée de l'alcool. [O] désigne un atome d'oxygène fourni par l'oxydant.
+**Oxydation ménagée** — Elle conserve la chaîne carbonée de l'alcool. [O] désigne un atome d'oxygène fourni par l'oxydant. C'est une écriture abrégée : un [O] correspond à 2 électrons cédés dans la demi-équation du chapitre sur les alcools.
 **Estérification** — Acide + alcool ⇆ ester + eau.
 :::
 
@@ -460,19 +460,19 @@ Aucune réaction ne relie directement ces deux familles : par où passer ?
 <path d="M170 195 L170.0 234.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/><polygon points="170.0,240.0 173.5,232.8 166.5,232.8" fill="#0f172a"/>
 <path d="M60 120 L125.2 244.7" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/><polygon points="128.0,250.0 127.7,242.0 121.6,245.2" fill="#0f172a"/>
 <text x="30" y="72" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ H₂O</text>
-<text x="203" y="72" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ H₂O</text>
-<text x="143" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ H₂O</text>
+<text x="222" y="64" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ H₂O</text>
+<text x="149" y="77" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ H₂O</text>
 <text x="315" y="72" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ H₂O</text>
 <text x="196" y="146" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ox.</text>
 <text x="301" y="146" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ox.</text>
-<text x="115" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ox.</text>
-<text x="95" y="155" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ox. en excès</text>
+<text x="115" y="86" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ox.</text>
+<text x="106" y="136" text-anchor="start" font-size="10" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ox. en excès</text>
 <text x="72" y="215" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ acide</text>
 <text x="204" y="222" text-anchor="middle" font-size="10" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ alcool</text>
 </svg>
 :::
 
-La figure montre qu'un alcool intervient deux fois : on l'oxyde pour obtenir l'acide, puis on l'emploie pour obtenir l'ester.
+La figure montre qu'un alcool intervient deux fois : on l'oxyde pour obtenir l'acide, puis on l'emploie pour obtenir l'ester. La figure le montre pour un alcool primaire ; un alcool secondaire peut aussi s'estérifier.
 
 ::: exemple De l'hex-3-ène à l'hexan-3-one
 1. On remonte depuis le but : une cétone vient d'un alcool secondaire.
