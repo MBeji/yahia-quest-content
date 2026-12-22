@@ -1,0 +1,121 @@
+{
+  "title": "⭐⭐ Révision : Lire un graphe, régler une lunette",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le graphe donne la vergence C de la lentille d'un œil en fonction de 1/d, d étant la distance de l'objet vu net. Le trait plein couvre tout ce que cet œil peut voir ; les pointillés le prolongent.\n<svg viewBox=\"0 0 340 228\"><title>Vergence C de la lentille d’un œil en fonction de l’inverse de la distance d de l’objet vu net : segment de droite en trait plein, prolongé en pointillés jusqu’à l’axe des ordonnées</title><line x1=\"52\" y1=\"196\" x2=\"52\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"52\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"86\" y1=\"196\" x2=\"86\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"86\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"120\" y1=\"196\" x2=\"120\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"120\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"154\" y1=\"196\" x2=\"154\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"154\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"188\" y1=\"196\" x2=\"188\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"188\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"222\" y1=\"196\" x2=\"222\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"222\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"256\" y1=\"196\" x2=\"256\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"256\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"290\" y1=\"196\" x2=\"290\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"290\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"324\" y1=\"196\" x2=\"324\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"324\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"52\" y1=\"196\" x2=\"324\" y2=\"196\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"200\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">59</text><line x1=\"52\" y1=\"176\" x2=\"324\" y2=\"176\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"180\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"52\" y1=\"156\" x2=\"324\" y2=\"156\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"160\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">61</text><line x1=\"52\" y1=\"136\" x2=\"324\" y2=\"136\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"140\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">62</text><line x1=\"52\" y1=\"116\" x2=\"324\" y2=\"116\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"120\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">63</text><line x1=\"52\" y1=\"96\" x2=\"324\" y2=\"96\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"100\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">64</text><line x1=\"52\" y1=\"76\" x2=\"324\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"80\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">65</text><line x1=\"52\" y1=\"56\" x2=\"324\" y2=\"56\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"60\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">66</text><line x1=\"52\" y1=\"36\" x2=\"324\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"40\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">67</text><line x1=\"52\" y1=\"196\" x2=\"330\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"196\" x2=\"52\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"337.5,196 330.5,192.8 330.5,199.2\" fill=\"#0f172a\"/><polygon points=\"52,22.5 48.9,29.5 55.1,29.5\" fill=\"#0f172a\"/><line x1=\"52\" y1=\"176\" x2=\"120\" y2=\"136\" stroke=\"#1d4ed8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"136\" x2=\"290\" y2=\"36\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><circle cx=\"120\" cy=\"136\" r=\"4\" fill=\"#1d4ed8\"/><circle cx=\"290\" cy=\"36\" r=\"4\" fill=\"#1d4ed8\"/><text x=\"60\" y=\"20\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C (δ)</text><text x=\"324\" y=\"224\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1/d (m⁻¹)</text></svg>\nQuelle est la distance entre la lentille et la rétine, en mm (au dixième) ?",
+      "answerKey": {
+        "value": 16.7,
+        "unit": "mm",
+        "tolerance": 0.2
+      },
+      "explanation": "C = 1/ℓ + 1/d : l'ordonnée à l'origine vaut 1/ℓ = 60 m⁻¹, donc ℓ = 1/60 m = 16,7 mm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici le relevé d'un opticien pour un patient : en trait plein, les valeurs de 1/d (inverse de la distance) réellement vues net.\n<svg viewBox=\"0 0 340 228\"><title>Vergence C de la lentille d’un œil en fonction de l’inverse de la distance d de l’objet vu net : segment de droite en trait plein, prolongé en pointillés jusqu’à l’axe des ordonnées</title><line x1=\"52\" y1=\"196\" x2=\"52\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"52\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"86\" y1=\"196\" x2=\"86\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"86\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"120\" y1=\"196\" x2=\"120\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"120\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"154\" y1=\"196\" x2=\"154\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"154\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"188\" y1=\"196\" x2=\"188\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"188\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"222\" y1=\"196\" x2=\"222\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"222\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"256\" y1=\"196\" x2=\"256\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"256\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"290\" y1=\"196\" x2=\"290\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"290\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"324\" y1=\"196\" x2=\"324\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"324\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"52\" y1=\"196\" x2=\"324\" y2=\"196\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"200\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">59</text><line x1=\"52\" y1=\"176\" x2=\"324\" y2=\"176\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"180\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"52\" y1=\"156\" x2=\"324\" y2=\"156\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"160\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">61</text><line x1=\"52\" y1=\"136\" x2=\"324\" y2=\"136\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"140\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">62</text><line x1=\"52\" y1=\"116\" x2=\"324\" y2=\"116\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"120\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">63</text><line x1=\"52\" y1=\"96\" x2=\"324\" y2=\"96\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"100\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">64</text><line x1=\"52\" y1=\"76\" x2=\"324\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"80\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">65</text><line x1=\"52\" y1=\"56\" x2=\"324\" y2=\"56\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"60\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">66</text><line x1=\"52\" y1=\"36\" x2=\"324\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"45\" y=\"40\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">67</text><line x1=\"52\" y1=\"196\" x2=\"330\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"196\" x2=\"52\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"337.5,196 330.5,192.8 330.5,199.2\" fill=\"#0f172a\"/><polygon points=\"52,22.5 48.9,29.5 55.1,29.5\" fill=\"#0f172a\"/><line x1=\"52\" y1=\"176\" x2=\"120\" y2=\"136\" stroke=\"#1d4ed8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"136\" x2=\"290\" y2=\"36\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><circle cx=\"120\" cy=\"136\" r=\"4\" fill=\"#1d4ed8\"/><circle cx=\"290\" cy=\"36\" r=\"4\" fill=\"#1d4ed8\"/><text x=\"60\" y=\"20\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C (δ)</text><text x=\"324\" y=\"224\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1/d (m⁻¹)</text></svg>\nPour sa vision de loin, quel verre de contact faut-il prescrire ? Donne sa vergence en δ.",
+      "answerKey": {
+        "value": -2.0,
+        "unit": "δ",
+        "tolerance": 0.1
+      },
+      "explanation": "Le trait plein commence à 1/d = 2,0 m⁻¹ : le P.R est à 0,50 m. Le verre a donc pour vergence C₀ = −1/0,50 = −2,0 δ (réponse : -2).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tour de 30 m, située à 1,5 km, est observée à travers une lunette afocale de grossissement 12. Sous quel angle, en rad, la voit-on dans la lunette ?",
+      "answerKey": {
+        "value": 0.24,
+        "unit": "rad",
+        "tolerance": 0.006
+      },
+      "explanation": "À l'œil nu θ = 30/1500 = 0,020 rad. Dans la lunette θ′ = G θ = 12 × 0,020 = 0,24 rad.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une lunette afocale, on remplace l'objectif par un autre de distance focale double et on garde l'oculaire. On vise le même astre et on règle de nouveau. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁B₁ et G doublent ; la longueur du tube double"
+        },
+        {
+          "id": "b",
+          "text": "A₁B₁ est inchangée ; G double et le tube s'allonge de f₁"
+        },
+        {
+          "id": "c",
+          "text": "A₁B₁ et G doublent ; le tube s'allonge de f₁"
+        },
+        {
+          "id": "d",
+          "text": "A₁B₁ double ; G est divisé par deux, le tube s'allonge",
+          "misconceptionTag": "phys.opt.lunette-grossissement-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici f₁ désigne l'ancienne distance focale. A₁B₁ = f θ et G = f/f₂ doublent. La longueur passe de f₁ + f₂ à 2 f₁ + f₂ : elle augmente de f₁, sans doubler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une lunette afocale a f₁ = 50 cm et f₂ = 5,0 cm. Où se trouve le centre du cercle oculaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exactement en F′₂",
+          "misconceptionTag": "phys.opt.cercle-oculaire-au-foyer"
+        },
+        {
+          "id": "b",
+          "text": "5 mm avant F′₂"
+        },
+        {
+          "id": "c",
+          "text": "Exactement en F₂",
+          "misconceptionTag": "phys.opt.cercle-oculaire-au-foyer"
+        },
+        {
+          "id": "d",
+          "text": "5 mm après F′₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "d_c = (f₂/f₁)(f₁ + f₂) = 0,10 × 55 = 5,5 cm après l'oculaire, soit 5 mm au-delà de F′₂, situé à 5,0 cm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une personne dont la vue de loin est normale garde ses lunettes de presbyte (+2,0 δ) et regarde une affiche au bout du couloir. Que voit-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Flou : l'image se forme devant la rétine"
+        },
+        {
+          "id": "b",
+          "text": "Flou : l'image se forme derrière la rétine",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Net : elle accommode pour compenser le verre",
+          "misconceptionTag": "phys.oeil.presbytie-prise-pour-hypermetropie"
+        },
+        {
+          "id": "d",
+          "text": "Net : ces verres n'agissent que de près",
+          "misconceptionTag": "phys.oeil.presbytie-prise-pour-hypermetropie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'ensemble œil au repos et verre convergent est trop convergent pour un objet éloigné. Accommoder ajouterait encore de la vergence.",
+      "difficulty": 2
+    }
+  ]
+}
