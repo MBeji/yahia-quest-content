@@ -52,12 +52,12 @@ $$ n HOOC–(CH₂)₄–COOH + n H₂N–(CH₂)₆–NH₂ → –[CO–(CH₂
 Cas limite : le nylon a un motif qui vient de deux molécules différentes. Son motif ne correspond à aucune des deux prise seule.
 :::
 
-::: verifie À toi : un produit en plus
-Une réaction enchaîne deux molécules différentes en une longue chaîne et dégage de l'ammoniac NH₃. De quel type de polymérisation s'agit-il ?
+::: verifie À toi : un seul produit
+Une réaction enchaîne des milliers de molécules CH₂=CHF et ne donne qu'un seul produit. De quel type de polymérisation s'agit-il ?
 
 ---
 
-C'est une polycondensation : les molécules sont différentes et une petite molécule, NH₃, est éliminée à chaque accrochage.
+C'est une polyaddition : les molécules sont identiques et insaturées, et rien n'est éliminé.
 :::
 
 ::: retenir
@@ -276,14 +276,14 @@ Qu'ont-ils donc de si pratique ?
 **Densité d'un matériau** — Comparaison de sa masse à celle du même volume d'eau. Un litre d'eau pèse 1 kg : un litre d'un matériau de densité d pèse d kg.
 :::
 
-| Propriété            | Ce que dit la mesure ou l'observation                                    |
-| -------------------- | ------------------------------------------------------------------------ |
-| légèreté             | densité de 0,9 à 1,8 (compact) ; environ 0,01 (expansé, plein de gaz)    |
-| optique              | plusieurs sont transparents ; certains, comme le PMMA, plus que le verre |
-| imperméabilité       | ils retiennent les liquides et les gaz : canalisations, récipients       |
-| stabilité thermique  | faible en général ; le PTFE (Téflon) fait exception                      |
-| propriété électrique | isolants : revêtement des câbles                                         |
-| résistance aux chocs | variable : PS, PMMA et PVC sont fragiles                                 |
+| Propriété            | Ce que dit la mesure ou l'observation                                                 |
+| -------------------- | ------------------------------------------------------------------------------------- |
+| légèreté             | densité le plus souvent de 0,9 à 1,8 (compact) ; environ 0,01 (expansé, plein de gaz) |
+| optique              | plusieurs sont transparents ; certains, comme le PMMA, plus que le verre              |
+| imperméabilité       | ils retiennent bien les liquides et, en général, les gaz : canalisations, récipients  |
+| stabilité thermique  | faible en général ; le PTFE (Téflon) fait exception                                   |
+| propriété électrique | isolants : revêtement des câbles                                                      |
+| résistance aux chocs | variable : PS, PMMA et PVC sont fragiles                                              |
 
 ::: exemple Un panneau en polystyrène expansé
 Un panneau d'isolation occupe 20 L et sa densité est 0,01.
@@ -329,7 +329,7 @@ Sous quelle forme le sucre s'y cache-t-il ?
 1. On dépose une goutte d'eau iodée sur une pomme de terre coupée.
 2. La goutte prend une teinte bleu foncé.
 3. Cette teinte révèle la présence d'amidon.
-4. Dans la bouche, l'enzyme amylase de la salive transforme l'amidon en glucose, assimilé par le corps.
+4. Dans la bouche, l'enzyme amylase de la salive commence à découper l'amidon. La digestion s'achève plus loin et donne du glucose, assimilé par le corps.
 
 :::
 
