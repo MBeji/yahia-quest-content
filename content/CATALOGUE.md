@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**121 subjects · 1221 chapters · 6502 exercises · 6 themes · 0 stub(s)**
+**121 subjects · 1230 chapters · 6572 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -79,7 +79,7 @@
 | `svt-3eme-sec-sciences-exp` | Sciences de la Vie et de la Terre | 3eme-sec-sciences-exp | fr | 17 | 68 | 17 |
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |
-| `physique-3eme-sec-techniques` | Physique | 3eme-sec-techniques | fr | 3 | 12 | 3 |
+| `physique-3eme-sec-techniques` | Physique | 3eme-sec-techniques | fr | 6 | 24 | 6 |
 | `chimie-3eme-sec-techniques` | Chimie | 3eme-sec-techniques | fr | 9 | 36 | 9 |
 | `arabic-4eme` | اللغة العربية | 4eme-base | ar | 8 | 40 | 8 |
 | `math-4eme` | الرياضيات | 4eme-base | ar | 18 | 106 | 18 |
@@ -121,7 +121,7 @@
 | `informatique-bac-info` | Informatique | bac-info | fr | 10 | 40 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
-| `math-bac-math` | Mathématiques | bac-math | fr | 19 | 245 | 19 |
+| `math-bac-math` | Mathématiques | bac-math | fr | 19 | 279 | 19 |
 | `physique-bac-math` | Physique | bac-math | fr | 11 | 44 | 11 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |

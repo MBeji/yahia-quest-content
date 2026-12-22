@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : équation (z − 1)ⁿ = zⁿ — images des solutions, construction et somme des affixes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "On travaille dans un repère orthonormé direct (O, u⃗, v⃗) du plan ; A est le point d'affixe 1. Soit n ≥ 2 un entier et (E_n) l'équation, dans ℂ :\n(z − 1)ⁿ = zⁿ\nEn comparant les modules des deux membres, sur quel ensemble se trouvent les points images des solutions de (E_n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle trigonométrique"
+        },
+        {
+          "id": "b",
+          "text": "La droite d'équation x = −1/2"
+        },
+        {
+          "id": "c",
+          "text": "La droite d'équation x = 1/2"
+        },
+        {
+          "id": "d",
+          "text": "La droite d'équation y = 1/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si z est solution, |z − 1|ⁿ = |z|ⁿ. Deux réels positifs dont les puissances n-ièmes sont égales sont égaux, donc |z − 1| = |z|, soit MA = MO : le point image M est sur la médiatrice du segment [OA], la droite d'équation x = 1/2 ✓. Pièges courants : conclure |z| = 1, alors que rien n'impose la valeur commune des modules ; lire |z − 1| comme la distance au point d'affixe −1 (on obtient la droite x = −1/2) ; ou échanger abscisse et ordonnée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit n ≥ 2 un entier et (E_n) l'équation, dans ℂ :\n(z − 1)ⁿ = zⁿ\nLe nombre 0 n'est pas solution, donc (E_n) équivaut à ((z − 1)/z)ⁿ = 1, c'est-à-dire à (z − 1)/z = e^(i2kπ/n) avec k ∈ {0 ; 1 ; … ; n − 1}. Pour quelles valeurs de k l'équation (z − 1)/z = e^(i2kπ/n) admet-elle une solution z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour k ∈ {0 ; 1 ; … ; n − 1}"
+        },
+        {
+          "id": "b",
+          "text": "Pour k ∈ {1 ; 2 ; … ; n − 1}"
+        },
+        {
+          "id": "c",
+          "text": "Pour k ∈ {1 ; 2 ; … ; n − 1}, sauf k = n/2 lorsque n est pair"
+        },
+        {
+          "id": "d",
+          "text": "Pour k = 0 seulement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(z − 1)/z = 1 − 1/z ne vaut jamais 1, donc k = 0 est exclu. Pour k ∈ {1 ; … ; n − 1}, ω = e^(i2kπ/n) est différent de 1, et z − 1 = ωz s'écrit z(1 − ω) = 1 : cette équation a une solution et une seule ✓. L'équation (E_n) a donc n − 1 solutions distinctes. Pièges courants : garder k = 0 ; croire que k = n/2, pour n pair, pose problème — il donne ω = −1, qui est différent de 1, et la division par 1 − ω = 2 est permise ; ou ne garder que la racine réelle 1 de l'unité, comme on le ferait dans ℝ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (E₃) l'équation, dans ℂ :\n(z − 1)³ = z³\nQuel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{1/2 + i√3/2 ; 1/2 − i√3/2}"
+        },
+        {
+          "id": "b",
+          "text": "{−1/2 + i√3/2 ; −1/2 − i√3/2}"
+        },
+        {
+          "id": "c",
+          "text": "{−1/2 + i√3/6 ; −1/2 − i√3/6}"
+        },
+        {
+          "id": "d",
+          "text": "{1/2 + i√3/6 ; 1/2 − i√3/6}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0 n'est pas solution, et (E₃) ⟺ ((z − 1)/z)³ = 1 ⟺ (z − 1)/z = j ou (z − 1)/z = j², avec j = e^(i2π/3), la valeur 1 étant impossible. De z − 1 = jz on tire z = 1/(1 − j). Or 1 − j = 3/2 − i√3/2, de module au carré 9/4 + 3/4 = 3, donc z = (3/2 + i√3/2)/3 = 1/2 + i√3/6. Avec j² = j̄ on obtient le conjugué : l'ensemble est {1/2 + i√3/6 ; 1/2 − i√3/6} ✓. Contrôle par développement : (z − 1)³ = z³ ⟺ −3z² + 3z − 1 = 0 ⟺ 3z² − 3z + 1 = 0, de discriminant 9 − 12 = −3 et de solutions (3 ± i√3)/6. Pièges courants : écrire z − 1 = j au lieu de z − 1 = jz (on trouve 1 + j = 1/2 + i√3/2) ; confondre z avec le quotient (z − 1)/z et répondre j et j², soit −1/2 ± i√3/2 ; ou se tromper de signe en isolant z (z = 1/(j − 1), d'où les opposés).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit n ≥ 2 et k ∈ {1 ; … ; n − 1}. La solution de (z − 1)/z = e^(i2kπ/n) est z_k = 1/(1 − e^(i2kπ/n)). En utilisant 1 − e^(iα) = −2i sin(α/2) e^(iα/2), quelle est la partie imaginaire de z_k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−cos(kπ/n)/(2 sin(kπ/n))"
+        },
+        {
+          "id": "b",
+          "text": "cos(2kπ/n)/(2 sin(2kπ/n))"
+        },
+        {
+          "id": "c",
+          "text": "cos(kπ/n)/(2 sin(kπ/n))"
+        },
+        {
+          "id": "d",
+          "text": "−cos(2kπ/n)/(2 sin(2kπ/n))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec α = 2kπ/n, α/2 = kπ/n et z_k = 1/(−2i sin(kπ/n) e^(ikπ/n)) = i e^(−ikπ/n) divisé par 2 sin(kπ/n), car 1/(−i) = i. Or i e^(−ikπ/n) = i(cos(kπ/n) − i sin(kπ/n)) = sin(kπ/n) + i cos(kπ/n). Donc z_k = 1/2 + i cos(kπ/n)/(2 sin(kπ/n)), de partie imaginaire cos(kπ/n)/(2 sin(kπ/n)) ✓, bien définie puisque 0 < kπ/n < π. Contrôle pour n = 4 et k = 1 : z₁ = 1/(1 − i) = (1 + i)/2, de partie imaginaire 1/2 = cos(π/4)/(2 sin(π/4)). Pièges courants : écrire 1/(−i) = −i, ce qui change le signe ; ou oublier de prendre la moitié de l'angle et garder 2kπ/n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit n ≥ 3 et, pour k ∈ {1 ; … ; n − 1}, M_k le point d'affixe z_k = 1/(1 − e^(i2kπ/n)). On rappelle que 1 − e^(iα) = −2i sin(α/2) e^(iα/2). Pour tout k, par quel point du cercle trigonométrique passe la droite (OM_k) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point d'affixe e^(i(π − kπ/n))"
+        },
+        {
+          "id": "b",
+          "text": "Le point d'affixe e^(i(π/2 − kπ/n))"
+        },
+        {
+          "id": "c",
+          "text": "Le point d'affixe e^(i(π/2 − 2kπ/n))"
+        },
+        {
+          "id": "d",
+          "text": "Le point d'affixe e^(−i(π/2 + 2kπ/n))"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z_k = 1/(−2i sin(kπ/n) e^(ikπ/n)) = i e^(−ikπ/n) multiplié par 1/(2 sin(kπ/n)), facteur strictement positif puisque 0 < kπ/n < π. Comme i = e^(iπ/2), z_k est le produit d'un réel strictement positif par e^(i(π/2 − kπ/n)) : un argument de z_k est π/2 − kπ/n, donc M_k est sur la demi-droite d'origine O passant par le point d'affixe e^(i(π/2 − kπ/n)) ✓. Pour construire M_k, on trace cette demi-droite et on la coupe par la droite qui porte toutes les solutions. Pièges courants : prendre π pour argument de i (on trouve π − kπ/n) ; oublier de diviser l'angle 2kπ/n par 2 ; ou, en plus, changer le signe de tout l'argument, comme si l'on prenait l'argument de 1 − e^(i2kπ/n) au lieu de celui de son inverse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit n ≥ 2 un entier, A le point d'affixe 1 et, pour k ∈ {1 ; … ; n − 1}, M_k le point d'affixe z_k, solution de l'équation :\n(z_k − 1)/z_k = e^(i2kπ/n)\nQuelle est une mesure de l'angle orienté (M_kO⃗, M_kA⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "kπ/n"
+        },
+        {
+          "id": "b",
+          "text": "2kπ/n"
+        },
+        {
+          "id": "c",
+          "text": "−2kπ/n"
+        },
+        {
+          "id": "d",
+          "text": "−kπ/n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D'après le théorème des angles orientés, (M_kO⃗, M_kA⃗) ≡ arg((z_A − z_k)/(z_O − z_k)) [2π]. Or (1 − z_k)/(0 − z_k) = (z_k − 1)/z_k = e^(i2kπ/n), d'argument 2kπ/n ✓ : chaque point M_k voit le segment [OA] sous l'angle 2kπ/n. Contrôle pour n = 4 et k = 1 : z₁ = 1/(1 − i) = (1 + i)/2, et (z₁ − 1)/z₁ = ((−1 + i)/2)/((1 + i)/2) = (−1 + i)/(1 + i) = i, d'argument π/2 = 2π/4. Pièges courants : écrire le quotient dans l'autre sens, z_k/(z_k − 1), ce qui mesure (M_kA⃗, M_kO⃗) et donne −2kπ/n ; ou prendre la moitié de l'angle, réflexe venu de la factorisation 1 − e^(iα) = −2i sin(α/2) e^(iα/2), ce qui donne kπ/n — et −kπ/n si l'on inverse aussi le quotient.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (E₈) l'équation, dans ℂ :\n(z − 1)⁸ = z⁸\nQuelle est la somme S des affixes de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "7/2"
+        },
+        {
+          "id": "d",
+          "text": "9/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les sept solutions z_k = 1/(1 − ωᵏ), avec ω = e^(iπ/4) et k ∈ {1 ; … ; 7}, ont toutes pour partie réelle 1/2 (elles vérifient |z_k − 1| = |z_k|), et z₈₋ₖ est le conjugué de z_k. Les paires (z₁, z₇), (z₂, z₆) et (z₃, z₅) ont chacune pour somme 1. Mais 8 est pair : il reste le terme du milieu, k = 4, pour lequel ω⁴ = −1 et z₄ = 1/2, son propre conjugué. Donc S = 3 + 1/2 = 7/2 ✓. Pièges courants : oublier le terme du milieu quand n est pair (on trouve 3) ; compter neuf valeurs de k, de 0 à 8, chacune de partie réelle 1/2 (on trouve 9/2) ; ou confondre avec la somme des racines huitièmes de l'unité, qui est nulle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier n ≥ 2, on considère l'équation (E_n), dans ℂ :\n(z − 1)ⁿ = zⁿ\nPour quel entier n la somme des affixes de toutes les solutions de (E_n) vaut-elle 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les solutions de (E_n) sont les z_k = 1/(1 − e^(i2kπ/n)), k ∈ {1 ; … ; n − 1} : il y en a n − 1. Elles vérifient |z_k − 1| = |z_k|, donc Re(z_k) = 1/2, et la solution d'indice n − k est la conjuguée de celle d'indice k. Pour n = 21 : vingt solutions, groupées en dix paires de conjuguées, chacune de somme 2 × 1/2 = 1, d'où une somme 10 ✓. Contrôle des voisins : pour n = 22, vingt et une solutions, soit dix paires et le terme du milieu z₁₁ = 1/2, somme 21/2 ; pour n = 20, neuf paires et le terme du milieu, somme 19/2 ; pour n = 19, neuf paires, somme 9. Pièges courants : oublier le terme du milieu pour un n pair (on croit que n = 22 donne 10) ; compter n solutions au lieu de n − 1 (on croit que n = 20 donne 10) ; ou compter n + 1 valeurs de k, de 0 à n (on croit que n = 19 donne 10).",
+      "difficulty": 3
+    }
+  ]
+}
