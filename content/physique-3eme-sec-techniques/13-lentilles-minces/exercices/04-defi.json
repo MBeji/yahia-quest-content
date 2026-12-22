@@ -1,0 +1,110 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Exploiter figures, graphes et mesures",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une lentille convergente a OF' = 12 cm. Un rayon montant, de pente 0,15 (il s'élève de 0,15 cm par cm parcouru le long de l'axe), atteint la lentille en I, à 4,5 cm au-dessus de l'axe. À quelle distance de O le rayon émergent coupe-t-il l'axe ? Réponds en cm.\n<svg viewBox=\"0 0 340 190\"><title>Un rayon montant coupe l'axe avant la lentille et arrive en I ; le plan focal image est tracé en pointillés</title><line x1=\"3\" y1=\"120\" x2=\"332\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><polygon points=\"150,34 144.5,44 155.5,44\" fill=\"#0f172a\"/><polygon points=\"150,206 144.5,196 155.5,196\" fill=\"#0f172a\"/><line x1=\"234\" y1=\"148\" x2=\"234\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"2 3\"/><line x1=\"10\" y1=\"99\" x2=\"150\" y2=\"57\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><polygon points=\"83.4,77 77.7,82.4 75.6,75.7\" fill=\"#1d4ed8\"/><circle cx=\"234\" cy=\"120\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"227\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F'</text><circle cx=\"66\" cy=\"120\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"66\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"159\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"150\" cy=\"57\" r=\"2.8\" fill=\"#0f172a\"/><text x=\"141\" y=\"53\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">I</text><text x=\"264\" y=\"30\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">plan focal image</text></svg>",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.3,
+        "unit": "cm"
+      },
+      "explanation": "La parallèle par O coupe le plan focal image à la hauteur 12 × 0,15 = 1,8 cm : c'est F'1. L'émergent descend de 4,5 à 1,8 cm sur 12 cm, soit 0,225 cm par cm ; il coupe l'axe à 4,5 / 0,225 = 20 cm. Contrôle : l'incident coupait l'axe à OA = −30 cm, et 1/20 + 1/30 = 1/12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un rétroprojecteur donne d'un schéma large de 20 cm une image nette large de 1,20 m sur un écran à 2,10 m de la lentille de tête. On recule l'ensemble : l'écran est à 3,30 m de la lentille et on refait la mise au point. Quelle est la nouvelle largeur de l'image ? Réponds en mètres, au dixième.",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05,
+        "unit": "m"
+      },
+      "explanation": "Au départ γ = −120/20 = −6,0 et OA' = f (1 − γ), donc f = 210 / 7,0 = 30 cm. À 330 cm : γ = 1 − 330/30 = −10, largeur 10 × 20 = 200 cm, soit 2 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une lentille convergente a f = 18 cm. Range les images des positions d'objet suivantes selon la valeur algébrique de OA', de la plus petite à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "OA = −90 cm"
+        },
+        {
+          "id": "b",
+          "text": "OA = −6,0 cm"
+        },
+        {
+          "id": "c",
+          "text": "OA = −27 cm"
+        },
+        {
+          "id": "d",
+          "text": "OA = +18 cm"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "OA' vaut −9,0 cm pour −6,0 cm (virtuelle), +9,0 cm pour l'objet virtuel à +18 cm, +22,5 cm pour −90 cm et +54 cm pour −27 cm, juste au-delà de F.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour estimer l'épaisseur d'un cheveu, on le projette avec une lentille convergente de f = 20 mm sur un écran à 2,50 m d'elle. Sur l'écran net, le cheveu mesure 9,9 mm de large. Quelle est son épaisseur ? Réponds en µm, à l'unité.",
+      "answerKey": {
+        "value": 80,
+        "tolerance": 1,
+        "unit": "µm"
+      },
+      "explanation": "γ = 1 − OA' / f = 1 − 2500/20 = −124. L'épaisseur vaut 9,9 / 124 = 0,0798 mm, soit 80 µm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un objectif de f = 40 mm se règle seul entre 40 et 44 mm du capteur. On intercale une bague de 8,0 mm, qui s'ajoute à cette distance. Dans quelle plage de distances devant l'objectif un objet peut-il être vu net ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 17 cm à 24 cm"
+        },
+        {
+          "id": "b",
+          "text": "De 24 cm à 44 cm"
+        },
+        {
+          "id": "c",
+          "text": "De 44 cm à l'infini"
+        },
+        {
+          "id": "d",
+          "text": "De 17 cm à l'infini"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec la bague, OA' varie de 48 à 52 mm. 1 / |OA| = 1/40 − 1/OA' donne 240 mm pour 48 mm et 173 mm pour 52 mm, soit environ 17 cm à 24 cm. 44 cm à l'infini oublie la bague ; 24 à 44 cm prend 44 à 48 mm ; garder l'infini supposerait que OA' puisse encore valoir 40 mm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La droite ci-dessous a été tracée pour une lentille convergente. À quelle distance devant la lentille faut-il placer un objet pour obtenir une image réelle deux fois plus grande que lui ? Réponds en cm, au dixième.\n<svg viewBox=\"0 0 340 215\"><title>Droite de 1 sur OA prime en fonction de 1 sur OA, avec trois points de mesure</title><line x1=\"78\" y1=\"180\" x2=\"78\" y2=\"44\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"78\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0,08</text><line x1=\"126\" y1=\"180\" x2=\"126\" y2=\"44\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"126\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0,06</text><line x1=\"174\" y1=\"180\" x2=\"174\" y2=\"44\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"174\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0,04</text><line x1=\"222\" y1=\"180\" x2=\"222\" y2=\"44\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"222\" y=\"195\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0,02</text><line x1=\"78\" y1=\"146\" x2=\"270\" y2=\"146\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"276\" y=\"150\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,02</text><line x1=\"78\" y1=\"112\" x2=\"270\" y2=\"112\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"276\" y=\"116\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,04</text><line x1=\"78\" y1=\"78\" x2=\"270\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"276\" y=\"82\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,06</text><line x1=\"78\" y1=\"44\" x2=\"270\" y2=\"44\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"276\" y=\"48\" text-anchor=\"start\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">0,08</text><line x1=\"72\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"270\" y1=\"184\" x2=\"270\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"152.8\" x2=\"270\" y2=\"44\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/><circle cx=\"126\" cy=\"146\" r=\"3.4\" fill=\"#b91c1c\"/><circle cx=\"174\" cy=\"112\" r=\"3.4\" fill=\"#b91c1c\"/><circle cx=\"222\" cy=\"78\" r=\"3.4\" fill=\"#b91c1c\"/><text x=\"175\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/OA (cm⁻¹)</text><text x=\"274\" y=\"29\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/OA' (cm⁻¹)</text></svg>",
+      "answerKey": {
+        "value": 18.8,
+        "tolerance": 0.2,
+        "unit": "cm"
+      },
+      "explanation": "La droite coupe l'axe des ordonnées en 1 / f = 0,080 cm⁻¹, donc f = 12,5 cm. Image réelle deux fois plus grande : γ = −2 et OA' = −2 OA. Alors 1 / (−2 OA) − 1 / OA = −3 / (2 OA) = 1 / f, d'où |OA| = 1,5 f ≈ 18,8 cm.",
+      "difficulty": 3
+    }
+  ]
+}

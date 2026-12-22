@@ -1,0 +1,165 @@
+{
+  "title": "⭐⭐ Révision : Instruments, mesures et cas particuliers",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque situation à la place de l'objet devant la lentille (ou derrière elle).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Loupe tenue devant une fiche"
+        },
+        {
+          "id": "l2",
+          "text": "Projecteur de diapositives"
+        },
+        {
+          "id": "l3",
+          "text": "Objectif photo visant une tour lointaine"
+        },
+        {
+          "id": "l4",
+          "text": "Seconde lentille interposée avant une image réelle"
+        },
+        {
+          "id": "r1",
+          "text": "Objet virtuel, derrière la lentille"
+        },
+        {
+          "id": "r2",
+          "text": "Objet réel bien au-delà de 2f"
+        },
+        {
+          "id": "r3",
+          "text": "Objet réel entre F et la lentille"
+        },
+        {
+          "id": "r4",
+          "text": "Objet réel entre F et le point situé à 2f"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Loupe : d < f pour une image virtuelle agrandie. Projecteur : f < d < 2f pour une image réelle agrandie. Photo d'un sujet lointain : d très supérieur à 2f, image réduite. Une image réelle interceptée devient un objet virtuel.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un élève relève OA et OA' avec une même lentille convergente (en cm) : (−30 ; 60), (−40 ; 40), (−60 ; 33), (−100 ; 25). Quelle mesure faut-il refaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La mesure (−30 ; 60)"
+        },
+        {
+          "id": "b",
+          "text": "La mesure (−40 ; 40)"
+        },
+        {
+          "id": "c",
+          "text": "La mesure (−60 ; 33)"
+        },
+        {
+          "id": "d",
+          "text": "La mesure (−100 ; 25)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 / OA' − 1 / OA doit être constant. Trois mesures donnent 0,050 cm⁻¹ (f = 20 cm) : la première, la deuxième et la quatrième. Celle à OA = −60 cm donne 1/33 + 1/60 = 0,047 cm⁻¹ : on attendait OA' = 30 cm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un travail pratique, la droite 1 / OA' = f(1 / OA), prolongée, coupe l'axe des abscisses au point 1 / OA = −0,125 cm⁻¹. Quelle est la vergence de la lentille ? Réponds en δ, au dixième.",
+      "answerKey": {
+        "value": 12.5,
+        "tolerance": 0.1,
+        "unit": "δ"
+      },
+      "explanation": "Sur cet axe 1 / OA' = 0, donc 0 = 1 / OA + 1 / f, soit 1 / OA = −1 / f. Ainsi 1 / f = 0,125 cm⁻¹ = 12,5 m⁻¹ : C = +12,5 δ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un bijoutier règle sa loupe de +10 δ pour voir une pierre sans accommoder. Il la remplace par une loupe de +20 δ, réglée de la même façon. Où doit être la pierre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 20 cm de la loupe",
+          "misconceptionTag": "phys.lent.focale-mal-deduite"
+        },
+        {
+          "id": "b",
+          "text": "À 10 cm de la loupe"
+        },
+        {
+          "id": "c",
+          "text": "À 5,0 cm de la loupe"
+        },
+        {
+          "id": "d",
+          "text": "À 2,5 cm de la loupe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sans accommoder, la pierre est dans le plan focal objet : d = f = 1 / C = 1/20 m = 5,0 cm. Avec la première loupe c'était 10 cm. 20 cm lit C comme une longueur ; 2,5 cm divise deux fois.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec une loupe de f = 5,0 cm, un élève voit d'abord une gravure à l'infini, puis rapproche la loupe de la gravure jusqu'à ce que l'image virtuelle soit à 25 cm devant la loupe. De combien a-t-il rapproché la loupe de la gravure ? Réponds en mm, au dixième.",
+      "answerKey": {
+        "value": 8.3,
+        "tolerance": 0.1,
+        "unit": "mm"
+      },
+      "explanation": "Image à l'infini : d = f = 50 mm. Image virtuelle : OA' = −25 cm, 1 / OA = 1 / OA' − 1 / OF' = −1/25 − 1/5 = −6/25, d = 4,17 cm = 41,7 mm. Déplacement : 50 − 41,7 = 8,3 mm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une lentille convergente donne sur un écran l'image nette d'une bougie. On cache avec un carton la moitié inférieure de la lentille. Que voit-on sur l'écran ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La moitié supérieure de la flamme, aussi lumineuse"
+        },
+        {
+          "id": "b",
+          "text": "La flamme entière, moins lumineuse"
+        },
+        {
+          "id": "c",
+          "text": "La moitié inférieure de la flamme, aussi lumineuse"
+        },
+        {
+          "id": "d",
+          "text": "Plus aucune image, à la même place"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque point de la flamme envoie des rayons sur toute la surface de la lentille : la moitié restée libre suffit à les faire converger au même endroit. L'image reste entière, avec moins de lumière.",
+      "difficulty": 2
+    }
+  ]
+}

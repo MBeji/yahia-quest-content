@@ -1,0 +1,126 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Mettre au point et agrandir",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un appareil photo a un objectif assimilé à une lentille convergente de f = 80 mm. On vise d'abord un paysage très lointain, puis un portrait à 2,0 m de l'objectif. De quelle longueur faut-il éloigner l'objectif du capteur ? Réponds en mm, au dixième.",
+      "answerKey": {
+        "value": 3.3,
+        "tolerance": 0.1,
+        "unit": "mm"
+      },
+      "explanation": "Paysage : OA' = f = 80 mm. Portrait : 1 / OA' = 1/80 − 1/2000 = 0,012 mm⁻¹, donc OA' = 83,3 mm. L'objectif recule de 3,3 mm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Objectif de f = 50 mm : sans accessoire, sa distance à la pellicule se règle de 50 à 55 mm. Des bagues de 5, 10 et 20 mm, vissées entre boîtier et objectif, s'ajoutent à cette distance. Pour obtenir γ = −0,32 sur la pellicule, que faut-il monter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bague de 10 mm seule"
+        },
+        {
+          "id": "b",
+          "text": "La bague de 20 mm seule"
+        },
+        {
+          "id": "c",
+          "text": "Les bagues de 5 et 10 mm"
+        },
+        {
+          "id": "d",
+          "text": "Les bagues de 5 et 20 mm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "γ = OA' / OA et la conjugaison donnent OA' = f (1 − γ) = 50 × 1,32 = 66 mm. Il faut une bague d entre 66 − 55 = 11 mm et 66 − 50 = 16 mm : 5 + 10 = 15 mm. Avec 10 mm on plafonne à 65 mm ; 20 mm ou 25 mm imposent au moins 70 mm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L1 (convergente, f = 20 cm) reçoit la lumière d'un objet AB de 2,0 cm placé 30 cm devant elle. L2 (convergente, f = 30 cm) est placée 40 cm après L1, sur le même axe. Quelle est la hauteur algébrique de l'image finale A2B2 ? Réponds en cm, au dixième, signe compris.",
+      "answerKey": {
+        "value": -2.4,
+        "tolerance": 0.05,
+        "unit": "cm"
+      },
+      "explanation": "L1 : 1 / O1A1 = 1/20 − 1/30, O1A1 = +60 cm et γ1 = −2,0. Pour L2, A1 est à 20 cm derrière elle : objet virtuel, O2A1 = +20 cm, d'où 1 / O2A2 = 1/30 + 1/20 et O2A2 = +12 cm, γ2 = 0,60. A2B2 = γ1 × γ2 × AB = −2,0 × 0,60 × 2,0 = −2,4 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un projecteur a un objectif de f = 100 mm. On veut qu'une diapositive de 24 mm de haut donne une image de 1,20 m de haut, renversée par rapport à elle. À quelle distance de l'objectif faut-il placer l'écran ? Réponds en mètres, au centième.",
+      "answerKey": {
+        "value": 5.1,
+        "tolerance": 0.02,
+        "unit": "m"
+      },
+      "explanation": "γ = −1200 / 24 = −50. Avec OA = OA' / γ dans la conjugaison : OA' = f (1 − γ) = 100 × 51 = 5100 mm, soit 5,10 m, c'est-à-dire 5,1 m.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au rétroprojecteur, on éloigne l'écran : l'image devient floue. On modélise la tête par une lentille convergente entre le document et l'écran. Comment retrouver la netteté, et qu'arrive-t-il à la taille de l'image ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Éloigner la lentille du document ; l'image grandit"
+        },
+        {
+          "id": "b",
+          "text": "Rapprocher la lentille du document ; l'image grandit"
+        },
+        {
+          "id": "c",
+          "text": "Éloigner la lentille du document ; l'image rétrécit"
+        },
+        {
+          "id": "d",
+          "text": "Rapprocher la lentille du document ; l'image rétrécit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "OA' doit augmenter, donc 1 / OA' diminue : d'après 1 / |OA| = 1 / f − 1 / OA', la distance au document doit diminuer (vers f). Le grandissement |γ| = OA' / f − 1 augmente avec OA'.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Des rayons convergent vers un point A situé 30 cm derrière une lentille convergente de f = 15 cm, placée sur leur trajet ; un objet frontal est ainsi repéré en A. Coche les affirmations exactes sur son image.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle se forme à 10 cm après la lentille"
+        },
+        {
+          "id": "b",
+          "text": "Elle est trois fois plus petite que l'objet"
+        },
+        {
+          "id": "c",
+          "text": "On peut la recueillir sur un écran"
+        },
+        {
+          "id": "d",
+          "text": "Elle est renversée par rapport à l'objet"
+        },
+        {
+          "id": "e",
+          "text": "Elle se forme entre 15 cm et 30 cm après la lentille"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "OA = +30 cm : 1 / OA' = 1/15 + 1/30 = 1/10, OA' = +10 cm, γ = 10/30 = +1/3. L'image est réelle (écran), droite et réduite ; elle est entre O et F', pas au-delà de F'.",
+      "difficulty": 3
+    }
+  ]
+}

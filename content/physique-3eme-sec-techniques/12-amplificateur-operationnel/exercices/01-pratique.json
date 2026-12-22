@@ -78,28 +78,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un comparateur à AO idéal reçoit la tension d'un capteur sur E⁻ et un seuil de 2,0 V sur E⁺. Une alarme sonne quand sa sortie vaut +V_sat. Pour quelles tensions du capteur sonne-t-elle ?",
+      "prompt": "Une même tension u est appliquée sur E⁺ d'un premier comparateur, dont E⁻ est à 2,0 V, et sur E⁻ d'un second, dont E⁺ est à 5,0 V. Pour quelles tensions u les deux sorties valent-elles +V_sat ?",
       "options": [
         {
           "id": "a",
-          "text": "Supérieures à 2,0 V",
-          "misconceptionTag": "phys.ao.epsilon-ordre-inverse"
+          "text": "Inférieures à 2,0 V",
+          "misconceptionTag": "phys.ao.difference-entrees-inversee"
         },
         {
           "id": "b",
-          "text": "Inférieures à 2,0 V"
+          "text": "Entre 2,0 et 5,0 V"
         },
         {
           "id": "c",
-          "text": "Égales à 2,0 V seulement"
+          "text": "Supérieures à 5,0 V",
+          "misconceptionTag": "phys.ao.comparateur-regle-inversee"
         },
         {
           "id": "d",
-          "text": "Comprises entre −2,0 et 2,0 V"
+          "text": "Aucune ne convient",
+          "misconceptionTag": "phys.ao.comparateur-regle-inversee"
         }
       ],
       "correctOption": "b",
-      "explanation": "La sortie vaut +V_sat quand ε = v_E⁺ − v_E⁻ > 0, soit quand le seuil dépasse le capteur : la tension du capteur est inférieure à 2,0 V. « Supérieures » vient d'un ε calculé dans l'ordre inverse ; à l'égalité, la sortie bascule.",
+      "explanation": "Premier comparateur : ε = u − 2,0 > 0, donc u > 2,0 V. Second : ε = 5,0 − u > 0, donc u < 5,0 V. Il faut les deux à la fois. « Inférieures à 2,0 V » inverse ε dans le premier, « supérieures à 5,0 V » dans le second ; inverser les deux donnerait u < 2,0 V et u > 5,0 V, ce qui est impossible.",
       "difficulty": 2
     },
     {
@@ -108,37 +110,38 @@
         {
           "id": "a",
           "text": "Il est nul, comme les courants i⁺ et i⁻",
-          "misconceptionTag": "phys.ao.courant-entree-nul-mal-applique"
+          "misconceptionTag": "phys.ao.entrees-sortie-courants-confondus"
         },
         {
           "id": "b",
-          "text": "Il est toujours égal à la somme i⁺ + i⁻"
+          "text": "Il est fixé par l'AO, pas par la charge"
         },
         {
           "id": "c",
-          "text": "Il sort toujours de S, jamais l'inverse"
+          "text": "Il sort toujours par S"
         },
         {
           "id": "d",
-          "text": "Il peut être non nul, entrant ou sortant"
+          "text": "Il peut sortir par S ou y entrer"
         }
       ],
       "correctOption": "d",
-      "explanation": "Seuls les courants d'entrée sont nuls. La sortie débite ou absorbe le courant demandé par la charge, grâce à l'alimentation ; on a i_s ≠ i⁺ + i⁻, et son sens dépend du signe de la tension de sortie.",
+      "explanation": "Seuls les courants d'entrée sont nuls. La sortie débite ou absorbe le courant que demande la charge, grâce à l'alimentation. Son sens dépend du signe de la tension de sortie, et sa valeur dépend de la charge.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "En régime linéaire, on relève ε = 30 µV pour une sortie v_S = 6,0 V. Calcule le coefficient d'amplification différentielle A_d (nombre sans unité).",
+      "prompt": "Un AO de coefficient A_d = 200 000 fonctionne en régime linéaire. On relève v_S = −8,0 V et v_E⁻ = +15 µV. Calcule v_E⁺, en microvolts (avec son signe), à l'unité.",
       "answerKey": {
-        "value": 200000,
-        "tolerance": 1000
+        "value": -25,
+        "tolerance": 0.5,
+        "unit": "µV"
       },
-      "explanation": "A_d = v_S / ε = 6,0 / 30·10⁻⁶ = 200000. Il faut convertir les microvolts en volts avant de diviser.",
-      "difficulty": 1
+      "explanation": "ε = v_S / A_d = −8,0 / 200000 = −40 µV. Comme ε = v_E⁺ − v_E⁻, on a v_E⁺ = −40 + 15 = −25 µV. Prendre ε = v_E⁻ − v_E⁺ donnerait +55 µV.",
+      "difficulty": 2
     },
     {
-      "prompt": "Un montage non inverseur à AO idéal (R₁ = 1,0 kΩ, R₂ = 4,0 kΩ) reçoit u_e = 0,80 V et ne sature pas. Que vaut le potentiel de l'entrée E⁻ ?",
+      "prompt": "Un montage non inverseur à AO idéal (R₁ = 1,0 kΩ, R₂ = 4,0 kΩ) reçoit u_e = 1,2 V et ne sature pas. Que vaut le potentiel de l'entrée E⁻ ?",
       "options": [
         {
           "id": "a",
@@ -147,19 +150,19 @@
         },
         {
           "id": "b",
-          "text": "0,80 V"
+          "text": "1,2 V"
         },
         {
           "id": "c",
-          "text": "3,2 V"
+          "text": "4,8 V"
         },
         {
           "id": "d",
-          "text": "4,0 V"
+          "text": "6,0 V"
         }
       ],
       "correctOption": "b",
-      "explanation": "ε = 0 : v_E⁻ = v_E⁺ = u_e = 0,80 V. La valeur 0 V n'est vraie que si E⁺ est à la masse. 4,0 V est la tension de sortie, et 3,2 V la tension aux bornes de R₂.",
+      "explanation": "ε = 0 : v_E⁻ = v_E⁺ = u_e = 1,2 V. La valeur 0 V n'est vraie que si E⁺ est à la masse. 6,0 V est la tension de sortie, et 4,8 V la tension aux bornes de R₂.",
       "difficulty": 2
     },
     {
@@ -198,7 +201,7 @@
         {
           "id": "b",
           "text": "−15 V",
-          "misconceptionTag": "phys.ao.inverseur-non-inverseur-confondus"
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
         },
         {
           "id": "c",

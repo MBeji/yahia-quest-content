@@ -7,28 +7,28 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Un montage non inverseur doit amplifier 8 fois un signal, avec R₁ = 1,5 kΩ entre E⁻ et la masse. Quelle résistance R₂ faut-il placer entre la sortie et E⁻ ?",
+      "prompt": "Un montage non inverseur a une amplification de 3,0. On garde R₁ et on veut une amplification de 5,0. Par combien faut-il multiplier R₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "0,21 kΩ"
+          "text": "Par 1,7",
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
         },
         {
           "id": "b",
-          "text": "10,5 kΩ"
+          "text": "Par 2,0"
         },
         {
           "id": "c",
-          "text": "12 kΩ",
-          "misconceptionTag": "phys.ao.inverseur-non-inverseur-confondus"
+          "text": "Par 2,5"
         },
         {
           "id": "d",
-          "text": "13,5 kΩ"
+          "text": "Par 4,0"
         }
       ],
       "correctOption": "b",
-      "explanation": "1 + R₂/R₁ = 8 donne R₂ = 7 × 1,5 = 10,5 kΩ. 12 kΩ applique la formule de l'inverseur (R₂ = 8 R₁). 13,5 kΩ ajoute 1 au lieu de le retrancher (9 R₁). 0,21 kΩ inverse le rapport (R₁/7).",
+      "explanation": "1 + R₂/R₁ = 3 donne R₂ = 2 R₁ ; pour 5, il faut R₂ = 4 R₁ : R₂ est multipliée par 2,0. 1,7 = 5/3 oublie le 1 ; 2,5 = 5/2 ne le retire que pour la première amplification ; 4,0 est le nouveau rapport R₂/R₁, pas le facteur demandé.",
       "difficulty": 2
     },
     {
@@ -52,7 +52,7 @@
         {
           "id": "b",
           "text": "R₁ = 5,0 kΩ ; R₂ = 55 kΩ",
-          "misconceptionTag": "phys.ao.inverseur-non-inverseur-confondus"
+          "misconceptionTag": "phys.ao.gain-inverseur-non-inverseur-confondus"
         },
         {
           "id": "c",
@@ -80,13 +80,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un diviseur (R₂ = 4,0 kΩ côté alimentation, R₁ = 4,0 kΩ côté masse, U_e = 12 V) alimente directement, sans suiveur, une charge branchée aux bornes de R₁. On mesure 4,0 V sur la charge. Quelle est la résistance de la charge, en kΩ, à 0,1 près ?",
+      "prompt": "Un diviseur (R₂ = 4,0 kΩ côté alimentation, R₁ = 4,0 kΩ côté masse, U_e = 12 V) alimente directement, sans suiveur, une charge branchée aux bornes de R₁. On mesure 3,0 V sur la charge. Quelle est la résistance de la charge, en kΩ, à 0,1 près ?",
       "answerKey": {
-        "value": 4.0,
-        "tolerance": 0.05,
+        "value": 2.0,
+        "tolerance": 0.1,
         "unit": "kΩ"
       },
-      "explanation": "R₁ // R_ch = R_p vérifie 4,0 = 12 × R_p / (R_p + 4,0), soit R_p = 2,0 kΩ. Puis 1/R_ch = 1/2,0 − 1/4,0 = 1/4,0 : R_ch = 4 kΩ. 2,0 kΩ n'est que la résistance équivalente.",
+      "explanation": "R₁ // R_ch = R_p vérifie 3,0 = 12 × R_p / (R_p + 4,0), soit R_p = 1,33 kΩ. Puis 1/R_ch = 1/1,33 − 1/4,0 = 0,50 : R_ch = 2 kΩ. 1,33 kΩ n'est que la résistance équivalente.",
       "difficulty": 3
     },
     {
