@@ -1,0 +1,113 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Enchaîner les champs",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau d'électrons, entré suivant l'axe, traverse deux paires de plaques de même longueur, soumises à des champs uniformes opposés de même valeur. Il sort de la paire 1 écarté de 3,0 mm de l'axe, sans toucher aucune plaque ensuite. De combien est-il écarté de l'axe à la sortie de la paire 2, en mm ?\n<svg viewBox=\"0 0 330 178\"><title>Deux paires de plaques de même longueur 4,0 cm, séparées par un intervalle de 8,0 cm sans champ ; le faisceau entre suivant l'axe en tirets</title><line x1=\"40\" y1=\"40\" x2=\"110\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"40\" y1=\"120\" x2=\"110\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"210\" y1=\"20\" x2=\"280\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"210\" y1=\"100\" x2=\"280\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"20\" y1=\"80\" x2=\"315\" y2=\"80\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"5\" y1=\"80\" x2=\"32\" y2=\"80\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"40,80 32,83.6 32,76.4\" fill=\"#1d4ed8\"/><text x=\"20\" y=\"70\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><text x=\"75\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">paire 1</text><text x=\"245\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">paire 2</text><line x1=\"40\" y1=\"150\" x2=\"110\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"145\" x2=\"40\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"145\" x2=\"110\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"75\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,0 cm</text><line x1=\"110\" y1=\"150\" x2=\"210\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"210\" y1=\"145\" x2=\"210\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"160\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8,0 cm</text><line x1=\"210\" y1=\"150\" x2=\"280\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"280\" y1=\"145\" x2=\"280\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"245\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,0 cm</text></svg>",
+      "answerKey": {
+        "value": 18,
+        "unit": "mm",
+        "tolerance": 0.3
+      },
+      "explanation": "Paire 1 : tan α = 2 × 3,0/40 = 0,15. Intervalle : 0,15 × 80 = 12 mm de plus. Paire 2 : le champ opposé annule v_y en une durée égale, avec encore 3,0 mm d'écart. Total 3 + 12 + 3 = 18 mm, et le faisceau repart parallèle à l'axe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des ions de charge +e, partis presque au repos, sont accélérés sous 5,0 kV sur une très courte distance, puis parcourent 1,50 m sans champ en 12,0 µs. Quelle est leur masse, en 10⁻²⁵ kg ? (e = 1,6·10⁻¹⁹ C ; arrondis au centième)",
+      "answerKey": {
+        "value": 1.02,
+        "unit": "10⁻²⁵ kg",
+        "tolerance": 0.02
+      },
+      "explanation": "Le vol est rectiligne uniforme : v = 1,50 / 12,0·10⁻⁶ = 1,25·10⁵ m/s. L'accélération donne ½ m v² = e U, donc m = 2 e U / v² = 1,6·10⁻¹⁵ / 1,56·10¹⁰ = 1,02·10⁻²⁵ kg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le champ uniforme E⃗ = 8,0·10³ i⃗ + 6,0·10³ j⃗ (V/m), un proton est lâché sans vitesse en O. Quelle est sa vitesse quand son abscisse vaut 4,0 cm, en 10⁵ m/s ? (e = 1,6·10⁻¹⁹ C ; m = 1,67·10⁻²⁷ kg ; poids négligé)",
+      "answerKey": {
+        "value": 3.1,
+        "unit": "10⁵ m/s",
+        "tolerance": 0.05
+      },
+      "explanation": "Parti du repos, le proton suit la droite portée par E⃗ : y = (3/4) x, donc y = 3,0 cm. U = E⃗ · OM⃗ = 320 + 180 = 500 V, et v = √(2 e U/m) = 3,1·10⁵ m/s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un électron entre parallèlement à des plaques de déflexion et en sort avec une vitesse inclinée de 30° sur sa direction d'entrée. De combien son énergie cinétique a-t-elle augmenté dans le champ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D'environ 15 %"
+        },
+        {
+          "id": "b",
+          "text": "D'environ 25 %"
+        },
+        {
+          "id": "c",
+          "text": "D'environ 33 %"
+        },
+        {
+          "id": "d",
+          "text": "D'environ 58 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La composante parallèle aux plaques reste v₀ : la vitesse de sortie vaut v₀ / cos 30°. L'énergie cinétique est multipliée par 1/cos² 30° = 4/3, soit un gain d'un tiers, environ 33 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une gouttelette de masse 3,2·10⁻¹⁵ kg et de charge −6,4·10⁻¹⁹ C entre à 1,0 m/s, horizontalement et à mi-distance, entre des plaques horizontales de 5,0 cm, écartées de 2,0 cm. La plaque du haut est positive, la tension vaut 1500 V. De combien est-elle écartée de l'axe à la sortie, en mm ? (g = 9,8 m/s² ; air négligé)",
+      "answerKey": {
+        "value": 6.5,
+        "unit": "mm",
+        "tolerance": 0.2
+      },
+      "explanation": "La force électrique, 4,8·10⁻¹⁴ N vers le haut, et le poids, 3,1·10⁻¹⁴ N vers le bas, sont du même ordre. a = (4,8 − 3,14)·10⁻¹⁴ / 3,2·10⁻¹⁵ = 5,2 m/s² vers le haut ; t = 0,050 s ; y = ½ × 5,2 × 0,050² = 6,5·10⁻³ m.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Des électrons issus d'un canon sous U₀ traversent des plaques sous la tension U sans les toucher. On double à la fois U₀ et U. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La trajectoire entre les plaques est inchangée"
+        },
+        {
+          "id": "b",
+          "text": "La durée de traversée est divisée par √2"
+        },
+        {
+          "id": "c",
+          "text": "La composante v_y de sortie est inchangée"
+        },
+        {
+          "id": "d",
+          "text": "Le gain d'énergie cinétique dans les plaques double"
+        },
+        {
+          "id": "e",
+          "text": "La déflexion Y sur l'écran est doublée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "v₀ est multipliée par √2 et a_y par 2 : la durée est divisée par √2, et v_y multipliée par √2. tan α = v_y/v₀ et y = U x²/(4 d U₀) ne changent pas, ni Y. Le gain e E y_A double avec E.",
+      "difficulty": 3
+    }
+  ]
+}
