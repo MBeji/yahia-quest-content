@@ -249,7 +249,7 @@ On dissocie N₂O₄ sous 1 atm : à 35 °C, le taux d'avancement final vaut 0,2
 Que révèlent ces deux nombres sur la réaction ?
 
 ::: definition
-**Sens favorisé** — Entre deux états d'équilibre, on dit qu'une perturbation favorise le sens direct quand le taux d'avancement final τ_f augmente, et le sens inverse quand il diminue. La constante K, elle, ne dépend que de la température.
+**Sens favorisé** — Pour un même mélange de départ, quand on ne change que la température ou la pression, on dit que ce changement favorise le sens direct si le taux d'avancement final τ_f augmente, et le sens inverse s'il diminue. La constante K, elle, ne dépend que de la température.
 :::
 
 | on observe, quand T augmente | conclusion sur la réaction directe |
@@ -326,11 +326,11 @@ Le tableau est écrit pour la réaction inverse.
 :::
 
 ::: verifie À toi : une autre donnée
-Avec la même perturbation, un autre relevé donne 0,010 mol de PCl₃ au nouvel équilibre (valeur d'illustration). Que vaut x ?
+Au même équilibre de départ, on ajoute cette fois 0,056 mol de Cl₂. Au nouvel équilibre, il reste 0,010 mol de PCl₃. Que valent x et n(Cl₂) ?
 
 ---
 
-n(PCl₃) = 0,025 − x = 0,010, d'où x = 0,015 mol.
+n(PCl₃) = 0,025 − x = 0,010, d'où x = 0,015 mol. Puis n(Cl₂) = 0,025 + 0,056 − 0,015 = 0,066 mol.
 :::
 
 ::: retenir
