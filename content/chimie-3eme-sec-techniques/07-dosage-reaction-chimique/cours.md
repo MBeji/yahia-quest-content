@@ -242,7 +242,7 @@ La soude est diluée : il en faut un plus grand volume pour apporter la même qu
 :::
 
 ::: retenir
-La prise d'essai à la pipette, le titrant à la burette, un essai rapide puis des essais précis moyennés : V_BE = (V₁ + V₂) / 2.
+La prise d'essai à la pipette, le titrant à la burette, un essai rapide puis des essais précis : V_BE = moyenne des essais précis, sans l'essai rapide.
 :::
 
 ## 🏭 Remonter au produit vendu

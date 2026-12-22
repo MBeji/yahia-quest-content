@@ -2,7 +2,7 @@
 
 > 💡 «Brûle un échantillon, pèse ce qu'il devient : sa formule est écrite dans les gaz.»
 
-Dans un atelier de recyclage, un éclat de bouteille ou un poil de brosse jeté dans une flamme répand une fumée noire. Ce chapitre en huit notions va de cette observation à la formule brute d'une substance. On suppose acquis la relation n = m / M, l'équation chimique équilibrée, la formule brute, la formule semi-développée et le volume molaire d'un gaz.
+Dans un atelier de recyclage, un éclat de bouteille ou un poil de brosse jeté dans une flamme répand une fumée noire. Ce chapitre, en huit notions, remonte de la fumée à la formule. Il s'appuie sur n = m / M, les équations équilibrées, la formule brute, la formule semi-développée et le volume molaire d'un gaz.
 
 ## 🧱 Composé organique : deux questions à lui poser
 
@@ -74,7 +74,7 @@ Que reste-t-il dans ce résidu, et qu'est-ce qui est parti ?
 <g fill="#38bdf8" stroke="#0369a1" stroke-width="1"><circle cx="156" cy="89" r="3"/><circle cx="170" cy="94" r="3.5"/><circle cx="144" cy="97" r="2.5"/></g>
 <path d="M80 160 Q68 178 80 192 Q92 178 80 160 Z" fill="#fb923c" stroke="#c2410c" stroke-width="1.4"/>
 <text x="70" y="96" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">sciure noircie</text>
-<text x="170" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gouttelettes</text>
+<text x="190" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gouttelettes</text>
 <text x="274" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">gaz qui brûle</text>
 <text x="124" y="186" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">chauffage</text>
 </svg>
@@ -88,7 +88,7 @@ Observation : la sciure brunit, un gaz sort et détone, des gouttelettes se form
 1. Le solide noir est le charbon de bois, constitué essentiellement de carbone : le bois contient C.
 2. Les gouttelettes sont de l'eau H₂O, formée d'hydrogène et d'oxygène : le bois contient H.
 3. Le gaz qui détone renferme du dihydrogène H₂, ce qui confirme la présence de H.
-4. On ne conclut pas sur l'oxygène : ces observations qualitatives ne le dosent pas.
+4. On ne conclut pas sur l'oxygène : un peu d'air reste dans le tube, et l'oxygène de l'eau pourrait en venir.
 
 :::
 
@@ -135,6 +135,7 @@ Qu'est-ce que le butane forme dans chaque cas ?
 <path d="M80 150 Q62 122 80 88 Q98 122 80 150 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.4"/>
 <path d="M250 150 Q222 118 248 72 Q252 96 262 90 Q280 124 250 150 Z" fill="#fb923c" stroke="#c2410c" stroke-width="1.4"/>
 <g fill="#38bdf8" stroke="#0369a1"><circle cx="58" cy="46" r="3"/><circle cx="72" cy="38" r="3"/><circle cx="96" cy="41" r="3"/><circle cx="106" cy="52" r="3"/></g>
+<g fill="#38bdf8" stroke="#0369a1"><circle cx="243" cy="52" r="3"/><circle cx="262" cy="52" r="3"/></g>
 <g fill="#0f172a"><circle cx="228" cy="46" r="5"/><circle cx="240" cy="37" r="4"/><circle cx="258" cy="36" r="5"/><circle cx="273" cy="47" r="4"/></g>
 <text x="80" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">flamme bleue</text>
 <text x="80" y="242" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">buée seule</text>
@@ -156,7 +157,7 @@ Données d'illustration : 15 mL d'un hydrocarbure gazeux consomment 45 mL de O�
 :::
 
 ::: piege
-**Erreur : garder CO₂ parmi les produits d'une combustion incomplète au sens de ce chapitre.** On le fait par habitude, parce qu'une flamme « fait du CO₂ ». Ici la combustion incomplète est celle qui laisse le carbone sous forme solide : on écrit C et H₂O. Dans une flamme réelle, les deux combustions peuvent avoir lieu en même temps.
+**Erreur : garder CO₂ parmi les produits d'une combustion incomplète au sens de ce chapitre.** On le fait par habitude, parce qu'une flamme « fait du CO₂ ». Ici la combustion incomplète est celle qui laisse le carbone sous forme solide : on écrit C et H₂O. Dans une flamme réelle, les deux combustions peuvent avoir lieu en même temps, et il peut aussi se former du monoxyde de carbone CO, un gaz toxique.
 :::
 
 ::: propriete
@@ -221,6 +222,7 @@ Observation : on chauffe doucement urée et chaux sodée ; une odeur piquante ap
 
 ::: propriete
 **Portée du test.** Un papier pH humide qui bleuit, avec dégagement d'ammoniac, prouve la présence d'azote. Cas limite : la recherche du soufre, du phosphore ou des halogènes demande d'autres méthodes, que ce chapitre n'étudie pas.
+Un papier qui ne change pas ne révèle pas d'azote, mais ne prouve pas à lui seul son absence.
 :::
 
 ::: verifie À toi : un papier sec
@@ -266,7 +268,7 @@ Combien de chaque élément l'échantillon contenait-il ?
 </svg>
 :::
 
-La figure montre où aboutit chaque élément. Dans le montage, les gaz traversent l'acide sulfurique avant l'eau de chaux : solution aqueuse, l'eau de chaux ne doit pas recevoir la vapeur d'eau de la combustion.
+La figure montre où aboutit chaque élément. Dans le montage, les gaz traversent l'acide sulfurique avant l'eau de chaux, car l'eau de chaux est une solution aqueuse : elle ne doit recevoir que des gaz déjà séchés.
 
 ::: exemple Les masses dans le monomère
 M(C) = 12, M(H) = 1, M(N) = 14, M(CO₂) = 44 et M(H₂O) = 18 g·mol⁻¹.
@@ -297,11 +299,11 @@ Dans la deuxième, le 2 représente 2 × M(H), avec M(H) = 1 g·mol⁻¹. Cas li
 :::
 
 ::: verifie À toi : y a-t-il de l'oxygène ?
-0,140 g d'un composé donnent 0,440 g de CO₂ et 0,180 g de H₂O, sans diazote. Contient-il de l'oxygène ?
+0,280 g d'un composé donnent 0,880 g de CO₂ et 0,360 g de H₂O, sans diazote. Contient-il de l'oxygène ?
 
 ---
 
-m(C) = 12 × 0,440 / 44 = 0,120 g et m(H) = 2 × 0,180 / 18 = 0,020 g. Leur somme, 0,140 g, égale la masse de l'échantillon : m(O) = 0, il n'y a pas d'oxygène.
+m(C) = 12 × 0,880 / 44 = 0,240 g et m(H) = 2 × 0,360 / 18 = 0,040 g. Leur somme, 0,280 g, égale la masse de l'échantillon : m(O) = 0, il n'y a pas d'oxygène.
 :::
 
 ::: retenir
@@ -366,10 +368,10 @@ Le monomère de la fibre (0,265 g) contenait 0,070 g d'azote. Quel est son %N ?
 ## 🔢 Masse molaire et formule brute
 
 Pour le monomère du plexiglas, 60,0 % de C, 8,0 % de H et 32,0 % de O fixent des proportions. On vaporise aussi 0,50 g de ce liquide : la vapeur occupe 0,16 L à une température où V_M = 32 L·mol⁻¹.
-Combien d'atomes de chaque élément la molécule contient-elle ?
+Comment passer de ces proportions aux indices de la formule ?
 
 ::: definition
-**Formule brute CₓHᵧO_zN_t** — Elle donne les nombres entiers d'atomes d'une molécule. Il faut la composition et la **masse molaire** M : pour une vapeur, n = V / V_M puis M = m / n ; pour un gaz de **densité** d par rapport à l'air, M ≈ 29 d, où d = masse d'un volume de gaz / masse du même volume d'air, à mêmes température et pression.
+**Formule brute CₓHᵧO_zN_t** — Elle donne les nombres entiers d'atomes d'une molécule. Il faut la composition et la **masse molaire** M : pour une vapeur, n = V / V_M puis M = m / n ; pour un gaz de **densité** d par rapport à l'air, M ≈ 29 d, 29 g·mol⁻¹ étant la masse molaire de l'air et d = masse d'un volume de gaz / masse du même volume d'air, à mêmes température et pression.
 :::
 
 | Dans une mole (M grammes) | Relation        | Indice            |
@@ -384,7 +386,7 @@ La première colonne traduit la formule en grammes ; les deux autres la relient 
 ::: exemple La formule du monomère du plexiglas
 
 1. n = 0,16 / 32 = 0,0050 mol, donc M = 0,50 / 0,0050 = 100 g·mol⁻¹.
-2. x = 100 × 60,0 / 1200 = 5, car chaque atome de carbone compte pour 12 g.
+2. x = 100 × 60,0 / 1200 = 5, car une mole du composé contient 12 x grammes de carbone.
 3. y = 100 × 8,0 / 100 = 8 et z = 100 × 32,0 / 1600 = 2.
 4. La formule est C₅H₈O₂. Contrôle : 5 × 12 + 8 + 2 × 16 = 100 g·mol⁻¹.
 
@@ -400,11 +402,11 @@ Le styrène, monomère du polystyrène, a une densité de vapeur d = 3,59, %C = 
 :::
 
 ::: exemple Partir des quantités de matière
-Un échantillon contient 0,0060 mol de C, 0,016 mol de H et 0,0020 mol de O.
+Un échantillon contient 0,0060 mol de C, 0,012 mol de H et 0,0060 mol de O.
 
-1. Les indices sont proportionnels à ces quantités : on divise par la plus petite, ce qui donne 3, 8 et 1.
-2. La formule la plus simple est C₃H₈O ; la molécule peut en contenir un multiple, C₆H₁₆O₂ par exemple, ce que seule une donnée de plus permet de trancher.
-3. Ici M = 60 g·mol⁻¹ donne C₃H₈O.
+1. Les indices sont proportionnels à ces quantités : on divise par la plus petite, ce qui donne 1, 2 et 1.
+2. La formule la plus simple est CH₂O ; la molécule peut en contenir un multiple, C₂H₄O₂ par exemple, ce que seule une donnée de plus permet de trancher.
+3. Ici M = 60 g·mol⁻¹, le double de 30 : la formule est C₂H₄O₂.
 
 :::
 
@@ -413,7 +415,7 @@ Un échantillon contient 0,0060 mol de C, 0,016 mol de H et 0,0020 mol de O.
 :::
 
 ::: propriete
-**Contrôle final.** Après arrondi, on vérifie M = 12 x + y + 16 z + 14 t. Cas limite : un résultat éloigné d'un entier, comme 2,5, ne s'arrondit pas ; il signale une erreur de calcul ou de donnée.
+**Contrôle final.** Après arrondi, on vérifie M = 12 x + y + 16 z + 14 t. Cas limite : un résultat comme 3,4 ne s'arrondit pas : on reprend le calcul ou les mesures.
 :::
 
 ::: verifie À toi : un solvant
