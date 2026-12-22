@@ -1,0 +1,126 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Cibles mobiles et planètes lointaines",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un satellite de masse m décrit une orbite circulaire autour de la Terre, moteurs éteints. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son accélération est dirigée vers le centre de la Terre"
+        },
+        {
+          "id": "b",
+          "text": "La valeur de sa vitesse est constante, mais le vecteur vitesse change"
+        },
+        {
+          "id": "c",
+          "text": "Une poussée tangente, héritée de la fusée, entretient son mouvement"
+        },
+        {
+          "id": "d",
+          "text": "L’attraction terrestre est compensée, ce qui l’empêche de tomber"
+        },
+        {
+          "id": "e",
+          "text": "Deux fois plus de masse double la force sans changer l’accélération"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La seule force est l'attraction : a⃗ = 𝒢⃗, centripète. La valeur de v est constante mais sa direction tourne. F = G M m/r² est proportionnelle à m, et a = F/m ne l'est pas. Aucune poussée ne subsiste après le lancement, et rien ne compense l'attraction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un joueur de tennis frappe la balle horizontalement, à la hauteur H au-dessus du sol. Le filet, de hauteur l < H, est à la distance d. L'air est négligé. Quelle condition sur v₀ assure que la balle passe au-dessus du filet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v₀ > d √(g / (2 H))"
+        },
+        {
+          "id": "b",
+          "text": "v₀ > d √(g / (2 (H + l)))"
+        },
+        {
+          "id": "c",
+          "text": "v₀ > d √(g / (2 (H − l)))"
+        },
+        {
+          "id": "d",
+          "text": "v₀ > d √(g / (2 l))"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La trajectoire est z = H − g x²/(2 v₀²). Il faut z(d) > l, soit g d²/(2 v₀²) < H − l, donc v₀ > d √(g/(2(H − l))). La chute permise est H − l, et non H (balle qui touche le sol au pied du filet) ni l.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un camion roule et projette un gravillon vers l'arrière : à t = 0, il part de O (au sol) à 10 m/s sous 37° avec l'horizontale (cos 37° = 0,80 ; sin 37° = 0,60). Une voiture arrive en face du gravillon à la vitesse constante de 20 m/s ; à t = 0, le point M de son pare-brise est à d = 21 m de O horizontalement (figure). L'air est négligé, g = 9,8 m/s² ; les vitesses sont données par rapport à la route. À quelle hauteur, en mètres, le gravillon heurte-t-il le pare-brise ? Arrondir au centième.\n<svg viewBox=\"0 0 340 185\"><title>Un gravillon part de O avec une vitesse v0 inclinée vers l'arrière du camion ; une voiture roule en sens inverse de l'axe x, son point M étant à 21 m de O à l'instant du départ</title><line x1=\"20\" y1=\"130\" x2=\"325\" y2=\"130\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"50\" y1=\"130\" x2=\"312\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"320,130 312,133.6 312,126.4\" fill=\"#0f172a\"/><text x=\"316\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"50\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><circle cx=\"50\" cy=\"130\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"50\" y1=\"130\" x2=\"87.6\" y2=\"101.8\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"94,97 89.8,104.7 85.4,98.9\" fill=\"#1d4ed8\"/><text x=\"102\" y=\"91\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><rect x=\"252\" y=\"80\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"252\" cy=\"100\" r=\"4\" fill=\"#c2410c\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"240\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><line x1=\"300\" y1=\"66\" x2=\"258\" y2=\"66\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><polygon points=\"250,66 258,62.4 258,69.6\" fill=\"#c2410c\"/><text x=\"280\" y=\"58\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">V</text><line x1=\"50\" y1=\"162\" x2=\"252\" y2=\"162\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"157\" x2=\"50\" y2=\"167\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"252\" y1=\"157\" x2=\"252\" y2=\"167\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"150\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d = 21 m</text></svg>",
+      "answerKey": {
+        "value": 1.74,
+        "unit": "m",
+        "tolerance": 0.03
+      },
+      "explanation": "Gravillon : x = 8,0 t et z = 6,0 t − 4,9 t². Point M : x_M = 21 − 20 t. Le choc impose 8,0 t = 21 − 20 t, soit t = 0,75 s. Alors z = 6,0 × 0,75 − 4,9 × 0,75² = 1,74 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quatre satellites d'une même planète ont été suivis en orbite circulaire. Une mesure est fausse : laquelle ?\nA : r = 1,0·10⁸ m et T = 2,0 jours.\nB : r = 4,0·10⁸ m et T = 16 jours.\nC : r = 9,0·10⁸ m et T = 54 jours.\nD : r = 16·10⁸ m et T = 64 jours.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle du satellite A"
+        },
+        {
+          "id": "b",
+          "text": "Celle du satellite B"
+        },
+        {
+          "id": "c",
+          "text": "Celle du satellite C"
+        },
+        {
+          "id": "d",
+          "text": "Celle du satellite D"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Autour d'un même astre, T²/r³ est constant : T est proportionnelle à r^(3/2). Depuis A, on attend T = 2,0 × 4^(3/2) = 16 j pour B, 54 j pour C et 2,0 × 64 = 128 j pour D, et non 64 j (soit 2,0 × 16 × 2).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le satellite Europe tourne autour de Jupiter sur une orbite circulaire de rayon 6,7·10⁸ m en 3 j 13 h 14 min (G = 6,67·10⁻¹¹ SI). Détermine la masse de Jupiter. Réponds en 10²⁷ kg, à deux décimales.",
+      "answerKey": {
+        "value": 1.89,
+        "unit": "10²⁷ kg",
+        "tolerance": 0.02
+      },
+      "explanation": "T = 3 × 86 400 + 13 × 3 600 + 14 × 60 = 306 840 s. De T² = 4π² r³/(G M), on tire M = 4π² r³/(G T²) = 1,89·10²⁷ kg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un projectile est lancé du sol à 20 m/s sous 53° avec l'horizontale (sin 53° = 0,80 ; cos 53° = 0,60 ; g = 9,8 m/s² ; air négligé). À quelle date, en secondes, son vecteur vitesse est-il perpendiculaire à sa vitesse initiale ? Arrondir au centième.",
+      "answerKey": {
+        "value": 2.55,
+        "unit": "s",
+        "tolerance": 0.02
+      },
+      "explanation": "v⃗₀ = (12 ; 16) et v⃗(t) = (12 ; 16 − 9,8 t). Le produit scalaire est nul quand 144 + 16 (16 − 9,8 t) = 0, soit 400 = 156,8 t et t = 2,55 s, avant le retour au sol (3,27 s). Au sommet (1,63 s), la vitesse est horizontale, pas perpendiculaire à v⃗₀.",
+      "difficulty": 3
+    }
+  ]
+}

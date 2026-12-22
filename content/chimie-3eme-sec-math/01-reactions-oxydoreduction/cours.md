@@ -380,12 +380,12 @@ Combien d'ions chlorure un ion permanganate oxyde-t-il ?
 Cas limite : H₃O⁺ ou H₂O présents des deux côtés après la somme se simplifient.
 :::
 
-::: verifie À toi : le diiode et les ions thiosulfate
-Le diiode oxyde S₂O₃²⁻ en S₄O₆²⁻ et se transforme en I⁻. Écrire le bilan.
+::: verifie À toi : remonter du bilan aux couples
+Le bilan d'une réaction est S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂. Retrouver les deux demi-équations, les deux couples et le nombre d'électrons échangés.
 
 ---
 
-I₂ + 2 e⁻ → 2 I⁻ et 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻. Deux électrons de chaque côté : I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻. La charge vaut −4 à gauche et à droite.
+I⁻ devient I₂ : 2 I⁻ → I₂ + 2 e⁻, couple I₂/I⁻. S₂O₈²⁻ devient SO₄²⁻ : il capte ces électrons, S₂O₈²⁻ + 2 e⁻ → 2 SO₄²⁻, couple S₂O₈²⁻/SO₄²⁻. Deux électrons sont échangés ; la charge vaut −4 de chaque côté du bilan.
 :::
 
 ::: retenir
@@ -394,8 +394,8 @@ Le bilan additionne les deux demi-équations, orientées et ajustées pour élim
 
 ## 📏 Les quantités de matière
 
-L'acier est un alliage de fer et de carbone. On attaque par un excès d'acide chlorhydrique 2,00 g d'un acier contenant 98 % de fer en masse (V_M = 24 L·mol⁻¹, M(Fe) = 56 g·mol⁻¹).
-Quel volume de dihydrogène faut-il prévoir de recueillir, le carbone ne réagissant pas ?
+L'acier est un alliage de fer et de carbone. On attaque 2,00 g d'un acier par un excès d'acide chlorhydrique. La solution obtenue, complétée à 500 mL, contient des ions Fe²⁺ à 7,0×10⁻² mol·L⁻¹ (M(Fe) = 56 g·mol⁻¹, V_M = 24 L·mol⁻¹).
+Quelle part de la masse de cet acier est du fer, le carbone ne réagissant pas ?
 
 ::: definition
 **Outils de calcul** — Solide : n = m/M. Gaz : n = V/V_M, où V_M est le volume molaire dans les conditions de l'expérience. Espèce dissoute : n = C × V, avec V en litres.
@@ -405,18 +405,18 @@ $$ p = (m'/m) × 100 $$
 
 :::
 
-::: exemple Le gaz dégagé par un acier
+::: exemple Le fer d'un acier, d'après sa solution
 
-1. Seul le fer réagit : m' = p × m / 100 = 98 × 2,00 / 100 = 1,96 g.
-2. n(Fe) = 1,96 / 56 = 0,035 mol.
-3. Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O : les coefficients de Fe et de H₂ sont égaux, donc n(H₂) = 0,035 mol.
-4. V = n × V_M = 0,035 × 24 = 0,84 L, puisque V_M est en litres par mole.
-5. 0,84 L = 840 cm³ : il faut une éprouvette d'au moins un litre.
+1. Fe (sd) + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O : chaque atome de fer donne un ion Fe²⁺, donc n(Fe) = n(Fe²⁺).
+2. 500 mL = 0,500 L, puisque la concentration est en moles par litre.
+3. n(Fe²⁺) = C × V = 7,0×10⁻² × 0,500 = 0,035 mol.
+4. m' = 0,035 × 56 = 1,96 g, donc p = (1,96 / 2,00) × 100 = 98 %.
+5. Le gaz suit les mêmes coefficients : n(H₂) = 0,035 mol, soit V = 0,035 × 24 = 0,84 L.
 
 :::
 
 ::: piege
-**Erreur : oublier que V_M en L·mol⁻¹ donne un volume en litres.** On lit 0,84 et l'on écrit 0,84 cm³, le volume de quelques gouttes, parce que l'éprouvette est graduée en cm³. Or 0,84 est en litres. On convertit : 1 cm³ = 1 mL = 10⁻³ L, donc 0,84 L = 840 cm³.
+**Erreur : multiplier des mol·L⁻¹ par des mL.** On trouverait 7,0×10⁻² × 500 = 35 mol, soit près de 2 kg de fer dans un échantillon de 2 g. On convertit d'abord : 1 mL = 1 cm³ = 10⁻³ L.
 :::
 
 ::: propriete
