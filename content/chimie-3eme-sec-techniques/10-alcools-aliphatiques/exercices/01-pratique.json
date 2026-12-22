@@ -1,0 +1,166 @@
+{
+  "title": "⭐ Exercice : formules, classes et premières équations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un monoalcool aliphatique saturé a pour masse molaire 102 g·mol⁻¹. Quelle est sa formule brute ? Données : M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₆H₁₄O"
+        },
+        {
+          "id": "b",
+          "text": "C₅H₁₀O₂"
+        },
+        {
+          "id": "c",
+          "text": "C₆H₁₃O",
+          "misconceptionTag": "phys.alc.h-hydroxyle-oublie"
+        },
+        {
+          "id": "d",
+          "text": "C₇H₁₆O",
+          "misconceptionTag": "phys.alc.oxygene-masse-molaire-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "14n + 18 = 102, donc n = 6 et la formule est C₆H₁₄O ✓. C₅H₁₀O₂ a la même masse molaire mais n'est pas de la forme CₙH₂ₙ₊₂O.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les alcools primaires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(CH₃)₃C–CH₂–OH"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–CH(OH)–CH(CH₃)₂"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–OH"
+        },
+        {
+          "id": "d",
+          "text": "(CH₃)₂C(OH)–CH₂–CH₃"
+        },
+        {
+          "id": "e",
+          "text": "CH₃–CH₂–CH(C₂H₅)–CH₂–OH"
+        }
+      ],
+      "explanation": "Le carbone lié à –OH doit porter 2 H (3 pour le méthanol, primaire par convention) : c'est le cas des trois formules en CH₂–OH ou CH₃–OH ✓. Les deux autres ont 1 H (secondaire) ou 0 H (tertiaire).",
+      "difficulty": 1,
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      }
+    },
+    {
+      "prompt": "Quelle formule semi-développée est celle du 2,3-diméthylpentan-2-ol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH(CH₃)–C(CH₃)(OH)–CH₂–CH₃"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–C(CH₃)(OH)–CH₂–CH(CH₃)–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–C(CH₃)(OH)–CH(CH₃)–CH₂–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH(CH₃)–CH(CH₃)–CH(OH)–CH₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaîne de 5 carbones, –OH et un méthyle sur le carbone 2, un méthyle sur le carbone 3 ✓. Les autres formules placent –OH ou un méthyle à un autre indice.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les affirmations exactes sur les alcools aliphatiques saturés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le carbone lié à –OH et ses quatre voisins sont dans un même plan"
+        },
+        {
+          "id": "b",
+          "text": "La liaison C–O est plus longue que la liaison O–H"
+        },
+        {
+          "id": "c",
+          "text": "L'hexadécan-1-ol (16 atomes de carbone) est solide à la température ordinaire"
+        },
+        {
+          "id": "d",
+          "text": "Le méthanol, à la chaîne la plus courte, est sans danger"
+        },
+        {
+          "id": "e",
+          "text": "L'angle C–O–H vaut environ 105° : ces trois atomes ne sont pas alignés"
+        }
+      ],
+      "explanation": "C–O mesure 1,43 Å et O–H 0,96 Å ; au-delà de 12 carbones ces alcools sont solides ; l'oxygène est coudé à 105° ✓. Le carbone est tétraédrique, et le méthanol peut rendre aveugle.",
+      "difficulty": 1,
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      }
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un réchaud brûle complètement 8,8 g de pentan-2-ol (M = 88 g·mol⁻¹). Quel volume de dioxyde de carbone, en L, se dégage ? (V_M = 24 L·mol⁻¹)",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.1,
+        "unit": "L"
+      },
+      "explanation": "n(alcool) = 8,8 / 88 = 0,10 mol ; chaque mole donne 5 mol de CO₂, soit 0,50 mol et V = 0,50 × 24 = 12 L ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle demi-équation traduit le passage du butan-2-ol à la butan-2-one, en milieu acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₄H₁₀O + 2 H₂O + 2 e⁻ → C₄H₈O + 2 H₃O⁺",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₁₀O + H₂O → C₄H₈O + H₃O⁺ + e⁻"
+        },
+        {
+          "id": "c",
+          "text": "C₄H₁₀O + 5 H₂O → C₄H₈O₂ + 4 H₃O⁺ + 4 e⁻"
+        },
+        {
+          "id": "d",
+          "text": "C₄H₁₀O + 2 H₂O → C₄H₈O + 2 H₃O⁺ + 2 e⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'alcool s'oxyde : il cède 2 électrons en perdant 2 H, et les charges valent 0 des deux côtés ✓. La demi-équation à 4 électrons mène à un acide, pas à une cétone.",
+      "difficulty": 2
+    }
+  ]
+}
