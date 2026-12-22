@@ -1,0 +1,176 @@
+{
+  "title": "⭐⭐ Révision : Cinématique, généralités",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque mouvement à ce que valent ses accélérations tangentielle a_t et normale a_n.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Une rame freine sur une voie droite"
+        },
+        {
+          "id": "l2",
+          "text": "Une voiture tourne à vitesse de valeur constante"
+        },
+        {
+          "id": "l3",
+          "text": "Un train file en ligne droite à 80 km·h⁻¹"
+        },
+        {
+          "id": "l4",
+          "text": "Un cycliste accélère dans un virage"
+        },
+        {
+          "id": "r1",
+          "text": "a_t = 0 et a_n ≠ 0"
+        },
+        {
+          "id": "r2",
+          "text": "a_t ≠ 0 et a_n ≠ 0"
+        },
+        {
+          "id": "r3",
+          "text": "a_t ≠ 0 et a_n = 0"
+        },
+        {
+          "id": "r4",
+          "text": "a_t = 0 et a_n = 0"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "a_t est non nulle quand la valeur de la vitesse change (freiner, accélérer) ; a_n est non nulle quand la direction change (virage). En ligne droite à vitesse constante, les deux sont nulles.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile a pour vitesse v⃗ = 5 i⃗ + (3t² − 5) j⃗ (en m·s⁻¹). À t = 0, il passe par le point A(2 ; 3) (en m). Quelle est son ordonnée y, en m, à l'instant où son abscisse vaut 17 m ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0.1,
+        "unit": "m"
+      },
+      "explanation": "Primitives : x = 5t + C et y = t³ − 5t + C' ; le point A à t = 0 donne x = 5t + 2 et y = t³ − 5t + 3. x = 17 donne t = 3 s, puis y = 27 − 15 + 3 = 15 m.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le graphe donne l'abscisse curviligne s d'un mobile en fonction de t ; la droite rouge est la tangente en P, et passe par le point (1,5 s ; 0). Quelle est la valeur de la vitesse du mobile à t = 3 s, en m·s⁻¹ ?\n<svg viewBox=\"0 0 330 225\"><title>Graphe de l abscisse curviligne s en fonction de t et tangente à la courbe au point P</title><line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140\" y1=\"200\" x2=\"140\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"170\" y1=\"200\" x2=\"170\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"200\" y1=\"200\" x2=\"200\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"230\" y1=\"200\" x2=\"230\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"260\" y1=\"200\" x2=\"260\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"290\" y1=\"200\" x2=\"290\" y2=\"31\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"161\" x2=\"290\" y2=\"161\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"122\" x2=\"290\" y2=\"122\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"83\" x2=\"290\" y2=\"83\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"44\" x2=\"290\" y2=\"44\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"200\" x2=\"300\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"308,200 300,203.4 300,196.6\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,18 53.4,26 46.6,26\" fill=\"#0f172a\"/><polyline points=\"50,200 53.6,200 57.2,199.8 60.8,199.6 64.4,199.3 68,198.8 71.6,198.3 75.2,197.7 78.8,197 82.4,196.2 86,195.3 89.6,194.3 93.2,193.3 96.8,192.1 100.4,190.8 104,189.5 107.6,188 111.2,186.5 114.8,184.8 118.4,183.1 122,181.3 125.6,179.4 129.2,177.3 132.8,175.2 136.4,173 140,170.8 143.6,168.4 147.2,165.9 150.8,163.3 154.4,160.6 158,157.9 161.6,155 165.2,152.1 168.8,149 172.4,145.9 176,142.7 179.6,139.3 183.2,135.9 186.8,132.4 190.4,128.8 194,125.1 197.6,121.3 201.2,117.4 204.8,113.5 208.4,109.4 212,105.2 215.6,101 219.2,96.6 222.8,92.2 226.4,87.6 230,83 233.6,78.3 237.2,73.5 240.8,68.5 244.4,63.5 248,58.4 251.6,53.2 255.2,47.9 258.8,42.6 262.4,37.1 266,31.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"200\" x2=\"266\" y2=\"36.2\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"83\" r=\"4.2\" fill=\"#c2410c\"/><circle cx=\"140\" cy=\"200\" r=\"4.2\" fill=\"#c2410c\"/><text x=\"140\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,5</text><text x=\"230\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"230\" y1=\"200\" x2=\"230\" y2=\"83\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"83\" x2=\"230\" y2=\"83\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"42\" y=\"87\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><text x=\"42\" y=\"216\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"310\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"70\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">s (m)</text><text x=\"218\" y=\"77\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text></svg>",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.1,
+        "unit": "m/s"
+      },
+      "explanation": "La vitesse instantanée est la pente de la tangente : elle passe par (1,5 ; 0) et par P(3 ; 9), donc v = 9/(3 − 1,5) = 6 m·s⁻¹. Diviser s par t (9/3 = 3) donne la vitesse moyenne depuis le départ.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Voici quatre situations sur la route. Range-les de la plus petite valeur de l'accélération ‖a⃗‖ à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne droite, freinage qui diminue la vitesse de 5,5 m·s⁻¹ par seconde"
+        },
+        {
+          "id": "b",
+          "text": "Virage de rayon 50 m à 15 m·s⁻¹ constants"
+        },
+        {
+          "id": "c",
+          "text": "Virage de rayon 25 m, à 10 m·s⁻¹, la vitesse augmentant de 3 m·s⁻¹ par seconde"
+        },
+        {
+          "id": "d",
+          "text": "Virage de rayon 100 m à 20 m·s⁻¹ constants"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "Ligne droite : a = |a_t| = 5,5 m·s⁻². Virage à 15 m·s⁻¹ : a = 225/50 = 4,5. Virage à 10 m·s⁻¹ : a_t = 3 et a_n = 4, donc a = 5,0. Virage à 20 m·s⁻¹ : a = 400/100 = 4,0. La plus grande vitesse ne donne pas la plus grande accélération.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La vitesse d'un drone passe de 10 m·s⁻¹ vers l'est à 10 m·s⁻¹ vers le nord en 5,0 s. Quelle est la valeur de son accélération moyenne pendant cette durée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 m·s⁻²",
+          "misconceptionTag": "phys.cin.variation-vitesse-sur-les-valeurs"
+        },
+        {
+          "id": "b",
+          "text": "2,8 m·s⁻²"
+        },
+        {
+          "id": "c",
+          "text": "4,0 m·s⁻²",
+          "misconceptionTag": "phys.cin.variation-vitesse-sur-les-valeurs"
+        },
+        {
+          "id": "d",
+          "text": "14 m·s⁻²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "a⃗ moyenne = (v⃗' − v⃗)/Δt. La différence de deux vitesses perpendiculaires de 10 m·s⁻¹ vaut √(10² + 10²) ≈ 14,1 m·s⁻¹ ; divisée par 5,0 s : 2,8 m·s⁻². La direction a changé, même si la valeur est restée égale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile part de O et suit les lois horaires x = 3t et y = 4t (en m, t en s), t ≥ 0. On repère M sur sa trajectoire par son abscisse s comptée depuis O, dans le sens du mouvement. Quelle est la loi s(t) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "s = 3,5t"
+        },
+        {
+          "id": "b",
+          "text": "s = 5t"
+        },
+        {
+          "id": "c",
+          "text": "s = 7t",
+          "misconceptionTag": "phys.vec.norme-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "s = 25t",
+          "misconceptionTag": "phys.vec.racine-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La trajectoire est la droite y = 4x/3. s est la distance algébrique OM : s = √((3t)² + (4t)²) = 5t. On retrouve ds/dt = 5 m·s⁻¹ = √(3² + 4²), la valeur de la vitesse.",
+      "difficulty": 1
+    }
+  ]
+}

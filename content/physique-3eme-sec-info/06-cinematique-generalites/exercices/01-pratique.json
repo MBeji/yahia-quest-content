@@ -1,0 +1,160 @@
+{
+  "title": "⭐ Exercice : Position, vitesse, accélération",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un point a pour vecteur position OM⃗ = (3t + 4) i⃗ + (2t² + 4t) j⃗ (en m, t en s). Quel angle le vecteur vitesse fait-il avec i⃗ à t = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0°"
+        },
+        {
+          "id": "b",
+          "text": "37°",
+          "misconceptionTag": "phys.cin.angle-rapport-inverse"
+        },
+        {
+          "id": "c",
+          "text": "53°"
+        },
+        {
+          "id": "d",
+          "text": "90°"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On dérive d'abord : v⃗ = 3 i⃗ + (4t + 4) j⃗, soit à t = 0 : v⃗ = 3 i⃗ + 4 j⃗. Alors tan α = v_y/v_x = 4/3, donc α ≈ 53°. L'angle nul serait celui de OM⃗(0) = 4 i⃗, qui n'est pas la vitesse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une route courbe, l'abscisse curviligne d'un cycliste vérifie s = 2t² + 3t (en m, t en s). À quelle date sa vitesse vaut-elle 15 m·s⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,1 s"
+        },
+        {
+          "id": "b",
+          "text": "3,0 s"
+        },
+        {
+          "id": "c",
+          "text": "3,8 s"
+        },
+        {
+          "id": "d",
+          "text": "6,0 s",
+          "misconceptionTag": "phys.cin.vitesse-moyenne-prise-pour-instantanee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La vitesse instantanée est la dérivée : v = ds/dt = 4t + 3. v = 15 donne t = 3,0 s. En résolvant s/t = 2t + 3 = 15 (vitesse moyenne) on trouve 6 s ; s = 15 donne 2,1 s ; oublier le terme « + 3 » donne 3,8 s.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une turbine de petit ventilateur a un rayon de 3,0 cm. L'extrémité d'une pale a une vitesse de valeur 12 m·s⁻¹. Quelle est la vitesse angulaire de la turbine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,36 rad·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "4,0 rad·s⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "64 rad·s⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "400 rad·s⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v = R |θ̇| donne θ̇ = v/R, avec R = 0,030 m : θ̇ = 12/0,030 = 400 rad·s⁻¹. Garder R en cm donne 4,0 ; multiplier au lieu de diviser donne 0,36 ; diviser par 2πR donne 64 tours par seconde, pas des rad·s⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La cabine d'une grande roue est en translation circulaire. A et B sont deux points de la cabine. Quelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et B ont à chaque instant le même vecteur vitesse"
+        },
+        {
+          "id": "b",
+          "text": "A et B décrivent le même cercle, l'un derrière l'autre"
+        },
+        {
+          "id": "c",
+          "text": "La cabine n'est pas en translation, car A décrit un cercle",
+          "misconceptionTag": "phys.cin.translation-crue-rectiligne"
+        },
+        {
+          "id": "d",
+          "text": "Le segment AB tourne en même temps que la grande roue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En translation, AB⃗ reste constant : en dérivant OB⃗ = OA⃗ + AB⃗, on obtient la même vitesse pour A et B. Leurs cercles ont le même rayon mais des centres décalés, et AB garde sa direction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour vitesse v⃗ = t³ i⃗ + (6t − t²) j⃗ (en m·s⁻¹, t en s). À quelle date t > 0 son accélération est-elle parallèle à i⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,1 s"
+        },
+        {
+          "id": "b",
+          "text": "2,0 s"
+        },
+        {
+          "id": "c",
+          "text": "3,0 s"
+        },
+        {
+          "id": "d",
+          "text": "6,0 s",
+          "misconceptionTag": "phys.cin.vitesse-et-acceleration-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On dérive : a⃗ = 3t² i⃗ + (6 − 2t) j⃗. a⃗ est parallèle à i⃗ quand a_y = 0, soit t = 3,0 s. Annuler v_y donne 6 s (c'est v⃗, pas a⃗) ; t = 2 s vient de v_x = v_y et t ≈ 1,1 s de a_x = a_y.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile a pour lois horaires x = t²/2 et y = 1 − t² (en m), pour t ≥ 0. Quelle est sa trajectoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite entière d'équation y = 1 − 2x",
+          "misconceptionTag": "phys.cin.trajectoire-domaine-ignore"
+        },
+        {
+          "id": "d",
+          "text": "La demi-droite y = 1 − 2x partant de (0 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "Un arc de parabole, car t² figure dans les deux lois"
+        },
+        {
+          "id": "c",
+          "text": "Le segment de droite reliant (0 ; 1) à (0,5 ; 0)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De x = t²/2 on tire t² = 2x, d'où y = 1 − 2x : une droite. Comme x = t²/2 est positif ou nul et croît sans limite, on ne parcourt que la demi-droite issue de (0 ; 1). t² disparaît par substitution : pas de parabole.",
+      "difficulty": 2
+    }
+  ]
+}
