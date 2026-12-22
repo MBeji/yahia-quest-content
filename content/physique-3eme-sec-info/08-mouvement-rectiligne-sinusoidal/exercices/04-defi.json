@@ -1,0 +1,129 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : faire parler un oscillateur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un mobile en mouvement rectiligne sinusoïdal a une vitesse de valeur 0,96 m·s⁻¹ quand |x| = 5,0 cm, et de valeur 0,40 m·s⁻¹ quand |x| = 12,0 cm. Quelle est sa période, en s (à 0,01 près) ?",
+      "answerKey": {
+        "value": 0.79,
+        "tolerance": 0.01,
+        "unit": "s"
+      },
+      "explanation": "x² + v²/ω² = X_m² aux deux instants : 0,050² + 0,96²/ω² = 0,120² + 0,40²/ω². Donc 0,7616/ω² = 0,0119 et ω² = 64, soit ω = 8,0 rad·s⁻¹ et T = 2π/8,0 ≈ 0,79 s. On en tirerait aussi X_m = 13 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'élongation d'un mobile est x = X_m sin(ωt + π/6), de période 1,2 s. À quelle date positive, en s (à 0,01 près), sa vitesse vaut-elle pour la première fois −V_m/2 ?",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.01,
+        "unit": "s"
+      },
+      "explanation": "v = V_m cos(ωt + π/6). On veut cos(ωt + π/6) = −1/2 : la première phase positive atteinte à partir de π/6 est 2π/3. Alors ωt = π/2 et t = T/4 = 0,30 s (0,3 s).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un voyant s'allume tant que l'élongation d'un mobile dépasse +X_m/2. Le mouvement est rectiligne sinusoïdal de période 0,90 s. Combien de temps le voyant reste-t-il allumé à chaque oscillation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,15 s"
+        },
+        {
+          "id": "b",
+          "text": "0,23 s",
+          "misconceptionTag": "phys.mrs.vitesse-supposee-constante"
+        },
+        {
+          "id": "c",
+          "text": "0,30 s"
+        },
+        {
+          "id": "d",
+          "text": "0,60 s"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "sin θ > 1/2 pour θ entre π/6 et 5π/6, soit un intervalle de 2π/3 : un tiers de tour de phase, donc T/3 = 0,30 s. Le mobile va lentement près de l'extrémité : il y reste plus que le quart de T qu'on obtiendrait à vitesse constante.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour un mobile en mouvement rectiligne sinusoïdal d'amplitude X_m et de période T, quelles affirmations sont vraies à toute date t ? Coche-les.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x(t + T/2) = −x(t)"
+        },
+        {
+          "id": "b",
+          "text": "v(t + T/2) = v(t)"
+        },
+        {
+          "id": "c",
+          "text": "a(t + T/2) = −a(t)"
+        },
+        {
+          "id": "d",
+          "text": "La distance parcourue en une durée T vaut 4 X_m"
+        },
+        {
+          "id": "e",
+          "text": "La distance parcourue en une durée T/4 vaut X_m"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Décaler de T/2 ajoute π à la phase : sinus et cosinus changent de signe, donc x, v et a aussi (v(t + T/2) = −v(t)). En une période le mobile parcourt deux fois le segment de longueur 2 X_m. En T/4 la distance ne vaut X_m que si le quart de période part de O ou d'une extrémité.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une table vibrante doit secouer un composant avec une amplitude de 2,0 mm, sans que sa vitesse dépasse 0,15 m·s⁻¹ ni son accélération 20 m·s⁻². Quelle fréquence maximale, en Hz (à 0,1 près), peut-on lui appliquer ?",
+      "answerKey": {
+        "value": 11.9,
+        "tolerance": 0.05,
+        "unit": "Hz"
+      },
+      "explanation": "Les deux limites s'appliquent. V_m = ω X_m ≤ 0,15 donne ω ≤ 0,15/0,0020 = 75 rad·s⁻¹ ; a_m = ω² X_m ≤ 20 donne ω² ≤ 10 000, soit ω ≤ 100 rad·s⁻¹. La plus contraignante est la vitesse : N = 75/2π ≈ 11,9 Hz.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le graphe représente l'accélération a(t) d'un mobile. Son élongation s'écrit x = X_m sin(ωt + φ). Quelle est la valeur de φ ?\n<svg viewBox=\"0 0 340 190\"><title>Courbe a(t) sinusoïdale avec sa valeur à l origine</title><line x1=\"61.7\" y1=\"34\" x2=\"61.7\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"83.3\" y1=\"34\" x2=\"83.3\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"105\" y1=\"34\" x2=\"105\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"126.7\" y1=\"34\" x2=\"126.7\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"148.3\" y1=\"34\" x2=\"148.3\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"170\" y1=\"34\" x2=\"170\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"191.7\" y1=\"34\" x2=\"191.7\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"213.3\" y1=\"34\" x2=\"213.3\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"235\" y1=\"34\" x2=\"235\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"256.7\" y1=\"34\" x2=\"256.7\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"278.3\" y1=\"34\" x2=\"278.3\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"300\" y1=\"34\" x2=\"300\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"300\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"40\" y1=\"133\" x2=\"300\" y2=\"133\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"40\" y1=\"67\" x2=\"300\" y2=\"67\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"40\" y1=\"34\" x2=\"300\" y2=\"34\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"40\" y1=\"100\" x2=\"306\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"314,100 306,103.4 306,96.6\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"40,20 43.4,28 36.6,28\" fill=\"#0f172a\"/><text x=\"34\" y=\"169.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−8</text><text x=\"34\" y=\"136.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text><text x=\"34\" y=\"70.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"34\" y=\"37.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><text x=\"34\" y=\"103.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><polyline points=\"40,67 41.1,68.5 42.2,70 43.2,71.6 44.3,73.2 45.4,74.7 46.5,76.3 47.6,78 48.7,79.6 49.8,81.3 50.8,82.9 51.9,84.6 53,86.3 54.1,88 55.2,89.7 56.2,91.4 57.3,93.1 58.4,94.8 59.5,96.5 60.6,98.3 61.7,100 62.8,101.7 63.8,103.5 64.9,105.2 66,106.9 67.1,108.6 68.2,110.3 69.2,112 70.3,113.7 71.4,115.4 72.5,117.1 73.6,118.7 74.7,120.4 75.8,122 76.8,123.7 77.9,125.3 79,126.8 80.1,128.4 81.2,130 82.2,131.5 83.3,133 84.4,134.5 85.5,135.9 86.6,137.4 87.7,138.8 88.8,140.2 89.8,141.5 90.9,142.9 92,144.2 93.1,145.4 94.2,146.7 95.2,147.9 96.3,149 97.4,150.2 98.5,151.3 99.6,152.4 100.7,153.4 101.8,154.4 102.8,155.4 103.9,156.3 105,157.2 106.1,158 107.2,158.8 108.3,159.6 109.3,160.3 110.4,161 111.5,161.6 112.6,162.2 113.7,162.8 114.8,163.3 115.8,163.8 116.9,164.2 118,164.6 119.1,164.9 120.2,165.2 121.2,165.4 122.3,165.6 123.4,165.8 124.5,165.9 125.6,166 126.7,166 127.8,166 128.8,165.9 129.9,165.8 131,165.6 132.1,165.4 133.2,165.2 134.2,164.9 135.3,164.6 136.4,164.2 137.5,163.8 138.6,163.3 139.7,162.8 140.8,162.2 141.8,161.6 142.9,161 144,160.3 145.1,159.6 146.2,158.8 147.2,158 148.3,157.2 149.4,156.3 150.5,155.4 151.6,154.4 152.7,153.4 153.8,152.4 154.8,151.3 155.9,150.2 157,149 158.1,147.9 159.2,146.7 160.2,145.4 161.3,144.2 162.4,142.9 163.5,141.5 164.6,140.2 165.7,138.8 166.8,137.4 167.8,135.9 168.9,134.5 170,133 171.1,131.5 172.2,130 173.2,128.4 174.3,126.8 175.4,125.3 176.5,123.7 177.6,122 178.7,120.4 179.8,118.7 180.8,117.1 181.9,115.4 183,113.7 184.1,112 185.2,110.3 186.2,108.6 187.3,106.9 188.4,105.2 189.5,103.5 190.6,101.7 191.7,100 192.8,98.3 193.8,96.5 194.9,94.8 196,93.1 197.1,91.4 198.2,89.7 199.2,88 200.3,86.3 201.4,84.6 202.5,82.9 203.6,81.3 204.7,79.6 205.8,78 206.8,76.3 207.9,74.7 209,73.2 210.1,71.6 211.2,70 212.2,68.5 213.3,67 214.4,65.5 215.5,64.1 216.6,62.6 217.7,61.2 218.8,59.8 219.8,58.5 220.9,57.1 222,55.8 223.1,54.6 224.2,53.3 225.2,52.1 226.3,51 227.4,49.8 228.5,48.7 229.6,47.6 230.7,46.6 231.8,45.6 232.8,44.6 233.9,43.7 235,42.8 236.1,42 237.2,41.2 238.2,40.4 239.3,39.7 240.4,39 241.5,38.4 242.6,37.8 243.7,37.2 244.8,36.7 245.8,36.2 246.9,35.8 248,35.4 249.1,35.1 250.2,34.8 251.2,34.6 252.3,34.4 253.4,34.2 254.5,34.1 255.6,34 256.7,34 257.8,34 258.8,34.1 259.9,34.2 261,34.4 262.1,34.6 263.2,34.8 264.2,35.1 265.3,35.4 266.4,35.8 267.5,36.2 268.6,36.7 269.7,37.2 270.8,37.8 271.8,38.4 272.9,39 274,39.7 275.1,40.4 276.2,41.2 277.2,42 278.3,42.8 279.4,43.7 280.5,44.6 281.6,45.6 282.7,46.6 283.8,47.6 284.8,48.7 285.9,49.8 287,51 288.1,52.1 289.2,53.3 290.2,54.6 291.3,55.8 292.4,57.1 293.5,58.5 294.6,59.8 295.7,61.2 296.8,62.6 297.8,64.1 298.9,65.5 300,67\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"83.3\" y1=\"97\" x2=\"83.3\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"83.3\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,2</text><line x1=\"126.7\" y1=\"97\" x2=\"126.7\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"126.7\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,4</text><line x1=\"170\" y1=\"97\" x2=\"170\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"170\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,6</text><line x1=\"213.3\" y1=\"97\" x2=\"213.3\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"213.3\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,8</text><line x1=\"256.7\" y1=\"97\" x2=\"256.7\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"300\" y1=\"97\" x2=\"300\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"300\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,2</text><text x=\"44\" y=\"18\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a (m·s⁻²)</text><text x=\"312\" y=\"92\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "−π/6"
+        },
+        {
+          "id": "b",
+          "text": "π/6"
+        },
+        {
+          "id": "c",
+          "text": "5π/6",
+          "misconceptionTag": "phys.mrs.signe-moins-acceleration-perdu"
+        },
+        {
+          "id": "d",
+          "text": "7π/6",
+          "misconceptionTag": "phys.mrs.phase-signe-vitesse-ignore"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a(0) = +4 m·s⁻², la moitié de a_m = 8 : comme a = −ω² x, x(0) = −X_m/2. Pour la courbe a(t), sin φ_a = 1/2 et a décroît à t = 0, donc φ_a = 5π/6. Or φ_a = φ + π, d'où φ = −π/6, soit 11π/6 à 2π près.",
+      "difficulty": 3
+    }
+  ]
+}
