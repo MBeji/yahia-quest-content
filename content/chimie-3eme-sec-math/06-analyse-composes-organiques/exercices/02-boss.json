@@ -1,0 +1,128 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des flacons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Deux isomères liquides sont analysés séparément, avec des prises de même masse. Cocher tous les résultats qui seront forcément identiques pour les deux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masse de CO₂ recueillie dans l'eau de chaux"
+        },
+        {
+          "id": "b",
+          "text": "Le pourcentage massique d'hydrogène"
+        },
+        {
+          "id": "c",
+          "text": "La densité de leur vapeur par rapport à l'air"
+        },
+        {
+          "id": "d",
+          "text": "La formule semi-développée déduite des mesures"
+        },
+        {
+          "id": "e",
+          "text": "La température à laquelle chacun se met à bouillir"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Même formule brute : mêmes pourcentages, donc mêmes masses de produits à prise égale, et même M donc même densité de vapeur. Les enchaînements diffèrent : l'analyse ne les distingue pas, et les propriétés comme l'ébullition peuvent différer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un hydrocarbure liquide, mal séché, contient un peu d'eau. On analyse le mélange comme s'il s'agissait d'un corps pur. Quel résultat obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le %C de l'hydrocarbure pur, car l'eau n'apporte aucun atome de carbone"
+        },
+        {
+          "id": "b",
+          "text": "Un %C trop faible, et une différence qui fait croire à de l'oxygène"
+        },
+        {
+          "id": "c",
+          "text": "Un %C trop élevé, car l'eau ajoute du CO₂ au flacon d'eau de chaux"
+        },
+        {
+          "id": "d",
+          "text": "Un %C trop faible, avec un %O nul puisque l'hydrocarbure n'en a pas",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pesée compte l'eau dans m, sans carbone de plus : %C = 100 × m(C)/m baisse. L'oxygène de l'eau n'est ni dans m(C) ni dans m(H) : il apparaît dans la différence.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un composé contient 91,3 % de carbone en masse. La combustion complète d'un échantillon forme 0,770 g de CO₂. Quelle était la masse de l'échantillon, en g ? Données : M(C) = 12 g·mol⁻¹ ; M(CO₂) = 44 g·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 0.23,
+        "tolerance": 0.005,
+        "unit": "g"
+      },
+      "explanation": "m(C) = 12 × 0,770 / 44 = 0,210 g. Cette masse représente 91,3 % de l'échantillon : m = 0,210 × 100 / 91,3 = 0,23 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La combustion complète d'un échantillon d'hydrocarbure CₓHᵧ, de masse non mesurée, forme 1,76 g de CO₂ et 0,900 g d'eau. Que vaut le rapport y/x ? Données : M(CO₂) = 44 g·mol⁻¹ ; M(H₂O) = 18 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.01
+      },
+      "explanation": "n(C) = 1,76 / 44 = 0,040 mol et n(H) = 2 × 0,900 / 18 = 0,100 mol, donc y/x = 0,100 / 0,040 = 2,5. La masse de l'échantillon est inutile pour un rapport.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Chaque molécule de caféine contient quatre atomes d'azote. La combustion complète de 0,485 g de caféine libère 120 mL de diazote, avec V_M = 24 L·mol⁻¹. Quelle est la masse molaire de la caféine, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 194,
+        "tolerance": 0.5,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "n(N₂) = 0,120 / 24 = 5,0 × 10⁻³ mol, soit 1,0 × 10⁻² mol d'atomes N. Quatre atomes par molécule : n(caféine) = 2,5 × 10⁻³ mol, puis M = 0,485 / 2,5 × 10⁻³ = 194 g·mol⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On prévoit de brûler complètement 0,460 g d'éthanol C₂H₆O. Quelles augmentations de masse attend-on, dans l'ordre : flacon d'acide sulfurique, puis flacon d'eau de chaux ? Données : C : 12 ; H : 1 ; O : 16 (g·mol⁻¹).",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,08 g puis 0,88 g",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "b",
+          "text": "0,54 g puis 0,88 g"
+        },
+        {
+          "id": "c",
+          "text": "0,88 g puis 0,54 g",
+          "misconceptionTag": "phys.anorg.test-mal-attribue"
+        },
+        {
+          "id": "d",
+          "text": "0,54 g puis 0,44 g"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = 0,460 / 46 = 0,010 mol, d'où 0,030 mol d'eau, soit 0,54 g retenus par l'acide, et 0,020 mol de CO₂, soit 0,88 g retenus par l'eau de chaux. Six atomes H font trois molécules d'eau.",
+      "difficulty": 3
+    }
+  ]
+}

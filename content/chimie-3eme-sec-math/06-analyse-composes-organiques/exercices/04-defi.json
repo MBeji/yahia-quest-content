@@ -1,0 +1,99 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'enquêteur des formules",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On enflamme un mélange de 10 mL d'un hydrocarbure gazeux CₓHᵧ et de 80 mL de dioxygène, en excès. Après retour à la température initiale, l'eau est liquide et il reste 60 mL de gaz ; l'eau de chaux en retient 40 mL. Volumes mesurés dans les mêmes conditions. Que vaut y ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "CO₂ : 40 mL, donc x = 4. Les 20 mL restants sont du dioxygène : 60 mL ont été consommés, soit 6 par molécule. x + y/4 = 6 donne y = 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un composé gazeux ne contient que C, H et N ; sa densité est 2,07. Une prise de 0,150 g donne 0,220 g de CO₂ et 0,180 g d'eau ; une autre prise, de 0,240 g, libère 96 mL de N₂ (V_M = 24 L·mol⁻¹). Quelle est sa formule brute ? Données : M(air) = 29 ; C : 12 ; H : 1 ; N : 14 (g·mol⁻¹).",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂H₄N₂",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "b",
+          "text": "C₂H₈N₄",
+          "misconceptionTag": "phys.anorg.azote-facteur-deux"
+        },
+        {
+          "id": "c",
+          "text": "C₂H₄N₄",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "d",
+          "text": "C₂H₈N₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M = 29 × 2,07 = 60. Première prise : %C = 40,0 et %H = 13,3. Seconde prise : %N = 2800 × 0,096 / (0,240 × 24) = 46,7. Chaque masse se rapporte à sa propre prise : x = 2, y = 8, t = 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève analyse 0,150 g d'un composé de C, H, O et N : 0,176 g de CO₂, 0,090 g d'eau, 24 mL de N₂ (V_M = 24 L·mol⁻¹). Il écrit :\nLigne 1 : m(C) = 0,048 g\nLigne 2 : m(H) = 0,010 g\nLigne 3 : m(N) = 0,014 g\nLigne 4 : m(O) = 0,078 g\nQuelle ligne est fausse en premier, et quelle valeur faut-il y lire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1 : tout le CO₂ est du carbone, soit une masse de 0,176 g",
+          "misconceptionTag": "phys.anorg.masse-produit-prise-pour-element"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2 : un seul H par molécule d'eau, soit 0,005 g",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3 : deux atomes N par molécule N₂, soit 0,028 g"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4 : les masses s'ajoutent, soit 0,222 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(N₂) = 0,024 / 24 = 1,0 × 10⁻³ mol donne n(N) = 2,0 × 10⁻³ mol, soit 0,028 g. La ligne 4 reprend l'erreur : m(O) juste vaut 0,064 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un alcane, de formule générale CₙH₂ₙ₊₂, contient 83,7 % de carbone en masse. Que vaut n ? Données : M(C) = 12 g·mol⁻¹ ; M(H) = 1 g·mol⁻¹.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "12n / (14n + 2) = 0,837 donne 12n = 11,72n + 1,67, soit n ≈ 6 : C₆H₁₄. La formule générale fournit ici la relation que la masse molaire apporte d'ordinaire.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un composé contient 40,0 % de carbone, 6,7 % d'hydrogène et 53,3 % d'oxygène. Sa masse molaire, mal mesurée, est seulement située entre 80 et 100 g·mol⁻¹. Combien d'atomes de carbone sa molécule renferme-t-elle ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "x : y : z = 40,0/12 : 6,7 : 53,3/16 = 1 : 2 : 1, soit un motif CH₂O de 30 g·mol⁻¹. Seul le triple, 90 g·mol⁻¹, est dans l'intervalle : C₃H₆O₃, donc 3 carbones.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La combustion complète de 0,300 g d'un composé de masse molaire 60 g·mol⁻¹ forme 0,440 g de CO₂ et 0,180 g d'eau, sans autre produit. Combien de moles de O₂ une mole du composé consomme-t-elle ? Donnée : M(O₂) = 32 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "La masse se conserve : m(O₂) = 0,440 + 0,180 − 0,300 = 0,320 g, soit 0,010 mol. Le composé représente 0,300 / 60 = 0,0050 mol : il faut 2 mol de O₂ par mole.",
+      "difficulty": 3
+    }
+  ]
+}
