@@ -44,12 +44,12 @@ Observation : on ferme K ; le milliampèremètre indique un courant d'intensité
 **Erreur : dire que l'eau pure est un isolant.** La conclusion tente, car une petite lampe placée dans le circuit resterait éteinte. Mais le milliampèremètre, plus sensible, détecte un courant : l'eau pure conduit, très faiblement.
 :::
 
-::: verifie À toi : la lampe éteinte
-Un élève remplace le milliampèremètre par une lampe. Elle ne brille pas. Peut-il conclure que l'eau distillée ne contient aucun ion ?
+::: verifie À toi : l'eau du robinet
+Dans le même montage, on remplace l'eau distillée par de l'eau du robinet. L'intensité devient nettement plus grande. Pourquoi ?
 
 ---
 
-Non. Une lampe ne brille que si le courant est assez intense. Ici il est très faible, car l'eau pure contient très peu d'ions. Seul un appareil sensible le met en évidence.
+L'eau du robinet contient des sels dissous, donc bien plus d'ions que l'eau distillée. Plus d'ions transportent les charges : le courant est plus intense. Dans l'eau distillée, il n'y a que les ions H₃O⁺ et OH⁻ venus de l'eau.
 :::
 
 ::: retenir
@@ -255,15 +255,15 @@ Qu'est-ce qui décide du caractère d'une solution ?
 Pourquoi ? Un acide apporte des ions H₃O⁺, plus nombreux que dans l'eau pure. Le produit étant constant, les ions OH⁻ deviennent moins nombreux. Pour une base, c'est l'inverse.
 
 ::: figure Les milieux à 25 °C : en allant vers la droite, [H₃O⁺] diminue et [OH⁻] augmente
-<svg viewBox="0 0 340 170"><title>Échelle des milieux à 25 °C : de [H₃O⁺] = 10⁰ à 10⁻¹⁴ mol·L⁻¹</title>
+<svg viewBox="0 0 340 180"><title>Échelle des milieux à 25 °C : de [H₃O⁺] = 10⁰ à 10⁻¹⁴ mol·L⁻¹</title>
 <polygon points="30,55 310,55 30,105" fill="#fecaca"/>
 <polygon points="310,55 310,105 30,105" fill="#bfdbfe"/>
 <rect x="30" y="55" width="280" height="50" fill="none" stroke="#0f172a" stroke-width="1.6"/>
 <path d="M170 45 V115" stroke="#0f172a" stroke-width="2" stroke-dasharray="4 3"/>
 <g font-size="12" text-anchor="middle" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="30" y="40">10⁰</text><text x="110" y="40">10⁻⁴</text><text x="170" y="40">10⁻⁷</text><text x="230" y="40">10⁻¹⁰</text><text x="310" y="40">10⁻¹⁴</text>
 <text x="30" y="124">10⁻¹⁴</text><text x="110" y="124">10⁻¹⁰</text><text x="170" y="124">10⁻⁷</text><text x="230" y="124">10⁻⁴</text><text x="310" y="124">10⁰</text>
-<text x="85" y="152">milieu acide</text><text x="170" y="152">neutre</text><text x="260" y="152">milieu basique</text></g>
-<g font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="10" y="18">[H₃O⁺] en mol·L⁻¹</text><text x="330" y="167" text-anchor="end">[OH⁻] en mol·L⁻¹ : graduations du bas</text></g>
+<text x="85" y="170">milieu acide</text><text x="170" y="170">neutre</text><text x="260" y="170">milieu basique</text></g>
+<g font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"><text x="10" y="18">[H₃O⁺] en mol·L⁻¹</text><text x="330" y="145" text-anchor="end">[OH⁻] en mol·L⁻¹ : graduations du bas</text></g>
 </svg>
 :::
 
@@ -304,13 +304,6 @@ Acide : [H₃O⁺] > [OH⁻] ; neutre : [H₃O⁺] = [OH⁻] ; basique : [H₃O�
 Une solution d'hydroxyde de potassium KOH est préparée avec 0,56 g de KOH par litre.
 Quelles sont les molarités de tous ses ions, et la solution est-elle neutre électriquement ?
 
-::: methode
-1. Calculer la concentration C du soluté.
-2. Écrire sa dissociation et en déduire les molarités de ses ions.
-3. Calculer l'autre ion de l'eau avec le produit.
-4. Vérifier : charges positives = charges négatives.
-:::
-
 ::: exemple La solution de potasse (M(KOH) = 56 g·mol⁻¹)
 
 1. n = 0,56 / 56 = 0,010 mol dans 1 L, donc C = 1,0·10⁻² mol·L⁻¹.
@@ -322,6 +315,13 @@ Quelles sont les molarités de tous ses ions, et la solution est-elle neutre él
 
 ::: piege
 **Erreur : confondre une solution électriquement neutre et une solution chimiquement neutre.** Le même mot sert aux deux. La potasse est électriquement neutre (charges + et − égales) mais basique ([OH⁻] > [H₃O⁺]).
+:::
+
+::: methode
+1. Calculer la concentration C du soluté.
+2. Écrire sa dissociation et en déduire les molarités de ses ions.
+3. Calculer l'autre ion de l'eau avec le produit.
+4. Vérifier : charges positives = charges négatives.
 :::
 
 ::: verifie À toi : l'acide nitrique

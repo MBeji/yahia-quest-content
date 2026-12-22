@@ -26,9 +26,9 @@ Chaque colonne montre la même chose : le pH est l'exposant de 10 changé de sig
 ::: exemple Lire la relation dans les deux sens
 
 1. La première solution a [H₃O⁺] = 10⁻³ mol·L⁻¹ : on compare à 10⁻ᵖᴴ, donc pH = 3.
-2. La seconde a [H₃O⁺] = 10⁻⁵ mol·L⁻¹ : son pH vaut 5. Elle contient 100 fois moins d'ions H₃O⁺.
+2. La seconde a [H₃O⁺] = 10⁻⁵ mol·L⁻¹ : son pH vaut 5. Elle contient, à volume égal, 100 fois moins d'ions H₃O⁺.
 3. Une autre solution a un pH de 5,7. Par la définition, [H₃O⁺] = 10⁻⁵·⁷ mol·L⁻¹.
-4. On donne 10⁰·³ = 2 : 10⁻⁵·⁷ = 10⁰·³ × 10⁻⁶, donc [H₃O⁺] = 2 × 10⁻⁶ mol·L⁻¹.
+4. On donne 10⁰·³ = 2 : 10⁻⁵·⁷ = 10⁰·³ × 10⁻⁶, donc [H₃O⁺] = 2 × 10⁻⁶ mol·L⁻¹ (10⁰·³ se lit « 10 puissance 0,3 » et s'écrit aussi 10^(0,3)).
 
 :::
 
@@ -37,8 +37,8 @@ Chaque colonne montre la même chose : le pH est l'exposant de 10 changé de sig
 :::
 
 ::: propriete
-**Domaine d'utilisation.** La relation [H₃O⁺] = 10⁻ᵖᴴ n'est pas valable pour les solutions de concentration supérieure à 10⁻² mol·L⁻¹, ni pour celles de concentration inférieure à 10⁻⁶ mol·L⁻¹.
-Cas limite : un acide chlorhydrique à 10⁻⁸ mol·L⁻¹ n'a pas un pH de 8. Un acide, même très dilué, ne devient pas basique.
+**Domaine d'utilisation.** On utilise cette relation pour une solution dont la concentration C en acide ou en base dissous est comprise entre 10⁻⁶ et 10⁻² mol·L⁻¹. C'est C qui doit être dans ce domaine, et non [H₃O⁺] : une soude à 10⁻³ mol·L⁻¹ a [H₃O⁺] = 10⁻¹¹ mol·L⁻¹ et un pH de 11.
+Cas limite : un acide chlorhydrique à 10⁻⁸ mol·L⁻¹ n'a pas un pH de 8. Les ions H₃O⁺ de l'eau ne sont plus négligeables : un acide, même très dilué, ne devient pas basique.
 :::
 
 ::: verifie
@@ -50,7 +50,7 @@ Une solution a un pH de 4,4. Écris [H₃O⁺], puis calcule-la avec 10⁰·⁶ 
 :::
 
 ::: retenir
-[H₃O⁺] = 10⁻ᵖᴴ, pour une concentration entre 10⁻⁶ et 10⁻² mol·L⁻¹ ; pH et [H₃O⁺] varient en sens inverse.
+[H₃O⁺] = 10⁻ᵖᴴ, pour une solution de concentration C entre 10⁻⁶ et 10⁻² mol·L⁻¹ ; pH et [H₃O⁺] varient en sens inverse.
 :::
 
 ## 🧮 Du pH aux concentrations de tous les ions
@@ -63,8 +63,8 @@ La définition du pH ne parle que de H₃O⁺ : comment atteindre les ions OH⁻
 
 1. Calculer [H₃O⁺] = 10⁻ᵖᴴ.
 2. Calculer [OH⁻] = 10⁻¹⁴ / [H₃O⁺].
-3. Relier à la concentration C avec l'équation : pour HCl ou HNO₃, [H₃O⁺] = C ; pour NaOH ou KOH, [OH⁻] = C.
-4. L'ion spectateur (Cl⁻, NO₃⁻, Na⁺, K⁺) a lui aussi la concentration C.
+3. Relier à la concentration C avec l'équation : pour HCl ou HNO₃, [H₃O⁺] = C ; pour NaOH ou KOH, [OH⁻] = C. Pour H₂SO₄, [H₃O⁺] = 2C ; pour Ca(OH)₂, [OH⁻] = 2C.
+4. L'ion spectateur (Cl⁻, NO₃⁻, Na⁺, K⁺, SO₄²⁻, Ca²⁺) a pour concentration C.
 
 Les ions apportés par l'eau elle-même sont alors négligeables.
 :::
@@ -106,7 +106,7 @@ Comment trouver le pH sans risque, et avec quelle précision ?
 
 ::: figure La méthode à la touche : une goutte sur le papier, puis la teinte comparée à la gamme témoin (couleurs d'illustration)
 <svg viewBox="0 0 340 210"><title>Méthode à la touche : une baguette dépose une goutte sur un morceau de papier pH posé dans un verre de montre, à côté de la gamme témoin</title>
-<path d="M30 130 Q100 190 170 130" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.8"/>
+<path d="M30 130 Q100 190 170 130" fill="none" stroke="#0f172a" stroke-width="1.8"/>
 <rect x="72" y="140" width="56" height="14" rx="2" fill="#facc15" stroke="#0f172a" stroke-width="1.4"/>
 <circle cx="100" cy="147" r="5" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
 <path d="M160 40 L106 130" stroke="#94a3b8" stroke-width="7" fill="none" stroke-linecap="round"/>
@@ -224,11 +224,11 @@ Sur la figure, aller vers la gauche, c'est augmenter [H₃O⁺] ; aller vers la 
 :::
 
 ::: verifie
-Un vinaigre a un pH de 3 et un lait de magnésie un pH de 10. Donne la nature de chacun et dis lequel contient le plus d'ions H₃O⁺.
+Un vinaigre a un pH de 3 et un lait de magnésie un pH de 10. Donne la nature de chacun et dis lequel a la plus grande concentration en ions H₃O⁺.
 
 ---
 
-Le vinaigre (pH < 7) est acide, le lait de magnésie (pH > 7) est basique. Le vinaigre, de plus petit pH, contient le plus d'ions H₃O⁺.
+Le vinaigre (pH < 7) est acide, le lait de magnésie (pH > 7) est basique. Le vinaigre, de plus petit pH, a la plus grande concentration en ions H₃O⁺.
 :::
 
 ::: retenir
