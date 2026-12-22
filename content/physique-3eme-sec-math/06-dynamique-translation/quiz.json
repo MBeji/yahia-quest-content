@@ -1,0 +1,134 @@
+{
+  "title": "Test de compréhension ⭐ : Dynamique d'un solide en translation",
+  "questions": [
+    {
+      "prompt": "Un pendule accroché au plafond d'une camionnette reste immobile par rapport à elle, mais incliné par rapport à la verticale. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La camionnette est immobile sur la route : son référentiel est galiléen"
+        },
+        {
+          "id": "b",
+          "text": "Le pendule est au repos, donc le référentiel de la camionnette est galiléen",
+          "misconceptionTag": "phys.dyn.referentiel-vehicule-galileen"
+        },
+        {
+          "id": "c",
+          "text": "La camionnette a une accélération, et son référentiel n'est pas galiléen"
+        },
+        {
+          "id": "d",
+          "text": "La camionnette roule droit à vitesse constante : son référentiel est galiléen",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'arrêt ou à vitesse constante en ligne droite, le poids et la tension du fil se compenseraient : le fil serait vertical. Un fil incliné et immobile montre que la boule a la même accélération que la camionnette, dont le référentiel n'est donc pas galiléen.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un chariot de 3,0 kg se déplace en ligne droite dans le sens opposé à i⃗. Sa vitesse passe uniformément de 8,0 m/s à 2,0 m/s en 3,0 s. Quelle est la coordonnée ΣF_x de la somme des forces sur l'axe de vecteur i⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6,0 N",
+          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "+2,0 N"
+        },
+        {
+          "id": "c",
+          "text": "+6,0 N"
+        },
+        {
+          "id": "d",
+          "text": "+8,0 N"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La coordonnée de la vitesse passe de −8,0 à −2,0 m/s : a_x = (−2,0 + 8,0)/3,0 = +2,0 m/s², puis ΣF_x = 3,0 × 2,0 = +6,0 N. La somme des forces est opposée au mouvement, qui est retardé. Le nombre 2,0 est l'accélération, pas la force.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un passager est debout dans une cabine d'ascenseur tirée par un câble. Le système étudié est {cabine + passager}. Quel bilan des forces extérieures est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les poids de la cabine et du passager, et la tension exercée par le câble"
+        },
+        {
+          "id": "b",
+          "text": "Poids de la cabine, poids du passager, tension du câble, action du plancher",
+          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+        },
+        {
+          "id": "c",
+          "text": "Poids de la cabine, tension du câble, action du passager sur le plancher",
+          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+        },
+        {
+          "id": "d",
+          "text": "Poids du passager, tension du câble, action du plancher sur le passager",
+          "misconceptionTag": "phys.dyn.forces-interieures-comptees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le passager fait partie du système : ses actions sur le plancher, et celles du plancher sur lui, sont intérieures. Restent les deux poids, exercés par la Terre, et la tension du câble.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un palet glisse sans frottement sur un plan incliné. On passe de α = 30° à α = 60°. Par quel facteur son accélération est-elle multipliée, environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,58",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "b",
+          "text": "1,0"
+        },
+        {
+          "id": "c",
+          "text": "1,7"
+        },
+        {
+          "id": "d",
+          "text": "2,0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a = g sin α : le rapport vaut sin 60°/sin 30° = 0,866/0,500 ≈ 1,7. L'angle double, mais pas l'accélération, car le sinus n'est pas proportionnel à l'angle. Le rapport des cosinus donnerait 0,58.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Parmi ces solides, lequel n'est PAS pseudo-isolé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un palet qui file en ligne droite à vitesse constante sur coussin d'air",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "Une valise au repos sur le tapis arrêté d'un aéroport"
+        },
+        {
+          "id": "c",
+          "text": "Un parachutiste qui descend verticalement à vitesse constante",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        },
+        {
+          "id": "d",
+          "text": "Une nacelle de grande roue qui tourne à vitesse de valeur constante"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un solide pseudo-isolé a un vecteur vitesse constant. La nacelle change de direction : son accélération n'est pas nulle. Les trois autres sont au repos ou en mouvement rectiligne uniforme, donc la somme des forces y est nulle, même lorsqu'ils avancent.",
+      "difficulty": 2
+    }
+  ]
+}

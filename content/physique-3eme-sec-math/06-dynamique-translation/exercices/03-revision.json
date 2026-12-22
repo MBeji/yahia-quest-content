@@ -1,0 +1,199 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Des référentiels aux mesures",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Parmi ces référentiels, coche ceux qui peuvent être considérés comme galiléens pour une expérience de quelques secondes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celui d'un train roulant en ligne droite à 200 km/h constants"
+        },
+        {
+          "id": "b",
+          "text": "Celui d'une voiture tournant dans un rond-point à 30 km/h"
+        },
+        {
+          "id": "c",
+          "text": "Celui du laboratoire du lycée, lié au sol"
+        },
+        {
+          "id": "d",
+          "text": "Celui d'un manège qui tourne régulièrement"
+        },
+        {
+          "id": "e",
+          "text": "Celui d'un ascenseur montant en ligne droite à vitesse constante"
+        },
+        {
+          "id": "f",
+          "text": "Celui d'un avion qui accélère sur la piste"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le laboratoire convient pour une durée courte ; le train et l'ascenseur sont en translation rectiligne uniforme par rapport à lui. Le rond-point et le manège changent la direction de la vitesse, l'avion en change la valeur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une force de 1 N appliquée seule à un wagonnet de 1000 kg lui communique une accélération de…",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 mm/s²"
+        },
+        {
+          "id": "b",
+          "text": "1 cm/s²"
+        },
+        {
+          "id": "c",
+          "text": "1 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "1000 m/s²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = F/m = 1/1000 = 0,001 m/s², soit 1 mm/s². Le newton donne 1 m/s² à une masse de 1 kg seulement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un solide est lancé vers le haut d'un plan incliné d'angle α, avec un frottement de valeur f. On prend i⃗ dirigé vers le BAS de la ligne de plus grande pente. Pendant la montée, que vaut a_x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a_x = g sin α + f/m"
+        },
+        {
+          "id": "b",
+          "text": "a_x = g sin α − f/m",
+          "misconceptionTag": "phys.dyn.frottement-sens-inchange"
+        },
+        {
+          "id": "c",
+          "text": "a_x = −g sin α + f/m"
+        },
+        {
+          "id": "d",
+          "text": "a_x = −g sin α − f/m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La composante du poids est dirigée vers le bas, donc positive. Le solide monte, le frottement s'oppose à lui et pointe aussi vers le bas, donc positif : a_x = g sin α + f/m. Écrire − f/m reprend le sens du frottement de la descente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux palets reliés par une tige, sur une table lisse (i⃗ et j⃗ : vecteurs unitaires perpendiculaires de son plan), ont à un instant les accélérations a⃗₁ = 6,0 i⃗ (m₁ = 1,0 kg) et a⃗₂ = 3,0 j⃗ (m₂ = 2,0 kg), en m/s². Quelle est la valeur de l'accélération de leur centre d'inertie, en m/s², arrondie au dixième ?",
+      "answerKey": {
+        "value": 2.8,
+        "unit": "m/s²",
+        "tolerance": 0.05
+      },
+      "explanation": "On a m a⃗_G = m₁ a⃗₁ + m₂ a⃗₂ = 6,0 i⃗ + 6,0 j⃗, avec m = 3,0 kg. Donc a⃗_G = 2,0 i⃗ + 2,0 j⃗ et a_G = 2√2 ≈ 2,8 m/s².",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un avion de 1,2.10⁴ kg se pose à 60 m/s sur un porte-avions ; un câble l'arrête sur 90 m, en mouvement rectiligne uniformément retardé (frottements négligés). Quelle est la valeur de la force exercée par le câble, en kN ?",
+      "answerKey": {
+        "value": 240,
+        "unit": "kN",
+        "tolerance": 1
+      },
+      "explanation": "0 − 60² = 2a × 90 donne a = −20 m/s². La somme des forces se réduit à celle du câble : F = 1,2.10⁴ × 20 = 2,4.10⁵ N = 240 kN, opposée au mouvement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile autoporteur, lâché sans vitesse sur une table à air inclinée (sans frottement), donne le graphe ci-dessous, x étant mesuré depuis son départ. Quel est l'angle d'inclinaison (g = 9,8 m/s²) ?\n<svg viewBox=\"0 0 340 200\"><title>Graphe de x en fonction de t² : droite passant par l'origine</title><line x1=\"60\" y1=\"25\" x2=\"60\" y2=\"165\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"60\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"165\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"120\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"165\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"180\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"240\" y1=\"25\" x2=\"240\" y2=\"165\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"240\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"165\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"300\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"60\" y1=\"165\" x2=\"300\" y2=\"165\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"52\" y=\"169\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"60\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"52\" y=\"134\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,7</text><line x1=\"60\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"52\" y=\"99\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,4</text><line x1=\"60\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"52\" y=\"64\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5,1</text><line x1=\"60\" y1=\"25\" x2=\"300\" y2=\"25\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"52\" y=\"29\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6,8</text><line x1=\"60\" y1=\"165\" x2=\"309\" y2=\"165\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"318,165 309,168.8 309,161.2\" fill=\"#0f172a\"/><line x1=\"60\" y1=\"165\" x2=\"60\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"60,12 63.8,21 56.2,21\" fill=\"#0f172a\"/><text x=\"318\" y=\"196\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t² (s²)</text><text x=\"68\" y=\"12\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><line x1=\"60\" y1=\"165\" x2=\"180\" y2=\"95\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><circle cx=\"60\" cy=\"165\" r=\"4\" fill=\"#1d4ed8\"/><circle cx=\"180\" cy=\"95\" r=\"4\" fill=\"#1d4ed8\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "10°",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        },
+        {
+          "id": "b",
+          "text": "20°"
+        },
+        {
+          "id": "c",
+          "text": "44°"
+        },
+        {
+          "id": "d",
+          "text": "70°",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite passe par l'origine et par (2,0 ; 3,4) : sa pente, 1,7 m/s², vaut a/2, donc a = 3,4 m/s². Puis sin α = 3,4/9,8 ≈ 0,35, soit α ≈ 20°. Prendre la pente pour a donne 10° ; prendre un cosinus donne 70°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une caisse de 50 kg, descendue par un câble vertical, freine en fin de course à 0,80 m/s² (g = 9,8 m/s²). Quelle est la tension du câble ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 N",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "b",
+          "text": "450 N",
+          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "490 N"
+        },
+        {
+          "id": "d",
+          "text": "530 N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La caisse descend en freinant : a⃗ est dirigée vers le haut. Sur un axe vers le haut, T − m g = m a, donc T = 50 × (9,8 + 0,80) = 530 N. La valeur 450 N oriente a⃗ comme la vitesse, 40 N oublie le poids, 490 N oublie l'accélération.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide est tiré vers le haut d'un plan incliné d'angle α par un fil de tension T faisant l'angle β au-dessus du plan, sans décoller. Quelle est la réaction normale du plan ?\n<svg viewBox=\"0 0 340 190\"><title>Solide sur un plan incliné d'angle α, tiré vers le haut de la pente par un fil faisant l'angle β au-dessus du plan</title><polygon points=\"40,78.6 257.5,180 40,180\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M219.5 180 A38 38 0 0 1 223.1 163.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"174\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><polygon points=\"139.7,125.1 179.6,143.7 190.6,120.1 150.7,101.5\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"165.1\" y1=\"122.6\" x2=\"97.2\" y2=\"90.9\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"165.1\" y1=\"122.6\" x2=\"124.4\" y2=\"64.4\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"119.2,57 127.5,62.2 121.3,66.6\" fill=\"#1d4ed8\"/><text x=\"113.2\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><path d=\"M121.6 102.3 A48 48 0 0 1 137.6 83.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"117.6\" y=\"86.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">β</text><circle cx=\"165.1\" cy=\"122.6\" r=\"4\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "R_N = m g cos α",
+          "misconceptionTag": "phys.dyn.reaction-egale-au-poids"
+        },
+        {
+          "id": "b",
+          "text": "R_N = m g cos α − T",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
+        },
+        {
+          "id": "c",
+          "text": "R_N = m g cos α − T sin β"
+        },
+        {
+          "id": "d",
+          "text": "R_N = m g sin α − T cos β",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur la normale au plan, l'accélération est nulle : R_N + T sin β − m g cos α = 0. Le fil soulève un peu le solide avec sa seule composante T sin β.",
+      "difficulty": 2
+    }
+  ]
+}
