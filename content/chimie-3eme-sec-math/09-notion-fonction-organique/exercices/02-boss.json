@@ -1,0 +1,144 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le cartographe des fonctions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Combien d'esters différents répondent à la formule brute C₄H₈O₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "misconceptionTag": "phys.fonc.ester-acide-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On répartit les carbones entre l'acide et l'alcool : méthanoate de propyle et de 1-méthyléthyle, éthanoate d'éthyle, propanoate de méthyle, soit 4 esters. Les 2 acides butanoïques ont aussi cette formule, mais ne sont pas des esters : 6 les compte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le produit d'hydratation d'un éthyne X rosit le réactif de Schiff. Quel est X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prop-1-yne"
+        },
+        {
+          "id": "b",
+          "text": "Le but-1-yne"
+        },
+        {
+          "id": "c",
+          "text": "Aucun : tout éthyne donne une cétone",
+          "misconceptionTag": "phys.fonc.ethyne-lui-meme-cetone"
+        },
+        {
+          "id": "d",
+          "text": "L'éthyne (acétylène)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le réactif de Schiff révèle un aldéhyde. Seul l'acétylène HC≡CH en donne un, l'éthanal. Le prop-1-yne donne la propan-2-one et le but-1-yne la butan-2-one, des cétones qui ne rosissent pas ce réactif.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Parmi tous les composés de formule brute C₄H₁₀O (alcools et éthers-oxydes), combien donnent par oxydation ménagée un composé qui précipite avec la D.N.P.H. ? Répondre par un entier.",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "Il y a 4 alcools et 3 éthers-oxydes. Le butan-1-ol et le 2-méthylpropan-1-ol (aldéhydes, l'oxydant étant en défaut) et le butan-2-ol (cétone) conviennent : 3. Le 2-méthylpropan-2-ol, tertiaire, et les éthers-oxydes ne s'oxydent pas ainsi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion complète d'une mole d'un ester saturé consomme 5 mol de dioxygène. Quelle est sa formule brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₃H₆O₂"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₈O₂"
+        },
+        {
+          "id": "c",
+          "text": "C₅H₁₀O₂"
+        },
+        {
+          "id": "d",
+          "text": "C₆H₁₂O₂"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour CₙH₂ₙO₂ : CₙH₂ₙO₂ + (3n − 2)/2 O₂ → n CO₂ + n H₂O. Avec (3n − 2)/2 = 5, on a n = 4 : C₄H₈O₂. La molécule apporte elle-même 2 atomes O, qu'il faut retrancher.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On déshydrate totalement 0,60 mol d'éthanol en éthène seul, puis 0,60 mol en éther-oxyde seul. Combien de moles d'eau le premier essai donne-t-il de plus que le second ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 mol",
+          "misconceptionTag": "phys.alc.deshydratation-inter-intra-confondues"
+        },
+        {
+          "id": "b",
+          "text": "0,30 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,60 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,90 mol"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Intramoléculaire : une eau par molécule, soit 0,60 mol. Intermoléculaire : une eau pour deux molécules, soit 0,30 mol. L'écart est de 0,30 mol. Trouver 0 suppose que les deux déshydratations perdent l'eau de la même façon.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déshydrate le propan-1-ol en dirigeant la réaction vers l'intramoléculaire, puis on hydrate le produit organique obtenu. Quel composé recueille-t-on majoritairement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le propan-1-ol, comme au départ"
+        },
+        {
+          "id": "b",
+          "text": "Le propan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "Le dipropyléther",
+          "misconceptionTag": "phys.alc.deshydratation-inter-intra-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Le propanal"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La déshydratation intramoléculaire donne le prop-1-ène. Son hydratation donne surtout le propan-2-ol : l'aller-retour déplace le groupe –OH. Le dipropyléther viendrait de la déshydratation entre deux molécules ; le propanal demanderait une oxydation.",
+      "difficulty": 3
+    }
+  ]
+}

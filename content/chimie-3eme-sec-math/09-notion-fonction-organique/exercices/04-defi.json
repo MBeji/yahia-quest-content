@@ -1,0 +1,128 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : De la famille au flacon",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On hydrate totalement 5,20 g d'éthyne, puis on oxyde entièrement le produit avec un excès d'oxydant. Quelle masse d'acide éthanoïque recueille-t-on, en g ? Arrondir au dixième. M : éthyne 26 ; acide éthanoïque 60 g·mol⁻¹.",
+      "answerKey": {
+        "value": 12.0,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(C₂H₂) = 5,20/26 = 0,200 mol. L'hydratation donne 0,200 mol d'éthanal, un aldéhyde, que l'excès d'oxydant transforme en 0,200 mol d'acide : m = 0,200 × 60 = 12 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On transforme 3,2 g de méthane en dichlorométhane CH₂Cl₂, seul dérivé chloré supposé formé. Quelle masse de dichlore, en g, est consommée ? Arrondir au dixième. M : CH₄ 16 ; Cl₂ 71 g·mol⁻¹.",
+      "answerKey": {
+        "value": 28.4,
+        "tolerance": 0.1,
+        "unit": "g"
+      },
+      "explanation": "n(CH₄) = 3,2/16 = 0,20 mol. CH₄ + 2 Cl₂ → CH₂Cl₂ + 2 HCl : il faut 0,40 mol de Cl₂, soit 0,40 × 71 = 28,4 g. La moitié du chlore part dans HCl.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On ne dispose, comme matière organique, que de prop-1-yne, avec de l'eau et un oxydant. Peut-on préparer l'acide propanoïque par hydratation puis oxydation ménagée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : on obtient le propanal, que l'on oxyde en acide",
+          "misconceptionTag": "phys.fonc.aldehyde-cetone-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Oui : on obtient la propan-2-one, que l'excès d'oxydant change en acide"
+        },
+        {
+          "id": "c",
+          "text": "Non : on obtient le propan-2-ol, que l'on ne peut oxyder"
+        },
+        {
+          "id": "d",
+          "text": "Non : on obtient la propan-2-one, que l'on ne peut oxyder ainsi"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le prop-1-yne n'est pas l'acétylène : son hydratation donne la cétone CH₃–CO–CH₃. Une cétone ne subit pas d'oxydation ménagée ; seul un aldéhyde mènerait à l'acide.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On part de 9,2 g d'éthanol. Une partie est oxydée en acide éthanoïque, le reste estérifie tout cet acide. En supposant toutes les réactions totales, quelle masse maximale d'ester peut-on obtenir, en g ? Arrondir au dixième. M : éthanol 46 ; ester 88 g·mol⁻¹.",
+      "answerKey": {
+        "value": 8.8,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "n(éthanol) = 9,2/46 = 0,200 mol. Une mole d'ester demande une mole d'alcool et une mole d'acide, issu d'une autre mole d'alcool : il faut 2 mol d'éthanol par mole d'ester, d'où 0,100 mol, soit 8,8 g.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un ester de formule C₄H₈O₂ est hydrolysé. L'alcool obtenu donne par oxydation ménagée une cétone. Quel est cet ester ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H–COO–CH₂–CH₂–CH₃",
+          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–COO–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "H–COO–CH(CH₃)–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH₂–COO–CH₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une cétone vient d'un alcool secondaire. Le seul alcool secondaire possible ici est le propan-2-ol, issu de H–COO–CH(CH₃)₂, le méthanoate de 1-méthyléthyle. Les autres esters libèrent le propan-1-ol, l'éthanol ou le méthanol, qui ne donnent pas de cétone.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les affirmations exactes sur les acides et les esters de formule C₃H₆O₂.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il existe un acide et deux esters"
+        },
+        {
+          "id": "b",
+          "text": "L'acide propanoïque est isomère de fonction de l'éthanoate de méthyle"
+        },
+        {
+          "id": "c",
+          "text": "Les deux esters sont des isomères de fonction"
+        },
+        {
+          "id": "d",
+          "text": "Le propanal compte parmi les isomères de ces composés"
+        },
+        {
+          "id": "e",
+          "text": "Chacun a une masse molaire de 74 g·mol⁻¹"
+        }
+      ],
+      "explanation": "Acide propanoïque, éthanoate de méthyle et méthanoate d'éthyle : M = 36 + 6 + 32 = 74 g·mol⁻¹. L'acide et un ester sont isomères de fonction. Les deux esters portent le même groupe : pas de fonction différente. Le propanal, C₃H₆O, n'est pas leur isomère.",
+      "difficulty": 3,
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      }
+    }
+  ]
+}
