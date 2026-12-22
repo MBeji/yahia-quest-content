@@ -131,7 +131,7 @@ Chaque point vert vaut x²/(17,3 − x)² à la date lue, et la ligne pointillé
 
 ::: propriete
 **Quand V se simplifie** — Si la somme des coefficients est la même à gauche et à droite, Π se calcule avec les quantités de matière.
-Cas limite : sans produit, Π = 0 ; si un réactif est absent, le dénominateur est nul et Π est infiniment grande. Π va donc de 0 à l'infini.
+Cas limite : sans produit, Π = 0 ; si un réactif est absent et que tous les produits sont présents, le dénominateur est nul et Π est infiniment grande. Π va donc de 0 à l'infini.
 :::
 
 ::: verifie À toi : un échange de proton

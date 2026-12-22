@@ -42,28 +42,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un mélange contient 0,30 mol d'acide, 0,60 mol d'alcool et 0,90 mol d'ester, à une température où K = 4. Parmi ces quantités d'eau ajoutées à ce mélange, laquelle provoque une hydrolyse ?",
+      "prompt": "Un mélange contient 0,30 mol d'acide, 0,60 mol d'alcool et 0,90 mol d'ester, sans eau, à une température où K = 4. Quelle quantité d'eau faut-il ajouter pour que le mélange soit à l'équilibre dès l'ajout ?",
       "options": [
         {
           "id": "a",
-          "text": "0,20 mol"
+          "text": "0,050 mol",
+          "misconceptionTag": "phys.eq.pi-inverse"
         },
         {
           "id": "b",
-          "text": "0,50 mol"
+          "text": "0,20 mol"
         },
         {
           "id": "c",
-          "text": "0,80 mol"
+          "text": "0,72 mol"
         },
         {
           "id": "d",
-          "text": "1,0 mol"
+          "text": "0,80 mol"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'hydrolyse se produit si Π > K, soit n(eau) × 0,90 / (0,30 × 0,60) > 4, c'est-à-dire n(eau) > 0,80 mol. Avec 0,80 mol le mélange est à l'équilibre, et seule la valeur 1,0 mol dépasse ce seuil.",
-      "difficulty": 3
+      "explanation": "Il faut Π = K dès l'ajout : 0,90 × n(eau) / (0,30 × 0,60) = 4, soit n(eau) = 0,72/0,90 = 0,80 mol. Prendre Π = 1 donne 0,20 ; oublier l'ester donne 0,72 ; renverser la fraction donne 0,050.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -89,25 +90,25 @@
     },
     {
       "type": "numeric",
-      "prompt": "Avec 1,0 mol d'acide et 1,0 mol d'un alcool primaire (K = 4), il se forme 0,667 mol d'ester. Avec un alcool secondaire (K = 2,25) et 1,0 mol d'acide, quelle quantité d'alcool faut-il pour former aussi 0,667 mol d'ester, en mol, à 0,01 près ?",
+      "prompt": "On mélange 1,0 mol d'acide, 1,0 mol d'un alcool secondaire et n mol de l'ester correspondant, sans eau (K = 2,25). À l'équilibre, il y a 0,50 mol d'eau. Calculer n, en mol, à 0,01 près.",
       "answerKey": {
-        "value": 1.26,
+        "value": 0.625,
         "tolerance": 0.01,
         "unit": "mol"
       },
-      "explanation": "À l'équilibre : acide 0,333, alcool n − 0,667, ester = eau = 0,667. K = 0,667² / (0,333 × (n − 0,667)) = 2,25 donne n − 0,667 = 0,593, soit n ≈ 1,26 mol : il faut un excès d'alcool.",
+      "explanation": "L'eau vient seulement de la réaction : x_f = 0,50 mol. À l'équilibre : acide = alcool = 0,50, ester = n + 0,50, eau = 0,50. K = (n + 0,50) × 0,50 / 0,50² = 2,25 donne n + 0,50 = 1,125, soit n = 0,625 mol.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour A + B ⇄ C + D en mélange équimolaire, quelle valeur minimale de K permet d'atteindre un taux d'avancement final de 0,99 ?",
+      "prompt": "Pour A + B ⇄ C + D, on mélange n mol de A et 2n mol de B, sans produits. Quelle valeur de K correspond à un taux d'avancement final de 0,99 ?",
       "options": [
         {
           "id": "a",
-          "text": "0,98"
+          "text": "9,8·10⁻¹"
         },
         {
           "id": "b",
-          "text": "99"
+          "text": "9,7·10¹"
         },
         {
           "id": "c",
@@ -118,8 +119,8 @@
           "text": "9,8·10³"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Avec n mol de chaque réactif, x_f = τ_f·n et K = (τ_f/(1 − τ_f))² = (0,99/0,01)² = 99² ≈ 9,8·10³, proche du repère 10⁴. La valeur 99 oublie le carré, 0,98 élève τ_f seul au carré.",
+      "correctOption": "b",
+      "explanation": "A est limitant : x_max = n et x_f = 0,99n. Il reste 0,01n de A et 2n − 0,99n = 1,01n de B, d'où K = 0,99² / (0,01 × 1,01) ≈ 97, soit 9,7·10¹. Le raccourci du mélange équimolaire donnerait 9,8·10³ ; doubler le reste de A pour trouver celui de B donne 4,9·10³.",
       "difficulty": 3
     }
   ]
