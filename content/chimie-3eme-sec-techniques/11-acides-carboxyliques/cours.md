@@ -214,13 +214,13 @@ On lit dans le tableau deux preuves distinctes : l'une sur le gaz, l'autre sur l
 1. Le BBT ajouté à la solution est jaune : des ions H₃O⁺ sont présents.
 2. Le zinc et le fer, plus réducteurs que H₂, dégagent un gaz qui détone : ils cèdent leurs électrons à H₃O⁺.
 3. Avec de la soude, le filtrat du zinc donne un précipité blanc, Zn(OH)₂, et celui du fer un précipité vert, Fe(OH)₂.
-4. Le cuivre, moins réducteur que H₂, ne change pas : seul un bac en cuivre résisterait à cette attaque.
+4. Le cuivre, moins réducteur que H₂, ne dégage aucun gaz : les ions H₃O⁺ ne l'attaquent pas. (À l'air, il se corrode pourtant lentement : ce n'est pas un bon bac de stockage.)
 
 :::
 
 ::: piege
 **Erreur : annoncer du dioxyde de carbone parce que l'acide est organique.** Le métal donne des électrons aux ions H₃O⁺, le gaz est H₂ et la chaîne carbonée reste intacte dans l'ion carboxylate.
-**Autre erreur : croire qu'un acide attaque tout métal.** Le cuivre reste intact, même après une longue attente.
+**Autre erreur : croire qu'un acide attaque tout métal.** Le cuivre, moins réducteur que H₂, n'est pas attaqué par les ions H₃O⁺ : aucune bulle n'apparaît, même après une longue attente.
 :::
 
 ::: propriete
@@ -236,7 +236,7 @@ Al → Al³⁺ + 3 e⁻ et 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. On échange 6
 :::
 
 ::: retenir
-BBT jaune ; métal plus réducteur que H₂ + H₃O⁺ → cation métallique + H₂ (le cuivre résiste).
+BBT jaune ; métal plus réducteur que H₂ + H₃O⁺ → cation métallique + H₂ (pas de H₂ avec le cuivre).
 :::
 
 ## ⚖️ Retrouver un acide par le gaz qu'il dégage
@@ -291,12 +291,12 @@ Que devient la matière des deux molécules ?
 $$ R–COOH + R'–OH ⇆ R–COO–R' + H₂O $$
 :::
 
-| Acide | Alcool | Ester | Odeur |
+| Formule de l'ester (chaînes linéaires) | Alcool | Ester | Odeur |
 | --- | --- | --- | --- |
-| acide éthanoïque | butan-1-ol | éthanoate de butyle | banane |
-| acide butanoïque | éthanol | butanoate d'éthyle | ananas |
-| acide éthanoïque | pentan-1-ol | éthanoate de pentyle | poire |
-| acide éthanoïque | octan-1-ol | éthanoate d'octyle | orange |
+| CH₃–COO–(CH₂)₃–CH₃ | butan-1-ol | éthanoate de butyle | banane |
+| CH₃–(CH₂)₂–COO–CH₂–CH₃ | éthanol | butanoate d'éthyle | ananas |
+| CH₃–COO–(CH₂)₄–CH₃ | pentan-1-ol | éthanoate de pentyle | poire |
+| CH₃–COO–(CH₂)₇–CH₃ | octan-1-ol | éthanoate d'octyle | orange |
 
 Chaque nom du tableau se lit en deux temps : la partie en « oate » vient de l'acide, le second mot vient de la chaîne de l'alcool.
 
@@ -358,8 +358,8 @@ Suffit-il de mélanger les deux liquides et d'attendre quelques secondes ?
 <path d="M228 66 L250 172 Q270 184 290 172 L312 66" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M270 178 V212" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M244 214 H296" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="270" y="113" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">phase ester</text>
-<text x="270" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">eau salée</text>
+<text x="270" y="113" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">phase ester</text>
+<text x="270" y="149" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">eau salée</text>
 <text x="270" y="245" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">décantation</text>
 </svg>
 :::
