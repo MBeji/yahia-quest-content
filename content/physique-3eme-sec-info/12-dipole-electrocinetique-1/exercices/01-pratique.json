@@ -1,0 +1,152 @@
+{
+  "title": "⭐ Exercice : Flèches, signes et caractéristiques",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Observe les flèches. Quelle convention est utilisée, et comment s'écrit alors la puissance du dipôle ?\n<svg viewBox=\"0 0 340 84\"><title>Dipôle D entre A et B : la flèche du courant i et la flèche de la tension u vont toutes deux vers B</title><line x1=\"98\" y1=\"55\" x2=\"145\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"195\" y1=\"55\" x2=\"242\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"98\" cy=\"55\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"242\" cy=\"55\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"98\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"242\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><rect x=\"145\" y=\"41\" width=\"50\" height=\"28\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"170\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><line x1=\"114\" y1=\"55\" x2=\"127\" y2=\"55\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"136,55 127,59 127,51\" fill=\"#1d4ed8\"/><text x=\"125\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">i</text><line x1=\"148\" y1=\"30\" x2=\"183\" y2=\"30\" stroke=\"#b45309\" stroke-width=\"2.4\"/><polygon points=\"192,30 183,34 183,26\" fill=\"#b45309\"/><text x=\"170\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convention récepteur, p = u·i",
+          "misconceptionTag": "phys.dip.convention-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Convention générateur, p = u·i",
+          "misconceptionTag": "phys.dip.puissance-signe-convention-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Convention générateur, p = − u·i"
+        },
+        {
+          "id": "d",
+          "text": "Convention récepteur, donc p = − u·i",
+          "misconceptionTag": "phys.dip.convention-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux flèches ont le même sens : c'est la convention générateur, où la puissance s'écrit p = − u·i. La convention récepteur correspond à des flèches de sens contraires.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une petite pompe, étudiée en convention récepteur, est sous u = 12 V et traversée par i = 150 mA. Calcule la puissance p, en watts.",
+      "answerKey": {
+        "value": 1.8,
+        "tolerance": 0.02,
+        "unit": "W"
+      },
+      "explanation": "On convertit l'intensité : 150 mA = 0,150 A. En convention récepteur p = u·i = 12 × 0,150 = 1,8 W ✓, positive : la pompe reçoit cette puissance.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Voici la caractéristique d'un composant. Que montre-t-elle sur le domaine tracé ?\n<svg viewBox=\"0 0 340 200\"><title>Caractéristique I = f(U) d’un composant : intensité nulle de −6 V à 3 V, puis courbe montant jusqu’à 40 mA pour 4,5 V</title><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"83.3\" y1=\"30\" x2=\"83.3\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"126.7\" y1=\"30\" x2=\"126.7\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"213.3\" y1=\"30\" x2=\"213.3\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"256.7\" y1=\"30\" x2=\"256.7\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"300\" y1=\"30\" x2=\"300\" y2=\"180\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"105\" x2=\"300\" y2=\"105\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"55\" x2=\"300\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"155\" x2=\"303\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"312,155 303,159 303,151\" fill=\"#0f172a\"/><line x1=\"170\" y1=\"180\" x2=\"170\" y2=\"27\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"170,18 174,27 166,27\" fill=\"#0f172a\"/><line x1=\"40\" y1=\"152\" x2=\"40\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"40\" y=\"169\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−6</text><line x1=\"83.3\" y1=\"152\" x2=\"83.3\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"83.3\" y=\"169\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text><line x1=\"126.7\" y1=\"152\" x2=\"126.7\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"126.7\" y=\"169\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"213.3\" y1=\"152\" x2=\"213.3\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"213.3\" y=\"169\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"256.7\" y1=\"152\" x2=\"256.7\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"256.7\" y=\"169\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"300\" y1=\"152\" x2=\"300\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"300\" y=\"169\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"167\" y1=\"130\" x2=\"173\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"164\" y=\"133.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"167\" y1=\"105\" x2=\"173\" y2=\"105\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"164\" y=\"108.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"167\" y1=\"80\" x2=\"173\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"164\" y=\"83.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><line x1=\"167\" y1=\"55\" x2=\"173\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"164\" y=\"58.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"167\" y1=\"30\" x2=\"173\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"164\" y=\"33.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">50</text><text x=\"310\" y=\"148\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">U (V)</text><text x=\"178\" y=\"22\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I (mA)</text><text x=\"164\" y=\"168\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><path d=\"M40 155 L235 155\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><path d=\"M235 155 C238.6 150 242.2 146.7 245.8 140 C249.4 133.3 253.1 122.9 256.7 110 C260.3 97.1 263.9 73.3 267.5 55\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est non linéaire mais bien symétrique",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+        },
+        {
+          "id": "b",
+          "text": "Il est dissymétrique mais linéaire"
+        },
+        {
+          "id": "c",
+          "text": "Il est linéaire et aussi symétrique",
+          "misconceptionTag": "phys.dip.symetrie-caracteristique-mal-reconnue"
+        },
+        {
+          "id": "d",
+          "text": "Il est non linéaire et dissymétrique"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La courbe n'est pas une droite : le composant n'est pas linéaire. Sous + 4 V il laisse passer 18 mA, sous − 4 V rien : la courbe n'est pas symétrique par rapport à O.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On a relevé la caractéristique d'un composant pour U > 0. Que faut-il faire pour relever la partie U < 0 avec le même montage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Permuter les bornes du composant dans le circuit"
+        },
+        {
+          "id": "b",
+          "text": "Permuter seulement les deux fils du voltmètre",
+          "misconceptionTag": "phys.dip.fleche-change-grandeur-reelle"
+        },
+        {
+          "id": "c",
+          "text": "Pousser le curseur du rhéostat à l'autre extrémité"
+        },
+        {
+          "id": "d",
+          "text": "Permuter seulement les deux fils de l'ampèremètre",
+          "misconceptionTag": "phys.dip.fleche-change-grandeur-reelle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut que le courant traverse réellement le composant dans l'autre sens : on permute ses bornes. Retourner un appareil de mesure change le signe affiché, pas le courant dans le composant, et le rhéostat ne fait que modifier la valeur de l'intensité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un résistor, étudié en convention récepteur, est parcouru par i = − 30 mA. Que peut-on dire de la tension u ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est positive",
+          "misconceptionTag": "phys.dip.signe-puissance-mal-interprete"
+        },
+        {
+          "id": "b",
+          "text": "Elle est négative"
+        },
+        {
+          "id": "c",
+          "text": "Elle est nulle"
+        },
+        {
+          "id": "d",
+          "text": "Son signe dépend de sa résistance"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un résistor est passif, donc toujours récepteur : p = u·i > 0. Comme i est négative, u est négative aussi. La résistance fixe la valeur de u, pas son signe ; et un courant non nul impose ici une tension non nulle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un dipôle est étudié en convention récepteur. On retourne seulement la flèche de i, en gardant celle de u. Que devient la puissance p du dipôle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle change de signe, car i change de signe",
+          "misconceptionTag": "phys.dip.fleche-change-grandeur-reelle"
+        },
+        {
+          "id": "b",
+          "text": "Elle devient nulle, car les deux signes se compensent",
+          "misconceptionTag": "phys.dip.fleche-change-grandeur-reelle"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne change pas : on a p = − u·i"
+        },
+        {
+          "id": "d",
+          "text": "Elle change de signe, car on garde p = u·i",
+          "misconceptionTag": "phys.dip.puissance-signe-convention-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après le retournement, u et i sont fléchés dans le même sens : convention générateur, p = − u·i. La nouvelle intensité est l'opposée de l'ancienne ; les deux changements de signe se compensent et p garde sa valeur, qui ne dépend pas de nos flèches.",
+      "difficulty": 2
+    }
+  ]
+}
