@@ -2,7 +2,7 @@
 
 > 💡 «Une flèche, un volant, un train : ce qui est en mouvement garde une réserve. Le théorème de l'énergie cinétique dit comment les forces la remplissent ou la vident.»
 
-La dynamique relie les forces à l'accélération. Ce chapitre les relie directement à la vitesse, en comparant deux états sans suivre le mouvement date par date. Huit notions le construisent : l'énergie cinétique d'un point et d'un système, celle d'un solide en rotation, le travail, le théorème, sa méthode, les forces intérieures, la force de liaison et les chocs. On suppose acquis le moment d'inertie, la relation v = R θ' et la deuxième loi de Newton. Sauf mention contraire, g = 9,8 m/s² et le référentiel terrestre est supposé galiléen.
+La dynamique relie les forces à l'accélération. Ce chapitre les relie directement à la vitesse, en comparant deux états sans suivre le mouvement date par date. Huit notions le construisent : l'énergie cinétique d'un point et d'un système, celle d'un solide en rotation, le travail, le théorème, sa méthode, les forces intérieures, la force de liaison et les chocs. On suppose acquis le moment d'inertie, la relation v = R θ' et la deuxième loi de Newton. Les nombres des situations et des exemples sont des valeurs d'illustration. Sauf mention contraire, g = 9,8 m/s² et le référentiel terrestre est supposé galiléen.
 
 ## 🏹 L'énergie cinétique d'un point et d'un système
 
@@ -248,11 +248,11 @@ Système, référentiel, deux états, travaux, théorème.
 
 ## ⛸️ Les forces intérieures
 
-Deux patineurs immobiles, de 50 kg et 75 kg, se repoussent des deux mains. Ils partent à 1,8 m/s et 1,2 m/s.
+Deux patineurs immobiles, de 50 kg et 75 kg, se repoussent des deux mains. Ils partent à 1,8 m/s et 1,2 m/s (valeurs d'illustration).
 Aucune force extérieure ne les pousse le long de la glace : d'où vient leur énergie cinétique ?
 
 ::: definition
-**Système indéformable ou déformable** — Dans un système indéformable, les forces intérieures s'annulent deux à deux et la somme de leurs travaux est nulle. Dans un système déformable, cette somme n'est pas nécessairement nulle.
+**Système indéformable ou déformable** — Les forces intérieures s'annulent toujours deux à deux. Dans un système indéformable, la somme de leurs travaux est nulle ; dans un système déformable, elle ne l'est pas nécessairement.
 :::
 
 ::: figure Avant : au repos. Après : départ en sens opposés, le plus léger le plus vite
@@ -274,7 +274,7 @@ Sur la figure, les deux flèches sont dans le rapport 3 à 2, comme les vitesses
 :::
 
 ::: propriete
-**Exemples** — Ressort qui se détend entre deux solides, accident entre deux véhicules : seuls les travaux intérieurs font varier Ec de l'ensemble. Une force intérieure de frottement, qui permet un transfert d'énergie vers l'extérieur, est dite **dissipative**. Cas limite : les tensions d'une courroie inextensible qui ne glisse pas ont un travail total nul.
+**Exemples** — Ressort qui se détend entre deux solides, accident entre deux véhicules : pendant la détente ou le choc, très brefs, les travaux intérieurs sont pratiquement seuls à faire varier Ec de l'ensemble. Une force intérieure de frottement, qui permet un transfert d'énergie vers l'extérieur, est dite **dissipative**. Cas limite : les tensions d'une courroie inextensible qui ne glisse pas ont un travail total nul. Une force dont le point d'application reste immobile ne travaille pas, même si elle accélère G : c'est le cas du sol sous les pieds d'un sauteur.
 :::
 
 ::: verifie À toi : des jumeaux
@@ -342,7 +342,7 @@ L'énergie cinétique est-elle conservée ?
 **Choc élastique, choc inélastique** — Un choc entre deux solides est **élastique** s'il conserve l'énergie cinétique du système des deux ; il est **inélastique** sinon. Au **choc mou**, les deux solides restent accrochés après le choc.
 :::
 
-::: figure Choc sans adhésif : les vitesses après le choc ont été mesurées
+::: figure Choc sans adhésif : vitesses avant et après (valeurs d'illustration)
 <svg viewBox="0 0 340 140"><title>Choc élastique : avant, S1 de 0,30 kg avance à 1,2 m/s vers S2 de 0,15 kg au repos ; après, S1 avance à 0,40 m/s et S2 à 1,6 m/s, flèches à la même échelle</title><text x="20" y="20" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">avant</text><text x="20" y="90" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">après</text><line x1="20.0" y1="60.0" x2="320.0" y2="60.0" stroke="#94a3b8" stroke-width="1.8"/><line x1="20.0" y1="130.0" x2="320.0" y2="130.0" stroke="#94a3b8" stroke-width="1.8"/><rect x="60.0" y="34.0" width="56" height="26" rx="3" fill="#0f6e56" fill-opacity="0.18" stroke="#0f172a" stroke-width="1.8"/><rect x="200.0" y="34.0" width="36" height="26" rx="3" fill="#1d4ed8" fill-opacity="0.18" stroke="#0f172a" stroke-width="1.8"/><line x1="118.0" y1="47.0" x2="157.0" y2="47.0" stroke="#b91c1c" stroke-width="2.4"/><polygon points="166.0,47.0 157.0,51.0 157.0,43.0" fill="#b91c1c"/><text x="143" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1,2 m/s</text><text x="88" y="51" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S₁</text><text x="218" y="51" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S₂</text><rect x="110.0" y="104.0" width="56" height="26" rx="3" fill="#0f6e56" fill-opacity="0.18" stroke="#0f172a" stroke-width="1.8"/><rect x="215.0" y="104.0" width="36" height="26" rx="3" fill="#1d4ed8" fill-opacity="0.18" stroke="#0f172a" stroke-width="1.8"/><line x1="168.0" y1="117.0" x2="175.0" y2="117.0" stroke="#b91c1c" stroke-width="2.4"/><polygon points="184.0,117.0 175.0,121.0 175.0,113.0" fill="#b91c1c"/><line x1="253.0" y1="117.0" x2="308.0" y2="117.0" stroke="#1d4ed8" stroke-width="2.4"/><polygon points="317.0,117.0 308.0,121.0 308.0,113.0" fill="#1d4ed8"/><text x="180" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,40</text><text x="284" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1,6 m/s</text><text x="138" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S₁</text><text x="233" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">S₂</text><text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,30 kg</text><text x="218" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">0,15 kg au repos</text></svg>
 :::
 
@@ -351,7 +351,7 @@ Sur la figure, S₁ continue plus lentement et S₂ part plus vite que S₁ n'ar
 ::: exemple Le même choc, sans puis avec adhésif
 
 1. Avant : Ec = ½ × 0,30 × 1,2² = 0,216 J (S₂ est au repos).
-2. Sans adhésif, on mesure 0,40 m/s et 1,6 m/s : ½ × 0,30 × 0,40² + ½ × 0,15 × 1,6² = 0,024 + 0,192 = 0,216 J. Le choc est élastique.
+2. Sans adhésif, on relève 0,40 m/s et 1,6 m/s (valeurs d'illustration) : ½ × 0,30 × 0,40² + ½ × 0,15 × 1,6² = 0,024 + 0,192 = 0,216 J. Le choc est élastique.
 3. Avec adhésif, l'ensemble avance à 0,80 m/s : ½ × 0,45 × 0,80² = 0,144 J.
 4. Il manque 0,072 J, soit un tiers : le choc mou est inélastique, à cause du travail résistant des forces intérieures.
 
@@ -362,7 +362,7 @@ Sur la figure, S₁ continue plus lentement et S₂ part plus vite que S₁ n'ar
 :::
 
 ::: propriete
-**Pendules et pâte** — Deux boules de même masse au bout de fils : le théorème appliqué à la descente et à la montée donne Ec = m g l (1 − cos α) juste avant et E'c = m g l (1 − cos β) juste après. Si β = α, le choc est élastique. Cas limite : β < α, le choc ne l'est pas.
+**Pendules et pâte** — Deux boules de même masse m, au bout de fils de longueur l ; la première, lâchée à l'angle α, s'immobilise au choc. Le théorème donne Ec = m g l (1 − cos α) juste avant et E'c = m g l (1 − cos β) juste après, β étant l'angle atteint par la seconde. Si β = α, le choc est élastique. Cas limite : si les boules restent collées, c'est l'ensemble de masse 2 m qui remonte, moins haut.
 :::
 
 ::: verifie À toi : le verdict

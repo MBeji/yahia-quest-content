@@ -29,35 +29,34 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un treuil est un cylindre plein de masse M et de rayon R (J = ½ M R²), mobile sans frottement autour de son axe. Un objet de masse m, pendu à un fil enroulé sur lui, est lâché sans vitesse. Quelle vitesse a-t-il après être descendu de h ?",
+      "prompt": "Un treuil est un cylindre plein de masse M et de rayon R (J = ½ M R²), mobile autour de son axe. Un objet de masse m, pendu à un fil enroulé sur lui, descend sans que le fil glisse. Quelle fraction de l'énergie cinétique du système {treuil + objet} est portée par le treuil ?",
       "options": [
         {
           "id": "a",
-          "text": "√(2 g h)",
-          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+          "text": "2 m/(2 m + M)"
         },
         {
           "id": "b",
-          "text": "√(2 m g h / (m + M))",
+          "text": "M/(m + M)",
           "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
         },
         {
           "id": "c",
-          "text": "√(4 m g h / (2 m + M))"
+          "text": "M/(2 m + M)"
         },
         {
           "id": "d",
-          "text": "√(4 m g h / (4 m + M))",
+          "text": "M/(4 m + M)",
           "misconceptionTag": "phys.ec.facteur-demi-oublie"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ec totale = ½ m v² + ½ J (v/R)² = (2m + M) v²/4 ; elle vaut m g h, d'où v² = 4 m g h/(2m + M). √(2 g h) oublie le treuil ; (m + M) lui donne J = M R² ; la dernière oublie le ½ de la translation.",
+      "explanation": "Avec θ' = v/R, le treuil porte ½ J θ'² = ¼ M v² et l'objet ½ m v². La fraction vaut ¼ M/(¼ M + ½ m) = M/(2 m + M). La première est la part de l'objet ; la deuxième prend J = M R² ; la dernière oublie le ½ de l'objet.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Un palet de 0,20 kg, lâché sans vitesse à 0,45 m au-dessus d'un plan horizontal sur une pente lisse, heurte en bas un palet de 0,10 kg au repos et s'y accroche. On mesure que l'ensemble part aux 2/3 de la vitesse du premier, puis s'arrête sur le plan où le frottement total vaut 0,60 N. Quelle distance parcourt-il, en m (g = 9,8 m/s², à 2 décimales) ?",
+      "prompt": "Un palet de 0,20 kg, lâché sans vitesse à 0,45 m au-dessus d'un plan horizontal sur une pente lisse, heurte en bas un palet de 0,10 kg au repos et s'y accroche. L'ensemble part aux 2/3 de la vitesse du premier, puis s'arrête sur le plan où le frottement total vaut 0,60 N. Quelle distance parcourt-il, en m (g = 9,8 m/s², à 2 décimales) ?",
       "answerKey": {
         "value": 0.98,
         "unit": "m",
@@ -68,27 +67,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Sur un banc à coussin d'air, A (0,20 kg) arrive à 0,90 m/s sur B (0,40 kg) immobile. Après le choc, A recule à 0,10 m/s et B avance à 0,50 m/s. Coche les affirmations exactes.",
+      "prompt": "Sur un banc à coussin d'air, A (0,30 kg, vers l'est) et B (0,10 kg, vers l'ouest) avancent l'un vers l'autre, chacun à 1,0 m/s. Après le choc, A est immobile et B repart vers l'est à 2,0 m/s. Coche les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Le système perd 0,030 J au choc"
+          "text": "Le choc est élastique"
         },
         {
           "id": "b",
-          "text": "Le choc est inélastique mais pas mou"
+          "text": "B reçoit 0,15 J pendant le choc"
         },
         {
           "id": "c",
-          "text": "B reçoit moins d'énergie que A n'en cède"
+          "text": "Le système possède 0,20 J avant le choc"
         },
         {
           "id": "d",
-          "text": "Le choc est élastique, car A repart en arrière"
+          "text": "Le choc est inélastique, car A s'est arrêté"
         },
         {
           "id": "e",
-          "text": "B reçoit toute l'énergie que A a cédée"
+          "text": "Le système possède 0,10 J avant le choc"
         }
       ],
       "answerKey": {
@@ -98,12 +97,12 @@
           "c"
         ]
       },
-      "explanation": "Avant : 0,081 J. Après : 0,001 + 0,050 = 0,051 J, soit 0,030 J perdus. Les chariots se séparent, donc le choc n'est pas mou. A cède 0,080 J et B n'en reçoit que 0,050 J. Le sens de la vitesse ne dit rien de la conservation.",
+      "explanation": "Avant : 0,15 + 0,05 = 0,20 J ; après : 0 + 0,20 = 0,20 J, donc le choc est élastique. B passe de 0,05 à 0,20 J : il reçoit les 0,15 J cédés par A. L'arrêt de A seul ne dit rien du système. 0,10 J vient de la soustraction 0,15 − 0,05, or les énergies s'ajoutent quel que soit le sens.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Le solide, assimilé à un point de 0,50 kg, est lancé en A sur la piste de la figure. L'arc AB a pour rayon r = 0,50 m, la partie horizontale BC mesure l = 1,0 m et subit un frottement de 2,0 N ; les arcs sont lisses.\n<svg viewBox=\"0 0 300 180\"><title>Piste : arc AB de rayon r et d'angle 60° descendant jusqu'à B, partie horizontale BC de longueur l avec frottement, demi-cercle CD de rayon r montant jusqu'au sommet D</title><polyline points=\"35.4,130.0 36.5,131.8 37.6,133.5 38.9,135.2 40.3,136.8 41.7,138.3 43.2,139.7 44.8,141.1 46.5,142.4 48.2,143.5 50.0,144.6 51.8,145.6 53.7,146.5 55.7,147.3 57.6,148.0 59.6,148.6 61.7,149.1 63.7,149.5 65.8,149.8 67.9,149.9 70.0,150.0 210.0,150.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"210.0,150.0 214.2,149.8 218.3,149.1 222.4,148.0 226.3,146.5 230.0,144.6 233.5,142.4 236.8,139.7 239.7,136.8 242.4,133.5 244.6,130.0 246.5,126.3 248.0,122.4 249.1,118.3 249.8,114.2 250.0,110.0 249.8,105.8 249.1,101.7 248.0,97.6 246.5,93.7 244.6,90.0 242.4,86.5 239.7,83.2 236.8,80.3 233.5,77.6 230.0,75.4 226.3,73.5 222.4,72.0 218.3,70.9 214.2,70.2 210.0,70.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"70.0,150.0 210.0,150.0\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"110.0\" x2=\"35.4\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"70.0\" y1=\"110.0\" x2=\"70.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"70.0\" cy=\"110.0\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"210.0\" cy=\"110.0\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"70.0,127.0 69.3,127.0 68.5,126.9 67.8,126.9 67.0,126.7 66.3,126.6 65.6,126.4 64.9,126.2 64.2,126.0 63.5,125.7 62.8,125.4 62.2,125.1 61.5,124.7 60.9,124.3 60.2,123.9 59.7,123.5 59.1,123.0 58.5,122.5 58.0,122.0 57.5,121.5 57.0,120.9 56.5,120.3 56.1,119.8 55.7,119.1 55.3,118.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"57\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60°</text><circle cx=\"35.4\" cy=\"130.0\" r=\"5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"35.4\" y1=\"130.0\" x2=\"45.9\" y2=\"148.2\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"50.4,156.0 42.4,150.2 49.3,146.2\" fill=\"#1d4ed8\"/><text x=\"23.359\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"31.359\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v⃗A</text><text x=\"70\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"140\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">frottement</text><text x=\"140\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">l</text><circle cx=\"210.0\" cy=\"70.0\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"212\" y=\"61\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"72\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O₁</text><text x=\"198\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O₂</text><line x1=\"210.0\" y1=\"110.0\" x2=\"250.0\" y2=\"110.0\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"230\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">r</text></svg>\nQuelle est la valeur minimale de la vitesse en A pour atteindre D sans décoller, en m/s (g = 9,8 m/s², à 2 décimales) ?",
+      "prompt": "Le solide, assimilé à un point de 0,50 kg, est lancé en A sur la piste de la figure. L'arc AB a pour rayon r = 0,50 m, la partie horizontale BC mesure l = 1,0 m et subit un frottement de 2,0 N ; les arcs sont lisses.\n<svg viewBox=\"0 0 300 180\"><title>Piste : arc AB de rayon r et d'angle 60° descendant jusqu'à B, partie horizontale BC de longueur l avec frottement, demi-cercle CD de rayon r montant jusqu'au sommet D</title><polyline points=\"35.4,130.0 36.5,131.8 37.6,133.5 38.9,135.2 40.3,136.8 41.7,138.3 43.2,139.7 44.8,141.1 46.5,142.4 48.2,143.5 50.0,144.6 51.8,145.6 53.7,146.5 55.7,147.3 57.6,148.0 59.6,148.6 61.7,149.1 63.7,149.5 65.8,149.8 67.9,149.9 70.0,150.0 210.0,150.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"210.0,150.0 214.2,149.8 218.3,149.1 222.4,148.0 226.3,146.5 230.0,144.6 233.5,142.4 236.8,139.7 239.7,136.8 242.4,133.5 244.6,130.0 246.5,126.3 248.0,122.4 249.1,118.3 249.8,114.2 250.0,110.0 249.8,105.8 249.1,101.7 248.0,97.6 246.5,93.7 244.6,90.0 242.4,86.5 239.7,83.2 236.8,80.3 233.5,77.6 230.0,75.4 226.3,73.5 222.4,72.0 218.3,70.9 214.2,70.2 210.0,70.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polyline points=\"70.0,150.0 210.0,150.0\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"110.0\" x2=\"35.4\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"70.0\" y1=\"110.0\" x2=\"70.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"70.0\" cy=\"110.0\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"210.0\" cy=\"110.0\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"110.0\" x2=\"210.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"70.0,127.0 69.3,127.0 68.5,126.9 67.8,126.9 67.0,126.7 66.3,126.6 65.6,126.4 64.9,126.2 64.2,126.0 63.5,125.7 62.8,125.4 62.2,125.1 61.5,124.7 60.9,124.3 60.2,123.9 59.7,123.5 59.1,123.0 58.5,122.5 58.0,122.0 57.5,121.5 57.0,120.9 56.5,120.3 56.1,119.8 55.7,119.1 55.3,118.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"57\" y=\"138\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60°</text><circle cx=\"35.4\" cy=\"130.0\" r=\"5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"35.4\" y1=\"130.0\" x2=\"45.9\" y2=\"148.2\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"50.4,156.0 42.4,150.2 49.3,146.2\" fill=\"#1d4ed8\"/><text x=\"23.359\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"39.359\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v⃗</text><text x=\"70\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"140\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">frottement</text><text x=\"140\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">l</text><circle cx=\"210.0\" cy=\"70.0\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"212\" y=\"61\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"72\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O₁</text><text x=\"198\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O₂</text><line x1=\"210.0\" y1=\"110.0\" x2=\"250.0\" y2=\"110.0\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"230\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">r</text></svg>\nQuelle est la valeur minimale de la vitesse en A pour atteindre D sans décoller, en m/s (g = 9,8 m/s², à 2 décimales) ?",
       "answerKey": {
         "value": 5.25,
         "unit": "m/s",

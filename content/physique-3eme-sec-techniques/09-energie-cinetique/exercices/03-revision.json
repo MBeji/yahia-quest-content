@@ -8,13 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Sur un plan incliné de 10° (sin 10° = 0,174), un logiciel relève pour un chariot de 135 g lâché sans vitesse : Ec = 23,3 mJ à x = 0,20 m ; 43,0 mJ à x = 0,40 m ; 63,5 mJ à x = 0,60 m, x mesurant la distance le long du plan. Quelle est la valeur de la force de frottement, supposée constante, en N (g = 9,8 m/s², à 2 décimales) ?",
+      "prompt": "Sur un plan incliné de 10° (sin 10° = 0,174), un logiciel relève pour un chariot de 135 g : Ec = 23,3 mJ à x = 0,20 m ; 43,0 mJ à x = 0,40 m ; 63,5 mJ à x = 0,60 m, x étant la distance descendue depuis un repère que le chariot franchit déjà en mouvement. Quelle est la valeur de la force de frottement, supposée constante, en N (g = 9,8 m/s², à 2 décimales) ?",
       "answerKey": {
         "value": 0.13,
         "unit": "N",
         "tolerance": 0.01
       },
-      "explanation": "Ec augmente d'environ (63,5 − 23,3)/0,40 = 100 mJ par mètre, soit 0,10 N : c'est la somme m g sin α − f. Or m g sin α = 0,135 × 9,8 × 0,174 = 0,23 N, donc f ≈ 0,13 N.",
+      "explanation": "Ec n'est pas nulle en x = 0 : on compare donc deux positions. Ec augmente d'environ (63,5 − 23,3)/0,40 = 100 mJ par mètre, soit 0,10 N : c'est la somme m g sin α − f. Or m g sin α = 0,135 × 9,8 × 0,174 = 0,23 N, donc f ≈ 0,13 N.",
       "difficulty": 2
     },
     {
@@ -29,29 +29,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une barre homogène de 3,0 kg et de longueur 1,2 m tourne autour de son milieu, à 90 tours par minute. Une surcharge ponctuelle de 0,25 kg est fixée à chacune de ses extrémités. Quelle est l'énergie cinétique du système (barre : J = M L²/12) ?",
+      "prompt": "Un bras homogène de 1,5 kg et de longueur 0,80 m tourne autour d'une de ses extrémités à 60 tours par minute. Il porte à l'autre extrémité une charge ponctuelle de 0,50 kg. Quelle est l'énergie cinétique du système (bras : J = M L²/3) ?",
       "options": [
         {
           "id": "a",
-          "text": "16 J",
-          "misconceptionTag": "phys.ec.force-oubliee-au-bilan"
+          "text": "0,32 J",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
         },
         {
           "id": "b",
-          "text": "24 J"
+          "text": "6,3 J",
+          "misconceptionTag": "phys.rot.inertie-partie-tournante-oubliee"
         },
         {
           "id": "c",
-          "text": "48 J",
-          "misconceptionTag": "phys.ec.facteur-demi-oublie"
+          "text": "13 J"
         },
         {
           "id": "d",
-          "text": "88 J"
+          "text": "25 J",
+          "misconceptionTag": "phys.ec.facteur-demi-oublie"
         }
       ],
-      "correctOption": "b",
-      "explanation": "J = 3,0 × 1,2²/12 + 2 × 0,25 × 0,60² = 0,54 kg·m² et θ' = 9,42 rad/s : Ec = ½ J θ'² ≈ 24 J. 16 J oublie les surcharges ; 48 J oublie le ½ ; 88 J place les surcharges à 1,2 m de l'axe.",
+      "correctOption": "c",
+      "explanation": "J = 1,5 × 0,80²/3 + 0,50 × 0,80² = 0,32 + 0,32 = 0,64 kg·m² et θ' = 2π = 6,28 rad/s : Ec = ½ J θ'² ≈ 13 J. 6,3 J oublie la charge ; 25 J oublie le ½ ; 0,32 J laisse la vitesse en tours par seconde.",
       "difficulty": 2
     },
     {
@@ -59,8 +60,7 @@
       "options": [
         {
           "id": "a",
-          "text": "1",
-          "misconceptionTag": "phys.rot.forme-du-solide-ignoree"
+          "text": "1"
         },
         {
           "id": "b",
@@ -72,12 +72,11 @@
         },
         {
           "id": "d",
-          "text": "16",
-          "misconceptionTag": "phys.rot.meme-vitesse-lineaire"
+          "text": "16"
         }
       ],
       "correctOption": "c",
-      "explanation": "La grande a une masse 4 fois plus grande et la même vitesse au bord, donc θ' divisée par 2 ; J est multiplié par 16 et θ'² divisé par 4 : rapport 4. La valeur 16 oublie que les vitesses angulaires diffèrent.",
+      "explanation": "La grande a une masse 4 fois plus grande et la même vitesse au bord, donc θ' divisée par 2 ; J est multiplié par 16 et θ'² divisé par 4 : rapport 4. La valeur 16 oublie que les vitesses angulaires diffèrent ; 1 suppose des masses égales ; 2 prend une masse seulement double.",
       "difficulty": 2
     },
     {

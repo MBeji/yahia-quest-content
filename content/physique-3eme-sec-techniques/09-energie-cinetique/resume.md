@@ -5,6 +5,6 @@
 - **Travail** : W = F⃗·AB⃗ ; poids : ± M g h (h : dénivelée de G) ; couple constant : ℳ Δθ, Δθ en radians.
 - **Théorème** : dans un référentiel galiléen, ΔEc = somme des travaux de toutes les forces, extérieures et intérieures. Solide en translation : dEc/dt = (ΣF⃗)·v⃗.
 - **Méthode** : système, référentiel, deux états, travaux, théorème. Freinage sur sol horizontal : d = m v²/(2f).
-- **Forces intérieures** : travaux de somme nulle pour un système indéformable, pas forcément pour un système déformable.
+- **Forces intérieures** : travaux de somme nulle pour un système indéformable, pas forcément pour un système déformable. Une force dont le point d'application reste immobile ne travaille pas.
 - **Force de liaison** : le théorème donne v², la deuxième loi sur la normale donne la réaction ; boucle sur rail : v² ≥ g r au sommet.
 - **Chocs** : élastique si Ec du système est conservée, inélastique sinon ; choc mou : les solides restent accrochés.
