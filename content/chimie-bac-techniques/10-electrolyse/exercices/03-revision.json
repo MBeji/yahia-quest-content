@@ -1,0 +1,165 @@
+{
+  "title": "⭐⭐ Révision : De la cuve à la batterie",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque électrolyse à ce que devient la solution.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Sulfate de cuivre (II), anode en cuivre"
+        },
+        {
+          "id": "l2",
+          "text": "Sulfate de cuivre (II), électrodes en graphite"
+        },
+        {
+          "id": "l3",
+          "text": "Chlorure de cuivre (II), électrodes en graphite"
+        },
+        {
+          "id": "r1",
+          "text": "Sa concentration en Cu²⁺ ne change pas"
+        },
+        {
+          "id": "r2",
+          "text": "Elle s'appauvrit en Cu²⁺ et s'acidifie"
+        },
+        {
+          "id": "r3",
+          "text": "Elle s'appauvrit en Cu²⁺ sans s'acidifier"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "L'anode de cuivre renouvelle les ions. Avec le sulfate sur graphite, l'eau s'oxyde et donne H₃O⁺ ; avec le chlorure, ce sont les Cl⁻ qui réagissent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On compare une pile Daniell qui débite et un électrolyseur qui fonctionne. Quelle affirmation est vraie pour les deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La cathode est la borne positive",
+          "misconceptionTag": "phys.elyse.signes-de-la-pile-conserves"
+        },
+        {
+          "id": "b",
+          "text": "La réduction a lieu à la cathode"
+        },
+        {
+          "id": "c",
+          "text": "La réaction qui s'y produit est spontanée"
+        },
+        {
+          "id": "d",
+          "text": "Des électrons traversent la solution",
+          "misconceptionTag": "phys.pile.electrons-dans-pont"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cathode = réduction dans les deux cas. En revanche elle est la borne + de la pile et reliée au pôle − dans l'électrolyseur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une batterie au plomb a débité 2,0 A·h. Quelle masse de plomb, en g, s'est transformée en PbSO₄ au pôle − d'un élément ? M(Pb) = 207,2 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "answerKey": {
+        "value": 7.73,
+        "tolerance": 0.02
+      },
+      "explanation": "Q = 2,0 × 3 600 = 7 200 C, n(e⁻) = 0,0746 mol ; Pb cède 2 électrons : n(Pb) = 0,0373 mol et m = 7,73 g.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chargeur fournit 0,80 A à un accumulateur Ni-MH de capacité 2,0 A·h, complètement déchargé. En supposant toute la charge stockée, quelle durée minimale, en heures, faut-il ?",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.01
+      },
+      "explanation": "t = Q / I = 2,0 A·h / 0,80 A = 2,5 h.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pendant la charge d'un accumulateur cadmium-nickel, quelle demi-équation a lieu à l'électrode au cadmium ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cd + 2 OH⁻ → Cd(OH)₂ + 2 e⁻"
+        },
+        {
+          "id": "b",
+          "text": "Cd(OH)₂ → Cd + 2 OH⁻ + 2 e⁻",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        },
+        {
+          "id": "c",
+          "text": "Cd(OH)₂ + 2 e⁻ → Cd + 2 OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "Cd + 2 OH⁻ + 2 e⁻ → Cd(OH)₂",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La charge reforme le cadmium : Cd(OH)₂ est réduit. Les charges se conservent : −2 de chaque côté.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche les affirmations exactes sur l'affinage du cuivre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'anode est le cuivre à purifier"
+        },
+        {
+          "id": "b",
+          "text": "La cathode est en cuivre pur"
+        },
+        {
+          "id": "c",
+          "text": "La concentration en Cu²⁺ du bain chute vite"
+        },
+        {
+          "id": "d",
+          "text": "La boue contient l'argent et l'or"
+        },
+        {
+          "id": "e",
+          "text": "Le zinc de l'anode se dépose à la cathode"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les ions Cu²⁺ sont renouvelés par l'anode ; le zinc passe en solution sous forme Zn²⁺ et, dans cette électrolyse, seul le cuivre se dépose.",
+      "difficulty": 2
+    }
+  ]
+}
