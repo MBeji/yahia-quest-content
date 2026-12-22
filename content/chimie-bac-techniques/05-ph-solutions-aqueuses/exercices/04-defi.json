@@ -1,0 +1,103 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Au-delà de la formule",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux monobases faibles sont dissoutes à 25 °C : B₁ à 0,10 mol·L⁻¹ (pH 11,10) et B₂ à 2,5·10⁻² mol·L⁻¹ (pH 11,00). Les deux sont faiblement ionisées. Laquelle est la plus forte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁, car sa solution a le pH le plus élevé des deux"
+        },
+        {
+          "id": "b",
+          "text": "B₂, car le pKₐ de B₂H⁺/B₂ est le plus grand"
+        },
+        {
+          "id": "c",
+          "text": "B₁, car sa solution est la plus concentrée des deux",
+          "misconceptionTag": "phys.ff.fort-confondu-avec-concentre"
+        },
+        {
+          "id": "d",
+          "text": "B₂, car sa solution a le pH le plus faible des deux",
+          "misconceptionTag": "phys.ff.base-plus-forte-ph-plus-petit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "pKₐ = 2pH − pKₑ − log C : 22,2 − 14 + 1 = 9,2 pour B₁ et 22 − 14 + 1,6 = 9,6 pour B₂. L'acide conjugué de B₂ est le plus faible, donc B₂ est la plus forte, malgré un pH plus bas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'acide éthanoïque a un pKₐ de 4,8. La relation pH = ½ (pKₐ − log C) est utilisable tant que τ_f = 10^(pH − pKₐ) ne dépasse pas 0,05. Quelle est la plus petite concentration, en 10⁻³ mol·L⁻¹, qui respecte cette condition ? Répondre à 0,2 près.",
+      "answerKey": {
+        "value": 6.3,
+        "tolerance": 0.2
+      },
+      "explanation": "τ_f = 0,05 donne pH = 4,8 + log 0,05 = 4,8 − 1,30 = 3,50. Alors C = 10^(pKₐ − 2pH) = 10^(4,8 − 7,0) = 10^(−2,2) = 6,3·10⁻³ mol·L⁻¹. En dessous, l'acide est trop ionisé pour cette relation.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut une solution d'acide chlorhydrique (acide fort) de même pH qu'une solution d'acide éthanoïque (pKₐ = 4,8) à 0,10 mol·L⁻¹, faiblement ionisée. Quel volume de HCl gazeux, en mL, faut-il dissoudre pour 2,0 L ? Volume molaire : 24 L·mol⁻¹. Répondre à 2 mL près.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 2
+      },
+      "explanation": "Acide éthanoïque : pH = ½ (4,8 + 1) = 2,90. HCl : C = 10^(−2,9) = 1,26·10⁻³ mol·L⁻¹, soit n = 2,5·10⁻³ mol pour 2,0 L et V = n × 24 = 0,060 L = 60 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une solution d'acide lactique (pKₐ = 3,8) de pH 2,40, faiblement ionisée, est diluée 100 fois. Un élève annonce pH = 3,40 par la relation ½ (pKₐ − log C). Que penser de cette annonce ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est juste : diluer 100 fois ajoute toujours 1 au pH d'un acide faible",
+          "misconceptionTag": "phys.ab.validite-relation-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Elle est fausse : un acide faible dilué 100 fois gagne 2 unités de pH",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        },
+        {
+          "id": "c",
+          "text": "Elle n'est pas justifiée : à pH 3,40, τ_f vaudrait 0,40, au-delà de 0,05"
+        },
+        {
+          "id": "d",
+          "text": "Elle est juste : à pH 3,40, les ions de l'eau restent négligeables",
+          "misconceptionTag": "phys.ab.validite-relation-ignoree"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dilution augmente τ_f : au pH annoncé, τ_f = 10^(3,40 − 3,8) = 0,40. L'acide n'est plus faiblement ionisé et la relation ne s'applique plus, même si les ions de l'eau sont négligeables.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le lait coagule quand son pH atteint 4,6. L'acide lactique formé a un pKₐ de 3,8. Quel pourcentage de cet acide est alors sous forme d'ions lactate ? Répondre à 1 % près.",
+      "answerKey": {
+        "value": 86,
+        "tolerance": 1
+      },
+      "explanation": "Kₐ = [H₃O⁺][A⁻]/[AH] donne [A⁻]/[AH] = 10^(4,6 − 3,8) = 6,3, soit 6,3 / 7,3 = 86 % d'ions lactate. L'acide n'est pas faiblement ionisé : C = 10^(pKₐ − 2pH) serait inapplicable.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un vinaigre à 5° contient 5,0 g d'acide éthanoïque (M = 60 g·mol⁻¹, pKₐ = 4,75) pour 100 mL. On le dilue 100 fois. Calculer le pH de la solution diluée, faiblement ionisée, à 0,01 près.",
+      "answerKey": {
+        "value": 3.41,
+        "tolerance": 0.015
+      },
+      "explanation": "C = 50 g·L⁻¹ / 60 = 0,83 mol·L⁻¹, puis 8,3·10⁻³ mol·L⁻¹ après dilution. pH = ½ (4,75 + 2,08) = 3,41. Contrôle : τ_f = 10^(3,41 − 4,75) = 0,046 < 0,05.",
+      "difficulty": 3
+    }
+  ]
+}

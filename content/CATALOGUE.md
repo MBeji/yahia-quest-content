@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**121 subjects · 1230 chapters · 6572 exercises · 6 themes · 0 stub(s)**
+**121 subjects · 1239 chapters · 6622 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -80,7 +80,7 @@
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |
 | `physique-3eme-sec-techniques` | Physique | 3eme-sec-techniques | fr | 6 | 24 | 6 |
-| `chimie-3eme-sec-techniques` | Chimie | 3eme-sec-techniques | fr | 9 | 36 | 9 |
+| `chimie-3eme-sec-techniques` | Chimie | 3eme-sec-techniques | fr | 12 | 48 | 12 |
 | `arabic-4eme` | اللغة العربية | 4eme-base | ar | 8 | 40 | 8 |
 | `math-4eme` | الرياضيات | 4eme-base | ar | 18 | 106 | 18 |
 | `eveil-scientifique-4eme` | الإيقاظ العلمي | 4eme-base | ar | 8 | 40 | 8 |
@@ -128,7 +128,7 @@
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 52 | 13 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 36 | 9 |
-| `chimie-bac-techniques` | Chimie | bac-techniques | fr | 3 | 24 | 3 |
+| `chimie-bac-techniques` | Chimie | bac-techniques | fr | 6 | 50 | 6 |
 | `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 100 | 25 |
 
 ## education-islamique
