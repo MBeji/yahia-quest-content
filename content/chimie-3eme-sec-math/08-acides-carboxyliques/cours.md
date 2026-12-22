@@ -32,7 +32,7 @@ L'analyse d'un liquide à odeur piquante montre du carbone, de l'hydrogène et e
 </svg>
 :::
 
-Sur la figure, les trois angles autour du carbone font presque 360° : c'est le signe que ces atomes sont dans un même plan. Jusqu'à 8 carbones environ, ces acides sont des liquides incolores à odeur désagréable ; les termes à longue chaîne sont solides. Les plus légers, comme les acides éthanoïque et propanoïque, sont miscibles à l'eau en toutes proportions. Une molécule à plusieurs groupes –COOH, comme HOOC–COOH, est un polyacide : on ne l'étudie pas ici.
+Sur la figure, les trois angles autour du carbone font presque 360° : c'est le signe que ces atomes sont dans un même plan. À température ordinaire, les acides à chaîne linéaire sont des liquides incolores à odeur désagréable jusqu'à 8 carbones environ ; les termes à longue chaîne sont solides. Les plus légers, comme les acides éthanoïque et propanoïque, sont miscibles à l'eau en toutes proportions. Une molécule à plusieurs groupes –COOH, comme HOOC–COOH, est un polyacide : on ne l'étudie pas ici.
 
 ::: exemple Retrouver la formule d'un acide qui contient 62,1 % de carbone
 
@@ -97,7 +97,7 @@ Sur la figure, les numéros partent du carboxyle et donnent les positions 3 et 4
 :::
 
 ::: piege
-**Erreur : numéroter dans le sens de la lecture, à partir du CH₃ de gauche.** La règle des alcanes pousse à chercher les plus petits indices des ramifications. Pour CH₃–CH₂–CH₂–CH(CH₃)–CH₂–COOH, partir de la gauche donnerait « 4-méthyl » : faux. L'indice 1 est au carboxyle, et le nom est acide 3-méthylhexanoïque.
+**Erreur : numéroter dans le sens de la lecture, à partir du CH₃ de gauche.** La règle des alcanes pousse à chercher les plus petits indices des ramifications. Pour CH₃–CH₂–CH(CH₃)–CH₂–CH₂–COOH, partir de la gauche donnerait « 3-méthyl », un indice plus petit : faux. L'indice 1 est au carboxyle, et le nom est acide 4-méthylhexanoïque.
 :::
 
 ::: methode
@@ -136,13 +136,13 @@ La plus longue chaîne contenant –COOH passe par le groupe propyle : COOH, C, 
 Acide + alcane de la plus longue chaîne contenant le carboxyle (numéroté 1) + « oïque », précédé des ramifications et de leurs positions.
 :::
 
-## 🧭 Des isomères de chaîne seulement
+## 🧭 Les acides isomères : une affaire de chaîne
 
-Deux liquides de formule C₅H₁₀O₂ n'ont pas la même odeur ni le même nom.
+Deux acides de formule C₅H₁₀O₂ n'ont pas la même odeur ni le même nom.
 Combien d'acides peuvent se cacher derrière une même formule, et comment n'en oublier aucun ?
 
 ::: definition
-**Isomères de chaîne** — Composés de même formule brute dont les chaînes carbonées diffèrent. Les acides saturés n'ont pas d'isomères de position : le groupe carboxyle est toujours porté par le carbone 1.
+**Isomères de chaîne** — Composés de même formule brute dont les chaînes carbonées diffèrent. Entre acides saturés, il n'y a pas d'isomérie de position : le groupe carboxyle est toujours porté par le carbone 1.
 :::
 
 ::: exemple Tous les acides de formule C₅H₁₀O₂
@@ -178,7 +178,7 @@ Un éthyle prend 2 carbones, la chaîne principale en garde 4. Sur le carbone 2,
 :::
 
 ::: retenir
-Les isomères d'un acide saturé diffèrent seulement par la chaîne : on les compte en la raccourcissant et en éliminant les doublons.
+Deux acides saturés isomères diffèrent par leur chaîne : on les compte en la raccourcissant et en éliminant les doublons.
 :::
 
 ## ⚡ Un acide faible en solution
@@ -262,7 +262,7 @@ Que font les acides carboxyliques à l'indicateur et aux métaux ?
 Sur la figure, les bulles du tube de gauche détonent près d'une flamme : c'est du dihydrogène. Le précipité de droite, Zn(OH)₂, révèle les ions Zn²⁺. Avec le fer, le précipité Fe(OH)₂ est vert.
 
 ::: exemple Ce qui reste dans le filtrat du fer
-Données : 1,12 g de fer dans 100 mL d'acide éthanoïque à 0,50 mol·L⁻¹ ; M(Fe) = 56 g·mol⁻¹ ; volume supposé inchangé.
+Données d'illustration : 1,12 g de fer dans 100 mL d'acide éthanoïque à 0,50 mol·L⁻¹ ; M(Fe) = 56 g·mol⁻¹ ; volume supposé inchangé.
 
 1. Les ions H₃O⁺ sont réduits et le fer oxydé : Fe + 2 H₃O⁺ → Fe²⁺ + H₂ (g) + 2 H₂O, soit Fe + 2 CH₃COOH → Fe²⁺ + 2 CH₃COO⁻ + H₂ (g).
 2. n(Fe) = 1,12 / 56 = 0,020 mol et n(acide) = 0,50 × 0,100 = 0,050 mol. Il faudrait 0,040 mol d'acide : le fer est limitant.
@@ -339,11 +339,11 @@ Sur la figure, le reste R–CO– de l'acide s'unit au reste –O–R' de l'alco
 :::
 
 ::: piege
-**Erreur : échanger les deux parties du nom.** Dans « butanoate d'éthyle », lire « butan- » comme venant de l'alcool tente parce qu'on nomme l'alcool en second. Le mot en « -oate » vient toujours de l'acide, le radical en « -yle » de l'alcool.
+**Erreur : échanger les deux parties du nom.** Dans « butanoate d'éthyle », lire « butan- » comme venant de l'alcool tente parce que ce mot rappelle le butan-1-ol. Le mot en « -oate » vient toujours de l'acide, le radical en « -yle » de l'alcool.
 :::
 
 ::: propriete
-Acide + alcool ⇆ ester + eau. La formule brute de l'ester se retrouve en ajoutant les formules de l'acide et de l'alcool puis en retirant H₂O. Cas limite : avec l'acide méthanoïque, R est un atome H, et l'ester garde –COO–.
+Acide + alcool ⇆ ester + eau. La formule brute de l'ester se retrouve en ajoutant les formules de l'acide et de l'alcool puis en retirant H₂O. Un ester saturé a donc, lui aussi, une formule CₓH₂ₓO₂ : il est isomère d'un acide. Cas limite : avec l'acide méthanoïque, R est un atome H, et l'ester garde –COO–.
 :::
 
 ::: verifie À toi : la formule de l'arôme d'orange
@@ -364,7 +364,7 @@ On mélange acide éthanoïque et butan-1-ol en quantités égales : au bout de 
 Pourquoi la réaction s'arrête-t-elle, et peut-on la presser ?
 
 ::: definition
-**Hydrolyse et équilibre dynamique** — L'**hydrolyse** d'un ester, R–COO–R' + H₂O → R–COOH + R'–OH, est la réaction inverse de l'estérification. Les deux se produisent ensemble : l'estérification est **lente** et **limitée**, et le mélange atteint un **équilibre dynamique** de composition constante. Un **catalyseur** accélère une réaction possible sans lui, sans être consommé.
+**Hydrolyse et équilibre dynamique** — L'**hydrolyse** d'un ester, R–COO–R' + H₂O ⇆ R–COOH + R'–OH, est la réaction inverse de l'estérification. Les deux se produisent ensemble : l'estérification est **lente** et **limitée**, et le mélange atteint un **équilibre dynamique** de composition constante. Un **catalyseur** accélère une réaction possible sans lui, sans être consommé.
 :::
 
 ::: figure Équilibre dynamique : l'estérification et l'hydrolyse se poursuivent en même temps ; quand elles se compensent, la composition ne change plus
@@ -381,13 +381,13 @@ Pourquoi la réaction s'arrête-t-elle, et peut-on la presser ?
 
 Sur la figure, les deux flèches agissent à la fois. À température ambiante la réaction est lente ; on chauffe vers 60 °C avec quelques gouttes d'acide sulfurique, dans un tube muni d'un réfrigérant à air qui retient les produits volatils.
 
-::: exemple La composition d'un mélange à l'équilibre
-Données d'illustration : 0,30 mol d'acide éthanoïque et 0,30 mol de butan-1-ol ; à l'équilibre, 0,20 mol d'éthanoate de butyle.
+::: exemple Un compte rendu à corriger
+Données d'illustration : un élève a mélangé 0,30 mol d'acide éthanoïque et 0,30 mol de butan-1-ol. Pour l'équilibre, il annonce 0,10 mol d'acide, 0,12 mol d'alcool, 0,20 mol d'éthanoate de butyle et 0,20 mol d'eau. Une seule valeur est fausse.
 
-1. L'équation impose qu'une mole d'ester formé consomme une mole d'acide et une mole d'alcool.
-2. Il reste 0,30 − 0,20 = 0,10 mol d'acide et 0,10 mol d'alcool.
-3. Il s'est formé autant d'eau que d'ester : 0,20 mol.
-4. Les quatre espèces coexistent : la réaction est limitée.
+1. L'équation donne la règle : chaque mole d'ester formé a consommé une mole d'acide et une mole d'alcool, et s'accompagne d'une mole d'eau.
+2. L'ester et l'eau sont en quantités égales, et 0,30 − 0,20 = 0,10 mol d'acide : ces trois valeurs s'accordent.
+3. L'alcool a perdu lui aussi 0,20 mol : il en reste 0,10 mol, et non 0,12 mol. C'est l'erreur.
+4. Le compte rendu corrigé montre les quatre espèces ensemble : la réaction est limitée.
 
 :::
 
@@ -400,11 +400,11 @@ L'estérification est lente et limitée ; l'acide sulfurique est un catalyseur. 
 :::
 
 ::: verifie À toi : remonter à l'ester
-Données d'illustration : 0,40 mol d'acide éthanoïque et 0,40 mol de butan-1-ol ; à l'équilibre, il reste 0,15 mol d'acide. Combien d'ester et d'eau s'est-il formé ?
+Données d'illustration : 0,40 mol d'acide éthanoïque et 0,40 mol de butan-1-ol ; à l'équilibre, il reste 0,13 mol d'acide. Combien d'ester et d'eau s'est-il formé ?
 
 ---
 
-L'acide disparu vaut 0,40 − 0,15 = 0,25 mol : il s'est formé 0,25 mol d'ester et 0,25 mol d'eau.
+L'acide disparu vaut 0,40 − 0,13 = 0,27 mol : il s'est formé 0,27 mol d'ester et 0,27 mol d'eau.
 :::
 
 ::: retenir
@@ -454,11 +454,11 @@ V_B diminue au cours du temps puis reste pratiquement constant sans atteindre la
 :::
 
 ::: verifie À toi : deux tubes tardifs
-Dans le même mélange, avec la même part du catalyseur, des tubes sortis après de longues durées demandent tous deux 5,4 mL. Que contient un tube ?
+Données d'illustration : dans le même mélange, avec la même part du catalyseur, des tubes sortis après de longues durées demandent tous deux 5,1 mL. Que contient un tube ?
 
 ---
 
-L'acide restant vaut (5,4 − 0,6) × 1,0 = 4,8 × 10⁻³ mol, et non zéro : la réaction est limitée. L'ester vaut 13,5 − 4,8 = 8,7 × 10⁻³ mol.
+L'acide restant vaut (5,1 − 0,6) × 1,0 = 4,5 × 10⁻³ mol, et non zéro : la réaction est limitée. L'ester vaut 13,5 − 4,5 = 9,0 × 10⁻³ mol.
 :::
 
 ::: retenir
