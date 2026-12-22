@@ -329,7 +329,7 @@ Au centre d'un solénoïde dont l'axe est perpendiculaire au méridien magnétiq
 Pourquoi ne s'aligne-t-elle ni sur l'axe ni sur le nord, et comment calculer α ?
 
 ::: definition
-**Superposition des champs** — Quand plusieurs sources agissent en un point, le champ total est la somme **vectorielle** des champs. Une aiguille sur pivot vertical s'oriente suivant la composante horizontale de ce total ; ici B⃗t = B⃗h + B⃗s, où B⃗s est le champ du solénoïde.
+**Superposition des champs** — Quand plusieurs sources agissent en un point, le champ total est la somme **vectorielle** des champs. Une aiguille sur pivot vertical s'oriente suivant la composante horizontale de ce total (plus généralement, une aiguille qui ne tourne que dans un plan suit la composante du champ dans ce plan) ; ici B⃗t = B⃗h + B⃗s, où B⃗s est le champ du solénoïde.
 :::
 
 ::: figure Vue de dessus : Bs est perpendiculaire à Bh, et l'aiguille s'oriente suivant Bt, à l'angle α du nord magnétique
