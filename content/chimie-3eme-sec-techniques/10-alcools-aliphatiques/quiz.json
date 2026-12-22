@@ -10,7 +10,7 @@
         },
         {
           "id": "b",
-          "text": "Le propan-1-ol"
+          "text": "Le nonan-1-ol"
         },
         {
           "id": "c",
@@ -18,10 +18,10 @@
         },
         {
           "id": "d",
-          "text": "Le nonan-1-ol"
+          "text": "Le propan-1-ol"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "d",
       "explanation": "La solubilité dans l'eau diminue quand la masse molaire augmente : le plus petit des quatre, le propan-1-ol, est le plus soluble ✓.",
       "difficulty": 1
     },
@@ -51,83 +51,81 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quel est le nom de CH₃–CH(OH)–C(CH₃)₂–CH₂–CH₃ ?",
+      "prompt": "Quel est le nom de CH₃–CH(OH)–CH₂–C(CH₃)(C₂H₅)–CH₃ ?",
       "options": [
         {
           "id": "a",
-          "text": "3,3-diméthylpentan-4-ol",
+          "text": "3,3-diméthylhexan-5-ol",
           "misconceptionTag": "phys.alc.indice-oh-pas-minimal"
         },
         {
           "id": "b",
-          "text": "2,2-diméthylpentan-3-ol"
+          "text": "4-éthyl-4-méthylpentan-2-ol",
+          "misconceptionTag": "phys.alc.chaine-principale-trop-courte"
         },
         {
           "id": "c",
-          "text": "3,3-diméthylpentan-2-ol"
+          "text": "4,4-diméthylhexan-2-ol"
         },
         {
           "id": "d",
-          "text": "3-éthyl-3-méthylbutan-2-ol",
-          "misconceptionTag": "phys.alc.chaine-principale-trop-courte"
+          "text": "4,4-diméthylpentan-2-ol"
         }
       ],
       "correctOption": "c",
-      "explanation": "La plus longue chaîne contenant le carbone lié à –OH compte 5 carbones. On numérote du côté de –OH, qui reçoit l'indice 2 ; les deux méthyles sont alors sur le carbone 3 : 3,3-diméthylpentan-2-ol ✓.",
+      "explanation": "La plus longue chaîne contenant le carbone lié à –OH passe par C₂H₅ : 6 carbones. –OH reçoit l'indice 2 (5 depuis l'autre bout) ; les deux méthyles sont alors sur le carbone 4 : 4,4-diméthylhexan-2-ol ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle équation décrit la combustion complète d'une mole de pentan-2-ol ?",
+      "prompt": "Quelle équation décrit la combustion complète d'une mole d'octan-2-ol ?",
       "options": [
         {
           "id": "a",
-          "text": "C₅H₁₂O + 8 O₂ → 5 CO₂ + 6 H₂O",
+          "text": "C₈H₁₈O + 25/2 O₂ → 8 CO₂ + 9 H₂O",
           "misconceptionTag": "phys.alc.oxygene-alcool-oublie"
         },
         {
           "id": "b",
-          "text": "C₅H₁₂O + 15/2 O₂ → 5 CO₂ + 6 H₂O"
+          "text": "C₈H₁₈O + 12 O₂ → 8 CO₂ + 9 H₂O"
         },
         {
           "id": "c",
-          "text": "C₅H₁₂O + 1/2 O₂ → C₅H₁₀O + H₂O",
+          "text": "C₈H₁₈O + 1/2 O₂ → C₈H₁₆O + H₂O",
           "misconceptionTag": "phys.alc.combustion-oxydation-menagee-confondues"
         },
         {
           "id": "d",
-          "text": "C₅H₁₂O + 5/2 O₂ → 5 C + 6 H₂O",
+          "text": "C₈H₁₈O + 4 O₂ → 8 C + 9 H₂O",
           "misconceptionTag": "phys.anorg.combustion-incomplete-produits"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec n = 5 : 3n/2 = 15/2 O₂, 5 CO₂ et 6 H₂O ✓. L'oxygène se compte : 1 + 15 = 16 atomes à gauche, 10 + 6 = 16 à droite.",
+      "explanation": "Avec n = 8 : 3n/2 = 12 O₂, 8 CO₂ et 9 H₂O ✓. Oxygène : 1 + 24 = 25 à gauche, 16 + 9 = 25 à droite.",
       "difficulty": 2
     },
     {
-      "prompt": "On veut préparer un aldéhyde à partir d'un alcool primaire avec du permanganate acidifié. Comment s'y prendre ?",
+      "prompt": "On veut préparer un aldéhyde à partir d'un alcool primaire. Comment s'y prendre ?",
       "options": [
         {
           "id": "a",
-          "text": "Mettre l'alcool en large excès devant le permanganate"
+          "text": "Mettre 1 mol de permanganate acidifié pour 1 mol d'alcool"
         },
         {
           "id": "b",
-          "text": "Mettre le permanganate en large excès devant l'alcool",
+          "text": "Mettre le permanganate acidifié en large excès devant l'alcool",
           "misconceptionTag": "phys.alc.defaut-exces-inverses"
         },
         {
           "id": "c",
-          "text": "Remplacer l'alcool primaire par un alcool secondaire",
-          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+          "text": "Mettre 4 mol de permanganate acidifié pour 5 mol d'alcool"
         },
         {
           "id": "d",
-          "text": "Enflammer l'alcool avec très peu de dioxygène",
-          "misconceptionTag": "phys.alc.combustion-oxydation-menagee-confondues"
+          "text": "Mettre l'alcool en large excès devant le permanganate acidifié"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Avec l'oxydant en défaut, il est épuisé avant de pouvoir transformer l'aldéhyde en acide ✓. Un excès d'oxydant donne l'acide, et un alcool secondaire donne une cétone.",
+      "correctOption": "d",
+      "explanation": "Avec l'oxydant en défaut, il est épuisé avant de pouvoir transformer l'aldéhyde en acide ✓. Un excès d'oxydant, les proportions 4 pour 5 ou une mole pour une mole mènent à l'acide.",
       "difficulty": 2
     }
   ]

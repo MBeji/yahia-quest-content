@@ -41,29 +41,31 @@
       }
     },
     {
-      "prompt": "(A), de formule C₅H₁₂O et de chaîne ramifiée, s'oxyde en (B) qui précipite avec la DNPH et ne rosit pas le Schiff. (C), de même chaîne que (A), résiste à l'oxydation ménagée. Quel est le couple (A ; C) ?",
+      "prompt": "Un mélange de 0,050 mol contient du 2,2-diméthylpropan-1-ol et du 2-méthylbutan-2-ol. Traité par un excès de permanganate acidifié, il consomme 0,016 mol de MnO₄⁻. Quelle quantité de 2-méthylbutan-2-ol contient-il ?",
       "options": [
         {
           "id": "a",
-          "text": "pentan-2-ol ; 2-méthylbutan-2-ol"
-        },
-        {
-          "id": "b",
-          "text": "3-méthylbutan-2-ol ; 2-méthylbutan-2-ol"
-        },
-        {
-          "id": "c",
-          "text": "3-méthylbutan-2-ol ; 2,2-diméthylpropan-1-ol",
+          "text": "0,020 mol",
           "misconceptionTag": "phys.alc.classe-par-ramification"
         },
         {
+          "id": "b",
+          "text": "0,030 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,034 mol",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
           "id": "d",
-          "text": "3-méthylbutan-1-ol ; 2-méthylbutan-2-ol"
+          "text": "0,037 mol",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
         }
       ],
       "correctOption": "b",
-      "explanation": "B est une cétone, donc A est secondaire et ramifié : 3-méthylbutan-2-ol. C a la même chaîne (méthylbutane) et ne s'oxyde pas, il est tertiaire : 2-méthylbutan-2-ol ✓.",
-      "difficulty": 2
+      "explanation": "Seul le 2,2-diméthylpropan-1-ol, primaire malgré ses ramifications, s'oxyde, en acide : 5 alcools pour 4 MnO₄⁻, soit 5/4 × 0,016 = 0,020 mol. Le reste, 0,050 − 0,020 = 0,030 mol, est l'alcool tertiaire ✓.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
@@ -78,12 +80,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un échantillon de 0,440 g d'un alcool primaire saturé est entièrement oxydé en acide carboxylique. Cet acide, isolé, est dosé : il faut 10,0 mL de soude à 0,500 mol·L⁻¹ (une mole d'acide consomme une mole de OH⁻). Combien d'atomes de carbone compte l'alcool ? M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
+      "prompt": "Un échantillon de 0,300 g d'un alcool primaire saturé est entièrement oxydé en acide carboxylique. Cet acide, isolé, est dosé : il faut 10,0 mL de soude à 0,500 mol·L⁻¹ (une mole d'acide consomme une mole de OH⁻). Combien d'atomes de carbone compte l'alcool ? M(C) = 12 ; M(H) = 1 ; M(O) = 16 g·mol⁻¹.",
       "answerKey": {
-        "value": 5,
+        "value": 3,
         "tolerance": 0
       },
-      "explanation": "n(acide) = n(OH⁻) = 0,500 × 0,0100 = 5,0 × 10⁻³ mol = n(alcool), la chaîne étant conservée. M = 0,440 / 0,0050 = 88 g·mol⁻¹, donc 14n + 18 = 88 et n = 5 ✓.",
+      "explanation": "n(acide) = n(OH⁻) = 0,500 × 0,0100 = 5,0 × 10⁻³ mol = n(alcool), la chaîne étant conservée. M = 0,300 / 0,0050 = 60 g·mol⁻¹, donc 14n + 18 = 60 et n = 3 ✓.",
       "difficulty": 3
     },
     {
@@ -98,28 +100,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un médicament empêche, dans le foie, l'enzyme qui transforme l'éthanal en acide éthanoïque, mais pas celle qui transforme l'éthanol en éthanal. Après avoir bu de l'alcool, quel composé s'accumule, et quel réactif le révélerait sans répondre à l'éthanol ?",
+      "prompt": "Après passage de vapeurs d'éthanol sur du cuivre chaud, on teste le liquide recueilli : le papier pH rougit, la DNPH ne donne rien et le permanganate acidifié se décolore. Que contient-il, en plus de l'eau ?",
       "options": [
         {
           "id": "a",
-          "text": "L'acide éthanoïque, révélé par le papier pH"
+          "text": "De l'acide éthanoïque seul"
         },
         {
           "id": "b",
-          "text": "L'acide éthanoïque, révélé par la DNPH"
+          "text": "De l'acide éthanoïque et de l'éthanal"
         },
         {
           "id": "c",
-          "text": "L'éthanal, révélé par le réactif de Schiff"
+          "text": "De l'acide éthanoïque et de l'éthanol"
         },
         {
           "id": "d",
-          "text": "L'éthanal, révélé par le permanganate acidifié"
+          "text": "De l'acide éthanoïque, de l'éthanol et de l'éthanal"
         }
       ],
       "correctOption": "c",
-      "explanation": "La seconde étape étant bloquée, l'éthanal s'accumule, avec ses maux de tête. Le réactif de Schiff rosit avec lui et pas avec l'éthanol, alors que le permanganate réagirait avec les deux ✓.",
-      "difficulty": 2
+      "explanation": "Le papier pH révèle l'acide ; la DNPH négative exclut l'éthanal ; l'acide ne s'oxyde plus, donc c'est l'éthanol restant qui décolore le permanganate ✓.",
+      "difficulty": 3
     }
   ]
 }

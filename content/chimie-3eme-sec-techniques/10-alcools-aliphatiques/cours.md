@@ -96,10 +96,12 @@ On étudie CH₃–CH(C₂H₅)–CH(OH)–CH₂–CH₃.
 ::: methode
 **Nommer un alcool.**
 
-1. Repérer le carbone lié à –OH.
-2. Chercher la plus longue chaîne linéaire qui passe par ce carbone.
+1. Entourer le carbone lié à –OH.
+2. Suivre tous les chemins qui passent par lui et garder le plus long.
 3. La numéroter pour donner à –OH le plus petit indice.
 4. Placer les ramifications, puis assembler : préfixes, alcane sans « e », indice, « ol ».
+
+Méthanol et éthanol s'écrivent sans indice : –OH n'y a qu'une place possible.
 
 Cas limite : dans CH₃–CH₂–CH₂–CH(CH₂OH)–CH₂–CH₂–CH₃, la plus longue chaîne carbonée (7) ne contient pas le carbone lié à –OH. La chaîne principale en compte 5 : **2-propylpentan-1-ol**.
 :::
@@ -191,7 +193,7 @@ Dans le tableau, deux lignes à chaîne identique donnent une isomérie de posit
 :::
 
 ::: propriete
-**Trois questions.** Même formule brute ? Même chaîne ? Même indice de –OH ? La première décide s'il y a isomérie, les deux autres de sa nature.
+**Trois questions.** Même formule brute ? Même chaîne ? Même indice de –OH ? La première décide s'il y a isomérie, les deux autres de sa nature. Ici, « chaîne » désigne le squelette carboné entier, ramifications comprises. Cas limite : le 2-méthylbutan-1-ol et le 3-méthylbutan-1-ol ont le même squelette et le même indice de –OH ; ils sont isomères, mais ces deux questions ne suffisent pas à les ranger.
 :::
 
 ::: verifie À toi : la chaîne droite à 5 carbones
@@ -235,7 +237,7 @@ Données : M(C₃H₈O) = 60 ; M(CO₂) = 44 ; M(H₂O) = 18 g·mol⁻¹ ; V_M =
 :::
 
 ::: propriete
-**Lire les produits à l'envers.** Une mole d'alcool saturé donne une mole d'eau de plus que de CO₂ : n(alcool) = n(H₂O) − n(CO₂). Puis n = n(CO₂) / n(alcool) donne le nombre de carbones.
+**Lire les produits à l'envers.** Une mole d'alcool saturé donne une mole d'eau de plus que de CO₂ : n(alcool) = n(H₂O) − n(CO₂). Le nombre de carbones est alors n(CO₂) / n(alcool).
 :::
 
 ::: verifie À toi : le méthanol
@@ -277,7 +279,6 @@ Quels corps se sont formés, sans que la chaîne carbonée soit détruite ?
 <text x="187" y="120" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">cétone</text>
 <rect x="10" y="170" width="104" height="40" rx="7" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.6"/>
 <text x="62" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">tertiaire</text>
-<path d="M114 190 L134 190" stroke="#0f172a" stroke-width="2" stroke-linecap="round" fill="none"/><polygon points="142,190 132,185 132,195" fill="#0f172a"/>
 <rect x="142" y="170" width="228" height="40" rx="7" fill="#fee2e2" stroke="#0f172a" stroke-width="1.6"/>
 <text x="256" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">pas d'oxydation ménagée</text>
 </svg>
@@ -287,8 +288,8 @@ Sur la figure, chaque flèche est une oxydation ; les produits sont un **aldéhy
 
 | Produit à identifier | DNPH         | Schiff    | Fehling (chaud) | Tollens         | papier pH |
 | -------------------- | ------------ | --------- | --------------- | --------------- | --------- |
-| aldéhyde             | jaune orangé | rose      | rouge brique    | miroir d'argent | neutre    |
-| cétone               | jaune orangé | rien      | rien            | rien            | neutre    |
+| aldéhyde             | jaune orangé | rose      | rouge brique    | miroir d'argent | inchangé    |
+| cétone               | jaune orangé | rien      | rien            | rien            | inchangé    |
 | acide                | rien         | rien      | rien            | rien            | rouge     |
 
 La **DNPH** (2,4-dinitrophénylhydrazine) repère le groupe C=O des aldéhydes et des cétones. Ici, les vapeurs rosissent le réactif de Schiff et rougissent le papier pH humide : il y a de l'éthanal CH₃CHO et de l'acide éthanoïque CH₃COOH. La réaction au contact du cuivre est exothermique, d'où l'incandescence qui dure.
@@ -337,8 +338,8 @@ Quelle équation traduit ce virage, et quelle quantité de cétone obtient-on si
 
 - MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O (violet vers quasi incolore) ;
 - Cr₂O₇²⁻ + 14 H₃O⁺ + 6 e⁻ → 2 Cr³⁺ + 21 H₂O (orangé vers vert) ;
-- alcool → aldéhyde ou cétone : l'alcool cède 2 e⁻ ;
-- alcool → acide carboxylique : l'alcool cède 4 e⁻.
+- alcool → aldéhyde ou cétone, 2 e⁻ cédés : C₃H₈O + 2 H₂O → C₃H₆O + 2 H₃O⁺ + 2 e⁻ ;
+- alcool primaire → acide, 4 e⁻ cédés : C₃H₈O + 5 H₂O → C₃H₆O₂ + 4 H₃O⁺ + 4 e⁻.
 
 :::
 
