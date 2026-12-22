@@ -10,7 +10,7 @@ Un baladeur posé à l'envers continue de jouer.
 Comment empêcher la solution de la pile de couler ?
 
 ::: definition
-**Pile sèche, pile alcaline** — Une pile est dite **sèche** quand sa solution d'électrolyte est **gélifiée** : elle ne s'écoule pas et la pile marche dans toutes les positions. Elle est dite **alcaline** quand cet électrolyte est l'hydroxyde de potassium KOH (la potasse) : le potassium est un métal **alcalin**, comme le lithium et le sodium.
+**Pile sèche, pile alcaline** — Une pile est dite **sèche** quand sa solution d'électrolyte est **gélifiée** : elle ne s'écoule pas et la pile marche dans toutes les positions. Elle est dite **alcaline** quand cet électrolyte est l'hydroxyde de potassium KOH (la potasse) : le potassium est un métal **alcalin**, comme le lithium, le sodium et le césium, de la première colonne du tableau périodique.
 :::
 
 ::: exemple Comparer avec la pile Daniell
@@ -21,7 +21,7 @@ Comment empêcher la solution de la pile de couler ?
 :::
 
 ::: piege
-**Erreur : croire qu'une pile « sèche » ne contient pas d'eau.** Le mot suggère des poudres sèches. Or des ions ne se déplacent que dans une solution : la potasse est aqueuse, seulement épaissie en gel.
+**Erreur : croire qu'une pile « sèche » ne contient pas d'eau.** Le mot suggère des poudres sèches. Or, dans la potasse solide et sèche, les ions ne circuleraient pas : l'électrolyte est une solution aqueuse, seulement épaissie en gel.
 :::
 
 ::: verifie À toi : un gel suffit-il ?
@@ -46,14 +46,14 @@ Où sont les deux demi-piles ?
 :::
 
 ::: figure Coupe schématique : le zinc au centre autour du clou, le dioxyde de manganèse contre le boîtier
-<svg viewBox="0 0 340 260"><title>Coupe de la pile alcaline à oxyde de manganèse</title><rect x="50" y="40" width="110" height="190" rx="6" fill="#94a3b8" stroke="#0f172a" stroke-width="1.6"/><rect x="58" y="48" width="94" height="174" fill="#475569"/><rect x="74" y="48" width="62" height="158" fill="#fde68a"/><rect x="82" y="58" width="46" height="140" fill="#cbd5e1"/><rect x="101" y="62" width="8" height="184" fill="#64748b" stroke="#0f172a" stroke-width="1.2"/><rect x="88" y="244" width="34" height="8" fill="#94a3b8" stroke="#0f172a" stroke-width="1.2"/><rect x="90" y="30" width="30" height="10" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4"/><text x="105" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+</text><text x="75" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">−</text><circle cx="105" cy="215" r="2.5" fill="#b45309"/><line x1="105" y1="215" x2="190" y2="222" stroke="#475569" stroke-width="1"/><text x="194" y="226" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">clou en acier</text><circle cx="96" cy="120" r="2.5" fill="#b45309"/><line x1="96" y1="120" x2="190" y2="126" stroke="#475569" stroke-width="1"/><text x="194" y="130" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">zinc en poudre</text><circle cx="78" cy="160" r="2.5" fill="#b45309"/><line x1="78" y1="160" x2="190" y2="166" stroke="#475569" stroke-width="1"/><text x="194" y="170" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">séparateur à la potasse</text><circle cx="66" cy="85" r="2.5" fill="#b45309"/><line x1="66" y1="85" x2="190" y2="86" stroke="#475569" stroke-width="1"/><text x="194" y="90" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">MnO₂ et graphite</text><circle cx="158" cy="52" r="2.5" fill="#b45309"/><line x1="158" y1="52" x2="190" y2="48" stroke="#475569" stroke-width="1"/><text x="194" y="52" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">boîtier en acier</text></svg>
+<svg viewBox="0 0 340 260"><title>Coupe de la pile alcaline à oxyde de manganèse</title><rect x="50" y="40" width="110" height="190" rx="6" fill="#94a3b8" stroke="#0f172a" stroke-width="1.6"/><rect x="58" y="48" width="94" height="174" fill="#475569"/><rect x="74" y="48" width="62" height="158" fill="#fde68a"/><rect x="82" y="58" width="46" height="140" fill="#cbd5e1"/><rect x="58" y="206" width="94" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="101" y="62" width="8" height="184" fill="#64748b" stroke="#0f172a" stroke-width="1.2"/><rect x="88" y="244" width="34" height="8" fill="#94a3b8" stroke="#0f172a" stroke-width="1.2"/><rect x="90" y="30" width="30" height="10" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4"/><text x="105" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+</text><text x="75" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">−</text><circle cx="105" cy="190" r="2.5" fill="#b45309"/><line x1="105" y1="190" x2="190" y2="198" stroke="#475569" stroke-width="1"/><text x="194" y="202" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">clou en acier</text><circle cx="96" cy="120" r="2.5" fill="#b45309"/><line x1="96" y1="120" x2="190" y2="126" stroke="#475569" stroke-width="1"/><text x="194" y="130" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">zinc en poudre</text><circle cx="78" cy="160" r="2.5" fill="#b45309"/><line x1="78" y1="160" x2="190" y2="166" stroke="#475569" stroke-width="1"/><text x="194" y="170" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">séparateur à la potasse</text><circle cx="66" cy="85" r="2.5" fill="#b45309"/><line x1="66" y1="85" x2="190" y2="86" stroke="#475569" stroke-width="1"/><text x="194" y="90" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">MnO₂ et graphite</text><circle cx="158" cy="52" r="2.5" fill="#b45309"/><line x1="158" y1="52" x2="190" y2="48" stroke="#475569" stroke-width="1"/><text x="194" y="52" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">boîtier en acier</text><circle cx="135" cy="218" r="2.5" fill="#b45309"/><line x1="135" y1="218" x2="190" y2="224" stroke="#475569" stroke-width="1"/><text x="194" y="228" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">joint isolant</text></svg>
 :::
 
 ::: exemple Le rôle de chaque pièce
 1. Le zinc divisé en poudre offre une grande surface à la réaction.
 2. Le clou recueille les électrons cédés par le zinc.
 3. Le graphite diminue la résistance de la pile.
-4. La feuille imbibée sert de jonction électrique : les ions passent, les couples redox ne se mélangent pas.
+4. La feuille imbibée sert de jonction électrique : les ions passent, pas les électrons, et les couples redox ne se mélangent pas.
 :::
 
 ::: piege
@@ -78,7 +78,7 @@ Les couples mis en jeu sont Zn(OH)₄²⁻/Zn et MnO₂/MnOOH.
 Quelle réaction fait débiter la pile ?
 
 ::: definition
-**Symbole et demi-équations** — La pile est symbolisée par Zn | Zn(OH)₄²⁻ || MnOOH | MnO₂ | Fe, où Fe désigne le boîtier en acier. Anode : Zn + 4 OH⁻ → Zn(OH)₄²⁻ + 2 e⁻. Cathode : MnO₂ + H₂O + e⁻ → MnOOH + OH⁻.
+**Symbole et demi-équations** — La pile est symbolisée par Zn | Zn(OH)₄²⁻ || MnOOH | MnO₂ | Fe, où Fe désigne le boîtier en acier, qui conduit le courant. Anode : Zn + 4 OH⁻ → Zn(OH)₄²⁻ + 2 e⁻. Cathode : MnO₂ + H₂O + e⁻ → MnOOH + OH⁻.
 :::
 
 ::: exemple Construire l'équation bilan
@@ -86,6 +86,8 @@ Quelle réaction fait débiter la pile ?
 2. Le zinc cède 2 électrons, MnO₂ n'en capte qu'un : on double la demi-équation cathodique.
 3. On additionne et on simplifie les OH⁻ : Zn + 2 OH⁻ + 2 MnO₂ + 2 H₂O → Zn(OH)₄²⁻ + 2 MnOOH.
 4. La charge vaut −2 de chaque côté : le bilan est équilibré.
+5. Place des électrons : cédés par Zn, ils sont à droite ; captés par MnO₂, ils sont à gauche.
+
 :::
 
 Dans MnOOH, le manganèse a le nombre d'oxydation +III, contre +IV dans MnO₂ : il a bien été réduit.
@@ -112,10 +114,10 @@ Une montre tient dans sa boîte une pile grosse comme un bouton de chemise.
 Qu'a-t-on changé par rapport à la pile précédente ?
 
 ::: definition
-**Pile bouton à oxyde d'argent** — La borne − est une plaque de **zinc** ; la borne + est en **argent**, au contact d'oxyde d'argent **Ag₂O** et de graphite. La potasse gélifiée (40 % en masse) sert de pont entre les deux. Couples : Zn(OH)₄²⁻/Zn et Ag₂O/Ag ; symbole : Zn | Zn(OH)₄²⁻ || Ag₂O | Ag ; f.é.m. nominale : 1,55 V.
+**Pile bouton à oxyde d'argent** — Pôle − : une plaque de **zinc**. Pôle + : une électrode d'**argent**, au contact d'oxyde d'argent **Ag₂O** et de graphite. Les deux couvercles en acier servent de bornes. La potasse gélifiée (40 % en masse) sert de pont entre les deux. Couples : Zn(OH)₄²⁻/Zn et Ag₂O/Ag ; symbole : Zn | Zn(OH)₄²⁻ || Ag₂O | Ag ; f.é.m. nominale : 1,55 V.
 :::
 
-::: figure Coupe schématique d'une pile bouton : le zinc sous le couvercle −, l'oxyde d'argent sur le fond +
+::: figure Coupe schématique d'une pile bouton : le zinc sous le couvercle −, l'oxyde d'argent sur le fond + (l'électrode d'argent et le joint isolant entre les deux couvercles ne sont pas dessinés)
 <svg viewBox="0 0 340 190"><title>Coupe d’une pile bouton à oxyde d’argent</title><path d="M60 92 V60 Q60 46 80 46 H180 Q200 46 200 60 V92 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.6"/><rect x="68" y="56" width="124" height="34" fill="#cbd5e1"/><path d="M48 92 H212 V132 Q212 146 196 146 H64 Q48 146 48 132 Z" fill="#94a3b8" stroke="#0f172a" stroke-width="1.6"/><rect x="58" y="92" width="144" height="12" fill="#fde68a"/><rect x="58" y="104" width="144" height="34" fill="#475569"/><line x1="130" y1="48" x2="225" y2="30" stroke="#475569" stroke-width="1"/><text x="229" y="34" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">couvercle − en acier</text><line x1="160" y1="72" x2="225" y2="62" stroke="#475569" stroke-width="1"/><text x="229" y="66" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">zinc (anode)</text><line x1="180" y1="98" x2="225" y2="96" stroke="#475569" stroke-width="1"/><text x="229" y="100" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">séparateur, potasse</text><line x1="170" y1="122" x2="225" y2="130" stroke="#475569" stroke-width="1"/><text x="229" y="134" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Ag₂O et graphite</text><line x1="130" y1="145" x2="225" y2="166" stroke="#475569" stroke-width="1"/><text x="229" y="170" text-anchor="start" font-size="10" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">fond + en acier</text><text x="130" y="38" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">−</text><text x="130" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+</text></svg>
 :::
 
@@ -158,7 +160,7 @@ Que contient-elle qui pose problème ?
 4. Bilan : Zn + HgO + 2 OH⁻ + H₂O → Zn(OH)₄²⁻ + Hg. Du mercure toxique apparaît, d'où son retrait du commerce.
 :::
 
-Les piles usagées se déposent dans des points de collecte, jamais à la poubelle. Le recyclage enchaîne : une première **pyrolyse** (chauffage qui décompose, à 700 °C sous azote), un **broyage** suivi d'un tamisage et d'un tri des métaux, puis une seconde pyrolyse qui élimine le mercure.
+Les piles usagées se déposent dans des points de collecte, jamais à la poubelle. Le recyclage enchaîne : une première **pyrolyse** (chauffage qui décompose, à 700 °C sous azote), qui élimine l'eau et les produits organiques, un **broyage**, un **tamisage** qui isole la poudre des morceaux de métal, puis une seconde pyrolyse de cette poudre, qui élimine le mercure s'il y en a.
 
 ::: piege
 **Erreur : croire que seul le mercure rend les piles dangereuses.** Il est le plus cité. Mais le cadmium, le nickel, le zinc et le manganèse sont eux aussi nocifs pour la santé : toutes les piles se collectent.
