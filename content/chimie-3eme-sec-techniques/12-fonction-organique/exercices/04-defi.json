@@ -1,0 +1,133 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : les composés sans étiquette",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "L'addition d'eau sur un hydrocarbure (X) donne un composé (Y) qui rosit le réactif de Schiff. Oxydé, (Y) donne un composé qui fait virer le BBT au jaune. Quel est (X) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le propyne CH₃–C≡CH"
+        },
+        {
+          "id": "b",
+          "text": "L'éthène CH₂=CH₂"
+        },
+        {
+          "id": "c",
+          "text": "L'éthyne HC≡CH"
+        },
+        {
+          "id": "d",
+          "text": "L'éthane CH₃–CH₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le test de Schiff désigne un aldéhyde. Le seul hydrocarbure dont l'hydratation donne un aldéhyde au programme est l'éthyne, qui donne l'éthanal, oxydable en acide éthanoïque ✓. Le propyne donne une cétone, l'éthène un alcool, l'éthane ne fixe pas l'eau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(E) et (F) sont des isomères de fonction C₃H₆O₂. (E) fait virer le BBT au jaune ; (F) est un ester préparé à partir de l'éthanol. Quelles sont leurs formules ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E : HCOO–C₂H₅ ; F : C₂H₅–COOH",
+          "misconceptionTag": "phys.fonc.ester-acide-confondus"
+        },
+        {
+          "id": "b",
+          "text": "E : C₂H₅–COOH ; F : HCOO–C₂H₅"
+        },
+        {
+          "id": "c",
+          "text": "E : C₂H₅–COOH ; F : CH₃–COO–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "E : CH₃–COOH ; F : CH₃–COO–C₂H₅",
+          "misconceptionTag": "phys.fonc.isomeres-formules-brutes-differentes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(E) est un acide à 3 carbones, C₂H₅–COOH. (F) contient la chaîne de l'éthanol à 2 carbones et un seul autre carbone : le méthanoate d'éthyle HCOO–C₂H₅ ✓. CH₃–COO–CH₃ vient du méthanol ; CH₃–COOH et CH₃–COO–C₂H₅ ne sont pas en C₃H₆O₂.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un préparateur n'a qu'un seul composé organique, le butan-1-ol, avec de l'eau et un oxydant. Cocher les composés qu'il peut fabriquer avec les transformations du chapitre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le butanal"
+        },
+        {
+          "id": "b",
+          "text": "L'acide butanoïque"
+        },
+        {
+          "id": "c",
+          "text": "La butanone"
+        },
+        {
+          "id": "d",
+          "text": "Le butanoate de butyle"
+        },
+        {
+          "id": "e",
+          "text": "Le butan-2-ol"
+        },
+        {
+          "id": "f",
+          "text": "Le butanoate d'éthyle"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Oxydant en défaut : butanal ; en excès : acide butanoïque ; cet acide avec le butan-1-ol restant : butanoate de butyle ✓. Aucune flèche du chapitre ne déplace le –OH ni ne coupe la chaîne : butanone, butan-2-ol et butanoate d'éthyle sont hors d'atteinte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un éthyne CₙH₂ₙ₋₂, avec n ≥ 3, est entièrement hydraté : 8,0 g donnent 11,6 g d'un composé à un seul atome d'oxygène. Combien d'atomes de carbone compte cet éthyne ? Données : M(C) = 12 ; M(H) = 1 ; M(H₂O) = 18 g·mol⁻¹.",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0
+      },
+      "explanation": "La masse gagnée est celle de l'eau : 11,6 − 8,0 = 3,6 g, soit 0,20 mol d'eau, donc 0,20 mol d'éthyne. M = 8,0 / 0,20 = 40 g·mol⁻¹ = 14n − 2, d'où n = 3 : le propyne ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On écrit tous les esters de formule C₄H₈O₂. Pour combien d'entre eux l'alcool qui a servi à les préparer est-il primaire (méthanol compris) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les quatre esters sont C₂H₅–COO–CH₃ (méthanol), CH₃–COO–C₂H₅ (éthanol), HCOO–CH₂–CH₂–CH₃ (propan-1-ol) et HCOO–CH(CH₃)₂ (propan-2-ol, secondaire) : soit 3 esters issus d'un alcool primaire ✓.",
+      "difficulty": 3
+    }
+  ]
+}
