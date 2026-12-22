@@ -1,0 +1,163 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les énigmes des pôles invisibles",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un élève rédige : « 1) La face P d'une bobine repousse le pôle nord d'un aimant, donc P est nord. 2) La face Q d'une autre bobine attire un pôle sud, donc Q est nord. 3) P et Q en regard se repoussent. 4) On inverse les deux courants : P et Q deviennent sud et s'attirent. » Quelle ligne est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 3"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 4"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois premières lignes sont justes : répulsion d'un nord, attraction d'un sud, puis répulsion de deux faces nord. Après inversion des deux courants, P et Q sont toutes deux sud : de même nom, elles continuent à se repousser. L'erreur est à la ligne 4 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un barreau a deux extrémités X et Y. Le pôle nord d'une boussole se tourne vers X. La face A d'une bobine parcourue par un courant repousse Y. On inverse le courant, puis on présente X devant la face B, opposée à A. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une attraction entre X et la face B"
+        },
+        {
+          "id": "b",
+          "text": "Une répulsion entre X et la face B",
+          "misconceptionTag": "phys.mag.faces-bobine-inchangees"
+        },
+        {
+          "id": "c",
+          "text": "Aucune action, la face B n'ayant pas été testée"
+        },
+        {
+          "id": "d",
+          "text": "Une attraction puis une répulsion selon la distance"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La boussole : X attire un pôle nord, X est un pôle sud, donc Y est nord. A repousse Y : A est nord, B est sud. Après inversion, B devient nord ; X, sud, est attiré ✓. Une répulsion oublie l'inversion ; les deux faces agissent ; la distance ne change pas la nature de l'interaction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La bobine 2, suspendue, est placée entre les bobines fixes 1 et 3 (figure). La face droite de la 1 est nord, la face gauche de la 2 est nord et la face gauche de la 3 est nord.\n<svg viewBox=\"0 0 340 130\"><title>Trois bobines de même axe : deux bobines fixes encadrent une bobine suspendue</title><line x1=\"170\" y1=\"6\" x2=\"170\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><ellipse cx=\"52\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"60\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"68\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><text x=\"60\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><ellipse cx=\"162\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"170\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"178\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><text x=\"170\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><ellipse cx=\"272\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"280\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><ellipse cx=\"288\" cy=\"68\" rx=\"14\" ry=\"38\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.4\"/><text x=\"280\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text></svg>\nVers où la bobine 2 est-elle poussée si l'on inverse son seul courant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la bobine 3"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste en place, les deux actions se compensant"
+        },
+        {
+          "id": "c",
+          "text": "Elle pivote sans se rapprocher d'aucune"
+        },
+        {
+          "id": "d",
+          "text": "Vers la bobine 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Après inversion, la face gauche de 2 est sud et sa face droite nord. La face gauche sud est attirée par la face nord de 1 : vers 1. La face droite nord est repoussée par la face nord de 3 : vers 1 aussi ✓. Les deux actions s'ajoutent au lieu de se compenser, et vers 3 serait la réponse avant inversion.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un aimant annulaire de masse 80 g est posé sur une balance. Un second, de masse 30 g, enfilé sur une tige en bois verticale qui le guide sans frottement, flotte au-dessus par répulsion et reste immobile. La tige est tenue par un support posé à côté de la balance. Quelle masse la balance indique-t-elle, en grammes ?",
+      "answerKey": {
+        "value": 110,
+        "unit": "g"
+      },
+      "explanation": "L'aimant du haut est immobile : la répulsion compense son poids. Par action mutuelle, il pousse l'aimant du bas vers le bas avec une force de même valeur. La balance subit donc le poids des deux aimants, comme si les deux étaient posés dessus : elle indique 80 g + 30 g = 110 g ✓. Répondre 80 g oublierait la force exercée par l'aimant du haut.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Un objet X est approché d'une aiguille aimantée. Associe chaque observation à la conclusion la mieux justifiée.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "X attire l'une ou l'autre extrémité de l'aiguille, selon celle qu'on approche"
+        },
+        {
+          "id": "l2",
+          "text": "X repousse une extrémité de l'aiguille"
+        },
+        {
+          "id": "l3",
+          "text": "X ne fait rien, qu'on approche l'une ou l'autre extrémité"
+        },
+        {
+          "id": "l4",
+          "text": "X n'agit que lorsque l'interrupteur d'un circuit est fermé"
+        },
+        {
+          "id": "r1",
+          "text": "Un aimant, avec un pôle du même nom que l'extrémité repoussée"
+        },
+        {
+          "id": "r2",
+          "text": "Un bobinage, aimant commandé par son courant"
+        },
+        {
+          "id": "r3",
+          "text": "Un morceau de fer non aimanté"
+        },
+        {
+          "id": "r4",
+          "text": "Une matière sur laquelle un aimant n'agit pas, comme le bois"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Un fer non aimanté attire les deux extrémités, sans jamais les repousser. Une répulsion prouve un aimant, de même nom en face. Aucune action : matière non attirée. Une action qui suit l'interrupteur révèle un courant dans un bobinage.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une face de bobine attire un pôle d'aimant. On dispose de trois opérations : inverser le courant, présenter l'autre pôle, retourner la bobine pour présenter l'autre face. Pour chacune, on choisit de la faire ou non, ce qui donne 8 combinaisons. Combien de ces combinaisons aboutissent à une répulsion ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "combinaisons"
+      },
+      "explanation": "Chaque opération faite change la nature de l'interaction. La répulsion exige un nombre impair d'opérations : une seule (3 combinaisons) ou les trois (1 combinaison), soit 4 ✓. Zéro ou deux opérations redonnent une attraction.",
+      "difficulty": 3
+    }
+  ]
+}

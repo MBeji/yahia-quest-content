@@ -1,0 +1,119 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des cristaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On agite longuement 48,4 g de nitrate de potassium KNO₃ dans de l'eau. Il reste 8,0 g de dépôt. À cette température, s = 3,2 mol·L⁻¹ ; M(KNO₃) = 101 g·mol⁻¹. Quel est le volume de la solution, en mL ?",
+      "answerKey": {
+        "value": 125,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "La masse dissoute est 48,4 − 8,0 = 40,4 g, soit n = 40,4 / 101 = 0,400 mol. Avec un dépôt, C = s, donc V = n / s = 0,400 / 3,2 = 0,125 L = 125 mL ✓. Le piège courant est de compter toute la masse introduite : on trouve alors environ 150 mL.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La solubilité du carbonate de lithium Li₂CO₃ est 13,3 g·L⁻¹ à 20 °C et 10,8 g·L⁻¹ à 40 °C. On chauffe de 20 °C à 40 °C, sans évaporation, 200 mL de solution saturée sans dépôt. Quelle masse de solide apparaît ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,00 g",
+          "misconceptionTag": "phys.sol.solubilite-croit-toujours-avec-temperature"
+        },
+        {
+          "id": "b",
+          "text": "0,50 g"
+        },
+        {
+          "id": "c",
+          "text": "2,16 g"
+        },
+        {
+          "id": "d",
+          "text": "2,50 g",
+          "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La solubilité diminue quand on chauffe : un litre perd 13,3 − 10,8 = 2,5 g de soluté dissous. Pour 0,200 L, il apparaît 2,5 × 0,200 = 0,50 g de solide ✓. La valeur 2,5 g vaut pour un litre ; 2,16 g est la masse qui reste dissoute.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les courbes donnent la solubilité de deux sels A et B (données d'exercice). Avec chacun, on prépare 100 mL de solution saturée à 60 °C, sans solide, puis on refroidit à 20 °C. Quelles masses se déposent environ ?\n<svg viewBox=\"0 0 340 250\"><g stroke=\"#94a3b8\" stroke-width=\"0.8\"><path d=\"M140 30 V200\"/><path d=\"M220 30 V200\"/><path d=\"M300 30 V200\"/><path d=\"M60 172 H300\"/><path d=\"M60 144 H300\"/><path d=\"M60 116 H300\"/><path d=\"M60 88 H300\"/><path d=\"M60 60 H300\"/><path d=\"M60 32 H300\"/></g><path d=\"M60 200 H310 M60 200 V22\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M60 181.8 L140 155.2 L220 110.4 L300 46\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\"/><g fill=\"#0f6e56\"><circle cx=\"60\" cy=\"181.8\" r=\"3\"/><circle cx=\"140\" cy=\"155.2\" r=\"3\"/><circle cx=\"220\" cy=\"110.4\" r=\"3\"/><circle cx=\"300\" cy=\"46\" r=\"3\"/></g><path d=\"M60 150.3 L140 149.6 L220 148.9 L300 148.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><g fill=\"#0f172a\"><circle cx=\"60\" cy=\"150.3\" r=\"3\"/><circle cx=\"140\" cy=\"149.6\" r=\"3\"/><circle cx=\"220\" cy=\"148.9\" r=\"3\"/><circle cx=\"300\" cy=\"148.2\" r=\"3\"/></g><g font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"60\" y=\"215\">0</text><text x=\"140\" y=\"215\">20</text><text x=\"220\" y=\"215\">40</text><text x=\"300\" y=\"215\">60</text><text x=\"40\" y=\"204\">0</text><text x=\"40\" y=\"176\">200</text><text x=\"40\" y=\"148\">400</text><text x=\"40\" y=\"120\">600</text><text x=\"40\" y=\"92\">800</text><text x=\"40\" y=\"64\">1000</text><text x=\"40\" y=\"36\">1200</text></g><g font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"66\" y=\"18\">s (g·L⁻¹)</text><text x=\"305\" y=\"236\" text-anchor=\"end\">T (°C)</text><text x=\"312\" y=\"50\" fill=\"#0f6e56\">A</text><text x=\"312\" y=\"152\">B</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "110 g pour A et 37 g pour B"
+        },
+        {
+          "id": "b",
+          "text": "32 g pour A et 36 g pour B"
+        },
+        {
+          "id": "c",
+          "text": "780 g pour A et 10 g pour B",
+          "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
+        },
+        {
+          "id": "d",
+          "text": "78 g pour A et 1 g pour B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour 1 L, le dépôt vaut s(60 °C) − s(20 °C) : 1100 − 320 = 780 g pour A et 370 − 360 = 10 g pour B. Pour 100 mL, on divise par 10 : 78 g et 1 g ✓. Seule une solubilité qui varie beaucoup donne beaucoup de cristaux. Le piège courant est d'oublier que l'on n'a que 100 mL : on annonce alors 780 g et 10 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 20 °C, dans une solution saturée de chlorure de plomb PbCl₂, électrolyte fort, on mesure [Cl⁻] = 7,2·10⁻² mol·L⁻¹. Quelle est la solubilité de PbCl₂ en g·L⁻¹ ? On donne M(PbCl₂) = 278 g·mol⁻¹. Arrondir à l'unité.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "PbCl₂ (sd) → Pb²⁺ + 2 Cl⁻, donc s = [Cl⁻] / 2 = 3,6·10⁻² mol·L⁻¹. En masse : 3,6·10⁻² × 278 ≈ 10 g·L⁻¹ ✓. Le piège courant est d'oublier de diviser par 2, ce qui double le résultat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 20 °C, on agite 3,8 g de Ba(OH)₂, électrolyte fort (M = 171 g·mol⁻¹), dans 50 mL d'eau : un dépôt reste. On ajoute 50 mL d'eau et on agite de nouveau. À 20 °C, s = 0,23 mol·L⁻¹. Que vaut alors [OH⁻] ? On néglige le volume du solide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,22 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "b",
+          "text": "0,23 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,44 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,46 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans 100 mL, si tout se dissout, C = 3,8 / (171 × 0,100) ≈ 0,22 mol·L⁻¹, inférieure à s : le dépôt a disparu. Ba(OH)₂ (sd) → Ba²⁺ + 2 OH⁻, donc [OH⁻] = 2 × 0,222 ≈ 0,44 mol·L⁻¹ ✓. Le piège courant est de garder la valeur de la solution saturée de départ, 0,46 mol·L⁻¹ : on oublie que le dépôt se dissout.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 20 °C, on mélange 60 mL de K₂SO₄ à 0,40 mol·L⁻¹ et 40 mL de K₂SO₄ à 0,50 mol·L⁻¹. Quelle masse de K₂SO₄ solide, en g, peut-on encore dissoudre dans ce mélange ? On donne s = 0,64 mol·L⁻¹, M = 174 g·mol⁻¹ ; le volume reste constant.",
+      "answerKey": {
+        "value": 3.48,
+        "tolerance": 0.03,
+        "unit": "g"
+      },
+      "explanation": "Quantité présente : 0,40 × 0,060 + 0,50 × 0,040 = 0,044 mol. À saturation, les 100 mL contiennent 0,64 × 0,100 = 0,064 mol. On peut ajouter 0,020 mol, soit 0,020 × 174 = 3,48 g ✓. Le piège courant est de s'arrêter à la masse totale qui sature les 100 mL, 11,1 g, sans retirer le sel déjà dissous.",
+      "difficulty": 3
+    }
+  ]
+}
