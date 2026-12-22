@@ -7,4 +7,4 @@
 - **Conjugaison** : 1/OA' − 1/OA = 1/OF', mesures algébriques, démontrée par les triangles semblables.
 - **Grandissement** : γ = A'B'/AB = OA'/OA ; OA' = OF'(1 − γ) ; signe = sens, valeur absolue = taille.
 - **Deux lentilles** : image de L₁ = objet de L₂, O₂A₁ = O₁A₁ − O₁O₂, γ = γ₁γ₂ ; accolées : C = C₁ + C₂.
-- **Focométrie** : objet à l'infini ; divergente accolée, C = C' − C₀ ; Bessel f = (D² − d²)/(4D) si D > 4f ; Silbermann f = D/4.
+- **Focométrie** : conjugaison (OA et OA' mesurés) ; objet à l'infini ; divergente accolée, C = C' − C₀ ; Bessel f = (D² − d²)/(4D) si D > 4f ; Silbermann f = D/4.
