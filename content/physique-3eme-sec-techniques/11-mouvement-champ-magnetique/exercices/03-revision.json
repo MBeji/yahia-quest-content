@@ -140,15 +140,29 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Un ion de charge e fait 10 tours en 52,5 µs dans un champ de 0,50 T, sa vitesse étant perpendiculaire au champ. Quel est son nombre de masse ? Données : e = 1,6·10⁻¹⁹ C ; nucléon 1,67·10⁻²⁷ kg.",
-      "answerKey": {
-        "value": 40,
-        "tolerance": 0,
-        "unit": "nucléons"
-      },
-      "explanation": "T = 5,25 µs et T = 2π m / (e B) donnent m = e B T / (2π) = 6,69·10⁻²⁶ kg, soit 6,69·10⁻²⁶ / 1,67·10⁻²⁷ = 40 nucléons.",
-      "difficulty": 3
+      "prompt": "Un ion entre par une fente F dans le champ d'un spectrographe, perpendiculairement à la plaque et au champ. Il frappe la plaque en un point I tel que FI = 18 cm. On double sa vitesse, sans rien changer d'autre. Quelles sont la nouvelle distance FI et le nouveau rayon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FI = 36 cm et R = 18 cm"
+        },
+        {
+          "id": "b",
+          "text": "FI = 36 cm et R = 36 cm",
+          "misconceptionTag": "phys.lor.distance-tache-prise-pour-rayon"
+        },
+        {
+          "id": "c",
+          "text": "FI = 18 cm et R = 9 cm"
+        },
+        {
+          "id": "d",
+          "text": "FI = 72 cm et R = 36 cm"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "FI est un diamètre : au départ R = 9 cm. Comme R = m v / (|q| B), doubler v donne R = 18 cm, donc FI = 36 cm. Prendre FI pour le rayon donne R = 36 cm ; garder 18 cm oublie que le rayon suit la vitesse ; 72 cm suppose un rayon proportionnel au carré de v.",
+      "difficulty": 2
     },
     {
       "prompt": "Dans le même champ uniforme, deux électrons décrivent des cercles de rayons r et 3 r. Compare, pour le second, la force subie et la période à celles du premier.",
