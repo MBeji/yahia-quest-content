@@ -1,0 +1,138 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : la formule sous enquête",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux liquides ont les mêmes %C, %H, %O et la même masse molaire. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ils ont la même formule semi-développée"
+        },
+        {
+          "id": "b",
+          "text": "Ils ont des squelettes différents"
+        },
+        {
+          "id": "c",
+          "text": "Ils possèdent la même formule brute"
+        },
+        {
+          "id": "d",
+          "text": "Leurs atomes d'oxygène sont liés aux mêmes atomes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Mêmes pourcentages et même masse molaire donnent la même formule brute ✓. Les deux liquides peuvent être identiques ou isomères : l'analyse élémentaire ne dit rien de l'enchaînement, ni du squelette, ni des voisins de l'oxygène.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La combustion complète de 0,176 g d'un solvant (C, H et O seulement) donne 0,352 g de CO₂ et 0,144 g de H₂O. Sa molécule compte 4 atomes de carbone. Quelle est sa formule brute ? Données : M(CO₂) = 44 ; M(H₂O) = 18 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₄H₄O₂",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "b",
+          "text": "C₄H₈O₂"
+        },
+        {
+          "id": "c",
+          "text": "C₄H₈O"
+        },
+        {
+          "id": "d",
+          "text": "C₄H₈O₄"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(C) = 0,008 mol et n(H) = 0,016 mol. m(O) = 0,176 − 0,096 − 0,016 = 0,064 g, soit 0,004 mol. Rapports C : H : O = 2 : 4 : 1 ; avec 4 carbones, C₄H₈O₂ ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "10 mL d'un hydrocarbure gazeux donnent par combustion complète 40 mL de CO₂ (mêmes température et pression). Sa densité par rapport à l'air est 1,86 (M de l'air ≈ 29 g·mol⁻¹). Combien d'atomes d'hydrogène compte sa molécule ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "x = 40 / 10 = 4. M ≈ 29 × 1,86 = 54 g·mol⁻¹, donc y = 54 − 4 × 12 = 6 : c'est C₄H₆ ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les composés isomères de CH₃–CH₂–CH₂–CH₂–OH.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃–CH(OH)–CH₂–CH₃"
+        },
+        {
+          "id": "b",
+          "text": "CH₃–O–CH₂–CH₂–CH₃"
+        },
+        {
+          "id": "c",
+          "text": "CH₃–C(CH₃)(OH)–CH₃"
+        },
+        {
+          "id": "d",
+          "text": "CH₃–CH₂–CO–CH₃"
+        },
+        {
+          "id": "e",
+          "text": "CH₃–CH₂–CH₂–OH"
+        },
+        {
+          "id": "f",
+          "text": "CH₃–CH₂–CH₂–CH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "La référence est C₄H₁₀O. Les trois retenus ont cette formule brute : OH déplacé, oxygène entre deux carbones, squelette ramifié ✓. Les autres sont C₄H₈O, C₃H₈O et C₄H₁₀.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La combustion complète de 0,300 g d'un composé de C, H et N donne 0,440 g de CO₂ et 0,360 g de H₂O. Quel volume de diazote, en mL, doit-on recueillir ? Données : V_M = 24 L·mol⁻¹ ; M(N) = 14 g·mol⁻¹ ; M(CO₂) = 44 ; M(H₂O) = 18 g·mol⁻¹.",
+      "answerKey": {
+        "value": 120,
+        "tolerance": 2,
+        "unit": "mL"
+      },
+      "explanation": "m(C) = 0,120 g et m(H) = 0,040 g, donc m(N) = 0,300 − 0,160 = 0,140 g. n(N₂) = 0,140 / 28 = 0,0050 mol, soit V = 0,0050 × 24 = 0,120 L = 120 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pendant l'analyse d'un composé de C, H et O, une partie du carbone reste en suie dans le four, sans que l'on s'en aperçoive. L'hydrogène passe entièrement dans l'eau. Quel effet sur les résultats ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "%C trop grand et %O trop petit"
+        },
+        {
+          "id": "b",
+          "text": "%C trop petit et %O trop petit"
+        },
+        {
+          "id": "c",
+          "text": "%C trop petit et %O inchangé"
+        },
+        {
+          "id": "d",
+          "text": "%C trop petit et %O trop grand"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La suie ne donne pas de CO₂ : m(CO₂), donc %C, est trop faible. %O étant calculé par différence, il récupère ce carbone manquant et devient trop grand ✓.",
+      "difficulty": 3
+    }
+  ]
+}
