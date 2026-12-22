@@ -7,38 +7,27 @@
   "displayOrder": 2,
   "questions": [
     {
-      "type": "numeric",
-      "prompt": "Un jour de laboratoire de température et de pression non relevées, on mesure que 1,40 g de diazote N₂ occupe 1,23 L. Quelle quantité de gaz, en mol, arrondie au millième, contient un flacon de 2,00 L rempli dans les mêmes conditions ? (N = 14 g·mol⁻¹)",
-      "answerKey": {
-        "value": 0.081,
-        "tolerance": 0.0005,
-        "unit": "mol"
-      },
-      "explanation": "n(N₂) = 1,40 / 28 = 0,050 mol, donc V_M = 1,23 / 0,050 = 24,6 L·mol⁻¹. Pour le flacon : n = 2,00 / 24,6 ≈ 0,081 mol.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Cinq solutions de chlorure de potassium donnent, dans les mêmes conditions : C (mmol·L⁻¹) : 1 ; 2 ; 3 ; 4 ; 5 et G (mS) : 0,15 ; 0,30 ; 0,45 ; 0,72 ; 0,75. Quelle solution a le plus probablement été mal préparée ?",
+      "prompt": "Tous les étalons d'une gamme de chlorure de potassium viennent d'une solution mère étiquetée 0,100 mol·L⁻¹, mais qui est en réalité à 0,110 mol·L⁻¹. On trace la droite avec les concentrations annoncées. Que dire de la concentration lue pour une solution inconnue de chlorure de potassium, mesurée dans les mêmes conditions ?",
       "options": [
         {
           "id": "a",
-          "text": "La quatrième : elle est plus diluée que prévu"
+          "text": "Trop grande : les étalons contiennent plus de sel que prévu"
         },
         {
           "id": "b",
-          "text": "La quatrième : elle est plus concentrée que prévu"
+          "text": "Trop petite : la droite tracée est trop pentue"
         },
         {
           "id": "c",
-          "text": "La cinquième : elle est plus diluée que prévu"
+          "text": "Juste : les points restent alignés avec l'origine"
         },
         {
           "id": "d",
-          "text": "La cinquième : elle est plus concentrée que prévu"
+          "text": "Trop grande : la droite tracée est trop pentue"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les trois premiers points et le cinquième donnent G / C = 0,15. À 4 mmol·L⁻¹ on attend 0,60 mS ; on lit 0,72 mS, qui correspond à 4,8 mmol·L⁻¹ : la quatrième solution est trop concentrée.",
+      "explanation": "Chaque étalon contient 1,10 fois la concentration annoncée : sa conductance est trop forte pour l'abscisse où on le place, et le coefficient k de la droite est 1,10 fois trop grand. Or C = G / k : la valeur lue est divisée par 1,10, soit environ 9 % trop petite. L'alignement des points ne révèle pas l'erreur, car elle est la même pour tous.",
       "difficulty": 2
     },
     {
@@ -75,6 +64,17 @@
       },
       "explanation": "Rapprocher les plaques (ℓ diminue) et agrandir l'aire immergée (S augmente) font croître S / ℓ ; davantage de sel augmente la concentration. L'eau ajoutée dilue, et la tension modifie I sans modifier le quotient I / U.",
       "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un jour de laboratoire de température et de pression non relevées, on mesure que 1,40 g de diazote N₂ occupe 1,23 L. Quelle quantité de gaz, en mol, arrondie au millième, contient un flacon de 2,00 L rempli dans les mêmes conditions ? (N = 14 g·mol⁻¹)",
+      "answerKey": {
+        "value": 0.081,
+        "tolerance": 0.0005,
+        "unit": "mol"
+      },
+      "explanation": "n(N₂) = 1,40 / 28 = 0,050 mol, donc V_M = 1,23 / 0,050 = 24,6 L·mol⁻¹. Pour le flacon : n = 2,00 / 24,6 ≈ 0,081 mol.",
+      "difficulty": 3
     },
     {
       "type": "numeric",

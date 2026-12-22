@@ -64,7 +64,7 @@ V et V_M sont pris dans les mêmes conditions.
 
 | Conditions | V_M d'un gaz |
 | --- | --- |
-| 25 °C, 1,013 × 10⁵ Pa | 24 L·mol⁻¹ |
+| 25 °C, 1,013 × 10⁵ Pa | 24 L·mol⁻¹ (valeur approchée) |
 | conditions normales (CNTP) : 0 °C, 1,013 × 10⁵ Pa | 22,4 L·mol⁻¹ |
 
 Chaque ligne du tableau associe une valeur à ses conditions : on lit d'abord la température, ensuite le volume molaire.
@@ -106,8 +106,8 @@ Pour un gaz seulement, n = V / V_M, avec la valeur de V_M des conditions de mesu
 
 ## 🧊 La masse volumique : n = ρ × V / M
 
-Un cube d'aluminium de 2,0 cm d'arête sert de cale dans un tiroir. Aucune balance à portée, mais une règle.
-Combien de moles d'atomes renferme-t-il ?
+Un glaçon cubique de 3,0 cm d'arête attend dans un verre vide. Aucune balance à portée, mais une règle.
+Combien de moles d'eau renferme-t-il, et quel volume occupera l'eau une fois le glaçon fondu ?
 
 ::: definition
 **Masse volumique et densité** — ρ = m / V. La densité par rapport à l'eau, d = ρ / ρ_eau, n'a pas d'unité. Pour un solide ou un liquide :
@@ -120,12 +120,13 @@ $$ n = ρ × V / M = ρ_eau × d × V / M $$
 
 L'eau a sa masse volumique maximale à 4 °C ; pour un calcul courant, on garde ρ_eau = 1,0 g·cm⁻³, soit 1 000 g·L⁻¹.
 
-::: exemple Le cube d'aluminium
-Données : ρ = 2,70 g·cm⁻³ ; M(Al) = 27 g·mol⁻¹.
+::: exemple Le glaçon qui fond
+Données : ρ(glace) = 0,92 g·cm⁻³ ; M(H₂O) = 18 g·mol⁻¹ ; ρ_eau = 1,0 g·cm⁻³.
 
-1. V = 2,0³ = 8,0 cm³, dans l'unité de volume de ρ.
-2. m = ρ × V = 2,70 × 8,0 = 21,6 g.
-3. n = m / M = 21,6 / 27 = 0,80 mol.
+1. V = 3,0³ = 27 cm³, dans l'unité de volume de ρ.
+2. m = ρ × V = 0,92 × 27 ≈ 24,8 g.
+3. n = m / M = 24,8 / 18 ≈ 1,38 mol.
+4. En fondant, le glaçon garde sa masse, donc n. L'eau liquide occupe V = m / ρ_eau = 24,8 / 1,0 = 24,8 cm³, un peu moins que les 27 cm³ de glace.
 
 :::
 
@@ -135,20 +136,21 @@ Données : ρ = 2,70 g·cm⁻³ ; M(Al) = 27 g·mol⁻¹.
 1. Obtenir V dans l'unité qui accompagne ρ.
 2. Calculer m = ρ × V, avec ρ = ρ_eau × d si l'on connaît la densité.
 3. Diviser par M.
+4. Si le corps change d'état, garder la même masse et calculer son nouveau volume, V = m / ρ.
 
 Cas limite : la masse volumique dépend un peu de la température ; en général elle diminue quand on chauffe.
 :::
 
 ::: piege
-**Erreur : écrire d à la place de ρ sans regarder l'unité de volume.** On le fait parce qu'en g·cm⁻³ les deux nombres se ressemblent : pour l'aluminium, d = 2,70 et ρ = 2,70 g·cm⁻³. En litres, l'égalité tombe. Le cube occupe 8,0 × 10⁻³ L, et 2,70 × 8,0 × 10⁻³ lui donnerait 0,022 g au lieu de 21,6 g. Il faut ρ = 1 000 × 2,70 = 2 700 g·L⁻¹.
+**Erreur : écrire d à la place de ρ sans regarder l'unité de volume.** On le fait parce qu'en g·cm⁻³ les deux nombres se ressemblent : pour la glace, d = 0,92 et ρ = 0,92 g·cm⁻³. En litres, l'égalité tombe. Le glaçon occupe 0,027 L, et 0,92 × 0,027 lui donnerait 0,025 g au lieu de 24,8 g. Il faut ρ = 1 000 × 0,92 = 920 g·L⁻¹.
 :::
 
-::: verifie À toi : un cube deux fois plus grand
-On remplace la cale par un cube d'aluminium d'arête 4,0 cm. Par combien la quantité d'aluminium est-elle multipliée ?
+::: verifie À toi : une arête deux fois plus grande
+Un second glaçon cubique a une arête de 6,0 cm. Par combien la quantité d'eau est-elle multipliée, et que vaut-elle ?
 
 ---
 
-Le volume est multiplié par 2³ = 8, donc la masse et n aussi : n = 8 × 0,80 = 6,4 mol.
+Le volume est multiplié par 2³ = 8, donc la masse et n aussi : n = 8 × 1,38 ≈ 11 mol.
 :::
 
 ::: retenir

@@ -32,35 +32,35 @@
     },
     {
       "type": "ordering",
-      "prompt": "Ranger les opérations qui mènent à la conductance d'une solution avec un GBF, un ampèremètre et un voltmètre.",
+      "prompt": "Ranger ces échantillons de la plus petite masse à la plus grande. (V_M = 24 L·mol⁻¹ ; ρ_eau = 1,00 g·cm⁻³ ; M en g·mol⁻¹ : H₂ 2 ; CO₂ 44 ; glucose 180)",
       "options": [
         {
           "id": "a",
-          "text": "Calculer le quotient I / U des deux valeurs relevées"
+          "text": "Le glucose dissous dans 100 mL de solution à 0,10 mol·L⁻¹"
         },
         {
           "id": "b",
-          "text": "Plonger les plaques propres dans la solution et brancher les appareils"
+          "text": "2,0 mL d'éthanol liquide, de densité 0,79"
         },
         {
           "id": "c",
-          "text": "Rincer les plaques à l'eau distillée et les essuyer avec du papier filtre"
+          "text": "12 L de dihydrogène à 25 °C"
         },
         {
           "id": "d",
-          "text": "Mettre le GBF en marche et relever les valeurs efficaces de U et de I"
+          "text": "0,050 mol de dioxyde de carbone"
         }
       ],
       "answerKey": {
         "order": [
           "c",
           "b",
-          "d",
-          "a"
+          "a",
+          "d"
         ]
       },
-      "explanation": "On nettoie la cellule avant de l'immerger, pour ne pas fausser la concentration ; les lectures se font sous tension ; le calcul G = I / U vient en dernier.",
-      "difficulty": 1
+      "explanation": "H₂ : n = 12 / 24 = 0,50 mol, soit 1,0 g. Éthanol : m = 0,79 × 2,0 ≈ 1,6 g. Glucose : n = 0,10 × 0,100 = 0,010 mol, soit 1,8 g. CO₂ : 0,050 × 44 = 2,2 g. Les 12 L de dihydrogène sont l'échantillon le plus léger, bien qu'ils contiennent le plus de moles : une mole de H₂ ne pèse que 2 g.",
+      "difficulty": 2
     },
     {
       "prompt": "Quelle masse de dioxyde de carbone CO₂ renferme autant d'atomes d'oxygène que 4,9 g d'acide sulfurique H₂SO₄ ? (M : CO₂ 44 ; H₂SO₄ 98 g·mol⁻¹)",
@@ -115,13 +115,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Quel volume de solution de glucose à 0,25 mol·L⁻¹, en mL, contient 9,0 g de glucose ? (M = 180 g·mol⁻¹)",
+      "prompt": "On dispose de 200 mL d'une solution de glucose à 0,10 mol·L⁻¹. Quelle masse de glucose, en g, faut-il y dissoudre pour porter la concentration à 0,25 mol·L⁻¹ ? On admet que le volume ne change pas. (M = 180 g·mol⁻¹)",
       "answerKey": {
-        "value": 200,
-        "tolerance": 0,
-        "unit": "mL"
+        "value": 5.4,
+        "tolerance": 0.05,
+        "unit": "g"
       },
-      "explanation": "n = 9,0 / 180 = 0,050 mol, puis V = n / C = 0,050 / 0,25 = 0,20 L, soit 200 mL.",
+      "explanation": "Il faut 0,25 × 0,200 = 0,050 mol et la solution en contient déjà 0,10 × 0,200 = 0,020 mol. On ajoute 0,030 mol, soit 0,030 × 180 = 5,4 g. Répondre 9,0 g oublierait le glucose déjà dissous.",
       "difficulty": 2
     },
     {
