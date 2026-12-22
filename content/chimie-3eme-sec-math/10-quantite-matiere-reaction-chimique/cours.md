@@ -10,7 +10,7 @@ Un technicien verse 25,0 mL de soude à 2,0 × 10⁻² mol·L⁻¹ sur 25,0 mL d
 Quelle part des ions H₃O⁺ de départ a disparu ?
 
 ::: definition
-**Doser** une entité en solution, c'est déterminer sa quantité de matière ou sa concentration au moyen d'une **réaction de dosage**, qui doit être **rapide** et **totale**.
+**Doser** une entité en solution, c'est déterminer sa quantité de matière ou sa concentration au moyen d'une **réaction de dosage**, qui doit être **rapide** et **totale**. Rapide, pour que la teinte change à la goutte versée ; totale, pour que le réactif dosé soit entièrement consommé.
 La **prise d'essai** est le volume connu de la solution à doser. Le **réactif titrant** est apporté par une solution de concentration connue.
 :::
 
@@ -44,21 +44,21 @@ Une réaction de dosage est rapide et totale ; son équation oublie les ions spe
 
 ## 📈 Le pH pendant l'ajout de la base
 
-Dans 10 mL d'acide chlorhydrique à 0,010 mol·L⁻¹, on verse millilitre par millilitre une soude à 0,010 mol·L⁻¹. Le BBT reste longtemps jaune, puis vire d'un coup.
+Dans 10 mL d'acide chlorhydrique à 0,010 mol·L⁻¹, on verse millilitre par millilitre une soude à 0,010 mol·L⁻¹. Le bleu de bromothymol (BBT) reste longtemps jaune, puis vire d'un coup.
 Pourquoi le pH change-t-il si peu, puis si vite ?
 
 ::: figure Autour de 10 mL, un millilitre suffit à faire changer le pH de plusieurs unités
-<svg viewBox="0 0 340 275"><title>Valeurs du pH relevées pour 0, 9, 10 et 11 mL de soude</title><rect x="92" y="130" width="18" height="110.0" fill="#fde047"/><rect x="92" y="30" width="18" height="100" fill="#93c5fd"/><rect x="92" y="30" width="18" height="210.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><text x="101" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">pH</text><path d="M86 230 L92 230" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="234" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">2</text><path d="M86 190 L92 190" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="194" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4</text><path d="M86 150 L92 150" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="154" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">6</text><path d="M86 110 L92 110" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="114" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">8</text><path d="M86 70 L92 70" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="74" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">10</text><path d="M86 30 L92 30" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="34" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">12</text><circle cx="101" cy="230.0" r="6" fill="#fde047" stroke="#0f172a" stroke-width="2"/><path d="M109 230.0 L134 230.0" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="234.0" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0 mL : pH 2,0 (jaune)</text><circle cx="101" cy="204.0" r="6" fill="#fde047" stroke="#0f172a" stroke-width="2"/><path d="M109 204.0 L134 204.0" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="208.0" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">9 mL : pH 3,3 (jaune)</text><circle cx="101" cy="130" r="6" fill="#86efac" stroke="#0f172a" stroke-width="2"/><path d="M109 130 L134 130" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="134" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">10 mL : pH 7 (vert)</text><circle cx="101" cy="56.0" r="6" fill="#60a5fa" stroke="#0f172a" stroke-width="2"/><path d="M109 56.0 L134 56.0" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="60.0" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">11 mL : pH 10,7 (bleu)</text></svg>
+<svg viewBox="0 0 340 275"><title>Valeurs du pH relevées pour 0, 9, 10 et 11 mL de soude</title><rect x="92" y="140" width="18" height="100" fill="#fde047"/><rect x="92" y="30" width="18" height="90" fill="#93c5fd"/><rect x="92" y="120" width="18" height="20" fill="#86efac"/><rect x="92" y="30" width="18" height="210.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><text x="101" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">pH</text><path d="M86 230 L92 230" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="234" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">2</text><path d="M86 190 L92 190" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="194" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4</text><path d="M86 150 L92 150" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="154" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">6</text><path d="M86 110 L92 110" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="114" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">8</text><path d="M86 70 L92 70" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="74" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">10</text><path d="M86 30 L92 30" stroke="#0f172a" stroke-width="1.4"/><text x="80" y="34" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">12</text><circle cx="101" cy="230.0" r="6" fill="#fde047" stroke="#0f172a" stroke-width="2"/><path d="M109 230.0 L134 230.0" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="234.0" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">0 mL : pH 2,0 (jaune)</text><circle cx="101" cy="204.0" r="6" fill="#fde047" stroke="#0f172a" stroke-width="2"/><path d="M109 204.0 L134 204.0" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="208.0" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">9 mL : pH 3,3 (jaune)</text><circle cx="101" cy="130" r="6" fill="#86efac" stroke="#0f172a" stroke-width="2"/><path d="M109 130 L134 130" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="134" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">10 mL : pH 7 (vert)</text><circle cx="101" cy="56.0" r="6" fill="#60a5fa" stroke="#0f172a" stroke-width="2"/><path d="M109 56.0 L134 56.0" stroke="#0f172a" stroke-width="1.2"/><text x="138" y="60.0" text-anchor="start" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">11 mL : pH 10,7 (bleu)</text></svg>
 :::
 
 Sur la figure, les points à 9, 10 et 11 mL sont très écartés, alors que les neuf premiers millilitres n'ont fait monter le pH que de 2,0 à 3,3.
 
-::: exemple Ce qui reste à 9 mL et à 11 mL
-1. Au départ : n(H₃O⁺) = 0,010 × 10 × 10⁻³ = 1,0 × 10⁻⁴ mol.
-2. À 9 mL : on a versé 9,0 × 10⁻⁵ mol d'OH⁻, tous consommés. Il reste 1,0 × 10⁻⁵ mol de H₃O⁺.
-3. Dans 19 mL, cela fait [H₃O⁺] = 5,3 × 10⁻⁴ mol·L⁻¹ : le milieu reste acide.
-4. À 11 mL : 1,1 × 10⁻⁴ mol d'OH⁻ versés, dont 1,0 × 10⁻⁵ mol en excès. Dans 21 mL, [OH⁻] = 4,8 × 10⁻⁴ mol·L⁻¹.
-5. En 2 mL, on est passé d'un excès d'acide à un excès de base : c'est le **saut de pH**, de 3,3 à 10,7.
+::: exemple Diviser par dix ce qui reste
+1. Au départ : n(H₃O⁺) = 0,010 × 10 × 10⁻³ = 1,0 × 10⁻⁴ mol, et pH = 2,0.
+2. Pour n'en garder que le dixième, il faut verser 9 mL : il reste 1,0 × 10⁻⁵ mol dans 19 mL, soit 5,3 × 10⁻⁴ mol·L⁻¹, et le pH vaut 3,3.
+3. Pour diviser encore ce reste par dix, il suffit de 0,9 mL de plus : à 9,9 mL, il reste 1,0 × 10⁻⁶ mol, et le pH vaut 4,3.
+4. Chaque division par dix de [H₃O⁺] fait monter le pH d'une unité, et elle demande de moins en moins de soude : le pH s'emballe près de 10 mL.
+5. À 11 mL, 1,0 × 10⁻⁵ mol d'OH⁻ est en excès : le pH vaut 10,7. De 3,3 à 10,7 en 2 mL, c'est le **saut de pH**.
 :::
 
 ::: piege
@@ -70,33 +70,34 @@ Sur la figure, les points à 9, 10 et 11 mL sont très écartés, alors que les 
 Cas limite : si l'on verse l'acide dans la base, le pH décroît, avec le même type de saut.
 :::
 
-::: verifie À toi : à 12 mL
-Dans la même expérience, on en est à 12 mL de soude. Quelle est la concentration en ions OH⁻ du mélange ?
+::: verifie À toi : un millième
+Pour quel volume de soude ne reste-t-il que le millième des ions H₃O⁺ de départ ?
 
 ---
 
-OH⁻ versés : 1,2 × 10⁻⁴ mol, dont 2,0 × 10⁻⁵ mol en excès. Dans 22 mL : [OH⁻] = 9,1 × 10⁻⁴ mol·L⁻¹. Le BBT est bleu.
+Il reste 1,0 × 10⁻⁷ mol : on a versé 1,0 × 10⁻⁴ − 1,0 × 10⁻⁷ = 9,99 × 10⁻⁵ mol d'OH⁻, soit 9,99 mL. Il ne manque qu'un centième de millilitre pour atteindre l'équivalence.
 :::
 
 ::: retenir
-Le pH évolue peu loin de l'équivalence et saute autour d'elle : à chaque instant, c'est le réactif en excès qui le fixe.
+Le pH évolue peu loin de l'équivalence et saute autour d'elle : à chaque instant, c'est le réactif en excès qui le fixe, sauf à l'équivalence, où pH = 7.
 :::
 
 ## 🎯 L'équivalence et sa relation
 
-Une solution d'acide nitrique sans étiquette attend. On a une potasse de concentration connue, une pipette, une burette et du BBT.
-Comment tirer la concentration de l'acide d'un seul volume lu ?
+Un flacon d'acide nitrique porte l'étiquette « 0,060 mol·L⁻¹ », mais il est ouvert depuis longtemps. On a une potasse de concentration connue, une pipette, une burette et du BBT.
+Comment contrôler l'étiquette avec un seul volume lu ?
 
 ::: definition
-**Équivalence** : état où les réactifs ont été mis dans les proportions de l'équation. Le volume de base versé alors se note V_BE. Le **bleu de bromothymol** (jaune en milieu acide, vert au voisinage de pH 7, bleu en milieu basique) permet de la repérer pour un acide fort et une base forte.
+**Équivalence** : état où les réactifs ont été mis dans les proportions de l'équation. Le volume de base versé alors se note V_BE. Le **bleu de bromothymol** est un **indicateur coloré** : jaune en milieu acide, vert au voisinage de pH 7, bleu en milieu basique. Son changement de teinte, le **virage**, permet de repérer l'équivalence pour un acide fort et une base forte.
 :::
 
-::: exemple La concentration de l'acide nitrique
+::: exemple L'étiquette dit-elle vrai ?
 Données d'illustration : V_A = 20,0 mL d'acide nitrique ; potasse à C_B = 0,080 mol·L⁻¹ ; virage pour V_BE = 13,5 mL.
 
-1. À l'équivalence, n(H₃O⁺) apporté par l'acide = n(OH⁻) versé, car l'équation est de 1 pour 1.
-2. Donc C_A × V_A = C_B × V_BE : chaque concentration va avec le volume de sa solution.
-3. C_A = 0,080 × 13,5 / 20,0 = 0,054 mol·L⁻¹ (le rapport de deux volumes en mL n'a pas d'unité).
+1. Si l'étiquette est juste, la prise d'essai contient 0,060 × 20,0 × 10⁻³ = 1,20 × 10⁻³ mol d'ions H₃O⁺.
+2. L'équation est de 1 pour 1 : il faut autant d'ions OH⁻, donc V_BE = 1,20 × 10⁻³ / 0,080 = 1,50 × 10⁻² L, soit 15,0 mL.
+3. On lit 13,5 mL : il a fallu moins de base que prévu, l'acide est moins concentré que l'étiquette ne le dit.
+4. À l'équivalence, C_A × V_A = C_B × V_BE, donc C_A = 0,080 × 13,5 / 20,0 = 0,054 mol·L⁻¹ (le rapport de deux volumes en mL n'a pas d'unité).
 :::
 
 ::: piege
@@ -126,7 +127,7 @@ Deux élèves dosent la même solution et ne lisent pas le même volume.
 Quels gestes rendent la lecture fiable ?
 
 ::: definition
-La **pipette** mesure la prise d'essai ; la **burette graduée** contient le réactif titrant et donne le volume versé. Le **virage** est le changement de teinte de l'indicateur.
+La **pipette** mesure la prise d'essai ; la **burette graduée** contient le réactif titrant et donne le volume versé.
 :::
 
 ::: figure Une bulle restée dans le bec fausse le volume lu sur la burette
@@ -135,14 +136,14 @@ La **pipette** mesure la prise d'essai ; la **burette graduée** contient le ré
 
 Sur la figure, la bulle de gauche occupe une place dans le bec : on la chasse avant de régler le zéro, pour que tout ce qui est lu soit du liquide versé.
 
-::: exemple Un dosage d'acide chlorhydrique, geste par geste
-Données d'illustration : 10,0 mL d'acide, soude à 0,100 mol·L⁻¹.
+::: exemple Deux lectures, un seul volume versé
+Données d'illustration : 10,0 mL d'acide chlorhydrique, soude à 0,100 mol·L⁻¹.
 
-1. On prélève 10,0 mL d'acide à la pipette avec une propipette, dans un erlenmeyer, puis on ajoute 2 gouttes de BBT.
-2. On rince la burette avec la soude, on la remplit, on chasse la bulle du bec et l'on ajuste au zéro.
-3. Essai rapide : le virage se situe entre 14 et 15 mL.
-4. Essais précis : on verse 14,0 mL d'un coup, puis goutte à goutte : 14,3 ; 14,2 ; 14,4 mL.
-5. La moyenne des essais précis, 14,3 mL, donne C_A = 0,100 × 14,3 / 10,0 = 0,143 mol·L⁻¹.
+1. Chaque élève prélève 10,0 mL d'acide à la pipette et ajoute 2 gouttes de BBT.
+2. Chacun rince sa burette avec la soude, la remplit et chasse la bulle. Le premier règle le zéro ; le second oublie, et sa burette indique 1,2 mL au départ.
+3. L'essai rapide situe le virage entre 14 et 15 mL versés.
+4. Essais précis, goutte à goutte à la fin : au virage, le premier lit 14,3 mL et le second 15,5 mL en moyenne.
+5. Volume versé = lecture finale − lecture initiale : 14,3 − 0 et 15,5 − 1,2 donnent tous deux 14,3 mL. Donc C_A = 0,100 × 14,3 / 10,0 = 0,143 mol·L⁻¹.
 :::
 
 ::: methode
@@ -150,16 +151,16 @@ Données d'illustration : 10,0 mL d'acide, soude à 0,100 mol·L⁻¹.
 1. Mesurer la prise d'essai à la pipette et ajouter l'indicateur.
 2. Rincer la burette avec le réactif titrant, la remplir, chasser la bulle, régler le zéro.
 3. Faire un essai rapide pour encadrer le virage.
-4. Refaire deux ou trois essais précis, goutte à goutte près du virage.
+4. Refaire deux ou trois essais précis, goutte à goutte près du virage. On s'arrête à la première goutte qui fait quitter le jaune : le vert est souvent fugace, et un bleu franc signale que la base est déjà en excès.
 5. Calculer avec la moyenne des essais précis.
 :::
 
-::: verifie À toi : pourquoi 14 mL d'un coup ?
-Dans l'exemple, pourquoi ne pas verser 15 mL d'un coup lors des essais précis ?
+::: verifie À toi : sans remplir de nouveau
+Une burette de 50 mL indique 2,0 mL au départ et 18,5 mL au virage. On ne la remplit pas et on recommence avec la même prise d'essai. Quelle valeur lira-t-on au second virage ?
 
 ---
 
-L'essai rapide montre que le virage a lieu avant 15 mL : on aurait déjà dépassé l'équivalence. On s'arrête à 14 mL, juste avant, puis on avance goutte à goutte.
+Le premier dosage a demandé 18,5 − 2,0 = 16,5 mL. Le second en demande autant : 18,5 + 16,5 = 35,0 mL.
 :::
 
 ::: retenir
@@ -181,13 +182,13 @@ Comment ramener le volume à la taille d'une burette ?
 
 Sur la figure, les 5,0 mL prélevés gardent tous leurs ions : ils sont seulement répartis dans 250 mL.
 
-::: exemple La soude contenue dans un litre de déboucheur
-Données d'illustration : 5,0 mL de déboucheur complétés à 250 mL ; 10,0 mL de la solution diluée dosés par HCl à 0,10 mol·L⁻¹ ; V_AE = 12,4 mL ; M(NaOH) = 40 g·mol⁻¹.
+::: exemple Prévoir le volume avant de doser
+Données d'illustration : 1 L de déboucheur pèse 1 220 g, dont 20 % de soude ; M(NaOH) = 40 g·mol⁻¹ ; acide à 0,10 mol·L⁻¹ ; prises d'essai de 10,0 mL.
 
-1. Solution diluée : C₁ = 0,10 × 12,4 / 10,0 = 0,124 mol·L⁻¹.
-2. F = 250 / 5,0 = 50.
-3. Déboucheur : C₀ = 50 × 0,124 = 6,2 mol·L⁻¹.
-4. Masse par litre : 6,2 × 40 = 248 g.
+1. D'après l'étiquette, un litre contient 0,20 × 1 220 = 244 g de soude, soit C₀ = 244 / 40 = 6,1 mol·L⁻¹.
+2. Sans dilution, il faudrait V_AE = 6,1 × 10,0 / 0,10 = 610 mL d'acide : impossible à la burette.
+3. On complète 5,0 mL à 250 mL : F = 250 / 5,0 = 50, donc C₁ = 6,1 / 50 = 0,122 mol·L⁻¹ et on attend V_AE = 12,2 mL.
+4. Le dosage donne en réalité 12,4 mL : C₁ = 0,124 mol·L⁻¹, donc C₀ = 50 × 0,124 = 6,2 mol·L⁻¹, un peu plus que l'étiquette.
 :::
 
 ::: piege
@@ -213,23 +214,25 @@ Le dosage donne C₁ ; la solution mère vaut F fois plus.
 
 ## 🟣 Doser avec le permanganate
 
-Dans un erlenmeyer : 10 mL de sulfate de fer (II) à 0,1 mol·L⁻¹, acidifiés par de l'acide sulfurique. À la burette : du permanganate de potassium violet à 0,02 mol·L⁻¹.
-À quel volume la teinte violette cessera-t-elle de disparaître ?
+Une solution de permanganate de potassium, préparée il y a un mois, a pu s'altérer. On prélève 20,0 mL d'une solution de fer (II) à 0,050 mol·L⁻¹, acidifiés par de l'acide sulfurique en excès, et l'on met le permanganate violet dans la burette.
+Comment retrouver la concentration du permanganate ?
 
 ::: definition
 Le dosage **manganimétrique** utilise les ions MnO₄⁻ (couple MnO₄⁻/Mn²⁺) en milieu acide. MnO₄⁻ est violet, Mn²⁺ presque incolore : la première teinte rose qui persiste signale qu'on vient de dépasser l'équivalence. Aucun indicateur n'est ajouté.
 :::
 
-::: exemple L'équation et le volume attendu
+::: exemple Étalonner le permanganate
+Donnée d'illustration : la teinte rose persiste à 12,5 mL.
+
 1. Demi-équation de l'oxydant : MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ → Mn²⁺ + 12 H₂O.
 2. Demi-équation du réducteur : Fe²⁺ → Fe³⁺ + e⁻, multipliée par 5 pour les électrons.
 3. Somme : MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O ; charges +17 de chaque côté.
-4. Équivalence : n(Fe²⁺) / 5 = n(MnO₄⁻). Or n(Fe²⁺) = 1,0 × 10⁻³ mol, donc n(MnO₄⁻) = 2,0 × 10⁻⁴ mol.
-5. V_E = 2,0 × 10⁻⁴ / 0,02 = 1,0 × 10⁻² L, soit 10 mL.
+4. Équivalence : n(MnO₄⁻) = n(Fe²⁺) / 5. Or n(Fe²⁺) = 0,050 × 20,0 × 10⁻³ = 1,0 × 10⁻³ mol, donc n(MnO₄⁻) = 2,0 × 10⁻⁴ mol.
+5. C(MnO₄⁻) = 2,0 × 10⁻⁴ / 12,5 × 10⁻³ = 0,016 mol·L⁻¹.
 :::
 
 ::: piege
-**Erreur : écrire n(Fe²⁺) = n(MnO₄⁻), comme pour un acide et une base.** On le fait par habitude du rapport 1 pour 1. Ici, un ion MnO₄⁻ oxyde cinq ions Fe²⁺ : on trouverait une concentration cinq fois trop faible.
+**Erreur : écrire n(Fe²⁺) = n(MnO₄⁻), comme pour un acide et une base.** On le fait par habitude du rapport 1 pour 1. Ici, un ion MnO₄⁻ oxyde cinq ions Fe²⁺ : on trouverait 0,080 mol·L⁻¹, cinq fois trop.
 :::
 
 ::: methode
@@ -241,12 +244,12 @@ Le dosage **manganimétrique** utilise les ions MnO₄⁻ (couple MnO₄⁻/Mn²
 5. Remplacer n par C × V.
 :::
 
-::: verifie À toi : à mi-chemin
-Dans l'exemple, on a versé 5 mL de permanganate. Quelle quantité d'ions Fe²⁺ reste-t-il ?
+::: verifie À toi : un mois plus tard
+La même prise de fer (II) demande maintenant 16,0 mL du même permanganate. S'est-il concentré ou appauvri, et que vaut sa concentration ?
 
 ---
 
-n(MnO₄⁻) = 0,02 × 5 × 10⁻³ = 1,0 × 10⁻⁴ mol, qui oxydent 5,0 × 10⁻⁴ mol de Fe²⁺. Il en reste 1,0 × 10⁻³ − 5,0 × 10⁻⁴ = 5,0 × 10⁻⁴ mol.
+Il faut toujours 2,0 × 10⁻⁴ mol de MnO₄⁻, mais dans un volume plus grand : la solution s'est appauvrie. C = 2,0 × 10⁻⁴ / 16,0 × 10⁻³ = 0,0125 mol·L⁻¹, soit environ 0,013 mol·L⁻¹.
 :::
 
 ::: retenir
@@ -255,24 +258,25 @@ Permanganate et fer (II) : n(Fe²⁺) = 5 × n(MnO₄⁻), repéré par la teint
 
 ## 🟤 Doser le diiode : l'iodométrie
 
-Une solution brune de diiode, et un flacon de thiosulfate de sodium Na₂S₂O₃ à 0,050 mol·L⁻¹.
+Une solution brune de diiode, et un flacon de thiosulfate de sodium Na₂S₂O₃ à 0,0500 mol·L⁻¹.
 Comment voir le moment où le dernier diiode disparaît ?
 
 ::: definition
 Les dosages **iodométriques** mettent en jeu le couple I₂/I⁻, avec pour réactif titrant l'ion thiosulfate S₂O₃²⁻ (couple S₄O₆²⁻/S₂O₃²⁻). L'**empois d'amidon**, bleu en présence de diiode, est ajouté quand la solution est devenue jaune pâle ; on s'arrête à la décoloration.
 :::
 
-::: exemple La concentration d'une solution de diiode
-Données d'illustration : 20,0 mL de diiode ; décoloration pour V_E = 16,4 mL de thiosulfate à 0,050 mol·L⁻¹.
+::: exemple À quel moment ajouter l'empois ?
+Données d'illustration : 20,0 mL de diiode à 0,0205 mol·L⁻¹ ; thiosulfate à 0,0500 mol·L⁻¹.
 
-1. Équation : 2 S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2 I⁻.
-2. Relation : n(S₂O₃²⁻) = 2 × n(I₂), car deux ions thiosulfate réagissent avec un I₂.
-3. n(S₂O₃²⁻) = 0,050 × 16,4 × 10⁻³ = 8,2 × 10⁻⁴ mol, donc n(I₂) = 4,1 × 10⁻⁴ mol.
-4. C = 4,1 × 10⁻⁴ / 20,0 × 10⁻³ = 2,05 × 10⁻² mol·L⁻¹.
+1. Équation : 2 S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2 I⁻. Chaque I₂ consomme deux ions thiosulfate : n(S₂O₃²⁻) = 2 × n(I₂).
+2. Au départ, n(I₂) = 0,0205 × 20,0 × 10⁻³ = 4,1 × 10⁻⁴ mol. L'équivalence demande 8,2 × 10⁻⁴ mol de thiosulfate, soit 16,4 mL.
+3. À 10,0 mL, 2,5 × 10⁻⁴ mol de I₂ ont réagi ; il en reste 1,6 × 10⁻⁴ mol : la solution est encore brune.
+4. À 15,6 mL, il en reste 4,1 × 10⁻⁴ − 3,9 × 10⁻⁴ = 2,0 × 10⁻⁵ mol, 5 % du départ : elle est jaune pâle. On ajoute l'empois, elle devient bleue.
+5. À 16,4 mL, il n'en reste plus : le bleu disparaît d'un coup.
 :::
 
 ::: piege
-**Erreur : prendre n(I₂) = 2 × n(S₂O₃²⁻).** On le fait en recopiant le 2 du côté du « 2 » de l'équation. Le 2 est devant le thiosulfate : il en faut deux fois plus que de diiode. Le diiode vaut donc la moitié.
+**Erreur : prendre n(I₂) = 2 × n(S₂O₃²⁻).** On le fait parce que le 2 est écrit devant S₂O₃²⁻ : on le recopie devant sa quantité. Or il faut deux fois plus de thiosulfate que de diiode. Le diiode vaut donc la moitié.
 :::
 
 ::: propriete
@@ -280,12 +284,12 @@ Données d'illustration : 20,0 mL de diiode ; décoloration pour V_E = 16,4 mL d
 Cas limite : on peut aussi doser du diiode formé dans le bécher par une autre réaction ; la relation reste la même.
 :::
 
-::: verifie À toi : avant la décoloration
-Dans l'exemple, on n'a versé que 10,0 mL de thiosulfate. Quelle quantité de diiode reste-t-il ?
+::: verifie À toi : arrêt trop tôt
+Un élève ne connaît pas la concentration du diiode et n'a pas d'empois. Il croit la solution décolorée dès 15,6 mL. Quelle concentration annonce-t-il ?
 
 ---
 
-n(S₂O₃²⁻) = 5,0 × 10⁻⁴ mol, qui consomment 2,5 × 10⁻⁴ mol de I₂. Il reste 4,1 × 10⁻⁴ − 2,5 × 10⁻⁴ = 1,6 × 10⁻⁴ mol : la solution est encore colorée.
+n(I₂) = 0,0500 × 15,6 × 10⁻³ / 2 = 3,9 × 10⁻⁴ mol, soit 3,9 × 10⁻⁴ / 20,0 × 10⁻³ = 0,0195 mol·L⁻¹ au lieu de 0,0205 : trop faible, car il restait du diiode.
 :::
 
 ::: retenir
@@ -299,8 +303,9 @@ Comment mesurer ce qui s'est fixé ?
 
 ::: definition
 **Dosage en retour** : on introduit un **excès** connu de réactif, puis on dose ce qui reste. L'**indice d'iode** I_i est la masse de diiode (en g) fixée par 100 g d'huile. L'**essai à blanc**, sans huile, mesure la quantité de diiode introduite.
-En pratique, on emploie le **réactif de Hanus**, IBr : un IBr par double liaison (–CH=CH– + IBr → –CHI–CHBr–), qui compte comme un I₂. L'iodure de potassium transforme ensuite l'excès en diiode : IBr + I⁻ → I₂ + Br⁻.
 :::
+
+> 💡 En pratique, on emploie le **réactif de Hanus**, IBr : un IBr par double liaison (–CH=CH– + IBr → –CHI–CHBr–), qui compte comme un I₂. L'iodure de potassium transforme ensuite l'excès en diiode : IBr + I⁻ → I₂ + Br⁻.
 
 ::: figure La part fixée est la différence entre le diiode introduit et celui qui reste libre
 <svg viewBox="0 0 340 190"><title>Le diiode introduit se partage entre la part fixée et la part restante</title><text x="170" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">I₂ introduit : n₀ (essai à blanc)</text><rect x="20" y="36" width="300" height="30" fill="#d6a46c" stroke="#0f172a" stroke-width="2"/><rect x="20" y="100" width="150" height="30" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><rect x="170" y="100" width="150" height="30" fill="#d6a46c" stroke="#0f172a" stroke-width="2"/><text x="95" y="120" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">fixé sur l’huile</text><text x="245" y="120" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">resté libre</text><text x="245" y="150" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">dosé par le thiosulfate</text><text x="95" y="150" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">calculé par différence</text></svg>
@@ -308,13 +313,13 @@ En pratique, on emploie le **réactif de Hanus**, IBr : un IBr par double liaiso
 
 Sur la figure, le thiosulfate ne voit que la barre de droite ; la barre de gauche s'obtient par soustraction.
 
-::: exemple Indice d'iode d'une huile
-Données d'illustration : thiosulfate à 0,100 mol·L⁻¹ ; blanc V₀ = 48,0 mL ; avec m = 0,255 g d'huile, V₁ = 30,4 mL ; M(I₂) = 254 g·mol⁻¹.
+::: exemple Laquelle des deux huiles est la plus insaturée ?
+Données d'illustration : thiosulfate à 0,100 mol·L⁻¹ ; blanc V₀ = 48,0 mL ; huile A : m = 0,255 g, V₁ = 30,4 mL ; huile B : m = 0,200 g, V₁ = 33,0 mL ; M(I₂) = 254 g·mol⁻¹.
 
-1. Introduit : n₀ = C × V₀ / 2 ; restant : n₁ = C × V₁ / 2.
-2. Fixé : n = C × (V₀ − V₁) / 2 = 0,100 × 17,6 × 10⁻³ / 2 = 8,8 × 10⁻⁴ mol.
-3. Masse fixée : 8,8 × 10⁻⁴ × 254 = 0,224 g.
-4. Pour 100 g d'huile : I_i = 0,224 × 100 / 0,255 = 88 environ.
+1. Introduit : n₀ = C × V₀ / 2 ; restant : n₁ = C × V₁ / 2. Fixé : n = C × (V₀ − V₁) / 2.
+2. Huile A : n = 0,100 × 17,6 × 10⁻³ / 2 = 8,8 × 10⁻⁴ mol, soit 0,224 g de diiode. Huile B : n = 0,100 × 15,0 × 10⁻³ / 2 = 7,5 × 10⁻⁴ mol, soit 0,191 g.
+3. A a fixé davantage, mais on en avait pesé plus : on rapporte à 100 g d'huile.
+4. A : 0,224 × 100 / 0,255 = 88 environ. B : 0,191 × 100 / 0,200 = 95 environ. L'huile B est la plus insaturée.
 :::
 
 ::: piege
@@ -326,14 +331,16 @@ Données d'illustration : thiosulfate à 0,100 mol·L⁻¹ ; blanc V₀ = 48,0 m
 Cas limite : un acide gras saturé ne fixe rien, V₁ = V₀ et I_i = 0.
 :::
 
-::: verifie À toi : une différence de volumes
-Avec un thiosulfate à 0,100 mol·L⁻¹, V₀ = 40,0 mL et V₁ = 24,0 mL. Quelle quantité de diiode s'est fixée ?
+::: verifie À toi : trop d'huile
+On refait l'essai avec 0,80 g de l'huile A et la même quantité de réactif. L'essai est-il valable ?
 
 ---
 
-n = 0,100 × (40,0 − 24,0) × 10⁻³ / 2 = 8,0 × 10⁻⁴ mol. On divise par 2 car il faut deux S₂O₃²⁻ par I₂.
+Avec 0,255 g, la différence V₀ − V₁ vaut 17,6 mL. Avec 0,80 g, il faudrait 17,6 × 0,80 / 0,255 = 55 mL, plus que V₀ = 48,0 mL : le réactif n'est plus en excès. On ne peut pas en tirer l'indice : il faut peser moins d'huile.
 :::
 
 ::: retenir
 Fixé = introduit − restant ; le blanc donne l'introduit.
 :::
+
+> 🏆 Tu sais transformer une réaction en instrument de mesure, même à travers une dilution ou un excès. Le chapitre suivant mesure une quantité de matière par une grandeur physique.

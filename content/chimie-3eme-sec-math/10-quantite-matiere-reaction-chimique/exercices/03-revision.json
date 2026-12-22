@@ -7,6 +7,19 @@
   "displayOrder": 3,
   "questions": [
     {
+      "type": "short_answer",
+      "prompt": "Comment nomme-t-on la méthode où l'on introduit un excès connu de réactif, puis où l'on dose ce qui n'a pas réagi ?",
+      "answerKey": {
+        "text": "dosage en retour"
+      },
+      "acceptedAnswers": [
+        "titrage en retour",
+        "en retour"
+      ],
+      "explanation": "On ne peut pas doser directement ce qui a réagi trop lentement : on dose l'excès, puis on soustrait. L'indice d'iode se détermine ainsi.",
+      "difficulty": 1
+    },
+    {
       "prompt": "Quelle prise d'essai d'acide fort (monoacide) demandera le plus grand volume d'une même soude ?",
       "options": [
         {
@@ -29,109 +42,106 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Seule compte n = C × V : 1,5 mmol ; 1,2 mmol ; 1,8 mmol ; 1,12 mmol. La prise de 12,0 mL à 0,15 mol·L⁻¹ contient le plus d'ions H₃O⁺, sans être ni la plus volumineuse ni la plus concentrée.",
+      "explanation": "Seule compte n = C × V : 12,0 mL à 0,15 donnent 1,8 mmol ; 5,0 mL à 0,30, 1,5 mmol ; 40,0 mL à 0,030, 1,2 mmol ; 8,0 mL à 0,14, 1,12 mmol. La prise de 12,0 mL l'emporte sans être ni la plus volumineuse ni la plus concentrée.",
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Pour doser 20,0 mL de fer (II) à 0,10 mol·L⁻¹ par le permanganate, on acidifie avec de l'acide sulfurique à 1,0 mol·L⁻¹ (chaque H₂SO₄ donne 2 H₃O⁺). Équation : MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O. Quel volume minimal d'acide, en mL ?",
-      "answerKey": {
-        "value": 1.6,
-        "tolerance": 0.05,
-        "unit": "mL"
-      },
-      "explanation": "n(Fe²⁺) = 2,0 × 10⁻³ mol, donc n(MnO₄⁻) = 4,0 × 10⁻⁴ mol et n(H₃O⁺) = 8 × 4,0 × 10⁻⁴ = 3,2 × 10⁻³ mol. Il faut 1,6 × 10⁻³ mol de H₂SO₄, soit 1,6 mL. En pratique on en met davantage.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Un flacon de 30,0 mL de teinture d'iode est analysé : on en dilue 10 fois, puis 10,0 mL sont décolorés par 8,0 mL de thiosulfate à 0,100 mol·L⁻¹. Quelle masse de diiode contient le flacon ? M(I₂) = 254 g·mol⁻¹.",
+      "prompt": "Pour doser du fer (II) par le permanganate, on mesure la solution de fer (II) à la pipette, mais l'acide sulfurique ajouté à l'éprouvette, moins précise. Pourquoi est-ce suffisant ?",
       "options": [
         {
           "id": "a",
-          "text": "0,030 g",
-          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+          "text": "L'acide est en excès : son volume n'entre pas dans le calcul"
         },
         {
           "id": "b",
-          "text": "0,30 g",
-          "misconceptionTag": "phys.dos.dilution-oubliee"
+          "text": "L'acide est spectateur : ses ions H₃O⁺ ne réagissent pas"
         },
         {
           "id": "c",
-          "text": "3,0 g"
+          "text": "L'acide est le réactif titrant : seule compte sa concentration"
         },
         {
           "id": "d",
-          "text": "6,1 g",
-          "misconceptionTag": "phys.dos.coefficient-oublie"
+          "text": "L'acide réagit avec le fer (II) avant le début du dosage"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Diluée : C₁ = 0,100 × 8,0 / (2 × 10,0) = 0,040 mol·L⁻¹ ; mère : 0,40 mol·L⁻¹. Dans 30,0 mL : 0,012 mol, soit 0,012 × 254 = 3,0 g.",
+      "correctOption": "a",
+      "explanation": "Les ions H₃O⁺ sont consommés, mais on en met plus que nécessaire. La relation n(Fe²⁺) = 5 × n(MnO₄⁻) ne contient pas leur quantité. Le volume de fer (II), lui, sert au calcul : on le mesure à la pipette.",
       "difficulty": 2
     },
     {
-      "prompt": "Deux huiles A et B, de même masse, sont traitées avec le même excès de réactif. Il faut 18 mL de thiosulfate pour doser le reste de A, 30 mL pour celui de B. Que conclure ?",
+      "prompt": "Une teinture d'iode contenait 0,200 mol·L⁻¹ de I₂. Un an plus tard, on en dilue une partie 10 fois : 20,0 mL de solution diluée sont décolorés par 6,0 mL de thiosulfate à 0,100 mol·L⁻¹. Quelle part du diiode a disparu ?",
       "options": [
         {
           "id": "a",
-          "text": "B a fixé plus de diiode, elle est la plus insaturée",
+          "text": "25 %"
+        },
+        {
+          "id": "b",
+          "text": "75 %"
+        },
+        {
+          "id": "c",
+          "text": "92,5 %",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "99 %",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Solution diluée : C₁ = 0,100 × 6,0 / (2 × 20,0) = 0,015 mol·L⁻¹ ; teinture : 10 × 0,015 = 0,15 mol·L⁻¹. Il reste 0,15 / 0,200 = 75 % du diiode, donc 25 % ont disparu. Oublier la dilution donnerait 92,5 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux huiles A et B, de même masse, sont traitées avec le même excès de réactif. Il faut 18 mL de thiosulfate pour doser le reste de A, 30 mL pour celui de B. Laquelle est la plus insaturée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B, car son dosage a demandé plus de thiosulfate",
           "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
         },
         {
           "id": "b",
-          "text": "A a fixé plus de diiode, elle est la plus insaturée"
+          "text": "A, car il reste moins de diiode libre avec elle"
         },
         {
           "id": "c",
-          "text": "A a fixé moins de diiode, elle est la plus insaturée"
+          "text": "B, car il reste plus de diiode à fixer sur elle"
         },
         {
           "id": "d",
-          "text": "Les deux ont fixé la même quantité de diiode"
+          "text": "A, car le thiosulfate se fixe moins bien sur elle"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le thiosulfate dose ce qui reste libre. Il reste moins de diiode avec A, donc A en a fixé davantage : son indice d'iode est plus grand.",
+      "explanation": "Le thiosulfate dose le diiode resté libre, pas celui que l'huile a pris. Il en reste moins avec A : à masse égale et réactif égal, A en a fixé davantage. Le thiosulfate, lui, ne se fixe pas sur l'huile.",
       "difficulty": 2
     },
     {
-      "type": "short_answer",
-      "prompt": "Comment nomme-t-on l'essai réalisé sans huile, avec le même réactif, pour connaître la quantité de diiode introduite dans la détermination de l'indice d'iode ?",
-      "answerKey": {
-        "text": "essai à blanc"
-      },
-      "acceptedAnswers": [
-        "dosage à blanc",
-        "blanc"
-      ],
-      "explanation": "Cet essai suit exactement le même protocole que celui de l'huile, huile exceptée : son volume de thiosulfate fixe la quantité introduite, par rapport à laquelle on calcule la différence.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Une prise d'essai d'eau oxygénée est dosée par 18,0 mL de KMnO₄ à 0,020 mol·L⁻¹ : 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O. Quel volume de O₂ se dégage jusqu'à l'équivalence ? V_M = 24 L·mol⁻¹.",
+      "prompt": "On dose de l'eau oxygénée par le permanganate acidifié : 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O. Des bulles apparaissent dans l'erlenmeyer à chaque ajout. D'où viennent-elles ?",
       "options": [
         {
           "id": "a",
-          "text": "3,5 mL",
-          "misconceptionTag": "phys.dos.coefficient-inverse"
+          "text": "MnO₄⁻ perd ses atomes d'oxygène, qui forment le gaz"
         },
         {
           "id": "b",
-          "text": "8,6 mL",
-          "misconceptionTag": "phys.dos.coefficient-oublie"
+          "text": "Les ions H₃O⁺ sont réduits en dihydrogène"
         },
         {
           "id": "c",
-          "text": "13 mL"
+          "text": "L'eau formée par la réaction se vaporise"
         },
         {
           "id": "d",
-          "text": "22 mL"
+          "text": "H₂O₂ est oxydée en dioxygène par MnO₄⁻"
         }
       ],
       "correctOption": "d",
-      "explanation": "n(MnO₄⁻) = 0,020 × 18,0 × 10⁻³ = 3,6 × 10⁻⁴ mol. Les coefficients donnent n(O₂) = 5/2 × n(MnO₄⁻) = 9,0 × 10⁻⁴ mol, soit 9,0 × 10⁻⁴ × 24 = 0,0216 L ≈ 22 mL.",
+      "explanation": "Le gaz est O₂, produit par l'oxydation de H₂O₂ : 5 H₂O₂ donnent 5 O₂. Les atomes d'oxygène de MnO₄⁻ se retrouvent dans l'eau. Les ions H₃O⁺ sont consommés sans donner de dihydrogène.",
       "difficulty": 2
     }
   ]
