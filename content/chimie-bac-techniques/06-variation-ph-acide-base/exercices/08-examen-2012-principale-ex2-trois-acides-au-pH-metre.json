@@ -1,0 +1,133 @@
+{
+  "title": "🏛️ Bac 2012 principale · Exercice 2 ⭐⭐⭐ : trois acides classés par leur pH",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "À 25 °C, trois solutions d'acides A₁H, A₂H, A₃H de même concentration C ont pour pH : (S₁) 3,2 ; (S₂) 1,6 ; (S₃) 2,9. Ranger ces acides du plus faible au plus fort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁H"
+        },
+        {
+          "id": "b",
+          "text": "A₂H"
+        },
+        {
+          "id": "c",
+          "text": "A₃H"
+        }
+      ],
+      "explanation": "À concentrations égales, plus le pH est petit, plus [H₃O⁺] est grand et plus l'acide est fort : pH 3,2 (A₁H) > 2,9 (A₃H) > 1,6 (A₂H). L'ordre croissant est A₁H, A₃H, A₂H.",
+      "difficulty": 1,
+      "answerKey": {
+        "order": [
+          "a",
+          "c",
+          "b"
+        ]
+      }
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, trois solutions d'acides A₁H, A₂H, A₃H de même concentration C ont pour pH : (S₁) 3,2 ; (S₂) 1,6 ; (S₃) 2,9. L'un des trois acides est fort : c'est A₂H, de solution (S₂). Calculer la concentration C, en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.06,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "Pour un acide fort, pH = −log C, donc C = 10^(−1,6) ≈ 2,5·10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, trois solutions d'acides A₁H, A₂H, A₃H de même concentration C ont pour pH : (S₁) 3,2 ; (S₂) 1,6 ; (S₃) 2,9. A₂H est l'acide fort. Pour l'acide faible A₁H de (S₁), calculer le taux d'avancement final τ_f, en %.",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.1,
+        "unit": "%"
+      },
+      "explanation": "[H₃O⁺] = 10^(−3,2) ≈ 6,3·10⁻⁴ mol·L⁻¹ et τ_f = [H₃O⁺]/C = 6,3·10⁻⁴/2,5·10⁻² ≈ 0,025, soit 2,5 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, trois solutions d'acides A₁H, A₂H, A₃H de même concentration C ont pour pH : (S₁) 3,2 ; (S₂) 1,6 ; (S₃) 2,9. A₂H est l'acide fort. Pour A₁H, Kₐ₁ = C·τ_f²/(1 − τ_f), où τ_f est son taux d'avancement final. Quelle est la valeur de Kₐ₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,3·10⁻⁴"
+        },
+        {
+          "id": "b",
+          "text": "4,0·10⁻⁷"
+        },
+        {
+          "id": "c",
+          "text": "1,6·10⁻⁵"
+        },
+        {
+          "id": "d",
+          "text": "6,4·10⁻⁴"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Kₐ₁ = 2,5·10⁻² × (0,025)²/(1 − 0,025) = 1,56·10⁻⁵/0,975 ≈ 1,6·10⁻⁵.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 20 mL de (S₃) (acide A₃H, concentration C), on ajoute 10 mL de soude de concentration C_B = C ; le pH du mélange vaut 4,2. Quelle est la constante d'acidité Kₐ₃ du couple A₃H/A₃⁻ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,3·10⁻³, car pKₐ₃ est le pH initial de (S₃), soit 2,9"
+        },
+        {
+          "id": "b",
+          "text": "1,6·10⁻¹⁰, car pKₐ₃ = 14 − 4,2 = 9,8"
+        },
+        {
+          "id": "c",
+          "text": "6,3·10⁻⁵, car le mélange est à la demi-équivalence"
+        },
+        {
+          "id": "d",
+          "text": "1,6·10⁴, car Kₐ₃ = 10^(+4,2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La soude versée, C × 10 mL, est la moitié de la quantité d'acide, C × 20 mL : on est à la demi-équivalence, où [A₃H] = [A₃⁻] et pH = pKₐ₃ = 4,2. D'où Kₐ₃ = 10^(−4,2) ≈ 6,3·10⁻⁵.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, les constantes d'acidité de deux acides faibles A₁H et A₃H vérifient Kₐ₃ ≈ 4 × Kₐ₁. Que conclure sur la force de ces acides ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁H est plus fort, car son pKₐ est le plus grand des deux",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
+        },
+        {
+          "id": "b",
+          "text": "A₃H est plus fort, car sa constante d'acidité est la plus grande"
+        },
+        {
+          "id": "c",
+          "text": "les deux ont la même force, car les solutions ont la même concentration"
+        },
+        {
+          "id": "d",
+          "text": "A₃H est un acide fort, car il est plus fort que A₁H",
+          "misconceptionTag": "phys.ff.plus-fort-pris-pour-fort"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Plus Kₐ est grand (pKₐ petit), plus l'acide est fort : A₃H est plus fort que A₁H, ce qui confirme le classement par les pH. Être plus fort qu'un autre acide ne suffit pas à en faire un acide fort.",
+      "difficulty": 3
+    }
+  ]
+}
