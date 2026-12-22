@@ -1,0 +1,148 @@
+{
+  "title": "⭐ Pratique : lire et écrire un va-et-vient",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Le vibreur d'un téléphone oscille à la fréquence 0,20 kHz. Quelle est la durée d'une oscillation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20 ms",
+          "misconceptionTag": "phys.elec.periode-frequence-confondues"
+        },
+        {
+          "id": "b",
+          "text": "5,0 ms"
+        },
+        {
+          "id": "c",
+          "text": "31 ms",
+          "misconceptionTag": "phys.mrs.frequence-pulsation-confondues"
+        },
+        {
+          "id": "d",
+          "text": "5,0 s",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "N = 0,20 kHz = 200 Hz, donc T = 1/N = 1/200 = 0,0050 s = 5,0 ms. Sans convertir les kilohertz on trouve 5,0 s ; 31 ms vient de 2π/N, formule qui attend la pulsation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le stylet d'un pendule élastique est lâché sans vitesse initiale à partir de x = −X_m, à t = 0. Avec x = X_m sin(ωt + φ), quelle est la phase initiale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ = 0"
+        },
+        {
+          "id": "b",
+          "text": "φ = +π/2"
+        },
+        {
+          "id": "c",
+          "text": "φ = π"
+        },
+        {
+          "id": "d",
+          "text": "φ = −π/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À t = 0 : X_m sin φ = −X_m, donc sin φ = −1 et φ = −π/2 (ou 3π/2). La vitesse initiale nulle est bien vérifiée, car cos(−π/2) = 0.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Lis le graphe de ce mouvement rectiligne sinusoïdal. Quelle est sa pulsation, en rad·s⁻¹ (à 0,1 près) ?\n<svg viewBox=\"0 0 340 170\"><title>Courbe x(t) sinusoïdale</title><line x1=\"69.8\" y1=\"32\" x2=\"69.8\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"103.5\" y1=\"32\" x2=\"103.5\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"137.2\" y1=\"32\" x2=\"137.2\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"171\" y1=\"32\" x2=\"171\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"204.8\" y1=\"32\" x2=\"204.8\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"238.5\" y1=\"32\" x2=\"238.5\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.2\" y1=\"32\" x2=\"272.2\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"306\" y1=\"32\" x2=\"306\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"144\" x2=\"306\" y2=\"144\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"32\" x2=\"306\" y2=\"32\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"88\" x2=\"312\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"320,88 312,91.4 312,84.6\" fill=\"#0f172a\"/><line x1=\"36\" y1=\"148\" x2=\"36\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"36,18 39.4,26 32.6,26\" fill=\"#0f172a\"/><text x=\"30\" y=\"147.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−5</text><text x=\"30\" y=\"35.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"30\" y=\"91.5\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><polyline points=\"36,88 37.1,85.1 38.2,82.1 39.4,79.2 40.5,76.4 41.6,73.5 42.8,70.7 43.9,67.9 45,65.2 46.1,62.6 47.2,60 48.4,57.5 49.5,55.1 50.6,52.8 51.8,50.5 52.9,48.4 54,46.4 55.1,44.5 56.2,42.7 57.4,41 58.5,39.5 59.6,38.1 60.8,36.8 61.9,35.7 63,34.7 64.1,33.9 65.2,33.2 66.4,32.7 67.5,32.3 68.6,32.1 69.8,32 70.9,32.1 72,32.3 73.1,32.7 74.2,33.2 75.4,33.9 76.5,34.7 77.6,35.7 78.8,36.8 79.9,38.1 81,39.5 82.1,41 83.2,42.7 84.4,44.5 85.5,46.4 86.6,48.4 87.8,50.5 88.9,52.8 90,55.1 91.1,57.5 92.2,60 93.4,62.6 94.5,65.2 95.6,67.9 96.8,70.7 97.9,73.5 99,76.4 100.1,79.2 101.2,82.1 102.4,85.1 103.5,88 104.6,90.9 105.7,93.9 106.9,96.8 108,99.6 109.1,102.5 110.2,105.3 111.4,108.1 112.5,110.8 113.6,113.4 114.8,116 115.9,118.5 117,120.9 118.1,123.2 119.2,125.5 120.4,127.6 121.5,129.6 122.6,131.5 123.8,133.3 124.9,135 126,136.5 127.1,137.9 128.2,139.2 129.4,140.3 130.5,141.3 131.6,142.1 132.8,142.8 133.9,143.3 135,143.7 136.1,143.9 137.2,144 138.4,143.9 139.5,143.7 140.6,143.3 141.8,142.8 142.9,142.1 144,141.3 145.1,140.3 146.2,139.2 147.4,137.9 148.5,136.5 149.6,135 150.8,133.3 151.9,131.5 153,129.6 154.1,127.6 155.2,125.5 156.4,123.2 157.5,120.9 158.6,118.5 159.8,116 160.9,113.4 162,110.8 163.1,108.1 164.2,105.3 165.4,102.5 166.5,99.6 167.6,96.8 168.8,93.9 169.9,90.9 171,88 172.1,85.1 173.2,82.1 174.4,79.2 175.5,76.4 176.6,73.5 177.8,70.7 178.9,67.9 180,65.2 181.1,62.6 182.2,60 183.4,57.5 184.5,55.1 185.6,52.8 186.7,50.5 187.9,48.4 189,46.4 190.1,44.5 191.2,42.7 192.4,41 193.5,39.5 194.6,38.1 195.8,36.8 196.9,35.7 198,34.7 199.1,33.9 200.2,33.2 201.4,32.7 202.5,32.3 203.6,32.1 204.8,32 205.9,32.1 207,32.3 208.1,32.7 209.2,33.2 210.4,33.9 211.5,34.7 212.6,35.7 213.8,36.8 214.9,38.1 216,39.5 217.1,41 218.2,42.7 219.4,44.5 220.5,46.4 221.6,48.4 222.8,50.5 223.9,52.8 225,55.1 226.1,57.5 227.2,60 228.4,62.6 229.5,65.2 230.6,67.9 231.8,70.7 232.9,73.5 234,76.4 235.1,79.2 236.2,82.1 237.4,85.1 238.5,88 239.6,90.9 240.8,93.9 241.9,96.8 243,99.6 244.1,102.5 245.2,105.3 246.4,108.1 247.5,110.8 248.6,113.4 249.8,116 250.9,118.5 252,120.9 253.1,123.2 254.3,125.5 255.4,127.6 256.5,129.6 257.6,131.5 258.8,133.3 259.9,135 261,136.5 262.1,137.9 263.2,139.2 264.4,140.3 265.5,141.3 266.6,142.1 267.8,142.8 268.9,143.3 270,143.7 271.1,143.9 272.2,144 273.4,143.9 274.5,143.7 275.6,143.3 276.8,142.8 277.9,142.1 279,141.3 280.1,140.3 281.2,139.2 282.4,137.9 283.5,136.5 284.6,135 285.8,133.3 286.9,131.5 288,129.6 289.1,127.6 290.2,125.5 291.4,123.2 292.5,120.9 293.6,118.5 294.8,116 295.9,113.4 297,110.8 298.1,108.1 299.2,105.3 300.4,102.5 301.5,99.6 302.6,96.8 303.7,93.9 304.9,90.9 306,88\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"69.8\" y1=\"85\" x2=\"69.8\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"69.8\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,4</text><line x1=\"103.5\" y1=\"85\" x2=\"103.5\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"103.5\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,8</text><line x1=\"137.2\" y1=\"85\" x2=\"137.2\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"137.2\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,2</text><line x1=\"171\" y1=\"85\" x2=\"171\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"171\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1,6</text><line x1=\"204.8\" y1=\"85\" x2=\"204.8\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"204.8\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"238.5\" y1=\"85\" x2=\"238.5\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"238.5\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,4</text><line x1=\"272.2\" y1=\"85\" x2=\"272.2\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"272.2\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2,8</text><line x1=\"306\" y1=\"85\" x2=\"306\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"306\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,2</text><text x=\"40\" y=\"16\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><text x=\"318\" y=\"80\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text></svg>",
+      "answerKey": {
+        "value": 3.9,
+        "tolerance": 0.08,
+        "unit": "rad/s"
+      },
+      "explanation": "Deux sommets successifs sont séparés de T = 1,6 s (le premier est à 0,4 s, le suivant à 2,0 s). Alors ω = 2π/T = 2π/1,6 ≈ 3,9 rad·s⁻¹.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dérive l'élongation x = 5,0 × 10⁻² sin(8t + π/3) (en m). Quelle est l'expression de la vitesse, en m·s⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v = 0,050 cos(8t + π/3)",
+          "misconceptionTag": "phys.mrs.derivee-facteur-omega-oublie"
+        },
+        {
+          "id": "b",
+          "text": "v = −0,40 cos(8t + π/3)"
+        },
+        {
+          "id": "c",
+          "text": "v = 0,40 cos(8t + π/3)"
+        },
+        {
+          "id": "d",
+          "text": "v = 0,40 sin(8t + π/3)",
+          "misconceptionTag": "phys.mrs.grandeurs-crues-en-phase"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée de sin(8t + π/3) est 8 cos(8t + π/3). Donc v = 8 × 5,0 × 10⁻² cos(8t + π/3) = 0,40 cos(8t + π/3).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'élongation d'un mobile est x = 6,0 sin(10πt + π/6) (en cm). Quelle est sa position à t = 0,10 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = −3,0 cm"
+        },
+        {
+          "id": "b",
+          "text": "x = 0 cm"
+        },
+        {
+          "id": "c",
+          "text": "x = 0,38 cm",
+          "misconceptionTag": "phys.mrs.calculatrice-en-degres"
+        },
+        {
+          "id": "d",
+          "text": "x = 3,0 cm"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La phase vaut 10π × 0,10 + π/6 = π + π/6 = 7π/6 rad, et sin(7π/6) = −0,5 : x = −3,0 cm. En degrés, la calculatrice donnerait 0,38 cm ; 3,0 cm est la position à t = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile décrit un segment de 10 cm avec une vitesse maximale de 0,30 m·s⁻¹. Quelle est la période de ce mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,17 s"
+        },
+        {
+          "id": "b",
+          "text": "1,0 s"
+        },
+        {
+          "id": "c",
+          "text": "2,1 s",
+          "misconceptionTag": "phys.mrs.amplitude-prise-pour-course"
+        },
+        {
+          "id": "d",
+          "text": "6,0 s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X_m = 10/2 = 5,0 cm = 0,050 m. ω = V_m/X_m = 0,30/0,050 = 6,0 rad·s⁻¹, puis T = 2π/ω ≈ 1,0 s. Avec X_m = 10 cm on trouve 2,1 s ; 6,0 est la valeur de ω, pas de T.",
+      "difficulty": 2
+    }
+  ]
+}
