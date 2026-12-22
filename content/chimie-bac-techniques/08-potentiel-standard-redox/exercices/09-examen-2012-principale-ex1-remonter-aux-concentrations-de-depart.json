@@ -1,0 +1,128 @@
+{
+  "title": "🏛️ Bac 2012 principale · Exercice 1 ⭐⭐⭐ : à partir de la pile usée, retrouver les inconnues",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. Quelle est la borne positive, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lame d'étain, placée à droite",
+          "misconceptionTag": "phys.pile.borne-plus-supposee-a-droite"
+        },
+        {
+          "id": "b",
+          "text": "La lame de plomb, car E_i < 0"
+        },
+        {
+          "id": "c",
+          "text": "La lame d'étain, car elle reçoit le courant du circuit"
+        },
+        {
+          "id": "d",
+          "text": "La lame de plomb, car E°(Pb²⁺/Pb) < 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E_i = V_Sn − V_Pb < 0 : le potentiel du plomb, à gauche, est le plus élevé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. Que vaut la constante d'équilibre K de l'équation associée Pb + Sn²⁺ ⇄ Pb²⁺ + Sn ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K ≈ 2,17",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "K ≈ 1,11"
+        },
+        {
+          "id": "c",
+          "text": "K ≈ 0,27"
+        },
+        {
+          "id": "d",
+          "text": "K ≈ 0,46"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À l'usure K = Π = [Pb²⁺] / [Sn²⁺] = 0,35 / 0,76 ≈ 0,46.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La constante d'équilibre de l'équation Pb + Sn²⁺ ⇄ Pb²⁺ + Sn vaut K = 0,46. Calculer la f.é.m. standard E° de (P), en volts, au centième.",
+      "answerKey": {
+        "value": -0.01,
+        "tolerance": 0.002
+      },
+      "explanation": "E° = 0,03 log 0,46 ≈ −0,01 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. Sa f.é.m. standard vaut E° = −0,01 V et E°(Sn²⁺/Sn) = −0,14 V. Que vaut E°(Pb²⁺/Pb) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−0,15 V"
+        },
+        {
+          "id": "b",
+          "text": "+0,13 V"
+        },
+        {
+          "id": "c",
+          "text": "−0,13 V"
+        },
+        {
+          "id": "d",
+          "text": "+0,15 V"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "E° = E°(Sn) − E°(Pb), donc E°(Pb²⁺/Pb) = −0,14 + 0,01 = −0,13 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. Les volumes des deux solutions sont égaux et constants. On note y l'avancement volumique final. Quel tableau final est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Pb²⁺] = C₁ + y = 0,35 et [Sn²⁺] = C₂ − y = 0,76"
+        },
+        {
+          "id": "b",
+          "text": "[Pb²⁺] = C₁ − y = 0,35 et [Sn²⁺] = C₂ + y = 0,76"
+        },
+        {
+          "id": "c",
+          "text": "[Pb²⁺] = C₁ − 2y = 0,35 et [Sn²⁺] = C₂ + 2y = 0,76"
+        },
+        {
+          "id": "d",
+          "text": "[Pb²⁺] = C₁ − y = 0,76 et [Sn²⁺] = C₂ + y = 0,35"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E_i < 0 : la réaction spontanée est Sn + Pb²⁺ → Sn²⁺ + Pb. Pb²⁺ perd y et Sn²⁺ gagne y.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. E° = −0,01 V, les volumes sont égaux et la somme C₁ + C₂ vaut 1,11 mol·L⁻¹. Calculer C₁, concentration initiale en Pb²⁺, en mol·L⁻¹, au centième.",
+      "answerKey": {
+        "value": 1.01,
+        "tolerance": 0.015
+      },
+      "explanation": "−0,04 = −0,01 − 0,03 log(C₁ / C₂) donne C₁ = 10 C₂. Avec C₁ + C₂ = 1,11 : C₁ ≈ 1,01 mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

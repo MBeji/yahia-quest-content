@@ -1,0 +1,138 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : inverser, relancer, remonter",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La pile A | A²⁺ (C) || B²⁺ (C) | B (métaux A et B, K = 3,0) débite jusqu'à être usée, les deux solutions ayant le même volume. On trouve alors [B²⁺] = 0,050 mol·L⁻¹. Calculer C, en mol·L⁻¹, au centième.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.005
+      },
+      "explanation": "À l'usure [A²⁺] = K·[B²⁺] = 0,15 mol·L⁻¹. La somme se conserve : 2C = 0,15 + 0,050, donc C = 0,1 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Toutes les concentrations restent comprises entre 1,0·10⁻³ et 1,0 mol·L⁻¹, à 25 °C. Pour laquelle de ces piles à ions 2+ peut-on inverser la polarité en changeant les concentrations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fe | Fe²⁺ || Sn²⁺ | Sn, E° = 0,30 V"
+        },
+        {
+          "id": "b",
+          "text": "Sn | Sn²⁺ || Pb²⁺ | Pb, E° = 0,01 V"
+        },
+        {
+          "id": "c",
+          "text": "Zn | Zn²⁺ || Fe²⁺ | Fe, E° = 0,32 V"
+        },
+        {
+          "id": "d",
+          "text": "Co | Co²⁺ || Sn²⁺ | Sn, E° = 0,14 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "log Π reste entre −3 et 3 : le terme 0,03 log Π ne dépasse pas 0,09 V. E ne peut changer de signe que si la valeur absolue de E° est plus petite que 0,09 V.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La pile Ni | Ni²⁺ || Sn²⁺ | Sn (E° = 0,12 V) est usée avec [Ni²⁺] = 0,20 mol·L⁻¹. On dissout, sans variation de volume, du sulfate d'étain dans la demi-pile de droite jusqu'à [Sn²⁺] = 0,020 mol·L⁻¹. Calculer la nouvelle f.é.m. E à 25 °C, en volts, au centième.",
+      "answerKey": {
+        "value": 0.09,
+        "tolerance": 0.005
+      },
+      "explanation": "Π = 0,20 / 0,020 = 10, donc E = 0,12 − 0,03 × 1 = 0,09 V : la pile débite de nouveau dans le sens direct.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile Ni | Ni²⁺ (0,010 mol·L⁻¹) || Sn²⁺ (1,0 mol·L⁻¹) | Sn sert de modèle. Parmi les piles nickel-étain suivantes (concentrations [Ni²⁺] puis [Sn²⁺], en mol·L⁻¹), cocher toutes celles qui ont la même f.é.m. qu'elle à 25 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0020 puis 0,20"
+        },
+        {
+          "id": "b",
+          "text": "0,10 puis 0,010"
+        },
+        {
+          "id": "c",
+          "text": "0,0050 puis 0,50"
+        },
+        {
+          "id": "d",
+          "text": "1,0 puis 0,010"
+        },
+        {
+          "id": "e",
+          "text": "0,020 puis 1,0"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La f.é.m. ne dépend que de Π = [Ni²⁺] / [Sn²⁺], ici 0,010. Les rapports proposés sont 0,010 ; 10 ; 0,010 ; 100 et 0,020.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La pile Pt | H₂ (1 atm) | H₃O⁺ (1 mol·L⁻¹) || M²⁺ (0,010 mol·L⁻¹) | M (métal M) a une f.é.m. E = −0,50 V à 25 °C. Sachant que les potentiels standards (en volts) sont Zn²⁺/Zn −0,76 ; Fe²⁺/Fe −0,44 ; Ni²⁺/Ni −0,26 ; Cu²⁺/Cu +0,34, quel est le métal M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le zinc"
+        },
+        {
+          "id": "b",
+          "text": "Le nickel"
+        },
+        {
+          "id": "c",
+          "text": "Le cuivre"
+        },
+        {
+          "id": "d",
+          "text": "Le fer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Π = 1 / [M²⁺] = 10², donc E = E°(M²⁺/M) − 0,06 et E°(M²⁺/M) = −0,50 + 0,06 = −0,44 V : c'est le fer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On plonge une lame de plomb dans un bécher contenant des ions Sn²⁺ à 1,0 mol·L⁻¹ et Pb²⁺ à 0,10 mol·L⁻¹. La réaction Pb + Sn²⁺ ⇄ Pb²⁺ + Sn a pour constante K = 0,46. Que peut-on prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un dépôt d'étain se forme, car Π = 0,10 est inférieure à K"
+        },
+        {
+          "id": "b",
+          "text": "Du plomb se dépose, car Π = 10 dépasse K",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Rien ne se passe, car K est inférieure à 1"
+        },
+        {
+          "id": "d",
+          "text": "Du plomb se dépose, car les ions Sn²⁺ sont les plus abondants",
+          "misconceptionTag": "phys.eq.sens-par-quantites"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = [Pb²⁺] / [Sn²⁺] = 0,10 < K : la réaction directe se produit et de l'étain se dépose, bien que K < 1.",
+      "difficulty": 3
+    }
+  ]
+}
