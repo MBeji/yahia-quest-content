@@ -1,0 +1,121 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître des gaz",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux ballons identiques, l'un d'hélium, l'autre d'air, ont le même volume à 20 °C sous la même pression et portent un tube ouvert avec index. On les plonge dans la même eau chaude. Que font les index ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celui de l'hélium va plus loin, ce gaz étant plus léger",
+          "misconceptionTag": "phys.gaz.nature-du-gaz-prise-en-compte"
+        },
+        {
+          "id": "b",
+          "text": "Celui de l'air va plus loin, ce gaz étant plus lourd",
+          "misconceptionTag": "phys.gaz.nature-du-gaz-prise-en-compte"
+        },
+        {
+          "id": "c",
+          "text": "Les deux avancent de la même longueur"
+        },
+        {
+          "id": "d",
+          "text": "Aucun ne bouge, la pression restant la même",
+          "misconceptionTag": "phys.gaz.grandeur-constante-mal-identifiee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque ballon a les mêmes n, P et T initiales, et V = n × R × T / P ne dépend pas du gaz : les volumes augmentent autant. La pression reste celle de l'air libre, mais le volume, lui, change.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un manomètre relatif, branché sur un cylindre à piston, indique 1,0 bar (air extérieur : 1,0 bar). On divise le volume par 2 à température constante. Qu'indiquera-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,50 bar",
+          "misconceptionTag": "phys.gaz.pression-volume-meme-sens"
+        },
+        {
+          "id": "b",
+          "text": "2,0 bar",
+          "misconceptionTag": "phys.gaz.pression-relative-prise-pour-absolue"
+        },
+        {
+          "id": "c",
+          "text": "3,0 bar"
+        },
+        {
+          "id": "d",
+          "text": "4,0 bar",
+          "misconceptionTag": "phys.gaz.pression-relative-prise-pour-absolue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pression réelle est 1,0 + 1,0 = 2,0 bar. Elle double : 4,0 bar. Le relatif affiche 4,0 − 1,0 = 3,0 bar.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un gaz enfermé passe de 500 mL, 1,0 × 10⁵ Pa et 27 °C à 200 mL sous 3,0 × 10⁵ Pa. Quelle est sa température finale en °C ? (T = θ + 273)",
+      "answerKey": {
+        "value": 87,
+        "tolerance": 0.5,
+        "unit": "°C"
+      },
+      "explanation": "n est constante : T₂ = T₁ × (P₂ / P₁) × (V₂ / V₁) = 300 × 3,0 × 200 / 500 = 360 K, soit 87 °C.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bouteille de 20 L à 290 K passe de 8,0 × 10⁵ Pa à 5,0 × 10⁵ Pa à cause d'une fuite, à température constante. Quelle quantité de gaz, en mol, s'est échappée ? (R = 8,31 ; arrondi au dixième)",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.05,
+        "unit": "mol"
+      },
+      "explanation": "V et T sont constants, donc Δn = ΔP × V / (R × T) = 3,0 × 10⁵ × 0,020 / (8,31 × 290) ≈ 2,5 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À la même température, 2,0 L de diazote sous 1,0 × 10⁵ Pa et 3,0 L de dioxygène sous 2,0 × 10⁵ Pa sont transférés en totalité dans un récipient vide de 4,0 L. Quelle est la pression finale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5 × 10⁵ Pa"
+        },
+        {
+          "id": "b",
+          "text": "1,6 × 10⁵ Pa"
+        },
+        {
+          "id": "c",
+          "text": "2,0 × 10⁵ Pa"
+        },
+        {
+          "id": "d",
+          "text": "3,0 × 10⁵ Pa"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les quantités s'ajoutent, et à T fixe n est proportionnelle à P × V : P = (1,0 × 2,0 + 2,0 × 3,0) / 4,0 × 10⁵ = 2,0 × 10⁵ Pa. Les pressions ne s'ajoutent pas telles quelles.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un flacon fermé contient 500 mL d'air sous 1,0 × 10⁵ Pa au-dessus d'un acide. Du zinc y dégage 0,010 mol de H₂, à 300 K. Le volume gazeux reste 500 mL. Quelle est la pression finale, en 10⁵ Pa, au dixième ? (R = 8,31)",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.05,
+        "unit": "10⁵ Pa"
+      },
+      "explanation": "Le dihydrogène s'ajoute à l'air : la hausse vaut n × R × T / V = 0,010 × 8,31 × 300 / 5,0 × 10⁻⁴ ≈ 0,50 × 10⁵ Pa. La pression totale est donc 1,5 × 10⁵ Pa.",
+      "difficulty": 3
+    }
+  ]
+}

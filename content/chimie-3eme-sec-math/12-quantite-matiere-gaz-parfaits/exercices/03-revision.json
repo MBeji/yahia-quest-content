@@ -1,0 +1,166 @@
+{
+  "title": "🔁 Révision : quelle grandeur reste constante ?",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque situation à la relation qui reste vraie pendant la transformation.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Piston poussé lentement, cylindre plongé dans un bain à température fixe"
+        },
+        {
+          "id": "l2",
+          "text": "Flacon rigide et bouché que l'on chauffe"
+        },
+        {
+          "id": "l3",
+          "text": "Air retenu par une goutte mobile dans un tube ouvert, que l'on chauffe"
+        },
+        {
+          "id": "l4",
+          "text": "Gaz ajouté peu à peu dans un flacon rigide à température fixe"
+        },
+        {
+          "id": "r1",
+          "text": "P × V reste constant"
+        },
+        {
+          "id": "r2",
+          "text": "P / T reste constant"
+        },
+        {
+          "id": "r3",
+          "text": "V / T reste constant"
+        },
+        {
+          "id": "r4",
+          "text": "P / n reste constant"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "On repère ce qui est fixé : T et n (piston), V et n (flacon bouché), P et n (goutte libre), puis V et T (ajout de gaz), d'où P proportionnelle à n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois flacons : A, 1,0 L d'hélium à 2,0 × 10⁵ Pa et 300 K ; B, 2,0 L de CO₂ à 1,0 × 10⁵ Pa et 300 K ; C, 1,0 L de diazote à 1,0 × 10⁵ Pa et 600 K. Lesquels contiennent la même quantité de gaz ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et C"
+        },
+        {
+          "id": "b",
+          "text": "B et C"
+        },
+        {
+          "id": "c",
+          "text": "A et B"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : les gaz sont différents",
+          "misconceptionTag": "phys.gaz.nature-du-gaz-prise-en-compte"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n = P × V / (R × T) : on compare P × V / T. A et B donnent la même valeur ; C en donne le quart. La nature du gaz ne compte pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans quel cas le volume molaire d'un gaz garde-t-il la même valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P est doublée et la température absolue divisée par 2"
+        },
+        {
+          "id": "b",
+          "text": "P et la température Celsius sont doublées",
+          "misconceptionTag": "phys.gaz.temperature-celsius-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "P est divisée par 2 et la température absolue doublée"
+        },
+        {
+          "id": "d",
+          "text": "P et la température absolue sont doublées"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V_M = R × T / P : seul un quotient T / P inchangé conserve V_M, donc T (en kelvins) et P multipliés par le même nombre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un ballon de 100 cm³ à 290 K porte un tube de section 0,20 cm². L'index avance de 8,0 cm à pression constante. De combien la température du gaz a-t-elle augmenté, en K, au dixième ?",
+      "answerKey": {
+        "value": 4.6,
+        "tolerance": 0.05,
+        "unit": "K"
+      },
+      "explanation": "Le volume a gagné 0,20 × 8,0 = 1,6 cm³. Avec V / T constant : ΔT = T × ΔV / V = 290 × 1,6 / 100 ≈ 4,6 K.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour 0,80 L de gaz à 2,5 × 10⁵ Pa et 27 °C, un élève annonce n ≈ 0,89 mol. Quelle erreur a-t-il faite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a laissé V en litres dans le calcul"
+        },
+        {
+          "id": "b",
+          "text": "Il a exprimé P en bar sans l'avoir convertie en Pa"
+        },
+        {
+          "id": "c",
+          "text": "Il a oublié de diviser le produit P × V par R"
+        },
+        {
+          "id": "d",
+          "text": "Il a laissé T en degrés Celsius dans le calcul"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec T = 300 K on trouve n ≈ 0,080 mol. Diviser par 27 au lieu de 300 gonfle le résultat d'un facteur voisin de 11 : 0,89 mol.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des mesures à volume constant donnent P = 360 × θ + 9,80 × 10⁴ (P en Pa, θ en °C). Quelle température, en °C, cette droite désigne-t-elle pour une pression nulle ? Arrondir à l'unité.",
+      "answerKey": {
+        "value": -272,
+        "tolerance": 0.5,
+        "unit": "°C"
+      },
+      "explanation": "P = 0 donne θ = −9,80 × 10⁴ / 360 ≈ −272 °C, proche du zéro absolu (−273,15 °C) : l'écart vient des incertitudes de mesure.",
+      "difficulty": 2
+    }
+  ]
+}
