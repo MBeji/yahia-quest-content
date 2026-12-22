@@ -1,0 +1,134 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les alchimistes de la saturation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Quatre béchers contiennent 50 mL d'eau à la même température. On y met un même sel et on agite longuement (données d'exercice) :\n- 10 g : aucun dépôt ;\n- 15 g : aucun dépôt ;\n- 20 g : 2 g de dépôt ;\n- 25 g : 7 g de dépôt.\nQuelle est la solubilité du sel en g·L⁻¹ ? On néglige la variation de volume.",
+      "answerKey": {
+        "value": 360,
+        "tolerance": 2,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "Dans les béchers saturés, la masse dissoute vaut 20 − 2 = 18 g et 25 − 7 = 18 g. Ces 18 g sont dans 0,050 L : s = 18 / 0,050 = 360 g·L⁻¹ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut mesurer la solubilité d'un sel à 30 °C. Remettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peser le solide sec resté dans la capsule"
+        },
+        {
+          "id": "b",
+          "text": "Agiter de l'eau à 30 °C avec un excès de sel"
+        },
+        {
+          "id": "c",
+          "text": "Évaporer toute l'eau du volume prélevé"
+        },
+        {
+          "id": "d",
+          "text": "Filtrer le mélange en le gardant à 30 °C"
+        },
+        {
+          "id": "e",
+          "text": "Diviser la masse pesée par le volume prélevé"
+        },
+        {
+          "id": "f",
+          "text": "Prélever un volume connu du filtrat"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "f",
+          "c",
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "L'excès de sel assure la saturation. On filtre à 30 °C pour retirer le dépôt sans changer s. On prélève ensuite un volume connu, on évapore, on pèse le résidu, puis on divise la masse par ce volume : on obtient s en g·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On évapore complètement 200 mL d'une solution saturée d'un sel X de solubilité 0,50 mol·L⁻¹. Il reste 17,4 g de solide. Quelle est la masse molaire de X, en g·mol⁻¹ ?",
+      "answerKey": {
+        "value": 174,
+        "tolerance": 1,
+        "unit": "g·mol⁻¹"
+      },
+      "explanation": "Les 200 mL contiennent n = 0,50 × 0,200 = 0,10 mol de X. La masse molaire vaut M = m / n = 17,4 / 0,10 = 174 g·mol⁻¹ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La solubilité d'un sel est 6,0 mol·L⁻¹ à 40 °C et 3,0 mol·L⁻¹ à 20 °C. On refroidit à 20 °C 150 mL de sa solution saturée à 40 °C : des cristaux apparaissent. Quel volume d'eau, en mL, faut-il ajouter à 20 °C pour les redissoudre tout juste ? On néglige le volume des cristaux.",
+      "answerKey": {
+        "value": 150,
+        "tolerance": 2,
+        "unit": "mL"
+      },
+      "explanation": "La quantité totale de sel est 6,0 × 0,150 = 0,90 mol. Pour la garder dissoute à 20 °C, il faut V = 0,90 / 3,0 = 0,30 L de solution. On ajoute donc 300 − 150 = 150 mL ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux sels forts sont en solution saturée à la même température. X, de formule AB, a pour solubilité 300 g·L⁻¹ et M = 60 g·mol⁻¹. Y, de formule A₂B, a pour solubilité 400 g·L⁻¹ et M = 160 g·mol⁻¹. Quelle solution a la plus grande concentration totale en ions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle de X : 10 mol·L⁻¹ contre 7,5 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Celle de Y : 400 g·L⁻¹ contre 300 g·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Celle de X : 5,0 mol·L⁻¹ contre 2,5 mol·L⁻¹",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "d",
+          "text": "Celle de Y : 7,5 mol·L⁻¹ contre 5,0 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X : s = 300 / 60 = 5,0 mol·L⁻¹, et AB donne 2 ions, soit 10 mol·L⁻¹ d'ions. Y : s = 400 / 160 = 2,5 mol·L⁻¹, et A₂B donne 3 ions, soit 7,5 mol·L⁻¹ ✓. Une solubilité plus grande en g·L⁻¹ ne signifie pas plus d'ions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un tube contient une solution saturée de concentration s et un gros dépôt. On filtre une partie du liquide dans un second tube. On ajoute ensuite à chaque tube un volume d'eau égal à celui de son liquide, puis on agite. Le dépôt ne disparaît pas. Quelles sont les concentrations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "s dans les deux tubes"
+        },
+        {
+          "id": "b",
+          "text": "s/2 dans les deux tubes"
+        },
+        {
+          "id": "c",
+          "text": "s dans le premier, s/2 dans le second"
+        },
+        {
+          "id": "d",
+          "text": "s/2 dans le premier, s dans le second"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans le premier tube, une partie du dépôt se dissout et, comme il en reste, la solution redevient saturée : C = s. Le second ne contient que du liquide : le volume double sans apport de sel, donc C = s/2 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

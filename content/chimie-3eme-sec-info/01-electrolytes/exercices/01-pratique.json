@@ -1,0 +1,159 @@
+{
+  "title": "⭐ Exercice : premiers pas avec les ions",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Au milieu d'une bande de papier filtre imbibée d'une solution incolore qui conduit le courant, on dépose une goutte de permanganate de potassium KMnO₄, violette. La tension est appliquée. Où va la tache violette ?\n<svg viewBox=\"0 0 320 130\"><title>Bande de papier filtre entre deux électrodes reliées à un générateur</title><rect x=\"40\" y=\"50\" width=\"240\" height=\"40\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"34\" y=\"40\" width=\"12\" height=\"60\" fill=\"#475569\"/><rect x=\"274\" y=\"40\" width=\"12\" height=\"60\" fill=\"#475569\"/><circle cx=\"160\" cy=\"70\" r=\"12\" fill=\"#a855f7\"/><g font-size=\"20\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"40\" y=\"28\">+</text><text x=\"280\" y=\"28\">−</text></g><g font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"70\" y=\"120\">P</text><text x=\"160\" y=\"120\">départ</text><text x=\"250\" y=\"120\">N</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle se déplace vers l'extrémité N, près du pôle −",
+          "misconceptionTag": "phys.chim.electrode-attire-meme-signe"
+        },
+        {
+          "id": "b",
+          "text": "Elle se déplace vers l'extrémité P, près du pôle +"
+        },
+        {
+          "id": "c",
+          "text": "Elle reste au point de départ, sans bouger"
+        },
+        {
+          "id": "d",
+          "text": "Elle se partage en deux et va vers P et vers N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La couleur violette est celle de l'ion MnO₄⁻, un anion : il migre vers l'anode, reliée au pôle +, donc vers P. Aller vers N reviendrait à dire que l'électrode négative attire un ion négatif. Sous tension, l'ion coloré ne reste pas immobile et ne va pas des deux côtés.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Quand le chlorure de sodium solide se met en solution dans l'eau, remettre les trois phénomènes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions sont entourés de molécules d'eau"
+        },
+        {
+          "id": "b",
+          "text": "Le solide passe à l'état de soluté"
+        },
+        {
+          "id": "c",
+          "text": "Le soluté se sépare en ions Na⁺ et Cl⁻"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "D'abord la dissolution (le solide devient soluté), puis la dissociation ionique (le soluté donne Na⁺ et Cl⁻), enfin la solvatation (les ions libérés sont entourés d'eau). On ne peut pas hydrater des ions qui ne sont pas encore séparés.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut 250 mL d'une solution d'hydroxyde de sodium NaOH à 0,20 mol·L⁻¹. Quelle masse de NaOH solide faut-il peser, en g ? Donnée : M(NaOH) = 40 g·mol⁻¹.",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.01,
+        "unit": "g"
+      },
+      "explanation": "n = C × V = 0,20 × 0,250 = 0,050 mol. La masse est m = n × M = 0,050 × 40 = 2 g ✓. Le volume doit être mis en litres avant le calcul.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On dissout du chlorure de potassium dans l'eau et la solution conduit bien le courant. Quelle phrase emploie correctement les mots du cours ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau salée obtenue est l'électrolyte",
+          "misconceptionTag": "phys.elyt.solution-prise-pour-electrolyte"
+        },
+        {
+          "id": "b",
+          "text": "L'eau est l'électrolyte et KCl le solvant"
+        },
+        {
+          "id": "c",
+          "text": "Le solide KCl, avant toute dissolution, est déjà une solution"
+        },
+        {
+          "id": "d",
+          "text": "KCl est l'électrolyte, le liquide est sa solution"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'électrolyte est le corps composé dissous, ici KCl ; le liquide obtenu est la solution électrolytique. Appeler l'eau salée « électrolyte » confond la solution et le soluté. L'eau est le solvant, et un solide pur n'est pas une solution.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces corps dissous dans l'eau, cocher tous ceux qui sont des électrolytes forts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nitrate de potassium KNO₃"
+        },
+        {
+          "id": "b",
+          "text": "L'acide éthanoïque CH₃CO₂H"
+        },
+        {
+          "id": "c",
+          "text": "L'hydroxyde de sodium NaOH"
+        },
+        {
+          "id": "d",
+          "text": "L'ammoniac NH₃"
+        },
+        {
+          "id": "e",
+          "text": "Le chlorure d'hydrogène HCl"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "KNO₃, NaOH et HCl s'ionisent pratiquement totalement : ce sont des électrolytes forts. L'acide éthanoïque et l'ammoniac ne s'ionisent que partiellement (double flèche ⇆) : ce sont des électrolytes faibles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'étiquette d'une eau minérale indique : calcium 80 mg·L⁻¹. Quelle est la concentration molaire des ions Ca²⁺ ? Donnée : M(Ca) = 40 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0×10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "8,0×10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        },
+        {
+          "id": "c",
+          "text": "2,0×10⁰ mol·L⁻¹",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "3,2×10⁰ mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "80 mg·L⁻¹ = 0,080 g·L⁻¹ ; puis C = 0,080 / 40 = 2,0×10⁻³ mol·L⁻¹ ✓. Diviser 80 par 40 sans convertir les milligrammes donne 2,0. Multiplier au lieu de diviser (0,080 × 40) donne 3,2. Écrire 8,0×10⁻² mol·L⁻¹ confond la concentration massique, en g·L⁻¹, avec la concentration molaire.",
+      "difficulty": 2
+    }
+  ]
+}

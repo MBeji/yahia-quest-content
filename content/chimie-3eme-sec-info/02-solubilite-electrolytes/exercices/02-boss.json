@@ -1,0 +1,120 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des cristaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Les courbes donnent la solubilité de deux sels A et B (données d'exercice). Avec chacun, on prépare 100 mL de solution saturée à 60 °C, sans solide, puis on refroidit à 20 °C. Quelles masses se déposent environ ?\n<svg viewBox=\"0 0 340 250\"><g stroke=\"#94a3b8\" stroke-width=\"0.8\"><path d=\"M140 30 V200\"/><path d=\"M220 30 V200\"/><path d=\"M300 30 V200\"/><path d=\"M60 172 H300\"/><path d=\"M60 144 H300\"/><path d=\"M60 116 H300\"/><path d=\"M60 88 H300\"/><path d=\"M60 60 H300\"/><path d=\"M60 32 H300\"/></g><path d=\"M60 200 H310 M60 200 V22\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M60 181.8 L140 155.2 L220 110.4 L300 46\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\"/><g fill=\"#0f6e56\"><circle cx=\"60\" cy=\"181.8\" r=\"3\"/><circle cx=\"140\" cy=\"155.2\" r=\"3\"/><circle cx=\"220\" cy=\"110.4\" r=\"3\"/><circle cx=\"300\" cy=\"46\" r=\"3\"/></g><path d=\"M60 150.3 L140 149.6 L220 148.9 L300 148.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><g fill=\"#0f172a\"><circle cx=\"60\" cy=\"150.3\" r=\"3\"/><circle cx=\"140\" cy=\"149.6\" r=\"3\"/><circle cx=\"220\" cy=\"148.9\" r=\"3\"/><circle cx=\"300\" cy=\"148.2\" r=\"3\"/></g><g font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"60\" y=\"215\">0</text><text x=\"140\" y=\"215\">20</text><text x=\"220\" y=\"215\">40</text><text x=\"300\" y=\"215\">60</text><text x=\"40\" y=\"204\">0</text><text x=\"40\" y=\"176\">200</text><text x=\"40\" y=\"148\">400</text><text x=\"40\" y=\"120\">600</text><text x=\"40\" y=\"92\">800</text><text x=\"40\" y=\"64\">1000</text><text x=\"40\" y=\"36\">1200</text></g><g font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"66\" y=\"18\">s (g·L⁻¹)</text><text x=\"305\" y=\"236\" text-anchor=\"end\">T (°C)</text><text x=\"312\" y=\"50\" fill=\"#0f6e56\">A</text><text x=\"312\" y=\"152\">B</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "110 g pour A et 37 g pour B"
+        },
+        {
+          "id": "b",
+          "text": "32 g pour A et 36 g pour B"
+        },
+        {
+          "id": "c",
+          "text": "780 g pour A et 10 g pour B",
+          "misconceptionTag": "phys.sol.solubilite-prise-pour-masse-dissoute"
+        },
+        {
+          "id": "d",
+          "text": "78 g pour A et 1 g pour B"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour 1 L, le dépôt vaut s(60 °C) − s(20 °C) : 1100 − 320 = 780 g pour A et 370 − 360 = 10 g pour B. Pour 100 mL, on divise par 10 : 78 g et 1 g ✓. Seule une solubilité qui varie beaucoup donne beaucoup de cristaux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour mesurer une solubilité, on filtre une solution saturée de nitrate de potassium, on prélève 25 mL de filtrat et on évapore toute l'eau. Il reste 8,08 g de KNO₃ (M = 101 g·mol⁻¹). Quelle est la solubilité, en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 3.2,
+        "tolerance": 0.02,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Le résidu représente n = 8,08 / 101 = 0,080 mol, dissoute dans 0,025 L de solution saturée : s = 0,080 / 0,025 = 3,2 mol·L⁻¹ ✓. La valeur ne dépend pas du volume prélevé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une solution saturée de chlorure de plomb PbCl₂, électrolyte fort, on mesure [Cl⁻] = 7,2·10⁻² mol·L⁻¹. Quelle est la solubilité de PbCl₂ en g·L⁻¹ ? On donne M(PbCl₂) = 278 g·mol⁻¹. Arrondir à l'unité.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "g·L⁻¹"
+      },
+      "explanation": "PbCl₂ (sd) → Pb²⁺ + 2 Cl⁻, donc s = [Cl⁻] / 2 = 3,6·10⁻² mol·L⁻¹. En masse : 3,6·10⁻² × 278 ≈ 10 g·L⁻¹ ✓. Le piège courant est d'oublier de diviser par 2, ce qui double le résultat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève met 3,8 g de Ba(OH)₂ (M = 171 g·mol⁻¹) dans 50 mL d'eau ; s = 0,23 mol·L⁻¹. Il écrit : « C = 3,8 / (171 × 0,050) ≈ 0,44 mol·L⁻¹, donc [OH⁻] = 0,88 mol·L⁻¹. » Quelle est la bonne valeur de [OH⁻] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,88 mol·L⁻¹, car toute la masse introduite se transforme en ions",
+          "misconceptionTag": "phys.sol.dissolution-crue-illimitee"
+        },
+        {
+          "id": "b",
+          "text": "0,46 mol·L⁻¹, car la partie dissoute s'arrête à 0,23 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,23 mol·L⁻¹, car chaque ion a la concentration du soluté",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "d",
+          "text": "0,44 mol·L⁻¹, car Ba(OH)₂ libère un seul ion hydroxyde",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C ≈ 0,44 mol·L⁻¹ dépasse s = 0,23 mol·L⁻¹ : la solution est saturée et l'excès reste solide. Ba(OH)₂ (sd) → Ba²⁺ + 2 OH⁻, donc [OH⁻] = 2 × 0,23 = 0,46 mol·L⁻¹ ✓. L'erreur de l'élève est de ne pas comparer C à s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux tubes contiennent chacun une solution saturée avec un dépôt : le tube 1 de nitrate de potassium KNO₃, le tube 2 d'hydroxyde de calcium Ca(OH)₂. On les chauffe sans évaporation. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux dépôts diminuent",
+          "misconceptionTag": "phys.sol.solubilite-croit-toujours-avec-temperature"
+        },
+        {
+          "id": "b",
+          "text": "Le dépôt 1 augmente et le dépôt 2 diminue"
+        },
+        {
+          "id": "c",
+          "text": "Le dépôt 1 diminue et le dépôt 2 augmente"
+        },
+        {
+          "id": "d",
+          "text": "Les deux dépôts augmentent"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand on chauffe, la solubilité de KNO₃ augmente : une partie de son dépôt passe en solution. Celle de Ca(OH)₂ diminue : des ions quittent la solution et le dépôt grossit ✓. Le sens de variation dépend de l'électrolyte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 60 mL de K₂SO₄ à 0,40 mol·L⁻¹ et 40 mL de K₂SO₄ à 0,50 mol·L⁻¹. Quelle masse de K₂SO₄ solide, en g, peut-on encore dissoudre dans ce mélange ? On donne s = 0,64 mol·L⁻¹, M = 174 g·mol⁻¹ ; le volume reste constant.",
+      "answerKey": {
+        "value": 3.48,
+        "tolerance": 0.03,
+        "unit": "g"
+      },
+      "explanation": "Quantité présente : 0,40 × 0,060 + 0,50 × 0,040 = 0,044 mol. À saturation, les 100 mL contiennent 0,64 × 0,100 = 0,064 mol. On peut ajouter 0,020 mol, soit 0,020 × 174 = 3,48 g ✓.",
+      "difficulty": 3
+    }
+  ]
+}
