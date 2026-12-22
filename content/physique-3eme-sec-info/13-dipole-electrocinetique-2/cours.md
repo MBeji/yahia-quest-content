@@ -352,7 +352,7 @@ Valeurs d'illustration : U = 5,0 V (source idéale), R1 = 10 kΩ, R2 = 15 kΩ.
 
 :::
 
-Dans le manuel, la source de courant I a une conductance G, R1 est en dérivation et R2 mène à la charge. Les théorèmes s'appliquent de la même façon : I0 = I × G2 / (G + G1 + G2) et G0 = G2·(G + G1) / (G + G1 + G2).
+Pour le diviseur de courant, le manuel prend une source réelle (I ; G) : R1 est en dérivation et R2 est en série avec la charge. Avec G1 = 1/R1 et G2 = 1/R2, le théorème de Norton donne I0 = I × G2 / (G + G1 + G2) et G0 = G2·(G + G1) / (G + G1 + G2).
 
 ::: piege
 **Erreur : appliquer la formule à vide à un diviseur chargé.** La charge est en dérivation avec R2 : la sortie baisse. L'écart est faible seulement si la charge est très grande devant R0.
