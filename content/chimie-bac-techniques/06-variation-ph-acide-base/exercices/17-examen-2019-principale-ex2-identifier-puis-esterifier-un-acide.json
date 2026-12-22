@@ -1,0 +1,116 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 2 ⭐⭐⭐ : un acide carboxylique dosé puis estérifié",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Un monoacide carboxylique A (CₙH₂ₙO₂) : 0,9 g dissous pour 1 L de solution (S_A) ; 10 mL de (S_A) sont dosés par la soude à 10⁻² mol·L⁻¹ : V_BE = 15 mL et pH_E = 8,3. Quelle justification montre que A est un acide faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH_E = 8,3 est une erreur de mesure, car l'équivalence est toujours à pH 7",
+          "misconceptionTag": "phys.ab.equivalence-toujours-7"
+        },
+        {
+          "id": "b",
+          "text": "le volume équivalent, 15 mL, dépasse la prise d'essai de 10 mL"
+        },
+        {
+          "id": "c",
+          "text": "pH_E = 8,3 > 7 : sa base conjuguée rend le mélange basique"
+        },
+        {
+          "id": "d",
+          "text": "la solution de départ est acide, puisque l'on y dissout un acide"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec un acide fort et la soude, pH_E serait égal à 7. pH_E = 8,3 : il reste à l'équivalence une base conjuguée qui réagit avec l'eau, A est faible.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un monoacide carboxylique A (CₙH₂ₙO₂) : 0,9 g dissous pour 1 L de solution (S_A) ; 10 mL de (S_A) sont dosés par la soude à 10⁻² mol·L⁻¹ : V_BE = 15 mL et pH_E = 8,3. Déterminer la concentration C_A de (S_A), en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.03,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "C_A·V_A = C_B·V_BE, donc C_A = 10⁻² × 15/10 = 1,5·10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange n₁ mol d'acide A et n₂ mol d'éthanol et l'on suit la quantité d'acide restant n_ac.<br><table><tr><th>t (min)</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>n_ac (10⁻³ mol)</th><td>12</td><td>6,8</td><td>3,9</td><td>2,7</td><td>2</td><td>2</td></tr></table>Quelle propriété de l'estérification le tableau met-il en évidence, entre 0 et 80 min ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "la réaction est lente : n_ac baisse peu à peu pendant 80 minutes"
+        },
+        {
+          "id": "b",
+          "text": "la réaction est instantanée : n_ac atteint d'emblée sa valeur finale"
+        },
+        {
+          "id": "c",
+          "text": "la réaction est totale : n_ac finit par s'annuler au bout de 80 minutes"
+        },
+        {
+          "id": "d",
+          "text": "la réaction est athermique : n_ac ne dépend que du temps"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La quantité d'acide restant diminue progressivement, de 12·10⁻³ à 2·10⁻³ mol, sur 80 minutes environ : la réaction est lente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange n₁ mol d'acide A et n₂ mol d'éthanol et l'on suit la quantité d'acide restant n_ac.<br><table><tr><th>t (min)</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>n_ac (10⁻³ mol)</th><td>12</td><td>6,8</td><td>3,9</td><td>2,7</td><td>2</td><td>2</td></tr></table>Déterminer l'avancement final x_f, en 10⁻³ mol.",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.1,
+        "unit": "10⁻³ mol"
+      },
+      "explanation": "Une mole d'acide disparaît par mole d'avancement : x_f = n₁ − n_ac final = 12·10⁻³ − 2·10⁻³ = 10·10⁻³ mol.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour l'estérification d'un acide A par l'éthanol : n₁ = 12·10⁻³ mol d'acide, x_f = 10·10⁻³ mol, K = 4. Calculer n₂, quantité initiale d'éthanol, en 10⁻³ mol.",
+      "answerKey": {
+        "value": 22.5,
+        "tolerance": 0.2,
+        "unit": "10⁻³ mol"
+      },
+      "explanation": "K = x_f²/((n₁ − x_f)(n₂ − x_f)), soit 4 = 100/(2 × (n₂ − 10)) en 10⁻³ mol, d'où n₂ − 10 = 12,5 et n₂ = 22,5·10⁻³ mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On mélange n₁ mol d'acide A et n₂ mol d'éthanol et l'on suit la quantité d'acide restant n_ac.<br><table><tr><th>t (min)</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>n_ac (10⁻³ mol)</th><td>12</td><td>6,8</td><td>3,9</td><td>2,7</td><td>2</td><td>2</td></tr></table>Sachant que n₂ = 22,5·10⁻³ mol, que valent τ_f et quelle propriété en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = 0,44 et la réaction est limitée : l'éthanol fixe x_max"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = 0,83 et la réaction est limitée : l'acide fixe x_max"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = 1,20 et la réaction est totale : x_f dépasse x_max"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = 1,00 et la réaction est totale : l'acide est consommé"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'acide est le réactif limitant (n₁ < n₂) : x_max = 12·10⁻³ mol et τ_f = x_f/x_max = 10/12 ≈ 0,83 < 1 : la réaction est limitée.",
+      "difficulty": 3
+    }
+  ]
+}

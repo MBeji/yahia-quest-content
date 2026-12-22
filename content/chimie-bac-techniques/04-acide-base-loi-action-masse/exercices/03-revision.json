@@ -1,0 +1,165 @@
+{
+  "title": "⭐⭐ Révision (type examen) : forces, équilibres et pKₐ",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "La réaction H₂SO₃ + PO₄³⁻ ⇄ HSO₃⁻ + HPO₄²⁻ est lue dans le sens inverse, de droite à gauche. Quelle entité y joue le rôle d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'ion HSO₃⁻",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "b",
+          "text": "L'ion HPO₄²⁻"
+        },
+        {
+          "id": "c",
+          "text": "La molécule H₂SO₃"
+        },
+        {
+          "id": "d",
+          "text": "L'ion PO₄³⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans le sens inverse, HPO₄²⁻ cède un ion H⁺ à HSO₃⁻ : il devient PO₄³⁻ et HSO₃⁻ redevient H₂SO₃. HPO₄²⁻ est donc l'acide, HSO₃⁻ la base.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une eau pure a un pH de 6,50. On donne : Kₑ = 1,0·10⁻¹⁴ à 25 °C ; 3,0·10⁻¹⁴ à 40 °C ; 1,0·10⁻¹³ à 60 °C ; 2,5·10⁻¹³ à 80 °C. Quelle est sa température ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 °C"
+        },
+        {
+          "id": "b",
+          "text": "40 °C"
+        },
+        {
+          "id": "c",
+          "text": "60 °C"
+        },
+        {
+          "id": "d",
+          "text": "80 °C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans l'eau pure, [OH⁻] = [H₃O⁺] = 10⁻⁶·⁵⁰, donc Kₑ = 10⁻¹³ : c'est la valeur à 60 °C. L'eau y reste neutre bien que son pH soit inférieur à 7.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, pKₐ(HNO₂/NO₂⁻) = 3,30 et pKₐ(HCO₂H/HCO₂⁻) = 3,75. Pour HNO₂ + HCO₂⁻ ⇄ NO₂⁻ + HCO₂H, on a à l'équilibre [HNO₂] = 0,020, [HCO₂⁻] = 0,15 et [HCO₂H] = 0,050 mol·L⁻¹. Calculer [NO₂⁻] en mol·L⁻¹, à 0,01 près.",
+      "answerKey": {
+        "value": 0.17,
+        "tolerance": 0.005
+      },
+      "explanation": "K = 10^(3,75 − 3,30) = 2,82. À l'équilibre, [NO₂⁻] = K × [HNO₂][HCO₂⁻] / [HCO₂H] = 2,82 × 0,020 × 0,15 / 0,050 ≈ 0,17 mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque entité à son comportement dans l'eau (pKₐ à 25 °C : HI/I⁻ −10 ; HClO/ClO⁻ 7,50 ; CH₃OH/CH₃O⁻ 15,9).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "HI"
+        },
+        {
+          "id": "l2",
+          "text": "I⁻"
+        },
+        {
+          "id": "l3",
+          "text": "ClO⁻"
+        },
+        {
+          "id": "l4",
+          "text": "CH₃O⁻"
+        },
+        {
+          "id": "r1",
+          "text": "acide fort"
+        },
+        {
+          "id": "r2",
+          "text": "base inerte"
+        },
+        {
+          "id": "r3",
+          "text": "base faible"
+        },
+        {
+          "id": "r4",
+          "text": "base forte"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "HI, de pKₐ inférieur à −1,74, est fort et I⁻ inerte. ClO⁻ appartient à un couple situé entre les deux bornes : base faible. Le pKₐ de CH₃OH dépasse 15,74 : CH₃O⁻ est une base forte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, pKₐ(HF/F⁻) = 3,2 et pKₐ(HCN/CN⁻) = 9,30. Quelle est la base la plus forte, avec la bonne raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F⁻, car HCN est plus fort que HF",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
+        },
+        {
+          "id": "b",
+          "text": "F⁻, car HF est plus fort que HCN",
+          "misconceptionTag": "phys.ab.conjuguee-meme-force"
+        },
+        {
+          "id": "c",
+          "text": "CN⁻, car HCN est plus fort que HF"
+        },
+        {
+          "id": "d",
+          "text": "CN⁻, car HF est plus fort que HCN"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "HF (pKₐ = 3,2) est plus fort que HCN (pKₐ = 9,30) : sa base conjuguée F⁻ est donc la plus faible des deux, et CN⁻ la plus forte. On le vérifie par pK_b = 14 − pKₐ : 10,80 pour F⁻ et 4,70 pour CN⁻.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'acide fluorhydrique HF a un pH de 2,60 et un taux d'avancement final τ_f = 0,22. Calculer sa concentration C en mmol·L⁻¹, à 0,1 près.",
+      "answerKey": {
+        "value": 11.4,
+        "tolerance": 0.15
+      },
+      "explanation": "[H₃O⁺] = 10⁻²·⁶⁰ = 2,5·10⁻³ mol·L⁻¹ et τ_f = [H₃O⁺] / C, donc C = 2,5·10⁻³ / 0,22 = 1,14·10⁻² mol·L⁻¹, soit 11,4 mmol·L⁻¹.",
+      "difficulty": 2
+    }
+  ]
+}

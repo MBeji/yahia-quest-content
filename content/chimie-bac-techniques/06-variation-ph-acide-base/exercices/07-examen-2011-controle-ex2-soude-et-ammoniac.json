@@ -1,0 +1,140 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Exercice 2 ⭐⭐⭐ : soude et ammoniac, pKₐ, dilution et un dosage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La solution (S₂) d'ammoniac, de concentration 10⁻² mol·L⁻¹, a un pH de 10,6 à 25 °C. Calculer [OH⁻] dans (S₂), en 10⁻⁴ mol·L⁻¹.",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.1,
+        "unit": "10⁻⁴ mol·L⁻¹"
+      },
+      "explanation": "[H₃O⁺] = 10^(−10,6) mol·L⁻¹, puis [OH⁻] = Kₑ/[H₃O⁺] = 10^(−3,4) ≈ 4,0·10⁻⁴ mol·L⁻¹, soit 4 × 10⁻⁴.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dispose de deux solutions de même concentration C = 10⁻² mol·L⁻¹ : (S₁), soude NaOH, de pH 12,0, et (S₂), ammoniac NH₃, de pH 10,6. En comparant [OH⁻] à C dans chaque solution, que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NH₃ est forte, car [H₃O⁺] ≈ 2,5·10⁻¹¹ mol·L⁻¹ y reste très inférieur à C",
+          "misconceptionTag": "phys.ff.base-jugee-par-h3o"
+        },
+        {
+          "id": "b",
+          "text": "NaOH est forte car [OH⁻] = C ; NH₃ est faible car [OH⁻] < C"
+        },
+        {
+          "id": "c",
+          "text": "NaOH est faible car son pH est grand ; NH₃ est forte car son pH est petit"
+        },
+        {
+          "id": "d",
+          "text": "les deux sont fortes, puisque les deux solutions ont un pH supérieur à 7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une base forte s'ionise totalement : [OH⁻] = C. C'est le cas de la soude. Dans (S₂), [OH⁻] est très inférieur à C : l'ammoniac est une base faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'ammoniac réagit avec l'eau : NH₃ + H₂O ⇄ NH₄⁺ + OH⁻. Quels sont les deux couples acide-base mis en jeu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NH₃/NH₄⁺ et OH⁻/H₂O"
+        },
+        {
+          "id": "b",
+          "text": "NH₄⁺/OH⁻ et H₂O/NH₃"
+        },
+        {
+          "id": "c",
+          "text": "NH₄⁺/NH₃ et H₃O⁺/H₂O"
+        },
+        {
+          "id": "d",
+          "text": "NH₄⁺/NH₃ et H₂O/OH⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans un couple acide/base, on écrit l'acide d'abord : NH₄⁺/NH₃ d'une part, H₂O/OH⁻ d'autre part (l'eau cède un proton à l'ammoniac).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution d'ammoniac NH₃ de concentration C = 10⁻² mol·L⁻¹ a un pH de 10,6 à 25 °C (Kₑ = 10⁻¹⁴). La constante d'acidité du couple NH₄⁺/NH₃ vérifie Kₐ = Kₑ(C − [OH⁻])/[OH⁻]². Calculer pKₐ, à 0,05 près.",
+      "answerKey": {
+        "value": 9.22,
+        "tolerance": 0.06
+      },
+      "explanation": "Kₐ = 10⁻¹⁴ × (10⁻² − 4,0·10⁻⁴)/(4,0·10⁻⁴)² = 9,6·10⁻¹⁷/1,6·10⁻⁷ = 6,0·10⁻¹⁰, soit pKₐ ≈ 9,22 (environ 9,2).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On dilue modérément une solution d'ammoniac (base faible) avec de l'eau distillée, à 25 °C. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "le pKₐ du couple NH₄⁺/NH₃ garde la même valeur"
+        },
+        {
+          "id": "b",
+          "text": "le pH de la solution augmente"
+        },
+        {
+          "id": "c",
+          "text": "le pH de la solution diminue et se rapproche de 7"
+        },
+        {
+          "id": "d",
+          "text": "le pKₐ du couple diminue avec la concentration"
+        },
+        {
+          "id": "e",
+          "text": "la solution devient celle d'une base forte"
+        }
+      ],
+      "explanation": "Le pKₐ ne dépend que du couple et de la température. Diluer diminue [OH⁻] : le pH d'une solution basique baisse vers 7. La force de la base, propriété du couple, ne change pas avec la concentration.",
+      "difficulty": 3,
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "prompt": "On dose 20 mL d'acide chlorhydrique de concentration C_A par la soude à 10⁻² mol·L⁻¹ ; l'équivalence est obtenue pour 10 mL de soude. Que valent C_A et le caractère du mélange à l'équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_A = 2,0·10⁻² mol·L⁻¹ et mélange neutre",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "b",
+          "text": "C_A = 5,0·10⁻³ mol·L⁻¹ et mélange neutre"
+        },
+        {
+          "id": "c",
+          "text": "C_A = 5,0·10⁻³ mol·L⁻¹ et mélange basique",
+          "misconceptionTag": "phys.dos.equivalence-ph-non-neutre"
+        },
+        {
+          "id": "d",
+          "text": "C_A = 2,0·10⁻² mol·L⁻¹ et mélange basique"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C_A·V_A = C_B·V_E donne C_A = 10⁻² × 10/20 = 5,0·10⁻³ mol·L⁻¹. HCl est fort et la soude forte : à l'équivalence, Na⁺ et Cl⁻ sont inertes, le mélange est neutre.",
+      "difficulty": 3
+    }
+  ]
+}
