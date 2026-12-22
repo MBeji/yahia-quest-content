@@ -1,0 +1,116 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Les géomètres du champ",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une pastille, dans le plan méridien magnétique, indique 2,1·10⁻⁵ T quand son axe est horizontal vers le nord magnétique, et 3,3·10⁻⁵ T quand son axe est vertical vers le bas. Quelle est l'inclinaison du lieu, en degrés, arrondie au dixième ?",
+      "answerKey": {
+        "value": 57.5,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "Les deux lectures sont Bh et Bv : tan Î = Bv / Bh = 3,3 / 2,1 = 1,571, donc Î = 57,5°. Le pôle nord plonge : l'inclinaison est positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solénoïde long est fait d'une seule couche de spires jointives d'un fil de diamètre d (isolant compris). Il est parcouru par un courant I. Quelle est la valeur du champ en son centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "μ₀ N I / d",
+          "misconceptionTag": "phys.mag.champ-solenoide-spires-totales"
+        },
+        {
+          "id": "b",
+          "text": "μ₀ I × d"
+        },
+        {
+          "id": "c",
+          "text": "μ₀ I / (π d)"
+        },
+        {
+          "id": "d",
+          "text": "μ₀ I / d"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les spires se touchent : N spires occupent la longueur L = N d, donc n = N / L = 1 / d et B = μ₀ I / d. Le résultat ne dépend ni de N ni de L. Garder N revient à confondre N et n ; multiplier par d inverse n ; π d confond l'épaisseur d'une spire avec une circonférence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec deux fils de même longueur totale, on bobine deux solénoïdes longs de même longueur L, parcourus par le même courant. Le diamètre du tube du second est double de celui du premier. Que vaut B₂ / B₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une spire consomme une longueur de fil π D. À longueur de fil égale, doubler D divise N par 2, donc n aussi : B₂ / B₁ = 1/2. Répondre 1 suppose que la longueur de fil fixe le champ ; 2 confond le diamètre avec le nombre de spires ; 1/4 fait intervenir la section du tube.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pastille tourne autour d'un point dans un plan contenant B⃗ (champ uniforme). À l'orientation θ = 0° elle indique +36 mT ; à θ = 90° elle indique −27 mT. Pour quel angle θ, compris entre 0° et 180°, indique-t-elle zéro ? Arrondis au dixième de degré.",
+      "answerKey": {
+        "value": 53.1,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "Les deux lectures sont les composantes Bx = 36 et By = −27 mT. À l'angle θ, Bm = Bx cos θ + By sin θ = 36 cos θ − 27 sin θ. Elle s'annule pour tan θ = 36 / 27, soit θ = 53,1°.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'axe horizontal d'un solénoïde est orienté de sorte que B⃗s fait un angle β avec B⃗h. Au centre, de quel angle φ par rapport à B⃗h l'aiguille sur pivot vertical tourne-t-elle ? (Bs et Bh désignent les valeurs.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan φ = Bs sin β / Bh"
+        },
+        {
+          "id": "b",
+          "text": "tan φ = Bs cos β / (Bh + Bs sin β)"
+        },
+        {
+          "id": "c",
+          "text": "tan φ = Bs sin β / (Bh + Bs cos β)"
+        },
+        {
+          "id": "d",
+          "text": "tan φ = Bs / Bh"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On projette sur B⃗h et sur sa perpendiculaire : la composante totale selon B⃗h vaut Bh + Bs cos β et la composante perpendiculaire Bs sin β, d'où tan φ = Bs sin β / (Bh + Bs cos β). Pour β = 90° on retrouve tan φ = Bs / Bh ; cette dernière formule seule oublie β, et Bs sin β / Bh oublie la composante selon B⃗h.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux solénoïdes horizontaux sont croisés, et une aiguille sur pivot vertical est à leur centre commun. Le premier crée un champ vers l'est de valeur √3 Bh ; le second, un champ vers le sud magnétique de valeur 2 Bh. La Terre ajoute Bh vers le nord magnétique. De quel angle, en degrés, l'aiguille tourne-t-elle quand on ferme les deux circuits (elle indiquait d'abord le nord magnétique) ?",
+      "answerKey": {
+        "value": 120,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Vers le nord : Bh − 2 Bh = −Bh. Vers l'est : √3 Bh. Le champ total pointe à l'est et au sud, avec un écart à l'axe nord-sud tel que tan = √3, soit 60° compté depuis le sud. Depuis le nord, l'aiguille a donc tourné de 180° − 60° = 120°.",
+      "difficulty": 3
+    }
+  ]
+}

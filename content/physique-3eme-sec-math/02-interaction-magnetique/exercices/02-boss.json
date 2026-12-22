@@ -1,0 +1,139 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le carrefour des vecteurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Deux fils parallèles sont parcourus par des courants de même intensité sortant de la page ; M est à égale distance des deux. Seul, chaque fil crée en M un champ de valeur B₁. On inverse le courant du fil 2. Quel est alors le champ total en M ?\n<svg viewBox=\"0 0 320 115\"><title>Coupe de deux fils parallèles perpendiculaires à la page, courants sortants, et point M à égale distance des deux</title><circle cx=\"80\" cy=\"70\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"70\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"70\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"70\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"70\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"160\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"80\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fil 1</text><text x=\"240\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">fil 2</text><line x1=\"80\" y1=\"70\" x2=\"240\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nul : les deux champs se compensent"
+        },
+        {
+          "id": "b",
+          "text": "Vers le bas de la page, de valeur 2B₁",
+          "misconceptionTag": "phys.mag.sens-champ-courant-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut de la page, de valeur 2B₁"
+        },
+        {
+          "id": "d",
+          "text": "Vers la droite de la page, de valeur 2B₁",
+          "misconceptionTag": "phys.mag.champ-non-tangent"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au point M, à droite du fil 1 dont le courant sort, B⃗ tourne dans le sens contraire des aiguilles d'une montre : il est vers le haut. Le fil 2 a désormais un courant entrant et M est à sa gauche : son champ est aussi vers le haut. La somme vaut 2B₁. La compensation avait lieu avant l'inversion ; un champ vers la droite serait radial.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Au centre d'un solénoïde horizontal, une aiguille sur pivot vertical est d'abord au repos suivant B⃗h. On ferme le circuit. Dans quelles situations l'aiguille ne bouge-t-elle pas ? (B⃗s est le champ du solénoïde.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "B⃗s a le sens de B⃗h, avec ‖B⃗s‖ = 3·10⁻⁵ T et ‖B⃗h‖ = 2·10⁻⁵ T"
+        },
+        {
+          "id": "b",
+          "text": "B⃗s est opposé à B⃗h, avec ‖B⃗s‖ = 1·10⁻⁵ T et ‖B⃗h‖ = 2·10⁻⁵ T"
+        },
+        {
+          "id": "c",
+          "text": "B⃗s est opposé à B⃗h, avec ‖B⃗s‖ = 3·10⁻⁵ T et ‖B⃗h‖ = 2·10⁻⁵ T"
+        },
+        {
+          "id": "d",
+          "text": "B⃗s est perpendiculaire à B⃗h, avec ‖B⃗s‖ = 1·10⁻⁵ T et ‖B⃗h‖ = 2·10⁻⁵ T"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "L'aiguille suit B⃗s + B⃗h. De même sens que B⃗h, ou opposé mais plus petit, B⃗s laisse la somme dirigée comme B⃗h : l'aiguille reste. Opposé et plus grand, il renverse la somme et l'aiguille fait demi-tour. Perpendiculaire, il incline la somme et l'aiguille dévie.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "En un point se superposent deux champs de valeurs B₁ = 3,0 mT et B₂ = 5,0 mT. Le teslamètre indique pour le champ total une valeur de 7,0 mT. Quel angle, en degrés, les vecteurs B⃗1 et B⃗2 font-ils entre eux ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "‖B⃗1 + B⃗2‖² = B₁² + B₂² + 2 B₁ B₂ cos θ, soit 49 = 9 + 25 + 30 cos θ. Donc cos θ = 0,50 et θ = 60°.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un champ uniforme, les deux pastilles d'une sonde, dont les axes sont dans un plan contenant B⃗, indiquent 32 mT pour l'axiale et 24 mT pour la tangentielle. Que valent ‖B⃗‖ et l'angle entre la tige et B⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "‖B⃗‖ = 40 mT et angle de 36,9°"
+        },
+        {
+          "id": "b",
+          "text": "‖B⃗‖ = 40 mT et angle de 53,1°"
+        },
+        {
+          "id": "c",
+          "text": "‖B⃗‖ = 56 mT et angle de 55,2°",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        },
+        {
+          "id": "d",
+          "text": "‖B⃗‖ = 32 mT et angle de 0,0°",
+          "misconceptionTag": "phys.mag.lecture-pastille-prise-pour-b"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux lectures sont des composantes perpendiculaires : ‖B⃗‖ = √(32² + 24²) = 40 mT. L'axiale lit ‖B⃗‖ cos α, donc cos α = 32 / 40 et α = 36,9° ✓. 53,1° intervertit les deux pastilles, 56 mT additionne les lectures, et 32 mT prend la seule lecture axiale pour le champ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'axe d'un solénoïde est perpendiculaire au méridien magnétique. Avec un courant I, l'aiguille placée au centre dévie de 25°. De quel angle dévie-t-elle avec un courant 2I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13,1°"
+        },
+        {
+          "id": "b",
+          "text": "43,0°"
+        },
+        {
+          "id": "c",
+          "text": "50,0°",
+          "misconceptionTag": "phys.mag.deviation-proportionnelle-au-courant"
+        },
+        {
+          "id": "d",
+          "text": "61,8°"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "tan α = ‖B⃗s‖ / ‖B⃗h‖ et ‖B⃗s‖ est proportionnel à I : tan α₂ = 2 × tan 25° = 0,933, donc α₂ = 43,0°. Doubler l'angle (50,0°) suppose α proportionnel à I ; 61,8° multiplie la tangente par 4 ; 13,1° la divise par 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux solénoïdes de même axe, perpendiculaire au méridien magnétique, sont en série. Le premier a n₁ = 600 spires par mètre, le second n₂. Courants de même sens : l'aiguille au centre dévie de 60°. Courants de sens contraires dans le second, même intensité : elle dévie de 30°, du même côté. Que vaut n₂, en spires par mètre ?",
+      "answerKey": {
+        "value": 300,
+        "tolerance": 3,
+        "unit": "spires/m"
+      },
+      "explanation": "Les deux champs sont colinéaires : tan 60° = μ₀ (n₁ + n₂) I / Bh et tan 30° = μ₀ (n₁ − n₂) I / Bh, avec n₁ > n₂ puisque la déviation garde son côté. Le rapport vaut 3 : 600 + n₂ = 3 (600 − n₂), d'où n₂ = 300 spires par mètre.",
+      "difficulty": 3
+    }
+  ]
+}
