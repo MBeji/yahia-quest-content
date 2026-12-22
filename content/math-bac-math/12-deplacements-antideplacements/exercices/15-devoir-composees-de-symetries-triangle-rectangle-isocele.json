@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : composées de symétries orthogonales et de déplacements dans un triangle rectangle isocèle",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : composées de symétries orthogonales et de déplacements dans un triangle rectangle isocèle",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -11,7 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "la rotation de centre I et d'angle π/2"
+          "text": "la rotation de centre I et d'angle +π/2"
         },
         {
           "id": "b",
@@ -23,11 +23,11 @@
         },
         {
           "id": "d",
-          "text": "la rotation de centre A et d'angle −π/2"
+          "text": "la rotation de centre A et d'angle +π/2"
         }
       ],
       "correctOption": "c",
-      "explanation": "AB = CA = 2 ≠ 0, donc ce déplacement existe et il est unique. Son angle se lit entre un vecteur et son image : (AB⃗, CA⃗), avec AB⃗ = (2 ; 0) et CA⃗ = (0 ; −2), soit un quart de tour indirect, −π/2. Comme −π/2 ≢ 0 [2π], f est une rotation d'angle −π/2. Son centre Ω vérifie ΩA = ΩC et ΩB = ΩA : il est sur la médiatrice de [AC], d'équation y = 1, et sur celle de [AB], d'équation x = 1, donc Ω = I(1 ; 1). Contrôle : la rotation de centre I et d'angle −π/2 envoie (x ; y) sur (y ; 2 − x), donc A(0 ; 0) sur (0 ; 2) = C et B(2 ; 0) sur (0 ; 0) = A ✓. Piège classique : lire l'angle dans le sens direct ; la rotation de centre I et d'angle +π/2 envoie A sur B, pas sur C. Autres erreurs : centrer la rotation au sommet de l'angle droit, alors que A n'est pas fixe ; se contenter de f(A) = C, que vérifie aussi la translation de vecteur AC⃗, mais celle-ci envoie B sur (2 ; 2).",
+      "explanation": "AB = CA = 2 ≠ 0, donc ce déplacement existe et il est unique. Son angle se lit entre un vecteur et son image : (AB⃗, CA⃗), avec AB⃗ = (2 ; 0) et CA⃗ = (0 ; −2), soit un quart de tour indirect, −π/2. Comme −π/2 ≢ 0 [2π], f est une rotation d'angle −π/2. Son centre Ω vérifie ΩA = ΩC et ΩB = ΩA : il est sur la médiatrice de [AC], d'équation y = 1, et sur celle de [AB], d'équation x = 1, donc Ω = I(1 ; 1). Contrôle : la rotation de centre I et d'angle −π/2 envoie (x ; y) sur (y ; 2 − x), donc A(0 ; 0) sur (0 ; 2) = C et B(2 ; 0) sur (0 ; 0) = A ✓. Piège classique : lire l'angle dans le sens direct ; la rotation de centre I et d'angle +π/2 envoie A sur B, pas sur C. Autres erreurs : prendre la rotation de centre A et d'angle +π/2, c'est-à-dire lire l'angle (AB⃗, AC⃗) du triangle en A au lieu de l'angle (AB⃗, CA⃗) entre un vecteur et son image, et centrer la rotation au sommet de l'angle droit, alors que A n'est pas fixe puisque f(A) = C ; se contenter de f(A) = C, que vérifie aussi la translation de vecteur AC⃗, mais celle-ci envoie B sur (2 ; 2).",
       "difficulty": 2
     },
     {
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "h est la composée de trois symétries orthogonales : c'est un antidéplacement, donc ni une rotation ni une translation. Reste à savoir s'il a un point fixe. S_(AC) envoie (x ; y) sur (−x ; y), S_(AB) envoie ce point sur (−x ; −y), puis S_(BC), d'axe x + y = 2, sur (2 + y ; 2 + x). Un point fixe vérifierait x = 2 + y et y = 2 + x, d'où x = x + 4 : impossible. h n'a aucun point fixe, c'est donc une symétrie glissante ✓. Piège classique : croire que A, commun à (AB) et (AC), reste fixe ; S_(AB)∘S_(AC) fixe bien A, mais S_(BC) l'envoie ensuite en (2 ; 2), donc h n'est pas une symétrie orthogonale. Autre erreur : compter trois symétries et répondre par un déplacement (rotation ou translation), alors qu'un nombre impair de symétries renverse l'orientation.",
+      "explanation": "h est la composée de trois symétries orthogonales : c'est un antidéplacement, donc ni une rotation ni une translation. Reste à savoir s'il a un point fixe. Les axes (AB) et (AC) sont perpendiculaires en A, donc S_(AB)∘S_(AC) est la symétrie centrale S_A, et h = S_(BC)∘S_A. Si h(M) = M, alors S_A(M) = S_(BC)(M) ; notons P ce point. A est le milieu de [MP], et (BC) est la médiatrice de [MP] (ou contient M si P = M, auquel cas M = A) : dans les deux cas A serait sur (BC), ce qui est faux. h n'a aucun point fixe, c'est donc une symétrie glissante ✓. Piège classique : croire que A, commun à (AB) et (AC), reste fixe ; S_(AB)∘S_(AC) fixe bien A, mais S_(BC) le déplace ensuite, puisque A n'est pas sur (BC), donc h n'est pas une symétrie orthogonale. Autre erreur : compter trois symétries et répondre par un déplacement (rotation ou translation), alors qu'un nombre impair de symétries renverse l'orientation.",
       "difficulty": 3
     },
     {

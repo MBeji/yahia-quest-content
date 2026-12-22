@@ -15,19 +15,19 @@
         },
         {
           "id": "b",
-          "text": "les suites É R R et R R R"
+          "text": "la seule suite R R É"
         },
         {
           "id": "c",
-          "text": "la seule suite R É R"
+          "text": "les suites R É R et R R R"
         },
         {
           "id": "d",
-          "text": "les suites R É R et É R R"
+          "text": "la seule suite R R R"
         }
       ],
       "correctOption": "a",
-      "explanation": "Elle s'arrête au troisième lancer si les lancers 2 et 3 sont réussis et si elle ne s'est pas arrêtée avant, c'est-à-dire si les lancers 1 et 2 ne sont pas tous deux réussis : le premier lancer est donc un échec, et seule la suite É R R convient ✓. Le piège classique est de ne regarder que les deux derniers lancers : avec R R R, elle s'est déjà arrêtée au deuxième lancer et ne lance jamais le troisième. R É R contient deux réussites, mais elles ne sont pas consécutives.",
+      "explanation": "Elle s'arrête au troisième lancer si les lancers 2 et 3 sont réussis et si elle ne s'est pas arrêtée avant, c'est-à-dire si les lancers 1 et 2 ne sont pas tous deux réussis : le premier lancer est donc un échec, et seule la suite É R R convient ✓. Le piège classique est de ne regarder que les deux derniers lancers : avec R R R, elle s'est déjà arrêtée au deuxième lancer et ne lance jamais le troisième. R É R contient deux réussites, mais elles ne sont pas consécutives, et il n'est pas nécessaire de réussir trois lancers : R R R n'atteint même jamais le troisième lancer. Quant à R R É, les deux réussites consécutives tombent aux lancers 1 et 2 : elle s'arrête au deuxième lancer, et le troisième n'a pas lieu.",
       "difficulty": 2
     },
     {
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "géométrique de raison −1/3, de premier terme v₁ = 4/9"
+          "text": "géométrique de raison 1/3, de premier terme v₁ = 8/27"
         }
       ],
       "correctOption": "a",
-      "explanation": "vₙ₊₁ = aₙ₊₂ + (1/3)aₙ₊₁ = (1/3)aₙ₊₁ + (2/9)aₙ + (1/3)aₙ₊₁ = (2/3)aₙ₊₁ + (2/9)aₙ = (2/3)(aₙ₊₁ + (1/3)aₙ) = (2/3)vₙ ✓. La suite (vₙ) est donc géométrique de raison 2/3, et v₁ = a₂ + (1/3)a₁ = 4/9 + 0 = 4/9 ✓. Le piège classique est de lire la raison sur la relation de départ (le coefficient 1/3 de aₙ₊₁) au lieu de factoriser, ou de décaler l'indice du premier terme (a₃ + (1/3)a₂ = 8/27 est v₂). La raison −1/3 est celle d'une autre combinaison des termes.",
+      "explanation": "vₙ₊₁ = aₙ₊₂ + (1/3)aₙ₊₁ = (1/3)aₙ₊₁ + (2/9)aₙ + (1/3)aₙ₊₁ = (2/3)aₙ₊₁ + (2/9)aₙ = (2/3)(aₙ₊₁ + (1/3)aₙ) = (2/3)vₙ ✓. La suite (vₙ) est donc géométrique de raison 2/3, et v₁ = a₂ + (1/3)a₁ = 4/9 + 0 = 4/9 ✓. Le piège classique est de lire la raison sur la relation de départ (le coefficient 1/3 de aₙ₊₁) au lieu de factoriser, ou de décaler l'indice du premier terme (a₃ + (1/3)a₂ = 8/27 est v₂).",
       "difficulty": 3
     },
     {
@@ -135,19 +135,19 @@
         },
         {
           "id": "b",
-          "text": "aₙ = (4/9)[(2/3)^(n−1) + (−1/3)^(n−1)]"
+          "text": "aₙ = (4/9)[(2/3)ⁿ + (−1/3)ⁿ]"
         },
         {
           "id": "c",
-          "text": "aₙ = (4/3)[(2/3)^(n−1) − (−1/3)^(n−1)]"
+          "text": "aₙ = (4/3)[(2/3)ⁿ − (−1/3)ⁿ]"
         },
         {
           "id": "d",
-          "text": "aₙ = (4/9)[(2/3)ⁿ − (−1/3)ⁿ]"
+          "text": "aₙ = (4/3)[(2/3)^(n−1) + (−1/3)^(n−1)]"
         }
       ],
       "correctOption": "a",
-      "explanation": "On soustrait membre à membre : (aₙ₊₁ + (1/3)aₙ) − (aₙ₊₁ − (2/3)aₙ) = (1/3 + 2/3)aₙ = aₙ. Donc aₙ = (4/9)[(2/3)^(n−1) − (−1/3)^(n−1)] ✓. Contrôle : n = 1 donne (4/9)(1 − 1) = 0 = a₁ ✓ et n = 2 donne (4/9)(2/3 + 1/3) = 4/9 = a₂ ✓. Le piège classique est d'additionner les deux relations (aₙ₊₁ ne s'élimine pas), de ne garder que le coefficient 1/3 de aₙ (on trouve un facteur 4/3, et un a₂ supérieur à 1), ou de décaler les exposants (on obtiendrait a₁ = 4/9, alors que a₁ = 0).",
+      "explanation": "On soustrait membre à membre : (aₙ₊₁ + (1/3)aₙ) − (aₙ₊₁ − (2/3)aₙ) = (1/3 + 2/3)aₙ = aₙ. Donc aₙ = (4/9)[(2/3)^(n−1) − (−1/3)^(n−1)] ✓. Contrôle : n = 1 donne (4/9)(1 − 1) = 0 = a₁ ✓ et n = 2 donne (4/9)(2/3 + 1/3) = 4/9 = a₂ ✓. Le piège classique combine trois erreurs : additionner les seconds membres au lieu de les soustraire (signe + entre les deux puissances), ne garder que le coefficient 1/3 de aₙ (facteur 4/3 au lieu de 4/9), ou décaler les exposants en n au lieu de n − 1. Chacune des trois autres expressions en commet deux, et le contrôle a₁ = 0 les écarte toutes : elles donnent a₁ = 4/27, 4/3 et 8/3.",
       "difficulty": 3
     },
     {
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour n = 2k, aₙ = (4/9)[(2/3)^(2k−1) + (1/3)^(2k−1)], car (−1/3)^(2k−1) = −(1/3)^(2k−1). Chacune est une suite géométrique de raison (2/3)² = 4/9 ou (1/3)² = 1/9, de premiers termes 2/3 et 1/3 : les sommes tendent vers (2/3)/(1 − 4/9) = 6/5 et (1/3)/(1 − 1/9) = 3/8. La limite vaut (4/9)(6/5 + 3/8) = (4/9)(63/40) = 7/10 ✓. Le piège classique est de se tromper de signe sur (−1/3)^(2k−1), dont l'exposant est impair (on trouve (4/9)(6/5 − 3/8) = 11/30), ou de décaler les exposants en 2k au lieu de 2k − 1 (on trouve 3/10, la limite pour les rangs impairs). Répondre 1/2 suppose à tort que les rangs pairs et impairs se valent.",
+      "explanation": "Pour n = 2k, aₙ = (4/9)[(2/3)^(2k−1) + (1/3)^(2k−1)], car (−1/3)^(2k−1) = −(1/3)^(2k−1). Chacune est une suite géométrique de raison (2/3)² = 4/9 ou (1/3)² = 1/9, de premiers termes 2/3 et 1/3 : les sommes tendent vers (2/3)/(1 − 4/9) = 6/5 et (1/3)/(1 − 1/9) = 3/8. La limite vaut (4/9)(6/5 + 3/8) = (4/9)(63/40) = 7/10 ✓. Le piège classique est de se tromper de signe sur (−1/3)^(2k−1), dont l'exposant est impair (on trouve (4/9)(6/5 − 3/8) = 11/30), ou de décaler les exposants en 2k au lieu de 2k − 1 (on trouve 3/10). Répondre 1/2 suppose à tort que les rangs pairs et impairs se valent.",
       "difficulty": 3
     }
   ]

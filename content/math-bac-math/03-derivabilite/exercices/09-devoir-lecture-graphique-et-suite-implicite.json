@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : lecture d'une courbe, fonction de dérivée donnée et suite définie par une équation",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : variations tirées du signe de la dérivée, racine encadrée et suite définie par une équation",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. Quelle est la plus petite valeur prise par F lorsque x parcourt [0 ; +∞[ ?",
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On admet que F(x) = x⁴/4 + 3x²/2 − 4x. Quelle est la plus petite valeur prise par F lorsque x parcourt [0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La fonction x ↦ x⁴/4 + 3x²/2 − 4x a pour dérivée x³ + 3x − 4 = f(x) et vaut 0 en 0 : c'est F. Comme f est négative sur [0 ; 1[ et positive sur ]1 ; +∞[, F atteint son minimum en 1 : F(1) = 1/4 + 3/2 − 4 = −9/4 ✓. Piège classique : donner le minimum de f, f(0) = −4, au lieu de celui de F ; ou se tromper en cherchant F (x⁴/4 + 3x² − 4x donne −3/4 en 1, x⁴ + 3x² − 4x donne 0) — dériver la fonction trouvée permet de la contrôler.",
+      "explanation": "On vérifie que F(x) = x⁴/4 + 3x²/2 − 4x convient : F′(x) = x³ + 3x − 4 = f(x) et F(0) = 0. Comme f est négative sur [0 ; 1[ et positive sur ]1 ; +∞[, F décroît puis croît : son minimum est atteint en 1 et vaut F(1) = 1/4 + 3/2 − 4 = −9/4 ✓. Piège classique : donner le minimum de f, f(0) = −4, au lieu de celui de F ; oublier de diviser 3 × 1² par 2 en évaluant (on trouve 1/4 + 3 − 4 = −3/4) ; ou prendre la valeur à la borne, F(0) = 0, pour le minimum.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On admet que l'équation F(x) = 0 admet une unique solution α dans ]0 ; +∞[. Quel encadrement de α est exact ?",
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On admet que F(x) = x⁴/4 + 3x²/2 − 4x. On admet que l'équation F(x) = 0 admet une unique solution α dans ]0 ; +∞[. Quel encadrement de α est exact ?",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. Pour un entier n ≥ 1, combien de solutions l'équation F(x) = −9/4 + 1/n admet-elle dans [0 ; +∞[ ?",
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On admet que F(x) = x⁴/4 + 3x²/2 − 4x et que F atteint son minimum −9/4 en 1. Pour un entier n ≥ 1, combien de solutions l'équation F(x) = −9/4 + 1/n admet-elle dans [0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On note α l'unique solution de F(x) = 0 dans ]0 ; +∞[ et, pour n ≥ 1, uₙ l'unique solution dans [1 ; +∞[ de F(x) = −9/4 + 1/n. Où se situe uₙ ?",
+      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On admet que F(x) = x⁴/4 + 3x²/2 − 4x et que F atteint son minimum −9/4 en 1. On note α l'unique solution de F(x) = 0 dans ]0 ; +∞[ et, pour n ≥ 1, uₙ l'unique solution dans [1 ; +∞[ de F(x) = −9/4 + 1/n. Où se situe uₙ ?",
       "options": [
         {
           "id": "a",
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = x³ + 3x − 4 sur [0 ; +∞[ (f est continue, strictement croissante et nulle en 1) et F la fonction dérivable sur [0 ; +∞[ telle que F′ = f et F(0) = 0. On note α l'unique solution de F(x) = 0 dans ]0 ; +∞[ et, pour n ≥ 1, uₙ l'unique solution dans [1 ; +∞[ de l'équation F(x) = −9/4 + 1/n. On admet que (uₙ) converge vers un réel ℓ. Que vaut ℓ ?",
+      "prompt": "On admet que F(x) = x⁴/4 + 3x²/2 − 4x, minimale en 1 où elle vaut −9/4, et que pour tout entier n ≥ 1 l'équation F(x) = −9/4 + 1/n possède une seule racine uₙ supérieure ou égale à 1. On note α la racine non nulle de F. Sachant que la suite (uₙ) a une limite finie ℓ, que vaut ℓ ?",
       "options": [
         {
           "id": "a",

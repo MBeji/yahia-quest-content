@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "t est dérivable sur I, de dérivée t′(x) = 1 + tan²x > 0 : elle est continue et strictement croissante, donc bijective de I sur t(I). Aux bornes, tan x tend vers −∞ quand x → −π/2⁺ et vers +∞ quand x → π/2⁻, donc t(I) = ]−∞ ; +∞[ = ℝ ✓. Piège classique : confondre l'intervalle de départ ]−π/2 ; π/2[ avec l'intervalle image, ou prêter à la tangente les valeurs bornées du sinus et du cosinus (]−1 ; 1[).",
+      "explanation": "t est dérivable sur I, de dérivée t′(x) = 1 + tan²x > 0 : elle est continue et strictement croissante, donc bijective de I sur t(I). Aux bornes, tan x tend vers −∞ quand x → −π/2⁺ et vers +∞ quand x → π/2⁻, donc t(I) = ]−∞ ; +∞[ = ℝ ✓. Piège classique : ne garder que les valeurs positives (]0 ; +∞[), comme si tan x était positif sur tout I, alors qu'il est négatif sur ]−π/2 ; 0[ ; confondre l'intervalle de départ ]−π/2 ; π/2[ avec l'intervalle image, ou prêter à la tangente les valeurs bornées du sinus et du cosinus (]−1 ; 1[).",
       "difficulty": 2
     },
     {
@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "h(x) = x/(1 + x²)"
+          "text": "h(x) = x/(1 − x²)"
         },
         {
           "id": "c",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Posons θ = φ(x) ∈ ]−π/2 ; π/2[, de sorte que tan θ = x et cos θ > 0. Alors sin(2θ) = 2 sin θ cos θ = 2 tan θ cos²θ, et cos²θ = 1/(1 + tan²θ). D'où h(x) = 2x/(1 + x²) ✓ : c'est l'expression du sinus d'un angle à l'aide de la tangente de sa moitié. Vérification en x = 1 : φ(1) = π/4 et sin(π/2) = 1 = 2/(1 + 1) ✓. Piège classique : perdre le facteur 2, ou confondre avec l'expression de tan(2θ), 2x/(1 − x²), ou de cos(2θ), (1 − x²)/(1 + x²).",
+      "explanation": "Posons θ = φ(x) ∈ ]−π/2 ; π/2[, de sorte que tan θ = x et cos θ > 0. Alors sin(2θ) = 2 sin θ cos θ = 2 tan θ cos²θ, et cos²θ = 1/(1 + tan²θ). D'où h(x) = 2x/(1 + x²) ✓ : c'est l'expression du sinus d'un angle à l'aide de la tangente de sa moitié. Vérification en x = 1 : φ(1) = π/4 et sin(π/2) = 1 = 2/(1 + 1) ✓. Piège classique : perdre le facteur 2 en prenant de plus le dénominateur 1 − x² (on écrit x/(1 − x²)), ou confondre avec l'expression de tan(2θ), 2x/(1 − x²), ou de cos(2θ), (1 − x²)/(1 + x²).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit h la fonction définie sur ℝ par h(x) = 2x/(1 + x²). Quel est le sens de variation de h sur [−1 ; 1], et quelle est l'image h([−1 ; 1]) ?",
+      "prompt": "On pose h(x) = 2x/(1 + x²) pour tout réel x. Quel est le sens de variation de h sur [−1 ; 1], et quelle est l'image h([−1 ; 1]) ?",
       "options": [
         {
           "id": "a",
@@ -91,7 +91,7 @@
         },
         {
           "id": "c",
-          "text": "h est strictement croissante sur [−1 ; 1], et h([−1 ; 1]) = [−1/2 ; 1/2]"
+          "text": "h est strictement décroissante sur [−1 ; 1], et h([−1 ; 1]) = ]−1 ; 1["
         },
         {
           "id": "d",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "h′(x) = (2(1 + x²) − 2x × 2x)/(1 + x²)² = 2(1 − x²)/(1 + x²)². Sur ]−1 ; 1[, 1 − x² > 0, donc h′ > 0 ; h′ ne s'annule qu'en −1 et en 1, extrémités de l'intervalle : h est strictement croissante sur [−1 ; 1]. Comme h est continue, h([−1 ; 1]) = [h(−1) ; h(1)] = [−1 ; 1] ✓, bornes atteintes. Piège classique : lire le signe de 1 − x² à l'envers, oublier le facteur 2 (bornes ±1/2), ou ouvrir l'intervalle alors que −1 et 1 sont des images.",
+      "explanation": "h′(x) = (2(1 + x²) − 2x × 2x)/(1 + x²)² = 2(1 − x²)/(1 + x²)². Sur ]−1 ; 1[, 1 − x² > 0, donc h′ > 0 ; h′ ne s'annule qu'en −1 et en 1, extrémités de l'intervalle : h est strictement croissante sur [−1 ; 1]. Comme h est continue, h([−1 ; 1]) = [h(−1) ; h(1)] = [−1 ; 1] ✓, bornes atteintes. Piège classique : lire le signe de 1 − x² à l'envers (h serait décroissante), ouvrir l'intervalle alors que −1 et 1 sont des images (h(−1) = −1 et h(1) = 1), ou commettre les deux erreurs à la fois.",
       "difficulty": 2
     },
     {

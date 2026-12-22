@@ -1,5 +1,5 @@
 {
-  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Similitude directe donnée par deux points, composée indirecte, centre et axe",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : Similitude directe donnée par deux points, composée indirecte, centre et axe",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -47,11 +47,35 @@
         },
         {
           "id": "d",
-          "text": "z′ = (i/2)z − 3 + 4i"
+          "text": "z′ = 2iz − 3 + 2i"
         }
       ],
       "correctOption": "b",
-      "explanation": "s s'écrit z′ = az + b. De s(O) = A on tire b = −3 + 4i, puis de s(U) = C : a + b = −3 + 2i, donc a = −2i. L'écriture est z′ = −2iz − 3 + 4i ✓. Contrôle : s(1) = −2i − 3 + 4i = −3 + 2i ✓. Pièges : 2i inverse le sens de l'angle ; prendre b = z_C confond l'image de O avec celle de U ; i/2 vient du quotient renversé.",
+      "explanation": "s s'écrit z′ = az + b. De s(O) = A on tire b = −3 + 4i, puis de s(U) = C : a + b = −3 + 2i, donc a = −2i. L'écriture est z′ = −2iz − 3 + 4i ✓. Contrôle : s(1) = −2i − 3 + 4i = −3 + 2i ✓. Pièges : 2i inverse le sens de l'angle ; prendre b = z_C confond l'image de O avec celle de U ; 2iz − 3 + 2i cumule les deux erreurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗) du plan complexe, s est la similitude directe d'écriture z′ = −2iz − 3 + 4i, D est la droite d'équation y = −x et σ = s∘S_D, où S_D est la symétrie orthogonale d'axe D. Quelle est l'affixe de l'image par σ du point P d'affixe −1 + 2i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 + 6i"
+        },
+        {
+          "id": "b",
+          "text": "−1 + 2i"
+        },
+        {
+          "id": "c",
+          "text": "−6 − i"
+        },
+        {
+          "id": "d",
+          "text": "−1 + 8i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On applique d'abord S_D, puis s. La symétrie d'axe y = −x envoie (−1 ; 2) sur (−2 ; 1), donc S_D(P) a pour affixe −2 + i ; puis s(−2 + i) = −2i(−2 + i) − 3 + 4i = 4i + 2 − 3 + 4i = −1 + 8i ✓. Contrôle : la distance de P à son image vaut |−1 + 8i − (−1 + 2i)| = 6, non nulle, donc P n'est pas fixe. Pièges : croire P invariant, alors que σ, similitude indirecte de rapport 2, n'a qu'un point fixe, son centre ; oublier S_D et calculer s(P) = 1 + 6i ; composer dans l'autre ordre, S_D(s(P)), donne −6 − i.",
       "difficulty": 2
     },
     {
@@ -79,99 +103,75 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). s est la similitude directe d'écriture z′ = −2iz − 3 + 4i et D est la droite d'équation y = 2. On pose σ = s∘S_D, où S_D est la symétrie orthogonale d'axe D. Quelle est l'écriture complexe de σ ?",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). s est la similitude directe d'écriture z′ = −2iz − 3 + 4i et D est la droite d'équation y = −x. On pose σ = s∘S_D, où S_D est la symétrie orthogonale d'axe D. Quelle est l'écriture complexe de σ ?",
       "options": [
         {
           "id": "a",
-          "text": "z′ = −2iz̄ − 3 + 4i"
+          "text": "z′ = 2z̄ − 3 + 4i"
         },
         {
           "id": "b",
-          "text": "z′ = 2iz̄ − 3"
+          "text": "z′ = 2z̄ − 4 + 3i"
         },
         {
           "id": "c",
-          "text": "z′ = −2iz + 5 + 4i"
+          "text": "z′ = −2z̄ + 4 − 3i"
         },
         {
           "id": "d",
-          "text": "z′ = −2iz̄ + 5 + 4i"
+          "text": "z′ = −2z̄ − 3 + 4i"
         }
       ],
       "correctOption": "d",
-      "explanation": "La symétrie d'axe y = 2 envoie le point (x ; y) sur (x ; 4 − y), donc S_D s'écrit z′ = z̄ + 4i. Alors σ(z) = −2i(z̄ + 4i) − 3 + 4i = −2iz̄ + 8 − 3 + 4i = −2iz̄ + 5 + 4i ✓. Contrôle : S_D(0) = 4i, puis s(4i) = −2i × 4i − 3 + 4i = 5 + 4i ✓. Pièges : prendre S_D(z) = z̄, qui est la symétrie d'axe (O, u⃗), donne −2iz̄ − 3 + 4i ; composer dans l'autre ordre (S_D∘s) donne 2iz̄ − 3 ; oublier la barre ferait d'une composée qui contient une symétrie une similitude directe.",
+      "explanation": "La symétrie d'axe y = −x envoie le point (x ; y) sur (−y ; −x), donc S_D s'écrit z′ = −iz̄. Alors σ(z) = −2i(−iz̄) − 3 + 4i = 2i²z̄ − 3 + 4i = −2z̄ − 3 + 4i ✓. Contrôle sur z = 1 : S_D(1) = −i, puis s(−i) = −2i(−i) − 3 + 4i = −2 − 3 + 4i = −5 + 4i, et −2 × 1 − 3 + 4i = −5 + 4i ✓. Pièges : prendre S_D(z) = iz̄, qui est la symétrie d'axe y = x, donne 2z̄ − 3 + 4i ; composer dans l'autre ordre, S_D∘s, donne −i·conj(−2iz − 3 + 4i) = 2z̄ − 4 + 3i ; −2z̄ + 4 − 3i cumule les deux erreurs.",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). σ est la similitude indirecte d'écriture z′ = −2iz̄ + 5 + 4i. Quel est son centre ?",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). σ est la similitude indirecte d'écriture z′ = −2z̄ − 3 + 4i. Quel est son centre ?",
       "options": [
         {
           "id": "a",
-          "text": "3 + 6i"
+          "text": "3 + 12i"
         },
         {
           "id": "b",
-          "text": "1 + 2i"
+          "text": "−1 − 4i"
         },
         {
           "id": "c",
-          "text": "−1 − 2i"
+          "text": "1 + 4i"
         },
         {
           "id": "d",
-          "text": "(−13 + 6i)/3"
+          "text": "−3 − 12i"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec a = −2i et b = 5 + 4i, le centre a pour affixe (a·b̄ + b)/(1 − |a|²) = (−2i(5 − 4i) + 5 + 4i)/(1 − 4) = (−10i − 8 + 5 + 4i)/(−3) = (−3 − 6i)/(−3) = 1 + 2i ✓. Contrôle : −2i·conj(1 + 2i) + 5 + 4i = −2i(1 − 2i) + 5 + 4i = −2i − 4 + 5 + 4i = 1 + 2i ✓. Pièges : remplacer |a|² par |a| met −1 au dénominateur et donne 3 + 6i ; écrire |a|² − 1 au dénominateur change le signe (−1 − 2i) ; oublier de conjuguer b donne (−13 + 6i)/3.",
+      "explanation": "Avec a = −2 et b = −3 + 4i, le centre a pour affixe (a·b̄ + b)/(1 − |a|²) = (−2(−3 − 4i) − 3 + 4i)/(1 − 4) = (6 + 8i − 3 + 4i)/(−3) = (3 + 12i)/(−3) = −1 − 4i ✓. Contrôle : −2·conj(−1 − 4i) − 3 + 4i = −2(−1 + 4i) − 3 + 4i = 2 − 8i − 3 + 4i = −1 − 4i ✓. Pièges : écrire |a|² − 1 au dénominateur change le signe (1 + 4i) ; remplacer |a|² par |a| met −1 au dénominateur (−3 − 12i) ; 3 + 12i cumule les deux erreurs.",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). σ est la similitude indirecte d'écriture z′ = −2iz̄ + 5 + 4i, de centre Ω d'affixe 1 + 2i et de rapport 2. Quelle est une équation de son axe ?",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). σ est la similitude indirecte d'écriture z′ = −2z̄ − 3 + 4i, de centre Ω d'affixe −1 − 4i et de rapport 2. Quelle est une équation de son axe ?",
       "options": [
         {
           "id": "a",
-          "text": "x + y = 3"
+          "text": "y = −4"
         },
         {
           "id": "b",
-          "text": "y = 2"
+          "text": "y = −x"
         },
         {
           "id": "c",
-          "text": "x − y = −1"
+          "text": "x = −1"
         },
         {
           "id": "d",
-          "text": "x = 1"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "L'axe est l'ensemble des points M tels que ΩM′⃗ = 2ΩM⃗, où M′ = σ(M). On vérifie que σ(z) − (1 + 2i) = −2i·conj(z − (1 + 2i)) ; en posant z − (1 + 2i) = re^(iφ), la condition s'écrit −2i·re^(−iφ) = 2re^(iφ), soit e^(i(−π/2 − φ)) = e^(iφ), donc φ ≡ −π/4 [π]. L'axe est la droite passant par Ω dirigée par (1 ; −1) : y − 2 = −(x − 1), soit x + y = 3 ✓. Contrôle avec le point d'affixe 2 + i, sur cette droite : σ(2 + i) = −2i(2 − i) + 5 + 4i = 3, et 3 − (1 + 2i) = 2 − 2i = 2((2 + i) − (1 + 2i)) ✓. Pièges : y = 2 est l'axe de la symétrie qui a servi à construire σ ; x − y = −1 correspond à la direction +π/4 (erreur de signe sur l'angle) ; x = 1 est la perpendiculaire en Ω à la droite d'équation y = 2.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). σ est la similitude indirecte d'écriture z′ = −2iz̄ + 5 + 4i, de centre Ω d'affixe 1 + 2i, de rapport 2 et d'axe la droite Δ d'équation x + y = 3. Le point P d'affixe 3 appartient à Δ. Quelle est l'affixe de σ(P) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "2 + i"
-        },
-        {
-          "id": "b",
-          "text": "3"
-        },
-        {
-          "id": "c",
-          "text": "5 − 2i"
-        },
-        {
-          "id": "d",
-          "text": "−3 + 6i"
+          "text": "x + y = −5"
         }
       ],
       "correctOption": "c",
-      "explanation": "P est sur l'axe, donc ΩP′⃗ = 2ΩP⃗ avec P′ = σ(P) : z_P′ = 1 + 2i + 2(3 − 1 − 2i) = 1 + 2i + 4 − 4i = 5 − 2i ✓. Contrôle par l'écriture complexe : −2i × 3 + 5 + 4i = 5 − 2i ✓. Le piège visé est de croire qu'un point de l'axe est invariant, comme pour une symétrie orthogonale : seul le centre Ω est fixe, et les autres points de l'axe sont envoyés sur la même demi-droite issue de Ω, deux fois plus loin. Les deux autres options appliquent un mauvais rapport : −2 donne −3 + 6i, 1/2 donne 2 + i.",
+      "explanation": "L'axe est l'ensemble des points M tels que ΩM′⃗ = 2ΩM⃗, où M′ = σ(M). On vérifie que σ(z) − (−1 − 4i) = −2·conj(z − (−1 − 4i)) ; en posant w = z + 1 + 4i, la condition −2w̄ = 2w s'écrit w̄ = −w : w est imaginaire pur, donc Re(z) = −1. L'axe est la droite d'équation x = −1 ✓, qui passe bien par Ω. Contrôle avec le point d'affixe −1 + i : σ(−1 + i) = −2(−1 − i) − 3 + 4i = −1 + 6i, et (−1 + 6i) − (−1 − 4i) = 10i = 2((−1 + i) − (−1 − 4i)) ✓. Pièges : y = −x est l'axe de la symétrie qui a servi à construire σ ; x + y = −5 est sa parallèle passant par Ω ; y = −4 est la perpendiculaire à l'axe en Ω.",
       "difficulty": 3
     }
   ]

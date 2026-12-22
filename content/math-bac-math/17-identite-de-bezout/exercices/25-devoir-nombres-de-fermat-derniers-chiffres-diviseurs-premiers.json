@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "Car p ≡ 1 (mod 4), comme tout nombre premier qui divise un F_n"
+          "text": "Car tous les F_n sont premiers : p = F_n, et Fermat s'applique"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le théorème de Fermat exige que p soit premier ET ne divise pas la base 2, c'est-à-dire p ≠ 2. Or 2^(2ⁿ) est pair, donc F_n est impair, et 2 ne divise pas F_n : son diviseur premier p est impair, donc 2^(p−1) ≡ 1 (mod p). Contrôle avec n = 1 : p = 5 divise F₁ = 5, et 2⁴ = 16 ≡ 1 (mod 5) ✓. Le piège classique est d'oublier que p doit être impair, en appliquant Fermat sans vérifier que p ne divise pas 2. Remplacer 2 par −1 dans 2^(p−1) confond la base et la puissance 2^(2ⁿ), et invoquer p ≡ 1 (mod 4) utilise ce qu'on veut démontrer.",
+      "explanation": "Le théorème de Fermat exige que p soit premier ET ne divise pas la base 2, c'est-à-dire p ≠ 2. Or 2^(2ⁿ) est pair, donc F_n est impair, et 2 ne divise pas F_n : son diviseur premier p est impair, donc 2^(p−1) ≡ 1 (mod p). Contrôle avec n = 1 : p = 5 divise F₁ = 5, et 2⁴ = 16 ≡ 1 (mod 5) ✓. Le piège classique est d'oublier que p doit être impair, en appliquant Fermat sans vérifier que p ne divise pas 2. Remplacer 2 par −1 dans 2^(p−1) confond la base et la puissance 2^(2ⁿ), et croire tous les F_n premiers est faux : F₅ est divisible par 641.",
       "difficulty": 2
     },
     {
@@ -175,27 +175,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. On admet que tout diviseur premier p de F_n vérifie p ≡ 1 (mod 2^(n+1)). Pour décider si F₄ = 65537 est premier, il suffit d'étudier ses diviseurs premiers p tels que p² ≤ 65537, c'est-à-dire p ≤ 256. Quels sont, d'après ce résultat, les seuls nombres premiers p ≤ 256 qui peuvent diviser F₄ ?",
+      "prompt": "Pour tout entier naturel n, on note F_n = 2^(2ⁿ) + 1 le n-ième nombre de Fermat. On admet que tout diviseur premier p de F_n vérifie p ≡ 1 (mod 2^(n+1)). D'après ce résultat, quel est le plus petit nombre premier susceptible de diviser F₄ = 65537 ?",
       "options": [
         {
           "id": "a",
-          "text": "97 et 193"
+          "text": "17"
         },
         {
           "id": "b",
-          "text": "2, 97 et 193"
+          "text": "33"
         },
         {
           "id": "c",
-          "text": "17, 97, 113, 193 et 241"
+          "text": "97"
         },
         {
           "id": "d",
-          "text": "33, 65, 97, 129, 161, 193 et 225"
+          "text": "193"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Ici n = 4 : il faut p ≡ 1 (mod 32). Les entiers ≡ 1 (mod 32) entre 2 et 256 sont 33, 65, 97, 129, 161, 193 et 225 ; parmi eux, 33 = 3 × 11, 65 = 5 × 13, 129 = 3 × 43, 161 = 7 × 23 et 225 = 15² ne sont pas premiers. Il ne reste que 97 et 193. Contrôle : 97 = 3 × 32 + 1 et 193 = 6 × 32 + 1 ✓, et tous deux sont premiers. Le piège classique est d'oublier qu'un diviseur de F₄ est impair et d'ajouter 2 ; prendre le module 2ⁿ = 16 au lieu de 2^(n+1) = 32 ajoute 17, 113 et 241 ; garder les entiers ≡ 1 (mod 32) sans tester leur primalité ajoute des nombres composés.",
+      "correctOption": "c",
+      "explanation": "Ici n = 4 : un diviseur premier de F₄ vérifie p ≡ 1 (mod 32). Les entiers ≡ 1 (mod 32) supérieurs à 1 sont 33, 65, 97, … ; or 33 = 3 × 11 et 65 = 5 × 13 ne sont pas premiers, tandis que 97 = 3 × 32 + 1 l'est (il n'est divisible ni par 2, 3, 5 ni 7, et 11² > 97). Le plus petit candidat est donc 97. Contrôle : 97 − 1 = 96 = 3 × 32 ✓. Le piège classique est de prendre le module 2ⁿ = 16 au lieu de 2^(n+1) = 32, ce qui fait retenir 17 ; garder 33 oublie de tester la primalité, et 193 = 6 × 32 + 1 est un candidat, mais pas le plus petit.",
       "difficulty": 3
     }
   ]

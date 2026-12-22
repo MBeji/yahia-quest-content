@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "Cₙ₊₁ est au-dessous de Cₙ sur ]0 ; 1/√2[ et au-dessus sur ]1/√2 ; +∞["
+          "text": "Cₙ₊₁ est au-dessus de Cₙ sur ]0 ; 1/√2[ et au-dessous sur ]1/√2 ; +∞["
         }
       ],
       "correctOption": "b",
-      "explanation": "On étudie le signe de la différence : fₙ₊₁(x) − fₙ(x) = xⁿ e^(−x²)(x − 1). Sur ]0 ; +∞[, xⁿ e^(−x²) > 0, donc la différence a le signe de x − 1 : négative sur ]0 ; 1[, positive sur ]1 ; +∞[. Cₙ₊₁ est au-dessous de Cₙ sur ]0 ; 1[ et au-dessus sur ]1 ; +∞[ ✓ ; toutes les courbes passent par le point (1 ; e^(−1)). Le piège courant : croire qu'une puissance plus grande donne toujours un nombre plus grand, alors que xⁿ⁺¹ < xⁿ pour 0 < x < 1 ; ou croire que le facteur e^(−x²) commun change la position. Le réel 1/√2 est l'abscisse du maximum de f₁, sans rapport avec la position des courbes.",
+      "explanation": "On étudie le signe de la différence : fₙ₊₁(x) − fₙ(x) = xⁿ e^(−x²)(x − 1). Sur ]0 ; +∞[, xⁿ e^(−x²) > 0, donc la différence a le signe de x − 1 : négative sur ]0 ; 1[, positive sur ]1 ; +∞[. Cₙ₊₁ est au-dessous de Cₙ sur ]0 ; 1[ et au-dessus sur ]1 ; +∞[ ✓ ; toutes les courbes passent par le point (1 ; e^(−1)). Le piège courant : croire qu'une puissance plus grande donne toujours un nombre plus grand, alors que xⁿ⁺¹ < xⁿ pour 0 < x < 1 ; ou croire que le facteur e^(−x²) commun change la position. 1/√2 ne joue aucun rôle : le signe de la différence ne dépend que de x − 1.",
       "difficulty": 2
     },
     {
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "Iₙ₊₁ = (2n + 1)Iₙ − 1/(2e)"
+          "text": "Iₙ₊₁ = (2n + 1)Iₙ + 1/(2e)"
         }
       ],
       "correctOption": "c",
-      "explanation": "u et v sont dérivables, de dérivées continues sur [0 ; 1] : u′(x) = (2n + 2)x^(2n+1) et v(x) = −e^(−x²)/2. Alors Iₙ₊₁ = [−x^(2n+2) e^(−x²)/2] de 0 à 1 + ∫ de 0 à 1 de (2n + 2)x^(2n+1) e^(−x²)/2 dx = −1/(2e) + (n + 1)Iₙ ✓. Au crochet, la borne 0 donne 0 et la borne 1 donne −e^(−1)/2 = −1/(2e). Le piège courant : oublier le 1/2 de v, d'où 2(n + 1)Iₙ − 1/e ; se tromper de signe sur le crochet ; ou dériver x^(2n+2) en (2n + 1)x^(2n+1).",
+      "explanation": "u et v sont dérivables, de dérivées continues sur [0 ; 1] : u′(x) = (2n + 2)x^(2n+1) et v(x) = −e^(−x²)/2. Alors Iₙ₊₁ = [−x^(2n+2) e^(−x²)/2] de 0 à 1 + ∫ de 0 à 1 de (2n + 2)x^(2n+1) e^(−x²)/2 dx = −1/(2e) + (n + 1)Iₙ ✓. Au crochet, la borne 0 donne 0 et la borne 1 donne −e^(−1)/2 = −1/(2e). Le piège courant : oublier le 1/2 de v, d'où 2(n + 1)Iₙ − 1/e ; se tromper de signe sur le crochet, d'où + 1/(2e) ; un autre coefficient devant Iₙ vient d'une dérivée de x^(2n+2) ou d'un v mal calculés.",
       "difficulty": 3
     },
     {
@@ -139,15 +139,15 @@
         },
         {
           "id": "c",
-          "text": "1/2"
+          "text": "la suite (n Iₙ) n'a pas de limite"
         },
         {
           "id": "d",
-          "text": "1/(2e) − 1"
+          "text": "+∞"
         }
       ],
       "correctOption": "b",
-      "explanation": "Sur [0 ; 1], 0 ≤ x^(2n+1) e^(−x²) ≤ x^(2n+1), donc 0 ≤ Iₙ ≤ 1/(2n + 2) : Iₙ → 0, et aussi Iₙ₊₁ → 0. La relation donne (n + 1)Iₙ = Iₙ₊₁ + 1/(2e), qui tend vers 1/(2e). Enfin n Iₙ = (n + 1)Iₙ − Iₙ tend vers 1/(2e) − 0 = 1/(2e) ✓. Le piège courant : conclure n Iₙ → 0 parce que Iₙ → 0, alors que n → +∞ (forme « ∞ × 0 ») ; ou passer à la limite dans l'encadrement e^(−1)/(2n + 2) ≤ Iₙ ≤ 1/(2n + 2), qui donne seulement 1/(2e) ≤ lim ≤ 1/2, et retenir le majorant 1/2. Écrire n Iₙ = (n + 1)Iₙ − 1, comme si l'écart entre (n + 1)Iₙ et n Iₙ valait 1 au lieu de Iₙ, mène à 1/(2e) − 1, un nombre négatif alors que n Iₙ ≥ 0.",
+      "explanation": "Sur [0 ; 1], 0 ≤ x^(2n+1) e^(−x²) ≤ x^(2n+1), donc 0 ≤ Iₙ ≤ 1/(2n + 2) : Iₙ → 0, et aussi Iₙ₊₁ → 0. La relation donne (n + 1)Iₙ = Iₙ₊₁ + 1/(2e), qui tend vers 1/(2e). Enfin n Iₙ = (n + 1)Iₙ − Iₙ tend vers 1/(2e) − 0 = 1/(2e) ✓. Le piège courant : trancher la forme « ∞ × 0 » sans calcul, en concluant n Iₙ → 0 parce que Iₙ → 0, ou n Iₙ → +∞ parce que n → +∞. L'encadrement n e^(−1)/(2n + 2) ≤ n Iₙ ≤ n/(2n + 2) ne se resserre pas (bornes de limites 1/(2e) et 1/2) : il ne prouve pas la convergence, mais il ne prouve pas non plus que la limite n'existe pas ; c'est la relation qui conclut.",
       "difficulty": 3
     },
     {
@@ -159,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "Φ croissante sur ]−∞ ; 0], puis décroissante sur [0 ; +∞["
+          "text": "Φ décroissante sur ]−∞ ; 1/2], puis croissante sur [1/2 ; +∞["
         },
         {
           "id": "c",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La fonction t ↦ e^(−t²) est continue sur ℝ : c'est ce qui permet d'affirmer que G(x) = ∫ de 0 à x de e^(−t²) dt est dérivable, de dérivée G′(x) = e^(−x²). Comme Φ(x) = G(x + 1) − G(x), Φ′(x) = e^(−(x+1)²) − e^(−x²). Par stricte croissance de exp : Φ′(x) > 0 ⟺ (x + 1)² < x² ⟺ 2x + 1 < 0 ⟺ x < −1/2. Φ est croissante sur ]−∞ ; −1/2] et décroissante sur [−1/2 ; +∞[ ✓, avec un maximum en −1/2, où l'intervalle [−1/2 ; 1/2] est centré en 0. Le piège courant : écrire Φ′(x) = e^(−x²) − e^(−(x+1)²) en inversant les bornes, ce qui renverse les variations ; donner à Φ les variations de son intégrande t ↦ e^(−t²) ; ou résoudre 2x + 1 < 0 en x < 1/2.",
+      "explanation": "La fonction t ↦ e^(−t²) est continue sur ℝ : c'est ce qui permet d'affirmer que G(x) = ∫ de 0 à x de e^(−t²) dt est dérivable, de dérivée G′(x) = e^(−x²). Comme Φ(x) = G(x + 1) − G(x), Φ′(x) = e^(−(x+1)²) − e^(−x²). Par stricte croissance de exp : Φ′(x) > 0 ⟺ (x + 1)² < x² ⟺ 2x + 1 < 0 ⟺ x < −1/2. Φ est croissante sur ]−∞ ; −1/2] et décroissante sur [−1/2 ; +∞[ ✓, avec un maximum en −1/2, où l'intervalle [−1/2 ; 1/2] est centré en 0. Le piège courant : écrire Φ′(x) = e^(−x²) − e^(−(x+1)²) en inversant les bornes, ce qui renverse les variations ; ou résoudre 2x + 1 < 0 en x < 1/2 ; cumuler les deux erreurs donne une décroissance puis une croissance autour de 1/2.",
       "difficulty": 3
     }
   ]

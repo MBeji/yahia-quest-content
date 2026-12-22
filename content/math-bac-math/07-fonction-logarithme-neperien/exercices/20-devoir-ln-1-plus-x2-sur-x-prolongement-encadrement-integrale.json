@@ -87,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "f croissante sur [0 ; 1], puis décroissante sur [1 ; +∞["
+          "text": "f décroissante sur [0 ; α], puis croissante sur [α ; +∞["
         },
         {
           "id": "c",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour x > 0, f′(x) a le signe de g(x²). Or g(x²) > 0 ⟺ 0 < x² < α ⟺ 0 < x < √α, et g(x²) < 0 ⟺ x > √α. Donc f est croissante sur [0 ; √α] et décroissante sur [√α ; +∞[ ✓ : elle atteint son maximum en √α. Le piège courant : lire directement le signe de g(t) en t = x, en oubliant que la variable de g est x² ; on obtient alors α au lieu de √α. Prendre 1, le zéro de g′, comme point de changement confond g et g′ ; et inverser les sens revient à lire le signe de f′ à l'envers.",
+      "explanation": "Pour x > 0, f′(x) a le signe de g(x²). Or g(x²) > 0 ⟺ 0 < x² < α ⟺ 0 < x < √α, et g(x²) < 0 ⟺ x > √α. Donc f est croissante sur [0 ; √α] et décroissante sur [√α ; +∞[ ✓ : elle atteint son maximum en √α. Le piège courant : lire directement le signe de g(t) en t = x, en oubliant que la variable de g est x² ; on obtient alors α au lieu de √α. Inverser les sens revient à lire le signe de f′ à l'envers ; cumuler les deux erreurs donne une décroissance sur [0 ; α] suivie d'une croissance.",
       "difficulty": 3
     },
     {
@@ -115,15 +115,15 @@
         },
         {
           "id": "c",
-          "text": "√α/(1 + α)"
+          "text": "2α√α/(1 + α)"
         },
         {
           "id": "d",
-          "text": "2α√α/(1 + α)"
+          "text": "α/(1 + α)"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le maximum vaut f(√α) = ln(1 + (√α)²)/√α = ln(1 + α)/√α. Or g(α) = 0 donne ln(1 + α) = 2α/(1 + α). Donc f(√α) = 2α/((1 + α)√α) = 2√α/(1 + α) ✓, car α/√α = √α. Le piège courant : s'arrêter à ln(1 + α) = 2α/(1 + α) en oubliant de diviser par √α ; ou multiplier par √α au lieu de diviser, d'où 2α√α/(1 + α). Perdre le facteur 2 de g donne √α/(1 + α).",
+      "explanation": "Le maximum vaut f(√α) = ln(1 + (√α)²)/√α = ln(1 + α)/√α. Or g(α) = 0 donne ln(1 + α) = 2α/(1 + α). Donc f(√α) = 2α/((1 + α)√α) = 2√α/(1 + α) ✓, car α/√α = √α. Le piège courant : s'arrêter à ln(1 + α) = 2α/(1 + α) en oubliant de diviser par √α ; ou multiplier par √α au lieu de diviser, d'où 2α√α/(1 + α). Perdre en plus le facteur 2 de g, après le même oubli de la division, donne α/(1 + α).",
       "difficulty": 3
     },
     {
@@ -131,7 +131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ln(1 + x²) ≤ F(x) ≤ x²/2"
+          "text": "ln(1 + x²) ≤ F(x) ≤ x²"
         },
         {
           "id": "b",
@@ -139,15 +139,15 @@
         },
         {
           "id": "c",
-          "text": "x/(1 + x²) ≤ F(x) ≤ x²/2"
+          "text": "(1/2)ln(1 + x²) ≤ F(x) ≤ ln(1 + x²)"
         },
         {
           "id": "d",
-          "text": "(1/2)ln(1 + x²) ≤ F(x) ≤ x²/4"
+          "text": "ln(1 + x²) ≤ F(x) ≤ x"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec u = t² : t²/(1 + t²) ≤ ln(1 + t²) ≤ t², et en divisant par t > 0 : t/(1 + t²) ≤ f(t) ≤ t, encadrement encore vrai en t = 0. On intègre sur [0 ; x], bornes dans l'ordre croissant : ∫ de 0 à x de t/(1 + t²) dt = (1/2)ln(1 + x²), primitive de u′/(2u) avec u = 1 + t², et ∫ de 0 à x de t dt = x²/2. D'où (1/2)ln(1 + x²) ≤ F(x) ≤ x²/2 ✓. Le piège courant : oublier le facteur 1/2 en primitivant t/(1 + t²), d'où le minorant ln(1 + x²), qui dépasse x²/2 pour x petit. Garder la fonction minorante elle-même au lieu de l'intégrer donne x/(1 + x²) ; et x²/4 est une primitive fausse de t.",
+      "explanation": "Avec u = t² : t²/(1 + t²) ≤ ln(1 + t²) ≤ t², et en divisant par t > 0 : t/(1 + t²) ≤ f(t) ≤ t, encadrement encore vrai en t = 0. On intègre sur [0 ; x], bornes dans l'ordre croissant : ∫ de 0 à x de t/(1 + t²) dt = (1/2)ln(1 + x²), primitive de u′/(2u) avec u = 1 + t², et ∫ de 0 à x de t dt = x²/2. D'où (1/2)ln(1 + x²) ≤ F(x) ≤ x²/2 ✓. Le piège courant : prendre ln(1 + t²) et t² pour primitives de t/(1 + t²) et de t, en oubliant le facteur 1/2 (leurs dérivées sont 2t/(1 + t²) et 2t), d'où ln(1 + x²) ≤ F(x) ≤ x², faux en x = 1 où F(1) ≈ 0,41 < ln 2 ≈ 0,69. Majorer F(x) par x f(x) = ln(1 + x²), comme si f était croissante sur [0 ; x], est faux pour x assez grand : en x = 5, F(5) ≈ 3,39 > ln 26 ≈ 3,26. Garder le majorant t en x sans l'intégrer, en plus de l'oubli du 1/2, donne ln(1 + x²) ≤ F(x) ≤ x.",
       "difficulty": 3
     },
     {

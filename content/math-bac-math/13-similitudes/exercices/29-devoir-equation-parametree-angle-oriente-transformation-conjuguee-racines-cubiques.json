@@ -1,5 +1,5 @@
 {
-  "title": "👑 Exercice de devoir ⭐⭐⭐⭐ : Équation à paramètre, angle orienté, transformation conjuguée et racines cubiques",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : Équation à paramètre, angle orienté, transformation conjuguée et racines cubiques",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -19,15 +19,15 @@
         },
         {
           "id": "c",
-          "text": "Δ = −3"
+          "text": "Δ = (1 + 4i√3)e^(2iθ) − 4 − 4i√3"
         },
         {
           "id": "d",
-          "text": "Δ = 3i√3e^(2iθ)"
+          "text": "Δ = (7 + 4i√3)e^(2iθ) − 4 − 4i√3"
         }
       ],
       "correctOption": "b",
-      "explanation": "Δ = b² − 4ac avec b = −(2 + i√3)e^(iθ), a = 1 et c = (1 + i√3)e^(2iθ). D'abord b² = (2 + i√3)²e^(2iθ) = (4 + 4i√3 − 3)e^(2iθ) = (1 + 4i√3)e^(2iθ), puis 4ac = (4 + 4i√3)e^(2iθ). Donc Δ = (1 + 4i√3 − 4 − 4i√3)e^(2iθ) = −3e^(2iθ) ✓. Le piège classique est d'écrire (i√3)² = +3 : on obtient (2 + i√3)² = 7 + 4i√3 et Δ = 3e^(2iθ). Oublier le facteur 4 de 4ac conduit à 3i√3e^(2iθ), et perdre le facteur commun e^(2iθ) donne −3, qui ne dépend plus de θ alors que les deux termes en dépendent.",
+      "explanation": "Δ = b² − 4ac avec b = −(2 + i√3)e^(iθ), a = 1 et c = (1 + i√3)e^(2iθ). D'abord b² = (2 + i√3)²e^(2iθ) = (4 + 4i√3 − 3)e^(2iθ) = (1 + 4i√3)e^(2iθ), puis 4ac = (4 + 4i√3)e^(2iθ). Donc Δ = (1 + 4i√3 − 4 − 4i√3)e^(2iθ) = −3e^(2iθ) ✓. Le piège classique est d'écrire (i√3)² = +3 : on obtient (2 + i√3)² = 7 + 4i√3 et Δ = 3e^(2iθ). Oublier le facteur e^(2iθ) de c laisse 4ac = 4 + 4i√3 et donne (1 + 4i√3)e^(2iθ) − 4 − 4i√3, qui ne se réduit pas ; (7 + 4i√3)e^(2iθ) − 4 − 4i√3 cumule les deux erreurs.",
       "difficulty": 2
     },
     {
@@ -71,11 +71,11 @@
         },
         {
           "id": "d",
-          "text": "(1 + √3)e^(i(θ + π/3))"
+          "text": "4e^(i(θ + π/6))"
         }
       ],
       "correctOption": "c",
-      "explanation": "|1 + i√3| = √(1 + 3) = 2 et 1 + i√3 = 2(1/2 + i√3/2) = 2e^(iπ/3). Les modules se multiplient et les arguments s'ajoutent, avec |e^(iθ)| = 1 : z_B = 2e^(iπ/3)·e^(iθ) = 2e^(i(θ + π/3)) ✓. Pièges : oublier la racine carrée dans le calcul du module donne 4 ; additionner partie réelle et partie imaginaire donne 1 + √3, qui n'est pas un module ; lire π/6, l'angle dont le cosinus vaut √3/2, alors qu'ici c'est le cosinus qui vaut 1/2.",
+      "explanation": "|1 + i√3| = √(1 + 3) = 2 et 1 + i√3 = 2(1/2 + i√3/2) = 2e^(iπ/3). Les modules se multiplient et les arguments s'ajoutent, avec |e^(iθ)| = 1 : z_B = 2e^(iπ/3)·e^(iθ) = 2e^(i(θ + π/3)) ✓. Pièges : oublier la racine carrée dans le calcul du module donne 4 ; lire π/6, l'angle dont le cosinus vaut √3/2, alors qu'ici c'est le cosinus qui vaut 1/2 ; 4e^(i(θ + π/6)) cumule les deux erreurs.",
       "difficulty": 2
     },
     {
@@ -115,7 +115,7 @@
         },
         {
           "id": "c",
-          "text": "Le demi-cercle de centre O et de rayon 2 formé des points d'argument strictement compris entre −π/3 et 2π/3"
+          "text": "Le demi-cercle de centre O et de rayon 4 formé des points d'argument strictement compris entre 0 et π"
         },
         {
           "id": "d",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "OB = |z_B| = 2 pour tout θ : B reste sur le cercle centré en O de rayon 2. Son argument θ + π/3 décrit l'intervalle ]π/3 ; 4π/3[ lorsque θ décrit ]0 ; π[, intervalle de longueur π : B décrit le demi-cercle d'extrémités les points d'affixes 2e^(iπ/3) = 1 + i√3 et 2e^(i4π/3) = −1 − i√3, extrémités exclues ✓. Le piège est d'attribuer à B l'argument θ de z_A, ce qui donne le demi-cercle supérieur ; retrancher π/3 au lieu de l'ajouter décale l'arc vers le bas ; un rayon 4 vient du module calculé sans racine carrée.",
+      "explanation": "OB = |z_B| = 2 pour tout θ : B reste sur le cercle centré en O de rayon 2. Son argument θ + π/3 décrit l'intervalle ]π/3 ; 4π/3[ lorsque θ décrit ]0 ; π[, intervalle de longueur π : B décrit le demi-cercle d'extrémités les points d'affixes 2e^(iπ/3) = 1 + i√3 et 2e^(i4π/3) = −1 − i√3, extrémités exclues ✓. Le piège est d'attribuer à B l'argument θ de z_A, ce qui donne le demi-cercle supérieur ; un rayon 4 vient du module calculé sans racine carrée ; le demi-cercle de rayon 4 d'arguments compris entre 0 et π cumule les deux erreurs.",
       "difficulty": 3
     },
     {

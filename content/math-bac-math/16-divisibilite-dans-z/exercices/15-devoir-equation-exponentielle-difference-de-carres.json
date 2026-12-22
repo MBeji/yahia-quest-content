@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "1 si n est multiple de 3, 2 sinon"
+          "text": "1 si n ≡ 0 ou 2 (mod 3), 2 si n ≡ 1 (mod 3)"
         },
         {
           "id": "d",
@@ -28,7 +28,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On a 2 ≡ −1 (mod 3), donc 2ⁿ ≡ (−1)ⁿ (mod 3) : le reste vaut 1 si n est pair et −1 ≡ 2 si n est impair. Vérification : 2² = 4 = 3 + 1 et 2³ = 8 = 6 + 2 ✓. Le piège courant : réduire l'exposant modulo 3, comme si 2³ ≡ 2⁰ ; or 2³ ≡ 2, pas 1 — l'exposant se réduit modulo la période, ici 2. Autre erreur : calculer le reste de 2n au lieu de celui de 2ⁿ.",
+      "explanation": "On a 2 ≡ −1 (mod 3), donc 2ⁿ ≡ (−1)ⁿ (mod 3) : le reste vaut 1 si n est pair et −1 ≡ 2 si n est impair. Vérification : 2² = 4 = 3 + 1 et 2³ = 8 = 6 + 2 ✓. Le piège courant : réduire l'exposant modulo 3, en écrivant 2ⁿ ≡ 2^r où r est le reste de n modulo 3 ; or 2³ ≡ 2 et non 2⁰ = 1 — l'exposant se réduit modulo la période, ici 2, pas modulo 3. Autre erreur : calculer le reste de 2n au lieu de celui de 2ⁿ.",
       "difficulty": 2
     },
     {
@@ -85,11 +85,11 @@
       "options": [
         {
           "id": "a",
-          "text": "2ᵐ − 3ᵏ = 7 et 2ᵐ + 3ᵏ = 1"
+          "text": "2ᵏ − 3ᵐ = 1 et 2ᵏ + 3ᵐ = 7"
         },
         {
           "id": "b",
-          "text": "2ᵐ − 3ᵏ = −1 et 2ᵐ + 3ᵏ = −7"
+          "text": "3ᵐ − 2ᵏ = 1 et 3ᵐ + 2ᵏ = 7"
         },
         {
           "id": "c",
@@ -97,11 +97,11 @@
         },
         {
           "id": "d",
-          "text": "2ᵏ − 3ᵐ = 1 et 2ᵏ + 3ᵐ = 7"
+          "text": "3ᵏ − 2ᵐ = 1 et 3ᵏ + 2ᵐ = 7"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'équation s'écrit 2²ᵐ − 3²ᵏ = 7, c'est-à-dire, par la différence de deux carrés, (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 7. Le facteur 2ᵐ + 3ᵏ est strictement positif, donc 2ᵐ − 3ᵏ l'est aussi ; et 7 est premier, ses seuls diviseurs positifs sont 1 et 7. Comme 2ᵐ + 3ᵏ > 2ᵐ − 3ᵏ, on obtient 2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7. Vérification : (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 2²ᵐ − 3²ᵏ ✓. Le piège courant : garder la paire de diviseurs négatifs, exclue par le signe du facteur 2ᵐ + 3ᵏ, ou associer 7 au plus petit facteur.",
+      "explanation": "Avec x = 2k et y = 2m, l'équation s'écrit 2²ᵐ = 3²ᵏ + 7, soit 2²ᵐ − 3²ᵏ = 7 : c'est la puissance de 2 qui est diminuée de la puissance de 3, et c'est 2 qui porte l'exposant m de y, 3 l'exposant k de x. Par la différence de deux carrés, (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 7. Le facteur 2ᵐ + 3ᵏ est strictement positif, donc 2ᵐ − 3ᵏ l'est aussi ; 7 est premier, ses seuls diviseurs positifs sont 1 et 7, et comme 2ᵐ + 3ᵏ > 2ᵐ − 3ᵏ, on obtient 2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7. Vérification : (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 2²ᵐ − 3²ᵏ ✓. Le piège courant : écrire 3²ᵏ − 2²ᵐ = 7 en transposant mal, ce qui inverse les rôles des deux puissances, ou échanger les exposants k et m.",
       "difficulty": 3
     },
     {
@@ -151,30 +151,6 @@
       ],
       "correctOption": "b",
       "explanation": "Pour x = 0, 3⁰ = 1, donc (E) devient 1 + 7 = 2ʸ, soit 2ʸ = 8 = 2³ et y = 3 : le couple (0, 3) convient. Vérification : 3⁰ + 7 = 1 + 7 = 8 = 2³ ✓. Le piège courant : appliquer à ce cas la conclusion « y pair », alors qu'elle venait de 3ˣ ≡ 0 (mod 3), faux pour x = 0 puisque 3⁰ = 1 ≡ 1 (mod 3). Le cas exclu d'une réduction modulaire se traite toujours à part.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Soit (E) l'équation suivante, où les inconnues x et y désignent des entiers naturels :\n3ˣ + 7 = 2ʸ\nQuel est l'ensemble S des solutions de (E) dans ℕ × ℕ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "{(2, 4)}"
-        },
-        {
-          "id": "b",
-          "text": "{(0, 3)}"
-        },
-        {
-          "id": "c",
-          "text": "{(0, 3) ; (2, 4)}"
-        },
-        {
-          "id": "d",
-          "text": "{(0, 3) ; (1, 2)}"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Si x = 0, (E) donne 2ʸ = 8, d'où le couple (0, 3). Si x ≥ 1, la réduction modulo 3 rend y pair et la réduction modulo 4 rend x pair ; avec x = 2k et y = 2m, (2ᵐ − 3ᵏ)(2ᵐ + 3ᵏ) = 7 impose 2ᵐ − 3ᵏ = 1 et 2ᵐ + 3ᵏ = 7, d'où m = 2, k = 1 et le couple (2, 4). Vérification : 1 + 7 = 8 = 2³ et 9 + 7 = 16 = 2⁴ ✓. L'ensemble des solutions est {(0, 3) ; (2, 4)}. Le piège courant : oublier le cas x = 0, que la réduction modulo 3 laissait de côté, et ne garder que (2, 4).",
       "difficulty": 3
     }
   ]

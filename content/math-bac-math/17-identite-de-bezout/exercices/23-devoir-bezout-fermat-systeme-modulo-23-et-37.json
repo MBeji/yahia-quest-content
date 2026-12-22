@@ -71,11 +71,11 @@
         },
         {
           "id": "d",
-          "text": "x ≡ 2 (mod 36)"
+          "text": "x ≡ 30 (mod 36)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour tout entier x, x^37 ≡ x (mod 37) : si 37 divise x, les deux membres sont nuls ; sinon x^36 ≡ 1 et x^37 = x^36 × x ≡ x. La congruence devient 5x ≡ 10 (mod 37), et comme 5 ∧ 37 = 1, on peut diviser par 5 (inverse de 5 : 15, car 75 = 2 × 37 + 1) : x ≡ 2 (mod 37). Contrôle : 2^37 + 8 ≡ 2 + 8 = 10 ✓. Le piège classique est d'écrire x^37 ≡ 1 en appliquant Fermat avec l'exposant p au lieu de p − 1 : on obtient 4x ≡ 9, soit x ≡ 30, faux. Écrire le module 36 confond l'exposant p − 1 et le module p.",
+      "explanation": "Pour tout entier x, x^37 ≡ x (mod 37) : si 37 divise x, les deux membres sont nuls ; sinon x^36 ≡ 1 et x^37 = x^36 × x ≡ x. La congruence devient 5x ≡ 10 (mod 37), et comme 5 ∧ 37 = 1, on peut multiplier par l'inverse 15 de 5 (75 = 2 × 37 + 1) : x ≡ 150 ≡ 2 (mod 37). Contrôle : 2^37 + 8 ≡ 2 + 8 = 10 ✓. Le piège classique est d'écrire x^37 ≡ 1 en appliquant Fermat avec l'exposant p au lieu de p − 1 : on obtient 4x ≡ 9, soit x ≡ 30 ; y ajouter le module 36, c'est confondre en plus l'exposant p − 1 et le module p. Recopier le second membre 10 revient à oublier les termes en x.",
       "difficulty": 2
     },
     {
@@ -91,7 +91,7 @@
         },
         {
           "id": "c",
-          "text": "23u − 37v = 7"
+          "text": "23u + 37v = 3"
         },
         {
           "id": "d",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "En égalant les deux écritures : 5 + 23u = 2 + 37v, donc 23u − 37v = 2 − 5 = −3. Contrôle : (5 + 23u) − (2 + 37v) = 3 + 23u − 37v, qui est nul exactement quand 23u − 37v = −3 ✓. Les pièges : faire passer 5 et 2 du mauvais côté (on trouve +3), additionner les restes (on trouve 7), ou perdre le signe de 37v en le changeant de membre.",
+      "explanation": "En égalant les deux écritures : 5 + 23u = 2 + 37v, donc 23u − 37v = 2 − 5 = −3. Contrôle : (5 + 23u) − (2 + 37v) = 3 + 23u − 37v, qui est nul exactement quand 23u − 37v = −3 ✓. Les deux pièges se combinent : faire passer 5 et 2 du mauvais côté (on trouve +3 au lieu de −3), et perdre le signe de 37v en le changeant de membre (on écrit + 37v).",
       "difficulty": 2
     },
     {
@@ -107,7 +107,7 @@
       "options": [
         {
           "id": "a",
-          "text": "{(−8 + 37k ; −5 + 23k), k ∈ ℤ}"
+          "text": "{(13 + 23k ; 8 + 37k), k ∈ ℤ}"
         },
         {
           "id": "b",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On multiplie l'identité par −3 : 23 × 24 − 37 × 15 = −3, donc (24 ; 15) est solution particulière ; (24 − 37 ; 15 − 23) = (−13 ; −8) l'est aussi. Si (u ; v) est solution, 23(u + 13) = 37(v + 8) ; comme 23 ∧ 37 = 1, Gauss donne 37 | u + 13, soit u = −13 + 37k, puis v = −8 + 23k. Contrôle avec k = 0 : 23 × (−13) − 37 × (−8) = −299 + 296 = −3 ✓. Le piège classique est d'oublier de multiplier le couple de Bézout par −3 : (−8 + 37k ; −5 + 23k) résout 23u − 37v = 1. Échanger les pas 23 et 37, ou perdre le signe (le couple (13 ; 8) donne +3), sont les deux autres erreurs.",
+      "explanation": "On multiplie l'identité par −3 : 23 × 24 − 37 × 15 = −3, donc (24 ; 15) est solution particulière ; (24 − 37 ; 15 − 23) = (−13 ; −8) l'est aussi. Si (u ; v) est solution, 23(u + 13) = 37(v + 8) ; comme 23 ∧ 37 = 1, Gauss donne 37 | u + 13, soit u = −13 + 37k, puis v = −8 + 23k. Contrôle avec k = 0 : 23 × (−13) − 37 × (−8) = −299 + 296 = −3 ✓. Deux pièges : échanger les pas (le pas de u est 37, le coefficient de v, et non 23), et perdre le signe du couple particulier, car (13 ; 8) donne 299 − 296 = +3.",
       "difficulty": 3
     },
     {
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "x ≡ 511 (mod 851)"
+          "text": "x ≡ 350 (mod 851)"
         },
         {
           "id": "c",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On remplace u dans x = 5 + 23u : x = 5 + 23(24 + 37k) = 557 + 851k, avec 851 = 23 × 37 (les modules sont premiers entre eux). Contrôle : 557 = 23 × 24 + 5 ✓ et 557 = 37 × 15 + 2 ✓. Le piège classique est de reporter la valeur de u dans l'autre écriture : 2 + 37 × 24 = 890 ≡ 39 (mod 851), qui ne laisse pas le reste 5 modulo 23. 672 vient du couple de Bézout non multiplié par −3 (u = −8), et 511 du système x ≡ 30 (mod 37) obtenu en écrivant x^37 ≡ 1 au lieu de x^37 ≡ x.",
+      "explanation": "On remplace u dans x = 5 + 23u : x = 5 + 23(24 + 37k) = 557 + 851k, avec 851 = 23 × 37 (les modules sont premiers entre eux). Contrôle : 557 = 23 × 24 + 5 ✓ et 557 = 37 × 15 + 2 ✓. Le piège classique est de reporter la valeur de u dans l'autre écriture : 2 + 37 × 24 = 890 ≡ 39 (mod 851), qui ne laisse pas le reste 5 modulo 23. 672 vient du couple de Bézout non multiplié par −3 (u = −8), et 350 = 5 + 23 × 15 de l'emploi de la valeur de v à la place de celle de u (350 ≡ 17, et non 2, modulo 37).",
       "difficulty": 3
     },
     {

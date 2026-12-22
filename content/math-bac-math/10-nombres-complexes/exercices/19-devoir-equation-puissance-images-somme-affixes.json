@@ -1,5 +1,5 @@
 {
-  "title": "👑 Défi de devoir ⭐⭐⭐⭐ : équation (z − 1)ⁿ = zⁿ — images des solutions, construction et somme des affixes",
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : équation (z − 1)ⁿ = zⁿ — images des solutions, construction et somme des affixes",
   "difficulty": 4,
   "mode": "challenge",
   "xpReward": 300,
@@ -11,7 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le cercle de centre O et de rayon 1"
+          "text": "Le cercle trigonométrique"
         },
         {
           "id": "b",
@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "{1/2 + i√3/6}"
+          "text": "{−1/2 + i√3/2 ; −1/2 − i√3/2}"
         },
         {
           "id": "c",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "0 n'est pas solution, et (E₃) ⟺ ((z − 1)/z)³ = 1 ⟺ (z − 1)/z = j ou (z − 1)/z = j², avec j = e^(i2π/3), la valeur 1 étant impossible. De z − 1 = jz on tire z = 1/(1 − j). Or 1 − j = 3/2 − i√3/2, de module au carré 9/4 + 3/4 = 3, donc z = (3/2 + i√3/2)/3 = 1/2 + i√3/6. Avec j² = j̄ on obtient le conjugué : l'ensemble est {1/2 + i√3/6 ; 1/2 − i√3/6} ✓. Contrôle par développement : (z − 1)³ = z³ ⟺ −3z² + 3z − 1 = 0 ⟺ 3z² − 3z + 1 = 0, de discriminant 9 − 12 = −3 et de solutions (3 ± i√3)/6. Pièges courants : écrire z − 1 = j au lieu de z − 1 = jz (on trouve 1 + j = 1/2 + i√3/2) ; oublier la solution issue de j² ; ou se tromper de signe en isolant z (z = 1/(j − 1), d'où les opposés).",
+      "explanation": "0 n'est pas solution, et (E₃) ⟺ ((z − 1)/z)³ = 1 ⟺ (z − 1)/z = j ou (z − 1)/z = j², avec j = e^(i2π/3), la valeur 1 étant impossible. De z − 1 = jz on tire z = 1/(1 − j). Or 1 − j = 3/2 − i√3/2, de module au carré 9/4 + 3/4 = 3, donc z = (3/2 + i√3/2)/3 = 1/2 + i√3/6. Avec j² = j̄ on obtient le conjugué : l'ensemble est {1/2 + i√3/6 ; 1/2 − i√3/6} ✓. Contrôle par développement : (z − 1)³ = z³ ⟺ −3z² + 3z − 1 = 0 ⟺ 3z² − 3z + 1 = 0, de discriminant 9 − 12 = −3 et de solutions (3 ± i√3)/6. Pièges courants : écrire z − 1 = j au lieu de z − 1 = jz (on trouve 1 + j = 1/2 + i√3/2) ; confondre z avec le quotient (z − 1)/z et répondre j et j², soit −1/2 ± i√3/2 ; ou se tromper de signe en isolant z (z = 1/(j − 1), d'où les opposés).",
       "difficulty": 2
     },
     {
@@ -99,15 +99,15 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Avec α = 2kπ/n, α/2 = kπ/n et z_k = 1/(−2i sin(kπ/n) e^(ikπ/n)) = (i/(2 sin(kπ/n))) e^(−ikπ/n), car 1/(−i) = i. Or i e^(−ikπ/n) = i(cos(kπ/n) − i sin(kπ/n)) = sin(kπ/n) + i cos(kπ/n). Donc z_k = 1/2 + i cos(kπ/n)/(2 sin(kπ/n)), de partie imaginaire cos(kπ/n)/(2 sin(kπ/n)) ✓, bien définie puisque 0 < kπ/n < π. Contrôle pour n = 4 et k = 1 : z₁ = 1/(1 − i) = (1 + i)/2, de partie imaginaire 1/2 = cos(π/4)/(2 sin(π/4)). Pièges courants : écrire 1/(−i) = −i, ce qui change le signe ; ou oublier de prendre la moitié de l'angle et garder 2kπ/n.",
+      "explanation": "Avec α = 2kπ/n, α/2 = kπ/n et z_k = 1/(−2i sin(kπ/n) e^(ikπ/n)) = i e^(−ikπ/n) divisé par 2 sin(kπ/n), car 1/(−i) = i. Or i e^(−ikπ/n) = i(cos(kπ/n) − i sin(kπ/n)) = sin(kπ/n) + i cos(kπ/n). Donc z_k = 1/2 + i cos(kπ/n)/(2 sin(kπ/n)), de partie imaginaire cos(kπ/n)/(2 sin(kπ/n)) ✓, bien définie puisque 0 < kπ/n < π. Contrôle pour n = 4 et k = 1 : z₁ = 1/(1 − i) = (1 + i)/2, de partie imaginaire 1/2 = cos(π/4)/(2 sin(π/4)). Pièges courants : écrire 1/(−i) = −i, ce qui change le signe ; ou oublier de prendre la moitié de l'angle et garder 2kπ/n.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit n ≥ 3 et, pour k ∈ {1 ; … ; n − 1}, M_k le point d'affixe z_k = 1/(1 − e^(i2kπ/n)). On rappelle que 1 − e^(iα) = −2i sin(α/2) e^(iα/2). Pour tout k, par quel point du cercle de centre O et de rayon 1 passe la droite (OM_k) ?",
+      "prompt": "Soit n ≥ 3 et, pour k ∈ {1 ; … ; n − 1}, M_k le point d'affixe z_k = 1/(1 − e^(i2kπ/n)). On rappelle que 1 − e^(iα) = −2i sin(α/2) e^(iα/2). Pour tout k, par quel point du cercle trigonométrique passe la droite (OM_k) ?",
       "options": [
         {
           "id": "a",
-          "text": "Le point d'affixe e^(i(π/2 + kπ/n))"
+          "text": "Le point d'affixe e^(i(π − kπ/n))"
         },
         {
           "id": "b",
@@ -119,35 +119,35 @@
         },
         {
           "id": "d",
-          "text": "Le point d'affixe e^(−ikπ/n)"
+          "text": "Le point d'affixe e^(−i(π/2 + 2kπ/n))"
         }
       ],
       "correctOption": "b",
-      "explanation": "z_k = 1/(−2i sin(kπ/n) e^(ikπ/n)) = (1/(2 sin(kπ/n))) × i × e^(−ikπ/n) = (1/(2 sin(kπ/n))) e^(i(π/2 − kπ/n)), où 1/(2 sin(kπ/n)) est strictement positif puisque 0 < kπ/n < π. C'est l'écriture exponentielle de z_k : un argument de z_k est π/2 − kπ/n, donc M_k est sur la demi-droite d'origine O passant par le point d'affixe e^(i(π/2 − kπ/n)) ✓. Pour construire M_k, on trace cette demi-droite et on la coupe par la droite qui porte toutes les solutions. Pièges courants : écrire 1/e^(ikπ/n) = e^(ikπ/n), ce qui change le signe de kπ/n ; oublier de diviser l'angle 2kπ/n par 2 ; ou oublier le facteur i, qui ajoute π/2 à l'argument.",
+      "explanation": "z_k = 1/(−2i sin(kπ/n) e^(ikπ/n)) = i e^(−ikπ/n) multiplié par 1/(2 sin(kπ/n)), facteur strictement positif puisque 0 < kπ/n < π. Comme i = e^(iπ/2), z_k est le produit d'un réel strictement positif par e^(i(π/2 − kπ/n)) : un argument de z_k est π/2 − kπ/n, donc M_k est sur la demi-droite d'origine O passant par le point d'affixe e^(i(π/2 − kπ/n)) ✓. Pour construire M_k, on trace cette demi-droite et on la coupe par la droite qui porte toutes les solutions. Pièges courants : prendre π pour argument de i (on trouve π − kπ/n) ; oublier de diviser l'angle 2kπ/n par 2 ; ou, en plus, changer le signe de tout l'argument, comme si l'on prenait l'argument de 1 − e^(i2kπ/n) au lieu de celui de son inverse.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit (E₅) l'équation, dans ℂ :\n(z − 1)⁵ = z⁵\nQuelle est la somme S des affixes de ses solutions ?",
+      "prompt": "Soit n ≥ 2 un entier, A le point d'affixe 1 et, pour k ∈ {1 ; … ; n − 1}, M_k le point d'affixe z_k, solution de l'équation :\n(z_k − 1)/z_k = e^(i2kπ/n)\nQuelle est une mesure de l'angle orienté (M_kO⃗, M_kA⃗) ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "kπ/n"
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "2kπ/n"
         },
         {
           "id": "c",
-          "text": "5/2"
+          "text": "−2kπ/n"
         },
         {
           "id": "d",
-          "text": "4"
+          "text": "−kπ/n"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les solutions sont z_k = 1/(1 − ωᵏ), avec ω = e^(i2π/5) et k ∈ {1 ; 2 ; 3 ; 4}. Comme ω⁵⁻ᵏ est le conjugué de ωᵏ, z₅₋ₖ est le conjugué de z_k : les solutions se groupent en deux paires, (z₁, z₄) et (z₂, z₃), et chaque paire a pour somme 2Re(z_k). Chaque solution vérifie |z_k − 1| = |z_k|, donc Re(z_k) = 1/2 : chaque paire a pour somme 1, et S = 2 ✓. Pièges courants : confondre avec la somme des racines cinquièmes de l'unité, qui est nulle ; compter cinq solutions, k = 0 compris (on trouve 5/2) ; ou prendre Re(z_k) = 1 (on trouve 4).",
+      "explanation": "D'après le théorème des angles orientés, (M_kO⃗, M_kA⃗) ≡ arg((z_A − z_k)/(z_O − z_k)) [2π]. Or (1 − z_k)/(0 − z_k) = (z_k − 1)/z_k = e^(i2kπ/n), d'argument 2kπ/n ✓ : chaque point M_k voit le segment [OA] sous l'angle 2kπ/n. Contrôle pour n = 4 et k = 1 : z₁ = 1/(1 − i) = (1 + i)/2, et (z₁ − 1)/z₁ = ((−1 + i)/2)/((1 + i)/2) = (−1 + i)/(1 + i) = i, d'argument π/2 = 2π/4. Pièges courants : écrire le quotient dans l'autre sens, z_k/(z_k − 1), ce qui mesure (M_kA⃗, M_kO⃗) et donne −2kπ/n ; ou prendre la moitié de l'angle, réflexe venu de la factorisation 1 − e^(iα) = −2i sin(α/2) e^(iα/2), ce qui donne kπ/n — et −kπ/n si l'on inverse aussi le quotient.",
       "difficulty": 3
     },
     {
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "(E_n) a n − 1 solutions, de partie réelle 1/2, et leurs parties imaginaires s'annulent deux à deux, la solution d'indice n − k étant la conjuguée de celle d'indice k. Si n est impair, les n − 1 solutions forment (n − 1)/2 paires de somme 1. Si n est pair, il y a (n − 2)/2 paires et le terme du milieu 1/2. Dans les deux cas, la somme vaut (n − 1)/2. L'égalité (n − 1)/2 = 10 donne n = 21 ✓ : vingt solutions, dix paires de somme 1. Pièges courants : appliquer (n − 2)/2 à un n pair en oubliant le terme du milieu (on trouve 22) ; compter n solutions au lieu de n − 1 (somme n/2, d'où 20) ; ou compter n + 1 valeurs de k, de 0 à n (somme (n + 1)/2, d'où 19).",
+      "explanation": "Les solutions de (E_n) sont les z_k = 1/(1 − e^(i2kπ/n)), k ∈ {1 ; … ; n − 1} : il y en a n − 1. Elles vérifient |z_k − 1| = |z_k|, donc Re(z_k) = 1/2, et la solution d'indice n − k est la conjuguée de celle d'indice k. Pour n = 21 : vingt solutions, groupées en dix paires de conjuguées, chacune de somme 2 × 1/2 = 1, d'où une somme 10 ✓. Contrôle des voisins : pour n = 22, vingt et une solutions, soit dix paires et le terme du milieu z₁₁ = 1/2, somme 21/2 ; pour n = 20, neuf paires et le terme du milieu, somme 19/2 ; pour n = 19, neuf paires, somme 9. Pièges courants : oublier le terme du milieu pour un n pair (on croit que n = 22 donne 10) ; compter n solutions au lieu de n − 1 (on croit que n = 20 donne 10) ; ou compter n + 1 valeurs de k, de 0 à n (on croit que n = 19 donne 10).",
       "difficulty": 3
     }
   ]

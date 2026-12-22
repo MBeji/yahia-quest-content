@@ -1,0 +1,202 @@
+{
+  "title": "👑 Défi du devoir ⭐⭐⭐⭐ : accroissements finis, encadrements polynomiaux de l'exponentielle, fonction moyenne et suite d'intégrales",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "Soit u un réel strictement négatif. Le théorème des accroissements finis, appliqué à la fonction exp sur [u ; 0], fournit un réel c de ]u ; 0[ tel que 1 − e^u = −u e^c. Quel encadrement de e^u en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(1 − u) < e^u < 1 − u"
+        },
+        {
+          "id": "b",
+          "text": "1 + u < e^u < 1/(1 − u)"
+        },
+        {
+          "id": "c",
+          "text": "1 + u e^(−u) < e^u < 1 + u"
+        },
+        {
+          "id": "d",
+          "text": "1/(1 − u) < e^u < 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme u < c < 0 et exp est strictement croissante : e^u < e^c < 1. On multiplie par −u > 0, ce qui conserve le sens : −u e^u < −u e^c < −u, soit −u e^u < 1 − e^u < −u. La partie droite donne e^u > 1 + u ; la partie gauche donne e^u(1 − u) < 1, et comme 1 − u > 0, e^u < 1/(1 − u). D'où 1 + u < e^u < 1/(1 − u) ✓. Contrôle pour u = −1 : 0 < e^(−1) ≈ 0,37 < 1/2. Le piège courant : renverser à tort le sens dans la partie gauche, d'où e^u > 1/(1 − u), faux (pour u = −1, e^(−1) ≈ 0,37 < 1/2) ; le majorant 1 vient alors seulement de e^c < 1, et le majorant 1 − u d'une erreur de signe sur −u. Placer e^c entre 1 et e^(−u) revient à croire c positif, et donne 1 + u e^(−u) < e^u < 1 + u.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On admet que e^s ≥ 1 + s pour tout réel s. Soit u un réel négatif ou nul. En intégrant cette inégalité sur l'intervalle [u ; 0], quelle inégalité obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^u ≥ 1 + u + u²/2"
+        },
+        {
+          "id": "b",
+          "text": "e^u ≤ u − u²/2"
+        },
+        {
+          "id": "c",
+          "text": "e^u ≥ 1 + u + u²"
+        },
+        {
+          "id": "d",
+          "text": "e^u ≤ 1 + u + u²/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les bornes u ≤ 0 sont dans l'ordre croissant : on peut intégrer l'inégalité en gardant son sens. ∫ de u à 0 de e^s ds = 1 − e^u et ∫ de u à 0 de (1 + s) ds = [s + s²/2] de u à 0 = −u − u²/2. Donc 1 − e^u ≥ −u − u²/2, soit e^u ≤ 1 + u + u²/2 ✓. Contrôle pour u = −1 : e^(−1) ≈ 0,37 ≤ 1/2. Le piège courant : intégrer sur [0 ; u] comme si u était positif, en gardant le sens, ce qui donne e^u − 1 ≥ u + u²/2 : avec u < 0 les bornes sont dans l'ordre décroissant et le sens doit changer. Une primitive s² de s, jointe à cette erreur de sens, donne e^u ≥ 1 + u + u² ; un signe faux sur ∫ de u à 0 de s ds joint à l'oubli de la valeur e^0 = 1 donne e^u ≤ u − u²/2, impossible puisque e^u > 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On admet que, pour tout réel u ≤ 0, 1 + u ≤ e^u ≤ 1 + u + u²/2. Quel encadrement de e^(−t³) en déduit-on pour tout réel t ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − t ≤ e^(−t³) ≤ 1 − t³ + t⁹/2"
+        },
+        {
+          "id": "b",
+          "text": "1 + t³ ≤ e^(−t³) ≤ 1 + t³ + t⁶/2"
+        },
+        {
+          "id": "c",
+          "text": "1 − t³ ≤ e^(−t³) ≤ 1 − t³ + t⁶/2"
+        },
+        {
+          "id": "d",
+          "text": "1 − t ≤ e^(−t³) ≤ 1 − t + t²/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour t ≥ 0, u = −t³ est négatif ou nul : l'encadrement s'applique avec u² = t⁶. On obtient 1 − t³ ≤ e^(−t³) ≤ 1 − t³ + t⁶/2 ✓. Contrôle pour t = 1 : 0 ≤ e^(−1) ≈ 0,37 ≤ 0,5. Le piège courant : calculer (−t³)² = t⁹ au lieu de t⁶ (on multiplie les exposants), même associé au minorant 1 − t, plus faible mais vrai ; ce majorant est faux en t = 1/2, où 1 − 1/8 + 1/1024 ≈ 0,876 < e^(−1/8) ≈ 0,882. Remplacer u par t³ au lieu de −t³ ne convient pas non plus. Substituer −t au lieu de −t³ n'est pas permis : l'encadrement porte sur e^u avec u = −t³, et 1 − t + t²/2 ≈ 0,63 est déjà inférieur à e^(−1/8) ≈ 0,88 en t = 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x > 0, on pose M(x) = (1/x) ∫ de 0 à x de e^(−t³) dt, valeur moyenne de t ↦ e^(−t³) sur [0 ; x]. On admet que 1 − t³ ≤ e^(−t³) ≤ 1 − t³ + t⁶/2 pour tout t ≥ 0. Quelle est la limite de (M(x) − 1)/x³ quand x tend vers 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "−1/3"
+        },
+        {
+          "id": "c",
+          "text": "−1/4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > 0, les bornes 0 < x sont dans l'ordre croissant : on intègre l'encadrement sur [0 ; x], ce qui donne x − x⁴/4 ≤ ∫ de 0 à x de e^(−t³) dt ≤ x − x⁴/4 + x⁷/14. En divisant par x > 0 : 1 − x³/4 ≤ M(x) ≤ 1 − x³/4 + x⁶/14, puis −1/4 ≤ (M(x) − 1)/x³ ≤ −1/4 + x³/14. Par les gendarmes, la limite vaut −1/4 ✓. Le piège courant : primitiver t³ en t⁴/3, d'où −1/3 ; ou confondre la valeur moyenne M(x) avec la valeur e^(−x³) ≈ 1 − x³ de la fonction en x, d'où −1. Diviser par x au lieu de x³ donne 0 : c'est la limite de (M(x) − 1)/x, pas celle demandée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x > 0, on pose M(x) = (1/x) ∫ de 0 à x de e^(−t³) dt, valeur moyenne de t ↦ e^(−t³) sur [0 ; x]. Quel est le sens de variation de M sur ]0 ; +∞[, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M croît sur ]0 ; +∞[, car M′(x) = (M(x) − e^(−x³))/x et M(x) > e^(−x³)"
+        },
+        {
+          "id": "b",
+          "text": "M décroît sur ]0 ; +∞[, car M′(x) = (e^(−x³) − M(x))/x et M(x) > e^(−x³)"
+        },
+        {
+          "id": "c",
+          "text": "M croît sur ]0 ; +∞[, car M′(x) = e^(−x³)/x, qui est strictement positif"
+        },
+        {
+          "id": "d",
+          "text": "M décroît sur ]0 ; +∞[, car M′(x) = −3x² e^(−x³), qui est strictement négatif"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Posons F(x) = ∫ de 0 à x de e^(−t³) dt : l'intégrande est continu, donc F est dérivable et F′(x) = e^(−x³). Comme M(x) = F(x)/x, M′(x) = (x e^(−x³) − F(x))/x² = (e^(−x³) − M(x))/x. Pour 0 ≤ t < x, on a t³ < x³, donc e^(−t³) > e^(−x³) ; en intégrant sur [0 ; x], bornes dans l'ordre croissant, F(x) > x e^(−x³), soit M(x) > e^(−x³). Donc M′(x) < 0 : M décroît sur ]0 ; +∞[ ✓. Le piège courant : dériver le quotient F(x)/x en F′(x)/x, d'où e^(−x³)/x ; ou se tromper de signe en dérivant 1/x. Dériver l'intégrande au lieu de M donne −3x² e^(−x³) : la conclusion est juste, mais la justification est fausse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose Jₙ = ∫ de 0 à 1 de tⁿ e^(−t³) dt. Quel encadrement de Jₙ est valable pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(n + 1) ≤ Jₙ ≤ e/(n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "1/(e(n + 2)) ≤ Jₙ ≤ 1/(n + 2)"
+        },
+        {
+          "id": "c",
+          "text": "1/(e(n + 1)) ≤ Jₙ ≤ 1/(n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "1/(n + 2) ≤ Jₙ ≤ e/(n + 2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour t ∈ [0 ; 1], 0 ≤ t³ ≤ 1, donc −1 ≤ −t³ ≤ 0 et, exp étant croissante, e^(−1) ≤ e^(−t³) ≤ 1. On multiplie par tⁿ ≥ 0 et on intègre sur [0 ; 1], bornes dans l'ordre croissant, avec ∫ de 0 à 1 de tⁿ dt = 1/(n + 1) : 1/(e(n + 1)) ≤ Jₙ ≤ 1/(n + 1) ✓, d'où lim Jₙ = 0. Contrôle pour n = 0 : 1/e ≈ 0,37 ≤ J₀ ≈ 0,81 ≤ 1. Le piège courant : encadrer e^(−t³) entre 1 et e, comme si l'exposant −t³ était positif ; l'encadrement obtenu est faux dès n = 0 (J₀ < 1). Une primitive tⁿ⁺¹/(n + 2) de tⁿ décale l'indice : 1/(n + 2) est faux comme majorant pour n = 0, et 1/(n + 2) comme minorant pour n = 2 (J₂ ≈ 0,21 < 1/4).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose Jₙ = ∫ de 0 à 1 de tⁿ e^(−t³) dt. En intégrant par parties avec u(t) = e^(−t³) et v′(t) = tⁿ, quelle relation obtient-on pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(n + 1)Jₙ = 1/e − 3Jₙ₊₃"
+        },
+        {
+          "id": "b",
+          "text": "(n + 1)Jₙ = 1/e + 3Jₙ₊₂"
+        },
+        {
+          "id": "c",
+          "text": "(n + 1)Jₙ = 1/e − 3Jₙ₊₂"
+        },
+        {
+          "id": "d",
+          "text": "(n + 1)Jₙ = 1/e + 3Jₙ₊₃"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u et v sont dérivables, de dérivées continues sur [0 ; 1] : u′(t) = −3t² e^(−t³) et v(t) = tⁿ⁺¹/(n + 1). Donc Jₙ = [tⁿ⁺¹ e^(−t³)/(n + 1)] de 0 à 1 + ∫ de 0 à 1 de 3tⁿ⁺³ e^(−t³)/(n + 1) dt = 1/(e(n + 1)) + 3Jₙ₊₃/(n + 1), car tⁿ⁺¹ · t² = tⁿ⁺³ et le crochet vaut e^(−1)/(n + 1) en 1 et 0 en 0. En multipliant par n + 1 : (n + 1)Jₙ = 1/e + 3Jₙ₊₃ ✓. Le piège courant : oublier le signe moins de u′, qui se compense avec celui de la formule d'intégration par parties, d'où − 3Jₙ₊₃ ; ou dériver t³ en 3t, d'où une puissance tⁿ⁺² et Jₙ₊₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n, on pose Jₙ = ∫ de 0 à 1 de tⁿ e^(−t³) dt. On admet que 0 ≤ Jₙ ≤ 1/(n + 1) et (n + 1)Jₙ = 1/e + 3Jₙ₊₃ pour tout entier naturel n. Quelle est la limite de la suite (n Jₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "4/e"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "1/e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "D'après l'encadrement, 0 ≤ Jₙ₊₃ ≤ 1/(n + 4) : Jₙ₊₃ → 0, et de même Jₙ → 0. La relation donne alors (n + 1)Jₙ → 1/e. Enfin n Jₙ = (n + 1)Jₙ − Jₙ tend vers 1/e − 0 = 1/e ✓. Le piège courant : conclure n Jₙ → 0 parce que Jₙ → 0, alors que n → +∞ (forme « ∞ × 0 ») ; ou passer à la limite dans le majorant n/(n + 1) et retenir 1, alors qu'une majoration ne donne pas la limite. Croire que 3Jₙ₊₃ tend vers 3/e, en confondant Jₙ₊₃ avec (n + 3)Jₙ₊₃, mène à 1/e + 3/e = 4/e.",
+      "difficulty": 3
+    }
+  ]
+}

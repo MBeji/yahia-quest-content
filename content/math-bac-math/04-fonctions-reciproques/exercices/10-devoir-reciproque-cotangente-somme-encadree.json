@@ -23,11 +23,11 @@
         },
         {
           "id": "d",
-          "text": "c est strictement décroissante sur I et réalise une bijection de I sur ]−1 ; 1["
+          "text": "c est strictement croissante sur I et réalise une bijection de I sur ]0 ; +∞["
         }
       ],
       "correctOption": "a",
-      "explanation": "c′(x) = (−sin x × sin x − cos x × cos x)/sin²x = −1/sin²x < 0 sur I : c est continue et strictement décroissante. Quand x → 0⁺, cos x → 1 et sin x → 0⁺, donc c(x) → +∞ ; quand x → π⁻, cos x → −1 et sin x → 0⁺, donc c(x) → −∞. Ainsi c(I) = ]−∞ ; +∞[ = ℝ ✓. Piège classique : se tromper de signe dans la dérivée du quotient (on croit c croissante), oublier que cos x est négatif près de π (on trouve ]0 ; +∞[), ou prêter à c les valeurs bornées du cosinus.",
+      "explanation": "c′(x) = (−sin x × sin x − cos x × cos x)/sin²x = −1/sin²x < 0 sur I : c est continue et strictement décroissante. Quand x → 0⁺, cos x → 1 et sin x → 0⁺, donc c(x) → +∞ ; quand x → π⁻, cos x → −1 et sin x → 0⁺, donc c(x) → −∞. Ainsi c(I) = ]−∞ ; +∞[ = ℝ ✓. Piège classique : se tromper de signe dans la dérivée du quotient (on croit c croissante), oublier que cos x est négatif près de π (on trouve ]0 ; +∞[), ou cumuler ces deux erreurs.",
       "difficulty": 2
     },
     {
@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "y = (1/4)(x − √3) + π/6"
+          "text": "y = −4(x − √3) + π/3"
         }
       ],
       "correctOption": "a",
-      "explanation": "c(π/6) = (√3/2)/(1/2) = √3 avec π/6 ∈ ]0 ; π[, donc ψ(√3) = π/6. Comme c′(x) = −1/sin²x, c′(π/6) = −1/(1/4) = −4 ≠ 0 : ψ est dérivable en √3 et ψ′(√3) = 1/c′(π/6) = −1/4. La tangente a pour équation y = −(1/4)(x − √3) + π/6 ✓. Piège classique : prendre la pente de c au lieu de son inverse (−4), confondre cotangente et tangente (tan(π/3) = √3 conduirait à π/3), ou perdre le signe de la pente.",
+      "explanation": "c(π/6) = (√3/2)/(1/2) = √3 avec π/6 ∈ ]0 ; π[, donc ψ(√3) = π/6. Comme c′(x) = −1/sin²x, c′(π/6) = −1/(1/4) = −4 ≠ 0 : ψ est dérivable en √3 et ψ′(√3) = 1/c′(π/6) = −1/4. La tangente a pour équation y = −(1/4)(x − √3) + π/6 ✓. Piège classique : prendre la pente de c au lieu de son inverse (−4), confondre cotangente et tangente (tan(π/3) = √3 conduirait à π/3), ou commettre les deux erreurs à la fois.",
       "difficulty": 2
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit ψ la réciproque de la fonction cotangente c : x ↦ cos x/sin x sur ]0 ; π[ ; on admet que ψ′(x) = −1/(1 + x²) pour tout réel x. On pose F(x) = ψ(√x) pour x ≥ 0. Que vaut F′(x) pour x > 0 ?",
+      "prompt": "On note ψ la fonction réciproque de la cotangente (x ↦ cos x/sin x sur ]0 ; π[), de dérivée t ↦ −1/(1 + t²). Pour x positif, F(x) = ψ(√x). Quelle est l'expression de F′(x) lorsque x > 0 ?",
       "options": [
         {
           "id": "a",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "F′(x) = 1/(2√x(1 + x))"
+          "text": "F′(x) = 1/(2√x(1 + x²))"
         }
       ],
       "correctOption": "a",
-      "explanation": "Sur ]0 ; +∞[, x ↦ √x est dérivable de dérivée 1/(2√x), et ψ est dérivable sur ℝ. Par la dérivée d'une composée, F′(x) = (1/(2√x)) × ψ′(√x) = (1/(2√x)) × (−1/(1 + (√x)²)) = −1/(2√x(1 + x)) ✓. Piège classique : oublier la dérivée intérieure 1/(2√x), écrire (√x)² = x² au lieu de x, ou perdre le signe de ψ′.",
+      "explanation": "Sur ]0 ; +∞[, x ↦ √x est dérivable de dérivée 1/(2√x), et ψ est dérivable sur ℝ. Par la dérivée d'une composée, F′(x) = (1/(2√x)) × ψ′(√x) = (1/(2√x)) × (−1/(1 + (√x)²)) = −1/(2√x(1 + x)) ✓. Piège classique : oublier la dérivée intérieure 1/(2√x), écrire (√x)² = x² au lieu de x, ou perdre en plus le signe de ψ′ (on obtient 1/(2√x(1 + x²))).",
       "difficulty": 2
     },
     {
@@ -107,7 +107,7 @@
       "options": [
         {
           "id": "a",
-          "text": "−π/2"
+          "text": "3π/4"
         },
         {
           "id": "b",
@@ -115,7 +115,7 @@
         },
         {
           "id": "c",
-          "text": "π"
+          "text": "4π/3"
         },
         {
           "id": "d",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Posons K(x) = ψ(x) + ψ(1/x) pour x < 0. Alors K′(x) = −1/(1 + x²) + (−1/x²) × (−1/(1 + 1/x²)) = −1/(1 + x²) + 1/(x² + 1) = 0 : K est constante sur l'intervalle ]−∞ ; 0[ (accroissements finis), mais rien ne dit que cette constante soit celle de ]0 ; +∞[, car ℝ* n'est pas un intervalle. Comme c(3π/4) = (−√2/2)/(√2/2) = −1, ψ(−1) = 3π/4, donc ψ(−2) + ψ(−1/2) = K(−2) = K(−1) = 2ψ(−1) = 3π/2 ✓. Piège classique : reprendre la constante obtenue pour x > 0 en croyant qu'une dérivée nulle sur ℝ* suffit ; ou croire la somme impaire en x et changer son signe, alors que ψ prend ses valeurs dans ]0 ; π[, ce qui rend la somme positive.",
+      "explanation": "Posons K(x) = ψ(x) + ψ(1/x) pour x < 0. Alors K′(x) = −1/(1 + x²) + (−1/x²) × (−1/(1 + 1/x²)) = −1/(1 + x²) + 1/(x² + 1) = 0 : K est constante sur l'intervalle ]−∞ ; 0[ (accroissements finis), mais rien ne dit que cette constante soit celle de ]0 ; +∞[, car ℝ* n'est pas un intervalle. Comme c(3π/4) = (−√2/2)/(√2/2) = −1, ψ(−1) = 3π/4, donc ψ(−2) + ψ(−1/2) = K(−2) = K(−1) = 2ψ(−1) = 3π/2 ✓. Piège classique : reprendre la constante obtenue pour x > 0 en croyant qu'une dérivée nulle sur ℝ* suffit ; oublier que K(−1) compte deux fois ψ(−1) (on trouve 3π/4) ; ou lire ψ(−1) = 2π/3, en confondant cot(2π/3) = −√3/3 avec −1 (on trouve 4π/3).",
       "difficulty": 3
     },
     {
@@ -159,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "(b − a)/(1 + a²) ≤ ψ(a) − ψ(b) ≤ (b − a)/(1 + b²)"
+          "text": "−(b − a)/(1 + a²) ≤ ψ(a) − ψ(b) ≤ −(b − a)/(1 + b²)"
         },
         {
           "id": "c",
@@ -167,11 +167,11 @@
         },
         {
           "id": "d",
-          "text": "(b − a)(1 + a²) ≤ ψ(a) − ψ(b) ≤ (b − a)(1 + b²)"
+          "text": "(b − a)(1 + a²) ≤ ψ(b) − ψ(a) ≤ (b − a)(1 + b²)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour t ∈ [a ; b] ⊂ [0 ; +∞[, on a a² ≤ t² ≤ b², donc 1/(1 + b²) ≤ 1/(1 + t²) ≤ 1/(1 + a²), soit −1/(1 + a²) ≤ ψ′(t) ≤ −1/(1 + b²). L'inégalité des accroissements finis sur [a ; b] donne −(b − a)/(1 + a²) ≤ ψ(b) − ψ(a) ≤ −(b − a)/(1 + b²), et en multipliant par −1 : (b − a)/(1 + b²) ≤ ψ(a) − ψ(b) ≤ (b − a)/(1 + a²) ✓. Piège classique : oublier que ψ′ est négative (ψ(b) − ψ(a) est négatif), échanger les bornes en oubliant que t ↦ 1/(1 + t²) décroît sur [0 ; +∞[, ou utiliser la dérivée de c, −(1 + c²), au lieu de celle de ψ.",
+      "explanation": "Pour t ∈ [a ; b] ⊂ [0 ; +∞[, on a a² ≤ t² ≤ b², donc 1/(1 + b²) ≤ 1/(1 + t²) ≤ 1/(1 + a²), soit −1/(1 + a²) ≤ ψ′(t) ≤ −1/(1 + b²). L'inégalité des accroissements finis sur [a ; b] donne −(b − a)/(1 + a²) ≤ ψ(b) − ψ(a) ≤ −(b − a)/(1 + b²), et en multipliant par −1 : (b − a)/(1 + b²) ≤ ψ(a) − ψ(b) ≤ (b − a)/(1 + a²) ✓. Piège classique : passer de ψ(b) − ψ(a) à ψ(a) − ψ(b) sans changer les signes des bornes ; oublier que ψ′ est négative et encadrer ψ(b) − ψ(a), qui est négatif, par des nombres positifs ; ou utiliser des facteurs 1 + t², venus de la dérivée de c, au lieu de ceux de ψ′.",
       "difficulty": 3
     },
     {

@@ -1,5 +1,5 @@
 {
-  "title": "⚔️ Boss de devoir ⭐⭐⭐ : quatre questions indépendantes — racines de l'unité, module, suite complexe et équation fonctionnelle",
+  "title": "⚔️ Boss du devoir ⭐⭐⭐ : quatre questions indépendantes — racines de l'unité, module, suite complexe et équation fonctionnelle",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme j³ = e^(i2π) = 1, les puissances de j se répètent de 3 en 3 : jⁿ ne dépend que du reste de n dans la division par 3. Si n = 3p, jⁿ = (j³)ᵖ = 1 et j²ⁿ = 1, donc S_n = 3. Si n = 3p + 1, S_n = 1 + j + j² = 0. Si n = 3p + 2, jⁿ = j² et j²ⁿ = j⁴ = j, donc S_n = 1 + j² + j = 0. Ainsi S_n = 3 quand n est un multiple de 3, et S_n = 0 sinon ✓ (contrôle : S₃ = 1 + 1 + 1 = 3). Piège courant : appliquer 1 + j + j² = 0 à tous les n sans regarder le reste de n modulo 3 ; ou raisonner sur la parité de n, alors que la période des puissances de j est 3, et non 2.",
+      "explanation": "Comme j³ = e^(i2π) = 1, les puissances de j se répètent de 3 en 3 : jⁿ ne dépend que du reste de n dans la division par 3. Si n = 3p, jⁿ = (j³)ᵖ = 1 et j²ⁿ = 1, donc S_n = 3. Si n = 3p + 1, S_n = 1 + j + j² = 0. Si n = 3p + 2, jⁿ = j² et j²ⁿ = j⁴ = j, donc S_n = 1 + j² + j = 0. Ainsi S_n = 3 quand n est un multiple de 3, et S_n = 0 sinon ✓ (contrôle : S₃ = 1 + 1 + 1 = 3). Piège courant : appliquer 1 + j + j² = 0 à tous les n sans regarder le reste de n modulo 3 ; ou raisonner sur la parité de n, alors que la période des puissances de j est 3, et non 2 ; ou inverser les deux cas (S_n = 0 pour n multiple de 3), alors que c'est justement pour n = 3p que les trois termes valent 1.",
       "difficulty": 2
     },
     {
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Soit t > 0. On définit s₀ = t et s_(k+1) = √(s_k) : l'égalité de l'énoncé appliquée à s_(k+1) donne g(s_k) = g(s_(k+1)), donc la suite (g(s_k)) est constante, égale à g(t). Or s_k = e^((ln t)/2^k) tend vers e⁰ = 1. Si g est continue en 1, on peut passer à la limite : g(s_k) tend vers g(1), d'où g(t) = g(1) ✓ — g est constante sur ]0 ; +∞[. Sans continuité au point limite 1, ce passage est interdit, et les trois autres hypothèses ne suffisent pas : la fonction égale à 0 sur [0 ; 1] et à 1 sur ]1 ; +∞[ vérifie g(t²) = g(t) (t et t² sont du même côté de 1), elle est continue en 0, bornée, vérifie g(0) = g(1), et n'est pas constante. Piège courant : écrire « s_k tend vers 1, donc g(s_k) tend vers g(1) » sans invoquer la continuité de g en 1 — et c'est bien en 1, la limite de (s_k), qu'elle est nécessaire, pas en 0.",
+      "explanation": "Soit t > 0. On définit s₀ = t et s_(k+1) = √(s_k) : l'égalité de l'énoncé appliquée à s_(k+1) donne g(s_k) = g(s_(k+1)), donc la suite (g(s_k)) est constante, égale à g(t). Or ln(s_(k+1)) = (1/2) ln(s_k) : la suite (ln s_k) est géométrique de raison 1/2, elle tend vers 0, donc s_k tend vers 1. Si g est continue en 1, on peut passer à la limite : g(s_k) tend vers g(1), d'où g(t) = g(1) ✓ — g est constante sur ]0 ; +∞[. Sans continuité au point limite 1, ce passage est interdit, et les trois autres hypothèses ne suffisent pas : la fonction égale à 0 sur [0 ; 1] et à 1 sur ]1 ; +∞[ vérifie g(t²) = g(t) (t et t² sont du même côté de 1), elle est continue en 0, bornée, vérifie g(0) = g(1), et n'est pas constante. Piège courant : écrire « s_k tend vers 1, donc g(s_k) tend vers g(1) » sans invoquer la continuité de g en 1 — et c'est bien en 1, la limite de (s_k), qu'elle est nécessaire, pas en 0.",
       "difficulty": 3
     }
   ]

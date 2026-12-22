@@ -1,5 +1,5 @@
 {
-  "title": "⚔️ Exercice de devoir ⭐⭐⭐ : Corrélation, droite de régression et ajustement par Z = ln Y — lequel retenir ?",
+  "title": "⚔️ Exercice de devoir ⭐⭐⭐ : Corrélation, droite de régression et ajustement exponentiel par Z = ln Y",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -111,43 +111,43 @@
         },
         {
           "id": "b",
-          "text": "12 cm²"
-        },
-        {
-          "id": "c",
           "text": "66 cm²"
         },
         {
-          "id": "d",
-          "text": "79 cm²"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "On calcule cov(X, Z) = 35,671/5 − 3 × 1,9792 = 1,1966, puis a = 1,1966/2 ≈ 0,598 et b = 1,9792 − 0,5983 × 3 ≈ 0,184 : la droite est z = 0,598x + 0,184. Comme z = ln y, on revient à Y par l'exponentielle : y = e^(0,598x + 0,184). Pour x = 7, z = 4,186 + 0,184 = 4,370 et y = e^4,370 ≈ 79 cm². Vérification : la même formule au jour 5 donne e^3,174 ≈ 23,9, proche des 23 cm² observés ✓. Le piège courant : rendre z ≈ 4 sans revenir à Y, ou écrire e^(0,598x) + 0,184 au lieu de e^(0,598x + 0,184), ce qui donne environ 66.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain, X désignant le rang du jour de mesure. Deux ajustements sont possibles : un ajustement affine de Y en X, pour lequel ρ_XY ≈ 0,955, et un ajustement affine de Z = ln Y en X, pour lequel ρ_XZ ≈ 0,991, ramené ensuite à Y par l'exponentielle. Lequel faut-il retenir pour prévoir la surface, et sur quel critère ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "L'un ou l'autre, car ρ_XY et ρ_XZ dépassent tous deux √3/2"
-        },
-        {
-          "id": "b",
-          "text": "L'ajustement affine, car la covariance de (X, Y) dépasse de loin celle de (X, Z)"
-        },
-        {
           "id": "c",
-          "text": "L'ajustement exponentiel, car ρ_XZ est plus proche de 1 que ρ_XY"
+          "text": "79 cm²"
         },
         {
           "id": "d",
-          "text": "L'ajustement affine, car ρ_XY dépasse déjà √3/2 et la droite est plus simple"
+          "text": "214 cm²"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le seuil √3/2 ≈ 0,866 dit seulement si un ajustement est acceptable ; il ne classe pas deux ajustements acceptables. Pour les départager, on compare les coefficients de corrélation des séries ajustées : ρ_XZ ≈ 0,991 est plus proche de 1 que ρ_XY ≈ 0,955, donc les points (xᵢ ; ln yᵢ) sont mieux alignés et l'ajustement exponentiel est le plus pertinent. Vérification : 1 − 0,991 = 0,009 < 1 − 0,955 = 0,045 ✓. Le piège courant : conclure « les deux se valent » parce que les deux coefficients franchissent le seuil, ou comparer les covariances, qui dépendent des unités et de l'échelle de Y.",
+      "explanation": "On calcule cov(X, Z) = 35,671/5 − 3 × 1,9792 = 7,1342 − 5,9376 = 1,1966, puis a = cov(X, Z)/V(X) = 1,1966/2 = 0,5983 ≈ 0,598. L'ordonnée à l'origine se calcule avec a non arrondi : b = Z̄ − aX̄ = 1,9792 − 0,5983 × 3 = 0,1843 ≈ 0,184. La droite est donc z = 0,598x + 0,184. Comme z = ln y, on revient à Y par l'exponentielle : y = e^(0,598x + 0,184). Pour x = 7, z = 4,186 + 0,184 = 4,370 et y = e^4,370 ≈ 79 cm² (avec les coefficients non arrondis, z ≈ 4,372 et y ≈ 79 aussi). Vérification : la même formule au jour 5 donne e^3,174 ≈ 23,9, proche des 23 cm² observés ✓. Les pièges courants : lire z ≈ 4,37 comme la surface, sans revenir à Y, ce qui donne 4 ; oublier b dans l'exposant, ou l'ajouter hors de l'exponentielle, ce qui donne e^4,186 ≈ 65,8 ou 65,9, soit environ 66 ; diviser la covariance par σ_X ≈ 1,414 au lieu de V(X) = 2, d'où a ≈ 0,846, b ≈ −0,559, z ≈ 5,364 et environ 214.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un laboratoire suit la surface Y, en cm², couverte par une moisissure sur une tranche de pain, X désignant le rang du jour de mesure. En posant Z = ln Y, on a obtenu l'ajustement exponentiel y = e^(0,598x + 0,184). On dispose des coefficients de corrélation ρ_XY ≈ 0,955 pour la série (X, Y) et ρ_XZ ≈ 0,991 pour la série (X, Z). Selon le critère du cours, quel argument justifie cet ajustement exponentiel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ρ_XZ ≈ 0,991 dépasse √3/2 ≈ 0,866, ce qui justifie l'ajustement exponentiel"
+        },
+        {
+          "id": "b",
+          "text": "ρ_XY ≈ 0,955 dépasse √3/2 ≈ 0,866, ce qui justifie l'ajustement exponentiel"
+        },
+        {
+          "id": "c",
+          "text": "Le nuage de (X, Y) paraît incurvé, ce qui justifie à lui seul l'ajustement exponentiel"
+        },
+        {
+          "id": "d",
+          "text": "cov(X, Z) est positive, ce qui justifie l'ajustement exponentiel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'ajustement exponentiel est un ajustement affine de Z = ln Y en X, ramené ensuite à Y. Le coefficient qui le justifie est donc celui de la série ajustée, (X, Z) : ρ_XZ ≈ 0,991 > √3/2 ≈ 0,866, l'ajustement est justifié. Vérification : 0,991 − 0,866 = 0,125 > 0 ✓. Le coefficient ρ_XY ne concerne que la droite de Y en X, pas la série (X, Z). Le signe de la covariance dit seulement que X et Z varient dans le même sens, pas que les points sont alignés. Le piège courant : s'en tenir à l'allure du nuage sans critère chiffré ; l'allure suggère le changement de variable, mais c'est la comparaison de ρ_XZ au seuil qui le valide.",
       "difficulty": 3
     }
   ]

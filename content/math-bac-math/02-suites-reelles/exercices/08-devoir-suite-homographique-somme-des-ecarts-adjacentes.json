@@ -117,7 +117,7 @@
         },
         {
           "id": "c",
-          "text": "0 < 2 − uₙ ≤ (2/3)ⁿ"
+          "text": "0 < 2 − uₙ ≤ 2/5^(n+1)"
         },
         {
           "id": "d",
@@ -125,7 +125,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Comme uₙ ≥ 0, on a uₙ + 3 ≥ 3, donc 0 < 2 − uₙ₊₁ ≤ (2 − uₙ)/3 : d'un rang au suivant, l'écart à 2 est au moins divisé par 3. Avec 2 − u₀ = 2, une récurrence donne 0 < 2 − uₙ ≤ 2 × (1/3)ⁿ = 2/3ⁿ ✓ (contrôle : 2 − u₁ = 2/3). Le piège classique : minorer uₙ + 3 par 5 comme si uₙ valait déjà 2, alors que uₙ < 2 ; décaler l'exposant d'un rang (l'inégalité tombe dès n = 0) ; ou élever aussi le 2 à la puissance n.",
+      "explanation": "Comme uₙ ≥ 0, on a uₙ + 3 ≥ 3, donc 0 < 2 − uₙ₊₁ ≤ (2 − uₙ)/3 : d'un rang au suivant, l'écart à 2 est au moins divisé par 3. Avec 2 − u₀ = 2, une récurrence donne 0 < 2 − uₙ ≤ 2 × (1/3)ⁿ = 2/3ⁿ ✓ (contrôle : 2 − u₁ = 2/3). Le piège classique : minorer uₙ + 3 par 5 comme si uₙ valait déjà 2, alors que uₙ < 2 ; décaler l'exposant d'un rang (l'inégalité tombe dès n = 0, puisque 2 − u₀ = 2) ; ou cumuler les deux erreurs, minoration par 5 et décalage.",
       "difficulty": 3
     },
     {
@@ -169,11 +169,11 @@
         },
         {
           "id": "d",
-          "text": "(bₙ) décroît, mais bₙ − aₙ tend vers 1 : les deux suites ne sont pas adjacentes"
+          "text": "(bₙ) croît, et bₙ − aₙ tend vers 1 : les deux suites ne sont pas adjacentes"
         }
       ],
       "correctOption": "c",
-      "explanation": "bₙ₊₁ − bₙ = (2 − uₙ₊₁) + (2 − uₙ₊₁)/2 − (2 − uₙ)/2 = (3/2)(2 − uₙ₊₁) − (1/2)(2 − uₙ) ≤ (3/2) × (2 − uₙ)/3 − (1/2)(2 − uₙ) = 0 : (bₙ) est décroissante. (aₙ) est croissante, car on lui ajoute des termes positifs, et aₙ ≤ bₙ. Enfin bₙ − aₙ = (2 − uₙ)/2 : l'écart 2 − uₙ est positif et au moins divisé par 3 à chaque rang, il tend vers 0. Les deux suites sont adjacentes ✓. Le piège classique : déclarer deux suites adjacentes sur le seul écart qui tend vers 0, sans établir les sens de variation ; ou croire (bₙ) croissante parce qu'elle contient la somme croissante (aₙ), en oubliant le terme (2 − uₙ)/2 qui diminue.",
+      "explanation": "bₙ₊₁ − bₙ = (2 − uₙ₊₁) + (2 − uₙ₊₁)/2 − (2 − uₙ)/2 = (3/2)(2 − uₙ₊₁) − (1/2)(2 − uₙ) ≤ (3/2) × (2 − uₙ)/3 − (1/2)(2 − uₙ) = 0 : (bₙ) est décroissante. (aₙ) est croissante, car on lui ajoute des termes positifs, et aₙ ≤ bₙ. Enfin bₙ − aₙ = (2 − uₙ)/2 : l'écart 2 − uₙ est positif et au moins divisé par 3 à chaque rang, il tend vers 0. Les deux suites sont adjacentes ✓. Le piège classique : déclarer deux suites adjacentes sur le seul écart qui tend vers 0, sans établir les sens de variation ; ou croire (bₙ) croissante parce qu'elle contient la somme croissante (aₙ), en oubliant le terme (2 − uₙ)/2 qui diminue ; ou calculer la limite de bₙ − aₙ = (2 − uₙ)/2 en faisant tendre uₙ vers 0 au lieu de 2, ce qui donne 1 (erreur qui, jointe à la croissance supposée de (bₙ), mène à la dernière affirmation).",
       "difficulty": 3
     },
     {
