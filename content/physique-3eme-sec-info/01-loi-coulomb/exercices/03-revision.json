@@ -1,0 +1,190 @@
+{
+  "title": "⭐⭐ Révision (type examen) : La loi de Coulomb",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Deux charges ponctuelles exercent l'une sur l'autre une force F. Associe chaque changement à la nouvelle valeur de la force.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "On double la distance"
+        },
+        {
+          "id": "l2",
+          "text": "On triple la charge q₁"
+        },
+        {
+          "id": "l3",
+          "text": "On divise la distance par 3"
+        },
+        {
+          "id": "l4",
+          "text": "On double q₁ et la distance"
+        },
+        {
+          "id": "r1",
+          "text": "F / 4"
+        },
+        {
+          "id": "r2",
+          "text": "3F"
+        },
+        {
+          "id": "r3",
+          "text": "9F"
+        },
+        {
+          "id": "r4",
+          "text": "F / 2"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "difficulty": 1,
+      "explanation": "F est proportionnelle au produit des charges et à 1/r². Distance doublée : F/4. q₁ triplée : 3F. Distance divisée par 3 : 9F. q₁ et distance doublées : le facteur est 2/2² = 1/2, soit F/2."
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un atome d'hydrogène, l'électron (charge −e) est à 0,50·10⁻¹⁰ m du proton (charge +e). Calcule la valeur de la force électrique, en 10⁻⁸ N. (e = 1,6·10⁻¹⁹ C ; k = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 9.2,
+        "tolerance": 0.1,
+        "unit": "× 10⁻⁸ N"
+      },
+      "explanation": "F = k·e² / r² = 9·10⁹ × (1,6·10⁻¹⁹)² / (0,50·10⁻¹⁰)² = 2,3·10⁻²⁸ / 2,5·10⁻²¹ ≈ 9,2·10⁻⁸ N ✓. Elle est attractive, les signes étant contraires.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Pour calculer la force totale exercée par deux charges sur une troisième, remets les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer la charge étudiée et les deux charges qui agissent sur elle"
+        },
+        {
+          "id": "b",
+          "text": "Calculer la valeur de chaque force par la loi de Coulomb"
+        },
+        {
+          "id": "c",
+          "text": "Tracer chaque force au point d’application, avec son sens d’attraction ou de répulsion"
+        },
+        {
+          "id": "d",
+          "text": "Projeter les deux forces tracées sur deux axes et ajouter les composantes"
+        },
+        {
+          "id": "e",
+          "text": "En déduire la valeur de la résultante à partir de ses deux composantes"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "difficulty": 2,
+      "explanation": "On identifie d'abord le système, on calcule chaque force séparément, on la représente, puis on projette. La valeur de la somme ne vient qu'à la fin, à partir de ses composantes."
+    },
+    {
+      "prompt": "Une boule de masse 0,10 g est déviée par une force électrique horizontale de 3,6·10⁻⁴ N. Quel angle son fil fait-il avec la verticale ? (g = 9,8 N·kg⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "20°"
+        },
+        {
+          "id": "b",
+          "text": "22°",
+          "misconceptionTag": "phys.elec.pendule-tan-remplace-par-sin-cos"
+        },
+        {
+          "id": "c",
+          "text": "68°",
+          "misconceptionTag": "phys.elec.pendule-tan-remplace-par-sin-cos"
+        },
+        {
+          "id": "d",
+          "text": "70°"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "tan α = F / (m·g) = 3,6·10⁻⁴ / 9,8·10⁻⁴ ≈ 0,37, donc α ≈ 20° ✓. La force horizontale est divisée par le poids, et c'est la tangente, pas le sinus ni le cosinus.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sur la loi de Coulomb sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle s’applique à des charges immobiles."
+        },
+        {
+          "id": "b",
+          "text": "Elle vaut à l’échelle des atomes comme à celle des boules de laboratoire."
+        },
+        {
+          "id": "c",
+          "text": "Elle ne concerne que des charges de même signe."
+        },
+        {
+          "id": "d",
+          "text": "Elle convient à des objets non ponctuels très éloignés devant leur taille."
+        },
+        {
+          "id": "e",
+          "text": "La constante k garde la même valeur dans tous les milieux."
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "difficulty": 2,
+      "explanation": "La loi suppose les charges au repos, elle vaut au microscopique comme au macroscopique et aussi pour des objets petits devant leur distance. Elle décrit l'attraction comme la répulsion, et k dépend du milieu (9·10⁹ dans le vide ou l'air)."
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boule de masse 0,20 g et de charge +5,0 nC repose sur un support. Un bâton négatif est placé à 3,0 cm au-dessus d'elle. Quelle valeur absolue minimale sa charge ponctuelle doit-elle avoir, en nanocoulombs, pour soulever la boule ? (g = 9,8 N·kg⁻¹ ; k = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 39,
+        "tolerance": 1,
+        "unit": "nC"
+      },
+      "explanation": "La boule décolle quand F ≥ m·g = 1,96·10⁻³ N. Donc |q′| = m·g·r² / (k·q) = 1,96·10⁻³ × (0,030)² / (9·10⁹ × 5,0·10⁻⁹) ≈ 3,9·10⁻⁸ C, soit 39 nC ✓.",
+      "difficulty": 2
+    }
+  ]
+}

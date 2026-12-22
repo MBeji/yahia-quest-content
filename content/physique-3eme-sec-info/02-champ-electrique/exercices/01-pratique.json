@@ -1,0 +1,137 @@
+{
+  "title": "⭐ Exercice : Premiers pas dans le champ électrique",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une charge q = +5,0·10⁻⁹ C est placée dans un champ électrique de valeur 4,0·10⁴ V·m⁻¹. Quelle est la valeur de la force électrique qu'elle subit, en micronewtons (µN) ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 1,
+        "unit": "µN"
+      },
+      "explanation": "F = |q|·E = 5,0·10⁻⁹ × 4,0·10⁴ = 2,0·10⁻⁴ N. Comme 1 µN = 10⁻⁶ N, cela fait 200 µN.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un proton (charge +e) et un électron (charge −e) sont placés tour à tour au même point d'un champ électrique. Comment se comparent les deux forces électriques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Même sens et même valeur",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "b",
+          "text": "Sens contraires et même valeur"
+        },
+        {
+          "id": "c",
+          "text": "Sens contraires, plus grande sur le proton, plus lourd",
+          "misconceptionTag": "phys.elec.force-electrique-depend-de-la-masse"
+        },
+        {
+          "id": "d",
+          "text": "Sens contraires, plus grande sur l'électron, plus léger",
+          "misconceptionTag": "phys.elec.force-electrique-depend-de-la-masse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F⃗ = q·E⃗ : le champ est le même et les charges sont opposées, donc les forces sont opposées, de même valeur e·E. La masse n'intervient pas dans la force électrique ; elle jouerait seulement sur le mouvement qui suit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe de la figure est une ligne de champ. Quel vecteur peut représenter le champ électrique au point M ?\n<svg viewBox=\"0 0 340 230\"><title>Une ligne de champ courbe orientée de la gauche vers la droite et quatre vecteurs numérotés tracés en M</title><path d=\"M20 30 Q170 200 320 70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"236,119.3 228.6,125.7 226.2,118.1\" fill=\"#0f172a\"/><line x1=\"110\" y1=\"105\" x2=\"65\" y2=\"81\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><polygon points=\"58.8,77.7 68.6,78.4 64.9,85.5\" fill=\"#c2410c\"/><text x=\"45.6\" y=\"74.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"110\" y1=\"105\" x2=\"134\" y2=\"60\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><polygon points=\"137.3,53.8 136.6,63.6 129.5,59.9\" fill=\"#c2410c\"/><text x=\"144.4\" y=\"44.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"110\" y1=\"105\" x2=\"155\" y2=\"129\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><polygon points=\"161.2,132.3 151.4,131.6 155.1,124.5\" fill=\"#c2410c\"/><text x=\"174.4\" y=\"143.4\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"110\" y1=\"105\" x2=\"110\" y2=\"156\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><polygon points=\"110,163 106,154 114,154\" fill=\"#c2410c\"/><text x=\"110\" y=\"182\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><circle cx=\"110\" cy=\"105\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"96\" y=\"121\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le vecteur 1"
+        },
+        {
+          "id": "b",
+          "text": "Le vecteur 2",
+          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+        },
+        {
+          "id": "c",
+          "text": "Le vecteur 3"
+        },
+        {
+          "id": "d",
+          "text": "Le vecteur 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En M, E⃗ est tangent à la ligne de champ et orienté comme elle, de la gauche vers la droite : c'est le vecteur 3. Le vecteur 1 est bien tangent mais de sens opposé ; le vecteur 2 est perpendiculaire à la ligne ; le vecteur 4 la coupe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux plaques métalliques verticales sont face à face. La plaque de gauche est reliée au pôle négatif d'un générateur, celle de droite au pôle positif. Comment est le champ entre elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Horizontal, de la plaque de droite vers celle de gauche"
+        },
+        {
+          "id": "b",
+          "text": "Horizontal, de la plaque de gauche vers celle de droite"
+        },
+        {
+          "id": "c",
+          "text": "Vertical, dirigé vers le bas",
+          "misconceptionTag": "phys.elec.uniforme-lignes-paralleles-aux-plaques"
+        },
+        {
+          "id": "d",
+          "text": "Vertical, dirigé vers le haut",
+          "misconceptionTag": "phys.elec.uniforme-lignes-paralleles-aux-plaques"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les lignes de champ sont perpendiculaires aux plaques, donc ici horizontales, et orientées de la plaque positive vers la plaque négative : de la droite vers la gauche.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une charge ponctuelle q = +8,0·10⁻⁹ C crée un champ au point M situé à 3,0 cm d'elle. Quelle est la valeur de ce champ, en kV·m⁻¹ ? (k = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 80,
+        "tolerance": 0.5,
+        "unit": "kV·m⁻¹"
+      },
+      "explanation": "r = 3,0·10⁻² m, donc r² = 9,0·10⁻⁴ m². E = k·|q| / r² = 9·10⁹ × 8,0·10⁻⁹ / 9,0·10⁻⁴ = 72 / 9,0·10⁻⁴ = 8,0·10⁴ V·m⁻¹, soit 80 kV·m⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'huile, près d'une pointe chargée, les grains de semoule s'alignent. Quelle explication est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque grain prend la charge de la pointe et s'en éloigne en ligne droite",
+          "misconceptionTag": "phys.elec.grains-charges-globalement"
+        },
+        {
+          "id": "b",
+          "text": "Chaque grain prend une charge contraire à celle de la pointe et fonce vers elle",
+          "misconceptionTag": "phys.elec.grains-charges-globalement"
+        },
+        {
+          "id": "c",
+          "text": "Chaque grain porte deux pôles et se place perpendiculairement au champ",
+          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+        },
+        {
+          "id": "d",
+          "text": "Chaque grain porte deux pôles et s'oriente dans la direction du champ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le grain s'électrise par influence : un pôle + et un pôle − apparaissent à ses extrémités, sans changer sa charge totale. Les deux forces opposées sur ces pôles le font tourner jusqu'à la direction de E⃗ : les grains dessinent les lignes de champ.",
+      "difficulty": 2
+    }
+  ]
+}
