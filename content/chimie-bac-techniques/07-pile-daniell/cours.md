@@ -157,10 +157,8 @@ Comment écrire chaque dessin sans ambiguïté ?
 **Symbole et équation associée** — Le symbole s'écrit Red₁ | Ox₁ || Ox₂ | Red₂ : « | » sépare deux phases, « || » représente la jonction. L'équation associée est Red₁ + Ox₂ ⇄ Ox₁ + Red₂ : chaque réducteur est du même côté dans le symbole et dans l'équation.
 :::
 
-| Dessin | Symbole | Équation associée |
-| --- | --- | --- |
-| cuivre à gauche | Cu \| Cu²⁺ (0,10 mol·L⁻¹) \|\| Zn²⁺ (0,02 mol·L⁻¹) \| Zn | Cu + Zn²⁺ ⇄ Cu²⁺ + Zn |
-| zinc à gauche | Zn \| Zn²⁺ (0,02 mol·L⁻¹) \|\| Cu²⁺ (0,10 mol·L⁻¹) \| Cu | Zn + Cu²⁺ ⇄ Zn²⁺ + Cu |
+- **Cuivre à gauche** : Cu | Cu²⁺ (0,10 mol·L⁻¹) || Zn²⁺ (0,02 mol·L⁻¹) | Zn ; équation associée Cu + Zn²⁺ ⇄ Cu²⁺ + Zn.
+- **Zinc à gauche** : Zn | Zn²⁺ (0,02 mol·L⁻¹) || Cu²⁺ (0,10 mol·L⁻¹) | Cu ; équation associée Zn + Cu²⁺ ⇄ Zn²⁺ + Cu.
 
 ::: exemple Écrire la pile avec le cuivre à gauche
 
@@ -172,7 +170,7 @@ Comment écrire chaque dessin sans ambiguïté ?
 :::
 
 ::: piege
-**Erreur : associer toujours Zn + Cu²⁺ ⇄ Zn²⁺ + Cu à la pile Daniell.** C'est l'équation la plus familière, mais elle correspond au seul dessin où le zinc est à gauche.
+**Erreur : associer toujours Zn + Cu²⁺ ⇄ Zn²⁺ + Cu à la pile Daniell.** C'est l'équation la plus familière, mais elle correspond au seul dessin où le zinc est à gauche. Elle ne dit pas non plus quelle réaction a lieu : c'est le signe de E, étudié dans la notion suivante, qui le dira.
 :::
 
 ::: verifie À toi : de l'équation au symbole
@@ -242,11 +240,11 @@ Que garder de la pile Daniell pour construire d'autres piles ?
 
 Valeurs mesurées, aux concentrations indiquées (les mêmes dans les deux compartiments) :
 
-| Pile | Concentration (mol·L⁻¹) | E (V) | Métal oxydé |
-| --- | --- | --- | --- |
-| Zn \| Zn²⁺ \|\| Pb²⁺ \| Pb | 0,10 | +0,64 | Zn |
-| Cu \| Cu²⁺ \|\| Pb²⁺ \| Pb | 1,0 | −0,47 | Pb |
-| Fe \| Fe²⁺ \|\| Zn²⁺ \| Zn | 0,010 | −0,35 | Zn |
+| Métal de gauche | Métal de droite | Concentration (mol·L⁻¹) | E (V) | Métal oxydé |
+| --- | --- | --- | --- | --- |
+| Zn | Pb | 0,10 | +0,64 | Zn |
+| Cu | Pb | 1,0 | −0,47 | Pb |
+| Fe | Zn | 0,010 | −0,35 | Zn |
 
 ::: exemple Lire le métal oxydé
 
@@ -296,6 +294,8 @@ Données : M(Pb) = 207,2 g·mol⁻¹ ; M(Zn) = 65,4 g·mol⁻¹.
 4. La lame de zinc perd 4,0·10⁻³ × 65,4 = 0,262 g ; il a circulé 8,0·10⁻³ mol d'électrons.
 
 :::
+
+Si l'intensité reste constante, le nombre d'électrons qui passent, donc x, est proportionnel à la durée.
 
 ::: piege
 **Erreur : prendre n(e⁻) = x.** On confond l'équation bilan, où aucun électron ne figure, avec les demi-équations : ici chaque atome échange **2** électrons.
