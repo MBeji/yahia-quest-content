@@ -28,7 +28,7 @@
         },
         {
           "id": "e",
-          "text": "Celui d'un ascenseur montant en ligne droite à vitesse constante"
+          "text": "Celui d'un bateau filant en ligne droite à vitesse constante"
         },
         {
           "id": "f",
@@ -42,7 +42,7 @@
           "e"
         ]
       },
-      "explanation": "Le laboratoire convient pour une durée courte ; le train et l'ascenseur sont en translation rectiligne uniforme par rapport à lui. Le rond-point et le manège changent la direction de la vitesse, l'avion en change la valeur.",
+      "explanation": "Le laboratoire convient pour une durée courte ; le train et le bateau sont en translation rectiligne uniforme par rapport à lui. Le rond-point et le manège changent la direction de la vitesse, l'avion en change la valeur.",
       "difficulty": 1
     },
     {
@@ -107,13 +107,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un avion de 1,2.10⁴ kg se pose à 60 m/s sur un porte-avions ; un câble l'arrête sur 90 m, en mouvement rectiligne uniformément retardé (frottements négligés). Quelle est la valeur de la force exercée par le câble, en kN ?",
+      "prompt": "Un avion de 1,2·10⁴ kg se pose à 60 m/s sur un porte-avions ; un câble l'arrête sur 90 m, en mouvement rectiligne uniformément retardé (frottements négligés). Quelle est la valeur de la force exercée par le câble, en kN ?",
       "answerKey": {
         "value": 240,
         "unit": "kN",
         "tolerance": 1
       },
-      "explanation": "0 − 60² = 2a × 90 donne a = −20 m/s². La somme des forces se réduit à celle du câble : F = 1,2.10⁴ × 20 = 2,4.10⁵ N = 240 kN, opposée au mouvement.",
+      "explanation": "0 − 60² = 2a × 90 donne a = −20 m/s². La somme des forces se réduit à celle du câble : F = 1,2·10⁴ × 20 = 2,4·10⁵ N = 240 kN, opposée au mouvement.",
       "difficulty": 2
     },
     {
@@ -139,33 +139,32 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La droite passe par l'origine et par (2,0 ; 3,4) : sa pente, 1,7 m/s², vaut a/2, donc a = 3,4 m/s². Puis sin α = 3,4/9,8 ≈ 0,35, soit α ≈ 20°. Prendre la pente pour a donne 10° ; prendre un cosinus donne 70°.",
+      "explanation": "La droite passe par l'origine et par (2,0 ; 3,4) : sa pente, 1,7 m/s², vaut a/2, donc a = 3,4 m/s². Puis sin α = 3,4/9,8 ≈ 0,35, soit α ≈ 20°. Prendre la pente pour a donne 10° ; prendre un cosinus donne 70° ; multiplier la pente par 4 au lieu de 2 donne 44°.",
       "difficulty": 2
     },
     {
-      "prompt": "Une caisse de 50 kg, descendue par un câble vertical, freine en fin de course à 0,80 m/s² (g = 9,8 m/s²). Quelle est la tension du câble ?",
+      "prompt": "Un ballon de 400 kg monte verticalement à vitesse constante. On largue 40 kg de lest ; à cet instant, la résultante des forces exercées par l'air ne change pas (g = 9,8 m/s²). Quelle est alors la valeur de l'accélération du ballon ?",
       "options": [
         {
           "id": "a",
-          "text": "40 N",
-          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+          "text": "0 m/s²"
         },
         {
           "id": "b",
-          "text": "450 N",
-          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+          "text": "0,98 m/s²"
         },
         {
           "id": "c",
-          "text": "490 N"
+          "text": "1,1 m/s²"
         },
         {
           "id": "d",
-          "text": "530 N"
+          "text": "11 m/s²",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
         }
       ],
-      "correctOption": "d",
-      "explanation": "La caisse descend en freinant : a⃗ est dirigée vers le haut. Sur un axe vers le haut, T − m g = m a, donc T = 50 × (9,8 + 0,80) = 530 N. La valeur 450 N oriente a⃗ comme la vitesse, 40 N oublie le poids, 490 N oublie l'accélération.",
+      "correctOption": "c",
+      "explanation": "Avant le largage, le ballon est pseudo-isolé : la résultante des forces de l'air vaut 400 × 9,8 = 3920 N. Après, la masse est 360 kg : 3920 − 360 × 9,8 = 360 a, donc a = 392/360 ≈ 1,1 m/s², vers le haut. Garder 400 kg au dénominateur donne 0,98 ; oublier le poids donne 11 ; 0 suppose que les forces se compensent encore.",
       "difficulty": 2
     },
     {

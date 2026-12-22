@@ -8,18 +8,18 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "On pousse une caisse de 10 kg vers le haut d'un plan incliné de 30° avec une force F⃗ HORIZONTALE, à vitesse constante. Le frottement vaut 12 N, parallèle à la pente (cos 30° = 0,866 ; g = 9,8 m/s²). Quelle est la valeur de F, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 185\"><title>Solide sur un plan incliné d'angle α, poussé par une force F horizontale dirigée vers la pente</title><polygon points=\"45,52.5 248.5,170 45,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M210.5 170 A38 38 0 0 1 215.6 151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"198.5\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><polygon points=\"127.7,100.2 165.8,122.2 178.8,99.7 140.7,77.7\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"68.3\" y1=\"100\" x2=\"144.3\" y2=\"100\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"153.3,100 144.3,103.8 144.3,96.2\" fill=\"#1d4ed8\"/><text x=\"58.3\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><circle cx=\"153.3\" cy=\"100\" r=\"4\" fill=\"#0f172a\"/></svg>",
+      "prompt": "On pousse une caisse de 10 kg vers le haut d'un plan incliné de 30° avec une force F⃗ HORIZONTALE, à vitesse constante. Le frottement vaut 12 N, parallèle à la pente (cos 30° = 0,866 ; g = 9,8 m/s²). Quelle est la valeur de la réaction normale du plan, en N, arrondie à l'unité ?\n<svg viewBox=\"0 0 340 185\"><title>Solide sur un plan incliné d'angle α, poussé vers le haut de la pente par une force F horizontale</title><polygon points=\"45,52.5 248.5,170 45,170\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M210.5 170 A38 38 0 0 1 215.6 151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"198.5\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">α</text><polygon points=\"127.7,100.2 165.8,122.2 178.8,99.7 140.7,77.7\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"238.3\" y1=\"100\" x2=\"162.3\" y2=\"100\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"153.3,100 162.3,96.2 162.3,103.8\" fill=\"#1d4ed8\"/><text x=\"248.3\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text><circle cx=\"153.3\" cy=\"100\" r=\"4\" fill=\"#0f172a\"/></svg>",
       "answerKey": {
-        "value": 70,
+        "value": 120,
         "unit": "N",
         "tolerance": 0.6
       },
-      "explanation": "Vitesse constante : la somme des forces est nulle. Le long de la pente, F cos 30° = m g sin 30° + f = 49 + 12 = 61 N, donc F = 61/0,866 ≈ 70 N. F fait 30° avec la pente : la prendre entière donnerait 61 N.",
+      "explanation": "Vitesse constante : la somme des forces est nulle. Le long de la pente : F cos 30° = m g sin 30° + f = 49 + 12 = 61 N, donc F = 61/0,866 ≈ 70,4 N. Sur la normale, F⃗ appuie la caisse sur le plan : R_N = m g cos 30° + F sin 30° = 84,9 + 35,2 ≈ 120 N. Le piège : écrire R_N = m g cos α = 85 N oublie que F⃗ appuie.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une caisse de 8,0 kg est tirée sur un sol horizontal par un câble incliné de 40° vers le haut. Les frottements gardent la valeur 16 N. Quelle est la plus grande accélération possible sans que la caisse quitte le sol, en m/s², arrondie au dixième (tan 40° = 0,839 ; g = 9,8 m/s²) ?",
+      "prompt": "Une caisse de 8,0 kg est tirée sur un sol horizontal par un câble incliné de 40° vers le haut. On admet que les frottements gardent la valeur 16 N jusqu'à la limite du décollage. Quelle est la plus grande accélération possible sans que la caisse quitte le sol, en m/s², arrondie au dixième (tan 40° = 0,839 ; g = 9,8 m/s²) ?",
       "answerKey": {
         "value": 9.7,
         "unit": "m/s²",
@@ -50,7 +50,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "En montée |a| = 4,9 + 2,94 = 7,84 m/s² ; en descente a = 4,9 − 2,94 = 1,96 m/s². Sur la même distance, avec vitesse nulle au sommet, d = ½ |a| t² : le rapport des durées vaut √(7,84/1,96) = 2,0. Un frottement de même sens aux deux phases donnerait 1,0.",
+      "explanation": "En montée |a| = 4,9 + 2,94 = 7,84 m/s² ; en descente a = 4,9 − 2,94 = 1,96 m/s². Sur la même distance, avec vitesse nulle au sommet, d = ½ |a| t² : le rapport des durées vaut √(7,84/1,96) = 2,0. Un frottement de même sens aux deux phases donnerait 1,0. La valeur 4,0 oublie la racine carrée, 0,50 inverse le rapport.",
       "difficulty": 3
     },
     {
