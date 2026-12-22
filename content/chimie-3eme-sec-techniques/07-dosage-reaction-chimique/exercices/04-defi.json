@@ -1,0 +1,146 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : l'expertise du laboratoire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Deux détergents acides A et B sont dosés avec la même soude, sur des prises de même volume. A, dilué 10 fois, demande un volume 2v ; B, dilué 50 fois, demande v. Que conclure pour les produits non dilués ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A est 2 fois plus concentré que B",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "A est 2,5 fois plus concentré que B"
+        },
+        {
+          "id": "c",
+          "text": "B est 5 fois plus concentré que A"
+        },
+        {
+          "id": "d",
+          "text": "B est 2,5 fois plus concentré que A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les solutions dosées sont dans le rapport des volumes (2 pour A, 1 pour B). Il faut multiplier par les facteurs : 2 × 10 = 20 pour A, 1 × 50 = 50 pour B. B est donc 2,5 fois plus concentré ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissout 0,252 g d'une monobase forte solide, puis on la dose entièrement : il faut 18,0 mL d'acide chlorhydrique à 0,250 mol·L⁻¹. Quelle est cette base ? M en g·mol⁻¹ : LiOH 24 ; NaOH 40 ; KOH 56 ; CsOH 150.",
+      "options": [
+        {
+          "id": "a",
+          "text": "NaOH"
+        },
+        {
+          "id": "b",
+          "text": "KOH"
+        },
+        {
+          "id": "c",
+          "text": "LiOH"
+        },
+        {
+          "id": "d",
+          "text": "CsOH"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = 0,250 × 18,0 × 10⁻³ = 4,50 × 10⁻³ mol, un OH⁻ par formule. M = 0,252 / 4,50 × 10⁻³ = 56 g·mol⁻¹ : c'est la potasse ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux solutions de même concentration et de même volume, l'une d'ions Fe²⁺, l'autre d'eau oxygénée, sont dosées par le même permanganate acidifié. Comment se comparent les volumes à l'équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V(H₂O₂) = V(Fe²⁺) / 2",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "V(H₂O₂) = V(Fe²⁺)",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "V(H₂O₂) = 2 × V(Fe²⁺)"
+        },
+        {
+          "id": "d",
+          "text": "V(H₂O₂) = 5 × V(Fe²⁺)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une mole de Fe²⁺ exige 1/5 mole de MnO₄⁻ ; une mole de H₂O₂ en exige 2/5 (2 MnO₄⁻ pour 5 H₂O₂). À quantités égales, le volume pour H₂O₂ est double ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de Fe²⁺ préparée à 0,100 mol·L⁻¹ a été oubliée à l'air, qui en a oxydé une partie en Fe³⁺. 10,0 mL acidifiés ne demandent plus que 8,4 mL de KMnO₄ à 0,0200 mol·L⁻¹. Quel pourcentage des ions Fe²⁺ a été oxydé ?",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0.5,
+        "unit": "%"
+      },
+      "explanation": "n(MnO₄⁻) = 1,68 × 10⁻⁴ mol, donc n(Fe²⁺) restant = 8,40 × 10⁻⁴ mol dans 10,0 mL, soit 0,0840 mol·L⁻¹. La perte est de 0,100 − 0,0840 = 0,016 mol·L⁻¹, soit 16 % ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une soude est d'abord étalonnée : 10,0 mL demandent 12,5 mL d'acide chlorhydrique à 0,100 mol·L⁻¹. Puis 20,0 mL d'un acide nitrique inconnu sont neutralisés par 14,4 mL de cette soude. Concentration de l'acide nitrique, en mol·L⁻¹, au millième ?",
+      "answerKey": {
+        "value": 0.09,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Étalonnage : C(soude) = 0,100 × 12,5 / 10,0 = 0,125 mol·L⁻¹. Puis C(HNO₃) = 0,125 × 14,4 / 20,0 = 0,09 mol·L⁻¹ ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On dose de l'acide chlorhydrique par de la soude. Cocher les changements qui, faits seuls, doublent le volume à l'équivalence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Doubler le volume de la prise d'essai"
+        },
+        {
+          "id": "b",
+          "text": "Utiliser une soude deux fois plus diluée"
+        },
+        {
+          "id": "c",
+          "text": "Prélever un acide deux fois plus concentré"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter dans l'erlenmeyer autant d'eau que d'acide"
+        },
+        {
+          "id": "e",
+          "text": "Remplacer l'acide chlorhydrique par de l'acide nitrique de même concentration"
+        },
+        {
+          "id": "f",
+          "text": "Utiliser une soude deux fois plus concentrée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "V_BE = C_A × V_A / C_B : il double si V_A ou C_A double, ou si C_B est divisée par deux ✓. L'eau ajoutée ne change pas la quantité d'ions, l'acide nitrique apporte autant de H₃O⁺, et une soude plus concentrée diviserait V_BE par deux.",
+      "difficulty": 3
+    }
+  ]
+}
