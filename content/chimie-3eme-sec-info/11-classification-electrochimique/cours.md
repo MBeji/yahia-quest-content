@@ -2,7 +2,7 @@
 
 > 💡 « Entre deux métaux, un seul emporte le duel. Range-les une fois, et tu prédiras les combats suivants. »
 
-Une lame de cuivre plongée dans du sulfate de fer (II) ne change pas. Une lame de fer plongée dans du sulfate de cuivre (II) noircit, et la solution change de couleur. Ce chapitre explique pourquoi, puis apprend à prévoir ces réactions et à les chiffrer. On suppose connus l'oxydant, le réducteur, le couple Ox/Red, les demi-équations et les relations n = m / M, n = C·V et n = V / V_M.
+Une lame de cuivre plongée dans du sulfate de fer (II) ne change pas. Une lame de fer plongée dans du sulfate de cuivre (II) se couvre d'un dépôt, et la solution change de couleur. Ce chapitre explique pourquoi, puis apprend à prévoir ces réactions et à les chiffrer. On suppose connus l'oxydant, le réducteur, le couple Ox/Red, les demi-équations et les relations n = m / M, n = C·V et n = V / V_M.
 
 ## 🥊 Comparer deux métaux
 
@@ -126,7 +126,7 @@ Où placer H₂ parmi ces métaux ?
 > ⚠️ Le dihydrogène est inflammable. On travaille avec de petites quantités, des lunettes et une propipette.
 
 ::: definition
-**Acide à anion non oxydant** — Acide, comme HCl ou H₂SO₄ en solution diluée, dont seuls les ions H₃O⁺ réagissent avec le métal ; l'anion (Cl⁻, SO₄²⁻) reste inchangé.
+**Acide à anion non oxydant** — Acide, comme HCl ou H₂SO₄ en solution diluée, dont seuls les ions H₃O⁺ captent les électrons du métal ; l'anion (Cl⁻, SO₄²⁻) n'en capte pas.
 :::
 
 ::: figure Mêmes volumes d'acide, trois métaux : les bulles trahissent ceux qui réduisent H₃O⁺
@@ -162,7 +162,7 @@ Sur la figure, chaque bulle vient de la réaction 2 H₃O⁺ + 2 e⁻ → H₂ +
 1. Le fer réduit H₃O⁺ : Fe + 2 H₃O⁺ → Fe²⁺ + H₂ + 2 H₂O. Il est donc avant H₂.
 2. Le plomb réduit aussi H₃O⁺ : Pb + 2 H₃O⁺ → Pb²⁺ + H₂ + 2 H₂O. Il est avant H₂.
 3. Le cuivre ne réduit pas H₃O⁺ : il est après H₂.
-4. Comme le fer est plus réducteur que le plomb, on obtient Fe, Pb, H₂, Cu.
+4. On sait aussi que le fer réduit Pb²⁺ : il est avant le plomb. On obtient Fe, Pb, H₂, Cu.
 
 :::
 
@@ -171,11 +171,12 @@ Sur la figure, chaque bulle vient de la réaction 2 H₃O⁺ + 2 e⁻ → H₂ +
 :::
 
 ::: propriete
-Un métal qui dégage du dihydrogène avec un acide dilué à anion non oxydant est plus réducteur que H₂. Un métal qui n'est pas attaqué, malgré une surface propre, est moins réducteur que H₂.
+Un métal qui dégage du dihydrogène avec un acide dilué à anion non oxydant est plus réducteur que H₂. Un métal bien décapé qui reste intact dans l'acide chlorhydrique dilué, même après une longue attente, est moins réducteur que H₂.
+Cas limite : le plomb, placé avant H₂, résiste à l'acide sulfurique dilué, car un dépôt de sulfate de plomb le protège.
 :::
 
 ::: verifie À toi : deux métaux inconnus
-Le métal X, décapé, donne des bulles avec l'acide sulfurique dilué. Le métal Y, décapé, n'en donne pas. Ranger X, Y et H₂.
+Le métal X, décapé, donne des bulles avec l'acide chlorhydrique dilué. Le métal Y, décapé, n'en donne pas, même après une longue attente. Ranger X, Y et H₂.
 
 ---
 
@@ -233,7 +234,7 @@ Que peut-on lire sur cette grande ligne, et que ne garantit-elle pas ?
 </svg>
 :::
 
-La position de H₂ sur la figure coupe l'axe en deux familles : les métaux attaqués et les métaux non attaqués par HCl ou H₂SO₄ dilués.
+La position de H₂ sur la figure coupe l'axe en deux familles : les métaux que l'acide chlorhydrique dilué peut attaquer et ceux qu'il n'attaque pas.
 
 ::: exemple Trois métaux à situer
 1. Magnésium : Mg est avant H₂, il est attaqué avec dégagement de dihydrogène.
@@ -279,11 +280,11 @@ Dans laquelle de ces solutions la plaque va-t-elle réagir ?
 <text x="170" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Zn</text>
 <circle cx="280" cy="88" r="4.5" fill="#94a3b8" stroke="#0f172a" stroke-width="1.3"/>
 <text x="280" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Cu</text>
-<path d="M180 66 Q225 32 270 64" stroke="#0f6e56" stroke-width="2.2" fill="none"/>
-<polygon points="274,69 263,66 271,57" fill="#0f6e56"/>
+<path d="M180 66 Q225 32 264 60" stroke="#0f6e56" stroke-width="2.2" fill="none"/>
+<polygon points="268,65 257,62 265,53" fill="#0f6e56"/>
 <text x="226" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Cu²⁺ : oui</text>
-<path d="M160 66 Q115 32 70 64" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5 4" fill="none"/>
-<polygon points="66,69 77,66 69,57" fill="#b91c1c"/>
+<path d="M160 66 Q115 32 76 60" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="5 4" fill="none"/>
+<polygon points="72,65 83,62 75,53" fill="#b91c1c"/>
 <text x="115" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Al³⁺ : non</text>
 <text x="170" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">pouvoir réducteur décroissant</text>
 </svg>

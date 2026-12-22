@@ -7,7 +7,7 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Pour quatre métaux notés X, Y, Z et T, on sait seulement que X réduit les ions de Y, et que Y réduit les ions de Z. De quel essai connaît-on déjà le résultat ?",
+      "prompt": "Pour cinq métaux notés X, Y, Z, T et U, on sait seulement que X réduit les ions de Y, que Y réduit les ions de Z, et que T réduit les ions de Z et ceux de U. De quel essai connaît-on déjà le résultat ?",
       "options": [
         {
           "id": "a",
@@ -15,19 +15,19 @@
         },
         {
           "id": "b",
-          "text": "Une lame de X dans les ions de T"
+          "text": "Une lame de X dans les ions de U"
         },
         {
           "id": "c",
-          "text": "Une lame de T dans les ions de Y"
+          "text": "Une lame de Y dans les ions de T"
         },
         {
           "id": "d",
-          "text": "Une lame de Z dans les ions de T"
+          "text": "Une lame de Z dans les ions de U"
         }
       ],
       "correctOption": "a",
-      "explanation": "X est avant Y et Y est avant Z, donc X est avant Z : X réduit les ions de Z. Aucune information ne porte sur T, les essais qui l'utilisent restent à faire.",
+      "explanation": "X est avant Y et Y est avant Z, donc X est avant Z : X réduit les ions de Z. On sait seulement que T est avant Z et avant U : rien ne relie X à U, Y à T, ni Z à U.",
       "difficulty": 2
     },
     {
@@ -119,13 +119,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une poudre de 5,1 g, formée seulement de magnésium et d'aluminium, disparaît dans un excès d'acide chlorhydrique et donne 5,6 L de dihydrogène. Quelle masse d'aluminium, en g, contient-elle ? Données : M(Mg) = 24 ; M(Al) = 27 g·mol⁻¹ ; V_M = 22,4 L·mol⁻¹.",
+      "prompt": "Une poudre de 5,00 g contient du zinc, du cuivre et de l'argent. Un excès d'acide chlorhydrique dilué en laisse 3,00 g. Ce résidu, lavé, est agité dans un excès de nitrate d'argent jusqu'à disparition du cuivre : il se forme 4,32 g d'argent. Quel était le pourcentage massique d'argent dans la poudre de départ ? Données : M(Cu) = 63,5 ; M(Ag) = 108 g·mol⁻¹.",
       "answerKey": {
-        "value": 2.7,
-        "tolerance": 0.05,
-        "unit": "g"
+        "value": 34.6,
+        "tolerance": 0.3,
+        "unit": "%"
       },
-      "explanation": "n(H₂) = 5,6 / 22,4 = 0,25 mol. Un Mg donne 1 H₂ et 2 Al en donnent 3 : (5,1 − m) / 24 + m / 18 = 0,25. En multipliant par 72 : 15,3 + m = 18, donc m = 2,7 g.",
+      "explanation": "L'acide n'attaque que le zinc : le résidu de 3,00 g contient le cuivre et l'argent. Puis Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag : n(Ag formé) = 4,32 / 108 = 0,040 mol, donc n(Cu) = 0,020 mol, soit 1,27 g. L'argent de départ pesait 3,00 − 1,27 = 1,73 g : 1,73 / 5,00 × 100 = 34,6 %.",
       "difficulty": 3
     }
   ]
