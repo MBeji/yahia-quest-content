@@ -19,17 +19,17 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une gamme de chlorure d'hydrogène dissous donne G = 0,40 × C (G en mS, C en mmol·L⁻¹). On a dissous du gaz HCl dans 2,0 L de solution ; diluée 50 fois, elle donne G = 1,20 mS, dans la gamme. Quel volume de gaz, en L à 25 °C (V_M = 24 L·mol⁻¹), a été dissous ?",
+      "prompt": "Pour connaître le volume d'un bassin rempli d'eau déminéralisée, on y dissout 117 g de chlorure de sodium (M = 58,5 g·mol⁻¹). L'eau bien mélangée donne G = 0,60 mS, dans les conditions et le domaine d'une gamme où G = 0,12 × C (G en mS, C en mmol·L⁻¹). Quel est le volume du bassin, en L ? On néglige la conductance de l'eau déminéralisée.",
       "answerKey": {
-        "value": 7.2,
-        "tolerance": 0.05,
+        "value": 400,
+        "tolerance": 2,
         "unit": "L"
       },
-      "explanation": "C_d = 1,20 / 0,40 = 3,0 mmol·L⁻¹, donc C = 50 × 3,0 = 150 mmol·L⁻¹ = 0,15 mol·L⁻¹. n = 0,15 × 2,0 = 0,30 mol, puis V = 0,30 × 24 = 7,2 L.",
+      "explanation": "n = 117 / 58,5 = 2,00 mol. La droite donne C = 0,60 / 0,12 = 5,0 mmol·L⁻¹ = 5,0 × 10⁻³ mol·L⁻¹. Alors V = n / C = 2,00 / 5,0 × 10⁻³ = 400 L. Garder C en mmol·L⁻¹ sans convertir n donnerait 0,40, mille fois trop peu.",
       "difficulty": 3
     },
     {
-      "prompt": "On dissout 2,30 g d'un mélange de chlorure de sodium et de saccharose dans 250 mL. Diluée 10 fois, la solution donne 0,48 mS ; G = 0,12 × C pour NaCl (mS, mmol·L⁻¹), et le sucre ne conduit pas. Quelle quantité de saccharose contient le mélange ? (M : NaCl 58,5 ; saccharose 342 g·mol⁻¹)",
+      "prompt": "On dissout 2,30 g d'un mélange de chlorure de sodium et de saccharose dans 250 mL. Diluée 10 fois, la solution donne 0,48 mS, dans les conditions et le domaine d'une gamme de NaCl où G = 0,12 × C (mS, mmol·L⁻¹) ; le sucre ne conduit pas. Quelle quantité de saccharose contient le mélange ? (M : NaCl 58,5 ; saccharose 342 g·mol⁻¹)",
       "options": [
         {
           "id": "a",
@@ -53,28 +53,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une goutte d'eau de 0,050 mL tombe d'un robinet. Combien de molécules contient-elle ? (ρ = 1,0 g·cm⁻³ ; M = 18 g·mol⁻¹ ; 6,02 × 10²³ entités par mole)",
+      "prompt": "Un cristal de sulfate de potassium de 1,0 cm³ (ρ = 2,66 g·cm⁻³ ; M = 174 g·mol⁻¹) est entièrement dissous : K₂SO₄ → 2 K⁺ + SO₄²⁻. Quel volume de solution faut-il préparer pour que [K⁺] = 0,10 mol·L⁻¹ ?",
       "options": [
         {
           "id": "a",
-          "text": "1,7 × 10²¹"
+          "text": "0,31 L"
         },
         {
           "id": "b",
-          "text": "5,0 × 10²¹"
+          "text": "0,15 L",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
         },
         {
           "id": "c",
-          "text": "3,0 × 10²²"
+          "text": "0,076 L"
         },
         {
           "id": "d",
-          "text": "1,7 × 10²⁴",
-          "misconceptionTag": "phys.mes.unite-non-convertie"
+          "text": "0,043 L"
         }
       ],
       "correctOption": "a",
-      "explanation": "m = 0,050 g, n = 0,050 / 18 ≈ 2,8 × 10⁻³ mol, donc N = n × 6,02 × 10²³ ≈ 1,7 × 10²¹ molécules. Il faut passer par la mole et garder le volume en cm³.",
+      "explanation": "m = 2,66 × 1,0 = 2,66 g et n = 2,66 / 174 ≈ 1,53 × 10⁻² mol de K₂SO₄, soit 3,06 × 10⁻² mol de K⁺. V = 3,06 × 10⁻² / 0,10 ≈ 0,31 L. Oublier le coefficient 2 donne 0,15 L ; diviser par 2 au lieu de multiplier donne 0,076 L ; diviser le volume du cristal par ρ donne 0,043 L.",
       "difficulty": 3
     },
     {
@@ -89,7 +89,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Il faut 500 mL de sulfate de cuivre CuSO₄ à 0,010 mol·L⁻¹ (M = 159,5 g·mol⁻¹). On dispose de S₁ (0,15 L à 4,8 g·L⁻¹), S₂ (0,40 L à 2,4 g·L⁻¹) et S₃ (1,0 L à 0,80 g·L⁻¹). Quelle préparation est possible ?",
+      "prompt": "Il faut 500 mL de sulfate de cuivre CuSO₄ à 0,010 mol·L⁻¹ (M = 160 g·mol⁻¹). On dispose de S₁ (0,15 L à 4,8 g·L⁻¹), S₂ (0,40 L à 2,4 g·L⁻¹) et S₃ (1,0 L à 0,80 g·L⁻¹). Quelle préparation convient ?",
       "options": [
         {
           "id": "a",
@@ -109,7 +109,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Il faut 5,0 × 10⁻³ mol. Les concentrations valent environ 0,030, 0,015 et 0,0050 mol·L⁻¹. S₁ n'a que 0,15 L alors qu'il en faudrait 167 mL ; S₃ est trop diluée ; avec S₂ on prélève 5,0 × 10⁻³ / 0,015 ≈ 333 mL.",
+      "explanation": "Il faut 5,0 × 10⁻³ mol. Les concentrations valent 0,030, 0,015 et 0,0050 mol·L⁻¹. S₁ n'a que 0,15 L alors qu'il en faudrait 167 mL ; S₃ est trop diluée ; avec S₂ on prélève 5,0 × 10⁻³ / 0,015 ≈ 333 mL. En prendre 400 mL donnerait 0,012 mol·L⁻¹.",
       "difficulty": 3
     }
   ]

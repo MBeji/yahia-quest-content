@@ -40,11 +40,11 @@ Cas limite : un gaz se pèse mal ; on mesure plutôt son volume.
 :::
 
 ::: verifie À toi : que doit afficher la balance ?
-Une coupelle vide pèse 12,50 g. On veut y déposer 0,020 mol de carbonate de calcium CaCO₃ (M = 100 g·mol⁻¹). Quelle masse doit afficher la balance ?
+Une coupelle vide pèse 12,50 g. On veut y déposer 0,0200 mol de carbonate de calcium CaCO₃ (M = 100 g·mol⁻¹). Quelle masse doit afficher la balance ?
 
 ---
 
-La masse à déposer est m = n × M = 0,020 × 100 = 2,0 g. La balance doit afficher 12,50 + 2,00 = 14,50 g.
+La masse à déposer est m = n × M = 0,0200 × 100 = 2,00 g. La balance doit afficher 12,50 + 2,00 = 14,50 g.
 :::
 
 ::: retenir
@@ -65,7 +65,7 @@ V et V_M sont pris dans les mêmes conditions.
 | Conditions | V_M d'un gaz |
 | --- | --- |
 | 25 °C, 1,013 × 10⁵ Pa | 24 L·mol⁻¹ |
-| conditions normales (CNTP, 0 °C) | 22,4 L·mol⁻¹ |
+| conditions normales (CNTP) : 0 °C, 1,013 × 10⁵ Pa | 22,4 L·mol⁻¹ |
 
 Chaque ligne du tableau associe une valeur à ses conditions : on lit d'abord la température, ensuite le volume molaire.
 
@@ -92,12 +92,12 @@ Cas limite : M = 44 g·mol⁻¹ convient au dioxyde de carbone comme au propane 
 **Erreur : prendre 22,4 L·mol⁻¹ à la température de la salle.** Ici, 0,480 / 22,4 donnerait M ≈ 41 g·mol⁻¹. La valeur 22,4 appartient aux conditions normales ; à 25 °C on prend 24.
 :::
 
-::: verifie À toi : deux ampoules jumelles
-Deux ampoules de 1,2 L contiennent l'une du dihydrogène, l'autre du dichlore, à 25 °C sous 1,013 × 10⁵ Pa. Quelles masses de gaz renferment-elles ? (H = 1 ; Cl = 35,5 g·mol⁻¹)
+::: verifie À toi : le plus lourd est-il le plus volumineux ?
+À 25 °C sous 1,013 × 10⁵ Pa, on compare 0,70 g de diazote N₂ et 0,10 g de dihydrogène H₂. Lequel occupe le plus grand volume ? (N = 14 ; H = 1 g·mol⁻¹)
 
 ---
 
-Même volume, mêmes conditions : n = 1,2 / 24 = 5,0 × 10⁻² mol dans chacune. m(H₂) = 0,10 g et m(Cl₂) = 3,55 g : même quantité, masses très différentes.
+n(N₂) = 0,70 / 28 = 0,025 mol, soit 0,025 × 24 = 0,60 L ; n(H₂) = 0,10 / 2 = 0,050 mol, soit 1,2 L. Le dihydrogène, sept fois moins lourd, occupe deux fois plus de place : c'est n qui fixe le volume.
 :::
 
 ::: retenir
@@ -140,7 +140,7 @@ Cas limite : la masse volumique dépend un peu de la température ; en général
 :::
 
 ::: piege
-**Erreur : employer la densité comme une masse volumique en g·L⁻¹.** Pour 100 mL d'acide éthanoïque pur (d = 1,05 ; M = 60 g·mol⁻¹), 1,05 × 0,100 / 60 ≈ 1,8 × 10⁻³ mol est mille fois trop faible. Le bon calcul est 1 000 × 1,05 × 0,100 / 60 ≈ 1,75 mol.
+**Erreur : écrire d à la place de ρ sans regarder l'unité de volume.** On le fait parce qu'en g·cm⁻³ les deux nombres se ressemblent : pour l'aluminium, d = 2,70 et ρ = 2,70 g·cm⁻³. En litres, l'égalité tombe. Le cube occupe 8,0 × 10⁻³ L, et 2,70 × 8,0 × 10⁻³ lui donnerait 0,022 g au lieu de 21,6 g. Il faut ρ = 1 000 × 2,70 = 2 700 g·L⁻¹.
 :::
 
 ::: verifie À toi : un cube deux fois plus grand
@@ -157,44 +157,44 @@ Solide ou liquide : n = ρ × V / M ; la densité devient une masse volumique ap
 
 ## 🧂 En solution : n = C × V
 
-On dissout 5,55 g de chlorure de calcium CaCl₂ et l'on obtient 500 mL de solution.
-Combien de moles d'ions chlorure nagent dans ce flacon ?
+Deux flacons de 500 mL portent la même étiquette, 11,1 g·L⁻¹ : l'un contient du chlorure de calcium CaCl₂, l'autre du chlorure de potassium KCl.
+Lequel renferme le plus d'ions chlorure ?
 
 ::: definition
 **Concentrations** — La concentration molaire d'un soluté est C = n / V (mol·L⁻¹), V étant le volume de la solution ; donc n = C × V. La concentration massique est C_m = m / V = C × M (g·L⁻¹).
 :::
 
-::: exemple Le flacon de chlorure de calcium
-Données : M(CaCl₂) = 111 g·mol⁻¹ ; dissolution : CaCl₂ → Ca²⁺ + 2 Cl⁻.
+::: exemple Deux flacons, une même étiquette
+Données : M(CaCl₂) = 111 g·mol⁻¹ ; M(KCl) = 74,5 g·mol⁻¹.
 
-1. n = m / M = 5,55 / 111 = 5,00 × 10⁻² mol.
-2. C = n / V = 5,00 × 10⁻² / 0,500 = 0,100 mol·L⁻¹.
-3. C_m = C × M = 0,100 × 111 = 11,1 g·L⁻¹.
-4. n(Cl⁻) = 2 × 5,00 × 10⁻² = 0,100 mol.
+1. C = C_m / M : 11,1 / 111 = 0,100 mol·L⁻¹ pour CaCl₂ et 11,1 / 74,5 ≈ 0,149 mol·L⁻¹ pour KCl.
+2. n = C × V : 0,100 × 0,500 = 5,00 × 10⁻² mol de CaCl₂ et 0,149 × 0,500 = 7,45 × 10⁻² mol de KCl.
+3. Dissolutions : CaCl₂ → Ca²⁺ + 2 Cl⁻ et KCl → K⁺ + Cl⁻.
+4. n(Cl⁻) = 2 × 5,00 × 10⁻² = 0,100 mol dans le premier flacon, 7,45 × 10⁻² mol dans le second : le chlorure de calcium l'emporte.
 
 :::
 
 ::: methode
-**Du soluté pesé à l'ion demandé.**
+**De l'étiquette ou de la pesée à l'ion demandé.**
 
-1. Passer de la masse à la quantité de soluté.
-2. Diviser par le volume de la solution, en litres.
-3. Au besoin, donner la concentration massique C × M.
-4. Appliquer le coefficient de l'ion dans l'équation de dissolution.
+1. Trouver C : C = C_m / M d'après une étiquette, ou C = n / V après une pesée (V en litres).
+2. Calculer la quantité de soluté n = C × V.
+3. Écrire l'équation de dissolution.
+4. Multiplier n par le coefficient de l'ion.
 
 Cas limite : V est le volume de la solution obtenue, pas celui de l'eau versée.
 :::
 
 ::: piege
-**Erreur : attribuer à chaque ion la quantité du composé.** Ici, chaque entité CaCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2 C = 0,200 mol·L⁻¹, tandis que [Ca²⁺] = C.
+**Erreur : comparer les solutés quand la question porte sur un ion.** Le flacon de KCl contient plus de soluté (7,45 × 10⁻² mol contre 5,00 × 10⁻² mol), et l'on s'arrête là. Mais chaque entité CaCl₂ libère deux ions Cl⁻ : dans ce flacon, [Cl⁻] = 2 C = 0,200 mol·L⁻¹, tandis que [Ca²⁺] = C.
 :::
 
-::: verifie À toi : un sulfate de sodium
-On prélève 50 mL d'une solution de Na₂SO₄ à 0,20 mol·L⁻¹ (Na₂SO₄ → 2 Na⁺ + SO₄²⁻). Quelles quantités d'ions contient le prélèvement ?
+::: verifie À toi : après évaporation
+Un prélèvement de 50 mL d'une solution de carbonate de potassium (K₂CO₃ → 2 K⁺ + CO₃²⁻ ; M = 138 g·mol⁻¹) contient 2,0 × 10⁻² mol d'ions K⁺. On en évapore toute l'eau. Quelle masse de K₂CO₃ reste-t-il ?
 
 ---
 
-n(Na₂SO₄) = 0,20 × 0,050 = 1,0 × 10⁻² mol, d'où 2,0 × 10⁻² mol de Na⁺ et 1,0 × 10⁻² mol de SO₄²⁻.
+Il faut deux ions K⁺ par K₂CO₃ : n = 2,0 × 10⁻² / 2 = 1,0 × 10⁻² mol, soit m = 1,0 × 10⁻² × 138 = 1,38 g, environ 1,4 g. Le volume de 50 mL ne sert pas ici.
 :::
 
 ::: retenir
@@ -203,8 +203,8 @@ n = C × V pour le soluté ; chaque ion suit son coefficient.
 
 ## 🥤 Diluer pour préparer des solutions
 
-Il faut 250 mL d'une solution à 2,0 × 10⁻³ mol·L⁻¹ et l'armoire ne contient qu'une solution à 0,10 mol·L⁻¹.
-Quelle pipette choisir ?
+Il faut 250 mL d'une solution à 1,0 × 10⁻³ mol·L⁻¹. L'armoire contient une solution à 0,50 mol·L⁻¹, des fioles jaugées, et deux pipettes de 5,0 mL et de 10,0 mL.
+Comment s'y prendre ?
 
 ::: definition
 **Dilution** — Ajouter de l'eau à un prélèvement V₀ d'une solution mère (C₀) donne une solution fille (C, volume V) qui contient la même quantité de soluté :
@@ -212,11 +212,12 @@ $$ C₀ × V₀ = C × V $$
 Le facteur de dilution est F = C₀ / C = V / V₀.
 :::
 
-::: exemple Cinquante fois moins concentrée
-1. F = C₀ / C = 0,10 / 2,0 × 10⁻³ = 50.
-2. V₀ = V / F = 250 / 50 = 5,0 mL.
-3. On prélève 5,0 mL à la pipette jaugée, on les verse dans la fiole de 250 mL, puis on complète au trait avec de l'eau distillée.
-4. Contrôle : 0,10 × 5,0 × 10⁻³ = 5,0 × 10⁻⁴ mol et 2,0 × 10⁻³ × 0,250 = 5,0 × 10⁻⁴ mol ✓.
+::: exemple Une dilution en deux temps
+1. F = C₀ / C = 0,50 / 1,0 × 10⁻³ = 500.
+2. En une seule fois, il faudrait V₀ = V / F = 250 / 500 = 0,50 mL : aucune des deux pipettes ne convient.
+3. On partage le facteur : 500 = 10 × 50. D'abord 10,0 mL complétés à 100 mL : C₁ = 0,50 / 10 = 5,0 × 10⁻² mol·L⁻¹.
+4. Ensuite 5,0 mL de cette solution complétés à 250 mL : C = 5,0 × 10⁻² / 50 = 1,0 × 10⁻³ mol·L⁻¹.
+5. Contrôle de la seconde dilution : 5,0 × 10⁻² × 5,0 × 10⁻³ = 2,5 × 10⁻⁴ mol et 1,0 × 10⁻³ × 0,250 = 2,5 × 10⁻⁴ mol ✓.
 
 :::
 
@@ -225,22 +226,23 @@ Le facteur de dilution est F = C₀ / C = V / V₀.
 
 1. Calculer F à partir des deux concentrations.
 2. En déduire le prélèvement V₀ = V / F.
-3. Pipeter, verser dans la fiole jaugée, compléter au trait.
-4. Vérifier que la quantité de soluté est la même.
+3. Si V₀ est trop petit pour une pipette, diluer en deux fois : F = F₁ × F₂.
+4. Pour chaque dilution : pipeter, verser dans la fiole jaugée, compléter au trait.
+5. Vérifier que la quantité de soluté est la même.
 
 Cas limite : une dilution ne permet jamais d'obtenir une solution plus concentrée que la mère.
 :::
 
 ::: piege
-**Erreur : multiplier la concentration par F.** 0,10 × 50 = 5,0 mol·L⁻¹ serait une solution cinquante fois plus concentrée que la mère. Diluer divise : C = C₀ / F.
+**Erreur : multiplier la concentration par F.** 0,50 × 500 = 250 mol·L⁻¹ serait une solution cinq cents fois plus concentrée que la mère. Diluer divise : C = C₀ / F.
 :::
 
-::: verifie À toi : remonter à la mère
-Une solution fille obtenue avec F = 8 a une concentration de 1,5 × 10⁻² mol·L⁻¹. Quelle était la concentration de la solution mère ?
+::: verifie À toi : cinq fois, puis quatre fois
+Une solution mère est diluée 5 fois ; la solution obtenue est diluée à son tour 4 fois. Un élève annonce un facteur total de 9. Quel est le bon facteur, et combien de solution mère a-t-il fallu pour 100 mL de la dernière solution ?
 
 ---
 
-C₀ = F × C = 8 × 1,5 × 10⁻² = 0,12 mol·L⁻¹ : en remontant vers la mère, on multiplie.
+La concentration est divisée par 5, puis encore par 4 : F = 5 × 4 = 20, et non 5 + 4. Pour 100 mL, V₀ = 100 / 20 = 5,0 mL de solution mère.
 :::
 
 ::: retenir
@@ -258,7 +260,7 @@ $$ G = 1 / R = I / U $$
 G en siemens (S), R en ohms, I en ampères, U en volts. 1 mS = 10⁻³ S ; 1 µS = 10⁻⁶ S.
 :::
 
-::: figure La cellule est alimentée par un GBF en tension sinusoïdale : suis le courant, il traverse l'ampèremètre A puis la solution, tandis que le voltmètre V est branché aux bornes des deux plaques
+::: figure La cellule est alimentée en tension sinusoïdale par un générateur basse fréquence (GBF) : suis le courant, il traverse l'ampèremètre A puis la solution, tandis que le voltmètre V est branché aux bornes des deux plaques
 <svg viewBox="0 0 420 265"><title>Montage : GBF, voltmètre en dérivation aux bornes de la cellule, ampèremètre en série</title><rect x="175" y="165" width="130" height="50" fill="#0f6e56" opacity="0.2"/><path d="M175 130 L175 215 L305 215 L305 130" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M205 115 L205 200" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M275 115 L275 200" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M205 115 L205 100 L75 100 L75 130" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M275 115 L275 100 L385 100 L385 240 L268 240" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M232 240 L75 240 L75 190" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M160 100 L160 45 L222 45" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M258 45 L330 45 L330 100" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="100" r="3.5" fill="#0f172a"/><circle cx="330" cy="100" r="3.5" fill="#0f172a"/><circle cx="240" cy="45" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="240" y="51" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">V</text><circle cx="250" cy="240" r="18" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="250" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">A</text><circle cx="75" cy="160" r="30" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="75" y="158" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">GBF</text><text x="75" y="178" text-anchor="middle" font-size="18" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">~</text><text x="240" y="195" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">solution</text></svg>
 :::
 
@@ -289,12 +291,12 @@ Cas limite : une intensité seule ne dit rien si l'on ignore la tension.
 **Erreur : écrire G = U / I.** Avec la première lecture, U / I ≈ 3,2 × 10² : c'est la résistance, en ohms. La conductance est le quotient inverse, I / U, en siemens.
 :::
 
-::: verifie À toi : laquelle conduit le mieux ?
-Dans la même cellule, la solution A laisse passer 6,0 mA sous 1,5 V et la solution B 9,0 mA sous 3,0 V. Laquelle a la plus grande conductance ?
+::: verifie À toi : changer de tension
+Sous 2,0 V, une portion de solution est traversée par 4,4 mA. Sans toucher à la cellule ni à la solution, on passe à 5,0 V. Quelle intensité doit afficher l'ampèremètre ?
 
 ---
 
-G(A) = 6,0 / 1,5 = 4,0 mS et G(B) = 9,0 / 3,0 = 3,0 mS : A, malgré une intensité plus faible.
+G = 4,4 / 2,0 = 2,2 mS ne change pas avec la tension, donc I = G × U = 2,2 × 5,0 = 11 mA.
 :::
 
 ::: retenir
@@ -316,42 +318,41 @@ Qu'a-t-il changé ?
 
 Sur le dessin, la partie noire sous la surface représente S ; la partie grise, hors du liquide, ne sert pas à la mesure.
 
-::: exemple Un relevé à température fixe
-Même solution ; valeurs d'illustration.
+::: exemple Enfoncer les plaques, centimètre par centimètre
+Même solution, même écartement ℓ, même température ; valeurs d'illustration.
 
-| ℓ (cm) | 0,50 | 1,0 | 2,0 | 1,0 |
+| Profondeur immergée (cm) | 1,0 | 2,0 | 3,0 | 4,0 |
 | --- | --- | --- | --- | --- |
-| S (cm²) | 1,0 | 1,0 | 1,0 | 2,0 |
-| G (mS) | 12,0 | 6,0 | 3,0 | 12,0 |
+| G (mS) | 1,5 | 3,0 | 4,5 | 6,0 |
 
-1. À S fixée, les trois premières colonnes montrent que G est divisée par 2 quand ℓ double.
-2. À ℓ = 1,0 cm, doubler S double G (deuxième et dernière colonnes).
-3. G suit donc le quotient S / ℓ : ici G = 6,0 × S / ℓ, avec G en mS, S en cm² et ℓ en cm.
-4. Pour S = 1,5 cm² et ℓ = 0,75 cm : G = 6,0 × 2,0 = 12,0 mS.
+1. Une seule grandeur change : l'aire immergée S, qui double quand la profondeur double.
+2. De 1,0 à 2,0 cm, puis de 2,0 à 4,0 cm, G double aussi : elle augmente avec S.
+3. Quand S grandit à ℓ fixe, le quotient ℓ / S diminue : G varie en sens inverse de la constante de cellule.
+4. L'élève de départ avait relevé ses plaques : S a diminué, donc G a chuté, avec la même solution.
 
 :::
 
 ::: methode
-**Étudier la géométrie.**
+**Prévoir l'effet d'un changement de cellule.**
 
-1. Faire varier ℓ seule.
-2. Faire varier S seule.
-3. Regrouper les deux effets dans un quotient.
-4. L'appliquer à la cellule demandée.
+1. Repérer la grandeur qui change : ℓ ou S.
+2. Donner le sens : écarter les plaques diminue G, les enfoncer davantage l'augmente.
+3. Résumer par le quotient ℓ / S : s'il augmente, G diminue.
+4. Vérifier que l'électrolyte, la concentration et la température n'ont pas changé.
 
-Cas limites : avec la même géométrie, changer d'électrolyte change G ; la concentrer (domaine dilué) l'augmente ; la température aussi agit, d'où des mesures à température fixe.
+Cas limites : avec la même géométrie, changer d'électrolyte change G ; le concentrer (domaine dilué) l'augmente ; la température agit aussi, d'où des mesures à température fixe.
 :::
 
 ::: piege
 **Erreur : faire grandir G avec le quotient ℓ / S.** Une constante de cellule plus grande signifie des plaques plus écartées ou moins immergées : la conductance est alors plus petite. G augmente quand ℓ / S diminue.
 :::
 
-::: verifie À toi : deux changements à la fois
-Avec la solution du relevé, que vaut G pour ℓ = 2,0 cm et S = 2,0 cm² ?
+::: verifie À toi : deux gestes contraires
+Entre deux mesures sur la même solution, un élève a rapproché les plaques, mais les a moins enfoncées. Peut-on prévoir si la conductance augmente ?
 
 ---
 
-S / ℓ = 1,0, donc G = 6,0 mS : les deux doublements se compensent.
+Non, pas sans mesurer ℓ et S. Rapprocher les plaques augmente G, les relever la diminue. Il faut comparer ℓ / S avant et après : si ce quotient a diminué, G a augmenté.
 :::
 
 ::: retenir
@@ -360,7 +361,7 @@ G dépend de la géométrie (elle croît avec S / ℓ), de l'électrolyte, de la
 
 ## 📈 La droite d'étalonnage
 
-Un conductimètre annonce 0,67 mS pour une solution de chlorure de calcium diluée. Ce nombre seul ne donne aucune concentration.
+Un litre de chlorure de calcium à 2,0 mmol·L⁻¹ est resté ouvert sur la paillasse. Le conductimètre annonce maintenant 0,67 mS. Ce nombre seul ne donne aucune concentration.
 À quoi le comparer ?
 
 ::: definition
@@ -373,13 +374,13 @@ Un conductimètre annonce 0,67 mS pour une solution de chlorure de calcium dilu�
 
 Sur la figure, les cinq points suivent une droite de coefficient k ≈ 0,268 mS·L·mmol⁻¹ : le trait pointillé traduit 0,67 mS en concentration.
 
-::: exemple Une solution diluée vingt fois
-Gamme : 1,0 à 5,0 mmol·L⁻¹ ; G de 0,27 à 1,34 mS.
+::: exemple La solution oubliée
+Gamme : 1,0 à 5,0 mmol·L⁻¹ ; G de 0,27 à 1,34 mS. Mesure faite avec la cellule et à la température de la gamme.
 
-1. La solution inconnue a été diluée 20 fois pour entrer dans la gamme.
+1. La solution est assez diluée : on la mesure telle quelle, sans dilution.
 2. G = 0,67 mS est entre 0,27 et 1,34 mS : la droite est utilisable.
-3. C_d = G / k = 0,67 / 0,268 = 2,5 mmol·L⁻¹.
-4. C = 20 × 2,5 = 50 mmol·L⁻¹ = 5,0 × 10⁻² mol·L⁻¹.
+3. C = G / k = 0,67 / 0,268 = 2,5 mmol·L⁻¹ : la solution s'est concentrée.
+4. Sans dilution, C est celle du flacon. Seule l'eau est partie, la quantité de soluté est la même : 2,0 × 1,00 = 2,5 × V, donc V = 0,80 L ; il s'est évaporé 1,00 − 0,80 = 0,20 L d'eau.
 
 :::
 
@@ -388,8 +389,8 @@ Gamme : 1,0 à 5,0 mmol·L⁻¹ ; G de 0,27 à 1,34 mS.
 
 1. Diluer si la solution est trop concentrée et noter F.
 2. Vérifier que G tombe dans la gamme, avec la même cellule et la même température.
-3. Calculer C_d = G / k (ou la lire sur la droite).
-4. Remonter : C = F × C_d.
+3. Calculer la concentration de la solution mesurée, C_d = G / k (ou la lire sur la droite).
+4. Si l'on a dilué, remonter à la solution de départ : C = F × C_d.
 
 Cas limite : hors des points mesurés, rien ne garantit l'alignement.
 :::
