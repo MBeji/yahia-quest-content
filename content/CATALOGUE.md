@@ -75,7 +75,7 @@
 | `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 6 | 24 | 6 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 3 | 12 | 3 |
 | `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 9 | 36 | 9 |
-| `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 4 | 16 | 4 |
+| `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 7 | 28 | 7 |
 | `svt-3eme-sec-sciences-exp` | Sciences de la Vie et de la Terre | 3eme-sec-sciences-exp | fr | 17 | 68 | 17 |
 | `physique-3eme-sec-sciences-exp` | Physique | 3eme-sec-sciences-exp | fr | 13 | 52 | 13 |
 | `chimie-3eme-sec-sciences-exp` | Chimie | 3eme-sec-sciences-exp | fr | 14 | 56 | 14 |

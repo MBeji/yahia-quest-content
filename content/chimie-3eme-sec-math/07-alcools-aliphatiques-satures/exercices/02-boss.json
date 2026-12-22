@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître du carburant vert",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La combustion complète d'un alcool aliphatique saturé forme 4 molécules d'eau pour 3 molécules de CO₂. Combien d'atomes de carbone sa molécule compte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour CₙH₂ₙ₊₂O, on forme n CO₂ et n + 1 H₂O : (n + 1)/n = 4/3 donne n = 3. Prendre 4 revient à lire le nombre de molécules d'eau, 8 celui des atomes d'hydrogène.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La combustion incomplète du propan-1-ol ne donne que du carbone et de l'eau : C₃H₈O + a O₂ → 3 C + 4 H₂O. Que vaut a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "phys.alc.oxygene-alcool-oublie"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "9/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À droite, 4 atomes d'oxygène ; l'alcool en apporte 1, il en reste 3, donc a = 3/2. La valeur 2 oublie l'oxygène de l'alcool, 9/2 est le coefficient de la combustion complète et 3 compte des atomes au lieu de molécules O₂.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On oxyde 0,30 mol d'éthanol par le dioxygène de l'air sur du cuivre chaud. Tout l'éthanol disparaît, en donnant de l'éthanal et de l'acide éthanoïque, et 0,20 mol de O₂ est consommée. Quelle quantité d'acide éthanoïque s'est formée, en mol ? Arrondir au centième.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.004,
+        "unit": "mol"
+      },
+      "explanation": "Vers l'éthanal, une mole d'éthanol consomme 1/2 mole de O₂ ; vers l'acide, 1 mole. Avec x mol d'acide : 0,5 × 0,30 + 0,5 x = 0,20, donc x = 0,10 mol, soit 0,1 mol d'acide.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un alcool (A), C₄H₁₀O, donne sur alumine chauffée le 2-méthylpropène. Oxydé avec un oxydant en défaut, il donne un composé qui rosit le réactif de Schiff. Quel est (A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le butan-1-ol"
+        },
+        {
+          "id": "b",
+          "text": "Le butan-2-ol"
+        },
+        {
+          "id": "c",
+          "text": "Le 2-méthylpropan-1-ol"
+        },
+        {
+          "id": "d",
+          "text": "Le 2-méthylpropan-2-ol",
+          "misconceptionTag": "phys.alc.tertiaire-oxydable"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le 2-méthylpropène impose une chaîne ramifiée, et un aldéhyde impose un alcool primaire : (A) est le 2-méthylpropan-1-ol. Le 2-méthylpropan-2-ol donne le même alcène, mais il est tertiaire et ne s'oxyde pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On oxyde entièrement, par MnO₄⁻ en excès et en milieu acide, un mélange de 0,010 mol de propan-1-ol et 0,010 mol de propan-2-ol. Quelle quantité d'ions MnO₄⁻ est consommée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0080 mol",
+          "misconceptionTag": "phys.alc.defaut-exces-inverses"
+        },
+        {
+          "id": "b",
+          "text": "0,012 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,016 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,020 mol",
+          "misconceptionTag": "phys.alc.bilan-electrons-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le propan-1-ol va jusqu'à l'acide : 4/5 × 0,010 = 0,0080 mol. Le propan-2-ol s'arrête à la cétone : 2/5 × 0,010 = 0,0040 mol. Total : 0,012 mol. La valeur 0,0080 mol arrête les deux alcools à 2 électrons, 0,016 mol en prend 4 pour chacun, 0,020 mol suppose un ion par molécule.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec HBr, un alcool saturé (A) donne un bromoalcane de masse molaire 123 g·mol⁻¹. L'oxydation ménagée de (A) donne une cétone. Quel est (A) ? (M(C) = 12, M(H) = 1, M(Br) = 80 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'éthanol"
+        },
+        {
+          "id": "b",
+          "text": "Le propan-1-ol",
+          "misconceptionTag": "phys.alc.secondaire-donne-aldehyde"
+        },
+        {
+          "id": "c",
+          "text": "Le propan-2-ol"
+        },
+        {
+          "id": "d",
+          "text": "Le butan-2-ol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bromoalcane CₙH₂ₙ₊₁Br a pour masse molaire 14n + 81 = 123, donc n = 3. Une cétone impose un alcool secondaire : le propan-2-ol. Le propan-1-ol donnerait un aldéhyde, le butan-2-ol un bromure de 137 g·mol⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}

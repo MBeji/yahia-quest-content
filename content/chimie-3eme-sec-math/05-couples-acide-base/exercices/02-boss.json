@@ -1,0 +1,135 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le passeur d’ions H⁺",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un élève écrit : HF + CO₃²⁻ → F⁻ + H₂CO₃.\nQuelle correction faut-il apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HF ne fournit qu'un H⁺ : le produit carboné est HCO₃⁻"
+        },
+        {
+          "id": "b",
+          "text": "F⁻ doit être remplacé par F, car HF est une molécule neutre",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        },
+        {
+          "id": "c",
+          "text": "Il faut ajouter H⁺ à droite, puisque HF l'a cédé",
+          "misconceptionTag": "phys.acba.proton-libre"
+        },
+        {
+          "id": "d",
+          "text": "H₂CO₃ doit être remplacé par CO₃, car les charges s'annulent",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un seul H⁺ est transféré : HF + CO₃²⁻ → F⁻ + HCO₃⁻, avec 1 H et une charge −2 de chaque côté. Écrire H₂CO₃ crée un atome H de trop ; HF ne cède qu'un ion H⁺, que CO₃²⁻ capte : il n'en reste pas à droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un texte de 1989 propose ce modèle du goût acide : des protéines de la langue portent un groupe carboxylate, noté R–CO₂⁻, qu'un acide transforme. Selon ce modèle, comment s'écrit l'action de l'acide carbonique H₂CO₃ d'une eau gazéifiée, qui cède un seul H⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂ + H₂CO₃⁻",
+          "misconceptionTag": "phys.acba.redox-pris-pour-acide-base"
+        },
+        {
+          "id": "b",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂H + HCO₃⁻"
+        },
+        {
+          "id": "c",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂H₂⁺ + CO₃²⁻",
+          "misconceptionTag": "phys.acba.couple-deux-h-d-ecart"
+        },
+        {
+          "id": "d",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂H + HCO₃",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le groupe carboxylate est une base : il capte un H⁺ et devient le groupe carboxyle –CO₂H. H₂CO₃ perd ce H⁺ et une charge : il reste HCO₃⁻, et non HCO₃. Arriver à CO₃²⁻ demanderait deux H⁺, et passer un électron sans H serait une oxydoréduction.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On ajoute 40,0 mL de solution de soude (ions OH⁻) à 0,10 mol·L⁻¹ à 30,0 mL de solution d'acide sulfureux H₂SO₃ à 0,10 mol·L⁻¹. Les ions OH⁻ réagissent d'abord avec H₂SO₃ pour donner HSO₃⁻, puis le reste avec HSO₃⁻ pour donner SO₃²⁻ ; réactions totales, volumes additifs. Quelle est la concentration finale en SO₃²⁻, en mol·L⁻¹ ? Arrondir au millième.",
+      "answerKey": {
+        "value": 0.014,
+        "tolerance": 0.0005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(OH⁻) = 4,0 mmol et n(H₂SO₃) = 3,0 mmol. La première réaction consomme 3,0 mmol de OH⁻ et forme 3,0 mmol de HSO₃⁻. Il reste 1,0 mmol de OH⁻, qui donne 1,0 mmol de SO₃²⁻. Volume total 70,0 mL : [SO₃²⁻] = 1,0 / 70,0 = 0,014 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un acide inconnu AH cède un seul H⁺. Une masse de 1,38 g de AH réagit exactement avec 0,030 mol d'ions OH⁻. De quel couple s'agit-il ? Données : H = 1 ; C = 12 ; N = 14 ; O = 16 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "HNO₂/NO₂⁻"
+        },
+        {
+          "id": "b",
+          "text": "CH₃CO₂H/CH₃CO₂⁻"
+        },
+        {
+          "id": "c",
+          "text": "HCO₂H/HCO₂⁻"
+        },
+        {
+          "id": "d",
+          "text": "C₆H₅CO₂H/C₆H₅CO₂⁻"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(AH) = n(OH⁻) = 0,030 mol, donc M = 1,38 / 0,030 = 46 g·mol⁻¹, celle de HCO₂H. Les masses molaires des trois autres acides sont 47, 60 et 122 g·mol⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide noté HₙA cède tous ses atomes H aux ions OH⁻. 20,0 mL de solution de HₙA à 0,10 mol·L⁻¹ sont transformés entièrement, sans excès, par 60,0 mL de solution d'ions OH⁻ à 0,10 mol·L⁻¹. Combien vaut n ? Répondre par un entier.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "n(HₙA) = 2,0 mmol et n(OH⁻) = 6,0 mmol : chaque entité HₙA cède 6,0 / 2,0 = 3 ions H⁺, donc n = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une solution d'ions hydrogénocarbonate, une petite partie des ions réagissent selon 2 HCO₃⁻ ⇆ H₂CO₃ + CO₃²⁻. Quels couples interviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂CO₃/CO₃²⁻ et HCO₃⁻/HCO₃⁻",
+          "misconceptionTag": "phys.acba.couple-acide-et-base-quelconques"
+        },
+        {
+          "id": "b",
+          "text": "HCO₃⁻/H₂CO₃ et CO₃²⁻/HCO₃⁻",
+          "misconceptionTag": "phys.acba.symbole-couple-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Le seul couple HCO₃⁻/CO₃²⁻, acide et base réagissant ensemble",
+          "misconceptionTag": "phys.acba.reaction-meme-couple"
+        },
+        {
+          "id": "d",
+          "text": "H₂CO₃/HCO₃⁻ et HCO₃⁻/CO₃²⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un ion HCO₃⁻ capte H⁺ (couple H₂CO₃/HCO₃⁻) et un autre le cède (couple HCO₃⁻/CO₃²⁻) : un ampholyte réagit avec lui-même grâce à ses deux couples. Un seul couple ne suffirait pas : HCO₃⁻ et CO₃²⁻ échangeraient H⁺ sans rien changer.",
+      "difficulty": 3
+    }
+  ]
+}

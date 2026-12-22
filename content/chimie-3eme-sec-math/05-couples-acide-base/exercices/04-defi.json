@@ -1,0 +1,100 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le stratège des couples",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On traite séparément 0,010 mol de Na₂CO₃ et 0,010 mol de NaHCO₃ par un excès d'acide chlorhydrique. Les réactions sont totales. Que donne la comparaison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Na₂CO₃ donne plus de CO₂ et consomme plus de H₃O⁺"
+        },
+        {
+          "id": "b",
+          "text": "Na₂CO₃ donne autant de CO₂ et consomme plus de H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "Na₂CO₃ donne autant de CO₂ et consomme autant de H₃O⁺"
+        },
+        {
+          "id": "d",
+          "text": "Na₂CO₃ donne plus de CO₂ et consomme autant de H₃O⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque ion, CO₃²⁻ ou HCO₃⁻, contient un seul atome C : 0,010 mol de CO₂ dans les deux cas. Mais CO₃²⁻ capte deux H⁺ (0,020 mol de H₃O⁺) et HCO₃⁻ un seul (0,010 mol). Consommer plus d'acide ne donne pas forcément plus de gaz.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 20,0 mL d'une solution d'ammoniac NH₃, de concentration C inconnue, et 30,0 mL d'acide nitrique à 0,10 mol·L⁻¹ (ions H₃O⁺). La réaction est totale, les volumes s'additionnent, et il reste des ions H₃O⁺ à la concentration 0,020 mol·L⁻¹. Que vaut C, en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "Ions H₃O⁺ apportés : 0,10 × 30,0 = 3,0 mmol. Restants : 0,020 × 50,0 = 1,0 mmol. Ils ont donc réagi à raison de 2,0 mmol, selon NH₃ + H₃O⁺ → NH₄⁺ + H₂O : n(NH₃) = 2,0 mmol et C = 2,0 / 20,0 = 0,1 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dispose de 50,0 mL de solution de chlorure d'ammonium à 0,20 mol·L⁻¹. On y verse de la potasse (ions OH⁻) à 0,25 mol·L⁻¹ jusqu'à avoir autant d'ions NH₄⁺ que de molécules NH₃ (réaction totale, tout NH₃ reste dissous). Quel volume de potasse faut-il, en mL ?",
+      "answerKey": {
+        "value": 20,
+        "unit": "mL"
+      },
+      "explanation": "n(NH₄⁺) = 0,20 × 50,0 = 10 mmol. Égalité des deux formes : la moitié, 5,0 mmol, a réagi selon NH₄⁺ + OH⁻ → NH₃ + H₂O. Il faut 5,0 mmol de OH⁻, soit V = 5,0 / 0,25 = 20 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 0,96 g de sulfure de sodium hydraté Na₂S,x H₂O. Il faut exactement 40,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ pour transformer tous les ions S²⁻ en ions HS⁻. Combien vaut x ? Répondre par un entier. Données : H = 1 ; O = 16 ; Na = 23 ; S = 32 g·mol⁻¹.",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "S²⁻ + H₃O⁺ → HS⁻ + H₂O : n(S²⁻) = n(H₃O⁺) = 0,10 × 40,0 = 4,0 mmol. M = 0,96 / 0,0040 = 240 g·mol⁻¹. Na₂S compte pour 2 × 23 + 32 = 78, il reste 162 g·mol⁻¹ d'eau : x = 162 / 18 = 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On chauffe 2,14 g de chlorure d'ammonium NH₄Cl avec 1,11 g d'hydroxyde de calcium Ca(OH)₂. Les ions NH₄⁺ et OH⁻ réagissent totalement et l'on recueille tout le gaz NH₃. Quel volume obtient-on, en mL ? Données : M(NH₄Cl) = 53,5 g·mol⁻¹ ; M(Ca(OH)₂) = 74 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 720,
+        "unit": "mL"
+      },
+      "explanation": "n(NH₄⁺) = 2,14 / 53,5 = 0,040 mol. Ca(OH)₂ apporte deux OH⁻ : n(OH⁻) = 2 × 1,11 / 74 = 0,030 mol. OH⁻ est limitant, il se forme 0,030 mol de NH₃, soit 0,030 × 24 000 = 720 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un détartrant fait disparaître entièrement 10 mmol de CaCO₃ et l'on recueille 72 mL de CO₂. Les réactions sont totales. Quelle quantité d'ions H₃O⁺ a été consommée ? Donnée : V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0 mmol",
+          "misconceptionTag": "phys.acba.gaz-sans-exces-acide"
+        },
+        {
+          "id": "b",
+          "text": "10 mmol"
+        },
+        {
+          "id": "c",
+          "text": "13 mmol"
+        },
+        {
+          "id": "d",
+          "text": "20 mmol",
+          "misconceptionTag": "phys.acba.gaz-sans-exces-acide"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(CO₂) = 72 / 24 000 = 3,0 mmol. Dissoudre tout le solide demande d'abord 10 mmol de H₃O⁺, qui donnent 10 mmol de HCO₃⁻. Chaque CO₂ demande ensuite un H₃O⁺ de plus, soit 3,0 mmol : total 13 mmol. Compter 2 H₃O⁺ par CO₂ seulement oublie les ions restés en HCO₃⁻ ; 20 mmol suppose que tout est parti en gaz. S'arrêter à 10 mmol oublie l'acide qui a produit le gaz.",
+      "difficulty": 3
+    }
+  ]
+}
