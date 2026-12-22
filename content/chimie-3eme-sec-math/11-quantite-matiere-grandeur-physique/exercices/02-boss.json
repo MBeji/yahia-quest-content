@@ -1,0 +1,113 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître des mesures",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un jour de laboratoire de température et de pression non relevées, on mesure que 1,40 g de diazote N₂ occupe 1,23 L. Quelle quantité de gaz, en mol, arrondie au millième, contient un flacon de 2,00 L rempli dans les mêmes conditions ? (N = 14 g·mol⁻¹)",
+      "answerKey": {
+        "value": 0.081,
+        "tolerance": 0.0005,
+        "unit": "mol"
+      },
+      "explanation": "n(N₂) = 1,40 / 28 = 0,050 mol, donc V_M = 1,23 / 0,050 = 24,6 L·mol⁻¹. Pour le flacon : n = 2,00 / 24,6 ≈ 0,081 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cinq solutions de chlorure de potassium donnent, dans les mêmes conditions : C (mmol·L⁻¹) : 1 ; 2 ; 3 ; 4 ; 5 et G (mS) : 0,15 ; 0,30 ; 0,45 ; 0,72 ; 0,75. Quelle solution a le plus probablement été mal préparée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quatrième : elle est plus diluée que prévu"
+        },
+        {
+          "id": "b",
+          "text": "La quatrième : elle est plus concentrée que prévu"
+        },
+        {
+          "id": "c",
+          "text": "La cinquième : elle est plus diluée que prévu"
+        },
+        {
+          "id": "d",
+          "text": "La cinquième : elle est plus concentrée que prévu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les trois premiers points et le cinquième donnent G / C = 0,15. À 4 mmol·L⁻¹ on attend 0,60 mS ; on lit 0,72 mS, qui correspond à 4,8 mmol·L⁻¹ : la quatrième solution est trop concentrée.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Des plaques entièrement immergées mesurent une solution diluée de chlorure de sodium, à température fixe. Quelles modifications augmentent la conductance ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapprocher les deux plaques"
+        },
+        {
+          "id": "b",
+          "text": "Prendre des plaques plus larges, entièrement immergées"
+        },
+        {
+          "id": "c",
+          "text": "Dissoudre un peu plus de chlorure de sodium"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter de l'eau distillée dans le bécher"
+        },
+        {
+          "id": "e",
+          "text": "Augmenter la tension délivrée par le GBF"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Rapprocher les plaques (ℓ diminue) et agrandir l'aire immergée (S augmente) font croître S / ℓ ; davantage de sel augmente la concentration. L'eau ajoutée dilue, et la tension modifie I sans modifier le quotient I / U.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume d'éthanol liquide, en mL, arrondi au dixième, contient autant de molécules que 6,0 L de dioxyde de carbone gazeux à 25 °C (V_M = 24 L·mol⁻¹) ? (éthanol C₂H₆O : d = 0,79 ; ρ_eau = 1,00 g·cm⁻³ ; C = 12 ; H = 1 ; O = 16 g·mol⁻¹)",
+      "answerKey": {
+        "value": 14.6,
+        "tolerance": 0.15,
+        "unit": "mL"
+      },
+      "explanation": "n(CO₂) = 6,0 / 24 = 0,25 mol. Pour l'éthanol, m = 0,25 × 46 = 11,5 g, puis V = m / ρ = 11,5 / 0,79 ≈ 14,6 mL. Le volume molaire sert au gaz seulement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une prise de 50,0 mL de nitrate de potassium, dans le domaine étalonné, donne G = 3,0 mS. Quel volume d'eau distillée, en mL, faut-il ajouter pour obtenir 1,2 mS dans la même cellule et à la même température ? (G proportionnelle à C ; volumes additifs)",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "Il faut diviser C, donc G, par 3,0 / 1,2 = 2,5. Le volume final est 2,5 × 50,0 = 125 mL : on ajoute 125 − 50 = 75 mL d'eau.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume de CaCl₂ à 0,10 mol·L⁻¹, en mL, faut-il ajouter à 20,0 mL de NaCl à 0,30 mol·L⁻¹ pour que les deux sels apportent chacun la même quantité d'ions Cl⁻ ? (dissolutions totales)",
+      "answerKey": {
+        "value": 30,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "NaCl apporte 0,30 × 0,020 = 6,0 × 10⁻³ mol de Cl⁻. CaCl₂ en donne deux par entité : 2 × 0,10 × V = 6,0 × 10⁻³, soit V = 0,030 L = 30 mL.",
+      "difficulty": 3
+    }
+  ]
+}

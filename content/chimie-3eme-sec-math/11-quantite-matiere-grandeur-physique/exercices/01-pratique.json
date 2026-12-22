@@ -1,0 +1,154 @@
+{
+  "title": "⭐ Exercice : les mesures de base",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Une éprouvette graduée vide pèse 61,40 g ; avec 40,0 mL d'un liquide, elle pèse 93,00 g. Quelle est la densité du liquide ? (ρ_eau = 1,00 g·cm⁻³)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,79"
+        },
+        {
+          "id": "b",
+          "text": "1,27"
+        },
+        {
+          "id": "c",
+          "text": "1,54"
+        },
+        {
+          "id": "d",
+          "text": "2,33"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m = 93,00 − 61,40 = 31,60 g, ρ = 31,60 / 40,0 = 0,790 g·cm⁻³ et d = 0,79. Il faut retirer la masse de l'éprouvette et diviser la masse du liquide par son volume.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger les opérations qui mènent à la conductance d'une solution avec un GBF, un ampèremètre et un voltmètre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le quotient I / U des deux valeurs relevées"
+        },
+        {
+          "id": "b",
+          "text": "Plonger les plaques propres dans la solution et brancher les appareils"
+        },
+        {
+          "id": "c",
+          "text": "Rincer les plaques à l'eau distillée et les essuyer avec du papier filtre"
+        },
+        {
+          "id": "d",
+          "text": "Mettre le GBF en marche et relever les valeurs efficaces de U et de I"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "On nettoie la cellule avant de l'immerger, pour ne pas fausser la concentration ; les lectures se font sous tension ; le calcul G = I / U vient en dernier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle masse de dioxyde de carbone CO₂ renferme autant d'atomes d'oxygène que 4,9 g d'acide sulfurique H₂SO₄ ? (M : CO₂ 44 ; H₂SO₄ 98 g·mol⁻¹)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,2 g",
+          "misconceptionTag": "phys.chim.indice-ignore"
+        },
+        {
+          "id": "b",
+          "text": "4,4 g"
+        },
+        {
+          "id": "c",
+          "text": "8,8 g",
+          "misconceptionTag": "phys.chim.indice-ignore"
+        },
+        {
+          "id": "d",
+          "text": "9,8 g"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(H₂SO₄) = 4,9 / 98 = 0,050 mol, soit 4 × 0,050 = 0,20 mol d'atomes O. Chaque CO₂ en porte deux : n(CO₂) = 0,10 mol et m = 4,4 g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une quantité de gaz occupe 5,6 L dans les conditions normales (V_M = 22,4 L·mol⁻¹). Quel volume occupe-t-elle à 25 °C sous 1,013 × 10⁵ Pa (V_M = 24 L·mol⁻¹) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,2 L"
+        },
+        {
+          "id": "b",
+          "text": "5,6 L",
+          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+        },
+        {
+          "id": "c",
+          "text": "6,0 L"
+        },
+        {
+          "id": "d",
+          "text": "1,3 × 10² L"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La quantité ne change pas : n = 5,6 / 22,4 = 0,25 mol. À 25 °C, V = 0,25 × 24 = 6,0 L.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel volume de solution de glucose à 0,25 mol·L⁻¹, en mL, contient 9,0 g de glucose ? (M = 180 g·mol⁻¹)",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 0,
+        "unit": "mL"
+      },
+      "explanation": "n = 9,0 / 180 = 0,050 mol, puis V = n / C = 0,050 / 0,25 = 0,20 L, soit 200 mL.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On complète à 200,0 mL un prélèvement de 5,0 mL d'une solution de MgCl₂ à 0,80 mol·L⁻¹ (MgCl₂ → Mg²⁺ + 2 Cl⁻). Quelle est la concentration en ions Cl⁻ de la solution obtenue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,0 × 10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.sol.coefficient-ion-oublie"
+        },
+        {
+          "id": "b",
+          "text": "4,0 × 10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "1,6 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "3,2 × 10¹ mol·L⁻¹",
+          "misconceptionTag": "phys.qm.dilution-concentration-multipliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "F = 200,0 / 5,0 = 40, donc C(MgCl₂) = 0,80 / 40 = 2,0 × 10⁻² mol·L⁻¹, et [Cl⁻] = 2 × C = 4,0 × 10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    }
+  ]
+}
