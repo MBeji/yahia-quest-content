@@ -1,0 +1,89 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Mesurer, peser, freiner",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une poulie à deux gorges (R₁ = 20 cm, R₂ = 10 cm, J = 0,010 kg·m²) porte S₁ (0,30 kg) sur la grande gorge et S₂ (0,40 kg) sur la petite, les fils étant enroulés en sens contraires. Lâchée sans vitesse, elle effectue 5 tours en 3,5 s avec une accélération constante (g = 9,8 m/s²).\n<svg viewBox=\"0 0 300 200\"><title>Poulie a deux gorges coaxiales : S1 pend a la grande gorge de rayon R1 a droite, S2 pend a la petite gorge de rayon R2 a gauche</title><circle cx=\"150.0\" cy=\"75.0\" r=\"60.0\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"75.0\" r=\"30.0\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"75.0\" r=\"4.0\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"210.0\" y1=\"75.0\" x2=\"210.0\" y2=\"150.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"75.0\" x2=\"120.0\" y2=\"150.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"192.0\" y=\"150.0\" width=\"36.0\" height=\"28.0\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"102.0\" y=\"150.0\" width=\"36.0\" height=\"28.0\" rx=\"3\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"210.0\" y=\"169.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S₁</text><text x=\"120.0\" y=\"169.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">S₂</text><line x1=\"150.0\" y1=\"75.0\" x2=\"192.4\" y2=\"117.4\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><text x=\"190.0\" y=\"100.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R₁</text><line x1=\"150.0\" y1=\"75.0\" x2=\"150.0\" y2=\"45.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"162.0\" y=\"63.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R₂</text></svg>\nQuelle est la valeur absolue du moment du couple de frottement, en N·m ? Arrondis au millième.",
+      "answerKey": {
+        "value": 0.063,
+        "tolerance": 0.001,
+        "unit": "N·m"
+      },
+      "explanation": "m₁ g R₁ = 0,588 N·m dépasse m₂ g R₂ = 0,392 N·m : S₁ descend et le couple net des poids vaut 0,196 N·m. Inertie totale : J + m₁R₁² + m₂R₂² = 0,026 kg·m². Mesure : θ'' = 2 × 10π/3,5² = 5,13 rad/s². Alors 0,196 − |M_f| = 0,026 × 5,13, d'où |M_f| = 0,063 N·m. Le piège est de négliger l'inertie des deux solides.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une tige tournante sont fixées deux masselottes identiques à la distance d de l'axe. On mesure le moment d'inertie J de l'ensemble pour plusieurs valeurs de d ; la droite ci-dessous donne J en fonction de d². Quelle est la masse d'une masselotte, en kg ?\n<svg viewBox=\"0 0 340 190\"><title>Droite du moment d'inertie J en fonction de d au carre, passant par les points (0,010 ; 9,0) et (0,040 ; 21)</title><line x1=\"50.0\" y1=\"160.0\" x2=\"299.0\" y2=\"160.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"308.0,160.0 299.0,164.0 299.0,156.0\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"50.0\" y2=\"31.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"50.0,22.0 54.0,31.0 46.0,31.0\" fill=\"#0f172a\"/><line x1=\"100.0\" y1=\"106.0\" x2=\"100.0\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"106.0\" x2=\"100.0\" y2=\"106.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"250.0\" y1=\"34.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"50.0\" y1=\"34.0\" x2=\"250.0\" y2=\"34.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"50.0,130.0 270.0,24.4\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"100.0\" cy=\"106.0\" r=\"4.0\" fill=\"#c2410c\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"250.0\" cy=\"34.0\" r=\"4.0\" fill=\"#c2410c\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"100.0\" y=\"175.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,010</text><text x=\"250.0\" y=\"175.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,040</text><text x=\"36.0\" y=\"110.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9,0</text><text x=\"36.0\" y=\"38.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">21</text><text x=\"318.0\" y=\"152.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">d² (m²)</text><text x=\"58.0\" y=\"20.0\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">J (10⁻³ kg·m²)</text></svg>",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "kg"
+      },
+      "explanation": "J = J₀ + 2 m d², donc la pente de J(d²) vaut 2m. Pente = (21 − 9,0)×10⁻³/(0,040 − 0,010) = 0,40 kg, soit m = 0,20 kg (0,2 kg). Le piège est de prendre la pente pour la masse d'une seule masselotte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une poulie (J = 4,0×10⁻³ kg·m², rayon 10 cm) subit un couple de frottement de valeur 0,030 N·m. Quelle masse, en g, doit-on suspendre au fil pour qu'elle descende de 1,0 m en 2,0 s depuis le repos, avec une accélération constante (g = 9,8 m/s²) ? Arrondis à l'unité.",
+      "answerKey": {
+        "value": 54,
+        "tolerance": 0.6,
+        "unit": "g"
+      },
+      "explanation": "a = 2h/t² = 0,50 m/s² et θ'' = a/r = 5,0 rad/s². Poulie : T r − |M_f| = J θ'', soit T = (0,020 + 0,030)/0,10 = 0,50 N. Solide : m(g − a) = T, donc m = 0,50/9,3 = 0,054 kg = 54 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un solide de 0,20 kg, accroché à un fil enroulé sur une poulie (rayon 5,0 cm), part du repos et descend de 1,0 m en 1,2 s. Le fil se détache alors, et la poulie fait encore 20 tours avant de s'arrêter. Le couple de frottement est constant pendant les deux phases (g = 9,8 m/s²). Quel est le moment d'inertie de la poulie, en 10⁻³ kg·m² ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 2.6,
+        "tolerance": 0.05,
+        "unit": "10⁻³ kg·m²"
+      },
+      "explanation": "Phase 1 : a = 2h/t² = 1,39 m/s², θ' finale = a t/r = 33,3 rad/s, T = m(g − a) = 1,68 N et T r − |M_f| = J a/r. Phase 2 : |M_f| = J θ'²/(2 × 40π) = 4,42 J. Donc 0,0841 = (27,8 + 4,42) J, soit J = 2,6×10⁻³ kg·m².",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un plateau horizontal partant du repos avec θ'' = 8,0 rad/s², un petit objet est posé à 30 cm de l'axe. La force d'adhérence exercée par le plateau ne peut pas dépasser 0,40 fois le poids de l'objet (g = 9,8 m/s²). À quelle date, en secondes, l'objet commence-t-il à glisser ? Arrondis au centième.",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.005,
+        "unit": "s"
+      },
+      "explanation": "Avant de glisser, l'adhérence est la seule force horizontale : m a ≤ 0,40 m g, donc a ≤ 3,92 m/s². a_T = R θ'' = 2,4 m/s² et, à la limite, a_N = √(3,92² − 2,4²) = 3,10 m/s². Alors θ' = √(3,10/0,30) = 3,21 rad/s et t = θ'/θ'' = 0,40 s (0,4 s). Le piège est de poser a_N = 3,92 en oubliant a_T, ce qui donne 0,45 s.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux disques pleins de même épaisseur et de même matériau, de rayons R et 2R, sont lancés à la même vitesse angulaire puis freinés par le même moment constant. Par combien la durée de freinage du grand disque est-elle multipliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La masse est proportionnelle à l'aire, donc à R² : elle est multipliée par 4. J = ½ m R² est multiplié par 4 × 4 = 16, et t = J θ'₀/|M| aussi. Trouver 4 revient à garder la même masse aux deux disques ; 8, à prendre une masse proportionnelle à R ; 32, à R³, alors que l'épaisseur ne change pas.",
+      "difficulty": 3
+    }
+  ]
+}

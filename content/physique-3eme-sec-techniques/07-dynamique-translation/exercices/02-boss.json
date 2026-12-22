@@ -1,0 +1,205 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : attelages, rampes et capteurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une remorque de 800 kg, sans freins, est attelée à une voiture qui roule à 20 m/s sur une route droite horizontale. L'attelage supporte une force de 2 000 N au plus, en traction comme en poussée ; les résistances à l'avancement de la remorque valent 400 N. Sur quelle distance minimale la voiture peut-elle s'arrêter sans rompre l'attelage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "67 m"
+        },
+        {
+          "id": "b",
+          "text": "80 m",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "c",
+          "text": "100 m"
+        },
+        {
+          "id": "d",
+          "text": "133 m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au freinage, l'attelage retient la remorque vers l'arrière, et les résistances aussi : 2 000 + 400 = 800 a, donc une décélération de 3,0 m/s² au plus. La distance vaut 20²/(2 × 3,0) ≈ 67 m. Avec 80 m on oublie les résistances, avec 100 m on les retranche, avec 133 m on oublie le facteur 2 de v² = 2 a d.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une locomotive de 40 tonnes exerce une force motrice de 40 000 N sur une voie droite horizontale ; les résistances sur elle valent 2 000 N. Chaque wagon a une masse de 20 tonnes et subit 1 000 N de résistances. Combien de wagons peut-elle tirer au plus pour que l'accélération au démarrage atteigne au moins 0,20 m/s² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour le convoi de n wagons, les forces d'attelage sont intérieures : 40 000 − 2 000 − 1 000 n = (40 000 + 20 000 n) × 0,20, soit 30 000 = 5 000 n et n = 6. Avec 7 on oublie les résistances des wagons (n = 7,5), avec 8 toutes les résistances, avec 10 les résistances et la masse de la locomotive.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une personne de 60 kg se tient à l'arrière d'un chariot de 90 kg, immobile, qui roule sans frottement. Elle marche vers l'avant et parcourt 3,0 m par rapport au chariot. De combien le chariot recule-t-il par rapport au sol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 m"
+        },
+        {
+          "id": "b",
+          "text": "1,8 m"
+        },
+        {
+          "id": "c",
+          "text": "2,0 m"
+        },
+        {
+          "id": "d",
+          "text": "3,0 m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Aucune force extérieure horizontale : G du système {personne + chariot} reste au repos. Si le chariot recule de X, la personne avance de 3,0 − X par rapport au sol : 60 (3,0 − X) = 90 X, donc X = 1,2 m. La valeur 1,8 m est le déplacement de la personne ; 2,0 m prend les 3,0 m pour son déplacement par rapport au sol ; 3,0 m confond le recul avec le déplacement relatif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un chariot lâché sans vitesse sur un rail incliné porte un carton. Les frottements sont constants. Placé à 0,20 m du départ, le capteur affiche Δt = 24 ms. On le déplace à 0,80 m du départ et on relâche le chariot. Quelle durée Δt affiche-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0 ms"
+        },
+        {
+          "id": "b",
+          "text": "12 ms"
+        },
+        {
+          "id": "c",
+          "text": "24 ms"
+        },
+        {
+          "id": "d",
+          "text": "48 ms"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les forces sont constantes, donc a l'est aussi et v² = 2 a x : à une distance 4 fois plus grande, la vitesse est √4 = 2 fois plus grande. La durée Δt = e/v est donc divisée par 2 : 12 ms. Avec 6,0 ms on a cru v proportionnelle à x ; 24 ms suppose une vitesse inchangée, et 48 ms une durée qui croît comme la vitesse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une péniche de 2 000 kg est halée par deux câbles horizontaux, tirant chacun avec 500 N, l'un à 30° à gauche et l'autre à 30° à droite de sa route. La résistance de l'eau vaut 700 N (cos 30° = 0,866). Quelle est son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,083 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "0,150 m/s²",
+          "misconceptionTag": "phys.dyn.force-inclinee-non-projetee"
+        },
+        {
+          "id": "c",
+          "text": "0,433 m/s²",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "0,500 m/s²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les composantes transversales se compensent. Le long de la route : 2 × 500 × 0,866 = 866 N, puis 866 − 700 = 166 N et a = 166/2 000 ≈ 0,083 m/s². Avec 0,150 on a gardé les 500 N entiers, avec 0,433 oublié la résistance, avec 0,500 les deux à la fois.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Deux rampes lisses de même hauteur h sont inclinées l'une de 20°, l'autre de 40°. On y lâche, sans vitesse, deux petits solides depuis le sommet. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'accélération est plus grande sur la rampe de 40°"
+        },
+        {
+          "id": "b",
+          "text": "Les deux solides arrivent en bas avec la même valeur de vitesse"
+        },
+        {
+          "id": "c",
+          "text": "La descente dure moins longtemps sur la rampe de 40°"
+        },
+        {
+          "id": "d",
+          "text": "Les deux solides parcourent la même distance sur la rampe"
+        },
+        {
+          "id": "e",
+          "text": "La vitesse d'arrivée est plus grande sur la rampe de 40°"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Sur une rampe, a = g sin α et la longueur est L = h/sin α. Alors v² = 2 a L = 2 g h, identique pour les deux, et t = v/a est plus court sur la rampe de 40°. La longueur est plus grande sur la rampe de 20° : les distances diffèrent.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un wagon de 8 000 kg freine sur une voie droite. On relève sa position toutes les 0,50 s (figure). Coche les affirmations exactes.\n\n<svg viewBox=\"0 0 345 118\"><title>Positions d'un wagon toutes les 0,50 s : distances successives 4,75 ; 4,25 ; 3,75 ; 3,25 m</title><line x1=\"15\" y1=\"55\" x2=\"335\" y2=\"55\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><circle cx=\"25\" cy=\"55\" r=\"5\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"25\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M<tspan font-size=\"9\" dy=\"3\">0</tspan></text><circle cx=\"110.5\" cy=\"55\" r=\"5\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"110.5\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M<tspan font-size=\"9\" dy=\"3\">1</tspan></text><circle cx=\"187\" cy=\"55\" r=\"5\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"187\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M<tspan font-size=\"9\" dy=\"3\">2</tspan></text><circle cx=\"254.5\" cy=\"55\" r=\"5\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"254.5\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M<tspan font-size=\"9\" dy=\"3\">3</tspan></text><circle cx=\"313\" cy=\"55\" r=\"5\" fill=\"#0f6e56\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"313\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M<tspan font-size=\"9\" dy=\"3\">4</tspan></text><line x1=\"25\" y1=\"63\" x2=\"25\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"110.5\" y1=\"63\" x2=\"110.5\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"25\" y1=\"74\" x2=\"110.5\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><text x=\"67.8\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,75</text><line x1=\"110.5\" y1=\"63\" x2=\"110.5\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"187\" y1=\"63\" x2=\"187\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"110.5\" y1=\"74\" x2=\"187\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><text x=\"148.8\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,25</text><line x1=\"187\" y1=\"63\" x2=\"187\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"254.5\" y1=\"63\" x2=\"254.5\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"187\" y1=\"74\" x2=\"254.5\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><text x=\"220.8\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,75</text><line x1=\"254.5\" y1=\"63\" x2=\"254.5\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"313\" y1=\"63\" x2=\"313\" y2=\"80\" stroke=\"#c2410c\" stroke-width=\"1.2\"/><line x1=\"254.5\" y1=\"74\" x2=\"313\" y2=\"74\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><text x=\"283.8\" y=\"93\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3,25</text><text x=\"170\" y=\"113\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">distances en m</text><line x1=\"140\" y1=\"14\" x2=\"191\" y2=\"14\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><polygon points=\"200,14 191,17.8 191,10.2\" fill=\"#1d4ed8\"/><text x=\"214\" y=\"18\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'accélération du wagon est constante"
+        },
+        {
+          "id": "b",
+          "text": "La somme des forces est opposée au mouvement"
+        },
+        {
+          "id": "c",
+          "text": "La somme des forces a pour valeur 16 kN"
+        },
+        {
+          "id": "d",
+          "text": "La somme des forces faiblit comme la vitesse"
+        },
+        {
+          "id": "e",
+          "text": "L'accélération a pour valeur 1,0 m/s²"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Les distances successives diminuent toujours de 0,50 m : le mouvement est uniformément retardé et |a| = 0,50/0,50² = 2,0 m/s². La somme des forces vaut 8 000 × 2,0 = 16 000 N = 16 kN, opposée à la vitesse, et reste constante. La valeur 1,0 m/s² vient d'une division par τ au lieu de τ².",
+      "difficulty": 3
+    }
+  ]
+}
