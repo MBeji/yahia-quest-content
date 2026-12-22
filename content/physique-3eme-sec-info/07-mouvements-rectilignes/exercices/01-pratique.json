@@ -32,28 +32,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une phase de mouvement rectiligne a pour loi x = −2t² + 9t − 1 (x en m, t en s). Que valent la vitesse initiale v₀ et l'accélération a ?",
+      "prompt": "Un mobile a pour vitesse v = −4t + 9 (en m·s⁻¹, t en s). À t = 1,0 s, il est à l'abscisse x = 6 m. Quelle est sa loi horaire, en mètres ?",
       "options": [
         {
           "id": "a",
-          "text": "v₀ = 9 m·s⁻¹ et a = −4 m·s⁻²"
+          "text": "x = −2t² + 9t − 1"
         },
         {
           "id": "b",
-          "text": "v₀ = 9 m·s⁻¹ et a = −2 m·s⁻²",
-          "misconceptionTag": "phys.cin.coefficient-t2-pris-pour-acceleration"
+          "text": "x = −2t² + 9t + 6"
         },
         {
           "id": "c",
-          "text": "v₀ = −1 m·s⁻¹ et a = −4 m·s⁻²"
+          "text": "x = −4t² + 9t + 1",
+          "misconceptionTag": "phys.cin.coefficient-t2-pris-pour-acceleration"
         },
         {
           "id": "d",
-          "text": "v₀ = 5 m·s⁻¹ et a = −4 m·s⁻²"
+          "text": "x = −4t² + 9t + 6",
+          "misconceptionTag": "phys.cin.coefficient-t2-pris-pour-acceleration"
         }
       ],
       "correctOption": "a",
-      "explanation": "On compare à x = ½ a t² + v₀ t + x₀ : ½ a = −2, donc a = −4 m·s⁻² ; v₀ = 9 m·s⁻¹ est le coefficient de t. Le terme constant −1 m est l'abscisse initiale.",
+      "explanation": "On prend une primitive de v : x = −2t² + 9t + C. La condition est donnée à t = 1 s : −2 + 9 + C = 6, donc C = −1 et x = −2t² + 9t − 1. Écrire C = 6 reviendrait à prendre la position à 1 s pour celle à t = 0.",
       "difficulty": 1
     },
     {
@@ -110,12 +111,11 @@
       "options": [
         {
           "id": "a",
-          "text": "−56 m·s⁻¹",
-          "misconceptionTag": "phys.cin.date-prise-pour-duree"
+          "text": "4,0 m·s⁻¹"
         },
         {
           "id": "b",
-          "text": "4,0 m·s⁻¹"
+          "text": "6,0 m·s⁻¹"
         },
         {
           "id": "c",
@@ -124,10 +124,10 @@
         },
         {
           "id": "d",
-          "text": "20 m·s⁻¹"
+          "text": "11 m·s⁻¹"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "explanation": "Dans la dernière phase, a = (0 − 12)/(36 − 30) = −2,0 m·s⁻². La durée écoulée depuis le début de cette phase est 34 − 30 = 4 s : v = 12 − 2,0 × 4 = 4,0 m·s⁻¹.",
       "difficulty": 1
     },

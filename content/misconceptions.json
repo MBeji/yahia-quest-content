@@ -15955,9 +15955,9 @@
   "phys.cin.signe-vitesse-algebrique-mal-lu": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu lis mal le signe de v = ds/dt : il indique le sens du mouvement par rapport au sens positif choisi, ni la position ni un freinage",
-      "en": "You misread the sign of v = ds/dt: it gives the direction of motion relative to the chosen positive direction, not the position nor braking",
-      "ar": "تخطئ في قراءة إشارة v = ds/dt: هي تدل على جهة الحركة بالنسبة إلى الاتجاه الموجب المختار، لا على الموضع ولا على التباطؤ"
+      "fr": "Tu lis mal le signe de v (= dx/dt ou ds/dt) : il indique le sens du mouvement par rapport au sens positif choisi, ni la position ni un freinage",
+      "en": "You misread the sign of v (= dx/dt or ds/dt): it gives the direction of motion relative to the chosen positive direction, not the position nor braking",
+      "ar": "تخطئ في قراءة إشارة v (= dx/dt أو ds/dt): هي تدل على جهة الحركة بالنسبة إلى الاتجاه الموجب المختار، لا على الموضع ولا على التباطؤ"
     }
   },
   "phys.cin.translation-crue-rectiligne": {
@@ -16096,12 +16096,92 @@
       "ar": "تنسى السرعة المكتسبة في بداية المرحلة (v₀): المتحرك لا ينطلق من السكون"
     }
   },
-  "phys.cin.date-prise-pour-duree": {
+  "phys.mrs.amplitude-prise-pour-course": {
     "subject": "phys",
     "labels": {
-      "fr": "Tu prends la date t pour la durée écoulée depuis le début de la phase : une phase qui commence à t₁ s'écrit avec (t − t₁)",
-      "en": "You take the time reading t for the time elapsed since the phase began: a phase starting at t₁ is written with (t − t₁)",
-      "ar": "تعتبر التاريخ t هو المدة المنقضية منذ بداية المرحلة: المرحلة التي تبدأ عند t₁ تُكتب بـ (t − t₁)"
+      "fr": "Tu prends la longueur du segment décrit pour l'amplitude : X_m se compte depuis le milieu O et n'en vaut que la moitié",
+      "en": "You take the length of the whole segment for the amplitude: X_m is measured from the midpoint O and is only half of it",
+      "ar": "تعتبر طول القطعة المستقيمة كلّها هو السعة: السعة X_m تُقاس انطلاقا من المنتصف O وتساوي نصف هذا الطول فقط"
+    }
+  },
+  "phys.mrs.frequence-pulsation-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds la fréquence N et la pulsation ω : elles sont liées par ω = 2πN, le facteur 2π ne s'oublie pas",
+      "en": "You confuse the frequency N with the angular frequency ω: they are linked by ω = 2πN, the factor 2π cannot be dropped",
+      "ar": "تخلط بين التواتر N والنبض ω: العلاقة بينهما ω = 2πN ولا يمكن إهمال العامل 2π"
+    }
+  },
+  "phys.mrs.calculatrice-en-degres": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu calcules le sinus d'une phase exprimée en radians avec la calculatrice réglée en degrés",
+      "en": "You take the sine of a phase given in radians with the calculator set to degrees",
+      "ar": "تحسب جيب طور معبّر عنه بالراديان والآلة الحاسبة مضبوطة على الدرجات"
+    }
+  },
+  "phys.mrs.phase-signe-vitesse-ignore": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu choisis la phase initiale d'après la position seule : deux angles ont le même sinus, c'est le signe de la vitesse à t = 0 qui tranche",
+      "en": "You choose the initial phase from the position alone: two angles share the same sine, the sign of the velocity at t = 0 decides",
+      "ar": "تختار الطور البدئي اعتمادا على الموضع وحده: لزاويتين الجيب نفسه، وإشارة السرعة عند t = 0 هي التي تحسم"
+    }
+  },
+  "phys.mrs.avance-retard-inverses": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu inverses avance et retard : la vitesse est en avance d'un quart de période sur l'élongation, et l'accélération d'un quart de période sur la vitesse",
+      "en": "You swap lead and lag: velocity leads displacement by a quarter period, and acceleration leads velocity by a quarter period",
+      "ar": "تعكس بين التقدّم والتأخّر: السرعة متقدّمة على الاستطالة بربع دور، والتسارع متقدّم على السرعة بربع دور"
+    }
+  },
+  "phys.mrs.grandeurs-crues-en-phase": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu fais varier x, v et a ensemble : elles ne sont pas en phase, v est décalée de π/2 et a de π par rapport à x",
+      "en": "You make x, v and a vary together: they are not in phase, v is shifted by π/2 and a by π from x",
+      "ar": "تجعل x وv وa تتغيّر معا: هي ليست على توافق في الطور، إذ ينزاح طور v بـ π/2 وطور a بـ π بالنسبة إلى x"
+    }
+  },
+  "phys.mrs.derivee-facteur-omega-oublie": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies ou tu comptes mal le facteur ω qui sort à chaque dérivation : V_m = ω X_m et a_m = ω² X_m",
+      "en": "You drop or miscount the factor ω brought out by each differentiation: V_m = ω X_m and a_m = ω² X_m",
+      "ar": "تنسى أو تخطئ في عدّ العامل ω الناتج عن كل اشتقاق: V_m = ω X_m و a_m = ω² X_m"
+    }
+  },
+  "phys.mrs.signe-moins-acceleration-perdu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu perds le signe moins de a = −ω² x : l'accélération est de signe contraire à l'élongation",
+      "en": "You lose the minus sign in a = −ω² x: the acceleration has the opposite sign to the displacement",
+      "ar": "تُضيّع إشارة السالب في a = −ω² x: إشارة التسارع معاكسة لإشارة الاستطالة"
+    }
+  },
+  "phys.mrs.pente-position-mal-lue": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges la vitesse d'après la hauteur de la courbe x(t) : c'est la pente de la courbe, avec son signe, qui donne la vitesse",
+      "en": "You judge the velocity from the height of the x(t) curve: it is the slope, with its sign, that gives the velocity",
+      "ar": "تحكم على السرعة انطلاقا من ارتفاع المنحنى x(t): ميل المنحنى بإشارته هو الذي يعطي السرعة"
+    }
+  },
+  "phys.mrs.vitesse-supposee-constante": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu raisonnes comme si le mobile allait à vitesse constante : en mouvement sinusoïdal, les durées ne sont pas proportionnelles aux distances",
+      "en": "You reason as if the speed were constant: in sinusoidal motion, durations are not proportional to distances",
+      "ar": "تفكّر كأنّ السرعة ثابتة: في الحركة الجيبية لا تتناسب المدّات مع المسافات"
+    }
+  },
+  "phys.mrs.carres-oublies": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu additionnes ou soustrais x et v/ω directement : ce sont leurs carrés qui s'ajoutent, x² + (v/ω)² = X_m²",
+      "en": "You add or subtract x and v/ω directly: it is their squares that add up, x² + (v/ω)² = X_m²",
+      "ar": "تجمع أو تطرح x و v/ω مباشرة: مربّعاهما هما اللذان يُجمعان، x² + (v/ω)² = X_m²"
     }
   }
 }

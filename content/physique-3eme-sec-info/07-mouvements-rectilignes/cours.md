@@ -29,7 +29,7 @@ Pour le reconnaître sur des mesures, on calcule le rapport d/Δt de la distance
 :::
 
 ::: piege
-**Erreur : prendre l'abscisse pour la distance parcourue.** À t = 2 s, l'abscisse vaut 3 m, mais le robot est parti de x₀ = 6 m : il a parcouru |3 − 6| = 3 m. À t = 3 s, l'abscisse vaut 1,5 m et la distance parcourue 4,5 m. Sans demi-tour, la distance est la valeur de la variation d'abscisse, |x₂ − x₁|.
+**Erreur : prendre l'abscisse pour la distance parcourue.** À t = 3 s, l'abscisse du robot vaut 1,5 m, mais il est parti de x₀ = 6 m : il a parcouru |1,5 − 6| = 4,5 m. Sans demi-tour, la distance est la valeur de la variation d'abscisse, |x₂ − x₁|.
 :::
 
 ::: propriete
@@ -276,7 +276,7 @@ x_A = 4t et x_B = 90 − 5t. Égalité : 9t = 90, soit t = 10 s, à x = 40 m.
 Rencontre : x_A(t) = x_B(t) ; vitesses égales ne veut pas dire rencontre.
 :::
 
-## 🪂 La chute libre sans vitesse initiale
+## 🪂 La chute libre et le lancer vertical
 
 En travaux pratiques, un électroaimant libère une bille d'acier et un chronomètre au millième de seconde mesure le temps de passage à la hauteur z au-dessous du départ.
 Quelle est la nature de cette chute ?
@@ -308,8 +308,18 @@ Sur un axe (O, k⃗) **vers le bas**, d'origine au point de départ : z = ½ g t
 **Erreur : écrire z = −½ g t² dans tous les cas.** Le signe et la constante dépendent de l'axe choisi. Axe vers le haut, origine au départ : z = −½ g t². Axe vers le bas, origine au départ : z = +½ g t². Avec une autre origine, il faut ajouter l'abscisse de départ z₀.
 :::
 
+**Et si la bille est lancée vers le haut ?** Quand l'action de l'air est négligeable, son accélération reste verticale, vers le bas, de valeur g, à la montée, au sommet et à la descente. Le mouvement est uniformément varié avec v₀ non nulle : sur un axe vers le haut, a = −g.
+
+::: exemple Un lancer à 6,0 m·s⁻¹
+
+1. Axe vers le haut, origine au point de lancer, g = 9,8 m·s⁻² : v = 6,0 − 9,8 t et z = 6,0 t − 4,9 t².
+2. Au sommet v = 0 : t = 6,0/9,8 ≈ 0,61 s et z ≈ 1,8 m ; la bille y rebrousse chemin.
+3. Elle repasse au point de lancer quand z = 0 avec t > 0 : t = 6,0/4,9 ≈ 1,2 s.
+
+:::
+
 ::: verifie À toi : après 0,30 s
-Quelle est la vitesse d'une bille 0,30 s après qu'on l'a lâchée ?
+Quelle est la vitesse d'une bille 0,30 s après qu'on l'a lâchée sans vitesse initiale ?
 
 ---
 
@@ -317,5 +327,5 @@ v = g t = 9,8 × 0,30 ≈ 2,9 m·s⁻¹, dirigée vers le bas.
 :::
 
 ::: retenir
-Chute libre sans vitesse initiale : mouvement uniformément varié, a = g ≈ 9,8 m·s⁻² vers le bas ; le signe dans la loi dépend de l'axe.
+Air négligeable : une bille lâchée ou lancée verticalement a un mouvement uniformément varié, avec a de valeur g ≈ 9,8 m·s⁻² vers le bas ; le signe dans la loi dépend de l'axe.
 :::
