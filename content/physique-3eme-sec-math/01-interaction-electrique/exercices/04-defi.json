@@ -18,29 +18,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "ABM est un triangle équilatéral de côté a. Une charge +q est en A et une charge −q en B. On note E₁ = K·q / a². Quel est le champ résultant en M ?",
+      "prompt": "ABM est un triangle équilatéral de côté a. Une charge +q est en A. Quelle charge faut-il placer en B pour que le champ résultant en M soit perpendiculaire à (AM) ?\n<svg viewBox=\"0 0 280 190\"><title>Triangle équilatéral ABM de côté a : charge positive en A, charge inconnue en B, point M sans charge</title><line x1=\"80\" y1=\"150\" x2=\"200\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"150\" x2=\"140\" y2=\"46.1\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"200\" y1=\"150\" x2=\"140\" y2=\"46.1\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><circle cx=\"80\" cy=\"150\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"80\" y=\"154.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"200\" cy=\"150\" r=\"10\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"200\" y=\"154.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">?</text><circle cx=\"140\" cy=\"46.1\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"60\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"220\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"140\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">M</text><text x=\"140\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "2·E₁, parallèle à (AB), de A vers B",
-          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+          "text": "−q/2"
         },
         {
           "id": "b",
-          "text": "E₁, parallèle à (AB), de A vers B"
+          "text": "−q"
         },
         {
           "id": "c",
-          "text": "E₁·√3, perpendiculaire à (AB)"
+          "text": "−2·q"
         },
         {
           "id": "d",
-          "text": "E₁, parallèle à (AB), de B vers A",
+          "text": "+2·q",
           "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les deux champs en M ont la valeur E₁ : l'un s'éloigne de A, l'autre va vers B. Leurs composantes perpendiculaires à (AB) se compensent ; chaque composante parallèle vaut E₁·cos 60° = E₁/2, de A vers B. La somme vaut E₁ ✓.",
+      "correctOption": "c",
+      "explanation": "Le champ de A en M est porté par (AM), s'éloigne de A et vaut E₁ = K·q / a². Pour que la somme soit perpendiculaire à (AM), la composante du champ de B sur (AM) doit valoir −E₁. Les droites (AM) et (BM) font 60° : E(B)·cos 60° = E₁, donc E(B) = 2·E₁. Ce champ doit aller vers B : la charge est négative, q(B) = −2·q ✓. Avec −q, les deux champs ont même valeur et leur somme est parallèle à (AB) ; avec −q/2, elle est perpendiculaire à (BM).",
       "difficulty": 3
     },
     {
@@ -108,7 +107,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quatre charges +q aux sommets d'un carré ABCD de côté a donnent un champ nul au centre O. On retire la charge située en A. Quel est alors le champ en O ?",
+      "prompt": "Quatre charges +q aux sommets d'un carré ABCD de côté a donnent un champ nul au centre O. On retire la charge située en A. Quel est alors le champ en O ?\n<svg viewBox=\"0 0 280 190\"><title>Carré ABCD de côté a et de centre O, avec quatre charges positives égales aux sommets</title><line x1=\"80\" y1=\"40\" x2=\"200\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"200\" y1=\"160\" x2=\"80\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"160\" x2=\"80\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"40\" x2=\"200\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"200\" y1=\"40\" x2=\"80\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"80\" cy=\"40\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"80\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"200\" cy=\"40\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"200\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"200\" cy=\"160\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"200\" y=\"164.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"80\" cy=\"160\" r=\"10\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"80\" y=\"164.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"140\" cy=\"100\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"60\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"220\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"220\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"60\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"140\" y=\"88\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"140\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">a</text></svg>",
       "options": [
         {
           "id": "a",

@@ -7,28 +7,30 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Pourquoi deux lignes de champ électrique ne peuvent-elles pas se croiser en un point M où le champ n'est pas nul ?",
+      "prompt": "On mesure le champ électrique en un point M à l'aide d'une charge témoin, puis on retire cette charge sans toucher au reste. Que devient le champ en M ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce que la valeur du champ deviendrait alors négative au point M"
+          "text": "Il devient nul, car plus aucune charge n'y subit une force électrique",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
         },
         {
           "id": "b",
-          "text": "Parce que le vecteur E⃗ n'a qu'une direction au point M"
+          "text": "Il reste le même, car il est créé par les autres charges du montage"
         },
         {
           "id": "c",
-          "text": "Parce que E⃗ est perpendiculaire à chacune des deux lignes en M",
-          "misconceptionTag": "phys.elec.champ-perpendiculaire-a-la-ligne"
+          "text": "Il change de sens, car la force exercée sur la charge témoin disparaît",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
         },
         {
           "id": "d",
-          "text": "Parce que les lignes de champ sont toujours des droites parallèles"
+          "text": "Il diminue, car une partie de ce champ venait de la charge témoin",
+          "misconceptionTag": "phys.elec.champ-depend-de-la-charge-temoin"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une ligne de champ est tangente à E⃗. Deux lignes qui se couperaient en M auraient deux tangentes différentes, donc E⃗ aurait deux directions au même point : impossible ✓. Les lignes ne sont pas toujours parallèles : celles d'une charge ponctuelle concourent sur la charge.",
+      "explanation": "Le champ E⃗(M) est créé par les charges qui entourent M, pas par la charge témoin. Celle-ci ne sert qu'à le mettre en évidence : une fois retirée, il n'y a plus de force, mais le champ est inchangé ✓.",
       "difficulty": 1
     },
     {
@@ -117,7 +119,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux pendules de même masse, suspendus côte à côte, portent +100 nC (angle α) et +20 nC (angle α′). Ils se repoussent. Comment se comparent les angles à l'équilibre ?",
+      "prompt": "Deux pendules de même masse et de même longueur, accrochés à la même hauteur, portent +100 nC (angle α) et +20 nC (angle α′). Ils se repoussent. Comment se comparent les angles à l'équilibre ?",
       "options": [
         {
           "id": "a",
@@ -126,20 +128,20 @@
         },
         {
           "id": "b",
-          "text": "α′ = 5·α, car la petite charge est la plus fortement repoussée",
-          "misconceptionTag": "phys.elec.grande-charge-grande-force"
+          "text": "α′ = 5·α, car la petite charge est la plus fortement repoussée"
         },
         {
           "id": "c",
-          "text": "α = α′, car les forces ont même valeur et les poids aussi"
+          "text": "α = α′, car les deux forces ont même valeur et les deux poids aussi"
         },
         {
           "id": "d",
-          "text": "α > α′ sans rapport fixe, car les deux charges sont différentes"
+          "text": "α > α′ sans rapport fixe, car les deux charges ont des valeurs différentes",
+          "misconceptionTag": "phys.elec.grande-charge-grande-force"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les deux forces de l'interaction ont la même valeur F, quelles que soient les charges. Les masses sont égales : tan α = tan α′ = F / (m·g), donc α = α′ ✓.",
+      "explanation": "Les deux forces de l'interaction ont la même valeur F, quelles que soient les charges. Les fils sont identiques, donc les boules sont à la même hauteur et les forces sont horizontales ; les masses sont égales : tan α = tan α′ = F / (m·g), donc α = α′ ✓.",
       "difficulty": 2
     }
   ]
