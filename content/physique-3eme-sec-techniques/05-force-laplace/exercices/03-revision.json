@@ -23,22 +23,37 @@
         },
         {
           "id": "d",
-          "text": "Le champ de l'aimant tourne en même temps que la roue"
+          "text": "L'aimant attire le rayon suivant, qu'un courant le parcoure ou non",
+          "misconceptionTag": "phys.mag.aimant-agit-sans-courant"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le rayon qui plonge prend le relais : même sens du courant, même champ, donc même force. Un rayon sorti de la solution n'est plus parcouru par le courant, et ni le courant ni le champ ne changent.",
+      "explanation": "Le rayon qui plonge prend le relais : même sens du courant, même champ, donc même force. Un rayon sorti de la solution n'est plus parcouru par le courant, et ni le courant ni le champ ne changent. Sans courant, l'aimant n'attire pas le cuivre.",
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "La spire d'un moteur à courant continu tourne à 750 tours par minute. Combien de fois par seconde le collecteur inverse-t-il le courant dans la spire ?",
-      "answerKey": {
-        "value": 25,
-        "tolerance": 0.1,
-        "unit": "inversions par seconde"
-      },
-      "explanation": "750/60 = 12,5 tours par seconde, avec deux inversions par tour : 25 inversions par seconde.",
+      "prompt": "La spire d'un moteur à courant continu tourne à 750 tours par minute. Combien de fois par seconde le courant change-t-il de sens dans la spire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 fois",
+          "misconceptionTag": "phys.mag.moteur-courant-garde-son-sens"
+        },
+        {
+          "id": "b",
+          "text": "12,5 fois"
+        },
+        {
+          "id": "c",
+          "text": "25 fois"
+        },
+        {
+          "id": "d",
+          "text": "1500 fois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "750/60 = 12,5 tours par seconde, et le collecteur inverse le courant deux fois par tour : 25 fois. 0 suppose que la spire garde le courant du générateur, 12,5 compte une inversion par tour, 1500 compte les inversions par minute.",
       "difficulty": 2
     },
     {
@@ -86,7 +101,7 @@
         {
           "id": "b",
           "text": "La même masse m convient : F⃗ garde la même valeur",
-          "misconceptionTag": "phys.mag.inversion-double-ignoree"
+          "misconceptionTag": "phys.mag.sens-courant-sans-effet"
         },
         {
           "id": "c",
@@ -127,28 +142,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un cadre DEGF pend sous un fléau ; son côté DE est à l'intérieur d'un solénoïde, perpendiculaire à l'axe, et les côtés FD et GE sont parallèles à cet axe. Pourquoi les forces sur FD et GE n'interviennent-elles pas ?",
+      "prompt": "Un cadre rectangulaire DEGF, parcouru par un courant, pend verticalement au bout d'un fléau horizontal. Son côté horizontal DE est au centre d'un solénoïde dont l'axe est parallèle au fléau ; le plan du cadre est perpendiculaire à cet axe. Pourquoi les forces sur les côtés verticaux FD et GE ne font-elles pas basculer le fléau ?",
       "options": [
         {
           "id": "a",
-          "text": "Ils sont parallèles au champ créé par le solénoïde"
+          "text": "Elles sont parallèles à l'axe de rotation du fléau"
         },
         {
           "id": "b",
-          "text": "Ils sont placés hors de tout champ magnétique"
+          "text": "Elles sont nulles, FD et GE étant parallèles à B⃗"
         },
         {
           "id": "c",
-          "text": "Aucun courant ne les traverse, contrairement à DE",
-          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+          "text": "Elles sont verticales et compensées par le poids",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
         },
         {
           "id": "d",
-          "text": "Leurs forces sont compensées par le poids du cadre"
+          "text": "Elles sont nulles, car FD et GE ne portent aucun courant"
         }
       ],
       "correctOption": "a",
-      "explanation": "Au centre du solénoïde, B⃗ est porté par l'axe : un côté parallèle à l'axe est parallèle à B⃗, donc sin α = 0. FD et GE sont pourtant parcourus par le courant et plongent en partie dans la bobine ; aucune force n'est donc à compenser par le poids.",
+      "explanation": "B⃗ est porté par l'axe du solénoïde, horizontal et parallèle au fléau. Sur un côté vertical, F⃗ est perpendiculaire à ce côté et à B⃗ : elle est horizontale et parallèle à l'axe de rotation, donc de moment nul. Ces côtés sont bien parcourus par le courant et perpendiculaires à B⃗ : les forces existent, mais ne font pas tourner le fléau.",
       "difficulty": 2
     }
   ]

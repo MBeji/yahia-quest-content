@@ -49,14 +49,28 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "Un barreau repose sur des rails distants de 12,5 cm. B⃗, de valeur 0,40 T, est dans un plan vertical contenant le barreau et fait 60° avec lui, si bien que F⃗ est horizontale. Le frottement maximal vaut 0,15 N. Quelle intensité faut-il dépasser pour le mettre en mouvement ? (en ampères, au dixième)",
-      "answerKey": {
-        "value": 3.5,
-        "tolerance": 0.05,
-        "unit": "A"
-      },
-      "explanation": "F = I·ℓ·B·sin 60° doit dépasser 0,15 N : I = 0,15/(0,125 × 0,40 × 0,866) ≈ 3,5 A. Sans le sinus on trouverait 3,0 A, avec le cosinus 6,0 A.",
+      "prompt": "Un barreau repose sur des rails distants de 12,5 cm. B⃗, de valeur 0,40 T, est dans un plan vertical contenant le barreau et fait 60° avec lui, si bien que F⃗ est horizontale. Le frottement maximal vaut 0,15 N. Quelle intensité faut-il dépasser pour le mettre en mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,6 A"
+        },
+        {
+          "id": "b",
+          "text": "3,0 A",
+          "misconceptionTag": "phys.mag.sin-alpha-oublie"
+        },
+        {
+          "id": "c",
+          "text": "3,5 A"
+        },
+        {
+          "id": "d",
+          "text": "6,0 A"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F = I·ℓ·B·sin 60° doit dépasser 0,15 N : I = 0,15 / (0,125 × 0,40 × 0,866) ≈ 3,5 A. 3,0 A oublie le sinus, 6,0 A prend le cosinus et 2,6 A multiplie 3,0 A par le sinus au lieu de diviser.",
       "difficulty": 3
     },
     {
@@ -73,8 +87,7 @@
         },
         {
           "id": "c",
-          "text": "0,25 T",
-          "misconceptionTag": "phys.mag.portion-confondue-avec-fil"
+          "text": "0,25 T"
         },
         {
           "id": "d",
@@ -90,8 +103,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Elle tourne sans jamais s'arrêter, mais bien plus lentement",
-          "misconceptionTag": "phys.mag.moteur-courant-garde-son-sens"
+          "text": "Elle tourne sans jamais s'arrêter, mais bien plus lentement"
         },
         {
           "id": "b",

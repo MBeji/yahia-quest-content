@@ -33,29 +33,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un fil parcouru par 3,0 A traverse un champ uniforme sur 15 cm, en faisant 30° avec B⃗. On mesure sur lui une force de 9,0 mN. Quelle est la valeur du champ ?",
+      "prompt": "Un fil parcouru par 2,5 A traverse sur 20 cm un champ uniforme de 60 mT. On mesure sur lui une force de 12 mN. Quel angle aigu fait-il avec B⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "0,40 mT"
+          "text": "24°"
         },
         {
           "id": "b",
-          "text": "20 mT",
-          "misconceptionTag": "phys.mag.sin-alpha-oublie"
+          "text": "36°"
         },
         {
           "id": "c",
-          "text": "23 mT"
+          "text": "66°",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
         },
         {
           "id": "d",
-          "text": "40 mT"
+          "text": "90°"
         }
       ],
-      "correctOption": "d",
-      "explanation": "B = F/(I·ℓ·sin α) = 0,0090 / (3,0 × 0,15 × 0,50) = 0,040 T, soit 40 mT. 20 mT oublie le sinus, 23 mT prend le cosinus et 0,40 mT laisse la longueur en centimètres.",
-      "difficulty": 1
+      "correctOption": "a",
+      "explanation": "sin α = F/(I·ℓ·B) = 0,012 / (2,5 × 0,20 × 0,060) = 0,40, donc α ≈ 24°. 66° vient du cosinus, 36° suppose F proportionnelle à α (0,40 × 90°), et 90° donnerait la force maximale, 30 mN.",
+      "difficulty": 2
     },
     {
       "type": "ordering",
@@ -139,7 +139,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un observateur d'Ampère est placé correctement sur un conducteur, le courant entrant par ses pieds. Il constate que la force pointe vers sa droite. Qu'en conclure ?",
+      "prompt": "Un observateur d'Ampère est couché sur un conducteur, le courant entrant par ses pieds et sortant par sa tête. Il constate que la force de Laplace pointe vers sa droite. Qu'en conclure ?",
       "options": [
         {
           "id": "a",
@@ -152,7 +152,7 @@
         },
         {
           "id": "c",
-          "text": "Le courant est nul dans le conducteur"
+          "text": "Le champ B⃗ est dirigé vers sa gauche"
         },
         {
           "id": "d",
@@ -160,7 +160,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "S'il regardait selon B⃗, F⃗ serait à sa gauche. La trouver à droite montre qu'il regarde à l'opposé. Un courant nul ou un champ parallèle donneraient une force nulle, et non une force à droite.",
+      "explanation": "S'il regardait selon B⃗, F⃗ serait à sa gauche. La trouver à droite montre qu'il regarde à l'opposé. Un champ dirigé vers sa gauche donnerait une force perpendiculaire à cette direction, et un champ parallèle au conducteur, une force nulle.",
       "difficulty": 2
     },
     {

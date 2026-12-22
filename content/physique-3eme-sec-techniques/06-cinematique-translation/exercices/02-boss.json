@@ -7,28 +7,14 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Un scooter prend un virage en arc de cercle de rayon 50 m. À l'instant étudié, sa vitesse vaut 10 m/s et augmente de 1,5 m/s chaque seconde. Quelle est la valeur de son accélération ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1,5 m/s²"
-        },
-        {
-          "id": "b",
-          "text": "2,0 m/s²"
-        },
-        {
-          "id": "c",
-          "text": "2,5 m/s²"
-        },
-        {
-          "id": "d",
-          "text": "3,5 m/s²",
-          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "a_T = dv/dt = 1,5 m/s² et a_N = v²/r = 100/50 = 2,0 m/s². Les deux composantes sont perpendiculaires : a = √(1,5² + 2,0²) = 2,5 m/s². La somme 3,5 ajoute des vecteurs perpendiculaires comme des nombres ; 1,5 et 2,0 ne gardent qu'une composante.",
+      "type": "numeric",
+      "prompt": "À une date donnée, un mobile sur une trajectoire courbe a une vitesse de 8,0 m/s et une accélération de 4,0 m/s² dont le vecteur fait un angle de 60° avec le vecteur vitesse. Quel est le rayon de courbure de la trajectoire en ce point, en m, arrondi au dixième ?",
+      "answerKey": {
+        "value": 18.5,
+        "tolerance": 0.1,
+        "unit": "m"
+      },
+      "explanation": "L'accélération normale est la composante perpendiculaire à v⃗ : a_N = a sin 60° = 3,46 m/s². Puis r = v²/a_N = 64/3,46 = 18,5 m. L'angle aigu indique aussi que a_T = a cos 60° est positive : le mobile accélère.",
       "difficulty": 2
     },
     {
@@ -68,12 +54,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un mobile parcourt un axe avec l'accélération a = 6t (en m/s², t en s). À la date 0, sa vitesse vaut −12 m/s et son abscisse 20 m. Quelle est la plus petite abscisse qu'il atteint pour t ≥ 0, en m ?",
+      "prompt": "Un mobile part de l'origine au repos sur un axe, à t = 0, avec l'accélération a = 4 − 2t (en m/s², t en s). Quelle distance a-t-il parcourue quand sa vitesse s'annule de nouveau, en m, arrondie au centième ?",
       "answerKey": {
-        "value": 4,
+        "value": 10.67,
+        "tolerance": 0.02,
         "unit": "m"
       },
-      "explanation": "a n'est pas constante : les formules du mouvement uniformément varié NE s'appliquent PAS. On cherche v de dérivée 6t valant −12 à t = 0 : v = 3t² − 12. Puis x de dérivée v valant 20 à t = 0 : x = t³ − 12t + 20. L'abscisse est minimale quand v = 0, à t = 2 s : x = 8 − 24 + 20 = 4 m.",
+      "explanation": "a varie : on cherche des primitives. v = 4t − t² (nulle à t = 0), puis x = 2t² − t³/3 (nulle à t = 0). La vitesse s'annule de nouveau à t = 4 s, sans avoir changé de signe auparavant : la distance vaut x(4) = 32 − 64/3 = 10,67 m.",
       "difficulty": 3
     },
     {
@@ -89,12 +76,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le graphe ci-dessous donne le carré de la vitesse d'un mobile en mouvement rectiligne, en fonction de son abscisse ; la loi reste valable au-delà du segment tracé. En quelle abscisse le mobile s'arrête-t-il, en m ?\n\n<svg viewBox=\"0 0 340 184\"><title>Graphe de v² en fonction de x : segment de droite entre les points (0 ; 36) et (6 ; 12)</title><line x1=\"50.0\" y1=\"160.0\" x2=\"318.0\" y2=\"160.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"326.0,160.0 318.0,163.4 318.0,156.6\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"160.0\" x2=\"50.0\" y2=\"22.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"50.0,14.0 53.4,22.0 46.6,22.0\" fill=\"#0f172a\"/><text x=\"322.0\" y=\"176.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><text x=\"86.0\" y=\"14.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v² (m²/s²)</text><polyline points=\"50.0,30.4 218.0,116.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"30.4\" r=\"4.2\" fill=\"#0f6e56\"/><circle cx=\"218.0\" cy=\"116.8\" r=\"4.2\" fill=\"#0f6e56\"/><line x1=\"50.0\" y1=\"116.8\" x2=\"218.0\" y2=\"116.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"218.0\" y1=\"160.0\" x2=\"218.0\" y2=\"116.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"44.0\" y=\"34.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">36</text><text x=\"44.0\" y=\"120.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><text x=\"50.0\" y=\"176.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"218.0\" y=\"176.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text></svg>",
+      "prompt": "Un chariot en mouvement rectiligne uniformément accéléré porte un carton de 2,0 cm. Devant un premier capteur, le faisceau est masqué pendant 40 ms ; devant un second, placé 52,5 cm plus loin, pendant 16 ms. Quelle est son accélération, en m/s², arrondie au centième ?",
       "answerKey": {
-        "value": 9,
-        "unit": "m"
+        "value": 1.25,
+        "tolerance": 0.02,
+        "unit": "m/s²"
       },
-      "explanation": "La droite montre que v² = 36 − 4x : sa pente (12 − 36)/6 = −4 m/s² vaut 2a, donc a = −2 m/s². Le mobile s'arrête quand v² = 0, soit 36 − 4x = 0 et x = 9 m.",
+      "explanation": "Les vitesses de passage valent v₁ = 0,020/0,040 = 0,50 m/s et v₂ = 0,020/0,016 = 1,25 m/s. La relation v₂² − v₁² = 2a d donne a = (1,5625 − 0,25)/(2 × 0,525) = 1,25 m/s².",
       "difficulty": 3
     },
     {

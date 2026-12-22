@@ -8,31 +8,39 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "Associe à chaque mouvement le référentiel le mieux adapté à son étude.",
+      "prompt": "Un mobile a pour équations horaires x = 2t et y = t². Associe chaque écriture à ce qu'elle représente.",
       "options": [
         {
           "id": "l1",
-          "text": "Mars en orbite autour du Soleil"
+          "text": "2t i⃗ + t² j⃗"
         },
         {
           "id": "l2",
-          "text": "Un satellite de télécommunication autour de la Terre"
+          "text": "x = 2t"
         },
         {
           "id": "l3",
-          "text": "Un palet glissant sur une table du laboratoire"
+          "text": "y = x²/4"
+        },
+        {
+          "id": "l4",
+          "text": "2 i⃗ + 2t j⃗"
         },
         {
           "id": "r1",
-          "text": "Référentiel terrestre"
+          "text": "Le vecteur vitesse"
         },
         {
           "id": "r2",
-          "text": "Référentiel héliocentrique"
+          "text": "Le vecteur position"
         },
         {
           "id": "r3",
-          "text": "Référentiel géocentrique"
+          "text": "Une équation horaire"
+        },
+        {
+          "id": "r4",
+          "text": "L'équation de la trajectoire"
         }
       ],
       "answerKey": {
@@ -47,11 +55,15 @@
           ],
           [
             "l3",
+            "r4"
+          ],
+          [
+            "l4",
             "r1"
           ]
         ]
       },
-      "explanation": "Mars tourne autour du Soleil : référentiel héliocentrique. Le satellite tourne autour de la Terre : référentiel géocentrique. Le palet reste au voisinage d'une table liée au sol : référentiel terrestre, dit de laboratoire.",
+      "explanation": "2t i⃗ + t² j⃗ rassemble les coordonnées : c'est OM⃗. x = 2t donne une coordonnée en fonction de la date : équation horaire. y = x²/4 relie les coordonnées sans la date : trajectoire. 2 i⃗ + 2t j⃗ est la dérivée de OM⃗ : la vitesse.",
       "difficulty": 1
     },
     {
@@ -59,7 +71,7 @@
       "options": [
         {
           "id": "a",
-          "text": "À la durée du passage du carton devant le faisceau"
+          "text": "À la durée séparant deux passages successifs du chariot"
         },
         {
           "id": "b",
@@ -67,14 +79,14 @@
         },
         {
           "id": "c",
-          "text": "À la durée séparant deux passages successifs du chariot"
+          "text": "À la durée du passage du carton devant le faisceau"
         },
         {
           "id": "d",
           "text": "À la durée du trajet entre le capteur et le bout du rail"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "Le comptage démarre quand le bord avant du carton coupe le faisceau et s'arrête quand le bord arrière le libère. Δt est donc la durée du passage du carton, ce qui permet de calculer la vitesse à cet endroit à partir de la largeur du carton.",
       "difficulty": 1
     },
@@ -164,13 +176,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Un point a pour équations horaires x = 2t − 6 et y = t² + 1 (en m, t en s). Quelle est son ordonnée, en m, quand il traverse l'axe des ordonnées ?",
-      "answerKey": {
-        "value": 10,
-        "unit": "m"
-      },
-      "explanation": "Sur l'axe des ordonnées, x = 0 : 2t − 6 = 0 donne t = 3 s. On reporte dans y : y = 3² + 1 = 10 m.",
+      "prompt": "Un point a pour équations horaires x = t − 1 et y = t² − 4 (en m, t en s). À quelle distance de l'origine O se trouve-t-il à la date t = 3 s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,0 m"
+        },
+        {
+          "id": "b",
+          "text": "5,4 m"
+        },
+        {
+          "id": "c",
+          "text": "7,0 m",
+          "misconceptionTag": "phys.cin.norme-par-somme-des-composantes"
+        },
+        {
+          "id": "d",
+          "text": "29 m"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t = 3 s, x = 2 m et y = 5 m. La distance OM est la norme du vecteur position : √(2² + 5²) = √29 = 5,4 m. La valeur 7,0 additionne les coordonnées, 29 oublie la racine carrée et 3,0 les soustrait.",
       "difficulty": 2
     },
     {
@@ -224,28 +251,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le graphe représente l'abscisse d'un mobile en mouvement rectiligne (x en m, t en s). Quelle est son équation horaire ?\n\n<svg viewBox=\"0 0 320 164\"><title>Graphe de x en fonction de t : segment de droite entre les points (0 ; 12) et (4 ; 0)</title><line x1=\"50.0\" y1=\"140.0\" x2=\"292.0\" y2=\"140.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"300.0,140.0 292.0,143.4 292.0,136.6\" fill=\"#0f172a\"/><line x1=\"50.0\" y1=\"140.0\" x2=\"50.0\" y2=\"22.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"50.0,14.0 53.4,22.0 46.6,22.0\" fill=\"#0f172a\"/><text x=\"296.0\" y=\"156.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"74.0\" y=\"16.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><polyline points=\"50.0,32.0 230.0,140.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"32.0\" r=\"4.2\" fill=\"#0f6e56\"/><circle cx=\"230.0\" cy=\"140.0\" r=\"4.2\" fill=\"#0f6e56\"/><text x=\"44.0\" y=\"36.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><text x=\"230.0\" y=\"156.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"50.0\" y=\"156.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text></svg>",
+      "prompt": "Un palet en mouvement rectiligne uniforme a une vitesse v = −0,40 m/s. À la date t = 5,0 s, son abscisse est x = 1,0 m. Quelle était son abscisse à la date t = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "x = −3t",
+          "text": "−2,0 m",
           "misconceptionTag": "phys.cin.abscisse-initiale-oubliee"
         },
         {
           "id": "b",
-          "text": "x = −3t + 12"
+          "text": "−1,0 m"
         },
         {
           "id": "c",
-          "text": "x = −3t − 12"
+          "text": "1,0 m"
         },
         {
           "id": "d",
-          "text": "x = 12t − 3"
+          "text": "3,0 m"
         }
       ],
-      "correctOption": "b",
-      "explanation": "La droite coupe l'axe vertical à x₀ = 12 m et passe par (4 s ; 0) : sa pente vaut (0 − 12)/4 = −3 m/s. Donc x = −3t + 12. L'équation −3t oublie l'abscisse initiale, −3t − 12 se trompe sur le signe de l'abscisse initiale et 12t − 3 échange les deux constantes.",
+      "correctOption": "d",
+      "explanation": "x = vt + x₀, donc x₀ = x − vt = 1,0 − (−0,40 × 5,0) = 3,0 m. La valeur −2,0 calcule vt en oubliant l'abscisse initiale, −1,0 ajoute vt au lieu de le retrancher, et 1,0 recopie la position à la date 5,0 s.",
       "difficulty": 2
     }
   ]

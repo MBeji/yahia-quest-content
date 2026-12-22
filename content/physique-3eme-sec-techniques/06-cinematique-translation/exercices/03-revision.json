@@ -8,27 +8,23 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "Le long d'une trajectoire plane, on connaît x(t), y(t) et, à la date étudiée, la valeur a de l'accélération. Remets dans l'ordre le calcul du rayon de courbure.",
+      "prompt": "Un mobile a pour élongation x = X_m sin(ωt + π/6). Range ces événements dans l'ordre où ils se produisent pour la première fois après la date 0.",
       "options": [
         {
           "id": "a",
-          "text": "Dériver x(t) et y(t) pour obtenir v_x(t) et v_y(t)"
+          "text": "L'élongation est maximale"
         },
         {
           "id": "b",
-          "text": "Former la fonction v(t), racine de v_x² + v_y²"
+          "text": "La vitesse atteint sa plus petite valeur algébrique"
         },
         {
           "id": "c",
-          "text": "Dériver la fonction v(t) pour obtenir a_T à la date voulue"
+          "text": "L'accélération atteint sa plus grande valeur algébrique"
         },
         {
           "id": "d",
-          "text": "Calculer a_N, racine de a² − a_T²"
-        },
-        {
-          "id": "e",
-          "text": "Diviser v² par a_N pour obtenir r"
+          "text": "La vitesse atteint sa plus grande valeur algébrique"
         }
       ],
       "answerKey": {
@@ -36,11 +32,10 @@
           "a",
           "b",
           "c",
-          "d",
-          "e"
+          "d"
         ]
       },
-      "explanation": "Chaque étape utilise le résultat de la précédente : les coordonnées de la vitesse donnent v(t), sa dérivée donne a_T, puis a_N vient de a² = a_T² + a_N², et enfin r = v²/a_N.",
+      "explanation": "La phase part de π/6 et croît. x est maximale à la phase π/2 ; v = ωX_m cos(phase) est minimale à la phase π ; a = −ω²x est maximale quand x = −X_m, à la phase 3π/2 ; v est maximale à la phase 2π.",
       "difficulty": 2
     },
     {
@@ -163,52 +158,63 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'élongation d'un mobile vérifie à tout instant d²x/dt² + 100 x = 0 (unités SI). Quelle est sa période ?",
+      "prompt": "Un mobile a pour élongation x = 2,0 sin(40t) (x en cm, t en s). Combien d'oscillations complètes effectue-t-il en une minute ?",
       "options": [
         {
           "id": "a",
-          "text": "0,063 s"
+          "text": "9"
         },
         {
           "id": "b",
-          "text": "0,10 s",
+          "text": "382"
+        },
+        {
+          "id": "c",
+          "text": "2400",
           "misconceptionTag": "phys.cin.pulsation-prise-pour-frequence"
         },
         {
-          "id": "c",
-          "text": "0,63 s"
-        },
-        {
           "id": "d",
-          "text": "1,6 s"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "L'équation est de la forme d²x/dt² + ω²x = 0 avec ω² = 100, donc ω = 10 rad/s et T = 2π/ω = 0,63 s. La valeur 0,063 prend 100 pour ω, 0,10 calcule 1/ω et 1,6 est la fréquence en hertz.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Le graphe ci-dessous représente l'élongation d'un mobile en mouvement rectiligne sinusoïdal (x en cm, t en s). Quelle est son équation horaire ?\n\n<svg viewBox=\"0 0 340 180\"><title>Graphe de x en fonction de t : sinusoïde entre −6 cm et +6 cm, valant +3 cm à t = 0 puis de nouveau à 0,8 s en décroissant</title><line x1=\"46.0\" y1=\"90.0\" x2=\"318.0\" y2=\"90.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"326.0,90.0 318.0,93.4 318.0,86.6\" fill=\"#0f172a\"/><line x1=\"46.0\" y1=\"170.0\" x2=\"46.0\" y2=\"20.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"46.0,12.0 49.4,20.0 42.6,20.0\" fill=\"#0f172a\"/><text x=\"322.0\" y=\"106.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"72.0\" y=\"12.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><polyline points=\"46.0,60.0 47.6,63.3 49.2,66.7 50.8,70.3 52.4,73.9 54.0,77.5 55.6,81.2 57.2,85.0 58.8,88.7 60.4,92.5 62.0,96.3 63.6,100.0 65.2,103.7 66.8,107.3 68.4,110.9 70.0,114.4 71.6,117.8 73.2,121.1 74.8,124.2 76.4,127.3 78.0,130.1 79.6,132.9 81.2,135.4 82.8,137.8 84.4,140.0 86.0,142.0 87.6,143.7 89.2,145.3 90.8,146.7 92.4,147.8 94.0,148.7 95.6,149.4 97.2,149.8 98.8,150.0 100.4,149.9 102.0,149.7 103.6,149.2 105.2,148.4 106.8,147.4 108.4,146.2 110.0,144.8 111.6,143.2 113.2,141.3 114.8,139.3 116.4,137.0 118.0,134.6 119.6,132.0 121.2,129.2 122.8,126.3 124.4,123.2 126.0,120.0 127.6,116.7 129.2,113.3 130.8,109.7 132.4,106.1 134.0,102.5 135.6,98.8 137.2,95.0 138.8,91.3 140.4,87.5 142.0,83.7 143.6,80.0 145.2,76.3 146.8,72.7 148.4,69.1 150.0,65.6 151.6,62.2 153.2,58.9 154.8,55.8 156.4,52.7 158.0,49.9 159.6,47.1 161.2,44.6 162.8,42.2 164.4,40.0 166.0,38.0 167.6,36.3 169.2,34.7 170.8,33.3 172.4,32.2 174.0,31.3 175.6,30.6 177.2,30.2 178.8,30.0 180.4,30.1 182.0,30.3 183.6,30.8 185.2,31.6 186.8,32.6 188.4,33.8 190.0,35.2 191.6,36.8 193.2,38.7 194.8,40.7 196.4,43.0 198.0,45.4 199.6,48.0 201.2,50.8 202.8,53.7 204.4,56.8 206.0,60.0 207.6,63.3 209.2,66.7 210.8,70.3 212.4,73.9 214.0,77.5 215.6,81.2 217.2,85.0 218.8,88.7 220.4,92.5 222.0,96.3 223.6,100.0 225.2,103.7 226.8,107.3 228.4,110.9 230.0,114.4 231.6,117.8 233.2,121.1 234.8,124.2 236.4,127.3 238.0,130.1 239.6,132.9 241.2,135.4 242.8,137.8 244.4,140.0 246.0,142.0 247.6,143.7 249.2,145.3 250.8,146.7 252.4,147.8 254.0,148.7 255.6,149.4 257.2,149.8 258.8,150.0 260.4,149.9 262.0,149.7 263.6,149.2 265.2,148.4 266.8,147.4 268.4,146.2 270.0,144.8 271.6,143.2 273.2,141.3 274.8,139.3 276.4,137.0 278.0,134.6 279.6,132.0 281.2,129.2 282.8,126.3 284.4,123.2 286.0,120.0 287.6,116.7 289.2,113.3 290.8,109.7 292.4,106.1 294.0,102.5 295.6,98.8 297.2,95.0 298.8,91.3 300.4,87.5 302.0,83.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"30.0\" x2=\"246.0\" y2=\"30.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"46.0\" y1=\"150.0\" x2=\"246.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"46.0\" y1=\"60.0\" x2=\"206.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"206.0\" y1=\"90.0\" x2=\"206.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"40.0\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+6</text><text x=\"40.0\" y=\"64.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+3</text><text x=\"40.0\" y=\"154.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−6</text><text x=\"206.0\" y=\"105.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0,8</text><circle cx=\"46.0\" cy=\"60.0\" r=\"4.2\" fill=\"#0f6e56\"/><circle cx=\"206.0\" cy=\"60.0\" r=\"4.2\" fill=\"#0f6e56\"/></svg>",
-      "options": [
-        {
-          "id": "a",
-          "text": "x = 6 sin(2,5πt + π/6)"
-        },
-        {
-          "id": "b",
-          "text": "x = 6 sin(2,5πt + 5π/6)"
-        },
-        {
-          "id": "c",
-          "text": "x = 6 sin(1,25πt + 5π/6)"
-        },
-        {
-          "id": "d",
-          "text": "x = 3 sin(2,5πt + π/2)"
+          "text": "15079"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'amplitude est 6 cm et la période 0,8 s, donc ω = 2π/0,8 = 2,5π rad/s. À t = 0, sin φ = 3/6 = 0,5 et la courbe descend : cos φ est négatif, donc φ = 5π/6. La phase π/6 correspond à une courbe montante, 1,25π double la période, et 3 cm est la valeur initiale, pas l'amplitude.",
+      "explanation": "La pulsation est 40 rad/s, donc la fréquence vaut N = 40/(2π) = 6,37 Hz, soit 382 oscillations complètes en 60 s. La valeur 2400 prend 40 pour la fréquence, 15079 multiplie par 2π au lieu de diviser, et 9 multiplie la période par 60.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le graphe représente l'élongation d'un mobile en mouvement rectiligne sinusoïdal, avec deux points P et Q de la courbe. Quelles affirmations sont correctes ?\n\n<svg viewBox=\"0 0 340 180\"><title>Graphe de x en fonction de t : sinusoïde portant un point P et un point Q</title><line x1=\"46.0\" y1=\"90.0\" x2=\"318.0\" y2=\"90.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"326.0,90.0 318.0,93.4 318.0,86.6\" fill=\"#0f172a\"/><line x1=\"46.0\" y1=\"170.0\" x2=\"46.0\" y2=\"20.0\" stroke=\"#0f172a\" stroke-width=\"2.0\"/><polygon points=\"46.0,12.0 49.4,20.0 42.6,20.0\" fill=\"#0f172a\"/><text x=\"322.0\" y=\"106.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"72.0\" y=\"12.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><polyline points=\"46.0,60.0 47.6,63.3 49.2,66.7 50.8,70.3 52.4,73.9 54.0,77.5 55.6,81.2 57.2,85.0 58.8,88.7 60.4,92.5 62.0,96.3 63.6,100.0 65.2,103.7 66.8,107.3 68.4,110.9 70.0,114.4 71.6,117.8 73.2,121.1 74.8,124.2 76.4,127.3 78.0,130.1 79.6,132.9 81.2,135.4 82.8,137.8 84.4,140.0 86.0,142.0 87.6,143.7 89.2,145.3 90.8,146.7 92.4,147.8 94.0,148.7 95.6,149.4 97.2,149.8 98.8,150.0 100.4,149.9 102.0,149.7 103.6,149.2 105.2,148.4 106.8,147.4 108.4,146.2 110.0,144.8 111.6,143.2 113.2,141.3 114.8,139.3 116.4,137.0 118.0,134.6 119.6,132.0 121.2,129.2 122.8,126.3 124.4,123.2 126.0,120.0 127.6,116.7 129.2,113.3 130.8,109.7 132.4,106.1 134.0,102.5 135.6,98.8 137.2,95.0 138.8,91.3 140.4,87.5 142.0,83.7 143.6,80.0 145.2,76.3 146.8,72.7 148.4,69.1 150.0,65.6 151.6,62.2 153.2,58.9 154.8,55.8 156.4,52.7 158.0,49.9 159.6,47.1 161.2,44.6 162.8,42.2 164.4,40.0 166.0,38.0 167.6,36.3 169.2,34.7 170.8,33.3 172.4,32.2 174.0,31.3 175.6,30.6 177.2,30.2 178.8,30.0 180.4,30.1 182.0,30.3 183.6,30.8 185.2,31.6 186.8,32.6 188.4,33.8 190.0,35.2 191.6,36.8 193.2,38.7 194.8,40.7 196.4,43.0 198.0,45.4 199.6,48.0 201.2,50.8 202.8,53.7 204.4,56.8 206.0,60.0 207.6,63.3 209.2,66.7 210.8,70.3 212.4,73.9 214.0,77.5 215.6,81.2 217.2,85.0 218.8,88.7 220.4,92.5 222.0,96.3 223.6,100.0 225.2,103.7 226.8,107.3 228.4,110.9 230.0,114.4 231.6,117.8 233.2,121.1 234.8,124.2 236.4,127.3 238.0,130.1 239.6,132.9 241.2,135.4 242.8,137.8 244.4,140.0 246.0,142.0 247.6,143.7 249.2,145.3 250.8,146.7 252.4,147.8 254.0,148.7 255.6,149.4 257.2,149.8 258.8,150.0 260.4,149.9 262.0,149.7 263.6,149.2 265.2,148.4 266.8,147.4 268.4,146.2 270.0,144.8 271.6,143.2 273.2,141.3 274.8,139.3 276.4,137.0 278.0,134.6 279.6,132.0 281.2,129.2 282.8,126.3 284.4,123.2 286.0,120.0 287.6,116.7 289.2,113.3 290.8,109.7 292.4,106.1 294.0,102.5 295.6,98.8 297.2,95.0 298.8,91.3 300.4,87.5 302.0,83.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+6</text><text x=\"40.0\" y=\"154.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−6</text><circle cx=\"86.0\" cy=\"142.0\" r=\"4.4\" fill=\"#c2410c\"/><text x=\"76.0\" y=\"146.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"166.0\" cy=\"38.0\" r=\"4.4\" fill=\"#c2410c\"/><text x=\"178.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Q</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la date de P, la vitesse est négative"
+        },
+        {
+          "id": "b",
+          "text": "À la date de P, l'accélération est positive"
+        },
+        {
+          "id": "c",
+          "text": "À la date de Q, la vitesse est positive"
+        },
+        {
+          "id": "d",
+          "text": "À la date de P, le mouvement est accéléré"
+        },
+        {
+          "id": "e",
+          "text": "À la date de Q, a⃗ et v⃗ sont de même sens"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "La pente de la courbe donne le signe de v : négative en P, positive en Q. a = −ω²x est de signe opposé à x : positive en P, négative en Q. v et a sont donc de signes contraires aux deux points : le mouvement y est retardé, le mobile s'éloigne de O.",
       "difficulty": 3
     }
   ]

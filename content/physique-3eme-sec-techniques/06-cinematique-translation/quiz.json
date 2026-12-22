@@ -12,27 +12,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Lequel de ces mouvements, étudiés par rapport au sol, est une translation ?",
+      "prompt": "Une nacelle de grande roue est en translation. A et B sont deux de ses points, de part et d'autre de son centre d'inertie. Comment sont leurs vecteurs vitesse à une même date ?",
       "options": [
         {
           "id": "a",
-          "text": "La cabine droite d'un téléphérique sur un câble courbe"
+          "text": "Opposés, car A et B encadrent le centre d'inertie"
         },
         {
           "id": "b",
-          "text": "La grande aiguille d'une horloge qui avance autour du cadran"
+          "text": "De même valeur, mais de directions différentes"
         },
         {
           "id": "c",
-          "text": "La porte d'une salle que l'on ouvre en la faisant pivoter"
+          "text": "De même direction, le point le plus haut allant plus vite"
         },
         {
           "id": "d",
-          "text": "La roue d'un vélo qui avance sur une route bien droite"
+          "text": "Égaux : même direction, même sens et même valeur"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La cabine garde la même orientation : tout segment qui lui est lié conserve sa direction, même si ses points décrivent des courbes. L'aiguille, la porte et la roue changent d'orientation : un segment tracé sur elles tourne. Avancer en ligne droite, comme la roue, ne suffit pas.",
+      "correctOption": "d",
+      "explanation": "En translation, tous les points du solide ont le même mouvement : leurs vecteurs vitesse sont égaux à chaque date, et égaux à celui de G. Des vecteurs de directions, de valeurs ou de sens différents traduiraient une rotation du solide, dont les segments ne garderaient pas leur direction.",
       "difficulty": 2
     },
     {
@@ -88,7 +88,8 @@
       "options": [
         {
           "id": "a",
-          "text": "a_T est opposée à la vitesse, a_N est dirigée vers le centre"
+          "text": "a_T est nulle, a_N est dirigée vers le centre du cercle",
+          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
         },
         {
           "id": "b",
@@ -96,15 +97,14 @@
         },
         {
           "id": "c",
-          "text": "a_T est nulle, a_N est dirigée vers le centre du cercle",
-          "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
+          "text": "a_T est opposée à la vitesse, a_N est dirigée vers le centre"
         },
         {
           "id": "d",
           "text": "a_T est opposée à la vitesse, a_N est dirigée vers l'extérieur"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "La valeur de la vitesse diminue : a_T = dv/dt est négative, donc opposée à v⃗. La direction de v⃗ change : a_N = v²/r est dirigée vers l'intérieur de la concavité, c'est-à-dire vers le centre. a_T n'est nulle que si la valeur de la vitesse reste constante.",
       "difficulty": 2
     },
@@ -137,7 +137,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ils suivent la même droite, à des dates qui restent inconnues"
+          "text": "Ils ont à chaque date la même vitesse, fixée par le coefficient 2 de l'équation"
         },
         {
           "id": "b",
@@ -151,10 +151,10 @@
         },
         {
           "id": "d",
-          "text": "Ils ont à chaque date la même vitesse, fixée par le coefficient 2 de l'équation"
+          "text": "Ils suivent la même droite, à des dates qui restent inconnues"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "L'équation de la trajectoire ne contient pas la date : elle donne seulement le chemin. L'un peut avoir x = t et l'autre x = 5t² : positions, dates de passage et vitesses diffèrent alors. Le coefficient 2 est la pente de la droite, pas une vitesse.",
       "difficulty": 2
     }
