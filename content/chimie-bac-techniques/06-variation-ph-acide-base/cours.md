@@ -197,7 +197,7 @@ On dose 10,0 mL d'acide propanoïque C₂H₅CO₂H à 5,0·10⁻² mol·L⁻¹ 
 La courbe est-elle la même que pour l'acide chlorhydrique ?
 
 ::: definition
-**Demi-équivalence** — État obtenu pour V_B = V_E/2 : la moitié de l'acide AH a été transformée en A⁻, donc [A⁻] = [AH], et Kₐ = [A⁻]·[H₃O⁺]/[AH] donne **pH = pKₐ**.
+**Demi-équivalence** — État obtenu pour V_B = V_E/2 : la moitié de l'acide AH a été transformée en A⁻, donc [A⁻] = [AH], et Kₐ = [A⁻]·[H₃O⁺]/[AH] donne **pH = pKₐ**. Le pKₐ se lit là, et non à l'équivalence, où l'acide AH a disparu.
 :::
 
 ::: figure Dosage de l'acide propanoïque (courbe calculée) : D est la demi-équivalence (6,25 mL ; 4,87), E l'équivalence (12,5 mL ; 8,6)

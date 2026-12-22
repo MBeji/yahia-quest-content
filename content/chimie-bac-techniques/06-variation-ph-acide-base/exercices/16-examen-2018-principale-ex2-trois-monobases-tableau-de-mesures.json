@@ -1,0 +1,119 @@
+{
+  "title": "🏛️ Bac 2018 principale · Exercice 2 ⭐⭐⭐ : trois monobases lues dans un tableau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Trois monobases B₁, B₂, B₃ en solutions (S₁), (S₂), (S₃) de même concentration C₀ ; 20 mL de chacune sont dosés par HCl de concentration C_A = C₀, à 25 °C (Kₑ = 10⁻¹⁴). Pourquoi l'équivalence est-elle obtenue à V_AE = 20 mL pour les trois dosages ?<br><table><tr><th>V_A (mL)</th><th>0</th><th>5</th><th>10</th><th>15</th><th>20</th><th>25</th></tr><tr><td>pH (S₁)</td><td>10,6</td><td>9,7</td><td>9,2</td><td>8,7</td><td>5,7</td><td>2,9</td></tr><tr><td>pH (S₂)</td><td>12,0</td><td>11,8</td><td>11,5</td><td>11,1</td><td>7,0</td><td>2,9</td></tr><tr><td>pH (S₃)</td><td>11,3</td><td>10,9</td><td>10,6</td><td>10,2</td><td>6,5</td><td>2,9</td></tr></table>",
+      "options": [
+        {
+          "id": "a",
+          "text": "parce que le pH vaut 2,9 à 25 mL pour les trois dosages"
+        },
+        {
+          "id": "b",
+          "text": "parce que le pH à 20 mL est le même pour les trois solutions"
+        },
+        {
+          "id": "c",
+          "text": "parce que C_A·V_AE = C₀·V_B avec C_A = C₀, donc V_AE = V_B"
+        },
+        {
+          "id": "d",
+          "text": "parce que la moitié de 40 mL est la prise d'essai des bases"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'équivalence, les quantités de base initiale et d'acide versé sont égales : C₀·V_B = C_A·V_AE. Comme C_A = C₀, V_AE = V_B = 20 mL, quelle que soit la base.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Trois monobases B₁, B₂, B₃ en solutions (S₁), (S₂), (S₃) de même concentration C₀ ; 20 mL de chacune sont dosés par HCl de concentration C_A = C₀, à 25 °C (Kₑ = 10⁻¹⁴). Quel constat du tableau désigne B₂ comme la base forte ?<br><table><tr><th>V_A (mL)</th><th>0</th><th>5</th><th>10</th><th>15</th><th>20</th><th>25</th></tr><tr><td>pH (S₁)</td><td>10,6</td><td>9,7</td><td>9,2</td><td>8,7</td><td>5,7</td><td>2,9</td></tr><tr><td>pH (S₂)</td><td>12,0</td><td>11,8</td><td>11,5</td><td>11,1</td><td>7,0</td><td>2,9</td></tr><tr><td>pH (S₃)</td><td>11,3</td><td>10,9</td><td>10,6</td><td>10,2</td><td>6,5</td><td>2,9</td></tr></table>",
+      "options": [
+        {
+          "id": "a",
+          "text": "son pH initial, 12,0, est le plus grand des trois pH de départ",
+          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
+        },
+        {
+          "id": "b",
+          "text": "son pH à 20 mL vaut 7,0, les deux autres sont sous 7"
+        },
+        {
+          "id": "c",
+          "text": "son pH à 25 mL vaut 2,9, comme pour les deux autres"
+        },
+        {
+          "id": "d",
+          "text": "son pH baisse le moins entre 0 et 15 mL d'acide versé"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une base forte dosée par un acide fort donne pH_E = 7 à 25 °C : c'est le cas de (S₂). Pour (S₁) et (S₃), pH_E < 7 à cause de l'acide conjugué : ces bases sont faibles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois monobases B₁, B₂, B₃ en solutions (S₁), (S₂), (S₃) de même concentration C₀ ; 20 mL de chacune sont dosés par HCl de concentration C_A = C₀, à 25 °C (Kₑ = 10⁻¹⁴). Que valent les pKₐ des couples B₁H⁺/B₁ et B₃H⁺/B₃ ?<br><table><tr><th>V_A (mL)</th><th>0</th><th>5</th><th>10</th><th>15</th><th>20</th><th>25</th></tr><tr><td>pH (S₁)</td><td>10,6</td><td>9,7</td><td>9,2</td><td>8,7</td><td>5,7</td><td>2,9</td></tr><tr><td>pH (S₂)</td><td>12,0</td><td>11,8</td><td>11,5</td><td>11,1</td><td>7,0</td><td>2,9</td></tr><tr><td>pH (S₃)</td><td>11,3</td><td>10,9</td><td>10,6</td><td>10,2</td><td>6,5</td><td>2,9</td></tr></table>",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,7 et 6,5, lus à l'équivalence",
+          "misconceptionTag": "phys.ab.pka-lu-equivalence"
+        },
+        {
+          "id": "b",
+          "text": "10,6 et 11,3, lus au départ"
+        },
+        {
+          "id": "c",
+          "text": "9,7 et 10,9, lus à V_A = 5 mL"
+        },
+        {
+          "id": "d",
+          "text": "9,2 et 10,6, lus à V_A = 10 mL"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À la demi-équivalence, V_A = V_AE/2 = 10 mL, [B] = [BH⁺] et pH = pKₐ : 9,2 pour B₁ et 10,6 pour B₃.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La base B₂ est forte et sa solution (S₂), de concentration C₀, a un pH de 12,0 à 25 °C (Kₑ = 10⁻¹⁴). Calculer C₀, en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.03,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "B₂ est forte : [OH⁻] = C₀. Au départ pH = 12,0, donc [OH⁻] = 10⁻² mol·L⁻¹ et C₀ = 1,0·10⁻² mol·L⁻¹, soit 1 × 10⁻².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, le pKₐ du couple B₃H⁺/B₃ est plus grand que celui du couple B₁H⁺/B₁. Comparer la force des bases B₁ et B₃.",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₃ est plus forte : son acide conjugué B₃H⁺ a le plus grand pKₐ"
+        },
+        {
+          "id": "b",
+          "text": "B₁ est plus forte : son acide conjugué B₁H⁺ a le plus petit pKₐ"
+        },
+        {
+          "id": "c",
+          "text": "B₁ est plus forte : sa solution a un pH initial plus petit"
+        },
+        {
+          "id": "d",
+          "text": "les deux ont même force : leurs solutions ont la même concentration"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Plus le pKₐ du couple BH⁺/B est grand, plus l'acide BH⁺ est faible et la base B forte : B₃ est plus forte que B₁.",
+      "difficulty": 3
+    }
+  ]
+}

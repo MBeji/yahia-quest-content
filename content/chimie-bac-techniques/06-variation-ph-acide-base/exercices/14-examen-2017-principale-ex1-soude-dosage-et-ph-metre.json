@@ -1,0 +1,92 @@
+{
+  "title": "🏛️ Bac 2017 principale · Exercice 1 ⭐⭐⭐ : la masse de soude retrouvée par deux méthodes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On dispose de 500 mL d'une solution (S_B) de soude NaOH obtenue en dissolvant une masse m (M = 40 g·mol⁻¹) ; 25 °C. On dose 20,0 mL de (S_B) par HCl à 4·10⁻² mol·L⁻¹ : V_E = 12,5 mL. Calculer C_B, en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.03,
+        "unit": "10⁻² mol·L⁻¹"
+      },
+      "explanation": "C_B·V_B = C_A·V_E, donc C_B = 4·10⁻² × 12,5/20,0 = 2,5·10⁻² mol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lors du dosage de la soude (base forte) par l'acide chlorhydrique, on choisit le bleu de bromothymol (virage 6,0 – 7,6) plutôt que la phénolphtaléine (8,2 – 10,0) ou l'hélianthine (3,2 – 4,4). Quel argument justifie ce choix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "il convient à tous les dosages acido-basiques, sa zone étant autour de 7",
+          "misconceptionTag": "phys.ab.equivalence-toujours-7"
+        },
+        {
+          "id": "b",
+          "text": "sa zone contient pH_E = 7, pH d'un tel dosage fort-fort"
+        },
+        {
+          "id": "c",
+          "text": "sa zone contient le pH initial de la soude que l'on veut doser"
+        },
+        {
+          "id": "d",
+          "text": "il est le seul à changer de teinte avant le saut de pH"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un indicateur convient si sa zone de virage contient pH_E. Avec un acide fort et une base forte, pH_E = 7, qui est dans 6,0 – 7,6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dispose de 500 mL d'une solution (S_B) de soude NaOH obtenue en dissolvant une masse m (M = 40 g·mol⁻¹) ; 25 °C. On note pH_B le pH de (S_B) et C_B = m/(M × 0,500). Quelle relation entre pH_B et m obtient-on pour cette base forte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH_B = 12,7 + log m"
+        },
+        {
+          "id": "b",
+          "text": "pH_B = 14 + log m"
+        },
+        {
+          "id": "c",
+          "text": "pH_B = 12,7 − log m"
+        },
+        {
+          "id": "d",
+          "text": "pH_B = 1,3 − log m"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Base forte : pH = 14 + log C_B, avec C_B = m/(40 × 0,500) = m/20. D'où pH_B = 14 + log m − log 20 ≈ 12,7 + log m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dispose de 500 mL d'une solution (S_B) de soude NaOH obtenue en dissolvant une masse m (M = 40 g·mol⁻¹) ; 25 °C. Le pH-mètre indique pH_B = 12,4 pour (S_B). Calculer m, en g, à 0,02 près.",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "C_B = 10^(pH_B − 14) = 10⁻¹·⁶ ≈ 2,5·10⁻² mol·L⁻¹, et m = C_B × V × M = 2,5·10⁻² × 0,500 × 40 = 0,50 g (0,5 g).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 10,0 mL d'une solution de soude (base forte) de pH 12,4, on ajoute un volume V_e d'eau distillée ; le pH varie de 0,8. Déterminer V_e, en mL, à 1 mL près.",
+      "answerKey": {
+        "value": 53,
+        "tolerance": 1.5,
+        "unit": "mL"
+      },
+      "explanation": "L'ajout d'eau diminue le pH d'une base : pH = 11,6. La concentration en OH⁻ est divisée par 10^(0,8) ≈ 6,3, donc 10,0 + V_e = 63 mL et V_e ≈ 53 mL.",
+      "difficulty": 3
+    }
+  ]
+}

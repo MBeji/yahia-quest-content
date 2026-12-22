@@ -1,0 +1,120 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 2 ⭐⭐⭐ : le degré d'un vinaigre, de la verrerie au label",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Pour préparer 1 L d'un vinaigre dilué 100 fois, quelle verrerie choisir parmi : fiole jaugée de 1 L, erlenmeyer de 1 L, éprouvettes graduées (10 et 20 mL), pipettes jaugées (10 et 20 mL) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une éprouvette graduée de 10 mL et la fiole jaugée de 1 L"
+        },
+        {
+          "id": "b",
+          "text": "une pipette jaugée de 10 mL et la fiole jaugée de 1 L"
+        },
+        {
+          "id": "c",
+          "text": "une pipette jaugée de 10 mL et l'erlenmeyer de 1 L"
+        },
+        {
+          "id": "d",
+          "text": "une pipette jaugée de 20 mL et la fiole jaugée de 1 L"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Diluer 100 fois pour obtenir 1 L : prélever 1000/100 = 10 mL avec la pipette jaugée de 10 mL, puis compléter à 1 L dans la fiole jaugée. L'éprouvette et l'erlenmeyer manquent de précision, la pipette de 20 mL donnerait une dilution de 50 fois.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un vinaigre « à 8° » (8 g d'acide éthanoïque pour 100 g de vinaigre) est dilué 100 fois ; 10 mL de la solution diluée (S₁) sont dosés par la soude à 10⁻² mol·L⁻¹, avec de la phénolphtaléine (virage 8,2 – 10,0) : V_E = 13,5 mL. Que peut-on dire du mélange à l'équivalence et de l'acide éthanoïque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH_E est basique (zone de la phénolphtaléine) : l'acide éthanoïque est faible"
+        },
+        {
+          "id": "b",
+          "text": "pH_E = 7 car l'acide est entièrement neutralisé : l'acide éthanoïque est faible",
+          "misconceptionTag": "phys.ab.equivalence-toujours-7"
+        },
+        {
+          "id": "c",
+          "text": "pH_E est basique car il reste de la soude en excès : l'acide éthanoïque est fort"
+        },
+        {
+          "id": "d",
+          "text": "pH_E est acide car le vinaigre est un acide : l'acide éthanoïque est faible"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La phénolphtaléine est choisie parce que pH_E tombe dans sa zone 8,2 – 10,0 : le mélange est basique. C'est la signature d'un acide faible, dont la base conjuguée CH₃COO⁻ réagit avec l'eau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le couple CH₃COOH/CH₃COO⁻ a Kₐ = 1,58·10⁻⁵ (Kₑ = 10⁻¹⁴). Quel argument montre que la réaction CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O est totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sa constante vaut Kₐ = 1,6·10⁻⁵, très petite devant 1"
+        },
+        {
+          "id": "b",
+          "text": "sa constante vaut Kₑ/Kₐ = 6,3·10⁻¹⁰, très petite devant 1"
+        },
+        {
+          "id": "c",
+          "text": "sa constante vaut Kₐ/Kₑ = 1,6·10⁹, très grande devant 1"
+        },
+        {
+          "id": "d",
+          "text": "sa constante vaut Kₐ·Kₑ = 1,6·10⁻¹⁹, négligeable devant 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La constante de la réaction d'un acide faible avec OH⁻ est K = Kₐ/Kₑ = 1,58·10⁻⁵/10⁻¹⁴ = 1,6·10⁹ : très grande, la réaction est pratiquement totale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un vinaigre « à 8° » (8 g d'acide éthanoïque pour 100 g de vinaigre) est dilué 100 fois ; 10 mL de la solution diluée (S₁) sont dosés par la soude à 10⁻² mol·L⁻¹, avec de la phénolphtaléine (virage 8,2 – 10,0) : V_E = 13,5 mL. Quelles sont les concentrations C₁ de (S₁) et C₀ du vinaigre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = 1,35·10⁻² mol·L⁻¹ et C₀ = 1,35·10⁻² mol·L⁻¹",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "C₁ = 1,35·10⁻² mol·L⁻¹ et C₀ = 1,35·10⁻⁴ mol·L⁻¹",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "c",
+          "text": "C₁ = 7,4·10⁻³ mol·L⁻¹ et C₀ = 0,74 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = 1,35·10⁻² mol·L⁻¹ et C₀ = 1,35 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C₁·V₁ = C_B·V_E donne C₁ = 10⁻² × 13,5/10 = 1,35·10⁻² mol·L⁻¹ ; le vinaigre est 100 fois plus concentré : C₀ = 1,35 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un vinaigre « à 8° » (8 g d'acide éthanoïque pour 100 g de vinaigre) est dilué 100 fois ; 10 mL de la solution diluée (S₁) sont dosés par la soude à 10⁻² mol·L⁻¹, avec de la phénolphtaléine (virage 8,2 – 10,0) : V_E = 13,5 mL. Avec M = 60 g·mol⁻¹ et une masse volumique du vinaigre ρ = 1,01 kg·L⁻¹, calculer son degré d'acidité (grammes d'acide pour 100 g de vinaigre), à 0,1 près.",
+      "answerKey": {
+        "value": 8.0,
+        "tolerance": 0.1
+      },
+      "explanation": "1 L de vinaigre contient 1,35 × 60 = 81 g d'acide et pèse 1010 g ; pour 100 g : 81 × 100/1010 ≈ 8,0 g, soit 8°, en accord avec l'étiquette.",
+      "difficulty": 3
+    }
+  ]
+}
