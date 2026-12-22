@@ -1,0 +1,150 @@
+{
+  "title": "⭐ Exercice : Écrire et calculer Π",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Pour I₂ + 2 S₂O₃²⁻ ⇄ S₄O₆²⁻ + 2 I⁻, un élève écrit Π = [S₄O₆²⁻][I⁻]² / ([I₂]·2[S₂O₃²⁻]). Quelle correction faut-il apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mettre les entités de droite au dénominateur de la fraction"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer le facteur 2 devant [S₂O₃²⁻] par un exposant 2"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer l'exposant 2 de [I⁻] par un facteur 2",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "Retirer [I₂], car le diiode est coloré"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un coefficient stœchiométrique devient un exposant, des deux côtés : Π = [S₄O₆²⁻][I⁻]² / ([I₂][S₂O₃²⁻]²). L'exposant 2 de [I⁻] est juste.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On donne à 25 °C les constantes de cinq équations. Lesquelles correspondent à des réactions pratiquement totales ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cu²⁺ + 4 NH₃ ⇄ Cu(NH₃)₄²⁺ (K = 1,2·10¹³)"
+        },
+        {
+          "id": "b",
+          "text": "Fe³⁺ + SCN⁻ ⇄ Fe(SCN)²⁺ (K = 1,25·10²)"
+        },
+        {
+          "id": "c",
+          "text": "Ag⁺ + 2 Cl⁻ ⇄ AgCl₂⁻ (K = 2,5·10⁵)"
+        },
+        {
+          "id": "d",
+          "text": "estérification d'un alcool secondaire (K = 2,25)"
+        },
+        {
+          "id": "e",
+          "text": "HF + NH₃ ⇄ F⁻ + NH₄⁺ (K = 1,07·10⁶)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le repère est K > 10⁴ : 1,2·10¹³, 2,5·10⁵ et 1,07·10⁶ le dépassent. Avec K = 1,25·10² ou 2,25, la réaction est limitée.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour quelles équations peut-on calculer Π avec les seules quantités de matière, sans connaître le volume de la solution ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "CH₃CO₂H + CH₃CH₂OH ⇄ CH₃CO₂CH₂CH₃ + H₂O"
+        },
+        {
+          "id": "b",
+          "text": "HF + NH₃ ⇄ F⁻ + NH₄⁺"
+        },
+        {
+          "id": "c",
+          "text": "Fe³⁺ + SCN⁻ ⇄ Fe(SCN)²⁺"
+        },
+        {
+          "id": "d",
+          "text": "I₂ + 2 S₂O₃²⁻ ⇄ S₄O₆²⁻ + 2 I⁻"
+        },
+        {
+          "id": "e",
+          "text": "Ag(NH₃)₂⁺ ⇄ Ag⁺ + 2 NH₃"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "V se simplifie quand la somme des coefficients est la même à gauche et à droite : 2 et 2 pour les deux premières, 3 et 3 pour celle du diiode. Pour Fe(SCN)²⁺ (2 contre 1) et Ag(NH₃)₂⁺ (1 contre 3), il faut le volume.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 8,3 mmol d'acide éthanoïque et 16,7 mmol d'éthanol. À 19 min, il reste 2,3 mmol d'acide. Calculer Π pour l'estérification à cette date (sans unité, à 0,01 près).",
+      "answerKey": {
+        "value": 1.46,
+        "tolerance": 0.02
+      },
+      "explanation": "x = 8,3 − 2,3 = 6,0 mmol : ester = eau = 6,0 mmol, alcool = 16,7 − 6,0 = 10,7 mmol. Π = (6,0 × 6,0) / (2,3 × 10,7) = 1,46.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour Fe³⁺ + SCN⁻ ⇄ Fe(SCN)²⁺, K = 1,25·10². Une solution à l'équilibre contient [Fe³⁺] = 4,0·10⁻³ et [SCN⁻] = 2,0·10⁻³ mol·L⁻¹. Calculer [Fe(SCN)²⁺], en mmol·L⁻¹.",
+      "answerKey": {
+        "value": 1.0,
+        "tolerance": 0.02,
+        "unit": "mmol·L⁻¹"
+      },
+      "explanation": "À l'équilibre Π = K, donc [Fe(SCN)²⁺] = K·[Fe³⁺][SCN⁻] = 1,25·10² × 4,0·10⁻³ × 2,0·10⁻³ = 1,0·10⁻³ mol·L⁻¹, soit 1 mmol·L⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour HCO₂H + CH₃CO₂⁻ ⇄ HCO₂⁻ + CH₃CO₂H, K = 10. Une solution contient [HCO₂H] = [CH₃CO₂⁻] = 0,010, [HCO₂⁻] = 0,050 et [CH₃CO₂H] = 0,040 mol·L⁻¹. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π = 20 : HCO₂H réagit avec CH₃CO₂⁻"
+        },
+        {
+          "id": "b",
+          "text": "Π = 20 : CH₃CO₂H réagit avec HCO₂⁻"
+        },
+        {
+          "id": "c",
+          "text": "Π = 0,050 : HCO₂H réagit avec CH₃CO₂⁻"
+        },
+        {
+          "id": "d",
+          "text": "Π = 0,050 : CH₃CO₂H réagit avec HCO₂⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Π = (0,050 × 0,040) / (0,010 × 0,010) = 20, supérieure à K = 10 : la réaction inverse se produit, l'acide CH₃CO₂H réagit avec la base HCO₂⁻. La valeur 0,050 est la fraction renversée.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'équilibre sur commande",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "À 80 °C, K = 4 pour l'estérification. Parmi ces mélanges (acide ; alcool ; ester ; eau, en mol), lesquels n'évoluent pas ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20 ; 0,20 ; 0,40 ; 0,40"
+        },
+        {
+          "id": "b",
+          "text": "0,10 ; 0,40 ; 0,40 ; 0,40"
+        },
+        {
+          "id": "c",
+          "text": "0,30 ; 0,30 ; 0,30 ; 0,30"
+        },
+        {
+          "id": "d",
+          "text": "0,10 ; 0,10 ; 0,40 ; 0,40"
+        },
+        {
+          "id": "e",
+          "text": "0,10 ; 0,30 ; 0,60 ; 0,20"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Un mélange n'évolue pas si Π = K. On trouve 0,16/0,04 = 4, puis 0,16/0,04 = 4, 0,09/0,09 = 1, 0,16/0,01 = 16 et 0,12/0,03 = 4. Des quantités différentes peuvent donner la même valeur de Π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mélange contient 0,30 mol d'acide, 0,60 mol d'alcool et 0,90 mol d'ester, à une température où K = 4. Parmi ces quantités d'eau ajoutées à ce mélange, laquelle provoque une hydrolyse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20 mol"
+        },
+        {
+          "id": "b",
+          "text": "0,50 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,80 mol"
+        },
+        {
+          "id": "d",
+          "text": "1,0 mol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'hydrolyse se produit si Π > K, soit n(eau) × 0,90 / (0,30 × 0,60) > 4, c'est-à-dire n(eau) > 0,80 mol. Avec 0,80 mol le mélange est à l'équilibre, et seule la valeur 1,0 mol dépasse ce seuil.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 10,0 mL de CH₃COOH à 2,0·10⁻², 5,0 mL de NH₄Cl à 5,0·10⁻², 5,0 mL de CH₃COONa à 5,0·10⁻² et 10,0 mL de NH₃ à 0,20 mol·L⁻¹. Avec CH₃COOH + NH₃ ⇄ CH₃COO⁻ + NH₄⁺ (K = 2,5·10⁴), calculer n(NH₄⁺) à l'équilibre, en mmol.",
+      "answerKey": {
+        "value": 0.45,
+        "tolerance": 0.005,
+        "unit": "mmol"
+      },
+      "explanation": "n(acide) = 0,20 mmol, n(NH₄⁺) = 0,25, n(CH₃COO⁻) = 0,25, n(NH₃) = 2,0 mmol. Π = 0,25² / (0,20 × 2,0) ≈ 0,16 < K : sens direct, et K > 10⁴, donc x_f ≈ 0,20 mmol (acide limitant). n(NH₄⁺) = 0,25 + 0,20 = 0,45 mmol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un système à l'équilibre contient 0,10 mol d'acide, 0,10 mol d'alcool, 0,20 mol d'ester et 0,20 mol d'eau (K = 4). On y ajoute 0,15 mol d'acide. Calculer la quantité d'ester au nouvel équilibre, en mol, à 0,01 près.",
+      "answerKey": {
+        "value": 0.235,
+        "tolerance": 0.006,
+        "unit": "mol"
+      },
+      "explanation": "Après l'ajout, Π = 0,040/(0,25 × 0,10) = 1,6 < K : sens direct. (0,20 + x)² = 4 (0,25 − x)(0,10 − x) donne 3x² − 1,8x + 0,06 = 0 ; la racine acceptable est x ≈ 0,035 mol, donc n(ester) = 0,20 + x, soit environ 0,235 mol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec 1,0 mol d'acide et 1,0 mol d'un alcool primaire (K = 4), il se forme 0,667 mol d'ester. Avec un alcool secondaire (K = 2,25) et 1,0 mol d'acide, quelle quantité d'alcool faut-il pour former aussi 0,667 mol d'ester, en mol, à 0,01 près ?",
+      "answerKey": {
+        "value": 1.26,
+        "tolerance": 0.01,
+        "unit": "mol"
+      },
+      "explanation": "À l'équilibre : acide 0,333, alcool n − 0,667, ester = eau = 0,667. K = 0,667² / (0,333 × (n − 0,667)) = 2,25 donne n − 0,667 = 0,593, soit n ≈ 1,26 mol : il faut un excès d'alcool.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour A + B ⇄ C + D en mélange équimolaire, quelle valeur minimale de K permet d'atteindre un taux d'avancement final de 0,99 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,98"
+        },
+        {
+          "id": "b",
+          "text": "99"
+        },
+        {
+          "id": "c",
+          "text": "4,9·10³"
+        },
+        {
+          "id": "d",
+          "text": "9,8·10³"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec n mol de chaque réactif, x_f = τ_f·n et K = (τ_f/(1 − τ_f))² = (0,99/0,01)² = 99² ≈ 9,8·10³, proche du repère 10⁴. La valeur 99 oublie le carré, 0,98 élève τ_f seul au carré.",
+      "difficulty": 3
+    }
+  ]
+}
