@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Il se trouve 0,040 mol d'ions Fe³⁺ sous une goutte. Quelle quantité d'ions OH⁻, en mol, faut-il pour les faire précipiter tous en Fe(OH)₃ ?",
+      "prompt": "Une solution contient 0,040 mol d'ions Fe³⁺. Quelle quantité d'ions OH⁻, en mol, faut-il pour les faire précipiter tous en Fe(OH)₃ ?",
       "answerKey": {
         "value": 0.12,
         "tolerance": 0.001,
@@ -31,7 +31,7 @@
         },
         {
           "id": "c",
-          "text": "La brume marine bouche les pores de la rouille"
+          "text": "La brume marine élargit fortement les pores du métal"
         },
         {
           "id": "d",
@@ -61,7 +61,7 @@
         "tolerance": 0.005,
         "unit": "kg·m⁻²·an⁻¹"
       },
-      "explanation": "Par mètre carré : 4,8 / 6,0 = 0,80 kg en 2 ans, donc 0,80 / 2 = 0,40 kg par an.",
+      "explanation": "Par mètre carré : 4,8 / 6,0 = 0,80 kg en 2 ans, donc 0,80 / 2 = 0,4 kg par an.",
       "difficulty": 2
     },
     {
@@ -89,30 +89,35 @@
       "difficulty": 2
     },
     {
-      "prompt": "La peinture d'une coque en acier est éraflée. Des blocs de zinc sont vissés sur cette coque, dans la mer. Que devient l'acier mis à nu ?",
+      "type": "multi",
+      "prompt": "Cocher les affirmations exactes sur la rouille.",
       "options": [
         {
           "id": "a",
-          "text": "Il reste protégé, car le zinc relié s'oxyde à sa place"
+          "text": "Elle contient du fer à l'état d'ions Fe³⁺"
         },
         {
           "id": "b",
-          "text": "Il rouille, car le zinc ne touche pas la zone éraflée"
+          "text": "Elle se forme aussi sur une gouttière en zinc"
         },
         {
           "id": "c",
-          "text": "Il rouille, car le fer cède ses électrons avant le zinc",
-          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+          "text": "Elle laisse passer l'eau et le dioxygène"
         },
         {
           "id": "d",
-          "text": "Il reste protégé, car la peinture voisine s'oxyde pour lui",
-          "misconceptionTag": "phys.corr.peinture-crue-sacrificielle"
+          "text": "Elle finit par protéger le fer situé dessous"
+        },
+        {
+          "id": "e",
+          "text": "Sa formation demande la présence d'eau"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La coque conduit les électrons et la mer les ions : le zinc, plus réducteur, protège aussi l'éraflure à distance. La peinture ne fait qu'isoler et ne se sacrifie pas.",
-      "difficulty": 3
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "La rouille est un mélange de composés du fer (III) hydratés, poreux : l'eau et le dioxygène la traversent. Elle ne se forme pas sans eau. Elle ne protège pas le fer, et le zinc ne rouille pas.",
+      "difficulty": 2
     }
   ]
 }

@@ -159,7 +159,7 @@ Au dioxygène de l'air sec, l'aluminium se couvre d'oxyde : 4 Al + 3 O₂ → 2 
 <path d="M170 30 L170 80 M173.9 71.9 L170 80 L166.1 71.9" stroke="#0369a1" stroke-width="2.2" fill="none"/>
 <text x="170" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Al³⁺</text>
 <path d="M170 142 L170 123 M166.1 131.1 L170 123 L173.9 131.1" stroke="#0f6e56" stroke-width="2.2" fill="none"/>
-<text x="274" y="74" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Al(OH)₃</text>
+<text x="274" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#9a3412" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">Al(OH)₃</text>
 <circle cx="240" cy="80" r="4" fill="#d97706"/>
 <circle cx="250" cy="78" r="5" fill="#d97706"/>
 <circle cx="261" cy="81" r="3.5" fill="#d97706"/>

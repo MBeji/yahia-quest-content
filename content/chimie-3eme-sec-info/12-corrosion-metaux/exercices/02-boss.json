@@ -8,38 +8,38 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une cuve en aluminium est piquée : 0,12 mol d'aluminium est oxydée selon 4 Al + 3 O₂ + 6 H₂O → 4 Al(OH)₃. Quelle quantité de dioxygène, en mol, a été consommée ?",
+      "prompt": "Une piqûre a enlevé 0,27 g d'aluminium sur une zone de 0,50 cm² seulement. Si le creux a la même profondeur partout sur cette zone, quelle est cette profondeur, en mm ? Donnée : ρ(Al) = 2,7 g·cm⁻³.",
       "answerKey": {
-        "value": 0.09,
-        "tolerance": 0.001,
-        "unit": "mol"
+        "value": 2,
+        "tolerance": 0.05,
+        "unit": "mm"
       },
-      "explanation": "Les coefficients donnent 3 mol de O₂ pour 4 mol de Al : n(O₂) = 3 × 0,12 / 4 = 0,090 mol.",
+      "explanation": "Volume enlevé : 0,27 / 2,7 = 0,10 cm³. Profondeur : 0,10 / 0,50 = 0,20 cm, soit 2 mm. Une petite perte de masse, concentrée sur une petite surface, creuse profond.",
       "difficulty": 2
     },
     {
-      "prompt": "Par erreur, un plombier raccorde directement une conduite en acier à un tube en cuivre, dans un sol humide et salé. Que prévoir près du raccord ?\nPouvoir réducteur décroissant : Mg, Al, Zn, Fe, Ni, Pb, H₂, Cu, Ag.",
+      "prompt": "Une conduite en acier porte un raccord en cuivre, dans un sol humide et salé. On relie en plus à l'ensemble un bloc de zinc. Quel métal est alors attaqué ?\nPouvoir réducteur décroissant : Mg, Al, Zn, Fe, Ni, Pb, H₂, Cu, Ag.",
       "options": [
         {
           "id": "a",
-          "text": "Le tube en cuivre se corrode et l'acier est protégé",
-          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
+          "text": "L'acier seul"
         },
         {
           "id": "b",
-          "text": "La conduite en acier se corrode et le cuivre reste intact"
+          "text": "Le cuivre seul",
+          "misconceptionTag": "phys.corr.moins-reducteur-attaque"
         },
         {
           "id": "c",
-          "text": "Les deux métaux se corrodent à la même vitesse"
+          "text": "L'acier et le zinc"
         },
         {
           "id": "d",
-          "text": "Les deux métaux sont protégés tant qu'ils se touchent"
+          "text": "Le zinc seul"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le fer est placé avant le cuivre : plus réducteur, il s'oxyde. Ce contact accélère la corrosion de l'acier au lieu de le protéger.",
+      "correctOption": "d",
+      "explanation": "Des trois métaux reliés, le zinc est le plus réducteur : c'est lui qui s'oxyde. L'acier et le cuivre reçoivent ses électrons et sont préservés tant qu'il reste du zinc.",
       "difficulty": 2
     },
     {
@@ -106,7 +106,7 @@
         "tolerance": 0.05,
         "unit": "mm"
       },
-      "explanation": "Par m², la paroi perd 0,80 × 30 000 = 24 000 g, soit 24 kg. Volume : 24 / 8 000 = 3,0 × 10⁻³ m³ ; sur 1 m², l'épaisseur vaut 3,0 × 10⁻³ m = 3,0 mm.",
+      "explanation": "Par m², la paroi perd 0,80 × 30 000 = 24 000 g, soit 24 kg. Volume : 24 / 8 000 = 3,0 × 10⁻³ m³ ; sur 1 m², l'épaisseur vaut 3,0 × 10⁻³ m = 3 mm.",
       "difficulty": 3
     },
     {
