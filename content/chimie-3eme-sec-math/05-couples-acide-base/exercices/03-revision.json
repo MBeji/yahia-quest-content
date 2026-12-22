@@ -42,50 +42,62 @@
     },
     {
       "type": "matching",
-      "prompt": "Trois boissons ou aliments doivent leur goût acide à un acide. Associer chaque acide à sa base conjuguée.",
+      "prompt": "Que fait l'entité de départ dans chaque transformation ? Associer.",
       "options": [
         {
           "id": "l1",
-          "text": "Vinaigre : acide éthanoïque"
+          "text": "HPO₄²⁻ → PO₄³⁻"
         },
         {
           "id": "l2",
-          "text": "Eau gazéifiée : acide carbonique H₂CO₃"
+          "text": "MnO₄²⁻ → MnO₄⁻"
         },
         {
           "id": "l3",
-          "text": "Boisson au cola : acide phosphorique H₃PO₄"
+          "text": "C₂O₄²⁻ → H₂C₂O₄"
+        },
+        {
+          "id": "l4",
+          "text": "SO₃²⁻ → HSO₃⁻"
         },
         {
           "id": "r1",
-          "text": "CH₃CO₂⁻"
+          "text": "Elle capte un ion H⁺"
         },
         {
           "id": "r2",
-          "text": "HCO₃⁻"
+          "text": "Elle capte deux ions H⁺"
         },
         {
           "id": "r3",
-          "text": "H₂PO₄⁻"
+          "text": "Elle cède un ion H⁺"
+        },
+        {
+          "id": "r4",
+          "text": "Elle perd un électron"
         }
       ],
       "answerKey": {
         "pairs": [
           [
             "l1",
-            "r1"
+            "r3"
           ],
           [
             "l2",
-            "r2"
+            "r4"
           ],
           [
             "l3",
-            "r3"
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
           ]
         ]
       },
-      "explanation": "Chaque acide perd un seul ion H⁺ : CH₃CO₂H donne l'ion éthanoate CH₃CO₂⁻, H₂CO₃ donne HCO₃⁻ et H₃PO₄ donne H₂PO₄⁻.",
+      "explanation": "On compare les atomes H et la charge. HPO₄²⁻ perd un H et une charge : il cède H⁺. SO₃²⁻ gagne un H et une charge, C₂O₄²⁻ en gagne deux. MnO₄²⁻ gagne aussi une charge, mais sans aucun H : il perd un électron, c'est une oxydation.",
       "difficulty": 2
     },
     {
@@ -111,7 +123,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Les ions K⁺ ne réagissent pas : n = 2 × 0,040 × 25,0 = 2,0 mmol, car chaque K₂CO₃ apporte deux ions K⁺. Volume total 40,0 mL : [K⁺] = 2,0 / 40,0 = 0,050 mol·L⁻¹. Diviser par 25,0 mL ou par 15,0 mL oublie une partie du mélange.",
+      "explanation": "Les ions K⁺ ne réagissent pas : n = 2 × 0,040 × 25,0 = 2,0 mmol, car chaque K₂CO₃ apporte deux ions K⁺. Volume total 40,0 mL : [K⁺] = 2,0 / 40,0 = 0,050 mol·L⁻¹. Diviser par 25,0 mL ou par 15,0 mL oublie une partie du mélange. Trouver 0,025 mol·L⁻¹, c'est compter un seul ion K⁺ par K₂CO₃.",
       "difficulty": 2
     },
     {
@@ -167,7 +179,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Quel volume de chlorure d'hydrogène gazeux, en mL, faut-il dissoudre dans 40,0 mL de solution de nitrite de sodium NaNO₂ à 0,15 mol·L⁻¹ pour transformer exactement tous les ions NO₂⁻ en acide nitreux ? On néglige la variation de volume. Donnée : V_M = 24 L·mol⁻¹.",
+      "prompt": "Quel volume de chlorure d'hydrogène gazeux, en mL, faut-il dissoudre dans 40,0 mL de solution de nitrite de sodium NaNO₂ à 0,15 mol·L⁻¹ pour transformer exactement tous les ions NO₂⁻ en acide nitreux ? Donnée : V_M = 24 L·mol⁻¹.",
       "answerKey": {
         "value": 144,
         "unit": "mL"

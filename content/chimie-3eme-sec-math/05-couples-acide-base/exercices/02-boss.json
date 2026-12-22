@@ -20,8 +20,8 @@
         },
         {
           "id": "c",
-          "text": "CO₃²⁻ doit céder H⁺ à HF, qui devient H₂F⁺",
-          "misconceptionTag": "phys.acba.roles-inverses"
+          "text": "Il faut ajouter H⁺ à droite, puisque HF l'a cédé",
+          "misconceptionTag": "phys.acba.proton-libre"
         },
         {
           "id": "d",
@@ -30,7 +30,34 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Un seul H⁺ est transféré : HF + CO₃²⁻ → F⁻ + HCO₃⁻, avec 1 H et une charge −2 de chaque côté. Écrire H₂CO₃ crée un atome H de trop ; HF ne cède qu'un ion et CO₃²⁻ est la base.",
+      "explanation": "Un seul H⁺ est transféré : HF + CO₃²⁻ → F⁻ + HCO₃⁻, avec 1 H et une charge −2 de chaque côté. Écrire H₂CO₃ crée un atome H de trop ; HF ne cède qu'un ion H⁺, que CO₃²⁻ capte : il n'en reste pas à droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un texte de 1989 propose ce modèle du goût acide : des protéines de la langue portent un groupe carboxylate, noté R–CO₂⁻, qu'un acide transforme. Selon ce modèle, comment s'écrit l'action de l'acide carbonique H₂CO₃ d'une eau gazéifiée, qui cède un seul H⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂ + H₂CO₃⁻",
+          "misconceptionTag": "phys.acba.redox-pris-pour-acide-base"
+        },
+        {
+          "id": "b",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂H + HCO₃⁻"
+        },
+        {
+          "id": "c",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂H₂⁺ + CO₃²⁻",
+          "misconceptionTag": "phys.acba.couple-deux-h-d-ecart"
+        },
+        {
+          "id": "d",
+          "text": "R–CO₂⁻ + H₂CO₃ → R–CO₂H + HCO₃",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le groupe carboxylate est une base : il capte un H⁺ et devient le groupe carboxyle –CO₂H. H₂CO₃ perd ce H⁺ et une charge : il reste HCO₃⁻, et non HCO₃. Arriver à CO₃²⁻ demanderait deux H⁺, et passer un électron sans H serait une oxydoréduction.",
       "difficulty": 2
     },
     {
@@ -78,33 +105,6 @@
       "difficulty": 3
     },
     {
-      "prompt": "Les papilles des côtés de la langue portent des protéines à groupe carboxylate, notées R–CO₂⁻. Au contact d'une vinaigrette, quel transfert a lieu ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "R–CO₂⁻ + CH₃CO₂⁻ → R–CO₂H + CH₃CO₂H",
-          "misconceptionTag": "phys.acba.roles-inverses"
-        },
-        {
-          "id": "b",
-          "text": "R–CO₂⁻ + CH₃CO₂H → R–CO₂H + CH₃CO₂⁻"
-        },
-        {
-          "id": "c",
-          "text": "R–CO₂⁻ + CH₃CO₂H → R–CO₂²⁻ + CH₃CO₂H₂⁺",
-          "misconceptionTag": "phys.acba.roles-inverses"
-        },
-        {
-          "id": "d",
-          "text": "R–CO₂⁻ + CH₃CO₂H → R–CO₂H + CH₃CO₂",
-          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Le groupe carboxylate est une base : il capte H⁺ de l'acide éthanoïque et devient le groupe carboxyle –CO₂H, tandis qu'il reste l'ion éthanoate CH₃CO₂⁻. Cela modifie la forme de la protéine.",
-      "difficulty": 3
-    },
-    {
       "prompt": "Dans une solution d'ions hydrogénocarbonate, une petite partie des ions réagissent selon 2 HCO₃⁻ ⇆ H₂CO₃ + CO₃²⁻. Quels couples interviennent ?",
       "options": [
         {
@@ -128,7 +128,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Un ion HCO₃⁻ capte H⁺ (couple H₂CO₃/HCO₃⁻) et un autre le cède (couple HCO₃⁻/CO₃²⁻) : un ampholyte réagit avec lui-même grâce à ses deux couples.",
+      "explanation": "Un ion HCO₃⁻ capte H⁺ (couple H₂CO₃/HCO₃⁻) et un autre le cède (couple HCO₃⁻/CO₃²⁻) : un ampholyte réagit avec lui-même grâce à ses deux couples. Un seul couple ne suffirait pas : HCO₃⁻ et CO₃²⁻ échangeraient H⁺ sans rien changer.",
       "difficulty": 3
     }
   ]

@@ -7,29 +7,27 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Sur une solution d'ions CO₃²⁻, on verse un large excès d'une solution d'hydrogénosulfate de sodium (ions HSO₄⁻), qui joue le rôle d'acide. Quelle est l'équation bilan ?",
+      "prompt": "On traite séparément 0,010 mol de Na₂CO₃ et 0,010 mol de NaHCO₃ par un excès d'acide chlorhydrique. Les réactions sont totales. Que donne la comparaison ?",
       "options": [
         {
           "id": "a",
-          "text": "CO₃²⁻ + HSO₄⁻ → HCO₃⁻ + SO₄²⁻"
+          "text": "Na₂CO₃ donne plus de CO₂ et consomme plus de H₃O⁺"
         },
         {
           "id": "b",
-          "text": "CO₃²⁻ + 2 HSO₄⁻ → CO₂ + H₂O + 2 SO₄²⁻"
+          "text": "Na₂CO₃ donne autant de CO₂ et consomme plus de H₃O⁺"
         },
         {
           "id": "c",
-          "text": "CO₃²⁻ + HSO₄⁻ → CO₂ + H₂O + SO₄²⁻",
-          "misconceptionTag": "phys.acba.equation-non-equilibree"
+          "text": "Na₂CO₃ donne autant de CO₂ et consomme autant de H₃O⁺"
         },
         {
           "id": "d",
-          "text": "CO₃²⁻ + 2 HSO₄⁻ → H₂CO₃ + 2 SO₄²⁻ + 2 H⁺",
-          "misconceptionTag": "phys.acba.deux-acides-combines"
+          "text": "Na₂CO₃ donne plus de CO₂ et consomme autant de H₃O⁺"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec un excès d'acide, CO₃²⁻ capte deux H⁺ : HCO₃⁻ puis H₂CO₃, qui se décompose en CO₂ et H₂O. La somme est CO₃²⁻ + 2 HSO₄⁻ → CO₂ + H₂O + 2 SO₄²⁻ (charge −4 de chaque côté). S'arrêter à HCO₃⁻ ne vaut que si l'acide manque.",
+      "explanation": "Chaque ion, CO₃²⁻ ou HCO₃⁻, contient un seul atome C : 0,010 mol de CO₂ dans les deux cas. Mais CO₃²⁻ capte deux H⁺ (0,020 mol de H₃O⁺) et HCO₃⁻ un seul (0,010 mol). Consommer plus d'acide ne donne pas forcément plus de gaz.",
       "difficulty": 3
     },
     {
@@ -55,13 +53,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une solution d'ions sulfure est obtenue à partir du solide hydraté Na₂S,9 H₂O. Quelle masse de ce solide faut-il dissoudre pour que 40,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ transforment exactement tous les ions S²⁻ en ions HS⁻ ? Réponse en g, au centième. Données : H = 1 ; O = 16 ; Na = 23 ; S = 32 g·mol⁻¹.",
+      "prompt": "On dissout 0,96 g de sulfure de sodium hydraté Na₂S,x H₂O. Il faut exactement 40,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ pour transformer tous les ions S²⁻ en ions HS⁻. Combien vaut x ? Répondre par un entier. Données : H = 1 ; O = 16 ; Na = 23 ; S = 32 g·mol⁻¹.",
       "answerKey": {
-        "value": 0.96,
-        "tolerance": 0.005,
-        "unit": "g"
+        "value": 9
       },
-      "explanation": "Équation : S²⁻ + H₃O⁺ → HS⁻ + H₂O. n(H₃O⁺) = 0,10 × 0,0400 = 4,0 mmol = n(S²⁻). M(Na₂S,9 H₂O) = 46 + 32 + 9 × 18 = 240 g·mol⁻¹, donc m = 4,0 × 10⁻³ × 240 = 0,96 g.",
+      "explanation": "S²⁻ + H₃O⁺ → HS⁻ + H₂O : n(S²⁻) = n(H₃O⁺) = 0,10 × 40,0 = 4,0 mmol. M = 0,96 / 0,0040 = 240 g·mol⁻¹. Na₂S compte pour 2 × 23 + 32 = 78, il reste 162 g·mol⁻¹ d'eau : x = 162 / 18 = 9.",
       "difficulty": 3
     },
     {
@@ -97,7 +93,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "n(CO₂) = 72 / 24 000 = 3,0 mmol. Dissoudre tout le solide demande d'abord 10 mmol de H₃O⁺, qui donnent 10 mmol de HCO₃⁻. Chaque CO₂ demande ensuite un H₃O⁺ de plus, soit 3,0 mmol : total 13 mmol. Compter 2 H₃O⁺ par CO₂ seulement oublie les ions restés en HCO₃⁻ ; 20 mmol suppose que tout est parti en gaz.",
+      "explanation": "n(CO₂) = 72 / 24 000 = 3,0 mmol. Dissoudre tout le solide demande d'abord 10 mmol de H₃O⁺, qui donnent 10 mmol de HCO₃⁻. Chaque CO₂ demande ensuite un H₃O⁺ de plus, soit 3,0 mmol : total 13 mmol. Compter 2 H₃O⁺ par CO₂ seulement oublie les ions restés en HCO₃⁻ ; 20 mmol suppose que tout est parti en gaz. S'arrêter à 10 mmol oublie l'acide qui a produit le gaz.",
       "difficulty": 3
     }
   ]

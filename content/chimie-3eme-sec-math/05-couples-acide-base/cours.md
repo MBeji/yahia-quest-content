@@ -14,7 +14,7 @@ Quel lien unit l'acide benzoïque et l'ion benzoate C₆H₅CO₂⁻ ?
 :::
 
 ::: figure L'acide chlorhydrique transforme les ions benzoate dissous en acide benzoïque solide
-<svg viewBox="0 0 340 205"><title>Une solution limpide de benzoate de sodium, puis la même solution troublée par un solide blanc après ajout d’acide chlorhydrique</title><rect x="32" y="78" width="86" height="80" fill="#e0f2fe"/><path d="M30 55 V150 Q30 160 40 160 H110 Q120 160 120 150 V55" fill="none" stroke="#0f172a" stroke-width="2"/><rect x="222" y="78" width="86" height="80" fill="#e0f2fe"/><path d="M220 55 V150 Q220 160 230 160 H300 Q310 160 310 150 V55" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="238" cy="152" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="248" cy="153" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="258" cy="151" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="268" cy="153" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="278" cy="152" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="288" cy="153" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="243" cy="143" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="263" cy="142" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="283" cy="143" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="255" cy="128" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="275" cy="116" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><circle cx="240" cy="108" r="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><path d="M135 108 H194" stroke="#0f6e56" stroke-width="2.5" fill="none"/><polygon points="206,108 194,101 194,115" fill="#0f6e56"/><text x="170" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ acide</text><text x="170" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">chlorhydrique</text><text x="75" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ions benzoate</text><text x="75" y="180" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">solution limpide</text><text x="265" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">acide benzoïque</text><text x="265" y="180" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">solide blanc</text></svg>
+<svg viewBox="0 0 340 205"><title>Une solution limpide de benzoate de sodium, puis la même solution troublée par un solide blanc après ajout d’acide chlorhydrique</title><rect x="32" y="78" width="86" height="80" fill="#e0f2fe"/><path d="M30 55 V150 Q30 160 40 160 H110 Q120 160 120 150 V55" fill="none" stroke="#0f172a" stroke-width="2"/><rect x="222" y="78" width="86" height="80" fill="#e0f2fe"/><path d="M220 55 V150 Q220 160 230 160 H300 Q310 160 310 150 V55" fill="none" stroke="#0f172a" stroke-width="2"/><polygon points="238,147 243,152 238,157 233,152" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="248,148 253,153 248,158 243,153" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="258,146 263,151 258,156 253,151" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="268,148 273,153 268,158 263,153" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="278,147 283,152 278,157 273,152" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="288,148 293,153 288,158 283,153" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="243,138 248,143 243,148 238,143" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="263,137 268,142 263,147 258,142" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="283,138 288,143 283,148 278,143" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="255,123 260,128 255,133 250,128" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="275,111 280,116 275,121 270,116" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><polygon points="240,103 245,108 240,113 235,108" fill="#ffffff" stroke="#334155" stroke-width="1.5"/><path d="M135 108 H194" stroke="#0f6e56" stroke-width="2.5" fill="none"/><polygon points="206,108 194,101 194,115" fill="#0f6e56"/><text x="170" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">+ acide</text><text x="170" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">chlorhydrique</text><text x="75" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ions benzoate</text><text x="75" y="180" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">solution limpide</text><text x="265" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">acide benzoïque</text><text x="265" y="180" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">solide blanc</text></svg>
 :::
 
 Sur la figure, le solide blanc du bécher de droite est la forme acide, et les ions dissous du bécher de gauche sont la forme basique.
@@ -27,7 +27,7 @@ Sur la figure, le solide blanc du bécher de droite est la forme acide, et les i
 :::
 
 ::: piege
-**Erreur : « HCl est un acide, NH₃ une base, donc HCl et NH₃ forment un couple ».** La tentation vient de la fumée blanche, où ils réagissent. Mais aucun gain ou perte de H⁺ ne change HCl en NH₃ : les couples sont HCl/Cl⁻ et NH₄⁺/NH₃.
+**Erreur : « HCO₂H est un acide, CH₃NH₂ une base, donc ils forment un couple ».** La tentation vient de ce qu'ils réagissent ensemble. Mais aucun gain ou perte de H⁺ ne change HCO₂H en CH₃NH₂ : les couples sont HCO₂H/HCO₂⁻ et CH₃NH₃⁺/CH₃NH₂.
 :::
 
 ::: propriete
@@ -64,11 +64,13 @@ Comment noter un couple quand on ne connaît qu'une de ses deux formes ?
 | ion hydrogénocarbonate | ion carbonate        | HCO₃⁻/CO₃²⁻     | HCO₃⁻ ⇆ H⁺ + CO₃²⁻     |
 | acide sulfurique       | ion hydrogénosulfate | H₂SO₄/HSO₄⁻     | H₂SO₄ ⇆ H⁺ + HSO₄⁻     |
 
-::: exemple Partir d'une seule forme : NO₂⁻, puis CH₃NH₃⁺
-1. Dire ce qu'on tient : NO₂⁻ est une base (il peut capter H⁺), CH₃NH₃⁺ est un acide (il peut en céder).
-2. Ajouter H⁺ à la base, ou le retirer à l'acide, charge comprise : NO₂⁻ donne HNO₂ (charge 0) ; CH₃NH₃⁺ donne CH₃NH₂ (charge 0).
-3. Écrire le symbole, acide en premier : HNO₂/NO₂⁻ et CH₃NH₃⁺/CH₃NH₂.
-4. Écrire l'équation formelle : HNO₂ ⇆ H⁺ + NO₂⁻ et CH₃NH₃⁺ ⇆ H⁺ + CH₃NH₂.
+Dans le tableau, la forme acide est tantôt neutre, tantôt un ion : c'est l'atome H en plus qui la désigne, pas sa charge.
+
+::: exemple Partir de deux étiquettes : HCO₂Na et C₆H₅NH₃Cl
+1. Séparer les ions : le méthanoate de sodium contient Na⁺ et HCO₂⁻ ; le chlorure d'anilinium contient C₆H₅NH₃⁺ et Cl⁻. On étudie HCO₂⁻, une base, et C₆H₅NH₃⁺, un acide.
+2. Ajouter H⁺ à la base, ou le retirer à l'acide, charge comprise : HCO₂⁻ donne HCO₂H (charge 0) ; C₆H₅NH₃⁺ donne C₆H₅NH₂ (charge 0).
+3. Écrire le symbole, acide en premier : HCO₂H/HCO₂⁻ et C₆H₅NH₃⁺/C₆H₅NH₂.
+4. Écrire l'équation formelle : HCO₂H ⇆ H⁺ + HCO₂⁻ et C₆H₅NH₃⁺ ⇆ H⁺ + C₆H₅NH₂.
 
 :::
 
@@ -101,8 +103,8 @@ Le symbole AH/A⁻ cite l'acide en premier ; l'équation formelle AH ⇆ H⁺ + 
 
 ## 💧 Les deux couples de l'eau
 
-Face à l'acide nitreux, l'eau reçoit un ion H⁺. Face à la méthylamine, elle en fournit un.
-À combien de couples l'eau appartient-elle donc ?
+Quand une solution acide rencontre de la soude, des ions H₃O⁺ et OH⁻ disparaissent et il se forme de l'eau.
+Cette eau vient-elle de H₃O⁺ ou de OH⁻, et quels couples forme-t-elle avec eux ?
 
 ::: definition
 **Couples de l'eau** — H₃O⁺/H₂O, d'équation H₃O⁺ ⇆ H⁺ + H₂O, et H₂O/OH⁻, d'équation H₂O ⇆ H⁺ + OH⁻.
@@ -114,11 +116,11 @@ Face à l'acide nitreux, l'eau reçoit un ion H⁺. Face à la méthylamine, ell
 
 Sur la figure, l'accolade de gauche est le couple H₃O⁺/H₂O et celle de droite le couple H₂O/OH⁻.
 
-::: exemple Lire le rôle de l'eau dans deux réactions
-1. Dans HNO₂ + H₂O ⇆ H₃O⁺ + NO₂⁻, l'eau devient H₃O⁺ : elle a gagné H⁺.
-2. Elle est donc la base du couple H₃O⁺/H₂O.
-3. Dans CH₃NH₂ + H₂O ⇆ CH₃NH₃⁺ + OH⁻, l'eau devient OH⁻ : elle a perdu H⁺.
-4. Elle est donc l'acide du couple H₂O/OH⁻.
+::: exemple D'où viennent les deux molécules d'eau ?
+1. On mélange des ions H₃O⁺ et des ions OH⁻ : H₃O⁺ + OH⁻ → 2 H₂O.
+2. H₃O⁺ perd H⁺ et devient la première molécule H₂O : c'est le couple H₃O⁺/H₂O, où l'eau est la forme basique.
+3. OH⁻ gagne ce H⁺ et devient la seconde molécule H₂O : c'est le couple H₂O/OH⁻, où l'eau est la forme acide.
+4. Une seule équation montre donc les deux couples de l'eau, un par molécule formée.
 
 :::
 
@@ -160,6 +162,8 @@ Comment nommer une entité qui répond aux deux ?
 | NH₃       | NH₄⁺/NH₃                 | NH₃/NH₂⁻                 |
 | HS⁻       | H₂S/HS⁻                  | HS⁻/S²⁻                  |
 
+Chaque ligne se lit de gauche à droite : l'entité termine le symbole du premier couple et commence celui du second.
+
 ::: exemple Les deux visages de HCO₃⁻
 1. Avec les ions H₃O⁺ : HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O (puis H₂CO₃ se décompose en CO₂ et H₂O). L'ion a capté H⁺ : il est la base.
 2. Avec les ions OH⁻ : HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O. L'ion a cédé H⁺ : il est l'acide.
@@ -168,12 +172,12 @@ Comment nommer une entité qui répond aux deux ?
 :::
 
 ::: piege
-**Erreur : appeler ampholyte CO₃²⁻ parce qu'il participe à un couple.** Il n'apparaît que comme forme basique : il lui manque un couple où il serait la forme acide.
+**Erreur : appeler ampholyte l'ion éthanoate CH₃CO₂⁻ parce que sa formule contient des atomes H.** On pense qu'un H visible peut toujours partir. Mais ces trois H sont liés au carbone et l'ion ne les cède pas : il n'est que la forme basique de CH₃CO₂H/CH₃CO₂⁻. Il lui manque un couple où il serait la forme acide.
 :::
 
 ::: propriete
 **Test de l'ampholyte.** L'entité doit avoir à la fois un acide conjugué et une base conjuguée, donc deux couples.
-Cas limite : pour HCO₃⁻, les voisines H₂CO₃ et CO₃²⁻ sont à deux ions H⁺ l'une de l'autre : elles ne forment pas un couple.
+Cas limite : dans une réaction donnée, un ampholyte peut n'utiliser qu'un seul de ses deux couples.
 :::
 
 ::: verifie À toi : NH₃ et HCl
@@ -205,7 +209,7 @@ Quels couples se cachent dans ces quatre entités ?
 :::
 
 ::: piege
-**Erreur : faire réagir NH₄⁺ avec NH₃.** L'un semble avoir ce que l'autre réclame. Mais ce sont les deux formes d'un même couple : le transfert redonnerait NH₃ et NH₄⁺, sans rien changer.
+**Erreur : faire réagir HCO₂H avec HCO₂⁻.** L'un cède H⁺, l'autre le capte : l'accord semble parfait. Mais ce sont les deux formes d'un même couple : le transfert redonnerait HCO₂⁻ et HCO₂H, sans rien changer.
 :::
 
 ::: methode
@@ -232,18 +236,18 @@ Une réaction acide base transfère H⁺ entre deux couples ; on les retrouve en
 
 ## ✍️ Écrire l'équation à partir de deux couples
 
-On mélange une solution d'ions hydrogénosulfate HSO₄⁻ et une solution d'ions hydrogénosulfure HS⁻. Les couples utiles sont HSO₄⁻/SO₄²⁻ et H₂S/HS⁻.
+On mélange une solution de chlorure d'ammonium NH₄Cl et une solution de méthylamine CH₃NH₂. Les couples utiles sont NH₄⁺/NH₃ et CH₃NH₃⁺/CH₃NH₂.
 Comment obtenir l'équation sans laisser d'ion H⁺ ?
 
 ::: definition
 **Équation acide base** — Somme de l'équation formelle de l'acide et de celle de la base, retournée ; A₁H + A₂⁻ → A₁⁻ + A₂H.
 :::
 
-::: exemple HSO₄⁻ avec HS⁻
-1. Choisir l'acide et la base : HSO₄⁻ cède H⁺, HS⁻ le capte.
-2. Écrire HSO₄⁻ ⇆ H⁺ + SO₄²⁻, puis, retournée, HS⁻ + H⁺ ⇆ H₂S.
-3. Additionner : H⁺ disparaît, HSO₄⁻ + HS⁻ → SO₄²⁻ + H₂S.
-4. Contrôler : 2 atomes H de chaque côté, charge −2 de chaque côté.
+::: exemple NH₄⁺ avec CH₃NH₂
+1. Choisir l'acide et la base : NH₄⁺ cède H⁺, CH₃NH₂ le capte. Cl⁻ est spectateur.
+2. Écrire NH₄⁺ ⇆ H⁺ + NH₃, puis, retournée, CH₃NH₂ + H⁺ ⇆ CH₃NH₃⁺.
+3. Additionner : H⁺ disparaît, NH₄⁺ + CH₃NH₂ → NH₃ + CH₃NH₃⁺.
+4. Contrôler : 9 atomes H de chaque côté, charge +1 de chaque côté.
 
 :::
 
@@ -262,7 +266,7 @@ Comment obtenir l'équation sans laisser d'ion H⁺ ?
 Cas limite : pour une base qui capte deux H⁺, ou un acide qui en cède deux, l'équation formelle se prend deux fois.
 :::
 
-> 🗡️ On écrit ici ces réactions avec une flèche simple sans étudier leur sens ni leur étendue : l'énoncé précise quand elles sont totales.
+> 🗡️ Comme au chapitre précédent, ⇆ dans une réaction signale qu'elle n'est pas totale, par exemple celle de l'acide benzoïque avec l'eau. Pour les autres réactions entre deux couples, on écrit une flèche simple, sans étudier leur sens ni leur étendue : l'énoncé précise quand elles sont totales.
 
 ::: verifie À toi : une base qui capte deux ions
 L'ion sulfure S²⁻ peut capter deux ions H⁺. Écris son équation avec l'acide HF en excès (réaction totale).
@@ -301,11 +305,11 @@ Données d'illustration : 1,0 g de CaCO₃ (M = 100 g·mol⁻¹) et une solution
 :::
 
 ::: piege
-**Erreur : attendre des bulles dès que l'acide touche le tartre.** « Carbonate et acide donnent du CO₂ » : le raccourci oublie que le premier H⁺ capté donne HCO₃⁻, soluble. Le gaz n'apparaît au bilan que si des H₃O⁺ restent après la première marche.
+**Erreur : compter un CO₂ pour chaque H₃O⁺ versé.** On retient « carbonate et acide donnent du CO₂ ». Mais le premier H⁺ capté donne HCO₃⁻, soluble ; c'est le second qui conduit au gaz. Des bulles peuvent apparaître là où l'acide tombe, en excès local : c'est le bilan final qui dépend des quantités.
 :::
 
 ::: propriete
-**Le bilan dépend de la quantité d'acide.** Jusqu'à 1 H₃O⁺ par CO₃²⁻ : seulement HCO₃⁻. Au-delà : du CO₂ se forme. À 2 H₃O⁺ ou plus : tout le carbonate part en CO₂.
+**Le bilan dépend de la quantité d'acide.** Jusqu'à 1 H₃O⁺ par CO₃²⁻ (réactions totales) : HCO₃⁻ se forme, sans CO₂. Au-delà : du CO₂ se forme. À 2 H₃O⁺ ou plus : tout le carbonate part en CO₂.
 Cas limite : la décomposition de H₂CO₃ n'est pas un transfert de H⁺.
 :::
 
@@ -323,8 +327,8 @@ Le tartre capte H⁺ deux fois : HCO₃⁻ d'abord, puis H₂CO₃ qui libère C
 
 ## ⚖️ Préparer une solution et faire le bilan d'un mélange
 
-On veut 100 mL de solution d'éthanoate de sodium à 0,10 mol·L⁻¹ à partir du solide hydraté CH₃CO₂Na,3 H₂O, puis y verser de l'acide chlorhydrique.
-Que peser, et que contient le mélange ?
+Une élève veut 100 mL de solution d'éthanoate de sodium à 0,10 mol·L⁻¹. Elle pèse le solide hydraté CH₃CO₂Na,3 H₂O, mais calcule la masse avec la formule sans eau.
+Que contient vraiment sa solution, puis son mélange avec un acide ?
 
 ::: definition
 **Solide hydraté et mélange** — La masse molaire d'un solide hydraté compte ses molécules d'eau. La concentration finale d'une entité est sa quantité finale divisée par le volume total du mélange.
@@ -334,16 +338,16 @@ Que peser, et que contient le mélange ?
 <svg viewBox="0 0 340 215"><title>Un bécher où le solide pesé est dissous, puis une fiole jaugée complétée jusqu’au trait de jauge</title><path d="M30 90 V170 Q30 180 40 180 H110 Q120 180 120 170 V90" fill="none" stroke="#0f172a" stroke-width="2"/><rect x="32" y="130" width="86" height="48" fill="#bfdbfe"/><path d="M95 60 L65 165" stroke="#475569" stroke-width="4" fill="none"/><path d="M248 30 V92 Q212 112 212 148 Q212 182 252 182 H268 Q308 182 308 148 Q308 112 272 92 V30" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M249 60 H271 V92 Q306 112 306 148 Q306 180 268 180 H252 Q214 180 214 148 Q214 112 249 92 Z" fill="#bfdbfe"/><path d="M242 60 H278" stroke="#0f172a" stroke-width="2" fill="none"/><path d="M135 130 H184" stroke="#0f6e56" stroke-width="2.5" fill="none"/><polygon points="196,130 184,123 184,137" fill="#0f6e56"/><text x="166" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">transvaser</text><text x="166" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">et rincer</text><text x="75" y="202" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">bécher</text><text x="260" y="202" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">fiole jaugée 100 mL</text><text x="305" y="64" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">trait</text><text x="305" y="77" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">de jauge</text><text x="75" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">dissoudre</text></svg>
 :::
 
-Sur la figure, les eaux de rinçage du bécher vont elles aussi dans la fiole, puis on complète à l'eau distillée.
+Sur la figure, les eaux de rinçage du bécher vont elles aussi dans la fiole ; on complète ensuite à l'eau distillée jusqu'au trait, puis on agite.
 
-::: exemple De la pesée au mélange
-Données d'illustration ; M = 136 g·mol⁻¹ pour le solide ; réaction totale, volumes additifs. On prélève 40 mL de la solution préparée et on ajoute 10 mL d'acide chlorhydrique à 0,30 mol·L⁻¹.
+::: exemple Les conséquences d'une pesée fausse
+Données d'illustration ; M = 82 g·mol⁻¹ pour CH₃CO₂Na et 136 g·mol⁻¹ pour le solide hydraté ; réaction totale, volumes additifs. On mélange 40 mL de la solution préparée et 10 mL d'acide chlorhydrique à 0,30 mol·L⁻¹.
 
-1. Masse : m = C × V × M = 0,10 × 0,100 × 136 = 1,36 g. On la dissout dans un bécher, on transvase avec les eaux de rinçage dans la fiole, on complète au trait et on agite.
+1. Solution : l'élève pèse 0,10 × 0,100 × 82 = 0,82 g. Ce solide contient son eau, donc n = 0,82 / 136 ≈ 6,0 mmol, et C = 6,0 / 100 = 0,060 mol·L⁻¹ au lieu de 0,10. Il fallait peser 0,10 × 0,100 × 136 = 1,36 g.
 2. Équation : CH₃CO₂⁻ + H₃O⁺ → CH₃CO₂H + H₂O.
-3. Quantités initiales : n(CH₃CO₂⁻) = 0,10 × 0,040 = 4,0 mmol et n(H₃O⁺) = 0,30 × 0,010 = 3,0 mmol.
-4. Réactif limitant : H₃O⁺ (plus petit quotient, coefficients égaux). Restent 1,0 mmol de CH₃CO₂⁻, et il se forme 3,0 mmol de CH₃CO₂H.
-5. Concentrations, volume total 50 mL : [CH₃CO₂⁻] = 1,0 / 50 = 0,020 mol·L⁻¹ et [CH₃CO₂H] = 3,0 / 50 = 0,060 mol·L⁻¹.
+3. Quantités initiales : n(CH₃CO₂⁻) = 0,060 × 0,040 = 2,4 mmol et n(H₃O⁺) = 0,30 × 0,010 = 3,0 mmol.
+4. Réactif limitant : CH₃CO₂⁻ (plus petit quotient, coefficients égaux). Il se forme 2,4 mmol de CH₃CO₂H et il reste 0,6 mmol de H₃O⁺.
+5. Concentrations, volume total 50 mL : [CH₃CO₂H] = 2,4 / 50 = 0,048 mol·L⁻¹ et [H₃O⁺] = 0,6 / 50 = 0,012 mol·L⁻¹.
 
 :::
 
@@ -363,12 +367,12 @@ Données d'illustration ; M = 136 g·mol⁻¹ pour le solide ; réaction totale,
 Cas limite : un ion spectateur garde sa quantité mais sa concentration baisse par dilution.
 :::
 
-::: verifie À toi : deux fois plus d'acide
-Dans le mélange de l'exemple, on verse 20 mL d'acide au lieu de 10 mL. Quel est alors le réactif limitant, et que reste-t-il en excès ?
+::: verifie À toi : avec la bonne pesée
+Avec 1,36 g de solide, la solution est bien à 0,10 mol·L⁻¹. On refait le même mélange. Le réactif limitant est-il le même ? Que reste-t-il ?
 
 ---
 
-n(H₃O⁺) = 0,30 × 0,020 = 6,0 mmol, contre 4,0 mmol d'ions CH₃CO₂⁻. Les coefficients sont égaux : CH₃CO₂⁻ est limitant, et il reste 2,0 mmol d'ions H₃O⁺.
+n(CH₃CO₂⁻) = 0,10 × 0,040 = 4,0 mmol, contre 3,0 mmol de H₃O⁺. Non : cette fois H₃O⁺ est limitant, et il reste 1,0 mmol d'ions CH₃CO₂⁻.
 :::
 
 ::: retenir
