@@ -1,0 +1,148 @@
+{
+  "title": "⭐⭐ Révision : le cahier du laboratoire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "short_answer",
+      "prompt": "Comment nomme-t-on la méthode où l'on introduit un excès connu de réactif, puis où l'on dose ce qui n'a pas réagi ?",
+      "answerKey": {
+        "text": "dosage en retour"
+      },
+      "acceptedAnswers": [
+        "titrage en retour",
+        "en retour"
+      ],
+      "explanation": "On ne peut pas doser directement ce qui a réagi trop lentement : on dose l'excès, puis on soustrait. L'indice d'iode se détermine ainsi.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle prise d'essai d'acide fort (monoacide) demandera le plus grand volume d'une même soude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,0 mL à 0,15 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "40,0 mL à 0,030 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        },
+        {
+          "id": "c",
+          "text": "5,0 mL à 0,30 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        },
+        {
+          "id": "d",
+          "text": "8,0 mL à 0,14 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seule compte n = C × V : 12,0 mL à 0,15 donnent 1,8 mmol ; 5,0 mL à 0,30, 1,5 mmol ; 40,0 mL à 0,030, 1,2 mmol ; 8,0 mL à 0,14, 1,12 mmol. La prise de 12,0 mL l'emporte sans être ni la plus volumineuse ni la plus concentrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour doser du fer (II) par le permanganate, on mesure la solution de fer (II) à la pipette, mais l'acide sulfurique ajouté à l'éprouvette, moins précise. Pourquoi est-ce suffisant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide est en excès : son volume n'entre pas dans le calcul"
+        },
+        {
+          "id": "b",
+          "text": "L'acide est spectateur : ses ions H₃O⁺ ne réagissent pas"
+        },
+        {
+          "id": "c",
+          "text": "L'acide est le réactif titrant : seule compte sa concentration"
+        },
+        {
+          "id": "d",
+          "text": "L'acide réagit avec le fer (II) avant le début du dosage"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les ions H₃O⁺ sont consommés, mais on en met plus que nécessaire. La relation n(Fe²⁺) = 5 × n(MnO₄⁻) ne contient pas leur quantité. Le volume de fer (II), lui, sert au calcul : on le mesure à la pipette.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une teinture d'iode contenait 0,200 mol·L⁻¹ de I₂. Un an plus tard, on en dilue une partie 10 fois : 20,0 mL de solution diluée sont décolorés par 6,0 mL de thiosulfate à 0,100 mol·L⁻¹. Quelle part du diiode a disparu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 %"
+        },
+        {
+          "id": "b",
+          "text": "75 %"
+        },
+        {
+          "id": "c",
+          "text": "92,5 %",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "99 %",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Solution diluée : C₁ = 0,100 × 6,0 / (2 × 20,0) = 0,015 mol·L⁻¹ ; teinture : 10 × 0,015 = 0,15 mol·L⁻¹. Il reste 0,15 / 0,200 = 75 % du diiode, donc 25 % ont disparu. Oublier la dilution donnerait 92,5 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux huiles A et B, de même masse, sont traitées avec le même excès de réactif. Il faut 18 mL de thiosulfate pour doser le reste de A, 30 mL pour celui de B. Laquelle est la plus insaturée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B, car son dosage a demandé plus de thiosulfate",
+          "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
+        },
+        {
+          "id": "b",
+          "text": "A, car il reste moins de diiode libre avec elle"
+        },
+        {
+          "id": "c",
+          "text": "B, car il reste plus de diiode à fixer sur elle"
+        },
+        {
+          "id": "d",
+          "text": "A, car le thiosulfate se fixe moins bien sur elle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le thiosulfate dose le diiode resté libre, pas celui que l'huile a pris. Il en reste moins avec A : à masse égale et réactif égal, A en a fixé davantage. Le thiosulfate, lui, ne se fixe pas sur l'huile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose de l'eau oxygénée par le permanganate acidifié : 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O. Des bulles apparaissent dans l'erlenmeyer à chaque ajout. D'où viennent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MnO₄⁻ perd ses atomes d'oxygène, qui forment le gaz"
+        },
+        {
+          "id": "b",
+          "text": "Les ions H₃O⁺ sont réduits en dihydrogène"
+        },
+        {
+          "id": "c",
+          "text": "L'eau formée par la réaction se vaporise"
+        },
+        {
+          "id": "d",
+          "text": "H₂O₂ est oxydée en dioxygène par MnO₄⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le gaz est O₂, produit par l'oxydation de H₂O₂ : 5 H₂O₂ donnent 5 O₂. Les atomes d'oxygène de MnO₄⁻ se retrouvent dans l'eau. Les ions H₃O⁺ sont consommés sans donner de dihydrogène.",
+      "difficulty": 2
+    }
+  ]
+}
