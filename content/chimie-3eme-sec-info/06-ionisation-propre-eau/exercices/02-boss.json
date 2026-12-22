@@ -1,0 +1,125 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le gardien de l'équilibre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un élève a relevé à 25 °C quatre couples ([H₃O⁺] ; [OH⁻]) en mol·L⁻¹. Lequel est impossible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2·10⁻³ ; 5·10⁻¹²)"
+        },
+        {
+          "id": "b",
+          "text": "(4·10⁻⁸ ; 2,5·10⁻⁷)"
+        },
+        {
+          "id": "c",
+          "text": "(8·10⁻¹⁰ ; 1,25·10⁻⁵)"
+        },
+        {
+          "id": "d",
+          "text": "(2·10⁻⁶ ; 5·10⁻⁸)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque produit doit valoir 10⁻¹⁴. (2·10⁻⁶) × (5·10⁻⁸) = 10⁻¹³ : ce couple est faux. Les trois autres donnent bien 10⁻¹⁴.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une eau de chaux, solution d'hydroxyde de calcium Ca(OH)₂ (électrolyte fort), a [H₃O⁺] = 2,5·10⁻¹³ mol·L⁻¹ à 25 °C. Quelle est sa concentration C en Ca(OH)₂ ? Répondre en 10⁻² mol·L⁻¹.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "[OH⁻] = 10⁻¹⁴ / (2,5·10⁻¹³) = 4·10⁻² mol·L⁻¹. Ca(OH)₂ → Ca²⁺ + 2 OH⁻ donne 2 OH⁻ par entité : C = 2·10⁻² mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On a 100 mL d'une solution contenant 3·10⁻⁴ mol d'acide nitrique HNO₃ et une quantité inconnue de chlorure d'hydrogène HCl, deux électrolytes forts. À 25 °C, [OH⁻] = 2·10⁻¹² mol·L⁻¹. Quelle quantité de HCl a-t-on dissoute ? Répondre en 10⁻⁴ mol.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "[H₃O⁺] = 10⁻¹⁴ / (2·10⁻¹²) = 5·10⁻³ mol·L⁻¹, soit 5·10⁻⁴ mol dans 0,100 L. HNO₃ en fournit 3·10⁻⁴ mol ; HCl fournit le reste : 2·10⁻⁴ mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dissout 0,48 L d'ammoniac NH₃ gazeux (V_M = 24 L·mol⁻¹) pour obtenir 2,0 L de solution. À 25 °C, [H₃O⁺] = 2,5·10⁻¹¹ mol·L⁻¹. Que conclure sur NH₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Électrolyte fort, car [OH⁻] égale la concentration C",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "Électrolyte faible, car [OH⁻] est très inférieure à C"
+        },
+        {
+          "id": "c",
+          "text": "Électrolyte fort, car [H₃O⁺] est très inférieure à C",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "d",
+          "text": "Électrolyte faible, car [H₃O⁺] égale la concentration C"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n = 0,48 / 24 = 0,020 mol, donc C = 1,0·10⁻² mol·L⁻¹. [OH⁻] = 10⁻¹⁴ / (2,5·10⁻¹¹) = 4·10⁻⁴ mol·L⁻¹, très inférieur à C : l'ionisation est partielle.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution de bromure d'hydrogène HBr, électrolyte fort, a une concentration de 8·10⁻⁴ mol·L⁻¹ à 25 °C. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Br⁻] = 8·10⁻⁴ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "[OH⁻] = 1,25·10⁻¹¹ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "[OH⁻] = 0 mol·L⁻¹",
+          "misconceptionTag": "phys.eau.acide-sans-hydroxyde"
+        },
+        {
+          "id": "d",
+          "text": "[H₃O⁺] = 10⁻⁷ mol·L⁻¹",
+          "misconceptionTag": "phys.eau.molarites-fixees-a-1e-7"
+        },
+        {
+          "id": "e",
+          "text": "La solution est électriquement neutre"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "HBr + H₂O → H₃O⁺ + Br⁻, donc [H₃O⁺] = [Br⁻] = 8·10⁻⁴ mol·L⁻¹, puis [OH⁻] = 10⁻¹⁴ / (8·10⁻⁴) = 1,25·10⁻¹¹ mol·L⁻¹. Les OH⁻ de l'eau existent toujours.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urine de 2,0 L a [H₃O⁺] = 4·10⁻⁵ mol·L⁻¹. Des ions HCO₃⁻ réagissent : H₃O⁺ + HCO₃⁻ → CO₂ + 2 H₂O. Ensuite, à 25 °C, [OH⁻] = 10⁻⁸ mol·L⁻¹, le volume est inchangé. Quelle quantité d'ions H₃O⁺ a disparu ? Répondre en 10⁻⁵ mol.",
+      "answerKey": {
+        "value": 7.8,
+        "tolerance": 0.05
+      },
+      "explanation": "Après réaction, [H₃O⁺] = 10⁻¹⁴ / 10⁻⁸ = 10⁻⁶ mol·L⁻¹. La molarité a baissé de 4·10⁻⁵ − 0,1·10⁻⁵ = 3,9·10⁻⁵ mol·L⁻¹ ; sur 2,0 L, cela fait 7,8·10⁻⁵ mol.",
+      "difficulty": 3
+    }
+  ]
+}
