@@ -1,0 +1,203 @@
+{
+  "title": "Test de compréhension ⭐ : Interaction magnétique",
+  "questions": [
+    {
+      "prompt": "Une extrémité P d'un premier aimant repousse le pôle nord d'une aiguille. L'autre extrémité du même aimant attire l'extrémité R d'un second aimant. Quels sont les noms de P et de R (N : pôle nord ; S : pôle sud) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P : N ; R : S"
+        },
+        {
+          "id": "b",
+          "text": "P : S ; R : N"
+        },
+        {
+          "id": "c",
+          "text": "P : N ; R : N"
+        },
+        {
+          "id": "d",
+          "text": "P : S ; R : S"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "P repousse un pôle nord : c'est un pôle nord. L'autre extrémité du premier aimant est donc un pôle sud, et elle attire R, qui porte le nom contraire : R est un pôle nord. Répondre R sud applique l'attraction à P au lieu de l'autre extrémité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une sonde a une pastille axiale et une pastille tangentielle. Sa tige est placée parallèlement à B⃗, dans le sens du champ. Que lisent les deux pastilles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Axiale : 0 ; tangentielle : ‖B⃗‖"
+        },
+        {
+          "id": "b",
+          "text": "Axiale : ‖B⃗‖ ; tangentielle : 0"
+        },
+        {
+          "id": "c",
+          "text": "Axiale : ‖B⃗‖ ; tangentielle : ‖B⃗‖",
+          "misconceptionTag": "phys.mag.lecture-pastille-prise-pour-b"
+        },
+        {
+          "id": "d",
+          "text": "Axiale : ‖B⃗‖/2 ; tangentielle : ‖B⃗‖/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'axe de la pastille axiale est la tige, donc α = 0 et elle lit ‖B⃗‖. L'axe de la tangentielle est perpendiculaire à la tige : α = 90° et elle lit 0. Les deux pastilles ne se partagent pas le champ et ne lisent pas toutes deux sa valeur entière.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux bobines s'attirent. On retourne bout pour bout la bobine 2 et, en même temps, on inverse le courant qui la parcourt. La bobine 1 ne change pas. Qu'observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une répulsion, car le courant de la bobine 2 a été inversé"
+        },
+        {
+          "id": "b",
+          "text": "Une répulsion, car la bobine 2 présente maintenant son autre extrémité"
+        },
+        {
+          "id": "c",
+          "text": "Plus aucune action, car les deux changements se neutralisent"
+        },
+        {
+          "id": "d",
+          "text": "Une attraction, car la face en regard a gardé le même nom"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Retourner la bobine présente à la bobine 1 son autre face ; inverser le courant échange les noms des deux faces. La face en regard retrouve le nom qu'elle avait : l'attraction demeure. Ne compter qu'un seul des deux changements annonce une répulsion, et deux changements qui se compensent ne suppriment pas l'interaction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourquoi deux lignes de champ ne peuvent-elles pas se couper en un point M où B⃗ n'est pas nul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que B⃗ aurait alors deux directions différentes au même point"
+        },
+        {
+          "id": "b",
+          "text": "Parce que deux lignes de même sens se repoussent comme deux pôles"
+        },
+        {
+          "id": "c",
+          "text": "Parce que les lignes d'un champ magnétique sont toujours parallèles"
+        },
+        {
+          "id": "d",
+          "text": "Parce que la limaille ne peut pas s'accumuler en un point de la plaque"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque ligne est tangente à B⃗ en M. Deux lignes sécantes auraient deux tangentes distinctes, donc B⃗ aurait deux directions en M, ce qui est impossible. Les lignes ne sont pas des objets qui se repoussent, elles ne sont parallèles que dans un champ uniforme, et la limaille ne fait que les révéler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À un pôle magnétique de la Terre, loin de toute autre source, comment se comporte une aiguille sur pivot vertical, qui ne peut tourner que dans le plan horizontal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle pointe vers le nord géographique, comme toute boussole"
+        },
+        {
+          "id": "b",
+          "text": "Elle pointe vers le sud géographique, le champ étant inversé"
+        },
+        {
+          "id": "c",
+          "text": "Elle n'a aucune direction privilégiée dans ce plan horizontal"
+        },
+        {
+          "id": "d",
+          "text": "Elle pointe vers l'est, à angle droit avec le champ terrestre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au pôle magnétique, B⃗ est vertical : sa composante horizontale Bh est nulle. Rien n'impose alors de direction à une aiguille horizontale. Une boussole ne repère une direction que grâce à Bh.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Juste au-dessus d'un fil horizontal orienté nord-sud, le champ du fil est dirigé vers l'est. On inverse le courant et on se place juste au-dessous du fil, à la même distance. Quel est alors le champ du fil ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers l'ouest, avec la même valeur qu'au départ",
+          "misconceptionTag": "phys.mag.sens-champ-courant-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Vers l'est, avec la même valeur qu'au départ"
+        },
+        {
+          "id": "c",
+          "text": "Vers le haut, en direction du fil conducteur",
+          "misconceptionTag": "phys.mag.champ-non-tangent"
+        },
+        {
+          "id": "d",
+          "text": "Vers le sud, le long du fil parcouru par le courant",
+          "misconceptionTag": "phys.mag.champ-non-tangent"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Passer de l'autre côté du fil renverse B⃗ (vers l'ouest), puis inverser le courant le renverse de nouveau : il est dirigé vers l'est, avec la même valeur à la même distance. S'arrêter à un seul renversement donne l'ouest ; les lignes étant des cercles autour du fil, B⃗ n'est ni radial ni parallèle au fil.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solénoïde long crée en son centre un champ de valeur B. On double à la fois le nombre total de spires N, la longueur L et l'intensité I. Par combien B est-il multiplié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B est multiplié par 1"
+        },
+        {
+          "id": "b",
+          "text": "B est multiplié par 4",
+          "misconceptionTag": "phys.mag.champ-solenoide-spires-totales"
+        },
+        {
+          "id": "c",
+          "text": "B est multiplié par 8"
+        },
+        {
+          "id": "d",
+          "text": "B est multiplié par 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B = μ₀ (N / L) I : doubler N et L laisse n = N / L inchangé, et doubler I double B. Le facteur est 2. Compter N sans diviser par L donne 4 ; multiplier par L au lieu de diviser donne 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un point se superposent deux champs de même valeur B, dont les vecteurs font entre eux un angle de 120°. Quelle est la valeur du champ total ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B"
+        },
+        {
+          "id": "b",
+          "text": "2B",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        },
+        {
+          "id": "c",
+          "text": "√3 B"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La somme de deux vecteurs de même norme B faisant 120° forme avec eux un triangle équilatéral : sa norme vaut B. Ajouter les valeurs donne 2B, ce qui suppose les vecteurs de même sens ; √3 B correspond à un angle de 60° ; la somme n'est nulle que pour 180°.",
+      "difficulty": 2
+    }
+  ]
+}
