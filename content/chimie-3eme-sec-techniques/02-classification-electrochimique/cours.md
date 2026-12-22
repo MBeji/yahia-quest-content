@@ -2,7 +2,7 @@
 
 > 💡 «Avant de choisir une cuve, de récupérer un métal ou d'analyser un alliage, le technicien pose une question : quel métal cède ses électrons le plus facilement ?»
 
-Sur un plateau en laiton terni, un nettoyant à l'acide chlorhydrique fait partir les taches sans ronger le métal, alors que le même acide attaque un clou. Huit notions permettent de prévoir ces différences. On suppose acquis, depuis le chapitre précédent, les couples Ox/Red, les demi-équations et leur combinaison, ainsi que les relations n = m / M, n = C × V et n = V / V_M.
+Sur un plateau en cuivre terni, un nettoyant à l'acide chlorhydrique fait partir les taches sans ronger le métal, alors que le même acide attaque un clou. Huit notions permettent de prévoir ces différences. On suppose acquis, depuis le chapitre précédent, les couples Ox/Red, les demi-équations et leur combinaison, ainsi que les relations n = m / M, n = C × V et n = V / V_M.
 
 ## 🔬 Comparer deux métaux : le pouvoir réducteur
 
@@ -69,7 +69,7 @@ Un atelier dispose de quatre métaux : zinc, fer, plomb et cuivre. Comparer tout
 Peut-on les ranger une fois pour toutes à partir de quelques expériences bien choisies ?
 
 ::: definition
-**Classification électrochimique des métaux** — Rangement des métaux sur un axe orienté, par **pouvoir réducteur décroissant** : le plus réducteur à gauche.
+**Classification électrochimique des métaux** — Liste ordonnée des métaux, portée sur un axe : chacun est plus réducteur que tous ceux placés à sa droite (**pouvoir réducteur décroissant**).
 :::
 
 Les résultats Zn > Fe > Pb > Cu (le signe > se lit « plus réducteur que ») donnent l'axe Zn, Fe, Pb, Cu. Ajoutons l'étain.
@@ -109,7 +109,7 @@ Observations : le zinc se couvre d'étain dans une solution de Sn²⁺ ; l'étai
 :::
 
 ::: propriete
-**Enchaîner.** Si M₁ est plus réducteur que M₂, et M₂ plus réducteur que M₃, alors M₁ est plus réducteur que M₃. La chaîne doit être continue : deux métaux placés seulement du même côté d'un troisième ne sont pas encore ordonnés.
+**Enchaîner.** Quand M₁ réduit les ions de M₂ et que M₂ réduit ceux de M₃, on peut placer M₁ avant M₃ sans nouvel essai. La chaîne doit être continue : deux métaux placés seulement du même côté d'un troisième ne sont pas encore ordonnés.
 :::
 
 ::: verifie À toi : trois métaux
@@ -188,7 +188,7 @@ Le dihydrogène sépare les métaux attaquables par les acides à anion non oxyd
 
 ## 🛡️ La classification usuelle et la passivation
 
-D'après ses expériences, un aluminium devrait réagir vivement avec beaucoup de solutions. Pourtant une casserole en aluminium dure des années.
+D'après sa place sur l'axe, l'aluminium peut réagir avec beaucoup de solutions. Pourtant une casserole en aluminium dure des années.
 La place sur l'axe suffit-elle à prévoir ce qu'on observera ?
 
 ::: definition
@@ -300,6 +300,7 @@ Sur la figure, seule la cuve en aluminium porte un dépôt : son métal est plac
 
 ::: piege
 **Erreur : additionner Al → Al³⁺ + 3 e⁻ et Ni²⁺ + 2 e⁻ → Ni telles quelles.** L'équation Al + Ni²⁺ → Al³⁺ + Ni semble juste, les atomes y sont. Mais elle porte +2 à gauche et +3 à droite : les électrons cédés et captés doivent être en nombre égal.
+Autre erreur : écrire Cu + Ni²⁺ → Cu²⁺ + Ni. Elle est équilibrée, mais Cu est après Ni : la réaction n'a pas lieu.
 :::
 
 ::: propriete
@@ -446,7 +447,7 @@ Combien d'étain contient cette soudure ?
 **Composition centésimale massique** — Pour chaque constituant de masse mᵢ dans un échantillon de masse m : % i = (mᵢ / m) × 100. La somme vaut 100.
 :::
 
-::: figure Le dihydrogène formé par l'attaque de la soudure est mesuré dans une seringue graduée
+::: figure Le dihydrogène formé par l'attaque de la soudure est mesuré dans un cylindre gradué à piston
 <svg viewBox="0 0 340 200"><title>Attaque d'une soudure étain-plomb par l'acide chlorhydrique et mesure du dihydrogène</title>
 <path d="M57 126 L40 160 Q36 172 50 172 H120 Q134 172 130 160 L113 126 Z" fill="#e0f2fe" stroke="none"/>
 <path d="M70 55 V100 L40 160 Q36 172 50 172 H120 Q134 172 130 160 L100 100 V55" stroke="#0f172a" stroke-width="1.6" fill="none"/>
@@ -458,11 +459,11 @@ Combien d'étain contient cette soudure ?
 <rect x="268" y="45" width="8" height="34" fill="#94a3b8" stroke="#0f172a" stroke-width="1.4"/>
 <path d="M276 62 H318" stroke="#0f172a" stroke-width="3" fill="none"/>
 <text x="240" y="66" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">H₂</text>
-<text x="262" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">seringue graduée</text>
+<text x="250" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">cylindre gradué à piston</text>
 </svg>
 :::
 
-Sur la figure, le volume lu sur la seringue traduit la somme des attaques des deux métaux.
+Sur la figure, le volume lu sur le cylindre gradué traduit la somme des attaques des deux métaux.
 
 ::: exemple La soudure, avec V_M = 22,4 L·mol⁻¹
 M(Sn) = 118,7 g·mol⁻¹ ; M(Pb) = 207,2 g·mol⁻¹. Soit x la masse d'étain.
@@ -470,7 +471,7 @@ M(Sn) = 118,7 g·mol⁻¹ ; M(Pb) = 207,2 g·mol⁻¹. Soit x la masse d'étain.
 1. Sn et Pb sont avant H₂ : chacun donne 1 H₂ par atome (Sn²⁺, Pb²⁺).
 2. n(H₂) = 1,40 / 22,4 = 0,0625 mol.
 3. Les deux apports s'ajoutent : x / 118,7 + (10,0 − x) / 207,2 = 0,0625.
-4. On résout : x ≈ 3,96 g.
+4. On regroupe : x (1/118,7 − 1/207,2) = 0,0625 − 10,0/207,2, soit 0,003598 x = 0,01424 et x ≈ 3,96 g.
 5. Sn : 39,6 % ; Pb : 100 − 39,6 = 60,4 %.
 
 :::

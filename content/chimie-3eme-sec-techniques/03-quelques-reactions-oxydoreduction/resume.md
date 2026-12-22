@@ -6,5 +6,6 @@
 - **Redox** : oxydation = n.o. qui monte, réduction = n.o. qui descend ; couple = même élément, deux n.o.
 - **Voie sèche** : hausse totale = baisse totale, puis on complète H et O ; pas de demi-équations.
 - **Voie humide** : électrons = Δn.o. × nombre d'atomes, puis H₂O, H⁺, H₃O⁺.
-- **Dismutation** : un même réactif oxydé et réduit ; deux n.o. qui se rejoignent : médiamutation.
-- **Chiffrer** : moles et équation ; titre massique, titre en volumes, réactif limitant.
+- **Dismutation** : dans un même réactif, un même élément est oxydé et réduit ; deux n.o. qui se rejoignent : médiamutation.
+- **Eau oxygénée à N volumes** : N litres de O₂ par litre de solution ; C(H₂O₂) = 2N/22,4.
+- **Chiffrer** : masse ou volume → moles → équation. Limitant : le plus petit n/coefficient. Titre massique : % = m(constituant)/m(mélange) × 100.

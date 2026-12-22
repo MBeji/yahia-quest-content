@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Industriellement, on brûle l'ammoniac sur catalyseur :\n4 NH₃ + x O₂ → 4 NO + 6 H₂O\nEn égalisant les variations de n.o., trouver x.",
+      "prompt": "L'ammoniac chauffé réduit l'oxyde de cuivre (II) :\nNH₃ + CuO → N₂ + Cu + H₂O (non équilibrée)\nAvec les plus petits coefficients entiers, quel est celui de CuO ?",
       "answerKey": {
-        "value": 5
+        "value": 3
       },
-      "explanation": "N passe de −III à +II : +5 par molécule, soit +20 pour 4 NH₃. O₂ passe de 0 à −II pour deux atomes : −4. Donc x = 20 / 4 = 5 ✓. Contrôle : 10 O de chaque côté.",
+      "explanation": "N passe de −III à 0 : +3 par NH₃. Cu passe de +II à 0 : −2 par CuO. Il faut 3 CuO pour 2 NH₃ : 2 NH₃ + 3 CuO → N₂ + 3 Cu + 3 H₂O ✓.",
       "difficulty": 2
     },
     {
@@ -29,7 +29,7 @@
         },
         {
           "id": "l3",
-          "text": "CaCO₃ → CaO + CO₂"
+          "text": "CaO + SiO₂ → CaSiO₃"
         },
         {
           "id": "l4",
@@ -45,11 +45,11 @@
         },
         {
           "id": "r3",
-          "text": "L'hydrogène est oxydé, le cuivre réduit"
+          "text": "Hausse de n.o. de +I par atome oxydé"
         },
         {
           "id": "r4",
-          "text": "L'aluminium est oxydé, le fer réduit"
+          "text": "Hausse de n.o. de +III par atome oxydé"
         }
       ],
       "answerKey": {
@@ -60,7 +60,7 @@
           ["l4", "r2"]
         ]
       },
-      "explanation": "H (0 → +I) réduit Cu (+II → 0). Al (0 → +III) réduit Fe (+III → 0). Dans CaCO₃ → CaO + CO₂, Ca, C et O gardent leur n.o. Dans KClO₃, Cl (+V) donne +VII (KClO₄) et −I (KCl) : dismutation ✓.",
+      "explanation": "Avec CuO, H passe de 0 à +I. Avec Fe₂O₃, Al passe de 0 à +III. Dans la formation du laitier CaSiO₃, Ca (+II), Si (+IV) et O (−II) gardent leur n.o. Dans KClO₃, Cl (+V) donne +VII (KClO₄) et −I (KCl) : dismutation ✓.",
       "difficulty": 2
     },
     {
@@ -96,37 +96,37 @@
         "unit": "g"
       },
       "explanation": "n(Fe) = 1120 / 56 = 20 mol. L'équation donne 1 Fe par Al : n(Al) = 20 mol, donc m(Al) = 20 × 27 = 540 g ✓.",
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "Le titane est préparé en deux étapes :\n(1) TiO₂ + 2 C + 2 Cl₂ → TiCl₄ + 2 CO\n(2) TiCl₄ + 2 Mg → Ti + 2 MgCl₂\nCocher les affirmations exactes.",
+      "prompt": "Le zinc est préparé en deux étapes :\n(1) 2 ZnS + 3 O₂ → 2 ZnO + 2 SO₂\n(2) ZnO + C → Zn + CO\nCocher les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Dans l'étape (1), le n.o. de Ti ne varie pas"
+          "text": "Dans l'étape (1), le soufre est oxydé"
         },
         {
           "id": "b",
-          "text": "Dans l'étape (2), Mg est le réducteur"
+          "text": "Dans l'étape (1), le zinc est oxydé"
         },
         {
           "id": "c",
-          "text": "Il faut 2 mol de Mg par mole de TiO₂ traitée"
+          "text": "Dans l'étape (2), le carbone est le réducteur"
         },
         {
           "id": "d",
-          "text": "Dans l'étape (2), le chlore est réduit"
+          "text": "Dans l'étape (2), l'oxygène est réduit"
         },
         {
           "id": "e",
-          "text": "Dans l'étape (1), l'oxygène est réduit"
+          "text": "Il faut 1,5 mol de O₂ par mole de zinc obtenue"
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "c"]
+        "correct": ["a", "c", "e"]
       },
-      "explanation": "Ti reste à +IV de TiO₂ à TiCl₄, et Mg passe de 0 à +II en réduisant Ti ✓. Un TiO₂ donne un TiCl₄, qui consomme 2 Mg ✓. Cl reste à −I dans l'étape (2) et O reste à −II dans l'étape (1).",
+      "explanation": "En (1), S passe de −II à +IV et Zn reste à +II ✓. En (2), C passe de 0 à +II : il réduit le zinc, et O reste à −II ✓. Les deux étapes consomment 3 O₂ pour 2 Zn, soit 1,5 mol par mole ✓.",
       "difficulty": 3
     },
     {
