@@ -2,7 +2,7 @@
 
 > 💡 «Ce qu'un réactif cède, un autre le capte : suis les électrons.»
 
-Comment un bijoutier vérifie-t-il la teneur en or d'un bracelet ? Comment sépare-t-on l'or dispersé dans un minerai ? Ces gestes reposent sur une même famille de réactions, où des électrons passent d'un réactif à un autre. Huit notions les expliquent. On suppose acquis : l'atome (protons, électrons), l'ion, le pH, les solutions d'acide et les tests à la soude des ions Zn²⁺, Cu²⁺, Fe²⁺ et Fe³⁺.
+Pourquoi un fil de cuivre se couvre-t-il d'argent dans une solution incolore ? Comment sépare-t-on l'or dispersé dans un minerai ? Ces transformations reposent sur une même famille de réactions, où des électrons passent d'un réactif à un autre. Huit notions les expliquent. On suppose acquis : l'atome (protons, électrons), l'ion, le pH, les solutions d'acide et les tests à la soude des ions Zn²⁺, Cu²⁺, Fe²⁺ et Fe³⁺.
 
 ## 🪙 Les métaux et leurs cations
 
@@ -14,10 +14,10 @@ Qu'ont en commun ces matériaux, et que devient un de leurs atomes dans une réa
 Au cours d'une réaction chimique, un atome métallique peut céder des électrons. Il devient un ion positif, appelé **cation**.
 :::
 
-::: figure Schéma simplifié avec quelques éléments seulement : les métaux sont à gauche, les non-métaux à droite, et l'hydrogène (H), placé à gauche, est un non-métal
+::: figure Schéma simplifié avec quelques éléments seulement : les métaux sont à gauche, les non-métaux à droite, et l'hydrogène (H), placé à gauche, est un non-métal ; les gaz rares (He, Ne) sont en blanc
 <svg viewBox="0 0 340 210"><title>Place des métaux et des non-métaux dans la classification périodique</title>
 <g fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"><rect x="6" y="44" width="28" height="28"/><rect x="34" y="44" width="28" height="28"/><rect x="6" y="72" width="28" height="28"/><rect x="34" y="72" width="28" height="28"/><rect x="6" y="100" width="28" height="28"/><rect x="34" y="100" width="28" height="28"/><rect x="68" y="100" width="28" height="28"/><rect x="96" y="100" width="28" height="28"/><rect x="124" y="100" width="28" height="28"/><rect x="158" y="72" width="28" height="28"/></g>
-<g fill="#fde68a" stroke="#0f172a" stroke-width="1.5"><rect x="6" y="16" width="28" height="28"/><rect x="298" y="16" width="28" height="28"/><rect x="186" y="44" width="28" height="28"/><rect x="214" y="44" width="28" height="28"/><rect x="242" y="44" width="28" height="28"/><rect x="270" y="44" width="28" height="28"/><rect x="298" y="44" width="28" height="28"/><rect x="270" y="72" width="28" height="28"/><rect x="270" y="100" width="28" height="28"/></g>
+<g fill="#fde68a" stroke="#0f172a" stroke-width="1.5"><rect x="6" y="16" width="28" height="28"/><rect x="298" y="16" width="28" height="28" fill="#ffffff"/><rect x="186" y="44" width="28" height="28"/><rect x="214" y="44" width="28" height="28"/><rect x="242" y="44" width="28" height="28"/><rect x="270" y="44" width="28" height="28"/><rect x="298" y="44" width="28" height="28" fill="#ffffff"/><rect x="270" y="72" width="28" height="28"/><rect x="270" y="100" width="28" height="28"/></g>
 <g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="20" y="63">Li</text><text x="48" y="63">Be</text><text x="20" y="91">Na</text><text x="48" y="91">Mg</text><text x="20" y="119">K</text><text x="48" y="119">Ca</text><text x="82" y="119">Fe</text><text x="110" y="119">Cu</text><text x="138" y="119">Zn</text><text x="172" y="91">Al</text><text x="20" y="35">H</text><text x="312" y="35">He</text><text x="200" y="63">C</text><text x="228" y="63">N</text><text x="256" y="63">O</text><text x="284" y="63">F</text><text x="312" y="63">Ne</text><text x="284" y="91">Cl</text><text x="284" y="119">Br</text></g>
 <rect x="60" y="164" width="18" height="14" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
 <rect x="188" y="164" width="18" height="14" fill="#fde68a" stroke="#0f172a" stroke-width="1.5"/>
@@ -25,7 +25,7 @@ Au cours d'une réaction chimique, un atome métallique peut céder des électro
 </svg>
 :::
 
-Dans un tableau périodique, les métaux occupent la partie gauche, à l'exception de l'hydrogène. La partie droite et l'hydrogène sont des non-métaux.
+Dans un tableau périodique, les métaux occupent la partie gauche, à l'exception de l'hydrogène. Les non-métaux sont l'hydrogène et des éléments situés à l'extrême droite. Les gaz rares, dans la dernière colonne, sont mis à part.
 
 | Métal     | Symbole | Cations   |
 | --------- | ------- | --------- |
@@ -149,7 +149,7 @@ Où est passé le cuivre de la solution ?
 La disparition du bleu prouve que les ions Cu²⁺ ont disparu. Le dépôt rouge est du cuivre métallique.
 
 ::: definition
-**Équation avec demi-équations** — On écrit une demi-équation pour l'ion qui devient métal (il capte des électrons) et une pour le métal qui devient cation (il les cède). Leur somme, sans électrons, est l'équation de la réaction.
+**Équation avec demi-équations** — On écrit une demi-équation pour le cation qui capte des électrons (ici, il devient métal) et une pour le métal qui devient cation (il les cède). Leur somme, sans électrons, est l'équation de la réaction.
 :::
 
 ::: exemple Les ions cuivre (II) et le fer
@@ -181,7 +181,7 @@ Il se dépose de l'argent et des ions Cu²⁺ apparaissent : Cu (sd) → Cu²⁺
 :::
 
 ::: retenir
-Un cation métallique qui réagit avec un métal capte ses électrons et se dépose ; le métal attaqué passe en solution.
+Dans ces réactions, le cation métallique capte les électrons du métal ; Cu²⁺ et Ag⁺ se déposent ainsi à l'état de métal, et le métal attaqué passe en solution.
 :::
 
 ## ⚖️ Oxydant, réducteur, oxydation, réduction
@@ -263,7 +263,7 @@ Ces couples ressemblent à ceux des acides et des bases : une particule passe d'
 
 ::: exemple Le couple du cuivre
 
-1. Avec le fer : Cu²⁺ + 2 e⁻ → Cu (sd). Avec l'argent : Cu (sd) → Cu²⁺ + 2 e⁻.
+1. Avec le fer métallique : Cu²⁺ + 2 e⁻ → Cu (sd). Avec les ions Ag⁺ : Cu (sd) → Cu²⁺ + 2 e⁻.
 2. Cu²⁺ et Cu sont deux formes de l'élément cuivre. Cu²⁺ est la forme oxydée, Cu la forme réduite.
 3. Le couple se note Cu²⁺/Cu et son équation formelle est Cu²⁺ + 2 e⁻ ⇆ Cu (sd).
 4. La double flèche dit que les deux sens sont possibles, selon le partenaire.
@@ -335,7 +335,7 @@ Cas limite : si l'élément commun a l'indice 2 d'un côté, l'étape 2 met un c
 :::
 
 ::: verifie À toi : le couple O₂/H₂O₂
-Établir l'équation formelle du couple O₂/H₂O₂ (H₂O₂ est le peroxyde d'hydrogène, ou eau oxygénée).
+Établir l'équation formelle du couple O₂/H₂O₂ (H₂O₂ est le peroxyde d'hydrogène, présent dans l'eau oxygénée).
 
 ---
 
@@ -406,7 +406,7 @@ Quelle masse d'argent obtient-on, et que reste-t-il dans la solution ?
 **Outils de calcul** — Pour un solide, n = m/M. Pour un gaz, n = V/V_m, où V_m est le volume molaire. Pour une espèce dissoute, n = C × V, avec V en litres. Le **réactif en défaut** est celui qui est épuisé le premier : c'est le plus petit quotient n/coefficient. Le **pourcentage massique** est 100 × (masse du constituant)/(masse totale).
 :::
 
-Une eau oxygénée **à 10 volumes** est telle que la décomposition de H₂O₂ contenu dans 1 L libère 10 L de O₂, avec V_m = 22,4 L·mol⁻¹. L'équation est 2 H₂O₂ → 2 H₂O + O₂, donc n(H₂O₂) = 2 n(O₂) : on trouve environ 0,89 mol·L⁻¹.
+Une eau oxygénée **à 10 volumes** est telle que la décomposition du H₂O₂ contenu dans 1 L libère 10 L de O₂, avec V_m = 22,4 L·mol⁻¹. L'équation est 2 H₂O₂ → 2 H₂O + O₂, donc n(H₂O₂) = 2 n(O₂). Avec n(O₂) = 10/22,4 = 0,446 mol, on trouve environ 0,89 mol·L⁻¹.
 
 ::: exemple Zinc et nitrate d'argent (M(Zn) = 65 ; M(Ag) = 108 g·mol⁻¹)
 
