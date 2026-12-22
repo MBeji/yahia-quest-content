@@ -363,7 +363,7 @@ Sur la figure, B⃗ va du pôle N vers le pôle S, le courant entre en AB (⊗) 
 :::
 
 ::: propriete
-**Sens de rotation** — Inverser le courant d'alimentation, ou le champ du stator, inverse la rotation. Cas limite : si l'on inverse les deux à la fois, comme dans un moteur dont l'électroaimant et le rotor partagent le même générateur, le sens est conservé.
+**Sens de rotation** — Inverser le courant d'alimentation, ou le champ du stator, inverse la rotation. Cas limite : si l'on inverse les deux à la fois, le sens de rotation est conservé.
 :::
 
 ::: verifie À toi
