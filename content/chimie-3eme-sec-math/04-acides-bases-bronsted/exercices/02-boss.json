@@ -1,0 +1,129 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le passeur d'ions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Le sulfure d'hydrogène H₂S peut céder deux ions H⁺, l'un après l'autre. Avec un excès d'ions OH⁻, il les cède tous les deux. Quelle est l'équation de la réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂S + 2 OH⁻ → S + 2 H₂O",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
+        },
+        {
+          "id": "b",
+          "text": "H₂S + 2 OH⁻ → S²⁻ + 2 H₂O"
+        },
+        {
+          "id": "c",
+          "text": "H₂S + OH⁻ → S²⁻ + H₂O",
+          "misconceptionTag": "phys.acba.equation-non-equilibree"
+        },
+        {
+          "id": "d",
+          "text": "H₂S + 2 OH⁻ → S²⁻ + 2 H₂O + 2 H⁺",
+          "misconceptionTag": "phys.acba.proton-libre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On ajoute H₂S → 2 H⁺ + S²⁻ à deux fois OH⁻ + H⁺ → H₂O : H₂S + 2 OH⁻ → S²⁻ + 2 H₂O, avec une charge −2 de chaque côté ✓. Les ions H⁺ se simplifient : il n'en reste aucun dans le bilan.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mélange deux solutions. Dans quel cas aucune réaction n'a-t-elle lieu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chlorure de potassium et nitrate de sodium"
+        },
+        {
+          "id": "b",
+          "text": "Nitrate d'argent et chlorure de sodium"
+        },
+        {
+          "id": "c",
+          "text": "Acide nitrique et hydroxyde de potassium"
+        },
+        {
+          "id": "d",
+          "text": "Chlorure de méthylammonium (CH₃NH₃⁺, Cl⁻) et hydroxyde de potassium",
+          "misconceptionTag": "phys.acba.acide-neutre-seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec K⁺, Cl⁻, Na⁺ et NO₃⁻, aucun solide ne se forme et aucun H⁺ n'est cédé : rien ne réagit ✓. Ailleurs, Ag⁺ précipite avec Cl⁻, H₃O⁺ cède H⁺ à OH⁻, et l'ion CH₃NH₃⁺ cède H⁺ à OH⁻.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les réactions dans lesquelles l'eau joue le rôle d'acide.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CN⁻ + H₂O ⇆ HCN + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "PO₄³⁻ + H₂O ⇆ HPO₄²⁻ + OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "HNO₃ + H₂O → H₃O⁺ + NO₃⁻"
+        },
+        {
+          "id": "d",
+          "text": "H₂SO₄ + H₂O → H₃O⁺ + HSO₄⁻"
+        },
+        {
+          "id": "e",
+          "text": "HF + H₂O ⇆ H₃O⁺ + F⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "L'eau est acide quand elle cède H⁺ et devient OH⁻ : c'est le cas avec CN⁻ et avec PO₄³⁻ ✓. Avec HNO₃, H₂SO₄ et HF, elle capte H⁺ et devient H₃O⁺ : elle est la base.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Données d'illustration : on dissout 0,050 mol d'ammoniac et on obtient 500 mL de solution, où la concentration des ions OH⁻ venant de NH₃ vaut 1,2 × 10⁻³ mol·L⁻¹. Quelle quantité de molécules NH₃ n'a pas réagi, en mmol ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 49.4,
+        "tolerance": 0.05,
+        "unit": "mmol"
+      },
+      "explanation": "n(OH⁻) = 1,2 × 10⁻³ × 0,500 = 6,0 × 10⁻⁴ mol. Comme NH₃ + H₂O ⇆ NH₄⁺ + OH⁻, chaque OH⁻ correspond à un NH₃ consommé. Il reste 0,050 − 0,00060 = 0,0494 mol, soit 49,4 mmol ✓ : l'ammoniac est très peu ionisé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On met en présence, dans un flacon, 240 mL de méthylamine gazeuse CH₃NH₂ et 192 mL de chlorure d'hydrogène gazeux. Il se forme le solide ionique CH₃NH₃Cl (M = 67,5 g·mol⁻¹), et la réaction est totale. Quelle masse de ce solide obtient-on, en g ? Arrondir au centième. Donnée : V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 0.54,
+        "tolerance": 0.005,
+        "unit": "g"
+      },
+      "explanation": "HCl cède H⁺ à CH₃NH₂ : CH₃NH₂ + HCl → CH₃NH₃Cl. n(CH₃NH₂) = 0,240 / 24 = 0,010 mol et n(HCl) = 0,192 / 24 = 0,0080 mol : HCl est limitant. m = 0,0080 × 67,5 = 0,54 g ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détartrant contient de l'acide chlorhydrique : les ions H₃O⁺ y sont à 1,0 mol·L⁻¹. Il dissout le calcaire CaCO₃ (M = 100 g·mol⁻¹) en donnant uniquement des ions Ca²⁺, du dioxyde de carbone et de l'eau. Quelle masse maximale de calcaire, en g, 50 mL de ce produit peuvent-ils dissoudre ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.05,
+        "unit": "g"
+      },
+      "explanation": "Équation : CaCO₃ + 2 H₃O⁺ → Ca²⁺ + CO₂ + 3 H₂O (C, Ca, H, O et la charge +2 sont conservés). n(H₃O⁺) = 1,0 × 0,050 = 0,050 mol, donc n(CaCO₃) = 0,025 mol et m = 0,025 × 100 = 2,5 g ✓. Il faut deux H₃O⁺ par ion carbonate.",
+      "difficulty": 3
+    }
+  ]
+}
