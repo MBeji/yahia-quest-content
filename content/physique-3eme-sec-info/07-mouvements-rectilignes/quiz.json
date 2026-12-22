@@ -1,0 +1,208 @@
+{
+  "title": "Test de compréhension ⭐ : Mouvements rectilignes",
+  "questions": [
+    {
+      "prompt": "Quatre chariots roulent sur un axe. On relève leur abscisse x (en m) aux dates 0, 1, 2 et 3 s. Pour lequel les relevés sont-ils ceux d'un mouvement uniforme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ; 2 ; 8 ; 18"
+        },
+        {
+          "id": "b",
+          "text": "0 ; 5 ; 8 ; 9"
+        },
+        {
+          "id": "c",
+          "text": "6 ; 6 ; 8 ; 10"
+        },
+        {
+          "id": "d",
+          "text": "3 ; 5 ; 7 ; 9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En mouvement uniforme, des durées égales donnent des variations d'abscisse égales : 3, 5, 7, 9 augmente de 2 m à chaque seconde, même si le départ n'est pas en O. Dans les autres relevés, les variations changent (2, 6, 10 ; 5, 3, 1 ; 0, 2, 2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La loi horaire d'un mobile sur un axe est x = 6 (4 − t) (x en m, t en s). Quelle description est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uniforme, avec v = −6 m·s⁻¹ et x₀ = 24 m"
+        },
+        {
+          "id": "b",
+          "text": "Uniforme, avec v = +6 m·s⁻¹ et x₀ = 24 m",
+          "misconceptionTag": "phys.cin.signe-vitesse-algebrique-mal-lu"
+        },
+        {
+          "id": "c",
+          "text": "Uniforme, avec v = −1 m·s⁻¹ et x₀ = 4 m"
+        },
+        {
+          "id": "d",
+          "text": "Uniformément varié, avec a = −6 m·s⁻²",
+          "misconceptionTag": "phys.cin.vitesse-et-acceleration-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On développe : x = −6t + 24. C'est une fonction affine du temps : v = dx/dt = −6 m·s⁻¹ (le mobile va dans le sens contraire de i⃗) et x₀ = 24 m. Le coefficient de t est une vitesse, pas une accélération.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un monte-charge descend et freine avant de s'arrêter. L'axe vertical est orienté vers le haut. Quels sont les signes de sa vitesse v et de son accélération a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "v < 0 et a < 0",
+          "misconceptionTag": "phys.cin.signe-acceleration-egale-ralentissement"
+        },
+        {
+          "id": "b",
+          "text": "v > 0 et a < 0",
+          "misconceptionTag": "phys.cin.signe-vitesse-algebrique-mal-lu"
+        },
+        {
+          "id": "c",
+          "text": "v < 0 et a > 0"
+        },
+        {
+          "id": "d",
+          "text": "v > 0 et a > 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il descend, à l'opposé du sens positif : v < 0. Il freine : a⃗ est de sens contraire à v⃗, donc dirigé vers le haut, soit a > 0. Le produit a v est bien négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile part du repos à l'origine. Le graphe donne son abscisse x en fonction de t². Quelle est son accélération ?\n<svg viewBox=\"0 0 330 175\"><title>Graphe de x en fonction de t au carre : droite passant par l origine et par le point (4,0 ; 6,0)</title><line x1=\"49\" y1=\"150\" x2=\"307\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"315,150 307,153.4 307,146.6\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"156\" x2=\"55\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,10 58.4,18 51.6,18\" fill=\"#0f172a\"/><text x=\"315\" y=\"166\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t² (s²)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><line x1=\"235\" y1=\"147\" x2=\"235\" y2=\"153\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"235\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4,0</text><line x1=\"52\" y1=\"42\" x2=\"58\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"46\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6,0</text><line x1=\"235\" y1=\"150\" x2=\"235\" y2=\"42\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"42\" x2=\"235\" y2=\"42\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"150\" x2=\"280\" y2=\"15\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><circle cx=\"235\" cy=\"42\" r=\"4.2\" fill=\"#c2410c\"/><text x=\"46\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,75 m·s⁻²"
+        },
+        {
+          "id": "b",
+          "text": "1,5 m·s⁻²",
+          "misconceptionTag": "phys.cin.coefficient-t2-pris-pour-acceleration"
+        },
+        {
+          "id": "c",
+          "text": "3,0 m·s⁻²"
+        },
+        {
+          "id": "d",
+          "text": "6,0 m·s⁻²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite passe par l'origine : x = k t² avec k = 6,0/4,0 = 1,5 m·s⁻². Pour un départ du repos en O, x = ½ a t², donc a = 2k = 3,0 m·s⁻².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une trottinette accélère uniformément de 3,0 m·s⁻¹ à 5,0 m·s⁻¹ avec a = 2,0 m·s⁻². Quelle distance parcourt-elle pendant cette phase ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0 m",
+          "misconceptionTag": "phys.cin.carre-de-la-difference-des-vitesses"
+        },
+        {
+          "id": "b",
+          "text": "4,0 m"
+        },
+        {
+          "id": "c",
+          "text": "6,3 m",
+          "misconceptionTag": "phys.cin.vitesse-initiale-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "8,0 m",
+          "misconceptionTag": "phys.cin.facteur-deux-oublie-v2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Aucune date n'intervient : v₂² − v₁² = 2a d, soit 25 − 9 = 4d et d = 4,0 m. Le résultat se retrouve avec la durée (1,0 s) et la vitesse moyenne 4,0 m·s⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe donne l'abscisse x d'un mobile en fonction de t. Quelle est sa vitesse ?\n<svg viewBox=\"0 0 330 185\"><title>Graphe x(t) : segment de droite entre les points (0 ; 8) et (5 ; -2)</title><line x1=\"49\" y1=\"140\" x2=\"297\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"305,140 297,143.4 297,136.6\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"182\" x2=\"55\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,10 58.4,18 51.6,18\" fill=\"#0f172a\"/><text x=\"305\" y=\"156\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (m)</text><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"143\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"255\" y=\"155\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"></text><line x1=\"52\" y1=\"36\" x2=\"58\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"40\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"52\" y1=\"166\" x2=\"58\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"170\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"255\" y1=\"140\" x2=\"255\" y2=\"166\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"166\" x2=\"255\" y2=\"166\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"36\" x2=\"255\" y2=\"166\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><circle cx=\"55\" cy=\"36\" r=\"4.2\" fill=\"#0f6e56\"/><circle cx=\"255\" cy=\"166\" r=\"4.2\" fill=\"#0f6e56\"/><text x=\"255\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2,0 m·s⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "−0,50 m·s⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "−0,40 m·s⁻¹",
+          "misconceptionTag": "phys.cin.vitesse-moyenne-prise-pour-instantanee"
+        },
+        {
+          "id": "d",
+          "text": "+2,0 m·s⁻¹",
+          "misconceptionTag": "phys.cin.signe-vitesse-algebrique-mal-lu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur un graphe x(t), la vitesse est la pente : v = (−2 − 8)/(5 − 0) = −2,0 m·s⁻¹. Diviser la seule abscisse finale par la durée donnerait −0,40 ; inverser le rapport donnerait −0,50.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une bille est lâchée sans vitesse initiale d'une hauteur h au-dessus du sol ; l'action de l'air est négligeable. L'axe vertical est orienté vers le haut, d'origine au sol. Quelle est la loi z(t), en mètres, avec g = 9,8 m·s⁻² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z = 4,9 t²"
+        },
+        {
+          "id": "b",
+          "text": "z = −4,9 t²"
+        },
+        {
+          "id": "c",
+          "text": "z = h + 4,9 t²"
+        },
+        {
+          "id": "d",
+          "text": "z = h − 4,9 t²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec cet axe, l'accélération vaut a = −9,8 m·s⁻², la vitesse initiale est nulle et l'abscisse initiale est h. La loi z = ½ a t² + z₀ donne z = h − 4,9 t², qui décroît bien à partir de h.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux mobiles A et B partent ensemble du même point, sur le même axe. Le graphe donne leurs vitesses. Que peut-on dire à t = 4 s ?\n<svg viewBox=\"0 0 330 175\"><title>Graphes v(t) de deux mobiles : A a vitesse constante 10 m/s, B qui part de zero ; les droites se coupent a la date 4 s</title><line x1=\"49\" y1=\"150\" x2=\"307\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"315,150 307,153.4 307,146.6\" fill=\"#0f172a\"/><line x1=\"55\" y1=\"156\" x2=\"55\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"55,10 58.4,18 51.6,18\" fill=\"#0f172a\"/><text x=\"315\" y=\"166\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"61\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v (m/s)</text><line x1=\"199\" y1=\"147\" x2=\"199\" y2=\"153\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"199\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"52\" y1=\"80\" x2=\"58\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"48\" y=\"84\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"199\" y1=\"150\" x2=\"199\" y2=\"80\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"80\" x2=\"289\" y2=\"80\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/><line x1=\"55\" y1=\"150\" x2=\"289\" y2=\"36.2\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><text x=\"91\" y=\"72\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"257\" y=\"41\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><circle cx=\"199\" cy=\"80\" r=\"4.2\" fill=\"#c2410c\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "B rattrape A à cet instant",
+          "misconceptionTag": "phys.cin.rencontre-a-vitesses-egales"
+        },
+        {
+          "id": "b",
+          "text": "Ils ont la même vitesse et B est en tête"
+        },
+        {
+          "id": "c",
+          "text": "Ils ont la même accélération"
+        },
+        {
+          "id": "d",
+          "text": "Ils ont la même vitesse et A est en tête"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les courbes v(t) se coupent : les vitesses sont égales, pas les positions. Jusque-là A a toujours roulé plus vite que B, donc A est en tête (40 m contre 20 m). Les pentes, c'est-à-dire les accélérations, sont différentes.",
+      "difficulty": 2
+    }
+  ]
+}
