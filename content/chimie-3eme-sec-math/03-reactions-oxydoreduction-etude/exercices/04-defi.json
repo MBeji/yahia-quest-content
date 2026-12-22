@@ -1,0 +1,129 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : les enquêtes du nombre d'oxydation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Le chlorate de potassium chauffé se décompose : 2 KClO₃ (sd) → 2 KCl (sd) + 3 O₂ (g). Quelle description est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chlore est réduit et l'oxygène est oxydé"
+        },
+        {
+          "id": "b",
+          "text": "Le chlore est oxydé et l'oxygène est réduit",
+          "misconceptionTag": "phys.no.oxydation-reduction-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Le potassium est réduit et l'oxygène est oxydé"
+        },
+        {
+          "id": "d",
+          "text": "Le chlore garde son n.o. et l'oxygène est oxydé"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cl passe de +V à −I (réduction) et O de −II à 0 (oxydation) ; K reste à +I. Le même composé fournit donc l'oxydant et le réducteur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le nitrate d'ammonium, formé des ions NH₄⁺ et NO₃⁻, se décompose par chauffage modéré : NH₄NO₃ (sd) → N₂O (g) + 2 H₂O (g). Combien d'électrons sont transférés par une entité NH₄NO₃ ? (réponse : un entier)",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Dans NH₄⁺, N vaut −III ; dans NO₃⁻, +V ; dans N₂O, +I en moyenne. L'azote de NH₄⁺ monte de 4 et celui de NO₃⁻ descend de 4 : 4 électrons sont transférés ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un haut fourneau traite 1,00 t d'un minerai contenant 80 % en masse de Fe₂O₃, réduit par le monoxyde de carbone : 3 CO + Fe₂O₃ → 2 Fe + 3 CO₂. Quel volume de CO, en m³, faut-il dans les conditions où V_M = 22,4 L·mol⁻¹ ? Données : M(Fe) = 56 g·mol⁻¹ ; M(O) = 16 g·mol⁻¹. Répondre à l'unité près.",
+      "answerKey": {
+        "value": 336,
+        "tolerance": 1,
+        "unit": "m³"
+      },
+      "explanation": "m(Fe₂O₃) = 800 kg ; M = 160 g·mol⁻¹, donc n = 5,0 × 10³ mol. Il faut 3 fois plus de CO : 1,5 × 10⁴ mol, soit 1,5 × 10⁴ × 22,4 = 3,36 × 10⁵ L = 336 m³ ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En milieu acide, on mélange 0,010 mol de Cr₂O₇²⁻ et 0,045 mol d'acide oxalique H₂C₂O₄ : Cr₂O₇²⁻ + 3 H₂C₂O₄ + 8 H₃O⁺ → 2 Cr³⁺ + 6 CO₂ + 15 H₂O. Quel volume de CO₂ se dégage au maximum ? Donnée : V_M = 22,4 L·mol⁻¹. Arrondir au centième.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,22 L"
+        },
+        {
+          "id": "b",
+          "text": "0,67 L"
+        },
+        {
+          "id": "c",
+          "text": "2,02 L",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        },
+        {
+          "id": "d",
+          "text": "1,34 L"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0,010 / 1 = 0,010 et 0,045 / 3 = 0,015 : Cr₂O₇²⁻ est limitant. n(CO₂) = 6 × 0,010 = 0,060 mol, soit 1,34 L ✓. La valeur 2,02 L part de l'acide oxalique, 0,22 L oublie le coefficient 6, 0,67 L prend 3 au lieu de 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des gaz industriels sont épurés selon 2 H₂S (g) + SO₂ (g) → 3 S (sd) + 2 H₂O (g). On mélange 0,20 mol de H₂S et 0,15 mol de SO₂. La réaction est totale. Quelle masse de soufre obtient-on ? Donnée : M(S) = 32 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,6 g"
+        },
+        {
+          "id": "b",
+          "text": "6,4 g"
+        },
+        {
+          "id": "c",
+          "text": "14 g",
+          "misconceptionTag": "phys.no.reactif-limitant-ignore"
+        },
+        {
+          "id": "d",
+          "text": "11 g"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "0,20 / 2 = 0,10 contre 0,15 : H₂S limite. n(S) = 3 × 0,10 = 0,30 mol, soit 9,6 g ✓. La valeur 14 g part de SO₂ (0,45 mol) ; 6,4 g ne compte que le soufre venu de H₂S ; 11 g additionne les quantités de réactifs sans l'équation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "En milieu acide, 0,010 mol d'ions NO₃⁻ sont réduits par un métal et captent exactement 0,040 mol d'électrons. Quelle espèce azotée se forme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N₂"
+        },
+        {
+          "id": "b",
+          "text": "N₂O"
+        },
+        {
+          "id": "c",
+          "text": "NO"
+        },
+        {
+          "id": "d",
+          "text": "NH₄⁺"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque N capte 0,040 / 0,010 = 4 électrons : son n.o. passe de +V à +I, celui de N₂O. N₂ demanderait 5 électrons par azote, NO 3 et NH₄⁺ 8.",
+      "difficulty": 3
+    }
+  ]
+}
