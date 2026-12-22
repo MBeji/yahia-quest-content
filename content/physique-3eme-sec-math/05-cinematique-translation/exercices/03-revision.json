@@ -1,0 +1,215 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Du repère aux oscillations",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque mouvement au référentiel le plus adapté à son étude.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Un satellite de télécommunication autour de la Terre"
+        },
+        {
+          "id": "l2",
+          "text": "La planète Mars autour du Soleil"
+        },
+        {
+          "id": "l3",
+          "text": "L'ascenseur d'un immeuble"
+        },
+        {
+          "id": "r1",
+          "text": "Référentiel géocentrique"
+        },
+        {
+          "id": "r2",
+          "text": "Référentiel héliocentrique"
+        },
+        {
+          "id": "r3",
+          "text": "Référentiel terrestre"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      },
+      "explanation": "Le satellite gravite autour du centre de la Terre : référentiel géocentrique. Mars gravite autour du Soleil : référentiel héliocentrique. L'ascenseur se déplace près du sol : référentiel terrestre, lié au laboratoire.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une autoroute rectiligne, les voitures A et B roulent côte à côte, dans le même sens et à la même vitesse constante. Que peut-on dire de B dans le référentiel lié à A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle y est au repos, donc immobile"
+        },
+        {
+          "id": "b",
+          "text": "Elle y est en mouvement uniforme",
+          "misconceptionTag": "phys.cin.mouvement-independant-du-referentiel"
+        },
+        {
+          "id": "c",
+          "text": "Elle y est en mouvement accéléré"
+        },
+        {
+          "id": "d",
+          "text": "Elle y a une vitesse double de celle mesurée depuis la route"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La position de B par rapport à A ne change pas au cours du temps : dans le référentiel lié à A, B est au repos ✓. Dire qu'elle est en mouvement uniforme revient à la décrire depuis la route sans le dire : le mouvement dépend du référentiel choisi. Les deux vitesses ne s'ajoutent pas : les voitures vont dans le même sens et restent côte à côte.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un mobile a pour abscisse x = 2t³ − 6t (m, t en s). Sa vitesse s'annule à t = 1 s. Que vaut alors son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "0 m/s²",
+          "misconceptionTag": "phys.cin.vitesse-nulle-acceleration-nulle"
+        },
+        {
+          "id": "c",
+          "text": "6 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "12 m/s²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v = 6t² − 6 s'annule à t = 1 s, mais a = dv/dt = 12t vaut 12 m/s² à cette date ✓. La réponse nulle confond v et sa variation ; −4 est l'abscisse à t = 1 s ; 6 est le coefficient de t² dans v, sans la dérivation.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chariot en mouvement rectiligne uniformément accéléré passe de 4,0 m/s à 16 m/s en parcourant 60 m, sans changer de sens. Combien de temps, en secondes, dure ce parcours ?",
+      "answerKey": {
+        "value": 6.0,
+        "unit": "s",
+        "tolerance": 0.05
+      },
+      "explanation": "La relation v₂² − v₁² = 2a Δx donne 256 − 16 = 120 a, soit a = 2,0 m/s². Puis v₂ = v₁ + a t donne 16 = 4 + 2,0 t, donc t = 6 s ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure donne l'élongation x d'un mobile en mouvement sinusoïdal. Que vaut son accélération a à t = 1,0 s ?\n<svg viewBox=\"0 0 350 190\"><title>Courbe x(t) sinusoïdale oscillant entre 4 cm et −4 cm</title><line x1=\"83\" y1=\"30\" x2=\"83\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"116\" y1=\"30\" x2=\"116\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"149\" y1=\"30\" x2=\"149\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"182\" y1=\"30\" x2=\"182\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"215\" y1=\"30\" x2=\"215\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"248\" y1=\"30\" x2=\"248\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"281\" y1=\"30\" x2=\"281\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"314\" y1=\"30\" x2=\"314\" y2=\"170\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"50\" y1=\"100\" x2=\"331\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"340,100 331,104 331,96\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"23\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"50,14 54,23 46,23\" fill=\"#0f172a\"/><text x=\"333\" y=\"88\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">t (s)</text><text x=\"62\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x (cm)</text><line x1=\"50\" y1=\"36\" x2=\"320\" y2=\"36\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"40\" y=\"40\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"50\" y1=\"164\" x2=\"320\" y2=\"164\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"40\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text><polyline points=\"50,100 51.6,95 53.3,90 55,85.1 56.6,80.2 58.2,75.5 59.9,70.9 61.5,66.6 63.2,62.4 64.8,58.4 66.5,54.7 68.2,51.3 69.8,48.2 71.5,45.4 73.1,43 74.8,40.9 76.4,39.1 78,37.8 79.7,36.8 81.3,36.2 83,36 84.7,36.2 86.3,36.8 88,37.8 89.6,39.1 91.2,40.9 92.9,43 94.6,45.4 96.2,48.2 97.8,51.3 99.5,54.7 101.2,58.4 102.8,62.4 104.5,66.6 106.1,70.9 107.8,75.5 109.4,80.2 111,85.1 112.7,90 114.4,95 116,100 117.6,105 119.3,110 121,114.9 122.6,119.8 124.2,124.5 125.9,129.1 127.5,133.4 129.2,137.6 130.8,141.6 132.5,145.3 134.2,148.7 135.8,151.8 137.4,154.6 139.1,157 140.8,159.1 142.4,160.9 144.1,162.2 145.7,163.2 147.3,163.8 149,164 150.6,163.8 152.3,163.2 153.9,162.2 155.6,160.9 157.2,159.1 158.9,157 160.6,154.6 162.2,151.8 163.8,148.7 165.5,145.3 167.1,141.6 168.8,137.6 170.4,133.4 172.1,129.1 173.8,124.5 175.4,119.8 177.1,114.9 178.7,110 180.3,105 182,100 183.7,95 185.3,90 186.9,85.1 188.6,80.2 190.2,75.5 191.9,70.9 193.6,66.6 195.2,62.4 196.8,58.4 198.5,54.7 200.2,51.3 201.8,48.2 203.5,45.4 205.1,43 206.8,40.9 208.4,39.1 210,37.8 211.7,36.8 213.3,36.2 215,36 216.7,36.2 218.3,36.8 220,37.8 221.6,39.1 223.2,40.9 224.9,43 226.6,45.4 228.2,48.2 229.9,51.3 231.5,54.7 233.2,58.4 234.8,62.4 236.4,66.6 238.1,70.9 239.7,75.5 241.4,80.2 243,85.1 244.7,90 246.3,95 248,100 249.7,105 251.3,110 252.9,114.9 254.6,119.8 256.2,124.5 257.9,129.1 259.6,133.4 261.2,137.6 262.9,141.6 264.5,145.3 266.1,148.7 267.8,151.8 269.5,154.6 271.1,157 272.8,159.1 274.4,160.9 276.1,162.2 277.7,163.2 279.4,163.8 281,164 282.6,163.8 284.3,163.2 285.9,162.2 287.6,160.9 289.2,159.1 290.9,157 292.5,154.6 294.2,151.8 295.9,148.7 297.5,145.3 299.1,141.6 300.8,137.6 302.5,133.4 304.1,129.1 305.8,124.5 307.4,119.8 309.1,114.9 310.7,110 312.4,105 314,100\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"116\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">0,4</text><text x=\"182\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">0,8</text><text x=\"248\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1,2</text><text x=\"314\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1,6</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "2,5 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "0 m/s²",
+          "misconceptionTag": "phys.cin.vitesse-nulle-acceleration-nulle"
+        },
+        {
+          "id": "c",
+          "text": "−2,5 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "−0,31 m/s²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On lit Xm = 4 cm = 0,040 m et T = 0,8 s, donc ω = 2π/0,8 = 7,85 rad/s. À t = 1,0 s, x = +0,040 m : a = −ω² x = −61,7 × 0,040 = −2,5 m/s² ✓. La vitesse est nulle à cette date, pas l'accélération ; +2,5 oublie le signe moins ; −0,31 multiplie par ω au lieu de ω².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'élongation d'un mobile est x = 0,05 sin(10π t + π/6) (m, t en s). À quelle date la valeur de sa vitesse est-elle maximale pour la première fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,033 s",
+          "misconceptionTag": "phys.cin.sinusoidal-vitesse-max-aux-extremites"
+        },
+        {
+          "id": "b",
+          "text": "0,083 s"
+        },
+        {
+          "id": "c",
+          "text": "0,100 s"
+        },
+        {
+          "id": "d",
+          "text": "0,117 s"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La vitesse est maximale au passage en O, quand x = 0 : la phase 10π t + π/6 vaut π, soit t = 1/12 s = 0,083 s ✓. 0,033 s est la date de la première extrémité, où la vitesse est au contraire nulle ; 0,100 s oublie la phase initiale ; 0,117 s ajoute π/6 au lieu de le retrancher.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut le rayon de courbure de la trajectoire à un instant, à partir des équations horaires x(t) et y(t). Range les étapes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer r = v²/a_n"
+        },
+        {
+          "id": "b",
+          "text": "Dériver x et y : obtenir v_x et v_y"
+        },
+        {
+          "id": "c",
+          "text": "Déduire a_n = √(‖a⃗‖² − a_t²)"
+        },
+        {
+          "id": "d",
+          "text": "Dériver v_x et v_y : obtenir a_x et a_y"
+        },
+        {
+          "id": "e",
+          "text": "Projeter : a_t = (v_x a_x + v_y a_y)/v"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "e", "c", "a"]
+      },
+      "explanation": "On obtient d'abord les vitesses, puis les accélérations ; la projection de a⃗ sur v⃗ a besoin des deux et donne a_t ; on en déduit a_n par la perpendicularité, puis r = v²/a_n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mobile parcourt un cercle de rayon 8,0 m avec une abscisse curviligne s = t² + 2t (m, t en s). À quelle date ses composantes tangentielle et normale sont-elles égales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0 s"
+        },
+        {
+          "id": "b",
+          "text": "1,2 s"
+        },
+        {
+          "id": "c",
+          "text": "2,0 s"
+        },
+        {
+          "id": "d",
+          "text": "7,0 s"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "v = ds/dt = 2t + 2 et a_t = dv/dt = 2 m/s². Il faut v²/8 = 2, soit v = 4 m/s, donc t = 1,0 s ✓. 1,2 s prend s pour la vitesse ; 2,0 s oublie le terme +2 de la dérivée ; 7,0 s écrit a_n = v/r au lieu de v²/r.",
+      "difficulty": 2
+    }
+  ]
+}
