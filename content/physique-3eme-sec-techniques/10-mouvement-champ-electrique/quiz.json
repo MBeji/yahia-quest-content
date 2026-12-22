@@ -101,28 +101,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Trois particules entrent au même point, avec la même vitesse, entre deux plaques chargées (figure). Le poids est négligeable. Quelle attribution des signes est possible ?\n<svg viewBox=\"0 0 310 196\"><title>Trois trajectoires issues du même point entre une plaque positive en haut et une plaque négative en bas : la trajectoire 1 s'incurve vers le haut, la 2 reste droite, la 3 s'incurve vers le bas</title><line x1=\"50.0\" y1=\"30.0\" x2=\"260.0\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"260.0\" y2=\"170.0\" stroke=\"#0f172a\" stroke-width=\"5\"/><text x=\"56.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><text x=\"56.0\" y=\"190.0\" text-anchor=\"start\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><line x1=\"10.0\" y1=\"100.0\" x2=\"40.0\" y2=\"100.0\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><polygon points=\"48.0,100.0 40.0,103.6 40.0,96.4\" fill=\"#0f172a\"/><text x=\"24.0\" y=\"90.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">v₀</text><polyline points=\"50.0,100.0 57.0,99.9 64.0,99.8 71.0,99.5 78.0,99.1 85.0,98.7 92.0,98.1 99.0,97.4 106.0,96.6 113.0,95.7 120.0,94.7 127.0,93.5 134.0,92.3 141.0,91.0 148.0,89.5 155.0,88.0 162.0,86.3 169.0,84.6 176.0,82.7 183.0,80.7 190.0,78.7 197.0,76.5 204.0,74.2 211.0,71.8 218.0,69.3 225.0,66.7 232.0,63.9 239.0,61.1 246.0,58.2 253.0,55.1 260.0,52.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"100.0\" x2=\"260.0\" y2=\"100.0\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-dasharray=\"6 3\"/><polyline points=\"50.0,100.0 57.0,100.1 64.0,100.2 71.0,100.5 78.0,100.9 85.0,101.3 92.0,101.9 99.0,102.6 106.0,103.4 113.0,104.3 120.0,105.3 127.0,106.5 134.0,107.7 141.0,109.0 148.0,110.5 155.0,112.0 162.0,113.7 169.0,115.4 176.0,117.3 183.0,119.3 190.0,121.3 197.0,123.5 204.0,125.8 211.0,128.2 218.0,130.7 225.0,133.3 232.0,136.1 239.0,138.9 246.0,141.8 253.0,144.9 260.0,148.0\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"274.0\" y=\"56.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(1)</text><text x=\"274.0\" y=\"104.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(2)</text><text x=\"274.0\" y=\"152.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(3)</text></svg>",
+      "prompt": "Un électron entre entre deux plaques chargées, parallèlement à elles, et en sort dévié. Le poids est négligé. Comment varie la valeur de sa vitesse pendant la traversée ?",
       "options": [
         {
           "id": "a",
-          "text": "(1) positive, (2) neutre, (3) négative",
-          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+          "text": "Elle diminue, car l'électron s'écarte de sa direction de départ"
         },
         {
           "id": "b",
-          "text": "(1) négative, (2) neutre, (3) positive"
+          "text": "Elle augmente, car le travail de la force est moteur"
         },
         {
           "id": "c",
-          "text": "(1) neutre, (2) négative, (3) positive"
+          "text": "Elle reste constante, car la force est perpendiculaire à v⃗₀"
         },
         {
           "id": "d",
-          "text": "(1) négative, (2) positive, (3) neutre"
+          "text": "Elle augmente, car v_x et v_y augmentent toutes les deux",
+          "misconceptionTag": "phys.chel.vx-varie-sous-champ"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le champ va de la plaque positive (haut) vers la plaque négative (bas). La particule (1) est déviée vers le haut, contre le champ : elle est négative. La (3) suit le champ : positive. La (2) ne subit aucune force : elle est neutre.",
+      "explanation": "L'électron est dévié dans le sens de la force : le travail est moteur et l'énergie cinétique augmente. v_x reste égale à v₀, v_y part de 0 et augmente : v = √(v₀² + v_y²) dépasse v₀. La force n'est perpendiculaire à la vitesse qu'à l'entrée ; ensuite la trajectoire s'incurve. S'écarter de la direction de départ ne freine pas.",
       "difficulty": 2
     },
     {

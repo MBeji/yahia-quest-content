@@ -87,7 +87,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La vitesse de sortie v = √(2|q|U/m) ne dépend pas de d. La vitesse moyenne du mouvement uniformément accéléré est v/2, donc t = 2d/v : la durée double. « Inchangée » confond vitesse finale et durée, √2 garde l'accélération fixe (d double mais a est divisée par 2).",
+      "explanation": "La vitesse de sortie v = √(2|q|U/m) ne dépend pas de d. La vitesse moyenne du mouvement uniformément accéléré est v/2, donc t = 2d/v : la durée double. « Inchangée » confond vitesse finale et durée, √2 garde l'accélération fixe (d double mais a est divisée par 2). Le facteur 4 est celui de t², pas de t.",
       "difficulty": 3
     },
     {
@@ -139,28 +139,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Des électrons entrent parallèlement aux plaques, de longueur 4,0 cm, et en sortent à 4,0 mm de l'axe. L'écran est à 18 cm du milieu des plaques. Quelle est la déflexion sur l'écran ?",
+      "prompt": "Des électrons entrent parallèlement à deux plaques de déviation. On double la longueur ℓ des plaques, sans changer U, d, v₀, ni la distance D du milieu des plaques à l'écran ; le faisceau sort toujours. Que deviennent l'ordonnée de sortie y_A et la déflexion Y ?",
       "options": [
         {
           "id": "a",
-          "text": "0,40 cm",
+          "text": "y_A et Y sont toutes deux doublées",
           "misconceptionTag": "phys.chel.deflexion-confondue-ordonnee-sortie"
         },
         {
           "id": "b",
-          "text": "1,8 cm"
+          "text": "y_A est doublée et Y est quadruplée"
         },
         {
           "id": "c",
-          "text": "3,6 cm"
+          "text": "y_A est quadruplée et Y est doublée"
         },
         {
           "id": "d",
-          "text": "4,0 cm"
+          "text": "y_A et Y sont toutes deux quadruplées",
+          "misconceptionTag": "phys.chel.deflexion-confondue-ordonnee-sortie"
         }
       ],
       "correctOption": "c",
-      "explanation": "La droite de sortie passe par le milieu C des plaques : tan α = y_A / (ℓ/2) = 4,0 / 20 = 0,20, donc Y = 18 × 0,20 = 3,6 cm. 0,40 cm est l'ordonnée de sortie, 1,8 cm prend y_A / ℓ pour pente, et 4,0 cm ajoute y_A à la déflexion comptée depuis la sortie.",
+      "explanation": "y_A = e U ℓ² / (2 m d v₀²) est proportionnelle à ℓ² : elle est multipliée par 4. Y = D e ℓ U / (m d v₀²) est proportionnelle à ℓ : elle est doublée. Donner le même facteur aux deux confond l'ordonnée de sortie et la déflexion ; doubler y_A et quadrupler Y échange les deux lois.",
       "difficulty": 3
     }
   ]
