@@ -1,0 +1,150 @@
+{
+  "title": "⭐⭐ Révision : Du banc d'optique à la loupe",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "On accole deux lentilles, désignées par leur nature et leur distance focale. Quelle association accolée est divergente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convergente de 20 cm et divergente de 10 cm"
+        },
+        {
+          "id": "b",
+          "text": "Convergente de 10 cm et divergente de 20 cm",
+          "misconceptionTag": "phys.lent.accolees-focales-additionnees"
+        },
+        {
+          "id": "c",
+          "text": "Convergente de 25 cm et convergente de 50 cm"
+        },
+        {
+          "id": "d",
+          "text": "Convergente de 20 cm et divergente de 25 cm"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On ajoute les vergences. Avec 20 cm convergente et 10 cm divergente : +5 − 10 = −5 δ (divergente). Les autres : +10 − 5 = +5 δ ; +4 + 2 = +6 δ ; +5 − 4 = +1 δ. Additionner les distances focales conduit à un classement faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un même petit objet est placé successivement à quatre distances d'une lentille convergente de distance focale 10 cm. Range ces positions de l'image la plus petite à l'image la plus grande (en valeur absolue).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Objet à 15 cm"
+        },
+        {
+          "id": "b",
+          "text": "Objet à 40 cm"
+        },
+        {
+          "id": "c",
+          "text": "Objet à 12 cm"
+        },
+        {
+          "id": "d",
+          "text": "Objet à 20 cm"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "γ = f/(f + OA) : à 40 cm, |γ| = 1/3 ; à 20 cm, 1 ; à 15 cm, 2 ; à 12 cm, 5. Plus l'objet (au-delà de F) se rapproche du foyer, plus l'image est grande.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une lentille donne d'un point A de l'axe, placé 60 cm avant elle, une image A' située 20 cm avant elle. De quelle lentille s'agit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convergente, f = 30 cm",
+          "misconceptionTag": "phys.lent.vergence-signe-divergente"
+        },
+        {
+          "id": "b",
+          "text": "Divergente, f = 15 cm",
+          "misconceptionTag": "phys.lent.oa-objet-reel-positif"
+        },
+        {
+          "id": "c",
+          "text": "Divergente, f = 30 cm"
+        },
+        {
+          "id": "d",
+          "text": "Divergente, f = 40 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "OA = −60 cm, OA' = −20 cm. 1/OF' = 1/OA' − 1/OA = −1/20 + 1/60 = −1/30 : OF' = −30 cm, lentille divergente de distance focale 30 cm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour mesurer la distance focale d'une lentille convergente, un élève prend comme objet une lampe à 1,50 m et la considère « à l'infini ». L'image est nette à 25,0 cm de la lentille, et il annonce f = 25,0 cm. Que vaut ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il surestime f d'environ 17 %"
+        },
+        {
+          "id": "b",
+          "text": "Il sous-estime f d'environ 17 %"
+        },
+        {
+          "id": "c",
+          "text": "Il est exact : une image nette se forme toujours dans le plan focal"
+        },
+        {
+          "id": "d",
+          "text": "Il surestime f d'environ 1,7 %"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec OA = −150 cm et OA' = 25,0 cm : 1/f = 1/25 + 1/150 = 7/150, f ≈ 21,4 cm. L'écart 25,0 − 21,4 = 3,6 cm représente environ 17 % de f, par excès : 1,50 m n'est pas assez grand devant f.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau cylindrique de 2,0 cm de diamètre, parallèle à l'axe, traverse une lentille divergente de distance focale 15 cm. Quel est le diamètre, en cm, de la tache reçue sur un écran perpendiculaire à l'axe, placé 30 cm après la lentille ?",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.1,
+        "unit": "cm"
+      },
+      "explanation": "Après la lentille, les rayons semblent provenir de F', situé 15 cm avant elle. Le cône de sommet F' a 2,0 cm de diamètre à 15 cm du sommet (sur la lentille). Sur l'écran, à 15 + 30 = 45 cm du sommet, les triangles semblables donnent 2,0 × 45/15 = 6 cm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un point B est dans le plan focal objet d'une lentille convergente de distance focale 25 cm, à 3,0 cm de l'axe. Quel angle, en degrés, le faisceau émergent issu de B fait-il avec l'axe principal ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 6.8,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "B est un foyer objet secondaire : le faisceau sort parallèle à l'axe secondaire (BO). Cet axe fait avec l'axe principal un angle α tel que tan α = 3,0/25, soit α ≈ 6,8°.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un philatéliste observe un timbre de 2,0 cm de haut avec une loupe (lentille convergente de distance focale 6,0 cm). Il voit une image droite située 30 cm avant la lentille. Quelle est la hauteur de cette image, en cm ?",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.2,
+        "unit": "cm"
+      },
+      "explanation": "OA' = −30 cm : 1/OA = 1/OA' − 1/OF' = −1/30 − 1/6 = −1/5, OA = −5,0 cm. γ = OA'/OA = +6, donc A'B' = 6 × 2,0 = 12 cm.",
+      "difficulty": 2
+    }
+  ]
+}
