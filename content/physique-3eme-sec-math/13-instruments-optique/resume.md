@@ -7,4 +7,4 @@
 - **Grossissement** : θ ≈ AB/d ; G = θ′/θ = f₁/f₂.
 - **Cercle oculaire** : image de l'objectif par l'oculaire ; en afocal Φ_c = (f₂/f₁) Φ et d_c = (f₂/f₁)(f₁ + f₂) ; on y place l'œil.
 - **Mise au point** : on déplace l'oculaire pour placer l'image définitive entre le P.P et le P.R ; une image à distance finie devant l'oculaire impose |O₂A₁| < f₂.
-- **Galilée et télescope** : oculaire divergent, image droite, O₁O₂ = f₁ − f₂ ; le télescope a un miroir concave pour objectif.
+- **Galilée et télescope** : oculaire divergent placé avant F′₁, image droite ; le télescope a un miroir concave pour objectif.

@@ -29,53 +29,54 @@
       "difficulty": 1
     },
     {
-      "prompt": "On veut observer, sur un papier calque glissé dans le tube d'une lunette afocale, l'image de la Lune donnée par l'objectif seul. Où placer le calque ?",
+      "prompt": "Une lunette afocale vise la Lune ; ses lentilles sont distantes de 84 cm et l'oculaire a une distance focale de 4,0 cm. On retire l'oculaire. À quelle distance de l'objectif un écran reçoit-il une image nette de la Lune ?",
       "options": [
         {
           "id": "a",
-          "text": "Dans le plan focal image de l'objectif"
+          "text": "80 cm"
         },
         {
           "id": "b",
-          "text": "À mi-chemin entre objectif et oculaire"
+          "text": "84 cm"
         },
         {
           "id": "c",
-          "text": "Contre l'oculaire, côté objectif"
+          "text": "88 cm"
         },
         {
           "id": "d",
-          "text": "Au cercle oculaire, après l'oculaire",
-          "misconceptionTag": "phys.opt.cercle-oculaire-au-foyer"
+          "text": "42 cm"
         }
       ],
       "correctOption": "a",
-      "explanation": "La Lune est à l'infini : l'objectif en donne une image réelle dans son plan focal image, qu'un écran translucide placé là rend visible.",
-      "difficulty": 1
+      "explanation": "La Lune est à l'infini : son image est dans le plan focal image de l'objectif. En réglage afocal O₁O₂ = f₁ + f₂, donc f₁ = 84 − 4,0 = 80 cm. À 84 cm se trouvait l'oculaire, pas l'image.",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans un instrument, la lumière d'une étoile frappe un grand miroir concave M, puis un petit miroir m, et traverse enfin une petite lentille L contre laquelle on place l'œil. Quel élément joue le rôle d'objectif ?",
+      "prompt": "Dans une lunette astronomique afocale, on remplace l'oculaire par une lentille divergente de même distance focale, puis on règle de nouveau en afocal. Que deviennent la longueur du tube et l'image ?",
       "options": [
         {
           "id": "a",
-          "text": "Le petit miroir m"
+          "text": "Même longueur ; image droite",
+          "misconceptionTag": "phys.opt.lunette-galilee-longueur-additionnee"
         },
         {
           "id": "b",
-          "text": "La petite lentille L"
+          "text": "Même longueur ; image renversée",
+          "misconceptionTag": "phys.opt.lunette-galilee-longueur-additionnee"
         },
         {
           "id": "c",
-          "text": "La pupille de l'observateur"
+          "text": "Tube plus court ; image renversée"
         },
         {
           "id": "d",
-          "text": "Le grand miroir concave M"
+          "text": "Tube plus court ; image droite"
         }
       ],
       "correctOption": "d",
-      "explanation": "C'est un télescope : le miroir concave M forme l'image de l'astre, comme l'objectif d'une lunette. Le petit miroir renvoie seulement la lumière, et L est l'oculaire.",
-      "difficulty": 1
+      "explanation": "On obtient une lunette de Galilée. Le foyer objet d'une lentille divergente est après elle : pour l'amener en F′₁, on place l'oculaire avant F′₁, donc le tube est plus court. L'image est droite.",
+      "difficulty": 2
     },
     {
       "prompt": "On dispose de lentilles de +1,25 δ, +5,0 δ et +20 δ. Quel montage donne la lunette astronomique de plus fort grossissement ?",
@@ -124,6 +125,31 @@
       ],
       "correctOption": "c",
       "explanation": "G = f₁/f₂ et la position du cercle ne dépendent que des distances focales. Seul son diamètre Φ/G suit celui de l'objectif : il double, et la lunette capte plus de lumière.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Tu viens de régler une lunette en afocal pour ton œil normal. Un ami myope, sans ses verres, y colle son œil et voit flou. Que doit-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accommoder davantage, sans toucher à l'oculaire"
+        },
+        {
+          "id": "b",
+          "text": "Éloigner un peu l'oculaire de l'objectif"
+        },
+        {
+          "id": "c",
+          "text": "Garder la longueur f₁ + f₂, valable pour tous",
+          "misconceptionTag": "phys.opt.lunette-longueur-fixe"
+        },
+        {
+          "id": "d",
+          "text": "Rapprocher un peu l'oculaire de l'objectif"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Son P.R est à distance finie : l'image définitive doit être virtuelle et proche, donc A₁B₁ entre F₂ et O₂. Il faut rapprocher l'oculaire. Accommoder rendrait son œil encore plus convergent.",
       "difficulty": 2
     }
   ]

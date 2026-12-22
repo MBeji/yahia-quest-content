@@ -8,31 +8,31 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "Associe chaque élément de l'œil réduit à ce qu'il représente dans l'œil réel.",
+      "prompt": "Un œil normal observe un astre, sans accommoder, à travers une lunette afocale. Associe chaque image à l'endroit où elle se forme.",
       "options": [
         {
           "id": "l1",
-          "text": "Le diaphragme"
+          "text": "Image de l'astre par l'objectif"
         },
         {
           "id": "l2",
-          "text": "La lentille de vergence variable"
+          "text": "Image de l'objectif par l'oculaire"
         },
         {
           "id": "l3",
-          "text": "L'écran fixe"
+          "text": "Image de l'astre par la lunette entière"
         },
         {
           "id": "r1",
-          "text": "L'iris, percé de la pupille"
+          "text": "Au foyer commun des deux lentilles"
         },
         {
           "id": "r2",
-          "text": "Le cristallin avec la cornée et les humeurs"
+          "text": "Un peu au-delà du foyer F′₂"
         },
         {
           "id": "r3",
-          "text": "La rétine"
+          "text": "À l'infini"
         }
       ],
       "answerKey": {
@@ -51,32 +51,32 @@
           ]
         ]
       },
-      "explanation": "L'iris dose la lumière, les milieux transparents, dont le cristallin déformable, la font converger, et la rétine la reçoit.",
+      "explanation": "L'objectif forme l'image de l'astre au foyer commun et l'oculaire la renvoie à l'infini. L'image de l'objectif lui-même est le cercle oculaire, un peu après F′₂.",
       "difficulty": 1
     },
     {
-      "prompt": "Un œil cesse de regarder un insecte à 20 cm pour fixer un arbre à 1,0 m. Comment varie sa vergence ?",
+      "prompt": "Un œil voit net un objet à 40 cm. Il accommode alors de 1,5 δ de plus. À quelle distance est l'objet qu'il voit maintenant net ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle augmente de 4,0 δ"
+          "text": "À 25 cm"
         },
         {
           "id": "b",
-          "text": "Elle diminue de 1,25 δ"
+          "text": "À 67 cm"
         },
         {
           "id": "c",
-          "text": "Elle diminue de 6,0 δ"
+          "text": "À 1,0 m"
         },
         {
           "id": "d",
-          "text": "Elle diminue de 4,0 δ"
+          "text": "À 4,0 m"
         }
       ],
-      "correctOption": "d",
-      "explanation": "La vergence vaut 1/ℓ + 1/d : la variation est 1/1,0 − 1/0,20 = 1,0 − 5,0 = −4,0 δ. L'œil se détend pour un objet plus lointain.",
-      "difficulty": 1
+      "correctOption": "a",
+      "explanation": "C = 1/ℓ + 1/d et ℓ est fixe : 1/d augmente de 1,5 m⁻¹. Il passe de 1/0,40 = 2,5 à 4,0 m⁻¹, donc d = 1/4,0 = 0,25 m, soit 25 cm. Retrancher 1,5 donnerait 1,0 m.",
+      "difficulty": 2
     },
     {
       "prompt": "Tu sors d'une pièce sombre en plein soleil et tu continues de regarder très loin avec un œil normal. Qu'est-ce qui change dans le modèle de l'œil réduit ?",
@@ -97,12 +97,12 @@
         },
         {
           "id": "d",
-          "text": "La distance focale de la lentille diminue",
+          "text": "La vergence de la lentille diminue",
           "misconceptionTag": "phys.oeil.iris-prise-pour-lentille"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'iris rétrécit la pupille pour limiter la lumière. L'objet restant très éloigné, la vergence, la distance focale et la position de la rétine ne changent pas.",
+      "explanation": "L'iris rétrécit la pupille pour limiter la lumière. L'objet restant très éloigné, la vergence de la lentille et la position de la rétine ne changent pas.",
       "difficulty": 1
     },
     {
@@ -169,30 +169,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "Pour lire de près, un élève myope retire ses lunettes. Pour le même livre à la même distance, qu'y gagne-t-il ?",
+      "prompt": "Un myope a son P.R à 50 cm ; son verre de contact de −2,0 δ le corrige. Il lit un livre à 25 cm. De combien accommode-t-il avec le verre, puis sans le verre ?",
       "options": [
         {
           "id": "a",
-          "text": "Il accommode davantage",
+          "text": "2,0 δ avec ; 4,0 δ sans",
           "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
         },
         {
           "id": "b",
-          "text": "Sa rétine se rapproche",
-          "misconceptionTag": "phys.oeil.distance-retine-variable"
+          "text": "4,0 δ avec ; 2,0 δ sans"
         },
         {
           "id": "c",
-          "text": "Il accommode moins"
+          "text": "4,0 δ avec ; 6,0 δ sans",
+          "misconceptionTag": "phys.oeil.myopie-hypermetropie-inversees"
         },
         {
           "id": "d",
-          "text": "Son iris remplace le verre",
-          "misconceptionTag": "phys.oeil.iris-prise-pour-lentille"
+          "text": "6,0 δ avec ; 4,0 δ sans"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Le verre divergent retire de la vergence, que l'œil doit compenser en accommodant. Sans lui, l'excès de convergence du myope fait une partie du travail.",
+      "correctOption": "b",
+      "explanation": "Avec le verre, le P.R est à l'infini : il faut 1/0,25 = 4,0 δ. Sans le verre, l'œil au repos voit déjà net à 50 cm : il ne faut que 4,0 − 1/0,50 = 2,0 δ. C'est pourquoi un myope retire ses lunettes pour lire.",
       "difficulty": 2
     }
   ]

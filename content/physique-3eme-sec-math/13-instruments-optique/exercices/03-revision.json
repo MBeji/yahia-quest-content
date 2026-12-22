@@ -12,7 +12,7 @@
       "answerKey": {
         "value": 16.7,
         "unit": "mm",
-        "tolerance": 0.2
+        "tolerance": 0.1
       },
       "explanation": "C = 1/ℓ + 1/d : l'ordonnée à l'origine vaut 1/ℓ = 60 m⁻¹, donc ℓ = 1/60 m = 16,7 mm.",
       "difficulty": 2
@@ -29,18 +29,32 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Une tour de 30 m, située à 1,5 km, est observée à travers une lunette afocale de grossissement 12. Sous quel angle, en rad, la voit-on dans la lunette ?",
-      "answerKey": {
-        "value": 0.24,
-        "unit": "rad",
-        "tolerance": 0.006
-      },
-      "explanation": "À l'œil nu θ = 30/1500 = 0,020 rad. Dans la lunette θ′ = G θ = 12 × 0,020 = 0,24 rad.",
+      "prompt": "Une étoile hors de l'axe envoie ses rayons sous un angle de 0,020 rad avec l'axe d'une lunette afocale de grossissement 12. Comment sont les rayons qui sortent de l'oculaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parallèles entre eux, à 0,24 rad de l'axe"
+        },
+        {
+          "id": "b",
+          "text": "Parallèles entre eux et à l'axe",
+          "misconceptionTag": "phys.opt.afocal-sortie-parallele-axe"
+        },
+        {
+          "id": "c",
+          "text": "Parallèles entre eux, à 0,020 rad de l'axe"
+        },
+        {
+          "id": "d",
+          "text": "Convergents, vers le foyer F′₂ de l'oculaire"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'image intermédiaire est dans le plan focal objet de l'oculaire : les rayons sortent parallèles entre eux. Leur inclinaison est θ′ = G θ = 12 × 0,020 = 0,24 rad. Ils ne seraient parallèles à l'axe que pour une étoile située sur l'axe.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans une lunette afocale, on remplace l'objectif par un autre de distance focale double et on garde l'oculaire. On vise le même astre et on règle de nouveau. Que se passe-t-il ?",
+      "prompt": "Dans une lunette afocale, on remplace l'objectif, de distance focale f₁, par un autre de distance focale 2f₁ et on garde l'oculaire. On vise le même astre et on règle de nouveau. Que se passe-t-il ?",
       "options": [
         {
           "id": "a",
@@ -48,7 +62,7 @@
         },
         {
           "id": "b",
-          "text": "A₁B₁ est inchangée ; G double et le tube s'allonge de f₁"
+          "text": "A₁B₁ est inchangée ; G et la longueur du tube doublent"
         },
         {
           "id": "c",
@@ -56,38 +70,37 @@
         },
         {
           "id": "d",
-          "text": "A₁B₁ double ; G est divisé par deux, le tube s'allonge",
+          "text": "A₁B₁ double ; G est divisé par deux, le tube s'allonge de f₁",
           "misconceptionTag": "phys.opt.lunette-grossissement-inverse"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ici f₁ désigne l'ancienne distance focale. A₁B₁ = f θ et G = f/f₂ doublent. La longueur passe de f₁ + f₂ à 2 f₁ + f₂ : elle augmente de f₁, sans doubler.",
+      "explanation": "A₁B₁ = f θ et G = f/f₂ doublent. La longueur passe de f₁ + f₂ à 2 f₁ + f₂ : elle augmente de f₁, sans doubler.",
       "difficulty": 2
     },
     {
-      "prompt": "Une lunette afocale a f₁ = 50 cm et f₂ = 5,0 cm. Où se trouve le centre du cercle oculaire ?",
+      "prompt": "Une lunette afocale a un grossissement de 10. Le centre de son cercle oculaire est à 5,5 cm de l'oculaire. Quelle est la distance focale de l'oculaire ?",
       "options": [
         {
           "id": "a",
-          "text": "Exactement en F′₂",
-          "misconceptionTag": "phys.opt.cercle-oculaire-au-foyer"
+          "text": "0,55 cm"
         },
         {
           "id": "b",
-          "text": "5 mm avant F′₂"
+          "text": "5,0 cm"
         },
         {
           "id": "c",
-          "text": "Exactement en F₂",
+          "text": "5,5 cm",
           "misconceptionTag": "phys.opt.cercle-oculaire-au-foyer"
         },
         {
           "id": "d",
-          "text": "5 mm après F′₂"
+          "text": "6,1 cm"
         }
       ],
-      "correctOption": "d",
-      "explanation": "d_c = (f₂/f₁)(f₁ + f₂) = 0,10 × 55 = 5,5 cm après l'oculaire, soit 5 mm au-delà de F′₂, situé à 5,0 cm.",
+      "correctOption": "b",
+      "explanation": "d_c = (f₂/f₁)(f₁ + f₂) = f₂(1 + 1/G) = 1,1 f₂, donc f₂ = 5,5/1,1 = 5,0 cm. Répondre 5,5 cm, c'est placer le cercle oculaire au foyer F′₂.",
       "difficulty": 2
     },
     {
