@@ -1,0 +1,135 @@
+{
+  "title": "⭐ Exercice : Calculer des énergies cinétiques et des travaux",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un disque plein homogène de masse 2,0 kg et de rayon 20 cm tourne autour de son axe à 30 rad/s. Calcule son énergie cinétique, en joules (J = ½ M R² pour ce disque).",
+      "answerKey": {
+        "value": 18,
+        "tolerance": 0.3,
+        "unit": "J"
+      },
+      "explanation": "J = ½ × 2,0 × 0,20² = 0,040 kg·m². Ec = ½ J θ'² = ½ × 0,040 × 30² = 18 J ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une force constante F⃗ = 2,0 i⃗ + 6,0 j⃗ (en N) agit sur un mobile qui se déplace en ligne droite, avec AB⃗ = 5,0 i⃗ − 1,0 j⃗ (en m). Quel est le travail de F⃗ de A à B ? (i⃗ et j⃗ unitaires perpendiculaires.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,0 J"
+        },
+        {
+          "id": "b",
+          "text": "16 J"
+        },
+        {
+          "id": "c",
+          "text": "28 J"
+        },
+        {
+          "id": "d",
+          "text": "32 J",
+          "misconceptionTag": "phys.ec.travail-cos-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le travail est le produit scalaire : W = F⃗·AB⃗ = 2,0 × 5,0 + 6,0 × (−1,0) = 4,0 J ✓. Le produit des deux normes (environ 32 J) ignore l'angle entre les vecteurs.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sac de 3,0 kg suit une glissière courbe de A à B. L'axe Oz est vertical et orienté vers le haut ; les altitudes sont z_A = 4,0 m et z_B = 1,5 m, et B est à 6,0 m de A horizontalement. Calcule le travail du poids de A à B, en joules (g = 9,8 m/s²).",
+      "answerKey": {
+        "value": 73.5,
+        "tolerance": 0.6,
+        "unit": "J"
+      },
+      "explanation": "Le travail du poids ne dépend que des altitudes : W(P⃗) = m g (z_A − z_B) = 3,0 × 9,8 × 2,5 = 73,5 J ✓. La distance horizontale et la forme de la glissière n'interviennent pas.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "On cherche la vitesse d'un solide au bout d'un trajet à l'aide du théorème de l'énergie cinétique. Range les étapes de la démarche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer le travail de chaque force entre les deux états"
+        },
+        {
+          "id": "b",
+          "text": "Préciser le référentiel, supposé galiléen"
+        },
+        {
+          "id": "c",
+          "text": "Écrire ΔEc égale à la somme des travaux, puis isoler l'inconnue"
+        },
+        {
+          "id": "d",
+          "text": "Choisir le système à étudier"
+        },
+        {
+          "id": "e",
+          "text": "Définir l'état initial et l'état final"
+        },
+        {
+          "id": "f",
+          "text": "Faire le bilan des forces qui s'exercent sur le système"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "e",
+          "f",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Système, référentiel, deux états, bilan des forces et de leurs travaux, puis théorème. Les travaux ne se calculent qu'une fois les forces recensées et les deux états fixés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une voiture de masse m et un camion de masse 9 m ont la même énergie cinétique dans le référentiel terrestre. Combien vaut le rapport v_voiture / v_camion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "9",
+          "misconceptionTag": "phys.ec.proportionnelle-a-v"
+        },
+        {
+          "id": "d",
+          "text": "81"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "½ m v_voiture² = ½ × 9 m × v_camion² donne (v_voiture / v_camion)² = 9, donc le rapport vaut 3 ✓. La masse est compensée par le carré de la vitesse, et non par la vitesse elle-même.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un disque de rayon 20 cm et de moment d'inertie 0,50 kg·m², immobile, est entraîné par une force constante de 10 N toujours tangente à son bord (frottements négligés). Quelle est sa vitesse angulaire après 5,0 tours, en rad/s ?",
+      "answerKey": {
+        "value": 15.9,
+        "tolerance": 0.2,
+        "unit": "rad/s"
+      },
+      "explanation": "La force, tangente, a un moment ℳ = F R = 2,0 N·m ; 5,0 tours font 10π rad, donc W = 20π ≈ 62,8 J. Le théorème donne ½ × 0,50 × θ'² = 62,8, soit θ' ≈ 15,9 rad/s ✓. Le poids et la réaction de l'axe ne travaillent pas.",
+      "difficulty": 2
+    }
+  ]
+}

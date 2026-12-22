@@ -1,0 +1,184 @@
+{
+  "title": "⭐⭐ Révision : Du ballon au satellite",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une capsule se détache d'un vaisseau en orbite circulaire, sans recevoir d'impulsion, moteurs éteints, loin de l'atmosphère. Comment évolue-t-elle par rapport au vaisseau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle reste à côté de lui, comme immobile par rapport à lui"
+        },
+        {
+          "id": "b",
+          "text": "Elle tombe vers la planète, car elle est plus légère",
+          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+        },
+        {
+          "id": "c",
+          "text": "Elle prend du retard, car rien ne la propulse",
+          "misconceptionTag": "phys.proj.force-de-lancer-persistante"
+        },
+        {
+          "id": "d",
+          "text": "Elle s'éloigne vers l'extérieur, car rien ne la retient",
+          "misconceptionTag": "phys.grav.orbite-attraction-compensee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La capsule a la même position et la même vitesse que le vaisseau, et la masse n'intervient pas dans a = G M/r² : elle suit la même orbite et reste à côté de lui.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une balle est lancée du point O, à 6 m du sol, avec une vitesse faisant 30° au-dessus de l'horizontale. Que peut-on dire de l'angle aigu que fait ensuite la vitesse avec l'horizontale, air négligé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il reste toujours inférieur à 30°"
+        },
+        {
+          "id": "b",
+          "text": "Il reste toujours supérieur à 30°"
+        },
+        {
+          "id": "c",
+          "text": "Il reste égal à 30°"
+        },
+        {
+          "id": "d",
+          "text": "Il peut dépasser 30° sur une partie de la trajectoire"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tan θ = |v_z|/v_x avec v_x constante. |v_z| diminue jusqu'à 0 au sommet, puis grandit et dépasse sa valeur initiale quand la balle descend sous le niveau de O : θ dépasse alors 30°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur la figure, z est compté vers le bas depuis le point de lancement pour deux tirs horizontaux, numérotés 1 et 2. Comment comparer leurs vitesses initiales ?\n<svg viewBox=\"0 0 340 200\"><title>Deux droites issues de O dans le graphe de z en fonction de x au carré ; la droite 1 a une pente plus forte que la droite 2</title><line x1=\"50\" y1=\"170\" x2=\"292\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"300,170 292,173.6 292,166.4\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"50,20 53.6,28 46.4,28\" fill=\"#0f172a\"/><text x=\"292\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x² (m²)</text><text x=\"58\" y=\"18\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">z (m)</text><text x=\"40\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><line x1=\"50\" y1=\"170\" x2=\"250\" y2=\"50\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"50\" y1=\"170\" x2=\"280\" y2=\"120\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><text x=\"258\" y=\"46\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><text x=\"292\" y=\"118\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tir 1 est le plus rapide, car sa droite monte plus vite"
+        },
+        {
+          "id": "b",
+          "text": "Le tir 2 est le plus rapide, car sa pente est plus faible"
+        },
+        {
+          "id": "c",
+          "text": "Les deux vitesses sont égales, car les droites partent de O"
+        },
+        {
+          "id": "d",
+          "text": "Elles ne se comparent pas sans connaître les masses",
+          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z = g x²/(2 v₀²) : la pente vaut g/(2 v₀²). Une pente plus faible signifie une vitesse plus grande, donc le tir 2 est le plus rapide. La masse n'intervient pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La vitesse moyenne d'Europe autour de Jupiter est 14 km/s. Ganymède, autre satellite de Jupiter en orbite circulaire, parcourt 660 km en une minute. Lequel est le plus éloigné de Jupiter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Europe, car il va plus vite",
+          "misconceptionTag": "phys.sat.vitesse-croit-avec-rayon"
+        },
+        {
+          "id": "b",
+          "text": "Ganymède, car il va moins vite"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut pas le dire sans leurs masses",
+          "misconceptionTag": "phys.sat.masse-satellite-intervient"
+        },
+        {
+          "id": "d",
+          "text": "Ils sont à la même distance, car ils tournent autour du même astre",
+          "misconceptionTag": "phys.sat.constante-kepler-universelle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "660 km en 60 s font 11 km/s. Autour du même astre, v = √(G M/r) diminue quand r augmente : Ganymède, plus lent, est le plus éloigné.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un satellite tourne à l'altitude h autour d'une planète de rayon R, où le champ au sol vaut g₀. Quelle est sa période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T = (2π/R) √((R + h)³ / g₀)"
+        },
+        {
+          "id": "b",
+          "text": "T = (2π/R) √(h³ / g₀)",
+          "misconceptionTag": "phys.grav.altitude-sans-rayon"
+        },
+        {
+          "id": "c",
+          "text": "T = 2π R √((R + h) / g₀)"
+        },
+        {
+          "id": "d",
+          "text": "T = 2π √((R + h)³ / g₀)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T = 2π √(r³/(G M)) avec G M = g₀ R² et r = R + h, d'où T = (2π/R) √((R + h)³/g₀). Le contrôle des unités élimine l'expression sans R au dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "D'un même toit, on lance deux pierres à la même vitesse v₀, l'une verticalement vers le haut, l'autre verticalement vers le bas. L'air est négligé. Comparer leurs vitesses à l'arrivée au sol.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle lancée vers le bas arrive plus vite"
+        },
+        {
+          "id": "b",
+          "text": "Celle lancée vers le haut arrive plus vite, car elle tombe de plus haut"
+        },
+        {
+          "id": "c",
+          "text": "Elles arrivent avec la même valeur de vitesse"
+        },
+        {
+          "id": "d",
+          "text": "Celle lancée vers le haut arrive plus lentement, car elle s'est arrêtée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pierre lancée vers le haut repasse au niveau du toit avec la vitesse v₀ dirigée vers le bas : à partir de là, elle fait le même mouvement que l'autre. Les vitesses d'impact sont égales, mais les durées diffèrent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La période de Io autour de Jupiter est de 42,3 h. Un autre satellite, Thébé, décrit une orbite circulaire dont le rayon est la moitié de celui d'Io. Quelle est sa période, en heures ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 15.0,
+        "unit": "h",
+        "tolerance": 0.2
+      },
+      "explanation": "T²/r³ est le même pour les deux : T_Th = 42,3 × (1/2)^(3/2) = 42,3/2,83 = 15,0 h.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Mars tourne sur elle-même en 24 h 37 min (masse 6,4·10²³ kg ; rayon 3,4·10⁶ m ; G = 6,67·10⁻¹¹ SI). À quelle altitude, en milliers de kilomètres, doit tourner un satellite « stationnaire » autour de Mars ? Arrondir à l'unité.",
+      "answerKey": {
+        "value": 17,
+        "unit": "10³ km",
+        "tolerance": 0.5
+      },
+      "explanation": "T = 88 620 s. r³ = G M T²/(4π²) donne r = 2,04·10⁷ m. L'altitude est h = r − R = 2,04·10⁷ − 0,34·10⁷ = 1,70·10⁷ m, soit 17 000 km.",
+      "difficulty": 3
+    }
+  ]
+}

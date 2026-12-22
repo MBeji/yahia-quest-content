@@ -1,0 +1,165 @@
+{
+  "title": "⭐ Exercice : Du lancer à l'orbite",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque mouvement étudié au référentiel le mieux adapté.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Mars autour du Soleil"
+        },
+        {
+          "id": "l2",
+          "text": "Un satellite météo autour de la Terre"
+        },
+        {
+          "id": "l3",
+          "text": "Europe autour de Jupiter"
+        },
+        {
+          "id": "l4",
+          "text": "Une fléchette dans une salle"
+        },
+        {
+          "id": "r1",
+          "text": "Héliocentrique"
+        },
+        {
+          "id": "r2",
+          "text": "Géocentrique"
+        },
+        {
+          "id": "r3",
+          "text": "Lié au centre de Jupiter et à des étoiles fixes"
+        },
+        {
+          "id": "r4",
+          "text": "Terrestre (lié à la salle)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le référentiel a son origine au centre de l'astre autour duquel on tourne : le Soleil pour Mars, la Terre pour le satellite, Jupiter pour Europe. Un mouvement bref dans une salle s'étudie dans le référentiel terrestre.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Du haut d'un pont, on lance un caillou verticalement vers le bas à 4,0 m/s. L'air est négligé, g = 9,8 m/s². De quelle hauteur, en mètres, est-il descendu 1,5 s après le lancer ? Arrondir au dixième.",
+      "answerKey": {
+        "value": 17.0,
+        "unit": "m",
+        "tolerance": 0.1
+      },
+      "explanation": "Le caillou a une vitesse initiale vers le bas et une accélération vers le bas : la descente vaut d = v₀ t + ½ g t² = 4,0 × 1,5 + 4,9 × 2,25 = 6,0 + 11,0 = 17,0 m.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un satellite en orbite circulaire autour d'une planète passe d'un rayon r à un rayon 4r. Que devient la valeur de sa vitesse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Multipliée par 2",
+          "misconceptionTag": "phys.sat.vitesse-croit-avec-rayon"
+        },
+        {
+          "id": "b",
+          "text": "Divisée par 2"
+        },
+        {
+          "id": "c",
+          "text": "Divisée par 4"
+        },
+        {
+          "id": "d",
+          "text": "Divisée par 16"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "v = √(G M/r) : quand r est multiplié par 4, v est multipliée par 1/√4, soit divisée par 2. Elle diminue quand l'orbite s'élargit.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une balle lancée d'un point situé à 2,0 m du sol suit la trajectoire z = −0,050 x² + 1,0 x + 2,0 (x et z en mètres), avec g = 9,8 m/s². Quelle est la valeur de sa vitesse initiale, en m/s ?",
+      "answerKey": {
+        "value": 14.0,
+        "unit": "m/s",
+        "tolerance": 0.1
+      },
+      "explanation": "tan α = 1,0 donne α = 45°, donc cos² α = 0,50. Le coefficient de x² vaut g/(2 v₀² cos² α) = g/v₀² = 0,050, soit v₀² = 9,8/0,050 = 196 et v₀ = 14,0 m/s.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range les étapes qui démontrent qu'un satellite en orbite circulaire a un mouvement uniforme.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire a⃗ = (G M/r²) N⃗"
+        },
+        {
+          "id": "b",
+          "text": "Choisir un référentiel lié à l’astre et le système : le satellite"
+        },
+        {
+          "id": "c",
+          "text": "Appliquer la deuxième loi à la seule force de gravitation"
+        },
+        {
+          "id": "d",
+          "text": "Identifier avec (dv/dt) T⃗ + (v²/r) N⃗ : dv/dt = 0"
+        },
+        {
+          "id": "e",
+          "text": "Conclure que la valeur de la vitesse est constante"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "a",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On fixe d'abord le référentiel et le système, puis la loi avec la seule force de gravitation, qui donne a⃗ sur N⃗. La comparaison avec la décomposition de Frenet montre que la composante tangentielle est nulle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une sonde décrit une orbite circulaire à 400 km d'altitude autour de Mars (masse 6,4·10²³ kg ; rayon 3,4·10⁶ m ; G = 6,67·10⁻¹¹ SI). Quelle est la valeur de sa vitesse, en km/s ? Arrondir au centième.",
+      "answerKey": {
+        "value": 3.35,
+        "unit": "km/s",
+        "tolerance": 0.03
+      },
+      "explanation": "Le rayon de l'orbite est r = 3,4·10⁶ + 4,0·10⁵ = 3,8·10⁶ m. v = √(G M/r) = √(6,67·10⁻¹¹ × 6,4·10²³ / 3,8·10⁶) = 3,35·10³ m/s, soit 3,35 km/s.",
+      "difficulty": 2
+    }
+  ]
+}
