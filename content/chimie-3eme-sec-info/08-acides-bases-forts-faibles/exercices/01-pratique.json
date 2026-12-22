@@ -1,0 +1,179 @@
+{
+  "title": "⭐ Exercice : qui est fort, qui est faible ?",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque soluté à sa catégorie.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "HNO₃"
+        },
+        {
+          "id": "l2",
+          "text": "HClO"
+        },
+        {
+          "id": "l3",
+          "text": "KOH"
+        },
+        {
+          "id": "l4",
+          "text": "CH₃NH₂"
+        },
+        {
+          "id": "r1",
+          "text": "Base faible"
+        },
+        {
+          "id": "r2",
+          "text": "Acide fort"
+        },
+        {
+          "id": "r3",
+          "text": "Base forte"
+        },
+        {
+          "id": "r4",
+          "text": "Acide faible"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "HNO₃ est un acide fort, l'acide hypochloreux HClO un acide faible, la potasse KOH une base forte et la méthylamine CH₃NH₂ une base faible.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'acide benzoïque C₆H₅CO₂H est un acide faible. Quelle équation traduit son ionisation dans l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₆H₅CO₂H + H₂O → H₃O⁺ + C₆H₅CO₂⁻",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        },
+        {
+          "id": "b",
+          "text": "C₆H₅CO₂H + H₂O ⇆ H₃O⁺ + C₆H₅CO₂⁻"
+        },
+        {
+          "id": "c",
+          "text": "C₆H₅CO₂H + H₂O ⇆ C₆H₅CO₂H₂⁺ + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "C₆H₅CO₂H ⇆ C₆H₅CO⁺ + OH⁻"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un acide cède un ion H⁺ à l'eau, qui devient H₃O⁺. L'acide benzoïque est faible : la flèche est double.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher toutes les espèces présentes dans une solution aqueuse d'acide méthanoïque HCO₂H, acide faible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "HCO₂H"
+        },
+        {
+          "id": "b",
+          "text": "HCO₂⁻"
+        },
+        {
+          "id": "c",
+          "text": "H₃O⁺"
+        },
+        {
+          "id": "d",
+          "text": "OH⁻"
+        },
+        {
+          "id": "e",
+          "text": "H⁺ libre"
+        },
+        {
+          "id": "f",
+          "text": "CO₂²⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c", "d"]
+      },
+      "explanation": "L'ionisation partielle laisse des molécules HCO₂H et forme HCO₂⁻ et H₃O⁺ ; l'eau apporte aussi des ions OH⁻. Aucun ion H⁺ ne reste libre, et l'acide ne cède qu'un seul H⁺ : pas de CO₂²⁻.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quel est le pH d'une solution d'acide bromhydrique HBr, acide fort, de concentration 10⁻⁴ mol·L⁻¹ à 25 °C ?",
+      "answerKey": {
+        "value": 4,
+        "tolerance": 0.01
+      },
+      "explanation": "HBr est totalement ionisé : [H₃O⁺] = C = 10⁻⁴ mol·L⁻¹, donc pH = 4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une solution d'un monoacide faible AH à 10⁻² mol·L⁻¹ a un pH de 4,4. Que peut-on dire des molécules AH et des ions A⁻ dissous ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il y a bien plus de molécules AH"
+        },
+        {
+          "id": "b",
+          "text": "Il y a bien plus d'ions A⁻"
+        },
+        {
+          "id": "c",
+          "text": "Il y en a à peu près autant"
+        },
+        {
+          "id": "d",
+          "text": "Il ne reste plus aucune molécule AH",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "[A⁻] = [H₃O⁺] = 10⁻⁴·⁴ est inférieure à 10⁻⁴ mol·L⁻¹, soit moins d'un centième de C : très peu de molécules AH sont ionisées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève écrit pour l'éthylamine, base faible : « C₂H₅NH₂ ⇆ C₂H₅NH⁻ + H⁺ ». Quelle écriture est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂H₅NH₂ + H₂O → C₂H₅NH₃⁺ + OH⁻",
+          "misconceptionTag": "phys.ff.faible-traite-comme-fort"
+        },
+        {
+          "id": "b",
+          "text": "C₂H₅NH₂ + H₂O ⇆ C₂H₅NH⁻ + H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "C₂H₅NH₂ ⇆ C₂H₅NH₃⁺ + OH⁻",
+          "misconceptionTag": "phys.base.eau-oubliee-ionisation"
+        },
+        {
+          "id": "d",
+          "text": "C₂H₅NH₂ + H₂O ⇆ C₂H₅NH₃⁺ + OH⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une base capte un ion H⁺ : l'éthylamine le prend à l'eau et devient C₂H₅NH₃⁺. La base est faible, donc la flèche est double.",
+      "difficulty": 2
+    }
+  ]
+}
