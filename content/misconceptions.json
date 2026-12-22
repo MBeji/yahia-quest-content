@@ -17360,6 +17360,294 @@
       "ar": "تعتبر كمية الحمض المعايَر بالصودا هي كمية الإستر المتكوّن: المعايرة تقيس الحمض المتبقّي، وكمية الإستر تساوي الحمض المستهلك"
     }
   },
+  "phys.gen.loi-generateur-signe": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ajoutes R0·I au lieu de le retrancher : en convention générateur, la tension baisse quand le générateur débite, U = E0 − R0·I",
+      "en": "You add R0·I instead of subtracting it: in generator convention the voltage drops as current is delivered, U = E0 − R0·I",
+      "ar": "تضيف R0·I بدل طرحه: في اصطلاح المولّد ينخفض التوتر عندما يعطي المولّد تيارا، U = E0 − R0·I"
+    }
+  },
+  "phys.gen.vide-court-circuit-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les deux points particuliers d'un générateur : à vide I = 0 et U = E0 ; en court-circuit U = 0 et I = I0",
+      "en": "You mix up a generator's two special points: open circuit I = 0 and U = E0; short circuit U = 0 and I = I0",
+      "ar": "تخلط بين النقطتين الخاصتين للمولّد: في الدارة المفتوحة I = 0 و U = E0، وفي الدارة القصيرة U = 0 و I = I0"
+    }
+  },
+  "phys.gen.resistance-interne-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la résistance interne du générateur : dès qu'il débite, une partie de la f.é.m. (R0·I) est perdue à l'intérieur, et la tension à ses bornes est plus petite que E0",
+      "en": "You forget the generator's internal resistance: part of the e.m.f. is lost inside it as soon as it delivers current",
+      "ar": "تنسى المقاومة الداخلية للمولّد: يضيع جزء من القوة المحرّكة الكهربائية داخله بمجرّد أن يعطي تيارا"
+    }
+  },
+  "phys.gen.association-resistances-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu composes mal les résistances : en série elles s'additionnent, en parallèle ce sont leurs inverses (les conductances) qui s'additionnent",
+      "en": "You combine resistances wrongly: in series they add, in parallel their inverses (conductances) add",
+      "ar": "تخطئ في تركيب المقاومات: على التوالي تُجمع المقاومات، وعلى التوازي تُجمع مقلوباتها (الموصليات)"
+    }
+  },
+  "phys.gen.fem-association-mal-composee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu composes mal les f.é.m. : en série elles s'additionnent ; en parallèle ce sont les courants E/r et les conductances 1/r qui s'additionnent",
+      "en": "You combine e.m.f.s wrongly: in series they add; in parallel the currents E/r and the conductances 1/r add",
+      "ar": "تخطئ في تركيب القوى المحرّكة: على التوالي تُجمع، وعلى التوازي تُجمع التيارات E/r والموصليات 1/r"
+    }
+  },
+  "phys.gen.source-eteinte-mal-remplacee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu éteins mal une source : une source de tension idéale devient un fil, une source de courant idéale un circuit ouvert",
+      "en": "You switch off a source wrongly: an ideal voltage source becomes a wire, an ideal current source an open circuit",
+      "ar": "تخطئ في إطفاء المنبع: منبع التوتر المثالي يصبح سلكا، ومنبع التيار المثالي يصبح دارة مفتوحة"
+    }
+  },
+  "phys.gen.fem-thevenin-source-recopiee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la f.é.m. d'une source du circuit pour E0 : E0 est la tension à vide entre A et B",
+      "en": "You take a circuit source's e.m.f. as E0: E0 is the open-circuit voltage between A and B",
+      "ar": "تعتبر القوة المحرّكة لمنبع في الدارة هي E0: E0 هو التوتر في الفراغ بين A و B"
+    }
+  },
+  "phys.gen.charge-comptee-dans-modele": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu laisses la charge branchée pour déterminer le modèle : on la débranche d'abord, le modèle ne décrit que le reste du circuit",
+      "en": "You leave the load connected while finding the model: disconnect it first, the model only describes the rest of the circuit",
+      "ar": "تترك الحمولة موصولة عند تحديد النموذج: افصلها أوّلا، فالنموذج يصف باقي الدارة فقط"
+    }
+  },
+  "phys.gen.ideal-suppose-sans-verifier": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu traites un générateur réel comme idéal sans vérifier : tension presque idéale si r ≪ Ru, courant presque idéal si r ≫ Ru",
+      "en": "You treat a real generator as ideal without checking: near-ideal voltage if r ≪ Ru, near-ideal current if r ≫ Ru",
+      "ar": "تعتبر المولّد الحقيقي مثاليا دون تحقّق: توتر شبه مثالي إذا r ≪ Ru، وتيار شبه مثالي إذا r ≫ Ru"
+    }
+  },
+  "phys.gen.alim-regime-mal-choisi": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu choisis mal le régime de l'alimentation stabilisée : compare la charge à U0/I0 ; la tension ne dépasse pas U0 et le courant ne dépasse pas I0",
+      "en": "You pick the wrong regime of the regulated supply: compare the load with U0/I0; voltage never exceeds U0 and current never exceeds I0",
+      "ar": "تختار خطأ نظام اشتغال المزوّد المستقرّ: قارن الحمولة بـ U0/I0؛ التوتر لا يتجاوز U0 والتيار لا يتجاوز I0"
+    }
+  },
+  "phys.gen.diviseur-mal-applique": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu partages mal entre deux résistors : en tension la part suit la résistance mesurée, en courant elle suit la résistance de l'autre branche",
+      "en": "You split wrongly between two resistors: a voltage share follows the resistance measured, a current share follows the other branch's resistance",
+      "ar": "تخطئ في التوزيع بين مقاومين: حصّة التوتر تتبع مقاومة المقاوم الذي نقيس بين طرفيه، وحصّة التيار تتبع مقاومة الفرع الآخر"
+    }
+  },
+  "phys.gen.diviseur-rapport-sans-r0": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu règles seulement le rapport du diviseur pour obtenir E0, sans vérifier R0 = R1·R2 / (R1 + R2)",
+      "en": "You only set the divider ratio to get E0, without checking R0 = R1·R2 / (R1 + R2)",
+      "ar": "تضبط نسبة المقسّم فقط للحصول على E0 دون التحقّق من R0 = R1·R2 / (R1 + R2)"
+    }
+  },
+  "phys.ao.difference-entrees-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu calcules mal ε : c'est ε = u⁺ − u⁻, le potentiel de E⁺ moins celui de E⁻, avec leurs signes",
+      "en": "You compute ε wrongly: ε = u⁺ − u⁻, the potential of E⁺ minus that of E⁻, signs included",
+      "ar": "تحسب ε خطأً: ε = u⁺ − u⁻، أي كمون E⁺ ناقص كمون E⁻ مع احترام الإشارات"
+    }
+  },
+  "phys.ao.saturation-ignoree": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la saturation : u_s reste entre −U_sat et +U_sat, et la relation linéaire ne vaut plus au-delà",
+      "en": "You forget saturation: the output stays between −U_sat and +U_sat, and the linear relation no longer holds beyond",
+      "ar": "تنسى التشبّع: يبقى u_s بين −U_sat و +U_sat، ولا تصلح العلاقة الخطية خارج ذلك"
+    }
+  },
+  "phys.ao.epsilon-nul-en-saturation": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends ε = 0 sans vérifier le régime : c'est vrai pour un A.O. idéal en régime linéaire, pas quand la sortie est saturée",
+      "en": "You take ε = 0 without checking the regime: it holds for an ideal op-amp in linear mode, not when the output is saturated",
+      "ar": "تعتبر ε = 0 دون التحقق من النظام: هذا صحيح لمضخم مثالي في النظام الخطي لا عند التشبّع"
+    }
+  },
+  "phys.ao.entrees-sortie-courants-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds le côté entrée et le côté sortie : presque rien n'entre dans E⁺ et E⁻ (rien si l'A.O. est idéal), mais S débite ou absorbe du courant",
+      "en": "You mix up input and output sides: almost nothing enters E⁺ and E⁻ (nothing if ideal), but S does supply or sink current",
+      "ar": "تخلط بين جهة الدخول وجهة الخروج: لا يكاد يدخل تيار إلى E⁺ و E⁻، أما المخرج S فيعطي تيارا أو يمتصه"
+    }
+  },
+  "phys.ao.gain-inverseur-non-inverseur-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les deux amplifications : −R2/R1 pour l'inverseur, 1 + R2/R1 pour le non inverseur",
+      "en": "You mix up the two gains: −R2/R1 for the inverting amplifier, 1 + R2/R1 for the non-inverting one",
+      "ar": "تخلط بين معاملي التضخيم: −R2/R1 للمضخم العاكس و 1 + R2/R1 للمضخم غير العاكس"
+    }
+  },
+  "phys.ao.rapport-resistances-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu inverses le rôle des résistances : vérifie laquelle est au numérateur et à quelle entrée elle est reliée",
+      "en": "You swap the roles of the resistors: check which one is in the numerator and which input it is connected to",
+      "ar": "تعكس دور المقاومين: تحقّق من المقاومة الموجودة في البسط ومن المدخل الموصول بكل مقاوم"
+    }
+  },
+  "phys.ao.signe-sortie-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de signe : un montage inverseur change le signe de ce qu'il reçoit, un montage non inverseur le conserve",
+      "en": "You get the sign wrong: an inverting circuit flips the sign of its input, a non-inverting one keeps it",
+      "ar": "تخطئ في الإشارة: التركيب العاكس يغيّر إشارة الدخول وغير العاكس يحافظ عليها"
+    }
+  },
+  "phys.ao.comparateur-regle-inversee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de cas au comparateur : u_s = +U_sat quand E⁺ est à un potentiel plus élevé que E⁻, et −U_sat sinon",
+      "en": "You pick the wrong comparator case: the output is +U_sat when E⁺ is at a higher potential than E⁻, −U_sat otherwise",
+      "ar": "تخطئ حالة المقارن: u_s = +U_sat عندما يكون كمون E⁺ أعلى من كمون E⁻ وإلا −U_sat"
+    }
+  },
+  "phys.ao.reaction-mal-reconnue": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu juges mal le bouclage : le régime linéaire demande une réaction de la sortie sur l'entrée inverseuse E⁻",
+      "en": "You misjudge the feedback: linear operation requires the output to be fed back to the inverting input E⁻",
+      "ar": "تخطئ في تحديد التغذية الراجعة: النظام الخطي يتطلب ربط المخرج بالمدخل العاكس E⁻"
+    }
+  },
+  "phys.ao.sommateur-coefficients-oublies": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu additionnes les entrées sans leur coefficient : chaque tension est multipliée par un facteur fixé par les résistances",
+      "en": "You add the inputs without their coefficients: each voltage is multiplied by a factor set by the resistors",
+      "ar": "تجمع توترات الدخول دون معاملاتها: كل توتر يُضرب في معامل تحدده المقاومات"
+    }
+  },
+  "phys.ao.suiveur-role-mal-compris": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu comprends mal le suiveur : il recopie la tension sans l'amplifier, sans demander de courant à la source",
+      "en": "You misread the voltage follower: it copies the voltage without amplifying it, drawing no current from the source",
+      "ar": "تفهم خطأً دور التابع: ينسخ التوتر دون تضخيمه ودون أخذ تيار من المنبع"
+    }
+  },
+  "phys.ao.brochage-mal-lu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu numérotes mal les broches : vu de dessus, encoche à gauche, la broche 1 est en bas à gauche et on tourne en sens inverse des aiguilles",
+      "en": "You number the pins wrongly: seen from above with the notch on the left, pin 1 is bottom left and you count anticlockwise",
+      "ar": "ترقّم الأرجل خطأً: من الأعلى والثلمة على اليسار، الرجل 1 أسفل اليسار ثم نعدّ عكس عقارب الساعة"
+    }
+  },
+  "phys.logic.et-ou-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les fonctions ET et OU : ET exige que toutes les entrées soient à 1, OU se contente d'au moins une entrée à 1",
+      "en": "You mix up AND and OR: AND needs every input at 1, OR only needs at least one input at 1",
+      "ar": "تخلط بين الدالتين ET و OU: تشترط ET أن تكون كل المداخل عند 1، بينما يكفي في OU مدخل واحد على الأقل عند 1"
+    }
+  },
+  "phys.logic.inversion-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies une inversion (ou tu en ajoutes une) : le petit rond d'un symbole et le « NON » d'un nom changent 0 en 1 et 1 en 0",
+      "en": "You drop an inversion (or add one): the small circle of a symbol and the NOT in a name turn 0 into 1 and 1 into 0",
+      "ar": "تنسى عملية النفي (أو تضيفها): الدائرة الصغيرة في الرمز وكلمة NON في الاسم تحوّل 0 إلى 1 و 1 إلى 0"
+    }
+  },
+  "phys.logic.inversion-mal-placee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu déplaces l'inversion entre les entrées et la sortie : non(e1 · e2) n'est pas (non e1) · (non e2), et non(e1 + e2) n'est pas (non e1) + (non e2)",
+      "en": "You move the inversion between inputs and output: not(e1 · e2) is not (not e1) · (not e2), and not(e1 + e2) is not (not e1) + (not e2)",
+      "ar": "تنقل النفي بين المداخل والمخرج: non(e1 · e2) ليست (non e1) · (non e2)، و non(e1 + e2) ليست (non e1) + (non e2)"
+    }
+  },
+  "phys.logic.ou-exclusif-confondu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds OU et OU exclusif : quand les deux entrées valent 1, le OU donne 1 et le OU exclusif donne 0",
+      "en": "You mix up OR and exclusive OR: when both inputs are 1, OR gives 1 while exclusive OR gives 0",
+      "ar": "تخلط بين OU و OU الحصري: عندما يكون المدخلان عند 1 تعطي OU القيمة 1 ويعطي OU الحصري القيمة 0"
+    }
+  },
+  "phys.logic.niveau-tension-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds le niveau logique (0 ou 1) avec la tension en volts : on obtient le niveau en comparant la tension à la tension de basculement",
+      "en": "You mix up the logic level (0 or 1) with the voltage in volts: the level comes from comparing the voltage with the switching voltage",
+      "ar": "تخلط بين المستوى المنطقي (0 أو 1) والتوتر بالفولط: نحصل على المستوى بمقارنة التوتر بتوتر الانقلاب"
+    }
+  },
+  "phys.logic.sortie-suit-la-tension": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu fais varier la sortie d'une porte comme un signal analogique : elle ne prend que 0 V ou la tension d'alimentation, selon le côté du seuil où se trouve l'entrée",
+      "en": "You make a gate output vary like an analog signal: it only takes 0 V or the supply voltage, depending on which side of the threshold the input is",
+      "ar": "تجعل مخرج البوابة يتغيّر كإشارة تماثلية: لا يأخذ إلا 0 V أو توتر التغذية حسب موضع المدخل من العتبة"
+    }
+  },
+  "phys.logic.entree-fixe-mal-exploitee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes sur l'effet d'une entrée maintenue fixe : un 0 impose la sortie d'une ET ou NON-ET, un 1 celle d'une OU ou NON-OU ; sinon la sortie dépend de l'autre entrée",
+      "en": "You misjudge the effect of an input held fixed: a 0 forces the output of an AND or NAND, a 1 that of an OR or NOR; otherwise the output depends on the other input",
+      "ar": "تخطئ في أثر مدخل ثابت: القيمة 0 تفرض مخرج ET أو NON-ET والقيمة 1 تفرض مخرج OU أو NON-OU، وإلا فإن المخرج يتبع المدخل الآخر"
+    }
+  },
+  "phys.logic.logigramme-mal-suivi": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu sautes une porte du logigramme ou tu relies une entrée au mauvais signal : suis chaque fil et calcule les sorties intermédiaires une par une",
+      "en": "You skip a gate of the logic diagram or connect an input to the wrong signal: follow each wire and compute the intermediate outputs one by one",
+      "ar": "تتجاوز بوابة في المخطط المنطقي أو تربط مدخلا بالإشارة الخطأ: تتبّع كل سلك واحسب المخارج الوسيطة واحدا واحدا"
+    }
+  },
+  "phys.logic.broches-mal-comptees": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu lis mal les broches d'un circuit intégré : deux servent à l'alimentation, et chaque porte prend une broche par entrée plus une pour sa sortie",
+      "en": "You misread the pins of an integrated circuit: two are used for the supply, and each gate takes one pin per input plus one for its output",
+      "ar": "تخطئ في قراءة أرجل الدارة المندمجة: رجلان للتغذية، وكل بوابة تأخذ رجلا لكل مدخل ورجلا لمخرجها"
+    }
+  },
+  "phys.logic.led-allumee-sans-regarder-branchement": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu allumes la LED dès que la sortie est à 1 sans regarder son branchement : reliée entre +E et la sortie, elle ne s'allume que lorsque la sortie est à 0",
+      "en": "You light the LED whenever the output is 1 without checking the wiring: connected between +E and the output, it lights only when the output is 0",
+      "ar": "تعتبر أن الصمام الضوئي (LED) يضيء كلما كان المخرج عند 1 دون النظر إلى ربطه: إذا رُبط بين +E والمخرج فلا يضيء إلا عندما يكون المخرج عند 0"
+    }
+  },
+  "phys.logic.familles-ttl-cmos-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les familles TTL et CMOS : la TTL (série 74) s'alimente en 5 V, la CMOS (série 4000) de 3 V à 18 V",
+      "en": "You mix up the TTL and CMOS families: TTL (74 series) is supplied with 5 V, CMOS (4000 series) with 3 V to 18 V",
+      "ar": "تخلط بين عائلتي TTL و CMOS: تتغذى TTL (السلسلة 74) بتوتر 5 V، وتتغذى CMOS (السلسلة 4000) بتوتر من 3 V إلى 18 V"
+    }
+  },
+  "phys.logic.ou-exclusif-cascade-mal-generalise": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu appliques telle quelle la règle à deux entrées (« une seule à 1 » ou « entrées différentes ») à deux OU exclusifs en cascade : calcule étage par étage",
+      "en": "You apply the two-input rule (\"only one at 1\" or \"different inputs\") unchanged to two cascaded exclusive ORs: compute stage by stage",
+      "ar": "تطبّق قاعدة المدخلين كما هي («مدخل واحد فقط عند 1» أو «مدخلان مختلفان») على بوابتي OU حصري متتاليتين: احسب مرحلة بمرحلة"
+    }
+  },
   "phys.gaz.pression-relative-prise-pour-absolue": {
     "subject": "phys",
     "labels": {
