@@ -1,0 +1,131 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des vecteurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une charge q_A = +1,0 nC est en A, une charge q_B = −4,0 nC en B, avec AB = 30 cm. Où le champ résultant est-il nul, sur la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 10 cm de A, entre A et B"
+        },
+        {
+          "id": "b",
+          "text": "À 10 cm de A, à l’extérieur du segment, du côté de A",
+          "misconceptionTag": "phys.elec.coulomb-distance-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "À 30 cm de B, à l’extérieur du segment, du côté de B"
+        },
+        {
+          "id": "d",
+          "text": "À 30 cm de A, à l’extérieur du segment, du côté de A"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Entre A et B les deux champs ont le même sens : ils ne peuvent pas se compenser. À l’extérieur ils sont opposés, et le point doit être plus près de la plus petite charge : 1/x² = 4/(x + 30)², donc x + 30 = 2x et x = 30 cm ✓. Avec une loi en 1/d, on trouverait à tort 10 cm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une charge q_A = +3,0 nC est en A et une charge q_B inconnue est en B, avec AB = 36 cm. Le champ résultant est nul au point M du segment [AB] tel que AM = 12 cm. Calculer q_B, en nanocoulombs.",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.1,
+        "unit": "nC"
+      },
+      "explanation": "Un champ nul entre A et B impose une charge q_B positive, et K·q_A/AM² = K·q_B/BM². Avec BM = 24 cm : q_B = 3,0 × (24/12)² = 12 nC.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les plaques d’une cuve, distantes de 12 cm, sont reliées à un générateur de 6,0 V. On les rapproche à 9,0 cm et on remplace le générateur par un autre de 9,0 V. Qu’indique alors le voltmètre entre deux sondes distantes de 3,0 cm sur une même ligne de champ, loin des bords ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5 V"
+        },
+        {
+          "id": "b",
+          "text": "2,0 V"
+        },
+        {
+          "id": "c",
+          "text": "2,3 V"
+        },
+        {
+          "id": "d",
+          "text": "3,0 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "E = U/d = 9,0/0,090 = 100 V·m⁻¹, puis U(AB) = 100 × 0,030 = 3,0 V. 1,5 V garde l’ancien champ (6,0/0,12 = 50 V·m⁻¹) ; 2,0 V oublie le changement de générateur ; 2,3 V oublie le rapprochement des plaques.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre charges de même valeur absolue occupent les sommets d’un carré (figure). Chacune crée au centre O un champ de valeur E₀.\n<svg viewBox=\"0 0 300 230\"><title>Carré avec des charges positives aux deux sommets du haut A et B, négatives aux deux sommets du bas C et D, et le centre O</title><rect x=\"80\" y=\"40\" width=\"140\" height=\"140\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"40\" x2=\"220\" y2=\"180\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"220\" y1=\"40\" x2=\"80\" y2=\"180\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><circle cx=\"80\" cy=\"40\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"80\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"220\" cy=\"40\" r=\"9\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"220\" y=\"44.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">+</text><circle cx=\"220\" cy=\"180\" r=\"9\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"220\" y=\"184.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><circle cx=\"80\" cy=\"180\" r=\"9\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"80\" y=\"184.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−</text><circle cx=\"150\" cy=\"110\" r=\"3\" fill=\"#0f172a\"/><text x=\"150\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"62\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"238\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"238\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><text x=\"62\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"150\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">même valeur absolue q aux quatre sommets</text></svg>\nQuel est le champ résultant en O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dirigé vers le bas, de valeur 4·E₀",
+          "misconceptionTag": "phys.elec.champs-additionnes-en-valeurs"
+        },
+        {
+          "id": "b",
+          "text": "Dirigé vers le bas, de valeur 2√2·E₀"
+        },
+        {
+          "id": "c",
+          "text": "Dirigé vers le haut, de valeur 2√2·E₀",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Le champ résultant en O est nul"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les champs de A et de C ont le même sens (vers C) : 2E₀. Ceux de B et D vont vers D : 2E₀. Ces deux vecteurs sont perpendiculaires et symétriques par rapport à la verticale : E = √((2E₀)² + (2E₀)²) = 2√2·E₀, vers le bas. La charge totale nulle n’annule pas le champ.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule de longueur ℓ porte en A une boule de masse 0,50 g et de charge q_A = +50 nC. Une boule chargée B est fixée à l’emplacement qu’occupait A au repos. À l’équilibre, le fil fait 60° avec la verticale (figure).\n<svg viewBox=\"0 0 320 200\"><title>Pendule dont la boule A est écartée de 60° de la verticale par une boule B fixée à la position qu’occupait A au repos</title><line x1=\"130\" y1=\"25\" x2=\"190\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"155\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"25\" x2=\"272.6\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M160 61 A36 36 0 0 0 191.2 43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"186\" y=\"78\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60°</text><circle cx=\"160\" cy=\"155\" r=\"9\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"272.6\" cy=\"90\" r=\"9\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"160\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B (fixe)</text><text x=\"294.6\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"160\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><text x=\"225\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">ℓ</text></svg>\nCalculer la valeur du champ créé par B à l’endroit où se trouve A, en kV·m⁻¹. (‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "answerKey": {
+        "value": 98,
+        "tolerance": 1,
+        "unit": "kV·m⁻¹"
+      },
+      "explanation": "OA = OB = ℓ et l’angle en O vaut 60° : le triangle OAB est équilatéral. La force électrique est portée par (BA) et la tension par (AO) : le triangle formé par P⃗, F⃗ et T⃗ est lui aussi équilatéral, donc F = P = 4,9·10⁻³ N. Le champ vaut E = F/q_A = 4,9·10⁻³/50·10⁻⁹ = 9,8·10⁴ V·m⁻¹ = 98 kV·m⁻¹. La relation tan α = F/P ne convient pas ici, car F⃗ n’est pas horizontale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un pendule chargé entre deux plaques verticales fait un angle de 37° avec la verticale (tan 37° ≈ 0,75). On multiplie la tension par 4 et la distance entre les plaques par 2. Quel est le nouvel angle, environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21°"
+        },
+        {
+          "id": "b",
+          "text": "56°"
+        },
+        {
+          "id": "c",
+          "text": "72°"
+        },
+        {
+          "id": "d",
+          "text": "74°"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E = U/d est multiplié par 4/2 = 2, donc F = |q|·E double et tan α passe de 0,75 à 1,5 : α ≈ 56°. C’est la tangente qui double, pas l’angle (74°) ; 72° oublie la distance et 21° inverse le facteur sur E.",
+      "difficulty": 3
+    }
+  ]
+}
