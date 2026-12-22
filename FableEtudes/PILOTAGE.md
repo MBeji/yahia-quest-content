@@ -179,7 +179,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-3eme-sec-sciences-exp`) | ✅ validée R-7 | 14/14 | — pas d'examen national | — |
-| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 12/12 (01–09 publiés le 2026-12-22 ; 10–12 non publiés) | — pas d'examen national | publier 10–12 |
+| chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 (publiés le 2026-12-22) | — pas d'examen national | — |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ⏳ 9/15 (ch.01-09) | — pas d'examen national | écrire les ch.10-15 (campagne en cours) ; réponses imprimées fausses listées au §6 de la fiche |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | 🟡 7/12 | — pas d'examen national | écrire les ch. 08-12 ; réponses imprimées fausses listées au §6 de la fiche |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | 🟡 6/13 (ch.01–06, non publiés) | — pas d'examen national | publier 01–06 ; écrire les ch.07–13 (campagne en cours) ; p.277 du manuel = doublon de p.276 |
