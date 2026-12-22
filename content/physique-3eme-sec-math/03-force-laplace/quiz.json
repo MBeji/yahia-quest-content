@@ -1,0 +1,192 @@
+{
+  "title": "Test de compréhension ⭐ : Force de Laplace",
+  "questions": [
+    {
+      "prompt": "Un conducteur parcouru par un courant est placé dans un champ magnétique uniforme non nul. Pour quelle valeur de l'angle α entre le sens du courant et B⃗ la force de Laplace est-elle nulle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = 45°"
+        },
+        {
+          "id": "b",
+          "text": "α = 90°",
+          "misconceptionTag": "phys.mag.angle-parallele-force-maximale"
+        },
+        {
+          "id": "c",
+          "text": "α = 135°"
+        },
+        {
+          "id": "d",
+          "text": "α = 180°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "‖F⃗‖ = I·ℓ·‖B⃗‖·sin α et sin 180° = 0 : un courant de sens opposé à B⃗ reste parallèle au champ, il n'y a pas de force. À 90°, la force est au contraire maximale.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le champ uniforme qui agit sur un fil rectiligne AD règne sur 6,0 cm de sa longueur. La force de Laplace est appliquée à 14 cm de A. Entre quelles distances de A le champ règne-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 8 cm à 14 cm",
+          "misconceptionTag": "phys.mag.point-application-mal-place"
+        },
+        {
+          "id": "b",
+          "text": "De 11 cm à 17 cm"
+        },
+        {
+          "id": "c",
+          "text": "De 14 cm à 20 cm",
+          "misconceptionTag": "phys.mag.point-application-mal-place"
+        },
+        {
+          "id": "d",
+          "text": "De 8 cm à 20 cm"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La force s'applique au milieu de la portion : elle s'étend de 14 − 3 = 11 cm à 14 + 3 = 17 cm. Placer 14 cm au début ou à la fin de la zone met le point d'application à une extrémité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La figure montre en coupe un fil perpendiculaire à la page : le courant entre dans la page et B⃗ est dirigé vers le haut. Vers où la force de Laplace est-elle dirigée ?\n<svg viewBox=\"0 0 240 150\"><title>Coupe d un fil perpendiculaire à la page : courant entrant, champ dirigé vers le haut</title><circle cx=\"120\" cy=\"110\" r=\"11\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"112.3\" y1=\"102.3\" x2=\"127.7\" y2=\"117.7\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"112.3\" y1=\"117.7\" x2=\"127.7\" y2=\"102.3\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"95\" x2=\"120\" y2=\"25\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"120,25 115.7,34 124.3,34\" fill=\"#0f6e56\"/><text x=\"134\" y=\"45\" text-anchor=\"start\" fill=\"#0f6e56\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"98\" y=\"115\" text-anchor=\"end\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">I</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le bas",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "b",
+          "text": "Vers le haut",
+          "misconceptionTag": "phys.mag.force-parallele-au-fil-ou-champ"
+        },
+        {
+          "id": "c",
+          "text": "Vers la gauche",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Vers la droite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Main droite : pouce enfoncé dans la page, index vers le haut, le majeur pointe vers la droite. Vers la gauche revient à permuter index et majeur ; la force n'est jamais portée par B⃗.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une portion de fil de 1,5 cm, parcourue par un courant de 4,0 A, est perpendiculaire à un champ uniforme de 0,35 T. Calcule la valeur de la force de Laplace, en millinewtons.",
+      "answerKey": {
+        "value": 21,
+        "tolerance": 0.5,
+        "unit": "mN"
+      },
+      "explanation": "‖F⃗‖ = I·ℓ·‖B⃗‖ = 4,0 × 0,015 × 0,35 = 0,021 N = 21 mN, avec sin α = 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un conducteur placé dans un champ, on inverse le courant, on double ‖B⃗‖ et on divise par deux la longueur dans le champ, l'angle α restant le même. Que devient la force de Laplace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sens opposé, même valeur"
+        },
+        {
+          "id": "b",
+          "text": "Même sens, même valeur"
+        },
+        {
+          "id": "c",
+          "text": "Même sens, valeur double"
+        },
+        {
+          "id": "d",
+          "text": "Sens opposé, valeur double"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La valeur est multipliée par 2 × ½ = 1 : elle ne change pas. Une seule inversion (le courant) retourne la force. Doubler la valeur oublie que la longueur est divisée par deux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une barre sur rails horizontaux est tirée d'un côté par la force de Laplace, de l'autre, en sens opposé, par un fil portant la masse M. Elle est sur le point de partir vers la poulie. Quel est le sens du frottement f⃗, et quelle relation écrit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers la poulie, et M·g = F − f_max"
+        },
+        {
+          "id": "b",
+          "text": "Vers la poulie, et M·g = F + f_max"
+        },
+        {
+          "id": "c",
+          "text": "Opposé à la poulie, et M·g = F − f_max"
+        },
+        {
+          "id": "d",
+          "text": "Opposé à la poulie, et M·g = F + f_max"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le frottement s'oppose au mouvement naissant : la barre va vers la poulie, donc f⃗ est opposé à la poulie, du même côté que F⃗. D'où M·g = F + f_max.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tige est suspendue à deux fils souples dans un champ vertical : la force de Laplace F⃗ est horizontale, P⃗ est le poids et les fils font l'angle θ avec la verticale. Quelle relation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "tan θ = F/P"
+        },
+        {
+          "id": "b",
+          "text": "sin θ = F/P"
+        },
+        {
+          "id": "c",
+          "text": "tan θ = P/F"
+        },
+        {
+          "id": "d",
+          "text": "tan θ = F/(2P)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2T·sin θ = F et 2T·cos θ = P : en divisant, tan θ = F/P. Le facteur 2 des deux fils se simplifie ; sin θ = F/P prendrait 2T égale au poids.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La figure montre, vu selon l'axe, un côté d'une boucle de moteur à courant continu, à droite de l'axe : le courant y entre dans la page, B⃗ étant dirigé vers la gauche. Un demi-tour plus tard, ce côté est à gauche. Qu'y observe-t-on ?\n<svg viewBox=\"0 0 260 150\"><title>Côté d une boucle de moteur à droite de l axe, courant entrant, champ dirigé vers la gauche</title><line x1=\"245\" y1=\"30\" x2=\"175\" y2=\"30\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><polygon points=\"175,30 184,34.3 184,25.7\" fill=\"#0f6e56\"/><text x=\"210\" y=\"20\" text-anchor=\"middle\" fill=\"#0f6e56\" font-size=\"14\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><line x1=\"110\" y1=\"75\" x2=\"190\" y2=\"75\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"110\" cy=\"75\" r=\"4\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"110\" y=\"98\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">axe</text><circle cx=\"190\" cy=\"75\" r=\"10\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"183\" y1=\"68\" x2=\"197\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"183\" y1=\"82\" x2=\"197\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"212\" y=\"80\" text-anchor=\"start\" fill=\"#0f172a\" font-size=\"12\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">côté</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Courant entrant, force vers le haut",
+          "misconceptionTag": "phys.mag.moteur-courant-garde-son-sens"
+        },
+        {
+          "id": "b",
+          "text": "Courant entrant, force vers le bas"
+        },
+        {
+          "id": "c",
+          "text": "Courant sortant, force vers le haut",
+          "misconceptionTag": "phys.mag.doigts-index-majeur-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Courant sortant, force vers le bas"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le collecteur a inversé le courant : il sort maintenant de la page. Pouce vers toi, index vers la gauche : la force est vers le bas, et la rotation garde son sens. Un courant resté entrant donnerait une force vers le haut, qui freinerait la boucle.",
+      "difficulty": 2
+    }
+  ]
+}

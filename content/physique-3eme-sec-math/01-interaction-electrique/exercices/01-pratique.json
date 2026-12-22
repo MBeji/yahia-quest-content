@@ -1,0 +1,169 @@
+{
+  "title": "⭐ Exercice : Signes, forces et champs",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Trois petites boules chargées : X repousse Y, et Y attire Z. On sait que X est négative. Quels sont les signes de Y et de Z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y positive et Z négative",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "b",
+          "text": "Y négative et Z positive"
+        },
+        {
+          "id": "c",
+          "text": "Y négative et Z négative",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        },
+        {
+          "id": "d",
+          "text": "Y positive et Z positive",
+          "misconceptionTag": "phys.elec.attraction-repulsion-inversees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X repousse Y : même signe, donc Y est négative. Y attire Z : signes contraires, donc Z est positive ✓. Les autres réponses inversent au moins une des deux règles.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque situation à la propriété du vecteur qui la décrit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Force sur une charge positive placée dans E⃗"
+        },
+        {
+          "id": "l2",
+          "text": "Force sur une charge négative placée dans E⃗"
+        },
+        {
+          "id": "l3",
+          "text": "Champ créé par une charge ponctuelle positive"
+        },
+        {
+          "id": "l4",
+          "text": "Champ créé par une charge ponctuelle négative"
+        },
+        {
+          "id": "r1",
+          "text": "Vecteur de même sens que E⃗"
+        },
+        {
+          "id": "r2",
+          "text": "Vecteur de sens contraire à E⃗"
+        },
+        {
+          "id": "r3",
+          "text": "Vecteur centrifuge"
+        },
+        {
+          "id": "r4",
+          "text": "Vecteur centripète"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Dans F⃗ = q·E⃗, le signe de q fixe le sens de la force par rapport au champ. Dans E⃗ = K·(Q/OM²)·u⃗, avec u⃗ de O vers M, le signe de Q fixe le champ : il s'éloigne d'une charge positive et va vers une charge négative ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux objets ponctuels de charges +3,0 µC et −5,0 µC, placés dans l'air, s'attirent avec une force de 13,5 N. Quelle distance les sépare, en centimètres ? (K = 9·10⁹ N·m²·C⁻²)",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0.2,
+        "unit": "cm"
+      },
+      "explanation": "De F = K·|q(A)|·|q(B)| / d², on tire d² = 9·10⁹ × 3,0·10⁻⁶ × 5,0·10⁻⁶ / 13,5 = 1,0·10⁻² m², donc d = 0,10 m, soit 10 cm ✓. Il ne faut pas oublier la racine carrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En un point, E⃗ = 3,0·10³·x⃗ − 4,0·10³·y⃗ (en N·C⁻¹). Quelle force subit une charge q = −2,0 µC placée en ce point (en N) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F⃗ = +6,0·10⁻³·x⃗ − 8,0·10⁻³·y⃗",
+          "misconceptionTag": "phys.elec.force-sens-champ-charge-negative"
+        },
+        {
+          "id": "b",
+          "text": "F⃗ = −6,0·10⁻³·x⃗ − 8,0·10⁻³·y⃗"
+        },
+        {
+          "id": "c",
+          "text": "F⃗ = −6,0·10⁻³·x⃗ + 8,0·10⁻³·y⃗"
+        },
+        {
+          "id": "d",
+          "text": "F⃗ = +6,0·10⁻³·x⃗ + 8,0·10⁻³·y⃗"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F⃗ = q·E⃗ : on multiplie chaque composante par q = −2,0·10⁻⁶ C, ce qui change les deux signes : F⃗ = −6,0·10⁻³·x⃗ + 8,0·10⁻³·y⃗ ✓. Garder les signes de E⃗ revient à traiter q comme positive ; ne changer qu'un seul signe fait tourner le vecteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les lignes de champ de deux charges placées en A et B sont tracées sans flèches. En P, on a représenté le vecteur E⃗. Quels sont les signes des charges ?\n<svg viewBox=\"0 0 300 200\"><title>Lignes de champ non orientées de deux charges placées en A et B ; en un point P, le vecteur champ E est dirigé du côté de A</title><path d=\"M198 110 L189 110 L180 110 L171 110 L162 110 L153 110 L144 110 L135 110 L126 110 L117 110 L108 110 L102 110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M201.5 118.5 L195 124.7 L188.2 130.6 L181.1 136.1 L173.4 140.8 L165.1 144.3 L156.4 146.4 L147.4 146.8 L138.5 145.4 L130.1 142.4 L122.1 138.2 L114.8 133 L107.8 127.3 L101.2 121.2 L99.1 119.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M201.5 101.5 L195 95.3 L188.2 89.4 L181.1 83.9 L173.4 79.2 L165.1 75.7 L156.4 73.6 L147.4 73.2 L138.5 74.6 L130.1 77.6 L122.1 81.8 L114.8 87 L107.8 92.7 L101.2 98.8 L99.1 100.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M210 122 L209.8 131 L209.3 140 L208.3 148.9 L206.7 157.8 L204.4 166.5 L201.4 175 L197.6 183.1 L192.8 190.7 L191 193.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M210 98 L209.8 89 L209.3 80 L208.3 71.1 L206.7 62.2 L204.4 53.5 L201.4 45 L197.6 36.9 L192.8 29.3 L187.1 22.3 L180.5 16.2 L173 11.3 L164.7 7.7 L158.9 6.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M218.5 118.5 L224.8 124.9 L230.9 131.5 L237 138.2 L242.8 145 L248.5 152 L254 159.1 L259.3 166.4 L264.4 173.8 L269.2 181.4 L273.8 189.1 L275.3 191.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M218.5 101.5 L224.8 95.1 L230.9 88.5 L237 81.8 L242.8 75 L248.5 68 L254 60.9 L259.3 53.6 L264.4 46.2 L269.2 38.6 L273.8 30.9 L278.2 23 L282.4 15 L286.3 6.9 L286.3 6.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M80.8 117.7 L74 123.6 L67.2 129.5 L60.6 135.6 L54.1 141.9 L47.8 148.2 L41.6 154.8 L35.5 161.4 L29.6 168.2 L23.9 175.2 L18.4 182.3 L13.1 189.6 L11.3 192\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M80.8 102.3 L74 96.4 L67.2 90.5 L60.6 84.4 L54.1 78.1 L47.8 71.8 L41.6 65.2 L35.5 58.6 L29.6 51.8 L23.9 44.8 L18.4 37.7 L13.1 30.4 L7.9 23.1 L6.2 20.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M90 122 L90.2 131 L90.7 140 L91.7 148.9 L93.3 157.8 L95.6 166.5 L98.6 175 L102.4 183.1 L107.2 190.7 L109 193.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M90 98 L90.2 89 L90.7 80 L91.7 71.1 L93.3 62.2 L95.6 53.5 L98.6 45 L102.4 36.9 L107.2 29.3 L112.9 22.3 L119.5 16.2 L127 11.3 L135.3 7.7 L141.1 6.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"150.4\" y1=\"73.1\" x2=\"107.4\" y2=\"72.7\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><polygon points=\"100.4,72.6 109.5,68.7 109.4,76.8\" fill=\"#0f6e56\"/><circle cx=\"150.4\" cy=\"73.1\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"154.4\" y=\"65.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><text x=\"112\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><circle cx=\"90\" cy=\"110\" r=\"10\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"90\" y=\"114.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">?</text><circle cx=\"210\" cy=\"110\" r=\"10\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"210\" y=\"114.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">?</text><text x=\"90\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"210\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "A positive et B négative",
+          "misconceptionTag": "phys.elec.centrifuge-centripete-inverses"
+        },
+        {
+          "id": "b",
+          "text": "A positive et B positive"
+        },
+        {
+          "id": "c",
+          "text": "A négative et B négative"
+        },
+        {
+          "id": "d",
+          "text": "A négative et B positive"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Des lignes relient les deux charges : elles sont de signes contraires. Une ligne s'oriente comme E⃗ : en P, E⃗ va du côté de B vers le côté de A. La ligne part donc de B, positive, et aboutit en A, négative ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille de 2,0 mg, de charge −4,0 nC, reste immobile sans support dans un champ uniforme vertical. Quelle est la valeur de ce champ, en N·C⁻¹ ? (g = 9,8 N·kg⁻¹)",
+      "answerKey": {
+        "value": 4900,
+        "tolerance": 50,
+        "unit": "N·C⁻¹"
+      },
+      "explanation": "La force électrique équilibre le poids : |q|·E = m·g, avec m = 2,0·10⁻⁶ kg. E = 2,0·10⁻⁶ × 9,8 / 4,0·10⁻⁹ = 4,9·10³ N·C⁻¹, soit 4900 N·C⁻¹ ✓. La charge est négative : E⃗ est donc dirigé vers le bas pour que la force pointe vers le haut.",
+      "difficulty": 2
+    }
+  ]
+}
