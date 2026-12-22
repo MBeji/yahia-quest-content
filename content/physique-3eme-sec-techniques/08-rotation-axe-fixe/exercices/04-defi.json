@@ -25,7 +25,7 @@
         "tolerance": 0.005,
         "unit": "kg"
       },
-      "explanation": "J = J₀ + 2 m d², donc la pente de J(d²) vaut 2m. Pente = (21 − 9,0)×10⁻³/(0,040 − 0,010) = 0,40 kg, soit m = 0,20 kg. Le piège est de prendre la pente pour la masse d'une seule masselotte.",
+      "explanation": "J = J₀ + 2 m d², donc la pente de J(d²) vaut 2m. Pente = (21 − 9,0)×10⁻³/(0,040 − 0,010) = 0,40 kg, soit m = 0,20 kg (0,2 kg). Le piège est de prendre la pente pour la masse d'une seule masselotte.",
       "difficulty": 3
     },
     {
@@ -52,13 +52,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Sur un plateau horizontal partant du repos avec θ'' = 2,0 rad/s², un petit objet est posé à 20 cm de l'axe. La force d'adhérence exercée par le plateau ne peut pas dépasser 0,40 fois son poids (g = 9,8 m/s²). À quelle date, en secondes, l'objet commence-t-il à glisser ? Arrondis au centième.",
+      "prompt": "Sur un plateau horizontal partant du repos avec θ'' = 8,0 rad/s², un petit objet est posé à 30 cm de l'axe. La force d'adhérence exercée par le plateau ne peut pas dépasser 0,40 fois le poids de l'objet (g = 9,8 m/s²). À quelle date, en secondes, l'objet commence-t-il à glisser ? Arrondis au centième.",
       "answerKey": {
-        "value": 2.21,
+        "value": 0.4,
         "tolerance": 0.005,
         "unit": "s"
       },
-      "explanation": "Sans glissement, l'adhérence est la seule force horizontale : m a ≤ 0,40 m g, donc a ≤ 3,92 m/s². a_t = R θ'' = 0,40 m/s², a_N = R θ'². À la limite : a_N = √(3,92² − 0,40²) = 3,90 m/s², θ' = √(3,90/0,20) = 4,42 rad/s et t = θ'/θ'' = 2,21 s. Le piège est de poser a_N = 3,92 en oubliant a_t, qui a ici un effet faible mais réel.",
+      "explanation": "Avant de glisser, l'adhérence est la seule force horizontale : m a ≤ 0,40 m g, donc a ≤ 3,92 m/s². a_t = R θ'' = 2,4 m/s² et, à la limite, a_N = √(3,92² − 2,4²) = 3,10 m/s². Alors θ' = √(3,10/0,30) = 3,21 rad/s et t = θ'/θ'' = 0,40 s (0,4 s). Le piège est de poser a_N = 3,92 en oubliant a_t, ce qui donne 0,45 s.",
       "difficulty": 3
     },
     {

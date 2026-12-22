@@ -64,29 +64,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un solide de 0,20 kg, suspendu à un fil enroulé sur une poulie de rayon 4,0 cm, part du repos et descend de 1,5 m en 1,5 s avec une accélération constante (g = 9,8 m/s²). Que vaut le moment d'inertie de la poulie, en 10⁻³ kg·m² ? Frottements négligés.",
+      "prompt": "Une poulie (rayon 10 cm, J = 4,0×10⁻³ kg·m²), sans frottement, porte un fil. Essai A : on tire le fil avec une force constante de 3,92 N. Essai B : on y suspend une masse de 0,40 kg, dont le poids vaut aussi 3,92 N (g = 9,8 m/s²). Que vaut le rapport θ''(B) / θ''(A) ?",
       "options": [
         {
           "id": "a",
-          "text": "2,0"
+          "text": "¼"
         },
         {
           "id": "b",
-          "text": "2,4",
-          "misconceptionTag": "phys.rot.tension-egale-poids"
+          "text": "½"
         },
         {
           "id": "c",
-          "text": "4,4",
-          "misconceptionTag": "phys.rot.demi-oublie"
+          "text": "1",
+          "misconceptionTag": "phys.rot.tension-egale-poids"
         },
         {
           "id": "d",
-          "text": "51"
+          "text": "2"
         }
       ],
-      "correctOption": "a",
-      "explanation": "a = 2h/t² = 1,33 m/s², T = m(g − a) = 1,69 N et θ'' = a/r = 33,3 rad/s². J = T r/θ'' ≈ 2,0×10⁻³ kg·m². Avec T = m g on trouve 2,4 ; avec a = h/t², 4,4 ; en divisant par a au lieu de θ'', 51.",
+      "correctOption": "b",
+      "explanation": "A : θ'' = F r/J = 0,392/0,0040 = 98 rad/s². B : la masse accélère, donc T < m g ; m g r = (J + m r²) θ'' donne θ'' = 0,392/0,0080 = 49 rad/s². Le rapport vaut ½. Trouver 1 revient à écrire T = m g dans l'essai B.",
       "difficulty": 3
     },
     {
