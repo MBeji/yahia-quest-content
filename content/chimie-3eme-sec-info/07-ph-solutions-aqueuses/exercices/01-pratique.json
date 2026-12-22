@@ -1,0 +1,133 @@
+{
+  "title": "⭐ Exercice : premiers relevés de pH",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un jus de tomate a [H₃O⁺] = 5 × 10⁻⁵ mol·L⁻¹. Quel est son pH ? Donnée : 10^(0,7) = 5.",
+      "answerKey": {
+        "value": 4.3,
+        "tolerance": 0.05
+      },
+      "explanation": "5 × 10⁻⁵ = 10⁰·⁷ × 10⁻⁵ = 10⁻⁴·³. Comme [H₃O⁺] = 10⁻ᵖᴴ, le pH vaut 4,3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un élève teste deux liquides au papier pH : (1) il pose un papier neuf dans un verre de montre propre ; (2) avec la baguette qui vient de toucher le premier liquide, non rincée, il prend une goutte du second ; (3) il la dépose sur le papier ; (4) il compare la teinte à la gamme. Quelle étape est fautive ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 3"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La baguette apporte encore du premier liquide : la goutte est un mélange et la teinte est faussée. Il faut rincer et essuyer la baguette entre deux solutions. C'est donc l'étape 2 qui est fautive.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans de l'acide chlorhydrique de pH 4, quels sont les deux ions les plus abondants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₃O⁺ et OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "Cl⁻ et OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "H⁺ et Cl⁻",
+          "misconceptionTag": "phys.acba.proton-libre"
+        },
+        {
+          "id": "d",
+          "text": "H₃O⁺ et Cl⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "HCl + H₂O → H₃O⁺ + Cl⁻ : ces deux ions viennent de l'acide. Les ions OH⁻, issus de l'eau, sont très minoritaires, et H⁺ ne reste pas seul.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux solutions de soude ont des pH de 9 et de 11 à 25 °C. Combien de fois la seconde est-elle plus concentrée en ions OH⁻ que la première ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 fois",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        },
+        {
+          "id": "b",
+          "text": "2 fois",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        },
+        {
+          "id": "c",
+          "text": "20 fois",
+          "misconceptionTag": "phys.ph.ecart-ph-lineaire"
+        },
+        {
+          "id": "d",
+          "text": "100 fois"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "[OH⁻] = 10⁻¹⁴ / [H₃O⁺] vaut 10⁻⁵ puis 10⁻³ mol·L⁻¹ : le rapport est 10² = 100. Deux unités de pH font un facteur 100.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans 10 mL d'acide nitrique de pH 3, on ajoute 990 mL d'eau distillée. Quel est le pH de la solution obtenue ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0.01
+      },
+      "explanation": "Le volume passe de 10 mL à 1 000 mL : la solution est diluée 100 fois. [H₃O⁺] passe de 10⁻³ à 10⁻⁵ mol·L⁻¹, donc pH = 5.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On verse un peu de potasse dans de l'acide chlorhydrique ; la solution reste acide. Cocher les ions dont la concentration augmente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ions OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "Les ions H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "Les ions K⁺"
+        },
+        {
+          "id": "d",
+          "text": "Les ions Cl⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "La potasse apporte K⁺ et OH⁻. Les ions OH⁻ neutralisent des H₃O⁺ : [H₃O⁺] diminue, donc [OH⁻] = 10⁻¹⁴ / [H₃O⁺] augmente. Les Cl⁻ sont seulement un peu dilués.",
+      "difficulty": 2
+    }
+  ]
+}
