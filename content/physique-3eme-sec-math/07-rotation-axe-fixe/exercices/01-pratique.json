@@ -1,0 +1,115 @@
+{
+  "title": "⭐ Exercice : Tourner, compter, convertir",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un point situé à 40 cm de l'axe d'un solide parcourt un arc de 1,0 m. De quel angle, en radians, le solide a-t-il tourné ?",
+      "answerKey": {
+        "value": 2.5,
+        "unit": "rad",
+        "tolerance": 0.05
+      },
+      "explanation": "s = R θ, donc θ = s/R = 1,0/0,40 = 2,5 rad ✓. Le rayon doit être en mètres.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Une tige tourne autour de son extrémité O. Le point A est à 20 cm de O, le point B à 40 cm. Coche les grandeurs qui ont la même valeur pour A et B.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'angle balayé en une seconde"
+        },
+        {
+          "id": "b",
+          "text": "La longueur d'arc parcourue en une seconde"
+        },
+        {
+          "id": "c",
+          "text": "La vitesse angulaire"
+        },
+        {
+          "id": "d",
+          "text": "La vitesse linéaire"
+        },
+        {
+          "id": "e",
+          "text": "L'accélération angulaire"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "A et B appartiennent au même solide : même angle, même θ', même θ''. L'arc s = R θ et la vitesse v = R θ' doublent de A à B, car R double.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une roue en rotation uniforme effectue 12 tours en 8,0 s. Quelle est sa vitesse angulaire, en rad/s ?",
+      "answerKey": {
+        "value": 9.42,
+        "unit": "rad/s",
+        "tolerance": 0.1
+      },
+      "explanation": "12 tours font 12 × 2π = 24π rad. θ' = 24π/8,0 = 3π ≈ 9,42 rad/s ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À midi, l'aiguille des heures et celle des minutes d'une horloge sont superposées. Leurs rotations sont supposées uniformes. Au bout de combien de minutes se superposent-elles de nouveau ? Donne le résultat au dixième.",
+      "answerKey": {
+        "value": 65.5,
+        "unit": "min",
+        "tolerance": 0.2
+      },
+      "explanation": "L'aiguille des minutes fait un tour en 60 min, celle des heures en 720 min : θ'₁ = 2π/60 et θ'₂ = 2π/720 (rad/min). Elles se retrouvent quand la première a balayé un tour de plus : θ'₁ t − θ'₂ t = 2π, d'où t = 1/(1/60 − 1/720) = 720/11 ≈ 65,5 min ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un disque part du repos avec θ'' = 4,0 rad/s². Combien de tours effectue-t-il pendant les 5,0 premières secondes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,2"
+        },
+        {
+          "id": "b",
+          "text": "8,0"
+        },
+        {
+          "id": "c",
+          "text": "16",
+          "misconceptionTag": "phys.rot.demi-oublie"
+        },
+        {
+          "id": "d",
+          "text": "50",
+          "misconceptionTag": "phys.rot.tours-non-convertis"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "θ = ½ θ'' t² = 0,5 × 4,0 × 25 = 50 rad, soit 50/(2π) ≈ 8,0 tours ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une roue est une jante de 2,0 kg et de rayon 30 cm (rayons de masse négligeable). On fixe sur la jante une petite pièce de 0,50 kg. Quel est le moment d'inertie de l'ensemble autour de l'axe de la roue, en kg·m² ?",
+      "answerKey": {
+        "value": 0.225,
+        "unit": "kg·m²",
+        "tolerance": 0.006
+      },
+      "explanation": "La jante a toute sa masse à la distance R : J₁ = 2,0 × 0,30² = 0,18 kg·m². La pièce, ponctuelle : J₂ = 0,50 × 0,30² = 0,045 kg·m². J = J₁ + J₂ = 0,225 kg·m² ✓.",
+      "difficulty": 2
+    }
+  ]
+}

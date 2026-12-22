@@ -1,0 +1,127 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'équilibre sur commande",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "À 80 °C, K = 4 pour l'estérification. Parmi ces mélanges (acide ; alcool ; ester ; eau, en mol), lesquels n'évoluent pas ? (Plusieurs réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,20 ; 0,20 ; 0,40 ; 0,40"
+        },
+        {
+          "id": "b",
+          "text": "0,10 ; 0,40 ; 0,40 ; 0,40"
+        },
+        {
+          "id": "c",
+          "text": "0,30 ; 0,30 ; 0,30 ; 0,30"
+        },
+        {
+          "id": "d",
+          "text": "0,10 ; 0,10 ; 0,40 ; 0,40"
+        },
+        {
+          "id": "e",
+          "text": "0,10 ; 0,30 ; 0,60 ; 0,20"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Un mélange n'évolue pas si Π = K. On trouve 0,16/0,04 = 4, puis 0,16/0,04 = 4, 0,09/0,09 = 1, 0,16/0,01 = 16 et 0,12/0,03 = 4. Des quantités différentes peuvent donner la même valeur de Π.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un mélange contient 0,30 mol d'acide, 0,60 mol d'alcool et 0,90 mol d'ester, sans eau, à une température où K = 4. Quelle quantité d'eau faut-il ajouter pour que le mélange soit à l'équilibre dès l'ajout ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,050 mol",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "b",
+          "text": "0,20 mol"
+        },
+        {
+          "id": "c",
+          "text": "0,72 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,80 mol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut Π = K dès l'ajout : 0,90 × n(eau) / (0,30 × 0,60) = 4, soit n(eau) = 0,72/0,90 = 0,80 mol. Prendre Π = 1 donne 0,20 ; oublier l'ester donne 0,72 ; renverser la fraction donne 0,050.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 10,0 mL de CH₃COOH à 2,0·10⁻², 5,0 mL de NH₄Cl à 5,0·10⁻², 5,0 mL de CH₃COONa à 5,0·10⁻² et 10,0 mL de NH₃ à 0,20 mol·L⁻¹. Avec CH₃COOH + NH₃ ⇄ CH₃COO⁻ + NH₄⁺ (K = 2,5·10⁴), calculer n(NH₄⁺) à l'équilibre, en mmol.",
+      "answerKey": {
+        "value": 0.45,
+        "tolerance": 0.005,
+        "unit": "mmol"
+      },
+      "explanation": "n(acide) = 0,20 mmol, n(NH₄⁺) = 0,25, n(CH₃COO⁻) = 0,25, n(NH₃) = 2,0 mmol. Π = 0,25² / (0,20 × 2,0) ≈ 0,16 < K : sens direct, et K > 10⁴, donc x_f ≈ 0,20 mmol (acide limitant). n(NH₄⁺) = 0,25 + 0,20 = 0,45 mmol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un système à l'équilibre contient 0,10 mol d'acide, 0,10 mol d'alcool, 0,20 mol d'ester et 0,20 mol d'eau (K = 4). On y ajoute 0,15 mol d'acide. Calculer la quantité d'ester au nouvel équilibre, en mol, à 0,01 près.",
+      "answerKey": {
+        "value": 0.235,
+        "tolerance": 0.006,
+        "unit": "mol"
+      },
+      "explanation": "Après l'ajout, Π = 0,040/(0,25 × 0,10) = 1,6 < K : sens direct. (0,20 + x)² = 4 (0,25 − x)(0,10 − x) donne 3x² − 1,8x + 0,06 = 0 ; la racine acceptable est x ≈ 0,035 mol, donc n(ester) = 0,20 + x, soit environ 0,235 mol.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 1,0 mol d'acide, 1,0 mol d'un alcool secondaire et n mol de l'ester correspondant, sans eau (K = 2,25). À l'équilibre, il y a 0,50 mol d'eau. Calculer n, en mol, à 0,01 près.",
+      "answerKey": {
+        "value": 0.625,
+        "tolerance": 0.01,
+        "unit": "mol"
+      },
+      "explanation": "L'eau vient seulement de la réaction : x_f = 0,50 mol. À l'équilibre : acide = alcool = 0,50, ester = n + 0,50, eau = 0,50. K = (n + 0,50) × 0,50 / 0,50² = 2,25 donne n + 0,50 = 1,125, soit n = 0,625 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour A + B ⇄ C + D, on mélange n mol de A et 2n mol de B, sans produits. Quelle valeur de K correspond à un taux d'avancement final de 0,99 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,8·10⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "9,7·10¹"
+        },
+        {
+          "id": "c",
+          "text": "4,9·10³"
+        },
+        {
+          "id": "d",
+          "text": "9,8·10³"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A est limitant : x_max = n et x_f = 0,99n. Il reste 0,01n de A et 2n − 0,99n = 1,01n de B, d'où K = 0,99² / (0,01 × 1,01) ≈ 97, soit 9,7·10¹. Le raccourci du mélange équimolaire donnerait 9,8·10³ ; doubler le reste de A pour trouver celui de B donne 4,9·10³.",
+      "difficulty": 3
+    }
+  ]
+}

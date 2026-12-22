@@ -1,0 +1,142 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le contrôleur de laboratoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une gamme étalon de chlorure de sodium suit la droite G = 0,126 × C (G en mS, C en mmol·L⁻¹), de 2,0 à 20 mmol·L⁻¹. Un sérum étiqueté 9,0 g de NaCl par litre est dilué 10 fois. Quelle conductance, en mS, doit-on mesurer si l'étiquette est juste ? Donnée : M(NaCl) = 58,5 g·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 1.94,
+        "tolerance": 0.02,
+        "unit": "mS"
+      },
+      "explanation": "C = 9,0 / 58,5 ≈ 0,154 mol·L⁻¹, soit 154 mmol·L⁻¹. Après dilution par 10 : 15,4 mmol·L⁻¹, dans la gamme. G = 0,126 × 15,4 ≈ 1,94 mS ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Il reste 200 mL d'une solution de sulfate de cuivre à 4,0 g·L⁻¹ (M(CuSO₄) = 159,5 g·mol⁻¹). Quel volume maximal de solution à 0,010 mol·L⁻¹ peut-on en tirer par dilution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,30 L",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "b",
+          "text": "0,50 L"
+        },
+        {
+          "id": "c",
+          "text": "0,080 L"
+        },
+        {
+          "id": "d",
+          "text": "1,3 L"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La solution contient 4,0 × 0,200 = 0,80 g, soit 0,80 / 159,5 ≈ 5,0·10⁻³ mol. Ce soluté se conserve : V = n / C = 5,0·10⁻³ / 0,010 = 0,50 L, dont environ 0,30 L d'eau ajoutée ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un bécher, de l'hydrogénocarbonate de sodium NaHCO₃ réagit entièrement avec un excès d'acide : HCO₃⁻ + H₃O⁺ → CO₂ + 2 H₂O. Le gaz s'échappe et la balance perd 0,55 g. Quelle masse de NaHCO₃ a réagi ? M(CO₂) = 44 ; M(NaHCO₃) = 84 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,55 g"
+        },
+        {
+          "id": "b",
+          "text": "2,10 g"
+        },
+        {
+          "id": "c",
+          "text": "1,05 g"
+        },
+        {
+          "id": "d",
+          "text": "0,76 g"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La perte de masse est celle du CO₂ : n = 0,55 / 44 = 0,0125 mol. Une mole de CO₂ vient d'une mole d'ions HCO₃⁻, donc d'une mole de NaHCO₃ : m = 0,0125 × 84 = 1,05 g ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une gamme d'un même électrolyte donne : C (mmol·L⁻¹) : 1,0 ; 2,0 ; 3,0 ; 4,0 ; 5,0 et G (mS) : 0,14 ; 0,28 ; 0,51 ; 0,56 ; 0,70. Que conclure avant de tracer la courbe d'étalonnage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fiole à 3,0 mmol·L⁻¹ est suspecte : il faut la refaire"
+        },
+        {
+          "id": "b",
+          "text": "Il faut relier les cinq points un à un par une ligne brisée"
+        },
+        {
+          "id": "c",
+          "text": "La proportionnalité s'arrête à partir de 2,0 mmol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "La droite doit passer par le point 3 et non par l'origine"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quatre points vérifient G / C = 0,14 mS·L·mmol⁻¹ ; le troisième donne 0,17. Les points qui suivent reviennent sur la droite : c'est cette solution qui est fausse (préparation ou mesure), on la recommence ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On verse dans un même récipient 100 mL de chlorure de sodium à 0,020 mol·L⁻¹ et 300 mL de chlorure de sodium à 0,0040 mol·L⁻¹. Quelle est la concentration du mélange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "2,4·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "1,6·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "8,0·10⁻³ mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les quantités s'ajoutent : n = 0,020 × 0,100 + 0,0040 × 0,300 = 3,2·10⁻³ mol, dans 0,400 L : C = 8,0·10⁻³ mol·L⁻¹ ✓. La moyenne des concentrations ignore que les volumes diffèrent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une sucrerie veut extraire 50 t de saccharose d'un jus qui en contient 13 % en masse, de masse volumique 1,2 t·m⁻³. On suppose que tout le sucre est récupéré. Quel volume de jus doit-elle traiter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,8·10² m³"
+        },
+        {
+          "id": "b",
+          "text": "3,2·10² m³"
+        },
+        {
+          "id": "c",
+          "text": "4,6·10² m³"
+        },
+        {
+          "id": "d",
+          "text": "5,4 m³"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sucre ne fait que 13 % de la masse du jus : m(jus) = 50 / 0,13 ≈ 385 t. Puis V = m / ρ = 385 / 1,2 ≈ 3,2·10² m³ ✓.",
+      "difficulty": 3
+    }
+  ]
+}

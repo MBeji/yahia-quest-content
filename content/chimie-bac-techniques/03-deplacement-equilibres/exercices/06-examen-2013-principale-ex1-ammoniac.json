@@ -1,0 +1,121 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 1 ⭐⭐⭐ : synthèse de l'ammoniac, bilan, température et pression",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "La synthèse de l'ammoniac est N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g), dans un système fermé contenant au départ 1 mol de N₂ et 3 mol de H₂. À l'avancement x, quelles sont les quantités de N₂, H₂ et NH₃, dans cet ordre (en mol) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − x ; 3 − x ; x",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "b",
+          "text": "1 − x ; 3 − 3x ; x",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "1 − x ; 3 − 3x ; 2x"
+        },
+        {
+          "id": "d",
+          "text": "1 + x ; 3 + 3x ; 2x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque réactif disparaît de son coefficient fois x et le produit apparaît de même : N₂ : 1 − x, H₂ : 3 − 3x, NH₃ : 2x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse de l'ammoniac est N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g), dans un système fermé contenant au départ 1 mol de N₂ et 3 mol de H₂. Sous la pression P₁ et à la température θ₁, il reste 1,8 mol de H₂ à l'équilibre. Quelle est la composition du système (N₂ ; H₂ ; NH₃), en mol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,6 ; 1,8 ; 0,8"
+        },
+        {
+          "id": "b",
+          "text": "0,6 ; 1,8 ; 0,4",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "0,4 ; 1,8 ; 0,8"
+        },
+        {
+          "id": "d",
+          "text": "1,0 ; 1,8 ; 1,2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "3 − 3x = 1,8 donne x = 0,4 mol. Il reste 1 − 0,4 = 0,6 mol de N₂ et il s'est formé 2 × 0,4 = 0,8 mol de NH₃.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse de l'ammoniac est N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g), dans un système fermé contenant au départ 1 mol de N₂ et 3 mol de H₂. Sous la pression P₁ et à la température θ₁, il reste 1,8 mol de H₂ à l'équilibre. Que vaut le taux d'avancement final τ_f1 (sans unité, à 0,01 près) ?",
+      "type": "numeric",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.006
+      },
+      "explanation": "x_f = (3 − 1,8)/3 = 0,4 mol. Les réactifs sont en proportions stœchiométriques, x_max = 1 mol, donc τ_f1 = 0,4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse de l'ammoniac est N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g), dans un système fermé contenant au départ 1 mol de N₂ et 3 mol de H₂. On maintient la température θ₁ à l'équilibre. Pour favoriser la synthèse de l'ammoniac, faut-il augmenter ou diminuer la pression ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'augmenter : elle favorise le sens qui augmente n_g"
+        },
+        {
+          "id": "b",
+          "text": "La diminuer : elle favorise le sens qui augmente n_g"
+        },
+        {
+          "id": "c",
+          "text": "La diminuer : elle favorise le sens qui diminue n_g",
+          "misconceptionTag": "phys.eq.pression-sens-inverse"
+        },
+        {
+          "id": "d",
+          "text": "L'augmenter : elle favorise le sens qui diminue n_g"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La synthèse transforme 4 mol de gaz en 2 : elle diminue n_g. D'après la loi de modération, c'est une hausse de pression qui favorise ce sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse de l'ammoniac est N₂(g) + 3 H₂(g) ⇄ 2 NH₃(g), dans un système fermé contenant au départ 1 mol de N₂ et 3 mol de H₂. Sous la pression P₁, à θ₁ il reste 1,8 mol de H₂ à l'équilibre ; à θ₂ > θ₁, le taux d'avancement final de la synthèse est τ_f2 = 0,36. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La hausse de température favorise la synthèse, qui est endothermique"
+        },
+        {
+          "id": "b",
+          "text": "La hausse de température favorise la synthèse, qui est exothermique"
+        },
+        {
+          "id": "c",
+          "text": "La hausse de température défavorise la synthèse, qui est exothermique"
+        },
+        {
+          "id": "d",
+          "text": "La hausse de température défavorise la synthèse, qui est endothermique",
+          "misconceptionTag": "phys.eq.endo-exo-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À θ₁, τ_f1 = 0,4 ; à θ₂ > θ₁, τ_f2 = 0,36 : le taux diminue, la synthèse est défavorisée. Or chauffer fait se produire la réaction endothermique, ici la décomposition : la synthèse est exothermique.",
+      "difficulty": 3
+    }
+  ]
+}
