@@ -1,0 +1,137 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Trois piles au banc d’essai",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Trois piles alcalines (à MnO₂, à Ag₂O, à HgO) consomment chacune la même quantité de zinc. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il circule la même quantité d'électrons"
+        },
+        {
+          "id": "b",
+          "text": "La consommation globale d'ions OH⁻ est la même"
+        },
+        {
+          "id": "c",
+          "text": "Il se forme deux fois plus de moles d'Ag que de Hg"
+        },
+        {
+          "id": "d",
+          "text": "Il disparaît autant de moles de MnO₂ que d'Ag₂O"
+        },
+        {
+          "id": "e",
+          "text": "Il disparaît la même quantité d'eau"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Chaque Zn cède 2 électrons et les trois bilans consomment 2 OH⁻. Il faut 2 MnO₂ mais un seul Ag₂O ; l'eau consommée vaut 2 mol par Zn avec MnO₂ et 1 mol avec les deux autres.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une pile à oxyde de mercure qui débite, 8,0 mmol d'ions OH⁻ disparaissent à l'anode. Quelles quantités apparaissent à la cathode ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,0 mmol de OH⁻ et 4,0 mmol de Hg"
+        },
+        {
+          "id": "b",
+          "text": "4,0 mmol de OH⁻ et 2,0 mmol de Hg"
+        },
+        {
+          "id": "c",
+          "text": "4,0 mmol de OH⁻ et 4,0 mmol de Hg"
+        },
+        {
+          "id": "d",
+          "text": "2,0 mmol de OH⁻ et 2,0 mmol de Hg"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "4 OH⁻ à l'anode par Zn : 2,0 mmol de zinc ont réagi, soit 4,0 mmol d'électrons. À la cathode, HgO + 2 e⁻ + H₂O → Hg + 2 OH⁻ donne 2,0 mmol de Hg et 4,0 mmol de OH⁻.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une pile bouton scellée, qui ne perd ni ne reçoit de matière, débite pendant un mois. Comment sa masse varie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue de la masse du zinc qui s'est oxydé"
+        },
+        {
+          "id": "b",
+          "text": "Elle augmente de la masse du métal qui s'est formé"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue de la masse de l'eau qui a réagi"
+        },
+        {
+          "id": "d",
+          "text": "Elle reste la même : rien ne sort du boîtier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le zinc et l'eau se retrouvent dans les produits, enfermés dans le boîtier. Les électrons sortent par une borne et reviennent par l'autre : la masse est conservée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile de 34 mA·h alimente une montre qui consomme 1,5 µA en permanence, plus 20 mA pendant 30 s d'éclairage par jour (valeurs d'illustration). Combien de jours tient-elle ?",
+      "answerKey": {
+        "value": 168,
+        "tolerance": 1
+      },
+      "explanation": "Par jour : 0,0015 × 24 = 0,036 mA·h, plus 20 × 30 / 3600 = 0,167 mA·h, soit 0,203 mA·h. Durée : 34 / 0,203 ≈ 168 jours.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour fournir une même énergie, une pile saline (0,15 Wh·cm⁻³) occupe 6,5 cm³. Quel volume, en cm³, occuperait une pile à oxyde de mercure (0,39 Wh·cm⁻³) ?",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.05
+      },
+      "explanation": "W = W_V × V = 0,15 × 6,5 = 0,975 Wh, donc V = 0,975 / 0,39 = 2,5 cm³.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« La pile saline et la pile alcaline à MnO₂ ont la même f.é.m., 1,50 V : à masse égale, elles fournissent la même énergie. » Que répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Juste : la f.é.m. fixe à elle seule l'énergie par kilogramme"
+        },
+        {
+          "id": "b",
+          "text": "Faux : l'énergie massique dépend aussi de la constitution de la pile"
+        },
+        {
+          "id": "c",
+          "text": "Faux : à masse égale, la pile saline fournit toujours plus d'énergie"
+        },
+        {
+          "id": "d",
+          "text": "Juste : les deux piles ont le zinc à l'anode et MnO₂ à la cathode"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les valeurs sont de 84 Wh·kg⁻¹ pour la saline et de 100 Wh·kg⁻¹ pour l'alcaline : même tension et mêmes électrodes n'impliquent pas même énergie.",
+      "difficulty": 3
+    }
+  ]
+}

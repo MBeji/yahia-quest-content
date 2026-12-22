@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le contenu du boîtier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un élève écrit le bilan de la pile à oxyde de mercure : Zn + HgO → Zn(OH)₄²⁻ + Hg. Comment le corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter 2 OH⁻ et H₂O parmi les réactifs"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter 4 OH⁻ parmi les seuls réactifs"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter 2 e⁻ parmi les seuls réactifs"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter 2 OH⁻ et H₂O parmi les produits"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Zn(OH)₄²⁻ porte 4 O, 4 H et la charge −2. HgO n'apporte qu'un O : 2 OH⁻ et un H₂O complètent les atomes et la charge. Un bilan ne contient pas d'électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile bouton à oxyde d'argent a consommé 0,327 g de zinc. Quelle masse d'argent, en g, s'est formée ? Données en g·mol⁻¹ : M(Zn) = 65,4 ; M(Ag) = 107,9. Répondre à 0,01 près.",
+      "answerKey": {
+        "value": 1.08,
+        "tolerance": 0.01
+      },
+      "explanation": "n(Zn) = 0,327 / 65,4 = 5,0·10⁻³ mol. Le bilan donne 2 Ag par Zn : n(Ag) = 1,0·10⁻² mol, soit 1,08 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour une pile bouton à oxyde de mercure qui débite, cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le courant sort de la pile par le graphite"
+        },
+        {
+          "id": "b",
+          "text": "Les électrons partent du graphite vers le zinc"
+        },
+        {
+          "id": "c",
+          "text": "Il se forme du mercure au pôle positif"
+        },
+        {
+          "id": "d",
+          "text": "Des ions OH⁻ sont consommés globalement"
+        },
+        {
+          "id": "e",
+          "text": "Le zinc est la cathode de la pile"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Le graphite est la borne + : le courant en sort et les électrons y arrivent. HgO y donne Hg. Le bilan consomme 2 OH⁻ par Zn, et le zinc, oxydé, est l'anode.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pile à oxyde de manganèse (illustration) contient 0,60 g de zinc et 1,30 g de MnO₂, la potasse et l'eau étant en excès. Quel réactif s'épuise le premier, et que reste-t-il de l'autre ? M(Zn) = 65,4 et M(MnO₂) = 86,9 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "MnO₂ ; il reste environ 0,11 g de zinc"
+        },
+        {
+          "id": "b",
+          "text": "Zn ; il reste environ 0,50 g de MnO₂",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "c",
+          "text": "MnO₂ ; il reste environ 0,50 g de zinc"
+        },
+        {
+          "id": "d",
+          "text": "Zn ; il reste environ 0,11 g de MnO₂"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(Zn) = 9,17 mmol demande 18,3 mmol de MnO₂, or il n'y en a que 15,0 mmol : MnO₂ manque. Il consomme 7,48 mmol de zinc, d'où 1,69 mmol restants, soit 0,11 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux piles boutons à oxyde d'argent ont le même diamètre. P₁, épaisse de 3,1 mm, a une capacité de 34 mA·h ; P₂ est épaisse de 1,4 mm. En admettant la capacité proportionnelle à l'épaisseur, calculer celle de P₂ en coulombs.",
+      "answerKey": {
+        "value": 55,
+        "tolerance": 1
+      },
+      "explanation": "Q(P₂) = 34 × 1,4 / 3,1 ≈ 15,4 mA·h = 0,0154 A·h, soit 0,0154 × 3600 ≈ 55 C.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Il faut embarquer 3,4 Wh. Quelle masse, en g, gagne-t-on en prenant des piles alcalines à Ag₂O (136 Wh·kg⁻¹) au lieu de piles alcalines à MnO₂ (100 Wh·kg⁻¹) ?",
+      "answerKey": {
+        "value": 9,
+        "tolerance": 0.1
+      },
+      "explanation": "m = W / W_m. Avec MnO₂ : 3,4 / 100 = 0,034 kg ; avec Ag₂O : 3,4 / 136 = 0,025 kg. Le gain est de 34 − 25 = 9 g.",
+      "difficulty": 3
+    }
+  ]
+}
