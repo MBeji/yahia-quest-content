@@ -1,0 +1,129 @@
+{
+  "title": "Test de compréhension ⭐ : Doser par une réaction",
+  "questions": [
+    {
+      "prompt": "On verse de la soude dans de l'acide chlorhydrique. Que devient la quantité d'ions Cl⁻ présente dans le bécher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle diminue, car ces ions réagissent avec les ions Na⁺",
+          "misconceptionTag": "phys.dos.anion-cation-reagissent"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste la même, quel que soit le volume versé"
+        },
+        {
+          "id": "c",
+          "text": "Elle diminue, car ces ions réagissent avec les ions OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente, car la soude en apporte à chaque ajout"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cl⁻ vient de l'acide et ne participe pas à la réaction H₃O⁺ + OH⁻ → 2 H₂O : sa quantité ne change pas. La soude apporte Na⁺ et OH⁻, pas Cl⁻. Sa concentration baisse par dilution, mais pas sa quantité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On verse de la soude à 0,0050 mol·L⁻¹ dans 15 mL d'acide chlorhydrique à 0,010 mol·L⁻¹. Quelle tranche de 2 mL ajoutés fait le plus varier le pH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de 14 mL à 16 mL de soude"
+        },
+        {
+          "id": "b",
+          "text": "aucune : la variation est la même",
+          "misconceptionTag": "phys.dos.ph-varie-regulierement"
+        },
+        {
+          "id": "c",
+          "text": "de 44 mL à 46 mL de soude"
+        },
+        {
+          "id": "d",
+          "text": "de 29 mL à 31 mL de soude"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "V_BE = 0,010 × 15 / 0,0050 = 30 mL : la tranche de 29 à 31 mL encadre ce volume et contient le saut de pH. Loin de l'équivalence, 2 mL ne modifient que peu le pH, même si la quantité d'ions OH⁻ ajoutée est la même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec la même soude, il faut le même volume V_BE pour doser 10,0 mL d'un acide fort S₁ et 20,0 mL d'un acide fort S₂ (monoacides). Comparer les concentrations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁ = C₂"
+        },
+        {
+          "id": "b",
+          "text": "C₂ = 2 × C₁",
+          "misconceptionTag": "phys.dos.relation-inversee"
+        },
+        {
+          "id": "c",
+          "text": "C₁ = 2 × C₂"
+        },
+        {
+          "id": "d",
+          "text": "C₁ = 4 × C₂"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux prises d'essai reçoivent la même quantité d'OH⁻, donc contiennent la même quantité d'ions H₃O⁺ : C₁ × 10,0 = C₂ × 20,0, soit C₁ = 2 × C₂. La solution prélevée en plus petit volume est la plus concentrée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution de sulfate de fer (II) préparée depuis une semaine s'est en partie transformée à l'air en ions Fe³⁺. On la dose par le permanganate. Quelle concentration obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle des Fe²⁺ restants, inférieure à la valeur initiale"
+        },
+        {
+          "id": "b",
+          "text": "Celle du fer total dissous, égale à celle notée à la préparation"
+        },
+        {
+          "id": "c",
+          "text": "Celle des ions Fe³⁺ formés, qui réduisent les ions permanganate"
+        },
+        {
+          "id": "d",
+          "text": "Une valeur plus grande, car les ions Fe³⁺ consomment aussi MnO₄⁻"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La réaction de dosage consomme Fe²⁺ seulement : Fe³⁺ est déjà à la forme oxydée et ne cède plus d'électron au couple MnO₄⁻/Mn²⁺. On trouve donc la concentration des Fe²⁺ restants, inférieure à la valeur initiale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la détermination de l'indice d'iode, pourquoi ne verse-t-on pas simplement le réactif à la burette sur l'huile jusqu'à équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'addition est lente : versée goutte à goutte, on la suit mieux à l'œil nu",
+          "misconceptionTag": "phys.dos.reaction-lente-acceptee"
+        },
+        {
+          "id": "b",
+          "text": "L'addition est non immédiate : excès, attente, puis dosage"
+        },
+        {
+          "id": "c",
+          "text": "Le thiosulfate se fixe plus vite que le diiode sur les doubles liaisons"
+        },
+        {
+          "id": "d",
+          "text": "Le diiode ne s'additionne à une huile qu'après avoir réagi avec KI"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un dosage direct exige une réaction rapide, pour que la teinte change dès la goutte versée. L'addition sur les doubles liaisons demande du temps de repos : on met un excès, on attend, puis on dose l'excès par le thiosulfate.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître de la burette",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un détartrant vers 1,4 mol·L⁻¹ en HCl est à doser sur des prises de 10,0 mL par une soude à 0,10 mol·L⁻¹, avec une burette de 25 mL. L'équivalence doit tomber entre 10 et 20 mL. Quel facteur de dilution choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "1000"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "V_BE = (1,4 / F) × 10,0 / 0,10 = 140 / F mL. F = 2 donne 70 mL : la burette ne suffit pas. F = 100 donne 1,4 mL et F = 1000 donne 0,14 mL, lectures trop imprécises. F = 10 donne 14 mL, dans la zone voulue.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut oxyder en entier les ions ClO⁻ de 10,0 mL d'eau de Javel diluée à 0,15 mol·L⁻¹ par KI à 0,50 mol·L⁻¹ en milieu acide : ClO⁻ + 2 I⁻ + 2 H₃O⁺ → Cl⁻ + I₂ + 3 H₂O. Quel volume minimal de KI faut-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5 mL",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "3,0 mL",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "6,0 mL"
+        },
+        {
+          "id": "d",
+          "text": "12 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n(ClO⁻) = 0,15 × 10,0 × 10⁻³ = 1,5 × 10⁻³ mol. Il faut deux I⁻ par ClO⁻, soit 3,0 × 10⁻³ mol, donc V = 3,0 × 10⁻³ / 0,50 = 6,0 mL. Avec moins, tout ClO⁻ ne réagit pas et le dosage du diiode sous-estime sa quantité.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un acide gras insaturé de masse molaire 280 g·mol⁻¹ a un indice d'iode de 181 (g de I₂ pour 100 g). Combien de doubles liaisons C=C porte sa molécule ? Donnée : M(I₂) = 254 g·mol⁻¹. Répondre par un entier.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Pour une mole d'acide (280 g), la masse fixée est 181 × 280 / 100 = 507 g de I₂, soit 507 / 254 ≈ 2,0 mol. Chaque double liaison fixe une molécule I₂ : il y en a 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On dose du dioxyde de soufre dissous par le permanganate : 2 MnO₄⁻ + 5 SO₂ + 6 H₂O → 2 Mn²⁺ + 5 SO₄²⁻ + 4 H₃O⁺. Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le mélange devient plus acide au fil de la réaction"
+        },
+        {
+          "id": "b",
+          "text": "Le n.o. du soufre passe de +IV à +VI"
+        },
+        {
+          "id": "c",
+          "text": "Chaque ion MnO₄⁻ capte 5 électrons"
+        },
+        {
+          "id": "d",
+          "text": "La teinte violette persiste avant l'équivalence"
+        },
+        {
+          "id": "e",
+          "text": "À l'équivalence, n(SO₂) = n(MnO₄⁻) × 2 / 5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Des ions H₃O⁺ sont produits (4 pour 5 SO₂). S passe de +IV (SO₂) à +VI (SO₄²⁻). Mn passe de +VII à +II, soit 5 électrons. Avant l'équivalence MnO₄⁻ est consommé, donc pas de violet. Enfin n(SO₂) = n(MnO₄⁻) × 5 / 2, pas 2 / 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On dose 20,0 mL d'acide chlorhydrique par de la soude à 0,100 mol·L⁻¹ ; l'équivalence est à 30,0 mL. Quelle est la concentration en ions Cl⁻ dans le bécher à cet instant ? (volumes additifs)",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,15 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "0,075 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,10 mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "0,060 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(Cl⁻) = n(H₃O⁺) = 0,100 × 30,0 = 3,0 mmol, répartis dans 20,0 + 30,0 = 50,0 mL : [Cl⁻] = 0,060 mol·L⁻¹. La valeur 0,15 est celle de la prise d'essai avant tout ajout.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un comprimé apporte 2,0 × 10⁻⁵ mol de vitamine C, oxydée mole pour mole par I₂. On ajoute 10,0 mL de I₂ à 5,00 × 10⁻³ mol·L⁻¹, puis on dose le reste par du thiosulfate à 5,00 × 10⁻³ mol·L⁻¹. Quel volume de thiosulfate prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,0 mL",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "b",
+          "text": "12,0 mL"
+        },
+        {
+          "id": "c",
+          "text": "8,0 mL",
+          "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
+        },
+        {
+          "id": "d",
+          "text": "20,0 mL"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "I₂ introduit : 5,0 × 10⁻⁵ mol. Consommé par la vitamine C : 2,0 × 10⁻⁵ mol ; reste 3,0 × 10⁻⁵ mol. Il faut le double de thiosulfate, 6,0 × 10⁻⁵ mol, soit 12,0 mL.",
+      "difficulty": 3
+    }
+  ]
+}

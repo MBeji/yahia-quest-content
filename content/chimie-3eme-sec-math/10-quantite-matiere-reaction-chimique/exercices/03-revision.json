@@ -1,0 +1,138 @@
+{
+  "title": "⭐⭐ Révision : le cahier du laboratoire",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Quelle prise d'essai d'acide fort (monoacide) demandera le plus grand volume d'une même soude ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,0 mL à 0,15 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "40,0 mL à 0,030 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        },
+        {
+          "id": "c",
+          "text": "5,0 mL à 0,30 mol·L⁻¹",
+          "misconceptionTag": "phys.dos.melange-compare-concentrations"
+        },
+        {
+          "id": "d",
+          "text": "8,0 mL à 0,14 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Seule compte n = C × V : 1,5 mmol ; 1,2 mmol ; 1,8 mmol ; 1,12 mmol. La prise de 12,0 mL à 0,15 mol·L⁻¹ contient le plus d'ions H₃O⁺, sans être ni la plus volumineuse ni la plus concentrée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour doser 20,0 mL de fer (II) à 0,10 mol·L⁻¹ par le permanganate, on acidifie avec de l'acide sulfurique à 1,0 mol·L⁻¹ (chaque H₂SO₄ donne 2 H₃O⁺). Équation : MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O. Quel volume minimal d'acide, en mL ?",
+      "answerKey": {
+        "value": 1.6,
+        "tolerance": 0.05,
+        "unit": "mL"
+      },
+      "explanation": "n(Fe²⁺) = 2,0 × 10⁻³ mol, donc n(MnO₄⁻) = 4,0 × 10⁻⁴ mol et n(H₃O⁺) = 8 × 4,0 × 10⁻⁴ = 3,2 × 10⁻³ mol. Il faut 1,6 × 10⁻³ mol de H₂SO₄, soit 1,6 mL. En pratique on en met davantage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un flacon de 30,0 mL de teinture d'iode est analysé : on en dilue 10 fois, puis 10,0 mL sont décolorés par 8,0 mL de thiosulfate à 0,100 mol·L⁻¹. Quelle masse de diiode contient le flacon ? M(I₂) = 254 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,030 g",
+          "misconceptionTag": "phys.dos.dilution-facteur-inverse"
+        },
+        {
+          "id": "b",
+          "text": "0,30 g",
+          "misconceptionTag": "phys.dos.dilution-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "3,0 g"
+        },
+        {
+          "id": "d",
+          "text": "6,1 g",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Diluée : C₁ = 0,100 × 8,0 / (2 × 10,0) = 0,040 mol·L⁻¹ ; mère : 0,40 mol·L⁻¹. Dans 30,0 mL : 0,012 mol, soit 0,012 × 254 = 3,0 g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux huiles A et B, de même masse, sont traitées avec le même excès de réactif. Il faut 18 mL de thiosulfate pour doser le reste de A, 30 mL pour celui de B. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B a fixé plus de diiode, elle est la plus insaturée",
+          "misconceptionTag": "phys.dos.iode-excess-pris-pour-fixe"
+        },
+        {
+          "id": "b",
+          "text": "A a fixé plus de diiode, elle est la plus insaturée"
+        },
+        {
+          "id": "c",
+          "text": "A a fixé moins de diiode, elle est la plus insaturée"
+        },
+        {
+          "id": "d",
+          "text": "Les deux ont fixé la même quantité de diiode"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le thiosulfate dose ce qui reste libre. Il reste moins de diiode avec A, donc A en a fixé davantage : son indice d'iode est plus grand.",
+      "difficulty": 2
+    },
+    {
+      "type": "short_answer",
+      "prompt": "Comment nomme-t-on l'essai réalisé sans huile, avec le même réactif, pour connaître la quantité de diiode introduite dans la détermination de l'indice d'iode ?",
+      "answerKey": {
+        "text": "essai à blanc"
+      },
+      "acceptedAnswers": [
+        "dosage à blanc",
+        "blanc"
+      ],
+      "explanation": "Cet essai suit exactement le même protocole que celui de l'huile, huile exceptée : son volume de thiosulfate fixe la quantité introduite, par rapport à laquelle on calcule la différence.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une prise d'essai d'eau oxygénée est dosée par 18,0 mL de KMnO₄ à 0,020 mol·L⁻¹ : 2 MnO₄⁻ + 5 H₂O₂ + 6 H₃O⁺ → 2 Mn²⁺ + 5 O₂ + 14 H₂O. Quel volume de O₂ se dégage jusqu'à l'équivalence ? V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,5 mL",
+          "misconceptionTag": "phys.dos.coefficient-inverse"
+        },
+        {
+          "id": "b",
+          "text": "8,6 mL",
+          "misconceptionTag": "phys.dos.coefficient-oublie"
+        },
+        {
+          "id": "c",
+          "text": "13 mL"
+        },
+        {
+          "id": "d",
+          "text": "22 mL"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(MnO₄⁻) = 0,020 × 18,0 × 10⁻³ = 3,6 × 10⁻⁴ mol. Les coefficients donnent n(O₂) = 5/2 × n(MnO₄⁻) = 9,0 × 10⁻⁴ mol, soit 9,0 × 10⁻⁴ × 24 = 0,0216 L ≈ 22 mL.",
+      "difficulty": 2
+    }
+  ]
+}
