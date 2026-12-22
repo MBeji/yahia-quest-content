@@ -1,0 +1,171 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le contrôleur des rejets",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associer chaque équation aux couples de l'eau qu'elle met en jeu.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "HClO + H₂O ⇆ ClO⁻ + H₃O⁺"
+        },
+        {
+          "id": "l2",
+          "text": "CO₃²⁻ + H₂O ⇆ HCO₃⁻ + OH⁻"
+        },
+        {
+          "id": "l3",
+          "text": "H₃O⁺ + OH⁻ → 2 H₂O"
+        },
+        {
+          "id": "l4",
+          "text": "NH₄⁺ + CO₃²⁻ → NH₃ + HCO₃⁻"
+        },
+        {
+          "id": "r1",
+          "text": "H₃O⁺/H₂O seulement"
+        },
+        {
+          "id": "r2",
+          "text": "H₂O/OH⁻ seulement"
+        },
+        {
+          "id": "r3",
+          "text": "Les deux à la fois"
+        },
+        {
+          "id": "r4",
+          "text": "Aucun des deux"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Face à HClO l'eau devient H₃O⁺ ; face à CO₃²⁻ elle devient OH⁻. Entre H₃O⁺ et OH⁻, l'un suit H₃O⁺/H₂O et l'autre H₂O/OH⁻. NH₄⁺ et CO₃²⁻ échangent H⁺ sans que l'eau intervienne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'ion hydrogénosulfite HSO₃⁻ est un ampholyte. Dans quelle réaction joue-t-il le rôle d'acide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "HSO₃⁻ + NH₃ → SO₃²⁻ + NH₄⁺"
+        },
+        {
+          "id": "b",
+          "text": "HSO₃⁻ + HCl → H₂SO₃ + Cl⁻",
+          "misconceptionTag": "phys.acba.ampholyte-role-fige"
+        },
+        {
+          "id": "c",
+          "text": "SO₃²⁻ + HF → HSO₃⁻ + F⁻"
+        },
+        {
+          "id": "d",
+          "text": "HSO₃⁻ + H₃O⁺ → H₂SO₃ + H₂O",
+          "misconceptionTag": "phys.acba.ampholyte-role-fige"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Jouer le rôle d'acide, c'est céder H⁺ : HSO₃⁻ devient SO₃²⁻. Face à HCl ou H₃O⁺, il capte H⁺ ; quand il est produit à partir de SO₃²⁻, ce n'est pas lui qui réagit comme acide.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un échangeur porte 12,0 g de tartre assimilé à du CaCO₃ pur (M = 100 g·mol⁻¹). Quel volume minimal de détartrant, où [H₃O⁺] = 0,20 mol·L⁻¹, faut-il pour tout dissoudre sans que du CO₂ figure au bilan ? Répondre en L.",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.006,
+        "unit": "L"
+      },
+      "explanation": "n(CO₃²⁻) = 12,0 / 100 = 0,120 mol ; un seul H₃O⁺ par ion : V = 0,120 / 0,20 = 0,60 L, soit 0,6 L.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un compte rendu dit : « 20 mL de solution de HF et 30 mL de solution d'éthylamine, tous deux à 0,10 mol·L⁻¹ ; HF + C₂H₅NH₂ → F⁻ + C₂H₅NH₃⁺. Il se forme 2,0 mmol de F⁻ et il reste 1,0 mmol d'amine, donc [F⁻] = 2,0 / 20 et [C₂H₅NH₂] = 1,0 / 30. » Que faut-il corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seule [F⁻] est fausse : on la divise par 30 mL",
+          "misconceptionTag": "phys.acba.volume-melange-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Les couples en jeu sont HF/C₂H₅NH₂ et C₂H₅NH₃⁺/F⁻",
+          "misconceptionTag": "phys.acba.couple-acide-et-base-quelconques"
+        },
+        {
+          "id": "c",
+          "text": "Les deux concentrations se calculent avec 50 mL"
+        },
+        {
+          "id": "d",
+          "text": "Il se forme 3,0 mmol de F⁻, autant que d'amine versée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les quantités sont justes : HF, limitant, disparaît. Après mélange, chaque entité occupe les 50 mL : [F⁻] = 0,040 mol·L⁻¹ et [C₂H₅NH₂] = 0,020 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier d'engrais fait absorber 72 L d'ammoniac gazeux par 2,0 L d'acide nitrique à 1,0 mol·L⁻¹, sans variation de volume. HNO₃ + NH₃ → NH₄⁺ + NO₃⁻, réaction totale. Quelle est la concentration finale en NH₃, en mol·L⁻¹ ? V_M = 24 L·mol⁻¹.",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(NH₃) = 72 / 24 = 3,0 mol et n(HNO₃) = 2,0 mol, qui consomme 2,0 mol de NH₃. Il reste 1,0 mol : [NH₃] = 1,0 / 2,0 = 0,50 mol·L⁻¹, soit 0,5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une solution d'hydrogénocarbonate de sodium, des ions HCO₃⁻ échangent H⁺ entre eux. Quelle équation traduit cet échange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 HCO₃⁻ ⇆ 2 CO₃²⁻ + 2 H⁺",
+          "misconceptionTag": "phys.acba.proton-libre"
+        },
+        {
+          "id": "b",
+          "text": "HCO₃⁻ + CO₃²⁻ ⇆ CO₃²⁻ + HCO₃⁻",
+          "misconceptionTag": "phys.acba.reaction-meme-couple"
+        },
+        {
+          "id": "c",
+          "text": "2 HCO₃⁻ ⇆ H₂CO₃ + CO₃⁻",
+          "misconceptionTag": "phys.acba.conjugue-charge-inchangee"
+        },
+        {
+          "id": "d",
+          "text": "2 HCO₃⁻ ⇆ H₂CO₃ + CO₃²⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un ion joue l'acide (HCO₃⁻/CO₃²⁻), l'autre la base (H₂CO₃/HCO₃⁻) : l'ampholyte fournit les deux partenaires. Les charges valent −2 de chaque côté.",
+      "difficulty": 3
+    }
+  ]
+}
