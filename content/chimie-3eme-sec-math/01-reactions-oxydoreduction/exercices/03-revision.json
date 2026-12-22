@@ -7,27 +7,27 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Parmi ces couples, lequel est un couple complexe ?",
+      "prompt": "À quoi reconnaît-on, sur son équation formelle, qu'un couple redox est complexe ?",
       "options": [
         {
           "id": "a",
-          "text": "ClO⁻/Cl⁻"
+          "text": "Des ions H₃O⁺ et de l'eau y figurent"
         },
         {
           "id": "b",
-          "text": "Fe³⁺/Fe²⁺"
+          "text": "Deux électrons ou plus y figurent"
         },
         {
           "id": "c",
-          "text": "Br₂/Br⁻"
+          "text": "Ox et Red y sont tous deux des ions"
         },
         {
           "id": "d",
-          "text": "Al³⁺/Al"
+          "text": "Les coefficients de Ox et de Red y diffèrent"
         }
       ],
       "correctOption": "a",
-      "explanation": "L'équation formelle de ClO⁻/Cl⁻ fait intervenir des ions H₃O⁺ et de l'eau : ClO⁻ + 2 H₃O⁺ + 2 e⁻ ⇆ Cl⁻ + 3 H₂O. Les couples Fe³⁺/Fe²⁺, Br₂/Br⁻ et Al³⁺/Al ne contiennent que Ox, Red et des électrons.",
+      "explanation": "Un couple complexe fait intervenir H₃O⁺ et H₂O en plus de Ox et de Red, comme MnO₄⁻/Mn²⁺. Al³⁺/Al échange 3 électrons, Fe³⁺/Fe²⁺ réunit deux ions et Cl₂/Cl⁻ a des coefficients différents : ces trois couples sont pourtant simples.",
       "difficulty": 1
     },
     {
@@ -91,14 +91,27 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Un fil de cuivre en excès est plongé dans 50 mL d'une solution de nitrate d'argent où [Ag⁺] = 0,10 mol·L⁻¹, jusqu'à disparition des ions Ag⁺. Quelle masse de cuivre, en g, a disparu ? On donne M(Cu) = 63,5 g·mol⁻¹ ; arrondir au centième.",
-      "answerKey": {
-        "value": 0.16,
-        "tolerance": 0.005,
-        "unit": "g"
-      },
-      "explanation": "Cu (sd) + 2 Ag⁺ → Cu²⁺ + 2 Ag (sd). n(Ag⁺) = 0,10 × 0,050 = 5,0×10⁻³ mol, donc n(Cu) = 5,0×10⁻³ / 2 = 2,5×10⁻³ mol et m = 2,5×10⁻³ × 63,5 ≈ 0,16 g.",
+      "prompt": "Un fil de cuivre en excès est plongé dans une solution de nitrate d'argent à 0,10 mol·L⁻¹, jusqu'à disparition des ions Ag⁺. Le volume ne change pas. Quelles sont les concentrations finales, en mol·L⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[Cu²⁺] = 0,050 et [NO₃⁻] = 0,050"
+        },
+        {
+          "id": "b",
+          "text": "[Cu²⁺] = 0,050 et [NO₃⁻] = 0,10"
+        },
+        {
+          "id": "c",
+          "text": "[Cu²⁺] = 0,10 et [NO₃⁻] = 0,050"
+        },
+        {
+          "id": "d",
+          "text": "[Cu²⁺] = 0,10 et [NO₃⁻] = 0,10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Cu (sd) + 2 Ag⁺ → Cu²⁺ + 2 Ag (sd) : il se forme un ion Cu²⁺ pour deux ions Ag⁺ disparus, donc [Cu²⁺] = 0,10 / 2 = 0,050 mol·L⁻¹. Les ions NO₃⁻ sont spectateurs : leur concentration reste 0,10 mol·L⁻¹. Les charges se compensent bien : 2 × 0,050 = 0,10.",
       "difficulty": 2
     },
     {
@@ -128,27 +141,27 @@
     },
     {
       "type": "multi",
-      "prompt": "On considère la réaction 2 Al (sd) + 3 Sn²⁺ → 2 Al³⁺ + 3 Sn (sd). Cocher toutes les affirmations exactes.",
+      "prompt": "Cocher toutes les entités qui peuvent céder des électrons, d'après les couples Zn²⁺/Zn, Cu²⁺/Cu, Fe³⁺/Fe²⁺, H₃O⁺/H₂ et Br₂/Br⁻.",
       "options": [
         {
           "id": "a",
-          "text": "Chaque atome d'aluminium cède 3 électrons"
+          "text": "Zn"
         },
         {
           "id": "b",
-          "text": "Sn²⁺ subit une oxydation"
+          "text": "Cu²⁺"
         },
         {
           "id": "c",
-          "text": "Sn²⁺ joue le rôle d'oxydant"
+          "text": "Fe²⁺"
         },
         {
           "id": "d",
-          "text": "0,10 mol d'Al donne 0,10 mol d'étain"
+          "text": "H₃O⁺"
         },
         {
           "id": "e",
-          "text": "Telle qu'écrite, l'équation met en jeu 6 électrons"
+          "text": "Br⁻"
         }
       ],
       "answerKey": {
@@ -158,7 +171,7 @@
           "e"
         ]
       },
-      "explanation": "Al (sd) → Al³⁺ + 3 e⁻ : chaque atome cède 3 électrons, et deux atomes en cèdent 6, captés par trois ions Sn²⁺. Sn²⁺ capte, c'est l'oxydant : il subit une réduction et non une oxydation. Les coefficients 2 et 3 donnent n(Sn) = (3/2) × 0,10 = 0,15 mol.",
+      "explanation": "Une entité qui peut céder des électrons est la forme réduite d'un couple, écrite en second : Zn, Fe²⁺ et Br⁻. Cu²⁺ et H₃O⁺ sont des formes oxydées : ils captent des électrons. La charge ne suffit pas à trancher : Fe²⁺ est positif et peut pourtant en céder.",
       "difficulty": 2
     },
     {
