@@ -1,0 +1,154 @@
+{
+  "title": "⭐⭐ Exercice guidé du devoir : trois affirmations à juger (oscillateur, équation y′ = ay + b, fonction de répartition)",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "On considère l'équation différentielle (E) : 2y′ + y + 2 = 0, d'inconnue une fonction y dérivable sur ℝ. Quel est l'ensemble de ses solutions, k désignant un réel quelconque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ ke^(−x/2) − 2"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ ke^(−x/2) + 2"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ ke^(−x) − 2"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ ke^(−x) + 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On isole y′ en divisant par 2 : y′ = −(1/2)y − 1, de la forme y′ = ay + b avec a = −1/2 et b = −1. Les solutions sont x ↦ ke^(ax) − b/a, et −b/a = −(−1)/(−1/2) = −2 : ce sont les fonctions x ↦ ke^(−x/2) − 2 ✓. Contrôle : la constante −2 annule le second membre, car 2 × 0 + (−2) + 2 = 0 ✓. Le piège classique est d'oublier de diviser par le coefficient 2 de y′ : on lit alors y′ = −y − 2, d'où l'exposant −x, ou de prendre +b/a au lieu de −b/a (on obtient la constante +2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur ℝ, on définit f par f(x) = 2cos(3x) − sin(3x). Quelle est l'expression de sa dérivée seconde f″(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9sin(3x) − 18cos(3x)"
+        },
+        {
+          "id": "b",
+          "text": "18cos(3x) − 9sin(3x)"
+        },
+        {
+          "id": "c",
+          "text": "3sin(3x) − 6cos(3x)"
+        },
+        {
+          "id": "d",
+          "text": "6cos(3x) − 3sin(3x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On dérive deux fois en gardant le facteur 3 de la fonction intérieure : f′(x) = −6sin(3x) − 3cos(3x), puis f″(x) = −18cos(3x) + 9sin(3x) = 9sin(3x) − 18cos(3x) ✓. Contrôle : 9sin(3x) − 18cos(3x) = −9(2cos(3x) − sin(3x)), soit f″ = −9f, comme pour toute fonction A sin(3x) + B cos(3x). Le piège classique est de ne multiplier qu'une seule fois par 3 (on trouve un facteur 3 au lieu de 9 = 3²), ou de se tromper de signe en dérivant le cosinus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une variable aléatoire X suit la loi exponentielle de paramètre λ = ln 2, et F désigne sa fonction de répartition, F(t) = p(X ≤ t). Quelle est l'expression de F(t) pour t ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − 2^(−t)"
+        },
+        {
+          "id": "b",
+          "text": "2^(−t)"
+        },
+        {
+          "id": "c",
+          "text": "(ln 2)(1 − 2^(−t))"
+        },
+        {
+          "id": "d",
+          "text": "(ln 2) × 2^(−t)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour t ≥ 0, F(t) = p(0 ≤ X ≤ t) = 1 − e^(−λt). Avec λ = ln 2, e^(−t ln 2) = 2^(−t), donc F(t) = 1 − 2^(−t) ✓. Contrôle : F(0) = 1 − 1 = 0 et F(t) tend vers 1 quand t tend vers +∞, comme toute fonction de répartition. Les pièges classiques : écrire p(X ≥ t) = 2^(−t) à la place de p(X ≤ t), garder le facteur λ de la densité devant la primitive (la primitive de λe^(−λx) est −e^(−λx), sans facteur λ), ou confondre la répartition avec la densité (ln 2) × 2^(−t).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = 4e^(−x/2) − 2. On juge l'affirmation : « g est l'unique solution de l'équation différentielle (E) : 2y′ + y + 2 = 0 qui vérifie y(0) = 2 ». Quelle réponse est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : g vérifie (E) et g(0) = 2, et une telle solution est unique"
+        },
+        {
+          "id": "b",
+          "text": "Vraie : g est de la forme ke^(ax) + c, comme toutes les solutions de (E)"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : la solution de (E) qui vaut 2 en 0 est la fonction x ↦ 2e^(−x/2)"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : la solution de (E) qui vaut 2 en 0 est la fonction constante égale à 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On vérifie par substitution : g′(x) = −2e^(−x/2), donc 2g′(x) + g(x) + 2 = −4e^(−x/2) + 4e^(−x/2) − 2 + 2 = 0 pour tout réel x ✓, et g(0) = 4 − 2 = 2 ✓. Comme une équation y′ = ay + b (a ≠ 0) admet une seule solution prenant une valeur donnée en un point, l'affirmation est vraie. Le piège classique est de conclure sur la seule allure de g sans rien vérifier : une forme ke^(ax) + c ne garantit ni le bon exposant ni la bonne constante. Les deux autres candidates échouent à la vérification : pour x ↦ 2e^(−x/2), 2y′ + y + 2 = 2 ≠ 0 (la formule y₀e^(ax) ne vaut que sans second membre) ; pour la constante 2, 0 + 2 + 2 = 4 ≠ 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur ℝ, on définit f par f(x) = 2cos(3x) − sin(3x), dont on admet que f″(x) = −9f(x) pour tout réel x. On juge l'affirmation : « f est solution de l'équation différentielle (E) : y″ + 3y = 0 ». Quelle réponse est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vraie : f s'écrit A sin(ωx) + B cos(ωx), la forme des solutions de (E)"
+        },
+        {
+          "id": "b",
+          "text": "Vraie : f″ = −9f et le coefficient de x est 3, donc f vérifie (E)"
+        },
+        {
+          "id": "c",
+          "text": "Fausse : f″ + 3f = −6f, et f n'est pas la fonction nulle"
+        },
+        {
+          "id": "d",
+          "text": "Fausse : il faudrait avoir f″ = 3f pour tout réel x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On remplace dans (E) : f″ + 3f = −9f + 3f = −6f. Or f(0) = 2 ≠ 0, donc −6f n'est pas la fonction nulle et f n'est pas solution : l'affirmation est fausse ✓. Les solutions de y″ + 3y = 0 sont les fonctions A sin(√3 x) + B cos(√3 x), car ω² = 3 donne ω = √3 ; la fonction f vérifie en fait y″ + 9y = 0. Le piège classique est de conclure sur la seule forme « sinus plus cosinus » sans vérifier la pulsation, ou de prendre le coefficient 3 de y pour ω alors qu'il vaut ω². Écrire « il faudrait f″ = 3f » est un faux critère : (E) demande f″ = −3f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une variable aléatoire X suit la loi exponentielle de paramètre ln 2 ; sa fonction de répartition vérifie F(t) = 1 − 2^(−t) pour t ≥ 0. On juge l'affirmation : « p(1 ≤ X ≤ 3) = F(2) ». Que vaut p(1 ≤ X ≤ 3), et que penser de l'affirmation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(1 ≤ X ≤ 3) = 3/8 : l'affirmation est fausse"
+        },
+        {
+          "id": "b",
+          "text": "p(1 ≤ X ≤ 3) = 3/4 : l'affirmation est vraie"
+        },
+        {
+          "id": "c",
+          "text": "p(1 ≤ X ≤ 3) = 7/8 : l'affirmation est fausse"
+        },
+        {
+          "id": "d",
+          "text": "p(1 ≤ X ≤ 3) = 5/8 : l'affirmation est fausse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(1 ≤ X ≤ 3) = F(3) − F(1) = (1 − 1/8) − (1 − 1/2) = 1/2 − 1/8 = 3/8 ✓, alors que F(2) = 1 − 1/4 = 3/4 : l'affirmation est fausse. Contrôle par la formule e^(−λc) − e^(−λd) = 2^(−1) − 2^(−3) = 3/8 ✓. Le piège classique est de raisonner comme pour la loi uniforme, où seule la longueur de l'intervalle compte (on trouve 3/4 et on valide l'affirmation) : pour la loi exponentielle, la position de l'intervalle compte aussi. Autres erreurs : oublier de retrancher F(1) (on trouve 7/8), ou additionner 2^(−1) et 2^(−3) au lieu de les soustraire (on trouve 5/8).",
+      "difficulty": 2
+    }
+  ]
+}
