@@ -98,7 +98,7 @@ On étudie CH₃–CH(C₂H₅)–CH(OH)–CH₂–CH₃.
 
 1. Entourer le carbone lié à –OH.
 2. Suivre tous les chemins qui passent par lui et garder le plus long.
-3. La numéroter pour donner à –OH le plus petit indice.
+3. Numéroter cette chaîne pour donner à –OH le plus petit indice.
 4. Placer les ramifications, puis assembler : préfixes, alcane sans « e », indice, « ol ».
 
 Méthanol et éthanol s'écrivent sans indice : –OH n'y a qu'une place possible.
