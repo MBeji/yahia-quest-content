@@ -72,7 +72,7 @@
 | `arabic-3eme` | اللغة العربية | 3eme-base | ar | 8 | 40 | 8 |
 | `education-islamique-3eme` | التربية الإسلامية | 3eme-base | ar | 8 | 40 | 8 |
 | `french-3eme` | Français | 3eme-base | fr | 9 | 25 | 9 |
-| `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 3 | 12 | 3 |
+| `physique-3eme-sec-info` | Physique | 3eme-sec-info | fr | 6 | 24 | 6 |
 | `chimie-3eme-sec-info` | Chimie | 3eme-sec-info | fr | 3 | 12 | 3 |
 | `physique-3eme-sec-math` | Physique | 3eme-sec-math | fr | 6 | 24 | 6 |
 | `chimie-3eme-sec-math` | Chimie | 3eme-sec-math | fr | 4 | 16 | 4 |

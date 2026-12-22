@@ -1,0 +1,131 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Démonter un mouvement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Pour v⃗ = t³ i⃗ + 6 j⃗ (en m·s⁻¹, t en s), un élève écrit à t = 2 s :\nligne 1 : v = √(8² + 6²) = 10 m·s⁻¹ et ‖a⃗‖ = 12 m·s⁻² ;\nligne 2 : a_t = 9,6 m·s⁻² ;\nligne 3 : a_n = √(12² − 9,6²) = 7,2 m·s⁻² ;\nligne 4 : rayon de courbure R = 10²/12 ≈ 8,3 m.\nQuelle est la première ligne fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a⃗ = 3t² i⃗ = 12 i⃗ à t = 2 s et v⃗ = 8 i⃗ + 6 j⃗, de valeur 10 : ligne 1 juste. a_t = (8 × 12 + 6 × 0)/10 = 9,6 puis a_n = 7,2 : lignes 2 et 3 justes. La ligne 4 est fausse : R se tire de a_n = v²/R, pas de ‖a⃗‖, soit R = 100/7,2 ≈ 13,9 m. L'élève a divisé par l'accélération totale.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile parcourt un cercle de rayon 18 m avec s = 1,5t² (en m, t en s). À quelle date, en s (à 0,01 près), ses accélérations tangentielle et normale ont-elles la même valeur ?",
+      "answerKey": {
+        "value": 2.45,
+        "tolerance": 0.015,
+        "unit": "s"
+      },
+      "explanation": "v = ds/dt = 3t, donc a_t = 3 m·s⁻² (constante) et a_n = v²/R = 9t²/18 = t²/2. L'égalité t²/2 = 3 donne t = √6 ≈ 2,45 s. Avant cette date, l'essentiel de a⃗ est tangentiel ; après, il est normal.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur un axe, un mobile a pour accélération a = 6t (en m·s⁻²). Il est à x = 2 m à t = 0 et à x = 20 m à t = 2 s. Quelle était sa vitesse à t = 0, en m·s⁻¹ ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0.1,
+        "unit": "m/s"
+      },
+      "explanation": "On remonte : v = 3t² + v0, puis x = t³ + v0 t + 2 (la condition x(0) = 2). À t = 2 s : 8 + 2v0 + 2 = 20, donc v0 = 5 m·s⁻¹. La deuxième position remplace la condition sur la vitesse.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un mobile a pour lois horaires x = t + 2 et y = t² + 4 (en m, t en s, t pouvant être négatif). Étudie sa vitesse, son accélération et sa trajectoire. Quelles propositions sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son vecteur accélération est constant"
+        },
+        {
+          "id": "b",
+          "text": "Ses composantes a_t et a_n sont constantes"
+        },
+        {
+          "id": "c",
+          "text": "À t = 0, sa vitesse a la plus petite valeur"
+        },
+        {
+          "id": "d",
+          "text": "Avant t = 0, la valeur de sa vitesse diminue"
+        },
+        {
+          "id": "e",
+          "text": "À t = 0, a⃗ est perpendiculaire à v⃗"
+        },
+        {
+          "id": "f",
+          "text": "Sa trajectoire a pour équation y = x² + 4"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "v⃗ = i⃗ + 2t j⃗ et a⃗ = 2 j⃗, constant. La valeur √(1 + 4t²) est minimale à t = 0 ; pour t < 0 elle décroît. À t = 0, v⃗ = i⃗ est perpendiculaire à a⃗. Les composantes a_t = 4t/v et a_n = 2/v dépendent de t ; la trajectoire est y = (x − 2)² + 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un disque tourne régulièrement. Un point B est deux fois plus loin de l'axe qu'un point A du même disque. Que vaut le rapport des valeurs de leurs accélérations, a_B / a_A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux points ont la même vitesse angulaire θ̇, mais v = R θ̇ double pour B. Alors a_n = v²/R = R θ̇² est proportionnelle à R : le rapport vaut 2. La relation v²/R avec la même vitesse donnerait 0,5, et doubler v sans doubler R donnerait 4. Même vitesse angulaire ne veut pas dire même accélération : le rapport 1 oublie R.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un bras de robot a son extrémité sur un cercle de rayon 2,0 m, avec θ = 0,50 t² (θ en rad, t en s). Quelle est la valeur de l'accélération de l'extrémité à t = 2,0 s, en m·s⁻² (à 0,1 près) ?",
+      "answerKey": {
+        "value": 8.2,
+        "tolerance": 0.1,
+        "unit": "m/s²"
+      },
+      "explanation": "s = R θ = t², donc v = 2t = 4,0 m·s⁻¹ et a_t = 2,0 m·s⁻². a_n = v²/R = 16/2,0 = 8,0 m·s⁻². Les composantes étant perpendiculaires, a = √(2² + 8²) ≈ 8,2 m·s⁻².",
+      "difficulty": 3
+    }
+  ]
+}
