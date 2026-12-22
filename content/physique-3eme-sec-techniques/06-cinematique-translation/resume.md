@@ -6,5 +6,5 @@
 - **Accélération** : a⃗ = dv⃗/dt ; repère de Frenet : a_T = dv/dt, a_N = v²/r, a² = a_T² + a_N². Rectiligne : a_N = 0 ; cercle à valeur de vitesse constante : a⃗ centripète, non nulle. On remonte de a⃗ à v⃗ puis à OM⃗ avec les conditions initiales.
 - **Uniforme** : a⃗ = 0⃗ et x = v₀t + x₀ ; deux mobiles se croisent quand leurs abscisses sont égales.
 - **Uniformément varié** : v = at + v₀, x = ½at² + v₀t + x₀, v₂² − v₁² = 2a(x₂ − x₁) ; accéléré si a⃗·v⃗ positif, retardé si négatif. Départ du repos en O : x = ½at². Sur un diagramme v(t), la pente est a.
-- **Sinusoïdal, élongation** : x = X_m sin(ωt + φ_x), ω = 2π/T = 2πN, N = 1/T ; X_m est la moitié du segment ; φ_x se trouve avec x(0) et le signe de v(0).
+- **Sinusoïdal, élongation** : x = X_m sin(ωt + φ_x), ω = 2π/T = 2πN, N = 1/T ; X_m est la moitié du segment [AB] (A en −X_m, B en +X_m) ; phase en radians ; φ_x se trouve avec x(0) et le signe de v(0).
 - **Sinusoïdal, vitesse et accélération** : V_m = ωX_m, v en avance de π/2 sur x ; a = −ω²x (d²x/dt² + ω²x = 0), A_m = ω²X_m ; v²/ω² + x² = X_m². En O, vitesse maximale et a nulle ; en A et B, v nulle.

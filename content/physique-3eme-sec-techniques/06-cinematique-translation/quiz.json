@@ -12,30 +12,6 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une nacelle de grande roue est en translation. A et B sont deux de ses points, de part et d'autre de son centre d'inertie. Comment sont leurs vecteurs vitesse à une même date ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Opposés, car A et B encadrent le centre d'inertie"
-        },
-        {
-          "id": "b",
-          "text": "De même valeur, mais de directions différentes"
-        },
-        {
-          "id": "c",
-          "text": "De même direction, le point le plus haut allant plus vite"
-        },
-        {
-          "id": "d",
-          "text": "Égaux : même direction, même sens et même valeur"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "En translation, tous les points du solide ont le même mouvement : leurs vecteurs vitesse sont égaux à chaque date, et égaux à celui de G. Des vecteurs de directions, de valeurs ou de sens différents traduiraient une rotation du solide, dont les segments ne garderaient pas leur direction.",
-      "difficulty": 2
-    },
-    {
       "prompt": "Sur quelle équation horaire reconnaît-on un mouvement rectiligne uniformément varié (axe unique, unités SI) ?",
       "options": [
         {
@@ -58,6 +34,30 @@
       "correctOption": "b",
       "explanation": "Le mouvement est uniformément varié quand l'accélération est constante et non nulle. Pour x = 5 − 2t², a = −4 m/s². Pour x = 3t + 2, a est nulle ; pour x = t³ + 1, a = 6t varie ; pour le sinus, a varie aussi.",
       "difficulty": 1
+    },
+    {
+      "prompt": "Une nacelle de grande roue est en translation. A et B sont deux de ses points, de part et d'autre de son centre d'inertie. Comment sont leurs vecteurs vitesse à une même date ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Opposés, car A et B encadrent le centre d'inertie"
+        },
+        {
+          "id": "b",
+          "text": "De même valeur, mais de directions différentes"
+        },
+        {
+          "id": "c",
+          "text": "De même direction, le point le plus haut allant plus vite"
+        },
+        {
+          "id": "d",
+          "text": "Égaux : même direction, même sens et même valeur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En translation, tous les points du solide ont le même mouvement : leurs vecteurs vitesse sont égaux à chaque date, et égaux à celui de G. Des vecteurs de directions, de valeurs ou de sens différents traduiraient une rotation du solide, dont les segments ne garderaient pas leur direction.",
+      "difficulty": 2
     },
     {
       "prompt": "Sur une piste, l'abscisse curviligne est comptée à partir d'un point A, positivement dans le sens de la course. Un coureur se trouve en M, 30 m avant A le long de la piste ; la distance en ligne droite AM vaut 22 m. Que vaut son abscisse curviligne ?",
@@ -84,28 +84,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un mobile décrit un cercle en ralentissant. Que peut-on dire des composantes de son accélération ?",
+      "prompt": "Un mobile décrit un cercle en ralentissant. Que peut-on dire des composantes a⃗_T et a⃗_N de son accélération ?",
       "options": [
         {
           "id": "a",
-          "text": "a_T est nulle, a_N est dirigée vers le centre du cercle",
+          "text": "a⃗_T est nulle, a⃗_N est dirigée vers le centre du cercle",
           "misconceptionTag": "phys.cin.vitesse-constante-acceleration-nulle"
         },
         {
           "id": "b",
-          "text": "a_T est dans le sens de la vitesse, a_N est dirigée vers le centre"
+          "text": "a⃗_T est dans le sens de la vitesse, a⃗_N est dirigée vers le centre"
         },
         {
           "id": "c",
-          "text": "a_T est opposée à la vitesse, a_N est dirigée vers le centre"
+          "text": "a⃗_T est opposée à la vitesse, a⃗_N est dirigée vers le centre"
         },
         {
           "id": "d",
-          "text": "a_T est opposée à la vitesse, a_N est dirigée vers l'extérieur"
+          "text": "a⃗_T est nulle, a⃗_N est dirigée vers l'extérieur"
         }
       ],
       "correctOption": "c",
-      "explanation": "La valeur de la vitesse diminue : a_T = dv/dt est négative, donc opposée à v⃗. La direction de v⃗ change : a_N = v²/r est dirigée vers l'intérieur de la concavité, c'est-à-dire vers le centre. a_T n'est nulle que si la valeur de la vitesse reste constante.",
+      "explanation": "La valeur de la vitesse diminue : a_T = dv/dt est négative, donc a⃗_T est opposée à v⃗. La direction de v⃗ change : a⃗_N, de valeur v²/r, est dirigée vers le centre, jamais vers l'extérieur. a⃗_T n'est nulle que si la valeur de la vitesse reste constante.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
         },
         {
           "id": "d",
-          "text": "Ils suivent la même droite, à des dates qui restent inconnues"
+          "text": "Ils suivent la même droite, sans que l'on sache à quelles dates ils la parcourent"
         }
       ],
       "correctOption": "d",

@@ -1,0 +1,215 @@
+{
+  "title": "⭐⭐ Révision (type examen) : bilans, axes et équilibres",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans lequel de ces cas la mécanique de Newton ne convient-elle PAS pour décrire le mouvement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une balle de tennis servie à 60 m/s"
+        },
+        {
+          "id": "b",
+          "text": "Un avion de ligne qui vole à 250 m/s"
+        },
+        {
+          "id": "c",
+          "text": "Un satellite en orbite à 7,7 km/s"
+        },
+        {
+          "id": "d",
+          "text": "Un électron à 90 % de la célérité de la lumière"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La mécanique newtonienne vaut tant que les vitesses sont petites devant celle de la lumière, 3.10⁸ m/s. Seul l'électron à 90 % de cette célérité sort de ce domaine.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Une sangle inclinée d'un angle α au-dessus de l'horizontale tire une caisse vers l'avant. L'axe i⃗ est horizontal dans le sens du mouvement, j⃗ vertical vers le haut. Associe chaque force à ses coordonnées (selon i⃗ ; selon j⃗).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Poids P⃗"
+        },
+        {
+          "id": "l2",
+          "text": "Réaction normale R⃗"
+        },
+        {
+          "id": "l3",
+          "text": "Frottement f⃗"
+        },
+        {
+          "id": "l4",
+          "text": "Traction T⃗"
+        },
+        {
+          "id": "r1",
+          "text": "(T cos α ; T sin α)"
+        },
+        {
+          "id": "r2",
+          "text": "(−f ; 0)"
+        },
+        {
+          "id": "r3",
+          "text": "(0 ; −m g)"
+        },
+        {
+          "id": "r4",
+          "text": "(0 ; R)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le poids est vertical vers le bas : (0 ; −m g). La réaction normale est verticale vers le haut : (0 ; R). Le frottement s'oppose au mouvement : (−f ; 0). La traction inclinée a ses deux composantes positives : (T cos α ; T sin α).",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un colis descend une rampe droite sous l'action de son poids, de la réaction normale et d'un frottement de valeur constante f. De quoi dépend la valeur de son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la masse du colis"
+        },
+        {
+          "id": "b",
+          "text": "De l'angle de la rampe"
+        },
+        {
+          "id": "c",
+          "text": "De la valeur de g"
+        },
+        {
+          "id": "d",
+          "text": "De la vitesse de départ du colis"
+        },
+        {
+          "id": "e",
+          "text": "De la longueur de la rampe"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "a = g sin α − f/m : elle dépend de g, de α et de la masse (car f est donnée en newtons). Ni la vitesse de départ ni la longueur de la rampe n'interviennent : elles changent la durée et la vitesse d'arrivée, pas l'accélération.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un parachutiste de 90 kg, équipement compris, descend verticalement. Juste après l'ouverture, l'air exerce sur l'ensemble une force de 1 500 N vers le haut (g = 9,8 m/s²). Quelle est alors son accélération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,9 m/s², vers le bas",
+          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "6,9 m/s², vers le haut"
+        },
+        {
+          "id": "c",
+          "text": "17 m/s², vers le haut",
+          "misconceptionTag": "phys.dyn.force-oubliee-dans-le-bilan"
+        },
+        {
+          "id": "d",
+          "text": "26 m/s², vers le haut"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Vers le haut : 1 500 − 90 × 9,8 = 618 N, donc a = 618/90 ≈ 6,9 m/s², vers le haut, alors qu'il descend : il ralentit. Le sens vers le bas confond l'accélération avec la vitesse ; avec 17 on oublie le poids, avec 26 on l'ajoute à la force de l'air.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un wagonnet de 400 kg freine sur une voie droite horizontale. Le carré de sa vitesse suit la loi v² = 36 − 3,0 x (v en m/s, x en m). Quelle est la valeur de la force de freinage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "600 N"
+        },
+        {
+          "id": "b",
+          "text": "1200 N",
+          "misconceptionTag": "phys.dyn.pente-prise-pour-acceleration"
+        },
+        {
+          "id": "c",
+          "text": "2400 N"
+        },
+        {
+          "id": "d",
+          "text": "3920 N"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "v² = v₀² + 2 a x : par identification 2a = −3,0, donc a = −1,5 m/s² et la force vaut 400 × 1,5 = 600 N. Avec 1200 N on a pris le coefficient de x pour l'accélération, avec 2400 N on l'a encore doublé ; 3920 N est le poids, qui n'agit pas horizontalement.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une même force horizontale tire un chariot sur un rail lisse. Vide, il prend une accélération de 3,0 m/s² ; chargé d'une masse de 4,0 kg, elle n'est plus que de 2,0 m/s². Quelle est la masse du chariot vide, en kg ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "kg"
+      },
+      "explanation": "La force est la même : m × 3,0 = (m + 4,0) × 2,0, donc 3m = 2m + 8 et m = 8 kg.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une caisse de 30 kg reste immobile sur une rampe inclinée de 20° (sin 20° = 0,342 ; cos 20° = 0,940 ; g = 9,8 m/s²). Quelle est la valeur de la force totale que la rampe exerce sur elle, frottement et réaction normale réunis ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "101 N"
+        },
+        {
+          "id": "b",
+          "text": "276 N"
+        },
+        {
+          "id": "c",
+          "text": "294 N"
+        },
+        {
+          "id": "d",
+          "text": "377 N",
+          "misconceptionTag": "phys.dyn.valeurs-forces-additionnees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La caisse est au repos : la force de la rampe compense le poids, donc elle est verticale vers le haut et vaut 30 × 9,8 = 294 N. La valeur 101 N est le frottement seul, 276 N la réaction normale seule, et 377 N additionne ces deux valeurs perpendiculaires comme des nombres.",
+      "difficulty": 2
+    }
+  ]
+}

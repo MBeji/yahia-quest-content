@@ -1,0 +1,191 @@
+{
+  "title": "⭐ Exercice : lire les forces dans le mouvement",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un métro circule sur une voie droite d'ouest en est. Associe chaque phase à la somme des forces qu'il subit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Il démarre"
+        },
+        {
+          "id": "l2",
+          "text": "Il roule à vitesse constante"
+        },
+        {
+          "id": "l3",
+          "text": "Il freine avant la station"
+        },
+        {
+          "id": "r1",
+          "text": "Somme dirigée vers l'ouest"
+        },
+        {
+          "id": "r2",
+          "text": "Somme dirigée vers l'est"
+        },
+        {
+          "id": "r3",
+          "text": "Somme nulle"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La somme des forces a le sens de l'accélération. Au démarrage la vitesse augmente : a⃗ vers l'est. À vitesse constante a⃗ = 0⃗. Au freinage a⃗ est opposée au mouvement, donc vers l'ouest.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On lance une balle vers le haut. Après qu'elle a quitté la main, on néglige l'action de l'air. Quelle force s'exerce sur elle pendant la montée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son poids, et la force du lancer qui diminue",
+          "misconceptionTag": "phys.dyn.force-necessaire-pour-maintenir-vitesse"
+        },
+        {
+          "id": "b",
+          "text": "La force du lancer seule, dirigée vers le haut",
+          "misconceptionTag": "phys.dyn.somme-des-forces-dans-le-sens-de-la-vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Son poids seul, dirigé vers le bas"
+        },
+        {
+          "id": "d",
+          "text": "Aucune force tant qu'elle monte"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La main n'agit plus après le lâcher : seul le poids s'exerce, d'où une accélération g vers le bas pendant que la balle monte. La force du lancer ne se conserve pas avec la balle.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une bille de 150 g tombe dans l'air ; on mesure une accélération verticale de 9,2 m/s² vers le bas (g = 9,8 m/s²). Quelle est la valeur de la force que l'air exerce sur elle, vers le haut, en N, arrondie au centième ?",
+      "answerKey": {
+        "value": 0.09,
+        "unit": "N"
+      },
+      "explanation": "Sur l'axe vers le bas : m g − F = m a, donc F = m (g − a) = 0,150 × (9,8 − 9,2) = 0,09 N. La masse se met en kilogrammes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un portail coulissant de 180 kg, immobile, est poussé par un moteur avec une force horizontale de 150 N. Les frottements équivalent à une force de 60 N. Quelle vitesse a le portail au bout de 4,0 s, en m/s ?",
+      "answerKey": {
+        "value": 2,
+        "unit": "m/s"
+      },
+      "explanation": "a = (150 − 60)/180 = 0,50 m/s². Départ du repos : v = a t = 0,50 × 4,0 = 2 m/s.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une clé à molette, lancée sur une table horizontale parfaitement lisse, glisse en tournoyant sur elle-même. Quel point de la clé a un mouvement rectiligne uniforme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bout du manche"
+        },
+        {
+          "id": "b",
+          "text": "Le bord de la mâchoire"
+        },
+        {
+          "id": "c",
+          "text": "Son centre d'inertie"
+        },
+        {
+          "id": "d",
+          "text": "Chacun de ses points"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le poids et la réaction de la table se compensent : ΣF⃗_ext = 0⃗, donc a⃗_G = 0⃗ et le centre d'inertie G va droit à vitesse constante. Les autres points tournent autour de G et ont des trajectoires courbes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un chariot glisse sans frottement sur un rail dont on augmente l'inclinaison α de 10° à 40°. Comment évoluent la valeur de son accélération a et celle de la réaction normale R du rail ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a augmente et R diminue"
+        },
+        {
+          "id": "b",
+          "text": "a augmente et R reste égale au poids",
+          "misconceptionTag": "phys.dyn.reaction-egale-au-poids"
+        },
+        {
+          "id": "c",
+          "text": "a diminue et R augmente",
+          "misconceptionTag": "phys.dyn.projection-sin-cos-inverses"
+        },
+        {
+          "id": "d",
+          "text": "a et R augmentent toutes les deux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = g sin α croît avec α, tandis que R = m g cos α décroît. La réaction n'est égale au poids que sur un rail horizontal. Dire que a diminue et R augmente revient à intervertir sinus et cosinus. R ne croît pas avec a : elle diminue quand la pente se redresse.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Sur un rail incliné, un capteur mesure la durée de passage d'un carton de largeur e, et l'on veut la force de frottement. Range les étapes de l'exploitation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer v² à chaque abscisse puis tracer v² = f(x)"
+        },
+        {
+          "id": "b",
+          "text": "Relever la durée Δt du passage à chaque abscisse x"
+        },
+        {
+          "id": "c",
+          "text": "Déduire a = pente/2 de la droite obtenue"
+        },
+        {
+          "id": "d",
+          "text": "Calculer v = e/Δt à chaque abscisse"
+        },
+        {
+          "id": "e",
+          "text": "Appliquer f = m (g sin α − a)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "On mesure d'abord Δt, on en déduit v = e/Δt, puis v² pour tracer la droite ; sa pente vaut 2a, ce qui donne a ; le théorème du centre d'inertie fournit enfin f.",
+      "difficulty": 2
+    }
+  ]
+}
