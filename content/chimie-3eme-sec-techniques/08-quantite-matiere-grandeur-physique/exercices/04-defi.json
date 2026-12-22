@@ -1,0 +1,149 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : de la betterave à la fonte",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un évaporateur reçoit 100 L de jus de betterave (ρ = 1,2 kg·L⁻¹) contenant 13 % de saccharose en masse. Il en sort un sirop à 65 % de saccharose en masse, sans perte de sucre. Quelle masse d'eau a été évaporée, en kg ?",
+      "answerKey": {
+        "value": 96,
+        "tolerance": 0.5,
+        "unit": "kg"
+      },
+      "explanation": "Le jus pèse 100 × 1,2 = 120 kg et porte 0,13 × 120 = 15,6 kg de sucre. Le sirop contient ce sucre à 65 % : 15,6 / 0,65 = 24,0 kg. Eau évaporée : 120 − 24,0 = 96 kg ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On brûle 5,00 g d'une fonte (fer et carbone). Tout le carbone devient du dioxyde de carbone : C + O₂ → CO₂, dont on recueille 240 mL à 25 °C (V_M = 24 L·mol⁻¹). Quel est le pourcentage massique de carbone de la fonte ? Donnée : M(C) = 12 g·mol⁻¹. Répondre avec une décimale.",
+      "answerKey": {
+        "value": 2.4,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "n(CO₂) = 0,240 / 24 = 0,0100 mol, et chaque CO₂ vient d'un atome C : n(C) = 0,0100 mol, soit 0,120 g. Pourcentage : 0,120 / 5,00 × 100 = 2,4 % ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une solution S₀ est à 0,80 mol·L⁻¹. On en prélève 10,0 mL que l'on complète à 100,0 mL (S₁). On prélève 5,0 mL de S₁ que l'on complète à 50,0 mL (S₂). Cocher les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "S₁ est à 0,080 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "S₂ est à 8,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "La fiole de S₂ renferme 4,0·10⁻⁴ mol de soluté"
+        },
+        {
+          "id": "d",
+          "text": "De S₀ à S₂, on a dilué 20 fois"
+        },
+        {
+          "id": "e",
+          "text": "Les 5,0 mL prélevés de S₁ portent 4,0·10⁻³ mol"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Chaque étape dilue 10 fois : S₁ à 0,080 puis S₂ à 0,0080 mol·L⁻¹, soit 100 fois en tout (les facteurs se multiplient). Les 5,0 mL de S₁ portent 0,080 × 0,0050 = 4,0·10⁻⁴ mol, que l'on retrouve dans la fiole de S₂.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La gamme d'étalonnage a été mesurée à 25 °C. Par une journée chaude, l'inconnue est mesurée à 35 °C ; à cette température, une même solution conduit mieux qu'à 25 °C. Quel effet sur la concentration lue sur la courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est juste, car la quantité de soluté dissous reste la même",
+          "misconceptionTag": "phys.qm.conductance-ne-depend-que-concentration"
+        },
+        {
+          "id": "b",
+          "text": "Elle est trop petite : la chaleur dilue la solution"
+        },
+        {
+          "id": "c",
+          "text": "Elle est trop grande : G a été augmentée par la chaleur"
+        },
+        {
+          "id": "d",
+          "text": "Elle est trop petite : G augmente, donc C lue diminue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La mesure à 35 °C donne une conductance plus grande que celle qu'aurait la même solution à 25 °C. La droite croissante associe à cette valeur une concentration plus grande que la vraie ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger ces échantillons par quantité de matière CROISSANTE (cuivre, eau, diazote, saccharose dissous). Données : ρ(Cu) = 8,94 g·cm⁻³ ; M(Cu) = 63,5 g·mol⁻¹ ; ρ(eau) = 1,00 g·mL⁻¹ ; M(eau) = 18 g·mol⁻¹ ; V_M = 24 L·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "18,0 mL d'eau"
+        },
+        {
+          "id": "b",
+          "text": "10,0 cm³ de cuivre"
+        },
+        {
+          "id": "c",
+          "text": "500 mL de solution de saccharose à 0,40 mol·L⁻¹ (saccharose seul)"
+        },
+        {
+          "id": "d",
+          "text": "12 L de diazote à 25 °C"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Saccharose : 0,40 × 0,500 = 0,20 mol. Diazote : 12 / 24 = 0,50 mol. Eau : 18,0 / 18 = 1,00 mol. Cuivre : 8,94 × 10,0 / 63,5 ≈ 1,41 mol.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe d'étalonnage d'une solution de nitrate de potassium a été tracée avec C_m en g·L⁻¹ en abscisse. On y lit C_m = 0,505 g·L⁻¹ pour une eau à analyser. Quelle quantité de KNO₃ (M = 101 g·mol⁻¹) contiennent 200 mL de cette eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻¹ mol",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        },
+        {
+          "id": "b",
+          "text": "5,0·10⁻³ mol"
+        },
+        {
+          "id": "c",
+          "text": "10 mol"
+        },
+        {
+          "id": "d",
+          "text": "1,0·10⁻³ mol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'abscisse est massique : C = C_m / M = 0,505 / 101 = 5,0·10⁻³ mol·L⁻¹, puis n = C · V = 5,0·10⁻³ × 0,200 = 1,0·10⁻³ mol ✓.",
+      "difficulty": 3
+    }
+  ]
+}

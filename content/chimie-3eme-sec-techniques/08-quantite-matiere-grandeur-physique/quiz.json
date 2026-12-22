@@ -1,0 +1,157 @@
+{
+  "title": "Test de compréhension ⭐ : mesurer pour compter",
+  "questions": [
+    {
+      "prompt": "Pour mesurer la conductance d'une portion de solution, comment branche-t-on les appareils autour de la cellule conductimétrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Voltmètre en série avec la cellule, ampèremètre en dérivation"
+        },
+        {
+          "id": "b",
+          "text": "Ampèremètre en série avec la cellule, voltmètre en dérivation"
+        },
+        {
+          "id": "c",
+          "text": "Ampèremètre et voltmètre tous deux en série avec la cellule"
+        },
+        {
+          "id": "d",
+          "text": "Ampèremètre et voltmètre tous deux en dérivation sur la cellule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'ampèremètre doit être traversé par le même courant que la solution : il est en série. Le voltmètre mesure la tension entre les deux électrodes : il est en dérivation ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une gamme étalon de chlorure de sodium a été mesurée à 20 °C avec la cellule n° 1. Quelle mesure sur une solution inconnue peut être reportée sur cette courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chlorure de sodium, cellule n° 1, à 20 °C"
+        },
+        {
+          "id": "b",
+          "text": "Chlorure de sodium, cellule n° 1, à 35 °C",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "c",
+          "text": "Chlorure de sodium, cellule n° 2, à 20 °C",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        },
+        {
+          "id": "d",
+          "text": "Chlorure de potassium, cellule n° 1, à 20 °C",
+          "misconceptionTag": "phys.qm.conductance-ne-depend-que-concentration"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La conductance dépend de l'électrolyte, de la cellule et de la température, pas seulement de la concentration : l'inconnue doit être mesurée dans les conditions de la gamme ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On pèse 10 g de chacun de ces solides. Lequel des quatre échantillons contient la plus grande quantité de matière ? Données en g·mol⁻¹ : NaCl : 58,5 ; KCl : 74,6 ; glucose : 180 ; saccharose : 342.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le saccharose C₁₂H₂₂O₁₁"
+        },
+        {
+          "id": "b",
+          "text": "Le chlorure de potassium KCl"
+        },
+        {
+          "id": "c",
+          "text": "Le chlorure de sodium NaCl"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : à masse égale, les quantités sont égales",
+          "misconceptionTag": "phys.qm.meme-masse-meme-quantite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n = m / M : à masse égale, la plus grande quantité correspond à la plus petite masse molaire, ici NaCl, avec 10 / 58,5 ≈ 0,17 mol ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un détendeur libère 4,48 L de dioxyde de carbone, mesurés à 0 °C sous 1,013·10⁵ Pa, conditions où V_M = 22,4 L·mol⁻¹. Quelle quantité de gaz est sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,187 mol",
+          "misconceptionTag": "phys.qm.volume-molaire-conditions-ignorees"
+        },
+        {
+          "id": "b",
+          "text": "100 mol"
+        },
+        {
+          "id": "c",
+          "text": "5,00 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,200 mol"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À 0 °C on prend V_M = 22,4 L·mol⁻¹ : n = V / V_M = 4,48 / 22,4 = 0,200 mol ✓. Diviser par 24 reviendrait à se placer à 25 °C ; multiplier ou inverser le quotient ne donne pas des moles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une saumure d'atelier contient du chlorure de sodium à 2,0 mol·L⁻¹ (M = 58,5 g·mol⁻¹). Quelle est sa concentration massique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "29,3 g·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "117 g·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "2,0 g·L⁻¹",
+          "misconceptionTag": "phys.qm.concentration-massique-molaire-confondues"
+        },
+        {
+          "id": "d",
+          "text": "58,5 g·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque litre contient 2,0 mol, soit 2,0 × 58,5 = 117 g : C_m = C · M ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On prélève 10,0 mL d'un bain de sulfate de cuivre à 0,50 mol·L⁻¹, puis on complète à 200,0 mL avec de l'eau distillée. Quelle quantité de CuSO₄ la fiole contient-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,0·10⁻¹ mol",
+          "misconceptionTag": "phys.qm.dilution-concentration-multipliee"
+        },
+        {
+          "id": "b",
+          "text": "9,5·10⁻² mol",
+          "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
+        },
+        {
+          "id": "c",
+          "text": "5,0·10⁻³ mol"
+        },
+        {
+          "id": "d",
+          "text": "2,5·10⁻⁴ mol"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'eau n'apporte aucun soluté : la fiole contient ce que la pipette a prélevé, n = 0,50 × 0,0100 = 5,0·10⁻³ mol ✓.",
+      "difficulty": 2
+    }
+  ]
+}
