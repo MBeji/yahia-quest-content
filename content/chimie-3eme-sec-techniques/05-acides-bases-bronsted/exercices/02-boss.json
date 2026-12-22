@@ -1,0 +1,146 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître des ions échangés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un technicien chauffe sous hotte, avec de la soude, une solution diluée d'un engrais au nitrate d'ammonium : un gaz à odeur piquante bleuit un papier pH humide. Quelle interprétation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OH⁻ cède H⁺ à NH₄⁺ et il se dégage NH₃",
+          "misconceptionTag": "phys.acba.roles-inverses"
+        },
+        {
+          "id": "b",
+          "text": "NO₃⁻ cède H⁺ à OH⁻ et il se dégage NO₂"
+        },
+        {
+          "id": "c",
+          "text": "NH₄⁺ cède H⁺ à OH⁻ et il se dégage NH₃"
+        },
+        {
+          "id": "d",
+          "text": "NH₄⁺ cède un électron à OH⁻ : NH₃ se dégage",
+          "misconceptionTag": "phys.acba.redox-pris-pour-acide-base"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ion ammonium est l'acide, l'ion hydroxyde la base : NH₄⁺ + OH⁻ → NH₃ + H₂O ✓. NO₃⁻ n'a pas d'hydrogène à céder, et aucun électron n'est échangé.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les réactions dans lesquelles l'eau joue le rôle d'acide de Bronsted.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CO₃²⁻ + H₂O ⇆ HCO₃⁻ + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "HNO₃ + H₂O → H₃O⁺ + NO₃⁻"
+        },
+        {
+          "id": "c",
+          "text": "C₆H₅O⁻ + H₂O ⇆ C₆H₅OH + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "2 Na + 2 H₂O → 2 Na⁺ + 2 OH⁻ + H₂"
+        },
+        {
+          "id": "e",
+          "text": "CH₃NH₂ + H₂O ⇆ CH₃NH₃⁺ + OH⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "L'eau est acide quand elle cède H⁺ et devient OH⁻ face à une base : CO₃²⁻, C₆H₅O⁻ et CH₃NH₂. Face à HNO₃ elle est base. Avec le sodium, corps simple, ce sont des électrons qui passent.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les entités qui sont des bases selon Bronsted mais que la définition d'Arrhenius ne permet pas de classer comme bases.",
+      "options": [
+        {
+          "id": "a",
+          "text": "CO₃²⁻"
+        },
+        {
+          "id": "b",
+          "text": "KOH, la potasse"
+        },
+        {
+          "id": "c",
+          "text": "CH₃NH₂"
+        },
+        {
+          "id": "d",
+          "text": "NH₄⁺"
+        },
+        {
+          "id": "e",
+          "text": "C₆H₅O⁻"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "CO₃²⁻ et C₆H₅O⁻ sont des ions, CH₃NH₂ n'a pas de groupement OH ; tous trois captent H⁺. La potasse KOH est déjà une base pour Arrhenius et NH₄⁺ est un acide.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On fait barboter 1,2 L de chlorure d'hydrogène gazeux (V_M = 24 L·mol⁻¹) dans une solution contenant déjà 20 mmol d'acide nitrique, sans dégagement ni perte. Quelle quantité d'ions H₃O⁺, en mmol, les deux acides ont-ils fournie ?",
+      "answerKey": {
+        "value": 70,
+        "tolerance": 0.5,
+        "unit": "mmol"
+      },
+      "explanation": "n(HCl) = 1,2 / 24 = 0,050 mol = 50 mmol. HCl et HNO₃ sont des électrolytes forts : chacun donne autant de H₃O⁺ qu'il y a de molécules introduites, soit 50 + 20 = 70 mmol ✓. Les ions venus de l'eau sont négligeables.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La résine d'un adoucisseur est saturée d'ions Ca²⁺ ; on y fait passer une solution concentrée de chlorure de sodium. Quelle équation traduit la régénération ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(R-SO₃⁻)₂Ca²⁺ + Na⁺ → 2 (R-SO₃⁻ Na⁺) + Ca²⁺",
+          "misconceptionTag": "phys.acba.resine-charge-non-conservee"
+        },
+        {
+          "id": "b",
+          "text": "2 (R-SO₃⁻ Na⁺) + Ca²⁺ → (R-SO₃⁻)₂Ca²⁺ + 2 Na⁺"
+        },
+        {
+          "id": "c",
+          "text": "(R-SO₃⁻)₂Ca²⁺ + 2 Cl⁻ → 2 (R-SO₃⁻ Cl⁻) + Ca²⁺",
+          "misconceptionTag": "phys.acba.resine-cationique-anionique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "(R-SO₃⁻)₂Ca²⁺ + 2 Na⁺ → 2 (R-SO₃⁻ Na⁺) + Ca²⁺"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La régénération est la réaction inverse de l'adoucissement : les ions Na⁺, apportés en grand nombre, reprennent la place, deux pour un Ca²⁺ ✓. La résine est cationique : Cl⁻ ne s'y fixe pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les grains d'un adoucisseur portent 1,2 mol d'ions Na⁺ échangeables. L'eau à traiter contient 2,0 × 10⁻³ mol·L⁻¹ de Ca²⁺ et 1,0 × 10⁻³ mol·L⁻¹ de Mg²⁺. Quel volume d'eau, en L, peut être adouci avant saturation ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 2,
+        "unit": "L"
+      },
+      "explanation": "Chaque ion Ca²⁺ ou Mg²⁺ prend la place de 2 Na⁺. Un litre apporte 3,0 × 10⁻³ mol d'ions divalents, donc libère 6,0 × 10⁻³ mol de Na⁺. V = 1,2 / (6,0 × 10⁻³) = 200 L ✓. Compter un Na⁺ par ion donnerait 400 L.",
+      "difficulty": 3
+    }
+  ]
+}

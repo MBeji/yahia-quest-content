@@ -1,0 +1,106 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le maître du détartrage",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "L'acide conjugué d'un ampholyte X est l'ion ammonium NH₄⁺. Quelle est la base conjuguée de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NH₃"
+        },
+        {
+          "id": "b",
+          "text": "NH₅²⁺"
+        },
+        {
+          "id": "c",
+          "text": "NH²⁻",
+          "misconceptionTag": "phys.acba.couple-deux-h-d-ecart"
+        },
+        {
+          "id": "d",
+          "text": "NH₂⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "X est la base conjuguée de NH₄⁺, donc NH₃. Sa propre base conjuguée s'obtient en retirant encore un H⁺, avec sa charge : NH₂⁻.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le tartre d'une chaudière pèse 1,50 kg et contient 80 % en masse de CaCO₃. Quelle masse d'acide sulfamique, en kg, dissout ce carbonate sans dégager de CO₂ ? M(CaCO₃) = 100 ; M(NH₂SO₃H) = 97 g·mol⁻¹. Arrondir au centième.",
+      "answerKey": {
+        "value": 1.16,
+        "tolerance": 0.01,
+        "unit": "kg"
+      },
+      "explanation": "m(CaCO₃) = 1,50 × 0,80 = 1,20 kg, soit 12,0 mol. Sans gaz, un H⁺ par carbonate : 12,0 mol d'acide, soit 12,0 × 97 = 1164 g ≈ 1,16 kg.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On veut préparer 250 mL d'une solution d'hydroxyde de baryum où [OH⁻] = 0,10 mol·L⁻¹. Quelle masse de Ba(OH)₂,8 H₂O (M = 315 g·mol⁻¹), en g, faut-il peser ? Chaque unité dissoute libère deux ions OH⁻. Arrondir au centième.",
+      "answerKey": {
+        "value": 3.94,
+        "tolerance": 0.02,
+        "unit": "g"
+      },
+      "explanation": "n(OH⁻) = 0,10 × 0,250 = 0,025 mol, soit 0,0125 mol de solide, car chaque unité en libère deux. m = 0,0125 × 315 ≈ 3,94 g ✓. Oublier ce facteur 2 donnerait 7,88 g.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 5,70 g de Na₃PO₄,12 H₂O (M = 380 g·mol⁻¹) dans 150 mL d'eau, puis on ajoute 50 mL d'acide chlorhydrique à 0,30 mol·L⁻¹. PO₄³⁻ + H₃O⁺ → HPO₄²⁻ + H₂O, totale. Quelle est la concentration finale en HPO₄²⁻, en mol·L⁻¹ ? Les volumes s'ajoutent.",
+      "answerKey": {
+        "value": 0.075,
+        "tolerance": 0.001,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(PO₄³⁻) = 5,70 / 380 = 0,015 mol et n(H₃O⁺) = 0,30 × 0,050 = 0,015 mol : les deux disparaissent et donnent 0,015 mol de HPO₄²⁻ dans 0,200 L, soit 0,075 mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un élève écrit : « CO₃²⁻ + 2 H₃O⁺ → H₂CO₃ + 2 H₂O, donc les couples sont H₂CO₃/CO₃²⁻ et H₃O⁺/H₂O. » Que faut-il corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H₂CO₃/CO₃²⁻ cache deux couples, via HCO₃⁻"
+        },
+        {
+          "id": "b",
+          "text": "Rien : les deux couples sont bien identifiés",
+          "misconceptionTag": "phys.acba.couple-deux-h-d-ecart"
+        },
+        {
+          "id": "c",
+          "text": "Le second couple doit être H₂O/OH⁻ et non H₃O⁺/H₂O",
+          "misconceptionTag": "phys.acba.couples-eau-confondus"
+        },
+        {
+          "id": "d",
+          "text": "H₂CO₃/CO₃²⁻ doit s'écrire CO₃²⁻/H₂CO₃",
+          "misconceptionTag": "phys.acba.symbole-couple-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "H₂CO₃ et CO₃²⁻ diffèrent de deux H⁺. Le bilan réunit deux transferts : couples HCO₃⁻/CO₃²⁻ puis H₂CO₃/HCO₃⁻, chacun avec H₃O⁺/H₂O.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une cuve de 500 L contient des ions H₃O⁺ de concentration inconnue. On y dissout 240 g de NaOH (M = 40 g·mol⁻¹), sans variation de volume ; la réaction H₃O⁺ + OH⁻ → 2 H₂O est totale et il reste [H₃O⁺] = 4,0 × 10⁻³ mol·L⁻¹. Quelle était la concentration initiale, en mol·L⁻¹ ?",
+      "answerKey": {
+        "value": 0.016,
+        "tolerance": 0.0002,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "n(OH⁻) = 240 / 40 = 6,0 mol ont consommé 6,0 mol de H₃O⁺. Il en reste 4,0 × 10⁻³ × 500 = 2,0 mol. Au départ : 8,0 mol, soit 8,0 / 500 = 0,016 mol·L⁻¹.",
+      "difficulty": 3
+    }
+  ]
+}
