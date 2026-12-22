@@ -1,0 +1,195 @@
+{
+  "title": "⭐⭐ Révision (type examen) : mesures croisées",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Quatre fioles sont préparées à partir de la même solution étalon de chlorure de potassium, puis complétées au trait. Associer chacune à sa conductance, toutes mesurées dans les mêmes conditions et dans le domaine où G est proportionnelle à C.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Fiole P : 2,0 mL d'étalon, fiole de 50 mL"
+        },
+        {
+          "id": "l2",
+          "text": "Fiole Q : 6,0 mL d'étalon, fiole de 100 mL"
+        },
+        {
+          "id": "l3",
+          "text": "Fiole R : 5,0 mL d'étalon, fiole de 50 mL"
+        },
+        {
+          "id": "l4",
+          "text": "Fiole S : 8,0 mL d'étalon, fiole de 100 mL"
+        },
+        {
+          "id": "r1",
+          "text": "G = 1,00 mS"
+        },
+        {
+          "id": "r2",
+          "text": "G = 0,60 mS"
+        },
+        {
+          "id": "r3",
+          "text": "G = 0,40 mS"
+        },
+        {
+          "id": "r4",
+          "text": "G = 0,80 mS"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "C est proportionnelle au volume prélevé divisé par le volume de la fiole : 0,040 ; 0,060 ; 0,100 ; 0,080. G suit le même ordre : 0,40 ; 0,60 ; 1,00 ; 0,80 mS. Le volume prélevé ne suffit pas à classer les solutions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un réservoir contient 2,0 L de diazote liquide (ρ = 0,81 kg·L⁻¹ ; M = 28 g·mol⁻¹). Il s'évapore entièrement. Quel volume le gaz occupe-t-il à 25 °C, où V_M = 24 L·mol⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,4·10³ L"
+        },
+        {
+          "id": "b",
+          "text": "2,0 L",
+          "misconceptionTag": "phys.qm.volume-molaire-tout-corps-pur"
+        },
+        {
+          "id": "c",
+          "text": "48 L"
+        },
+        {
+          "id": "d",
+          "text": "3,9·10⁴ L"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le liquide pèse 0,81 × 2,0 = 1,62 kg, soit n = 1620 / 28 ≈ 58 mol. Une fois gazeux, V = n · V_M = 58 × 24 ≈ 1,4·10³ L ✓. Le volume molaire des gaz ne s'applique pas au liquide de départ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec la même cellule : la solution A est traversée par 3,0 mA sous 2,0 V ; la solution B par 1,0 mA sous 0,50 V. Laquelle a la plus grande conductance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, car son intensité est trois fois plus grande",
+          "misconceptionTag": "phys.qm.conductance-jugee-sur-intensite"
+        },
+        {
+          "id": "b",
+          "text": "A, avec 0,67 kΩ contre 0,50 kΩ",
+          "misconceptionTag": "phys.qm.conductance-resistance-confondues"
+        },
+        {
+          "id": "c",
+          "text": "B, avec 2,0 mS contre 1,5 mS"
+        },
+        {
+          "id": "d",
+          "text": "Elles sont égales, la cellule étant la même"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "G = I / U : G(A) = 3,0 / 2,0 = 1,5 mS et G(B) = 1,0 / 0,50 = 2,0 mS. Les tensions diffèrent, l'intensité seule ne permet pas de comparer ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un flacon de 6,0 L d'un gaz inconnu, à 25 °C (V_M = 24 L·mol⁻¹), renferme 8,0 g de ce gaz. De quel gaz s'agit-il ? Masses molaires en g·mol⁻¹ : N₂ : 28 ; O₂ : 32 ; Ar : 40 ; CO₂ : 44.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le diazote N₂"
+        },
+        {
+          "id": "b",
+          "text": "L'argon Ar"
+        },
+        {
+          "id": "c",
+          "text": "Le dioxyde de carbone CO₂"
+        },
+        {
+          "id": "d",
+          "text": "Le dioxygène O₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n = V / V_M = 6,0 / 24 = 0,25 mol, donc M = m / n = 8,0 / 0,25 = 32 g·mol⁻¹ : c'est O₂ ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La gamme étalon commence à G = 0,14 mS. Une solution du même électrolyte, mesurée dans les mêmes conditions, donne G = 0,030 mS. Quelle démarche donne sa concentration sans sortir du domaine vérifié par les étalons ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter à la gamme des étalons encore plus dilués"
+        },
+        {
+          "id": "b",
+          "text": "Diluer la solution inconnue avant de la remesurer"
+        },
+        {
+          "id": "c",
+          "text": "Lire la droite sous son premier point de mesure"
+        },
+        {
+          "id": "d",
+          "text": "Chauffer la solution jusqu'à atteindre 0,14 mS",
+          "misconceptionTag": "phys.qm.etalonnage-conditions-differentes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La solution est plus diluée que tous les étalons : la diluer l'éloignerait encore du domaine. On ajoute des étalons plus dilués, pour que 0,030 mS tombe entre deux points mesurés. Sous le premier étalon, l'alignement n'a pas été vérifié ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une gamme de chlorure d'ammonium, mesurée sous U = 2,00 V, donne : C (mmol·L⁻¹) : 2,0 ; 4,0 ; 6,0 ; 8,0 et I (mA) : 0,60 ; 1,20 ; 1,80 ; 2,40. Une eau usée dont le seul électrolyte est le chlorure d'ammonium, diluée 10 fois puis mesurée dans les mêmes conditions, laisse passer 2,04 mA. Quelle est la concentration de l'eau usée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6,8 mmol·L⁻¹",
+          "misconceptionTag": "phys.qm.etalonnage-dilution-non-remontee"
+        },
+        {
+          "id": "b",
+          "text": "68 mmol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "0,68 mmol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "136 mmol·L⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les conductances G = I / U valent 0,30 ; 0,60 ; 0,90 ; 1,20 mS, soit G = 0,15 × C. La solution diluée a G = 2,04 / 2,00 = 1,02 mS, donc C_d = 6,8 mmol·L⁻¹, et l'eau usée C = 10 × 6,8 = 68 mmol·L⁻¹ ✓.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : l'enquêteur de la combustion",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "En manque de dioxygène, 4,4 g de propane C₃H₈ brûlent en ne formant que du carbone et de la vapeur d'eau. Quelle masse de suie se dépose ? Données : M(C₃H₈) = 44 ; M(C) = 12 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,2 g"
+        },
+        {
+          "id": "b",
+          "text": "3,6 g"
+        },
+        {
+          "id": "c",
+          "text": "4,4 g"
+        },
+        {
+          "id": "d",
+          "text": "13,2 g",
+          "misconceptionTag": "phys.anorg.combustion-incomplete-produits"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C₃H₈ + 2 O₂ → 3 C + 4 H₂O. n = 4,4 / 44 = 0,10 mol, donc 0,30 mol de C, soit 0,30 × 12 = 3,6 g ✓. Compter un seul C par molécule donne 1,2 g ; 13,2 g serait la masse de CO₂ d'une combustion complète.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève brûle 0,200 g d'un composé de C, H et O et obtient 0,440 g de CO₂ et 0,180 g de H₂O. Il écrit : m(C) = 12 × 0,440 / 44 = 0,120 g ; m(H) = 0,180 / 18 = 0,010 g ; m(O) = 0,200 − 0,120 − 0,010 = 0,070 g. Où est l'erreur de départ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans m(C) : il fallait utiliser le rapport 44 / 12"
+        },
+        {
+          "id": "b",
+          "text": "Dans m(O) : il fallait retrancher les masses m(CO₂) et m(H₂O)"
+        },
+        {
+          "id": "c",
+          "text": "Dans m(O) : il fallait retrancher le seul carbone"
+        },
+        {
+          "id": "d",
+          "text": "Dans m(H) : il fallait compter deux H par molécule d'eau"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque molécule d'eau porte deux H : m(H) = 2 × 0,180 / 18 = 0,020 g. La valeur de m(O) devient alors 0,060 g : son erreur n'était qu'une conséquence ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La combustion complète de 0,200 g d'un additif pour plastique donne 0,528 g de CO₂. Quel est son pourcentage massique de carbone ? Données : M(C) = 12 ; M(CO₂) = 44 g·mol⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "14,4 %"
+        },
+        {
+          "id": "b",
+          "text": "27,3 %",
+          "misconceptionTag": "phys.anorg.pourcentage-rapporte-au-produit"
+        },
+        {
+          "id": "c",
+          "text": "28,0 %"
+        },
+        {
+          "id": "d",
+          "text": "72,0 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "m(C) = 12 × 0,528 / 44 = 0,144 g, puis %C = 100 × 0,144 / 0,200 = 72,0 % ✓. Diviser par la masse de CO₂ donne 27,3 % ; 100 × 0,144 = 14,4 oublie la masse de l'échantillon ; 28,0 % est la part des autres éléments.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La combustion complète d'une mole d'un composé C₄HᵧO consomme 6 mol de dioxygène. Combien vaut y ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Coefficient de O₂ : x + y/4 − z/2 = 4 + y/4 − 0,5 = 6, donc y/4 = 2,5 et y = 10 ✓. Le composé est C₄H₁₀O.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La combustion de 0,0020 mol d'un monomère du nylon (C, H, N seulement) donne 0,528 g de CO₂, 0,288 g de H₂O et 48 mL de N₂. Données : M(CO₂) = 44 ; M(H₂O) = 18 g·mol⁻¹ ; V_M = 24 L·mol⁻¹. Quelle est sa formule brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₆H₁₆N₂"
+        },
+        {
+          "id": "b",
+          "text": "C₆H₈N₂",
+          "misconceptionTag": "phys.anorg.h-facteur-deux"
+        },
+        {
+          "id": "c",
+          "text": "C₆H₁₆N",
+          "misconceptionTag": "phys.anorg.azote-facteur-deux"
+        },
+        {
+          "id": "d",
+          "text": "C₃H₈N",
+          "misconceptionTag": "phys.anorg.pourcentages-suffisent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n(C) = 0,528 / 44 = 0,012 mol ; n(H) = 2 × 0,288 / 18 = 0,032 mol ; n(N) = 2 × 0,048 / 24 = 0,0040 mol. En divisant par 0,0020 mol : C₆H₁₆N₂ ✓. C₃H₈N a les mêmes proportions, mais la moitié des atomes ; C₆H₈N₂ oublie que H₂O porte deux H, et C₆H₁₆N que N₂ porte deux N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de formules semi-développées différentes à chaîne ouverte, avec une double liaison entre carbones, correspondent à C₅H₁₀ ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Chaîne de 5 carbones : double liaison en bout ou au milieu (2). Chaîne de 4 avec un méthyle : trois places distinctes pour la double liaison (3). Total : 5 ✓. Les voici : CH₂=CH–CH₂–CH₂–CH₃ ; CH₃–CH=CH–CH₂–CH₃ ; CH₂=C(CH₃)–CH₂–CH₃ ; CH₃–C(CH₃)=CH–CH₃ ; CH₃–CH(CH₃)–CH=CH₂.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "title": "⭐ Exercice : de la pesée à la solution",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un raccord en cuivre plongé dans une éprouvette fait monter l'eau de 7,00 cm³. Données : ρ(Cu) = 8,94 g·cm⁻³ ; M(Cu) = 63,5 g·mol⁻¹. Quelle quantité de cuivre contient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,986 mol"
+        },
+        {
+          "id": "b",
+          "text": "0,110 mol",
+          "misconceptionTag": "phys.qm.volume-divise-par-masse-molaire"
+        },
+        {
+          "id": "c",
+          "text": "62,6 mol"
+        },
+        {
+          "id": "d",
+          "text": "0,0123 mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m = ρ · V = 8,94 × 7,00 = 62,6 g, puis n = m / M = 62,6 / 63,5 ≈ 0,986 mol ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une réaction demande 0,0150 mol de glucose. On dispose d'une solution de glucose à 0,250 mol·L⁻¹. Quel volume de cette solution faut-il mesurer, en mL ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "mL"
+      },
+      "explanation": "De n = C · V on tire V = n / C = 0,0150 / 0,250 = 0,0600 L, soit 60 mL ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre les étapes d'une mesure de conductance, le montage étant câblé et le générateur réglé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relever la tension U et l'intensité I"
+        },
+        {
+          "id": "b",
+          "text": "Rincer les électrodes à l'eau distillée et les essuyer délicatement"
+        },
+        {
+          "id": "c",
+          "text": "Calculer le quotient G = I / U"
+        },
+        {
+          "id": "d",
+          "text": "Plonger les électrodes dans la solution à étudier"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On rince et on essuie d'abord pour ne pas polluer la solution, puis on plonge les électrodes. On lit alors U et I, et le calcul de G vient en dernier.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Cocher les affirmations exactes sur la conductance G d'une portion de solution électrolytique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "G s'exprime en siemens"
+        },
+        {
+          "id": "b",
+          "text": "G est égale au quotient U / I"
+        },
+        {
+          "id": "c",
+          "text": "G dépend de la température de la solution"
+        },
+        {
+          "id": "d",
+          "text": "G ne dépend que de la concentration"
+        },
+        {
+          "id": "e",
+          "text": "G est l'inverse de la résistance"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "G = 1 / R = I / U, en siemens. Sa valeur dépend de la concentration, mais aussi de l'électrolyte, de la cellule et de la température.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un tourneur veut un morceau de laiton qui renferme 0,500 mol de zinc. Ce laiton contient 35 % de zinc en masse et M(Zn) = 65,4 g·mol⁻¹. Quelle masse de laiton lui faut-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "32,7 g",
+          "misconceptionTag": "phys.qm.masse-totale-au-lieu-du-constituant"
+        },
+        {
+          "id": "b",
+          "text": "93,4 g"
+        },
+        {
+          "id": "c",
+          "text": "11,4 g"
+        },
+        {
+          "id": "d",
+          "text": "187 g"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse de zinc voulue est n · M = 0,500 × 65,4 = 32,7 g. Elle n'est que 35 % du laiton : m(laiton) = 32,7 / 0,35 ≈ 93,4 g ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La synthèse de l'ammoniac s'écrit N₂ + 3 H₂ → 2 NH₃. On veut obtenir 3,4 g d'ammoniac (M = 17 g·mol⁻¹), la réaction étant totale. Quel volume de dihydrogène faut-il, à 25 °C où V_M = 24 L·mol⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,8 L",
+          "misconceptionTag": "phys.qm.coefficients-stoechiometriques-ignores"
+        },
+        {
+          "id": "b",
+          "text": "3,2 L"
+        },
+        {
+          "id": "c",
+          "text": "14,4 L"
+        },
+        {
+          "id": "d",
+          "text": "7,2 L"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n(NH₃) = 3,4 / 17 = 0,20 mol. L'équation donne 3 H₂ pour 2 NH₃ : n(H₂) = 3 × 0,20 / 2 = 0,30 mol, soit V = 0,30 × 24 = 7,2 L ✓.",
+      "difficulty": 2
+    }
+  ]
+}
