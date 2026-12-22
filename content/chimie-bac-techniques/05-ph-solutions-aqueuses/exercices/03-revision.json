@@ -1,0 +1,135 @@
+{
+  "title": "⭐⭐ Révision (type examen) : relations et domaines de validité",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre le raisonnement qui établit pH = −log C pour un monoacide fort.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans [H₃O⁺] = [OH⁻] + C, négliger [OH⁻] si [OH⁻]/[H₃O⁺] ≤ 0,05"
+        },
+        {
+          "id": "b",
+          "text": "Recenser les deux sources d'ions H₃O⁺ : l'acide et l'eau"
+        },
+        {
+          "id": "c",
+          "text": "Prendre le logarithme de la relation simplifiée [H₃O⁺] = C"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer yf par C dans cette somme, car la réaction avec l'eau est totale"
+        },
+        {
+          "id": "e",
+          "text": "Écrire la somme des deux apports : [H₃O⁺] = [OH⁻] + yf"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On part des sources des ions, on écrit leur somme, on utilise la réaction totale, on approxime après contrôle, puis on passe au logarithme.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissout 1,12 g d'hydroxyde de potassium KOH (M = 56 g·mol⁻¹), base forte, pour obtenir 500 mL de solution à 25 °C. Calculer son pH, à 0,01 près.",
+      "answerKey": {
+        "value": 12.6,
+        "tolerance": 0.011
+      },
+      "explanation": "n = 1,12 / 56 = 0,020 mol et C = 0,040 mol·L⁻¹. pH = 14 + log 0,040 = 12,60.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de fois faut-il diluer une solution de soude de pH 12,6 pour obtenir un pH de 10,9, à 25 °C ? Répondre à 1 près.",
+      "answerKey": {
+        "value": 50,
+        "tolerance": 1
+      },
+      "explanation": "Le pH doit baisser de 1,7 : log n = 1,7, donc n = 50. Le pH final dépasse 8, la relation reste valable.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles affirmations sont exactes, à 25 °C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À même pH, un acide plus fort a la concentration la plus faible"
+        },
+        {
+          "id": "b",
+          "text": "À même concentration, la base la plus forte a le pH le plus bas"
+        },
+        {
+          "id": "c",
+          "text": "Pour un acide faible de pH 6,8, [OH⁻] est négligeable devant [H₃O⁺]"
+        },
+        {
+          "id": "d",
+          "text": "La relation pH = pKₑ + log C d'une base forte a un domaine de validité limité"
+        },
+        {
+          "id": "e",
+          "text": "Dans une solution de soude à 10⁻² mol·L⁻¹, [OH⁻] est négligeable devant [H₃O⁺]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Un acide plus fort fournit autant d'ions H₃O⁺ avec moins de matière. Pour une base, plus forte veut dire pH plus haut. À pH 6,8, le rapport [OH⁻]/[H₃O⁺] vaut 0,4. La relation d'une base forte suppose pH > 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On suppose la relation pH = ½ (pKₐ − log C) pour quatre solutions d'acides faibles. Pour laquelle n'est-elle pas utilisable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acide HF (pKₐ = 3,2) à 1,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Acide éthanoïque (pKₐ = 4,8) à 1,0·10⁻¹ mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "Acide cyanhydrique (pKₐ = 9,2) à 1,0·10⁻² mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "Acide hypochloreux (pKₐ = 7,5) à 5,0·10⁻² mol·L⁻¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour HF, le calcul donne pH 3,10 et τ_f = 10^(3,10 − 3,2) = 0,79, très au-dessus de 0,05. Les trois autres solutions vérifient τ_f < 0,05 et pH < 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "<svg viewBox=\"0 0 340 236\"><title>pH en fonction de −log C : acide fort (droite 1) et base forte (droite 2) à une température inconnue</title><line x1=\"50\" y1=\"186.5\" x2=\"310\" y2=\"186.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"173\" x2=\"310\" y2=\"173\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"159.5\" x2=\"310\" y2=\"159.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"146\" x2=\"310\" y2=\"146\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"132.5\" x2=\"310\" y2=\"132.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"119\" x2=\"310\" y2=\"119\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"105.5\" x2=\"310\" y2=\"105.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"92\" x2=\"310\" y2=\"92\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"78.5\" x2=\"310\" y2=\"78.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"65\" x2=\"310\" y2=\"65\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"51.5\" x2=\"310\" y2=\"51.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"38\" x2=\"310\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"24.5\" x2=\"310\" y2=\"24.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"102\" y1=\"200\" x2=\"102\" y2=\"24.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"154\" y1=\"200\" x2=\"154\" y2=\"24.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"206\" y1=\"200\" x2=\"206\" y2=\"24.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"258\" y1=\"200\" x2=\"258\" y2=\"24.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"310\" y1=\"200\" x2=\"310\" y2=\"24.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"50\" y1=\"200\" x2=\"320\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"14\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"326,200 318,196 318,204\" fill=\"#0f172a\"/><polygon points=\"50,8 46,16 54,16\" fill=\"#0f172a\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"50\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"102\" y1=\"200\" x2=\"102\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"102\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"154\" y1=\"200\" x2=\"154\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"154\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"206\" y1=\"200\" x2=\"206\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"206\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"258\" y1=\"200\" x2=\"258\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"258\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"310\" y1=\"200\" x2=\"310\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"310\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"46\" y1=\"186.5\" x2=\"50\" y2=\"186.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"190.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"46\" y1=\"173\" x2=\"50\" y2=\"173\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"177\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"46\" y1=\"159.5\" x2=\"50\" y2=\"159.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"163.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"46\" y1=\"146\" x2=\"50\" y2=\"146\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"150\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"46\" y1=\"132.5\" x2=\"50\" y2=\"132.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"136.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"46\" y1=\"119\" x2=\"50\" y2=\"119\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"123\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"46\" y1=\"105.5\" x2=\"50\" y2=\"105.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"109.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"46\" y1=\"92\" x2=\"50\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"96\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"46\" y1=\"78.5\" x2=\"50\" y2=\"78.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"82.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><line x1=\"46\" y1=\"65\" x2=\"50\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"69\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"46\" y1=\"51.5\" x2=\"50\" y2=\"51.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"55.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">11</text><line x1=\"46\" y1=\"38\" x2=\"50\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"42\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"46\" y1=\"24.5\" x2=\"50\" y2=\"24.5\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"42\" y=\"28.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">13</text><polyline points=\"102,186.5 310,132.5\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.5\"/><polyline points=\"102,38 310,92\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"102\" cy=\"186.5\" r=\"3.5\" fill=\"#d97706\"/><circle cx=\"102\" cy=\"38\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"154\" cy=\"173\" r=\"3.5\" fill=\"#d97706\"/><circle cx=\"154\" cy=\"51.5\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"206\" cy=\"159.5\" r=\"3.5\" fill=\"#d97706\"/><circle cx=\"206\" cy=\"65\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"258\" cy=\"146\" r=\"3.5\" fill=\"#d97706\"/><circle cx=\"258\" cy=\"78.5\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"310\" cy=\"132.5\" r=\"3.5\" fill=\"#d97706\"/><circle cx=\"310\" cy=\"92\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"316\" y=\"136.5\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(1)</text><text x=\"316\" y=\"96\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">(2)</text><text x=\"332\" y=\"232\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−log C</text><text x=\"58\" y=\"13\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">pH</text></svg>Le graphique donne, à une température inconnue, le pH de solutions d'un acide fort (droite 1) et d'une base forte (droite 2) en fonction de −log C. Quel est le pKₑ de l'eau à cette température ?",
+      "answerKey": {
+        "value": 13,
+        "tolerance": 0.05
+      },
+      "explanation": "Pour la base forte, pH = pKₑ + log C. Au point −log C = 2, on lit pH = 11, donc pKₑ = 11 + 2 = 13.",
+      "difficulty": 2
+    }
+  ]
+}
