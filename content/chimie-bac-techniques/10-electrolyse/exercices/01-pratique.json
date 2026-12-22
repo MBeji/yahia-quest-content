@@ -50,7 +50,8 @@
         },
         {
           "id": "c",
-          "text": "Ag + e⁻ → Ag⁺"
+          "text": "Ag + e⁻ → Ag⁺",
+          "misconceptionTag": "phys.redox.electrons-mauvais-cote"
         },
         {
           "id": "d",
@@ -62,13 +63,29 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
       "prompt": "Un courant constant de 150 mA traverse un électrolyseur pendant 2 h. Quelle quantité d'électricité, en coulombs, a circulé ?",
-      "answerKey": {
-        "value": 1080,
-        "tolerance": 1
-      },
-      "explanation": "I = 0,150 A et t = 7 200 s, donc Q = 0,150 × 7 200 = 1 080 C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 C",
+          "misconceptionTag": "phys.elyse.duree-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "0,300 C",
+          "misconceptionTag": "phys.elyse.duree-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "1 080 C"
+        },
+        {
+          "id": "d",
+          "text": "300 C"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "I = 0,150 A et t = 7 200 s, donc Q = 0,150 × 7 200 = 1 080 C. 300 vient de 150 × 2, en laissant les mA et les heures.",
       "difficulty": 1
     },
     {

@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "On affine une anode de cuivre qui contient 2,0 % d'argent en masse (le reste est du cuivre). Elle perd 10,00 g de métal au total, sous un courant constant de 2,0 A. Combien d'heures a duré l'électrolyse, à 0,01 h près ? M(Cu) = 63,5 g·mol⁻¹ ; F = 96 500 C·mol⁻¹.",
+      "prompt": "Une anode de cuivre impur perd 10,00 g pendant un affinage : 9,144 g de cuivre, 0,654 g de zinc et 0,202 g d'argent. Seul le cuivre se dépose à la cathode. Quelle masse, en g au centième, gagne-t-elle ? M(Cu) = 63,5 ; M(Zn) = 65,4 g·mol⁻¹.",
       "answerKey": {
-        "value": 4.14,
-        "tolerance": 0.02
+        "value": 9.78,
+        "tolerance": 0.01
       },
-      "explanation": "L'argent ne s'oxyde pas : seuls 9,80 g de cuivre passent en solution. n(Cu) = 0,1543 mol, Q = 2 × n × F = 29 790 C et t = 14 890 s ≈ 4,14 h.",
+      "explanation": "L'argent tombe dans la boue sans céder d'électrons. Le cuivre et le zinc en cèdent 2 par atome : 0,1440 + 0,0100 = 0,1540 mol d'atomes oxydés. La cathode reçoit autant d'électrons, donc réduit 0,1540 mol de Cu²⁺ : m = 0,1540 × 63,5 = 9,78 g.",
       "difficulty": 3
     },
     {
@@ -52,27 +52,27 @@
     },
     {
       "type": "multi",
-      "prompt": "250 mL de CuSO₄ à 0,20 mol·L⁻¹ sont électrolysés sur graphite (cuivre et dioxygène) sous 1,0 A pendant 4 825 s. Coche les résultats exacts. M(Cu) = 63,5 g·mol⁻¹ ; V_M = 24 L·mol⁻¹ ; F = 96 500 C·mol⁻¹ ; volume constant.",
+      "prompt": "250 mL de CuSO₄ à 0,20 mol·L⁻¹ sont électrolysés sur graphite (cuivre et dioxygène) sous 1,0 A pendant 2 895 s. Coche les résultats exacts. M(Cu) = 63,5 g·mol⁻¹ ; V_M = 24 L·mol⁻¹ ; F = 96 500 C·mol⁻¹ ; volume constant.",
       "options": [
         {
           "id": "a",
-          "text": "[Cu²⁺] finale = 0,10 mol·L⁻¹"
+          "text": "[Cu²⁺] finale = 0,14 mol·L⁻¹"
         },
         {
           "id": "b",
-          "text": "V(O₂) = 0,30 L"
+          "text": "V(O₂) = 0,18 L"
         },
         {
           "id": "c",
-          "text": "m(Cu) = 1,59 g"
+          "text": "m(Cu) = 0,95 g"
         },
         {
           "id": "d",
-          "text": "V(O₂) = 0,60 L"
+          "text": "V(O₂) = 0,36 L"
         },
         {
           "id": "e",
-          "text": "[Cu²⁺] finale = 0,15 mol·L⁻¹"
+          "text": "[Cu²⁺] finale = 0,08 mol·L⁻¹"
         }
       ],
       "answerKey": {
@@ -82,7 +82,7 @@
           "c"
         ]
       },
-      "explanation": "n(e⁻) = 0,050 mol ; n(Cu) = 0,025 mol, soit 1,59 g ; il reste 0,050 − 0,025 = 0,025 mol dans 0,25 L ; n(O₂) = 0,050/4 = 0,0125 mol.",
+      "explanation": "n(e⁻) = 0,030 mol ; n(Cu) = 0,015 mol, soit 0,95 g ; il reste 0,050 − 0,015 = 0,035 mol dans 0,25 L, soit 0,14 mol·L⁻¹ ; n(O₂) = 0,030/4 = 0,0075 mol, soit 0,18 L.",
       "difficulty": 3
     },
     {
@@ -98,7 +98,8 @@
         },
         {
           "id": "c",
-          "text": "0,365 g"
+          "text": "0,0091 g",
+          "misconceptionTag": "phys.elyse.duree-non-convertie"
         },
         {
           "id": "d",
@@ -110,27 +111,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour mesurer F, on électrolyse le sulfate de cuivre (II) à anode de cuivre sous 0,500 A pendant 30 min : la cathode gagne 0,296 g. Quelle valeur de F, en C·mol⁻¹, obtient-on ? M(Cu) = 63,5 g·mol⁻¹.",
+      "prompt": "Pour mesurer F, un élève électrolyse le sulfate de cuivre (II) à anode de cuivre sous 0,500 A pendant 40 min : la cathode gagne 0,395 g. Il annonce F ≈ 1,93·10⁵ C·mol⁻¹. Quelle erreur a-t-il commise ? M(Cu) = 63,5 g·mol⁻¹.",
       "options": [
         {
           "id": "a",
-          "text": "4,83·10⁴"
+          "text": "Il a divisé Q par n(Cu), sans compter 2 électrons par atome"
         },
         {
           "id": "b",
-          "text": "1,93·10⁵"
+          "text": "Il a calculé Q en laissant la durée de 40 min en minutes"
         },
         {
           "id": "c",
-          "text": "9,65·10⁴"
+          "text": "Il a compté 4 électrons par atome de cuivre au lieu de 2"
         },
         {
           "id": "d",
-          "text": "1,61·10³"
+          "text": "Il a pesé la cathode, alors qu'il fallait peser l'anode du montage"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Q = 900 C ; n(Cu) = 0,296/63,5 = 4,66·10⁻³ mol, soit 9,32·10⁻³ mol d'électrons ; F = Q / n(e⁻) ≈ 9,65·10⁴ C·mol⁻¹.",
+      "correctOption": "a",
+      "explanation": "Q = 0,500 × 2 400 = 1 200 C et n(Cu) = 0,395/63,5 = 6,22·10⁻³ mol. Q / n(Cu) = 1,93·10⁵ : c'est la charge pour une mole de cuivre, soit 2 F. Il faut diviser par n(e⁻) = 2 n(Cu), ce qui donne 9,65·10⁴ C·mol⁻¹. Avec 40 min non converties, on trouverait 60 fois moins.",
       "difficulty": 3
     }
   ]

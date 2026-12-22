@@ -1,6 +1,6 @@
 # 📜 Résumé : l'électrolyse
 
-- **Réaction imposée** : un générateur impose la réaction inverse d'une réaction spontanée ; elle s'arrête quand on ouvre le circuit.
+- **Réaction imposée** : un générateur impose une réaction, souvent l'inverse d'une réaction spontanée ; elle s'arrête quand on ouvre le circuit.
 - **Électrodes** : anode = oxydation, reliée au + ; cathode = réduction, reliée au − ; électrons dans les fils, ions en solution (cations vers la cathode).
 - **Électrodes inattaquables** : la solution fournit les réactifs et s'appauvrit ; avec un sulfate, l'eau s'oxyde : 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻.
 - **Anode soluble** : M → Mⁿ⁺ à l'anode, Mⁿ⁺ → M à la cathode ; concentration constante.
