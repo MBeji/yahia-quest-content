@@ -10,7 +10,7 @@ Le chauffagiste utilise du propane C₃H₈, l'agriculteur fait mûrir des fruit
 Ces trois gaz ne contiennent que C et H : pourquoi ne les range-t-on pas ensemble ?
 
 ::: definition
-**Hydrocarbure aliphatique (aliphatic hydrocarbon)** — Composé à chaîne carbonée ouverte ou fermée, sans noyau benzénique, formé seulement de carbone et d'hydrogène. L'**alcane**, saturé, n'a que des liaisons simples : CₙH₂ₙ₊₂. L'**éthène** (alcène), insaturé, a une liaison double C=C : CₙH₂ₙ. L'**éthyne** (alcyne), insaturé, a une liaison triple C≡C : CₙH₂ₙ₋₂.
+**Hydrocarbure aliphatique (aliphatic hydrocarbon)** — Composé à chaîne carbonée ouverte ou fermée, sans noyau benzénique, formé seulement de carbone et d'hydrogène. À chaîne ouverte : l'**alcane**, saturé, n'a que des liaisons simples, CₙH₂ₙ₊₂. L'**éthène** (alcène), insaturé, a une liaison double C=C : CₙH₂ₙ. L'**éthyne** (alcyne), insaturé, a une liaison triple C≡C : CₙH₂ₙ₋₂.
 :::
 
 ::: figure À deux carbones, chaque liaison C–C de plus enlève deux atomes d'hydrogène
@@ -21,18 +21,20 @@ Ces trois gaz ne contiennent que C et H : pourquoi ne les range-t-on pas ensembl
 <g stroke="#b45309" stroke-width="2.5" fill="none"><path d="M290 55 L322 55 M290 62 L322 62 M290 69 L322 69"/></g>
 <g stroke="#0f172a" stroke-width="2" fill="none"><path d="M270 62 L258 62 M342 62 L354 62"/></g>
 <g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="28" y="67">C</text><text x="84" y="67">C</text><text x="28" y="29">H</text><text x="28" y="104">H</text><text x="84" y="29">H</text><text x="84" y="104">H</text><text x="154" y="67">C</text><text x="206" y="67">C</text><text x="126" y="34">H</text><text x="126" y="100">H</text><text x="234" y="34">H</text><text x="234" y="100">H</text><text x="280" y="67">C</text><text x="332" y="67">C</text><text x="252" y="67">H</text><text x="361" y="67">H</text></g>
-<g font-size="11" fill="#0f172a" text-anchor="middle"><text x="0" y="66">H</text><text x="112" y="66">H</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="0" y="67">H</text><text x="112" y="67">H</text></g>
 <g font-size="12" font-weight="700" text-anchor="middle"><text x="56" y="128" fill="#0f172a">éthane C₂H₆</text><text x="180" y="128" fill="#0f6e56">éthène C₂H₄</text><text x="306" y="128" fill="#b45309">éthyne C₂H₂</text></g>
 </svg>
 :::
 
 Sur la figure, les deux carbones échangent chaque fois deux H contre une liaison de plus entre eux : le carbone garde ses quatre liaisons.
 
-::: exemple Trouver la famille d'un hydrocarbure à chaîne ouverte, C₆H₁₂, à une seule liaison multiple au plus
+::: exemple Trouver la famille d'un hydrocarbure par sa combustion
 
-1. Un alcane à 6 carbones aurait 2 × 6 + 2 = 14 hydrogènes.
-2. Il en manque 14 − 12 = 2 : il y a une liaison double.
-3. C'est donc un éthène, CₙH₂ₙ avec n = 6.
+Une mole d'un hydrocarbure à chaîne ouverte, à une seule liaison multiple, donne 8 mol de CO₂ et 7 mol de H₂O.
+
+1. Chaque CO₂ emporte un carbone, chaque H₂O deux hydrogènes : la formule est C₈H₁₄.
+2. L'alcane à 8 carbones aurait 2 × 8 + 2 = 18 hydrogènes : il en manque 18 − 14 = 4.
+3. C'est un éthyne, CₙH₂ₙ₋₂ avec n = 8.
 
 :::
 
@@ -43,8 +45,8 @@ Sur la figure, les deux carbones échangent chaque fois deux H contre une liaiso
 ::: methode
 **Identifier la famille d'un hydrocarbure à chaîne ouverte.**
 
-1. Calculer 2n + 2, le nombre de H de l'alcane.
-2. Compter les H manquants.
+1. Trouver la formule (ici par la combustion).
+2. Compter les H qui manquent par rapport à 2n + 2, l'alcane.
 3. 0 : alcane ; 2 : éthène ; 4 : éthyne (une seule liaison multiple).
 
 Cas limite : avec deux liaisons doubles, il manque aussi 4 H. La formule seule ne suffit alors plus : il faut l'enchaînement.
@@ -101,12 +103,12 @@ Dans le tableau, seule l'addition réunit les deux réactifs en une molécule.
 Cas limite : la substitution peut se répéter, jusqu'à CCl₄ pour le méthane ; le produit est alors un mélange de dérivés chlorés.
 :::
 
-::: verifie À toi : avec le dibrome
-Écris la réaction du dibrome qui remplace un seul H du butane. Le but-2-ène, lui, donnerait-il aussi deux produits ?
+::: verifie À toi : propane et propène
+Le propane et le propène peuvent-ils tous deux brûler ? Peuvent-ils tous deux fixer une molécule d'eau ?
 
 ---
 
-C₄H₁₀ + Br₂ → C₄H₉Br + **HBr** : substitution, deux produits. Le but-2-ène a une liaison double : C₄H₈ + Br₂ → C₄H₈Br₂, **un seul produit**, par addition.
+**Brûler : oui**, comme tout hydrocarbure ; pour le propène, 2 C₃H₆ + 9 O₂ → 6 CO₂ + 6 H₂O. **Fixer l'eau : le propène seul**, car l'addition demande une liaison multiple.
 :::
 
 ::: retenir
@@ -147,11 +149,11 @@ L'alcane, sans groupe fonctionnel, n'est pas dans le tableau. Aldéhydes et cét
 
 Les deux cadres de la figure sont indépendants : la molécule réagit comme un éthène et comme un alcool.
 
-::: exemple Lire les groupes de CH₃–O–CH₂–CHO
+::: exemple Prévoir les réactions de CH₂=CH–CH₂–CHO
 
-1. Aucune liaison multiple entre carbones.
-2. Premier oxygène : lié à deux carbones, sans C=O sur eux : éther-oxyde.
-3. Second oxygène : double liaison avec un carbone qui porte un H : aldéhyde.
+1. Liaison C=C : la molécule donne des additions, comme un éthène.
+2. Groupe –CHO : elle précipite avec la D.N.P.H. et rosit le réactif de Schiff, comme un aldéhyde.
+3. Aucun –O– sur le carbone du C=O ni groupe –OH : ni acide ni ester, elle n'estérifie pas un acide. Chaque groupe apporte ses propres réactions.
 
 :::
 
@@ -183,11 +185,11 @@ Un groupe fonctionnel fait la famille ; =O et –O– sur le même carbone forme
 
 ## 🪞 L'isomérie de fonction
 
-Deux flacons contiennent chacun un liquide de formule C₅H₁₀O₂ : l'un sent le fruit, l'autre a une odeur âcre et désagréable.
+Deux flacons contiennent chacun un liquide de formule C₄H₈O : l'un rosit le réactif de Schiff, l'autre non.
 Comment deux corps de même formule brute peuvent-ils être si différents ?
 
 ::: definition
-**Isomères de fonction (functional isomers)** — Composés de même formule brute qui portent des groupes fonctionnels différents sur des chaînes carbonées de même nature (toutes linéaires ou toutes ramifiées).
+**Isomères de fonction (functional isomers)** — Composés de même formule brute qui portent des groupes fonctionnels différents sur des chaînes carbonées de même nature (toutes linéaires ou toutes ramifiées). Beaucoup d'ouvrages n'exigent pas cette condition sur les chaînes ; le manuel, lui, la pose.
 :::
 
 ::: figure Trois types d'isomérie : ce qui change d'un composé à l'autre
@@ -201,11 +203,11 @@ Comment deux corps de même formule brute peuvent-ils être si différents ?
 
 Les trois cases de la figure ont en commun la formule brute ; on les distingue par ce qui change.
 
-::: exemple Comparer des composés C₅H₁₀O₂
+::: exemple Relier les composés carbonylés saturés C₄H₈O
 
-1. CH₃–CH₂–CH₂–CH₂–COOH (acide) et CH₃–COO–CH₂–CH₂–CH₃ (ester) : deux groupes différents, chaînes linéaires : isomères de fonction.
-2. CH₃–CH₂–CH₂–CH₂–COOH et CH₃–CH(CH₃)–CH₂–COOH : même fonction, squelettes différents : isomères de chaîne.
-3. Formule de contrôle : les trois composés comptent 5 C, 10 H et 2 O.
+1. Chaîne linéaire, C=O au bout : CH₃–CH₂–CH₂–CHO ; C=O à l'intérieur : CH₃–CH₂–CO–CH₃. Chaîne ramifiée : CH₃–CH(CH₃)–CHO.
+2. Le premier et le deuxième : un aldéhyde et une cétone, deux chaînes linéaires : isomères de fonction.
+3. Le premier et le troisième : deux aldéhydes, squelettes différents : isomères de chaîne.
 
 :::
 
@@ -214,7 +216,7 @@ Les trois cases de la figure ont en commun la formule brute ; on les distingue p
 :::
 
 ::: propriete
-**Les couples à connaître** (aliphatiques, à chaîne ouverte) : alcool et éther-oxyde (CₙH₂ₙ₊₂O) ; aldéhyde et cétone (CₙH₂ₙO) ; acide carboxylique et ester (CₙH₂ₙO₂).
+**Les couples à connaître** (aliphatiques saturés, à chaîne ouverte) : alcool et éther-oxyde (CₙH₂ₙ₊₂O) ; aldéhyde et cétone (CₙH₂ₙO) ; acide carboxylique et ester (CₙH₂ₙO₂).
 Cas limite : à 2 carbones, CₙH₂ₙO ne donne que l'éthanal, car une cétone en demande trois.
 :::
 
@@ -232,35 +234,35 @@ Isomères de fonction : même formule brute, fonctions différentes (avec des ch
 
 ## ⚖️ Retrouver une formule brute
 
-Une analyse indique : composé saturé à un seul oxygène, M = 86 g·mol⁻¹, et le composé réagit avec la D.N.P.H.
+Une analyse indique : composé oxygéné saturé, M = 102 g·mol⁻¹, et sa solution aqueuse fait virer le BBT au jaune.
 Comment remonter à la formule sans dessiner au hasard ?
 
 ::: definition
 **Formule générale d'une famille saturée** — Alcool et éther-oxyde : CₙH₂ₙ₊₂O, M = 14n + 18. Aldéhyde et cétone : CₙH₂ₙO, M = 14n + 16. Acide et ester : CₙH₂ₙO₂, M = 14n + 32 (M en g·mol⁻¹ ; C : 12, H : 1, O : 16).
 :::
 
-Choisir la famille d'abord, puis résoudre une équation en n : on peut partir de M, d'un pourcentage massique (%O = masse d'oxygène / M) ou d'une combustion.
+Pour chaque famille possible, résoudre une équation en n : on peut partir de M, d'un pourcentage massique (%O = masse d'oxygène / M) ou d'une combustion.
 
-::: exemple Retrouver la formule de ce composé
+::: exemple Choisir entre deux familles pour M = 102 g·mol⁻¹
 
-1. Positif à la D.N.P.H. : un C=O, donc un aldéhyde ou une cétone : CₙH₂ₙO.
-2. 14n + 16 = 86, d'où n = 5.
-3. Formule brute : C₅H₁₀O. Contrôle : %O = 16/86 = 18,6 %.
+1. Les familles saturées oxygénées à essayer : CₙH₂ₙ₊₂O, CₙH₂ₙO et CₙH₂ₙO₂.
+2. Alcool ou éther-oxyde : 14n + 18 = 102 donne n = 6, soit C₆H₁₄O : possible. Aldéhyde ou cétone : 14n + 16 = 102 donne n ≈ 6,1 : impossible. Acide ou ester : 14n + 32 = 102 donne n = 5, soit C₅H₁₀O₂ : possible.
+3. Le BBT vire au jaune : c'est un acide, donc C₅H₁₀O₂. Contrôle : %O = 32/102 = 31,4 %.
 
 :::
 
 ::: piege
-**Erreur : donner CₙH₂ₙ₊₂O à un composé carbonylé.** La liaison double C=O retire deux H : on trouverait ici 14n + 18 = 86, soit n non entier.
+**Erreur : donner CₙH₂ₙ₊₂O à un composé carbonylé.** La liaison double C=O retire deux H : pour un aldéhyde de M = 58 g·mol⁻¹, on écrirait 14n + 18 = 58, soit n non entier, au lieu de 14n + 16 = 58, soit n = 3.
 :::
 
 ::: methode
 **De la donnée à la formule.**
 
-1. Choisir la famille (test, énoncé).
-2. Écrire la formule générale et M en fonction de n.
-3. Résoudre avec M, %O ou une combustion, et vérifier que n est entier.
+1. Lister les familles possibles (test, énoncé).
+2. Pour chacune, écrire M en fonction de n et résoudre avec M, %O ou une combustion : n doit être entier.
+3. Trancher par un test et contrôler le résultat.
 
-Cas limite : un n non entier signale que la famille choisie est fausse, ou le composé insaturé.
+Cas limite : un n non entier signale que la famille choisie est fausse, ou le composé insaturé. Un n entier ne suffit pas : deux familles peuvent convenir, et c'est un test qui tranche.
 :::
 
 ::: verifie À toi : par la combustion
@@ -286,11 +288,11 @@ Que devient la molécule quand on lui ajoute de l'eau, et que donnerait un éthy
 
 Le but-1-ène donne deux alcools, le **butan-2-ol** (majoritaire) et le butan-1-ol ; de même, le prop-1-ène donne surtout le **propan-2-ol**. L'**éthyne** (acétylène) donne l'**éthanal** ; les autres éthynes donnent une **cétone**.
 
-::: exemple Hydrater le prop-1-yne
+::: exemple Quel éthyne donne CH₃–CH(CH₃)–CO–CH₃ ?
 
-1. Le prop-1-yne CH₃–C≡CH est un éthyne autre que l'acétylène : on attend une cétone.
-2. L'oxygène se fixe sur un carbone de la triple liaison qui a deux voisins carbonés.
-3. CH₃–C≡CH + H₂O → CH₃–CO–CH₃, la propan-2-one.
+1. L'eau s'additionne sans toucher au squelette : l'éthyne a les mêmes 5 carbones, ramifiés de la même façon.
+2. Le carbone du C=O appartenait à la triple liaison. L'autre carbone de cette liaison ne peut pas être le CH ramifié, déjà lié à trois carbones : c'est celui du CH₃ de droite.
+3. CH₃–CH(CH₃)–C≡CH + H₂O → CH₃–CH(CH₃)–CO–CH₃ : c'est le 3-méthylbut-1-yne.
 
 :::
 
@@ -337,11 +339,12 @@ Comment un alcool se transforme-t-il en aldéhyde, en cétone ou en acide sans c
 
 Le manuel n'écrit qu'un [O] dans le passage à l'acide, par simplification ; les atomes exigent deux.
 
-::: exemple Oxyder le 2-méthylpropan-1-ol avec un excès d'oxydant
+::: exemple Oxyder CH₃–CO–CH₂–CH₂–CH₂–OH avec un excès d'oxydant
 
-1. Le carbone de –OH est un CH₂ : alcool primaire.
-2. En excès, on va jusqu'à l'acide, en conservant le squelette ramifié.
-3. (CH₃)₂CH–CH₂–OH + 2 [O] → (CH₃)₂CH–COOH + H₂O, l'acide 2-méthylpropanoïque.
+1. La molécule a deux groupes : une cétone et un alcool.
+2. La cétone ne s'oxyde pas ainsi : elle reste en place.
+3. Le carbone de –OH est un CH₂ : alcool primaire, qui va jusqu'à l'acide.
+4. CH₃–CO–CH₂–CH₂–CH₂–OH + 2 [O] → CH₃–CO–CH₂–CH₂–COOH + H₂O.
 
 :::
 
@@ -352,19 +355,20 @@ Le manuel n'écrit qu'un [O] dans le passage à l'acide, par simplification ; le
 ::: methode
 **Prévoir le produit.**
 
-1. Lire la classe de l'alcool.
-2. Primaire : aldéhyde (défaut) ou acide (excès). Secondaire : cétone.
-3. Garder le même squelette de carbones.
+1. Repérer les groupes de la molécule.
+2. Laisser en place une cétone, qui ne s'oxyde pas ainsi.
+3. Lire la classe de l'alcool : primaire, aldéhyde (défaut) ou acide (excès) ; secondaire, cétone.
+4. Écrire l'équation en gardant le même squelette de carbones.
 
-Cas limite : un alcool tertiaire ne subit pas d'oxydation ménagée.
+Cas limite : ni un alcool tertiaire ni une cétone ne subissent d'oxydation ménagée.
 :::
 
-::: verifie À toi : en sens inverse
-Quel alcool faut-il oxyder, avec un excès d'oxydant, pour obtenir l'acide hexanoïque ?
+::: verifie À toi : compter les [O]
+On oxyde CH₃–CH(OH)–CH₂–CH₂–OH avec un excès d'oxydant. Quel est le produit, et combien de [O] faut-il par molécule ?
 
 ---
 
-L'alcool **primaire** de même chaîne, le **hexan-1-ol** : C₅H₁₁–CH₂–OH + 2 [O] → C₅H₁₁–COOH + H₂O.
+Le –OH du CH est secondaire : une cétone, avec un [O]. Le –OH du CH₂ est primaire : un acide, avec 2 [O]. Il en faut **trois** : CH₃–CH(OH)–CH₂–CH₂–OH + 3 [O] → **CH₃–CO–CH₂–COOH** + 2 H₂O.
 :::
 
 ::: retenir
@@ -386,12 +390,12 @@ Comment choisir la bonne transformation ?
 <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="6" y="8" width="90" height="30" rx="8"/><rect x="134" y="8" width="90" height="30" rx="8"/><rect x="262" y="8" width="90" height="30" rx="8"/><rect x="6" y="96" width="90" height="30" rx="8"/><rect x="134" y="96" width="90" height="30" rx="8"/><rect x="262" y="96" width="90" height="30" rx="8"/><rect x="6" y="186" width="90" height="30" rx="8"/><rect x="134" y="186" width="90" height="30" rx="8"/></g>
 <g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="51" y="28">éthyne</text><text x="179" y="28">éthène</text><text x="307" y="28">éther-oxyde</text><text x="51" y="116">cétone</text><text x="179" y="116">alcool</text><text x="307" y="116">ester</text><text x="51" y="206">aldéhyde</text><text x="179" y="206">acide</text></g>
 <g stroke="#0f172a" stroke-width="1.8" fill="none" marker-end="url(#fl-ch9)"><path d="M51 40 L51 92"/><path d="M6 24 C-22 50 -22 170 4 200"/><path d="M170 40 L170 92"/><path d="M188 94 L188 42"/><path d="M226 100 L274 42"/><path d="M132 111 L100 111"/><path d="M152 128 L84 182"/><path d="M100 201 L130 201"/><path d="M226 119 L260 119"/><path d="M200 184 L264 130"/></g>
-<g font-size="10" font-weight="700" fill="#0f6e56" text-anchor="middle"><text x="74" y="70">+ H₂O</text><text x="146" y="70">+ H₂O</text><text x="210" y="70">− H₂O</text><text x="276" y="72">2 alcools</text><text x="116" y="106">[O]</text><text x="134" y="158">[O]</text><text x="115" y="196">[O]</text></g>
-<g font-size="10" font-weight="700" fill="#b45309" text-anchor="middle"><text x="24" y="158">C₂H₂ seul</text><text x="272" y="156">estérification</text></g>
+<g font-size="10" font-weight="700" fill="#0f6e56" text-anchor="middle"><text x="74" y="70">+ H₂O</text><text x="146" y="70">+ H₂O</text><text x="210" y="70">− H₂O</text><text x="286" y="72">2 alcools</text><text x="118" y="102">[O]</text><text x="134" y="158">[O]</text><text x="113" y="192">[O]</text></g>
+<g font-size="10" font-weight="700" fill="#b45309" text-anchor="middle"><text x="24" y="158">C₂H₂ seul</text><text x="286" y="156">estérification</text></g>
 </svg>
 :::
 
-Sur la figure, la flèche courbe de gauche ne vaut que pour l'acétylène. La flèche de l'alcool vers l'ester se complète par celle de l'acide : il faut les deux réactifs, l'acide et l'alcool.
+Sur la figure, la flèche courbe de gauche ne vaut que pour l'acétylène. Vers la cétone, l'alcool est secondaire ; vers l'aldéhyde, il est primaire. La flèche de l'alcool vers l'ester se complète par celle de l'acide : il faut les deux réactifs, l'acide et l'alcool.
 
 ::: exemple Préparer le propanoate d'éthyle avec du propan-1-ol et de l'éthanol
 

@@ -6,5 +6,5 @@
 - **Isomérie de fonction** : même formule brute, groupes différents, chaînes de même nature ; alcool/éther, aldéhyde/cétone, acide/ester.
 - **Formule brute** : CₙH₂ₙ₊₂O (M = 14n + 18), CₙH₂ₙO (14n + 16), CₙH₂ₙO₂ (14n + 32), en g·mol⁻¹.
 - **Hydratation** : éthène → alcool ; acétylène → éthanal ; autre éthyne → cétone.
-- **Oxydation ménagée** : primaire → aldéhyde puis acide (excès, 2 [O]) ; secondaire → cétone ; chaîne conservée.
+- **Oxydation ménagée** : primaire → aldéhyde puis acide (excès, 2 [O]) ; secondaire → cétone, qui ne s'oxyde pas plus loin ; chaîne conservée.
 - **Déshydratation et estérification** : une molécule → éthène ; deux → éther-oxyde ; acide + alcool ⇆ ester + eau.
