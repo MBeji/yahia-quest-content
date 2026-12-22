@@ -1,0 +1,202 @@
+{
+  "title": "⭐ Exercice : les gestes du contrôleur",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On veut calculer la concentration en Fe²⁺ d'un échantillon dosé par le permanganate. Cocher les données indispensables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le volume de la prise d'essai"
+        },
+        {
+          "id": "b",
+          "text": "La concentration du permanganate"
+        },
+        {
+          "id": "c",
+          "text": "Le volume de permanganate à l'équivalence"
+        },
+        {
+          "id": "d",
+          "text": "Le volume d'acide sulfurique ajouté en excès"
+        },
+        {
+          "id": "e",
+          "text": "Les coefficients de l'équation de dosage"
+        },
+        {
+          "id": "f",
+          "text": "Le volume d'eau distillée ajouté dans l'erlenmeyer"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le calcul utilise n(Fe²⁺) = 5 × C × V_E, puis divise par le volume de la prise d'essai : ces quatre données suffisent ✓. L'acide en excès et l'eau ajoutée ne changent pas la quantité d'ions Fe²⁺ prélevée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lors d'un dosage manganimétrique, à quoi sert l'acide sulfurique ajouté à la prise d'essai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il oxyde les ions Fe²⁺ avant le début du dosage"
+        },
+        {
+          "id": "b",
+          "text": "Il sert d'indicateur en colorant la fin du dosage"
+        },
+        {
+          "id": "c",
+          "text": "Il complète la prise d'essai au volume voulu"
+        },
+        {
+          "id": "d",
+          "text": "Il fournit les ions H₃O⁺ que la réaction consomme"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O consomme des ions H₃O⁺, que l'acide apporte en excès ✓. L'oxydant est MnO₄⁻, qui sert aussi d'indicateur.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Ranger les opérations de préparation de la burette, avant le dosage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplir de réactif titrant au-dessus du zéro"
+        },
+        {
+          "id": "b",
+          "text": "Rincer à l'eau distillée"
+        },
+        {
+          "id": "c",
+          "text": "Ouvrir le robinet pour amener le niveau au zéro"
+        },
+        {
+          "id": "d",
+          "text": "Rincer avec un peu de réactif titrant"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On lave d'abord à l'eau, puis on chasse l'eau avec le réactif lui-même, pour qu'il ne soit pas dilué. On remplit au-dessus du zéro, puis on ajuste le zéro en ouvrant le robinet.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un dosage montre que 10,0 mL d'un bain de décapage contiennent 1,50 × 10⁻³ mol d'ions Fe²⁺. La cuve en contient 200 L. Quelle masse de fer dissous renferme-t-elle, en kg ? M(Fe) = 56 g·mol⁻¹.",
+      "answerKey": {
+        "value": 1.68,
+        "tolerance": 0.01,
+        "unit": "kg"
+      },
+      "explanation": "La cuve contient 200 / 0,0100 = 20 000 fois le prélèvement : n = 20 000 × 1,50 × 10⁻³ = 30,0 mol, soit m = 30,0 × 56 = 1680 g = 1,68 kg ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après l'ajout d'une goutte de réactif titrant, la teinte continue d'évoluer pendant plusieurs minutes. Que faut-il en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réaction est trop lente pour servir au dosage"
+        },
+        {
+          "id": "b",
+          "text": "On peut continuer : la réaction finira de toute façon",
+          "misconceptionTag": "phys.dos.reaction-lente-acceptee"
+        },
+        {
+          "id": "c",
+          "text": "L'indicateur est usé, il suffit d'en rajouter"
+        },
+        {
+          "id": "d",
+          "text": "La prise d'essai est trop petite pour ce dosage"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On lit la fin du dosage goutte après goutte : la transformation doit être instantanée. Si elle traîne, on verse trop de titrant avant que la teinte réponde ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer à chaque mélange ce qui reste en excès après la réaction H₃O⁺ + OH⁻ → 2 H₂O.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "10,0 mL d'acide chlorhydrique à 0,10 mol·L⁻¹ et 6,0 mL de soude à 0,20 mol·L⁻¹"
+        },
+        {
+          "id": "l2",
+          "text": "20,0 mL d'acide chlorhydrique à 0,050 mol·L⁻¹ et 8,0 mL de soude à 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "l3",
+          "text": "15,0 mL d'acide nitrique à 0,080 mol·L⁻¹ et 12,0 mL de soude à 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "l4",
+          "text": "5,0 mL d'acide nitrique à 0,30 mol·L⁻¹ et 40,0 mL de potasse à 0,050 mol·L⁻¹"
+        },
+        {
+          "id": "r1",
+          "text": "0,20 mmol d'ions OH⁻"
+        },
+        {
+          "id": "r2",
+          "text": "0,20 mmol d'ions H₃O⁺"
+        },
+        {
+          "id": "r3",
+          "text": "Aucun des deux ions"
+        },
+        {
+          "id": "r4",
+          "text": "0,50 mmol d'ions OH⁻"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Premier mélange : 1,0 mmol de H₃O⁺ et 1,2 mmol de OH⁻. Deuxième : 1,0 et 0,80. Troisième : 1,2 et 1,2, l'équivalence. Quatrième : 1,5 et 2,0.",
+      "difficulty": 2
+    }
+  ]
+}
