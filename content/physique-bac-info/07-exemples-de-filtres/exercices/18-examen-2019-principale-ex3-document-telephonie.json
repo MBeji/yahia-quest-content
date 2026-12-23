@@ -1,0 +1,141 @@
+{
+  "title": "🏛️ Bac 2019 principale · Physique, exercice 3 ⭐⭐ : document sur le filtrage des lignes téléphoniques",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Document « Condensateur de filtrage des lignes téléphoniques ». « envoyant le signal à travers un ensemble de circuits électroniques qui modifient son spectre de fréquences et/ou sa phase ». Pour un filtre du cours, quelles grandeurs, étudiées en fonction de la fréquence, décrivent ces deux effets ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La période T = 1/N et le déphasage Δφ = φ_S − φ_E"
+        },
+        {
+          "id": "b",
+          "text": "La transmittance T = U_Sm/U_Em et le déphasage Δφ = φ_S − φ_E"
+        },
+        {
+          "id": "c",
+          "text": "La transmittance T = U_Sm/U_Em et la constante de temps τ = RC"
+        },
+        {
+          "id": "d",
+          "text": "La constante de temps τ = RC et la période T = 1/N"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La transmittance indique comment l'amplitude de chaque fréquence est conservée ou atténuée (action sur le spectre), et Δφ comment la sortie est décalée par rapport à l'entrée (action sur la phase) ✓. Le piège courant : confondre la transmittance, rapport d'amplitudes, avec la période d'un signal, qu'un filtre ne change pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Condensateur de filtrage des lignes téléphoniques ». « Lors d'un appel téléphonique, l'utilisateur crée, par l'intermédiaire du microphone, un signal électrique […] à cause de parasitages (ondes électromagnétiques…), on retrouve également sur la ligne des signaux supplémentaires ». Un technicien relève sur la ligne une composante de 1 kHz et une autre de 800 kHz (valeurs d'illustration). D'où peut venir chacune ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 kHz : d'un parasitage capté par la ligne ; 800 kHz : du microphone"
+        },
+        {
+          "id": "b",
+          "text": "Les deux : du microphone, qui crée toutes les fréquences de la ligne"
+        },
+        {
+          "id": "c",
+          "text": "Les deux : d'un parasitage, le microphone ne créant aucun signal électrique"
+        },
+        {
+          "id": "d",
+          "text": "1 kHz : du microphone ; 800 kHz : d'un parasitage capté par la ligne"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le microphone ne fournit que des fréquences comprises entre 300 et 4000 Hz : 1 kHz en fait partie. 800 kHz est très au-dessus : c'est un signal de haute fréquence dû au parasitage ✓. Le piège courant : attribuer au microphone tout ce qui circule sur la ligne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Condensateur de filtrage des lignes téléphoniques ». Le texte nomme « passe-bas » le filtre ajouté « afin d'éliminer les signaux parasites ». Quelle justification explique que ce type convienne ici ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il transmet les basses fréquences de la voix et atténue les hautes fréquences des parasites"
+        },
+        {
+          "id": "b",
+          "text": "Il transmet les hautes fréquences de la voix et atténue les basses fréquences des parasites"
+        },
+        {
+          "id": "c",
+          "text": "Il transmet les tensions de faible amplitude et atténue les tensions de grande amplitude"
+        },
+        {
+          "id": "d",
+          "text": "Il transmet les tensions de grande amplitude et atténue les tensions de faible amplitude"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La voix occupe la bande 300 à 4000 Hz et les parasites sont à des fréquences bien plus hautes : il faut laisser passer le bas du spectre et atténuer le haut ✓. Le piège courant : croire qu'un filtre trie les signaux selon leur amplitude, alors qu'il les trie selon leur fréquence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Condensateur de filtrage des lignes téléphoniques ». « En pratique, cela est réalisé par un condensateur placé dans les prises téléphoniques. » Ce filtre, fait d'un condensateur associé à la résistance de la ligne, est-il actif ou passif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Actif : le condensateur se charge et fournit au signal de l'énergie nouvelle"
+        },
+        {
+          "id": "b",
+          "text": "Actif : il agit sur le spectre du signal qui circule sur la ligne"
+        },
+        {
+          "id": "c",
+          "text": "Passif : il n'utilise aucune alimentation et n'amplifie pas le signal"
+        },
+        {
+          "id": "d",
+          "text": "Passif : il ne modifie ni l'amplitude ni la phase des signaux de la ligne"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un filtre actif contient un composant alimenté, comme un amplificateur opérationnel. Ici on n'a qu'un condensateur et la résistance de la ligne : le filtre est passif et sa transmittance ne dépasse pas 1 ✓. Le piège courant : prendre la restitution de l'énergie d'un condensateur pour une amplification.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document « Condensateur de filtrage des lignes téléphoniques ». On modélise le filtre par un résistor R et un condensateur C. On veut visualiser le signal d'entrée sur la voie Y₁ et le signal de sortie sur la voie Y₂ d'un oscilloscope bicourbe, masse commune. Quel montage ci-dessous éliminerait les parasites de haute fréquence avec le bon branchement ?\n\n<svg viewBox=\"0 0 340 364\"><title>Quatre montages à un résistor R et un condensateur C avec une ligne de masse ; entrée à gauche, sortie à droite. Montage (1) : C en série, R entre la ligne et la masse, voie Y1 à l'entrée et Y2 à la sortie. Montage (2) : R en série, C entre la ligne et la masse, Y2 à l'entrée et Y1 à la sortie. Montage (3) : R en série, C entre la ligne et la masse, Y1 à l'entrée et Y2 à la sortie. Montage (4) : C en série, R entre la ligne et la masse, Y2 à l'entrée et Y1 à la sortie</title><text x=\"80.0\" y=\"12.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Montage (1)</text><circle cx=\"10.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"10.0\" y1=\"52.0\" x2=\"40.0\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"52.0\" x2=\"57.0\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"38.0\" x2=\"57.0\" y2=\"66.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"67.0\" y1=\"38.0\" x2=\"67.0\" y2=\"66.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"32.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"67.0\" y1=\"52.0\" x2=\"150.0\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"52.0\" x2=\"110.0\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"101\" y=\"78\" width=\"18\" height=\"40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"132.0\" y=\"102.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"110.0\" y1=\"118.0\" x2=\"110.0\" y2=\"142.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"150.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"10.0\" y1=\"142.0\" x2=\"150.0\" y2=\"142.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"10.0\" cy=\"142.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"150.0\" cy=\"142.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"75.0\" y1=\"142.0\" x2=\"75.0\" y2=\"151.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"151.0\" x2=\"88.0\" y2=\"151.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"151.0\" x2=\"61.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"73.0\" y1=\"151.0\" x2=\"68.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"151.0\" x2=\"75.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"151.0\" x2=\"82.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"10.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₁</text><text x=\"150.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₂</text><text x=\"26.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">entrée</text><text x=\"140.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sortie</text><text x=\"252.0\" y=\"12.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Montage (2)</text><circle cx=\"182.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"182.0\" y1=\"52.0\" x2=\"212.0\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"212\" y=\"43\" width=\"44\" height=\"18\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"234.0\" y=\"38.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"256.0\" y1=\"52.0\" x2=\"322.0\" y2=\"52.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"282.0\" y1=\"52.0\" x2=\"282.0\" y2=\"91.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"267.0\" y1=\"91.0\" x2=\"297.0\" y2=\"91.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"267.0\" y1=\"101.0\" x2=\"297.0\" y2=\"101.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"304.0\" y=\"101.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"282.0\" y1=\"101.0\" x2=\"282.0\" y2=\"142.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"282.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"322.0\" cy=\"52.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"182.0\" y1=\"142.0\" x2=\"322.0\" y2=\"142.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"182.0\" cy=\"142.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"322.0\" cy=\"142.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"247.0\" y1=\"142.0\" x2=\"247.0\" y2=\"151.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"234.0\" y1=\"151.0\" x2=\"260.0\" y2=\"151.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"151.0\" x2=\"233.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"245.0\" y1=\"151.0\" x2=\"240.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"252.0\" y1=\"151.0\" x2=\"247.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"259.0\" y1=\"151.0\" x2=\"254.0\" y2=\"158.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₂</text><text x=\"322.0\" y=\"42.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₁</text><text x=\"198.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">entrée</text><text x=\"312.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sortie</text><text x=\"80.0\" y=\"192.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Montage (3)</text><circle cx=\"10.0\" cy=\"232.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"10.0\" y1=\"232.0\" x2=\"40.0\" y2=\"232.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"223\" width=\"44\" height=\"18\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"62.0\" y=\"218.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"84.0\" y1=\"232.0\" x2=\"150.0\" y2=\"232.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"232.0\" x2=\"110.0\" y2=\"271.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"271.0\" x2=\"125.0\" y2=\"271.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"281.0\" x2=\"125.0\" y2=\"281.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"281.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"110.0\" y1=\"281.0\" x2=\"110.0\" y2=\"322.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"232.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"150.0\" cy=\"232.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"10.0\" y1=\"322.0\" x2=\"150.0\" y2=\"322.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"10.0\" cy=\"322.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"150.0\" cy=\"322.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"75.0\" y1=\"322.0\" x2=\"75.0\" y2=\"331.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"331.0\" x2=\"88.0\" y2=\"331.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"331.0\" x2=\"61.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"73.0\" y1=\"331.0\" x2=\"68.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"331.0\" x2=\"75.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"331.0\" x2=\"82.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"10.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₁</text><text x=\"150.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₂</text><text x=\"26.0\" y=\"340.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">entrée</text><text x=\"140.0\" y=\"340.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sortie</text><text x=\"252.0\" y=\"192.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Montage (4)</text><circle cx=\"182.0\" cy=\"232.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"182.0\" y1=\"232.0\" x2=\"212.0\" y2=\"232.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"232.0\" x2=\"229.0\" y2=\"232.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"229.0\" y1=\"218.0\" x2=\"229.0\" y2=\"246.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"239.0\" y1=\"218.0\" x2=\"239.0\" y2=\"246.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"212.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><line x1=\"239.0\" y1=\"232.0\" x2=\"322.0\" y2=\"232.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"282.0\" y1=\"232.0\" x2=\"282.0\" y2=\"258.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"273\" y=\"258\" width=\"18\" height=\"40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"304.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"282.0\" y1=\"298.0\" x2=\"282.0\" y2=\"322.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"282.0\" cy=\"232.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"322.0\" cy=\"232.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"182.0\" y1=\"322.0\" x2=\"322.0\" y2=\"322.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"182.0\" cy=\"322.0\" r=\"3.5\" fill=\"#0f172a\"/><circle cx=\"322.0\" cy=\"322.0\" r=\"3.5\" fill=\"#0f172a\"/><line x1=\"247.0\" y1=\"322.0\" x2=\"247.0\" y2=\"331.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"234.0\" y1=\"331.0\" x2=\"260.0\" y2=\"331.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"238.0\" y1=\"331.0\" x2=\"233.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"245.0\" y1=\"331.0\" x2=\"240.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"252.0\" y1=\"331.0\" x2=\"247.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"259.0\" y1=\"331.0\" x2=\"254.0\" y2=\"338.0\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"182.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₂</text><text x=\"322.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Y₁</text><text x=\"198.0\" y=\"340.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">entrée</text><text x=\"312.0\" y=\"340.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sortie</text><line x1=\"170.0\" y1=\"4.0\" x2=\"170.0\" y2=\"356.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><line x1=\"4.0\" y1=\"179.0\" x2=\"336.0\" y2=\"179.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le montage (1)"
+        },
+        {
+          "id": "b",
+          "text": "Le montage (3)"
+        },
+        {
+          "id": "c",
+          "text": "Le montage (2)"
+        },
+        {
+          "id": "d",
+          "text": "Le montage (4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un passe-bas RC, le résistor est en série et le condensateur entre la ligne et la masse : la sortie est prise aux bornes de C, dont l'impédance 1/(Cω) devient très faible en haute fréquence. La voie Y₁ se relie à l'entrée et la voie Y₂ à la sortie ✓. Le piège courant : mettre le condensateur en série, ce qui réalise un passe-haut.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Document « Condensateur de filtrage des lignes téléphoniques ». Le filtre passe-bas est un circuit RC du premier ordre de fréquence de coupure N_h = 4,0 kHz (valeur d'illustration), de transmittance T = 1/√(1 + (N/N_h)²). Calculer la transmittance pour un signal parasite de 40 kHz (valeur d'illustration), avec trois chiffres après la virgule.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.003,
+        "unit": "sans unité"
+      },
+      "explanation": "N/N_h = 40/4,0 = 10, donc T = 1/√(1 + 10²) = 1/√101 = 0,0995, soit environ 0,100 : il ne passe qu'un dixième de l'amplitude, le parasite est atténué sans disparaître ✓. Le piège courant : croire que la coupure arrête tout, alors que le gain d'un premier ordre décroît progressivement.",
+      "difficulty": 2
+    }
+  ]
+}
