@@ -1,0 +1,98 @@
+{
+  "title": "🏛️ Bac 2011 principale · Membranes de pile à combustible ⭐⭐⭐ : vitesses du mécanisme bielle-manivelle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Unité de préparation de membranes, dispositif d'entraînement du poinçon : le moteur Mt2 entraîne l'arbre (31), qui porte le pignon (32). Ce pignon engrène intérieurement avec la couronne (3), liée à l'arbre (4).\nDonnées : N31 = 1 500 tr/min ; Z32 = 40 dents ; Z3 = 120 dents.\nCalcule la vitesse de rotation N4 de l'arbre (4), en tr/min.\n<svg viewBox=\"0 0 220 190\"><title>Pignon (32) engrenant à l'intérieur de la couronne (3)</title><circle cx=\"110\" cy=\"100\" r=\"75\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"150\" r=\"25\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"100\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"150\" r=\"3\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"110\" y=\"62\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">couronne (3)</text><text x=\"110\" y=\"121\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">pignon (32)</text></svg>",
+      "answerKey": {
+        "value": 500,
+        "unit": "tr/min"
+      },
+      "explanation": "La menante est le pignon (32) : r = Z32 / Z3 = 40 / 120 = 1/3. Donc N4 = 1 500 × 1/3 = 500 tr/min. La roue menée, plus grande, tourne moins vite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de préparation de membranes, dispositif d'entraînement du poinçon : la manivelle (13), de rayon R13 = OA = 30 mm, est entraînée par l'arbre (4). La chaîne est la suivante : arbre moteur à N31 = 1 500 tr/min, pignon de Z32 = 40 dents, couronne de Z3 = 120 dents liée à l'arbre (4).\nCalcule la norme de la vitesse du point A de la manivelle par rapport au bâti, en m/s, arrondie au centième.\n<svg viewBox=\"0 0 240 262\"><title>Schéma bielle-manivelle : pivot O, point A de la manivelle, point B du coulisseau guidé verticalement</title><line x1=\"100\" y1=\"8\" x2=\"100\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"8 3 2 3\"/><line x1=\"100\" y1=\"40\" x2=\"134\" y2=\"112\" stroke=\"#1d4ed8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"112\" x2=\"104\" y2=\"205\" stroke=\"#15803d\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"88\" y=\"192\" width=\"32\" height=\"44\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"84\" y1=\"175\" x2=\"84\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"175\" x2=\"124\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"205\" x2=\"104\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"40\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"112\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"205\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 133 27 A 36 36 0 0 1 136 45\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"135,52 132,43 140,44\" fill=\"#0f172a\"/><text x=\"86\" y=\"36\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150\" y=\"116\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"68\" y=\"209\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150\" y=\"80\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">manivelle (13)</text><text x=\"132\" y=\"160\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">bielle (16)</text><text x=\"132\" y=\"225\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">coulisseau (20)</text></svg>",
+      "answerKey": {
+        "value": 1.57,
+        "tolerance": 0.01,
+        "unit": "m/s"
+      },
+      "explanation": "N4 = 1 500 × 40 / 120 = 500 tr/min, donc ω = 2π × 500 / 60 ≈ 52,36 rad/s. Avec R en mètre : V_A = ω × R = 52,36 × 0,030 ≈ 1,57 m/s. Le sujet arrondit ensuite cette valeur à 1,6 m/s pour le tracé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Unité de préparation de membranes, dispositif d'entraînement du poinçon : la manivelle OA tourne autour de O dans le sens indiqué sur le schéma. Dans cette position, comment tracer le vecteur vitesse du point A de la manivelle par rapport au bâti ?\n<svg viewBox=\"0 0 240 262\"><title>Schéma bielle-manivelle : pivot O, point A de la manivelle, point B du coulisseau guidé verticalement</title><line x1=\"100\" y1=\"8\" x2=\"100\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"8 3 2 3\"/><line x1=\"100\" y1=\"40\" x2=\"134\" y2=\"112\" stroke=\"#1d4ed8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"112\" x2=\"104\" y2=\"205\" stroke=\"#15803d\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"88\" y=\"192\" width=\"32\" height=\"44\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"84\" y1=\"175\" x2=\"84\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"175\" x2=\"124\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"205\" x2=\"104\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"40\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"112\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"205\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 133 27 A 36 36 0 0 1 136 45\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"135,52 132,43 140,44\" fill=\"#0f172a\"/><text x=\"86\" y=\"36\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150\" y=\"116\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"68\" y=\"209\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150\" y=\"80\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">manivelle (13)</text><text x=\"132\" y=\"160\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">bielle (16)</text><text x=\"132\" y=\"225\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">coulisseau (20)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perpendiculaire à (OA), dirigé vers le haut et la droite"
+        },
+        {
+          "id": "b",
+          "text": "Porté par (AB), dirigé vers le bas, en direction de B"
+        },
+        {
+          "id": "c",
+          "text": "Porté par (AB), dirigé vers le haut, à l'opposé de B"
+        },
+        {
+          "id": "d",
+          "text": "Perpendiculaire à (OA), dirigé vers le bas et la gauche"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A décrit un cercle de centre O : sa vitesse est tangente à ce cercle, donc perpendiculaire à (OA), et dans le sens de la rotation. Ici A, placé en bas à droite de O, part vers le bas et la gauche. La droite (AB) sert à projeter les vitesses, pas à orienter celle de A.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Unité de préparation de membranes, dispositif d'entraînement du poinçon : on connaît le vecteur vitesse du point A de la manivelle, tracé à l'échelle. On veut construire graphiquement la vitesse du point B du coulisseau (20), guidé verticalement, par l'équiprojectivité sur la bielle AB. Remets les étapes dans l'ordre.\n<svg viewBox=\"0 0 240 262\"><title>Schéma bielle-manivelle : pivot O, point A de la manivelle, point B du coulisseau guidé verticalement</title><line x1=\"100\" y1=\"8\" x2=\"100\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"8 3 2 3\"/><line x1=\"100\" y1=\"40\" x2=\"134\" y2=\"112\" stroke=\"#1d4ed8\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"112\" x2=\"104\" y2=\"205\" stroke=\"#15803d\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"88\" y=\"192\" width=\"32\" height=\"44\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"84\" y1=\"175\" x2=\"84\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"175\" x2=\"124\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"205\" x2=\"104\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"40\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"134\" cy=\"112\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"205\" r=\"4.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 133 27 A 36 36 0 0 1 136 45\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"135,52 132,43 140,44\" fill=\"#0f172a\"/><text x=\"86\" y=\"36\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"150\" y=\"116\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"68\" y=\"209\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150\" y=\"80\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">manivelle (13)</text><text x=\"132\" y=\"160\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#15803d\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">bielle (16)</text><text x=\"132\" y=\"225\" font-size=\"10\" font-weight=\"600\" text-anchor=\"start\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">coulisseau (20)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tracer en B le support vertical de la vitesse cherchée, et la droite (AB)"
+        },
+        {
+          "id": "b",
+          "text": "Reporter en B, sur (AB), la projection obtenue en A, même sens"
+        },
+        {
+          "id": "c",
+          "text": "Mener de l'extrémité du report la perpendiculaire à (AB) jusqu'au support vertical"
+        },
+        {
+          "id": "d",
+          "text": "Projeter orthogonalement la vitesse de A sur la droite (AB)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "d",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "On pose d'abord les droites utiles : (AB) et le support vertical en B, imposé par la glissière. On projette ensuite la vitesse de A sur (AB), on reporte cette projection en B (projections égales), puis la perpendiculaire à (AB) menée de son extrémité coupe le support : c'est l'extrémité de la vitesse de B.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Unité de préparation de membranes, dispositif d'entraînement du poinçon : le cahier des charges limite la vitesse de choc du poinçon à 1,2 m/s ; le poinçon se déplace avec le coulisseau (20), au point B. On se place dans la position particulière où la manivelle OA est perpendiculaire à l'axe de coulissement.\nDonnées : OA = R13 = 30 mm ; Z32 = 40 dents ; Z3 = 120 dents (pignon (32) menant la couronne (3), liée à la manivelle).\nQuelle vitesse maximale N31 de l'arbre moteur respecterait cette limite dans cette position ? Réponds en tr/min, arrondie à l'unité par défaut.",
+      "answerKey": {
+        "value": 1145,
+        "tolerance": 2,
+        "unit": "tr/min"
+      },
+      "explanation": "Dans cette position, les vitesses de A et de B sont toutes deux parallèles à l'axe : elles font le même angle avec (AB), donc V_B = V_A = ω × R. Il faut ω ≤ 1,2 / 0,030 = 40 rad/s, soit N4 ≤ 40 × 60 / (2π) ≈ 381,97 tr/min. En remontant l'engrenage, N31 ≤ 3 × 381,97 ≈ 1 145,9 : on retient 1145 tr/min.",
+      "difficulty": 3
+    }
+  ]
+}
