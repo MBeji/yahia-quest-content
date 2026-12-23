@@ -83,23 +83,23 @@
       "options": [
         {
           "id": "a",
-          "text": "C – A₂ – A₄ – A₅, de longueur 2200 m"
+          "text": "C-A₂-A₄-A₅, de longueur 2200 m"
         },
         {
           "id": "b",
-          "text": "C – A₂ – A₆ – A₅, de longueur 2500 m"
+          "text": "C-A₂-A₆-A₅, de longueur 2500 m"
         },
         {
           "id": "c",
-          "text": "C – A₃ – A₄ – A₅, de longueur 2000 m"
+          "text": "C-A₃-A₄-A₅, de longueur 2000 m"
         },
         {
           "id": "d",
-          "text": "C – A₁ – A₆ – A₅, de longueur 3200 m"
+          "text": "C-A₁-A₆-A₅, de longueur 3200 m"
         }
       ],
       "correctOption": "c",
-      "explanation": "A₅ n'est voisin que de A₄ et de A₆. La chaîne C-A₃-A₄-A₅ pèse 900 + 600 + 500 = 2000 m ; l'algorithme de Dijkstra, mené depuis C, confirme qu'aucune chaîne vers A₅ n'est plus courte. Une chaîne qui atteint A₅ en trois tronçons n'est pas forcément minimale : il faut comparer les poids, et non compter les arêtes.",
+      "explanation": "A₅ n'est voisin que de A₄ et de A₆. Par A₄, la meilleure chaîne est C-A₃-A₄-A₅, de poids 900 + 600 + 500 = 2000 m ; par A₆, la meilleure est C-A₂-A₆-A₅, de poids 900 + 700 + 900 = 2500 m. La plus courte pèse donc 2000 m. Une chaîne qui atteint A₅ en trois tronçons n'est pas forcément minimale : il faut comparer les poids, et non compter les arêtes.",
       "difficulty": 2
     }
   ]

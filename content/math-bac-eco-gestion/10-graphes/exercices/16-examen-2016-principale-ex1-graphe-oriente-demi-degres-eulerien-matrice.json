@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2016 · session principale · Exercice 1 ⭐⭐ : graphe orienté : demi-degrés, chaîne et cycle eulériens, matrice associée",
+  "title": "🏛️ Bac 2016 · session principale · Exercice 1 ⭐⭐ : graphe orienté : arcs sortants et entrants, chaîne et cycle eulériens, matrice associée",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les arcs sortants se comptent à leur origine. De B part l'arc vers D ; de C partent les arcs vers A et vers B ; de D partent les arcs vers A et vers C. Les demi-degrés sortants cherchés sont 1 ; 2 ; 2.",
+      "explanation": "Les arcs sortants se comptent à leur origine. De B part l'arc vers D ; de C partent les arcs vers A et vers B ; de D partent les arcs vers A et vers C. Les valeurs cherchées de d⁺ sont 1 ; 2 ; 2.",
       "difficulty": 1
     },
     {
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Les arcs entrants se comptent à leur extrémité, là où arrive la flèche. A reçoit les arcs venant de C et de D ; B ceux venant de A et de C ; D ceux venant de A et de B. Les demi-degrés entrants cherchés sont 2 ; 2 ; 2.",
+      "explanation": "Les arcs entrants se comptent à leur extrémité, là où arrive la flèche. A reçoit les arcs venant de C et de D ; B ceux venant de A et de C ; D ceux venant de A et de B. Les valeurs cherchées de d⁻ sont 2 ; 2 ; 2.",
       "difficulty": 1
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le graphe orienté (G) ci-dessous a pour sommets A, B, C et D. On note d⁺ le nombre d'arcs sortants et d⁻ le nombre d'arcs entrants. On propose pour matrice associée, sommets dans l'ordre alphabétique, N = (0 1 1 1 ; 0 0 0 1 ; 1 1 0 0 ; 1 0 1 0). Qu'en est-il ?\n<svg viewBox=\"0 0 320 250\"><title>Graphe orienté de sommets A, B, C, D à sept arcs</title><line x1=\"83\" y1=\"50\" x2=\"237\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,50 228,54 228,46\" fill=\"#0f172a\"/><path d=\"M 66 62.4 Q 46 125 66 187.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"66,187.6 59.5,180.3 67.1,177.8\" fill=\"#0f172a\"/><path d=\"M 74 187.6 Q 94 125 74 62.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"74,62.4 80.5,69.7 72.9,72.2\" fill=\"#0f172a\"/><line x1=\"83\" y1=\"200\" x2=\"237\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,200 228,204 228,196\" fill=\"#0f172a\"/><line x1=\"250\" y1=\"187\" x2=\"250\" y2=\"63\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"250,63 254,72 246,72\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"58.3\" x2=\"80\" y2=\"191.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,191.7 84.3,182.8 89.5,189\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"191.7\" x2=\"80\" y2=\"58.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,58.3 89.5,61 84.3,67.2\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"250\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"70\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text></svg>",
+      "prompt": "Le graphe orienté (G) ci-dessous a pour sommets A, B, C et D. On propose pour matrice associée, sommets dans l'ordre alphabétique, N = (0 1 1 1 ; 0 0 0 1 ; 1 1 0 0 ; 1 0 1 0). Qu'en est-il ?\n<svg viewBox=\"0 0 320 250\"><title>Graphe orienté de sommets A, B, C, D à sept arcs</title><line x1=\"83\" y1=\"50\" x2=\"237\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,50 228,54 228,46\" fill=\"#0f172a\"/><path d=\"M 66 62.4 Q 46 125 66 187.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"66,187.6 59.5,180.3 67.1,177.8\" fill=\"#0f172a\"/><path d=\"M 74 187.6 Q 94 125 74 62.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"74,62.4 80.5,69.7 72.9,72.2\" fill=\"#0f172a\"/><line x1=\"83\" y1=\"200\" x2=\"237\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"237,200 228,204 228,196\" fill=\"#0f172a\"/><line x1=\"250\" y1=\"187\" x2=\"250\" y2=\"63\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"250,63 254,72 246,72\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"58.3\" x2=\"80\" y2=\"191.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,191.7 84.3,182.8 89.5,189\" fill=\"#0f172a\"/><line x1=\"240\" y1=\"191.7\" x2=\"80\" y2=\"58.3\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"80,58.3 89.5,61 84.3,67.2\" fill=\"#0f172a\"/><circle cx=\"70\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"54.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"250\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"70\" cy=\"200\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"70\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text></svg>",
       "options": [
         {
           "id": "a",
@@ -87,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "Fausse : elle n'est pas symétrique par rapport à sa diagonale"
+          "text": "Fausse : la matrice associée à un graphe est toujours symétrique"
         },
         {
           "id": "c",
