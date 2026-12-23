@@ -1,0 +1,149 @@
+{
+  "title": "🏛️ Bac 2019 contrôle · Exercice 2 ⭐⭐⭐ : Une recherche récursive à analyser",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "DEF FN Quoi(T : Tab ; a, deb, fin : entier)\nm ← (deb + fin) Div 2\nSi (deb > fin) Alors Quoi ← faux\nSinon Si (T[m] = a) Alors Quoi ← vrai\nSinon Si (T[m] > a) Alors Quoi ← FN Quoi(T, a, deb, m − 1)\nSinon Quoi ← FN Quoi(T, a, m + 1, fin)\nFin Si\nQuel est le type de retour de Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "entier"
+        },
+        {
+          "id": "b",
+          "text": "booléen"
+        },
+        {
+          "id": "c",
+          "text": "chaîne"
+        },
+        {
+          "id": "d",
+          "text": "caractère"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction rend vrai ou faux : son type de retour est booléen ✓. L'erreur typique est de répondre entier, parce que le tableau et les paramètres sont des entiers.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "DEF FN Quoi(T : Tab ; a, deb, fin : entier)\nm ← (deb + fin) Div 2\nSi (deb > fin) Alors Quoi ← faux\nSinon Si (T[m] = a) Alors Quoi ← vrai\nSinon Si (T[m] > a) Alors Quoi ← FN Quoi(T, a, deb, m − 1)\nSinon Quoi ← FN Quoi(T, a, m + 1, fin)\nFin Si\nT = [−2, 3, 6, 10, 12] est trié (indices 1 à 5). Que rend Quoi(T, 6, 1, 5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vrai, dès le premier appel"
+        },
+        {
+          "id": "b",
+          "text": "vrai, seulement au deuxième appel"
+        },
+        {
+          "id": "c",
+          "text": "faux, au deuxième appel"
+        },
+        {
+          "id": "d",
+          "text": "faux, au troisième appel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m = (1 + 5) Div 2 = 3 et T[3] = 6 = a : le premier appel rend vrai ✓. L'erreur typique est de continuer la recherche alors que le milieu est la valeur cherchée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "DEF FN Quoi(T : Tab ; a, deb, fin : entier)\nm ← (deb + fin) Div 2\nSi (deb > fin) Alors Quoi ← faux\nSinon Si (T[m] = a) Alors Quoi ← vrai\nSinon Si (T[m] > a) Alors Quoi ← FN Quoi(T, a, deb, m − 1)\nSinon Quoi ← FN Quoi(T, a, m + 1, fin)\nFin Si\nT = [−2, 3, 4, 10, 12] est trié (indices 1 à 5). On appelle Quoi(T, 6, 1, 5). Quelle suite de couples (deb, fin) est examinée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 5), (4, 5), (4, 4)"
+        },
+        {
+          "id": "b",
+          "text": "(1, 5), (3, 5), (3, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(1, 5), (4, 5), (4, 3)"
+        },
+        {
+          "id": "d",
+          "text": "(1, 5), (1, 2), (2, 2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Appel (1, 5) : m = 3 et T[3] = 4 < 6, donc appel (4, 5). Puis m = 4 et T[4] = 10 > 6 : appel (4, 3). Là deb > fin : faux ✓. Garder le milieu dans le sous-tableau, ou partir à gauche, sont les erreurs classiques.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "DEF FN Quoi(T : Tab ; a, deb, fin : entier)\nm ← (deb + fin) Div 2\nSi (deb > fin) Alors Quoi ← faux\nSinon Si (T[m] = a) Alors Quoi ← vrai\nSinon Si (T[m] > a) Alors Quoi ← FN Quoi(T, a, deb, m − 1)\nSinon Quoi ← FN Quoi(T, a, m + 1, fin)\nFin Si\nLe tableau T est trié dans l'ordre croissant. Quel est le rôle de Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donner l'indice de a dans T[deb..fin]"
+        },
+        {
+          "id": "b",
+          "text": "Vérifier si a figure dans T[deb..fin]"
+        },
+        {
+          "id": "c",
+          "text": "Compter les occurrences de a dans T[deb..fin]"
+        },
+        {
+          "id": "d",
+          "text": "Trier T[deb..fin] autour de la valeur a"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction compare a à l'élément du milieu puis garde une seule moitié : elle cherche a par dichotomie ✓. Elle ne rend pas d'indice, ne compte rien et ne modifie pas T.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "DEF FN Quoi(T : Tab ; a, deb, fin : entier)\nm ← (deb + fin) Div 2\nSi (deb ≥ fin) Alors Quoi ← faux\nSinon Si (T[m] = a) Alors Quoi ← vrai\nSinon Si (T[m] > a) Alors Quoi ← FN Quoi(T, a, deb, m − 1)\nSinon Quoi ← FN Quoi(T, a, m + 1, fin)\nFin Si\nLe test d'arrêt a été changé en (deb ≥ fin). T = [−2, 3, 6, 10, 12] (indices 1 à 5) et l'on appelle Quoi(T, a, 1, 5). Pour quelles valeurs de a, présentes dans T, rend-elle faux à tort ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        },
+        {
+          "id": "e",
+          "text": "12"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Avec deb ≥ fin, un sous-tableau d'un seul élément est rejeté sans être comparé. Pour 3, on passe par (1, 2) puis (2, 2) : faux. Pour 12, par (4, 5) puis (5, 5) : faux ✓. Les valeurs −2, 6 et 10 sont trouvées au milieu d'un sous-tableau d'au moins deux éléments.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "DEF FN Quoi(T : Tab ; a, deb, fin : entier)\nm ← (deb + fin) Div 2\nSi (deb > fin) Alors Quoi ← faux\nSinon Si (T[m] = a) Alors Quoi ← vrai\nSinon Si (T[m] > a) Alors Quoi ← FN Quoi(T, a, deb, m − 1)\nSinon Quoi ← FN Quoi(T, a, m + 1, fin)\nFin Si\nT = [−2, 3, 6, 10, 12] (indices 1 à 5). Combien d'appels, le premier compris, lance Quoi(T, 20, 1, 5) ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Les couples sont (1, 5), (4, 5), (5, 5), puis (6, 5) : deb > fin, on rend faux. Soit 4 appels ✓. L'erreur typique est d'oublier le dernier appel, celui qui constate que le sous-tableau est vide.",
+      "difficulty": 3
+    }
+  ]
+}
