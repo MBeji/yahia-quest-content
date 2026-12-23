@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**123 subjects · 1298 chapters · 7334 exercises · 6 themes · 0 stub(s)**
+**123 subjects · 1301 chapters · 7355 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -97,7 +97,7 @@
 | `arabic-6eme` | اللغة العربية | 6eme-base | ar | 19 | 95 | 19 |
 | `english-6eme` | English | 6eme-base | en | 7 | 57 | 7 |
 | `french-6eme` | Français | 6eme-base | fr | 8 | 73 | 8 |
-| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 9 | 36 | 9 |
+| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 12 | 48 | 12 |
 | `math-7eme` | الرياضيات | 7eme-base | ar | 13 | 78 | 13 |
 | `french-7eme` | Français | 7eme-base | fr | 12 | 60 | 12 |
 | `arabic-7eme` | العربية | 7eme-base | ar | 17 | 102 | 17 |
@@ -131,7 +131,7 @@
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 83 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
-| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 128 | 25 |
+| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 137 | 25 |
 
 ## education-islamique
 

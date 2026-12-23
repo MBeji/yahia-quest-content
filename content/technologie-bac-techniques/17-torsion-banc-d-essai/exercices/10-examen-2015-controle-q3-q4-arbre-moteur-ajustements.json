@@ -1,0 +1,66 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Chaîne de lavage de bacs ⭐⭐⭐ : torsion de l'arbre moteur et ajustement d'une roue",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Tambour moteur d'une chaîne de lavage : l'arbre moteur (33), plein et de section circulaire, travaille en torsion simple. Le moteur fournit 750 W à 950 tr/min. Quel couple l'arbre (33) transmet-il, en N·m, arrondi au dixième ?",
+      "answerKey": {
+        "value": 7.5,
+        "tolerance": 0.06,
+        "unit": "N·m"
+      },
+      "explanation": "C = P / ω avec ω = 2π × 950 / 60 ≈ 99,48 rad/s : C = 750 / 99,48 ≈ 7,5 N·m.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Tambour moteur : la roue dentée (14) se monte sur le pignon arbré (19) ; une clavette la lie en rotation, des bagues entretoises et un écrou la lient en translation.\nOn veut qu'elle se mette en place à la main, sans aucun serrage possible. Quel ajustement inscrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H7/s6"
+        },
+        {
+          "id": "b",
+          "text": "H7/g6"
+        },
+        {
+          "id": "c",
+          "text": "H7/m6"
+        },
+        {
+          "id": "d",
+          "text": "H7/p6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut un jeu dans tous les cas : H7/g6. Les arbres p6 et s6 donnent un serrage ; H7/m6 est incertain, il peut donner un serrage.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tambour moteur d'une chaîne de lavage : l'arbre moteur (33), plein et de section circulaire, travaille en torsion simple. Le moteur fournit 750 W à 950 tr/min. Son diamètre minimal vaut d = 12 mm. Quelle contrainte tangentielle maximale subit-il, en N/mm², arrondie au dixième ?\n<svg viewBox=\"0 0 320 120\"><title>Arbre cylindrique soumis à deux couples opposés</title><rect x=\"50\" y=\"45\" width=\"220\" height=\"30\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"60\" x2=\"295\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"8 3 2 3\"/><path d=\"M 46 34 A 16 27 0 0 0 46 86\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.5\"/><polygon points=\"52,86 41,81 43,91\" fill=\"#c2410c\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M 274 34 A 16 27 0 0 1 274 86\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.5\"/><polygon points=\"268,34 279,29 277,39\" fill=\"#c2410c\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"36\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">d = 12 mm</text><text x=\"160\" y=\"100\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">750 W à 950 tr/min</text></svg>",
+      "answerKey": {
+        "value": 22.2,
+        "tolerance": 0.2,
+        "unit": "N/mm²"
+      },
+      "explanation": "C = P / ω, à écrire en N·mm. Puis τmax = 16 × C / (π × d³), avec d³ = 1 728 mm³ : τmax ≈ 22,2 N/mm².",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tambour moteur d'une chaîne de lavage : l'arbre moteur (33), plein et de section circulaire, travaille en torsion simple. Le moteur fournit 750 W à 950 tr/min. On a d = 12 mm et Reg = 270 N/mm² ; le sujet impose un coefficient de sécurité s = 3.\nProlongement du sujet : quel coefficient de sécurité l'arbre offre-t-il réellement, c'est-à-dire le rapport Reg / τmax, arrondi à l'unité ?",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0.2
+      },
+      "explanation": "τmax = 16 × C / (π × d³) avec C = P / ω en N·mm. Le rapport Reg / τmax vaut environ 12, bien plus que les 3 exigés : la condition de résistance est largement respectée.",
+      "difficulty": 3
+    }
+  ]
+}
