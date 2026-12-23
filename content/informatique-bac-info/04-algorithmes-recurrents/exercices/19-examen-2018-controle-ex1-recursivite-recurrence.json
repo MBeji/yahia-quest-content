@@ -1,0 +1,121 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 1 ⭐⭐ : Récursivité et récurrence",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Un module est récursif (récursivité directe) s'il s'appelle lui-même. Combien d'appels à lui-même son corps peut-il contenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au plus un"
+        },
+        {
+          "id": "b",
+          "text": "Un ou plusieurs"
+        },
+        {
+          "id": "c",
+          "text": "Au moins deux"
+        },
+        {
+          "id": "d",
+          "text": "Exactement deux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut au moins un appel à soi-même, et il peut y en avoir davantage ✓. La factorielle en contient un, la version récursive de Fibonacci en contient deux. « Au plus un » exclut Fibonacci ; « au moins deux » et « exactement deux » excluent la factorielle.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "On écrit une fonction récursive qui n'emploie que ses paramètres et aucune variable globale. Que doit-elle obligatoirement comporter pour se terminer correctement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un appel récursif qui change la valeur d'au moins un paramètre"
+        },
+        {
+          "id": "b",
+          "text": "Une condition d'arrêt des appels récursifs"
+        },
+        {
+          "id": "c",
+          "text": "Des variables locales"
+        },
+        {
+          "id": "d",
+          "text": "Une boucle qui répète l'appel"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Sans condition d'arrêt, les appels ne finissent jamais. Sans changement d'un paramètre, chaque appel refait le précédent et n'atteint pas l'arrêt ✓. Des variables locales sont permises mais pas obligatoires : la factorielle récursive n'en a pas. La répétition vient des appels, pas d'une boucle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "De quoi dépend un traitement récurrent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toujours d'un seul traitement précédent"
+        },
+        {
+          "id": "b",
+          "text": "De zéro ou de plusieurs traitements précédents"
+        },
+        {
+          "id": "c",
+          "text": "D'un ou de plusieurs traitements précédents"
+        },
+        {
+          "id": "d",
+          "text": "D'aucun traitement précédent"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un traitement récurrent d'ordre p utilise les p résultats précédents, avec p au moins égal à 1 ✓. Un cumul en utilise un seul, la suite de Fibonacci deux. S'il n'en utilisait aucun, il ne serait pas récurrent. L'erreur typique est de croire que l'ordre est toujours 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un traitement récursif lance une chaîne d'appels : chaque appel attend le résultat du suivant, jusqu'au cas d'arrêt. Quel appel est terminé en premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le premier appel lancé"
+        },
+        {
+          "id": "b",
+          "text": "L'appel qui a reçu la plus grande valeur"
+        },
+        {
+          "id": "c",
+          "text": "L'appel situé au milieu de la chaîne"
+        },
+        {
+          "id": "d",
+          "text": "Le dernier appel lancé"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque appel en attente est empilé. Le dernier lancé, celui du cas d'arrêt, se termine le premier ; puis les résultats remontent jusqu'au premier appel ✓. Le premier appel lancé est au contraire le dernier à finir. La valeur du paramètre ne fixe pas l'ordre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une suite récurrente vérifie W(n) = W(n−1) + W(n−3). Combien de premiers termes faut-il donner au minimum pour que tous les suivants soient calculables ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Avec W(1), W(2) et W(3), on calcule W(4) = W(3) + W(1), puis W(5) = W(4) + W(2), et ainsi de suite : 3 termes suffisent ✓. Avec deux termes seulement, W(3) demanderait W(0), qui n'est pas donné. L'erreur typique est de répondre 2, parce que la formule n'additionne que deux termes.",
+      "difficulty": 2
+    }
+  ]
+}
