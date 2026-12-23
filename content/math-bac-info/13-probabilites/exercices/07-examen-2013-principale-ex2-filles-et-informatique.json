@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2013 · session principale · Exercice 2 ⭐⭐ : probabilités conditionnelles et indépendance",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Dans un lycée, 52 % des élèves sont des filles, 20 % suivent la spécialité informatique et 12 % sont des filles qui la suivent. On choisit un élève au hasard ; F désigne « c'est une fille » et I « il suit la spécialité informatique ».\nL'élève choisi est une fille. Quelle est la probabilité qu'elle suive la spécialité informatique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/13"
+        },
+        {
+          "id": "b",
+          "text": "3/25"
+        },
+        {
+          "id": "c",
+          "text": "3/5"
+        },
+        {
+          "id": "d",
+          "text": "1/5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(I/F) = p(F ∩ I)/p(F) = 0,12/0,52 = 3/13 ✓. Le nombre 3/25 est p(F ∩ I), et 3/5 est p(F/I), la probabilité dans l'autre sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un lycée, 52 % des élèves sont des filles, 20 % suivent la spécialité informatique et 12 % sont des filles qui la suivent. On choisit un élève au hasard ; F désigne « c'est une fille » et I « il suit la spécialité informatique ».\nQue vaut p(I/F̅), la probabilité qu'un garçon suive la spécialité informatique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/25"
+        },
+        {
+          "id": "b",
+          "text": "2/5"
+        },
+        {
+          "id": "c",
+          "text": "1/6"
+        },
+        {
+          "id": "d",
+          "text": "5/12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les garçons qui suivent la spécialité représentent 20 % − 12 % = 8 % et les garçons 48 % : p(I/F̅) = 0,08/0,48 = 1/6 ✓. On divise par la proportion de garçons, pas par celle des élèves d'informatique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un lycée, 52 % des élèves sont des filles, 20 % suivent la spécialité informatique et 12 % sont des filles qui la suivent. On choisit un élève au hasard ; F désigne « c'est une fille » et I « il suit la spécialité informatique ».\nQuelle est la probabilité que l'élève choisi soit un garçon qui ne suit pas la spécialité informatique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "48/125"
+        },
+        {
+          "id": "b",
+          "text": "2/5"
+        },
+        {
+          "id": "c",
+          "text": "5/6"
+        },
+        {
+          "id": "d",
+          "text": "12/25"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les garçons sont 48 % des élèves et ceux qui suivent la spécialité 8 % : les autres garçons sont 40 %, soit 2/5 ✓. Le nombre 5/6 est la proportion parmi les seuls garçons, et multiplier 0,48 par 0,8 suppose une indépendance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un lycée, 52 % des élèves sont des filles, 20 % suivent la spécialité informatique et 12 % sont des filles qui la suivent. On choisit un élève au hasard ; F désigne « c'est une fille » et I « il suit la spécialité informatique ».\nLes événements F et I sont-ils indépendants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, car p(F ∩ I) n'est pas nulle"
+        },
+        {
+          "id": "b",
+          "text": "Non, car F et I ne sont pas incompatibles"
+        },
+        {
+          "id": "c",
+          "text": "Oui, car 12 % est inférieur à 20 %"
+        },
+        {
+          "id": "d",
+          "text": "Non, car p(F ∩ I) ≠ p(F) × p(I)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(F) × p(I) = 0,52 × 0,2 = 0,104, différent de p(F ∩ I) = 0,12 : F et I ne sont pas indépendants ✓. Indépendance et incompatibilité sont deux notions différentes.",
+      "difficulty": 2
+    }
+  ]
+}

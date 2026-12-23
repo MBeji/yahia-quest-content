@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 4 ⭐⭐⭐ : deux ajustements enchaînés, linéaire puis exponentiel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "En Tunisie, de 2011 à 2015, on relève le nombre x d'abonnés à Internet pour 1000 habitants et la bande passante internationale y, en Gb/s.\nAnnées t : 2011 ; 2012 ; 2013 ; 2014 ; 2015\nxᵢ : 80 ; 103 ; 128 ; 154 ; 159\nyᵢ : 60 ; 82,5 ; 90 ; 130 ; 180\nQuelle est l'équation de la droite de régression de x en t ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 20,9t − 41946,9"
+        },
+        {
+          "id": "b",
+          "text": "x = 20,9t + 124,8"
+        },
+        {
+          "id": "c",
+          "text": "x = 0,0463t + 2007,2"
+        },
+        {
+          "id": "d",
+          "text": "x = 20,9t + 41946,9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "t̄ = 2013 et x̄ = 124,8. La pente vaut cov(t ; x)/V(t) = 41,8/2 = 20,9 et l'ordonnée à l'origine 124,8 − 20,9 × 2013 = −41946,9 : x = 20,9t − 41946,9 ✓. La pente s'obtient en divisant par la variance de la variable explicative t.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour la bande passante y et le nombre d'abonnés x, on pose z = ln y. La série (x, z) a pour coefficient de corrélation linéaire r ≈ 0,95.\nQue peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite de y en x ajuste exactement le nuage"
+        },
+        {
+          "id": "b",
+          "text": "Les points (x ; z) sont exactement alignés"
+        },
+        {
+          "id": "c",
+          "text": "La bande passante croît de 95 % par abonné"
+        },
+        {
+          "id": "d",
+          "text": "La droite de z en x est un ajustement justifié"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le coefficient r ≈ 0,95 porte sur (x, z) et vérifie |r| ≥ 0,75 : la corrélation entre x et z est forte, un ajustement affine de z en x est justifié ✓. Seul |r| = 1 donne un alignement exact.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un ajustement donne z = 0,012x + 3,107, avec z = ln y.\nQuelle relation entre y et x en résulte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y ≈ 3,107 e^(0,012x)"
+        },
+        {
+          "id": "b",
+          "text": "y ≈ e^(0,012x) + 22,35"
+        },
+        {
+          "id": "c",
+          "text": "y ≈ 22,35 e^(0,012x)"
+        },
+        {
+          "id": "d",
+          "text": "y ≈ 0,012x + 22,35"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "y = e^z = e^(0,012x + 3,107) = e^3,107 × e^(0,012x), et e^3,107 ≈ 22,35. Donc y ≈ 22,35 e^(0,012x) ✓. L'exponentielle d'une somme est le produit des exponentielles.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En Tunisie, de 2011 à 2015, on relève le nombre x d'abonnés à Internet pour 1000 habitants et la bande passante internationale y, en Gb/s.\nAnnées t : 2011 ; 2012 ; 2013 ; 2014 ; 2015\nxᵢ : 80 ; 103 ; 128 ; 154 ; 159\nyᵢ : 60 ; 82,5 ; 90 ; 130 ; 180\nOn prévoit x pour 2020 par la droite de régression de x en t, puis y par la droite de régression de z = ln y en x. De quelle valeur, en Gb/s, la bande passante ainsi prévue pour 2020 est-elle la plus proche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "580"
+        },
+        {
+          "id": "c",
+          "text": "270"
+        },
+        {
+          "id": "d",
+          "text": "340"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La première droite donne x = 20,9 × 2020 − 41946,9 = 271,1. La seconde est environ z = 0,012x + 3,107, donc z ≈ 6,36 et y = e^z ≈ 580 Gb/s ✓. Le nombre 6 est la valeur de z, 271 la prévision de x, et 340 résulte d'une pente arrondie au centième, trop grossièrement pour ce modèle.",
+      "difficulty": 3
+    }
+  ]
+}

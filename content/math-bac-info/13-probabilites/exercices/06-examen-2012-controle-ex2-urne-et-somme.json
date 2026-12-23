@@ -1,0 +1,108 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 2 ⭐⭐⭐ : tirage simultané, conditionnelle et variable aléatoire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Une urne contient huit jetons indiscernables : trois portent −1, deux portent 0 et trois portent 1. On tire simultanément deux jetons.\nQuelle est la probabilité que la somme des deux nombres soit égale à 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/28"
+        },
+        {
+          "id": "b",
+          "text": "11/32",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "5/14"
+        },
+        {
+          "id": "d",
+          "text": "3/7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a C₈² = 28 tirages. La somme est nulle avec un jeton −1 et un jeton 1 (3 × 3 = 9 tirages) ou avec les deux jetons 0 (1 tirage) : 10/28 = 5/14 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient huit jetons indiscernables : trois portent −1, deux portent 0 et trois portent 1. On tire simultanément deux jetons.\nQuelle est la probabilité que les deux jetons portent des nombres distincts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "21/32",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "9/28"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le contraire est « les deux jetons portent le même nombre » : C₃² + C₂² + C₃² = 3 + 1 + 3 = 7 tirages sur 28. La probabilité cherchée est 1 − 7/28 = 3/4 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient huit jetons indiscernables : trois portent −1, deux portent 0 et trois portent 1. On tire simultanément deux jetons.\nSachant que la somme des deux nombres est égale à 0, quelle est la probabilité que les deux nombres soient distincts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/10"
+        },
+        {
+          "id": "b",
+          "text": "3/7"
+        },
+        {
+          "id": "c",
+          "text": "9/28"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les tirages de somme nulle sont au nombre de 10 : les 9 paires formées de −1 et de 1, et la paire des deux 0. Parmi eux, 9 portent des nombres distincts : 9/10 ✓. Le quotient 3/7 répond à la question inverse, la probabilité d'une somme nulle sachant que les nombres sont distincts.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une urne contient huit jetons indiscernables : trois portent −1, deux portent 0 et trois portent 1. On tire simultanément deux jetons. Soit X la somme des deux nombres obtenus.\nQue vaut p(X > 0) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/14"
+        },
+        {
+          "id": "b",
+          "text": "9/28"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "3/14"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X prend les valeurs −2, −1, 0, 1 et 2 avec les probabilités 3/28, 6/28, 10/28, 6/28 et 3/28. Donc p(X > 0) = p(X = 1) + p(X = 2) = 9/28 ✓. La valeur 0 n'est pas positive, et les deux valeurs 1 et 2 comptent.",
+      "difficulty": 3
+    }
+  ]
+}

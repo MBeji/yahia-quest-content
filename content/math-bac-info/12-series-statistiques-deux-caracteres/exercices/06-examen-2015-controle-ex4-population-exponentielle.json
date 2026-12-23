@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 4 ⭐⭐⭐ : ajustement exponentiel et prévision",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Pour la population y de l'Afrique relevée tous les dix ans, on pose z = ln y. La série (x, z), où x est le rang de la date, a pour coefficient de corrélation linéaire 0,9996.\nQue justifie ce résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un ajustement affine de z en x"
+        },
+        {
+          "id": "b",
+          "text": "Un ajustement affine de y en x"
+        },
+        {
+          "id": "c",
+          "text": "Une proportionnalité entre x et z"
+        },
+        {
+          "id": "d",
+          "text": "Une hausse de 99,96 % par décennie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "r porte sur la série (x, z) et il est très proche de 1 : les points (xᵢ ; zᵢ) sont presque alignés, donc un ajustement affine de z en x est justifié, ce qui revient à un modèle exponentiel pour y ✓. Il ne dit pas que z est proportionnel à x, car la droite peut avoir une ordonnée à l'origine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Population de l'Afrique, en millions, aux années 1950, 1960, …, 2010.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nzᵢ = ln(yᵢ) : 5,43 ; 5,65 ; 5,90 ; 6,17 ; 6,45 ; 6,69 ; 6,94\nOn ajuste z en x par les moindres carrés, avec des coefficients arrondis au centième. Quelle relation entre y et x en déduit-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y ≈ 5,15 e^(0,26x)"
+        },
+        {
+          "id": "b",
+          "text": "y ≈ 0,26x + 5,15"
+        },
+        {
+          "id": "c",
+          "text": "y ≈ 172,43 e^(0,26x)"
+        },
+        {
+          "id": "d",
+          "text": "y ≈ 481,40 e^(0,26x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite de régression est z = 0,26x + 5,15. Comme z = ln y, on a y = e^(0,26x + 5,15) = e^5,15 × e^(0,26x) ≈ 172,43 e^(0,26x) ✓. La droite donne z, il faut encore revenir à y ; le nombre 481,40 vient de la moyenne de z prise à la place de l'ordonnée à l'origine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un modèle de la population d'un continent a été ajusté sur des données allant de 1950 à 2010.\nComment qualifier la prévision qu'il donne pour 2030 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une interpolation, car le coefficient r est proche de 1"
+        },
+        {
+          "id": "b",
+          "text": "Une valeur certaine, car le coefficient r est proche de 1"
+        },
+        {
+          "id": "c",
+          "text": "Une interpolation, car les dates sont régulières"
+        },
+        {
+          "id": "d",
+          "text": "Une extrapolation, sous réserve que la tendance dure"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2030 est en dehors de l'intervalle des dates observées : c'est une extrapolation, qui suppose que le modèle reste plausible ✓. Un coefficient proche de 1 décrit les données observées, il ne garantit pas l'avenir.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Population de l'Afrique, en millions, aux années 1950, 1960, …, 2010.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nzᵢ = ln(yᵢ) : 5,43 ; 5,65 ; 5,90 ; 6,17 ; 6,45 ; 6,69 ; 6,94\nOn suppose que le modèle exponentiel obtenu par les moindres carrés (coefficients de la droite de z en x arrondis au centième) reste valable. Quelle population, en millions arrondis à la dizaine, prévoit-il pour 2030 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1380"
+        },
+        {
+          "id": "b",
+          "text": "1790"
+        },
+        {
+          "id": "c",
+          "text": "2320"
+        },
+        {
+          "id": "d",
+          "text": "7490"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite est z = 0,26x + 5,15. L'année 1950 a le rang 1 et l'on avance d'un rang tous les dix ans : 2030 a le rang 9. Alors z = 0,26 × 9 + 5,15 = 7,49 et y = e^7,49 ≈ 1790 millions ✓. Le nombre 7,49 est la valeur de z, pas la population.",
+      "difficulty": 3
+    }
+  ]
+}

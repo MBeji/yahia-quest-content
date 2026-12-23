@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 2 ⭐⭐⭐ : probabilités totales, Bayes et loi exponentielle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Dans un lot d'ordinateurs, 50 % sont de type D et les autres de type L. Pendant cinq ans, 59 % des ordinateurs de type D ont subi au moins une panne, et 30 % de ceux de type L n'en ont subi aucune.\nOn choisit un ordinateur au hasard. Quelle est la probabilité, arrondie au centième, qu'il n'ait subi aucune panne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,44"
+        },
+        {
+          "id": "b",
+          "text": "0,36"
+        },
+        {
+          "id": "c",
+          "text": "0,71"
+        },
+        {
+          "id": "d",
+          "text": "0,21"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour le type D, la proportion sans panne est 1 − 0,59 = 0,41. Les probabilités totales donnent 0,5 × 0,41 + 0,5 × 0,30 = 0,355, soit 0,36 au centième ✓. Il faut pondérer chaque taux par la proportion du type.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de vie X, en années, d'un ordinateur suit la loi exponentielle de paramètre 0,18.\nQuelle est la probabilité, arrondie au centième, qu'il ne subisse aucune panne avant 6 ans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,34"
+        },
+        {
+          "id": "b",
+          "text": "0,66"
+        },
+        {
+          "id": "c",
+          "text": "0,06"
+        },
+        {
+          "id": "d",
+          "text": "0,84"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(X ≥ 6) = e^(−0,18 × 6) = e^(−1,08) ≈ 0,34 ✓. Le nombre 0,66 est la probabilité d'une panne avant 6 ans, et 0,84 oublie de multiplier le paramètre par 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un lot d'ordinateurs, 50 % sont de type D et les autres de type L. Pendant cinq ans, 59 % des ordinateurs de type D ont subi au moins une panne, et 30 % de ceux de type L n'en ont subi aucune.\nOn choisit un ordinateur qui n'a subi aucune panne. Quelle est la probabilité, arrondie au dixième, qu'il soit de type D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,4"
+        },
+        {
+          "id": "b",
+          "text": "0,7"
+        },
+        {
+          "id": "c",
+          "text": "0,5"
+        },
+        {
+          "id": "d",
+          "text": "0,6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(D et aucune panne) = 0,5 × 0,41 = 0,205 et p(aucune panne) = 0,355. Le quotient vaut 0,205/0,355 ≈ 0,58, soit 0,6 au dixième ✓. La proportion 0,5 du type D dans le lot change quand on sait que l'ordinateur n'a pas eu de panne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les durées de vie, en années, de 10 ordinateurs sont indépendantes et suivent la loi exponentielle de paramètre 0,18.\nQuelle est la probabilité, arrondie au centième, qu'au moins l'un d'eux dure plus de 6 ans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,02"
+        },
+        {
+          "id": "b",
+          "text": "0,34"
+        },
+        {
+          "id": "c",
+          "text": "0,98"
+        },
+        {
+          "id": "d",
+          "text": "0,66"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un ordinateur dure plus de 6 ans avec la probabilité e^(−1,08) ≈ 0,34. Le contraire de « au moins un » est « aucun » : 1 − (1 − e^(−1,08))¹⁰ ≈ 0,98 ✓. La probabilité 0,02 est celle qu'aucun ne dépasse 6 ans.",
+      "difficulty": 3
+    }
+  ]
+}

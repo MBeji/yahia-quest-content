@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 2 ⭐⭐⭐ : point moyen, corrélation et limites d'une prévision",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Pourcentage de ménages abonnés à Internet, de 2009 à 2015.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nPourcentages yᵢ : 8,1 ; 11,4 ; 14,3 ; 17,1 ; 22 ; 28,8 ; 33,5\nQuelles sont les coordonnées, arrondies au dixième, du point moyen G du nuage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4 ; 17,1)"
+        },
+        {
+          "id": "b",
+          "text": "(28 ; 135,2)"
+        },
+        {
+          "id": "c",
+          "text": "(4 ; 19,3)"
+        },
+        {
+          "id": "d",
+          "text": "(3,5 ; 19,3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "x̄ = 28/7 = 4 et ȳ = 135,2/7 ≈ 19,3, donc G(4 ; 19,3) ✓. La valeur 17,1 est la médiane des yᵢ, pas leur moyenne ; 28 et 135,2 sont les sommes, qu'il faut diviser par 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourcentage de ménages abonnés à Internet, de 2009 à 2015.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nPourcentages yᵢ : 8,1 ; 11,4 ; 14,3 ; 17,1 ; 22 ; 28,8 ; 33,5\nQuel argument justifie un ajustement affine de ce nuage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coefficient r, environ 0,99, dépasse 0,75"
+        },
+        {
+          "id": "b",
+          "text": "Les hausses annuelles de yᵢ sont toutes égales"
+        },
+        {
+          "id": "c",
+          "text": "Les quotients yᵢ/xᵢ sont tous égaux"
+        },
+        {
+          "id": "d",
+          "text": "Le point moyen G est l'un des points du nuage"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le calcul donne r ≈ 0,99. Comme |r| ≥ 0,75, la corrélation linéaire est forte et un ajustement affine est justifié ✓. Les hausses vont de 2,8 à 6,8 points : elles ne sont pas égales, et les points ne sont pas exactement alignés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pourcentage de ménages abonnés à Internet, de 2009 à 2015.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nPourcentages yᵢ : 8,1 ; 11,4 ; 14,3 ; 17,1 ; 22 ; 28,8 ; 33,5\nÀ l'aide de la droite de régression de y en x (coefficients arrondis au centième), quel pourcentage, arrondi à l'unité, estime-t-on pour 2018 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "41 %"
+        },
+        {
+          "id": "b",
+          "text": "45 %"
+        },
+        {
+          "id": "c",
+          "text": "49 %"
+        },
+        {
+          "id": "d",
+          "text": "42 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La droite des moindres carrés est y = 4,24x + 2,36. L'année 2018 a le rang 10, d'où y = 4,24 × 10 + 2,36 = 44,76, soit environ 45 % ✓. Le rang se compte à partir de 2009 = 1, et le terme constant ne doit pas être oublié.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pourcentage de ménages abonnés à Internet, de 2009 à 2015.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\nPourcentages yᵢ : 8,1 ; 11,4 ; 14,3 ; 17,1 ; 22 ; 28,8 ; 33,5\nPeut-on utiliser la droite de régression de y en x pour estimer le pourcentage en 2032 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : elle donne environ 90 %"
+        },
+        {
+          "id": "b",
+          "text": "Oui : la forte corrélation le garantit"
+        },
+        {
+          "id": "c",
+          "text": "Non : une droite ne permet aucune prévision"
+        },
+        {
+          "id": "d",
+          "text": "Non : elle donne plus de 100 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite est y = 4,24x + 2,36 et 2032 a le rang 24 : y ≈ 104. Un pourcentage de ménages ne peut pas dépasser 100 %, le modèle affine n'est donc plus valable si loin ✓. Une prévision proche des données reste possible.",
+      "difficulty": 3
+    }
+  ]
+}
