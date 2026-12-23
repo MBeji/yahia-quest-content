@@ -1,0 +1,78 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 2 ⭐⭐⭐ : arbre pondéré, probabilité des causes et schéma de Bernoulli",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Une pièce truquée donne « face » avec la probabilité 3/4. Si elle donne « pile », on tire une boule de l'urne U₁ (3 blanches, 2 rouges) ; si elle donne « face », on tire une boule de l'urne U₂ (1 blanche, 4 rouges). A désigne « obtenir pile » et B « obtenir une boule blanche ».\nQue valent p(A) et p(B/Ā) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(A) = 3/4 ; p(B/Ā) = 3/5"
+        },
+        {
+          "id": "b",
+          "text": "p(A) = 1/4 ; p(B/Ā) = 3/5"
+        },
+        {
+          "id": "c",
+          "text": "p(A) = 3/4 ; p(B/Ā) = 1/5"
+        },
+        {
+          "id": "d",
+          "text": "p(A) = 1/4 ; p(B/Ā) = 1/5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "« Pile » est le contraire de « face », donc p(A) = 1 − 3/4 = 1/4. Sachant Ā, c'est-à-dire « face », on tire dans U₂ qui contient 1 blanche sur 5 boules : p(B/Ā) = 1/5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pièce truquée donne « face » avec la probabilité 3/4. Si elle donne « pile », on tire une boule de l'urne U₁ (3 blanches, 2 rouges) ; si elle donne « face », on tire une boule de l'urne U₂ (1 blanche, 4 rouges). A désigne « obtenir pile » et B « obtenir une boule blanche ».\nUne boule blanche est sortie. Un élève affirme : « U₁ contient 3 blanches sur 5, donc p(A/B) = 3/5. » Quelle est la valeur de p(A/B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/20"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "3/4"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "3/5 est p(B/A), pas p(A/B). On a p(A ∩ B) = 1/4 × 3/5 = 3/20 et p(Ā ∩ B) = 3/4 × 1/5 = 3/20, donc p(B) = 3/10 et p(A/B) = (3/20)/(3/10) = 1/2. La part 3/4 = 3/(3 + 1) des boules blanches situées dans U₁ ne tient pas compte de la pièce.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pièce truquée donne « face » avec la probabilité 3/4. Si elle donne « pile », on tire une boule de l'urne U₁ (3 blanches, 2 rouges) ; si elle donne « face », on tire une boule de l'urne U₂ (1 blanche, 4 rouges).\nOn répète l'épreuve (lancer puis tirage) 5 fois, en remettant chaque fois la boule dans son urne ; X compte les boules blanches obtenues.\nQuelle est la probabilité p(X = 4) ? Donner sa valeur décimale exacte.",
+      "answerKey": {
+        "value": 0.02835,
+        "tolerance": 1e-06
+      },
+      "explanation": "Une épreuve donne une blanche avec la probabilité 1/4 × 3/5 + 3/4 × 1/5 = 3/10. Les épreuves étant identiques et indépendantes, X suit la loi binomiale de paramètres (5 ; 0,3) : p(X = 4) = C(5 ; 4) × 0,3⁴ × 0,7 = 5 × 0,0081 × 0,7 = 0,02835.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pièce truquée donne « face » avec la probabilité 3/4. Si elle donne « pile », on tire une boule de l'urne U₁ (3 blanches, 2 rouges) ; si elle donne « face », on tire une boule de l'urne U₂ (1 blanche, 4 rouges).\nOn répète l'épreuve (lancer puis tirage) 5 fois, en remettant chaque fois la boule dans son urne ; X compte les boules blanches obtenues.\nCalculer E(X²), l'espérance du carré de X.",
+      "answerKey": {
+        "value": 3.3,
+        "tolerance": 0.001
+      },
+      "explanation": "Une épreuve donne une blanche avec la probabilité 3/10, donc X suit la loi binomiale (5 ; 0,3) : E(X) = 5 × 0,3 = 1,5 et V(X) = 5 × 0,3 × 0,7 = 1,05. Comme V(X) = E(X²) − [E(X)]², on obtient E(X²) = 1,05 + 2,25 = 3,3.",
+      "difficulty": 3
+    }
+  ]
+}

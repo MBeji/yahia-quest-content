@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 3 ⭐⭐⭐ : ajustement affine, droite de régression et recette maximale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Un artisan étudie ses ventes hebdomadaires selon le prix unitaire. Prix xᵢ en dinars : 1 ; 1,5 ; 2 ; 2,5 ; 3,5 ; 4 ; 4,5 ; 5. Nombres d'objets vendus yᵢ : 123 ; 110 ; 90 ; 80 ; 68 ; 50 ; 39 ; 21. Le nuage est tracé ci-dessous. Que peut-on dire d'un ajustement affine de y en x par une droite de régression ?\n<svg viewBox=\"0 0 360 260\"><title>Nuage des huit points (prix unitaire, objets vendus)</title><line x1=\"99.3\" y1=\"30\" x2=\"99.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"194.0\" y1=\"30\" x2=\"194.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"241.3\" y1=\"30\" x2=\"241.3\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"288.7\" y1=\"30\" x2=\"288.7\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"336.0\" y1=\"30\" x2=\"336.0\" y2=\"216\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"189.4\" x2=\"336\" y2=\"189.4\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"162.9\" x2=\"336\" y2=\"162.9\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136.3\" x2=\"336\" y2=\"136.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"109.7\" x2=\"336\" y2=\"109.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"83.1\" x2=\"336\" y2=\"83.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"56.6\" x2=\"336\" y2=\"56.6\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M52 22 L52 216 L346 216\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"99.3\" y1=\"216\" x2=\"99.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"99.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><line x1=\"146.7\" y1=\"216\" x2=\"146.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"146.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><line x1=\"194.0\" y1=\"216\" x2=\"194.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"194.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><line x1=\"241.3\" y1=\"216\" x2=\"241.3\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"241.3\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><line x1=\"288.7\" y1=\"216\" x2=\"288.7\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"288.7\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><line x1=\"336.0\" y1=\"216\" x2=\"336.0\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"336.0\" y=\"233\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><line x1=\"48\" y1=\"189.4\" x2=\"52\" y2=\"189.4\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"193.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">20</text><line x1=\"48\" y1=\"162.9\" x2=\"52\" y2=\"162.9\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"166.9\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">40</text><line x1=\"48\" y1=\"136.3\" x2=\"52\" y2=\"136.3\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"140.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">60</text><line x1=\"48\" y1=\"109.7\" x2=\"52\" y2=\"109.7\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"113.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">80</text><line x1=\"48\" y1=\"83.1\" x2=\"52\" y2=\"83.1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"87.1\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">100</text><line x1=\"48\" y1=\"56.6\" x2=\"52\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"60.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">120</text><line x1=\"48\" y1=\"30.0\" x2=\"52\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"45\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">140</text><text x=\"346\" y=\"250\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">prix x (dinars)</text><text x=\"12\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">objets vendus y</text><circle cx=\"99.3\" cy=\"52.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"123.0\" cy=\"69.9\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"146.7\" cy=\"96.4\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"170.3\" cy=\"109.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"217.7\" cy=\"125.7\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"241.3\" cy=\"149.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"265.0\" cy=\"164.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"288.7\" cy=\"188.1\" r=\"3.6\" fill=\"#0f172a\"/><text x=\"45\" y=\"220\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, et son coefficient directeur sera positif"
+        },
+        {
+          "id": "b",
+          "text": "Non : les points ne sont pas exactement alignés"
+        },
+        {
+          "id": "c",
+          "text": "Oui, et son coefficient directeur sera négatif"
+        },
+        {
+          "id": "d",
+          "text": "Non : un nuage qui descend ne suit aucune droite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le nuage est allongé et ses points restent voisins d'une même droite : un ajustement affine est envisageable, sans que l'alignement soit exact. Quand le prix augmente, le nombre d'objets vendus diminue : la covariance est négative, et le coefficient directeur, qui a le même signe, l'est aussi. Un nuage qui descend peut très bien suivre une droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un artisan étudie ses ventes hebdomadaires selon le prix unitaire. Prix xᵢ en dinars : 1 ; 1,5 ; 2 ; 2,5 ; 3,5 ; 4 ; 4,5 ; 5. Nombres d'objets vendus yᵢ : 123 ; 110 ; 90 ; 80 ; 68 ; 50 ; 39 ; 21. On donne x̄ = 3 ; ȳ = 72,625 ; V(x) = 1,875 ; cov(x, y) = −44,5625. Les coefficients de la droite de régression de y en x sont arrondis à l'unité, b étant calculé avant tout arrondi de a. Quelle est une équation de la droite (D) de régression de y en x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −24x + 144"
+        },
+        {
+          "id": "b",
+          "text": "y = −45x + 206"
+        },
+        {
+          "id": "c",
+          "text": "y = −45x + 73"
+        },
+        {
+          "id": "d",
+          "text": "y = −24x + 73"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = cov(x, y)/V(x) = −44,5625/1,875 ≈ −24 et b = ȳ − a x̄ ≈ 144. Prendre ȳ pour ordonnée à l'origine oublie le terme a x̄, et −45 est la covariance, non divisée par la variance de x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un artisan vend chaque objet au prix unitaire de x dinars et le nombre d'objets vendus par semaine est modélisé par la droite y = ax + b. Quelle fonction g donne la recette hebdomadaire, en dinars ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) = (a + 1)x + b"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = ax + b"
+        },
+        {
+          "id": "c",
+          "text": "g(x) = ax² + b"
+        },
+        {
+          "id": "d",
+          "text": "g(x) = ax² + bx"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La recette est le prix unitaire multiplié par le nombre d'objets vendus : g(x) = x × (ax + b) = ax² + bx. L'expression ax + b est le nombre d'objets, pas une somme d'argent ; ax² + b ne distribue x que sur le premier terme ; et (a + 1)x + b ajoute le prix au nombre d'objets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un artisan étudie ses ventes hebdomadaires selon le prix unitaire. Prix xᵢ en dinars : 1 ; 1,5 ; 2 ; 2,5 ; 3,5 ; 4 ; 4,5 ; 5. Nombres d'objets vendus yᵢ : 123 ; 110 ; 90 ; 80 ; 68 ; 50 ; 39 ; 21. On donne x̄ = 3 ; ȳ = 72,625 ; V(x) = 1,875 ; cov(x, y) = −44,5625. Les coefficients de la droite de régression de y en x sont arrondis à l'unité, b étant calculé avant tout arrondi de a. On suppose cet ajustement valable et on en déduit la recette hebdomadaire. Quel prix unitaire la rend maximale, et que vaut cette recette ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 dinars, pour 432 dinars de recette"
+        },
+        {
+          "id": "b",
+          "text": "3 dinars, pour 216 dinars de recette"
+        },
+        {
+          "id": "c",
+          "text": "1,5 dinar, pour 162 dinars de recette"
+        },
+        {
+          "id": "d",
+          "text": "3,5 dinars, pour 238 dinars de recette"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On détermine la droite de régression, puis la recette g(x), produit du prix x par le nombre d'objets qu'elle prévoit : c'est un polynôme du second degré. Sa dérivée s'annule en x = 3, positive avant et négative après : le maximum est g(3) = 216 dinars. La valeur 432 oublie le terme en x² ; 1,5 divise le coefficient de x par −4 fois celui de x² ; et 238 est la plus grande recette lue dans le tableau, pas le maximum du modèle.",
+      "difficulty": 3
+    }
+  ]
+}

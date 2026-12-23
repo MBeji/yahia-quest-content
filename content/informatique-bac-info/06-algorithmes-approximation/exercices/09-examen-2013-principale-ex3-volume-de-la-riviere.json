@@ -1,0 +1,117 @@
+{
+  "title": "🏛️ Bac 2013 principale · Exercice 3 ⭐⭐⭐ : Le volume de sable d'une rivière",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "On creuse une rivière de largeur Larg et de longueur Long. Sa section est la région comprise entre le niveau des rives (y = 0) et la courbe de f(x) = −3 × sin(x), pour x de 0 à Larg, avec Larg ≤ π.\n\nPourquoi la hauteur d'un rectangle au point x est-elle Abs(f(x)) et non f(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que la courbe est au-dessous des rives : f(x) est négative ou nulle"
+        },
+        {
+          "id": "b",
+          "text": "Parce que la fonction Sin rend toujours un nombre négatif sur [0 ; π]"
+        },
+        {
+          "id": "c",
+          "text": "Parce que la largeur h d'un rectangle est négative d'une rive à l'autre"
+        },
+        {
+          "id": "d",
+          "text": "Parce que la méthode des rectangles n'accepte que les fonctions croissantes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [0 ; π], sin(x) est positif ou nul, donc −3 × sin(x) est négatif ou nul. Une profondeur est une longueur : on prend sa valeur absolue ✓. La largeur h reste positive, et la méthode n'exige pas une fonction croissante. L'erreur typique est d'oublier Abs et d'obtenir un volume négatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On creuse une rivière de largeur Larg et de longueur Long. Sa section est la région comprise entre le niveau des rives (y = 0) et la courbe de f(x) = −3 × sin(x), pour x de 0 à Larg, avec Larg ≤ π. Un module doit recevoir Larg, Long et le nombre de subdivisions N, puis rendre le volume au programme appelant.\n\nQuel en-tête convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fonction Volume (Larg, Long : Réel ; N : Entier) : Réel"
+        },
+        {
+          "id": "b",
+          "text": "Fonction Volume (Larg, Long : Réel ; N : Entier) : Entier"
+        },
+        {
+          "id": "c",
+          "text": "Procédure Volume (Larg, Long : Réel ; N : Entier ; V : Réel)"
+        },
+        {
+          "id": "d",
+          "text": "Fonction Volume (Larg, Long : Entier ; N : Réel) : Réel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les dimensions sont des réels, N compte des subdivisions : c'est un entier. Le module produit un seul réel : une fonction de type Réel convient ✓. Le type Entier ne peut pas rendre un volume à virgule. Dans la procédure, V passé par valeur est perdu au retour. La dernière forme inverse les types. L'erreur typique est d'oublier Var sur le résultat d'une procédure.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On creuse une rivière de largeur Larg et de longueur Long. Sa section est la région comprise entre le niveau des rives (y = 0) et la courbe de f(x) = −3 × sin(x), pour x de 0 à Larg, avec Larg ≤ π. On prend Larg = π et Long = 10 m, avec N = 4 trapèzes de même largeur. On a π ≈ 3,1416 et sin(π/4) ≈ 0,7071.\n\nQuel volume obtient-on, en m³, arrondi au centième ?",
+      "answerKey": {
+        "value": 56.88,
+        "tolerance": 0.01,
+        "unit": "m³"
+      },
+      "explanation": "h = π/4 ≈ 0,7854. Les profondeurs aux cinq points valent 0 ; 2,1213 ; 3 ; 2,1213 ; 0. Les extrémités sont nulles, donc Aire ≈ h × (2,1213 + 3 + 2,1213) ≈ 5,688. Le volume vaut 5,688 × 10 ≈ 56,88 m³ ✓. L'erreur typique est d'oublier de multiplier par h ou par Long.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On creuse une rivière de largeur Larg et de longueur Long. Sa section est la région comprise entre le niveau des rives (y = 0) et la courbe de f(x) = −3 × sin(x), pour x de 0 à Larg, avec Larg ≤ π. Larg, Long et N sont donnés, et h = Larg / N.\n\nQuel calcul applique la méthode des rectangles au point milieu pour obtenir le volume ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S ← 0\nPour i de 1 à N Faire S ← S + Abs(f(h/2 + i×h)) Fin Pour\nVolume ← S × h × Long"
+        },
+        {
+          "id": "b",
+          "text": "S ← 0\nPour i de 0 à N−1 Faire S ← S + Abs(f(h/2 + i×h)) Fin Pour\nVolume ← S × h × Long"
+        },
+        {
+          "id": "c",
+          "text": "S ← 0\nPour i de 0 à N−1 Faire S ← S + Abs(f(h/2 + i×h)) × Long Fin Pour\nVolume ← S × Long"
+        },
+        {
+          "id": "d",
+          "text": "S ← 0\nPour i de 0 à N−1 Faire S ← Abs(f(h/2 + i×h)) Fin Pour\nVolume ← S × h × Long"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le premier milieu est h/2 et le dernier h/2 + (N−1) × h : i va de 0 à N−1. On cumule les profondeurs, puis on multiplie une fois par h et une fois par Long ✓. De 1 à N, tous les points sont décalés d'un intervalle. Multiplier deux fois par Long oublie h. Sans cumul, S ne garde que le dernier rectangle. L'erreur typique est ce décalage d'indice.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La profondeur d'une rivière est 3 × sin(x) pour x de 0 à π : sa courbe est bombée, au-dessus de chacune de ses cordes. L'aire exacte de la section vaut 6 m².\n\nRappel : sur chaque intervalle, le rectangle au point milieu a la même aire que le trapèze limité en haut par la tangente à la courbe en ce milieu.\n\nAvec un petit nombre N de subdivisions, que donnent les deux méthodes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les trapèzes et le point milieu donnent tous deux moins de 6 m²"
+        },
+        {
+          "id": "b",
+          "text": "Les trapèzes donnent plus de 6 m² et le point milieu moins"
+        },
+        {
+          "id": "c",
+          "text": "Les trapèzes et le point milieu donnent tous deux plus de 6 m²"
+        },
+        {
+          "id": "d",
+          "text": "Les trapèzes donnent moins de 6 m² et le point milieu plus"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque trapèze suit une corde, située sous la courbe : la somme est trop petite. Pour une courbe de cette forme, le rectangle au point milieu a la même aire qu'un trapèze dont le côté touche la courbe par-dessus : la somme est trop grande ✓. L'erreur typique est de croire que les deux méthodes se trompent toujours dans le même sens.",
+      "difficulty": 3
+    }
+  ]
+}

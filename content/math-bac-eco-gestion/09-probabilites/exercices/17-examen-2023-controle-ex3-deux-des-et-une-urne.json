@@ -1,0 +1,144 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 3 ⭐⭐⭐ : dés, tirages et probabilité des causes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "On lance une fois deux dés cubiques équilibrés : D₁, de faces 0, 1, 1, 1, 1, 1, et D₂, de faces 0, 0, 1, 1, 1, 1. On note y le produit des deux nombres obtenus. Une urne contient quatre boules numérotées 0, 2, 2, 3 : si y = 0, on en tire 2 simultanément ; sinon on en tire 2 successivement avec remise. A désigne « y est nul » et B « les deux boules tirées portent le numéro 2 ».\nQuelle est la valeur de p(A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/9"
+        },
+        {
+          "id": "b",
+          "text": "4/9"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "1/18"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "y est non nul quand aucun dé ne donne 0 : p(Ā) = 5/6 × 4/6 = 5/9, donc p(A) = 4/9. La somme 1/6 + 2/6 = 1/2 compte deux fois le cas des deux zéros, et 1/18 ne compte que ce cas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance une fois deux dés cubiques équilibrés : D₁, de faces 0, 1, 1, 1, 1, 1, et D₂, de faces 0, 0, 1, 1, 1, 1. On note y le produit des deux nombres obtenus. Une urne contient quatre boules numérotées 0, 2, 2, 3 : si y = 0, on en tire 2 simultanément ; sinon on en tire 2 successivement avec remise. A désigne « y est nul » et B « les deux boules tirées portent le numéro 2 ».\nQue valent p(B/A) et p(B/Ā), dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4 ; 1/4",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "b",
+          "text": "1/6 ; 1/6",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "1/4 ; 1/6"
+        },
+        {
+          "id": "d",
+          "text": "1/6 ; 1/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sachant A, on tire 2 boules simultanément : C(4 ; 2) = 6 tirages, dont un seul donne les deux boules 2, soit 1/6. Sachant Ā, on tire avec remise : (2/4) × (2/4) = 1/4.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "On lance une fois deux dés cubiques équilibrés : D₁, de faces 0, 1, 1, 1, 1, 1, et D₂, de faces 0, 0, 1, 1, 1, 1. On note y le produit des deux nombres obtenus. Une urne contient quatre boules numérotées 0, 2, 2, 3 : si y = 0, on en tire 2 simultanément ; sinon on en tire 2 successivement avec remise. A désigne « y est nul » et B « les deux boules tirées portent le numéro 2 ».\nAssocier à chaque probabilité sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(A ∩ B)"
+        },
+        {
+          "id": "l2",
+          "text": "p(Ā ∩ B)"
+        },
+        {
+          "id": "l3",
+          "text": "p(A ∩ B̄)"
+        },
+        {
+          "id": "l4",
+          "text": "p(B)"
+        },
+        {
+          "id": "r1",
+          "text": "2/27"
+        },
+        {
+          "id": "r2",
+          "text": "5/36"
+        },
+        {
+          "id": "r3",
+          "text": "10/27"
+        },
+        {
+          "id": "r4",
+          "text": "23/108"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "p(A ∩ B) = 4/9 × 1/6 = 2/27 et p(Ā ∩ B) = 5/9 × 1/4 = 5/36. A et Ā forment une partition : p(B) = 2/27 + 5/36 = 23/108. Enfin p(A ∩ B̄) = 4/9 × 5/6 = 10/27.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance une fois deux dés cubiques équilibrés : D₁, de faces 0, 1, 1, 1, 1, 1, et D₂, de faces 0, 0, 1, 1, 1, 1. On note y le produit des deux nombres obtenus. Une urne contient quatre boules numérotées 0, 2, 2, 3 : si y = 0, on en tire 2 simultanément ; sinon on en tire 2 successivement avec remise. A désigne « y est nul » et B « les deux boules tirées portent le numéro 2 ».\nLes deux boules tirées portent le numéro 2. Un joueur affirme : « il est plus probable que y soit nul que non nul. » Qu'en est-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : p(A/B) = 8/23 < 1/2"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : p(A/B) = 15/23 > 1/2"
+        },
+        {
+          "id": "c",
+          "text": "Faux : p(A/B) = 2/5 < 1/2"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : p(A/B) = 3/5 > 1/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(A ∩ B) = 4/9 × 1/6 = 2/27 et p(Ā ∩ B) = 5/9 × 1/4 = 5/36, donc p(B) = 23/108. Ainsi p(A/B) = (2/27)/(23/108) = 8/23, inférieur à 1/2 : après deux boules 2, y est plus souvent non nul. La valeur 2/5 compare 1/6 et 1/4 sans les pondérer par p(A) et p(Ā).",
+      "difficulty": 3
+    }
+  ]
+}
