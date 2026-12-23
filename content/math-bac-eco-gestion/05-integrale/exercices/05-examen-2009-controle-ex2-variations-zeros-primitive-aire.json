@@ -59,19 +59,19 @@
       "options": [
         {
           "id": "a",
-          "text": "f(2) < 0 et f tend vers +∞ aux deux bornes : une solution sur chacun des deux intervalles"
+          "text": "f(2) < 0, f continue et strictement monotone sur ]0 ; 2] et sur [2 ; +∞[, limites +∞"
         },
         {
           "id": "b",
-          "text": "f(2) < 0 et f est continue et dérivable : un minimum négatif compte pour deux solutions"
+          "text": "f(2) < 0, f continue et dérivable sur ]0 ; 2] et sur [2 ; +∞[, minimum atteint en 2"
         },
         {
           "id": "c",
-          "text": "f change de sens en 2 et les limites sont égales : chaque valeur est atteinte deux fois"
+          "text": "f′(2) = 0, f continue et dérivable sur ]0 ; 2] et sur [2 ; +∞[, limites +∞"
         },
         {
           "id": "d",
-          "text": "f(2) > 0 et f tend vers +∞ aux deux bornes : une solution sur chacun des deux intervalles"
+          "text": "f(2) > 0, f continue et strictement monotone sur ]0 ; 2] et sur [2 ; +∞[, limites +∞"
         }
       ],
       "correctOption": "a",
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. Soit F(x) = x³/12 + x − 2x ln x sur ]0 ; +∞[. Quel calcul montre que F est une primitive de f ?",
+      "prompt": "Soit F la fonction définie sur ]0 ; +∞[ par F(x) = x³/12 + x − 2x ln x. Quelle expression de F′(x) obtient-on en dérivant terme à terme, avant de réduire ?",
       "options": [
         {
           "id": "a",
-          "text": "F′(x) = x²/4 + 1 − 2 ln x − 2, qui est égal à f(x)"
+          "text": "x²/4 + 1 − 2 ln x − 2"
         },
         {
           "id": "b",
-          "text": "F′(x) = x²/4 + 1 − 2 ln x, qui est égal à f(x)"
+          "text": "x²/4 + 1 − 2 ln x"
         },
         {
           "id": "c",
-          "text": "F′(x) = x²/4 + 1 − 2/x, qui est égal à f(x)"
+          "text": "x²/4 + 1 − 2/x"
         },
         {
           "id": "d",
-          "text": "F′(x) = x²/36 + 1 − 2 ln x − 2, qui est égal à f(x)"
+          "text": "x²/36 + 1 − 2 ln x − 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le produit 2x ln x se dérive en 2 ln x + 2x × (1/x) = 2 ln x + 2. Donc F′(x) = x²/4 + 1 − 2 ln x − 2 = x²/4 − 1 − 2 ln x = f(x) ✓. Oublier le second terme de la dérivée du produit laisse + 1 au lieu de − 1 ; dériver x ln x en 1/x ne respecte pas la règle du produit.",
+      "explanation": "Le produit 2x ln x se dérive en 2 ln x + 2x × (1/x) = 2 ln x + 2. Donc F′(x) = x²/4 + 1 − 2 ln x − 2 = x²/4 − 1 − 2 ln x ✓ : F est une primitive de cette dernière fonction. Oublier le second terme de la dérivée du produit laisse + 1 au lieu de − 1 ; dériver x ln x en 1/x ne respecte pas la règle du produit.",
       "difficulty": 2
     },
     {
