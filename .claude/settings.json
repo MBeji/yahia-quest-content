@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Bash(gh api -X POST repos/MBeji/yahia-quest-content/actions/workflows/apply-content.yml/dispatches:*)",
+      "Bash(gh workflow run apply-content.yml:*)",
+      "mcp__github",
+      "mcp__Claude_Code_Remote",
+      "mcp__Google_Drive"
+    ],
+    "deny": [
+      "Bash(npx supabase db push:*)",
+      "Bash(npx supabase db reset:*)",
+      "Bash(supabase db push:*)",
+      "Bash(supabase db reset:*)",
+      "Bash(gh workflow run db-migrate-prod.yml:*)",
+      "Bash(gh workflow run release.yml:*)",
+      "Bash(node scripts/db/push-prod.mjs:*)",
+      "Bash(gh secret delete:*)"
+    ]
+  }
+}
