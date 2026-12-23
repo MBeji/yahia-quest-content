@@ -1,0 +1,77 @@
+{
+  "title": "🏛️ Bac 2014 principale · Stockage de blé ⭐⭐⭐ : réducteur et vitesse des godets",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nCahier des charges : les godets montent à Vmax = 1,5 m/s au plus. Tambour moteur de diamètre D = 800 mm. La sangle passe sur le tambour sans glisser.\nÀ quelle vitesse tourne l'arbre du tambour, en tr/min, quand les godets montent à 1,5 m/s ? Arrondis au dixième.",
+      "answerKey": {
+        "value": 35.8,
+        "tolerance": 0.15,
+        "unit": "tr/min"
+      },
+      "explanation": "V = ω × D / 2, donc ω = 1,5 / 0,4 = 3,75 rad/s. N = 60 × ω / (2π) ≈ 35,8 tr/min.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nEngrenage intérieur (05)-(07) : module m = 2 mm, entraxe a = 82 mm, pignon de Z5 = 24 dents. Pour un contact intérieur, a = m × (Z7 − Z5) / 2.\nCombien de dents la couronne (07) porte-t-elle ?\n<svg viewBox=\"0 0 310 240\"><title>Vue de face : pignon 02 et roue 03 en contact extérieur ; pignon 05, coaxial à 03, en contact intérieur avec la couronne 07</title><circle cx=\"112\" cy=\"120\" r=\"60\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><circle cx=\"194\" cy=\"120\" r=\"106\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"120\" r=\"12\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"112\" cy=\"120\" r=\"24\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"112\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"194\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"40\" y=\"98\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(02)</text><text x=\"110\" y=\"76\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(03)</text><text x=\"112\" y=\"158\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(05)</text><text x=\"256\" y=\"44\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(07)</text></svg>",
+      "answerKey": {
+        "value": 106,
+        "tolerance": 0,
+        "unit": "dents"
+      },
+      "explanation": "Z7 − Z5 = 2 × a / m = 82, donc Z7 = 82 + 24 = 106 dents.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nRéducteur : (02)-(03) de rapport r1 = 0,2 ; (05)-(07), pignon de Z5 = 24 dents dans une couronne, module 2 mm, entraxe 82 mm ; engrenage conique (15)-(18) de rapport r3 = 1. Contact intérieur : a = m × (Z7 − Z5) / 2.\nCalcule le rapport global rg = N sortie / N moteur du réducteur, arrondi au millième.\n<svg viewBox=\"0 0 310 240\"><title>Vue de face : pignon 02 et roue 03 en contact extérieur ; pignon 05, coaxial à 03, en contact intérieur avec la couronne 07</title><circle cx=\"112\" cy=\"120\" r=\"60\" fill=\"#fed7aa\" stroke=\"#c2410c\" stroke-width=\"1.6\"/><circle cx=\"194\" cy=\"120\" r=\"106\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"4\"/><circle cx=\"40\" cy=\"120\" r=\"12\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"112\" cy=\"120\" r=\"24\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"112\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"194\" cy=\"120\" r=\"2.5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"40\" y=\"98\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(02)</text><text x=\"110\" y=\"76\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(03)</text><text x=\"112\" y=\"158\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(05)</text><text x=\"256\" y=\"44\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#c2410c\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(07)</text></svg>",
+      "answerKey": {
+        "value": 0.045,
+        "tolerance": 0.0006
+      },
+      "explanation": "Le rapport du contact intérieur vaut r2 = Z5 / Z7, avec Z7 = 2 × a / m + Z5. rg = r1 × r2 × r3 = 0,2 × 24 / (82 + 24) × 1 ≈ 0,045.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nCahier des charges : les godets montent à Vmax = 1,5 m/s au plus. Tambour moteur de diamètre D = 800 mm.\nRéducteur : (02)-(03) de rapport r1 = 0,2 ; (05)-(07), pignon de Z5 = 24 dents dans une couronne, module 2 mm, entraxe 82 mm ; engrenage conique (15)-(18) de rapport r3 = 1. Contact intérieur : a = m × (Z7 − Z5) / 2. Le moteur choisi tourne à 750 tr/min.\nQuelle vitesse moteur correspond à Vmax, et que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 791 tr/min : à 750 tr/min, les godets restent sous la limite"
+        },
+        {
+          "id": "b",
+          "text": "Environ 791 tr/min : à 750 tr/min, les godets dépassent la limite"
+        },
+        {
+          "id": "c",
+          "text": "Environ 179 tr/min : à 750 tr/min, les godets restent sous la limite"
+        },
+        {
+          "id": "d",
+          "text": "Environ 179 tr/min : à 750 tr/min, les godets dépassent la limite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le tambour doit tourner à ω = 1,5 / 0,4 = 3,75 rad/s et le moteur à ω / rg, soit environ 791 tr/min. Le moteur, plus lent, fait monter les godets moins vite que Vmax. La valeur 179 ne tient compte que du premier étage.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nTambour de diamètre 800 mm. Réducteur : (02)-(03) de rapport r1 = 0,2 ; (05)-(07), pignon de Z5 = 24 dents dans une couronne, module 2 mm, entraxe 82 mm ; engrenage conique (15)-(18) de rapport r3 = 1. Contact intérieur : a = m × (Z7 − Z5) / 2. Le moteur tourne à 750 tr/min.\nQuelle est la vitesse réelle des godets, en m/s, arrondie au centième ?",
+      "answerKey": {
+        "value": 1.42,
+        "tolerance": 0.015,
+        "unit": "m/s"
+      },
+      "explanation": "N tambour = 750 × 0,2 × 24 / (82 + 24) ≈ 34 tr/min ; ω = 2π × N / 60 ≈ 3,56 rad/s ; V = ω × 0,4 ≈ 1,42 m/s.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 3 ⭐⭐⭐ : codage des lettres modulo 26",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Les lettres sont numérotées dans l'ordre : A = 0, B = 1, C = 2, …, Z = 25. Pour coder la lettre de numéro n, on prend la lettre dont le numéro est le reste de 5n + 2 par 26. Comment se code le mot BAC, lettre par lettre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "FAK"
+        },
+        {
+          "id": "b",
+          "text": "HMC"
+        },
+        {
+          "id": "c",
+          "text": "MHR"
+        },
+        {
+          "id": "d",
+          "text": "HCM"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B = 1 donne 7, soit H ; A = 0 donne 2, soit C ; C = 2 donne 12, soit M : le code est HCM ✓. FAK oublie le terme + 2, et MHR numérote les lettres à partir de 1 au départ seulement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des entiers n et m vérifient 5n + 2 ≡ m [26]. Quelle congruence exprime n en fonction de m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 21m + 2 [26]"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 21m + 24 [26]"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 21m + 10 [26]"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 5m + 10 [26]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On a 5n ≡ m − 2. Or 21 × 5 = 105 = 4 × 26 + 1, donc 21 × 5 ≡ 1 : en multipliant par 21, n ≡ 21m − 42 ≡ 21m + 10 [26] ✓. Le terme −2 doit lui aussi être multiplié par 21.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les lettres sont numérotées dans l'ordre : A = 0, B = 1, C = 2, …, Z = 25. Un mot a été codé en remplaçant la lettre de numéro n par celle dont le numéro est le reste de 5n + 2 par 26. Le code obtenu est UA. Quel était le mot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OK"
+        },
+        {
+          "id": "b",
+          "text": "KO"
+        },
+        {
+          "id": "c",
+          "text": "YC"
+        },
+        {
+          "id": "d",
+          "text": "EA"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour décoder, on utilise n ≡ 21m + 10 [26]. U = 20 donne 430 ≡ 14, soit O ; A = 0 donne 10, soit K : le mot est OK ✓. YC recode UA au lieu de le décoder, et EA oublie d'ajouter 10.",
+      "difficulty": 3
+    }
+  ]
+}

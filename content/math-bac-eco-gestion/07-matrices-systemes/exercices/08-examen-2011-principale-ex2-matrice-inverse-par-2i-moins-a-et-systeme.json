@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2011 · session principale · Exercice 2 ⭐⭐ : déterminant, matrice 2I₃ − A, matrice inverse et système",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "On considère le système (S) : 2x + 2y + z = 5 ; −x − y − z = −2 ; x + 2y + 2z = 3. On note A la matrice des coefficients et X = (x ; y ; z). Quelle est son écriture matricielle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × X = B, avec B = (5 ; −2 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "X × A = B, avec B = (5 ; −2 ; 3)"
+        },
+        {
+          "id": "c",
+          "text": "A × X = B, avec B = (5 ; 2 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "X × A = B, avec B = (5 ; 2 ; 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La matrice des coefficients se multiplie à droite par la colonne des inconnues : A × X = B, où B reprend les seconds membres avec leur signe, soit (5 ; −2 ; 3). Le produit X × A n'existe pas, car X est une colonne d'ordre 3 × 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère la matrice A = (2 2 1 ; −1 −1 −1 ; 1 2 2). Un élève développe par la première colonne et écrit : dét(A) = 2 × |−1 −1 ; 2 2| + (−1) × |2 1 ; 2 2| + 1 × |2 1 ; −1 −1| = −3. Quelle est la bonne correction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le troisième terme doit être précédé d'un signe −, donc dét(A) = −1"
+        },
+        {
+          "id": "b",
+          "text": "Les deux derniers termes doivent changer de signe, donc dét(A) = 3"
+        },
+        {
+          "id": "c",
+          "text": "Le développement est juste, donc dét(A) = −3"
+        },
+        {
+          "id": "d",
+          "text": "Le deuxième terme doit être précédé d'un signe −, donc dét(A) = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les signes du développement alternent + − + : le deuxième terme est −(−1) × |2 1 ; 2 2|. Les mineurs valent 0, 2 et −1, d'où dét(A) = 0 + 2 − 1 = 1. Ce déterminant est non nul : A est inversible. Le troisième terme garde son signe +.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère la matrice A = (2 2 1 ; −1 −1 −1 ; 1 2 2). Soit I₃ la matrice unité d'ordre 3. Quelle est la matrice M = 2I₃ − A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 2 1 ; −1 −3 −1 ; 1 2 0)"
+        },
+        {
+          "id": "b",
+          "text": "(0 0 1 ; 3 3 3 ; 1 0 0)"
+        },
+        {
+          "id": "c",
+          "text": "(0 −2 −1 ; 1 3 1 ; −1 −2 0)"
+        },
+        {
+          "id": "d",
+          "text": "(0 −2 −1 ; −1 3 −1 ; −1 −2 0)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2I₃ porte des 2 sur la diagonale et des 0 ailleurs. Hors de la diagonale, on obtient donc l'opposé des coefficients de A ; sur la diagonale, 2 − 2 = 0, 2 − (−1) = 3 et 2 − 2 = 0. La matrice (0 2 1 ; −1 −3 −1 ; 1 2 0) est A − 2I₃, et retrancher A à une matrice remplie de 2 confond 2I₃ avec la matrice dont tous les coefficients valent 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère la matrice A = (2 2 1 ; −1 −1 −1 ; 1 2 2). On pose M = 2I₃ − A. Calculer A × M et en déduire l'inverse de A.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × M = I₃, donc A⁻¹ = A"
+        },
+        {
+          "id": "b",
+          "text": "A × M = I₃, donc A⁻¹ = M"
+        },
+        {
+          "id": "c",
+          "text": "A × M = 2I₃, donc A⁻¹ = (1/2) × M"
+        },
+        {
+          "id": "d",
+          "text": "A × M = 2I₃, donc A⁻¹ = (1/2) × A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne 1 de A par la colonne 1 de M donne 2 × 0 + 2 × 1 + 1 × (−1) = 1, et les autres coefficients suivent de même : A × M = I₃. Pour des matrices carrées, cela suffit : A est inversible et son inverse est le facteur qui l'accompagne, M. Répondre 2I₃ revient à ne garder que le terme 2I₃ de M, sans effectuer le produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Résoudre le système (S) : 2x + 2y + z = 5 ; −x − y − z = −2 ; x + 2y + 2z = 3. Quel est le triplet (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; 2 ; −1)"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 1 ; −1)"
+        },
+        {
+          "id": "c",
+          "text": "(−7 ; 14 ; −9)"
+        },
+        {
+          "id": "d",
+          "text": "(1 ; 2 ; 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le triplet (1 ; 2 ; −1) vérifie les trois équations : 2 + 4 − 1 = 5, puis −1 − 2 + 1 = −2 et 1 + 4 − 2 = 3. On l'obtient par X = A⁻¹ × B. Un triplet qui ne satisfait que certaines équations n'est pas une solution du système : chacune doit être vérifiée.",
+      "difficulty": 2
+    }
+  ]
+}
