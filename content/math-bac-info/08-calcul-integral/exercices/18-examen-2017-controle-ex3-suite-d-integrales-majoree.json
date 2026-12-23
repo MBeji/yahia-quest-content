@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 3 ⭐⭐⭐ : suite définie par une intégrale et convergence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "f(t) = √t·e^(−t) sur [0 ; +∞[ et uₙ = ∫₀ⁿ f(t) dt pour tout entier n.\nQuel argument prouve que la suite (uₙ) est croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = ∫ₙⁿ⁺¹ f(t) dt, et f ≥ 0"
+        },
+        {
+          "id": "b",
+          "text": "f est croissante sur [0 ; +∞[, donc uₙ aussi"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = f(n + 1) − f(n), qui est positif"
+        },
+        {
+          "id": "d",
+          "text": "f(t) tend vers 0, donc uₙ croît"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par la relation de Chasles, la différence est l'intégrale de f sur [n ; n + 1], positive car f ≥ 0 ✓. La fonction f, elle, décroît après 1/2 : sa monotonie n'est pas celle de la suite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut démontrer que, pour tout t ≥ 0, √t ≤ (t + 2)/(2√2).\nQuelle égalité permet de conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(t + 2)² − 8t = (t − 4)²"
+        },
+        {
+          "id": "b",
+          "text": "(t + 2)² − 8t = (t + 2)(t − 2)"
+        },
+        {
+          "id": "c",
+          "text": "(t + 2)² − 8t = t² + 4"
+        },
+        {
+          "id": "d",
+          "text": "(t + 2)² − 8t = (t − 2)²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(t + 2)² − 8t = t² − 4t + 4 = (t − 2)² ≥ 0, donc 8t ≤ (t + 2)². Les deux membres étant positifs, la racine carrée donne 2√2·√t ≤ t + 2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un entier n, on calcule par parties l'intégrale Jₙ = ∫₀ⁿ (t + 2)e^(−t) dt.\nQue vaut Jₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − (n + 2)e^(−n)"
+        },
+        {
+          "id": "b",
+          "text": "1 − (n + 1)e^(−n)"
+        },
+        {
+          "id": "c",
+          "text": "3 + (n + 3)e^(−n)"
+        },
+        {
+          "id": "d",
+          "text": "3 − (n + 3)e^(−n)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Jₙ = 3 − (n + 3)e^(−n). En effet, avec u = t + 2 et v = −e^(−t) : [−(t + 2)e^(−t)]₀ⁿ + ∫₀ⁿ e^(−t) dt = 2 − (n + 2)e^(−n) + 1 − e^(−n) ✓. S'arrêter au crochet oublie l'intégrale restante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite uₙ = ∫₀ⁿ √t·e^(−t) dt est croissante, √t ≤ (t + 2)/(2√2) pour t ≥ 0, et ∫₀ⁿ (t + 2)e^(−t) dt ≤ 3 pour tout entier n.\nQue peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(uₙ) converge et sa limite vaut exactement 3/(2√2)"
+        },
+        {
+          "id": "b",
+          "text": "(uₙ) tend vers +∞, puisqu'elle est croissante"
+        },
+        {
+          "id": "c",
+          "text": "(uₙ) converge et sa limite est au plus 3/(2√2)"
+        },
+        {
+          "id": "d",
+          "text": "(uₙ) converge vers 0, car f(t) tend vers 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En multipliant la majoration de √t par e^(−t) puis en intégrant, uₙ ≤ 3/(2√2). Croissante et majorée, (uₙ) converge vers une limite ℓ ≤ 3/(2√2) ✓. Un majorant n'est pas forcément la limite.",
+      "difficulty": 3
+    }
+  ]
+}

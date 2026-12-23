@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 4 ⭐⭐⭐ : minimum, valeurs intermédiaires et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "prompt": "g(x) = e^(2x) − 2x est définie sur ℝ.\nQuel est le minimum de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "e² − 2"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g′(x) = 2(e^(2x) − 1) change de signe en 0 : le minimum est g(0) = 1 ✓. Ainsi g > 0 sur ℝ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = e^(2x)/2 − x² + 1/2 est définie sur ℝ. On veut une écriture de f qui permette de trouver sa limite en +∞.\nQuelle égalité est vraie pour tout x ≠ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = x²[(1/2)(eˣ/x)² + 1] + 1/2"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = x²[(1/2)(eˣ/x) − 1] + 1/2"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = x²[(1/2)(eˣ/x) + 1] + 1/2"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = x²[(1/2)(eˣ/x)² − 1] + 1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² × (1/2)(eˣ/x)² = e^(2x)/2 et x² × (−1) = −x² : on retrouve f(x) ✓. Comme eˣ/x tend vers +∞, le crochet tend vers +∞ et f(x) aussi. Sans le carré, le premier terme serait x·eˣ/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = e^(2x)/2 − x² + 1/2 est strictement croissante sur ℝ.\nQuel couple de valeurs prouve que f(x) = 0 a sa solution dans ]−0,8 ; −0,7[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(−0,8) > 0 et f(−0,7) < 0"
+        },
+        {
+          "id": "b",
+          "text": "f(−0,8) < 0 et f(−0,7) < 0"
+        },
+        {
+          "id": "c",
+          "text": "f(−0,8) < 0 et f(−0,7) > 0"
+        },
+        {
+          "id": "d",
+          "text": "f(−0,8) > 0 et f(−0,7) > 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(−0,8) < 0 et f(−0,7) > 0, avec f(−0,8) ≈ −0,04 et f(−0,7) ≈ 0,13 : f, continue et croissante, change de signe entre ces bornes ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = e^(2x)/2 − x² + 1/2 est positive sur [0 ; 1].\nQuelle est, en u.a, l'aire limitée par sa courbe, l'axe des abscisses et les droites x = 0 et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e²/4 − 1/12"
+        },
+        {
+          "id": "b",
+          "text": "e²/4 + 1/6"
+        },
+        {
+          "id": "c",
+          "text": "e²/2 − 1/3"
+        },
+        {
+          "id": "d",
+          "text": "e²/4 − 7/12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une primitive de f est F(x) = e^(2x)/4 − x³/3 + x/2. L'aire vaut F(1) − F(0) = (e²/4 + 1/6) − 1/4 = e²/4 − 1/12 ✓. La valeur e²/4 + 1/6 oublie F(0) = 1/4 ; e²/2 − 1/3 oublie le facteur 1/2 en primitivant e^(2x).",
+      "difficulty": 3
+    }
+  ]
+}
