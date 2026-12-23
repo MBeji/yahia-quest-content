@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2016 · session de contrôle · Exercice 2 ⭐⭐⭐ : determinant à paramètre, produit de matrices et système",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Soit la matrice M = (1 0 α ; 0 α 1 ; α 1 0), où α est un réel.\nPour quelles valeurs de α la matrice M est-elle inversible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α ≠ 1"
+        },
+        {
+          "id": "b",
+          "text": "α ≠ −1 et α ≠ 1"
+        },
+        {
+          "id": "c",
+          "text": "α ≠ −1"
+        },
+        {
+          "id": "d",
+          "text": "α ≠ 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "det(M) = −1 − α³ s'annule lorsque α³ = −1, c'est-à-dire pour α = −1 seulement. M est donc inversible pour tout α ≠ −1 ✓. L'équation α³ = −1 n'a qu'une solution réelle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit les matrices A = (1 0 2 ; 0 2 1 ; 2 1 0) et B = (1 −2 4 ; −2 4 1 ; 4 1 −2). On admet que A × B = 9 × I₃.\nQue vaut det(B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−81"
+        },
+        {
+          "id": "b",
+          "text": "81"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "729"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "det(A) = 1 × (0 − 1) − 0 + 2 × (0 − 4) = −9. Or det(9 × I₃) = 9³ = 729, et det(A) × det(B) = 729. Donc det(B) = 729/(−9) = −81 ✓. Le réel 9 est au cube, car les trois lignes sont multipliées par 9.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit les matrices A = (1 0 2 ; 0 2 1 ; 2 1 0) et B = (1 −2 4 ; −2 4 1 ; 4 1 −2), telles que A × B = 9 × I₃. On considère le système B × X = K, où X est la colonne des inconnues et K une colonne donnée.\nQuelle expression donne X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = (1/9) × K × A"
+        },
+        {
+          "id": "b",
+          "text": "X = 9 × A × K"
+        },
+        {
+          "id": "c",
+          "text": "X = (1/9) × B × K"
+        },
+        {
+          "id": "d",
+          "text": "X = (1/9) × A × K"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De A × B = 9 × I₃ on tire B⁻¹ = (1/9) × A. On multiplie à gauche les deux membres de B × X = K : X = B⁻¹ × K = (1/9) × A × K ✓. La matrice B est celle du système : c'est l'inverse de B, et non B, qui multiplie K.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2011 · session de contrôle · Exercice 2 ⭐⭐⭐ : determinants, matrice à paramètre et système",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "Soit les matrices A = (3 −1 −1 ; −1 1 0 ; −1 0 1) et M = (1 α α ; 1 1+α α ; 1 α 1+α), où α est un réel.\nPour quelle valeur de α la matrice M est-elle l'inverse de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α = −1"
+        },
+        {
+          "id": "b",
+          "text": "α = 0"
+        },
+        {
+          "id": "c",
+          "text": "α = 1"
+        },
+        {
+          "id": "d",
+          "text": "α = 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On calcule A × M : sa première ligne est (1 ; α − 1 ; α − 1), la deuxième (0 1 0) et la troisième (0 0 1). On obtient I₃ si et seulement si α − 1 = 0, soit α = 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la matrice M = (1 α α ; 1 1+α α ; 1 α 1+α), où α est un réel.\nQuelle justification montre que M est inversible pour tout réel α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La diagonale de M n'a aucun zéro, quel que soit α"
+        },
+        {
+          "id": "b",
+          "text": "Les coefficients de M sont non nuls pour tout α"
+        },
+        {
+          "id": "c",
+          "text": "On a det(M) = (1 + α)², toujours strictement positif"
+        },
+        {
+          "id": "d",
+          "text": "Des soustractions de lignes donnent det(M) = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les opérations L₂ ← L₂ − L₁ et L₃ ← L₃ − L₁ ne changent pas le determinant. Elles donnent (1 α α ; 0 1 0 ; 0 0 1), triangulaire, donc det(M) = 1 ≠ 0 ✓. Une diagonale ou des coefficients sans zéro ne suffisent pas à rendre inversible une matrice quelconque.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On considère le système : x + y + z = 1 ; x + 2y + z = 0 ; x + y + 2z = 2.\nQuelle est sa solution (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 3 ; 5)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; −1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; −1 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(0 ; −1 ; 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La deuxième équation moins la première donne y = −1. La troisième moins la première donne z = 1. Alors x = 1 − y − z = 1. Contrôle : 1 − 1 + 1 = 1, 1 − 2 + 1 = 0 et 1 − 1 + 2 = 2 ✓. Multiplier la colonne des seconds membres par la matrice du système au lieu de son inverse donne (3 ; 3 ; 5).",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2010 · session principale · Exercice 2 ⭐⭐⭐ : determinant, matrice inverse et recherche d'un polynôme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Soit la matrice A = (1 1 1 ; 1 −1 1 ; 4 2 1).\nQue vaut det(A) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "−2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En développant suivant la première ligne : 1 × (−1 − 2) − 1 × (1 − 4) + 1 × (2 + 4) = −3 + 3 + 6 = 6 ✓. Ce determinant n'est pas nul : A est inversible. Il faut garder l'alternance des signes + − + et faire attention au produit (−1) × 4 du dernier mineur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit les matrices A = (1 1 1 ; 1 −1 1 ; 4 2 1) et B = (−3 1 2 ; 3 −3 0 ; 6 2 −2).\nCalculez le produit B × A. Quelle expression de A⁻¹ s'en déduit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A⁻¹ = (1/6) × B"
+        },
+        {
+          "id": "b",
+          "text": "A⁻¹ = 6 × B"
+        },
+        {
+          "id": "c",
+          "text": "A⁻¹ = B"
+        },
+        {
+          "id": "d",
+          "text": "A⁻¹ = (1/36) × B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La première ligne de B × A est (−3 + 1 + 8 ; −3 − 1 + 4 ; −3 + 1 + 2) = (6 0 0), et les deux autres donnent de même B × A = 6 × I₃. Donc ((1/6) × B) × A = I₃ et A⁻¹ = (1/6) × B ✓. Il faut diviser B par le coefficient de la diagonale, et non le multiplier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit F(x) = x³ + ax² + bx + c, où a, b et c sont des réels, avec F(1) = 0, F(−1) = 0 et F(2) = 10.\nDe quel système les réels a, b et c sont-ils solution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a + b + c = −1 ; a − b + c = −1 ; 4a + 2b + c = 2"
+        },
+        {
+          "id": "b",
+          "text": "a + b + c = −1 ; a − b + c = 1 ; 4a + 2b + c = 10"
+        },
+        {
+          "id": "c",
+          "text": "a + b + c = −1 ; a − b + c = −1 ; 4a + 2b + c = 10"
+        },
+        {
+          "id": "d",
+          "text": "a + b + c = −1 ; a − b + c = 1 ; 4a + 2b + c = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F(1) = 1 + a + b + c = 0 donne a + b + c = −1. F(−1) = −1 + a − b + c = 0 donne a − b + c = 1. F(2) = 8 + 4a + 2b + c = 10 donne 4a + 2b + c = 2 ✓. Le terme x³ est à calculer en chaque point : (−1)³ = −1 et 2³ = 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit F(x) = x³ + ax² + bx + c, où a, b et c sont des réels, avec F(1) = 0, F(−1) = 0 et F(2) = 10.\nQuelle est l'expression de F(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x³ − (4/3)x² − x + 4/3"
+        },
+        {
+          "id": "b",
+          "text": "x³ + (4/3)x² − x − 4/3"
+        },
+        {
+          "id": "c",
+          "text": "x³ + (10/3)x² − 10/3"
+        },
+        {
+          "id": "d",
+          "text": "x³ + x² − x − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les conditions donnent a + b + c = −1, a − b + c = 1 et 4a + 2b + c = 2. La différence des deux premières donne b = −1, puis a + c = 0. La troisième donne 4a − 2 + c = 2, soit 3a = 4. Donc a = 4/3 et c = −4/3 : F(x) = x³ + (4/3)x² − x − 4/3. Contrôle : F(2) = 8 + 16/3 − 2 − 4/3 = 10 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2015 · session de contrôle · Exercice 1 ⭐⭐ : vrai ou faux sur des matrices et des suites",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Vrai ou faux ? « L'inverse de la matrice A = (1 2 1 ; 1 −1 2 ; 0 0 1) est B = (2 0 0 ; 0 0 0 ; −1 1 1). »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : A est inversible, et A × B redonne bien I₃"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : B est la transposée de la comatrice de A"
+        },
+        {
+          "id": "c",
+          "text": "Faux : B a une ligne nulle, elle n'est pas inversible"
+        },
+        {
+          "id": "d",
+          "text": "Faux : A a un determinant nul, elle n'a pas d'inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "B a une ligne de zéros, donc det(B) = 0 : B n'est l'inverse d'aucune matrice. On le vérifie aussi en calculant A × B, dont la première ligne est (1 1 1) et non (1 0 0). L'affirmation est fausse ✓, bien que A soit inversible (det(A) = −3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux ? « La matrice M = (−1 2 1 ; 2 −4 1 ; 3 −4 1) est inversible. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai, car det(M) = −6"
+        },
+        {
+          "id": "b",
+          "text": "Vrai, car det(M) = 6"
+        },
+        {
+          "id": "c",
+          "text": "Faux : L₂ est égale à −2 fois L₁"
+        },
+        {
+          "id": "d",
+          "text": "Faux : deux colonnes sont proportionnelles"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Suivant la première ligne : −1 × (−4 + 4) − 2 × (2 − 3) + 1 × (−8 + 12) = 0 + 2 + 4 = 6. Le determinant n'est pas nul : M est inversible ✓. Les deux premiers coefficients de L₂ sont bien −2 fois ceux de L₁, mais pas le troisième.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux ? « La suite u définie sur ℕ* par uₙ = (n + (−1)ⁿ)/n a pour limite 1. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faux : (−1)ⁿ n'a pas de limite, u non plus"
+        },
+        {
+          "id": "b",
+          "text": "Faux : la suite u a pour limite 0"
+        },
+        {
+          "id": "c",
+          "text": "Faux : la suite u a pour limite 2"
+        },
+        {
+          "id": "d",
+          "text": "Vrai, car uₙ − 1 tend vers 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ = 1 + (−1)ⁿ/n, et la valeur absolue de (−1)ⁿ/n est 1/n, qui tend vers 0. Donc u tend vers 1 ✓. Le facteur (−1)ⁿ n'a pas de limite, mais sa division par n en donne une.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux ? « La suite v définie sur ℕ* par vₙ = f(1/n), avec f(x) = ln(1 + x)/x, est convergente. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : elle converge vers 1"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : elle converge vers 0"
+        },
+        {
+          "id": "c",
+          "text": "Faux : le 0/0 prive f de limite en 0"
+        },
+        {
+          "id": "d",
+          "text": "Faux : f n'est pas définie en 0, elle diverge"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1/n tend vers 0 par valeurs positives, et ln(1 + x)/x tend vers 1 quand x tend vers 0 (nombre dérivé de x ↦ ln(1 + x) en 0). Donc v converge vers 1 ✓. Une forme 0/0 est indeterminée : elle demande une étude, elle n'empêche pas la limite d'exister.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2018 · session principale · Exercice 2 ⭐⭐⭐ : puissance d'une matrice, inverse et système",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Soit la matrice A = (1 1 1 ; 1 1 1 ; 1 1 1).\nQuelle relation relie A² à A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A² = A"
+        },
+        {
+          "id": "b",
+          "text": "A² = 9 × A"
+        },
+        {
+          "id": "c",
+          "text": "A² = 3 × A"
+        },
+        {
+          "id": "d",
+          "text": "A² = 3 × I₃"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque coefficient de A² est le produit d'une ligne par une colonne : 1 + 1 + 1 = 3. La matrice A² a donc tous ses coefficients égaux à 3, soit A² = 3 × A ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit les matrices A = (1 1 1 ; 1 1 1 ; 1 1 1) et B = I₃ + A. On considère le système : 2x + y + z = 3 ; x + 2y + z = −1 ; x + y + 2z = 1.\nQuelle égalité est une écriture matricielle de ce système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B × (x ; y ; z) = (3 ; −1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "A × (x ; y ; z) = (3 ; −1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "B × (3 ; −1 ; 1) = (x ; y ; z)"
+        },
+        {
+          "id": "d",
+          "text": "A × (3 ; −1 ; 1) = (x ; y ; z)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B = I₃ + A = (2 1 1 ; 1 2 1 ; 1 1 2) est la matrice des coefficients du système. Les inconnues forment la colonne multipliée par B et les seconds membres sont (3 ; −1 ; 1) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit les matrices A = (1 1 1 ; 1 1 1 ; 1 1 1) et B = I₃ + A.\nQuelle est la matrice B⁻¹, inverse de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4I₃ − A"
+        },
+        {
+          "id": "b",
+          "text": "(1/4) × (4I₃ − A)"
+        },
+        {
+          "id": "c",
+          "text": "(1/4) × (4I₃ + A)"
+        },
+        {
+          "id": "d",
+          "text": "I₃ − A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On développe (4I₃ − A) × (I₃ + A) = 4I₃ + 4A − A − A². Comme A² = 3A, ce produit vaut 4I₃, et l'ordre inverse donne aussi 4I₃. Donc B⁻¹ = (1/4) × (4I₃ − A) ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On considère le système : 2x + y + z = 3 ; x + 2y + z = −1 ; x + y + 2z = 1.\nQue vaut x + y + z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3/2"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En additionnant les trois équations, chaque inconnue apparaît 2 + 1 + 1 = 4 fois : 4(x + y + z) = 3 − 1 + 1 = 3, donc x + y + z = 3/4 ✓. Il faut ensuite retrancher cette somme à chaque équation pour obtenir x, y et z.",
+      "difficulty": 3
+    }
+  ]
+}

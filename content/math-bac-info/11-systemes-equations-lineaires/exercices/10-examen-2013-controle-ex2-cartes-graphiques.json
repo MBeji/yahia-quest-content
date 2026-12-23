@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 2 ⭐⭐⭐ : produit de matrices et production d'une usine",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Soit les matrices P = (5 7 9 ; 1 2 3 ; 2 2 3) et Q = (0 −3 3 ; 3 −3 t ; −2 4 3), où t est un réel.\nPour quelle valeur de t a-t-on P × Q = 3 × I₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 6"
+        },
+        {
+          "id": "b",
+          "text": "t = −3"
+        },
+        {
+          "id": "c",
+          "text": "t = −6"
+        },
+        {
+          "id": "d",
+          "text": "t = −2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne 1 de P par la colonne 3 de Q doit donner 0 : 5 × 3 + 7 × t + 9 × 3 = 0, soit 7t = −42 et t = −6. La ligne 2 le confirme : 3 + 2 × (−6) + 9 = 0 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique trois modèles de cartes graphiques A, B et C avec des circuits C₁, C₂ et C₃. Un modèle A demande 5 circuits C₁, 1 circuit C₂ et 2 circuits C₃ ; un modèle B en demande 7, 2 et 2 ; un modèle C en demande 9, 3 et 3. En une journée, l'usine utilise 235 circuits C₁, 65 circuits C₂ et 80 circuits C₃. On note p, q et r les nombres de cartes A, B et C fabriquées.\nQuelle écriture matricielle traduit la situation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5 1 2 ; 7 2 2 ; 9 3 3) × (p ; q ; r) = (235 ; 65 ; 80)"
+        },
+        {
+          "id": "b",
+          "text": "(5 7 9 ; 1 2 3 ; 2 2 3) × (235 ; 65 ; 80) = (p ; q ; r)"
+        },
+        {
+          "id": "c",
+          "text": "(5 1 2 ; 7 2 2 ; 9 3 3) × (235 ; 65 ; 80) = (p ; q ; r)"
+        },
+        {
+          "id": "d",
+          "text": "(5 7 9 ; 1 2 3 ; 2 2 3) × (p ; q ; r) = (235 ; 65 ; 80)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque équation compte un type de circuit : 5p + 7q + 9r = 235 pour C₁, p + 2q + 3r = 65 pour C₂ et 2p + 2q + 3r = 80 pour C₃. Une ligne de la matrice correspond donc à un type de circuit, une colonne à un modèle, et la colonne des inconnues est (p ; q ; r) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine fabrique trois modèles de cartes graphiques A, B et C avec des circuits C₁, C₂ et C₃. Un modèle A demande 5 circuits C₁, 1 circuit C₂ et 2 circuits C₃ ; un modèle B en demande 7, 2 et 2 ; un modèle C en demande 9, 3 et 3. En une journée, l'usine utilise 235 circuits C₁, 65 circuits C₂ et 80 circuits C₃.\nCombien de cartes des modèles A, B et C, dans cet ordre, ont été fabriquées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(15 ; 10 ; 10)"
+        },
+        {
+          "id": "b",
+          "text": "(15 ; 13 ; 8)"
+        },
+        {
+          "id": "c",
+          "text": "(10 ; 20 ; 5)"
+        },
+        {
+          "id": "d",
+          "text": "(10 ; 10 ; 15)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les trois équations sont 5p + 7q + 9r = 235, p + 2q + 3r = 65 et 2p + 2q + 3r = 80. La troisième moins la deuxième donne p = 15. Alors 2q + 3r = 50 et 7q + 9r = 160, d'où q = 10 et r = 10. Contrôle : 75 + 70 + 90 = 235 ✓. Une réponse doit vérifier les trois types de circuits.",
+      "difficulty": 3
+    }
+  ]
+}
