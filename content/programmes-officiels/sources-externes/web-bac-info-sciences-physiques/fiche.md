@@ -62,3 +62,11 @@ celles des auteurs, re-résolues.
 - 2014 principale ex. 2 : u(t) redessinée autour de 0 et enveloppe de 250 µs.
 - 2015 contrôle ex. 1 et 2 : r non négligeable et T₀ redessinées justes ; ni la cause de l'amortissement ni la lecture de T₀ ne sont posées.
 - 2015 principale ex. 2 : la formule imprimée T₁ = RC·Log(1 + R₂/R₁) est fausse avec les seuils ±12 V ; la mission emploie Log(1 + 2R₂/R₁).
+- 2016 principale ex. 2 est le document et ex. 3 un problème : format practice/boss inversé en conséquence.
+- 2016 contrôle ex. 2 : question 3 (annexe p. 5 absente du PDF) remplacée par un chronogramme d'illustration ; ex. 3 : couple « 10 Hz, 3·10⁴ m » du document, faux, non repris.
+- 2017 principale ex. 1 : figure 3 incompatible avec C et L trouvés, aucune question ne les croise.
+- 2017 contrôle ex. 1 : montage décrit sans le résistor R annoncé, absent de la figure du sujet.
+- 2018 principale ex. 1 : allure de u_C (figure 4) incompatible avec τ, niveaux et dates justes ; signalé dans la transcription.
+- 2019 contrôle ex. 2 : pleine échelle demandée (23,25 V) hors de portée d'un A.O. polarisé en ±15 V, non posée.
+- 2019 contrôle ex. 3 (sonar de recul) rangé au ch. 11 : la réflexion n'est enseignée que là.
+- Couverture : 66 exercices de physique sur 66, une mission chacun.

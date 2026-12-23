@@ -1,0 +1,100 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Exercice 2 ⭐⭐ : Décomposer en puissances de 2",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Tout entier strictement positif s'écrit comme une somme de puissances de 2 d'exposants distincts. Par exemple, 9 = 2⁰ + 2³.\nQuelle est la décomposition de 56 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2³ + 2⁴ + 2⁵"
+        },
+        {
+          "id": "b",
+          "text": "2⁰ + 2¹ + 2²"
+        },
+        {
+          "id": "c",
+          "text": "2⁴ + 2⁵ + 2⁶"
+        },
+        {
+          "id": "d",
+          "text": "2² + 2² + 2⁴ + 2⁵"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "56 = 32 + 16 + 8, soit 111000 en binaire : les 1 sont aux rangs 3, 4 et 5 ✓. La somme 2⁰ + 2¹ + 2² compte les rangs depuis la gauche : elle vaut 7. Des rangs comptés à partir de 1 donnent 112. La somme avec deux fois 2² vaut 56, mais ses exposants ne sont pas distincts.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tout entier strictement positif s'écrit comme une somme de puissances de 2 d'exposants distincts. Par exemple, 9 = 2⁰ + 2³.\nCombien de termes compte la décomposition de 31 ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "31 = 16 + 8 + 4 + 2 + 1, soit 11111 en binaire : 5 termes ✓. On peut aussi voir que 31 = 2⁵ − 1. L'erreur typique est d'oublier le terme 2⁰ = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Tout entier strictement positif s'écrit comme une somme de puissances de 2 d'exposants distincts. Par exemple, 9 = 2⁰ + 2³.\nUn élève écrit :\nk ← 0\nTant que N > 0 Faire\n  Si N Mod 2 = 1 Alors\n    Afficher (\"2^\", k)\n    k ← k + 1\n  Fin Si\n  N ← N Div 2\nFin Tant que\nPour N = 156, qui s'écrit 10011100 en binaire, quels exposants affiche-t-il, dans l'ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2, 3, 4, 7"
+        },
+        {
+          "id": "b",
+          "text": "1, 2, 3, 4"
+        },
+        {
+          "id": "c",
+          "text": "0, 1, 2, 3"
+        },
+        {
+          "id": "d",
+          "text": "0, 3, 4, 5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "k n'augmente que lorsqu'un bit vaut 1. Les quatre bits à 1 reçoivent donc les numéros 0, 1, 2, 3 ✓. Les exposants 2, 3, 4, 7 demandent k ← k + 1 après le Fin Si, à chaque tour. La liste 0, 3, 4, 5 lit les bits depuis la gauche.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Tout entier strictement positif s'écrit comme une somme de puissances de 2 d'exposants distincts. Par exemple, 9 = 2⁰ + 2³.\nPour afficher les termes du plus grand au plus petit, on cherche d'abord la plus grande puissance p de 2 telle que p ≤ N, avec N ≥ 1 :\np ← 1\nTant que ……… Faire p ← p * 2\nQuelle condition faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p ≤ N"
+        },
+        {
+          "id": "b",
+          "text": "p * 2 < N"
+        },
+        {
+          "id": "c",
+          "text": "p < N"
+        },
+        {
+          "id": "d",
+          "text": "p * 2 ≤ N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On ne double p que si le double reste inférieur ou égal à N ✓. Avec p ≤ N ou p < N, la boucle peut dépasser N : pour N = 9, elle donne 16. Avec p * 2 < N, elle s'arrête trop tôt quand N est une puissance de 2 : pour N = 8, elle donne 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tout entier strictement positif s'écrit comme une somme de puissances de 2 d'exposants distincts. Par exemple, 9 = 2⁰ + 2³.\nQuel est le plus petit entier dont la décomposition compte exactement 4 termes, parmi lesquels 2⁵ ?",
+      "answerKey": {
+        "value": 39
+      },
+      "explanation": "Le terme 2⁵ = 32 est imposé. Les trois autres doivent être les plus petites puissances distinctes : 1, 2 et 4. 32 + 4 + 2 + 1 = 39 ✓. L'erreur typique est de répondre 47, avec 1, 2, 4 et 8, soit 5 termes.",
+      "difficulty": 3
+    }
+  ]
+}

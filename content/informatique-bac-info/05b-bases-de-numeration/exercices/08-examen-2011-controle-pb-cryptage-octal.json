@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Problème ⭐⭐⭐ : Crypter un message en octal",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un texte est crypté en remplaçant le code ASCII de chaque caractère par son écriture en base 8. Ces valeurs sont d'abord rangées dans une matrice MC.\nLe code ASCII de « T » est 84. Quelle valeur le remplace dans MC ?",
+      "answerKey": {
+        "value": 124
+      },
+      "explanation": "84 = 10 × 8 + 4, puis 10 = 1 × 8 + 2, puis 1 = 0 × 8 + 1. Les restes 4, 2, 1 lus du dernier au premier donnent 124 ✓. L'erreur typique est de lire les restes dans l'ordre obtenu, ce qui donne 421.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nLe fichier TxtInit.txt contient trois lignes : « Oui », « Examen » et « Bac 2011 ».\nQue contient TxtCryp.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 lignes de 8 nombres"
+        },
+        {
+          "id": "b",
+          "text": "7 lignes de 3 nombres"
+        },
+        {
+          "id": "c",
+          "text": "3 lignes de 7 nombres"
+        },
+        {
+          "id": "d",
+          "text": "8 lignes de 3 nombres"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La plus longue ligne, « Bac 2011 », compte 8 caractères, espace comprise. MC a donc 3 lignes et 8 colonnes. Chaque colonne devient une ligne du fichier : 8 lignes de 3 nombres ✓. Les erreurs typiques sont de garder les lignes de MC sans les échanger avec les colonnes, ou de ne pas compter l'espace, ce qui donne 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nTxtInit.txt contient deux lignes : « Ok » puis « A ». Codes ASCII : O = 79, k = 107, A = 65, espace = 32.\nQuelle est la 2ᵉ ligne de TxtCryp.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "153 32"
+        },
+        {
+          "id": "b",
+          "text": "101 40"
+        },
+        {
+          "id": "c",
+          "text": "153 40"
+        },
+        {
+          "id": "d",
+          "text": "153"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La 2ᵉ colonne de MC contient le code de « k » puis celui du complément : 107 et 32. En base 8 : 107 = 153 et 32 = 40, d'où « 153 40 » ✓. « 153 32 » ne convertit pas le complément. « 101 40 » recopie la 2ᵉ ligne de MC au lieu de la 2ᵉ colonne. « 153 » oublie de compléter la ligne courte.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le destinataire d'un message crypté ouvre le fichier TxtCryp.txt : chaque nombre qu'il contient est le code ASCII d'un caractère, écrit en base 8.\nIl lit 171. Quel est ce code ASCII en base 10 ?",
+      "answerKey": {
+        "value": 121
+      },
+      "explanation": "La valeur 171 est écrite en base 8 : 1 × 8² + 7 × 8 + 1 = 64 + 56 + 1 = 121 ✓. C'est le code de la lettre « y ». L'erreur typique est de garder 171, en lisant la valeur comme un nombre décimal.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nLa matrice MC est une matrice d'entiers : la valeur en base 8 y est rangée comme un entier. Pour x > 0 :\nr ← 0\np ← 1\nRépéter\n  r ← r + (x Mod 8) * p\n  x ← x Div 8\n  p ← ………\nJusqu'à x = 0\nQue faut-il écrire pour que r soit l'écriture octale de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p * 8"
+        },
+        {
+          "id": "b",
+          "text": "p + 10"
+        },
+        {
+          "id": "c",
+          "text": "p * 10"
+        },
+        {
+          "id": "d",
+          "text": "p + 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque nouveau reste doit occuper le rang suivant de l'entier r : unités, dizaines, centaines. Le poids p est donc multiplié par 10 ✓. Avec p * 8, on recompose le nombre de départ. Avec p + 10, les poids valent 1, 11, 21 : pour 84, on obtient 4 + 22 + 21 = 47. Avec p + 1, les poids valent 1, 2, 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nMC, à n lignes et long_max colonnes, contient déjà les valeurs en base 8. On remplit TxtCryp.txt.\nQuel parcours respecte le principe du cryptage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour j de 1 à long_max : écrire MC[i, j] pour i de 1 à n, puis passer à la ligne"
+        },
+        {
+          "id": "b",
+          "text": "Pour j de 1 à long_max : pour i de 1 à n, écrire MC[i, j] et passer à la ligne"
+        },
+        {
+          "id": "c",
+          "text": "Pour i de 1 à n : écrire MC[i, j] pour j de 1 à long_max, puis passer à la ligne"
+        },
+        {
+          "id": "d",
+          "text": "Pour j de long_max à 1 : écrire MC[i, j] pour i de 1 à n, puis passer à la ligne"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La boucle extérieure choisit la colonne, de gauche à droite. La boucle intérieure en écrit les n éléments, séparés par une espace, avant le retour à la ligne ✓. Un retour après chaque élément met un seul nombre par ligne. La boucle extérieure sur i recopie les lignes de MC. Le parcours de long_max à 1 range les colonnes de droite à gauche.",
+      "difficulty": 3
+    }
+  ]
+}

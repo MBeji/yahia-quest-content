@@ -44,8 +44,88 @@ A la fermeture de l'interrupteur **K**, une électrolyse débute. Le bilan de ce
 
 **Donnée: M_Ag = 108 g.mol⁻¹.**
 
-## Physique — Exercice 1 (4,5 points) — non transcrit (décharge d'un condensateur dans un dipôle RC, régimes transitoire et permanent)
+## Physique — Exercice 1 (4,5 points)
 
-## Physique — Exercice 2 (7,5 points) — non transcrit (modulation d'amplitude par un multiplieur, taux de modulation, spectre du signal modulé)
+*(En tête de la partie : **PHYSIQUE** (15 points).)*
 
-## Physique — Exercice 3 (3 points) — non transcrit (étude d'un document scientifique : « Condensateur de filtrage des lignes téléphoniques »)
+Le circuit électrique de la **figure-2** est constitué d'un générateur idéal de tension, de force électromotrice E, d'un conducteur ohmique de résistance **R = 10 Ω**, d'un condensateur de capacité **C** initialement déchargé, d'une lampe à incandescence et d'un commutateur **K** à deux positions **(1) et (2).**
+A l'instant de date **t = 0s**, on place le commutateur **K** sur la position **(1)**. Un système d'acquisition permet de suivre l'évolution temporelle de la tension **u_R(t)** aux bornes du conducteur ohmique. La courbe traduisant cette évolution est donnée par la **figure-3**.
+
+[**Figure-2** : trois branches en parallèle entre un nœud de gauche et le commutateur. Branche du haut : générateur **E** (flèche vers la droite au-dessus), aboutissant à la borne **(1)**. Branche du milieu : résistor **R** puis condensateur **C**, reliés au commun du commutateur **K**. Branche du bas : lampe **L**, aboutissant à la borne **(2)**.]
+
+[**Figure-3** : **u_R(V)** (graduations 0 à 5) en fonction de **t(ms)** (0 à 14 de 2 en 2). Exponentielle décroissante : **5 V** à t = 0, ≈ 1,8 V à 2 ms, ≈ 0,7 V à 4 ms, ≈ 0,25 V à 6 ms, ≈ 0 à partir de 10 ms. Trait vertical à **t = 10 ms** séparant « Domaine (A) » (avant) et « Domaine (B) » (après).]
+
+**1.** Reproduire et compléter le tableau ci-dessous par ce qui convient de la liste { croit - décroit - demeure constante - Transitoire - Permanant } :
+
+| | Domaine **(A)** | Domaine **(B)** |
+|---|---|---|
+| Evolution de **u_R(t)** : | **u_R(t)** ………….. au cours du temps. | **u_R(t)** ………….. au cours du temps. |
+| Evolution de la tension **u_C(t)** aux bornes du condensateur : | **u_C(t)** ………….. au cours du temps. | **u_C(t)** ………….. au cours du temps. |
+| Régime d'évolution : | …………………… | …………………… |
+
+**2. a.** Montrer que l'équation différentielle régissant les variations de la tension **u_R(t)** aux bornes du conducteur ohmique s'écrit sous la forme : **du_R(t)/dt + (1/τ) u_R(t) = 0** avec **τ = RC**.
+  **b.** Vérifier que **u_R(t) = A.e^(−αt)** est une solution de cette équation différentielle avec **A** et **α** des constantes à exprimer en fonction de **E** et **τ**.
+**3. a.** Déterminer, en exploitant la courbe de la **figure-3**, la valeur de fem **E** du générateur et la constante de temps **τ**.
+     **Donnée** : Le régime correspondant au domaine **(B)** est atteint au bout d'une durée **Δt=5τ**.
+  **b.** Déduire la valeur de la capacité **C** du condensateur.
+**4.** Le condensateur étant complètement chargé, on bascule le commutateur en position **(2)** ; la lampe s'allume avec un éclat vif.
+  **a.** Dire, en le justifiant, si la tension **u_C(t)** augmente ou diminue au cours du temps.
+  **b.** Décrire l'évolution de l'intensité de l'éclat de la lampe.
+
+## Physique — Exercice 2 (7,5 points)
+
+Afin d'assurer la transmission, à grande distance, d'un signal sonore audible, on réalise le montage de la **figure-4**.
+
+[**Figure-4** : haut-parleur **(HP)** face à un microphone **(M)** ; la sortie du microphone, **u(t)**, entre dans le « Système électronique » **(D)**, dont la sortie **u_E1(t)** est reliée à l'entrée **E₁** du « Multiplieur » **X** ; un générateur alternatif (~) applique **u_P(t)** à l'entrée **E₂** ; sortie **S** du multiplieur : **u_S(t)**. Toutes les tensions sont fléchées vers le haut par rapport à une ligne commune reliée à la masse.]
+
+Le haut-parleur (**HP**) émet un signal sonore sinusoïdal basse-fréquence. Le microphone (**M**) converti le signal sonore en un signal électrique sinusoïdal **u(t)** de même fréquence **N**. Le système électronique (**D**) permet de superposer à **u(t)** une tension constante positive **U₀**. La somme des tensions **U₀** et **u(t)** est appliquée à l'entrée **E₁** d'un multiplieur convenablement polarisé. A l'entrée **E₂**, on applique une tension électrique **u_P(t)** de fréquence **N_P**. A la sortie **S**, on obtient une tension électrique **u_S(t)** telle que :
+
+   **u_S(t) = k [U₀ + u(t)] u_P(t)** avec **k** une constante qui dépend du multiplieur.
+
+**1.** Les tensions **u(t)** et **u_P(t)** ont pour expressions **u(t) = U_m cos(2πNt)** et **u_P(t) = U_Pm cos(2πN_P t)** avec **U_m** et **U_Pm** les amplitudes des deux signaux.
+  **a.** Montrer que la tension de sortie s'écrit sous la forme : **u_S(t) = U_Sm(t) cos(2πN_P t)** avec **U_Sm(t) = kU₀U_Pm [1+m cos(2πNt)]** l'amplitude de **u_S(t)** et **m** le taux de modulation.
+  **b.** Dire, en le justifiant, si la tension de sortie est modulée en amplitude ou en fréquence.
+  **c.** Exprimer les valeurs maximale **(U_Sm)_max** et minimale **(U_Sm)_min** de l'amplitude de la tension de sortie en fonction de **k**, **U₀**, **U_Pm** et **m**.
+  **d.** En déduire que le taux de modulation peut se mettre sous la forme : **m = ((U_Sm)_max − (U_Sm)_min) / ((U_Sm)_max + (U_Sm)_min)**.
+
+**2.** En visualisant la tension de sortie **u_S(t)** à l'aide d'un oscilloscope numérique, on obtient l'oscillogramme de la **figure-5**.
+
+[**Figure-5** : écran de 10 divisions horizontales × 8 verticales, en pointillés ; « **2V/div** » ; « **0,5ms/div** ». Porteuse haute fréquence centrée sur 0, modulée en amplitude ; enveloppe sinusoïdale de période **5 divisions (2,5 ms)**, maximale (**3 divisions, 6 V**) au bord gauche, à 5 et à 10 divisions, minimale (**1 division, 2 V**) à 2,5 et 7,5 divisions.]
+
+  **a.** Déterminer, graphiquement, les valeurs de **N**, **N_P**, **(U_Sm)_max** et **(U_Sm)_min**.
+  **b.** Calculer la valeur du taux de modulation **m** et préciser s'il s'agit d'une bonne ou d'une mauvaise modulation.
+  **c.** Calculer les valeurs de **U₀** et **U_Pm** sachant que **U_m = 2 V** et **k = 0,25 V⁻¹**.
+
+**3.** La tension de sortie peut s'écrire sous la forme d'une somme de trois fonctions sinusoïdales de fréquences **N₁ = (N_P − N)**, **N₂ = N_P** et **N₃ = (N_P + N)** ; telle que :
+
+   **u_S(t) = (1/2) m.A cos(2πN₁t) + A cos(2πN_P t) + (1/2) m.A cos(2πN₃t)** avec **A = k U₀ U_Pm**.
+
+Afin de retrouver les valeurs de **N_P**, **N**, **U₀** et **U_Pm**, on réalise l'analyse en fréquences du signal de sortie **u_S(t)**. On obtient le diagramme de la **figure-6**.
+
+[**Figure-6** : diagramme en raies ; « Tension (V) » (0 à 5) en fonction de « Fréquence (kHz) » (repères 15, 16, 17 ; un trait tous les 0,2 kHz). Trois raies : **15,6 kHz, 1 V** ; **16 kHz, 4 V** ; **16,4 kHz, 1 V**.]
+
+  **a.** Déterminer, graphiquement, les valeurs de **N_P**, **N** et **A**.
+  **b.** Retrouver les valeurs de **m**, **U₀** et **U_Pm**.
+
+## Physique — Exercice 3 (3 points)
+
+**Etude d'un document scientifique**
+
+**Condensateur de filtrage des lignes téléphoniques**
+
+Un filtre est un circuit dont le signal de sortie dépend de la fréquence du signal d'entrée. Il permet de privilégier certaines fréquences d'un signal. Le filtrage est une forme de traitement de signaux obtenu en envoyant le signal à travers un ensemble de circuits électroniques qui modifient son spectre de fréquences et/ou sa phase. Il peut s'agir soit :
+- d'atténuer des signaux parasites indésirables ;
+- d'isoler dans un signal complexe la ou les bandes de fréquences utiles.
+
+Lors d'un appel téléphonique, l'utilisateur crée, par l'intermédiaire du microphone, un signal électrique de fréquence comprise entre 300 et 4000 Hz (fréquences sonores audibles). Une ligne téléphonique transporte ces signaux mais, à cause de parasitages (ondes électromagnétiques ...), on retrouve également sur la ligne des signaux supplémentaires de hautes fréquences. Or, pour l'autre utilisateur (en réception), seuls les signaux de fréquences audibles sont nécessaires. Les signaux parasites peuvent éventuellement dégrader la qualité de la communication. L'opérateur téléphonique a donc à l'époque ajouté un filtre que l'on nomme passe-bas afin d'éliminer les signaux parasites. En pratique, cela est réalisé par un condensateur placé dans les prises téléphoniques.
+
+Reproduit et adapté à partir de :
+http://www4.ac-nancy-metz.fr/cpge-pmf-epinal/Cours_TD_SII/Elec/cours_filtrage.pdf
+
+**Questions :**
+
+**1.** Relever du texte deux fonctions que peut assurer un filtre électrique.
+**2.** Préciser, en se référant au texte, les origines des signaux électriques que peut transporter une ligne téléphonique.
+**3. a.** Choisir parmi les termes ci-dessous, celui qui décrit le filtre utilisé pour éliminer les signaux parasitaires dans les lignes téléphoniques.
+     Liste des termes : " **passe-bas**" ; "**passe-bande**" et "**passe-haut** ".
+  **b.** Donner le schéma électrique de ce filtre et indiquer le branchement d'un oscilloscope bi-courbe permettant de visualiser le signal d'entrée sur la voie **Y₁** et le signal de sortie sur la voie **Y₂**.
