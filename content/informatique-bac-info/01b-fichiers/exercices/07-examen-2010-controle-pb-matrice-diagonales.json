@@ -126,7 +126,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nUn élève écrit :\nPour l de 2 à n Faire\n  S ← 0\n  Pour c de 1 à n − l + 1 Faire\n    Pour k de c à n − l + 2 Faire S ← S + M[l−1, k]\n    M[l, c] ← S\n  Fin Pour\nFin Pour\nAvec n = 6 et la ligne 1 égale à 2, 5, 1, 8, 3, 1, quelle valeur ce programme range-t-il dans M[2, 2] ?",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nUn élève écrit :\nPour l de 2 à n Faire\n  S ← 0\n  Pour c de 1 à n − l + 1 Faire\n    Pour k de c à la dernière case remplie de la ligne l − 1 Faire S ← S + M[l−1, k]\n    M[l, c] ← S\n  Fin Pour\nFin Pour\nAvec n = 6 et la ligne 1 égale à 2, 5, 1, 8, 3, 1, quelle valeur ce programme range-t-il dans M[2, 2] ?",
       "answerKey": {
         "value": 38
       },

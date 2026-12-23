@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nOn exécute : Recréer (F2) ; x ← 45 ; Ecrire_nl (F2, x) ; x ← 7 ; Ecrire_nl (F2, x) ; Fermer (F2). Que contient le fichier ?",
+      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nOn exécute : Recréer (F2) ; x ← 45 ; Ecrire_nl (F2, x) ; x ← 7 ; Ecrire_nl (F2, x) ; Fermer (F2). Dans un fichier texte, un nombre est écrit sous forme de chiffres. Que contient le fichier ?",
       "options": [
         {
           "id": "a",
@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "Rien : un fichier texte refuse un entier"
+          "text": "Une seule ligne : 7"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un fichier texte accepte un entier : il est écrit sous forme de chiffres. Chaque Ecrire_nl ajoute ensuite une fin de ligne, et le pointeur avance. On obtient 45 sur la première ligne et 7 sur la seconde ✓.",
+      "explanation": "Un fichier texte accepte un entier : il est écrit sous forme de chiffres. Chaque Ecrire_nl ajoute ensuite une fin de ligne, et le pointeur avance. On obtient 45 sur la première ligne et 7 sur la seconde ✓. La seconde écriture n'efface pas la première.",
       "difficulty": 2
     },
     {
