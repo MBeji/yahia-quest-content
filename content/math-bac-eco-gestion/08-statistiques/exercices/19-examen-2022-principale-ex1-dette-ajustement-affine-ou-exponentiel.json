@@ -31,30 +31,6 @@
       "difficulty": 2
     },
     {
-      "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. Par les moindres carrés, avec des résultats arrondis au centième, quelle est la droite D de régression de y en x et quelle dette estime-t-elle pour 2022 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "y = 8,64x + 38,26, soit 107,38 milliards"
-        },
-        {
-          "id": "b",
-          "text": "y = 8,64x + 68,49, soit 137,61 milliards"
-        },
-        {
-          "id": "c",
-          "text": "y = 8,64x + 68,49, soit 128,97 milliards"
-        },
-        {
-          "id": "d",
-          "text": "y = 8,64x + 38,26, soit 98,74 milliards"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "a = cov(x, y)/V(x) ≈ 8,64 et b = ȳ − a x̄ ≈ 38,26. L'année 2015 a le rang 1, donc 2022 a le rang 8 : y ≈ 8,64 × 8 + 38,26 = 107,38 milliards. Le rang 7 est celui de 2021, et une ordonnée à l'origine égale à ȳ oublie le terme a x̄.",
-      "difficulty": 2
-    },
-    {
       "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. Un ajustement exponentiel de cette série est y = 41,68 e^(0,13x). Selon lui, par quel nombre la dette est-elle environ multipliée d'une année à la suivante ?",
       "options": [
         {
@@ -77,6 +53,30 @@
       "correctOption": "b",
       "explanation": "Passer du rang x au rang x + 1 multiplie y par e^(0,13(x + 1))/e^(0,13x) = e^(0,13) ≈ 1,14, soit une hausse d'environ 14 % par an. Le nombre 1,13 remplace e^(0,13) par 1 + 0,13 ; 0,13 est l'exposant ; et 41,68 est la valeur du modèle au rang 0.",
       "difficulty": 2
+    },
+    {
+      "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. Par les moindres carrés, avec des résultats arrondis au centième, b étant calculé avant tout arrondi de a, quelle est la droite D de régression de y en x et quelle dette estime-t-elle pour 2022 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 8,64x + 38,26, soit 107,38 milliards"
+        },
+        {
+          "id": "b",
+          "text": "y = 8,64x + 68,49, soit 137,61 milliards"
+        },
+        {
+          "id": "c",
+          "text": "y = 8,64x + 68,49, soit 128,97 milliards"
+        },
+        {
+          "id": "d",
+          "text": "y = 8,64x + 38,26, soit 98,74 milliards"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "a = cov(x, y)/V(x) ≈ 8,64 et b = ȳ − a x̄ ≈ 38,26. L'année 2015 a le rang 1, donc 2022 a le rang 8 : y ≈ 8,64 × 8 + 38,26 = 107,38 milliards. Le rang 7 est celui de 2021, et une ordonnée à l'origine égale à ȳ oublie le terme a x̄.",
+      "difficulty": 3
     },
     {
       "prompt": "La dette d'un État, en milliards de dinars, est relevée de 2015 à 2020. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Dettes yᵢ : 45,13 ; 53,462 ; 66,146 ; 78,72 ; 80,833 ; 86,667. La droite D de régression de y en x a des coefficients calculés à partir des données et arrondis au centième à la fin. La loi de finances projette une dette de 114,14 milliards en 2022. Entre D et le modèle y = 41,68 e^(0,13x), lequel est le plus pertinent pour cette année, et pourquoi ?",
