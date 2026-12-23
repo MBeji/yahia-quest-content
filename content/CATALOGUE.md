@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**123 subjects · 1312 chapters · 7525 exercises · 6 themes · 0 stub(s)**
+**123 subjects · 1317 chapters · 7562 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -66,7 +66,7 @@
 | `eveil-scientifique-2eme` | الإيقاظ العلمي | 2eme-base | ar | 10 | 50 | 10 |
 | `education-islamique-2eme` | التربية الإسلامية | 2eme-base | ar | 8 | 40 | 8 |
 | `chimie-2eme-sec-info` | Chimie | 2eme-sec-info | fr | 9 | 36 | 9 |
-| `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 8 | 27 | 8 |
+| `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 11 | 39 | 11 |
 | `chimie-2eme-sec-sciences` | Chimie | 2eme-sec-sciences | fr | 18 | 72 | 18 |
 | `math-3eme` | الرياضيات | 3eme-base | ar | 8 | 48 | 8 |
 | `eveil-scientifique-3eme` | الإيقاظ العلمي | 3eme-base | ar | 8 | 40 | 8 |
@@ -97,7 +97,7 @@
 | `arabic-6eme` | اللغة العربية | 6eme-base | ar | 19 | 95 | 19 |
 | `english-6eme` | English | 6eme-base | en | 7 | 57 | 7 |
 | `french-6eme` | Français | 6eme-base | fr | 8 | 73 | 8 |
-| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 18 | 72 | 18 |
+| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 20 | 80 | 20 |
 | `math-7eme` | الرياضيات | 7eme-base | ar | 13 | 78 | 13 |
 | `french-7eme` | Français | 7eme-base | fr | 12 | 60 | 12 |
 | `arabic-7eme` | العربية | 7eme-base | ar | 17 | 102 | 17 |
@@ -124,14 +124,14 @@
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
 | `math-bac-math` | Mathématiques | bac-math | fr | 19 | 279 | 19 |
-| `physique-bac-math` | Physique | bac-math | fr | 11 | 99 | 11 |
+| `physique-bac-math` | Physique | bac-math | fr | 11 | 110 | 11 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 96 | 13 |
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 92 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
-| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 144 | 25 |
+| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 150 | 25 |
 
 ## education-islamique
 
