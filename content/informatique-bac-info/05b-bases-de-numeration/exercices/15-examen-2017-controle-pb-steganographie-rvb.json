@@ -1,0 +1,85 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Problème ⭐⭐ : Cacher un texte dans des pixels RVB",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une image RVB, un pixel est une chaîne de 6 chiffres hexadécimaux : deux pour le rouge, puis deux pour le vert, puis deux pour le bleu. Le rose a pour code \"FD6C9E\".\nQuelle est, en base 10, l'intensité du vert dans ce rose ?",
+      "answerKey": {
+        "value": 108
+      },
+      "explanation": "Le vert occupe les 3ᵉ et 4ᵉ chiffres : 6C. C vaut 12, donc 6C = 6 × 16 + 12 = 108 ✓. L'erreur typique est de lire les deux premiers chiffres, FD, qui donnent le rouge.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour cacher un texte, chaque ligne du fichier source.txt est complétée par un ou deux espaces, si nécessaire, jusqu'à une longueur divisible par 3. Elle est ensuite découpée en blocs de 3 caractères. Chaque case de la matrice M reçoit les codes ASCII d'un bloc, écrits en hexadécimal et mis bout à bout.\nLa ligne « IA » est seule dans le fichier. Les codes ASCII de « I », « A » et de l'espace sont 73, 65 et 32.\nQue contient M[1, 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "736532"
+        },
+        {
+          "id": "b",
+          "text": "4941"
+        },
+        {
+          "id": "c",
+          "text": "494120"
+        },
+        {
+          "id": "d",
+          "text": "941402"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne a 2 caractères : on ajoute un espace. 73 = 49 en hexadécimal, 65 = 41 et 32 = 20. La case vaut \"494120\" ✓. \"736532\" colle les codes décimaux et \"4941\" oublie l'espace, qui a lui aussi un code. L'erreur typique dans \"941402\" est de lire les restes de la division par 16 dans l'ordre obtenu.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour cacher un texte, chaque ligne du fichier source.txt est complétée par un ou deux espaces, si nécessaire, jusqu'à une longueur divisible par 3. Elle est ensuite découpée en blocs de 3 caractères. Chaque case de la matrice M reçoit les codes ASCII d'un bloc, écrits en hexadécimal et mis bout à bout.\nUne ligne du fichier compte 100 caractères. Combien de cases de M reçoivent les blocs de cette ligne ?",
+      "answerKey": {
+        "value": 34
+      },
+      "explanation": "100 = 3 × 33 + 1 : on ajoute deux espaces et la longueur devient 102. 102 / 3 = 34 blocs, donc 34 cases ✓. L'erreur typique est de calculer 100 Div 3 = 33, qui perd le dernier caractère.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La matrice M a 40 lignes et 40 colonnes. La ligne i de M code la ligne i de source.txt, à raison de 3 caractères par case : leurs codes ASCII, écrits en hexadécimal, sont mis bout à bout. Les cases inutilisées valent \"FFFFFF\". Chaque ligne du fichier code.txt met bout à bout les 40 cases d'une colonne de M, de haut en bas.\nQuelle est la longueur, en caractères, d'une ligne de code.txt ?",
+      "answerKey": {
+        "value": 240
+      },
+      "explanation": "Une colonne compte 40 cases. Chaque case contient 6 chiffres hexadécimaux, y compris une case blanche. La ligne mesure donc 40 × 6 = 240 caractères ✓. L'erreur typique est de compter 3 caractères par case : ce sont les caractères du texte d'origine, pas les chiffres écrits.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La matrice M a 40 lignes et 40 colonnes. La ligne i de M code la ligne i de source.txt, à raison de 3 caractères par case ; les cases inutilisées valent \"FFFFFF\". Chaque ligne du fichier code.txt met bout à bout les 40 cases d'une colonne de M, de haut en bas.\nLa première ligne de code.txt commence par 4D4154494E46. Les codes ASCII hexadécimaux utiles sont : M = 4D, A = 41, T = 54, I = 49, N = 4E, F = 46.\nQu'en déduit-on sur source.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1 commence par « MATINF »"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 1 commence par « MAT » et la ligne 2 par « INF »"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 1 commence par « INF » et la ligne 2 par « MAT »"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 1 a « MAT » en caractères 1 à 3 et « INF » en 118 à 120"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une ligne de code.txt est une colonne de M. Les 6 premiers chiffres sont M[1, 1], les 6 suivants M[2, 1]. M[1, 1] = 4D4154 code « MAT », début de la ligne 1. M[2, 1] = 494E46 code « INF », début de la ligne 2 ✓. L'erreur typique est de lire code.txt comme si chaque ligne suivait une ligne de M.",
+      "difficulty": 3
+    }
+  ]
+}
