@@ -106,7 +106,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-5eme`) | ⚠️ partielle 100 % | 8/8 | — pas d'examen national | compléter la fiche |
-| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 12/20 | — pas d'examen national | écrire 8 chapitre(s) (13-20) |
+| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 15/20 | — pas d'examen national | écrire 5 chapitre(s) (16-20) |
 | eveil (`eveil-scientifique-5eme`) | ✅ complète | 10/10 | — pas d'examen national | — |
 | francais (`french-5eme`) | ⚠️ partielle 26 % | 8 | — pas d'examen national | compléter la fiche |
 | maths (`math-5eme`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — (20 chapitres sur la fiche, 2026-12-12) |
@@ -116,7 +116,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-6eme`) | ⚠️ partielle 100 % | 19/19 | ❌ à faire | compléter la fiche ; missions d'examen |
-| islamique (`education-islamique-6eme`) | ⚠️ partielle 29 % | ❌ 0 | ❌ à faire | compléter la fiche ; écrire la matière ; missions d'examen |
+| islamique (`education-islamique-6eme`) | ✅ validée R-7 | ❌ 0/20 | — pas d'épreuve au concours | écrire la matière (20 chapitres) |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
 | francais (`french-6eme`) | ✅ validée R-7 | 8/8 | ✅ 17 sujets 2008-2026 · 33 missions | — |
@@ -194,7 +194,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | chimie (`chimie-bac-info`) | ✅ validée R-7 | 9/9 | ✅ 22 sujets 2009-2019 (partie chimie) · 22 missions | étiquettes d'erreur d'électrochimie et d'alcools absentes du registre |
-| chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | ❌ à faire | missions d'examen |
+| chimie (`chimie-bac-sciences-exp`) | ✅ validée R-7 | 13/13 | 🔄 22 sujets 2009-2019 (partie chimie) · 10 missions sur 44 | missions d'examen des ch. 07, 08, 09, 11 et 13 |
 | anglais (`english-bac-lettres`) | — sujet sans fiche rattachée | 40/52 | ❌ à faire | rattacher 1 sujet(s) à une fiche ; écrire 12 chapitre(s) ; missions d'examen |
 | anglais (`english-…` × 5 sections) | ⚠️ partielle 92 % | 40/42 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ❌ à faire | rattacher 4 sujet(s) à cette fiche ; missions d'examen |
@@ -211,7 +211,7 @@ Lecture des colonnes :
 | physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 22 sujets 2009-2019 transcrits, partie physique sans mission | missions d'examen |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
-| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ❌ à faire | missions d'examen ; doutes du manuel à re-résoudre avant toute mission (fiche, sous-sections « Lecture ») |
+| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 8 sujets 2009-2012 transcrits sur 22 · 8 missions (ch.01-05) | missions d'examen 2009-2012 (ch.06, 08, 09), puis 2013-2019 |
 | technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ❌ à faire | missions d'examen |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
