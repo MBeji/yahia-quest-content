@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 1 ⭐⭐⭐ : identification de coefficients, équation de degré 3 et triangle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "On cherche b et c tels que, pour tout z,\nz³ − (1 + 6i)z² + (−13 + 2i)z + 1 + 8i = (z − i)(z² + bz + c).\nQuelles sont leurs valeurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b = −1 − 7i et c = −8 + i"
+        },
+        {
+          "id": "b",
+          "text": "b = −1 − 5i et c = 8 − i"
+        },
+        {
+          "id": "c",
+          "text": "b = −1 − 7i et c = 8 − i"
+        },
+        {
+          "id": "d",
+          "text": "b = −1 − 5i et c = −8 + i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(z − i)(z² + bz + c) = z³ + (b − i)z² + (c − ib)z − ic. Alors b − i = −1 − 6i donne b = −1 − 5i, et −ic = 1 + 8i donne c = −8 + i. Contrôle : c − ib = −13 + 2i ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre i est solution de (E₂) : z³ − (1 + 6i)z² + (−13 + 2i)z + 1 + 8i = 0.\nQuel est l'ensemble de ses solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i, −2 − 3i et 1 − 2i"
+        },
+        {
+          "id": "b",
+          "text": "i, 2 + 3i et −1 + 2i"
+        },
+        {
+          "id": "c",
+          "text": "i, 2 − 3i et −1 − 2i"
+        },
+        {
+          "id": "d",
+          "text": "i, 1 + 5i et −8 + i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(E₂) équivaut à (z − i)(z² − (1 + 5i)z − 8 + i) = 0. Pour le trinôme, Δ = (1 + 5i)² − 4(−8 + i) = 8 + 6i = (3 + i)², donc z = (1 + 5i ± (3 + i))/2, soit 2 + 3i ou −1 + 2i. Contrôle par la somme : 1 + 5i ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe, ABC est un triangle tel que Aff(AB⃗) = 2 + 2i et Aff(AC⃗) = −1 + i.\nQuelle est sa nature exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rectangle en A, non isocèle"
+        },
+        {
+          "id": "b",
+          "text": "Rectangle isocèle en A"
+        },
+        {
+          "id": "c",
+          "text": "Isocèle en A, non rectangle"
+        },
+        {
+          "id": "d",
+          "text": "Rectangle en B, non isocèle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "conj(2 + 2i)(−1 + i) = (2 − 2i)(−1 + i) = 4i, imaginaire pur : (AB) ⟂ (AC). De plus AB = 2√2 et AC = √2 sont différents ✓.",
+      "difficulty": 3
+    }
+  ]
+}
