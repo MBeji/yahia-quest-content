@@ -115,7 +115,7 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 73 | 10 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 84 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 120 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 70 | 13 |
