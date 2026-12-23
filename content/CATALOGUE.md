@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**122 subjects · 1289 chapters · 7182 exercises · 6 themes · 0 stub(s)**
+**122 subjects · 1289 chapters · 7216 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -115,10 +115,10 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 97 | 10 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 109 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 144 | 13 |
-| `physique-bac-info` | Physique | bac-info | fr | 13 | 82 | 13 |
+| `physique-bac-info` | Physique | bac-info | fr | 13 | 94 | 13 |
 | `informatique-bac-info` | Informatique | bac-info | fr | 10 | 83 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
@@ -130,7 +130,7 @@
 | `math-bac-techniques` | Mathématiques | bac-techniques | fr | 16 | 176 | 16 |
 | `physique-bac-techniques` | Physique | bac-techniques | fr | 9 | 72 | 9 |
 | `chimie-bac-techniques` | Chimie | bac-techniques | fr | 10 | 83 | 10 |
-| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 118 | 25 |
+| `technologie-bac-techniques` | Technologie | bac-techniques | fr | 25 | 128 | 25 |
 
 ## education-islamique
 
