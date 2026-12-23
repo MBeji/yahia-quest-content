@@ -1,0 +1,98 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 2 ⭐⭐⭐ : Résoudre cos(p) = p, puis mesurer une aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On cherche le réel p tel que cos(p) = p, l'angle étant en radians.\n\nQuelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p est un point fixe de la fonction cos"
+        },
+        {
+          "id": "b",
+          "text": "p est l'abscisse du point commun aux courbes y = x et y = cos x"
+        },
+        {
+          "id": "c",
+          "text": "p est une solution de cos x − x = 0"
+        },
+        {
+          "id": "d",
+          "text": "p est une solution de cos x = 0"
+        },
+        {
+          "id": "e",
+          "text": "p est égal à cos 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Un point fixe vérifie cos(p) = p. En ce point, les courbes y = x et y = cos x ont la même ordonnée, et cos p − p = 0. En revanche, cos p vaut p et non 0. cos 1 n'est que le premier terme obtenu depuis 1. L'erreur typique est de chercher les zéros de la fonction.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour approcher p tel que cos(p) = p, un élève écrit, avec epsilon = 0,01 et les angles en radians :\nx ← 1\nRépéter\n  xpre ← x\n  x ← cos(x)\nJusqu'à (x − xpre) < epsilon\n\nQuelle valeur de x obtient-il ? Arrondir au millième.",
+      "answerKey": {
+        "value": 0.54,
+        "tolerance": 0.001
+      },
+      "explanation": "À la première passe, xpre = 1 et x = cos 1 ≈ 0,540. La différence x − xpre vaut environ −0,460 : elle est inférieure à 0,01, donc la boucle s'arrête. Le test devait porter sur Abs(x − xpre). L'erreur typique est d'oublier la valeur absolue quand les termes montent et descendent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour approcher p tel que cos(p) = p, on part de x = 0,5, l'angle étant en radians. Chaque passe garde x dans xpre, puis calcule x ← cos(x). La boucle s'arrête dès que la valeur absolue de x − xpre est inférieure à 0,1.\n\nCombien de passes fait-elle ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les valeurs absolues des écarts successifs sont environ 0,378 ; 0,239 ; 0,164 ; 0,108 ; 0,073. Les quatre premières dépassent 0,1. La cinquième est la première inférieure à 0,1 : la boucle fait 5 passes. L'erreur typique est de s'arrêter à 0,108, encore supérieur au seuil.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "<svg viewBox=\"0 0 380 240\"><polygon points=\"60,200 60.0,40.0 64.9,40.0 69.9,40.2 74.8,40.4 79.7,40.8 84.6,41.2 89.6,41.7 94.5,42.4 99.4,43.1 104.3,43.9 109.3,44.8 114.2,45.8 119.1,46.9 124.1,48.1 129.0,49.4 133.9,50.8 138.8,52.3 143.8,53.8 148.7,55.5 153.6,57.2 158.5,59.0 163.5,60.9 168.4,62.9 173.3,65.0 178.3,67.2 183.2,69.4 188.1,71.7 193.0,74.1 198.0,76.6 202.9,79.1 207.8,81.7\" fill=\"#0f6e56\" fill-opacity=\"0.18\"/><line x1=\"30\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#0f172a\"/><line x1=\"60\" y1=\"225\" x2=\"60\" y2=\"15\" stroke=\"#0f172a\"/><polyline points=\"60.0,40.0 64.0,40.0 68.0,40.1 72.0,40.3 76.0,40.5 80.0,40.8 84.0,41.2 88.0,41.6 92.0,42.0 96.0,42.6 100.0,43.2 104.0,43.9 108.0,44.6 112.0,45.4 116.0,46.2 120.0,47.1 124.0,48.1 128.0,49.2 132.0,50.3 136.0,51.4 140.0,52.6 144.0,53.9 148.0,55.2 152.0,56.6 156.0,58.1 160.0,59.6 164.0,61.1 168.0,62.8 172.0,64.4 176.0,66.2 180.0,67.9 184.0,69.8 188.0,71.7 192.0,73.6 196.0,75.6 200.0,77.6 204.0,79.7 208.0,81.8 212.0,84.0 216.0,86.3 220.0,88.5 224.0,90.8 228.0,93.2 232.0,95.6 236.0,98.1 240.0,100.5 244.0,103.1 248.0,105.6 252.0,108.2 256.0,110.9 260.0,113.6 264.0,116.3 268.0,119.0 272.0,121.8 276.0,124.6 280.0,127.4 284.0,130.3 288.0,133.2 292.0,136.1 296.0,139.1 300.0,142.0 304.0,145.0 308.0,148.0 312.0,151.1 316.0,154.1 320.0,157.2 324.0,160.3 328.0,163.4 332.0,166.5 336.0,169.7 340.0,172.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"216.0\" x2=\"280.0\" y2=\"24.0\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"207.8\" y1=\"220\" x2=\"207.8\" y2=\"30\" stroke=\"#64748b\" stroke-dasharray=\"5 4\"/><text x=\"211.8\" y=\"215\" font-size=\"13\" fill=\"#0f172a\">x = p</text><text x=\"246\" y=\"28\" font-size=\"13\" fill=\"#0f172a\">y = x</text><text x=\"280\" y=\"119\" font-size=\"13\" fill=\"#0f172a\">y = cos x</text><text x=\"50\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#0f172a\">1</text><text x=\"50\" y=\"215\" font-size=\"12\" text-anchor=\"end\" fill=\"#0f172a\">0</text></svg>\nLa région colorée est délimitée par les courbes y = x et y = cos x, l'axe des ordonnées et la droite x = p, avec cos(p) = p.\n\nOn donne p ≈ 0,7391 et cos(0,3695) ≈ 0,9325.\nApprocher son aire par la méthode des trapèzes avec 2 intervalles. Arrondir au millième.",
+      "answerKey": {
+        "value": 0.393,
+        "tolerance": 0.001
+      },
+      "explanation": "La hauteur est u(x) = cos x − x. u(0) = 1, u(0,3695) ≈ 0,5630 et u(p) = 0. La largeur vaut h = p/2 ≈ 0,3695. L'aire vaut h × (u(0)/2 + u(0,3695) + u(p)/2) ≈ 0,3695 × 1,0630 ≈ 0,393. L'erreur typique est d'oublier de soustraire x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fonction Trap(n) rend l'aire approchée d'une région par n trapèzes. On veut doubler n jusqu'à ce que deux aires consécutives diffèrent de moins de epsilon.\n\nQuel algorithme convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  Sprec ← S ; n ← 2 × n ; S ← Trap(n)\nJusqu'à Abs(S − Sprec) < epsilon"
+        },
+        {
+          "id": "b",
+          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  n ← 2 × n ; S ← Trap(n) ; Sprec ← S\nJusqu'à Abs(S − Sprec) < epsilon"
+        },
+        {
+          "id": "c",
+          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  Sprec ← S ; S ← Trap(n)\nJusqu'à Abs(S − Sprec) < epsilon"
+        },
+        {
+          "id": "d",
+          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  Sprec ← S ; n ← 2 × n ; S ← Trap(n)\nJusqu'à Abs(S) < epsilon"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut garder l'ancienne aire avant de calculer la nouvelle, avec plus de trapèzes. Si Sprec reçoit S après le calcul, la différence est nulle dès la première passe. Sans doubler n, les deux aires sont aussi égales. Tester Abs(S) compare l'aire à zéro. L'erreur typique est de mal placer Sprec ← S.",
+      "difficulty": 3
+    }
+  ]
+}

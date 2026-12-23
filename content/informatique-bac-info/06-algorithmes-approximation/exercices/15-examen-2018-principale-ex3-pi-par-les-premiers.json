@@ -1,0 +1,111 @@
+{
+  "title": "🏛️ Bac 2018 principale · Exercice 3 ⭐⭐⭐ : π à partir des nombres premiers",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "0) DEF FN Inconnue (E, k : Entier) : Booléen\n1) Si (E < 2) OU (E mod k = 0) Alors Inconnue ← Faux\nSinon Si k > Racine_carrée(E) Alors Inconnue ← Vrai\nSinon Inconnue ← FN Inconnue (E, k+1)\nFin Si\n2) Fin Inconnue\n\nQuels appels retournent Vrai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inconnue (5, 2)"
+        },
+        {
+          "id": "b",
+          "text": "Inconnue (6, 2)"
+        },
+        {
+          "id": "c",
+          "text": "Inconnue (7, 2)"
+        },
+        {
+          "id": "d",
+          "text": "Inconnue (9, 2)"
+        },
+        {
+          "id": "e",
+          "text": "Inconnue (25, 2)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Pour 5 : 5 mod 2 ≠ 0, puis k = 3 dépasse √5 : Vrai. Pour 7 : même chemin, k = 3 dépasse √7. Pour 6 : 6 mod 2 = 0, Faux. Pour 9 : k = 3 divise 9. Pour 25 : k = 5 divise 25. L'erreur typique est de s'arrêter après le test par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La formule de Zêta Riemann donne : π²/6 = produit des P² / (P² − 1), pour les nombres premiers P = 2, 3, 5, 7, 11, 13, …\n\nLa variable Prod cumule le produit, et E désigne le nombre premier courant. Une fonction Inconnue(E, 2) teste la primalité, mais elle rend Faux pour E = 2.\nÀ chaque passe, on augmente E de 1 en 1 jusqu'au prochain E tel que Inconnue(E, 2) = Vrai, puis on multiplie Prod par son facteur.\n\nQuelle initialisation garde tous les facteurs de la formule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prod ← 1 et E ← 2"
+        },
+        {
+          "id": "b",
+          "text": "Prod ← 4/3 et E ← 3"
+        },
+        {
+          "id": "c",
+          "text": "Prod ← 4/3 et E ← 2"
+        },
+        {
+          "id": "d",
+          "text": "Prod ← 0 et E ← 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le facteur de P = 2 vaut 4/(4 − 1) = 4/3. La fonction ne le trouve pas : on le place au départ. Avec E = 2, la première passe trouve E = 3. Avec E = 3, elle passe directement à 5. Avec Prod = 1, il manque le facteur 4/3, et Prod = 0 annule tout. L'erreur typique est d'initialiser un produit sans penser aux termes que la boucle ne voit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La formule de Zêta Riemann donne : π²/6 = produit des P² / (P² − 1), pour les nombres premiers P = 2, 3, 5, 7, 11, 13, …\n\nLa variable Prod cumule le produit, et E contient un nombre premier dont le facteur n'est pas encore compté.\n\nQuelle instruction ajoute ce facteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prod ← Prod + (E × E) / (E × E − 1)"
+        },
+        {
+          "id": "b",
+          "text": "Prod ← Prod × (E × E) / (E × E) − 1"
+        },
+        {
+          "id": "c",
+          "text": "Prod ← Prod × (2 × E) / (2 × E − 1)"
+        },
+        {
+          "id": "d",
+          "text": "Prod ← Prod × (E × E) / (E × E − 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La formule est un produit : on multiplie Prod par E²/(E² − 1). Les parenthèses autour de E × E − 1 sont obligatoires. E² n'est pas 2 × E. L'erreur typique est d'additionner les facteurs, comme dans une série.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La formule de Zêta Riemann donne : π²/6 = produit des P² / (P² − 1), pour les nombres premiers P = 2, 3, 5, 7, 11, 13, …\n\nAprès les facteurs de P = 2, 3 et 5, quelle valeur approchée de π obtient-on ?\nArrondir au millième.",
+      "answerKey": {
+        "value": 3.062,
+        "tolerance": 0.001
+      },
+      "explanation": "Le produit vaut 4/3 × 9/8 × 25/24 = 1,5625. Il approche π²/6, donc π ≈ √(6 × 1,5625) = √9,375 ≈ 3,062. L'erreur typique est de rendre le produit lui-même, sans multiplier par 6 ni prendre la racine carrée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La formule de Zêta Riemann donne : π²/6 = produit des P² / (P² − 1), pour les nombres premiers P = 2, 3, 5, 7, 11, 13, …\n\nLa fonction part du facteur de P = 2. Chaque passe multiplie le produit par le facteur du nombre premier suivant. Elle s'arrête dès que deux valeurs consécutives de √(6 × produit) diffèrent de moins de 0,01.\n\nCombien de passes fait-elle ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les passes ajoutent les premiers 3, 5, 7, 11 puis 13. Les écarts successifs entre deux estimations de π valent environ 0,172 ; 0,062 ; 0,032 ; 0,013 ; 0,0092. Le premier écart inférieur à 0,01 est celui de la 5ᵉ passe. L'erreur typique est de tester le produit au lieu de l'estimation de π.",
+      "difficulty": 3
+    }
+  ]
+}

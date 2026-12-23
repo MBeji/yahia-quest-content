@@ -1,0 +1,113 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 2 ⭐⭐ : L'aire sous 1/x par les rectangles à gauche",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\nSon début est incomplet. Après S ← 0 vient une ligne manquante, puis h ← (a − 1) / n. Chaque tour de boucle ajoute ensuite la hauteur lue en x, puis fait x ← x + h.\n\nQuelle est la ligne manquante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ← 0"
+        },
+        {
+          "id": "b",
+          "text": "x ← 1"
+        },
+        {
+          "id": "c",
+          "text": "x ← a"
+        },
+        {
+          "id": "d",
+          "text": "x ← h"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'aire commence à x = 1, qui est le bord gauche du premier rectangle. Avec x = 0, on calculerait 1/0. Avec x = a, les rectangles sortiraient de l'intervalle. L'erreur typique est de démarrer un compteur à 0 par habitude.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\n0) DEF FN Surface (a : Réel ; n : Entier) : Réel\n1) S ← 0\n(1) ……\nh ← (a − 1) / n\nPour i de 1 à n Faire\n  (2) ……\n  x ← x + h\nFin Pour\n2) (3) ……\n3) Fin Surface\n\nQuelles instructions faut-il écrire aux lignes (2) et (3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2) S ← S + 1/x\n(3) Surface ← S × n × h"
+        },
+        {
+          "id": "b",
+          "text": "(2) S ← S + (1/x + 1/(x+h))/2\n(3) Surface ← S × h"
+        },
+        {
+          "id": "c",
+          "text": "(2) S ← S + 1/x\n(3) Surface ← S × h"
+        },
+        {
+          "id": "d",
+          "text": "(2) S ← S + (1/x + 1/(x+h))/2\n(3) Surface ← S × n × h"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un rectangle à gauche a pour hauteur f(x) = 1/x. La demi-somme des deux bords est la hauteur d'un trapèze. La somme des hauteurs se multiplie par la largeur h, une seule fois. Multiplier aussi par n donne une aire n fois trop grande. L'erreur typique est de confondre rectangles et trapèzes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "<svg viewBox=\"0 0 370 230\"><polygon points=\"110,200 110.0,110.0 115.3,115.6 120.7,120.6 126.0,125.0 131.3,128.9 136.7,132.5 142.0,135.7 147.3,138.6 152.7,141.3 158.0,143.8 163.3,146.0 168.7,148.1 174.0,150.0 179.3,151.8 184.7,153.4 190.0,155.0 195.3,156.5 200.7,157.8 206.0,159.1 211.3,160.3 216.7,161.4 222.0,162.5 227.3,163.5 232.7,164.5 238.0,165.4 243.3,166.2 248.7,167.1 254.0,167.9 259.3,168.6 264.7,169.3 270.0,170.0 270,200\" fill=\"#0f6e56\" fill-opacity=\"0.18\"/><line x1=\"20\" y1=\"200\" x2=\"355\" y2=\"200\" stroke=\"#0f172a\"/><line x1=\"30\" y1=\"215\" x2=\"30\" y2=\"10\" stroke=\"#0f172a\"/><polyline points=\"70.0,20.0 74.0,36.4 78.0,50.0 82.0,61.5 86.0,71.4 90.0,80.0 94.0,87.5 98.0,94.1 102.0,100.0 106.0,105.3 110.0,110.0 114.0,114.3 118.0,118.2 122.0,121.7 126.0,125.0 130.0,128.0 134.0,130.8 138.0,133.3 142.0,135.7 146.0,137.9 150.0,140.0 154.0,141.9 158.0,143.8 162.0,145.5 166.0,147.1 170.0,148.6 174.0,150.0 178.0,151.4 182.0,152.6 186.0,153.8 190.0,155.0 194.0,156.1 198.0,157.1 202.0,158.1 206.0,159.1 210.0,160.0 214.0,160.9 218.0,161.7 222.0,162.5 226.0,163.3 230.0,164.0 234.0,164.7 238.0,165.4 242.0,166.0 246.0,166.7 250.0,167.3 254.0,167.9 258.0,168.4 262.0,169.0 266.0,169.5 270.0,170.0 274.0,170.5 278.0,171.0 282.0,171.4 286.0,171.9 290.0,172.3 294.0,172.7 298.0,173.1 302.0,173.5 306.0,173.9 310.0,174.3 314.0,174.6 318.0,175.0 322.0,175.3 326.0,175.7 330.0,176.0 334.0,176.3 338.0,176.6 342.0,176.9 346.0,177.2 350.0,177.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"110\" stroke=\"#0f172a\"/><line x1=\"270\" y1=\"200\" x2=\"270\" y2=\"170.0\" stroke=\"#0f172a\"/><text x=\"110\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">1</text><text x=\"270\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">a</text><text x=\"134\" y=\"116\" font-size=\"13\" fill=\"#0f172a\">f(x) = 1/x</text></svg>\nLa fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\nQue vaut Surface(3, 4) ? Arrondir au millième.",
+      "answerKey": {
+        "value": 1.283,
+        "tolerance": 0.001
+      },
+      "explanation": "h = (3 − 1) / 4 = 0,5. Les bords gauches sont 1 ; 1,5 ; 2 et 2,5. La somme des hauteurs vaut 1 + 0,6667 + 0,5 + 0,4 ≈ 2,5667. L'aire vaut 2,5667 × 0,5 ≈ 1,283. L'erreur typique est de prendre les bords droits.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a. L'aire exacte entre 1 et le nombre d'Euler e vaut 1.\n\nQuelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Surface(e, 4) est supérieure à 1"
+        },
+        {
+          "id": "b",
+          "text": "Surface(e, 40) est plus proche de 1 que Surface(e, 4)"
+        },
+        {
+          "id": "c",
+          "text": "Surface(e, 1) vaut 1"
+        },
+        {
+          "id": "d",
+          "text": "Pour certaines valeurs de n, Surface(e, n) est inférieure à 1"
+        },
+        {
+          "id": "e",
+          "text": "Surface(e, 40) est supérieure à 1"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La fonction 1/x est décroissante. Chaque rectangle à gauche dépasse la courbe : la somme est toujours supérieure à l'aire exacte. L'excès diminue quand n grandit. Avec n = 1, le rectangle a pour hauteur 1 et pour largeur e − 1 ≈ 1,72. L'erreur typique est de croire la méthode exacte dès n = 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a. Une fonction Droite(a, n) fait la même chose avec les bords droits.\n\nQue vaut Surface(3, 4) − Droite(3, 4) ? Arrondir au millième.",
+      "answerKey": {
+        "value": 0.333,
+        "tolerance": 0.001
+      },
+      "explanation": "Les deux sommes ont en commun les hauteurs des points intérieurs. Elles diffèrent seulement par f(1), prise à gauche, et f(3), prise à droite. La différence vaut h × (f(1) − f(3)) = 0,5 × (1 − 1/3) ≈ 0,333. L'erreur typique est d'oublier de multiplier par h.",
+      "difficulty": 2
+    }
+  ]
+}
