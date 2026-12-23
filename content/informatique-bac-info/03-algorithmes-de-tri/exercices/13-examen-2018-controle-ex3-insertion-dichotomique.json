@@ -1,0 +1,150 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 3 ⭐⭐⭐ : Insérer par dichotomie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "On veut trier un tableau T de n entiers, avec n dans [5..20]. Les bornes d'un type tableau sont des constantes, fixées avant l'exécution.\nQuelle déclaration du type Tab convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tab = Tableau de 20 réels"
+        },
+        {
+          "id": "b",
+          "text": "Tab = Tableau de 5 entiers"
+        },
+        {
+          "id": "c",
+          "text": "Tab = Tableau de 20 entiers"
+        },
+        {
+          "id": "d",
+          "text": "Tab = Tableau de n+1 entiers"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le type doit contenir le plus grand tableau possible : 20 cases d'entiers ✓. Cinq cases ne suffisent pas dès que n dépasse 5. La valeur de n n'est connue qu'à l'exécution, elle ne peut pas servir de borne. Le sujet trie des entiers, pas des réels.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Def FN Dichotomie (T : Tab ; g, d, k : Octet) : Octet\nSon corps calcule mil ← (g+d) DIV 2, puis compare T[mil] à k.\nQuelles sont les variables locales de la fonction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k et mil"
+        },
+        {
+          "id": "b",
+          "text": "mil seulement"
+        },
+        {
+          "id": "c",
+          "text": "T, g, d, k et mil"
+        },
+        {
+          "id": "d",
+          "text": "g, d et mil"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "T, g, d et k figurent dans l'en-tête : ce sont des paramètres, pas des variables locales. Seule mil est déclarée dans la fonction, pour garder l'indice du milieu ✓. Même si g et d changent d'un appel à l'autre, ils restent des paramètres.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dichotomie (T, g, d, k) rend la position où insérer k dans la portion croissante T[g..d].\nmil ← (g+d) DIV 2\nSi g > d Alors Dichotomie ← g\nSinon Si T[mil] = k Alors Dichotomie ← mil\nSinon Si T[mil] > k Alors Dichotomie ← Dichotomie (T, …)\nSinon Dichotomie ← Dichotomie (T, …)\nQuels arguments remplacent les deux « … », dans l'ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g, mil−1, k puis mil+1, d, k"
+        },
+        {
+          "id": "b",
+          "text": "mil−1, d, k puis g, mil+1, k"
+        },
+        {
+          "id": "c",
+          "text": "mil+1, d, k puis g, mil−1, k"
+        },
+        {
+          "id": "d",
+          "text": "g, mil, k puis mil, d, k"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si T[mil] > k, la place de k est à gauche : on cherche dans T[g..mil−1]. Sinon elle est à droite : dans T[mil+1..d] ✓. Inverser les deux moitiés cherche du mauvais côté. Garder mil dans la portion peut boucler sans fin, car la portion ne rétrécit plus.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dichotomie (T, g, d, k) rend la position où insérer k dans la portion croissante T[g..d]. Elle calcule mil ← (g+d) DIV 2 et rend mil si T[mil] = k. Sinon, elle recommence dans la moitié où k peut se trouver, mil exclu. Si g > d, elle rend g.\nPour T = [4 ; 9 ; 13 ; 20 ; 27 ; 35 ; 41], que rend Dichotomie (T, 1, 7, 22) ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "g = 1, d = 7 : mil = 4, T[4] = 20 < 22, on cherche dans 5..7. mil = 6, T[6] = 35 > 22, on cherche dans 5..5. mil = 5, T[5] = 27 > 22, on cherche dans 5..4. g > d : la fonction rend g = 5 ✓. L'erreur typique est de rendre d = 4, ou le dernier mil sans tester g > d.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le tri par insertion dichotomique cherche la place de chaque élément par dichotomie dans la portion déjà triée, au lieu de la chercher case par case.\nPar rapport au tri par insertion séquentiel, quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nombre de décalages diminue de moitié"
+        },
+        {
+          "id": "b",
+          "text": "Le tableau obtenu à la fin est le même"
+        },
+        {
+          "id": "c",
+          "text": "La portion qui précède l'élément n'a plus besoin d'être triée"
+        },
+        {
+          "id": "d",
+          "text": "Sur une longue portion, la recherche demande au pire moins de comparaisons"
+        },
+        {
+          "id": "e",
+          "text": "Les décalages restent nécessaires pour libérer la case"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Seule la recherche de la place change. Elle divise la portion par deux à chaque comparaison, donc elle est plus courte au pire sur une longue portion ✓. Il faut toujours décaler les éléments plus grands : le nombre de décalages ne diminue pas ✓. Le résultat est le même tableau trié ✓. La dichotomie exige justement une portion triée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dichotomie (T, g, d, k) rend la position p où insérer k dans la portion croissante T[g..d]. Pour i de 2 à n, on veut insérer T[i] dans T[1..i−1]. Quel traitement du tour i convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k ← T[i] ; p ← Dichotomie (T, 1, i−1, k)\nPour j de p+1 à i : T[j] ← T[j−1]\nT[p] ← k"
+        },
+        {
+          "id": "b",
+          "text": "k ← T[i] ; p ← Dichotomie (T, 1, i−1, k)\nPour j de i à p+2 (pas −1) : T[j] ← T[j−1]\nT[p+1] ← k"
+        },
+        {
+          "id": "c",
+          "text": "k ← T[i] ; p ← Dichotomie (T, 1, i−1, k)\nPour j de i à p+1 (pas −1) : T[j] ← T[j−1]\nT[p] ← k"
+        },
+        {
+          "id": "d",
+          "text": "k ← T[i] ; p ← Dichotomie (T, 1, n, k)\nPour j de i à p+1 (pas −1) : T[j] ← T[j−1]\nT[p] ← k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On sauvegarde T[i] dans k, on cherche p dans la seule portion triée 1..i−1, on décale de la fin vers p, puis on range k en p ✓. Chercher sur 1..n inclut des cases non triées. Décaler de p+1 vers i recopie partout la même valeur. Ranger en p+1 place k une case trop loin : p est déjà la position d'insertion.",
+      "difficulty": 3
+    }
+  ]
+}

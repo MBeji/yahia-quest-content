@@ -1,0 +1,158 @@
+{
+  "title": "🏛️ Bac 2010 principale · Problème ⭐⭐⭐ : Le jeu télévisé par SMS",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nMajusc (ch) rend ch écrite en majuscules. long (ch) rend sa longueur. Pos (c, ch) rend la position de c dans ch, ou 0 si c est absent. Quelle suite d'instructions calcule correctement le booléen valide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "valide ← (long (ch) = 4) ET (Pos (\"A\", ch) ≠ 0) ET (Pos (\"I\", ch) ≠ 0) ET (Pos (\"P\", ch) ≠ 0) ET (Pos (\"F\", ch) ≠ 0)"
+        },
+        {
+          "id": "b",
+          "text": "ch ← Majusc (ch) ; valide ← (long (ch) ≥ 4) ET (Pos (\"A\", ch) ≠ 0) ET (Pos (\"I\", ch) ≠ 0) ET (Pos (\"P\", ch) ≠ 0) ET (Pos (\"F\", ch) ≠ 0)"
+        },
+        {
+          "id": "c",
+          "text": "ch ← Majusc (ch) ; valide ← (long (ch) = 4) ET (Pos (\"A\", ch) ≠ 0) ET (Pos (\"I\", ch) ≠ 0) ET (Pos (\"P\", ch) ≠ 0) ET (Pos (\"F\", ch) ≠ 0)"
+        },
+        {
+          "id": "d",
+          "text": "ch ← Majusc (ch) ; valide ← (long (ch) = 4) ET (chacun des caractères ch[1], ch[2], ch[3] et ch[4] appartient à [\"A\", \"I\", \"P\", \"F\"])"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On passe en majuscules, puis on exige quatre caractères et la présence des quatre lettres : chacune apparaît alors une seule fois ✓. Sans Majusc, « iPaF » est refusé. Avec « ≥ 4 », « APAIF » est accepté. Vérifier seulement que chaque caractère est permis laisse passer « PPIF ».",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nLe premier module saisit les n SMS et garde les SMS valides, avec leurs numéros, dans le fichier « C:/SMS.dat » (nom logique F) ; e est un enregistrement formé du numéro et du texte. La boucle va de 1 à n. Remettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saisir le numéro et le texte du SMS (début de la boucle)"
+        },
+        {
+          "id": "b",
+          "text": "Fermer (F), après la boucle"
+        },
+        {
+          "id": "c",
+          "text": "Associer (F, \"C:/SMS.dat\")"
+        },
+        {
+          "id": "d",
+          "text": "Si le SMS est valide Alors Ecrire (F, e) (fin de la boucle)"
+        },
+        {
+          "id": "e",
+          "text": "Recréer (F), avant la boucle"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "e",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "On associe le nom logique au fichier, puis on le recrée une seule fois, avant la boucle. Dans la boucle, on saisit puis on écrit l'enregistrement e seulement si le SMS est valide. On ferme à la fin ✓. L'erreur typique est de placer Recréer dans la boucle : chaque tour efface alors les SMS déjà enregistrés.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nLa chaîne gagnante est « IFAP ». Une lettre est bien placée si elle occupe la même position que dans cette chaîne. Barème : 100 points pour quatre lettres bien placées, 50 pour deux, 25 pour une, 0 pour aucune. Quels SMS rapportent 50 points ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "IPFA"
+        },
+        {
+          "id": "b",
+          "text": "IFPA"
+        },
+        {
+          "id": "c",
+          "text": "AFPI"
+        },
+        {
+          "id": "d",
+          "text": "pfai"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "IFPA : I et F sont à leur place, soit 50 points. pfai, mis en majuscules, donne PFAI : F et A sont à leur place, soit 50 points ✓. IPFA ne place bien que le I, et AFPI que le F : 25 points chacun. L'erreur typique est de compter les lettres présentes, au lieu des lettres bien placées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nSMS.dat contient les seuls SMS valides parmi les n reçus. Le fichier F est ouvert. s est un enregistrement du fichier, et Foot un vecteur. Quelle suite remplit Foot correctement, même si aucun SMS n'est valide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour i de 1 à n Faire\n  Lire (F, s) ; copier s dans Foot[i]\nFin Pour"
+        },
+        {
+          "id": "b",
+          "text": "i ← 0\nTant que Non Fin_fichier (F) Faire\n  i ← i + 1 ; Lire (F, s) ; copier s dans Foot[i]\nFin Tant que"
+        },
+        {
+          "id": "c",
+          "text": "i ← 0\nRépéter\n  i ← i + 1 ; Lire (F, s) ; copier s dans Foot[i]\nJusqu'à (Fin_fichier (F)) OU (i = 5000)"
+        },
+        {
+          "id": "d",
+          "text": "i ← 1\nTant que Non Fin_fichier (F) Faire\n  Lire (F, s) ; copier s dans Foot[i]\nFin Tant que"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le nombre de SMS valides est inconnu : on teste la fin du fichier avant chaque lecture, et on avance i à chaque élément lu ✓. La boucle de 1 à n lit après la fin dès qu'un SMS a été refusé. La boucle Répéter lit une fois, même dans un fichier vide. Sans i ← i + 1, chaque SMS écrase Foot[1].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nUn téléspectateur peut envoyer plusieurs SMS. Le vecteur Foot donne, pour chaque SMS valide, le numéro et le score. max est le meilleur score. On parcourt Foot et, si Foot[i].score = max, on ajoute Foot[i].numero à NT seulement si une condition est vraie (k : nombre de cases remplies de NT). Quelle condition donne tous les gagnants, sans redondance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce numéro est absent des cases Foot[1].numero à Foot[i−1].numero"
+        },
+        {
+          "id": "b",
+          "text": "Ce numéro diffère de la dernière case remplie NT[k], ou bien k = 0"
+        },
+        {
+          "id": "c",
+          "text": "Ce numéro figure une seule fois dans tout le vecteur Foot"
+        },
+        {
+          "id": "d",
+          "text": "Ce numéro est absent des cases NT[1] à NT[k]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La redondance à éviter est dans NT : on cherche le numéro parmi les gagnants déjà rangés ✓. Chercher dans le début de Foot écarte un gagnant dont un SMS antérieur avait un moins bon score. Comparer à NT[k] seul laisse revenir un numéro après un autre gagnant. Exiger un seul SMS écarte ceux qui ont joué plusieurs fois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le fichier abonnes.dat contient six abonnés, dans cet ordre de numéros : 55666777, 20999888, 71222333, 22333444, 50111222, 98111222. Les gagnants sont rangés ainsi : NT[1] = 22333444, NT[2] = 20999888, NT[3] = 98111222.\nPour chaque gagnant, on exécute : Pointer (FA, 0) ; Répéter Lire (FA, a) Jusqu'à a.num = NT[j]. Combien d'appels à Lire sont faits au total ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "La recherche repart du début pour chaque gagnant. 22333444 est le quatrième abonné : 4 lectures. 20999888 est le deuxième : 2 lectures. 98111222 est le sixième : 6 lectures. Total : 4 + 2 + 6 = 12 ✓. L'erreur typique est d'additionner les numéros d'ordre 3, 1 et 5, qui comptent à partir de 0.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -119,7 +119,7 @@
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 144 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 70 | 13 |
-| `informatique-bac-info` | Informatique | bac-info | fr | 10 | 59 | 10 |
+| `informatique-bac-info` | Informatique | bac-info | fr | 10 | 83 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
 | `math-bac-math` | Mathématiques | bac-math | fr | 19 | 279 | 19 |
