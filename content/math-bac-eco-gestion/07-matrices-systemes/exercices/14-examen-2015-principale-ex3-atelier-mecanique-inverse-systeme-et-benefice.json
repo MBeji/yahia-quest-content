@@ -1,0 +1,142 @@
+{
+  "title": "🏛️ Bac 2015 · session principale · Exercice 3 ⭐⭐ : termes d'un déterminant, matrice inverse, système et bénéfice d'un atelier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Un atelier fabrique des pièces A, B, C sur trois machines X, Y, Z. On note a, b, c les nombres de pièces A, B, C fabriquées en une semaine à plein temps. La matrice M = (1 4 2 ; 3 2 3 ; 2 1 2) a une ligne par machine et une colonne par pièce ; ses coefficients sont des temps de passage en heures. Que regroupe la troisième colonne de M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les temps d'une pièce C sur les machines X, Y et Z"
+        },
+        {
+          "id": "b",
+          "text": "Les temps des pièces A, B et C sur la machine Z"
+        },
+        {
+          "id": "c",
+          "text": "Les temps d'une pièce A sur les machines X, Y et Z"
+        },
+        {
+          "id": "d",
+          "text": "Les temps des pièces A, B et C sur la machine X"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les colonnes de M correspondent aux pièces : la troisième réunit les temps de passage d'une pièce C sur X, puis Y, puis Z. Les temps de la machine Z pour les trois pièces forment la troisième ligne. La première colonne réunit les temps d'une pièce A, la première ligne ceux de la machine X.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "On développe par la première colonne le déterminant de M = (1 4 2 ; 3 2 3 ; 2 1 2). Associer chaque élément à sa valeur, signe du développement compris.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "terme du coefficient 1 (ligne 1)"
+        },
+        {
+          "id": "l2",
+          "text": "terme du coefficient 3 (ligne 2)"
+        },
+        {
+          "id": "l3",
+          "text": "terme du coefficient 2 (ligne 3)"
+        },
+        {
+          "id": "l4",
+          "text": "déterminant de M"
+        },
+        {
+          "id": "r1",
+          "text": "1"
+        },
+        {
+          "id": "r2",
+          "text": "−18"
+        },
+        {
+          "id": "r3",
+          "text": "16"
+        },
+        {
+          "id": "r4",
+          "text": "−1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Les signes sont + − +. Premier terme : 1 × |2 3 ; 1 2| = 1. Deuxième : −3 × |4 2 ; 1 2| = −3 × 6 = −18. Troisième : 2 × |4 2 ; 2 3| = 2 × 8 = 16. La somme vaut −1, non nul : M est inversible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit M = (1 4 2 ; 3 2 3 ; 2 1 2) et N = (−1 6 −8 ; 0 2 −3 ; 1 −7 10). On calcule M × N. Quelle est la matrice M⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M⁻¹ = −N"
+        },
+        {
+          "id": "b",
+          "text": "M⁻¹ = N"
+        },
+        {
+          "id": "c",
+          "text": "M⁻¹ = M"
+        },
+        {
+          "id": "d",
+          "text": "M⁻¹ = −M"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne 1 de M par la colonne 1 de N donne −1 + 0 + 2 = 1, par la colonne 2 elle donne 6 + 8 − 14 = 0, et ainsi de suite : M × N = I₃. Donc M⁻¹ = N. Changer le signe parce que dét(M) = −1 est inutile : ce déterminant est déjà pris en compte dans N.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atelier fabrique des pièces A, B, C sur trois machines X, Y, Z. On note a, b, c les nombres de pièces A, B, C fabriquées en une semaine à plein temps. La matrice M = (1 4 2 ; 3 2 3 ; 2 1 2) a une ligne par machine et une colonne par pièce ; ses coefficients sont des temps de passage en heures. Les capacités hebdomadaires de X, Y et Z sont 110, 120 et 75 heures, et les bénéfices unitaires 60 DT pour A, 50 DT pour B et 40 DT pour C. Quels sont (a ; b ; c) et le bénéfice hebdomadaire à plein temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(10 ; 15 ; 20), bénéfice 2250 DT"
+        },
+        {
+          "id": "b",
+          "text": "(20 ; 15 ; 10), bénéfice 2350 DT"
+        },
+        {
+          "id": "c",
+          "text": "(20 ; 15 ; 10), bénéfice 2250 DT"
+        },
+        {
+          "id": "d",
+          "text": "(10 ; 15 ; 20), bénéfice 2150 DT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le système est a + 4b + 2c = 110, 3a + 2b + 3c = 120, 2a + b + 2c = 75. Sa solution est (10 ; 15 ; 20), qui vérifie les trois capacités. Le bénéfice est 60 × 10 + 50 × 15 + 40 × 20 = 2150 DT. Compter 50 DT pour chaque pièce ignore les bénéfices différents.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 1 ⭐⭐ : Un fichier d'entiers symétrique",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Cet algorithme doit vérifier qu'un fichier d'entiers F, déjà rempli, est symétrique :\nRecréer (F) ; S ← Vrai ; t ← Taille_fichier (F)\nPour i de 1 à Fin_fichier (F) div 2 Faire\n  Pointer (F, p) ; Lire_nl (F, M)\n  Pointer (F, q) ; Lire (F, N)\n  S ← S ET (M = N)\nFin Pour\nFermer (F)\np et q sont les deux positions à comparer au tour i ; on les suppose justes.\nIl contient trois erreurs de choix de fonctions ou procédures prédéfinies. Cocher les trois remplacements qui les corrigent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recréer → Ouvrir"
+        },
+        {
+          "id": "b",
+          "text": "Pointer → Ajouter"
+        },
+        {
+          "id": "c",
+          "text": "Fin_fichier → Taille_fichier"
+        },
+        {
+          "id": "d",
+          "text": "Fermer → Effacer"
+        },
+        {
+          "id": "e",
+          "text": "Lire_nl → Lire"
+        },
+        {
+          "id": "f",
+          "text": "Lire (F, N) → Lire_nl (F, N)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Recréer vide le fichier : il faut Ouvrir. Fin_fichier rend un booléen, qu'on ne divise pas : la borne vient de Taille_fichier. Lire_nl est réservé aux fichiers texte : un fichier d'entiers se lit avec Lire ✓. Pointer et Fermer sont bien employés ; Effacer détruirait le fichier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Symetrie (F) doit dire si le contenu d'un fichier d'entiers F, déjà rempli, est symétrique : le premier élément égal au dernier, le deuxième à l'avant-dernier, et ainsi de suite.\nF contient 6 entiers, numérotés à partir de 0. Quels couples de numéros faut-il comparer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 6), (2, 5) et (3, 4)"
+        },
+        {
+          "id": "b",
+          "text": "(0, 6), (1, 5) et (2, 4)"
+        },
+        {
+          "id": "c",
+          "text": "(0, 3), (1, 4) et (2, 5)"
+        },
+        {
+          "id": "d",
+          "text": "(0, 5), (1, 4) et (2, 3)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Six éléments portent les numéros 0 à 5. Le premier (0) se compare au dernier (5), puis 1 à 4, puis 2 à 3 ✓. Le numéro 6 désigne la fin du fichier : aucun élément ne le porte. Comparer 0 à 3 teste la répétition des deux moitiés, pas la symétrie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Symetrie (F) doit dire si le contenu d'un fichier d'entiers F, déjà rempli, est symétrique : le premier élément égal au dernier, le deuxième à l'avant-dernier, et ainsi de suite.\nF contient 9 entiers et il est symétrique. Pour chaque couple de positions symétriques, on lit les deux éléments puis on les compare. Aucun élément n'est comparé à lui-même et aucun couple n'est testé deux fois. Combien d'appels à Lire sont faits ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Il y a 9 div 2 = 4 couples, et l'élément du milieu n'a pas à être testé. Chaque couple demande deux lectures : 4 × 2 = 8 ✓. L'erreur typique est de lire les 9 éléments, ou de parcourir i jusqu'à 9, ce qui teste chaque couple deux fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Symetrie (F) doit dire si le contenu d'un fichier d'entiers F, déjà rempli, est symétrique : le premier élément égal au dernier, le deuxième à l'avant-dernier, et ainsi de suite.\nOn note t le nombre d'éléments. « Comparer le couple i » signifie lire et comparer M, le i-ième élément à partir du début, et N, le i-ième à partir de la fin. F est ouvert. Avec i ← 1 et S ← Vrai, quelle boucle donne toujours la bonne réponse, sans lecture inutile après une différence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tant que (i ≤ t div 2) OU S Faire\n  comparer le couple i ; S ← (M = N) ; i ← i + 1\nFin Tant que"
+        },
+        {
+          "id": "b",
+          "text": "Tant que (i ≤ t div 2) ET S Faire\n  comparer le couple i ; S ← (M = N) ; i ← i + 1\nFin Tant que"
+        },
+        {
+          "id": "c",
+          "text": "Tant que (i ≤ t div 2) Faire\n  comparer le couple i ; S ← (M = N) ; i ← i + 1\nFin Tant que"
+        },
+        {
+          "id": "d",
+          "text": "Répéter\n  comparer le couple i ; S ← (M = N) ; i ← i + 1\nJusqu'à (i > t div 2) ET Non S"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle continue seulement s'il reste un couple et si tous les précédents sont égaux. S garde le verdict, et un fichier vide ou d'un seul élément donne Vrai ✓. Avec OU, on dépasse le dernier couple. Sans S dans la condition, seul le dernier couple compte à la fin. La boucle Répéter proposée ne s'arrête pas sur un fichier symétrique.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Symetrie (F) doit dire si le contenu d'un fichier d'entiers F, déjà rempli, est symétrique : le premier élément égal au dernier, le deuxième à l'avant-dernier, et ainsi de suite.\nF contient 3, 8, 5, 1, 6, 9, 8, 3. Une boucle compare les couples en partant des extrémités et s'arrête à la première différence. Combien de couples compare-t-elle ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Les couples sont (3, 3), puis (8, 8), puis (5, 9). Le troisième diffère : la boucle s'arrête après 3 comparaisons ✓. Une boucle Pour en aurait fait 8 div 2 = 4.",
+      "difficulty": 2
+    }
+  ]
+}

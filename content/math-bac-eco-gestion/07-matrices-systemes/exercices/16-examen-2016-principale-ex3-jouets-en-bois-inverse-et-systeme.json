@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 3 ⭐⭐ : déterminant, matrice inverse, écriture A × U = V et fabrication de jouets",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit A = (25 12 8 ; 4 3 2 ; 1 1 1). En développant dét(A) par rapport à la première colonne, quelle égalité est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) = 25 × 1 + 4 × 4 + 1 × 0 = 41"
+        },
+        {
+          "id": "b",
+          "text": "dét(A) = 25 × 1 − 12 × 1 + 8 × 1 = 21"
+        },
+        {
+          "id": "c",
+          "text": "dét(A) = 25 × 1 − 4 × 4 + 1 × 0 = 9"
+        },
+        {
+          "id": "d",
+          "text": "dét(A) = 1 × 1 − 1 × 4 + 1 × 0 = −3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les mineurs sont |3 2 ; 1 1| = 1, |12 8 ; 1 1| = 4 et |12 8 ; 3 2| = 0, avec les signes + − +. Donc dét(A) = 25 − 16 + 0 = 9, non nul : A est inversible. Les coefficients qui multiplient les mineurs sont ceux de la colonne développée, 25, 4 et 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit A = (25 12 8 ; 4 3 2 ; 1 1 1) et B = (1 −4 0 ; −2 17 −18 ; 1 −13 27). Calculer A × B et en déduire A⁻¹.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A⁻¹ = (1/9) × B"
+        },
+        {
+          "id": "b",
+          "text": "A⁻¹ = 9 × B"
+        },
+        {
+          "id": "c",
+          "text": "A⁻¹ = (1/9) × A"
+        },
+        {
+          "id": "d",
+          "text": "A⁻¹ = B"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne 25 − 24 + 8 = 9, par la colonne 2 elle donne −100 + 204 − 104 = 0, et au total A × B = 9 I₃. Donc A × ((1/9) × B) = I₃ : A⁻¹ = (1/9) × B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un artisan fabrique des voitures, des camions et des bateaux en bois. Une voiture demande 2,5 kg de bois et 4 heures de travail, un camion 1,2 kg et 3 heures, un bateau 0,8 kg et 2 heures. Avec 96 kg de bois et 204 heures, il a fabriqué 76 jouets. On note U = (x ; y ; z) les nombres de voitures, de camions et de bateaux, et A = (25 12 8 ; 4 3 2 ; 1 1 1). Pour que A × U = V traduise la situation, quelle colonne V faut-il prendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "V = (96 ; 204 ; 76)"
+        },
+        {
+          "id": "b",
+          "text": "V = (960 ; 2040 ; 760)"
+        },
+        {
+          "id": "c",
+          "text": "V = (76 ; 204 ; 960)"
+        },
+        {
+          "id": "d",
+          "text": "V = (960 ; 204 ; 76)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La première ligne de A vient de l'équation du bois, 2,5x + 1,2y + 0,8z = 96, multipliée par 10 : son second membre devient 960. Les équations des heures et du nombre de jouets restent inchangées : 204 et 76. Multiplier tous les seconds membres par 10 ne correspond pas aux lignes 2 et 3 de A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un artisan fabrique des voitures, des camions et des bateaux en bois. Une voiture demande 2,5 kg de bois et 4 heures de travail, un camion 1,2 kg et 3 heures, un bateau 0,8 kg et 2 heures. Avec 96 kg de bois et 204 heures, il a fabriqué 76 jouets. Combien de voitures, de camions et de bateaux a-t-il fabriqués ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20, 16 et 40"
+        },
+        {
+          "id": "b",
+          "text": "16, 20 et 40"
+        },
+        {
+          "id": "c",
+          "text": "16, 40 et 20"
+        },
+        {
+          "id": "d",
+          "text": "24, 12 et 40"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec 16 voitures, 20 camions et 40 bateaux : bois 40 + 24 + 32 = 96 kg, travail 64 + 60 + 80 = 204 heures, et 76 jouets. On le trouve par U = A⁻¹ × V. Les autres répartitions comptent aussi 76 jouets mais ne donnent pas 204 heures.",
+      "difficulty": 2
+    }
+  ]
+}

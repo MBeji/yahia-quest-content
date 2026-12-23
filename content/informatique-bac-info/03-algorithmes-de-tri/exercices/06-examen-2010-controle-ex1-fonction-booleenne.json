@@ -1,0 +1,150 @@
+{
+  "title": "🏛️ Bac 2010 contrôle · Exercice 1 ⭐⭐ : Une fonction à deviner sur un tableau",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Fonction f (n : entier ; T : TAB), où T contient n réels :\nf ← vrai ; i ← 2\nRépéter\n  Si T[i−1] > T[i]\n  Alors f ← faux\n  Sinon i ← i + 1\n  FinSi\nJusqu'à (NON f) ou (i = n + 1)\nLe programme appelant écrit : Si f(n, U) Alors … Quel est le type du résultat de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entier"
+        },
+        {
+          "id": "b",
+          "text": "Réel"
+        },
+        {
+          "id": "c",
+          "text": "Booléen"
+        },
+        {
+          "id": "d",
+          "text": "Caractère"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f reçoit les valeurs vrai ou faux, et son appel sert directement de condition après Si : c'est une fonction booléenne ✓. Le type des éléments du tableau (réel) n'est pas le type du résultat. La variable i est entière, mais ce n'est pas elle que la fonction rend.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Fonction f (n : entier ; T : TAB), où T contient n réels :\nf ← vrai ; i ← 2\nRépéter\n  Si T[i−1] > T[i]\n  Alors f ← faux\n  Sinon i ← i + 1\n  FinSi\nJusqu'à (NON f) ou (i = n + 1)\nSoit U = [2 ; 3,5 ; x ; 19,9 ; 29] et n = 5. Cocher toutes les valeurs de x pour lesquelles f(5, U) rend vrai.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "3,5"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "19,9"
+        },
+        {
+          "id": "e",
+          "text": "23"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "f passe à faux dès que T[i−1] > T[i]. Il faut donc que ni 3,5 > x ni x > 19,9 ne soient vrais, soit 3,5 ≤ x ≤ 19,9. Les valeurs 3,5, 12 et 19,9 conviennent ✓. Avec 3, le test 3,5 > 3 est vrai. Avec 23, le test 23 > 19,9 est vrai. L'erreur typique est d'écarter les bornes : le test est strict, l'égalité ne rend pas f faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fonction f (n : entier ; T : TAB), où T contient n réels :\nf ← vrai ; i ← 2\nRépéter\n  Si T[i−1] > T[i]\n  Alors f ← faux\n  Sinon i ← i + 1\n  FinSi\nJusqu'à (NON f) ou (i = n + 1)\nPour T = [4 ; 9 ; 9 ; 7 ; 12 ; 15] et n = 6, combien de fois le test T[i−1] > T[i] est-il évalué ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "i = 2 : 4 > 9 est faux, i devient 3. i = 3 : 9 > 9 est faux, i devient 4. i = 4 : 9 > 7 est vrai, f ← faux et la boucle s'arrête. Le test est évalué 3 fois ✓. Répondre 5 suppose que la boucle va toujours jusqu'au bout du tableau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fonction f (n : entier ; T : TAB), où T contient n réels :\nf ← vrai ; i ← 2\nRépéter\n  Si T[i−1] > T[i]\n  Alors f ← faux\n  Sinon i ← i + 1\n  FinSi\nJusqu'à (NON f) ou (i = n + 1)\nUn élève remplace (i = n + 1) par (i = n) dans la condition d'arrêt. Pour quel tableau de 5 valeurs le résultat de f change-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 ; 3 ; 2 ; 4 ; 5]"
+        },
+        {
+          "id": "b",
+          "text": "[1 ; 2 ; 3 ; 5 ; 4]"
+        },
+        {
+          "id": "c",
+          "text": "[1 ; 2 ; 3 ; 4 ; 5]"
+        },
+        {
+          "id": "d",
+          "text": "[5 ; 1 ; 2 ; 3 ; 4]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec i = n, la boucle s'arrête avant de comparer T[n−1] et T[n]. Pour [1 ; 2 ; 3 ; 5 ; 4], la seule descente est dans cette dernière paire : la version de l'élève rend vrai, l'originale rend faux ✓. Dans les autres tableaux, soit il n'y a aucune descente, soit elle est rencontrée avant la dernière paire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fonction f (n : entier ; T : TAB), où T contient n réels :\nf ← vrai ; i ← 2\nRépéter\n  Si T[i−1] > T[i]\n  Alors f ← faux\n  Sinon i ← i + 1\n  FinSi\nJusqu'à (NON f) ou (i = n + 1)\nOn veut remplacer la boucle Répéter par une boucle Tant que, avec le même corps, pour n ≥ 2. Quelle condition donne toujours le même résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tant que f ET (i < n)"
+        },
+        {
+          "id": "b",
+          "text": "Tant que (NON f) ET (i ≤ n)"
+        },
+        {
+          "id": "c",
+          "text": "Tant que f OU (i ≤ n)"
+        },
+        {
+          "id": "d",
+          "text": "Tant que f ET (i ≤ n)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On continue tant que f est vrai et qu'il reste une paire à tester, la dernière étant pour i = n : f ET (i ≤ n) ✓. C'est la négation de la condition d'arrêt, car i ne dépasse jamais n + 1. Avec OU, après une descente i ne bouge plus et la boucle ne finit pas. Avec i < n, la dernière paire est oubliée. Avec NON f, la boucle n'entre jamais.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fonction f (n : entier ; T : TAB), où T contient n réels :\nf ← vrai ; i ← 2\nRépéter\n  Si T[i−1] > T[i]\n  Alors f ← faux\n  Sinon i ← i + 1\n  FinSi\nJusqu'à (NON f) ou (i = n + 1)\nQuel est le rôle de cette fonction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vérifier que T est en ordre croissant, égalités admises"
+        },
+        {
+          "id": "b",
+          "text": "Vérifier que T ne contient aucune valeur en double"
+        },
+        {
+          "id": "c",
+          "text": "Trier en ordre croissant les n éléments réels du tableau T"
+        },
+        {
+          "id": "d",
+          "text": "Vérifier que T est en ordre strictement croissant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La fonction rend faux à la première paire de voisins avec T[i−1] > T[i], et vrai si aucune paire ne le vérifie. Elle contrôle que T est croissant au sens large ✓. Elle ne modifie pas T, donc elle ne trie pas. Deux voisins égaux ne la font pas échouer : elle n'exige ni un ordre strict ni des valeurs distinctes.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2019 principale · Problème ⭐⭐⭐ : Chiffrer en triant des colonnes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Pour chiffrer un message, la matrice M1 étant remplie, on construit msgi, puis une matrice M2 de 7 lignes et 6 colonnes dont la 1re ligne contient le mot-clé. Ordonner les étapes du chiffrement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Concaténer les colonnes de M2, sans la 1re ligne"
+        },
+        {
+          "id": "b",
+          "text": "Trier les colonnes de M2 selon les lettres de la 1re ligne"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer chaque caractère du message par les indices de sa case"
+        },
+        {
+          "id": "d",
+          "text": "Écrire msgi dans M2, ligne par ligne à partir de la 2e"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "b",
+          "a"
+        ]
+      },
+      "explanation": "On code d'abord les caractères pour obtenir msgi. On écrit msgi dans M2 sous le mot-clé. On trie alors les colonnes d'après la 1re ligne. Enfin on lit M2 colonne par colonne, sans la 1re ligne ✓. Trier avant d'avoir rempli M2 ne mélangerait que le mot-clé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Matrice M1 (lignes et colonnes nommées A à F) :\nligne A : c 1 o f w j\nligne B : y m t 5 b 4\nligne C : i 7 a 2 8 s\nligne D : p 3 0 q h x\nligne E : k e u l 6 d\nligne F : v r g z n 9\nChaque caractère du message est remplacé par la lettre de sa ligne suivie de la lettre de sa colonne dans M1 ; l'espace reste un espace. On obtient msgi.\nQuel est le msgi du message « info 9 » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CAEFADAC FF"
+        },
+        {
+          "id": "b",
+          "text": "CAFEADAC FF"
+        },
+        {
+          "id": "c",
+          "text": "CAFEDAAC FF"
+        },
+        {
+          "id": "d",
+          "text": "ACEFDACA FF"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "i est en ligne C, colonne A : CA. n : FE. f : AD. o : AC. L'espace reste. 9 : FF. msgi = « CAFEADAC FF » ✓. Écrire la colonne avant la ligne donne ACEF… ; inverser les indices d'une seule lettre, ici n ou f, est l'autre erreur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans M2 (7 lignes, 6 colonnes), msgi s'écrit caractère par caractère, ligne par ligne, à partir de la première case de la ligne 2. Quelles formules donnent la ligne L et la colonne C du caractère de rang k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L ← (k−1) MOD 6 + 2 ; C ← (k−1) DIV 6 + 1"
+        },
+        {
+          "id": "b",
+          "text": "L ← k DIV 6 + 2 ; C ← k MOD 6"
+        },
+        {
+          "id": "c",
+          "text": "L ← (k−1) DIV 6 + 1 ; C ← (k−1) MOD 6 + 1"
+        },
+        {
+          "id": "d",
+          "text": "L ← (k−1) DIV 6 + 2 ; C ← (k−1) MOD 6 + 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les rangs 1 à 6 vont en ligne 2, les rangs 7 à 12 en ligne 3 : L = (k−1) DIV 6 + 2, et C = (k−1) MOD 6 + 1 ✓. Sans le « − 1 », le rang 6 donne la colonne 0. Avec « + 1 » pour L, on écrase le mot-clé. Échanger DIV et MOD remplit colonne par colonne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La 1re ligne de M2 (7 lignes, 6 colonnes) contient le mot-clé. On trie par sélection les colonnes d'après cette ligne : pour chaque i, pm est la colonne de la plus petite lettre de M2[1, i..6]. Quelle boucle échange ensuite correctement les colonnes i et pm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour L de 1 à 6 : échanger M2[i, L] et M2[pm, L]"
+        },
+        {
+          "id": "b",
+          "text": "Pour L de 2 à 7 : échanger M2[L, i] et M2[L, pm]"
+        },
+        {
+          "id": "c",
+          "text": "Pour L de 1 à 7 : échanger M2[L, i] et M2[L, pm]"
+        },
+        {
+          "id": "d",
+          "text": "Pour L de 1 à 6 : échanger M2[L, i] et M2[L, pm]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une colonne a 7 cases : la lettre du mot-clé et 6 caractères. Il faut les échanger toutes, L de 1 à 7 ✓. De 2 à 7, les lettres ne bougent pas : la ligne 1 reste non triée. De 1 à 6, la dernière ligne reste en place et les colonnes sont mélangées. M2[i, L] et M2[pm, L] échangent des lignes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Mot-clé : « PLUMES ». msgi = « BCECFECACFCDDCABFF » (18 caractères).\nOn remplit M2 ligne par ligne sous le mot-clé, on trie les colonnes d'après la 1re ligne, puis on lit colonne par colonne sans la 1re ligne. En ignorant les espaces des cases vides, quel message chiffré obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ECAEDFBCDCFBCACFCF"
+        },
+        {
+          "id": "b",
+          "text": "FCFCACCFBBCDEDFECA"
+        },
+        {
+          "id": "c",
+          "text": "BCDCACECACFBFCFEDF"
+        },
+        {
+          "id": "d",
+          "text": "FCCBEECAFCDCFCBDFA"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sous P, L, U, M, E, S, les lignes sont BCECFE, CACFCD et DCABFF. L'ordre des lettres est E, L, M, P, S, U. Les colonnes correspondantes sont FCF, CAC, CFB, BCD, EDF et ECA. Le message est FCFCACCFBBCDEDFECA ✓. Les erreurs typiques : ne pas trier, lire ligne par ligne, ou trier en ordre décroissant.",
+      "difficulty": 3
+    }
+  ]
+}
