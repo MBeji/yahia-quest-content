@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "G₀ = 6,0 dB et N_C ≈ 2000 Hz"
+          "text": "G₀ = 6,0 dB et N_C ≈ 2400 Hz"
         },
         {
           "id": "c",
@@ -71,7 +71,7 @@
         },
         {
           "id": "d",
-          "text": "G₀ = 3,0 dB et N_C ≈ 2000 Hz"
+          "text": "G₀ = 3,0 dB et N_C ≈ 2400 Hz"
         }
       ],
       "correctOption": "a",
@@ -80,13 +80,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). On donne R₁ = 150 Ω et, aux très basses fréquences, G = 6,0 dB (10^0,3 ≈ 2,0). Calculer la résistance R₂, en ohms.",
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. À N = 3000 Hz, on mesure un gain G = −5,0 dB. On rappelle G = 20 log T. Calculer la transmittance T à cette fréquence (arrondir au centième).",
       "answerKey": {
-        "value": 75,
-        "tolerance": 2,
-        "unit": "Ω"
+        "value": 0.56,
+        "tolerance": 0.02
       },
-      "explanation": "G₀ = 20 log(R₁/R₂) = 6,0 dB, donc log(R₁/R₂) = 0,30 et R₁/R₂ = 2,0. D'où R₂ = 150/2,0 = 75 Ω.",
+      "explanation": "T = 10^(G/20) = 10^(−0,25) ≈ 0,56 : la sortie est plus petite que l'entrée, alors que le palier du filtre amplifie. Diviser G par 10 au lieu de 20 donnerait 0,32.",
       "difficulty": 2
     },
     {

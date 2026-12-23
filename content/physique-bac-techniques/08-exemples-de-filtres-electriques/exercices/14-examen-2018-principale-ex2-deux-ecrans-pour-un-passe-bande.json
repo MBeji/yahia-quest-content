@@ -125,31 +125,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un filtre passe-bande est formé d'une bobine (L ; r), d'un condensateur de capacité C = 2,5 µF et d'un résistor R, montés en série ; la sortie u_S est prise aux bornes de R. On a R + r = 195 Ω. À la résonance, u_E a une amplitude de 10 V et u_S de 8,5 V. Que valent R et r ?",
+      "prompt": "Un filtre passe-bande est formé d'une bobine (L ; r), d'un condensateur de capacité C = 2,5 µF et d'un résistor R, montés en série ; la sortie u_S est prise aux bornes de R. On a R + r = 195 Ω et une fréquence propre N₀ = 159 Hz. On rappelle Q = 1/(2πN₀(R + r)C). Quelle est la largeur ΔN de la bande passante ?",
       "options": [
         {
           "id": "a",
-          "text": "R ≈ 29 Ω et r ≈ 166 Ω"
+          "text": "ΔN ≈ 12 Hz"
         },
         {
           "id": "b",
-          "text": "R ≈ 166 Ω et r ≈ 29 Ω"
+          "text": "ΔN ≈ 77 Hz"
         },
         {
           "id": "c",
-          "text": "R ≈ 117 Ω et r ≈ 78 Ω"
+          "text": "ΔN ≈ 326 Hz"
         },
         {
           "id": "d",
-          "text": "R ≈ 90 Ω et r ≈ 105 Ω"
+          "text": "ΔN ≈ 39 Hz"
         }
       ],
       "correctOption": "b",
-      "explanation": "T₀ = R/(R + r) = 0,85, donc R = 0,85 × 195 ≈ 166 Ω et r = 195 − 166 ≈ 29 Ω. La somme des deux doit redonner 195 Ω.",
+      "explanation": "Q = 1/(2π × 159 × 195 × 2,5·10⁻⁶) ≈ 2,053, donc ΔN = N₀/Q = 159/2,053 ≈ 77 Hz. Multiplier N₀ par Q donnerait 326 Hz ; oublier 2π dans Q, 12 Hz.",
       "difficulty": 3
     },
     {
-      "prompt": "Un filtre passe-bande est formé d'une bobine (L ; r), d'un condensateur de capacité C = 2,5 µF et d'un résistor R, montés en série ; la sortie u_S est prise aux bornes de R. Sa résonance est à N₀ = 159 Hz et l'une de ses fréquences de coupure à N₂ = 125 Hz. On rappelle que N₀² = N_b·N_h. Quelle est l'autre fréquence de coupure N₃ ?",
+      "prompt": "Un filtre passe-bande est formé d'une bobine (L ; r), d'un condensateur de capacité C = 2,5 µF et d'un résistor R, montés en série ; la sortie u_S est prise aux bornes de R. Sa résonance est à N₀ = 159 Hz et l'une de ses fréquences de coupure à N₂ = 125 Hz. Quelle est l'autre fréquence de coupure N₃ ?",
       "options": [
         {
           "id": "a",
@@ -169,7 +169,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "N₃ = N₀²/N₂ = 159²/125 ≈ 202 Hz. La symétrie arithmétique 2 × 159 − 125 = 193 Hz n'est qu'une approximation, valable pour une bande étroite.",
+      "explanation": "N₀ = √(N_b·N_h), donc N₃ = N₀²/N₂ = 159²/125 ≈ 202 Hz. La symétrie arithmétique 2 × 159 − 125 = 193 Hz n'est qu'une approximation, valable pour une bande étroite.",
       "difficulty": 3
     }
   ]
