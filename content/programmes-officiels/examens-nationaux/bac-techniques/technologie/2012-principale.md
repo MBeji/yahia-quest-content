@@ -203,7 +203,7 @@ En se référant au dossier technique du système :
 
 **1-2** Compléter le schéma cinématique du mécanisme. [faisable]
 
-[Figure : schéma cinématique. Panneau solaire lié à l'axe de la roue Z12 ; angle α = 216° indiqué autour de cet axe. Bâti relié à l'axe de Z12. Moteur (bâti) → pignon Z01 engrène avec Z03' ; Z03 (même axe, pivot déjà tracé) engrène avec Z04 ; Z04' (même axe, pivot déjà tracé) engrène avec Z05 ; Z05 solidaire de l'arbre de la vis Z11, qui engrène avec Z12 ; pignon Z15 à l'autre bout de la vis ; Z15 engrène avec Z18 ; Z18' (même axe, pivot déjà tracé) engrène avec Z22 ; Z22' (même axe) engrène avec Z24 ; Z24 sur l'axe (pivot déjà tracé) des cames 23 ; microcontacts 21 ; angle β entre les deux cames. Trois liaisons à compléter (ellipses pointillées) : entre l'arbre Z05-vis et le bâti ; entre la vis et Z15 ; sur l'axe de la roue Z22-Z22' (avec le bâti).]
+[Figure : schéma cinématique. Panneau solaire lié à l'axe de la roue Z12 ; angle α = 216° indiqué autour de cet axe. Bâti relié à l'axe de Z12. Moteur (bâti) → pignon Z01 engrène avec Z03' ; Z03 (même axe, pivot déjà tracé) engrène avec Z04 ; Z04' (même axe, pivot déjà tracé) engrène avec Z05 ; Z05 solidaire de l'arbre de la vis Z11, qui engrène avec Z12 ; pignon Z15 à l'autre bout de la vis ; Z15 engrène avec Z18 ; Z18' (même axe, pivot déjà tracé) engrène avec Z22 ; Z22' (même axe) engrène avec Z24 ; Z24 sur l'axe (pivot déjà tracé) des cames 23 ; microcontacts 21, superposés (même position angulaire, voir la vue 3D page 4/5) ; angle β entre les bossages des deux cames, coté par le grand arc. Trois liaisons à compléter (ellipses pointillées) : entre l'arbre Z05-vis et le bâti ; entre la vis et Z15 ; sur l'axe de la roue Z22-Z22' (avec le bâti).]
 
 **1-3** Etude technologique
 
