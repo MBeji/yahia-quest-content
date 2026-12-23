@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**122 subjects · 1292 chapters · 7293 exercises · 6 themes · 0 stub(s)**
+**123 subjects · 1298 chapters · 7334 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -60,12 +60,13 @@
 | `svt-1ere-sec` | Sciences de la Vie et de la Terre | 1ere-sec | fr | 8 | 16 | 8 |
 | `french-1ere-sec` | Français | 1ere-sec | fr | 7 | 28 | 7 |
 | `english-1ere-sec` | English | 1ere-sec | en | 35 | 105 | 35 |
+| `arabe-1ere-sec` | اللغة العربيّة | 1ere-sec | ar | 3 | 12 | 3 |
 | `arabic-2eme` | اللغة العربية | 2eme-base | ar | 8 | 40 | 8 |
 | `math-2eme` | الرياضيات | 2eme-base | ar | 9 | 49 | 9 |
 | `eveil-scientifique-2eme` | الإيقاظ العلمي | 2eme-base | ar | 10 | 50 | 10 |
 | `education-islamique-2eme` | التربية الإسلامية | 2eme-base | ar | 8 | 40 | 8 |
 | `chimie-2eme-sec-info` | Chimie | 2eme-sec-info | fr | 9 | 36 | 9 |
-| `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 5 | 15 | 5 |
+| `arabic-2eme-sec-lettres` | اللغة العربيّة | 2eme-sec-lettres | ar | 8 | 27 | 8 |
 | `chimie-2eme-sec-sciences` | Chimie | 2eme-sec-sciences | fr | 18 | 72 | 18 |
 | `math-3eme` | الرياضيات | 3eme-base | ar | 8 | 48 | 8 |
 | `eveil-scientifique-3eme` | الإيقاظ العلمي | 3eme-base | ar | 8 | 40 | 8 |
@@ -115,7 +116,7 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 109 | 10 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 126 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 173 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 94 | 13 |

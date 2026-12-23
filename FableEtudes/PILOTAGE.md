@@ -153,7 +153,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabe-1ere-sec`) | ✅ validée R-7 | ❌ 0/8 | — pas d'examen national | écrire la matière (en cours) |
+| arabe (`arabe-1ere-sec`) | ✅ validée R-7 | 3/8 | — pas d'examen national | écrire les ch. 4-8 (en cours) |
 | chimie (`chimie-1ere-sec`) | ✅ validée R-7 | 11/11 | — pas d'examen national | — |
 | anglais (`english-1ere-sec`) | ✅ validée R-7 | 35/35 | — pas d'examen national | vérifier sur le manuel papier deux détails (ch.23 *fussy*, ch.24 salaire) |
 | francais (`french-1ere-sec`) | ✅ validée R-7 | 7/7 | — pas d'examen national | — |
@@ -166,7 +166,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 82 % (2026-12-23 : les 13 chapitres sont transcrits et relus R-7 ; le reste est le théâtre des autres sections) | 5/13 | — pas d'examen national | écrire 8 chapitre(s) |
+| arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 82 % (2026-12-23 : les 13 chapitres sont transcrits et relus R-7 ; le reste est le théâtre des autres sections) | 8/13 | — pas d'examen national | écrire 5 chapitre(s) (09 à 13) |
 | anglais (`english-…` × 4 sections) | ✅ complète (2026-12-19) | 11/11 | — pas d'examen national | — (les 20 leçons Arts/Économie sont transcrites au §4 quater de la fiche ; en faire du contenu est à décider) |
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
