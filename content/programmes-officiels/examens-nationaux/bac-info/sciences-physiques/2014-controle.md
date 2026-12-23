@@ -39,8 +39,77 @@ On donne : **M(Ag) = 108,0 g.mol⁻¹** et **M(Cu) = 63,5 g.mol⁻¹**.
 
 [Fig 1 : un bécher contenant la solution « (Cu²⁺ + SO₄²⁻) », dans laquelle plongent, à gauche, la « Lame de cuivre (Cu) » et, à droite, la « Lame d'argent (Ag) » ; circuit extérieur en série : lame de cuivre — « Générateur » G (cercle, sans polarité) — interrupteur k (ouvert) — conducteur ohmique R — lame d'argent.]
 
-## Physique — Exercice 1 (7 points) — non transcrit (filtre actif passe-bas à amplificateur opérationnel : transmittance, courbe de réponse, bande passante)
+## Physique — Exercice 1 (7 points)
 
-## Physique — Exercice 2 (5 points) — non transcrit (onde mécanique progressive à la surface de l'eau, cuve à ondes et stroboscope)
+*(En tête de la partie : **Physique** (15 points).)*
 
-## Physique — Exercice 3 (3 points) — non transcrit (étude d'un document scientifique : transmission hertzienne de l'information, modulation d'amplitude)
+Le quadripôle schématisé sur la figure **2** est constitué d'un amplificateur opérationnel, supposé idéal et polarisé à **± 15 V**, de deux conducteurs ohmiques de résistances respectives **R₁** et **R₂** et d'un condensateur de capacité **C**. Les tensions d'entrée et de sortie de ce quadripôle sont notées, respectivement, **u_E(t)** et **u_S(t)**. Avec un générateur basse fréquence, on applique à l'entrée du quadripôle une tension sinusoïdale **u_E(t) = U_Em sin(2πNt)**, d'amplitude constante **U_Em** et de fréquence **N** réglable.
+La tension de sortie du quadripôle est : **u_S(t) = U_Sm sin(2πNt + φ_S)**.
+
+[**Figure 2** (« Fig 2 ») : borne d'entrée — résistor **R₁** (courant **i₁** vers la droite) — entrée inverseuse (−) de l'amplificateur opérationnel. Entre l'entrée (−) et la sortie : en parallèle, résistor **R₂** (courant **i₂** vers la droite) et condensateur **C** (courant **i_C** vers la droite). Entrée non inverseuse (+) reliée à la masse. Tension différentielle **ε** (flèche vers le bas, entre les entrées − et +). **u_E(t)** entre la borne d'entrée et la masse, **u_S(t)** entre la sortie et la masse (flèches vers le haut).]
+
+**A-**
+1) Justifier qu'il s'agit d'un quadripôle linéaire.
+2) Exprimer l'intensité du courant d'entrée **i₁** :
+   a- en fonction de **u_E(t)** et de **R₁**,
+   b- en fonction de **C**, **R₂**, **u_S(t)** et **du_S(t)/dt**.
+3) Montrer que l'équation différentielle régissant les variations de **u_S(t)** est :
+
+   **R₁C (du_S(t)/dt) + (R₁/R₂) u_S(t) = −u_E(t)**.
+
+4) a- Etablir l'expression de la transmittance **T** de ce quadripôle et montrer que :
+      **T = (R₂/R₁) · 1/√(1 + (2πNR₂C)²)**.
+   b- Déterminer les limites de la transmittance **T**, pour les hautes et les basses fréquences.
+   c- En déduire qu'il s'agit d'un filtre électrique.
+   d- Préciser sa nature (passe-bas, passe-haut, passe-bande).
+   e- Déterminer l'expression de la fréquence de coupure **N_c** de ce filtre.
+
+**B-** L'étude expérimentale de ce filtre, permet de tracer la courbe de réponse **G = f(N)** donnée par la figure **3**, avec **G** le gain du filtre et **N** la fréquence du signal d'entrée.
+
+[**Figure 3** (« Fig 3 », reproduite aussi en annexe page 5/5) : G (dB) en fonction de N (Hz), échelle logarithmique ; repères 10² et 10³ (l'axe vertical est à 10 Hz ; grille jusqu'à 10⁴ Hz) ; ordonnées 4, 2, 0, −2, −4, −6 (un trait tous les 1 dB). Courbe : palier à **+2 dB** jusqu'à environ 70 Hz ; ≈ 1,9 dB à 100 Hz ; ≈ 1,6 dB à 200 Hz ; ≈ 1,2 dB à 300 Hz ; 0 dB vers 530 Hz ; −1 dB vers 700 Hz ; ≈ −2,8 dB à 10³ Hz ; ≈ −7,5 dB à 2·10³ Hz ; sort de la grille (−10 dB) vers 2,7·10³ Hz.]
+
+1) Par exploitation de la courbe de réponse **G = f(N)**, déterminer :
+   a- la valeur du gain maximal **G₀** de ce filtre,
+   b- la fréquence de coupure **N_c**, en précisant la méthode utilisée,
+   c- la largeur de la bande passante de ce filtre.
+2) Calculer la valeur de la capacité **C** du condensateur et la valeur de la résistance **R₁** du conducteur ohmique, sachant que **R₂ = 220 Ω**.
+3) On considère deux signaux électriques **S₁** et **S₂** de fréquences respectives, **N₁ = 300 Hz** et **N₂ = 900Hz**.
+   a- Préciser, en le justifiant, le signal pour lequel le filtre en question est passant.
+   b- Proposer une méthode expérimentale permettant de rendre ce filtre passant pour les deux signaux électriques **S₁** et **S₂**, tout en gardant la valeur de **G₀** constante.
+4) Tracer, sur le graphique de la figure **3** (**de la feuille annexe de la page 5/5 à rendre avec la copie**), l'allure de la courbe de réponse **G = f(N)** de ce filtre lorsque **N₂** devient sa fréquence de coupure.
+
+## Physique — Exercice 2 (5 points)
+
+Une lame vibrante **L**, de fréquence **N** réglable, excite la surface libre de l'eau d'une cuve à ondes. Cette excitation donne naissance à une onde mécanique progressive rectiligne qui se propage à la surface de l'eau avec une célérité **v**. Pour assurer l'immobilité apparente de la surface de l'eau dans la cuve à ondes, on utilise un stroboscope de fréquence **Ne** réglable.
+A un instant **t₁** donné, et pour une fréquence **N₁** de la lame **L**, l'immobilité apparente de la surface de l'eau est obtenue pour une fréquence maximale **Ne** du stroboscope égale à **20 Hz**. La surface de l'eau à l'instant **t₁** est schématisée, sans échelle, sur la figure **4**. Les lignes de la figure **4** représentent les lieux des points d'élongation maximale de la surface de l'eau. Les points **A**, **B** et **C** de la figure **4** sont des points particuliers du milieu de propagation et situés sur le même prolongement.
+
+[**Figure 4** (« Fig 4 ») : à gauche, un « Vibreur » relié en **O** à la lame (trait vertical épais). À droite de la lame, quatre lignes verticales fines parallèles, régulièrement espacées (l'écart entre la lame et la première ligne est le même). **A** est sur la 1ʳᵉ ligne ; **B** est à mi-distance entre la 2ᵉ et la 3ᵉ ligne (pas sur une ligne) ; **C** est sur la 4ᵉ ligne. A, B, C sont alignés avec O sur une perpendiculaire aux lignes. Double flèche **d₀** de A à C (trois intervalles entre lignes).]
+
+1) a- Donner la valeur de la fréquence **N₁** de la lame **L**.
+   b- Préciser l'état de vibration de chacun des points **B** et **C** par rapport au point **A**.
+2) a- Déterminer la valeur de la longueur d'onde **λ** de l'onde qui se propage, sachant que la distance entre **A** et **C** est **d₀ = 3,6 cm**.
+   b- En déduire la valeur de la célérité **v** de l'onde qui se propage.
+3) Confirmer l'état de vibration de chacun des points **B** et **C** par rapport au point **A**, en se basant sur la valeur de la longueur d'onde **λ**.
+4) a- Ecrire l'équation horaire d'un point **M** situé, au repos, à une distance **d** du point **A**, sachant que l'équation horaire de **A** est : **y_A(t) = 2.10⁻³ sin(40πt)**, en **m**, pour **t ≥ 0**.
+   b- Donner l'équation horaire de **M** pour **d = 2,7cm** et son état de vibration par rapport au point **A**.
+5) a- Montrer que la distance **d₁** parcourue par l'onde à l'instant **t₁** est : **d₁ = 4,25λ**.
+   b- En déduire la valeur de **t₁**.
+
+[La figure 4 ne montre pas le front d'onde à 4,25λ : la dernière ligne (C) est à 4 intervalles de la lame. Figure « sans échelle ».]
+
+## Physique — Exercice 3 (3 points)
+
+**Etude d'un document scientifique**
+
+*(Le document n'a pas de titre propre.)*
+
+On appelle transmission hertzienne de l'information, la propagation libre des ondes hertziennes qui vont elles-mêmes transporter l'information. L'intérêt principal de la transmission hertzienne pour la radio, la télévision ou le téléphone, est l'absence de support matériel et la possibilité de transmission à longue portée sans trop d'amortissement. Parmi les procédés utilisés pour cette fin, on cite la modulation d'amplitude **MA**. Quand un animateur parle dans un microphone, ce dernier transforme le son de la voix en une tension électrique de basse fréquence. Cette tension est appelée le signal modulant ou signal informatif. On se sert de cette tension pour moduler l'amplitude d'une tension haute fréquence appelée signal porteur, c'est-à-dire le support qui transporte l'information. A partir de cette tension haute fréquence dont l'amplitude variera au rythme du signal informatif, on va générer, en appliquant cette tension à une antenne, une onde électromagnétique haute fréquence appelée onde modulée.
+
+*D'après Cedric.dispax.free.fr*
+
+**Questions**
+
+1) Relever du texte les avantages de la transmission hertzienne.
+2) Préciser le rôle du microphone dans une chaine de modulation d'amplitude.
+3) Comparer le signal modulant et le signal modulé, au niveau de la fréquence.
+4) Donner les caractéristiques de l'onde modulée (amplitude et fréquence).
