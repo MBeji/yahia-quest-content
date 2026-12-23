@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Problème ⭐⭐⭐ : Ordonnancer des processus",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Le i-ème processus saisi reçoit le code « P » suivi du nombre i : P1, P2, …, PN.\nConvch (x, ch) range dans la chaîne ch l'écriture du nombre x.\nQuelles instructions, placées dans « Pour i de 1 à N », forment ce code ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convch (i, ch) ; code ← \"P\" + ch"
+        },
+        {
+          "id": "b",
+          "text": "Convch (i−1, ch) ; code ← \"P\" + ch"
+        },
+        {
+          "id": "c",
+          "text": "Convch (i, ch) ; code ← ch + \"P\""
+        },
+        {
+          "id": "d",
+          "text": "Convch (N, ch) ; code ← \"P\" + ch"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Convch transforme le compteur i en chaîne, puis on la place après la lettre : « P » + ch ✓. Dans l'autre sens, on obtient 1P, 2P. Convertir N donne le même code à tous les processus. Convertir i − 1 commence à P0 et finit à P(N−1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un système classe N processus (code, durée en ms). Processus.dat les donne dans l'ordre d'arrivée (FIFO). Ord_SJF.dat les donne par durée croissante, et à durée égale dans l'ordre d'arrivée.\nUn premier parcours lit les deux fichiers de processus jusqu'au bout. Un second parcours doit les relire depuis le début. Les deux fichiers sont ouverts, de noms logiques F1 et F2. Que faut-il exécuter entre les deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pointer (F1, 1) ; Pointer (F2, 1)"
+        },
+        {
+          "id": "b",
+          "text": "Recréer (F1) ; Recréer (F2)"
+        },
+        {
+          "id": "c",
+          "text": "Pointer (F1, 0) ; Pointer (F2, 0)"
+        },
+        {
+          "id": "d",
+          "text": "Fermer (F1) ; Fermer (F2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Après le premier parcours, les pointeurs sont à la fin. Pointer (F, 0) les ramène au premier enregistrement, qui porte le numéro 0 ✓. Recréer efface le contenu des fichiers. Fermer sans rouvrir interdit toute lecture. La position 1 désigne le deuxième enregistrement : le premier processus serait sauté.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour obtenir l'ordre SJF, on range en mémoire les durées [3 ; 1 ; 2 ; 3 ; 1 ; 5] des processus P1 à P6 et on les trie par un tri à bulles qui permute deux voisins seulement si la première durée est strictement supérieure. Combien de permutations sont faites en tout ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Passage 1 : [1 ; 2 ; 3 ; 1 ; 3 ; 5], 3 permutations. Passage 2 : [1 ; 2 ; 1 ; 3 ; 3 ; 5], 1 permutation. Passage 3 : [1 ; 1 ; 2 ; 3 ; 3 ; 5], 1 permutation. Passage 4 : aucune. Total : 5 ✓, le nombre de paires en désordre au départ. Les durées égales ne sont jamais permutées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un système classe N processus (code, durée en ms). Processus.dat les donne dans l'ordre d'arrivée (FIFO). Ord_SJF.dat les donne par durée croissante, et à durée égale dans l'ordre d'arrivée.\nLe fichier texte Ord_Nouv.txt reçoit d'abord, dans l'ordre des rangs, les processus de même rang dans les deux fichiers ; puis les autres, dans l'ordre de Ord_SJF.dat.\nLes processus P1 à P6 ont pour durées 2, 7, 3, 1, 5, 9. Que contient Ord_Nouv.txt, ligne après ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P4, P1, P3, P5, P2, P6"
+        },
+        {
+          "id": "b",
+          "text": "P3, P6, P4, P1, P5, P2"
+        },
+        {
+          "id": "c",
+          "text": "P4, P1, P5, P2, P3, P6"
+        },
+        {
+          "id": "d",
+          "text": "P3, P6, P1, P2, P4, P5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Ordre SJF : P4, P1, P3, P5, P2, P6. Comparé à l'ordre P1 à P6, seuls les rangs 3 (P3) et 6 (P6) coïncident : on les écrit d'abord. Restent, dans l'ordre SJF : P4, P1, P5, P2. D'où P3, P6, P4, P1, P5, P2 ✓. L'erreur typique est de placer le reste dans l'ordre d'arrivée, ou d'écrire simplement l'ordre SJF.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les processus P1 à P6 ont pour durées 3, 1, 2, 3, 1, 5. On copie les enregistrements dans un tableau V rangé dans cet ordre, puis on le trie par durée croissante. L'ordre attendu est P2, P5, P3, P1, P4, P6 : à durée égale, l'ordre d'arrivée est gardé.\nQuel procédé donne cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insertion : décaler tant que la durée précédente est > à celle à ranger"
+        },
+        {
+          "id": "b",
+          "text": "Comptage : case 1 + nombre de durées strictement inférieures"
+        },
+        {
+          "id": "c",
+          "text": "Sélection : échanger V[i] avec la première durée minimale de V[i..n]"
+        },
+        {
+          "id": "d",
+          "text": "Insertion : décaler tant que la durée précédente est ≥ à celle à ranger"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une insertion qui ne décale que les durées strictement plus grandes ne fait jamais passer un processus devant un autre de même durée ✓. La sélection échange des cases éloignées : ici elle donne P2, P5, P3, P4, P1, P6. Décaler aussi les durées égales inverse leur ordre : P5 passe avant P2. Le comptage exige des valeurs distinctes : P2 et P5 visent la même case.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au rang k, on lit R dans Processus.dat et S dans Ord_SJF.dat. Le fichier texte Ord_Nouv.txt reçoit d'abord, dans l'ordre des rangs, les processus de même rang dans les deux fichiers ; puis les autres, dans l'ordre de Ord_SJF.dat.\nQuel traitement, appliqué à tous les rangs, construit ce fichier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1er parcours : si R.code = S.code, écrire R.code\n2e parcours : écrire S.code à chaque rang"
+        },
+        {
+          "id": "b",
+          "text": "1er parcours : si R.code = S.code, écrire R.code\n2e parcours : si R.code ≠ S.code, écrire R.code"
+        },
+        {
+          "id": "c",
+          "text": "1er parcours : si R.code = S.code, écrire R.code\n2e parcours : si R.code ≠ S.code, écrire S.code"
+        },
+        {
+          "id": "d",
+          "text": "Un seul parcours : si R.code = S.code, écrire R.code\nsinon écrire S.code"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut deux parcours, car tous les processus de même rang précèdent tous les autres. Le second écrit le code lu dans Ord_SJF.dat, seulement si les rangs ne coïncident pas ✓. Écrire R.code au second parcours donne l'ordre d'arrivée pour le reste. Un seul parcours recopie simplement l'ordre SJF. Écrire S.code à chaque rang répète les processus déjà placés.",
+      "difficulty": 3
+    }
+  ]
+}
