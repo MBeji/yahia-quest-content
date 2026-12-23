@@ -106,7 +106,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-5eme`) | ⚠️ partielle 100 % | 8/8 | — pas d'examen national | compléter la fiche |
-| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 18/20 | — pas d'examen national | écrire 2 chapitre(s) (19-20) |
+| islamique (`education-islamique-5eme`) | ✅ complète 100 % (R-7 2026-12-23) | 20/20 | — pas d'examen national | — |
 | eveil (`eveil-scientifique-5eme`) | ✅ complète | 10/10 | — pas d'examen national | — |
 | francais (`french-5eme`) | ⚠️ partielle 26 % | 8 | — pas d'examen national | compléter la fiche |
 | maths (`math-5eme`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — (20 chapitres sur la fiche, 2026-12-12) |
