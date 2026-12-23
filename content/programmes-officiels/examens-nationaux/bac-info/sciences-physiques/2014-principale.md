@@ -72,7 +72,7 @@ On ajuste la valeur de la résistance **R** du conducteur ohmique de façon à l
 [**Figure 3** (« Fig 3 ») : u (V), de 0 à 6 (1 V par carreau), en fonction de t (ms), de 0 à 70 (10 ms par carreau).
 – 𝒞₁ : droite horizontale à **6 V**.
 – 𝒞₂ : croissante à partir de 0 : ≈ 2,8 V à 10 ms, ≈ 4 V à 20 ms, ≈ 4,5 V à 30 ms, ≈ 4,8 V à 40 ms, se stabilise à **5 V** vers 60-70 ms.
-– Droite en pointillés tangente à 𝒞₂ à l'origine : elle atteint ≈ 4 V vers t = 10 ms et couperait le niveau 5 V vers t ≈ 12 ms.]
+– Droite en pointillés tangente à 𝒞₂ à l'origine : elle atteint ≈ 4,2 V vers t = 10 ms et couperait le niveau 5 V vers t ≈ 12 ms.]
 
 Par exploitation des chronogrammes de la figure **3** :
    a- montrer que le chronogramme **𝒞₂** correspond à **u_DM(t)**,
@@ -108,7 +108,7 @@ Ainsi, l'expression de l'amplitude **U_Sm** de **u_s(t)** est de la forme : **U_
 
 [**Figure 5** (« Fig 5 ») : mêmes échelles (1 V et 50 µs par carreau), graduations horizontales de −5 à 5. Tension modulée surmodulée, enveloppe tracée : lobe central d'amplitude maximale ≈ **2,5 V** à t = 0, s'annulant à ≈ ±2,3 carreaux ; lobes secondaires d'amplitude maximale ≈ **0,5 V**, centrés vers ±3,1 carreaux ; nouvelles annulations vers ±4 carreaux ; l'enveloppe remonte ensuite (≈ 1,3 V à ±5 carreaux). Porteuse de période ≈ 20 µs.]
 
-[Incohérence signalée : sur la figure 5, les lobes correspondent à une période d'enveloppe d'environ 6,3 carreaux (≈ 315 µs), alors que la figure 4 donne 250 µs et que seule U₀ est modifiée. Non résolue.]
+[Incohérence signalée : sur la figure 5, les lobes correspondent à une période d'enveloppe d'environ 6,3 carreaux (≈ 315 µs), alors que la figure 4 donne 250 µs et que seule U₀ est modifiée. De plus, l'amplitude de variation de l'enveloppe passe de 1 V (figure 4) à 1,5 V (figure 5), alors que k·U_pm·U_m ne dépend pas de U₀. Non résolue.]
 
 ## Physique — Exercice 3 (3 points)
 
