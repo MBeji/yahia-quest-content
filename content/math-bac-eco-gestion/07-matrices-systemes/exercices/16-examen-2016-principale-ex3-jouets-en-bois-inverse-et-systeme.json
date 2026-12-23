@@ -7,27 +7,27 @@
   "displayOrder": 16,
   "questions": [
     {
-      "prompt": "Soit A = (25 12 8 ; 4 3 2 ; 1 1 1). En développant dét(A) par rapport à la première colonne, quelle égalité est correcte ?",
+      "prompt": "Soit A = (25 12 8 ; 4 3 2 ; 1 1 1). Un élève développe dét(A) par rapport à la première colonne, un autre par rapport à la première ligne, tous deux sans erreur. Quels résultats trouvent-ils ?",
       "options": [
         {
           "id": "a",
-          "text": "dét(A) = 25 × 1 + 4 × 4 + 1 × 0 = 41"
+          "text": "41 pour les deux"
         },
         {
           "id": "b",
-          "text": "dét(A) = 25 × 1 − 12 × 1 + 8 × 1 = 21"
+          "text": "9 et −9"
         },
         {
           "id": "c",
-          "text": "dét(A) = 25 × 1 − 4 × 4 + 1 × 0 = 9"
+          "text": "9 pour les deux"
         },
         {
           "id": "d",
-          "text": "dét(A) = 1 × 1 − 1 × 4 + 1 × 0 = −3"
+          "text": "41 et −41"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les mineurs sont |3 2 ; 1 1| = 1, |12 8 ; 1 1| = 4 et |12 8 ; 3 2| = 0, avec les signes + − +. Donc dét(A) = 25 − 16 + 0 = 9, non nul : A est inversible. Les coefficients qui multiplient les mineurs sont ceux de la colonne développée, 25, 4 et 1.",
+      "explanation": "Par la première colonne : 25 × 1 − 4 × 4 + 1 × 0 = 9. Par la première ligne : 25 × 1 − 12 × 2 + 8 × 1 = 9. Les deux développements donnent le même nombre, non nul : A est inversible. Dans la première colonne, additionner sans alterner les signes donne 41.",
       "difficulty": 2
     },
     {

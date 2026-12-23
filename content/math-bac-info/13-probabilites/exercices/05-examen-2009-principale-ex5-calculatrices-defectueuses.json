@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 5 ⭐⭐⭐ : indépendance, loi binomiale et plus grand effectif",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Les événements A et B, « une calculatrice présente le défaut a » et « elle présente le défaut b », sont indépendants, avec p(A) = 0,01 et p(B) = 0,03.\nQue vaut p(A ∩ B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,0003"
+        },
+        {
+          "id": "b",
+          "text": "0,04"
+        },
+        {
+          "id": "c",
+          "text": "0,0001"
+        },
+        {
+          "id": "d",
+          "text": "0,003"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour deux événements indépendants, p(A ∩ B) = p(A) × p(B) = 0,01 × 0,03 = 0,0003 ✓. La somme 0,04 n'est pas la probabilité de l'intersection.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une calculatrice peut présenter deux défauts indépendants a et b, de probabilités 0,01 et 0,03. Elle est défectueuse si elle présente au moins l'un des deux.\nQuelle est la probabilité qu'une calculatrice soit défectueuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,04"
+        },
+        {
+          "id": "b",
+          "text": "0,0397"
+        },
+        {
+          "id": "c",
+          "text": "0,0394"
+        },
+        {
+          "id": "d",
+          "text": "0,9603"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p(A ∪ B) = p(A) + p(B) − p(A ∩ B) = 0,01 + 0,03 − 0,0003 = 0,0397 ✓. On retrouve ce nombre par le contraire : 1 − 0,99 × 0,97. Additionner sans retrancher l'intersection compte deux fois les calculatrices qui ont les deux défauts.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une calculatrice peut présenter deux défauts indépendants a et b, de probabilités 0,01 et 0,03. Elle est défectueuse si elle présente au moins l'un des deux. Les calculatrices sont indépendantes les unes des autres et une commande en contient 20.\nQuelle est la probabilité, arrondie au millième, qu'exactement deux soient défectueuses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,299"
+        },
+        {
+          "id": "b",
+          "text": "0,368"
+        },
+        {
+          "id": "c",
+          "text": "0,001"
+        },
+        {
+          "id": "d",
+          "text": "0,144"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une calculatrice est défectueuse avec la probabilité 1 − 0,99 × 0,97 = 0,0397. Le nombre de calculatrices défectueuses suit la loi binomiale ℬ(20 ; 0,0397). p(X = 2) = C₂₀² × 0,0397² × 0,9603¹⁸ ≈ 0,144 ✓, avec C₂₀² = 190. Il faut compter les paires possibles et les 18 calculatrices sans défaut.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une calculatrice peut présenter deux défauts indépendants a et b, de probabilités 0,01 et 0,03. Elle est défectueuse si elle présente au moins l'un des deux. Les calculatrices sont indépendantes les unes des autres. Une librairie veut que la probabilité d'avoir au moins une calculatrice défectueuse dans sa commande reste inférieure à 0,5.\nCombien de calculatrices peut-elle commander au maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une calculatrice est sans défaut avec la probabilité 0,99 × 0,97 = 0,9603. On veut 1 − 0,9603ⁿ < 0,5, soit 0,9603ⁿ > 0,5, donc n < ln 0,5 / ln 0,9603 ≈ 17,1 (le sens change car ln 0,9603 < 0). Le maximum est 17 ✓. La division 0,5/0,04 donne un résultat faux, car les probabilités ne s'ajoutent pas ainsi.",
+      "difficulty": 3
+    }
+  ]
+}

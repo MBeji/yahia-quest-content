@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 2 ⭐⭐⭐ : matrice à paramètre, carré et inverse d'une matrice",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Soit la matrice M = (α −1 1 ; 2 −2 1 ; −2 1 −2), où α est un réel.\nPour quelle valeur de α la matrice M n'est-elle pas inversible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/3"
+        },
+        {
+          "id": "b",
+          "text": "3/4"
+        },
+        {
+          "id": "c",
+          "text": "−4/3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En développant suivant la première ligne : α × 3 − (−1) × (−2) + 1 × (−2) = 3α − 4. M n'est pas inversible lorsque ce déterminant est nul, soit α = 4/3 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la matrice M = (1 −1 1 ; 2 −2 1 ; −2 1 −2).\nQue vaut la matrice M² ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 1 1 ; 4 4 1 ; 4 1 4)"
+        },
+        {
+          "id": "b",
+          "text": "(−3 2 −2 ; −4 3 −2 ; 4 −2 3)"
+        },
+        {
+          "id": "c",
+          "text": "(−3 −4 4 ; 2 3 −2 ; −2 −2 3)"
+        },
+        {
+          "id": "d",
+          "text": "(2 −2 2 ; 4 −4 2 ; −4 2 −4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque coefficient de M² est le produit d'une ligne de M par une colonne de M. La ligne 1 donne (1 − 2 − 2 ; −1 + 2 + 1 ; 1 − 1 − 2) = (−3 2 −2), les deux autres (−4 3 −2) et (4 −2 3) ✓. Il ne faut ni élever chaque coefficient au carré ni le doubler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la matrice M = (1 −1 1 ; 2 −2 1 ; −2 1 −2).\nQuelle est la matrice M⁻¹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 −1 1 ; 2 0 1 ; −2 1 0)"
+        },
+        {
+          "id": "b",
+          "text": "(−3 1 −1 ; −2 0 −1 ; 2 −1 0)"
+        },
+        {
+          "id": "c",
+          "text": "(−3 −2 2 ; 1 0 −1 ; −1 −1 0)"
+        },
+        {
+          "id": "d",
+          "text": "(1 1 −1 ; −2 4 −1 ; 2 −1 4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le calcul de M² montre que M² + 2M = −I₃, soit M × (−M − 2I₃) = I₃, et les deux facteurs commutent. Donc M⁻¹ = −M − 2I₃ = (−3 1 −1 ; −2 0 −1 ; 2 −1 0) ✓. La première ligne de M par la première colonne de cette matrice donne −3 + 2 + 2 = 1.",
+      "difficulty": 3
+    }
+  ]
+}

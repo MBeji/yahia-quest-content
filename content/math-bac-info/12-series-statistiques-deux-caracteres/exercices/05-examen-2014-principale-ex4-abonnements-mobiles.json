@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 4 ⭐⭐⭐ : corrélation, droite de régression et prévisions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Une série (x, y) formée des rangs des années 2006 à 2013 et du nombre d'abonnements mobiles a pour coefficient de corrélation linéaire r ≈ 0,998.\nQuelle interprétation est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les abonnements augmentent de 0,998 milliard par an"
+        },
+        {
+          "id": "b",
+          "text": "La liaison linéaire est forte et croissante"
+        },
+        {
+          "id": "c",
+          "text": "Les huit points du nuage sont exactement alignés"
+        },
+        {
+          "id": "d",
+          "text": "Les abonnements augmentent de 99,8 % chaque année"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "r est proche de 1 et positif : |r| ≥ 0,75, la corrélation linéaire est forte et y croît avec x, ce qui justifie un ajustement affine ✓. Des points exactement alignés donneraient |r| = 1. Le nombre r n'est ni une pente ni un pourcentage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Abonnements au téléphone mobile dans le monde, en milliards, de 2006 à 2013.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nAbonnements yᵢ : 2,75 ; 3,37 ; 4,03 ; 4,65 ; 5,32 ; 5,96 ; 6,41 ; 6,84\nQuelle est l'équation de la droite de régression de y en x, les coefficients étant arrondis au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2,22x + 0,60"
+        },
+        {
+          "id": "b",
+          "text": "y = 1,66x − 3,67"
+        },
+        {
+          "id": "c",
+          "text": "y = 0,60x + 4,92"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,60x + 2,22"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x̄ = 4,5 et ȳ = 4,91625. La pente est cov(x ; y)/V(x) = 3,143125/5,25 ≈ 0,60 et l'ordonnée à l'origine est ȳ − a x̄ ≈ 2,22. La droite est y = 0,60x + 2,22 ✓. L'ordonnée à l'origine n'est pas la moyenne des yᵢ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Abonnements au téléphone mobile dans le monde, en milliards, de 2006 à 2013.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nAbonnements yᵢ : 2,75 ; 3,37 ; 4,03 ; 4,65 ; 5,32 ; 5,96 ; 6,41 ; 6,84\nAvec la droite de régression de y en x, quelle estimation, en milliards arrondis au dixième, obtient-on pour l'année 2014 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7,6"
+        },
+        {
+          "id": "b",
+          "text": "7,0"
+        },
+        {
+          "id": "c",
+          "text": "8,2"
+        },
+        {
+          "id": "d",
+          "text": "5,4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'année 2014 a pour rang 9. La droite de régression est environ y = 0,60x + 2,22, d'où y ≈ 0,60 × 9 + 2,22 = 7,62, soit 7,6 milliards ✓. Il faut prendre le rang qui suit 8 et ne pas oublier le terme constant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Abonnements au téléphone mobile dans le monde, en milliards, de 2006 à 2013.\nRangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\nAbonnements yᵢ : 2,75 ; 3,37 ; 4,03 ; 4,65 ; 5,32 ; 5,96 ; 6,41 ; 6,84\nOn suppose que la tendance de la droite de régression de y en x se maintient. En quelle année le nombre d'abonnements atteindrait-il 10 milliards pour la première fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 2017"
+        },
+        {
+          "id": "b",
+          "text": "En 2019"
+        },
+        {
+          "id": "c",
+          "text": "En 2018"
+        },
+        {
+          "id": "d",
+          "text": "En 2022"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La droite est environ y = 0,60x + 2,22. La condition 0,60x + 2,22 ≥ 10 donne x ≥ 12,97, donc le premier rang entier est 13. Le rang 1 correspondant à 2006, le rang 13 est l'année 2018 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 3 ⭐⭐⭐ : inverse par un produit, tangente, inflexion et système",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit les matrices A = (1 1 1 ; 3 2 1 ; −3 1 0) et B = (−1 1 −1 ; −3 3 2 ; 9 −4 −1).\nCalculez A × B. Quelle est la matrice B⁻¹, inverse de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A"
+        },
+        {
+          "id": "b",
+          "text": "5 × A"
+        },
+        {
+          "id": "c",
+          "text": "(1/5) × A"
+        },
+        {
+          "id": "d",
+          "text": "(1/5) × B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La première ligne de A × B est (−1 − 3 + 9 ; 1 + 3 − 4 ; −1 + 2 − 1) = (5 0 0), et l'on trouve A × B = 5 × I₃. Donc ((1/5) × A) × B = I₃ : B⁻¹ = (1/5) × A ✓. La matrice (1/5) × B est l'inverse de A, pas celle de B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = ax³ + bx² + cx, de courbe (C), où a, b et c sont des réels. La courbe (C) admet un point d'inflexion d'abscisse −1.\nQuelle égalité cette information impose-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3a + b = 0"
+        },
+        {
+          "id": "b",
+          "text": "3a − 2b + c = 0"
+        },
+        {
+          "id": "c",
+          "text": "−a + b − c = 0"
+        },
+        {
+          "id": "d",
+          "text": "3a + b = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au point d'inflexion, la dérivée seconde s'annule. Or f′(x) = 3ax² + 2bx + c et f″(x) = 6ax + 2b. Donc f″(−1) = −6a + 2b = 0, soit −3a + b = 0 ✓. Les autres égalités viennent de f′(−1), de f(−1) ou d'une erreur de signe sur l'abscisse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = ax³ + bx² + cx, de courbe (C), où a, b et c sont des réels. La tangente à (C) au point d'abscisse 1 a pour équation y = 4x − 4.\nQuelles égalités en résultent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a + b + c = 0 et 3a + 2b + c = 4"
+        },
+        {
+          "id": "b",
+          "text": "a + b + c = −4 et 3a + 2b + c = 4"
+        },
+        {
+          "id": "c",
+          "text": "a + b + c = 0 et 3a + 2b + c = −4"
+        },
+        {
+          "id": "d",
+          "text": "a + b + c = −4 et 3a + 2b + c = −4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le point de contact est sur la tangente : f(1) = 4 × 1 − 4 = 0, donc a + b + c = 0. Le coefficient directeur est f′(1) = 4, donc 3a + 2b + c = 4 ✓. Le nombre −4 est l'ordonnée à l'origine de la tangente, pas l'image de 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = ax³ + bx² + cx, de courbe (C), où a, b et c sont des réels. La tangente à (C) au point d'abscisse 1 a pour équation y = 4x − 4, et (C) admet un point d'inflexion d'abscisse −1.\nQuelle est l'expression de f(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4x³ + 12x² − 8x"
+        },
+        {
+          "id": "b",
+          "text": "(4/5)x³ + (12/5)x² − (16/5)x"
+        },
+        {
+          "id": "c",
+          "text": "−(4/5)x³ − (12/5)x² + (16/5)x"
+        },
+        {
+          "id": "d",
+          "text": "(12/5)x³ + (4/5)x² − (16/5)x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a a + b + c = 0, 3a + 2b + c = 4 et −3a + b = 0. La différence des deux premières donne 2a + b = 4. Avec b = 3a, il vient 5a = 4, puis a = 4/5, b = 12/5 et c = −16/5. Contrôle : f′(1) = 12/5 + 24/5 − 16/5 = 4 ✓.",
+      "difficulty": 3
+    }
+  ]
+}
