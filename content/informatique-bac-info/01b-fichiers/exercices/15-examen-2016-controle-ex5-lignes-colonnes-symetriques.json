@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 5 ⭐⭐⭐ : Lignes et colonnes symétriques",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "M est une matrice carrée d'ordre N remplie de lettres majuscules. Une ligne ou une colonne est symétrique si la concaténation de ses cases forme un palindrome.\nOn veut construire dans ch, initialisée à la chaîne vide, la chaîne de la colonne j. Quelle instruction placer dans la boucle « Pour i de 1 à N » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ch ← ch + M[j, i]"
+        },
+        {
+          "id": "b",
+          "text": "ch ← ch + M[i, i]"
+        },
+        {
+          "id": "c",
+          "text": "ch ← ch + M[i, j]"
+        },
+        {
+          "id": "d",
+          "text": "ch ← ch + M[j, j]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans M[i, j], le premier indice est la ligne et le second la colonne. Pour la colonne j, la ligne i varie et la colonne reste j ✓. M[j, i] donne la ligne j. M[i, i] donne la diagonale. M[j, j] répète une seule case.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M est une matrice carrée d'ordre N remplie de lettres majuscules. Une ligne ou une colonne est symétrique si la concaténation de ses cases forme un palindrome.\nLe fichier texte Symetrie.txt reçoit, dans l'ordre : les lignes symétriques de M séparées par « * », leur nombre, les colonnes symétriques séparées par « * », puis leur nombre.\nOn prend les lignes ABA, CDC et ABC d'une matrice d'ordre 3. Quel est le contenu du fichier, ligne par ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ABA*CDC ; 2 ; ACA*BDB ; 2"
+        },
+        {
+          "id": "b",
+          "text": "ABA*CDC ; 2 ; ABA*CDC ; 2"
+        },
+        {
+          "id": "c",
+          "text": "ACA*BDB ; 2 ; ABA*CDC ; 2"
+        },
+        {
+          "id": "d",
+          "text": "ABA*CDC ; 2 ; ACA*BDB*ACC ; 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les lignes symétriques sont ABA et CDC, pas ABC : 2. Les colonnes sont ACA, BDB et ACC ; seules ACA et BDB sont des palindromes : 2 ✓. Recopier les lignes à la place des colonnes, inverser les deux parties ou garder ACC donne un fichier faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "M est une matrice carrée d'ordre N remplie de lettres majuscules. Une ligne ou une colonne est symétrique si la concaténation de ses cases forme un palindrome.\nM vaut, ligne par ligne : GBEBG, NAROU, EIMLC, MALAM, OBEWG.\nPour chaque ligne i, on ajoute à ch, un par un, les caractères de la ligne i, puis on teste si ch est un palindrome et on la compte. Un élève place ch ← \"\" avant la boucle sur i, et non à l'intérieur. Combien de lignes compte-t-il ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "Sans remise à vide, ch s'allonge d'une ligne à l'autre. Au premier tour elle vaut GBEBG, un palindrome. Ensuite elle vaut GBEBGNAROU, puis davantage, et n'est plus jamais symétrique : 1 seule ligne est comptée ✓. Il faut remettre ch à vide au début de chaque ligne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "M est une matrice carrée d'ordre N remplie de lettres majuscules. Une ligne ou une colonne est symétrique si la concaténation de ses cases forme un palindrome.\nUne fonction teste une chaîne ch non vide. Elle part de j ← 1 et k ← long (ch), où long (ch) est la longueur de ch, puis exécute :\nTant que (j < k) ET (ch[j] = ch[k]) Faire j ← j + 1 ; k ← k − 1 Fin Tant que\nQuel résultat doit-elle retourner pour dire si ch est un palindrome ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "j > k"
+        },
+        {
+          "id": "b",
+          "text": "j ≥ k"
+        },
+        {
+          "id": "c",
+          "text": "ch[1] = ch[long (ch)]"
+        },
+        {
+          "id": "d",
+          "text": "j < k"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle s'arrête soit sur une différence, et alors j < k, soit parce que les indices se sont rejoints ou croisés : j ≥ k ✓. Avec j > k, un palindrome de longueur impaire comme BAIAB, où j = k, est refusé. Comparer les seules extrémités accepte AABA. j < k signale au contraire une différence.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "M est une matrice carrée d'ordre N remplie de lettres majuscules. Une ligne ou une colonne est symétrique si la concaténation de ses cases forme un palindrome.\nLe fichier texte Symetrie.txt reçoit, dans l'ordre : les lignes symétriques de M séparées par « * », leur nombre, les colonnes symétriques séparées par « * », puis leur nombre.\nLa chaîne L, vide au départ, rassemble les lignes symétriques. ch est une ligne qui vient d'être reconnue symétrique. Quel traitement donne exactement le format demandé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L ← L + ch + \"*\""
+        },
+        {
+          "id": "b",
+          "text": "L ← L + \"*\" + ch"
+        },
+        {
+          "id": "c",
+          "text": "nb ← nb + 1\nSi nb > 0 Alors L ← L + \"*\" Fin Si\nL ← L + ch"
+        },
+        {
+          "id": "d",
+          "text": "Si L ≠ \"\" Alors L ← L + \"*\" Fin Si\nL ← L + ch"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le séparateur se place seulement entre deux chaînes : on l'ajoute si L contient déjà une ligne ✓. L'ajouter après chaque ch laisse un « * » en fin ; avant chaque ch, un « * » au début. Le test nb > 0, fait après nb ← nb + 1, est toujours vrai.",
+      "difficulty": 3
+    }
+  ]
+}

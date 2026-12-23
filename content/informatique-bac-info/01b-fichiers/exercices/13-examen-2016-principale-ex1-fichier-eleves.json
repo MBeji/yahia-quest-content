@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2016 principale · Exercice 1 ⭐⭐ : Le fichier des élèves",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nOn veut ajouter trois élèves (nom, moyenne, date de naissance jour/mois/année) à F_El. Associer chaque élève au constat qui le concerne.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "\"Mohamed\", 17, \"12/11/2000\""
+        },
+        {
+          "id": "l2",
+          "text": "\"Kefi\", 14.5, \"15/02/2003\""
+        },
+        {
+          "id": "l3",
+          "text": "\"Ali\", 16, \"16/13/2009\""
+        },
+        {
+          "id": "r1",
+          "text": "Le mois sort de son intervalle"
+        },
+        {
+          "id": "r2",
+          "text": "L'année sort de son intervalle"
+        },
+        {
+          "id": "r3",
+          "text": "Aucune anomalie"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Chaque donnée doit respecter le type de son champ. Pour Mohamed, 2000 n'est pas dans 2003..2010. Pour Ali, 13 n'est pas dans 1..12. Pour Kefi, tout convient : 2003 est la borne basse, et elle est permise ✓. Une moyenne entière comme 17 est acceptée dans un champ réel.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nLes champs nom et moyenne de E contiennent déjà \"Tounsi\" et 14.5. Comment ranger dans E sa date de naissance, \"15/02/2004\" ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E.dat_nais ← \"15/02/2004\""
+        },
+        {
+          "id": "b",
+          "text": "E.dat_nais.jour ← 15 ; E.dat_nais.mois ← 2 ; E.dat_nais.annee ← 2004"
+        },
+        {
+          "id": "c",
+          "text": "E.jour ← 15 ; E.mois ← 2 ; E.annee ← 2004"
+        },
+        {
+          "id": "d",
+          "text": "E.dat_nais[jour] ← 15 ; E.dat_nais[mois] ← 2 ; E.dat_nais[annee] ← 2004"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "dat_nais est lui-même un enregistrement de type Date : on désigne chaque champ par E.dat_nais puis un point et le nom du champ, et on lui donne un entier ✓. Une chaîne ne convient pas à un enregistrement. Sauter dat_nais cherche des champs que Eleve n'a pas. Les crochets sont réservés aux tableaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert, non vide, et son pointeur est sur le premier enregistrement. Quelle suite affiche cet enregistrement sans modifier le fichier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecrire (F_El, E) ; afficher les champs de E"
+        },
+        {
+          "id": "b",
+          "text": "Pointer (F_El, 1) ; Lire (F_El, E) ; afficher les champs de E"
+        },
+        {
+          "id": "c",
+          "text": "Lire (F_El, E) ; afficher les champs de E"
+        },
+        {
+          "id": "d",
+          "text": "Lire (F_El, E.nom) ; afficher les champs de E"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Lire copie dans E tout l'enregistrement pointé, puis on affiche ses champs ✓. Ecrire (F_El, E) écrit dans le fichier et écrase le premier enregistrement. Pointer (F_El, 1) désigne le deuxième, car les numéros partent de 0. Lire (F_El, E.nom) est refusé : F_El contient des élèves, pas des chaînes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert et son pointeur est sur le premier enregistrement. E contient déjà l'élève \"Tounsi\". Quelle suite l'ajoute à la fin, en gardant tous les élèves ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pointer (F_El, Taille_fichier (F_El) − 1) ; Ecrire (F_El, E)"
+        },
+        {
+          "id": "b",
+          "text": "Recréer (F_El) ; Ecrire (F_El, E)"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter (F_El) ; Ecrire (F_El, E)"
+        },
+        {
+          "id": "d",
+          "text": "Pointer (F_El, Taille_fichier (F_El)) ; Ecrire (F_El, E)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les numéros vont de 0 à Taille_fichier − 1. Pointer à Taille_fichier place le pointeur juste après le dernier élève, et Ecrire agrandit le fichier ✓. Avec « − 1 », le dernier élève est écrasé. Recréer vide le fichier. Ajouter ne s'applique qu'à un fichier texte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert et contient cinq élèves. Pour ajouter un point à la moyenne du deuxième, on écrit :\nPointer (F_El, 1) ; Lire (F_El, E)\nE.moyenne ← E.moyenne + 1\n…\nEcrire (F_El, E)\nQuelle instruction remplace les points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pointer (F_El, Position_fichier (F_El))"
+        },
+        {
+          "id": "b",
+          "text": "Pointer (F_El, Position_fichier (F_El) − 1)"
+        },
+        {
+          "id": "c",
+          "text": "Pointer (F_El, Position_fichier (F_El) + 1)"
+        },
+        {
+          "id": "d",
+          "text": "Pointer (F_El, 2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après Lire, le pointeur est passé au numéro suivant : Position_fichier vaut 2. Il faut revenir d'un cran, au numéro 1, avant d'écrire ✓. Sans retour, ou avec Pointer (F_El, 2), le troisième élève est écrasé. Avec « + 1 », c'est le quatrième.",
+      "difficulty": 2
+    }
+  ]
+}
