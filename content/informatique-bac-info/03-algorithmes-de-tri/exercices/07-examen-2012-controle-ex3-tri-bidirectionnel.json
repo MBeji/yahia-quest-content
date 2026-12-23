@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2012 contrôle · Exercice 3 ⭐⭐⭐ : Trier par les deux bouts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La procédure TRI trie T par sélection :\nPour i de 1 à N−1 Faire\n  pmin ← i\n  Pour j de i+1 à N Faire\n    Si T[j] < T[pmin] Alors pmin ← j FinSi\n  FinPour\n  échanger T[i] et T[pmin]\nFinPour\nPour N = 12, combien de fois le test T[j] < T[pmin] est-il évalué en tout ?",
+      "answerKey": {
+        "value": 66
+      },
+      "explanation": "Au passage i, j va de i + 1 à 12, soit 12 − i tests. La somme est 11 + 10 + … + 1 = 66 ✓. Ce nombre ne dépend pas des valeurs de T. L'erreur typique est de calculer 11 × 11 ou 11 × 12, comme si la boucle interne repartait de 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nDans la boucle interne, pmin suit le plus petit élément avec : Si T[j] < T[pmin] Alors pmin ← j FinSi.\npmax vaut i au début du passage. Quelle instruction lui fait suivre le plus grand élément ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si T[j] > pmax Alors pmax ← j FinSi"
+        },
+        {
+          "id": "b",
+          "text": "Si T[j] > T[pmax] Alors pmax ← j FinSi"
+        },
+        {
+          "id": "c",
+          "text": "Si T[j] ≥ T[pmin] Alors pmax ← j FinSi"
+        },
+        {
+          "id": "d",
+          "text": "Si T[j] > T[pmin] Alors pmax ← j FinSi"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "pmax est une position : on compare la valeur T[j] à la valeur T[pmax] du meilleur candidat, puis on retient la position j ✓. Comparer à T[pmin] retient le dernier élément plus grand que le minimum, pas le plus grand. Comparer T[j] à pmax compare une valeur à un numéro de case.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nOn part de T = [14 ; 27 ; 3 ; 40 ; 8 ; 19 ; 11]. Que contient T après les deux premiers passages ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3 ; 27 ; 14 ; 11 ; 8 ; 19 ; 40]"
+        },
+        {
+          "id": "b",
+          "text": "[3 ; 8 ; 11 ; 14 ; 27 ; 19 ; 40]"
+        },
+        {
+          "id": "c",
+          "text": "[3 ; 8 ; 14 ; 40 ; 27 ; 19 ; 11]"
+        },
+        {
+          "id": "d",
+          "text": "[3 ; 8 ; 14 ; 11 ; 19 ; 27 ; 40]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Passage 1 : 3 va en case 1, puis 40 en case 7 : [3 ; 27 ; 14 ; 11 ; 8 ; 19 ; 40]. Passage 2, sur les éléments restants : 8 va en case 2, puis 27 en case 6 : [3 ; 8 ; 14 ; 11 ; 19 ; 27 ; 40] ✓. Les autres tableaux correspondent à un seul passage, à deux passages d'une sélection simple ou à quatre passages d'une sélection simple.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nAu début du passage i, les i − 1 plus petits et les i − 1 plus grands éléments des N sont déjà à leur place aux deux bouts. pmin et pmax valent i. Quelles valeurs doit prendre j ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de i + 1 à N − i + 1"
+        },
+        {
+          "id": "b",
+          "text": "de i + 1 à N"
+        },
+        {
+          "id": "c",
+          "text": "de i + 1 à N − i"
+        },
+        {
+          "id": "d",
+          "text": "de i + 2 à N − i + 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La zone non placée va de la case i à la case N − i + 1 : il y a i − 1 éléments placés avant elle et i − 1 après. La case i est déjà prise comme candidat, donc j va de i + 1 à N − i + 1 ✓. Aller jusqu'à N reprend les grands déjà placés. S'arrêter à N − i oublie la dernière case de la zone. Commencer à i + 2 saute un élément.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nPar quelle borne la plus petite faut-il faire finir la boucle externe « Pour i de 1 à … » pour que T soit toujours trié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N − 1"
+        },
+        {
+          "id": "b",
+          "text": "N"
+        },
+        {
+          "id": "c",
+          "text": "N div 2"
+        },
+        {
+          "id": "d",
+          "text": "(N div 2) − 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque passage place deux éléments : N div 2 passages en placent N si N est pair, et N − 1 si N est impair. Dans ce second cas, l'élément du milieu est déjà à sa place ✓. Avec (N div 2) − 1, deux ou trois éléments ne sont pas placés. Aller jusqu'à N − 1 ou N n'est pas seulement inutile : après le milieu, les échanges redéplacent des éléments déjà placés.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un passage i d'un tri bidirectionnel a trouvé pmin (plus petit) et pmax (plus grand) dans la zone non placée. Il exécute ensuite, avec k la dernière case de cette zone :\n  échanger T[i] et T[pmin]\n  (instruction à ajouter)\n  échanger T[k] et T[pmax]\nQuelle instruction faut-il ajouter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si pmin = k Alors pmin ← pmax FinSi"
+        },
+        {
+          "id": "b",
+          "text": "Si pmax = pmin Alors pmax ← i FinSi"
+        },
+        {
+          "id": "c",
+          "text": "Si pmax = i Alors pmax ← k FinSi"
+        },
+        {
+          "id": "d",
+          "text": "Si pmax = i Alors pmax ← pmin FinSi"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si le plus grand était en case i, le premier échange l'a envoyé en case pmin : il faut donc mettre pmax à jour avec pmin ✓. Exemple : [7 ; 5] donne pmin = 2 et pmax = 1 ; sans correction, les deux échanges s'annulent et le tableau reste [7 ; 5]. Modifier pmin après le premier échange ne sert à rien. Mettre k dans pmax supprime le second échange.",
+      "difficulty": 3
+    }
+  ]
+}

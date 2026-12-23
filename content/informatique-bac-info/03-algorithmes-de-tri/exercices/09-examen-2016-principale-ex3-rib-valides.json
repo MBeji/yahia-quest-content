@@ -1,0 +1,153 @@
+{
+  "title": "🏛️ Bac 2016 principale · Exercice 3 ⭐⭐⭐ : Valider puis trier des RIB",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nN est le nombre formé des 18 premiers chiffres. La clé vaut 97 − (reste de N × 100 par 97).\nPour N = 104070240067532481, le reste de N × 100 par 97 vaut 77. Quelle est la clé RIB ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "La clé vaut 97 − 77 = 20 ✓. Le RIB qui porte ces 18 chiffres suivis de 20 est donc valide. L'erreur typique est de donner le reste lui-même, ou de soustraire de 100 parce que N a été multiplié par 100.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nN est le nombre formé des 18 premiers chiffres. La clé vaut 97 − (reste de N × 100 par 97).\nMod97 (CH) rend le reste par 97 du grand nombre écrit dans la chaîne CH. Sous_chaîne (ch, p, n) rend les n caractères de ch à partir de la position p.\nQuelle chaîne CH faut-il passer à Mod97 pour le RIB contenu dans rib ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sous_chaîne (rib, 1, 18)"
+        },
+        {
+          "id": "b",
+          "text": "Sous_chaîne (rib, 1, 18) + \"00\""
+        },
+        {
+          "id": "c",
+          "text": "Sous_chaîne (rib, 1, 20)"
+        },
+        {
+          "id": "d",
+          "text": "Sous_chaîne (rib, 1, 18) + \"100\""
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les 18 premiers caractères forment N, et multiplier par 100 revient à écrire deux zéros à droite ✓. Sans les zéros, on calcule le reste de N. Les 20 caractères gardent la clé écrite à la place des zéros. Ajouter « 100 » concatène trois chiffres : ce n'est pas une multiplication par 100.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Le module TRIB lit RIB.txt (un RIB par ligne), garde les RIB valides dans le fichier texte RIB_valide.txt, puis trie ce fichier à l'aide d'un tableau T. Un fichier texte ne se trie pas sur place. Ordonner les étapes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recréer RIB_valide.txt et y écrire les lignes de T"
+        },
+        {
+          "id": "b",
+          "text": "Ouvrir RIB_valide.txt et charger ses lignes dans T"
+        },
+        {
+          "id": "c",
+          "text": "Écrire chaque RIB valide de RIB.txt dans RIB_valide.txt"
+        },
+        {
+          "id": "d",
+          "text": "Trier T selon le code de la banque"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "On remplit d'abord RIB_valide.txt avec les RIB valides. On le rouvre en lecture pour charger ses lignes dans T. On trie T en mémoire. Enfin on recrée le fichier, ce qui le vide, et on y recopie les lignes triées ✓. Recréer avant d'avoir chargé les lignes les ferait perdre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On trie ces quatre RIB par un tri par insertion qui compare seulement les codes de banque et ne décale que les codes strictement supérieurs.\nA = 10 407 0240067532481 20\nB = 08 900 1111111111111 11\nC = 10 102 2222222222222 33\nD = 05 700 3333333333333 44\nLes espaces ne servent qu'à la lecture. Quel est l'ordre obtenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C, A, D, B"
+        },
+        {
+          "id": "b",
+          "text": "D, B, C, A"
+        },
+        {
+          "id": "c",
+          "text": "A, C, B, D"
+        },
+        {
+          "id": "d",
+          "text": "D, B, A, C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les codes de banque sont A : 10, B : 08, C : 10, D : 05. L'ordre croissant est D, B, puis les deux RIB de la banque 10. Comme on ne décale que les codes strictement supérieurs, A reste devant C : D, B, A, C ✓. Placer C avant A revient à départager par l'agence, que ce tri ne lit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nOn a calculé r = reste de N × 100 par 97. La chaîne CR contient les 2 derniers caractères. Valeur (ch) rend le nombre écrit dans ch ; Convch (x, ch) écrit le nombre x dans ch, sans zéro inutile à gauche.\nQuel test reconnaît tous les RIB valides, et eux seuls ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valeur (CR) = r"
+        },
+        {
+          "id": "b",
+          "text": "Valeur (CR) = 100 − r"
+        },
+        {
+          "id": "c",
+          "text": "Valeur (CR) = 97 − r"
+        },
+        {
+          "id": "d",
+          "text": "Convch (97 − r, ch), puis ch = CR"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On compare deux nombres : la clé écrite, Valeur (CR), et la clé calculée, 97 − r ✓. La comparaison de chaînes après Convch échoue quand la clé est inférieure à 10 : Convch donne « 5 » alors que CR contient « 05 ». Comparer à r compare la clé au reste. 100 − r confond le facteur 100 avec le diviseur 97.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nDans un tri par insertion d'un tableau T de RIB, on décale T[j] tant qu'un test entre T[j] et Tmp est vrai. Sous_chaîne (ch, p, n) rend les n caractères de ch à partir de la position p ; Valeur (ch) rend le nombre écrit dans ch.\nCocher les tests qui rangent toujours les RIB selon l'ordre croissant du code de la banque.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sous_chaîne (T[j], 1, 2) > Sous_chaîne (Tmp, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "Sous_chaîne (T[j], 3, 3) > Sous_chaîne (Tmp, 3, 3)"
+        },
+        {
+          "id": "c",
+          "text": "T[j] > Tmp"
+        },
+        {
+          "id": "d",
+          "text": "Valeur (Sous_chaîne (T[j], 19, 2)) > Valeur (Sous_chaîne (Tmp, 19, 2))"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le code de la banque occupe les positions 1 et 2, et il a toujours 2 chiffres : l'ordre des chaînes est alors celui des nombres ✓. Comparer les lignes entières convient aussi, car les chaînes se comparent caractère par caractère de gauche à droite : la banque est lue en premier ✓. La position 3 donne le code de l'agence, la position 19 la clé.",
+      "difficulty": 3
+    }
+  ]
+}

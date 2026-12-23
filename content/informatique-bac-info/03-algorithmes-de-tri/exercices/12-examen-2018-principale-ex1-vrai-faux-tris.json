@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2018 principale · Exercice 1 ⭐⭐ : Vrai ou faux sur les tris",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Le tri par insertion est un cas particulier d'un autre tri. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tri par sélection"
+        },
+        {
+          "id": "b",
+          "text": "Le tri à bulles"
+        },
+        {
+          "id": "c",
+          "text": "Le tri Shell"
+        },
+        {
+          "id": "d",
+          "text": "Le tri par fusion"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le tri Shell trie par insertion des éléments distants d'un pas p, puis réduit ce pas. Avec le seul pas p = 1, on obtient exactement le tri par insertion ✓. La sélection cherche un minimum, les bulles permutent des voisins, et la fusion réunit deux tableaux triés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le pas P du tri Shell est déterminé par une suite. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P0 = 0 et Pn = 3 + Pn−1"
+        },
+        {
+          "id": "b",
+          "text": "P0 = 1 et Pn = 2 × Pn−1"
+        },
+        {
+          "id": "c",
+          "text": "P0 = 1 et Pn = 3 × Pn−1 − 1"
+        },
+        {
+          "id": "d",
+          "text": "P0 = 1 et Pn = 3 × Pn−1 + 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On multiplie le terme précédent par 3, puis on ajoute 1 : 1, 4, 13, 40, 121 ✓. Ajouter 3 donne 0, 3, 6, 9. Doubler donne 1, 2, 4, 8. Retrancher 1 au lieu de l'ajouter donne 1, 2, 5, 14.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans quels tris utilise-t-on l'opération de décalage, qui recopie des éléments plus loin pour libérer une case avant d'y ranger une valeur sauvegardée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le tri à bulles"
+        },
+        {
+          "id": "b",
+          "text": "Le tri par insertion"
+        },
+        {
+          "id": "c",
+          "text": "Le tri par sélection"
+        },
+        {
+          "id": "d",
+          "text": "Le tri Shell"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le tri par insertion et le tri Shell sauvegardent une valeur, recopient des éléments plus grands vers la droite, puis la rangent ✓. Le tri à bulles permute deux voisins. Le tri par sélection fait un échange entre la case i et la case du minimum. Un échange n'est pas un décalage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le tri Shell trie par insertion les sous-vecteurs formés des éléments distants de p cases. Un tableau a 11 cases, numérotées de 1 à 11, et p = 4. Quelles cases forment le sous-vecteur qui contient la case 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les cases 2, 6 et 10"
+        },
+        {
+          "id": "b",
+          "text": "Les cases 2, 4, 6, 8 et 10"
+        },
+        {
+          "id": "c",
+          "text": "Les cases 2, 5, 8 et 11"
+        },
+        {
+          "id": "d",
+          "text": "Les cases 2, 3, 4 et 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On part de la case 2 et on avance de 4 en 4 : 2, 6, 10. La case suivante, 14, dépasse 11 ✓. Quatre cases consécutives confondent le pas avec la taille d'un bloc. Avancer de 2 ou de 3 ne respecte pas le pas demandé.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Verif (T, N) doit dire si les N entiers de T sont triés en ordre croissant.\nProposition 1 : Si N = 1 Alors Vrai, sinon si T[N] < T[N−1] Alors Faux, sinon Verif (T, N−1).\nProposition 2 : Si N = 1 Alors Vrai, sinon (T[N] ≥ T[N−1]) ET Verif (T, N−1).\nProposition 3 : Si N = 1 Alors Faux, sinon si T[N] < T[N−1] Alors Vrai, sinon Verif (T, N−1).\nQuelles propositions sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La proposition 1"
+        },
+        {
+          "id": "b",
+          "text": "La proposition 2"
+        },
+        {
+          "id": "c",
+          "text": "La proposition 3"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La proposition 1 s'arrête à la première paire en désordre et rend Vrai si elle atteint N = 1 ✓. La proposition 2 dit la même chose en une expression : la dernière paire est rangée et le reste l'est aussi ✓. La proposition 3 rend Vrai dès qu'une paire est en désordre et Faux sur un tableau trié : pour [1 ; 2 ; 3], elle répond Faux.",
+      "difficulty": 2
+    }
+  ]
+}
