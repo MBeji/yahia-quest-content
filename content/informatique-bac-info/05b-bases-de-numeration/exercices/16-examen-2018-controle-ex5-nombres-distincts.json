@@ -1,0 +1,116 @@
+{
+  "title": "🏛️ Bac 2018 contrôle · Exercice 5 ⭐⭐⭐ : Les nombres à chiffres distincts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents.\nLesquelles de ces écritures sont des nombres distincts de la base 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "504"
+        },
+        {
+          "id": "b",
+          "text": "313"
+        },
+        {
+          "id": "c",
+          "text": "260"
+        },
+        {
+          "id": "d",
+          "text": "1025"
+        },
+        {
+          "id": "e",
+          "text": "44"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "504 et 1025 n'emploient que des chiffres de 0 à 5, tous différents ✓. 313 répète le 3 et 44 répète le 4. 260 utilise le chiffre 6, qui n'existe pas en base 6. L'erreur typique est de tester la répétition sans vérifier que chaque chiffre appartient à la base.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents. Une procédure convertit chaque entier K en base 5, dans la chaîne R, puis écrit R s'il est distinct.\nPour quelles valeurs de K la chaîne R est-elle écrite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "38"
+        },
+        {
+          "id": "d",
+          "text": "57"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "En base 5 : 13 donne 23, 31 donne 111, 38 donne 123 et 57 donne 212. Seules les chaînes 23 et 123 ont des chiffres tous différents ✓ : elles viennent des valeurs 13 et 38 de K. L'erreur typique est de tester les chiffres de K écrit en base 10, et non ceux de R.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents. La fonction Max(B) rend, en base 10, le plus grand nombre distinct de la base B.\nQuelle valeur rend Max(4) ?",
+      "answerKey": {
+        "value": 228
+      },
+      "explanation": "Le plus grand nombre distinct de la base 4 emploie les quatre chiffres, du plus grand au plus petit : 3210. Sa valeur est 3 × 64 + 2 × 16 + 1 × 4 + 0 = 228 ✓. L'erreur typique est de prendre 3333, soit 255, qui répète un chiffre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents. En base 2, il y en a trois : 0, 1 et 10.\nCombien y a-t-il de nombres distincts en base 3 ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "À un chiffre : 0, 1, 2, soit 3. À deux chiffres : 10, 12, 20, 21, soit 4. À trois chiffres : 102, 120, 201, 210, soit 4. Au total 3 + 4 + 4 = 11 ✓. Au-delà de trois chiffres, l'un des trois chiffres se répète. L'erreur typique est de compter 012 ou 021, qui commencent par un 0 inutile.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents. La chaîne R, non vide, contient l'écriture d'un nombre. On veut que Distinct soit vrai exactement quand ses caractères sont tous différents.\nQuel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) − 1 Faire\n  Si R[i] = R[i + 1] Alors Distinct ← Faux FinSi\nFin Pour"
+        },
+        {
+          "id": "b",
+          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) Faire\n  Pour j de 1 à Long(R) Faire\n    Si R[i] = R[j] Alors Distinct ← Faux FinSi\n  Fin Pour\nFin Pour"
+        },
+        {
+          "id": "c",
+          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) − 1 Faire\n  Pour j de i + 1 à Long(R) Faire\n    Si R[i] = R[j] Alors Distinct ← Faux Sinon Distinct ← Vrai FinSi\n  Fin Pour\nFin Pour"
+        },
+        {
+          "id": "d",
+          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) − 1 Faire\n  Pour j de i + 1 à Long(R) Faire\n    Si R[i] = R[j] Alors Distinct ← Faux FinSi\n  Fin Pour\nFin Pour"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque paire de positions i < j doit être comparée, et un seul doublon suffit pour rendre Faux définitivement ✓. Comparer seulement les voisins accepte 121. Faire partir j de 1 compare chaque caractère à lui-même : le résultat est toujours Faux. Affecter Distinct à chaque comparaison ne garde que la dernière : 112 est alors accepté.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 2 ⭐⭐ : degrés, parcours eulériens, matrice associée et puissance d'ordre 3",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "On considère le graphe Γ ci-dessous, de sommets A, B, C, D, E, F et G. Que peut-on affirmer sur les parcours eulériens de Γ ?\n<svg viewBox=\"0 0 400 300\"><title>Graphe non orienté de sommets A, B, C, D, E, F, G à treize arêtes</title><line x1=\"50\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"100\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"152\" x2=\"50\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"152\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"265\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"265\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"152\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"152\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"40\" x2=\"370\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"370\" y1=\"150\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"290\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"290\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text><circle cx=\"370\" cy=\"150\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"370\" y=\"154.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"290\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"290\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"50\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"152\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"156.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"100\" cy=\"152\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"156.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une chaîne eulérienne joint B à C, sans cycle eulérien"
+        },
+        {
+          "id": "b",
+          "text": "Une chaîne eulérienne joint A à D, sans cycle eulérien"
+        },
+        {
+          "id": "c",
+          "text": "Une chaîne eulérienne joint B à C, avec un cycle eulérien"
+        },
+        {
+          "id": "d",
+          "text": "Une chaîne eulérienne joint A à D, avec un cycle eulérien"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les degrés de A, B, C, D, E, F et G sont 3, 4, 4, 5, 2, 4 et 4. Le graphe est connexe avec exactement deux sommets de degré impair, A et D : il admet une chaîne eulérienne d'extrémités A et D, et aucun cycle eulérien.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère le graphe Γ ci-dessous, de sommets A, B, C, D, E, F et G. Combien de coefficients égaux à 1 la matrice M associée à Γ contient-elle ?\n<svg viewBox=\"0 0 400 300\"><title>Graphe non orienté de sommets A, B, C, D, E, F, G à treize arêtes</title><line x1=\"50\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"100\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"152\" x2=\"50\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"152\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"265\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"265\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"152\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"152\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"40\" x2=\"370\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"370\" y1=\"150\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"290\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"290\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text><circle cx=\"370\" cy=\"150\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"370\" y=\"154.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"290\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"290\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"50\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"152\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"156.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"100\" cy=\"152\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"156.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "49"
+        },
+        {
+          "id": "d",
+          "text": "26"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La matrice est carrée d'ordre 7. Chaque arête entre deux sommets y place un 1 dans chaque sens : le nombre de 1 est la somme des degrés, soit le double des 13 arêtes, donc 26. Les autres coefficients sont nuls. Dans l'ordre alphabétique, M = (0 1 1 1 0 0 0 ; 1 0 1 1 0 0 1 ; 1 1 0 1 0 1 0 ; 1 1 1 0 0 1 1 ; 0 0 0 0 0 1 1 ; 0 0 1 1 1 0 1 ; 0 1 0 1 1 1 0).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère le graphe Γ ci-dessous, de sommets A, B, C, D, E, F et G. L'une des matrices suivantes est M³, où M est la matrice associée à Γ (ordre alphabétique) : P = (6 9 9 11 4 6 6 ; 9 8 12 12 4 7 11 ; 9 12 8 12 4 11 7 ; 11 12 12 12 4 12 12 ; 4 4 4 4 2 6 6 ; 6 7 11 12 6 6 10 ; 6 11 7 12 6 10 6) et Q = (2 9 9 11 4 6 6 ; 9 8 12 12 4 7 11 ; 9 12 8 12 4 11 7 ; 11 12 12 12 4 12 12 ; 4 4 4 4 2 6 6 ; 6 7 11 12 6 6 10 ; 6 11 7 12 6 10 6). Laquelle convient, et pourquoi ?\n<svg viewBox=\"0 0 400 300\"><title>Graphe non orienté de sommets A, B, C, D, E, F, G à treize arêtes</title><line x1=\"50\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"100\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"40\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"152\" x2=\"50\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"152\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"265\" x2=\"180\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"265\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"152\" x2=\"290\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"152\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"290\" y1=\"40\" x2=\"370\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"370\" y1=\"150\" x2=\"290\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"50\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"290\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"290\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text><circle cx=\"370\" cy=\"150\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"370\" y=\"154.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"290\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"290\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"50\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"152\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"156.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"100\" cy=\"152\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"100\" y=\"156.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "P, car six chaînes de longueur 3 vont de A à A"
+        },
+        {
+          "id": "b",
+          "text": "Q, car deux chaînes de longueur 3 vont de A à A"
+        },
+        {
+          "id": "c",
+          "text": "P, car sa diagonale n'a que des multiples de 6"
+        },
+        {
+          "id": "d",
+          "text": "Q, car le degré de A diminué de 1 est égal à 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "P et Q ne diffèrent que par le coefficient de la ligne A et de la colonne A, qui compte les chaînes de longueur 3 de A à A. A appartient aux triangles ABC, ACD et ABD, et chacun se parcourt dans les deux sens : il y a 6 chaînes, donc M³ = P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe d'un réseau a pour sommets A, B, C, D, E, F et G, pris dans cet ordre. Si M est sa matrice associée, la ligne de F dans M³ est (6 7 11 12 6 6 10). Combien de chaînes de longueur 3 joignent F à G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le nombre de chaînes de longueur 3 de F à G est le coefficient de la ligne F et de la colonne G. G est le septième sommet : on lit le septième nombre de la ligne, soit 10.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 4 ⭐⭐⭐ : graphe de boutiques, parcours eulérien, coloration, matrice d'un graphe orienté et puissances",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "Chaque sommet du graphe G ci-dessous est une boutique qui vend une seule marque de téléphone, chaque arête une rue entre deux boutiques. Deux boutiques d'une même rue ne vendent pas la même marque. Quels sont l'ordre de G et les degrés de A, B, C, D et E, dans cet ordre ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe non orienté des boutiques : sommets A, B, C, D, E et sept rues</title><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"140\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"245\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"310\" y1=\"55\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre 7 ; degrés 4, 2, 3, 3, 2"
+        },
+        {
+          "id": "b",
+          "text": "Ordre 5 ; degrés 4, 3, 2, 3, 2"
+        },
+        {
+          "id": "c",
+          "text": "Ordre 7 ; degrés 4, 3, 2, 3, 2"
+        },
+        {
+          "id": "d",
+          "text": "Ordre 5 ; degrés 4, 2, 3, 3, 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'ordre est le nombre de sommets, 5 ; 7 est le nombre de rues. Les degrés sont 4, 2, 3, 3, 2 : les voisins de A sont B, C, D, E ; ceux de B sont A, C ; de C : A, B, D ; de D : A, C, E ; de E : A, D.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chaque sommet du graphe G ci-dessous est une boutique qui vend une seule marque de téléphone, chaque arête une rue entre deux boutiques. Deux boutiques d'une même rue ne vendent pas la même marque. Un piéton peut-il visiter toutes les boutiques en passant par chaque rue une fois et une seule ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe non orienté des boutiques : sommets A, B, C, D, E et sept rues</title><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"140\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"245\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"310\" y1=\"55\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, en partant de A et en revenant en A à la fin"
+        },
+        {
+          "id": "b",
+          "text": "Oui, en partant de C pour finir en D, ou l'inverse"
+        },
+        {
+          "id": "c",
+          "text": "Non, car deux des cinq boutiques sont de degré impair"
+        },
+        {
+          "id": "d",
+          "text": "Oui, en partant de B pour finir en E, ou l'inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le graphe est connexe et seuls C et D sont de degré impair : il admet une chaîne eulérienne d'extrémités C et D, et aucun cycle eulérien. Par exemple C-B-A-E-D-A-C-D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque sommet du graphe G ci-dessous est une boutique qui vend une seule marque de téléphone, chaque arête une rue entre deux boutiques. Deux boutiques d'une même rue ne vendent pas la même marque. On note n le nombre minimal de marques présentes. Quel argument justifie l'encadrement 3 ≤ n ≤ 5 ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe non orienté des boutiques : sommets A, B, C, D, E et sept rues</title><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"140\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"245\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"310\" y1=\"55\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, D, E sont deux à deux voisines, et G est d'ordre 5"
+        },
+        {
+          "id": "b",
+          "text": "A, D, E sont deux à deux voisines, et le plus petit degré est 2"
+        },
+        {
+          "id": "c",
+          "text": "A a quatre voisines, et G est d'ordre 5"
+        },
+        {
+          "id": "d",
+          "text": "A a quatre voisines, et le plus petit degré est 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Trois boutiques deux à deux voisines forment un sous-graphe complet : il faut au moins 3 marques. Donner une marque différente à chacune des 5 boutiques est toujours possible : n ≤ 5. Un degré élevé n'impose pas un nombre minimal de marques, et le plus petit degré ne le limite pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chaque sommet du graphe G ci-dessous est une boutique qui vend une seule marque de téléphone, chaque arête une rue entre deux boutiques. Deux boutiques d'une même rue ne vendent pas la même marque. Quelle répartition des marques en utilise le moins possible (les accolades réunissent les boutiques de même marque) ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe non orienté des boutiques : sommets A, B, C, D, E et sept rues</title><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"40\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"140\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"40\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"160\" y1=\"245\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"310\" y1=\"55\" x2=\"310\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 marques : {A}, {B ; E} et {C ; D}"
+        },
+        {
+          "id": "b",
+          "text": "4 marques : {A}, {B ; D}, {C} et {E}"
+        },
+        {
+          "id": "c",
+          "text": "3 marques : {A}, {B ; D} et {C ; E}"
+        },
+        {
+          "id": "d",
+          "text": "2 marques : {A} et {B ; C ; D ; E}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "A, D et E étant deux à deux voisines, il faut au moins 3 marques. La répartition {A}, {B ; D}, {C ; E} ne place aucune rue entre deux boutiques de même marque : n = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté G′ ci-dessous modélise le sens de circulation des rues entre cinq boutiques. Quelle est sa matrice associée, les sommets étant pris dans l'ordre alphabétique ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe orienté G′ des sens de circulation : sommets A, B, C, D, E et dix arcs</title><path d=\"M 172.3 44.3 Q 233.2 65.4 297.1 56.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"297.1,56.7 288.7,61.9 287.7,54\" fill=\"#0f172a\"/><path d=\"M 297.7 50.7 Q 236.8 29.6 172.9 38.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"172.9,38.3 181.3,33.1 182.3,41\" fill=\"#0f172a\"/><path d=\"M 51.6 134.1 Q 111.5 103.8 152.1 50.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"152.1,50.4 149.9,59.9 143.5,55.1\" fill=\"#0f172a\"/><path d=\"M 148.4 45.9 Q 88.5 76.2 47.9 129.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"47.9,129.6 50.1,120.1 56.5,124.9\" fill=\"#0f172a\"/><line x1=\"49.8\" y1=\"148.6\" x2=\"150.2\" y2=\"236.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"150.2,236.4 140.8,233.5 146.1,227.5\" fill=\"#0f172a\"/><line x1=\"160\" y1=\"53\" x2=\"160\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"160,232 156,223 164,223\" fill=\"#0f172a\"/><line x1=\"172.9\" y1=\"243.3\" x2=\"297.1\" y2=\"226.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"297.1,226.7 288.7,231.9 287.7,223.9\" fill=\"#0f172a\"/><line x1=\"301.8\" y1=\"214.9\" x2=\"168.2\" y2=\"50.1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"168.2,50.1 177,54.6 170.7,59.6\" fill=\"#0f172a\"/><path d=\"M 307.3 67.7 Q 292 140 307.3 212.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"307.3,212.3 301.5,204.3 309.4,202.6\" fill=\"#0f172a\"/><path d=\"M 312.7 212.3 Q 328 140 312.7 67.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"312.7,67.7 318.5,75.7 310.6,77.4\" fill=\"#0f172a\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0 1 1 0 1 ; 1 0 1 0 0 ; 0 1 0 1 0 ; 1 0 0 0 1 ; 1 0 0 0 0)"
+        },
+        {
+          "id": "b",
+          "text": "(0 1 1 1 1 ; 1 0 1 0 0 ; 1 1 0 1 0 ; 1 0 1 0 1 ; 1 0 0 1 0)"
+        },
+        {
+          "id": "c",
+          "text": "(0 1 0 1 1 ; 1 0 1 0 0 ; 1 0 0 0 0 ; 0 0 1 0 0 ; 1 0 0 1 0)"
+        },
+        {
+          "id": "d",
+          "text": "(0 1 0 1 1 ; 1 0 1 0 0 ; 1 1 0 0 0 ; 0 0 1 0 0 ; 1 0 0 1 0)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne désigne l'origine : de A partent des arcs vers B, D et E ; de B vers A et C ; de C vers A et B ; de D vers C ; de E vers A et D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté G′ ci-dessous modélise le sens de circulation des rues entre cinq boutiques. Sa matrice associée M (ordre alphabétique) vérifie M⁴ = (7 3 6 4 2 ; 5 6 3 4 3 ; 5 5 4 4 3 ; 3 2 2 2 1 ; 3 5 2 3 3). Combien de chaînes de longueur 4 vont de B à D, et laquelle en est une ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe orienté G′ des sens de circulation : sommets A, B, C, D, E et dix arcs</title><path d=\"M 172.3 44.3 Q 233.2 65.4 297.1 56.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"297.1,56.7 288.7,61.9 287.7,54\" fill=\"#0f172a\"/><path d=\"M 297.7 50.7 Q 236.8 29.6 172.9 38.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"172.9,38.3 181.3,33.1 182.3,41\" fill=\"#0f172a\"/><path d=\"M 51.6 134.1 Q 111.5 103.8 152.1 50.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"152.1,50.4 149.9,59.9 143.5,55.1\" fill=\"#0f172a\"/><path d=\"M 148.4 45.9 Q 88.5 76.2 47.9 129.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"47.9,129.6 50.1,120.1 56.5,124.9\" fill=\"#0f172a\"/><line x1=\"49.8\" y1=\"148.6\" x2=\"150.2\" y2=\"236.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"150.2,236.4 140.8,233.5 146.1,227.5\" fill=\"#0f172a\"/><line x1=\"160\" y1=\"53\" x2=\"160\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"160,232 156,223 164,223\" fill=\"#0f172a\"/><line x1=\"172.9\" y1=\"243.3\" x2=\"297.1\" y2=\"226.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"297.1,226.7 288.7,231.9 287.7,223.9\" fill=\"#0f172a\"/><line x1=\"301.8\" y1=\"214.9\" x2=\"168.2\" y2=\"50.1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"168.2,50.1 177,54.6 170.7,59.6\" fill=\"#0f172a\"/><path d=\"M 307.3 67.7 Q 292 140 307.3 212.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"307.3,212.3 301.5,204.3 309.4,202.6\" fill=\"#0f172a\"/><path d=\"M 312.7 212.3 Q 328 140 312.7 67.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"312.7,67.7 318.5,75.7 310.6,77.4\" fill=\"#0f172a\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 chaînes, dont B-A-B-A-D"
+        },
+        {
+          "id": "b",
+          "text": "2 chaînes, dont B-A-B-A-D"
+        },
+        {
+          "id": "c",
+          "text": "4 chaînes, dont B-A-D-A-D"
+        },
+        {
+          "id": "d",
+          "text": "2 chaînes, dont B-A-D-A-D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient de la ligne B et de la colonne D de M⁴ vaut 4. La chaîne B-A-B-A-D suit les arcs B vers A, A vers B et A vers D. Il n'y a pas d'arc de D vers A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphe orienté G′ ci-dessous modélise le sens de circulation des rues entre cinq boutiques. Sa matrice associée M (ordre alphabétique) vérifie M⁴ = (7 3 6 4 2 ; 5 6 3 4 3 ; 5 5 4 4 3 ; 3 2 2 2 1 ; 3 5 2 3 3). Quel calcul justifie qu'il y a 8 chaînes de longueur 5 de B vers D ?\n<svg viewBox=\"0 0 360 285\"><title>Graphe orienté G′ des sens de circulation : sommets A, B, C, D, E et dix arcs</title><path d=\"M 172.3 44.3 Q 233.2 65.4 297.1 56.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"297.1,56.7 288.7,61.9 287.7,54\" fill=\"#0f172a\"/><path d=\"M 297.7 50.7 Q 236.8 29.6 172.9 38.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"172.9,38.3 181.3,33.1 182.3,41\" fill=\"#0f172a\"/><path d=\"M 51.6 134.1 Q 111.5 103.8 152.1 50.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"152.1,50.4 149.9,59.9 143.5,55.1\" fill=\"#0f172a\"/><path d=\"M 148.4 45.9 Q 88.5 76.2 47.9 129.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"47.9,129.6 50.1,120.1 56.5,124.9\" fill=\"#0f172a\"/><line x1=\"49.8\" y1=\"148.6\" x2=\"150.2\" y2=\"236.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"150.2,236.4 140.8,233.5 146.1,227.5\" fill=\"#0f172a\"/><line x1=\"160\" y1=\"53\" x2=\"160\" y2=\"232\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"160,232 156,223 164,223\" fill=\"#0f172a\"/><line x1=\"172.9\" y1=\"243.3\" x2=\"297.1\" y2=\"226.7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"297.1,226.7 288.7,231.9 287.7,223.9\" fill=\"#0f172a\"/><line x1=\"301.8\" y1=\"214.9\" x2=\"168.2\" y2=\"50.1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"168.2,50.1 177,54.6 170.7,59.6\" fill=\"#0f172a\"/><path d=\"M 307.3 67.7 Q 292 140 307.3 212.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"307.3,212.3 301.5,204.3 309.4,202.6\" fill=\"#0f172a\"/><path d=\"M 312.7 212.3 Q 328 140 312.7 67.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"312.7,67.7 318.5,75.7 310.6,77.4\" fill=\"#0f172a\"/><circle cx=\"40\" cy=\"140\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"144.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"160\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"310\" cy=\"55\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"59.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"160\" cy=\"245\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"160\" y=\"249.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"310\" cy=\"225\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"310\" y=\"229.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coefficient (B ; D) de M⁴, doublé : 4 × 2 = 8"
+        },
+        {
+          "id": "b",
+          "text": "Ligne B de M⁴ par colonne D de M : 5 + 3 = 8"
+        },
+        {
+          "id": "c",
+          "text": "Coefficients (A ; D) et (B ; D) de M⁴ : 4 + 4 = 8"
+        },
+        {
+          "id": "d",
+          "text": "Coefficient (B ; B) de M⁴ plus 2 : 6 + 2 = 8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "M⁵ = M⁴ × M : le coefficient (B ; D) est le produit de la ligne B de M⁴, (5 6 3 4 3), par la colonne D de M, (1 0 0 0 1), car les arcs arrivant en D viennent de A et de E. On obtient 5 + 3 = 8.",
+      "difficulty": 3
+    }
+  ]
+}

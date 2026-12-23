@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**123 subjects · 1309 chapters · 7473 exercises · 6 themes · 0 stub(s)**
+**123 subjects · 1312 chapters · 7525 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -97,7 +97,7 @@
 | `arabic-6eme` | اللغة العربية | 6eme-base | ar | 19 | 95 | 19 |
 | `english-6eme` | English | 6eme-base | en | 7 | 57 | 7 |
 | `french-6eme` | Français | 6eme-base | fr | 8 | 73 | 8 |
-| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 15 | 60 | 15 |
+| `education-islamique-6eme` | التربية الإسلامية | 6eme-base | ar | 18 | 72 | 18 |
 | `math-7eme` | الرياضيات | 7eme-base | ar | 13 | 78 | 13 |
 | `french-7eme` | Français | 7eme-base | fr | 12 | 60 | 12 |
 | `arabic-7eme` | العربية | 7eme-base | ar | 17 | 102 | 17 |
@@ -116,15 +116,15 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 152 | 10 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 164 | 10 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 173 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 118 | 13 |
-| `informatique-bac-info` | Informatique | bac-info | fr | 10 | 111 | 10 |
+| `informatique-bac-info` | Informatique | bac-info | fr | 10 | 124 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 32 | 8 |
 | `math-bac-math` | Mathématiques | bac-math | fr | 19 | 279 | 19 |
-| `physique-bac-math` | Physique | bac-math | fr | 11 | 84 | 11 |
+| `physique-bac-math` | Physique | bac-math | fr | 11 | 99 | 11 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 17 | 136 | 17 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 11 | 44 | 11 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 13 | 96 | 13 |
