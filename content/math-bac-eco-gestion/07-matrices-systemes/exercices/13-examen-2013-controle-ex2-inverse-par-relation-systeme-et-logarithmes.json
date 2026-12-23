@@ -1,0 +1,91 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 2 ⭐⭐⭐ : déterminant, inverse par une relation, système et changement de variables logarithmique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calculer le déterminant de la matrice A = (3 −1 1 ; 2 0 1 ; −2 1 0).",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "Par la première colonne, avec les signes + − + : 3 × |0 1 ; 1 0| − 2 × |−1 1 ; 1 0| + (−2) × |−1 1 ; 0 1| = 3 × (−1) − 2 × (−1) − 2 × (−1) = 1. Il est non nul, donc A est inversible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit A = (3 −1 1 ; 2 0 1 ; −2 1 0) et I₃ la matrice unité d'ordre 3. Calculer A(A − 2I₃) et en déduire l'inverse de A.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A(A − 2I₃) = −I₃, donc A⁻¹ = A − 2I₃"
+        },
+        {
+          "id": "b",
+          "text": "A(A − 2I₃) = −I₃, donc A⁻¹ = 2I₃ − A"
+        },
+        {
+          "id": "c",
+          "text": "A(A − 2I₃) = I₃, donc A⁻¹ = A − 2I₃"
+        },
+        {
+          "id": "d",
+          "text": "A(A − 2I₃) = I₃, donc A⁻¹ = 2I₃ − A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La ligne 1 de A par la colonne 1 de A − 2I₃ = (1 −1 1 ; 2 −2 1 ; −2 1 −2) donne 3 − 2 − 2 = −1, et l'on obtient A(A − 2I₃) = −I₃. En changeant de signe, A(2I₃ − A) = I₃ : l'inverse est 2I₃ − A.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (S') : −ln u + ln v − ln w = 1 ; ln(v²/(u²w)) = −1 ; ln(u²w²/v) = 1, avec u, v, w strictement positifs. On pose x = ln u, y = ln v et z = ln w. Quel système vérifient x, y et z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−x + y − z = 1 ; −2x + 2y + z = −1 ; 2x − y + 2z = 1"
+        },
+        {
+          "id": "b",
+          "text": "−x + y − z = 1 ; −2x + 2y − z = −1 ; 2x + y + 2z = 1"
+        },
+        {
+          "id": "c",
+          "text": "−x + y − z = 1 ; −2x + 2y + z = −1 ; 2x + y + 2z = 1"
+        },
+        {
+          "id": "d",
+          "text": "−x + y − z = 1 ; −2x + 2y − z = −1 ; 2x − y + 2z = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ln(v²/(u²w)) = 2 ln v − 2 ln u − ln w, soit −2x + 2y − z. De même ln(u²w²/v) = 2 ln u + 2 ln w − ln v, soit 2x − y + 2z. Tout ce qui est au dénominateur se retranche, le facteur au numérateur s'ajoute.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trouver les réels strictement positifs u, v, w vérifiant (S') : −ln u + ln v − ln w = 1 ; ln(v²/(u²w)) = −1 ; ln(u²w²/v) = 1. On pose x = ln u, y = ln v, z = ln w.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x ; y ; z) = (5 ; 3 ; −3), donc aucune solution, car z < 0"
+        },
+        {
+          "id": "b",
+          "text": "(x ; y ; z) = (−3 ; −5 ; 5), donc (u ; v ; w) = (e⁻³ ; e⁻⁵ ; e⁵)"
+        },
+        {
+          "id": "c",
+          "text": "(x ; y ; z) = (5 ; 3 ; −3), donc (u ; v ; w) = (e⁵ ; e³ ; e⁻³)"
+        },
+        {
+          "id": "d",
+          "text": "(x ; y ; z) = (−3 ; −5 ; 5), donc aucune solution, car x < 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les propriétés de ln ramènent (S') à un système linéaire en x, y, z, dont la solution est (5 ; 3 ; −3). Puis u = e⁵, v = e³ et w = e⁻³ : un logarithme peut être négatif, seul u, v, w doivent être positifs.",
+      "difficulty": 3
+    }
+  ]
+}
