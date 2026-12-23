@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2012 · session principale · Exercice 2 ⭐⭐⭐ : suite non affine, logarithme et suite auxiliaire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = −1/2 et, pour tout n ≥ 1, uₙ = uₙ₋₁² + 2uₙ₋₁.\nQue vaut u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−33/16"
+        },
+        {
+          "id": "b",
+          "text": "−15/16"
+        },
+        {
+          "id": "c",
+          "text": "9/16"
+        },
+        {
+          "id": "d",
+          "text": "−7/8"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u₁ = 1/4 − 1 = −3/4, puis u₂ = (−3/4)² + 2 × (−3/4) = 9/16 − 3/2 = −15/16 ✓. 9/16 oublie le terme 2u₁, et il faut garder le signe de u₁ dans ce terme.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = −1/2 et, pour tout n ≥ 1, uₙ = uₙ₋₁² + 2uₙ₋₁. On remarque que 1 + uₙ = (1 + uₙ₋₁)².\nQu'apporte cette égalité pour montrer, de proche en proche, que uₙ > −1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un carré est toujours positif ou nul, donc 1 + uₙ ≥ 1"
+        },
+        {
+          "id": "b",
+          "text": "Si 1 + uₙ₋₁ ≠ 0, son carré 1 + uₙ est strictement positif"
+        },
+        {
+          "id": "c",
+          "text": "Elle montre que uₙ est toujours strictement plus grand que uₙ₋₁"
+        },
+        {
+          "id": "d",
+          "text": "Elle montre que 1 + uₙ est le double de 1 + uₙ₋₁"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 + u₀ = 1/2 > 0. Si 1 + uₙ₋₁ > 0, il est non nul, donc son carré est strictement positif : 1 + uₙ > 0, soit uₙ > −1 ✓. Un carré peut être plus petit que 1, et élever au carré n'est pas doubler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = −1/2 et, pour tout n ≥ 1, uₙ = uₙ₋₁² + 2uₙ₋₁. On a uₙ > −1, 1 + uₙ = (1 + uₙ₋₁)², et l'on pose vₙ = ln(1 + uₙ).\nQuelle relation lie vₙ à vₙ₋₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = vₙ₋₁²"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = vₙ₋₁ + 2"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = 2vₙ₋₁"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = vₙ₋₁ + ln 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "vₙ = ln((1 + uₙ₋₁)²) = 2 ln(1 + uₙ₋₁) = 2vₙ₋₁ ✓ : la suite (vₙ) est géométrique de raison 2. Le carré passe devant le logarithme comme un facteur : il n'élève pas vₙ₋₁ au carré et n'ajoute rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = −1/2 et, pour tout n ≥ 1, uₙ = uₙ₋₁² + 2uₙ₋₁. On a uₙ > −1 et l'on pose vₙ = ln(1 + uₙ).\nQuelle est l'expression de uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (1/2)^(2n) − 1"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (1/2)^(2ⁿ)",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = −2ⁿ ln 2 − 1"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (1/2)^(2ⁿ) − 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "1 + uₙ = (1 + uₙ₋₁)², donc vₙ = 2vₙ₋₁ et vₙ = 2ⁿ v₀ = 2ⁿ ln(1/2) = ln((1/2)^(2ⁿ)). Il reste à défaire le logarithme puis à retrancher 1 : uₙ = (1/2)^(2ⁿ) − 1. Contrôle : n = 0 donne −1/2 et n = 1 donne −3/4 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par u₀ = −1/2 et, pour tout n ≥ 1, uₙ = uₙ₋₁² + 2uₙ₋₁.\nQuelle est la limite de (uₙ) quand n tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "−1/2"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les nombres 1 + uₙ sont obtenus en élevant au carré, à répétition, 1 + u₀ = 1/2, qui est entre 0 et 1 : 1/2, 1/4, 1/16, 1/256… Ils tendent vers 0, donc uₙ tend vers −1 ✓. L'équation ℓ = ℓ² + 2ℓ a aussi pour solution 0, mais la suite part de −1/2 et descend.",
+      "difficulty": 3
+    }
+  ]
+}
