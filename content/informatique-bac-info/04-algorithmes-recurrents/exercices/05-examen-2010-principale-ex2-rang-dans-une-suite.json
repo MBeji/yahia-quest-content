@@ -1,0 +1,134 @@
+{
+  "title": "🏛️ Bac 2010 principale · Exercice 2 ⭐⭐⭐ : Retrouver le rang d'un terme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nQuelle est la bonne réponse, avec sa justification, sur l'ordre de récurrence de U ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre 1, car une seule formule donne tous les termes à partir du rang 3"
+        },
+        {
+          "id": "b",
+          "text": "Ordre 2, car Uₙ se calcule à partir de Uₙ₋₁ et de Uₙ₋₂"
+        },
+        {
+          "id": "c",
+          "text": "Ordre k, car le terme Uₙ₋₂ est multiplié par k"
+        },
+        {
+          "id": "d",
+          "text": "Ordre 3, car la formule générale ne s'applique qu'à partir de n = 3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour calculer Uₙ, il faut les deux termes précédents, Uₙ₋₁ et Uₙ₋₂ : l'ordre est 2 ✓. Le nombre k est une constante, pas un résultat précédent. Le rang 3 indique seulement où la formule commence. L'erreur typique est de compter les formules ou de lire l'ordre dans un coefficient.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUne fonction reçoit k et un entier p. Si p est un terme de U, elle retourne son rang r ; sinon elle retourne −1.\nOn prend k = 3. Que retourne la fonction pour p = 26 ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les termes sont U₁ = 1, U₂ = 2, U₃ = 2 + 3 × 1 = 5, U₄ = 5 + 3 × 2 = 11 et U₅ = 11 + 3 × 5 = 26. La fonction retourne le rang 5 ✓. L'erreur typique est de multiplier par k le mauvais terme, Uₙ₋₁ au lieu de Uₙ₋₂.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUne fonction reçoit k et un entier p. Si p est un terme de U, elle retourne son rang r ; sinon elle retourne −1.\nLa recherche calcule les termes un par un. Elle range le plus récent dans u2, qui vaut d'abord U₂ = 2 (rang 2), et ne compare à p que les valeurs de u2. Pour laquelle de ces valeurs de p, toutes termes de U, faut-il donc un traitement à part ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p = 2"
+        },
+        {
+          "id": "b",
+          "text": "p = 2 + k"
+        },
+        {
+          "id": "c",
+          "text": "p = 1"
+        },
+        {
+          "id": "d",
+          "text": "p = 2 + 3 × k"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u2 prend les valeurs U₂, U₃, U₄, … Il ne prend jamais la valeur U₁ = 1. Sans traitement à part, la fonction retourne −1 pour p = 1 alors que son rang est 1 ✓. Les valeurs 2, 2 + k et 2 + 3 × k sont U₂, U₃ et U₄ : u2 les atteint. L'erreur typique est d'oublier le premier terme posé avant la boucle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUne fonction reçoit k et un entier p. Si p est un terme de U, elle retourne son rang r ; sinon elle retourne −1.\nOn suppose p ≥ 10. L'algorithme est :\nu1 ← 1 ; u2 ← 2 ; rang ← 2\nTant que (condition) Faire\n   u3 ← u2 + k × u1 ; u1 ← u2 ; u2 ← u3 ; rang ← rang + 1\nFin Tant que\nSi u2 = p Alors r ← rang Sinon r ← −1\nQuelle condition donne toujours le bon résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u2 ≤ p"
+        },
+        {
+          "id": "b",
+          "text": "u2 ≠ p"
+        },
+        {
+          "id": "c",
+          "text": "p mod u2 ≠ 0"
+        },
+        {
+          "id": "d",
+          "text": "u2 < p"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les termes de U sont strictement croissants. On avance tant que u2 < p : on s'arrête sur p s'il est un terme, sinon juste au-dessus ✓. Avec u2 ≤ p, on dépasse p même quand il est un terme : le résultat est toujours −1. Avec u2 ≠ p, la boucle ne s'arrête jamais si p n'est pas un terme. Avec p mod u2 ≠ 0, on s'arrête sur un diviseur de p : pour k = 1 et p = 21, l'arrêt se fait à u2 = 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUn élève programme une passe de la boucle ainsi, sans variable intermédiaire :\nu1 ← u2\nu2 ← u2 + k × u1\nIl part de u1 = 1 et u2 = 2, avec k = 2, et exécute deux passes. Quelle valeur contient alors u2, qu'il prend pour U₄ ?",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "Première passe : u1 = 2, puis u2 = 2 + 2 × 2 = 6. Deuxième passe : u1 = 6, puis u2 = 6 + 2 × 6 = 18 ✓. L'ancien u1 est écrasé avant de servir. Le vrai terme U₄ vaut 8, car la suite est 1, 2, 4, 8. Il faut calculer le nouveau terme dans une variable auxiliaire avant de décaler.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUne fonction reçoit k et un entier p. Si p est un terme de U, elle retourne son rang r ; sinon elle retourne −1.\nOn prend k = 4. Pour lesquelles de ces valeurs de p la fonction retourne-t-elle −1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "38"
+        },
+        {
+          "id": "d",
+          "text": "54"
+        },
+        {
+          "id": "e",
+          "text": "94"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les termes sont 1, 2, 6, 14, 38, 94 : par exemple U₄ = 6 + 4 × 2 = 14 et U₅ = 14 + 4 × 6 = 38. Les valeurs 6, 38 et 94 sont des termes. Les valeurs 22 et 54 n'en sont pas : la fonction retourne −1 ✓. L'erreur typique est d'ajouter k fois un mauvais terme, comme 14 + 4 × 2 = 22 au lieu de 14 + 4 × 6 = 38.",
+      "difficulty": 3
+    }
+  ]
+}

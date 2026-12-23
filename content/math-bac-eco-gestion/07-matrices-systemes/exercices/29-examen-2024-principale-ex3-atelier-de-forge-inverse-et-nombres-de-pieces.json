@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 3 ⭐⭐ : matrice inverse, solution d'un système, durées à convertir et nombres de pièces",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 29,
+  "questions": [
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. L'atelier utilise 7280 kg d'acier et 1870 kg de peinture. Quelle équation traduit l'emploi de l'acier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8x + 3y + 8,5z = 7280"
+        },
+        {
+          "id": "b",
+          "text": "8x + 4y + 10z = 7280"
+        },
+        {
+          "id": "c",
+          "text": "8x + 4y + 10z = 1870"
+        },
+        {
+          "id": "d",
+          "text": "8x + 3y + 8,5z = 1870"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque pièce consomme sa propre masse d'acier : 8 kg, 4 kg et 10 kg, pour un total de 7280 kg. Les nombres 8, 3 et 8,5 décrivent la seule pièce P₁ (acier, peinture, heures), et 1870 est la masse de peinture.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit A = (4 2 5 ; 3 1 2 ; 170 85 215), B = (−45 5 1 ; 305 −10 −7 ; −85 0 2), X = (x ; y ; z) et V une colonne de trois réels. Calculer A × B, puis exprimer la solution X du système A × X = V.",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = (1/5) × V × B"
+        },
+        {
+          "id": "b",
+          "text": "X = 5 × B × V"
+        },
+        {
+          "id": "c",
+          "text": "X = (1/5) × B × V"
+        },
+        {
+          "id": "d",
+          "text": "X = 5 × V × B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne −180 + 610 − 425 = 5, et au total A × B = 5 I₃. Donc A est inversible, d'inverse (1/5) × B, et X = A⁻¹ × V = (1/5) × B × V. V × B n'existe pas : une colonne d'ordre 3 × 1 ne se multiplie pas par une matrice d'ordre 3 × 3. Le déterminant se calcule par la première colonne : 4 × 45 − 3 × 5 + 170 × (−1) = −5. Il est non nul, mais ce n'est pas le nombre 5 du produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. La durée totale de travail est de 7785 heures. Quelle équation la traduit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,3x + 4,15y + 10,45z = 7785"
+        },
+        {
+          "id": "b",
+          "text": "8,5x + 4,25y + 10,75z = 155700"
+        },
+        {
+          "id": "c",
+          "text": "8,3x + 4,15y + 10,45z = 155700"
+        },
+        {
+          "id": "d",
+          "text": "8,5x + 4,25y + 10,75z = 7785"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On convertit les minutes en fraction d'heure : 30 min = 0,5 h, 15 min = 0,25 h et 45 min = 0,75 h, d'où 8,5x + 4,25y + 10,75z = 7785.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. Pour 7280 kg d'acier, 1870 kg de peinture et 7785 heures de travail, on écrit les équations de l'acier, de la peinture et de la durée, en kilogrammes et en heures. On veut obtenir A × X = V avec A = (4 2 5 ; 3 1 2 ; 170 85 215) et X = (x ; y ; z). Que faut-il faire aux équations de l'acier et de la durée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser l'acier par 2 et multiplier la durée par 60"
+        },
+        {
+          "id": "b",
+          "text": "Multiplier l'acier par 2 et multiplier la durée par 20"
+        },
+        {
+          "id": "c",
+          "text": "Diviser l'acier par 2 et multiplier la durée par 20"
+        },
+        {
+          "id": "d",
+          "text": "Multiplier l'acier par 2 et multiplier la durée par 60"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'acier donne 8x + 4y + 10z = 7280 : on divise par 2 pour obtenir la ligne (4 2 5). La durée donne 8,5x + 4,25y + 10,75z = 7785 : on multiplie par 20 pour obtenir (170 85 215). La peinture ne change pas, et V = (3640 ; 1870 ; 155700). Multiplier la durée par 60 donnerait des minutes, soit 510 pour le premier coefficient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un forgeron fabrique des pièces P₁, P₂, P₃ en acier. Une pièce demande respectivement 8, 4 et 10 kg d'acier, 3, 1 et 2 kg de peinture, et une durée de travail de 8 h 30 min, 4 h 15 min et 10 h 45 min. On note x, y, z les nombres de pièces de chaque type. Avec 7280 kg d'acier, 1870 kg de peinture et 7785 heures de travail, combien de pièces P₁, P₂, P₃ sont fabriquées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "250, 320 et 400"
+        },
+        {
+          "id": "b",
+          "text": "320, 250 et 400"
+        },
+        {
+          "id": "c",
+          "text": "250, 400 et 320"
+        },
+        {
+          "id": "d",
+          "text": "320, 400 et 250"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec 250, 320 et 400 pièces : acier 2000 + 1280 + 4000 = 7280 kg, peinture 750 + 320 + 800 = 1870 kg et travail 2125 + 1360 + 4300 = 7785 heures. On le calcule par X = A⁻¹ × V.",
+      "difficulty": 2
+    }
+  ]
+}

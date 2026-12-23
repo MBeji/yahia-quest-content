@@ -117,7 +117,7 @@ On rappelle qu'un filtre est passant lorsque sa transmittance **T = U_Smax/U_Ema
 
 **2-** Un oscilloscope bicourbe convenablement branché, permet de visualiser simultanément, les tensions **u_E(t)** et **u_S(t)**. Pour une valeur particulière **N₁** de la fréquence **N** de la tension d'entrée, on obtient les courbes (**1**) et (**2**) de la **figure 7**.
 
-[Figure 7 : tension (en V) en fonction de t (ms). Deux sinusoïdes de même période T = 1,25 ms (8 graduations par période ; la 8ᵉ est repérée 1,25). (1) : amplitude 10,0 V, nulle à t = 0 et décroissante (minimum à T/4, maximum à 3T/4). (2) : amplitude 7,1 V, positive et croissante à t = 0, maximum à T/8. (2) est en avance sur (1) de 3T/8 (déphasage 3π/4 rad).]
+[Figure 7 : tension (en V) en fonction de t (ms). Deux sinusoïdes de même période T = 1,25 ms (8 graduations par période ; la 8ᵉ est repérée 1,25). (1) : amplitude 10,0 V, nulle à t = 0 et décroissante (minimum à T/4, maximum à 3T/4). (2) : amplitude 7,1 V, positive et croissante à t = 0, maximum à T/8. (1) est en avance sur (2) de 3T/8 (déphasage 3π/4 rad).]
 
   **a-** Justifier que la **courbe (1)** correspond à la tension de sortie **u_S(t)**.
   **b-** En exploitant les courbes de la **figure 7** :

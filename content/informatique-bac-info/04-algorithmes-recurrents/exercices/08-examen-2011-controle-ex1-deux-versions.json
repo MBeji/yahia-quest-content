@@ -1,0 +1,145 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Exercice 1 ⭐⭐ : Deux versions d'un cumul",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Version 1 :\nCOMPTEUR ← X\nSOMME ← 0\nTant Que COMPTEUR < 4 Faire\n   Lire (CA)\n   COMPTEUR ← COMPTEUR + 1\n   SOMME ← SOMME + CA\nFin Tant Que\nPour lesquelles de ces valeurs de X le corps de la boucle est-il exécuté au moins une fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La boucle démarre si X < 4. Le test est vrai pour les valeurs 0 et 3. Pour 4 et pour 5, le premier test est déjà faux : aucune saisie. L'erreur typique est d'accepter 4, comme si le test était ≤.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Version 2 :\nSOMME ← 0\nPour COMPTEUR de 0 à 3 Faire\n   Lire (CA)\n   SOMME ← SOMME + CA\nFin Pour\nL'utilisateur saisit, dans l'ordre, 0, 10, 20 puis 30. Que contient SOMME à la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "60"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle fait quatre passes, de 0 à 3. SOMME vaut successivement 0, 10, 30, puis 60 ✓. La valeur 30 est la dernière saisie, sans cumul. La valeur 40 ne garde que 10 + 30. La valeur 0 est la somme de départ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Version 1 :\nCOMPTEUR ← X\nSOMME ← 0\nTant Que COMPTEUR < 4 Faire\n   Lire (CA)\n   COMPTEUR ← COMPTEUR + 1\n   SOMME ← SOMME + CA\nFin Tant Que\nQuelle valeur de X fait saisir exactement 10 chiffres d'affaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "−4"
+        },
+        {
+          "id": "d",
+          "text": "−6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le compteur prend toutes les valeurs entières de X à 3 pendant les passes. De −6 à 3, on en compte 10 : X = −6 convient ✓. Avec −4, il manque deux saisies. Avec 6 ou 10, le premier test est déjà faux : aucune saisie. L'erreur typique est d'oublier la valeur 0 en comptant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Version 1 :\nCOMPTEUR ← X\nSOMME ← 0\nTant Que COMPTEUR < 4 Faire\n   Lire (CA)\n   COMPTEUR ← COMPTEUR + 1\n   SOMME ← SOMME + CA\nFin Tant Que\nOn prend X = 1. L'utilisateur tape, au fur et à mesure des demandes, les valeurs 5, 15, 25, 35. Que contient SOMME à la fin ?",
+      "answerKey": {
+        "value": 45
+      },
+      "explanation": "Le compteur vaut 1, 2 puis 3 au moment des tests réussis : trois saisies. SOMME = 5 + 15 + 25 = 45 ✓. La quatrième valeur n'est jamais lue. L'erreur typique est de compter quatre passes et de répondre 80.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Version 1 :\nCOMPTEUR ← X\nSOMME ← 0\nTant Que COMPTEUR < 4 Faire\n   Lire (CA)\n   COMPTEUR ← COMPTEUR + 1\n   SOMME ← SOMME + CA\nFin Tant Que\nVersion 2 :\nSOMME ← 0\nPour COMPTEUR de 0 à 3 Faire\n   Lire (CA)\n   SOMME ← SOMME + CA\nFin Pour\nPour quelle valeur de X la version 1 demande-t-elle autant de saisies que la version 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La version 2 donne à COMPTEUR les valeurs 0, 1, 2 et 3. La version 1 passe par les mêmes valeurs si elle part de X = 0 ✓. Avec 1, il manque une saisie. Avec −1, il y en a une de trop. Avec 4, la boucle ne démarre pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Version 1 :\nCOMPTEUR ← X\nSOMME ← 0\nTant Que COMPTEUR < 4 Faire\n   Lire (CA)\n   COMPTEUR ← COMPTEUR + 1\n   SOMME ← SOMME + CA\nFin Tant Que\nOn prend X = −2. Quelle boucle « Pour » exécute le même nombre de saisies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour K de −2 à 4"
+        },
+        {
+          "id": "b",
+          "text": "Pour K de 0 à 4"
+        },
+        {
+          "id": "c",
+          "text": "Pour K de −2 à 3"
+        },
+        {
+          "id": "d",
+          "text": "Pour K de 1 à 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La version 1 passe par les valeurs −2, −1, 0, 1, 2, 3 : six saisies. La boucle de −2 à 3 fait aussi six passes ✓. De −2 à 4, on en compte sept. De 0 à 4, cinq. De 1 à 4, quatre. La condition « < 4 » exclut la valeur 4.",
+      "difficulty": 3
+    }
+  ]
+}
