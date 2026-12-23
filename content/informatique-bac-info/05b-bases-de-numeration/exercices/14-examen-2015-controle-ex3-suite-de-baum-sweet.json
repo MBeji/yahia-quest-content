@@ -1,0 +1,136 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Exercice 3 ⭐⭐⭐ : La suite de Baum-Sweet",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1.\nPour quelles valeurs de n a-t-on bₙ = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "50"
+        },
+        {
+          "id": "e",
+          "text": "67"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "19 = 10011, 36 = 100100 et 67 = 1000011 n'ont que des blocs de 0 de longueur paire (2 ; 2 et 2 ; 4) ✓. 20 = 10100 et 50 = 110010 contiennent un 0 isolé. L'erreur typique est de compter tous les 0 ensemble au lieu de les compter bloc par bloc.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1.\nQuels sont, dans l'ordre, les six termes b₁, b₂, b₃, b₄, b₅, b₆ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 1 1 0 0 0"
+        },
+        {
+          "id": "b",
+          "text": "1 0 1 1 0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 1 0 0 1 1"
+        },
+        {
+          "id": "d",
+          "text": "1 0 1 0 1 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les écritures binaires de 1 à 6 sont 1, 10, 11, 100, 101 et 110. Les blocs de 0 impairs sont dans 10, 101 et 110 : les termes b₂, b₅ et b₆ valent 0. La suite est 1 0 1 1 0 0 ✓. L'erreur typique est d'inverser le sens de la définition : un bloc impair donne 0, pas 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1.\nL'algorithme suivant, pour n ≥ 1, lit les bits de n de droite à gauche. La variable c compte les 0 consécutifs.\ntrouve ← Faux\nc ← 0\nRépéter\n  Si n Mod 2 = 0 Alors c ← c + 1\n  Sinon\n    Si ……… Alors trouve ← Vrai FinSi\n    c ← 0\n  FinSi\n  n ← n Div 2\nJusqu'à n = 0\nÀ la fin, bₙ = 0 si trouve est vrai. Quelle condition faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c = 1"
+        },
+        {
+          "id": "b",
+          "text": "c Mod 2 = 0"
+        },
+        {
+          "id": "c",
+          "text": "c > 1"
+        },
+        {
+          "id": "d",
+          "text": "c Mod 2 = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un bit 1 ferme le bloc de 0 en cours. Le bloc interdit est celui dont la longueur c est impaire : la condition est c Mod 2 = 1 ✓. Le bit de gauche de n vaut toujours 1, donc le dernier bloc est bien testé. L'erreur typique est d'écrire c = 1, qui laisse passer un bloc de trois 0 comme dans 56 = 111000.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1.\nUn élève compte tous les 0 de l'écriture binaire de n, sans séparer les blocs. Il répond bₙ = 0 si ce total est impair, et bₙ = 1 sinon.\nPour quelles valeurs de n sa réponse est-elle fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "42"
+        },
+        {
+          "id": "d",
+          "text": "68"
+        },
+        {
+          "id": "e",
+          "text": "81"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "34 = 100010 a des blocs de 3 et 1 zéros : total 4, pair, il répond 1 alors que b vaut 0. 81 = 1010001 a des blocs de 1 et 3 zéros : même erreur ✓. Pour 18 = 10010 (total 3), 42 = 101010 (total 3) et 68 = 1000100 (total 5), le total est impair et la réponse 0 est juste. L'erreur vient de deux blocs impairs dont la somme est paire.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1.\nParmi les entiers n de 8 à 15, combien vérifient bₙ = 1 ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "De 8 à 15 : 1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111. Les écritures sans bloc impair de 0 sont 1001, 1100 et 1111 : il y en a 3 ✓. 1000 contient trois 0 consécutifs, un nombre impair. L'erreur typique est de le compter parce qu'il a « beaucoup » de 0 groupés.",
+      "difficulty": 3
+    }
+  ]
+}

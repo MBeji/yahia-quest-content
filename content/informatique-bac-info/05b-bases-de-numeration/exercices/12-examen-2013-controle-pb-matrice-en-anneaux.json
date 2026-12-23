@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Problème ⭐⭐ : Coder une matrice de lettres en anneaux",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Une chaîne télévisée code une matrice carrée de N lignes et N colonnes. La première ligne du fichier F_Code.txt contient N écrit en binaire.\nQue contient cette ligne pour N = 22 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "01101"
+        },
+        {
+          "id": "b",
+          "text": "10110"
+        },
+        {
+          "id": "c",
+          "text": "10010"
+        },
+        {
+          "id": "d",
+          "text": "1011"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "22 = 2 × 11 + 0 ; 11 = 2 × 5 + 1 ; 5 = 2 × 2 + 1 ; 2 = 2 × 1 + 0 ; 1 = 2 × 0 + 1. Les restes, lus du dernier au premier, donnent 10110 ✓. L'erreur typique est de les lire dans l'ordre obtenu : 01101, qui vaut 13.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une matrice carrée M, de N lignes et N colonnes, contient des lettres majuscules. Le fichier F_Inter.txt reçoit une ligne par anneau de M, du bord vers le centre : chaque anneau est lu dans le sens des aiguilles d'une montre, depuis son coin haut gauche.\nVoici les quatre lignes de M :\nP Q R S\nT B D U\nV F E W\nX Y Z A\nQuelle est la deuxième ligne de F_Inter.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "BDFE"
+        },
+        {
+          "id": "b",
+          "text": "BFED"
+        },
+        {
+          "id": "c",
+          "text": "BDEF"
+        },
+        {
+          "id": "d",
+          "text": "DEFB"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le premier anneau est le bord. Le second est le carré central : B et D sur sa ligne du haut, E et F sur sa ligne du bas. Dans le sens des aiguilles d'une montre depuis le coin haut gauche : B, D, puis E sous D, puis F. On obtient BDEF ✓. L'erreur typique est de lire ligne par ligne, ce qui donne BDFE.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fichier codé remplace chaque lettre majuscule par son code ASCII écrit en hexadécimal, suivi de « # ». Le code de « A » est 65 et les lettres se suivent dans l'ordre alphabétique.\nUn abonné reçoit la ligne 4B#5A#4E#46#. Quelles lettres représente-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "JZNF"
+        },
+        {
+          "id": "b",
+          "text": "KZMF"
+        },
+        {
+          "id": "c",
+          "text": "JZMF"
+        },
+        {
+          "id": "d",
+          "text": "KZNF"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "4B = 4 × 16 + 11 = 75, soit K. 5A = 90, soit Z. 4E = 4 × 16 + 14 = 78, soit N. 46 = 70, soit F. La ligne code KZNF ✓. L'erreur typique est de décaler la valeur des lettres hexadécimales, par exemple de compter B pour 10 ou E pour 13.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une matrice carrée M, de N lignes et N colonnes, contient des lettres majuscules. Dans le fichier F_Code.txt, chaque lettre est remplacée par son code ASCII écrit en hexadécimal, suivi de « # ». Le code de « A » est 65 et les lettres se suivent dans l'ordre alphabétique.\nParmi ces codes, lesquels peuvent apparaître dans une ligne de lettres de F_Code.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "5B"
+        },
+        {
+          "id": "c",
+          "text": "4F"
+        },
+        {
+          "id": "d",
+          "text": "61"
+        },
+        {
+          "id": "e",
+          "text": "5A"
+        },
+        {
+          "id": "f",
+          "text": "40"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Les majuscules ont les codes 65 à 90, soit en hexadécimal 41 à 5A. Les codes 41 (A), 4F (O) et 5A (Z) sont dans cet intervalle ✓. 40 vaut 64 et 5B vaut 91 : ils encadrent l'intervalle sans en faire partie. 61 vaut 97, hors de l'intervalle. L'erreur typique est de lire 41 et 5A comme des nombres décimaux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une matrice carrée M, de N lignes et N colonnes, contient des lettres majuscules. Le fichier F_Inter.txt reçoit une ligne par anneau de M, du bord vers le centre : chaque anneau est lu dans le sens des aiguilles d'une montre, depuis son coin haut gauche. F_Code.txt contient d'abord une ligne pour N, puis le codage de chaque ligne de F_Inter.txt.\nCombien de lignes F_Code.txt compte-t-il pour N = 9 ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Chaque anneau retire deux lignes et deux colonnes : les côtés des carrés successifs sont 9, 7, 5, 3 puis 1. Cela fait 5 anneaux, le dernier réduit à une case. Avec la ligne de N, F_Code.txt compte 6 lignes ✓. L'erreur typique est de calculer 9 Div 2 = 4 et d'oublier la case centrale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une matrice carrée M, de N lignes et N colonnes, contient des lettres majuscules. Le fichier F_Inter.txt reçoit une ligne par anneau de M, du bord vers le centre : chaque anneau est lu dans le sens des aiguilles d'une montre, depuis son coin haut gauche. Dans le fichier F_Code.txt, chaque lettre est remplacée par son code ASCII écrit en hexadécimal, suivi de « # ». Le code de « A » est 65 et les lettres se suivent dans l'ordre alphabétique. La première ligne de F_Code.txt contient N en binaire.\nLa ligne qui code le bord de M compte 72 caractères, « # » compris. Que contient la première ligne du fichier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "111"
+        },
+        {
+          "id": "b",
+          "text": "110"
+        },
+        {
+          "id": "c",
+          "text": "1010"
+        },
+        {
+          "id": "d",
+          "text": "10011"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque lettre occupe 3 caractères : deux chiffres hexadécimaux et « # ». Le bord compte donc 72 / 3 = 24 lettres. Un bord de côté N compte 4 × (N − 1) cases, car les coins ne comptent qu'une fois. 4 × (N − 1) = 24 donne N = 7, soit 111 en binaire ✓. L'erreur typique est de poser 4 × N = 24, qui donne 6.",
+      "difficulty": 3
+    }
+  ]
+}
