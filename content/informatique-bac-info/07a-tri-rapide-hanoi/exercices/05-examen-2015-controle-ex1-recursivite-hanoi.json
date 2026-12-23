@@ -1,0 +1,128 @@
+{
+  "title": "🏛️ Bac 2015 contrôle · Exercice 1 ⭐⭐ : Récursivité et tours de Hanoï",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "« Un module est appelé dans le corps de sa propre définition. » Pour un module quelconque, quel mot convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jamais"
+        },
+        {
+          "id": "b",
+          "text": "Possible"
+        },
+        {
+          "id": "c",
+          "text": "Toujours"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un module qui s'appelle lui-même est récursif. C'est permis, mais rien n'y oblige : beaucoup de modules sont écrits avec une boucle ou de simples instructions. La bonne réponse est « Possible » ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un module récursif, la condition d'arrêt est vérifiée pendant un appel. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cet appel ne lance plus d'appel au module"
+        },
+        {
+          "id": "b",
+          "text": "Cet appel provoque une erreur d'exécution"
+        },
+        {
+          "id": "c",
+          "text": "Cet appel arrête l'exécution de tout le programme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition d'arrêt désigne le cas traité directement : l'appel concerné ne s'appelle plus lui-même ✓. Ce n'est ni une erreur, ni la fin du programme.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour résoudre le problème des tours de Hanoï à 3 disques, quel est le nombre minimal de déplacements ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le minimum pour n disques est 2ⁿ − 1, soit 2³ − 1 = 7 ✓. Le nombre 3 suppose un seul déplacement par disque. Le nombre 6 en compte deux par disque. Le nombre 8 est 2³, sans retirer 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On résout les tours de Hanoï à 3 disques en un minimum de coups. Les disques sont numérotés 1 (petit), 2 et 3 (grand). Quel disque déplace-t-on au quatrième coup ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le disque 1"
+        },
+        {
+          "id": "b",
+          "text": "Le disque 2"
+        },
+        {
+          "id": "c",
+          "text": "Le disque 3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois premiers coups déplacent les disques 1, 2, puis 1 : la petite tour est garée. Le quatrième coup déplace le disque 3 vers l'arrivée ✓. Ensuite, la petite tour est reposée sur lui.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nUn appel avec N = 0 se termine. Que se passe-t-il ensuite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'appel qui l'a lancé continue à l'instruction suivante"
+        },
+        {
+          "id": "b",
+          "text": "L'appel initial recommence depuis sa première instruction"
+        },
+        {
+          "id": "c",
+          "text": "Tous les appels en attente sont abandonnés d'un coup"
+        },
+        {
+          "id": "d",
+          "text": "Le programme appelant reprend directement la main"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque appel attend la fin de l'appel qu'il a lancé, puis continue juste après lui ✓. La condition d'arrêt ne termine qu'un appel, pas toute la chaîne. L'erreur typique est de croire que le premier N = 0 achève la procédure.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nLors de l'appel Hanoi (3, 'D', 'A', 'I'), combien d'appels ont N = 0 ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "appels"
+      },
+      "explanation": "Chaque appel avec N > 0 lance deux appels. On a 1 appel avec N = 3, puis 2 avec N = 2, 4 avec N = 1 et 8 avec N = 0 ✓. L'erreur typique est de compter les déplacements affichés, ou tous les appels.",
+      "difficulty": 2
+    }
+  ]
+}

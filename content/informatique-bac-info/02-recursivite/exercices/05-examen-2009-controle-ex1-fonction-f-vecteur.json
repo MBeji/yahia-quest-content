@@ -1,0 +1,150 @@
+{
+  "title": "🏛️ Bac 2009 contrôle · Exercice 1 ⭐⭐ : Une fonction récursive sur un vecteur",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nT = [5, 7, 6, 3] (indices 1 à 4). On appelle f(6, 4, T). Quelle est la trace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(6, 4, T) rend VRAI, sans appel récursif"
+        },
+        {
+          "id": "b",
+          "text": "f(6, 4, T) puis f(6, 3, T), qui rend VRAI"
+        },
+        {
+          "id": "c",
+          "text": "f(6, 4, T), f(6, 3, T), f(6, 2, T), qui rend VRAI"
+        },
+        {
+          "id": "d",
+          "text": "f(6, 4, T) puis f(6, 3, T), qui rend FAUX"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "T[4] = 3 ≠ 6, donc on appelle f(6, 3, T). T[3] = 6 : cet appel rend VRAI, et la valeur remonte ✓. L'erreur typique est d'arrêter trop tôt ou de continuer alors que la valeur est trouvée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nT = [5, 7, 6, 3] (indices 1 à 4). Combien d'appels, le premier compris, lance f(1, 4, T) ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "1 n'est pas dans T. Les appels sont pour n = 4, 3, 2, 1, puis 0, qui rend FAUX : 5 appels ✓. L'erreur typique est d'oublier l'appel avec n = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nPour 0 ≤ n ≤ longueur de T, quel est le rôle de f(m, n, T) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donner la position de m dans le vecteur T"
+        },
+        {
+          "id": "b",
+          "text": "Compter les occurrences de m parmi les n premiers éléments de T"
+        },
+        {
+          "id": "c",
+          "text": "Vérifier si m est le dernier des n premiers éléments de T"
+        },
+        {
+          "id": "d",
+          "text": "Vérifier si m figure parmi les n premiers éléments de T"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La fonction rend un booléen : VRAI dès qu'un élément T[n], T[n−1], …, T[1] vaut m, FAUX si aucun ne vaut m ✓. Elle ne rend ni une position ni un compte. Elle ne regarde pas seulement le dernier élément : elle recule jusqu'à 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nQuel corps d'algorithme récursif traduit cette définition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si n = 0 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← f(m, n−1, T)"
+        },
+        {
+          "id": "b",
+          "text": "Si n = 0 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← Faux"
+        },
+        {
+          "id": "c",
+          "text": "Si n = 0 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← f(m, n, T)"
+        },
+        {
+          "id": "d",
+          "text": "Si n = 1 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← f(m, n−1, T)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On traite d'abord le cas n = 0, puis le test sur T[n], puis l'appel sur n−1 ✓. Remplacer l'appel par Faux ne regarde qu'un élément. Rappeler avec n ne converge pas : la pile déborde. Arrêter à n = 1 oublie de tester T[1].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nOn veut une version itérative f(m, n, T), avec r de type booléen et à la fin f ← r. Quel code est équivalent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r ← Faux ; Pour i de 1 à n Faire r ← (T[i] = m) FinPour"
+        },
+        {
+          "id": "b",
+          "text": "r ← Vrai ; Pour i de 1 à n Faire Si T[i] = m Alors r ← Vrai FinSi FinPour"
+        },
+        {
+          "id": "c",
+          "text": "r ← Faux ; Pour i de 2 à n Faire Si T[i] = m Alors r ← Vrai FinSi FinPour"
+        },
+        {
+          "id": "d",
+          "text": "r ← Faux ; Pour i de 1 à n Faire Si T[i] = m Alors r ← Vrai FinSi FinPour"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "r part à Faux (cas n = 0) et passe à Vrai dès qu'un élément vaut m, sans jamais revenir à Faux ✓. Affecter r ← (T[i] = m) à chaque tour ne garde que le dernier test. Partir de Vrai rend toujours Vrai. Commencer à 2 oublie T[1].",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nT = [5, 7, 6, 3] (indices 1 à 4). Quels appels rendent VRAI ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(7, 4, T)"
+        },
+        {
+          "id": "b",
+          "text": "f(3, 3, T)"
+        },
+        {
+          "id": "c",
+          "text": "f(6, 3, T)"
+        },
+        {
+          "id": "d",
+          "text": "f(5, 0, T)"
+        },
+        {
+          "id": "e",
+          "text": "f(3, 4, T)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "f(7, 4, T) trouve 7 en position 2. f(6, 3, T) trouve 6 en position 3. f(3, 4, T) trouve 3 en position 4 ✓. f(3, 3, T) ne regarde que les positions 3, 2, 1, alors que 3 est en position 4. f(5, 0, T) ne regarde aucun élément : FAUX.",
+      "difficulty": 2
+    }
+  ]
+}

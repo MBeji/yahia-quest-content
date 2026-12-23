@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice 4 ⭐⭐⭐ : limites, valeurs intermédiaires, inflexion et position relative",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/2 + 1/2 + ln x, de courbe (C).\nComment s'interprète la limite de f en 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) admet l'axe des ordonnées pour asymptote verticale"
+        },
+        {
+          "id": "b",
+          "text": "(C) admet l'axe des abscisses pour asymptote horizontale"
+        },
+        {
+          "id": "c",
+          "text": "(C) passe par le point de coordonnées (0 ; 1/2)"
+        },
+        {
+          "id": "d",
+          "text": "(C) admet en 0 une demi-tangente horizontale"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quand x → 0⁺, x²/2 + 1/2 → 1/2 et ln x → −∞, donc f(x) → −∞ : la droite x = 0 est asymptote verticale à (C) ✓. f n'est pas définie en 0, donc (C) n'a ni point ni demi-tangente d'abscisse 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/2 + 1/2 + ln x, de courbe (C). f est strictement croissante, f(0,5) ≈ −0,07 et f(0,6) ≈ 0,17.\nQue peut-on en conclure pour l'équation f(x) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle admet au moins deux solutions entre 0,5 et 0,6"
+        },
+        {
+          "id": "b",
+          "text": "Elle admet une solution unique α, et 0,5 < α < 0,6"
+        },
+        {
+          "id": "c",
+          "text": "Elle admet une solution unique α, égale à 0,55"
+        },
+        {
+          "id": "d",
+          "text": "Elle n'admet aucune solution sur ]0 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f est continue et strictement croissante sur ]0 ; +∞[ : elle prend la valeur 0 une seule fois. Comme f(0,5) < 0 < f(0,6), cette solution est entre 0,5 et 0,6 ✓. Le théorème encadre α sans dire qu'il est au milieu de l'intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/2 + 1/2 + ln x, de courbe (C). On a f″(x) = 1 − 1/x².\nPourquoi le point G(1 ; 1) est-il un point d'inflexion de (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce que f″(1) = 0, ce qui suffit à lui seul"
+        },
+        {
+          "id": "b",
+          "text": "Parce que f′(1) = 0 et que f change de sens en 1"
+        },
+        {
+          "id": "c",
+          "text": "Parce que f(1) = 1, donc G est sur la courbe (C)"
+        },
+        {
+          "id": "d",
+          "text": "Parce que f″ s'annule en 1 en changeant de signe"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f″(x) = (x² − 1)/x² est négative sur ]0 ; 1[, nulle en 1, positive sur ]1 ; +∞[ : la concavité change en G, qui est donc un point d'inflexion ✓. L'annulation de f″ sans changement de signe ne suffit pas, et f′(1) = 2 n'est pas nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/2 + 1/2 + ln x, de courbe (C). La droite T : y = 2x − 1 est tangente à (C) au point d'abscisse 1. On pose g(x) = f(x) − (2x − 1) et l'on a g′(x) = (x − 1)²/x.\nQuelle est la position relative de (C) et T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) est au-dessus de T sur ]0 ; +∞[, car g′ est positive"
+        },
+        {
+          "id": "b",
+          "text": "(C) est au-dessus de T sur ]0 ; 1[ et au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "(C) est au-dessous de T sur ]0 ; 1[ et au-dessus sur ]1 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "(C) est au-dessous de T sur ]0 ; +∞[, car g(1) est nul"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′ ≥ 0, donc g est croissante, et g(1) = 1 − 1 = 0. Ainsi g < 0 sur ]0 ; 1[ et g > 0 sur ]1 ; +∞[ : (C) traverse T au point d'inflexion ✓. Le signe de g′ donne le sens de variation de g, pas son signe.",
+      "difficulty": 3
+    }
+  ]
+}

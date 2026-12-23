@@ -1,0 +1,107 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 1 ⭐⭐⭐ : suite homographique, monotonie, passage à la limite et suite géométrique auxiliaire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1/3 et uₙ₊₁ = 2uₙ/(1 + uₙ). On suppose que 0 < uₙ < 1 pour un entier n.\nQuelle écriture de 1 − uₙ₊₁ permet d'en déduire que uₙ₊₁ < 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − uₙ₊₁ = (1 + 3uₙ)/(1 + uₙ)"
+        },
+        {
+          "id": "b",
+          "text": "1 − uₙ₊₁ = 1 − uₙ"
+        },
+        {
+          "id": "c",
+          "text": "1 − uₙ₊₁ = (1 − uₙ)/(1 + uₙ)"
+        },
+        {
+          "id": "d",
+          "text": "1 − uₙ₊₁ = (uₙ − 1)/(uₙ + 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 − uₙ₊₁ = (1 + uₙ − 2uₙ)/(1 + uₙ) = (1 − uₙ)/(1 + uₙ). Avec 0 < uₙ < 1, ce quotient est strictement positif, donc uₙ₊₁ < 1 ✓. En réduisant au même dénominateur, on retranche 2uₙ à 1 + uₙ et l'on conserve ce dénominateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1/3 et uₙ₊₁ = 2uₙ/(1 + uₙ). On admet que 0 < uₙ < 1 pour tout n et l'on veut prouver que (uₙ) est croissante.\nQue donne la comparaison du rapport uₙ₊₁/uₙ à 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁/uₙ = 2/(1 + uₙ), inférieur à 1 car 1 + uₙ dépasse toujours 1"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁/uₙ = 2/(1 + uₙ), supérieur à 1 car 1 + uₙ reste sous 2"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁/uₙ = 2uₙ/(1 + uₙ), supérieur à 1 car uₙ est positif"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁/uₙ = 2/uₙ, supérieur à 1 car uₙ reste inférieur à 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En divisant uₙ₊₁ par uₙ > 0, on obtient 2/(1 + uₙ). Comme uₙ < 1, on a 1 + uₙ < 2, donc le rapport est strictement supérieur à 1. Les termes étant positifs, (uₙ) est croissante ✓. Il ne suffit pas que 1 + uₙ dépasse 1 : il faut le comparer au numérateur 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1/3 et uₙ₊₁ = 2uₙ/(1 + uₙ). On a établi que (uₙ) est croissante et que 0 < uₙ < 1 pour tout n : elle converge vers un réel ℓ.\nAvant tout calcul de ℓ, quel encadrement le passage à la limite permet-il d'affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 < ℓ < 1"
+        },
+        {
+          "id": "b",
+          "text": "1/3 ≤ ℓ ≤ 1"
+        },
+        {
+          "id": "c",
+          "text": "1/3 ≤ ℓ < 1"
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ ℓ ≤ 1/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La suite est croissante, donc uₙ ≥ u₀ = 1/3 pour tout n, et uₙ < 1. À la limite, les inégalités se conservent en devenant larges : 1/3 ≤ ℓ ≤ 1 ✓. Une inégalité stricte vraie pour chaque terme ne reste pas forcément stricte pour la limite, et u₀ minore la suite au lieu de la majorer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1/3 et uₙ₊₁ = 2uₙ/(1 + uₙ). On pose vₙ = uₙ/(1 − uₙ) : la suite (vₙ) est géométrique.\nQuelle est l'expression de 1 − uₙ en fonction de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − uₙ = 3/(2ⁿ + 3)"
+        },
+        {
+          "id": "b",
+          "text": "1 − uₙ = 1 − 2ⁿ⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "1 − uₙ = 2/(2ⁿ + 2)"
+        },
+        {
+          "id": "d",
+          "text": "1 − uₙ = 2ⁿ/(2ⁿ + 2)",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En simplifiant uₙ₊₁/(1 − uₙ₊₁), on obtient vₙ₊₁ = 2uₙ/(1 − uₙ) = 2vₙ : la raison est 2, avec v₀ = (1/3)/(2/3) = 1/2, donc vₙ = 2ⁿ⁻¹. De vₙ(1 − uₙ) = uₙ, on tire uₙ = vₙ/(1 + vₙ), donc 1 − uₙ = 1/(1 + vₙ) = 1/(1 + 2ⁿ⁻¹) = 2/(2ⁿ + 2) ✓. Contrôle : n = 0 donne 2/3.",
+      "difficulty": 3
+    }
+  ]
+}

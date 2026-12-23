@@ -1,0 +1,171 @@
+{
+  "title": "🏛️ Bac 2010 contrôle · Exercice 2 ⭐⭐ : Reconnaître un multiple de 25",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "Un entier n ≥ 10 est divisible par 25 si le nombre formé par ses deux chiffres les plus à droite est 00, 25, 50 ou 75.\nQuelle expression rend le nombre formé par les deux chiffres les plus à droite de n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n div 100"
+        },
+        {
+          "id": "b",
+          "text": "n mod 100"
+        },
+        {
+          "id": "c",
+          "text": "n mod 10"
+        },
+        {
+          "id": "d",
+          "text": "n div 10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n mod 100 est le reste de la division par 100 : ce sont les deux derniers chiffres. Pour 679775, on obtient 75 ✓. n div 100 rend 6797, la partie de gauche. n mod 10 ne rend que 5. n div 10 rend 67977.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un entier n ≥ 10 est divisible par 25 si le nombre formé par ses deux chiffres les plus à droite est 00, 25, 50 ou 75.\nParmi ces entiers, lesquels sont divisibles par 25 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4210"
+        },
+        {
+          "id": "b",
+          "text": "1300"
+        },
+        {
+          "id": "c",
+          "text": "52650"
+        },
+        {
+          "id": "d",
+          "text": "7752"
+        },
+        {
+          "id": "e",
+          "text": "30205"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c"]
+      },
+      "explanation": "Les deux derniers chiffres sont 10, 00, 50, 52 et 05. Seuls 00 (pour 1300) et 50 (pour 52650) sont dans la liste ✓. L'erreur typique est de ne regarder que le dernier chiffre : 4210 finit par 0 et 30205 par 5, sans être des multiples de 25.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un entier n ≥ 10 est divisible par 25 si le nombre formé par ses deux chiffres les plus à droite est 00, 25, 50 ou 75.\nOn convertit n en chaîne par Convch (n, ch). La fonction Sous_chaîne (ch, p, k) rend k caractères à partir de la position p, et Long (ch) la longueur. Quel appel rend les deux derniers caractères de ch ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sous_chaîne (ch, Long (ch) − 2, 2)"
+        },
+        {
+          "id": "b",
+          "text": "Sous_chaîne (ch, Long (ch) − 1, 2)"
+        },
+        {
+          "id": "c",
+          "text": "Sous_chaîne (ch, 1, 2)"
+        },
+        {
+          "id": "d",
+          "text": "Sous_chaîne (ch, 2, Long (ch) − 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dernier caractère est à la position Long (ch), l'avant-dernier à la position Long (ch) − 1. On part donc de Long (ch) − 1 et l'on prend 2 caractères ✓. Partir de Long (ch) − 2 rend 77 pour 679775 et manque le dernier chiffre. Partir de 1 rend les deux premiers chiffres.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un entier n ≥ 10 est divisible par 25 si le nombre formé par ses deux chiffres les plus à droite est 00, 25, 50 ou 75.\nOn note r le nombre formé par les deux chiffres les plus à droite de n. Quelles conditions sont vraies exactement quand n est divisible par 25 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r ∈ [0, 25, 50, 75]"
+        },
+        {
+          "id": "b",
+          "text": "r mod 5 = 0"
+        },
+        {
+          "id": "c",
+          "text": "r mod 25 = 0"
+        },
+        {
+          "id": "d",
+          "text": "(r = 25) ou (r = 50) ou (r = 75)"
+        },
+        {
+          "id": "e",
+          "text": "r div 25 = 0"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "r va de 0 à 99. Ses multiples de 25 sont 0, 25, 50 et 75 : la liste et le test r mod 25 = 0 disent la même chose ✓. r mod 5 = 0 accepte 10. Le test avec trois égalités oublie 00. r div 25 = 0 est vrai pour tout r inférieur à 25.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n = 679775, on teste la divisibilité par 25 sur les seuls chiffres 75. Pourquoi peut-on ignorer la part de n apportée par les autres chiffres, soit 679700 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette part est un multiple de 10, donc aussi un multiple de 25"
+        },
+        {
+          "id": "b",
+          "text": "Cette part est un multiple de 100, donc un multiple de 25"
+        },
+        {
+          "id": "c",
+          "text": "La somme de ces autres chiffres est un multiple de 25"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre 6797 qu'ils forment est un multiple de 25"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "679700 = 100 × 6797. Comme 100 = 4 × 25, cette part est toujours divisible par 25 : seuls les deux derniers chiffres décident ✓. Ni 6797 ni la somme 6 + 7 + 9 + 7 = 29 n'a besoin d'être un multiple de 25. Un multiple de 10 n'est pas forcément un multiple de 25 : 30 ne l'est pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un élève écrit la fonction suivante pour un entier n ≥ 10 :\nr ← n mod 10\nVerif ← r ∈ [0, 25, 50, 75]\nPour quelles valeurs de n la fonction se trompe-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "125"
+        },
+        {
+          "id": "c",
+          "text": "130"
+        },
+        {
+          "id": "d",
+          "text": "205"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c"]
+      },
+      "explanation": "r ne garde que le dernier chiffre. Pour 125, r = 5 : la fonction rend Faux alors que 125 = 5 × 25. Pour 130, r = 0 : elle rend Vrai alors que 130 n'est pas un multiple de 25 ✓. Pour 100 (Vrai) et 205 (Faux), la réponse tombe juste par hasard.",
+      "difficulty": 2
+    }
+  ]
+}

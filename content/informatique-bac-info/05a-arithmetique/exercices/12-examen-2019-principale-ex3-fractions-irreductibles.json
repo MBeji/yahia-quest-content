@@ -1,0 +1,165 @@
+{
+  "title": "🏛️ Bac 2019 principale · Exercice 3 ⭐⭐⭐ : Le fichier des fractions irréductibles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. La fraction 84/126 est lue dans Fraction.dat. Quelle fraction écrit-on dans Irreduct.dat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "42/63"
+        },
+        {
+          "id": "b",
+          "text": "14/21"
+        },
+        {
+          "id": "c",
+          "text": "4/6"
+        },
+        {
+          "id": "d",
+          "text": "2/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "PGCD (84, 126) = 42. On divise les deux termes par 42 : 2/3 ✓. Diviser par un diviseur commun plus petit (2, 6 ou 21) donne 42/63, 14/21 ou 4/6, que l'on peut encore simplifier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Les deux fichiers ont la même structure. Quelles déclarations de types conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Fichier de Fraction"
+        },
+        {
+          "id": "b",
+          "text": "Fraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Fichier de Entier"
+        },
+        {
+          "id": "c",
+          "text": "Fraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Tableau de Fraction"
+        },
+        {
+          "id": "d",
+          "text": "Fraction = Enregistrement\n   Num : Entier\nFin\nFich = Fichier de Fraction"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une fraction réunit deux champs entiers dans un enregistrement, et le fichier a pour composants ces enregistrements ✓. Un fichier d'entiers ne permet pas d'écrire un enregistrement entier. Un tableau reste en mémoire : ce n'est pas un fichier. Sans le champ Denom, la fraction est incomplète.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Les noms logiques FF et FI sont déjà associés. La boucle Tant que Non Fin_fichier (FF) englobe le traitement d'une fraction fr. Remettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecrire (FI, fr)"
+        },
+        {
+          "id": "b",
+          "text": "Fermer (FF) ; Fermer (FI), après la boucle"
+        },
+        {
+          "id": "c",
+          "text": "Lire (FF, fr)"
+        },
+        {
+          "id": "d",
+          "text": "fr.Num ← fr.Num div p ; fr.Denom ← fr.Denom div p"
+        },
+        {
+          "id": "e",
+          "text": "Ouvrir (FF) ; Recréer (FI), avant la boucle"
+        },
+        {
+          "id": "f",
+          "text": "p ← PGCD (fr.Num, fr.Denom)"
+        }
+      ],
+      "answerKey": {
+        "order": ["e", "c", "f", "d", "a", "b"]
+      },
+      "explanation": "On ouvre le fichier source et on recrée le fichier résultat. Dans la boucle, on lit fr, on calcule p une seule fois, on divise les deux champs, puis on écrit fr. On ferme à la fin ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Le fichier FI vient d'être rempli : son pointeur est à la fin. Comment commencer l'affichage de tout son contenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recréer (FI), puis lire jusqu'à la fin du fichier"
+        },
+        {
+          "id": "b",
+          "text": "Lire (FI, fr) aussitôt, à partir de la position courante"
+        },
+        {
+          "id": "c",
+          "text": "Pointer (FI, 0), puis lire jusqu'à la fin du fichier"
+        },
+        {
+          "id": "d",
+          "text": "Pointer (FI, Taille_fichier (FI)), puis lire"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La lecture doit repartir du premier élément : Pointer (FI, 0), ou Fermer puis Ouvrir, remet le pointeur à 0 ✓. Recréer efface le contenu. Lire à la fin du fichier, ou pointer sur Taille_fichier (FI), ne trouve aucun élément.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Un élève écrit, avec une fonction Pgcd correcte dont les paramètres sont passés par valeur :\nfr.Num ← fr.Num div Pgcd (fr.Num, fr.Denom)\nfr.Denom ← fr.Denom div Pgcd (fr.Num, fr.Denom)\nQue devient la fraction 48/180 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/15"
+        },
+        {
+          "id": "b",
+          "text": "4/45"
+        },
+        {
+          "id": "c",
+          "text": "4/180"
+        },
+        {
+          "id": "d",
+          "text": "48/15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La première ligne donne Num = 48 div 12 = 4. La seconde calcule alors PGCD (4, 180) = 4 et non 12 : Denom = 180 div 4 = 45. On obtient 4/45 ✓, qui n'a pas la même valeur que 48/180. Il faut ranger le PGCD dans une variable avant de modifier les champs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. La fonction Pgcd (a, b) suit la méthode de la différence : tant que a ≠ b, elle retranche le plus petit du plus grand. Par erreur, a et b sont passés par variable. On exécute p ← Pgcd (fr.Num, fr.Denom), puis on divise les deux champs par p. Que devient 48/180 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/15"
+        },
+        {
+          "id": "b",
+          "text": "1/1"
+        },
+        {
+          "id": "c",
+          "text": "12/12"
+        },
+        {
+          "id": "d",
+          "text": "48/180"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La méthode modifie a et b jusqu'à a = b = 12. Passés par variable, les champs fr.Num et fr.Denom valent donc 12 après l'appel. La division par p = 12 donne 1/1 ✓. Ici les paramètres doivent être passés par valeur, pour garder la fraction lue.",
+      "difficulty": 3
+    }
+  ]
+}
