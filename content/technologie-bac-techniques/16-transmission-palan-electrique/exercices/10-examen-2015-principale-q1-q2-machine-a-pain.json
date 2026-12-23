@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2015 principale · Machine à pain ⭐⭐⭐ : transmission aux pétrins et choix du moteur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Machine à pain. L'axe (23) porte à son bout supérieur le crabot (32), qui vient en prise avec l'accouplement (33) du pétrin quand l'utilisateur pose le moule amovible. Les doigts du crabot se terminent en pointe (forme F). Quelle est l'utilité de cette forme ?\n<svg viewBox=\"0 0 240 130\"><title>Deux doigts du crabot dont les extrémités sont en pointe, repérées F</title><rect x=\"40\" y=\"92\" width=\"160\" height=\"22\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"62,92 62,52 76,28 90,52 90,92\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,92 150,52 164,28 178,52 178,92\" fill=\"#fed7aa\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"76\" cy=\"40\" r=\"18\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.4\"/><text x=\"108\" y=\"30\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"120\" y=\"126\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">crabot (32)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guider l'emboîtement dans l'accouplement à la pose du moule"
+        },
+        {
+          "id": "b",
+          "text": "Augmenter le couple que l'axe du pétrin peut ainsi transmettre"
+        },
+        {
+          "id": "c",
+          "text": "Laisser glisser l'accouplement quand le couple devient trop fort"
+        },
+        {
+          "id": "d",
+          "text": "Empêcher le pétrin de se soulever pendant tout le malaxage"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le moule est amovible : à la pose, les doigts du crabot ne sont pas forcément en face des creux. La pointe glisse sur le bord et oriente l'emboîtement. Elle ne change pas le couple transmis et n'est pas un limiteur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Machine à pain. La courroie crantée (19) relie la poulie (17) du moteur à la poulie étagée (20), encastrée sur l'axe (21) du premier pétrin. La courroie crantée (22) relie (20) à la poulie (24), encastrée sur l'axe (23) qui mène le second pétrin. Les courroies ne sont pas croisées. Comment tournent les deux pétrins ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En sens contraires : une courroie non croisée inverse le sens"
+        },
+        {
+          "id": "b",
+          "text": "Dans le même sens : une courroie non croisée conserve le sens"
+        },
+        {
+          "id": "c",
+          "text": "Dans le même sens : les deux inversions d'une courroie se compensent"
+        },
+        {
+          "id": "d",
+          "text": "En sens contraires : une courroie non croisée ne conserve le sens qu'à diamètres égaux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une courroie montée droite entraîne la poulie menée dans le même sens que la poulie menante, quels que soient les diamètres. (24) tourne donc comme (20), et les deux pétrins aussi. Une inversion se produit avec un engrenage à contact extérieur, pas ici.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain. Chaque pétrin (28a, 28b) tourne à 150 tr/min sous un couple de 1,15 N·m. Quelle puissance faut-il fournir sur l'un des pétrins, en W, arrondie au dixième ?",
+      "answerKey": {
+        "value": 18.1,
+        "tolerance": 0.1,
+        "unit": "W"
+      },
+      "explanation": "P = C × ω avec ω = 2π × 150 / 60 ≈ 15,71 rad/s. P = 1,15 × 15,71 ≈ 18,1 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain. Le rapport de réduction entre le moteur et les pétrins est rg = N pétrin / N moteur = 0,1 ; les pétrins (28) tournent à 150 tr/min. À quelle vitesse le moteur doit-il tourner, en tr/min ?",
+      "answerKey": {
+        "value": 1500,
+        "tolerance": 0,
+        "unit": "tr/min"
+      },
+      "explanation": "N moteur = N pétrin / rg = 150 / 0,1 = 1 500 tr/min : un rapport inférieur à 1 désigne un réducteur, le moteur tourne plus vite que le pétrin.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain. Chaque pétrin (28a, 28b) tourne à 150 tr/min sous un couple de 1,15 N·m.\nLa puissance du moteur passe par une première transmission à courroie (rendement η1 = 0,95) jusqu'à la poulie (20) ; de là, le pétrin (28a) est entraîné directement et le pétrin (28b) à travers une seconde transmission à courroie (rendement η2 = 0,95).\nQuelle puissance faut-il au niveau de la poulie (20), en W, arrondie au dixième ?\n<svg viewBox=\"0 0 340 150\"><title>Chaîne de transmission : moteur, transmission de rendement η1 jusqu’à la poulie 20, puis pétrin 28a en direct et pétrin 28b à travers une seconde transmission de rendement η2</title><rect x=\"8\" y=\"20\" width=\"62\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"39\" y=\"41\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moteur</text><line x1=\"70\" y1=\"37\" x2=\"96.0\" y2=\"37.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100,37 93.6,39.9 93.6,34.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"100\" y=\"20\" width=\"62\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"131\" y=\"41\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">η1</text><line x1=\"162\" y1=\"37\" x2=\"202.0\" y2=\"37.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"206,37 199.6,39.9 199.6,34.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"184\" y=\"30\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P20</text><circle cx=\"214\" cy=\"37\" r=\"8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"222\" y1=\"37\" x2=\"264.0\" y2=\"37.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"268,37 261.6,39.9 261.6,34.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"268\" y=\"20\" width=\"64\" height=\"34\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"41\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">28a</text><line x1=\"214\" y1=\"45\" x2=\"214.0\" y2=\"82.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214,86 211.1,79.6 216.9,79.6\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"183\" y=\"86\" width=\"62\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"214\" y=\"107\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">η2</text><line x1=\"245\" y1=\"103\" x2=\"264.0\" y2=\"103.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"268,103 261.6,105.9 261.6,100.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"268\" y=\"86\" width=\"64\" height=\"34\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"107\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">28b</text></svg>",
+      "answerKey": {
+        "value": 37.1,
+        "tolerance": 0.15,
+        "unit": "W"
+      },
+      "explanation": "Le pétrin (28a) reçoit sa puissance P = C × ω directement ; le pétrin (28b) demande à la poulie (20) la puissance P / η2, à cause des pertes dans la courroie. P20 = P + P / 0,95 ≈ 37,1 W.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Machine à pain. Chaque pétrin (28a, 28b) tourne à 150 tr/min sous un couple de 1,15 N·m.\nLa puissance du moteur passe par une première transmission à courroie (rendement η1 = 0,95) jusqu'à la poulie (20) ; de là, le pétrin (28a) est entraîné directement et le pétrin (28b) à travers une seconde transmission à courroie (rendement η2 = 0,95).\nQuelle puissance utile le moteur doit-il fournir, en W, arrondie au dixième ?\n<svg viewBox=\"0 0 340 150\"><title>Chaîne de transmission : moteur, transmission de rendement η1 jusqu’à la poulie 20, puis pétrin 28a en direct et pétrin 28b à travers une seconde transmission de rendement η2</title><rect x=\"8\" y=\"20\" width=\"62\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"39\" y=\"41\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Moteur</text><line x1=\"70\" y1=\"37\" x2=\"96.0\" y2=\"37.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100,37 93.6,39.9 93.6,34.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"100\" y=\"20\" width=\"62\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"131\" y=\"41\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">η1</text><line x1=\"162\" y1=\"37\" x2=\"202.0\" y2=\"37.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"206,37 199.6,39.9 199.6,34.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"184\" y=\"30\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P20</text><circle cx=\"214\" cy=\"37\" r=\"8\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"222\" y1=\"37\" x2=\"264.0\" y2=\"37.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"268,37 261.6,39.9 261.6,34.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"268\" y=\"20\" width=\"64\" height=\"34\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"41\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">28a</text><line x1=\"214\" y1=\"45\" x2=\"214.0\" y2=\"82.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"214,86 211.1,79.6 216.9,79.6\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"183\" y=\"86\" width=\"62\" height=\"34\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"214\" y=\"107\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">η2</text><line x1=\"245\" y1=\"103\" x2=\"264.0\" y2=\"103.0\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"268,103 261.6,105.9 261.6,100.1\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"268\" y=\"86\" width=\"64\" height=\"34\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"300\" y=\"107\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">28b</text></svg>",
+      "answerKey": {
+        "value": 39.0,
+        "tolerance": 0.2,
+        "unit": "W"
+      },
+      "explanation": "On remonte la chaîne : P20 = P + P / η2, avec P = C × ω pour un pétrin, puis Pum = P20 / η1. On divise par chaque rendement en allant vers le moteur, ce qui donne Pum ≈ 39 W.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Machine à pain. Chaque pétrin (28a, 28b) tourne à 150 tr/min sous un couple de 1,15 N·m. Le rapport de réduction est rg = N pétrin / N moteur = 0,1.\nLa puissance du moteur passe par une première transmission à courroie (rendement η1 = 0,95) jusqu'à la poulie (20) ; de là, le pétrin (28a) est entraîné directement et le pétrin (28b) à travers une seconde transmission à courroie (rendement η2 = 0,95).\nQuel moteur du catalogue convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moteur 1 : 30 W à 1 500 tr/min"
+        },
+        {
+          "id": "b",
+          "text": "Moteur 2 : 40 W à 2 700 tr/min"
+        },
+        {
+          "id": "c",
+          "text": "Moteur 4 : 60 W à 2 700 tr/min"
+        },
+        {
+          "id": "d",
+          "text": "Moteur 3 : 40 W à 1 500 tr/min"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Deux conditions à la fois : la puissance du moteur doit couvrir (P + P / 0,95) / 0,95, avec P = C × ω par pétrin, et sa vitesse doit être 150 / 0,1. Un moteur plus puissant mais à 2 700 tr/min ferait tourner les pétrins trop vite.",
+      "difficulty": 3
+    }
+  ]
+}
