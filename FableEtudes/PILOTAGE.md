@@ -116,7 +116,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-6eme`) | ⚠️ partielle 100 % | 19/19 | ❌ à faire | compléter la fiche ; missions d'examen |
-| islamique (`education-islamique-6eme`) | ✅ validée R-7 | 9/20 | — pas d'épreuve au concours | écrire les chapitres 10-20 ; publier |
+| islamique (`education-islamique-6eme`) | ✅ validée R-7 | 12/20 | — pas d'épreuve au concours | écrire les chapitres 13-20 ; publier |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
 | francais (`french-6eme`) | ✅ validée R-7 | 8/8 | ✅ 17 sujets 2008-2026 · 33 missions | — |
@@ -166,7 +166,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 82 % (2026-12-23 : les 13 chapitres sont transcrits et relus R-7 ; le reste est le théâtre des autres sections) | 5/13 | — pas d'examen national | écrire 8 chapitre(s) |
+| arabe (`arabic-2eme-sec-lettres`) | ⚠️ partielle 82 % (2026-12-23 : les 13 chapitres sont transcrits et relus R-7 ; le reste est le théâtre des autres sections) | 8/13 | — pas d'examen national | écrire 5 chapitre(s) (09 à 13) |
 | anglais (`english-…` × 4 sections) | ✅ complète (2026-12-19) | 11/11 | — pas d'examen national | — (les 20 leçons Arts/Économie sont transcrites au §4 quater de la fiche ; en faire du contenu est à décider) |
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
@@ -208,11 +208,11 @@ Lecture des colonnes :
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ❌ à faire | missions d'examen |
 | philosophie (`philosophie-…` × 5 sections) | ⚠️ partielle 75 % | 3/5 | ❌ à faire | compléter la fiche ; rattacher 4 sujet(s) à cette fiche ; écrire 2 chapitre(s) ; missions d'examen ; fiche tenue par la branche `feat/transcription-bac-philosophie-mabhath2` |
-| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 42 missions (sessions 2009-2015, mergées, à publier en production) sur 66 exercices de physique (22 sujets 2009-2019) | missions des sessions 2016-2019 |
+| physique (`physique-bac-info`) | ✅ validée R-7 | 13/13 | ⏳ 54 missions (sessions 2009-2017, mergées, à publier en production) sur 66 exercices de physique (22 sujets 2009-2019) | missions des sessions 2018-2019 |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 11/11 | ⏳ 22 sujets 2009-2019 transcrits · 33 missions sur 66 (ch.02, 03, 04, 06 et 08) | missions d'examen des ch.07, 09 et 11 ; corrigés du Ministère à établir |
 | physique (`physique-bac-sciences-exp`) | ✅ validée R-7 | 11/11 | ❌ à faire | missions d'examen |
-| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ⏳ partie physique : 22 sujets 2009-2019 transcrits · 47 missions (ch.01-06, 08, 09) | 9 missions d'examen 2013-2019 (ch.09), puis publication |
-| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ⏳ 12 sujets 2009-2014 sur 22 transcrits · 28 missions (génie mécanique) | sessions 2015-2019 ; génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
+| physique (`physique-bac-techniques`) | ✅ validée R-7 | 9/9 | ✅ partie physique : 22 sujets 2009-2019 transcrits · 56 missions (ch.01-06, 08, 09), 6 exercices hors programme sans mission | publication des 56 missions (mergées, pas encore en production) |
+| technologie (`technologie-bac-techniques`) | ✅ complète | 25/25 | ⏳ 16 sujets 2009-2016 sur 22 transcrits · 37 missions (génie mécanique) | sessions 2017-2019 ; génie électrique : transcrit, sans mission (aucun chapitre, manuels `228461`) |
 
 ### Matières sans fiche ni contenu (absentes des tableaux)
 
