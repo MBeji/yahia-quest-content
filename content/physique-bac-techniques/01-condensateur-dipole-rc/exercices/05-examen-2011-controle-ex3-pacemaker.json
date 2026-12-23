@@ -1,0 +1,129 @@
+{
+  "title": "🏛️ Bac 2011 contrôle · Exercice 3 ⭐⭐ : un condensateur au service du cœur",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Document : « Le cœur humain bat avec une fréquence normale moyenne de 75 fois par minute grâce à un stimulateur naturel : le nœud sinusal. Lorsque celui-ci ne remplit plus correctement son rôle, la chirurgie permet d'implanter dans la cage thoracique un appareil appelé pacemaker. Ce dernier va forcer le muscle cardiaque à battre régulièrement en lui envoyant de petites impulsions électriques. » D'après ce texte, quel est le rôle d'un pacemaker ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mesurer en permanence la fréquence des battements produits par le nœud sinusal, sans agir sur le cœur"
+        },
+        {
+          "id": "b",
+          "text": "Alimenter le cœur en courant continu permanent pour que le muscle reste contracté sans interruption"
+        },
+        {
+          "id": "c",
+          "text": "Faire battre régulièrement le cœur par de petites impulsions quand le nœud sinusal défaille"
+        },
+        {
+          "id": "d",
+          "text": "Recharger le nœud sinusal en énergie électrique afin qu'il reprenne seul son travail de stimulateur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le texte dit que le pacemaker remplace le stimulateur naturel défaillant : il force le muscle cardiaque à battre régulièrement en lui envoyant des impulsions électriques. Il ne se contente pas de mesurer et n'envoie pas un courant permanent.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pacemaker est modélisé par un condensateur de capacité C = 0,40 µF, un résistor de résistance R = 2,0 MΩ, un interrupteur inverseur K et une pile spéciale de f.é.m. E = 5,6 V et de résistance r très faible. K en position 1, le condensateur se charge à travers r ; K en position 2, il se décharge à travers R jusqu'à la tension limite U = 0,37 E. Le circuit envoie alors une impulsion au cœur (un battement), K revient en position 1 et le processus recommence. Calculer, en volts (au centième près), la tension limite U aux bornes du condensateur au moment où l'impulsion part.",
+      "answerKey": {
+        "value": 2.07,
+        "tolerance": 0.02,
+        "unit": "V"
+      },
+      "explanation": "U = 0,37 E = 0,37 × 5,6 ≈ 2,07 V. Le condensateur ne se vide donc pas complètement : il cède une partie de sa tension puis se recharge.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un pacemaker est modélisé par un condensateur de capacité C = 0,40 µF, un résistor de résistance R = 2,0 MΩ, un interrupteur inverseur K et une pile spéciale de f.é.m. E = 5,6 V et de résistance r très faible. K en position 1, le condensateur se charge à travers r ; K en position 2, il se décharge à travers R jusqu'à la tension limite U = 0,37 E. Le circuit envoie alors une impulsion au cœur (un battement), K revient en position 1 et le processus recommence. Pourquoi la charge du condensateur est-elle très rapide alors que sa décharge est lente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La capacité du condensateur diminue pendant la charge puis augmente pendant la décharge à travers le résistor R"
+        },
+        {
+          "id": "b",
+          "text": "La charge a pour constante de temps rC, très petite ; la décharge a pour constante de temps RC, bien plus grande"
+        },
+        {
+          "id": "c",
+          "text": "La charge est rapide car la f.é.m. E est élevée ; la décharge est lente car la tension ne descend que jusqu'à 0,37 E"
+        },
+        {
+          "id": "d",
+          "text": "La charge a pour constante de temps C/r et la décharge C/R : la durée diminue quand la résistance traversée augmente"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La constante de temps d'un dipôle RC est le produit résistance × capacité. En position 1, le courant ne rencontre que r, très faible : τ = rC est minuscule et la charge quasi instantanée. En position 2, il traverse R = 2,0 MΩ : τ = RC est beaucoup plus grande. C ne change pas et E ne fixe pas la durée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pacemaker est modélisé par un condensateur de capacité C = 0,40 µF, un résistor de résistance R = 2,0 MΩ, un interrupteur inverseur K et une pile spéciale de f.é.m. E = 5,6 V et de résistance r très faible. K en position 1, le condensateur se charge à travers r ; K en position 2, il se décharge à travers R jusqu'à la tension limite U = 0,37 E. Le circuit envoie alors une impulsion au cœur (un battement), K revient en position 1 et le processus recommence. La durée de la charge est négligeable. Calculer la fréquence des battements générés, en battements par minute.",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0.5,
+        "unit": "battements/min"
+      },
+      "explanation": "La décharge va de E à 0,37 E : elle dure une constante de temps, τ = RC = 2,0·10⁶ × 0,40·10⁻⁶ = 0,80 s. La charge étant négligeable, c'est la période des impulsions. N = 1/0,80 = 1,25 Hz, soit 1,25 × 60 = 75 battements par minute : c'est la fréquence cardiaque normale moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pacemaker est modélisé par un condensateur de capacité C = 0,40 µF, un résistor de résistance R = 2,0 MΩ, un interrupteur inverseur K et une pile spéciale de f.é.m. E = 5,6 V et de résistance r très faible. K en position 1, le condensateur se charge à travers r ; K en position 2, il se décharge à travers R jusqu'à la tension limite U = 0,37 E. Le circuit envoie alors une impulsion au cœur (un battement), K revient en position 1 et le processus recommence. Quelle énergie le condensateur cède-t-il au cours d'une décharge, de la tension E à la tension 0,37 E, pour produire un battement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,4 µJ"
+        },
+        {
+          "id": "b",
+          "text": "6,3 µJ"
+        },
+        {
+          "id": "c",
+          "text": "2,5 µJ"
+        },
+        {
+          "id": "d",
+          "text": "0,86 µJ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'énergie cédée est la différence des énergies emmagasinées : ½CE² − ½C(0,37 E)² = ½ × 0,40·10⁻⁶ × (5,6² − 2,07²) ≈ 6,3 µJ − 0,86 µJ ≈ 5,4 µJ. La totalité ½CE² ne serait cédée que si le condensateur se vidait complètement, et ½C(E − U)² n'est pas une différence d'énergies.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pacemaker est modélisé par un condensateur de capacité C = 0,40 µF, un résistor de résistance R = 2,0 MΩ, un interrupteur inverseur K et une pile spéciale de f.é.m. E = 5,6 V et de résistance r très faible. K en position 1, le condensateur se charge à travers r ; K en position 2, il se décharge à travers R jusqu'à la tension limite U = 0,37 E. Le circuit envoie alors une impulsion au cœur (un battement), K revient en position 1 et le processus recommence. La durée de la charge reste négligeable. On remplace R par un résistor de résistance 2R, sans changer C ni le seuil 0,37 E. Que devient la fréquence des impulsions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est multipliée par 2",
+          "misconceptionTag": "phys.elec.periode-frequence-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Elle reste la même"
+        },
+        {
+          "id": "c",
+          "text": "Elle est divisée par 4"
+        },
+        {
+          "id": "d",
+          "text": "Elle est divisée par 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La tension atteint 0,37 E au bout d'une durée égale à τ = RC. Doubler R double τ, donc double la période des impulsions : la fréquence, inverse de la période, est divisée par 2.",
+      "difficulty": 2
+    }
+  ]
+}
