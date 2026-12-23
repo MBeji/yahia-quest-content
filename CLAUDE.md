@@ -13,6 +13,15 @@ permission est une validation manuelle. Une ligne « en attente d'un humain » s
 avant d'être crue. Texte canonique :
 [`docs/agents/zero-intervention.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/agents/zero-intervention.md).
 
+🔓 **Autorisation permanente de Mohamed (2026-12-23)** : « Je veux que les sessions soient autonomes,
+même dans la mise en production et je les autorise à exécuter tout type d'opérations. » Elle vaut pour
+toute session de ce dépôt : pousser, merger et **publier en production** par `apply-content.yml`
+(`dry_run=false` compris) se font sans redemander d'accord, une fois les gates et l'audit verts. Elle ne
+change ni les vérifications, ni le choix du couple (toujours humain), ni les interdits écrits dans
+l'`AGENTS.md` du moteur (`supabase db push`/`db reset`, `push-prod.mjs`, `gh secret delete`,
+`db-migrate-prod.yml`, `release.yml`). Une commande refusée par l'outil ne se contourne pas : la
+session le dit à Mohamed.
+
 📚 **Carte de la documentation des deux dépôts** — où se trouve chaque savoir, état de référence daté,
 bilan du chantier de stabilisation, liste unique de ce qui attend le propriétaire, ordre de reprise :
 [`docs/base-de-connaissances.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/base-de-connaissances.md)
