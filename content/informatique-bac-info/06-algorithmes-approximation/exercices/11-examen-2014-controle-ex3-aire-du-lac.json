@@ -1,0 +1,113 @@
+{
+  "title": "🏛️ Bac 2014 contrôle · Exercice 3 ⭐⭐⭐ : L'aire d'un lac entre deux courbes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un lac est délimité par les courbes de f(x) = x² + 2x + 1 et g(x) = −5x² + 5. Elles se coupent aux points d'abscisses −1 et 2/3, et g est au-dessus de f entre les deux.\n\nPour découper l'intervalle en bandes de largeur h = 1/6, combien de subdivisions faut-il ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "subdivisions"
+      },
+      "explanation": "La longueur de l'intervalle est 2/3 − (−1) = 5/3. Le nombre de subdivisions est (5/3) / (1/6) = 10 ✓. L'erreur typique est de calculer 2/3 − 1 en oubliant que la borne gauche est négative.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un lac est délimité par les courbes de f(x) = x² + 2x + 1 et g(x) = −5x² + 5. Elles se coupent aux points d'abscisses −1 et 2/3, et g est au-dessus de f entre les deux. Un élève initialise les bornes d'un module d'aire par a ← −1 et b ← 2 DIV 3, où DIV est le quotient entier.\n\nSur quel intervalle le module calcule-t-il alors l'aire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−1 ; 2/3]"
+        },
+        {
+          "id": "b",
+          "text": "[−1 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "[−1 ; 0]"
+        },
+        {
+          "id": "d",
+          "text": "[−1 ; 2]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2 DIV 3 est le quotient entier de 2 par 3 : il vaut 0. Le module s'arrête donc à x = 0 et perd une partie du lac ✓. Pour obtenir le réel 2/3, on écrit 2 / 3. L'erreur typique est de confondre DIV et /.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un lac est délimité par les courbes de f(x) = x² + 2x + 1 et g(x) = −5x² + 5. Elles se coupent aux points d'abscisses −1 et 2/3, et g est au-dessus de f entre les deux. Aire(h) désigne une valeur approchée de l'intégrale de h sur [−1 ; 2/3], obtenue avec les mêmes subdivisions par la méthode des trapèzes.\n\nLesquels de ces calculs donnent une valeur approchée de l'aire du lac ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aire(g) − Aire(f)"
+        },
+        {
+          "id": "b",
+          "text": "Aire(f) − Aire(g)"
+        },
+        {
+          "id": "c",
+          "text": "Aire(u), avec u(x) = g(x) − f(x)"
+        },
+        {
+          "id": "d",
+          "text": "Aire(g) + Aire(f)"
+        },
+        {
+          "id": "e",
+          "text": "Abs(Aire(f) − Aire(g))"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La hauteur du lac en x est g(x) − f(x). Intégrer cette différence, ou soustraire les deux aires dans ce sens, donne l'aire ✓. La valeur absolue corrige l'ordre inverse ✓. Aire(f) − Aire(g) seule est négative. La somme des deux aires ne mesure pas l'espace entre les courbes. L'erreur typique est d'oublier le sens de la soustraction.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un lac est délimité par les courbes de f(x) = x² + 2x + 1 et g(x) = −5x² + 5. Elles se coupent aux points d'abscisses −1 et 2/3, et g est au-dessus de f entre les deux.\n\nCalculer l'aire du lac par la méthode des rectangles au point milieu avec 5 subdivisions, arrondie au millième.",
+      "answerKey": {
+        "value": 4.722,
+        "tolerance": 0.001
+      },
+      "explanation": "h = (5/3)/5 = 1/3. Les milieux sont −5/6 ; −1/2 ; −1/6 ; 1/6 et 1/2. La hauteur du lac, −6x² − 2x + 4, y vaut 1,5 ; 3,5 ; 25/6 ; 3,5 et 1,5. La somme 85/6, multipliée par 1/3, donne 85/18 ≈ 4,722 ✓. L'erreur typique est d'oublier de multiplier par h.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un lac est délimité par les courbes de f(x) = x² + 2x + 1 et g(x) = −5x² + 5. Elles se coupent aux points d'abscisses −1 et 2/3, et g est au-dessus de f entre les deux. On note u(x) la hauteur du lac à l'abscisse x, a = −1, b = 2/3 et h = (b − a) / n.\n\nQuel calcul donne l'aire du lac par la méthode des n trapèzes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h/2 × somme de u(a + i×h) pour i de 1 à n−1"
+        },
+        {
+          "id": "b",
+          "text": "h × somme de u(a + i×h) pour i de 1 à n−1"
+        },
+        {
+          "id": "c",
+          "text": "somme de u(a + i×h) pour i de 1 à n−1"
+        },
+        {
+          "id": "d",
+          "text": "h × somme de u(i×h) pour i de 1 à n−1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La formule des trapèzes vaut h × ((u(a) + u(b))/2 + somme des valeurs intérieures). Ici les courbes se coupent en a et en b : u(a) = u(b) = 0. Il reste h fois la somme intérieure ✓. Diviser encore par 2 réduit l'aire de moitié. Sans h, on additionne des hauteurs. Avec u(i×h), on oublie le départ a. L'erreur typique est de diviser par 2 les valeurs intérieures.",
+      "difficulty": 3
+    }
+  ]
+}

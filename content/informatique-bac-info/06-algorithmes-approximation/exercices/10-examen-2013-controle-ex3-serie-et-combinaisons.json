@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2013 contrôle · Exercice 3 ⭐⭐⭐ : Une série à base de combinaisons",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "C(n, p) vérifie : C(n, 0) = 1, C(n, n) = 1 et C(n, p) = C(n−1, p) + C(n−1, p−1).\n\nQuel corps de la fonction Combinaison(n, p) traduit cette définition, pour 0 ≤ p ≤ n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si p = 0 Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) + Combinaison(n−1, p−1)"
+        },
+        {
+          "id": "b",
+          "text": "Si (p = 0) OU (p = n) Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) + Combinaison(n−1, p−1)"
+        },
+        {
+          "id": "c",
+          "text": "Si (p = 0) OU (p = n) Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) × Combinaison(n−1, p−1)"
+        },
+        {
+          "id": "d",
+          "text": "Si (p = 0) OU (p = n) Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) + Combinaison(n, p−1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux cas d'arrêt sont p = 0 et p = n, et la relation additionne deux valeurs de la ligne n−1 ✓. Sans le cas p = n, les appels partent vers des valeurs impossibles et ne s'arrêtent pas. Le produit rend toujours 1. Garder n dans le second appel donne un autre nombre. L'erreur typique est d'oublier un cas d'arrêt.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonction récursive Combinaison(n, p) suit la définition : C(n, 0) = 1, C(n, n) = 1, et sinon C(n, p) = C(n−1, p) + C(n−1, p−1). Les deux premiers cas ne lancent aucun autre appel.\n\nCombien d'appels, le premier compris, lance Combinaison(4, 2) ?",
+      "answerKey": {
+        "value": 11,
+        "unit": "appels"
+      },
+      "explanation": "Combinaison(4, 2) appelle (3, 2) et (3, 1). (3, 2) appelle (2, 2), un appel, et (2, 1), qui en fait trois avec (1, 1) et (1, 0) : soit 5 appels pour (3, 2). De même, (3, 1) en fait 5. Total : 1 + 5 + 5 = 11 ✓. L'erreur typique est de répondre 6, la valeur rendue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose S = 1 + 2 × 1/(3 × C(2,1)) + 2² × 1/(5 × C(4,2)) + 2³ × 1/(7 × C(6,3)) + … Le premier terme, égal à 1, porte le rang n = 0. Puissance(2, n) rend 2 à la puissance n.\n\nQuelle expression donne le terme de rang n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puissance(2, n) / ((2×n+1) × Combinaison(n, 2×n))"
+        },
+        {
+          "id": "b",
+          "text": "Puissance(2, n) / ((2×n−1) × Combinaison(2×n, n))"
+        },
+        {
+          "id": "c",
+          "text": "Puissance(2, n) / (2×n+1) × Combinaison(2×n, n)"
+        },
+        {
+          "id": "d",
+          "text": "Puissance(2, n) / ((2×n+1) × Combinaison(2×n, n))"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Aux rangs 1, 2, 3, le facteur impair vaut 3, 5, 7, soit 2n+1, et la combinaison est C(2n, n) ✓. C(n, 2n) inverse les deux paramètres. Le facteur 2n−1 donne 1 au rang 1. Sans les parenthèses, la combinaison passe au numérateur. L'erreur typique est ce défaut de parenthèses.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose S = 1 + 2 × 1/(3 × C(2,1)) + 2² × 1/(5 × C(4,2)) + 2³ × 1/(7 × C(6,3)) + …\n\nQue vaut le terme suivant ceux qui sont écrits, c'est-à-dire celui qui contient 2⁴ ? On donne C(8, 4) = 70.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/630"
+        },
+        {
+          "id": "b",
+          "text": "1/35"
+        },
+        {
+          "id": "c",
+          "text": "8/315"
+        },
+        {
+          "id": "d",
+          "text": "8/35"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le terme est 2⁴ / (9 × C(8, 4)) = 16 / (9 × 70) = 16/630 = 8/315 ✓. Sans la puissance de 2, on trouve 1/630. Sans le facteur 9, on trouve 8/35. L'erreur typique est d'oublier un des trois facteurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On approche S = 1 + 2 × 1/(3 × C(2,1)) + 2² × 1/(5 × C(4,2)) + 2³ × 1/(7 × C(6,3)) + … On donne C(2,1) = 2, C(4,2) = 6, C(6,3) = 20, C(8,4) = 70, C(10,5) = 252 et C(12,6) = 924.\n\nOn part de S = 1, chaque passe ajoute le terme suivant, et la boucle s'arrête quand le terme ajouté devient inférieur à 0,01. Combien de passes fait-elle ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "passes"
+      },
+      "explanation": "Le cinquième terme ajouté vaut 32 / (11 × 252) ≈ 0,0115 : il dépasse encore 0,01, et les quatre précédents sont plus grands. Le sixième vaut 64 / (13 × 924) ≈ 0,0053 : la boucle s'arrête. Elle fait 6 passes ✓. L'erreur typique est de s'arrêter à 5, ou de compter le terme 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La somme S commence par le terme 1. On veut ajouter les termes suivants jusqu'à ce que le terme ajouté soit inférieur à epsilon.\n\nQuel algorithme convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S ← 1 ; n ← 0\nRépéter\n  T ← terme de rang n ; S ← S + T ; n ← n + 1\nJusqu'à T < epsilon"
+        },
+        {
+          "id": "b",
+          "text": "S ← 1 ; n ← 0\nRépéter\n  n ← n + 1 ; T ← terme de rang n ; S ← S + T\nJusqu'à S < epsilon"
+        },
+        {
+          "id": "c",
+          "text": "S ← 1 ; n ← 0\nRépéter\n  n ← n + 1 ; T ← terme de rang n ; S ← S + T\nJusqu'à T < epsilon"
+        },
+        {
+          "id": "d",
+          "text": "S ← 0 ; n ← 0\nRépéter\n  n ← n + 1 ; T ← terme de rang n ; S ← S + T\nJusqu'à T < epsilon"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "S contient déjà le terme de rang 0. On augmente donc n avant de calculer le terme, et on teste ce terme ✓. Calculer avant d'augmenter n ajoute le terme 1 une seconde fois. S ne fait que grandir à partir de 1 : tester S < epsilon ne s'arrête jamais pour un petit epsilon. Partir de S ← 0 perd le terme 1. L'erreur typique est de compter deux fois le premier terme.",
+      "difficulty": 3
+    }
+  ]
+}
