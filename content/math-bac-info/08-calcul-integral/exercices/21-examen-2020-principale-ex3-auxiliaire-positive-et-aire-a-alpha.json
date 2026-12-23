@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : signe d'une auxiliaire, tangente d'inflexion et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "g(x) = 1 − (2x + 1)e^(−2x), avec g′(x) = 4x·e^(−2x).\nQue peut-on affirmer sur g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) ≤ 0 sur ℝ, et g(0) = 0"
+        },
+        {
+          "id": "b",
+          "text": "g(x) ≥ 0 sur ℝ, et g(0) = 0"
+        },
+        {
+          "id": "c",
+          "text": "g est négative avant 0, positive après 0"
+        },
+        {
+          "id": "d",
+          "text": "g est positive avant 0, négative après 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g′ a le signe de x : g décroît puis croît, son minimum est g(0) = 1 − 1 = 0 ✓. Le signe de g′ n'est pas celui de g.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour courbe (C), et D : y = x + 1.\nQuelle est la position de (C) par rapport à D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus avant −1, au-dessous après −1"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous avant 0, au-dessus après 0"
+        },
+        {
+          "id": "c",
+          "text": "au-dessous avant −1, au-dessus après −1"
+        },
+        {
+          "id": "d",
+          "text": "au-dessus de D sur ℝ tout entier"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − (x + 1) = (x + 1)e^(−2x) a le signe de x + 1, puisque l'exponentielle est positive ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour dérivée f′(x) = 1 − (2x + 1)e^(−2x), et A(0 ; 2) est un point d'inflexion.\nQuelle est l'équation de la tangente en A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x + 2"
+        },
+        {
+          "id": "b",
+          "text": "y = 2"
+        },
+        {
+          "id": "c",
+          "text": "y = 2x + 2"
+        },
+        {
+          "id": "d",
+          "text": "y = −x + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(0) = 1 − 1 = 0 : la tangente en A est horizontale, d'équation y = 2 ✓. Une courbe peut traverser une tangente horizontale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour α > −1, A_α est l'aire entre la courbe de f(x) = x + 1 + (x + 1)e^(−2x), la droite y = x + 1 et les droites x = −1 et x = α.\nQuelle est l'expression de A_α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e²/4 + (α/2 + 3/4)e^(−2α)"
+        },
+        {
+          "id": "b",
+          "text": "e²/2 − (α + 3/2)e^(−2α)"
+        },
+        {
+          "id": "c",
+          "text": "e²/4 − (α/2 + 3/4)e^(−2α)"
+        },
+        {
+          "id": "d",
+          "text": "e²/4 − (α/2 + 1/2)e^(−2α)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'écart (x + 1)e^(−2x) est positif. Par parties (u = x + 1, v = −e^(−2x)/2), une primitive est −(x/2 + 3/4)e^(−2x). Entre −1 et α : e²/4 − (α/2 + 3/4)e^(−2α) ✓. Le crochet seul oublie l'intégrale restante.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 3 ⭐⭐⭐ : fonction auxiliaire, deux solutions et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "g(x) = x·e^(x−1) − 1 décroît sur ]−∞ ; −1], avec pour limite −1 en −∞, puis croît sur [−1 ; +∞[ vers +∞.\nQuel est le signe de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "négatif avant −1, positif après −1"
+        },
+        {
+          "id": "b",
+          "text": "négatif avant 0, positif après 0"
+        },
+        {
+          "id": "c",
+          "text": "négatif avant 1, positif après 1"
+        },
+        {
+          "id": "d",
+          "text": "négatif sur ℝ tout entier"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur ]−∞ ; −1], g < −1 < 0. Sur [−1 ; +∞[, g croît et g(1) = 0 : elle est négative avant 1 et positive après ✓. Le minimum en −1 n'est pas un changement de signe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x − 1)e^(x−1) − x et Δ : y = −x.\nQuelle est la position de la courbe de f par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessous de Δ avant 1, au-dessus après 1"
+        },
+        {
+          "id": "b",
+          "text": "au-dessus de Δ avant 1, au-dessous après 1"
+        },
+        {
+          "id": "c",
+          "text": "au-dessous de Δ avant 0, au-dessus après 0"
+        },
+        {
+          "id": "d",
+          "text": "au-dessus de Δ sur ℝ tout entier"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x) − (−x) = (x − 1)e^(x−1) a le signe de x − 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f a pour minimum f(1) = −1, décroît sur ]−∞ ; 1] et croît sur [1 ; +∞[ ; f(x) → +∞ en −∞ et en +∞.\nCombien l'équation f(x) = 0 a-t-elle de solutions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une seule, car f est continue"
+        },
+        {
+          "id": "b",
+          "text": "deux, une de chaque côté de 1"
+        },
+        {
+          "id": "c",
+          "text": "aucune, car f(1) est négatif"
+        },
+        {
+          "id": "d",
+          "text": "deux, toutes deux supérieures à 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur ]−∞ ; 1], f continue et strictement décroissante passe de +∞ à −1 : une solution. Sur [1 ; +∞[, elle passe de −1 à +∞ : une autre ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x − 1)e^(x−1) − x est sous Δ : y = −x pour x < 1. Pour λ < −1, A(λ) est l'aire entre la courbe et Δ, de x = λ à x = −1.\nQuelle est l'expression de A(λ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 − λ)e^(λ−1) − 3e^(−2)"
+        },
+        {
+          "id": "b",
+          "text": "(λ − 2)e^(λ−1) + 3e^(−2)"
+        },
+        {
+          "id": "c",
+          "text": "(λ − 1)e^(λ−1) + 2e^(−2)"
+        },
+        {
+          "id": "d",
+          "text": "(λ − 2)e^(λ−1) − 3e^(−2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Par parties, une primitive de (x − 1)e^(x−1) est (x − 2)e^(x−1). A(λ) = −[(x − 2)e^(x−1)]_λ^(−1) = 3e^(−2) + (λ − 2)e^(λ−1) ✓. Une aire est positive : on intègre l'opposé de l'écart.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2014 · session de contrôle · Exercice 2 ⭐⭐⭐ : position, inflexion et aire dépendant d'un paramètre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "f(x) = (x − 1)e^(2x) a pour dérivée f′(x) = (2x − 1)e^(2x). T est la tangente à sa courbe au point d'abscisse 1.\nComment la courbe se place-t-elle par rapport à T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus de T partout, avec contact en x = 1"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous de T partout, avec contact en x = 1"
+        },
+        {
+          "id": "c",
+          "text": "au-dessous avant 1, puis au-dessus après 1"
+        },
+        {
+          "id": "d",
+          "text": "au-dessus avant 1, puis au-dessous après 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T : y = e²(x − 1). L'écart f(x) − y = (x − 1)(e^(2x) − e²) a deux facteurs de même signe (x > 1 équivaut à e^(2x) > e²) : il est positif et nul en 1 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x − 1)e^(2x), avec f′(x) = (2x − 1)e^(2x). La courbe admet un point d'inflexion I d'abscisse 0.\nQuelle est l'équation de la tangente en I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x − 1"
+        },
+        {
+          "id": "b",
+          "text": "y = −x + 1"
+        },
+        {
+          "id": "c",
+          "text": "y = −x − 1"
+        },
+        {
+          "id": "d",
+          "text": "y = −2x − 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(0) = −1 et f′(0) = −1, donc y = −x − 1 ✓. La dérivée se calcule avant de remplacer x : le facteur 2 de e^(2x) est déjà dans f′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x − 1)e^(2x) est négative sur ]−∞ ; 1]. Pour α < 0, on note A(α) l'aire limitée par la courbe, l'axe des abscisses et les droites x = α et x = 1.\nQuelle est l'expression de A(α) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e²/4 + (2α − 3)e^(2α)/4"
+        },
+        {
+          "id": "b",
+          "text": "e²/4 − (2α − 3)e^(2α)/4"
+        },
+        {
+          "id": "c",
+          "text": "e²/2 + (α − 2)e^(2α)/2"
+        },
+        {
+          "id": "d",
+          "text": "−e²/4 − (2α − 3)e^(2α)/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par parties (u = x − 1, v = e^(2x)/2), une primitive de f est (2x − 3)e^(2x)/4. A(α) = −∫_α^1 f = −(−e²/4) + (2α − 3)e^(2α)/4 ✓. Oublier le 1/2 en primitivant e^(2x) change tous les coefficients.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour α < 0, l'aire limitée par la courbe de f(x) = (x − 1)e^(2x), l'axe des abscisses et les droites x = α et x = 1 est notée A(α).\nQue vaut la limite de A(α) quand α tend vers −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e²/2"
+        },
+        {
+          "id": "b",
+          "text": "e²/4"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A(α) = e²/4 + (2α − 3)e^(2α)/4. Comme α·e^(2α) tend vers 0, la seconde partie s'efface : la limite est e²/4 ✓. Une partie illimitée peut avoir une aire finie.",
+      "difficulty": 3
+    }
+  ]
+}

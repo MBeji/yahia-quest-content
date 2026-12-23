@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2016 · session principale · Exercice 3 ⭐⭐⭐ : coefficients, aire et borne inconnue",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "g(x) = a + b·ln x sur ]0 ; +∞[. Sa courbe passe par (1 ; −1) et la tangente en ce point passe par (2 ; 1).\nQuelles sont les valeurs de a et b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = −1 et b = 1"
+        },
+        {
+          "id": "b",
+          "text": "a = −1 et b = 2"
+        },
+        {
+          "id": "c",
+          "text": "a = 2 et b = −1"
+        },
+        {
+          "id": "d",
+          "text": "a = 1 et b = 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "g(1) = a = −1, car ln 1 = 0. g′(x) = b/x, donc g′(1) = b, et la pente de la tangente est (1 − (−1))/(2 − 1) = 2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (−1 − 2 ln x)/x sur ]0 ; +∞[.\nQuel est le minimum de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, atteint en x = 1/√e"
+        },
+        {
+          "id": "b",
+          "text": "−2√e, atteint en √e"
+        },
+        {
+          "id": "c",
+          "text": "−1, atteint en 1"
+        },
+        {
+          "id": "d",
+          "text": "−2/√e, atteint en √e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = (2 ln x − 1)/x² change de signe en √e, où f(√e) = (−1 − 1)/√e = −2/√e ✓. Le point 1/√e annule f et non f′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (−1 − 2 ln x)/x est négative pour x ≥ 1/√e, et ∫ (ln x)/x dx se calcule avec la forme u′u.\nQuelle est, en u.a, l'aire limitée par la courbe, l'axe des abscisses et les droites x = 1/√e et x = √e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1/2"
+        },
+        {
+          "id": "d",
+          "text": "3/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'aire vaut ∫(1 + 2 ln x)/x dx = [ln x + ln² x] entre 1/√e et √e. La partie en ln² x s'annule (1/4 − 1/4) et ln x donne 1/2 − (−1/2) = 1 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (−1 − 2 ln x)/x est négative pour x ≥ 1/√e. Pour b > 1/√e, on note A(b) l'aire limitée par la courbe, l'axe des abscisses et les droites x = 1/√e et x = b.\nPour quelle valeur de b a-t-on A(b) = 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b = e^(3/2)"
+        },
+        {
+          "id": "b",
+          "text": "b = e²"
+        },
+        {
+          "id": "c",
+          "text": "b = e^(5/2)"
+        },
+        {
+          "id": "d",
+          "text": "b = e^4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A(b) = [ln x + ln² x] entre 1/√e et b = ln² b + ln b + 1/4 = (ln b + 1/2)². Comme ln b + 1/2 est positif ici, A(b) = 4 donne ln b = 3/2 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

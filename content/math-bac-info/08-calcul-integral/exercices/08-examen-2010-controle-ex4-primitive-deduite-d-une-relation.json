@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2010 · session de contrôle · Exercice 4 ⭐⭐⭐ : primitive déduite d'une relation et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "f(x) = (x + 2)e⁻ˣ est définie sur ℝ.\nLaquelle de ces relations est vraie pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = e⁻ˣ + f′(x)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = f′(x) − e⁻ˣ"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 2e⁻ˣ − f′(x)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = e⁻ˣ − f′(x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = e⁻ˣ − (x + 2)e⁻ˣ = e⁻ˣ − f(x). On isole f : f(x) = e⁻ˣ − f′(x) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ et vérifie f(x) = e⁻ˣ − f′(x) pour tout réel x.\nQuelle fonction F est alors une primitive de f sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = e⁻ˣ − f(x)"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = −e⁻ˣ − f(x)"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = −e⁻ˣ + f(x)"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = −e⁻ˣ − f′(x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une primitive de e⁻ˣ est −e⁻ˣ et une primitive de f′ est f. Donc F(x) = −e⁻ˣ − f(x) ✓. On primitive chaque terme séparément (linéarité), en gardant le signe de la relation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "F(x) = −(x + 3)e⁻ˣ est une primitive de f(x) = (x + 2)e⁻ˣ, positive sur [−2 ; 0].\nQuelle est, en u.a, l'aire du domaine limité par la courbe de f, les deux axes et la droite x = −2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e² + 3"
+        },
+        {
+          "id": "b",
+          "text": "e² − 1"
+        },
+        {
+          "id": "c",
+          "text": "e² − 3"
+        },
+        {
+          "id": "d",
+          "text": "e² − 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'aire est F(0) − F(−2) = −3 − (−e²) = e² − 3 ✓, car F(−2) = −e². Écrire F(0) = +3 donne e² + 3 ; le signe de −3 vient de la primitive.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x + 2)e⁻ˣ est définie sur ℝ. Pour t > −2, on note A(t) = ∫₋₂ᵗ f(x) dx, et F(x) = −(x + 3)e⁻ˣ est une primitive de f.\nQuelle est la limite de A(t) quand t tend vers +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e²"
+        },
+        {
+          "id": "b",
+          "text": "e² − 3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A(t) = F(t) − F(−2) = e² − (t + 3)e⁻ᵗ. Or (t + 3)e⁻ᵗ tend vers 0, donc A(t) tend vers e² ✓. Une partie illimitée peut avoir une aire finie.",
+      "difficulty": 3
+    }
+  ]
+}

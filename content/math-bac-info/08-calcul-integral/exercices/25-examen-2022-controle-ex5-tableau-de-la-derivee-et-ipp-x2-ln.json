@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 5 ⭐⭐⭐ : variations, inflexion, tangente et intégration par parties",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "f(x) = x²(1 − 2 ln x) pour x > 0, f(0) = 0, et f′(x) = −4x·ln x.\nSur lequel de ces intervalles f est-elle croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[0 ; e]"
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 1]"
+        },
+        {
+          "id": "d",
+          "text": "[0 ; √e]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour x > 0, f′(x) = −4x·ln x a le signe de −ln x : positive avant 1, négative après ✓. f(√e) = 0 dit où la courbe coupe l'axe, pas où elle descend : la baisse commence en 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x²(1 − 2 ln x) pour x > 0 et f(0) = 0.\nQu'admet la courbe de f au point O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une demi-tangente horizontale"
+        },
+        {
+          "id": "b",
+          "text": "une demi-tangente verticale"
+        },
+        {
+          "id": "c",
+          "text": "une demi-tangente d'équation y = x"
+        },
+        {
+          "id": "d",
+          "text": "une asymptote verticale x = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x)/x = x − 2x·ln x → 0 quand x → 0⁺, car x·ln x → 0 : f′ à droite en 0 vaut 0 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f′(x) = −4x·ln x croît sur ]0 ; 1/e] puis décroît, avec f(x) = x²(1 − 2 ln x).\nQuel est le point d'inflexion de la courbe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "I(1/e ; 4/e)"
+        },
+        {
+          "id": "c",
+          "text": "I(1/e ; 3/e²)"
+        },
+        {
+          "id": "d",
+          "text": "I(1/e ; −1/e²)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f″ change de signe en 1/e, et f(1/e) = (1 + 2)/e² = 3/e² ✓. La valeur 4/e est f′(1/e), la pente, et non l'ordonnée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x²(1 − 2 ln x), f′(x) = −4x·ln x, et la courbe admet un point d'inflexion I d'abscisse 1/e.\nQuelle est l'équation de la tangente en I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = (4/e)x + 1/e²"
+        },
+        {
+          "id": "b",
+          "text": "y = (4/e)x − 3/e²"
+        },
+        {
+          "id": "c",
+          "text": "y = (4/e)x + 3/e²"
+        },
+        {
+          "id": "d",
+          "text": "y = (4/e)x − 1/e²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La pente est f′(1/e) = 4/e et f(1/e) = 3/e² : y = 4x/e − 4/e² + 3/e² = (4/e)x − 1/e² ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On calcule J = ∫ x²·ln x dx entre 1 et √e par parties.\nQue vaut J ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e√e/6"
+        },
+        {
+          "id": "b",
+          "text": "e√e/18 + 1/9"
+        },
+        {
+          "id": "c",
+          "text": "e√e/6 − 1/9"
+        },
+        {
+          "id": "d",
+          "text": "e√e/18 − 1/9"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u = ln x, v = x³/3 : J = [x³·ln x/3] − ∫x²/3 = e√e/6 − (e√e − 1)/9 = e√e/18 + 1/9 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

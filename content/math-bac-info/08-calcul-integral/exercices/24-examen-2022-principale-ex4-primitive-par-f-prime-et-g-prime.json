@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 4 ⭐⭐⭐ : signe, primitive astucieuse et égalité d'aires",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "f(x) = 2eˣ(eˣ − 1) est définie sur ℝ.\nQuel est le signe de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "positif avant 0, négatif après 0"
+        },
+        {
+          "id": "b",
+          "text": "négatif avant −ln 2, positif après"
+        },
+        {
+          "id": "c",
+          "text": "positif sur ℝ tout entier"
+        },
+        {
+          "id": "d",
+          "text": "négatif avant 0, positif après 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2eˣ > 0, donc f a le signe de eˣ − 1, négatif avant 0 et positif après ✓. L'abscisse −ln 2 est celle du minimum de f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = 2eˣ(eˣ − 1) et f′(x) = 2eˣ·g(x) avec g(x) = 2eˣ − 1.\nQuel est le minimum de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/4"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "−1/2"
+        },
+        {
+          "id": "d",
+          "text": "−2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′ a le signe de g, nul en −ln 2 : f(−ln 2) = 2 × (1/2) × (1/2 − 1) = −1/2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = 2eˣ(eˣ − 1) et g(x) = 2eˣ − 1 vérifient f = (f′ − g′)/2.\nLaquelle de ces fonctions est une primitive de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f − g"
+        },
+        {
+          "id": "b",
+          "text": "(f + g)/2"
+        },
+        {
+          "id": "c",
+          "text": "(f − g)/2"
+        },
+        {
+          "id": "d",
+          "text": "(f′ − g′)/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une primitive de f′ est f, et une primitive de g′ est g : par linéarité, (f − g)/2 est une primitive de (f′ − g′)/2 = f ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = 2eˣ(eˣ − 1) est négative sur [−ln 2 ; 0].\nQuelle est, en u.a, l'aire entre sa courbe, l'axe des abscisses et les droites x = −ln 2 et x = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "3/4"
+        },
+        {
+          "id": "c",
+          "text": "1/8"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une primitive de f est e^(2x) − 2eˣ, qui vaut −3/4 en −ln 2 et −1 en 0. L'aire est −∫f = (−3/4) − (−1) = 1/4 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = 2eˣ(eˣ − 1). Pour α < −ln 2, on compare l'aire entre la courbe et l'axe des abscisses sur [α ; −ln 2] à celle sur [−ln 2 ; 0].\nPour quel α ces deux aires sont-elles égales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln((2 − √2)/2)"
+        },
+        {
+          "id": "b",
+          "text": "ln((2 − √2)/4)"
+        },
+        {
+          "id": "c",
+          "text": "ln(√2 − 1)"
+        },
+        {
+          "id": "d",
+          "text": "−2 ln 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f < 0 sur les deux intervalles : l'aire sur [α ; −ln 2] vaut e^(2α) − 2e^α + 3/4. L'égaler à 1/4 donne, avec t = e^α, t² − 2t = −1/2, soit t = 1 ± √2/2. Comme t < 1/2, t = (2 − √2)/2 ✓.",
+      "difficulty": 3
+    }
+  ]
+}

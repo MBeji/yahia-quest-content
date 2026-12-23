@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2009 · session principale · Exercice 4 ⭐⭐⭐ : identifier une fonction, primitive et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "f est définie sur ℝ par f(x) = (x² + ax + b)e⁻ˣ. Sa courbe, lue dans un repère orthonormé, passe par le point (0 ; −1) et y admet une tangente horizontale.\nQuelles sont les valeurs de a et b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = −2 et b = −1"
+        },
+        {
+          "id": "b",
+          "text": "a = −1 et b = −1"
+        },
+        {
+          "id": "c",
+          "text": "a = 0 et b = −1"
+        },
+        {
+          "id": "d",
+          "text": "a = −1 et b = 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(0) = b = −1. Par la dérivée d'un produit, f′(x) = (−x² + (2 − a)x + a − b)e⁻ˣ, donc f′(0) = a − b = 0 : a = b = −1 ✓. Le signe moins vient de la dérivée de e⁻ˣ : l'oublier change la valeur de a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x² − x − 1)e⁻ˣ est définie sur ℝ. Sa courbe admet un minimum en 0 et un maximum en un autre point, avec une tangente horizontale.\nQuelle est l'abscisse de ce maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "(1 + √5)/2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f′(x) = (2x − 1)e⁻ˣ − (x² − x − 1)e⁻ˣ = −x(x − 3)e⁻ˣ : la dérivée s'annule en 0 et en 3, et passe de positive à négative en 3 ✓. Le nombre (1 + √5)/2 annule f et non f′.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (x² − x − 1)e⁻ˣ est définie sur ℝ.\nQuelle est la primitive F de f sur ℝ qui vérifie F(0) = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = (−x² − x)e⁻ˣ"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = (x² + x)e⁻ˣ"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = (−x² + x)e⁻ˣ"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = (x³/3 − x²/2 − x)e⁻ˣ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En dérivant (−x² − x)e⁻ˣ : (−2x − 1)e⁻ˣ + (x² + x)e⁻ˣ = (x² − x − 1)e⁻ˣ ✓, et la valeur en 0 est nulle. On contrôle toujours une primitive en la dérivant : la primitive d'un produit n'est pas le produit des primitives.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x² − x − 1)e⁻ˣ admet pour primitive F(x) = (−x² − x)e⁻ˣ. Dans un repère orthonormé, f(0) = −1 et la courbe de f reste sous l'axe des abscisses sur [0 ; 1].\nQuelle est, en u.a, l'aire du domaine limité par la courbe, les deux axes et la droite x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − 1/e"
+        },
+        {
+          "id": "b",
+          "text": "1 − 2/e"
+        },
+        {
+          "id": "c",
+          "text": "2/e"
+        },
+        {
+          "id": "d",
+          "text": "2/e − 1/2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f ≤ 0 sur [0 ; 1], donc l'aire est −∫₀¹ f = F(0) − F(1). Or F(0) = 0 et F(1) = −2/e : l'aire vaut 2/e u.a ✓. La valeur 1 − 1/e vient de f(1) − f(0), comme si f était sa propre primitive ; 1 − 2/e suppose F(0) = 1.",
+      "difficulty": 3
+    }
+  ]
+}
