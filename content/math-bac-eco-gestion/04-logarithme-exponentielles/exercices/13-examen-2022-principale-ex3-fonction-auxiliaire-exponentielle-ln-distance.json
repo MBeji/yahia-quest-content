@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 3 ⭐⭐⭐ : fonction auxiliaire, variations d'une fonction avec eˣ et ln, distance entre deux courbes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = x eˣ − 1. Le tableau de variations de g sur [0 ; +∞[ va de quelle valeur à quelle limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de −1 à +∞"
+        },
+        {
+          "id": "b",
+          "text": "de 0 à +∞"
+        },
+        {
+          "id": "c",
+          "text": "de −∞ à +∞"
+        },
+        {
+          "id": "d",
+          "text": "de −1 à 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 0, g(0) = 0 × e⁰ − 1 = −1. En +∞, x et eˣ tendent vers +∞, donc leur produit aussi, et g(x) tend vers +∞. Partir de 0 oublie le −1, et s'arrêter à 0 confond la limite avec la valeur au point où g s'annule.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = x eˣ − 1. La fonction g est strictement croissante et s'annule une seule fois, en α. Quel est le signe de g(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "positif avant α, négatif après α"
+        },
+        {
+          "id": "b",
+          "text": "négatif avant α, positif après α"
+        },
+        {
+          "id": "c",
+          "text": "positif avant α et aussi après α"
+        },
+        {
+          "id": "d",
+          "text": "négatif avant α et aussi après α"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une fonction strictement croissante qui s'annule en α prend des valeurs inférieures à g(α) = 0 avant α et supérieures après. Donc g(x) < 0 sur [0 ; α[ et g(x) > 0 sur ]α ; +∞[. Un signe constant contredirait la stricte croissance autour d'un zéro.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = x eˣ − 1. Quelle est l'expression de g′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x − 1) eˣ"
+        },
+        {
+          "id": "b",
+          "text": "x eˣ"
+        },
+        {
+          "id": "c",
+          "text": "(x + 1) eˣ"
+        },
+        {
+          "id": "d",
+          "text": "eˣ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On dérive le produit x eˣ : (x)′ eˣ + x (eˣ)′ = eˣ + x eˣ = (x + 1) eˣ, et la constante −1 disparaît. Sur [0 ; +∞[, cette dérivée est strictement positive, donc g est strictement croissante. Dériver le produit facteur par facteur donne seulement eˣ, et garder seulement x eˣ oublie le premier terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = x eˣ − 1. On veut montrer que g(x) = 0 a une unique solution α avec 0,5 < α < 0,6. On donne g(0,5) ≈ −0,18 et g(0,6) ≈ 0,09. Quel argument est complet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est continue sur [0 ; +∞[, et g(0,5) et g(0,6) sont de signes contraires, donc α est unique"
+        },
+        {
+          "id": "b",
+          "text": "g est continue et strictement croissante sur [0 ; +∞[, donc la solution α est entre 0,5 et 0,6"
+        },
+        {
+          "id": "c",
+          "text": "g(0) = −1 est négatif et g tend vers +∞, donc la solution unique α est entre 0,5 et 0,6"
+        },
+        {
+          "id": "d",
+          "text": "g est continue et strictement croissante sur [0 ; +∞[, avec de plus g(0,5) < 0 et g(0,6) > 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La continuité et le changement de signe entre 0,5 et 0,6 donnent l'existence d'une solution dans cet intervalle ; la stricte croissance sur [0 ; +∞[ garantit qu'il n'y en a pas d'autre. Sans la monotonie, l'unicité n'est pas prouvée ; sans les deux valeurs encadrantes, rien ne situe α entre 0,5 et 0,6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = eˣ − ln x. Quelles sont les limites de f à droite en 0, puis en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞ en 0⁺ et +∞ en +∞"
+        },
+        {
+          "id": "b",
+          "text": "−∞ en 0⁺ et +∞ en +∞"
+        },
+        {
+          "id": "c",
+          "text": "+∞ en 0⁺ et −∞ en +∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞ en 0⁺ et −∞ en +∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 0⁺, eˣ tend vers 1 et ln x vers −∞, donc eˣ − ln x tend vers +∞. En +∞, on écrit f(x) = eˣ (1 − (ln x)/eˣ) : ln x est négligeable devant eˣ, la parenthèse tend vers 1 et f(x) tend vers +∞. Oublier le signe moins devant ln x, ou croire que ln l'emporte sur l'exponentielle, inverse un résultat.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = eˣ − ln x. Quelle est l'expression de f′(x) pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x eˣ + 1)/x"
+        },
+        {
+          "id": "b",
+          "text": "eˣ − 1"
+        },
+        {
+          "id": "c",
+          "text": "(x eˣ − 1)/x"
+        },
+        {
+          "id": "d",
+          "text": "(eˣ − 1)/x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée de eˣ est eˣ et celle de ln x est 1/x, donc f′(x) = eˣ − 1/x = (x eˣ − 1)/x. On reconnaît le quotient de g(x) = x eˣ − 1 par x. Changer le signe devant 1/x, remplacer la dérivée de ln x par 1, ou réduire au même dénominateur sans multiplier eˣ par x sont des erreurs fréquentes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = eˣ − ln x. Soit α l'unique réel positif tel que α e^α = 1. Comment f varie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "croît sur ]0 ; α], puis décroît"
+        },
+        {
+          "id": "b",
+          "text": "décroît sur ]0 ; α], puis croît"
+        },
+        {
+          "id": "c",
+          "text": "croît sur ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "décroît sur ]0 ; +∞["
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dérivée est f′(x) = (x eˣ − 1)/x. Pour x > 0, son signe est celui de x eˣ − 1, fonction croissante qui s'annule en α : négatif avant α, positif après. f décroît donc sur ]0 ; α] puis croît sur [α ; +∞[, avec un minimum en α.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les courbes (C₁) de ln et (C₂) de l'exponentielle sont coupées par la droite d'équation x = α en M et N, où α est le réel positif tel que α e^α = 1.\n<svg viewBox=\"0 0 302 234\"><title>Courbes (C₁) de la fonction ln et (C₂) de la fonction exponentielle, coupées en M et N par la droite d'équation x = α</title><line x1=\"15.0\" y1=\"219.0\" x2=\"15.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"49.0\" y1=\"219.0\" x2=\"49.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"83.0\" y1=\"219.0\" x2=\"83.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"117.0\" y1=\"219.0\" x2=\"117.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"151.0\" y1=\"219.0\" x2=\"151.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"185.0\" y1=\"219.0\" x2=\"185.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"219.0\" y1=\"219.0\" x2=\"219.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"253.0\" y1=\"219.0\" x2=\"253.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"287.0\" y1=\"219.0\" x2=\"287.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"219.0\" x2=\"287.0\" y2=\"219.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"185.0\" x2=\"287.0\" y2=\"185.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"151.0\" x2=\"287.0\" y2=\"151.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"117.0\" x2=\"287.0\" y2=\"117.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"83.0\" x2=\"287.0\" y2=\"83.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"49.0\" x2=\"287.0\" y2=\"49.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"15.0\" x2=\"287.0\" y2=\"15.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><line x1=\"15.0\" y1=\"151.0\" x2=\"287.0\" y2=\"151.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"117.0\" y1=\"219.0\" x2=\"117.0\" y2=\"15.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"49.0\" y1=\"148.0\" x2=\"49.0\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"49.0\" y=\"165.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"83.0\" y1=\"148.0\" x2=\"83.0\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"83.0\" y=\"165.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"151.0\" y1=\"148.0\" x2=\"151.0\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"151.0\" y=\"165.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"185.0\" y1=\"148.0\" x2=\"185.0\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"185.0\" y=\"165.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"219.0\" y1=\"148.0\" x2=\"219.0\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"219.0\" y=\"165.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"253.0\" y1=\"148.0\" x2=\"253.0\" y2=\"154.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"253.0\" y=\"165.0\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"114.0\" y1=\"185.0\" x2=\"120.0\" y2=\"185.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"111.0\" y=\"189.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"114.0\" y1=\"117.0\" x2=\"120.0\" y2=\"117.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"111.0\" y=\"121.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"114.0\" y1=\"83.0\" x2=\"120.0\" y2=\"83.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"111.0\" y=\"87.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"114.0\" y1=\"49.0\" x2=\"120.0\" y2=\"49.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"111.0\" y=\"53.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"111.0\" y=\"164.0\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"15.0,149.3 16.7,149.2 18.4,149.1 20.1,149.0 21.8,148.9 23.5,148.8 25.2,148.7 26.9,148.6 28.6,148.5 30.3,148.3 32.0,148.2 33.7,148.1 35.4,147.9 37.1,147.8 38.8,147.6 40.5,147.4 42.2,147.2 43.9,147.0 45.6,146.8 47.3,146.6 49.0,146.4 50.7,146.2 52.4,145.9 54.1,145.7 55.8,145.4 57.5,145.1 59.2,144.8 60.9,144.5 62.6,144.1 64.3,143.8 66.0,143.4 67.7,143.0 69.4,142.6 71.1,142.2 72.8,141.7 74.5,141.3 76.2,140.8 77.9,140.2 79.6,139.7 81.3,139.1 83.0,138.5 84.7,137.9 86.4,137.2 88.1,136.5 89.8,135.7 91.5,134.9 93.2,134.1 94.9,133.3 96.6,132.3 98.3,131.4 100.0,130.4 101.7,129.3 103.4,128.2 105.1,127.0 106.8,125.8 108.5,124.5 110.2,123.2 111.9,121.7 113.6,120.2 115.3,118.7 117.0,117.0 118.7,115.3 120.4,113.4 122.1,111.5 123.8,109.5 125.5,107.3 127.2,105.1 128.9,102.8 130.6,100.3 132.3,97.7 134.0,94.9 135.7,92.1 137.4,89.0 139.1,85.9 140.8,82.5 142.5,79.0 144.2,75.3 145.9,71.5 147.6,67.4 149.3,63.1 151.0,58.6 152.7,53.8 154.4,48.9 156.1,43.6 157.8,38.1 159.5,32.3 161.2,26.2 162.9,19.8\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"121.8,217.8 122.8,211.2 123.8,205.7 124.8,201.0 125.8,196.8 126.9,193.1 127.9,189.7 128.9,186.7 129.9,183.9 130.9,181.3 132.0,178.9 133.0,176.7 134.0,174.6 135.0,172.6 136.0,170.7 137.1,168.9 138.1,167.3 139.1,165.6 140.1,164.1 141.1,162.6 142.2,161.2 143.2,159.9 144.2,158.6 145.2,157.3 146.2,156.1 147.3,155.0 148.3,153.8 149.3,152.7 150.3,151.7 151.3,150.7 152.4,149.7 153.4,148.7 154.4,147.8 155.4,146.8 156.4,146.0 157.5,145.1 158.5,144.2 159.5,143.4 160.5,142.6 161.5,141.8 162.6,141.0 163.6,140.3 164.6,139.6 165.6,138.8 166.6,138.1 167.7,137.4 168.7,136.8 169.7,136.1 170.7,135.4 171.7,134.8 172.8,134.2 173.8,133.6 174.8,133.0 175.8,132.4 176.8,131.8 177.9,131.2 178.9,130.6 179.9,130.1 180.9,129.5 181.9,129.0 183.0,128.5 184.0,127.9 185.0,127.4 186.0,126.9 187.0,126.4 188.1,125.9 189.1,125.5 190.1,125.0 191.1,124.5 192.1,124.0 193.2,123.6 194.2,123.1 195.2,122.7 196.2,122.2 197.2,121.8 198.3,121.4 199.3,121.0 200.3,120.5 201.3,120.1 202.3,119.7 203.4,119.3 204.4,118.9 205.4,118.5 206.4,118.1 207.4,117.7 208.5,117.4 209.5,117.0 210.5,116.6 211.5,116.2 212.5,115.9 213.6,115.5 214.6,115.2 215.6,114.8 216.6,114.4 217.6,114.1 218.7,113.8 219.7,113.4 220.7,113.1 221.7,112.8 222.7,112.4 223.8,112.1 224.8,111.8 225.8,111.5 226.8,111.1 227.8,110.8 228.9,110.5 229.9,110.2 230.9,109.9 231.9,109.6 232.9,109.3 234.0,109.0 235.0,108.7 236.0,108.4 237.0,108.1 238.0,107.8 239.1,107.5 240.1,107.3 241.1,107.0 242.1,106.7 243.1,106.4 244.2,106.2 245.2,105.9 246.2,105.6 247.2,105.3 248.2,105.1 249.3,104.8 250.3,104.6 251.3,104.3 252.3,104.0 253.3,103.8 254.4,103.5 255.4,103.3 256.4,103.0 257.4,102.8 258.4,102.5 259.5,102.3 260.5,102.0 261.5,101.8 262.5,101.6 263.5,101.3 264.6,101.1 265.6,100.9 266.6,100.6 267.6,100.4 268.6,100.2 269.7,99.9 270.7,99.7 271.7,99.5 272.7,99.3 273.7,99.0 274.8,98.8 275.8,98.6 276.8,98.4 277.8,98.2 278.8,98.0 279.9,97.7 280.9,97.5 281.9,97.3 282.9,97.1 283.9,96.9 285.0,96.7 286.0,96.5\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"136.3\" y1=\"219.0\" x2=\"136.3\" y2=\"15.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"136.3\" cy=\"170.3\" r=\"3.4\" fill=\"#0f172a\"/><text x=\"146.3\" y=\"174.3\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"136.3\" cy=\"91.1\" r=\"3.4\" fill=\"#0f172a\"/><text x=\"146.3\" y=\"95.1\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"129.3\" y=\"165.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"176.5\" y=\"28.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C₂)</text><text x=\"266.6\" y=\"86.4\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">(C₁)</text></svg>\nQuelles égalités permettent de justifier que MN = α + 1/α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^α = 1/α et ln α = 1/α"
+        },
+        {
+          "id": "b",
+          "text": "e^α = α et ln α = −α"
+        },
+        {
+          "id": "c",
+          "text": "e^α = α et ln α = α"
+        },
+        {
+          "id": "d",
+          "text": "e^α = 1/α et ln α = −α"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M a pour ordonnée ln α et N a pour ordonnée e^α, avec N au-dessus : MN = e^α − ln α. La relation α e^α = 1 donne e^α = 1/α. En prenant le logarithme des deux membres de e^α = 1/α, on obtient α = −ln α, soit ln α = −α. Donc MN = 1/α + α.",
+      "difficulty": 3
+    }
+  ]
+}

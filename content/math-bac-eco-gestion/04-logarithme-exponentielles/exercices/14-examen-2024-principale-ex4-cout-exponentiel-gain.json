@@ -1,0 +1,156 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 4 ⭐⭐⭐ : étude d'une fonction avec exponentielle, coût de fabrication, gain et seuil de rentabilité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + e^(1 − x). Quelle est la limite de f en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "e"
+        },
+        {
+          "id": "c",
+          "text": "+∞"
+        },
+        {
+          "id": "d",
+          "text": "−∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand x tend vers +∞, 1 − x tend vers −∞, donc e^(1 − x) tend vers 0. Il reste le terme x, qui tend vers +∞ : f(x) tend vers +∞. La réponse 0 ne regarde que l'exponentielle, et e est la valeur de f en 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + e^(1 − x). Quelle est la dérivée de f, et de quoi dépend son signe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 1 − e^(1 − x), du signe de 1 − x"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1 − e^(1 − x), du signe de x − 1"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 1 + e^(1 − x), du signe de x − 1"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1 + e^(1 − x), du signe de 1 − x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dérivée de e^(1 − x) est −e^(1 − x), donc f′(x) = 1 − e^(1 − x). Elle s'annule en 1 ; pour x > 1, 1 − x < 0, donc e^(1 − x) < 1 et f′(x) > 0 ; pour x < 1 c'est l'inverse. Son signe est celui de x − 1. Oublier le facteur −1 de l'exposant donne une somme toujours positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + e^(1 − x). Quel est le sens de variation de f, avec sa valeur au point où il change ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "décroît puis croît, avec f(1) = 1"
+        },
+        {
+          "id": "b",
+          "text": "croît puis décroît, avec f(1) = 2"
+        },
+        {
+          "id": "c",
+          "text": "croît puis décroît, avec f(1) = 1"
+        },
+        {
+          "id": "d",
+          "text": "décroît puis croît, avec f(1) = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivée 1 − e^(1 − x) est négative avant 1 et positive après : f décroît sur [0 ; 1] puis croît sur [1 ; +∞[. Le minimum vaut f(1) = 1 + e⁰ = 2. Écrire e⁰ = 0 donne 1, et lire le signe à l'envers inverse les variations. En 0, f vaut e.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x + e^(1 − x) est le coût de fabrication, en milliers de dinars, de x centaines de pièces mécaniques, et un lot de 100 pièces se vend 2 000 dinars. Si g(x) désigne le gain algébrique, en milliers de dinars, pour x centaines de pièces vendues, quelle écriture conduit à g(x) = x − e^(1 − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) = 2x − f(x)"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = 2000x − f(x)",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "c",
+          "text": "g(x) = f(x) − 2x"
+        },
+        {
+          "id": "d",
+          "text": "g(x) = f(x) − 2000x",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le gain est la recette moins le coût. Une centaine de pièces se vend 2 000 dinars, soit 2 milliers de dinars, donc x centaines rapportent 2x milliers. Ainsi g(x) = 2x − x − e^(1 − x) = x − e^(1 − x). Écrire 2000x mélange dinars et milliers de dinars ; retrancher la recette du coût change le signe du gain.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x + e^(1 − x). On pose g(x) = x − e^(1 − x) et on vérifie que g(x) = (x − 1) + f′(x). Quel est le signe de g sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "positif sur [0 ; 1[, nul en 1, négatif ensuite"
+        },
+        {
+          "id": "b",
+          "text": "négatif sur [0 ; e[, nul en e, positif ensuite"
+        },
+        {
+          "id": "c",
+          "text": "négatif sur [0 ; 1[, nul en 1, positif ensuite"
+        },
+        {
+          "id": "d",
+          "text": "positif sur [0 ; +∞[, sans jamais s'annuler"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux termes de la somme ont le même signe : x − 1, et f′(x), qui est du signe de x − 1. Donc g(x) < 0 pour x < 1, g(1) = 0 et g(x) > 0 pour x > 1. Le nombre e est la valeur de f en 0, pas un zéro de g, et g(0) = −e est négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = x + e^(1 − x) est le coût de fabrication, en milliers de dinars, de x centaines de pièces mécaniques, et un lot de 100 pièces se vend 2 000 dinars. Toutes les pièces fabriquées sont vendues et le gain en milliers de dinars est g(x) = x − e^(1 − x). Quel nombre minimal de pièces faut-il fabriquer pour réaliser un bénéfice ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 pièces"
+        },
+        {
+          "id": "b",
+          "text": "101 pièces"
+        },
+        {
+          "id": "c",
+          "text": "2 pièces"
+        },
+        {
+          "id": "d",
+          "text": "1 pièce"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction g est croissante, car g′(x) = 1 + e^(1 − x) > 0, et g(1) = 0 : il y a bénéfice pour x > 1, c'est-à-dire strictement plus de 100 pièces. Le minimum est 101 pièces, avec g(1,01) ≈ 0,02 millier de dinars. À 100 pièces le gain est nul, pas bénéficiaire ; et 1 ou 2 pièces confondent centaines et unités.",
+      "difficulty": 3
+    }
+  ]
+}

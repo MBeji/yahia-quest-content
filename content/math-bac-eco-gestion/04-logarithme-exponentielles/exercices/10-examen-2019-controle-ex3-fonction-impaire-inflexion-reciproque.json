@@ -1,0 +1,202 @@
+{
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 3 ⭐⭐⭐ : parité, branches infinies, point d'inflexion, tangente et fonction réciproque",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Quel calcul prouve que f est impaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(−x) = eˣ − e^(−x) + x = f(x)"
+        },
+        {
+          "id": "b",
+          "text": "f(−x) = e^(−x) − eˣ − x = −f(x)"
+        },
+        {
+          "id": "c",
+          "text": "f(−x) = −eˣ − e^(−x) − x = −f(x)"
+        },
+        {
+          "id": "d",
+          "text": "f(−x) = e^(−x) + eˣ − x = −f(x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On remplace x par −x partout : eˣ devient e^(−x), e^(−x) devient eˣ et x devient −x. Donc f(−x) = e^(−x) − eˣ − x, qui est l'opposé de f(x). Comme ℝ est symétrique par rapport à 0, f est impaire. Recopier l'expression de départ, ou changer le signe d'une exponentielle au lieu de son exposant, fausse le calcul.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On sait que f(x) et f(x)/x tendent vers +∞ quand x tend vers +∞. Que traduisent ces limites pour (C) en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "une branche parabolique de direction (O, i⃗)"
+        },
+        {
+          "id": "b",
+          "text": "une branche parabolique de direction y = x"
+        },
+        {
+          "id": "c",
+          "text": "une asymptote oblique d'équation y = x"
+        },
+        {
+          "id": "d",
+          "text": "une branche parabolique de direction (O, j⃗)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand f(x) tend vers l'infini et que le quotient f(x)/x tend aussi vers l'infini, la courbe monte plus vite que toute droite : la branche est parabolique de direction l'axe des ordonnées. La direction de l'axe des abscisses correspondrait à un quotient tendant vers 0 ; la droite y = x demanderait un quotient tendant vers 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Quelle est l'expression de f′(x) pour tout réel x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "eˣ + e^(−x) + 1"
+        },
+        {
+          "id": "b",
+          "text": "eˣ − e^(−x) + 1"
+        },
+        {
+          "id": "c",
+          "text": "eˣ + e^(−x) + x"
+        },
+        {
+          "id": "d",
+          "text": "eˣ − e^(−x) + x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La dérivée de e^(−x) est −e^(−x), donc celle de −e^(−x) est +e^(−x) ; la dérivée de x est 1. Ainsi f′(x) = eˣ + e^(−x) + 1, somme de trois termes strictement positifs : f′(x) > 0 sur ℝ. Oublier le facteur −1 de l'exposant change le signe du deuxième terme ; laisser x oublie de le dériver.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pourquoi l'origine O est-elle un point d'inflexion de (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f″(0) = 0, et cela suffit à conclure sans étudier le signe"
+        },
+        {
+          "id": "b",
+          "text": "f′(0) n'est pas nul, donc la tangente en O traverse (C)"
+        },
+        {
+          "id": "c",
+          "text": "f″(x) = eˣ − e^(−x) s'annule en 0 en changeant de signe"
+        },
+        {
+          "id": "d",
+          "text": "f(0) = 0 et f est impaire, ce qui suffit à toute courbe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La dérivée seconde est f″(x) = eˣ − e^(−x). Elle est négative pour x < 0, nulle en 0 et positive pour x > 0 : elle s'annule en changeant de signe, donc O est un point d'inflexion. Un zéro de f″ sans changement de signe ne suffit pas, comme pour x⁴ ; une tangente oblique ne traverse pas forcément la courbe ; et une droite impaire passant par O n'a pas d'inflexion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On note (T) la tangente à (C) au point O. Pour tracer (T), on cherche un second point : lequel lui appartient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 3)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 2)"
+        },
+        {
+          "id": "d",
+          "text": "(3 ; 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On a f(0) = 0, et la pente de (T) est le nombre dérivé en 0 : chacune des deux exponentielles y contribue pour 1 et le terme x pour 1, soit 3. La droite (T) a donc pour équation y = 3x et passe par (1 ; 3). Perdre le signe d'un terme exponentiel donne une pente 1, oublier de dériver x donne une pente 2, et le point (3 ; 1) échange les coordonnées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Quel argument montre que f réalise une bijection de ℝ sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue sur ℝ, impaire, et sa courbe passe par O"
+        },
+        {
+          "id": "b",
+          "text": "f est dérivable sur ℝ et elle prend la valeur 0 en x = 0"
+        },
+        {
+          "id": "c",
+          "text": "f est continue sur ℝ, et elle admet O pour centre de symétrie"
+        },
+        {
+          "id": "d",
+          "text": "f est continue, strictement monotone, de limites −∞ et +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une fonction continue et strictement monotone sur ℝ est une bijection de ℝ sur l'intervalle dont les bornes sont ses limites. Ici ces limites sont −∞ et +∞, donc l'image est ℝ tout entier. La continuité, l'imparité ou la valeur en un point ne disent pas que chaque réel a un antécédent unique : x ↦ x³ − x est impaire, continue, passe par O et n'est pas une bijection.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). La fonction f a une réciproque f⁻¹, de courbe (C′). On donne e ≈ 2,718 et 1/e ≈ 0,368. Quel point appartient à (C′) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3,35 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 ; 3,35)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 0,30)"
+        },
+        {
+          "id": "d",
+          "text": "(−3,35 ; 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On calcule f(1) = e − 1/e + 1 ≈ 2,718 − 0,368 + 1 = 3,35 : le point (1 ; 3,35) est sur (C). La courbe de la réciproque est la symétrique de (C) par rapport à la droite y = x, ce qui échange les coordonnées : (3,35 ; 1) est sur (C′). Prendre l'inverse de f(1) confond réciproque et inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = eˣ − e^(−x) + x, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). La fonction f a une réciproque f⁻¹. Que vaut (f⁻¹)′(0) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1/2"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Comme f(0) = 0, on a f⁻¹(0) = 0. La formule de la dérivée d'une réciproque donne (f⁻¹)′(0) = 1/f′(0), valable car f′(0) n'est pas nul. Or f′(0) = e⁰ + e⁰ + 1 = 3, donc (f⁻¹)′(0) = 1/3. Répondre 3 oublie de prendre l'inverse ; 1 ou 1/2 viennent d'une dérivée f′(0) mal calculée.",
+      "difficulty": 3
+    }
+  ]
+}
