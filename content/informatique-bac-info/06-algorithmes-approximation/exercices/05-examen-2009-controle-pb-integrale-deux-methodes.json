@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Dans la somme des trapèzes, les deux extrémités comptent pour moitié et chaque point intérieur 1 + i × h, pour i de 1 à n−1, compte une fois. On multiplie ensuite par h ✓. Sans la division par 2, les extrémités comptent double. Aller jusqu'à n ajoute un point au-delà de 2. Écrire f((i − 1) × h) parcourt [0 ; 1[ au lieu de ]1 ; 2[. L'erreur typique est d'oublier la borne de départ dans l'abscisse.",
+      "explanation": "Dans la somme des trapèzes, les deux extrémités comptent pour moitié et chaque point intérieur 1 + i × h, pour i de 1 à n−1, compte une fois. On multiplie ensuite par h ✓. Sans la division par 2, les extrémités comptent double. Aller jusqu'à n ajoute encore une fois f(2), déjà compté au départ. Écrire f((i − 1) × h) parcourt [0 ; 1[ au lieu de ]1 ; 2[. L'erreur typique est d'oublier la borne de départ dans l'abscisse.",
       "difficulty": 2
     },
     {
@@ -87,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "Pour que les réels tirés au hasard deviennent tous distincts"
+          "text": "Pour que la somme S1 compte exactement n termes"
         },
         {
           "id": "c",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Une fois V trié, chaque différence x(i+1) − xi est positive : les intervalles découpent [1 ; 2] bout à bout ✓. Sans tri, des largeurs seraient négatives et des zones comptées plusieurs fois. Le tri ne change aucune valeur : il ne rend rien distinct et n'égalise pas les largeurs. Il ne sert pas non plus à ordonner les images : f(x) = e^(−x²) est décroissante sur [1 ; 2].",
+      "explanation": "Une fois V trié, chaque différence x(i+1) − xi est positive : les intervalles découpent [1 ; 2] bout à bout ✓. Sans tri, des largeurs seraient négatives et des zones comptées plusieurs fois. Le tri ne change ni les valeurs ni leur nombre : S1 compte n termes avec ou sans lui, et les largeurs restent inégales. Il ne sert pas non plus à ordonner les images : f(x) = e^(−x²) est décroissante sur [1 ; 2].",
       "difficulty": 2
     },
     {

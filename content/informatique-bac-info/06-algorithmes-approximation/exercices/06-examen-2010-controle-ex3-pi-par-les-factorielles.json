@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "On calcule la somme S = T(0) + T(1) + T(2) + …, avec T(0) = 2. La boucle fait : n ← n + 1, puis Tprec ← T, T ← terme de rang n, S ← S + T.\n\nQuelle initialisation placer avant la boucle ?",
+      "prompt": "On calcule la somme S = T(0) + T(1) + T(2) + …, avec T(0) = 2. La boucle fait : n ← n + 1, puis Tprec ← T, T ← terme de rang n calculé à partir du terme précédent Tprec, S ← S + T.\n\nQuelle initialisation placer avant la boucle ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Avant la boucle, S contient déjà le terme de rang 0, soit 2, et T vaut ce terme. Comme la boucle augmente n avant de calculer, n part de 0 ✓. Avec S ← 0, le terme 2 manque dans la somme. Avec n ← 1, le premier terme calculé est celui de rang 2 : T(1) est sauté. Avec T ← 0, Tprec vaut 0 à la première passe : un test sur la différence des deux termes s'arrête aussitôt. L'erreur typique est d'oublier le premier terme.",
+      "explanation": "Avant la boucle, S contient déjà le terme de rang 0, soit 2, et T vaut ce terme. Comme la boucle augmente n avant de calculer, n part de 0 ✓. Avec S ← 0, le terme 2 manque dans la somme. Avec n ← 1, le premier terme calculé est celui de rang 2 : T(1) est sauté. Avec T ← 0, Tprec ne contient pas le terme de rang 0 : tous les termes calculés à partir de lui sont faux. L'erreur typique est d'oublier le premier terme.",
       "difficulty": 2
     },
     {

@@ -100,11 +100,11 @@
     },
     {
       "type": "multi",
-      "prompt": "La boucle ajoute les termes de x − x³/a² + x⁵/a⁴ − … et s'arrête quand l'écart entre deux sommes consécutives, en valeur absolue, devient inférieur à 10⁻⁴.\n\nPour quels couples (x ; a) finit-elle par s'arrêter ?",
+      "prompt": "La boucle ajoute les termes de x − x³/a² + x⁵/a⁴ − … et s'arrête quand l'écart entre deux sommes consécutives, en valeur absolue, devient inférieur à 10⁻⁴.\n\nRappel : quand on multiplie plusieurs fois de suite un nombre positif par q > 0, le résultat se rapproche de 0 si q < 1 et grandit si q > 1.\n\nPour quels couples (x ; a) finit-elle par s'arrêter ?",
       "options": [
         {
           "id": "a",
-          "text": "x = 1 ; a = 2"
+          "text": "x = 1 ; a = 3"
         },
         {
           "id": "b",
@@ -112,7 +112,7 @@
         },
         {
           "id": "c",
-          "text": "x = 2 ; a = 3"
+          "text": "x = 3 ; a = 4"
         },
         {
           "id": "d",
@@ -130,7 +130,7 @@
           "e"
         ]
       },
-      "explanation": "En valeur absolue, l'évolution des termes dépend du quotient x/a. Si x < a, les termes tendent vers 0 et la boucle s'arrête : c'est le cas de (1 ; 2), (2 ; 3) et (0,5 ; 1) ✓. Si x = a, tous les termes valent x en valeur absolue : l'écart reste égal à 2. Si x > a, ils grandissent. L'erreur typique est de croire que l'alternance des signes suffit pour s'arrêter.",
+      "explanation": "En valeur absolue, l'évolution des termes dépend du quotient x/a. Si x < a, les termes tendent vers 0 et la boucle s'arrête : c'est le cas de (1 ; 3), (3 ; 4) et (0,5 ; 1) ✓. Si x = a, tous les termes valent x en valeur absolue : l'écart reste égal à 2. Si x > a, ils grandissent. L'erreur typique est de croire que l'alternance des signes suffit pour s'arrêter.",
       "difficulty": 3
     }
   ]
