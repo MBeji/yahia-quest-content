@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : signe d'une auxiliaire, tangente d'inflexion et aire",
+  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : signe d'une auxiliaire, asymptote et aire",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -31,51 +31,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour courbe (C), et D : y = x + 1.\nQuelle est la position de (C) par rapport à D ?",
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour courbe (C), et D : y = x + 1.\nQuel argument prouve que D est asymptote à (C) en +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "au-dessus avant −1, au-dessous après −1"
+          "text": "f(x) et x + 1 tendent vers +∞"
         },
         {
           "id": "b",
-          "text": "au-dessous avant 0, au-dessus après 0"
+          "text": "f(x)/x tend vers 1, sans rien d'autre"
         },
         {
           "id": "c",
-          "text": "au-dessous avant −1, au-dessus après −1"
+          "text": "(x + 1)e^(−2x) tend vers 0"
         },
         {
           "id": "d",
-          "text": "au-dessus de D sur ℝ tout entier"
+          "text": "e^(−2x) reste toujours positif"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(x) − (x + 1) = (x + 1)e^(−2x) a le signe de x + 1, puisque l'exponentielle est positive ✓.",
+      "explanation": "D est asymptote quand l'écart f(x) − (x + 1) tend vers 0. Ici il vaut x·e^(−2x) + e^(−2x), dont les deux termes tendent vers 0 ✓. Avoir f(x)/x → 1 donne seulement une direction.",
       "difficulty": 2
     },
     {
-      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour dérivée f′(x) = 1 − (2x + 1)e^(−2x), et A(0 ; 2) est un point d'inflexion.\nQuelle est l'équation de la tangente en A ?",
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour dérivée f′(x) = g(x), avec g(x) ≥ 0 sur ℝ et g nulle seulement en 0.\nQue peut-on en déduire sur f ?",
       "options": [
         {
           "id": "a",
-          "text": "y = x + 2"
+          "text": "elle admet un minimum local en x = 0"
         },
         {
           "id": "b",
-          "text": "y = 2"
+          "text": "elle est strictement croissante sur ℝ"
         },
         {
           "id": "c",
-          "text": "y = 2x + 2"
+          "text": "elle décroît avant 0 puis croît après"
         },
         {
           "id": "d",
-          "text": "y = −x + 2"
+          "text": "elle admet un maximum local en x = 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "f′(0) = 1 − 1 = 0 : la tangente en A est horizontale, d'équation y = 2 ✓. Une courbe peut traverser une tangente horizontale.",
+      "explanation": "Une dérivée positive qui ne s'annule qu'en un point isolé donne une fonction strictement croissante ✓. En 0, f′ s'annule sans changer de signe : ce n'est pas un extremum.",
       "difficulty": 2
     },
     {
