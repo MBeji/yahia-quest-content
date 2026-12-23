@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 2 ⭐⭐⭐ : La suite de Perrin",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nCalculer U₉.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "U₃ = U₁ + U₀ = 3, U₄ = U₂ + U₁ = 2, U₅ = 3 + 2 = 5, U₆ = 2 + 3 = 5, U₇ = 5 + 2 = 7, U₈ = 5 + 5 = 10 et U₉ = 7 + 5 = 12 ✓. L'erreur typique est d'additionner les deux termes juste avant, comme pour Fibonacci.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nOn admet ceci : pour 2 < N < 1000, N est premier si et seulement si N divise le terme d'indice N.\nLe module Verif_pr a calculé u, le terme d'indice N. Quelle affectation donne le bon verdict ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verif_pr ← (N mod u = 0)"
+        },
+        {
+          "id": "b",
+          "text": "Verif_pr ← (u div N = 0)"
+        },
+        {
+          "id": "c",
+          "text": "Verif_pr ← (u mod N = 0)"
+        },
+        {
+          "id": "d",
+          "text": "Verif_pr ← (u mod N ≠ 0)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« N divise u » signifie que le reste de la division de u par N est nul : u mod N = 0 ✓. N mod u = 0 demande l'inverse : u divise N. u div N = 0 teste le quotient, nul seulement si u < N. u mod N ≠ 0 donne le verdict contraire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nDans une boucle sans tableau, avant de calculer Uₙ : t1 contient Uₙ₋₃, t2 contient Uₙ₋₂ et t3 contient Uₙ₋₁. Quelle suite d'instructions calcule Uₙ et prépare le tour suivant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "d ← t1 + t2 ; t1 ← t2 ; t2 ← t3 ; t3 ← d"
+        },
+        {
+          "id": "b",
+          "text": "d ← t2 + t3 ; t1 ← t2 ; t2 ← t3 ; t3 ← d"
+        },
+        {
+          "id": "c",
+          "text": "d ← t1 + t2 ; t2 ← t3 ; t1 ← t2 ; t3 ← d"
+        },
+        {
+          "id": "d",
+          "text": "d ← t1 + t3 ; t1 ← t2 ; t2 ← t3 ; t3 ← d"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Uₙ = Uₙ₋₃ + Uₙ₋₂, soit t1 + t2. On décale ensuite du plus ancien au plus récent : t1 ← t2, t2 ← t3, t3 ← d ✓. Les sommes t2 + t3 et t1 + t3 ne suivent pas la définition. Faire t2 ← t3 avant t1 ← t2 donne à t1 la valeur de t3 : l'ancien t2 est perdu.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nPour tester si la suite est géométrique sur [a, b], un élève commence par q ← U(a+1) / U(a). Pour quel entier a ≥ 0 ce calcul est-il impossible ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "La division est impossible quand U(a) vaut 0. Le seul terme nul est U₁ = 0 : la réponse est a = 1 ✓. Les termes suivants sont strictement positifs. L'erreur typique est de répondre 0, en confondant l'indice avec la valeur du terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLa fonction récursive Verif_geo (a, b, q) doit contrôler l'égalité U(n+1) = q × U(n) pour chaque n de [a, b], et pour aucun autre n.\nSi (condition) Alors Verif_geo ← Vrai\nSinon Si U(a+1) ≠ q * U(a) Alors Verif_geo ← Faux\nSinon Verif_geo ← FN Verif_geo (a+1, b, q)\nQuelle condition d'arrêt convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = b"
+        },
+        {
+          "id": "b",
+          "text": "a > b"
+        },
+        {
+          "id": "c",
+          "text": "a > b + 1"
+        },
+        {
+          "id": "d",
+          "text": "a ≥ b − 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut encore contrôler le rang n = b. On ne répond Vrai qu'une fois ce rang dépassé : a > b ✓. Avec a = b, le rang b n'est jamais contrôlé. Avec a ≥ b − 1, les rangs b − 1 et b sont oubliés. Avec a > b + 1, on contrôle en plus le rang b + 1, hors de l'intervalle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLes termes grandissent vite et dépassent la capacité d'un LongInt. Pour un N donné, on veut seulement le reste exact de la division du terme d'indice N par N. Dans la boucle, x et y sont les deux termes à additionner pour obtenir le nouveau terme z. Quelle affectation convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z ← (x + y) div N"
+        },
+        {
+          "id": "b",
+          "text": "z ← (x mod N) * (y mod N)"
+        },
+        {
+          "id": "c",
+          "text": "z ← x + y"
+        },
+        {
+          "id": "d",
+          "text": "z ← (x + y) mod N"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le reste d'une somme ne dépend que des restes des termes. En gardant à chaque pas (x + y) mod N, les valeurs restent inférieures à N et le dernier reste est exact ✓. Le quotient div N perd le reste. Le produit des restes remplace l'addition par une multiplication. La somme x + y finit par déborder, sans message avec les réglages par défaut.",
+      "difficulty": 3
+    }
+  ]
+}
