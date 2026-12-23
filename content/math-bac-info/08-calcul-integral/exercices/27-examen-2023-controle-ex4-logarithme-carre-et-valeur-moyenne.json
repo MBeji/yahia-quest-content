@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Exercice 4 ⭐⭐⭐ : tangente d'inflexion, primitive et valeur moyenne",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 27,
+  "questions": [
+    {
+      "prompt": "f(x) = (ln x)² − 1 est définie sur ]0 ; +∞[.\nComment la courbe se comporte-t-elle quand x → 0⁺ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "asymptote horizontale d'équation y = −1"
+        },
+        {
+          "id": "b",
+          "text": "asymptote verticale d'équation x = 0"
+        },
+        {
+          "id": "c",
+          "text": "elle tend vers le point (0 ; −1)"
+        },
+        {
+          "id": "d",
+          "text": "demi-tangente verticale au point O"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ln x → −∞, donc (ln x)² → +∞ : la droite x = 0 est asymptote ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f(x) = (ln x)² − 1, f′(x) = 2(ln x)/x, et I(e ; 0) est un point d'inflexion.\nQuelle est l'équation de la tangente en I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = (2/e)x − 2"
+        },
+        {
+          "id": "b",
+          "text": "y = (2/e)x + 2"
+        },
+        {
+          "id": "c",
+          "text": "y = (1/e)x − 1"
+        },
+        {
+          "id": "d",
+          "text": "y = 2x − 2e"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La pente est f′(e) = 2/e, et f(e) = 0 : y = (2/e)(x − e) = (2/e)x − 2 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On cherche une primitive de f(x) = (ln x)² − 1 sur ]0 ; +∞[.\nLaquelle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x(ln x)² − x"
+        },
+        {
+          "id": "b",
+          "text": "(ln x)³/3 − x"
+        },
+        {
+          "id": "c",
+          "text": "x(ln x + 1)²"
+        },
+        {
+          "id": "d",
+          "text": "x(ln x − 1)²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivée de x(ln x − 1)² est (ln x − 1)² + 2(ln x − 1) = (ln x)² − 1 ✓. On contrôle toujours en dérivant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (ln x)² − 1.\nQuelle est la valeur moyenne de f sur [1/e ; e] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4/e"
+        },
+        {
+          "id": "b",
+          "text": "4/(e² − 1)"
+        },
+        {
+          "id": "c",
+          "text": "−2/(e² − 1)"
+        },
+        {
+          "id": "d",
+          "text": "−4/(e² − 1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F(x) = x(ln x − 1)² donne ∫ f = F(e) − F(1/e) = 0 − 4/e. On divise par la longueur e − 1/e : −4/(e² − 1) ✓. La moyenne est négative, comme f entre 1/e et e.",
+      "difficulty": 3
+    }
+  ]
+}
