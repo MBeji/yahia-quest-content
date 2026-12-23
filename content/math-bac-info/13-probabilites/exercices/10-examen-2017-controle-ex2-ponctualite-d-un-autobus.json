@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2017 · session de contrôle · Exercice 2 ⭐⭐⭐ : conditionnelles et répétition",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Un autobus part à temps avec la probabilité 0,85, arrive à temps avec la probabilité 0,78, et les deux à la fois avec la probabilité 0,75. P désigne « il part à temps » et A « il arrive à temps ».\nSachant que l'autobus est parti à temps, quelle est la probabilité, arrondie au centième, qu'il arrive à temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,96"
+        },
+        {
+          "id": "b",
+          "text": "0,75"
+        },
+        {
+          "id": "c",
+          "text": "0,88"
+        },
+        {
+          "id": "d",
+          "text": "0,66"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(A/P) = p(P ∩ A)/p(P) = 0,75/0,85 ≈ 0,88 ✓. Le nombre 0,96 est p(P/A), la probabilité dans l'autre sens, et 0,75 est la probabilité de l'intersection.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un autobus part à temps avec la probabilité 0,85, arrive à temps avec la probabilité 0,78, et les deux à la fois avec la probabilité 0,75. P désigne « il part à temps » et A « il arrive à temps ».\nQuelle est la probabilité que l'autobus ne parte pas à temps et arrive à temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,22"
+        },
+        {
+          "id": "b",
+          "text": "0,03"
+        },
+        {
+          "id": "c",
+          "text": "0,15"
+        },
+        {
+          "id": "d",
+          "text": "0,10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A est la réunion disjointe de P ∩ A et de P̅ ∩ A, donc p(P̅ ∩ A) = p(A) − p(P ∩ A) = 0,78 − 0,75 = 0,03 ✓. Multiplier p(P̅) par p(A) supposerait les événements indépendants.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un autobus part à temps avec la probabilité 0,85, arrive à temps avec la probabilité 0,78, et les deux à la fois avec la probabilité 0,75. P désigne « il part à temps » et A « il arrive à temps ».\nSachant que l'autobus n'est pas arrivé à temps, quelle est la probabilité, arrondie au centième, qu'il soit parti à temps ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,22"
+        },
+        {
+          "id": "b",
+          "text": "0,12"
+        },
+        {
+          "id": "c",
+          "text": "0,55"
+        },
+        {
+          "id": "d",
+          "text": "0,45"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(P ∩ A̅) = 0,85 − 0,75 = 0,10 et p(A̅) = 1 − 0,78 = 0,22, donc p(P/A̅) = 0,10/0,22 ≈ 0,45 ✓. Le nombre 0,12 est p(A̅/P), la probabilité dans l'autre sens, et 0,55 est p(P̅/A̅).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un autobus arrive à temps avec la probabilité 0,78. Un ouvrier le prend 6 jours, les résultats des jours étant indépendants.\nQuelle est la probabilité, arrondie au millième, qu'il arrive en retard au plus une fois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,606"
+        },
+        {
+          "id": "b",
+          "text": "0,381"
+        },
+        {
+          "id": "c",
+          "text": "0,003"
+        },
+        {
+          "id": "d",
+          "text": "0,394"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nombre de retards suit ℬ(6 ; 0,22). p(au plus un retard) = 0,78⁶ + 6 × 0,22 × 0,78⁵ ≈ 0,225 + 0,381 = 0,606 ✓. « Au plus une fois » réunit zéro retard et un seul retard.",
+      "difficulty": 3
+    }
+  ]
+}
