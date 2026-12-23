@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2019 · session principale · Exercice 3 ⭐⭐⭐ : limites avec ln, signe d'une somme de deux termes, primitive et aire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = (x − 1) ln x, de courbe (C) dans un repère orthonormé. En étudiant chacun des deux facteurs quand x tend vers 0 par valeurs positives, que trouve-t-on pour la courbe près de l'axe des ordonnées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ : la droite x = 0 est asymptote"
+        },
+        {
+          "id": "b",
+          "text": "0 : la courbe arrive au point O"
+        },
+        {
+          "id": "c",
+          "text": "+∞ : la droite y = 0 est asymptote"
+        },
+        {
+          "id": "d",
+          "text": "+∞ : la droite x = 0 est asymptote"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x − 1 tend vers −1 et ln x vers −∞ : le produit de deux négatifs tend vers +∞. La droite x = 0 est alors asymptote verticale ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = (x − 1) ln x, de courbe (C) dans un repère orthonormé. En +∞, quelles sont les limites de f(x) et de f(x)/x, et la branche infinie de (C) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞ et 1 : branche parabolique de direction y = x"
+        },
+        {
+          "id": "b",
+          "text": "+∞ et +∞ : branche parabolique de direction (O, j⃗)"
+        },
+        {
+          "id": "c",
+          "text": "+∞ et 0 : branche parabolique de direction (O, i⃗)"
+        },
+        {
+          "id": "d",
+          "text": "+∞ et +∞ : branche parabolique de direction (O, i⃗)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) → +∞ comme produit de deux limites +∞. f(x)/x = (1 − 1/x) ln x → +∞ : la branche est parabolique, de direction l'axe des ordonnées ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = (x − 1) ln x, de courbe (C) dans un repère orthonormé. f′(x) = ln x + (x − 1)/x. Pourquoi peut-on en déduire le signe de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln x et (x − 1)/x ont même signe sur ]0 ; +∞[ : la somme garde ce signe"
+        },
+        {
+          "id": "b",
+          "text": "ln x et (x − 1)/x sont de signes contraires : la somme suit celui de ln x"
+        },
+        {
+          "id": "c",
+          "text": "ln x et (x − 1)/x sont tous deux croissants : leur somme reste positive"
+        },
+        {
+          "id": "d",
+          "text": "ln x et (x − 1)/x sont tous deux positifs : leur somme est positive"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur ]0 ; 1[, ln x < 0 et (x − 1)/x < 0 ; sur ]1 ; +∞[, les deux sont positifs. La somme de deux nombres de même signe a ce signe ✓. Une fonction croissante n'est pas pour autant positive.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = (x − 1) ln x, de courbe (C) dans un repère orthonormé. Quel est le tableau de variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante sur ]0 ; 1], décroissante ensuite ; maximum f(1) = 0"
+        },
+        {
+          "id": "b",
+          "text": "Décroissante sur ]0 ; e], croissante ensuite ; minimum f(e) = e − 1"
+        },
+        {
+          "id": "c",
+          "text": "Décroissante sur ]0 ; 1], croissante ensuite ; minimum f(1) = 0"
+        },
+        {
+          "id": "d",
+          "text": "Croissante sur ]0 ; e], décroissante ensuite ; maximum f(e) = e − 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = ln x + (x − 1)/x est négative avant 1, positive après et nulle en 1. Donc f décroît puis croît, avec un minimum f(1) = 0 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit u(x) = (x²/2 − x) ln x sur ]0 ; +∞[. Quelle est u′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x − 1) ln x + x − 1"
+        },
+        {
+          "id": "b",
+          "text": "(x − 1)/x"
+        },
+        {
+          "id": "c",
+          "text": "(x − 1) ln x + x²/2 − x"
+        },
+        {
+          "id": "d",
+          "text": "(x − 1) ln x + x/2 − 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Produit : u′(x) = (x − 1) ln x + (x²/2 − x) × (1/x) = (x − 1) ln x + x/2 − 1 ✓. Dériver un produit demande les deux termes ; dériver ln x en 1 laisse x²/2 − x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur ]0 ; +∞[ par f(x) = (x − 1) ln x, de courbe (C) dans un repère orthonormé. La fonction F(x) = (x²/2 − x) ln x − x²/4 + x est une primitive de f. Quelle est l'aire, en unités d'aire, du domaine limité par (C), l'axe des abscisses et les droites x = 1 et x = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(e² − 3)/4"
+        },
+        {
+          "id": "b",
+          "text": "(e² − 4)/4"
+        },
+        {
+          "id": "c",
+          "text": "(e² + 3)/4"
+        },
+        {
+          "id": "d",
+          "text": "(3e² − 5)/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f ≥ 0 sur [1 ; e]. F(e) = e²/2 − e − e²/4 + e = e²/4 et F(1) = 3/4. L'aire vaut F(e) − F(1) = (e² − 3)/4 ✓. Changer le signe du terme en x² conduit à (3e² − 5)/4, et additionner les deux valeurs à (e² + 3)/4.",
+      "difficulty": 3
+    }
+  ]
+}

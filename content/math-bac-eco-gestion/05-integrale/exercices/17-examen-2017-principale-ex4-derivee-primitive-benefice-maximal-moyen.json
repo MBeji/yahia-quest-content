@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2017 · session principale · Exercice 4 ⭐⭐⭐ : dérivée et primitive avec exponentielle, bénéfice maximal, seuil de perte et valeur moyenne",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Soit f définie sur [1 ; +∞[ par f(x) = (4 − x) eˣ − 5. Quelle est la limite de f en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "−5"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Quand x tend vers +∞, 4 − x tend vers −∞ et eˣ vers +∞ : le produit tend vers −∞, et retrancher 5 ne change rien ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f définie sur [1 ; +∞[ par f(x) = (4 − x) eˣ − 5. Quelle est l'expression de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (3 − x) eˣ"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = −eˣ"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (5 − x) eˣ"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (3 − x) eˣ − 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Produit : f′(x) = (−1) × eˣ + (4 − x) eˣ = (3 − x) eˣ. La constante −5 a une dérivée nulle ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f définie sur [1 ; +∞[ par f(x) = (4 − x) eˣ − 5. La fonction F(x) = (5 − x) eˣ − 5x est une primitive de f. Que vaut I, l'intégrale de f entre 1 et 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I = e⁴ − 4e − 25"
+        },
+        {
+          "id": "b",
+          "text": "I = e⁴ − 4e"
+        },
+        {
+          "id": "c",
+          "text": "I = e⁴ − 20"
+        },
+        {
+          "id": "d",
+          "text": "I = e⁴ − 4e − 15"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "F(4) = e⁴ − 20 et F(1) = 4e − 5. Donc I = F(4) − F(1) = e⁴ − 4e − 15 ✓. S'arrêter à F(4) oublie la borne 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise produit chaque jour x centaines d'objets, avec 1 ≤ x ≤ 5, et son bénéfice, en milliers de dinars, est f(x) = (4 − x) eˣ − 5. On donne e³ ≈ 20,0855. Combien d'objets faut-il produire par jour pour un bénéfice maximal, et quel est ce bénéfice à un dinar près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "300 objets ; 20 086 dinars"
+        },
+        {
+          "id": "b",
+          "text": "300 objets ; 15 086 dinars"
+        },
+        {
+          "id": "c",
+          "text": "400 objets ; 15 086 dinars"
+        },
+        {
+          "id": "d",
+          "text": "400 objets ; 20 086 dinars"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = (3 − x) eˣ est positive avant 3 et négative après : le maximum est f(3) = e³ − 5 ≈ 15,0855 milliers de dinars, pour 3 centaines d'objets, soit 300 objets et 15 086 dinars ✓. Oublier le −5 donne 20 086 dinars.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise produit chaque jour x centaines d'objets, avec 1 ≤ x ≤ 5, et son bénéfice, en milliers de dinars, est f(x) = (4 − x) eˣ − 5. On donne f(3,89) ≈ 0,38 et f(3,90) ≈ −0,06. Quel est le plus grand nombre d'objets que l'entreprise peut produire par jour sans perdre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "390 objets"
+        },
+        {
+          "id": "b",
+          "text": "300 objets"
+        },
+        {
+          "id": "c",
+          "text": "389 objets"
+        },
+        {
+          "id": "d",
+          "text": "500 objets"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(1) = 3e − 5 > 0, f croît jusqu'à 3 puis décroît. Le bénéfice ne s'annule donc qu'une fois, en un réel entre 3,89 et 3,90, et devient négatif ensuite. Le dernier nombre entier d'objets sans perte est 389 ✓ : à 390 objets, le bénéfice est déjà négatif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise produit chaque jour x centaines d'objets, avec 1 ≤ x ≤ 5, et son bénéfice, en milliers de dinars, est f(x) = (4 − x) eˣ − 5. On donne F(x) = (5 − x) eˣ − 5x, primitive de f, e ≈ 2,71828 et e⁴ ≈ 54,598. Quel est, à un dinar près, le bénéfice moyen pour une production de 100 à 400 objets par jour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 575 dinars"
+        },
+        {
+          "id": "b",
+          "text": "28 725 dinars"
+        },
+        {
+          "id": "c",
+          "text": "7 181 dinars"
+        },
+        {
+          "id": "d",
+          "text": "11 533 dinars"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On divise l'intégrale de f sur [1 ; 4], soit F(4) − F(1), par la longueur 4 − 1 = 3 : on obtient environ 9,575 milliers de dinars, soit 9 575 dinars ✓. Sans la division, on a 28 725 dinars ; diviser par 4 donne 7 181 dinars ; oublier F(1) donne 11 533 dinars.",
+      "difficulty": 3
+    }
+  ]
+}
