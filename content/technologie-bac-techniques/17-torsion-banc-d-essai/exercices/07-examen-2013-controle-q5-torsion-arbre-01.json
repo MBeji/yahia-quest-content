@@ -42,7 +42,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Unité de moulage : l'arbre d'entrée (01) du mécanisme de déplacement, poutre cylindrique pleine, est sollicité à la torsion simple par le couple moteur Cmt2 = 30 N·m.\nG = 80 000 N/mm² ; angle unitaire de torsion admissible θmax = 1 °/m.\nUn élève cherche le diamètre minimal par la condition de rigidité et trouve environ 7,9 mm, alors que sa formule d⁴ ≥ 32 × C / (π × G × θmax) est juste et que le couple est bien en N·mm. Quelle erreur explique son résultat ?",
+      "prompt": "Unité de moulage : l'arbre d'entrée (01) du mécanisme de déplacement, poutre cylindrique pleine, est sollicité à la torsion simple par le couple moteur Cmt2 = 30 N·m.\nG = 80 000 N/mm² ; angle unitaire de torsion admissible θmax = 1 °/m.\nUn élève cherche le diamètre minimal par la condition de rigidité et trouve environ 7,9 mm, alors que sa formule d⁴ ≥ 32 × C / (π × G × θmax) est juste et que le couple est bien en N·mm. Prolongement du sujet : quelle erreur explique son résultat ?",
       "options": [
         {
           "id": "a",
@@ -67,13 +67,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de moulage : l'arbre d'entrée (01) du mécanisme de déplacement, poutre cylindrique pleine, est sollicité à la torsion simple par le couple moteur Cmt2 = 30 N·m.\nOn retient d = 22 mm, G = 80 000 N/mm², θmax = 1 °/m.\nQuel couple maximal cet arbre peut-il transmettre sans dépasser θmax, en N·m, arrondi au dixième ?",
+      "prompt": "Unité de moulage : l'arbre d'entrée (01) du mécanisme de déplacement, poutre cylindrique pleine, est sollicité à la torsion simple par le couple moteur Cmt2 = 30 N·m.\nG = 80 000 N/mm² ; θmax = 1 °/m. Calcule le diamètre minimal de l'arbre pour respecter la condition de rigidité, en mm, arrondi au dixième par excès.",
       "answerKey": {
-        "value": 32.1,
-        "tolerance": 0.3,
-        "unit": "N·m"
+        "value": 21.7,
+        "tolerance": 0.08,
+        "unit": "mm"
       },
-      "explanation": "I₀ = π × 22⁴ / 32 ≈ 22 998 mm⁴ et θmax = π / 180 / 1 000 rad/mm. C = G × θmax × I₀ ≈ 32 110 N·mm, soit 32,1 N·m : supérieur aux 30 N·m appliqués, la rigidité est assurée.",
+      "explanation": "θmax = π / 180 / 1 000 rad/mm et C = 30 000 N·mm. d⁴ ≥ 32 × C / (π × G × θmax) donne d ≥ 21,63 mm, soit 21,7 mm par excès.",
       "difficulty": 3
     }
   ]
