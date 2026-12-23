@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**122 subjects · 1289 chapters · 7120 exercises · 6 themes · 0 stub(s)**
+**122 subjects · 1289 chapters · 7144 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
