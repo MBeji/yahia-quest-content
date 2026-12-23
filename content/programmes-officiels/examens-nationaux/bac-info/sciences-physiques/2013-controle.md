@@ -121,6 +121,8 @@ Lorsque la tension **u_EM(t)**, aux bornes du condensateur, atteint les valeurs 
 – u_SM : créneau symétrique à +6 carreaux (+15 V) de t = 0 à 4 carreaux (0,16 ms), à −6 carreaux (−15 V) de 0,16 à 0,32 ms, à +15 V de 0,32 à 0,48 ms, à −15 V de 0,48 à 0,64 ms.
 – u_EM : charges et décharges exponentielles entre −4 carreaux (−10 V) et +4 carreaux (+10 V) : −10 V à t = 0, +10 V à 0,16 ms, −10 V à 0,32 ms, +10 V à 0,48 ms, −10 V à 0,64 ms.]
 
+[Ambiguïté signalée : le quadrillage imprimé porte des traits foncés tous les deux petits carreaux, et « 1 carreau » n'est pas défini. Lecture retenue : le petit carreau (U_sat = 15 V, U_HB = 10 V, T = 0,32 ms, R ≈ 9,94 kΩ). Avec le grand carreau : U_sat = 7,5 V, U_HB = 5 V, T = 0,16 ms, R ≈ 4,97 kΩ ; R₁ = 10 kΩ dans les deux cas.]
+
 En exploitant les chronogrammes de la figure **7**, déterminer :
    a- les valeurs de **U_sat**, **U_HB** et **U_BH** ;
    b- la période **T** de la tension **u_SM(t)** produite par le multivibrateur.
