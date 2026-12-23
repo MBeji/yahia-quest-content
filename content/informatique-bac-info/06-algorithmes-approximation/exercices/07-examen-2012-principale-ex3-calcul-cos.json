@@ -1,0 +1,111 @@
+{
+  "title": "🏛️ Bac 2012 principale · Exercice 3 ⭐⭐⭐ : Calculer Cos(x)",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "On approche le cosinus : cos(x) = 1 − x²/2! + x⁴/4! − x⁶/6! + …. Puissance(x, k) rend x à la puissance k et Fact(k) rend k!. Le terme de rang 0 vaut 1.\n\nQuelle expression donne, sans son signe, le terme de rang i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puissance(x, i) / Fact(2×i)"
+        },
+        {
+          "id": "b",
+          "text": "Puissance(x, 2×i) / Fact(i)"
+        },
+        {
+          "id": "c",
+          "text": "Puissance(x, 2×i+1) / Fact(2×i+1)"
+        },
+        {
+          "id": "d",
+          "text": "Puissance(x, 2×i) / Fact(2×i)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les exposants et les factorielles valent 0, 2, 4, 6 : pour le rang i, les deux valent 2i ✓. Vérification : le rang 1 donne x²/2!. Deux écritures gardent i à la place de 2i dans la puissance ou dans la factorielle. Les exposants 2i+1 sont ceux du sinus. L'erreur typique est de confondre le rang du terme avec son exposant.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un élève programme cos(x) = 1 − x²/2! + x⁴/4! − x⁶/6! + … avec ce code, où Terme(i) rend le terme de rang i sans son signe :\n\nS2 ← 1 ; i ← 0 ; signe ← 1\nRépéter\n  S1 ← S2 ; i ← i + 1 ; signe ← −signe\n  S2 ← S1 + signe × Terme(i)\nJusqu'à (S2 − S1) < 1E-4\nAfficher (S2)\n\nQu'affiche-t-il pour x = 1 ?",
+      "answerKey": {
+        "value": 0.5
+      },
+      "explanation": "Première passe : i = 1, le terme vaut −1/2, donc S1 = 1 et S2 = 0,5. La différence S2 − S1 = −0,5 est négative, donc inférieure à 10⁻⁴ : la boucle s'arrête et affiche 0,5 ✓. Il manque la valeur absolue. L'erreur typique est de supposer que la différence entre deux sommes est toujours positive.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On approche cos(1) par 1 − 1/2! + 1/4! − 1/6! + … On a 2! = 2, 4! = 24, 6! = 720, 8! = 40 320 et 10! = 3 628 800. La boucle ajoute un terme par passe et s'arrête quand l'écart entre deux sommes consécutives, en valeur absolue, devient inférieur à 10⁻⁴.\n\nCombien de passes fait-elle ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "passes"
+      },
+      "explanation": "L'écart après une passe est la valeur absolue du terme ajouté. On a 1/2 = 0,5 ; 1/24 ≈ 0,0417 ; 1/720 ≈ 0,0014 ; puis 1/40320 ≈ 0,000025, qui passe sous 0,0001. La boucle fait 4 passes ✓. L'erreur typique est de compter aussi le terme 1, ajouté avant la boucle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour éviter Puissance et Fact, on garde dans T le terme courant de cos(x) = 1 − x²/2! + x⁴/4! − x⁶/6! + …, signe compris, avec T = 1 au rang 0. La variable i est le rang du nouveau terme.\n\nQuelle instruction calcule ce nouveau terme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T ← −T × x × x / (2 × i)"
+        },
+        {
+          "id": "b",
+          "text": "T ← −T × x × x / (2 × i × (2 × i + 1))"
+        },
+        {
+          "id": "c",
+          "text": "T ← −T × x × x / ((2 × i − 1) × 2 × i)"
+        },
+        {
+          "id": "d",
+          "text": "T ← −T × x × x / (2 × i − 1) × (2 × i)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour passer du rang i−1 au rang i, on multiplie par x², on change le signe et on complète la factorielle avec (2i−1) et 2i ✓. Diviser par 2i seul oublie un facteur. La forme avec 2i+1 est celle du sinus. Sans les parenthèses, on divise par 2i−1 puis on multiplie par 2i. L'erreur typique est ce défaut de parenthèses.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On approche le cosinus avec cos(x) = 1 − x²/2! + x⁴/4! − x⁶/6! + … pour x = 0,5. La boucle ajoute un terme par passe et s'arrête quand l'écart entre deux sommes consécutives, en valeur absolue, devient inférieur à 10⁻⁴.\n\nQuelle valeur affiche le programme, arrondie à 4 chiffres après la virgule ?",
+      "answerKey": {
+        "value": 0.8776,
+        "tolerance": 0.0001
+      },
+      "explanation": "Passe 1 : S = 1 − 0,125 = 0,875. Passe 2 : S = 0,875 + 0,0625/24 ≈ 0,877604, écart 0,0026. Passe 3 : on retire 0,015625/720 ≈ 0,000022, écart inférieur à 0,0001 : arrêt. S ≈ 0,877582, soit 0,8776 ✓. L'erreur typique est d'oublier la valeur absolue : la boucle s'arrêterait dès la première passe, sur 0,875.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Terme(i) rend le terme de rang i, sans son signe, de 1, x²/2!, x⁴/4!, … Un élève écrit, avec signe initialisé DANS la boucle :\n\nS2 ← 1 ; i ← 0\nRépéter\n  signe ← 1\n  S1 ← S2 ; i ← i + 1 ; signe ← −signe\n  S2 ← S1 + signe × Terme(i)\nJusqu'à Abs (S2 − S1) < 1E-4\n\nDe quelle somme ce programme calcule-t-il une valeur approchée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − x²/2! + x⁴/4! − x⁶/6! + …"
+        },
+        {
+          "id": "b",
+          "text": "1 − x²/2! − x⁴/4! − x⁶/6! − …"
+        },
+        {
+          "id": "c",
+          "text": "1 + x²/2! + x⁴/4! + x⁶/6! + …"
+        },
+        {
+          "id": "d",
+          "text": "1 − x²/2! + x⁴/4! + x⁶/6! + …"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À chaque passe, signe est remis à 1 puis changé en −1. Tous les termes ajoutés par la boucle sont donc soustraits : 1 − x²/2! − x⁴/4! − … ✓. Le signe n'alterne que s'il est initialisé une seule fois, avant la boucle. L'erreur typique est de croire que signe ← −signe suffit à alterner.",
+      "difficulty": 3
+    }
+  ]
+}

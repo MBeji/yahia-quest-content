@@ -1,0 +1,155 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 1 ⭐⭐ : QCM sur les probabilités, une primitive et une intégrale",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "Une classe compte 18 filles et 12 garçons. Le tiers des garçons et la moitié des filles aiment les mathématiques. On choisit un élève au hasard ; F désigne « l'élève est une fille » et M « l'élève aime les mathématiques ».\nQue vaut p(F) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3"
+        },
+        {
+          "id": "b",
+          "text": "3/5"
+        },
+        {
+          "id": "c",
+          "text": "2/5"
+        },
+        {
+          "id": "d",
+          "text": "1/2",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La classe compte 18 + 12 = 30 élèves, dont 18 filles : p(F) = 18/30 = 3/5. Le quotient 12/18 compare les garçons aux filles, et 2/5 est la part des garçons dans la classe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une classe compte 18 filles et 12 garçons. Le tiers des garçons et la moitié des filles aiment les mathématiques. On choisit un élève au hasard ; F désigne « l'élève est une fille » et M « l'élève aime les mathématiques ».\nL'élève choisi est un garçon. Quelle est la probabilité qu'il aime les mathématiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "2/3"
+        },
+        {
+          "id": "c",
+          "text": "2/15"
+        },
+        {
+          "id": "d",
+          "text": "1/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Savoir que l'élève est un garçon restreint le monde aux 12 garçons, dont 4 aiment les mathématiques : p(M/F̄) = 4/12 = 1/3. Le nombre 4/30 = 2/15 est la probabilité d'être un garçon qui aime les mathématiques, calculée sur toute la classe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une classe compte 18 filles et 12 garçons. Le tiers des garçons et la moitié des filles aiment les mathématiques. On choisit un élève au hasard ; F désigne « l'élève est une fille » et M « l'élève aime les mathématiques ».\nQue vaut p(M) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13/30"
+        },
+        {
+          "id": "b",
+          "text": "3/10"
+        },
+        {
+          "id": "c",
+          "text": "5/6"
+        },
+        {
+          "id": "d",
+          "text": "12/30"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La moitié des 18 filles font 9 élèves et le tiers des 12 garçons en fait 4, soit 13 élèves sur 30 : p(M) = 13/30. La valeur 3/10 ne compte que les filles ; 5/6 additionne les deux proportions sans les pondérer, et 12/30 applique à chaque taux le poids de l'autre groupe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une classe compte 18 filles et 12 garçons. Le tiers des garçons et la moitié des filles aiment les mathématiques. On choisit un élève au hasard ; F désigne « l'élève est une fille » et M « l'élève aime les mathématiques ».\nL'élève choisi aime les mathématiques. Quelle est la probabilité que ce soit une fille ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "3/10"
+        },
+        {
+          "id": "c",
+          "text": "9/13"
+        },
+        {
+          "id": "d",
+          "text": "4/13"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Parmi les 9 + 4 = 13 élèves qui aiment les mathématiques, 9 sont des filles : p(F/M) = 9/13. La valeur 1/2 est p(M/F), le conditionnement dans l'autre sens ; 3/10 = 9/30 est p(F ∩ M) ; 4/13 est la part des garçons.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (2x + 1)/(2x). Une primitive F de f sur ]0 ; +∞[ a pour expression :",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(x) = x + (1/2) ln(x)"
+        },
+        {
+          "id": "b",
+          "text": "F(x) = (x² + x)/x²"
+        },
+        {
+          "id": "c",
+          "text": "F(x) = x + ln(2x)"
+        },
+        {
+          "id": "d",
+          "text": "F(x) = (x² + x) × (1/2) ln(x)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En séparant la fraction, f(x) = 1 + 1/(2x) = 1 + (1/2) × (1/x). Une primitive est donc x + (1/2) ln(x). On vérifie en dérivant : x + ln(2x) donnerait 1 + 1/x, et ni le quotient ni le produit de deux primitives ne donnent une primitive d'un quotient ou d'un produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la valeur de l'intégrale I = ∫ de −1 à 1 de x e^(x²) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "(1/2)(e − 1/e)"
+        },
+        {
+          "id": "c",
+          "text": "e − 1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une primitive de x e^(x²) est (1/2) e^(x²), car la dérivée de x² est 2x. Donc I = (1/2) e^(1) − (1/2) e^(1) = 0, puisque (−1)² = 1. La valeur (1/2)(e − 1/e) remplace (−1)² par −1. La valeur e − 1 double l'intégrale de 0 à 1 comme si la fonction était paire, alors qu'elle est impaire.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "title": "🏛️ Bac 2017 contrôle · Exercice 3 ⭐⭐⭐ : La constante de Brun",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La constante de Brun est la somme des inverses des nombres premiers jumeaux, c'est-à-dire des couples de premiers (p ; p+2) :\nB = (1/3 + 1/5) + (1/5 + 1/7) + (1/11 + 1/13) + (1/17 + 1/19) + (1/29 + 1/31) + …\n\nQuels couples apparaissent plus loin dans cette série ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(41 ; 43)"
+        },
+        {
+          "id": "b",
+          "text": "(51 ; 53)"
+        },
+        {
+          "id": "c",
+          "text": "(71 ; 73)"
+        },
+        {
+          "id": "d",
+          "text": "(89 ; 91)"
+        },
+        {
+          "id": "e",
+          "text": "(101 ; 103)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Il faut que les deux nombres soient premiers. 41 et 43, 71 et 73, 101 et 103 le sont. 51 = 3 × 17 et 91 = 7 × 13 ne le sont pas. L'erreur typique est de vérifier un seul des deux nombres, ou de croire premier tout nombre impair.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On calcule une somme de termes positifs de plus en plus petits. À chaque passe, S1 reçoit S2, puis S2 reçoit S1 augmenté du terme suivant.\nOn s'arrête quand deux sommes consécutives diffèrent de moins de epsilon.\n\nQuelle fin de boucle traduit cette règle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jusqu'à (S1 − S2) < epsilon"
+        },
+        {
+          "id": "b",
+          "text": "Jusqu'à (S2 − S1) > epsilon"
+        },
+        {
+          "id": "c",
+          "text": "Jusqu'à S2 < epsilon"
+        },
+        {
+          "id": "d",
+          "text": "Jusqu'à (S2 − S1) < epsilon"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les termes sont positifs, donc S2 − S1 est positif : c'est le dernier terme ajouté. S1 − S2 est négatif et passe le test dès la première passe. S2 grandit : ce n'est pas lui qui devient petit. L'erreur typique est d'inverser la soustraction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction Premier(n) dit si n est premier. La variable p est impaire : p et p+2 forment le dernier couple de premiers jumeaux traité (au départ, p = 1).\nOn veut donner à p le premier nombre du couple suivant.\n\nQuel traitement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter p ← p + 2 Jusqu'à Premier(p) OU Premier(p+2)"
+        },
+        {
+          "id": "b",
+          "text": "Répéter p ← p + 2 Jusqu'à Premier(p) ET Premier(p+2)"
+        },
+        {
+          "id": "c",
+          "text": "Tant que Premier(p) ET Premier(p+2) Faire p ← p + 2"
+        },
+        {
+          "id": "d",
+          "text": "Répéter p ← p + 2 Jusqu'à Premier(p)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut avancer au moins d'un cran, puis continuer jusqu'à ce que p ET p+2 soient premiers tous les deux. Avec OU ou avec un seul test, p = 7 est accepté alors que 9 n'est pas premier. La boucle Tant que ne démarre pas avec p = 1. L'erreur typique est d'écrire OU à la place de ET.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fonction Brun additionne les termes (1/p + 1/(p+2)) de la série. À chaque passe, elle appelle d'abord Suivant(p), qui donne à p le premier nombre du prochain couple de premiers jumeaux, strictement après l'ancienne valeur de p. Puis elle ajoute le terme de ce couple à S2.\nLa série commence par les couples (3 ; 5), (5 ; 7) et (11 ; 13).\n\nQuelle initialisation donne la bonne somme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S2 ← 0 et p ← 1"
+        },
+        {
+          "id": "b",
+          "text": "S2 ← 0 et p ← 3"
+        },
+        {
+          "id": "c",
+          "text": "S2 ← 1/3 + 1/5 et p ← 1"
+        },
+        {
+          "id": "d",
+          "text": "S2 ← 0 et p ← 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec p = 1, le premier appel donne p = 3 : le couple (3 ; 5) est compté une fois. Partir de p = 3 saute ce couple, et partir de p = 5 en saute deux. Partir avec S2 = 1/3 + 1/5 et p = 1 l'ajoute deux fois. L'erreur typique est de confondre la valeur de départ de p avec le premier couple.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La constante de Brun est la somme des inverses des nombres premiers jumeaux, c'est-à-dire des couples de premiers (p ; p+2) :\nB = (1/3 + 1/5) + (1/5 + 1/7) + (1/11 + 1/13) + (1/17 + 1/19) + (1/29 + 1/31) + …\n\nLa fonction Brun ajoute à chaque passe un couple de la série, dans l'ordre, à partir de (3 ; 5) et d'une somme nulle. Elle s'arrête dès que deux sommes consécutives diffèrent de moins de 0,05.\n\nCombien de couples ajoute-t-elle ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "La différence entre deux sommes est le terme du couple ajouté. Ces termes valent environ 0,533 ; 0,343 ; 0,168 ; 0,111 ; 0,067, tous supérieurs à 0,05. Le suivant est celui de (41 ; 43) : 0,048 < 0,05. La fonction ajoute donc 6 couples. L'erreur typique est de s'arrêter sans compter le couple qui rend le test vrai.",
+      "difficulty": 3
+    }
+  ]
+}

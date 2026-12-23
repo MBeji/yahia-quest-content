@@ -1,0 +1,164 @@
+{
+  "title": "🏛️ Bac 2009 contrôle · Problème ⭐⭐⭐ : Une intégrale, deux méthodes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 5,
+  "questions": [
+    {
+      "prompt": "Pour approcher une intégrale, on saisit un nombre de subdivisions n tel que 100 < n < 1000.\n\nQuelle saisie contrôlée respecte exactement cette contrainte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter Lire (n) Jusqu'à (n > 100) OU (n < 1000)"
+        },
+        {
+          "id": "b",
+          "text": "Répéter Lire (n) Jusqu'à (n ≥ 100) ET (n ≤ 1000)"
+        },
+        {
+          "id": "c",
+          "text": "Répéter Lire (n) Jusqu'à (n > 100) ET (n < 1000)"
+        },
+        {
+          "id": "d",
+          "text": "Répéter Lire (n) Jusqu'à (n ≤ 100) OU (n ≥ 1000)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La boucle doit s'arrêter seulement quand les deux inégalités strictes sont vraies : (n > 100) ET (n < 1000) ✓. Avec OU, tout entier est accepté, par exemple 50. Avec ≥ et ≤, les bornes 100 et 1000 passent. La dernière écriture accepte justement les valeurs interdites. L'erreur typique est de confondre la condition de sortie avec la condition de rejet.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On remplit V[1..n−1] avec des réels distincts de ]1 ; 2[. La fonction RANDOM rend un réel au hasard strictement entre 0 et 1. Pour la case i, on répète x ← 1 + RANDOM jusqu'à ce que x soit différent de toutes les valeurs V[1], …, V[i−1], puis V[i] ← x.\n\nQuelle boucle réalise ce tirage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter\n  x ← 1 + RANDOM\nJusqu'à (i = 1) OU (x ≠ V[i−1])"
+        },
+        {
+          "id": "b",
+          "text": "Répéter\n  x ← 1 + RANDOM ; j ← 1\n  Tant que (j < i) ET (V[j] ≠ x) Faire j ← j + 1 Fin Tant que\nJusqu'à j = i"
+        },
+        {
+          "id": "c",
+          "text": "Répéter\n  x ← 1 + RANDOM ; d ← (i = 1)\n  Pour j de 1 à i−1 Faire Si x ≠ V[j] Alors d ← Vrai Fin Si Fin Pour\nJusqu'à d"
+        },
+        {
+          "id": "d",
+          "text": "Répéter\n  x ← 1 + RANDOM ; j ← 1\n  Tant que (j < i) ET (V[j] ≠ x) Faire j ← j + 1 Fin Tant que\nJusqu'à j < i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le parcours avance tant que V[j] diffère de x. S'il atteint j = i, aucune case précédente ne contient x : on peut le ranger ✓. Comparer seulement à V[i−1] laisse passer un doublon plus ancien. Lever le drapeau dès qu'une case diffère accepte x alors qu'une autre case peut le contenir. Sortir quand j < i accepte au contraire un doublon, et la case 1 n'est jamais remplie. L'erreur typique est de confondre « différent d'une valeur » et « différent de toutes ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose I = intégrale de 1 à 2 de f(x) dx, avec f(x) = e^(−x²). On approche I par la méthode des trapèzes avec n subdivisions de même largeur h = (2 − 1) / n.\n\nQuel calcul donne I1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S ← (f(1) + f(2)) / 2\nPour i de 1 à n−1 Faire S ← S + f(1 + i × h) Fin Pour\nI1 ← S × h"
+        },
+        {
+          "id": "b",
+          "text": "S ← f(1) + f(2)\nPour i de 1 à n−1 Faire S ← S + f(1 + i × h) Fin Pour\nI1 ← S × h"
+        },
+        {
+          "id": "c",
+          "text": "S ← (f(1) + f(2)) / 2\nPour i de 1 à n Faire S ← S + f(1 + i × h) Fin Pour\nI1 ← S × h"
+        },
+        {
+          "id": "d",
+          "text": "S ← (f(1) + f(2)) / 2\nPour i de 1 à n−1 Faire S ← S + f((i − 1) × h) Fin Pour\nI1 ← S × h"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans la somme des trapèzes, les deux extrémités comptent pour moitié et chaque point intérieur 1 + i × h, pour i de 1 à n−1, compte une fois. On multiplie ensuite par h ✓. Sans la division par 2, les extrémités comptent double. Aller jusqu'à n ajoute encore une fois f(2), déjà compté au départ. Écrire f((i − 1) × h) parcourt [0 ; 1[ au lieu de ]1 ; 2[. L'erreur typique est d'oublier la borne de départ dans l'abscisse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a tiré au hasard des réels distincts de ]1 ; 2[ dans un tableau V. On pose x0 = 1, xi = V[i] et xn = 2, puis on calcule S1 = somme de (x(i+1) − xi) × f(xi).\n\nPourquoi faut-il trier V par ordre croissant avant ce calcul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour que les valeurs f(xi) soient rangées par ordre croissant"
+        },
+        {
+          "id": "b",
+          "text": "Pour que la somme S1 compte exactement n termes"
+        },
+        {
+          "id": "c",
+          "text": "Pour que les intervalles obtenus aient tous la même largeur"
+        },
+        {
+          "id": "d",
+          "text": "Pour que les intervalles se suivent sans se chevaucher"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une fois V trié, chaque différence x(i+1) − xi est positive : les intervalles découpent [1 ; 2] bout à bout ✓. Sans tri, des largeurs seraient négatives et des zones comptées plusieurs fois. Le tri ne change ni les valeurs ni leur nombre : S1 compte n termes avec ou sans lui, et les largeurs restent inégales. Il ne sert pas non plus à ordonner les images : f(x) = e^(−x²) est décroissante sur [1 ; 2].",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose I = intégrale de 1 à 2 de f(x) dx, avec f(x) = e^(−x²). On approche I avec une subdivision irrégulière. Pour vérifier à la main, on prend seulement x0 = 1, x1 = 1,25 et x2 = 2, avec f(1) ≈ 0,3679, f(1,25) ≈ 0,2096 et f(2) ≈ 0,0183.\n\nS1 = somme de (x(i+1) − xi) × f(xi) et S2 = somme de (x(i+1) − xi) × f(x(i+1)), pour i = 0 et 1.\n\nCalculer I2 = (S1 + S2) / 2, arrondi au millième.",
+      "answerKey": {
+        "value": 0.158,
+        "tolerance": 0.001
+      },
+      "explanation": "Les largeurs sont 0,25 et 0,75. S1 = 0,25 × 0,3679 + 0,75 × 0,2096 ≈ 0,2492. S2 = 0,25 × 0,2096 + 0,75 × 0,0183 ≈ 0,0661. Donc I2 = (0,2492 + 0,0661) / 2 ≈ 0,158 ✓. L'erreur typique est de prendre la même largeur 0,5 pour les deux intervalles, ce qui donne environ 0,201.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = e^(−x²) est décroissante sur [1 ; 2]. Pour une subdivision croissante 1 = x0 < x1 < … < xn = 2, on calcule S1 = somme de (x(i+1) − xi) × f(xi) et S2 = somme de (x(i+1) − xi) × f(x(i+1)).\n\nComment se placent S1 et S2 par rapport à l'intégrale I de f sur [1 ; 2] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S1 < I < S2"
+        },
+        {
+          "id": "b",
+          "text": "S2 < I < S1"
+        },
+        {
+          "id": "c",
+          "text": "I < S2 < S1"
+        },
+        {
+          "id": "d",
+          "text": "S2 < S1 < I"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur chaque intervalle, f étant décroissante, f(xi) est la plus grande valeur et f(x(i+1)) la plus petite. Les rectangles de S1 couvrent donc plus que l'aire et ceux de S2 moins : S2 < I < S1 ✓. L'ordre inverse vaudrait pour une fonction croissante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur une subdivision irrégulière 1 = x0 < x1 < … < xn = 2, on note S1 = somme de (x(i+1) − xi) × f(xi), S2 = somme de (x(i+1) − xi) × f(x(i+1)) et I2 = (S1 + S2) / 2.\n\nQue représente I2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme des aires des rectangles au point milieu de chaque intervalle"
+        },
+        {
+          "id": "b",
+          "text": "La somme des aires des trapèzes réguliers, tous de largeur 1 / n"
+        },
+        {
+          "id": "c",
+          "text": "La somme des aires des trapèzes bâtis sur les intervalles [xi ; x(i+1)]"
+        },
+        {
+          "id": "d",
+          "text": "La somme des aires des rectangles au point gauche, tous de largeur 1 / n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En regroupant terme à terme, I2 = somme de (x(i+1) − xi) × (f(xi) + f(x(i+1))) / 2. Chaque terme est l'aire d'un trapèze de largeur x(i+1) − xi ✓. La moyenne de deux hauteurs n'est pas la hauteur au milieu, sauf si f est une droite. Les largeurs viennent des points tirés : elles ne valent pas toutes 1 / n.",
+      "difficulty": 3
+    }
+  ]
+}
