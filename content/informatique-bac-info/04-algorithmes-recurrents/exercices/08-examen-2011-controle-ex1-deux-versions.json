@@ -81,7 +81,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le compteur prend les valeurs X, X + 1, …, 3 pendant les passes : il y a 4 − X saisies. Il faut 4 − X = 10, donc X = −6 ✓. Avec −4, on saisit 8 valeurs. Avec 6 ou 10, on n'en saisit aucune.",
+      "explanation": "Le compteur prend toutes les valeurs entières de X à 3 pendant les passes. De −6 à 3, on en compte 10 : X = −6 convient ✓. Avec −4, il manque deux saisies. Avec 6 ou 10, le premier test est déjà faux : aucune saisie. L'erreur typique est d'oublier la valeur 0 en comptant.",
       "difficulty": 2
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La version 2 fait quatre passes. La version 1 en fait 4 − X quand X ≤ 4. Il faut donc X = 0 ✓. Avec 1, elle en fait 3 ; avec −1, elle en fait 5 ; avec 4, aucune.",
+      "explanation": "La version 2 donne à COMPTEUR les valeurs 0, 1, 2 et 3. La version 1 passe par les mêmes valeurs si elle part de X = 0 ✓. Avec 1, il manque une saisie. Avec −1, il y en a une de trop. Avec 4, la boucle ne démarre pas.",
       "difficulty": 2
     },
     {
