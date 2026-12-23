@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice 2 ⭐⭐ : ordre, degrés, parcours eulériens, coloration, matrice associée et chaînes de longueur 3",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "On considère le graphe non orienté T ci-dessous, de sommets A, B, C, D, E, F et G. Quel est son ordre, et est-il complet ?\n<svg viewBox=\"0 0 380 300\"><title>Graphe non orienté T de sommets A, B, C, D, E, F, G à onze arêtes</title><line x1=\"40\" y1=\"40\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"30\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"45\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"170\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"180\" cy=\"130\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"220\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"224.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"340\" cy=\"170\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"340\" y=\"174.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre 11 ; non complet, car B et D ne sont pas reliés"
+        },
+        {
+          "id": "b",
+          "text": "Ordre 7 ; complet, car T est connexe"
+        },
+        {
+          "id": "c",
+          "text": "Ordre 7 ; non complet, car B et D ne sont pas reliés"
+        },
+        {
+          "id": "d",
+          "text": "Ordre 11 ; complet, car T est connexe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'ordre est le nombre de sommets, 7 ; 11 est le nombre d'arêtes. Un graphe complet exige que deux sommets distincts quelconques soient adjacents : B et D ne le sont pas. Être relié par une chaîne est la connexité, pas la complétude.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère le graphe non orienté T ci-dessous, de sommets A, B, C, D, E, F et G. Quels sont les degrés de A, B, C, D, E, F et G, dans cet ordre ?\n<svg viewBox=\"0 0 380 300\"><title>Graphe non orienté T de sommets A, B, C, D, E, F, G à onze arêtes</title><line x1=\"40\" y1=\"40\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"30\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"45\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"170\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"180\" cy=\"130\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"220\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"224.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"340\" cy=\"170\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"340\" y=\"174.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 ; 2 ; 3 ; 3 ; 4 ; 2 ; 4"
+        },
+        {
+          "id": "b",
+          "text": "3 ; 2 ; 4 ; 3 ; 3 ; 2 ; 3"
+        },
+        {
+          "id": "c",
+          "text": "4 ; 3 ; 3 ; 4 ; 4 ; 2 ; 3"
+        },
+        {
+          "id": "d",
+          "text": "3 ; 3 ; 4 ; 4 ; 3 ; 2 ; 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le degré est le nombre d'arêtes issues du sommet : on trouve 4 ; 2 ; 3 ; 3 ; 4 ; 2 ; 4. La somme des sept degrés, 22, est bien le double des 11 arêtes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On considère le graphe non orienté T ci-dessous, de sommets A, B, C, D, E, F et G. Quel argument montre que T n'a pas de cycle eulérien mais possède une chaîne eulérienne ?\n<svg viewBox=\"0 0 380 300\"><title>Graphe non orienté T de sommets A, B, C, D, E, F, G à onze arêtes</title><line x1=\"40\" y1=\"40\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"30\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"45\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"170\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"180\" cy=\"130\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"220\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"224.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"340\" cy=\"170\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"340\" y=\"174.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "T est connexe, et seuls B et F sont de degré pair"
+        },
+        {
+          "id": "b",
+          "text": "T est connexe, et seuls A, E et G sont de degré impair"
+        },
+        {
+          "id": "c",
+          "text": "T est connexe, et seuls C et D sont de degré pair"
+        },
+        {
+          "id": "d",
+          "text": "T est connexe, et seuls C et D sont de degré impair"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les degrés de C et D valent 3, ceux des cinq autres sommets sont pairs. Le graphe connexe a donc exactement deux sommets de degré impair : pas de cycle eulérien, mais une chaîne eulérienne d'extrémités C et D, par exemple C-B-G-A-C-D-A-E-G-F-E-D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère le graphe non orienté T ci-dessous, de sommets A, B, C, D, E, F et G. Quel est le nombre chromatique γ de T, avec une coloration qui l'atteint (les accolades réunissent les sommets de même couleur) ?\n<svg viewBox=\"0 0 380 300\"><title>Graphe non orienté T de sommets A, B, C, D, E, F, G à onze arêtes</title><line x1=\"40\" y1=\"40\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"30\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"45\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"170\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"180\" cy=\"130\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"220\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"224.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"340\" cy=\"170\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"340\" y=\"174.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "γ = 3, avec {A ; B ; F}, {C ; D} et {E ; G}"
+        },
+        {
+          "id": "b",
+          "text": "γ = 3, avec {A ; B ; F}, {C ; E} et {D ; G}"
+        },
+        {
+          "id": "c",
+          "text": "γ = 2, avec {A ; B ; D ; F} et {C ; E ; G}"
+        },
+        {
+          "id": "d",
+          "text": "γ = 4, avec {A}, {C ; E}, {B ; D ; F} et {G}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les sommets A, C et D sont deux à deux adjacents : γ ≥ 3 ; le plus grand degré étant 4, γ ≤ 5. Dans les trois groupes {A ; B ; F}, {C ; E} et {D ; G}, aucune arête ne joint deux sommets : trois couleurs suffisent, donc γ = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère le graphe non orienté T ci-dessous, de sommets A, B, C, D, E, F et G. On range les sommets de sa matrice associée dans l'ordre alphabétique. Quelle est la ligne de G ?\n<svg viewBox=\"0 0 380 300\"><title>Graphe non orienté T de sommets A, B, C, D, E, F, G à onze arêtes</title><line x1=\"40\" y1=\"40\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"30\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"45\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"170\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"180\" cy=\"130\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"220\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"224.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"340\" cy=\"170\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"340\" y=\"174.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 1 0 0 1 1 1)"
+        },
+        {
+          "id": "b",
+          "text": "(1 0 0 0 1 1 0)"
+        },
+        {
+          "id": "c",
+          "text": "(1 1 0 0 1 1 0)"
+        },
+        {
+          "id": "d",
+          "text": "(1 0 0 0 1 1 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les voisins de G sont A, B, E et F : la ligne de G porte un 1 dans ces quatre colonnes. Sans boucle, la colonne de G reçoit un 0. La matrice entière est M = (0 0 1 1 1 0 1 ; 0 0 1 0 0 0 1 ; 1 1 0 1 0 0 0 ; 1 0 1 0 1 0 0 ; 1 0 0 1 0 1 1 ; 0 0 0 0 1 0 1 ; 1 1 0 0 1 1 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère le graphe non orienté T ci-dessous, de sommets A, B, C, D, E, F et G. On donne, pour sa matrice associée M (ordre alphabétique), M³ = (6 2 8 7 9 3 10 ; 2 0 5 3 4 1 6 ; 8 5 2 6 4 4 3 ; 7 3 6 4 8 3 5 ; 9 4 4 8 6 6 8 ; 3 1 4 3 6 2 6 ; 10 6 3 5 8 6 4). Quelles sont les chaînes de longueur 3 reliant B à E ?\n<svg viewBox=\"0 0 380 300\"><title>Graphe non orienté T de sommets A, B, C, D, E, F, G à onze arêtes</title><line x1=\"40\" y1=\"40\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"30\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"180\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"320\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"45\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"130\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"340\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"220\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"340\" y1=\"170\" x2=\"200\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"40\" cy=\"40\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><circle cx=\"180\" cy=\"30\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"34.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">C</text><circle cx=\"320\" cy=\"45\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"49.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">D</text><circle cx=\"180\" cy=\"130\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"50\" cy=\"220\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"50\" y=\"224.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">G</text><circle cx=\"340\" cy=\"170\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"340\" y=\"174.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><circle cx=\"200\" cy=\"265\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"200\" y=\"269.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "B-C-A-E, B-C-D-E, B-G-A-E et B-G-F-E"
+        },
+        {
+          "id": "b",
+          "text": "B-C-A-E, B-C-D-E et B-G-A-E"
+        },
+        {
+          "id": "c",
+          "text": "B-C-A-E, B-C-D-E, B-G-A-E et B-G-D-E"
+        },
+        {
+          "id": "d",
+          "text": "B-C-E, B-G-E, B-C-A-E et B-C-D-E"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient de la ligne B et de la colonne E de M³ vaut 4 : il y a quatre chaînes. On part de B vers C ou G. Par C : B-C-A-E et B-C-D-E. Par G : B-G-A-E et B-G-F-E.",
+      "difficulty": 2
+    }
+  ]
+}
