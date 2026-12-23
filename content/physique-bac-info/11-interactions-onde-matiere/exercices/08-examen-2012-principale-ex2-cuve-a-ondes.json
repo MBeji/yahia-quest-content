@@ -1,0 +1,152 @@
+{
+  "title": "🏛️ Bac 2012 principale · Physique, exercice 2 ⭐⭐⭐ : onde circulaire à la surface de l'eau, dispersion, phase et ouverture",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une cuve à ondes, la pointe d'un vibreur de fréquence N excite la surface de l'eau en un point O : une onde circulaire s'y propage, et les bords de la cuve empêchent toute réflexion. Sous éclairage stroboscopique, l'onde paraît immobile. Pour N₁ = 20 Hz, on mesure d₁ = 32 mm entre cinq lignes de crête consécutives, le long d'un rayon de propagation. Déterminer la longueur d'onde λ₁, en mm.",
+      "answerKey": {
+        "value": 8,
+        "tolerance": 0.1,
+        "unit": "mm"
+      },
+      "explanation": "Cinq crêtes consécutives délimitent quatre intervalles, chacun d'une longueur d'onde : d₁ = 4λ₁. Donc λ₁ = 32 / 4 = 8 mm ✓. Le piège courant : diviser d₁ par le nombre de crêtes, soit 5, au lieu du nombre d'intervalles.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur l'eau d'une cuve à ondes, un vibreur réglé sur 20 Hz crée des rides circulaires : de la première à la cinquième crête, le long d'un rayon, il y a 32 mm. À quelle célérité v₁ cette onde avance-t-elle, en m·s⁻¹ ?",
+      "answerKey": {
+        "value": 0.16,
+        "tolerance": 0.003,
+        "unit": "m·s⁻¹"
+      },
+      "explanation": "d₁ couvre quatre intervalles, d'où λ₁ = d₁/4. Alors v₁ = λ₁·N₁ = (32·10⁻³ / 4) × 20 = 0,16 m·s⁻¹ ✓. Le piège courant : laisser λ₁ en millimètres, ou diviser λ₁ par N₁.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une cuve à ondes, la pointe d'un vibreur de fréquence N excite la surface de l'eau en un point O : une onde circulaire s'y propage, et les bords de la cuve empêchent toute réflexion. Pour N₁ = 20 Hz, cinq crêtes consécutives s'étendent sur 32 mm ; pour N₂ = 30 Hz, la longueur d'onde vaut λ₂ = 6 mm. Quel argument prouve que l'eau est ici un milieu dispersif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La longueur d'onde n'a pas la même valeur aux deux fréquences"
+        },
+        {
+          "id": "b",
+          "text": "Les lignes de crête restent circulaires aux deux fréquences"
+        },
+        {
+          "id": "c",
+          "text": "Le produit λ·N n'a pas la même valeur aux deux fréquences"
+        },
+        {
+          "id": "d",
+          "text": "La fréquence de l'onde suit celle du vibreur aux deux réglages"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un milieu est dispersif quand la célérité v = λ·N dépend de la fréquence ; les deux produits sont ici différents ✓. La longueur d'onde, elle, change avec la fréquence même dans un milieu non dispersif. Le piège courant : conclure à partir de λ seule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une cuve à ondes, la pointe d'un vibreur de fréquence N excite la surface de l'eau en un point O : une onde circulaire s'y propage, et les bords de la cuve empêchent toute réflexion. N₂ = 30 Hz. Un point A d'une ligne de crête a pour élongation y_A = a sin(2πN₂t) pour t ≥ 0. Un point B, plus loin de O sur le même rayon, avec AB = 3,5 λ₂, a pour élongation y_B = a sin(2πN₂t + φ) pour t ≥ θ, où θ = AB/v₂. Que valent φ et la manière de vibrer de B comparée à A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "φ = π rad : B vibre en opposition de phase avec A"
+        },
+        {
+          "id": "b",
+          "text": "φ = 0 rad : B vibre en phase avec le point A"
+        },
+        {
+          "id": "c",
+          "text": "φ = +π/2 rad : B vibre en quadrature avance sur A"
+        },
+        {
+          "id": "d",
+          "text": "φ = −π/2 rad : B vibre en quadrature retard sur A"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B reproduit le mouvement de A avec le retard θ : φ = −2πN₂θ = −2π·AB/λ₂ = −7π rad, soit π rad à un multiple de 2π près. Les deux points vibrent donc en opposition de phase ✓. Le piège courant : ne garder que la partie entière 3 de AB/λ₂ et conclure à l'accord de phase.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une cuve à ondes, la pointe d'un vibreur de fréquence N excite la surface de l'eau en un point O : une onde circulaire s'y propage, et les bords de la cuve empêchent toute réflexion. Pour N₂ = 30 Hz (λ₂ = 6 mm), on place à une certaine distance de O un obstacle percé d'une ouverture de largeur ℓ. À quelle condition l'onde est-elle diffractée par l'ouverture ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℓ très grande devant 6 mm"
+        },
+        {
+          "id": "b",
+          "text": "ℓ égale à la distance de O à l'obstacle"
+        },
+        {
+          "id": "c",
+          "text": "ℓ de l'ordre de la largeur de la cuve"
+        },
+        {
+          "id": "d",
+          "text": "ℓ de l'ordre de 6 mm, ou plus petite"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La diffraction est nette quand la largeur de l'ouverture est de l'ordre de la longueur d'onde, ou inférieure : ℓ ≲ λ₂ ✓. Une ouverture très large laisse passer l'onde sans la modifier, sauf sur ses bords. Le piège courant : croire qu'une grande ouverture favorise l'étalement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une cuve à ondes, la pointe d'un vibreur de fréquence N excite la surface de l'eau en un point O : une onde circulaire s'y propage, et les bords de la cuve empêchent toute réflexion. N₂ = 30 Hz, λ₂ = 6 mm. A et B sont sur un même rayon issu de O, avec AB = 3,5 λ₂ et B le plus éloigné de O. À quelles distances de A se trouvent les points du segment AB, situés strictement entre A et B, qui vibrent en opposition de phase avec A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 6 mm, 12 mm et 18 mm de A"
+        },
+        {
+          "id": "b",
+          "text": "À 3 mm, 9 mm et 15 mm de A"
+        },
+        {
+          "id": "c",
+          "text": "À 1,5 mm, 7,5 mm et 13,5 mm de A"
+        },
+        {
+          "id": "d",
+          "text": "À 3 mm, 6 mm et 9 mm de A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un point situé à la distance d de A, le long du rayon, est en opposition avec A si d = (2k + 1)·λ₂/2. Pour λ₂ = 6 mm et d plus petit que AB = 21 mm : d = 3, 9 et 15 mm ✓. Le piège courant : prendre les multiples de λ₂, qui donnent les points en phase avec A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une cuve à ondes, la pointe d'un vibreur de fréquence N excite la surface de l'eau en un point O : une onde circulaire s'y propage, et les bords de la cuve empêchent toute réflexion. Pour N₂ = 30 Hz, on place un obstacle percé d'une ouverture assez fine pour diffracter l'onde issue de O. Les quatre schémas proposent les lignes de crête au-delà de l'obstacle (en bleu). Lequel est juste ?\n\n<svg viewBox=\"0 0 340 284\"><title>Quatre schémas de l'onde au-delà de l'ouverture : en noir les lignes de crête incidentes issues de O, en bleu les lignes de crête proposées après l'obstacle</title><rect x=\"2\" y=\"2\" width=\"164\" height=\"134\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"83.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Schéma 1</text><path d=\"M51.2 44.4 A46 46 0 0 1 51.2 103.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M39.0 54.7 A30 30 0 0 1 39.0 93.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M26.7 65.0 A14 14 0 0 1 26.7 83.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"66.0\" y1=\"28.0\" x2=\"66.0\" y2=\"68.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"80.0\" x2=\"66.0\" y2=\"130.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"82.0\" y1=\"65.0\" x2=\"82.0\" y2=\"83.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"65.0\" x2=\"98.0\" y2=\"83.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"65.0\" x2=\"114.0\" y2=\"83.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"16.0\" cy=\"74.0\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"9.0\" y=\"78.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><rect x=\"172\" y=\"2\" width=\"164\" height=\"134\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"253.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Schéma 2</text><path d=\"M221.2 44.4 A46 46 0 0 1 221.2 103.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M209.0 54.7 A30 30 0 0 1 209.0 93.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M196.7 65.0 A14 14 0 0 1 196.7 83.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"236.0\" y1=\"28.0\" x2=\"236.0\" y2=\"68.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"236.0\" y1=\"80.0\" x2=\"236.0\" y2=\"130.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M239.8 66.9 A8 8 0 0 1 239.8 81.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M243.5 59.9 A16 16 0 0 1 243.5 88.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M247.3 52.8 A24 24 0 0 1 247.3 95.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M251.0 45.7 A32 32 0 0 1 251.0 102.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M254.8 38.7 A40 40 0 0 1 254.8 109.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M258.5 31.6 A48 48 0 0 1 258.5 116.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M262.3 24.6 A56 56 0 0 1 262.3 123.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"186.0\" cy=\"74.0\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"179.0\" y=\"78.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><rect x=\"2\" y=\"144\" width=\"164\" height=\"134\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"83.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Schéma 3</text><path d=\"M51.2 186.4 A46 46 0 0 1 51.2 245.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M39.0 196.7 A30 30 0 0 1 39.0 235.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M26.7 207.0 A14 14 0 0 1 26.7 225.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"66.0\" y1=\"170.0\" x2=\"66.0\" y2=\"210.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"66.0\" y1=\"222.0\" x2=\"66.0\" y2=\"272.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M73.5 201.9 A16 16 0 0 1 73.5 230.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M81.0 187.7 A32 32 0 0 1 81.0 244.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M88.5 173.6 A48 48 0 0 1 88.5 258.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"16.0\" cy=\"216.0\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"9.0\" y=\"220.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text><rect x=\"172\" y=\"144\" width=\"164\" height=\"134\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"253.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Schéma 4</text><path d=\"M221.2 186.4 A46 46 0 0 1 221.2 245.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M209.0 196.7 A30 30 0 0 1 209.0 235.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M196.7 207.0 A14 14 0 0 1 196.7 225.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"236.0\" y1=\"170.0\" x2=\"236.0\" y2=\"210.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"236.0\" y1=\"222.0\" x2=\"236.0\" y2=\"272.0\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"244.0\" y1=\"207.0\" x2=\"244.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"252.0\" y1=\"207.0\" x2=\"252.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"207.0\" x2=\"260.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"268.0\" y1=\"207.0\" x2=\"268.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"276.0\" y1=\"207.0\" x2=\"276.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"284.0\" y1=\"207.0\" x2=\"284.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"207.0\" x2=\"292.0\" y2=\"225.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"186.0\" cy=\"216.0\" r=\"3.5\" fill=\"#0f172a\"/><text x=\"179.0\" y=\"220.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">O</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le schéma 1"
+        },
+        {
+          "id": "b",
+          "text": "Le schéma 2"
+        },
+        {
+          "id": "c",
+          "text": "Le schéma 3"
+        },
+        {
+          "id": "d",
+          "text": "Le schéma 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une ouverture fine se comporte comme une nouvelle source : les lignes de crête sont des arcs de cercle centrés sur l'ouverture. La diffraction ne change ni la fréquence ni la célérité, donc la longueur d'onde reste λ₂ = 6 mm : le même écart qu'avant l'obstacle ✓. Le piège courant : resserrer les crêtes après l'ouverture, ou y dessiner un faisceau droit.",
+      "difficulty": 3
+    }
+  ]
+}
