@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2019 · session principale · Exercice 4 ⭐⭐⭐ : suite non monotone, encadrement, suite auxiliaire de raison négative et limite",
+  "title": "🏛️ Bac 2019 · session principale · Exercice 4 ⭐⭐⭐ : suite récurrente, encadrement, suite auxiliaire et limite",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -39,7 +39,7 @@
         },
         {
           "id": "b",
-          "text": "1 ≤ 1 + uₙ ≤ 3, donc 2 ≤ 2/(1 + uₙ) ≤ 2/3"
+          "text": "1 ≤ 1 + uₙ ≤ 3, donc 1/3 ≤ 2/(1 + uₙ) ≤ 1"
         },
         {
           "id": "c",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On a 1 ≤ 1 + uₙ ≤ 3. L'inverse renverse l'ordre : 1/3 ≤ 1/(1 + uₙ) ≤ 1, puis en multipliant par 2 : 2/3 ≤ uₙ₊₁ ≤ 2, ce qui donne bien 0 ≤ uₙ₊₁ ≤ 2 ✓. Avec u₀ = 0, la récurrence est complète. Passer à l'inverse sans retourner l'ordre produit un encadrement impossible, et multiplier les bornes par 2 oublie l'inverse.",
+      "explanation": "On a 1 ≤ 1 + uₙ ≤ 3. L'inverse renverse l'ordre : 1/3 ≤ 1/(1 + uₙ) ≤ 1, puis en multipliant par 2 : 2/3 ≤ uₙ₊₁ ≤ 2, ce qui donne bien 0 ≤ uₙ₊₁ ≤ 2 ✓. Avec u₀ = 0, la récurrence est complète. Oublier le facteur 2 donne 1/3 et 1, et multiplier les bornes par 2 oublie l'inverse.",
       "difficulty": 2
     },
     {
-      "prompt": "Les termes de la suite définie par u₀ = 0 et uₙ₊₁ = 2/(1 + uₙ), pour tout entier naturel n oscillent autour de 1. Pour les suivre, on introduit\nvₙ = (uₙ − 1)/(uₙ + 2).\nQue vaut vₙ en fonction du rang n ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = 2/(1 + uₙ), pour tout entier naturel n.\nOn pose vₙ = (uₙ − 1)/(uₙ + 2). Que vaut vₙ en fonction de n ?",
       "options": [
         {
           "id": "a",
@@ -100,7 +100,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "De vₙ(uₙ + 2) = uₙ − 1 on tire uₙ vₙ − uₙ = −1 − 2vₙ, puis uₙ(1 − vₙ) = 1 + 2vₙ, soit uₙ = (1 + 2vₙ)/(1 − vₙ). Comme vₙ tend vers 0, uₙ tend vers 1 ✓ : la suite converge sans être monotone. Changer un signe en transposant, ou diviser par vₙ − 1 sans changer les deux signes, donne une autre expression.",
+      "explanation": "De vₙ(uₙ + 2) = uₙ − 1 on tire uₙ vₙ − uₙ = −1 − 2vₙ, puis uₙ(1 − vₙ) = 1 + 2vₙ, soit uₙ = (1 + 2vₙ)/(1 − vₙ). Comme vₙ tend vers 0, uₙ tend vers 1 ✓. Changer un signe en transposant, ou diviser par vₙ − 1 sans changer les deux signes, donne une autre expression.",
       "difficulty": 3
     }
   ]

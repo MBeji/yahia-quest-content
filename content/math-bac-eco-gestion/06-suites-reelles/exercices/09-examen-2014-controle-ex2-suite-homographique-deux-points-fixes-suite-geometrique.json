@@ -32,27 +32,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn admet que uₙ < 2 pour tout n et que\nuₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ).\nPourquoi (uₙ) est-elle croissante ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn admet que uₙ < 2 pour tout n. Quelle expression de uₙ₊₁ − uₙ, avec quelle conclusion, est correcte ?",
       "options": [
         {
           "id": "a",
-          "text": "uₙ − 2 et uₙ − 3 sont négatifs, leur produit positif, et 4 − uₙ est positif"
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) > 0 : (uₙ) est croissante"
         },
         {
           "id": "b",
-          "text": "uₙ − 2 est négatif et uₙ − 3 positif, leur produit négatif, et 4 − uₙ négatif"
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) < 0 : (uₙ) est décroissante"
         },
         {
           "id": "c",
-          "text": "uₙ − 2 et uₙ − 3 sont positifs, leur produit positif, et 4 − uₙ est positif"
+          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) > 0 : (uₙ) est croissante",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
         },
         {
           "id": "d",
-          "text": "uₙ − 2 est positif et uₙ − 3 négatif, leur produit négatif, et 4 − uₙ négatif"
+          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) < 0 : (uₙ) est décroissante"
         }
       ],
       "correctOption": "a",
-      "explanation": "Puisque uₙ < 2, on a uₙ − 2 < 0 et, à plus forte raison, uₙ − 3 < 0 : le produit de deux nombres négatifs est positif. De plus 4 − uₙ > 2 > 0. Le quotient est positif, donc uₙ₊₁ > uₙ ✓. Les autres lectures des signes contredisent l'hypothèse uₙ < 2, même quand le quotient qu'elles annoncent serait positif.",
+      "explanation": "uₙ₊₁ − uₙ = (6 − uₙ − uₙ(4 − uₙ))/(4 − uₙ) = (uₙ² − 5uₙ + 6)/(4 − uₙ) = (uₙ − 2)(uₙ − 3)/(4 − uₙ). Puisque uₙ < 2, les facteurs uₙ − 2 et uₙ − 3 sont négatifs, donc leur produit est positif, et 4 − uₙ est positif : la suite est croissante ✓. Le signe moins placé devant uₙ(4 − uₙ) porte sur les deux termes du produit développé.",
       "difficulty": 2
     },
     {

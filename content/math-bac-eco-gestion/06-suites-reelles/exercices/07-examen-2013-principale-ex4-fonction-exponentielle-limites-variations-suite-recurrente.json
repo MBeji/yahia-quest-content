@@ -79,6 +79,30 @@
       "difficulty": 2
     },
     {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nQuel est le maximum de f sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, atteint en x = 1"
+        },
+        {
+          "id": "b",
+          "text": "e, atteint en x = 0"
+        },
+        {
+          "id": "c",
+          "text": "2/e, atteint en x = 2"
+        },
+        {
+          "id": "d",
+          "text": "−e², atteint en x = −1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = (1 − x) e^(1−x) est positive avant 1 et négative après : f croît puis décroît, avec f(1) = 1 ✓. En 0, f vaut 0 et non e ; f(2) = 2/e est plus petit que 1.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Soit f la fonction f(x) = x e^(1−x) et (uₙ) la suite définie par u₀ = a avec 0 < a < 1 et uₙ₊₁ = f(uₙ). On admet que 0 ≤ f(x) ≤ 1 pour tout x de [0 ; 1].\nQuel raisonnement prouve que 0 ≤ uₙ ≤ 1 pour tout n ?",
       "options": [
         {
@@ -115,7 +139,7 @@
         },
         {
           "id": "c",
-          "text": "1 − uₙ ≤ 0, donc e^(1−uₙ) ≤ 1, et uₙ ≥ 0, donc uₙ₊₁ ≤ uₙ"
+          "text": "1 − uₙ ≤ 1, donc e^(1−uₙ) ≤ e, et uₙ ≥ 0, donc uₙ₊₁ ≥ uₙ"
         },
         {
           "id": "d",
@@ -123,7 +147,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme uₙ ≤ 1, on a 1 − uₙ ≥ 0, donc e^(1−uₙ) ≥ e⁰ = 1. En multipliant par uₙ, qui est positif, uₙ e^(1−uₙ) ≥ uₙ, soit uₙ₊₁ ≥ uₙ ✓. L'inégalité e^(1−uₙ) ≥ 0 est vraie mais trop faible pour comparer uₙ₊₁ à uₙ ; et le signe de uₙ₊₁ ne renseigne pas sur la variation.",
+      "explanation": "Comme uₙ ≤ 1, on a 1 − uₙ ≥ 0, donc e^(1−uₙ) ≥ e⁰ = 1. En multipliant par uₙ, qui est positif, uₙ e^(1−uₙ) ≥ uₙ, soit uₙ₊₁ ≥ uₙ ✓. L'inégalité e^(1−uₙ) ≥ 0 est vraie mais trop faible pour comparer uₙ₊₁ à uₙ ; et le signe de uₙ₊₁ ne renseigne pas sur la variation. Majorer e^(1−uₙ) par e ne minore pas uₙ₊₁.",
       "difficulty": 3
     },
     {
@@ -135,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "e, car e^(1−uₙ) tend vers e quand uₙ se rapproche de 0"
+          "text": "0 et 1, car ces deux réels vérifient ℓ = ℓ e^(1−ℓ)"
         },
         {
           "id": "c",

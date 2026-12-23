@@ -15,7 +15,7 @@
         },
         {
           "id": "b",
-          "text": "u₁ = 2e et u₂ = 2e"
+          "text": "u₁ = 3e et u₂ = 4e"
         },
         {
           "id": "c",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "u₁ = (2e + e)/2 = 3e/2, puis u₂ = (3e/2 + e)/2 = 5e/4 ✓. Oublier le terme e dans le second calcul donne 3e/4, et ne pas diviser la somme par 2 ou ne diviser que e donne d'autres valeurs.",
+      "explanation": "u₁ = (2e + e)/2 = 3e/2, puis u₂ = (3e/2 + e)/2 = 5e/4 ✓. Oublier le terme e dans le second calcul donne 3e/4, ne pas diviser par 2 donne 3e et 4e, et prendre u₀ pour u₁ décale les rangs.",
       "difficulty": 1
     },
     {
@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn admet que uₙ > e. Pour étudier le sens de variation, on compare (x + e)/2 à x lorsque x > e. Que peut-on conclure ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn admet que uₙ > e. Quelle égalité permet d'étudier le sens de variation ?",
       "options": [
         {
           "id": "a",
-          "text": "(x + e)/2 − x = (x − e)/2 > 0, donc la suite est croissante"
+          "text": "uₙ₊₁ − uₙ = (uₙ − e)/2"
         },
         {
           "id": "b",
-          "text": "(x + e)/2 − x = (e − x)/2 < 0, donc la suite est décroissante"
+          "text": "uₙ₊₁ − uₙ = (e − uₙ)/2"
         },
         {
           "id": "c",
-          "text": "(x + e)/2 − x = (e − x)/2 > 0, donc la suite est croissante"
+          "text": "uₙ₊₁ − uₙ = −uₙ/2"
         },
         {
           "id": "d",
-          "text": "(x + e)/2 − x = (x − e)/2 < 0, donc la suite est décroissante"
+          "text": "uₙ₊₁ − uₙ = e/2 − uₙ"
         }
       ],
       "correctOption": "b",
-      "explanation": "(x + e)/2 − x = (e − x)/2, négatif dès que x > e. Appliqué à x = uₙ, cela donne uₙ₊₁ < uₙ : la suite est décroissante ✓. Graphiquement, la droite d'équation y = (x + e)/2 passe sous la droite y = x à droite de leur point d'abscisse e. La différence inversée en x − e change le signe, et un quotient positif impose e − x > 0, ce qui est contraire à x > e.",
+      "explanation": "uₙ₊₁ − uₙ = (uₙ + e − 2uₙ)/2 = (e − uₙ)/2, négatif puisque uₙ > e : la suite est décroissante ✓. Il faut réduire uₙ au même dénominateur et garder le terme e.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn admet qu'elle est décroissante et que uₙ > e. Quelle est sa limite ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 2e et uₙ₊₁ = (uₙ + e)/2, pour tout entier naturel n.\nOn admet qu'elle converge. Quelle est sa limite ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Décroissante et minorée par e, la suite converge vers ℓ, qui vérifie ℓ = (ℓ + e)/2, soit 2ℓ = ℓ + e et ℓ = e ✓. La limite 0 oublie le terme e ; e/2 ne garde que le terme e/2 sans ℓ ; 2e est le premier terme.",
+      "explanation": "La limite ℓ vérifie ℓ = (ℓ + e)/2, soit 2ℓ = ℓ + e et ℓ = e ✓. La limite 0 oublie le terme e ; e/2 ne garde que le terme e/2 sans ℓ ; 2e est le premier terme.",
       "difficulty": 2
     }
   ]

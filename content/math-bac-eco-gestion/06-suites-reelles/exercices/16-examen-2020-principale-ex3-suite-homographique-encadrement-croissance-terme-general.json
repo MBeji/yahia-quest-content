@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : encadrement par récurrence, croissance, suite auxiliaire et terme général",
+  "title": "🏛️ Bac 2020 · session principale · Exercice 3 ⭐⭐⭐ : encadrement par récurrence, sens de variation, suite auxiliaire et terme général",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -15,19 +15,19 @@
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ ≥ 0 comme quotient de positifs, et uₙ₊₁ − 1 = 2(uₙ + 1)/(uₙ + 4) ≤ 0"
+          "text": "uₙ₊₁ ≥ 0 comme quotient de positifs, et 3uₙ + 2 ≤ 5 avec uₙ + 4 ≤ 5 donnent uₙ₊₁ ≤ 1"
         },
         {
           "id": "c",
-          "text": "uₙ₊₁ ≤ 0 comme quotient de négatifs, et uₙ₊₁ − 1 = 2(uₙ − 1)/(uₙ + 4) ≤ 0"
+          "text": "u₀ = 0 et u₁ = 1/2 sont dans [0 ; 1], et les termes suivants y restent comme eux"
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ ≤ 0 comme quotient de négatifs, et uₙ₊₁ − 1 = 2(uₙ + 1)/(uₙ + 4) ≤ 0"
+          "text": "uₙ₊₁ ≥ 0 comme quotient de positifs, et uₙ₊₁ − 1 = −2/(uₙ + 4) ≤ 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le numérateur 3uₙ + 2 et le dénominateur uₙ + 4 sont positifs, donc uₙ₊₁ ≥ 0. De plus uₙ₊₁ − 1 = (3uₙ + 2 − uₙ − 4)/(uₙ + 4) = (2uₙ − 2)/(uₙ + 4) = 2(uₙ − 1)/(uₙ + 4), négatif ou nul car uₙ ≤ 1 ✓. Avec u₀ = 0, la récurrence est complète. Un numérateur uₙ + 1 serait positif et ne pourrait pas donner une différence négative.",
+      "explanation": "Le numérateur 3uₙ + 2 et le dénominateur uₙ + 4 sont positifs, donc uₙ₊₁ ≥ 0. De plus uₙ₊₁ − 1 = (3uₙ + 2 − uₙ − 4)/(uₙ + 4) = (2uₙ − 2)/(uₙ + 4) = 2(uₙ − 1)/(uₙ + 4), négatif ou nul car uₙ ≤ 1 ✓. Avec u₀ = 0, la récurrence est complète. On ne divise pas deux inégalités de même sens membre à membre, deux termes ne prouvent rien pour tous les rangs, et 3uₙ − uₙ vaut 2uₙ, pas 0.",
       "difficulty": 2
     },
     {
@@ -55,30 +55,6 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n.\nOn pose vₙ = (uₙ − 1)/(uₙ + 2). Quelle expression de uₙ en fonction de n est correcte ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "uₙ = (2 + 2 × (2/5)ⁿ)/(2 − (2/5)ⁿ)"
-        },
-        {
-          "id": "b",
-          "text": "uₙ = (2 − 2 × (5/2)ⁿ)/(2 + (5/2)ⁿ)"
-        },
-        {
-          "id": "c",
-          "text": "uₙ = (2 + 2 × (5/2)ⁿ)/(2 − (5/2)ⁿ)"
-        },
-        {
-          "id": "d",
-          "text": "uₙ = (2 − 2 × (2/5)ⁿ)/(2 + (2/5)ⁿ)"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "vₙ₊₁ = (uₙ₊₁ − 1)/(uₙ₊₁ + 2) = 2(uₙ − 1)/(3uₙ + 2 + 2uₙ + 8) = (2/5) × vₙ, avec v₀ = −1/2, donc vₙ = −(1/2) × (2/5)ⁿ. Puis uₙ = (1 + 2vₙ)/(1 − vₙ) = (1 − (2/5)ⁿ)/(1 + (1/2)(2/5)ⁿ), soit en multipliant par 2 : (2 − 2 × (2/5)ⁿ)/(2 + (2/5)ⁿ) ✓. La raison est 2/5, et v₀ est négatif.",
-      "difficulty": 3
-    },
-    {
       "prompt": "Pour la suite définie par u₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n,\nl'équation des points fixes ℓ = (3ℓ + 2)/(ℓ + 4) admet des solutions, et la convergence est acquise avec 0 ≤ uₙ ≤ 1. Quelle valeur est la limite ?",
       "options": [
         {
@@ -100,6 +76,30 @@
       ],
       "correctOption": "d",
       "explanation": "La limite ℓ vérifie ℓ = (3ℓ + 2)/(ℓ + 4), soit ℓ² + ℓ − 2 = 0, de solutions 1 et −2. Comme 0 ≤ uₙ ≤ 1, la limite est dans [0 ; 1] : c'est 1 ✓. La solution −2 sort de cet intervalle, 0 est le premier terme et 2/3 n'est pas solution de l'équation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (3uₙ + 2)/(uₙ + 4), pour tout entier naturel n.\nOn pose vₙ = (uₙ − 1)/(uₙ + 2). Quelle expression de uₙ en fonction de n est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ = (2 + 2 × (2/5)ⁿ)/(2 − (2/5)ⁿ)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ = (2 − 2 × (5/2)ⁿ)/(2 + (5/2)ⁿ)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ = (2 + 2 × (5/2)ⁿ)/(2 − (5/2)ⁿ)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ = (2 − 2 × (2/5)ⁿ)/(2 + (2/5)ⁿ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "vₙ₊₁ = (uₙ₊₁ − 1)/(uₙ₊₁ + 2) = 2(uₙ − 1)/(3uₙ + 2 + 2uₙ + 8) = (2/5) × vₙ, avec v₀ = −1/2, donc vₙ = −(1/2) × (2/5)ⁿ. Puis uₙ = (1 + 2vₙ)/(1 − vₙ) = (1 − (2/5)ⁿ)/(1 + (1/2)(2/5)ⁿ), soit en multipliant par 2 : (2 − 2 × (2/5)ⁿ)/(2 + (2/5)ⁿ) ✓. La raison est 2/5, et v₀ est négatif.",
       "difficulty": 3
     }
   ]

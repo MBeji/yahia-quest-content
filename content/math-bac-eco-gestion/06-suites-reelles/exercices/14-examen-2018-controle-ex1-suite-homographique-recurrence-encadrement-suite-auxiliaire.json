@@ -7,27 +7,27 @@
   "displayOrder": 14,
   "questions": [
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = 4uₙ/(1 + uₙ), pour tout entier naturel n.\nOn pose g(x) = 4x/(1 + x), fonction croissante sur [1 ; 3[, avec g(1) = 2 et g(3) = 3. Que donne l'hypothèse 1 ≤ uₙ < 3 ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = 4uₙ/(1 + uₙ), pour tout entier naturel n.\nOn pose g(x) = 4x/(1 + x), fonction strictement croissante sur [1 ; 3]. Quel encadrement obtient-on en appliquant g à 1 ≤ uₙ < 3 ?",
       "options": [
         {
           "id": "a",
-          "text": "2 ≤ uₙ₊₁ < 3, qui est contenu dans [1 ; 3["
+          "text": "2 ≤ uₙ₊₁ < 3"
         },
         {
           "id": "b",
-          "text": "1 ≤ uₙ₊₁ < 4, ce qui ne suffit pas à conclure"
+          "text": "5 ≤ uₙ₊₁ < 15"
         },
         {
           "id": "c",
-          "text": "3 ≤ uₙ₊₁ < 2, ce qui contredit l'hypothèse"
+          "text": "1/3 < uₙ₊₁ ≤ 1/2"
         },
         {
           "id": "d",
-          "text": "4 ≤ uₙ₊₁ < 12, ce qui sort de [1 ; 3["
+          "text": "4 ≤ uₙ₊₁ < 12"
         }
       ],
       "correctOption": "a",
-      "explanation": "La fonction g étant croissante, 1 ≤ uₙ < 3 donne g(1) ≤ g(uₙ) < g(3), soit 2 ≤ uₙ₊₁ < 3, donc 1 ≤ uₙ₊₁ < 3 ✓. Avec u₀ = 1, la récurrence est complète. Une fonction croissante conserve l'ordre, elle ne l'inverse pas ; et multiplier les bornes par 4 oublie le dénominateur.",
+      "explanation": "La fonction g étant croissante, 1 ≤ uₙ < 3 donne g(1) ≤ g(uₙ) < g(3), soit 2 ≤ uₙ₊₁ < 3, donc 1 ≤ uₙ₊₁ < 3 ✓. Avec u₀ = 1, la récurrence est complète. g(1) = 4/2 = 2 et g(3) = 12/4 = 3. Lire 4x/1 + x donne 5 et 15, inverser le quotient donne 1/2 et 1/3, et multiplier les bornes par 4 oublie le dénominateur.",
       "difficulty": 2
     },
     {
