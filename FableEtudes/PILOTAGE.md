@@ -116,7 +116,7 @@ Lecture des colonnes :
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
 | arabe (`arabic-6eme`) | ⚠️ partielle 100 % | 19/19 | ❌ à faire | compléter la fiche ; missions d'examen |
-| islamique (`education-islamique-6eme`) | ✅ validée R-7 | 9/20 | — pas d'épreuve au concours | écrire les chapitres 10-20 ; publier |
+| islamique (`education-islamique-6eme`) | ✅ validée R-7 | 12/20 | — pas d'épreuve au concours | écrire les chapitres 13-20 ; publier |
 | anglais (`english-6eme`) | ✅ validée R-7 | 7/7 | ✅ 17 sujets 2008-2026 · 21 missions | — |
 | eveil (`eveil-scientifique-6eme`) | ✅ validée R-7 | 12/12 | ✅ 17 sujets 2008-2026 · 37 missions | — |
 | francais (`french-6eme`) | ✅ validée R-7 | 8/8 | ✅ 17 sujets 2008-2026 · 33 missions | — |
