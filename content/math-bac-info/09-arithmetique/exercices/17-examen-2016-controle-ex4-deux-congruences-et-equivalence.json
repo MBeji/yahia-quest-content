@@ -1,0 +1,82 @@
+{
+  "title": "🏛️ Bac 2016 · session de contrôle · Exercice 4 ⭐⭐⭐ : deux congruences simultanées",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Un entier n s'écrit à la fois n = 11p + 2 et n = 7q + 6, avec p et q entiers. Quelle équation le couple (p ; q) vérifie-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11p − 7q = 8"
+        },
+        {
+          "id": "b",
+          "text": "11p − 7q = −4"
+        },
+        {
+          "id": "c",
+          "text": "7p − 11q = 4"
+        },
+        {
+          "id": "d",
+          "text": "11p − 7q = 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les deux écritures désignent le même entier : 11p + 2 = 7q + 6, donc 11p − 7q = 6 − 2 = 4 ✓. Ajouter les constantes au lieu de les soustraire donne 8, et échanger p et q revient à attribuer chaque module à la mauvaise inconnue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un entier n vérifie n = 11p + 2 = 7q + 6, et les couples (p ; q) possibles sont (7k + 1 ; 11k + 1), avec k entier.\nQue peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n ≡ 13 [77]"
+        },
+        {
+          "id": "b",
+          "text": "n ≡ 2 [77]"
+        },
+        {
+          "id": "c",
+          "text": "n ≡ 6 [77]"
+        },
+        {
+          "id": "d",
+          "text": "n ≡ 13 [18]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On remplace p : n = 11(7k + 1) + 2 = 77k + 13, donc n ≡ 13 [77] ✓. Avec q : 7(11k + 1) + 6 = 77k + 13, le même résultat. Le module est le produit 11 × 7, pas la somme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le plus petit entier n supérieur à 2000 qui vérifie à la fois n ≡ 2 [11] et n ≡ 6 [7] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2004"
+        },
+        {
+          "id": "b",
+          "text": "2008"
+        },
+        {
+          "id": "c",
+          "text": "2015"
+        },
+        {
+          "id": "d",
+          "text": "2092"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les entiers qui vérifient les deux congruences sont les 13 + 77k, avec k entier. La condition 13 + 77k > 2000 donne k ≥ 26, donc le plus petit vaut 13 + 77 × 26 = 2015 ✓. 2004 ne vérifie que la première congruence, 2008 que la seconde, et 2092 est l'élément suivant.",
+      "difficulty": 3
+    }
+  ]
+}

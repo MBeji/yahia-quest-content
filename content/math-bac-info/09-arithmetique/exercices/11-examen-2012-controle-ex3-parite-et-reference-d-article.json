@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2012 · session de contrôle · Exercice 3 ⭐⭐⭐ : parité, congruences et référence d'article",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "Soit (x ; y) un couple d'entiers vérifiant :\n2x − 7y = 3\nQuelle justification montre que y est impair ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ∧ 7 = 1, donc Gauss impose que y soit impair"
+        },
+        {
+          "id": "b",
+          "text": "3 est impair, donc x et y sont tous deux impairs"
+        },
+        {
+          "id": "c",
+          "text": "2x est pair, donc x et y ont des parités opposées"
+        },
+        {
+          "id": "d",
+          "text": "7y = 2x − 3 est impair, donc y est impair"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2x est pair et 3 est impair, donc 7y = 2x − 3 est impair. Un produit n'est impair que si ses deux facteurs le sont : y est impair ✓. La parité de x, elle, reste libre : (5 ; 1) et (12 ; 3) sont deux solutions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La référence d'un article est un nombre à quatre chiffres dont le chiffre des unités est le reste, par 7, du nombre formé par les trois autres.\nParmi ces nombres, lequel est une référence valide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3524"
+        },
+        {
+          "id": "b",
+          "text": "1236"
+        },
+        {
+          "id": "c",
+          "text": "2461"
+        },
+        {
+          "id": "d",
+          "text": "5140"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour 2461, on divise 246 par 7 : 246 = 7 × 35 + 1, et le chiffre des unités est bien 1 ✓. Pour 3524, 352 a pour reste 2 ; pour 1236, 123 a pour reste 4 ; pour 5140, 514 a pour reste 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit p un chiffre et N le nombre dont l'écriture décimale est p79 (p est le chiffre des centaines).\nÀ quoi N est-il congru modulo 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2p + 2"
+        },
+        {
+          "id": "b",
+          "text": "p + 2"
+        },
+        {
+          "id": "c",
+          "text": "3p + 2"
+        },
+        {
+          "id": "d",
+          "text": "2p + 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N = 100p + 79. Or 100 = 7 × 14 + 2 et 79 = 7 × 11 + 2, donc N ≡ 2p + 2 [7] ✓. L'erreur courante est de remplacer 100 par 1, comme dans le critère de divisibilité par 9, qui ne vaut pas pour 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La référence d'un article a pour chiffre des unités le reste, par 7, du nombre formé par les trois autres chiffres. Le nombre dont l'écriture décimale est p795, où p est un chiffre, est une référence.\nQue vaut p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La condition s'écrit p79 ≡ 5 [7], soit 2p + 2 ≡ 5, donc 2p ≡ 3 [7] : il existe un entier y tel que 2p − 7y = 3. Les solutions sont p = 7k + 5, et le seul chiffre est p = 5 ✓ (579 = 7 × 82 + 5).",
+      "difficulty": 3
+    }
+  ]
+}

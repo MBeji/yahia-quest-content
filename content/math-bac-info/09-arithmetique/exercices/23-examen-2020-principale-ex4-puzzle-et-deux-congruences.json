@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 4 ⭐⭐⭐ : deux congruences et un puzzle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "Un entier n vérifie n ≡ 1 [4]. Pourquoi 4 divise-t-il n − 13 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n et 13 sont tous les deux impairs"
+        },
+        {
+          "id": "b",
+          "text": "n et 13 ont le même reste par 4"
+        },
+        {
+          "id": "c",
+          "text": "13 est premier avec l'entier 4"
+        },
+        {
+          "id": "d",
+          "text": "n − 13 est un nombre pair"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "13 = 4 × 3 + 1, donc 13 ≡ 1 [4] ≡ n : la différence n − 13 est congrue à 0 modulo 4 ✓. La seule parité donne la divisibilité par 2, pas par 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces implications, énoncées pour tout entier p, est FAUSSE ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 et 5 divisent p ⇒ 20 divise p"
+        },
+        {
+          "id": "b",
+          "text": "4 et 6 divisent p ⇒ 24 divise p"
+        },
+        {
+          "id": "c",
+          "text": "3 et 5 divisent p ⇒ 15 divise p"
+        },
+        {
+          "id": "d",
+          "text": "4 et 9 divisent p ⇒ 36 divise p"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "p = 12 est divisible par 4 et par 6 mais pas par 24 ✓. Le produit n'est assuré que si les deux diviseurs sont premiers entre eux, ce qui est le cas de 4 et 5, de 3 et 5, de 4 et 9, mais pas de 4 et 6, de PGCD 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit k un entier et n = 13 + 20k. Quelle paire d'écritures montre que n ≡ 1 [4] et n ≡ 3 [5] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 4(3 + 5k) + 1 et n = 5(2 + 5k) + 3"
+        },
+        {
+          "id": "b",
+          "text": "n = 4(3 + 4k) + 1 et n = 5(2 + 4k) + 3"
+        },
+        {
+          "id": "c",
+          "text": "n = 4(3 + 4k) + 1 et n = 5(2 + 5k) + 3"
+        },
+        {
+          "id": "d",
+          "text": "n = 4(3 + 5k) + 1 et n = 5(2 + 4k) + 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "4(3 + 5k) + 1 = 13 + 20k et 5(2 + 4k) + 3 = 13 + 20k ✓ : le reste par 4 vaut 1 et le reste par 5 vaut 3. En revanche, 4(3 + 4k) + 1 = 13 + 16k et 5(2 + 5k) + 3 = 13 + 25k ne redonnent pas n.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les pièces d'un puzzle rangées par 4 laissent une pièce seule ; rangées par 5, elles en laissent 3. Il y a entre 40 et 60 pièces. Combien y en a-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "53"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "57"
+        },
+        {
+          "id": "d",
+          "text": "58"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nombre N vérifie N ≡ 1 [4] et N ≡ 3 [5] ; 13 convient, et les solutions sont les 13 + 20k. Entre 40 et 60, il n'y a que 53 ✓ (53 = 4 × 13 + 1 = 5 × 10 + 3). 43 et 58 ne vérifient que la condition par 5, 57 que celle par 4.",
+      "difficulty": 3
+    }
+  ]
+}
