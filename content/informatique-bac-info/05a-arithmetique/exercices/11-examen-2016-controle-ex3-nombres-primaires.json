@@ -1,0 +1,146 @@
+{
+  "title": "🏛️ Bac 2016 contrôle · Exercice 3 ⭐⭐⭐ : Les nombres primaires",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un nombre primaire est une puissance pᵏ d'un nombre premier p, avec un exposant entier k non nul. Parmi ces entiers, lesquels sont primaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        },
+        {
+          "id": "e",
+          "text": "27"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "d", "e"]
+      },
+      "explanation": "8 = 2³, 25 = 5² et 27 = 3³ sont des puissances d'un nombre premier ✓. 12 = 2² × 3 fait intervenir deux nombres premiers. 1 n'est pas primaire : il faudrait l'exposant 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un nombre primaire est une puissance pᵏ d'un nombre premier p, avec un exposant entier k non nul. Le module Nb_primaire affiche les N premiers nombres primaires. Qu'affiche-t-il pour N = 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2, 3, 4, 5, 7, 8"
+        },
+        {
+          "id": "b",
+          "text": "2, 3, 4, 5, 7, 8, 9"
+        },
+        {
+          "id": "c",
+          "text": "2, 3, 5, 7, 11, 13, 17"
+        },
+        {
+          "id": "d",
+          "text": "4, 8, 9, 16, 25, 27, 32"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Dans l'ordre croissant : 2, 3, 4 = 2², 5, 7, 8 = 2³ et 9 = 3². Le nombre 6 = 2 × 3 est écarté ✓. La liste qui commence par 1 oublie que l'exposant est non nul. Les nombres premiers seuls oublient les puissances. Les puissances d'exposant au moins 2 oublient les nombres premiers eux-mêmes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour x ≥ 2, un algorithme cherche le plus petit diviseur d ≥ 2 de x, puis exécute :\nTant que x mod d = 0 Faire x ← x div d\nQuelle valeur a x à la sortie de la boucle quand on part de x = 360 ?",
+      "answerKey": {
+        "value": 45
+      },
+      "explanation": "Le plus petit diviseur de 360 est d = 2. La boucle donne 180, 90, puis 45. Comme 45 mod 2 ≠ 0, elle s'arrête avec x = 45 ✓. L'erreur typique est de ne diviser qu'une fois et de répondre 180.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un nombre primaire est une puissance pᵏ d'un nombre premier p, avec un exposant entier k non nul. Pour tester x ≥ 2, on cherche son plus petit diviseur d ≥ 2, puis on divise x par d tant que x mod d = 0. Quelle expression dit ensuite que le nombre de départ était primaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1"
+        },
+        {
+          "id": "b",
+          "text": "x = d"
+        },
+        {
+          "id": "c",
+          "text": "x > 1"
+        },
+        {
+          "id": "d",
+          "text": "x mod d ≠ 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nombre est une puissance de d exactement quand les divisions par d le réduisent à 1 ✓. x = d est impossible, car la boucle aurait divisé encore une fois. x mod d ≠ 0 est la sortie de boucle : elle est toujours vraie. x > 1 signale au contraire un autre facteur premier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x ≥ 2, pourquoi le plus petit diviseur d ≥ 2 de x est-il toujours un nombre premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parce qu'un diviseur de d, entre 1 et d, diviserait aussi x"
+        },
+        {
+          "id": "b",
+          "text": "Parce que tous les diviseurs d'un nombre sont des nombres premiers"
+        },
+        {
+          "id": "c",
+          "text": "Parce que le plus petit diviseur d'un nombre est toujours impair"
+        },
+        {
+          "id": "d",
+          "text": "Parce que d ne dépasse jamais la racine carrée de x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Si d avait un diviseur e avec 1 < e < d, alors e diviserait aussi x. e serait un diviseur plus petit que d : contradiction ✓. Un nombre a des diviseurs non premiers (4 divise 8), d peut valoir 2, et pour x premier d = x dépasse sa racine carrée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un nombre primaire est une puissance pᵏ d'un nombre premier p, avec un exposant entier k non nul. La fonction Primaire (x) est disponible pour x ≥ 2, et N > 0. Quel traitement affiche les N premiers nombres primaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour x de 2 à N Faire\n   Si Primaire (x) Alors Ecrire (x)\nFin Pour"
+        },
+        {
+          "id": "b",
+          "text": "nb ← 0 ; x ← 1\nTant que nb < N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x) ; nb ← nb + 1\n   Fin Si\nFin Tant que"
+        },
+        {
+          "id": "c",
+          "text": "nb ← 0 ; x ← 1\nTant que nb < N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x)\n   Fin Si\n   nb ← nb + 1\nFin Tant que"
+        },
+        {
+          "id": "d",
+          "text": "nb ← 0 ; x ← 1\nTant que x < 2 * N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x) ; nb ← nb + 1\n   Fin Si\nFin Tant que"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On ne connaît pas d'avance la plus grande valeur à tester : on avance x tant que moins de N nombres primaires ont été affichés, et nb n'augmente que lors d'un affichage ✓. Borner x par N en affiche toujours moins de N. Borner x par 2 × N ne garantit pas le bon compte : pour N = 4, il s'affiche 2, 3, 4, 5, 7 et 8, soit 6 nombres. Compter tous les x essayés arrête trop tôt : pour N = 5, seuls 2, 3, 4 et 5 s'affichent.",
+      "difficulty": 3
+    }
+  ]
+}

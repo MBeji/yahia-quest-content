@@ -1,0 +1,131 @@
+{
+  "title": "🏛️ Bac 2014 · session principale · Exercice 2 ⭐⭐⭐ : suite homographique, minoration, suite auxiliaire arithmétique et limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (uₙ − 1)/(uₙ + 3), pour tout entier naturel n.\nOn suppose uₙ > −1. Quelle égalité permet de conclure que uₙ₊₁ > −1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ + 1 = (2uₙ + 2)/(uₙ + 3)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ + 1 = −4/(uₙ + 3)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ + 1 = uₙ/(uₙ + 3)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ + 1 = (2uₙ − 4)/(uₙ + 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ₊₁ + 1 = (uₙ − 1)/(uₙ + 3) + (uₙ + 3)/(uₙ + 3) = (2uₙ + 2)/(uₙ + 3). Si uₙ > −1, le numérateur 2(uₙ + 1) et le dénominateur uₙ + 3 sont positifs, donc uₙ₊₁ > −1 ✓. L'initialisation est u₀ = 0 > −1. Soustraire uₙ + 3 donne −4, et ajouter 1 au seul numérateur donne uₙ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (uₙ − 1)/(uₙ + 3), pour tout entier naturel n.\nOn admet que uₙ > −1. Quelle expression de uₙ₊₁ − uₙ permet d'en déduire le sens de variation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − uₙ = (−uₙ² + 4uₙ − 1)/(uₙ + 3)",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ = (uₙ + 1)²/(uₙ + 3)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ = −(uₙ + 1)²/(uₙ + 3)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ = −1/(uₙ + 3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ − uₙ = (uₙ − 1 − uₙ(uₙ + 3))/(uₙ + 3) = (−uₙ² − 2uₙ − 1)/(uₙ + 3) = −(uₙ + 1)²/(uₙ + 3). Le dénominateur est positif et le carré strictement positif puisque uₙ > −1 : la différence est négative, la suite est décroissante ✓. Le signe moins doit porter sur les deux termes de uₙ(uₙ + 3), et soustraire uₙ ne se fait pas en retirant uₙ au seul numérateur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (uₙ − 1)/(uₙ + 3), pour tout entier naturel n.\nOn admet qu'elle est décroissante et que uₙ > −1. Quel argument prouve qu'elle converge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est décroissante et majorée par u₀ = 0, ce qui assure sa convergence"
+        },
+        {
+          "id": "b",
+          "text": "Elle est bornée entre −1 et 0, et toute suite bornée converge forcément"
+        },
+        {
+          "id": "c",
+          "text": "Elle est minorée par −1, et toute suite minorée converge forcément"
+        },
+        {
+          "id": "d",
+          "text": "Elle est décroissante et minorée par −1, ce qui assure sa convergence"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le théorème du cours : une suite décroissante et minorée converge. Ici uₙ > −1 pour tout n, donc la suite converge ✓. Une suite décroissante est toujours majorée par son premier terme : cela ne garantit rien. Être bornée ou minorée ne suffit pas non plus, comme le montre la suite (−1)ⁿ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (uₙ − 1)/(uₙ + 3), pour tout entier naturel n.\nOn admet qu'elle converge. Quelle est sa limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "−1/3"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La limite ℓ vérifie ℓ = (ℓ − 1)/(ℓ + 3), soit ℓ² + 3ℓ = ℓ − 1, c'est-à-dire (ℓ + 1)² = 0 : ℓ = −1 ✓. La valeur 0 est le premier terme, pas la limite, −1/3 est le terme u₁, et −3 est la valeur interdite du quotient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (uₙ − 1)/(uₙ + 3), pour tout entier naturel n.\nOn pose vₙ = 1/(uₙ + 1). Quelle affirmation est correcte pour tout entier naturel n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "vₙ = 1 + n/2 et uₙ = n/2"
+        },
+        {
+          "id": "b",
+          "text": "vₙ = 1 + n/2 et uₙ = −n/(n + 2)"
+        },
+        {
+          "id": "c",
+          "text": "vₙ = 1 + 2n et uₙ = −2n/(2n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "vₙ = 1 + 2n et uₙ = 2n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "vₙ₊₁ = 1/(uₙ₊₁ + 1) = (uₙ + 3)/(2uₙ + 2) = (uₙ + 1 + 2)/(2(uₙ + 1)) = 1/2 + vₙ. La suite (vₙ) est arithmétique de raison 1/2 et de premier terme v₀ = 1, donc vₙ = 1 + n/2 = (n + 2)/2. Puis uₙ = 1/vₙ − 1 = 2/(n + 2) − 1 = −n/(n + 2) ✓. Il faut prendre l'inverse de vₙ avant de retrancher 1, et la raison est 1/2, pas 2.",
+      "difficulty": 3
+    }
+  ]
+}

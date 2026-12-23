@@ -44,3 +44,5 @@ l'auditeur a comparé les missions entre elles et aux missions des autres sectio
 
 - **Tranche 1 (2026-12-23)** : 31 transcriptions et chapitre 04, 10 missions, 70 questions. Audit
   indépendant : 0 clé fausse ; 5 majeurs et 10 mineurs, tous corrigés et revérifiés.
+- **Tranche 2 (2026-12-23)** : chapitre 06, 12 missions, 55 questions. Audit indépendant : 0 clé
+  fausse ; 8 majeurs et 15 mineurs, tous corrigés et revérifiés.
