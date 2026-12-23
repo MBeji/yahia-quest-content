@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2013 · session de contrôle · Exercice 1 ⭐⭐ : vrai ou faux sur les restes et le PGCD",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "Vrai ou faux, avec la justification correcte : « 64¹⁰⁰ ≡ 1 [7] ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : 100 est pair, et 64 est un carré"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : 64 ≡ 1 [7], et 1¹⁰⁰ = 1"
+        },
+        {
+          "id": "c",
+          "text": "Faux : 100 ≡ 2 [7], donc le reste est 2"
+        },
+        {
+          "id": "d",
+          "text": "Faux : 64¹⁰⁰ est pair et 1 est impair"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "64 = 7 × 9 + 1, donc 64 ≡ 1 [7] ; les puissances respectent les congruences, d'où 64¹⁰⁰ ≡ 1 [7] ✓. L'exposant ne se réduit pas modulo 7, et un nombre pair peut très bien laisser un reste impair.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux, avec la justification correcte : « le reste de la division euclidienne de 9²⁰¹³ par 5 est 1 ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : 9 ≡ −1 [5] et toute puissance de −1 vaut 1"
+        },
+        {
+          "id": "b",
+          "text": "Faux : 9 ≡ −1 [5] et 2013 est impair, le reste est 4"
+        },
+        {
+          "id": "c",
+          "text": "Vrai : 9² ≡ 1 [5], donc les puissances de 9 aussi"
+        },
+        {
+          "id": "d",
+          "text": "Faux : 9 ≡ 4 [5], donc le reste est celui de 4 × 2013"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "9 ≡ −1 [5], donc 9²⁰¹³ ≡ (−1)²⁰¹³ = −1 ≡ 4 [5] : le reste est 4 et l'affirmation est fausse ✓. Seules les puissances PAIRES de 9 donnent 1 ; et une puissance n'est pas un produit par l'exposant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux, avec la justification correcte : « il existe des couples (x ; y) d'entiers relatifs tels que 4x + 5y = 1 ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : (−1 ; 1) vérifie l'égalité"
+        },
+        {
+          "id": "b",
+          "text": "Vrai : (5 ; −4) vérifie l'égalité"
+        },
+        {
+          "id": "c",
+          "text": "Faux : 1 est plus petit que 4 et que 5"
+        },
+        {
+          "id": "d",
+          "text": "Faux : 4x est pair, donc la somme aussi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "4 × (−1) + 5 × 1 = 1 ✓ : un seul exemple suffit à prouver une existence, ce que garantit aussi le théorème de Bézout puisque 4 ∧ 5 = 1. Le couple (5 ; −4) donne 0, et la somme d'un nombre pair et de 5y peut être impaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Vrai ou faux, avec la justification correcte : « si a et b sont des entiers naturels non nuls tels que a + b = 17, alors a et b sont premiers entre eux ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai : a et b sont alors des nombres premiers"
+        },
+        {
+          "id": "b",
+          "text": "Faux : 8 et 9 ne sont premiers ni l'un ni l'autre"
+        },
+        {
+          "id": "c",
+          "text": "Faux : il faudrait une somme non première"
+        },
+        {
+          "id": "d",
+          "text": "Vrai : a ∧ b divise 17 et reste inférieur à 17"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un diviseur commun de a et b divise a + b = 17 : c'est 1 ou 17. Comme b ≥ 1, on a a ≤ 16, donc 17 ne divise pas a : a ∧ b = 1 ✓. « Premiers entre eux » ne veut pas dire « premiers » : 8 ∧ 9 = 1 alors qu'aucun des deux n'est premier.",
+      "difficulty": 2
+    }
+  ]
+}

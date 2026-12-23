@@ -1,0 +1,121 @@
+{
+  "title": "🏛️ Bac 2017 principale · Exercice 3 ⭐⭐⭐ : Des couples de Source.txt à Resultat.txt",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour A et B entiers strictement positifs : si A! × B! mod (A + B) vaut A ou B, alors A + B est premier.\nPour A = 6 et B = 5, on a A! = 720 et B! = 120. Que vaut A! × B! mod (A + B) ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "A! × B! = 720 × 120 = 86400 et A + B = 11. Or 11 × 7854 = 86394, donc le reste est 6 ✓. Ce reste vaut A : la relation est vérifiée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Source.txt (nom logique S) contient un couple « A B » par ligne, séparé par un espace. Resultat.txt (nom logique R) doit recevoir chaque couple retenu, sous la forme « A+i*B ».\nUne ligne du fichier a été découpée en deux chaînes chA et chB : pour la ligne « 2 3 », chA = \"2\" et chB = \"3\". Quelle instruction écrit la ligne attendue dans Resultat.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecrire_nl (R, \"chA+i*chB\")"
+        },
+        {
+          "id": "b",
+          "text": "Ecrire_nl (R, chB + \"+i*\" + chA)"
+        },
+        {
+          "id": "c",
+          "text": "Ecrire_nl (R, chA + \"+i*\" + chB)"
+        },
+        {
+          "id": "d",
+          "text": "Ecrire_nl (R, chA + \"+i\" + chB)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On concatène la chaîne de A, le texte constant \"+i*\", puis la chaîne de B : on obtient 2+i*3 ✓. Entre guillemets, chA et chB sont de simples lettres écrites telles quelles. Inverser donne 3+i*2. Sans le symbole « * », on obtient 2+i3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Source.txt (nom logique S) contient un couple « A B » par ligne, séparé par un espace. Resultat.txt (nom logique R) doit recevoir chaque couple retenu, sous la forme « A+i*B ».\nLes deux fichiers sont associés. Resultat.txt n'existe pas encore. Quelle préparation convient avant la boucle de lecture ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvrir (S) ; Ouvrir (R)"
+        },
+        {
+          "id": "b",
+          "text": "Recréer (S) ; Recréer (R)"
+        },
+        {
+          "id": "c",
+          "text": "Recréer (S) ; Ouvrir (R)"
+        },
+        {
+          "id": "d",
+          "text": "Ouvrir (S) ; Recréer (R)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Source.txt existe et doit être lu : Ouvrir. Resultat.txt est un fichier neuf à écrire : Recréer ✓. Ouvrir un fichier absent provoque une erreur. Recréer (S) efface les couples avant leur lecture.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour A et B entiers strictement positifs : si A! × B! mod (A + B) vaut A ou B, alors A + B est premier.\nOn note s = A + B. Pour éviter des factorielles trop grandes, on réduit par « mod s » après chaque multiplication, ce qui ne change pas le reste final. On part de p ← 1. Quel traitement laisse dans r la valeur A! × B! mod s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour k de 1 à A : p ← (p × k) mod s\nPour k de 1 à B : p ← (p × k) mod s\nr ← p"
+        },
+        {
+          "id": "b",
+          "text": "Pour k de 1 à s : p ← (p × k) mod s\nr ← p"
+        },
+        {
+          "id": "c",
+          "text": "q ← 1\nPour k de 1 à A : p ← (p × k) mod s\nPour k de 1 à B : q ← (q × k) mod s\nr ← (p + q) mod s"
+        },
+        {
+          "id": "d",
+          "text": "Pour k de 1 à A : p ← (p × k) mod s\np ← 1\nPour k de 1 à B : p ← (p × k) mod s\nr ← p"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le même accumulateur p reçoit tous les facteurs de A!, puis tous ceux de B! : il vaut A! × B! réduit modulo s ✓. Aller de 1 à s calcule (A + B)!, qui a toujours le reste 0. Additionner p et q calcule A! + B!. Remettre p à 1 oublie A!.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un couple (A, B) d'entiers strictement positifs est retenu si A! × B! mod (A + B) vaut A ou B. Un module recopie dans Resultat.txt les seuls couples retenus de Source.txt.\nSource.txt contient les lignes « 3 4 », « 5 5 », « 8 3 » et « 8 7 ». Quels couples sont recopiés dans Resultat.txt ? (plusieurs réponses)",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 4"
+        },
+        {
+          "id": "b",
+          "text": "5 5"
+        },
+        {
+          "id": "c",
+          "text": "8 3"
+        },
+        {
+          "id": "d",
+          "text": "8 7"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "3! × 4! = 144, et 144 mod 7 = 4 = B. 5! × 5! = 14400, et 14400 mod 10 = 0. 8! × 3! = 241920, et 241920 mod 11 = 8 = A. 8! × 7! est divisible par 15 : reste 0. Seuls « 3 4 » et « 8 3 » conviennent ✓.",
+      "difficulty": 3
+    }
+  ]
+}
